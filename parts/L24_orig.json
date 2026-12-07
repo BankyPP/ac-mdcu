@@ -1,0 +1,1586 @@
+{
+ "id": "L24",
+ "title": "L24 Genitourinary tumors",
+ "short": "L24",
+ "src": "__L24_Genitourinary_tumor_78.pdf (88 หน้า สไลด์ + ลายมือ) + ชีท \"เนื้องอกของทางเดินปัสสาวะและระบบสืบพันธุ์ชาย\" 28 หน้า",
+ "topic": "Urology",
+ "tags": [
+  "Uro",
+  "Onco"
+ ],
+ "head": "/* Unit round — L24 Genitourinary tumors · term (ผู้ใช้สั่ง 28 พ.ย. 2026 · ทำ 7 ธ.ค. 2026) · 200 ข้อ ตามแผนครอบคลุม parts/PLAN_L24.json (95 ประเด็น · สไลด์ 88 หน้า + ชีท 28 หน้า)\n   เฉลยแบบ 78/Gen Sx ตามต้นแบบ L28 · ประกอบด้วย python3 parts/asm_unit.py L24 จาก parts/fill/l24_r*.json (สร้างด้วย parts/l24_common.py) + parts/L24_orig.json (ans/tags จากแผน)\n   case-based ทุกข้อ · kimg = img/l24_p<N>.jpg (สไลด์) + img/l24s_p<N>.jpg (ชีท · N = เลขหน้าที่พิมพ์) · notes = parts/notes_L24_pages.py (ถอดครบทุกหน้า parts/notes_pg/L24/) */",
+ "QB": [
+  {
+   "n": 1,
+   "ans": 1,
+   "tags": [
+    "Uro"
+   ]
+  },
+  {
+   "n": 2,
+   "ans": 0,
+   "tags": [
+    "Uro"
+   ]
+  },
+  {
+   "n": 3,
+   "ans": 0,
+   "tags": [
+    "Uro"
+   ]
+  },
+  {
+   "n": 4,
+   "ans": 3,
+   "tags": [
+    "Uro"
+   ]
+  },
+  {
+   "n": 5,
+   "ans": 3,
+   "tags": [
+    "Uro"
+   ]
+  },
+  {
+   "n": 6,
+   "ans": 4,
+   "tags": [
+    "Uro"
+   ]
+  },
+  {
+   "n": 7,
+   "ans": 3,
+   "tags": [
+    "Uro"
+   ]
+  },
+  {
+   "n": 8,
+   "ans": 3,
+   "tags": [
+    "Uro"
+   ]
+  },
+  {
+   "n": 9,
+   "ans": 2,
+   "tags": [
+    "Uro"
+   ]
+  },
+  {
+   "n": 10,
+   "ans": 2,
+   "tags": [
+    "Uro"
+   ]
+  },
+  {
+   "n": 11,
+   "ans": 4,
+   "tags": [
+    "Uro"
+   ]
+  },
+  {
+   "n": 12,
+   "ans": 2,
+   "tags": [
+    "Uro"
+   ]
+  },
+  {
+   "n": 13,
+   "ans": 3,
+   "tags": [
+    "Uro"
+   ]
+  },
+  {
+   "n": 14,
+   "ans": 2,
+   "tags": [
+    "Uro"
+   ]
+  },
+  {
+   "n": 15,
+   "ans": 1,
+   "tags": [
+    "Uro"
+   ]
+  },
+  {
+   "n": 16,
+   "ans": 4,
+   "tags": [
+    "Uro"
+   ]
+  },
+  {
+   "n": 17,
+   "ans": 3,
+   "tags": [
+    "Uro"
+   ]
+  },
+  {
+   "n": 18,
+   "ans": 0,
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  {
+   "n": 19,
+   "ans": 3,
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  {
+   "n": 20,
+   "ans": 0,
+   "tags": [
+    "Uro"
+   ]
+  },
+  {
+   "n": 21,
+   "ans": 4,
+   "tags": [
+    "Uro"
+   ]
+  },
+  {
+   "n": 22,
+   "ans": 1,
+   "tags": [
+    "Uro"
+   ]
+  },
+  {
+   "n": 23,
+   "ans": 4,
+   "tags": [
+    "Uro"
+   ]
+  },
+  {
+   "n": 24,
+   "ans": 2,
+   "tags": [
+    "Uro"
+   ]
+  },
+  {
+   "n": 25,
+   "ans": 2,
+   "tags": [
+    "Uro"
+   ]
+  },
+  {
+   "n": 26,
+   "ans": 4,
+   "tags": [
+    "Uro"
+   ]
+  },
+  {
+   "n": 27,
+   "ans": 2,
+   "tags": [
+    "Uro"
+   ]
+  },
+  {
+   "n": 28,
+   "ans": 1,
+   "tags": [
+    "Uro"
+   ]
+  },
+  {
+   "n": 29,
+   "ans": 0,
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  {
+   "n": 30,
+   "ans": 4,
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  {
+   "n": 31,
+   "ans": 4,
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  {
+   "n": 32,
+   "ans": 0,
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  {
+   "n": 33,
+   "ans": 4,
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  {
+   "n": 34,
+   "ans": 1,
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  {
+   "n": 35,
+   "ans": 0,
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  {
+   "n": 36,
+   "ans": 0,
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  {
+   "n": 37,
+   "ans": 2,
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  {
+   "n": 38,
+   "ans": 0,
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  {
+   "n": 39,
+   "ans": 3,
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  {
+   "n": 40,
+   "ans": 0,
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  {
+   "n": 41,
+   "ans": 3,
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  {
+   "n": 42,
+   "ans": 1,
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  {
+   "n": 43,
+   "ans": 0,
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  {
+   "n": 44,
+   "ans": 4,
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  {
+   "n": 45,
+   "ans": 0,
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  {
+   "n": 46,
+   "ans": 4,
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  {
+   "n": 47,
+   "ans": 1,
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  {
+   "n": 48,
+   "ans": 4,
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  {
+   "n": 49,
+   "ans": 3,
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  {
+   "n": 50,
+   "ans": 3,
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  {
+   "n": 51,
+   "ans": 1,
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  {
+   "n": 52,
+   "ans": 1,
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  {
+   "n": 53,
+   "ans": 4,
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  {
+   "n": 54,
+   "ans": 2,
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  {
+   "n": 55,
+   "ans": 0,
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  {
+   "n": 56,
+   "ans": 0,
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  {
+   "n": 57,
+   "ans": 1,
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  {
+   "n": 58,
+   "ans": 1,
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  {
+   "n": 59,
+   "ans": 2,
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  {
+   "n": 60,
+   "ans": 3,
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  {
+   "n": 61,
+   "ans": 4,
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  {
+   "n": 62,
+   "ans": 2,
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  {
+   "n": 63,
+   "ans": 0,
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  {
+   "n": 64,
+   "ans": 4,
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  {
+   "n": 65,
+   "ans": 1,
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  {
+   "n": 66,
+   "ans": 2,
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  {
+   "n": 67,
+   "ans": 3,
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  {
+   "n": 68,
+   "ans": 1,
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  {
+   "n": 69,
+   "ans": 3,
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  {
+   "n": 70,
+   "ans": 2,
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  {
+   "n": 71,
+   "ans": 0,
+   "tags": [
+    "Uro",
+    "Pediatric surgery",
+    "Onco"
+   ]
+  },
+  {
+   "n": 72,
+   "ans": 0,
+   "tags": [
+    "Uro",
+    "Pediatric surgery",
+    "Onco"
+   ]
+  },
+  {
+   "n": 73,
+   "ans": 4,
+   "tags": [
+    "Uro",
+    "Pediatric surgery",
+    "Onco"
+   ]
+  },
+  {
+   "n": 74,
+   "ans": 3,
+   "tags": [
+    "Uro",
+    "Pediatric surgery",
+    "Onco"
+   ]
+  },
+  {
+   "n": 75,
+   "ans": 3,
+   "tags": [
+    "Uro",
+    "Pediatric surgery",
+    "Onco"
+   ]
+  },
+  {
+   "n": 76,
+   "ans": 0,
+   "tags": [
+    "Uro",
+    "Pediatric surgery",
+    "Onco"
+   ]
+  },
+  {
+   "n": 77,
+   "ans": 1,
+   "tags": [
+    "Uro",
+    "Pediatric surgery",
+    "Onco"
+   ]
+  },
+  {
+   "n": 78,
+   "ans": 1,
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  {
+   "n": 79,
+   "ans": 2,
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  {
+   "n": 80,
+   "ans": 4,
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  {
+   "n": 81,
+   "ans": 2,
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  {
+   "n": 82,
+   "ans": 3,
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  {
+   "n": 83,
+   "ans": 4,
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  {
+   "n": 84,
+   "ans": 4,
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  {
+   "n": 85,
+   "ans": 1,
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  {
+   "n": 86,
+   "ans": 4,
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  {
+   "n": 87,
+   "ans": 3,
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  {
+   "n": 88,
+   "ans": 3,
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  {
+   "n": 89,
+   "ans": 2,
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  {
+   "n": 90,
+   "ans": 0,
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  {
+   "n": 91,
+   "ans": 1,
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  {
+   "n": 92,
+   "ans": 0,
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  {
+   "n": 93,
+   "ans": 3,
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  {
+   "n": 94,
+   "ans": 0,
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  {
+   "n": 95,
+   "ans": 2,
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  {
+   "n": 96,
+   "ans": 2,
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  {
+   "n": 97,
+   "ans": 3,
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  {
+   "n": 98,
+   "ans": 0,
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  {
+   "n": 99,
+   "ans": 0,
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  {
+   "n": 100,
+   "ans": 3,
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  {
+   "n": 101,
+   "ans": 2,
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  {
+   "n": 102,
+   "ans": 0,
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  {
+   "n": 103,
+   "ans": 1,
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  {
+   "n": 104,
+   "ans": 2,
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  {
+   "n": 105,
+   "ans": 0,
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  {
+   "n": 106,
+   "ans": 2,
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  {
+   "n": 107,
+   "ans": 1,
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  {
+   "n": 108,
+   "ans": 4,
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  {
+   "n": 109,
+   "ans": 0,
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  {
+   "n": 110,
+   "ans": 4,
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  {
+   "n": 111,
+   "ans": 2,
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  {
+   "n": 112,
+   "ans": 2,
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  {
+   "n": 113,
+   "ans": 0,
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  {
+   "n": 114,
+   "ans": 1,
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  {
+   "n": 115,
+   "ans": 4,
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  {
+   "n": 116,
+   "ans": 1,
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  {
+   "n": 117,
+   "ans": 1,
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  {
+   "n": 118,
+   "ans": 0,
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  {
+   "n": 119,
+   "ans": 3,
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  {
+   "n": 120,
+   "ans": 4,
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  {
+   "n": 121,
+   "ans": 4,
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  {
+   "n": 122,
+   "ans": 0,
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  {
+   "n": 123,
+   "ans": 1,
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  {
+   "n": 124,
+   "ans": 4,
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  {
+   "n": 125,
+   "ans": 3,
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  {
+   "n": 126,
+   "ans": 1,
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  {
+   "n": 127,
+   "ans": 3,
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  {
+   "n": 128,
+   "ans": 2,
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  {
+   "n": 129,
+   "ans": 2,
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  {
+   "n": 130,
+   "ans": 1,
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  {
+   "n": 131,
+   "ans": 0,
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  {
+   "n": 132,
+   "ans": 0,
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  {
+   "n": 133,
+   "ans": 2,
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  {
+   "n": 134,
+   "ans": 2,
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  {
+   "n": 135,
+   "ans": 3,
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  {
+   "n": 136,
+   "ans": 0,
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  {
+   "n": 137,
+   "ans": 2,
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  {
+   "n": 138,
+   "ans": 3,
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  {
+   "n": 139,
+   "ans": 2,
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  {
+   "n": 140,
+   "ans": 4,
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  {
+   "n": 141,
+   "ans": 1,
+   "tags": [
+    "Uro",
+    "Pediatric surgery",
+    "Onco"
+   ]
+  },
+  {
+   "n": 142,
+   "ans": 2,
+   "tags": [
+    "Uro",
+    "Pediatric surgery",
+    "Onco"
+   ]
+  },
+  {
+   "n": 143,
+   "ans": 2,
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  {
+   "n": 144,
+   "ans": 0,
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  {
+   "n": 145,
+   "ans": 3,
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  {
+   "n": 146,
+   "ans": 0,
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  {
+   "n": 147,
+   "ans": 2,
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  {
+   "n": 148,
+   "ans": 3,
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  {
+   "n": 149,
+   "ans": 3,
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  {
+   "n": 150,
+   "ans": 1,
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  {
+   "n": 151,
+   "ans": 4,
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  {
+   "n": 152,
+   "ans": 3,
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  {
+   "n": 153,
+   "ans": 1,
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  {
+   "n": 154,
+   "ans": 4,
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  {
+   "n": 155,
+   "ans": 1,
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  {
+   "n": 156,
+   "ans": 4,
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  {
+   "n": 157,
+   "ans": 3,
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  {
+   "n": 158,
+   "ans": 1,
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  {
+   "n": 159,
+   "ans": 2,
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  {
+   "n": 160,
+   "ans": 1,
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  {
+   "n": 161,
+   "ans": 3,
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  {
+   "n": 162,
+   "ans": 4,
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  {
+   "n": 163,
+   "ans": 3,
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  {
+   "n": 164,
+   "ans": 4,
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  {
+   "n": 165,
+   "ans": 2,
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  {
+   "n": 166,
+   "ans": 1,
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  {
+   "n": 167,
+   "ans": 3,
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  {
+   "n": 168,
+   "ans": 3,
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  {
+   "n": 169,
+   "ans": 4,
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  {
+   "n": 170,
+   "ans": 2,
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  {
+   "n": 171,
+   "ans": 3,
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  {
+   "n": 172,
+   "ans": 1,
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  {
+   "n": 173,
+   "ans": 2,
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  {
+   "n": 174,
+   "ans": 3,
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  {
+   "n": 175,
+   "ans": 0,
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  {
+   "n": 176,
+   "ans": 0,
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  {
+   "n": 177,
+   "ans": 4,
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  {
+   "n": 178,
+   "ans": 3,
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  {
+   "n": 179,
+   "ans": 2,
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  {
+   "n": 180,
+   "ans": 0,
+   "tags": [
+    "Uro"
+   ]
+  },
+  {
+   "n": 181,
+   "ans": 4,
+   "tags": [
+    "Uro"
+   ]
+  },
+  {
+   "n": 182,
+   "ans": 4,
+   "tags": [
+    "Uro"
+   ]
+  },
+  {
+   "n": 183,
+   "ans": 1,
+   "tags": [
+    "Uro"
+   ]
+  },
+  {
+   "n": 184,
+   "ans": 3,
+   "tags": [
+    "Uro"
+   ]
+  },
+  {
+   "n": 185,
+   "ans": 1,
+   "tags": [
+    "Uro"
+   ]
+  },
+  {
+   "n": 186,
+   "ans": 0,
+   "tags": [
+    "Uro"
+   ]
+  },
+  {
+   "n": 187,
+   "ans": 0,
+   "tags": [
+    "Uro"
+   ]
+  },
+  {
+   "n": 188,
+   "ans": 4,
+   "tags": [
+    "Uro"
+   ]
+  },
+  {
+   "n": 189,
+   "ans": 1,
+   "tags": [
+    "Uro"
+   ]
+  },
+  {
+   "n": 190,
+   "ans": 1,
+   "tags": [
+    "Uro"
+   ]
+  },
+  {
+   "n": 191,
+   "ans": 0,
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  {
+   "n": 192,
+   "ans": 2,
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  {
+   "n": 193,
+   "ans": 2,
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  {
+   "n": 194,
+   "ans": 1,
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  {
+   "n": 195,
+   "ans": 4,
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  {
+   "n": 196,
+   "ans": 2,
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  {
+   "n": 197,
+   "ans": 4,
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  {
+   "n": 198,
+   "ans": 4,
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  {
+   "n": 199,
+   "ans": 1,
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  {
+   "n": 200,
+   "ans": 1,
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,2 @@
+/* Unit round — L29 Common problems in Pediatric Surgery · หัวข้อบท (code term ผู้ใช้สั่ง 28 พ.ย. 2026 — โจทย์กำลังทำ) */
+W.UNIT.push({"id": "L29", "title": "L29 Common problems in Pediatric Surgery", "short": "L29", "src": "L29_PED_01_Common_Problems_in_PedSx_79.pdf (handout + ลายมือ 79) + L29_Common_Ped_Surg_78.pdf (42 สไลด์ + ไฮไลต์/ลายมือ 78)", "topic": "Pediatric surgery", "tags": ["Pediatric surgery"],"QB":[]});

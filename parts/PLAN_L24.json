@@ -1,0 +1,4408 @@
+{
+ "code": "L24",
+ "questions": 200,
+ "tier_reason": "74 ประเด็นต้องรู้ × 2 = 148 + รอง 21 × 1 = 169 > 150 → 200 (เติมรอบที่ 3 ให้ประเด็นต้องรู้ที่เน้น 31 ประเด็น: ตัวแดง/ดาว/ลายมือ/จุดที่ชีทผิด)",
+ "points": {
+  "P1": {
+   "pages": [
+    3,
+    "s3"
+   ],
+   "level": "M",
+   "desc": "kidney mass: แยก benign vs malignant · inflammatory (abscess) แสดงเป็น mass-like lesion ได้ · cystic vs solid เป็นขั้นแรก",
+   "asked": [
+    1,
+    2
+   ]
+  },
+  "P2": {
+   "pages": [
+    4
+   ],
+   "level": "M",
+   "desc": "renal cyst = benign kidney lesion ที่พบบ่อยสุด (>70% ของก้อนไตไม่มีอาการ) · sporadic: อายุ ชาย HT renal insufficiency · familial ADPKD/ARPKD → ESRD",
+   "asked": [
+    3,
+    4
+   ]
+  },
+  "P3": {
+   "pages": [
+    5
+   ],
+   "level": "m",
+   "desc": "natural history sporadic cyst: โตช้า ~1.9 mm/ปี อัตราโตลดลงตามอายุ",
+   "asked": [
+    5
+   ]
+  },
+  "P4": {
+   "pages": [
+    6
+   ],
+   "level": "M",
+   "desc": "อาการ renal cyst: ส่วนใหญ่ไม่มีอาการ · ปวดจาก capsule distension/caliceal obstruction → hydronephrosis · hematuria = cyst invade collecting system → คิดถึง malignancy",
+   "asked": [
+    6,
+    7
+   ]
+  },
+  "P5": {
+   "pages": [
+    7,
+    8
+   ],
+   "level": "M",
+   "desc": "Bosniak 2019 ใช้ CT หรือ MRI · เกณฑ์: I ผนัง ≤2 mm −9 ถึง 20 HU · II septa บาง 1–3 / hyperattenuating ≥70 HU · IIF ผนัง/septa 3 mm หรือ septa บาง ≥4 · III ผนัง/septa หนา ≥4 mm enhance · IV enhancing nodule",
+   "asked": [
+    8,
+    9,
+    10
+   ]
+  },
+  "P6": {
+   "pages": [
+    8,
+    9
+   ],
+   "level": "M",
+   "desc": "Bosniak management: I/II benign ไม่ต้อง f/u · IIF imaging 6, 12 เดือน แล้วปีละครั้งรวม 5 ปี · III ~50% malignant → urology/treat เหมือน CA · IV ส่วนใหญ่ malignant",
+   "asked": [
+    11,
+    12,
+    13
+   ]
+  },
+  "P7": {
+   "pages": [
+    10
+   ],
+   "level": "M",
+   "desc": "simple cyst (Bosniak I): กลม ขอบเรียบ ผนังบางเส้นผม water attenuation ไม่มี septa/calcification/solid · น้ำใสเหลืองฟาง · CA risk 0%",
+   "asked": [
+    14,
+    15
+   ]
+  },
+  "P8": {
+   "pages": [
+    11
+   ],
+   "level": "M",
+   "desc": "รักษา cyst เมื่อมีอาการ (ก้อนใหญ่): aspiration (เป็นซ้ำ) · sclerotherapy · laparoscopic unroofing (★ เปิดส่วน superficial อุดด้วย omentum)",
+   "asked": [
+    16,
+    17
+   ]
+  },
+  "P9": {
+   "pages": [
+    12
+   ],
+   "level": "M",
+   "desc": "Bosniak IV (cystic RCC): soft tissue component enhance · malignancy 75–90% · surgical excision",
+   "asked": [
+    18,
+    19
+   ]
+  },
+  "P10": {
+   "pages": [
+    13
+   ],
+   "level": "m",
+   "desc": "AML = benign tumor: Angio (เส้นเลือด) + myo (smooth muscle) + lipoma (ไขมัน) · solid lesion",
+   "asked": [
+    20
+   ]
+  },
+  "P11": {
+   "pages": [
+    14,
+    "s4"
+   ],
+   "level": "M",
+   "desc": "AML วินิจฉัยจากไขมันในก้อน: US hyperechoic · CT ≤ −20 HU · RCC ไม่มี fat · มักเป็นหญิง (ฮอร์โมน)",
+   "asked": [
+    21,
+    22,
+    23
+   ]
+  },
+  "P12": {
+   "pages": [
+    15
+   ],
+   "level": "M",
+   "desc": "AML รักษาตามความเสี่ยงเลือดออก: cut point 4 cm (<4 → f/u) · partial/total nephrectomy · angioembolization · เลือดออกใน retroperitoneum ส่วนใหญ่ tamponade",
+   "asked": [
+    24,
+    25,
+    26
+   ]
+  },
+  "P13": {
+   "pages": [
+    16
+   ],
+   "level": "M",
+   "desc": "oncocytoma: benign · central scar · แยกจาก RCC ด้วย clinical/imaging ไม่ได้ → pathologic dx · คล้าย chromophobe",
+   "asked": [
+    27,
+    28
+   ]
+  },
+  "P14": {
+   "pages": [
+    18,
+    "s2"
+   ],
+   "level": "M",
+   "desc": "RCC: 2–3% ของมะเร็งผู้ใหญ่ · most lethal ของมะเร็ง urologic ที่พบบ่อย · อายุ 60–70 · incidental small tumor เพิ่มขึ้น · adenocarcinoma จาก renal tubular epithelium · ระยะแรกตัดหมด = หายขาด",
+   "asked": [
+    29,
+    30
+   ]
+  },
+  "P15": {
+   "pages": [
+    19
+   ],
+   "level": "M",
+   "desc": "RCC risk: smoking (dose-dependent RR 1.4–2.5) obesity HT · hereditary 2–3% (VHL → clear cell, HPRCC, HLRCC, BHD) สงสัยเมื่อ 2 ข้าง/หลายก้อน/อายุน้อย",
+   "asked": [
+    31,
+    32
+   ]
+  },
+  "P16": {
+   "pages": [
+    20
+   ],
+   "level": "M",
+   "desc": "RCC subtype: clear cell 70–80% · papillary 10–15% · chromophobe 3–5% · collecting duct <1% · medullary rare",
+   "asked": [
+    33,
+    34
+   ]
+  },
+  "P17": {
+   "pages": [
+    21,
+    "s2"
+   ],
+   "level": "M",
+   "desc": "clear cell RCC: เหลือง hypervascular aggressive · cytoplasm ใส · ตอบสนอง immunotherapy/targeted therapy",
+   "asked": [
+    35,
+    36
+   ]
+  },
+  "P18": {
+   "pages": [
+    22
+   ],
+   "level": "M",
+   "desc": "papillary (chromophilic) RCC: อันดับ 2 · hypovascular multicentric · พบใน ESRD + acquired renal cystic disease → คนไข้ล้างไตต้อง screen",
+   "asked": [
+    37,
+    38
+   ]
+  },
+  "P19": {
+   "pages": [
+    23
+   ],
+   "level": "m",
+   "desc": "chromophobe RCC: plant cell · perinuclear halo · prognosis ดี (~oncocytoma)",
+   "asked": [
+    39
+   ]
+  },
+  "P20": {
+   "pages": [
+    24,
+    "s2",
+    "s3"
+   ],
+   "level": "M",
+   "desc": "อาการ RCC: ส่วนใหญ่ asymptomatic/incidental · classic triad (flank pain + gross hematuria + mass) = too-late triad พบน้อย (~10%; ชีท 67% ผิด) · mets: ปวดกระดูก ไอ",
+   "asked": [
+    40,
+    41,
+    42
+   ]
+  },
+  "P21": {
+   "pages": [
+    25
+   ],
+   "level": "M",
+   "desc": "paraneoplastic: hypercalcemia (PTHrP / osteolytic bone met) · hypertension (renin ↑, compression renal a., AV fistula, ICP จาก met)",
+   "asked": [
+    43,
+    44
+   ]
+  },
+  "P22": {
+   "pages": [
+    26,
+    "s3"
+   ],
+   "level": "M",
+   "desc": "polycythemia (EPO ↑) · Stauffer syndrome: ALP ↑ hypoalbumin จาก abnormal liver function ไม่ใช่ liver met",
+   "asked": [
+    45,
+    46
+   ]
+  },
+  "P23": {
+   "pages": [
+    27,
+    "s2",
+    "s3"
+   ],
+   "level": "M",
+   "desc": "venous involvement: tumor thrombus renal vein/IVC → nonreducing varicocele, bilateral leg edema, PE",
+   "asked": [
+    47,
+    48,
+    49
+   ]
+  },
+  "P24": {
+   "pages": [
+    28,
+    29,
+    "s3"
+   ],
+   "level": "M",
+   "desc": "CT with contrast = test สำคัญที่สุด · ก้อนไต enhance >15 HU = RCC จนกว่าพิสูจน์ได้ (ยกเว้นมี fat → AML) · MRI ทางเลือก",
+   "asked": [
+    50,
+    51,
+    52
+   ]
+  },
+  "P25": {
+   "pages": [
+    30,
+    "s3"
+   ],
+   "level": "M",
+   "desc": "core needle biopsy ไม่ใช่ routine · limited: แยก oncocytoma ไม่ได้ เลือดออก/seeding · indication: dx ไม่แน่ abscess/infected cyst lymphoma advanced RCC (ก่อนให้ยา) mets to kidney",
+   "asked": [
+    53,
+    54
+   ]
+  },
+  "P26": {
+   "pages": [
+    31
+   ],
+   "level": "M",
+   "desc": "surgery = หลักรักษาเพื่อ cure (free margin แค่ ~1 mm พอ) · radical vs partial ตาม renal function · open/lap/robotic",
+   "asked": [
+    55,
+    56
+   ]
+  },
+  "P27": {
+   "pages": [
+    32,
+    "s4"
+   ],
+   "level": "M",
+   "desc": "radical nephrectomy: gold standard ก้อนใหญ่ (>7 cm) · ไต + Gerota's fascia en bloc · early vascular control · ipsilateral adrenal · regional LND ถ้า LN โต",
+   "asked": [
+    57,
+    58,
+    59
+   ]
+  },
+  "P28": {
+   "pages": [
+    33,
+    "s4"
+   ],
+   "level": "M",
+   "desc": "nephron-sparing: partial nephrectomy = มาตรฐานก้อน <4 cm (ลดไตวาย) · thermal ablation (cryo/RFA) ถ้า unfit ก้อน ≤3 cm ไม่ใกล้ collecting system · ไต 2 ข้าง/ไตข้างเดียว",
+   "asked": [
+    60,
+    61,
+    62
+   ]
+  },
+  "P29": {
+   "pages": [
+    34
+   ],
+   "level": "M",
+   "desc": "active surveillance: small renal mass ผู้สูงอายุ comorbid สูง (โตช้า) · เริ่มรักษาเมื่อ progression",
+   "asked": [
+    63,
+    64
+   ]
+  },
+  "P30": {
+   "pages": [
+    35,
+    "s4"
+   ],
+   "level": "M",
+   "desc": "metastatic RCC: cytoreductive nephrectomy (ผ่าได้ → ผ่า) · immunotherapy · targeted therapy · (chemo/RT/hormone/BCG ตามชีทไม่ใช้)",
+   "asked": [
+    65,
+    66
+   ]
+  },
+  "P31": {
+   "pages": [
+    36,
+    37
+   ],
+   "level": "m",
+   "desc": "ภาพ RCC ก้อนใหญ่มาก: CT ก้อนไตขวากินพื้นที่ใต้ตับ · คลำก้อนได้ที่สีข้าง · specimen radical nephrectomy",
+   "asked": [
+    67
+   ]
+  },
+  "P32": {
+   "pages": [
+    38
+   ],
+   "level": "m",
+   "desc": "bone metastasis ของ RCC = osteolytic lesion",
+   "asked": [
+    68
+   ]
+  },
+  "P33": {
+   "pages": [
+    "s4"
+   ],
+   "level": "m",
+   "desc": "staging RCC ใช้ TNM ปัจจุบัน (T1 ≤7 cm, T2 >7 cm, T3a perinephric fat/renal vein, T3b IVC ใต้กระบังลม) — Robson ในชีทเก่า",
+   "asked": [
+    69
+   ]
+  },
+  "P34": {
+   "pages": [
+    "s5"
+   ],
+   "level": "m",
+   "desc": "prognosis RCC ขึ้นกับ stage/grade · LN involvement แย่ · stage I ดี",
+   "asked": [
+    70
+   ]
+  },
+  "P35": {
+   "pages": [
+    "s5"
+   ],
+   "level": "M",
+   "desc": "Wilms (nephroblastoma): มะเร็งไตที่พบบ่อยที่สุดในเด็ก อายุ 1–5 ปี · แม่คลำก้อนในท้อง ไม่ค่อยมีอาการ · hematuria ไม่บ่อย · DDx neuroblastoma",
+   "asked": [
+    71,
+    72
+   ]
+  },
+  "P36": {
+   "pages": [
+    "s5"
+   ],
+   "level": "M",
+   "desc": "Wilms dx: US แยก cyst/solid/hydronephrosis → CT/MRI (ไตอีกข้าง IVC) + CT chest · ไม่ biopsy ก่อนผ่าตัด",
+   "asked": [
+    73,
+    74
+   ]
+  },
+  "P37": {
+   "pages": [
+    "s6"
+   ],
+   "level": "M",
+   "desc": "Wilms tx: nephrectomy (ผูก vessel ก่อน ไม่ให้แตก) + chemo ทุกราย (vincristine, actinomycin D ± doxorubicin) ± RT · อัตรารอด >90%",
+   "asked": [
+    75,
+    76
+   ]
+  },
+  "P38": {
+   "pages": [
+    "s6"
+   ],
+   "level": "m",
+   "desc": "Wilms staging: bilateral = stage V · biopsy/spill → ปัจจุบันจัด stage III (ชีทว่า II)",
+   "asked": [
+    77
+   ]
+  },
+  "P39": {
+   "pages": [
+    40
+   ],
+   "level": "M",
+   "desc": "urothelium จาก minor calyx ถึง proximal urethra · carcinogen ในปัสสาวะ (field change) · incidence bladder > renal pelvis > ureter (distal > mid > proximal) > urethra · implantation/seeding ห้ามทำให้ทะลุ",
+   "asked": [
+    78,
+    79,
+    80
+   ]
+  },
+  "P40": {
+   "pages": [
+    41,
+    "s6"
+   ],
+   "level": "m",
+   "desc": "UTUC: 5–10% ของ urothelial tumors · อายุ 70–90 · ชาย:หญิง 2:1 · ส่วนใหญ่ข้างเดียว",
+   "asked": [
+    81
+   ]
+  },
+  "P41": {
+   "pages": [
+    42,
+    "s6"
+   ],
+   "level": "M",
+   "desc": "UTUC risk: smoking (RR 2–6) · chemical dye/aromatic amines · phenacetin · arsenic · Lynch syndrome",
+   "asked": [
+    82,
+    83
+   ]
+  },
+  "P42": {
+   "pages": [
+    43,
+    "s7"
+   ],
+   "level": "M",
+   "desc": "UTUC อาการ: hematuria (most common) · flank pain จาก obstruction · ก้อนจาก hydronephrosis · azotemia · mets",
+   "asked": [
+    84,
+    85
+   ]
+  },
+  "P43": {
+   "pages": [
+    44,
+    45,
+    "s7"
+   ],
+   "level": "M",
+   "desc": "imaging UTUC: ต้องเห็น collecting system ทั้งหมด (CT urography + cystoscopy) · IVP radiolucent filling defect + plain film ไม่เห็น calcification (≠ นิ่ว) · ประเมินไตอีกข้าง",
+   "asked": [
+    86,
+    87,
+    88
+   ]
+  },
+  "P44": {
+   "pages": [
+    46
+   ],
+   "level": "m",
+   "desc": "CT urography แสดง filling defect ใน renal pelvis/ureter",
+   "asked": [
+    89
+   ]
+  },
+  "P45": {
+   "pages": [
+    47,
+    "s7"
+   ],
+   "level": "M",
+   "desc": "cystoscopy หา concomitant bladder cancer · หลังผ่าตัดต้อง cystoscopy เป็นระยะ (bladder recurrence สูง)",
+   "asked": [
+    90,
+    91
+   ]
+  },
+  "P46": {
+   "pages": [
+    48,
+    "s7"
+   ],
+   "level": "M",
+   "desc": "urine cytology · URS: diagnosis (biopsy) / treatment (tumor ablation)",
+   "asked": [
+    92,
+    93
+   ]
+  },
+  "P47": {
+   "pages": [
+    49,
+    50,
+    "s7",
+    "s8"
+   ],
+   "level": "M",
+   "desc": "gold standard UTUC = radical nephroureterectomy with bladder cuff excision (ไม่ตัด ureter ทั้งเส้น → เกิด CA ใน stump)",
+   "asked": [
+    94,
+    95,
+    96
+   ]
+  },
+  "P48": {
+   "pages": [
+    51,
+    52
+   ],
+   "level": "M",
+   "desc": "kidney-sparing (endoscopic/segmental ureterectomy) เฉพาะ low-risk UTUC — ต้องครบ 5: unifocal, <2 cm, cytology ไม่ high grade, URS biopsy low grade, CT ไม่ invasive · เสี่ยง tumor spillage",
+   "asked": [
+    97,
+    98,
+    99
+   ]
+  },
+  "P49": {
+   "pages": [
+    "s8",
+    "s2"
+   ],
+   "level": "M",
+   "desc": "การแพร่กระจาย RCC (เข้า renal vein/IVC ไม่ไปทางท่อไต) vs TCC (ตามท่อไต-bladder seeding/multifocal) → ขอบเขตผ่าตัดต่างกัน",
+   "asked": [
+    100,
+    101
+   ]
+  },
+  "P50": {
+   "pages": [
+    54,
+    "s9"
+   ],
+   "level": "M",
+   "desc": "bladder CA: ชาย:หญิง 3–4:1 · peak 70–80 · smoking 2–6 เท่า (สำคัญสุด) · dye/aromatic amines (ยาง aniline) · phenacetin · pelvic irradiation · cyclophosphamide",
+   "asked": [
+    102,
+    103,
+    104
+   ]
+  },
+  "P51": {
+   "pages": [
+    55,
+    "s9"
+   ],
+   "level": "M",
+   "desc": "ชนิด: UC >90% · SCC 5% (chronic inflammation, Schistosoma, stone, indwelling catheter) · adenocarcinoma (urachal remnant ที่ dome) · rhabdomyosarcoma ในเด็ก",
+   "asked": [
+    105,
+    106
+   ]
+  },
+  "P52": {
+   "pages": [
+    56,
+    "s10"
+   ],
+   "level": "M",
+   "desc": "อาการ bladder CA: painless hematuria 85% · irritative (frequency urgency dysuria — CIS) · leg edema · pelvic mass · azotemia (อุดท่อไต 2 ข้าง) · mets",
+   "asked": [
+    107,
+    108,
+    109
+   ]
+  },
+  "P53": {
+   "pages": [
+    57,
+    58,
+    "s10"
+   ],
+   "level": "M",
+   "desc": "investigation เหมือน UTUC: upper tract (IVP/CT/MRI) + lower tract (cystoscopy) · IVP ปกติไม่ตัดมะเร็ง",
+   "asked": [
+    110,
+    111,
+    112
+   ]
+  },
+  "P54": {
+   "pages": [
+    59,
+    60,
+    "s9"
+   ],
+   "level": "M",
+   "desc": "cystoscopy: ① papillary (รากเล็ก prognosis ดี) ② sessile solid ฐานกว้าง (invasive) ③ flat red = CIS",
+   "asked": [
+    113,
+    114
+   ]
+  },
+  "P55": {
+   "pages": [
+    "s10",
+    "s13"
+   ],
+   "level": "M",
+   "desc": "CIS: flat อยู่ใน mucosa แต่ aggressive · อาการ irritative · ร่วม solid/poorly diff = พยากรณ์แย่ · รักษา BCG → ไม่ได้ผล radical cystectomy",
+   "asked": [
+    115,
+    116
+   ]
+  },
+  "P56": {
+   "pages": [
+    61,
+    62
+   ],
+   "level": "M",
+   "desc": "TURBT: resect all visible tumors · staging ต้องได้ detrusor muscle (T2 = muscle invasion) · perforation → seeding",
+   "asked": [
+    117,
+    118,
+    119
+   ]
+  },
+  "P57": {
+   "pages": [
+    63,
+    "s9",
+    "s11"
+   ],
+   "level": "M",
+   "desc": "NMIBC: ไม่ลุก detrusor · 70% ของ bladder CA · Ta 70% T1 20% CIS 10% · papillary · recurrence สูง · progression ได้ (TNM แทน Jewett)",
+   "asked": [
+    120,
+    121,
+    122
+   ]
+  },
+  "P58": {
+   "pages": [
+    64,
+    "s13"
+   ],
+   "level": "M",
+   "desc": "NMIBC tx: TURBT + adjuvant intravesical (BCG immunotherapy / chemo mitomycin C, gemcitabine) ในก้อนใหญ่ หลายก้อน · cystoscopy ทุก 3–6 เดือน",
+   "asked": [
+    123,
+    124
+   ]
+  },
+  "P59": {
+   "pages": [
+    65,
+    "s13"
+   ],
+   "level": "M",
+   "desc": "intravesical BCG: massive local immune response (cytokines) · ป้องกัน recurrence ชะลอ progression รักษา CIS/residual · induction weekly ×6 (รอแผล TURBT หาย) · maintenance",
+   "asked": [
+    125,
+    126,
+    127
+   ]
+  },
+  "P60": {
+   "pages": [
+    66,
+    "s12"
+   ],
+   "level": "M",
+   "desc": "MIBC (≥T2): radical cystectomy + bilateral PLND · ชาย: bladder perivesical fat prostate SV · หญิง: uterus adnexa urethra anterior vaginal wall (± neoadjuvant cisplatin)",
+   "asked": [
+    128,
+    129,
+    130
+   ]
+  },
+  "P61": {
+   "pages": [
+    67,
+    "s12"
+   ],
+   "level": "M",
+   "desc": "urinary diversion: incontinent ileal conduit (terminal ileum ~15 cm stoma, electrolyte ผิดปกติน้อย) vs continent orthotopic neobladder (ileum ~60 cm ต่อ urethra, ปัสสาวะโดยเบ่งท้อง)",
+   "asked": [
+    131,
+    132,
+    133
+   ]
+  },
+  "P62": {
+   "pages": [
+    "s12"
+   ],
+   "level": "m",
+   "desc": "ห้ามเปิด bladder ทาง suprapubic เข้าไปตัดก้อน (seeding) · partial cystectomy ใช้น้อย · RT palliative (hematuria, bone pain)",
+   "asked": [
+    134
+   ]
+  },
+  "P63": {
+   "pages": [
+    "s13"
+   ],
+   "level": "m",
+   "desc": "metastatic bladder UC: systemic cisplatin-based (gemcitabine-cisplatin / ddMVAC)",
+   "asked": [
+    135
+   ]
+  },
+  "P64": {
+   "pages": [
+    69,
+    "s26"
+   ],
+   "level": "M",
+   "desc": "testicular CA: 2–4/100,000 · อายุ 20–40 · หนึ่งใน solid neoplasm ที่หายขาดได้มากที่สุด · multimodality",
+   "asked": [
+    136,
+    137
+   ]
+  },
+  "P65": {
+   "pages": [
+    70,
+    "s26"
+   ],
+   "level": "M",
+   "desc": "risk: cryptorchidism 4–6 เท่า · orchiopexy ไม่ป้องกันแต่ลดเหลือ 2–3 เท่า + ตรวจติดตามได้ · white · ประวัติตนเอง/ครอบครัว · GCNIS",
+   "asked": [
+    138,
+    139,
+    140
+   ]
+  },
+  "P66": {
+   "pages": [
+    71
+   ],
+   "level": "M",
+   "desc": "undescended testis: abdominal / inguinal / prescrotal · post-pubertal (handwriting >2 ปี) intra-abdominal → orchiectomy",
+   "asked": [
+    141,
+    142
+   ]
+  },
+  "P67": {
+   "pages": [
+    72,
+    "s26"
+   ],
+   "level": "M",
+   "desc": "GCT 95%: seminoma (most common) · NSGCT: embryonal, yolk sac, teratoma, choriocarcinoma · mixed · non-germ (Leydig, Sertoli) very rare",
+   "asked": [
+    143,
+    144
+   ]
+  },
+  "P68": {
+   "pages": [
+    73,
+    "s26"
+   ],
+   "level": "M",
+   "desc": "อาการ: painless testicular mass (common) · acute pain 10% (bleeding/ischemia) · mets: neck mass, respiratory, GI, back pain, bone, neuro · gynecomastia",
+   "asked": [
+    145,
+    146
+   ]
+  },
+  "P69": {
+   "pages": [
+    74,
+    "s26"
+   ],
+   "level": "M",
+   "desc": "pelvic/abdominal mass ในชาย → ตรวจว่า testis ลงถุงไหม (testicular CA ในท้อง)",
+   "asked": [
+    147,
+    148
+   ]
+  },
+  "P70": {
+   "pages": [
+    75,
+    "s27"
+   ],
+   "level": "M",
+   "desc": "dx: scrotal exam solid mass (irregular nodular) · US: hypoechoic area ใน tunica albuginea = suspicious · DDx hydrocele, epididymitis, torsion, hematocele",
+   "asked": [
+    149,
+    150,
+    151
+   ]
+  },
+  "P71": {
+   "pages": [
+    76,
+    "s27"
+   ],
+   "level": "M",
+   "desc": "markers β-hCG AFP LDH เจาะก่อนรักษา (S ใน TNMS) · AFP ↑ = ไม่ใช่ pure seminoma · หลังผ่าตัดยังสูง = residual",
+   "asked": [
+    152,
+    153,
+    154
+   ]
+  },
+  "P72": {
+   "pages": [
+    77,
+    "s26"
+   ],
+   "level": "M",
+   "desc": "lymphatic spread stepwise: left → para-aortic · right → interaortocaval · scrotum → inguinal · choriocarcinoma → hematogenous",
+   "asked": [
+    155,
+    156,
+    157
+   ]
+  },
+  "P73": {
+   "pages": [
+    78,
+    "s27"
+   ],
+   "level": "M",
+   "desc": "radical inguinal orchiectomy + high ligation spermatic cord at internal ring · ห้าม scrotal violation (scrotal orchiectomy, trans-scrotal biopsy/FNA) → เปลี่ยน lymphatic drainage",
+   "asked": [
+    158,
+    159,
+    160
+   ]
+  },
+  "P74": {
+   "pages": [
+    79,
+    "s28"
+   ],
+   "level": "M",
+   "desc": "adjuvant: seminoma = surveillance / radiation / chemo (radiosensitive) · non-seminoma = surveillance / RPLND / chemo (ไม่ response RT)",
+   "asked": [
+    161,
+    162,
+    163
+   ]
+  },
+  "P75": {
+   "pages": [
+    80,
+    "s27"
+   ],
+   "level": "m",
+   "desc": "RPLND: เลาะ retroperitoneal LN · ภาวะแทรกซ้อน ejaculatory dysfunction",
+   "asked": [
+    164
+   ]
+  },
+  "P76": {
+   "pages": [
+    "s27"
+   ],
+   "level": "m",
+   "desc": "stage testis: I เฉพาะอัณฑะ · II retroperitoneal nodes · III เหนือกระบังลม/อวัยวะอื่น",
+   "asked": [
+    165
+   ]
+  },
+  "P77": {
+   "pages": [
+    "s28"
+   ],
+   "level": "m",
+   "desc": "chemo มาตรฐาน testicular GCT = BEP (bleomycin etoposide cisplatin) — ชีทใช้ PVB เก่า",
+   "asked": [
+    166
+   ]
+  },
+  "P78": {
+   "pages": [
+    82,
+    "s24"
+   ],
+   "level": "M",
+   "desc": "penile CA: rare (ไทยพบบ่อยกว่า) · chronic inflammation · poor hygiene · phimosis · HPV 16/18 (~CA cervix)",
+   "asked": [
+    167,
+    168
+   ]
+  },
+  "P79": {
+   "pages": [
+    83,
+    "s24"
+   ],
+   "level": "M",
+   "desc": "อาการ: chronic painless penile lesion (induration ulcer cauliflower) · phimosis บังรอยโรค (กลิ่นเหม็น discharge) · glans 48% prepuce 21% · เจ็บ → infection/STD",
+   "asked": [
+    169,
+    170,
+    171
+   ]
+  },
+  "P80": {
+   "pages": [
+    84,
+    "s24",
+    "s25"
+   ],
+   "level": "M",
+   "desc": "dx: incisional biopsy · SCC · first LN = inguinal (palpable node ~50% inflammatory)",
+   "asked": [
+    172,
+    173
+   ]
+  },
+  "P81": {
+   "pages": [
+    85,
+    86,
+    87,
+    "s25"
+   ],
+   "level": "M",
+   "desc": "primary tx: circumcision / partial penectomy (free margin) / total penectomy + perineal urethrostomy",
+   "asked": [
+    174,
+    175
+   ]
+  },
+  "P82": {
+   "pages": [
+    88,
+    "s25"
+   ],
+   "level": "M",
+   "desc": "inguinal LND · palpable node → ปัจจุบัน biopsy/ILND ไม่ต้องรอ antibiotic (ชีทเก่า) · LN+ → pelvic LND · fixed/bulky → chemo ก่อน · เลาะรอบ saphenofemoral junction",
+   "asked": [
+    176,
+    177,
+    178
+   ]
+  },
+  "P83": {
+   "pages": [
+    "s25"
+   ],
+   "level": "m",
+   "desc": "DDx penile lesion: condyloma, Buschke-Lowenstein, leukoplakia, erythroplasia of Queyrat/Bowen (CIS), BXO",
+   "asked": [
+    179
+   ]
+  },
+  "P84": {
+   "pages": [
+    "s14"
+   ],
+   "level": "M",
+   "desc": "BPH: hyperplasia gland + stroma ใน transition zone รอบ urethra · LUTS voiding/storage · AUR · chronic retention overflow",
+   "asked": [
+    180,
+    181
+   ]
+  },
+  "P85": {
+   "pages": [
+    "s15"
+   ],
+   "level": "M",
+   "desc": "BPH complications (UTI, bladder stone, hematuria, renal failure) · eval: DRE, IPSS, uroflow, PSA, TRUS, urodynamics · ต่อมโตไม่มีอาการ ≠ indication ผ่าตัด",
+   "asked": [
+    182,
+    183
+   ]
+  },
+  "P86": {
+   "pages": [
+    "s16"
+   ],
+   "level": "M",
+   "desc": "BPH ยา: α-blocker (relax smooth muscle, ไม่ลดขนาด, hypotension) · 5ARI finasteride ยับยั้ง T → DHT (ชีทเขียนกลับด้าน) ต่อมเล็กลง ใช้ ~6 เดือน",
+   "asked": [
+    184,
+    185,
+    186
+   ]
+  },
+  "P87": {
+   "pages": [
+    "s16",
+    "s17",
+    "s18"
+   ],
+   "level": "M",
+   "desc": "BPH surgery: TURP gold standard (เอาเนื้อในออกเหลือเปลือก) · indications: refractory AUR, chronic retention + uremia, complications · post-obstructive diuresis",
+   "asked": [
+    187,
+    188
+   ]
+  },
+  "P88": {
+   "pages": [
+    "s17"
+   ],
+   "level": "m",
+   "desc": "TURP complications: bleeding, extravasation, epididymitis, incontinence, retention ซ้ำ, urethral stricture/bladder neck contracture",
+   "asked": [
+    189
+   ]
+  },
+  "P89": {
+   "pages": [
+    "s16",
+    "s17"
+   ],
+   "level": "m",
+   "desc": "watchful waiting (อาการน้อย) · stent/คาสายถาวรเมื่อผ่าตัดไม่ได้",
+   "asked": [
+    190
+   ]
+  },
+  "P90": {
+   "pages": [
+    "s19"
+   ],
+   "level": "M",
+   "desc": "CA prostate: adenocarcinoma peripheral zone · DRE hard nodule · Gleason (2 patterns รวม) · bone mets (spine)",
+   "asked": [
+    191,
+    192
+   ]
+  },
+  "P91": {
+   "pages": [
+    "s20"
+   ],
+   "level": "M",
+   "desc": "PSA organ-specific ไม่ cancer-specific (↑ BPH prostatitis) · DRE + PSA ดีกว่าเดี่ยว · ยืนยันด้วย biopsy (TRUS/MRI-guided)",
+   "asked": [
+    193,
+    194,
+    195
+   ]
+  },
+  "P92": {
+   "pages": [
+    "s20"
+   ],
+   "level": "m",
+   "desc": "bone scan/CT/MRI ใช้ staging หลังทราบ dx · cystoscopy แยกจาก BPH ไม่ได้",
+   "asked": [
+    196
+   ]
+  },
+  "P93": {
+   "pages": [
+    "s21",
+    "s22"
+   ],
+   "level": "M",
+   "desc": "localized: radical prostatectomy (incontinence, ED) / RT (EBRT, brachytherapy) · advanced: ADT (orchiectomy, LHRH agonist, antiandrogen) ตอบสนอง ~80%",
+   "asked": [
+    197,
+    198
+   ]
+  },
+  "P94": {
+   "pages": [
+    "s21"
+   ],
+   "level": "m",
+   "desc": "LHRH agonist → testosterone flare → ให้ antiandrogen ร่วม ~1 สัปดาห์ · cord compression ฉุกเฉิน",
+   "asked": [
+    199
+   ]
+  },
+  "P95": {
+   "pages": [
+    "s23"
+   ],
+   "level": "m",
+   "desc": "urethral CA: rare ส่วนใหญ่ SCC · bulbomembranous · distal → inguinal LN, proximal → pelvic LN · ห้ามเปิด biopsy · distal prognosis ดีกว่า",
+   "asked": [
+    200
+   ]
+  }
+ },
+ "qs": {
+  "1": {
+   "pt": [
+    "P1"
+   ],
+   "pages": [
+    3,
+    "s3"
+   ],
+   "ans": "B",
+   "trick": false,
+   "short": false,
+   "angle": "ชาย DM ไข้สูงมาก่อน WBC ในปัสสาวะ CT พบก้อนไต → ถามว่าต้องคิดถึง inflammatory mass (renal abscess) ก่อน tumor",
+   "tags": [
+    "Uro"
+   ]
+  },
+  "2": {
+   "pt": [
+    "P1"
+   ],
+   "pages": [
+    3
+   ],
+   "ans": "A",
+   "trick": false,
+   "short": false,
+   "angle": "ก้อนไตพบโดยบังเอิญ → ถามขั้นแรกของการ characterize = แยก cystic vs solid (US/CT) ก่อนคิดเรื่องรักษา",
+   "tags": [
+    "Uro"
+   ]
+  },
+  "3": {
+   "pt": [
+    "P2"
+   ],
+   "pages": [
+    4
+   ],
+   "ans": "A",
+   "trick": false,
+   "short": true,
+   "angle": "ผู้สูงอายุ US ตรวจสุขภาพพบก้อนไตไม่มีอาการ → ถามรอยโรคที่พบบ่อยที่สุด (simple cyst)",
+   "tags": [
+    "Uro"
+   ]
+  },
+  "4": {
+   "pt": [
+    "P2"
+   ],
+   "pages": [
+    4
+   ],
+   "ans": "D",
+   "trick": false,
+   "short": false,
+   "angle": "ผู้ป่วยถุงน้ำไตหลายอันสองข้าง + ญาติฟอกไต → ถาม familial ADPKD และธรรมชาติ → ESRD ต่างจาก sporadic (ปัจจัยเสี่ยง sporadic)",
+   "tags": [
+    "Uro"
+   ]
+  },
+  "5": {
+   "pt": [
+    "P3"
+   ],
+   "pages": [
+    5
+   ],
+   "ans": "D",
+   "trick": false,
+   "short": true,
+   "angle": "ติดตาม simple cyst 3 ปี ขนาดเพิ่มเล็กน้อย → ถามธรรมชาติ (โตช้า ~1.9 mm/ปี ช้าลงตามอายุ) จึงไม่ต้องรักษา",
+   "tags": [
+    "Uro"
+   ]
+  },
+  "6": {
+   "pt": [
+    "P4"
+   ],
+   "pages": [
+    6
+   ],
+   "ans": "E",
+   "trick": false,
+   "short": false,
+   "angle": "ซีสต์ไตขนาดใหญ่ + ปวดสีข้าง + hydronephrosis → ถามกลไกปวด (capsule distension / caliceal-pelvic obstruction)",
+   "tags": [
+    "Uro"
+   ]
+  },
+  "7": {
+   "pt": [
+    "P4"
+   ],
+   "pages": [
+    6
+   ],
+   "ans": "D",
+   "trick": false,
+   "short": true,
+   "angle": "ผู้ป่วยรู้ว่ามี renal cyst แล้วมี hematuria ใหม่ → ถามว่าต้องคิดถึงอะไร (malignancy/ invade collecting system)",
+   "tags": [
+    "Uro"
+   ]
+  },
+  "8": {
+   "pt": [
+    "P5"
+   ],
+   "pages": [
+    7,
+    8
+   ],
+   "ans": "D",
+   "trick": false,
+   "short": false,
+   "angle": "CT: cyst ผนังบาง septa บาง 2 เส้น ไม่มี nodule → จัด Bosniak class ใด (II) และ imaging ที่ใช้จัด (CT/MRI)",
+   "tags": [
+    "Uro"
+   ]
+  },
+  "9": {
+   "pt": [
+    "P5"
+   ],
+   "pages": [
+    8
+   ],
+   "ans": "C",
+   "trick": false,
+   "short": false,
+   "angle": "CT: cyst ผนัง enhance หนา 4–5 mm ไม่มี nodule → class III",
+   "tags": [
+    "Uro"
+   ]
+  },
+  "10": {
+   "pt": [
+    "P5"
+   ],
+   "pages": [
+    8
+   ],
+   "ans": "C",
+   "trick": true,
+   "short": true,
+   "angle": "cyst มี septa บางเรียบ ≥4 เส้น ไม่หนา → IIF ไม่ใช่ III (ข้อมูลล่อจำนวน septa)",
+   "tags": [
+    "Uro"
+   ]
+  },
+  "11": {
+   "pt": [
+    "P6"
+   ],
+   "pages": [
+    9
+   ],
+   "ans": "E",
+   "trick": false,
+   "short": false,
+   "angle": "รายงาน Bosniak IIF → ถามแผน follow-up imaging (6, 12 เดือน แล้วรายปีรวม 5 ปี)",
+   "tags": [
+    "Uro"
+   ]
+  },
+  "12": {
+   "pt": [
+    "P6"
+   ],
+   "pages": [
+    8,
+    9
+   ],
+   "ans": "C",
+   "trick": false,
+   "short": false,
+   "angle": "Bosniak III ในผู้ป่วยแข็งแรง → โอกาสมะเร็ง ~50:50 → ส่งปรึกษา urology/รักษาเหมือนมะเร็ง",
+   "tags": [
+    "Uro"
+   ]
+  },
+  "13": {
+   "pt": [
+    "P6"
+   ],
+   "pages": [
+    9
+   ],
+   "ans": "D",
+   "trick": false,
+   "short": false,
+   "angle": "Bosniak II พบโดยบังเอิญ → ถามสิ่งที่ควรทำ (no follow-up) เทียบตัวเลือก f/u/biopsy",
+   "tags": [
+    "Uro"
+   ]
+  },
+  "14": {
+   "pt": [
+    "P7"
+   ],
+   "pages": [
+    10
+   ],
+   "ans": "C",
+   "trick": false,
+   "short": false,
+   "angle": "US: ก้อน anechoic ขอบเรียบคมในไต → simple cyst ความเสี่ยงมะเร็ง ~0% → ถาม next step",
+   "tags": [
+    "Uro"
+   ]
+  },
+  "15": {
+   "pt": [
+    "P7"
+   ],
+   "pages": [
+    10
+   ],
+   "ans": "B",
+   "trick": false,
+   "short": true,
+   "angle": "CT: ก้อนไต 10 HU ผนังบางไม่ enhance ไม่มี septa/calcification → ถามลักษณะ/ชนิดของ fluid ที่เข้ากับ Bosniak I",
+   "tags": [
+    "Uro"
+   ]
+  },
+  "16": {
+   "pt": [
+    "P8"
+   ],
+   "pages": [
+    11
+   ],
+   "ans": "E",
+   "trick": false,
+   "short": false,
+   "angle": "ซีสต์ไตใหญ่ปวดเรื้อรัง → ทางเลือกที่ recurrence ต่ำสุด = laparoscopic unroofing",
+   "tags": [
+    "Uro"
+   ]
+  },
+  "17": {
+   "pt": [
+    "P8"
+   ],
+   "pages": [
+    11
+   ],
+   "ans": "D",
+   "trick": false,
+   "short": true,
+   "angle": "เคยเจาะดูด (aspiration) แล้วอาการกลับมา → ถามเหตุผล (recur สูง) และทางเลือกเสริม (sclerosing agent)",
+   "tags": [
+    "Uro"
+   ]
+  },
+  "18": {
+   "pt": [
+    "P9"
+   ],
+   "pages": [
+    12
+   ],
+   "ans": "A",
+   "trick": false,
+   "short": false,
+   "angle": "CT: cystic mass มี solid component enhance → ถาม class/โอกาสมะเร็ง (IV, 75–90%)",
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  "19": {
+   "pt": [
+    "P9"
+   ],
+   "pages": [
+    12
+   ],
+   "ans": "D",
+   "trick": false,
+   "short": false,
+   "angle": "Bosniak IV ในผู้ป่วย fit → ถาม management (surgical excision) เทียบ aspiration/surveillance",
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  "20": {
+   "pt": [
+    "P10"
+   ],
+   "pages": [
+    13
+   ],
+   "ans": "A",
+   "trick": false,
+   "short": true,
+   "angle": "ผลพยาธิ: หลอดเลือดผนังหนา + smooth muscle + adipocyte → ถามชื่อรอยโรค (AML, benign)",
+   "tags": [
+    "Uro"
+   ]
+  },
+  "21": {
+   "pt": [
+    "P11"
+   ],
+   "pages": [
+    14
+   ],
+   "ans": "E",
+   "trick": false,
+   "short": false,
+   "angle": "หญิงวัยกลางคน US พบก้อนไต hyperechoic (สว่าง) → ถามว่าเข้ากับรอยโรคใด",
+   "tags": [
+    "Uro"
+   ]
+  },
+  "22": {
+   "pt": [
+    "P11"
+   ],
+   "pages": [
+    14,
+    "s4"
+   ],
+   "ans": "B",
+   "trick": false,
+   "short": false,
+   "angle": "CT ก้อนไตมีบริเวณ −40 HU → ถามองค์ประกอบที่ชี้ AML (macroscopic fat) และ RCC ไม่มี",
+   "tags": [
+    "Uro"
+   ]
+  },
+  "23": {
+   "pt": [
+    "P11"
+   ],
+   "pages": [
+    14
+   ],
+   "ans": "E",
+   "trick": false,
+   "short": false,
+   "angle": "ก้อนไต solid: ถาม imaging finding ที่แยก AML จาก RCC ได้ (fat บน CT ไม่ใช่ enhancement/ขนาด)",
+   "tags": [
+    "Uro"
+   ]
+  },
+  "24": {
+   "pt": [
+    "P12"
+   ],
+   "pages": [
+    15
+   ],
+   "ans": "C",
+   "trick": false,
+   "short": true,
+   "angle": "AML 2.5 cm ไม่มีอาการ → ถาม management (follow-up, <4 cm)",
+   "tags": [
+    "Uro"
+   ]
+  },
+  "25": {
+   "pt": [
+    "P12"
+   ],
+   "pages": [
+    15
+   ],
+   "ans": "C",
+   "trick": false,
+   "short": true,
+   "angle": "AML 6 cm มีอาการปวด → elective treatment (selective angioembolization/partial nephrectomy)",
+   "tags": [
+    "Uro"
+   ]
+  },
+  "26": {
+   "pt": [
+    "P12"
+   ],
+   "pages": [
+    15
+   ],
+   "ans": "E",
+   "trick": false,
+   "short": false,
+   "angle": "AML มาด้วยปวดสีข้างเฉียบพลัน + ช็อก (retroperitoneal hemorrhage) → ถามการรักษาเร่งด่วน (angioembolization)",
+   "tags": [
+    "Uro"
+   ]
+  },
+  "27": {
+   "pt": [
+    "P13"
+   ],
+   "pages": [
+    16
+   ],
+   "ans": "C",
+   "trick": false,
+   "short": false,
+   "angle": "CT ก้อนไต enhance มี central scar → ถามว่ายืนยันวินิจฉัยด้วยอะไร (pathology)",
+   "tags": [
+    "Uro"
+   ]
+  },
+  "28": {
+   "pt": [
+    "P13"
+   ],
+   "pages": [
+    16
+   ],
+   "ans": "B",
+   "trick": true,
+   "short": false,
+   "angle": "ก้อนไตมี central stellate scar ผู้ป่วยอยากเลี่ยงผ่าตัด → ข้อใดถูก: imaging แยกจาก RCC ไม่ได้ (ล่อ: central scar = benign แน่นอน)",
+   "tags": [
+    "Uro"
+   ]
+  },
+  "29": {
+   "pt": [
+    "P14"
+   ],
+   "pages": [
+    18,
+    "s2"
+   ],
+   "ans": "A",
+   "trick": false,
+   "short": false,
+   "angle": "ก้อน RCC เล็กพบโดยบังเอิญ → ถามต้นกำเนิดเซลล์ (adenocarcinoma จาก renal tubular epithelium)",
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  "30": {
+   "pt": [
+    "P14"
+   ],
+   "pages": [
+    18
+   ],
+   "ans": "E",
+   "trick": false,
+   "short": true,
+   "angle": "ถามข้อเท็จจริง RCC: most lethal of common urologic cancers / incidental small tumor เพิ่มขึ้น → ตัดหมดระยะแรกโอกาสหายสูง",
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  "31": {
+   "pt": [
+    "P15"
+   ],
+   "pages": [
+    19
+   ],
+   "ans": "E",
+   "trick": false,
+   "short": true,
+   "angle": "ชาย 58 สูบบุหรี่ 40 pack-yr อ้วน HT มี RCC → ถามปัจจัยเสี่ยงที่สัมพันธ์ dose (smoking)",
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  "32": {
+   "pt": [
+    "P15"
+   ],
+   "pages": [
+    19
+   ],
+   "ans": "A",
+   "trick": false,
+   "short": false,
+   "angle": "ชาย 28 ปี RCC สองข้างหลายก้อน + cerebellar hemangioblastoma → VHL → subtype clear cell / ลักษณะชี้ hereditary",
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  "33": {
+   "pt": [
+    "P16"
+   ],
+   "pages": [
+    20
+   ],
+   "ans": "E",
+   "trick": false,
+   "short": false,
+   "angle": "ผลชิ้นเนื้อ RCC ทั่วไป → ถาม subtype ที่พบบ่อยที่สุด (clear cell)",
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  "34": {
+   "pt": [
+    "P16"
+   ],
+   "pages": [
+    20
+   ],
+   "ans": "B",
+   "trick": true,
+   "short": false,
+   "angle": "ถามลำดับความถี่: papillary อันดับ 2 > chromophobe > collecting duct (ล่อ chromophobe อันดับ 2)",
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  "35": {
+   "pt": [
+    "P17"
+   ],
+   "pages": [
+    21,
+    "s2"
+   ],
+   "ans": "A",
+   "trick": false,
+   "short": true,
+   "angle": "gross ก้อนสีเหลืองทอง เลือดออก/เนื้อตาย + histo cytoplasm ใส → subtype และลักษณะ (hypervascular, aggressive)",
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  "36": {
+   "pt": [
+    "P17"
+   ],
+   "pages": [
+    21
+   ],
+   "ans": "A",
+   "trick": false,
+   "short": false,
+   "angle": "metastatic clear cell RCC → ถามว่าตอบสนองต่อการรักษากลุ่มใด (immunotherapy/targeted ไม่ใช่ chemo)",
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  "37": {
+   "pt": [
+    "P18"
+   ],
+   "pages": [
+    22
+   ],
+   "ans": "C",
+   "trick": false,
+   "short": false,
+   "angle": "ผู้ป่วย HD 10 ปี acquired cystic kidney disease พบก้อนไต → subtype RCC ที่สัมพันธ์ (papillary) และเหตุผลต้อง screening",
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  "38": {
+   "pt": [
+    "P18"
+   ],
+   "pages": [
+    22
+   ],
+   "ans": "A",
+   "trick": false,
+   "short": false,
+   "angle": "CT: ก้อนไต enhance น้อย (hypovascular) หลายก้อนสองข้าง → subtype ที่เข้ากับ",
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  "39": {
+   "pt": [
+    "P19"
+   ],
+   "pages": [
+    23
+   ],
+   "ans": "D",
+   "trick": false,
+   "short": true,
+   "angle": "histo: เซลล์ขอบชัดแบบ plant cell + perinuclear halo → subtype และ prognosis (ดี)",
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  "40": {
+   "pt": [
+    "P20"
+   ],
+   "pages": [
+    24,
+    "s3"
+   ],
+   "ans": "A",
+   "trick": false,
+   "short": false,
+   "angle": "RCC ปัจจุบันส่วนใหญ่ตรวจพบด้วยวิธีใด → incidental imaging ไม่มีอาการ",
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  "41": {
+   "pt": [
+    "P20"
+   ],
+   "pages": [
+    24,
+    "s3"
+   ],
+   "ans": "D",
+   "trick": true,
+   "short": true,
+   "angle": "ผู้ป่วยมี flank pain + gross hematuria + คลำก้อนได้ → ความหมายของ triad (advanced, พบน้อย ~10%; ล่อ 67% ตามชีท)",
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  "42": {
+   "pt": [
+    "P20"
+   ],
+   "pages": [
+    24,
+    "s2"
+   ],
+   "ans": "B",
+   "trick": false,
+   "short": false,
+   "angle": "ผู้ป่วยไอเรื้อรัง/ปวดกระดูก พบก้อนไต → presentation จาก metastasis",
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  "43": {
+   "pt": [
+    "P21"
+   ],
+   "pages": [
+    25
+   ],
+   "ans": "A",
+   "trick": false,
+   "short": false,
+   "angle": "RCC + Ca สูง ไม่มี bone met → กลไก (PTH-related peptide)",
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  "44": {
+   "pt": [
+    "P21"
+   ],
+   "pages": [
+    25
+   ],
+   "ans": "E",
+   "trick": false,
+   "short": true,
+   "angle": "RCC + HT เกิดใหม่ → กลไกที่เป็นไปได้ (renin ↑/ AV fistula/ compression renal artery)",
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  "45": {
+   "pt": [
+    "P22"
+   ],
+   "pages": [
+    26,
+    "s3"
+   ],
+   "ans": "A",
+   "trick": false,
+   "short": false,
+   "angle": "RCC + Hct 58% → กลไก (erythropoietin ↑)",
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  "46": {
+   "pt": [
+    "P22"
+   ],
+   "pages": [
+    26
+   ],
+   "ans": "E",
+   "trick": false,
+   "short": false,
+   "angle": "RCC + ALP สูง albumin ต่ำ ตับโต แต่ไม่มี liver met → Stauffer syndrome ไม่ใช่ข้อห้ามผ่าตัด",
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  "47": {
+   "pt": [
+    "P23"
+   ],
+   "pages": [
+    27,
+    "s3"
+   ],
+   "ans": "B",
+   "trick": false,
+   "short": true,
+   "angle": "ชาย left varicocele เกิดใหม่ไม่ยุบเมื่อนอน + ก้อนไตซ้าย → tumor thrombus ใน renal vein",
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  "48": {
+   "pt": [
+    "P23"
+   ],
+   "pages": [
+    27,
+    "s2"
+   ],
+   "ans": "E",
+   "trick": false,
+   "short": false,
+   "angle": "RCC + bilateral leg edema → IVC obstruction จาก tumor thrombus; imaging ประเมิน (CT/MRI)",
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  "49": {
+   "pt": [
+    "P23"
+   ],
+   "pages": [
+    27,
+    "s2"
+   ],
+   "ans": "D",
+   "trick": false,
+   "short": true,
+   "angle": "RCC มี IVC thrombus → ภาวะแทรกซ้อนที่อันตรายก่อน/ระหว่างผ่าตัด (PE) และหลัก early vascular control",
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  "50": {
+   "pt": [
+    "P24"
+   ],
+   "pages": [
+    28,
+    29
+   ],
+   "ans": "D",
+   "trick": false,
+   "short": false,
+   "angle": "ก้อนไต 35 HU ก่อนฉีด → 75 HU หลังฉีด → ตีความ (enhance >15 HU = RCC จนกว่าพิสูจน์)",
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  "51": {
+   "pt": [
+    "P24"
+   ],
+   "pages": [
+    28,
+    "s3"
+   ],
+   "ans": "B",
+   "trick": false,
+   "short": false,
+   "angle": "US พบก้อนไต solid → investigation ที่สำคัญที่สุดถัดไป (CT with contrast; MRI ถ้าแพ้)",
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  "52": {
+   "pt": [
+    "P24"
+   ],
+   "pages": [
+    28,
+    29
+   ],
+   "ans": "B",
+   "trick": true,
+   "short": false,
+   "angle": "ก้อนไต enhance แต่มีบริเวณ −30 HU → ไม่ใช่ RCC (ข้อยกเว้นกฎ 15 HU = fat → AML)",
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  "53": {
+   "pt": [
+    "P25"
+   ],
+   "pages": [
+    30,
+    "s3"
+   ],
+   "ans": "E",
+   "trick": false,
+   "short": false,
+   "angle": "ก้อนไต enhance 5 cm ผู้ป่วย fit → ถามว่าต้อง biopsy ก่อนผ่าตัดหรือไม่ (ไม่ต้อง, ไม่ routine)",
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  "54": {
+   "pt": [
+    "P25"
+   ],
+   "pages": [
+    30
+   ],
+   "ans": "C",
+   "trick": false,
+   "short": true,
+   "angle": "ข้อบ่งชี้ biopsy: ไข้สูงมาก่อน/ complex lesion สงสัย infected cyst, lymphoma หรือ advanced RCC ก่อนให้ systemic therapy → เลือกสถานการณ์ที่ควร biopsy",
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  "55": {
+   "pt": [
+    "P26"
+   ],
+   "pages": [
+    31
+   ],
+   "ans": "A",
+   "trick": false,
+   "short": false,
+   "angle": "RCC localized → การรักษาหลักเพื่อหายขาด (surgery, free margin)",
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  "56": {
+   "pt": [
+    "P26"
+   ],
+   "pages": [
+    31
+   ],
+   "ans": "A",
+   "trick": false,
+   "short": false,
+   "angle": "ผู้ป่วย CKD/ไตข้างเดียวมี RCC → ปัจจัยที่ใช้เลือก radical vs partial (renal function)",
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  "57": {
+   "pt": [
+    "P27"
+   ],
+   "pages": [
+    32
+   ],
+   "ans": "B",
+   "trick": false,
+   "short": true,
+   "angle": "RCC 9 cm จำกัดในไต → gold standard (radical nephrectomy)",
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  "58": {
+   "pt": [
+    "P27"
+   ],
+   "pages": [
+    32,
+    "s4"
+   ],
+   "ans": "B",
+   "trick": false,
+   "short": true,
+   "angle": "ถามสิ่งที่เอาออกใน radical nephrectomy (ไต + perirenal fat + Gerota's fascia en bloc ± adrenal ± LN)",
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  "59": {
+   "pt": [
+    "P27"
+   ],
+   "pages": [
+    32,
+    "s4"
+   ],
+   "ans": "C",
+   "trick": true,
+   "short": false,
+   "angle": "ขั้นตอนใดถูกใน radical nephrectomy: early vascular control (ล่อ: ต้องตัด ureter ทั้งเส้น + bladder cuff แบบ UTUC)",
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  "60": {
+   "pt": [
+    "P28"
+   ],
+   "pages": [
+    33
+   ],
+   "ans": "D",
+   "trick": false,
+   "short": false,
+   "angle": "RCC 3 cm (T1a) ผู้ป่วย fit → standard (partial nephrectomy)",
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  "61": {
+   "pt": [
+    "P28"
+   ],
+   "pages": [
+    33
+   ],
+   "ans": "E",
+   "trick": false,
+   "short": false,
+   "angle": "ชาย 82 ปี CHF ก้อน 2.5 cm exophytic ไกล collecting system → thermal ablation",
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  "62": {
+   "pt": [
+    "P28"
+   ],
+   "pages": [
+    33,
+    "s4"
+   ],
+   "ans": "C",
+   "trick": false,
+   "short": true,
+   "angle": "RCC ในไตข้างเดียว/เป็นสองข้าง → แนวทาง nephron-sparing",
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  "63": {
+   "pt": [
+    "P29"
+   ],
+   "pages": [
+    34
+   ],
+   "ans": "A",
+   "trick": false,
+   "short": false,
+   "angle": "ชาย 88 ปี comorbid สูง ก้อนไต 2 cm → active surveillance",
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  "64": {
+   "pt": [
+    "P29"
+   ],
+   "pages": [
+    34
+   ],
+   "ans": "E",
+   "trick": false,
+   "short": false,
+   "angle": "ระหว่าง active surveillance → เกณฑ์เริ่มรักษา (tumor progression/โตเร็ว)",
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  "65": {
+   "pt": [
+    "P30"
+   ],
+   "pages": [
+    35
+   ],
+   "ans": "B",
+   "trick": false,
+   "short": true,
+   "angle": "RCC + lung mets performance ดี primary ตัดได้ → บทบาท cytoreductive nephrectomy ร่วม systemic",
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  "66": {
+   "pt": [
+    "P30"
+   ],
+   "pages": [
+    35,
+    "s4"
+   ],
+   "ans": "C",
+   "trick": true,
+   "short": false,
+   "angle": "metastatic clear cell RCC → systemic ที่เหมาะ (IO ± TKI) (ล่อ: conventional chemo/hormone/BCG ตามชีทเก่า)",
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  "67": {
+   "pt": [
+    "P31"
+   ],
+   "pages": [
+    36,
+    37
+   ],
+   "ans": "D",
+   "trick": false,
+   "short": false,
+   "angle": "ภาพ CT ก้อนไตขวาขนาดใหญ่ดันลำไส้ + ท้อง/สีข้างโป่งคลำก้อนได้ → dx และการผ่าตัด (radical nephrectomy)",
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  "68": {
+   "pt": [
+    "P32"
+   ],
+   "pages": [
+    38
+   ],
+   "ans": "B",
+   "trick": false,
+   "short": true,
+   "angle": "RCC + ปวดสะโพก CT iliac bone ถูกทำลายเป็นรู → ชนิด bone met (osteolytic) และการดูแล (palliative RT)",
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  "69": {
+   "pt": [
+    "P33"
+   ],
+   "pages": [
+    "s4"
+   ],
+   "ans": "D",
+   "trick": true,
+   "short": false,
+   "angle": "RCC 6 cm ลาม perinephric fat ภายใน Gerota's → stage TNM (T3a) (ล่อ: Robson stage II)",
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  "70": {
+   "pt": [
+    "P34"
+   ],
+   "pages": [
+    "s5"
+   ],
+   "ans": "C",
+   "trick": false,
+   "short": false,
+   "angle": "ปัจจัยพยากรณ์โรค RCC → LN metastasis พยากรณ์แย่ / stage I อัตรารอดสูง",
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  "71": {
+   "pt": [
+    "P35"
+   ],
+   "pages": [
+    "s5"
+   ],
+   "ans": "A",
+   "trick": false,
+   "short": false,
+   "angle": "เด็ก 3 ปี แม่คลำก้อนท้องขณะอาบน้ำ เด็กดูปกติ ก้อนเรียบไม่ข้าม midline → dx (Wilms)",
+   "tags": [
+    "Uro",
+    "Pediatric surgery",
+    "Onco"
+   ]
+  },
+  "72": {
+   "pt": [
+    "P35"
+   ],
+   "pages": [
+    "s5"
+   ],
+   "ans": "A",
+   "trick": false,
+   "short": true,
+   "angle": "เด็ก 2 ปี ก้อนท้อง → ลักษณะที่แยก Wilms จาก neuroblastoma",
+   "tags": [
+    "Uro",
+    "Pediatric surgery",
+    "Onco"
+   ]
+  },
+  "73": {
+   "pt": [
+    "P36"
+   ],
+   "pages": [
+    "s5"
+   ],
+   "ans": "E",
+   "trick": false,
+   "short": false,
+   "angle": "เด็กก้อนท้อง → imaging แรก (US) แยก hydronephrosis/cyst/solid แล้ว CT",
+   "tags": [
+    "Uro",
+    "Pediatric surgery",
+    "Onco"
+   ]
+  },
+  "74": {
+   "pt": [
+    "P36"
+   ],
+   "pages": [
+    "s5"
+   ],
+   "ans": "D",
+   "trick": true,
+   "short": false,
+   "angle": "เด็กสงสัย Wilms resectable → ข้อใดไม่ควรทำ: percutaneous biopsy ก่อนผ่าตัด (upstage/spill)",
+   "tags": [
+    "Uro",
+    "Pediatric surgery",
+    "Onco"
+   ]
+  },
+  "75": {
+   "pt": [
+    "P37"
+   ],
+   "pages": [
+    "s6"
+   ],
+   "ans": "D",
+   "trick": false,
+   "short": true,
+   "angle": "หลัง nephrectomy Wilms → chemo ที่ใช้ (vincristine + actinomycin D ± doxorubicin)",
+   "tags": [
+    "Uro",
+    "Pediatric surgery",
+    "Onco"
+   ]
+  },
+  "76": {
+   "pt": [
+    "P37"
+   ],
+   "pages": [
+    "s6"
+   ],
+   "ans": "A",
+   "trick": false,
+   "short": false,
+   "angle": "หลักผ่าตัด Wilms: ผูก vessel ก่อน ระวัง tumor spill ตรวจไตอีกข้าง + LN sampling / prognosis ดีมาก",
+   "tags": [
+    "Uro",
+    "Pediatric surgery",
+    "Onco"
+   ]
+  },
+  "77": {
+   "pt": [
+    "P38"
+   ],
+   "pages": [
+    "s6"
+   ],
+   "ans": "B",
+   "trick": true,
+   "short": false,
+   "angle": "Wilms ที่แตกระหว่างผ่าตัด/เคย biopsy → stage ปัจจุบัน (III ไม่ใช่ II ตามชีท) · bilateral = V",
+   "tags": [
+    "Uro",
+    "Pediatric surgery",
+    "Onco"
+   ]
+  },
+  "78": {
+   "pt": [
+    "P39"
+   ],
+   "pages": [
+    40
+   ],
+   "ans": "B",
+   "trick": false,
+   "short": true,
+   "angle": "ถามตำแหน่ง urothelial CA ที่พบบ่อยสุด และใน ureter ส่วนใด (distal > mid > proximal)",
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  "79": {
+   "pt": [
+    "P39"
+   ],
+   "pages": [
+    40
+   ],
+   "ans": "C",
+   "trick": false,
+   "short": false,
+   "angle": "ผู้ป่วยเคยเป็น bladder UC → เหตุผลเสี่ยงที่ upper tract (urothelium ทั้งระบบสัมผัส carcinogen ในปัสสาวะ)",
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  "80": {
+   "pt": [
+    "P39"
+   ],
+   "pages": [
+    40
+   ],
+   "ans": "E",
+   "trick": false,
+   "short": true,
+   "angle": "ระหว่าง URS/ผ่าตัด UTUC → ทำไมต้องระวังไม่ให้ทะลุ (tumor seeding/implantation)",
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  "81": {
+   "pt": [
+    "P40"
+   ],
+   "pages": [
+    41,
+    "s6"
+   ],
+   "ans": "C",
+   "trick": false,
+   "short": false,
+   "angle": "ข้อเท็จจริง UTUC: สัดส่วน 5–10% ของ urothelial tumor, ผู้สูงอายุ ชาย > หญิง, ข้างเดียว",
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  "82": {
+   "pt": [
+    "P41"
+   ],
+   "pages": [
+    42,
+    "s6"
+   ],
+   "ans": "D",
+   "trick": false,
+   "short": true,
+   "angle": "ชาย 65 ทำงานย้อมสี สูบบุหรี่ hematuria ก้อนใน renal pelvis → ปัจจัยเสี่ยงสำคัญ",
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  "83": {
+   "pt": [
+    "P41"
+   ],
+   "pages": [
+    42
+   ],
+   "ans": "E",
+   "trick": false,
+   "short": false,
+   "angle": "ครอบครัวเป็น colorectal CA อายุน้อยหลายคน + UTUC → hereditary syndrome (Lynch)",
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  "84": {
+   "pt": [
+    "P42"
+   ],
+   "pages": [
+    43,
+    "s7"
+   ],
+   "ans": "E",
+   "trick": false,
+   "short": false,
+   "angle": "ชาย 70 painless gross hematuria → อาการที่พบบ่อยสุดของ UTUC",
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  "85": {
+   "pt": [
+    "P42"
+   ],
+   "pages": [
+    43
+   ],
+   "ans": "B",
+   "trick": false,
+   "short": true,
+   "angle": "UTUC + คลำก้อนท้อง/ปวดสีข้าง → กลไก (obstruction → hydronephrosis)",
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  "86": {
+   "pt": [
+    "P43"
+   ],
+   "pages": [
+    45,
+    "s7"
+   ],
+   "ans": "E",
+   "trick": false,
+   "short": false,
+   "angle": "IVP: radiolucent filling defect ใน renal pelvis, KUB ไม่เห็น calcification → dx ที่ต้องคิด (UTUC vs radiolucent stone)",
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  "87": {
+   "pt": [
+    "P43"
+   ],
+   "pages": [
+    44
+   ],
+   "ans": "D",
+   "trick": false,
+   "short": false,
+   "angle": "สงสัย UTUC → workup ที่ครอบคลุม urothelium ทั้งระบบ (CT urography + cystoscopy)",
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  "88": {
+   "pt": [
+    "P43"
+   ],
+   "pages": [
+    44
+   ],
+   "ans": "D",
+   "trick": false,
+   "short": false,
+   "angle": "ก่อนตัดสินใจ nephroureterectomy → ต้องประเมินอะไรเพิ่ม (contralateral kidney function)",
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  "89": {
+   "pt": [
+    "P44"
+   ],
+   "pages": [
+    46
+   ],
+   "ans": "C",
+   "trick": false,
+   "short": false,
+   "angle": "CT urography coronal พบ filling defect ใน ureter ซ้าย + hematuria → dx",
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  "90": {
+   "pt": [
+    "P45"
+   ],
+   "pages": [
+    47
+   ],
+   "ans": "A",
+   "trick": false,
+   "short": true,
+   "angle": "UTUC ก่อนผ่าตัด → investigation ที่ต้องทำเพิ่มเพื่อหา bladder tumor ร่วม (cystoscopy)",
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  "91": {
+   "pt": [
+    "P45"
+   ],
+   "pages": [
+    47,
+    "s7"
+   ],
+   "ans": "B",
+   "trick": false,
+   "short": false,
+   "angle": "หลัง RNU → follow-up สำคัญ (cystoscopy เป็นระยะ เพราะ bladder recurrence สูง)",
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  "92": {
+   "pt": [
+    "P46"
+   ],
+   "pages": [
+    48,
+    "s7"
+   ],
+   "ans": "A",
+   "trick": false,
+   "short": true,
+   "angle": "ยืนยัน dx UTUC → ureterorenoscopy + biopsy (± urine cytology)",
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  "93": {
+   "pt": [
+    "P46"
+   ],
+   "pages": [
+    48
+   ],
+   "ans": "D",
+   "trick": false,
+   "short": false,
+   "angle": "UTUC low-risk → บทบาทของ URS ในการรักษา (endoscopic tumor ablation)",
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  "94": {
+   "pt": [
+    "P47"
+   ],
+   "pages": [
+    49
+   ],
+   "ans": "A",
+   "trick": false,
+   "short": true,
+   "angle": "UTUC high grade renal pelvis ไตอีกข้างปกติ → gold standard (RNU + bladder cuff)",
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  "95": {
+   "pt": [
+    "P47"
+   ],
+   "pages": [
+    "s7",
+    "s8"
+   ],
+   "ans": "C",
+   "trick": true,
+   "short": false,
+   "angle": "ทำไมต้องเอา ureter ทั้งเส้น + bladder cuff → recurrence ใน ureteral stump (ล่อ: ตัด ureter สั้นเหมือน RCC)",
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  "96": {
+   "pt": [
+    "P47"
+   ],
+   "pages": [
+    50
+   ],
+   "ans": "C",
+   "trick": false,
+   "short": false,
+   "angle": "ภาพ specimen ไต + ureter ทั้งเส้น papillary tumor ใน pelvis → ชื่อการผ่าตัดและส่วนที่ต้องรวม",
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  "97": {
+   "pt": [
+    "P48"
+   ],
+   "pages": [
+    51,
+    52
+   ],
+   "ans": "D",
+   "trick": false,
+   "short": true,
+   "angle": "UTUC unifocal 1.5 cm low-grade biopsy cytology neg CT ไม่ invasive → kidney-sparing",
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  "98": {
+   "pt": [
+    "P48"
+   ],
+   "pages": [
+    52
+   ],
+   "ans": "A",
+   "trick": true,
+   "short": false,
+   "angle": "UTUC 1.5 cm low-grade แต่ multifocal → ไม่เข้า low risk (ต้องครบ 5 ข้อ)",
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  "99": {
+   "pt": [
+    "P48"
+   ],
+   "pages": [
+    51
+   ],
+   "ans": "A",
+   "trick": false,
+   "short": false,
+   "angle": "low-risk distal ureter UTUC → segmental ureterectomy + reimplant; ความเสี่ยงของ nephron-sparing (spillage)",
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  "100": {
+   "pt": [
+    "P49"
+   ],
+   "pages": [
+    "s8"
+   ],
+   "ans": "D",
+   "trick": false,
+   "short": true,
+   "angle": "เปรียบเทียบเส้นทางแพร่กระจาย RCC (venous/IVC) vs urothelial CA (ตามท่อ multifocal)",
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  "101": {
+   "pt": [
+    "P49"
+   ],
+   "pages": [
+    "s8",
+    "s2"
+   ],
+   "ans": "C",
+   "trick": false,
+   "short": false,
+   "angle": "ทำไม nephrectomy ของ RCC ไม่ต้องเอา ureter ทั้งเส้น แต่ UTUC ต้องเอา",
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  "102": {
+   "pt": [
+    "P50"
+   ],
+   "pages": [
+    54
+   ],
+   "ans": "A",
+   "trick": false,
+   "short": false,
+   "angle": "ชาย 72 gross hematuria สูบบุหรี่ → ปัจจัยเสี่ยงสำคัญที่สุด (smoking 2–6 เท่า)",
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  "103": {
+   "pt": [
+    "P50"
+   ],
+   "pages": [
+    54
+   ],
+   "ans": "B",
+   "trick": false,
+   "short": true,
+   "angle": "หญิงเคยฉายแสง CA cervix + เคยได้ cyclophosphamide → มะเร็งที่เสี่ยง (bladder)",
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  "104": {
+   "pt": [
+    "P50"
+   ],
+   "pages": [
+    54,
+    "s9"
+   ],
+   "ans": "C",
+   "trick": false,
+   "short": false,
+   "angle": "คนงานโรงงานยาง/สีย้อม aniline → bladder CA (aromatic amines)",
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  "105": {
+   "pt": [
+    "P51"
+   ],
+   "pages": [
+    55,
+    "s9"
+   ],
+   "ans": "A",
+   "trick": false,
+   "short": false,
+   "angle": "ผู้ป่วย paraplegic คาสายสวนเรื้อรัง/นิ่ว → ชนิดมะเร็งกระเพาะปัสสาวะที่สัมพันธ์ (SCC)",
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  "106": {
+   "pt": [
+    "P51"
+   ],
+   "pages": [
+    55,
+    "s9"
+   ],
+   "ans": "C",
+   "trick": false,
+   "short": false,
+   "angle": "ก้อนที่ dome bladder สัมพันธ์ urachal remnant → adenocarcinoma (ขณะที่ชนิดที่พบบ่อยสุดคือ UC)",
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  "107": {
+   "pt": [
+    "P52"
+   ],
+   "pages": [
+    56
+   ],
+   "ans": "B",
+   "trick": false,
+   "short": true,
+   "angle": "ชาย 68 painless gross hematuria มีลิ่มเลือด → dx ที่ต้องคิดก่อน",
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  "108": {
+   "pt": [
+    "P52"
+   ],
+   "pages": [
+    56,
+    "s10"
+   ],
+   "ans": "E",
+   "trick": false,
+   "short": false,
+   "angle": "frequency urgency dysuria เรื้อรัง UA/culture ไม่ติดเชื้อ ในผู้สูบบุหรี่ → bladder CIS",
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  "109": {
+   "pt": [
+    "P52"
+   ],
+   "pages": [
+    56,
+    "s10"
+   ],
+   "ans": "A",
+   "trick": false,
+   "short": false,
+   "angle": "bladder CA + Cr สูง + ขาบวม → กลไก (bilateral ureteral obstruction / pelvic LN)",
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  "110": {
+   "pt": [
+    "P53"
+   ],
+   "pages": [
+    57
+   ],
+   "ans": "E",
+   "trick": false,
+   "short": false,
+   "angle": "hematuria สงสัย bladder CA → workup ครบ (upper tract imaging + cystoscopy)",
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  "111": {
+   "pt": [
+    "P53"
+   ],
+   "pages": [
+    57,
+    "s10"
+   ],
+   "ans": "C",
+   "trick": true,
+   "short": true,
+   "angle": "ผู้สูบบุหรี่ gross hematuria IVP ปกติ → ยังต้อง cystoscopy (IVP ปกติไม่ตัดมะเร็ง)",
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  "112": {
+   "pt": [
+    "P53"
+   ],
+   "pages": [
+    58
+   ],
+   "ans": "C",
+   "trick": false,
+   "short": true,
+   "angle": "US พบ bladder mass 1.3 cm ติดผนัง → next step (cystoscopy + TURBT)",
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  "113": {
+   "pt": [
+    "P54"
+   ],
+   "pages": [
+    59,
+    "s9"
+   ],
+   "ans": "A",
+   "trick": false,
+   "short": false,
+   "angle": "cystoscopy พบก้อน papillary มีก้านเล็ก → แนวโน้ม (superficial, prognosis ดี)",
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  "114": {
+   "pt": [
+    "P54"
+   ],
+   "pages": [
+    60
+   ],
+   "ans": "B",
+   "trick": false,
+   "short": false,
+   "angle": "cystoscopy พบก้อน sessile solid ฐานกว้าง → แนวโน้ม muscle invasive",
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  "115": {
+   "pt": [
+    "P55"
+   ],
+   "pages": [
+    "s10"
+   ],
+   "ans": "E",
+   "trick": false,
+   "short": false,
+   "angle": "ผลชิ้นเนื้อ CIS (flat red patch) → ธรรมชาติโรค (aggressive แม้อยู่ใน mucosa)",
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  "116": {
+   "pt": [
+    "P55"
+   ],
+   "pages": [
+    "s10",
+    "s13"
+   ],
+   "ans": "B",
+   "trick": false,
+   "short": false,
+   "angle": "bladder CIS → การรักษาแรก (intravesical BCG) และเมื่อไม่ตอบสนอง (radical cystectomy)",
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  "117": {
+   "pt": [
+    "P56"
+   ],
+   "pages": [
+    61,
+    62
+   ],
+   "ans": "B",
+   "trick": false,
+   "short": true,
+   "angle": "TURBT ครั้งแรก → วัตถุประสงค์ (resect all visible + staging)",
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  "118": {
+   "pt": [
+    "P56"
+   ],
+   "pages": [
+    62
+   ],
+   "ans": "A",
+   "trick": true,
+   "short": true,
+   "angle": "pathology TURBT ไม่มี detrusor muscle → ประเมิน stage ไม่ได้ ต้อง re-TURBT (ล่อ: Ta จบ)",
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  "119": {
+   "pt": [
+    "P56"
+   ],
+   "pages": [
+    62
+   ],
+   "ans": "D",
+   "trick": false,
+   "short": false,
+   "angle": "TURBT เกิด bladder perforation → ความเสี่ยงสำคัญ (tumor seeding/implantation)",
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  "120": {
+   "pt": [
+    "P57"
+   ],
+   "pages": [
+    63,
+    "s11"
+   ],
+   "ans": "E",
+   "trick": false,
+   "short": false,
+   "angle": "pathology tumor invade lamina propria ไม่ถึง muscle → จัด T1 = NMIBC (ใช้ TNM ไม่ใช่ Jewett)",
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  "121": {
+   "pt": [
+    "P57"
+   ],
+   "pages": [
+    63
+   ],
+   "ans": "E",
+   "trick": false,
+   "short": false,
+   "angle": "NMIBC หลัง TURBT → ปัญหาหลัก (recurrence สูง + progression) → surveillance",
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  "122": {
+   "pt": [
+    "P57"
+   ],
+   "pages": [
+    63,
+    "s9"
+   ],
+   "ans": "A",
+   "trick": false,
+   "short": false,
+   "angle": "NMIBC ชนิดที่พบบ่อยสุด (Ta) / สัดส่วน NMIBC 70%",
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  "123": {
+   "pt": [
+    "P58"
+   ],
+   "pages": [
+    64
+   ],
+   "ans": "B",
+   "trick": false,
+   "short": true,
+   "angle": "NMIBC หลายก้อน ขนาดใหญ่ high grade หลัง TURBT → adjuvant (intravesical BCG)",
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  "124": {
+   "pt": [
+    "P58"
+   ],
+   "pages": [
+    64,
+    "s13"
+   ],
+   "ans": "E",
+   "trick": false,
+   "short": true,
+   "angle": "low-risk NMIBC → TURBT + single instillation chemo (mitomycin C/gemcitabine) + cystoscopy surveillance",
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  "125": {
+   "pt": [
+    "P59"
+   ],
+   "pages": [
+    65
+   ],
+   "ans": "D",
+   "trick": false,
+   "short": false,
+   "angle": "กลไก intravesical BCG (local immune response/cytokines)",
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  "126": {
+   "pt": [
+    "P59"
+   ],
+   "pages": [
+    65
+   ],
+   "ans": "B",
+   "trick": false,
+   "short": false,
+   "angle": "หลัง TURBT วางแผน BCG → เริ่มเมื่อไหร่/ตารางยา (รอแผลหาย ~2 สัปดาห์, weekly ×6)",
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  "127": {
+   "pt": [
+    "P59"
+   ],
+   "pages": [
+    65,
+    "s13"
+   ],
+   "ans": "D",
+   "trick": false,
+   "short": true,
+   "angle": "ข้อใดไม่ใช่วัตถุประสงค์ของ BCG (เทียบ prevent recurrence/delay progression/treat CIS)",
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  "128": {
+   "pt": [
+    "P60"
+   ],
+   "pages": [
+    66
+   ],
+   "ans": "C",
+   "trick": false,
+   "short": false,
+   "angle": "T2 MIBC ชาย fit → การรักษามาตรฐาน (radical cystectomy + bilateral PLND ± neoadjuvant cisplatin chemo)",
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  "129": {
+   "pt": [
+    "P60"
+   ],
+   "pages": [
+    66,
+    "s12"
+   ],
+   "ans": "C",
+   "trick": false,
+   "short": false,
+   "angle": "radical cystectomy ในชาย → อวัยวะที่เอาออก en bloc",
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  "130": {
+   "pt": [
+    "P60"
+   ],
+   "pages": [
+    66
+   ],
+   "ans": "B",
+   "trick": false,
+   "short": false,
+   "angle": "หญิง MIBC → อวัยวะที่เอาออก (uterus, adnexa, urethra, anterior vaginal wall)",
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  "131": {
+   "pt": [
+    "P61"
+   ],
+   "pages": [
+    67,
+    "s12"
+   ],
+   "ans": "A",
+   "trick": false,
+   "short": true,
+   "angle": "หลัง cystectomy ผู้ป่วยไม่อยากมีถุงหน้าท้อง → neobladder และวิธีปัสสาวะ (เบ่ง abdominal pressure)",
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  "132": {
+   "pt": [
+    "P61"
+   ],
+   "pages": [
+    67
+   ],
+   "ans": "A",
+   "trick": false,
+   "short": false,
+   "angle": "ileal conduit → ใช้ลำไส้ส่วนไหน ยาวเท่าไร ข้อดี (electrolyte imbalance น้อย)",
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  "133": {
+   "pt": [
+    "P61"
+   ],
+   "pages": [
+    67,
+    "s12"
+   ],
+   "ans": "C",
+   "trick": false,
+   "short": true,
+   "angle": "ผู้ป่วยมีมะเร็งลาม urethra/ไตเสื่อม → diversion ที่เลือก (conduit ไม่ใช่ neobladder)",
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  "134": {
+   "pt": [
+    "P62"
+   ],
+   "pages": [
+    "s12"
+   ],
+   "ans": "C",
+   "trick": true,
+   "short": false,
+   "angle": "bladder tumor ขนาดใหญ่ → ข้อใดไม่ควรทำ: open suprapubic cystotomy ตัดก้อน (seeding ที่แผล)",
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  "135": {
+   "pt": [
+    "P63"
+   ],
+   "pages": [
+    "s13"
+   ],
+   "ans": "D",
+   "trick": false,
+   "short": false,
+   "angle": "bladder UC แพร่กระจาย performance ดี → systemic regimen (cisplatin-based)",
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  "136": {
+   "pt": [
+    "P64"
+   ],
+   "pages": [
+    69,
+    "s26"
+   ],
+   "ans": "A",
+   "trick": false,
+   "short": false,
+   "angle": "ชาย 28 ปี ก้อนอัณฑะ → มะเร็ง solid ที่พบบ่อยในวัยนี้และธรรมชาติ (curable)",
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  "137": {
+   "pt": [
+    "P64"
+   ],
+   "pages": [
+    69
+   ],
+   "ans": "C",
+   "trick": false,
+   "short": false,
+   "angle": "testicular CA ระยะแพร่กระจาย → prognosis (ยังหายขาดได้สูงด้วย multimodality)",
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  "138": {
+   "pt": [
+    "P65"
+   ],
+   "pages": [
+    70
+   ],
+   "ans": "D",
+   "trick": false,
+   "short": true,
+   "angle": "ชายเคย orchiopexy ตอน 8 ขวบ → ความเสี่ยงมะเร็งหลังผ่าตัด (ลดแต่ไม่หาย) และประโยชน์ (ตรวจติดตามได้)",
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  "139": {
+   "pt": [
+    "P65"
+   ],
+   "pages": [
+    70,
+    "s26"
+   ],
+   "ans": "C",
+   "trick": true,
+   "short": true,
+   "angle": "cryptorchidism เพิ่มความเสี่ยงกี่เท่า (4–6; ล่อ 10–50 ตามชีทเก่า)",
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  "140": {
+   "pt": [
+    "P65"
+   ],
+   "pages": [
+    70
+   ],
+   "ans": "E",
+   "trick": false,
+   "short": false,
+   "angle": "ชายเคยเป็นมะเร็งอัณฑะข้างหนึ่ง/ biopsy พบ GCNIS → ปัจจัยเสี่ยงอีกข้าง",
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  "141": {
+   "pt": [
+    "P66"
+   ],
+   "pages": [
+    71
+   ],
+   "ans": "B",
+   "trick": false,
+   "short": false,
+   "angle": "ภาพแผนผังตำแหน่ง UDT → ระบุชนิด (abdominal/inguinal/prescrotal)",
+   "tags": [
+    "Uro",
+    "Pediatric surgery",
+    "Onco"
+   ]
+  },
+  "142": {
+   "pt": [
+    "P66"
+   ],
+   "pages": [
+    71
+   ],
+   "ans": "C",
+   "trick": false,
+   "short": false,
+   "angle": "ชาย 25 ปี intra-abdominal testis ข้างเดียว อีกข้างปกติ → management (orchiectomy)",
+   "tags": [
+    "Uro",
+    "Pediatric surgery",
+    "Onco"
+   ]
+  },
+  "143": {
+   "pt": [
+    "P67"
+   ],
+   "pages": [
+    72,
+    "s26"
+   ],
+   "ans": "C",
+   "trick": false,
+   "short": true,
+   "angle": "testicular GCT ชนิดเดียวที่พบบ่อยที่สุด (seminoma)",
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  "144": {
+   "pt": [
+    "P67"
+   ],
+   "pages": [
+    72
+   ],
+   "ans": "A",
+   "trick": false,
+   "short": false,
+   "angle": "ตัวเลือกใดเป็น non-germ cell tumor (Leydig/Sertoli, very rare)",
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  "145": {
+   "pt": [
+    "P68"
+   ],
+   "pages": [
+    73,
+    "s26"
+   ],
+   "ans": "D",
+   "trick": false,
+   "short": false,
+   "angle": "ชาย 30 คลำก้อนอัณฑะไม่เจ็บหลังถูกกระแทก → presentation ที่พบบ่อยสุดและสิ่งที่ต้องคิด",
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  "146": {
+   "pt": [
+    "P68"
+   ],
+   "pages": [
+    73
+   ],
+   "ans": "A",
+   "trick": false,
+   "short": false,
+   "angle": "ชาย 25 ปวดหลังส่วนล่าง + ก้อนเหนือไหปลาร้าซ้าย + ไอ → ต้นตอที่ต้องตรวจ (scrotum/testicular CA)",
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  "147": {
+   "pt": [
+    "P69"
+   ],
+   "pages": [
+    74
+   ],
+   "ans": "C",
+   "trick": false,
+   "short": true,
+   "angle": "ชาย 35 ก้อนใหญ่ในอุ้งเชิงกราน ถุงอัณฑะขวาว่าง → dx",
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  "148": {
+   "pt": [
+    "P69"
+   ],
+   "pages": [
+    74,
+    "s26"
+   ],
+   "ans": "D",
+   "trick": false,
+   "short": true,
+   "angle": "ชายหนุ่ม retroperitoneal/pelvic mass → การตรวจร่างกายที่สำคัญที่สุดอย่างแรก (scrotal exam)",
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  "149": {
+   "pt": [
+    "P70"
+   ],
+   "pages": [
+    75
+   ],
+   "ans": "D",
+   "trick": false,
+   "short": false,
+   "angle": "scrotal US: hypoechoic lesion ภายใน tunica albuginea → ตีความ",
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  "150": {
+   "pt": [
+    "P70"
+   ],
+   "pages": [
+    75
+   ],
+   "ans": "B",
+   "trick": false,
+   "short": false,
+   "angle": "ก้อนแข็งขรุขระในอัณฑะ → investigation แรก (scrotal US)",
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  "151": {
+   "pt": [
+    "P70"
+   ],
+   "pages": [
+    75,
+    "s27"
+   ],
+   "ans": "E",
+   "trick": false,
+   "short": true,
+   "angle": "แยกก้อนถุงอัณฑะ: transillumination/cystic (hydrocele, spermatocele) vs solid ใน testis vs torsion ปวดเฉียบพลัน",
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  "152": {
+   "pt": [
+    "P71"
+   ],
+   "pages": [
+    76
+   ],
+   "ans": "D",
+   "trick": false,
+   "short": false,
+   "angle": "ก่อน orchiectomy → markers ที่ต้องเจาะ (β-hCG, AFP, LDH) ใช้ใน staging",
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  "153": {
+   "pt": [
+    "P71"
+   ],
+   "pages": [
+    76,
+    "s27"
+   ],
+   "ans": "B",
+   "trick": true,
+   "short": false,
+   "angle": "pathology seminoma แต่ AFP สูง → ต้องรักษาแบบ non-seminoma (ล่อ: seminoma หลั่ง AFP ได้)",
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  "154": {
+   "pt": [
+    "P71"
+   ],
+   "pages": [
+    76,
+    "s27"
+   ],
+   "ans": "E",
+   "trick": false,
+   "short": false,
+   "angle": "หลัง orchiectomy marker ไม่ลดตาม half-life → แปลผล (residual/metastatic disease)",
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  "155": {
+   "pt": [
+    "P72"
+   ],
+   "pages": [
+    77
+   ],
+   "ans": "B",
+   "trick": false,
+   "short": true,
+   "angle": "right testicular tumor → first lymphatic station (interaortocaval)",
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  "156": {
+   "pt": [
+    "P72"
+   ],
+   "pages": [
+    77
+   ],
+   "ans": "E",
+   "trick": false,
+   "short": false,
+   "angle": "left testicular tumor → first lymphatic station (para-aortic)",
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  "157": {
+   "pt": [
+    "P72"
+   ],
+   "pages": [
+    77,
+    "s26"
+   ],
+   "ans": "D",
+   "trick": false,
+   "short": true,
+   "angle": "ชนิดใดกระจายทางเลือดตั้งแต่แรก (choriocarcinoma) ไม่เป็นไปตามลำดับ",
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  "158": {
+   "pt": [
+    "P73"
+   ],
+   "pages": [
+    78,
+    "s27"
+   ],
+   "ans": "B",
+   "trick": false,
+   "short": false,
+   "angle": "ก้อนอัณฑะสงสัยมะเร็ง → การผ่าตัดที่ถูกต้อง (radical inguinal orchiectomy, high ligation)",
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  "159": {
+   "pt": [
+    "P73"
+   ],
+   "pages": [
+    78
+   ],
+   "ans": "C",
+   "trick": true,
+   "short": false,
+   "angle": "ข้อใดห้ามทำ: trans-scrotal biopsy/FNA ก้อนอัณฑะ (scrotal violation)",
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  "160": {
+   "pt": [
+    "P73"
+   ],
+   "pages": [
+    78,
+    "s27"
+   ],
+   "ans": "B",
+   "trick": false,
+   "short": true,
+   "angle": "เคยผ่าตัดทาง scrotum มาก่อน → ผลเสีย (lymphatic drainage เปลี่ยนไป inguinal)",
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  "161": {
+   "pt": [
+    "P74"
+   ],
+   "pages": [
+    79,
+    "s28"
+   ],
+   "ans": "D",
+   "trick": false,
+   "short": false,
+   "angle": "stage I seminoma หลัง orchiectomy → ทางเลือก (surveillance/RT/chemo) และคุณสมบัติ radiosensitive",
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  "162": {
+   "pt": [
+    "P74"
+   ],
+   "pages": [
+    79
+   ],
+   "ans": "E",
+   "trick": false,
+   "short": false,
+   "angle": "stage I non-seminoma → ทางเลือก (surveillance/RPLND/chemo) ไม่ใช้ RT",
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  "163": {
+   "pt": [
+    "P74"
+   ],
+   "pages": [
+    79,
+    "s28"
+   ],
+   "ans": "D",
+   "trick": true,
+   "short": false,
+   "angle": "NSGCT มี residual retroperitoneal mass หลัง chemo → RPLND (ล่อ: RT แบบ seminoma)",
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  "164": {
+   "pt": [
+    "P75"
+   ],
+   "pages": [
+    80,
+    "s27"
+   ],
+   "ans": "E",
+   "trick": false,
+   "short": false,
+   "angle": "หลัง RPLND ผู้ป่วยไม่มีน้ำอสุจิหลั่ง → ภาวะแทรกซ้อน (ejaculatory dysfunction)",
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  "165": {
+   "pt": [
+    "P76"
+   ],
+   "pages": [
+    "s27"
+   ],
+   "ans": "C",
+   "trick": false,
+   "short": true,
+   "angle": "testicular CA มี retroperitoneal LN โต ไม่มี mets เหนือกระบังลม → stage (II)",
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  "166": {
+   "pt": [
+    "P77"
+   ],
+   "pages": [
+    "s28"
+   ],
+   "ans": "B",
+   "trick": false,
+   "short": false,
+   "angle": "metastatic NSGCT → chemo regimen มาตรฐาน (BEP)",
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  "167": {
+   "pt": [
+    "P78"
+   ],
+   "pages": [
+    82,
+    "s24"
+   ],
+   "ans": "D",
+   "trick": false,
+   "short": false,
+   "angle": "ชาย 60 phimosis ไม่เคยขลิบ hygiene ไม่ดี ก้อนกะหล่ำที่ glans → ปัจจัยเสี่ยง",
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  "168": {
+   "pt": [
+    "P78"
+   ],
+   "pages": [
+    82
+   ],
+   "ans": "D",
+   "trick": false,
+   "short": true,
+   "angle": "penile CA สัมพันธ์ไวรัสชนิดใด (HPV 16/18 เหมือน CA cervix)",
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  "169": {
+   "pt": [
+    "P79"
+   ],
+   "pages": [
+    83
+   ],
+   "ans": "E",
+   "trick": false,
+   "short": false,
+   "angle": "แผลเรื้อรังที่ glans ไม่เจ็บ 3 เดือน → dx ที่ต้องคิด",
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  "170": {
+   "pt": [
+    "P79"
+   ],
+   "pages": [
+    83,
+    "s24"
+   ],
+   "ans": "C",
+   "trick": false,
+   "short": false,
+   "angle": "phimosis + หนองกลิ่นเหม็นเรื้อรัง ไม่เห็นรอยโรค → ต้องเปิดดู (มะเร็งซ่อนใต้หนังหุ้ม)",
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  "171": {
+   "pt": [
+    "P79"
+   ],
+   "pages": [
+    83
+   ],
+   "ans": "D",
+   "trick": true,
+   "short": true,
+   "angle": "แผลองคชาตเจ็บมากเฉียบพลัน → คิดถึง infection/STD มากกว่ามะเร็ง (ล่อ: ก้อนที่ glans = CA)",
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  "172": {
+   "pt": [
+    "P80"
+   ],
+   "pages": [
+    84,
+    "s25"
+   ],
+   "ans": "B",
+   "trick": false,
+   "short": false,
+   "angle": "ก้อนองคชาตสงสัยมะเร็ง → วิธียืนยัน dx (incisional biopsy) ผลส่วนใหญ่ SCC",
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  "173": {
+   "pt": [
+    "P80"
+   ],
+   "pages": [
+    84,
+    "s24"
+   ],
+   "ans": "C",
+   "trick": false,
+   "short": false,
+   "angle": "penile SCC → first lymphatic station (inguinal LN)",
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  "174": {
+   "pt": [
+    "P81"
+   ],
+   "pages": [
+    85,
+    86
+   ],
+   "ans": "D",
+   "trick": false,
+   "short": true,
+   "angle": "SCC จำกัดที่ prepuce → circumcision; ที่ glans ส่วนปลาย → partial penectomy (ภาพขั้นตอน)",
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  "175": {
+   "pt": [
+    "P81"
+   ],
+   "pages": [
+    87,
+    "s25"
+   ],
+   "ans": "A",
+   "trick": false,
+   "short": true,
+   "angle": "ก้อนลามถึงโคน shaft → total penectomy + perineal urethrostomy",
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  "176": {
+   "pt": [
+    "P82"
+   ],
+   "pages": [
+    88,
+    "s25"
+   ],
+   "ans": "A",
+   "trick": true,
+   "short": false,
+   "angle": "penile SCC + palpable inguinal node → ปัจจุบัน (FNA/ILND ไม่ต้องให้ antibiotic 1 เดือนรอตามชีท)",
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  "177": {
+   "pt": [
+    "P82"
+   ],
+   "pages": [
+    88
+   ],
+   "ans": "E",
+   "trick": false,
+   "short": false,
+   "angle": "inguinal LN positive หลายต่อม → ขั้นต่อไป (pelvic LND)",
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  "178": {
+   "pt": [
+    "P82"
+   ],
+   "pages": [
+    88
+   ],
+   "ans": "D",
+   "trick": false,
+   "short": false,
+   "angle": "inguinal node bulky fixed → neoadjuvant chemo ก่อนผ่าตัด",
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  "179": {
+   "pt": [
+    "P83"
+   ],
+   "pages": [
+    "s25"
+   ],
+   "ans": "C",
+   "trick": false,
+   "short": false,
+   "angle": "แผ่นแดงกำมะหยี่ที่ glans ชิ้นเนื้อ CIS → ชื่อรอยโรค (erythroplasia of Queyrat)",
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  "180": {
+   "pt": [
+    "P84"
+   ],
+   "pages": [
+    "s14"
+   ],
+   "ans": "A",
+   "trick": false,
+   "short": true,
+   "angle": "ชาย 65 ปัสสาวะไม่พุ่ง ต้องเบ่ง nocturia → BPH; จำแนก LUTS voiding vs storage",
+   "tags": [
+    "Uro"
+   ]
+  },
+  "181": {
+   "pt": [
+    "P84"
+   ],
+   "pages": [
+    "s14"
+   ],
+   "ans": "E",
+   "trick": false,
+   "short": false,
+   "angle": "ตำแหน่ง/พยาธิของ BPH (transition zone, gland + stroma hyperplasia) เทียบ CA (peripheral zone)",
+   "tags": [
+    "Uro"
+   ]
+  },
+  "182": {
+   "pt": [
+    "P85"
+   ],
+   "pages": [
+    "s15"
+   ],
+   "ans": "E",
+   "trick": false,
+   "short": true,
+   "angle": "BPH initial evaluation → การตรวจที่เหมาะสม (DRE, IPSS, UA, PSA, uroflow/PVR) / IVP ไม่ช่วย",
+   "tags": [
+    "Uro"
+   ]
+  },
+  "183": {
+   "pt": [
+    "P85"
+   ],
+   "pages": [
+    "s15"
+   ],
+   "ans": "B",
+   "trick": true,
+   "short": false,
+   "angle": "ชายไม่มีอาการ US พบต่อมลูกหมาก 50 g → ไม่ใช่ indication ผ่าตัด (ล่อ: ต่อมโต = ต้องผ่า)",
+   "tags": [
+    "Uro"
+   ]
+  },
+  "184": {
+   "pt": [
+    "P86"
+   ],
+   "pages": [
+    "s16"
+   ],
+   "ans": "D",
+   "trick": false,
+   "short": true,
+   "angle": "BPH อาการปานกลาง → α-blocker: กลไก/ผลข้างเคียง (orthostatic hypotension, ไม่ลดขนาดต่อม)",
+   "tags": [
+    "Uro"
+   ]
+  },
+  "185": {
+   "pt": [
+    "P86"
+   ],
+   "pages": [
+    "s16"
+   ],
+   "ans": "B",
+   "trick": true,
+   "short": false,
+   "angle": "กลไก finasteride (ยับยั้ง 5α-reductase เปลี่ยน T → DHT; ล่อ DHT → T ตามชีท) และเวลาเห็นผล",
+   "tags": [
+    "Uro"
+   ]
+  },
+  "186": {
+   "pt": [
+    "P86"
+   ],
+   "pages": [
+    "s16"
+   ],
+   "ans": "A",
+   "trick": false,
+   "short": false,
+   "angle": "BPH ต่อมใหญ่ + PSA → combination α-blocker + 5ARI; 5ARI ลด PSA ~50%",
+   "tags": [
+    "Uro"
+   ]
+  },
+  "187": {
+   "pt": [
+    "P87"
+   ],
+   "pages": [
+    "s16",
+    "s17",
+    "s18"
+   ],
+   "ans": "A",
+   "trick": false,
+   "short": false,
+   "angle": "BPH + AUR ซ้ำหลังถอดสาย/ bladder stone → indication ผ่าตัด และวิธีมาตรฐาน (TURP)",
+   "tags": [
+    "Uro"
+   ]
+  },
+  "188": {
+   "pt": [
+    "P87"
+   ],
+   "pages": [
+    "s17"
+   ],
+   "ans": "E",
+   "trick": false,
+   "short": false,
+   "angle": "chronic retention + uremia → คาสายก่อน ระวัง post-obstructive diuresis แล้วค่อยผ่าตัด",
+   "tags": [
+    "Uro"
+   ]
+  },
+  "189": {
+   "pt": [
+    "P88"
+   ],
+   "pages": [
+    "s17"
+   ],
+   "ans": "B",
+   "trick": false,
+   "short": true,
+   "angle": "หลัง TURP 2 เดือนปัสสาวะไม่พุ่งลง → ภาวะแทรกซ้อนระยะยาว (urethral stricture/bladder neck contracture)",
+   "tags": [
+    "Uro"
+   ]
+  },
+  "190": {
+   "pt": [
+    "P89"
+   ],
+   "pages": [
+    "s16",
+    "s17"
+   ],
+   "ans": "B",
+   "trick": false,
+   "short": true,
+   "angle": "BPH อาการน้อยไม่รบกวนชีวิต → watchful waiting; ผู้ป่วย unfit มี retention → stent/คาสาย",
+   "tags": [
+    "Uro"
+   ]
+  },
+  "191": {
+   "pt": [
+    "P90"
+   ],
+   "pages": [
+    "s19"
+   ],
+   "ans": "A",
+   "trick": false,
+   "short": false,
+   "angle": "ชาย 70 DRE คลำ nodule แข็งเหมือนหิน → dx และตำแหน่ง (peripheral zone adenocarcinoma)",
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  "192": {
+   "pt": [
+    "P90"
+   ],
+   "pages": [
+    "s19"
+   ],
+   "ans": "C",
+   "trick": false,
+   "short": false,
+   "angle": "CA prostate + ปวดหลัง → ตำแหน่งแพร่กระจายที่พบบ่อย (กระดูกสันหลัง) / Gleason score คำนวณ",
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  "193": {
+   "pt": [
+    "P91"
+   ],
+   "pages": [
+    "s20"
+   ],
+   "ans": "C",
+   "trick": false,
+   "short": true,
+   "angle": "PSA สูงในผู้ป่วย prostatitis/BPH → แปลผล (organ-specific ไม่ใช่ cancer-specific)",
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  "194": {
+   "pt": [
+    "P91"
+   ],
+   "pages": [
+    "s20"
+   ],
+   "ans": "B",
+   "trick": false,
+   "short": false,
+   "angle": "PSA 12 + DRE nodule → ขั้นต่อไปเพื่อยืนยัน dx (prostate biopsy, TRUS/MRI-guided)",
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  "195": {
+   "pt": [
+    "P91"
+   ],
+   "pages": [
+    "s20"
+   ],
+   "ans": "E",
+   "trick": false,
+   "short": false,
+   "angle": "screening: DRE + PSA ร่วมกันดีกว่าวิธีเดียว / ระดับ PSA ที่ถือว่าผิดปกติ",
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  "196": {
+   "pt": [
+    "P92"
+   ],
+   "pages": [
+    "s20"
+   ],
+   "ans": "C",
+   "trick": false,
+   "short": false,
+   "angle": "biopsy ยืนยัน CA prostate high risk → investigation เพื่อ staging (bone scan) ไม่ใช่ dx",
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  "197": {
+   "pt": [
+    "P93"
+   ],
+   "pages": [
+    "s21",
+    "s22"
+   ],
+   "ans": "E",
+   "trick": false,
+   "short": true,
+   "angle": "CA prostate localized ชาย 62 fit → radical prostatectomy และภาวะแทรกซ้อน (incontinence, ED)",
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  "198": {
+   "pt": [
+    "P93"
+   ],
+   "pages": [
+    "s21"
+   ],
+   "ans": "E",
+   "trick": false,
+   "short": false,
+   "angle": "CA prostate แพร่กระจายกระดูก → การรักษาหลัก (ADT: orchiectomy/LHRH agonist)",
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  "199": {
+   "pt": [
+    "P94"
+   ],
+   "pages": [
+    "s21"
+   ],
+   "ans": "B",
+   "trick": true,
+   "short": false,
+   "angle": "เริ่ม LHRH agonist ในผู้ป่วย spine mets → ต้องให้อะไรก่อน/ร่วม (antiandrogen กัน flare; ล่อ: เริ่ม LHRH เดี่ยว)",
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  },
+  "200": {
+   "pt": [
+    "P95"
+   ],
+   "pages": [
+    "s23"
+   ],
+   "ans": "B",
+   "trick": false,
+   "short": true,
+   "angle": "ชาย stricture เรื้อรัง คลำก้อน bulbar urethra + bloody discharge → dx (urethral SCC) และ LN drainage",
+   "tags": [
+    "Uro",
+    "Onco"
+   ]
+  }
+ },
+ "excluded_pages": {
+  "1": "ปก",
+  "2": "outline/สารบัญ",
+  "17": "หัว section RCC",
+  "39": "หัว section TCC",
+  "53": "หัว section bladder",
+  "68": "หัว section testis",
+  "81": "หัว section penile",
+  "s1": "วัตถุประสงค์ + สารบัญชีท"
+ },
+ "cautions": [
+  "ชีทเป็นฉบับเก่า (2541) — ห้ามใช้เป็นคำตอบ: RCC triad '67%' + เรียก Virchow's triad (จริง ~10%, too-late triad) · finasteride ชีทเขียนกลับด้าน (ถูก = ยับยั้ง T → DHT) · staging Robson/Jewett/NWTS (ใช้ TNM / COG ปัจจุบัน — Wilms biopsy/spill = stage III) · cryptorchidism 10–50 เท่า (ใช้ 4–6 ตามสไลด์) · RCC รักษาด้วย hormone/BCG/interferon (ปัจจุบัน IO ± TKI) · testis chemo PVB (ปัจจุบัน BEP) · CA prostate DES (ไม่ใช้) · penile palpable node ให้ antibiotic 1 เดือนก่อน (ปัจจุบัน FNA/ILND) · bladder MVAC (ปัจจุบัน gem-cis/ddMVAC) · RT dose หน่วย r/rad",
+  "สไลด์ vs ปัจจุบัน: renal mass biopsy สไลด์ว่า limited value/seeding (EAU ปัจจุบันว่าปลอดภัย seeding น้อยมาก) → ข้อ P25 ถามเฉพาะ 'ไม่ routine ใน pt fit ที่จะผ่าตัด' + indications ตามสไลด์ ไม่ถามว่า biopsy อันตราย · AML 4 cm ปัจจุบันไม่ใช้ขนาดอย่างเดียว → ตอบ 4 cm ตามสไลด์แต่ stem ใส่อาการ/ขนาดชัด · partial nephrectomy ปัจจุบันมาตรฐาน T1a และควรทำใน T1b ถ้าทำได้ · MIBC ใส่ neoadjuvant cisplatin เป็นช้อยถูกร่วมได้",
+  "ตัวเลขชีทต่างสไลด์: bladder ชาย:หญิง 2:1 (ชีท) vs 3–4:1 (สไลด์) · testis อายุ 20–34 (ชีท) vs 20–40 (สไลด์) · seminoma 40% (ชีท; ปัจจุบัน ~50–55%) · Wilms 8% ของมะเร็งเด็ก (ปัจจุบัน ~5–6%) · bladder recurrence หลัง UTUC 30–50% (ชีท; EAU 22–47%) — ใช้สไลด์/ปัจจุบัน หลีกเลี่ยงตัวเลขที่ขัดกันเป็นคำตอบ"
+ ],
+ "report": {
+  "pages_without_question": [],
+  "under": [],
+  "over": [],
+  "dist": {
+   "A": 40,
+   "B": 40,
+   "C": 40,
+   "D": 40,
+   "E": 40
+  },
+  "trick": 24,
+  "short": 67,
+  "content_pages": 108,
+  "M": 74,
+  "m": 21
+ }
+}

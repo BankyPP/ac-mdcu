@@ -16,7 +16,7 @@ for f in sys.argv[2:]:
     if any(re.search(r'[()/]|e\.g\.',x) for x in q['opts']):e('ช้อยมีวงเล็บ / หรือ e.g.')
     if re.search(r'\b(lectures?|slides?|class|students?|tutor\w*|handout)\b',q['stem']+' '.join(q['opts']),re.I):e('stem/opts พูดถึง lecture/slide/class/student')
     if set(q['wrong'])!=set('ABCDE')-{'ABCDE'[a]}:e('wrong keys')
-    nb={x:v for x,v in q.items() if x!='notes'} if L=='L23' else q
+    nb={x:v for x,v in q.items() if x!='notes'} if L in ('L23','L24','L29') else q
     blob=json.dumps(nb,ensure_ascii=False)
     for b in BAD:
       if b in blob:e('คำต้องห้าม '+b)

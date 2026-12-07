@@ -1,0 +1,776 @@
+{
+ "id": "L29",
+ "title": "L29 Common problems in Pediatric Surgery",
+ "short": "L29",
+ "src": "L29_PED_01_Common_Problems_in_PedSx_79.pdf (handout + ลายมือ 79) + L29_Common_Ped_Surg_78.pdf (42 สไลด์ + ไฮไลต์/ลายมือ 78) · Nimmita Srisan, MD",
+ "topic": "Pediatric surgery",
+ "tags": [
+  "Pediatric surgery"
+ ],
+ "head": "/* Unit round — L29 Common problems in Pediatric Surgery · term (ผู้ใช้สั่ง 28 พ.ย. 2026 · ทำ 7 ธ.ค. 2026) · 100 ข้อ ตามแผนครอบคลุม parts/PLAN_L29.json (50 ประเด็น · 42 สไลด์ 2 ไฟล์ 78 + 79)\n   เฉลยแบบ 78/Gen Sx ตามต้นแบบ L28 · ประกอบด้วย python3 parts/asm_unit.py L29 จาก parts/fill/l29_r*.json (สร้างด้วย parts/l29_common.py) + parts/L29_orig.json (ans/tags จากแผน)\n   case-based ทุกข้อ · kimg = img/l29h_p<N>.jpg (ไฟล์ 79 handout ครอปทีละสไลด์) + img/l29_p<N>.jpg (ไฟล์ 78) · notes = parts/notes_L29_pages.py (ถอดครบ parts/notes_pg/L29/) */",
+ "QB": [
+  {
+   "n": 1,
+   "ans": 1,
+   "tags": [
+    "Pediatric surgery",
+    "Uro"
+   ]
+  },
+  {
+   "n": 2,
+   "ans": 2,
+   "tags": [
+    "Pediatric surgery",
+    "Uro"
+   ]
+  },
+  {
+   "n": 3,
+   "ans": 2,
+   "tags": [
+    "Pediatric surgery",
+    "Uro"
+   ]
+  },
+  {
+   "n": 4,
+   "ans": 3,
+   "tags": [
+    "Pediatric surgery",
+    "Uro"
+   ]
+  },
+  {
+   "n": 5,
+   "ans": 2,
+   "tags": [
+    "Pediatric surgery",
+    "Uro"
+   ]
+  },
+  {
+   "n": 6,
+   "ans": 2,
+   "tags": [
+    "Pediatric surgery",
+    "Uro"
+   ]
+  },
+  {
+   "n": 7,
+   "ans": 0,
+   "tags": [
+    "Pediatric surgery",
+    "Uro"
+   ]
+  },
+  {
+   "n": 8,
+   "ans": 3,
+   "tags": [
+    "Pediatric surgery",
+    "Uro"
+   ]
+  },
+  {
+   "n": 9,
+   "ans": 4,
+   "tags": [
+    "Pediatric surgery",
+    "Uro"
+   ]
+  },
+  {
+   "n": 10,
+   "ans": 0,
+   "tags": [
+    "Pediatric surgery",
+    "Uro"
+   ]
+  },
+  {
+   "n": 11,
+   "ans": 1,
+   "tags": [
+    "Pediatric surgery",
+    "Uro"
+   ]
+  },
+  {
+   "n": 12,
+   "ans": 1,
+   "tags": [
+    "Pediatric surgery",
+    "Uro"
+   ]
+  },
+  {
+   "n": 13,
+   "ans": 2,
+   "tags": [
+    "Pediatric surgery",
+    "Uro"
+   ]
+  },
+  {
+   "n": 14,
+   "ans": 4,
+   "tags": [
+    "Pediatric surgery",
+    "Uro"
+   ]
+  },
+  {
+   "n": 15,
+   "ans": 2,
+   "tags": [
+    "Pediatric surgery",
+    "Uro"
+   ]
+  },
+  {
+   "n": 16,
+   "ans": 1,
+   "tags": [
+    "Pediatric surgery",
+    "Uro"
+   ]
+  },
+  {
+   "n": 17,
+   "ans": 4,
+   "tags": [
+    "Pediatric surgery",
+    "Uro"
+   ]
+  },
+  {
+   "n": 18,
+   "ans": 4,
+   "tags": [
+    "Pediatric surgery",
+    "Uro"
+   ]
+  },
+  {
+   "n": 19,
+   "ans": 3,
+   "tags": [
+    "Pediatric surgery",
+    "Uro"
+   ]
+  },
+  {
+   "n": 20,
+   "ans": 0,
+   "tags": [
+    "Pediatric surgery",
+    "Uro"
+   ]
+  },
+  {
+   "n": 21,
+   "ans": 4,
+   "tags": [
+    "Pediatric surgery",
+    "Uro"
+   ]
+  },
+  {
+   "n": 22,
+   "ans": 1,
+   "tags": [
+    "Pediatric surgery",
+    "Uro"
+   ]
+  },
+  {
+   "n": 23,
+   "ans": 0,
+   "tags": [
+    "Pediatric surgery",
+    "Uro"
+   ]
+  },
+  {
+   "n": 24,
+   "ans": 2,
+   "tags": [
+    "Pediatric surgery",
+    "Uro"
+   ]
+  },
+  {
+   "n": 25,
+   "ans": 3,
+   "tags": [
+    "Pediatric surgery",
+    "Uro"
+   ]
+  },
+  {
+   "n": 26,
+   "ans": 3,
+   "tags": [
+    "Pediatric surgery",
+    "Uro"
+   ]
+  },
+  {
+   "n": 27,
+   "ans": 1,
+   "tags": [
+    "Pediatric surgery",
+    "Uro"
+   ]
+  },
+  {
+   "n": 28,
+   "ans": 4,
+   "tags": [
+    "Pediatric surgery",
+    "Uro"
+   ]
+  },
+  {
+   "n": 29,
+   "ans": 3,
+   "tags": [
+    "Pediatric surgery",
+    "Uro"
+   ]
+  },
+  {
+   "n": 30,
+   "ans": 3,
+   "tags": [
+    "Pediatric surgery",
+    "Uro"
+   ]
+  },
+  {
+   "n": 31,
+   "ans": 4,
+   "tags": [
+    "Pediatric surgery",
+    "Uro"
+   ]
+  },
+  {
+   "n": 32,
+   "ans": 2,
+   "tags": [
+    "Pediatric surgery",
+    "Uro"
+   ]
+  },
+  {
+   "n": 33,
+   "ans": 2,
+   "tags": [
+    "Pediatric surgery",
+    "Uro"
+   ]
+  },
+  {
+   "n": 34,
+   "ans": 0,
+   "tags": [
+    "Pediatric surgery",
+    "Uro"
+   ]
+  },
+  {
+   "n": 35,
+   "ans": 4,
+   "tags": [
+    "Pediatric surgery"
+   ]
+  },
+  {
+   "n": 36,
+   "ans": 3,
+   "tags": [
+    "Pediatric surgery"
+   ]
+  },
+  {
+   "n": 37,
+   "ans": 0,
+   "tags": [
+    "Pediatric surgery"
+   ]
+  },
+  {
+   "n": 38,
+   "ans": 3,
+   "tags": [
+    "Pediatric surgery"
+   ]
+  },
+  {
+   "n": 39,
+   "ans": 1,
+   "tags": [
+    "Pediatric surgery",
+    "Uro"
+   ]
+  },
+  {
+   "n": 40,
+   "ans": 4,
+   "tags": [
+    "Pediatric surgery",
+    "Uro"
+   ]
+  },
+  {
+   "n": 41,
+   "ans": 2,
+   "tags": [
+    "Pediatric surgery",
+    "Uro"
+   ]
+  },
+  {
+   "n": 42,
+   "ans": 3,
+   "tags": [
+    "Pediatric surgery",
+    "Uro"
+   ]
+  },
+  {
+   "n": 43,
+   "ans": 2,
+   "tags": [
+    "Pediatric surgery",
+    "Uro"
+   ]
+  },
+  {
+   "n": 44,
+   "ans": 4,
+   "tags": [
+    "Pediatric surgery",
+    "Uro"
+   ]
+  },
+  {
+   "n": 45,
+   "ans": 2,
+   "tags": [
+    "Pediatric surgery",
+    "Uro"
+   ]
+  },
+  {
+   "n": 46,
+   "ans": 4,
+   "tags": [
+    "Pediatric surgery",
+    "Uro"
+   ]
+  },
+  {
+   "n": 47,
+   "ans": 1,
+   "tags": [
+    "Pediatric surgery",
+    "Uro",
+    "Onco"
+   ]
+  },
+  {
+   "n": 48,
+   "ans": 1,
+   "tags": [
+    "Pediatric surgery",
+    "Uro"
+   ]
+  },
+  {
+   "n": 49,
+   "ans": 3,
+   "tags": [
+    "Pediatric surgery",
+    "Uro"
+   ]
+  },
+  {
+   "n": 50,
+   "ans": 0,
+   "tags": [
+    "Pediatric surgery",
+    "Uro"
+   ]
+  },
+  {
+   "n": 51,
+   "ans": 2,
+   "tags": [
+    "Pediatric surgery",
+    "Uro"
+   ]
+  },
+  {
+   "n": 52,
+   "ans": 3,
+   "tags": [
+    "Pediatric surgery",
+    "Uro"
+   ]
+  },
+  {
+   "n": 53,
+   "ans": 0,
+   "tags": [
+    "Pediatric surgery",
+    "Uro"
+   ]
+  },
+  {
+   "n": 54,
+   "ans": 2,
+   "tags": [
+    "Pediatric surgery"
+   ]
+  },
+  {
+   "n": 55,
+   "ans": 1,
+   "tags": [
+    "Pediatric surgery"
+   ]
+  },
+  {
+   "n": 56,
+   "ans": 4,
+   "tags": [
+    "Pediatric surgery"
+   ]
+  },
+  {
+   "n": 57,
+   "ans": 4,
+   "tags": [
+    "Pediatric surgery"
+   ]
+  },
+  {
+   "n": 58,
+   "ans": 0,
+   "tags": [
+    "Pediatric surgery"
+   ]
+  },
+  {
+   "n": 59,
+   "ans": 4,
+   "tags": [
+    "Pediatric surgery"
+   ]
+  },
+  {
+   "n": 60,
+   "ans": 0,
+   "tags": [
+    "Pediatric surgery"
+   ]
+  },
+  {
+   "n": 61,
+   "ans": 1,
+   "tags": [
+    "Pediatric surgery"
+   ]
+  },
+  {
+   "n": 62,
+   "ans": 2,
+   "tags": [
+    "Pediatric surgery"
+   ]
+  },
+  {
+   "n": 63,
+   "ans": 3,
+   "tags": [
+    "Pediatric surgery"
+   ]
+  },
+  {
+   "n": 64,
+   "ans": 4,
+   "tags": [
+    "Pediatric surgery"
+   ]
+  },
+  {
+   "n": 65,
+   "ans": 3,
+   "tags": [
+    "Pediatric surgery"
+   ]
+  },
+  {
+   "n": 66,
+   "ans": 1,
+   "tags": [
+    "Pediatric surgery"
+   ]
+  },
+  {
+   "n": 67,
+   "ans": 0,
+   "tags": [
+    "Pediatric surgery"
+   ]
+  },
+  {
+   "n": 68,
+   "ans": 2,
+   "tags": [
+    "Pediatric surgery"
+   ]
+  },
+  {
+   "n": 69,
+   "ans": 1,
+   "tags": [
+    "Pediatric surgery"
+   ]
+  },
+  {
+   "n": 70,
+   "ans": 4,
+   "tags": [
+    "Pediatric surgery"
+   ]
+  },
+  {
+   "n": 71,
+   "ans": 3,
+   "tags": [
+    "Pediatric surgery"
+   ]
+  },
+  {
+   "n": 72,
+   "ans": 1,
+   "tags": [
+    "Pediatric surgery"
+   ]
+  },
+  {
+   "n": 73,
+   "ans": 1,
+   "tags": [
+    "Pediatric surgery"
+   ]
+  },
+  {
+   "n": 74,
+   "ans": 4,
+   "tags": [
+    "Pediatric surgery"
+   ]
+  },
+  {
+   "n": 75,
+   "ans": 3,
+   "tags": [
+    "Pediatric surgery"
+   ]
+  },
+  {
+   "n": 76,
+   "ans": 1,
+   "tags": [
+    "Pediatric surgery"
+   ]
+  },
+  {
+   "n": 77,
+   "ans": 0,
+   "tags": [
+    "Pediatric surgery"
+   ]
+  },
+  {
+   "n": 78,
+   "ans": 3,
+   "tags": [
+    "Pediatric surgery"
+   ]
+  },
+  {
+   "n": 79,
+   "ans": 4,
+   "tags": [
+    "Pediatric surgery"
+   ]
+  },
+  {
+   "n": 80,
+   "ans": 0,
+   "tags": [
+    "Pediatric surgery"
+   ]
+  },
+  {
+   "n": 81,
+   "ans": 1,
+   "tags": [
+    "Pediatric surgery"
+   ]
+  },
+  {
+   "n": 82,
+   "ans": 0,
+   "tags": [
+    "Pediatric surgery",
+    "Onco"
+   ]
+  },
+  {
+   "n": 83,
+   "ans": 1,
+   "tags": [
+    "Pediatric surgery",
+    "Onco"
+   ]
+  },
+  {
+   "n": 84,
+   "ans": 3,
+   "tags": [
+    "Pediatric surgery",
+    "Head & neck"
+   ]
+  },
+  {
+   "n": 85,
+   "ans": 2,
+   "tags": [
+    "Pediatric surgery",
+    "Head & neck"
+   ]
+  },
+  {
+   "n": 86,
+   "ans": 4,
+   "tags": [
+    "Pediatric surgery",
+    "Head & neck"
+   ]
+  },
+  {
+   "n": 87,
+   "ans": 0,
+   "tags": [
+    "Pediatric surgery",
+    "Head & neck"
+   ]
+  },
+  {
+   "n": 88,
+   "ans": 0,
+   "tags": [
+    "Pediatric surgery",
+    "Head & neck"
+   ]
+  },
+  {
+   "n": 89,
+   "ans": 3,
+   "tags": [
+    "Pediatric surgery",
+    "Head & neck"
+   ]
+  },
+  {
+   "n": 90,
+   "ans": 1,
+   "tags": [
+    "Pediatric surgery",
+    "Head & neck"
+   ]
+  },
+  {
+   "n": 91,
+   "ans": 1,
+   "tags": [
+    "Pediatric surgery",
+    "Head & neck"
+   ]
+  },
+  {
+   "n": 92,
+   "ans": 3,
+   "tags": [
+    "Pediatric surgery",
+    "Head & neck"
+   ]
+  },
+  {
+   "n": 93,
+   "ans": 2,
+   "tags": [
+    "Pediatric surgery",
+    "Head & neck"
+   ]
+  },
+  {
+   "n": 94,
+   "ans": 0,
+   "tags": [
+    "Pediatric surgery",
+    "Head & neck"
+   ]
+  },
+  {
+   "n": 95,
+   "ans": 4,
+   "tags": [
+    "Pediatric surgery"
+   ]
+  },
+  {
+   "n": 96,
+   "ans": 0,
+   "tags": [
+    "Pediatric surgery"
+   ]
+  },
+  {
+   "n": 97,
+   "ans": 2,
+   "tags": [
+    "Pediatric surgery"
+   ]
+  },
+  {
+   "n": 98,
+   "ans": 0,
+   "tags": [
+    "Pediatric surgery"
+   ]
+  },
+  {
+   "n": 99,
+   "ans": 0,
+   "tags": [
+    "Pediatric surgery"
+   ]
+  },
+  {
+   "n": 100,
+   "ans": 2,
+   "tags": [
+    "Pediatric surgery"
+   ]
+  }
+ ]
+}
