@@ -1,0 +1,582 @@
+{
+ "SI134|Ro401–404|HE3": {
+  "interp": "หญิงมี microcytic anemia เล็กน้อย (Hb 10.5, MCV 70) และ Hb typing <b>A₂A HbA₂ 4.5%</b> = <b>β-thalassemia trait</b> · สามีมี MCV 75 และ <b>EA HbE 30%</b> = <b>HbE trait</b> — ถามโอกาสที่ลูกแต่ละคนจะเป็น 'พาหะ' (trait อย่างเดียว) ต้องใช้ Mendelian autosomal recessive ของ β-globin locus เดียวกันและแยกพาหะออกจากโรค",
+  "why": "ทั้ง β-thalassemia และ HbE เป็นความผิดปกติของ <b>β-globin gene บน chromosome 11</b> ถ่ายทอดแบบ autosomal recessive · HbA₂ &gt;3.5% (ในที่นี้ 4.5%) ร่วมกับ MCV ต่ำ = <b>β-thal trait (β/β⁰ หรือ β/β⁺)</b> · HbE 25–30% ใน Hb typing แบบ EA = <b>HbE trait (β/βᴱ)</b> ซึ่ง MCV ต่ำเล็กน้อยได้ · ลูกได้ allele ละหนึ่งจากพ่อและแม่ → 4 แบบเท่า ๆ กัน: <b>25% ปกติ (β/β)</b>, <b>25% β-thal trait</b>, <b>25% HbE trait</b> และ <b>25% HbE/β-thalassemia</b> ซึ่งเป็น<b>โรค</b> (thalassemia intermedia ถึง major ต้องให้เลือด) ไม่ใช่พาหะ · ดังนั้นโอกาสเป็นพาหะ = 25 + 25 = <b>50%</b> · คู่นี้จึงเป็น<b>คู่เสี่ยง</b>ตามโครงการป้องกันและควบคุมโรคธาลัสซีเมียของไทย ต้องให้คำปรึกษาและเสนอ prenatal diagnosis (CVS ราว 10–13 สัปดาห์ หรือ amniocentesis 16–18 สัปดาห์ ตรวจ DNA ของ β-globin) · ไฟล์ SI134 เฉลย <b>B 50%</b> โดยแจกแจง 25% ปกติ 25% β-thal trait 25% HbE trait 25% HbE/β-thal disease และหมายเหตุว่าไม่ได้คิดเรื่อง α-thalassemia ร่วม",
+  "wrong": {
+   "A": "12.5% (1/8) เป็นผลของ Mendelian 1/4 ที่คูณอีกขั้นความน่าจะเป็นอิสระ 1/2 เช่น ฝ่ายหนึ่งยังไม่ได้ตรวจและมีโอกาสเป็นพาหะเพียงครึ่งเดียว · ไม่มีสถานการณ์ใดที่พ่อแม่ซึ่งยืนยัน genotype ของ β-globin แล้วทั้งคู่ จะให้โอกาสลูกเป็นพาหะเท่ากับ 12.5% เพราะ locus เดียวให้สัดส่วนพาหะได้เพียง 0%, 50% หรือ 100% เท่านั้น",
+   "C": "75% เกิดจากเอา HbE/β-thalassemia ไปนับเป็นพาหะด้วย ซึ่งผิดเพราะเป็นโรคที่มีอาการ · จะถูกถ้าเป็นหญิงอายุ 28 ปี β-thal trait (HbA₂ 5%) กับสามีที่เป็น <b>α⁰-thal trait (SEA deletion)</b> HbA₂ ปกติ — สอง locus แยกกันอิสระ ลูกได้ β trait 1/2 และ α trait 1/2 → โอกาสเป็นพาหะอย่างน้อยหนึ่งชนิด = 1 − (1/2 × 1/2) = 75% และไม่มีลูกเป็นโรครุนแรงเลย",
+   "D": "100% ต้องมีพ่อหรือแม่ที่มี abnormal allele ทั้งสองข้าง จึงส่งต่อให้ลูกทุกคน · คู่นี้แต่ละคนมี allele ปกติ 1 ข้าง ลูก 1 ใน 4 จึงปกติ · จะถูกถ้าเป็นหญิงอายุ 30 ปีที่เป็น <b>homozygous HbE (EE)</b> Hb 11.5 MCV 65 กับสามีที่ Hb typing ปกติ (A₂A HbA₂ 2.8%, MCV 88) → ลูกทุกคนได้ βᴱ จากแม่ เป็น HbE trait 100%",
+   "E": "25% คือโอกาสของแต่ละผลลัพธ์เดี่ยว (ปกติ หรือ β-thal trait หรือ HbE trait หรือ HbE/β-thal disease) ไม่ใช่โอกาสเป็นพาหะรวม · ไม่มีสถานการณ์ใดที่ความผิดปกติ locus เดียวในพ่อแม่ที่ทราบ genotype ให้ลูกเป็นพาหะ 25% พอดี เพราะ 25% ในคู่ trait × trait ตกเป็นของ<b>ลูกที่ปกติ</b>และ<b>ลูกที่เป็นโรค</b> ส่วนพาหะจะได้ 50% เสมอ"
+  },
+  "trap": "คนพลาดเพราะตอบ 25% ตามความเคยชินของ 'autosomal recessive 1 ใน 4' หรือตอบ 75% เพราะนับทุกคนที่มี abnormal allele เป็นพาหะ · วิธีแยกคือวาด <b>Punnett square 2×2</b> แล้วติดป้ายทีละช่องว่าเป็น ปกติ / trait / disease · HbE/β-thal คือ <b>compound heterozygote</b> ที่ป่วยจริง ไม่นับเป็นพาหะ และต้องดูว่าคำถามถาม carrier, disease หรือ 'มี abnormal gene'",
+  "summary": [
+   "แกนของคำถาม: β-thal trait × HbE trait → ลูก 25% ปกติ, 25% β-thal trait, 25% HbE trait, 25% <b>HbE/β-thalassemia (โรค)</b> → พาหะ 50% · เป็นคู่เสี่ยงที่ต้องเสนอ prenatal diagnosis",
+   "β-thal trait: MCV &lt;80 (มักราว 60–70), MCH &lt;27, Hb ปกติหรือต่ำเล็กน้อย, <b>HbA₂ &gt;3.5%</b> (ปกติ 2.5–3.5%) · Mentzer index (MCV/RBC) &lt;13 ชวนนึกถึง thalassemia มากกว่าขาดเหล็ก",
+   "HbE trait: Hb typing EA, HbE ประมาณ 25–30%, MCV ต่ำเล็กน้อยหรือปกติ ไม่มีอาการ · EE (homozygous) HbE 85–95% microcytosis มาก target cell เยอะแต่ซีดน้อย",
+   "HbE/β⁰-thal เป็น thalassemia ที่พบบ่อยในไทย อาการตั้งแต่ intermedia จนต้องให้เลือดประจำ (Hb 3–9) ม้ามโต หน้าแบบ thalassemic facies · เหล็กเกินจากการให้เลือดต้องใช้ iron chelation",
+   "คู่เสี่ยงในไทยมี 3 ชนิดหลัก: <b>Hb Bart's hydrops fetalis</b> (α⁰ × α⁰), <b>β-thal major</b> (β × β) และ <b>HbE/β-thal</b> (β × E) · คัดกรองด้วย MCV/MCH หรือ OF test ร่วมกับ DCIP สำหรับ HbE",
+   "Prenatal diagnosis: CVS 10–13 สัปดาห์ หรือ amniocentesis 16–18 สัปดาห์ส่ง DNA analysis · ในคู่เสี่ยง Bart's ใช้ ultrasound ดู cardiothoracic ratio และ placental thickness ร่วม",
+   "ต้องตรวจ α-thalassemia (α⁰ SEA/THAI deletion ด้วย PCR) ในคนที่ MCV ต่ำแต่ HbA₂ ปกติ และในทุกคนที่ MCV ต่ำ เพราะ α-thal ร่วมจะเปลี่ยนความรุนแรงและความเสี่ยงของลูก"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ B ความมั่นใจสูง — ตรงกับคีย์ในไฟล์ SI134 และหลัก Mendelian ของ β-globin locus เดียวกัน · ข้อจำกัดที่ไฟล์เตือนไว้คือโจทย์ไม่ได้บอกสถานะ <b>α-thalassemia</b> ซึ่งในไทยพบพาหะ α⁰ ได้ราว 3–10% ถ้าคู่นี้มี α⁰-trait ร่วมกันทั้งสองฝ่ายจะมีความเสี่ยง Hb Bart's เพิ่ม และสัดส่วนลูกที่ 'เป็นพาหะชนิดใดชนิดหนึ่ง' จะเปลี่ยนไป · ในชีวิตจริงให้ส่ง α-thal DNA ทั้งคู่ตาม TIF Guidelines 2021",
+  "mnemonic": "<b>β × E = 1 ปกติ : 2 พาหะ : 1 ป่วย (HbE/β) → พาหะ 50%</b>",
+  "guide": "Thalassaemia International Federation (TIF) Guidelines for the Management of Transfusion Dependent Thalassaemia 4th ed. (2021) · TIF Guidelines for the Management of Non-Transfusion Dependent β-Thalassaemia 3rd ed. (2023) · Harrison's Principles of Internal Medicine 21e (2022) ch. Disorders of Hemoglobin",
+  "variants": [
+   "สามีภรรยาเป็น β-thal trait ทั้งคู่ (HbA₂ 5% และ 5.5%) → ลูกเป็น β-thal major (homozygous) 25% ต้องเสนอ prenatal diagnosis",
+   "สามีภรรยาเป็น α⁰-thal trait (SEA deletion) ทั้งคู่ → ลูก 25% เป็น Hb Bart's hydrops fetalis ซึ่งเสียชีวิตในครรภ์และเสี่ยงแม่เป็น preeclampsia",
+   "หญิงตั้งครรภ์ MCV 66 HbA₂ 2.8% ferritin ปกติ → นึกถึง α-thal trait ส่ง PCR หา α⁰ deletion ไม่ใช่ให้ธาตุเหล็ก",
+   "เด็กอายุ 2 ปี ซีด ม้ามโต Hb typing EF, HbE 60% HbF 35% ไม่มี HbA → HbE/β⁰-thalassemia"
+  ]
+ },
+ "SI134|Ro401–404|HE4": {
+  "interp": "ผู้ป่วยถูก<b>งูแมวเซา (Russell's viper, Daboia siamensis)</b> กัด — ถามภาวะแทรกซ้อนทาง systemic ที่พบบ่อยที่สุดในระยะเฉียบพลัน ต้องรู้ว่างูพิษแต่ละกลุ่มในไทยมีพิษต่อระบบใด (hematotoxic, neurotoxic หรือ myotoxic)",
+  "why": "พิษแมวเซาเป็น <b>hematotoxin</b> มี <b>factor X activator (RVV-X)</b> และ <b>factor V activator (RVV-V)</b> กระตุ้นการแข็งตัวของเลือดในหลอดเลือดจนใช้ fibrinogen และ clotting factors หมด เรียกว่า <b>venom-induced consumption coagulopathy (VICC)</b> ทำให้เลือดไม่แข็งตัว เลือดออกตามไรฟัน จุดเจาะเลือด ปัสสาวะเป็นเลือด และเลือดออกในสมอง · อีกปัญหาเด่นของแมวเซาคือ <b>AKI</b> จาก intravascular hemolysis, microangiopathy, hypotension และพิษต่อท่อไตโดยตรง ต้องดูปัสสาวะและ creatinine อย่างน้อย 3–4 วัน · ตรวจข้างเตียงด้วย <b>20-minute whole blood clotting test (20WBCT)</b>: เลือดไม่แข็งใน 20 นาที = coagulopathy → ให้ <b>monovalent Russell's viper antivenom</b> ทาง IV แล้วตรวจ 20WBCT ซ้ำทุก 6 ชั่วโมง ให้ซ้ำจนเลือดแข็ง · กลุ่ม hematotoxic อื่นในไทยคืองูกะปะและงูเขียวหางไหม้ ส่วนงูเห่า งูจงอาง งูสามเหลี่ยม งูทับสมิงคลาเป็น neurotoxic · ไฟล์ SI134 เฉลย <b>E Consumptive coagulopathy (DIC)</b> โดยอธิบายว่าพิษกระตุ้น factor X และ V และเกิด AKI ร่วม",
+  "wrong": {
+   "A": "Neuromuscular paralysis (ptosis, ophthalmoplegia, กลืนลำบาก จนหายใจล้มเหลว) เกิดจาก neurotoxin ของ elapid: งูเห่าและงูจงอางเป็น postsynaptic (α-neurotoxin) ส่วนงูสามเหลี่ยมและงูทับสมิงคลาเป็น presynaptic (β-bungarotoxin) · แมวเซาในไทยไม่ทำให้อัมพาตเด่น · จะถูกถ้าเป็นชายอายุ 35 ปีถูกงูทับสมิงคลากัดขณะนอนบนพื้นตอนกลางคืน แผลแทบไม่บวม 6 ชั่วโมงต่อมาหนังตาตก กลืนลำบาก",
+   "B": "Myasthenic crisis คือกล้ามเนื้อหายใจอ่อนแรงในผู้ป่วย myasthenia gravis จาก autoantibody ต่อ acetylcholine receptor ถูกกระตุ้นด้วยการติดเชื้อ ผ่าตัด หรือยา (aminoglycoside, fluoroquinolone, magnesium) ไม่เกี่ยวกับพิษงูแมวเซา · จะถูกถ้าเป็นหญิงอายุ 32 ปี เป็น MG กินยา pyridostigmine อยู่ ติดเชื้อปอดอักเสบได้ levofloxacin แล้วหายใจลำบาก FVC 15 mL/kg ต้องใส่ท่อช่วยหายใจ",
+   "C": "Acute cholangitis คือการติดเชื้อในทางเดินน้ำดีที่อุดตัน (นิ่ว มะเร็ง stricture) มี Charcot triad ไข้ ปวดท้องขวาบน ตัวเหลือง รักษาด้วย antibiotic และ biliary drainage (ERCP) ไม่เกี่ยวกับพิษงู · จะถูกถ้าเป็นหญิงอายุ 65 ปี มีนิ่วในถุงน้ำดี ไข้หนาวสั่น ปวดใต้ชายโครงขวา ตัวเหลือง ALP และ bilirubin สูง ultrasound เห็น CBD 12 mm",
+   "D": "Acute rheumatic fever เป็นปฏิกิริยา immune หลัง group A Streptococcus pharyngitis ราว 2–4 สัปดาห์ วินิจฉัยด้วย Jones criteria (carditis, polyarthritis, chorea, erythema marginatum, subcutaneous nodules) ไม่ใช่ผลของพิษงู · จะถูกถ้าเป็นเด็กชายอายุ 10 ปี 3 สัปดาห์หลังเจ็บคอ มีข้ออักเสบย้ายที่ เข่าแล้วไปข้อเท้า มี mitral regurgitation murmur และ ASO สูง"
+  },
+  "trap": "คนสับสนเพราะจำว่า 'งูพิษทำให้อัมพาต' หรือเคยอ่านว่า Russell's viper ในศรีลังกาและอินเดียใต้ทำให้ neurotoxicity เล็กน้อยได้ · วิธีแยกในไทยให้จำตามชนิดงู: <b>แมวเซา กะปะ เขียวหางไหม้ = เลือด</b> · <b>เห่า จงอาง สามเหลี่ยม ทับสมิงคลา = ประสาท</b> · <b>งูทะเล = กล้ามเนื้อ (rhabdomyolysis)</b> · และแมวเซาเป็นชนิดที่ให้ AKI ร่วมเด่นที่สุด",
+  "summary": [
+   "แมวเซา (Daboia siamensis) = hematotoxic: factor X และ V activator → <b>VICC</b> (เลือดไม่แข็งตัว fibrinogen ต่ำ) ร่วมกับ <b>AKI</b> ที่พบบ่อย บางรายมี hypotension หรือ capillary leak",
+   "20WBCT: ใส่เลือด 2 mL ในหลอดแก้วใหม่ที่สะอาดและแห้ง ตั้งทิ้งไว้นิ่ง 20 นาทีแล้วเอียง ถ้ายังไม่แข็ง = coagulopathy ซึ่งสัมพันธ์กับ fibrinogen ที่ต่ำมาก เป็นข้อบ่งชี้ให้ antivenom",
+   "ข้อบ่งชี้ antivenom ของงูกลุ่ม hematotoxic: systemic bleeding, 20WBCT ไม่แข็ง, INR สูงหรือ platelet ต่ำชัดเจน · ให้ <b>monovalent antivenom</b> ของ สถานเสาวภา สภากาชาดไทย ทาง IV และเฝ้าระวัง anaphylaxis (เตรียม adrenaline)",
+   "หลังให้ antivenom ตรวจ 20WBCT ทุก 6 ชั่วโมง ถ้ายังไม่แข็งให้ซ้ำ · ติดตามปัสสาวะ creatinine และ K ทุกวัน AKI บางรายต้องทำ dialysis",
+   "Neurotoxic (เห่า จงอาง สามเหลี่ยม ทับสมิงคลา): ptosis เป็นอาการแรก → bulbar palsy → respiratory failure · ใส่ท่อช่วยหายใจตั้งแต่เริ่มกลืนลำบาก งูเห่าตอบสนองต่อ neostigmine ได้บางส่วน",
+   "ปฐมพยาบาล: ให้อวัยวะนิ่ง (immobilization) และนำส่งโรงพยาบาล · ห้ามกรีดแผล ดูดพิษ ขันชะเนาะแน่น หรือประคบน้ำแข็ง",
+   "งูทะเล: myotoxin → rhabdomyolysis ปวดกล้ามเนื้อ ปัสสาวะสีโคล่า hyperkalemia และ AKI ตามมา"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ E ความมั่นใจสูง — ตรงกับคีย์ในไฟล์ SI134 และ WHO SEARO Guidelines for the Management of Snakebites 2nd ed. (2016) ที่จัด Russell's viper เป็นงูพิษต่อเลือดเด่นร่วมกับ AKI · ไฟล์หมายเหตุว่ารูปงูใน recall ใช้ไม่ได้จึงตัดออก แต่โจทย์ระบุชื่องูแล้วจึงไม่กระทบคำตอบ · จุดที่ควรรู้คือคำว่า DIC ในเชิงเทคนิค VICC ต่างจาก DIC ทั่วไปตรงที่ไม่มี microthrombosis อวัยวะล้มเหลวกระจาย และหายเร็วเมื่อพิษถูก neutralize",
+  "mnemonic": "<b>แมวเซา = เลือดไม่แข็ง + ไตวาย · เห่า/สามเหลี่ยม = หนังตาตก · ทะเล = กล้ามสลาย</b>",
+  "guide": "WHO Regional Office for South-East Asia. Guidelines for the Management of Snakebites 2nd ed. (2016) · Harrison's Principles of Internal Medicine 21e (2022) ch. Disorders Caused by Venomous Snakebites",
+  "variants": [
+   "ชาวนาถูกงูกะปะกัดที่เท้า บวมลามถึงเข่า มีตุ่มน้ำ 20WBCT เลือดไม่แข็ง → ให้ Malayan pit viper monovalent antivenom ทาง IV",
+   "ชายถูกงูเห่ากัด 2 ชั่วโมงต่อมาหนังตาตก พูดไม่ชัด กลืนน้ำลายไม่ได้ → ใส่ท่อช่วยหายใจ ให้ cobra antivenom",
+   "ชาวประมงถูกงูทะเลกัด ปวดกล้ามเนื้อทั้งตัว ปัสสาวะสีน้ำตาลเข้ม CK 80,000 K 6.8 → rhabdomyolysis จาก myotoxin ให้น้ำเกลือมาก แก้ hyperkalemia และ antivenom",
+   "ผู้ป่วยถูกงูกัดไม่ทราบชนิด แผลบวมเล็กน้อย 20WBCT ปกติ ไม่มีอาการทางระบบประสาท → สังเกตอาการในโรงพยาบาลอย่างน้อย 24 ชั่วโมงและตรวจ 20WBCT ซ้ำ ยังไม่ให้ antivenom"
+  ]
+ },
+ "SI134|Ro401–404|HE5": {
+  "interp": "ผู้ป่วย <b>acute lymphoblastic leukemia</b> ได้ยาเคมีบำบัดร่วมกับ <b>corticosteroid</b> (dexamethasone/prednisolone เป็นแกนของสูตร ALL) — ถามความบกพร่องของภูมิคุ้มกันที่เกิดจากการรักษามากที่สุด ต้องรู้ว่า steroid และยา lymphotoxic กระทบ cell-mediated immunity และรู้ว่าแต่ละ immune defect ทำให้ติดเชื้ออะไร",
+  "why": "Glucocorticoid ทำให้ <b>lymphocyte apoptosis</b> (โดยเฉพาะ T cell) และย้าย lymphocyte ออกจากกระแสเลือด ลดการสร้าง IL-2 และ cytokine จึงกด <b>cell-mediated immunity</b> · สูตรรักษา ALL ใช้ steroid ขนาดสูงนานร่วมกับ vincristine, anthracycline, asparaginase, methotrexate และ 6-MP ซึ่งเป็น lymphotoxic เช่นกัน ผลคือ <b>T-cell lymphopenia</b> และ CD4 ต่ำนานหลายเดือน · ความเสี่ยงที่ตามมาคือเชื้อ intracellular และฉวยโอกาส: <b>Pneumocystis jirovecii (PJP)</b>, HSV/VZV, CMV, Candida/Cryptococcus, Listeria, Nocardia, TB reactivation · จึงให้ <b>co-trimoxazole prophylaxis</b> ตลอดการรักษา ALL และ acyclovir ในกลุ่มเสี่ยง · เคมีบำบัดทำให้ neutropenia ช่วง nadir (ราว 7–14 วันหลังยา) ได้ด้วย แต่เป็นผลชั่วคราวเป็นรอบ ส่วนผลที่โจทย์ชี้ด้วยการเน้น steroid คือ T cell · ไฟล์ SI134 เฉลย <b>B T-cell leukopenia</b> โดยให้เหตุผลว่า steroid และยา ALL ทำให้ T-cell lymphopenia จึงต้องให้ co-trimoxazole และหมายเหตุว่า neutropenia ก็คาดได้เช่นกัน",
+  "wrong": {
+   "A": "Complement deficiency ส่วนใหญ่เป็นแต่กำเนิด: C5–C9 (MAC) บกพร่อง → Neisseria meningitidis ซ้ำ ๆ · C3 บกพร่อง → เชื้อมีแคปซูลรุนแรง · C1–C4 บกพร่อง → SLE-like · เคมีบำบัดและ steroid ไม่ได้ทำให้ complement ขาด · จะถูกถ้าเป็นชายอายุ 22 ปีเป็น meningococcal meningitis ครั้งที่สองในรอบ 3 ปี CH50 ต่ำมาก หรือผู้ป่วย PNH ที่ได้ eculizumab (C5 inhibitor)",
+   "C": "Asplenia (หลังตัดม้าม sickle cell disease หรือ functional asplenia) ทำให้กำจัดเชื้อมีแคปซูลในเลือดไม่ได้ เสี่ยง overwhelming post-splenectomy infection จาก S. pneumoniae, H. influenzae type b, N. meningitidis · เคมีบำบัดไม่ทำให้ไม่มีม้าม · จะถูกถ้าเป็นชายอายุ 40 ปีตัดม้ามหลังอุบัติเหตุรถยนต์ 2 ปีก่อน ไม่ได้รับวัคซีน มาด้วยไข้สูง ความดันต่ำ purpura fulminans 12 ชั่วโมง",
+   "D": "Phagocytic defect ในเชิงปริมาณคือ neutropenia ซึ่งเคมีบำบัดทำได้จริงช่วง nadir ทำให้ febrile neutropenia จาก gram-negative (Pseudomonas) และเชื้อรา (Aspergillus, Candida) · แต่คำถามเน้นผลของ steroid ร่วมกับสูตร ALL ซึ่งไฟล์เลือก T cell · จะถูกถ้าเป็นชายอายุ 50 ปี AML หลังได้ induction 7+3 วันที่ 10 ANC 200/µL ไข้ 38.8 °C",
+   "E": "Selective IgA deficiency เป็น primary immunodeficiency ที่พบบ่อยที่สุด (IgA &lt;7 mg/dL แต่ IgG IgM ปกติ) ส่วนใหญ่ไม่มีอาการ บางรายติดเชื้อทางเดินหายใจและ Giardia ซ้ำ ๆ และแพ้รุนแรงเมื่อได้เลือดที่มี IgA · ไม่ได้เกิดจากเคมีบำบัด · จะถูกถ้าเป็นหญิงอายุ 25 ปี sinusitis ซ้ำ ๆ ท้องเสียเรื้อรังจาก Giardia และเกิด anaphylaxis ระหว่างรับเลือดครั้งแรก"
+  },
+  "trap": "คนเลือก phagocytic defect เพราะนึกถึง febrile neutropenia ซึ่งเป็นภาวะติดเชื้อที่เจอบ่อยหลังเคมีบำบัด · วิธีแยกให้ดูว่าโจทย์เน้นยาอะไร: เน้น <b>corticosteroid + ALL regimen</b> → T cell (PJP, ไวรัส, เชื้อรา) · เน้น <b>nadir หลังเคมีบำบัด ANC &lt;500</b> → neutrophil (gram-negative, Aspergillus) · ส่วน complement, IgA และ asplenia ส่วนใหญ่เป็นแต่กำเนิดหรือจากการผ่าตัด ไม่ใช่ผลของยา",
+  "summary": [
+   "แกนของคำถาม: steroid + สูตรรักษา ALL → <b>T-cell lymphopenia</b> (cell-mediated immunity ต่ำ) → PJP, HSV/VZV, CMV, เชื้อรา, Listeria, Nocardia, TB · ให้ co-trimoxazole prophylaxis",
+   "Glucocorticoid: lymphocyte apoptosis, ลด IL-2, ลด macrophage function และ demargination ทำให้ neutrophil ในเลือดสูงขึ้นแต่ทำงานลดลง · ความเสี่ยง PJP ชัดเมื่อ prednisone ≥20 mg/วัน นาน ≥4 สัปดาห์ร่วมกับ immunosuppressant อื่น",
+   "Neutropenia หลังเคมีบำบัด: <b>febrile neutropenia</b> = ANC &lt;500 (หรือคาดว่าจะ &lt;500 ใน 48 ชม.) ร่วมกับไข้ ≥38.3 °C ครั้งเดียวหรือ ≥38.0 °C นาน 1 ชม. → antipseudomonal β-lactam (cefepime, piperacillin-tazobactam) ภายใน 60 นาที",
+   "Humoral defect (hypogammaglobulinemia จาก CLL, myeloma, rituximab) → เชื้อมีแคปซูล เช่น S. pneumoniae ติดเชื้อทางเดินหายใจซ้ำ ๆ · IVIG เมื่อ IgG ต่ำร่วมกับติดเชื้อรุนแรงซ้ำ",
+   "Asplenia → S. pneumoniae, Hib, N. meningitidis · ให้วัคซีนอย่างน้อย 2 สัปดาห์ก่อนตัดม้ามแบบนัด หรือ 2 สัปดาห์หลังผ่าตัดฉุกเฉิน",
+   "Complement: terminal (C5–C9) → Neisseria ซ้ำ · ผู้ได้ eculizumab ต้องฉีดวัคซีน meningococcal ก่อน · C1 esterase inhibitor deficiency → hereditary angioedema",
+   "Tumor lysis syndrome ช่วง induction ของ ALL (hyperuricemia, hyperkalemia, hyperphosphatemia, hypocalcemia) ป้องกันด้วยน้ำเกลือมากร่วมกับ allopurinol หรือ rasburicase"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ B ความมั่นใจปานกลาง — ตรงกับคีย์ในไฟล์ SI134 เพราะ steroid และยาในสูตร ALL ทำให้ lymphopenia เด่นจนเป็นเหตุผลของ co-trimoxazole prophylaxis ตาม NCCN Prevention and Treatment of Cancer-Related Infections (2024) · แต่ไฟล์เองเตือน (⚠) ว่า neutropenia หรือ phagocytic defect ก็เป็นผลที่คาดได้ของเคมีบำบัด ถ้าข้อสอบจริงเน้นช่วง nadir หรือไข้หลังยา คำตอบอาจเป็น D ได้ ต้องอ่านบริบทในห้องสอบ",
+  "mnemonic": "<b>Steroid ฆ่า T → PJP · Chemo nadir ฆ่า N → Pseudomonas · ไม่มีม้าม → แคปซูล</b>",
+  "guide": "NCCN Clinical Practice Guidelines in Oncology: Prevention and Treatment of Cancer-Related Infections (v.2024) · IDSA Clinical Practice Guideline for the Use of Antimicrobial Agents in Neutropenic Patients with Cancer (2010 update) · Harrison's Principles of Internal Medicine 21e (2022) ch. Infections in Patients with Cancer",
+  "variants": [
+   "ผู้ป่วย ALL ระหว่าง maintenance ไม่ได้กิน co-trimoxazole ไข้ ไอแห้ง SpO2 88% CXR bilateral ground-glass LDH สูง → Pneumocystis pneumonia ให้ high-dose co-trimoxazole",
+   "ผู้ป่วย SLE ได้ prednisolone 40 mg/วัน ร่วมกับ cyclophosphamide นาน 2 เดือน → ให้ co-trimoxazole ป้องกัน PJP",
+   "ผู้ป่วยมะเร็งหลังเคมีบำบัดวันที่ 9 ANC 300 ไข้ 38.5 °C ความดันปกติ → เพาะเชื้อแล้วให้ cefepime ภายใน 1 ชั่วโมง",
+   "ผู้ป่วย CLL ปอดอักเสบจาก S. pneumoniae ปีละ 3 ครั้ง IgG 300 mg/dL → hypogammaglobulinemia พิจารณา IVIG ทดแทน"
+  ]
+ },
+ "SI134|Ro401–404|HE6": {
+  "interp": "ผู้ป่วยม้ามโต blood smear มี <b>granulocytosis มาก</b> และเห็น granulocyte <b>ครบทุกระยะของการเจริญ</b> (myeloblast เล็กน้อย, promyelocyte, myelocyte, metamyelocyte, band, neutrophil) — ถามการวินิจฉัย ต้องแยก myeloproliferative neoplasm จาก acute leukemia, CLL และ myelofibrosis จากลักษณะ smear",
+  "why": "CML เป็น myeloproliferative neoplasm จาก <b>t(9;22)(q34;q11) = Philadelphia chromosome</b> สร้าง fusion gene <b>BCR::ABL1</b> ซึ่งเป็น tyrosine kinase ทำงานตลอดเวลา ทำให้ granulocyte เพิ่มจำนวนแต่ยังเจริญได้ครบ · smear ใน chronic phase จึงเห็น WBC มักสูงมาก (มัก &gt;50,000–100,000/µL) มี granulocyte <b>ทุกระยะ</b> โดย <b>myelocyte มากกว่า metamyelocyte (myelocyte bulge)</b>, <b>basophilia</b> และ eosinophilia, blast น้อย (chronic phase blast &lt;10%), platelet ปกติหรือสูง · ตรวจร่างกายพบ<b>ม้ามโต</b>ราวครึ่งหนึ่ง บางรายโตถึงอุ้งเชิงกราน · ยืนยันด้วย BCR::ABL1 (RT-PCR หรือ FISH) หรือ cytogenetics และทำ bone marrow เพื่อบอก phase · รักษาด้วย <b>tyrosine kinase inhibitor</b> (imatinib, dasatinib, nilotinib) ติดตาม BCR::ABL1 IS เป้า major molecular response ≤0.1% ที่ 12 เดือน (ELN 2020) · ไฟล์ SI134 เฉลย <b>D Chronic myeloid leukemia (CML)</b> โดยระบุ splenomegaly + leukocytosis ครบทุกระยะ (myelocyte, metamyelocyte, basophilia) แล้ว confirm ด้วย BCR-ABL/Philadelphia chromosome",
+  "wrong": {
+   "A": "Primary myelofibrosis (MPN ที่มี JAK2 ~60%, CALR ~25%, MPL) ทำให้ไขกระดูกเป็นพังผืด เกิด extramedullary hematopoiesis ม้ามโตมากได้เหมือนกัน แต่ smear เป็น <b>leukoerythroblastic</b> (NRBC ร่วมกับ immature granulocyte) และ <b>teardrop cell</b> เด่น WBC ไม่ได้สูงมาก ไขกระดูก dry tap · จะถูกถ้าเป็นชายอายุ 65 ปีซีด ม้ามโตถึงสะดือ smear มี teardrop cell NRBC และ myelocyte ประปราย bone marrow aspiration ได้ dry tap",
+   "B": "AML มี <b>myeloblast ≥20%</b> ในเลือดหรือไขกระดูก (WHO) มักเห็น Auer rod และมี hiatus leukemicus คือมี blast กับ neutrophil โตเต็มที่แต่ขาดระยะกลาง ไม่ได้มีครบทุกระยะ อาการเร็วเป็นสัปดาห์ด้วยซีด ไข้ เลือดออก · จะถูกถ้าเป็นชายอายุ 55 ปี ไข้ เลือดออกตามไรฟัน 2 สัปดาห์ Hb 7 platelet 20,000 smear มี blast 60% และมี Auer rod",
+   "C": "CLL คือ monoclonal B lymphocyte ขนาดเล็กโตเต็มที่ ≥5,000/µL มี smudge cell บน smear immunophenotype CD5+ CD19+ CD23+ พบในผู้สูงอายุ ต่อมน้ำเหลืองโตทั่วไปมากกว่าม้ามโตเด่น · เซลล์ที่เพิ่มเป็น lymphocyte ไม่ใช่ granulocyte · จะถูกถ้าเป็นชายอายุ 70 ปี ต่อมน้ำเหลืองโตทั่วตัว lymphocyte 40,000/µL smear มี smudge cell จำนวนมาก",
+   "E": "ALL พบมากในเด็กอายุ 2–5 ปี มี <b>lymphoblast</b> (TdT+) ในเลือดและไขกระดูก มีซีด ไข้ เลือดออก ปวดกระดูก ต่อมน้ำเหลืองตับม้ามโต บางชนิด T-ALL มี mediastinal mass · ไม่มี granulocyte ครบทุกระยะ · จะถูกถ้าเป็นเด็กชายอายุ 4 ปี ซีด ปวดขา จ้ำเลือดตามตัว platelet 15,000 smear มี lymphoblast 70% TdT บวก"
+  },
+  "trap": "คนสับสนระหว่าง CML กับ <b>leukemoid reaction</b> และ myelofibrosis เพราะทั้งหมดมี immature granulocyte ในเลือด · วิธีแยก: CML มี <b>basophilia + myelocyte bulge + ม้ามโต + WBC สูงมาก</b> · leukemoid reaction มีสาเหตุ (ติดเชื้อรุนแรง) มี toxic granulation, Döhle body ไม่มี basophilia และ metamyelocyte/band มากกว่า myelocyte · myelofibrosis มี teardrop cell และ NRBC เด่นแต่ WBC ไม่สูงมาก",
+  "summary": [
+   "แกนของคำถาม: ม้ามโต + granulocytosis ที่มีเซลล์ทุกระยะ (myelocyte bulge, basophilia) = <b>CML</b> → ยืนยันด้วย <b>BCR::ABL1</b> (Philadelphia chromosome t(9;22))",
+   "Phase ของ CML: chronic phase (ส่วนใหญ่ตอนวินิจฉัย) blast &lt;10% · blast phase ≥20% (WHO) หรือ ≥30% (ELN) · WHO 5th ed. (2022) ตัด accelerated phase ออก ใช้ high-risk features แทน",
+   "การรักษา: TKI รุ่นแรก imatinib หรือรุ่นสอง dasatinib, nilotinib, bosutinib · ติดตาม BCR::ABL1 IS: ≤10% ที่ 3 เดือน, ≤1% ที่ 6 เดือน, ≤0.1% (MMR) ที่ 12 เดือน (ELN 2020)",
+   "T315I mutation ดื้อ TKI ส่วนใหญ่ ใช้ ponatinib หรือ asciminib · allogeneic stem cell transplant สำหรับ blast phase หรือดื้อยาหลายตัว",
+   "Leukemoid reaction: WBC &gt;50,000 จากติดเชื้อรุนแรง ไฟไหม้ หรือ C. difficile · toxic granulation, Döhle body, LAP score สูง (CML ต่ำ) ไม่มี basophilia",
+   "MPN อื่น: polycythemia vera (JAK2 V617F ~95%), essential thrombocythemia และ primary myelofibrosis (JAK2, CALR, MPL) · CML เป็น MPN ชนิดเดียวที่มี BCR::ABL1",
+   "WBC สูงมากใน CML อาจเกิด leukostasis (สับสน ตามัว หายใจลำบาก priapism) และ hyperuricemia → hydroxyurea ลด WBC และ allopurinol ก่อนเริ่ม TKI"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ D ความมั่นใจสูง — ตรงกับคีย์ในไฟล์ SI134 และ ELN 2020 recommendations for treating CML ที่ใช้ภาพ smear แบบ granulocyte ครบทุกระยะร่วมกับม้ามโตเป็นลักษณะเด่นของ chronic phase · ในเว็บตัดตัวย่อในวงเล็บออกจากช้อยตามกติกาเว็บ ไม่กระทบเนื้อหา · คำว่า granulocytosis 'ทุกระยะ' คือคำสำคัญที่แยกจาก AML ซึ่งมี blast และขาดระยะกลาง",
+  "mnemonic": "<b>CML = ม้ามโต + ครบทุกระยะ + Baso สูง → BCR::ABL1 → TKI</b>",
+  "guide": "European LeukemiaNet 2020 recommendations for treating chronic myeloid leukemia (Hochhaus et al., Leukemia 2020) · NCCN Guidelines: Chronic Myeloid Leukemia (v.2025) · WHO Classification of Haematolymphoid Tumours 5th ed. (2022)",
+  "variants": [
+   "ชายอายุ 45 ปี จุกแน่นท้องซ้ายบน WBC 180,000 basophil 8% platelet 600,000 → CML chronic phase ส่ง BCR::ABL1 แล้วเริ่ม imatinib",
+   "ผู้ป่วย CML กิน imatinib 12 เดือน BCR::ABL1 IS 5% → ไม่ตอบสนองตามเป้า ตรวจ adherence และ kinase domain mutation แล้วเปลี่ยนเป็น TKI รุ่นสอง",
+   "ผู้ป่วย CML ควบคุมได้ดี 4 ปี ต่อมามีไข้ ซีด blast ในเลือด 35% → blast phase (blast crisis)",
+   "ผู้ป่วยปอดอักเสบรุนแรง WBC 60,000 มี toxic granulation และ band เยอะ ไม่มี basophilia → leukemoid reaction รักษาการติดเชื้อ"
+  ]
+ },
+ "SI134|Ro401–404|HE7": {
+  "interp": "ผู้ป่วยมี <b>ต่อมน้ำเหลืองโตทั่วตัว</b> และ blood smear เห็น <b>myelocyte และ metamyelocyte</b> — ถามการตรวจที่ยืนยันโรคที่สงสัย ต้องตีความว่า immature granulocyte ในเลือดร่วมกับต่อมน้ำเหลืองโตชี้ไปทาง CML หรือทางไขกระดูกถูกแทรก (myelophthisis, leukoerythroblastic picture)",
+  "why": "Myelocyte และ metamyelocyte ในเลือดเกิดได้สามแบบ: <b>CML</b> (WBC สูงมาก basophilia ม้ามโต), <b>leukemoid reaction</b> (ติดเชื้อรุนแรง) และ <b>leukoerythroblastic picture</b> (immature granulocyte ร่วมกับ NRBC และ teardrop cell) จาก <b>myelophthisis</b> คือไขกระดูกถูกแทรกด้วย lymphoma, มะเร็งที่แพร่กระจาย (เต้านม ปอด ต่อมลูกหมาก), granulomatous infection (TB, fungus) หรือพังผืด · CML chronic phase ไม่ค่อยมีต่อมน้ำเหลืองโตทั่วตัว ดังนั้น<b>ต่อมน้ำเหลืองโต + immature granulocyte</b> จึงชวนนึกถึงโรคที่แทรกไขกระดูก · การตรวจที่ตอบได้คือ <b>bone marrow aspiration และ trephine biopsy</b> ซึ่งเห็นเซลล์ที่แทรก พังผืด granuloma และบอก cellularity · biopsy จำเป็นเพราะ aspiration มักได้ <b>dry tap</b> เมื่อมีพังผืดหรือเซลล์อัดแน่น · ไฟล์ SI134 เฉลย <b>D Bone marrow biopsy</b> โดยอธิบายว่าภาพที่ตั้งใจคือ leukoerythroblastic smear จาก marrow infiltration และระบุว่าคีย์ rotation 401-402 เลือก Philadelphia chromosome testing",
+  "wrong": {
+   "A": "Flow cytometry ใช้แยกชนิด acute leukemia (myeloid vs lymphoid) และ clonality ของ lymphoid cell เช่น CLL หรือ lymphoma ในเลือด แต่ไม่บอกการแทรกของไขกระดูก พังผืด หรือ granuloma · จะถูกถ้าเป็นชายอายุ 60 ปี lymphocyte 25,000/µL เซลล์เล็กโตเต็มที่ smudge cell มาก ต้องการยืนยัน CLL ด้วย CD5+ CD23+ light chain restriction",
+   "B": "FNA ของต่อมน้ำเหลืองได้เพียงเซลล์กระจาย ไม่เห็น <b>architecture</b> จึงจัดชนิด lymphoma ไม่ได้ (ต้อง excisional biopsy) และไม่ได้อธิบายความผิดปกติในเลือด · มีที่ใช้คัดกรองมะเร็งที่แพร่มาต่อมน้ำเหลืองหรือ TB · จะถูกถ้าเป็นชายอายุ 58 ปีสูบบุหรี่ มีก้อนที่ supraclavicular ข้างขวาแข็ง ต้องการพิสูจน์ metastatic squamous cell carcinoma เบื้องต้น",
+   "C": "SPEP หา monoclonal protein (M-spike) ใน multiple myeloma, MGUS, Waldenström · ไม่ได้ช่วยวินิจฉัยภาวะที่มี immature granulocyte ในเลือด · จะถูกถ้าเป็นชายอายุ 68 ปี ปวดหลัง ซีด Cr 2.5 Ca 11.8 smear มี rouleaux และ globulin สูง",
+   "E": "Philadelphia chromosome/BCR::ABL1 ยืนยัน CML ซึ่งเป็นคำตอบเมื่อภาพเป็น WBC สูงมาก basophilia และม้ามโต (คีย์ rotation 401-402 เลือกตัวนี้) แต่เมื่อโจทย์ชูต่อมน้ำเหลืองโตทั่วตัว การตรวจ Ph ไม่บอกสาเหตุอื่นที่แทรกไขกระดูก · จะถูกถ้าเป็นชายอายุ 45 ปีม้ามโตถึงสะดือ WBC 150,000 มี myelocyte bulge basophil 10% platelet 500,000 ต่อมน้ำเหลืองไม่โต"
+  },
+  "trap": "คนเห็น myelocyte/metamyelocyte แล้วโยงเข้า CML ทันทีจึงตอบ Philadelphia chromosome (ซึ่งคือคีย์ rotation 401-402) · วิธีแยกให้มองสิ่งที่มาคู่กัน: <b>ม้ามโต + WBC สูงมาก + basophilia</b> → BCR::ABL1 · <b>ต่อมน้ำเหลืองโต, cytopenia, NRBC, teardrop cell</b> → ไขกระดูกถูกแทรก → bone marrow biopsy · ไฟล์อ้างว่าข้อเดียวกันใน SI133 มี pancytopenia และ NRBC ซึ่ง recall SI134 น่าจะตกหล่น",
+  "summary": [
+   "แกนของคำถาม: immature granulocyte ในเลือด + ต่อมน้ำเหลืองโตทั่วตัว → นึกถึง <b>leukoerythroblastic picture / myelophthisis</b> → ยืนยันด้วย <b>bone marrow aspiration + trephine biopsy</b>",
+   "Leukoerythroblastic blood picture = immature granulocyte (myelocyte, metamyelocyte) + <b>NRBC</b> ± teardrop cell · สาเหตุ: มะเร็งแพร่กระจายเข้าไขกระดูก, lymphoma, myelofibrosis, TB หรือ fungal infection, และภาวะ stress รุนแรง",
+   "Trephine biopsy เห็น architecture, cellularity, พังผืด (reticulin stain) และ granuloma · aspiration เห็นรูปร่างเซลล์และส่ง flow, cytogenetics, culture · dry tap บ่งพังผืดหรือเซลล์อัดแน่น",
+   "CML chronic phase ต่อมน้ำเหลืองโตไม่บ่อย ถ้ามีต่อมน้ำเหลืองโตใน CML ต้องสงสัย extramedullary blast crisis",
+   "Lymphoma ต้องใช้ <b>excisional lymph node biopsy</b> เพื่อดู architecture · bone marrow biopsy ใช้ทั้งวินิจฉัยเมื่อแทรกไขกระดูกและ staging",
+   "Disseminated TB หรือ histoplasmosis/talaromycosis ในผู้ติดเชื้อ HIV แทรกไขกระดูกได้ ส่ง bone marrow เพาะเชื้อร่วมกับ AFB stain",
+   "Leukemoid reaction: immature granulocyte ในเลือดจากติดเชื้อรุนแรง มี toxic granulation, Döhle body ไม่มี NRBC จำนวนมาก หายเมื่อรักษาสาเหตุ"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ D ความมั่นใจปานกลาง — ตรงกับเฉลยในไฟล์ SI134 ที่ให้น้ำหนักกับต่อมน้ำเหลืองโตและเทียบกับข้อเดียวกันใน SI133 (มี pancytopenia, NRBC) และ SI127 (myelophthisic anemia) · แต่<b>คีย์ rotation 401-402 เลือก E Philadelphia chromosome testing</b> โดยมองว่า myelocyte/metamyelocyte ชี้ CML · ทั้งสองฝั่งมีเหตุผล: ถ้าในห้องสอบโจทย์มีม้ามโต WBC สูงมาก basophilia ให้ตอบ Ph · ถ้ามี cytopenia NRBC teardrop หรือต่อมน้ำเหลืองโต ให้ตอบ bone marrow biopsy ตาม ICSH และ WHO 5th ed. (2022)",
+  "mnemonic": "<b>ม้าม + WBC พุ่ง + Baso → Ph · ต่อมโต + NRBC + Teardrop → เจาะไขกระดูก</b>",
+  "guide": "WHO Classification of Haematolymphoid Tumours 5th ed. (2022) · ICSH guidelines for the standardization of bone marrow specimens and reports (Lee et al., Int J Lab Hematol 2008) · Harrison's Principles of Internal Medicine 21e (2022) ch. Bone Marrow Failure Syndromes",
+  "variants": [
+   "หญิงอายุ 55 ปีเคยผ่าตัดมะเร็งเต้านม ปวดหลัง ซีด platelet 60,000 smear มี NRBC myelocyte และ teardrop cell → bone marrow metastasis ยืนยันด้วย bone marrow trephine biopsy",
+   "ชายอายุ 35 ปี HIV CD4 30 ไข้เรื้อรัง pancytopenia ตับม้ามโต → bone marrow aspiration และ biopsy ส่ง AFB และเพาะเชื้อรา (TB, Talaromyces)",
+   "ชายอายุ 50 ปีม้ามโตมาก Hb 9 teardrop cell เด่น bone marrow aspiration dry tap → primary myelofibrosis ตรวจ JAK2, CALR, MPL",
+   "ผู้ป่วย CML กิน TKI อยู่ ต่อมา lymph node ที่คอโตเร็ว biopsy พบ myeloblast → extramedullary blast phase"
+  ]
+ },
+ "SI134|Ro401–404|HE8": {
+  "interp": "ชายมีไข้ 4 วัน แล้วตามด้วย<b>ปัสสาวะสีเข้ม</b> 2 วัน — ปัสสาวะดำหลังไข้ในผู้ชายชวนนึกถึง <b>hemoglobinuria จาก acute intravascular hemolysis</b> ที่ถูกกระตุ้นด้วย oxidative stress ของการติดเชื้อ ถามการตรวจหาสาเหตุ ต้องนึกถึงโรคถ่ายทอดทาง X-linked ที่พบบ่อยที่สุดในไทย",
+  "why": "<b>G6PD</b> สร้าง NADPH ใน hexose monophosphate shunt เพื่อรักษา reduced glutathione ปกป้องเม็ดเลือดแดงจาก oxidant · เมื่อขาด (X-linked พบในชายไทยราว 10–15%) แล้วเจอ <b>oxidative stress</b> เช่น<b>การติดเชื้อ (สาเหตุที่พบบ่อยที่สุด)</b> ยา (primaquine, dapsone, sulfonamide, nitrofurantoin, rasburicase, methylene blue) หรือถั่วปากอ้า → Hb ถูกออกซิไดซ์ตกตะกอนเป็น <b>Heinz body</b> → เม็ดเลือดแตกในหลอดเลือด → <b>hemoglobinuria</b> ปัสสาวะสีโคล่าหรือดำ 1–3 วันหลังสิ่งกระตุ้น · smear เห็น bite cell, blister cell, Hb-contracted cell, ghost cell · ตรวจยืนยันด้วย <b>G6PD enzyme activity</b> (quantitative) หรือ fluorescent spot test · ควรตรวจซ้ำหลังหายราว <b>2–3 เดือน</b> เพราะช่วงเม็ดเลือดแตกเซลล์แก่ (enzyme ต่ำ) ถูกทำลายไปแล้ว เหลือ reticulocyte ที่ enzyme สูงทำให้ผล false normal · ระหว่างนั้นรักษาด้วยหยุดสิ่งกระตุ้น ให้น้ำเพียงพอป้องกัน AKI และให้เลือดเมื่อซีดมาก · ไฟล์ SI134 เฉลย <b>A G6PD enzyme activity</b> โดยระบุว่าไข้ตามด้วยปัสสาวะดำในชาย = acute intravascular hemolysis จาก G6PD deficiency และควรตรวจหลังเหตุการณ์ไม่กี่สัปดาห์",
+  "wrong": {
+   "B": "Direct antiglobulin (Coombs) test หา IgG หรือ C3 เกาะบนผิวเม็ดเลือดแดงใน autoimmune hemolytic anemia, delayed hemolytic transfusion reaction และ drug-induced immune hemolysis · warm AIHA เป็น extravascular มี spherocyte ไม่ได้มีปัสสาวะดำหลังไข้แบบเฉียบพลันในชาย · จะถูกถ้าเป็นหญิงอายุ 30 ปีเป็น SLE ซีดเหลือง 3 สัปดาห์ ม้ามโต reticulocyte 10% smear มี spherocyte มาก",
+   "C": "Osmotic fragility test ตรวจเม็ดเลือดแดงทรงกลมที่แตกง่ายในน้ำเกลือเจือจาง ใช้กับ hereditary spherocytosis (ปัจจุบันนิยม EMA binding test) ซึ่งเป็นโรคเรื้อรังแบบ extravascular ม้ามโต นิ่วถุงน้ำดี · ในไทย OF test ยังใช้คัดกรอง thalassemia trait · จะถูกถ้าเป็นชายอายุ 18 ปี ตัวเหลืองเป็น ๆ หาย ๆ ตั้งแต่เด็ก ม้ามโต มีนิ่วในถุงน้ำดี smear มี spherocyte Coombs ลบ MCHC สูง",
+   "D": "Serum ferritin สะท้อนเหล็กสะสม ใช้วินิจฉัย iron deficiency (&lt;30 ng/mL) และ iron overload แต่ไม่บอกภาวะเม็ดเลือดแตกและสูงขึ้นได้จากการอักเสบ · จะถูกถ้าเป็นหญิงอายุ 40 ปีประจำเดือนมามาก อ่อนเพลีย Hb 8.5 MCV 68 RDW สูง Hb typing ปกติ ต้องการยืนยันขาดเหล็ก",
+   "E": "Hemoglobin typing แยกชนิด Hb ใน thalassemia และ hemoglobinopathy (A₂A, EA, EE, AE Bart's) ซึ่งเป็นภาวะ microcytic เรื้อรัง ไม่ใช่สาเหตุของปัสสาวะดำเฉียบพลันหลังไข้ · จะถูกถ้าเป็นหญิงตั้งครรภ์อายุ 26 ปี Hb 10.5 MCV 64 DCIP บวก ต้องการรู้ชนิดพาหะเพื่อประเมินคู่เสี่ยง"
+  },
+  "trap": "คนพลาดเพราะเห็นคำว่า hemolysis แล้วนึกถึง Coombs test ก่อน หรือเห็นไข้ + ปัสสาวะดำแล้วไปนึกถึง rhabdomyolysis หรือ malaria (blackwater fever) · วิธีแยกคือ<b>ชาย + สิ่งกระตุ้น oxidative (ไข้ ยา ถั่วปากอ้า) + ปัสสาวะดำเฉียบพลัน 1–3 วันหลัง</b> = G6PD · ต้องจำด้วยว่าตรวจระยะเฉียบพลันอาจได้ผลปกติลวง ควรตรวจซ้ำหลังหาย",
+  "summary": [
+   "แกนของคำถาม: ชาย ไข้ (oxidative stress) แล้วปัสสาวะดำ = acute intravascular hemolysis จาก <b>G6PD deficiency</b> → ตรวจ <b>G6PD enzyme activity</b>",
+   "G6PD deficiency: X-linked พบในชายไทยราว 10–15% สายพันธุ์ที่พบบ่อยในไทยคือ G6PD Viangchan และ Mahidol · หญิง heterozygote มีอาการได้จาก lyonization",
+   "สิ่งกระตุ้น: ติดเชื้อ (บ่อยสุด), ยา primaquine, tafenoquine, dapsone, sulfonamide, nitrofurantoin, rasburicase, methylene blue และถั่วปากอ้า (favism)",
+   "Smear: bite cell, blister cell, Hb-contracted cell, ghost cell · Heinz body เห็นด้วย supravital stain (crystal violet) · ร่วมกับ LDH สูง haptoglobin ต่ำ urine dipstick blood บวกแต่ไม่มี RBC",
+   "ตรวจ G6PD ช่วงเม็ดเลือดแตกหรือมี reticulocyte สูงอาจได้ false normal → ตรวจซ้ำหลังหาย 2–3 เดือน หรือใช้ quantitative assay เทียบกับ reticulocyte",
+   "รักษา: หยุดสิ่งกระตุ้น ให้สารน้ำรักษา urine output ป้องกัน AKI จาก hemoglobinuria ให้ PRC เมื่อซีดมากหรือมีอาการ · ภาวะนี้มักหายเองเพราะ reticulocyte ใหม่มี enzyme สูงกว่า",
+   "ก่อนให้ primaquine เพื่อ radical cure ของ P. vivax ต้องตรวจ G6PD · ถ้าขาด ใช้ primaquine 0.75 mg/kg สัปดาห์ละครั้ง 8 สัปดาห์ตาม WHO malaria guidelines"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ A ความมั่นใจสูง — ตรงกับคีย์ในไฟล์ SI134 และเป็นข้อที่ซ้ำหลายรอบในไฟล์ (SI127–SI133) · ประเด็นที่ควรรู้คือจังหวะการตรวจ: ไฟล์ระบุว่าตรวจได้ดีที่สุดหลังเหตุการณ์ไม่กี่สัปดาห์ ส่วน WHO Guidelines for Malaria (2024) และตำราโลหิตวิทยาเตือนว่าการตรวจช่วง reticulocytosis อาจให้ผลปกติลวงในชาย hemizygote ที่ขาดไม่มาก และพลาดได้ง่ายในหญิง heterozygote",
+  "mnemonic": "<b>ชาย + ไข้/ยา/ถั่วปากอ้า → ฉี่ดำ → G6PD (ตรวจซ้ำหลังหาย)</b>",
+  "guide": "WHO Guidelines for Malaria (2024) ส่วน G6PD testing ก่อน primaquine · Luzzatto L, Ally M, Notaro R. Glucose-6-phosphate dehydrogenase deficiency. Blood 2020 · Harrison's Principles of Internal Medicine 21e (2022) ch. Hemolytic Anemias",
+  "variants": [
+   "ชายอายุ 25 ปี ติดเชื้อ P. vivax ก่อนให้ primaquine 14 วัน → ตรวจ G6PD ก่อนเสมอ",
+   "เด็กชายอายุ 5 ปี กินถั่วปากอ้าแล้ว 24 ชั่วโมงต่อมาซีด ตัวเหลือง ปัสสาวะสีโคล่า → favism จาก G6PD deficiency",
+   "ผู้ป่วยมะเร็งได้ rasburicase ป้องกัน tumor lysis แล้วเกิด hemolysis และ methemoglobinemia → G6PD deficiency (ข้อห้ามของ rasburicase)",
+   "ชายวิ่งมาราธอนแล้วปัสสาวะสีโคล่า ปวดกล้ามเนื้อ CK 50,000 dipstick blood บวกแต่ไม่มี RBC → rhabdomyolysis (myoglobinuria) ไม่ใช่ G6PD"
+  ]
+ },
+ "SI134|Ro401–404|HE9": {
+  "interp": "หญิงมาด้วย<b>ประจำเดือนมามากและเลือดออกตามไรฟัน</b> (mucocutaneous bleeding แบบ primary hemostasis) Hb 12 ปกติ และมี <b>isolated thrombocytopenia</b> — ถามการวินิจฉัย ต้องแยกโรคเลือดออกจากรูปแบบเลือดออกและสายเลือดที่ผิดปกติ",
+  "why": "เลือดออกแบ่งเป็นสองแบบ: <b>primary hemostasis</b> (platelet, vWF) → petechiae, เลือดออกตามไรฟัน กำเดา ประจำเดือนมามาก เลือดออกทันทีหลังบาดแผล · <b>secondary hemostasis</b> (clotting factor) → hemarthrosis, muscle hematoma, เลือดออกซ้ำหลังผ่าตัด · โจทย์มีเลือดออกแบบ primary และมี<b>เกล็ดเลือดต่ำอย่างเดียว</b> Hb ปกติ WBC ปกติ = <b>immune thrombocytopenia (ITP)</b> ซึ่งเกิดจาก autoantibody ต่อ GPIIb/IIIa ทำให้ม้ามทำลายเกล็ดเลือดและยับยั้งการสร้างจาก megakaryocyte · ITP เป็น<b>การวินิจฉัยโดยแยกโรคอื่น</b>: smear ต้องไม่มี schistocyte หรือ blast ไม่มี pseudothrombocytopenia (EDTA clumping) ตรวจ HIV, HCV, HBV และทบทวนยา (heparin, quinine) ม้ามไม่โต · การรักษาเมื่อมีเลือดออกหรือ platelet &lt;30,000/µL: <b>prednisolone 1 mg/kg</b> หรือ dexamethasone 40 mg/วัน 4 วัน · เลือดออกรุนแรงให้ <b>IVIG</b> ร่วมกับ platelet transfusion · ไฟล์ SI134 เฉลย <b>B Immune thrombocytopenia (ITP)</b> โดยระบุว่า mucocutaneous bleeding + isolated thrombocytopenia + Hb ปกติ = ITP และต้องแยก HIV/HCV และยา",
+  "wrong": {
+   "A": "DIC เกิดในผู้ป่วยที่ป่วยหนักจากสาเหตุชัด (sepsis, ภาวะฉุกเฉินทางสูติกรรม, trauma, APL) มี PT/aPTT ยาว fibrinogen ต่ำ D-dimer สูง schistocyte และเลือดออกหลายที่ร่วมกับ thrombosis · ไม่ใช่เกล็ดเลือดต่ำอย่างเดียวในคนแข็งแรง · จะถูกถ้าเป็นชายอายุ 60 ปี septic shock จาก cholangitis เลือดซึมตามจุดเจาะ platelet 40,000 INR 2.5 fibrinogen 80 mg/dL",
+   "C": "Hemophilia A ขาด factor VIII ถ่ายทอด X-linked จึงแทบทั้งหมดเป็นชาย เลือดออกแบบ secondary hemostasis คือ hemarthrosis และ muscle hematoma aPTT ยาวแต่ platelet ปกติ · จะถูกถ้าเป็นเด็กชายอายุ 3 ปี เข่าบวมแดงร้อนหลังล้มเล็กน้อย น้าชายมีอาการเหมือนกัน aPTT 70 วินาที factor VIII 2%",
+   "D": "Aplastic anemia คือไขกระดูก hypocellular ทำให้ <b>pancytopenia</b> คือซีด ติดเชื้อ และเลือดออกพร้อมกัน ไม่ใช่เกล็ดเลือดต่ำอย่างเดียวโดย Hb ปกติ · จะถูกถ้าเป็นชายอายุ 25 ปี จ้ำเลือด ไข้ อ่อนเพลีย Hb 7 WBC 1,800 ANC 400 platelet 15,000 reticulocyte ต่ำ ไขกระดูก cellularity 10%",
+   "E": "Von Willebrand disease เป็นโรคเลือดออกถ่ายทอดที่พบบ่อยที่สุด ทำให้ menorrhagia และเลือดออกตามไรฟันได้เหมือนกัน แต่ <b>platelet count ปกติ</b> (ยกเว้น type 2B ต่ำเล็กน้อย) aPTT อาจยาวจาก factor VIII ต่ำ · จะถูกถ้าเป็นหญิงอายุ 18 ปี ประจำเดือนมามากตั้งแต่เริ่มมี เลือดออกนานหลังถอนฟัน แม่มีประวัติคล้ายกัน platelet 250,000 vWF antigen 25%"
+  },
+  "trap": "คนเลือก von Willebrand disease เพราะ menorrhagia + เลือดออกตามไรฟันเป็นภาพคลาสสิกของ vWD ในหญิง · วิธีแยกคือดู<b>จำนวนเกล็ดเลือด</b>: vWD เกล็ดเลือดปกติ ส่วน ITP ต่ำอย่างเดียว · ถ้ามีหลายสายต่ำให้นึกถึงไขกระดูก (aplastic, leukemia) ถ้ามี PT/aPTT ยาวร่วมให้นึกถึง DIC หรือโรคตับ",
+  "summary": [
+   "แกนของคำถาม: mucocutaneous bleeding + <b>isolated thrombocytopenia</b> + CBC สายอื่นปกติ + smear ปกติ = <b>ITP</b> (วินิจฉัยโดยแยกโรค)",
+   "ITP นิยาม platelet &lt;100,000/µL · primary ITP ไม่มีสาเหตุ · secondary ITP จาก SLE, HIV, HCV, H. pylori, CLL, antiphospholipid syndrome · ระยะ newly diagnosed &lt;3 เดือน, persistent 3–12 เดือน, chronic &gt;12 เดือน",
+   "ตรวจที่ต้องทำ: peripheral smear (ตัด pseudothrombocytopenia, TTP, leukemia), HIV, HCV, HBV · bone marrow ไม่จำเป็นในรายทั่วไป ยกเว้นอายุมากหรือมีความผิดปกติอื่น",
+   "รักษาเมื่อ platelet &lt;30,000/µL หรือมีเลือดออก: prednisolone 1 mg/kg (ไม่เกิน 6 สัปดาห์) หรือ dexamethasone 40 mg × 4 วัน · เลือดออกรุนแรง: IVIG 1 g/kg + steroid + platelet transfusion",
+   "Second-line (ASH 2019): thrombopoietin receptor agonist (eltrombopag, romiplostim), rituximab หรือ splenectomy (หลัง 12 เดือนขึ้นไปและฉีดวัคซีนก่อน)",
+   "Primary hemostasis defect: petechiae, purpura, เลือดกำเดา ไรฟัน menorrhagia · secondary hemostasis defect: hemarthrosis, deep muscle hematoma, เลือดออกซ้ำหลังผ่าตัด",
+   "vWD: platelet ปกติ, bleeding time ยาว, aPTT ยาวได้ · type 1 พบบ่อยสุด รักษาด้วย desmopressin · type 3 รุนแรงใช้ vWF-containing concentrate"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ B ความมั่นใจสูง — ตรงกับคีย์ในไฟล์ SI134 และ ASH 2019 guidelines for immune thrombocytopenia ที่ถือ ITP เป็นการวินิจฉัยโดยแยกโรคเมื่อมีเกล็ดเลือดต่ำอย่างเดียว · ในเว็บตัดตัวย่อในวงเล็บของช้อยออกตามกติกาเว็บ ไม่กระทบเนื้อหา · ในทางปฏิบัติหญิงวัยเจริญพันธุ์ที่เป็น ITP ควรตรวจ ANA ด้วยเพราะ SLE เป็นสาเหตุ secondary ที่สำคัญ",
+  "mnemonic": "<b>ออกไรฟัน/ประจำเดือน + Plt ต่ำอย่างเดียว = ITP · Plt ปกติ = vWD · ทุกสายต่ำ = ไขกระดูก</b>",
+  "guide": "American Society of Hematology 2019 guidelines for immune thrombocytopenia (Neunert et al., Blood Adv 2019) · Updated International Consensus Report on the Investigation and Management of Primary ITP (Provan et al., Blood Adv 2019)",
+  "variants": [
+   "หญิงอายุ 28 ปี petechiae ทั่วขา platelet 8,000 ไม่มีเลือดออกในอวัยวะสำคัญ → prednisolone 1 mg/kg หรือ dexamethasone 40 mg 4 วัน",
+   "ผู้ป่วย ITP platelet 5,000 มีเลือดออกในสมอง → IVIG ร่วมกับ high-dose steroid และ platelet transfusion",
+   "เกล็ดเลือด 40,000 จากเครื่องแต่ smear เห็นเกล็ดเลือดจับกลุ่ม ไม่มีเลือดออก → pseudothrombocytopenia เจาะซ้ำด้วยหลอด citrate",
+   "ผู้ป่วย ITP เรื้อรัง 18 เดือน ดื้อ steroid → thrombopoietin receptor agonist หรือ rituximab หรือ splenectomy"
+  ]
+ },
+ "SI134|Ro401–404|HE10": {
+  "interp": "ชายอายุ 40 ปี ซีดและเลือดออกตามไรฟัน smear เป็น RBC normocytic normochromic และ <b>myelocyte, metamyelocyte เด่น</b> — ถามการตรวจยืนยันโรค ช้อยมี <b>JAK2</b> อยู่ด้วยแสดงว่าข้อสอบมุ่งไปที่ myeloproliferative neoplasm จึงต้องเลือกระหว่าง Philadelphia chromosome กับ bone marrow biopsy",
+  "why": "Immature granulocyte (left-shifted granulocytosis) ในเลือดของผู้ใหญ่วัยกลางคน โดยไม่มีเรื่องติดเชื้อ ชวนนึกถึง <b>CML</b> · การวินิจฉัย CML ต้องพิสูจน์ <b>BCR::ABL1</b> ซึ่งเกิดจาก <b>t(9;22) Philadelphia chromosome</b> ทำได้จากเลือดด้วย RT-PCR (ใช้ติดตาม IS ต่อได้), FISH หรือ karyotype · ช้อยที่วางไว้ (JAK2 สำหรับ PV/ET/PMF, flow สำหรับ acute leukemia, SPEP สำหรับ myeloma) ยืนยันว่าข้อสอบต้องการให้เลือกการตรวจทางพันธุกรรมที่จำเพาะ · อาการซีดและเลือดออกไม่ใช่ภาพทั่วไปของ chronic phase (platelet มักปกติหรือสูง) แต่เลือดออกเกิดได้จาก <b>platelet dysfunction</b> และ acquired vWD ในผู้ที่ WBC หรือ platelet สูงมาก ส่วนเกล็ดเลือดต่ำจะชี้ blast phase หรือโรคอื่น · ในเวชปฏิบัติจริงต้องทำทั้ง BCR::ABL1 และ bone marrow aspiration พร้อม cytogenetics เพื่อบอก phase · ไฟล์ SI134 เฉลย <b>E Philadelphia chromosome testing</b> พร้อม ⚠ ว่าภาพซีด เลือดออก และ normocytic ทำให้สงสัยปัญหาไขกระดูก แต่คงคีย์ไว้เพราะคีย์ rotation 401-402 เลือก Ph และมี JAK2 ในช้อย",
+  "wrong": {
+   "A": "Bone marrow biopsy บอก cellularity, blast %, พังผืด และการแทรกของเซลล์อื่น จำเป็นใน staging ของ CML (phase) และวินิจฉัย myelophthisis แต่ไม่ใช่การตรวจที่ 'ยืนยัน' CML เพราะต้องมี BCR::ABL1 · จะถูกถ้าเป็นหญิงอายุ 60 ปีเคยเป็นมะเร็งเต้านม ซีด platelet 50,000 smear มี NRBC myelocyte metamyelocyte และ teardrop cell",
+   "B": "Flow cytometry จัดชนิด acute leukemia (CD34, CD13, CD33, MPO สำหรับ myeloid · CD19, CD10, TdT สำหรับ B-ALL) และยืนยัน CLL หรือ lymphoma ที่อยู่ในเลือด ไม่ได้ตรวจ BCR::ABL1 · จะถูกถ้าเป็นชายอายุ 50 ปี ไข้ เลือดออก WBC 80,000 smear มี blast 70% ต้องแยก AML จาก ALL",
+   "C": "JAK2 V617F เป็น driver ของ Ph-negative MPN: polycythemia vera (~95%), essential thrombocythemia และ primary myelofibrosis (~50–60%) ไม่ใช่ CML · จะถูกถ้าเป็นชายอายุ 55 ปี หน้าแดง คันหลังอาบน้ำอุ่น Hb 19 Hct 58% ม้ามโตเล็กน้อย erythropoietin ต่ำ",
+   "D": "Serum protein electrophoresis หา M-protein ใน multiple myeloma, MGUS, Waldenström macroglobulinemia ซึ่งมีซีด rouleaux ปวดกระดูก ไตวาย ไม่ใช่ immature granulocyte · จะถูกถ้าเป็นชายอายุ 70 ปี ปวดหลัง Hb 8 creatinine 2.8 calcium 12 globulin 6 g/dL smear มี rouleaux"
+  },
+  "trap": "คนเลือก bone marrow biopsy เพราะเห็นซีดร่วมกับเลือดออกแล้วกลัวว่าไขกระดูกล้ม หรือจำโจทย์คล้ายกันที่มีต่อมน้ำเหลืองโตซึ่งตอบ bone marrow · วิธีแยกคือดูสิ่งที่มาคู่และช้อยที่วาง: ถ้ามี <b>JAK2 อยู่ในช้อยและไม่มีต่อมน้ำเหลืองโต NRBC หรือ teardrop</b> → ข้อสอบต้องการ Ph/BCR::ABL1 · ถ้ามี NRBC, teardrop, cytopenia หลายสาย หรือต่อมน้ำเหลืองโต → bone marrow biopsy",
+  "summary": [
+   "แกนของคำถาม: immature granulocyte เด่นในเลือด (myelocyte, metamyelocyte) ชี้ CML → การตรวจยืนยันคือ <b>Philadelphia chromosome / BCR::ABL1</b>",
+   "BCR::ABL1 ตรวจได้จากเลือด: qualitative RT-PCR หรือ FISH ใช้วินิจฉัย · quantitative RT-PCR (International Scale) ใช้ติดตามการตอบสนองต่อ TKI · karyotype จากไขกระดูกหา additional chromosomal abnormalities",
+   "Bone marrow ใน CML ใช้บอก phase (blast %, basophil, พังผืด) และ cytogenetics ตอนวินิจฉัย แต่ไม่ใช่ตัวยืนยันโรค",
+   "Ph-negative MPN: PV (JAK2 V617F ~95%, exon 12 ส่วนที่เหลือ) · ET และ PMF (JAK2 ~50–60%, CALR ~25%, MPL ~5%, triple-negative ~10%)",
+   "CML กับเลือดออก: เกิดจาก platelet dysfunction หรือ acquired von Willebrand syndrome เมื่อ platelet สูงมาก · platelet ต่ำหรือ blast เพิ่มชี้การเข้าสู่ blast phase",
+   "Myelocyte bulge (myelocyte &gt; metamyelocyte), basophilia, eosinophilia และ WBC สูงมากเป็นลักษณะเฉพาะของ CML เมื่อเทียบกับ leukemoid reaction",
+   "Smear normocytic normochromic ไม่ได้ตัด myelophthisis ออก หากข้อสอบมี NRBC, teardrop cell, ต่อมน้ำเหลืองโต หรือ blast ให้คิดถึง bone marrow biopsy"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ E ความมั่นใจปานกลาง — ตรงกับคีย์ในไฟล์ SI134 และคีย์ rotation 401-402 ที่เลือก Philadelphia chromosome และสอดคล้องกับ ELN 2020 ที่ใช้ BCR::ABL1 เป็นตัวยืนยัน CML · แต่ไฟล์ติด ⚠ ไว้ว่าซีด เลือดออกตามไรฟัน และ RBC normocytic ทำให้นึกถึงไขกระดูกถูกแทรกได้ หากข้อสอบจริงมี NRBC teardrop cell หรือต่อมน้ำเหลืองโต คำตอบจะเป็น bone marrow biopsy · ในเวชปฏิบัติจริงทำทั้ง BCR::ABL1 และ bone marrow เพื่อบอก phase",
+  "mnemonic": "<b>Myelocyte + JAK2 ในช้อย → ข้อสอบถาม MPN → CML ยืนยันด้วย Ph (BCR::ABL1)</b>",
+  "guide": "European LeukemiaNet 2020 recommendations for treating chronic myeloid leukemia (Hochhaus et al., Leukemia 2020) · NCCN Guidelines: Chronic Myeloid Leukemia (v.2025) · WHO Classification of Haematolymphoid Tumours 5th ed. (2022)",
+  "variants": [
+   "ชายอายุ 50 ปี WBC 120,000 basophil 6% ม้ามโต → ส่ง BCR::ABL1 (RT-PCR หรือ FISH) จากเลือดเพื่อยืนยัน CML",
+   "ผู้ป่วยยืนยัน CML แล้ว ก่อนเริ่ม imatinib → bone marrow aspiration พร้อม karyotype เพื่อบอก phase และหา additional chromosomal abnormality",
+   "หญิงอายุ 58 ปี platelet 900,000 ไม่มี reactive cause BCR::ABL1 ลบ → ตรวจ JAK2, CALR, MPL หา essential thrombocythemia",
+   "ผู้ป่วย CML ได้ TKI 6 เดือน → ติดตามด้วย quantitative BCR::ABL1 IS ทุก 3 เดือน เป้า ≤1% ที่ 6 เดือน"
+  ]
+ },
+ "SI134|Ro401–404|HE11": {
+  "interp": "ผู้ป่วยมี <b>microangiopathic hemolytic anemia (MAHA: schistocyte)</b> ร่วมกับเกล็ดเลือดต่ำ และ <b>PT และ aPTT ยาว</b> — ถามการวินิจฉัย ต้องแยก thrombotic microangiopathy (TTP, HUS) ซึ่งการแข็งตัวปกติ ออกจาก DIC ที่ใช้ clotting factor ไปจนหมด",
+  "why": "MAHA + thrombocytopenia เป็นภาพร่วมของ <b>DIC, TTP, HUS</b>, malignant hypertension, HELLP และ prosthetic valve · ตัวแยกคือ <b>coagulation profile</b>: DIC เป็นการกระตุ้น coagulation ทั่วร่างกายผ่าน tissue factor จากสาเหตุตั้งต้น (sepsis, trauma, มะเร็ง โดยเฉพาะ APL, ภาวะทางสูติกรรม เช่น placental abruption, amniotic fluid embolism, พิษงู) → สร้าง thrombin และ fibrin ทั่วไป → <b>ใช้ clotting factor และเกล็ดเลือดจนหมด</b> → <b>PT/aPTT ยาว fibrinogen ต่ำ D-dimer สูงมาก</b> พร้อมกับ fibrin strand ตัดเม็ดเลือดแดงเป็น schistocyte · ส่วน TTP (ADAMTS13 &lt;10%) และ HUS เป็น platelet-rich microthrombi ที่ไม่ใช้ clotting factor จึง <b>PT/aPTT ปกติ</b> · ใช้ <b>ISTH DIC score</b> (platelet, D-dimer, PT, fibrinogen; ≥5 = overt DIC) · หัวใจการรักษาคือ<b>รักษาสาเหตุ</b> และให้ส่วนประกอบเลือดเมื่อมีเลือดออก · ไฟล์ SI134 เฉลย <b>A Disseminated intravascular coagulation (DIC)</b> โดยเน้น MAHA + thrombocytopenia + PROLONGED PT/aPTT และ TTP/HUS มี PT/aPTT ปกติ",
+  "wrong": {
+   "B": "AIHA เป็นเม็ดเลือดแดงแตกจาก autoantibody (warm IgG หรือ cold IgM) smear มี <b>spherocyte</b> ไม่ใช่ schistocyte DAT บวก เกล็ดเลือดและ coagulation ปกติ (ยกเว้น Evans syndrome ที่มี ITP ร่วม) · จะถูกถ้าเป็นหญิงอายุ 35 ปีซีดเหลือง 2 สัปดาห์ ม้ามโต reticulocyte 12% spherocyte มาก DAT IgG บวก platelet ปกติ",
+   "C": "TTP มี MAHA + thrombocytopenia รุนแรง ร่วมกับอาการทางสมอง ไข้ ไตผิดปกติเล็กน้อย จาก ADAMTS13 &lt;10% (มักเป็น autoantibody) ทำให้ vWF multimer ยาวพิเศษจับเกล็ดเลือดเป็น microthrombi · <b>PT/aPTT ปกติ</b> · จะถูกถ้าเป็นหญิงอายุ 30 ปี สับสน แขนขาอ่อนแรงเป็นพัก ๆ platelet 12,000 schistocyte มาก LDH 1,800 PT/aPTT ปกติ ADAMTS13 3%",
+   "D": "ITP มีเกล็ดเลือดต่ำอย่างเดียวจาก autoantibody Hb ปกติหรือซีดจากเลือดออก ไม่มี MAHA และ coagulation ปกติ · จะถูกถ้าเป็นหญิงอายุ 25 ปี petechiae ทั่วขา เลือดออกตามไรฟัน platelet 10,000 Hb 13 WBC ปกติ smear ไม่มี schistocyte PT/aPTT ปกติ",
+   "E": "HUS เป็น thrombotic microangiopathy เด่นที่ไต: STEC-HUS เกิดหลังท้องเสียเป็นเลือดจาก Shiga toxin (E. coli O157:H7) ในเด็ก · atypical HUS จาก complement dysregulation · MAHA + thrombocytopenia + AKI โดย <b>PT/aPTT ปกติ</b> · จะถูกถ้าเป็นเด็กชายอายุ 4 ปี ท้องเสียเป็นเลือด 5 วันก่อน ต่อมาปัสสาวะออกน้อย creatinine 3.5 schistocyte platelet 40,000 PT/aPTT ปกติ"
+  },
+  "trap": "คนเลือก TTP หรือ HUS เพราะเห็น MAHA + thrombocytopenia แล้วนึกถึง thrombotic microangiopathy ทันที · วิธีแยกคือดู <b>PT/aPTT และ fibrinogen</b>: ยาวและ fibrinogen ต่ำ = DIC (consumptive) · ปกติ = TTP/HUS · และ DIC ต้องมี<b>โรคตั้งต้น</b>เสมอ ซึ่งการรักษาคือแก้ที่โรคนั้น",
+  "summary": [
+   "แกนของคำถาม: MAHA + thrombocytopenia + <b>PT/aPTT ยาว</b> = <b>DIC</b> · ถ้า PT/aPTT ปกติ → TTP, HUS, malignant HT, HELLP",
+   "สาเหตุ DIC: sepsis (บ่อยสุด), trauma/burn, มะเร็ง (APL, mucin-producing adenocarcinoma), ภาวะสูติกรรม (abruption, AFE, dead fetus), พิษงู, transfusion reaction รุนแรง",
+   "Lab: platelet ต่ำ, PT/aPTT ยาว, fibrinogen ต่ำ (อาจปกติช่วงแรกเพราะเป็น acute phase reactant), D-dimer สูงมาก, schistocyte · ISTH score ≥5 = overt DIC",
+   "การรักษา: แก้สาเหตุเป็นหลัก · มีเลือดออกหรือต้องทำหัตถการ: platelet เมื่อ &lt;50,000, FFP 15–30 mL/kg เมื่อ PT/aPTT ยาว, cryoprecipitate เมื่อ fibrinogen &lt;1.5 g/L (ISTH/BCSH)",
+   "TTP: ADAMTS13 &lt;10% · ใช้ PLASMIC score ช่วยประเมิน · รักษาด้วย <b>plasma exchange</b> + steroid ± caplacizumab, rituximab · ห้ามให้ platelet เว้นมีเลือดออกรุนแรง",
+   "HUS: STEC-HUS ในเด็กหลังท้องเสียเป็นเลือด รักษาประคับประคอง (ไม่ให้ antibiotic) · atypical HUS จาก complement ใช้ eculizumab",
+   "DIC แบบเรื้อรัง (มะเร็ง) มักเด่น thrombosis เช่น Trousseau syndrome ส่วน DIC เฉียบพลัน (sepsis, APL) เด่นเลือดออก"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ A ความมั่นใจสูง — ตรงกับคีย์ในไฟล์ SI134 และ ISTH guidance on DIC (2013 harmonized guidance, 2023 SSC update) ที่ใช้ PT ยาว fibrinogen ต่ำ และ D-dimer สูงเป็นแกนของ score · ข้อนี้ซ้ำหลาย rotation ในไฟล์ (SI127, SI130, SI131) แสดงว่าเป็นจุดที่ออกบ่อย · ในเว็บตัดตัวย่อในวงเล็บของช้อยออกตามกติกาเว็บ ไม่กระทบเนื้อหา",
+  "mnemonic": "<b>Schistocyte + Plt ต่ำ: PT/aPTT ยาว = DIC · ปกติ = TTP (สมอง) / HUS (ไต)</b>",
+  "guide": "Wada H, et al. Guidance for diagnosis and treatment of DIC from harmonization of the recommendations from three guidelines. J Thromb Haemost 2013 (ISTH SSC) · ISTH guideline for the management of iTTP (Zheng et al., J Thromb Haemost 2020) · Harrison's Principles of Internal Medicine 21e (2022)",
+  "variants": [
+   "หญิงหลังคลอดมีรกลอกตัวก่อนกำหนด เลือดออกไม่หยุด fibrinogen 90 mg/dL PT ยาว → DIC ให้ cryoprecipitate FFP และรักษาสาเหตุทางสูติกรรม",
+   "ชายอายุ 35 ปี เลือดออกตามไรฟัน smear มี promyelocyte ที่มี Auer rod หลายแท่ง fibrinogen ต่ำ → APL with DIC เริ่ม ATRA ทันที",
+   "หญิงอายุ 30 ปี สับสน platelet 9,000 schistocyte มาก PT/aPTT ปกติ → TTP ทำ plasma exchange ทันทีโดยไม่รอผล ADAMTS13",
+   "ผู้ป่วย sepsis platelet 60,000 INR 1.6 D-dimer สูง ไม่มีเลือดออก → รักษา sepsis เป็นหลัก ไม่ต้องให้ FFP หรือ platelet ป้องกัน"
+  ]
+ },
+ "SI134|Ro401–404|HE12": {
+  "interp": "ชายอายุ 20 ปี ไข้เจ็บคอ 4 วันแล้วอ่อนเพลีย <b>ปัสสาวะสีเข้ม</b> ซีดเล็กน้อยไม่เหลือง WBC และ platelet ปกติ smear มี <b>Hb-contracted cell, ghost cell, leakage cell</b> และ NRBC — ถามการวินิจฉัย ต้องอ่าน smear ของ oxidative hemolysis และแยกจากโรคเม็ดเลือดแดงแตกชนิดอื่น",
+  "why": "Oxidative stress จากการติดเชื้อทำให้เม็ดเลือดแดงที่ขาด <b>G6PD</b> (ไม่มี NADPH และ reduced glutathione) เกิด Hb ถูกออกซิไดซ์จับเยื่อหุ้มเซลล์ ลักษณะ smear เฉพาะคือ <b>Hb-contracted cell</b> (Hb หดไปรวมด้านหนึ่ง เซลล์เข้มขึ้นไม่มี central pallor), <b>blister/bite cell</b> (ม้ามเด็ด Heinz body ออก), <b>ghost cell</b> (เยื่อหุ้มที่ Hb รั่วออกหมด) และ <b>leakage cell</b> ซึ่งบ่งการแตก<b>ในหลอดเลือด</b> จึงมีปัสสาวะสีโคล่าจาก hemoglobinuria ส่วนตัวเหลืองอาจน้อยในช่วงแรก · NRBC และ band form สะท้อนไขกระดูกตอบสนองเร่งด่วน · WBC และ platelet ปกติช่วยตัด TTP และโรคไขกระดูก · การจัดการ: หยุดสิ่งกระตุ้น ให้สารน้ำเพื่อรักษา urine output ป้องกัน AKI ให้เลือดเมื่อ Hb ต่ำมากหรือมีอาการ และตรวจ G6PD enzyme ยืนยันภายหลัง · ไฟล์ SI134 เฉลย <b>D G6PD deficiency with acute hemolysis</b> โดยระบุไข้ (oxidant stress) แล้วปัสสาวะดำร่วมกับ Hb-contracted, bite/blister และ ghost cell ในชายหนุ่ม",
+  "wrong": {
+   "A": "TTP เป็น thrombotic microangiopathy จาก ADAMTS13 ต่ำ มี schistocyte ร่วมกับ <b>เกล็ดเลือดต่ำมาก</b> อาการทางสมอง ไข้ และไตผิดปกติ · โจทย์นี้เกล็ดเลือดปกติและไม่มี schistocyte · จะถูกถ้าเป็นหญิงอายุ 35 ปี ปวดศีรษะ สับสน พูดไม่ชัดเป็นพัก ๆ platelet 15,000 smear มี schistocyte LDH 1,500",
+   "B": "Hereditary spherocytosis เกิดจากโปรตีนโครงร่างเยื่อหุ้ม (ankyrin, spectrin, band 3) ผิดปกติ เป็นภาวะ<b>เรื้อรัง</b> extravascular hemolysis มี spherocyte ม้ามโต ตัวเหลือง นิ่วถุงน้ำดีตั้งแต่อายุน้อย MCHC สูง · ไม่ใช่ Hb-contracted/ghost cell · จะถูกถ้าเป็นชายอายุ 16 ปี ตัวเหลืองเป็นพัก ๆ ตั้งแต่เด็ก ม้ามโต มีนิ่วในถุงน้ำดี smear มี spherocyte DAT ลบ EMA binding ต่ำ",
+   "C": "β-thalassemia เป็น microcytic hypochromic anemia เรื้อรังจากการสร้าง β-globin ลดลง smear มี target cell, microcyte, basophilic stippling · ไม่ได้เกิด acute hemolysis และปัสสาวะดำหลังไข้ · จะถูกถ้าเป็นเด็กชายอายุ 8 ปี ซีดเรื้อรัง ม้ามโต หน้าผากโหนก Hb 7 MCV 62 target cell มาก ต้องให้เลือดทุกเดือน",
+   "E": "AIHA (warm IgG) เป็น extravascular hemolysis ที่ม้าม smear มี <b>spherocyte</b> และ polychromasia DAT บวก มักมีตัวเหลืองและม้ามโต สัมพันธ์กับ SLE, CLL, ยา · ไม่ใช่ภาพ oxidative injury · จะถูกถ้าเป็นหญิงอายุ 40 ปี SLE ซีดเหลือง 2 สัปดาห์ Hb 6 reticulocyte 15% spherocyte เด่น DAT IgG บวก"
+  },
+  "trap": "คนเลือก AIHA หรือ hereditary spherocytosis เพราะเห็นคำว่า hemolysis แล้วนึกถึง spherocyte ซึ่งเป็นภาพ extravascular · วิธีแยกคือ<b>ชื่อเซลล์ใน smear</b>: Hb-contracted, bite, blister, ghost = oxidative → G6PD · spherocyte = AIHA/HS · schistocyte + platelet ต่ำ = TTP/DIC · target + microcyte เรื้อรัง = thalassemia · และ<b>ไม่เหลือง</b>ไม่ได้ตัด hemolysis เพราะช่วงแรกของ intravascular hemolysis bilirubin อาจยังขึ้นไม่มาก",
+  "summary": [
+   "แกนของคำถาม: ชายหนุ่ม ไข้แล้วปัสสาวะดำ smear มี Hb-contracted, ghost, leakage cell = <b>acute oxidative intravascular hemolysis จาก G6PD deficiency</b>",
+   "Smear ของ G6PD crisis: Hb-contracted cell (เข้ม ไม่มี central pallor), bite cell, blister cell, ghost cell · Heinz body เห็นด้วย supravital stain (methyl violet หรือ crystal violet)",
+   "Intravascular hemolysis: hemoglobinemia, hemoglobinuria (ปัสสาวะโคล่า), haptoglobin ต่ำมาก, LDH สูง, urine dipstick blood บวกแต่ไม่พบ RBC · ระยะยาวมี hemosiderinuria",
+   "Extravascular hemolysis (ม้าม/ตับ): spherocyte, ตัวเหลือง ม้ามโต bilirubin indirect สูง ปัสสาวะสีชาแต่ไม่ใช่ hemoglobinuria · เช่น warm AIHA, HS",
+   "ภาวะแทรกซ้อนสำคัญของ G6PD crisis คือ <b>AKI</b> จาก heme pigment nephropathy · ให้สารน้ำ ติดตาม creatinine และ K · บางรายต้องทำ dialysis",
+   "G6PD deficiency ในไทย (Viangchan, Mahidol) เป็นชนิด class 2–3 ตาม WHO (variant ที่ไม่มีอาการเรื้อรัง) เม็ดเลือดแดงแตกเฉพาะเมื่อมีสิ่งกระตุ้น และมักหยุดเองเพราะ reticulocyte ใหม่มี enzyme สูงกว่า",
+   "การป้องกัน: แจกบัตรผู้ป่วย หลีกเลี่ยง primaquine เต็มขนาด, dapsone, sulfonamide, nitrofurantoin, rasburicase, methylene blue และถั่วปากอ้า"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ D ความมั่นใจสูง — ตรงกับคีย์ในไฟล์ SI134 และเป็นภาพ smear คลาสสิกของ oxidative hemolysis ตาม Luzzatto et al. (Blood 2020) · ข้อนี้ซ้ำหลาย rotation (SI127–SI133) จึงควรจำชื่อเซลล์ให้แม่น · ประเด็นที่ควรรู้เพิ่มคือ ghost cell และ leakage cell บ่งว่าเม็ดเลือดแดงแตกในหลอดเลือดจริง ต้องเฝ้าระวัง AKI และการตรวจ G6PD ช่วงนี้อาจได้ผลปกติลวงจาก reticulocytosis",
+  "mnemonic": "<b>Bite–Blister–Ghost–Contracted = G6PD · Sphero = AIHA/HS · Schisto = TTP/DIC</b>",
+  "guide": "Luzzatto L, Ally M, Notaro R. Glucose-6-phosphate dehydrogenase deficiency. Blood 2020 · WHO Technical consultation: classification of G6PD variants (2022) · Harrison's Principles of Internal Medicine 21e (2022) ch. Hemolytic Anemias",
+  "variants": [
+   "ชายอายุ 30 ปี ได้ dapsone รักษาโรคผิวหนัง 3 วันต่อมาซีด ปัสสาวะดำ smear มี bite cell → oxidative hemolysis หยุด dapsone ตรวจ G6PD",
+   "ชาย G6PD deficiency ปัสสาวะดำ Hb 6 creatinine ขึ้นจาก 0.9 เป็น 2.4 → ให้ PRC และสารน้ำเพื่อรักษา urine output เฝ้าระวัง hyperkalemia",
+   "เด็กแรกเกิดชายตัวเหลืองมากใน 24 ชั่วโมงแรก แม่ไม่มี blood group incompatibility → นึกถึง G6PD deficiency ตรวจ enzyme ให้ phototherapy",
+   "ผู้ป่วยได้ methylene blue รักษา methemoglobinemia แล้วกลับเกิด hemolysis รุนแรง → G6PD deficiency (methylene blue ต้องอาศัย NADPH)"
+  ]
+ },
+ "SI134|Ro401–404|HE13": {
+  "interp": "ชายอายุ 55 ปี มี<b>มะเร็งทางโลหิตวิทยา</b> ขาซ้ายบวมข้างเดียว แดง กดเจ็บ น่องซ้ายโตกว่าขวา และปวดเมื่อกระดกข้อเท้าขึ้น (Homans sign) — สงสัย <b>deep vein thrombosis</b> ในผู้ป่วยที่เสี่ยงสูง ถามการตรวจที่เหมาะที่สุด",
+  "why": "มะเร็งเพิ่มความเสี่ยง VTE ผ่าน <b>Virchow's triad</b>: hypercoagulability (tissue factor, cancer procoagulant, เคมีบำบัด เช่น asparaginase, thalidomide/lenalidomide), venous stasis (นอนนาน) และ endothelial injury (central venous catheter) · ขาบวมข้างเดียวร่วมกับน่องโตและกดเจ็บใน active cancer ได้ <b>Wells score ≥2 (DVT likely)</b> · ในกลุ่ม likely ไม่ควรเริ่มด้วย D-dimer เพราะผลบวกบ่อยในมะเร็งและไม่ช่วยตัดออก ให้ทำ <b>compression duplex ultrasound</b> เลย: หลอดเลือดดำที่กดไม่แฟบ (non-compressible) = มี thrombus · ultrasound ไม่รุกล้ำ ไม่มีรังสี sensitivity ราว 95% สำหรับ proximal DVT · Homans sign ไม่ไวและไม่จำเพาะ ใช้เป็นเบาะแสเท่านั้น · ยืนยันแล้วรักษาด้วย anticoagulant: ใน cancer-associated VTE ใช้ <b>LMWH หรือ DOAC</b> (apixaban, rivaroxaban, edoxaban) อย่างน้อย 3–6 เดือนหรือนานตลอดที่มะเร็งยัง active · ไฟล์ SI134 เฉลย <b>A Compression duplex ultrasound</b> โดยระบุว่าขาบวมข้างเดียว น่องโต ปวดเมื่อ dorsiflexion ในผู้ป่วยมะเร็ง = สงสัย DVT",
+  "wrong": {
+   "B": "EMG ตรวจการทำงานของเส้นประสาทและกล้ามเนื้อ ใช้กับ radiculopathy, peripheral neuropathy, myopathy, motor neuron disease ไม่ได้ช่วยวินิจฉัยลิ่มเลือดในหลอดเลือดดำ · จะถูกถ้าเป็นชายอายุ 50 ปี เป็นเบาหวาน ชาและอ่อนแรงปลายเท้าทั้งสองข้างแบบถุงเท้า ankle reflex หายทั้งสองข้าง ต้องการแยก axonal กับ demyelinating neuropathy",
+   "C": "Ankle-brachial index เปรียบความดันที่ข้อเท้ากับแขน ใช้วินิจฉัย peripheral arterial disease (ABI ≤0.90) ซึ่งขาซีดเย็น ชีพจรเบา ปวดเมื่อเดิน ไม่ใช่ขาบวมแดง · จะถูกถ้าเป็นชายอายุ 68 ปี สูบบุหรี่ เบาหวาน ปวดน่องเมื่อเดิน 200 เมตร หายเมื่อพัก ชีพจร dorsalis pedis คลำไม่ได้",
+   "D": "Plain radiograph เห็นกระดูก (fracture, osteomyelitis ระยะท้าย, bone tumor, ก๊าซใน necrotizing fasciitis) แต่ไม่เห็นลิ่มเลือดในหลอดเลือดดำ · จะถูกถ้าเป็นชายอายุ 55 ปี มี multiple myeloma ปวดหน้าแข้งซ้ายมากหลังสะดุดเล็กน้อย กดเจ็บจุดเดียวที่กระดูก ไม่มีขาบวม สงสัย pathologic fracture",
+   "E": "CT brain ใช้ประเมิน stroke, เลือดออกในสมอง, ก้อนในสมอง ไม่เกี่ยวกับขาบวมข้างเดียว · ในผู้ป่วยมะเร็งเลือดที่เกล็ดเลือดต่ำ CT brain จะเป็นคำตอบเมื่อมีอาการทางสมอง · จะถูกถ้าเป็นชายอายุ 55 ปี AML platelet 8,000 ปวดศีรษะรุนแรงเฉียบพลัน อาเจียน แขนขาขวาอ่อนแรง สงสัย intracranial hemorrhage"
+  },
+  "trap": "คนอาจลังเลระหว่าง D-dimer กับ ultrasound หรือเห็นขาแดงร้อนแล้วนึกถึง cellulitis จนเลือก X-ray · วิธีแยกคือ<b>ขาบวมข้างเดียว + น่องโตวัดได้ + ปัจจัยเสี่ยงสูง (มะเร็ง)</b> = DVT likely → ไปที่ compression duplex ultrasound เลย · cellulitis มักมีขอบแดงชัด ไข้ และแผลเป็นทางเข้า แต่ทั้งสองอย่างเกิดพร้อมกันได้ ultrasound ช่วยแยก",
+  "summary": [
+   "แกนของคำถาม: ขาบวมข้างเดียว น่องโต กดเจ็บ ในผู้ป่วยมะเร็ง = สงสัย <b>DVT</b> → <b>compression duplex ultrasound</b>",
+   "Wells score DVT: active cancer, อัมพาตหรือใส่เฝือกขา, นอนติดเตียง ≥3 วันหรือผ่าตัดใหญ่ใน 12 สัปดาห์, กดเจ็บตามแนวหลอดเลือดดำ, บวมทั้งขา, น่องโตกว่า &gt;3 cm, pitting edema ข้างเดียว, collateral vein, เคย DVT (+1 แต่ละอย่าง) · การวินิจฉัยอื่นที่น่าจะเป็นเท่า ๆ กัน −2",
+   "Wells &lt;2 (unlikely) → D-dimer ก่อน ถ้าลบตัดออกได้ · Wells ≥2 (likely) → ultrasound เลย · D-dimer สูงในมะเร็ง ตั้งครรภ์ หลังผ่าตัด และผู้สูงอายุ",
+   "Cancer-associated VTE: DOAC (apixaban, edoxaban, rivaroxaban) หรือ LMWH อย่างน้อย 6 เดือน · ระวัง DOAC ในมะเร็งทางเดินอาหารหรือทางเดินปัสสาวะที่ยังไม่ผ่าตัดเพราะเลือดออกมากขึ้น",
+   "เกล็ดเลือดต่ำในมะเร็งเลือด: platelet ≥50,000 ให้ anticoagulant เต็มขนาด · 25,000–50,000 ลดขนาด LMWH หรือให้เกล็ดเลือดร่วม ตามแนวทาง ISTH",
+   "Proximal DVT (popliteal ขึ้นไป) เสี่ยง PE สูง ต้องรักษาทุกราย · isolated distal DVT อาจติดตามด้วย ultrasound ซ้ำใน 2 สัปดาห์ถ้าไม่มีอาการมากและความเสี่ยงต่ำ",
+   "Phlegmasia cerulea dolens: DVT ขนาดใหญ่ ขาบวมมาก ม่วงคล้ำ ปวดรุนแรง เสี่ยง venous gangrene → anticoagulant และพิจารณา catheter-directed thrombolysis"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ A ความมั่นใจสูง — ตรงกับคีย์ในไฟล์ SI134 และ ASH 2018 guidelines for diagnosis of VTE ที่ให้ใช้ compression ultrasound เป็นการตรวจหลักเมื่อ pretest probability สูง · ช้อยอื่นไม่เกี่ยวกับระบบหลอดเลือดดำเลย ข้อนี้จึงเน้นให้รู้จัก DVT ในผู้ป่วยมะเร็ง ส่วนการรักษาให้ใช้ ASCO 2023 update หรือ ASH 2021 cancer-associated VTE guideline",
+  "mnemonic": "<b>ขาบวมข้างเดียว + มะเร็ง = DVT likely → Duplex เลย ไม่ต้อง D-dimer</b>",
+  "guide": "American Society of Hematology 2018 guidelines for management of VTE: diagnosis of venous thromboembolism (Lim et al., Blood Adv 2018) · ASH 2021 guidelines for management of VTE: prevention and treatment in patients with cancer (Lyman et al., Blood Adv 2021) · ASCO Guideline Update: VTE Prophylaxis and Treatment in Patients With Cancer (2023)",
+  "variants": [
+   "หญิงอายุ 30 ปี ขาซ้ายบวมเล็กน้อยหลังเดินทางเครื่องบิน Wells 0 → ตรวจ D-dimer ถ้าลบตัด DVT ได้",
+   "ผู้ป่วยมะเร็งปอด ultrasound พบ DVT ที่ femoral vein ไม่มีเลือดออก → apixaban หรือ LMWH อย่างน้อย 6 เดือน",
+   "ผู้ป่วยมะเร็งมี DVT แล้วต่อมาหายใจเหนื่อยเฉียบพลัน HR 120 SpO2 88% → CT pulmonary angiography สงสัย pulmonary embolism",
+   "ผู้ป่วย DVT มีเลือดออกในสมองอยู่ ใช้ anticoagulant ไม่ได้ → ใส่ IVC filter ชั่วคราว"
+  ]
+ },
+ "SI134|Ro401–404|HE14": {
+  "interp": "ชายอายุ 25 ปี อ่อนเพลีย ไข้เป็นพัก ๆ และ petechiae 3 สัปดาห์ มี <b>pancytopenia</b> (Hb 7.5, WBC 1,500, platelet 18,000) smear <b>ไม่มี blast</b> และ bone marrow biopsy <b>hypocellular มากโดยไม่มีเซลล์มะเร็ง</b> — ถามการวินิจฉัย ต้องรู้ว่า pancytopenia + marrow hypocellular คือภาวะไขกระดูกล้มเหลว",
+  "why": "<b>Aplastic anemia</b> คือไขกระดูกฝ่อจนสร้างเม็ดเลือดทุกสายไม่ได้ ส่วนใหญ่เป็น <b>immune-mediated</b> (cytotoxic T cell ทำลาย hematopoietic stem cell) สาเหตุอื่น: ยา (chloramphenicol, carbamazepine, gold, sulfonamide), สารเคมี (benzene), รังสี, hepatitis-associated (seronegative), PNH clone และโรคแต่กำเนิด (Fanconi anemia, telomere disease) · ภาพทางคลินิกตามสายที่ขาด: ซีด เหนื่อย (RBC) ไข้ติดเชื้อ (neutrophil) จ้ำเลือด petechiae (platelet) · <b>ไม่มีม้ามตับโตหรือต่อมน้ำเหลืองโต</b> reticulocyte ต่ำ · วินิจฉัยด้วย <b>bone marrow biopsy cellularity &lt;25%</b> (หรือ 25–50% แต่เหลือ hematopoietic cell &lt;30%) ร่วมกับ cytopenia อย่างน้อย 2 สาย · แบ่งความรุนแรง (Camitta): <b>severe</b> เมื่อ ANC &lt;500 platelet &lt;20,000 หรือ reticulocyte &lt;60,000 (อย่างน้อย 2 ใน 3) · <b>very severe</b> เมื่อ ANC &lt;200 · รักษา severe AA: อายุน้อยมี HLA-matched sibling → <b>allogeneic HSCT</b> · ไม่มี donor หรืออายุมาก → <b>horse ATG + cyclosporine + eltrombopag</b> · ไฟล์ SI134 เฉลย <b>A Aplastic anemia</b> โดยระบุ pancytopenia + ไม่มี blast + marrow HYPOcellular ไม่มีเซลล์มะเร็ง",
+  "wrong": {
+   "B": "ITP ลดเฉพาะเกล็ดเลือด ส่วน Hb และ WBC ปกติ ไขกระดูกมี megakaryocyte ปกติหรือเพิ่ม ไม่ hypocellular · โจทย์นี้มี pancytopenia จึงไม่ใช่ · จะถูกถ้าเป็นหญิงอายุ 25 ปี petechiae ทั่วขา เลือดออกตามไรฟัน platelet 12,000 Hb 13 WBC 7,000 smear ปกติ ไม่มีม้ามโต",
+   "C": "CML เป็น MPN ที่ไขกระดูก hypercellular WBC สูงมากพร้อม granulocyte ทุกระยะ basophilia ม้ามโต ตรงข้ามกับไขกระดูกฝ่อ · จะถูกถ้าเป็นชายอายุ 45 ปี แน่นท้องซ้ายบน ม้ามโตถึงสะดือ WBC 200,000 มี myelocyte bulge basophil 10% BCR::ABL1 บวก",
+   "D": "Iron deficiency anemia ทำให้ microcytic hypochromic anemia (MCV &lt;80, ferritin ต่ำ) เกล็ดเลือดมักสูง (reactive thrombocytosis) ไม่ทำ pancytopenia หรือ marrow hypocellular · จะถูกถ้าเป็นหญิงอายุ 38 ปี ประจำเดือนมามาก Hb 8 MCV 65 platelet 450,000 ferritin 6 ng/mL",
+   "E": "AML มี blast ≥20% ในเลือดหรือไขกระดูก ไขกระดูกมักแน่นด้วย blast (hypercellular) แม้ในเลือดอาจมี pancytopenia ได้ (aleukemic) · ไขกระดูก hypocellular ไม่มีเซลล์มะเร็งจึงตัดออก · จะถูกถ้าเป็นชายอายุ 60 ปี ไข้ เลือดออก WBC 2,000 bone marrow hypercellular มี myeloblast 45% และ Auer rod"
+  },
+  "trap": "คนลังเลกับ AML เพราะทั้งสองโรคมีไข้ ซีด เลือดออก และ pancytopenia ได้เหมือนกัน · วิธีแยกคือ<b>ไขกระดูก</b>: hypocellular ไม่มี blast = aplastic anemia · hypercellular มี blast ≥20% = AML · ต้องระวัง <b>hypoplastic MDS</b> และ hypocellular AML ซึ่งต้องดู dysplasia และ cytogenetics ร่วม",
+  "summary": [
+   "แกนของคำถาม: pancytopenia + ไม่มี blast + bone marrow <b>hypocellular ไม่มี malignant infiltration</b> = <b>aplastic anemia</b>",
+   "เกณฑ์วินิจฉัย: cytopenia ≥2 สาย (Hb &lt;10, platelet &lt;50,000, ANC &lt;1,500) ร่วมกับ marrow cellularity &lt;25% · ไม่มีม้ามโต",
+   "Camitta severity: severe = cellularity &lt;25% ร่วมกับ 2 ใน 3 ข้อ (ANC &lt;500, platelet &lt;20,000, reticulocyte &lt;60,000) · very severe = ANC &lt;200",
+   "สาเหตุ: idiopathic (immune) ส่วนใหญ่ · ยา chloramphenicol, carbamazepine, NSAIDs บางตัว · benzene · seronegative hepatitis · ตั้งครรภ์ · ต้องตรวจ PNH clone (flow CD55/CD59 หรือ FLAER) ทุกราย",
+   "รักษา severe AA: อายุ &lt;40 ปีมี HLA-matched sibling → allogeneic HSCT · ไม่มี donor → horse ATG + cyclosporine + eltrombopag · ให้เลือดแบบ leukoreduced irradiated และเลี่ยงให้เลือดจากญาติถ้าวางแผน transplant",
+   "Pancytopenia ที่ไขกระดูก hypercellular: MDS, acute leukemia, megaloblastic anemia, hypersplenism, myelofibrosis ระยะต้น · ต้องเจาะไขกระดูกทุกรายที่สาเหตุไม่ชัด",
+   "Inherited marrow failure ในคนอายุน้อย: Fanconi anemia (ตัวเตี้ย นิ้วโป้งผิดรูป café-au-lait ตรวจ chromosome breakage กับ DEB/MMC) และ dyskeratosis congenita (เล็บผิดรูป leukoplakia)"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ A ความมั่นใจสูง — ตรงกับคีย์ในไฟล์ SI134 และ British Society for Haematology Guideline for the diagnosis and management of adult aplastic anaemia (2024 update) ที่ใช้ pancytopenia ร่วมกับ hypocellular marrow โดยไม่มีเซลล์ผิดปกติเป็นแกนการวินิจฉัย · ชายรายนี้ platelet 18,000 จึงน่าจะเป็น severe AA ถ้า ANC &lt;500 และอายุ 25 ปีควรรีบ HLA typing พี่น้องเพื่อ HSCT",
+  "mnemonic": "<b>3 สายต่ำ + ไขกระดูกโล่ง ไม่มี blast = Aplastic · ไขกระดูกแน่น blast ≥20% = AML</b>",
+  "guide": "British Society for Haematology Guideline for the diagnosis and management of adult aplastic anaemia (Kulasekararaj et al., Br J Haematol 2024) · Harrison's Principles of Internal Medicine 21e (2022) ch. Aplastic Anemia, Myelodysplasia, and Related Bone Marrow Failure Syndromes",
+  "variants": [
+   "ชายอายุ 22 ปี severe aplastic anemia มีน้องสาว HLA ตรงกัน → allogeneic hematopoietic stem cell transplantation",
+   "ชายอายุ 55 ปี severe aplastic anemia ไม่มี donor → horse ATG + cyclosporine + eltrombopag",
+   "ผู้ป่วย aplastic anemia มีปัสสาวะสีเข้มตอนเช้า LDH สูง flow cytometry ขาด CD55/CD59 → PNH clone ร่วม",
+   "ชายอายุ 18 ปี ไข้ตับอักเสบที่ไม่พบเชื้อไวรัส 2 เดือนต่อมา pancytopenia ไขกระดูก hypocellular → hepatitis-associated aplastic anemia"
+  ]
+ },
+ "SI134|Ro401–404|HE15": {
+  "interp": "ชาวนาอายุ 40 ปีถูกงูพิษกัด มีเลือดออกจากจุดเจาะ PT/aPTT ยาว fibrinogen ต่ำ (venom-induced consumption coagulopathy) <b>ได้ antivenom ที่เหมาะสมแล้ว</b> แต่ยังเลือดออกมาก — ถามส่วนประกอบเลือดที่ใช้<b>ทดแทน clotting factor</b> ที่ถูกใช้หมด",
+  "why": "Antivenom เป็นการรักษาจำเพาะที่ neutralize พิษ แต่ไม่ได้คืน clotting factor ทันที ตับต้องใช้เวลาหลายชั่วโมงถึงวันสร้าง fibrinogen และ factor ใหม่ · ระหว่างนั้นถ้ายังมี<b>เลือดออกรุนแรง</b> (เลือดออกในสมอง ทางเดินอาหาร หรือต้องผ่าตัด) หลังพิษถูก neutralize แล้ว ให้<b>ทดแทน factor</b>: <b>fresh frozen plasma</b> (มี clotting factor ครบทุกตัวรวม fibrinogen) ขนาด 10–15 mL/kg และ <b>cryoprecipitate</b> เมื่อ fibrinogen ต่ำมาก (มี fibrinogen, factor VIII, XIII, vWF) · ให้ platelet เฉพาะเมื่อเกล็ดเลือดต่ำมากร่วมกับเลือดออก · ข้อสำคัญคือส่วนประกอบเลือดควรให้<b>หลัง</b> antivenom เพราะถ้าพิษยัง active factor ที่ให้จะถูกใช้หมดและอาจเพิ่ม microthrombi · ตรวจ 20WBCT ทุก 6 ชั่วโมง ถ้ายังไม่แข็งให้ antivenom ซ้ำก่อนพิจารณาเลือด · ไฟล์ SI134 เฉลย <b>D Fresh frozen plasma</b> โดยระบุว่าเลือดออกต่อเนื่องหลังได้ antivenom → ทดแทน clotting factor ด้วย FFP (cryoprecipitate เมื่อ fibrinogen ต่ำมาก) และ antivenom ยังเป็นการรักษาหลัก",
+  "wrong": {
+   "A": "Packed red cell เพิ่ม oxygen-carrying capacity และทดแทนเลือดที่เสียไป แต่ไม่มี clotting factor หรือเกล็ดเลือด ให้อย่างเดียวจะทำให้ coagulopathy เจือจางลงอีก (dilutional) · จะถูกถ้าเป็นหญิงอายุ 45 ปี เลือดออกทางเดินอาหารจาก peptic ulcer ส่องกล้องห้ามเลือดสำเร็จแล้ว Hb 6.5 PT/aPTT ปกติ ใจสั่นเหนื่อย",
+   "B": "Platelet concentrate ช่วยเมื่อเกล็ดเลือดต่ำหรือทำงานผิดปกติร่วมกับเลือดออก ไม่ได้ทดแทน fibrinogen หรือ factor และให้ 'โดยไม่ดูจำนวน' ไม่ถูกหลัก · จะถูก (ให้ platelet) ถ้าเป็นชายอายุ 40 ปี AML หลังเคมีบำบัด platelet 6,000 เลือดกำเดาไหลไม่หยุด PT/aPTT ปกติ",
+   "C": "Albumin เป็น colloid volume expander ใช้ใน large-volume paracentesis, SBP, hepatorenal syndrome ไม่มี clotting factor จึงไม่แก้ coagulopathy · จะถูกถ้าเป็นชายอายุ 55 ปี ตับแข็ง ascites มาก เจาะน้ำออก 6 ลิตร → albumin 6–8 g ต่อ น้ำที่เจาะออก 1 ลิตร",
+   "E": "Vitamin B12 ใช้รักษา megaloblastic anemia (MCV สูง hypersegmented neutrophil) และ subacute combined degeneration ไม่เกี่ยวกับการแข็งตัวของเลือด (vitamin ที่เกี่ยวคือ vitamin K สำหรับ factor II, VII, IX, X) · จะถูกถ้าเป็นหญิงอายุ 60 ปี pernicious anemia ซีด ลิ้นเลี่ยน ชาปลายเท้า MCV 115 B12 ต่ำ"
+  },
+  "trap": "คนลังเลระหว่าง FFP กับการให้ antivenom ซ้ำ หรือเลือก platelet เพราะเห็นเลือดออก · โจทย์บอกชัดว่า<b>ให้ antivenom ที่เหมาะสมแล้ว</b>และถาม 'ส่วนประกอบเลือดที่ทดแทน clotting factor' จึงต้องเลือกสิ่งที่มี factor ครบ = FFP · จำให้แยก: ยังไม่ได้ antivenom → antivenom ก่อน · ได้แล้วยังออก → FFP/cryo",
+  "summary": [
+   "แกนของคำถาม: VICC ที่ได้ antivenom แล้วยังเลือดออกมาก → ทดแทน clotting factor ด้วย <b>FFP</b> (+ cryoprecipitate เมื่อ fibrinogen ต่ำมาก)",
+   "Antivenom คือการรักษาจำเพาะเสมอ ส่วนประกอบเลือดเป็นการประคับประคองหลังพิษถูก neutralize · ให้เลือดก่อน antivenom มักไม่ได้ผลเพราะพิษใช้ factor ที่ให้ไปหมด",
+   "FFP: มีทุก clotting factor รวม fibrinogen ขนาด 10–15 mL/kg · cryoprecipitate: fibrinogen, VIII, XIII, vWF ใช้เมื่อ fibrinogen &lt;1–1.5 g/L ร่วมเลือดออก",
+   "Platelet transfusion: เมื่อเกล็ดเลือด &lt;50,000 ร่วมกับเลือดออกรุนแรง หรือ &lt;10,000 แบบป้องกันในผู้ป่วยไขกระดูกล้มเหลว",
+   "ติดตามหลัง antivenom: 20WBCT ทุก 6 ชั่วโมง, CBC, PT/INR, fibrinogen, creatinine และปัสสาวะ · ไม่แข็งหลัง 6 ชั่วโมงให้ antivenom ซ้ำ",
+   "Early adverse reaction ต่อ antivenom (urticaria, bronchospasm, hypotension) เกิดในชั่วโมงแรก → หยุดหยด ให้ adrenaline IM 0.5 mg · late serum sickness 5–24 วันหลังให้",
+   "Vitamin K ไม่ช่วยใน VICC เพราะปัญหาคือ factor ถูกใช้หมด ไม่ใช่ขาด vitamin K"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ D ความมั่นใจสูง — ตรงกับคีย์ในไฟล์ SI134 และ WHO SEARO Guidelines for the Management of Snakebites (2016) ที่ให้ใช้ FFP, cryoprecipitate หรือ fresh whole blood เมื่อมีเลือดออกรุนแรงหลังให้ antivenom แล้ว · ไฟล์ย้ำว่า antivenom ยังเป็นการรักษาหลักของ VICC ซึ่งสำคัญมาก เพราะในทางปฏิบัติถ้า 20WBCT ยังไม่แข็งต้องให้ antivenom ซ้ำก่อนเสมอ",
+  "mnemonic": "<b>งูกัด เลือดไม่แข็ง: เซรุ่มก่อน → ยังออกหลังเซรุ่ม → FFP (+ Cryo ถ้า fibrinogen ต่ำมาก)</b>",
+  "guide": "WHO Regional Office for South-East Asia. Guidelines for the Management of Snakebites 2nd ed. (2016) · British Society for Haematology Guidelines on the use of fresh-frozen plasma, cryoprecipitate and cryosupernatant (2018 update) · Harrison's Principles of Internal Medicine 21e (2022)",
+  "variants": [
+   "ผู้ป่วยถูกแมวเซากัด ได้ antivenom แล้ว 6 ชั่วโมง 20WBCT ยังไม่แข็ง ไม่มีเลือดออกรุนแรง → ให้ antivenom ซ้ำ",
+   "ผู้ป่วยตับแข็ง INR 2.8 ต้องเจาะท้องฉุกเฉินและมีเลือดออก → FFP ร่วมกับ vitamin K IV",
+   "หญิงหลังคลอดตกเลือดมาก fibrinogen 0.8 g/L → cryoprecipitate หรือ fibrinogen concentrate",
+   "ผู้ป่วยได้ warfarin INR 9 มีเลือดออกในสมอง → prothrombin complex concentrate + vitamin K IV 10 mg"
+  ]
+ },
+ "SI134|Ro401–404|HE16": {
+  "interp": "ชายอายุ 45 ปี ต่อมน้ำเหลืองที่คอโตทั้งสองข้างแบบ<b>ไม่เจ็บ</b> แข็ง 2–3 cm หลายต่อม มี <b>B symptoms</b> (เหงื่อออกกลางคืน น้ำหนักลด) และม้ามโต — สงสัย <b>lymphoma</b> ถามการตรวจที่ให้การวินิจฉัย definitive",
+  "why": "การวินิจฉัยและแบ่งชนิด lymphoma ตาม WHO/ICC ต้องอาศัย <b>architecture ของต่อมน้ำเหลือง</b> (follicular หรือ diffuse pattern, Reed–Sternberg cell ในพื้นหลังเซลล์อักเสบ) ร่วมกับ immunohistochemistry, flow cytometry และ molecular study · จึงต้องทำ <b>excisional lymph node biopsy</b> เอาทั้งต่อม เลือกต่อมที่ใหญ่ที่สุดและผิดปกติที่สุด (เลี่ยง inguinal ที่มัก reactive) · <b>core needle biopsy</b> เป็นทางเลือกเมื่อต่อมอยู่ลึกหรือผ่าตัดเสี่ยงสูง · FNA อย่างเดียวไม่พอ · B symptoms คือไข้ &gt;38 °C, เหงื่อออกจนชุ่มตอนกลางคืน และน้ำหนักลด &gt;10% ใน 6 เดือน · หลังวินิจฉัยทำ staging ด้วย <b>PET-CT</b> (Lugano classification) และ CBC, LDH, HIV, HBV, HCV · ไฟล์ SI134 เฉลย <b>E Excisional lymph node biopsy</b> โดยระบุว่าต่อมน้ำเหลืองโตไม่เจ็บร่วมกับ B symptoms และม้ามโต = สงสัย lymphoma และ excisional biopsy คง architecture ไว้สำหรับจัดชนิด",
+  "wrong": {
+   "A": "ESR เป็น marker การอักเสบที่ไม่จำเพาะ สูงได้ในติดเชื้อ autoimmune มะเร็ง · ใน early-stage Hodgkin lymphoma ESR เป็นหนึ่งใน risk factor ของ staging (GHSG/EORTC) แต่ไม่ได้ให้การวินิจฉัย · จะถูก (ใช้ ESR ช่วย) ถ้าเป็นหญิงอายุ 70 ปี ปวดศีรษะขมับ ปวดกรามเวลาเคี้ยว ตามัวข้างเดียว สงสัย giant cell arteritis ESR 95",
+   "B": "LDH สะท้อน cell turnover สูงเป็นตัวบอกพยากรณ์ใน IPI ของ diffuse large B-cell lymphoma และใช้ติดตาม tumor lysis แต่ไม่จำเพาะและไม่บอกชนิด · จะถูก (ใช้ LDH) ถ้าเป็นชายอายุ 50 ปี DLBCL ยืนยันแล้ว ต้องการคำนวณ International Prognostic Index ก่อนเริ่ม R-CHOP",
+   "C": "Peripheral blood smear ช่วยในโรคที่อยู่ในเลือด เช่น CLL (smudge cell), leukemic phase ของ lymphoma, ALL แต่ lymphoma ส่วนใหญ่ไม่มีเซลล์ในเลือด จึงวินิจฉัยและแบ่งชนิดไม่ได้ · จะถูกถ้าเป็นชายอายุ 72 ปี ต่อมน้ำเหลืองโตเล็กน้อย lymphocyte 30,000 smear มี small mature lymphocyte และ smudge cell มาก (แล้วยืนยันด้วย flow cytometry)",
+   "D": "FNA ได้เซลล์กระจายไม่เห็น architecture จึงแยก reactive hyperplasia จาก lymphoma และแบ่งชนิดไม่ได้ ใช้ได้ดีกับมะเร็งที่แพร่มาต่อมน้ำเหลือง TB lymphadenitis และการเจาะหา recurrence · จะถูก (FNA พอ) ถ้าเป็นชายอายุ 60 ปีเคยรักษามะเร็ง nasopharynx มีต่อมน้ำเหลืองที่คอโตใหม่ ต้องการยืนยัน recurrence ของ squamous cell carcinoma"
+  },
+  "trap": "คนเลือก FNA เพราะทำง่าย เร็ว และใช้กับก้อนที่คอได้บ่อยในเวชปฏิบัติ · วิธีแยกคือถามว่า<b>ต้องการ architecture ไหม</b>: lymphoma ต้องการ → excisional (หรือ core) biopsy · มะเร็ง epithelial ที่แพร่มาหรือ TB ใช้ FNA ได้ · คำว่า 'alone' ในช้อยอื่นเป็นสัญญาณว่าการตรวจนั้นเพียงอย่างเดียวไม่พอสำหรับ definitive diagnosis",
+  "summary": [
+   "แกนของคำถาม: ต่อมน้ำเหลืองโตไม่เจ็บ + B symptoms + ม้ามโต = สงสัย lymphoma → <b>excisional lymph node biopsy</b> (ต้องเห็น architecture)",
+   "B symptoms: ไข้ &gt;38 °C ไม่มีสาเหตุ, เหงื่อออกจนชุ่มตอนกลางคืน, น้ำหนักลด &gt;10% ใน 6 เดือน · บ่งโรคมากขึ้นและมีผลต่อการรักษา",
+   "Core needle biopsy เป็นทางเลือกเมื่อต่อมเข้าถึงยาก (retroperitoneal, mediastinal) · FNA อย่างเดียวไม่พอสำหรับวินิจฉัย lymphoma ครั้งแรก",
+   "Staging: PET-CT (Lugano 2014) · stage I ต่อมกลุ่มเดียว · II สองกลุ่มขึ้นไปข้างเดียวกันของกะบังลม · III ทั้งสองข้างของกะบังลมหรือต่อมเหนือกะบังลมร่วมกับม้าม · IV มีอวัยวะนอกต่อม (ตับ ปอด ไขกระดูก)",
+   "Hodgkin lymphoma: Reed–Sternberg cell (CD15+, CD30+) กระจายแบบต่อเนื่องเป็นกลุ่ม ปวดต่อมเมื่อดื่มแอลกอฮอล์ คันตามตัว · รักษาด้วย ABVD หรือ BV-AVD",
+   "DLBCL เป็น NHL ที่พบบ่อยที่สุด ต่อมโตเร็ว รักษาด้วย R-CHOP หรือ Pola-R-CHP · พยากรณ์ใช้ IPI (อายุ &gt;60, LDH สูง, ECOG ≥2, stage III–IV, extranodal &gt;1 ที่)",
+   "ตรวจก่อนรักษา lymphoma: HBV (HBsAg, anti-HBc) เพราะ rituximab ทำให้ HBV reactivation, HIV, HCV, echocardiogram ก่อน anthracycline"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ E ความมั่นใจสูง — ตรงกับคีย์ในไฟล์ SI134 และ NCCN B-Cell Lymphomas / Hodgkin Lymphoma (2025) และ ESMO ที่ระบุว่า excisional หรือ incisional biopsy เป็นมาตรฐาน FNA อย่างเดียวไม่เพียงพอ · ช้อยอื่นมีคำว่า 'alone' ทุกช้อย ข้อสอบจึงตั้งใจให้แยกการตรวจที่ช่วยประกอบออกจากการตรวจที่ให้การวินิจฉัยจริง",
+  "mnemonic": "<b>Lymphoma ต้องเห็นบ้านทั้งหลัง (architecture) → ตัดทั้งต่อม ไม่ใช่ดูดเซลล์</b>",
+  "guide": "NCCN Clinical Practice Guidelines in Oncology: B-Cell Lymphomas และ Hodgkin Lymphoma (v.2025) · Cheson BD, et al. Lugano classification (J Clin Oncol 2014) · WHO Classification of Haematolymphoid Tumours 5th ed. (2022)",
+  "variants": [
+   "ชายอายุ 25 ปี ต่อมน้ำเหลืองคอโต คันตามตัว CXR มี mediastinal mass → excisional biopsy ต่อมที่คอ สงสัย Hodgkin lymphoma",
+   "ผู้ป่วยต่อมน้ำเหลืองโตเฉพาะ retroperitoneum → CT-guided core needle biopsy",
+   "ผู้ป่วยยืนยัน DLBCL แล้ว ก่อนเริ่ม R-CHOP → PET-CT staging ตรวจ HBsAg และ anti-HBc และ echocardiogram",
+   "ชายอายุ 30 ปี ไข้ ต่อมน้ำเหลืองคอโตกดเจ็บ ไอเรื้อรัง ชาวบ้านใกล้ชิดเป็นวัณโรค → FNA ส่ง AFB และ Xpert MTB/RIF สงสัย TB lymphadenitis"
+  ]
+ },
+ "SI134|Ro401–404|HE17": {
+  "interp": "ชายอายุ 68 ปี อ่อนเพลีย ปวดหลัง น้ำหนักลด 5 kg ใน 2 เดือน มี <b>ซีด (Hb 8.5), creatinine 3.0, corrected calcium 12</b> และกะโหลกมี <b>punched-out lytic lesion</b> หลายจุด — ครบ <b>CRAB</b> ถามการวินิจฉัย",
+  "why": "<b>Multiple myeloma</b> คือ clonal plasma cell ในไขกระดูกสร้าง monoclonal immunoglobulin หรือ light chain และกระตุ้น osteoclast (ผ่าน RANKL, MIP-1α) ทำให้เกิด<b>CRAB</b>: <b>C</b>alcium สูง (&gt;11 mg/dL) จากกระดูกถูกทำลาย · <b>R</b>enal insufficiency (creatinine &gt;2 หรือ CrCl &lt;40) ส่วนใหญ่จาก <b>cast nephropathy</b> ของ light chain ร่วมกับ hypercalcemia · <b>A</b>nemia (Hb &lt;10) จากไขกระดูกถูกแทรก · <b>B</b>one lesion แบบ <b>punched-out lytic</b> ไม่มี sclerosis รอบ (osteoblast ถูกกด จึง bone scan มักลบ ALP ปกติ) · เกณฑ์ IMWG: clonal plasma cell ในไขกระดูก ≥10% ร่วมกับ CRAB หรือ SLiM (plasma cell ≥60%, free light chain ratio ≥100, MRI มี focal lesion &gt;1 จุด) · ตรวจด้วย <b>SPEP + immunofixation, serum free light chain</b>, urine protein electrophoresis และ bone marrow · imaging ใช้ whole-body low-dose CT หรือ PET-CT · ไฟล์ SI134 เฉลย <b>C Multiple myeloma</b> โดยระบุ anemia, renal failure, hypercalcemia และ punched-out lesion = CRAB → SPEP/immunofixation, free light chain, marrow",
+  "wrong": {
+   "A": "Iron deficiency anemia ทำ microcytic anemia จากเสียเลือดเรื้อรัง ในชายสูงอายุต้องหามะเร็งทางเดินอาหาร แต่ไม่ทำ hypercalcemia ไตวาย หรือ lytic lesion · จะถูกถ้าเป็นชายอายุ 68 ปี อ่อนเพลีย อุจจาระดำเป็นพัก ๆ Hb 8.5 MCV 68 ferritin 8 creatinine และ calcium ปกติ",
+   "B": "Primary hyperparathyroidism (adenoma ของ parathyroid) ทำ hypercalcemia ร่วม PTH สูง phosphate ต่ำ นิ่วไต osteoporosis ที่ cortical bone และ brown tumor หรือ salt-and-pepper skull ในรายรุนแรง แต่ไม่ทำซีดและ punched-out lesion · จะถูกถ้าเป็นหญิงอายุ 60 ปี นิ่วในไตซ้ำ calcium 11.5 PTH สูง phosphate ต่ำ Hb ปกติ",
+   "D": "Osteoporosis ทำ vertebral compression fracture และปวดหลังได้ แต่ calcium, phosphate, ALP และ creatinine ปกติ ไม่มีซีดหรือ lytic lesion · จะถูกถ้าเป็นหญิงหลังหมดประจำเดือนอายุ 72 ปี ปวดหลังเฉียบพลันหลังยกของ X-ray มี wedge fracture T12 BMD T-score −3.0 lab ปกติทั้งหมด",
+   "E": "CML ทำ WBC สูงมาก granulocyte ทุกระยะ basophilia ม้ามโต ไม่ทำ hypercalcemia ไตวาย และ punched-out lesion · จะถูกถ้าเป็นชายอายุ 50 ปี แน่นท้องซ้าย ม้ามโต WBC 160,000 basophil 7% platelet 550,000 BCR::ABL1 บวก"
+  },
+  "trap": "คนลังเลกับ primary hyperparathyroidism เพราะเห็น hypercalcemia ร่วมกับปวดกระดูกและไตเสื่อม · วิธีแยกคือ<b>มีซีด + punched-out lesion + ไตวาย</b> = myeloma (PTH ต่ำ เพราะถูกกดจาก calcium สูง) · hyperparathyroidism PTH สูง phosphate ต่ำ ไม่ซีด · และจำว่า bone scan มักลบใน myeloma จึงใช้ skeletal survey/CT แทน",
+  "summary": [
+   "แกนของคำถาม: ผู้สูงอายุ ปวดหลัง + <b>CRAB</b> (hyperCalcemia, Renal failure, Anemia, Bone lytic lesion) = <b>multiple myeloma</b>",
+   "IMWG: clonal BM plasma cell ≥10% (หรือ plasmacytoma) + myeloma-defining event: CRAB หรือ SLiM (plasma cell ≥60%, involved/uninvolved FLC ratio ≥100, MRI focal lesion ≥2 จุดขนาด ≥5 mm)",
+   "Work-up: SPEP + serum immunofixation, serum free light chain, 24-h UPEP, bone marrow biopsy พร้อม FISH (t(4;14), t(14;16), del(17p) = high risk), β2-microglobulin และ albumin สำหรับ R-ISS",
+   "Imaging: whole-body low-dose CT หรือ PET-CT (MRI ถ้าสงสัย smoldering) · bone scan ไม่ไวเพราะเป็น pure osteolytic · ALP มักปกติ",
+   "ภาวะแทรกซ้อน: hypercalcemia (น้ำเกลือ + zoledronic acid หรือ denosumab), cast nephropathy (เลี่ยง NSAIDs และ contrast), hyperviscosity, ติดเชื้อจาก hypogammaglobulinemia, spinal cord compression",
+   "รักษา: transplant-eligible → quadruplet induction (daratumumab + bortezomib + lenalidomide + dexamethasone) แล้ว autologous SCT และ lenalidomide maintenance",
+   "แยกจาก MGUS: M-protein &lt;3 g/dL, plasma cell &lt;10%, ไม่มี CRAB · smoldering myeloma: M-protein ≥3 g/dL หรือ plasma cell 10–59% แต่ไม่มี myeloma-defining event"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ C ความมั่นใจสูง — ตรงกับคีย์ในไฟล์ SI134 และ IMWG updated criteria for the diagnosis of multiple myeloma (Rajkumar et al., Lancet Oncol 2014) ซึ่งข้อนี้ครบ CRAB ทั้ง 4 ตัว · ข้อนี้ออกซ้ำหลาย rotation (SI131–SI133) เป็นข้อเก็บคะแนน · สิ่งที่ข้อสอบมักถามต่อคือการตรวจยืนยัน (SPEP, immunofixation, free light chain, bone marrow) และการแก้ hypercalcemia",
+  "mnemonic": "<b>CRAB = Calcium ↑ · Renal ↓ · Anemia · Bone (punched-out) → Myeloma</b>",
+  "guide": "Rajkumar SV, et al. IMWG updated criteria for the diagnosis of multiple myeloma. Lancet Oncol 2014 · NCCN Guidelines: Multiple Myeloma (v.2025) · Harrison's Principles of Internal Medicine 21e (2022) ch. Plasma Cell Disorders",
+  "variants": [
+   "ชายอายุ 70 ปี ไตวายเฉียบพลัน urine dipstick protein ลบ แต่ 24-h urine protein 4 g → light chain cast nephropathy ตรวจ serum free light chain",
+   "ผู้ป่วย myeloma calcium 14 ซึมลง → NSS IV ปริมาณมาก ร่วมกับ zoledronic acid (ปรับตามไต) หรือ denosumab และ calcitonin ระยะสั้น",
+   "ผู้ป่วย myeloma ปวดหลังมากขึ้น ขาสองข้างอ่อนแรง ปัสสาวะไม่ออก → spinal cord compression ให้ dexamethasone และ MRI spine ด่วน",
+   "ชายอายุ 65 ปี ตรวจสุขภาพพบ M-protein 1.2 g/dL plasma cell 5% ไม่มี CRAB → MGUS ติดตามทุก 6–12 เดือน"
+  ]
+ },
+ "SI134|Ro401–404|HE18": {
+  "interp": "หญิงอายุ 35 ปี เหนื่อยเวลาออกแรง 2 เดือน ซีด <b>ตัวเหลืองเล็กน้อย ม้ามโต</b> Hb 10, <b>MCV 105</b>, WBC และ platelet ปกติ, <b>reticulocyte 6%</b> — macrocytic anemia ที่ไขกระดูกตอบสนองดีร่วมกับเหลืองและม้ามโต = <b>hemolytic anemia</b> ถามการตรวจหาสาเหตุ",
+  "why": "ขั้นแรกของ anemia คือดู <b>reticulocyte</b>: retic สูงแปลว่าไขกระดูกทำงานดี ปัญหาอยู่ที่เม็ดเลือดแดงถูกทำลายหรือเสียเลือด · คำนวณ corrected retic = 6 × (32/45) ≈ 4.3% และ <b>reticulocyte production index</b> ≈ 4.3/1.5 ≈ 2.8 (&gt;2 = ตอบสนองเพียงพอ) · MCV 105 ในที่นี้เป็น<b>ผลจาก reticulocyte</b> ซึ่งตัวใหญ่กว่าเม็ดเลือดแดงปกติ ไม่ใช่ megaloblastic ซึ่งจะมี retic <b>ต่ำ</b> · ร่วมกับตัวเหลือง (indirect hyperbilirubinemia) และม้ามโต (extravascular hemolysis) จึงเป็น hemolysis · ในหญิงวัยกลางคน acquired hemolysis ที่พบบ่อยที่สุดคือ <b>warm autoimmune hemolytic anemia</b> → ตรวจ <b>direct antiglobulin (Coombs) test</b> ซึ่งแยก immune จาก non-immune hemolysis และบอกชนิด (IgG = warm, C3 = cold agglutinin) · ตรวจร่วม: smear (spherocyte), LDH, haptoglobin, indirect bilirubin และหาสาเหตุ secondary (SLE, CLL/lymphoma, ยา) · ไฟล์ SI134 เฉลย <b>E Direct Coombs test</b> โดยอธิบายว่า MCV 105 กับ retic 6% เหลืองและม้ามโต = hemolysis (reticulocyte ตัวใหญ่ทำให้ MCV สูง) ส่วน B12/folate deficiency retic ต่ำ",
+  "wrong": {
+   "A": "ANA เป็น screening test ของ SLE ซึ่งเป็นสาเหตุ secondary ของ warm AIHA ได้ แต่ต้องยืนยันก่อนว่าเม็ดเลือดแดงแตกจาก immune ด้วย DAT แล้วจึงหาสาเหตุ · จะถูกถ้าเป็นหญิงอายุ 24 ปี ผื่นแดงที่โหนกแก้ม ข้อนิ้วอักเสบ แผลในปาก ผมร่วง proteinuria 1.5 g/วัน ต้องการคัดกรอง SLE",
+   "B": "Vitamin B12 deficiency ทำ megaloblastic anemia MCV มักสูงกว่า 110 hypersegmented neutrophil และ <b>reticulocyte ต่ำ</b> (ineffective erythropoiesis) อาจเหลืองเล็กน้อยจาก intramedullary hemolysis มีชาปลายมือเท้า subacute combined degeneration · จะถูกถ้าเป็นชายอายุ 65 ปี กินมังสวิรัติเคร่ง ชาปลายเท้า เดินเซ MCV 118 retic 0.5% hypersegmented neutrophil",
+   "C": "Serum iron (ร่วมกับ TIBC, ferritin) ใช้แยก microcytic anemia: iron deficiency, anemia of inflammation, thalassemia · ไม่ช่วยใน macrocytic anemia ที่ retic สูง · จะถูกถ้าเป็นหญิงอายุ 40 ปี ประจำเดือนมามาก ซีด MCV 68 RDW สูง retic 0.8% ต้องการประเมิน iron status",
+   "D": "Folate deficiency ทำ megaloblastic anemia เหมือน B12 แต่ไม่มีอาการทางระบบประสาท พบในคนติดสุรา ขาดอาหาร ตั้งครรภ์ หรือ hemolysis เรื้อรังที่ใช้ folate มาก · reticulocyte ต่ำ · จะถูกถ้าเป็นชายอายุ 50 ปี ติดสุราเรื้อรัง ขาดอาหาร MCV 112 retic 0.6% hypersegmented neutrophil ไม่มีชา"
+  },
+  "trap": "คนเห็น MCV 105 แล้วกระโดดไปตรวจ B12 หรือ folate ทันที · วิธีแยกคือ<b>ดู reticulocyte ก่อนเสมอ</b>: macrocytosis + retic สูง = hemolysis หรือเสียเลือดเฉียบพลัน (reticulocyte ตัวใหญ่) · macrocytosis + retic ต่ำ = megaloblastic, โรคตับ, สุรา, hypothyroid, MDS · แล้วดูว่ามีเหลืองม้ามโตร่วมหรือไม่",
+  "summary": [
+   "แกนของคำถาม: macrocytic anemia + <b>reticulocyte สูง</b> + เหลือง + ม้ามโต = hemolysis → <b>direct antiglobulin (Coombs) test</b> หา AIHA",
+   "Corrected retic = retic% × (Hct ผู้ป่วย/45) · RPI = corrected retic ÷ maturation factor (Hct 35–45 = 1, 25–35 = 1.5, 20–25 = 2, &lt;20 = 2.5) · RPI &gt;2 = ไขกระดูกตอบสนองดี",
+   "Lab hemolysis: LDH สูง, haptoglobin ต่ำ, indirect bilirubin สูง, retic สูง · smear บอกชนิด: spherocyte (AIHA, HS), schistocyte (MAHA), bite cell (G6PD)",
+   "DAT: IgG ± C3 = warm AIHA (idiopathic, SLE, CLL, ยา เช่น methyldopa) · C3 อย่างเดียว = cold agglutinin disease (Mycoplasma, EBV, lymphoproliferative) · ลบ = HS, G6PD, MAHA, PNH",
+   "Warm AIHA รักษา: prednisolone 1 mg/kg/วัน · รุนแรงหรือดื้อ steroid: rituximab · ให้ folic acid เสริม · ให้เลือดได้เมื่อจำเป็นแม้ crossmatch ยาก",
+   "Cold agglutinin disease: หลีกเลี่ยงความเย็น อุ่นเลือดก่อนให้ steroid ไม่ค่อยได้ผล · ใช้ rituximab หรือ sutimlimab (C1s inhibitor)",
+   "Macrocytosis ที่ retic ต่ำ: B12/folate deficiency, alcohol, liver disease, hypothyroidism, MDS, ยา (methotrexate, hydroxyurea, zidovudine)"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ E ความมั่นใจสูง — ตรงกับคีย์ในไฟล์ SI134 และ First International Consensus on the diagnosis and management of AIHA (Jäger et al., Blood Rev 2020) ที่ใช้ DAT เป็นการตรวจหลักเมื่อพบ hemolysis · ข้อนี้ทดสอบหลักอ่าน retic ก่อน MCV · การตรวจหาสาเหตุ secondary เช่น ANA สำหรับ SLE ในหญิงวัยนี้ตามมาหลัง DAT บวก",
+  "mnemonic": "<b>MCV สูง: Retic สูง = แตก (Coombs) · Retic ต่ำ = ขาด (B12/folate)</b>",
+  "guide": "Jäger U, et al. Diagnosis and treatment of autoimmune hemolytic anemia in adults: First International Consensus Meeting. Blood Rev 2020 · Harrison's Principles of Internal Medicine 21e (2022) ch. Anemia and Polycythemia และ Hemolytic Anemias",
+  "variants": [
+   "หญิงอายุ 40 ปี SLE ซีดเหลือง retic 12% spherocyte DAT IgG บวก → warm AIHA เริ่ม prednisolone 1 mg/kg",
+   "ชายอายุ 25 ปี ปอดอักเสบจาก Mycoplasma แล้วซีด ปลายนิ้วเขียวเมื่ออากาศเย็น DAT C3 บวก cold agglutinin titer สูง → cold agglutinin disease",
+   "ชายอายุ 70 ปี กินสุราทุกวัน MCV 108 retic 1% ไม่มีเหลือง → macrocytosis จาก alcohol ตรวจ B12 folate และการทำงานของตับ",
+   "เด็กอายุ 12 ปี เหลืองเป็นพัก ม้ามโต spherocyte DAT ลบ พ่อเคยตัดม้าม → hereditary spherocytosis"
+  ]
+ },
+ "SI134|Ro401–404|HE19": {
+  "interp": "ชายอายุ 45 ปีถูกงูพิษกัด มีจ้ำเลือดกว้าง เลือดออกตามไรฟันและจุดเจาะ เกล็ดเลือดต่ำ PT/aPTT ยาว fibrinogen ต่ำมาก = <b>venom-induced consumption coagulopathy</b> ที่มี systemic bleeding และ<b>ยังไม่ได้ antivenom</b> — ถามการรักษาจำเพาะที่สำคัญที่สุด",
+  "why": "VICC เกิดจาก procoagulant toxin ของงูกลุ่ม hematotoxic (แมวเซา กะปะ เขียวหางไหม้) ซึ่งยังทำงานในกระแสเลือดตลอด ตราบใดที่พิษไม่ถูก neutralize จะใช้ fibrinogen, clotting factor และเกล็ดเลือดที่ให้เข้าไปจนหมด · การรักษาที่แก้ต้นเหตุคือ <b>antivenom ที่ตรงชนิดงู (monovalent)</b> หรือ polyvalent hematotoxic antivenom เมื่อไม่รู้ชนิด ให้ทาง IV โดยเร็วเมื่อมีข้อบ่งชี้: <b>systemic bleeding, 20WBCT ไม่แข็ง</b>, เกล็ดเลือดต่ำชัดเจน, หรือภาวะ shock · หลังให้ antivenom ตับจะสร้าง factor กลับมา ภายใน 6–12 ชั่วโมงเลือดเริ่มแข็งตัว จึงตรวจ 20WBCT ซ้ำทุก 6 ชั่วโมงและให้ซ้ำถ้ายังไม่แข็ง · ส่วนประกอบเลือด (FFP, cryoprecipitate, platelet) เป็นการรักษาเสริมเมื่อเลือดออกรุนแรงหลังพิษถูก neutralize แล้ว · เตรียม adrenaline รับ early adverse reaction ระหว่างหยด · ไฟล์ SI134 เฉลย <b>D Appropriate snake antivenom</b> โดยระบุว่า VICC ที่มี systemic bleeding ต้องรักษาจำเพาะด้วย monovalent antivenom ส่วนส่วนประกอบเลือดเป็นเพียงการประคองถ้าพิษไม่ถูก neutralize",
+  "wrong": {
+   "A": "Packed red cell ทดแทนเม็ดเลือดแดงเมื่อซีดหรือเสียเลือดมาก แต่ไม่มี clotting factor และไม่แก้พิษ ให้อย่างเดียวจะเจือจาง factor ลงอีก · จะถูกถ้าเป็นชายอายุ 45 ปี ถูกแมวเซากัดได้ antivenom แล้ว 20WBCT แข็งตัวแล้ว แต่มีเลือดออกทางเดินอาหารไปมากก่อนหน้า Hb 6 ใจสั่นเหนื่อย",
+   "B": "Desmopressin (DDAVP) กระตุ้นการหลั่ง vWF และ factor VIII จาก endothelium ใช้ใน von Willebrand disease type 1, mild hemophilia A และ uremic platelet dysfunction ไม่ช่วยใน VICC · จะถูกถ้าเป็นหญิงอายุ 20 ปี vWD type 1 (vWF 30%) ต้องถอนฟันคุด",
+   "C": "Cryoprecipitate ทดแทน fibrinogen, factor VIII, XIII และ vWF แต่ถ้าพิษยังไม่ถูก neutralize fibrinogen ที่ให้จะถูกใช้หมดในเวลาสั้น การให้อย่างเดียวจึงไม่แก้ปัญหา · จะถูกถ้าเป็นหญิงหลังคลอดที่ตกเลือดจาก placental abruption fibrinogen 0.9 g/L กำลังได้ uterotonic และแก้สาเหตุอยู่",
+   "E": "Platelet transfusion ทดแทนเกล็ดเลือดเมื่อต่ำมากร่วมกับเลือดออก แต่ใน VICC เกล็ดเลือดที่ให้จะถูกกระตุ้นและใช้หมดต่อเนื่องถ้ายังไม่ได้ antivenom · จะถูกถ้าเป็นชายอายุ 35 ปี aplastic anemia platelet 4,000 มีเลือดกำเดาไหลมาก PT/aPTT ปกติ"
+  },
+  "trap": "คนเลือกส่วนประกอบเลือดเพราะเห็นเลือดออกและ lab ผิดปกติชัดจึงคิดว่าต้องทดแทนสิ่งที่ขาด · วิธีแยกคือดูว่า<b>ได้ antivenom แล้วหรือยัง</b>: ยังไม่ได้ → antivenom ก่อนเสมอ เพราะพิษยัง active · ได้แล้วยังออกรุนแรง → FFP/cryo · และคำว่า 'alone' ในช้อยส่วนประกอบเลือดบอกว่าการให้อย่างเดียวไม่ใช่การรักษาจำเพาะ",
+  "summary": [
+   "แกนของคำถาม: งูพิษต่อเลือดกัด + systemic bleeding + coagulopathy + ยังไม่ได้ antivenom → <b>antivenom ที่ตรงชนิดงู</b> คือการรักษาจำเพาะ",
+   "ข้อบ่งชี้ antivenom กลุ่ม hematotoxic: systemic bleeding, 20WBCT ไม่แข็ง, INR ยาวหรือเกล็ดเลือดต่ำชัดเจน, shock · บวมเฉพาะที่อย่างเดียวโดยไม่มี coagulopathy มักยังไม่ต้องให้",
+   "สถานเสาวภา สภากาชาดไทยผลิต monovalent antivenom ของ งูเห่า จงอาง ทับสมิงคลา สามเหลี่ยม แมวเซา กะปะ เขียวหางไหม้ และ polyvalent กลุ่ม neurotoxic กับ hematotoxic สำหรับกรณีไม่ทราบชนิด",
+   "หลังให้: 20WBCT ทุก 6 ชั่วโมงจนเลือดแข็งตัวและติดตามต่ออีกระยะ · ไม่แข็งให้ซ้ำ · งูเขียวหางไหม้และกะปะอาจมี recurrent coagulopathy หลายวันต่อมา",
+   "Early anaphylactoid reaction ระหว่างให้ antivenom: หยุดหยด adrenaline 0.5 mg IM, antihistamine แล้วให้ต่อช้าลงเมื่อดีขึ้น · ไม่แนะนำ skin test เพราะทำนายปฏิกิริยาไม่ได้",
+   "ส่วนประกอบเลือดเป็นการรักษาเสริมหลัง antivenom เมื่อเลือดออกรุนแรงหรือต้องผ่าตัด: FFP, cryoprecipitate, platelet",
+   "เฝ้าระวังภาวะแทรกซ้อน: AKI (แมวเซา), compartment syndrome (กะปะ เขียวหางไหม้ วัด compartment pressure ก่อน fasciotomy และแก้ coagulopathy ก่อน), เลือดออกในสมอง"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ D ความมั่นใจสูง — ตรงกับคีย์ในไฟล์ SI134 และ WHO SEARO Guidelines for the Management of Snakebites (2016) ที่ให้ antivenom เป็นการรักษาจำเพาะเพียงอย่างเดียวที่หยุด VICC · ข้อนี้คู่กับโจทย์ที่ให้ antivenom แล้วแต่ยังเลือดออก ซึ่งคำตอบเปลี่ยนเป็น FFP ต้องอ่านลำดับเหตุการณ์ในโจทย์ให้ดี",
+  "mnemonic": "<b>ยังไม่ได้เซรุ่ม → เซรุ่มก่อน · ได้แล้วยังออก → FFP/Cryo</b>",
+  "guide": "WHO Regional Office for South-East Asia. Guidelines for the Management of Snakebites 2nd ed. (2016) · WHO Guidelines for the Production, Control and Regulation of Snake Antivenom Immunoglobulins (2017) · Harrison's Principles of Internal Medicine 21e (2022)",
+  "variants": [
+   "ชายถูกงูเขียวหางไหม้กัดที่มือ บวมถึงข้อศอก 20WBCT ไม่แข็ง ไม่มีเลือดออก → green pit viper monovalent antivenom",
+   "ผู้ป่วยไม่ทราบชนิดงู มีเลือดออกตามไรฟันและ 20WBCT ไม่แข็ง ไม่มีอาการทางประสาท → hematotoxic polyvalent antivenom",
+   "ระหว่างหยด antivenom ผู้ป่วยผื่นลมพิษ หายใจมีเสียงวี้ด BP 80/50 → หยุดหยด ให้ adrenaline 0.5 mg IM แล้วให้ต่อช้า ๆ เมื่อดีขึ้น",
+   "ผู้ป่วยถูกงูกะปะกัด ได้ antivenom ครบ 20WBCT ปกติแล้ว 3 วันต่อมา 20WBCT กลับไม่แข็ง → recurrent coagulopathy ให้ antivenom ซ้ำ"
+  ]
+ },
+ "SI134|Ro401–404|TP1": {
+  "interp": "ชาวนาชายอายุ 60 ปี แข็งแรงดีมาก่อน มาด้วยไข้เฉียบพลัน <b>ปวดน่องรุนแรง</b> และ <b>conjunctival suffusion</b> (ตาแดงจากหลอดเลือดขยายโดยไม่มีขี้ตา) — ภาพคลาสสิกของ <b>leptospirosis</b> ถามยาต้านจุลชีพที่เหมาะสม ต้องแยกความรุนแรงเพื่อเลือกยาฉีดหรือยากิน",
+  "why": "<b>Leptospira interrogans</b> เป็น spirochete ที่ปนอยู่ในปัสสาวะหนู วัว ควาย เข้าทางผิวหนังที่มีแผลหรือเยื่อบุเมื่อย่ำน้ำหรือโคลน พบมากในชาวนาไทยหน้าฝน · ระยะแรก (leptospiremic) มีไข้สูง ปวดศีรษะ <b>ปวดกล้ามเนื้อน่องจนเดินไม่ได้</b> (CK สูงได้) และ <b>conjunctival suffusion</b> · ชนิดรุนแรง (<b>Weil's disease</b>) มีตัวเหลือง ไตวายแบบ non-oliguric มี hypokalemia เลือดออก และ <b>pulmonary hemorrhage</b> ซึ่งเป็นสาเหตุตายสำคัญ · การรักษา: รุนแรงหรือต้องนอนโรงพยาบาล → <b>penicillin G sodium 1.5 ล้านยูนิต IV ทุก 6 ชั่วโมง 7 วัน</b> หรือ <b>ceftriaxone 1–2 g/วัน</b> (ได้ผลเท่ากัน) หรือ doxycycline IV · อาการน้อย → <b>doxycycline 100 mg วันละ 2 ครั้ง 7 วัน</b> หรือ amoxicillin หรือ azithromycin · อาจเกิด Jarisch–Herxheimer reaction หลังยาเข็มแรก · ยืนยันด้วย MAT, IgM ELISA หรือ PCR แต่เริ่มยาได้ทันทีตามอาการ · ไฟล์ SI134 เฉลย <b>A Penicillin G sodium</b> โดยระบุว่าไข้ ปวดน่อง และ conjunctival suffusion ในชาวนา = leptospirosis ชนิดรุนแรงให้ IV penicillin G (หรือ ceftriaxone)",
+  "wrong": {
+   "B": "Co-trimoxazole ไม่ใช่ยามาตรฐานของ leptospirosis · ในไทยใช้เป็นยา <b>eradication phase ของ melioidosis</b> 12–20 สัปดาห์, รักษาและป้องกัน PJP, toxoplasmosis และ Nocardia · จะถูกถ้าเป็นชาวนาอายุ 55 ปี เบาหวาน melioidosis ที่ได้ ceftazidime IV ครบ 2 สัปดาห์ ไข้ลงแล้ว ต้องการยากินต่อป้องกันกลับเป็นซ้ำ",
+   "C": "Gentamicin เป็น aminoglycoside ใช้กับ gram-negative รุนแรงร่วมกับยาอื่น, synergy ใน enterococcal endocarditis และเป็นยาหลักของ tularemia และ plague · ไม่ใช่ยามาตรฐานของ leptospirosis และเพิ่มพิษต่อไตในโรคที่ไตวายอยู่แล้ว · จะถูกถ้าเป็นชายนักล่าสัตว์อายุ 40 ปีในอเมริกาเหนือ ถลกหนังกระต่ายป่า มีแผลที่นิ้วและต่อมน้ำเหลืองรักแร้โตกดเจ็บ (ulceroglandular tularemia)",
+   "D": "Ofloxacin เป็น fluoroquinolone รุ่นเก่า ใช้กับ prostatitis, UTI บางชนิด, MDR-TB สูตรเก่า และ leprosy สูตรทางเลือก ไม่ได้เป็นยาแนะนำของ leptospirosis · จะถูกถ้าเป็นชายอายุ 35 ปี ไข้หนาวสั่น ปัสสาวะแสบขัด ต่อมลูกหมากบวมกดเจ็บมาก (acute bacterial prostatitis) เชื้อไวต่อ quinolone",
+   "E": "Amoxicillin-clavulanate ครอบคลุมเชื้อในช่องปากสัตว์ (Pasteurella, anaerobe) และ β-lactamase producer ใช้ป้องกันและรักษาแผลสัตว์กัด sinusitis, otitis media · leptospirosis ชนิดเบาใช้ amoxicillin ได้แต่ clavulanate ไม่เพิ่มประโยชน์ และรายนี้รุนแรงควรใช้ยาฉีด · จะถูกถ้าเป็นหญิงอายุ 30 ปี ถูกแมวกัดที่มือ แผลลึก ต้องให้ยาป้องกันการติดเชื้อ 3–5 วัน"
+  },
+  "trap": "คนลังเลเพราะในไทยหลายแนวทางให้ doxycycline หรือ ceftriaxone และเห็น amoxicillin-clavulanate ดูกว้างกว่า penicillin · วิธีคิดคือ <b>leptospira ไวต่อ penicillin, ceftriaxone, doxycycline</b> และเลือกยาฉีดเมื่อรุนแรง (อายุ 60 ปี ปวดน่องรุนแรง) · ยาอื่นในช้อยไม่ใช่ยามาตรฐาน และอย่าสับสนกับ <b>scrub typhus</b> (eschar, ต่อมน้ำเหลืองโต) ซึ่งใช้ doxycycline/azithromycin ไม่ตอบสนองต่อ penicillin",
+  "summary": [
+   "แกนของคำถาม: ชาวนา + ไข้เฉียบพลัน + ปวดน่องรุนแรง + conjunctival suffusion = <b>leptospirosis</b> → รุนแรงให้ <b>penicillin G sodium IV</b> หรือ ceftriaxone",
+   "ชนิดเบา (ผู้ป่วยนอก): doxycycline 100 mg วันละ 2 ครั้ง 7 วัน หรือ amoxicillin หรือ azithromycin (หญิงตั้งครรภ์ เด็ก)",
+   "Weil's disease: ตัวเหลือง (bilirubin สูงแต่ transaminase สูงไม่มาก), AKI แบบ non-oliguric มี hypokalemia จาก proximal tubule, เลือดออก, pulmonary hemorrhage, myocarditis",
+   "Pulmonary hemorrhage (ไอเป็นเลือด เหนื่อย CXR patchy infiltrate) เป็นสาเหตุตายสำคัญ ต้องใส่ท่อช่วยหายใจ lung-protective ventilation · AKI ที่ไม่ดีขึ้นทำ dialysis เร็ว",
+   "วินิจฉัย: MAT titer ≥1:400 หรือเพิ่ม 4 เท่า (มาตรฐาน), IgM ELISA, rapid test, PCR เลือดช่วงสัปดาห์แรก หรือปัสสาวะหลังสัปดาห์แรก",
+   "Doxycycline 200 mg สัปดาห์ละครั้งใช้ป้องกันในผู้สัมผัสเสี่ยงสูงระยะสั้น เช่น หลังน้ำท่วม",
+   "Acute febrile illness ในไทยที่ต้องแยก: dengue, scrub typhus (eschar), murine typhus, malaria, melioidosis · เมื่อไม่แน่ใจระหว่าง lepto กับ rickettsia ใช้ doxycycline หรือ ceftriaxone + doxycycline ครอบคลุมทั้งคู่"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ A ความมั่นใจสูง — ตรงกับคีย์ในไฟล์ SI134 และ WHO Human Leptospirosis: Guidance for Diagnosis, Surveillance and Control (2003) ที่ให้ penicillin G IV สำหรับโรครุนแรง ส่วน ceftriaxone ได้ผลเท่ากันในการศึกษาจากไทย (Panaphut et al., Clin Infect Dis 2003) · ในเวชปฏิบัติไทยมักให้ ceftriaxone หรือ doxycycline เมื่อยังแยก scrub typhus ไม่ได้ แต่ในช้อยที่ให้มา penicillin G เป็นตัวเดียวที่เป็นยามาตรฐาน",
+  "mnemonic": "<b>ชาวนา + น่องปวด + ตาแดงไม่มีขี้ตา = Lepto → หนัก PGS/ceftriaxone · เบา Doxy</b>",
+  "guide": "WHO/ILS Human Leptospirosis: Guidance for Diagnosis, Surveillance and Control (2003) · Panaphut T, et al. Ceftriaxone compared with sodium penicillin G for treatment of severe leptospirosis. Clin Infect Dis 2003 · Harrison's Principles of Internal Medicine 21e (2022) ch. Leptospirosis",
+  "variants": [
+   "ชาวนาอายุ 30 ปี ไข้ ปวดน่อง ตาแดง เดินได้ ไม่มีเหลือง creatinine ปกติ → doxycycline 100 mg วันละ 2 ครั้ง 7 วัน รักษาแบบผู้ป่วยนอก",
+   "ผู้ป่วย leptospirosis ตัวเหลือง creatinine 4.5 K 3.0 ปัสสาวะออกปกติ → Weil's disease ให้ penicillin G IV หรือ ceftriaxone และแก้ hypokalemia",
+   "ผู้ป่วย leptospirosis วันที่ 3 ไอเป็นเลือด SpO2 85% CXR bilateral alveolar infiltrate → pulmonary hemorrhage ใส่ท่อช่วยหายใจ",
+   "ชาวไร่มีไข้ ปวดศีรษะ มีแผลสะเก็ดดำที่ขาหนีบ ต่อมน้ำเหลืองโต → scrub typhus ให้ doxycycline"
+  ]
+ },
+ "SI134|Ro401–404|TP2": {
+  "interp": "ผู้ป่วยเจ็บคอ และมี<b>แผลสะเก็ดดำ (black eschar) ในช่องปาก</b> หลังกิน<b>เนื้อดิบ</b> — ถามการวินิจฉัย ต้องนึกถึงโรคติดต่อจากสัตว์สู่คนที่ทำให้เกิด eschar ดำ ซึ่งเป็นลักษณะเฉพาะของ anthrax และรู้ช่องทางติดเชื้อของแต่ละโรคในช้อย",
+  "why": "<b>Bacillus anthracis</b> เป็น gram-positive rod สร้าง spore ทนทานในดิน ติดสัตว์กินหญ้า (วัว ควาย แพะ) · เชื้อมี capsule (poly-D-glutamic acid) ต้าน phagocytosis และ toxin สองชนิด: <b>edema toxin</b> (protective antigen + edema factor ซึ่งเป็น adenylate cyclase) ทำให้บวมมาก และ <b>lethal toxin</b> (protective antigen + lethal factor) ทำให้เนื้อตายและ shock · ช่องทางติดเชื้อมี 4 แบบ: <b>cutaneous</b> (บ่อยสุด ตุ่มคันกลายเป็นแผลสะเก็ดดำไม่เจ็บล้อมด้วยบวมมาก), <b>gastrointestinal/oropharyngeal</b> (กินเนื้อสัตว์ป่วยที่ไม่สุก → แผลสะเก็ดดำในปากหรือคอ เจ็บคอ กลืนลำบาก คอบวมมาก ต่อมน้ำเหลืองโต หรือปวดท้อง ถ่ายเป็นเลือด ascites), <b>inhalational</b> (mediastinum กว้าง hemorrhagic mediastinitis) และ injection · ไทยเคยมีการระบาดจากการชำแหละและกินเนื้อวัวที่ตายผิดปกติ · รักษาชนิด systemic ด้วยยาฉีดหลายตัวร่วมกัน (ciprofloxacin + meropenem + linezolid) ± antitoxin (raxibacumab, obiltoxaximab) · cutaneous ไม่ซับซ้อนให้ ciprofloxacin หรือ doxycycline 7–10 วัน · ไฟล์ SI134 เฉลย <b>B Anthrax</b> โดยระบุว่าเจ็บคอร่วมกับ black eschar ในปากหลังกินเนื้อดิบ = oropharyngeal anthrax และ diphtheria เป็น pseudomembrane สีเทาไม่ใช่ eschar",
+  "wrong": {
+   "A": "Tularemia (Francisella tularensis) ติดจากกระต่าย สัตว์ฟันแทะ เห็บ แมลงวันกวาง พบในอเมริกาเหนือ ยุโรป ญี่ปุ่น ไม่พบในไทย ชนิด ulceroglandular มีแผลที่ผิวหนังร่วมกับต่อมน้ำเหลืองโต ชนิด oropharyngeal มี exudative pharyngitis และต่อมน้ำเหลืองคอโต รักษาด้วย gentamicin หรือ streptomycin · จะถูกถ้าเป็นชายนักล่าสัตว์ในสหรัฐฯ ถลกหนังกระต่ายป่า มีแผลที่นิ้วและต่อมน้ำเหลืองรักแร้โตกดเจ็บ",
+   "C": "Brucellosis (Brucella spp.) ติดจากนมหรือเนยแข็งที่ไม่ผ่านการพาสเจอไรซ์ หรือสัมผัสรกและสัตว์เลี้ยง ทำให้ไข้เป็นพัก ๆ (undulant fever) เหงื่อมีกลิ่น ปวดข้อ sacroiliitis spondylitis ตับม้ามโต ไม่มี eschar · รักษา doxycycline + rifampicin หรือ + streptomycin/gentamicin · จะถูกถ้าเป็นชายอายุ 40 ปี เลี้ยงแพะ ดื่มนมแพะดิบ ไข้เป็นพัก 6 สัปดาห์ ปวดหลัง MRI มี spondylitis เพาะเชื้อในเลือดนาน",
+   "D": "Neurocysticercosis เกิดจากกลืน<b>ไข่</b>ของ Taenia solium (fecal-oral จากคนที่มีพยาธิตัวตืด) ไม่ใช่จากกินเนื้อดิบซึ่งให้ taeniasis ในลำไส้ มาด้วยชักและก้อน cyst ในสมองเห็น scolex · จะถูกถ้าเป็นชายอายุ 30 ปีชักครั้งแรก CT brain มี cyst หลายตำแหน่งบางอันมีจุด scolex บางอันมี calcification",
+   "E": "Diphtheria (Corynebacterium diphtheriae) เกิดในคนที่ไม่ได้รับวัคซีนครบ ทำให้เจ็บคอ ไข้ต่ำ ๆ <b>pseudomembrane สีเทาขาว</b>ที่ทอนซิล ลอกแล้วเลือดออก คอบวม (bull neck) และ toxin ทำ myocarditis และ neuropathy ไม่ใช่สะเก็ดดำ · จะถูกถ้าเป็นเด็กอายุ 8 ปี ในชุมชนที่ได้รับวัคซีนต่ำ เจ็บคอ มีแผ่นเยื่อสีเทาที่ทอนซิลและเพดาน ลอกแล้วเลือดออก คอบวมมาก"
+  },
+  "trap": "คนเลือก diphtheria เพราะเห็นเจ็บคอร่วมกับแผ่นในคอ หรือเลือก neurocysticercosis เพราะ 'กินเนื้อดิบ' แล้วนึกถึงพยาธิ · วิธีแยกคือ<b>สีและลักษณะ</b>: สะเก็ดดำไม่เจ็บ + บวมมาก = anthrax · pseudomembrane สีเทาลอกแล้วเลือดออก = diphtheria · และกินเนื้อหมูดิบได้ <b>taeniasis</b> ส่วน neurocysticercosis มาจากกลืนไข่",
+  "summary": [
+   "แกนของคำถาม: กินเนื้อสัตว์ป่วยไม่สุก + เจ็บคอ + <b>black eschar ในช่องปาก</b> = <b>oropharyngeal anthrax</b> (Bacillus anthracis)",
+   "B. anthracis: gram-positive rod เป็นสาย (boxcar) สร้าง spore มี capsule poly-D-glutamate และ toxin = protective antigen + edema factor + lethal factor",
+   "Cutaneous anthrax (~95%): ตุ่มคัน → vesicle → แผลสะเก็ดดำไม่เจ็บ บวมรอบแผลมาก · ห้ามผ่าตัดเลาะแผล · ไม่ซับซ้อนให้ ciprofloxacin หรือ doxycycline 7–10 วัน",
+   "GI anthrax: oropharyngeal (แผลในปาก คอบวม ต่อมน้ำเหลืองโต ทางเดินหายใจอุดกั้น) หรือ intestinal (ปวดท้อง อาเจียนเป็นเลือด ถ่ายเป็นเลือด ascites) ตายสูงถ้ารักษาช้า",
+   "Inhalational anthrax: อาการคล้ายไข้หวัดแล้วทรุดเร็ว mediastinum กว้างใน CXR pleural effusion hemorrhagic meningitis ได้",
+   "Systemic anthrax: IV ciprofloxacin + meropenem (ถ้าสงสัย meningitis) + linezolid (protein synthesis inhibitor ลด toxin) ± antitoxin · post-exposure prophylaxis ciprofloxacin หรือ doxycycline 60 วันร่วมกับวัคซีน",
+   "เป็นโรคติดต่ออันตรายที่ต้องรายงานทันที · ป้องกันด้วยการไม่ชำแหละหรือกินสัตว์ที่ตายผิดปกติและฉีดวัคซีนปศุสัตว์"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ B ความมั่นใจสูง — ตรงกับคีย์ในไฟล์ SI134 และ CDC Clinical Guidelines for the Prevention and Treatment of Anthrax (2023) ที่อธิบาย oropharyngeal anthrax ว่ามีแผลเนื้อตายสีดำในช่องปากหลังกินเนื้อปนเปื้อน · ข้อนี้ออกซ้ำหลาย rotation (SI127, SI128, SI133) และเกี่ยวกับบริบทไทยที่เคยมีการระบาดจากการกินเนื้อวัวที่ตายผิดปกติ",
+  "mnemonic": "<b>สะเก็ดดำไม่เจ็บ + บวมมาก = Anthrax · เยื่อเทาลอกแล้วเลือดออก = Diphtheria</b>",
+  "guide": "CDC Clinical Guidelines for the Prevention and Treatment of Anthrax, 2023 (MMWR Recomm Rep 2023;72(6)) · WHO Anthrax in Humans and Animals 4th ed. (2008) · Harrison's Principles of Internal Medicine 21e (2022) ch. Bioterrorism and Anthrax",
+  "variants": [
+   "ชายชำแหละวัวที่ตายเอง 3 วันต่อมามีตุ่มที่แขนกลายเป็นแผลสะเก็ดดำไม่เจ็บ บวมทั้งแขน → cutaneous anthrax ให้ ciprofloxacin หรือ doxycycline",
+   "พนักงานไปรษณีย์ ไข้ ไอ แน่นหน้าอกทรุดเร็ว CXR mediastinum กว้าง pleural effusion → inhalational anthrax ให้ IV ciprofloxacin + meropenem + linezolid",
+   "ผู้ป่วยกินเนื้อวัวดิบจากวัวป่วย ปวดท้องรุนแรง อาเจียนเป็นเลือด ascites → intestinal anthrax",
+   "เด็กไม่ได้รับวัคซีน เจ็บคอ มีเยื่อสีเทาที่ทอนซิล EKG มี AV block → diphtheria with myocarditis ให้ diphtheria antitoxin ร่วมกับ erythromycin หรือ penicillin"
+  ]
+ },
+ "SI134|Ro401–404|TP3": {
+  "interp": "รูป thin blood smear (Giemsa) เห็นเม็ดเลือดแดง<b>ขนาดปกติ</b> มี <b>ring form เล็กบาง</b>หลายตัว บางเซลล์มี <b>ring 2 ตัวในเซลล์เดียว</b> บาง ring มี <b>chromatin dot 2 จุด</b> และบางตัวเกาะชิดขอบเซลล์ (<b>appliqué/accolé form</b>) ไม่เห็น Schüffner's dot หรือระยะโตกว่า ring — ถามเชื้อ malaria ที่เป็นสาเหตุ",
+  "why": "ลักษณะใน smear ที่บอก <b>Plasmodium falciparum</b>: เม็ดเลือดแดงที่ติดเชื้อ<b>ไม่โตขึ้น</b> (falciparum ติดได้ทุกวัยของเม็ดเลือดแดง) · ring form <b>เล็ก บาง</b> ราว 1/5 ของเซลล์ · <b>double chromatin dot</b> (headphone) · <b>multiple infection</b> คือหลาย ring ในเซลล์เดียว · <b>appliqué form</b> เกาะริมเซลล์ · parasitemia สูงได้ · ใน peripheral blood มักเห็นเฉพาะ <b>ring และ gametocyte รูปกล้วย (banana/crescent)</b> เพราะระยะ trophozoite โตและ schizont สร้าง PfEMP1 ไปเกาะ endothelium (<b>cytoadherence และ sequestration</b>) ในอวัยวะลึก เป็นกลไกของ cerebral malaria · ภาพในรูปจึงเป็น falciparum ซึ่งรุนแรงที่สุด · ต้องประเมิน <b>severe malaria</b> ตาม WHO (ซึม ชัก acidosis hypoglycemia ซีดมาก ไตวาย ตัวเหลืองร่วมกับ parasitemia สูง ปอดบวมน้ำ เลือดออก shock หรือ hyperparasitemia &gt;10%) · severe → <b>IV artesunate 2.4 mg/kg</b> ที่ 0, 12, 24 ชั่วโมงแล้ววันละครั้ง ตามด้วย ACT ครบ 3 วัน · uncomplicated → ACT (ไทยใช้ dihydroartemisinin-piperaquine หรือ artesunate-mefloquine ตามพื้นที่) + primaquine single low dose 0.25 mg/kg ตัดการแพร่เชื้อ · ไฟล์ SI134 เฉลย <b>D Plasmodium falciparum</b> โดยระบุ RBC ขนาดปกติ ring บางหลายตัว double chromatin dot และ appliqué form",
+  "wrong": {
+   "A": "P. malariae ติดเม็ดเลือดแดงแก่ เซลล์ขนาดปกติหรือเล็กลง trophozoite เป็น <b>band form</b> พาดขวางเซลล์ schizont เป็น <b>rosette</b> 6–12 merozoite ไข้ทุก 72 ชั่วโมง (quartan) parasitemia ต่ำ เกี่ยวกับ nephrotic syndrome · จะถูกถ้าเป็นชายอายุ 45 ปีไข้ทุก 3 วัน smear เห็น band-form trophozoite และ rosette schizont parasitemia 0.1%",
+   "B": "P. knowlesi เป็น zoonosis จากลิงแสมและลิงกัง พบในภาคใต้ของไทย มาเลเซีย (Borneo) รอบ <b>24 ชั่วโมง</b> ring ระยะต้นคล้าย falciparum แต่ระยะโตคล้าย malariae (band form) parasitemia สูงและรุนแรงได้ · จะถูกถ้าเป็นชายอายุ 40 ปี เข้าป่าจังหวัดชายแดนใต้ที่มีลิงแสม ไข้ทุกวัน smear มี band form และ parasitemia 3% PCR ยืนยัน knowlesi",
+   "C": "P. vivax ติดเม็ดเลือดแดงอ่อน (reticulocyte) ทำให้เซลล์<b>โตขึ้น</b> มี <b>Schüffner's dot</b> trophozoite รูปร่าง amoeboid schizont 12–24 merozoite มี <b>hypnozoite</b> ในตับจึงกลับเป็นซ้ำ · รักษา chloroquine + primaquine 14 วัน (ตรวจ G6PD ก่อน) · จะถูกถ้าเป็นชายอายุ 25 ปีกลับจากป่าชายแดนตะวันตก ไข้ทุก 48 ชั่วโมง smear เห็น RBC โตกว่าปกติมี Schüffner's dot และ amoeboid trophozoite",
+   "E": "P. ovale พบในแอฟริกาตะวันตกเป็นหลัก เซลล์โตเล็กน้อยรูป<b>ไข่</b> ขอบหยัก (fimbriated) มี Schüffner (James) dot schizont 6–14 merozoite มี hypnozoite เหมือน vivax · จะถูกถ้าเป็นชายอายุ 30 ปีกลับจากไนจีเรีย 4 เดือน ไข้ทุก 48 ชั่วโมง smear เห็น RBC รูปไข่ขอบหยักมี Schüffner dot"
+  },
+  "trap": "คนลังเลกับ P. knowlesi เพราะ ring ระยะต้นคล้าย falciparum มาก หรือเลือก vivax เพราะพบบ่อยที่สุดในไทยปัจจุบัน · วิธีแยกคือดู<b>ขนาดเซลล์และระยะที่เห็น</b>: เซลล์ปกติ ring บางหลายตัว double dot ไม่มีระยะโต = falciparum · เซลล์โต Schüffner dot amoeboid = vivax · band form ร่วมกับ ring และ parasitemia สูง ในคนเข้าป่าภาคใต้ = knowlesi (ยืนยันด้วย PCR)",
+  "summary": [
+   "แกนของคำถาม: RBC ขนาดปกติ + ring บางหลายตัว + double chromatin dot + multiple infection + appliqué form = <b>P. falciparum</b>",
+   "Peripheral smear ของ falciparum เห็นเฉพาะ ring และ banana-shaped gametocyte เพราะระยะโตเกาะ endothelium (sequestration ผ่าน PfEMP1) · ถ้าเห็น schizont ในเลือดบ่งโรครุนแรง",
+   "WHO severe malaria: impaired consciousness, ชักซ้ำ, prostration, acidosis, hypoglycemia &lt;40 mg/dL, Hb &lt;7 (ผู้ใหญ่), creatinine &gt;3, bilirubin &gt;3 ร่วมกับ parasitemia &gt;100,000/µL, pulmonary edema, bleeding, shock, hyperparasitemia &gt;10%",
+   "Severe malaria: IV artesunate 2.4 mg/kg ที่ 0, 12, 24 ชั่วโมงแล้ววันละครั้งจนกินได้ แล้วต่อ ACT ครบ 3 วัน · ติดตาม delayed hemolysis 1–3 สัปดาห์หลังให้ artesunate",
+   "Uncomplicated falciparum: ACT 3 วัน + primaquine single low dose 0.25 mg/kg (ตัด gametocyte ไม่ต้องตรวจ G6PD ในขนาดนี้) · ไทยใช้ DHA-piperaquine หรือ artesunate-mefloquine และระวังเชื้อดื้อแถบชายแดนกัมพูชา",
+   "Vivax/ovale: chloroquine (หรือ ACT) + primaquine 0.25–0.5 mg/kg/วัน 14 วันเพื่อกำจัด hypnozoite ต้องตรวจ G6PD ก่อน",
+   "Thick smear ใช้คัดกรองและนับเชื้อ (ไวกว่า) · thin smear ใช้แยก species · RDT (HRP-2) ช่วยเมื่อไม่มีผู้อ่าน smear · ตรวจซ้ำทุก 12–24 ชั่วโมง 3 ครั้งถ้าสงสัยแต่ผลลบ"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ D ความมั่นใจสูง — รูปเห็นเม็ดเลือดแดงขนาดปกติ ring บางหลายตัว เซลล์ที่มี 2 ring double chromatin dot และ appliqué form ไม่มี Schüffner dot ตรงกับคีย์ในไฟล์ SI134 และ WHO Guidelines for Malaria (2024) · ในห้องสอบถ้าเห็น ring ปนกับ band form และ parasitemia สูงในคนที่เข้าป่าภาคใต้ต้องนึกถึง knowlesi ซึ่งดูจาก smear อย่างเดียวแยกยากต้องใช้ PCR",
+  "mnemonic": "<b>Falci = เซลล์ไม่โต · แหวนบางหลายวง · หูฟัง 2 จุด · เกาะขอบ · กล้วย gametocyte</b>",
+  "guide": "WHO Guidelines for Malaria (version 2024) · WHO Basic Malaria Microscopy 2nd ed. (2010) · แนวทางการรักษาโรคมาลาเรียในประเทศไทย กองโรคติดต่อนำโดยแมลง กรมควบคุมโรค",
+  "variants": [
+   "ชายอายุ 30 ปีกลับจากป่าชายแดนกัมพูชา ไข้ 5 วัน ซึม GCS 9 ring form parasitemia 8% → cerebral malaria ให้ IV artesunate 2.4 mg/kg",
+   "Smear เห็น gametocyte รูปกล้วยอย่างเดียว ไม่มี ring ไม่มีไข้หลังรักษาครบ → P. falciparum gametocyte ให้ primaquine single low dose ตัดการแพร่เชื้อ",
+   "ชายอายุ 28 ปี ไข้หนาวสั่น RBC โตกว่าปกติ มี Schüffner dot G6PD ปกติ → P. vivax ให้ chloroquine ร่วมกับ primaquine 14 วัน",
+   "ผู้ป่วยหลังได้ IV artesunate รักษา severe malaria 2 สัปดาห์ต่อมาซีดลง LDH สูง ไม่มีเชื้อในเลือด → post-artesunate delayed hemolysis"
+  ]
+ }
+}

@@ -1,0 +1,60 @@
+{
+ "SI134|Ro401–404|CV2": {
+  "interp": "ผู้ป่วยใจสั่น EKG 12 lead เป็น <b>regular narrow-complex tachycardia</b> เร็วราว 180/min ไม่เห็น P wave หรือ flutter wave ระหว่าง QRS — ถามชนิดจังหวะ ต้องแยก SVT, atrial flutter 2:1, sinus tachycardia, AF และ VT ด้วย rate ความสม่ำเสมอ ความกว้าง QRS และสิ่งที่อยู่ระหว่าง QRS",
+  "why": "แนวอ่าน narrow-complex tachycardia (QRS &lt;120 ms) ใช้ 3 คำถาม: <b>regular ไหม</b> → <b>เห็น P wave ไหม อยู่ตรงไหน</b> → <b>atrial rate เทียบ ventricular rate</b> · รูปนี้ R–R สม่ำเสมอ ห่างกันไม่ถึง 2 ช่องใหญ่ (≈0.33 วินาที) = <b>rate ~180/min</b> ไม่เห็น P wave นำหน้า QRS และไม่มี sawtooth ใน II, III, aVF หรือ V1 จึงเป็น <b>paroxysmal SVT</b> ซึ่งพบบ่อยสุดคือ <b>AVNRT</b> (P wave จมใน QRS หรือเห็นเป็น pseudo-r' ใน V1) รองลงมาคือ orthodromic AVRT · ST depression ที่กระจายหลาย lead เป็น <b>rate-related</b> ไม่ได้แปลว่า ischemia · การรักษาตาม ESC 2019: stable → <b>vagal maneuver</b> (modified Valsalva) → <b>IV adenosine 6 mg rapid push แล้ว 12 mg</b> → ถ้าไม่หยุดให้ IV verapamil/diltiazem หรือ β-blocker · unstable → <b>synchronized cardioversion</b> · ไฟล์ SI134 เฉลย <b>E Supraventricular tachycardia (SVT)</b> โดยวัด rate ได้ ~180/min และไม่เห็น flutter wave ส่วนคีย์ rotation 401-402 ตอบ atrial flutter with RVR",
+  "wrong": {
+   "A": "AF ไม่มี organized atrial activity มีแต่ fibrillatory wave และ R–R <b>irregularly irregular</b> ตลอด strip — รูปนี้ R–R สม่ำเสมอจึงไม่ใช่ · จะถูกถ้าเป็นชายอายุ 72 ปี HT ใจสั่นเหนื่อย EKG narrow QRS rate 140 R–R ไม่สม่ำเสมอเลย ไม่เห็น P wave baseline เป็นคลื่นเล็กยุกยิก",
+   "B": "Typical atrial flutter (macro-reentry รอบ tricuspid annulus) มี atrial rate ~300 มักนำไฟ 2:1 ทำให้ ventricular rate <b>คงที่ใกล้ 150/min</b> และเห็น sawtooth ลบใน II, III, aVF — rate 180 ต้องใช้ atrial rate 360 ซึ่งผิดปกติ และในรูปไม่เห็น sawtooth · จะถูกถ้าเป็นชาย COPD อายุ 65 ปี ใจสั่น EKG regular narrow QRS rate 150 พอดี เห็นฟันเลื่อยใน inferior leads และให้ adenosine แล้วเห็น flutter wave ชัดขึ้นชั่วคราว",
+   "C": "VT เป็น <b>wide-complex</b> tachycardia (QRS ≥120 ms) มี AV dissociation, fusion/capture beat และ precordial concordance — รูปนี้ QRS แคบชัดเจนจึงตัดทิ้งได้ทันที · จะถูกถ้าเป็นชายอายุ 60 ปีที่เคยมี MI ใจสั่นหน้ามืด EKG regular rate 170 QRS กว้าง 160 ms มี capture beat",
+   "D": "Sinus tachycardia มี P wave ตั้งขึ้นใน II นำหน้า QRS ทุกตัว PR ปกติ rate ค่อยขึ้นค่อยลงตามสาเหตุ และในผู้ใหญ่ไม่ค่อยเกิน 220 ลบอายุ — รูปนี้ rate 180 แต่ไม่เห็น P wave นำหน้า QRS · จะถูกถ้าเป็นหญิงอายุ 25 ปี ไข้สูงจาก pyelonephritis HR 125 EKG เห็น P wave upright ใน II นำหน้า QRS ทุกตัว"
+  },
+  "trap": "คนเลือก atrial flutter เพราะท่องว่า regular narrow tachycardia ให้นึกถึง flutter 2:1 และเห็น ST/T ระหว่าง QRS แล้วนึกว่าเป็น flutter wave — วิธีแยกคือ<b>วัด rate ก่อน</b> (นับ QRS ใน rhythm strip 10 วินาที × 6 หรือ 300 ÷ จำนวนช่องใหญ่) ถ้าคงที่ ~150 ให้ส่องหา sawtooth ใน II, III, aVF และ V1 · ถ้า 180–220 ไม่เห็น P wave ให้ตอบ SVT · คีย์ rotation 401-402 เลือก flutter จึงเป็นจุดที่คีย์สองแหล่งไม่ตรงกัน",
+  "summary": [
+   "Regular narrow-complex tachycardia ~180/min ไม่เห็น P wave หรือ flutter wave = <b>PSVT</b> (AVNRT ~60%, รองลงมา AVRT) · ST depression กระจายหลาย lead เป็น rate-related",
+   "แนวอ่าน narrow QRS tachycardia: regular หรือไม่ → เห็น P wave ไหม → atrial:ventricular ratio · irregular = AF, MAT หรือ flutter variable block",
+   "Typical atrial flutter: atrial rate ~300, 2:1 → ventricular ~150 คงที่ · sawtooth ลบใน II, III, aVF และบวกใน V1 · adenosine ไม่หยุด flutter แต่ทำให้เห็น flutter wave ชัด",
+   "Sinus tachycardia: P upright ใน II นำทุก QRS rate ค่อยขึ้นค่อยลง รักษาที่สาเหตุ (ไข้ ซีด ขาดน้ำ ปวด thyrotoxicosis)",
+   "Stable SVT: modified Valsalva (สำเร็จ ~43% ใน REVERT trial เทียบ 17% ของ Valsalva แบบเดิม) → IV adenosine 6 mg rapid push + flush → 12 mg · ผลข้างเคียง flushing เจ็บอก asystole ชั่วครู่",
+   "Unstable (hypotension, shock, ซึม, เจ็บอกขาดเลือด, หัวใจล้มเหลว) → synchronized cardioversion ทันที · ป้องกันซ้ำด้วย catheter ablation (สำเร็จ &gt;95%) หรือ β-blocker/non-DHP CCB",
+   "Wide QRS tachycardia ที่ไม่แน่ใจให้ถือเป็น VT ไว้ก่อน · ห้าม verapamil ใน wide-complex tachycardia และ pre-excited AF (WPW)"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ E (SVT) ความมั่นใจปานกลางถึงสูง — วัดจาก rhythm strip ในรูปได้ราว 180–190/min R–R สม่ำเสมอ ไม่เห็น sawtooth ทั้งใน inferior leads และ V1 ตรงกับเฉลยของไฟล์ SI134 · แต่<b>คีย์ rotation 401-402 ตอบ B atrial flutter with RVR</b> ด้วยเหตุผลว่า rate ใกล้ 150 และมี flutter wave ซึ่งไม่ตรงกับรูปที่ได้มา (อาจเป็นคนละรูปกับข้อสอบจริง) — ถ้าในห้องสอบ rate คงที่ 150 และเห็นฟันเลื่อย ให้ตอบ flutter ตาม ESC SVT guideline 2019",
+  "mnemonic": "<b>150 คงที่ → หาฟันเลื่อย · 180–220 ไม่เห็น P → SVT</b>",
+  "guide": "2019 ESC Guidelines for the management of patients with supraventricular tachycardia · 2015 ACC/AHA/HRS Guideline for the Management of Adult Patients With Supraventricular Tachycardia · Harrison's Principles of Internal Medicine 21e (2022)",
+  "variants": [
+   "หญิงอายุ 30 ปี ใจสั่นเริ่มและหยุดทันที HR 190 regular narrow QRS BP ปกติ ทำ Valsalva แล้วไม่หาย → IV adenosine 6 mg rapid push ตามด้วย flush",
+   "ผู้ป่วย SVT rate 200 BP 70/40 ซึมลง → synchronized cardioversion ทันที ไม่รอยา",
+   "EKG หลังหยุด SVT เห็น PR สั้น มี delta wave QRS กว้างเล็กน้อย → WPW (pre-excitation) ส่งปรึกษา EP study และ ablation",
+   "Regular narrow tachycardia 150 ให้ adenosine แล้ว QRS หายไปชั่วครู่ เห็นคลื่นฟันเลื่อย 300/min ต่อเนื่อง → atrial flutter (adenosine ช่วยวินิจฉัย ไม่ได้รักษา)"
+  ]
+ },
+ "SI134|Ro401–404|PU4": {
+  "interp": "ชายอายุ 70 ปี severe COPD เหนื่อยมากขึ้นมา 2 สัปดาห์ ตรวจพบ COVID-19 สัญญาณชีพคงที่ <b>ไม่ต้องใช้ออกซิเจน</b> — ถามการรักษา 'ตัว COVID-19' ต้องไล่ ความรุนแรง (ใช้ O2 ไหม) → ปัจจัยเสี่ยง → จำนวนวันตั้งแต่เริ่มอาการ ซึ่งเลยหน้าต่างยาต้านไวรัสแล้ว",
+  "why": "ยาต้านไวรัส COVID-19 ได้ประโยชน์เฉพาะช่วง <b>viral replication</b> ต้นโรค: nirmatrelvir/ritonavir หรือ <b>molnupiravir ภายใน 5 วัน</b> และ <b>remdesivir 3 วันภายใน 7 วัน</b> ในผู้ป่วยนอกที่มีปัจจัยเสี่ยง (อายุ ≥60, COPD) · หลังจากนั้นโรคเข้าสู่ <b>inflammatory phase</b> ซึ่งยาต้านไวรัสไม่ลดการกำเริบ · ส่วน <b>dexamethasone 6 mg/วัน</b> ลดตายเฉพาะคนที่<b>ต้องใช้ออกซิเจน</b> (RECOVERY trial) และในคนไม่ใช้ O2 มีแนวโน้มเป็นผลเสีย · ชายรายนี้มีอาการมา 2 สัปดาห์ hemodynamics คงที่ ไม่ต้องใช้ O2 จึงให้ <b>symptomatic treatment</b> · แต่ต้องประเมินแยกว่าอาการเหนื่อยเป็น COPD exacerbation หรือ pneumonia ร่วมด้วยไหม ถ้าใช่ให้ prednisolone 40 mg 5 วันตาม GOLD 2025 ซึ่งเป็นการรักษา COPD ไม่ใช่การรักษา COVID-19 · ไฟล์ SI134 เฉลย <b>A Symptomatic treatment</b> และเตือนว่าคำถามถาม treatment for COVID-19",
+  "wrong": {
+   "B": "Systemic corticosteroid (dexamethasone 6 mg × 10 วัน) ลดตายใน COVID-19 เฉพาะผู้ป่วยที่ใช้ออกซิเจนหรือเครื่องช่วยหายใจ ในคนไม่ใช้ O2 ไม่มีประโยชน์และอาจเพิ่มตาย · prednisolone ในคน COPD เป็นการรักษา AECOPD ไม่ใช่ COVID-19 · จะถูกถ้าเป็นชายอายุ 70 ปี COVID-19 pneumonia วันที่ 8 SpO2 90% ต้องใช้ O2 cannula 3 L/min",
+   "C": "Oseltamivir เป็น neuraminidase inhibitor สำหรับ influenza A/B ไม่มีฤทธิ์ต่อ SARS-CoV-2 · จะถูกถ้าเป็นหญิงอายุ 72 ปี COPD ไข้ ไอ ปวดเมื่อยมา 2 วันช่วงระบาดไข้หวัดใหญ่ rapid influenza A บวก (กลุ่มเสี่ยงสูงให้ได้แม้เกิน 48 ชม.)",
+   "D": "Remdesivir (RdRp inhibitor) ใช้ 3 วันในผู้ป่วยนอกเสี่ยงสูงภายใน 7 วัน หรือ 5 วันในผู้ป่วยในที่ต้องใช้ low-flow O2 — รายนี้อาการ 2 สัปดาห์และไม่ต้องใช้ O2 จึงไม่เข้าข้อบ่งชี้ทั้งสองแบบ · จะถูกถ้าเป็นชายอายุ 70 ปี COPD admit ด้วย COVID-19 pneumonia วันที่ 4 SpO2 91% ต้องใช้ O2 cannula",
+   "E": "Molnupiravir (ทำให้เกิด lethal mutagenesis ของ RNA ไวรัส) เป็นยาทางเลือกเมื่อใช้ nirmatrelvir/ritonavir ไม่ได้ ต้องเริ่ม<b>ภายใน 5 วัน</b>ในผู้ป่วยนอกเสี่ยงสูงที่ไม่ใช้ O2 — รายนี้เลย 5 วันไปมาก · จะถูกถ้าเป็นชายอายุ 70 ปี COPD ไข้ไอ 2 วัน ATK บวก SpO2 97% กิน amiodarone อยู่จึงใช้ nirmatrelvir/ritonavir ไม่ได้"
+  },
+  "trap": "เห็น 'severe COPD + เหนื่อยมากขึ้น' แล้วรีบเลือก steroid หรือเห็นคนเสี่ยงสูงแล้วเลือกยาต้านไวรัสทันที — แต่คำถามถามการรักษา COVID-19 จึงต้องเช็กสามอย่างเรียงกัน: <b>ใช้ O2 ไหม → มีปัจจัยเสี่ยงไหม → เริ่มอาการมากี่วัน</b> · ไม่ใช้ O2 และเลย 5–7 วัน = ไม่มีที่ใช้ยาต้านไวรัส · ถ้าเปลี่ยนเป็นนอนโรงพยาบาลและต้องใช้ O2 คำตอบจะกลายเป็น remdesivir + dexamethasone ทันทีแม้จะเป็นวันที่ 14",
+  "summary": [
+   "การรักษา COVID-19 ตัดสินจาก 3 แกนเรียงกัน: <b>ความรุนแรง (ใช้ O2 ไหม)</b> → <b>ปัจจัยเสี่ยง</b> (อายุ ≥60, COPD, CKD, DM, อ้วน, ภูมิคุ้มกันต่ำ) → <b>จำนวนวันตั้งแต่เริ่มอาการ</b>",
+   "ผู้ป่วยนอกเสี่ยงสูง ไม่ใช้ O2: nirmatrelvir/ritonavir 5 วัน (เริ่มภายใน 5 วัน ระวัง drug interaction ผ่าน CYP3A4) → ทางเลือก remdesivir 3 วัน (ภายใน 7 วัน) หรือ molnupiravir (ภายใน 5 วัน)",
+   "ผู้ป่วยในที่ต้องใช้ low-flow O2: remdesivir 5 วัน + dexamethasone 6 mg/วัน 10 วัน · high-flow หรือ NIV: dexamethasone + tocilizumab หรือ baricitinib",
+   "Dexamethasone ลดตายเฉพาะผู้ป่วยที่ใช้ O2 หรือเครื่องช่วยหายใจ (RECOVERY) · ไม่ใช้ O2 ไม่ให้ steroid เพื่อรักษา COVID-19",
+   "COPD exacerbation (เหนื่อยมากขึ้น เสมหะเพิ่มหรือเปลี่ยนสี) รักษาด้วย SABA ± SAMA, prednisolone 40 mg 5 วัน และ antibiotic ถ้าเสมหะเป็นหนอง (GOLD 2025) — แยกจากการรักษา COVID-19",
+   "Oseltamivir รักษา influenza ไม่ใช่ COVID-19 · ถ้ามีไข้หวัดใหญ่ร่วมให้ยาทั้งสองชนิดได้",
+   "เหนื่อยแย่ลงหลังสัปดาห์ที่ 2 ต้องนึกถึง bacterial superinfection, pulmonary embolism (COVID-19 เพิ่ม VTE) และ COPD exacerbation — ตรวจ SpO2, CXR และ ABG ตามความเหมาะสม"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ A ความมั่นใจสูง — ตรงกับคีย์ในไฟล์ SI134 และ IDSA/NIH COVID-19 treatment guidelines: ไม่ใช้ O2 และพ้นหน้าต่าง 5–7 วันแล้วให้รักษาตามอาการ · ข้อควรระวังคือหากข้อสอบจริงบอกว่า admit ด้วย COVID-19 และมีปัจจัยเสี่ยง แนวทางไทยให้ remdesivir ได้แม้ไม่ใช้ O2 (ไฟล์เขียนเตือนไว้เช่นกัน) และถ้าเหนื่อยจาก COPD exacerbation ยังต้องให้ steroid ระยะสั้นในฐานะการรักษา COPD",
+  "mnemonic": "<b>O2 ก่อน → เสี่ยงไหม → กี่วัน (5 วัน Paxlovid/molnupiravir · 7 วัน remdesivir)</b>",
+  "guide": "IDSA Guidelines on the Treatment and Management of Patients with COVID-19 (updated 2024) · NIH COVID-19 Treatment Guidelines (final version, Feb 2024) · GOLD 2025 Report · RECOVERY Collaborative Group, NEJM 2021",
+  "variants": [
+   "ชายอายุ 68 ปี DM ไข้ไอ 2 วัน ATK บวก SpO2 98% ไม่มี drug interaction → nirmatrelvir/ritonavir 5 วัน",
+   "หญิงอายุ 75 ปี admit ด้วย COVID-19 pneumonia SpO2 92% ต้องใช้ O2 cannula 3 L/min → remdesivir 5 วัน + dexamethasone 6 mg/วัน",
+   "ชายอายุ 30 ปีแข็งแรง COVID-19 วันที่ 2 ไข้ เจ็บคอ ไม่มีปัจจัยเสี่ยง → รักษาตามอาการ ไม่ต้องให้ยาต้านไวรัส",
+   "ผู้ป่วย COVID-19 ต้องใช้ high-flow nasal cannula และ CRP สูงขึ้นเร็ว → dexamethasone ร่วมกับ tocilizumab หรือ baricitinib"
+  ]
+ }
+}
