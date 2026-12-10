@@ -1,0 +1,448 @@
+{
+ "121": {
+  "stem": "A 66-year-old man with hypertension who smokes and drinks heavily is discharged after a putaminal hemorrhage. Which single measure most reduces his risk of recurrent hemorrhage?",
+  "opts": [
+   "High-dose statin for life",
+   "Long-term antiseizure medication",
+   "Strict blood pressure control",
+   "Daily aspirin for vascular protection",
+   "Annual surveillance CT of the brain"
+  ],
+  "ans": 2,
+  "notes": "สไลด์หน้า 53 — ตัวพิมพ์: <b>Risk of Recurrent ICH</b> — Age &gt;65 years · Hypertension · Smoking · Heavy alcohol use · TABLE 5 Relative Risk Reduction in Stroke With a Reduction in Systolic Blood Pressure (Lawes CMM, et al. Stroke 2004): Predicted effects of lowering SBP 10 mm Hg — Prospective Studies Collaboration (2002) 60–69 y 34% · 70–79 y 29% · Asia Pacific Cohort Studies Collaboration (2003) 36% · 25% · Observed effects in RCTs (mean age ~73 y) 31%<br>ลายมือ/ไฮไลต์หน้า 53: ไฮไลต์ \"Risk of Recurrent\", Age &gt;65 years, Hypertension, Smoking, Heavy alcohol · ไม่มีลายมือข้อความ<br>สัญลักษณ์คณะ: ไม่มีสัญลักษณ์ที่พิมพ์มากับสไลด์ · หน้าที่อ้างไม่มีดาววาดมือ",
+  "kimg": [
+   "l27_p53"
+  ],
+  "src": "L27 Cerebrovascular Disease · สไลด์หน้า 53 · ไม่มีสัญลักษณ์คณะ · ตัวพิมพ์ + ลายมือ + ไฮไลต์",
+  "tags": [
+   "Neuro"
+  ],
+  "interp": "ผู้รอดจาก ICH ที่มี<b>ความดันสูง สูบบุหรี่ ดื่มหนัก</b> → ถามมาตรการเดี่ยวที่ลด ICH ซ้ำมากที่สุด ต้องรู้ปัจจัยเสี่ยงในสไลด์ (อายุ &gt; 65, HT, smoking, alcohol) และว่า<b>คุมความดัน</b>ลดได้มากที่สุด",
+  "why": "สไลด์ Risk of Recurrent ICH ระบุปัจจัยเสี่ยงการเลือดออกซ้ำ <b>Age &gt;65 years · Hypertension · Smoking · Heavy alcohol use</b> และตาราง Lawes (Stroke 2004) แสดงว่าการ<b>ลด SBP 10 mmHg ลดความเสี่ยง stroke ราว 25–36%</b> ทั้งจาก cohort และ RCT · ในปัจจัยที่แก้ไขได้ ความดันมีผลมากและหลักฐานชัดที่สุด PROGRESS พบว่ายาลดความดันลด ICH ซ้ำราวครึ่งหนึ่ง · AHA 2022 แนะนำคุมความดันระยะยาวเป้า <b>&lt; 130/80 mmHg</b> หลัง ICH ทุกราย ร่วมกับเลิกบุหรี่ ลดสุรา และรักษา sleep apnea · ส่วน statin, aspirin หรือยากันชักไม่ได้ลด ICH ซ้ำ และการทำ CT ประจำไม่ป้องกันอะไร · สไลด์หน้า 53 <b>\"Hypertension\"</b>",
+  "wrong": {
+   "A": "Statin ลด ischemic event แต่ไม่ได้ลด ICH ซ้ำ และ SPARCL พบ ICH เพิ่มเล็กน้อย · ไม่มีสถานการณ์ใดที่ statin เป็นมาตรการหลักลดเลือดออกในสมองซ้ำ เพราะไม่มีผลต่อหลอดเลือดเล็กที่แตกจากความดัน",
+   "B": "ยากันชักระยะยาวป้องกันชักซ้ำ ไม่ได้ป้องกันเลือดออกซ้ำ · ไม่มีสถานการณ์ใดที่ยากันชักลด ICH ซ้ำ เพราะไม่มีผลต่อหลอดเลือดที่แตกหรือปัจจัยเสี่ยงของการแตก",
+   "D": "Aspirin ไม่ป้องกัน ICH ซ้ำและอาจเพิ่มเลือดออก ใช้เมื่อมีข้อบ่งชี้ทางหลอดเลือดชัด · ไม่มีสถานการณ์ใดที่ aspirin ลดความเสี่ยงเลือดออกซ้ำ เพราะการยับยั้งเกล็ดเลือดเพิ่มแนวโน้มเลือดออก",
+   "E": "CT ประจำปีตรวจพบได้แต่ไม่ป้องกันการเลือดออก · ไม่มีสถานการณ์ใดที่การทำ CT ซ้ำทุกปีลด ICH ซ้ำ เพราะภาพไม่ได้แก้ปัจจัยเสี่ยงที่ทำให้หลอดเลือดแตก"
+  },
+  "trap": "Statin และ aspirin เป็นยาป้องกัน stroke ที่คุ้นเคยจึงชวนเลือก · แต่เป็นยาป้องกัน <b>ischemic</b> stroke ไม่ใช่ ICH ซ้ำ ซึ่งปัจจัยที่แก้ได้และสำคัญที่สุดคือ<b>ความดัน</b>",
+  "summary": [
+   "ป้องกัน ICH ซ้ำ: คุมความดันระยะยาวสำคัญที่สุด · AHA 2022 เป้า &lt; 130/80",
+   "ปัจจัยเสี่ยงเลือดออกซ้ำ (สไลด์หน้า 53): อายุ &gt; 65, ความดันสูง, สูบบุหรี่, ดื่มหนัก",
+   "ลด SBP 10 mmHg → ลด stroke ราว 25–36% (ตาราง Lawes)",
+   "PROGRESS: ยาลดความดันลด ICH ซ้ำราวครึ่งหนึ่ง",
+   "ร่วม: เลิกบุหรี่ ลดสุรา รักษา OSA เลี่ยงยาต้านลิ่มเลือดที่ไม่จำเป็น",
+   "Lobar ICH จาก CAA เสี่ยงซ้ำสูงกว่า deep ICH"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ C ความมั่นใจสูง — ตรงปัจจัยเสี่ยงและตารางในสไลด์หน้า 53 · แนวทางปัจจุบันลดเป้าลงเป็น &lt; 130/80 หลัง ICH ซึ่งเข้มกว่ายุคที่สไลด์ทำ แต่หลักว่าความดันคือหัวใจของการป้องกันยังเหมือนเดิม",
+  "mnemonic": "<b>‘ป้องกันเลือดออกซ้ำ = ความดันต่ำกว่า 130/80’</b>",
+  "guide": "Greenberg SM, et al. 2022 Guideline for the Management of Patients With Spontaneous ICH: AHA/ASA. Stroke 2022;53:e282–e361; PROGRESS Collaborative Group. Randomised trial of a perindopril-based blood-pressure-lowering regimen. Lancet 2001;358:1033–1041",
+  "variants": [
+   "ผู้ป่วยหลัง ICH ความดันที่บ้าน 138/86 → ปรับยาให้ต่ำกว่า 130/80",
+   "ผู้ป่วยหลัง ICH ที่นอนกรนและหยุดหายใจขณะหลับ → ตรวจและรักษา OSA ช่วยคุมความดัน",
+   "ผู้ป่วยหลัง lobar ICH จาก CAA → เสี่ยงซ้ำสูง เลี่ยงยาต้านลิ่มเลือดที่ไม่จำเป็น",
+   "ผู้ป่วยหลัง ICH ที่ยังดื่มสุราหนักทุกวัน → ลดสุราเพราะเพิ่มความดันและเลือดออกซ้ำ"
+  ]
+ },
+ "122": {
+  "stem": "A meta-analysis of cohort studies and randomized trials examined the effect of lowering systolic blood pressure by 10 mm Hg. By about how much is the risk of stroke reduced?",
+  "opts": [
+   "About 30%",
+   "About 5%",
+   "About 60%",
+   "About 90%",
+   "No measurable change"
+  ],
+  "ans": 0,
+  "notes": "สไลด์หน้า 53 — ตัวพิมพ์: <b>Risk of Recurrent ICH</b> — Age &gt;65 years · Hypertension · Smoking · Heavy alcohol use · TABLE 5 Relative Risk Reduction in Stroke With a Reduction in Systolic Blood Pressure (Lawes CMM, et al. Stroke 2004): Predicted effects of lowering SBP 10 mm Hg — Prospective Studies Collaboration (2002) 60–69 y 34% · 70–79 y 29% · Asia Pacific Cohort Studies Collaboration (2003) 36% · 25% · Observed effects in RCTs (mean age ~73 y) 31%<br>ลายมือ/ไฮไลต์หน้า 53: ไฮไลต์ \"Risk of Recurrent\", Age &gt;65 years, Hypertension, Smoking, Heavy alcohol · ไม่มีลายมือข้อความ<br>สัญลักษณ์คณะ: ไม่มีสัญลักษณ์ที่พิมพ์มากับสไลด์ · หน้าที่อ้างไม่มีดาววาดมือ",
+  "kimg": [
+   "l27_p53"
+  ],
+  "src": "L27 Cerebrovascular Disease · สไลด์หน้า 53 · ไม่มีสัญลักษณ์คณะ · ตัวพิมพ์ + ลายมือ + ไฮไลต์",
+  "tags": [
+   "Neuro"
+  ],
+  "interp": "ถามว่า<b>ลด SBP 10 mmHg</b> ลดความเสี่ยง stroke ราวเท่าใด ต้องรู้ตาราง Lawes ในสไลด์: cohort 25–36% และ RCT <b>31%</b> → ราว<b>หนึ่งในสาม</b>",
+  "why": "ตาราง Relative Risk Reduction in Stroke With a Reduction in Systolic Blood Pressure (Lawes, Stroke 2004) แสดงผลที่คาดจากการ<b>ลด SBP 10 mmHg</b>: Prospective Studies Collaboration อายุ 60–69 ปี 34% · 70–79 ปี 29% · Asia Pacific Cohort 36% และ 25% · และ <b>observed effects in RCTs (อายุเฉลี่ยราว 73 ปี) 31%</b> · ตัวเลขทุกแหล่งอยู่ราว 25–36% หรือประมาณหนึ่งในสาม ซึ่งเป็นผลใหญ่มากจากการเปลี่ยนความดันไม่มาก · ความสัมพันธ์ต่อเนื่องเป็นเส้นตรง ยิ่งลดยิ่งลดความเสี่ยงในช่วงที่ทนได้ และในคนเอเชียผลต่อ hemorrhagic stroke ชัดกว่า ischemic · นี่เป็นเหตุผลที่การคุมความดันเป็นมาตรการหลักหลัง ICH ร่วมกับปัจจัยเสี่ยงอื่น · สไลด์หน้า 53 <b>\"Observed effects in RCTs 31%\"</b>",
+  "wrong": {
+   "B": "5% ต่ำกว่าข้อมูลจริงหลายเท่า · ไม่มีสถานการณ์ใดที่ตารางนี้แสดงผลเพียง 5% ต่อการลด SBP 10 mmHg เพราะทุกแหล่งทั้ง cohort และ RCT ให้ค่าอยู่ระหว่าง 25–36%",
+   "C": "60% สูงเกินกว่าที่ตารางแสดงสำหรับการลด 10 mmHg · ไม่มีสถานการณ์ใดที่ตารางนี้ให้ค่าราว 60% ต่อ 10 mmHg เพราะค่าสูงสุดในตารางคือ 36% จาก Asia Pacific Cohort",
+   "D": "การลดความดันเพียง 10 mmHg ไม่อาจลดความเสี่ยงเกือบทั้งหมด · ไม่มีสถานการณ์ใดที่ลด SBP 10 mmHg แล้ว stroke ลด 90% เพราะ stroke มีหลายปัจจัยและตารางแสดงผลสูงสุด 36%",
+   "E": "ข้อมูลทุกแหล่งพบผลชัดเจน · ไม่มีสถานการณ์ใดที่ตารางนี้ไม่พบการเปลี่ยนแปลง เพราะทั้ง cohort และ RCT ในผู้สูงอายุพบการลด stroke ราวหนึ่งในสาม"
+  },
+  "trap": "ตัวเลขผลของยาลดความดันใน PROGRESS ที่ลด ICH ซ้ำ<b>ราวครึ่งหนึ่ง</b>อาจทำให้คิดว่าผลมากกว่านี้ · แต่ตาราง Lawes ถามต่อ <b>SBP 10 mmHg</b> ซึ่งได้ราว <b>30%</b>",
+  "summary": [
+   "ลด SBP 10 mmHg → ลด stroke ราว 30% (RCT 31% · สไลด์หน้า 53)",
+   "Cohort: PSC 34% (60–69 ปี), 29% (70–79 ปี) · APCSC 36% และ 25%",
+   "ความสัมพันธ์ต่อเนื่อง ไม่มีจุดตัดชัด · ผลในเอเชียต่อ hemorrhagic stroke เด่น",
+   "เป็นพื้นฐานของการคุมความดันเข้มหลัง ICH: เป้า &lt; 130/80",
+   "ปัจจัยเสี่ยงอื่นที่แก้ได้: บุหรี่ สุรา และ sleep apnea",
+   "PROGRESS: ยาลดความดันลด ICH ซ้ำราวครึ่งหนึ่งเมื่อเทียบกับยาหลอก"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ A ความมั่นใจสูง — ตรงตารางสไลด์หน้า 53 · ตัวเลขนี้ช่วยอธิบายผู้ป่วยว่าการลดความดันเพียงเล็กน้อยก็ได้ประโยชน์มาก จึงควรใช้เป็นแรงจูงใจในการกินยาต่อเนื่อง",
+  "mnemonic": "<b>‘ลด 10 ได้ 30’ — SBP ลง 10 mmHg stroke ลดหนึ่งในสาม</b>",
+  "guide": "Lawes CMM, et al. Blood pressure and stroke: an overview of published reviews. Stroke 2004;35:1024–1033; Greenberg SM, et al. 2022 Guideline for the Management of Patients With Spontaneous ICH: AHA/ASA. Stroke 2022;53:e282–e361",
+  "variants": [
+   "ผู้ป่วยถามว่ากินยาลดความดันลงได้ 10 mmHg คุ้มไหม → ลด stroke ราวหนึ่งในสาม",
+   "ผู้ป่วยอายุ 80 ปีที่ความดันสูง → ลดความดันยังได้ประโยชน์ลด stroke (HYVET)",
+   "ผู้ป่วยหลัง stroke ที่หยุดยาลดความดันเอง → ความเสี่ยง stroke ซ้ำกลับสูงขึ้น",
+   "ผู้ป่วยความดันสูงที่ลด SBP ได้ 20 mmHg → ลดความเสี่ยงได้มากกว่าการลด 10 mmHg"
+  ]
+ },
+ "123": {
+  "stem": "Without treatment of the underlying lesion, which cause of intracranial hemorrhage carries the highest risk of rebleeding?",
+  "opts": [
+   "Hypertensive hemorrhage",
+   "Cerebral amyloid angiopathy",
+   "Ruptured aneurysm",
+   "Arteriovenous malformation",
+   "Cavernous malformation"
+  ],
+  "ans": 2,
+  "notes": "สไลด์หน้า 54 — ตัวพิมพ์: <b>Annual Risk of Recurrent Hemorrhage</b> (Qureshi AI, et al. N Engl J Med 2001) — Causes · Risk: <b>Hypertensive 2%</b> · Cerebral Amyloid Angiopathy 10.5% · AVM 18% · <b>Intracranial Aneurysm 50% within first 6 months</b> · Cavernoma 4.5% · Venous Angioma 0.15%<br>ลายมือ/ไฮไลต์หน้า 54: ขีดเส้นใต้ \"Hypertensive\" และ \"Intracranial Aneurysm\" · ลายมือข้าง 2%: <b>\"↓ น้อย\"</b> · ลูกศรขึ้น <b>\"↑\"</b> ข้าง 50% (สูงสุด)<br>สัญลักษณ์คณะ: ไม่มีสัญลักษณ์ที่พิมพ์มากับสไลด์ · หน้าที่อ้างไม่มีดาววาดมือ",
+  "kimg": [
+   "l27_p54"
+  ],
+  "src": "L27 Cerebrovascular Disease · สไลด์หน้า 54 · ไม่มีสัญลักษณ์คณะ · ตัวพิมพ์ + ลายมือ + ไฮไลต์",
+  "tags": [
+   "Neuro"
+  ],
+  "interp": "ถามสาเหตุเลือดออกที่<b>แตกซ้ำสูงสุดถ้าไม่รักษา</b> ต้องรู้ตาราง Qureshi: <b>intracranial aneurysm 50% within first 6 months</b> (ลูกศรขึ้นสูงสุด)",
+  "why": "ตาราง Annual Risk of Recurrent Hemorrhage (Qureshi, NEJM 2001) ให้ความเสี่ยง: hypertensive 2% · CAA 10.5% · AVM 18% · <b>intracranial aneurysm 50% within first 6 months</b> · cavernoma 4.5% · venous angioma 0.15% · ลายมือขีดเส้นใต้ aneurysm และวาด<b>ลูกศรขึ้น</b>ข้าง 50% ว่าสูงสุด · aneurysm ที่แตกแล้วโดยไม่ได้ปิดเสี่ยงแตกซ้ำมากที่สุดในวันแรก ๆ และการแตกซ้ำมีอัตราตายสูงมาก แนวทาง aSAH 2023 จึงให้<b>ปิด aneurysm โดยเร็ว ควรภายใน 24 ชม.</b> ด้วย clipping หรือ coiling และคุมความดันระหว่างรอ · สาเหตุอื่นเสี่ยงต่อปีต่ำกว่ามาก · สไลด์หน้า 54 <b>\"Intracranial Aneurysm 50% within first 6 months\"</b>",
+  "wrong": {
+   "A": "Hypertensive ICH เสี่ยงซ้ำราว 2% ต่อปี ต่ำกลุ่มหนึ่งในตาราง (ลายมือ: ↓ น้อย) · ไม่มีสถานการณ์ใดที่ hypertensive ICH เสี่ยงแตกซ้ำสูงกว่า aneurysm ที่ไม่ได้รักษา เพราะ 2% ต่อปีต่ำกว่า 50% ในหกเดือนมาก",
+   "B": "CAA เสี่ยงซ้ำราว 10.5% ต่อปี สูงกว่า hypertensive แต่ต่ำกว่า aneurysm · ไม่มีสถานการณ์ใดที่ตารางนี้ให้ CAA สูงกว่า aneurysm ที่แตกแล้ว เพราะ aneurysm ราวครึ่งหนึ่งแตกซ้ำในหกเดือน",
+   "D": "AVM เสี่ยงซ้ำ 18% ต่อปีหลังเลือดออก สูงเป็นอันดับสองในตาราง · ไม่มีสถานการณ์ใดที่ตารางนี้ให้ AVM สูงกว่า aneurysm เพราะ 18% ต่อปียังต่ำกว่า 50% ในหกเดือนแรก",
+   "E": "Cavernoma เสี่ยงราว 4.5% ต่อปี เพราะเป็นหลอดเลือด flow ช้า · ไม่มีสถานการณ์ใดที่ cavernoma เสี่ยงแตกซ้ำสูงสุดในตาราง เพราะเลือดซึมช้าและความเสี่ยงต่อปีต่ำกว่า AVM และ aneurysm"
+  },
+  "trap": "ตัวเลข AVM <b>18%</b> และ CAA <b>10.5%</b> ดูสูง · แต่เป็น<b>ต่อปี</b> ส่วน aneurysm คือ <b>50% ในหกเดือนแรก</b> ซึ่งสูงกว่าทั้งหมดมาก",
+  "summary": [
+   "Aneurysm แตกแล้วไม่รักษา → แตกซ้ำ 50% ใน 6 เดือนแรก (สไลด์หน้า 54)",
+   "ความเสี่ยงซ้ำต่อปี: AVM 18% · CAA 10.5% · cavernoma 4.5% · hypertensive 2% · venous angioma 0.15%",
+   "แตกซ้ำมากที่สุดในวันแรก ๆ → ปิด aneurysm ภายใน 24 ชม.",
+   "ระหว่างรอปิด: คุมความดัน ยาแก้ปวด ระวังการเบ่ง",
+   "ลายมือ: hypertensive ↓ น้อย · aneurysm ↑ สูงสุด",
+   "Venous angioma (DVA) เสี่ยงต่ำมาก → ไม่ผ่าตัด"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ C ความมั่นใจสูง — ตรงตารางและลายมือสไลด์หน้า 54 · AHA/ASA aSAH 2023 ให้ปิด aneurysm เร็วที่สุด ควรภายใน 24 ชม. เพราะความเสี่ยงแตกซ้ำสูงสุดช่วงแรก",
+  "mnemonic": "<b>‘Aneurysm แตกแล้ว = ครึ่งหนึ่งแตกซ้ำในหกเดือน → ปิดใน 24 ชม.’</b>",
+  "guide": "Qureshi AI, et al. Spontaneous intracerebral hemorrhage. N Engl J Med 2001;344:1450–1460; Hoh BL, et al. 2023 Guideline for the Management of Patients With Aneurysmal Subarachnoid Hemorrhage: AHA/ASA. Stroke 2023;54:e314–e370",
+  "variants": [
+   "ผู้ป่วย aSAH ที่รอปิด aneurysm แล้วซึมลงทันทีพร้อมเลือดใหม่บน CT → rebleeding",
+   "ผู้ป่วย AVM ที่เคยเลือดออก → ความเสี่ยงซ้ำสูงในปีแรก ควรวางแผนรักษา",
+   "ผู้ป่วย DVA ที่พบโดยบังเอิญ → ความเสี่ยงเลือดออกต่ำมาก ไม่ต้องรักษา",
+   "ผู้ป่วย cavernoma ที่เคยเลือดออก → เสี่ยงซ้ำต่อปีต่ำกว่า AVM แต่สูงขึ้นถ้าอยู่ที่ก้านสมอง"
+  ]
+ },
+ "124": {
+  "stem": "A 64-year-old man has recovered from a hypertensive putaminal hemorrhage. What is his approximate annual risk of recurrent hemorrhage, compared with patients whose bleeding was caused by cerebral amyloid angiopathy?",
+  "opts": [
+   "About 18% per year, the same as AVM",
+   "About 50% within 6 months",
+   "About 10% per year, like amyloid angiopathy",
+   "About 0.15% per year, almost negligible",
+   "About 2% per year"
+  ],
+  "ans": 4,
+  "notes": "สไลด์หน้า 54 — ตัวพิมพ์: <b>Annual Risk of Recurrent Hemorrhage</b> (Qureshi AI, et al. N Engl J Med 2001) — Causes · Risk: <b>Hypertensive 2%</b> · Cerebral Amyloid Angiopathy 10.5% · AVM 18% · <b>Intracranial Aneurysm 50% within first 6 months</b> · Cavernoma 4.5% · Venous Angioma 0.15%<br>ลายมือ/ไฮไลต์หน้า 54: ขีดเส้นใต้ \"Hypertensive\" และ \"Intracranial Aneurysm\" · ลายมือข้าง 2%: <b>\"↓ น้อย\"</b> · ลูกศรขึ้น <b>\"↑\"</b> ข้าง 50% (สูงสุด)<br>สัญลักษณ์คณะ: ไม่มีสัญลักษณ์ที่พิมพ์มากับสไลด์ · หน้าที่อ้างไม่มีดาววาดมือ",
+  "kimg": [
+   "l27_p54"
+  ],
+  "src": "L27 Cerebrovascular Disease · สไลด์หน้า 54 · ไม่มีสัญลักษณ์คณะ · ตัวพิมพ์ + ลายมือ + ไฮไลต์",
+  "tags": [
+   "Neuro"
+  ],
+  "interp": "ผู้รอดจาก <b>hypertensive ICH</b> → ถามความเสี่ยงซ้ำต่อปีเทียบ CAA ต้องรู้ตาราง: <b>hypertensive 2%</b> (ลายมือ ↓ น้อย) vs <b>CAA 10.5%</b>",
+  "why": "ตาราง Annual Risk of Recurrent Hemorrhage ในสไลด์ (Qureshi, NEJM 2001) ให้ <b>Hypertensive 2%</b> ต่อปี ซึ่งลายมือเขียน <b>↓ น้อย</b> ข้างตัวเลข เทียบกับ <b>Cerebral Amyloid Angiopathy 10.5%</b> ราวห้าเท่า · CAA ซ้ำบ่อยกว่าเพราะ amyloid สะสมในหลอดเลือด cortex จำนวนมากทั่วสมองและไม่มีวิธีหยุดการดำเนินโรค ส่วน hypertensive ICH ความเสี่ยงซ้ำลดลงได้อีกมากเมื่อคุมความดันดี · ตัวเลขนี้ใช้ตัดสินเรื่องยาต้านลิ่มเลือดหลัง ICH: ผู้ป่วย deep hypertensive ICH ที่มี AF มักเริ่มยาต้านการแข็งตัวของเลือดใหม่ได้ ส่วน lobar ICH จาก CAA ต้องชั่งน้ำหนักมากกว่า อาจพิจารณา left atrial appendage occlusion · สไลด์หน้า 54 <b>\"Hypertensive 2%\"</b>",
+  "wrong": {
+   "A": "18% ต่อปีคือความเสี่ยงของ AVM หลังเลือดออก ไม่ใช่ hypertensive ICH · จะถูกถ้าผู้ป่วยอายุน้อยที่ ICH มาจาก AVM ซึ่งยังไม่ได้รักษา และถามความเสี่ยงเลือดออกซ้ำต่อปี",
+   "B": "50% ในหกเดือนคือ aneurysm ที่แตกแล้วไม่ได้ปิด · จะถูกถ้าผู้ป่วย aSAH ที่ไม่ได้รับการปิด aneurysm และถามความเสี่ยงแตกซ้ำในช่วงหกเดือนแรก",
+   "C": "10.5% ต่อปีคือ CAA ซึ่งสูงกว่า hypertensive ราวห้าเท่า · จะถูกถ้าผู้ป่วยสูงอายุที่ lobar ICH มาจาก CAA ตาม Boston criteria และถามความเสี่ยงเลือดออกซ้ำต่อปี",
+   "D": "0.15% ต่อปีคือ venous angioma ซึ่งเสี่ยงต่ำมาก · จะถูกถ้าผู้ป่วยมี developmental venous anomaly ที่พบโดยบังเอิญบน MRI และถามความเสี่ยงเลือดออกต่อปี"
+  },
+  "trap": "ตัวเลข <b>10.5%</b> ของ CAA กับ <b>2%</b> ของ hypertensive อยู่ติดกันในตารางจึงสลับง่าย · จำว่า <b>CAA ซ้ำบ่อยกว่าราวห้าเท่า</b> ส่วน hypertensive ลายมือเขียน <b>↓ น้อย</b>",
+  "summary": [
+   "Hypertensive ICH ซ้ำราว 2% ต่อปี (ลายมือ: ↓ น้อย · สไลด์หน้า 54)",
+   "CAA ซ้ำราว 10.5% ต่อปี · สูงกว่าราวห้าเท่า",
+   "Lobar ICH ซึ่งมักเป็น CAA เสี่ยงซ้ำมากกว่า deep ICH",
+   "คุมความดันดีลด hypertensive ICH ซ้ำได้อีกมาก",
+   "ใช้ตัดสินยาต้านลิ่มเลือดหลัง ICH: deep ICH + AF มักเริ่ม anticoagulant ใหม่ได้",
+   "CAA + AF → ชั่งน้ำหนักมากขึ้น · พิจารณา left atrial appendage occlusion"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ E ความมั่นใจสูง — ตรงตารางสไลด์หน้า 54 · ข้อมูลรุ่นใหม่ให้ค่าใกล้เคียงกัน และ AHA/ASA 2022 ใช้ตำแหน่งและสาเหตุของ ICH ช่วยตัดสินการเริ่มยาต้านลิ่มเลือดใหม่",
+  "mnemonic": "<b>‘Hypertensive 2 · CAA 10’ — amyloid ซ้ำบ่อยกว่าห้าเท่า</b>",
+  "guide": "Qureshi AI, et al. Spontaneous intracerebral hemorrhage. N Engl J Med 2001;344:1450–1460; Greenberg SM, et al. 2022 Guideline for the Management of Patients With Spontaneous ICH: AHA/ASA. Stroke 2022;53:e282–e361",
+  "variants": [
+   "ผู้ป่วย deep hypertensive ICH ที่มี AF → พิจารณาเริ่ม anticoagulant ใหม่ราว 1–2 สัปดาห์หลังก้อนคงที่",
+   "ผู้ป่วย lobar ICH จาก CAA ที่มี AF → พิจารณา left atrial appendage occlusion แทน anticoagulant ระยะยาว",
+   "ผู้ป่วย CAA ที่มี cortical superficial siderosis กระจาย → เสี่ยงเลือดออกซ้ำสูงขึ้นอีก"
+  ]
+ },
+ "125": {
+  "stem": "The family of a 52-year-old woman admitted with aneurysmal subarachnoid hemorrhage asks about the overall prognosis of this condition. Which statement is correct?",
+  "opts": [
+   "Death before reaching hospital is rare, under 2%",
+   "Overall mortality is below 10% with modern care",
+   "Most survivors return fully to their previous occupation",
+   "Outcome is determined only by the size of the aneurysm",
+   "Fewer than one third regain their former occupation"
+  ],
+  "ans": 4,
+  "notes": "สไลด์หน้า 56 — ตัวพิมพ์: <b>Subarachnoid Hemorrhage (SAH)</b> — <b>20% die before arriving hospital</b> · <b>Mortality 32–67%</b> · <b>Less than 1/3 of patients regain previous occupation and life style after event</b><br>รูปในสไลด์หน้า 56: ภาพสมองด้านฐาน (พยาธิจริง) มีเลือดสีแดงเข้มคลุม basal cisterns และร่องรอบ circle of Willis<br>ลายมือ/ไฮไลต์หน้า 56: ไฮไลต์ \"Subarachnoid Hemorrhage\" · ลายมือเหนือหัวข้อ: <b>\"NeuroSx มี role เยอะกว่า ICH\"</b><br>สัญลักษณ์คณะ: ไม่มีสัญลักษณ์ที่พิมพ์มากับสไลด์ · หน้าที่อ้างไม่มีดาววาดมือ",
+  "kimg": [
+   "l27_p56"
+  ],
+  "src": "L27 Cerebrovascular Disease · สไลด์หน้า 56 · ไม่มีสัญลักษณ์คณะ · ตัวพิมพ์ + ลายมือ + ไฮไลต์ + รูป",
+  "tags": [
+   "Neuro"
+  ],
+  "interp": "ญาติถามพยากรณ์ <b>aSAH</b> → ถามข้อความที่ถูก ต้องรู้ตัวเลขสไลด์: <b>20% ตายก่อนถึงโรงพยาบาล · mortality 32–67% · น้อยกว่า 1/3 กลับไปทำงานและใช้ชีวิตเดิม</b>",
+  "why": "สไลด์ Subarachnoid Hemorrhage สรุปพยากรณ์ไว้สามข้อ: <b>20% die before arriving hospital</b> · <b>mortality 32–67%</b> · <b>less than 1/3 of patients regain previous occupation and life style after event</b> · ภาพพยาธิแสดงเลือดคลุม basal cisterns รอบ circle of Willis · ลายมือเขียนว่า <b>NeuroSx มี role เยอะกว่า ICH</b> เพราะการปิด aneurysm และจัดการภาวะแทรกซ้อนเป็นงานศัลยกรรมหลัก · ผู้รอดจำนวนมากเดินได้และดูแลตัวเองได้ แต่มักมีปัญหาความจำ สมาธิ อารมณ์ และอ่อนล้า จึงกลับไปทำงานเดิมไม่ได้ ข้อมูลรุ่นใหม่พบว่าอัตราตายลดลงราวหนึ่งในสามจากการรักษาที่ดีขึ้น แต่ความพิการแฝงยังพบมาก · สไลด์หน้า 56 <b>\"Less than 1/3 of patients regain previous occupation and life style after event\"</b>",
+  "wrong": {
+   "A": "สไลด์ระบุว่าราว 20% เสียชีวิตก่อนถึงโรงพยาบาล ไม่ใช่ต่ำกว่า 2% · ไม่มีสถานการณ์ใดที่ข้อความนี้ตรงกับข้อมูลของ aSAH เพราะการแตกครั้งแรกที่รุนแรงทำให้เสียชีวิตทันทีได้บ่อย",
+   "B": "อัตราตายรวมในสไลด์ 32–67% และข้อมูลรุ่นใหม่ยังราวหนึ่งในสาม · ไม่มีสถานการณ์ใดที่อัตราตายรวมของ aSAH ต่ำกว่า 10% เพราะรวมผู้ที่ตายก่อนถึงโรงพยาบาล แตกซ้ำ และ DCI",
+   "C": "ผู้รอดน้อยกว่าหนึ่งในสามกลับไปทำงานและใช้ชีวิตแบบเดิม · ไม่มีสถานการณ์ใดที่ข้อความนี้เป็นภาพรวมของ aSAH เพราะความบกพร่องด้าน cognition และอารมณ์พบบ่อยแม้ฟื้นทางกาย",
+   "D": "ผลลัพธ์ขึ้นกับหลายปัจจัย เช่น เกรดแรกรับ อายุ ปริมาณเลือด และภาวะแทรกซ้อน · ไม่มีสถานการณ์ใดที่ขนาด aneurysm อย่างเดียวกำหนดผลลัพธ์ เพราะเกรดแรกรับ (Hunt–Hess, WFNS) เป็นตัวทำนายที่สำคัญที่สุด"
+  },
+  "trap": "ผู้ป่วยที่รอดมักดู<b>ฟื้นดีทางกาย</b>จึงชวนเลือกว่ากลับไปทำงานได้ · แต่สไลด์ย้ำว่า<b>น้อยกว่า 1/3</b> กลับไปใช้ชีวิตเดิม เพราะความบกพร่องที่มองไม่เห็นด้านความคิดและอารมณ์",
+  "summary": [
+   "aSAH: 20% ตายก่อนถึงโรงพยาบาล · mortality 32–67% · &lt; 1/3 กลับไปทำงานเดิม (สไลด์หน้า 56)",
+   "ลายมือ: NeuroSx มี role เยอะกว่า ICH",
+   "ตัวทำนายผล: เกรดแรกรับ (Hunt–Hess, WFNS), อายุ, ปริมาณเลือด (modified Fisher), แตกซ้ำ, DCI",
+   "ผู้รอดมักมีปัญหา cognition อารมณ์ และอ่อนล้าแม้เดินได้",
+   "ข้อมูลรุ่นใหม่: อัตราตายลดลงราวหนึ่งในสามจากการปิด aneurysm เร็วและ nimodipine",
+   "สาเหตุตายหลัก: ความรุนแรงของการแตกครั้งแรก, แตกซ้ำ, DCI"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ E ความมั่นใจสูง — ตรงตัวพิมพ์สไลด์หน้า 56 · ตัวเลขในสไลด์เป็นยุคก่อน แนวทาง AHA/ASA aSAH 2023 ระบุว่าอัตราตายลดลง แต่ความบกพร่องระยะยาวยังพบบ่อย จึงต้องวางแผนฟื้นฟูตั้งแต่ต้น",
+  "mnemonic": "<b>‘SAH: 20 ตายก่อนถึง · กลับเหมือนเดิมไม่ถึง 1/3’</b>",
+  "guide": "Hoh BL, et al. 2023 Guideline for the Management of Patients With Aneurysmal Subarachnoid Hemorrhage: AHA/ASA. Stroke 2023;54:e314–e370; Macdonald RL, Schweizer TA. Spontaneous subarachnoid haemorrhage. Lancet 2017;389:655–666",
+  "variants": [
+   "ผู้ป่วย aSAH Hunt–Hess I ที่ปิด aneurysm เร็ว → พยากรณ์ดีกว่ากลุ่มเกรดสูงมาก",
+   "ผู้รอดจาก aSAH ที่กลับบ้านแล้วสมาธิสั้นและซึมเศร้า → ส่งประเมิน cognition และอารมณ์",
+   "ญาติถามสาเหตุตายหลักหลังถึงโรงพยาบาล → แตกซ้ำและ delayed cerebral ischemia",
+   "ผู้ป่วย aSAH เกรดสูงที่รอด → วางแผนฟื้นฟูระยะยาวตั้งแต่ระยะแรก"
+  ]
+ },
+ "126": {
+  "stem": "Of all patients who suffer an aneurysmal subarachnoid hemorrhage, approximately what proportion die before reaching the hospital?",
+  "opts": [
+   "About 5%",
+   "About 20%",
+   "About 50%",
+   "About 67%",
+   "Less than 1%"
+  ],
+  "ans": 1,
+  "notes": "สไลด์หน้า 56 — ตัวพิมพ์: <b>Subarachnoid Hemorrhage (SAH)</b> — <b>20% die before arriving hospital</b> · <b>Mortality 32–67%</b> · <b>Less than 1/3 of patients regain previous occupation and life style after event</b><br>รูปในสไลด์หน้า 56: ภาพสมองด้านฐาน (พยาธิจริง) มีเลือดสีแดงเข้มคลุม basal cisterns และร่องรอบ circle of Willis<br>ลายมือ/ไฮไลต์หน้า 56: ไฮไลต์ \"Subarachnoid Hemorrhage\" · ลายมือเหนือหัวข้อ: <b>\"NeuroSx มี role เยอะกว่า ICH\"</b><br>สัญลักษณ์คณะ: ไม่มีสัญลักษณ์ที่พิมพ์มากับสไลด์ · หน้าที่อ้างไม่มีดาววาดมือ",
+  "kimg": [
+   "l27_p56"
+  ],
+  "src": "L27 Cerebrovascular Disease · สไลด์หน้า 56 · ไม่มีสัญลักษณ์คณะ · ตัวพิมพ์ + ลายมือ + ไฮไลต์ + รูป",
+  "tags": [
+   "Neuro"
+  ],
+  "interp": "ถามสัดส่วน SAH ที่<b>ตายก่อนถึงโรงพยาบาล</b> ต้องรู้สไลด์ <b>20% die before arriving hospital</b> แยกจาก mortality รวม 32–67%",
+  "why": "สไลด์ Subarachnoid Hemorrhage เขียนบรรทัดแรกว่า <b>20% die before arriving hospital</b> แล้วบรรทัดถัดมาจึงเป็น <b>mortality 32–67%</b> ซึ่งเป็นอัตราตายรวม · การตายก่อนถึงโรงพยาบาลเกิดจากการแตกครั้งแรกที่รุนแรง ความดันในกะโหลกพุ่งสูงทันทีจน cerebral perfusion หยุด หรือเลือดเข้า ventricle จำนวนมาก บางรายหัวใจเต้นผิดจังหวะหรือ neurogenic pulmonary edema · ตัวเลขนี้อธิบายว่าทำไมอัตราตายรวมสูงแม้การรักษาในโรงพยาบาลจะดีขึ้น และย้ำว่าผู้ที่มาถึงโรงพยาบาลต้องได้รับการวินิจฉัยและปิด aneurysm เร็วเพื่อป้องกันแตกซ้ำซึ่งรุนแรงพอ ๆ กับครั้งแรก · สไลด์หน้า 56 <b>\"20% die before arriving hospital\"</b>",
+  "wrong": {
+   "A": "5% ต่ำกว่าที่สไลด์ระบุสี่เท่า · ไม่มีสถานการณ์ใดที่ตัวเลขนี้ตรงกับข้อมูลในสไลด์ เพราะการแตกครั้งแรกรุนแรงจนเสียชีวิตทันทีราวหนึ่งในห้าของผู้ป่วย",
+   "C": "50% เป็นค่ากลางของอัตราตายรวม 32–67% ไม่ใช่การตายก่อนถึงโรงพยาบาล · ไม่มีสถานการณ์ใดที่สไลด์ให้ตัวเลขนี้สำหรับการตายก่อนถึง เพราะตัวเลขนั้นคือ 20%",
+   "D": "67% คือขอบบนของอัตราตายรวมในสไลด์ ไม่ใช่การตายก่อนถึงโรงพยาบาล · ไม่มีสถานการณ์ใดที่ใช้ตัวเลขนี้ตอบคำถามนี้ เพราะสไลด์แยกสองตัวเลขไว้คนละบรรทัด",
+   "E": "การตายก่อนถึงโรงพยาบาลไม่ได้พบน้อยขนาดนั้น · ไม่มีสถานการณ์ใดที่ตัวเลขนี้ตรงกับ aSAH เพราะราวหนึ่งในห้าเสียชีวิตทันทีจาก ICP สูงเฉียบพลันหรือหัวใจเต้นผิดจังหวะ"
+  },
+  "trap": "สไลด์มีตัวเลขสามชุดในหน้าเดียว (<b>20%</b>, <b>32–67%</b>, <b>1/3</b>) จึงสลับกันง่าย · ตายก่อนถึงโรงพยาบาล = <b>20%</b> ส่วน 32–67% คืออัตราตายรวม",
+  "summary": [
+   "ตายก่อนถึงโรงพยาบาล 20% หรือหนึ่งในห้า (สไลด์หน้า 56)",
+   "Mortality รวม 32–67% · ข้อมูลรุ่นใหม่ราวหนึ่งในสาม",
+   "&lt; 1/3 กลับไปทำงานและใช้ชีวิตแบบเดิม",
+   "กลไกตายทันที: ICP พุ่งจน perfusion หยุด, IVH มาก, arrhythmia, neurogenic pulmonary edema",
+   "ผู้ที่ถึงโรงพยาบาลต้องปิด aneurysm เร็วเพราะแตกซ้ำรุนแรงพอ ๆ กับครั้งแรก",
+   "Sentinel headache ก่อนแตกใหญ่ → โอกาสวินิจฉัยก่อนเกิดเหตุร้าย"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ B ความมั่นใจสูง — ตรงบรรทัดแรกของสไลด์หน้า 56 · ข้อมูลระบาดวิทยารุ่นใหม่ให้ค่าการตายก่อนถึงโรงพยาบาลราว 10–25% ซึ่งสอดคล้องกับตัวเลขนี้",
+  "mnemonic": "<b>‘หนึ่งในห้าไม่ถึงโรงพยาบาล’</b>",
+  "guide": "Hoh BL, et al. 2023 Guideline for the Management of Patients With Aneurysmal Subarachnoid Hemorrhage: AHA/ASA. Stroke 2023;54:e314–e370; Macdonald RL, Schweizer TA. Spontaneous subarachnoid haemorrhage. Lancet 2017;389:655–666",
+  "variants": [
+   "ผู้ป่วยปวดหัวทันทีเล็กน้อยแล้วหาย 1 สัปดาห์ก่อนมาด้วย SAH ใหญ่ → sentinel headache ที่พลาดไป",
+   "ผู้ป่วย aSAH มาถึงพร้อมคลื่นไฟฟ้าหัวใจผิดปกติและ troponin สูง → neurogenic stunned myocardium",
+   "ผู้ป่วย aSAH มาถึงพร้อมหอบเหนื่อยและปอดบวมน้ำทันที → neurogenic pulmonary edema"
+  ]
+ },
+ "127": {
+  "stem": "A 48-year-old woman without head trauma develops a sudden thunderclap headache while exercising. CT shows diffuse blood in the basal cisterns. What is the most likely cause?",
+  "opts": [
+   "Arteriovenous malformation",
+   "Ruptured saccular aneurysm",
+   "Perimesencephalic venous bleeding",
+   "Cerebral venous sinus thrombosis",
+   "Reversible cerebral vasoconstriction"
+  ],
+  "ans": 1,
+  "notes": "สไลด์หน้า 57 — ตัวพิมพ์: <b>Etiology</b> (ของ SAH) — Most common: <b>ruptured aneurysm</b> (ตัวแดงเอียง) · <b>Multiple lesions found 25% of cases</b><br>รูปในสไลด์หน้า 57: ภาพวาดสมองตัด coronal: aneurysm แตกที่ circle of Willis → blood in subarachnoid space + hematoma + stroke area · ภาพวาดชนิด aneurysm: Saccular Aneurysm (ถุงกลมยื่นจากผนัง) · Fusiform Aneurysm (หลอดเลือดโป่งรอบวง) · Ruptured Aneurysm (ถุงแตกมีเลือดพุ่ง)<br>ลายมือ/ไฮไลต์หน้า 57: ไฮไลต์ \"Etiology\" + \"ruptured aneurysm\" · ลายมือใต้: <b>\"* need vascular study\"</b><br>สัญลักษณ์คณะ: ไม่มีสัญลักษณ์ที่พิมพ์มากับสไลด์ · หน้าที่อ้างไม่มีดาววาดมือ",
+  "kimg": [
+   "l27_p57"
+  ],
+  "src": "L27 Cerebrovascular Disease · สไลด์หน้า 57 · ไม่มีสัญลักษณ์คณะ · ตัวพิมพ์ + ลายมือ + ไฮไลต์ + รูป",
+  "tags": [
+   "Neuro"
+  ],
+  "interp": "ปวดหัว<b>ฟ้าผ่า</b>ไม่มีบาดเจ็บ CT เลือด<b>กระจายใน basal cisterns</b> → ถามสาเหตุที่พบบ่อยที่สุด ต้องรู้สไลด์ <b>most common: ruptured aneurysm</b> ชนิด saccular",
+  "why": "สไลด์ Etiology ของ SAH เขียนตัวแดงว่า <b>most common: ruptured aneurysm</b> ภาพวาดแสดง aneurysm แตกที่ circle of Willis จนเลือดเข้า subarachnoid space และภาพชนิด aneurysm แบ่งเป็น <b>saccular</b> (ถุงกลมยื่นจากผนังที่จุดแยก) กับ fusiform (หลอดเลือดโป่งทั้งเส้น) · ใน SAH ที่ไม่ใช่จากบาดเจ็บ ราว 80–85% มาจาก saccular aneurysm แตก ซึ่งมักอยู่ที่ AComm, PComm และ MCA bifurcation และเลือดที่กระจายเต็ม basal cisterns เป็นแบบฉบับ · ลายมือเตือน <b>need vascular study</b> คือต้องทำ CTA หรือ DSA หาจุดแตกทุกราย · ถ้านับรวมทุกสาเหตุ trauma เป็นสาเหตุที่พบบ่อยที่สุดของเลือดใน subarachnoid · สไลด์หน้า 57 <b>\"Most common: ruptured aneurysm\"</b>",
+  "wrong": {
+   "A": "AVM ทำให้ SAH ได้แต่พบน้อยกว่าและมักมี lobar ICH ร่วม · จะถูกถ้าชายอายุ 25 ปีมีเลือดออกใน parietal lobe ร่วม SAH เล็กน้อย และ angiography พบ nidus กับ early venous drainage",
+   "C": "Perimesencephalic SAH มีเลือดจำกัดหน้าก้านสมอง ไม่กระจายเต็ม basal cisterns และ angiography ปกติ · จะถูกถ้าผู้ป่วยปวดหัวทันทีแต่อาการดี CT พบเลือดเฉพาะหน้า midbrain และ pons และ DSA ไม่พบ aneurysm",
+   "D": "Venous sinus thrombosis ทำให้ SAH ที่ convexity ได้แต่ปวดหัวมักค่อยเป็นค่อยไป · จะถูกถ้าหญิงหลังคลอดปวดหัวมากขึ้นหลายวัน ชัก และ CT venography พบ superior sagittal sinus อุดตัน",
+   "E": "RCVS ทำให้ convexity SAH เล็ก ๆ และปวดหัวฟ้าผ่าซ้ำหลายครั้ง ไม่ใช่เลือดเต็ม basal cisterns · จะถูกถ้าหญิงหลังคลอดปวดหัวฟ้าผ่าซ้ำหลายครั้งในสัปดาห์เดียว และ angiography พบหลอดเลือดตีบเป็นช่วง"
+  },
+  "trap": "ทุกช้อยทำให้ปวดหัวฟ้าผ่าหรือ SAH ได้จริง · คำที่ตัดสินคือ<b>เลือดกระจายเต็ม basal cisterns</b>ในผู้ที่ไม่มีบาดเจ็บ ซึ่งเป็นแบบฉบับของ <b>saccular aneurysm แตก</b>",
+  "summary": [
+   "SAH ที่ไม่ใช่บาดเจ็บ: สาเหตุพบบ่อยสุด = ruptured saccular aneurysm ราว 80–85% (สไลด์หน้า 57)",
+   "รวมทุกสาเหตุ: trauma พบบ่อยที่สุด",
+   "Saccular = ถุงที่จุดแยก (AComm, PComm, MCA bifurcation) · fusiform = โป่งทั้งเส้น",
+   "ลายมือ: need vascular study → CTA หรือ DSA ทุกราย",
+   "Perimesencephalic SAH: เลือดหน้าก้านสมอง angiography ปกติ พยากรณ์ดี",
+   "Convexity SAH: นึกถึง RCVS, CAA, venous thrombosis"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ B ความมั่นใจสูง — ตรงตัวแดงสไลด์หน้า 57 · AHA/ASA aSAH 2023 ให้ทำ CTA เป็นขั้นแรกหลัง CT และ DSA เมื่อ CTA ไม่พบแต่ยังสงสัย เพื่อหา aneurysm ที่ต้องปิดเร็ว",
+  "mnemonic": "<b>‘SAH เต็ม cistern = ถุงโป่งแตก’</b>",
+  "guide": "Hoh BL, et al. 2023 Guideline for the Management of Patients With Aneurysmal Subarachnoid Hemorrhage: AHA/ASA. Stroke 2023;54:e314–e370; Macdonald RL, Schweizer TA. Spontaneous subarachnoid haemorrhage. Lancet 2017;389:655–666",
+  "variants": [
+   "ผู้ป่วยหลังรถชนมี SAH บาง ๆ ตามร่องสมองใกล้จุดกระแทก → traumatic SAH",
+   "ผู้ป่วย polycystic kidney disease ที่ญาติสายตรงสองคนเคยเป็น aSAH → คัดกรอง aneurysm ด้วย MRA",
+   "หญิงสูงอายุมี convexity SAH และ lobar microbleeds → นึกถึง CAA",
+   "ผู้ป่วย SAH ที่ CTA พบ aneurysm รูปกระสวยที่ basilar → fusiform aneurysm รักษายากกว่า saccular"
+  ]
+ },
+ "128": {
+  "stem": "CT angiography in a patient with subarachnoid hemorrhage shows one ruptured anterior communicating artery aneurysm. Why must the entire cerebral circulation still be examined?",
+  "opts": [
+   "To measure the volume of subarachnoid blood for prognosis",
+   "To detect vasospasm, which is usually present on day 1",
+   "Because CT angiography cannot show the neck of any aneurysm",
+   "To exclude a brain tumor causing the bleeding",
+   "Multiple aneurysms occur in about 25%"
+  ],
+  "ans": 4,
+  "notes": "สไลด์หน้า 57 — ตัวพิมพ์: <b>Etiology</b> (ของ SAH) — Most common: <b>ruptured aneurysm</b> (ตัวแดงเอียง) · <b>Multiple lesions found 25% of cases</b><br>รูปในสไลด์หน้า 57: ภาพวาดสมองตัด coronal: aneurysm แตกที่ circle of Willis → blood in subarachnoid space + hematoma + stroke area · ภาพวาดชนิด aneurysm: Saccular Aneurysm (ถุงกลมยื่นจากผนัง) · Fusiform Aneurysm (หลอดเลือดโป่งรอบวง) · Ruptured Aneurysm (ถุงแตกมีเลือดพุ่ง)<br>ลายมือ/ไฮไลต์หน้า 57: ไฮไลต์ \"Etiology\" + \"ruptured aneurysm\" · ลายมือใต้: <b>\"* need vascular study\"</b><br>สัญลักษณ์คณะ: ไม่มีสัญลักษณ์ที่พิมพ์มากับสไลด์ · หน้าที่อ้างไม่มีดาววาดมือ",
+  "kimg": [
+   "l27_p57"
+  ],
+  "src": "L27 Cerebrovascular Disease · สไลด์หน้า 57 · ไม่มีสัญลักษณ์คณะ · ตัวพิมพ์ + ลายมือ + ไฮไลต์ + รูป",
+  "tags": [
+   "Neuro"
+  ],
+  "interp": "CTA พบ aneurysm ที่แตก<b>หนึ่งลูก</b> → ถามว่าทำไมต้องดูหลอดเลือด<b>ทั้งหมด</b> ต้องรู้สไลด์ <b>multiple lesions found 25% of cases</b> + ลายมือ <b>need vascular study</b>",
+  "why": "สไลด์ Etiology ของ SAH ระบุ <b>Multiple lesions found 25% of cases</b> และลายมือเขียน <b>* need vascular study</b> · ราวหนึ่งในสี่ของผู้ป่วยมี aneurysm มากกว่าหนึ่งลูก ซึ่งพบบ่อยขึ้นในผู้หญิง ผู้สูบบุหรี่ และผู้มีประวัติครอบครัว · การดูหลอดเลือดสมองทั้งหมดมีประโยชน์สองอย่าง คือ (1) ยืนยันว่าลูกใดเป็นตัวที่แตกจริง โดยดูจากรูปแบบเลือด ขนาด รูปร่างไม่เรียบ หรือมี daughter sac และ (2) วางแผนรักษาลูกที่ยังไม่แตกในหัตถการเดียวกันหรือภายหลัง · ถ้า CTA ไม่ครอบคลุมหรือไม่ชัด ให้ทำ DSA สี่เส้นหลอดเลือด · สไลด์หน้า 57 <b>\"Multiple lesions found 25% of cases\"</b>",
+  "wrong": {
+   "A": "ปริมาณเลือดประเมินจาก CT ไม่ใช่จาก angiography · ไม่มีสถานการณ์ใดที่การดูหลอดเลือดทุกเส้นใช้วัดปริมาณเลือดเพื่อพยากรณ์ เพราะ modified Fisher scale อ่านจาก CT ไม่ฉีดสี",
+   "B": "Vasospasm มักเริ่มวันที่ 3–4 และสูงสุดวันที่ 7–10 ไม่ได้พบตั้งแต่วันแรก · ไม่มีสถานการณ์ใดที่ vasospasm ตามปกติพบในวันแรก เพราะกลไกต้องใช้เวลาให้เลือดสลายและหลั่งสารหดหลอดเลือด",
+   "C": "CTA ความละเอียดสูงเห็นคอของ aneurysm ส่วนใหญ่และใช้วางแผนรักษาได้มาก · ไม่มีสถานการณ์ใดที่ข้อความนี้เป็นเหตุผลที่ถูก เพราะข้อจำกัดของ CTA อยู่ที่ aneurysm เล็กมากหรือใกล้กระดูก ไม่ใช่ทุกคอ",
+   "D": "Aneurysm แตกเป็นสาเหตุที่พบแล้ว และเนื้องอกหาด้วยวิธีอื่น · ไม่มีสถานการณ์ใดที่การดูหลอดเลือดสมองทุกเส้นใช้ตัดเนื้องอก เพราะเนื้องอกหาด้วย MRI ฉีดสีซึ่งเห็นเนื้อก้อนได้ดีกว่า"
+  },
+  "trap": "เมื่อเจอ aneurysm ที่อธิบายเลือดได้แล้วชวนให้หยุดหา · แต่ราว<b>หนึ่งในสี่มีหลายลูก</b> ต้องดู<b>ทุกเส้น</b>เพื่อแน่ใจว่าลูกไหนแตกและวางแผนรักษาลูกที่เหลือ",
+  "summary": [
+   "aSAH: multiple aneurysms ราว 25% → ดูหลอดเลือดสมองทั้งหมด (สไลด์หน้า 57)",
+   "ลายมือ: need vascular study → CTA หรือ DSA",
+   "ลูกที่แตก: สอดคล้องกับรูปแบบเลือด ใหญ่กว่า รูปร่างไม่เรียบ มี daughter sac",
+   "Multiple พบบ่อยในผู้หญิง ผู้สูบบุหรี่ ผู้มีประวัติครอบครัว",
+   "CTA ขั้นแรก → DSA เมื่อ CTA ไม่ชัดหรือไม่พบแต่ยังสงสัย",
+   "ลูกที่ไม่แตกอาจปิดในหัตถการเดียวกันหรือนัดภายหลังตามความเสี่ยง"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ E ความมั่นใจสูง — ตรงตัวพิมพ์และลายมือสไลด์หน้า 57 · ข้อมูลรุ่นใหม่ให้ค่าราว 15–30% และ AHA/ASA aSAH 2023 แนะนำ DSA ร่วม 3D rotational angiography เพื่อดูหลอดเลือดครบเมื่อวางแผนรักษา",
+  "mnemonic": "<b>‘เจอหนึ่ง อย่าหยุด — หนึ่งในสี่มีหลายลูก’</b>",
+  "guide": "Hoh BL, et al. 2023 Guideline for the Management of Patients With Aneurysmal Subarachnoid Hemorrhage: AHA/ASA. Stroke 2023;54:e314–e370",
+  "variants": [
+   "ผู้ป่วย aSAH มี aneurysm ที่ AComm และ MCA โดยเลือดหนาที่ interhemispheric fissure → ลูกที่ AComm น่าจะเป็นตัวที่แตก",
+   "ผู้ป่วย aSAH ที่ CTA ไม่พบ aneurysm แต่เลือดกระจายแบบ aneurysmal → ทำ DSA ต่อ",
+   "ผู้ป่วยที่ปิด aneurysm ลูกที่แตกแล้วพบอีกลูกเล็ก 3 mm → นัดติดตามด้วยภาพหลอดเลือด"
+  ]
+ },
+ "129": {
+  "stem": "In a meta-analysis of risk factors for subarachnoid hemorrhage, which combination consists entirely of modifiable risk factors with a significant association?",
+  "opts": [
+   "Nonwhite ethnicity, hypertension and current smoking",
+   "Female sex, older age and family history",
+   "Smoking, hypertension and heavy alcohol use",
+   "Oral contraceptive use alone, without other factors",
+   "Hyperlipidemia, obesity and diabetes"
+  ],
+  "ans": 2,
+  "notes": "สไลด์หน้า 58 — ตัวพิมพ์: <b>Risk Factors for SAH</b> (Feigin VL, et al. Stroke 2005) — Risk factor · RR (95% CI) · OR (95% CI): Current smoking 2.2 (1.3–3.6) · 3.1 (2.7–3.5) · Hypertension 2.5 (2.0–3.1) · 2.6 (2.0–3.1) · Excessive alcohol intake 2.1 (1.5–2.8) · 1.5 (1.3–1.8) · Nonwhite ethnicity 1.8 (0.8–4.2) · 3.4 (1.0–11.9)<br>ลายมือ/ไฮไลต์หน้า 58: ไฮไลต์ \"Risk Factors\", Current smoking, Hypertension, alcohol, Nonwhite · ลายมือเหนือหัวข้อ: <b>\"(คล้ายของ ICH)\"</b><br>สัญลักษณ์คณะ: ไม่มีสัญลักษณ์ที่พิมพ์มากับสไลด์ · หน้าที่อ้างไม่มีดาววาดมือ",
+  "kimg": [
+   "l27_p58"
+  ],
+  "src": "L27 Cerebrovascular Disease · สไลด์หน้า 58 · ไม่มีสัญลักษณ์คณะ · ตัวพิมพ์ + ลายมือ + ไฮไลต์",
+  "tags": [
+   "Neuro"
+  ],
+  "interp": "ถามปัจจัยเสี่ยง SAH ที่<b>แก้ไขได้</b>และสัมพันธ์ชัด ต้องรู้ตาราง Feigin: <b>current smoking · hypertension · excessive alcohol</b> (RR ราว 2) ส่วน nonwhite ethnicity แก้ไม่ได้",
+  "why": "ตาราง Risk Factors for SAH (Feigin, Stroke 2005) ให้ <b>current smoking</b> RR 2.2 (OR 3.1) · <b>hypertension</b> RR 2.5 (OR 2.6) · <b>excessive alcohol intake</b> RR 2.1 (OR 1.5) และ nonwhite ethnicity RR 1.8 ซึ่งช่วงความเชื่อมั่นคร่อม 1 ในการศึกษาแบบ cohort · ลายมือเหนือหัวข้อเขียนว่า <b>(คล้ายของ ICH)</b> คือปัจจัยชุดเดียวกับเลือดออกในเนื้อสมอง · สามปัจจัยแรกแก้ไขได้ทั้งหมด จึงเป็นเป้าของการป้องกัน: เลิกบุหรี่ คุมความดัน และลดสุรา ซึ่งสำคัญมากในผู้ที่มี aneurysm ยังไม่แตกหรือมีประวัติครอบครัว · ปัจจัยที่แก้ไม่ได้ ได้แก่ เพศหญิง อายุ ประวัติครอบครัว และโรคทางพันธุกรรม เช่น polycystic kidney · สไลด์หน้า 58 <b>\"Current smoking · Hypertension · Excessive alcohol intake\"</b>",
+  "wrong": {
+   "A": "Nonwhite ethnicity แก้ไขไม่ได้ และในการศึกษาแบบ cohort ช่วงความเชื่อมั่นคร่อม 1 · ไม่มีสถานการณ์ใดที่ชุดนี้เป็นปัจจัยที่แก้ไขได้ทั้งหมด เพราะเชื้อชาติเป็นปัจจัยที่เปลี่ยนไม่ได้",
+   "B": "เพศหญิง อายุ และประวัติครอบครัวเป็นปัจจัยเสี่ยงจริงแต่แก้ไขไม่ได้ · ไม่มีสถานการณ์ใดที่ชุดนี้เป็นปัจจัยที่แก้ไขได้ เพราะเพศ อายุ และพันธุกรรมเปลี่ยนไม่ได้ ใช้เพียงเลือกผู้ที่ควรคัดกรอง",
+   "D": "ยาคุมกำเนิดอย่างเดียวไม่อยู่ในตารางและหลักฐานไม่สม่ำเสมอ · ไม่มีสถานการณ์ใดที่ยาคุมกำเนิดเดี่ยวเป็นปัจจัยเสี่ยง SAH ที่ชัดเท่าสามปัจจัยหลัก เพราะการศึกษาให้ผลขัดกัน",
+   "E": "ไขมันสูง อ้วน และเบาหวานไม่สัมพันธ์ชัดกับ SAH บางการศึกษาพบความเสี่ยงต่ำลงด้วย · ไม่มีสถานการณ์ใดที่ชุดนี้เป็นปัจจัยหลักของ SAH ตามข้อมูลนี้ เพราะเป็นปัจจัยของ ischemic stroke มากกว่า"
+  },
+  "trap": "ช้อย A มี<b>ความดันและบุหรี่</b>ที่ถูกต้องอยู่จึงหลอกง่าย · แต่ปน<b>เชื้อชาติ</b>ที่แก้ไม่ได้และหลักฐานไม่แน่น ชุดที่แก้ได้ทั้งหมดคือ <b>บุหรี่ ความดัน สุรา</b>",
+  "summary": [
+   "ปัจจัยเสี่ยง SAH ที่แก้ได้: สูบบุหรี่ (RR 2.2), ความดันสูง (RR 2.5), ดื่มสุรามาก (RR 2.1) (สไลด์หน้า 58)",
+   "ลายมือ: คล้ายปัจจัยเสี่ยงของ ICH",
+   "แก้ไม่ได้: เพศหญิง อายุ ประวัติครอบครัว polycystic kidney · nonwhite หลักฐานไม่แน่น",
+   "ป้องกัน: เลิกบุหรี่ คุมความดัน ลดสุรา โดยเฉพาะผู้มี unruptured aneurysm",
+   "คัดกรอง aneurysm: ญาติสายตรง ≥ 2 คนเป็น aSAH หรือ ADPKD",
+   "สารกระตุ้น เช่น cocaine และ amphetamine เพิ่มความเสี่ยงแตก"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ C ความมั่นใจสูง — ตรงตารางและลายมือสไลด์หน้า 58 · AHA/ASA aSAH 2023 และแนวทาง unruptured aneurysm ใช้สามปัจจัยนี้เป็นเป้าการป้องกันหลัก ร่วมกับเลี่ยงสารกระตุ้น",
+  "mnemonic": "<b>‘บุหรี่–ความดัน–เหล้า = สามตัวที่แก้ได้’</b>",
+  "guide": "Feigin VL, et al. Risk factors for subarachnoid hemorrhage: an updated systematic review. Stroke 2005;36:2773–2780; Hoh BL, et al. 2023 Guideline for the Management of Patients With Aneurysmal Subarachnoid Hemorrhage: AHA/ASA. Stroke 2023;54:e314–e370",
+  "variants": [
+   "ผู้ป่วยมี unruptured aneurysm 4 mm และสูบบุหรี่ → เลิกบุหรี่ลดความเสี่ยงโตและแตก",
+   "ผู้ป่วย ADPKD ที่มีญาติเป็น aSAH → คัดกรอง aneurysm ด้วย MRA",
+   "ผู้ป่วยอายุน้อยมี aSAH หลังใช้ cocaine → สารกระตุ้นเพิ่มความเสี่ยงแตก",
+   "ผู้ป่วยหลังปิด aneurysm ที่ยังสูบบุหรี่ → เลิกบุหรี่เพราะเพิ่มการเกิด aneurysm ใหม่"
+  ]
+ },
+ "130": {
+  "stem": "A 45-year-old woman develops the worst headache of her life, reaching maximal intensity within seconds while lifting a heavy box. Four hours later she has neck stiffness but no fever. What best explains her neck stiffness?",
+  "opts": [
+   "Bacterial meningitis with neutrophilic inflammation",
+   "Tension-type headache with cervical muscle spasm",
+   "Migraine with aura from cortical spreading depression",
+   "Subarachnoid blood irritating the meninges",
+   "Cervical artery dissection compressing nerve roots"
+  ],
+  "ans": 3,
+  "notes": "สไลด์หน้า 59 — ตัวพิมพ์: <b>Clinical Presentation</b> (ของ SAH) — <b>Sudden, severe headache</b> · Disturbance of consciousness · Neck stiffness · Subhyaloid or vitreous hemorrhage (25% of patients) · Focal neurological deficits · Cranial nerve deficit e.g. CN III<br>รูปในสไลด์หน้า 59: ภาพวาดศีรษะด้านข้างแสดง cerebral aneurysm บนหลอดเลือดสมอง · ภาพจอประสาทตา (fundus) มีเลือดออกก้อนแดงใหญ่หน้าจอประสาทตาบริเวณขั้วประสาทตา (subhyaloid hemorrhage)<br>ลายมือ/ไฮไลต์หน้า 59: ไฮไลต์ Sudden severe headache, Disturbance of consciousness, Neck stiffness · ลายมือหลัง Neck stiffness: <b>\"∵ มี infl of arachnoid, meningeal irritate\"</b><br>สัญลักษณ์คณะ: ไม่มีสัญลักษณ์ที่พิมพ์มากับสไลด์ · หน้าที่อ้างไม่มีดาววาดมือ",
+  "kimg": [
+   "l27_p59"
+  ],
+  "src": "L27 Cerebrovascular Disease · สไลด์หน้า 59 · ไม่มีสัญลักษณ์คณะ · ตัวพิมพ์ + ลายมือ + ไฮไลต์ + รูป",
+  "tags": [
+   "Neuro"
+  ],
+  "interp": "ปวดหัว<b>รุนแรงที่สุดในชีวิตแบบทันที</b>ขณะเบ่ง และ<b>คอแข็งโดยไม่มีไข้</b> → ถามกลไกคอแข็ง ต้องรู้ลายมือ <b>∵ มี infl of arachnoid, meningeal irritate</b> จากเลือดใน SAH",
+  "why": "สไลด์ Clinical Presentation ของ SAH เรียงอาการ: <b>sudden, severe headache</b> · disturbance of consciousness · <b>neck stiffness</b> · subhyaloid หรือ vitreous hemorrhage · focal deficit · CN deficit เช่น CN III · ลายมือหลัง neck stiffness อธิบายว่า <b>∵ มี infl of arachnoid, meningeal irritate</b> คือเลือดใน subarachnoid space และผลสลายของเม็ดเลือดแดงระคายเยื่อหุ้มสมองจนเกิด chemical meningitis · คอแข็งจึงมักปรากฏหลังปวดหัวหลายชั่วโมง ไม่ใช่ทันที และไม่มีไข้ในช่วงแรก · ปวดหัวที่ถึงจุดสูงสุดภายในวินาทีถึงนาทีขณะเบ่งหรือออกแรงเป็น thunderclap headache ซึ่งต้องคิดถึง SAH ก่อนและทำ CT ทันที · สไลด์หน้า 59 <b>\"Neck stiffness\"</b>",
+  "wrong": {
+   "A": "Bacterial meningitis มีไข้ อาการค่อยเป็นในหลายชั่วโมงถึงวัน และไม่ได้ปวดทันทีขณะเบ่ง · จะถูกถ้าผู้ป่วยไข้สูง ปวดหัวมากขึ้นตลอดวัน คอแข็ง ซึม และ CSF มี neutrophil สูงกับน้ำตาลต่ำ",
+   "B": "Tension-type headache ปวดตื้อแบบรัด ไม่ได้รุนแรงที่สุดทันที และไม่ทำให้ meningismus จริง · จะถูกถ้าพนักงานออฟฟิศปวดตื้อรอบศีรษะสองข้างทุกบ่ายช่วงเครียด กล้ามเนื้อคอและบ่าตึงโดยไม่มีอาการทางระบบประสาท",
+   "C": "Migraine with aura ปวดค่อยเพิ่มในหลายนาทีถึงชั่วโมง มีอาการนำทางตาก่อน และไม่ทำให้คอแข็ง · จะถูกถ้าหญิงสาวเห็นแสงซิกแซกนาน 20 นาทีแล้วตามด้วยปวดหัวตุบ ๆ ข้างเดียว คลื่นไส้ และกลัวแสงแบบที่เคยเป็น",
+   "E": "Cervical artery dissection ทำให้ปวดคอหรือหัวข้างเดียว อาจมี Horner หรือ stroke · ไม่มีสถานการณ์ใดที่ dissection อธิบายคอแข็งแบบ meningismus เพราะไม่มีเลือดหรือการอักเสบใน subarachnoid space ที่ระคายเยื่อหุ้มสมอง"
+  },
+  "trap": "คอแข็งชวนนึกถึง<b>เยื่อหุ้มสมองอักเสบจากเชื้อ</b> · แต่<b>ปวดทันทีขณะเบ่ง ไม่มีไข้</b> และคอแข็งตามมาหลายชั่วโมง ชี้<b>เลือดใน subarachnoid ระคายเยื่อหุ้มสมอง</b>",
+  "summary": [
+   "Thunderclap headache + คอแข็งไม่มีไข้ → SAH จนกว่าพิสูจน์ได้ว่าไม่ใช่",
+   "คอแข็งจากเลือดระคาย arachnoid และ meninges (ลายมือหน้า 59) · มักเกิดหลังหลายชั่วโมง",
+   "อาการ SAH (สไลด์หน้า 59): ปวดหัวทันทีรุนแรง ความรู้สึกตัวผิดปกติ คอแข็ง subhyaloid hemorrhage focal deficit CN III",
+   "ปวดหัวถึงจุดสูงสุดในไม่ถึง 1 นาที = thunderclap",
+   "มักเกิดขณะออกแรง เบ่ง หรือมีเพศสัมพันธ์",
+   "Ottawa SAH rule ช่วยคัดผู้ที่ต้องตรวจเพิ่ม"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ D ความมั่นใจสูง — ตรงลายมือสไลด์หน้า 59 · ข้อหลอกคือ meningismus ที่คล้าย meningitis การไม่มีไข้และปวดทันทีช่วยแยก และไม่ควรรอให้คอแข็งก่อนส่ง CT เพราะชั่วโมงแรกคออาจยังไม่แข็ง",
+  "mnemonic": "<b>‘ปวดฟ้าผ่า + คอแข็ง ไม่มีไข้ = เลือดระคายเยื่อหุ้ม’</b>",
+  "guide": "Hoh BL, et al. 2023 Guideline for the Management of Patients With Aneurysmal Subarachnoid Hemorrhage: AHA/ASA. Stroke 2023;54:e314–e370; Perry JJ, et al. Validation of the Ottawa Subarachnoid Hemorrhage Rule. JAMA 2013;310:1248–1255",
+  "variants": [
+   "ผู้ป่วยปวดหัวทันทีหลังมีเพศสัมพันธ์ คอยังไม่แข็งในชั่วโมงแรก → ยังต้อง CT เพราะคอแข็งเกิดช้า",
+   "ชายอายุ 45 ปีปวดหัวทันทีขณะยกของและคอแข็ง → เข้า Ottawa SAH rule ต้องตรวจต่อ",
+   "ผู้ป่วย SAH วันที่ 3 มีไข้ต่ำ ๆ และคอแข็งมากขึ้น → chemical meningitis จากเลือด แต่ต้องตัดการติดเชื้อ"
+  ]
+ }
+}
