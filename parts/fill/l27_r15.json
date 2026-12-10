@@ -1,0 +1,447 @@
+{
+ "141": {
+  "stem": "A 44-year-old man has a sudden headache. CT shows blood confined to the cisterns in front of the midbrain and pons, and four-vessel angiography shows no aneurysm. He is alert and neurologically intact. What is the appropriate management?",
+  "opts": [
+   "Emergency craniotomy to explore the basal cisterns",
+   "Prophylactic coiling of the basilar tip",
+   "Lifelong anticoagulation for presumed venous thrombosis",
+   "External ventricular drain in every patient",
+   "Medical treatment without aneurysm repair"
+  ],
+  "ans": 4,
+  "notes": "สไลด์หน้า 63 — ตัวพิมพ์: <b>Management</b> (ของ SAH) — ผังงาน: SUSPECTED SAH → <b>CT</b> (A) → CSF HEMATIC DENSITIES? · YES → <b>IA ANGIOGRAPHY</b> (B) · NO → <b>LP</b> → CSF XANTOCHROMY? YES → IA angiography · NO → NO SAH · Angiography → ANEURYSM? YES → <b>CLIPPING OR COILING + MEDICAL TREATMENT</b> · NO → PERIMESENCEPHALIC PATTERN? YES → MEDICAL TREATMENT · NO → (ทำ angiography ซ้ำ)<br>รูปในสไลด์หน้า 63: A: CT axial 2 ภาพ เห็นเลือดขาวเต็ม basal cisterns เป็นรูปดาว (suprasellar/ambient cistern) + Sylvian fissure + เลือดใน ventricle · B: angiogram 2 ภาพ (vertebral injection) ก่อน–หลังรักษา aneurysm (หลังรักษามีขดลวดทึบที่ยอด basilar)<br>ลายมือ/ไฮไลต์หน้า 63: ลายมือบน CT: <b>\"star shape at basal cistern\"</b> · ตัว A/B สีเหลืองบนผัง = ภาพ CT / angiogram<br>สัญลักษณ์คณะ: ไม่มีสัญลักษณ์ที่พิมพ์มากับสไลด์ · หน้าที่อ้างไม่มีดาววาดมือ",
+  "kimg": [
+   "l27_p63"
+  ],
+  "src": "L27 Cerebrovascular Disease · สไลด์หน้า 63 · ไม่มีสัญลักษณ์คณะ · ตัวพิมพ์ + ลายมือ + ไฮไลต์ + รูป",
+  "tags": [
+   "Neuro"
+  ],
+  "interp": "SAH แบบ<b>เลือดจำกัดหน้าก้านสมอง</b> (perimesencephalic pattern) และ <b>angiography ไม่พบ aneurysm</b> → ถามการรักษา ต้องรู้ผังในสไลด์: perimesencephalic pattern → <b>medical treatment</b>",
+  "why": "ผังการจัดการ SAH ในสไลด์: suspected SAH → CT → ถ้ามีเลือดทำ <b>IA angiography</b> → ถ้าไม่พบ aneurysm ให้ดูว่าเป็น <b>perimesencephalic pattern</b> หรือไม่ → ถ้าใช่ให้ <b>medical treatment</b> · perimesencephalic SAH มีเลือดจำกัดใน interpeduncular และ prepontine cistern หน้า midbrain และ pons อาจลามเล็กน้อย แต่ไม่เต็ม Sylvian หรือ interhemispheric fissure และไม่มี IVH มาก เชื่อว่าเกิดจากหลอดเลือดดำแตกแรงดันต่ำ จึงไม่ต้องปิด aneurysm พยากรณ์ดีมาก แตกซ้ำและ vasospasm พบน้อย · การรักษาคือประคับประคอง แก้ปวด เฝ้าระวัง hydrocephalus และกลับบ้านได้เร็ว · ทั้งนี้ต้องมี angiography ที่ดีพอ เพราะ basilar tip aneurysm ให้ภาพคล้ายกันได้ · สไลด์หน้า 63 <b>\"PERIMESENCEPHALIC PATTERN? YES → MEDICAL TREATMENT\"</b>",
+  "wrong": {
+   "A": "Craniotomy สำรวจ cistern ไม่มีประโยชน์เมื่อ angiography ไม่พบสาเหตุและเลือดมาจากหลอดดำแรงดันต่ำ · ไม่มีสถานการณ์ใดที่ perimesencephalic SAH ต้องเปิดผ่าตัดสำรวจ เพราะพยากรณ์ดีและแตกซ้ำน้อยมาก",
+   "B": "การ coil โดยไม่มี aneurysm ไม่มีเป้าหมายให้ปิด · ไม่มีสถานการณ์ใดที่ใส่ coil ป้องกันที่ basilar tip ซึ่งไม่มี aneurysm เพราะ coiling ต้องมีถุงให้บรรจุขดลวด",
+   "C": "ยาต้านการแข็งตัวไม่ได้ใช้รักษา perimesencephalic SAH และเพิ่มเลือดออก · จะถูกถ้าผู้ป่วยมี cerebral venous sinus thrombosis ที่ยืนยันด้วย CT venography ซึ่งยังให้ heparin แม้มีเลือดออกเล็กน้อยร่วม",
+   "D": "EVD ใช้เมื่อมี hydrocephalus ที่ทำให้ซึมลง ไม่ใช่ทุกราย · ไม่มีสถานการณ์ใดที่ใส่ EVD ทุกรายใน perimesencephalic SAH เพราะส่วนใหญ่ไม่มี hydrocephalus และ EVD เสี่ยงติดเชื้อและเลือดออก"
+  },
+  "trap": "SAH ชวนให้คิดว่าต้องหาและปิด aneurysm เสมอ · แต่<b>เลือดจำกัดหน้าก้านสมอง + angiography ปกติ</b>คือ perimesencephalic pattern ที่ผังให้<b>รักษาทางยา</b>",
+  "summary": [
+   "Perimesencephalic SAH + angiography ปกติ → medical treatment (ผังสไลด์หน้า 63)",
+   "เลือดจำกัด interpeduncular และ prepontine cistern · ไม่เต็ม Sylvian หรือ interhemispheric · ไม่มี IVH มาก",
+   "เชื่อว่าเกิดจากเลือดดำแตกแรงดันต่ำ → แตกซ้ำและ vasospasm น้อย พยากรณ์ดีมาก",
+   "ต้องมี angiography คุณภาพดีเพื่อตัด basilar tip aneurysm",
+   "ผังสไลด์: angiography ไม่พบ aneurysm และไม่ใช่ perimesencephalic → ทำ angiography ซ้ำ",
+   "รักษาประคับประคอง: แก้ปวด เฝ้าระวัง hydrocephalus กลับบ้านได้เร็ว"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ E ความมั่นใจสูง — ตรงผังสไลด์หน้า 63 · AHA/ASA aSAH 2023 ระบุว่า perimesencephalic SAH ที่ angiography แรกปกติอาจไม่ต้องทำ angiography ซ้ำ เพราะโอกาสพบ aneurysm ต่ำมาก",
+  "mnemonic": "<b>‘เลือดหน้าก้านสมอง + angio ปกติ = นอนพัก ไม่ต้องผ่า’</b>",
+  "guide": "Hoh BL, et al. 2023 Guideline for the Management of Patients With Aneurysmal Subarachnoid Hemorrhage: AHA/ASA. Stroke 2023;54:e314–e370; Macdonald RL, Schweizer TA. Spontaneous subarachnoid haemorrhage. Lancet 2017;389:655–666",
+  "variants": [
+   "ผู้ป่วย perimesencephalic SAH ที่หายปวดใน 1 สัปดาห์ → กลับบ้านได้ ไม่ต้องติดตามภาพหลอดเลือดซ้ำเป็นประจำ",
+   "ผู้ป่วยเลือดหน้าก้านสมองแต่ CTA เห็นถุงโป่งเล็กที่ basilar tip → เป็น aneurysmal SAH ต้องปิด",
+   "ผู้ป่วย perimesencephalic SAH ที่ซึมลงวันที่ 2 และ ventricle โต → hydrocephalus ใส่ EVD",
+   "ผู้ป่วย perimesencephalic SAH ที่ถามเรื่องกลับไปทำงาน → พยากรณ์ดี ส่วนใหญ่กลับไปทำงานเดิมได้"
+  ]
+ },
+ "142": {
+  "stem": "A 53-year-old woman has diffuse subarachnoid blood filling the basal cisterns, Sylvian fissures and interhemispheric fissure. Initial digital subtraction angiography shows no aneurysm. What is the most appropriate next step?",
+  "opts": [
+   "Repeat angiography in about 1 to 2 weeks",
+   "Treat as perimesencephalic SAH and discharge",
+   "No further imaging; angiography is definitive",
+   "Craniotomy to explore the circle of Willis",
+   "Lumbar puncture to confirm the diagnosis again"
+  ],
+  "ans": 0,
+  "notes": "สไลด์หน้า 63 — ตัวพิมพ์: <b>Management</b> (ของ SAH) — ผังงาน: SUSPECTED SAH → <b>CT</b> (A) → CSF HEMATIC DENSITIES? · YES → <b>IA ANGIOGRAPHY</b> (B) · NO → <b>LP</b> → CSF XANTOCHROMY? YES → IA angiography · NO → NO SAH · Angiography → ANEURYSM? YES → <b>CLIPPING OR COILING + MEDICAL TREATMENT</b> · NO → PERIMESENCEPHALIC PATTERN? YES → MEDICAL TREATMENT · NO → (ทำ angiography ซ้ำ)<br>รูปในสไลด์หน้า 63: A: CT axial 2 ภาพ เห็นเลือดขาวเต็ม basal cisterns เป็นรูปดาว (suprasellar/ambient cistern) + Sylvian fissure + เลือดใน ventricle · B: angiogram 2 ภาพ (vertebral injection) ก่อน–หลังรักษา aneurysm (หลังรักษามีขดลวดทึบที่ยอด basilar)<br>ลายมือ/ไฮไลต์หน้า 63: ลายมือบน CT: <b>\"star shape at basal cistern\"</b> · ตัว A/B สีเหลืองบนผัง = ภาพ CT / angiogram<br>สัญลักษณ์คณะ: ไม่มีสัญลักษณ์ที่พิมพ์มากับสไลด์ · หน้าที่อ้างไม่มีดาววาดมือ",
+  "kimg": [
+   "l27_p63"
+  ],
+  "src": "L27 Cerebrovascular Disease · สไลด์หน้า 63 · ไม่มีสัญลักษณ์คณะ · ตัวพิมพ์ + ลายมือ + ไฮไลต์ + รูป",
+  "tags": [
+   "Neuro"
+  ],
+  "interp": "SAH <b>กระจายแบบ aneurysmal</b> แต่ <b>DSA ครั้งแรกปกติ</b> → ถามขั้นต่อไป ต้องรู้ผังสไลด์: ไม่พบ aneurysm และ<b>ไม่ใช่ perimesencephalic pattern</b> → ทำ angiography ซ้ำ",
+  "why": "ผังการจัดการ SAH ในสไลด์แยกผู้ป่วยที่ angiography ไม่พบ aneurysm เป็นสองทาง: ถ้าเป็น <b>perimesencephalic pattern</b> ให้รักษาทางยา แต่ถ้า<b>ไม่ใช่</b>ให้กลับไปทำ angiography ซ้ำ · เลือดที่กระจายเต็ม basal cisterns, Sylvian และ interhemispheric fissure เป็นรูปแบบของ aneurysm แตก DSA ครั้งแรกอาจพลาดได้ราว 10–20% เพราะ aneurysm ถูกบีบด้วย vasospasm ถูกลิ่มเลือดอุดชั่วคราว ถูกก้อนเลือดกด หรือเล็กมาก · จึงทำ DSA ซ้ำราว 1–2 สัปดาห์ บางแห่งร่วม MRI หา aneurysm ที่มีลิ่มเลือด และบางรายทำครั้งที่สามเมื่อยังไม่พบ เพราะ aneurysm ที่พลาดเสี่ยงแตกซ้ำสูงมาก · สไลด์หน้า 63 <b>\"PERIMESENCEPHALIC PATTERN? NO\"</b>",
+  "wrong": {
+   "B": "เลือดกระจายเต็ม basal cisterns และ fissures ไม่ใช่ perimesencephalic pattern · จะถูกถ้าผู้ป่วยที่เลือดจำกัดเฉพาะหน้า midbrain และ pons ไม่มี IVH มาก และ angiography คุณภาพดีไม่พบ aneurysm",
+   "C": "DSA ครั้งแรกพลาด aneurysm ได้ราว 10–20% ในรูปแบบเลือด aneurysmal · ไม่มีสถานการณ์ใดที่ DSA ครั้งแรกปกติถือเป็นข้อสรุปสุดท้ายใน diffuse SAH เพราะ vasospasm หรือลิ่มเลือดบัง aneurysm ได้",
+   "D": "Craniotomy สำรวจโดยไม่รู้ตำแหน่งเสี่ยงและไม่ใช่ขั้นตอนมาตรฐาน · ไม่มีสถานการณ์ใดที่เปิดผ่าตัดสำรวจ circle of Willis ก่อนทำ angiography ซ้ำ เพราะการถ่ายภาพซ้ำปลอดภัยกว่าและพบ aneurysm ได้",
+   "E": "CT ยืนยัน SAH แล้ว การเจาะหลังไม่เพิ่มข้อมูลและไม่หาสาเหตุ · ไม่มีสถานการณ์ใดที่การเจาะหลังซ้ำช่วยหา aneurysm เพราะ CSF บอกเพียงว่ามีเลือด ไม่บอกตำแหน่งหลอดเลือดที่แตก"
+  },
+  "trap": "DSA เป็น gold standard จึงชวนเชื่อว่าปกติแล้วจบ · แต่ผังสไลด์ให้<b>ทำซ้ำ</b>เมื่อรูปแบบเลือด<b>ไม่ใช่ perimesencephalic</b> เพราะ vasospasm หรือลิ่มเลือดบัง aneurysm ได้",
+  "summary": [
+   "Diffuse SAH + DSA ครั้งแรกปกติ → ทำ angiography ซ้ำ (ผังสไลด์หน้า 63)",
+   "DSA ครั้งแรกพลาดได้ราว 10–20%: vasospasm, ลิ่มเลือดในถุง, ก้อนเลือดกด, aneurysm เล็ก",
+   "ทำซ้ำราว 1–2 สัปดาห์ · บางรายครั้งที่สามหรือ MRI ร่วม",
+   "Perimesencephalic pattern + angiography ปกติ → รักษาทางยา ไม่ต้องทำซ้ำ",
+   "Aneurysm ที่พลาดเสี่ยงแตกซ้ำสูง → อย่าหยุดหาเร็ว",
+   "ผังสไลด์: CT → angiography → aneurysm? → clipping หรือ coiling + medical treatment"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ A ความมั่นใจสูง — ตรงผังสไลด์หน้า 63 · AHA/ASA aSAH 2023 แนะนำ angiography ซ้ำในผู้ป่วยที่ angiography แรกปกติและรูปแบบเลือดไม่ใช่ perimesencephalic เพราะพบ aneurysm เพิ่มได้จำนวนหนึ่ง",
+  "mnemonic": "<b>‘เลือดกระจาย + angio ปกติ = ส่องซ้ำ’</b>",
+  "guide": "Hoh BL, et al. 2023 Guideline for the Management of Patients With Aneurysmal Subarachnoid Hemorrhage: AHA/ASA. Stroke 2023;54:e314–e370",
+  "variants": [
+   "ผู้ป่วย diffuse SAH ที่ DSA ซ้ำครั้งที่สองพบ ACoA aneurysm เล็ก → ปิด aneurysm",
+   "ผู้ป่วย diffuse SAH ที่ DSA สองครั้งปกติ → พิจารณา MRI หา thrombosed aneurysm หรือรอยโรคที่ไขสันหลัง",
+   "ผู้ป่วย SAH เล็ก ๆ ที่ convexity และ angiography ปกติ → หาสาเหตุอื่น เช่น RCVS หรือ CAA"
+  ]
+ },
+ "143": {
+  "stem": "On day 6 after clipping of a ruptured aneurysm, a 49-year-old woman develops new right arm weakness and confusion. CT shows no new hemorrhage or hydrocephalus. Which complication is most likely, and which drug should have been given since admission to reduce its consequences?",
+  "opts": [
+   "Rebleeding; tranexamic acid for 3 weeks",
+   "Hydrocephalus; daily lumbar drainage",
+   "Seizure; phenytoin prophylaxis",
+   "Vasospasm; oral nimodipine",
+   "Hyponatremia; strict fluid restriction"
+  ],
+  "ans": 3,
+  "notes": "สไลด์หน้า 64 — ตัวพิมพ์: <b>Treatment</b> (ของ aneurysmal SAH) — <b>Surgical treatment</b>: Clipping · Trapping ± vascular bypass · <b>Endovascular treatment</b>: Coiling · <b>Medical treatment</b>: Rebleeding prevention · Blood pressure control · Vasospasm<br>รูปในสไลด์หน้า 64: ภาพวาด 2 ภาพ: aneurysm ถูกหนีบที่คอด้วยคลิปโลหะ (clipping) · aneurysm ถูกอุดด้วยขดลวด (coils) ผ่านสายสวนในหลอดเลือด (coiling)<br>ลายมือ/ไฮไลต์หน้า 64: ไฮไลต์ \"Surgical\", \"Clipping\", \"Endovascular\", \"Coiling\" · ลายมือ Clipping: <b>\"= ผ่าไปหนีบ\"</b> · Coiling: <b>\"= ใส่สายสวนไปใส่ขดลวด\"</b><br>สัญลักษณ์คณะ: ไม่มีสัญลักษณ์ที่พิมพ์มากับสไลด์ · หน้าที่อ้างไม่มีดาววาดมือ",
+  "kimg": [
+   "l27_p64"
+  ],
+  "src": "L27 Cerebrovascular Disease · สไลด์หน้า 64 · ไม่มีสัญลักษณ์คณะ · ตัวพิมพ์ + ลายมือ + ไฮไลต์ + รูป",
+  "tags": [
+   "Neuro"
+  ],
+  "interp": "aSAH <b>วันที่ 6</b> อ่อนแรงและสับสนใหม่ CT ไม่มีเลือดใหม่หรือ hydrocephalus → ถามภาวะแทรกซ้อนและยาป้องกัน ต้องรู้สไลด์ medical treatment มี <b>vasospasm</b> → <b>nimodipine</b> ตั้งแต่แรก",
+  "why": "สไลด์ Treatment ของ aSAH แบ่งเป็น surgical (clipping, trapping ± bypass), endovascular (coiling) และ <b>medical treatment: rebleeding prevention · blood pressure control · vasospasm</b> · vasospasm และ delayed cerebral ischemia (DCI) เกิดบ่อยวันที่ 4–14 สูงสุดราววันที่ 7 จากสารสลายเลือดรอบหลอดเลือดทำให้หดเกร็ง ผู้ป่วยจึงมีอาการทางระบบประสาทใหม่หรือซึมลงโดย CT ไม่มีเลือดใหม่ · ยาที่มีหลักฐานลด DCI และผลลัพธ์แย่คือ <b>nimodipine 60 mg กินทุก 4 ชม. นาน 21 วัน</b> เริ่มตั้งแต่วินิจฉัย · เมื่อเกิด DCI ให้คง euvolemia เพิ่มความดันเพื่อดูการตอบสนอง และพิจารณา angioplasty หรือยาขยายหลอดเลือดทาง intra-arterial · สไลด์หน้า 64 <b>\"Vasospasm\"</b>",
+  "wrong": {
+   "A": "การแตกซ้ำจะเห็นเลือดใหม่บน CT และ aneurysm ถูก clip แล้ว · ไม่มีสถานการณ์ใดที่ tranexamic acid นาน 3 สัปดาห์แนะนำใน aSAH เพราะลดการแตกซ้ำแต่เพิ่ม DCI และไม่ปรับผลลัพธ์ (ULTRA)",
+   "B": "CT ไม่มี hydrocephalus และการระบายทาง lumbar ไม่ได้แก้หลอดเลือดหดเกร็ง · จะถูกถ้าผู้ป่วย aSAH ที่ปิด aneurysm แล้วซึมลงจาก communicating hydrocephalus โดยไม่มี mass effect และต้องระบาย CSF",
+   "C": "ชักอาจทำให้อ่อนแรงชั่วคราว แต่ไม่อธิบาย DCI และ phenytoin ป้องกันสัมพันธ์กับผลลัพธ์แย่ · ไม่มีสถานการณ์ใดที่ phenytoin ป้องกันเป็นยาที่ควรให้ทุกรายตั้งแต่แรกใน aSAH เพราะแนวทางไม่แนะนำและมีผลเสีย",
+   "E": "Hyponatremia พบบ่อยใน aSAH แต่มักเป็น cerebral salt wasting การจำกัดน้ำเพิ่มความเสี่ยง DCI · ไม่มีสถานการณ์ใดที่จำกัดน้ำเคร่งครัดเหมาะใน aSAH ช่วง vasospasm เพราะภาวะขาดน้ำทำให้สมองขาดเลือดมากขึ้น"
+  },
+  "trap": "อ่อนแรงใหม่หลังผ่าตัดชวนคิดถึง<b>แตกซ้ำ</b>หรือ<b>ชัก</b> · แต่<b>วันที่ 4–14</b> และ CT ไม่มีเลือดใหม่เป็นภาพของ <b>vasospasm/DCI</b> ซึ่ง nimodipine ช่วยลดผลเสีย",
+  "summary": [
+   "aSAH วันที่ 4–14 มีอาการใหม่ CT ไม่มีเลือดใหม่ → vasospasm และ DCI",
+   "Medical treatment (สไลด์หน้า 64): rebleeding prevention, BP control, vasospasm",
+   "Nimodipine 60 mg กินทุก 4 ชม. 21 วัน ตั้งแต่วินิจฉัย → ลด DCI และผลลัพธ์แย่",
+   "คง euvolemia · ห้ามจำกัดน้ำ · แก้ hyponatremia ด้วย NSS หรือ fludrocortisone",
+   "DCI: เพิ่มความดันเพื่อดูการตอบสนอง · angioplasty หรือยาขยายหลอดเลือด intra-arterial",
+   "Nimodipine ทำให้ความดันลด → แบ่งเป็น 30 mg ทุก 2 ชม.ถ้าความดันต่ำ"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ D ความมั่นใจสูง — สไลด์หน้า 64 ระบุ vasospasm ใน medical treatment และ AHA/ASA aSAH 2023 แนะนำ nimodipine กินทุกรายเพื่อปรับผลลัพธ์ แม้กลไกหลักอาจไม่ใช่การคลายหลอดเลือดโดยตรง",
+  "mnemonic": "<b>‘วันที่ 4–14 อาการใหม่ = spasm · nimodipine 60 ทุก 4 ชม. 21 วัน’</b>",
+  "guide": "Hoh BL, et al. 2023 Guideline for the Management of Patients With Aneurysmal Subarachnoid Hemorrhage: AHA/ASA. Stroke 2023;54:e314–e370; Pickard JD, et al. Effect of oral nimodipine on cerebral infarction and outcome after SAH (BRANT). BMJ 1989;298:636–642",
+  "variants": [
+   "ผู้ป่วย aSAH วันที่ 7 TCD พบความเร็ว MCA สูงมากและอ่อนแรงใหม่ → DCI ทำ angiography เพื่อรักษา",
+   "ผู้ป่วย aSAH ที่กิน nimodipine แล้วความดันลดเหลือ 90/50 → แบ่งเป็น 30 mg ทุก 2 ชม.",
+   "ผู้ป่วย aSAH วันที่ 5 โซเดียม 126 ปัสสาวะมาก → cerebral salt wasting ให้ NSS ไม่จำกัดน้ำ",
+   "ผู้ป่วย aSAH ที่ซึมลงวันที่ 1 และ ventricle โต → acute hydrocephalus ใส่ EVD"
+  ]
+ },
+ "144": {
+  "stem": "Which statement correctly contrasts endovascular coiling with surgical clipping of an intracranial aneurysm?",
+  "opts": [
+   "Coiling fills the sac via catheter; clipping closes the neck at craniotomy",
+   "Coiling places a clip through a catheter; clipping fills the sac with coils",
+   "Both require an open craniotomy and differ only in the material used",
+   "Coiling removes the aneurysm, whereas clipping bypasses the artery",
+   "Clipping is done through the femoral artery while coiling needs a craniotomy"
+  ],
+  "ans": 0,
+  "notes": "สไลด์หน้า 64 — ตัวพิมพ์: <b>Treatment</b> (ของ aneurysmal SAH) — <b>Surgical treatment</b>: Clipping · Trapping ± vascular bypass · <b>Endovascular treatment</b>: Coiling · <b>Medical treatment</b>: Rebleeding prevention · Blood pressure control · Vasospasm<br>รูปในสไลด์หน้า 64: ภาพวาด 2 ภาพ: aneurysm ถูกหนีบที่คอด้วยคลิปโลหะ (clipping) · aneurysm ถูกอุดด้วยขดลวด (coils) ผ่านสายสวนในหลอดเลือด (coiling)<br>ลายมือ/ไฮไลต์หน้า 64: ไฮไลต์ \"Surgical\", \"Clipping\", \"Endovascular\", \"Coiling\" · ลายมือ Clipping: <b>\"= ผ่าไปหนีบ\"</b> · Coiling: <b>\"= ใส่สายสวนไปใส่ขดลวด\"</b><br>สัญลักษณ์คณะ: ไม่มีสัญลักษณ์ที่พิมพ์มากับสไลด์ · หน้าที่อ้างไม่มีดาววาดมือ",
+  "kimg": [
+   "l27_p64"
+  ],
+  "src": "L27 Cerebrovascular Disease · สไลด์หน้า 64 · ไม่มีสัญลักษณ์คณะ · ตัวพิมพ์ + ลายมือ + ไฮไลต์ + รูป",
+  "tags": [
+   "Neuro"
+  ],
+  "interp": "ถามหลักการ <b>coiling vs clipping</b> ต้องรู้ลายมือ: clipping = <b>ผ่าไปหนีบ</b> (เปิดกะโหลกหนีบคอ) · coiling = <b>ใส่สายสวนไปใส่ขดลวด</b>ในถุง",
+  "why": "สไลด์ Treatment แบ่ง <b>surgical treatment: clipping</b>, trapping ± vascular bypass และ <b>endovascular treatment: coiling</b> ลายมือเขียนว่า clipping <b>= ผ่าไปหนีบ</b> และ coiling <b>= ใส่สายสวนไปใส่ขดลวด</b> พร้อมภาพวาด aneurysm ถูกหนีบที่คอด้วยคลิปโลหะ และ aneurysm ที่ถูกอุดด้วยขดลวดผ่านสายสวน · clipping ต้องเปิดกะโหลก เลาะ arachnoid ไปถึงคอของถุงแล้ววางคลิปให้ถุงหลุดจากการไหลเวียน ส่วน coiling สอดสายสวนจาก femoral หรือ radial artery ขึ้นไปในถุงแล้วบรรจุขดลวดแพลทินัมจนเลือดแข็งตัวในถุง · ทั้งสองวิธีตัดถุงออกจากการไหลเวียน ไม่ได้ตัดถุงทิ้ง · trapping ± bypass ใช้เมื่อปิดคอไม่ได้ · สไลด์หน้า 64 <b>\"Coiling\"</b>",
+  "wrong": {
+   "B": "สลับวิธีกัน: คลิปใส่ผ่านสายสวนไม่ได้ และขดลวดไม่ได้ใช้ในการผ่าตัดเปิด · ไม่มีสถานการณ์ใดที่ข้อความนี้ถูก เพราะ clipping ใช้คลิปผ่านการเปิดกะโหลก ส่วน coiling บรรจุขดลวดผ่านสายสวน",
+   "C": "Coiling ทำผ่านสายสวนในหลอดเลือดโดยไม่ต้องเปิดกะโหลก · ไม่มีสถานการณ์ใดที่ coiling ต้องเปิดกะโหลก เพราะข้อดีหลักของวิธีนี้คือเข้าทางหลอดเลือดแดงที่ขาหรือแขน",
+   "D": "Coiling ไม่ได้เอาถุงออกแต่ทำให้เลือดแข็งตัวในถุง และ clipping ปิดคอถุงไม่ใช่ bypass · ไม่มีสถานการณ์ใดที่ข้อความนี้ถูก เพราะทั้งสองวิธีทิ้งถุงไว้ และ bypass ใช้คู่กับ trapping เมื่อปิดคอไม่ได้",
+   "E": "สลับทางเข้า: clipping ต้องเปิดกะโหลก ส่วน coiling เข้าทาง femoral หรือ radial artery · ไม่มีสถานการณ์ใดที่ clipping ทำผ่าน femoral artery เพราะคลิปต้องวางที่คอถุงโดยตรงด้วยมือศัลยแพทย์"
+  },
+  "trap": "ช้อย B และ E ใช้คำศัพท์ถูกแต่<b>สลับวิธี</b> · จำลายมือ: clipping <b>= ผ่าไปหนีบ</b> (เปิดกะโหลก วางคลิปที่คอ) · coiling <b>= ใส่สายสวนไปใส่ขดลวด</b> (ในถุง)",
+  "summary": [
+   "Clipping = เปิดกะโหลก วางคลิปที่คอถุง (ลายมือ: ผ่าไปหนีบ · สไลด์หน้า 64)",
+   "Coiling = สายสวนผ่าน femoral หรือ radial artery บรรจุขดลวดในถุง (ลายมือ: ใส่สายสวนไปใส่ขดลวด)",
+   "ทั้งสองวิธีตัดถุงออกจากการไหลเวียน ไม่ได้ตัดถุงทิ้ง",
+   "Trapping ± vascular bypass เมื่อปิดคอไม่ได้ เช่น fusiform หรือ giant aneurysm",
+   "Coiling: recurrence มากกว่า ต้องติดตามภาพ · clipping: ทนทานกว่าแต่ invasive กว่า",
+   "อุปกรณ์เสริม: stent-assisted coiling, balloon remodeling, flow diverter, WEB"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ A ความมั่นใจสูง — ตรงลายมือและภาพสไลด์หน้า 64 · ข้อนี้หลอกด้วยการสลับคำ ซึ่งแก้ได้ด้วยการจำภาพ: คลิปหนีบคอจากด้านนอก ขดลวดอุดจากด้านใน",
+  "mnemonic": "<b>‘Clip = หนีบคอจากข้างนอก · Coil = อุดถุงจากข้างใน’</b>",
+  "guide": "Hoh BL, et al. 2023 Guideline for the Management of Patients With Aneurysmal Subarachnoid Hemorrhage: AHA/ASA. Stroke 2023;54:e314–e370; Molyneux AJ, et al. ISAT: neurosurgical clipping versus endovascular coiling in 2143 patients with ruptured intracranial aneurysms. Lancet 2005;366:809–817",
+  "variants": [
+   "ผู้ป่วยหลัง coiling ที่ภาพติดตามพบเลือดไหลกลับเข้าคอถุง → recurrence อาจต้อง coil ซ้ำ",
+   "ผู้ป่วย giant fusiform aneurysm ที่ปิดคอไม่ได้ → trapping ร่วม bypass",
+   "ผู้ป่วย aneurysm คอกว้างที่เลือก endovascular → stent-assisted coiling หรือ balloon remodeling",
+   "ผู้ป่วยหลัง clipping ที่ angiography ยืนยันว่าปิดสนิท → โอกาสแตกซ้ำระยะยาวต่ำมาก"
+  ]
+ },
+ "145": {
+  "stem": "A 76-year-old woman with Hunt–Hess grade IV aneurysmal subarachnoid hemorrhage has a ruptured basilar tip aneurysm with a narrow neck and no parenchymal hematoma. Which method of securing the aneurysm is most appropriate?",
+  "opts": [
+   "Surgical clipping through a craniotomy",
+   "Endovascular coiling",
+   "Conservative treatment without repair",
+   "Ligation of the vertebral artery in the neck",
+   "Wrapping the aneurysm with muscle"
+  ],
+  "ans": 1,
+  "notes": "สไลด์หน้า 65 — ตัวพิมพ์: <b>Selection of Treatment</b> — Factors · <b>Coiling</b> · <b>Clipping</b>: Elder or poor grade — Safety · High risk · Wide-neck aneurysm — Hard to be handled · Suitable · Location of aneurysm — Anterior &amp; Posterior circulation · Anterior circulation · Contrast adverse effect — Potential · No · Bleeding on imaging — No mass lesion · Presence of mass lesion<br>รูปในสไลด์หน้า 65: รูปขดลวด (coil) และคลิปหนีบ aneurysm<br>ลายมือ/ไฮไลต์หน้า 65: ไม่มีลายมือ · ไม่มีไฮไลต์<br>สัญลักษณ์คณะ: ไม่มีสัญลักษณ์ที่พิมพ์มากับสไลด์ · หน้าที่อ้างไม่มีดาววาดมือ",
+  "kimg": [
+   "l27_p65"
+  ],
+  "src": "L27 Cerebrovascular Disease · สไลด์หน้า 65 · ไม่มีสัญลักษณ์คณะ · ตัวพิมพ์ + รูป",
+  "tags": [
+   "Neuro"
+  ],
+  "interp": "aSAH จาก <b>basilar tip</b> ใน<b>ผู้สูงอายุ เกรดแย่ (Hunt–Hess IV)</b> คอแคบ ไม่มีก้อนเลือด → ถามวิธีปิด ต้องรู้ตาราง selection: elder/poor grade และ posterior circulation → <b>coiling</b>",
+  "why": "ตาราง Selection of Treatment ในสไลด์เทียบ coiling กับ clipping: <b>elder or poor grade</b> — coiling <b>safety</b> vs clipping high risk · wide-neck — coiling ทำยาก clipping เหมาะ · <b>location</b> — coiling ทำได้ทั้ง <b>anterior และ posterior circulation</b> ส่วน clipping เหมาะ anterior · contrast adverse effect — มีใน coiling · bleeding on imaging — coiling เมื่อ<b>ไม่มี mass lesion</b> clipping เมื่อมี · ภาพทางคลินิกในโจทย์เข้าทุกข้อที่เอื้อ coiling: อายุมาก เกรดแย่ basilar tip ซึ่งผ่าตัดเข้าถึงยากและเสี่ยงทำลาย perforators ของก้านสมอง คอแคบ และไม่มีก้อนให้เอาออก · ISAT ยังพบว่าเมื่อทำได้ทั้งสองแบบ coiling ให้ผลดีกว่าที่ 1 ปี · สไลด์หน้า 65 <b>\"Elder or poor grade — Safety\"</b>",
+  "wrong": {
+   "A": "Clipping basilar tip เข้าถึงยากและเสี่ยงต่อ perforators ของก้านสมอง โดยเฉพาะในผู้สูงอายุเกรดแย่ · จะถูกถ้าผู้ป่วยอายุ 45 ปีเกรดดีมี MCA aneurysm คอกว้างร่วมก้อนเลือดใน temporal lobe ที่ต้องเอาออก",
+   "C": "Aneurysm ที่แตกแล้วไม่ปิดเสี่ยงแตกซ้ำราว 50% ใน 6 เดือน · ไม่มีสถานการณ์ใดที่ aSAH ซึ่งยังมีโอกาสฟื้นควรรักษาประคับประคองโดยไม่ปิด aneurysm เพราะการแตกซ้ำมีอัตราตายสูงมาก",
+   "D": "การผูก vertebral artery ที่คอเป็นวิธีเก่าที่เสี่ยง infarct ของก้านสมองและไม่ได้ปิดถุงโดยตรง · ไม่มีสถานการณ์ใดที่เป็นทางเลือกแรกของ basilar tip aneurysm คอแคบ เพราะ coiling ปิดถุงได้โดยตรงและปลอดภัยกว่า",
+   "E": "Wrapping ไม่ได้ปิดถุงและป้องกันการแตกซ้ำได้ไม่ดี · ไม่มีสถานการณ์ใดที่ wrapping เป็นวิธีหลักของ aneurysm ที่ปิดคอหรือ coil ได้ เพราะใช้เฉพาะเมื่อปิดด้วยวิธีอื่นไม่ได้"
+  },
+  "trap": "Clipping ทนทานกว่าในระยะยาวจึงดูน่าเลือก · แต่ตารางชี้<b>ผู้สูงอายุ เกรดแย่ และ posterior circulation</b> → <b>coiling</b> ปลอดภัยกว่า",
+  "summary": [
+   "Coiling เหมาะ: ผู้สูงอายุหรือเกรดแย่, posterior circulation, คอแคบ, ไม่มี mass lesion (สไลด์หน้า 65)",
+   "Clipping เหมาะ: คอกว้าง, anterior circulation, มีก้อนเลือดต้องเอาออก, แพ้สารทึบรังสี",
+   "Basilar tip: ผ่าตัดเข้าถึงยาก เสี่ยง perforators ก้านสมอง → coiling",
+   "ISAT: ทำได้ทั้งสองแบบ → coiling ผลดีกว่าที่ 1 ปี",
+   "Coiling มีความเสี่ยงจากสารทึบรังสี และ recurrence มากกว่า",
+   "ปิด aneurysm ภายใน 24 ชม.ไม่ว่าวิธีใด"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ B ความมั่นใจสูง — ตรงตารางสไลด์หน้า 65 · AHA/ASA aSAH 2023 แนะนำให้ทีม neurovascular ตัดสินร่วมกัน และเลือก coiling ใน basilar apex aneurysm และผู้สูงอายุเมื่อทำได้",
+  "mnemonic": "<b>‘แก่ แย่ หลัง = coil’</b>",
+  "guide": "Hoh BL, et al. 2023 Guideline for the Management of Patients With Aneurysmal Subarachnoid Hemorrhage: AHA/ASA. Stroke 2023;54:e314–e370; Molyneux AJ, et al. ISAT: neurosurgical clipping versus endovascular coiling in 2143 patients with ruptured intracranial aneurysms. Lancet 2005;366:809–817",
+  "variants": [
+   "ผู้ป่วยอายุ 80 ปีเกรดดีมี PComm aneurysm คอแคบ → coiling ยังเหมาะเพราะอายุมาก",
+   "ผู้ป่วยแพ้สารทึบรังสีรุนแรงมี MCA aneurysm แตก → พิจารณา clipping",
+   "ผู้ป่วย basilar tip aneurysm คอกว้าง → stent-assisted coiling หรือ WEB device",
+   "ผู้ป่วยหลัง coiling ที่อายุยังน้อย → ติดตามภาพหลอดเลือดเป็นระยะเพราะ recurrence สูงกว่า clipping"
+  ]
+ },
+ "146": {
+  "stem": "A 45-year-old man with aneurysmal subarachnoid hemorrhage has a wide-necked right MCA bifurcation aneurysm and a 50-mL temporal hematoma causing midline shift. What is the most appropriate treatment?",
+  "opts": [
+   "Endovascular coiling alone",
+   "Coiling now and hematoma removal after 3 weeks",
+   "Conservative treatment with nimodipine only",
+   "Clipping with hematoma evacuation",
+   "Flow diverter stent with dual antiplatelet therapy"
+  ],
+  "ans": 3,
+  "notes": "สไลด์หน้า 65 — ตัวพิมพ์: <b>Selection of Treatment</b> — Factors · <b>Coiling</b> · <b>Clipping</b>: Elder or poor grade — Safety · High risk · Wide-neck aneurysm — Hard to be handled · Suitable · Location of aneurysm — Anterior &amp; Posterior circulation · Anterior circulation · Contrast adverse effect — Potential · No · Bleeding on imaging — No mass lesion · Presence of mass lesion<br>รูปในสไลด์หน้า 65: รูปขดลวด (coil) และคลิปหนีบ aneurysm<br>ลายมือ/ไฮไลต์หน้า 65: ไม่มีลายมือ · ไม่มีไฮไลต์<br>สัญลักษณ์คณะ: ไม่มีสัญลักษณ์ที่พิมพ์มากับสไลด์ · หน้าที่อ้างไม่มีดาววาดมือ",
+  "kimg": [
+   "l27_p65"
+  ],
+  "src": "L27 Cerebrovascular Disease · สไลด์หน้า 65 · ไม่มีสัญลักษณ์คณะ · ตัวพิมพ์ + รูป",
+  "tags": [
+   "Neuro"
+  ],
+  "interp": "MCA aneurysm <b>คอกว้าง</b> + <b>temporal hematoma 50 mL</b> ดันเส้นกลาง → ถามการรักษา ต้องรู้ตาราง selection: wide-neck, anterior circulation, <b>presence of mass lesion</b> → <b>clipping + เอาก้อนออก</b>",
+  "why": "ตาราง Selection of Treatment ในสไลด์ระบุว่า clipping เหมาะเมื่อ <b>wide-neck aneurysm — suitable</b> (coiling hard to be handled) · location anterior circulation · และ <b>bleeding on imaging — presence of mass lesion</b> · ภาพทางคลินิกในโจทย์เข้าทุกข้อ: MCA bifurcation อยู่ใน Sylvian fissure เข้าถึงง่ายด้วยการผ่าตัด มักคอกว้างและมีแขนงออกจากคอซึ่ง coil ยาก และมีก้อนเลือด 50 mL ที่ทำให้ midline shift ซึ่งต้องเอาออกเพื่อลด ICP · การผ่าตัดครั้งเดียวจึงได้ทั้งปิด aneurysm และเอาก้อนออก ± decompression · flow diverter ต้องใช้ยาต้านเกล็ดเลือดสองตัวซึ่งไม่เหมาะในเลือดออกเฉียบพลันที่ต้องผ่าตัด · สไลด์หน้า 65 <b>\"Bleeding on imaging — Presence of mass lesion\"</b>",
+  "wrong": {
+   "A": "Coiling อย่างเดียวไม่เอาก้อน 50 mL ที่ดันเส้นกลางออก และคอกว้างของ MCA coil ยาก · จะถูกถ้าผู้ป่วยอายุ 75 ปีมี PComm aneurysm คอแคบ และ SAH ไม่มีก้อนเลือดในเนื้อสมอง",
+   "B": "การรอ 3 สัปดาห์ปล่อยให้ก้อนที่ดันเส้นกลางเสี่ยง herniation · ไม่มีสถานการณ์ใดที่ควรเลื่อนการเอาก้อน 50 mL ที่มี midline shift ออกไป 3 สัปดาห์ เพราะ mass effect ต้องแก้ทันที",
+   "C": "การไม่ปิด aneurysm เสี่ยงแตกซ้ำสูงและไม่แก้ mass effect · ไม่มีสถานการณ์ใดที่ aSAH ร่วมก้อนเลือดใหญ่ในผู้ป่วยที่ยังมีโอกาสฟื้นรักษาด้วย nimodipine อย่างเดียว เพราะทั้งแตกซ้ำและ herniation ถึงตายได้",
+   "E": "Flow diverter ต้องใช้ยาต้านเกล็ดเลือดสองตัว ซึ่งเสี่ยงเลือดออกในผู้ที่ต้องผ่าตัดเอาก้อน · จะถูกถ้าผู้ป่วยมี unruptured giant ICA aneurysm คอกว้างที่ cavernous segment โดยไม่มีเลือดออก"
+  },
+  "trap": "Coiling เป็นคำตอบของ aSAH หลายข้อจึงชวนเลือก · แต่<b>คอกว้าง + MCA + ก้อนเลือดใหญ่</b>ตรงคอลัมน์ clipping ทุกแถว และต้องเอาก้อนออกพร้อมกัน",
+  "summary": [
+   "MCA aneurysm คอกว้าง + ก้อนเลือดใหญ่ → clipping ร่วมเอาก้อนออก (สไลด์หน้า 65)",
+   "Clipping เหมาะ: wide-neck, anterior circulation, มี mass lesion, แพ้สารทึบรังสี",
+   "MCA bifurcation อยู่ใน Sylvian fissure เข้าถึงง่าย มักคอกว้างมีแขนงจากคอ",
+   "ผ่าตัดครั้งเดียว: ปิด aneurysm + เอาก้อน ± decompressive craniectomy",
+   "Flow diverter ต้อง dual antiplatelet → เลี่ยงใน ruptured aneurysm ที่ต้องผ่าตัด",
+   "ทำ CTA ก่อนผ่าตัด ICH ที่ติด Sylvian fissure เสมอ"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ D ความมั่นใจสูง — ตรงตารางสไลด์หน้า 65 · AHA/ASA aSAH 2023 แนะนำ clipping ร่วมเอาก้อนออกในผู้ป่วยที่มีก้อนเลือดในเนื้อสมองขนาดใหญ่ร่วม aneurysm แตก",
+  "mnemonic": "<b>‘คอกว้าง + ก้อนใหญ่ + MCA = clip + ดูดก้อน’</b>",
+  "guide": "Hoh BL, et al. 2023 Guideline for the Management of Patients With Aneurysmal Subarachnoid Hemorrhage: AHA/ASA. Stroke 2023;54:e314–e370; Molyneux AJ, et al. ISAT: neurosurgical clipping versus endovascular coiling in 2143 patients with ruptured intracranial aneurysms. Lancet 2005;366:809–817",
+  "variants": [
+   "ผู้ป่วยอายุ 50 ปีมี MCA aneurysm แตกคอแคบไม่มีก้อนเลือด → coiling หรือ clipping ได้ ตัดสินโดยทีม",
+   "ผู้ป่วย aSAH ร่วม ICH ใหญ่ที่สมองบวมมากขณะผ่าตัด → เอากระดูกออกร่วม (decompressive craniectomy)",
+   "ผู้ป่วย ACoA aneurysm แตกร่วมก้อนเลือดที่ gyrus rectus ขนาดใหญ่ → clipping ร่วมเอาก้อนออก"
+  ]
+ },
+ "147": {
+  "stem": "A 25-year-old woman with no hypertension has a sudden headache and vomiting. CT shows blood only within the lateral and third ventricles, with no parenchymal hematoma. What is the most appropriate next step?",
+  "opts": [
+   "Vascular imaging such as CTA or DSA",
+   "No further work-up, treat as a hypertensive bleed",
+   "Spinal MRI only, to search for a spinal AVM",
+   "Repeat plain CT in 3 months",
+   "Start lifelong antiepileptic drugs"
+  ],
+  "ans": 0,
+  "notes": "สไลด์หน้า 67 — ตัวพิมพ์: <b>Intraventricular Hemorrhage (IVH)</b> — <b>Primary</b>: very uncommon · Need vascular imaging study to search for AVM, aneurysm, moyamoya, tumor · <b>Secondary</b>: Complicates <b>40%</b> of primary ICH originating near ventricles<br>รูปในสไลด์หน้า 67: CT axial 2 ภาพ: บน = เลือดขาวในโพรง lateral ventricle ขวาอย่างเดียว (primary IVH) · ล่าง = ก้อนเลือดใหญ่ใน basal ganglia/thalamus ซ้ายแตกทะลุเข้า ventricle (secondary IVH)<br>ลายมือ/ไฮไลต์หน้า 67: ไฮไลต์ \"IVH\", \"Primary\", \"Need vascular imaging\", \"Secondary\", \"primary ICH originating near ventricles\" · ป้ายม่วงหลัง Primary: <b>\"ไม่มีสาเหตุ, bleed ใน ventricle อย่างเดียว\"</b> · หลัง Secondary: <b>\"ออกในเนื้อก่อนแล้วค่อยแตกไป ventricle\"</b> · <b>\"มักเป็น hypertensive hemorrhage (ไม่ต้อง work up ต่อ)\"</b><br>สัญลักษณ์คณะ: ไม่มีสัญลักษณ์ที่พิมพ์มากับสไลด์ · หน้าที่อ้างไม่มีดาววาดมือ",
+  "kimg": [
+   "l27_p67"
+  ],
+  "src": "L27 Cerebrovascular Disease · สไลด์หน้า 67 · ไม่มีสัญลักษณ์คณะ · ตัวพิมพ์ + ลายมือ + ไฮไลต์ + รูป",
+  "tags": [
+   "Neuro"
+  ],
+  "interp": "หญิงอายุน้อยมี<b>เลือดใน ventricle อย่างเดียว</b> ไม่มีก้อนในเนื้อสมอง → ถามขั้นต่อไป ต้องรู้สไลด์ <b>primary IVH: very uncommon · need vascular imaging</b> หา AVM, aneurysm, moyamoya, tumor",
+  "why": "สไลด์ Intraventricular Hemorrhage ระบุ <b>Primary: very uncommon · Need vascular imaging study to search for AVM, aneurysm, moyamoya, tumor</b> ป้ายม่วงอธิบายว่า primary คือ <b>ไม่มีสาเหตุ, bleed ใน ventricle อย่างเดียว</b> และภาพ CT บนเป็นเลือดใน lateral ventricle อย่างเดียว · ต่างจาก secondary IVH ที่ออกในเนื้อสมองก่อนแล้วแตกเข้า ventricle · primary IVH ในคนอายุน้อยที่ไม่มีความดันสูงจึงต้องหาสาเหตุทางหลอดเลือดเสมอ เช่น AVM ข้าง ventricle, choroidal หรือ distal PICA aneurysm, moyamoya ที่ collateral เปราะ และเนื้องอกใน ventricle · ทำ CTA ก่อนและ DSA เมื่อ CTA ไม่พบ ร่วม MRI หาเนื้องอกหรือ cavernoma · สไลด์หน้า 67 <b>\"Need vascular imaging study to search for AVM, aneurysm, moyamoya, tumor\"</b>",
+  "wrong": {
+   "B": "การไม่หาสาเหตุใน primary IVH ของคนอายุน้อยพลาดรอยโรคที่แตกซ้ำได้ · จะถูกถ้าชายสูงอายุความดันสูงมี thalamic ICH ที่แตกเข้า ventricle ซึ่งเป็น secondary IVH จาก hypertensive hemorrhage",
+   "C": "Spinal AVM เป็นสาเหตุของเลือดในสมองที่พบน้อยมาก · ไม่มีสถานการณ์ใดที่ MRI ไขสันหลังอย่างเดียวเป็นขั้นแรกของ primary IVH เพราะสาเหตุส่วนใหญ่อยู่ในสมองและต้องตรวจหลอดเลือดสมองก่อน",
+   "D": "CT ไม่ฉีดสีซ้ำไม่เห็นหลอดเลือดผิดปกติ และการรอนานเสี่ยงเลือดออกซ้ำ · ไม่มีสถานการณ์ใดที่ CT ซ้ำใน 3 เดือนแทนการตรวจหลอดเลือดใน primary IVH เพราะต้องรู้สาเหตุก่อนเลือดออกซ้ำ",
+   "E": "ยากันชักตลอดชีวิตไม่ได้รักษาสาเหตุและไม่มีข้อบ่งชี้ถ้าไม่ชัก · ไม่มีสถานการณ์ใดที่ primary IVH ที่ไม่ชักต้องได้ยากันชักตลอดชีวิต เพราะไม่ป้องกันเลือดออกซ้ำ"
+  },
+  "trap": "IVH ชวนคิดถึง ICH ที่แตกเข้า ventricle ซึ่งไม่ต้อง work up · แต่<b>เลือดใน ventricle อย่างเดียวในคนอายุน้อย</b>คือ primary IVH ที่พบน้อยและ<b>ต้องตรวจหลอดเลือดเสมอ</b>",
+  "summary": [
+   "Primary IVH = เลือดใน ventricle อย่างเดียว พบน้อย (สไลด์หน้า 67)",
+   "ต้องทำ vascular imaging หา AVM, aneurysm, moyamoya, tumor",
+   "CTA ก่อน → DSA เมื่อ CTA ไม่พบ · MRI หาเนื้องอกหรือ cavernoma",
+   "Secondary IVH: ออกในเนื้อก่อนแล้วแตกเข้า ventricle · 40% ของ ICH ใกล้ ventricle",
+   "Moyamoya ในผู้ใหญ่มักมาด้วยเลือดออก รวมถึง IVH",
+   "ประเมิน hydrocephalus ร่วมเสมอ → EVD เมื่อซึมลง"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ A ความมั่นใจสูง — ตรงตัวพิมพ์และป้ายม่วงสไลด์หน้า 67 · AHA/ASA ICH 2022 แนะนำ catheter angiography ใน primary IVH ที่ CTA ไม่พบสาเหตุ เพราะโอกาสพบรอยโรคสูง",
+  "mnemonic": "<b>‘เลือดใน ventricle ล้วน = หาหลอดเลือด (AVM–aneurysm–moyamoya–tumor)’</b>",
+  "guide": "Greenberg SM, et al. 2022 Guideline for the Management of Patients With Spontaneous ICH: AHA/ASA. Stroke 2022;53:e282–e361",
+  "variants": [
+   "หญิงอายุ 30 ปีมี IVH ล้วน DSA พบ collateral คล้ายกลุ่มควันและ ICA ปลายตีบสองข้าง → moyamoya",
+   "ชายอายุ 20 ปีมี IVH ล้วน MRI พบก้อนใน lateral ventricle ที่ enhance → เนื้องอกใน ventricle",
+   "ผู้ป่วย IVH ล้วนที่ CTA ปกติ → ทำ DSA ต่อเพราะ AVM เล็กหรือ distal aneurysm อาจถูกพลาด"
+  ]
+ },
+ "148": {
+  "stem": "A 68-year-old man with long-standing hypertension has a left thalamic hemorrhage that has ruptured into the lateral and third ventricles. How is the intraventricular blood classified, and is further vascular work-up routinely required?",
+  "opts": [
+   "Primary IVH needing angiography",
+   "Hemorrhage from a choroid plexus papilloma",
+   "Moyamoya disease rupture requiring DSA",
+   "Secondary IVH, no further work-up",
+   "Ruptured AVM until proven otherwise"
+  ],
+  "ans": 3,
+  "notes": "สไลด์หน้า 67 — ตัวพิมพ์: <b>Intraventricular Hemorrhage (IVH)</b> — <b>Primary</b>: very uncommon · Need vascular imaging study to search for AVM, aneurysm, moyamoya, tumor · <b>Secondary</b>: Complicates <b>40%</b> of primary ICH originating near ventricles<br>รูปในสไลด์หน้า 67: CT axial 2 ภาพ: บน = เลือดขาวในโพรง lateral ventricle ขวาอย่างเดียว (primary IVH) · ล่าง = ก้อนเลือดใหญ่ใน basal ganglia/thalamus ซ้ายแตกทะลุเข้า ventricle (secondary IVH)<br>ลายมือ/ไฮไลต์หน้า 67: ไฮไลต์ \"IVH\", \"Primary\", \"Need vascular imaging\", \"Secondary\", \"primary ICH originating near ventricles\" · ป้ายม่วงหลัง Primary: <b>\"ไม่มีสาเหตุ, bleed ใน ventricle อย่างเดียว\"</b> · หลัง Secondary: <b>\"ออกในเนื้อก่อนแล้วค่อยแตกไป ventricle\"</b> · <b>\"มักเป็น hypertensive hemorrhage (ไม่ต้อง work up ต่อ)\"</b><br>สัญลักษณ์คณะ: ไม่มีสัญลักษณ์ที่พิมพ์มากับสไลด์ · หน้าที่อ้างไม่มีดาววาดมือ",
+  "kimg": [
+   "l27_p67"
+  ],
+  "src": "L27 Cerebrovascular Disease · สไลด์หน้า 67 · ไม่มีสัญลักษณ์คณะ · ตัวพิมพ์ + ลายมือ + ไฮไลต์ + รูป",
+  "tags": [
+   "Neuro"
+  ],
+  "interp": "Thalamic ICH <b>แตกเข้า ventricle</b> ใน<b>ผู้ความดันสูงเรื้อรัง</b> → ถามประเภทและการตรวจต่อ ต้องรู้ป้ายม่วง: secondary = <b>ออกในเนื้อก่อนแล้วค่อยแตกไป ventricle</b> · <b>มักเป็น hypertensive (ไม่ต้อง work up ต่อ)</b>",
+  "why": "สไลด์ Intraventricular Hemorrhage ระบุ <b>Secondary: complicates 40% of primary ICH originating near ventricles</b> ป้ายม่วงเขียนว่า <b>ออกในเนื้อก่อนแล้วค่อยแตกไป ventricle</b> และ <b>มักเป็น hypertensive hemorrhage (ไม่ต้อง work up ต่อ)</b> ภาพ CT ล่างเป็นก้อนเลือดที่ basal ganglia และ thalamus ซ้ายแตกทะลุเข้า ventricle · thalamus และ caudate อยู่ชิด ventricle จึงแตกเข้าได้ง่าย · ผู้ป่วยสูงอายุความดันสูงที่ ICH ตำแหน่ง deep ตรงกับข้อมูลที่ angiography แทบไม่พบความผิดปกติ จึงไม่ต้องทำ DSA เป็นประจำ แต่ต้องเฝ้าระวัง hydrocephalus เพราะ IVH เป็นตัวทำนายผลแย่และอาจต้อง EVD · สไลด์หน้า 67 <b>\"Secondary: Complicates 40% of primary ICH originating near ventricles\"</b>",
+  "wrong": {
+   "A": "Primary IVH คือเลือดใน ventricle อย่างเดียวโดยไม่มีก้อนในเนื้อสมอง · จะถูกถ้าหญิงอายุ 25 ปีไม่มีความดันสูงมีเลือดใน lateral ventricle อย่างเดียวโดยไม่มีก้อนในเนื้อสมอง",
+   "B": "Choroid plexus papilloma เป็นเนื้องอกใน ventricle ที่พบในเด็กเป็นหลัก ไม่ใช่ thalamic ICH ในผู้ใหญ่ความดันสูง · จะถูกถ้าเด็กอายุ 1 ปีหัวโตเร็ว และ MRI พบก้อนรูปดอกกะหล่ำใน lateral ventricle ที่ enhance มากร่วมเลือดออก",
+   "C": "Moyamoya เลือดออกในผู้ใหญ่อายุน้อยถึงกลางคนจาก collateral เปราะ ไม่ใช่ภาพของผู้สูงอายุความดันสูง · จะถูกถ้าหญิงอายุ 35 ปีมี IVH และ DSA พบ ICA ปลายตีบสองข้างร่วม collateral รูปกลุ่มควัน",
+   "E": "AVM ต้องนึกถึงในคนอายุน้อยหรือ lobar ICH ไม่ใช่ thalamic ICH ในผู้สูงอายุความดันสูง · จะถูกถ้าชายอายุ 22 ปีความดันปกติมี ICH ติด ventricle และ CTA พบ nidus กับ draining vein ขยาย"
+  },
+  "trap": "คำว่า IVH ชวนนึกถึงหน้าที่บอกให้<b>หาหลอดเลือด</b> · แต่นั่นคือ primary IVH ส่วนกรณีนี้<b>ก้อนในเนื้อแตกเข้า ventricle ในผู้สูงอายุความดันสูง</b> = secondary ไม่ต้อง work up ต่อ",
+  "summary": [
+   "Secondary IVH = ก้อนในเนื้อแตกเข้า ventricle · 40% ของ ICH ใกล้ ventricle (สไลด์หน้า 67)",
+   "ป้ายม่วง: มักเป็น hypertensive hemorrhage ไม่ต้อง work up ต่อ",
+   "ตำแหน่งที่แตกเข้าบ่อย: thalamus, caudate, putamen ขนาดใหญ่",
+   "IVH เพิ่มความเสี่ยง hydrocephalus และตาย · นับใน ICH score",
+   "Primary IVH (เลือดใน ventricle ล้วน) → ต้องตรวจหลอดเลือด",
+   "ข้อยกเว้น: คนอายุน้อย ความดันปกติ หรือภาพไม่เข้ากัน → ยังควรทำ CTA"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ D ความมั่นใจสูง — ตรงป้ายม่วงสไลด์หน้า 67 · แนวทางปัจจุบันยังทำ CTA ระยะแรกได้ในหลายราย แต่ DSA ไม่จำเป็นในผู้สูงอายุความดันสูงที่ ICH ตำแหน่ง deep",
+  "mnemonic": "<b>‘เนื้อก่อน แล้วค่อย ventricle = secondary = ความดัน’</b>",
+  "guide": "Greenberg SM, et al. 2022 Guideline for the Management of Patients With Spontaneous ICH: AHA/ASA. Stroke 2022;53:e282–e361",
+  "variants": [
+   "ผู้ป่วย caudate ICH แตกเข้า ventricle ร่วม temporal horn ขยายและซึมลง → EVD",
+   "ผู้ป่วยอายุ 35 ปีความดันปกติมี caudate ICH แตกเข้า ventricle → ยังควรทำ CTA หาสาเหตุ",
+   "ผู้ป่วย thalamic ICH ที่มีเลือดเต็ม fourth ventricle → ICH score เพิ่มและเสี่ยง hydrocephalus สูง"
+  ]
+ },
+ "149": {
+  "stem": "A 64-year-old man with a thalamic hemorrhage and extensive intraventricular blood becomes increasingly drowsy on day 1. CT shows enlarged lateral ventricles with periventricular lucency. What is the most appropriate treatment?",
+  "opts": [
+   "External ventricular drain",
+   "Lumbar puncture to drain CSF",
+   "Immediate ventriculoperitoneal shunt",
+   "Mannitol and observation only",
+   "Acetazolamide to reduce CSF production"
+  ],
+  "ans": 0,
+  "notes": "สไลด์หน้า 68 — ตัวพิมพ์: <b>Treatment of IVH</b> — External ventricular drainage · Instilling fibrinolytics (urokinase/tPA) · Long-term CSF shunting for hydrocephalus<br>ลายมือ/ไฮไลต์หน้า 68: ไฮไลต์ทุกบรรทัด · ลายมือหลัง External ventricular drainage: <b>\"เจาะระบายน้ำ\"</b><br>สัญลักษณ์คณะ: ไม่มีสัญลักษณ์ที่พิมพ์มากับสไลด์ · หน้าที่อ้างไม่มีดาววาดมือ",
+  "kimg": [
+   "l27_p68"
+  ],
+  "src": "L27 Cerebrovascular Disease · สไลด์หน้า 68 · ไม่มีสัญลักษณ์คณะ · ตัวพิมพ์ + ลายมือ + ไฮไลต์",
+  "tags": [
+   "Neuro"
+  ],
+  "interp": "IVH มาก + <b>ventricle โต periventricular lucency</b> + ซึมลง (acute hydrocephalus) → ถามการรักษา ต้องรู้สไลด์ treatment of IVH ข้อแรก <b>external ventricular drainage</b> (ลายมือ: เจาะระบายน้ำ)",
+  "why": "สไลด์ Treatment of IVH เรียงการรักษา: <b>External ventricular drainage</b> ซึ่งลายมือเขียนว่า <b>เจาะระบายน้ำ</b> · instilling fibrinolytics (urokinase/tPA) · long-term CSF shunting for hydrocephalus · เลือดใน third และ fourth ventricle อุดทางเดิน CSF ทำให้ ventricle โตเฉียบพลัน (periventricular lucency คือ CSF ซึมออกนอก ventricle) และ ICP สูงจนซึมลง · EVD ใส่ผ่านรูเจาะกะโหลกเข้า lateral ventricle ระบาย CSF และเลือด ลด ICP ได้ทันทีและวัด ICP ได้ · AHA 2022 แนะนำ EVD ใน IVH ร่วม hydrocephalus ที่ทำให้ระดับความรู้สึกตัวลด · ห้ามเจาะหลังใน obstructive hydrocephalus · shunt ถาวรยังไม่ใช้ในระยะเฉียบพลันเพราะเลือดอุดสายได้ · สไลด์หน้า 68 <b>\"External ventricular drainage\"</b>",
+  "wrong": {
+   "B": "เจาะหลังใน obstructive hydrocephalus จากเลือดอุด ventricle เสี่ยง herniation และระบายไม่ได้เพราะทางเดินอุดเหนือจุดเจาะ · ไม่มีสถานการณ์ใดที่เจาะหลังแก้ acute obstructive hydrocephalus จาก IVH เพราะเป็นข้อห้ามชัดเจน",
+   "C": "VP shunt ในระยะเฉียบพลันจะถูกเลือดและโปรตีนอุด และติดเชื้อง่าย · จะถูกถ้าผู้ป่วยหลัง IVH หลายสัปดาห์ที่ CSF ใสแล้วแต่ยังพึ่ง EVD และ ventricle โตทุกครั้งที่ปิดสาย",
+   "D": "Mannitol ลด ICP ชั่วคราวแต่ไม่แก้การอุดทางเดิน CSF · ไม่มีสถานการณ์ใดที่ mannitol อย่างเดียวพอสำหรับ acute obstructive hydrocephalus ที่ซึมลง เพราะต้องระบาย CSF ที่ค้างอยู่",
+   "E": "Acetazolamide ลดการสร้าง CSF เพียงเล็กน้อยและช้า ไม่ทันภาวะเฉียบพลัน · จะถูกถ้าหญิงอ้วนมี idiopathic intracranial hypertension ปวดหัวเรื้อรังและขั้วประสาทตาบวม โดยไม่มีก้อนหรือ ventricle โต"
+  },
+  "trap": "Hydrocephalus ชวนนึกถึง<b>shunt</b>หรือ<b>เจาะหลัง</b> · แต่ระยะเฉียบพลันที่เลือดอุด ventricle ต้องระบายจากด้านบนด้วย <b>EVD</b> ส่วน shunt ใช้เมื่อพ้นระยะแล้วยังพึ่งการระบาย",
+  "summary": [
+   "IVH + acute hydrocephalus + ซึมลง → EVD (สไลด์หน้า 68 · ลายมือ: เจาะระบายน้ำ)",
+   "Periventricular lucency = CSF ซึมออกจาก ventricle ที่ความดันสูง",
+   "EVD: ลด ICP ทันที + วัด ICP + ระบายเลือด",
+   "ห้ามเจาะหลังใน obstructive hydrocephalus",
+   "Intraventricular tPA ผ่าน EVD เร่งล้างเลือด (CLEAR III: ลดตาย ผลการทำงานไม่ดีขึ้นชัด)",
+   "ยังพึ่ง EVD หลายสัปดาห์ → VP shunt แทน EVD ถาวร"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ A ความมั่นใจสูง — ตรงสไลด์หน้า 68 และ AHA/ASA ICH 2022 ที่แนะนำ EVD ใน IVH ร่วม hydrocephalus ที่ทำให้ซึมลง เพื่อลดการตาย · ต้องระวังติดเชื้อและเลือดออกตามแนวสาย",
+  "mnemonic": "<b>‘เลือดอุด ventricle + ซึม = EVD ทันที’</b>",
+  "guide": "Greenberg SM, et al. 2022 Guideline for the Management of Patients With Spontaneous ICH: AHA/ASA. Stroke 2022;53:e282–e361; Hanley DF, et al. Thrombolytic removal of intraventricular haemorrhage (CLEAR III). Lancet 2017;389:603–611",
+  "variants": [
+   "ผู้ป่วยที่ใส่ EVD แล้วสายอุดด้วยลิ่มเลือด → ล้างสายหรือพิจารณา tPA ทาง EVD",
+   "ผู้ป่วย EVD วันที่ 7 มีไข้และ CSF เม็ดเลือดขาวสูง → ventriculitis ต้องเพาะเชื้อและให้ยาปฏิชีวนะ",
+   "ผู้ป่วย IVH เล็กน้อยไม่มี ventricle โตและรู้ตัวดี → ไม่ต้องใส่ EVD เฝ้าระวัง"
+  ]
+ },
+ "150": {
+  "stem": "Two months after an intraventricular hemorrhage, a 58-year-old woman still develops enlarged ventricles and drowsiness whenever her external ventricular drain is clamped. The CSF is now clear and sterile. What is the most appropriate management?",
+  "opts": [
+   "Remove the drain and observe",
+   "Keep the external drain indefinitely",
+   "Ventriculoperitoneal shunt",
+   "Intraventricular tPA to restore CSF absorption now",
+   "Repeated lumbar punctures every week"
+  ],
+  "ans": 2,
+  "notes": "สไลด์หน้า 68 — ตัวพิมพ์: <b>Treatment of IVH</b> — External ventricular drainage · Instilling fibrinolytics (urokinase/tPA) · Long-term CSF shunting for hydrocephalus<br>ลายมือ/ไฮไลต์หน้า 68: ไฮไลต์ทุกบรรทัด · ลายมือหลัง External ventricular drainage: <b>\"เจาะระบายน้ำ\"</b><br>สัญลักษณ์คณะ: ไม่มีสัญลักษณ์ที่พิมพ์มากับสไลด์ · หน้าที่อ้างไม่มีดาววาดมือ",
+  "kimg": [
+   "l27_p68"
+  ],
+  "src": "L27 Cerebrovascular Disease · สไลด์หน้า 68 · ไม่มีสัญลักษณ์คณะ · ตัวพิมพ์ + ลายมือ + ไฮไลต์",
+  "tags": [
+   "Neuro"
+  ],
+  "interp": "หลัง IVH <b>2 เดือน</b> ยังพึ่ง EVD (ปิดสายแล้ว ventricle โตและซึม) CSF ใสไม่ติดเชื้อ → ถามการจัดการ ต้องรู้สไลด์ <b>long-term CSF shunting for hydrocephalus</b> → <b>VP shunt</b>",
+  "why": "สไลด์ Treatment of IVH มีลำดับสามข้อ: external ventricular drainage · <b>instilling fibrinolytics (urokinase/tPA)</b> · <b>long-term CSF shunting for hydrocephalus</b> · หลัง IVH เลือดและโปรตีนทำให้ arachnoid granulations อักเสบและเป็นพังผืด การดูดซึม CSF จึงเสียถาวรในบางราย เกิด communicating hydrocephalus ระยะยาว · การพึ่ง EVD (ปิดสายแล้วทรุด) หลายสัปดาห์คือข้อบ่งชี้ของ <b>ventriculoperitoneal shunt</b> โดยรอให้ CSF ใส โปรตีนลดลง และไม่มีการติดเชื้อก่อน ซึ่งตรงกับรายนี้ · EVD ที่คาไว้นานเสี่ยง ventriculitis สูงขึ้นทุกวัน · ส่วน tPA ทาง ventricle ใช้ระยะแรกเพื่อเร่งล้างลิ่มเลือด CLEAR III ลดการตายแต่ไม่เพิ่มผลการทำงานดีชัดเจน · สไลด์หน้า 68 <b>\"Long-term CSF shunting for hydrocephalus\"</b>",
+  "wrong": {
+   "A": "การถอดสายในผู้ที่ทรุดทุกครั้งที่ปิดสายจะทำให้ hydrocephalus กลับมาและ ICP สูง · จะถูกถ้าผู้ป่วยหลัง IVH ที่ปิดสาย EVD 48 ชม.แล้ว ventricle ไม่โตและอาการคงที่ ซึ่งถอด EVD ได้",
+   "B": "EVD คาไว้นานเสี่ยง ventriculitis เพิ่มขึ้นทุกวันและผู้ป่วยต้องนอนติดเตียง · ไม่มีสถานการณ์ใดที่ EVD ใช้ระยะยาวแทน shunt ในผู้ที่พึ่งการระบายถาวร เพราะเป็นอุปกรณ์ชั่วคราวที่เปิดสู่ภายนอก",
+   "D": "tPA ทาง ventricle ใช้ระยะแรกเพื่อเร่งล้างลิ่มเลือด ไม่ได้ซ่อม arachnoid granulations ที่เป็นพังผืดแล้ว · จะถูกถ้าผู้ป่วยมี IVH เต็ม third และ fourth ventricle ในวันแรกที่ใส่ EVD และเลือดอุดสายระบาย",
+   "E": "การเจาะหลังซ้ำทุกสัปดาห์ไม่สะดวก เสี่ยงติดเชื้อ และไม่แก้การดูดซึมที่เสียถาวร · จะถูกถ้าทารกคลอดก่อนกำหนดมี post-hemorrhagic communicating hydrocephalus ที่ยังตัวเล็กเกินจะใส่ shunt และใช้เจาะหลังชั่วคราว"
+  },
+  "trap": "tPA ทาง ventricle อยู่ในสไลด์เดียวกันจึงชวนเลือก · แต่เป็นการรักษา<b>ระยะแรก</b> เมื่อผ่านไป 2 เดือนและยัง<b>พึ่ง EVD</b> คือ hydrocephalus ถาวรที่ต้อง <b>VP shunt</b>",
+  "summary": [
+   "หลัง IVH ยังพึ่ง EVD หลายสัปดาห์ → VP shunt (long-term CSF shunting · สไลด์หน้า 68)",
+   "กลไก: เลือดและโปรตีนทำให้ arachnoid granulations อักเสบเป็นพังผืด → communicating hydrocephalus",
+   "ใส่ shunt เมื่อ CSF ใส โปรตีนลดลง ไม่มีการติดเชื้อ",
+   "ทดสอบด้วยการปิดสาย EVD: ทรุดหรือ ventricle โต = ยังพึ่ง",
+   "EVD ที่คาไว้นานเสี่ยง ventriculitis เพิ่มขึ้นทุกวัน",
+   "Intraventricular tPA ใช้ระยะแรก · CLEAR III ลดตายแต่ผลการทำงานไม่ดีขึ้นชัด"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ C ความมั่นใจสูง — ตรงข้อสุดท้ายของสไลด์หน้า 68 · ภาวะแทรกซ้อนของ shunt เช่น อุดตันและติดเชื้อพบได้ตลอดชีวิต จึงต้องสอนผู้ป่วยและญาติให้รู้อาการเตือน",
+  "mnemonic": "<b>‘ปิดสายแล้วทรุด = ต้อง shunt ถาวร’</b>",
+  "guide": "Greenberg SM, et al. 2022 Guideline for the Management of Patients With Spontaneous ICH: AHA/ASA. Stroke 2022;53:e282–e361; Hanley DF, et al. Thrombolytic removal of intraventricular haemorrhage (CLEAR III). Lancet 2017;389:603–611",
+  "variants": [
+   "ผู้ป่วยมี VP shunt หลัง IVH แล้วปวดหัว อาเจียน ซึมลง → shunt อุดตัน",
+   "ผู้ป่วยมี VP shunt แล้วมีไข้และปวดท้อง → shunt infection หรือ CSF pseudocyst ในช่องท้อง",
+   "ผู้ป่วยหลัง aSAH ที่ยังพึ่ง EVD หลายสัปดาห์ → VP shunt เช่นเดียวกัน",
+   "ผู้ป่วยที่ CSF ยังขุ่นโปรตีนสูงแต่พึ่ง EVD → รอให้ CSF ใสก่อนใส่ shunt"
+  ]
+ }
+}
