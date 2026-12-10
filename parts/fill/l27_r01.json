@@ -1,0 +1,442 @@
+{
+ "1": {
+  "stem": "A 50-year-old woman develops a sudden, severe headache and vomits twice. Non-contrast CT shows hyperdense blood filling the basal cisterns and cortical sulci, with no hematoma within the brain parenchyma. How should this hemorrhage be classified?",
+  "opts": [
+   "Intracerebral hemorrhage confined to the deep gray nuclei",
+   "Primary intraventricular hemorrhage without parenchymal blood",
+   "Subarachnoid hemorrhage outside the brain parenchyma",
+   "Hemorrhagic transformation of a recent cerebral infarct",
+   "Acute subdural hematoma along the cerebral convexity"
+  ],
+  "ans": 2,
+  "notes": "สไลด์หน้า 2 — ตัวพิมพ์: <b>Cerebrovascular Disease</b> · Ischemic Stroke · Hemorrhagic Stroke<br>ลายมือ/ไฮไลต์หน้า 2: ไฮไลต์เหลือง \"Ischemic\" และ \"Hemorrhagic\" · ลายมือม่วงเหนือ Ischemic: <b>\"(majority)\"</b><br>สไลด์หน้า 3 — ตัวพิมพ์: <b>Hemorrhagic Stroke</b> · Intracerebral Hemorrhage (ICH) · Subarachnoid Hemorrhage (SAH) · Intraventricular Hemorrhage (IVH)<br>ลายมือ/ไฮไลต์หน้า 3: ไฮไลต์เหลือง \"Hemorrhagic\", \"Intracerebral\", \"Subarachnoid\", \"Intraventricular\" · ลายมือน้ำเงินหลัง ICH: <b>\"เลือดออกในเนื้อสมอง\"</b> · วงเล็บปีกกาครอบ SAH + IVH: <b>\"เลือดออกนอกเนื้อสมอง\"</b> · ใต้รายการ: <b>\"*ใน trauma → epidural, subdural, cerebral contusion\"</b><br>สัญลักษณ์คณะ: ไม่มีสัญลักษณ์ที่พิมพ์มากับสไลด์ · หน้าที่อ้างไม่มีดาววาดมือ",
+  "kimg": [
+   "l27_p2",
+   "l27_p3"
+  ],
+  "src": "L27 Cerebrovascular Disease · สไลด์หน้า 2, 3 · ไม่มีสัญลักษณ์คณะ · ตัวพิมพ์ + ลายมือ + ไฮไลต์",
+  "tags": [
+   "Neuro"
+  ],
+  "interp": "หญิงปวดหัวรุนแรงเฉียบพลัน CT มีเลือด<b>ตาม basal cisterns และร่อง sulci</b> แต่เนื้อสมองไม่มีก้อน → ถามชนิด hemorrhagic stroke ต้องแยกตาม<b>ตำแหน่งเลือด</b>: ในเนื้อสมอง (ICH) กับนอกเนื้อสมอง (SAH, IVH)",
+  "why": "Hemorrhagic stroke แบ่งตาม<b>ตำแหน่งของเลือด</b> 3 แบบ: <b>ICH</b> = ก้อนเลือดในเนื้อสมอง · <b>SAH</b> = เลือดใน subarachnoid space คือ cistern ฐานสมอง Sylvian fissure และร่อง sulci ที่มี CSF · <b>IVH</b> = เลือดในโพรง ventricle · CT รายนี้เห็นเลือดขาวกระจาย<b>ตาม basal cisterns และ sulci</b> (มักเป็นรูปดาวที่ฐานสมอง) โดยไม่มีก้อนในเนื้อ จึงเป็น <b>SAH = เลือดออกนอกเนื้อสมอง</b> · อาการปวดหัวรุนแรงที่สุดแบบทันทีร่วมอาเจียนเข้ากับ SAH ซึ่งสาเหตุที่พบบ่อยที่สุดคือ aneurysm แตก จึงต้องทำ vascular study ต่อ · จุดที่ต้องถามเสมอคือประวัติ trauma เพราะเลือดแบบเดียวกันหลังอุบัติเหตุเป็น traumatic SAH ซึ่งไม่นับเป็น stroke · สไลด์หน้า 3 ลายมือ <b>\"เลือดออกนอกเนื้อสมอง\"</b>",
+  "wrong": {
+   "A": "ICH ที่ deep nuclei จะเห็นเป็นก้อนเลือดขาวในเนื้อ basal ganglia หรือ thalamus ไม่ใช่เลือดตาม cistern · จะถูกถ้าชายสูงอายุมี HT แล้ว CT เป็นก้อนเลือดกลมใน putamen โดยไม่มีเลือดใน subarachnoid space",
+   "B": "Primary IVH คือเลือดอยู่ในโพรง ventricle อย่างเดียว ไม่กระจายตาม sulci หรือ basal cistern · จะถูกถ้าหญิงอายุน้อยปวดหัวเฉียบพลันแล้ว CT พบเลือดเติม lateral ventricle โดยเนื้อสมองและ cistern ไม่มีเลือดเลย",
+   "D": "Hemorrhagic transformation จะเห็นพื้นดำของ infarct ตาม territory หลอดเลือดก่อน แล้วมีเลือดอยู่ภายในบริเวณนั้น · จะถูกถ้าผู้ป่วย MCA infarct ได้ยาละลายลิ่มเลือดแล้วซึมลง CT มีเลือดขาวอยู่ในพื้นที่ hypodense ของ infarct",
+   "E": "Acute SDH เป็นเลือดรูปจันทร์เสี้ยวใต้ dura คลุมผิวสมอง มักตามหลัง trauma และไม่ได้เข้าไปอยู่ใน cistern หรือร่อง sulci · จะถูกถ้าผู้สูงอายุล้มหัวฟาดพื้นแล้ว CT มีเลือด hyperdense รูปจันทร์เสี้ยวคลุม convexity ข้ามรอยต่อกะโหลก"
+  },
+  "trap": "คนมักคิดว่า stroke ที่มีเลือดต้องเป็น ICH เสมอ หรือสับสนกับ SDH เพราะเลือดอยู่ใกล้ผิวสมองเหมือนกัน · ให้ดูตำแหน่ง: เลือดตาม <b>cistern และ sulci</b> ซึ่งเป็นช่องที่มี CSF = SAH · รูปจันทร์เสี้ยวคลุมผิว = SDH · ก้อนในเนื้อ = ICH",
+  "summary": [
+   "เลือดตาม basal cistern + sulci โดยไม่มีก้อนในเนื้อสมอง = SAH = เลือดออกนอกเนื้อสมอง",
+   "Hemorrhagic stroke 3 ชนิดตามตำแหน่ง: ICH ในเนื้อสมอง · SAH ใน subarachnoid space · IVH ในโพรง ventricle (ลายมือหน้า 3)",
+   "Cerebrovascular disease ส่วนใหญ่เป็น ischemic stroke (ลายมือหน้า 2 \"majority\") · hemorrhagic เป็นส่วนน้อยแต่รุนแรงกว่า",
+   "SAH ที่ไม่มี trauma สาเหตุอันดับ 1 = ruptured aneurysm → CTA/DSA ต่อ",
+   "ใน trauma เลือดในกะโหลกเป็น epidural, subdural, cerebral contusion (ลายมือหน้า 3) — อยู่บท head injury ไม่ใช่ stroke",
+   "CT: SAH เห็นขาวรูปดาวที่ basal cistern · ICH เป็นก้อนในเนื้อ · SDH รูปจันทร์เสี้ยว"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ C ความมั่นใจสูง — เลือดตาม cistern และ sulci คือนิยามของ SAH ตรงกับการแบ่งในสไลด์หน้า 3 และ AHA/ASA aSAH 2023 · ในทางปฏิบัติต้องถามประวัติ trauma ก่อนเพื่อแยก traumatic SAH แล้วจึง work up aneurysm ด้วย CTA",
+  "mnemonic": "<b>‘ใน = ICH · นอก = SAH/IVH’ — ถามตัวเองว่าเลือดอยู่ในเนื้อสมอง หรืออยู่ในช่องที่มีน้ำ CSF</b>",
+  "guide": "Hoh BL, et al. 2023 Guideline for the Management of Patients With Aneurysmal Subarachnoid Hemorrhage (AHA/ASA). Stroke 2023;54:e314–e370; Greenberg MS. Handbook of Neurosurgery, 10th ed. Thieme 2023",
+  "variants": [
+   "ชาย 60 ปี HT อ่อนแรงซีกซ้ายเฉียบพลัน CT ก้อนเลือดใน right putamen → ICH (เลือดในเนื้อสมอง)",
+   "หญิง 30 ปี ปวดหัวเฉียบพลัน CT มีเลือดในโพรง ventricle อย่างเดียว ไม่มีก้อนในเนื้อ → primary IVH ต้องหา AVM/aneurysm",
+   "ชาย 75 ปี ล้มหัวฟาดพื้นเมื่อ 2 ชม. CT มีเลือดตาม sulci ข้างที่กระแทกร่วม contusion → traumatic SAH ไม่จัดเป็น stroke"
+  ]
+ },
+ "2": {
+  "stem": "A 72-year-old man taking no medications slipped on a wet floor and struck his head. He is drowsy. CT shows a crescent-shaped hyperdense collection along the left convexity that crosses suture lines. How is this hemorrhage best classified?",
+  "opts": [
+   "Spontaneous intracerebral hemorrhage",
+   "Aneurysmal subarachnoid hemorrhage",
+   "Secondary intraventricular hemorrhage",
+   "Hemorrhagic transformation of an infarct",
+   "Traumatic subdural hematoma"
+  ],
+  "ans": 4,
+  "notes": "สไลด์หน้า 2 — ตัวพิมพ์: <b>Cerebrovascular Disease</b> · Ischemic Stroke · Hemorrhagic Stroke<br>ลายมือ/ไฮไลต์หน้า 2: ไฮไลต์เหลือง \"Ischemic\" และ \"Hemorrhagic\" · ลายมือม่วงเหนือ Ischemic: <b>\"(majority)\"</b><br>สไลด์หน้า 3 — ตัวพิมพ์: <b>Hemorrhagic Stroke</b> · Intracerebral Hemorrhage (ICH) · Subarachnoid Hemorrhage (SAH) · Intraventricular Hemorrhage (IVH)<br>ลายมือ/ไฮไลต์หน้า 3: ไฮไลต์เหลือง \"Hemorrhagic\", \"Intracerebral\", \"Subarachnoid\", \"Intraventricular\" · ลายมือน้ำเงินหลัง ICH: <b>\"เลือดออกในเนื้อสมอง\"</b> · วงเล็บปีกกาครอบ SAH + IVH: <b>\"เลือดออกนอกเนื้อสมอง\"</b> · ใต้รายการ: <b>\"*ใน trauma → epidural, subdural, cerebral contusion\"</b><br>สัญลักษณ์คณะ: ไม่มีสัญลักษณ์ที่พิมพ์มากับสไลด์ · หน้าที่อ้างไม่มีดาววาดมือ",
+  "kimg": [
+   "l27_p2",
+   "l27_p3"
+  ],
+  "src": "L27 Cerebrovascular Disease · สไลด์หน้า 2, 3 · ไม่มีสัญลักษณ์คณะ · ตัวพิมพ์ + ลายมือ + ไฮไลต์",
+  "tags": [
+   "Neuro"
+  ],
+  "interp": "ชายสูงอายุ<b>ลื่นล้มหัวฟาดพื้น</b> ซึม CT เลือด<b>รูปจันทร์เสี้ยวคลุมผิวสมองข้ามรอยต่อกะโหลก</b> → ถามว่าจัดเลือดนี้เป็นอะไร ต้องแยก<b>เลือดจาก trauma</b> ออกจาก hemorrhagic stroke ชนิด spontaneous",
+  "why": "บท Cerebrovascular disease หมายถึงเลือดออก<b>แบบ spontaneous (non-traumatic)</b> 3 ชนิด คือ ICH, SAH, IVH · ถ้ามีกลไก<b>บาดเจ็บที่ศีรษะ</b> เลือดในกะโหลกที่พบจะเป็นกลุ่ม trauma ได้แก่ <b>epidural, subdural, cerebral contusion</b> · ภาพ<b>รูปจันทร์เสี้ยว (crescent) คลุม convexity และข้าม suture</b> เป็นลักษณะของ <b>subdural hematoma</b> ซึ่งเกิดจาก bridging vein ฉีกขาด พบบ่อยในผู้สูงอายุที่สมองฝ่อ ส่วน epidural จะเป็นรูปเลนส์ไม่ข้าม suture · จุดที่ต้องระวังคือบางรายวูบหมดสติจาก ICH ก่อนแล้วจึงล้ม จึงต้องซักจากพยานว่าล้มก่อนหรือมีอาการก่อน ซึ่งสำคัญทั้งการรักษาและการเขียนใบประกัน · สไลด์หน้า 3 ลายมือ <b>\"*ใน trauma → epidural, subdural, cerebral contusion\"</b>",
+  "wrong": {
+   "A": "ICH แบบ spontaneous เป็นก้อนเลือดในเนื้อสมองโดยไม่มีกลไกบาดเจ็บ ไม่ใช่เลือดรูปจันทร์เสี้ยวใต้ dura · จะถูกถ้าชายสูงอายุมี HT นั่งดูทีวีแล้วอ่อนแรงซีกเดียวทันที CT มีก้อนเลือดใน putamen ไม่มีประวัติล้ม",
+   "B": "Aneurysmal SAH เห็นเลือดตาม basal cistern และ Sylvian fissure มักมาด้วย thunderclap headache ไม่ใช่เลือดรูปจันทร์เสี้ยวหลังล้ม · จะถูกถ้าหญิงวัยกลางคนปวดหัวรุนแรงทันทีขณะออกกำลังกายแล้ว CT มีเลือดรูปดาวที่ฐานสมอง",
+   "C": "Secondary IVH คือก้อน ICH ในเนื้อสมองที่อยู่ใกล้ ventricle แล้วแตกเข้าโพรง ventricle ไม่ใช่เลือดคลุมผิวสมอง · จะถูกถ้าผู้ป่วย HT มีก้อนเลือดที่ thalamus แล้ว CT ซ้ำเห็นเลือดทะลักเข้า lateral และ third ventricle",
+   "D": "Hemorrhagic transformation เกิดในเนื้อสมองที่ขาดเลือดอยู่แล้ว เห็นพื้นดำตาม territory หลอดเลือดและมีเลือดในนั้น · จะถูกถ้าผู้ป่วย AF มี large MCA infarct ได้ anticoagulant แล้วซึมลง CT มีเลือดขาวตาม gyrus ในบริเวณ infarct"
+  },
+  "trap": "ผู้ป่วยสูงอายุซึมพร้อมเลือดในกะโหลกชวนให้ตอบว่าเป็น stroke ทันที · ให้ดู<b>กลไก</b>ก่อน: ลื่นล้มหัวกระแทก + เลือดรูปจันทร์เสี้ยวข้าม suture = SDH จาก trauma ซึ่ง<b>ไม่นับเป็น hemorrhagic stroke</b> แม้อาการจะคล้าย",
+  "summary": [
+   "มีกลไกบาดเจ็บศีรษะ + เลือดรูปจันทร์เสี้ยวคลุมผิวสมองข้าม suture = subdural hematoma จาก trauma",
+   "บท stroke = spontaneous ICH, SAH, IVH · trauma ได้ epidural, subdural, contusion (ลายมือหน้า 3)",
+   "SDH: bridging vein ฉีก · ผู้สูงอายุ/สมองฝ่อ/กินยาต้านลิ่มเลือดเสี่ยง · EDH: รูปเลนส์ ไม่ข้าม suture มักมี middle meningeal artery ฉีก",
+   "ต้องซักจากญาติ/พยานว่าล้มก่อนหรือมีอาการก่อน เพราะ ICH อาจทำให้วูบล้ม (ลายมือหน้า 9)",
+   "ICH แท้เป็นก้อนในเนื้อ · SAH แท้อยู่ตาม cistern · IVH อยู่ในโพรง ventricle"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ E ความมั่นใจสูง — รูปร่างจันทร์เสี้ยวข้าม suture หลังล้มคือ SDH ตามตำรามาตรฐาน และลายมือสไลด์หน้า 3 แยกเลือดจาก trauma ออกจาก hemorrhagic stroke ไว้ชัดเจน · ในเคสจริงถ้าประวัติไม่ชัดควรตรวจหาว่ามีโรคที่ทำให้วูบล้มร่วมด้วย",
+  "mnemonic": "<b>‘ล้มก่อน = trauma (EDH/SDH/contusion) · วูบก่อน = stroke (ICH/SAH/IVH)’</b>",
+  "guide": "Greenberg MS. Handbook of Neurosurgery, 10th ed. Thieme 2023 — Head trauma / Intracerebral hemorrhage; Greenberg SM, et al. 2022 AHA/ASA Guideline for Spontaneous ICH. Stroke 2022;53:e282–e361",
+  "variants": [
+   "ชายหนุ่มถูกตีศีรษะด้านขมับ หมดสติช่วงสั้นแล้วตื่นดี ต่อมาซึมลง CT เลือดรูปเลนส์ไม่ข้าม suture → epidural hematoma",
+   "ชาย 68 ปี HT อ่อนแรงซีกขวาทันทีขณะกินข้าวแล้วล้มลง CT ก้อนเลือดใน left putamen → spontaneous ICH ที่ทำให้ล้ม",
+   "นักฟุตบอลศีรษะกระแทกพื้น CT มีจุดเลือดในเนื้อ frontal และ temporal ปลาย ๆ ด้านตรงข้ามจุดกระแทก → cerebral contusion"
+  ]
+ },
+ "3": {
+  "stem": "A 66-year-old man with sudden right hemiparesis is one of 100 consecutive adults admitted with acute stroke to a regional stroke unit this year. Based on population data, about how many of these 100 patients would be expected to have intracerebral hemorrhage?",
+  "opts": [
+   "Fewer than 2 patients",
+   "About 10 to 15 patients",
+   "Roughly 25 to 35 patients",
+   "Around 40 to 50 patients",
+   "About 75 to 80 patients"
+  ],
+  "ans": 1,
+  "notes": "สไลด์หน้า 4 — ตัวพิมพ์: <b>Hemorrhagic Stroke</b> — ตารางสัดส่วน stroke แต่ละชนิด (Study · Year · n · Ischemic stroke % · ICH % · SAH %): Micheal Reese Stroke Registry 1983 n 472 → 78 / <b>14</b> / 8 · South Alabama 1984 n 160 → 85 / <b>8</b> / 6 · Stroke Data Bank 1988 n 1,805 → 71 / <b>13</b> / 13 · Oxfordshire Community Stroke Project 1990 n 675 → 81 / <b>10</b> / 5 · Community Hospital Stroke Program 1990 n 4,129 → 60 / <b>5</b> / 2 (ตัวเลขคอลัมน์ ICH เป็นตัวแดง) · Caplan LR. Caplan's stroke: a clinical approach. 3rd ed. 2000<br>ลายมือ/ไฮไลต์หน้า 4: ไฮไลต์ม่วงที่หัวคอลัมน์ Ischemic / ICH / SAH · ลายมือเหนือตาราง: <b>\"Incidence\"</b> · <b>\"Ischemic 80%\"</b> · <b>\"ICH 15%\"</b> · <b>\"SAH 5–10%\"</b> · <b>\"1° intraventricular hemorrhage &lt; 1%\"</b><br>สัญลักษณ์คณะ: ไม่มีสัญลักษณ์ที่พิมพ์มากับสไลด์ · หน้าที่อ้างไม่มีดาววาดมือ",
+  "kimg": [
+   "l27_p4"
+  ],
+  "src": "L27 Cerebrovascular Disease · สไลด์หน้า 4 · ไม่มีสัญลักษณ์คณะ · ตัวพิมพ์ + ลายมือ + ไฮไลต์",
+  "tags": [
+   "Neuro"
+  ],
+  "interp": "ผู้ป่วย stroke ใหม่ 100 ราย → ถามว่าน่าจะเป็น <b>ICH</b> ราวกี่ราย ต้องรู้<b>สัดส่วนของ stroke แต่ละชนิด</b>: ischemic ส่วนใหญ่ ICH รองลงมา SAH น้อยกว่า",
+  "why": "ข้อมูลประชากรในสไลด์ (Caplan) จากหลาย registry ให้สัดส่วน ICH ระหว่าง <b>5–14%</b> ของ stroke ทั้งหมด (Micheal Reese 14, South Alabama 8, Stroke Data Bank 13, Oxfordshire 10, Community Hospital 5) และลายมือสรุปไว้ว่า <b>ischemic ~80% · ICH ~15% · SAH 5–10% · primary IVH &lt; 1%</b> · ดังนั้นใน 100 ราย คาดว่าเป็น ICH ประมาณ <b>10–15 ราย</b> ส่วน 75–80 รายเป็น ischemic stroke · ข้อมูลระดับโลกปัจจุบันก็ใกล้เคียง คือ hemorrhagic stroke ราว 10–20% แต่ในคนเอเชียรวมไทยสัดส่วน ICH สูงกว่าชาวตะวันตกเล็กน้อยเพราะ HT คุมไม่ดีพบมาก · สไลด์หน้า 4 ลายมือ <b>\"Incidence · Ischemic 80% · ICH 15% · SAH 5–10%\"</b>",
+  "wrong": {
+   "A": "น้อยกว่า 2 รายตรงกับ primary IVH ซึ่งลายมือเขียนว่าพบน้อยกว่า 1% ไม่ใช่ ICH · ไม่มีสถานการณ์ใดที่ ICH จะพบน้อยกว่า 2% ของ stroke ในประชากรทั่วไป เพราะทุก registry ในสไลด์ให้ค่าอย่างน้อย 5%",
+   "C": "25–35 รายสูงเกินกว่า ICH ในทุก registry ของสไลด์ (สูงสุด 14%) และเกินสัดส่วน hemorrhagic stroke ทั้งหมด · ไม่มีสถานการณ์ใดใน registry ประชากรทั่วไปที่ ICH คิดเป็นราวหนึ่งในสามของ stroke ทั้งหมด เพราะ ischemic ยังเป็นส่วนใหญ่เสมอ",
+   "D": "40–50 รายเท่ากับครึ่งหนึ่งของ stroke ซึ่งไม่ตรงกับสัดส่วนใดในตาราง · ไม่มีสถานการณ์ใดที่ข้อมูลประชากรทั่วไปให้ ICH ใกล้เคียง ischemic stroke เพราะ ischemic ครองราว 60–85% ในทุกการศึกษา",
+   "E": "75–80 รายคือสัดส่วนของ <b>ischemic stroke</b> ไม่ใช่ ICH · จะถูกถ้าแพทย์ต้องการประมาณว่าผู้ป่วยอัมพาตเฉียบพลัน 100 รายที่ admit จะเป็น cerebral infarction กี่ราย ซึ่งลายมือเขียนว่า ischemic ~80%"
+  },
+  "trap": "ตัวเลข 75–80 ล่อคนที่จำได้แค่ \"80%\" แต่ลืมว่าเป็นของ ischemic · ส่วน 5–10 ล่อด้วยค่าของ SAH · จำลำดับ <b>80 : 15 : 5–10 : &lt;1</b> สำหรับ ischemic : ICH : SAH : primary IVH",
+  "summary": [
+   "ICH ≈ 10–15% ของ stroke ทั้งหมด → ใน 100 ราย ≈ 10–15 ราย",
+   "ลายมือหน้า 4: ischemic ~80% · ICH ~15% · SAH 5–10% · primary IVH &lt; 1%",
+   "Registry ในสไลด์: ICH 5–14% (ตัวเลขแดง) · SAH 2–13% · ischemic 60–85%",
+   "Hemorrhagic stroke พบน้อยกว่า ischemic แต่ตายมากกว่ามาก (ICH ตาย 30 วัน ~50%)",
+   "คนเอเชียมี ICH สัดส่วนสูงกว่าตะวันตก ส่วนใหญ่สัมพันธ์ HT คุมไม่ดี",
+   "primary IVH ที่ไม่มีก้อนในเนื้อพบน้อยมาก (&lt; 1%) จึงต้องหาหลอดเลือดผิดปกติเสมอ"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ B ความมั่นใจสูง — ตรงลายมือสไลด์หน้า 4 (ICH ~15%) และช่วง 5–14% จากตาราง Caplan · ข้อมูล Global Burden of Disease ปัจจุบันให้ hemorrhagic stroke ราว 1 ใน 4–5 ของ stroke ทั่วโลกเพราะรวมประเทศรายได้ต่ำ แต่ในข้อสอบใช้ค่าตามสไลด์",
+  "mnemonic": "<b>‘80–15–5’ — ischemic 80 · ICH 15 · SAH 5–10 · IVH เดี่ยว &lt; 1</b>",
+  "guide": "Caplan LR. Caplan's Stroke: A Clinical Approach, 3rd ed. 2000 (ตารางในสไลด์); Greenberg SM, et al. 2022 AHA/ASA Guideline for Spontaneous ICH. Stroke 2022;53:e282–e361",
+  "variants": [
+   "ใน 100 รายที่มาด้วย stroke เฉียบพลัน คาดว่าเป็น ischemic stroke ประมาณ 75–80 ราย",
+   "ใน stroke 100 ราย คาดว่าเป็น SAH ประมาณ 5–10 ราย ส่วนใหญ่จาก aneurysm แตก",
+   "primary IVH ที่ไม่มีก้อนในเนื้อสมองพบน้อยกว่า 1 ใน 100 ราย จึงต้องหาสาเหตุทางหลอดเลือดเสมอ"
+  ]
+ },
+ "4": {
+  "stem": "A 30-year-old woman presents with abrupt headache. CT shows blood confined to the lateral ventricles with no parenchymal hematoma and no subarachnoid blood. Among all stroke subtypes, which one is the least common?",
+  "opts": [
+   "Ischemic stroke from large-artery occlusion",
+   "Intracerebral hemorrhage in the deep nuclei",
+   "Primary intraventricular hemorrhage",
+   "Subarachnoid hemorrhage from an aneurysm",
+   "Lacunar infarct from small-vessel disease"
+  ],
+  "ans": 2,
+  "notes": "สไลด์หน้า 4 — ตัวพิมพ์: <b>Hemorrhagic Stroke</b> — ตารางสัดส่วน stroke แต่ละชนิด (Study · Year · n · Ischemic stroke % · ICH % · SAH %): Micheal Reese Stroke Registry 1983 n 472 → 78 / <b>14</b> / 8 · South Alabama 1984 n 160 → 85 / <b>8</b> / 6 · Stroke Data Bank 1988 n 1,805 → 71 / <b>13</b> / 13 · Oxfordshire Community Stroke Project 1990 n 675 → 81 / <b>10</b> / 5 · Community Hospital Stroke Program 1990 n 4,129 → 60 / <b>5</b> / 2 (ตัวเลขคอลัมน์ ICH เป็นตัวแดง) · Caplan LR. Caplan's stroke: a clinical approach. 3rd ed. 2000<br>ลายมือ/ไฮไลต์หน้า 4: ไฮไลต์ม่วงที่หัวคอลัมน์ Ischemic / ICH / SAH · ลายมือเหนือตาราง: <b>\"Incidence\"</b> · <b>\"Ischemic 80%\"</b> · <b>\"ICH 15%\"</b> · <b>\"SAH 5–10%\"</b> · <b>\"1° intraventricular hemorrhage &lt; 1%\"</b><br>สไลด์หน้า 67 — ตัวพิมพ์: <b>Intraventricular Hemorrhage (IVH)</b> — <b>Primary</b>: very uncommon · Need vascular imaging study to search for AVM, aneurysm, moyamoya, tumor · <b>Secondary</b>: Complicates <b>40%</b> of primary ICH originating near ventricles<br>รูปในสไลด์หน้า 67: CT axial 2 ภาพ: บน = เลือดขาวในโพรง lateral ventricle ขวาอย่างเดียว (primary IVH) · ล่าง = ก้อนเลือดใหญ่ใน basal ganglia/thalamus ซ้ายแตกทะลุเข้า ventricle (secondary IVH)<br>ลายมือ/ไฮไลต์หน้า 67: ไฮไลต์ \"IVH\", \"Primary\", \"Need vascular imaging\", \"Secondary\", \"primary ICH originating near ventricles\" · ป้ายม่วงหลัง Primary: <b>\"ไม่มีสาเหตุ, bleed ใน ventricle อย่างเดียว\"</b> · หลัง Secondary: <b>\"ออกในเนื้อก่อนแล้วค่อยแตกไป ventricle\"</b> · <b>\"มักเป็น hypertensive hemorrhage (ไม่ต้อง work up ต่อ)\"</b><br>สัญลักษณ์คณะ: ไม่มีสัญลักษณ์ที่พิมพ์มากับสไลด์ · หน้าที่อ้างไม่มีดาววาดมือ",
+  "kimg": [
+   "l27_p4",
+   "l27_p67"
+  ],
+  "src": "L27 Cerebrovascular Disease · สไลด์หน้า 4, 67 · ไม่มีสัญลักษณ์คณะ · ตัวพิมพ์ + ลายมือ + ไฮไลต์ + รูป",
+  "tags": [
+   "Neuro"
+  ],
+  "interp": "หญิงอายุน้อยมีเลือด<b>ใน ventricle อย่างเดียว</b> ไม่มีก้อนในเนื้อและไม่มี SAH → ถามว่าในบรรดา stroke ชนิดต่าง ๆ <b>ชนิดใดพบน้อยที่สุด</b> ต้องรู้สัดส่วนของแต่ละชนิด",
+  "why": "ลายมือในสไลด์สรุปสัดส่วนไว้ว่า <b>ischemic ~80% · ICH ~15% · SAH 5–10% · primary intraventricular hemorrhage &lt; 1%</b> · primary IVH คือเลือดในโพรง ventricle<b>โดยไม่มีก้อนในเนื้อสมองเป็นต้นเหตุ</b> ต่างจาก secondary IVH ซึ่งพบบ่อยกว่ามากเพราะ ICH ที่อยู่ใกล้ ventricle แตกเข้าไป (ราว 40%) · เพราะ primary IVH หาสาเหตุชัดในเนื้อสมองไม่ได้ จึงต้องทำ vascular imaging หา AVM, aneurysm, moyamoya หรือ tumor ต่อเสมอ · ผู้ป่วยในโจทย์อายุน้อยและมีเลือดเฉพาะใน ventricle จึงเข้ากับชนิดที่หายากที่สุดนี้ · สไลด์หน้า 4 ลายมือ <b>\"1° intraventricular hemorrhage &lt; 1%\"</b>",
+  "wrong": {
+   "A": "Ischemic stroke จาก large artery occlusion อยู่ในกลุ่ม ischemic ซึ่งเป็นส่วนใหญ่ราว 80% ของ stroke · ไม่มีสถานการณ์ใดที่ ischemic stroke จะเป็นชนิดที่พบน้อยที่สุด เพราะเป็น majority ตามลายมือหน้า 2 และหน้า 4",
+   "B": "ICH ที่ deep nuclei เป็นตำแหน่งที่พบบ่อยของ ICH ซึ่งรวมแล้วราว 10–15% ของ stroke · ไม่มีสถานการณ์ใดที่ deep ICH พบน้อยกว่า primary IVH เพราะ hypertensive ICH เป็นสาเหตุหลักของ hemorrhagic stroke",
+   "D": "Aneurysmal SAH พบราว 5–10% ของ stroke มากกว่า primary IVH หลายเท่า · ไม่มีสถานการณ์ใดที่ SAH จะเป็นชนิดที่พบน้อยที่สุด เพราะ aneurysm แตกเป็นสาเหตุเลือดออกในกะโหลกที่พบบ่อยรองจาก HT",
+   "E": "Lacunar infarct เป็น ischemic stroke ชนิดหนึ่งที่พบได้บ่อยราวหนึ่งในห้าของ ischemic stroke · ไม่มีสถานการณ์ใดที่ lacunar infarct พบน้อยกว่า 1% ของ stroke เพราะ small-vessel disease จาก HT และ DM พบมาก"
+  },
+  "trap": "ผู้ป่วยในโจทย์ทำให้หลายคนเลือก SAH เพราะปวดหัวเฉียบพลัน หรือคิดว่าเลือดใน ventricle พบบ่อยเพราะเห็นใน ICH บ่อย · ต้องแยก <b>secondary IVH (พบบ่อย)</b> กับ <b>primary IVH (&lt; 1%)</b> ให้ได้",
+  "summary": [
+   "Primary IVH (เลือดใน ventricle อย่างเดียว) พบน้อยที่สุด &lt; 1% ของ stroke",
+   "สัดส่วน: ischemic ~80% · ICH ~15% · SAH 5–10% (ลายมือหน้า 4)",
+   "Secondary IVH พบบ่อย — 40% ของ ICH ที่อยู่ใกล้ ventricle แตกเข้า ventricle",
+   "Primary IVH ต้องทำ vascular imaging หา AVM, aneurysm, moyamoya, tumor",
+   "Primary IVH เป็นหนึ่งในข้อบ่งชี้ cerebral angiography (no obvious source of bleeding)"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ C ความมั่นใจสูง — ลายมือหน้า 4 ระบุ primary IVH &lt; 1% และสไลด์หน้า 67 เขียนว่า very uncommon · ตำราประสาทศัลยศาสตร์ปัจจุบันก็ให้ primary IVH เป็นสัดส่วนเล็กมากของ spontaneous intracranial hemorrhage",
+  "mnemonic": "<b>‘IVH เดี่ยว ๆ หาเจ้าของ’ — เลือดใน ventricle อย่างเดียวพบน้อย ต้องหาหลอดเลือดต้นเหตุ</b>",
+  "guide": "Caplan LR. Caplan's Stroke, 3rd ed. 2000; Greenberg MS. Handbook of Neurosurgery, 10th ed. 2023 — Intraventricular hemorrhage; Greenberg SM, et al. AHA/ASA ICH Guideline 2022",
+  "variants": [
+   "ชาย 70 ปี HT ก้อนเลือด thalamus แตกเข้า ventricle → secondary IVH พบบ่อย ไม่ต้อง work up หลอดเลือดเพิ่ม",
+   "ใน stroke 100 ราย ชนิดที่พบบ่อยที่สุดคือ ischemic stroke ราว 80 ราย",
+   "เด็กหญิง 16 ปี เลือดใน ventricle อย่างเดียว CTA พบหลอดเลือดขดเป็นกลุ่มข้าง ventricle → AVM เป็นสาเหตุของ primary IVH"
+  ]
+ },
+ "5": {
+  "stem": "In a population-based cohort, three 65-year-old patients present on the same day: one with cerebral infarction, one with subarachnoid hemorrhage, and one with primary intracerebral hemorrhage. Which stroke type carries the highest 30-day case fatality?",
+  "opts": [
+   "Cerebral infarction",
+   "Transient ischemic attack",
+   "Subarachnoid hemorrhage",
+   "Primary intracerebral hemorrhage",
+   "Lacunar infarction from small-vessel disease"
+  ],
+  "ans": 3,
+  "notes": "สไลด์หน้า 5 — ตัวพิมพ์: <b>Case Fatality Rates</b> (Bamford J, et al. J Neurol Neurosurg Psychiatry 1990) — Stroke type · Dead at 30 days (n, CFR %, 95%CI) · Dead at 1 year (n, CFR %, 95%CI): Cerebral infarction (n=545) 57, <b>10</b>, 7–13 · 125, <b>23</b>, 19–27 · Primary intracerebral hemorrhage (n=66) 33, <b>50</b>, 38–62 · 41, <b>62</b>, 43–81 · Subarachnoid hemorrhage (n=33) 15, <b>46</b>, 29–63 · 16, <b>48</b>, 24–72 · Uncertain type (n=31) 24, 77, 46–108 · 26, 84, 52–116 · All (n=675) 129, 19, 16–22 · 108, 31, 27–35<br>ลายมือ/ไฮไลต์หน้า 5: แถว ICH และ SAH ไฮไลต์เหลืองทั้งแถว · ตัวเลข CFR 50, 46 (30 วัน) ตัวแดง · 10 และ 23 ของ cerebral infarction ตัวฟ้า (23 วงกลม) · กรอบสี่เหลี่ยมรอบ 62 และ 48 (1 ปี) · ลายมือม่วงเหนือ Cerebral infarction: <b>\"result ค่อนข้างดี (ไม่ค่อยตาย)\"</b> · ใต้ ICH: <b>\"มี ICP↑ → กระทบการทำงานสมอง, มี inflam. มากกว่า ischemic stroke\"</b> · ใต้ 48: <b>\"~50%\"</b><br>สัญลักษณ์คณะ: ไม่มีสัญลักษณ์ที่พิมพ์มากับสไลด์ · หน้าที่อ้างไม่มีดาววาดมือ",
+  "kimg": [
+   "l27_p5"
+  ],
+  "src": "L27 Cerebrovascular Disease · สไลด์หน้า 5 · ไม่มีสัญลักษณ์คณะ · ตัวพิมพ์ + ลายมือ + ไฮไลต์",
+  "tags": [
+   "Neuro"
+  ],
+  "interp": "ผู้ป่วย 3 ราย 3 ชนิด stroke → ถามว่าชนิดใด<b>ตายใน 30 วันสูงที่สุด</b> ต้องรู้ <b>case fatality rate</b> ของ infarct, SAH และ ICH จากการศึกษา Oxfordshire",
+  "why": "การศึกษา Oxfordshire (Bamford 1990) ในสไลด์ให้ case fatality ที่ <b>30 วัน: cerebral infarction 10% · primary ICH 50% · SAH 46%</b> และที่ <b>1 ปี: 23% · 62% · 48%</b> ตามลำดับ · <b>primary ICH ตายสูงที่สุดทั้งที่ 30 วันและ 1 ปี</b> ส่วน SAH ใกล้เคียงแต่ต่ำกว่าเล็กน้อย · เหตุผลที่ ICH ตายมาก คือก้อนเลือดในเนื้อสมองทำให้ <b>ICP สูงและกระทบการทำงานสมองโดยตรง</b> ร่วมกับการอักเสบรอบก้อนมากกว่า infarct ขณะที่ infarct ส่วนใหญ่ตายน้อยกว่ามาก (ลายมือเขียนว่า result ค่อนข้างดี) · ตัวเลขนี้ใช้อธิบายว่าทำไม ICH ต้อง admit stroke unit/ICU ทุกราย · ตัวเลขในสไลด์เป็นตัวแดง · สไลด์หน้า 5 ตัวเลข CFR 30 วัน ICH <b>\"50\"</b>",
+  "wrong": {
+   "A": "Cerebral infarction ตายใน 30 วันราว 10% ต่ำที่สุดในสามชนิด ลายมือเขียนว่าผลค่อนข้างดี · จะถูกถ้าแพทย์ต้องเลือกว่าผู้ป่วยรายใดใน 3 รายนี้น่าจะ<b>รอดชีวิตที่ 30 วันมากที่สุด</b> ซึ่งคือรายที่เป็น cerebral infarction",
+   "B": "TIA คืออาการขาดเลือดชั่วคราวหายเองโดยไม่มีเนื้อสมองตาย จึงไม่มีอัตราตายระยะสั้นใกล้เคียง stroke · ไม่มีสถานการณ์ใดที่ TIA มี 30-day case fatality สูงกว่า hemorrhagic stroke เพราะไม่มีรอยโรคในเนื้อสมอง",
+   "C": "SAH ตายใน 30 วัน 46% ใกล้เคียงแต่ต่ำกว่า ICH 50% ในการศึกษานี้ และที่ 1 ปีก็ต่ำกว่า (48 vs 62%) · จะถูกถ้าหญิงปวดหัวรุนแรงทันทีแล้วหมดสติที่บ้าน ซึ่ง SAH ตายก่อนถึงโรงพยาบาลราว 20%",
+   "E": "Lacunar infarct เป็น ischemic stroke ขนาดเล็กจาก small vessel พยากรณ์ระยะสั้นดีที่สุดในกลุ่ม infarct · ไม่มีสถานการณ์ใดที่ lacunar infarct มีอัตราตาย 30 วันสูงกว่า ICH เพราะรอยโรคเล็กมากไม่ทำให้ ICP สูง"
+  },
+  "trap": "SAH เป็นตัวล่อเพราะคนจำว่ารุนแรงมากและตัวเลขใกล้กัน (46 vs 50) · ให้จำว่าในตารางสไลด์ <b>ICH สูงสุดทั้ง 30 วันและ 1 ปี</b> (50 → 62) ขณะที่ SAH คงที่ราวครึ่งหนึ่ง (46 → 48)",
+  "summary": [
+   "Case fatality 30 วัน: ICH 50% &gt; SAH 46% &gt; infarct 10%",
+   "1 ปี: ICH 62% · SAH 48% (~50%) · infarct 23% (สไลด์หน้า 5)",
+   "ICH ตายมาก: ICP สูง กระทบการทำงานสมอง + inflammation มากกว่า ischemic (ลายมือ)",
+   "Cerebral infarction ผลค่อนข้างดี ไม่ค่อยตาย (ลายมือ)",
+   "ทุกราย hemorrhagic stroke ต้อง admit stroke unit/ICU เพราะตายเร็วในวันแรก ๆ",
+   "stroke ชนิด uncertain type ในการศึกษานี้ตายสูงสุด (77%) เพราะส่วนใหญ่ตายก่อนได้ CT แยกชนิด"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ D ความมั่นใจสูง — ตรงตาราง Oxfordshire ในสไลด์หน้า 5 · ข้อมูลยุคปัจจุบัน ICH ยังตายใน 30 วันราว 30–40% และ SAH ราว 25–35% สูงกว่า infarct ชัดเจน · ลำดับนี้ไม่เปลี่ยน",
+  "mnemonic": "<b>‘เลือดในเนื้อ ตายครึ่ง’ — ICH 50 → 62 · SAH ~50 · infarct 10 → 23</b>",
+  "guide": "Bamford J, et al. J Neurol Neurosurg Psychiatry 1990 (Oxfordshire Community Stroke Project); Greenberg SM, et al. 2022 AHA/ASA Guideline for Spontaneous ICH. Stroke 2022;53:e282–e361",
+  "variants": [
+   "ชาย 70 ปี cerebral infarction ขนาดเล็ก → โอกาสตายใน 30 วันราว 10% ต่ำกว่า hemorrhagic stroke มาก",
+   "หญิง 55 ปี SAH จาก aneurysm → ราว 1 ใน 5 ตายก่อนถึงโรงพยาบาล และตายรวมราวครึ่งหนึ่ง",
+   "ชาย 66 ปี ICH รอดเกิน 30 วัน → ยังมีโอกาสตายภายใน 1 ปีรวมสูงถึงราว 62%"
+  ]
+ },
+ "6": {
+  "stem": "A 70-year-old woman has a 25-mL lobar hemorrhage, and her neighbor has a 25-mL cortical infarct. Her daughter asks why hemorrhage is expected to carry a higher early mortality. Which explanation is most appropriate?",
+  "opts": [
+   "Hemorrhage occurs mainly in younger patients with poor collaterals",
+   "Bleeding produces irreversible necrosis faster than ischemia",
+   "Infarcts recanalize spontaneously within the first hour",
+   "Hemorrhage is usually treated with thrombolytic agents",
+   "The hematoma raises ICP and provokes more inflammation"
+  ],
+  "ans": 4,
+  "notes": "สไลด์หน้า 5 — ตัวพิมพ์: <b>Case Fatality Rates</b> (Bamford J, et al. J Neurol Neurosurg Psychiatry 1990) — Stroke type · Dead at 30 days (n, CFR %, 95%CI) · Dead at 1 year (n, CFR %, 95%CI): Cerebral infarction (n=545) 57, <b>10</b>, 7–13 · 125, <b>23</b>, 19–27 · Primary intracerebral hemorrhage (n=66) 33, <b>50</b>, 38–62 · 41, <b>62</b>, 43–81 · Subarachnoid hemorrhage (n=33) 15, <b>46</b>, 29–63 · 16, <b>48</b>, 24–72 · Uncertain type (n=31) 24, 77, 46–108 · 26, 84, 52–116 · All (n=675) 129, 19, 16–22 · 108, 31, 27–35<br>ลายมือ/ไฮไลต์หน้า 5: แถว ICH และ SAH ไฮไลต์เหลืองทั้งแถว · ตัวเลข CFR 50, 46 (30 วัน) ตัวแดง · 10 และ 23 ของ cerebral infarction ตัวฟ้า (23 วงกลม) · กรอบสี่เหลี่ยมรอบ 62 และ 48 (1 ปี) · ลายมือม่วงเหนือ Cerebral infarction: <b>\"result ค่อนข้างดี (ไม่ค่อยตาย)\"</b> · ใต้ ICH: <b>\"มี ICP↑ → กระทบการทำงานสมอง, มี inflam. มากกว่า ischemic stroke\"</b> · ใต้ 48: <b>\"~50%\"</b><br>สัญลักษณ์คณะ: ไม่มีสัญลักษณ์ที่พิมพ์มากับสไลด์ · หน้าที่อ้างไม่มีดาววาดมือ",
+  "kimg": [
+   "l27_p5"
+  ],
+  "src": "L27 Cerebrovascular Disease · สไลด์หน้า 5 · ไม่มีสัญลักษณ์คณะ · ตัวพิมพ์ + ลายมือ + ไฮไลต์",
+  "tags": [
+   "Neuro"
+  ],
+  "interp": "ICH กับ infarct <b>ขนาดเท่ากัน</b> → ถามว่า<b>ทำไม ICH ตายเร็วกว่า</b> ต้องรู้กลไกที่ทำให้ ICH รุนแรง: ก้อนเลือดเป็น <b>mass ทำให้ ICP สูง</b> และมีการอักเสบรอบก้อน",
+  "why": "ก้อนเลือดในเนื้อสมองไม่ใช่แค่เนื้อสมองตาย แต่เป็น<b>ก้อนที่เพิ่มปริมาตรในกะโหลกทันที</b> → <b>ICP สูง</b> ลด cerebral perfusion pressure และดันเนื้อสมองจน herniation ได้ ร่วมกับ<b>ผลพิษของเลือด</b> (thrombin, hemoglobin, iron) ที่กระตุ้น<b>การอักเสบและสมองบวมรอบก้อน</b>มากกว่า infarct นอกจากนี้ก้อนยังโตต่อได้ในชั่วโมงแรก ๆ · infarct ขนาดเท่ากันไม่มี mass ตั้งแต่แรก บวมช้ากว่าและน้อยกว่า จึงตายน้อยกว่า (CFR 30 วัน 10% เทียบ ICH 50%) · นี่คือเหตุผลที่ต้องดูแล ICH ใน stroke unit/ICU และเฝ้าระวัง herniation · สไลด์หน้า 5 ลายมือ <b>\"มี ICP↑ → กระทบการทำงานสมอง, มี inflam. มากกว่า ischemic stroke\"</b>",
+  "wrong": {
+   "A": "Hypertensive ICH พบในวัยกลางคนถึงสูงอายุเป็นหลัก ไม่ได้เกิดในคนอายุน้อยเป็นส่วนใหญ่ และ collateral ไม่ได้เป็นกลไกหลักของ ICH · ไม่มีสถานการณ์ใดที่อายุน้อยเป็นเหตุผลที่ ICH ตายมากกว่า infarct เพราะคนอายุน้อยพยากรณ์มักดีกว่า",
+   "B": "การตายของเซลล์ใน ischemic core ก็เกิดเร็วภายในนาทีเช่นกัน ความเร็วของ necrosis จึงไม่ใช่ข้อแตกต่างหลัก · ไม่มีสถานการณ์ใดที่ความเร็วของ necrosis อธิบาย CFR ที่ต่างกันได้ดีกว่า mass effect เพราะความต่างมาจาก ICP และสมองบวม",
+   "C": "Infarct ส่วนน้อยเท่านั้นที่หลอดเลือดเปิดเองเร็ว และไม่ใช่ทุกรายภายในชั่วโมงแรก · ไม่มีสถานการณ์ใดที่ spontaneous recanalization ใช้อธิบายว่า ICH ตายมากกว่า infarct เพราะเป็นข้อความที่ผิดตั้งแต่ต้น",
+   "D": "ICH ห้ามให้ thrombolytic agents และยาละลายลิ่มเลือดเป็นสาเหตุหนึ่งของเลือดออก ไม่ใช่การรักษา ICH · ไม่มีสถานการณ์ใดที่ ICH รักษาด้วย thrombolysis ทางหลอดเลือดดำ ยกเว้นการฉีดเข้า ventricle/ก้อนผ่านสายในงานวิจัยเฉพาะ"
+  },
+  "trap": "ช้อยที่ฟังดูเป็นวิทยาศาสตร์อย่าง necrosis เร็วกว่าล่อได้ · คำตอบที่ถูกต้องผูกกับลายมือ: <b>ICH = mass + ICP สูง + inflammation</b> ส่วน infarct ไม่มีก้อนเพิ่มในกะโหลกตั้งแต่แรก",
+  "summary": [
+   "ICH ตายมากกว่า infarct เพราะก้อนเลือดเป็น mass → ICP สูง + inflammation/edema มากกว่า (ลายมือหน้า 5)",
+   "CFR 30 วัน: ICH 50% vs infarct 10% · 1 ปี 62% vs 23%",
+   "ICP สูง → CPP ลด (CPP = MAP − ICP) และเสี่ยง herniation",
+   "สารจากเลือด (thrombin, Hb, iron) กระตุ้นการอักเสบและ perihematomal edema peak 4–5 วัน",
+   "ก้อนยังโตต่อได้ในชั่วโมงแรก ทำให้อาการแย่ลงหลังมาถึงโรงพยาบาล",
+   "ICH ห้ามใช้ thrombolytic"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ E ความมั่นใจสูง — ตรงลายมือหน้า 5 และสอดคล้องกลไก secondary injury ของ ICH ที่ AHA/ASA 2022 อธิบาย (mass effect, hematoma expansion, perihematomal edema, toxicity ของเลือด)",
+  "mnemonic": "<b>‘ก้อน + บวม + อักเสบ’ — ICH มีครบสามอย่าง infarct ขนาดเท่ากันไม่มีก้อน</b>",
+  "guide": "Greenberg SM, et al. 2022 AHA/ASA Guideline for Spontaneous ICH. Stroke 2022;53:e282–e361; Bamford J, et al. J Neurol Neurosurg Psychiatry 1990",
+  "variants": [
+   "ICH ก้อนใหญ่ซึมลงวันที่ 4 โดยก้อนไม่โต CT เห็นวงบวมรอบก้อนกว้างขึ้น → perihematomal edema จากการอักเสบ",
+   "ผู้ป่วย ICH รูม่านตาข้างก้อนขยายและซึม → uncal herniation จาก mass effect ต้องลด ICP ด่วน",
+   "ผู้ป่วย infarct ขนาดเล็กใน internal capsule → อาการคงที่ ICP ไม่สูง พยากรณ์ระยะสั้นดี"
+  ]
+ },
+ "7": {
+  "stem": "A 62-year-old man with poorly controlled hypertension develops sudden left hemiparesis while watching television. CT shows a hematoma in the right putamen. What is the most likely underlying cause?",
+  "opts": [
+   "Arteriovenous malformation",
+   "Cerebral amyloid angiopathy",
+   "Chronic hypertension",
+   "Cavernous malformation",
+   "Hemorrhagic brain metastasis"
+  ],
+  "ans": 2,
+  "notes": "สไลด์หน้า 6 — ตัวพิมพ์: <b>Causes</b> (ของ hemorrhagic stroke) — <b>HYPERTENSION</b> (ตัวแดงตัวใหญ่) · Arterio-venous malformations (AVMs) · Aneurysms · Tumors · Coagulopathy · Medications · Alcohol/Drugs · Cerebral amyloid angiopathy · Cavernous malformations (CVMs) · Vasculopathies: dissection, moya-moya · Arterio-venous dural fistulas · Dural sinus venous thrombosis · Post infarct transformation<br>ลายมือ/ไฮไลต์หน้า 6: ดาวแดงวาดมือ 2 ดวง (★★) หลังหัวข้อ \"Causes\" · ดาวแดงเล็กหน้า HYPERTENSION · ไฮไลต์เหลือง/ม่วงทุกสาเหตุ · ลายมือหลัง HYPERTENSION: <b>\"จากการเสื่อมของ vss.\"</b> · ใต้ Post infarct transformation: <b>\"เจอเยอะขึ้นเรื่อย ๆ ∵ ischemic stroke มักได้ anti-coag, thrombolytic, mechanical thrombectomy · BBB ไม่ค่อยดีอยู่แล้ว → reperfusion : BBB แตก = induce hemorrhagic transformation\"</b><br>สัญลักษณ์คณะ: ไม่มีสัญลักษณ์ที่พิมพ์มากับสไลด์ · ดาวแดงวาดมือ (จุดเน้นในไฟล์) ที่หน้า 6",
+  "kimg": [
+   "l27_p6"
+  ],
+  "src": "L27 Cerebrovascular Disease · สไลด์หน้า 6 · ดาวแดงวาดมือหน้า 6 · ตัวพิมพ์ + ลายมือ + ไฮไลต์",
+  "tags": [
+   "Neuro"
+  ],
+  "interp": "ชาย 62 ปี <b>HT คุมไม่ดี</b> อ่อนแรงซีกซ้ายทันที CT ก้อนเลือดที่ <b>right putamen</b> → ถามสาเหตุของ ICH ที่น่าจะเป็นที่สุด ต้องรู้ว่าสาเหตุอันดับ 1 คืออะไรและเข้ากับตำแหน่ง deep",
+  "why": "สาเหตุของ hemorrhagic stroke ที่สไลด์เขียนตัวแดงใหญ่และติดดาวไว้คือ <b>HYPERTENSION</b> ซึ่งเป็น<b>สาเหตุที่พบบ่อยที่สุดของ ICH</b> · HT เรื้อรังทำให้ <b>small penetrating arteries</b> (เช่น lenticulostriate ที่เลี้ยง putamen) เสื่อมเป็น lipohyalinosis และ Charcot–Bouchard microaneurysm แล้วแตก จึงเกิดที่<b>ตำแหน่ง deep</b>: putamen, thalamus, pons, cerebellum · ผู้ป่วยในโจทย์อายุ 62 HT คุมไม่ดี และก้อนอยู่ที่ putamen จึงเข้ากับ hypertensive ICH แบบคลาสสิก ไม่จำเป็นต้องหาสาเหตุอื่นก่อนเริ่มรักษา ต่างจาก lobar ICH ในคนอายุน้อยที่ต้องหา AVM · สไลด์หน้า 6 ตัวแดง <b>\"★ HYPERTENSION\"</b> และลายมือ <b>\"จากการเสื่อมของ vss.\"</b>",
+  "wrong": {
+   "A": "AVM เป็นสาเหตุสำคัญใน<b>คนอายุน้อย</b> (มักวินิจฉัยก่อน 40) และมักเป็น lobar ICH หรือมาด้วยชัก · จะถูกถ้าหญิงอายุ 22 ปีไม่มี HT มี lobar hemorrhage ติด cortex และ CTA เห็นกลุ่มหลอดเลือดขด",
+   "B": "CAA ทำให้ <b>lobar</b> ICH ซ้ำ ๆ ในผู้สูงอายุมากที่<b>ไม่มี HT</b> ไม่เกิดที่ putamen เพราะเป็นโรคของหลอดเลือด cortical/leptomeningeal · จะถูกถ้าหญิง 84 ปีความจำเสื่อม ไม่มี HT มี lobar ICH ครั้งที่สองต่างตำแหน่ง",
+   "D": "Cavernoma ทำให้เลือดซึมช้า อาการเดี๋ยวดีเดี๋ยวแย่และน้อยกว่าภาพ เห็นเป็นก้อนกลมใน MRI ไม่ใช่อ่อนแรงทันทีในผู้ป่วย HT · จะถูกถ้าหญิง 35 ปีชักและอ่อนแรงเป็นพัก ๆ MRI เห็นก้อน popcorn ขอบดำ blooming บน SWI",
+   "E": "Hemorrhagic metastasis มักมีประวัติมะเร็ง ก้อนรูปร่างไม่สม่ำเสมอ edema มากเกินเวลา หรือมีหลายก้อน · จะถูกถ้าผู้ป่วยเคยรักษา melanoma แล้วมีเลือดออกในสมองหลายก้อนพร้อมเนื้อเยื่อ enhance บน CT ฉีดสี"
+  },
+  "trap": "ทุกช้อยเป็นสาเหตุ ICH ได้จริงตามรายการในสไลด์หน้า 6 จึงลังเลได้ · ตัวชี้ขาดคือ <b>อายุ + HT + ตำแหน่ง deep (putamen)</b> ซึ่งเข้ากับ hypertensive ICH สาเหตุอันดับ 1 อย่างชัดเจน",
+  "summary": [
+   "สาเหตุ ICH ที่พบบ่อยที่สุด = hypertension (สไลด์หน้า 6 ตัวแดง + ดาว)",
+   "Hypertensive ICH เกิดที่ deep: putamen &gt; thalamus &gt; pons/cerebellum",
+   "กลไก: small penetrating arteries เสื่อม (lipohyalinosis, Charcot–Bouchard) แล้วแตก",
+   "อายุน้อย/lobar → คิด AVM · ผู้สูงอายุไม่มี HT + lobar ซ้ำ → CAA",
+   "มีประวัติมะเร็ง + ก้อนไม่สม่ำเสมอ edema มาก → hemorrhagic metastasis",
+   "Deep ICH ในผู้สูงอายุมี HT มักไม่ต้อง work up หลอดเลือดเพิ่ม (ลายมือหน้า 16)"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ C ความมั่นใจสูง — ตรงสไลด์หน้า 6 และ AHA/ASA 2022 ที่ระบุ hypertensive arteriopathy เป็นสาเหตุหลักของ deep ICH · ICH score และ CTA ตามอายุ/ตำแหน่งใช้ตัดสินว่าต้องหาสาเหตุอื่นหรือไม่",
+  "mnemonic": "<b>‘ลึก + ความดัน = Hypertensive’ — putamen, thalamus, pons, cerebellum</b>",
+  "guide": "Greenberg SM, et al. 2022 AHA/ASA Guideline for the Management of Patients With Spontaneous ICH. Stroke 2022;53:e282–e361; Greenberg MS. Handbook of Neurosurgery, 10th ed. 2023",
+  "variants": [
+   "ชาย 68 ปี HT เรื้อรัง ซึม coma ทันที รูม่านตาเล็กเท่าเข็มหมุด → pontine hypertensive hemorrhage",
+   "หญิง 25 ปีไม่มี HT ชักครั้งแรก CT lobar ICH frontal → ต้องหา AVM ด้วย CTA",
+   "หญิง 85 ปีไม่มี HT lobar ICH ครั้งที่สอง MRI มี lobar microbleeds หลายจุด → cerebral amyloid angiopathy"
+  ]
+ },
+ "8": {
+  "stem": "A 68-year-old man with long-standing hypertension, left ventricular hypertrophy and hypertensive retinopathy has a hemorrhage in the left thalamus. Which statement best explains why hypertension causes bleeding at this site?",
+  "opts": [
+   "Cortical vessels accumulate amyloid that weakens their walls",
+   "Venous sinus pressure rises and ruptures cortical veins",
+   "Small perforators bear full arterial pressure and degenerate",
+   "Congenital nidus vessels lack an intervening capillary bed",
+   "Dural arteries shunt straight into cortical veins under high pressure"
+  ],
+  "ans": 2,
+  "notes": "สไลด์หน้า 6 — ตัวพิมพ์: <b>Causes</b> (ของ hemorrhagic stroke) — <b>HYPERTENSION</b> (ตัวแดงตัวใหญ่) · Arterio-venous malformations (AVMs) · Aneurysms · Tumors · Coagulopathy · Medications · Alcohol/Drugs · Cerebral amyloid angiopathy · Cavernous malformations (CVMs) · Vasculopathies: dissection, moya-moya · Arterio-venous dural fistulas · Dural sinus venous thrombosis · Post infarct transformation<br>ลายมือ/ไฮไลต์หน้า 6: ดาวแดงวาดมือ 2 ดวง (★★) หลังหัวข้อ \"Causes\" · ดาวแดงเล็กหน้า HYPERTENSION · ไฮไลต์เหลือง/ม่วงทุกสาเหตุ · ลายมือหลัง HYPERTENSION: <b>\"จากการเสื่อมของ vss.\"</b> · ใต้ Post infarct transformation: <b>\"เจอเยอะขึ้นเรื่อย ๆ ∵ ischemic stroke มักได้ anti-coag, thrombolytic, mechanical thrombectomy · BBB ไม่ค่อยดีอยู่แล้ว → reperfusion : BBB แตก = induce hemorrhagic transformation\"</b><br>สัญลักษณ์คณะ: ไม่มีสัญลักษณ์ที่พิมพ์มากับสไลด์ · ดาวแดงวาดมือ (จุดเน้นในไฟล์) ที่หน้า 6",
+  "kimg": [
+   "l27_p6"
+  ],
+  "src": "L27 Cerebrovascular Disease · สไลด์หน้า 6 · ดาวแดงวาดมือหน้า 6 · ตัวพิมพ์ + ลายมือ + ไฮไลต์",
+  "tags": [
+   "Neuro"
+  ],
+  "interp": "ผู้ป่วย HT เรื้อรังมี end-organ damage (LVH, retinopathy) และ ICH ที่ <b>thalamus</b> → ถาม<b>กลไก</b>ว่าทำไม HT ทำให้เลือดออกตำแหน่งนี้ ต้องรู้ว่าเกี่ยวกับ<b>หลอดเลือดเล็กแบบ perforating</b>",
+  "why": "ตำแหน่ง deep (basal ganglia, thalamus, pons, cerebellum) ได้เลือดจาก <b>small perforating/penetrating arteries</b> ที่<b>แตกแขนงตรงจากหลอดเลือดใหญ่</b> เช่น lenticulostriate จาก MCA และ thalamoperforating จาก PCA/PComm · หลอดเลือดเล็กเหล่านี้จึง<b>รับแรงดันเต็มของหลอดเลือดใหญ่</b>โดยไม่มีการลดแรงดันเป็นช่วง ๆ เมื่อมี HT นานผนังจะ<b>เสื่อม</b> (hyalinosis, lipohyalinosis) และเกิด microaneurysm แล้วแตกเป็น ICH ถ้าอุดตันแทนจะกลายเป็น lacunar infarct · การพบ LVH และ retinopathy ยืนยันว่ามี hypertensive end-organ damage สนับสนุนกลไกนี้ · สไลด์หน้า 6 ลายมือหลัง HYPERTENSION <b>\"จากการเสื่อมของ vss.\"</b>",
+  "wrong": {
+   "A": "Amyloid สะสมในผนังหลอดเลือด cortical และ leptomeningeal คือ CAA ซึ่งทำให้ lobar ICH ไม่ใช่ thalamus · จะถูกถ้าหญิง 85 ปีไม่มี HT ความจำเสื่อม มี lobar ICH ครั้งที่สองที่ parietal ต่างตำแหน่งจากครั้งแรก",
+   "B": "ความดันใน venous sinus สูงจาก sinus thrombosis ทำให้ venous infarct มีเลือดออก ไม่ได้เกิดจาก HT · จะถูกถ้าหญิงหลังคลอดปวดหัวมากหลายวันแล้วชัก CT มีเลือดออกใน parasagittal สองข้างจาก superior sagittal sinus thrombosis",
+   "D": "Nidus ที่ไม่มี capillary คั่นคือลักษณะของ AVM ซึ่งเป็นความผิดปกติแต่กำเนิด ไม่ใช่ผลของ HT · จะถูกถ้าวัยรุ่นไม่มี HT มี lobar ICH ที่ angiogram พบ feeding artery เข้า nidus แล้วออกทาง draining vein ขนาดใหญ่",
+   "E": "Dural artery ต่อตรงเข้า cortical vein คือ dural AV fistula ทำให้ vein ตึงแล้วแตกเป็น lobar hemorrhage ไม่ใช่ HT · จะถูกถ้าผู้ป่วยมีเสียงฟู่ในหูตามชีพจรแล้วเกิด lobar ICH และ angiogram เห็นรอยรั่วที่เยื่อหุ้มสมอง"
+  },
+  "trap": "ทุกช้อยเป็นกลไกเลือดออกในสมองที่มีจริง (CAA, CVT, AVM, dAVF) จึงล่อได้ · ให้จับคำว่า <b>HT + deep location</b> → คำตอบต้องเป็นเรื่อง<b>หลอดเลือดเล็ก perforating</b> ไม่ใช่ cortical vessel หรือ vein",
+  "summary": [
+   "Hypertensive ICH: small perforating arteries แตกแขนงตรงจากหลอดใหญ่ → รับความดันเต็ม → เสื่อม (lipohyalinosis) → แตก",
+   "ตำแหน่ง deep: basal ganglia (lenticulostriate จาก MCA) · thalamus (thalamoperforating) · pons (basilar perforators) · cerebellum",
+   "หลอดเลือดเดียวกันถ้าตัน = lacunar infarct",
+   "LVH, retinopathy = hypertensive end-organ damage สนับสนุนสาเหตุ HT",
+   "Lobar ICH คิด CAA, AVM, dAVF, venous thrombosis มากขึ้น (ลายมือหน้า 16)"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ C ความมั่นใจสูง — ตรงลายมือหน้า 6 \"จากการเสื่อมของ vss.\" และหน้า 16/19 ที่โยง pathophysiology ตาม perforating branch · AHA/ASA 2022 เรียกว่า hypertensive arteriopathy (deep perforator arteriopathy)",
+  "mnemonic": "<b>‘แขนงตั้งฉาก รับแรงดันเต็ม’ — perforator แตกที่ deep, ตันเป็น lacune</b>",
+  "guide": "Greenberg SM, et al. 2022 AHA/ASA Guideline for Spontaneous ICH. Stroke 2022;53:e282–e361; Greenberg MS. Handbook of Neurosurgery, 10th ed. Thieme 2023",
+  "variants": [
+   "ชาย 60 ปี HT มี lacunar infarct ที่ internal capsule → กลไกเดียวกับ hypertensive ICH แต่หลอดเลือดอุดตันแทนแตก",
+   "ผู้ป่วย HT มี ICH ที่ pons → ได้เลือดจาก basilar perforating vessels",
+   "หญิง 82 ปีไม่มี HT lobar ICH ซ้ำ → amyloid ในหลอดเลือด cortical (CAA) ไม่ใช่ perforator disease"
+  ]
+ },
+ "9": {
+  "stem": "A 45-year-old man whose father died of brain hemorrhage asks how to lower his own risk of intracerebral hemorrhage. Which modifiable factor is most important to control?",
+  "opts": [
+   "Cigarette smoking",
+   "Moderate alcohol intake",
+   "Type 2 diabetes mellitus",
+   "Daily low-dose aspirin use",
+   "Hypertension"
+  ],
+  "ans": 4,
+  "notes": "สไลด์หน้า 6 — ตัวพิมพ์: <b>Causes</b> (ของ hemorrhagic stroke) — <b>HYPERTENSION</b> (ตัวแดงตัวใหญ่) · Arterio-venous malformations (AVMs) · Aneurysms · Tumors · Coagulopathy · Medications · Alcohol/Drugs · Cerebral amyloid angiopathy · Cavernous malformations (CVMs) · Vasculopathies: dissection, moya-moya · Arterio-venous dural fistulas · Dural sinus venous thrombosis · Post infarct transformation<br>ลายมือ/ไฮไลต์หน้า 6: ดาวแดงวาดมือ 2 ดวง (★★) หลังหัวข้อ \"Causes\" · ดาวแดงเล็กหน้า HYPERTENSION · ไฮไลต์เหลือง/ม่วงทุกสาเหตุ · ลายมือหลัง HYPERTENSION: <b>\"จากการเสื่อมของ vss.\"</b> · ใต้ Post infarct transformation: <b>\"เจอเยอะขึ้นเรื่อย ๆ ∵ ischemic stroke มักได้ anti-coag, thrombolytic, mechanical thrombectomy · BBB ไม่ค่อยดีอยู่แล้ว → reperfusion : BBB แตก = induce hemorrhagic transformation\"</b><br>สัญลักษณ์คณะ: ไม่มีสัญลักษณ์ที่พิมพ์มากับสไลด์ · ดาวแดงวาดมือ (จุดเน้นในไฟล์) ที่หน้า 6",
+  "kimg": [
+   "l27_p6"
+  ],
+  "src": "L27 Cerebrovascular Disease · สไลด์หน้า 6 · ดาวแดงวาดมือหน้า 6 · ตัวพิมพ์ + ลายมือ + ไฮไลต์",
+  "tags": [
+   "Neuro"
+  ],
+  "interp": "ชายอายุ 45 ถามวิธี<b>ลดความเสี่ยง ICH</b> → ต้องรู้ว่าปัจจัยที่<b>แก้ไขได้และสำคัญที่สุด</b>คือ hypertension ซึ่งเป็นสาเหตุอันดับ 1",
+  "why": "<b>Hypertension</b> เป็นทั้ง<b>สาเหตุที่พบบ่อยที่สุดของ ICH</b> (สไลด์ตัวแดงพร้อมดาว) และปัจจัยเสี่ยงที่แก้ไขได้ที่มีผลมากที่สุด · ในตารางปัจจัยเสี่ยงหน้า 18 HT มี RR 3.68 สูงกว่า smoking (1.31) และ DM (1.30) ชัดเจน ส่วน alcohol ที่สัมพันธ์คือ<b>การดื่มหนัก</b> (RR 3.36) ไม่ใช่ปริมาณปานกลาง · การลด SBP 10 mmHg ลด stroke ได้ราว 30% และ guideline ปัจจุบันให้คุม BP ระยะยาว &lt; 130/80 เป็นมาตรการ secondary prevention ที่หลักฐานแข็งแรงที่สุด · aspirin เพิ่มความเสี่ยง ICH เล็กน้อยแต่ใช้เมื่อมีข้อบ่งชี้ จึงไม่ใช่คำตอบ · สไลด์หน้า 6 ตัวแดง <b>\"★ HYPERTENSION\"</b>",
+  "wrong": {
+   "A": "การสูบบุหรี่เพิ่มความเสี่ยง ICH จริงแต่ RR เพียง 1.31 น้อยกว่า HT มาก และเป็นปัจจัยเสี่ยงหลักของ SAH มากกว่า · จะถูกถ้าหญิง 40 ปีที่พี่สาวเป็น <b>aneurysmal SAH</b> ถามปัจจัยแก้ไขได้ที่ควรหยุด ซึ่งการสูบบุหรี่มี OR สูงสุดสำหรับ SAH",
+   "B": "การดื่มที่เพิ่มความเสี่ยงคือ <b>high/heavy alcohol intake</b> ไม่ใช่ปริมาณปานกลาง และยังมีผลน้อยกว่า HT ในระดับประชากร · ไม่มีสถานการณ์ใดที่การดื่มระดับปานกลางเป็นปัจจัยที่สำคัญที่สุดสำหรับ ICH เพราะตารางใช้คำว่า high alcohol intake",
+   "C": "DM เพิ่มความเสี่ยง ICH เล็กน้อย (RR 1.30) ต่ำที่สุดในตาราง และสัมพันธ์กับ ischemic stroke มากกว่า · จะถูกถ้าชายที่มีทั้ง HT, ดื่มหนัก และ DM ถามว่าโรคใดในสามอย่างเพิ่มความเสี่ยง ICH <b>น้อยที่สุด</b> ซึ่ง DM มี RR ต่ำสุด",
+   "D": "Aspirin เพิ่มอัตรา ICH เพียงเล็กน้อย (ราว 0.2–0.3% ต่อปี) และไม่ควรหยุดถ้ามีข้อบ่งชี้ป้องกันโรคหัวใจ · จะถูกถ้าผู้ป่วยกิน aspirin โดยไม่มีข้อบ่งชี้เลยและถามว่าควรหยุดยาใดที่เพิ่ม bleeding risk โดยไม่จำเป็น"
+  },
+  "trap": "ประวัติพ่อเสียชีวิตจากเลือดออกในสมองอาจล่อให้คิดถึงยาหรือพันธุกรรม · ข้อสอบต้องการ<b>ปัจจัยที่แก้ไขได้และมีผลมากที่สุด</b> = HT ซึ่งเป็นสาเหตุอันดับ 1 ของ ICH",
+  "summary": [
+   "ปัจจัยแก้ไขได้ที่สำคัญที่สุดของ ICH = hypertension (RR 3.68)",
+   "ตารางหน้า 18: age/10 ปี 1.97 · male 3.73 · HT 3.68 · heavy alcohol 3.36 · smoking 1.31 · DM 1.30",
+   "ลด SBP 10 mmHg → stroke ลด ~30% (สไลด์หน้า 53)",
+   "Guideline ปัจจุบัน: BP ระยะยาว &lt; 130/80 หลังเคยมี ICH",
+   "Smoking เด่นใน SAH · heavy alcohol เพิ่มทั้ง ICH และ SAH",
+   "aspirin เพิ่ม ICH เล็กน้อย 0.2–0.3%/ปี แต่ไม่ควรหยุดถ้ามีข้อบ่งชี้ cardiovascular"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ E ความมั่นใจสูง — HT เป็น risk factor ที่สำคัญที่สุดทั้งตามสไลด์และ AHA/ASA 2022 · ข้อมูล INTERSTROKE ก็พบว่า HT อธิบายสัดส่วน ICH ในประชากรได้มากที่สุด",
+  "mnemonic": "<b>‘คุมความดัน = ป้องกันเลือดออกในสมอง’ — HT อันดับ 1 ทั้งสาเหตุและ risk factor</b>",
+  "guide": "Ariesen MJ, et al. Stroke 2003; Greenberg SM, et al. 2022 AHA/ASA Guideline for Spontaneous ICH. Stroke 2022;53:e282–e361; Steiner T, et al. ESO–EANS ICH Guideline. Eur Stroke J 2025",
+  "variants": [
+   "หญิง 50 ปีสูบบุหรี่จัด พี่สาวเป็น aneurysmal SAH → ปัจจัยแก้ไขได้ที่สำคัญคือเลิกบุหรี่และคุม BP",
+   "ชาย 58 ปีหลังรอดจาก hypertensive ICH → เป้าหมาย BP ระยะยาวต่ำกว่า 130/80",
+   "ชาย 40 ปีดื่มสุราหนักทุกวัน → เพิ่มความเสี่ยง ICH ได้ใกล้เคียง HT ในตาราง"
+  ]
+ },
+ "10": {
+  "stem": "A 74-year-old man receives intravenous alteplase and mechanical thrombectomy for a left MCA occlusion. Six hours later he becomes drowsy. CT shows blood within the hypodense infarcted territory. What is the most likely mechanism?",
+  "opts": [
+   "Rupture of a Charcot-Bouchard microaneurysm",
+   "Amyloid deposition in leptomeningeal arteries",
+   "Venous sinus thrombosis causing venous infarction",
+   "Reperfusion through a damaged blood-brain barrier",
+   "Rupture of an undiagnosed arteriovenous malformation nidus"
+  ],
+  "ans": 3,
+  "notes": "สไลด์หน้า 6 — ตัวพิมพ์: <b>Causes</b> (ของ hemorrhagic stroke) — <b>HYPERTENSION</b> (ตัวแดงตัวใหญ่) · Arterio-venous malformations (AVMs) · Aneurysms · Tumors · Coagulopathy · Medications · Alcohol/Drugs · Cerebral amyloid angiopathy · Cavernous malformations (CVMs) · Vasculopathies: dissection, moya-moya · Arterio-venous dural fistulas · Dural sinus venous thrombosis · Post infarct transformation<br>ลายมือ/ไฮไลต์หน้า 6: ดาวแดงวาดมือ 2 ดวง (★★) หลังหัวข้อ \"Causes\" · ดาวแดงเล็กหน้า HYPERTENSION · ไฮไลต์เหลือง/ม่วงทุกสาเหตุ · ลายมือหลัง HYPERTENSION: <b>\"จากการเสื่อมของ vss.\"</b> · ใต้ Post infarct transformation: <b>\"เจอเยอะขึ้นเรื่อย ๆ ∵ ischemic stroke มักได้ anti-coag, thrombolytic, mechanical thrombectomy · BBB ไม่ค่อยดีอยู่แล้ว → reperfusion : BBB แตก = induce hemorrhagic transformation\"</b><br>สไลด์หน้า 34 — ตัวพิมพ์: <b>Hemorrhagic Infarct</b> — A: <b>Mark cortical hyperdensity on plain CT scan</b> · B: Subtle findings<br>รูปในสไลด์หน้า 34: CT axial 2 ภาพ: A = บริเวณ MCA territory ซ้ายเป็นพื้นดำ (hypodense infarct) มีเส้นขาวคดตาม gyrus (cortical hyperdensity = เลือดซึม) · B = จุดขาวจาง ๆ ตามผิวสมอง (หัวลูกศรชี้) เห็นยาก<br>ลายมือ/ไฮไลต์หน้า 34: ไฮไลต์หัวข้อ + \"Mark cortical hyperdensity\" · ลายมือหลังหัวข้อ: <b>\"Post infarct hemorrhagic transformation = hypodensity ตาม territory ที่ infarct\"</b> · บนภาพ A: <b>\"พื้นดำ = infarct, เลือดค่อย ๆ ซึมตาม sulci, gyrus\"</b><br>สัญลักษณ์คณะ: ไม่มีสัญลักษณ์ที่พิมพ์มากับสไลด์ · ดาวแดงวาดมือ (จุดเน้นในไฟล์) ที่หน้า 6",
+  "kimg": [
+   "l27_p6",
+   "l27_p34"
+  ],
+  "src": "L27 Cerebrovascular Disease · สไลด์หน้า 6, 34 · ดาวแดงวาดมือหน้า 6 · ตัวพิมพ์ + ลายมือ + ไฮไลต์ + รูป",
+  "tags": [
+   "Neuro"
+  ],
+  "interp": "ผู้ป่วย MCA occlusion ได้ <b>alteplase + thrombectomy</b> แล้วซึมลง CT มี<b>เลือดอยู่ในพื้นที่ infarct</b> → ถามกลไกของ <b>hemorrhagic transformation</b>",
+  "why": "<b>Post-infarct hemorrhagic transformation</b> เกิดเมื่อเนื้อสมองและหลอดเลือดเล็กในบริเวณ infarct ขาดเลือดจน <b>blood–brain barrier เสียหาย</b> พอเลือดกลับมาไหล (<b>reperfusion</b>) จากยาละลายลิ่มเลือดหรือ thrombectomy เลือดจึงรั่วออกนอกหลอดเลือดเข้าไปในเนื้อสมองที่ตาย · CT จึงเห็น<b>พื้นดำตาม territory ของ infarct</b> และเลือดขาวเป็นจุดตาม gyrus หรือเป็นก้อนในบริเวณนั้น · ปัจจัยเสี่ยงคือ infarct ใหญ่ cardioembolic การได้ thrombolysis/thrombectomy/anticoagulant และ BP สูง · ภาวะนี้พบบ่อยขึ้นเพราะมีการรักษา reperfusion มากขึ้น (symptomatic ICH หลัง IV alteplase ราว 6%) · สไลด์หน้า 6 ลายมือ <b>\"BBB ไม่ค่อยดีอยู่แล้ว → reperfusion : BBB แตก = induce hemorrhagic transformation\"</b>",
+  "wrong": {
+   "A": "Charcot–Bouchard microaneurysm แตกคือกลไกของ hypertensive ICH ที่ deep nuclei โดยไม่มี infarct นำมาก่อน · จะถูกถ้าชายมี HT เรื้อรังที่ไม่เคยมี stroke เกิดก้อนเลือดใน putamen ทันทีขณะเบ่งถ่าย",
+   "B": "Amyloid ใน leptomeningeal artery คือ CAA ทำให้ lobar ICH ซ้ำในผู้สูงอายุ ไม่สัมพันธ์กับ reperfusion ในพื้นที่ infarct · จะถูกถ้าผู้สูงอายุมากไม่มี HT มี lobar ICH หลายครั้งและ MRI มี lobar microbleeds กระจาย",
+   "C": "Venous sinus thrombosis ทำให้ venous infarct มีเลือดออก ไม่ตาม territory ของหลอดเลือดแดง และไม่สัมพันธ์กับ thrombectomy ของ MCA · จะถูกถ้าหญิงกินยาคุมกำเนิดปวดหัวหลายวันแล้วชัก CT มีเลือดออกใน parasagittal สองข้าง",
+   "E": "AVM แตกเกิดในคนอายุน้อยและไม่ได้เกิดในพื้นที่ infarct หลังรักษา reperfusion · จะถูกถ้าวัยรุ่นมี lobar ICH ที่ CTA พบกลุ่มหลอดเลือดขดเชื่อมกับ draining vein ขนาดใหญ่"
+  },
+  "trap": "ผู้ป่วยสูงอายุชวนให้คิดถึง hypertensive ICH หรือ CAA · ตัวชี้ขาดคือ<b>เลือดอยู่ในพื้นที่ hypodense ของ infarct หลัง reperfusion</b> → hemorrhagic transformation จาก BBB เสีย",
+  "summary": [
+   "Hemorrhagic transformation = BBB ในพื้นที่ขาดเลือดเสีย + reperfusion → เลือดรั่วเข้าเนื้อสมองที่ตาย",
+   "พบมากขึ้นเพราะใช้ thrombolysis, thrombectomy, anticoagulant (ลายมือหน้า 6)",
+   "CT: พื้นดำตาม territory infarct + เลือดตาม gyrus/sulci (สไลด์หน้า 34)",
+   "ปัจจัยเสี่ยง: infarct ใหญ่ cardioembolic BP สูง น้ำตาลสูง อายุมาก",
+   "sICH หลัง IV alteplase ราว 6% → เป็นเหตุผลของเกณฑ์ BP และข้อห้ามก่อนให้ยา"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ D ความมั่นใจสูง — ตรงลายมือหน้า 6 และภาพหน้า 34 · ตำรา stroke ปัจจุบันอธิบาย hemorrhagic transformation ว่าเกิดจาก BBB disruption ร่วม reperfusion injury เป็นหลัก",
+  "mnemonic": "<b>‘ท่อรั่วแล้วเปิดน้ำ’ — BBB เสียแล้ว reperfusion → เลือดซึมใน infarct</b>",
+  "guide": "Greenberg SM, et al. 2022 AHA/ASA Guideline for Spontaneous ICH. Stroke 2022;53:e282–e361; Greenberg MS. Handbook of Neurosurgery, 10th ed. 2023 — Hemorrhagic transformation",
+  "variants": [
+   "ผู้ป่วย AF มี large MCA infarct เริ่ม anticoagulant วันที่ 2 แล้วซึมลง → hemorrhagic transformation ต้องหยุดยา",
+   "ผู้ป่วยได้ alteplase แล้วปวดหัวอาเจียน BP พุ่ง → หยุดยาละลายลิ่มเลือดทันทีแล้ว CT ด่วน",
+   "CT หลัง infarct 1 สัปดาห์เห็นจุดขาวจาง ๆ ตาม gyrus ไม่มีอาการใหม่ → petechial transformation ติดตามได้"
+  ]
+ }
+}

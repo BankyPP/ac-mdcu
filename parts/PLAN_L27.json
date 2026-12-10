@@ -1,0 +1,3111 @@
+{
+ "code": "L27",
+ "questions": 150,
+ "tier_reason": "63 หน้าเนื้อหา (ไม่นับปก p1, หน้าคั่น p14/p55/p66, p12 ❌) · ประเด็นต้องรู้ 65 × 2 = 130 + รอง 6 = 136 > 100 และ ≤ 150 → ขั้น 150 · เหลือ 14 ข้อเติมรอบที่ 3 ให้ประเด็นเน้น (ดาววาดมือ/ตัวแดง/ลายมือ/จุดต่าง guideline): P4, P13, P19, P25, P36, P38, P42, P45, P47, P50, P52, P55, P63, P64, P66, P33",
+ "points": {
+  "P1": {
+   "pages": [
+    2,
+    3
+   ],
+   "level": "M",
+   "desc": "hemorrhagic stroke 3 ชนิด: ICH = เลือดออกในเนื้อสมอง · SAH/IVH = นอกเนื้อสมอง · ischemic = ส่วนใหญ่ · trauma (EDH/SDH/contusion) แยกต่างหาก",
+   "asked": [
+    1,
+    2
+   ]
+  },
+  "P2": {
+   "pages": [
+    4
+   ],
+   "level": "M",
+   "desc": "สัดส่วน: ischemic ~80% · ICH ~10–15% · SAH ~5–10% · primary IVH < 1%",
+   "asked": [
+    3,
+    4
+   ]
+  },
+  "P3": {
+   "pages": [
+    5
+   ],
+   "level": "M",
+   "desc": "case fatality: ICH สูงสุด 50% ใน 30 วัน / 62% ใน 1 ปี · SAH 46/48 · infarct 10/23 · เหตุ: ICP สูง + inflammation มากกว่า",
+   "asked": [
+    5,
+    6
+   ]
+  },
+  "P4": {
+   "pages": [
+    6
+   ],
+   "level": "M",
+   "desc": "สาเหตุ ICH ที่พบบ่อยที่สุด = hypertension (การเสื่อมของหลอดเลือดเล็ก)",
+   "asked": [
+    7,
+    8,
+    9
+   ]
+  },
+  "P5": {
+   "pages": [
+    6,
+    34
+   ],
+   "level": "M",
+   "desc": "post-infarct hemorrhagic transformation: พบมากขึ้นเพราะ thrombolysis/thrombectomy/anticoag · BBB เสียแล้ว + reperfusion → เลือดออก · CT พื้นดำตาม territory + เลือดตาม gyrus",
+   "asked": [
+    10,
+    11
+   ]
+  },
+  "P6": {
+   "pages": [
+    7
+   ],
+   "level": "M",
+   "desc": "อาการ: sudden onset deficit + ICP สูง (headache, N/V, ↓LOC) · headache เด่น SAH · seizure เด่น AVM (lesion ถึง cortex) · ischemic อาการตาม territory, hemorrhagic ไม่ตาม territory",
+   "asked": [
+    12,
+    13
+   ]
+  },
+  "P7": {
+   "pages": [
+    8
+   ],
+   "level": "M",
+   "desc": "basal ganglia ICH: massive contralateral hemiparesis + hemisensory loss + homonymous hemianopia · aphasia (dominant) · ตาเบนเข้าหาด้าน hematoma",
+   "asked": [
+    14,
+    15
+   ]
+  },
+  "P8": {
+   "pages": [
+    8,
+    17
+   ],
+   "level": "M",
+   "desc": "cerebellar ICH: severe headache, N/V, vertigo, dysarthria, hemiataxia, meningism, hydrocephalus, small reactive pupils, skew deviation, ซึมลงช้า ๆ → ต้องจับเร็ว",
+   "asked": [
+    16,
+    17
+   ]
+  },
+  "P9": {
+   "pages": [
+    8,
+    17
+   ],
+   "level": "M",
+   "desc": "brainstem (pontine) ICH: coma, pinpoint pupils, cranial nerve palsy, gaze paresis, decerebration, หายใจผิดปกติ · พยากรณ์แย่สุด · ผ่าตัดยาก",
+   "asked": [
+    18,
+    19
+   ]
+  },
+  "P10": {
+   "pages": [
+    8
+   ],
+   "level": "m",
+   "desc": "thalamus = massive hemiplegia ± hemisensory loss · internal capsule = hemisensory loss ± hemianopia/ataxia · intraventricular = autonomic change, vomiting, deterioration เร็ว, hydrocephalus · cortex = focal deficit + seizure",
+   "asked": [
+    20
+   ]
+  },
+  "P11": {
+   "pages": [
+    9
+   ],
+   "level": "M",
+   "desc": "initial assessment: ซักจากญาติ/พยานถ้าผู้ป่วยซึม · trauma (ล้มก่อนหรือวูบก่อน · ประกัน) · HT · prior stroke · DM · smoking · alcohol/drugs · warfarin/aspirin/antithrombotic",
+   "asked": [
+    21,
+    22
+   ]
+  },
+  "P12": {
+   "pages": [
+    10
+   ],
+   "level": "M",
+   "desc": "routine lab: CBC · PT/PTT · electrolytes (Na ผิดปกติ → ซึม) · BUN/Cr (ไตวาย → ซึม + coagulopathy) · glucose (hypo/hyper → ซึม) · EKG (cardioembolic · MI อาจผ่าตัดไม่ได้) · CXR · toxicology/pregnancy (optional)",
+   "asked": [
+    23,
+    24
+   ]
+  },
+  "P13": {
+   "pages": [
+    11
+   ],
+   "level": "M",
+   "desc": "CT ไม่ฉีดสี = ตรวจแรก/gold standard ภาวะเฉียบพลัน (stroke fast track · trauma และ non-trauma) · เลือดใหม่ hyperdense · ischemic hypodense",
+   "asked": [
+    25,
+    26,
+    27
+   ]
+  },
+  "P14": {
+   "pages": [
+    11
+   ],
+   "level": "M",
+   "desc": "CT evolution: 1 d ขาวชัด → 3 wk จางลงจากขอบ (macrophage กินเลือด, ring) → 10 wk hypodense แยกจาก infarct เก่าไม่ได้ (แต่รักษาป้องกันคล้ายกัน) · ต้อง localize จากอาการก่อนเพราะ CT อาจมีรอยเก่า",
+   "asked": [
+    28,
+    29
+   ]
+  },
+  "P15": {
+   "pages": [
+    11,
+    13
+   ],
+   "level": "M",
+   "desc": "CTA เมื่อสงสัยหลอดเลือดผิดปกติ (stroke in the young → ruptured AVM) · calcification ปกติ (globus pallidus, pineal, tentorium, choroid plexus) vs ผิดที่ (wedge ติด cortex = AVM) → vascular study",
+   "asked": [
+    30,
+    31
+   ]
+  },
+  "P16": {
+   "pages": [
+    11
+   ],
+   "level": "m",
+   "desc": "CT with contrast: aneurysm/AVM/tumor (tumor: มีอาการนำมาก่อน ไม่ sudden) · ต้องดูไต (Cr)",
+   "asked": [
+    32
+   ]
+  },
+  "P17": {
+   "pages": [
+    11
+   ],
+   "level": "M",
+   "desc": "MRI/MRA: เห็น structural lesion, edema, herniation ชัด ดูเนื้อสมองดีกว่า CT แต่นาน ไม่เหมาะเร่งด่วน · DSA = gold standard vascular study แต่ invasive มีเฉพาะ รร.แพทย์ → CTA/MRA แทนได้",
+   "asked": [
+    33,
+    34
+   ]
+  },
+  "P18": {
+   "pages": [
+    13
+   ],
+   "level": "M",
+   "desc": "ข้อบ่งชี้ DSA: SAH · abnormal calcification · obvious vascular abnormality · blood in unusual location · no obvious source e.g. primary IVH",
+   "asked": [
+    35,
+    36
+   ]
+  },
+  "P19": {
+   "pages": [
+    15,
+    16
+   ],
+   "level": "M",
+   "desc": "ตำแหน่ง ICH: deep (basal ganglia/putamen) พบมากที่สุดในตาราง · lobar ~30% → อาจมีโรคอื่นแฝง (AVM, hemorrhagic transformation, dural venous sinus thrombosis, dAVF) ต้อง consult/หาสาเหตุ",
+   "asked": [
+    37,
+    38,
+    39
+   ]
+  },
+  "P20": {
+   "pages": [
+    16,
+    19
+   ],
+   "level": "M",
+   "desc": "หลอดเลือด: basal ganglia = lenticulostriate (perforating จาก MCA) · thalamus = thalamoperforating/geniculate (PCA/PComm) · pons = basilar perforating · cerebellum = circumferential · pathophysiology เดียวกับ lacunar infarct",
+   "asked": [
+    40,
+    41
+   ]
+  },
+  "P21": {
+   "pages": [
+    17
+   ],
+   "level": "M",
+   "desc": "long-term mortality: cerebellum รอดดีสุด (early detection + surgical decompression กลับมาเดินได้) · brainstem แย่สุด",
+   "asked": [
+    42,
+    43
+   ]
+  },
+  "P22": {
+   "pages": [
+    18
+   ],
+   "level": "M",
+   "desc": "risk factors ICH: อายุ (ทุก 10 ปี RR 2) · ชาย 3.7 · HT 3.7 · alcohol 3.4 · smoking 1.3 · DM 1.3 = risk factor cerebro/cardiovascular",
+   "asked": [
+    44,
+    45
+   ]
+  },
+  "P23": {
+   "pages": [
+    19
+   ],
+   "level": "M",
+   "desc": "hypertensive hemorrhage: small penetrating arteries (lenticulostriate, thalamic perforators) ถูก HT ทำลาย = hyalinosis/lipohyalinosis · Charcot–Bouchard microaneurysm แตก",
+   "asked": [
+    46,
+    47
+   ]
+  },
+  "P24": {
+   "pages": [
+    19,
+    39
+   ],
+   "level": "m",
+   "desc": "hypertensive ICH มี hematoma enlargement และ peri-hematoma edema ต่อหลังเลือดออกครั้งแรก",
+   "asked": [
+    48
+   ]
+  },
+  "P25": {
+   "pages": [
+    20
+   ],
+   "level": "M",
+   "desc": "AVM: congenital · nidus ไม่มี capillary · 4% ของ ICH · วินิจฉัยก่อนอายุ 40 (20–40) · rupture 2–4%/ปี · แตกซ้ำ 18% ในปีแรก",
+   "asked": [
+    49,
+    50,
+    51
+   ]
+  },
+  "P26": {
+   "pages": [
+    21
+   ],
+   "level": "M",
+   "desc": "AVM อาการแรก: hemorrhage 65% · seizure 15–35% · headache 15% · focal deficit < 10% · asymptomatic 2–4% · MRI + angiography จำเป็นต่อการวางแผน (lobe ไหน feeder อะไร)",
+   "asked": [
+    52,
+    53
+   ]
+  },
+  "P27": {
+   "pages": [
+    22
+   ],
+   "level": "M",
+   "desc": "เคส 15 ปี ปวดหัวไม่มี deficit lobar ICH (ก้อนกลมมีก้อนใน, subfalcine) → angiography AVM feed by ACA → รักษาได้",
+   "asked": [
+    54,
+    55
+   ]
+  },
+  "P28": {
+   "pages": [
+    23
+   ],
+   "level": "M",
+   "desc": "AVM treatment: surgery · endovascular embolization · radiosurgery · combined (เลือกตามขนาด ตำแหน่ง deep/eloquent drainage)",
+   "asked": [
+    56,
+    57
+   ]
+  },
+  "P29": {
+   "pages": [
+    24
+   ],
+   "level": "M",
+   "desc": "ICH ในเด็ก: AVM 44% อันดับ 1 · aneurysm 34% · moyamoya 6% → ต้อง vascular study",
+   "asked": [
+    58,
+    59
+   ]
+  },
+  "P30": {
+   "pages": [
+    25
+   ],
+   "level": "M",
+   "desc": "CAA: amyloid β (congophilic) ในผนังหลอดเลือด cortical/leptomeningeal · สัมพันธ์ Alzheimer · lobar ICH หลายครั้ง/ซ้ำ ในผู้สูงอายุไม่มี HT (>70–80)",
+   "asked": [
+    60,
+    61
+   ]
+  },
+  "P31": {
+   "pages": [
+    25,
+    26
+   ],
+   "level": "M",
+   "desc": "CAA วินิจฉัย definite ต้องพยาธิ แต่ส่วนใหญ่ไม่ตัดชิ้นเนื้อ → Boston 2.0 probable จาก MRI (lobar microbleeds/siderosis) · ความชุกเพิ่มตามอายุ (60s 22% → >90 60%)",
+   "asked": [
+    62,
+    63
+   ]
+  },
+  "P32": {
+   "pages": [
+    27
+   ],
+   "level": "M",
+   "desc": "cavernoma: ความผิดปกติของ small vein เลือดค่อย ๆ ซึม (ไม่ sudden) · อาการน้อยกว่าภาพ (ร่างกายปรับตัว) · tumor-like waxing–waning · 63–81% supratentorial · พยาธิ sinusoid บุ endothelium ชั้นเดียว ไม่มี elastin/กล้ามเนื้อ ไม่มีเนื้อสมองคั่น",
+   "asked": [
+    64,
+    65
+   ]
+  },
+  "P33": {
+   "pages": [
+    28
+   ],
+   "level": "M",
+   "desc": "cavernoma: angiography negative (occult) · MRI gradient-echo/SWI ไวที่สุด (blooming) · presentation hemorrhage/seizure/focal deficit",
+   "asked": [
+    66,
+    67,
+    68
+   ]
+  },
+  "P34": {
+   "pages": [
+    29
+   ],
+   "level": "M",
+   "desc": "sympathomimetic (amphetamine, PPA, pseudoephedrine) → acute hypertension + angiographic vasculitis-like (beading) → ICH คนอายุน้อย",
+   "asked": [
+    69,
+    70
+   ]
+  },
+  "P35": {
+   "pages": [
+    30
+   ],
+   "level": "M",
+   "desc": "ยา: warfarin เสี่ยง ICH สูงกว่า aspirin · warfarin+aspirin สูงสุด 0.5–1%/ปี · aspirin 0.2–0.3%/ปี · ประชากรทั่วไป 0.15%",
+   "asked": [
+    71,
+    72
+   ]
+  },
+  "P36": {
+   "pages": [
+    31,
+    32
+   ],
+   "level": "M",
+   "desc": "tumor: เลือด + ก้อนกลม → CT with contrast/MRI · ซักประวัติมะเร็ง · metastasis (melanoma, RCC, choriocarcinoma, lung) มากกว่า primary (GBM, pituitary adenoma → apoplexy)",
+   "asked": [
+    73,
+    74,
+    75
+   ]
+  },
+  "P37": {
+   "pages": [
+    33
+   ],
+   "level": "M",
+   "desc": "dural AVF: หลอดเลือดแดงเยื่อหุ้มสมองต่อตรงเข้า vein/sinus → vein ตึง แตก → lobar hemorrhage · รอยรั่วที่ dura",
+   "asked": [
+    76
+   ]
+  },
+  "P38": {
+   "pages": [
+    35,
+    36
+   ],
+   "level": "M",
+   "desc": "hematoma growth: เกิดมากที่สุดชั่วโมงแรก (26%) ลดลงตามเวลา >6 ชม. 1.4% · ~1/4 ของผู้ป่วย · มักจบใน ~6 ชม. · หลัง 6 ชม. ไม่โตแต่บวมได้",
+   "asked": [
+    77,
+    78,
+    79
+   ]
+  },
+  "P39": {
+   "pages": [
+    37
+   ],
+   "level": "M",
+   "desc": "ICH volume = A×B×C/2 (A ยาวสุด · B ตั้งฉาก · C = จำนวน slice × ความหนา) มาจาก 4/3πr³",
+   "asked": [
+    80,
+    81
+   ]
+  },
+  "P40": {
+   "pages": [
+    37
+   ],
+   "level": "m",
+   "desc": "describe hematoma: lobe/ตำแหน่ง · structure ที่ involve · ข้าง · ขนาด · ปริมาตร",
+   "asked": [
+    82
+   ]
+  },
+  "P41": {
+   "pages": [
+    38
+   ],
+   "level": "M",
+   "desc": "angiographic yield (putamen/thalamus/posterior fossa): อายุ ≤45 ไม่มี HT 48% · >45 ไม่มี HT 7% · มี HT 0% → คนอายุน้อยไม่มี HT ต้อง angiography",
+   "asked": [
+    83,
+    84
+   ]
+  },
+  "P42": {
+   "pages": [
+    39
+   ],
+   "level": "M",
+   "desc": "secondary injury: avalanche/snowball · shift → secondary infarct/hemorrhage, herniation (uncal, subfalcine กด ACA ตรงข้าม) · hydrocephalus (กด CSF tract) · early edema peak 4–5 วัน (cytokine) · delayed edema 2–4 สัปดาห์ · แย่สุด 3–4 วันแรก → admit ทุกราย",
+   "asked": [
+    85,
+    86,
+    87
+   ]
+  },
+  "P43": {
+   "pages": [
+    40
+   ],
+   "level": "M",
+   "desc": "รักษา: admit stroke unit/ICU · เป้าหมาย: ป้องกันตายเร็วจาก herniation · ลดพิการจากก้อน+secondary injury · ฟื้นฟูเร็ว",
+   "asked": [
+    88,
+    89
+   ]
+  },
+  "P44": {
+   "pages": [
+    41
+   ],
+   "level": "M",
+   "desc": "fluid: NSS (isotonic) ไม่ให้น้ำตาล (ช่วงแรกน้ำตาลสูง + น้ำอิสระทำให้บวม) · glucose target 140–180 mg/dL",
+   "asked": [
+    90,
+    91
+   ]
+  },
+  "P45": {
+   "pages": [
+    41
+   ],
+   "level": "M",
+   "desc": "steroid ห้าม (ไม่ลด ICP ใน ICH) · AED: สไลด์ brief prophylactic ใน lobar (esp AVM) ไม่ต้องให้ทุกราย → guideline ปัจจุบันไม่ให้ prophylaxis",
+   "asked": [
+    92,
+    93,
+    94
+   ]
+  },
+  "P46": {
+   "pages": [
+    42
+   ],
+   "level": "M",
+   "desc": "temperature management: มีไข้ให้ลดไข้ (ไข้เพิ่ม metabolism/สมองบาดเจ็บ) · ไม่ทำ cooling ป้องกัน",
+   "asked": [
+    95
+   ]
+  },
+  "P47": {
+   "pages": [
+    42
+   ],
+   "level": "M",
+   "desc": "reversal: warfarin → vitamin K IV + FFP (สไลด์) / 4F-PCC (ปัจจุบัน) · heparin → protamine · antiplatelet → platelet transfusion questionable (ปัจจุบันอันตรายถ้าไม่ผ่าตัด) · DDAVP · thrombolytic → cryoprecipitate",
+   "asked": [
+    96,
+    97,
+    98
+   ]
+  },
+  "P48": {
+   "pages": [
+    43
+   ],
+   "level": "M",
+   "desc": "DVT prevention: mobilize เมื่อก้อน stable · IPC (สไลด์ compression stockings) · LMWH/heparin หลังก้อนคงที่ 24–48 ชม. · nutrition ใน subacute phase 1–2 วัน",
+   "asked": [
+    99,
+    100
+   ]
+  },
+  "P49": {
+   "pages": [
+    43
+   ],
+   "level": "m",
+   "desc": "rehabilitation + psychosocial support เป็นส่วนหนึ่งของการรักษา · ให้อาหารเมื่อ stable (หลัง swallow screen)",
+   "asked": [
+    101
+   ]
+  },
+  "P50": {
+   "pages": [
+    44
+   ],
+   "level": "M",
+   "desc": "ICP: head up 30° · CSF drainage (EVD โดย NeuroSx ห้าม GP LP) · analgesia/sedation · 20% mannitol 0.5–1 g/kg (ซื้อเวลา) · hyperventilation PaCO₂ 30–35 ชั่วคราว · barbiturate coma",
+   "asked": [
+    102,
+    103,
+    104
+   ]
+  },
+  "P51": {
+   "pages": [
+    45
+   ],
+   "level": "M",
+   "desc": "BP: สูง → ก้อนโต · ต่ำ → CPP ลด · CPP = MAP − ICP (≥ 60–70) · AHA 2007: SBP > 200/MAP > 150 aggressive · > 180 + ICP สูง → CPP 60–80 · ไม่มี ICP → 160/90",
+   "asked": [
+    105,
+    106
+   ]
+  },
+  "P52": {
+   "pages": [
+    45,
+    47
+   ],
+   "level": "M",
+   "desc": "INTERACT: target 140 ลดก้อนโต (36% vs 14%) · AHA 2022: SBP 150–220 → 140 (คง 130–150) เริ่มใน 2 ชม. ห้าม < 130 · ลายมือ 160–180 เก่า",
+   "asked": [
+    107,
+    108,
+    109
+   ]
+  },
+  "P53": {
+   "pages": [
+    46
+   ],
+   "level": "M",
+   "desc": "ยาลด BP IV: nicardipine (CCB) · labetalol (β-blocker) เป็นหลัก · esmolol, enalapril, hydralazine, nitroprusside, NTG",
+   "asked": [
+    110,
+    111
+   ]
+  },
+  "P54": {
+   "pages": [
+    48,
+    49
+   ],
+   "level": "M",
+   "desc": "STICH: early surgery ใน supratentorial ICH ไม่ดีกว่า initial conservative (favourable 26 vs 24%) · craniotomy ไม่ใช่ทุกราย",
+   "asked": [
+    112,
+    113
+   ]
+  },
+  "P55": {
+   "pages": [
+    50
+   ],
+   "level": "M",
+   "desc": "craniotomy: cerebellar hemorrhage > 3 cm ที่ neuro แย่ลง/กดก้านสมอง/hydrocephalus → รีบผ่า · lobar clot ภายใน 1 cm จากผิว",
+   "asked": [
+    114,
+    115,
+    116
+   ]
+  },
+  "P56": {
+   "pages": [
+    51
+   ],
+   "level": "M",
+   "desc": "MIS: endoscopic aspiration (scope ดูด clot) · stereotactic + thrombolysis · ทางเลือกลดการทำลายสมอง (ENRICH lobar)",
+   "asked": [
+    117,
+    118
+   ]
+  },
+  "P57": {
+   "pages": [
+    52
+   ],
+   "level": "M",
+   "desc": "decompressive craniectomy: ก้อนใหญ่มาก/ICP ดื้อยา → life-saving ลด ICP protect สมองที่เหลือ",
+   "asked": [
+    119,
+    120
+   ]
+  },
+  "P58": {
+   "pages": [
+    53
+   ],
+   "level": "M",
+   "desc": "recurrent ICH risk: อายุ > 65 · HT · smoking · heavy alcohol · ลด SBP 10 mmHg → stroke ลด ~30%",
+   "asked": [
+    121,
+    122
+   ]
+  },
+  "P59": {
+   "pages": [
+    54
+   ],
+   "level": "M",
+   "desc": "annual recurrent hemorrhage: aneurysm 50% ใน 6 เดือน (สูงสุด) · AVM 18% · CAA 10.5% · cavernoma 4.5% · HT 2% · venous angioma 0.15%",
+   "asked": [
+    123,
+    124
+   ]
+  },
+  "P60": {
+   "pages": [
+    56
+   ],
+   "level": "M",
+   "desc": "SAH: ตายก่อนถึง รพ. 20% · mortality 32–67% · กลับไปทำงาน/ใช้ชีวิตเดิม < 1/3 · NeuroSx มีบทบาทมากกว่า ICH",
+   "asked": [
+    125,
+    126
+   ]
+  },
+  "P61": {
+   "pages": [
+    57
+   ],
+   "level": "M",
+   "desc": "SAH สาเหตุอันดับ 1 = ruptured aneurysm (saccular) → ต้อง vascular study · พบหลายลูก 25%",
+   "asked": [
+    127,
+    128
+   ]
+  },
+  "P62": {
+   "pages": [
+    58
+   ],
+   "level": "m",
+   "desc": "risk factors SAH: smoking · HT · excessive alcohol · nonwhite (คล้าย ICH)",
+   "asked": [
+    129
+   ]
+  },
+  "P63": {
+   "pages": [
+    59
+   ],
+   "level": "M",
+   "desc": "SAH อาการ: sudden severe headache · ↓consciousness · neck stiffness (meningeal irritation) · subhyaloid/vitreous hemorrhage 25% · focal deficit · CN III palsy",
+   "asked": [
+    130,
+    131,
+    132
+   ]
+  },
+  "P64": {
+   "pages": [
+    60
+   ],
+   "level": "M",
+   "desc": "CT: sensitivity 93–100% ขึ้นกับเวลา (เร็วไวกว่า) · aneurysm แตกเป็น ICH/IVH ได้ (mimic ICH/lobar) — MCA bifurcation → temporal + Sylvian · ACoA → frontal + IVH",
+   "asked": [
+    133,
+    134,
+    135
+   ]
+  },
+  "P65": {
+   "pages": [
+    61
+   ],
+   "level": "M",
+   "desc": "CT ลบแต่สงสัย → LP · xanthochromia (bilirubin) เกิด 2–12 ชม. หายใน 2 สัปดาห์",
+   "asked": [
+    136,
+    137
+   ]
+  },
+  "P66": {
+   "pages": [
+    62
+   ],
+   "level": "M",
+   "desc": "traumatic tap vs true SAH: opening pressure ปกติ vs สูง · xanthochromia ไม่มี vs มี · 3-tube RBC ลดลง vs คงที่ · clot เกิดได้ vs ไม่มี · crenated RBC/erythrophage ไม่มี vs มี",
+   "asked": [
+    138,
+    139,
+    140
+   ]
+  },
+  "P67": {
+   "pages": [
+    63
+   ],
+   "level": "M",
+   "desc": "flowchart: suspected SAH → CT (+) → angiography · CT (−) → LP (+) → angiography · (−) → no SAH · aneurysm → clipping/coiling + medical · ไม่พบ + perimesencephalic → medical · ไม่ใช่ → angiography ซ้ำ",
+   "asked": [
+    141,
+    142
+   ]
+  },
+  "P68": {
+   "pages": [
+    64
+   ],
+   "level": "M",
+   "desc": "รักษา aSAH: clipping (ผ่าไปหนีบ) · trapping ± bypass · coiling (สายสวนใส่ขดลวด) · medical: กันแตกซ้ำ, คุม BP, vasospasm (nimodipine)",
+   "asked": [
+    143,
+    144
+   ]
+  },
+  "P69": {
+   "pages": [
+    65
+   ],
+   "level": "M",
+   "desc": "เลือก coiling vs clipping: elder/poor grade → coil · wide-neck → clip · posterior circulation → coil · มีก้อนเลือด mass lesion → clip · contrast adverse effect → coil มีความเสี่ยง",
+   "asked": [
+    145,
+    146
+   ]
+  },
+  "P70": {
+   "pages": [
+    67
+   ],
+   "level": "M",
+   "desc": "IVH: primary (เลือดใน ventricle อย่างเดียว พบน้อย) → vascular imaging หา AVM/aneurysm/moyamoya/tumor · secondary = 40% ของ ICH ใกล้ ventricle มักเป็น hypertensive ไม่ต้อง work up ต่อ",
+   "asked": [
+    147,
+    148
+   ]
+  },
+  "P71": {
+   "pages": [
+    68
+   ],
+   "level": "M",
+   "desc": "รักษา IVH: EVD (เจาะระบาย) · ใส่ fibrinolytic (urokinase/tPA) ผ่าน EVD · CSF shunt ระยะยาวสำหรับ hydrocephalus",
+   "asked": [
+    149,
+    150
+   ]
+  }
+ },
+ "qs": {
+  "1": {
+   "pt": [
+    "P1"
+   ],
+   "pages": [
+    2,
+    3
+   ],
+   "angle": "ผู้ป่วยปวดหัวเฉียบพลัน CT เลือดอยู่ใน basal cistern/ร่อง sulci ไม่มีก้อนในเนื้อสมอง → จัดเป็น hemorrhagic stroke ชนิดใด (SAH = นอกเนื้อสมอง)",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": false,
+   "short": false,
+   "ans": "C"
+  },
+  "2": {
+   "pt": [
+    "P1"
+   ],
+   "pages": [
+    2,
+    3
+   ],
+   "angle": "ชายสูงอายุล้มหัวฟาดพื้นพบเลือดรูปเลนส์/จันทร์เสี้ยว → ไม่จัดเป็น spontaneous hemorrhagic stroke (trauma: EDH/SDH/contusion) เทียบกับ ICH ที่ไม่ใช่อุบัติเหตุ",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": true,
+   "short": false,
+   "ans": "E"
+  },
+  "3": {
+   "pt": [
+    "P2"
+   ],
+   "pages": [
+    4
+   ],
+   "angle": "ผู้ป่วย stroke ใหม่ 100 ราย → คาดว่าเป็น ICH ประมาณกี่ราย (10–15)",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": true,
+   "short": false,
+   "ans": "B"
+  },
+  "4": {
+   "pt": [
+    "P2"
+   ],
+   "pages": [
+    4
+   ],
+   "angle": "ภาวะใดพบน้อยที่สุดในบรรดา stroke (primary IVH < 1%)",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": false,
+   "short": false,
+   "ans": "C"
+  },
+  "5": {
+   "pt": [
+    "P3"
+   ],
+   "pages": [
+    5
+   ],
+   "angle": "เทียบ 3 ชนิด stroke → ชนิดใดตายใน 30 วันสูงที่สุด (primary ICH ~50%)",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": false,
+   "short": false,
+   "ans": "D"
+  },
+  "6": {
+   "pt": [
+    "P3"
+   ],
+   "pages": [
+    5
+   ],
+   "angle": "ญาติถามพยากรณ์ ICH vs infarct ขนาดใกล้กัน → เหตุผลที่ ICH ตายมากกว่า (ICP สูง/mass effect + inflammation)",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": false,
+   "short": false,
+   "ans": "E"
+  },
+  "7": {
+   "pt": [
+    "P4"
+   ],
+   "pages": [
+    6
+   ],
+   "angle": "ชาย 62 ปี HT คุมไม่ดี ICH ที่ putamen → สาเหตุที่พบบ่อยที่สุด",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": false,
+   "short": false,
+   "ans": "C"
+  },
+  "8": {
+   "pt": [
+    "P4"
+   ],
+   "pages": [
+    6
+   ],
+   "angle": "ผู้ป่วย ICH deep อายุ 68 มี LVH/hypertensive retinopathy → กลไกหลักของโรค (degeneration ของ small penetrating arteries จาก HT)",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": false,
+   "short": false,
+   "ans": "C"
+  },
+  "9": {
+   "pt": [
+    "P4"
+   ],
+   "pages": [
+    6
+   ],
+   "angle": "นิสิตถามสาเหตุ spontaneous ICH ที่ป้องกันได้มากที่สุดในประชากร → HT",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": false,
+   "short": true,
+   "ans": "E"
+  },
+  "10": {
+   "pt": [
+    "P5"
+   ],
+   "pages": [
+    6,
+    34
+   ],
+   "angle": "ผู้ป่วย ischemic stroke ได้ IV thrombolysis/thrombectomy แล้วซึมลง CT พบเลือดในบริเวณ infarct → กลไก (BBB เสีย + reperfusion)",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": false,
+   "short": false,
+   "ans": "D"
+  },
+  "11": {
+   "pt": [
+    "P5"
+   ],
+   "pages": [
+    6,
+    34
+   ],
+   "angle": "ผู้ป่วย AF ได้ anticoagulant หลัง large MCA infarct แล้วอาการแย่ลง CT พื้นดำทั้ง territory + เส้นขาวตาม gyrus → dx hemorrhagic transformation",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": false,
+   "short": false,
+   "ans": "B"
+  },
+  "12": {
+   "pt": [
+    "P6"
+   ],
+   "pages": [
+    7
+   ],
+   "angle": "ผู้ป่วยอ่อนแรงครึ่งซีกเฉียบพลัน + ปวดหัว อาเจียน ซึม → กลุ่มอาการ headache/N/V/ซึมอธิบายด้วยอะไร (ICP สูง)",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": false,
+   "short": true,
+   "ans": "A"
+  },
+  "13": {
+   "pt": [
+    "P6"
+   ],
+   "pages": [
+    7
+   ],
+   "angle": "หญิง 24 ปี ชักเกร็งกระตุกครั้งแรก CT มีเลือด lobar ติด cortex → สาเหตุที่ต้องนึกถึงมากที่สุด (AVM) และทำไมชัก (lesion involve cortex)",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": false,
+   "short": false,
+   "ans": "A"
+  },
+  "14": {
+   "pt": [
+    "P7"
+   ],
+   "pages": [
+    8
+   ],
+   "angle": "ชายขวาถนัด ICH ที่ left putamen → อาการที่เข้ากันได้ (right hemiparesis + aphasia + ตาเบนไปซ้าย)",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": false,
+   "short": true,
+   "ans": "A"
+  },
+  "15": {
+   "pt": [
+    "P7"
+   ],
+   "pages": [
+    8
+   ],
+   "angle": "ผู้ป่วย ICH มีตาทั้งสองเบนไปทางซ้ายร่วมอ่อนแรงซีกขวา → ตำแหน่งรอยโรค (left basal ganglia)",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": false,
+   "short": false,
+   "ans": "B"
+  },
+  "16": {
+   "pt": [
+    "P8"
+   ],
+   "pages": [
+    8,
+    17
+   ],
+   "angle": "ชาย 65 ปี HT ปวดท้ายทอย อาเจียน เวียนหัว เดินเซ ไม่อ่อนแรงแขนขา → ตำแหน่ง ICH ที่ต้องนึกถึง (cerebellum)",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": false,
+   "short": false,
+   "ans": "B"
+  },
+  "17": {
+   "pt": [
+    "P8"
+   ],
+   "pages": [
+    8,
+    17
+   ],
+   "angle": "ผู้ป่วย cerebellar ICH ระหว่างสังเกตอาการค่อย ๆ ซึมลง → กลไกที่ต้องระวัง (hydrocephalus/กดก้านสมอง)",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": true,
+   "short": false,
+   "ans": "D"
+  },
+  "18": {
+   "pt": [
+    "P9"
+   ],
+   "pages": [
+    8,
+    17
+   ],
+   "angle": "ผู้ป่วย coma ทันที รูม่านตาเล็กเท่าเข็มหมุดสองข้าง หายใจผิดปกติ ไม่ได้ใช้ opioid → ตำแหน่ง ICH (pons)",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": false,
+   "short": false,
+   "ans": "B"
+  },
+  "19": {
+   "pt": [
+    "P9"
+   ],
+   "pages": [
+    8,
+    17
+   ],
+   "angle": "ญาติถามพยากรณ์ pontine hemorrhage เทียบ cerebellar → brainstem แย่สุดและผ่าตัดยาก",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": false,
+   "short": true,
+   "ans": "A"
+  },
+  "20": {
+   "pt": [
+    "P10"
+   ],
+   "pages": [
+    8
+   ],
+   "angle": "ผู้ป่วย ICH มีชาครึ่งซีกเด่น + อ่อนแรงครึ่งซีก ตามองลงล่าง → ตำแหน่ง (thalamus)",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": false,
+   "short": false,
+   "ans": "E"
+  },
+  "21": {
+   "pt": [
+    "P11"
+   ],
+   "pages": [
+    9
+   ],
+   "angle": "ผู้ป่วยซึมพบนอนในห้องน้ำมีแผลศีรษะ CT ก้อนเลือดใน putamen → ประวัติจากพยานที่สำคัญที่สุดเพื่อแยกว่าล้มเพราะวูบ (spontaneous ICH) หรือ trauma",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": false,
+   "short": true,
+   "ans": "E"
+  },
+  "22": {
+   "pt": [
+    "P11"
+   ],
+   "pages": [
+    9
+   ],
+   "angle": "ผู้ป่วย ICH ที่ซึม สื่อสารไม่ได้ → ข้อมูลยาที่ต้องรีบถามญาติก่อน (warfarin/antithrombotic) เพราะเปลี่ยนการรักษาทันที",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": false,
+   "short": false,
+   "ans": "C"
+  },
+  "23": {
+   "pt": [
+    "P12"
+   ],
+   "pages": [
+    10
+   ],
+   "angle": "ผู้ป่วย ICH ซึมมากเกินขนาดก้อน → lab ที่ช่วยหาเหตุซึมอื่นที่แก้ได้ (glucose/Na/BUN-Cr)",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": false,
+   "short": false,
+   "ans": "A"
+  },
+  "24": {
+   "pt": [
+    "P12"
+   ],
+   "pages": [
+    10
+   ],
+   "angle": "ก่อนผ่าตัดเอาก้อนเลือดออก EKG พบ ST elevation → ความหมายของ EKG ในชุด lab ICH (MI ทำให้ผ่าตัดไม่ได้/เลื่อน)",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": false,
+   "short": false,
+   "ans": "E"
+  },
+  "25": {
+   "pt": [
+    "P13"
+   ],
+   "pages": [
+    11
+   ],
+   "angle": "ผู้ป่วยอ่อนแรงเฉียบพลัน 1 ชม. ใน stroke fast track → imaging แรก (CT ไม่ฉีดสี)",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": false,
+   "short": false,
+   "ans": "A"
+  },
+  "26": {
+   "pt": [
+    "P13"
+   ],
+   "pages": [
+    11
+   ],
+   "angle": "CT ไม่ฉีดสีพบรอยโรคสีขาวใน thalamus → แปลว่าอะไร (เลือดใหม่ hyperdense) เทียบ infarct ที่ hypodense",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": false,
+   "short": true,
+   "ans": "C"
+  },
+  "27": {
+   "pt": [
+    "P13"
+   ],
+   "pages": [
+    11
+   ],
+   "angle": "รพ.ชุมชนมี CT และ MRI → ผู้ป่วยสงสัย stroke 40 นาที ควรเลือก CT เพราะ time is brain (MRI นาน)",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": false,
+   "short": false,
+   "ans": "C"
+  },
+  "28": {
+   "pt": [
+    "P14"
+   ],
+   "pages": [
+    11
+   ],
+   "angle": "ผู้ป่วยมา 3 สัปดาห์หลังเริ่มอาการ CT พบรอยโรค isodense มีวงขอบ → อธิบายภาพ (เลือดเริ่มถูกกิน/ดูดซึม)",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": false,
+   "short": false,
+   "ans": "E"
+  },
+  "29": {
+   "pt": [
+    "P14"
+   ],
+   "pages": [
+    11
+   ],
+   "angle": "CT ผู้ป่วยสูงอายุมี hypodense หลายจุด + อาการใหม่ซีกขวา → หลักการอ่าน (localize จากอาการก่อน แยกรอยเก่าจากใหม่)",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": false,
+   "short": true,
+   "ans": "E"
+  },
+  "30": {
+   "pt": [
+    "P15"
+   ],
+   "pages": [
+    11,
+    13
+   ],
+   "angle": "ชาย 19 ปี ไม่มี HT ICH lobar → investigation ถัดไป (CTA)",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": false,
+   "short": false,
+   "ans": "C"
+  },
+  "31": {
+   "pt": [
+    "P15"
+   ],
+   "pages": [
+    11,
+    13
+   ],
+   "angle": "CT ไม่ฉีดสีพบ calcification รูปลิ่มติด cortex ร่วมเลือดออก → ส่งอะไรต่อ (vascular study) และตำแหน่ง calcification ที่ปกติ",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": false,
+   "short": false,
+   "ans": "C"
+  },
+  "32": {
+   "pt": [
+    "P16"
+   ],
+   "pages": [
+    11
+   ],
+   "angle": "ผู้ป่วยมีปวดหัวและอ่อนแรงค่อยเป็นค่อยไป 3 สัปดาห์ แล้วแย่ลงเฉียบพลัน CT ก้อนเลือดรูปร่างไม่เรียบ → investigation ถัดไป (CT/MRI with contrast หา tumor)",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": false,
+   "short": false,
+   "ans": "D"
+  },
+  "33": {
+   "pt": [
+    "P17"
+   ],
+   "pages": [
+    11
+   ],
+   "angle": "ICH lobar ในผู้ป่วยอายุน้อย CTA ปกติ แต่ยังสงสัยรอยโรคแฝง (cavernoma, tumor) → imaging ถัดไป (MRI)",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": false,
+   "short": false,
+   "ans": "E"
+  },
+  "34": {
+   "pt": [
+    "P17"
+   ],
+   "pages": [
+    11
+   ],
+   "angle": "ข้อใดถูกเกี่ยวกับ cerebral angiography (DSA): gold standard ของ vascular study แต่ invasive/ไม่มีทุกที่",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": false,
+   "short": false,
+   "ans": "A"
+  },
+  "35": {
+   "pt": [
+    "P18"
+   ],
+   "pages": [
+    13
+   ],
+   "angle": "ผู้ป่วยมีเลือดออกเฉพาะใน lateral ventricle ไม่มีก้อนในเนื้อสมอง → ควรส่งตรวจอะไร (angiography หา source)",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": false,
+   "short": false,
+   "ans": "C"
+  },
+  "36": {
+   "pt": [
+    "P18"
+   ],
+   "pages": [
+    13
+   ],
+   "angle": "ข้อใดไม่ใช่ข้อบ่งชี้ของ cerebral angiography (ICH putamen ในผู้สูงอายุ HT)",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": false,
+   "short": true,
+   "ans": "E"
+  },
+  "37": {
+   "pt": [
+    "P19"
+   ],
+   "pages": [
+    15,
+    16
+   ],
+   "angle": "ตำแหน่งที่พบ hypertensive ICH บ่อยที่สุด (putamen/basal ganglia)",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": true,
+   "short": false,
+   "ans": "B"
+  },
+  "38": {
+   "pt": [
+    "P19"
+   ],
+   "pages": [
+    15,
+    16
+   ],
+   "angle": "หญิง 52 ปี lobar ICH frontal ไม่มี HT → เหตุที่ต้องหาสาเหตุเพิ่ม (pathology อื่นแฝง: AVM, dAVF, venous sinus thrombosis)",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": false,
+   "short": true,
+   "ans": "A"
+  },
+  "39": {
+   "pt": [
+    "P19"
+   ],
+   "pages": [
+    15,
+    16
+   ],
+   "angle": "ICH basal ganglia ผู้ป่วย HT เรื้อรังอายุ 70 → ต้อง Ix หาสาเหตุเพิ่มหรือไม่ (ส่วนใหญ่ไม่ต้อง รักษาเลย)",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": false,
+   "short": false,
+   "ans": "E"
+  },
+  "40": {
+   "pt": [
+    "P20"
+   ],
+   "pages": [
+    16,
+    19
+   ],
+   "angle": "ICH ที่ putamen เกิดจากการแตกของหลอดเลือดใด (lenticulostriate จาก MCA)",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": false,
+   "short": false,
+   "ans": "E"
+  },
+  "41": {
+   "pt": [
+    "P20"
+   ],
+   "pages": [
+    16,
+    19
+   ],
+   "angle": "กลไกเดียวกันของ perforating artery ถ้าตันแทนแตกจะเกิดอะไร (lacunar infarct)",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": false,
+   "short": false,
+   "ans": "C"
+  },
+  "42": {
+   "pt": [
+    "P21"
+   ],
+   "pages": [
+    17
+   ],
+   "angle": "ICH ตำแหน่งใดพยากรณ์ระยะยาวดีที่สุด และเพราะอะไร (cerebellum ผ่าตัด decompress ได้)",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": false,
+   "short": false,
+   "ans": "C"
+  },
+  "43": {
+   "pt": [
+    "P21"
+   ],
+   "pages": [
+    17
+   ],
+   "angle": "ICH 4 ราย ปริมาตรใกล้กันต่างตำแหน่ง → รายใดเสี่ยงตายระยะยาวสูงสุด (brainstem)",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": true,
+   "short": false,
+   "ans": "A"
+  },
+  "44": {
+   "pt": [
+    "P22"
+   ],
+   "pages": [
+    18
+   ],
+   "angle": "ชาย 55 ดื่มสุราหนัก HT สูบบุหรี่ DM → ปัจจัยใดสัมพันธ์ ICH อ่อนที่สุดในตาราง (DM/smoking) หรือปัจจัยที่แก้ได้ที่สำคัญที่สุด (HT)",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": false,
+   "short": false,
+   "ans": "A"
+  },
+  "45": {
+   "pt": [
+    "P22"
+   ],
+   "pages": [
+    18
+   ],
+   "angle": "ข้อใดไม่ใช่ปัจจัยเสี่ยงของ ICH ตาม cohort (เช่น female sex/ hypercholesterolemia สูงลดความเสี่ยง?) → ใช้ male, age, HT, alcohol",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": true,
+   "short": false,
+   "ans": "A"
+  },
+  "46": {
+   "pt": [
+    "P23"
+   ],
+   "pages": [
+    19
+   ],
+   "angle": "พยาธิสภาพของหลอดเลือดที่แตกใน hypertensive ICH (lipohyalinosis + Charcot–Bouchard microaneurysm)",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": false,
+   "short": false,
+   "ans": "B"
+  },
+  "47": {
+   "pt": [
+    "P23"
+   ],
+   "pages": [
+    19
+   ],
+   "angle": "ผลชันสูตร ICH ที่ thalamus พบถุงโป่งเล็ก ๆ ที่หลอดเลือดแดงเล็ก → ชื่อ (Charcot–Bouchard) และสัมพันธ์โรคใด (HT)",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": false,
+   "short": false,
+   "ans": "E"
+  },
+  "48": {
+   "pt": [
+    "P24"
+   ],
+   "pages": [
+    19,
+    39
+   ],
+   "angle": "ICH วันที่ 4 ซึมลงโดยก้อนเลือดขนาดเท่าเดิม CT พบ hypodense รอบก้อนกว้างขึ้น → สาเหตุ (perihematomal edema peak 4–5 วัน)",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": false,
+   "short": false,
+   "ans": "E"
+  },
+  "49": {
+   "pt": [
+    "P25"
+   ],
+   "pages": [
+    20
+   ],
+   "angle": "ชาย 28 ปี AVM แตกครั้งแรก → ความเสี่ยงแตกซ้ำในปีแรก (18%)",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": false,
+   "short": true,
+   "ans": "A"
+  },
+  "50": {
+   "pt": [
+    "P25"
+   ],
+   "pages": [
+    20
+   ],
+   "angle": "AVM ที่ไม่เคยแตกพบโดยบังเอิญ → annual rupture risk (2–4%)",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": false,
+   "short": false,
+   "ans": "C"
+  },
+  "51": {
+   "pt": [
+    "P25"
+   ],
+   "pages": [
+    20
+   ],
+   "angle": "ลักษณะทางกายวิภาคของ AVM (feeding artery → nidus → draining vein ไม่มี capillary bed) เทียบ cavernoma/dAVF",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": true,
+   "short": true,
+   "ans": "B"
+  },
+  "52": {
+   "pt": [
+    "P26"
+   ],
+   "pages": [
+    21
+   ],
+   "angle": "อาการนำที่พบบ่อยที่สุดของ AVM (hemorrhage)",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": false,
+   "short": true,
+   "ans": "A"
+  },
+  "53": {
+   "pt": [
+    "P26"
+   ],
+   "pages": [
+    21
+   ],
+   "angle": "ผู้ป่วย AVM ก่อนวางแผนรักษา → ต้องตรวจอะไร (MRI + angiography หา lobe/feeder/drainage)",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": false,
+   "short": true,
+   "ans": "E"
+  },
+  "54": {
+   "pt": [
+    "P27"
+   ],
+   "pages": [
+    22
+   ],
+   "angle": "เด็กหญิง 15 ปี ปวดหัว ไม่มี neuro deficit CT lobar ICH ติด falx → สาเหตุที่น่าจะเป็นที่สุดและ next step (AVM → angiography)",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": false,
+   "short": true,
+   "ans": "E"
+  },
+  "55": {
+   "pt": [
+    "P27"
+   ],
+   "pages": [
+    22
+   ],
+   "angle": "angiogram เห็น nidus ได้เลือดจาก ACA ในผู้ป่วยวัยรุ่น lobar ICH → การแปลผล + ทางเลือกรักษา",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": false,
+   "short": true,
+   "ans": "D"
+  },
+  "56": {
+   "pt": [
+    "P28"
+   ],
+   "pages": [
+    23
+   ],
+   "angle": "AVM 2 cm อยู่ลึกใน thalamus (eloquent) → ทางเลือกที่เหมาะ (radiosurgery) และข้อเสีย (ปิดช้า 2–3 ปี)",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": false,
+   "short": false,
+   "ans": "D"
+  },
+  "57": {
+   "pt": [
+    "P28"
+   ],
+   "pages": [
+    23
+   ],
+   "angle": "AVM superficial 2.5 cm non-eloquent ที่แตกแล้ว ผู้ป่วยอายุน้อย → การรักษาที่ทำให้หายขาดทันที (microsurgical resection ± pre-op embolization)",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": false,
+   "short": false,
+   "ans": "A"
+  },
+  "58": {
+   "pt": [
+    "P29"
+   ],
+   "pages": [
+    24
+   ],
+   "angle": "เด็ก 9 ปี ปวดหัวเฉียบพลัน CT ICH → สาเหตุที่พบบ่อยที่สุด (AVM)",
+   "tags": [
+    "Neuro",
+    "Pediatric surgery"
+   ],
+   "trick": false,
+   "short": false,
+   "ans": "C"
+  },
+  "59": {
+   "pt": [
+    "P29"
+   ],
+   "pages": [
+    24
+   ],
+   "angle": "เด็ก 7 ปี ICH → investigation ที่จำเป็น (vascular study) เพราะ 3 สาเหตุแรกเป็นหลอดเลือดทั้งหมด",
+   "tags": [
+    "Neuro",
+    "Pediatric surgery"
+   ],
+   "trick": false,
+   "short": false,
+   "ans": "A"
+  },
+  "60": {
+   "pt": [
+    "P30"
+   ],
+   "pages": [
+    25
+   ],
+   "angle": "หญิง 82 ปี ความจำเสื่อม ไม่มี HT lobar ICH ครั้งที่ 2 ต่างตำแหน่ง → dx (CAA)",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": false,
+   "short": true,
+   "ans": "D"
+  },
+  "61": {
+   "pt": [
+    "P30"
+   ],
+   "pages": [
+    25
+   ],
+   "angle": "พยาธิสภาพของ CAA (amyloid-β ติด Congo red ในผนัง cortical/leptomeningeal vessels)",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": false,
+   "short": true,
+   "ans": "D"
+  },
+  "62": {
+   "pt": [
+    "P31"
+   ],
+   "pages": [
+    25,
+    26
+   ],
+   "angle": "ผู้สูงอายุ lobar ICH สงสัย CAA → วิธีวินิจฉัยในทางปฏิบัติ (MRI SWI/GRE: lobar microbleeds, superficial siderosis ตาม Boston 2.0)",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": false,
+   "short": false,
+   "ans": "A"
+  },
+  "63": {
+   "pt": [
+    "P31"
+   ],
+   "pages": [
+    25,
+    26
+   ],
+   "angle": "จากข้อมูล autopsy ความชุก CAA สัมพันธ์กับอายุอย่างไร (เพิ่มตามอายุ ~60% ในอายุ > 90)",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": false,
+   "short": false,
+   "ans": "D"
+  },
+  "64": {
+   "pt": [
+    "P32"
+   ],
+   "pages": [
+    27
+   ],
+   "angle": "หญิง 35 ปี อาการเดี๋ยวดีเดี๋ยวแย่หลายเดือน ภาพมีก้อนเลือดกลมใหญ่แต่อาการน้อย → dx (cavernoma)",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": false,
+   "short": true,
+   "ans": "B"
+  },
+  "65": {
+   "pt": [
+    "P32"
+   ],
+   "pages": [
+    27
+   ],
+   "angle": "ผลพยาธิ: โพรงเลือดชิดกันบุ endothelium ชั้นเดียว ไม่มี smooth muscle/elastin ไม่มีเนื้อสมองคั่น → dx",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": false,
+   "short": true,
+   "ans": "C"
+  },
+  "66": {
+   "pt": [
+    "P33"
+   ],
+   "pages": [
+    28
+   ],
+   "angle": "ผู้ป่วยชัก สงสัย cavernoma → investigation ที่ไวที่สุด (MRI GRE/SWI)",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": false,
+   "short": true,
+   "ans": "B"
+  },
+  "67": {
+   "pt": [
+    "P33"
+   ],
+   "pages": [
+    28
+   ],
+   "angle": "brainstem lesion ที่ angiography ปกติ แต่ MRI มีวงดำ blooming → ทำไม angiography ไม่เห็น (slow flow, angiographically occult)",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": false,
+   "short": true,
+   "ans": "D"
+  },
+  "68": {
+   "pt": [
+    "P33"
+   ],
+   "pages": [
+    28
+   ],
+   "angle": "ผู้ป่วยมี cavernoma หลายก้อน + ญาติสายตรงเป็นเหมือนกัน → การตรวจ screening ที่เหมาะ (MRI SWI) ไม่ใช่ DSA — ★ หน้า 28",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": false,
+   "short": false,
+   "ans": "B"
+  },
+  "69": {
+   "pt": [
+    "P34"
+   ],
+   "pages": [
+    29
+   ],
+   "angle": "ชาย 30 ปี ปวดหัวรุนแรงหลังเสพยาบ้า BP 210/120 CT ICH → กลไก (acute HT + vasculopathy)",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": false,
+   "short": false,
+   "ans": "D"
+  },
+  "70": {
+   "pt": [
+    "P34"
+   ],
+   "pages": [
+    29
+   ],
+   "angle": "angiogram หลอดเลือดตีบเป็นช่วง ๆ (beading) ในผู้ป่วยอายุน้อยใช้ยาแก้หวัด PPA → การแปลผล (vasculitis-like pattern จาก sympathomimetic)",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": false,
+   "short": false,
+   "ans": "C"
+  },
+  "71": {
+   "pt": [
+    "P35"
+   ],
+   "pages": [
+    30
+   ],
+   "angle": "ผู้ป่วย AF ต้องเลือกยา → regimen ใดเสี่ยง ICH มากที่สุด (warfarin + aspirin)",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": false,
+   "short": false,
+   "ans": "B"
+  },
+  "72": {
+   "pt": [
+    "P35"
+   ],
+   "pages": [
+    30
+   ],
+   "angle": "ผู้ป่วยกิน warfarin INR 4.5 มี ICH → ก้อนเลือดมักเป็นอย่างไร/ต้องทำอะไรเร่งด่วน (reverse ทันที)",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": false,
+   "short": false,
+   "ans": "B"
+  },
+  "73": {
+   "pt": [
+    "P36"
+   ],
+   "pages": [
+    31,
+    32
+   ],
+   "angle": "ผู้ป่วยเคยผ่าตัด melanoma 2 ปีก่อน มี ICH หลายก้อน + edema มาก → dx (hemorrhagic metastasis) และ next step (MRI/CT contrast)",
+   "tags": [
+    "Neuro",
+    "Onco"
+   ],
+   "trick": false,
+   "short": false,
+   "ans": "B"
+  },
+  "74": {
+   "pt": [
+    "P36"
+   ],
+   "pages": [
+    31,
+    32
+   ],
+   "angle": "หญิงหลังคลอด/แท้ง ไม่กี่เดือน ICH หลายจุด β-hCG สูง → มะเร็งที่ทำให้ hemorrhagic metastasis (choriocarcinoma)",
+   "tags": [
+    "Neuro",
+    "Onco"
+   ],
+   "trick": false,
+   "short": true,
+   "ans": "B"
+  },
+  "75": {
+   "pt": [
+    "P36"
+   ],
+   "pages": [
+    31,
+    32
+   ],
+   "angle": "ปวดหัวเฉียบพลัน ตามัว หนังตาตก มีก้อนใน sella เลือดออก → dx (pituitary apoplexy) primary tumor",
+   "tags": [
+    "Neuro",
+    "Onco"
+   ],
+   "trick": true,
+   "short": true,
+   "ans": "E"
+  },
+  "76": {
+   "pt": [
+    "P37"
+   ],
+   "pages": [
+    33
+   ],
+   "angle": "ผู้ป่วยมีเสียงฟู่ในหูตามชีพจร แล้วเกิด lobar ICH angiogram พบ vein โป่งรับเลือดจาก meningeal artery → dx (dAVF) + กลไก (venous hypertension)",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": false,
+   "short": true,
+   "ans": "C"
+  },
+  "77": {
+   "pt": [
+    "P38"
+   ],
+   "pages": [
+    35,
+    36
+   ],
+   "angle": "ผู้ป่วย ICH CT ครั้งแรก 45 นาทีหลังเริ่มอาการ → ช่วงเวลาที่ก้อนเลือดมีโอกาสโตมากที่สุด (ชั่วโมงแรก)",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": false,
+   "short": true,
+   "ans": "C"
+  },
+  "78": {
+   "pt": [
+    "P38"
+   ],
+   "pages": [
+    35,
+    36
+   ],
+   "angle": "ผู้ป่วยมาโรงพยาบาล 10 ชม.หลังเริ่มอาการ ก้อนคงที่ → โอกาสก้อนโตต่อ (ต่ำมาก ~1%)",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": false,
+   "short": false,
+   "ans": "C"
+  },
+  "79": {
+   "pt": [
+    "P38"
+   ],
+   "pages": [
+    35,
+    36
+   ],
+   "angle": "ICH 1 ชม. ก้อนเล็กที่ thalamus แล้วซึมลงที่ 5 ชม. → สาเหตุที่น่าจะเป็นที่สุด (hematoma expansion)",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": false,
+   "short": false,
+   "ans": "A"
+  },
+  "80": {
+   "pt": [
+    "P39"
+   ],
+   "pages": [
+    37
+   ],
+   "angle": "CT: A 6 cm B 4 cm ก้อนปรากฏ 10 slice หนา 5 mm → ปริมาตร (60 mL)",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": false,
+   "short": false,
+   "ans": "E"
+  },
+  "81": {
+   "pt": [
+    "P39"
+   ],
+   "pages": [
+    37
+   ],
+   "angle": "CT: A 4 cm B 3 cm ปรากฏ 6 slice ความหนา 5 mm → ปริมาตร (18 mL) และ C คิดอย่างไร",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": false,
+   "short": false,
+   "ans": "B"
+  },
+  "82": {
+   "pt": [
+    "P40"
+   ],
+   "pages": [
+    37
+   ],
+   "angle": "การรายงาน CT ICH ที่ครบถ้วนต้องมีอะไร (ตำแหน่ง lobe/structure, ข้าง, ขนาด/ปริมาตร, IVH, shift) เลือกคำบรรยายที่ครบที่สุด",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": false,
+   "short": false,
+   "ans": "E"
+  },
+  "83": {
+   "pt": [
+    "P41"
+   ],
+   "pages": [
+    38
+   ],
+   "angle": "ICH ที่ thalamus ในชาย 38 ปีไม่มี HT → โอกาสพบหลอดเลือดผิดปกติ (~50%) → ส่ง angiography",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": false,
+   "short": false,
+   "ans": "D"
+  },
+  "84": {
+   "pt": [
+    "P41"
+   ],
+   "pages": [
+    38
+   ],
+   "angle": "ICH putamen ชาย 60 ปีมี HT → ผลตรวจ angiography คาดว่าอย่างไร (แทบไม่พบ) → ไม่จำเป็นต้องทำ",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": false,
+   "short": true,
+   "ans": "D"
+  },
+  "85": {
+   "pt": [
+    "P42"
+   ],
+   "pages": [
+    39
+   ],
+   "angle": "ICH ใหญ่ วันที่ 2 รูม่านตาขยายข้างเดียวกับก้อน + ซึม → herniation ชนิด (uncal) และกลไก (กด CN III)",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": false,
+   "short": true,
+   "ans": "B"
+  },
+  "86": {
+   "pt": [
+    "P42"
+   ],
+   "pages": [
+    39
+   ],
+   "angle": "ICH frontal ใหญ่มี subfalcine herniation แล้วขาอีกข้างอ่อนแรง → อธิบาย (กด ACA → secondary infarct)",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": false,
+   "short": false,
+   "ans": "C"
+  },
+  "87": {
+   "pt": [
+    "P42"
+   ],
+   "pages": [
+    39
+   ],
+   "angle": "ญาติถามว่า stroke เลือดออกอาการคงที่ 1 วันแล้วกลับบ้านได้ไหม → ไม่ได้ เพราะบวมสูงสุดวันที่ 4–5 แย่สุด 3–4 วันแรก",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": true,
+   "short": false,
+   "ans": "E"
+  },
+  "88": {
+   "pt": [
+    "P43"
+   ],
+   "pages": [
+    40
+   ],
+   "angle": "ICH ก้อนเล็ก GCS 15 → ควรดูแลที่ไหน (stroke unit/ICU) ไม่ใช่ OPD/ward ธรรมดา",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": false,
+   "short": true,
+   "ans": "A"
+  },
+  "89": {
+   "pt": [
+    "P43"
+   ],
+   "pages": [
+    40
+   ],
+   "angle": "เป้าหมายหลักในช่วงแรกของการรักษา ICH (ป้องกัน herniation/ตายเร็ว)",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": false,
+   "short": true,
+   "ans": "C"
+  },
+  "90": {
+   "pt": [
+    "P44"
+   ],
+   "pages": [
+    41
+   ],
+   "angle": "ผู้ป่วย ICH NPO → สารน้ำที่เหมาะ (NSS) และทำไมไม่ให้ D5W",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": false,
+   "short": true,
+   "ans": "B"
+  },
+  "91": {
+   "pt": [
+    "P44"
+   ],
+   "pages": [
+    41
+   ],
+   "angle": "ICH glucose 260 mg/dL → เป้าหมายระดับน้ำตาล (140–180)",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": false,
+   "short": true,
+   "ans": "A"
+  },
+  "92": {
+   "pt": [
+    "P45"
+   ],
+   "pages": [
+    41
+   ],
+   "angle": "ICH มี edema รอบก้อน แพทย์ถามเรื่อง dexamethasone → ไม่แนะนำ (ห้าม)",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": true,
+   "short": false,
+   "ans": "C"
+  },
+  "93": {
+   "pt": [
+    "P45"
+   ],
+   "pages": [
+    41
+   ],
+   "angle": "lobar ICH ไม่เคยชัก → ยากันชักป้องกัน (ไม่ให้ตามแนวทางปัจจุบัน; ให้เมื่อชัก)",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": true,
+   "short": true,
+   "ans": "B"
+  },
+  "94": {
+   "pt": [
+    "P45"
+   ],
+   "pages": [
+    41
+   ],
+   "angle": "ICH ชักเกร็งกระตุกในวันที่ 1 → ทำอย่างไร (ให้ antiseizure medication)",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": false,
+   "short": false,
+   "ans": "E"
+  },
+  "95": {
+   "pt": [
+    "P46"
+   ],
+   "pages": [
+    42
+   ],
+   "angle": "ICH วันที่ 2 ไข้ 38.8 → การจัดการ (หาสาเหตุ + ลดไข้ normothermia)",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": false,
+   "short": false,
+   "ans": "D"
+  },
+  "96": {
+   "pt": [
+    "P47"
+   ],
+   "pages": [
+    42
+   ],
+   "angle": "ICH ระหว่างกิน warfarin INR 3.8 → การแก้ที่เหมาะที่สุด (vitamin K IV + 4F-PCC)",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": false,
+   "short": false,
+   "ans": "E"
+  },
+  "97": {
+   "pt": [
+    "P47"
+   ],
+   "pages": [
+    42
+   ],
+   "angle": "ICH ระหว่างได้ heparin infusion → ยาแก้ (protamine)",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": false,
+   "short": false,
+   "ans": "D"
+  },
+  "98": {
+   "pt": [
+    "P47"
+   ],
+   "pages": [
+    42
+   ],
+   "angle": "ICH ในผู้กิน aspirin+clopidogrel ไม่ต้องผ่าตัด → platelet transfusion? (ไม่ให้ — PATCH อันตราย)",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": false,
+   "short": false,
+   "ans": "D"
+  },
+  "99": {
+   "pt": [
+    "P48"
+   ],
+   "pages": [
+    43
+   ],
+   "angle": "ICH วันที่ 1 ป้องกัน DVT อย่างไร (IPC ตั้งแต่วันแรก ไม่ใช่ stockings อย่างเดียว)",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": false,
+   "short": true,
+   "ans": "B"
+  },
+  "100": {
+   "pt": [
+    "P48"
+   ],
+   "pages": [
+    43
+   ],
+   "angle": "ICH ก้อนคงที่วันที่ 3 นอนติดเตียง → เริ่ม LMWH ขนาดป้องกันได้หรือไม่ (ได้หลัง 24–48 ชม.เมื่อ stable)",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": false,
+   "short": false,
+   "ans": "A"
+  },
+  "101": {
+   "pt": [
+    "P49"
+   ],
+   "pages": [
+    43
+   ],
+   "angle": "ICH วันที่ 2 ตื่นดีขึ้น → ก่อนเริ่มให้อาหารทางปากต้องทำอะไร (swallowing screen) และฟื้นฟูเมื่อ stable",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": false,
+   "short": false,
+   "ans": "B"
+  },
+  "102": {
+   "pt": [
+    "P50"
+   ],
+   "pages": [
+    44
+   ],
+   "angle": "ICH ก้อนใหญ่ซึมลงรูม่านตาขยายข้างหนึ่ง รอ NeuroSx → การรักษาเร่งด่วนเพื่อซื้อเวลา (mannitol 0.5–1 g/kg ± hyperventilation)",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": false,
+   "short": false,
+   "ans": "C"
+  },
+  "103": {
+   "pt": [
+    "P50"
+   ],
+   "pages": [
+    44
+   ],
+   "angle": "ICH สงสัย ICP สูง แพทย์จบใหม่จะทำ LP วัดความดัน → ไม่ควร (herniation) CSF drainage ต้องเป็น EVD โดย NeuroSx",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": false,
+   "short": false,
+   "ans": "E"
+  },
+  "104": {
+   "pt": [
+    "P50"
+   ],
+   "pages": [
+    44
+   ],
+   "angle": "เป้าหมาย PaCO₂ เมื่อใช้ hyperventilation ลด ICP (30–35) และข้อเสียถ้าต่ำเกิน (ischemia)",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": false,
+   "short": false,
+   "ans": "E"
+  },
+  "105": {
+   "pt": [
+    "P51"
+   ],
+   "pages": [
+    45
+   ],
+   "angle": "ผู้ป่วย ICH MAP 110 ICP 30 → CPP (80) สูตร",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": false,
+   "short": false,
+   "ans": "B"
+  },
+  "106": {
+   "pt": [
+    "P51"
+   ],
+   "pages": [
+    45
+   ],
+   "angle": "ทำไมไม่ลด BP ต่ำมากใน ICH ที่มี ICP สูง (CPP ลด → ischemia)",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": true,
+   "short": false,
+   "ans": "E"
+  },
+  "107": {
+   "pt": [
+    "P52"
+   ],
+   "pages": [
+    45,
+    47
+   ],
+   "angle": "ICH ขนาดกลาง SBP 200 → เป้าหมาย SBP ตามแนวทางปัจจุบัน (140, คง 130–150)",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": false,
+   "short": false,
+   "ans": "D"
+  },
+  "108": {
+   "pt": [
+    "P52"
+   ],
+   "pages": [
+    45,
+    47
+   ],
+   "angle": "ผลการศึกษา INTERACT: ลด BP เข้มข้น (140) เทียบ 180 ได้อะไร (ก้อนโตน้อยลง)",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": false,
+   "short": false,
+   "ans": "B"
+  },
+  "109": {
+   "pt": [
+    "P52"
+   ],
+   "pages": [
+    45,
+    47
+   ],
+   "angle": "ICH SBP ลดลงถึง 115 หลังให้ยา → ควรทำอย่างไร (ลดยา เพราะ < 130 อาจเป็นอันตราย)",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": false,
+   "short": false,
+   "ans": "B"
+  },
+  "110": {
+   "pt": [
+    "P53"
+   ],
+   "pages": [
+    46
+   ],
+   "angle": "ICH BP 210/115 ไม่มีหอบหืด → ยา IV ที่เหมาะ (nicardipine infusion หรือ labetalol)",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": true,
+   "short": false,
+   "ans": "C"
+  },
+  "111": {
+   "pt": [
+    "P53"
+   ],
+   "pages": [
+    46
+   ],
+   "angle": "ผู้ป่วย ICH มี asthma รุนแรง/HR 48 → เลือกยาลด BP IV ตัวใด (nicardipine แทน labetalol)",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": false,
+   "short": false,
+   "ans": "D"
+  },
+  "112": {
+   "pt": [
+    "P54"
+   ],
+   "pages": [
+    48,
+    49
+   ],
+   "angle": "ICH putamen 40 mL GCS 12 คงที่ → craniotomy เร็วช่วยไหมตามหลักฐาน STICH (ไม่ดีกว่า conservative)",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": true,
+   "short": true,
+   "ans": "C"
+  },
+  "113": {
+   "pt": [
+    "P54"
+   ],
+   "pages": [
+    48,
+    49
+   ],
+   "angle": "ผลหลักของ STICH trial (ไม่มีความแตกต่างอย่างมีนัยสำคัญ)",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": false,
+   "short": false,
+   "ans": "D"
+  },
+  "114": {
+   "pt": [
+    "P55"
+   ],
+   "pages": [
+    50
+   ],
+   "angle": "cerebellar ICH 4 cm ซึมลง + hydrocephalus → การรักษา (suboccipital craniotomy เอาก้อนออก ± EVD) ไม่ใช่ EVD อย่างเดียว",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": false,
+   "short": true,
+   "ans": "A"
+  },
+  "115": {
+   "pt": [
+    "P55"
+   ],
+   "pages": [
+    50
+   ],
+   "angle": "ICH ตำแหน่งใดเหมาะ craniotomy มากที่สุด (lobar ห่างผิว < 1 cm)",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": false,
+   "short": true,
+   "ans": "E"
+  },
+  "116": {
+   "pt": [
+    "P55"
+   ],
+   "pages": [
+    50
+   ],
+   "angle": "cerebellar ICH 1.5 cm รู้ตัวดี ไม่มี hydrocephalus → การจัดการ (medical + สังเกตใกล้ชิด)",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": false,
+   "short": false,
+   "ans": "D"
+  },
+  "117": {
+   "pt": [
+    "P56"
+   ],
+   "pages": [
+    51
+   ],
+   "angle": "deep ICH 40 mL GCS 9 ศูนย์มีอุปกรณ์ → ทางเลือกผ่าตัดที่ทำลายเนื้อสมองน้อย (endoscopic/stereotactic aspiration)",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": false,
+   "short": true,
+   "ans": "D"
+  },
+  "118": {
+   "pt": [
+    "P56"
+   ],
+   "pages": [
+    51
+   ],
+   "angle": "หลักการของ stereotactic surgery with thrombolysis ใน ICH",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": false,
+   "short": true,
+   "ans": "D"
+  },
+  "119": {
+   "pt": [
+    "P57"
+   ],
+   "pages": [
+    52
+   ],
+   "angle": "ICH ใหญ่ midline shift มาก ICP ดื้อ mannitol → หัตถการช่วยชีวิต (decompressive craniectomy)",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": false,
+   "short": false,
+   "ans": "D"
+  },
+  "120": {
+   "pt": [
+    "P57"
+   ],
+   "pages": [
+    52
+   ],
+   "angle": "จุดประสงค์ของ decompressive craniectomy (ลด ICP ป้องกัน herniation ไม่ได้ฟื้นเนื้อสมองที่ตายแล้ว)",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": false,
+   "short": true,
+   "ans": "C"
+  },
+  "121": {
+   "pt": [
+    "P58"
+   ],
+   "pages": [
+    53
+   ],
+   "angle": "หลัง ICH กลับบ้าน → มาตรการลด ICH ซ้ำที่สำคัญที่สุด (คุม BP)",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": false,
+   "short": false,
+   "ans": "C"
+  },
+  "122": {
+   "pt": [
+    "P58"
+   ],
+   "pages": [
+    53
+   ],
+   "angle": "ข้อมูล: ลด SBP 10 mmHg ลด stroke ประมาณเท่าใด (~30%)",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": false,
+   "short": false,
+   "ans": "A"
+  },
+  "123": {
+   "pt": [
+    "P59"
+   ],
+   "pages": [
+    54
+   ],
+   "angle": "สาเหตุเลือดออกใดเสี่ยงแตกซ้ำสูงที่สุดถ้าไม่รักษา (ruptured aneurysm 50% ใน 6 เดือน)",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": false,
+   "short": true,
+   "ans": "C"
+  },
+  "124": {
+   "pt": [
+    "P59"
+   ],
+   "pages": [
+    54
+   ],
+   "angle": "hypertensive ICH รอดแล้ว → ความเสี่ยงซ้ำต่อปี (~2%) เทียบ CAA (~10%)",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": false,
+   "short": false,
+   "ans": "E"
+  },
+  "125": {
+   "pt": [
+    "P60"
+   ],
+   "pages": [
+    56
+   ],
+   "angle": "ญาติถามพยากรณ์ aneurysmal SAH → ข้อใดถูก (ตายสูง; ส่วนใหญ่ไม่กลับไปทำงานเดิม)",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": false,
+   "short": false,
+   "ans": "E"
+  },
+  "126": {
+   "pt": [
+    "P60"
+   ],
+   "pages": [
+    56
+   ],
+   "angle": "สัดส่วนผู้ป่วย SAH ที่ตายก่อนถึงโรงพยาบาล (~20%)",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": true,
+   "short": false,
+   "ans": "B"
+  },
+  "127": {
+   "pt": [
+    "P61"
+   ],
+   "pages": [
+    57
+   ],
+   "angle": "หญิง 48 ปี thunderclap headache CT SAH → สาเหตุที่พบบ่อยที่สุด (ruptured saccular aneurysm)",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": false,
+   "short": true,
+   "ans": "B"
+  },
+  "128": {
+   "pt": [
+    "P61"
+   ],
+   "pages": [
+    57
+   ],
+   "angle": "CTA พบ aneurysm 1 ลูกที่แตก → ทำไมต้องดูหลอดเลือดสมองทั้งหมด (multiple aneurysm ~25%)",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": false,
+   "short": false,
+   "ans": "E"
+  },
+  "129": {
+   "pt": [
+    "P62"
+   ],
+   "pages": [
+    58
+   ],
+   "angle": "ปัจจัยเสี่ยง SAH ที่แก้ไขได้ (smoking, HT, alcohol) เลือกข้อที่ถูก",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": false,
+   "short": false,
+   "ans": "C"
+  },
+  "130": {
+   "pt": [
+    "P63"
+   ],
+   "pages": [
+    59
+   ],
+   "angle": "ปวดหัวรุนแรงที่สุดในชีวิตเกิดทันที + คอแข็ง → dx (SAH) และกลไกคอแข็ง (เลือดระคาย meninges)",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": true,
+   "short": true,
+   "ans": "D"
+  },
+  "131": {
+   "pt": [
+    "P63"
+   ],
+   "pages": [
+    59
+   ],
+   "angle": "ตรวจตาพบเลือดก้อนหน้าจอประสาทตาในผู้ป่วยปวดหัวเฉียบพลัน → (subhyaloid hemorrhage พบ ~25% ของ SAH)",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": true,
+   "short": false,
+   "ans": "B"
+  },
+  "132": {
+   "pt": [
+    "P63"
+   ],
+   "pages": [
+    59
+   ],
+   "angle": "หนังตาตก รูม่านตาขยายข้างเดียว + ปวดหัวเฉียบพลัน → CN III palsy จาก aneurysm (PCoA)",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": false,
+   "short": true,
+   "ans": "D"
+  },
+  "133": {
+   "pt": [
+    "P64"
+   ],
+   "pages": [
+    60
+   ],
+   "angle": "CT พบก้อนเลือด temporal + เลือดใน Sylvian cistern → สาเหตุที่ต้องนึกถึง (MCA aneurysm ไม่ใช่ hypertensive ICH)",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": false,
+   "short": false,
+   "ans": "A"
+  },
+  "134": {
+   "pt": [
+    "P64"
+   ],
+   "pages": [
+    60
+   ],
+   "angle": "ปวดหัวเฉียบพลันมา 5 วัน CT ปกติ → ทำไมยังตัด SAH ไม่ได้ (sensitivity ลดตามเวลา)",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": false,
+   "short": false,
+   "ans": "A"
+  },
+  "135": {
+   "pt": [
+    "P64"
+   ],
+   "pages": [
+    60
+   ],
+   "angle": "CT ก้อนเลือด frontal แนวกลาง (gyrus rectus) + IVH → aneurysm ตำแหน่ง (ACoA)",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": true,
+   "short": true,
+   "ans": "A"
+  },
+  "136": {
+   "pt": [
+    "P65"
+   ],
+   "pages": [
+    61
+   ],
+   "angle": "thunderclap headache 14 ชม. CT ปกติ → next step (LP หา xanthochromia)",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": false,
+   "short": false,
+   "ans": "B"
+  },
+  "137": {
+   "pt": [
+    "P65"
+   ],
+   "pages": [
+    61
+   ],
+   "angle": "xanthochromia เกิดจากอะไร (bilirubin จาก Hb) และอยู่ได้นานแค่ไหน (~2 สัปดาห์)",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": false,
+   "short": true,
+   "ans": "D"
+  },
+  "138": {
+   "pt": [
+    "P66"
+   ],
+   "pages": [
+    62
+   ],
+   "angle": "CSF 3 หลอด RBC 12,000 → 600 → 40 ไม่มี xanthochromia → (traumatic tap)",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": false,
+   "short": false,
+   "ans": "B"
+  },
+  "139": {
+   "pt": [
+    "P66"
+   ],
+   "pages": [
+    62
+   ],
+   "angle": "CSF opening pressure สูง RBC คงที่ทุกหลอด มี xanthochromia + erythrophages → (true SAH)",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": false,
+   "short": true,
+   "ans": "D"
+  },
+  "140": {
+   "pt": [
+    "P66"
+   ],
+   "pages": [
+    62
+   ],
+   "angle": "ลักษณะ CSF ข้อใดแยก true SAH จาก traumatic tap ได้ดีที่สุดเมื่อเจาะหลังปวด 12 ชม. (xanthochromia) — ★★ หน้า 62",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": false,
+   "short": true,
+   "ans": "A"
+  },
+  "141": {
+   "pt": [
+    "P67"
+   ],
+   "pages": [
+    63
+   ],
+   "angle": "SAH แบบ perimesencephalic angiography ปกติ → การรักษา (medical, ไม่ต้องผ่าตัด)",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": false,
+   "short": false,
+   "ans": "E"
+  },
+  "142": {
+   "pt": [
+    "P67"
+   ],
+   "pages": [
+    63
+   ],
+   "angle": "SAH กระจายแบบ aneurysmal แต่ DSA ครั้งแรกปกติ → next step (angiography ซ้ำ)",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": true,
+   "short": true,
+   "ans": "A"
+  },
+  "143": {
+   "pt": [
+    "P68"
+   ],
+   "pages": [
+    64
+   ],
+   "angle": "aSAH วันที่ 6 อ่อนแรงใหม่ CT ไม่มีเลือดใหม่ → ภาวะ (vasospasm/DCI) และยาที่ให้ป้องกันตั้งแต่แรก (nimodipine)",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": false,
+   "short": false,
+   "ans": "D"
+  },
+  "144": {
+   "pt": [
+    "P68"
+   ],
+   "pages": [
+    64
+   ],
+   "angle": "หลักการของ endovascular coiling เทียบ clipping (สายสวนใส่ขดลวดในถุง vs เปิดกะโหลกหนีบคอ)",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": true,
+   "short": true,
+   "ans": "A"
+  },
+  "145": {
+   "pt": [
+    "P69"
+   ],
+   "pages": [
+    65
+   ],
+   "angle": "aSAH จาก basilar tip ผู้ป่วย 76 ปี Hunt–Hess IV → วิธีปิด aneurysm (coiling)",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": false,
+   "short": false,
+   "ans": "B"
+  },
+  "146": {
+   "pt": [
+    "P69"
+   ],
+   "pages": [
+    65
+   ],
+   "angle": "aSAH จาก MCA aneurysm คอกว้าง + temporal hematoma 50 mL → (clipping + เอาก้อนออก)",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": false,
+   "short": false,
+   "ans": "D"
+  },
+  "147": {
+   "pt": [
+    "P70"
+   ],
+   "pages": [
+    67
+   ],
+   "angle": "หญิง 25 ปี เลือดใน ventricle อย่างเดียว → next step (vascular imaging: CTA/DSA)",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": false,
+   "short": false,
+   "ans": "A"
+  },
+  "148": {
+   "pt": [
+    "P70"
+   ],
+   "pages": [
+    67
+   ],
+   "angle": "thalamic ICH แตกเข้า ventricle ในผู้ป่วย HT → จัดเป็นอะไร (secondary IVH) และต้อง work up หรือไม่",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": false,
+   "short": true,
+   "ans": "D"
+  },
+  "149": {
+   "pt": [
+    "P71"
+   ],
+   "pages": [
+    68
+   ],
+   "angle": "IVH + acute hydrocephalus ซึมลง → การรักษา (EVD)",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": false,
+   "short": false,
+   "ans": "A"
+  },
+  "150": {
+   "pt": [
+    "P71"
+   ],
+   "pages": [
+    68
+   ],
+   "angle": "หลัง IVH 2 เดือน ยังมี hydrocephalus ต้องพึ่ง EVD → (VP shunt) / บทบาท intraventricular tPA",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": false,
+   "short": false,
+   "ans": "C"
+  }
+ },
+ "excluded_pages": {
+  "1": "ปก",
+  "12": "❌ กากบาทแดง + ลายมือ (ไม่ท่อง) — ตาราง MRI signal",
+  "14": "หน้าคั่น ICH",
+  "55": "หน้าคั่น SAH",
+  "66": "หน้าคั่น IVH"
+ },
+ "cautions": [
+  "p12 ห้ามใช้ (❌)",
+  "ลายมือ p45 keep 160–180 = เก่า → เฉลยตาม AHA 2022 (140, ≥130) แต่บอกสิ่งที่ลายมือ/สไลด์เขียน",
+  "p42 platelet transfusion/FFP = เก่า → PCC, ไม่ให้ platelet",
+  "p41 AED prophylaxis = เก่า",
+  "p43 compression stockings = เก่า → IPC",
+  "p16 ลายมือ thalamostriate = ชื่อ vein (✏ แก้)",
+  "pie p16 lobar 32% > BG 30% แต่ตำรา putamen พบบ่อยสุด — ถ้าถาม most common site ของ hypertensive ICH ตอบ putamen/basal ganglia"
+ ]
+}
