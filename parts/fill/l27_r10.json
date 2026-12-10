@@ -1,0 +1,443 @@
+{
+ "91": {
+  "stem": "A 70-year-old man with diabetes has an acute lobar hemorrhage. His glucose is 260 mg/dL on admission. What glucose range should be targeted?",
+  "opts": [
+   "140 to 180 mg per dL",
+   "Below 110 mg per dL with intensive insulin",
+   "Under 250 mg per dL, with no treatment until then",
+   "180 to 250 mg per dL to avoid any hypoglycemia",
+   "Normal fasting range of 70 to 100 mg per dL"
+  ],
+  "ans": 0,
+  "notes": "สไลด์หน้า 41 — ตัวพิมพ์: <b>Treatment</b> — ABC · Blood pressure control · Fluid management · Management of glucose: <b>target &lt;140–180 mg/dL</b> · Antiepileptic drugs: brief, prophylactic, lobar hemorrhage · <b>Steroid is not recommended*</b><br>ลายมือ/ไฮไลต์หน้า 41: ไฮไลต์ทุกบรรทัด + \"target &lt;140-180\", \"prophylactic\", \"lobar hemorrhage\", \"not recommended\" · ป้ายม่วงหลัง Fluid management: <b>\"NSS IV : ไม่ให้น้ำตาล ∵ ช่วงแรกน้ำตาลจะสูง\"</b> · เหนือ Antiepileptic: <b>\"ไม่จำเป็นต้องให้ทุกราย\"</b> · หลัง lobar hemorrhage: <b>\"esp สงสัย AVM\"</b> · หลัง Steroid…*: <b>\"ข้อห้าม!\"</b><br>สัญลักษณ์คณะ: ไม่มีสัญลักษณ์ที่พิมพ์มากับสไลด์ · หน้าที่อ้างไม่มีดาววาดมือ",
+  "kimg": [
+   "l27_p41"
+  ],
+  "src": "L27 Cerebrovascular Disease · สไลด์หน้า 41 · ไม่มีสัญลักษณ์คณะ · ตัวพิมพ์ + ลายมือ + ไฮไลต์",
+  "tags": [
+   "Neuro"
+  ],
+  "interp": "ICH ร่วมน้ำตาล <b>260 mg/dL</b> → ถามช่วงเป้าหมาย ต้องรู้ตัวเลขสไลด์ <b>target &lt;140–180 mg/dL</b> คือคุมให้อยู่ราว 140–180 และเลี่ยงน้ำตาลต่ำ",
+  "why": "สไลด์ Treatment ระบุ <b>Management of glucose: target &lt;140–180 mg/dL</b> และป้ายม่วงที่ fluid management อธิบายว่า<b>ช่วงแรกน้ำตาลจะสูง</b> · hyperglycemia ระยะเฉียบพลันของ ICH สัมพันธ์กับก้อนโต edema รอบก้อนมากขึ้น และอัตราตายสูง ทั้งในผู้ที่เป็นและไม่เป็นเบาหวาน จึงให้ insulin เมื่อเกินช่วงนี้ · แต่การคุมเข้มจนต่ำ (80–110 mg/dL) เพิ่มน้ำตาลต่ำ ซึ่งทำให้เนื้อสมองขาดพลังงาน ชัก และอัตราตายเพิ่มในผู้ป่วยวิกฤต (NICE-SUGAR) · AHA 2022 แนะนำแก้ทั้งน้ำตาลสูงและต่ำ ในทางปฏิบัติใช้เป้าราว 140–180 mg/dL ด้วย insulin ตาม protocol และตรวจถี่ · ร่วมกับสารน้ำ NSS ไม่ใส่น้ำตาล · สไลด์หน้า 41 <b>\"Management of glucose: target &lt;140–180 mg/dL\"</b>",
+  "wrong": {
+   "B": "การคุมเข้มต่ำกว่า 110 เพิ่มน้ำตาลต่ำและอัตราตายในผู้ป่วยวิกฤต · ไม่มีสถานการณ์ใดที่ใช้เป้านี้ใน ICH ระยะเฉียบพลัน เพราะ NICE-SUGAR แสดงว่าการคุมเข้มเพิ่มอัตราตาย และสมองที่บาดเจ็บไวต่อน้ำตาลต่ำ",
+   "C": "การรอถึง 250 ปล่อยให้ hyperglycemia ที่สัมพันธ์กับก้อนโตและผลลัพธ์แย่ · ไม่มีสถานการณ์ใดที่ ICH ควรรอให้น้ำตาลเกิน 250 ก่อนเริ่ม insulin เพราะเป้าคือต่ำกว่า 140–180 mg/dL",
+   "D": "ช่วงนี้สูงเกินเป้า แม้ปลอดภัยจากน้ำตาลต่ำแต่ไม่ได้ประโยชน์จากการคุมน้ำตาล · ไม่มีสถานการณ์ใดที่ช่วงนี้เป็นเป้าของ ICH เพราะน้ำตาลเกิน 180 ยังสัมพันธ์กับ edema และผลลัพธ์แย่",
+   "E": "ช่วงอดอาหารปกติเป็นค่าอ้างอิงในคนสุขภาพดี ไม่ใช่เป้าของผู้ป่วยวิกฤตที่ได้ insulin · ไม่มีสถานการณ์ใดที่ไล่ insulin ให้ถึงช่วงนี้ใน ICH เพราะเสี่ยงน้ำตาลต่ำสูงมากโดยไม่ได้ประโยชน์เพิ่ม"
+  },
+  "trap": "ช้อยที่คุมเข้มดูเหมือน<b>ยิ่งต่ำยิ่งดี</b> · แต่ในสมองที่บาดเจ็บ <b>น้ำตาลต่ำ</b>อันตรายพอกับน้ำตาลสูง เป้าจึงเป็นช่วงกลาง <b>140–180 mg/dL</b>",
+  "summary": [
+   "เป้าน้ำตาล ICH = &lt; 140–180 mg/dL (สไลด์หน้า 41) → ใช้ insulin เมื่อเกิน",
+   "Hyperglycemia ระยะเฉียบพลันสัมพันธ์กับก้อนโต, edema และอัตราตาย",
+   "ห้ามคุมเข้มจนต่ำ (80–110) → hypoglycemia, ชัก, อัตราตายเพิ่ม (NICE-SUGAR)",
+   "AHA 2022: แก้ทั้งน้ำตาลสูงและต่ำ · ตรวจน้ำตาลถี่ระหว่างให้ insulin",
+   "สารน้ำ: NSS ไม่ใส่น้ำตาล เพราะช่วงแรกน้ำตาลสูงอยู่แล้ว (ป้ายม่วง)",
+   "น้ำตาลต่ำ &lt; 60 mg/dL → แก้ทันทีด้วย dextrose"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ A ความมั่นใจสูง — ตรงตัวเลขสไลด์หน้า 41 · AHA/ASA 2022 ไม่ได้กำหนดตัวเลขเฉพาะ ICH แต่ช่วง 140–180 mg/dL มาจากหลักฐานผู้ป่วยวิกฤตและ stroke (SHINE) ที่การคุมเข้มไม่ได้ประโยชน์และเพิ่มน้ำตาลต่ำ",
+  "mnemonic": "<b>‘น้ำตาลสมอง 140–180 — ไม่หวานเกิน ไม่จืดเกิน’</b>",
+  "guide": "Greenberg SM, et al. 2022 Guideline for the Management of Patients With Spontaneous ICH: AHA/ASA. Stroke 2022;53:e282–e361; NICE-SUGAR Study Investigators. Intensive versus conventional glucose control in critically ill patients. N Engl J Med 2009;360:1283–1297",
+  "variants": [
+   "ผู้ป่วย ICH ได้ insulin หยดแล้วน้ำตาลลดเหลือ 55 mg/dL → หยุด insulin และให้ dextrose ทันที",
+   "ผู้ป่วย ischemic stroke ได้ rtPA น้ำตาล 300 mg/dL → คุมด้วย insulin ให้อยู่ราว 140–180 mg/dL",
+   "ผู้ป่วย ICH ที่ไม่เคยเป็นเบาหวานมีน้ำตาลแรกรับ 200 mg/dL → stress hyperglycemia ซึ่งพยากรณ์แย่เช่นกัน"
+  ]
+ },
+ "92": {
+  "stem": "A 67-year-old woman with a 35-mL right putaminal hemorrhage has marked perihematomal edema on day 3. A resident suggests dexamethasone to reduce the swelling. What is the most appropriate response?",
+  "opts": [
+   "Dexamethasone 10 mg IV, then 4 mg every 6 hours",
+   "Methylprednisolone pulse therapy for 3 days",
+   "Avoid corticosteroids",
+   "Dexamethasone only if edema volume exceeds hematoma volume",
+   "Oral prednisolone tapered over 2 weeks"
+  ],
+  "ans": 2,
+  "notes": "สไลด์หน้า 41 — ตัวพิมพ์: <b>Treatment</b> — ABC · Blood pressure control · Fluid management · Management of glucose: <b>target &lt;140–180 mg/dL</b> · Antiepileptic drugs: brief, prophylactic, lobar hemorrhage · <b>Steroid is not recommended*</b><br>ลายมือ/ไฮไลต์หน้า 41: ไฮไลต์ทุกบรรทัด + \"target &lt;140-180\", \"prophylactic\", \"lobar hemorrhage\", \"not recommended\" · ป้ายม่วงหลัง Fluid management: <b>\"NSS IV : ไม่ให้น้ำตาล ∵ ช่วงแรกน้ำตาลจะสูง\"</b> · เหนือ Antiepileptic: <b>\"ไม่จำเป็นต้องให้ทุกราย\"</b> · หลัง lobar hemorrhage: <b>\"esp สงสัย AVM\"</b> · หลัง Steroid…*: <b>\"ข้อห้าม!\"</b><br>สัญลักษณ์คณะ: ไม่มีสัญลักษณ์ที่พิมพ์มากับสไลด์ · หน้าที่อ้างไม่มีดาววาดมือ",
+  "kimg": [
+   "l27_p41"
+  ],
+  "src": "L27 Cerebrovascular Disease · สไลด์หน้า 41 · ไม่มีสัญลักษณ์คณะ · ตัวพิมพ์ + ลายมือ + ไฮไลต์",
+  "tags": [
+   "Neuro"
+  ],
+  "interp": "ICH มี <b>edema รอบก้อนมาก</b> มีผู้เสนอ <b>dexamethasone</b> → ถามคำตอบที่เหมาะ ต้องรู้ว่าสไลด์เขียน <b>Steroid is not recommended</b> และลายมือ <b>ข้อห้าม!</b>",
+  "why": "สไลด์ Treatment ระบุ <b>Steroid is not recommended*</b> และลายมือเติมว่า <b>ข้อห้าม!</b> · edema ของ ICH ต่างจาก vasogenic edema รอบเนื้องอกที่ steroid ได้ผล เพราะเกิดจาก thrombin การสลายเม็ดเลือดแดง และการอักเสบรอบก้อน ไม่ได้เกิดจาก blood–brain barrier รั่วแบบเนื้องอก · การศึกษาแบบสุ่ม (Poungvarin, NEJM 1987) พบว่า dexamethasone ไม่ลดอัตราตายแต่เพิ่มภาวะแทรกซ้อน โดยเฉพาะติดเชื้อ น้ำตาลสูง และเลือดออกในทางเดินอาหาร · ถ้า edema ทำให้ ICP สูงหรือทรุดลง ให้ใช้มาตรการลด ICP เช่น ยกหัว hyperosmolar therapy และพิจารณาผ่าตัด · สไลด์หน้า 41 <b>\"Steroid is not recommended\"</b>",
+  "wrong": {
+   "A": "Dexamethasone ลด vasogenic edema รอบเนื้องอกได้ดี แต่ไม่ได้ประโยชน์ใน ICH และเพิ่มติดเชื้อกับน้ำตาลสูง · จะถูกถ้าผู้ป่วยมะเร็งปอดมี brain metastasis ที่บวมรอบก้อนมากจนปวดหัวและอ่อนแรง",
+   "B": "Methylprednisolone ขนาดสูงไม่ลด edema ของ ICH และเพิ่มภาวะแทรกซ้อน · จะถูกถ้าผู้ป่วย multiple sclerosis มี optic neuritis หรือ relapse รุนแรงที่ต้องให้ pulse steroid 3–5 วัน",
+   "D": "ไม่มีเกณฑ์ปริมาตร edema ที่ทำให้ steroid เหมาะใน ICH · ไม่มีสถานการณ์ใดที่ edema ใหญ่กว่าก้อนเป็นข้อบ่งชี้ dexamethasone ใน ICH เพราะกลไก edema ไม่ตอบสนองต่อ steroid ไม่ว่าจะมากเพียงใด",
+   "E": "Prednisolone ทางปากก็เป็น corticosteroid ที่ไม่มีประโยชน์ใน ICH · จะถูกถ้าผู้ป่วย CAA-related inflammation ที่ white matter บวมได้ steroid ขนาดสูงจนอาการดีขึ้น และต้องค่อย ๆ ลดยา"
+  },
+  "trap": "Edema รอบก้อนชวนนึกถึงการรักษา<b>สมองบวมจากเนื้องอก</b>ที่ใช้ dexamethasone · แต่ edema ของ ICH คนละกลไก steroid <b>ไม่ลดตายและเพิ่มภาวะแทรกซ้อน</b> → ลายมือ <b>ข้อห้าม!</b>",
+  "summary": [
+   "Steroid ไม่แนะนำใน ICH (สไลด์หน้า 41 · ลายมือ: ข้อห้าม!)",
+   "Edema ของ ICH เกิดจาก thrombin, การสลายเม็ดเลือดแดง, การอักเสบรอบก้อน — ต่างจาก vasogenic edema ของเนื้องอก",
+   "RCT: dexamethasone ไม่ลดตาย แต่เพิ่มติดเชื้อ น้ำตาลสูง เลือดออกทางเดินอาหาร",
+   "ICP สูงจาก edema → ยกหัว 30°, hyperosmolar therapy, CSF drainage, ผ่าตัด",
+   "Steroid ใช้ได้ใน vasogenic edema รอบเนื้องอกและ CAA-related inflammation",
+   "Steroid ไม่แนะนำใน ischemic stroke และ TBI เช่นกัน (CRASH)"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ C ความมั่นใจสูง — ตรงสไลด์หน้า 41 และ AHA/ASA ICH 2022 ที่ไม่แนะนำ corticosteroid สำหรับ ICP หรือ edema ใน ICH · ข้อยกเว้นคือเมื่อสาเหตุเป็นเนื้องอกหรือ CAA-related inflammation",
+  "mnemonic": "<b>‘ICH บวม ≠ เนื้องอกบวม — steroid ห้าม’</b>",
+  "guide": "Poungvarin N, et al. Effects of dexamethasone in primary supratentorial intracerebral hemorrhage. N Engl J Med 1987;316:1229–1233; Greenberg SM, et al. 2022 Guideline for the Management of Patients With Spontaneous ICH: AHA/ASA. Stroke 2022;53:e282–e361",
+  "variants": [
+   "ผู้ป่วย ICH edema มากจน ICP สูงและซึมลง → hyperosmolar therapy และพิจารณาผ่าตัด",
+   "MRI พบเนื้องอกใต้ก้อนเลือดร่วมบวมมาก → dexamethasone ใช้ได้เพราะเป็น vasogenic edema ของเนื้องอก",
+   "ผู้ป่วย TBI ที่สมองบวม → ไม่ให้ steroid เพราะ CRASH trial พบอัตราตายเพิ่ม"
+  ]
+ },
+ "93": {
+  "stem": "A 72-year-old man is admitted with a left parietal lobar hemorrhage. He is alert and has had no clinical seizures. What is the most appropriate approach to antiseizure medication?",
+  "opts": [
+   "Levetiracetam prophylaxis for 1 month because the bleed is lobar",
+   "No prophylaxis; treat only if a seizure occurs",
+   "Phenytoin loading dose, then maintenance for 6 months",
+   "Valproate prophylaxis until the hematoma resolves on CT",
+   "Continuous EEG for every patient before deciding on prophylaxis"
+  ],
+  "ans": 1,
+  "notes": "สไลด์หน้า 41 — ตัวพิมพ์: <b>Treatment</b> — ABC · Blood pressure control · Fluid management · Management of glucose: <b>target &lt;140–180 mg/dL</b> · Antiepileptic drugs: brief, prophylactic, lobar hemorrhage · <b>Steroid is not recommended*</b><br>ลายมือ/ไฮไลต์หน้า 41: ไฮไลต์ทุกบรรทัด + \"target &lt;140-180\", \"prophylactic\", \"lobar hemorrhage\", \"not recommended\" · ป้ายม่วงหลัง Fluid management: <b>\"NSS IV : ไม่ให้น้ำตาล ∵ ช่วงแรกน้ำตาลจะสูง\"</b> · เหนือ Antiepileptic: <b>\"ไม่จำเป็นต้องให้ทุกราย\"</b> · หลัง lobar hemorrhage: <b>\"esp สงสัย AVM\"</b> · หลัง Steroid…*: <b>\"ข้อห้าม!\"</b><br>สัญลักษณ์คณะ: ไม่มีสัญลักษณ์ที่พิมพ์มากับสไลด์ · หน้าที่อ้างไม่มีดาววาดมือ",
+  "kimg": [
+   "l27_p41"
+  ],
+  "src": "L27 Cerebrovascular Disease · สไลด์หน้า 41 · ไม่มีสัญลักษณ์คณะ · ตัวพิมพ์ + ลายมือ + ไฮไลต์",
+  "tags": [
+   "Neuro"
+  ],
+  "interp": "<b>Lobar ICH</b> ที่<b>ไม่เคยชัก</b> → ถามเรื่องยากันชักป้องกัน ต้องรู้ว่าสไลด์เดิมให้ <b>brief prophylactic ใน lobar</b> แต่ลายมือ<b>ไม่จำเป็นต้องให้ทุกราย</b> และแนวทางปัจจุบัน<b>ไม่ให้ prophylaxis</b>",
+  "why": "สไลด์ Treatment เขียน <b>Antiepileptic drugs: brief, prophylactic, lobar hemorrhage</b> ตามแนวทาง AHA 2007 และลายมือเติมว่า <b>ไม่จำเป็นต้องให้ทุกราย</b> กับ <b>esp สงสัย AVM</b> · lobar ICH ชักบ่อยกว่า deep เพราะก้อนติด cortex แต่การศึกษาภายหลังพบว่าการให้ยากันชักป้องกัน (โดยเฉพาะ phenytoin) ไม่ลดชักระยะยาวและสัมพันธ์กับผลลัพธ์ทางระบบประสาทแย่ลง · AHA/ASA 2022 จึง<b>ไม่แนะนำ prophylactic ASM</b> ใน ICH ที่ไม่มีชัก ให้ยาเมื่อชักทางคลินิก หรือชักบน EEG ร่วมกับความรู้สึกตัวเปลี่ยน · การติดตาม EEG ต่อเนื่องใช้เมื่อซึมเกินกว่าขนาดก้อนจะอธิบายได้ · สไลด์หน้า 41 <b>\"Antiepileptic drugs: brief, prophylactic, lobar hemorrhage\"</b>",
+  "wrong": {
+   "A": "การให้ป้องกันในทุก lobar ICH เป็นแนวทางเก่าที่ไม่ลดชักระยะยาว · ไม่มีสถานการณ์ใดที่ตำแหน่ง lobar อย่างเดียวเป็นเหตุให้ยากันชักป้องกันตามแนวทางปัจจุบัน เพราะการให้ป้องกันไม่ลดชักและอาจทำให้ผลลัพธ์แย่ลง",
+   "C": "Phenytoin ป้องกันสัมพันธ์กับไข้ ผลลัพธ์ทางระบบประสาทแย่ และ drug interaction · ไม่มีสถานการณ์ใดที่ให้ phenytoin ป้องกันนาน 6 เดือนใน ICH ที่ไม่ชัก เพราะ AHA 2022 ไม่แนะนำ prophylaxis และ phenytoin สัมพันธ์กับผลเสีย",
+   "D": "Valproate ป้องกันไม่ได้ประโยชน์และมีผลต่อเกล็ดเลือดซึ่งไม่ดีใน ICH · ไม่มีสถานการณ์ใดที่ใช้ valproate ป้องกันจนก้อนยุบ เพราะไม่ลดชักระยะยาวและอาจทำให้เกล็ดเลือดต่ำหรือทำงานผิดปกติ",
+   "E": "EEG ต่อเนื่องไม่จำเป็นในผู้ป่วยที่รู้ตัวดี · ไม่มีสถานการณ์ใดที่ต้องทำ continuous EEG ทุกรายก่อนตัดสินเรื่อง prophylaxis เพราะ prophylaxis ไม่แนะนำอยู่แล้ว และ EEG ใช้เฉพาะผู้ที่ซึมเกินขนาดก้อน"
+  },
+  "trap": "ตัวพิมพ์บนสไลด์เขียนให้ <b>prophylactic ใน lobar</b> ซึ่งตรงกับโจทย์จึงชวนเลือก A · แต่เป็นแนวทางปี 2007 ลายมือเองก็บอก<b>ไม่ต้องให้ทุกราย</b> และปัจจุบัน<b>ไม่แนะนำ prophylaxis</b>",
+  "summary": [
+   "ICH ที่ไม่ชัก → ไม่ให้ยากันชักป้องกัน (AHA 2022) · ให้เมื่อชักเกิดขึ้น",
+   "สไลด์หน้า 41 (แนวทางเก่า): brief prophylactic ใน lobar · ลายมือ: ไม่ต้องให้ทุกราย, esp สงสัย AVM",
+   "Lobar ICH ชักบ่อยกว่า deep เพราะติด cortex",
+   "Prophylactic phenytoin สัมพันธ์กับผลลัพธ์แย่ลง",
+   "Continuous EEG เมื่อซึมเกินขนาดก้อน → หา nonconvulsive seizure",
+   "Late seizure หลัง 7 วัน → เสี่ยงชักซ้ำสูง ให้ยาระยะยาว"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ B ความมั่นใจสูง — สไลด์หน้า 41 ใช้แนวทาง AHA 2007 ที่ให้ prophylaxis ใน lobar แต่ AHA/ASA ICH 2022 ไม่แนะนำ เพราะไม่ลดชักและอาจทำให้ผลลัพธ์แย่ จึงตอบตามแนวทางปัจจุบัน",
+  "mnemonic": "<b>‘ไม่ชัก ไม่ให้ — ชักเมื่อไหร่ค่อยรักษา’</b>",
+  "guide": "Greenberg SM, et al. 2022 Guideline for the Management of Patients With Spontaneous ICH: AHA/ASA. Stroke 2022;53:e282–e361; Broderick J, et al. Guidelines for the management of spontaneous ICH in adults: 2007 update. Stroke 2007;38:2001–2023",
+  "variants": [
+   "ผู้ป่วย ICH ได้ phenytoin ป้องกันมาจากโรงพยาบาลอื่นและไม่เคยชัก → พิจารณาหยุดยา",
+   "ผู้ป่วย lobar ICH ชักครั้งแรกในวันที่ 14 → late seizure เสี่ยงชักซ้ำสูง ให้ยากันชักระยะยาว",
+   "ผู้ป่วย brain tumor ที่ไม่เคยชัก → ไม่ให้ยากันชักป้องกันเป็นประจำเช่นกัน"
+  ]
+ },
+ "94": {
+  "stem": "On day 1 after a right frontal lobar hemorrhage, a 58-year-old woman has a generalized tonic-clonic seizure lasting 2 minutes and then gradually wakes. What is the most appropriate management?",
+  "opts": [
+   "Observe only, because early seizures after hemorrhage are self-limited",
+   "Start dexamethasone to reduce cortical irritation",
+   "Lower systolic pressure below 110 mm Hg to stop seizures",
+   "Lumbar puncture to exclude meningitis before giving any drug",
+   "Treat with an antiseizure medication such as levetiracetam"
+  ],
+  "ans": 4,
+  "notes": "สไลด์หน้า 41 — ตัวพิมพ์: <b>Treatment</b> — ABC · Blood pressure control · Fluid management · Management of glucose: <b>target &lt;140–180 mg/dL</b> · Antiepileptic drugs: brief, prophylactic, lobar hemorrhage · <b>Steroid is not recommended*</b><br>ลายมือ/ไฮไลต์หน้า 41: ไฮไลต์ทุกบรรทัด + \"target &lt;140-180\", \"prophylactic\", \"lobar hemorrhage\", \"not recommended\" · ป้ายม่วงหลัง Fluid management: <b>\"NSS IV : ไม่ให้น้ำตาล ∵ ช่วงแรกน้ำตาลจะสูง\"</b> · เหนือ Antiepileptic: <b>\"ไม่จำเป็นต้องให้ทุกราย\"</b> · หลัง lobar hemorrhage: <b>\"esp สงสัย AVM\"</b> · หลัง Steroid…*: <b>\"ข้อห้าม!\"</b><br>สัญลักษณ์คณะ: ไม่มีสัญลักษณ์ที่พิมพ์มากับสไลด์ · หน้าที่อ้างไม่มีดาววาดมือ",
+  "kimg": [
+   "l27_p41"
+  ],
+  "src": "L27 Cerebrovascular Disease · สไลด์หน้า 41 · ไม่มีสัญลักษณ์คณะ · ตัวพิมพ์ + ลายมือ + ไฮไลต์",
+  "tags": [
+   "Neuro"
+  ],
+  "interp": "Lobar ICH แล้ว<b>ชักเกร็งกระตุกทั้งตัว</b>ในวันที่ 1 → ถามการจัดการ ต้องรู้ว่าเมื่อ<b>ชักจริง</b>ต้องให้ <b>antiseizure medication</b> ต่างจากการให้ป้องกันในรายที่ไม่ชัก",
+  "why": "สไลด์ Treatment ระบุ <b>Antiepileptic drugs</b> และเน้น <b>lobar hemorrhage</b> ซึ่งลายมือบอกว่า<b>ไม่จำเป็นต้องให้ทุกราย</b> คือไม่ให้ในรายที่ไม่ชัก แต่เมื่อชักทางคลินิกแล้วต้องรักษา · ชักใน ICH เพิ่ม metabolic demand ICP และความดัน อาจทำให้ก้อนโตและ midline shift มากขึ้น AHA/ASA 2022 แนะนำให้ยากันชักในผู้ที่ชักทางคลินิก หรือชักบน EEG ร่วมกับความรู้สึกตัวเปลี่ยน · ถ้ายังชักอยู่ให้ benzodiazepine ก่อนแล้วตามด้วยยาออกฤทธิ์ยาว เช่น levetiracetam ซึ่ง interaction น้อยและไม่กดเกล็ดเลือด ควรเลี่ยง phenytoin ที่สัมพันธ์กับผลลัพธ์แย่ · ร่วมกับทำ CT ซ้ำหาก้อนโต · สไลด์หน้า 41 <b>\"Antiepileptic drugs\"</b>",
+  "wrong": {
+   "A": "ชักหลัง ICH ไม่ได้หายเองเสมอ และชักซ้ำเพิ่ม ICP ความดัน และการใช้ออกซิเจนของสมอง · ไม่มีสถานการณ์ใดที่ชักทางคลินิกหลัง ICH ควรสังเกตอย่างเดียวโดยไม่ให้ยา เพราะ AHA 2022 แนะนำให้รักษาชักทางคลินิกทุกครั้ง",
+   "B": "Steroid ไม่มีฤทธิ์กันชักโดยตรงและห้ามใช้ใน ICH · ไม่มีสถานการณ์ใดที่ dexamethasone เป็นการรักษาชัก เพราะ steroid ลดชักได้เฉพาะทางอ้อมผ่านการลด edema ของเนื้องอก ไม่ได้ระงับการชักเอง",
+   "C": "การลด SBP ต่ำกว่า 110 ไม่หยุดชักและลด cerebral perfusion · ไม่มีสถานการณ์ใดที่การลดความดันต่ำขนาดนี้เป็นการรักษาชักใน ICH เพราะเป้า SBP ราว 140 และต่ำกว่า 130 อาจเป็นอันตราย",
+   "D": "Lobar ICH อธิบายการชักได้ และการเจาะหลังในผู้มีก้อนเสี่ยง herniation · ไม่มีสถานการณ์ใดที่ต้องเลื่อนยาทั้งหมดไปจนเจาะหลังเสร็จ เพราะแม้สงสัย meningitis ก็ให้ยาปฏิชีวนะและยากันชักได้ก่อนเจาะ"
+  },
+  "trap": "แนวทางปัจจุบัน<b>ไม่ให้ยาป้องกัน</b> จึงชวนเลือกสังเกตอย่างเดียว · แต่นั่นคือรายที่ไม่ชัก เมื่อ<b>ชักจริงแล้ว</b>ต้อง<b>รักษาด้วยยากันชัก</b>เสมอ",
+  "summary": [
+   "ICH + ชักทางคลินิก → ให้ antiseizure medication (AHA 2022)",
+   "ชักต่อเนื่อง → benzodiazepine ก่อน แล้วตามด้วยยาออกฤทธิ์ยาว",
+   "Levetiracetam นิยม: interaction น้อย ไม่กดเกล็ดเลือด · เลี่ยง phenytoin",
+   "Lobar ICH ชักบ่อยกว่า deep (สไลด์หน้า 41: lobar hemorrhage)",
+   "ชักเพิ่ม ICP และความดัน → CT ซ้ำหาก้อนโต",
+   "ชักเร็วใน 7 วันแรก → มักให้ยาระยะสั้นแล้วประเมินหยุด · ชักหลัง 7 วันเสี่ยงชักซ้ำมากกว่า"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ E ความมั่นใจสูง — สไลด์หน้า 41 ระบุยากันชักใน lobar hemorrhage และ AHA/ASA ICH 2022 แนะนำรักษาชักทางคลินิกทุกราย ส่วนระยะเวลาให้ยาขึ้นกับว่าชักเร็วหรือช้าและความเสี่ยงชักซ้ำ",
+  "mnemonic": "<b>‘ชักแล้ว = รักษา · ยังไม่ชัก = ไม่ป้องกัน’</b>",
+  "guide": "Greenberg SM, et al. 2022 Guideline for the Management of Patients With Spontaneous ICH: AHA/ASA. Stroke 2022;53:e282–e361",
+  "variants": [
+   "ผู้ป่วย ICH ชักต่อเนื่องเกิน 5 นาที → lorazepam หรือ diazepam IV แล้วตามด้วย levetiracetam",
+   "ผู้ป่วย ICH ที่ได้ phenytoin หลังชักแล้วมีไข้และผื่น → เปลี่ยนเป็น levetiracetam",
+   "ผู้ป่วย ICH ซึมลงโดยไม่เห็นชักและ EEG พบ nonconvulsive seizure → รักษาด้วยยากันชักเช่นกัน"
+  ]
+ },
+ "95": {
+  "stem": "On day 2 after a thalamic hemorrhage, a 63-year-old man develops a temperature of 38.8 °C. He has a urinary catheter and a nasogastric tube. What is the most appropriate management?",
+  "opts": [
+   "Start broad-spectrum antibiotics empirically without any investigations",
+   "Ignore the fever because it is a normal central response",
+   "Induce therapeutic hypothermia to 33 °C for 48 hours",
+   "Search for infection and give antipyretics to keep normothermia",
+   "Give dexamethasone to suppress the inflammatory fever"
+  ],
+  "ans": 3,
+  "notes": "สไลด์หน้า 42 — ตัวพิมพ์: <b>Treatment</b> — Temperature management · Correct coagulopathy, enhance hemostasis · TABLE 2. Reversal of Antiplatelet, Antithrombotic and Thrombolytic Agents (Agent · Treatment · Dosage · Comments): <b>Antiplatelet medications</b> → Platelet transfusion 0.1 Units/kg IV (Questionable efficacy) · Desmopressin (DDAVP) 0.4 µg/kg IV (Only for documented platelet dysfunction; can lead to decrease in osmolality that may result in seizures/coma; may be associated with pressor effect) · <b>Warfarin</b> → Vitamin K 1–2 mg IV; 5–10 mg SC/IM (IV safe and quickest) <b>and</b> Fresh frozen plasma 5–10 cc/kg IV (Can lead to pulmonary edema; risk of transfusion reactions) · Factor IX (FIXCC) weight based &amp; dependent upon INR (May be useful as additional agent to FFP) · <b>Heparin</b> → Protamine sulfate 0.01 mg/Units of Heparin IV (Only reversal agent; FFP may prolong PTT) · <b>Thrombolytics</b> → Fresh frozen plasma 5–10 cc/kg IV and/or Cryoprecipitate 0.1 bag/kg IV (Least effective and most expensive)<br>ลายมือ/ไฮไลต์หน้า 42: ไฮไลต์ \"Temperature management\", \"Correct coagulopathy\", \"enhance hemostasis\" · ลายมือหลัง Temperature management: <b>\"มีไข้ ก็ให้ยาลดไข้\"</b><br>สัญลักษณ์คณะ: ไม่มีสัญลักษณ์ที่พิมพ์มากับสไลด์ · หน้าที่อ้างไม่มีดาววาดมือ",
+  "kimg": [
+   "l27_p42"
+  ],
+  "src": "L27 Cerebrovascular Disease · สไลด์หน้า 42 · ไม่มีสัญลักษณ์คณะ · ตัวพิมพ์ + ลายมือ + ไฮไลต์",
+  "tags": [
+   "Neuro"
+  ],
+  "interp": "ICH วันที่ 2 <b>ไข้ 38.8</b> มีสายสวนปัสสาวะและสาย NG → ถามการจัดการ ต้องรู้ลายมือ <b>มีไข้ ก็ให้ยาลดไข้</b> (temperature management) ร่วมกับหาสาเหตุ",
+  "why": "สไลด์ Treatment หน้านี้ขึ้นด้วย <b>Temperature management</b> และลายมือเขียน <b>มีไข้ ก็ให้ยาลดไข้</b> · ไข้หลัง ICH พบบ่อยและสัมพันธ์กับก้อนโต edema รอบก้อนมากขึ้น และผลลัพธ์แย่ เพราะเพิ่ม metabolic demand ของสมอง · สาเหตุมีทั้งติดเชื้อ (aspiration pneumonia จากกลืนลำบาก, UTI จากสายสวน, line infection) DVT และ central fever จากเลือดเข้า ventricle หรือ thalamus แต่ central fever เป็นการวินิจฉัยหลังตัดสาเหตุอื่นแล้ว · จึงต้องตรวจหาแหล่งติดเชื้อ (ตรวจร่างกาย CXR UA culture) รักษาตามสาเหตุ และให้ยาลดไข้หรือ cooling ให้เป็น <b>normothermia</b> · hypothermia เพื่อป้องกันสมองยังไม่มีหลักฐานใน ICH · สไลด์หน้า 42 <b>\"Temperature management\"</b>",
+  "wrong": {
+   "A": "ยาปฏิชีวนะแบบเหวี่ยงแหโดยไม่หาแหล่งทำให้รักษาไม่ตรงจุดและเชื้อดื้อยา · ไม่มีสถานการณ์ใดที่ควรให้ยาปฏิชีวนะโดยไม่ตรวจหาแหล่งเลย เพราะแม้ใน septic shock ที่ต้องให้ยาเร็วก็ยังเก็บ culture และหาแหล่งพร้อมกัน",
+   "B": "ไข้หลัง ICH ไม่ใช่การตอบสนองปกติ และสัมพันธ์กับก้อนโตและผลลัพธ์แย่ · ไม่มีสถานการณ์ใดที่ควรปล่อยไข้ใน ICH ระยะเฉียบพลันโดยไม่ทำอะไร เพราะแม้ central fever ก็ต้องลดไข้และต้องตัดการติดเชื้อก่อน",
+   "C": "Therapeutic hypothermia ยังไม่มีหลักฐานว่าลดตายหรือพิการใน ICH · ไม่มีสถานการณ์ใดที่ใช้ hypothermia 33 °C เป็นการรักษามาตรฐานของไข้ใน ICH เพราะเพิ่มติดเชื้อ ปอดอักเสบ และเลือดออกโดยไม่เห็นประโยชน์",
+   "E": "Steroid ไม่ใช่ยาลดไข้ในบริบทนี้ บดบังการติดเชื้อ และห้ามใช้ใน ICH · ไม่มีสถานการณ์ใดที่ใช้ dexamethasone ลดไข้หลัง ICH เพราะเพิ่มความเสี่ยงติดเชื้อ น้ำตาลสูง และทำให้หาแหล่งติดเชื้อยากขึ้น"
+  },
+  "trap": "ไข้หลัง ICH ที่ thalamus ชวนให้คิดว่าเป็น <b>central fever</b> แล้วไม่ต้องทำอะไร · แต่ต้อง<b>หาการติดเชื้อก่อนเสมอ</b> และไม่ว่าสาเหตุใดก็ต้องลดไข้ให้เป็น <b>normothermia</b>",
+  "summary": [
+   "ไข้ใน ICH → หาสาเหตุ + ลดไข้ให้ normothermia (ลายมือ: มีไข้ก็ให้ยาลดไข้)",
+   "ไข้สัมพันธ์กับก้อนโต, edema รอบก้อนมากขึ้น และผลลัพธ์แย่",
+   "แหล่งที่พบบ่อย: aspiration pneumonia, UTI จากสายสวน, line infection, DVT",
+   "Central fever (IVH, thalamus) เป็นการวินิจฉัยหลังตัดการติดเชื้อแล้ว",
+   "Therapeutic hypothermia ยังไม่มีหลักฐานใน ICH",
+   "ป้องกัน: screening การกลืน, ถอดสายสวนเร็ว, ยกหัวเตียง"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ D ความมั่นใจสูง — ตรงลายมือสไลด์หน้า 42 · AHA/ASA ICH 2022 ระบุว่าการรักษาไข้เป็นเรื่องสมเหตุสมผล แต่ยังไม่แนะนำ hypothermia เพื่อปกป้องสมอง ส่วนการหาแหล่งติดเชื้อเป็นหลักการดูแลทั่วไป",
+  "mnemonic": "<b>‘ไข้หลัง ICH = หาแหล่ง + ลดไข้ (ไม่ใช่รอ ไม่ใช่แช่เย็น)’</b>",
+  "guide": "Greenberg SM, et al. 2022 Guideline for the Management of Patients With Spontaneous ICH: AHA/ASA. Stroke 2022;53:e282–e361",
+  "variants": [
+   "ผู้ป่วย ICH ไอขณะกินข้าวแล้วมีไข้วันที่ 3 CXR มี infiltrate ปอดขวาล่าง → aspiration pneumonia",
+   "ผู้ป่วย ICH ที่มี IVH ไข้สูงต่อเนื่องแต่ culture ทุกแหล่งลบ → central fever ใช้ยาลดไข้และ cooling",
+   "ผู้ป่วย ICH นอนติดเตียงมีไข้ต่ำ ๆ และขาซ้ายบวม → DVT ต้องตรวจ ultrasound"
+  ]
+ },
+ "96": {
+  "stem": "A 74-year-old woman on warfarin with INR 3.8 has an acute cerebellar hemorrhage. Which reversal regimen is most appropriate?",
+  "opts": [
+   "Vitamin K 10 mg subcutaneously alone",
+   "Fresh frozen plasma 5 to 10 mL per kg alone",
+   "Protamine sulfate 50 mg intravenously",
+   "Platelet transfusion with desmopressin",
+   "Intravenous vitamin K plus 4-factor PCC"
+  ],
+  "ans": 4,
+  "notes": "สไลด์หน้า 42 — ตัวพิมพ์: <b>Treatment</b> — Temperature management · Correct coagulopathy, enhance hemostasis · TABLE 2. Reversal of Antiplatelet, Antithrombotic and Thrombolytic Agents (Agent · Treatment · Dosage · Comments): <b>Antiplatelet medications</b> → Platelet transfusion 0.1 Units/kg IV (Questionable efficacy) · Desmopressin (DDAVP) 0.4 µg/kg IV (Only for documented platelet dysfunction; can lead to decrease in osmolality that may result in seizures/coma; may be associated with pressor effect) · <b>Warfarin</b> → Vitamin K 1–2 mg IV; 5–10 mg SC/IM (IV safe and quickest) <b>and</b> Fresh frozen plasma 5–10 cc/kg IV (Can lead to pulmonary edema; risk of transfusion reactions) · Factor IX (FIXCC) weight based &amp; dependent upon INR (May be useful as additional agent to FFP) · <b>Heparin</b> → Protamine sulfate 0.01 mg/Units of Heparin IV (Only reversal agent; FFP may prolong PTT) · <b>Thrombolytics</b> → Fresh frozen plasma 5–10 cc/kg IV and/or Cryoprecipitate 0.1 bag/kg IV (Least effective and most expensive)<br>ลายมือ/ไฮไลต์หน้า 42: ไฮไลต์ \"Temperature management\", \"Correct coagulopathy\", \"enhance hemostasis\" · ลายมือหลัง Temperature management: <b>\"มีไข้ ก็ให้ยาลดไข้\"</b><br>สัญลักษณ์คณะ: ไม่มีสัญลักษณ์ที่พิมพ์มากับสไลด์ · หน้าที่อ้างไม่มีดาววาดมือ",
+  "kimg": [
+   "l27_p42"
+  ],
+  "src": "L27 Cerebrovascular Disease · สไลด์หน้า 42 · ไม่มีสัญลักษณ์คณะ · ตัวพิมพ์ + ลายมือ + ไฮไลต์",
+  "tags": [
+   "Neuro"
+  ],
+  "interp": "ICH ขณะกิน <b>warfarin INR 3.8</b> → ถามสูตรแก้ที่เหมาะที่สุด ต้องรู้ตาราง reversal: <b>vitamin K IV (safe and quickest)</b> ต้องให้คู่กับตัวทดแทน factor ซึ่งปัจจุบันใช้ <b>4F-PCC</b> แทน FFP",
+  "why": "ตาราง Reversal of Antiplatelet, Antithrombotic and Thrombolytic Agents ในสไลด์ระบุ warfarin → <b>Vitamin K 1–2 mg IV; 5–10 mg SC/IM (IV safe and quickest)</b> <b>and</b> Fresh frozen plasma 5–10 cc/kg พร้อมหมายเหตุว่า FFP ทำให้ปอดบวมน้ำและ transfusion reaction ได้ และ factor IX complex เป็นตัวเสริม · หลักของตารางคือใช้<b>สองส่วนคู่กัน</b>: vitamin K ทาง IV ให้ตับสร้าง factor ใหม่ (เริ่มออกฤทธิ์ใน 2–6 ชม.) และตัวทดแทน factor ที่ออกฤทธิ์ทันที · แนวทางปัจจุบันเปลี่ยนจาก FFP เป็น <b>4-factor PCC</b> ขนาดตาม INR และน้ำหนัก ซึ่งแก้ INR ได้ในไม่กี่นาทีด้วยปริมาตรน้อย · ตรวจ INR ซ้ำหลังให้ เป้า &lt; 1.3 · cerebellar ICH ยิ่งต้องแก้เร็วเพราะอาจต้องผ่าตัด · สไลด์หน้า 42 <b>\"IV safe and quickest\"</b>",
+  "wrong": {
+   "A": "Vitamin K อย่างเดียวออกฤทธิ์ช้าเป็นชั่วโมง และทาง SC ดูดซึมไม่แน่นอน · ไม่มีสถานการณ์ใดที่ vitamin K ทาง SC อย่างเดียวเหมาะกับ ICH จาก warfarin เพราะช้าเกินไปขณะที่ก้อนโตได้ภายในไม่กี่ชั่วโมง",
+   "B": "FFP อย่างเดียวช้าเพราะต้องละลายและเข้ากลุ่มเลือด ต้องปริมาณมาก และไม่มี vitamin K ทำให้ INR กลับขึ้น · ไม่มีสถานการณ์ใดที่ FFP เดี่ยวเหมาะกับ warfarin-ICH เพราะ factor ใน FFP หมดฤทธิ์เร็วกว่าฤทธิ์ของ warfarin",
+   "C": "Protamine แก้ฤทธิ์ heparin ไม่ใช่ warfarin · จะถูกถ้าผู้ป่วยได้ unfractionated heparin infusion แล้วเกิด ICH และต้องแก้ฤทธิ์ยาภายในไม่กี่นาที",
+   "D": "Warfarin ไม่ได้รบกวนเกล็ดเลือด การให้เกล็ดเลือดและ DDAVP จึงไม่แก้ INR · จะถูกถ้าผู้ป่วยกิน aspirin มี ICH ที่ต้องผ่าตัดด่วน และ platelet function test ยืนยันว่าเกล็ดเลือดทำงานบกพร่อง"
+  },
+  "trap": "ตารางในสไลด์ให้ <b>FFP</b> คู่ vitamin K จึงชวนเลือก FFP · แต่ปัจจุบัน <b>4F-PCC</b> แทน FFP เพราะเร็วกว่าและปริมาตรน้อย และต้องให้ <b>vitamin K IV คู่กันเสมอ</b> ไม่ใช่อย่างใดอย่างหนึ่ง",
+  "summary": [
+   "Warfarin-ICH → vitamin K IV + ตัวทดแทน factor ซึ่งปัจจุบันคือ 4F-PCC (สไลด์หน้า 42)",
+   "Vitamin K IV safe and quickest · SC/IM ดูดซึมไม่แน่นอน · ออกฤทธิ์ 2–6 ชม. จึงต้องมีตัวทดแทน factor",
+   "4F-PCC ขนาดตาม INR และน้ำหนัก · แก้ INR ในไม่กี่นาที · ตรวจ INR ซ้ำ เป้า &lt; 1.3",
+   "FFP 5–10 cc/kg ในตาราง: ช้า ปริมาณมาก เสี่ยงปอดบวมน้ำและ transfusion reaction",
+   "Factor IX complex ในตาราง = PCC รุ่นเก่า ใช้เสริม FFP",
+   "Cerebellar ICH อาจต้องผ่าตัด → ยิ่งต้องแก้ coagulopathy เร็ว"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ E ความมั่นใจสูง — ตารางในสไลด์หน้า 42 (Broderick 2007) ใช้ FFP แต่ AHA/ASA ICH 2022 แนะนำ 4F-PCC แทน FFP ร่วมกับ vitamin K IV ข้อนี้จึงตอบตามแนวทางปัจจุบันโดยใช้หลักการของตาราง",
+  "mnemonic": "<b>‘K สร้างใหม่ (ช้า) + PCC เติมทันที (เร็ว)’</b>",
+  "guide": "Greenberg SM, et al. 2022 Guideline for the Management of Patients With Spontaneous ICH: AHA/ASA. Stroke 2022;53:e282–e361; Broderick J, et al. Guidelines for the management of spontaneous ICH in adults: 2007 update. Stroke 2007;38:2001–2023",
+  "variants": [
+   "ผู้ป่วยได้ 4F-PCC แต่ไม่ได้ vitamin K → INR กลับสูงในวันถัดไป",
+   "ผู้ป่วยหัวใจล้มเหลวกิน warfarin มี ICH → ใช้ PCC เพราะ FFP ปริมาณมากเสี่ยงน้ำเกิน",
+   "ผู้ป่วย warfarin-ICH หลังให้ PCC ตรวจ INR ซ้ำได้ 1.6 → ให้ PCC เพิ่มตามขนาด",
+   "ผู้ป่วยกิน warfarin มี INR 9 โดยไม่มีเลือดออก → หยุดยาและให้ vitamin K ทางปากขนาดต่ำ"
+  ]
+ },
+ "97": {
+  "stem": "A 66-year-old man receiving a continuous unfractionated heparin infusion for pulmonary embolism develops an intracerebral hemorrhage. The infusion is stopped. Which agent should be given to reverse heparin?",
+  "opts": [
+   "Intravenous vitamin K",
+   "Fresh frozen plasma 10 mL per kg",
+   "Idarucizumab",
+   "Protamine sulfate",
+   "Andexanet alfa"
+  ],
+  "ans": 3,
+  "notes": "สไลด์หน้า 42 — ตัวพิมพ์: <b>Treatment</b> — Temperature management · Correct coagulopathy, enhance hemostasis · TABLE 2. Reversal of Antiplatelet, Antithrombotic and Thrombolytic Agents (Agent · Treatment · Dosage · Comments): <b>Antiplatelet medications</b> → Platelet transfusion 0.1 Units/kg IV (Questionable efficacy) · Desmopressin (DDAVP) 0.4 µg/kg IV (Only for documented platelet dysfunction; can lead to decrease in osmolality that may result in seizures/coma; may be associated with pressor effect) · <b>Warfarin</b> → Vitamin K 1–2 mg IV; 5–10 mg SC/IM (IV safe and quickest) <b>and</b> Fresh frozen plasma 5–10 cc/kg IV (Can lead to pulmonary edema; risk of transfusion reactions) · Factor IX (FIXCC) weight based &amp; dependent upon INR (May be useful as additional agent to FFP) · <b>Heparin</b> → Protamine sulfate 0.01 mg/Units of Heparin IV (Only reversal agent; FFP may prolong PTT) · <b>Thrombolytics</b> → Fresh frozen plasma 5–10 cc/kg IV and/or Cryoprecipitate 0.1 bag/kg IV (Least effective and most expensive)<br>ลายมือ/ไฮไลต์หน้า 42: ไฮไลต์ \"Temperature management\", \"Correct coagulopathy\", \"enhance hemostasis\" · ลายมือหลัง Temperature management: <b>\"มีไข้ ก็ให้ยาลดไข้\"</b><br>สัญลักษณ์คณะ: ไม่มีสัญลักษณ์ที่พิมพ์มากับสไลด์ · หน้าที่อ้างไม่มีดาววาดมือ",
+  "kimg": [
+   "l27_p42"
+  ],
+  "src": "L27 Cerebrovascular Disease · สไลด์หน้า 42 · ไม่มีสัญลักษณ์คณะ · ตัวพิมพ์ + ลายมือ + ไฮไลต์",
+  "tags": [
+   "Neuro"
+  ],
+  "interp": "ICH ระหว่าง <b>heparin infusion</b> → ถามยาแก้ฤทธิ์ ต้องรู้ตาราง: heparin → <b>protamine sulfate</b> (only reversal agent) · FFP อาจทำให้ PTT ยาวขึ้น",
+  "why": "ตาราง reversal ในสไลด์ระบุ <b>Heparin → Protamine sulfate 0.01 mg/Units of Heparin IV</b> หมายเหตุว่าเป็น <b>only reversal agent</b> และ FFP อาจทำให้ PTT ยาวขึ้น · protamine เป็นโปรตีนประจุบวกที่จับ heparin ที่มีประจุลบเป็นสารประกอบไม่ออกฤทธิ์ทันที ขนาดคิดจาก heparin ที่ได้ใน 2–3 ชม.ก่อนหน้า (1 mg ต่อ heparin 100 units สูงสุดราว 50 mg) เพราะครึ่งชีวิตของ heparin สั้น · ให้ช้า ๆ เพราะเร็วเกินทำให้ความดันตก หัวใจเต้นช้า และ anaphylaxis โดยเฉพาะผู้เคยได้ protamine insulin หรือแพ้ปลา · LMWH แก้ได้บางส่วน · ตรวจ aPTT ซ้ำหลังให้ · สไลด์หน้า 42 <b>\"Only reversal agent\"</b>",
+  "wrong": {
+   "A": "Vitamin K แก้ฤทธิ์ warfarin ที่ยับยั้งการสร้าง factor ไม่ได้ผลกับ heparin ซึ่งออกฤทธิ์ผ่าน antithrombin · จะถูกถ้าผู้ป่วยกิน warfarin INR 4 มี ICH ซึ่งต้องให้ vitamin K IV ร่วม 4F-PCC",
+   "B": "FFP มี antithrombin ซึ่งอาจเสริมฤทธิ์ heparin และตารางเตือนว่าอาจทำให้ PTT ยาวขึ้น · จะถูกถ้าผู้ป่วยได้ alteplase แล้วเกิด ICH มี fibrinogen ต่ำ และไม่มี cryoprecipitate จึงให้ FFP ทดแทน",
+   "C": "Idarucizumab เป็น monoclonal antibody ที่จับ dabigatran โดยเฉพาะ · จะถูกถ้าผู้ป่วยกิน dabigatran สำหรับ AF แล้วเกิด ICH ภายในไม่กี่ชั่วโมงหลังยามื้อล่าสุด",
+   "E": "Andexanet alfa จับ factor Xa inhibitor เช่น apixaban และ rivaroxaban · จะถูกถ้าผู้ป่วยกิน apixaban สำหรับ AF แล้วเกิด ICH ภายใน 15 ชม.หลังยามื้อล่าสุด"
+  },
+  "trap": "ทุกช้อยเป็นยาแก้ฤทธิ์ยาต้านลิ่มเลือดที่มีจริง · ต้องจับคู่ยากับตัวแก้: <b>heparin → protamine</b> · warfarin → vitamin K + PCC · dabigatran → idarucizumab · anti-Xa → andexanet",
+  "summary": [
+   "Heparin-ICH → หยุด heparin + protamine sulfate (only reversal agent · สไลด์หน้า 42)",
+   "ขนาด: 1 mg ต่อ heparin 100 units ที่ได้ใน 2–3 ชม.ก่อน · สูงสุดราว 50 mg",
+   "ให้ช้า: เร็วเกิน → ความดันตก หัวใจเต้นช้า anaphylaxis",
+   "FFP อาจทำให้ PTT ยาวขึ้น (มี antithrombin) → ไม่ใช้แก้ heparin",
+   "LMWH: protamine แก้ได้บางส่วน (anti-Xa ราว 60%)",
+   "จับคู่: warfarin → vit K + PCC · dabigatran → idarucizumab · anti-Xa → andexanet หรือ PCC"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ D ความมั่นใจสูง — ตรงตารางสไลด์หน้า 42 และ AHA/ASA ICH 2022 ที่แนะนำ protamine สำหรับ ICH ที่เกิดขณะได้ unfractionated heparin และพิจารณาสำหรับ LMWH แม้แก้ได้ไม่หมด",
+  "mnemonic": "<b>‘Heparin ลบ ↔ Protamine บวก — จับกันหมดฤทธิ์’</b>",
+  "guide": "Greenberg SM, et al. 2022 Guideline for the Management of Patients With Spontaneous ICH: AHA/ASA. Stroke 2022;53:e282–e361; Broderick J, et al. Guidelines for the management of spontaneous ICH in adults: 2007 update. Stroke 2007;38:2001–2023",
+  "variants": [
+   "ผู้ป่วยได้ enoxaparin เข็มล่าสุด 4 ชม.ก่อนเกิด ICH → protamine 1 mg ต่อ enoxaparin 1 mg แก้ได้บางส่วน",
+   "ผู้ป่วยได้ protamine เร็วเกินแล้วความดันตกและหายใจลำบาก → หยุดฉีดและรักษา anaphylaxis",
+   "ผู้ป่วยได้ heparin หยด 1,000 units ต่อชั่วโมงมา 6 ชม. → คิด protamine จาก heparin ใน 2–3 ชม.ล่าสุดราว 25–30 mg"
+  ]
+ },
+ "98": {
+  "stem": "A 68-year-old man taking aspirin and clopidogrel has a 15-mL putaminal hemorrhage. Surgery is not planned. Which management regarding his antiplatelet therapy is most appropriate?",
+  "opts": [
+   "Transfuse platelets 0.1 units per kg as soon as possible",
+   "Give desmopressin to every patient on antiplatelets regardless of function",
+   "Give fresh frozen plasma to replace clotting factors",
+   "No platelet transfusion; stop antiplatelets and monitor",
+   "Tranexamic acid infusion to reverse clopidogrel"
+  ],
+  "ans": 3,
+  "notes": "สไลด์หน้า 42 — ตัวพิมพ์: <b>Treatment</b> — Temperature management · Correct coagulopathy, enhance hemostasis · TABLE 2. Reversal of Antiplatelet, Antithrombotic and Thrombolytic Agents (Agent · Treatment · Dosage · Comments): <b>Antiplatelet medications</b> → Platelet transfusion 0.1 Units/kg IV (Questionable efficacy) · Desmopressin (DDAVP) 0.4 µg/kg IV (Only for documented platelet dysfunction; can lead to decrease in osmolality that may result in seizures/coma; may be associated with pressor effect) · <b>Warfarin</b> → Vitamin K 1–2 mg IV; 5–10 mg SC/IM (IV safe and quickest) <b>and</b> Fresh frozen plasma 5–10 cc/kg IV (Can lead to pulmonary edema; risk of transfusion reactions) · Factor IX (FIXCC) weight based &amp; dependent upon INR (May be useful as additional agent to FFP) · <b>Heparin</b> → Protamine sulfate 0.01 mg/Units of Heparin IV (Only reversal agent; FFP may prolong PTT) · <b>Thrombolytics</b> → Fresh frozen plasma 5–10 cc/kg IV and/or Cryoprecipitate 0.1 bag/kg IV (Least effective and most expensive)<br>ลายมือ/ไฮไลต์หน้า 42: ไฮไลต์ \"Temperature management\", \"Correct coagulopathy\", \"enhance hemostasis\" · ลายมือหลัง Temperature management: <b>\"มีไข้ ก็ให้ยาลดไข้\"</b><br>สัญลักษณ์คณะ: ไม่มีสัญลักษณ์ที่พิมพ์มากับสไลด์ · หน้าที่อ้างไม่มีดาววาดมือ",
+  "kimg": [
+   "l27_p42"
+  ],
+  "src": "L27 Cerebrovascular Disease · สไลด์หน้า 42 · ไม่มีสัญลักษณ์คณะ · ตัวพิมพ์ + ลายมือ + ไฮไลต์",
+  "tags": [
+   "Neuro"
+  ],
+  "interp": "ICH ขณะกิน <b>aspirin + clopidogrel</b> และ<b>ไม่ผ่าตัด</b> → ถามการจัดการเรื่องยาต้านเกล็ดเลือด ต้องรู้ว่าตารางเก่าให้ <b>platelet transfusion</b> แต่ <b>PATCH</b> พบว่าเป็นอันตราย → <b>ไม่ให้</b>",
+  "why": "ตาราง reversal ในสไลด์ระบุ <b>Antiplatelet medications → Platelet transfusion 0.1 Units/kg IV (Questionable efficacy)</b> และ desmopressin 0.4 µg/kg เฉพาะเมื่อพิสูจน์ว่าเกล็ดเลือดทำงานบกพร่อง · คำว่า questionable efficacy ถูกยืนยันภายหลังโดย <b>PATCH trial</b> (Lancet 2016) ที่พบว่าการให้เกล็ดเลือดในผู้ป่วย ICH ที่กินยาต้านเกล็ดเลือดและไม่ผ่าตัด<b>เพิ่มการตายหรือพึ่งพาผู้อื่น</b> และเพิ่ม adverse events · AHA/ASA 2022 จึงระบุว่าการให้เกล็ดเลือดในกลุ่มนี้อาจเป็นอันตราย · การจัดการคือหยุดยาต้านเกล็ดเลือด คุมความดัน เฝ้าระวังก้อนโต · desmopressin อาจพิจารณาในบางราย และถ้าต้องผ่าตัดอาจให้เกล็ดเลือดก่อนผ่าตัด · สไลด์หน้า 42 <b>\"Questionable efficacy\"</b>",
+  "wrong": {
+   "A": "การให้เกล็ดเลือดในผู้ที่ไม่ผ่าตัดเพิ่มการตายหรือพิการใน PATCH · จะถูกถ้าผู้ป่วยกิน aspirin มี cerebellar ICH ที่ต้องผ่าตัดเอาก้อนออกด่วน และศัลยแพทย์ต้องการเสริมการห้ามเลือดก่อนผ่าตัด",
+   "B": "Desmopressin อาจพิจารณาบางรายแต่ไม่ใช่ทุกราย และทำให้โซเดียมต่ำจนชักได้ตามหมายเหตุในตาราง · ไม่มีสถานการณ์ใดที่ให้ desmopressin ทุกรายโดยไม่คำนึงถึงหน้าที่เกล็ดเลือด เพราะเสี่ยง hyponatremia โดยประโยชน์ไม่แน่นอน",
+   "C": "FFP ทดแทน clotting factor แต่ไม่แก้การทำงานของเกล็ดเลือดที่ถูกยายับยั้ง · ไม่มีสถานการณ์ใดที่ FFP แก้ฤทธิ์ aspirin หรือ clopidogrel เพราะยาเหล่านี้ไม่ได้ลด clotting factor",
+   "E": "Tranexamic acid ยับยั้ง fibrinolysis ไม่ได้แก้ฤทธิ์ clopidogrel และ TICH-2 ไม่พบว่าลดความพิการใน ICH · ไม่มีสถานการณ์ใดที่ tranexamic acid เป็นยาแก้ฤทธิ์ clopidogrel เพราะไม่มีผลต่อ P2Y12 receptor ที่ถูกยับยั้ง"
+  },
+  "trap": "ตารางในสไลด์ให้ <b>platelet transfusion</b> เป็นอันดับแรกจึงชวนเลือก A · แต่ตารางเองเขียน <b>questionable efficacy</b> และ PATCH พบว่า<b>เป็นอันตราย</b>ในผู้ที่ไม่ผ่าตัด",
+  "summary": [
+   "ICH + ยาต้านเกล็ดเลือด + ไม่ผ่าตัด → ไม่ให้เกล็ดเลือด (PATCH: เพิ่มตายหรือพิการ)",
+   "ตารางสไลด์หน้า 42: platelet transfusion 0.1 Units/kg = questionable efficacy",
+   "จัดการ: หยุดยาต้านเกล็ดเลือด คุมความดัน เฝ้าระวังก้อนโต",
+   "Desmopressin 0.4 µg/kg อาจพิจารณาบางราย · ระวัง hyponatremia และชัก",
+   "ถ้าต้องผ่าตัด → พิจารณาให้เกล็ดเลือดก่อนผ่าตัด",
+   "เริ่ม antiplatelet ใหม่หลัง ICH ได้ในผู้มีข้อบ่งชี้ชัด (RESTART ไม่เพิ่มเลือดออกซ้ำชัดเจน)"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ D ความมั่นใจสูง — ตารางในสไลด์หน้า 42 ให้เกล็ดเลือดตามแนวทางปี 2007 แต่ PATCH และ AHA/ASA ICH 2022 พบว่าเป็นอันตรายในผู้ที่ไม่ผ่าตัด จึงตอบตามแนวทางปัจจุบัน",
+  "mnemonic": "<b>‘ยาต้านเกล็ดเลือด + ไม่ผ่า = ไม่เติมเกล็ด (PATCH)’</b>",
+  "guide": "Baharoglu MI, et al. Platelet transfusion versus standard care after acute stroke due to spontaneous cerebral haemorrhage associated with antiplatelet therapy (PATCH). Lancet 2016;387:2605–2613; Greenberg SM, et al. 2022 Guideline for the Management of Patients With Spontaneous ICH: AHA/ASA. Stroke 2022;53:e282–e361",
+  "variants": [
+   "ผู้ป่วยไตวายเรื้อรังมี uremic platelet dysfunction และ ICH → desmopressin ช่วยการทำงานของเกล็ดเลือดได้",
+   "ผู้ป่วยหลัง ICH ที่มี coronary stent → พิจารณาเริ่ม antiplatelet ใหม่ตามความเสี่ยงหัวใจ",
+   "ผู้ป่วย ICH ที่เกล็ดเลือดต่ำมากจาก ITP หรือเคมีบำบัด → ให้เกล็ดเลือดได้เพราะเป็นภาวะเกล็ดเลือดน้อย ไม่ใช่ฤทธิ์ยา"
+  ]
+ },
+ "99": {
+  "stem": "A 70-year-old woman with a 20-mL lobar hemorrhage is immobile with dense hemiplegia on day 1. What is the most appropriate initial measure to prevent venous thromboembolism?",
+  "opts": [
+   "Graduated compression stockings alone",
+   "Intermittent pneumatic compression",
+   "Therapeutic-dose enoxaparin from admission",
+   "Aspirin 300 mg daily from day 1",
+   "Inferior vena cava filter for every patient"
+  ],
+  "ans": 1,
+  "notes": "สไลด์หน้า 43 — ตัวพิมพ์: <b>Treatment</b> — GI/Nutritional support · Prevention of thromboembolic complications: DVT, PE — Early mobilization · Compression stockings · Aspirin/heparin/LMWH · Rehabilitation · Psychosocial support<br>ลายมือ/ไฮไลต์หน้า 43: ไฮไลต์ทุกบรรทัด · ลายมือหลัง GI/Nutritional support: <b>\"in subacute phase (~1–2 วัน : คนไข้เริ่ม stable)\"</b> · หลัง Early mobilization: <b>\"ถ้า hematoma stable แล้ว\"</b><br>สัญลักษณ์คณะ: ไม่มีสัญลักษณ์ที่พิมพ์มากับสไลด์ · หน้าที่อ้างไม่มีดาววาดมือ",
+  "kimg": [
+   "l27_p43"
+  ],
+  "src": "L27 Cerebrovascular Disease · สไลด์หน้า 43 · ไม่มีสัญลักษณ์คณะ · ตัวพิมพ์ + ลายมือ + ไฮไลต์",
+  "tags": [
+   "Neuro"
+  ],
+  "interp": "ICH วันที่ 1 นอนนิ่ง อ่อนแรงมาก → ถามการป้องกัน VTE เริ่มแรก ต้องรู้ว่าสไลด์เขียน <b>compression stockings</b> แต่หลักฐานปัจจุบันใช้ <b>IPC ตั้งแต่วันแรก</b>",
+  "why": "สไลด์ Treatment หน้าสุดท้ายระบุ <b>Prevention of thromboembolic complications: DVT, PE</b> ด้วย early mobilization, <b>compression stockings</b> และ aspirin/heparin/LMWH · ลายมือให้ early mobilization <b>ถ้า hematoma stable แล้ว</b> · ผู้ป่วย ICH ที่อ่อนแรงเสี่ยง DVT สูงมาก แต่ช่วงแรกยังให้ยาต้านการแข็งตัวของเลือดไม่ได้เพราะก้อนอาจโต การป้องกันแบบกลจึงต้องเริ่ม<b>ตั้งแต่วันที่รับไว้</b> · CLOTS 1 พบว่า graduated compression stockings ไม่ลด DVT และทำให้ผิวหนังเป็นแผล ส่วน <b>CLOTS 3</b> พบว่า <b>intermittent pneumatic compression</b> ลด proximal DVT ได้ชัด AHA 2022 จึงแนะนำ IPC ตั้งแต่วันแรกและไม่แนะนำ stockings · ต่อมาจึงเพิ่ม LMWH หรือ UFH ขนาดป้องกันเมื่อก้อนคงที่ · สไลด์หน้า 43 <b>\"Prevention of thromboembolic complications: DVT, PE\"</b>",
+  "wrong": {
+   "A": "Graduated compression stockings ไม่ลด DVT ใน stroke (CLOTS 1) และทำให้ผิวหนังเป็นแผล · ไม่มีสถานการณ์ใดที่ stockings อย่างเดียวเหมาะเป็นการป้องกัน VTE ใน ICH เพราะ AHA 2022 แนะนำไม่ใช้และให้ IPC แทน",
+   "C": "ยาขนาดรักษาเสี่ยงก้อนโตในวันแรก และไม่ใช่ขนาดสำหรับป้องกัน · จะถูกถ้าผู้ป่วยที่ไม่มีเลือดออกในสมองตรวจพบ proximal DVT ที่ขา และเริ่ม enoxaparin ขนาดรักษาตั้งแต่รับไว้",
+   "D": "Aspirin ไม่ใช่ยาป้องกัน VTE หลักในผู้ป่วยนอนติดเตียง และเพิ่มเลือดออกใน ICH ระยะเฉียบพลัน · จะถูกถ้าผู้ป่วย ischemic stroke ที่ไม่ได้ rtPA เริ่ม aspirin 160–300 mg ภายใน 48 ชม.เพื่อป้องกัน stroke ซ้ำ",
+   "E": "IVC filter ใช้เฉพาะผู้ที่มี DVT หรือ PE แล้วแต่ให้ยาต้านการแข็งตัวของเลือดไม่ได้ · ไม่มีสถานการณ์ใดที่ใส่ IVC filter ป้องกันในทุกผู้ป่วย ICH เพราะไม่ลดตายและมีภาวะแทรกซ้อนจาก filter"
+  },
+  "trap": "สไลด์เขียน <b>compression stockings</b> ไว้ชัดจึงชวนเลือก A · แต่หลักฐาน CLOTS แสดงว่า stockings ไม่ได้ผล ส่วน <b>IPC</b> ได้ผลและเริ่มได้ตั้งแต่วันแรกโดยไม่เพิ่มเลือดออก",
+  "summary": [
+   "ป้องกัน VTE ใน ICH วันแรก → IPC (CLOTS 3)",
+   "Graduated compression stockings ไม่ได้ผลและทำให้ผิวเป็นแผล (CLOTS 1) → ไม่แนะนำ",
+   "สไลด์หน้า 43: early mobilization, compression stockings, aspirin/heparin/LMWH",
+   "Early mobilization เมื่อ hematoma stable (ลายมือ)",
+   "LMWH หรือ UFH ขนาดป้องกันเพิ่มได้เมื่อก้อนคงที่ราว 24–48 ชม.",
+   "IVC filter เฉพาะผู้มี VTE แล้วแต่ใช้ยาต้านการแข็งตัวของเลือดไม่ได้"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ B ความมั่นใจสูง — สไลด์หน้า 43 ยังใช้ compression stockings ตามแนวทางเก่า แต่ CLOTS 1 และ 3 กับ AHA/ASA ICH 2022 สนับสนุน IPC ตั้งแต่วันที่รับไว้และไม่แนะนำ stockings จึงตอบตามแนวทางปัจจุบัน",
+  "mnemonic": "<b>‘ICH วันแรก = IPC ปั๊มขา ไม่ใช่ถุงน่อง’</b>",
+  "guide": "CLOTS 3 Trials Collaboration. Effectiveness of intermittent pneumatic compression in reduction of risk of DVT in patients who have had a stroke. Lancet 2013;382:516–524; Greenberg SM, et al. 2022 Guideline for the Management of Patients With Spontaneous ICH: AHA/ASA. Stroke 2022;53:e282–e361",
+  "variants": [
+   "ผู้ป่วย ICH มีแผลที่ขาหรือ peripheral arterial disease รุนแรง → ใช้ IPC ไม่ได้ ต้องพิจารณาทางเลือกอื่น",
+   "ผู้ป่วย ICH ที่เดินได้เองตั้งแต่วันที่ 2 → ความเสี่ยง VTE ต่ำ ส่งเสริม mobilization",
+   "ผู้ป่วย ICH ที่ขาบวมข้างเดียววันที่ 5 → ultrasound หา DVT ก่อนใส่ IPC ต่อ"
+  ]
+ },
+ "100": {
+  "stem": "On day 3 after a 15-mL thalamic hemorrhage, a 72-year-old man remains bedbound with intermittent pneumatic compression in place. Repeat CT shows a stable hematoma. Can low-dose pharmacological thromboprophylaxis be started?",
+  "opts": [
+   "Yes, start prophylactic LMWH or UFH",
+   "No, heparin is contraindicated for 3 months after ICH",
+   "Only after DVT has been confirmed on ultrasound",
+   "Yes, but at full therapeutic dose for better protection",
+   "No, use aspirin instead for venous prophylaxis"
+  ],
+  "ans": 0,
+  "notes": "สไลด์หน้า 43 — ตัวพิมพ์: <b>Treatment</b> — GI/Nutritional support · Prevention of thromboembolic complications: DVT, PE — Early mobilization · Compression stockings · Aspirin/heparin/LMWH · Rehabilitation · Psychosocial support<br>ลายมือ/ไฮไลต์หน้า 43: ไฮไลต์ทุกบรรทัด · ลายมือหลัง GI/Nutritional support: <b>\"in subacute phase (~1–2 วัน : คนไข้เริ่ม stable)\"</b> · หลัง Early mobilization: <b>\"ถ้า hematoma stable แล้ว\"</b><br>สัญลักษณ์คณะ: ไม่มีสัญลักษณ์ที่พิมพ์มากับสไลด์ · หน้าที่อ้างไม่มีดาววาดมือ",
+  "kimg": [
+   "l27_p43"
+  ],
+  "src": "L27 Cerebrovascular Disease · สไลด์หน้า 43 · ไม่มีสัญลักษณ์คณะ · ตัวพิมพ์ + ลายมือ + ไฮไลต์",
+  "tags": [
+   "Neuro"
+  ],
+  "interp": "ICH วันที่ 3 <b>ก้อนคงที่</b> ยังนอนติดเตียง → ถามว่าเริ่มยาป้องกัน VTE ขนาดต่ำได้หรือไม่ ต้องรู้ว่าสไลด์รวม <b>heparin/LMWH</b> ในการป้องกัน และแนวทางให้เริ่มได้เมื่อ<b>ก้อนคงที่ราว 24–48 ชม.</b>",
+  "why": "สไลด์ Treatment ระบุการป้องกัน DVT และ PE ด้วย early mobilization, compression และ <b>aspirin/heparin/LMWH</b> ลายมือเน้นว่าการเคลื่อนไหวเริ่ม<b>ถ้า hematoma stable แล้ว</b> และระยะ subacute คือ <b>~1–2 วัน: คนไข้เริ่ม stable</b> · ผู้ป่วยที่ยังนอนติดเตียงเสี่ยง VTE สูง IPC อย่างเดียวอาจไม่พอ การศึกษาพบว่า LMWH หรือ UFH ขนาดป้องกันที่เริ่มหลังก้อนคงที่ไม่เพิ่มก้อนโตชัดเจนแต่ลด PE · AHA/ASA 2022 จึงระบุว่าการเริ่ม UFH หรือ LMWH ขนาดต่ำที่ <b>24–48 ชม.</b> ในผู้ที่เคลื่อนไหวไม่ได้เป็นเรื่องสมเหตุสมผล เมื่อ CT ยืนยันว่าก้อนไม่โต · ใช้ร่วมกับ IPC · สไลด์หน้า 43 <b>\"Aspirin/heparin/LMWH\"</b>",
+  "wrong": {
+   "B": "ไม่มีข้อห้ามนาน 3 เดือน การรอนานขนาดนั้นปล่อยให้เสี่ยง DVT และ PE · ไม่มีสถานการณ์ใดที่ heparin ขนาดป้องกันต้องรอ 3 เดือนหลัง ICH ที่ก้อนคงที่ เพราะหลักฐานสนับสนุนการเริ่มที่ 24–48 ชม.",
+   "C": "การรอให้เกิด DVT ก่อนคือการรักษา ไม่ใช่การป้องกัน · ไม่มีสถานการณ์ใดที่ยาป้องกัน VTE ต้องรอผล ultrasound ยืนยัน DVT ก่อน เพราะเมื่อพบ DVT แล้วต้องเปลี่ยนเป็นการรักษาแทนการป้องกัน",
+   "D": "ยาขนาดรักษาเพิ่มความเสี่ยงเลือดออกซ้ำและไม่จำเป็นต่อการป้องกัน · ไม่มีสถานการณ์ใดที่ใช้ขนาดรักษาเพื่อป้องกัน VTE ใน ICH เพราะเพิ่มเลือดออกโดยไม่ได้ประโยชน์เหนือขนาดป้องกัน",
+   "E": "Aspirin ป้องกัน VTE ได้น้อยกว่า heparin ในผู้ป่วยนอนติดเตียงทางอายุรกรรม · ไม่มีสถานการณ์ใดที่ aspirin แทน heparin ขนาดป้องกันในผู้ป่วย ICH นอนติดเตียง เพราะประสิทธิภาพต่ำกว่าและยังเพิ่มเลือดออก"
+  },
+  "trap": "ความกลัวว่า heparin จะทำให้<b>เลือดออกซ้ำ</b>ชวนเลือก B · แต่เมื่อ <b>CT ยืนยันก้อนคงที่</b> ยาขนาดป้องกันไม่เพิ่มก้อนโตชัดเจนและลด PE จึงเริ่มได้ที่ <b>24–48 ชม.</b>",
+  "summary": [
+   "ICH ก้อนคงที่ + นอนติดเตียง → เริ่ม LMWH หรือ UFH ขนาดป้องกันที่ 24–48 ชม.",
+   "ยืนยันก้อนคงที่ด้วย CT ซ้ำก่อนเริ่มยา",
+   "ใช้ร่วมกับ IPC ตั้งแต่วันแรก",
+   "ลายมือหน้า 43: subacute phase ~1–2 วัน ผู้ป่วยเริ่ม stable · mobilization เมื่อ hematoma stable",
+   "ขนาดรักษาไม่ใช้เพื่อป้องกัน · ใช้เมื่อพบ DVT หรือ PE ตามความเสี่ยง",
+   "พบ VTE แต่ให้ยาต้านการแข็งตัวของเลือดไม่ได้ → IVC filter"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ A ความมั่นใจสูง — สไลด์หน้า 43 รวม heparin/LMWH ในการป้องกัน และ AHA/ASA ICH 2022 ระบุว่าการเริ่มยาขนาดต่ำที่ 24–48 ชม.ในผู้ที่เคลื่อนไหวไม่ได้สมเหตุสมผล เมื่อก้อนไม่โต",
+  "mnemonic": "<b>‘IPC วันแรก → ก้อนนิ่ง 24–48 ชม. → เติม heparin ขนาดป้องกัน’</b>",
+  "guide": "Greenberg SM, et al. 2022 Guideline for the Management of Patients With Spontaneous ICH: AHA/ASA. Stroke 2022;53:e282–e361",
+  "variants": [
+   "ผู้ป่วย ICH วันที่ 2 CT ซ้ำพบก้อนโตขึ้น → เลื่อนยาขนาดป้องกันไปก่อนและใช้ IPC ต่อ",
+   "ผู้ป่วย ICH ก้อนคงที่ที่ไตวายรุนแรง → เลือก UFH ขนาดป้องกันแทน LMWH",
+   "ผู้ป่วย ICH วันที่ 7 พบ proximal DVT และก้อนคงที่ → ชั่งขนาดรักษาหรือ IVC filter ตามความเสี่ยงเลือดออก"
+  ]
+ }
+}
