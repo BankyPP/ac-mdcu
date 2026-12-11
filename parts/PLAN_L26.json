@@ -1,0 +1,2955 @@
+{
+ "code": "L26",
+ "questions": 150,
+ "tier_reason": "24 หน้าเนื้อหา (ไม่นับปก p1 และ Thank you p26) · ประเด็นต้องรู้ 55 × 2 = 110 + รอง 2 = 112 > 100 และ ≤ 150 → ขั้น 150 · เหลือ 38 ข้อเติมรอบที่ 3 ให้ประเด็นเน้น (ไฮไลต์ + ลายมือ + จุดต่าง guideline)",
+ "points": {
+  "P1": {
+   "pages": [
+    2
+   ],
+   "level": "M",
+   "desc": "classification: primary (neuroepithelial = glia/neuron → glioma/ganglioma · cranial nerve/meninges → schwannoma/meningioma prognosis ดี) vs secondary",
+   "asked": [
+    1,
+    2
+   ]
+  },
+  "P2": {
+   "pages": [
+    2
+   ],
+   "level": "M",
+   "desc": "germ cell tumor: germ cell migrate แนว midline → remnant → germinoma (pineal, hypothalamic/suprasellar) เด็ก/วัยรุ่น",
+   "asked": [
+    3,
+    4,
+    5
+   ]
+  },
+  "P3": {
+   "pages": [
+    2
+   ],
+   "level": "M",
+   "desc": "hemopoietic = primary CNS lymphoma · incidence สูงขึ้น · HIV/immunosuppressant แต่พบใน immunocompetent พอ ๆ กัน · 📖 ห้าม steroid ก่อน biopsy · HD-MTX",
+   "asked": [
+    6,
+    7,
+    8
+   ]
+  },
+  "P4": {
+   "pages": [
+    2
+   ],
+   "level": "M",
+   "desc": "sellar region = craniopharyngioma & pituitary adenoma",
+   "asked": [
+    9,
+    10
+   ]
+  },
+  "P5": {
+   "pages": [
+    2
+   ],
+   "level": "M",
+   "desc": "cyst/tumor-like: epidermoid (pearl · cutaneous ectoderm ใน CNS · ถุง keratin · DWI สว่าง) vs arachnoid cyst (CSF สะสม not neoplasm)",
+   "asked": [
+    11,
+    12,
+    13
+   ]
+  },
+  "P6": {
+   "pages": [
+    2
+   ],
+   "level": "M",
+   "desc": "secondary: local extension (paranasal sinus, CA nasopharynx → CN palsy, skull tumor พบน้อย) · metastasis hematogenous only (CNS ไม่มี lymphatic)",
+   "asked": [
+    14,
+    15
+   ]
+  },
+  "P7": {
+   "pages": [
+    3
+   ],
+   "level": "M",
+   "desc": "benign CNS tumor ทำให้ neuro deficit/ตายได้เหมือน malignant",
+   "asked": [
+    16,
+    17
+   ]
+  },
+  "P8": {
+   "pages": [
+    3
+   ],
+   "level": "M",
+   "desc": "location สำคัญเท่า behavior: frontal/temporal pole ตัดกว้าง โอกาสหายขาด · motor cortex/hypothal/brainstem ไม่น่าตัด",
+   "asked": [
+    18,
+    19,
+    20
+   ]
+  },
+  "P9": {
+   "pages": [
+    4
+   ],
+   "level": "M",
+   "desc": "ICP: morning headache (นอน = hypoventilation → ICP↑) · progressive",
+   "asked": [
+    21,
+    22,
+    23
+   ]
+  },
+  "P10": {
+   "pages": [
+    4
+   ],
+   "level": "M",
+   "desc": "reflex/projectile vomiting ไม่มี nausea → hypervent → ICP↓ → ดีขึ้นหลังอ้วก",
+   "asked": [
+    24,
+    25,
+    26
+   ]
+  },
+  "P11": {
+   "pages": [
+    4,
+    5
+   ],
+   "level": "M",
+   "desc": "papilledema: ตามัว transient · VA ไม่ drop · drop เมื่อมี optic atrophy",
+   "asked": [
+    27,
+    28,
+    29
+   ]
+  },
+  "P12": {
+   "pages": [
+    4
+   ],
+   "level": "M",
+   "desc": "red flag signs of headache (การ์ดที่แปะ)",
+   "asked": [
+    30,
+    31
+   ]
+  },
+  "P13": {
+   "pages": [
+    4
+   ],
+   "level": "M",
+   "desc": "neuro deficit: cognitive/behavioral change (อาจถูกส่ง psychi) · motor อ่อนแรง · sensory ชา · vision",
+   "asked": [
+    32,
+    33
+   ]
+  },
+  "P14": {
+   "pages": [
+    4
+   ],
+   "level": "M",
+   "desc": "irritative: seizure (tumor ที่ cortex) · neuralgia (ก้อนใกล้ CN V → trigeminal neuralgia)",
+   "asked": [
+    34,
+    35
+   ]
+  },
+  "P15": {
+   "pages": [
+    4
+   ],
+   "level": "M",
+   "desc": "hydrocephalus (CSF obstruction → ICP↑) · enlargement of head ในเด็กเล็ก (fontanelle ยังไม่ปิด)",
+   "asked": [
+    36,
+    37
+   ]
+  },
+  "P16": {
+   "pages": [
+    4
+   ],
+   "level": "M",
+   "desc": "uncal herniation (ก้อน supratentorial): ipsilateral pupil dilate + contralateral weakness",
+   "asked": [
+    38,
+    39,
+    40
+   ]
+  },
+  "P17": {
+   "pages": [
+    4
+   ],
+   "level": "M",
+   "desc": "tonsillar herniation (ก้อน infratentorial): ปวดท้ายทอย คอแข็ง apnea (กด medulla)",
+   "asked": [
+    41,
+    42,
+    43
+   ]
+  },
+  "P18": {
+   "pages": [
+    4
+   ],
+   "level": "m",
+   "desc": "miscellaneous: precocious puberty (pineal/hypothalamic) · endocrine (Cushing, acromegaly, amenorrhea-galactorrhea)",
+   "asked": [
+    44
+   ]
+  },
+  "P19": {
+   "pages": [
+    5
+   ],
+   "level": "M",
+   "desc": "fundus papilledema: disc บวม ขอบหาย tortuous vessels · VA ไม่ drop · vs normal disc ส้ม ขอบชัด",
+   "asked": [
+    45,
+    46,
+    47
+   ]
+  },
+  "P20": {
+   "pages": [
+    5
+   ],
+   "level": "M",
+   "desc": "1° optic atrophy (ซีด ขอบชัด vessel ไม่ tortuous · ก้อนกด/optic neuritis) vs 2° (ซีด ขอบไม่ชัด · long-standing papilledema → VA drop)",
+   "asked": [
+    48,
+    49,
+    50
+   ]
+  },
+  "P21": {
+   "pages": [
+    6
+   ],
+   "level": "M",
+   "desc": "investigation: CT · MRI with Gd = gold standard",
+   "asked": [
+    51,
+    52,
+    53
+   ]
+  },
+  "P22": {
+   "pages": [
+    7
+   ],
+   "level": "M",
+   "desc": "stereotactic biopsy: XYZ coordinate จาก imaging · navigator · ข้อบ่งชี้ (ผ่าเอาออกไม่มีประโยชน์/เสี่ยง/ใช้ผลวางแผน adjuvant)",
+   "asked": [
+    54,
+    55,
+    56
+   ]
+  },
+  "P23": {
+   "pages": [
+    8
+   ],
+   "level": "M",
+   "desc": "curative surgery สำหรับ benign นอกเนื้อสมอง (schwannoma, meningioma)",
+   "asked": [
+    57,
+    58,
+    59
+   ]
+  },
+  "P24": {
+   "pages": [
+    8
+   ],
+   "level": "M",
+   "desc": "maximal safe resection สำหรับ malignant intrinsic brain tumor (palliative)",
+   "asked": [
+    60,
+    61
+   ]
+  },
+  "P25": {
+   "pages": [
+    8
+   ],
+   "level": "M",
+   "desc": "internal decompression = ตัดเนื้อดี frontal/temporal pole ลด ICP เมื่อตัด tumor ไม่ได้ (basal ganglia)",
+   "asked": [
+    62,
+    63,
+    64
+   ]
+  },
+  "P26": {
+   "pages": [
+    8
+   ],
+   "level": "M",
+   "desc": "external decompression (โบราณ) ไม่ใช้กับ tumor (fungus cerebri · แผลแตก infx) · ใช้กับ trauma/hemorrhage (บวม 7–10 วัน)",
+   "asked": [
+    65,
+    66,
+    67
+   ]
+  },
+  "P27": {
+   "pages": [
+    8
+   ],
+   "level": "m",
+   "desc": "CSF shunt for hydrocephalus (📖 VP shunt/ETV)",
+   "asked": [
+    68
+   ]
+  },
+  "P28": {
+   "pages": [
+    9
+   ],
+   "level": "M",
+   "desc": "SRS = RT หลายลำโฟกัสที่ lesion ครั้งเดียว ใช้แทนผ่าตัด · SRT = หลายครั้ง for large tumor",
+   "asked": [
+    69,
+    70,
+    71
+   ]
+  },
+  "P29": {
+   "pages": [
+    9
+   ],
+   "level": "M",
+   "desc": "chemo: alkylating ผ่าน BBB ดี · temozolomide for GBM, anaplastic astrocytoma (📖 MGMT)",
+   "asked": [
+    72,
+    73,
+    74
+   ]
+  },
+  "P30": {
+   "pages": [
+    9
+   ],
+   "level": "M",
+   "desc": "GBM survival ลายมือ no Sx 2 · Sx 6 · Sx+RT 9 · chemo 11 mo · ปัจจุบัน Stupp 14.6 mo",
+   "asked": [
+    75,
+    76,
+    77
+   ]
+  },
+  "P31": {
+   "pages": [
+    10
+   ],
+   "level": "M",
+   "desc": "glioma subtypes · anaplastic = grade III · GBM = grade IV malignant สุด (WHO 2021: IDH-wildtype grade 4)",
+   "asked": [
+    78,
+    79,
+    80
+   ]
+  },
+  "P32": {
+   "pages": [
+    10
+   ],
+   "level": "M",
+   "desc": "GBM แต่แรก vs turn จาก low grade (prognosis ดีกว่า · IDH-mutant) · basal ganglia → poor prognosis",
+   "asked": [
+    81,
+    82
+   ]
+  },
+  "P33": {
+   "pages": [
+    11
+   ],
+   "level": "M",
+   "desc": "WHO 2021 4 กลุ่ม glioma · circumscribed astrocytic gliomas → Sx หายขาด",
+   "asked": [
+    83,
+    84
+   ]
+  },
+  "P34": {
+   "pages": [
+    12
+   ],
+   "level": "M",
+   "desc": "pilocytic astrocytoma: WHO grade 1 · circumscribed · solid-cystic (cyst + nodule) · cerebellum เด็ก · เอาออก = หายขาด",
+   "asked": [
+    85,
+    86,
+    87
+   ]
+  },
+  "P35": {
+   "pages": [
+    13
+   ],
+   "level": "M",
+   "desc": "malignant glioma: poor prognosis · ต้อง adjuvant · ข้าม corpus callosum = butterfly · แยกจาก normal brain ไม่ชัด",
+   "asked": [
+    88,
+    89,
+    90
+   ]
+  },
+  "P36": {
+   "pages": [
+    14
+   ],
+   "level": "M",
+   "desc": "ependymoma: children · floor of 4th ventricle · obstruction → hydrocephalus · Sx หมด = prognosis ดี · adult (ลายมือ supratentorial / ปัจจุบัน spinal)",
+   "asked": [
+    91,
+    92,
+    93
+   ]
+  },
+  "P37": {
+   "pages": [
+    15
+   ],
+   "level": "M",
+   "desc": "medulloblastoma: highly malignant embryonal (เดิม PNET) · children · cerebellar vermis (roof of 4th ventricle) · truncal ataxia wide-based gait",
+   "asked": [
+    94,
+    95,
+    96
+   ]
+  },
+  "P38": {
+   "pages": [
+    15
+   ],
+   "level": "M",
+   "desc": "medulloblastoma: cerebellar sign มาก่อน hydrocephalus (ependymoma สลับ) · Tx Sx + RT (ปัจจุบัน + craniospinal + chemo) · opisthotonos",
+   "asked": [
+    97,
+    98,
+    99
+   ]
+  },
+  "P39": {
+   "pages": [
+    16
+   ],
+   "level": "M",
+   "desc": "pineal region tumor: พบบ่อยสุด germinoma · teenage ~15 ปี ชาย > หญิง · Rx biopsy, RT",
+   "asked": [
+    100,
+    101,
+    102
+   ]
+  },
+  "P40": {
+   "pages": [
+    16
+   ],
+   "level": "M",
+   "desc": "Parinaud: loss upward gaze + near-light dissociation · hydrocephalus ∵ กด aqueduct",
+   "asked": [
+    103,
+    104,
+    105
+   ]
+  },
+  "P41": {
+   "pages": [
+    17
+   ],
+   "level": "M",
+   "desc": "meningioma: benign · arachnoid cap cell · เกาะ dura แต่ไม่ได้มาจาก dura · seizure/neuro deficit",
+   "asked": [
+    106,
+    107
+   ]
+  },
+  "P42": {
+   "pages": [
+    17
+   ],
+   "level": "M",
+   "desc": "meningioma location → prognosis: convexity เอาออกหมด หาย · parasagittal กิน sinus เอาไม่หมด · skull base involved CN/vessel recurrent",
+   "asked": [
+    108,
+    109,
+    110
+   ]
+  },
+  "P43": {
+   "pages": [
+    18
+   ],
+   "level": "M",
+   "desc": "acoustic = vestibular schwannoma · vestibular division · SNHL เสียงสูงก่อน · tinnitus · มักโดน dx presbycusis · vestibular symptoms ไม่ชัด",
+   "asked": [
+    111,
+    112,
+    113
+   ]
+  },
+  "P44": {
+   "pages": [
+    18
+   ],
+   "level": "M",
+   "desc": "dx เร็ว ก้อนเล็ก → preserve hearing (> 2 cm ไม่ได้) และ CN VII (ก้อนใหญ่ → facial palsy) · > 5 cm aim = save life",
+   "asked": [
+    114,
+    115,
+    116
+   ]
+  },
+  "P45": {
+   "pages": [
+    19
+   ],
+   "level": "M",
+   "desc": "pituitary tumor: vision (bitemporal hemianopia กด optic chiasm) · endocrine hyper/hypofunction · ICP (กด 3rd ventricle)",
+   "asked": [
+    117,
+    118,
+    119
+   ]
+  },
+  "P46": {
+   "pages": [
+    20
+   ],
+   "level": "M",
+   "desc": "prolactinoma: amenorrhea–galactorrhea · ชาย loss of libido & infertility",
+   "asked": [
+    120,
+    121
+   ]
+  },
+  "P47": {
+   "pages": [
+    20
+   ],
+   "level": "M",
+   "desc": "prolactinoma: response to medical tx (bromocriptine, cabergoline) · ส่วนมากไม่ผ่าตัด (ปัจจุบัน cabergoline first)",
+   "asked": [
+    122,
+    123,
+    124
+   ]
+  },
+  "P48": {
+   "pages": [
+    21
+   ],
+   "level": "M",
+   "desc": "Cushing disease = pituitary tumor only (microadenoma) · Cushing syndrome = any causes glucocorticoid ↑",
+   "asked": [
+    125,
+    126,
+    127
+   ]
+  },
+  "P49": {
+   "pages": [
+    21
+   ],
+   "level": "M",
+   "desc": "IPSS for ACTH: central/peripheral ratio → pituitary source (ตารางในสไลด์)",
+   "asked": [
+    128,
+    129
+   ]
+  },
+  "P50": {
+   "pages": [
+    22
+   ],
+   "level": "M",
+   "desc": "acromegaly: GH-producing tumor · acro = limbs megaly = large · frontal bossing, macroglossia, prognathism",
+   "asked": [
+    130,
+    131,
+    132
+   ]
+  },
+  "P51": {
+   "pages": [
+    22
+   ],
+   "level": "M",
+   "desc": "acromegaly ปล่อยไว้ → cardiovascular disease, cardiomyopathy · gigantism = GH สูงในเด็ก (epiphyseal plate ยังไม่ปิด)",
+   "asked": [
+    133,
+    134
+   ]
+  },
+  "P52": {
+   "pages": [
+    23
+   ],
+   "level": "M",
+   "desc": "transsphenoidal surgery → มักใช้ endoscopic (ส่องกล้องเข้าทางจมูก)",
+   "asked": [
+    135,
+    136
+   ]
+  },
+  "P53": {
+   "pages": [
+    24
+   ],
+   "level": "M",
+   "desc": "craniopharyngioma: remnant of Rathke pouch · stratified squamous epithelium → keratin → cystic + calcified",
+   "asked": [
+    137,
+    138,
+    139
+   ]
+  },
+  "P54": {
+   "pages": [
+    24
+   ],
+   "level": "M",
+   "desc": "craniopharyngioma clinical: children/elderly · vision (กด optic chiasm) · ICP (กด 3rd ventricle) · endocrine (เด็ก hypopitui, growth retardation)",
+   "asked": [
+    140,
+    141,
+    142
+   ]
+  },
+  "P55": {
+   "pages": [
+    25
+   ],
+   "level": "M",
+   "desc": "metastasis: hematogenous · lung, breast · vasogenic edema เยอะ (BBB เสีย)",
+   "asked": [
+    143,
+    144,
+    145
+   ]
+  },
+  "P56": {
+   "pages": [
+    25
+   ],
+   "level": "M",
+   "desc": "metastasis ตำแหน่ง: grey–white junction · MCA territory (เลี้ยง brain กว้างสุด)",
+   "asked": [
+    146,
+    147
+   ]
+  },
+  "P57": {
+   "pages": [
+    25
+   ],
+   "level": "M",
+   "desc": "metastasis Tx: single 1–3 ก้อน = Sx (ลด mass effect ทันที) + adjuvant · primary prognosis ไม่ดี = ไม่ผ่า · multiple > 3 = RT · ปัจจุบัน SRS 1–4",
+   "asked": [
+    148,
+    149,
+    150
+   ]
+  }
+ },
+ "qs": {
+  "1": {
+   "pt": [
+    "P1"
+   ],
+   "pages": [
+    2
+   ],
+   "angle": "ชายมีก้อนที่ CPA ผ่าตัดได้ schwannoma → จัดอยู่กลุ่ม primary tumor of cranial nerve and meninges (prognosis ดี)",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": false,
+   "short": false,
+   "ans": "E"
+  },
+  "2": {
+   "pt": [
+    "P1"
+   ],
+   "pages": [
+    2
+   ],
+   "angle": "ก้อนในกะโหลกข้อใดไม่ใช่ primary intracranial tumor → metastasis/CA nasopharynx ที่ลามเข้า (secondary)",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": true,
+   "short": false,
+   "ans": "B"
+  },
+  "3": {
+   "pt": [
+    "P2"
+   ],
+   "pages": [
+    2
+   ],
+   "angle": "เด็กชาย 13 ปีก้อนแนวกลาง suprasellar → อธิบายกำเนิด germ cell tumor: germ cell migrate แนว midline เหลือ remnant",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": false,
+   "short": true,
+   "ans": "C"
+  },
+  "4": {
+   "pt": [
+    "P2"
+   ],
+   "pages": [
+    2
+   ],
+   "angle": "ตำแหน่งที่พบ intracranial germinoma บ่อย → pineal และ hypothalamic/suprasellar (midline)",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": false,
+   "short": false,
+   "ans": "C"
+  },
+  "5": {
+   "pt": [
+    "P2"
+   ],
+   "pages": [
+    2,
+    16
+   ],
+   "angle": "วัยรุ่นมีรอยโรคพร้อมกันที่ pineal และ suprasellar (bifocal) → germinoma",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": false,
+   "short": false,
+   "ans": "A"
+  },
+  "6": {
+   "pt": [
+    "P3"
+   ],
+   "pages": [
+    2
+   ],
+   "angle": "ผู้ป่วย HIV CD4 ต่ำมีก้อนรอบ ventricle enhance สม่ำเสมอ → primary CNS lymphoma (hemopoietic neoplasm)",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": false,
+   "short": true,
+   "ans": "D"
+  },
+  "7": {
+   "pt": [
+    "P3"
+   ],
+   "pages": [
+    2
+   ],
+   "angle": "ผู้สูงอายุ immunocompetent ก้อน periventricular สงสัย PCNSL → เลี่ยง steroid ก่อน biopsy (PCNSL พบใน immunocompetent ได้พอ ๆ กัน)",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": false,
+   "short": false,
+   "ans": "D"
+  },
+  "8": {
+   "pt": [
+    "P3"
+   ],
+   "pages": [
+    2
+   ],
+   "angle": "PCNSL ยืนยันจาก biopsy → รักษาหลักด้วย high-dose methotrexate-based chemotherapy ไม่ใช่ตัดก้อน",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": false,
+   "short": false,
+   "ans": "D"
+  },
+  "9": {
+   "pt": [
+    "P4"
+   ],
+   "pages": [
+    2
+   ],
+   "angle": "ก้อนใน sellar region ที่สำคัญ 2 ชนิด → craniopharyngioma และ pituitary adenoma",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": false,
+   "short": true,
+   "ans": "D"
+  },
+  "10": {
+   "pt": [
+    "P4"
+   ],
+   "pages": [
+    2
+   ],
+   "angle": "ก้อนใดไม่ได้อยู่กลุ่ม tumors of sellar region → medulloblastoma (posterior fossa)",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": true,
+   "short": false,
+   "ans": "B"
+  },
+  "11": {
+   "pt": [
+    "P5"
+   ],
+   "pages": [
+    2
+   ],
+   "angle": "ก้อน CPA สัญญาณคล้าย CSF แต่ DWI สว่าง ผ่าตัดเห็นสีขาวมุก → epidermoid",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": false,
+   "short": false,
+   "ans": "C"
+  },
+  "12": {
+   "pt": [
+    "P5"
+   ],
+   "pages": [
+    2
+   ],
+   "angle": "พบ cyst เนื้อเหมือน CSF ทุก sequence โดยบังเอิญ → arachnoid cyst (CSF สะสม not neoplasm)",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": false,
+   "short": true,
+   "ans": "D"
+  },
+  "13": {
+   "pt": [
+    "P5"
+   ],
+   "pages": [
+    2
+   ],
+   "angle": "กลไกเกิด epidermoid → cutaneous ectoderm ติดค้างใน CNS ขณะแยกจาก neuroectoderm สร้างถุง keratin",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": false,
+   "short": false,
+   "ans": "D"
+  },
+  "14": {
+   "pt": [
+    "P6"
+   ],
+   "pages": [
+    2
+   ],
+   "angle": "ผู้ป่วย CA nasopharynx มีภาพซ้อน (CN palsy) → secondary intracranial tumor แบบ local extension",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": false,
+   "short": false,
+   "ans": "A"
+  },
+  "15": {
+   "pt": [
+    "P6"
+   ],
+   "pages": [
+    2,
+    25
+   ],
+   "angle": "มะเร็งแพร่ไปสมองผ่านทางใด → hematogenous only เพราะ CNS ไม่มี lymphatic system",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": false,
+   "short": true,
+   "ans": "C"
+  },
+  "16": {
+   "pt": [
+    "P7"
+   ],
+   "pages": [
+    3
+   ],
+   "angle": "หญิงมี meningioma ใหญ่ (benign) เกิด herniation เสียชีวิต → benign CNS tumor ทำให้ deficit/ตายได้เหมือน malignant",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": false,
+   "short": false,
+   "ans": "B"
+  },
+  "17": {
+   "pt": [
+    "P7"
+   ],
+   "pages": [
+    3
+   ],
+   "angle": "ข้อความใดถูกเกี่ยวกับ benign brain tumor → ทำให้ neuro deficit ได้เท่า malignant (ไม่ใช่ปลอดภัยเสมอ)",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": true,
+   "short": false,
+   "ans": "C"
+  },
+  "18": {
+   "pt": [
+    "P8"
+   ],
+   "pages": [
+    3
+   ],
+   "angle": "low-grade glioma ขนาดเท่ากัน 2 ราย ที่ temporal pole vs brainstem → ราย temporal pole พยากรณ์ดีกว่าเพราะตัดได้กว้าง",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": false,
+   "short": true,
+   "ans": "D"
+  },
+  "19": {
+   "pt": [
+    "P8"
+   ],
+   "pages": [
+    3
+   ],
+   "angle": "ก้อนที่ brainstem/hypothalamus → มักไม่ตัด ใช้ biopsy/RT (location กำหนด tx)",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": false,
+   "short": false,
+   "ans": "B"
+  },
+  "20": {
+   "pt": [
+    "P8"
+   ],
+   "pages": [
+    3
+   ],
+   "angle": "ตำแหน่งใดเอื้อต่อการตัดกว้างที่สุด → frontal pole (non-eloquent)",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": false,
+   "short": false,
+   "ans": "B"
+  },
+  "21": {
+   "pt": [
+    "P9"
+   ],
+   "pages": [
+    4
+   ],
+   "angle": "ปวดหัวมากตอนตื่นนอน → กลไก hypoventilation ขณะหลับ → CO₂ คั่ง → ICP สูง",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": false,
+   "short": true,
+   "ans": "B"
+  },
+  "22": {
+   "pt": [
+    "P9"
+   ],
+   "pages": [
+    4
+   ],
+   "angle": "ลักษณะปวดหัวที่ชวนสงสัย brain tumor → ค่อย ๆ มากขึ้น ตื่นนอนปวด",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": false,
+   "short": false,
+   "ans": "C"
+  },
+  "23": {
+   "pt": [
+    "P9"
+   ],
+   "pages": [
+    4
+   ],
+   "angle": "ช่วงเวลาที่ปวดหัวจาก ICP สูงมากที่สุด → ตอนเช้าหลังตื่น",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": false,
+   "short": true,
+   "ans": "E"
+  },
+  "24": {
+   "pt": [
+    "P10"
+   ],
+   "pages": [
+    4
+   ],
+   "angle": "อาเจียนพุ่งไม่มีคลื่นไส้ แล้วปวดหัวดีขึ้น → hyperventilation หลังอาเจียนลด ICP",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": false,
+   "short": true,
+   "ans": "C"
+  },
+  "25": {
+   "pt": [
+    "P10"
+   ],
+   "pages": [
+    4
+   ],
+   "angle": "เด็กก้อน posterior fossa อาเจียนตอนเช้า → ลักษณะ reflex vomiting ไม่มี nausea นำ",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": false,
+   "short": false,
+   "ans": "D"
+  },
+  "26": {
+   "pt": [
+    "P10"
+   ],
+   "pages": [
+    4
+   ],
+   "angle": "อาการใดตามหลังการอาเจียนจาก ICP สูง → ปวดหัวลดลงชั่วคราว (ไม่ใช่แย่ลง)",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": true,
+   "short": false,
+   "ans": "E"
+  },
+  "27": {
+   "pt": [
+    "P11"
+   ],
+   "pages": [
+    4,
+    5
+   ],
+   "angle": "ผู้ป่วย papilledema ชัดสองข้าง → visual acuity ที่คาดว่าปกติ (VA ไม่ drop)",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": false,
+   "short": true,
+   "ans": "E"
+  },
+  "28": {
+   "pt": [
+    "P11"
+   ],
+   "pages": [
+    4,
+    5
+   ],
+   "angle": "papilledema นานหลายเดือนแล้วตามัวถาวร → เกิด secondary optic atrophy (VA drop)",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": false,
+   "short": false,
+   "ans": "C"
+  },
+  "29": {
+   "pt": [
+    "P11"
+   ],
+   "pages": [
+    4
+   ],
+   "angle": "ตามัวชั่วครู่ไม่กี่วินาทีเวลาลุกยืน ร่วม ICP สูง → transient visual obscuration ของ papilledema",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": false,
+   "short": false,
+   "ans": "E"
+  },
+  "30": {
+   "pt": [
+    "P12"
+   ],
+   "pages": [
+    4
+   ],
+   "angle": "ปวดหัวลักษณะใดเป็น red flag ต้องส่ง imaging → ปวดทำให้ตื่นกลางดึก/progressive",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": false,
+   "short": true,
+   "ans": "B"
+  },
+  "31": {
+   "pt": [
+    "P12"
+   ],
+   "pages": [
+    4
+   ],
+   "angle": "ปวดหัวใหม่ในผู้ติดเชื้อ HIV หรือผู้ป่วยมะเร็ง → red flag (high-risk patient) ต้อง imaging",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": false,
+   "short": false,
+   "ans": "A"
+  },
+  "32": {
+   "pt": [
+    "P13"
+   ],
+   "pages": [
+    4
+   ],
+   "angle": "ผู้ป่วยบุคลิกเปลี่ยนเฉยเมยถูกส่งจิตแพทย์ → ก้อน frontal (cognitive/behavioral change)",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": false,
+   "short": false,
+   "ans": "D"
+  },
+  "33": {
+   "pt": [
+    "P13"
+   ],
+   "pages": [
+    4
+   ],
+   "angle": "neurological deficit จาก brain tumor แบ่ง cognitive, motor/sensory (อ่อนแรง ชา), vision",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": false,
+   "short": true,
+   "ans": "A"
+  },
+  "34": {
+   "pt": [
+    "P14"
+   ],
+   "pages": [
+    4
+   ],
+   "angle": "ผู้ใหญ่ชักครั้งแรก MRI พบก้อน → irritative sign ต้องมีก้อนที่ cortex",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": false,
+   "short": false,
+   "ans": "A"
+  },
+  "35": {
+   "pt": [
+    "P14"
+   ],
+   "pages": [
+    4
+   ],
+   "angle": "ปวดแปลบใบหน้าแบบ trigeminal neuralgia ในคนอายุน้อย MRI ก้อน CPA → irritative sign จากก้อนใกล้ CN V",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": false,
+   "short": false,
+   "ans": "B"
+  },
+  "36": {
+   "pt": [
+    "P15"
+   ],
+   "pages": [
+    4
+   ],
+   "angle": "ทารก 6 เดือนรอบศีรษะโตเร็ว กระหม่อมโป่ง → enlargement of head เพราะ fontanelle/sutures ยังไม่ปิด",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": false,
+   "short": true,
+   "ans": "A"
+  },
+  "37": {
+   "pt": [
+    "P15"
+   ],
+   "pages": [
+    4,
+    6
+   ],
+   "angle": "ก้อน posterior fossa ทำให้ ICP สูงผ่านกลไกใด → obstructive hydrocephalus (CSF obstruction)",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": false,
+   "short": false,
+   "ans": "C"
+  },
+  "38": {
+   "pt": [
+    "P16"
+   ],
+   "pages": [
+    4
+   ],
+   "angle": "ผู้ป่วยก้อน temporal ขวาซึมลง pupil ขวาโต แขนขาซ้ายอ่อนแรง → uncal herniation",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": false,
+   "short": false,
+   "ans": "B"
+  },
+  "39": {
+   "pt": [
+    "P16"
+   ],
+   "pages": [
+    4
+   ],
+   "angle": "uncal herniation pupil ขยายจากการกดเส้นประสาทใด ข้างไหน → CN III ข้างเดียวกับก้อน",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": false,
+   "short": true,
+   "ans": "B"
+  },
+  "40": {
+   "pt": [
+    "P16"
+   ],
+   "pages": [
+    4
+   ],
+   "angle": "อาการใดบอกข้างของก้อนใน uncal herniation ได้แม่นกว่า → pupil ที่ขยาย (ipsilateral) มากกว่าข้างอ่อนแรง (Kernohan)",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": true,
+   "short": false,
+   "ans": "A"
+  },
+  "41": {
+   "pt": [
+    "P17"
+   ],
+   "pages": [
+    4
+   ],
+   "angle": "ผู้ป่วยก้อน cerebellum ปวดท้ายทอย คอแข็ง แล้วหยุดหายใจ → tonsillar herniation กด medulla",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": false,
+   "short": false,
+   "ans": "E"
+  },
+  "42": {
+   "pt": [
+    "P17"
+   ],
+   "pages": [
+    4,
+    15
+   ],
+   "angle": "ก้อน posterior fossa + papilledema แพทย์จะเจาะหลัง → ห้าม LP เสี่ยง tonsillar herniation",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": true,
+   "short": true,
+   "ans": "B"
+  },
+  "43": {
+   "pt": [
+    "P17"
+   ],
+   "pages": [
+    4
+   ],
+   "angle": "ก้อน supratentorial vs infratentorial → ชนิด herniation ที่สัมพันธ์ (infratentorial → tonsillar)",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": false,
+   "short": false,
+   "ans": "A"
+  },
+  "44": {
+   "pt": [
+    "P18"
+   ],
+   "pages": [
+    4,
+    16
+   ],
+   "angle": "เด็กชาย 8 ปีเป็นหนุ่มก่อนวัย + ก้อน pineal → miscellaneous: precocious puberty",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": false,
+   "short": false,
+   "ans": "D"
+  },
+  "45": {
+   "pt": [
+    "P19"
+   ],
+   "pages": [
+    5
+   ],
+   "angle": "fundus disc บวม ขอบหาย หลอดเลือดคด VA ปกติ → papilledema → ทำ imaging ก่อนพิจารณา LP",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": false,
+   "short": true,
+   "ans": "D"
+  },
+  "46": {
+   "pt": [
+    "P19"
+   ],
+   "pages": [
+    5
+   ],
+   "angle": "ลักษณะ fundus ใดแยก papilledema จาก normal disc → ขอบ disc หาย หลอดเลือดดำคดโป่ง",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": false,
+   "short": false,
+   "ans": "B"
+  },
+  "47": {
+   "pt": [
+    "P19"
+   ],
+   "pages": [
+    5
+   ],
+   "angle": "disc บวม + VA ลดลงเร็วปวดกลอกตา → optic neuritis ไม่ใช่ papilledema (papilledema VA ไม่ drop)",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": true,
+   "short": false,
+   "ans": "B"
+  },
+  "48": {
+   "pt": [
+    "P20"
+   ],
+   "pages": [
+    5
+   ],
+   "angle": "disc ซีด ขอบคม หลอดเลือดไม่คด ตามัวข้างเดียว มีก้อนกด optic nerve → primary optic atrophy",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": false,
+   "short": true,
+   "ans": "C"
+  },
+  "49": {
+   "pt": [
+    "P20"
+   ],
+   "pages": [
+    5
+   ],
+   "angle": "ICP สูงเรื้อรัง disc ซีด ขอบไม่ชัด VA ลด → secondary optic atrophy",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": false,
+   "short": false,
+   "ans": "D"
+  },
+  "50": {
+   "pt": [
+    "P20"
+   ],
+   "pages": [
+    5,
+    17
+   ],
+   "angle": "ก้อน olfactory groove: optic atrophy ข้างหนึ่ง + papilledema อีกข้าง + anosmia → Foster Kennedy syndrome",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": false,
+   "short": false,
+   "ans": "E"
+  },
+  "51": {
+   "pt": [
+    "P21"
+   ],
+   "pages": [
+    6
+   ],
+   "angle": "สงสัย brain tumor ตรวจใดดีที่สุด → MRI with gadolinium (gold standard)",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": false,
+   "short": true,
+   "ans": "B"
+  },
+  "52": {
+   "pt": [
+    "P21"
+   ],
+   "pages": [
+    6
+   ],
+   "angle": "ข้อได้เปรียบของ CT เหนือ MRI ในก้อนสมอง → เห็น calcification/เลือด/กระดูก เร็ว",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": true,
+   "short": false,
+   "ans": "C"
+  },
+  "53": {
+   "pt": [
+    "P21"
+   ],
+   "pages": [
+    6
+   ],
+   "angle": "ก้อนที่ enhance หลังฉีด Gd บ่งถึงอะไร → blood–brain barrier เสีย",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": false,
+   "short": false,
+   "ans": "C"
+  },
+  "54": {
+   "pt": [
+    "P22"
+   ],
+   "pages": [
+    7
+   ],
+   "angle": "ก้อนลึกที่ thalamus → stereotactic biopsy เพื่อได้ histology",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": false,
+   "short": true,
+   "ans": "C"
+  },
+  "55": {
+   "pt": [
+    "P22"
+   ],
+   "pages": [
+    7
+   ],
+   "angle": "ก้อนหลายก้อน/สงสัย lymphoma → biopsy (ผลใช้วางแผน adjuvant) ไม่ใช่ผ่าตัดเอาออก",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": false,
+   "short": false,
+   "ans": "E"
+  },
+  "56": {
+   "pt": [
+    "P22"
+   ],
+   "pages": [
+    7
+   ],
+   "angle": "หลักการ stereotactic surgery → กำหนดพิกัด XYZ จาก imaging แล้วสอดเข็มถึง target (ปัจจุบัน navigator)",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": false,
+   "short": false,
+   "ans": "D"
+  },
+  "57": {
+   "pt": [
+    "P23"
+   ],
+   "pages": [
+    8
+   ],
+   "angle": "convexity meningioma → ผ่าตัดเอาออกหมด = curative",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": false,
+   "short": true,
+   "ans": "A"
+  },
+  "58": {
+   "pt": [
+    "P23"
+   ],
+   "pages": [
+    8
+   ],
+   "angle": "ก้อนใดผ่าตัดอย่างเดียวหายขาดได้ → benign นอกเนื้อสมอง (meningioma/schwannoma)",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": false,
+   "short": false,
+   "ans": "B"
+  },
+  "59": {
+   "pt": [
+    "P23"
+   ],
+   "pages": [
+    8
+   ],
+   "angle": "เป้าหมายผ่าตัด GBM เทียบ meningioma → GBM palliative ไม่ใช่ curative",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": true,
+   "short": false,
+   "ans": "D"
+  },
+  "60": {
+   "pt": [
+    "P24"
+   ],
+   "pages": [
+    8
+   ],
+   "angle": "GBM ที่ frontal non-eloquent → maximal safe resection แล้ว adjuvant",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": false,
+   "short": true,
+   "ans": "D"
+  },
+  "61": {
+   "pt": [
+    "P24"
+   ],
+   "pages": [
+    8,
+    13
+   ],
+   "angle": "ทำไม malignant intrinsic tumor ตัดได้แค่ maximal safe resection → แทรกซึม แยกจากเนื้อดีไม่ชัด",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": false,
+   "short": false,
+   "ans": "B"
+  },
+  "62": {
+   "pt": [
+    "P25"
+   ],
+   "pages": [
+    8
+   ],
+   "angle": "ก้อน basal ganglia ตัดไม่ได้ ICP สูง → internal decompression ตัด frontal/temporal pole",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": false,
+   "short": false,
+   "ans": "C"
+  },
+  "63": {
+   "pt": [
+    "P25"
+   ],
+   "pages": [
+    8
+   ],
+   "angle": "นิยาม internal decompression → ตัดเนื้อสมองปกติ non-eloquent เพื่อลด ICP",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": false,
+   "short": true,
+   "ans": "E"
+  },
+  "64": {
+   "pt": [
+    "P25"
+   ],
+   "pages": [
+    8
+   ],
+   "angle": "เนื้อที่ตัดใน internal decompression → frontal หรือ temporal pole",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": false,
+   "short": true,
+   "ans": "E"
+  },
+  "65": {
+   "pt": [
+    "P26"
+   ],
+   "pages": [
+    8
+   ],
+   "angle": "ทำไมไม่ทำ external decompression ใน brain tumor → fungus cerebri, แผลแตก, ติดเชื้อ",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": false,
+   "short": false,
+   "ans": "A"
+  },
+  "66": {
+   "pt": [
+    "P26"
+   ],
+   "pages": [
+    8
+   ],
+   "angle": "ผู้ป่วยอุบัติเหตุสมองบวม → decompressive craniectomy เหมาะเพราะบวมชั่วคราว 7–10 วัน",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": false,
+   "short": true,
+   "ans": "C"
+  },
+  "67": {
+   "pt": [
+    "P26"
+   ],
+   "pages": [
+    8
+   ],
+   "angle": "สมองบวมหลัง trauma/hemorrhage ยุบภายในราวกี่วัน → 7–10 วัน แล้วปิดกะโหลกคืน",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": false,
+   "short": false,
+   "ans": "C"
+  },
+  "68": {
+   "pt": [
+    "P27"
+   ],
+   "pages": [
+    8,
+    4
+   ],
+   "angle": "ก้อน posterior fossa กับ obstructive hydrocephalus → CSF diversion (shunt/ETV)",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": false,
+   "short": false,
+   "ans": "A"
+  },
+  "69": {
+   "pt": [
+    "P28"
+   ],
+   "pages": [
+    9
+   ],
+   "angle": "metastasis 2 cm ก้อนเดียวลึก → stereotactic radiosurgery (single session)",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": false,
+   "short": true,
+   "ans": "A"
+  },
+  "70": {
+   "pt": [
+    "P28"
+   ],
+   "pages": [
+    9
+   ],
+   "angle": "ก้อนใหญ่ใกล้ optic chiasm → stereotactic radiotherapy แบ่งหลายครั้ง",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": false,
+   "short": false,
+   "ans": "A"
+  },
+  "71": {
+   "pt": [
+    "P28"
+   ],
+   "pages": [
+    9
+   ],
+   "angle": "SRS ใช้แทนอะไร → แทนการผ่าตัด (RT หลายลำโฟกัสที่ lesion)",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": false,
+   "short": false,
+   "ans": "A"
+  },
+  "72": {
+   "pt": [
+    "P29"
+   ],
+   "pages": [
+    9
+   ],
+   "angle": "ยาเคมีหลังผ่าตัด GBM → temozolomide (alkylating ผ่าน BBB)",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": false,
+   "short": true,
+   "ans": "E"
+  },
+  "73": {
+   "pt": [
+    "P29"
+   ],
+   "pages": [
+    9
+   ],
+   "angle": "marker ที่ทำนายการตอบสนองต่อ temozolomide → MGMT promoter methylation",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": false,
+   "short": false,
+   "ans": "D"
+  },
+  "74": {
+   "pt": [
+    "P29"
+   ],
+   "pages": [
+    9
+   ],
+   "angle": "คุณสมบัติยาเคมีสำคัญที่สุดสำหรับ brain tumor → ผ่าน BBB",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": false,
+   "short": false,
+   "ans": "D"
+  },
+  "75": {
+   "pt": [
+    "P30"
+   ],
+   "pages": [
+    9
+   ],
+   "angle": "GBM ไม่รักษาเลย median survival → ~2 เดือน",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": true,
+   "short": true,
+   "ans": "B"
+  },
+  "76": {
+   "pt": [
+    "P30"
+   ],
+   "pages": [
+    9
+   ],
+   "angle": "Stupp regimen (RT + TMZ พร้อมกันแล้ว TMZ ต่อ) median survival → ~14.6 เดือน",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": false,
+   "short": false,
+   "ans": "D"
+  },
+  "77": {
+   "pt": [
+    "P30"
+   ],
+   "pages": [
+    9
+   ],
+   "angle": "GBM ผ่าตัด + RT (ไม่มี chemo) อยู่ได้ราว → 9 เดือน",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": false,
+   "short": false,
+   "ans": "D"
+  },
+  "78": {
+   "pt": [
+    "P31"
+   ],
+   "pages": [
+    10
+   ],
+   "angle": "glioma ชนิดใด malignant ที่สุด → glioblastoma (grade 4)",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": false,
+   "short": true,
+   "ans": "B"
+  },
+  "79": {
+   "pt": [
+    "P31"
+   ],
+   "pages": [
+    10
+   ],
+   "angle": "anaplastic astrocytoma ตรงกับ WHO grade ใด → III",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": false,
+   "short": false,
+   "ans": "C"
+  },
+  "80": {
+   "pt": [
+    "P31"
+   ],
+   "pages": [
+    10,
+    11
+   ],
+   "angle": "WHO 2021 ชื่อ glioblastoma ใช้กับก้อนใด → IDH-wildtype grade 4",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": false,
+   "short": false,
+   "ans": "B"
+  },
+  "81": {
+   "pt": [
+    "P32"
+   ],
+   "pages": [
+    10
+   ],
+   "angle": "ผู้ป่วย 35 ปีมี low-grade astrocytoma แล้วกลายเป็น GBM → พยากรณ์ดีกว่า de novo (IDH-mutant)",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": false,
+   "short": true,
+   "ans": "B"
+  },
+  "82": {
+   "pt": [
+    "P32"
+   ],
+   "pages": [
+    10
+   ],
+   "angle": "GBM ที่ basal ganglia → poor prognosis",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": false,
+   "short": false,
+   "ans": "C"
+  },
+  "83": {
+   "pt": [
+    "P33"
+   ],
+   "pages": [
+    11,
+    12
+   ],
+   "angle": "pilocytic astrocytoma อยู่กลุ่มใดใน WHO 2021 → circumscribed astrocytic gliomas",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": false,
+   "short": false,
+   "ans": "C"
+  },
+  "84": {
+   "pt": [
+    "P33"
+   ],
+   "pages": [
+    11
+   ],
+   "angle": "ก้อนใดเป็น adult-type diffuse glioma → oligodendroglioma IDH-mutant 1p/19q-codeleted",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": false,
+   "short": true,
+   "ans": "D"
+  },
+  "85": {
+   "pt": [
+    "P34"
+   ],
+   "pages": [
+    12
+   ],
+   "angle": "เด็ก 8 ปี ataxia ก้อน cerebellum cyst + mural nodule → pilocytic astrocytoma",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": false,
+   "short": false,
+   "ans": "B"
+  },
+  "86": {
+   "pt": [
+    "P34"
+   ],
+   "pages": [
+    12
+   ],
+   "angle": "การรักษา pilocytic astrocytoma → gross total resection อย่างเดียวหายขาด",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": false,
+   "short": false,
+   "ans": "A"
+  },
+  "87": {
+   "pt": [
+    "P34"
+   ],
+   "pages": [
+    12
+   ],
+   "angle": "เด็ก NF1 มีก้อนที่ optic pathway → pilocytic astrocytoma (optic glioma)",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": false,
+   "short": true,
+   "ans": "A"
+  },
+  "88": {
+   "pt": [
+    "P35"
+   ],
+   "pages": [
+    13
+   ],
+   "angle": "ก้อน ring enhance ข้าม corpus callosum สองซีก (butterfly) → glioblastoma",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": false,
+   "short": false,
+   "ans": "E"
+  },
+  "89": {
+   "pt": [
+    "P35"
+   ],
+   "pages": [
+    13
+   ],
+   "angle": "ทำไม malignant glioma ต้องให้ adjuvant → ขอบไม่ชัด แทรกซึม ตัดไม่หมด",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": false,
+   "short": false,
+   "ans": "B"
+  },
+  "90": {
+   "pt": [
+    "P35"
+   ],
+   "pages": [
+    13,
+    2
+   ],
+   "angle": "ก้อนข้าม corpus callosum enhance สม่ำเสมอในผู้ป่วย HIV → lymphoma (DDx butterfly)",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": false,
+   "short": true,
+   "ans": "E"
+  },
+  "91": {
+   "pt": [
+    "P36"
+   ],
+   "pages": [
+    14
+   ],
+   "angle": "เด็ก 4 ปีอาเจียน hydrocephalus ก้อนจาก floor ของ 4th ventricle ยื่นออก foramina → ependymoma",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": false,
+   "short": false,
+   "ans": "C"
+  },
+  "92": {
+   "pt": [
+    "P36"
+   ],
+   "pages": [
+    14
+   ],
+   "angle": "ปัจจัยพยากรณ์ ependymoma ที่สำคัญที่สุด → ตัดได้หมด (Sx หมด = prognosis ดี)",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": false,
+   "short": false,
+   "ans": "A"
+  },
+  "93": {
+   "pt": [
+    "P36"
+   ],
+   "pages": [
+    14
+   ],
+   "angle": "ผู้ใหญ่มีก้อน intramedullary spinal cord → ependymoma (ลายมือ supratentorial vs ปัจจุบัน spinal)",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": true,
+   "short": true,
+   "ans": "E"
+  },
+  "94": {
+   "pt": [
+    "P37"
+   ],
+   "pages": [
+    15
+   ],
+   "angle": "เด็ก 6 ปี truncal ataxia เดินขากาง CT ก้อน hyperdense กลาง vermis → medulloblastoma",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": false,
+   "short": false,
+   "ans": "B"
+  },
+  "95": {
+   "pt": [
+    "P37"
+   ],
+   "pages": [
+    15
+   ],
+   "angle": "medulloblastoma มักเกิดจากตำแหน่งใด → cerebellar vermis (roof of 4th ventricle)",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": false,
+   "short": false,
+   "ans": "C"
+  },
+  "96": {
+   "pt": [
+    "P37"
+   ],
+   "pages": [
+    15
+   ],
+   "angle": "medulloblastoma แพร่ตาม CSF → ต้อง MRI ทั้ง spine (drop metastasis)",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": false,
+   "short": true,
+   "ans": "C"
+  },
+  "97": {
+   "pt": [
+    "P38"
+   ],
+   "pages": [
+    15,
+    14
+   ],
+   "angle": "ลำดับอาการ medulloblastoma vs ependymoma → medullo cerebellar sign มาก่อน hydrocephalus",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": false,
+   "short": false,
+   "ans": "E"
+  },
+  "98": {
+   "pt": [
+    "P38"
+   ],
+   "pages": [
+    15
+   ],
+   "angle": "การรักษามาตรฐาน medulloblastoma → resection + craniospinal irradiation + chemotherapy",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": false,
+   "short": false,
+   "ans": "E"
+  },
+  "99": {
+   "pt": [
+    "P38"
+   ],
+   "pages": [
+    15
+   ],
+   "angle": "เด็กก้อน posterior fossa หลังแอ่นเกร็ง → opisthotonos จาก ICP สูงมาก",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": true,
+   "short": true,
+   "ans": "B"
+  },
+  "100": {
+   "pt": [
+    "P39"
+   ],
+   "pages": [
+    16
+   ],
+   "angle": "วัยรุ่นชาย 15 ปีก้อน pineal + hydrocephalus → germinoma",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": false,
+   "short": false,
+   "ans": "E"
+  },
+  "101": {
+   "pt": [
+    "P39"
+   ],
+   "pages": [
+    16
+   ],
+   "angle": "การจัดการ pineal germinoma → biopsy (+ETV) แล้ว RT/chemo ไม่ต้อง radical resection",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": false,
+   "short": false,
+   "ans": "A"
+  },
+  "102": {
+   "pt": [
+    "P39"
+   ],
+   "pages": [
+    16
+   ],
+   "angle": "tumor marker AFP/β-hCG ใน CSF แยก germinoma vs NGGCT",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": false,
+   "short": true,
+   "ans": "A"
+  },
+  "103": {
+   "pt": [
+    "P40"
+   ],
+   "pages": [
+    16
+   ],
+   "angle": "มองขึ้นไม่ได้ + light–near dissociation → Parinaud จากก้อนกด dorsal midbrain",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": false,
+   "short": false,
+   "ans": "D"
+  },
+  "104": {
+   "pt": [
+    "P40"
+   ],
+   "pages": [
+    16
+   ],
+   "angle": "pupil ใน Parinaud → ไม่หดตามแสงแต่หดตอนมองใกล้",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": false,
+   "short": false,
+   "ans": "B"
+  },
+  "105": {
+   "pt": [
+    "P40"
+   ],
+   "pages": [
+    16
+   ],
+   "angle": "ก้อน pineal ทำให้ hydrocephalus ผ่านกลไกใด → กด cerebral aqueduct",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": false,
+   "short": true,
+   "ans": "E"
+  },
+  "106": {
+   "pt": [
+    "P41"
+   ],
+   "pages": [
+    17
+   ],
+   "angle": "เซลล์ต้นกำเนิดของ meningioma → arachnoid cap cell",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": false,
+   "short": false,
+   "ans": "A"
+  },
+  "107": {
+   "pt": [
+    "P41"
+   ],
+   "pages": [
+    17
+   ],
+   "angle": "meningioma เกาะ dura (dural tail) แต่ไม่ได้มาจาก dura",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": true,
+   "short": false,
+   "ans": "A"
+  },
+  "108": {
+   "pt": [
+    "P42"
+   ],
+   "pages": [
+    17
+   ],
+   "angle": "convexity meningioma ตัดหมด → พยากรณ์หายขาด",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": false,
+   "short": true,
+   "ans": "C"
+  },
+  "109": {
+   "pt": [
+    "P42"
+   ],
+   "pages": [
+    17
+   ],
+   "angle": "parasagittal meningioma กิน superior sagittal sinus → เอาออกไม่หมด",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": false,
+   "short": false,
+   "ans": "A"
+  },
+  "110": {
+   "pt": [
+    "P42"
+   ],
+   "pages": [
+    17
+   ],
+   "angle": "skull base meningioma ห่อ cranial nerve/vessel → ตัดไม่หมด กลับเป็นซ้ำ",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": false,
+   "short": false,
+   "ans": "B"
+  },
+  "111": {
+   "pt": [
+    "P43"
+   ],
+   "pages": [
+    18
+   ],
+   "angle": "หูข้างเดียวค่อย ๆ ไม่ได้ยิน + tinnitus → vestibular schwannoma → MRI ฉีด Gd",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": false,
+   "short": true,
+   "ans": "E"
+  },
+  "112": {
+   "pt": [
+    "P43"
+   ],
+   "pages": [
+    18
+   ],
+   "angle": "acoustic tumor เกิดจาก division ใดของ CN VIII → vestibular",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": false,
+   "short": false,
+   "ans": "B"
+  },
+  "113": {
+   "pt": [
+    "P43"
+   ],
+   "pages": [
+    18
+   ],
+   "angle": "ผู้สูงอายุ SNHL ข้างเดียวถูกวินิจฉัย presbycusis → asymmetric SNHL ต้องหา vestibular schwannoma",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": true,
+   "short": false,
+   "ans": "E"
+  },
+  "114": {
+   "pt": [
+    "P44"
+   ],
+   "pages": [
+    18
+   ],
+   "angle": "ก้อน VS ขนาด 1 cm → เอาออกเร็วโอกาส preserve hearing (> 2 cm ยาก)",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": false,
+   "short": true,
+   "ans": "A"
+  },
+  "115": {
+   "pt": [
+    "P44"
+   ],
+   "pages": [
+    18
+   ],
+   "angle": "หลังผ่าตัด VS ก้อนใหญ่ เกิดหน้าเบี้ยว → CN VII injury",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": false,
+   "short": false,
+   "ans": "C"
+  },
+  "116": {
+   "pt": [
+    "P44"
+   ],
+   "pages": [
+    18
+   ],
+   "angle": "VS > 5 cm กด brainstem → เป้าหมายผ่าตัด save life",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": false,
+   "short": false,
+   "ans": "A"
+  },
+  "117": {
+   "pt": [
+    "P45"
+   ],
+   "pages": [
+    19
+   ],
+   "angle": "ลานสายตาเสียด้าน temporal สองข้าง → ก้อน pituitary กด optic chiasm",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": false,
+   "short": true,
+   "ans": "A"
+  },
+  "118": {
+   "pt": [
+    "P45"
+   ],
+   "pages": [
+    19
+   ],
+   "angle": "non-functioning macroadenoma → hypofunction + ICP สูงจากกด 3rd ventricle",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": false,
+   "short": false,
+   "ans": "A"
+  },
+  "119": {
+   "pt": [
+    "P45"
+   ],
+   "pages": [
+    19
+   ],
+   "angle": "pituitary apoplexy ปวดหัวรุนแรงทันที ตามัว → hydrocortisone ทันที",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": false,
+   "short": false,
+   "ans": "D"
+  },
+  "120": {
+   "pt": [
+    "P46"
+   ],
+   "pages": [
+    20
+   ],
+   "angle": "หญิง 28 ปี ประจำเดือนขาด น้ำนมไหล prolactin สูง → prolactinoma",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": false,
+   "short": true,
+   "ans": "E"
+  },
+  "121": {
+   "pt": [
+    "P46"
+   ],
+   "pages": [
+    20
+   ],
+   "angle": "ชาย 45 ปี libido ลด มีบุตรยาก + ลานสายตาเสีย → macroprolactinoma",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": false,
+   "short": false,
+   "ans": "D"
+  },
+  "122": {
+   "pt": [
+    "P47"
+   ],
+   "pages": [
+    20
+   ],
+   "angle": "macroprolactinoma กด chiasm → รักษาแรก cabergoline (dopamine agonist)",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": false,
+   "short": false,
+   "ans": "C"
+  },
+  "123": {
+   "pt": [
+    "P47"
+   ],
+   "pages": [
+    20
+   ],
+   "angle": "prolactinoma มีตามัว → ไม่จำเป็นต้องผ่าตัดด่วน ใช้ยาก่อน",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": true,
+   "short": true,
+   "ans": "E"
+  },
+  "124": {
+   "pt": [
+    "P47"
+   ],
+   "pages": [
+    20
+   ],
+   "angle": "ยา dopamine agonist ที่สไลด์/ลายมือเอ่ย (bromocriptine) vs ยาที่แนะนำปัจจุบัน (cabergoline)",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": true,
+   "short": false,
+   "ans": "E"
+  },
+  "125": {
+   "pt": [
+    "P48"
+   ],
+   "pages": [
+    21
+   ],
+   "angle": "Cushing disease = ACTH-secreting pituitary adenoma (มัก microadenoma)",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": false,
+   "short": false,
+   "ans": "D"
+  },
+  "126": {
+   "pt": [
+    "P48"
+   ],
+   "pages": [
+    21
+   ],
+   "angle": "สาเหตุ Cushing syndrome ที่พบบ่อยที่สุด → exogenous glucocorticoid",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": true,
+   "short": true,
+   "ans": "E"
+  },
+  "127": {
+   "pt": [
+    "P48"
+   ],
+   "pages": [
+    21
+   ],
+   "angle": "การรักษาแรกของ Cushing disease → transsphenoidal surgery",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": false,
+   "short": false,
+   "ans": "A"
+  },
+  "128": {
+   "pt": [
+    "P49"
+   ],
+   "pages": [
+    21
+   ],
+   "angle": "แปลผล IPSS central:peripheral ≥ 3 หลังกระตุ้น → ต้นเหตุจาก pituitary",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": false,
+   "short": false,
+   "ans": "D"
+  },
+  "129": {
+   "pt": [
+    "P49"
+   ],
+   "pages": [
+    21
+   ],
+   "angle": "ข้อบ่งชี้ IPSS → ACTH-dependent Cushing แต่ MRI pituitary ไม่ชัด แยก ectopic",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": false,
+   "short": true,
+   "ans": "D"
+  },
+  "130": {
+   "pt": [
+    "P50"
+   ],
+   "pages": [
+    22
+   ],
+   "angle": "frontal bossing, macroglossia, prognathism, มือใหญ่ → acromegaly → ตรวจคัดกรอง IGF-1",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": false,
+   "short": false,
+   "ans": "E"
+  },
+  "131": {
+   "pt": [
+    "P50"
+   ],
+   "pages": [
+    22
+   ],
+   "angle": "ยืนยัน acromegaly → OGTT GH ไม่ถูกกด",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": false,
+   "short": false,
+   "ans": "D"
+  },
+  "132": {
+   "pt": [
+    "P50"
+   ],
+   "pages": [
+    22,
+    23
+   ],
+   "angle": "รักษาแรกของ acromegaly → transsphenoidal surgery",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": false,
+   "short": true,
+   "ans": "A"
+  },
+  "133": {
+   "pt": [
+    "P51"
+   ],
+   "pages": [
+    22
+   ],
+   "angle": "acromegaly ไม่รักษา สาเหตุตายหลัก → cardiovascular disease/cardiomyopathy",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": false,
+   "short": false,
+   "ans": "D"
+  },
+  "134": {
+   "pt": [
+    "P51"
+   ],
+   "pages": [
+    22
+   ],
+   "angle": "วัยรุ่นตัวสูงผิดปกติ GH สูง epiphysis ยังไม่ปิด → gigantism",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": false,
+   "short": false,
+   "ans": "B"
+  },
+  "135": {
+   "pt": [
+    "P52"
+   ],
+   "pages": [
+    23
+   ],
+   "angle": "วิธีผ่าตัด pituitary adenoma ปัจจุบัน → endoscopic endonasal transsphenoidal",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": false,
+   "short": true,
+   "ans": "B"
+  },
+  "136": {
+   "pt": [
+    "P52"
+   ],
+   "pages": [
+    23
+   ],
+   "angle": "หลังผ่าตัด transsphenoidal ปัสสาวะมาก Na สูง → diabetes insipidus",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": false,
+   "short": false,
+   "ans": "C"
+  },
+  "137": {
+   "pt": [
+    "P53"
+   ],
+   "pages": [
+    24
+   ],
+   "angle": "เด็ก 9 ปีก้อน suprasellar cyst + calcification → craniopharyngioma จาก Rathke pouch",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": false,
+   "short": false,
+   "ans": "E"
+  },
+  "138": {
+   "pt": [
+    "P53"
+   ],
+   "pages": [
+    24
+   ],
+   "angle": "ทำไม craniopharyngioma มี calcification/cyst → stratified squamous epithelium สร้าง keratin",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": false,
+   "short": true,
+   "ans": "E"
+  },
+  "139": {
+   "pt": [
+    "P53"
+   ],
+   "pages": [
+    24
+   ],
+   "angle": "ผ่าตัดพบน้ำในถุงสีน้ำมันเครื่อง → adamantinomatous craniopharyngioma",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": false,
+   "short": false,
+   "ans": "C"
+  },
+  "140": {
+   "pt": [
+    "P54"
+   ],
+   "pages": [
+    24
+   ],
+   "angle": "เด็กตัวเตี้ย + bitemporal hemianopia + ปวดหัว → craniopharyngioma (hypopitui, growth retardation)",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": false,
+   "short": false,
+   "ans": "E"
+  },
+  "141": {
+   "pt": [
+    "P54"
+   ],
+   "pages": [
+    24
+   ],
+   "angle": "อายุที่พบ craniopharyngioma → bimodal เด็กและผู้สูงอายุ",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": false,
+   "short": true,
+   "ans": "D"
+  },
+  "142": {
+   "pt": [
+    "P54"
+   ],
+   "pages": [
+    24
+   ],
+   "angle": "ผู้ป่วย craniopharyngioma ดื่มน้ำมาก ปัสสาวะมาก → diabetes insipidus (endocrine)",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": false,
+   "short": false,
+   "ans": "D"
+  },
+  "143": {
+   "pt": [
+    "P55"
+   ],
+   "pages": [
+    25
+   ],
+   "angle": "ต้นกำเนิดที่พบบ่อยที่สุดของ brain metastasis → lung (ตามด้วย breast)",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": false,
+   "short": false,
+   "ans": "A"
+  },
+  "144": {
+   "pt": [
+    "P55"
+   ],
+   "pages": [
+    25
+   ],
+   "angle": "ก้อนเล็กแต่บวมรอบมาก → vasogenic edema จาก BBB เสีย → dexamethasone",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": false,
+   "short": true,
+   "ans": "C"
+  },
+  "145": {
+   "pt": [
+    "P55"
+   ],
+   "pages": [
+    25
+   ],
+   "angle": "ก้อนในสมองที่พบบ่อยที่สุดในผู้ใหญ่ → metastasis",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": false,
+   "short": false,
+   "ans": "C"
+  },
+  "146": {
+   "pt": [
+    "P56"
+   ],
+   "pages": [
+    25
+   ],
+   "angle": "metastasis มักอยู่ที่ grey–white junction เพราะหลอดเลือดเล็กลงเซลล์ติดค้าง",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": false,
+   "short": false,
+   "ans": "E"
+  },
+  "147": {
+   "pt": [
+    "P56"
+   ],
+   "pages": [
+    25
+   ],
+   "angle": "territory ที่พบ metastasis มากสุด → MCA (เลี้ยงสมองกว้างสุด)",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": false,
+   "short": true,
+   "ans": "E"
+  },
+  "148": {
+   "pt": [
+    "P57"
+   ],
+   "pages": [
+    25
+   ],
+   "angle": "met ก้อนเดียวใหญ่มี mass effect primary คุมได้ → ผ่าตัด (ลด mass effect ทันที) + SRS cavity",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": false,
+   "short": false,
+   "ans": "A"
+  },
+  "149": {
+   "pt": [
+    "P57"
+   ],
+   "pages": [
+    25
+   ],
+   "angle": "met 3 ก้อนเล็กไม่มีอาการ → SRS (ไม่ใช่ผ่าตัดตามลายมือ 1–3 ก้อน)",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": true,
+   "short": false,
+   "ans": "C"
+  },
+  "150": {
+   "pt": [
+    "P57"
+   ],
+   "pages": [
+    25
+   ],
+   "angle": "met หลายก้อน primary ลุกลาม พยากรณ์แย่ → ไม่ผ่า ใช้ RT/supportive",
+   "tags": [
+    "Neuro"
+   ],
+   "trick": false,
+   "short": true,
+   "ans": "B"
+  }
+ },
+ "excluded_pages": {
+  "1": "ปก",
+  "26": "Thank you (รูปปั้น)"
+ },
+ "cautions": [
+  "GBM survival ลายมือ 2/6/9/11 เดือน = ข้อมูลเก่า → บอกทั้งลายมือและ Stupp 14.6 เดือน",
+  "WHO 2021: glioblastoma = IDH-wildtype grade 4 · ไม่ใช้ anaplastic/multiforme · ข้อที่ถามเกรดตามสไลด์ (grade III/IV) ให้บอกชื่อใหม่ใน opinion",
+  "medulloblastoma PNET ยกเลิก · Tx ปัจจุบัน + craniospinal RT + chemo",
+  "ependymoma adult: ลายมือ supratentorial → ปัจจุบัน spinal บ่อยสุด",
+  "germinoma \"butterfly lesion\" ในลายมือ → butterfly = GBM/lymphoma · germinoma = bifocal",
+  "acoustic 1st tinnitus (ลายมือ) → อาการบ่อยสุด hearing loss",
+  "prolactinoma ลายมือ bromocriptine → ปัจจุบัน cabergoline first-line",
+  "metastasis 1–3 Sx / > 3 RT (ลายมือ) → ASCO-SNO-ASTRO 2022: SRS 1–4 (5–10 พิจารณา) · Sx ก้อนใหญ่มีอาการ + SRS cavity",
+  "ลายมือ p22 \"ถ้าปล่อยทิ้งไว้ → [สัญลักษณ์อ่านไม่ชัด] เป็น cardiovascular disease\" — อย่ายกเป็น \"ตาย\" ตรงตัว",
+  "ลายมือ p15 \"cf. ependymoma จะสลับ\" คำท้ายอ่านไม่ชัด — ยกได้แต่บอกว่าอ่านไม่ชัด",
+  "ไม่มีสัญลักษณ์คณะ/ดาว/กากบาท · ทุกหน้า = ต้องรู้"
+ ]
+}
