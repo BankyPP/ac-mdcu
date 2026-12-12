@@ -5,7 +5,7 @@ import os
 R=os.path.dirname(os.path.dirname(os.path.abspath(__file__)))+'/'
 F='/tmp/fs/'
 L_=sys.argv[1]; nums=sys.argv[2].split(','); out=sys.argv[3]
-TITLE={'L24':'L24 Genitourinary tumors','L26':'L26 Brain Tumors','L27':'L27 Cerebrovascular Disease','L29':'L29 Common problems in Pediatric Surgery','L30':'L30 Urolithiasis'}[L_]
+TITLE={'L24':'L24 Genitourinary tumors','L26':'L26 Brain Tumors','L27':'L27 Cerebrovascular Disease','L29':'L29 Common problems in Pediatric Surgery','L30':'L30 Urolithiasis','L31':'L31 UTI + STD','L32':'L32 Common pediatric urologic problems'}[L_]
 Q={}
 import glob
 for f in glob.glob(R+'parts/fill/'+L_.lower()+'_r*.json'): Q.update(json.load(open(f,encoding='utf-8')))

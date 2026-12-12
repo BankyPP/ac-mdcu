@@ -1,0 +1,3177 @@
+{
+ "code": "L31",
+ "questions": 150,
+ "tier_reason": "53 หน้าเนื้อหา (ไม่นับปก p1 · หน้าคั่น p19 p25 p42 · ภาพปิดท้าย p58 p59) · ประเด็นต้องรู้ 67 × 2 = 134 + รอง 15 = 149 > 100 และ ≤ 150 → ขั้น 150 · เหลือ 1 ข้อเติมรอบที่ 3 ให้ dipstick nitrite (ประเด็นที่ลายมือเน้น)",
+ "points": {
+  "P1": {
+   "pages": [
+    2
+   ],
+   "level": "M",
+   "desc": "UTI = inflammatory response of urothelium to bacterial invasion · มักมี bacteriuria/pyuria",
+   "asked": [
+    1,
+    2
+   ]
+  },
+  "P2": {
+   "pages": [
+    3
+   ],
+   "level": "M",
+   "desc": "bacteriuria = bacteria in urine: colonization · infection · contamination (ไม่เท่ากับ UTI)",
+   "asked": [
+    3,
+    4
+   ]
+  },
+  "P3": {
+   "pages": [
+    4
+   ],
+   "level": "M",
+   "desc": "pyuria = WBC in urine: bacteria · stone · foreign body (catheter) → sterile pyuria",
+   "asked": [
+    5,
+    6
+   ]
+  },
+  "P4": {
+   "pages": [
+    5
+   ],
+   "level": "M",
+   "desc": "uncomplicated (healthy + normal anatomy/function) vs complicated (↑โอกาสติดเชื้อ ↓ผลการรักษา: abnormal anatomy/function · compromised host · virulent · resistant)",
+   "asked": [
+    7,
+    8
+   ]
+  },
+  "P5": {
+   "pages": [
+    6
+   ],
+   "level": "M",
+   "desc": "factors suggest complicated UTI: anatomical (BPH, urethral stricture) / functional (neurogenic bladder) · male/pregnancy/elderly/child · DM · immunosuppression · recent ATB · catheter · instrument · hospital · อาการ > 7 วัน",
+   "asked": [
+    9,
+    10
+   ]
+  },
+  "P6": {
+   "pages": [
+    7
+   ],
+   "level": "M",
+   "desc": "route: ascending พบบ่อยสุด — reservoir bowel/skin → urethra → bladder → renal pelvis → parenchyma",
+   "asked": [
+    11,
+    12
+   ]
+  },
+  "P7": {
+   "pages": [
+    7
+   ],
+   "level": "m",
+   "desc": "hematogenous uncommon: S. aureus bacteremia · Candida fungemia",
+   "asked": [
+    13
+   ]
+  },
+  "P8": {
+   "pages": [
+    7
+   ],
+   "level": "m",
+   "desc": "lymphatic/direct extension: severe bowel infection · retroperitoneal abscess",
+   "asked": [
+    14
+   ]
+  },
+  "P9": {
+   "pages": [
+    8
+   ],
+   "level": "M",
+   "desc": "uropathogen = facultative anaerobe จาก bowel flora · พบบ่อยสุด E. coli",
+   "asked": [
+    15,
+    16
+   ]
+  },
+  "P10": {
+   "pages": [
+    8
+   ],
+   "level": "M",
+   "desc": "ICU: CAUTI = nosocomial infection ที่พบบ่อย (สไลด์: most common)",
+   "asked": [
+    17,
+    18
+   ]
+  },
+  "P11": {
+   "pages": [
+    9
+   ],
+   "level": "M",
+   "desc": "evaluation: อาการตามอวัยวะ · PE: CVA tenderness (kidney) · urethra palpation · PV/DRE (prostate, bladder) · focused neuro exam",
+   "asked": [
+    19,
+    20
+   ]
+  },
+  "P12": {
+   "pages": [
+    10
+   ],
+   "level": "M",
+   "desc": "เก็บปัสสาวะ: clean-catch midstream · catheterization · suprapubic aspiration แม่นสุดแต่ invasive",
+   "asked": [
+    21,
+    22
+   ]
+  },
+  "P13": {
+   "pages": [
+    11
+   ],
+   "level": "M",
+   "desc": "dipstick: leukocyte esterase (WBC breakdown → pyuria ไม่จำเพาะแบคทีเรีย) vs nitrite (แบคทีเรียเปลี่ยน nitrate → specificity สูง sensitivity ต่ำ)",
+   "asked": [
+    23,
+    24,
+    25
+   ]
+  },
+  "P14": {
+   "pages": [
+    11
+   ],
+   "level": "M",
+   "desc": "dipstick ใช้ RULE OUT UTI (LE และ nitrite ลบทั้งคู่) · วินิจฉัยไม่แม่น",
+   "asked": [
+    26,
+    27
+   ]
+  },
+  "P15": {
+   "pages": [
+    12,
+    13
+   ],
+   "level": "M",
+   "desc": "UA ไม่ pathognomonic: pyuria 5–10/HPF → inflammation? · bacteria → colonization? · culture 48–72 ชม. · วินิจฉัยจาก UA อย่างเดียว → overdiagnosis",
+   "asked": [
+    28,
+    29
+   ]
+  },
+  "P16": {
+   "pages": [
+    13
+   ],
+   "level": "M",
+   "desc": "moderate pyuria (WBC > 50/HPF) + อาการ → เริ่ม antibiotic ได้เลย",
+   "asked": [
+    30,
+    31
+   ]
+  },
+  "P17": {
+   "pages": [
+    13
+   ],
+   "level": "m",
+   "desc": "ไม่มี pyuria แต่ culture ขึ้น → เก็บใหม่ด้วยสายสวน (ตัวอย่างอาจปนเปื้อน)",
+   "asked": [
+    32
+   ]
+  },
+  "P18": {
+   "pages": [
+    14
+   ],
+   "level": "M",
+   "desc": "urine culture = gold standard ของ bacteriuria · มีอาการ dysuria ใช้ ≥ 10² CFU/mL · ทั่วไป 10⁵ CFU/mL",
+   "asked": [
+    33,
+    34
+   ]
+  },
+  "P19": {
+   "pages": [
+    14
+   ],
+   "level": "m",
+   "desc": "อาการเข้า UTI แต่ standard culture ลบ → atypical: Ureaplasma/Mycoplasma",
+   "asked": [
+    35
+   ]
+  },
+  "P20": {
+   "pages": [
+    15
+   ],
+   "level": "M",
+   "desc": "ข้อบ่งชี้ imaging: complicated UTI หรือไม่ตอบสนองต่อการรักษาที่เหมาะสม",
+   "asked": [
+    36,
+    37
+   ]
+  },
+  "P21": {
+   "pages": [
+    16
+   ],
+   "level": "M",
+   "desc": "US: noninvasive ไม่มีรังสี · เห็น hydronephrosis, calculi, pyonephrosis, perirenal abscess · sensitivity จำกัด",
+   "asked": [
+    38,
+    39
+   ]
+  },
+  "P22": {
+   "pages": [
+    17
+   ],
+   "level": "M",
+   "desc": "CT/MRI: best anatomical detail · ประเมิน extension ของการอักเสบ",
+   "asked": [
+    40,
+    41
+   ]
+  },
+  "P23": {
+   "pages": [
+    18
+   ],
+   "level": "M",
+   "desc": "VCUG (voiding cystourethrogram) ประเมิน vesicoureteral reflux",
+   "asked": [
+    42,
+    43
+   ]
+  },
+  "P24": {
+   "pages": [
+    20
+   ],
+   "level": "M",
+   "desc": "uncomplicated cystitis = superficial infection ของ bladder mucosa · หญิง > ชาย (> 50% เป็นอย่างน้อย 1 ครั้ง) · risk: sexual intercourse · spermicide",
+   "asked": [
+    44,
+    45
+   ]
+  },
+  "P25": {
+   "pages": [
+    21
+   ],
+   "level": "M",
+   "desc": "อาการ cystitis: frequency · urgency · dysuria* · incomplete emptying · suprapubic pain · (painful) hematuria",
+   "asked": [
+    46,
+    47
+   ]
+  },
+  "P26": {
+   "pages": [
+    21
+   ],
+   "level": "M",
+   "desc": "ยา uncomplicated cystitis: nitrofurantoin 100 mg bid 5 วัน (SE เยอะ) · TMP-SMX bid 3 วัน (ไทยดื้อเยอะ) · fosfomycin 3 g single dose",
+   "asked": [
+    48,
+    49
+   ]
+  },
+  "P27": {
+   "pages": [
+    21
+   ],
+   "level": "m",
+   "desc": "90% ดีขึ้นใน 72 ชม. → ไม่ต้อง F/U แต่กินยาให้ครบ · ทางเลือก cephalosporin/quinolone",
+   "asked": [
+    50
+   ]
+  },
+  "P28": {
+   "pages": [
+    22
+   ],
+   "level": "M",
+   "desc": "emphysematous cystitis: GAS in bladder wall จาก cross-sectional imaging = pathognomonic · gas-forming bacteria · หญิงสูงอายุ + DM คุมไม่ดี · mortality 7%",
+   "asked": [
+    51,
+    52
+   ]
+  },
+  "P29": {
+   "pages": [
+    23
+   ],
+   "level": "m",
+   "desc": "EC clinical: asymptomatic 7% (neuropathy จาก DM) · abdominal pain 80% · fever 30–50%",
+   "asked": [
+    53
+   ]
+  },
+  "P30": {
+   "pages": [
+    23
+   ],
+   "level": "M",
+   "desc": "EC imaging: plain film beaded necklace · CT air pocket diffusely in bladder wall",
+   "asked": [
+    54,
+    55
+   ]
+  },
+  "P31": {
+   "pages": [
+    24
+   ],
+   "level": "M",
+   "desc": "EC management: 90% antibiotic + bladder drainage (Foley) + control underlying · severe → debridement/partial cystectomy",
+   "asked": [
+    56,
+    57
+   ]
+  },
+  "P32": {
+   "pages": [
+    26
+   ],
+   "level": "M",
+   "desc": "APN = inflammation of kidney + renal pelvis · Dx by clinical · triad: acute fever with chills + unilateral flank pain + CVA tenderness",
+   "asked": [
+    58,
+    59
+   ]
+  },
+  "P33": {
+   "pages": [
+    27
+   ],
+   "level": "M",
+   "desc": "APN lab: UA WBC numerous · leukocytosis PMN · ↑ESR/CRP · urine culture 80% E. coli · hemoculture positive 25%",
+   "asked": [
+    60,
+    61
+   ]
+  },
+  "P34": {
+   "pages": [
+    27
+   ],
+   "level": "m",
+   "desc": "APN imaging: US focal parenchymal swelling · CT/MRI focal swelling + ↓ parenchymal enhancement",
+   "asked": [
+    62
+   ]
+  },
+  "P35": {
+   "pages": [
+    28
+   ],
+   "level": "M",
+   "desc": "APN management: uncomplicated → OPD oral (cipro 7 วัน/levo 5 วัน) + นัด F/U · complicated → admit IV ATB · obstruction → urinary diversion",
+   "asked": [
+    63,
+    64
+   ]
+  },
+  "P36": {
+   "pages": [
+    28
+   ],
+   "level": "M",
+   "desc": "hemoculture + → ATB รวม 10–14 วัน (IDSA 2025: 7 วันถ้าดีขึ้น) · ไม่ดีขึ้นใน 72 ชม. → imaging + repeat septic work up",
+   "asked": [
+    65,
+    66
+   ]
+  },
+  "P37": {
+   "pages": [
+    29
+   ],
+   "level": "M",
+   "desc": "EPN = emergency (mortality 50–60%) · acute necrotizing infection ของ parenchyma + perirenal จาก gas-forming uropathogen · DM* (E. coli หมัก glucose → CO2) · obstruction 25%",
+   "asked": [
+    67,
+    68
+   ]
+  },
+  "P38": {
+   "pages": [
+    30
+   ],
+   "level": "M",
+   "desc": "EPN vs emphysematous pyelitis (gas ใน collecting system รุนแรงน้อยกว่า) · radiology: mottled gas (intraparenchymal) · crescent gas (perinephric) = pathognomonic",
+   "asked": [
+    69,
+    70
+   ]
+  },
+  "P39": {
+   "pages": [
+    31
+   ],
+   "level": "M",
+   "desc": "EPN: Dx CT* · Mx resuscitate + IV ATB · correct obstruction · PCD/open drainage · extensive destruction → nephrectomy",
+   "asked": [
+    71,
+    72
+   ]
+  },
+  "P40": {
+   "pages": [
+    32
+   ],
+   "level": "M",
+   "desc": "infected hydronephrosis vs pyonephrosis (+ parenchymal destruction → เสียหน้าที่ไตเกือบทั้งหมด)",
+   "asked": [
+    73,
+    74
+   ]
+  },
+  "P41": {
+   "pages": [
+    32,
+    33
+   ],
+   "level": "M",
+   "desc": "infected obstructed kidney: IV ATB + urinary diversion (DJ stent/PCN)",
+   "asked": [
+    75,
+    76
+   ]
+  },
+  "P42": {
+   "pages": [
+    33
+   ],
+   "level": "m",
+   "desc": "DJ stent = ureteral stent ปลาย J เกี่ยวที่ pelvis + bladder · PCN เจาะจากเอวเข้า renal pelvis",
+   "asked": [
+    77
+   ]
+  },
+  "P43": {
+   "pages": [
+    34
+   ],
+   "level": "M",
+   "desc": "renal abscess: fever chills · flank pain · Hx gram-negative source 1–8 สัปดาห์ก่อน · marked leukocytosis · hemoculture + 32% · urine culture + 15%",
+   "asked": [
+    78,
+    79
+   ]
+  },
+  "P44": {
+   "pages": [
+    35
+   ],
+   "level": "M",
+   "desc": "renal abscess Dx: US เร็ว ถูก · CT = procedure of choice",
+   "asked": [
+    80,
+    81
+   ]
+  },
+  "P45": {
+   "pages": [
+    35
+   ],
+   "level": "M",
+   "desc": "renal abscess Mx ตามขนาด + host: < 3 cm และ 3–5 cm IV ATB · > 5 cm PCD/open drain/nephrectomy · progress/immunocompromised/ไม่ตอบสนอง → PCD",
+   "asked": [
+    82,
+    83
+   ]
+  },
+  "P46": {
+   "pages": [
+    36
+   ],
+   "level": "M",
+   "desc": "perinephric abscess: ทะลุ renal capsule แต่อยู่ใน Gerota fascia · เกิน Gerota = pararenal abscess",
+   "asked": [
+    84,
+    85
+   ]
+  },
+  "P47": {
+   "pages": [
+    36
+   ],
+   "level": "M",
+   "desc": "สงสัย perinephric abscess ใน APN ที่ไข้ไม่ลง > 4 วันหลังได้ ATB",
+   "asked": [
+    86,
+    87
+   ]
+  },
+  "P48": {
+   "pages": [
+    37
+   ],
+   "level": "M",
+   "desc": "XGP: chronic renal infection รุนแรง · Dx CT* · triad unilateral renal enlargement + poor function + large stone (staghorn)",
+   "asked": [
+    88,
+    89
+   ]
+  },
+  "P49": {
+   "pages": [
+    37
+   ],
+   "level": "m",
+   "desc": "XGP clinical: flank pain/mass · fever with chills · มัก septic shock",
+   "asked": [
+    90
+   ]
+  },
+  "P50": {
+   "pages": [
+    38
+   ],
+   "level": "M",
+   "desc": "XGP Mx: IV ATB · nephrectomy ถ้าแยก malignancy ไม่ได้ (ผ่าตัดยากมาก)",
+   "asked": [
+    91,
+    92
+   ]
+  },
+  "P51": {
+   "pages": [
+    39
+   ],
+   "level": "M",
+   "desc": "Fournier gangrene = necrotizing fasciitis ของอวัยวะเพศชาย/ฝีเย็บ · mortality 20% · ต้นทาง skin/urethra/rectal",
+   "asked": [
+    93,
+    94
+   ]
+  },
+  "P52": {
+   "pages": [
+    39
+   ],
+   "level": "m",
+   "desc": "predisposing: DM · local trauma · paraphimosis · periurethral abscess · perirectal infection",
+   "asked": [
+    95
+   ]
+  },
+  "P53": {
+   "pages": [
+    39
+   ],
+   "level": "m",
+   "desc": "ลามตาม Buck · Dartos · Colles fascia → penis, scrotum, anterior abdominal wall (ชั้น subcutaneous ไม่เข้าช่องท้อง)",
+   "asked": [
+    96
+   ]
+  },
+  "P54": {
+   "pages": [
+    40
+   ],
+   "level": "M",
+   "desc": "Fournier clinical: คล้าย cellulitis → deep fascia infection · ปวดมาก · ไข้ · sepsis · บวม crepitus · ม่วงคล้ำ · ลามเร็ว",
+   "asked": [
+    97,
+    98
+   ]
+  },
+  "P55": {
+   "pages": [
+    40
+   ],
+   "level": "M",
+   "desc": "Fournier Mx: immediate debridement + second procedure ใน 24–48 ชม.",
+   "asked": [
+    99,
+    100
+   ]
+  },
+  "P56": {
+   "pages": [
+    40
+   ],
+   "level": "m",
+   "desc": "อัณฑะมักรอด เพราะ testicular artery มาจาก aorta โดยตรง",
+   "asked": [
+    101
+   ]
+  },
+  "P57": {
+   "pages": [
+    41
+   ],
+   "level": "M",
+   "desc": "bacteriuria in pregnancy: ไม่รักษา → APN 25–35% → LBW · preterm · fetal death · ไม่หายเอง → screen GA 12–16 wk + รักษาแม้ไม่มีอาการ",
+   "asked": [
+    102,
+    103
+   ]
+  },
+  "P58": {
+   "pages": [
+    41
+   ],
+   "level": "m",
+   "desc": "รักษา 3–7 วัน (aminopenicillin/cephalosporin) · culture ยังขึ้นหลังรักษา → workup US/low-dose CT",
+   "asked": [
+    104
+   ]
+  },
+  "P59": {
+   "pages": [
+    43
+   ],
+   "level": "M",
+   "desc": "gonococcal urethritis: N. gonorrhoeae GN intracellular diplococci · ชาย urethritis หนอง · epididymitis · prostatitis · proctitis · หญิงมักไม่มีอาการ → PID, tubal obstruction, infertility",
+   "asked": [
+    105,
+    106
+   ]
+  },
+  "P60": {
+   "pages": [
+    44
+   ],
+   "level": "M",
+   "desc": "GU Dx: Gram stain urethral specimen · culture · NAAT* (first-catch urine/urethral swab/cervix)",
+   "asked": [
+    107,
+    108
+   ]
+  },
+  "P61": {
+   "pages": [
+    45
+   ],
+   "level": "M",
+   "desc": "GU Tx: ceftriaxone 500 mg IM single dose (หรือ cefixime กิน) + treat NGU (co-infection 1/3)",
+   "asked": [
+    109,
+    110
+   ]
+  },
+  "P62": {
+   "pages": [
+    45
+   ],
+   "level": "M",
+   "desc": "screen STD (chlamydia, syphilis, HIV) + treat partner · งด SI 7 วัน และจนคู่นอนใน 60 วันได้ประเมิน/รักษาครบ",
+   "asked": [
+    111,
+    112
+   ]
+  },
+  "P63": {
+   "pages": [
+    46
+   ],
+   "level": "M",
+   "desc": "NGU: C. trachomatis 15–40% > M. genitalium 15–25% · chlamydia Dx NAAT · Mx azithromycin 1 g หรือ doxycycline 100 bid 7 วัน",
+   "asked": [
+    113,
+    114
+   ]
+  },
+  "P64": {
+   "pages": [
+    46
+   ],
+   "level": "M",
+   "desc": "M. genitalium: ไม่มี cell wall → Gram stain ไม่ได้ · culture 6 เดือน · NAAT วิธีเดียวที่ใช้ได้ · Mx azithromycin (CDC 2021: doxy → moxifloxacin)",
+   "asked": [
+    115,
+    116
+   ]
+  },
+  "P65": {
+   "pages": [
+    47
+   ],
+   "level": "M",
+   "desc": "acute epididymitis < 6 wk vs chronic > 6 wk (TB) · ลามอัณฑะ = epididymo-orchitis · orchitis เดี่ยวในเด็ก = viral (mumps)",
+   "asked": [
+    117,
+    118
+   ]
+  },
+  "P66": {
+   "pages": [
+    47
+   ],
+   "level": "M",
+   "desc": "epididymitis ตามอายุ: < 35 ปี STD (GC/CT) · MSM enteric · > 35 ปี uropathogen (BPH, instrumentation)",
+   "asked": [
+    119,
+    120
+   ]
+  },
+  "P67": {
+   "pages": [
+    48
+   ],
+   "level": "M",
+   "desc": "epididymitis Dx clinical · US doppler ถ้าสงสัย torsion",
+   "asked": [
+    121,
+    122
+   ]
+  },
+  "P68": {
+   "pages": [
+    48
+   ],
+   "level": "M",
+   "desc": "epididymitis Mx: STD → ceftriaxone + doxycycline 10 วัน · STD + MSM → ceftriaxone + levofloxacin · enteric → levofloxacin 10 วัน",
+   "asked": [
+    123,
+    124
+   ]
+  },
+  "P69": {
+   "pages": [
+    49
+   ],
+   "level": "M",
+   "desc": "genital HSV: dsDNA HSV-2 > HSV-1 · viral shedding anogenital · painful grouped vesicles/ulcers + burning",
+   "asked": [
+    125,
+    126
+   ]
+  },
+  "P70": {
+   "pages": [
+    50
+   ],
+   "level": "M",
+   "desc": "HSV: primary infection epithelium → nerve ending → retrograde axonal transport → sacral ganglion (latent) → reactivation ulcer",
+   "asked": [
+    127,
+    128
+   ]
+  },
+  "P71": {
+   "pages": [
+    51
+   ],
+   "level": "M",
+   "desc": "HSV first episode: acyclovir 400 tid 7–10 วัน (valacyclovir 1 g bid · famciclovir 250 tid)",
+   "asked": [
+    129,
+    130
+   ]
+  },
+  "P72": {
+   "pages": [
+    51
+   ],
+   "level": "m",
+   "desc": "recurrent episode: episodic course สั้นลง (acyclovir 800 bid 5 วัน · valacyclovir 500 bid 3 วัน ฯลฯ)",
+   "asked": [
+    131
+   ]
+  },
+  "P73": {
+   "pages": [
+    51
+   ],
+   "level": "M",
+   "desc": "suppressive เมื่อเป็นบ่อย กินทุกวัน: acyclovir 400 bid · valacyclovir 500 OD (> 10 ครั้ง/ปี ได้ผลน้อย → 1 g OD) · famciclovir 250 bid",
+   "asked": [
+    132,
+    133
+   ]
+  },
+  "P74": {
+   "pages": [
+    52
+   ],
+   "level": "M",
+   "desc": "syphilis: T. pallidum · primary chancre painless clean base clear serum · หายเอง 3–8 wk",
+   "asked": [
+    134,
+    135
+   ]
+  },
+  "P75": {
+   "pages": [
+    52
+   ],
+   "level": "M",
+   "desc": "secondary: bacteremia → maculopapular rash palm & sole + mucous membrane · condyloma lata · LN โต · 10% vasculitis/early neurosyphilis",
+   "asked": [
+    136,
+    137
+   ]
+  },
+  "P76": {
+   "pages": [
+    53
+   ],
+   "level": "M",
+   "desc": "latent: serology +, clinical − · early latent ≤ 1 ปี · late latent ไม่ทราบระยะ (35% → tertiary)",
+   "asked": [
+    138,
+    139
+   ]
+  },
+  "P77": {
+   "pages": [
+    53
+   ],
+   "level": "M",
+   "desc": "tertiary: cardiovascular (large vessels) · gumma · neurosyphilis (GPI · tabes dorsalis)",
+   "asked": [
+    140,
+    141
+   ]
+  },
+  "P78": {
+   "pages": [
+    54
+   ],
+   "level": "M",
+   "desc": "syphilis Dx: เพาะเชื้อไม่ได้ · darkfield จาก exudate · NTT (VDRL, RPR) บวกหลัง chancre 10–15 วัน · TT (FTA-ABS, TP-PA, CLIA, immunoblot, rapid 5–10 นาที)",
+   "asked": [
+    142,
+    143
+   ]
+  },
+  "P79": {
+   "pages": [
+    55
+   ],
+   "level": "M",
+   "desc": "reverse sequence: rapid TT reactive → VDRL reactive → treat · VDRL nonreactive → TT วิธีอื่น reactive: ไม่เคยรักษา = latent → treat · เคยรักษา = no management · nonreactive = low risk",
+   "asked": [
+    144,
+    145
+   ]
+  },
+  "P80": {
+   "pages": [
+    56
+   ],
+   "level": "M",
+   "desc": "รักษา: primary/secondary/early latent BPG 2.4 MU IM ครั้งเดียว · late latent/tertiary สัปดาห์ละครั้ง × 3 · แพ้ penicillin doxy 14 วัน / 28 วัน",
+   "asked": [
+    146,
+    147
+   ]
+  },
+  "P81": {
+   "pages": [
+    56
+   ],
+   "level": "M",
+   "desc": "neurosyphilis: aqueous penicillin 3–4 MU IV q4h (18–24 MU/วัน) 10–14 วัน หรือ procaine + probenecid",
+   "asked": [
+    148,
+    149
+   ]
+  },
+  "P82": {
+   "pages": [
+    57
+   ],
+   "level": "m",
+   "desc": "ติดตาม clinical + serology ที่ 6, 12 เดือน",
+   "asked": [
+    150
+   ]
+  }
+ },
+ "qs": {
+  "1": {
+   "pt": [
+    "P1"
+   ],
+   "pages": [
+    2
+   ],
+   "angle": "นิยาม UTI → inflammatory response ของ urothelium ต่อ bacterial invasion",
+   "tags": [
+    "Urology"
+   ],
+   "trick": false,
+   "short": false,
+   "ans": "D"
+  },
+  "2": {
+   "pt": [
+    "P1"
+   ],
+   "pages": [
+    2
+   ],
+   "angle": "ปัสสาวะมีแบคทีเรียแต่ไม่มีอาการ ไม่มีการอักเสบ → ยังไม่ใช่ UTI ตามนิยาม",
+   "tags": [
+    "Urology"
+   ],
+   "trick": true,
+   "short": false,
+   "ans": "A"
+  },
+  "3": {
+   "pt": [
+    "P2"
+   ],
+   "pages": [
+    3
+   ],
+   "angle": "หญิงสูงอายุไม่มีอาการ urine culture ขึ้น E. coli → bacteriuria แบบ colonization (ASB)",
+   "tags": [
+    "Urology"
+   ],
+   "trick": false,
+   "short": true,
+   "ans": "C"
+  },
+  "4": {
+   "pt": [
+    "P2"
+   ],
+   "pages": [
+    3
+   ],
+   "angle": "bacteriuria เกิดได้ 3 แบบ → colonization · infection · contamination",
+   "tags": [
+    "Urology"
+   ],
+   "trick": false,
+   "short": true,
+   "ans": "B"
+  },
+  "5": {
+   "pt": [
+    "P3"
+   ],
+   "pages": [
+    4
+   ],
+   "angle": "pyuria + culture ลบ ในผู้ป่วยนิ่ว → sterile pyuria จาก stone",
+   "tags": [
+    "Urology"
+   ],
+   "trick": false,
+   "short": false,
+   "ans": "D"
+  },
+  "6": {
+   "pt": [
+    "P3"
+   ],
+   "pages": [
+    4
+   ],
+   "angle": "ผู้ป่วยคาสายสวน มี WBC ในปัสสาวะไม่มีไข้ → foreign body ทำ pyuria ได้",
+   "tags": [
+    "Urology"
+   ],
+   "trick": false,
+   "short": true,
+   "ans": "B"
+  },
+  "7": {
+   "pt": [
+    "P4"
+   ],
+   "pages": [
+    5
+   ],
+   "angle": "หญิงสุขภาพดี ทางเดินปัสสาวะปกติ เป็น cystitis → uncomplicated",
+   "tags": [
+    "Urology"
+   ],
+   "trick": false,
+   "short": false,
+   "ans": "D"
+  },
+  "8": {
+   "pt": [
+    "P4"
+   ],
+   "pages": [
+    5
+   ],
+   "angle": "ความหมายของ complicated → ↑ chance acquiring bacteria + ↓ efficacy of therapy (ไม่ได้แปลว่ารุนแรง)",
+   "tags": [
+    "Urology"
+   ],
+   "trick": true,
+   "short": false,
+   "ans": "E"
+  },
+  "9": {
+   "pt": [
+    "P5"
+   ],
+   "pages": [
+    6
+   ],
+   "angle": "ชาย BPH เป็น UTI → complicated เพราะ anatomical abnormality + male",
+   "tags": [
+    "Urology"
+   ],
+   "trick": false,
+   "short": true,
+   "ans": "C"
+  },
+  "10": {
+   "pt": [
+    "P5"
+   ],
+   "pages": [
+    6
+   ],
+   "angle": "อาการ UTI นานเกิน 7 วันก่อนมา → factor ของ complicated",
+   "tags": [
+    "Urology"
+   ],
+   "trick": false,
+   "short": false,
+   "ans": "A"
+  },
+  "11": {
+   "pt": [
+    "P6"
+   ],
+   "pages": [
+    7
+   ],
+   "angle": "route ที่พบบ่อยสุด → ascending จาก bowel/perineal flora",
+   "tags": [
+    "Urology"
+   ],
+   "trick": false,
+   "short": false,
+   "ans": "A"
+  },
+  "12": {
+   "pt": [
+    "P6"
+   ],
+   "pages": [
+    7
+   ],
+   "angle": "ลำดับ ascending → urethra → bladder → renal pelvis → parenchyma",
+   "tags": [
+    "Urology"
+   ],
+   "trick": false,
+   "short": true,
+   "ans": "B"
+  },
+  "13": {
+   "pt": [
+    "P7"
+   ],
+   "pages": [
+    7
+   ],
+   "angle": "S. aureus ในปัสสาวะร่วม bacteremia → hematogenous route (ไม่ใช่ ascending)",
+   "tags": [
+    "Urology"
+   ],
+   "trick": false,
+   "short": false,
+   "ans": "E"
+  },
+  "14": {
+   "pt": [
+    "P8"
+   ],
+   "pages": [
+    7
+   ],
+   "angle": "ผู้ป่วย severe bowel infection/retroperitoneal abscess แล้วเกิด UTI → lymphatic/direct extension",
+   "tags": [
+    "Urology"
+   ],
+   "trick": false,
+   "short": false,
+   "ans": "E"
+  },
+  "15": {
+   "pt": [
+    "P9"
+   ],
+   "pages": [
+    8
+   ],
+   "angle": "เชื้อก่อ UTI ที่พบบ่อยที่สุด → E. coli",
+   "tags": [
+    "Urology"
+   ],
+   "trick": false,
+   "short": true,
+   "ans": "E"
+  },
+  "16": {
+   "pt": [
+    "P9"
+   ],
+   "pages": [
+    8
+   ],
+   "angle": "uropathogen ส่วนใหญ่เป็นเชื้อกลุ่มใด → facultative anaerobe จาก bowel flora",
+   "tags": [
+    "Urology"
+   ],
+   "trick": false,
+   "short": true,
+   "ans": "E"
+  },
+  "17": {
+   "pt": [
+    "P10"
+   ],
+   "pages": [
+    8
+   ],
+   "angle": "ผู้ป่วย ICU คาสายสวน ไข้ใหม่ → CAUTI ติดเชื้อในโรงพยาบาลที่พบบ่อย",
+   "tags": [
+    "Urology"
+   ],
+   "trick": false,
+   "short": false,
+   "ans": "C"
+  },
+  "18": {
+   "pt": [
+    "P10"
+   ],
+   "pages": [
+    8
+   ],
+   "angle": "ป้องกัน CAUTI ที่ได้ผลที่สุด → ถอดสายสวนเร็ว ไม่ใช่ให้ ATB ป้องกัน",
+   "tags": [
+    "Urology"
+   ],
+   "trick": true,
+   "short": true,
+   "ans": "C"
+  },
+  "19": {
+   "pt": [
+    "P11"
+   ],
+   "pages": [
+    9
+   ],
+   "angle": "ไข้ + flank pain → ตรวจ CVA tenderness เพื่อดูไต",
+   "tags": [
+    "Urology"
+   ],
+   "trick": false,
+   "short": false,
+   "ans": "A"
+  },
+  "20": {
+   "pt": [
+    "P11"
+   ],
+   "pages": [
+    9
+   ],
+   "angle": "ชายไข้ dysuria ปวดฝีเย็บ → DRE ประเมิน prostate (prostatitis)",
+   "tags": [
+    "Urology"
+   ],
+   "trick": false,
+   "short": false,
+   "ans": "B"
+  },
+  "21": {
+   "pt": [
+    "P12"
+   ],
+   "pages": [
+    10
+   ],
+   "angle": "วิธีเก็บปัสสาวะที่แม่นที่สุด → suprapubic aspiration",
+   "tags": [
+    "Urology"
+   ],
+   "trick": false,
+   "short": true,
+   "ans": "A"
+  },
+  "22": {
+   "pt": [
+    "P12"
+   ],
+   "pages": [
+    10
+   ],
+   "angle": "หญิงทั่วไปที่ OPD เก็บปัสสาวะส่ง culture วิธีใด → clean-catch midstream",
+   "tags": [
+    "Urology"
+   ],
+   "trick": false,
+   "short": false,
+   "ans": "D"
+  },
+  "23": {
+   "pt": [
+    "P13"
+   ],
+   "pages": [
+    11
+   ],
+   "angle": "LE บวก nitrite ลบ → มี pyuria แต่ไม่ยืนยันแบคทีเรีย (LE ไม่จำเพาะ)",
+   "tags": [
+    "Urology"
+   ],
+   "trick": false,
+   "short": false,
+   "ans": "D"
+  },
+  "24": {
+   "pt": [
+    "P13"
+   ],
+   "pages": [
+    11
+   ],
+   "angle": "nitrite บวก → specificity สูง บอกแบคทีเรียที่ reduce nitrate",
+   "tags": [
+    "Urology"
+   ],
+   "trick": false,
+   "short": true,
+   "ans": "E"
+  },
+  "25": {
+   "pt": [
+    "P13"
+   ],
+   "pages": [
+    11
+   ],
+   "angle": "nitrite ลบใน Enterococcus/S. saprophyticus → เชื้อไม่ reduce nitrate (sensitivity ต่ำ)",
+   "tags": [
+    "Urology"
+   ],
+   "trick": true,
+   "short": false,
+   "ans": "D"
+  },
+  "26": {
+   "pt": [
+    "P14"
+   ],
+   "pages": [
+    11
+   ],
+   "angle": "หญิงปัสสาวะแสบ dipstick LE ลบ nitrite ลบ → ใช้ rule out UTI",
+   "tags": [
+    "Urology"
+   ],
+   "trick": false,
+   "short": false,
+   "ans": "C"
+  },
+  "27": {
+   "pt": [
+    "P14"
+   ],
+   "pages": [
+    11
+   ],
+   "angle": "dipstick เหมาะใช้ทำอะไร → rule out ไม่ใช่วินิจฉัย",
+   "tags": [
+    "Urology"
+   ],
+   "trick": false,
+   "short": true,
+   "ans": "B"
+  },
+  "28": {
+   "pt": [
+    "P15"
+   ],
+   "pages": [
+    12,
+    13
+   ],
+   "angle": "pyuria 5–10/HPF ไม่มีอาการ → อาจเป็นแค่ inflammation ไม่ใช่ UTI",
+   "tags": [
+    "Urology"
+   ],
+   "trick": false,
+   "short": false,
+   "ans": "E"
+  },
+  "29": {
+   "pt": [
+    "P15"
+   ],
+   "pages": [
+    12,
+    13
+   ],
+   "angle": "วินิจฉัย UTI จาก UA อย่างเดียว → overdiagnosis",
+   "tags": [
+    "Urology"
+   ],
+   "trick": true,
+   "short": false,
+   "ans": "A"
+  },
+  "30": {
+   "pt": [
+    "P16"
+   ],
+   "pages": [
+    13
+   ],
+   "angle": "WBC > 50/HPF + dysuria frequency → เริ่ม antibiotic ได้เลย ไม่ต้องรอ culture",
+   "tags": [
+    "Urology"
+   ],
+   "trick": false,
+   "short": true,
+   "ans": "B"
+  },
+  "31": {
+   "pt": [
+    "P16"
+   ],
+   "pages": [
+    13
+   ],
+   "angle": "ระดับ pyuria ที่ร่วมอาการแล้วเริ่มยาได้ → moderate > 50/HPF",
+   "tags": [
+    "Urology"
+   ],
+   "trick": false,
+   "short": true,
+   "ans": "E"
+  },
+  "32": {
+   "pt": [
+    "P17"
+   ],
+   "pages": [
+    13
+   ],
+   "angle": "ไม่มี pyuria แต่ culture หลายเชื้อ → เก็บซ้ำด้วยสายสวน (contamination)",
+   "tags": [
+    "Urology"
+   ],
+   "trick": false,
+   "short": false,
+   "ans": "D"
+  },
+  "33": {
+   "pt": [
+    "P18"
+   ],
+   "pages": [
+    14
+   ],
+   "angle": "หญิง dysuria culture 10² CFU/mL → ถือว่ามีนัยสำคัญได้",
+   "tags": [
+    "Urology"
+   ],
+   "trick": false,
+   "short": true,
+   "ans": "B"
+  },
+  "34": {
+   "pt": [
+    "P18"
+   ],
+   "pages": [
+    14
+   ],
+   "angle": "เกณฑ์ทั่วไป 10⁵ แต่ในผู้มีอาการใช้ 10² → ไม่ควรตัดว่าไม่ใช่ UTI",
+   "tags": [
+    "Urology"
+   ],
+   "trick": true,
+   "short": false,
+   "ans": "C"
+  },
+  "35": {
+   "pt": [
+    "P19"
+   ],
+   "pages": [
+    14
+   ],
+   "angle": "urethritis อาการชัด culture ปกติลบ → atypical Ureaplasma/Mycoplasma",
+   "tags": [
+    "Urology"
+   ],
+   "trick": false,
+   "short": false,
+   "ans": "E"
+  },
+  "36": {
+   "pt": [
+    "P20"
+   ],
+   "pages": [
+    15
+   ],
+   "angle": "APN ไข้ไม่ลงหลัง ATB เหมาะสม 72 ชม. → ทำ imaging",
+   "tags": [
+    "Urology"
+   ],
+   "trick": false,
+   "short": true,
+   "ans": "E"
+  },
+  "37": {
+   "pt": [
+    "P20"
+   ],
+   "pages": [
+    15
+   ],
+   "angle": "หญิงสาว cystitis ครั้งแรกไม่ต้อง imaging · ข้อบ่งชี้คือ complicated/ไม่ตอบสนอง",
+   "tags": [
+    "Urology"
+   ],
+   "trick": false,
+   "short": true,
+   "ans": "E"
+  },
+  "38": {
+   "pt": [
+    "P21"
+   ],
+   "pages": [
+    16
+   ],
+   "angle": "หญิงตั้งครรภ์ APN สงสัยอุดตัน → US (ไม่มีรังสี)",
+   "tags": [
+    "Urology"
+   ],
+   "trick": false,
+   "short": false,
+   "ans": "E"
+  },
+  "39": {
+   "pt": [
+    "P21"
+   ],
+   "pages": [
+    16
+   ],
+   "angle": "US ปกติไม่ตัด renal abscess เล็ก/APN → sensitivity จำกัด ต้อง CT",
+   "tags": [
+    "Urology"
+   ],
+   "trick": true,
+   "short": true,
+   "ans": "A"
+  },
+  "40": {
+   "pt": [
+    "P22"
+   ],
+   "pages": [
+    17
+   ],
+   "angle": "ประเมินการลามของการอักเสบรอบไต → CT",
+   "tags": [
+    "Urology"
+   ],
+   "trick": false,
+   "short": false,
+   "ans": "B"
+  },
+  "41": {
+   "pt": [
+    "P22"
+   ],
+   "pages": [
+    17
+   ],
+   "angle": "imaging ที่ให้รายละเอียดกายวิภาคดีสุด → CT/MRI",
+   "tags": [
+    "Urology"
+   ],
+   "trick": false,
+   "short": true,
+   "ans": "A"
+  },
+  "42": {
+   "pt": [
+    "P23"
+   ],
+   "pages": [
+    18
+   ],
+   "angle": "เด็กหญิง febrile UTI ซ้ำ → VCUG หา VUR",
+   "tags": [
+    "Urology"
+   ],
+   "trick": false,
+   "short": true,
+   "ans": "E"
+  },
+  "43": {
+   "pt": [
+    "P23"
+   ],
+   "pages": [
+    18
+   ],
+   "angle": "VCUG ย่อมาจากและใช้ดู → voiding cystourethrogram ดู reflux",
+   "tags": [
+    "Urology"
+   ],
+   "trick": false,
+   "short": true,
+   "ans": "B"
+  },
+  "44": {
+   "pt": [
+    "P24"
+   ],
+   "pages": [
+    20
+   ],
+   "angle": "หญิงอายุ 22 ปี cystitis หลังมีเพศสัมพันธ์ → sexual intercourse เป็น risk factor",
+   "tags": [
+    "Urology"
+   ],
+   "trick": false,
+   "short": false,
+   "ans": "D"
+  },
+  "45": {
+   "pt": [
+    "P24"
+   ],
+   "pages": [
+    20
+   ],
+   "angle": "การคุมกำเนิดที่เพิ่ม cystitis → spermicide",
+   "tags": [
+    "Urology"
+   ],
+   "trick": false,
+   "short": true,
+   "ans": "A"
+  },
+  "46": {
+   "pt": [
+    "P25"
+   ],
+   "pages": [
+    21
+   ],
+   "angle": "อาการเด่นของ cystitis → dysuria frequency urgency suprapubic pain ไม่มีไข้",
+   "tags": [
+    "Urology"
+   ],
+   "trick": false,
+   "short": false,
+   "ans": "B"
+  },
+  "47": {
+   "pt": [
+    "P25"
+   ],
+   "pages": [
+    21
+   ],
+   "angle": "cystitis มีปัสสาวะปนเลือดได้ (painful hematuria) ไม่ต้องสงสัยมะเร็งก่อน",
+   "tags": [
+    "Urology"
+   ],
+   "trick": true,
+   "short": false,
+   "ans": "C"
+  },
+  "48": {
+   "pt": [
+    "P26"
+   ],
+   "pages": [
+    21
+   ],
+   "angle": "ยา first-line uncomplicated cystitis single dose → fosfomycin 3 g",
+   "tags": [
+    "Urology"
+   ],
+   "trick": false,
+   "short": true,
+   "ans": "E"
+  },
+  "49": {
+   "pt": [
+    "P26"
+   ],
+   "pages": [
+    21
+   ],
+   "angle": "TMP-SMX ในไทย → ดื้อสูง ใช้เมื่อ resistance < 20% · ขนาดจริง 160/800 (สไลด์พิมพ์ 160/300)",
+   "tags": [
+    "Urology"
+   ],
+   "trick": true,
+   "short": false,
+   "ans": "E"
+  },
+  "50": {
+   "pt": [
+    "P27"
+   ],
+   "pages": [
+    21
+   ],
+   "angle": "cystitis หลังรักษาดีขึ้น → ไม่ต้องตรวจปัสสาวะซ้ำ แต่กินยาจนครบ",
+   "tags": [
+    "Urology"
+   ],
+   "trick": false,
+   "short": false,
+   "ans": "D"
+  },
+  "51": {
+   "pt": [
+    "P28"
+   ],
+   "pages": [
+    22
+   ],
+   "angle": "หญิงสูงอายุ DM คุมไม่ดี CT เห็นแก๊สในผนังกระเพาะปัสสาวะ → emphysematous cystitis",
+   "tags": [
+    "Urology"
+   ],
+   "trick": false,
+   "short": true,
+   "ans": "A"
+  },
+  "52": {
+   "pt": [
+    "P28"
+   ],
+   "pages": [
+    22
+   ],
+   "angle": "pathognomonic ของ emphysematous cystitis → gas in bladder wall",
+   "tags": [
+    "Urology"
+   ],
+   "trick": false,
+   "short": true,
+   "ans": "D"
+  },
+  "53": {
+   "pt": [
+    "P29"
+   ],
+   "pages": [
+    23
+   ],
+   "angle": "EC ปวดท้องเป็นอาการที่พบบ่อยสุด 80% · บางรายไม่มีอาการจาก DM neuropathy",
+   "tags": [
+    "Urology"
+   ],
+   "trick": false,
+   "short": false,
+   "ans": "B"
+  },
+  "54": {
+   "pt": [
+    "P30"
+   ],
+   "pages": [
+    23
+   ],
+   "angle": "plain film เห็นแก๊สเป็นวงรอบกระเพาะปัสสาวะ → beaded necklace",
+   "tags": [
+    "Urology"
+   ],
+   "trick": false,
+   "short": true,
+   "ans": "E"
+  },
+  "55": {
+   "pt": [
+    "P30"
+   ],
+   "pages": [
+    23
+   ],
+   "angle": "CT เห็น air pocket กระจายทั่วผนัง bladder → emphysematous cystitis",
+   "tags": [
+    "Urology"
+   ],
+   "trick": false,
+   "short": false,
+   "ans": "C"
+  },
+  "56": {
+   "pt": [
+    "P31"
+   ],
+   "pages": [
+    24
+   ],
+   "angle": "การรักษา EC ส่วนใหญ่ → ATB + Foley drainage + คุมน้ำตาล",
+   "tags": [
+    "Urology"
+   ],
+   "trick": false,
+   "short": false,
+   "ans": "E"
+  },
+  "57": {
+   "pt": [
+    "P31"
+   ],
+   "pages": [
+    24
+   ],
+   "angle": "EC รุนแรงผนังเน่า → debridement/partial cystectomy",
+   "tags": [
+    "Urology"
+   ],
+   "trick": false,
+   "short": true,
+   "ans": "B"
+  },
+  "58": {
+   "pt": [
+    "P32"
+   ],
+   "pages": [
+    26
+   ],
+   "angle": "triad ของ APN → fever with chills + unilateral flank pain + CVA tenderness",
+   "tags": [
+    "Urology"
+   ],
+   "trick": false,
+   "short": false,
+   "ans": "A"
+  },
+  "59": {
+   "pt": [
+    "P32"
+   ],
+   "pages": [
+    26
+   ],
+   "angle": "APN วินิจฉัยหลักจาก → clinical",
+   "tags": [
+    "Urology"
+   ],
+   "trick": false,
+   "short": true,
+   "ans": "C"
+  },
+  "60": {
+   "pt": [
+    "P33"
+   ],
+   "pages": [
+    27
+   ],
+   "angle": "เชื้อใน urine culture ของ APN 80% → E. coli",
+   "tags": [
+    "Urology"
+   ],
+   "trick": false,
+   "short": true,
+   "ans": "A"
+  },
+  "61": {
+   "pt": [
+    "P33"
+   ],
+   "pages": [
+    27
+   ],
+   "angle": "hemoculture ใน APN บวกราว → 25%",
+   "tags": [
+    "Urology"
+   ],
+   "trick": false,
+   "short": false,
+   "ans": "B"
+  },
+  "62": {
+   "pt": [
+    "P34"
+   ],
+   "pages": [
+    27
+   ],
+   "angle": "CT ใน APN เห็น → focal swelling + ↓ enhancement (wedge)",
+   "tags": [
+    "Urology"
+   ],
+   "trick": false,
+   "short": false,
+   "ans": "E"
+  },
+  "63": {
+   "pt": [
+    "P35"
+   ],
+   "pages": [
+    28
+   ],
+   "angle": "หญิง APN uncomplicated กินได้ ไม่ sepsis → OPD oral ciprofloxacin 7 วัน + นัด F/U",
+   "tags": [
+    "Urology"
+   ],
+   "trick": false,
+   "short": true,
+   "ans": "D"
+  },
+  "64": {
+   "pt": [
+    "P35"
+   ],
+   "pages": [
+    28
+   ],
+   "angle": "APN ชายเบาหวาน = complicated → admit IV ไม่ใช่ OPD",
+   "tags": [
+    "Urology"
+   ],
+   "trick": true,
+   "short": false,
+   "ans": "A"
+  },
+  "65": {
+   "pt": [
+    "P36"
+   ],
+   "pages": [
+    28
+   ],
+   "angle": "APN ไม่ดีขึ้นใน 72 ชม. → imaging + repeat septic work up",
+   "tags": [
+    "Urology"
+   ],
+   "trick": false,
+   "short": false,
+   "ans": "B"
+  },
+  "66": {
+   "pt": [
+    "P36"
+   ],
+   "pages": [
+    28
+   ],
+   "angle": "APN + E. coli bacteremia ดีขึ้นเร็ว → IDSA 2025 รวม 7 วันพอ (สไลด์ 10–14)",
+   "tags": [
+    "Urology"
+   ],
+   "trick": true,
+   "short": true,
+   "ans": "D"
+  },
+  "67": {
+   "pt": [
+    "P37"
+   ],
+   "pages": [
+    29
+   ],
+   "angle": "EPN มักเกิดในผู้ป่วย → DM (กลไก E. coli หมัก glucose เป็น CO2)",
+   "tags": [
+    "Urology"
+   ],
+   "trick": false,
+   "short": false,
+   "ans": "C"
+  },
+  "68": {
+   "pt": [
+    "P37"
+   ],
+   "pages": [
+    29
+   ],
+   "angle": "EPN จัดเป็น → emergency mortality สูง",
+   "tags": [
+    "Urology"
+   ],
+   "trick": false,
+   "short": true,
+   "ans": "C"
+  },
+  "69": {
+   "pt": [
+    "P38"
+   ],
+   "pages": [
+    30
+   ],
+   "angle": "แก๊สอยู่เฉพาะใน collecting system ไม่มีในเนื้อไต → emphysematous pyelitis รุนแรงน้อยกว่า",
+   "tags": [
+    "Urology"
+   ],
+   "trick": false,
+   "short": true,
+   "ans": "B"
+  },
+  "70": {
+   "pt": [
+    "P38"
+   ],
+   "pages": [
+    30
+   ],
+   "angle": "plain film เห็นแก๊สเป็นจุดด่างในเงาไต + จันทร์เสี้ยวรอบไต → EPN",
+   "tags": [
+    "Urology"
+   ],
+   "trick": false,
+   "short": false,
+   "ans": "D"
+  },
+  "71": {
+   "pt": [
+    "P39"
+   ],
+   "pages": [
+    31
+   ],
+   "angle": "investigation ยืนยัน EPN และดูการลาม → CT",
+   "tags": [
+    "Urology"
+   ],
+   "trick": false,
+   "short": false,
+   "ans": "B"
+  },
+  "72": {
+   "pt": [
+    "P39"
+   ],
+   "pages": [
+    31
+   ],
+   "angle": "EPN ทำลายไตกว้าง ช็อกแม้ drain → nephrectomy",
+   "tags": [
+    "Urology"
+   ],
+   "trick": false,
+   "short": true,
+   "ans": "B"
+  },
+  "73": {
+   "pt": [
+    "P40"
+   ],
+   "pages": [
+    32
+   ],
+   "angle": "hydronephrosis ติดเชื้อ เนื้อไตบางถูกทำลาย ไตแทบไม่ทำงาน → pyonephrosis",
+   "tags": [
+    "Urology"
+   ],
+   "trick": false,
+   "short": false,
+   "ans": "E"
+  },
+  "74": {
+   "pt": [
+    "P40"
+   ],
+   "pages": [
+    32
+   ],
+   "angle": "ต่างระหว่าง infected hydronephrosis กับ pyonephrosis → parenchymal destruction",
+   "tags": [
+    "Urology"
+   ],
+   "trick": false,
+   "short": true,
+   "ans": "B"
+  },
+  "75": {
+   "pt": [
+    "P41"
+   ],
+   "pages": [
+    32,
+    33
+   ],
+   "angle": "นิ่วอุด ureter + ไข้ ช็อก → IV ATB + DJ stent หรือ PCN ด่วน",
+   "tags": [
+    "Urology"
+   ],
+   "trick": false,
+   "short": true,
+   "ans": "C"
+  },
+  "76": {
+   "pt": [
+    "P41"
+   ],
+   "pages": [
+    32,
+    33
+   ],
+   "angle": "infected obstructed kidney → ไม่ทำ URS เอานิ่วทันที แค่ระบายก่อน",
+   "tags": [
+    "Urology"
+   ],
+   "trick": true,
+   "short": false,
+   "ans": "E"
+  },
+  "77": {
+   "pt": [
+    "P42"
+   ],
+   "pages": [
+    33
+   ],
+   "angle": "สายที่ปลายม้วนเป็น J ใน renal pelvis และ bladder → DJ stent",
+   "tags": [
+    "Urology"
+   ],
+   "trick": false,
+   "short": false,
+   "ans": "C"
+  },
+  "78": {
+   "pt": [
+    "P43"
+   ],
+   "pages": [
+    34
+   ],
+   "angle": "ไข้หนาวสั่น ปวดเอว มีฝีผิวหนัง/UTI 2–4 สัปดาห์ก่อน → renal abscess",
+   "tags": [
+    "Urology"
+   ],
+   "trick": false,
+   "short": true,
+   "ans": "A"
+  },
+  "79": {
+   "pt": [
+    "P43"
+   ],
+   "pages": [
+    34
+   ],
+   "angle": "renal abscess ผลเพาะเชื้อปัสสาวะบวกเพียง → ~15%",
+   "tags": [
+    "Urology"
+   ],
+   "trick": false,
+   "short": true,
+   "ans": "A"
+  },
+  "80": {
+   "pt": [
+    "P44"
+   ],
+   "pages": [
+    35
+   ],
+   "angle": "investigation of choice ของ renal abscess → CT",
+   "tags": [
+    "Urology"
+   ],
+   "trick": false,
+   "short": false,
+   "ans": "C"
+  },
+  "81": {
+   "pt": [
+    "P44"
+   ],
+   "pages": [
+    35
+   ],
+   "angle": "imaging แรกที่เร็วและถูกสำหรับ renal abscess → US",
+   "tags": [
+    "Urology"
+   ],
+   "trick": false,
+   "short": true,
+   "ans": "C"
+  },
+  "82": {
+   "pt": [
+    "P45"
+   ],
+   "pages": [
+    35
+   ],
+   "angle": "renal abscess 6 cm → percutaneous drainage",
+   "tags": [
+    "Urology"
+   ],
+   "trick": false,
+   "short": false,
+   "ans": "D"
+  },
+  "83": {
+   "pt": [
+    "P45"
+   ],
+   "pages": [
+    35
+   ],
+   "angle": "abscess 4 cm ในผู้ป่วยกดภูมิ/ไม่ตอบสนอง ATB → PCD แม้ขนาด < 5 cm",
+   "tags": [
+    "Urology"
+   ],
+   "trick": true,
+   "short": false,
+   "ans": "A"
+  },
+  "84": {
+   "pt": [
+    "P46"
+   ],
+   "pages": [
+    36
+   ],
+   "angle": "หนองทะลุ capsule แต่อยู่ใน Gerota → perinephric abscess",
+   "tags": [
+    "Urology"
+   ],
+   "trick": false,
+   "short": true,
+   "ans": "D"
+  },
+  "85": {
+   "pt": [
+    "P46"
+   ],
+   "pages": [
+    36
+   ],
+   "angle": "หนองเลย Gerota fascia → pararenal abscess",
+   "tags": [
+    "Urology"
+   ],
+   "trick": false,
+   "short": true,
+   "ans": "B"
+  },
+  "86": {
+   "pt": [
+    "P47"
+   ],
+   "pages": [
+    36
+   ],
+   "angle": "APN ได้ ATB แล้วไข้ยังไม่ลง > 4 วัน → สงสัย perinephric abscess",
+   "tags": [
+    "Urology"
+   ],
+   "trick": false,
+   "short": false,
+   "ans": "D"
+  },
+  "87": {
+   "pt": [
+    "P47"
+   ],
+   "pages": [
+    36
+   ],
+   "angle": "perinephric abscess ขนาดใหญ่ → drainage",
+   "tags": [
+    "Urology"
+   ],
+   "trick": false,
+   "short": true,
+   "ans": "D"
+  },
+  "88": {
+   "pt": [
+    "P48"
+   ],
+   "pages": [
+    37
+   ],
+   "angle": "ไตโตข้างเดียว ไม่ทำงาน + staghorn + CT bear paw → XGP",
+   "tags": [
+    "Urology"
+   ],
+   "trick": false,
+   "short": false,
+   "ans": "B"
+  },
+  "89": {
+   "pt": [
+    "P48"
+   ],
+   "pages": [
+    37
+   ],
+   "angle": "investigation หลักของ XGP → CT",
+   "tags": [
+    "Urology"
+   ],
+   "trick": false,
+   "short": true,
+   "ans": "C"
+  },
+  "90": {
+   "pt": [
+    "P49"
+   ],
+   "pages": [
+    37
+   ],
+   "angle": "XGP อาการ → ก้อนที่เอว ไข้ มักรุนแรงถึง septic shock",
+   "tags": [
+    "Urology"
+   ],
+   "trick": false,
+   "short": true,
+   "ans": "C"
+  },
+  "91": {
+   "pt": [
+    "P50"
+   ],
+   "pages": [
+    38
+   ],
+   "angle": "XGP แยกมะเร็งไตไม่ได้ → nephrectomy",
+   "tags": [
+    "Urology"
+   ],
+   "trick": false,
+   "short": false,
+   "ans": "D"
+  },
+  "92": {
+   "pt": [
+    "P50"
+   ],
+   "pages": [
+    38
+   ],
+   "angle": "XGP นิ่วเขากวาง → ไม่ใช่ PCNL เอานิ่วแล้วจบ ไตไม่ทำงาน → nephrectomy",
+   "tags": [
+    "Urology"
+   ],
+   "trick": true,
+   "short": false,
+   "ans": "E"
+  },
+  "93": {
+   "pt": [
+    "P51"
+   ],
+   "pages": [
+    39
+   ],
+   "angle": "ชาย DM ถุงอัณฑะบวมแดงดำ crepitus ไข้ → Fournier gangrene",
+   "tags": [
+    "Urology"
+   ],
+   "trick": false,
+   "short": true,
+   "ans": "C"
+  },
+  "94": {
+   "pt": [
+    "P51"
+   ],
+   "pages": [
+    39
+   ],
+   "angle": "Fournier gangrene คือ → necrotizing fasciitis ของ genitalia/perineum",
+   "tags": [
+    "Urology"
+   ],
+   "trick": false,
+   "short": true,
+   "ans": "A"
+  },
+  "95": {
+   "pt": [
+    "P52"
+   ],
+   "pages": [
+    39
+   ],
+   "angle": "predisposing ของ Fournier ที่สำคัญที่สุด → DM",
+   "tags": [
+    "Urology"
+   ],
+   "trick": false,
+   "short": false,
+   "ans": "C"
+  },
+  "96": {
+   "pt": [
+    "P53"
+   ],
+   "pages": [
+    39
+   ],
+   "angle": "Fournier ลามขึ้นผนังหน้าท้องผ่าน fascia ใด → Colles → Scarpa",
+   "tags": [
+    "Urology"
+   ],
+   "trick": false,
+   "short": true,
+   "ans": "B"
+  },
+  "97": {
+   "pt": [
+    "P54"
+   ],
+   "pages": [
+    40
+   ],
+   "angle": "ปวดมากเกินผิวหนังที่เห็น + crepitus → necrotizing ไม่ใช่ cellulitis ธรรมดา",
+   "tags": [
+    "Urology"
+   ],
+   "trick": false,
+   "short": false,
+   "ans": "D"
+  },
+  "98": {
+   "pt": [
+    "P54"
+   ],
+   "pages": [
+    40
+   ],
+   "angle": "Fournier ระยะแรกดูคล้าย cellulitis → อย่ารอ ATB ตอบสนอง",
+   "tags": [
+    "Urology"
+   ],
+   "trick": true,
+   "short": false,
+   "ans": "B"
+  },
+  "99": {
+   "pt": [
+    "P55"
+   ],
+   "pages": [
+    40
+   ],
+   "angle": "การรักษาหลัก Fournier → immediate radical debridement",
+   "tags": [
+    "Urology"
+   ],
+   "trick": false,
+   "short": true,
+   "ans": "C"
+  },
+  "100": {
+   "pt": [
+    "P55"
+   ],
+   "pages": [
+    40
+   ],
+   "angle": "หลัง debridement ครั้งแรก → second look ใน 24–48 ชม.",
+   "tags": [
+    "Urology"
+   ],
+   "trick": false,
+   "short": false,
+   "ans": "E"
+  },
+  "101": {
+   "pt": [
+    "P56"
+   ],
+   "pages": [
+    40
+   ],
+   "angle": "ทำไมอัณฑะมักรอดใน Fournier → testicular a. จาก aorta",
+   "tags": [
+    "Urology"
+   ],
+   "trick": false,
+   "short": true,
+   "ans": "E"
+  },
+  "102": {
+   "pt": [
+    "P57"
+   ],
+   "pages": [
+    41
+   ],
+   "angle": "หญิงตั้งครรภ์ 14 wk ไม่มีอาการ urine culture 10⁵ E. coli → รักษา",
+   "tags": [
+    "Urology"
+   ],
+   "trick": false,
+   "short": true,
+   "ans": "E"
+  },
+  "103": {
+   "pt": [
+    "P57"
+   ],
+   "pages": [
+    41
+   ],
+   "angle": "ไม่รักษา ASB ในครรภ์ → APN 25–35% · preterm/LBW",
+   "tags": [
+    "Urology"
+   ],
+   "trick": false,
+   "short": false,
+   "ans": "D"
+  },
+  "104": {
+   "pt": [
+    "P58"
+   ],
+   "pages": [
+    41
+   ],
+   "angle": "ยารักษา ASB ในครรภ์ → aminopenicillin/cephalosporin 3–7 วัน (ไม่ใช่ FQ)",
+   "tags": [
+    "Urology"
+   ],
+   "trick": false,
+   "short": false,
+   "ans": "B"
+  },
+  "105": {
+   "pt": [
+    "P59"
+   ],
+   "pages": [
+    43
+   ],
+   "angle": "ชายหนองไหลจาก urethra Gram stain GN intracellular diplococci → N. gonorrhoeae",
+   "tags": [
+    "Urology"
+   ],
+   "trick": false,
+   "short": true,
+   "ans": "D"
+  },
+  "106": {
+   "pt": [
+    "P59"
+   ],
+   "pages": [
+    43
+   ],
+   "angle": "หญิงติด gonorrhea มักไม่มีอาการ → เสี่ยง PID, infertility",
+   "tags": [
+    "Urology"
+   ],
+   "trick": false,
+   "short": false,
+   "ans": "D"
+  },
+  "107": {
+   "pt": [
+    "P60"
+   ],
+   "pages": [
+    44
+   ],
+   "angle": "การตรวจ GU ที่ sensitivity สูงสุด → NAAT (first-catch urine)",
+   "tags": [
+    "Urology"
+   ],
+   "trick": false,
+   "short": false,
+   "ans": "C"
+  },
+  "108": {
+   "pt": [
+    "P60"
+   ],
+   "pages": [
+    44
+   ],
+   "angle": "Gram stain urethral discharge ในชาย GU เห็น → GN intracellular diplococci",
+   "tags": [
+    "Urology"
+   ],
+   "trick": false,
+   "short": true,
+   "ans": "A"
+  },
+  "109": {
+   "pt": [
+    "P61"
+   ],
+   "pages": [
+    45
+   ],
+   "angle": "การรักษา GU → ceftriaxone 500 mg IM single dose",
+   "tags": [
+    "Urology"
+   ],
+   "trick": false,
+   "short": false,
+   "ans": "A"
+  },
+  "110": {
+   "pt": [
+    "P61"
+   ],
+   "pages": [
+    45
+   ],
+   "angle": "GU ต้องรักษา chlamydia ร่วม → CDC 2021 doxycycline 7 วัน (สไลด์ azithro)",
+   "tags": [
+    "Urology"
+   ],
+   "trick": true,
+   "short": false,
+   "ans": "C"
+  },
+  "111": {
+   "pt": [
+    "P62"
+   ],
+   "pages": [
+    45
+   ],
+   "angle": "หลังรักษา GU งดมีเพศสัมพันธ์ → 7 วันและจนคู่ได้รับการรักษา",
+   "tags": [
+    "Urology"
+   ],
+   "trick": false,
+   "short": true,
+   "ans": "B"
+  },
+  "112": {
+   "pt": [
+    "P62"
+   ],
+   "pages": [
+    45
+   ],
+   "angle": "คู่นอนย้อนหลังกี่วันที่ต้องประเมิน → 60 วัน",
+   "tags": [
+    "Urology"
+   ],
+   "trick": false,
+   "short": false,
+   "ans": "C"
+  },
+  "113": {
+   "pt": [
+    "P63"
+   ],
+   "pages": [
+    46
+   ],
+   "angle": "สาเหตุ NGU ที่พบบ่อยที่สุด → C. trachomatis",
+   "tags": [
+    "Urology"
+   ],
+   "trick": false,
+   "short": false,
+   "ans": "A"
+  },
+  "114": {
+   "pt": [
+    "P63"
+   ],
+   "pages": [
+    46
+   ],
+   "angle": "chlamydia urethritis รักษา → doxycycline 100 bid 7 วัน (หรือ azithro 1 g)",
+   "tags": [
+    "Urology"
+   ],
+   "trick": false,
+   "short": true,
+   "ans": "E"
+  },
+  "115": {
+   "pt": [
+    "P64"
+   ],
+   "pages": [
+    46
+   ],
+   "angle": "ทำไม Gram stain M. genitalium ไม่เห็น → no cell wall",
+   "tags": [
+    "Urology"
+   ],
+   "trick": false,
+   "short": false,
+   "ans": "E"
+  },
+  "116": {
+   "pt": [
+    "P64"
+   ],
+   "pages": [
+    46
+   ],
+   "angle": "M. genitalium วินิจฉัยด้วย → NAAT เท่านั้น ไม่ใช่ culture",
+   "tags": [
+    "Urology"
+   ],
+   "trick": true,
+   "short": false,
+   "ans": "D"
+  },
+  "117": {
+   "pt": [
+    "P65"
+   ],
+   "pages": [
+    47
+   ],
+   "angle": "ชายปวดบวม epididymis 2 สัปดาห์ ลามอัณฑะ → epididymo-orchitis",
+   "tags": [
+    "Urology"
+   ],
+   "trick": false,
+   "short": true,
+   "ans": "C"
+  },
+  "118": {
+   "pt": [
+    "P65"
+   ],
+   "pages": [
+    47
+   ],
+   "angle": "เด็กชายอัณฑะอักเสบ 2 ข้าง หลังต่อมน้ำลายโต → mumps orchitis",
+   "tags": [
+    "Urology"
+   ],
+   "trick": false,
+   "short": false,
+   "ans": "C"
+  },
+  "119": {
+   "pt": [
+    "P66"
+   ],
+   "pages": [
+    47
+   ],
+   "angle": "ชาย 25 ปี epididymitis → C. trachomatis/N. gonorrhoeae",
+   "tags": [
+    "Urology"
+   ],
+   "trick": false,
+   "short": false,
+   "ans": "E"
+  },
+  "120": {
+   "pt": [
+    "P66"
+   ],
+   "pages": [
+    47
+   ],
+   "angle": "ชาย 68 ปี BPH epididymitis หลังใส่สายสวน → E. coli uropathogen ไม่ใช่ STD",
+   "tags": [
+    "Urology"
+   ],
+   "trick": true,
+   "short": true,
+   "ans": "B"
+  },
+  "121": {
+   "pt": [
+    "P67"
+   ],
+   "pages": [
+    48
+   ],
+   "angle": "อัณฑะปวดเฉียบพลัน แยก torsion ไม่ได้ → Doppler US (หรือผ่าตัดสำรวจ)",
+   "tags": [
+    "Urology"
+   ],
+   "trick": false,
+   "short": false,
+   "ans": "B"
+  },
+  "122": {
+   "pt": [
+    "P67"
+   ],
+   "pages": [
+    48
+   ],
+   "angle": "epididymitis วินิจฉัยหลักจาก → clinical",
+   "tags": [
+    "Urology"
+   ],
+   "trick": false,
+   "short": true,
+   "ans": "B"
+  },
+  "123": {
+   "pt": [
+    "P68"
+   ],
+   "pages": [
+    48
+   ],
+   "angle": "epididymitis ชาย 22 ปี STD → ceftriaxone + doxycycline 10 วัน",
+   "tags": [
+    "Urology"
+   ],
+   "trick": false,
+   "short": true,
+   "ans": "A"
+  },
+  "124": {
+   "pt": [
+    "P68"
+   ],
+   "pages": [
+    48
+   ],
+   "angle": "epididymitis ชาย 70 ปี enteric → levofloxacin 10 วัน",
+   "tags": [
+    "Urology"
+   ],
+   "trick": false,
+   "short": false,
+   "ans": "C"
+  },
+  "125": {
+   "pt": [
+    "P69"
+   ],
+   "pages": [
+    49
+   ],
+   "angle": "ตุ่มน้ำเป็นกลุ่มเจ็บแสบที่องคชาต → genital HSV",
+   "tags": [
+    "Urology"
+   ],
+   "trick": false,
+   "short": false,
+   "ans": "B"
+  },
+  "126": {
+   "pt": [
+    "P69"
+   ],
+   "pages": [
+    49
+   ],
+   "angle": "genital herpes ส่วนใหญ่เกิดจาก → HSV-2",
+   "tags": [
+    "Urology"
+   ],
+   "trick": false,
+   "short": true,
+   "ans": "A"
+  },
+  "127": {
+   "pt": [
+    "P70"
+   ],
+   "pages": [
+    50
+   ],
+   "angle": "HSV แฝงตัวที่ใด → sacral (dorsal root) ganglion",
+   "tags": [
+    "Urology"
+   ],
+   "trick": false,
+   "short": false,
+   "ans": "D"
+  },
+  "128": {
+   "pt": [
+    "P70"
+   ],
+   "pages": [
+    50
+   ],
+   "angle": "แผลกลับเป็นซ้ำตำแหน่งเดิม → reactivation จาก latency ไม่ใช่ติดใหม่",
+   "tags": [
+    "Urology"
+   ],
+   "trick": true,
+   "short": false,
+   "ans": "D"
+  },
+  "129": {
+   "pt": [
+    "P71"
+   ],
+   "pages": [
+    51
+   ],
+   "angle": "genital HSV ครั้งแรก → acyclovir 400 mg tid 7–10 วัน",
+   "tags": [
+    "Urology"
+   ],
+   "trick": false,
+   "short": true,
+   "ans": "A"
+  },
+  "130": {
+   "pt": [
+    "P71"
+   ],
+   "pages": [
+    51
+   ],
+   "angle": "valacyclovir สำหรับ genital HSV ครั้งแรก → 1 g bid 7–10 วัน",
+   "tags": [
+    "Urology"
+   ],
+   "trick": false,
+   "short": false,
+   "ans": "A"
+  },
+  "131": {
+   "pt": [
+    "P72"
+   ],
+   "pages": [
+    51
+   ],
+   "angle": "HSV recurrent episodic → course สั้น เริ่มเร็ว",
+   "tags": [
+    "Urology"
+   ],
+   "trick": false,
+   "short": false,
+   "ans": "D"
+  },
+  "132": {
+   "pt": [
+    "P73"
+   ],
+   "pages": [
+    51
+   ],
+   "angle": "HSV เป็นซ้ำ 8 ครั้ง/ปี → suppressive therapy daily",
+   "tags": [
+    "Urology"
+   ],
+   "trick": false,
+   "short": true,
+   "ans": "C"
+  },
+  "133": {
+   "pt": [
+    "P73"
+   ],
+   "pages": [
+    51
+   ],
+   "angle": "เป็นซ้ำ > 10 ครั้ง/ปี valacyclovir 500 OD ได้ผลน้อย → 1 g OD",
+   "tags": [
+    "Urology"
+   ],
+   "trick": true,
+   "short": false,
+   "ans": "A"
+  },
+  "134": {
+   "pt": [
+    "P74"
+   ],
+   "pages": [
+    52
+   ],
+   "angle": "แผลไม่เจ็บ ขอบแข็ง พื้นสะอาด ที่องคชาต → primary syphilis chancre",
+   "tags": [
+    "Urology"
+   ],
+   "trick": false,
+   "short": false,
+   "ans": "E"
+  },
+  "135": {
+   "pt": [
+    "P74"
+   ],
+   "pages": [
+    52
+   ],
+   "angle": "chancre ไม่รักษาจะหายเองใน → 3–8 สัปดาห์",
+   "tags": [
+    "Urology"
+   ],
+   "trick": false,
+   "short": true,
+   "ans": "A"
+  },
+  "136": {
+   "pt": [
+    "P75"
+   ],
+   "pages": [
+    52
+   ],
+   "angle": "ผื่น maculopapular ฝ่ามือฝ่าเท้า + condyloma lata → secondary syphilis",
+   "tags": [
+    "Urology"
+   ],
+   "trick": false,
+   "short": false,
+   "ans": "E"
+  },
+  "137": {
+   "pt": [
+    "P75"
+   ],
+   "pages": [
+    52
+   ],
+   "angle": "condyloma lata vs condyloma acuminata → syphilis vs HPV",
+   "tags": [
+    "Urology"
+   ],
+   "trick": false,
+   "short": false,
+   "ans": "A"
+  },
+  "138": {
+   "pt": [
+    "P76"
+   ],
+   "pages": [
+    53
+   ],
+   "angle": "serology บวก ไม่มีอาการ ติดเชื้อใน 1 ปี → early latent",
+   "tags": [
+    "Urology"
+   ],
+   "trick": false,
+   "short": true,
+   "ans": "D"
+  },
+  "139": {
+   "pt": [
+    "P76"
+   ],
+   "pages": [
+    53
+   ],
+   "angle": "serology บวก ไม่ทราบระยะเวลา → late latent",
+   "tags": [
+    "Urology"
+   ],
+   "trick": false,
+   "short": false,
+   "ans": "C"
+  },
+  "140": {
+   "pt": [
+    "P77"
+   ],
+   "pages": [
+    53
+   ],
+   "angle": "ชายสูงอายุ ataxia ปวดแปลบ Argyll Robertson → tabes dorsalis (tertiary)",
+   "tags": [
+    "Urology"
+   ],
+   "trick": false,
+   "short": false,
+   "ans": "D"
+  },
+  "141": {
+   "pt": [
+    "P77"
+   ],
+   "pages": [
+    53
+   ],
+   "angle": "syphilis ระยะ 3 ที่หลอดเลือดใหญ่ → aortitis/aneurysm ascending aorta",
+   "tags": [
+    "Urology"
+   ],
+   "trick": false,
+   "short": true,
+   "ans": "E"
+  },
+  "142": {
+   "pt": [
+    "P78"
+   ],
+   "pages": [
+    54
+   ],
+   "angle": "วินิจฉัยจากแผล chancre โดยตรง → darkfield microscopy",
+   "tags": [
+    "Urology"
+   ],
+   "trick": false,
+   "short": false,
+   "ans": "C"
+  },
+  "143": {
+   "pt": [
+    "P78"
+   ],
+   "pages": [
+    54
+   ],
+   "angle": "T. pallidum เพาะเชื้อไม่ได้ → ใช้ serology/darkfield",
+   "tags": [
+    "Urology"
+   ],
+   "trick": true,
+   "short": false,
+   "ans": "C"
+  },
+  "144": {
+   "pt": [
+    "P79"
+   ],
+   "pages": [
+    55
+   ],
+   "angle": "rapid TT reactive VDRL nonreactive TP-PA reactive เคยรักษาแล้ว → no management",
+   "tags": [
+    "Urology"
+   ],
+   "trick": false,
+   "short": true,
+   "ans": "A"
+  },
+  "145": {
+   "pt": [
+    "P79"
+   ],
+   "pages": [
+    55
+   ],
+   "angle": "rapid TT reactive · VDRL nonreactive · TP-PA reactive · ไม่เคยรักษา → latent syphilis ต้องรักษา",
+   "tags": [
+    "Urology"
+   ],
+   "trick": true,
+   "short": false,
+   "ans": "B"
+  },
+  "146": {
+   "pt": [
+    "P80"
+   ],
+   "pages": [
+    56
+   ],
+   "angle": "primary syphilis → benzathine penicillin G 2.4 MU IM ครั้งเดียว",
+   "tags": [
+    "Urology"
+   ],
+   "trick": false,
+   "short": false,
+   "ans": "B"
+  },
+  "147": {
+   "pt": [
+    "P80"
+   ],
+   "pages": [
+    56
+   ],
+   "angle": "late latent syphilis ไม่แพ้ยา → BPG 2.4 MU IM สัปดาห์ละครั้ง × 3",
+   "tags": [
+    "Urology"
+   ],
+   "trick": false,
+   "short": true,
+   "ans": "A"
+  },
+  "148": {
+   "pt": [
+    "P81"
+   ],
+   "pages": [
+    56
+   ],
+   "angle": "ซิฟิลิสมีอาการทางระบบประสาท → aqueous penicillin IV 10–14 วัน",
+   "tags": [
+    "Urology"
+   ],
+   "trick": false,
+   "short": false,
+   "ans": "D"
+  },
+  "149": {
+   "pt": [
+    "P81"
+   ],
+   "pages": [
+    56
+   ],
+   "angle": "neurosyphilis ให้ IV ไม่ได้ → procaine penicillin IM + probenecid 10–14 วัน",
+   "tags": [
+    "Urology"
+   ],
+   "trick": false,
+   "short": true,
+   "ans": "A"
+  },
+  "150": {
+   "pt": [
+    "P82"
+   ],
+   "pages": [
+    57
+   ],
+   "angle": "ติดตามหลังรักษา primary syphilis → clinical + serology (titer) ที่ 6, 12 เดือน",
+   "tags": [
+    "Urology"
+   ],
+   "trick": false,
+   "short": true,
+   "ans": "D"
+  }
+ },
+ "excluded_pages": {
+  "1": "ปก",
+  "19": "หน้าคั่นหัวข้อ Bladder infection (มีแต่ชื่อหัวข้อ + ภาพวาด)",
+  "25": "หน้าคั่นหัวข้อ Kidney infection",
+  "42": "หน้าคั่นหัวข้อ STD",
+  "58": "ภาพนิ่งจากละคร \"List คำถามหลังจบ lecture\" (ไม่เกี่ยวเนื้อหา ไม่นำขึ้นเว็บ)",
+  "59": "ภาพนิ่งจากละคร \"สภาพ staff ที่ถูกถาม\" (ไม่เกี่ยวเนื้อหา ไม่นำขึ้นเว็บ)"
+ },
+ "cautions": [
+  "สไลด์ p21 TMP-SMX (160/300) → ขนาดจริง 160/800 mg bid 3 วัน (IDSA 2010/EAU) · ลายมือ \"ในไทยดื้อเยอะ\" → ใช้เมื่อ local resistance < 20%",
+  "ลายมือ p21 ทางเลือก cephalosporin, quinolone → EAU 2026: ห้ามใช้ fluoroquinolone/aminopenicillin รักษา uncomplicated cystitis · first-line = fosfomycin, nitrofurantoin, pivmecillinam",
+  "สไลด์ p8 CAUTI = most common nosocomial infection → ปัจจุบัน (CDC/NHSN) CAUTI เป็นหนึ่งใน HAI ที่พบบ่อย แต่ pneumonia/SSI พบมากกว่าในบางรายงาน · ใช้คำว่า common/พบบ่อย",
+  "สไลด์ p28 hemoculture + → 10–14 วัน → IDSA 2025 cUTI: ดีขึ้นเร็ว → 7 วัน (FQ 5–7 วัน · non-FQ 7 วัน) รวม gram-negative bacteremia",
+  "สไลด์ p28 levofloxacin 5 วัน → ขนาด 750 mg OD · FQ ใช้เมื่อ local resistance < 10% (EAU 2026)",
+  "สไลด์ p29 EPN mortality 50–60% (ข้อมูลเก่า) → ปัจจุบัน ~10–25% เมื่อใช้ PCD + ATB",
+  "สไลด์ p45 GU + treat NGU ด้วย azithromycin 1 g → CDC 2021: ถ้ายังไม่ตัด chlamydia ให้ doxycycline 100 mg bid 7 วัน · cefixime 800 mg (สไลด์ 400 mg) · ceftriaxone 1 g ถ้า ≥ 150 kg",
+  "สไลด์ p46 M. genitalium azithromycin 1 g single → CDC 2021: doxycycline 7 วัน แล้ว moxifloxacin 400 mg 7 วัน (หรือ azithro 4 วันถ้า macrolide-sensitive)",
+  "สไลด์ p46 chlamydia azithro 1 g หรือ doxy → CDC 2021 doxycycline เป็น recommended · azithro เป็น alternative",
+  "สไลด์ p51 acyclovir 200 mg × 5 → CDC 2021 ตัดออกจาก recommended (คงไว้ 400 tid / valacyclovir / famciclovir)",
+  "สไลด์ p56 BPG ขาดตลาดสหรัฐ 2023–2026 (FDA อนุญาตนำเข้า Lentocilin มี.ค. 2026) · ยังเป็นยาหลัก",
+  "สไลด์ p57 F/U 6, 12 เดือน → CDC 2021: primary/secondary 6, 12 เดือน · latent 6, 12, 24 เดือน · titer ลด ≥ 4 เท่า = ตอบสนอง",
+  "gonorrhea: FDA อนุมัติ zoliflodacin + gepotidacin (ธ.ค. 2025) เป็นยากินทางเลือก ไม่ใช่ first-line · ceftriaxone ยังเป็นหลัก",
+  "ไม่มีสัญลักษณ์คณะพิมพ์มา/กากบาท → ทุกหน้าเนื้อหา = ต้องรู้ (ยกเว้นประเด็นรายละเอียด = รอง) · ดาว/★ ที่เห็น (p26, p30, p43, p45) เป็นลายมือ"
+ ]
+}
