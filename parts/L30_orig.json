@@ -1,0 +1,1063 @@
+{
+ "id": "L30",
+ "title": "L30 Urolithiasis",
+ "short": "L30",
+ "src": "L30_Urolithiasis_jodx78.pdf (45 หน้า สไลด์ + ลายมือ) · ผศ.นพ.สุพจน์ รัชชานนท์ Urology รพ.จุฬาฯ",
+ "topic": "Urology",
+ "tags": [
+  "Urology"
+ ],
+ "head": "/* Unit round — L30 Urolithiasis · term (ผู้ใช้สั่ง 11 ธ.ค. 2026) · 150 ข้อ ตามแผนครอบคลุม parts/PLAN_L30.json (66 ประเด็น · สไลด์ 45 หน้า)\n   เฉลยแบบ 78/Gen Sx ตามต้นแบบ L28 · ประกอบด้วย python3 parts/asm_unit.py L30 จาก parts/fill/l30_r*.json (สร้างด้วย parts/l30_common.py) + parts/L30_orig.json (ans/tags จากแผน)\n   case-based ทุกข้อ · kimg = img/l30_p<N>.jpg · notes = parts/notes_L30_pages.py (ถอดครบทุกหน้า parts/notes_pg/L30/) */",
+ "QB": [
+  {
+   "n": 1,
+   "ans": 2,
+   "tags": [
+    "Urology"
+   ]
+  },
+  {
+   "n": 2,
+   "ans": 2,
+   "tags": [
+    "Urology"
+   ]
+  },
+  {
+   "n": 3,
+   "ans": 3,
+   "tags": [
+    "Urology"
+   ]
+  },
+  {
+   "n": 4,
+   "ans": 2,
+   "tags": [
+    "Urology"
+   ]
+  },
+  {
+   "n": 5,
+   "ans": 4,
+   "tags": [
+    "Urology"
+   ]
+  },
+  {
+   "n": 6,
+   "ans": 0,
+   "tags": [
+    "Urology"
+   ]
+  },
+  {
+   "n": 7,
+   "ans": 3,
+   "tags": [
+    "Urology"
+   ]
+  },
+  {
+   "n": 8,
+   "ans": 0,
+   "tags": [
+    "Urology"
+   ]
+  },
+  {
+   "n": 9,
+   "ans": 4,
+   "tags": [
+    "Urology"
+   ]
+  },
+  {
+   "n": 10,
+   "ans": 1,
+   "tags": [
+    "Urology"
+   ]
+  },
+  {
+   "n": 11,
+   "ans": 3,
+   "tags": [
+    "Urology"
+   ]
+  },
+  {
+   "n": 12,
+   "ans": 1,
+   "tags": [
+    "Urology"
+   ]
+  },
+  {
+   "n": 13,
+   "ans": 1,
+   "tags": [
+    "Urology"
+   ]
+  },
+  {
+   "n": 14,
+   "ans": 1,
+   "tags": [
+    "Urology"
+   ]
+  },
+  {
+   "n": 15,
+   "ans": 2,
+   "tags": [
+    "Urology"
+   ]
+  },
+  {
+   "n": 16,
+   "ans": 1,
+   "tags": [
+    "Urology"
+   ]
+  },
+  {
+   "n": 17,
+   "ans": 1,
+   "tags": [
+    "Urology"
+   ]
+  },
+  {
+   "n": 18,
+   "ans": 1,
+   "tags": [
+    "Urology"
+   ]
+  },
+  {
+   "n": 19,
+   "ans": 3,
+   "tags": [
+    "Urology"
+   ]
+  },
+  {
+   "n": 20,
+   "ans": 3,
+   "tags": [
+    "Urology"
+   ]
+  },
+  {
+   "n": 21,
+   "ans": 4,
+   "tags": [
+    "Urology"
+   ]
+  },
+  {
+   "n": 22,
+   "ans": 0,
+   "tags": [
+    "Urology"
+   ]
+  },
+  {
+   "n": 23,
+   "ans": 1,
+   "tags": [
+    "Urology"
+   ]
+  },
+  {
+   "n": 24,
+   "ans": 3,
+   "tags": [
+    "Urology"
+   ]
+  },
+  {
+   "n": 25,
+   "ans": 2,
+   "tags": [
+    "Urology"
+   ]
+  },
+  {
+   "n": 26,
+   "ans": 2,
+   "tags": [
+    "Urology"
+   ]
+  },
+  {
+   "n": 27,
+   "ans": 4,
+   "tags": [
+    "Urology"
+   ]
+  },
+  {
+   "n": 28,
+   "ans": 3,
+   "tags": [
+    "Urology"
+   ]
+  },
+  {
+   "n": 29,
+   "ans": 1,
+   "tags": [
+    "Urology"
+   ]
+  },
+  {
+   "n": 30,
+   "ans": 3,
+   "tags": [
+    "Urology"
+   ]
+  },
+  {
+   "n": 31,
+   "ans": 0,
+   "tags": [
+    "Urology"
+   ]
+  },
+  {
+   "n": 32,
+   "ans": 0,
+   "tags": [
+    "Urology"
+   ]
+  },
+  {
+   "n": 33,
+   "ans": 4,
+   "tags": [
+    "Urology"
+   ]
+  },
+  {
+   "n": 34,
+   "ans": 4,
+   "tags": [
+    "Urology"
+   ]
+  },
+  {
+   "n": 35,
+   "ans": 0,
+   "tags": [
+    "Urology"
+   ]
+  },
+  {
+   "n": 36,
+   "ans": 2,
+   "tags": [
+    "Urology"
+   ]
+  },
+  {
+   "n": 37,
+   "ans": 4,
+   "tags": [
+    "Urology"
+   ]
+  },
+  {
+   "n": 38,
+   "ans": 4,
+   "tags": [
+    "Urology"
+   ]
+  },
+  {
+   "n": 39,
+   "ans": 0,
+   "tags": [
+    "Urology"
+   ]
+  },
+  {
+   "n": 40,
+   "ans": 1,
+   "tags": [
+    "Urology"
+   ]
+  },
+  {
+   "n": 41,
+   "ans": 4,
+   "tags": [
+    "Urology"
+   ]
+  },
+  {
+   "n": 42,
+   "ans": 1,
+   "tags": [
+    "Urology"
+   ]
+  },
+  {
+   "n": 43,
+   "ans": 0,
+   "tags": [
+    "Urology"
+   ]
+  },
+  {
+   "n": 44,
+   "ans": 0,
+   "tags": [
+    "Urology"
+   ]
+  },
+  {
+   "n": 45,
+   "ans": 4,
+   "tags": [
+    "Urology"
+   ]
+  },
+  {
+   "n": 46,
+   "ans": 1,
+   "tags": [
+    "Urology"
+   ]
+  },
+  {
+   "n": 47,
+   "ans": 0,
+   "tags": [
+    "Urology"
+   ]
+  },
+  {
+   "n": 48,
+   "ans": 4,
+   "tags": [
+    "Urology"
+   ]
+  },
+  {
+   "n": 49,
+   "ans": 1,
+   "tags": [
+    "Urology"
+   ]
+  },
+  {
+   "n": 50,
+   "ans": 0,
+   "tags": [
+    "Urology"
+   ]
+  },
+  {
+   "n": 51,
+   "ans": 2,
+   "tags": [
+    "Urology"
+   ]
+  },
+  {
+   "n": 52,
+   "ans": 4,
+   "tags": [
+    "Urology"
+   ]
+  },
+  {
+   "n": 53,
+   "ans": 3,
+   "tags": [
+    "Urology"
+   ]
+  },
+  {
+   "n": 54,
+   "ans": 4,
+   "tags": [
+    "Urology"
+   ]
+  },
+  {
+   "n": 55,
+   "ans": 0,
+   "tags": [
+    "Urology"
+   ]
+  },
+  {
+   "n": 56,
+   "ans": 4,
+   "tags": [
+    "Urology"
+   ]
+  },
+  {
+   "n": 57,
+   "ans": 3,
+   "tags": [
+    "Urology"
+   ]
+  },
+  {
+   "n": 58,
+   "ans": 2,
+   "tags": [
+    "Urology"
+   ]
+  },
+  {
+   "n": 59,
+   "ans": 2,
+   "tags": [
+    "Urology"
+   ]
+  },
+  {
+   "n": 60,
+   "ans": 4,
+   "tags": [
+    "Urology"
+   ]
+  },
+  {
+   "n": 61,
+   "ans": 4,
+   "tags": [
+    "Urology"
+   ]
+  },
+  {
+   "n": 62,
+   "ans": 4,
+   "tags": [
+    "Urology"
+   ]
+  },
+  {
+   "n": 63,
+   "ans": 4,
+   "tags": [
+    "Urology"
+   ]
+  },
+  {
+   "n": 64,
+   "ans": 3,
+   "tags": [
+    "Urology"
+   ]
+  },
+  {
+   "n": 65,
+   "ans": 2,
+   "tags": [
+    "Urology"
+   ]
+  },
+  {
+   "n": 66,
+   "ans": 3,
+   "tags": [
+    "Urology"
+   ]
+  },
+  {
+   "n": 67,
+   "ans": 1,
+   "tags": [
+    "Urology"
+   ]
+  },
+  {
+   "n": 68,
+   "ans": 1,
+   "tags": [
+    "Urology"
+   ]
+  },
+  {
+   "n": 69,
+   "ans": 0,
+   "tags": [
+    "Urology"
+   ]
+  },
+  {
+   "n": 70,
+   "ans": 0,
+   "tags": [
+    "Urology"
+   ]
+  },
+  {
+   "n": 71,
+   "ans": 0,
+   "tags": [
+    "Urology"
+   ]
+  },
+  {
+   "n": 72,
+   "ans": 1,
+   "tags": [
+    "Urology"
+   ]
+  },
+  {
+   "n": 73,
+   "ans": 3,
+   "tags": [
+    "Urology"
+   ]
+  },
+  {
+   "n": 74,
+   "ans": 0,
+   "tags": [
+    "Urology"
+   ]
+  },
+  {
+   "n": 75,
+   "ans": 1,
+   "tags": [
+    "Urology"
+   ]
+  },
+  {
+   "n": 76,
+   "ans": 3,
+   "tags": [
+    "Urology"
+   ]
+  },
+  {
+   "n": 77,
+   "ans": 1,
+   "tags": [
+    "Urology"
+   ]
+  },
+  {
+   "n": 78,
+   "ans": 3,
+   "tags": [
+    "Urology"
+   ]
+  },
+  {
+   "n": 79,
+   "ans": 3,
+   "tags": [
+    "Urology"
+   ]
+  },
+  {
+   "n": 80,
+   "ans": 2,
+   "tags": [
+    "Urology"
+   ]
+  },
+  {
+   "n": 81,
+   "ans": 3,
+   "tags": [
+    "Urology"
+   ]
+  },
+  {
+   "n": 82,
+   "ans": 3,
+   "tags": [
+    "Urology"
+   ]
+  },
+  {
+   "n": 83,
+   "ans": 1,
+   "tags": [
+    "Urology"
+   ]
+  },
+  {
+   "n": 84,
+   "ans": 4,
+   "tags": [
+    "Urology"
+   ]
+  },
+  {
+   "n": 85,
+   "ans": 2,
+   "tags": [
+    "Urology"
+   ]
+  },
+  {
+   "n": 86,
+   "ans": 0,
+   "tags": [
+    "Urology"
+   ]
+  },
+  {
+   "n": 87,
+   "ans": 2,
+   "tags": [
+    "Urology"
+   ]
+  },
+  {
+   "n": 88,
+   "ans": 0,
+   "tags": [
+    "Urology"
+   ]
+  },
+  {
+   "n": 89,
+   "ans": 0,
+   "tags": [
+    "Urology"
+   ]
+  },
+  {
+   "n": 90,
+   "ans": 3,
+   "tags": [
+    "Urology"
+   ]
+  },
+  {
+   "n": 91,
+   "ans": 2,
+   "tags": [
+    "Urology"
+   ]
+  },
+  {
+   "n": 92,
+   "ans": 2,
+   "tags": [
+    "Urology"
+   ]
+  },
+  {
+   "n": 93,
+   "ans": 2,
+   "tags": [
+    "Urology"
+   ]
+  },
+  {
+   "n": 94,
+   "ans": 3,
+   "tags": [
+    "Urology"
+   ]
+  },
+  {
+   "n": 95,
+   "ans": 4,
+   "tags": [
+    "Urology"
+   ]
+  },
+  {
+   "n": 96,
+   "ans": 0,
+   "tags": [
+    "Urology"
+   ]
+  },
+  {
+   "n": 97,
+   "ans": 2,
+   "tags": [
+    "Urology"
+   ]
+  },
+  {
+   "n": 98,
+   "ans": 3,
+   "tags": [
+    "Urology"
+   ]
+  },
+  {
+   "n": 99,
+   "ans": 0,
+   "tags": [
+    "Urology"
+   ]
+  },
+  {
+   "n": 100,
+   "ans": 2,
+   "tags": [
+    "Urology"
+   ]
+  },
+  {
+   "n": 101,
+   "ans": 1,
+   "tags": [
+    "Urology"
+   ]
+  },
+  {
+   "n": 102,
+   "ans": 1,
+   "tags": [
+    "Urology"
+   ]
+  },
+  {
+   "n": 103,
+   "ans": 0,
+   "tags": [
+    "Urology"
+   ]
+  },
+  {
+   "n": 104,
+   "ans": 0,
+   "tags": [
+    "Urology"
+   ]
+  },
+  {
+   "n": 105,
+   "ans": 4,
+   "tags": [
+    "Urology"
+   ]
+  },
+  {
+   "n": 106,
+   "ans": 2,
+   "tags": [
+    "Urology"
+   ]
+  },
+  {
+   "n": 107,
+   "ans": 2,
+   "tags": [
+    "Urology"
+   ]
+  },
+  {
+   "n": 108,
+   "ans": 0,
+   "tags": [
+    "Urology"
+   ]
+  },
+  {
+   "n": 109,
+   "ans": 1,
+   "tags": [
+    "Urology"
+   ]
+  },
+  {
+   "n": 110,
+   "ans": 1,
+   "tags": [
+    "Urology"
+   ]
+  },
+  {
+   "n": 111,
+   "ans": 4,
+   "tags": [
+    "Urology"
+   ]
+  },
+  {
+   "n": 112,
+   "ans": 2,
+   "tags": [
+    "Urology"
+   ]
+  },
+  {
+   "n": 113,
+   "ans": 3,
+   "tags": [
+    "Urology"
+   ]
+  },
+  {
+   "n": 114,
+   "ans": 4,
+   "tags": [
+    "Urology"
+   ]
+  },
+  {
+   "n": 115,
+   "ans": 4,
+   "tags": [
+    "Urology"
+   ]
+  },
+  {
+   "n": 116,
+   "ans": 1,
+   "tags": [
+    "Urology"
+   ]
+  },
+  {
+   "n": 117,
+   "ans": 1,
+   "tags": [
+    "Urology"
+   ]
+  },
+  {
+   "n": 118,
+   "ans": 3,
+   "tags": [
+    "Urology"
+   ]
+  },
+  {
+   "n": 119,
+   "ans": 4,
+   "tags": [
+    "Urology"
+   ]
+  },
+  {
+   "n": 120,
+   "ans": 4,
+   "tags": [
+    "Urology"
+   ]
+  },
+  {
+   "n": 121,
+   "ans": 0,
+   "tags": [
+    "Urology"
+   ]
+  },
+  {
+   "n": 122,
+   "ans": 4,
+   "tags": [
+    "Urology"
+   ]
+  },
+  {
+   "n": 123,
+   "ans": 2,
+   "tags": [
+    "Urology"
+   ]
+  },
+  {
+   "n": 124,
+   "ans": 0,
+   "tags": [
+    "Urology"
+   ]
+  },
+  {
+   "n": 125,
+   "ans": 1,
+   "tags": [
+    "Urology"
+   ]
+  },
+  {
+   "n": 126,
+   "ans": 2,
+   "tags": [
+    "Urology"
+   ]
+  },
+  {
+   "n": 127,
+   "ans": 3,
+   "tags": [
+    "Urology"
+   ]
+  },
+  {
+   "n": 128,
+   "ans": 3,
+   "tags": [
+    "Urology"
+   ]
+  },
+  {
+   "n": 129,
+   "ans": 0,
+   "tags": [
+    "Urology"
+   ]
+  },
+  {
+   "n": 130,
+   "ans": 2,
+   "tags": [
+    "Urology"
+   ]
+  },
+  {
+   "n": 131,
+   "ans": 2,
+   "tags": [
+    "Urology"
+   ]
+  },
+  {
+   "n": 132,
+   "ans": 4,
+   "tags": [
+    "Urology"
+   ]
+  },
+  {
+   "n": 133,
+   "ans": 2,
+   "tags": [
+    "Urology"
+   ]
+  },
+  {
+   "n": 134,
+   "ans": 0,
+   "tags": [
+    "Urology"
+   ]
+  },
+  {
+   "n": 135,
+   "ans": 3,
+   "tags": [
+    "Urology"
+   ]
+  },
+  {
+   "n": 136,
+   "ans": 1,
+   "tags": [
+    "Urology"
+   ]
+  },
+  {
+   "n": 137,
+   "ans": 2,
+   "tags": [
+    "Urology"
+   ]
+  },
+  {
+   "n": 138,
+   "ans": 3,
+   "tags": [
+    "Urology"
+   ]
+  },
+  {
+   "n": 139,
+   "ans": 1,
+   "tags": [
+    "Urology"
+   ]
+  },
+  {
+   "n": 140,
+   "ans": 3,
+   "tags": [
+    "Urology"
+   ]
+  },
+  {
+   "n": 141,
+   "ans": 0,
+   "tags": [
+    "Urology"
+   ]
+  },
+  {
+   "n": 142,
+   "ans": 4,
+   "tags": [
+    "Urology"
+   ]
+  },
+  {
+   "n": 143,
+   "ans": 1,
+   "tags": [
+    "Urology"
+   ]
+  },
+  {
+   "n": 144,
+   "ans": 1,
+   "tags": [
+    "Urology"
+   ]
+  },
+  {
+   "n": 145,
+   "ans": 2,
+   "tags": [
+    "Urology"
+   ]
+  },
+  {
+   "n": 146,
+   "ans": 0,
+   "tags": [
+    "Urology"
+   ]
+  },
+  {
+   "n": 147,
+   "ans": 3,
+   "tags": [
+    "Urology"
+   ]
+  },
+  {
+   "n": 148,
+   "ans": 2,
+   "tags": [
+    "Urology"
+   ]
+  },
+  {
+   "n": 149,
+   "ans": 4,
+   "tags": [
+    "Urology"
+   ]
+  },
+  {
+   "n": 150,
+   "ans": 3,
+   "tags": [
+    "Urology"
+   ]
+  }
+ ]
+}
