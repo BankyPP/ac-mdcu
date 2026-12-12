@@ -29,7 +29,7 @@ SUMM.push({
       "MDCU78|RoC|5",
       "MDCU76|RoC|Neuro 1",
       "MDCU75|RoD|Neuro 1",
-      "MDCU74|RoC|13@p2",
+      "MDCU74|RoC|13",
       "MDCU74|RoD|25",
       "MDCU73|RoB|Neuro 7",
       "MDCU70|RoC|25",
@@ -195,7 +195,7 @@ SUMM.push({
       "ลายมือ P'Ing บางรุ่นเขียนว่าไข้ ~25% บางรุ่น ~50% — ตำราส่วนใหญ่ให้ราวครึ่งหนึ่ง"
      ],
      "members": [
-      "MDCU74|RoA|ไม่มีเลข 1@p3~2",
+      "MDCU74|RoA|ไม่มีเลข 1",
       "MDCU74|RoD|29",
       "MDCU70|RoB|ไม่มีเลข 7",
       "MDCU70|RoC|23"
@@ -541,7 +541,7 @@ SUMM.push({
       "MDCU77|RoB|Neuro 2",
       "MDCU77|RoC|Neuro 2",
       "MDCU76|RoA|26",
-      "MDCU72|RoB|13@p37",
+      "MDCU72|RoB|13",
       "MDCU69|RoC|8",
       "MDCU68|RoB|26",
       "MDCU68|RoB|28",
@@ -1714,29 +1714,15 @@ SUMM.push({
    "sections": [
     {
      "id": "off-topic",
-     "title": "Neurogenic bladder ใน Parkinson และข้อ GI / colorectal ที่ติด tag ผิด",
+     "title": "Neurogenic bladder ใน Parkinson",
      "asked": [
-      "Parkinson disease มี bladder dysfunction แบบใด → <b>overactive bladder</b> (ตัวลวง chronic retention, recurrent UTI, stress incontinence, VUR)",
-      "C. difficile infection หลังได้ยาปฏิชีวนะ ยาใดในช้อยเป็น drug of choice → <b>metronidazole</b> (ในช้อยไม่มี oral vancomycin / fidaxomicin)",
-      "ชาย 55 ปีส่องกล้องพบ tubular adenoma 1 cm → ข้อใดเป็น secondary prevention ของ CRC → <b>colonoscopic polypectomy</b>",
-      "1 ปีหลังผ่าตัด colon cancer พบก้อนในตับ 3 ก้อนสองกลีบ CEA สูง resect ได้ FLR พอ → <b>liver resection</b>"
+      "Parkinson disease มี bladder dysfunction แบบใด → <b>overactive bladder</b> (ตัวลวง chronic retention, recurrent UTI, stress incontinence, VUR)"
      ],
      "pattern": [
-      "Neurogenic bladder ตามระดับ: <b>suprapontine</b> (Parkinson, stroke, dementia) → ขาดการยับยั้งจาก cortex แต่ pontine micturition center ยังทำงาน → <b>detrusor overactivity (OAB)</b> sphincter ประสานงานปกติ; <b>suprasacral spinal</b> (pons ถึง S2) → detrusor overactivity + <b>detrusor-sphincter dyssynergia</b>; <b>sacral / infrasacral</b> (conus, cauda equina) → areflexic bladder → retention / overflow",
-      "CDI (IDSA/SHEA 2021): first-line <b>fidaxomicin 200 mg PO bid × 10 วัน</b> (preferred) หรือ <b>oral vancomycin 125 mg qid × 10 วัน</b>; metronidazole 500 mg PO tid ใช้ได้เฉพาะ non-severe เมื่อไม่มีสองตัวแรก; IV vancomycin ไม่ได้ผล",
-      "Secondary prevention = ตรวจพบและรักษารอยโรคระยะแรกก่อนมีอาการ → ตัด adenoma ที่พบจาก colonoscopy (adenoma–carcinoma sequence)",
-      "Colorectal liver metastasis ที่ resect ได้หมด (R0) และเหลือ FLR ≥ 20–25% → <b>hepatectomy</b> ± perioperative chemo (NCCN) — มีโอกาสหาย 5-year survival ~40–50%"
-     ],
-     "pearls": [
-      "สามข้อหลังเป็นเนื้อหา Surgical infection / Colorectal / Liver ที่ติด tag Neuro โดยไม่ตรงหมวด — อ่านรายละเอียดในหมวดนั้น",
-      "MDCU74 RoA: ลายมือผู้เฉลยเขียน or vancomycin — ถ้าช้อยมี oral vancomycin หรือ fidaxomicin ให้เลือกตัวนั้นแทน metronidazole",
-      "MDCU72 RoB: ภาพที่ recall มา (hyperechoic, T2 สว่างมาก, delayed phase ยังสว่าง) คล้าย hemangioma — คลังเติม CEA สูงขึ้นและ resectable ให้ตอบ liver resection"
+      "Neurogenic bladder ตามระดับ: <b>suprapontine</b> (Parkinson, stroke, dementia) → ขาดการยับยั้งจาก cortex แต่ pontine micturition center ยังทำงาน → <b>detrusor overactivity (OAB)</b> sphincter ประสานงานปกติ; <b>suprasacral spinal</b> (pons ถึง S2) → detrusor overactivity + <b>detrusor-sphincter dyssynergia</b>; <b>sacral / infrasacral</b> (conus, cauda equina) → areflexic bladder → retention / overflow"
      ],
      "members": [
-      "MDCU72|RoA|ไม่มีเลข 1",
-      "MDCU74|RoA|ไม่มีเลข 1@p3",
-      "MDCU74|RoC|13@p10",
-      "MDCU72|RoB|13@p10"
+      "MDCU72|RoA|ไม่มีเลข 1"
      ]
     }
    ]

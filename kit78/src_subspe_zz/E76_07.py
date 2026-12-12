@@ -45,7 +45,7 @@ variants=["หลังมือเส้นเอ็นโผล่ไม่ม
 "หลังทำ STSG 5 วัน graft ไม่ติด มีของเหลวใต้แผ่น → hematoma/seroma ใต้ graft (สาเหตุที่พบบ่อยที่สุด) → ป้องกันด้วย bolster และระบายก่อนติด",
 "Graft ที่หลังมือติดดี แต่ 3 เดือนต่อมาผิวตึงจนกำมือไม่สุด → scar contracture → กายภาพและ splint ก่อน ถ้าไม่ดีขึ้น release แผลเป็นแล้วปิดด้วย FTSG หรือ local flap (เช่น Z-plasty)"])
 
-P['MDCU76|RoD|45@p9']=dict(
+P['MDCU76|RoD|45']=dict(
 interp="ผู้ป่วย burn สองแบบ: first-degree (superficial) ที่คอด้านหน้า ซึ่งไม่ทำให้บวมรัด และ <b>third-degree แบบรอบวง (circumferential) ที่ผนังทรวงอก</b> · พูด<b>เสียงปกติ</b> (ทางเดินหายใจส่วนบนไม่บวม) แต่<b>หายใจเข้าไม่ได้</b> = eschar รัดผนังอกจนขยายไม่ได้ · ถามการรักษาที่แก้ต้นเหตุ",
 why="Full-thickness burn ทำให้ผิวหนังกลายเป็น <b>eschar</b> ที่แข็งไม่ยืดหยุ่น เมื่อเริ่ม resuscitation สารน้ำจะรั่วเข้าเนื้อเยื่อใต้ eschar จนบวม แต่ eschar ขยายตามไม่ได้ · ถ้าเป็น<b>รอบทรวงอก</b> จะรัดจน chest wall compliance ลดลง ปอดขยายไม่ได้ → หายใจเข้าลำบาก tidal volume ต่ำ (ถ้าใส่เครื่องช่วยหายใจจะเห็น peak airway pressure สูงขึ้น) เป็นปัญหาแบบ restrictive ไม่ใช่ airway obstruction · first-degree ที่คอไม่ทำให้บวม และ<b>เสียงปกติ</b>ไม่มีเสียงแหบหรือ stridor จึงไม่บ่งว่าทางเดินหายใจบวม · การรักษาคือ <b>chest escharotomy</b> ทำทันทีข้างเตียง: กรีดตามแนว <b>anterior axillary line สองข้าง</b> เชื่อมด้วยแนวขวาง<b>ใต้ชายโครง</b> ลึกผ่าน eschar ถึงไขมันใต้ผิว (ไม่ต้องถึง fascia) eschar ไม่มีความรู้สึกจึงใช้ยาแก้ปวด/sedation เล็กน้อย · ตรงคีย์ Key 76D วง A ลายมือ <b>\"1st degree ไม่น่าคอบวม\"</b> · <b>\"circumferential eschar รัด chest → ต้อง escharotomy\"</b> · <b>\"คอไม่บวม (normal voice)\"</b> (ช้อย B มีติ๊กจากคนเฉลยคนแรก)",
 wrong=dict(
@@ -183,7 +183,7 @@ variants=["AML 6 cm ปวดเอวเฉียบพลัน ความ�
 "ติดตาม AML 2.5 cm ด้วย ultrasound 2 ปีขนาดไม่เปลี่ยน ไม่มีอาการ → ติดตามต่อโดยเว้นช่วงห่างขึ้น ไม่ต้องตัด",
 "AML 5 cm ไม่มีอาการ CT เห็น aneurysm ในก้อน 7 mm → พิจารณา prophylactic selective arterial embolization เพื่อลดความเสี่ยงแตก"])
 
-P['MDCU76|RoD|54@p11#2']=dict(
+P['MDCU76|RoD|54']=dict(
 summary=["แกนของข้อ: ชายสูงอายุ BPH ปัสสาวะไหลซึมตลอด + คลำได้กระเพาะปัสสาวะ = overflow incontinence จาก chronic retention → ระบายด้วย catheter ก่อน แล้วเริ่ม alpha-blocker",
 "ชนิด incontinence: stress (หูรูดอ่อน) · urge (detrusor บีบไวเกิน) · overflow (ค้างจนล้น: BOO หรือ detrusor อ่อนแรง) · functional · mixed",
 "Chronic retention: PVR สูงมาก (มักเกิน 300 mL) มักไม่ปวด · ตรวจ creatinine และ ultrasound ไต (hydronephrosis)",

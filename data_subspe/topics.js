@@ -54,6 +54,18 @@ W.TOPIC={
 };
 
 /* clone จาก Gen Sx (19 พ.ย. 2026) */
+/* 12 ธ.ค. 2026: ข้อ clone ที่ orig ต่อท้าย " (Gen Sx)" */
+W.TOPIC["MDCU76|RoD|15 (Gen Sx)"]="Colorectal & Anorectal";
+W.TOPIC["MDCU76|RoD|45 (Gen Sx)"]="Colorectal & Anorectal";
+W.TOPIC["MDCU76|RoD|54 (Gen Sx)"]="Colorectal & Anorectal";
+W.TOPIC["MDCU74|RoA|5 (Gen Sx)"]="Colorectal & Anorectal";
+W.TOPIC["MDCU74|RoA|ไม่มีเลข 1 (Gen Sx)"]="Colorectal & Anorectal";
+W.TOPIC["MDCU74|RoC|13 (Gen Sx)"]="Colorectal & Anorectal";
+W.TOPIC["MDCU70|RoA|80 (Gen Sx)"]="Colorectal & Anorectal";
+W.TOPIC["MDCU71|RoB|ไม่มีเลข 6 (Gen Sx)"]="Colorectal & Anorectal";
+W.TOPIC["MDCU72|RoA|86 (Gen Sx)"]="Colorectal & Anorectal";
+W.TOPIC["MDCU72|RoB|13 (Gen Sx)"]="Colorectal & Anorectal";
+W.TOPIC["MDCU76|RoD|49 (Gen Sx)"]="Colorectal & Anorectal";
 W.TOPIC["MDCU76|RoA|41"]="Colorectal & Anorectal";
 W.TOPIC["MDCU76|RoA|47"]="Colorectal & Anorectal";
 W.TOPIC["MDCU76|RoA|71"]="Colorectal & Anorectal";

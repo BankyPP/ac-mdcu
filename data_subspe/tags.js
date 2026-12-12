@@ -54,6 +54,18 @@ W.TAGS={
 };
 
 /* clone จาก Gen Sx (19 พ.ย. 2026) — แท็ก Gen ที่ไม่มีใน vocab ของ Subspe (Liver, Acute abdomen, Small bowel …) ตัดออก */
+/* 12 ธ.ค. 2026: ข้อ clone ที่ set|ro|orig ชนกับข้อสอบ Subspe → orig ต่อท้าย " (Gen Sx)" (+ MDCU76 RoD 49 C. diff clone เพิ่ม) */
+W.TAGS["MDCU76|RoD|15 (Gen Sx)"]=["Colorectal", "Onco"];
+W.TAGS["MDCU76|RoD|45 (Gen Sx)"]=["Colorectal"];
+W.TAGS["MDCU76|RoD|54 (Gen Sx)"]=["Anorectal"];
+W.TAGS["MDCU74|RoA|5 (Gen Sx)"]=["Colorectal", "Onco"];
+W.TAGS["MDCU74|RoA|ไม่มีเลข 1 (Gen Sx)"]=["Colorectal", "Surgical infection"];
+W.TAGS["MDCU74|RoC|13 (Gen Sx)"]=["Colorectal", "Onco"];
+W.TAGS["MDCU70|RoA|80 (Gen Sx)"]=["Colorectal", "Onco"];
+W.TAGS["MDCU71|RoB|ไม่มีเลข 6 (Gen Sx)"]=["Colorectal"];
+W.TAGS["MDCU72|RoA|86 (Gen Sx)"]=["Colorectal", "Onco"];
+W.TAGS["MDCU72|RoB|13 (Gen Sx)"]=["Colorectal", "Onco"];
+W.TAGS["MDCU76|RoD|49 (Gen Sx)"]=["Colorectal", "Surgical infection"];
 W.TAGS["MDCU76|RoA|41"]=["Anorectal"];
 W.TAGS["MDCU76|RoA|47"]=["Colorectal","Onco"];
 W.TAGS["MDCU76|RoA|71"]=["Colorectal","Surgical infection"];

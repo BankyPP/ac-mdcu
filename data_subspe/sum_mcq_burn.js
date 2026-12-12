@@ -317,7 +317,7 @@ SUMM.push({
       "แยกจากเคส circumferential คอ-อกที่มี stridor + เสียงแหบ (MDCU75 RoC) ซึ่งต้อง intubate ก่อน"
      ],
      "members": [
-      "MDCU76|RoD|45@p9"
+      "MDCU76|RoD|45"
      ]
     }
    ]
@@ -411,29 +411,6 @@ SUMM.push({
      ],
      "members": [
       "MDCU72|RoA|ไม่มีเลข 2"
-     ]
-    }
-   ]
-  },
-  {
-   "title": "ข้อที่ติด tag Burn แต่เป็นเรื่องอื่น",
-   "sections": [
-    {
-     "id": "diverticulitis",
-     "title": "Sigmoid diverticulitis (ปวด LLQ ในผู้สูงอายุ)",
-     "trend": "เป็นเรื่อง colorectal (ติด tag Burn, CVT ผิด)",
-     "asked": [
-      "หญิงสูงอายุปวด left iliac fossa ไข้ต่ำ กดเจ็บเฉพาะที่ → <b>sigmoid diverticulitis</b> (ตัวลวง appendicitis, ovarian torsion, ureteric colic, cholecystitis)"
-     ],
-     "pattern": [
-      "Diverticulosis พบมากขึ้นตามอายุ ในตะวันตกอยู่ที่ sigmoid มากที่สุด → micro-perforation → <b>sigmoid diverticulitis</b>: ปวด LLQ ไข้ต่ำ กดเจ็บเฉพาะที่ ± คลำก้อน, WBC / CRP สูง",
-      "ยืนยันด้วย <b>CT abdomen with IV contrast</b> (ผนังหนา, pericolic fat stranding, ดู abscess / free air)"
-     ],
-     "pearls": [
-      "คนเอเชียมี right-sided diverticulitis มากกว่าตะวันตก (เลียน appendicitis) แต่ปวด LLQ ในผู้สูงอายุยังคิด sigmoid ก่อน; ต้นฉบับจำได้ช้อยเดียว ธนาคารเติมไข้และแต่งตัวลวง"
-     ],
-     "members": [
-      "MDCU76|RoD|45@p10"
      ]
     }
    ]

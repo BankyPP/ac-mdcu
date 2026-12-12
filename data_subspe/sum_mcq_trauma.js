@@ -66,7 +66,7 @@ SUMM.push({
      "members": [
       "MDCU77|RoA|Neuro 6",
       "MDCU76|RoA|26",
-      "MDCU72|RoB|13@p37",
+      "MDCU72|RoB|13",
       "MDCU69|RoC|8",
       "MDCU68|RoB|28",
       "MDCU68|RoD|13",
@@ -616,7 +616,8 @@ SUMM.push({
       "รักษา: anti-impulse therapy (beta-blocker คุม HR และ SBP) + <b>TEVAR</b> เป็นวิธีหลัก (แทน open repair)"
      ],
      "pearls": [
-      "จำผิดเป็น left main bronchus ยกขึ้น — ที่ถูกคือ left ถูก<b>กดลง</b> (ส่วน right mainstem bronchus <b>ยกขึ้น</b>ได้ตาม ATLS 10th)","MDCU77 RoB: ช้อยทั้ง 5 ตัวอยู่ในรายการ ATLS (rib fracture ATLS ระบุเฉพาะซี่ 1–2) — โจทย์ตามที่จดมามีปัญหา คีย์ตอบ A อาจมาจากต้นฉบับที่เป็น <b>left</b> main bronchus elevation; ถ้าข้อสอบเขียน left main bronchus elevation ให้ตอบข้อนั้น, ถ้าเขียน right ตาม ATLS ไม่มีช้อยผิดชัด (ตัวที่จำเพาะน้อยสุดคือ rib fracture ทั่วไป)"
+      "จำผิดเป็น left main bronchus ยกขึ้น — ที่ถูกคือ left ถูก<b>กดลง</b> (ส่วน right mainstem bronchus <b>ยกขึ้น</b>ได้ตาม ATLS 10th)",
+      "MDCU77 RoB: ช้อยทั้ง 5 ตัวอยู่ในรายการ ATLS (rib fracture ATLS ระบุเฉพาะซี่ 1–2) — โจทย์ตามที่จดมามีปัญหา คีย์ตอบ A อาจมาจากต้นฉบับที่เป็น <b>left</b> main bronchus elevation; ถ้าข้อสอบเขียน left main bronchus elevation ให้ตอบข้อนั้น, ถ้าเขียน right ตาม ATLS ไม่มีช้อยผิดชัด (ตัวที่จำเพาะน้อยสุดคือ rib fracture ทั่วไป)"
      ],
      "members": [
       "MDCU74|RoD|18",
@@ -896,29 +897,6 @@ SUMM.push({
      ],
      "members": [
       "MDCU70|RoA|4"
-     ]
-    }
-   ]
-  },
-  {
-   "title": "ข้อที่ติด tag Trauma แต่เป็นเรื่องอื่น",
-   "sections": [
-    {
-     "id": "crlm",
-     "title": "Colorectal liver metastasis ที่ resect ได้",
-     "trend": "เป็นเรื่อง onco / ตับ (ติด tag Neuro, Trauma ผิด)",
-     "asked": [
-      "1 ปีหลัง colectomy ก้อนตับ 3 ก้อนสองกลีบ CEA ขึ้น ไม่มีโรคนอกตับ resect ได้หมดพร้อม FLR พอ → <b>liver resection</b> (ตัวลวง tumor marker อย่างเดียว, reassure, biopsy, systemic chemotherapy อย่างเดียว)"
-     ],
-     "pattern": [
-      "Resectable colorectal liver metastasis → <b>hepatectomy (R0)</b> ± perioperative FOLFOX / CAPOX (NCCN) — เป็นมะเร็งระยะ 4 ชนิดที่ผ่าตัดแล้วหายขาดได้ (5-year survival ราว 40–50%)",
-      "Resectability ดูที่เอาออกได้หมด + เหลือ <b>FLR ≥ 20–25%</b> (≥ 30% หลัง chemo นาน, ≥ 40% ในตับแข็ง) พร้อม inflow / outflow / biliary drainage — ไม่ได้ดูจำนวนก้อนหรือ bilobar"
-     ],
-     "pearls": [
-      "ภาพที่ recall (hyperechoic, T2 สว่างมาก, delayed phase ยังสว่าง) เข้าได้กับ hemangioma มากกว่า — ธนาคารเติม CEA ขึ้นและ resectable ให้ตอบ resection"
-     ],
-     "members": [
-      "MDCU72|RoB|13@p10"
      ]
     }
    ]

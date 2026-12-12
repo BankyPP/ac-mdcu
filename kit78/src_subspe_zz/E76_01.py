@@ -12,12 +12,12 @@ k='MDCU76|RoA|47'
 P[k]=dict(variants=V(k,"ชาย 30 ปี colonoscopy พบ adenoma ราว 40 ก้อน พ่อแม่ไม่มีโรค แต่พี่ชายเป็นแบบเดียวกัน ตรวจ APC ไม่พบ mutation → นึกถึง MUTYH-associated polyposis (autosomal recessive — พี่น้องเสี่ยง พ่อแม่มักเป็นพาหะไม่มีอาการ) → ตรวจ biallelic MUTYH และส่องกล้องพี่น้อง"))
 k='MDCU76|RoA|71'
 P[k]=dict(variants=V(k,"ชาย 50 ปีแข็งแรง CT เป็น uncomplicated diverticulitis (ผนังหนา fat stranding ไม่มีฝีหรือลมนอกลำไส้) กินได้ ไข้ไม่สูง → รักษาแบบผู้ป่วยนอก ยาปฏิชีวนะใช้แบบเลือกราย (ASCRS 2020 อิงการศึกษา AVOD/DIABOLO) + ยาแก้ปวด อาหารอ่อน นัดติดตาม"))
-k='MDCU76|RoD|15@p4#1'
+k='MDCU76|RoD|15 (Gen Sx)'
 P[k]=dict(variants=V(k,"ชาย 60 ปี rectal cancer ระหว่างผ่าตัด TME พบก้อนยึดติดท่อไตซ้ายที่ไม่เห็นใน MRI → ตัดท่อไตส่วนนั้นออกพร้อมก้อนแบบ en bloc แล้วต่อท่อไตเข้ากระเพาะปัสสาวะใหม่ (ureteroneocystostomy) ไม่เลาะก้อนออกจากท่อไต"))
-k='MDCU76|RoD|45@p10'
+k='MDCU76|RoD|45 (Gen Sx)'
 P[k]=dict(interp="หญิงสูงอายุ ปวด <b>left iliac fossa (LLQ)</b> ร่วมไข้ต่ำและกดเจ็บเฉพาะที่ ไม่มีอาการทางปัสสาวะหรือนรีเวชเด่น → ภาพคลาสสิกของ <b>sigmoid diverticulitis</b> ที่ได้ฉายาว่า \"left-sided appendicitis\" ของผู้สูงอายุ · คำถามจริงคือเลือกการวินิจฉัยที่เป็นไปได้มากที่สุดจากอายุ + ตำแหน่งปวด + ลักษณะการอักเสบเฉพาะที่ แล้วตัดโรคที่ตำแหน่ง วัย หรือลักษณะอาการไม่เข้า",
 variants=V(k,"ชายเอเชียอายุ 45 ปี ปวด RLQ ไข้ต่ำ กดเจ็บเฉพาะที่ CT พบ appendix ปกติ แต่ผนัง cecum/ascending colon หนาร่วม diverticulum อักเสบ → right-sided diverticulitis (พบบ่อยในชาวเอเชีย มักเป็น true diverticulum) → ยาปฏิชีวนะแบบเดียวกับด้านซ้าย ไม่ต้องผ่าตัด"))
-k='MDCU76|RoD|54@p11#1'
+k='MDCU76|RoD|54 (Gen Sx)'
 P[k]=dict(variants=V(k,"หลัง I&D ฝีรอบทวาร 2 เดือน ยังมีหนองซึมจากรูผิวหนังด้านหลังห่างขอบทวาร 2 cm → fistula-in-ano · ตาม Goodsall rule รูด้านหลังมักโค้งไปเปิดที่ posterior midline crypt → EUA หา internal opening แล้ว fistulotomy ถ้าเป็น low fistula หรือ seton ถ้ากินหูรูดมาก"))
 k='MDCU76|RoA|1'
 P[k]=dict(variants=V(k,"ชาย 65 ปีสูบบุหรี่ ปัสสาวะเป็นเลือดไม่ปวด cystoscopy ไม่เห็นก้อน แต่ urine cytology บวก high grade → หา CIS ในกระเพาะปัสสาวะ (random biopsy/blue-light cystoscopy) ร่วมตรวจ upper tract (CT urogram ± ureteroscopy) และ prostatic urethra"))
