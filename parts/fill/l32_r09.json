@@ -1,0 +1,462 @@
+{
+ "81": {
+  "stem": "Which condition is a common cause of 46,XY disorder of sex development in an undervirilized infant?",
+  "opts": [
+   "21-hydroxylase deficiency",
+   "Androgen insensitivity syndrome",
+   "Maternal luteoma of pregnancy",
+   "45,X Turner syndrome",
+   "Placental aromatase deficiency with maternal virilization"
+  ],
+  "ans": 1,
+  "notes": "สไลด์หน้า 35 — ตัวพิมพ์: <b>CLASSIFICATION</b> • 46XX DSD: musculinized female - Congenital adrenal hyperplasia • 46XY DSD: undermusculinized male - Congenital adrenal hyperplasia • Unclassified forms: syndrome<br>ลายมือ/ไฮไลต์หน้า 35: ไฮไลต์ม่วง: musculinized female · Congenital adrenal hyperplasia (ทั้งสองบรรทัด) · undermusculinized male · syndrome · ลายมือน้ำเงิน: ชี้ 46XX <b>\"มี ovary ปกติทั้ง 2 ข้าง\"</b> · ใต้ musculinized female <b>\"testosterone เยอะเกิน\"</b> · ชี้ 46XY <b>\"testis ปกติทั้ง 2 ข้าง\"</b> · ใต้ undermusculinized male <b>\"testosterone น้อยเกิน\"</b><br>สัญลักษณ์คณะ: ไม่มีสัญลักษณ์ที่พิมพ์มากับสไลด์ (ดาว/สามเหลี่ยม/วงกลม) และไม่มีกากบาท → ถือเป็นหน้าสำคัญทุกหน้า",
+  "kimg": [
+   "l32_p35"
+  ],
+  "src": "L32 Common pediatric urologic problems · สไลด์หน้า 35 · ไม่มีสัญลักษณ์คณะ · ตัวพิมพ์ + ลายมือ + ไฮไลต์",
+  "tags": [
+   "Urology"
+  ],
+  "interp": "ถามสาเหตุที่พบบ่อยของ 46,XY DSD ในทารกที่ virilize ไม่พอ · จุดหลอกคือสไลด์ใส่ CAH ไว้ใต้ 46XY DSD แต่ 21-hydroxylase deficiency ทำให้ androgen เกิน จึงไม่ทำให้ทารก XY ขาด virilization",
+  "why": "46,XY DSD แบบ <b>undermasculinized male</b> เกิดจากอัณฑะ<b>สร้างหรือใช้ androgen ไม่ได้</b> · สาเหตุที่พบบ่อยคือ <b>androgen insensitivity</b> (partial หรือ complete) <b>5α-reductase type 2 deficiency</b> และ <b>gonadal dysgenesis</b> ซึ่งรวมกันเป็นส่วนใหญ่ของรายที่หาสาเหตุได้ · ส่วน <b>21-hydroxylase deficiency</b> ซึ่งเป็น CAH ที่พบบ่อยที่สุด ทำให้ androgen จากต่อมหมวกไต<b>เกิน</b> จึงทำให้ทารก XX virilize แต่ทารก XY มีอวัยวะเพศปกติ · CAH ที่ทำให้ 46,XY ขาด virilization ได้มีเฉพาะชนิด<b>หายาก</b>ที่เอนไซม์บกพร่องอยู่ในเส้นทางร่วมของต่อมหมวกไตและอัณฑะ ได้แก่ <b>3β-HSD2 · 17α-hydroxylase · lipoid CAH (StAR) · CYP11A1</b> · ดังนั้นคำว่า CAH ใต้ 46XY ในสไลด์หมายถึงชนิดหายากกลุ่มนี้เท่านั้น · ลายมือใต้ undermusculinized male ในสไลด์หน้า 35 <b>\"testosterone น้อยเกิน\"</b>",
+  "wrong": {
+   "A": "21-hydroxylase deficiency ทำให้ cortisol ต่ำ ACTH สูง และ androgen จากต่อมหมวกไตเกิน จึง virilize ทารก XX ไม่ใช่ทำให้ XY ขาด androgen · จะถูกถ้าทารก 46,XX กำกวม มีมดลูก คลำ gonad ไม่ได้ และ 17-OHP สูงมาก",
+   "C": "Luteoma ของแม่สร้าง androgen ช่วงตั้งครรภ์ ทำให้ทารกหญิง virilize เป็นสาเหตุของ 46,XX DSD ไม่ใช่ 46,XY · จะถูกถ้าทารก 46,XX virilize 17-OHP ปกติ และแม่มีขนดก เสียงแหบ พบก้อนรังไข่ช่วงตั้งครรภ์",
+   "D": "Turner 45,X เป็น sex chromosome DSD ไม่ใช่ 46,XY และภายนอกเป็นหญิงปกติ ไม่กำกวม · จะถูกถ้าวัยรุ่นหญิงตัวเตี้ย คอเป็นพังผืด ไม่มีเต้านม และไม่มีประจำเดือน FSH LH สูง",
+   "E": "Aromatase deficiency ของรกทำให้ androgen สะสม แม่และทารกหญิงจึง virilize เป็นสาเหตุของ 46,XX DSD · จะถูกถ้าทารก 46,XX virilize 17-OHP ปกติ และแม่มีสิว ขนดก เสียงแหบช่วงตั้งครรภ์ที่หายหลังคลอด"
+  },
+  "trap": "ท่องตามสไลด์ว่า 46XY DSD = CAH แล้วเลือก 21-hydroxylase · ต้องคิดกลไก: 21-OH ทำให้ <b>androgen เกิน</b> → virilize XX · ทารก XY ที่ virilize ไม่พอต้องคิดถึง <b>AIS · 5α-reductase · gonadal dysgenesis</b>",
+  "summary": [
+   "46,XY DSD ที่พบบ่อย: androgen insensitivity · 5α-reductase type 2 · gonadal dysgenesis",
+   "21-OH deficiency = androgen เกิน → virilize ทารก XX · ทารก XY อวัยวะเพศปกติแต่ salt-wasting ได้",
+   "CAH ที่ทำให้ XY ขาด virilization (หายาก): 3β-HSD2 · 17α-hydroxylase · lipoid CAH (StAR) · CYP11A1",
+   "เอนไซม์กลุ่มนี้อยู่ในเส้นทางร่วมของต่อมหมวกไตและอัณฑะ จึงขาดทั้ง cortisol และ testosterone",
+   "17α-hydroxylase deficiency: ความดันสูง K ต่ำ · ไม่ salt-wasting เพราะ mineralocorticoid เกิน",
+   "46,XY DSD ราวครึ่งหนึ่งหาสาเหตุไม่ได้แม้ตรวจยีน · ใช้ทีมสหสาขาวางแผนการเลี้ยงดูระยะยาว",
+   "สไลด์หน้า 35 ใส่ CAH ใต้ 46XY DSD → ตีความเป็นชนิดหายากเท่านั้น ไม่ใช่ 21-OH"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ B ความมั่นใจสูง — แต่ไม่เห็นด้วยกับสไลด์หน้า 35 ที่เขียน 46XY DSD: Congenital adrenal hyperplasia โดยไม่ระบุชนิด เพราะ CAH ที่พบบ่อย (21-OH) ทำให้ androgen เกิน · consensus 2016 ให้ AIS 5α-reductase และ gonadal dysgenesis เป็นสาเหตุหลัก",
+  "mnemonic": "<b>'21 ทำ XX เป็นชาย · XY ไม่เป็นชาย คิด AIS · 5-ARD · dysgenesis'</b>",
+  "guide": "Global Disorders of Sex Development Update since 2006 (Lee PA, et al. Horm Res Paediatr 2016;85:158); Endocrine Society Clinical Practice Guideline: Congenital Adrenal Hyperplasia Due to 21-Hydroxylase Deficiency (Speiser PW, et al. J Clin Endocrinol Metab 2018); Campbell-Walsh-Wein Urology 12th ed. (2021) — Pediatric urology; Holcomb and Ashcraft's Pediatric Surgery 7th ed. (2020) — Disorders of sex development",
+  "variants": [
+   "ทารก 46,XY กำกวม cortisol ต่ำ Na ต่ำ K สูง testosterone ต่ำ → 3β-HSD2 deficiency หรือ lipoid CAH",
+   "วัยรุ่น 46,XY เลี้ยงเป็นหญิง ความดันสูง K ต่ำ ไม่มีเต้านม → 17α-hydroxylase deficiency",
+   "ทารกชาย 46,XY อวัยวะเพศปกติ อายุ 2 สัปดาห์ช็อก Na ต่ำ K สูง → salt-wasting 21-OH CAH",
+   "ทารก 46,XY กำกวม testosterone และ LH สูง ไม่ตอบสนองต่อ testosterone → partial androgen insensitivity"
+  ]
+ },
+ "82": {
+  "stem": "A 16-year-old girl with primary amenorrhea has well-developed breasts, sparse pubic and axillary hair, and a short blind-ending vagina. Ultrasound shows no uterus, and there is a firm mass in each groin. Serum testosterone is in the male range. What is the diagnosis?",
+  "opts": [
+   "Müllerian agenesis with normal ovarian function",
+   "45,X Turner syndrome",
+   "5α-reductase type 2 deficiency",
+   "Complete androgen insensitivity",
+   "46,XY complete gonadal dysgenesis"
+  ],
+  "ans": 3,
+  "notes": "สไลด์หน้า 35 — ตัวพิมพ์: <b>CLASSIFICATION</b> • 46XX DSD: musculinized female - Congenital adrenal hyperplasia • 46XY DSD: undermusculinized male - Congenital adrenal hyperplasia • Unclassified forms: syndrome<br>ลายมือ/ไฮไลต์หน้า 35: ไฮไลต์ม่วง: musculinized female · Congenital adrenal hyperplasia (ทั้งสองบรรทัด) · undermusculinized male · syndrome · ลายมือน้ำเงิน: ชี้ 46XX <b>\"มี ovary ปกติทั้ง 2 ข้าง\"</b> · ใต้ musculinized female <b>\"testosterone เยอะเกิน\"</b> · ชี้ 46XY <b>\"testis ปกติทั้ง 2 ข้าง\"</b> · ใต้ undermusculinized male <b>\"testosterone น้อยเกิน\"</b><br>สัญลักษณ์คณะ: ไม่มีสัญลักษณ์ที่พิมพ์มากับสไลด์ (ดาว/สามเหลี่ยม/วงกลม) และไม่มีกากบาท → ถือเป็นหน้าสำคัญทุกหน้า",
+  "kimg": [
+   "l32_p35"
+  ],
+  "src": "L32 Common pediatric urologic problems · สไลด์หน้า 35 · ไม่มีสัญลักษณ์คณะ · ตัวพิมพ์ + ลายมือ + ไฮไลต์",
+  "tags": [
+   "Urology"
+  ],
+  "interp": "วัยรุ่นหญิงไม่มีประจำเดือน เต้านมโตดี ขนน้อย ช่องคลอดสั้นตัน ไม่มีมดลูก ก้อนที่ขาหนีบสองข้าง testosterone ระดับชาย → ถามการวินิจฉัย · ต้องรู้ภาพคลาสสิกของ CAIS",
+  "why": "<b>Complete androgen insensitivity (CAIS)</b> เป็น 46,XY DSD ที่<b>ตัวรับ androgen ใช้ไม่ได้เลย</b> (ยีน AR บน X) · อัณฑะปกติสร้าง testosterone ระดับชายและ <b>AMH</b> ครบ → ไม่มีมดลูกและท่อนำไข่ ช่องคลอดส่วนบนจึงไม่เกิด เหลือ<b>ช่องคลอดสั้นตัน</b> · เนื้อเยื่อตอบสนองต่อ androgen ไม่ได้ ภายนอกจึงเป็นหญิงสมบูรณ์ ขนหัวหน่าวและขนรักแร้น้อย · testosterone ส่วนเกินถูก aromatase เปลี่ยนเป็น estrogen ทำให้<b>เต้านมโตดี</b> · อัณฑะมักอยู่ในช่องท้องหรือขาหนีบ จึงมาด้วยไส้เลื่อนในเด็กหญิง (เด็กหญิงที่มีไส้เลื่อนขาหนีบราว 1–2% เป็น CAIS) หรือ primary amenorrhea ในวัยรุ่น · ความเสี่ยงมะเร็งของ gonad ก่อนวัยผู้ใหญ่ต่ำ จึงมักเลื่อน<b>ตัด gonad หลังวัยรุ่น</b>เพื่อให้เข้าวัยเองตามธรรมชาติ · สไลด์หน้า 35 ลายมือชี้ 46XY \"testis ปกติทั้ง 2 ข้าง\" และสไลด์หน้า 35 <b>\"46XY DSD: undermusculinized male\"</b>",
+  "wrong": {
+   "A": "Müllerian agenesis (MRKH) เป็น 46,XX ไม่มีมดลูกและช่องคลอดส่วนบนเหมือนกัน แต่รังไข่ปกติ ขนหัวหน่าวปกติ และ testosterone ระดับหญิง · จะถูกถ้าวัยรุ่นหญิงไม่มีประจำเดือน เต้านมและขนปกติ ไม่มีมดลูก และ karyotype 46,XX",
+   "B": "Turner 45,X ไม่มีประจำเดือนเช่นกัน แต่ตัวเตี้ย ไม่มีเต้านม มีมดลูกขนาดเล็ก และ FSH LH สูงจากรังไข่ล้มเหลว · จะถูกถ้าวัยรุ่นหญิงสูง 140 cm ไม่มีเต้านม คอเป็นพังผืด และ estrogen ต่ำ",
+   "C": "5α-reductase deficiency ทำให้ทารก XY กำกวมแรกเกิด แต่ช่วงวัยรุ่น testosterone สูงขึ้นจน virilize เสียงแตก กล้ามเนื้อมาก ไม่ได้มีเต้านมโต · จะถูกถ้าเด็กที่เลี้ยงเป็นหญิงช่วงวัยรุ่นมี clitoris โตขึ้น เสียงทุ้ม และ T:DHT สูง",
+   "E": "Swyer syndrome มี streak gonad ที่ไม่สร้างฮอร์โมน จึง<b>ไม่มีเต้านม</b> ไม่มี AMH จึง<b>มีมดลูก</b> ตรงข้ามกับโจทย์ · จะถูกถ้าวัยรุ่นหญิง 46,XY ไม่มีเต้านม มีมดลูก FSH LH สูง และ gonad เป็นแถบพังผืด"
+  },
+  "trap": "เห็นไม่มีมดลูกแล้วตอบ MRKH · ตัวแยกคือ<b>ขนน้อย + ก้อนที่ขาหนีบ + testosterone ระดับชาย</b> = มีอัณฑะแต่ androgen ออกฤทธิ์ไม่ได้ = CAIS",
+  "summary": [
+   "CAIS: 46,XY · ตัวรับ androgen ใช้ไม่ได้ · ภายนอกเป็นหญิงสมบูรณ์ · ไม่มีมดลูก",
+   "เต้านมโตดีจาก testosterone ถูกเปลี่ยนเป็น estrogen · ขนหัวหน่าวและขนรักแร้น้อย",
+   "อัณฑะสร้าง AMH → ไม่มีมดลูกและท่อนำไข่ · ช่องคลอดสั้นตัน · testosterone และ LH สูง",
+   "มาด้วยไส้เลื่อนขาหนีบในเด็กหญิง (ราว 1–2% เป็น CAIS) หรือ primary amenorrhea ในวัยรุ่น",
+   "MRKH: 46,XX ไม่มีมดลูก แต่ขนปกติ รังไข่ปกติ testosterone ระดับหญิง มีบุตรได้ด้วยอุ้มบุญ",
+   "Swyer: 46,XY streak gonad → ไม่มีเต้านม มีมดลูก เสี่ยงมะเร็งสูง ตัด gonad ทันที",
+   "CAIS: มะเร็ง gonad ก่อนวัยผู้ใหญ่ต่ำ → มักเลื่อนตัด gonad หลังวัยรุ่น แล้วให้ estrogen"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ D ความมั่นใจสูง — สไลด์หน้า 35 ให้ 46XY DSD เป็น undermusculinized male พร้อมลายมือ testis ปกติทั้ง 2 ข้าง และ testosterone น้อยเกิน ซึ่ง CAIS คือขั้นสุดของการออกฤทธิ์ไม่ได้ · consensus 2016 และ Campbell อธิบายภาพเดียวกัน",
+  "mnemonic": "<b>'นมสวย ขนน้อย ไม่มีมดลูก มีไข่ที่ขาหนีบ = CAIS'</b>",
+  "guide": "Global Disorders of Sex Development Update since 2006 (Lee PA, et al. Horm Res Paediatr 2016;85:158); Campbell-Walsh-Wein Urology 12th ed. (2021) — Pediatric urology; Holcomb and Ashcraft's Pediatric Surgery 7th ed. (2020) — Disorders of sex development; Hughes IA, et al. Androgen insensitivity syndrome (Lancet 2012;380:1419)",
+  "variants": [
+   "เด็กหญิง 3 ขวบผ่าตัดไส้เลื่อนขาหนีบสองข้างพบอัณฑะในถุงไส้เลื่อน → CAIS ตรวจ karyotype วางแผนกับทีม",
+   "วัยรุ่นหญิงไม่มีประจำเดือน ขนปกติ ไม่มีมดลูก 46,XX → MRKH ทำ vaginal dilation หรือผ่าตัดสร้างช่องคลอด",
+   "วัยรุ่นหญิง 46,XY ไม่มีเต้านม มีมดลูก gonad เป็น streak → Swyer ตัด gonad ทันทีเพราะเสี่ยงมะเร็ง",
+   "เด็กที่เลี้ยงเป็นหญิงช่วงวัยรุ่นเสียงทุ้ม clitoris โตขึ้น T:DHT สูง → 5α-reductase type 2 deficiency"
+  ]
+ },
+ "83": {
+  "stem": "A 46,XY boy with cloacal exstrophy has normal testes and hormones but a split phallus. Which DSD group fits?",
+  "opts": [
+   "46,XX DSD from androgen excess",
+   "Unclassified syndromic form",
+   "Sex chromosome DSD",
+   "Ovotesticular DSD",
+   "46,XY DSD from androgen insensitivity"
+  ],
+  "ans": 1,
+  "notes": "สไลด์หน้า 35 — ตัวพิมพ์: <b>CLASSIFICATION</b> • 46XX DSD: musculinized female - Congenital adrenal hyperplasia • 46XY DSD: undermusculinized male - Congenital adrenal hyperplasia • Unclassified forms: syndrome<br>ลายมือ/ไฮไลต์หน้า 35: ไฮไลต์ม่วง: musculinized female · Congenital adrenal hyperplasia (ทั้งสองบรรทัด) · undermusculinized male · syndrome · ลายมือน้ำเงิน: ชี้ 46XX <b>\"มี ovary ปกติทั้ง 2 ข้าง\"</b> · ใต้ musculinized female <b>\"testosterone เยอะเกิน\"</b> · ชี้ 46XY <b>\"testis ปกติทั้ง 2 ข้าง\"</b> · ใต้ undermusculinized male <b>\"testosterone น้อยเกิน\"</b><br>สัญลักษณ์คณะ: ไม่มีสัญลักษณ์ที่พิมพ์มากับสไลด์ (ดาว/สามเหลี่ยม/วงกลม) และไม่มีกากบาท → ถือเป็นหน้าสำคัญทุกหน้า",
+  "kimg": [
+   "l32_p35"
+  ],
+  "src": "L32 Common pediatric urologic problems · สไลด์หน้า 35 · ไม่มีสัญลักษณ์คณะ · ตัวพิมพ์ + ลายมือ + ไฮไลต์",
+  "tags": [
+   "Urology"
+  ],
+  "interp": "เด็ก 46,XY cloacal exstrophy อัณฑะและฮอร์โมนปกติ แต่องคชาตแยกสองซีก → ถามว่าจัดอยู่กลุ่ม DSD ใด · ต้องรู้ว่าความผิดรูปจากกลุ่มอาการหรือโครงสร้าง ไม่ใช่ฮอร์โมน = unclassified/syndromic",
+  "why": "สไลด์แบ่ง DSD เป็นกลุ่มตาม<b>กลไก</b>: ความผิดปกติของโครโมโซมหรือ gonad (Klinefelter, Turner, 46XX male, ovotesticular) · <b>46XX DSD</b> จาก androgen เกิน · <b>46XY DSD</b> จาก androgen ไม่พอ และกลุ่มสุดท้ายคือ <b>unclassified forms: syndrome</b> ซึ่งอวัยวะเพศผิดรูปจาก<b>ความผิดปกติของโครงสร้างตัวอ่อน</b>หรือเป็นส่วนหนึ่งของกลุ่มอาการ ทั้งที่โครโมโซม gonad และฮอร์โมนปกติ · cloacal exstrophy เป็นตัวอย่างชัด: ผนังหน้าท้องส่วนล่างและ cloacal membrane ปิดไม่สมบูรณ์ องคชาตจึงแยกเป็นสองซีกและเล็ก แม้อัณฑะและ testosterone ปกติ · ตัวอย่างอื่น เช่น MRKH และ vaginal atresia ในหญิง หรือ hypospadias รุนแรงที่ไม่พบสาเหตุทางฮอร์โมน · การจัดกลุ่มแบบ Chicago 2006 ใส่ภาวะกลุ่มนี้ไว้ใน 'other' ของ 46,XY หรือ 46,XX DSD · ไฮไลต์ม่วงในสไลด์หน้า 35 <b>\"Unclassified forms: syndrome\"</b>",
+  "wrong": {
+   "A": "46,XX DSD จาก androgen เกินต้องมี karyotype XX รังไข่ปกติ และภายนอก virilize ไม่ใช่ทารก XY ที่อัณฑะปกติ · จะถูกถ้าทารก 46,XX มี clitoromegaly labioscrotal fusion มีมดลูก และ 17-OHP สูงมาก",
+   "C": "Sex chromosome DSD ต้องมีจำนวนหรือโครงสร้างโครโมโซมเพศผิดปกติ เช่น 45,X หรือ 47,XXY แต่ในโจทย์ karyotype 46,XY ปกติ · จะถูกถ้าวัยรุ่นชายตัวสูง อัณฑะเล็กแข็ง gynecomastia และ karyotype 47,XXY",
+   "D": "Ovotesticular DSD ต้องมีทั้งเนื้อรังไข่และอัณฑะ แต่ในโจทย์อัณฑะปกติสองข้าง · จะถูกถ้าทารกกำกวม คลำ gonad ได้ข้างเดียว และ biopsy ตามแนวยาวพบทั้ง follicle และ seminiferous tubule",
+   "E": "Androgen insensitivity ทำให้ภายนอกขาด virilization เพราะตัวรับใช้ไม่ได้ แต่ไม่ทำให้องคชาตแยกสองซีกร่วมกับผนังท้องเปิด · จะถูกถ้าทารก 46,XY กำกวม testosterone และ LH สูง แต่องคชาตไม่ตอบสนองต่อ testosterone ที่ฉีด"
+  },
+  "trap": "เห็น 46,XY ที่องคชาตผิดรูปแล้วรีบตอบ androgen insensitivity · ฮอร์โมนและอัณฑะ<b>ปกติ</b> ความผิดรูปมาจาก<b>โครงสร้างตัวอ่อน</b> = unclassified/syndromic",
+  "summary": [
+   "สไลด์จัด DSD เป็น: gonadal/chromosome · 46XX DSD · 46XY DSD · ovotesticular · unclassified",
+   "Unclassified forms: อวัยวะเพศผิดรูปจากโครงสร้างตัวอ่อนหรือกลุ่มอาการ โดยฮอร์โมนปกติ",
+   "ตัวอย่างในชาย: cloacal exstrophy · hypospadias รุนแรงที่ไม่พบสาเหตุทางฮอร์โมน",
+   "ตัวอย่างในหญิง: MRKH (Müllerian agenesis) · vaginal atresia · cloacal anomaly",
+   "Cloacal exstrophy: ผนังท้องส่วนล่างเปิด bladder แยกสองซีก องคชาตแยกสองซีก มักมี omphalocele",
+   "Chicago 2006 ใส่ภาวะกลุ่มนี้ไว้ใน 'other' ของ 46,XY DSD หรือ 46,XX DSD",
+   "ดูแลโดยทีมสหสาขา: ศัลยแพทย์เด็ก ศัลยแพทย์ระบบปัสสาวะ ต่อมไร้ท่อ จิตแพทย์ และครอบครัว"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ B ความมั่นใจปานกลาง-สูง — สไลด์หน้า 35 ใช้คำ Unclassified forms: syndrome สำหรับกลุ่มนี้ · ใน consensus 2016 ที่ใช้ Chicago 2006 ภาวะเดียวกันอยู่ใน 46,XY DSD กลุ่ม other ดังนั้นชื่อกลุ่มต่างกันตามระบบ แต่หลักคือฮอร์โมนปกติ",
+  "mnemonic": "<b>'ฮอร์โมนปกติ โครโมโซมปกติ แต่รูปร่างผิด = กลุ่มอาการ (unclassified)'</b>",
+  "guide": "Global Disorders of Sex Development Update since 2006 (Lee PA, et al. Horm Res Paediatr 2016;85:158); Campbell-Walsh-Wein Urology 12th ed. (2021) — Pediatric urology; Holcomb and Ashcraft's Pediatric Surgery 7th ed. (2020) — Exstrophy–epispadias complex; Disorders of sex development",
+  "variants": [
+   "วัยรุ่นหญิง 46,XX ไม่มีมดลูก รังไข่และฮอร์โมนปกติ → MRKH อยู่ในกลุ่ม unclassified หรือ 46,XX other",
+   "ทารก 46,XY hypospadias รุนแรง ฮอร์โมนและยีนปกติทั้งหมด → unclassified ยังผ่าซ่อมตามปกติ",
+   "ทารก cloacal exstrophy มี omphalocele imperforate anus และ spina bifida → OEIS complex ทีมสหสาขาวางแผน",
+   "ทารก 46,XY กำกวม T:DHT สูงหลังกระตุ้น hCG → 5α-reductase deficiency อยู่ในกลุ่ม 46,XY DSD"
+  ]
+ },
+ "84": {
+  "stem": "When examining a newborn with ambiguous genitalia, what is the first key physical step?",
+  "opts": [
+   "Measure clitoral width with calipers",
+   "Palpate for gonads along the path of descent",
+   "Perform a retrograde genitogram",
+   "Arrange diagnostic laparoscopy",
+   "Assign sex by phallic size and register the infant before discharge"
+  ],
+  "ans": 1,
+  "notes": "สไลด์หน้า 36 — ตัวพิมพ์: <b>EVALUATION</b> • Identify the gonads - Testis: palpation along descended tract - Ovary: ultrasonography • Chromosomal study, hormonal evaluation • Serum electrolyte: CAH, salt-wasting type: hyponatremia -> life threatening condition<br>ลายมือ/ไฮไลต์หน้า 36: ไฮไลต์ม่วง: gonads · palpation along descended tract · ultrasonography · Chromosomal · hormonal · Serum electrolyte: CAH, salt-wasting type: hyponatremia -> life threatening condition · ลายมือน้ำเงิน: ข้าง ultrasonography <b>\"ดู uterus, proximal vagina ด้วย\"</b> · เหนือ hormonal <b>\"e.g. FSH, LH, testosterone, estrogen\"</b> · เหนือ Serum electrolyte <b>\"* ตรวจเสมอ\"</b> · ใต้ hyponatremia <b>\"จาก aldosterone ต่ำ\"</b><br>สัญลักษณ์คณะ: ไม่มีสัญลักษณ์ที่พิมพ์มากับสไลด์ (ดาว/สามเหลี่ยม/วงกลม) และไม่มีกากบาท → ถือเป็นหน้าสำคัญทุกหน้า",
+  "kimg": [
+   "l32_p36"
+  ],
+  "src": "L32 Common pediatric urologic problems · สไลด์หน้า 36 · ไม่มีสัญลักษณ์คณะ · ตัวพิมพ์ + ลายมือ + ไฮไลต์",
+  "tags": [
+   "Urology"
+  ],
+  "interp": "ถามขั้นตอนตรวจร่างกายแรกที่สำคัญในทารกอวัยวะเพศกำกวม · ต้องรู้ว่าต้องหา gonad ก่อน โดยคลำตามทางเคลื่อนลงของอัณฑะ ตั้งแต่ช่องท้องผ่านขาหนีบถึง labioscrotal fold",
+  "why": "สไลด์ให้การประเมิน DSD เริ่มที่ <b>Identify the gonads</b> เพราะการมีหรือไม่มี gonad ที่คลำได้<b>แบ่งการวินิจฉัยออกเป็นสองทางทันที</b> · วิธีคือคลำ<b>ตามทางเคลื่อนลงของอัณฑะ</b> จากช่องท้องส่วนล่าง ผ่าน inguinal canal ลงถึง labioscrotal fold ใช้มือหนึ่งรีดจาก anterior superior iliac spine ลงมา อีกมือคอยรับ ทำในห้องอุ่นขณะทารกสงบ · gonad ที่คลำได้ต่ำกว่า inguinal ring <b>เกือบทั้งหมดเป็นอัณฑะหรือ ovotestis</b> เพราะรังไข่แทบไม่เคลื่อนลง จึงลดโอกาส 46,XX CAH ลงมาก · ถ้าคลำไม่ได้ทั้งสองข้าง ต้องคิด 46,XX CAH ก่อน · ร่วมกับตรวจความยาวและความกว้างของ phallus ตำแหน่งรูเปิด จำนวนรู labioscrotal fusion ความดันเลือดและภาวะขาดน้ำ · ไฮไลต์ม่วงในสไลด์หน้า 36 <b>\"Identify the gonads - Testis: palpation along descended tract\"</b>",
+  "wrong": {
+   "A": "วัดขนาด clitoris หรือ phallus เป็นส่วนหนึ่งของการตรวจ แต่ไม่แบ่งทางวินิจฉัยได้เท่าการหา gonad · จะถูกถ้าได้คลำ gonad แล้ว และต้องบันทึกขนาด phallus เพื่อให้คะแนน external masculinization score หรือ Prader stage",
+   "C": "Genitogram ใช้ดูกายวิภาคของ urogenital sinus ความยาว common channel และตำแหน่งรอยต่อ vagina กับ urethra เป็นการตรวจขั้นต่อมา · จะถูกถ้าทารก CAH ที่วินิจฉัยแล้ว มีรูเปิดเดียว และกำลังวางแผนผ่าตัด",
+   "D": "Laparoscopy เป็นหัตถการรุกล้ำ ใช้ดูและ biopsy gonad เมื่อการตรวจที่ไม่รุกล้ำยังสรุปไม่ได้ ไม่ใช่ขั้นแรก · จะถูกถ้าทารกกำกวม karyotype และฮอร์โมนไม่ชัด US หา gonad ไม่พบ และต้องการชิ้นเนื้อยืนยันชนิด gonad",
+   "E": "การระบุเพศจากขนาด phallus แล้วรีบจดทะเบียนเสี่ยงผิดพลาดที่ย้อนแก้ยาก เพราะ 46,XX CAH อาจมี phallus ใหญ่ · ไม่มีสถานการณ์ใดที่ควรระบุเพศทารกกำกวมจากขนาด phallus อย่างเดียว ต้องรอทีมสหสาขาประเมินครบ"
+  },
+  "trap": "ข้ามไปส่งตรวจภาพหรือวัด phallus ก่อน · ขั้นแรกคือ<b>คลำหา gonad</b> เพราะคลำได้ = มักเป็นอัณฑะ ส่วนคลำไม่ได้ = คิด 46,XX CAH ก่อน",
+  "summary": [
+   "ขั้นแรกของการตรวจทารก DSD: identify the gonads → คลำตามทางเคลื่อนลงของอัณฑะ",
+   "รีดจาก anterior superior iliac spine ผ่าน inguinal canal ลงถึง labioscrotal fold ด้วยสองมือ",
+   "Gonad ที่คลำได้ต่ำกว่า inguinal ring เกือบทั้งหมดเป็นอัณฑะหรือ ovotestis ไม่ใช่รังไข่",
+   "คลำ gonad ไม่ได้ทั้งสองข้าง → คิด 46,XX CAH ก่อน · ตรวจ 17-OHP และ electrolytes",
+   "ตรวจร่วม: ขนาด phallus · ตำแหน่งรูเปิด · จำนวนรู · labioscrotal fusion · ความดันเลือด",
+   "Ovary และ uterus: ใช้ ultrasonography ดูพร้อม proximal vagina (ลายมือสไลด์หน้า 36)",
+   "Genitogram และ laparoscopy เป็นขั้นต่อมาเมื่อวางแผนผ่าตัดหรือการตรวจอื่นยังสรุปไม่ได้"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ B ความมั่นใจสูง — สไลด์หน้า 36 เริ่มหัวข้อ EVALUATION ด้วย Identify the gonads และ Testis: palpation along descended tract ไฮไลต์ม่วง · consensus 2016 ให้การคลำ gonad เป็นข้อมูลแรกที่กำหนดทางวินิจฉัยเช่นกัน",
+  "mnemonic": "<b>'กำกวมเมื่อไร มือคลำหาไข่ก่อน'</b>",
+  "guide": "Global Disorders of Sex Development Update since 2006 (Lee PA, et al. Horm Res Paediatr 2016;85:158); Campbell-Walsh-Wein Urology 12th ed. (2021) — Pediatric urology; Holcomb and Ashcraft's Pediatric Surgery 7th ed. (2020) — Evaluation of ambiguous genitalia",
+  "variants": [
+   "ทารกกำกวม คลำ gonad ได้สองข้างที่ labioscrotal fold → มักเป็นอัณฑะ คิด 46,XY DSD ส่ง karyotype",
+   "ทารกกำกวม คลำ gonad ไม่ได้ทั้งสองข้าง → คิด 46,XX CAH ก่อน ตรวจ 17-OHP electrolytes และ US",
+   "ทารกกำกวม คลำ gonad ได้ข้างเดียว → คิด mixed gonadal dysgenesis หรือ ovotesticular DSD",
+   "ทารก CAH รูเปิดเดียวที่ฝีเย็บ กำลังวางแผนผ่าตัด → genitogram ดู urogenital sinus และ common channel"
+  ]
+ },
+ "85": {
+  "stem": "A newborn with ambiguous genitalia has no palpable gonads. Pelvic ultrasound is ordered as part of the first-line evaluation. What is it mainly used to identify?",
+  "opts": [
+   "Testicular microlithiasis",
+   "Bladder wall thickening from reflux",
+   "Renal scarring from prenatal infection",
+   "Uterus, ovaries and upper vagina",
+   "Adrenal size to confirm the exact enzyme defect"
+  ],
+  "ans": 3,
+  "notes": "สไลด์หน้า 36 — ตัวพิมพ์: <b>EVALUATION</b> • Identify the gonads - Testis: palpation along descended tract - Ovary: ultrasonography • Chromosomal study, hormonal evaluation • Serum electrolyte: CAH, salt-wasting type: hyponatremia -> life threatening condition<br>ลายมือ/ไฮไลต์หน้า 36: ไฮไลต์ม่วง: gonads · palpation along descended tract · ultrasonography · Chromosomal · hormonal · Serum electrolyte: CAH, salt-wasting type: hyponatremia -> life threatening condition · ลายมือน้ำเงิน: ข้าง ultrasonography <b>\"ดู uterus, proximal vagina ด้วย\"</b> · เหนือ hormonal <b>\"e.g. FSH, LH, testosterone, estrogen\"</b> · เหนือ Serum electrolyte <b>\"* ตรวจเสมอ\"</b> · ใต้ hyponatremia <b>\"จาก aldosterone ต่ำ\"</b><br>สัญลักษณ์คณะ: ไม่มีสัญลักษณ์ที่พิมพ์มากับสไลด์ (ดาว/สามเหลี่ยม/วงกลม) และไม่มีกากบาท → ถือเป็นหน้าสำคัญทุกหน้า",
+  "kimg": [
+   "l32_p36"
+  ],
+  "src": "L32 Common pediatric urologic problems · สไลด์หน้า 36 · ไม่มีสัญลักษณ์คณะ · ตัวพิมพ์ + ลายมือ + ไฮไลต์",
+  "tags": [
+   "Urology"
+  ],
+  "interp": "ทารกกำกวม คลำ gonad ไม่ได้ ส่ง US อุ้งเชิงกรานเป็นการตรวจขั้นแรก → ถามว่า US ใช้ดูอะไรเป็นหลัก · ต้องรู้ว่าใช้หามดลูก รังไข่ และช่องคลอดส่วนบน",
+  "why": "สไลด์ให้ <b>Ovary: ultrasonography</b> และลายมือเติมว่า<b>ดู uterus, proximal vagina ด้วย</b> · US เป็นการตรวจที่ไม่รุกล้ำ ไม่มีรังสี ทำข้างเตียงได้ และช่วยแยกทางวินิจฉัยได้มาก: <b>มีมดลูก</b> แปลว่าไม่มีเนื้ออัณฑะที่สร้าง AMH พอ ชวนคิด <b>46,XX DSD เช่น CAH</b> หรือ gonadal dysgenesis · <b>ไม่มีมดลูก</b> แปลว่ามีอัณฑะสร้าง AMH ชวนคิด 46,XY DSD กลุ่ม androgen · ในช่วงไม่กี่วันแรกหลังคลอดมดลูกเห็นง่ายเพราะ estrogen จากแม่ยังกระตุ้นอยู่ · US อาจเห็นต่อมหมวกไตโตรอยหยัก (cerebriform) ใน CAH ได้ แต่ไม่ใช่ตัวยืนยันชนิดเอนไซม์ ซึ่งต้องใช้ 17-OHP · ถ้า US ไม่ชัดอาจใช้ MRI genitogram หรือ laparoscopy ต่อ · ลายมือข้าง ultrasonography ในสไลด์หน้า 36 <b>\"ดู uterus, proximal vagina ด้วย\"</b>",
+  "wrong": {
+   "A": "Microlithiasis เป็นจุดหินปูนในอัณฑะที่พบจาก US ถุงอัณฑะ ใช้ในเด็กโตหรือผู้ใหญ่ ไม่ใช่เป้าหมายในทารกกำกวม · จะถูกถ้าเด็กชายที่เคยผ่าตัด orchiopexy มาตรวจ US ถุงอัณฑะเพราะคลำได้ก้อน แล้วพบจุดหินปูนกระจายทั่วอัณฑะ",
+   "B": "ความหนาของผนัง bladder ใช้ประเมิน bladder outlet obstruction หรือ neurogenic bladder ไม่ใช่การหาอวัยวะเพศภายใน · จะถูกถ้าทารกชายปัสสาวะไม่พุ่ง US พบ bladder ผนังหนาและท่อไตโป่งสองข้าง สงสัย posterior urethral valve",
+   "C": "แผลเป็นที่ไตประเมินด้วย DMSA ไม่ใช่ US อุ้งเชิงกราน และไม่เกี่ยวกับการแยกชนิด DSD · จะถูกถ้าเด็กที่เคยมี febrile UTI หลายครั้งต้องประเมินว่ามี renal scar หรือไม่ ซึ่งใช้ DMSA scan หลังหายติดเชื้อ",
+   "E": "ต่อมหมวกไตโตรอยหยักบน US สนับสนุน CAH แต่บอกชนิดเอนไซม์ไม่ได้ ต้องยืนยันด้วยฮอร์โมน · ไม่มีสถานการณ์ใดที่ใช้ขนาดต่อมหมวกไตบน US ยืนยันชนิดเอนไซม์ เพราะต้องใช้ 17-OHP หรือ ACTH stimulation และตรวจยีน"
+  },
+  "trap": "คิดว่า US ใช้ยืนยัน CAH จากต่อมหมวกไต · หน้าที่หลักคือ<b>หามดลูก รังไข่ และ proximal vagina</b> ซึ่งบอกว่ามี AMH หรือไม่และแยกทางวินิจฉัย",
+  "summary": [
+   "US ใน DSD: หา uterus · ovary · proximal vagina · ไม่มีรังสี ทำข้างเตียงได้",
+   "มีมดลูก → ไม่มี AMH เพียงพอ → คิด 46,XX DSD (CAH) หรือ gonadal dysgenesis",
+   "ไม่มีมดลูก → มีอัณฑะสร้าง AMH → คิด 46,XY DSD กลุ่ม androgen ไม่พอหรือออกฤทธิ์ไม่ได้",
+   "ช่วงไม่กี่วันแรกมดลูกเห็นง่ายเพราะ estrogen จากแม่ · หลังจากนั้นมดลูกเล็กลงเห็นยากขึ้น",
+   "ต่อมหมวกไตโตรอยหยัก (cerebriform) บน US สนับสนุน CAH แต่ยืนยันด้วย 17-OHP ไม่ใช่ภาพ",
+   "US ไม่ชัด → MRI · genitogram ดู urogenital sinus · laparoscopy ดูและ biopsy gonad",
+   "Testis หาโดยคลำตามทางเคลื่อนลง · ovary uterus และ proximal vagina หาด้วย US"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ D ความมั่นใจสูง — สไลด์หน้า 36 เขียน Ovary: ultrasonography และลายมือเติม ดู uterus, proximal vagina ด้วย ตรงคำตอบทั้งสามส่วน · consensus 2016 ใช้ US อุ้งเชิงกรานเป็นการตรวจภาพขั้นแรกในทารกกำกวม",
+  "mnemonic": "<b>'US กำกวม: หามดลูก-รังไข่-ช่องคลอดบน = มี AMH ไหม'</b>",
+  "guide": "Global Disorders of Sex Development Update since 2006 (Lee PA, et al. Horm Res Paediatr 2016;85:158); Campbell-Walsh-Wein Urology 12th ed. (2021) — Pediatric urology; Holcomb and Ashcraft's Pediatric Surgery 7th ed. (2020) — Evaluation of ambiguous genitalia",
+  "variants": [
+   "ทารกกำกวม คลำ gonad ไม่ได้ US พบมดลูกชัด → คิด 46,XX CAH ตรวจ 17-OHP และ electrolytes",
+   "ทารกกำกวม คลำ gonad ได้สองข้าง US ไม่พบมดลูก → 46,XY DSD ตรวจ testosterone DHT และ AMH",
+   "ทารกกำกวม US หามดลูกและ gonad ไม่ชัด → MRI หรือ genitogram และ laparoscopy ถ้ายังสรุปไม่ได้",
+   "ทารก 46,XY กำกวม US พบมดลูก AMH ต่ำ → gonadal dysgenesis ระวังมะเร็งของ gonad ในระยะยาว"
+  ]
+ },
+ "86": {
+  "stem": "A newborn has an enlarged phallus with a perineal opening and bifid labioscrotal folds. A soft 1-cm gonad is felt in each labioscrotal fold. The team suspects congenital adrenal hyperplasia because it is the most common cause of ambiguous genitalia. Which conclusion is most appropriate?",
+  "opts": [
+   "Start hydrocortisone now because CAH is confirmed",
+   "The palpable gonads are probably descended ovaries",
+   "Palpable gonads exclude a disorder of sex development",
+   "Testes are likely, so 46,XX CAH becomes unlikely",
+   "Electrolytes are unnecessary because the examination has excluded CAH"
+  ],
+  "ans": 3,
+  "notes": "สไลด์หน้า 36 — ตัวพิมพ์: <b>EVALUATION</b> • Identify the gonads - Testis: palpation along descended tract - Ovary: ultrasonography • Chromosomal study, hormonal evaluation • Serum electrolyte: CAH, salt-wasting type: hyponatremia -> life threatening condition<br>ลายมือ/ไฮไลต์หน้า 36: ไฮไลต์ม่วง: gonads · palpation along descended tract · ultrasonography · Chromosomal · hormonal · Serum electrolyte: CAH, salt-wasting type: hyponatremia -> life threatening condition · ลายมือน้ำเงิน: ข้าง ultrasonography <b>\"ดู uterus, proximal vagina ด้วย\"</b> · เหนือ hormonal <b>\"e.g. FSH, LH, testosterone, estrogen\"</b> · เหนือ Serum electrolyte <b>\"* ตรวจเสมอ\"</b> · ใต้ hyponatremia <b>\"จาก aldosterone ต่ำ\"</b><br>สัญลักษณ์คณะ: ไม่มีสัญลักษณ์ที่พิมพ์มากับสไลด์ (ดาว/สามเหลี่ยม/วงกลม) และไม่มีกากบาท → ถือเป็นหน้าสำคัญทุกหน้า",
+  "kimg": [
+   "l32_p36"
+  ],
+  "src": "L32 Common pediatric urologic problems · สไลด์หน้า 36 · ไม่มีสัญลักษณ์คณะ · ตัวพิมพ์ + ลายมือ + ไฮไลต์",
+  "tags": [
+   "Urology"
+  ],
+  "interp": "ทารกกำกวม รูเปิดที่ฝีเย็บ labioscrotal fold แยกสองซีก คลำ gonad ได้สองข้าง ทีมคิด CAH เพราะพบบ่อยที่สุด → ถามข้อสรุปที่เหมาะ · ต้องรู้ว่า gonad ที่คลำได้มักเป็นอัณฑะ ทำให้ 46,XX CAH ไม่น่าเป็น",
+  "why": "แม้ <b>46,XX CAH</b> จะเป็นสาเหตุที่พบบ่อยที่สุดของอวัยวะเพศกำกวม แต่ข้อมูลจากการตรวจร่างกายสำคัญกว่าความชุก · ใน CAH gonad เป็น<b>รังไข่ซึ่งไม่เคลื่อนลง</b> จึง<b>คลำไม่ได้</b> · เมื่อ<b>คลำ gonad ได้ทั้งสองข้างใน labioscrotal fold</b> gonad นั้นเกือบทั้งหมดเป็น<b>อัณฑะ</b> (หรือบางครั้ง ovotestis) ทารกจึงน่าจะเป็น <b>46,XY DSD</b> เช่น partial androgen insensitivity หรือ 5α-reductase deficiency มากกว่า · ขั้นต่อไปคือ karyotype testosterone DHT AMH และ US ดูว่าไม่มีมดลูก · อย่างไรก็ตาม<b>ยังต้องตรวจ electrolytes</b>ตามหลัก เพราะ CAH ชนิดหายากบางชนิด (3β-HSD2, lipoid CAH) ทำให้ทารก XY กำกวมและ salt-wasting ได้ · การให้ hydrocortisone ก่อนเจาะ 17-OHP จะกดฮอร์โมนจนแปลผลไม่ได้ · ไฮไลต์ม่วงในสไลด์หน้า 36 <b>\"Testis: palpation along descended tract\"</b>",
+  "wrong": {
+   "A": "CAH ยังไม่ได้ยืนยัน และการให้ hydrocortisone ก่อนเจาะ 17-OHP จะกดฮอร์โมนจนแปลผลไม่ได้ · จะถูกถ้าทารกกำกวมคลำ gonad ไม่ได้ เจาะ 17-OHP แล้ว และตอนนี้ช็อก Na ต่ำ K สูง ต้องให้ hydrocortisone ทันที",
+   "B": "รังไข่แทบไม่เคลื่อนลงผ่าน inguinal canal เพราะไม่มี gubernaculum ที่ทำงานแบบอัณฑะ gonad ที่คลำได้ใน labioscrotal fold จึงไม่ใช่รังไข่ · ไม่มีสถานการณ์ใดที่ควรสรุปว่า gonad ใน labioscrotal fold ของทารกกำกวมคือรังไข่โดยไม่ biopsy",
+   "C": "การคลำ gonad ได้ไม่ได้ตัด DSD เพราะ 46,XY DSD ส่วนใหญ่มีอัณฑะที่คลำได้ แต่ภายนอกยังกำกวม · จะถูกถ้าทารกมีอวัยวะเพศชายปกติทุกอย่าง รูเปิดที่ปลาย glans และคลำอัณฑะได้ในถุงทั้งสองข้าง",
+   "E": "การตรวจร่างกายลดโอกาส 46,XX CAH แต่ไม่ตัด CAH ชนิดหายากที่ทำให้ XY กำกวมและ salt-wasting ได้ จึงต้องตรวจ electrolytes ทุกราย · ไม่มีสถานการณ์ใดที่ละเว้น electrolytes ในทารกกำกวม เพราะสไลด์ระบุว่าต้องตรวจเสมอ"
+  },
+  "trap": "ยึดความชุกว่า CAH พบบ่อยที่สุดจนมองข้ามการตรวจร่างกาย · <b>คลำ gonad ได้สองข้าง = มักเป็นอัณฑะ</b> → 46,XX CAH ไม่น่าเป็น แต่ยังต้องเจาะ electrolytes",
+  "summary": [
+   "46,XX CAH: gonad เป็นรังไข่ที่ไม่เคลื่อนลง → คลำ gonad ไม่ได้ทั้งสองข้าง",
+   "คลำ gonad ได้ใน labioscrotal fold → เกือบทั้งหมดเป็นอัณฑะหรือ ovotestis เพราะรังไข่ไม่เคลื่อนลง",
+   "คลำได้สองข้าง → คิด 46,XY DSD: PAIS · 5α-reductase · ความผิดปกติการสร้าง testosterone",
+   "คลำได้ข้างเดียว → คิด mixed gonadal dysgenesis หรือ ovotesticular DSD ทำ biopsy ยืนยัน",
+   "ตรวจ electrolytes ทุกราย: CAH ชนิดหายาก (3β-HSD2 · lipoid CAH) ทำให้ XY กำกวมและ salt-wasting",
+   "เจาะ 17-OHP และฮอร์โมนก่อนให้ hydrocortisone เพราะยาจะกดผลจนแปลไม่ได้",
+   "ข้อมูลจากการตรวจร่างกายสำคัญกว่าความชุกเมื่อจัดลำดับการวินิจฉัยแยกโรค"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ D ความมั่นใจสูง — สไลด์หน้า 36 ให้หา testis โดยคลำตามทางเคลื่อนลง และลายมือ * ตรวจเสมอ ที่ serum electrolyte ซึ่งตรงกับเหตุผลที่ตัวเลือก E ผิด · consensus 2016 ระบุว่า gonad ที่คลำได้ชี้ไปที่เนื้ออัณฑะ",
+  "mnemonic": "<b>'คลำไข่เจอ = ไม่ใช่ CAH แบบ XX (แต่ยังเจาะเกลือแร่)'</b>",
+  "guide": "Global Disorders of Sex Development Update since 2006 (Lee PA, et al. Horm Res Paediatr 2016;85:158); Endocrine Society Clinical Practice Guideline: Congenital Adrenal Hyperplasia Due to 21-Hydroxylase Deficiency (Speiser PW, et al. J Clin Endocrinol Metab 2018); Campbell-Walsh-Wein Urology 12th ed. (2021) — Pediatric urology; Holcomb and Ashcraft's Pediatric Surgery 7th ed. (2020)",
+  "variants": [
+   "ทารกกำกวม คลำ gonad ไม่ได้สองข้าง US พบมดลูก → 46,XX CAH เจาะ 17-OHP ก่อนให้ hydrocortisone",
+   "ทารกกำกวม คลำ gonad ได้สองข้าง ไม่มีมดลูก testosterone ปกติ DHT ต่ำ → 5α-reductase deficiency",
+   "ทารก 46,XY กำกวม คลำอัณฑะได้ Na ต่ำ K สูง cortisol ต่ำ → CAH ชนิดหายาก เช่น 3β-HSD2 deficiency",
+   "ทารกกำกวม คลำ gonad ได้ข้างเดียว อีกข้างคลำไม่ได้ → mixed gonadal dysgenesis หรือ ovotesticular DSD"
+  ]
+ },
+ "87": {
+  "stem": "Which test establishes the sex chromosome complement in a newborn with ambiguous genitalia?",
+  "opts": [
+   "Serum testosterone",
+   "Pelvic ultrasound",
+   "Karyotype",
+   "Buccal smear for Barr bodies",
+   "Whole-exome sequencing before any other test"
+  ],
+  "ans": 2,
+  "notes": "สไลด์หน้า 36 — ตัวพิมพ์: <b>EVALUATION</b> • Identify the gonads - Testis: palpation along descended tract - Ovary: ultrasonography • Chromosomal study, hormonal evaluation • Serum electrolyte: CAH, salt-wasting type: hyponatremia -> life threatening condition<br>ลายมือ/ไฮไลต์หน้า 36: ไฮไลต์ม่วง: gonads · palpation along descended tract · ultrasonography · Chromosomal · hormonal · Serum electrolyte: CAH, salt-wasting type: hyponatremia -> life threatening condition · ลายมือน้ำเงิน: ข้าง ultrasonography <b>\"ดู uterus, proximal vagina ด้วย\"</b> · เหนือ hormonal <b>\"e.g. FSH, LH, testosterone, estrogen\"</b> · เหนือ Serum electrolyte <b>\"* ตรวจเสมอ\"</b> · ใต้ hyponatremia <b>\"จาก aldosterone ต่ำ\"</b><br>สัญลักษณ์คณะ: ไม่มีสัญลักษณ์ที่พิมพ์มากับสไลด์ (ดาว/สามเหลี่ยม/วงกลม) และไม่มีกากบาท → ถือเป็นหน้าสำคัญทุกหน้า",
+  "kimg": [
+   "l32_p36"
+  ],
+  "src": "L32 Common pediatric urologic problems · สไลด์หน้า 36 · ไม่มีสัญลักษณ์คณะ · ตัวพิมพ์ + ลายมือ + ไฮไลต์",
+  "tags": [
+   "Urology"
+  ],
+  "interp": "ถามการตรวจที่บอกชุดโครโมโซมเพศในทารกกำกวม · ต้องรู้ว่าใช้ karyotype ร่วมกับการตรวจเร็วอย่าง QF-PCR หรือ FISH หา SRY ส่วน Barr body เลิกใช้แล้ว",
+  "why": "สไลด์ให้ <b>Chromosomal study</b> เป็นหนึ่งในการตรวจหลักของ DSD เพราะ karyotype บอกว่าทารกอยู่กลุ่มใด: <b>46,XX</b> · <b>46,XY</b> หรือ <b>sex chromosome DSD</b> เช่น 45,X/46,XY ซึ่งการวางแผนตรวจต่อและการพยากรณ์ต่างกันมาก · ปัจจุบันใช้ <b>QF-PCR หรือ FISH หา X Y และ SRY</b> ให้ผลใน 1–2 วันเพื่อเริ่มวางแผนเร็ว แล้วยืนยันด้วย <b>karyotype เต็ม</b>ซึ่งเห็น mosaicism และโครงสร้างโครโมโซมผิดปกติได้ · <b>Buccal smear หา Barr body</b> เลิกใช้แล้วเพราะไม่แม่นและพลาด mosaic · การตรวจยีนแบบ panel หรือ exome ใช้เป็นขั้นต่อมาเมื่อรู้ karyotype และฮอร์โมนแล้ว · ผลโครโมโซมอย่างเดียวไม่ได้ตัดสินเพศที่จะเลี้ยง ต้องพิจารณาร่วมกับฮอร์โมน gonad และความเห็นครอบครัว · ไฮไลต์ม่วงในสไลด์หน้า 36 <b>\"Chromosomal study, hormonal evaluation\"</b>",
+  "wrong": {
+   "A": "Testosterone ช่วยประเมินการทำงานของอัณฑะและแยกกลุ่ม 46,XY DSD แต่ไม่บอกชุดโครโมโซม · จะถูกถ้ารู้ karyotype 46,XY แล้ว และต้องการดูว่าอัณฑะสร้าง testosterone ได้หรือไม่ ร่วมกับ hCG stimulation",
+   "B": "US อุ้งเชิงกรานบอกว่ามีมดลูก รังไข่ หรือ proximal vagina หรือไม่ ซึ่งสะท้อน AMH ไม่ใช่โครโมโซม · จะถูกถ้าต้องหาอวัยวะเพศภายในในทารกกำกวมที่คลำ gonad ไม่ได้ ร่วมกับการตรวจ karyotype",
+   "D": "Barr body เป็น X ที่ถูกปิดในเซลล์เยื่อบุแก้ม เคยใช้คัดกรองแต่เลิกแล้วเพราะไม่แม่นและพลาด mosaic · ไม่มีสถานการณ์ใดในปัจจุบันที่ใช้ buccal smear หา Barr body แทน karyotype เพราะมี QF-PCR และ FISH ที่แม่นกว่า",
+   "E": "Exome sequencing ใช้หายีนก่อโรคเมื่อรู้ karyotype และฮอร์โมนแล้วแต่ยังไม่ทราบสาเหตุ ไม่ใช่การตรวจแรก · จะถูกถ้าทารก 46,XY กำกวมที่ฮอร์โมนไม่ชี้ชัด และต้องหายีนสาเหตุเพื่อพยากรณ์และให้คำปรึกษาครอบครัว"
+  },
+  "trap": "เลือกการตรวจยีนที่ทันสมัยที่สุดหรือ Barr body ที่เคยเรียน · ขั้นแรกคือ<b>karyotype</b> (± QF-PCR/FISH หา SRY ให้ผลเร็ว) ส่วนยีนเป็นขั้นต่อมา",
+  "summary": [
+   "Karyotype บอกชุดโครโมโซมเพศ: 46,XX · 46,XY · sex chromosome DSD เช่น 45,X/46,XY",
+   "QF-PCR หรือ FISH หา X Y และ SRY ให้ผลใน 1–2 วัน · ยืนยันด้วย karyotype เต็ม",
+   "Karyotype เต็มเห็น mosaicism และโครงสร้างโครโมโซมผิดปกติที่การตรวจเร็วอาจพลาด",
+   "Buccal smear หา Barr body เลิกใช้แล้ว เพราะไม่แม่น พลาด mosaic และไม่เห็นชิ้นส่วน Y",
+   "ยีนแบบ panel หรือ exome: ขั้นต่อมาเมื่อรู้ karyotype และฮอร์โมนแต่ยังไม่ทราบสาเหตุ",
+   "Hormonal evaluation: 17-OHP · testosterone · DHT · LH · FSH · AMH ตามกลุ่มที่สงสัย",
+   "โครโมโซมอย่างเดียวไม่ตัดสินเพศที่จะเลี้ยง ต้องรวมฮอร์โมน gonad และความเห็นครอบครัว"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ C ความมั่นใจสูง — สไลด์หน้า 36 ระบุ Chromosomal study ไฮไลต์ม่วงในหัวข้อ EVALUATION · consensus 2016 ให้ karyotype ร่วมการตรวจเร็วหา SRY เป็นขั้นแรก และเลื่อนการตรวจยีนไปทีหลัง",
+  "mnemonic": "<b>'โครโมโซมก่อน ยีนทีหลัง · Barr body เก็บเข้าพิพิธภัณฑ์'</b>",
+  "guide": "Global Disorders of Sex Development Update since 2006 (Lee PA, et al. Horm Res Paediatr 2016;85:158); Campbell-Walsh-Wein Urology 12th ed. (2021) — Pediatric urology; Holcomb and Ashcraft's Pediatric Surgery 7th ed. (2020) — Evaluation of ambiguous genitalia",
+  "variants": [
+   "ทารกกำกวม QF-PCR พบ SRY ใน 1 วัน → เริ่มคิดกลุ่มที่มี Y แล้วรอ karyotype เต็มยืนยัน mosaic",
+   "ทารกกำกวม karyotype 45,X/46,XY → mixed gonadal dysgenesis ระวัง gonadoblastoma วางแผนกับทีม",
+   "ทารก 46,XY กำกวม ฮอร์โมนไม่ชี้ชัด → ตรวจยีนแบบ panel หรือ exome หาสาเหตุเพื่อพยากรณ์",
+   "ทารก 46,XX กำกวม 17-OHP สูงมาก → CAH ยืนยันด้วยตรวจยีน CYP21A2 ช่วยให้คำปรึกษาครอบครัว"
+  ]
+ },
+ "88": {
+  "stem": "Which serum test best supports 21-hydroxylase deficiency in a virilized 46,XX newborn?",
+  "opts": [
+   "Anti-Müllerian hormone",
+   "Dihydrotestosterone to testosterone ratio",
+   "Estradiol",
+   "Luteinizing hormone",
+   "17-hydroxyprogesterone"
+  ],
+  "ans": 4,
+  "notes": "สไลด์หน้า 36 — ตัวพิมพ์: <b>EVALUATION</b> • Identify the gonads - Testis: palpation along descended tract - Ovary: ultrasonography • Chromosomal study, hormonal evaluation • Serum electrolyte: CAH, salt-wasting type: hyponatremia -> life threatening condition<br>ลายมือ/ไฮไลต์หน้า 36: ไฮไลต์ม่วง: gonads · palpation along descended tract · ultrasonography · Chromosomal · hormonal · Serum electrolyte: CAH, salt-wasting type: hyponatremia -> life threatening condition · ลายมือน้ำเงิน: ข้าง ultrasonography <b>\"ดู uterus, proximal vagina ด้วย\"</b> · เหนือ hormonal <b>\"e.g. FSH, LH, testosterone, estrogen\"</b> · เหนือ Serum electrolyte <b>\"* ตรวจเสมอ\"</b> · ใต้ hyponatremia <b>\"จาก aldosterone ต่ำ\"</b><br>สัญลักษณ์คณะ: ไม่มีสัญลักษณ์ที่พิมพ์มากับสไลด์ (ดาว/สามเหลี่ยม/วงกลม) และไม่มีกากบาท → ถือเป็นหน้าสำคัญทุกหน้า",
+  "kimg": [
+   "l32_p36"
+  ],
+  "src": "L32 Common pediatric urologic problems · สไลด์หน้า 36 · ไม่มีสัญลักษณ์คณะ · ตัวพิมพ์ + ลายมือ + ไฮไลต์",
+  "tags": [
+   "Urology"
+  ],
+  "interp": "ทารก 46,XX ที่ถูก virilize → ถามฮอร์โมนที่สนับสนุน 21-hydroxylase deficiency · ต้องรู้ว่าคือ 17-OHP ซึ่งเป็นสารตั้งต้นที่สะสมเหนือเอนไซม์ที่บกพร่อง",
+  "why": "เอนไซม์ <b>21-hydroxylase</b> เปลี่ยน <b>17-hydroxyprogesterone (17-OHP)</b> เป็น 11-deoxycortisol เพื่อสร้าง cortisol · เมื่อเอนไซม์บกพร่อง <b>17-OHP สะสมสูงมาก</b> ส่วนหนึ่งถูกเบนไปสร้าง androgen ทำให้ทารก XX virilize · การคัดกรองทารกแรกเกิดใช้ 17-OHP จากเลือดหยดบนกระดาษ ใน classic CAH ค่าพื้นฐานมักสูงเกิน <b>10,000 ng/dL</b> · ถ้าค่าก้ำกึ่งให้ทำ <b>ACTH (cosyntropin) stimulation test</b> และยืนยันด้วยการตรวจยีน <b>CYP21A2</b> · ควรเจาะหลังอายุ 24–48 ชั่วโมง เพราะช่วงแรกค่าสูงตามธรรมชาติ ทารกเกิดก่อนกำหนดหรือป่วยหนักให้ผลบวกลวงได้ และต้อง<b>เจาะก่อนให้ hydrocortisone</b> · ใช้ร่วมกับ electrolytes renin และ cortisol เพื่อประเมินชนิด salt-wasting · สไลด์หน้า 36 ลายมือเหนือ hormonal \"e.g. FSH, LH, testosterone, estrogen\" และสไลด์หน้า 36 <b>\"Chromosomal study, hormonal evaluation\"</b>",
+  "wrong": {
+   "A": "AMH สะท้อนการทำงานของ Sertoli cell ใช้บอกว่ามีเนื้ออัณฑะหรือไม่ ใน 46,XX CAH ค่า AMH ต่ำตามเพศหญิงซึ่งไม่จำเพาะ · จะถูกถ้าต้องดูว่าทารกที่คลำ gonad ไม่ได้มีเนื้ออัณฑะในช่องท้องหรือไม่ เช่น แยก anorchia",
+   "B": "อัตราส่วน testosterone ต่อ DHT ใช้วินิจฉัย 5α-reductase type 2 deficiency ใน 46,XY ไม่ใช่ CAH · จะถูกถ้าทารก 46,XY กำกวม คลำอัณฑะได้สองข้าง และหลังกระตุ้น hCG พบ testosterone ปกติแต่ DHT ต่ำ",
+   "C": "Estradiol ช่วยประเมินการทำงานของรังไข่ช่วงวัยรุ่นหรือ aromatase deficiency แต่ไม่จำเพาะกับ 21-hydroxylase deficiency · จะถูกถ้าวัยรุ่นหญิงไม่มีพัฒนาการทางเพศ และต้องดูว่ารังไข่สร้าง estrogen ได้หรือไม่ร่วมกับ FSH",
+   "D": "LH ใช้ดูแกน hypothalamus–pituitary–gonad hypogonadotropic hypogonadism หรือ androgen insensitivity ที่ LH สูง ไม่ใช่ตัวยืนยัน CAH · จะถูกถ้าทารก micropenis สงสัย hypogonadotropic hypogonadism ตรวจช่วง minipuberty อายุ 1–3 เดือน"
+  },
+  "trap": "เลือก testosterone หรือฮอร์โมนเพศที่ลายมือยกตัวอย่าง · ตัวยืนยัน 21-OH คือ<b>สารตั้งต้นที่สะสม</b> = <b>17-OHP</b> ต้องเจาะก่อนให้ steroid",
+  "summary": [
+   "21-OH เปลี่ยน 17-OHP → 11-deoxycortisol · บกพร่อง → 17-OHP สะสมและถูกเบนไปสร้าง androgen",
+   "Classic CAH: 17-OHP พื้นฐานมักสูงเกิน 10,000 ng/dL · ค่าก้ำกึ่งทำ ACTH stimulation test",
+   "ยืนยันด้วยตรวจยีน CYP21A2 · ช่วยให้คำปรึกษาทางพันธุกรรมและวินิจฉัยก่อนคลอดครั้งต่อไป",
+   "เจาะหลังอายุ 24–48 ชั่วโมง · ทารกเกิดก่อนกำหนดหรือป่วยหนักให้ผลบวกลวงได้",
+   "ต้องเจาะ 17-OHP ก่อนให้ hydrocortisone เพราะยาจะกดฮอร์โมนจนแปลผลไม่ได้",
+   "ร่วมกับ electrolytes · renin · cortisol เพื่อประเมิน salt-wasting และวางแผนให้ fludrocortisone",
+   "T:DHT ใช้กับ 5α-reductase · AMH ใช้หาเนื้ออัณฑะ · LH FSH ใช้ดูแกนต่อมใต้สมอง"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ E ความมั่นใจสูง — สไลด์หน้า 36 ระบุ hormonal evaluation โดยลายมือยกตัวอย่าง FSH, LH, testosterone, estrogen ไม่ได้เขียน 17-OHP · Endocrine Society 2018 ให้ 17-OHP เป็นตัวคัดกรองและวินิจฉัย 21-hydroxylase deficiency",
+  "mnemonic": "<b>'21 ขาด → 17 ล้น: วัด 17-OHP'</b>",
+  "guide": "Endocrine Society Clinical Practice Guideline: Congenital Adrenal Hyperplasia Due to 21-Hydroxylase Deficiency (Speiser PW, et al. J Clin Endocrinol Metab 2018); Global Disorders of Sex Development Update since 2006 (Lee PA, et al. Horm Res Paediatr 2016;85:158)",
+  "variants": [
+   "ทารกเกิดก่อนกำหนด 30 สัปดาห์ คัดกรอง 17-OHP สูงเล็กน้อย อวัยวะเพศปกติ → ผลบวกลวงได้ เจาะซ้ำก่อนสรุป",
+   "ทารก 46,XX กำกวม 17-OHP ก้ำกึ่ง → ACTH stimulation test และตรวจยีน CYP21A2 ยืนยัน",
+   "ทารก 46,XY กำกวม testosterone ปกติ DHT ต่ำหลังกระตุ้น hCG → 5α-reductase type 2 deficiency",
+   "ทารกกำกวมความดันสูง 17-OHP สูงปานกลาง 11-deoxycortisol สูงมาก → 11β-hydroxylase deficiency"
+  ]
+ },
+ "89": {
+  "stem": "A 10-day-old infant with ambiguous genitalia has poor feeding, vomiting and lethargy. Blood pressure is low, sodium is 121 mmol/L, potassium 7.2 mmol/L and glucose 40 mg/dL. What is the most likely diagnosis?",
+  "opts": [
+   "Hypertrophic pyloric stenosis",
+   "Gastroenteritis with simple dehydration",
+   "Neonatal sepsis with acute kidney injury",
+   "Salt-wasting congenital adrenal hyperplasia",
+   "Inborn error of metabolism presenting with hyperammonemia"
+  ],
+  "ans": 3,
+  "notes": "สไลด์หน้า 36 — ตัวพิมพ์: <b>EVALUATION</b> • Identify the gonads - Testis: palpation along descended tract - Ovary: ultrasonography • Chromosomal study, hormonal evaluation • Serum electrolyte: CAH, salt-wasting type: hyponatremia -> life threatening condition<br>ลายมือ/ไฮไลต์หน้า 36: ไฮไลต์ม่วง: gonads · palpation along descended tract · ultrasonography · Chromosomal · hormonal · Serum electrolyte: CAH, salt-wasting type: hyponatremia -> life threatening condition · ลายมือน้ำเงิน: ข้าง ultrasonography <b>\"ดู uterus, proximal vagina ด้วย\"</b> · เหนือ hormonal <b>\"e.g. FSH, LH, testosterone, estrogen\"</b> · เหนือ Serum electrolyte <b>\"* ตรวจเสมอ\"</b> · ใต้ hyponatremia <b>\"จาก aldosterone ต่ำ\"</b><br>สัญลักษณ์คณะ: ไม่มีสัญลักษณ์ที่พิมพ์มากับสไลด์ (ดาว/สามเหลี่ยม/วงกลม) และไม่มีกากบาท → ถือเป็นหน้าสำคัญทุกหน้า",
+  "kimg": [
+   "l32_p36"
+  ],
+  "src": "L32 Common pediatric urologic problems · สไลด์หน้า 36 · ไม่มีสัญลักษณ์คณะ · ตัวพิมพ์ + ลายมือ + ไฮไลต์",
+  "tags": [
+   "Urology"
+  ],
+  "interp": "ทารกกำกวมอายุ 10 วัน ดูดนมน้อย อาเจียน ซึม ความดันต่ำ Na ต่ำ K สูง น้ำตาลต่ำ → ถามการวินิจฉัย · ต้องรู้ภาพ salt-wasting crisis จากขาด aldosterone และ cortisol",
+  "why": "ทารกอวัยวะเพศกำกวมที่มา<b>สัปดาห์ที่ 2</b> ด้วยอาเจียน ซึม ความดันต่ำ ร่วมกับ <b>Na ต่ำ K สูง</b> และ<b>น้ำตาลต่ำ</b> คือ <b>salt-wasting CAH crisis</b> · 21-hydroxylase deficiency ทำให้ขาดทั้ง <b>aldosterone</b> (เสีย Na เก็บ K ไว้ ขาดน้ำ ช็อก) และ <b>cortisol</b> (น้ำตาลต่ำ ความดันต่ำ) · อาการมักเริ่มช่วง<b>วันที่ 7–14</b> เพราะ steroid จากแม่ยังช่วยในช่วงแรก · ราว 75% ของ classic CAH เป็นชนิดนี้ และทารกชายที่อวัยวะเพศปกติมักมาช้ากว่าเพราะไม่มีเบาะแสภายนอก · การรักษาทันที: <b>NSS 20 mL/kg</b> ให้ glucose แก้น้ำตาลต่ำ <b>hydrocortisone ขนาดสูงทางหลอดเลือด</b> แล้วต่อด้วย fludrocortisone · ควรเจาะ 17-OHP renin cortisol ก่อนให้ยาถ้าไม่ทำให้ล่าช้า · สไลด์หน้า 36 ลายมือใต้ hyponatremia \"จาก aldosterone ต่ำ\" และสไลด์หน้า 36 <b>\"CAH, salt-wasting type: hyponatremia -> life threatening condition\"</b>",
+  "wrong": {
+   "A": "Pyloric stenosis อาเจียนพุ่งไม่มีน้ำดีช่วงอายุ 3–6 สัปดาห์ แต่เกลือแร่เป็น Cl ต่ำ <b>K ต่ำ</b> metabolic alkalosis ตรงข้ามกับโจทย์ · จะถูกถ้าทารกชาย 4 สัปดาห์อาเจียนพุ่งหลังดูดนม คลำก้อนรูปมะกอก และ K 2.9 HCO₃ 34",
+   "B": "ขาดน้ำจากลำไส้อักเสบทำให้ Na ต่ำหรือสูงได้ แต่มักไม่ทำให้ K สูงมากร่วมกับน้ำตาลต่ำ และไม่อธิบายอวัยวะเพศกำกวม · จะถูกถ้าทารก 3 เดือนถ่ายเหลวหลายครั้ง อวัยวะเพศปกติ และเกลือแร่ผิดปกติเล็กน้อยที่ดีขึ้นหลังให้น้ำ",
+   "C": "Sepsis ร่วมไตวายทำให้ K สูงและช็อกได้ จึงต้องคิดคู่ขนานเสมอ แต่ Na ต่ำ K สูงร่วมอวัยวะเพศกำกวมในสัปดาห์ที่ 2 ชี้ CAH มากกว่า · จะถูกถ้าทารกอวัยวะเพศปกติ มีไข้ ซึม creatinine สูงขึ้น และเพาะเชื้อในเลือดขึ้น",
+   "E": "Inborn error บางชนิดมาด้วยอาเจียนซึมสัปดาห์แรก แต่เด่นที่ ammonia สูงหรือ acidosis และไม่ทำให้ Na ต่ำ K สูงร่วมอวัยวะเพศกำกวม · จะถูกถ้าทารกอวัยวะเพศปกติ ซึมลงหลังเริ่มดูดนม หายใจเร็ว ammonia เกิน 500 µmol/L"
+  },
+  "trap": "อาเจียนในทารกสัปดาห์ที่ 2 ชวนนึกถึง pyloric stenosis · ตัวแยกคือ<b>K สูง</b> (pyloric = K ต่ำ alkalosis) ร่วม<b>อวัยวะเพศกำกวม</b> = salt-wasting CAH",
+  "summary": [
+   "Salt-wasting CAH crisis: อาเจียน ซึม ดูดนมน้อย ความดันต่ำ · Na ต่ำ K สูง น้ำตาลต่ำ",
+   "ขาด aldosterone → เสีย Na เก็บ K ขาดน้ำ ช็อก · ขาด cortisol → น้ำตาลต่ำ ความดันต่ำ",
+   "มักเกิดวันที่ 7–14 · ทารกชายอวัยวะเพศปกติมาช้ากว่า เพราะไม่มีเบาะแสภายนอก",
+   "รักษา: NSS 20 mL/kg · glucose · hydrocortisone IV ขนาดสูง ราว 50–100 mg/m²",
+   "แก้ K สูงถ้ามีผลต่อหัวใจ · ต่อด้วย fludrocortisone และเสริมเกลือในขวบปีแรก",
+   "เจาะ 17-OHP renin cortisol ก่อนให้ยา ถ้าการเจาะไม่ทำให้การรักษาภาวะช็อกล่าช้า",
+   "Pyloric stenosis: Cl ต่ำ K ต่ำ metabolic alkalosis ช่วงอายุ 3–6 สัปดาห์ ตรงข้ามกับ CAH"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ D ความมั่นใจสูง — สไลด์หน้า 36 เขียน CAH, salt-wasting type: hyponatremia -> life threatening condition พร้อมลายมือ จาก aldosterone ต่ำ และ * ตรวจเสมอ · Endocrine Society 2018 ให้ NSS และ hydrocortisone ขนาดสูงทันที",
+  "mnemonic": "<b>'สัปดาห์สอง กำกวม อาเจียน Na ต่ำ K สูง = เกลือหาย ให้เกลือ + hydrocortisone'</b>",
+  "guide": "Endocrine Society Clinical Practice Guideline: Congenital Adrenal Hyperplasia Due to 21-Hydroxylase Deficiency (Speiser PW, et al. J Clin Endocrinol Metab 2018) — Adrenal crisis; Global Disorders of Sex Development Update since 2006 (Lee PA, et al. Horm Res Paediatr 2016;85:158)",
+  "variants": [
+   "ทารกชายอวัยวะเพศปกติ อายุ 12 วันช็อก Na 118 K 7.8 → salt-wasting CAH ที่ไม่มีเบาะแสภายนอก",
+   "ทารกชาย 4 สัปดาห์อาเจียนพุ่ง Cl ต่ำ K ต่ำ HCO₃ สูง คลำก้อน → pyloric stenosis ผ่าตัด pyloromyotomy",
+   "เด็ก CAH 5 ขวบมีไข้สูงอาเจียน → เพิ่ม hydrocortisone เป็น stress dose ถ้ากินไม่ได้ให้ทางกล้ามเนื้อ",
+   "ทารก CAH ได้ยาแล้ว Na ยังต่ำ renin สูง → เพิ่ม fludrocortisone และเสริมเกลือในขวบปีแรก"
+  ]
+ },
+ "90": {
+  "stem": "Which test must always be checked early in every newborn with ambiguous genitalia?",
+  "opts": [
+   "Gonadal biopsy",
+   "Serum electrolytes",
+   "Diagnostic laparoscopy",
+   "Retrograde genitogram",
+   "Bone age radiograph of the left hand and wrist"
+  ],
+  "ans": 1,
+  "notes": "สไลด์หน้า 36 — ตัวพิมพ์: <b>EVALUATION</b> • Identify the gonads - Testis: palpation along descended tract - Ovary: ultrasonography • Chromosomal study, hormonal evaluation • Serum electrolyte: CAH, salt-wasting type: hyponatremia -> life threatening condition<br>ลายมือ/ไฮไลต์หน้า 36: ไฮไลต์ม่วง: gonads · palpation along descended tract · ultrasonography · Chromosomal · hormonal · Serum electrolyte: CAH, salt-wasting type: hyponatremia -> life threatening condition · ลายมือน้ำเงิน: ข้าง ultrasonography <b>\"ดู uterus, proximal vagina ด้วย\"</b> · เหนือ hormonal <b>\"e.g. FSH, LH, testosterone, estrogen\"</b> · เหนือ Serum electrolyte <b>\"* ตรวจเสมอ\"</b> · ใต้ hyponatremia <b>\"จาก aldosterone ต่ำ\"</b><br>สัญลักษณ์คณะ: ไม่มีสัญลักษณ์ที่พิมพ์มากับสไลด์ (ดาว/สามเหลี่ยม/วงกลม) และไม่มีกากบาท → ถือเป็นหน้าสำคัญทุกหน้า",
+  "kimg": [
+   "l32_p36"
+  ],
+  "src": "L32 Common pediatric urologic problems · สไลด์หน้า 36 · ไม่มีสัญลักษณ์คณะ · ตัวพิมพ์ + ลายมือ + ไฮไลต์",
+  "tags": [
+   "Urology"
+  ],
+  "interp": "ถามการตรวจที่ต้องทำเสมอในทารกอวัยวะเพศกำกวมทุกราย · ต้องรู้ว่าคือ serum electrolytes เพื่อจับ salt-wasting CAH ซึ่งเป็นภาวะคุกคามชีวิต",
+  "why": "ในการประเมิน DSD ทุกการตรวจรอได้ยกเว้น <b>serum electrolytes</b> เพราะทารกกำกวมจำนวนมากเป็น <b>CAH</b> และราว 75% ของ classic CAH เป็นชนิด <b>salt-wasting</b> ที่ขาด aldosterone · ภาวะนี้ทำให้ <b>Na ต่ำ K สูง</b> ขาดน้ำ และช็อกถึงชีวิตได้ในสัปดาห์ที่ 1–3 · ในวันแรก ๆ ค่าอาจยังปกติ จึงต้อง<b>ตรวจซ้ำเป็นระยะ</b>ในสองสัปดาห์แรกจนกว่าจะตัด CAH ได้ ไม่ควรให้ทารกกลับบ้านก่อนรู้ผล · นอกจากนี้ CAH ชนิดหายาก เช่น 3β-HSD2 และ lipoid CAH ทำให้ทารก XY กำกวมพร้อม salt-wasting ได้ จึงต้องตรวจแม้คลำ gonad ได้ · การตรวจอื่น เช่น genitogram laparoscopy และ biopsy เป็นขั้นต่อมาเพื่อวางแผนผ่าตัดหรือยืนยัน gonad · สไลด์หน้า 36 ลายมือเหนือ Serum electrolyte \"* ตรวจเสมอ\" และสไลด์หน้า 36 <b>\"Serum electrolyte: CAH, salt-wasting type: hyponatremia -> life threatening condition\"</b>",
+  "wrong": {
+   "A": "Biopsy ของ gonad ใช้ยืนยันชนิดเนื้อเยื่อ เช่น ovotestis หรือ dysgenetic gonad เป็นหัตถการรุกล้ำที่ทำเฉพาะราย · จะถูกถ้าทารกกำกวม 17-OHP ปกติ คลำ gonad ได้ข้างเดียว และต้องการแยก ovotesticular DSD จาก mixed gonadal dysgenesis",
+   "C": "Laparoscopy ใช้ดูอวัยวะภายในและ gonad ในช่องท้องเมื่อ US และ MRI ยังสรุปไม่ได้ ไม่ใช่การตรวจที่ต้องทำทุกราย · จะถูกถ้าทารกกำกวม karyotype 45,X/46,XY หา gonad ไม่พบบนภาพ และต้องตัดหรือ biopsy gonad",
+   "D": "Genitogram ฉีดสารทึบรังสีดู urogenital sinus ใช้วางแผนผ่าตัดใน CAH ที่มีรูเปิดเดียว ไม่จำเป็นในทุกราย · จะถูกถ้าทารก CAH ที่วินิจฉัยแล้ว มีรูเปิดร่วมที่ฝีเย็บ และต้องวัดความยาว common channel ก่อนผ่าตัด",
+   "E": "Bone age ใช้ในเด็กโตที่โตเร็วหรือเข้าวัยรุ่นก่อนกำหนด เช่น non-classic CAH หรือติดตามการรักษา ไม่มีประโยชน์ในทารกแรกเกิด · จะถูกถ้าเด็กหญิง 6 ขวบขนหัวหน่าวขึ้น โตเร็ว และต้องดูว่าอายุกระดูกล้ำหน้าอายุจริงหรือไม่"
+  },
+  "trap": "มุ่งไปที่การตรวจเพื่อวินิจฉัยชนิด DSD จนลืมความปลอดภัย · <b>serum electrolytes ตรวจเสมอและตรวจซ้ำ</b> เพราะ salt-wasting crisis ถึงชีวิต ขณะที่การตรวจอื่นรอได้",
+  "summary": [
+   "Serum electrolytes ตรวจเสมอในทารกกำกวมทุกราย ตั้งแต่วันแรก (ลายมือ '* ตรวจเสมอ')",
+   "Salt-wasting CAH: ขาด aldosterone → Na ต่ำ K สูง ขาดน้ำ ช็อก ช่วงสัปดาห์ที่ 1–3",
+   "วันแรก ๆ ค่าอาจปกติ → ตรวจซ้ำเป็นระยะใน 2 สัปดาห์แรก ไม่ให้กลับบ้านก่อนตัด CAH",
+   "ตรวจแม้คลำ gonad ได้ เพราะ CAH ชนิดหายากทำให้ XY กำกวมและ salt-wasting ได้",
+   "ราว 75% ของ classic 21-OH CAH เป็นชนิด salt-wasting ทั้งทารกหญิงที่กำกวมและทารกชายที่ดูปกติ",
+   "Genitogram · laparoscopy · biopsy เป็นขั้นต่อมาเพื่อวางแผนผ่าตัดหรือยืนยันชนิด gonad",
+   "ชุดตรวจแรก: คลำ gonad · US · karyotype · 17-OHP และฮอร์โมน · electrolytes"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ B ความมั่นใจสูง — สไลด์หน้า 36 มีลายมือ * ตรวจเสมอ เหนือ Serum electrolyte และไฮไลต์ม่วงทั้งบรรทัด CAH, salt-wasting type: hyponatremia -> life threatening condition · consensus 2016 ให้ติดตาม electrolytes ในทารกกำกวมเช่นกัน",
+  "mnemonic": "<b>'กำกวมทุกราย เจาะเกลือแร่ก่อน · ช้าไปหนึ่งสัปดาห์อาจช็อก'</b>",
+  "guide": "Global Disorders of Sex Development Update since 2006 (Lee PA, et al. Horm Res Paediatr 2016;85:158); Endocrine Society Clinical Practice Guideline: Congenital Adrenal Hyperplasia Due to 21-Hydroxylase Deficiency (Speiser PW, et al. J Clin Endocrinol Metab 2018)",
+  "variants": [
+   "ทารกกำกวมวันที่ 2 electrolytes ปกติ → ยังตัด salt-wasting ไม่ได้ ตรวจซ้ำจนกว่าจะรู้ผล 17-OHP",
+   "ทารกกำกวม คลำอัณฑะได้สองข้าง วันที่ 9 Na ต่ำ K สูง → CAH ชนิดหายาก เช่น 3β-HSD2 deficiency",
+   "ทารก CAH รูเปิดเดียวที่ฝีเย็บ อาการคงที่แล้ว → genitogram ก่อนวางแผนผ่าตัด urogenital sinus",
+   "ทารกกำกวม 45,X/46,XY หา gonad ไม่พบบนภาพ → laparoscopy ดูและ biopsy gonad เป็นขั้นต่อมา"
+  ]
+ }
+}
