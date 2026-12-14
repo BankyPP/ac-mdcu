@@ -158,6 +158,52 @@
           "min": 5
         }
       }
+    },
+    {
+      "id": "obgyn",
+      "name": "Obstetrics-Gynecology",
+      "short": "OB-GYN",
+      "year": "Y4",
+      "sub": "SI",
+      "brand": "Past OB-GYN Y4 MCQ",
+      "dir": "data_obgyn",
+      "scope": "Obstetrics and gynecology: antenatal care, normal and abnormal labour and delivery, obstetric complications and emergencies, postpartum care, gynecologic disorders, gynecologic oncology, reproductive endocrinology and infertility, family planning",
+      "dates": [],
+      "meqTopics": [
+        [
+          "ante",
+          "Antenatal care"
+        ],
+        [
+          "labor",
+          "Labor & delivery"
+        ],
+        [
+          "pp",
+          "Postpartum"
+        ],
+        [
+          "comp",
+          "Obstetric complications"
+        ],
+        [
+          "med",
+          "Medical diseases in pregnancy"
+        ],
+        [
+          "gyn",
+          "Gynecology"
+        ],
+        [
+          "onco",
+          "Gyn oncology"
+        ],
+        [
+          "repro",
+          "Reproductive & family planning"
+        ]
+      ],
+      "mornMEQ": true
     }
   ],
   "firebase": {
@@ -207,6 +253,13 @@
       "name": "Internal Medicine",
       "wards": [
         "med"
+      ]
+    },
+    {
+      "id": "obgyn",
+      "name": "Obstetrics-Gynecology",
+      "wards": [
+        "obgyn"
       ]
     }
   ],
