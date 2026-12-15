@@ -59,16 +59,18 @@ function mqFrac(s,r){const i=s._i,g=r&&r.g&&r.g[i];if(g===undefined||g===null)re
 function mqScoreOf(subs,r){let tot=0,got=0,graded=0,full=0;subs.forEach(s=>{const m=mqMk(s);tot+=m;const f=mqFrac(s,r);if(f!==null){graded++;got+=m*f;if(f>=1)full++;}});
   return {tot,got,graded,full,n:subs.length,all:graded===subs.length,perfect:full===subs.length};}
 function mqScore(q){const r=mqRec(q);if(!r||!mqCaseDone(q,r))return null;return mqScoreOf(q.subs,r);}
-/* ---- one visit of a MEQ case / OSCE station (user 16 Nov 2026, ทวทว) ----
-   Like MCQ: a Part / sub-question answered again ("ทำข้อนี้ใหม่") without leaving the case keeps showing the new answer and grade,
-   but Ward staff, "ข้อที่ยังไม่ได้เต็ม", the Advisor filter and the average keep the grade of the FIRST answer of that visit — rec.cg[i] = {g,gm,c,cs}.
-   The visit ends when another case is opened, the question pages are left, or the page is reloaded. A new visit's first answer counts again (cg dropped). */
-var MQVIS={u:"",s:{}};
-function mqVisTouch(q){const u=q?q.uid:"";if(MQVIS.u!==u)MQVIS={u,s:{}};}
-function mqVisLeave(){MQVIS={u:"",s:{}};}
-function mqVisDone(q,ids){mqVisTouch(q);ids.forEach(i=>{MQVIS.s[i]=1;});}
-/* call before a sub is cleared to be answered again */
-function mqVisRedo(q,x,i){if(!x)return;if(MQVIS.u===q.uid&&MQVIS.s[i]){x.cg=x.cg||{};if(!(i in x.cg))x.cg[i]={g:x.g&&x.g[i],gm:x.gm&&x.gm[i],c:x.c&&x.c[i],cs:x.cs&&x.cs[i]};}else if(x.cg)delete x.cg[i];}
+/* ---- one visit of a MEQ case / OSCE station (user 16 Nov 2026; counting rule changed 15 Dec 2026, ทวทว — same as MCQ) ----
+   A Part / sub-question answered again keeps showing the new answer and grade. The new answer COUNTS (Ward staff, "ข้อที่ยังไม่ได้เต็ม",
+   the Advisor filter, the average) only when "ทำใหม่" was pressed in an EARLIER visit than the answer (press ทำใหม่ → leave → come back → answer).
+   Pressing ทำใหม่ and answering in the same visit is not counted: the grade counted before stays in rec.cg[i] = {g,gm,c,cs} (snapshot taken when ทำใหม่ is pressed).
+   The visit ends when another case is opened, the question pages are left, or the page is reloaded / closed. */
+var MQVIS={u:"",s:{},r:{}};
+function mqVisTouch(q){const u=q?q.uid:"";if(MQVIS.u!==u)MQVIS={u,s:{},r:{}};}
+function mqVisLeave(){MQVIS={u:"",s:{},r:{}};}
+/* answered now: a sub not cleared during this visit → its new answer counts (drop the kept grade) */
+function mqVisDone(q,ids){mqVisTouch(q);const x=mqRec(q);ids.forEach(i=>{MQVIS.s[i]=1;if(!MQVIS.r[i]&&x&&x.cg)delete x.cg[i];});}
+/* call before a sub is cleared to be answered again: keep the grade counted so far, remember the clear happened in this visit */
+function mqVisRedo(q,x,i){if(!x)return;mqVisTouch(q);MQVIS.r[i]=1;x.cg=x.cg||{};if(!(i in x.cg))x.cg[i]={g:x.g&&x.g[i],gm:x.gm&&x.gm[i],c:x.c&&x.c[i],cs:x.cs&&x.cs[i]};}
 /* the record as counted (uncounted re-answers replaced by the counted grade) */
 function mqCnt(r){if(!r||!r.cg||!Object.keys(r.cg).length)return r;const o=Object.assign({},r);["g","gm","c","cs"].forEach(k=>{o[k]=Object.assign({},r[k]||{});});
   for(const i in r.cg){const c=r.cg[i]||{};["g","gm","c","cs"].forEach(k=>{if(c[k]===undefined||c[k]===null)delete o[k][i];else o[k][i]=c[k];});}return o;}
@@ -477,7 +479,7 @@ function mqDoneSub(q,pi,s,r,t){const i=s._i,typed=!!t.trim(),ai=(r.ai&&r.ai[i])|
   if(s.flag)h+=`<div class="sub-meta"><span class="tag warn">${esc(s.flag)}</span></div>`;
   h+=`<div class="sblk sugbox"><span class="lab">⑤ คะแนนที่แนะนำ</span>${sg?`<div class="sugline"><span class="sug g${sg.grade}">${MQ_GL[sg.grade]}</span> ${mqNl(sg.why||"")}</div><div class="muted">เป็นคำแนะนำ${sg.src==="kw"?"จากคำสำคัญ":sg.src==="ai"?"จาก AI":""}เท่านั้น — กดเลือกคะแนนเองด้านล่างได้</div>`:typed?`<div class="muted">ยังไม่มีคำแนะนำ</div>`:""}${s.rubric?`<div class="rubric"><b>เกณฑ์:</b> ${s.rubric}</div>`:""}</div>`;
   const g=r.g?r.g[i]:undefined;
-  if(mqCntHas(r,i))h+=`<div class="ncnote">↺ ตอบซ้ำโดยยังไม่ออกจากข้อนี้ — เก็บคำตอบและคะแนนนี้ไว้ให้เห็น แต่<b>ไม่นับ</b> (Ward staff และสถิตินับคะแนนของคำตอบแรกในการเข้าข้อนี้ครั้งนั้น${(c=>c&&c.g!=null?` = ${MQ_GL[c.g]}`:"")(r.cg[i])}) · อยากให้นับ: ออกไปข้ออื่นหรือออกจากหน้าทำข้อสอบก่อน แล้วค่อยกลับมาทำใหม่</div>`;
+  if(mqCntHas(r,i))h+=`<div class="ncnote">↺ กดทำใหม่แล้วตอบเลยโดยยังไม่ได้ออกจากข้อนี้ — เก็บคำตอบและคะแนนนี้ไว้ให้เห็น แต่<b>ไม่นับ</b> (Ward staff และสถิติยังใช้คะแนนที่นับไว้ก่อนหน้า${(c=>c&&c.g!=null?` = ${MQ_GL[c.g]}`:"")(r.cg[i])}) · อยากให้นับ: กดทำใหม่ แล้วออกไปข้ออื่นหรือออกจากหน้าทำข้อสอบก่อน ค่อยกลับมาตอบ</div>`;
   h+=`<div class="grade"><span class="gl">ให้คะแนนตัวเอง${r.gm&&r.gm[i]?"":g!==undefined?" (ตอนนี้ใช้คะแนนแนะนำ — กดเลือกเองได้)":""}:</span>${[[2,"✓ ได้"],[1,"◐ บางส่วน"],[0,"✗ ไม่ได้"]].map(([x,tx])=>`<button class="mgbtn g${x}" data-ms="${i}" data-mg="${x}" aria-pressed="${g===x}">${tx}${sg&&sg.grade===x?' <span class="sm">แนะนำ</span>':""}</button>`).join("")}<button class="link sredo" type="button" data-msredo="${i}">↺ ทำข้อนี้ใหม่</button></div></div>`;
   return h;}
 const MQ_GL={2:"✓ ได้",1:"◐ บางส่วน",0:"✗ ไม่ได้"};
@@ -516,7 +518,8 @@ function mqSubmitReo(q,pi,ids){if(!ids.length)return;mqTStop();const x=mqEns(q);
   mqKwFill(q,ids.map(i=>q.subs[i]));mqVisDone(q,ids);mqSave(q);mqView();const e=$("mqs"+ids[0]);if(e)setTimeout(()=>e.scrollIntoView({block:"start"}),60);if(HAS_CLAUDE())mqAiRun(q,pi,false);}
 async function mqRedoSub(q,pi,i){if(!await uiAsk("ทำข้อนี้ใหม่? คำตอบ ติ๊ก และคะแนนของข้อนี้จะถูกล้าง (ข้ออื่นไม่เปลี่ยน)"))return;mqTStop();const x=mqEns(q);mqVisRedo(q,x,i);mqClearSub(x,i);x.reo=x.reo||{};x.reo[i]=1;x.sub=0;mqSave(q);mqView();
   const ta=$("mqa"+i);if(ta){ta.scrollIntoView({block:"center"});ta.focus({preventScroll:true});}}
-async function mqRedoPart(q,pi){if(!await uiAsk("ทำส่วนนี้ใหม่ทั้งหน้า? คำตอบ ติ๊ก คะแนน และเวลาของส่วนนี้จะถูกล้าง (ส่วนอื่นไม่เปลี่ยน)"))return;mqTStop();const x=mqEns(q);if(x.pz)delete x.pz[pi];x.reo=x.reo||{};
+/* OSCE: redoing the station (ทุกข้อย่อย) = the whole station from scratch — score, summary and every key hidden again, like a new attempt (user 15 Dec 2026) */
+async function mqRedoPart(q,pi){if(mqIsOS())return mqRedoCase(q);if(!await uiAsk("ทำส่วนนี้ใหม่ทั้งหน้า? คำตอบ ติ๊ก คะแนน และเวลาของส่วนนี้จะถูกล้าง (ส่วนอื่นไม่เปลี่ยน)"))return;mqTStop();const x=mqEns(q);if(x.pz)delete x.pz[pi];x.reo=x.reo||{};
   (mqTM()?mqTsubs(q,pi):q.parts[pi].subs).forEach(s=>{const was=mqSubDone(q,s,x);if(was)mqVisRedo(q,x,s._i);mqClearSub(x,s._i);if(was)x.reo[s._i]=1;});x.sub=0;x.pt=x.pt||{};x.time=Math.max(0,(x.time||0)-(x.pt[pi]||0));x.pt[pi]=0;mqSave(q);mqView();scrollTo(0,0);}
 async function mqRedoCase(q){if(!await uiAsk(mqTM()?"ล้างคำตอบและคะแนนของ Part ที่ตรงหัวข้อที่เลือกในข้อนี้ เพื่อทำใหม่?":"ล้างคำตอบ คะแนน และเวลาของข้อนี้ทั้งข้อ เพื่อทำใหม่?"))return;mqTStop();const A=mqA();
   if(mqTM()){const x=mqEns(q);x.reo=x.reo||{};q.subs.filter(mqTmatch).forEach(s=>{const was=mqSubDone(q,s,x);if(was)mqVisRedo(q,x,s._i);mqClearSub(x,s._i);if(x.sd)delete x.sd[s._i];if(was&&s._p<(x.ps||0))x.reo[s._i]=1;});x.sub=0;x.ts=now();}

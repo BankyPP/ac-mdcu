@@ -1007,19 +1007,25 @@ const legPaper=()=>view==="exam"?P_().leg:bank[st.legSel];
 const legIdx=()=>view==="exam"?P_().leg.cur:Math.max(0,Math.min((legPaper().list.length-1),st.legIdx||0));
 function curQ(){if(isAIV())return AS().cur;if(view==="admq"){const it=bank[st.admSel];return it&&it.q;}if(view==="lrev"||view==="exam"){const X=legPaper();return X?legQ(X.list[legIdx()]):null;}if(isSess()){const s=P_().sess;return qAny(s.list[s.cur]);}return svcQ();}
 /* "ทำข้อนี้ใหม่" where answers aren't kept in a session: Legendary review, Admission (current case and bank), Advisor — null = answering again, a number = the new answer */
-const REDO={};
+/* 15 Dec 2026 (ทวทว): a question cleared with "ทำข้อนี้ใหม่" stays cleared after reload / closing the tab, so it can be answered in a later visit and counted */
+const REDO=(()=>{try{const o=JSON.parse(localStorage.getItem("acRedo1")||"{}"),r={};Object.keys(o).forEach(k=>{r[k]=null;});return r;}catch(e){return {};}})();
+function redoKeep(k,clr){try{const o=JSON.parse(localStorage.getItem("acRedo1")||"{}");if(clr)o[k]=now();else delete o[k];localStorage.setItem("acRedo1",JSON.stringify(o));}catch(e){}}
 function redoKey(q){if(!q)return "";if(view==="lrev")return "lrev|"+st.legSel+"|"+q.uid;if(view==="admq")return "admq|"+st.admSel;if(isAIV())return AM+"|"+q.uid;if(isAdv())return "adv|"+q.uid;return "";}
 function doneAns(q){{const k=redoKey(q);if(k&&k in REDO)return REDO[k]===null?undefined:REDO[k];}if(view==="admq"){const it=bank[st.admSel];return it&&it.a!=null?it.a:undefined;}if(view==="lrev"){const a=bank[st.legSel].ans[q.uid];return a==null?-2:a;}if(isAdv()){const d=dispOf(P_(),q,ph());if(d)return d[0];const h=hist(P_(),q.uid,P_().sess.hp,true);return h.length?h[h.length-1][0]:null;}if(isAIV()){const a=AS().ans;return a==null?undefined:a;}return isSess()?P_().sess.ans[q.uid]:lockedAns(P_(),ph(),q.uid);}
 
 /* ---------------- one visit of a question (user 16 Nov 2026, ทวทว) ----------------
-   Only the FIRST answer given during one visit of a question counts for right/wrong (Ward staff streak, stats, round scores).
-   Pressing "ทำข้อนี้ใหม่" and answering again while still on the same question is SAVED as the latest answer (shown when the question is opened again) but never counted.
+   Counting (user 15 Dec 2026, ทวทว — replaces the "first answer of each visit" rule of 16 Nov):
+   an answer counts for right/wrong (Ward staff, stats, round scores) unless "ทำข้อนี้ใหม่" was pressed in the SAME visit as the answer.
+   · press ทำใหม่ → answer straight away = not counted (saved as the latest answer, shown when the question is opened again)
+   · leave → come back → press ทำใหม่ → answer straight away = not counted
+   · press ทำใหม่ (answer + key hidden) → leave → come back → answer = counted (the cleared state is kept: P.open / session ans / REDO + localStorage)
    A visit ends when another question is shown (next / previous / another number in the answer sheet / a new case), when the quiz pages are left, or when the page is reloaded or closed.
    Tapping the number of the question already open in the answer sheet keeps the visit. */
-let VIS={k:"",done:0};
-function visTouch(q){const k=q?view+"|"+q.uid:"";if(VIS.k!==k)VIS={k,done:0};}
-function visLeave(){VIS={k:"",done:0};}
-const visRepeat=q=>!!q&&VIS.k===view+"|"+q.uid&&VIS.done>0;
+let VIS={k:"",done:0,rd:0};
+function visTouch(q){const k=q?view+"|"+q.uid:"";if(VIS.k!==k)VIS={k,done:0,rd:0};}
+function visLeave(){VIS={k:"",done:0,rd:0};}
+/* ทำใหม่ was pressed during this visit of the question → its next answer is not counted */
+const visRepeat=q=>!!q&&VIS.k===view+"|"+q.uid&&VIS.rd>0;
 /* the uncounted latest answer [pick, ts]: old exams P.disp[phase][uid] · Unit P.unit.disp[uid] · Admission / Specialty / Legendary AI questions bank item .dsp */
 function dispAC(P,p,u){const d=P.disp&&P.disp[p]&&P.disp[p][u];if(!d)return null;const r=P.reset&&P.reset[p]&&P.reset[p][u];return r&&r[0]&&d[1]<=r[0]?null:d;}
 function dispSet(P,p,q,pick){const x=[pick,now()];
@@ -1189,7 +1195,7 @@ function bindQuiz(q,locked){
   {const kb=$("keepBtn");if(kb)kb.onclick=()=>{const on=!kept(P,q.uid);P.skeep[q.uid]=[on?1:0,now()];save();toast(on?"เก็บข้อนี้ไว้ใน Ward staff round แล้ว":"เอาออกจากที่เก็บไว้แล้ว");rQuiz();};}
   if($("flagBtn"))$("flagBtn").onclick=()=>{const on=!flagged(P,q.uid);P.flag[q.uid]=[on?1:0,now()];save();$("flagBtn").setAttribute("aria-pressed",on);toast(on?"ทำเครื่องหมาย ไม่มั่นใจ แล้ว":"เอาเครื่องหมายออกแล้ว");};
   if(isAdv())bindAdv(q);
-  const rb=$("redo");if(rb)rb.onclick=()=>{const rk=redoKey(q);if(rk){REDO[rk]=null;pick=null;rQuiz();window.scrollTo(0,0);return;}if(isSess()){delete P.sess.ans[q.uid];if(P.sess.kind==="morning"&&P.morn[1]&&P.morn[1].day===P.sess.day)delete P.morn[1].ans[q.uid];}else P.open[ph()][q.uid]=now();if(P.sess)P.sess.ts=now();pick=null;save();rQuiz();window.scrollTo(0,0);};
+  const rb=$("redo");if(rb)rb.onclick=()=>{visTouch(q);VIS.rd++;const rk=redoKey(q);if(rk){REDO[rk]=null;redoKeep(rk,1);pick=null;rQuiz();window.scrollTo(0,0);return;}if(isSess()){delete P.sess.ans[q.uid];if(P.sess.kind==="morning"&&P.morn[1]&&P.morn[1].day===P.sess.day)delete P.morn[1].ans[q.uid];}else P.open[ph()][q.uid]=now();if(P.sess)P.sess.ts=now();pick=null;save();rQuiz();window.scrollTo(0,0);};
   const pb=$("preBox");if(pb)pb.addEventListener("toggle",()=>{if(pb.open)mountNotes(pb);});
   mountNotes(document);
   bindAsk(q);
@@ -1206,8 +1212,8 @@ function confirmAns0(){
     else if(q.unit)(P.unit.att[q.uid]=P.unit.att[q.uid]||[]).push([pick,t,curRK()]);
     else if(q.adm){if(bank[extKey(q)])extPush(q,[pick,t,curRK()]);else if(q.lai)bankPut(extKey(q),{q,h:[[pick,t,curRK()]]});else admBank(ward,q,pick);}
     else (P.att[ph()][q.uid]=P.att[ph()][q.uid]||[]).push([pick,t,curRK()]);
-    REDO[rdk]=pick;VIS.done++;save();rQuiz();const e=document.querySelector(".exp");if(e)setTimeout(()=>e.scrollIntoView({behavior:"smooth",block:"start"}),60);return;}
-  if(rdk&&rdk.startsWith("adv|"))delete REDO[rdk];
+    REDO[rdk]=pick;redoKeep(rdk,0);VIS.done++;save();rQuiz();const e=document.querySelector(".exp");if(e)setTimeout(()=>e.scrollIntoView({behavior:"smooth",block:"start"}),60);return;}
+  if(rdk&&rdk.startsWith("adv|")){delete REDO[rdk];redoKeep(rdk,0);}
   VIS.done++;
   if(isAIV()){admAnswer(pick);return;}
   if(view==="admq"){const it=bank[st.admSel];if(it){admBank(ward,it.q,pick);}rQuiz();return;}
@@ -1259,7 +1265,7 @@ function explain(q,done,R,p){
     if(X.star[q.uid])h+=`<span class="tag starTag">★ ติดดาวไว้ตอนสอบ</span>`;}
   if(adv)h+=advResetBtn(q);
   h+=`<button class="link redo" id="redo" type="button">ทำข้อนี้ใหม่</button>`;
-  {const dd=view!=="exam"&&Array.isArray(q.opts)?dispOf(P,q,s?s.ph:ph()):null;if(dd&&done===dd[0])h+=`<div class="ncnote">↺ ตอบซ้ำโดยยังไม่ออกจากข้อนี้ — เก็บคำตอบนี้ไว้ให้เห็น แต่<b>ไม่นับถูก/ผิด</b> (Ward staff และสถิตินับคำตอบแรกของการเข้าข้อนี้แต่ละครั้ง) · อยากให้นับ: เปลี่ยนข้อหรือออกจากหน้าทำข้อสอบก่อน แล้วค่อยกลับมาตอบ</div>`;}
+  {const dd=view!=="exam"&&Array.isArray(q.opts)?dispOf(P,q,s?s.ph:ph()):null;if(dd&&done===dd[0])h+=`<div class="ncnote">↺ กดทำใหม่แล้วตอบเลยโดยยังไม่ได้ออกจากข้อนี้ — เก็บคำตอบนี้ไว้ให้เห็น แต่<b>ไม่นับถูก/ผิด</b> (Ward staff และสถิติยังใช้ผลที่นับไว้ก่อนหน้า) · อยากให้นับ: กดทำใหม่ แล้วเปลี่ยนข้อหรือออกจากหน้าทำข้อสอบก่อน ค่อยกลับมาตอบ</div>`;}
   if(view!=="exam"&&Array.isArray(q.opts)){const a=qAttsOf(P,q),k=stk(a,q),fl=flagged(P,q.uid),kp=kept(P,q.uid),justNow=!adv&&done===q.ans&&k===2&&a.length&&a[a.length-1][1]>now()-5*60e3;
     /* status always reflects the LATEST answers of this question (any round) — so every place this explanation shows stays up to date */
     if(a.length||fl||kp)h+=`<div class="staffnote${k>=2&&!fl&&!kp?" grad":""}">${justNow?"🎓 ถูก 2 ครั้งติดกันแล้ว — ข้อนี้<b>พ้นจาก Ward staff round</b>":k>=2?`✓ <b>พ้นจาก Ward staff round แล้ว</b> · ถูกติดกัน ${k} ครั้งล่าสุด`:a.length?`อยู่ใน Ward staff round · ถูกติดกันล่าสุด ${k}/2 ครั้ง${a.length&&a[a.length-1][0]!==q.ans?" (ล่าสุดผิด — นับใหม่)":""}`:"ยังไม่เคยตอบข้อนี้"}${k>=2&&fl?" · แต่ยังอยู่ใน Ward staff round เพราะติด ⚑ ไม่มั่นใจไว้":""}${k>=2&&kp?" · แต่ยังอยู่ใน Ward staff round เพราะกด 📌 เก็บไว้":""}
