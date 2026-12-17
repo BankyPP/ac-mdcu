@@ -2653,7 +2653,7 @@ W.IO={
 "kind": "R",
 "title": "First Aid for Sx OSCEs",
 "types": [
-"OSCE"
+"MEQ","OSCE"
 ],
 "src": "R01_02_4_First_Aid_for_SxOSCEs.pdf — สรุปลายมือดิจิทัล (GoodNotes) 18 หน้า: History taking I–VIII, Investigation I–VII, Procedural skill I–VIII, Physical examination I–V, Spot diagnosis I–V, Surgical instruments 001–023, Surgical needle and thread · ทำครบทั้งไฟล์ 22 พ.ย. 2026 · รูปจากไฟล์ = img/subr01_*",
 "upd": "2026-11-22",
@@ -3088,7 +3088,7 @@ W.IO={
 "kind": "R",
 "title": "OSCE-MEQs Synopsis",
 "types": [
-"OSCE"
+"MEQ","OSCE"
 ],
 "src": "02_3_OSCE-MEQs_Synopsis.pdf — สมุดสรุปลายมือ (GoodNotes) 200 หน้า: p3–21 สรุปเนื้อหาตามแบบสถานี (หัตถการ, ไหม, อุปกรณ์, ซัก Hx, ตรวจร่างกาย, film, รูป → Dx แยกอวัยวะ, imaging, อื่น ๆ/order) · p22–199 ข้อสอบเก่า AC MDCU67–69 (MEQ/OSCE) + ลายมือเฉลย — มีในคลังแล้วทุกชุด · ทำครบ 22 พ.ย. 2026 · รูป img/subr02_* (ภาพหน้าสรุป เบลอใบหน้าแล้ว)",
 "upd": "2026-11-22",
@@ -3498,7 +3498,7 @@ W.IO={
 "kind": "R",
 "title": "Surgical instruments & Suture materials",
 "types": [
-"OSCE"
+"MEQ","OSCE"
 ],
 "src": "รวม 5 ไฟล์: A R03__Surgical_Tools__Suture.pdf (สรุป A3 8 หน้า) · B R03_Surgical_instruments.pdf (3 หน้า) · C R03_Surgical_instruments_2025.pdf (สไลด์ 49) · D R03_Suture_Material_2025.pdf (สไลด์ 26) · E R03_Suture_Materials_2026.pdf (สไลด์ 48, รศ.พญ.กษยา ตันติผลาชีวะ) · ทำครบ 22 พ.ย. 2026 · รูป img/subr03_*",
 "upd": "2026-11-22",

@@ -9,10 +9,16 @@
 const {load,items}=require('./sumlib');
 const [dir,typeA,only]=process.argv.slice(2);const type=String(typeA||'').toUpperCase();
 if(!dir||!['MCQ','MEQ','OSCE'].includes(type)){console.log('usage: node tools/sumcheck.js <ward dir> <MCQ|MEQ|OSCE> [tag]');process.exit(1);}
-const W=load(dir),its=items(W,type),byKey={};let bad=0;const err=m=>{bad++;console.log('  ✗ '+m);};
+const W=load(dir,{raw:type==='OSCE'}),its=items(W,type),byKey={};let bad=0;const err=m=>{bad++;console.log('  ✗ '+m);};
 const dupK={};its.forEach(o=>{if(byKey[o.key])dupK[o.key]=1;byKey[o.key]=o;});
 Object.keys(dupK).forEach(k=>err(`duplicate item key in the bank: ${k} (two questions share set|ro|orig — give one a distinct orig)`));
-const S=W.SUMM[type].filter(s=>!only||s.tag===only),seenTag={};
+if(type==='MEQ')W.MQ.filter(q=>q.noTag).forEach(q=>err(`${q.hk}: ยังไม่มีใน meq_tags.js (MT.T) — ใส่แบบข้อ + tag medical`));
+/* สรุป MEQ ที่แปลงมาจาก OSCE (vw "x" แบบข้อ / "m" เรื่อง medical, tools/osce2meq.js): เนื้อหาตรวจที่ฝั่ง OSCE แล้ว ตรงนี้ตรวจแค่ว่าครบทุกข้อในทั้งสองมุมมอง */
+W.SUMM[type].filter(s=>s.vw&&(!only||s.tag===only)).forEach(s=>{const tg=o=>s.vw==='x'?(o.xt||[]):o.tags,cov=new Set();
+  s.groups.forEach(g=>g.sections.forEach(id=>{const x=W.SUMM.MEQS[id];if(!x)return err(`${s.tag}: no section ${id}`);x.members.forEach(m=>{if(byKey[m]&&tg(byKey[m]).includes(s.tag))cov.add(m);});}));
+  const mine=its.filter(o=>tg(o).includes(s.tag)),miss=mine.filter(o=>!cov.has(o.key));
+  console.log(`[${s.vw}] ${s.tag}: ${s.groups.length} groups · covers ${mine.length-miss.length}/${mine.length}`);if(miss.length)err(`${miss.length} items not in any section: ${miss.map(o=>o.key).join(' , ')}`);});
+const S=W.SUMM[type].filter(s=>!s.vw&&(!only||s.tag===only)),seenTag={};
 S.forEach(s=>{console.log(`${s._file}: tag "${s.tag}"`);
   if(!s.tag||!s.title||!Array.isArray(s.groups))return err('needs tag, title and groups[]');
   const tk=s.tag+'|'+(s.style||'');if(s.style&&!['case','sa'].includes(s.style))err('style must be "case" or "sa"');
@@ -32,6 +38,6 @@ S.forEach(s=>{console.log(`${s._file}: tag "${s.tag}"`);
   const mine=its.filter(o=>o.tags.includes(s.tag)&&(!s.style||o.sty===s.style)),miss=mine.filter(o=>!cov.has(o.key));
   console.log(`  ${s.groups.length} groups · ${nsec} sections · covers ${mine.length-miss.length}/${mine.length} tagged items`);
   if(miss.length)err(`${miss.length} tagged items not in any section: ${miss.map(o=>o.key).join(' , ')}`);});
-if(!only){const have=new Set(S.map(s=>s.tag)),c={};its.forEach(o=>o.tags.forEach(t=>c[t]=(c[t]||0)+1));
+if(!only){const have=new Set(W.SUMM[type].map(s=>s.tag)),c={};its.forEach(o=>o.tags.forEach(t=>c[t]=(c[t]||0)+1));
   const todo=Object.keys(c).filter(t=>!have.has(t));if(todo.length)console.log(`no summary yet (site lists their items automatically): ${todo.map(t=>t+' ('+c[t]+')').join(', ')}`);}
 console.log('bad '+bad);process.exit(bad?1:0);

@@ -597,46 +597,24 @@
         }
       ],
       "osceTopics": [
-        {
-          "id": "proc",
-          "name": "Procedure",
-          "ex": 1,
-          "proc": 1
-        },
-        {
-          "id": "hx",
-          "name": "History taking",
-          "ex": 1
-        },
-        {
-          "id": "pe",
-          "name": "Physical examination",
-          "ex": 1
-        },
-        {
-          "id": "img",
-          "name": "Imaging"
-        },
-        {
-          "id": "inst",
-          "name": "Instruments & devices"
-        },
-        {
-          "id": "suture",
-          "name": "Suture materials"
-        },
-        {
-          "id": "path",
-          "name": "Pathology & staging"
-        },
-        {
-          "id": "spot",
-          "name": "Spot Diagnosis"
-        }
+        {"id": "proc", "name": "Procedure", "ex": 1, "proc": 1},
+        {"id": "hx", "name": "History taking", "ex": 1},
+        {"id": "pe", "name": "Physical examination", "ex": 1},
+        {"id": "suture", "name": "Suture materials", "ex": 1, "proc": 1}
       ],
-      "hyGo": {
-        "MEQ": "OSCE"
-      }
+      "osceToMEQ": true,
+      "mornSA": true,
+      "meqTypes": [
+        {"id": "img", "name": "Imaging"},
+        {"id": "spot", "name": "Spot Diagnosis"},
+        {"id": "inst", "name": "Instruments & devices"},
+        {"id": "suture", "name": "Suture materials"},
+        {"id": "pe", "name": "Physical examination"},
+        {"id": "hx", "name": "History taking"},
+        {"id": "order", "name": "Order writing"},
+        {"id": "path", "name": "Pathology & staging"},
+        {"id": "case", "name": "Written case (ไม่มีรูป)"}
+      ]
     },
     {
       "id": "obgyn",

@@ -6,7 +6,7 @@ const {load,items,topicNames,plain}=require('./sumlib');
 const [dir,typeA,tag,...rest]=process.argv.slice(2);const type=String(typeA||'').toUpperCase();
 if(!dir||!['MCQ','MEQ','OSCE'].includes(type)){console.log('usage: node tools/sumdump.js <ward dir> <MCQ|MEQ|OSCE> [tag] [--brief|--full] [--style case|sa]');process.exit(1);}
 const brief=rest.includes('--brief'),full=rest.includes('--full'),si=rest.indexOf('--style'),style=si>=0?rest[si+1]:'';
-const W=load(dir),its=items(W,type).filter(o=>!style||o.sty===style),names=Object.fromEntries(topicNames(dir,type));
+const W=load(dir,{raw:type==='OSCE'}),its=items(W,type).filter(o=>!style||o.sty===style),names=Object.fromEntries(topicNames(dir,type));
 const cut=(s,n)=>{s=plain(s);return n&&s.length>n?s.slice(0,n)+' …':s;};
 if(!tag){const c={},r={};its.forEach(o=>(o.tags.length?o.tags:['(no tag)']).forEach(t=>{c[t]=(c[t]||0)+1;(r[t]=r[t]||new Set()).add(o.rot);}));
   const have=new Set(W.SUMM[type].map(s=>s.tag));

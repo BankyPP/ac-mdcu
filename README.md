@@ -46,6 +46,11 @@ Publish: ไฟล์หน้า = out/index.html ; รูปทุกไฟล
 - **CTA ไม่ขึ้นเว็บสาธารณะ** (กติกาผู้ใช้ 26 ต.ค. 2026): ไฟล์ CTA ใส่เฉพาะบัญชีของผู้ใช้ — ใส่ใน artifact ของสถาบันนั้น (db `data/bank/<uid>/i<H7(k)><H7(k+"#")>` key `tch|all|cta`) แล้วผู้ใช้กด "🌐 ส่ง CTA ไปเว็บ" เอง · ห้ามฝัง CTA ในโค้ด/ข้อมูลเว็บ · SI OB-GYN: การตรวจภายใน และการทำ Pap Smear (14 ธ.ค. 2026, Project doc `obgyn/cta/OB-GYN-CTA-SI.procs.json`)
 
 ## กติกาหน้าเว็บ
+- **MEQ ของ Subspe Sx = ข้อ OSCE ที่ไม่มีอาจารย์ + Tag 2 ชุด (17 ธ.ค. 2026)**: วอร์ดที่ตั้ง config `osceToMEQ:true` → `tools/osce2meq.js` (build_site.py ฝังไว้ท้ายข้อมูลวอร์ด, `tools/sumlib.js` เรียกตรง) ย้ายข้อที่ไม่มี `ex` จาก `W.OS` ไป `W.MQ` ตอน build — **ไฟล์ข้อมูลยังเป็น `osce_b*.js` และ uid ยังขึ้นต้น `OS|`** (โน้ต ★ คะแนนเดิมไม่หาย; `mqMigr` ใน site/meq.js คัดความคืบหน้าเก่าจาก `P.osce` มา `P.meq`) · ข้อที่ย้ายมี `q.mst=1` = หน้าตา/คะแนน checklist แบบสถานี (`mqStn(q)`), `q.xt` = แบบข้อ, `s.tags` = เรื่อง medical
+  - Tag อยู่ใน `<dir>/meq_tags.js` (`MT.T` ต่อข้อ, `MT.SEC` ต่อเรื่องใน High-yield, `MT.TWIN` เรื่องซ้ำที่รวมกัน) · แบบข้อ = config `meqTypes` · **เพิ่มข้อไม่มีอาจารย์ใหม่ใน osce_b*.js ต้องเพิ่มบรรทัดใน `MT.T`** → `node tools/sumcheck.js data_subspe MEQ` ต้อง `bad 0`
+  - กติกา MEQ ต่อจากนี้ (ผู้ใช้สั่ง): MEQ ทุกวอร์ดติด Tag เรื่อง medical แบบ MCQ (โชว์บนหน้าโจทย์ `mqTagRow`) · วอร์ดที่ MEQ เป็นข้อสั้นติด "แบบข้อ" (หัวข้อแบบ OSCE) เพิ่ม · วอร์ด long case ไม่ต้องมีแบบข้อ
+  - ตัวกรองแบบข้อ `v.xf[round]` (Service / Unit / Ward staff / Advisor) ใช้ร่วมกับแผง Tag · Morning MEQ แบบชุด 3 ข้อ: config `mornSA:true` (`mSetOn`, ใช้โค้ดเดียวกับ Morning OSCE)
+  - สรุป High-yield MEQ ของวอร์ดนี้สร้างจาก `sum_osce_*.js` ตอน build (แก้เนื้อหาที่ไฟล์ OSCE ที่เดียว) 2 มุมมอง: หัวข้อแบบ OSCE / ตามเรื่อง medical (`vw` "x" / "m") · ตรวจ `sumcheck … OSCE` (เนื้อหา ทุกข้อ) + `sumcheck … MEQ` (ครบทั้งสองมุมมอง)
 - **ทำวันนี้กี่ข้อ + ประวัติรายวัน (15 ธ.ค. 2026, ทวทว)**: การ์ด "วันนี้ทำไป" บนหน้า home ของทุกวอร์ด (ใต้การ์ด History taker/PE/Case เหนือแท็บ) → `#/<ward>/dhist` ประวัติทุกวัน (เดือนล่าสุดเปิดไว้ วันนี้อยู่บนสุด) · วัน = 07:30 → 07:29 วันถัดไป ตามเวลาเครื่อง (`mDay` เดียวกับ Morning) · นับทุก round ทั้ง 2 Phase · MCQ = ข้อไม่ซ้ำในวันนั้น (ข้อสอบเก่า/Unit/Admission/Specialty/Legendary AI — จากประวัติการตอบที่มีเวลาอยู่แล้ว ย้อนหลังได้) + จำนวนครั้งที่ตอบ + คำตอบแรกของวันถูกกี่ข้อ · MEQ = Part ที่ส่ง (+ จำนวนเคส), OSCE = สถานี — จดใน `P.dlog[day]` ทุกครั้งที่ส่ง (`dlogMQ` ใน mqSubmit/mqSubmitReo, ซิงก์ด้วย `dlogMerge`) · ก่อน `DLOG_T0` (16 ธ.ค. 2026 07:30) นับเคส/สถานีที่ส่งครบตามเวลา `.at` · Legendary/Quality OSCE นับจาก `P.osHist` · แสดงเฉพาะประเภทสอบที่วอร์ดมี (`dlTypes`: ไม่นับ noExam และ hyGo) · โค้ด `dayAct`, `dlHomeCard`, `rDHist` ใน site/app.js
 - **3 กล่อง History taker / Physical examinator / Case บรรทัดเดียว (15 ธ.ค. 2026, ทวทว)**: ไอคอน · ชื่อ · คำอธิบาย เรียงในบรรทัดเดียว (flex) · `tkFit()` ใน site/teach.js เลือกคำที่ยาวที่สุดที่พอดีกับจอตอนนั้น (`.tkcard[data-lv]`: 0 ชื่อ + คำอธิบาย · 1 ชื่ออย่างเดียว · 2 Hx / PE / Case) — คำนวณใหม่ตอนเปลี่ยนขนาดจอและหลังฟอนต์โหลด
 - **แถบล่างหลบคีย์บอร์ด (15 ธ.ค. 2026, ทวทว)**: ระหว่างพิมพ์ในช่องข้อความบนจอสัมผัส (หรือจอหดเพราะคีย์บอร์ด) body ได้ class `kbup` → ซ่อนแถบ ก่อนหน้า/ถัดไป (`.nav`) และแถบเวอร์ชันใหม่ (`#stbar`) ไม่ให้ทับช่องคำตอบ · ออกจากช่อง = แถบกลับมา (site/app.js ใกล้ stCheck + site/extra.css)
@@ -76,7 +81,7 @@ Publish: ไฟล์หน้า = out/index.html ; รูปทุกไฟล
 | วอร์ด | id | สอบ | โฟลเดอร์ข้อสอบ |
 |---|---|---|---|
 | General Surgery Y4 (Gen Sx) | `sx` | MCQ | `data/` |
-| Subspecialty Surgery Y4 (Subspe Sx) | `subspe` | MCQ + OSCE | `data_subspe/` |
+| Subspecialty Surgery Y4 (Subspe Sx) | `subspe` | MCQ + MEQ + OSCE | `data_subspe/` |
 
 - ตอนนี้วน **Gen Sx**: ข้อสอบเก่า/AC ของ Gen → `data/` เท่านั้น
 - Lecture / ไฟล์เนื้อหา / สรุป (แม้ส่งช่วง Gen) → คลัง lecture ของ Subspe (เก็บใน claude.ai Project "Bank AC Compilation" → `subspe-sx/lectures/` เพราะ repo นี้เป็นสาธารณะ) — ไม่ใส่ใน Gen
