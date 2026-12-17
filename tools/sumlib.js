@@ -3,7 +3,7 @@
    MCQ key "set|ro|orig" · MEQ/OSCE key "set|ro|orig#k" (k = k-th sub-question of that question, 1-based, over all parts) */
 const fs=require('fs'),path=require('path'),vm=require('vm');
 const num=f=>+(path.basename(f).replace(/\D/g,'')||0);
-/* opt.raw = ข้อ OSCE ทั้งหมดตามไฟล์ (ก่อนย้ายข้อไม่มีอาจารย์ไป MEQ) — ใช้ตรวจ/เขียน sum_osce_*.js */
+/* opt.raw = ข้อ OSCE ทั้งหมดตามไฟล์ ก่อนย้ายข้อไม่มีอาจารย์ไป MEQ */
 function load(dir,opt){
   const W={QB:[],MQ:[],OS:[],SUMM:{MCQ:[],MEQ:[],OSCE:[]}},ls=fs.existsSync(dir)?fs.readdirSync(dir):[];
   const run=(f,ctx)=>vm.runInNewContext(fs.readFileSync(path.join(dir,f),'utf8'),Object.assign({console},ctx),{filename:f});
@@ -15,7 +15,7 @@ function load(dir,opt){
   ls.filter(f=>/^osce_b\d+\.js$/.test(f)).sort((a,b)=>num(a)-num(b)).forEach(f=>run(f,{QB:W.OS}));
   ls.filter(f=>/^sum_(mcq|meq|osce)_.+\.js$/.test(f)).sort().forEach(f=>{const T=f.split('_')[1].toUpperCase();const before=W.SUMM[T].length;run(f,{SUMM:W.SUMM[T]});W.SUMM[T].slice(before).forEach(s=>{s._file=f;});});
   W.QB=W.QB.filter(q=>!q.notice);
-  const wc=wardCfg(dir);if(wc.osceToMEQ&&!(opt&&opt.raw)){const MT={};run('meq_tags.js',{MT});require('./osce2meq.js')(W,wc,MT);}
+  const wc=wardCfg(dir);if(wc.osceToMEQ&&!(opt&&opt.raw)){const MT={};run('meq_tags.js',{MT});MT.HY=[];ls.filter(f=>/^meq_hy_.+\.js$/.test(f)).sort().forEach(f=>run(f,{MT}));require('./osce2meq.js')(W,wc,MT);}
   return W;}
 function wardCfg(dir){const inst=path.dirname(path.resolve(dir)),cfgp=fs.existsSync(path.join(inst,'config.json'))?path.join(inst,'config.json'):path.join(__dirname,'..','config.json');
   const cfg=JSON.parse(fs.readFileSync(cfgp,'utf8')),base=path.basename(path.resolve(dir));return (cfg.wards||[]).find(w=>(w.dir||'data')===base)||{};}

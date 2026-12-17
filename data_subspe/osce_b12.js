@@ -87,7 +87,7 @@ Co({page:2,orig:"3",topic:"pe",sub:"Abdomen",ex:1,title:"Physical examination �
    pts:[H("เตรียม",15),CR(P("แนะนำตัว ขออนุญาต ยืนขวา จัดท่า เปิดหน้าท้อง","แนะนำตัว","ขออนุญาต","ขวา","จัดท่า","expose","เปิดหน้าท้อง")),
     H("General + ดู ฟัง เคาะ",30),P("ดู jaundice ไข้","jaundice","ตาเหลือง","เหลือง","ไข้"),CR(P("ฟัง bowel sound ก่อนคลำ","bowel sound","ฟัง","auscult")),P("เคาะ liver span","percuss","เคาะ","liver span"),
     H("คลำ",55),CR(P("คลำ light → deep เริ่มไกลจุดปวด","light","deep","ไกล","away","ตื้น","ลึก")),CR(P("Murphy sign","murphy")),P("ตับ ม้าม ถุงน้ำดีโต (Courvoisier)","ตับ","liver","spleen","ม้าม","courvoisier","ถุงน้ำดี"),P("Guarding / rebound","guard","rebound","rigid")]}),
-  B("3.2 State your diagnosis from the ultrasound.",2,{tags:["pe","img"],
+  B("3.2 State your diagnosis from the ultrasound.",2,{tags:["pe"],
    ans:"<b>Symptomatic gallstones (biliary colic)</b> — US: echogenic foci ในถุงน้ำดีพร้อม <b>posterior acoustic shadow</b> เคลื่อนตามท่า (gravity-dependent) · ไม่มีผนังหนา ≥4 mm (TG18; TG13 ≥5 mm), pericholecystic fluid หรือ sonographic Murphy (ซึ่งบ่งชี้ acute cholecystitis) · การรักษา: <b>elective laparoscopic cholecystectomy</b>",
    exp:"Tokyo Guidelines 2018 acute cholecystitis: local inflammation (Murphy, RUQ mass/pain/tenderness) + systemic (ไข้, CRP, WBC) + imaging",
    rubric:"ได้ = gallstone/symptomatic cholelithiasis + บอกลักษณะ US (shadow) ± แผนรักษา",

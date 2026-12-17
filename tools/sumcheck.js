@@ -9,11 +9,13 @@
 const {load,items}=require('./sumlib');
 const [dir,typeA,only]=process.argv.slice(2);const type=String(typeA||'').toUpperCase();
 if(!dir||!['MCQ','MEQ','OSCE'].includes(type)){console.log('usage: node tools/sumcheck.js <ward dir> <MCQ|MEQ|OSCE> [tag]');process.exit(1);}
-const W=load(dir,{raw:type==='OSCE'}),its=items(W,type),byKey={};let bad=0;const err=m=>{bad++;console.log('  ✗ '+m);};
+const W=load(dir),its=items(W,type),byKey={};let bad=0;const err=m=>{bad++;console.log('  ✗ '+m);};
 const dupK={};its.forEach(o=>{if(byKey[o.key])dupK[o.key]=1;byKey[o.key]=o;});
 Object.keys(dupK).forEach(k=>err(`duplicate item key in the bank: ${k} (two questions share set|ro|orig — give one a distinct orig)`));
 if(type==='MEQ')W.MQ.filter(q=>q.noTag).forEach(q=>err(`${q.hk}: ยังไม่มีใน meq_tags.js (MT.T) — ใส่แบบข้อ + tag medical`));
-/* สรุป MEQ ที่แปลงมาจาก OSCE (vw "x" แบบข้อ / "m" เรื่อง medical, tools/osce2meq.js): เนื้อหาตรวจที่ฝั่ง OSCE แล้ว ตรงนี้ตรวจแค่ว่าครบทุกข้อในทั้งสองมุมมอง */
+/* สรุป MEQ 2 มุมมอง (vw "x" แบบข้อ / "m" เรื่อง medical, ไฟล์ meq_hy_*.js → tools/osce2meq.js): ตรวจเนื้อหาของทุกเรื่อง + ครบทุกข้อในทั้งสองมุมมอง */
+if(type==='MEQ'){(W._hyBad||[]).forEach(m=>err(`meq_hy: member not a MEQ item — ${m}`));Object.values(W.SUMM.MEQS||{}).forEach(x=>{['asked','pattern','flow','kw'].forEach(f=>{if(!Array.isArray(x[f])||!x[f].length)err(`${x.id} needs ${f}[]`);});
+  const txt=JSON.stringify(Object.assign({},x,{members:0}));if(/ข้อ\s*\d/.test(txt))err(`${x.id}: has "ข้อ"+number`);if(/<table/i.test(txt))err(`${x.id}: tables not allowed`);});}
 W.SUMM[type].filter(s=>s.vw&&(!only||s.tag===only)).forEach(s=>{const tg=o=>s.vw==='x'?(o.xt||[]):o.tags,cov=new Set();
   s.groups.forEach(g=>g.sections.forEach(id=>{const x=W.SUMM.MEQS[id];if(!x)return err(`${s.tag}: no section ${id}`);x.members.forEach(m=>{if(byKey[m]&&tg(byKey[m]).includes(s.tag))cov.add(m);});}));
   const mine=its.filter(o=>tg(o).includes(s.tag)),miss=mine.filter(o=>!cov.has(o.key));
