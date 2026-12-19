@@ -2759,8 +2759,41 @@ function initWard(w){
   /* Round I/O: every code (L / R / T / N) always listed by number ascending within its kind — L02 < L07.1 < L10 < L99.03 · R00 < R00.A < R00.C < R01 (letter sub-codes, 16 Nov 2026) · R01 < R22 · T01 < T03 (also orders "รวมตามเรื่อง" and Specialty-round lists) */
   ioSortW(W);
   W.byLec={};
-  W.UNIT.forEach(Lc=>{W.byLec[Lc.id]=Lc;Lc.QB.forEach((q,i)=>{q.unit=Lc.id;q.n=q.n||i+1;q.id="U"+q.n;q.set=Lc.short||Lc.title;q.ro="Unit";q.uid="U|"+Lc.id+"|"+q.n;W.byU[q.uid]=q;});});
+  W.UNIT.forEach(Lc=>{W.byLec[Lc.id]=Lc;Lc.QB.forEach((q,i)=>{q.unit=Lc.id;q.n=q.n||i+1;q.id="U"+q.n;q.set=Lc.short||Lc.title;q.ro="Unit";q.uid="U|"+Lc.id+"|"+q.n;W.byU[q.uid]=q;});
+    /* question numbers follow the slides (user 19 Dec 2026, every chapter): Lc.ord = questions in slide/topic order, shown as U1, U2, … in that order ·
+       q.n / q.uid stay the file's own number, so progress, notes and history are untouched (QB order is kept too — the _x answer file matches by position) */
+    Lc.ord=uOrdOf(Lc);Lc.ord.forEach((q,k)=>{q.id="U"+(k+1);});});
 }
+/* Lc.slideOrd = [n,…] written from the chapter's coverage plan (tools/unit_plan_ord.py: plan points in order = slide topics) wins; otherwise from q.src */
+function uOrdOf(Lc){const Q=Lc.QB;if(Array.isArray(Lc.slideOrd)&&Lc.slideOrd.length){const byN={};Q.forEach(q=>{byN[q.n]=q;});const o=[],got=new Set();
+    Lc.slideOrd.forEach(n=>{const q=byN[n];if(q&&!got.has(q)){got.add(q);o.push(q);}});
+    Q.forEach((q,i)=>{if(!got.has(q)){const prev=i?o.indexOf(Q[i-1]):-1;o.splice(prev+1,0,q);got.add(q);}});return o;}
+  return uSlideOrd(Q).map(i=>Q[i]);}
+/*UORD>*/
+/* slide order of a Unit chapter from each question's q.src ("L28 … · หน้า 4, 5 · …", "ไฟล์ A หน้า 1·3 + ไฟล์ B หน้า 2", "สไลด์หน้า 2 + ชีท อ.พรเทพ หน้า 3") ·
+   reference file = the slides (no label / "สไลด์" / ไฟล์ A), else the most-cited file · pages of other files are placed on the slides' page scale through
+   questions that cite both · key = earliest page cited · same key → the file's own order · no page → stays right after the question before it */
+function uPages(src){const s=String(src||"").replace(/\([^()]*\)/g," "),out=[];
+  for(const seg of s.split(/\s+·\s+/)){if(!/หน้า\s*\d/.test(seg))continue;
+    for(const ch of seg.split(/\s*\+\s*/)){const m=/^(.*?)หน้า\s*(.*)$/.exec(ch);if(!m)continue;
+      const f=m[1].replace(/^\s*ไฟล์\s*/,"").replace(/^\s*(สไลด์|slides?)\s*$/i,"").trim(),ps=[];
+      m[2].replace(/(\d+)(?:\s*·\s*(\d+))?/g,(_,a,b)=>{ps.push(+a+(b?+b/10:0));return _;});if(ps.length)out.push({f,p:ps});}
+    break;}
+  return out;}
+function uSlideOrd(QB){const P=QB.map(q=>uPages(q.src)),cnt={};P.forEach(a=>new Set(a.map(x=>x.f)).forEach(f=>{cnt[f]=(cnt[f]||0)+1;}));
+  const fs=Object.keys(cnt);if(!fs.length)return QB.map((q,i)=>i);
+  const ref=""in cnt?"":"A"in cnt?"A":fs.sort((a,b)=>cnt[b]-cnt[a])[0];
+  const rMin=a=>{const v=[].concat(...a.filter(x=>x.f===ref).map(x=>x.p));return v.length?Math.min(...v):null;};
+  const co={},med=v=>{v=[...v].sort((a,b)=>a-b);return v[(v.length-1)>>1];};
+  P.forEach(a=>{const r=rMin(a);if(r==null)return;a.forEach(x=>{if(x.f!==ref)x.p.forEach(p=>{const c=co[x.f]=co[x.f]||{};(c[p]=c[p]||[]).push(r);});});});
+  const mapP=(f,p)=>{const c=co[f];if(!c)return null;if(c[p])return med(c[p]);let lo=null,hi=null;
+    Object.keys(c).map(Number).sort((a,b)=>a-b).forEach(k=>{if(k<p)lo=k;else if(k>p&&hi==null)hi=k;});
+    if(lo!=null&&hi!=null){const a=med(c[lo]),b=med(c[hi]);return a+(b-a)*(p-lo)/(hi-lo);}return lo!=null||hi!=null?med(c[lo!=null?lo:hi]):null;};
+  let last=0;const key=P.map(a=>{let k=rMin(a);if(k==null){const v=[];a.forEach(x=>x.p.forEach(p=>{const m=mapP(x.f,p);if(m!=null)v.push(m);}));
+      if(v.length)k=Math.min(...v);else if(a.length)k=1e4+Math.min(...[].concat(...a.map(x=>x.p)));}
+    return k==null?last:(last=k);});
+  return QB.map((q,i)=>i).sort((i,j)=>key[i]-key[j]||i-j);}
+/*<UORD*/
 WL.forEach(w=>{if(wLoaded(w.id))initWard(w);else WARDS[w.id]={QB:[],cfg:w};});
 /* fetch files (progress via ctl.cb(0..1), replaceable while loading) */
 function wFetch(key,files,cb){
@@ -3125,7 +3158,7 @@ const ROUNDS=[
   {k:"staff",n:"Ward staff round",d:"ทวนข้อที่เคยทำแล้ว แต่ยังทำถูกติดกันไม่ถึง 2 ครั้ง · เลือกได้ว่าเฉพาะข้อสอบเก่า หรือรวมโจทย์จาก Unit, Admission และ Legendary ด้วย"},
   {k:"teach",n:"Teaching round",d:"ใบเหลือง · CTA · Flashcard · Oral"},
   {k:"advisor",n:"Advisor round",d:"อ่านเฉลยข้อที่เคยทำแล้วแบบเร็ว ๆ ไม่ต้องตอบ ทั้งข้อสอบเก่าและโจทย์จาก round อื่น (Unit · Admission · Specialty · AI ของ Legendary) พร้อมคำแนะนำเฉพาะช้อยที่เคยเลือก และรายงานว่าผิดเรื่องไหนมากสุด"},
-  {k:"unit",n:"Unit round",d:"โจทย์ใหม่แบบ case-based จาก lecture แต่ละบท สุ่มใหม่ทุกครั้งที่เข้า"},
+  {k:"unit",n:"Unit round",d:"โจทย์ใหม่แบบ case-based จาก lecture แต่ละบท สุ่มใหม่ทุกครั้งที่เข้า หรือติ๊กทำเรียงข้อตามเรื่องในสไลด์"},
   {k:"quality",n:"Quality round",d:"Speedrun ข้อสอบเก่า จับเวลาเป็นเซต · เลือกปีที่จะทำ หรือสุ่มจากทั้งคลัง ตั้งค่าเองได้ทั้งหมด"},
   {k:"admission",n:"Admission round",d:"เคสใหม่ที่ AI สร้างให้ทีละข้อ เนื้อหาเหมาะกับชั้นปีในวอร์ดนี้ · เก็บทุกข้อไว้ในคลังของคุณ"},
   {k:"specialty",n:"Specialty round",d:"โจทย์ใหม่ที่ AI สร้างทีละข้อแบบ Admission round แต่เนื้อหาเฉพาะไฟล์ของวอร์ดนี้ · เลือกเรื่อง / R / T / N เอง หรือสุ่มทั้งหมด"},
@@ -3222,7 +3255,7 @@ function rMHist(){{const T=P_().type||"MCQ";if(T!=="MCQ"&&mhTypes().includes(T))
     h+=`<details class="mhrow${fxc}"${id}${r.d===today?" open":""}><summary>${head}</summary>`;
     r.L.forEach((x,li)=>{const S=r.S[li];if(r.L.length>1)h+=`<div class="hint">${x.p===1?"ชุดหลัก":"ชุดเดิมของ Phase 2 (ก่อนรวม 2 Phase เป็นชุดเดียว)"}</div>`;
       h+=`<ol class="mhq">${S.list.map((u,i)=>{const q=W.byU[u],a=x.ans[u],res=a===undefined?`<span class="mhx na">ไม่ได้ตอบ</span>`:a<0?`<span class="mhx no">หมดเวลา</span>`:a===q.ans?`<span class="mhx ok">✓ ${L[a]}</span>`:`<span class="mhx no">✗ ${L[a]} · เฉลย ${L[q.ans]}</span>`;
-        const src=q.unit?`Unit · ${esc((W.byLec[q.unit]||{}).short||q.set)} ข้อ ${q.n}`:`AC ${esc(q.set)} ${esc(q.ro)} · ข้อ ${q.id}`;
+        const src=q.unit?`Unit · ${esc((W.byLec[q.unit]||{}).short||q.set)} ข้อ ${q.id}`:`AC ${esc(q.set)} ${esc(q.ro)} · ข้อ ${q.id}`;
         return `<li><button class="mhopen" type="button" data-md="${esc(r.d)}" data-mp="${x.p}" data-mi="${i}"><span class="mhsrc">${src}</span><span class="mhst">${esc(plain(q.stem).slice(0,110))}${plain(q.stem).length>110?"…":""}</span>${res}</button></li>`;}).join("")}</ol>`;});
     h+=`</details>`;});
   h+=`</div>`;
@@ -4065,23 +4098,27 @@ function nPickWire(id,cb){document.querySelectorAll(`[data-np-${id}]`).forEach(b
   const i=$("np-"+id);if(!i)return;const ok=()=>{if(i._d)return;const x=Math.round(+i.value);if(x>=1){i._d=1;setTimeout(()=>cb(Math.min(999,x)),0);}};i.addEventListener("change",ok);i.addEventListener("keydown",e=>{if(e.key==="Enter"){e.preventDefault();ok();}});}
 function rUnit(){
   const W=W_(),P=P_(),Ls=W.UNIT;
-  let h=`<h1 class="h2">Unit round</h1><p class="sub">โจทย์ใหม่แบบ case-based ที่สร้างจาก lecture แต่ละบท ครอบคลุมทุกจุดในสไลด์ เก็บไว้ในคลังแล้ว ทำได้ทั้งในเว็บและใน Claude ไม่ต้องสร้างใหม่ · สุ่มใหม่ทุกครั้งที่เริ่ม (เจอข้อซ้ำได้ ถ้าไม่ติ๊ก "เฉพาะข้อที่ยังไม่เคยทำ") ใช้ร่วมกันทั้งสอง Phase</p>`;
+  let h=`<h1 class="h2">Unit round</h1><p class="sub">โจทย์ใหม่แบบ case-based ที่สร้างจาก lecture แต่ละบท ครอบคลุมทุกจุดในสไลด์ เก็บไว้ในคลังแล้ว ทำได้ทั้งในเว็บและใน Claude ไม่ต้องสร้างใหม่ · สุ่มใหม่ทุกครั้งที่เริ่ม (เจอข้อซ้ำได้ ถ้าไม่ติ๊ก "เฉพาะข้อที่ยังไม่เคยทำ") หรือติ๊ก "เรียงข้อตามเรื่องในสไลด์" เพื่อทำทุกข้อตามลำดับ U1, U2, … · ใช้ร่วมกันทั้งสอง Phase</p>`;
   if(!Ls.length){h+=`<div class="card"><h3>ยังไม่มีโจทย์ Unit round ในวอร์ดนี้</h3><span class="rd" style="margin:0">ส่งไฟล์ lecture ให้ Claude แล้วจะสร้างโจทย์ case-based ภาษาอังกฤษให้บทละประมาณ 200 ข้อ ครอบคลุมทุกเรื่องในสไลด์</span></div>`;$("main").innerHTML=h;return;}
   let n=Math.max(1,Math.round(+st.unitN||10));
-  h+=nPickHTML("un",n,"ข้อ");
-  const all=[].concat(...Ls.map(Lc=>Lc.QB)),seen=a=>a.filter(q=>uAtts(P,q.uid).length).length;
+  /* โหมด (user 19 Dec 2026, ทวทว): สุ่มแบบเดิม หรือ ติ๊ก "เรียงข้อตามเรื่องในสไลด์" = ทำทุกข้อของบทที่เลือกตามลำดับ U1, U2, … (ไม่ต้องเลือกจำนวนข้อ) */
+  const ordM=!!st.unitOrd;
+  h+=`<label class="chk" style="margin:0 0 10px"><input type="checkbox" id="uOrd" ${ordM?"checked":""}><span>เรียงข้อตามเรื่องในสไลด์ <span class="hint">(ติ๊ก = ทำทุกข้อของบทที่เลือกเรียง U1, U2, … ตามสไลด์ ไม่ต้องเลือกจำนวนข้อ · ไม่ติ๊ก = สุ่มตามจำนวนข้อเหมือนเดิม)</span></span></label>`;
+  if(!ordM)h+=nPickHTML("un",n,"ข้อ");
+  const seen=a=>a.filter(q=>uAtts(P,q.uid).length).length;
   const sel=new Set((st.unitSel||[]).filter(id=>W.byLec[id]));
   h+=`<div class="yh" style="font-family:var(--num);font-weight:700;margin:14px 0 6px">บท <span class="hint" style="font-weight:400">เลือกได้หลายบท · ไม่เลือกเลย = สุ่มรวมทุกบท · ตัวเลข = เคยเจอแล้ว/ทั้งหมด</span></div><div class="chips" style="margin:0 0 6px">${saBtn("[data-lec]")}</div>`;
   h+=`<div class="stack" style="margin-top:0">`+Ls.map(Lc=>`<button class="resume qprog${Lc.nolec?" nolec":""}" data-lec="${esc(Lc.id)}" aria-pressed="${sel.has(Lc.id)}"><span><b>${esc(Lc.title)}</b><span class="rd">${Lc.QB.length?`เคยเจอแล้ว ${seen(Lc.QB)}/${Lc.QB.length} ข้อ`:Lc.nolec?"ยังไม่มีไฟล์ lecture — มีแค่หัวข้อบทไว้ก่อน":"ยังไม่มีโจทย์ — มีแค่หัวข้อบทไว้ก่อน"}</span></span><span class="go">${sel.has(Lc.id)?"✓":""}</span></button>`).join("")+`</div>`;
-  const fresh=!!st.unitFresh,base=sel.size?[].concat(...Ls.filter(Lc=>sel.has(Lc.id)).map(Lc=>Lc.QB)):all,pool=fresh?base.filter(q=>!uAtts(P,q.uid).length):base;
+  const fresh=!!st.unitFresh,base=[].concat(...Ls.filter(Lc=>!sel.size||sel.has(Lc.id)).map(Lc=>ordM?Lc.ord||Lc.QB:Lc.QB)),pool=fresh?base.filter(q=>!uAtts(P,q.uid).length):base;
   h+=`<label class="chk"><input type="checkbox" id="uFresh" ${fresh?"checked":""}><span>เฉพาะข้อที่ยังไม่เคยทำ <span class="hint">(ไม่ติ๊ก = สุ่มรวมทั้งข้อที่เคยทำและยังไม่เคยทำ)</span></span></label>`;
-  h+=`<p class="statline" style="margin-top:10px">${sel.size?`จาก ${sel.size} บทที่เลือก`:"สุ่มรวมทุกบท"} · มีโจทย์ ${base.length} ข้อ (เคยเจอแล้ว ${seen(base)}${fresh?` · ยังไม่เคยทำ <b>${pool.length}</b>`:""})</p><div class="row2"><button class="btn ghost" id="uClr" type="button" ${sel.size?"":"disabled"}>ล้างที่เลือก</button><span class="spacer"></span><button class="btn primary" id="uGo" type="button" ${pool.length?"":"disabled"}>${pool.length?`เริ่มทำ ${Math.min(n,pool.length)} ข้อ`:fresh&&base.length?"ทำครบทุกข้อแล้ว":"เริ่มทำ 0 ข้อ"}</button></div>`;
+  h+=`<p class="statline" style="margin-top:10px">${sel.size?`จาก ${sel.size} บทที่เลือก`:"สุ่มรวมทุกบท"} · มีโจทย์ ${base.length} ข้อ (เคยเจอแล้ว ${seen(base)}${fresh?` · ยังไม่เคยทำ <b>${pool.length}</b>`:""})</p><div class="row2"><button class="btn ghost" id="uClr" type="button" ${sel.size?"":"disabled"}>ล้างที่เลือก</button><span class="spacer"></span><button class="btn primary" id="uGo" type="button" ${pool.length?"":"disabled"}>${pool.length?`เริ่มทำ ${ordM?pool.length:Math.min(n,pool.length)} ข้อ${ordM?" (เรียงตามสไลด์)":""}`:fresh&&base.length?"ทำครบทุกข้อแล้ว":"เริ่มทำ 0 ข้อ"}</button></div>`;
   $("main").innerHTML=h;
-  nPickWire("un",x=>{st.unitN=x;persist();rUnit();});
+  if(!ordM)nPickWire("un",x=>{st.unitN=x;persist();rUnit();});
+  $("uOrd").onchange=e=>{st.unitOrd=e.target.checked;persist();rUnit();};
   document.querySelectorAll("[data-lec]").forEach(b=>b.onclick=()=>{const id=b.dataset.lec;if(sel.has(id))sel.delete(id);else sel.add(id);st.unitSel=[...sel];persist();rUnit();});
   $("uClr").onclick=()=>{st.unitSel=[];persist();rUnit();};
   $("uFresh").onchange=e=>{st.unitFresh=e.target.checked;persist();rUnit();};
-  $("uGo").onclick=()=>{const t=sel.size===1?W.byLec[[...sel][0]].title:sel.size?sel.size+" บท":"ทุกบท";startSess("unit","Unit round · "+t,shuffle(pool).slice(0,n).map(q=>q.uid));};
+  $("uGo").onclick=()=>{const t=sel.size===1?W.byLec[[...sel][0]].title:sel.size?sel.size+" บท":"ทุกบท";startSess("unit","Unit round · "+t+(ordM?" · เรียงตามสไลด์":""),(ordM?pool:shuffle(pool).slice(0,n)).map(q=>q.uid));};
 }
 
 /* ---------------- sounds: synthesized with Web Audio (no files) ---------------- */
