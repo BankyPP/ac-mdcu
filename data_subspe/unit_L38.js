@@ -1,0 +1,2 @@
+/* Unit round — L38 Craniofacial Anomalies and Cleft Lip and Palate · code term (ผู้ใช้สั่ง 19 ธ.ค. 2026 14:37) · หัวข้อบทก่อน — โจทย์ตามแผนครอบคลุมจะเติมทีหลัง (QB:[]) */
+W.UNIT.push({"id": "L38", "title": "L38 PLASTIC · Craniofacial Anomalies and Cleft Lip and Palate", "short": "L38", "src": "L38 Craniofacial Anomalies and Cleft Lip and Palate — Chutima Jirapinyo, MD (Princess Sirindhorn Craniofacial Center) · 36 หน้า (ไม่มีลายมือ) · เบลอตาเด็ก p6 p13", "tags": ["Plastic", "Pediatric surgery"], "QB": []});

@@ -1,0 +1,2 @@
+/* Unit round — L37 Cancer of Oral Cavity · code term (ผู้ใช้สั่ง 19 ธ.ค. 2026 14:37) · หัวข้อบทก่อน — โจทย์ตามแผนครอบคลุมจะเติมทีหลัง (QB:[]) */
+W.UNIT.push({"id": "L37", "title": "L37 PLASTIC · Cancer of Oral Cavity", "short": "L37", "src": "L37 Intraoral cancer (Cancer of Oral Cavity) — Pasu Promniyom, MD (Plastic) · L37_Intraoral_cancer__78_.pdf · 43 หน้า (ไฮไลต์ + ลายมือ) · เบลอตาผู้ป่วย p21 p35 p36 p39", "tags": ["Head & neck", "Plastic", "Onco"], "QB": []});

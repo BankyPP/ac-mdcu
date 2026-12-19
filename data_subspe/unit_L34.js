@@ -1,0 +1,2 @@
+/* Unit round — L34 Colorectal Cancer · code term (ผู้ใช้สั่ง 19 ธ.ค. 2026 14:37) · หัวข้อบทก่อน — โจทย์ตามแผนครอบคลุมจะเติมทีหลัง (QB:[]) */
+W.UNIT.push({"id": "L34", "title": "L34 COLO · Colorectal Cancer", "short": "L34", "src": "L34 Colorectal Cancer — Chucheep Sahakitrungruang, MD · __L34_Colorectal_cancer__78_.pdf · 90 หน้า (ขีดเส้น + ลายมือ) · เบลอข้อมูลบนภาพส่องกล้อง p14 และ CT p88", "tags": ["Colorectal", "Onco"], "QB": []});
