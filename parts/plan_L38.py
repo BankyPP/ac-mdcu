@@ -150,7 +150,7 @@ A=[ # (ข้อ, ประเด็น, หน้า, มุม)
 (64,'S4',[18,19],'(trick) สันนูนกลางหน้าผาก แต่หน้าผากไม่เป็นสามเหลี่ยม ตาไม่ชิด → physiologic metopic ridge'),
 (65,'S5',[18,19],'หน้าผากแบนข้างเดียว ขอบเบ้าตาบนยกสูงข้างนั้น → unicoronal'),
 (66,'S5',[18,19],'(สั้น) unicoronal synostosis ขอบเบ้าตาบนข้างที่ปิด → ยกสูงขึ้น'),
-(67,'S6',[19],'3D CT มองหน้า coronal suture หายข้างหนึ่ง → unicoronal synostosis'),
+(67,'S6',[18,19],'3D CT มองหน้า coronal suture หายข้างหนึ่ง → unicoronal synostosis'),
 (68,'S7',[20],'ทารก 2 เดือนท้ายทอยแบน หัว parallelogram หูข้างแบนเลื่อนไปหน้า → positional plagiocephaly'),
 (69,'S7',[20],'positional plagiocephaly ไม่มี torticollis → repositioning + tummy time'),
 (70,'S7',[20],'(trick) positional plagiocephaly แม่กังวล ขอ CT + ผ่าตัด → ไม่จำเป็น วินิจฉัยจากตรวจร่างกาย'),
