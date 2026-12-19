@@ -1,0 +1,480 @@
+{
+ "81": {
+  "stem": "A healthy 62-year-old has localized intermediate-risk prostate cancer. Which treatment aims for cure?",
+  "opts": [
+   "Observation with symptom-guided therapy only",
+   "Lifelong ADT alone",
+   "Docetaxel chemotherapy",
+   "Palliative bone radiotherapy",
+   "Radical prostatectomy or radiotherapy"
+  ],
+  "ans": 4,
+  "notes": "สไลด์หน้า 42 — ตัวพิมพ์: <b>การรักษา</b> 1. Localized cancer = lower or T2 2. Locally advanced cancer = T3N0M0 3. Metastatic cancer = T4/N1/M1<br>รูปในสไลด์หน้า 42: ไม่มีรูป<br>ลายมือ/ไฮไลต์หน้า 42: กรอบครีมรอบ การรักษา · ไฮไลต์ม่วง (ตัวชมพู): <b>Localized · Locally advanced · Metastatic</b> · ลายมือครีม <b>\"= Sx → โอกาสหายขาด 90 %\"</b> (ไฮไลต์ชมพู) + <b>\"┌ early dx จึงสำคัญ\"</b> · ลายมือขาว <b>\"อยู่ในต่อมลูกหมากอย่างเดียว\"</b> · ข้อที่ 2 <b>\"= RT + hormone\"</b> (ไฮไลต์ชมพู) <b>\"→ อยู่ได้ at least 10 yr\"</b> · ใต้ข้อที่ 3 <b>\"├ คนไข้ไม่ค่อยมีเงิน = ให้ hormone → ดีขึ้น 2-3 yr → worse ล้วนตายใน 5 yr\"</b> <b>\"└ มีตัง = มียาให้กิน : อยู่ได้ 5-10 yr\"</b><br>สไลด์หน้า 45 — ตัวพิมพ์: <b>Localized cancer</b> 1. Radical prostatectomy • Laparoscope • Open retropubic route • Open perineal route 2. Radiation • External beam (IMRT) • Brachytherapy<br>รูปในสไลด์หน้า 45: ไม่มีรูป<br>ลายมือ/ไฮไลต์หน้า 45: ไฮไลต์ม่วง (ตัวชมพู): <b>Localized · Radical prostatectomy · Radiation</b> · ไม่มีลายมือ<br>สัญลักษณ์คณะ: ไม่มีสัญลักษณ์ที่พิมพ์มากับสไลด์ (ดาว/สามเหลี่ยม/วงกลม) และไม่มีกากบาท → ถือเป็นหน้าสำคัญทุกหน้า · ไฮไลต์ม่วง/ชมพู และลายมือครีม/ขาว/น้ำเงินเป็นของผู้จด (jodx78)",
+  "kimg": [
+   "l332_p42",
+   "l332_p45"
+  ],
+  "src": "L33.2 Prostate Cancer · สไลด์หน้า 42, 45 · ไม่มีสัญลักษณ์คณะ · ตัวพิมพ์ + ลายมือ/ไฮไลต์",
+  "tags": [
+   "Uro",
+   "Onco"
+  ],
+  "interp": "ชายแข็งแรงอายุ 62 ปีเป็นมะเร็งต่อมลูกหมาก localized กลุ่ม intermediate risk ถามว่าการรักษาใดมุ่งหวังหายขาด · ต้องรู้ว่า localized รักษาด้วยการผ่าตัดหรือฉายแสงเพื่อหายขาด",
+  "why": "สไลด์จัด<b>Localized cancer = lower or T2</b> และผู้จดเขียนข้างไว้ว่า<b>= Sx → โอกาสหายขาด 90%</b> พร้อมเหตุผลว่า<b>early dx จึงสำคัญ</b> · อีกสไลด์แยกการรักษา localized เป็นสองทาง คือ<b>1. Radical prostatectomy</b> ผ่านกล้อง ผ่าทาง retropubic หรือ perineal และ<b>2. Radiation</b> ได้แก่ external beam แบบ IMRT และ brachytherapy · ชายอายุ 62 ปีที่แข็งแรงคาดชีวิตเกิน 10 ปี และอยู่กลุ่ม intermediate risk จึงควรได้การรักษาเฉพาะที่แบบหวังหายขาด EAU 2026 ให้เลือก radical prostatectomy หรือ EBRT ร่วม ADT ระยะสั้น 4–6 เดือนในกลุ่ม unfavourable intermediate ส่วน favourable intermediate บางรายอาจเลือก active surveillance ได้ · ADT เดี่ยว เคมีบำบัด และการฉายแสงกระดูกเป็นการรักษาโรคแพร่กระจายหรือประคับประคอง ไม่ใช่การรักษาเพื่อหายขาดของ localized · สไลด์หน้า 45 <b>\"1. Radical prostatectomy\"</b>",
+  "wrong": {
+   "A": "การเฝ้าดูแล้วรักษาตามอาการ (watchful waiting) ไม่มุ่งหายขาด ใช้ในผู้ที่คาดชีวิตสั้น · จะถูกถ้าเป็นชายอายุ 84 ปีมีโรคร่วมหลายโรค คาดชีวิตน้อยกว่า 10 ปี และไม่มีอาการ",
+   "B": "ADT เดี่ยวคุมโรคได้ชั่วคราว ไม่ทำให้ localized หายขาด · จะถูกถ้าเป็นชายที่มีการแพร่กระจาย ไม่เหมาะรับยาอื่นร่วม และต้องการคุมโรคด้วยฮอร์โมน",
+   "C": "docetaxel ใช้ในโรคแพร่กระจาย ไม่ใช่ localized · จะถูกถ้าเป็นชายแข็งแรงที่มีการแพร่กระจายไปกระดูกปริมาณมากและได้ ADT ร่วมกับ ARPI",
+   "D": "การฉายแสงกระดูกเป็นการบรรเทาอาการปวดจากการแพร่กระจาย · จะถูกถ้าเป็นชายที่มะเร็งแพร่กระจายไปกระดูกสันหลังแล้วปวดมากแม้ได้ยาแก้ปวด"
+  },
+  "trap": "สับสน localized กับโรคแพร่กระจาย · localized ในชายแข็งแรงคือ<b>รักษาเฉพาะที่เพื่อหายขาด</b> (ผ่าตัดหรือฉายแสง) ไม่ใช่ ADT เดี่ยวหรือเคมีบำบัด",
+  "summary": [
+   "localized ในชายแข็งแรงคาดชีวิตเกิน 10 ปี → radical prostatectomy หรือฉายแสงเพื่อหายขาด",
+   "ลายมือ: localized = ผ่าตัด โอกาสหายขาด 90% จึงต้องวินิจฉัยเร็ว (early dx)",
+   "Radical prostatectomy: ผ่านกล้อง (ปัจจุบันส่วนใหญ่ใช้หุ่นยนต์) ผ่าทาง retropubic หรือ perineal",
+   "Radiation: EBRT แบบ IMRT หรือ brachytherapy ตามกลุ่มเสี่ยงและขนาดต่อม",
+   "unfavourable intermediate: EBRT ร่วม ADT ระยะสั้น 4–6 เดือน หรือผ่าตัด",
+   "favourable intermediate บางรายเลือก active surveillance ได้หลังคุยกับผู้ป่วย",
+   "ADT เดี่ยว เคมีบำบัด และฉายแสงกระดูก ใช้ในโรคแพร่กระจายหรือประคับประคอง"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ E ความมั่นใจสูง — สไลด์หน้า 42 และ 45 ให้ localized รักษาด้วยการผ่าตัดหรือฉายแสง ตรงกับ EAU 2026 · ตัวเลขหายขาด 90% ในลายมือเป็นค่าประมาณ ขึ้นกับกลุ่มเสี่ยง และ intermediate บางรายอาจเลือก active surveillance ได้",
+  "mnemonic": "<b>'อยู่ในบ้าน → ตัดทิ้งหรือฉายทิ้ง → หาย'</b>",
+  "guide": "EAU–EANM–ESTRO–ESUR–ISUP–SIOG Guidelines on Prostate Cancer 2026 Update, Part I: Screening, Diagnosis and Local Treatment with Curative Intent (Cornford P, et al. Eur Urol 2026); AUA/ASTRO Guideline: Clinically Localized Prostate Cancer (Eastham JA, et al. 2022; amended 2026); NCCN Clinical Practice Guidelines in Oncology: Prostate Cancer, Version 5.2026",
+  "variants": [
+   "ชายอายุ 62 ปี unfavourable intermediate risk เลือกฉายแสง → EBRT ร่วม ADT ระยะสั้น 4–6 เดือน",
+   "ชายอายุ 60 ปี favourable intermediate GG2 ปริมาณน้อย → อาจเลือก active surveillance หลังคุยกัน",
+   "ชายอายุ 84 ปีโรคร่วมมาก localized ไม่มีอาการ → watchful waiting รักษาเมื่อมีอาการ",
+   "ชายอายุ 58 ปี localized ต้องการผ่าตัด → robot-assisted radical prostatectomy แบบ nerve-sparing"
+  ]
+ },
+ "82": {
+  "stem": "Why is early diagnosis of prostate cancer emphasized?",
+  "opts": [
+   "Localized disease can be cured",
+   "Metastatic disease responds to surgery alone",
+   "Early tumors never need any treatment",
+   "Screening eliminates all prostate cancer deaths",
+   "Hormone therapy works only in early disease"
+  ],
+  "ans": 0,
+  "notes": "สไลด์หน้า 42 — ตัวพิมพ์: <b>การรักษา</b> 1. Localized cancer = lower or T2 2. Locally advanced cancer = T3N0M0 3. Metastatic cancer = T4/N1/M1<br>รูปในสไลด์หน้า 42: ไม่มีรูป<br>ลายมือ/ไฮไลต์หน้า 42: กรอบครีมรอบ การรักษา · ไฮไลต์ม่วง (ตัวชมพู): <b>Localized · Locally advanced · Metastatic</b> · ลายมือครีม <b>\"= Sx → โอกาสหายขาด 90 %\"</b> (ไฮไลต์ชมพู) + <b>\"┌ early dx จึงสำคัญ\"</b> · ลายมือขาว <b>\"อยู่ในต่อมลูกหมากอย่างเดียว\"</b> · ข้อที่ 2 <b>\"= RT + hormone\"</b> (ไฮไลต์ชมพู) <b>\"→ อยู่ได้ at least 10 yr\"</b> · ใต้ข้อที่ 3 <b>\"├ คนไข้ไม่ค่อยมีเงิน = ให้ hormone → ดีขึ้น 2-3 yr → worse ล้วนตายใน 5 yr\"</b> <b>\"└ มีตัง = มียาให้กิน : อยู่ได้ 5-10 yr\"</b><br>สไลด์หน้า 45 — ตัวพิมพ์: <b>Localized cancer</b> 1. Radical prostatectomy • Laparoscope • Open retropubic route • Open perineal route 2. Radiation • External beam (IMRT) • Brachytherapy<br>รูปในสไลด์หน้า 45: ไม่มีรูป<br>ลายมือ/ไฮไลต์หน้า 45: ไฮไลต์ม่วง (ตัวชมพู): <b>Localized · Radical prostatectomy · Radiation</b> · ไม่มีลายมือ<br>สัญลักษณ์คณะ: ไม่มีสัญลักษณ์ที่พิมพ์มากับสไลด์ (ดาว/สามเหลี่ยม/วงกลม) และไม่มีกากบาท → ถือเป็นหน้าสำคัญทุกหน้า · ไฮไลต์ม่วง/ชมพู และลายมือครีม/ขาว/น้ำเงินเป็นของผู้จด (jodx78)",
+  "kimg": [
+   "l332_p42",
+   "l332_p45"
+  ],
+  "src": "L33.2 Prostate Cancer · สไลด์หน้า 42, 45 · ไม่มีสัญลักษณ์คณะ · ตัวพิมพ์ + ลายมือ/ไฮไลต์",
+  "tags": [
+   "Uro",
+   "Onco"
+  ],
+  "interp": "ถามว่าทำไมการวินิจฉัยมะเร็งต่อมลูกหมากระยะแรกจึงสำคัญ · ต้องรู้ลายมือที่ว่า localized ผ่าตัดโอกาสหายขาด 90% early dx จึงสำคัญ",
+  "why": "สไลด์การรักษาจัด<b>Localized cancer = lower or T2</b> และผู้จดเขียนเหตุผลไว้ชัดว่า<b>= Sx → โอกาสหายขาด 90%</b> ตามด้วย<b>early dx จึงสำคัญ</b> · ความหมายคือมะเร็งที่ยังอยู่ในต่อมเท่านั้นที่รักษาให้หายขาดได้ด้วย radical prostatectomy หรือฉายแสงตามที่อีกสไลด์แสดง ส่วนเมื่อลุกออกนอกต่อมหรือแพร่กระจาย การรักษาจะกลายเป็นการคุมโรค ดังลายมือของกลุ่ม metastatic ที่ว่าให้ hormone ดีขึ้น 2–3 ปีแล้วแย่ลง · มะเร็งต่อมลูกหมากระยะแรกมักไม่มีอาการ เพราะเกิดใน peripheral zone ห่างท่อปัสสาวะ การพบระยะแรกจึงอาศัย PSA และ DRE · อย่างไรก็ดี การคัดกรองไม่ได้ทำให้การตายหมดไป ERSPC ลดการตายจากมะเร็งราว 20% และมีราคาคือ overdiagnosis จึงต้องตัดสินใจร่วมกับผู้ป่วย · สไลด์หน้า 42 <b>\"┌ early dx จึงสำคัญ\"</b>",
+  "wrong": {
+   "B": "โรคแพร่กระจายรักษาด้วยยาทั้งระบบ ไม่ใช่การผ่าตัดอย่างเดียว · ไม่มีสถานการณ์ใดที่การผ่าตัดอย่างเดียวรักษาโรคแพร่กระจายให้หายได้ เพราะมะเร็งอยู่นอกต่อมแล้ว",
+   "C": "มะเร็งระยะแรกบางกลุ่มเฝ้าระวังได้ แต่ไม่ใช่ทุกรายที่ไม่ต้องรักษา · ไม่มีสถานการณ์ใดที่คำว่าไม่เคยต้องรักษาถูกต้อง เพราะ intermediate และ high risk ระยะแรกต้องรักษาเพื่อหายขาด",
+   "D": "การคัดกรองลดการตายจากมะเร็งได้บางส่วน ราว 20% ใน ERSPC ไม่ใช่ทั้งหมด · ไม่มีสถานการณ์ใดที่การคัดกรองทำให้การตายหมดไป เพราะมะเร็งบางชนิดลุกลามเร็วระหว่างรอบคัดกรอง",
+   "E": "ฮอร์โมนได้ผลดีในโรคแพร่กระจายระยะ hormone-sensitive ด้วย ไม่ใช่เฉพาะระยะแรก · ไม่มีสถานการณ์ใดที่ฮอร์โมนได้ผลเฉพาะระยะแรก เพราะ ADT เป็นแกนหลักของการรักษาโรคแพร่กระจาย"
+  },
+  "trap": "คิดว่าการคัดกรองกำจัดการตายได้หมด · เหตุผลจริงคือ <b>localized เท่านั้นที่รักษาหายขาดได้</b> และการคัดกรองลดการตายได้<b>บางส่วน</b>",
+  "summary": [
+   "early diagnosis สำคัญเพราะ localized รักษาหายขาดได้ (ลายมือ: ผ่าตัดโอกาสหายขาด 90%)",
+   "เมื่อลุกออกนอกต่อมหรือแพร่กระจาย การรักษาเปลี่ยนจากหายขาดเป็นการคุมโรค",
+   "มะเร็งระยะแรกมักไม่มีอาการเพราะเกิดใน peripheral zone ห่างท่อปัสสาวะ",
+   "การพบระยะแรกอาศัย PSA ร่วมกับ DRE และ MRI ก่อนตัดสินใจเจาะชิ้นเนื้อ",
+   "ERSPC: การคัดกรองลดการตายจากมะเร็งต่อมลูกหมากราว 20% แต่เพิ่ม overdiagnosis",
+   "การคัดกรองจึงต้องตัดสินใจร่วมกับผู้ป่วย (shared decision-making) ไม่ใช่ทำทุกคน",
+   "ลายมือกลุ่ม metastatic: ให้ hormone ดีขึ้น 2–3 ปีแล้วแย่ลง แสดงข้อจำกัดของการคุมโรค"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ A ความมั่นใจสูง — ลายมือสไลด์หน้า 42 ให้เหตุผลว่า localized ผ่าตัดหายขาดได้ early dx จึงสำคัญ ซึ่งถูก · แต่ปัจจุบันต้องชั่งกับ overdiagnosis การคัดกรองจึงใช้ shared decision-making ตาม ACS 2026 และ EAU 2026",
+  "mnemonic": "<b>'จับได้ตอนอยู่ในบ้าน = ยังรักษาหาย'</b>",
+  "guide": "Schröder FH, et al. ERSPC: Screening and prostate cancer mortality, 13-year follow-up (Lancet 2014;384:2027–2035); EAU–EANM–ESTRO–ESUR–ISUP–SIOG Guidelines on Prostate Cancer 2026 Update, Part I: Screening, Diagnosis and Local Treatment with Curative Intent (Cornford P, et al. Eur Urol 2026); American Cancer Society Guideline for Prostate Cancer Screening — 2026 Update (CA Cancer J Clin, Nov 2026)",
+  "variants": [
+   "ชายอายุ 55 ปีถามข้อดีของการคัดกรอง PSA → พบมะเร็งระยะ localized ที่ยังรักษาหายขาดได้",
+   "ชายอายุ 55 ปีถามข้อเสียของการคัดกรอง → overdiagnosis การเจาะที่ไม่จำเป็น และผลข้างเคียงจากการรักษา",
+   "ชายอายุ 70 ปีมาด้วยปวดหลังพบกระดูกแพร่กระจาย → ไม่หายขาดแล้ว รักษาเพื่อคุมโรค",
+   "ชายถามว่ามะเร็งต่อมลูกหมากระยะแรกมีอาการไหม → มักไม่มีอาการ จึงพบจาก PSA และ DRE"
+  ]
+ },
+ "83": {
+  "stem": "A fit 66-year-old has cT3bN0M0, ISUP grade group 4 prostate cancer. Preferred curative-intent plan?",
+  "opts": [
+   "Lifelong ADT alone",
+   "EBRT plus two to three years of ADT",
+   "Active surveillance with PSA every six months",
+   "Low-dose-rate brachytherapy alone",
+   "Docetaxel without hormone therapy"
+  ],
+  "ans": 1,
+  "notes": "สไลด์หน้า 42 — ตัวพิมพ์: <b>การรักษา</b> 1. Localized cancer = lower or T2 2. Locally advanced cancer = T3N0M0 3. Metastatic cancer = T4/N1/M1<br>รูปในสไลด์หน้า 42: ไม่มีรูป<br>ลายมือ/ไฮไลต์หน้า 42: กรอบครีมรอบ การรักษา · ไฮไลต์ม่วง (ตัวชมพู): <b>Localized · Locally advanced · Metastatic</b> · ลายมือครีม <b>\"= Sx → โอกาสหายขาด 90 %\"</b> (ไฮไลต์ชมพู) + <b>\"┌ early dx จึงสำคัญ\"</b> · ลายมือขาว <b>\"อยู่ในต่อมลูกหมากอย่างเดียว\"</b> · ข้อที่ 2 <b>\"= RT + hormone\"</b> (ไฮไลต์ชมพู) <b>\"→ อยู่ได้ at least 10 yr\"</b> · ใต้ข้อที่ 3 <b>\"├ คนไข้ไม่ค่อยมีเงิน = ให้ hormone → ดีขึ้น 2-3 yr → worse ล้วนตายใน 5 yr\"</b> <b>\"└ มีตัง = มียาให้กิน : อยู่ได้ 5-10 yr\"</b><br>สไลด์หน้า 47 — ตัวพิมพ์: <b>Locally Advanced</b> ■ Surgery + hormonal Rx ■ IMRT + Hormonal Rx ■ Hormonal Rx<br>รูปในสไลด์หน้า 47: ไม่มีรูป<br>ลายมือ/ไฮไลต์หน้า 47: ไฮไลต์ม่วง (ตัวชมพู): <b>Locally Advanced · Surgery + hormonal · IMRT + Hormonal · Hormonal</b> · ไม่มีลายมือ<br>สัญลักษณ์คณะ: ไม่มีสัญลักษณ์ที่พิมพ์มากับสไลด์ (ดาว/สามเหลี่ยม/วงกลม) และไม่มีกากบาท → ถือเป็นหน้าสำคัญทุกหน้า · ไฮไลต์ม่วง/ชมพู และลายมือครีม/ขาว/น้ำเงินเป็นของผู้จด (jodx78)",
+  "kimg": [
+   "l332_p42",
+   "l332_p47"
+  ],
+  "src": "L33.2 Prostate Cancer · สไลด์หน้า 42, 47 · ไม่มีสัญลักษณ์คณะ · ตัวพิมพ์ + ลายมือ/ไฮไลต์",
+  "tags": [
+   "Uro",
+   "Onco"
+  ],
+  "interp": "ชายแข็งแรงอายุ 66 ปี cT3bN0M0 ISUP GG4 ถามแผนการรักษาเพื่อหายขาดที่เหมาะที่สุด · ต้องรู้ว่า locally advanced ใช้ RT ร่วม ADT ระยะยาว",
+  "why": "สไลด์จัด<b>Locally advanced cancer = T3N0M0</b> พร้อมลายมือว่า<b>= RT + hormone</b> และ<b>อยู่ได้ at least 10 yr</b> · อีกสไลด์ระบุการรักษา locally advanced สามแบบคือ<b>Surgery + hormonal Rx</b>, <b>IMRT + Hormonal Rx</b> และ <b>Hormonal Rx</b> · cT3b คือมะเร็งลุก seminal vesicle ร่วม GG4 จัดเป็น high-risk locally advanced EAU 2026 ให้<b>EBRT ร่วม ADT ระยะยาว 2–3 ปี</b> เป็นมาตรฐาน (Strong) ซึ่งลดการตายเทียบกับ ADT เดี่ยวหรือ RT เดี่ยว และอาจเพิ่ม abiraterone 2 ปีในผู้ที่มีเกณฑ์เสี่ยงสูงมาก · การผ่าตัดร่วม extended lymph node dissection เป็นทางเลือกในบางรายภายใต้แผนรักษาแบบผสม · ADT เดี่ยวด้อยกว่าในชายที่แข็งแรง brachytherapy เดี่ยวไม่พอสำหรับโรคที่ลุก seminal vesicle และ active surveillance ใช้เฉพาะ low-risk · สไลด์หน้า 47 <b>\"IMRT + Hormonal Rx\"</b>",
+  "wrong": {
+   "A": "ADT เดี่ยวด้อยกว่า RT ร่วม ADT ในชายที่แข็งแรง · จะถูกถ้าเป็นชายอายุ 85 ปีโรคร่วมมาก ไม่เหมาะกับการฉายแสงหรือผ่าตัด และ PSA เพิ่มเร็ว",
+   "C": "active surveillance ใช้กับ low-risk ไม่ใช่ cT3b GG4 · จะถูกถ้าเป็นชายที่ ISUP GG1 ปริมาณน้อย PSA ต่ำกว่า 10 และ cT1c",
+   "D": "brachytherapy เดี่ยวใช้กับ low หรือ favourable intermediate risk ต่อมไม่ใหญ่ · จะถูกถ้าเป็นชายที่ cT1c GG1–2 PSA ต่ำกว่า 10 ต่อมขนาดราว 35 mL",
+   "E": "docetaxel ไม่ใช้โดยไม่มี ADT และใช้ในโรคแพร่กระจาย · ไม่มีสถานการณ์ใดที่ docetaxel เดี่ยวโดยไม่มีฮอร์โมนเป็นมาตรฐาน เพราะ ADT เป็นแกนของการรักษาทุกระยะที่ต้องใช้ยา"
+  },
+  "trap": "สไลด์ใส่ <b>Hormonal Rx</b> เดี่ยวไว้ด้วย ทำให้คิดว่าเท่ากัน · ในชายแข็งแรง <b>RT + ADT ระยะยาว 2–3 ปี</b> ดีกว่า ADT เดี่ยว",
+  "summary": [
+   "cT3bN0M0 GG4 ชายแข็งแรง → EBRT ร่วม ADT ระยะยาว 2–3 ปี (EAU 2026 Strong)",
+   "สไลด์: locally advanced = Surgery + hormonal · IMRT + Hormonal · Hormonal Rx",
+   "ลายมือ: locally advanced = RT + hormone และอยู่ได้อย่างน้อย 10 ปี",
+   "RT ร่วม ADT ลดการตายเทียบกับ ADT เดี่ยวหรือ RT เดี่ยวในกลุ่ม locally advanced",
+   "กลุ่มเสี่ยงสูงมากบางรายอาจเพิ่ม abiraterone 2 ปีร่วมกับ RT และ ADT (STAMPEDE)",
+   "การผ่าตัดร่วม extended LND เป็นทางเลือกในแผนรักษาแบบผสมสำหรับผู้ป่วยบางราย",
+   "ADT เดี่ยวสงวนไว้สำหรับผู้ที่ไม่เหมาะหรือไม่ยอมรับการรักษาเฉพาะที่"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ B ความมั่นใจสูง — สไลด์หน้า 47 ระบุ IMRT + Hormonal Rx ตรงกับ EAU 2026 ที่ให้ ADT ระยะยาว 2–3 ปี · ไม่เห็นด้วยที่สไลด์วาง Hormonal Rx เดี่ยวเทียบเท่า เพราะด้อยกว่าในชายที่แข็งแรง",
+  "mnemonic": "<b>'ล้นรั้ว (T3) = ฉาย + ฮอร์โมน 2–3 ปี'</b>",
+  "guide": "EAU–EANM–ESTRO–ESUR–ISUP–SIOG Guidelines on Prostate Cancer 2026 Update, Part II: Treatment of Relapsing and Metastatic Prostate Cancer (Tilki D, et al. Eur Urol 2026); EAU–EANM–ESTRO–ESUR–ISUP–SIOG Guidelines on Prostate Cancer 2026 Update, Part I: Screening, Diagnosis and Local Treatment with Curative Intent (Cornford P, et al. Eur Urol 2026); NCCN Clinical Practice Guidelines in Oncology: Prostate Cancer, Version 5.2026",
+  "variants": [
+   "ชายอายุ 84 ปีโรคร่วมมาก cT3a ไม่อยากฉายแสง → ADT เดี่ยวเมื่อมีอาการหรือ PSA เพิ่มเร็ว",
+   "ชายอายุ 62 ปี cT3a GG3 ต้องการผ่าตัด → radical prostatectomy ร่วม extended LND",
+   "ชายอายุ 66 ปี cT3b GG5 PSA 45 → เสี่ยงสูงมาก พิจารณา RT ร่วม ADT และ abiraterone 2 ปี",
+   "ชายถามว่าทำไมต้องใช้ฮอร์โมนร่วมฉายแสง → ADT ทำให้เซลล์ไวต่อรังสีและคุมโรคระดับจุลภาค"
+  ]
+ },
+ "84": {
+  "stem": "A fit 64-year-old with cT3aN0M0 disease is offered hormone therapy alone. Best response?",
+  "opts": [
+   "Appropriate; hormones alone are standard",
+   "Appropriate only if PSA exceeds 20",
+   "Add docetaxel to the hormones alone",
+   "Offer local therapy with ADT instead",
+   "Observe until metastasis appears"
+  ],
+  "ans": 3,
+  "notes": "สไลด์หน้า 42 — ตัวพิมพ์: <b>การรักษา</b> 1. Localized cancer = lower or T2 2. Locally advanced cancer = T3N0M0 3. Metastatic cancer = T4/N1/M1<br>รูปในสไลด์หน้า 42: ไม่มีรูป<br>ลายมือ/ไฮไลต์หน้า 42: กรอบครีมรอบ การรักษา · ไฮไลต์ม่วง (ตัวชมพู): <b>Localized · Locally advanced · Metastatic</b> · ลายมือครีม <b>\"= Sx → โอกาสหายขาด 90 %\"</b> (ไฮไลต์ชมพู) + <b>\"┌ early dx จึงสำคัญ\"</b> · ลายมือขาว <b>\"อยู่ในต่อมลูกหมากอย่างเดียว\"</b> · ข้อที่ 2 <b>\"= RT + hormone\"</b> (ไฮไลต์ชมพู) <b>\"→ อยู่ได้ at least 10 yr\"</b> · ใต้ข้อที่ 3 <b>\"├ คนไข้ไม่ค่อยมีเงิน = ให้ hormone → ดีขึ้น 2-3 yr → worse ล้วนตายใน 5 yr\"</b> <b>\"└ มีตัง = มียาให้กิน : อยู่ได้ 5-10 yr\"</b><br>สไลด์หน้า 47 — ตัวพิมพ์: <b>Locally Advanced</b> ■ Surgery + hormonal Rx ■ IMRT + Hormonal Rx ■ Hormonal Rx<br>รูปในสไลด์หน้า 47: ไม่มีรูป<br>ลายมือ/ไฮไลต์หน้า 47: ไฮไลต์ม่วง (ตัวชมพู): <b>Locally Advanced · Surgery + hormonal · IMRT + Hormonal · Hormonal</b> · ไม่มีลายมือ<br>สัญลักษณ์คณะ: ไม่มีสัญลักษณ์ที่พิมพ์มากับสไลด์ (ดาว/สามเหลี่ยม/วงกลม) และไม่มีกากบาท → ถือเป็นหน้าสำคัญทุกหน้า · ไฮไลต์ม่วง/ชมพู และลายมือครีม/ขาว/น้ำเงินเป็นของผู้จด (jodx78)",
+  "kimg": [
+   "l332_p42",
+   "l332_p47"
+  ],
+  "src": "L33.2 Prostate Cancer · สไลด์หน้า 42, 47 · ไม่มีสัญลักษณ์คณะ · ตัวพิมพ์ + ลายมือ/ไฮไลต์",
+  "tags": [
+   "Uro",
+   "Onco"
+  ],
+  "interp": "ชายแข็งแรงอายุ 64 ปี cT3aN0M0 ได้รับข้อเสนอให้ฮอร์โมนอย่างเดียว ถามว่าควรตอบอย่างไร · ต้องรู้ว่าฮอร์โมนเดี่ยวไม่ใช่ทางเลือกหลักในชายแข็งแรง",
+  "why": "สไลด์ locally advanced แสดงสามทางเลือกเรียงกันคือ<b>Surgery + hormonal Rx</b>, <b>IMRT + Hormonal Rx</b> และ<b>Hormonal Rx</b> ซึ่งอาจทำให้เข้าใจว่าใช้แทนกันได้ · แต่ลายมือในสไลด์การรักษาเขียนว่า locally advanced คือ<b>= RT + hormone</b> และ<b>อยู่ได้ at least 10 yr</b> · หลักฐานจาก SPCG-7 และ NCIC CTG PR.3 แสดงว่าการเพิ่ม RT เข้ากับ ADT <b>ลดการตายจากมะเร็งราวครึ่งหนึ่ง</b>เทียบกับ ADT เดี่ยว EAU 2026 จึง<b>ไม่แนะนำ ADT เดี่ยว</b>ในผู้ที่แข็งแรงและพร้อมรับการรักษาเฉพาะที่ แต่ให้ EBRT ร่วม ADT ระยะยาว 2–3 ปี หรือการผ่าตัดในแผนรักษาแบบผสม · ADT เดี่ยวสงวนไว้สำหรับผู้ที่ไม่เหมาะหรือไม่ยอมรับการรักษาเฉพาะที่ โดยเฉพาะเมื่อ PSA สูงมากหรือเพิ่มเร็ว · docetaxel ไม่ใช่มาตรฐานใน M0 และการรอจนแพร่กระจายทำให้เสียโอกาสหายขาด · สไลด์หน้า 47 <b>\"Hormonal Rx\"</b>",
+  "wrong": {
+   "A": "ADT เดี่ยวด้อยกว่าการรักษาเฉพาะที่ร่วม ADT ในชายแข็งแรง · จะถูกถ้าเป็นชายอายุ 86 ปีโรคหัวใจรุนแรง ไม่เหมาะฉายแสงหรือผ่าตัด และ PSA doubling time สั้น",
+   "B": "ค่า PSA ไม่ได้ทำให้ ADT เดี่ยวเป็นมาตรฐานในชายที่แข็งแรง · ไม่มีสถานการณ์ใดที่ PSA เกิน 20 เปลี่ยนให้ ADT เดี่ยวเหนือกว่า RT ร่วม ADT เพราะ PSA สูงยิ่งเพิ่มประโยชน์ของการรักษาเฉพาะที่",
+   "C": "docetaxel ไม่ใช่มาตรฐานในโรค M0 ที่ยังไม่แพร่กระจาย · จะถูกถ้าเป็นชายแข็งแรงที่มีการแพร่กระจายไปกระดูกปริมาณมาก ซึ่งให้ ADT ร่วม ARPI และ docetaxel ได้",
+   "E": "การรอจนแพร่กระจายเสียโอกาสรักษาให้หายขาด · ไม่มีสถานการณ์ใดที่การรอจนแพร่กระจายเหมาะกับชายแข็งแรงที่เป็น locally advanced เพราะโรคยังรักษาเพื่อหายขาดได้"
+  },
+  "trap": "เห็น <b>Hormonal Rx</b> ในรายการสไลด์แล้วคิดว่าเป็นทางเลือกเท่ากัน · ในชายแข็งแรง <b>ADT เดี่ยวด้อยกว่า</b> RT ร่วม ADT ซึ่งลดการตายจากมะเร็ง",
+  "summary": [
+   "ชายแข็งแรง cT3aN0M0 ไม่ควรได้ ADT เดี่ยว → ให้การรักษาเฉพาะที่ร่วม ADT",
+   "SPCG-7 และ PR.3: เพิ่ม RT เข้ากับ ADT ลดการตายจากมะเร็งราวครึ่งหนึ่ง",
+   "EAU 2026: EBRT ร่วม ADT ระยะยาว 2–3 ปี หรือผ่าตัดในแผนรักษาแบบผสม",
+   "ADT เดี่ยวสงวนไว้สำหรับผู้ที่ไม่เหมาะหรือไม่ยอมรับการรักษาเฉพาะที่หลังรับข้อมูลครบ",
+   "ลายมือ: locally advanced = RT + hormone และอยู่ได้อย่างน้อย 10 ปี",
+   "docetaxel ไม่ใช่มาตรฐานในโรค M0 ใช้ร่วม ADT และ ARPI ในโรคแพร่กระจาย",
+   "การรอจนแพร่กระจายทำให้เสียโอกาสหายขาดในโรคที่ยังรักษาเฉพาะที่ได้อยู่ในขณะนี้"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ D ความมั่นใจสูง — ไม่เห็นด้วยที่สไลด์หน้า 47 วาง Hormonal Rx เดี่ยวเป็นทางเลือกเท่ากับการรักษาร่วม · SPCG-7 PR.3 และ EAU 2026 แสดงว่า RT ร่วม ADT ดีกว่าชัดเจน ส่วนลายมือหน้า 42 ที่ว่า RT + hormone นั้นถูก",
+  "mnemonic": "<b>'ฮอร์โมนเดี่ยว = แผนสำรอง ไม่ใช่แผนหลัก'</b>",
+  "guide": "EAU–EANM–ESTRO–ESUR–ISUP–SIOG Guidelines on Prostate Cancer 2026 Update, Part II: Treatment of Relapsing and Metastatic Prostate Cancer (Tilki D, et al. Eur Urol 2026); Widmark A, et al. SPCG-7 (Lancet 2009;373:301–308); Warde P, et al. NCIC CTG PR.3 (Lancet 2011;378:2104–2111)",
+  "variants": [
+   "ชายอายุ 86 ปีหัวใจล้มเหลว cT3a PSA เพิ่มเร็ว → ADT เดี่ยวเหมาะกว่าเพราะไม่ทนการรักษาเฉพาะที่",
+   "ชายอายุ 64 ปี cT3a ปฏิเสธการฉายแสงและผ่าตัดหลังรับข้อมูลครบ → ADT เดี่ยวเป็นทางเลือกสำรอง",
+   "ชายอายุ 64 ปี cT3a N1 M0 → ยังให้ RT ต่อมและต่อมน้ำเหลืองเชิงกรานร่วม ADT ระยะยาว",
+   "ชายถามว่าฮอร์โมนอย่างเดียวพอไหม → คุมได้ชั่วคราว แต่ RT ร่วมช่วยลดการตายได้มากกว่า"
+  ]
+ },
+ "85": {
+  "stem": "A fit 68-year-old has newly diagnosed hormone-sensitive prostate cancer with multiple bone metastases. Best systemic therapy?",
+  "opts": [
+   "Bicalutamide monotherapy",
+   "Observation until bone pain develops",
+   "Docetaxel alone without ADT",
+   "ADT plus ARPI with or without docetaxel",
+   "Radical prostatectomy with pelvic node dissection"
+  ],
+  "ans": 3,
+  "notes": "สไลด์หน้า 42 — ตัวพิมพ์: <b>การรักษา</b> 1. Localized cancer = lower or T2 2. Locally advanced cancer = T3N0M0 3. Metastatic cancer = T4/N1/M1<br>รูปในสไลด์หน้า 42: ไม่มีรูป<br>ลายมือ/ไฮไลต์หน้า 42: กรอบครีมรอบ การรักษา · ไฮไลต์ม่วง (ตัวชมพู): <b>Localized · Locally advanced · Metastatic</b> · ลายมือครีม <b>\"= Sx → โอกาสหายขาด 90 %\"</b> (ไฮไลต์ชมพู) + <b>\"┌ early dx จึงสำคัญ\"</b> · ลายมือขาว <b>\"อยู่ในต่อมลูกหมากอย่างเดียว\"</b> · ข้อที่ 2 <b>\"= RT + hormone\"</b> (ไฮไลต์ชมพู) <b>\"→ อยู่ได้ at least 10 yr\"</b> · ใต้ข้อที่ 3 <b>\"├ คนไข้ไม่ค่อยมีเงิน = ให้ hormone → ดีขึ้น 2-3 yr → worse ล้วนตายใน 5 yr\"</b> <b>\"└ มีตัง = มียาให้กิน : อยู่ได้ 5-10 yr\"</b><br>สไลด์หน้า 48 — ตัวพิมพ์: <b>Advanced cancer</b> · Hormonal therapy ■ Orchiectomy ■ LH-RH analogue ■ Antiandrogen e.g. flutamide, bicalutamide ■ Diethyl-stilbestrol, Ketoconazole<br>รูปในสไลด์หน้า 48: ไม่มีรูป<br>ลายมือ/ไฮไลต์หน้า 48: ไฮไลต์ม่วง (ตัวชมพู): <b>Advanced · Hormonal therapy</b> · ไม่มีลายมือ<br>สัญลักษณ์คณะ: ไม่มีสัญลักษณ์ที่พิมพ์มากับสไลด์ (ดาว/สามเหลี่ยม/วงกลม) และไม่มีกากบาท → ถือเป็นหน้าสำคัญทุกหน้า · ไฮไลต์ม่วง/ชมพู และลายมือครีม/ขาว/น้ำเงินเป็นของผู้จด (jodx78)",
+  "kimg": [
+   "l332_p42",
+   "l332_p48"
+  ],
+  "src": "L33.2 Prostate Cancer · สไลด์หน้า 42, 48 · ไม่มีสัญลักษณ์คณะ · ตัวพิมพ์ + ลายมือ/ไฮไลต์",
+  "tags": [
+   "Uro",
+   "Onco"
+  ],
+  "interp": "ชายแข็งแรงอายุ 68 ปีวินิจฉัยใหม่ว่ามะเร็งต่อมลูกหมากระยะ hormone-sensitive แพร่กระจายไปกระดูกหลายตำแหน่ง ถามการรักษาทั้งระบบที่ดีที่สุด · ต้องรู้ว่าปัจจุบันใช้ ADT ร่วม ARPI ± docetaxel",
+  "why": "สไลด์ advanced cancer ให้<b>Hormonal therapy</b> ได้แก่ orchiectomy, LH-RH analogue, antiandrogen และ DES กับ ketoconazole ลายมือกลุ่ม metastatic เขียนว่า<b>คนไข้ไม่ค่อยมีเงิน = ให้ hormone → ดีขึ้น 2-3 yr</b> และ<b>มีตัง = มียาให้กิน : อยู่ได้ 5-10 yr</b> · ยาให้กินที่ผู้จดหมายถึงคือ<b>ARPI</b> (androgen receptor pathway inhibitor) ได้แก่ abiraterone, enzalutamide, apalutamide และ darolutamide · EAU 2026 และ NCCN v5.2026 ให้ mHSPC ทุกรายที่แข็งแรงได้<b>ADT ร่วมกับ ARPI</b> (Strong) และในโรคปริมาณมากที่ทนเคมีบำบัดได้อาจให้<b>triplet คือ ADT + docetaxel + abiraterone หรือ darolutamide</b> · ADT เดี่ยวไม่ใช่มาตรฐานอีกต่อไปเพราะการเพิ่ม ARPI ยืดชีวิตชัดเจน · antiandrogen เดี่ยวด้อยกว่า castration การผ่าตัดต่อมไม่ใช่การรักษาหลักของโรคแพร่กระจาย · สไลด์หน้า 48 <b>\"Hormonal therapy\"</b>",
+  "wrong": {
+   "A": "antiandrogen เดี่ยวด้อยกว่า castration ในโรคแพร่กระจาย · ไม่มีสถานการณ์ใดที่ bicalutamide เดี่ยวเป็นมาตรฐานของ mHSPC เพราะทุกแนวทางใช้ ADT เป็นแกนแล้วเพิ่ม ARPI",
+   "B": "การรอจนปวดทำให้โรคลุกลามและเสียประโยชน์จากการรักษาเร็ว · ไม่มีสถานการณ์ใดที่การเฝ้าดูเหมาะกับชายแข็งแรงที่มีการแพร่กระจายหลายตำแหน่ง เพราะการรักษาเร็วยืดชีวิตได้",
+   "C": "docetaxel ต้องให้ร่วมกับ ADT ไม่ให้เดี่ยว · ไม่มีสถานการณ์ใดที่ docetaxel โดยไม่มี ADT เป็นมาตรฐานของ mHSPC เพราะ castration เป็นแกนหลักเสมอ",
+   "E": "การผ่าตัดต่อมไม่ใช่การรักษาหลักของโรคแพร่กระจาย · จะถูกถ้าเป็นชายที่โรคยังอยู่ในต่อม cT2N0M0 แข็งแรง และต้องการรักษาเพื่อหายขาด"
+  },
+  "trap": "ตอบตามสไลด์ว่าให้ฮอร์โมนอย่างเดียว · ปัจจุบัน mHSPC ในชายแข็งแรงต้องได้ <b>ADT + ARPI</b> และอาจเพิ่ม <b>docetaxel</b> ในโรคปริมาณมาก",
+  "summary": [
+   "mHSPC ชายแข็งแรง → ADT ร่วม ARPI (Strong) · ปริมาณมากอาจเป็น triplet ร่วม docetaxel",
+   "ARPI (androgen receptor pathway inhibitor) = abiraterone · enzalutamide · apalutamide · darolutamide",
+   "triplet ที่มีหลักฐาน: ADT + docetaxel + abiraterone หรือ darolutamide",
+   "ลายมือ: ไม่มีเงินให้ hormone ดีขึ้น 2–3 ปี · มีตังมียาให้กินอยู่ได้ 5–10 ปี",
+   "ADT เดี่ยวไม่ใช่มาตรฐานของชายแข็งแรงแล้ว เพราะการเพิ่ม ARPI ยืดชีวิตชัดเจน",
+   "โรคปริมาณน้อย (low volume) อาจเพิ่ม RT ที่ต่อมลูกหมากร่วมกับยาทั้งระบบ",
+   "antiandrogen เดี่ยวและ docetaxel โดยไม่มี ADT ไม่ใช่มาตรฐานของโรคแพร่กระจาย"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ D ความมั่นใจสูง — สไลด์หน้า 48 ให้แค่ hormonal therapy ซึ่งล้าสมัยสำหรับชายแข็งแรง · EAU 2026 และ NCCN v5.2026 ให้ ADT ร่วม ARPI ± docetaxel ส่วนลายมือหน้า 42 ที่ว่ามีตังมียาให้กินอยู่ได้ 5–10 ปี สะท้อนผลของ ARPI ได้ตรง",
+  "mnemonic": "<b>'แพร่กระจาย = ADT เป็นฐาน + ARPI เสมอ (+ docetaxel ถ้าโรคเยอะ)'</b>",
+  "guide": "EAU–EANM–ESTRO–ESUR–ISUP–SIOG Guidelines on Prostate Cancer 2026 Update, Part II: Treatment of Relapsing and Metastatic Prostate Cancer (Tilki D, et al. Eur Urol 2026); NCCN Clinical Practice Guidelines in Oncology: Prostate Cancer, Version 5.2026",
+  "variants": [
+   "ชายอายุ 68 ปี mHSPC ปริมาณน้อย กระดูก 2 ตำแหน่ง → ADT ร่วม ARPI และ RT ที่ต่อมลูกหมาก",
+   "ชายอายุ 60 ปี mHSPC ปริมาณมาก ทนเคมีบำบัดได้ → ADT + docetaxel + darolutamide",
+   "ชายอายุ 82 ปี mHSPC เปราะบาง → ADT ร่วม ARPI ที่ทนได้ งดเคมีบำบัดเพราะเสี่ยงพิษสูง",
+   "ชายถามว่าทำไมต้องกินยาเพิ่มจากฉีดฮอร์โมน → ARPI ปิดสัญญาณ androgen receptor ยืดชีวิตได้"
+  ]
+ },
+ "86": {
+  "stem": "A 70-year-old with bone metastases is started on bicalutamide alone. Best comment?",
+  "opts": [
+   "Adequate first-line therapy for metastatic disease",
+   "Acceptable if PSA falls by half",
+   "ADT-based castration should be the backbone",
+   "Switch to flutamide for better effect",
+   "Add ketoconazole as standard therapy"
+  ],
+  "ans": 2,
+  "notes": "สไลด์หน้า 42 — ตัวพิมพ์: <b>การรักษา</b> 1. Localized cancer = lower or T2 2. Locally advanced cancer = T3N0M0 3. Metastatic cancer = T4/N1/M1<br>รูปในสไลด์หน้า 42: ไม่มีรูป<br>ลายมือ/ไฮไลต์หน้า 42: กรอบครีมรอบ การรักษา · ไฮไลต์ม่วง (ตัวชมพู): <b>Localized · Locally advanced · Metastatic</b> · ลายมือครีม <b>\"= Sx → โอกาสหายขาด 90 %\"</b> (ไฮไลต์ชมพู) + <b>\"┌ early dx จึงสำคัญ\"</b> · ลายมือขาว <b>\"อยู่ในต่อมลูกหมากอย่างเดียว\"</b> · ข้อที่ 2 <b>\"= RT + hormone\"</b> (ไฮไลต์ชมพู) <b>\"→ อยู่ได้ at least 10 yr\"</b> · ใต้ข้อที่ 3 <b>\"├ คนไข้ไม่ค่อยมีเงิน = ให้ hormone → ดีขึ้น 2-3 yr → worse ล้วนตายใน 5 yr\"</b> <b>\"└ มีตัง = มียาให้กิน : อยู่ได้ 5-10 yr\"</b><br>สไลด์หน้า 48 — ตัวพิมพ์: <b>Advanced cancer</b> · Hormonal therapy ■ Orchiectomy ■ LH-RH analogue ■ Antiandrogen e.g. flutamide, bicalutamide ■ Diethyl-stilbestrol, Ketoconazole<br>รูปในสไลด์หน้า 48: ไม่มีรูป<br>ลายมือ/ไฮไลต์หน้า 48: ไฮไลต์ม่วง (ตัวชมพู): <b>Advanced · Hormonal therapy</b> · ไม่มีลายมือ<br>สัญลักษณ์คณะ: ไม่มีสัญลักษณ์ที่พิมพ์มากับสไลด์ (ดาว/สามเหลี่ยม/วงกลม) และไม่มีกากบาท → ถือเป็นหน้าสำคัญทุกหน้า · ไฮไลต์ม่วง/ชมพู และลายมือครีม/ขาว/น้ำเงินเป็นของผู้จด (jodx78)",
+  "kimg": [
+   "l332_p42",
+   "l332_p48"
+  ],
+  "src": "L33.2 Prostate Cancer · สไลด์หน้า 42, 48 · ไม่มีสัญลักษณ์คณะ · ตัวพิมพ์ + ลายมือ/ไฮไลต์",
+  "tags": [
+   "Uro",
+   "Onco"
+  ],
+  "interp": "ชายอายุ 70 ปีมีการแพร่กระจายไปกระดูก เริ่มยา bicalutamide อย่างเดียว ถามความเห็นที่ถูกต้อง · ต้องรู้ว่าโรคแพร่กระจายต้องใช้ castration เป็นแกน ไม่ใช่ antiandrogen เดี่ยว",
+  "why": "สไลด์ advanced cancer รายการ hormonal therapy ไว้สี่กลุ่มคือ <b>Orchiectomy</b>, <b>LH-RH analogue</b>, <b>Antiandrogen e.g. flutamide, bicalutamide</b> และ DES กับ ketoconazole โดยไม่ระบุว่ากลุ่มใดเป็นแกน · ความจริงคือ<b>castration</b> (orchiectomy หรือ LHRH agonist/antagonist) เป็น<b>แกนหลักของ ADT</b> ส่วน antiandrogen รุ่นแรกอย่าง bicalutamide และ flutamide จับ androgen receptor ได้ไม่แรง การศึกษาเทียบตรงพบว่า<b>bicalutamide 150 mg เดี่ยวด้อยกว่า castration</b>ในโรคแพร่กระจาย · ปัจจุบันใช้ antiandrogen รุ่นแรกเพียงช่วงสั้นเพื่อกัน flare เมื่อเริ่ม LHRH agonist · EAU 2026 ให้ mHSPC ได้ ADT ร่วม ARPI ซึ่งเป็น antiandrogen รุ่นใหม่ที่ได้ผลแรงกว่า ไม่ใช่ bicalutamide · flutamide พิษต่อตับมาก ketoconazole ไม่ใช่มาตรฐาน · สไลด์หน้า 48 <b>\"Antiandrogen e.g. flutamide, bicalutamide\"</b>",
+  "wrong": {
+   "A": "bicalutamide เดี่ยวด้อยกว่า castration ในโรคแพร่กระจาย · ไม่มีสถานการณ์ใดที่ antiandrogen รุ่นแรกเดี่ยวเป็นการรักษาแรกที่เพียงพอของ mHSPC เพราะ ADT เป็นแกนเสมอ",
+   "B": "การที่ PSA ลดครึ่งไม่ได้ทำให้การรักษาที่ด้อยกว่าเหมาะสม · ไม่มีสถานการณ์ใดที่ PSA ลดลงครึ่งหนึ่งทำให้ bicalutamide เดี่ยวเท่ากับ castration เพราะเป้าหมายคือคุมโรคระยะยาว",
+   "D": "flutamide เป็นยากลุ่มเดียวกัน ไม่ได้ผลดีกว่า และพิษต่อตับมากกว่า · ไม่มีสถานการณ์ใดที่การเปลี่ยนเป็น flutamide เดี่ยวแก้ปัญหาการขาด castration เพราะทั้งสองเป็น antiandrogen รุ่นแรก",
+   "E": "ketoconazole ไม่ใช่มาตรฐาน มีพิษต่อตับและปฏิกิริยาระหว่างยามาก · ไม่มีสถานการณ์ใดที่ ketoconazole เป็นยามาตรฐานของ mHSPC เพราะ abiraterone ซึ่งยับยั้ง CYP17 ได้ดีกว่าเข้ามาแทนแล้ว"
+  },
+  "trap": "เห็น antiandrogen อยู่ในรายการฮอร์โมนของสไลด์แล้วคิดว่าใช้เดี่ยวได้ · <b>castration เป็นแกน</b> ส่วน bicalutamide ใช้สั้น ๆ <b>กัน flare</b> เท่านั้น",
+  "summary": [
+   "โรคแพร่กระจายต้องใช้ castration เป็นแกน ไม่ใช่ antiandrogen รุ่นแรกเดี่ยว",
+   "castration = bilateral orchiectomy หรือ LHRH agonist หรือ antagonist (เช่น degarelix relugolix)",
+   "bicalutamide 150 mg เดี่ยวด้อยกว่า castration ในโรคแพร่กระจายจากการศึกษาเทียบตรง",
+   "antiandrogen รุ่นแรกใช้ช่วงสั้นเพื่อกัน flare เมื่อเริ่ม LHRH agonist",
+   "ปัจจุบัน mHSPC ได้ ADT ร่วม ARPI ซึ่งเป็น antiandrogen รุ่นใหม่ที่ได้ผลแรงกว่า",
+   "flutamide พิษต่อตับมาก · ketoconazole เลิกเป็นมาตรฐาน ถูกแทนด้วย abiraterone",
+   "สไลด์รายการยาฮอร์โมนโดยไม่จัดลำดับ ต้องรู้เองว่า castration เป็นแกนของ ADT"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ C ความมั่นใจสูง — สไลด์หน้า 48 รายการ antiandrogen ไว้ข้างกับ castration โดยไม่บอกว่าใช้เดี่ยวไม่ได้ · ตาม EAU 2026 castration เป็นแกน และยาเสริมคือ ARPI ไม่ใช่ bicalutamide ซึ่งใช้เพียงกัน flare",
+  "mnemonic": "<b>'ตัดแหล่งผลิตก่อน (castration) แล้วค่อยปิดตัวรับ'</b>",
+  "guide": "EAU–EANM–ESTRO–ESUR–ISUP–SIOG Guidelines on Prostate Cancer 2026 Update, Part II: Treatment of Relapsing and Metastatic Prostate Cancer (Tilki D, et al. Eur Urol 2026); Tyrrell CJ, et al. Bicalutamide 150 mg monotherapy versus castration (Eur Urol 1998;33:447–456)",
+  "variants": [
+   "ชายอายุ 70 ปีเริ่ม goserelin ในโรคแพร่กระจายกระดูกสันหลัง → ให้ bicalutamide ช่วงสั้นกัน flare",
+   "ชายอายุ 72 ปีมีโรคหัวใจ ต้องเริ่ม ADT → พิจารณา LHRH antagonist ซึ่งไม่ทำให้เกิด flare",
+   "ชายอายุ 68 ปีได้ ADT ร่วม enzalutamide → ARPI ร่วม castration คือมาตรฐานปัจจุบัน",
+   "ชายถามว่ากิน bicalutamide อย่างเดียวแทนฉีดยาได้ไหม → ด้อยกว่า castration ในโรคแพร่กระจาย"
+  ]
+ },
+ "87": {
+  "stem": "In a screening timeline, two men develop cancer and die in the same year, yet the screened man appears to survive 13 years versus 3. This illustrates?",
+  "opts": [
+   "Lead-time bias",
+   "Healthy volunteer selection bias",
+   "Length-time bias",
+   "Overdiagnosis bias",
+   "Recall bias"
+  ],
+  "ans": 0,
+  "notes": "สไลด์หน้า 43 — ตัวพิมพ์: <b>Treatment</b> · เส้นเวลา 1988–2003: 1988 Cancer develops in 2 patients · 1990 Screened patient Diagnosed with cancer in 1990 Survived 13 years · 2000 Unscreened patient Diagnosed with cancer in 2000 Survived 3 years · 2003 Both patients die<br>รูปในสไลด์หน้า 43: แผนภาพเส้นเวลาพื้นฟ้า (lead-time bias: ทั้งสองคนตายปีเดียวกัน แต่คนที่คัดกรองดูเหมือนรอดนานกว่า)<br>ลายมือ/ไฮไลต์หน้า 43: ลายมือขาวข้างหัวเรื่อง <b>\"แยกให้ได้ว่า well-diff. vs. poor-diff.\"</b><br>สัญลักษณ์คณะ: ไม่มีสัญลักษณ์ที่พิมพ์มากับสไลด์ (ดาว/สามเหลี่ยม/วงกลม) และไม่มีกากบาท → ถือเป็นหน้าสำคัญทุกหน้า · ไฮไลต์ม่วง/ชมพู และลายมือครีม/ขาว/น้ำเงินเป็นของผู้จด (jodx78)",
+  "kimg": [
+   "l332_p43"
+  ],
+  "src": "L33.2 Prostate Cancer · สไลด์หน้า 43 · ไม่มีสัญลักษณ์คณะ · ตัวพิมพ์ + รูป + ลายมือ/ไฮไลต์",
+  "tags": [
+   "Uro",
+   "Onco"
+  ],
+  "interp": "ในแผนภาพการคัดกรอง ชายสองคนเกิดมะเร็งและตายในปีเดียวกัน แต่คนที่คัดกรองดูเหมือนรอด 13 ปีเทียบกับ 3 ปี ถามว่าแสดงอคติใด · ต้องรู้ lead-time bias",
+  "why": "แผนภาพในสไลด์แสดงว่า<b>ปี 1988 ชายสองคนเกิดมะเร็งพร้อมกัน</b> คนที่คัดกรอง<b>วินิจฉัยปี 1990 และรอด 13 ปี</b> คนที่ไม่คัดกรอง<b>วินิจฉัยปี 2000 และรอด 3 ปี</b> และ<b>ปี 2003 ทั้งสองคนตาย</b> · ความต่างของการรอดชีวิต 13 ปีกับ 3 ปีจึง<b>เกิดจากการวินิจฉัยเร็วขึ้นเท่านั้น</b> ไม่ได้ทำให้มีชีวิตยืนจริง เรียกว่า<b>lead-time bias</b> · ด้วยเหตุนี้การประเมินว่าการคัดกรองได้ผลจริงต้องดู<b>อัตราตายจากมะเร็ง</b> (disease-specific mortality) ในการศึกษาแบบสุ่ม เช่น ERSPC ไม่ใช่ดูระยะรอดชีวิตหลังวินิจฉัย · ส่วน length-time bias คือการคัดกรองพบมะเร็งโตช้ามากกว่า overdiagnosis คือพบมะเร็งที่จะไม่ก่ออาการตลอดชีวิต และ healthy volunteer bias คือผู้มาคัดกรองสุขภาพดีกว่าโดยรวม · สไลด์หน้า 43 <b>\"2003 Both patients die\"</b>",
+  "wrong": {
+   "B": "healthy volunteer bias คือผู้ที่มาคัดกรองสุขภาพดีกว่าประชากรทั่วไป · จะถูกถ้าเป็นการเทียบชายที่สมัครมาคัดกรองเองกับชายทั่วไป แล้วพบว่ากลุ่มคัดกรองตายจากทุกสาเหตุน้อยกว่า",
+   "C": "length-time bias คือการคัดกรองเป็นรอบพบมะเร็งโตช้ามากกว่ามะเร็งโตเร็ว · จะถูกถ้าเป็นการพบว่ามะเร็งที่พบจากการคัดกรองมีเกรดต่ำกว่ามะเร็งที่มาด้วยอาการระหว่างรอบ",
+   "D": "overdiagnosis คือพบมะเร็งที่จะไม่ก่ออาการหรือการตายตลอดชีวิต · จะถูกถ้าเป็นชายอายุ 80 ปีที่คัดกรองพบ GG1 ปริมาณน้อย แล้วเสียชีวิตจากโรคหัวใจโดยมะเร็งไม่เคยก่ออาการ",
+   "E": "recall bias คือผู้ป่วยจำการสัมผัสในอดีตได้ต่างกัน ใช้ในการศึกษา case-control · จะถูกถ้าเป็นการศึกษาที่ถามผู้ป่วยมะเร็งเทียบกับคนปกติว่าเคยกินอาหารไขมันสูงมากน้อยเพียงใด"
+  },
+  "trap": "เห็นการรอด 13 ปีเทียบกับ 3 ปีแล้วคิดว่าการคัดกรองยืดชีวิต · ทั้งสองคน<b>ตายปีเดียวกัน</b> ความต่างมาจาก<b>วินิจฉัยเร็วขึ้น</b>เท่านั้น",
+  "summary": [
+   "lead-time bias: วินิจฉัยเร็วขึ้นทำให้ระยะรอดหลังวินิจฉัยดูยาวขึ้น แต่ตายเวลาเดิม",
+   "แผนภาพ: เกิดมะเร็งปี 1988 · คัดกรองพบปี 1990 รอด 13 ปี · ไม่คัดกรองพบปี 2000 รอด 3 ปี",
+   "ทั้งสองคนตายปี 2003 แสดงว่าการคัดกรองไม่ได้ยืดชีวิตจริงในตัวอย่างนี้",
+   "การประเมินการคัดกรองต้องดูอัตราตายจากมะเร็งในการศึกษาแบบสุ่ม ไม่ใช่ระยะรอดหลังวินิจฉัย",
+   "length-time bias: การคัดกรองเป็นรอบพบมะเร็งโตช้ามากกว่ามะเร็งโตเร็ว",
+   "overdiagnosis: พบมะเร็งที่จะไม่ก่ออาการหรือการตายตลอดชีวิตของผู้ป่วยรายนั้น",
+   "healthy volunteer bias: ผู้มาคัดกรองสุขภาพโดยรวมดีกว่าประชากรทั่วไป"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ A ความมั่นใจสูง — แผนภาพสไลด์หน้า 43 เป็นตัวอย่างคลาสสิกของ lead-time bias · ข้อนี้อธิบายว่าทำไมการคัดกรองต้องพิสูจน์ด้วยอัตราตายใน RCT เช่น ERSPC ซึ่งแสดงประโยชน์จริงราว 20% แม้จะมี lead time ร่วม",
+  "mnemonic": "<b>'ตายวันเดิม แค่รู้เร็วขึ้น = lead-time'</b>",
+  "guide": "Schröder FH, et al. ERSPC: Screening and prostate cancer mortality, 13-year follow-up (Lancet 2014;384:2027–2035); Gordis L. Epidemiology (6th ed.) — screening biases",
+  "variants": [
+   "ผู้วิจัยพบว่ามะเร็งจากการคัดกรองมีเกรดต่ำกว่ามะเร็งที่มาด้วยอาการ → length-time bias",
+   "ชายอายุ 82 ปีคัดกรองพบ GG1 แล้วตายจากโรคหัวใจ มะเร็งไม่เคยก่ออาการ → overdiagnosis",
+   "งานวิจัยเทียบผู้สมัครคัดกรองกับคนทั่วไป พบตายทุกสาเหตุน้อยกว่า → healthy volunteer bias",
+   "ถามตัวชี้วัดที่เลี่ยง lead-time bias ได้ → อัตราตายจากมะเร็งในการศึกษาแบบสุ่ม เช่น ERSPC"
+  ]
+ },
+ "88": {
+  "stem": "After diagnosis, why must well-differentiated be distinguished from poorly differentiated prostate cancer?",
+  "opts": [
+   "Grade determines whether treatment is needed",
+   "Grade predicts error in the PSA assay",
+   "Only poorly differentiated tumors raise PSA",
+   "Well-differentiated tumors always metastasize early",
+   "Grade decides the biopsy route"
+  ],
+  "ans": 0,
+  "notes": "สไลด์หน้า 43 — ตัวพิมพ์: <b>Treatment</b> · เส้นเวลา 1988–2003: 1988 Cancer develops in 2 patients · 1990 Screened patient Diagnosed with cancer in 1990 Survived 13 years · 2000 Unscreened patient Diagnosed with cancer in 2000 Survived 3 years · 2003 Both patients die<br>รูปในสไลด์หน้า 43: แผนภาพเส้นเวลาพื้นฟ้า (lead-time bias: ทั้งสองคนตายปีเดียวกัน แต่คนที่คัดกรองดูเหมือนรอดนานกว่า)<br>ลายมือ/ไฮไลต์หน้า 43: ลายมือขาวข้างหัวเรื่อง <b>\"แยกให้ได้ว่า well-diff. vs. poor-diff.\"</b><br>สัญลักษณ์คณะ: ไม่มีสัญลักษณ์ที่พิมพ์มากับสไลด์ (ดาว/สามเหลี่ยม/วงกลม) และไม่มีกากบาท → ถือเป็นหน้าสำคัญทุกหน้า · ไฮไลต์ม่วง/ชมพู และลายมือครีม/ขาว/น้ำเงินเป็นของผู้จด (jodx78)",
+  "kimg": [
+   "l332_p43"
+  ],
+  "src": "L33.2 Prostate Cancer · สไลด์หน้า 43 · ไม่มีสัญลักษณ์คณะ · ตัวพิมพ์ + รูป + ลายมือ/ไฮไลต์",
+  "tags": [
+   "Uro",
+   "Onco"
+  ],
+  "interp": "หลังวินิจฉัยแล้ว ถามว่าทำไมต้องแยกมะเร็งต่อมลูกหมาก well-differentiated กับ poorly differentiated · ต้องรู้ลายมือที่ว่าแยกให้ได้ well-diff กับ poor-diff เพราะเกรดกำหนดความจำเป็นต้องรักษา",
+  "why": "ข้างหัวเรื่อง Treatment ผู้จดเขียนว่า<b>แยกให้ได้ว่า well-diff. vs. poor-diff.</b> คู่กับแผนภาพเส้นเวลาที่ชายสองคนตายปีเดียวกันแม้วินิจฉัยต่างกัน · ประเด็นคือมะเร็งต่อมลูกหมากมีธรรมชาติต่างกันมากตามเกรด <b>well-differentiated</b> ซึ่งปัจจุบันคือ <b>ISUP GG1</b> (Gleason 3+3) โตช้ามาก แทบไม่แพร่กระจาย และส่วนใหญ่ไม่ทำให้เสียชีวิต จึงเหมาะกับ<b>active surveillance</b> เพื่อเลี่ยง overdiagnosis และผลข้างเคียงจากการรักษา ส่วน <b>poorly differentiated</b> คือ GG4–5 (Gleason 8–10) ลุกลามเร็วและต้องรักษาเต็มที่ · ดังนั้นเกรดร่วมกับ PSA และ cT จึงกำหนดกลุ่มเสี่ยงและแผนการรักษา · เกรดไม่ได้บอกความคลาดเคลื่อนของ PSA ไม่ได้เลือกทางเจาะ และมะเร็งทุกเกรดทำให้ PSA สูงได้ · สไลด์หน้า 43 <b>\"แยกให้ได้ว่า well-diff. vs. poor-diff.\"</b>",
+  "wrong": {
+   "B": "เกรดของมะเร็งไม่เกี่ยวกับความคลาดเคลื่อนของการตรวจ PSA · ไม่มีสถานการณ์ใดที่เกรดทางพยาธิวิทยาใช้ทำนายความผิดพลาดของการตรวจ PSA เพราะเป็นคนละเรื่องกัน",
+   "C": "มะเร็งทุกเกรดทำให้ PSA สูงได้ แม้มะเร็งเกรดสูงมากบางชนิดสร้าง PSA น้อย · ไม่มีสถานการณ์ใดที่เฉพาะ poorly differentiated เท่านั้นทำให้ PSA สูง เพราะ GG1 ก็เพิ่ม PSA ได้",
+   "D": "well-differentiated โตช้าและแทบไม่แพร่กระจาย ตรงข้ามกับข้อความนี้ · ไม่มีสถานการณ์ใดที่ well-differentiated แพร่กระจายเร็วเสมอ เพราะ GG1 มีความเสี่ยงแพร่กระจายต่ำมาก",
+   "E": "ทางเจาะชิ้นเนื้อเลือกก่อนรู้เกรด และปัจจุบันใช้ transperineal เป็นหลัก · ไม่มีสถานการณ์ใดที่เกรดหลังวินิจฉัยกำหนดทางเจาะครั้งแรก เพราะเกรดได้มาจากการเจาะนั้นเอง"
+  },
+  "trap": "มองแค่ว่าพบมะเร็งแล้วต้องรักษาทุกราย · ลายมือเตือนให้<b>แยกเกรด</b> เพราะ <b>GG1 เฝ้าระวังได้</b> ส่วน GG4–5 ต้องรักษาเต็มที่",
+  "summary": [
+   "ลายมือ: แยกให้ได้ว่า well-diff vs poor-diff เพราะเกรดกำหนดความจำเป็นต้องรักษา",
+   "well-differentiated ≈ ISUP GG1 (Gleason 3+3) โตช้ามาก แทบไม่แพร่กระจาย",
+   "GG1 ส่วนใหญ่เหมาะกับ active surveillance เพื่อเลี่ยง overdiagnosis และผลข้างเคียง",
+   "poorly differentiated ≈ GG4–5 (Gleason 8–10) ลุกลามเร็ว ต้องรักษาเต็มที่",
+   "กลุ่มเสี่ยงกำหนดจาก ISUP Grade Group ร่วมกับ PSA และ clinical T stage",
+   "ปัจจุบันรายงานเกรดเป็น ISUP Grade Group 1–5 แทน Gleason score อย่างเดียว",
+   "มะเร็งทุกเกรดทำให้ PSA สูงได้ เกรดจึงไม่ได้บอกว่าการตรวจ PSA ถูกหรือผิด"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ A ความมั่นใจสูง — ลายมือสไลด์หน้า 43 ให้แยก well-diff กับ poor-diff ซึ่งตรงกับหลักการแบ่งกลุ่มเสี่ยงปัจจุบัน · ข้อเพิ่มคือปัจจุบันใช้ ISUP Grade Group แทนคำบรรยายการเปลี่ยนแปลงของเซลล์",
+  "mnemonic": "<b>'GG1 = เสือหลับ เฝ้าไว้ · GG4–5 = เสือตื่น ต้องจับ'</b>",
+  "guide": "Epstein JI, et al. 2014 ISUP Consensus on Gleason Grading — Grade Groups (Am J Surg Pathol 2016;40:244–252); EAU–EANM–ESTRO–ESUR–ISUP–SIOG Guidelines on Prostate Cancer 2026 Update, Part I: Screening, Diagnosis and Local Treatment with Curative Intent (Cornford P, et al. Eur Urol 2026)",
+  "variants": [
+   "ชายอายุ 63 ปี GG1 ปริมาณน้อย PSA 5 → well-differentiated เลือก active surveillance",
+   "ชายอายุ 66 ปี GG5 PSA 25 → poorly differentiated high risk ต้อง stage และรักษาเต็มที่",
+   "ชายอายุ 60 ปี GG2 favourable intermediate → อยู่กึ่งกลาง บางรายเฝ้าระวังได้",
+   "ชายถามว่า Gleason 3+3 กับ GG1 ต่างกันไหม → เป็นเกรดเดียวกัน แค่รายงานคนละระบบ"
+  ]
+ },
+ "89": {
+  "stem": "A 64-year-old has ISUP grade group 1 cancer in 2 of 12 cores, PSA 5 ng/mL, cT1c. Preferred management?",
+  "opts": [
+   "Radical prostatectomy within a month",
+   "ADT for two years",
+   "EBRT with a brachytherapy boost",
+   "Active surveillance",
+   "Bone scan followed by docetaxel"
+  ],
+  "ans": 3,
+  "notes": "สไลด์หน้า 43 — ตัวพิมพ์: <b>Treatment</b> · เส้นเวลา 1988–2003: 1988 Cancer develops in 2 patients · 1990 Screened patient Diagnosed with cancer in 1990 Survived 13 years · 2000 Unscreened patient Diagnosed with cancer in 2000 Survived 3 years · 2003 Both patients die<br>รูปในสไลด์หน้า 43: แผนภาพเส้นเวลาพื้นฟ้า (lead-time bias: ทั้งสองคนตายปีเดียวกัน แต่คนที่คัดกรองดูเหมือนรอดนานกว่า)<br>ลายมือ/ไฮไลต์หน้า 43: ลายมือขาวข้างหัวเรื่อง <b>\"แยกให้ได้ว่า well-diff. vs. poor-diff.\"</b><br>สไลด์หน้า 45 — ตัวพิมพ์: <b>Localized cancer</b> 1. Radical prostatectomy • Laparoscope • Open retropubic route • Open perineal route 2. Radiation • External beam (IMRT) • Brachytherapy<br>รูปในสไลด์หน้า 45: ไม่มีรูป<br>ลายมือ/ไฮไลต์หน้า 45: ไฮไลต์ม่วง (ตัวชมพู): <b>Localized · Radical prostatectomy · Radiation</b> · ไม่มีลายมือ<br>สัญลักษณ์คณะ: ไม่มีสัญลักษณ์ที่พิมพ์มากับสไลด์ (ดาว/สามเหลี่ยม/วงกลม) และไม่มีกากบาท → ถือเป็นหน้าสำคัญทุกหน้า · ไฮไลต์ม่วง/ชมพู และลายมือครีม/ขาว/น้ำเงินเป็นของผู้จด (jodx78)",
+  "kimg": [
+   "l332_p43",
+   "l332_p45"
+  ],
+  "src": "L33.2 Prostate Cancer · สไลด์หน้า 43, 45 · ไม่มีสัญลักษณ์คณะ · ตัวพิมพ์ + รูป + ลายมือ/ไฮไลต์",
+  "tags": [
+   "Uro",
+   "Onco"
+  ],
+  "interp": "ชายอายุ 64 ปีพบมะเร็ง ISUP GG1 ใน 2 จาก 12 ชิ้น PSA 5 ng/mL cT1c ถามการจัดการที่เหมาะที่สุด · ต้องรู้ว่า low risk ใช้ active surveillance ซึ่งไม่มีในสไลด์",
+  "why": "สไลด์การรักษา localized มีเพียง<b>Radical prostatectomy</b> และ<b>Radiation</b> ไม่มี active surveillance แต่ลายมืออีกหน้าเขียนว่า<b>แยกให้ได้ว่า well-diff. vs. poor-diff.</b> ซึ่งเป็นแนวคิดเดียวกัน · ชายในโจทย์มี <b>ISUP GG1 ปริมาณน้อย PSA ต่ำกว่า 10 และ cT1c</b> จัดเป็น <b>low risk</b> EAU 2026, NCCN v5.2026 และ AUA/ASTRO 2026 ให้ <b>active surveillance เป็นทางเลือกที่แนะนำ</b> (preferred) เพราะ GG1 แทบไม่แพร่กระจาย การผ่าตัดหรือฉายแสงทันทีไม่ลดการตายจากมะเร็งในกลุ่มนี้ แต่เพิ่มปัสสาวะเล็ด หย่อนสมรรถภาพทางเพศ และอาการทางทวารหนัก ข้อมูลจาก ProtecT แสดงว่าอัตราตายจากมะเร็งต่ำมากและเท่ากันทุกแขนที่ 15 ปี · AS ติดตามด้วย PSA DRE MRI และเจาะซ้ำ แล้วรักษาเมื่อโรคก้าวหน้า · ADT bone scan และเคมีบำบัดไม่มีที่ใช้ · สไลด์หน้า 45 <b>\"Localized cancer\"</b>",
+  "wrong": {
+   "A": "การผ่าตัดทันทีไม่ลดการตายใน low risk แต่เพิ่มผลข้างเคียง · จะถูกถ้าเป็นชายอายุ 60 ปี GG3 PSA 12 cT2b ซึ่งเป็น unfavourable intermediate risk และเลือกผ่าตัด",
+   "B": "ADT ไม่มีที่ใช้ใน localized low risk และมีผลข้างเคียงมาก · จะถูกถ้าเป็นชายที่ cT3b GG4 ได้ EBRT ซึ่งต้องใช้ ADT ระยะยาวร่วม",
+   "C": "การฉายแสงร่วม brachytherapy boost เป็นการรักษาเข้มสำหรับกลุ่มเสี่ยงสูง · จะถูกถ้าเป็นชายที่ unfavourable intermediate หรือ high risk ที่ได้ EBRT ร่วม ADT แล้วเสริม boost",
+   "E": "bone scan ไม่จำเป็นใน low risk และเคมีบำบัดใช้ในโรคแพร่กระจาย · จะถูกถ้าเป็นชายที่ PSMA PET พบรอยโรคกระดูกหลายตำแหน่ง ซึ่งเป็น mHSPC ปริมาณมาก"
+  },
+  "trap": "สไลด์มีแค่ผ่าตัดกับฉายแสง ทำให้คิดว่าต้องรักษาทันที · low risk ปัจจุบันใช้ <b>active surveillance</b> เป็นทางเลือกที่แนะนำ",
+  "summary": [
+   "low risk (GG1 PSA &lt; 10 cT1–T2a) → active surveillance เป็นทางเลือกที่แนะนำ",
+   "สไลด์ไม่มี active surveillance แต่ลายมือให้แยก well-diff กับ poor-diff",
+   "ProtecT 15 ปี: อัตราตายจากมะเร็งต่ำมากและเท่ากันทั้งเฝ้าติดตาม ผ่าตัด และฉายแสง",
+   "การรักษาทันทีใน low risk เพิ่มปัสสาวะเล็ด หย่อนสมรรถภาพ และอาการทางทวาร",
+   "AS: ติดตาม PSA DRE MRI และเจาะซ้ำ แล้วรักษาเมื่อเกรดหรือปริมาณเพิ่ม",
+   "ราวหนึ่งในสามถึงครึ่งของผู้ทำ AS ต้องเปลี่ยนไปรักษาเพื่อหายขาดภายใน 10 ปี",
+   "bone scan ไม่จำเป็นใน low risk และ ADT ไม่มีที่ใช้ใน localized low risk"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ D ความมั่นใจสูง — สไลด์หน้า 45 ไม่มี active surveillance ซึ่งล้าสมัย · EAU 2026 NCCN v5.2026 และ AUA/ASTRO 2026 ให้ AS เป็นทางเลือกที่แนะนำของ low risk ลายมือหน้า 43 ที่ให้แยก well-diff กับ poor-diff รองรับแนวคิดนี้",
+  "mnemonic": "<b>'GG1 + PSA &lt; 10 + T1–2a = เฝ้าดู ไม่ต้องรีบตัด'</b>",
+  "guide": "EAU–EANM–ESTRO–ESUR–ISUP–SIOG Guidelines on Prostate Cancer 2026 Update, Part I: Screening, Diagnosis and Local Treatment with Curative Intent (Cornford P, et al. Eur Urol 2026); AUA/ASTRO Guideline: Clinically Localized Prostate Cancer (Eastham JA, et al. 2022; amended 2026); Hamdy FC, et al. ProtecT 15-year outcomes (N Engl J Med 2023;388:1547–1558)",
+  "variants": [
+   "ชายอายุ 64 ปีทำ AS สองปี เจาะซ้ำพบ GG3 → โรคก้าวหน้า เปลี่ยนเป็นผ่าตัดหรือฉายแสง",
+   "ชายอายุ 64 ปี GG1 แต่กังวลมากและต้องการรักษา → ผ่าตัดหรือฉายแสงได้หลังรับข้อมูลครบ",
+   "ชายอายุ 82 ปี GG1 โรคร่วมมาก คาดชีวิตสั้น → watchful waiting ไม่ต้องเจาะซ้ำตามรอบ",
+   "ชายอายุ 60 ปี GG2 ปริมาณน้อย favourable intermediate → อาจเลือก AS ได้ในบางราย"
+  ]
+ },
+ "90": {
+  "stem": "Which set best describes active surveillance for low-risk prostate cancer?",
+  "opts": [
+   "Yearly bone scans with no PSA testing",
+   "ADT given only when PSA rises",
+   "No follow-up unless symptoms appear",
+   "Serial PSA, DRE, MRI and repeat biopsy",
+   "Monthly CT with surgery if the tumor is stable"
+  ],
+  "ans": 3,
+  "notes": "สไลด์หน้า 43 — ตัวพิมพ์: <b>Treatment</b> · เส้นเวลา 1988–2003: 1988 Cancer develops in 2 patients · 1990 Screened patient Diagnosed with cancer in 1990 Survived 13 years · 2000 Unscreened patient Diagnosed with cancer in 2000 Survived 3 years · 2003 Both patients die<br>รูปในสไลด์หน้า 43: แผนภาพเส้นเวลาพื้นฟ้า (lead-time bias: ทั้งสองคนตายปีเดียวกัน แต่คนที่คัดกรองดูเหมือนรอดนานกว่า)<br>ลายมือ/ไฮไลต์หน้า 43: ลายมือขาวข้างหัวเรื่อง <b>\"แยกให้ได้ว่า well-diff. vs. poor-diff.\"</b><br>สไลด์หน้า 45 — ตัวพิมพ์: <b>Localized cancer</b> 1. Radical prostatectomy • Laparoscope • Open retropubic route • Open perineal route 2. Radiation • External beam (IMRT) • Brachytherapy<br>รูปในสไลด์หน้า 45: ไม่มีรูป<br>ลายมือ/ไฮไลต์หน้า 45: ไฮไลต์ม่วง (ตัวชมพู): <b>Localized · Radical prostatectomy · Radiation</b> · ไม่มีลายมือ<br>สัญลักษณ์คณะ: ไม่มีสัญลักษณ์ที่พิมพ์มากับสไลด์ (ดาว/สามเหลี่ยม/วงกลม) และไม่มีกากบาท → ถือเป็นหน้าสำคัญทุกหน้า · ไฮไลต์ม่วง/ชมพู และลายมือครีม/ขาว/น้ำเงินเป็นของผู้จด (jodx78)",
+  "kimg": [
+   "l332_p43",
+   "l332_p45"
+  ],
+  "src": "L33.2 Prostate Cancer · สไลด์หน้า 43, 45 · ไม่มีสัญลักษณ์คณะ · ตัวพิมพ์ + รูป + ลายมือ/ไฮไลต์",
+  "tags": [
+   "Uro",
+   "Onco"
+  ],
+  "interp": "ถามว่าชุดใดอธิบาย active surveillance สำหรับมะเร็งต่อมลูกหมาก low risk ได้ดีที่สุด · ต้องรู้องค์ประกอบ AS: PSA DRE MRI เจาะซ้ำ และรักษาเพื่อหายขาดเมื่อก้าวหน้า",
+  "why": "สไลด์การรักษา localized มีเพียง<b>Radical prostatectomy</b> และ<b>Radiation</b> ส่วนลายมืออีกหน้าเตือนให้<b>แยกให้ได้ว่า well-diff. vs. poor-diff.</b> ซึ่งเป็นพื้นฐานของ <b>active surveillance</b> ในปัจจุบัน · AS คือการเฝ้าติดตามอย่างมีแบบแผนในมะเร็ง low risk ที่ตั้งใจจะ<b>รักษาเพื่อหายขาดเมื่อโรคก้าวหน้า</b> องค์ประกอบตาม EAU 2026 คือ <b>PSA ทุก 6 เดือน DRE ทุกปี MRI ซ้ำ และเจาะชิ้นเนื้อยืนยันใน 1–2 ปีแรก แล้วเจาะซ้ำตามข้อบ่งชี้</b> เกณฑ์เปลี่ยนไปรักษาคือเกรดเพิ่มเป็น GG2 ขึ้นไป ปริมาณมะเร็งเพิ่ม หรือ MRI ก้าวหน้า · ต่างจาก <b>watchful waiting</b> ที่ไม่ติดตามตามรอบ และให้การรักษาแบบประคับประคองเมื่อมีอาการในผู้ที่คาดชีวิตสั้น · bone scan CT รายเดือน และ ADT ไม่ใช่ส่วนหนึ่งของ AS · สไลด์หน้า 43 <b>\"แยกให้ได้ว่า well-diff. vs. poor-diff.\"</b>",
+  "wrong": {
+   "A": "bone scan ไม่ใช้ติดตาม low risk และ AS ต้องตรวจ PSA เป็นระยะ · ไม่มีสถานการณ์ใดที่ bone scan รายปีโดยไม่ตรวจ PSA เป็นการติดตาม AS เพราะ low risk แทบไม่แพร่กระจาย",
+   "B": "ADT ไม่ใช่ส่วนหนึ่งของ AS เมื่อโรคก้าวหน้าให้รักษาเพื่อหายขาด · ไม่มีสถานการณ์ใดที่ ADT เป็นการรักษามาตรฐานเมื่อ AS ก้าวหน้า เพราะโรคยังอยู่ในต่อม ผ่าตัดหรือฉายแสงได้",
+   "C": "การไม่ติดตามจนมีอาการคือ watchful waiting ไม่ใช่ AS · จะถูกถ้าเป็นชายอายุ 85 ปีโรคร่วมมาก คาดชีวิตน้อยกว่า 10 ปี ซึ่งเลือก watchful waiting",
+   "E": "CT รายเดือนไม่มีประโยชน์และได้รับรังสีเกิน และการผ่าตัดเมื่อโรคคงที่ขัดกับหลัก AS · ไม่มีสถานการณ์ใดที่ CT รายเดือนเป็นส่วนของ AS เพราะ CT ไม่เห็นมะเร็งในต่อมได้ดี"
+  },
+  "trap": "สับสน <b>active surveillance</b> กับ <b>watchful waiting</b> · AS ติดตามตามรอบด้วย PSA DRE MRI และเจาะซ้ำ แล้ว<b>รักษาเพื่อหายขาด</b>เมื่อก้าวหน้า",
+  "summary": [
+   "AS = PSA ทุก 6 เดือน DRE ทุกปี MRI ซ้ำ และเจาะชิ้นเนื้อยืนยันใน 1–2 ปีแรก",
+   "เกณฑ์เปลี่ยนไปรักษา: เกรดเพิ่มเป็น GG2 ขึ้นไป ปริมาณมะเร็งเพิ่ม หรือ MRI ก้าวหน้า",
+   "AS ตั้งใจรักษาเพื่อหายขาดเมื่อโรคก้าวหน้า ด้วยการผ่าตัดหรือฉายแสงตามความเหมาะสม",
+   "watchful waiting: ไม่ติดตามตามรอบ รักษาประคับประคองเมื่อมีอาการ ในผู้คาดชีวิตสั้น",
+   "ลายมือ: แยก well-diff กับ poor-diff ซึ่งเป็นพื้นฐานของการเลือก AS",
+   "bone scan CT และ ADT ไม่ใช่ส่วนหนึ่งของการติดตาม active surveillance",
+   "PSA ที่เพิ่มอย่างเดียวไม่ใช่เกณฑ์รักษา แต่เป็นสัญญาณให้ทำ MRI และเจาะซ้ำ"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ D ความมั่นใจสูง — สไลด์หน้า 45 ไม่กล่าวถึง active surveillance เลย ซึ่งล้าสมัย · EAU 2026 กำหนดการติดตามด้วย PSA DRE MRI และเจาะซ้ำ แล้วรักษาเพื่อหายขาดเมื่อก้าวหน้า ลายมือหน้า 43 สนับสนุนแนวคิดนี้",
+  "mnemonic": "<b>'AS = P-D-M-B (PSA DRE MRI Biopsy) แล้วรักษาเมื่อก้าวหน้า'</b>",
+  "guide": "EAU–EANM–ESTRO–ESUR–ISUP–SIOG Guidelines on Prostate Cancer 2026 Update, Part I: Screening, Diagnosis and Local Treatment with Curative Intent (Cornford P, et al. Eur Urol 2026); NCCN Clinical Practice Guidelines in Oncology: Prostate Cancer, Version 5.2026; AUA/ASTRO Guideline: Clinically Localized Prostate Cancer (Eastham JA, et al. 2022; amended 2026)",
+  "variants": [
+   "ชายอายุ 63 ปีทำ AS PSA เพิ่ม MRI ใหม่พบ PI-RADS 4 → เจาะซ้ำ ถ้าพบ GG2 ขึ้นไปให้รักษา",
+   "ชายอายุ 86 ปี GG1 คาดชีวิตสั้น → watchful waiting ไม่ต้องเจาะซ้ำตามรอบที่กำหนด",
+   "ชายอายุ 62 ปีทำ AS สามปี ผลคงที่ทุกด้าน → ติดตามต่อ ห่างการเจาะได้ตามความเสี่ยง",
+   "ชายถามว่า AS ต่างจากไม่รักษาอย่างไร → AS ติดตามใกล้ชิดและพร้อมรักษาเพื่อหายขาด"
+  ]
+ }
+}
