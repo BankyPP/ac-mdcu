@@ -3341,7 +3341,7 @@ function staffPools(){const P=P_(),p=ph(),W=W_(),o={ac:[],unit:[],adm:[],spc:[],
   return o;}
 const staffAll=()=>!!st.staffAll;
 const staffList=all=>{const o=staffPools();return (all==null?staffAll():all)?o.ac.concat(o.unit,o.adm,o.spc,o.lai):o.ac;};
-/* Tag filter of Ward staff / Advisor round — same panel and Minimum / Maximum modes as the Service round (user 17 Nov 2026, ทวทว) · kept in st (not per phase) */
+/* Tag filter of Ward staff / Advisor round — same panel and Bare / Relative / Restricted / Absolute modes as the Service round (user 17 Nov 2026, ทวทว) · kept in st (not per phase) */
 const tgOf=q=>q&&q.lai?(Array.isArray(q.tags)&&q.tags.length?q.tags:guessTags(W_(),(q.topic||"")+" "+(q.stem||""))):qTags(q);
 const tgAllOf=qs=>{const s=new Set();qs.forEach(q=>tgOf(q).forEach(t=>s.add(t)));return tgSort([...s].map(t=>[t,t]));};
 const staffTg=()=>(st.staffTg=tgNorm(st.staffTg));
@@ -3509,20 +3509,25 @@ function rStaff(){
 }
 
 /* ---------------- Service round: pick by Tag (every exam type, ward and site) ----------------
-   g={on,tags:[id…],mode:"min"|"max"} · Minimum = the question has at least one chosen Tag · Maximum = the question has no Tag outside the chosen ones · ticked with nothing chosen = no filter */
+   g={on,tags:[id…],mode:"bare"|"rel"|"res"|"abs"} (user 19 Dec 2026, replaces Minimum / Maximum; old "min" → bare, old "max" → res)
+   Bare (default) = has at least one chosen Tag · Relative = has every chosen Tag (other Tags allowed)
+   Restricted = has at least one chosen Tag and no Tag outside the chosen ones · Absolute = has every chosen Tag and no other Tag
+   ticked with nothing chosen = no filter */
+const TG_MODES=[["bare","Bare","มี Tag ใด Tag หนึ่งที่เลือกก็ได้ มี Tag อื่นปนได้"],["rel","Relative","ต้องมีครบทุก Tag ที่เลือก มี Tag อื่นปนได้"],["res","Restricted","มี Tag ที่เลือกอย่างน้อย 1 อัน ห้ามมี Tag อื่นปน"],["abs","Absolute","ต้องมีครบทุก Tag ที่เลือก ห้ามมี Tag อื่นปน"]];
+function tgM(m){return m==="min"?"bare":m==="max"?"res":TG_MODES.some(x=>x[0]===m)?m:"bare";}
+function tgMName(m){m=tgM(m);return TG_MODES.find(x=>x[0]===m)[1];}
 const TG_COL=["#C62828","#00796B","#6A1B9A","#B45309","#1565C0","#AD1457","#2E7D32","#3949AB","#C2410C","#00838F","#7B1FA2","#6B7A00","#BE185D","#0277BD","#1B6E4B","#8E24AA","#A1401F","#4F5BD5"];
 function tgSort(a){return a.slice().sort((x,y)=>String(x[1]).localeCompare(String(y[1]),"en",{sensitivity:"base",numeric:true}));}
-function tgNorm(g,all){g=g&&typeof g==="object"?g:{};const T=Array.isArray(g.tags)?g.tags:[];return {on:!!g.on,tags:all?T.filter(t=>all.some(a=>a[0]===t)):T,mode:g.mode==="max"?"max":"min"};}
+function tgNorm(g,all){g=g&&typeof g==="object"?g:{};const T=Array.isArray(g.tags)?g.tags:[];return {on:!!g.on,tags:all?T.filter(t=>all.some(a=>a[0]===t)):T,mode:tgM(g.mode)};}
 function tgActive(g){return !!(g&&g.on&&g.tags&&g.tags.length);}
-function tgPass(t,g){if(!tgActive(g))return true;return g.mode==="max"?t.length>0&&t.every(x=>g.tags.includes(x)):t.some(x=>g.tags.includes(x));}
+function tgPass(t,g){if(!tgActive(g))return true;const m=tgM(g.mode),hasAll=()=>g.tags.every(x=>t.includes(x)),only=()=>t.length>0&&t.every(x=>g.tags.includes(x));
+  return m==="rel"?hasAll():m==="res"?only():m==="abs"?hasAll()&&only():t.some(x=>g.tags.includes(x));}
 function tgColor(all,id){const i=all.findIndex(a=>a[0]===id);return TG_COL[(i<0?0:i)%TG_COL.length];}
 function tgPanel(all,g,cnt,n){
   let h=`<div class="tgbox"><label class="tgon"><input type="checkbox" id="tgOn"${g.on?" checked":""}><span class="tgt"><b>เลือกหัวข้อด้วย</b><span class="hint">ติ้กเพื่อทำเฉพาะบางหัวข้อตาม Tag · ไม่ติ้ก = ทุกหัวข้อ</span></span></label>`;
   if(g.on){
     h+=`<div class="chips" style="margin:2px 0 6px">${saBtn(".tgs [data-tg]")}</div><div class="tgs">${all.map(([k,t])=>{const c=cnt[k]||0;return `<button class="tg${c?"":" zero"}" type="button" data-tg="${esc(k)}" aria-pressed="${g.tags.includes(k)}" style="--tg:${tgColor(all,k)}">${esc(t)}<span class="n">${c}</span></button>`;}).join("")}</div>`;
-    h+=`<div class="tgmh">Mode</div><div class="tgms">
-      <button class="tgm" type="button" data-tgm="min" aria-pressed="${g.mode!=="max"}"><b>Minimum</b><span>มี Tag ที่เลือกอย่างน้อย 1 อัน มี Tag อื่นปนได้</span></button>
-      <button class="tgm" type="button" data-tgm="max" aria-pressed="${g.mode==="max"}"><b>Maximum</b><span>มีได้แค่ Tag ที่เลือก ห้ามมี Tag อื่นปน</span></button></div>`;
+    const gm=tgM(g.mode);h+=`<div class="tgmh">Mode</div><div class="tgms">${TG_MODES.map(([k,t,d])=>`<button class="tgm" type="button" data-tgm="${k}" aria-pressed="${gm===k}"><b>${t}</b><span>${d}</span></button>`).join("")}</div>`;
     h+=`<div class="tgfoot"><span>${g.tags.length?`เลือก ${g.tags.length} Tag · ตรงเงื่อนไข <b>${n}</b> ข้อ`:`ยังไม่ได้เลือก Tag = ทุกข้อ (<b>${n}</b> ข้อ)`}</span>${g.tags.length?`<span class="spacer"></span><button class="link" type="button" id="tgClr">ล้าง Tag</button>`:""}</div>`;}
   return h+`</div>`;}
 function tgWire(root,g,after){
@@ -3534,7 +3539,7 @@ function tgWire(root,g,after){
 /* the line in the answer sheet: which Tag filter is on, with edit / remove */
 function tgLine(all,g,onOff,onEdit){const el=$("tgLine");if(!el)return;if(!tgActive(g)){el.hidden=true;el.innerHTML="";return;}
   const nm=k=>(all.find(a=>a[0]===k)||[k,k])[1];
-  el.innerHTML=`<span class="tgl-h">${g.mode==="max"?"Maximum":"Minimum"}</span>${tgSort(g.tags.map(k=>[k,nm(k)])).map(([k,t])=>`<span class="tg sm" style="--tg:${tgColor(all,k)}">${esc(t)}</span>`).join("")}<button class="link" type="button" id="tgLEdit">แก้</button><button class="link" type="button" id="tgLOff">เอาออก</button>`;
+  el.innerHTML=`<span class="tgl-h">${tgMName(g.mode)}</span>${tgSort(g.tags.map(k=>[k,nm(k)])).map(([k,t])=>`<span class="tg sm" style="--tg:${tgColor(all,k)}">${esc(t)}</span>`).join("")}<button class="link" type="button" id="tgLEdit">แก้</button><button class="link" type="button" id="tgLOff">เอาออก</button>`;
   el.hidden=false;$("tgLEdit").onclick=onEdit;$("tgLOff").onclick=onOff;}
 function tgAllQ(W){if(!W._tgAll){const s=new Set();W.QB.forEach(q=>qTags(q).forEach(t=>s.add(t)));W._tgAll=tgSort([...s].map(t=>[t,t]));}return W._tgAll;}
 
@@ -4541,7 +4546,7 @@ function rAdvisor(){
   /* Tag filter like the Service round — Tags of every question in the chosen sources (user 17 Nov 2026, ทวทว) */
   const tgQs=[],tgSeen=new Set();a.src.forEach(kd=>advSrcQs(kd,a.lec).forEach(q=>{if(tgSeen.has(q.uid))return;if(kd==="ac"&&sel.size&&!sel.has(setKey(q)))return;tgSeen.add(q.uid);tgQs.push(q);}));
   const allT=tgAllOf(tgQs);a.tg.tags=a.tg.tags.filter(t=>allT.some(x=>x[0]===t));
-  if(allT.length){const cnt={},tg0=a.tg,on0=tg0.on;a.tg={on:false,tags:[],mode:"min"};const base=advPool(a);a.tg=tg0;base.forEach(([q])=>tgOf(q).forEach(t=>{cnt[t]=(cnt[t]||0)+1;}));
+  if(allT.length){const cnt={},tg0=a.tg,on0=tg0.on;a.tg={on:false,tags:[],mode:"bare"};const base=advPool(a);a.tg=tg0;base.forEach(([q])=>tgOf(q).forEach(t=>{cnt[t]=(cnt[t]||0)+1;}));
     h+=`<div id="tgWrap">${tgPanel(allT,a.tg,cnt,on0?advPool(a).length:base.length)}</div>`;}
   h+=`<div class="lbl">ลำดับ</div>${chips("aO",ADVO,a.ord)}`;
   h+=`<div class="lbl">จำนวนข้อ</div>${chips("aN",[[10,"10 ข้อ"],[20,"20 ข้อ"],[40,"40 ข้อ"],[0,"ทั้งหมด"]],a.n)}`;
