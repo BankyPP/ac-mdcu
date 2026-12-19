@@ -1,0 +1,466 @@
+{
+ "101": {
+  "stem": "A 64-year-old man asks which treatments the MTOPS trial compared. Which list is right?",
+  "opts": [
+   "Tamsulosin, dutasteride, combination",
+   "TURP versus watchful waiting over ten years of follow-up",
+   "Finasteride versus placebo only",
+   "Alfuzosin versus phytotherapy",
+   "Doxazosin, finasteride, combination, placebo"
+  ],
+  "ans": 4,
+  "notes": "สไลด์หน้า 58 — ตัวพิมพ์: <b>MTOPS Study Design</b> · Screen and Placebo run-in (0–4w) → 4 แขน: Doxazosin 4 or 8mg od · Finasteride · Combination · Placebo → 48 m<br>รูปในสไลด์หน้า 58: แผนภาพแถบ 4 แขนตามแกนเวลา 0 · 4w · 48 m<br>ลายมือ/ไฮไลต์หน้า 58: ไม่มีลายมือ/ไฮไลต์<br>สไลด์หน้า 75 — ตัวพิมพ์: <b>MTOPS Study Design</b> · Screen and Placebo run-in (0–4w) → Doxazosin 4 or 8mg od · Finasteride · Combination · Placebo → 48 m<br>รูปในสไลด์หน้า 75: ซ้ำหน้า 58<br>ลายมือ/ไฮไลต์หน้า 75: ไม่มีลายมือ/ไฮไลต์<br>สัญลักษณ์คณะ: ไม่มีสัญลักษณ์ที่พิมพ์มากับสไลด์ (ดาว/สามเหลี่ยม/วงกลม) และไม่มีกากบาท → ถือเป็นหน้าสำคัญทุกหน้า · ไฮไลต์ชมพู/ม่วง กรอบ/ขีดเส้นใต้ และลายมือครีม/ขาว/น้ำเงินเป็นของผู้จด (jodx78)",
+  "kimg": [
+   "l331_p58",
+   "l331_p75"
+  ],
+  "src": "L33.1 BPH Management · สไลด์หน้า 58, 75 · ไม่มีสัญลักษณ์คณะ · ตัวพิมพ์ + รูป · ไม่มีลายมือ",
+  "tags": [
+   "Uro"
+  ],
+  "interp": "ชายอายุ 64 ปีถามว่าการศึกษา MTOPS เปรียบเทียบการรักษาอะไรบ้าง · ต้องอ่านแบบการศึกษาในสไลด์ว่ามีสี่แขน doxazosin finasteride combination และ placebo ติดตาม 48 เดือน",
+  "why": "สไลด์ <b>MTOPS Study Design</b> แสดงขั้น <b>Screen and Placebo run-in</b> ช่วง 0–4 สัปดาห์ แล้วแบ่งเป็นสี่แขน <b>Doxazosin 4 or 8 mg od · Finasteride · Combination · Placebo</b> ติดตามถึง <b>48 m</b> และสไลด์นี้ซ้ำอีกครั้งในหัวข้อ MTOPS and CombAT · MTOPS (Medical Therapy of Prostatic Symptoms) ตีพิมพ์ใน NEJM 2003 โดย McConnell และคณะ รับชาย 3,047 คนที่มี LUTS ติดตามเฉลี่ยราว 4.5 ปี วัดผลหลักคือ <b>clinical progression</b> ได้แก่ IPSS เพิ่มอย่างน้อย 4 คะแนน AUR กลั้นไม่อยู่ ไตเสื่อม หรือติดเชื้อซ้ำ · ผลคือ doxazosin ลดโรคก้าวหน้าราว 39% finasteride ราว 34% และ combination ราว 66% เทียบ placebo · สไลด์หน้า 58 <b>\"MTOPS Study Design\"</b> <b>\"Doxazosin 4 or 8mg od\"</b>",
+  "wrong": {
+   "A": "tamsulosin dutasteride และ combination คือสามแขนของ CombAT ไม่ใช่ MTOPS · ไม่มีสถานการณ์ใดที่ชุดนี้เป็นแขนของ MTOPS เพราะ MTOPS ใช้ doxazosin กับ finasteride และมีแขน placebo",
+   "B": "การเปรียบเทียบ TURP กับการเฝ้าดูเป็นคำถามของการศึกษาผ่าตัดยุคก่อน ไม่ใช่ MTOPS · ไม่มีสถานการณ์ใดที่ MTOPS เปรียบเทียบการผ่าตัด เพราะเป็นการศึกษายาทั้งหมดพร้อมแขนยาหลอก",
+   "C": "finasteride กับ placebo อย่างเดียวคือแบบของ PLESS · จะถูกถ้าเป็นชายที่ถามการศึกษา PLESS ซึ่งให้ finasteride เทียบยาหลอก 4 ปี และพบว่าลด AUR และการผ่าตัดในชายต่อมโต",
+   "D": "alfuzosin กับสมุนไพรไม่ใช่แขนของ MTOPS · ไม่มีสถานการณ์ใดที่ชุดนี้เป็นแขนของ MTOPS เพราะการศึกษานี้มีเพียง doxazosin finasteride ยาสองตัวร่วมกัน และยาหลอก"
+  },
+  "trap": "MTOPS กับ CombAT อยู่ในสไลด์ติดกันจึงสลับยา · <b>MTOPS = doxazosin + finasteride + placebo</b> · <b>CombAT = tamsulosin + dutasteride</b> ไม่มี placebo",
+  "summary": [
+   "MTOPS: สี่แขน doxazosin 4–8 mg · finasteride · combination · placebo ติดตาม 48 เดือน",
+   "มี screen และ placebo run-in ช่วง 0–4 สัปดาห์ก่อนแบ่งกลุ่ม ตามแผนภาพในสไลด์",
+   "รับชาย 3,047 คนที่มี LUTS ติดตามเฉลี่ยราว 4.5 ปี ตีพิมพ์ใน NEJM 2003 (McConnell)",
+   "ผลหลัก clinical progression: IPSS เพิ่มอย่างน้อย 4 คะแนน AUR กลั้นไม่อยู่ ไตเสื่อม ติดเชื้อซ้ำ",
+   "ลดโรคก้าวหน้าเทียบ placebo: doxazosin ราว 39% · finasteride ราว 34% · combination ราว 66%",
+   "CombAT ต่างจาก MTOPS: ใช้ tamsulosin กับ dutasteride ไม่มี placebo และคัดชายต่อมโต",
+   "PLESS เป็นการศึกษา finasteride เทียบยาหลอก 4 ปี ซึ่งพบว่าลด AUR และการผ่าตัด"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ E ความมั่นใจสูง — สไลด์หน้า 58 และหน้าซ้ำ 75 แสดงสี่แขน doxazosin finasteride combination placebo ตรงกับ MTOPS ใน NEJM 2003 · ไม่มีจุดขัด guideline เพียงสไลด์เขียน 48 m ซึ่งการติดตามเฉลี่ยจริงราว 4.5 ปี",
+  "mnemonic": "<b>'MTOPS = Dox + Fin + ยาหลอก · CombAT = Tam + Dut'</b>",
+  "guide": "McConnell JD, et al. MTOPS: The long-term effect of doxazosin, finasteride, and combination therapy on the clinical progression of BPH (N Engl J Med 2003;349:2387–2398); Roehrborn CG, et al. CombAT 2-year results (J Urol 2008;179:616–621)",
+  "variants": [
+   "ชายถามว่าการศึกษา CombAT เปรียบเทียบยาอะไร → tamsulosin dutasteride และ combination ไม่มียาหลอก",
+   "ชายถามว่าผลหลักของ MTOPS คืออะไร → clinical progression ของ BPH ไม่ใช่แค่คะแนนอาการ",
+   "ชายถามว่าแขนใดของ MTOPS ลด clinical progression มากที่สุด → combination ราว 66% เทียบยาหลอก",
+   "ชายถามว่าการศึกษาใดเปรียบเทียบ finasteride กับยาหลอก 4 ปี → PLESS ซึ่งพบว่าลด AUR และการผ่าตัด"
+  ]
+ },
+ "102": {
+  "stem": "A 69-year-old man on doxazosin asks if it lowers his long-term retention risk, based on MTOPS.",
+  "opts": [
+   "Yes, by about 80%",
+   "No, it only delays retention",
+   "Yes, more than finasteride does",
+   "Only when used with tamsulosin",
+   "Yes, but only after five years"
+  ],
+  "ans": 1,
+  "notes": "สไลด์หน้า 59 — ตัวพิมพ์: <b>Cumulative Incidence of AUR</b> · กราฟ A: Cumulative Incidence of Acute Urinary Retention (%) 0–4.0 vs Years 0–5.5 · Placebo สูงสุด (~2.9%) · Doxazosin (~2.2%) · Finasteride (P=0.009) (~0.9%) · Combination therapy (P<0.001) (~0.6%) · No. at Risk ตามปี · Figure 2a from MTOPS publication (NEJM, 2003)<br>รูปในสไลด์หน้า 59: กราฟขั้นบันได Kaplan–Meier 4 เส้น<br>ลายมือ/ไฮไลต์หน้า 59: ไม่มีลายมือ/ไฮไลต์<br>สัญลักษณ์คณะ: ไม่มีสัญลักษณ์ที่พิมพ์มากับสไลด์ (ดาว/สามเหลี่ยม/วงกลม) และไม่มีกากบาท → ถือเป็นหน้าสำคัญทุกหน้า · ไฮไลต์ชมพู/ม่วง กรอบ/ขีดเส้นใต้ และลายมือครีม/ขาว/น้ำเงินเป็นของผู้จด (jodx78)",
+  "kimg": [
+   "l331_p59"
+  ],
+  "src": "L33.1 BPH Management · สไลด์หน้า 59 · ไม่มีสัญลักษณ์คณะ · ตัวพิมพ์ + รูป · ไม่มีลายมือ",
+  "tags": [
+   "Uro"
+  ],
+  "interp": "ชายอายุ 69 ปีกิน doxazosin ถามว่ายาลดความเสี่ยงปัสสาวะคั่งระยะยาวไหมตาม MTOPS · ต้องอ่านกราฟว่า doxazosin ไม่ลด AUR อย่างมีนัย เพียงยืดเวลาที่จะเกิดออกไป",
+  "why": "กราฟ <b>Cumulative Incidence of AUR</b> จาก MTOPS ในสไลด์แสดงว่า <b>placebo</b> สูงสุดราว 2.9% และ <b>doxazosin</b> ราว 2.2% ซึ่งไม่มีค่า P ที่มีนัยกำกับ ต่างจาก <b>finasteride (P = 0.009)</b> และ <b>combination therapy (P &lt; 0.001)</b> ที่ต่ำกว่าชัดเจน · ข้อสรุปของ MTOPS คือ <b>doxazosin เพิ่มเวลาจนเกิด AUR แต่ไม่ลดความเสี่ยงรวม</b> ซึ่งสไลด์ MTOPS Conclusions ก็เขียนไว้เช่นกัน · เหตุผลคือ α-blocker คลายกล้ามเนื้อเรียบจึงบรรเทาอาการเร็ว แต่ไม่ได้ลดขนาดต่อมซึ่งเป็นส่วนแบบคงที่ที่ทำให้ปัสสาวะคั่งในระยะยาว · ทางคลินิก ชายที่ต้องการลดความเสี่ยง AUR ระยะยาวและต่อมโต ควรมี 5-ARI อยู่ในการรักษา ส่วนชายที่ต่อมเล็กใช้ α-blocker เพื่ออาการได้ตามปกติ · สไลด์หน้า 59 <b>\"Cumulative Incidence of AUR\"</b> <b>\"Finasteride (P=0.009)\"</b>",
+  "wrong": {
+   "A": "การลด AUR ราว 80% ใกล้กับผลของ combination ใน MTOPS ไม่ใช่ doxazosin · จะถูกถ้าเป็นชายที่ได้ doxazosin ร่วมกับ finasteride ซึ่ง MTOPS พบว่าลดความเสี่ยง AUR ราว 79% เทียบยาหลอก",
+   "C": "doxazosin ไม่ได้ลด AUR มากกว่า finasteride กลับน้อยกว่าและไม่มีนัย · ไม่มีสถานการณ์ใดใน MTOPS ที่ doxazosin ลด AUR มากกว่า finasteride เพราะเฉพาะแขนที่มี finasteride ลดได้อย่างมีนัย",
+   "D": "การใช้ α-blocker สองตัวร่วมกันไม่ใช่การรักษามาตรฐาน และไม่ได้ทดสอบใน MTOPS · ไม่มีสถานการณ์ใดที่ doxazosin ร่วมกับ tamsulosin เป็นแขนที่ลด AUR เพราะทั้งสองออกฤทธิ์ที่ receptor เดียวกัน",
+   "E": "ไม่มีข้อมูลว่า doxazosin เริ่มลดความเสี่ยงรวมหลัง 5 ปี · ไม่มีสถานการณ์ใดใน MTOPS ที่ข้อนี้ถูก เพราะตลอดการติดตาม doxazosin ไม่ลดความเสี่ยงรวมของ AUR อย่างมีนัยสำคัญ"
+  },
+  "trap": "doxazosin ทำให้ปัสสาวะดีขึ้นเร็วจึงคิดว่าป้องกันปัสสาวะคั่งได้ · MTOPS พบว่า <b>doxazosin เพียงยืดเวลา ไม่ลดความเสี่ยงรวมของ AUR</b>",
+  "summary": [
+   "กราฟ MTOPS: AUR สะสม placebo ราว 2.9% · doxazosin ราว 2.2% ไม่ต่างอย่างมีนัย",
+   "finasteride ราว 0.9% (P = 0.009) และ combination ราว 0.6% (P < 0.001) ลด AUR ชัดเจน",
+   "สรุป MTOPS: doxazosin เพิ่มเวลาจนเกิด AUR แต่ไม่ลดความเสี่ยงรวมของ AUR",
+   "α-blocker คลายกล้ามเนื้อเรียบ บรรเทาอาการเร็ว แต่ไม่ลดขนาดต่อมซึ่งทำให้คั่งระยะยาว",
+   "ชายต่อมโตที่ต้องการลดความเสี่ยง AUR ระยะยาวควรมี 5-ARI อยู่ในการรักษา",
+   "ชายต่อมเล็กใช้ α-blocker เพื่อบรรเทาอาการได้ตามปกติ เพราะ 5-ARI ได้ประโยชน์น้อย",
+   "combination ลดความเสี่ยง AUR ได้มากที่สุดราว 79% เทียบยาหลอกใน MTOPS"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ B ความมั่นใจสูง — กราฟสไลด์หน้า 59 แสดงค่า P เฉพาะ finasteride และ combination ตรงกับข้อสรุป MTOPS ที่ doxazosin ยืดเวลาแต่ไม่ลดความเสี่ยงรวม และ EAU 2026 ที่ระบุว่า α-blocker ไม่ลด AUR ระยะยาว",
+  "mnemonic": "<b>'Doxazosin: ช่วยเร็ว แต่ไม่กัน AUR (แค่เลื่อนเวลา)'</b>",
+  "guide": "McConnell JD, et al. MTOPS: The long-term effect of doxazosin, finasteride, and combination therapy on the clinical progression of BPH (N Engl J Med 2003;349:2387–2398); EAU Guidelines on the Management of Non-neurogenic Male Lower Urinary Tract Symptoms (LUTS), incl. Benign Prostatic Obstruction — 2026 edition (European Association of Urology)",
+  "variants": [
+   "ชายกิน tamsulosin ถามว่ายาลดขนาดต่อมไหม → ไม่ลด ปริมาตรต่อมแทบไม่เปลี่ยนตามข้อมูล CombAT",
+   "ชายต่อม 25 mL IPSS 15 ถามยาแรก → α-blocker เพราะต่อมเล็ก 5-ARI ได้ประโยชน์น้อย",
+   "ชายถามว่าแขนใดใน MTOPS ลด AUR ได้มากที่สุด → combination ราว 79% เทียบยาหลอก",
+   "ชายถามว่าทำไม α-blocker ไม่ลด AUR ระยะยาว → ไม่ได้ลดมวลต่อมซึ่งเป็นส่วนแบบคงที่ของการอุดกั้น"
+  ]
+ },
+ "103": {
+  "stem": "A 70-year-old man reads the MTOPS results on invasive BPH therapy. Which arms reduced it?",
+  "opts": [
+   "Doxazosin only",
+   "Placebo and doxazosin",
+   "Finasteride and combination",
+   "All arms equally",
+   "Doxazosin and placebo, not finasteride"
+  ],
+  "ans": 2,
+  "notes": "สไลด์หน้า 60 — ตัวพิมพ์: <b>Cumulative Incidence of BPH Invasive Rx</b> · กราฟ B: Cumulative Incidence of Invasive Therapy (%) 0–10 vs Years · Doxazosin (~7.5%) · Placebo (~6%) · Finasteride (P<0.001) (~2.5%) · Combination therapy (P<0.001) (~2%) · Figure 2b from MTOPS publication (NEJM, 2003)<br>รูปในสไลด์หน้า 60: กราฟขั้นบันได 4 เส้น · ปุ่มสามเหลี่ยมย้อนกลับ<br>ลายมือ/ไฮไลต์หน้า 60: ไม่มีลายมือ/ไฮไลต์<br>สัญลักษณ์คณะ: ไม่มีสัญลักษณ์ที่พิมพ์มากับสไลด์ (ดาว/สามเหลี่ยม/วงกลม) และไม่มีกากบาท → ถือเป็นหน้าสำคัญทุกหน้า · ไฮไลต์ชมพู/ม่วง กรอบ/ขีดเส้นใต้ และลายมือครีม/ขาว/น้ำเงินเป็นของผู้จด (jodx78)",
+  "kimg": [
+   "l331_p60"
+  ],
+  "src": "L33.1 BPH Management · สไลด์หน้า 60 · ไม่มีสัญลักษณ์คณะ · ตัวพิมพ์ + รูป · ไม่มีลายมือ",
+  "tags": [
+   "Uro"
+  ],
+  "interp": "ชายอายุ 70 ปีอ่านผล MTOPS เรื่องการต้องผ่าตัดหรือหัตถการรักษา BPH ถามว่าแขนใดลดได้ · ต้องอ่านกราฟว่า finasteride และ combination ลด ส่วน doxazosin ไม่ลด",
+  "why": "กราฟ <b>Cumulative Incidence of BPH Invasive Rx</b> จาก MTOPS ในสไลด์แสดงว่า <b>doxazosin</b> ราว 7.5% และ <b>placebo</b> ราว 6% อยู่สูง ส่วน <b>finasteride (P &lt; 0.001)</b> ราว 2.5% และ <b>combination therapy (P &lt; 0.001)</b> ราว 2% ต่ำกว่าชัดเจน · MTOPS รายงานว่า finasteride ลดความเสี่ยงการผ่าตัดหรือหัตถการรักษา BPH ราว 64% และ combination ราว 67% เทียบยาหลอก ส่วน doxazosin ไม่ลดอย่างมีนัยสำคัญ · เหตุผลเดียวกับ AUR คือ 5-ARI ลดขนาดต่อมซึ่งเป็นส่วนแบบคงที่ของการอุดกั้น โรคจึงก้าวหน้าช้าลง ส่วน α-blocker คุมอาการแต่ไม่หยุดการโตของต่อม · ผลนี้ชัดในชายต่อมโต ซึ่งเป็นเหตุผลที่ guideline ให้ 5-ARI หรือ combination ในชายที่มีอาการและต่อมโต โดยมีเป้าหมายลดความจำเป็นต้องผ่าตัดในอนาคต · สไลด์หน้า 60 <b>\"Cumulative Incidence of BPH Invasive Rx\"</b> <b>\"Finasteride (P<0.001)\"</b>",
+  "wrong": {
+   "A": "doxazosin เดี่ยวไม่ลดการผ่าตัดอย่างมีนัย กราฟของ doxazosin สูงกว่า placebo เล็กน้อยด้วยซ้ำ · ไม่มีสถานการณ์ใดใน MTOPS ที่ doxazosin เป็นแขนเดียวที่ลดการผ่าตัด เพราะเฉพาะแขนที่มี finasteride ลดได้",
+   "B": "placebo เป็นแขนเปรียบเทียบ และ doxazosin ไม่ต่างจาก placebo · ไม่มีสถานการณ์ใดที่สองแขนนี้ลดการผ่าตัดใน MTOPS เพราะทั้งคู่มีอัตราการผ่าตัดสะสมสูงกว่าแขนที่มี finasteride",
+   "D": "แขนต่าง ๆ ไม่ได้ลดการผ่าตัดเท่ากัน กราฟแยกเป็นสองกลุ่มชัดเจน · ไม่มีสถานการณ์ใดที่ข้อนี้ถูกตาม MTOPS เพราะแขนที่มี finasteride ต่ำกว่าแขน doxazosin และ placebo อย่างมีนัย",
+   "E": "ข้อนี้กลับด้านผลจริงของ MTOPS · ไม่มีสถานการณ์ใดที่ doxazosin และ placebo ลดการผ่าตัดโดย finasteride ไม่ลด เพราะกราฟแสดงค่า P ที่มีนัยเฉพาะ finasteride และ combination"
+  },
+  "trap": "กราฟที่เส้นใกล้กันทำให้สับสนว่าแขนใดต่ำ · <b>เส้นล่าง = finasteride และ combination</b> (P &lt; 0.001) ส่วน doxazosin อยู่บนใกล้ placebo",
+  "summary": [
+   "กราฟ MTOPS invasive therapy: doxazosin ราว 7.5% · placebo ราว 6% อยู่สูง",
+   "finasteride ราว 2.5% และ combination ราว 2% (P < 0.001 ทั้งคู่) ลดการผ่าตัดชัดเจน",
+   "MTOPS: finasteride ลดการผ่าตัดหรือหัตถการราว 64% · combination ราว 67% เทียบยาหลอก",
+   "doxazosin เดี่ยวไม่ลดความเสี่ยงการผ่าตัดอย่างมีนัย แม้จะคุมอาการได้",
+   "5-ARI ลดขนาดต่อมซึ่งเป็นส่วนแบบคงที่ โรคจึงก้าวหน้าช้าลงและผ่าตัดน้อยลง",
+   "ผลชัดในชายต่อมโต จึงเป็นเหตุผลของ 5-ARI หรือ combination ในชายที่มีอาการและต่อมโต",
+   "ผลต่อ AUR ใน MTOPS เป็นแบบเดียวกัน: ลดเฉพาะแขนที่มี finasteride ทั้งแบบเดี่ยวและแบบร่วม"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ C ความมั่นใจสูง — กราฟสไลด์หน้า 60 แสดงค่า P &lt; 0.001 เฉพาะ finasteride และ combination ตรงกับ MTOPS ใน NEJM 2003 และ EAU 2026 ที่ระบุว่า 5-ARI ลดความเสี่ยงการผ่าตัด · ไม่มีจุดขัด guideline",
+  "mnemonic": "<b>'อยากเลี่ยงมีดในอนาคต → ต้องมี 5-ARI'</b>",
+  "guide": "McConnell JD, et al. MTOPS: The long-term effect of doxazosin, finasteride, and combination therapy on the clinical progression of BPH (N Engl J Med 2003;349:2387–2398); EAU Guidelines on the Management of Non-neurogenic Male Lower Urinary Tract Symptoms (LUTS), incl. Benign Prostatic Obstruction — 2026 edition (European Association of Urology)",
+  "variants": [
+   "ชายถามว่าใน MTOPS แขนใดมีการผ่าตัดสะสมสูงสุด → doxazosin ราว 7.5% ใกล้กับยาหลอก",
+   "ชายต่อม 60 mL อาการปานกลาง ต้องการลดโอกาสผ่าตัด → combination หรืออย่างน้อยต้องมี 5-ARI",
+   "ชายถามว่า PLESS พบผลของ finasteride ต่อการผ่าตัดอย่างไร → ลดความเสี่ยงการผ่าตัดราว 55% ใน 4 ปี",
+   "ชายต่อม 22 mL ถามว่า 5-ARI จะลดโอกาสผ่าตัดไหม → ได้ประโยชน์น้อย เพราะต่อมไม่โต"
+  ]
+ },
+ "104": {
+  "stem": "A 66-year-old man asks whether doxazosin alone reduced the need for BPH surgery in MTOPS.",
+  "opts": [
+   "Yes, by about two thirds",
+   "Yes, more than combination",
+   "Yes, but only in small glands",
+   "Yes, equal to finasteride",
+   "No, it did not reduce it"
+  ],
+  "ans": 4,
+  "notes": "สไลด์หน้า 60 — ตัวพิมพ์: <b>Cumulative Incidence of BPH Invasive Rx</b> · กราฟ B: Cumulative Incidence of Invasive Therapy (%) 0–10 vs Years · Doxazosin (~7.5%) · Placebo (~6%) · Finasteride (P<0.001) (~2.5%) · Combination therapy (P<0.001) (~2%) · Figure 2b from MTOPS publication (NEJM, 2003)<br>รูปในสไลด์หน้า 60: กราฟขั้นบันได 4 เส้น · ปุ่มสามเหลี่ยมย้อนกลับ<br>ลายมือ/ไฮไลต์หน้า 60: ไม่มีลายมือ/ไฮไลต์<br>สัญลักษณ์คณะ: ไม่มีสัญลักษณ์ที่พิมพ์มากับสไลด์ (ดาว/สามเหลี่ยม/วงกลม) และไม่มีกากบาท → ถือเป็นหน้าสำคัญทุกหน้า · ไฮไลต์ชมพู/ม่วง กรอบ/ขีดเส้นใต้ และลายมือครีม/ขาว/น้ำเงินเป็นของผู้จด (jodx78)",
+  "kimg": [
+   "l331_p60"
+  ],
+  "src": "L33.1 BPH Management · สไลด์หน้า 60 · ไม่มีสัญลักษณ์คณะ · ตัวพิมพ์ + รูป · ไม่มีลายมือ",
+  "tags": [
+   "Uro"
+  ],
+  "interp": "ชายอายุ 66 ปีถามว่า doxazosin เดี่ยวลดความจำเป็นต้องผ่าตัด BPH ใน MTOPS ไหม · ต้องอ่านกราฟว่าเส้น doxazosin อยู่สูงใกล้ placebo จึงไม่ลด",
+  "why": "กราฟ <b>Cumulative Incidence of BPH Invasive Rx</b> ในสไลด์ให้ <b>doxazosin ราว 7.5%</b> ซึ่งสูงกว่า placebo ราว 6% เล็กน้อย และไม่มีค่า P ที่มีนัยกำกับ ต่างจาก finasteride และ combination ที่มี P &lt; 0.001 · ข้อสรุปของ MTOPS จึงเป็นว่า <b>doxazosin เดี่ยวไม่ลดความเสี่ยงการผ่าตัดหรือหัตถการรักษา BPH</b> แม้ doxazosin จะลดโรคก้าวหน้าโดยรวมได้ราว 39% ส่วนใหญ่มาจากการลดการแย่ลงของคะแนนอาการ · ทางคลินิกจึงอธิบายผู้ป่วยได้ว่า α-blocker ใช้คุมอาการได้ดี แต่ถ้าต่อมโตและต้องการลดโอกาสผ่าตัดในอนาคต ต้องมี 5-ARI · ข้อนี้สอดคล้องกับตารางเปรียบเทียบยาในบทที่ให้ α-blocker ไม่ลด long-term risk of AUR and surgery · สไลด์หน้า 60 <b>\"Doxazosin\"</b> <b>\"Cumulative Incidence of BPH Invasive Rx\"</b>",
+  "wrong": {
+   "A": "การลดราวสองในสามเป็นผลของ combination (ราว 67%) และใกล้ finasteride (ราว 64%) ไม่ใช่ doxazosin · จะถูกถ้าเป็นชายที่ได้ doxazosin ร่วมกับ finasteride ซึ่ง MTOPS พบว่าลดการผ่าตัดราวสองในสาม",
+   "B": "doxazosin เดี่ยวไม่ได้ลดการผ่าตัดเลย จึงไม่มากกว่า combination · ไม่มีสถานการณ์ใดใน MTOPS ที่ doxazosin เดี่ยวดีกว่า combination ในเรื่องนี้ เพราะผลของ combination มาจากส่วน finasteride",
+   "C": "MTOPS ไม่ได้พบว่า doxazosin ลดการผ่าตัดในกลุ่มต่อมเล็ก · ไม่มีสถานการณ์ใดที่ข้อนี้ถูกตาม MTOPS เพราะ doxazosin ไม่ลดความเสี่ยงการผ่าตัดอย่างมีนัยในการวิเคราะห์หลัก",
+   "D": "finasteride ลดการผ่าตัดราว 64% แต่ doxazosin ไม่ลด ทั้งสองจึงไม่เท่ากัน · ไม่มีสถานการณ์ใดใน MTOPS ที่ข้อนี้ถูก เพราะกราฟของสองยาแยกจากกันชัดเจน"
+  },
+  "trap": "doxazosin ลดโรคก้าวหน้าโดยรวมได้ราว 39% จึงคิดว่าลดการผ่าตัดด้วย · กราฟแสดงว่า <b>doxazosin ไม่ลดการผ่าตัด</b> ผลลดก้าวหน้ามาจากคะแนนอาการ",
+  "summary": [
+   "กราฟ MTOPS: doxazosin ราว 7.5% สูงกว่า placebo ราว 6% เล็กน้อย ไม่ลดการผ่าตัด",
+   "finasteride และ combination ลดการผ่าตัดหรือหัตถการรักษา BPH (P < 0.001 ทั้งคู่)",
+   "doxazosin ลดโรคก้าวหน้าโดยรวมราว 39% ส่วนใหญ่จากการลดการแย่ลงของคะแนนอาการ",
+   "α-blocker คุมอาการได้ดี แต่ไม่ลดโอกาสผ่าตัดในอนาคตเพราะไม่ลดขนาดต่อม",
+   "ต่อมโตและต้องการลดโอกาสผ่าตัดในอนาคต → ต้องมี 5-ARI ในการรักษา ร่วมด้วยเสมอ",
+   "ตารางในบท: α-blocker ไม่ reduce longer-term risk of AUR and surgery",
+   "combination ลดการผ่าตัดราว 67% และ finasteride ราว 64% เทียบยาหลอกใน MTOPS"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ E ความมั่นใจสูง — กราฟสไลด์หน้า 60 แสดงเส้น doxazosin สูงใกล้ placebo โดยไม่มีค่า P ที่มีนัย ตรงกับ MTOPS และ EAU 2026 ที่ระบุว่า α-blocker ไม่ลดความเสี่ยงการผ่าตัดระยะยาว · ไม่มีจุดขัด guideline",
+  "mnemonic": "<b>'Dox เดี่ยว: ลดอาการแย่ลง แต่ไม่ลดมีด'</b>",
+  "guide": "McConnell JD, et al. MTOPS: The long-term effect of doxazosin, finasteride, and combination therapy on the clinical progression of BPH (N Engl J Med 2003;349:2387–2398); EAU Guidelines on the Management of Non-neurogenic Male Lower Urinary Tract Symptoms (LUTS), incl. Benign Prostatic Obstruction — 2026 edition (European Association of Urology)",
+  "variants": [
+   "ชายถามว่า doxazosin ลดโรคก้าวหน้าโดยรวมใน MTOPS ไหม → ลดราว 39% ส่วนใหญ่จากคะแนนอาการ",
+   "ชายกิน alfuzosin ต่อม 70 mL ถามว่าจะลดโอกาสผ่าตัดไหม → ไม่ลด ควรพิจารณาเพิ่ม 5-ARI",
+   "ชายถามว่าการผ่าตัดใน MTOPS นับรวมอะไรบ้าง → การผ่าตัดหรือหัตถการรักษา BPH ทุกชนิด",
+   "ชายถามว่ายาใดลดทั้ง AUR และการผ่าตัดใน MTOPS → finasteride และ combination therapy"
+  ]
+ },
+ "105": {
+  "stem": "A 65-year-old man with a 70 mL prostate and moderate LUTS wants to lower his long-term surgery risk. Which regimen?",
+  "opts": [
+   "Tamsulosin alone",
+   "Doxazosin alone",
+   "Antimuscarinic alone",
+   "A regimen including a 5-ARI",
+   "Phytotherapy with saw palmetto extract"
+  ],
+  "ans": 3,
+  "notes": "สไลด์หน้า 60 — ตัวพิมพ์: <b>Cumulative Incidence of BPH Invasive Rx</b> · กราฟ B: Cumulative Incidence of Invasive Therapy (%) 0–10 vs Years · Doxazosin (~7.5%) · Placebo (~6%) · Finasteride (P<0.001) (~2.5%) · Combination therapy (P<0.001) (~2%) · Figure 2b from MTOPS publication (NEJM, 2003)<br>รูปในสไลด์หน้า 60: กราฟขั้นบันได 4 เส้น · ปุ่มสามเหลี่ยมย้อนกลับ<br>ลายมือ/ไฮไลต์หน้า 60: ไม่มีลายมือ/ไฮไลต์<br>สัญลักษณ์คณะ: ไม่มีสัญลักษณ์ที่พิมพ์มากับสไลด์ (ดาว/สามเหลี่ยม/วงกลม) และไม่มีกากบาท → ถือเป็นหน้าสำคัญทุกหน้า · ไฮไลต์ชมพู/ม่วง กรอบ/ขีดเส้นใต้ และลายมือครีม/ขาว/น้ำเงินเป็นของผู้จด (jodx78)",
+  "kimg": [
+   "l331_p60"
+  ],
+  "src": "L33.1 BPH Management · สไลด์หน้า 60 · ไม่มีสัญลักษณ์คณะ · ตัวพิมพ์ + รูป · ไม่มีลายมือ",
+  "tags": [
+   "Uro"
+  ],
+  "interp": "ชายอายุ 65 ปีต่อม 70 mL มี LUTS ปานกลาง ต้องการลดความเสี่ยงการผ่าตัดระยะยาว ถามสูตรยาที่เหมาะ · ต้องรู้จาก MTOPS ว่าการลดการผ่าตัดต้องมี 5-ARI อยู่ในการรักษา",
+  "why": "กราฟ <b>Cumulative Incidence of BPH Invasive Rx</b> ของ MTOPS ในสไลด์แสดงว่าเฉพาะ <b>finasteride (P &lt; 0.001)</b> และ <b>combination therapy (P &lt; 0.001)</b> ที่ลดการผ่าตัด ส่วน doxazosin ไม่ลด · ชายต่อม 70 mL ซึ่งเกินเกณฑ์ต่อมโตทั้ง EAU (มากกว่า 40 mL) และ AUA 2026 (มากกว่า 30 cc) และมีอาการปานกลาง จึงควรได้<b>สูตรที่มี 5-ARI</b> · ในชายที่อาการปานกลางถึงรุนแรงและต่อมโต <b>combination ของ α-blocker กับ 5-ARI</b> ดีที่สุด เพราะได้ทั้งบรรเทาอาการเร็วจาก α-blocker และลด AUR กับการผ่าตัดระยะยาวจาก 5-ARI ตาม MTOPS และ CombAT · ถ้าผู้ป่วยไม่ต้องการยาสองตัว 5-ARI เดี่ยวก็ลดความเสี่ยงการผ่าตัดได้ แต่บรรเทาอาการช้า · antimuscarinic สมุนไพร และ α-blocker เดี่ยวไม่ลดการผ่าตัดระยะยาว · สไลด์หน้า 60 <b>\"Combination therapy (P<0.001)\"</b> <b>\"Finasteride (P<0.001)\"</b>",
+  "wrong": {
+   "A": "tamsulosin เดี่ยวคุมอาการได้แต่ไม่ลดการผ่าตัดระยะยาว · จะถูกถ้าเป็นชายที่ต่อมเล็กกว่าราว 30–40 mL มีอาการปานกลาง และต้องการบรรเทาอาการเร็วเป็นหลัก",
+   "B": "doxazosin เดี่ยวไม่ลดการผ่าตัดใน MTOPS · จะถูกถ้าเป็นชายที่ต่อมไม่โต มีอาการปานกลาง และเลือก α-blocker ราคาถูกเพื่อบรรเทาอาการ โดยยอมรับผลข้างเคียงความดันต่ำ",
+   "C": "antimuscarinic ลดอาการกลุ่ม storage ไม่ได้ลดการอุดกั้นหรือการผ่าตัด · จะถูกถ้าเป็นชายที่อาการเด่นเป็น urgency และ frequency PVR ต่ำ และยังมีอาการ storage หลังได้ α-blocker",
+   "E": "สมุนไพร saw palmetto หลักฐานจำกัดและไม่ลดการผ่าตัด · ไม่มีสถานการณ์ใดที่สมุนไพรเป็นสูตรที่ลดการผ่าตัดระยะยาวในต่อมโต เพราะไม่มีการศึกษาที่แสดงผลต่อ AUR และการผ่าตัด"
+  },
+  "trap": "tamsulosin เป็นยาที่ใช้บ่อยที่สุดจึงเลือก · เป้าหมาย<b>ลดการผ่าตัดระยะยาว</b>ในต่อมโตต้อง<b>มี 5-ARI</b> ส่วน α-blocker เดี่ยวคุมได้แค่อาการ",
+  "summary": [
+   "MTOPS: เฉพาะ finasteride และ combination ลดการผ่าตัดหรือหัตถการรักษา BPH (P < 0.001)",
+   "ต่อม 70 mL เกินเกณฑ์ต่อมโตของ EAU (มากกว่า 40 mL) และ AUA 2026 (มากกว่า 30 cc)",
+   "อาการปานกลางถึงรุนแรง + ต่อมโต → combination ดีที่สุดตาม MTOPS และ CombAT",
+   "combination: α-blocker บรรเทาเร็ว + 5-ARI ลด AUR และการผ่าตัดระยะยาว",
+   "5-ARI เดี่ยวก็ลดความเสี่ยงการผ่าตัดได้ แต่บรรเทาอาการช้าราว 3–6 เดือน",
+   "α-blocker เดี่ยว antimuscarinic และสมุนไพรไม่ลดการผ่าตัดระยะยาว ในชายต่อมโต",
+   "ก่อนเริ่ม 5-ARI ควรแจ้งผลข้างเคียงทางเพศ และวัด PSA พื้นฐานไว้เทียบ"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ D ความมั่นใจสูง — กราฟสไลด์หน้า 60 แสดงว่าการลดการผ่าตัดต้องมี finasteride ตรงกับ EAU 2026 และ AUA 2026 ที่ให้ 5-ARI หรือ combination ในชายที่มีอาการและต่อมโต · ไม่มีจุดขัด guideline",
+  "mnemonic": "<b>'ต่อมโต + อยากเลี่ยงผ่าตัด = ต้องมี 5-ARI (ดีสุด = คู่กับ α)'</b>",
+  "guide": "McConnell JD, et al. MTOPS: The long-term effect of doxazosin, finasteride, and combination therapy on the clinical progression of BPH (N Engl J Med 2003;349:2387–2398); Roehrborn CG, et al. CombAT 4-year results: dutasteride + tamsulosin vs monotherapy (Eur Urol 2010;57:123–131); EAU Guidelines on the Management of Non-neurogenic Male Lower Urinary Tract Symptoms (LUTS), incl. Benign Prostatic Obstruction — 2026 edition (European Association of Urology)",
+  "variants": [
+   "ชายต่อม 70 mL ไม่อยากกินยาสองตัว ต้องการลดโอกาสผ่าตัด → 5-ARI เดี่ยวลดได้ แต่บรรเทาอาการช้า",
+   "ชายต่อม 25 mL อาการปานกลาง ต้องการบรรเทาเร็ว → α-blocker เดี่ยว เพราะ 5-ARI ได้ประโยชน์น้อย",
+   "ชายต่อม 70 mL ได้ยาคู่แล้วยังมี urgency PVR ต่ำ → เพิ่ม antimuscarinic หรือ β3 agonist ได้",
+   "ชายจะเริ่ม 5-ARI ถามว่าต้องเตรียมอะไร → วัด PSA พื้นฐาน และรับทราบผลข้างเคียงทางเพศ"
+  ]
+ },
+ "106": {
+  "stem": "A 68-year-old man has IPSS 18, QoL 4, Qmax 8 mL/s, a smooth 55 mL prostate, and PSA 3.8. What is the best treatment?",
+  "opts": [
+   "Watchful waiting",
+   "Tamsulosin alone",
+   "Alpha-blocker plus 5-ARI",
+   "Antimuscarinic alone",
+   "Prostate biopsy before any treatment"
+  ],
+  "ans": 2,
+  "notes": "สไลด์หน้า 61 — ตัวพิมพ์: <b>Case 3</b> • Male 68 year • LUTS, IPSS = 18, QOL = 4 • DRE = smooth surface, soft • PSA = 3.8, UA = negative • Uroflow, Qmax = 8 ml/s • TRUS = Prostate volume 55ml. ⬇ <b>Moderate symptom and large prostate volume</b><br>รูปในสไลด์หน้า 61: ไม่มีรูป<br>ลายมือ/ไฮไลต์หน้า 61: ไม่มีลายมือ/ไฮไลต์<br>สัญลักษณ์คณะ: ไม่มีสัญลักษณ์ที่พิมพ์มากับสไลด์ (ดาว/สามเหลี่ยม/วงกลม) และไม่มีกากบาท → ถือเป็นหน้าสำคัญทุกหน้า · ไฮไลต์ชมพู/ม่วง กรอบ/ขีดเส้นใต้ และลายมือครีม/ขาว/น้ำเงินเป็นของผู้จด (jodx78)",
+  "kimg": [
+   "l331_p61"
+  ],
+  "src": "L33.1 BPH Management · สไลด์หน้า 61 · ไม่มีสัญลักษณ์คณะ · ตัวพิมพ์ · ไม่มีลายมือ",
+  "tags": [
+   "Uro"
+  ],
+  "interp": "ชายอายุ 68 ปี IPSS 18 QoL 4 Qmax 8 mL/s ต่อมเรียบ 55 mL PSA 3.8 ถามการรักษาที่ดีที่สุด · ต้องรู้ว่า Case 3 คืออาการปานกลางร่วมกับต่อมโต ซึ่งเหมาะกับ combination ของ α-blocker และ 5-ARI",
+  "why": "สไลด์ <b>Case 3</b> คือชายอายุ 68 ปี <b>LUTS, IPSS = 18, QOL = 4</b> · <b>DRE = smooth surface, soft</b> · <b>PSA = 3.8, UA = negative</b> · <b>Uroflow, Qmax = 8 ml/s</b> · <b>TRUS = Prostate volume 55ml.</b> สรุปว่า <b>Moderate symptom and large prostate volume</b> · IPSS 18 อยู่ระดับ moderate QoL 4 คือค่อนข้างไม่พอใจ Qmax 8 ต่ำเข้ากับการอุดกั้น และต่อม 55 mL เกินเกณฑ์ต่อมโต · การรักษาที่ดีที่สุดคือ <b>combination ของ α-blocker กับ 5-ARI</b> ตาม MTOPS และ CombAT ที่พบว่าดีกว่ายาเดี่ยวทั้งในอาการและการลดโรคก้าวหน้า · PSA 3.8 ในต่อม 55 mL ให้ PSA density ราว 0.07 ต่ำ และ DRE เรียบนุ่ม จึงไม่จำเป็นต้องเจาะก่อนรักษา แต่ควรวัดไว้เป็นค่าพื้นฐานก่อนเริ่ม 5-ARI · สไลด์หน้า 61 <b>\"Moderate symptom and large prostate volume\"</b>",
+  "wrong": {
+   "A": "การเฝ้าดูไม่เหมาะเมื่ออาการปานกลางรบกวน QoL 4 และ Qmax ต่ำ · จะถูกถ้าเป็นชายแบบ Case 1 ของบทที่ IPSS 7 QoL 1 อาการไม่รบกวน และไม่มีภาวะแทรกซ้อน",
+   "B": "tamsulosin เดี่ยวบรรเทาอาการได้ แต่ไม่ลด AUR และการผ่าตัดในต่อมโต · จะถูกถ้าเป็นชายแบบ Case 4 ของบทที่อาการปานกลางแต่ต่อมเล็ก 30 mL ซึ่ง α-blocker เดี่ยวเหมาะกว่า",
+   "D": "antimuscarinic เดี่ยวไม่แก้การอุดกั้นและเสี่ยงปัสสาวะคั่งเมื่อ Qmax ต่ำ · จะถูกถ้าเป็นชายที่อาการเด่นเป็น urgency และ frequency PVR ต่ำ และไม่มีหลักฐานการอุดกั้นชัด",
+   "E": "การเจาะไม่จำเป็นเมื่อ DRE เรียบนุ่ม และ PSA density ราว 0.07 ต่ำ · จะถูกถ้าเป็นชายที่ DRE คลำได้ก้อนแข็ง หรือ PSA สูงเมื่อตรวจซ้ำและ MRI พบรอยโรค PI-RADS 4–5"
+  },
+  "trap": "ชายมีอาการเด่นจึงคิดว่า α-blocker เดี่ยวพอ · Case 3 มี<b>อาการปานกลาง + ต่อมโต 55 mL</b> ซึ่งเป็นข้อบ่งชี้ของ <b>combination</b> ที่ลดทั้งอาการและโรคก้าวหน้า",
+  "summary": [
+   "Case 3: ชาย 68 ปี IPSS 18 QoL 4 Qmax 8 ต่อม 55 mL PSA 3.8 → moderate symptom large prostate",
+   "IPSS 18 = moderate · QoL 4 = ค่อนข้างไม่พอใจ · Qmax 8 ต่ำเข้ากับการอุดกั้น",
+   "อาการปานกลางถึงรุนแรง + ต่อมโต → combination ของ α-blocker กับ 5-ARI ตาม MTOPS และ CombAT",
+   "Treatment ในสไลด์หน้า 62: alpha-blocker · 5 ARI · combination therapy · surgery",
+   "PSA 3.8 ในต่อม 55 mL ให้ PSA density ราว 0.07 ต่ำ ร่วมกับ DRE เรียบนุ่ม จึงไม่ต้องเจาะ",
+   "ควรวัด PSA พื้นฐานก่อนเริ่ม 5-ARI เพราะยาจะลด PSA ลงราวครึ่ง หลังใช้ 6–12 เดือน",
+   "ถ้ายาไม่ได้ผลหรือเกิดภาวะแทรกซ้อน → พิจารณาผ่าตัดตามขนาดต่อม เช่น TURP หรือ HoLEP"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ C ความมั่นใจสูง — สไลด์หน้า 61 สรุป moderate symptom and large prostate volume และ EAU 2026 กับ AUA 2026 ให้ combination ในกลุ่มนี้ · ไม่มีจุดขัด guideline สไลด์หน้าถัดไปก็ใส่ combination therapy ไว้ในตัวเลือก",
+  "mnemonic": "<b>'อาการปานกลาง + ต่อมใหญ่ = ยาคู่ (α + 5-ARI)'</b>",
+  "guide": "EAU Guidelines on the Management of Non-neurogenic Male Lower Urinary Tract Symptoms (LUTS), incl. Benign Prostatic Obstruction — 2026 edition (European Association of Urology); AUA Guideline: Management of Lower Urinary Tract Symptoms Attributed to Benign Prostatic Hyperplasia — 2026 Amendment, Parts I–III (American Urological Association, May 2026); McConnell JD, et al. MTOPS: The long-term effect of doxazosin, finasteride, and combination therapy on the clinical progression of BPH (N Engl J Med 2003;349:2387–2398); Roehrborn CG, et al. CombAT 4-year results: dutasteride + tamsulosin vs monotherapy (Eur Urol 2010;57:123–131)",
+  "variants": [
+   "ชาย IPSS 18 ต่อม 30 mL PSA 1.4 → α-blocker เดี่ยว เพราะต่อมเล็ก เหมือน Case 4 ของบท",
+   "ชาย IPSS 7 ต่อม 62 mL QoL 2 → watchful waiting และติดตามใกล้ชิด เหมือน Case 2 ของบท",
+   "ชาย IPSS 25 ต่อม 80 mL ได้ยาคู่ 1 ปียังรบกวนมาก → พิจารณาผ่าตัด เช่น HoLEP หรือ TURP",
+   "ชายได้ยาคู่ถามว่าทำไมต้องกินสองยา → α-blocker บรรเทาเร็ว และ 5-ARI ลด AUR กับการผ่าตัด"
+  ]
+ },
+ "107": {
+  "stem": "A 68-year-old man with LUTS voids 250 mL with Qmax 8 mL/s. How is this best interpreted?",
+  "opts": [
+   "Normal flow for his age",
+   "Proof of detrusor underactivity",
+   "Flow too high to assess",
+   "Invalid test because the voided volume is too low",
+   "Reduced flow suggesting obstruction"
+  ],
+  "ans": 4,
+  "notes": "สไลด์หน้า 61 — ตัวพิมพ์: <b>Case 3</b> • Male 68 year • LUTS, IPSS = 18, QOL = 4 • DRE = smooth surface, soft • PSA = 3.8, UA = negative • Uroflow, Qmax = 8 ml/s • TRUS = Prostate volume 55ml. ⬇ <b>Moderate symptom and large prostate volume</b><br>รูปในสไลด์หน้า 61: ไม่มีรูป<br>ลายมือ/ไฮไลต์หน้า 61: ไม่มีลายมือ/ไฮไลต์<br>สไลด์หน้า 62 — ตัวพิมพ์: <b>Treatment</b> • Alpha-blocker : การอุดกั้นแบบเคลื่อนที่ • 5 ARI : การอุดกั้นแบบคงที่ • Combination therapy • Surgery<br>รูปในสไลด์หน้า 62: ไม่มีรูป<br>ลายมือ/ไฮไลต์หน้า 62: ไม่มีลายมือ/ไฮไลต์<br>สัญลักษณ์คณะ: ไม่มีสัญลักษณ์ที่พิมพ์มากับสไลด์ (ดาว/สามเหลี่ยม/วงกลม) และไม่มีกากบาท → ถือเป็นหน้าสำคัญทุกหน้า · ไฮไลต์ชมพู/ม่วง กรอบ/ขีดเส้นใต้ และลายมือครีม/ขาว/น้ำเงินเป็นของผู้จด (jodx78)",
+  "kimg": [
+   "l331_p61",
+   "l331_p62"
+  ],
+  "src": "L33.1 BPH Management · สไลด์หน้า 61, 62 · ไม่มีสัญลักษณ์คณะ · ตัวพิมพ์ · ไม่มีลายมือ",
+  "tags": [
+   "Uro"
+  ],
+  "interp": "ชายอายุ 68 ปีมี LUTS ปัสสาวะได้ 250 mL Qmax 8 mL/s ถามว่าแปลผลอย่างไร · ต้องรู้ว่าปริมาตรพอให้แปลผล และ Qmax ต่ำกว่า 10 ชวนนึกถึงการอุดกั้น แต่ยังไม่พิสูจน์",
+  "why": "สไลด์ <b>Case 3</b> ให้ <b>Uroflow, Qmax = 8 ml/s</b> ร่วมกับต่อม 55 mL และอาการปานกลาง และหน้าถัดไปให้ตัวเลือกการรักษา α-blocker, 5-ARI, combination และ surgery · การแปลผล uroflow ต้องดูปริมาตรก่อน ปริมาตร 250 mL เกินขั้นต่ำราว 150 mL ที่ EAU 2026 กำหนด จึงแปลผลได้ · ค่า <b>Qmax ต่ำกว่าราว 10 mL/s</b> ในชายที่มี LUTS ถือว่า<b>การไหลลดลง ชวนนึกถึงการอุดกั้น</b> และสัมพันธ์กับโอกาสที่ผ่าตัดแล้วได้ผลดีกว่า ส่วน 10–15 mL/s เป็นช่วงก้ำกึ่ง และมากกว่า 15 mL/s ถือว่าปกติ · อย่างไรก็ตาม Qmax ต่ำแยกการอุดกั้นจากกระเพาะบีบตัวอ่อนไม่ได้ ถ้าจะผ่าตัดในรายที่ไม่ชัดต้องทำ pressure-flow study · ใน Case 3 Qmax 8 สนับสนุนให้รักษาจริงจัง เช่น combination therapy · สไลด์หน้า 61 <b>\"Uroflow, Qmax = 8 ml/s\"</b>",
+  "wrong": {
+   "A": "Qmax 8 mL/s ต่ำกว่าค่าปกติในชายแม้จะคำนึงถึงอายุ · จะถูกถ้าเป็นชายที่ปัสสาวะได้ราว 250 mL แล้ว Qmax มากกว่าราว 15 mL/s ซึ่งถือว่าอัตราการไหลอยู่ในเกณฑ์ปกติ",
+   "B": "Qmax ต่ำไม่ได้พิสูจน์ว่ากระเพาะอ่อนแรง เพราะการอุดกั้นก็ให้ค่าต่ำได้ · จะถูกถ้าเป็นชายที่ทำ pressure-flow study แล้วพบความดัน detrusor ต่ำร่วมกับการไหลต่ำ",
+   "C": "8 mL/s ไม่ใช่ค่าที่สูงเกินไป แต่ต่ำกว่าปกติ · ไม่มีสถานการณ์ใดที่ Qmax 8 mL/s ถือว่าสูงเกินจะแปลผล เพราะค่าที่สูงผิดปกติคือกราฟพุ่งมากในกระเพาะไวเกิน",
+   "D": "250 mL เกินปริมาตรขั้นต่ำราว 150 mL จึงแปลผลได้ · จะถูกถ้าเป็นชายที่ปัสสาวะได้น้อยกว่าราว 150 mL ซึ่งทำให้ Qmax ต่ำลวงและต้องทำซ้ำ"
+  },
+  "trap": "จำได้ว่า uroflow แยกอุดกั้นจากกระเพาะอ่อนไม่ได้จึงเลือกว่าพิสูจน์กระเพาะอ่อน · คำถามคือการแปลผลเบื้องต้น <b>ปริมาตรพอ + Qmax ต่ำกว่า 10 = การไหลลด ชวนนึกถึงการอุดกั้น</b>",
+  "summary": [
+   "Case 3: Qmax 8 mL/s ร่วมกับต่อม 55 mL และอาการปานกลาง สนับสนุนให้รักษาจริงจัง",
+   "ต้องดูปริมาตรก่อน: ปัสสาวะอย่างน้อยราว 150 mL จึงแปลผล Qmax ได้ตาม EAU 2026",
+   "Qmax ต่ำกว่าราว 10 mL/s = การไหลลดลง ชวนนึกถึงการอุดกั้น ที่ทางออกกระเพาะปัสสาวะ",
+   "Qmax 10–15 mL/s ก้ำกึ่ง · มากกว่า 15 mL/s ถือว่าปกติในชาย เมื่อปัสสาวะได้ปริมาตรพอ",
+   "Qmax ต่ำแยกการอุดกั้นจากกระเพาะบีบตัวอ่อนไม่ได้ ต้องใช้ pressure-flow ถ้าจะผ่าตัดรายไม่ชัด",
+   "Qmax ต่ำสัมพันธ์กับโอกาสที่ผ่าตัดแล้วอาการดีขึ้นมากกว่า Qmax ที่ปกติ",
+   "MTOPS พบ Qmax ต่ำกว่าราว 10.6 mL/s เป็นปัจจัยเสี่ยงของโรคก้าวหน้า"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ E ความมั่นใจสูง — สไลด์หน้า 61 ให้ Qmax 8 mL/s ใน Case 3 ซึ่งตามเกณฑ์ใน EAU 2026 คือการไหลลดลงที่ชวนนึกถึงการอุดกั้น เมื่อปริมาตรพอ · ไม่มีจุดขัด guideline",
+  "mnemonic": "<b>'Qmax: > 15 ปกติ · 10–15 ก้ำกึ่ง · < 10 น่าจะอุดกั้น (ต้อง ≥ 150 mL)'</b>",
+  "guide": "EAU Guidelines on the Management of Non-neurogenic Male Lower Urinary Tract Symptoms (LUTS), incl. Benign Prostatic Obstruction — 2026 edition (European Association of Urology); Campbell-Walsh-Wein Urology 12th ed. (2021) — Benign Prostatic Hyperplasia and LUTS; Smith & Tanagho's General Urology 19th ed. (2020)",
+  "variants": [
+   "ชายปัสสาวะได้ 100 mL Qmax 7 ถามว่าแปลผลได้ไหม → ไม่ได้ ปริมาตรน้อยเกิน ต้องทำซ้ำ",
+   "ชายปัสสาวะได้ 300 mL Qmax 13 ถามว่าเป็นอย่างไร → อยู่ในช่วงก้ำกึ่ง ต้องดูประกอบกับอาการ",
+   "ชาย Qmax 7 จะผ่าตัด เบาหวานนาน PVR 350 mL → ทำ pressure-flow ก่อน เพื่อแยกกระเพาะอ่อนแรง",
+   "ชายถามว่า Qmax ต่ำสัมพันธ์กับผลผ่าตัดอย่างไร → มักได้ผลดีกว่าชายที่ Qmax ปกติ"
+  ]
+ },
+ "108": {
+  "stem": "A 68-year-old man with IPSS 18 and a 55 mL prostate is offered finasteride alone. What is the main drawback?",
+  "opts": [
+   "It will worsen urinary flow",
+   "It is contraindicated above 40 mL",
+   "It causes rapid hypotension",
+   "It increases AUR risk",
+   "Symptom relief takes months"
+  ],
+  "ans": 4,
+  "notes": "สไลด์หน้า 61 — ตัวพิมพ์: <b>Case 3</b> • Male 68 year • LUTS, IPSS = 18, QOL = 4 • DRE = smooth surface, soft • PSA = 3.8, UA = negative • Uroflow, Qmax = 8 ml/s • TRUS = Prostate volume 55ml. ⬇ <b>Moderate symptom and large prostate volume</b><br>รูปในสไลด์หน้า 61: ไม่มีรูป<br>ลายมือ/ไฮไลต์หน้า 61: ไม่มีลายมือ/ไฮไลต์<br>สไลด์หน้า 62 — ตัวพิมพ์: <b>Treatment</b> • Alpha-blocker : การอุดกั้นแบบเคลื่อนที่ • 5 ARI : การอุดกั้นแบบคงที่ • Combination therapy • Surgery<br>รูปในสไลด์หน้า 62: ไม่มีรูป<br>ลายมือ/ไฮไลต์หน้า 62: ไม่มีลายมือ/ไฮไลต์<br>สไลด์หน้า 63 — ตัวพิมพ์: <b>การอุดกั้นแบบคงที่</b> • เกิดจากเนื้อต่อมลูกหมากที่โตขึ้นและมากดเบียดท่อปัสสาวะส่วนต้น • ได้รับอิทธิพลจากฮอร์โมนเพศชาย (เทสโทสเตอร์โรน) · ลูกศรเขียว \"เทสโทสเตอร์โรน\"<br>รูปในสไลด์หน้า 63: แผนภาพกระเพาะปัสสาวะ + ต่อมลูกหมาก 2 กลีบบีบท่อปัสสาวะ (ซ้ำหน้า 13 ในส่วน Case 3)<br>ลายมือ/ไฮไลต์หน้า 63: ไม่มีลายมือ/ไฮไลต์<br>สัญลักษณ์คณะ: ไม่มีสัญลักษณ์ที่พิมพ์มากับสไลด์ (ดาว/สามเหลี่ยม/วงกลม) และไม่มีกากบาท → ถือเป็นหน้าสำคัญทุกหน้า · ไฮไลต์ชมพู/ม่วง กรอบ/ขีดเส้นใต้ และลายมือครีม/ขาว/น้ำเงินเป็นของผู้จด (jodx78)",
+  "kimg": [
+   "l331_p61",
+   "l331_p62",
+   "l331_p63"
+  ],
+  "src": "L33.1 BPH Management · สไลด์หน้า 61, 62, 63 · ไม่มีสัญลักษณ์คณะ · ตัวพิมพ์ + รูป · ไม่มีลายมือ",
+  "tags": [
+   "Uro"
+  ],
+  "interp": "ชายอายุ 68 ปี IPSS 18 ต่อม 55 mL ได้รับข้อเสนอให้ finasteride เดี่ยว ถามข้อเสียหลัก · ต้องรู้ว่า 5-ARI เดี่ยวแก้ส่วนแบบคงที่ได้ช้าหลายเดือน จึงไม่บรรเทาอาการปานกลางได้เร็ว",
+  "why": "สไลด์ Treatment ของ Case 3 แยกยาตามกลไกไว้ว่า <b>Alpha-blocker : การอุดกั้นแบบเคลื่อนที่</b> · <b>5 ARI : การอุดกั้นแบบคงที่</b> · <b>Combination therapy</b> · <b>Surgery</b> และสไลด์ถัดไปทวนว่าแบบคงที่<b>เกิดจากเนื้อต่อมลูกหมากที่โตขึ้นและมากดเบียดท่อปัสสาวะส่วนต้น</b> · finasteride ลดขนาดต่อมโดยลด DHT จึงแก้เฉพาะส่วนแบบคงที่ และต้องใช้ราว 3–6 เดือนกว่าอาการจะดีขึ้น ชายที่มีอาการปานกลางและ QoL 4 จะต้องทนอาการนานหลายเดือน และส่วนแบบเคลื่อนที่ไม่ได้รับการแก้ · combination จึงดีกว่า เพราะ α-blocker ให้ผลภายในไม่กี่วัน ส่วน 5-ARI ลดโรคก้าวหน้าระยะยาว · finasteride ไม่ได้ทำให้การไหลแย่ลงหรือเพิ่ม AUR กลับลดความเสี่ยง AUR และไม่มีข้อห้ามในต่อมใหญ่ · สไลด์หน้า 62 <b>\"5 ARI : การอุดกั้นแบบคงที่\"</b> <b>\"Combination therapy\"</b>",
+  "wrong": {
+   "A": "finasteride ไม่ทำให้การไหลแย่ลง ในระยะยาว Qmax ดีขึ้นเล็กน้อยราว 1.7–2.2 mL/s · ไม่มีสถานการณ์ใดที่ 5-ARI ทำให้การไหลแย่ลงเป็นข้อเสียหลัก เพราะยาลดขนาดต่อมที่กดท่อ",
+   "B": "ต่อมใหญ่กว่า 40 mL เป็นกลุ่มที่ได้ประโยชน์จาก 5-ARI มากที่สุด ไม่ใช่ข้อห้าม · ไม่มีสถานการณ์ใดที่ต่อมโตเป็นข้อห้ามของ finasteride เพราะ EAU ใช้ต่อมมากกว่า 40 mL เป็นเกณฑ์ให้ยา",
+   "C": "ความดันต่ำเฉียบพลันเป็นผลข้างเคียงของ α-blocker ที่ไม่เลือกชนิด ไม่ใช่ 5-ARI · จะถูกถ้าเป็นชายที่เพิ่งเริ่ม doxazosin หรือ terazosin แล้วหน้ามืดเวลาลุกยืนหลังกินยาขนาดแรก",
+   "D": "finasteride ลดความเสี่ยง AUR ราว 57–68% ในการศึกษาระยะยาว ไม่ได้เพิ่ม · ไม่มีสถานการณ์ใดที่ 5-ARI เพิ่มความเสี่ยง AUR เพราะลดขนาดต่อมซึ่งเป็นเหตุหลักของปัสสาวะคั่ง"
+  },
+  "trap": "5-ARI ลดขนาดต่อมและลด AUR จึงดูครบในตัว · ข้อเสียหลักคือ<b>ช้า ต้องรอ 3–6 เดือน</b> และ<b>ไม่แก้ส่วนแบบเคลื่อนที่</b> ชายอาการปานกลางจึงควรได้ยาคู่",
+  "summary": [
+   "สไลด์ Treatment Case 3: α-blocker แก้แบบเคลื่อนที่ · 5-ARI แก้แบบคงที่ · combination · surgery",
+   "finasteride เดี่ยวแก้เฉพาะส่วนแบบคงที่ และต้องใช้ราว 3–6 เดือนกว่าอาการจะดีขึ้น",
+   "ชายอาการปานกลาง QoL 4 ต้องทนอาการหลายเดือนถ้าได้ 5-ARI เดี่ยว โดยไม่มี α-blocker",
+   "combination: α-blocker ให้ผลในไม่กี่วัน + 5-ARI ลดโรคก้าวหน้าระยะยาว",
+   "5-ARI ไม่ทำให้การไหลแย่ลง กลับเพิ่ม Qmax เล็กน้อยและลดความเสี่ยง AUR",
+   "ต่อมโตเกิน 40 mL เป็นกลุ่มที่ได้ประโยชน์จาก 5-ARI มากที่สุด ไม่ใช่ข้อห้าม",
+   "5-ARI เดี่ยวเหมาะกับชายต่อมโตที่ต้องการลดความเสี่ยงระยะยาวและอาการไม่เร่งด่วน"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ E ความมั่นใจสูง — สไลด์หน้า 62 แยกยาตามกลไก และสไลด์หน้า 63 ทวนว่าแบบคงที่มาจากเนื้อต่อมโต ตรงกับ EAU 2026 ที่ระบุว่า 5-ARI เห็นผลช้าและให้ combination ในอาการปานกลางถึงรุนแรงที่ต่อมโต · ไม่มีจุดขัด guideline",
+  "mnemonic": "<b>'5-ARI เดี่ยว = ถูกเป้า แต่ช้า (3–6 เดือน)'</b>",
+  "guide": "EAU Guidelines on the Management of Non-neurogenic Male Lower Urinary Tract Symptoms (LUTS), incl. Benign Prostatic Obstruction — 2026 edition (European Association of Urology); McConnell JD, et al. MTOPS: The long-term effect of doxazosin, finasteride, and combination therapy on the clinical progression of BPH (N Engl J Med 2003;349:2387–2398); McConnell JD, et al. PLESS: effect of finasteride on risk of AUR and surgery in men with BPH (N Engl J Med 1998;338:557–563)",
+  "variants": [
+   "ชายต่อม 55 mL อาการน้อยถึงปานกลาง ไม่อยากกินยาสองตัว → 5-ARI เดี่ยวได้ ถ้ารับได้ว่าเห็นผลช้า",
+   "ชายถามว่ายาใดแก้การอุดกั้นแบบเคลื่อนที่ → α-blocker ที่คลายกล้ามเนื้อเรียบผ่าน α1",
+   "ชายกิน finasteride ถามว่า Qmax จะดีขึ้นเท่าไร → ราว 1.7–2.2 mL/s ในระยะยาว ตามการศึกษา",
+   "ชายถามว่า finasteride ลดความเสี่ยงปัสสาวะคั่งไหม → ลดราว 57–68% ในการศึกษาระยะยาว"
+  ]
+ },
+ "109": {
+  "stem": "A 66-year-old man asks which long-term outcomes a 5-ARI reduces in BPH. Best answer?",
+  "opts": [
+   "Prostate cancer mortality",
+   "Erectile dysfunction",
+   "Retention and BPH surgery",
+   "Nocturnal polyuria",
+   "Blood pressure and heart rate in older men"
+  ],
+  "ans": 2,
+  "notes": "สไลด์หน้า 64 — ตัวพิมพ์: <b>การรักษา</b> · <b>5-Alpha Reductase Inhibitors. Dutasteride and Finasteride</b> • ยับยั้งการเปลี่ยนแปลงฮอร์โมน testosterone เป็น dihydrotestosterone • ทำให้การถ่ายปัสสาวะที่ผิดปกติดีขึ้น ลดขนาดต่อมลูกหมากและความเสี่ยงในการเกิดภาวะปัสสาวะไม่ออก (AUR) และการผ่าตัด (BPH-related surgery) • ใช้ระยะเวลานาน 3-6 เดือนถึงจะเริ่มเห็นผล<br>รูปในสไลด์หน้า 64: ไม่มีรูป<br>ลายมือ/ไฮไลต์หน้า 64: ไม่มีลายมือ/ไฮไลต์<br>สัญลักษณ์คณะ: ไม่มีสัญลักษณ์ที่พิมพ์มากับสไลด์ (ดาว/สามเหลี่ยม/วงกลม) และไม่มีกากบาท → ถือเป็นหน้าสำคัญทุกหน้า · ไฮไลต์ชมพู/ม่วง กรอบ/ขีดเส้นใต้ และลายมือครีม/ขาว/น้ำเงินเป็นของผู้จด (jodx78)",
+  "kimg": [
+   "l331_p64"
+  ],
+  "src": "L33.1 BPH Management · สไลด์หน้า 64 · ไม่มีสัญลักษณ์คณะ · ตัวพิมพ์ · ไม่มีลายมือ",
+  "tags": [
+   "Uro"
+  ],
+  "interp": "ชายอายุ 66 ปีถามว่า 5-ARI ลดผลลัพธ์ระยะยาวอะไรใน BPH · ต้องรู้จากสไลด์ว่า 5-ARI ลดขนาดต่อม ลดความเสี่ยงปัสสาวะคั่งเฉียบพลัน (AUR) และการผ่าตัดที่เกี่ยวกับ BPH",
+  "why": "สไลด์ <b>5-Alpha Reductase Inhibitors. Dutasteride and Finasteride</b> ระบุว่ายากลุ่มนี้<b>ยับยั้งการเปลี่ยนแปลงฮอร์โมน testosterone เป็น dihydrotestosterone</b> และ<b>ทำให้การถ่ายปัสสาวะที่ผิดปกติดีขึ้น ลดขนาดต่อมลูกหมากและความเสี่ยงในการเกิดภาวะปัสสาวะไม่ออก (AUR) และการผ่าตัด (BPH-related surgery)</b> · ตัวเลขจากการศึกษาในบท เช่น PLESS (finasteride 4 ปี) ลด AUR ราว 57% และการผ่าตัดราว 55% ส่วน MTOPS ลด AUR ราว 68% และการผ่าตัดราว 64% · ผลนี้เกิดเพราะ 5-ARI ลดขนาดต่อมซึ่งเป็นส่วนแบบคงที่ของการอุดกั้น และชัดเจนในชายต่อมโต · 5-ARI ไม่ได้ลดการตายจากมะเร็งต่อมลูกหมาก และไม่ได้ช่วยเรื่องเพศ กลับทำให้ความต้องการทางเพศลดและ ED ได้ · สไลด์หน้า 64 <b>\"ลดขนาดต่อมลูกหมากและความเสี่ยงในการเกิดภาวะปัสสาวะไม่ออก (AUR) และการผ่าตัด (BPH-related surgery)\"</b>",
+  "wrong": {
+   "A": "5-ARI ลดการตรวจพบมะเร็งเกรดต่ำ แต่ไม่ลดการตายจากมะเร็งต่อมลูกหมาก และไม่ได้รับรองให้ใช้ป้องกันมะเร็ง · ไม่มีสถานการณ์ใดที่การลดการตายจากมะเร็งเป็นประโยชน์ที่พิสูจน์แล้วของ 5-ARI ใน BPH",
+   "B": "5-ARI ไม่ได้ลด ED กลับทำให้ความต้องการทางเพศลดและ ED ได้ · ไม่มีสถานการณ์ใดที่การลด ED เป็นประโยชน์ระยะยาวของ 5-ARI เพราะผลข้างเคียงทางเพศเป็นข้อเสียของยากลุ่มนี้",
+   "D": "nocturnal polyuria เกิดจากการสร้างปัสสาวะกลางคืนมาก ซึ่ง 5-ARI ไม่ได้แก้ · จะถูกถ้าเป็นชายที่ถามยาที่ลดการสร้างปัสสาวะกลางคืน ซึ่งคือ desmopressin ในรายที่ยืนยันแล้ว",
+   "E": "5-ARI ไม่มีผลต่อความดันและอัตราการเต้นหัวใจ · ไม่มีสถานการณ์ใดที่การลดความดันเป็นผลระยะยาวของ 5-ARI เพราะยาไม่ได้ออกฤทธิ์ที่ระบบหลอดเลือด ต่างจาก α-blocker"
+  },
+  "trap": "5-ARI เคยถูกศึกษาเรื่องมะเร็งจึงคิดว่าลดการตายจากมะเร็ง · ประโยชน์ระยะยาวที่พิสูจน์แล้วใน BPH คือ<b>ลด AUR และการผ่าตัด</b>ตามสไลด์",
+  "summary": [
+   "สไลด์: 5-ARI ลดขนาดต่อม ลดความเสี่ยง AUR และ BPH-related surgery ในระยะยาว",
+   "PLESS (finasteride 4 ปี): ลด AUR ราว 57% และการผ่าตัดราว 55% ในชายต่อมโต",
+   "MTOPS: finasteride ลด AUR ราว 68% และการผ่าตัดราว 64% เทียบยาหลอก",
+   "ผลเกิดเพราะลดขนาดต่อม ซึ่งเป็นส่วนแบบคงที่ จึงชัดเจนในชายต่อมโต มากกว่าต่อมเล็ก",
+   "5-ARI ไม่ลดการตายจากมะเร็งต่อมลูกหมาก และไม่ได้รับรองให้ใช้ป้องกันมะเร็ง",
+   "5-ARI มีผลข้างเคียงทางเพศ: ความต้องการลด ED และน้ำอสุจิลดลง ซึ่งต้องแจ้งก่อนเริ่มยา",
+   "α-blocker ไม่ลด AUR และการผ่าตัดระยะยาว จึงเป็นความต่างสำคัญจาก 5-ARI"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ C ความมั่นใจสูง — สไลด์หน้า 64 ระบุชัดว่า 5-ARI ลดความเสี่ยง AUR และการผ่าตัด ตรงกับ EAU 2026 และ AUA 2026 ซึ่งให้ 5-ARI ในชายต่อมโต · ไม่มีจุดขัด guideline ในข้อนี้",
+  "mnemonic": "<b>'5-ARI = ลด 3 อย่าง: ขนาด · AUR · การผ่าตัด'</b>",
+  "guide": "EAU Guidelines on the Management of Non-neurogenic Male Lower Urinary Tract Symptoms (LUTS), incl. Benign Prostatic Obstruction — 2026 edition (European Association of Urology); McConnell JD, et al. PLESS: effect of finasteride on risk of AUR and surgery in men with BPH (N Engl J Med 1998;338:557–563); McConnell JD, et al. MTOPS: The long-term effect of doxazosin, finasteride, and combination therapy on the clinical progression of BPH (N Engl J Med 2003;349:2387–2398)",
+  "variants": [
+   "ชายถามว่า 5-ARI ลดความเสี่ยงการตายจากมะเร็งต่อมลูกหมากไหม → ไม่ลด และไม่ได้ใช้ป้องกันมะเร็ง",
+   "ชายถามว่าการศึกษา PLESS พบอะไร → finasteride 4 ปีลด AUR ราว 57% และการผ่าตัดราว 55%",
+   "ชายต่อม 25 mL ถามว่า 5-ARI จะลด AUR มากไหม → ได้ประโยชน์น้อย เพราะต่อมไม่โต",
+   "ชาย BPH เลือดออกซ้ำหลังตัดสาเหตุอื่นแล้ว ถามว่า 5-ARI ช่วยไหม → ช่วยลดเลือดออกจากหลอดเลือดใหม่ในต่อม"
+  ]
+ },
+ "110": {
+  "stem": "A 64-year-old man starts dutasteride. When does clinical benefit usually begin to appear?",
+  "opts": [
+   "Within 24 hours",
+   "Within one week",
+   "Only after two years of continuous use",
+   "After ten days",
+   "After three to six months"
+  ],
+  "ans": 4,
+  "notes": "สไลด์หน้า 64 — ตัวพิมพ์: <b>การรักษา</b> · <b>5-Alpha Reductase Inhibitors. Dutasteride and Finasteride</b> • ยับยั้งการเปลี่ยนแปลงฮอร์โมน testosterone เป็น dihydrotestosterone • ทำให้การถ่ายปัสสาวะที่ผิดปกติดีขึ้น ลดขนาดต่อมลูกหมากและความเสี่ยงในการเกิดภาวะปัสสาวะไม่ออก (AUR) และการผ่าตัด (BPH-related surgery) • ใช้ระยะเวลานาน 3-6 เดือนถึงจะเริ่มเห็นผล<br>รูปในสไลด์หน้า 64: ไม่มีรูป<br>ลายมือ/ไฮไลต์หน้า 64: ไม่มีลายมือ/ไฮไลต์<br>สัญลักษณ์คณะ: ไม่มีสัญลักษณ์ที่พิมพ์มากับสไลด์ (ดาว/สามเหลี่ยม/วงกลม) และไม่มีกากบาท → ถือเป็นหน้าสำคัญทุกหน้า · ไฮไลต์ชมพู/ม่วง กรอบ/ขีดเส้นใต้ และลายมือครีม/ขาว/น้ำเงินเป็นของผู้จด (jodx78)",
+  "kimg": [
+   "l331_p64"
+  ],
+  "src": "L33.1 BPH Management · สไลด์หน้า 64 · ไม่มีสัญลักษณ์คณะ · ตัวพิมพ์ · ไม่มีลายมือ",
+  "tags": [
+   "Uro"
+  ],
+  "interp": "ชายอายุ 64 ปีเริ่ม dutasteride ถามว่าประโยชน์ทางคลินิกเริ่มเห็นเมื่อไร · ต้องจำจากสไลด์ว่า 5-ARI ใช้ระยะเวลานาน 3–6 เดือนถึงจะเริ่มเห็นผล",
+  "why": "สไลด์เรื่อง 5-ARI ในส่วน Case 3 ระบุว่า <b>ใช้ระยะเวลานาน 3–6 เดือนถึงจะเริ่มเห็นผล</b> สอดคล้องกับสไลด์การรักษาด้วยยาก่อนหน้าที่ว่าต้องกินนานถึง 6 เดือนจึงจะเห็นผล · กลไกคือ dutasteride ลด DHT ในเลือดได้ภายในไม่กี่สัปดาห์ แต่เยื่อบุต่อมต้องใช้เวลาฝ่อจนต่อมเล็กลงพอที่จะลดการกดท่อ อาการจึงเริ่มดีขึ้นหลังหลายเดือน และดีขึ้นต่อเนื่องจนถึงราว 1–2 ปี · ในกราฟ CombAT ของบท คะแนน IPSS ของ dutasteride ดีขึ้นช้ากว่า tamsulosin ในช่วงแรก แล้วจึงแซงหลังราวเดือนที่ 15 · ผลที่ตามมาทางปฏิบัติ คือต้องบอกผู้ป่วยล่วงหน้าว่าอย่าหยุดยาเร็ว และถ้าต้องการบรรเทาเร็วให้ใช้ร่วมกับ α-blocker · α-blocker ต่างจากนี้คือเห็นผลภายใน 2–3 วัน · สไลด์หน้า 64 <b>\"ใช้ระยะเวลานาน 3-6 เดือนถึงจะเริ่มเห็นผล\"</b>",
+  "wrong": {
+   "A": "ภายใน 24 ชั่วโมงเร็วเกินไปสำหรับ 5-ARI ที่ต้องรอให้ต่อมฝ่อ · ไม่มีสถานการณ์ใดที่ dutasteride ให้ผลทางคลินิกภายในวันเดียว เพราะกลไกคือการลดขนาดต่อมซึ่งใช้เวลาหลายเดือน",
+   "B": "ภายในหนึ่งสัปดาห์เป็นช่วงที่ α-blocker เริ่มเห็นผล ไม่ใช่ 5-ARI · จะถูกถ้าเป็นชายที่เริ่ม tamsulosin หรือ alfuzosin ซึ่งเห็นผลภายใน 2–3 วันตามสไลด์",
+   "C": "5-ARI ไม่ต้องรอถึงสองปีจึงเริ่มเห็นผล แม้ผลจะดีขึ้นต่อเนื่องถึงช่วงนั้น · ไม่มีสถานการณ์ใดที่ dutasteride เริ่มเห็นผลเฉพาะหลังสองปี เพราะอาการเริ่มดีขึ้นตั้งแต่ราว 3–6 เดือน",
+   "D": "สิบวันยังเร็วเกินไปสำหรับการฝ่อของเยื่อบุต่อม · ไม่มีสถานการณ์ใดที่ 5-ARI เห็นผลทางคลินิกภายในสิบวัน เพราะ DHT ลดลงเร็วแต่ขนาดต่อมลดลงช้า"
+  },
+  "trap": "DHT ในเลือดลดลงภายในไม่กี่สัปดาห์จึงคิดว่าอาการดีขึ้นเร็ว · <b>อาการเริ่มดีขึ้นที่ 3–6 เดือน</b> เพราะต้องรอให้ต่อมเล็กลง",
+  "summary": [
+   "สไลด์ Case 3: 5-ARI ใช้ระยะเวลานาน 3–6 เดือนถึงจะเริ่มเห็นผล ทางคลินิก",
+   "สไลด์การรักษาด้วยยาก่อนหน้า: ต้องกินนานถึง 6 เดือนจึงจะเห็นผลชัด ต่อขนาดต่อม",
+   "DHT ลดลงในไม่กี่สัปดาห์ แต่เยื่อบุต่อมต้องใช้เวลาฝ่อจนต่อมเล็กลง หลายเดือน",
+   "ผลของ 5-ARI ดีขึ้นต่อเนื่องจนถึงราว 1–2 ปี ตามข้อมูลการศึกษาระยะยาว",
+   "CombAT: IPSS ของ dutasteride ดีขึ้นช้ากว่า tamsulosin แล้วแซงหลังราวเดือนที่ 15",
+   "ต้องบอกผู้ป่วยล่วงหน้าไม่ให้หยุดยาเร็ว ถ้าต้องการบรรเทาเร็วให้ใช้ร่วม α-blocker",
+   "α-blocker เห็นผลภายใน 2–3 วัน ต่างจาก 5-ARI ที่ต้องรอหลายเดือน กว่าจะเห็นผล"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ E ความมั่นใจสูง — สไลด์หน้า 64 ระบุ 3–6 เดือน ตรงกับ EAU 2026 ที่ระบุว่าผลทางคลินิกของ 5-ARI เห็นหลังใช้อย่างน้อย 6 เดือน · ไม่มีจุดขัด guideline",
+  "mnemonic": "<b>'5-ARI = 3–6 เดือน · α-blocker = 2–3 วัน'</b>",
+  "guide": "EAU Guidelines on the Management of Non-neurogenic Male Lower Urinary Tract Symptoms (LUTS), incl. Benign Prostatic Obstruction — 2026 edition (European Association of Urology); Roehrborn CG, et al. CombAT 2-year results (J Urol 2008;179:616–621)",
+  "variants": [
+   "ชายเริ่ม alfuzosin ถามว่าจะเห็นผลเมื่อไร → ภายใน 2–3 วัน เพราะคลายกล้ามเนื้อเรียบทันที",
+   "ชายกิน dutasteride 6 เดือนอาการดีขึ้นเล็กน้อย ถามว่าจะดีขึ้นอีกไหม → ดีขึ้นต่อเนื่องจนราว 1–2 ปี",
+   "ชายต่อมโตอาการปานกลาง ไม่อยากรอนานหลายเดือน → ใช้ α-blocker ร่วมกับ 5-ARI ตั้งแต่แรก",
+   "ชายถามว่าทำไม 5-ARI เห็นผลช้า → ต้องรอให้เยื่อบุต่อมฝ่อจนต่อมเล็กลงพอ จะลดการกดท่อ"
+  ]
+ }
+}

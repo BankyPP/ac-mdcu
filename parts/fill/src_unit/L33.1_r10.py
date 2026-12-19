@@ -261,5 +261,5 @@ guide=G_MTOPS+"; "+G_EAU,
 variants=["ชายถามว่าใน MTOPS ยาใดลดความเสี่ยงการผ่าตัดระยะยาว → finasteride และ combination ไม่ใช่ doxazosin",
 "ชายถามว่า MTOPS ติดตามผู้ป่วยนานเท่าไร → เฉลี่ยราว 4.5 ปี ตามแบบการศึกษา 48 เดือนขึ้นไป",
 "ชายถามว่าแขนใดใน MTOPS ลด clinical progression มากที่สุด → combination ราว 66% เทียบ placebo",
-"ชายกิน doxazosin อย่างเดียวถามว่าลดโอกาสปัสสาวะคั่งในอนาคตไหม → ไม่ลดความเสี่ยงรวม"])
+"ชายถามว่าใน MTOPS แขนใดมี AUR สะสมสูงที่สุดตามกราฟ → placebo ราว 2.9% ตามด้วย doxazosin"])
 save(Q,'parts/fill/l33.1_r10.json')
