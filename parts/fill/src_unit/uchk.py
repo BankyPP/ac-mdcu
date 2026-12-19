@@ -27,15 +27,15 @@ for f in sys.argv[2:]:
       if 'จะถูกถ้า' not in w and 'ไม่มีสถานการณ์ใด' not in w and 'ข้อความถูก' not in w:e(f'wrong {c} ไม่มี จะถูกถ้า/ไม่มีสถานการณ์ใด/ข้อความถูก')
       if len(T(w))<G['wrong']:e(f'wrong {c} สั้น {len(T(w))}<{G["wrong"]}')
     for im in q['kimg']:
-      p=im.split('_p')[1];lab='ชีทหน้า' if f'{l}s_' in im else 'สไลด์หน้า'
+      p=im.split('_p')[1];lab='ชีทหน้า' if f"{l.replace('.','')}s_" in im else 'สไลด์หน้า'
       if f'{lab} {p} ' not in q['notes']:e('notes ไม่มีหน้า '+im)
       if L=='L22' and im.startswith('l22_p') and p in('51','52','53'):e('หน้า 51–53 ❌ คณะ')
     if 'ลายมือ' not in q['notes'] or 'สัญลักษณ์คณะ' not in q['notes']:e('notes ไม่บอกลายมือ/สัญลักษณ์คณะ')
     if not q['why'].rstrip().endswith('</b>'):e('why ต้องจบด้วยคำบนสไลด์/ชีทตัวหนา')
     for p in re.findall(r'สไลด์หน้า (\d+)',q['why']+q['opinion']):
-      if f'{l}_p{p}' not in q['kimg']:e('why/opinion อ้างสไลด์หน้า '+p+' ที่ไม่อยู่ใน kimg')
+      if f"{l.replace('.','')}_p{p}" not in q['kimg']:e('why/opinion อ้างสไลด์หน้า '+p+' ที่ไม่อยู่ใน kimg')
     for p in re.findall(r'ชีท(?: อ\.\S+)?หน้า (\d+)',q['why']+q['opinion']):
-      if f'{l}s_p{p}' not in q['kimg']:e('why/opinion อ้างชีทหน้า '+p+' ที่ไม่อยู่ใน kimg')
+      if f"{l.replace('.','')}s_p{p}" not in q['kimg']:e('why/opinion อ้างชีทหน้า '+p+' ที่ไม่อยู่ใน kimg')
     if not(5<=len(q['summary'])<=7):e('summary ต้อง 5–7 bullet')
     if not(3<=len(q['variants'])<=4):e('variants ต้อง 3–4')
     for fl in ('interp','why','trap','opinion'):

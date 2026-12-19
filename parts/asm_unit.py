@@ -40,7 +40,7 @@ for n in range(1,N+1):
             assert f'{lab} {p} ' in q['notes'],(n,'notes ต้องยกครบทุกหน้าใน kimg',im)
         assert 'ลายมือ' in q['notes'] and 'สัญลักษณ์คณะ' in q['notes'],(n,'notes ต้องบอกลายมือ + สัญลักษณ์คณะ')
         assert q['why'].rstrip().endswith('</b>'),(n,'why ต้องจบด้วยคำบนสไลด์ตัวหนา')
-        for p in re.findall(r'สไลด์(?:หน้า)? ?(\d+)',q['why']+q['opinion']): assert f'{l}_p{p}' in q['kimg'],(n,'why/opinion อ้างสไลด์หน้าที่ไม่อยู่ใน kimg',p)
+        for p in re.findall(r'สไลด์(?:หน้า)? ?(\d+)',q['why']+q['opinion']): assert f"{l.replace('.','')}_p{p}" in q['kimg'],(n,'why/opinion อ้างสไลด์หน้าที่ไม่อยู่ใน kimg',p)
         for p in re.findall(r'ชีทหน้า (\d+)',q['why']+q['opinion']): assert f'{l}s_p{p}' in q['kimg'],(n,'why/opinion อ้างชีทหน้าที่ไม่อยู่ใน kimg',p)
         assert 5<=len(q['summary'])<=7 and 3<=len(q['variants'])<=4,(n,'S/V count')
     except AssertionError as e: err.append(e.args[0]); continue
