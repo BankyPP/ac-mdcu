@@ -2508,7 +2508,7 @@ W.IO={
 {
 "code": "L32",
 "kind": "L",
-"title": "PED · Common pediatric urologic problems",
+"title": "PED + URO · Common pediatric urologic problems",
 "src": "L32 Common pediatric urologic problems — พญ.ชนาธี บุณยรัตเวช (Urology) · L32_Ped_urology_78.pdf · 66 หน้า สไลด์ละหน้า (ไฮไลต์ม่วง + ลายมือน้ำเงิน + ดาว/วงแดงวาดมือ) · ฟิล์มไม่มีข้อมูลผู้ป่วย · ทำ Round I/O ครบทั้งไฟล์ 12 ธ.ค. 2026 (code term → มี Unit round)",
 "upd": "2026-12-12",
 "legend": "<span><span class=\"imp\">ตัวแดง</span> = ไฮไลต์ม่วงบนสไลด์</span><span><span class=\"hw\">ตัวเอียงม่วง</span> = ลายมือในไฟล์ (น้ำเงิน ไทย+อังกฤษ) · ★ = ดาววาดมือ (★ น้ำเงิน p21 · ★ แดง p42) · วงรีแดงวาดมือ p26</span><span>ไม่พบดาว/สามเหลี่ยม/วงกลมเขียวที่พิมพ์มากับสไลด์ และไม่มีกากบาท → ทุกหน้าถือเป็น \"สำคัญ\" · p3, p15, p20, p28, p38, p54 = หน้าคั่นหัวข้อ · p43 = p42 และ p63 = p58 (เผยทีละส่วน)</span><span><span class=\"chip e\">เสริม</span> = เพิ่มจาก guideline/ตำรา · <span class=\"chip g\">📖 อธิบาย</span> = สไลด์มีแค่หัวข้อ/รูป → อธิบายว่าคืออะไร ต้องรู้อะไรเพิ่ม</span><span><span class=\"chip x\">✏ แก้</span> = แก้ข้อมูลที่ผิด · <span class=\"chip d\">! ต่าง</span> = สไลด์/ลายมือต่างจาก guideline ล่าสุด (เขียนทั้งสองแบบ) · <span class=\"chip s\">ซ้ำ</span> = ตรงกัน · <span class=\"chip gl\">📘 Guideline</span> = เนื้อหาจาก guideline ฉบับล่าสุด (EAU Paediatric Urology 2026 · AAP UTI 2026 · AUA VUR 2017)</span><span><span class=\"cr\">p21</span> = หน้า PDF</span>",
