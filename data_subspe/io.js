@@ -12,7 +12,7 @@ W.IO={
 {
 "code": "L05",
 "kind": "L",
-"title": "Basic plastic surgery",
+"title": "PLASTIC · Basic plastic surgery",
 "src": "L05 Basic plastic surgery.pdf (41 หน้า: สไลด์ + ลายมือ, หน้า 39–41 ภาพถ่ายจอเรื่อง wound dressing) · Seree Iamphongsai, MD",
 "upd": "2026-10-31",
 "legend": "<span><span class=\"imp\">ตัวแดง</span> = ไฮไลต์/เน้นในไฟล์</span><span><span class=\"hw\">ตัวเอียงม่วง</span> = ลายมือในไฟล์</span><span><span class=\"chip x\">❌ nice to know</span> = กากบาทแดงของคณะ (p18 Skin grafting, p22 Flap) → ไม่ต้องรู้ในปี 4</span><span><span class=\"st\">★</span> = ดาวของนักศึกษา (p5) · ไม่มีสัญลักษณ์คณะอื่น</span><span><span class=\"chip e\">เสริม</span> = อธิบายเพิ่ม (นอกไฟล์)</span><span><span class=\"chip d\">! ต่าง</span> = สไลด์/ลายมือไม่ตรงกัน</span><span><span class=\"cr\">p13</span> = หน้า PDF</span>",
@@ -142,7 +142,7 @@ W.IO={
 {
 "code": "L22",
 "kind": "L",
-"title": "Skin and Subcutaneous Tissue",
+"title": "PLASTIC · Skin and Subcutaneous Tissue",
 "src": "L22 Skin and Subcutaneous Tissue — Poonpissamai Suwajo, MD (Plastic & Reconstructive Surgery, KCMH) · __L22_Skin_and_Subcutaneous_Tissue__jodx78_.pdf · 73 หน้า สไลด์ละหน้า (ไฮไลต์เหลือง/ม่วง + ลายมือปากกาน้ำเงิน/แดง/ชมพู · p11, p14, p68, p70–73 เป็นรูปถ่ายจอ) · รูปผู้ป่วยเบลอใบหน้าแล้ว · ทำ Round I/O ครบทั้งไฟล์ 23 พ.ย. 2026 · ➕ ชีท (เอกสารคำสอน อ.พรเทพ พึ่งรัศมี 20 หน้า) merge 23 พ.ย. 2026 — ท้ายทุกหน้าที่เกี่ยวข้อง + หน้าใหม่ L22-12 (skin trauma)",
 "upd": "2026-11-23",
 "legend": "<span><span class=\"imp\">ตัวแดง</span> = ไฮไลต์ในไฟล์ (เหลือง/ม่วง)</span><span><span class=\"hw\">ตัวเอียงม่วง</span> = ลายมือในไฟล์ (ส่วนใหญ่ปากกาน้ำเงิน · p8 \"m/c acquired\" สีชมพู · p69 กลไก NF สีแดง)</span><span><span class=\"chip x\">❌ คณะ</span> = × แดงข้างหัวข้อ Staging p51 → nice to know ไม่ออกโจทย์ · <span style=\"color:#C62828\">★</span> = ดาวแดงลายมือ (p17 hemangioma โตเร็วขวบปีแรก · p27 telangiectasia) · ไม่พบ ▲ / 🟢 ของคณะ</span><span><span class=\"chip e\">เสริม</span> = เพิ่มจาก guideline/ตำรา · <span class=\"chip g\">📖 อธิบาย</span> = สไลด์มีแค่หัวข้อ/รูป → อธิบายว่าคืออะไร ต้องรู้อะไรเพิ่ม</span><span><span class=\"chip x\">✏ แก้</span> = แก้ข้อมูลที่ผิด · <span class=\"chip x\">⚠ ตรวจ</span> = ไม่แน่ใจ/ต่างจากตำรา · <span class=\"chip d\">! ต่าง</span> = สไลด์ต่างจาก guideline ล่าสุด (เขียนทั้งสองแบบ) · <span class=\"chip s\">ซ้ำ</span> = ตรงกัน · <span class=\"chip gl\">📘 Guideline</span> = เนื้อหา guideline ท้ายกล่อง</span><span><span class=\"cr\">p45</span> = หน้า PDF</span><span><span class=\"cr\">ชีท p12</span> = หน้าในเอกสารคำสอน (ชีท) · ส่วน \"➕ เพิ่ม … จากชีท\" อยู่ท้ายหน้า</span>",
@@ -434,7 +434,7 @@ W.IO={
 {
 "code": "L23",
 "kind": "L",
-"title": "Burns",
+"title": "PLASTIC · Burns",
 "src": "L23 Burns (บาดแผลไฟไหม้ น้ำร้อนลวก) — __L23_Burns_jodx78.pdf · 95 หน้า สไลด์ละหน้า (ไฮไลต์เหลือง/ม่วง + ลายมือปากกาน้ำเงิน · p15–16, p28 เป็นรูปถ่ายจอสไลด์ที่ฉายในห้อง) · รูปผู้ป่วยเบลอใบหน้าแล้ว · ทำ Round I/O ครบทั้งไฟล์ 23 พ.ย. 2026 · ➕ ชีท (เอกสารประกอบการสอน อ.อภิชัย อังสพัทธ์ 39 หน้า) merge 23 พ.ย. 2026 — ท้ายทุกหน้า + หน้าใหม่ L23-13 (chemical · electrical · radiation)",
 "upd": "2026-11-23",
 "legend": "<span><span class=\"imp\">ตัวแดง</span> = ไฮไลต์ในไฟล์ (เหลือง/ม่วง)</span><span><span class=\"hw\">ตัวเอียงม่วง</span> = ลายมือในไฟล์ (ปากกาน้ำเงิน)</span><span>★ ดาวแดง / ▲ / 🟢 / ❌ ของคณะ: ไม่พบในบทนี้ → ทุกหน้าถือเป็น \"สำคัญ\" (ระหว่าง 🔴 กับ 🟡)</span><span><span class=\"chip e\">เสริม</span> = เพิ่มจาก guideline/ตำรา · <span class=\"chip g\">📖 อธิบาย</span> = สไลด์มีแค่หัวข้อ/รูป → อธิบายว่าคืออะไร ต้องรู้อะไรเพิ่ม</span><span><span class=\"chip x\">✏ แก้</span> = แก้ข้อมูลที่ผิด · <span class=\"chip d\">! ต่าง</span> = สไลด์ต่างจาก guideline ล่าสุด (เขียนทั้งสองแบบ) · <span class=\"chip s\">ซ้ำ</span> = ตรงกัน · <span class=\"chip gl\">📘 Guideline</span> = เนื้อหา guideline ท้ายกล่อง</span><span><span class=\"cr\">p21</span> = หน้า PDF</span><span><span class=\"cr\">ชีท p12</span> = หน้าในเอกสารประกอบการสอน (ชีท) · ส่วน \"➕ เพิ่ม … จากชีท\" อยู่ท้ายหน้า</span>",
@@ -739,7 +739,7 @@ W.IO={
 {
 "code": "L24",
 "kind": "L",
-"title": "Genitourinary tumors",
+"title": "URO · Genitourinary tumors",
 "src": "L24 Genitourinary tumors (อ.กมล ภาณุมาตรัศมี, Urology จุฬาฯ) — __L24_Genitourinary_tumor_78.pdf · 88 หน้า สไลด์ละหน้า (ไฮไลต์ม่วง + ลายมือปากกาน้ำเงิน/ชมพู ของรุ่น 78) · สารบัญมี Prostate แต่ไม่มีสไลด์ prostate (มีในชีท → L24-11) · ทำ Round I/O ครบทั้งไฟล์ 26 พ.ย. 2026 (code preterm) · ➕ ชีท (เอกสารคำสอน \"เนื้องอกของทางเดินปัสสาวะและระบบสืบพันธุ์ชาย\" 28 หน้า ไฟล์ปี 2541) merge 26 พ.ย. 2026 — ท้ายหน้า L24-1–9 + หน้าใหม่ L24-10 (Wilms) · L24-11 (Prostate: BPH + CA) · L24-12 (Urethral CA)",
 "upd": "2026-11-26",
 "legend": "<span><span class=\"imp\">ตัวแดง</span> = ไฮไลต์ในไฟล์ (ม่วง) / ตัวแดงบนสไลด์</span><span><span class=\"hw\">ตัวเอียงม่วง</span> = ลายมือในไฟล์ (ปากกาน้ำเงิน/ชมพู)</span><span>★ = ดาว/ดอกจันที่ผู้จดวาดเอง (p11 unroof, p54 pelvic irradiation) · สัญลักษณ์ของคณะ (★ ▲ 🟢 ❌): ไม่พบในบทนี้ → ทุกหน้าถือเป็น \"สำคัญ\" (ระหว่าง 🔴 กับ 🟡)</span><span><span class=\"chip e\">เสริม</span> = เพิ่มจาก guideline/ตำรา · <span class=\"chip g\">📖 อธิบาย</span> = สไลด์มีแค่หัวข้อ/รูป → อธิบายว่าคืออะไร ต้องรู้อะไรเพิ่ม</span><span><span class=\"chip x\">✏ แก้</span> = แก้ข้อมูลที่ผิด · <span class=\"chip d\">! ต่าง</span> = สไลด์ต่างจาก guideline ล่าสุด (เขียนทั้งสองแบบ) · <span class=\"chip s\">ซ้ำ</span> = ตรงกัน · <span class=\"chip gl\">📘 Guideline</span> = เนื้อหา guideline ท้ายกล่อง</span><span><span class=\"cr\">p21</span> = หน้า PDF</span><span><span class=\"cr\">ชีท p12</span> = หน้าในเอกสารคำสอน (ชีท 28 หน้า ปี 2541) · ส่วน \"➕ เพิ่ม … จากชีท\" อยู่ท้ายหน้า · L24-10/11/12 เป็นหน้าจากชีทล้วน (Wilms · Prostate · Urethral CA)</span>",
@@ -1057,7 +1057,7 @@ W.IO={
 {
 "code": "L25",
 "kind": "L",
-"title": "Gut obstruction (neonatal & pediatric)",
+"title": "PED · Gut obstruction (neonatal & pediatric)",
 "src": "L25 Gut Obstruction — __L25_Gut_Obstruction_jodx78.pdf · 74 หน้า (สไลด์ + ไฮไลต์เหลือง/ม่วง + ลายมือชมพู/น้ำเงิน · หน้า 31, 41–42, 45–54 เป็นรูปถ่ายจอที่ผู้จด 78 แทรก: ARM, Hirschsprung pull-through, colostomy, X-ray) · รูปผู้ป่วยเบลอใบหน้าแล้ว · ทำ Round I/O ครบทั้งไฟล์ 26 พ.ย. 2026 (code preterm)",
 "upd": "2026-11-26",
 "legend": "<span><span class=\"imp\">ตัวแดง</span> = ไฮไลต์ในไฟล์ (เหลือง/ม่วง) / ตัวแดงบนสไลด์ · <u>ขีดเส้นใต้</u> = ขีดเส้นใต้ในไฟล์</span><span><span class=\"hw\">ตัวเอียงม่วง</span> = ลายมือในไฟล์ (ชมพู/น้ำเงิน · รวมข้อความในรูปถ่ายจอที่ผู้จดเขียน)</span><span>★ = ดาวที่ผู้จดวาดเอง (VACTERL, upper/lower gut algorithm, IHPS pre-op) · สัญลักษณ์ของคณะ (★ ▲ 🟢 ❌): ไม่พบในบทนี้ → ทุกหน้าถือเป็น \"สำคัญ\" (ระหว่าง 🔴 กับ 🟡)</span><span><span class=\"chip e\">เสริม</span> = เพิ่มจาก guideline/ตำรา · <span class=\"chip g\">📖 อธิบาย</span> = สไลด์มีแค่หัวข้อ/รูป → อธิบายว่าคืออะไร ต้องรู้อะไรเพิ่ม</span><span><span class=\"chip x\">✏ แก้</span> = แก้ข้อมูลที่ผิด · <span class=\"chip d\">! ต่าง</span> = สไลด์ต่างจาก guideline/แหล่งอื่น (เขียนทั้งสองแบบ) · <span class=\"chip s\">ซ้ำ</span> = ตรงกัน · <span class=\"chip gl\">📘 Guideline</span> = เนื้อหา guideline ท้ายกล่อง</span><span><span class=\"cr\">p21</span> = หน้า PDF</span>",
@@ -1242,7 +1242,7 @@ W.IO={
 {
 "code": "L26",
 "kind": "L",
-"title": "Brain Tumors",
+"title": "NEURO · Brain Tumors",
 "src": "L26 Brain Tumors — นพ.รุ่งศักดิ์ ศิวานุวัฒน์ (Neurosurgery) · L26_Brain_Tumors_jodx78.pdf · 26 หน้า สไลด์ละหน้า (ไฮไลต์ชมพู + กรอบเหลือง + ลายมือเหลือง/ขาว/น้ำเงิน) · เบลอชื่อ/ข้อมูลผู้ป่วยบนฟิล์ม p8, p10, p15, p19, p25 · ทำ Round I/O ครบทั้งไฟล์ 11 ธ.ค. 2026 (code term → มี Unit round)",
 "upd": "2026-12-11",
 "legend": "<span><span class=\"imp\">ตัวแดง</span> = ไฮไลต์ชมพู/กรอบเหลืองบนสไลด์</span><span><span class=\"hw\">ตัวเอียงม่วง</span> = ลายมือในไฟล์ (เหลือง/ขาว ไทย+อังกฤษ · น้ำเงินบางหน้า)</span><span>ไม่พบดาว/สามเหลี่ยม/วงกลมเขียวของคณะ และไม่มีกากบาท → ทุกหน้าถือเป็น \"สำคัญ\" · p11 = ภาพถ่ายจอสไลด์ WHO 2021 ที่ฉายในห้อง · p26 = Thank you</span><span><span class=\"chip e\">เสริม</span> = เพิ่มจาก guideline/ตำรา · <span class=\"chip g\">📖 อธิบาย</span> = สไลด์มีแค่หัวข้อ/รูป → อธิบายว่าคืออะไร ต้องรู้อะไรเพิ่ม</span><span><span class=\"chip x\">✏ แก้</span> = แก้ข้อมูลที่ผิด · <span class=\"chip d\">! ต่าง</span> = สไลด์/ลายมือต่างจาก guideline ล่าสุด (เขียนทั้งสองแบบ) · <span class=\"chip s\">ซ้ำ</span> = ตรงกัน · <span class=\"chip gl\">📘 Guideline</span> = เนื้อหา guideline ท้ายกล่อง</span><span><span class=\"cr\">p21</span> = หน้า PDF</span>",
@@ -1455,7 +1455,7 @@ W.IO={
 {
 "code": "L27",
 "kind": "L",
-"title": "Cerebrovascular Disease",
+"title": "NEURO · Cerebrovascular Disease",
 "src": "L27 Cerebrovascular Disease (hemorrhagic stroke: ICH · SAH · IVH) — นพ.ปกฤษณ์ จิตตภิรมย์ศักดิ์ หน่วยประสาทศัลยศาสตร์ รพ.จุฬาลงกรณ์ · L27_Cerebrovascular_Disease_jodx78.pdf · 68 หน้า สไลด์ละหน้า (ไฮไลต์เหลือง/ม่วง/น้ำตาล + ลายมือปากกาน้ำเงิน + ดาวแดงวาดมือ) · เบลอแถบชื่อบนฟิล์ม p50, p52 · ทำ Round I/O ครบทั้งไฟล์ 10 ธ.ค. 2026 (code term → มี Unit round)",
 "upd": "2026-12-10",
 "legend": "<span><span class=\"imp\">ตัวแดง</span> = ไฮไลต์/ตัวแดงบนสไลด์ (เหลือง/ม่วง/น้ำตาล)</span><span><span class=\"hw\">ตัวเอียงม่วง</span> = ลายมือในไฟล์ (ปากกาน้ำเงิน ไทย+อังกฤษ)</span><span>★ = ดาวแดงวาดมือในไฟล์ (p6, p8, p16, p20, p28, p62) → ถือเป็นจุดเน้น · ❌ = กากบาทแดงหน้า p12 (ตาราง MRI signal ของ ICH) + ลายมือ \"(ไม่ท่อง)\" → ไม่ออก · ไม่พบดาว/สามเหลี่ยม/วงกลมเขียวที่พิมพ์มากับสไลด์ของคณะ → หน้าอื่นทุกหน้าถือเป็น \"สำคัญ\"</span><span><span class=\"chip e\">เสริม</span> = เพิ่มจาก guideline/ตำรา · <span class=\"chip g\">📖 อธิบาย</span> = สไลด์มีแค่หัวข้อ/รูป → อธิบายว่าคืออะไร ต้องรู้อะไรเพิ่ม</span><span><span class=\"chip x\">✏ แก้</span> = แก้ข้อมูลที่ผิด · <span class=\"chip d\">! ต่าง</span> = สไลด์/ลายมือต่างจาก guideline ล่าสุด (เขียนทั้งสองแบบ) · <span class=\"chip s\">ซ้ำ</span> = ตรงกัน · <span class=\"chip gl\">📘 Guideline</span> = เนื้อหา guideline ท้ายกล่อง</span><span><span class=\"cr\">p21</span> = หน้า PDF</span>",
@@ -1737,7 +1737,7 @@ W.IO={
 {
 "code": "L28",
 "kind": "L",
-"title": "Emergency in pediatric surgery",
+"title": "PED · Emergency in pediatric surgery",
 "src": "L28 Emergency in pediatric surgery — Chatdow Choungboonsri, MD (Pediatric surgery จุฬาฯ) · __L28_Emergency_in_pediatric_surgery___main.pdf (ไฟล์ main ปีนี้) · 33 หน้า สไลด์ละหน้า ไม่มีลายมือ/ไฮไลต์ · 3 ส่วน: abdominal wall defect · acute abdomen in children · acute scrotum · รูปผู้ป่วยเบลอใบหน้าแล้ว · ทำ Round I/O ครบทั้งไฟล์ 26 พ.ย. 2026 (code term → มี Unit round)",
 "upd": "2026-11-26",
 "legend": "<span>เนื้อหาปกติ / <b>ตัวหนา</b> = จากสไลด์ (ไฟล์ main ปีนี้ ไม่มีลายมือ/ไฮไลต์)</span><span><span class=\"imp\">ตัวแดง</span> = ตัวแดงบนสไลด์ (p29, p31)</span><span>สัญลักษณ์ของคณะ (★ ▲ 🟢 ❌): ไม่พบในบทนี้ → ทุกหน้าถือเป็น \"สำคัญ\" · วงกลมสีที่หัวสไลด์ (แดง = abdominal wall · ฟ้า = acute abdomen · ส้ม = acute scrotum) เป็นสีธีม ไม่ใช่สัญลักษณ์</span><span><span class=\"chip g\">📖 อธิบาย</span> = อธิบายเพิ่มจากตำรา (สไลด์มีแค่หัวข้อ/รูป)</span><span><span class=\"chip e\">เสริม</span> = เพิ่มจาก guideline · <span class=\"chip x\">⚠ ตรวจ</span> = สไลด์ขัดกันเอง/ต้องระวัง · <span class=\"chip d\">! ต่าง</span> = สไลด์ต่างจาก guideline ล่าสุด (เขียนทั้งสองแบบ) · <span class=\"chip s\">ซ้ำ</span> = ตรงกัน · <span class=\"chip gl\">📘 Guideline</span> = เนื้อหา guideline ท้ายกล่อง</span><span><span class=\"cr\">p18</span> = หน้า PDF</span>",
@@ -1894,7 +1894,7 @@ W.IO={
 {
 "code": "L29",
 "kind": "L",
-"title": "Common problems in Pediatric Surgery",
+"title": "PED · Common problems in Pediatric Surgery",
 "src": "L29 Common problems in Pediatric Surgery — Nimmita Srisan, MD (Pediatric Surgery Unit, Department of Surgery จุฬาฯ · 2025/2026) · 2 ไฟล์ของสไลด์ชุดเดียวกัน 42 สไลด์ เรียง 1:1: L29_PED_01_Common_Problems_in_PedSx_79.pdf (ไฟล์ 79 handout 4 สไลด์/หน้า · ลายมือหลายสี + ไฮไลต์ + ภาพ/ผังที่ผู้จดแปะ) และ L29_Common_Ped_Surg_78.pdf (ไฟล์ 78 · ไฮไลต์ม่วง + ลายมือน้ำเงิน · ดาวแดงคณะ p26) · 5 sections: hernias &amp; related · genitourinary · hepatobiliary · neck masses · oral · merge ทั้งสองไฟล์เสริมกัน (จุดไม่ตรงกันระบุไว้) · รูปผู้ป่วยเบลอแล้ว · ทำ Round I/O 7 ธ.ค. 2026 (code term → มี Unit round)",
 "upd": "2026-12-07",
 "legend": "<span>ข้อความที่ไม่มีป้าย = จากสไลด์ (<b>ตัวหนา</b> = หัวข้อ/ตัวหนาบนสไลด์) · ใช้ 2 ไฟล์ของสไลด์ชุดเดียวกัน merge เสริมกัน ไม่ยึดไฟล์ใดเป็นหลัก</span><span><span class=\"imp\">ตัวแดง</span> = ไฮไลต์ในไฟล์ใดไฟล์หนึ่ง (78 ม่วง · 79 ชมพู/ฟ้า/ม่วงอ่อน/เขียว)</span><span><span class=\"hw\">✍79 …</span> = ลายมือ 79 (ไฟล์ handout ของรุ่น 79 · หลายสี รวมภาพ/ผังที่ผู้จดแปะ) · <span class=\"hw\">✍78 …</span> = ลายมือ 78 (ปากกาน้ำเงิน) · [อ่านไม่ออก] = ลายมือส่วนที่อ่านไม่ได้</span><span><span class=\"chip x\">🔴 คณะ</span> = สัญลักษณ์คณะ ดาวแดงเล็กในไฟล์ 78 (p26 \"Prolonged jaundice\" ของ biliary atresia) = สำคัญมาก · ไม่พบ ▲ 🟢 ❌ · ★/✱/* = ดาวที่ผู้จดวาดเอง · สติกเกอร์การ์ตูนในไฟล์ 79 เป็นการตกแต่ง ไม่ใช่สัญลักษณ์</span><span><span class=\"chip g\">📖 อธิบาย</span> = อธิบายเพิ่มจากตำรา (สไลด์มีแค่หัวข้อ/รูป หรือปี 4 ควรรู้) · <span class=\"chip e\">เสริม</span> = เพิ่มจาก guideline/งานวิจัย</span><span><span class=\"chip x\">✏ แก้</span> = แก้ข้อมูล/คำที่ผิด · <span class=\"chip x\">⚠ ตรวจ</span> = ไฟล์/ลายมือขัดกันเอง หรือจดผิดที่ · <span class=\"chip d\">! ต่าง</span> = สไลด์/ลายมือต่างจาก guideline ล่าสุด หรือสองไฟล์ไม่ตรงกัน (เขียนทั้งสองแบบ) · <span class=\"chip s\">ซ้ำ</span> = ตรงกัน · <span class=\"chip gl\">📘 Guideline</span> = เนื้อหา guideline ท้ายกล่อง</span><span><span class=\"cr\">p26</span> = เลขสไลด์ (ไฟล์ 78 และ 79 เรียง 1:1)</span>",
@@ -2136,7 +2136,7 @@ W.IO={
 {
 "code": "L30",
 "kind": "L",
-"title": "Urolithiasis",
+"title": "URO · Urolithiasis",
 "src": "L30 Urolithiasis — ผศ.นพ.สุพจน์ รัชชานนท์ (Urology) · L30_Urolithiasis_jodx78.pdf · 45 หน้า สไลด์ละหน้า (ไฮไลต์เหลือง/ม่วง + ลายมือน้ำเงิน/เหลือง + ดาวแดงวาดมือ) · เบลอป้าย/ลายมือบนฟิล์ม p22, p24 · ทำ Round I/O ครบทั้งไฟล์ 12 ธ.ค. 2026 (code term → มี Unit round)",
 "upd": "2026-12-12",
 "legend": "<span><span class=\"imp\">ตัวแดง</span> = ไฮไลต์เหลือง/ม่วงบนสไลด์ (ทับกันเป็นสีน้ำตาลทอง)</span><span><span class=\"hw\">ตัวเอียงม่วง</span> = ลายมือในไฟล์ (น้ำเงิน ไทย+อังกฤษ · หน้าพื้นดำเป็นลายมือเหลือง) · ★ = ดาวแดงวาดมือ (p6, p33)</span><span>ไม่พบดาว/สามเหลี่ยม/วงกลมเขียวที่พิมพ์มากับสไลด์ และไม่มีกากบาท → ทุกหน้าถือเป็น \"สำคัญ\" · p36–p43 = ภาพหน้าจอสไลด์ที่ฉาย</span><span><span class=\"chip e\">เสริม</span> = เพิ่มจาก guideline/ตำรา · <span class=\"chip g\">📖 อธิบาย</span> = สไลด์มีแค่หัวข้อ/รูป → อธิบายว่าคืออะไร ต้องรู้อะไรเพิ่ม</span><span><span class=\"chip x\">✏ แก้</span> = แก้ข้อมูลที่ผิด · <span class=\"chip d\">! ต่าง</span> = สไลด์/ลายมือต่างจาก guideline ล่าสุด (เขียนทั้งสองแบบ) · <span class=\"chip s\">ซ้ำ</span> = ตรงกัน · <span class=\"chip gl\">📘 Guideline</span> = เนื้อหาจาก guideline ฉบับล่าสุด (EAU 2026 · AUA 2026)</span><span><span class=\"cr\">p21</span> = หน้า PDF</span>",
@@ -2324,7 +2324,7 @@ W.IO={
 {
 "code": "L31",
 "kind": "L",
-"title": "UTI + STD",
+"title": "URO · UTI + STD",
 "src": "L31 Urinary tract infection + STD — นพ.เพียว โพธิ์พันธ์ (Urology) · L31_UTI-STD_78.pdf · 59 หน้า สไลด์ละหน้า (ไฮไลต์น้ำตาลทอง/ม่วง/ชมพู + ลายมือน้ำเงิน + ดาวแดงวาดมือ) · ฟิล์มเป็นภาพจาก Wikipedia/MedPix/Radiopaedia ไม่มีข้อมูลผู้ป่วย · ทำ Round I/O ครบทั้งไฟล์ 12 ธ.ค. 2026 (code term → มี Unit round)",
 "upd": "2026-12-12",
 "legend": "<span><span class=\"imp\">ตัวแดง</span> = ไฮไลต์บนสไลด์ (น้ำตาลทอง · ม่วง · ชมพู/เทาบางหน้า)</span><span><span class=\"hw\">ตัวเอียงม่วง</span> = ลายมือในไฟล์ (น้ำเงิน ไทย+อังกฤษ) · ★ = ดาว/ดาวแดงวาดมือ (p26, p30, p43, p45)</span><span>ไม่พบดาว/สามเหลี่ยม/วงกลมเขียวที่พิมพ์มากับสไลด์ และไม่มีกากบาท → ทุกหน้าถือเป็น \"สำคัญ\" · p19, p25, p42 = หน้าคั่นหัวข้อ · p58–p59 = ภาพปิดท้าย (ไม่เกี่ยวเนื้อหา)</span><span><span class=\"chip e\">เสริม</span> = เพิ่มจาก guideline/ตำรา · <span class=\"chip g\">📖 อธิบาย</span> = สไลด์มีแค่หัวข้อ/รูป → อธิบายว่าคืออะไร ต้องรู้อะไรเพิ่ม</span><span><span class=\"chip x\">✏ แก้</span> = แก้ข้อมูลที่ผิด · <span class=\"chip d\">! ต่าง</span> = สไลด์/ลายมือต่างจาก guideline ล่าสุด (เขียนทั้งสองแบบ) · <span class=\"chip s\">ซ้ำ</span> = ตรงกัน · <span class=\"chip gl\">📘 Guideline</span> = เนื้อหาจาก guideline ฉบับล่าสุด (EAU 2026 · IDSA 2025 · CDC 2021)</span><span><span class=\"cr\">p21</span> = หน้า PDF</span>",
@@ -2508,7 +2508,7 @@ W.IO={
 {
 "code": "L32",
 "kind": "L",
-"title": "Common pediatric urologic problems",
+"title": "URO · Common pediatric urologic problems",
 "src": "L32 Common pediatric urologic problems — พญ.ชนาธี บุณยรัตเวช (Urology) · L32_Ped_urology_78.pdf · 66 หน้า สไลด์ละหน้า (ไฮไลต์ม่วง + ลายมือน้ำเงิน + ดาว/วงแดงวาดมือ) · ฟิล์มไม่มีข้อมูลผู้ป่วย · ทำ Round I/O ครบทั้งไฟล์ 12 ธ.ค. 2026 (code term → มี Unit round)",
 "upd": "2026-12-12",
 "legend": "<span><span class=\"imp\">ตัวแดง</span> = ไฮไลต์ม่วงบนสไลด์</span><span><span class=\"hw\">ตัวเอียงม่วง</span> = ลายมือในไฟล์ (น้ำเงิน ไทย+อังกฤษ) · ★ = ดาววาดมือ (★ น้ำเงิน p21 · ★ แดง p42) · วงรีแดงวาดมือ p26</span><span>ไม่พบดาว/สามเหลี่ยม/วงกลมเขียวที่พิมพ์มากับสไลด์ และไม่มีกากบาท → ทุกหน้าถือเป็น \"สำคัญ\" · p3, p15, p20, p28, p38, p54 = หน้าคั่นหัวข้อ · p43 = p42 และ p63 = p58 (เผยทีละส่วน)</span><span><span class=\"chip e\">เสริม</span> = เพิ่มจาก guideline/ตำรา · <span class=\"chip g\">📖 อธิบาย</span> = สไลด์มีแค่หัวข้อ/รูป → อธิบายว่าคืออะไร ต้องรู้อะไรเพิ่ม</span><span><span class=\"chip x\">✏ แก้</span> = แก้ข้อมูลที่ผิด · <span class=\"chip d\">! ต่าง</span> = สไลด์/ลายมือต่างจาก guideline ล่าสุด (เขียนทั้งสองแบบ) · <span class=\"chip s\">ซ้ำ</span> = ตรงกัน · <span class=\"chip gl\">📘 Guideline</span> = เนื้อหาจาก guideline ฉบับล่าสุด (EAU Paediatric Urology 2026 · AAP UTI 2026 · AUA VUR 2017)</span><span><span class=\"cr\">p21</span> = หน้า PDF</span>",
