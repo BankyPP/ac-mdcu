@@ -97,7 +97,7 @@ guide=G_NCCNR+"; "+G_ESMOR+"; "+G_ASCRSR,
 variants=["หญิง 57 ปีมะเร็งไส้ตรงห่าง anal verge 3 cm MRI ต้องดูเพิ่ม → ความสัมพันธ์กับหูรูดและ levator ani",
 "ชาย 64 ปีมะเร็งไส้ตรงห่าง 12 cm อยู่เหนือ peritoneal reflection ประเมินการแพร่กระจายไกลด้วย → CT ทรวงอกและช่องท้อง",
 "ชาย 70 ปีก้อนไส้ตรงเล็ก 1.5 cm เคลื่อนได้ ต้องการแยก T1 กับ T2 ก่อนตัดเฉพาะที่ → endorectal ultrasound ช่วยได้ดี",
-"หญิง 60 ปี MRI พบก้อนห่าง mesorectal fascia 4 mm ไม่มี EMVI → CRM ยังไม่ถูกคุกคาม เพราะเกิน 1 mm"])
+"หญิง 60 ปี MRI ก้อน rectum มีสัญญาณ T2 สูงมาก → mucinous tumor ซึ่งตอบสนองต่อรังสีน้อยกว่า"])
 
 mk(Q,4,[3],
 stem="A health officer reviews worldwide colorectal cancer data. Which region has among the highest age-standardized incidence?",
