@@ -145,7 +145,7 @@ opinion="เห็นด้วยกับคำตอบ A ความมั�
 mnemonic="<b>'ถุงของ mesorectum = mesorectal fascia'</b> — ข้างหลัง presacral · ข้างหน้า Denonvilliers",
 guide=G_HEALD+"; "+G_ASCRSR+"; "+G_TXT,
 variants=["ชาย 64 ปีระหว่าง TME เลาะด้านหลังส่วนล่างถึงแถบเนื้อเยื่อเหนียวยึด sacrum → rectosacral fascia ต้องตัดผ่าน",
-"หญิง 59 ปีชิ้นเนื้อ TME มีรอยฉีกของ fascia ด้านข้าง → บ่งเลาะผิดชั้น เสี่ยง CRM บวก",
+"หญิง 59 ปีชิ้นเนื้อ TME ผิวเรียบมันวาวรอบด้าน ไม่มีรอยฉีก → คุณภาพ TME สมบูรณ์ตามเกณฑ์ของพยาธิ",
 "ชาย 67 ปีเลาะ TME ด้านหน้าหลัง Denonvilliers fascia → ช่วยเก็บเส้นประสาทที่ไปอวัยวะเพศ",
 "หญิง 63 ปีเลือดออกมากจากด้านหลังระหว่าง TME → ทะลุ presacral fascia ถึงเส้นเลือดดำ presacral"])
 

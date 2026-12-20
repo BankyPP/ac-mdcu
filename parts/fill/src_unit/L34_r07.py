@@ -94,7 +94,7 @@ summary=["ขั้นตอนผ่าตัดมะเร็ง colon คื
 opinion="เห็นด้วยกับคำตอบ E ความมั่นใจสูง — สไลด์หน้า 29 ขีดเส้น CVL, CME และ en bloc resection if indicated และสไลด์หน้า 31 แสดงชิ้นเนื้อ mesocolon เรียบ ตรงกับ NCCN และ ASCRS ที่ให้ผ่าตัดเชิงมะเร็งตามแนวหลอดเลือด CME ยังไม่บังคับทุกราย แต่หลักการตรงกัน",
 mnemonic="<b>'ผูกราก · ห่อถุง · ติดอะไรเอาไปด้วย'</b> — CVL + CME + en bloc",
 guide=G_HOH+"; "+G_NCCNC+"; "+G_ASCRSC+"; "+G_TXT,
-variants=["หญิง 72 ปีมะเร็ง transverse colon ส่วนกลาง → transverse colectomy ผูก middle colic ที่ต้นทางพร้อม omentum",
+variants=["หญิง 72 ปีมะเร็ง transverse colon ผ่าตัดส่องกล้อง → การเลาะ middle colic ที่ต้นทางทำยากกว่าลำไส้ขวา",
 "ชาย 80 ปีมะเร็ง sigmoid อุดตันเฉียบพลัน ไม่พร้อมผ่าตัดทันที → ใส่ stent เป็นสะพานก่อนผ่าตัดตามแผน",
 "หญิง 66 ปีก้อน splenic flexure ติดหางตับอ่อน → ตัดหางตับอ่อนออกพร้อมลำไส้แบบ en bloc",
 "ชาย 61 ปีก้อน hepatic flexure ลุกลามหัวตับอ่อนและหลอดเลือดหลักจนตัดไม่ได้และอุดตัน → ileotransverse bypass"])
@@ -144,9 +144,9 @@ summary=["ก้อนที่ hepatic flexure ลามได้ทั้ง�
 opinion="เห็นด้วยกับคำตอบ D ความมั่นใจสูง — สไลด์หน้า 30 ไฮไลต์ EXTENDED RIGHT COLECTOMY และลายมือชี้ก้อนที่ hepatic flexure พร้อมหลอดเลือดสามเส้น ตรงกับแนวทาง ASCRS และ NCCN ที่ให้ผ่าตัดตามแนวหลอดเลือดของตำแหน่งก้อน ไม่มีจุดที่สไลด์ต่าง",
 mnemonic="<b>'โค้งตับ = ขวาแบบยืด'</b> — hepatic flexure → extended right",
 guide=G_ASCRSC+"; "+G_NCCNC+"; "+G_TXT,
-variants=["ชาย 70 ปีมะเร็ง cecum → right hemicolectomy ผูก ileocolic และ right colic ที่ต้นทาง",
+variants=["ชาย 70 ปีมะเร็ง splenic flexure → ตัดลำไส้ส่วนนั้นหรือ left hemicolectomy ผูก left colic ต้นทาง",
 "หญิง 66 ปีมะเร็ง splenic flexure → extended left หรือ segmental colectomy ผูก middle colic ซ้ายและ left colic",
-"ชาย 59 ปีมะเร็งกึ่งกลาง transverse colon → transverse colectomy หรือ extended right ผูก middle colic ที่ต้นทาง",
+"ชาย 59 ปีมะเร็ง hepatic flexure มีต่อมน้ำเหลืองโตตาม gastroepiploic → เลาะต่อมใต้กระเพาะออกร่วมด้วย",
 "หญิง 62 ปีหลัง extended right colectomy ถ่ายบ่อยขึ้นช่วงแรก → พบได้จากการเสีย ileocecal valve และลำไส้ใหญ่ส่วนหนึ่ง"])
 
 mk(Q,66,[30],

@@ -122,7 +122,7 @@ guide=G_NCCNR+"; "+G_ESMOR+"; "+G_TNT+"; "+G_TXT,
 variants=["ชาย 62 ปี MRF threatened ด้านหน้าใกล้ต่อมลูกหมาก → ถ้าไม่ยุบอาจต้องวางแผนตัดอวัยวะด้านหน้าร่วม",
 "หญิง 60 ปี MRF threatened ร่วม lateral pelvic node โต → รวมต่อมด้านข้างในสนามรังสีและพิจารณาเลาะเพิ่ม",
 "ชาย 57 ปีหลังรักษาก่อนผ่าตัดก้อนยังติด MRF → ต้องวางแผนตัดเลยขอบ fascia ออกไปให้ได้ CRM ใส",
-"หญิง 64 ปีผ่าตัดไปแล้วไม่ได้รังสี พบ CRM บวก → พิจารณา chemoradiation หลังผ่าตัด"])
+"หญิง 64 ปี MRI พบก้อนห่าง mesorectal fascia 3 mm ไม่มีลักษณะเสี่ยงอื่น → MRF ใส ไม่ถือว่าถูกคุกคาม"])
 
 mk(Q,95,[53],
 stem="A 62-year-old man has a low rectal cancer treated with total mesorectal excision. How much distal bowel wall margin is generally acceptable?",
@@ -270,7 +270,7 @@ opinion="เห็นด้วยกับคำตอบ E ความมั�
 mnemonic="<b>'TME ไม่สน 5 cm แต่ยังสน 1 cm กับ 1 mm'</b>",
 guide=G_NCCNR+"; "+G_ESMOR+"; "+G_HEALD+"; "+G_TXT,
 variants=["หญิง 63 ปีหลัง TME ชิ้นเนื้อสมบูรณ์แต่ CRM 0.8 mm → CRM บวก เสี่ยงกลับเป็นซ้ำแม้ TME คุณภาพดี",
-"ชาย 68 ปีหลัง TME ขอบผนังด้านล่างมีมะเร็ง → ขอบบวกต้องพิจารณาผ่าตัดเพิ่มหรือการรักษาเสริม",
+"ชาย 68 ปี frozen section ขอบล่างระหว่างผ่าตัดพบมะเร็ง → ตัดเพิ่มทันที หรือเปลี่ยนเป็น APR ถ้าชิดหูรูด",
 "หญิง 57 ปีพยาธิหลัง TME รายงานแค่จำนวนต่อม → รายงานไม่ครบ ต้องมีคุณภาพ TME ขอบล่าง และ CRM",
 "ชาย 62 ปีหลังรักษาก่อนผ่าตัดก้อนยุบ ขอบผนังใส 9 mm CRM 4 mm → ขอบเพียงพอตามแนวทางปัจจุบัน"])
 save(Q,'parts/fill/l34_r10.json')

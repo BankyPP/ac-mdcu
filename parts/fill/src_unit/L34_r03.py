@@ -44,7 +44,7 @@ summary=["sessile serrated lesion เริ่มจาก BRAF V600E แล้�
 opinion="เห็นด้วยกับคำตอบ B ความมั่นใจสูง — สไลด์หน้า 10 ระบุ Sessile serrated → BRAF mutation → MGMT, MLH1, CIMP ตรงกับตำราพยาธิวิทยาและ WHO 2019 ที่ใช้ชื่อ sessile serrated lesion ไม่มีจุดที่สไลด์ต่างจากข้อมูลปัจจุบันในข้อนี้",
 mnemonic="<b>'ฟันเลื่อย = BRAF + เมทิล'</b> — sessile serrated → BRAF → CIMP → MLH1 เงียบ",
 guide=G_NCCNC+"; "+G_TXT,
-variants=["ชาย 65 ปี traditional serrated adenoma ที่ sigmoid ขนาด 20 mm mutation ที่พบบ่อย → KRAS หรือ BRAF",
+variants=["ชาย 62 ปี hyperplastic polyp เล็ก 3 mm ที่ rectum → ความเสี่ยงต่ำ ไม่เพิ่มความถี่ของการส่องกล้องติดตาม",
 "หญิง 60 ปีส่องกล้องพบ sessile serrated lesion 12 mm ด้านขวาไม่มี dysplasia ตัดหมด → ส่องซ้ำใน 3 ปี",
 "ชาย 72 ปีมะเร็งด้านขวาไม่นานหลังส่องกล้องปกติ สาเหตุสำคัญ → sessile serrated lesion แบนที่มองข้ามไป",
 "หญิง 68 ปี serrated polyposis มี serrated lesion มากกว่า 20 เม็ดทั่วลำไส้ → ส่องกล้องเฝ้าระวังทุก 1–2 ปี"])
@@ -69,7 +69,7 @@ summary=["ก้อนที่ขาด MLH1 ร่วมกับ BRAF V600E �
 opinion="เห็นด้วยกับคำตอบ D ความมั่นใจสูง — สไลด์หน้า 10 แสดงว่า serrated pathway ให้ทั้ง microsatellite stable และ instable ซึ่งอธิบาย MSI-high แบบ sporadic ตรงกับ NCCN Genetic/Familial v1.2026 ที่ให้ตรวจ BRAF ก่อน germline ไม่มีจุดที่สไลด์ต่างจาก guideline",
 mnemonic="<b>'MLH1 หาย + BRAF มี = ไม่ต้องหา Lynch'</b> — BRAF บอกว่า sporadic",
 guide=G_NCCNG+"; "+G_NCCNC+"; "+G_TXT,
-variants=["ชาย 45 ปีมะเร็งลำไส้ขาด MLH1 ไม่มี BRAF ไม่มี methylation → ส่ง germline MLH1 เพราะน่าจะเป็น Lynch",
+variants=["ชาย 76 ปีมะเร็งลำไส้ขวา MSI-high ขาด MLH1 แต่ไม่มีห้องแล็บตรวจ BRAF → ตรวจ MLH1 promoter methylation แทนได้",
 "หญิง 50 ปีมะเร็งลำไส้ขาด PMS2 เดี่ยว MLH1 ยังอยู่ → ส่ง germline PMS2 ได้เลยโดยไม่ต้องตรวจ BRAF",
 "ชาย 66 ปีมะเร็งลำไส้แพร่กระจาย MSS มี BRAF V600E หลังเคมีบำบัดแรก → encorafenib ร่วม cetuximab",
 "หญิง 79 ปีมะเร็ง MSI-high ด้านขวาลุกลามผ่าตัดไม่ได้ → immune checkpoint inhibitor ไม่ว่าเป็น sporadic หรือ Lynch"])

@@ -147,7 +147,7 @@ guide=G_ESMOR+"; "+G_NCCNR+"; "+G_TXT,
 variants=["ชาย 62 ปี cT3b mid rectum MRF ใส ในศูนย์ที่ MRI คุณภาพไม่ดีและไม่มั่นใจ TME → ให้ SCPRT หรือ CRT ก่อน",
 "หญิง 58 ปี cT3a rectum ส่วนบน cN0 MRF ใส ไม่มี EMVI → ESMO จัดเป็น early ผ่าตัดได้เลย",
 "ชาย 66 ปี cT3b cN2 มี extranodal spread → ไม่ใช่ intermediate จัดเป็น locally advanced ต้องรักษาก่อนผ่าตัด",
-"หญิง 61 ปีกลุ่ม intermediate หลัง TME พบ CRM บวก → พิจารณา chemoradiation หลังผ่าตัด"])
+"ชาย 66 ปี cT3c ก้อนลง 6 mm นอกผนัง EMVI ลบ MRF ใส → ESMO 2025 จัดกลุ่ม intermediate เลือกได้สองทาง"])
 
 mk(Q,106,[57],
 stem="A 55-year-old man has cT4b rectal cancer invading the seminal vesicle with a positive lateral pelvic node. What is the appropriate treatment sequence?",

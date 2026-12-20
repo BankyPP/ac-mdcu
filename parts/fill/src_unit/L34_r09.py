@@ -46,7 +46,7 @@ mnemonic="<b>'LARS = Lost A Rectal Storage'</b> — บ่อย · รีบ ·
 guide=G_ASCRSR+"; "+G_ESMOR+"; "+G_TXT,
 variants=["หญิง 60 ปี LARS score สูงหลังผ่าตัด 1 ปี ยาและฝึกกล้ามเนื้อไม่ได้ผล → transanal irrigation หรือ sacral neuromodulation",
 "ชาย 58 ปีจะทำ ultralow anterior resection อยากลดอาการถ่ายบ่อยช่วงแรก → พิจารณา colonic J-pouch",
-"หญิง 66 ปีหูรูดอ่อนแรงก่อนผ่าตัด ก้อน rectum ต่ำ → เสี่ยง LARS รุนแรง อาจเลือก colostomy ถาวร",
+"หญิง 66 ปี LARS รุนแรงไม่ดีขึ้นแม้รักษาครบทุกวิธีนาน 2 ปี → พิจารณา colostomy ถาวรเพื่อคุณภาพชีวิต",
 "ชาย 70 ปีหลัง LAR ถ่ายบ่อยดีขึ้นเรื่อย ๆ ในปีแรก → อาการ LARS มักดีขึ้นบางส่วนใน 1–2 ปี"])
 
 mk(Q,82,[45],
