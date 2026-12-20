@@ -196,7 +196,7 @@ mnemonic="<b>'ชิด-กลาง-ราก'</b> — pericolic → intermedia
 guide=G_NCCNC+"; "+G_HOH+"; "+G_TXT,
 variants=["ชาย 64 ปีผ่าตัด right colectomy แบบ D2 เก็บต่อมได้ถึงระดับใด → pericolic และ intermediate แต่ไม่ถึงราก",
 "หญิง 66 ปีพยาธิพบมะเร็งใน central node โดย pericolic ปกติ → skip metastasis ซึ่งพบได้ราว 1–3%",
-"ชาย 70 ปีมะเร็ง sigmoid เลาะต่อมตาม IMA ถึงราก → เก็บ central nodes ได้ครบตามหลัก D3",
+"หญิง 63 ปีมะเร็ง cecum ต่อมน้ำเหลืองตามแนว ileocolic artery ช่วงกลาง → จัดเป็น intermediate node",
 "หญิง 58 ปีมะเร็ง low rectum ต่อมด้านข้างอุ้งเชิงกรานโต → lateral pelvic node ไม่ใช่ต่อมของ colon"])
 
 mk(Q,58,[25],
@@ -220,7 +220,7 @@ opinion="เห็นด้วยกับคำตอบ E ความมั�
 mnemonic="<b>'CME = ห่อทั้งถุง · CVL = ตัดที่ราก'</b>",
 guide=G_HOH+"; "+G_NCCNC+"; "+G_ASCRSC+"; "+G_TXT,
 variants=["หญิง 66 ปีหลัง CME ชิ้นเนื้อมีรอยฉีกที่ mesocolon หลายจุด → คุณภาพ CME ไม่ดี เสี่ยงเหลือเซลล์มะเร็ง",
-"ชาย 70 ปีมะเร็ง hepatic flexure ทำ CVL ต้องผูกหลอดเลือดใดที่ต้นทาง → ileocolic, right colic และ middle colic",
+"ชาย 70 ปีมะเร็ง cecum ทำ CVL ผูก ileocolic vessels ที่ใด → ที่จุดแยกออกจาก SMA และ SMV",
 "หญิง 59 ปีระหว่าง CME ด้านขวาเลือดออกจาก gastrocolic trunk ใกล้ SMV → ภาวะแทรกซ้อนเฉพาะของการเลาะ central",
 "ชาย 61 ปีถามว่า CME ต่างจาก TME อย่างไร → หลักเดียวกัน แต่ CME ใช้กับ colon และ TME ใช้กับ rectum"])
 
@@ -270,7 +270,7 @@ opinion="เห็นด้วยกับคำตอบ C ความมั�
 mnemonic="<b>'สามส่วนสี่รอบ ทวนเข็ม รอบ SMA'</b> — 270° counterclockwise",
 guide=G_HOH+"; "+G_TXT,
 variants=["ทารก 2 สัปดาห์อาเจียนสีเขียว upper GI พบ duodenum ไม่ข้ามแนวกลาง → malrotation ร่วม midgut volvulus",
-"ชาย 60 ปีผ่าตัด right colectomy เลาะผิดชั้นลงหลัง Gerota fascia → เสียเลือดมากและเสี่ยงบาดเจ็บไตและ ureter",
+"หญิง 30 ปีผ่าตัดไส้ติ่งอักเสบพบ cecum อยู่ใต้ตับในช่องท้องขวาบน → incomplete rotation ของ midgut",
 "หญิง 58 ปีผ่าตัด left colectomy เลาะตามแนว white line of Toldt → เข้า fusion plane ของ descending mesocolon",
 "ชาย 66 ปีผ่าตัด colon ขวาพบว่า cecum ยังเคลื่อนได้มากไม่ติดผนังหลัง → mobile cecum เสี่ยง cecal volvulus"])
 save(Q,'parts/fill/l34_r06.json')
