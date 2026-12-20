@@ -1,0 +1,474 @@
+{
+ "101": {
+  "stem": "A 59-year-old man has locally advanced mid-rectal cancer with nodal disease. Which overall treatment strategy is standard?",
+  "opts": [
+   "Surgery alone followed by observation",
+   "Chemotherapy alone without any surgery",
+   "Radiotherapy alone as definitive treatment",
+   "Immediate abdominoperineal resection without any systemic therapy",
+   "Neoadjuvant therapy, TME, and systemic chemotherapy"
+  ],
+  "ans": 4,
+  "notes": "สไลด์หน้า 55 — ตัวพิมพ์: <b>Multi-modality treatment</b> • Surgery • Chemotherapy • Radiotherapy • Immunotherapy<br>รูปในสไลด์หน้า 55: ไม่มีรูป<br>ลายมือ/ไฮไลต์หน้า 55: ไม่มีลายมือ/ขีดเส้น<br>สัญลักษณ์คณะ: ไม่มีสัญลักษณ์ที่พิมพ์มากับสไลด์ (ดาว/สามเหลี่ยม/วงกลม) และไม่มีกากบาท → ถือเป็นหน้าสำคัญทุกหน้า · ขีดเส้นแดง ไฮไลต์ชมพู ลายมือน้ำเงิน (หลัก) และลายมือขาว เป็นของผู้จด (78)",
+  "kimg": [
+   "l34_p55"
+  ],
+  "src": "L34 Colorectal Cancer · สไลด์หน้า 55 · ไม่มีสัญลักษณ์คณะ · ตัวพิมพ์ · ไม่มีลายมือ",
+  "tags": [
+   "Colorectal",
+   "Onco"
+  ],
+  "interp": "ชาย 59 ปีมะเร็ง rectum ส่วนกลางลุกลามเฉพาะที่และมีต่อมน้ำเหลือง ถามแนวทางการรักษาโดยรวมที่เป็นมาตรฐาน · ต้องรู้ว่ามะเร็ง rectum ระยะลุกลามเฉพาะที่รักษาแบบหลายวิธีร่วมกัน ทั้งรังสี เคมีบำบัด และผ่าตัด",
+  "why": "สไลด์สรุปการรักษามะเร็ง rectum เป็น <b>multi-modality treatment</b> ได้แก่ surgery, chemotherapy, radiotherapy และ immunotherapy · มะเร็ง rectum ระยะลุกลามเฉพาะที่ (cT3–4 หรือ cN+) มีความเสี่ยงทั้ง <b>กลับเป็นซ้ำในเชิงกราน</b> และ <b>แพร่กระจายไกล</b> การผ่าตัดอย่างเดียวจึงไม่พอ · แนวทางปัจจุบันของ NCCN Rectal v2.2026 และ ESMO 2025 คือ <b>การรักษาก่อนผ่าตัด</b> ด้วย chemoradiation หรือ short-course RT ซึ่งลด local recurrence ร่วมกับ <b>เคมีบำบัดทั้งระบบ</b> ที่ให้ก่อนผ่าตัดทั้งหมดในรูปแบบ total neoadjuvant therapy เพื่อลดการแพร่กระจายไกล แล้วจึงผ่าตัด <b>TME</b> หรือเฝ้าติดตามถ้าก้อนหายหมด · ต้องตรวจ MMR ก่อน เพราะ dMMR ใช้ immunotherapy เป็นหลัก · การวางแผนต้องผ่านทีมสหสาขาวิชาชีพ · สไลด์หน้า 55 <b>\"Multi-modality treatment\"</b>",
+  "wrong": {
+   "A": "การผ่าตัดอย่างเดียวในระยะลุกลามเฉพาะที่เสี่ยงกลับเป็นซ้ำทั้งในเชิงกรานและแพร่กระจายไกล · จะถูกถ้าเป็นชายอายุ 59 ปีก้อน rectum cT2N0 MRF ใส ไม่มี EMVI ซึ่งผ่าตัด TME อย่างเดียวพอและไม่ต้องรักษาก่อนผ่าตัด",
+   "B": "เคมีบำบัดอย่างเดียวไม่ได้ควบคุมก้อนเฉพาะที่ใน pMMR และไม่ใช่การรักษาหายในระยะนี้ · จะถูกถ้าเป็นชายอายุ 59 ปีมะเร็ง rectum ที่แพร่กระจายไปตับและปอดหลายก้อนจนผ่าตัดไม่ได้ ซึ่งใช้การรักษาทั้งระบบเป็นหลัก",
+   "C": "รังสีอย่างเดียวไม่ใช่การรักษาหายมาตรฐานในผู้ที่ผ่าตัดได้ · จะถูกถ้าเป็นชายอายุ 85 ปีโรคร่วมรุนแรงผ่าตัดไม่ได้ ซึ่งให้รังสีหรือ contact brachytherapy เพื่อคุมก้อนเฉพาะที่เป็นทางเลือก",
+   "D": "APR ทันทีโดยไม่มีการรักษาทั้งระบบเสี่ยงขอบบวกและแพร่กระจายไกล และอาจเสียโอกาสเก็บหูรูด · ไม่มีสถานการณ์ใดที่ APR ทันทีเป็นมาตรฐานของมะเร็ง rectum ระยะลุกลามเฉพาะที่ที่มีต่อมบวก เพราะต้องรักษาก่อนผ่าตัดเพื่อลดการกลับเป็นซ้ำ"
+  },
+  "trap": "การผ่าตัดเป็นการรักษาหลักที่คุ้นที่สุดจึงเลือกผ่าตัดอย่างเดียว · มะเร็ง rectum ระยะลุกลามเฉพาะที่ต้อง <b>รักษาหลายวิธีร่วมกัน</b> คือรักษาก่อนผ่าตัด TME และเคมีบำบัดทั้งระบบ",
+  "summary": [
+   "มะเร็ง rectum ระยะลุกลามเฉพาะที่รักษาแบบหลายวิธีร่วมกัน ทั้งรังสี เคมีบำบัด และผ่าตัด",
+   "รังสีก่อนผ่าตัดด้วย chemoradiation หรือ short-course RT ช่วยลดการกลับเป็นซ้ำในเชิงกราน",
+   "เคมีบำบัดทั้งระบบช่วยลดการแพร่กระจายไกล ซึ่งเป็นสาเหตุการตายหลักของมะเร็ง rectum",
+   "total neoadjuvant therapy ให้ทั้งรังสีและเคมีบำบัดครบก่อนผ่าตัด TME",
+   "ผู้ที่ก้อนหายหมดหลังรักษาก่อนผ่าตัดอาจเฝ้าติดตามแบบ watch-and-wait แทนผ่าตัด",
+   "ต้องตรวจ MMR ก่อนเริ่มรักษา เพราะ dMMR ใช้ immunotherapy เป็นการรักษาหลัก",
+   "การวางแผนรักษาต้องผ่านทีมสหสาขาวิชาชีพ ได้แก่ ศัลยแพทย์ อายุรแพทย์มะเร็ง รังสีแพทย์ และรังสีวินิจฉัย"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ E ความมั่นใจสูง — สไลด์หน้า 55 สรุปว่าเป็น multi-modality treatment ทั้งผ่าตัด เคมี รังสี และ immunotherapy ตรงกับ NCCN Rectal v2.2026 และ ESMO 2025 ซึ่งปัจจุบันนิยม TNT ในกลุ่มเสี่ยงสูง สไลด์ไม่ได้ระบุลำดับแต่ไม่ขัด",
+  "mnemonic": "<b>'ฉาย-ให้ยา-ตัด (หรือรอ)'</b> — multimodality ของ LARC",
+  "guide": "NCCN Clinical Practice Guidelines in Oncology: Rectal Cancer, Version 2.2026; Hofheinz R-D, et al. Localised rectal cancer: ESMO Clinical Practice Guideline for diagnosis, treatment and follow-up (Ann Oncol 2025) · เดิม Glynne-Jones R, et al. Ann Oncol 2017;28(suppl 4):iv22–iv40; Bahadoer RR, et al. RAPIDO (Lancet Oncol 2021;22:29–42) · Conroy T, et al. PRODIGE 23 (Lancet Oncol 2021;22:702–715) · Garcia-Aguilar J, et al. OPRA (J Clin Oncol 2022;40:2546–2556); Sabiston Textbook of Surgery 22nd ed. (2025) · Schwartz's Principles of Surgery 11th ed. (2019) · The ASCRS Textbook of Colon and Rectal Surgery 4th ed. (2022)",
+  "variants": [
+   "หญิง 64 ปีมะเร็ง rectum ระยะลุกลามเฉพาะที่ ทีมสหสาขาวางแผนร่วม → ลดความคลาดเคลื่อนและเพิ่มคุณภาพการรักษา",
+   "ชาย 70 ปีหลัง TME ระยะ III ไม่ได้เคมีก่อนผ่าตัด → ให้เคมีบำบัดเสริมหลังผ่าตัดเพื่อลดการแพร่กระจาย",
+   "หญิง 85 ปีโรคร่วมรุนแรง มะเร็ง rectum ผ่าตัดไม่ได้ → รังสีเป็นการรักษาหลักเพื่อคุมก้อนและเลือดออก",
+   "ชาย 55 ปีมะเร็ง rectum แพร่ไปตับก้อนเดียวที่ตัดได้ → วางแผนรวมทั้งก้อน rectum และก้อนตับในทีมเดียว"
+  ]
+ },
+ "102": {
+  "stem": "A 72-year-old woman has a 2-cm rectal cancer at 6 cm staged cT1 sm1 N0 with no adverse features. Which treatment is reasonable?",
+  "opts": [
+   "Transanal endoscopic microsurgery",
+   "Abdominoperineal resection",
+   "Long-course chemoradiation then APR",
+   "Palliative stent placement",
+   "Total proctocolectomy with ileostomy"
+  ],
+  "ans": 0,
+  "notes": "สไลด์หน้า 57 — ตัวพิมพ์: แผนภูมิ ESMO rectal cancer (Annals of Oncology, Volume 28, Issue suppl_4, July 2017, Pages iv22–iv40 · OXFORD UNIVERSITY PRESS): <b>Very early disease cT1, sm1 cN0</b> → Local RT may be used as an alternative to local surgery (+/- CRT) · TEM if pT1 and no adverse features · TEM plus perioperative CRT if adverse features present · TME if adverse histopathology (sm ≥ 2, G3, V1, L1) | <b>Early disease cT1- cT2; cT3a/b if middle or high cN0 (cN1 if high), MRF clear, no EMVI</b> → TEM, CRT or 'watch-and-wait' for fragile, high-risk patients or those rejecting radical surgery → MRI to re-evaluate tumour · TME in most cases (plus photographic record of specimen and assessment of TME quality) | <b>Intermediate disease cT3a/b very low, levators clear, MRF clear, cT3a/b in mid- or high rectum, cN1-2 (not extranodal), no EMVI</b> → TME alone or SCPRT/CRT if good quality mesorectal excision cannot be assured → MRI to re-evaluate tumour → 'Watch-and-wait' may be considered in high-risk patients if cCR achieved with CRT → TME in most cases (plus photographic record…) | <b>Locally advanced disease cT3c/d or very low, levators not threatened, MRF clear cT3c/d mid-rectum, cN1-N2 (extranodal), EMVI+</b> → SCPRT or CRT → MRI to re-evaluate tumour → 'Watch-and-wait' … if cCR achieved with CRT → TME (plus photographic record of specimen and assessment of TME quality) | <b>Advanced disease cT3 with any MRF involved, cT4b, levators threatened, lateral node+</b> → CRT · SCPRT plus FOLFOX and delay to surgery → MRI to re-evaluate tumour → TME (plus photographic record…) → Futher surgery if needed due to tumour overgrowth<br>รูปในสไลด์หน้า 57: แผนภูมิกล่องสีเขียว/ส้ม 5 คอลัมน์ตามระยะ<br>ลายมือ/ไฮไลต์หน้า 57: ลายมือน้ำเงินใต้แผนภูมิ \"Europe : personalized, individualized\" · ไม่มีขีดเส้น<br>สัญลักษณ์คณะ: ไม่มีสัญลักษณ์ที่พิมพ์มากับสไลด์ (ดาว/สามเหลี่ยม/วงกลม) และไม่มีกากบาท → ถือเป็นหน้าสำคัญทุกหน้า · ขีดเส้นแดง ไฮไลต์ชมพู ลายมือน้ำเงิน (หลัก) และลายมือขาว เป็นของผู้จด (78)",
+  "kimg": [
+   "l34_p57"
+  ],
+  "src": "L34 Colorectal Cancer · สไลด์หน้า 57 · ไม่มีสัญลักษณ์คณะ · ตัวพิมพ์ + รูป + ลายมือ/ไฮไลต์",
+  "tags": [
+   "Colorectal",
+   "Onco"
+  ],
+  "interp": "หญิง 72 ปีก้อน rectum 2 cm ที่ 6 cm ระยะ cT1 sm1 N0 ไม่มีลักษณะเสี่ยง ถามการรักษาที่สมเหตุผล · ต้องรู้ว่า ESMO ให้ very early disease ตัดเฉพาะที่ด้วย TEM ได้ เพราะความเสี่ยงต่อมน้ำเหลืองต่ำมาก",
+  "why": "แผนภูมิ ESMO ในสไลด์จัด <b>very early disease</b> คือ <b>cT1 sm1 cN0</b> ให้รักษาด้วย <b>การตัดเฉพาะที่ทางทวาร</b> เช่น transanal endoscopic microsurgery (TEM) หรือ TAMIS ถ้าพยาธิเป็น pT1 ไม่มีลักษณะเสี่ยง · sm1 คือมะเร็งลงเพียงหนึ่งในสามส่วนบนของ submucosa ซึ่งความเสี่ยงต่อมน้ำเหลืองราว 1–3% ต่ำกว่าความเสี่ยงของการผ่าตัดใหญ่โดยเฉพาะในผู้สูงอายุ · TEM ตัดผนังเต็มชั้นเป็นชิ้นเดียว ไม่ต้องตัดลำไส้ ไม่มี stoma และเก็บการทำงานของลำไส้ได้ดี · ข้อจำกัดคือไม่ได้เก็บต่อมน้ำเหลือง จึงต้องเลือกผู้ป่วยด้วย MRI และ endorectal ultrasound และส่งชิ้นเนื้อดูลักษณะเสี่ยง (sm ≥ 2, G3, V1, L1) ถ้ามีต้องผ่าตัด TME ต่อ · สไลด์ยังให้รังสีเฉพาะที่เป็นทางเลือกในผู้ที่ผ่าตัดไม่ได้ · สไลด์หน้า 57 <b>\"Very early disease cT1, sm1 cN0\"</b>",
+  "wrong": {
+   "B": "APR ตัดหูรูดและทำ stoma ถาวร เกินจำเป็นมากสำหรับก้อนระยะแรกมากที่ 6 cm · จะถูกถ้าเป็นหญิงอายุ 72 ปีก้อน rectum ต่ำห่างปากทวาร 2 cm ที่ลุกลาม external sphincter และ levator ani บน MRI",
+   "C": "การให้ chemoradiation แล้ว APR เป็นการรักษาระยะลุกลามเฉพาะที่ ไม่ใช่ cT1 ที่ไม่มีลักษณะเสี่ยง · จะถูกถ้าเป็นหญิงอายุ 72 ปีก้อนต่ำ cT3 ลุกลามหูรูด MRF ถูกคุกคาม ซึ่งรักษาก่อนผ่าตัดแล้วประเมินใหม่",
+   "D": "stent ใช้แก้ลำไส้อุดตันในผู้ที่ผ่าตัดไม่ได้หรือเป็นสะพานก่อนผ่าตัด ไม่ใช่การรักษาก้อนเล็กที่ไม่อุดตัน · จะถูกถ้าเป็นหญิงอายุ 90 ปีมะเร็ง rectum ส่วนบนแพร่กระจายทั่วตัว มีลำไส้อุดตัน และไม่พร้อมผ่าตัด",
+   "E": "การตัดลำไส้ใหญ่และ rectum ทั้งหมดใช้กับ FAP หรือ UC ไม่ใช่ก้อน rectum ระยะแรกเดี่ยว · จะถูกถ้าเป็นหญิงอายุ 30 ปี FAP ที่มี polyp นับพันรวมทั้งใน rectum และไม่ต้องการ pouch จึงเลือก end ileostomy"
+  },
+  "trap": "คำว่ามะเร็ง rectum ชวนให้นึกถึงการผ่าตัดใหญ่หรือรังสีทันที · <b>cT1 sm1 N0 ไม่มีลักษณะเสี่ยง</b> ตัดเฉพาะที่ด้วย <b>TEM/TAMIS</b> ได้ตาม ESMO",
+  "summary": [
+   "very early disease cT1 sm1 cN0 ตัดเฉพาะที่ทางทวารด้วย TEM หรือ TAMIS ได้ตาม ESMO",
+   "sm1 คือมะเร็งลงเพียงหนึ่งในสามส่วนบนของ submucosa ความเสี่ยงต่อมน้ำเหลืองราว 1–3%",
+   "TEM ตัดผนังเต็มชั้นเป็นชิ้นเดียว ไม่ต้องตัดลำไส้ ไม่มี stoma และเก็บการทำงานของลำไส้",
+   "การตัดเฉพาะที่ไม่ได้เก็บต่อมน้ำเหลือง จึงต้องเลือกผู้ป่วยด้วย MRI และ endorectal ultrasound",
+   "ลักษณะเสี่ยงในชิ้นเนื้อ ได้แก่ sm ≥ 2, G3, venous invasion และ lymphatic invasion",
+   "ถ้าชิ้นเนื้อมีลักษณะเสี่ยงต้องผ่าตัด TME ต่อ หรือให้ chemoradiation ในผู้ที่ผ่าตัดไม่ไหว",
+   "รังสีเฉพาะที่เป็นทางเลือกในผู้ที่ผ่าตัดไม่ได้ ตามแผนภูมิ ESMO ในสไลด์"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ A ความมั่นใจสูง — สไลด์หน้า 57 จัด cT1 sm1 cN0 เป็น very early disease ให้ TEM ถ้า pT1 ไม่มีลักษณะเสี่ยง ตรงกับ ESMO 2017 และ ESMO 2025 รวมทั้ง NCCN Rectal v2.2026 ที่ยอมรับการตัดเฉพาะที่ในกลุ่มนี้ ไม่มีจุดที่สไลด์ต่าง",
+  "mnemonic": "<b>'T1 sm1 ไม่มีเสี่ยง = ตัดทางทวาร'</b> — TEM/TAMIS",
+  "guide": "Hofheinz R-D, et al. Localised rectal cancer: ESMO Clinical Practice Guideline for diagnosis, treatment and follow-up (Ann Oncol 2025) · เดิม Glynne-Jones R, et al. Ann Oncol 2017;28(suppl 4):iv22–iv40; NCCN Clinical Practice Guidelines in Oncology: Rectal Cancer, Version 2.2026; You YN, et al. ASCRS Clinical Practice Guidelines for the Management of Rectal Cancer (Dis Colon Rectum 2020;63:1191–1222) + 2023 supplement; Sabiston Textbook of Surgery 22nd ed. (2025) · Schwartz's Principles of Surgery 11th ed. (2019) · The ASCRS Textbook of Colon and Rectal Surgery 4th ed. (2022)",
+  "variants": [
+   "ชาย 68 ปีก้อน cT1 ขนาด 5 cm กินครึ่งรอบวง → ใหญ่เกินสำหรับ TEM ที่ปลอดภัย พิจารณา TME",
+   "หญิง 75 ปี cT1 sm1 บน MRI พบต่อม mesorectum ขนาด 8 mm ขอบไม่เรียบ → สงสัย N+ ไม่เหมาะกับตัดเฉพาะที่",
+   "ชาย 70 ปีหลัง TEM ชิ้นเนื้อ pT1 sm1 G2 ไม่มี LVI ขอบใส → ส่องกล้องและ MRI ติดตามอย่างใกล้ชิด",
+   "หญิง 82 ปีโรคร่วมรุนแรง ก้อน cT1 ผ่าตัดไม่ไหว → รังสีเฉพาะที่เป็นทางเลือกตามแผนภูมิ ESMO"
+  ]
+ },
+ "103": {
+  "stem": "After transanal endoscopic microsurgery, a 66-year-old man's rectal cancer is pT1 sm3 with lymphovascular invasion and clear margins. What is next?",
+  "opts": [
+   "Observation with annual colonoscopy",
+   "Repeat transanal excision of the scar",
+   "Adjuvant capecitabine alone",
+   "Completion TME",
+   "Watch-and-wait with MRI every three months"
+  ],
+  "ans": 3,
+  "notes": "สไลด์หน้า 57 — ตัวพิมพ์: แผนภูมิ ESMO rectal cancer (Annals of Oncology, Volume 28, Issue suppl_4, July 2017, Pages iv22–iv40 · OXFORD UNIVERSITY PRESS): <b>Very early disease cT1, sm1 cN0</b> → Local RT may be used as an alternative to local surgery (+/- CRT) · TEM if pT1 and no adverse features · TEM plus perioperative CRT if adverse features present · TME if adverse histopathology (sm ≥ 2, G3, V1, L1) | <b>Early disease cT1- cT2; cT3a/b if middle or high cN0 (cN1 if high), MRF clear, no EMVI</b> → TEM, CRT or 'watch-and-wait' for fragile, high-risk patients or those rejecting radical surgery → MRI to re-evaluate tumour · TME in most cases (plus photographic record of specimen and assessment of TME quality) | <b>Intermediate disease cT3a/b very low, levators clear, MRF clear, cT3a/b in mid- or high rectum, cN1-2 (not extranodal), no EMVI</b> → TME alone or SCPRT/CRT if good quality mesorectal excision cannot be assured → MRI to re-evaluate tumour → 'Watch-and-wait' may be considered in high-risk patients if cCR achieved with CRT → TME in most cases (plus photographic record…) | <b>Locally advanced disease cT3c/d or very low, levators not threatened, MRF clear cT3c/d mid-rectum, cN1-N2 (extranodal), EMVI+</b> → SCPRT or CRT → MRI to re-evaluate tumour → 'Watch-and-wait' … if cCR achieved with CRT → TME (plus photographic record of specimen and assessment of TME quality) | <b>Advanced disease cT3 with any MRF involved, cT4b, levators threatened, lateral node+</b> → CRT · SCPRT plus FOLFOX and delay to surgery → MRI to re-evaluate tumour → TME (plus photographic record…) → Futher surgery if needed due to tumour overgrowth<br>รูปในสไลด์หน้า 57: แผนภูมิกล่องสีเขียว/ส้ม 5 คอลัมน์ตามระยะ<br>ลายมือ/ไฮไลต์หน้า 57: ลายมือน้ำเงินใต้แผนภูมิ \"Europe : personalized, individualized\" · ไม่มีขีดเส้น<br>สัญลักษณ์คณะ: ไม่มีสัญลักษณ์ที่พิมพ์มากับสไลด์ (ดาว/สามเหลี่ยม/วงกลม) และไม่มีกากบาท → ถือเป็นหน้าสำคัญทุกหน้า · ขีดเส้นแดง ไฮไลต์ชมพู ลายมือน้ำเงิน (หลัก) และลายมือขาว เป็นของผู้จด (78)",
+  "kimg": [
+   "l34_p57"
+  ],
+  "src": "L34 Colorectal Cancer · สไลด์หน้า 57 · ไม่มีสัญลักษณ์คณะ · ตัวพิมพ์ + รูป + ลายมือ/ไฮไลต์",
+  "tags": [
+   "Colorectal",
+   "Onco"
+  ],
+  "interp": "หลัง TEM ชิ้นเนื้อของชาย 66 ปีเป็น pT1 sm3 มี lymphovascular invasion ขอบใส ถามขั้นต่อไป · ต้องรู้ว่าลักษณะเสี่ยงหลังตัดเฉพาะที่ต้องผ่าตัด TME ต่อ เพราะความเสี่ยงต่อมน้ำเหลืองสูง",
+  "why": "แผนภูมิ ESMO ในสไลด์ระบุว่าหลังตัดเฉพาะที่ ถ้าพยาธิมี <b>adverse histopathology</b> ได้แก่ <b>sm ≥ 2, G3, V1 (venous invasion) หรือ L1 (lymphatic invasion)</b> ต้องทำ <b>TME</b> · ชายในโจทย์มี <b>sm3</b> คือมะเร็งลงลึกหนึ่งในสามส่วนล่างของ submucosa และ <b>LVI</b> ซึ่งความเสี่ยงต่อมน้ำเหลืองราว 10–20% หรือมากกว่า · ขอบที่ใสบอกเพียงว่าก้อนในผนังถูกตัดหมด แต่ไม่ได้บอกเรื่องต่อมน้ำเหลืองใน mesorectum ที่ TEM ไม่ได้เก็บ · <b>completion TME</b> ควรทำภายในไม่กี่สัปดาห์หลัง TEM ผลทางมะเร็งใกล้เคียงการทำ TME ตั้งแต่แรก แม้การผ่าตัดอาจยากขึ้นจากพังผืด · ในผู้ที่ผ่าตัดใหญ่ไม่ไหว สไลด์ให้ TEM ร่วม chemoradiation รอบผ่าตัดเป็นทางเลือก · การเฝ้าดูเฉย ๆ เสี่ยงต่อมที่มีมะเร็งโตเป็นการกลับเป็นซ้ำ · สไลด์หน้า 57 <b>\"TME if adverse histopathology (sm ≥ 2, G3, V1, L1)\"</b>",
+  "wrong": {
+   "A": "การเฝ้าดูด้วยกล้องอย่างเดียวใช้กับ pT1 ที่ไม่มีลักษณะเสี่ยงและขอบใส · จะถูกถ้าเป็นชายอายุ 66 ปีหลัง TEM ที่ชิ้นเนื้อเป็น pT1 sm1 G2 ไม่มี LVI และขอบใส ซึ่งส่องกล้องและ MRI ติดตามอย่างใกล้ชิด",
+   "B": "การตัดซ้ำที่แผลเป็นแก้ปัญหาขอบในผนังเท่านั้น ไม่ได้เก็บต่อมน้ำเหลือง และขอบเดิมก็ใสอยู่แล้ว · จะถูกถ้าเป็นชายอายุ 66 ปีหลัง TEM ของ adenoma ไม่ร้ายที่ขอบมีเนื้องอกเหลือเล็กน้อย ซึ่งตัดซ้ำทางทวารได้",
+   "C": "capecitabine เดี่ยวไม่ได้ควบคุมต่อมน้ำเหลืองใน mesorectum เทียบเท่าการผ่าตัด · ไม่มีสถานการณ์ใดที่ capecitabine เดี่ยวใช้แทน completion TME ใน pT1 ที่มีลักษณะเสี่ยงในผู้ที่ผ่าตัดได้ เพราะไม่มีหลักฐานว่าควบคุมโรคเฉพาะที่ได้",
+   "E": "watch-and-wait ใช้กับก้อนที่หายหมดหลัง chemoradiation ไม่ใช่หลังตัดเฉพาะที่ที่ยังเสี่ยงต่อมน้ำเหลือง · จะถูกถ้าเป็นชายอายุ 66 ปีที่หลัง chemoradiation ก้อนหายหมดทั้งกล้อง DRE และ MRI และต้องการเลี่ยงการผ่าตัด"
+  },
+  "trap": "ขอบใสทำให้รู้สึกว่าตัดหมดแล้วจึงเฝ้าดู · ขอบใสบอกแค่ผนัง แต่ <b>sm3 + LVI</b> คือลักษณะเสี่ยงต่อมน้ำเหลือง ต้อง <b>completion TME</b>",
+  "summary": [
+   "หลังตัดเฉพาะที่ ถ้าพยาธิมีลักษณะเสี่ยง ได้แก่ sm ≥ 2, G3, V1 หรือ L1 ต้องทำ TME ต่อ",
+   "pT1 sm3 ร่วม lymphovascular invasion เสี่ยงต่อมน้ำเหลืองราว 10–20% หรือมากกว่า",
+   "ขอบใสบอกเพียงว่าก้อนในผนังถูกตัดหมด แต่ไม่ได้บอกต่อมน้ำเหลืองใน mesorectum",
+   "completion TME ควรทำภายในไม่กี่สัปดาห์หลัง TEM ผลทางมะเร็งใกล้เคียงทำตั้งแต่แรก",
+   "การผ่าตัดหลัง TEM อาจยากขึ้นจากพังผืด และ mesorectum อาจไม่สมบูรณ์เท่าเดิม",
+   "ผู้ที่ผ่าตัดใหญ่ไม่ไหว ทางเลือกตาม ESMO คือ TEM ร่วม chemoradiation รอบผ่าตัด",
+   "pT1 sm1 ที่ไม่มีลักษณะเสี่ยงและขอบใส เฝ้าติดตามด้วยกล้องและ MRI ได้"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ D ความมั่นใจสูง — สไลด์หน้า 57 ระบุ TME if adverse histopathology (sm ≥ 2, G3, V1, L1) ตรงกับ ESMO 2025 และ NCCN Rectal v2.2026 ที่ให้ผ่าตัด TME เมื่อชิ้นเนื้อจากการตัดเฉพาะที่มีลักษณะเสี่ยง ไม่มีจุดที่สไลด์ต่าง",
+  "mnemonic": "<b>'sm2+ · G3 · V1 · L1 = กลับไปทำ TME'</b>",
+  "guide": "Hofheinz R-D, et al. Localised rectal cancer: ESMO Clinical Practice Guideline for diagnosis, treatment and follow-up (Ann Oncol 2025) · เดิม Glynne-Jones R, et al. Ann Oncol 2017;28(suppl 4):iv22–iv40; NCCN Clinical Practice Guidelines in Oncology: Rectal Cancer, Version 2.2026; You YN, et al. ASCRS Clinical Practice Guidelines for the Management of Rectal Cancer (Dis Colon Rectum 2020;63:1191–1222) + 2023 supplement; Sabiston Textbook of Surgery 22nd ed. (2025) · Schwartz's Principles of Surgery 11th ed. (2019) · The ASCRS Textbook of Colon and Rectal Surgery 4th ed. (2022)",
+  "variants": [
+   "หญิง 70 ปีหลัง TEM ชิ้นเนื้อพบมะเร็งลงถึง muscularis propria (pT2) → completion TME เพราะเกินเกณฑ์ตัดเฉพาะที่",
+   "ชาย 80 ปีโรคร่วมรุนแรง หลัง TEM พบ pT1 sm2 G3 → TEM ร่วม chemoradiation รอบผ่าตัดเป็นทางเลือก",
+   "หญิง 63 ปีหลัง TEM ขอบลึกมีมะเร็ง → ขอบบวกต้องผ่าตัด TME หรือรักษาเพิ่ม ไม่เฝ้าดู",
+   "ชาย 69 ปีหลัง TEM ไม่มีลักษณะเสี่ยง ติดตาม 2 ปีพบต่อม mesorectum โตบน MRI → salvage TME"
+  ]
+ },
+ "104": {
+  "stem": "A 61-year-old man has a cT2N0 mid-rectal cancer with a clear mesorectal fascia and no EMVI on MRI. What is the recommended treatment?",
+  "opts": [
+   "Long-course chemoradiation first",
+   "Total neoadjuvant therapy first",
+   "Short-course radiotherapy first",
+   "TME without neoadjuvant therapy",
+   "Local excision with observation"
+  ],
+  "ans": 3,
+  "notes": "สไลด์หน้า 57 — ตัวพิมพ์: แผนภูมิ ESMO rectal cancer (Annals of Oncology, Volume 28, Issue suppl_4, July 2017, Pages iv22–iv40 · OXFORD UNIVERSITY PRESS): <b>Very early disease cT1, sm1 cN0</b> → Local RT may be used as an alternative to local surgery (+/- CRT) · TEM if pT1 and no adverse features · TEM plus perioperative CRT if adverse features present · TME if adverse histopathology (sm ≥ 2, G3, V1, L1) | <b>Early disease cT1- cT2; cT3a/b if middle or high cN0 (cN1 if high), MRF clear, no EMVI</b> → TEM, CRT or 'watch-and-wait' for fragile, high-risk patients or those rejecting radical surgery → MRI to re-evaluate tumour · TME in most cases (plus photographic record of specimen and assessment of TME quality) | <b>Intermediate disease cT3a/b very low, levators clear, MRF clear, cT3a/b in mid- or high rectum, cN1-2 (not extranodal), no EMVI</b> → TME alone or SCPRT/CRT if good quality mesorectal excision cannot be assured → MRI to re-evaluate tumour → 'Watch-and-wait' may be considered in high-risk patients if cCR achieved with CRT → TME in most cases (plus photographic record…) | <b>Locally advanced disease cT3c/d or very low, levators not threatened, MRF clear cT3c/d mid-rectum, cN1-N2 (extranodal), EMVI+</b> → SCPRT or CRT → MRI to re-evaluate tumour → 'Watch-and-wait' … if cCR achieved with CRT → TME (plus photographic record of specimen and assessment of TME quality) | <b>Advanced disease cT3 with any MRF involved, cT4b, levators threatened, lateral node+</b> → CRT · SCPRT plus FOLFOX and delay to surgery → MRI to re-evaluate tumour → TME (plus photographic record…) → Futher surgery if needed due to tumour overgrowth<br>รูปในสไลด์หน้า 57: แผนภูมิกล่องสีเขียว/ส้ม 5 คอลัมน์ตามระยะ<br>ลายมือ/ไฮไลต์หน้า 57: ลายมือน้ำเงินใต้แผนภูมิ \"Europe : personalized, individualized\" · ไม่มีขีดเส้น<br>สัญลักษณ์คณะ: ไม่มีสัญลักษณ์ที่พิมพ์มากับสไลด์ (ดาว/สามเหลี่ยม/วงกลม) และไม่มีกากบาท → ถือเป็นหน้าสำคัญทุกหน้า · ขีดเส้นแดง ไฮไลต์ชมพู ลายมือน้ำเงิน (หลัก) และลายมือขาว เป็นของผู้จด (78)",
+  "kimg": [
+   "l34_p57"
+  ],
+  "src": "L34 Colorectal Cancer · สไลด์หน้า 57 · ไม่มีสัญลักษณ์คณะ · ตัวพิมพ์ + รูป + ลายมือ/ไฮไลต์",
+  "tags": [
+   "Colorectal",
+   "Onco"
+  ],
+  "interp": "ชาย 61 ปีมะเร็ง rectum ส่วนกลาง cT2N0 MRF ใส ไม่มี EMVI บน MRI ถามการรักษาที่แนะนำ · ต้องรู้ว่าระยะแรกที่ไม่มีลักษณะเสี่ยงผ่าตัด TME ได้เลย ไม่ต้องรักษาก่อนผ่าตัด",
+  "why": "แผนภูมิ ESMO ในสไลด์จัด <b>early disease</b> คือ <b>cT1–cT2</b> (รวม cT3a/b ใน rectum ส่วนกลางหรือบนที่ cN0) <b>MRF ใส และไม่มี EMVI</b> ให้ <b>TME ในเกือบทุกราย</b> พร้อมบันทึกภาพและประเมินคุณภาพชิ้นเนื้อ · กลุ่มนี้มีความเสี่ยงกลับเป็นซ้ำในเชิงกรานต่ำหลัง TME ที่ดี การให้รังสีก่อนผ่าตัดจึงลดการกลับเป็นซ้ำได้น้อยแต่เพิ่มผลข้างเคียงระยะยาว เช่น ลำไส้ทำงานแย่ลง ปัญหาเพศและกระดูกเชิงกราน · NCCN Rectal v2.2026 ก็ให้ cT1–2 N0 ผ่าตัดเป็นการรักษาหลัก · สไลด์ยังให้ทางเลือก TEM, CRT หรือ watch-and-wait สำหรับผู้ป่วยที่เปราะบาง เสี่ยงสูง หรือไม่ต้องการผ่าตัดใหญ่ · การตัดเฉพาะที่ไม่เหมาะกับ T2 ในผู้ที่ผ่าตัดได้ เพราะความเสี่ยงต่อมน้ำเหลืองราว 10–20% · สไลด์หน้า 57 <b>\"TME in most cases\"</b>",
+  "wrong": {
+   "A": "long-course chemoradiation ก่อนผ่าตัดใช้กับกลุ่มเสี่ยงสูง เช่น MRF ถูกคุกคาม cT4 หรือ cN2 ไม่ใช่ cT2N0 · จะถูกถ้าเป็นชายอายุ 61 ปีก้อน mid rectum cT3c MRF ถูกคุกคาม ที่ต้องการให้ก้อนยุบก่อนผ่าตัด",
+   "B": "TNT ใช้กับกลุ่มเสี่ยงสูงต่อการแพร่กระจายและเฉพาะที่ ไม่ใช่ระยะแรกที่ไม่มีลักษณะเสี่ยง · จะถูกถ้าเป็นชายอายุ 61 ปีก้อน cT4bN2 มี EMVI และ lateral node ซึ่งได้ประโยชน์จากเคมีและรังสีครบก่อนผ่าตัด",
+   "C": "short-course RT ใช้ในกลุ่ม intermediate ถึง advanced เพื่อลด local recurrence ไม่จำเป็นใน cT2N0 · จะถูกถ้าเป็นชายอายุ 61 ปีก้อน mid rectum cT3b cN1 ที่ศัลยแพทย์ไม่มั่นใจว่าจะได้ TME คุณภาพดี",
+   "E": "การตัดเฉพาะที่ไม่ได้เก็บต่อมน้ำเหลือง และ T2 เสี่ยงต่อมน้ำเหลืองราว 10–20% · จะถูกถ้าเป็นชายอายุ 61 ปีก้อน cT1 sm1 ขนาดเล็ก ไม่มีลักษณะเสี่ยง ซึ่งตัดเฉพาะที่ด้วย TEM ได้ตาม ESMO"
+  },
+  "trap": "มะเร็ง rectum ชวนให้คิดว่าต้องฉายรังสีก่อนผ่าตัดทุกราย · กลุ่ม <b>early (cT1–2 N0 MRF ใส ไม่มี EMVI)</b> ผ่าตัด <b>TME ได้เลย</b> ตาม ESMO",
+  "summary": [
+   "early disease คือ cT1–cT2 หรือ cT3a/b ส่วนกลางหรือบนที่ cN0 MRF ใส และไม่มี EMVI",
+   "กลุ่มนี้ทำ TME ในเกือบทุกราย พร้อมบันทึกภาพและประเมินคุณภาพชิ้นเนื้อตาม ESMO",
+   "รังสีก่อนผ่าตัดในกลุ่มนี้ลดการกลับเป็นซ้ำได้น้อย แต่เพิ่มผลข้างเคียงระยะยาวต่อลำไส้และเพศ",
+   "NCCN Rectal ก็ให้ cT1–2 N0 ผ่าตัดเป็นการรักษาหลักโดยไม่ต้องรักษาก่อนผ่าตัด",
+   "ผู้ป่วยเปราะบางหรือไม่ต้องการผ่าตัดใหญ่ ทางเลือกคือ TEM, CRT หรือ watch-and-wait",
+   "T2 เสี่ยงต่อมน้ำเหลืองราว 10–20% การตัดเฉพาะที่จึงไม่เหมาะในผู้ที่ผ่าตัดได้",
+   "ถ้าพยาธิหลัง TME พบต่อมบวกหรือ CRM บวก จึงพิจารณาการรักษาเสริมหลังผ่าตัด"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ D ความมั่นใจสูง — สไลด์หน้า 57 จัด early disease ให้ TME in most cases ตรงกับ ESMO 2025 และ NCCN Rectal v2.2026 ที่ให้ cT1–2 N0 ผ่าตัดโดยไม่ต้องรักษาก่อนผ่าตัด ไม่มีจุดที่สไลด์ต่าง",
+  "mnemonic": "<b>'T1–2 N0 ถุงใส = ตัดเลย'</b>",
+  "guide": "Hofheinz R-D, et al. Localised rectal cancer: ESMO Clinical Practice Guideline for diagnosis, treatment and follow-up (Ann Oncol 2025) · เดิม Glynne-Jones R, et al. Ann Oncol 2017;28(suppl 4):iv22–iv40; NCCN Clinical Practice Guidelines in Oncology: Rectal Cancer, Version 2.2026; You YN, et al. ASCRS Clinical Practice Guidelines for the Management of Rectal Cancer (Dis Colon Rectum 2020;63:1191–1222) + 2023 supplement; Sabiston Textbook of Surgery 22nd ed. (2025) · Schwartz's Principles of Surgery 11th ed. (2019) · The ASCRS Textbook of Colon and Rectal Surgery 4th ed. (2022)",
+  "variants": [
+   "หญิง 59 ปี cT2N0 หลัง TME พยาธิพบต่อมบวก 2 ต่อม (pN1b) → ให้เคมีบำบัดเสริม และพิจารณา chemoradiation",
+   "ชาย 78 ปีเปราะบาง cT2N0 ไม่ต้องการผ่าตัดใหญ่ → chemoradiation แล้วประเมิน ถ้าหายหมดเฝ้าติดตามได้",
+   "หญิง 65 ปี cT2N0 กังวลผลข้างเคียงของรังสีต่อลำไส้และเพศ → การไม่ให้รังสีในกลุ่มนี้ช่วยเลี่ยงผลข้างเคียง",
+   "ชาย 60 ปี cT2N0 ที่ rectum ส่วนล่างใกล้หูรูด → TME ร่วม coloanal หรือ ISR ตามระยะจากหูรูด"
+  ]
+ },
+ "105": {
+  "stem": "A 64-year-old woman has cT3b mid-rectal cancer with one suspicious mesorectal node, clear mesorectal fascia, and no EMVI. A colleague says neoadjuvant therapy is mandatory. What does the European guideline allow?",
+  "opts": [
+   "Neoadjuvant chemoradiation is mandatory in every case",
+   "APR is required because a node is positive",
+   "TME alone if high-quality surgery is assured",
+   "Palliative chemotherapy only",
+   "Local excision followed by observation"
+  ],
+  "ans": 2,
+  "notes": "สไลด์หน้า 57 — ตัวพิมพ์: แผนภูมิ ESMO rectal cancer (Annals of Oncology, Volume 28, Issue suppl_4, July 2017, Pages iv22–iv40 · OXFORD UNIVERSITY PRESS): <b>Very early disease cT1, sm1 cN0</b> → Local RT may be used as an alternative to local surgery (+/- CRT) · TEM if pT1 and no adverse features · TEM plus perioperative CRT if adverse features present · TME if adverse histopathology (sm ≥ 2, G3, V1, L1) | <b>Early disease cT1- cT2; cT3a/b if middle or high cN0 (cN1 if high), MRF clear, no EMVI</b> → TEM, CRT or 'watch-and-wait' for fragile, high-risk patients or those rejecting radical surgery → MRI to re-evaluate tumour · TME in most cases (plus photographic record of specimen and assessment of TME quality) | <b>Intermediate disease cT3a/b very low, levators clear, MRF clear, cT3a/b in mid- or high rectum, cN1-2 (not extranodal), no EMVI</b> → TME alone or SCPRT/CRT if good quality mesorectal excision cannot be assured → MRI to re-evaluate tumour → 'Watch-and-wait' may be considered in high-risk patients if cCR achieved with CRT → TME in most cases (plus photographic record…) | <b>Locally advanced disease cT3c/d or very low, levators not threatened, MRF clear cT3c/d mid-rectum, cN1-N2 (extranodal), EMVI+</b> → SCPRT or CRT → MRI to re-evaluate tumour → 'Watch-and-wait' … if cCR achieved with CRT → TME (plus photographic record of specimen and assessment of TME quality) | <b>Advanced disease cT3 with any MRF involved, cT4b, levators threatened, lateral node+</b> → CRT · SCPRT plus FOLFOX and delay to surgery → MRI to re-evaluate tumour → TME (plus photographic record…) → Futher surgery if needed due to tumour overgrowth<br>รูปในสไลด์หน้า 57: แผนภูมิกล่องสีเขียว/ส้ม 5 คอลัมน์ตามระยะ<br>ลายมือ/ไฮไลต์หน้า 57: ลายมือน้ำเงินใต้แผนภูมิ \"Europe : personalized, individualized\" · ไม่มีขีดเส้น<br>สัญลักษณ์คณะ: ไม่มีสัญลักษณ์ที่พิมพ์มากับสไลด์ (ดาว/สามเหลี่ยม/วงกลม) และไม่มีกากบาท → ถือเป็นหน้าสำคัญทุกหน้า · ขีดเส้นแดง ไฮไลต์ชมพู ลายมือน้ำเงิน (หลัก) และลายมือขาว เป็นของผู้จด (78)",
+  "kimg": [
+   "l34_p57"
+  ],
+  "src": "L34 Colorectal Cancer · สไลด์หน้า 57 · ไม่มีสัญลักษณ์คณะ · ตัวพิมพ์ + รูป + ลายมือ/ไฮไลต์",
+  "tags": [
+   "Colorectal",
+   "Onco"
+  ],
+  "interp": "หญิง 64 ปี cT3b rectum ส่วนกลาง ต่อมสงสัย 1 ต่อม MRF ใส ไม่มี EMVI เพื่อนว่าต้องรักษาก่อนผ่าตัดเสมอ ถามว่า ESMO ยอมรับอะไร · ต้องรู้ว่า ESMO ให้ intermediate group ทำ TME อย่างเดียวได้ถ้ามั่นใจคุณภาพ",
+  "why": "แผนภูมิ ESMO ในสไลด์จัดกลุ่ม <b>intermediate</b> คือ cT3a/b ใน rectum ส่วนกลางหรือบน หรือ cN1–2 ที่ไม่มี extranodal spread <b>MRF ใส ไม่มี EMVI</b> ให้ <b>TME อย่างเดียว</b> หรือให้ short-course RT หรือ CRT ก่อนเฉพาะเมื่อ <b>ไม่มั่นใจว่าจะได้ TME คุณภาพดี</b> · เหตุผลคือ TME ที่สมบูรณ์ในก้อนที่ MRF ใสมีความเสี่ยงกลับเป็นซ้ำในเชิงกรานต่ำมาก ข้อมูลจาก MERCURY สนับสนุนว่าการคัดเลือกด้วย MRI เลี่ยงรังสีได้ในหลายราย · นี่คือแนวคิด <b>personalized</b> ของยุโรป · NCCN Rectal v2.2026 ยังให้การรักษาก่อนผ่าตัดเป็นหลักใน cT3 หรือ cN+ ส่วนใหญ่ แนวทางสองฝั่งจึงต่างกัน การเลือกขึ้นกับคุณภาพ MRI ความชำนาญของศูนย์ และความต้องการของผู้ป่วย · การให้ APR เพราะต่อมบวกไม่ถูก · สไลด์หน้า 57 <b>\"TME alone or SCPRT/CRT if good quality mesorectal excision cannot be assured\"</b>",
+  "wrong": {
+   "A": "ESMO ไม่ได้บังคับ chemoradiation ในกลุ่ม intermediate ที่ MRF ใส ขณะที่ NCCN ให้เป็นหลัก แนวทางจึงไม่ใช่บังคับทุกราย · จะถูกถ้าเป็นหญิงอายุ 64 ปีก้อน cT3 ที่ MRF ถูกคุกคาม หรือมี EMVI ซึ่งทุกแนวทางให้รักษาก่อนผ่าตัด",
+   "B": "ต่อมน้ำเหลืองบวกไม่ใช่ข้อบ่งชี้ของ APR การเลือก APR ขึ้นกับการลุกลามหูรูด · ไม่มีสถานการณ์ใดที่ต่อม mesorectum บวกอย่างเดียวบังคับให้ตัดหูรูด เพราะ TME เก็บต่อมได้ครบโดยไม่ต้องตัดหูรูดเมื่อก้อนไม่ติดหูรูด",
+   "D": "เคมีบำบัดแบบประคับประคองใช้กับโรคแพร่กระจายที่รักษาให้หายไม่ได้ ไม่ใช่ก้อนเฉพาะที่ที่ผ่าตัดได้ · จะถูกถ้าเป็นหญิงอายุ 64 ปีมะเร็ง rectum แพร่ไปตับ ปอด และเยื่อบุช่องท้องหลายตำแหน่งจนผ่าตัดไม่ได้",
+   "E": "การตัดเฉพาะที่ไม่ได้เก็บต่อมน้ำเหลือง ไม่เหมาะกับก้อน T3 ที่มีต่อมสงสัย · จะถูกถ้าเป็นหญิงอายุ 64 ปีก้อน cT1 sm1 ขนาด 2 cm ไม่มีต่อมโตและไม่มีลักษณะเสี่ยง ซึ่งตัดเฉพาะที่ด้วย TEM ได้"
+  },
+  "trap": "หลายคนจำว่า T3 หรือ N+ ต้องรักษาก่อนผ่าตัดเสมอ · ESMO ให้กลุ่ม <b>intermediate (MRF ใส ไม่มี EMVI)</b> ทำ <b>TME อย่างเดียว</b> ได้ถ้ามั่นใจคุณภาพการผ่าตัด",
+  "summary": [
+   "กลุ่ม intermediate ของ ESMO คือ cT3a/b ส่วนกลางหรือบน หรือ cN1–2 ไม่มี extranodal MRF ใส ไม่มี EMVI",
+   "ESMO ให้กลุ่มนี้ทำ TME อย่างเดียว หรือให้ SCPRT หรือ CRT ก่อนเมื่อไม่มั่นใจคุณภาพ TME",
+   "TME สมบูรณ์ในก้อนที่ MRF ใสมีความเสี่ยงกลับเป็นซ้ำในเชิงกรานต่ำมาก",
+   "ข้อมูลจาก MERCURY สนับสนุนการใช้ MRI คัดเลือกผู้ป่วยเพื่อเลี่ยงรังสีที่ไม่จำเป็น",
+   "NCCN ยังให้การรักษาก่อนผ่าตัดเป็นหลักใน cT3 หรือ cN+ แนวทางสองฝั่งจึงต่างกัน",
+   "การเลือกขึ้นกับคุณภาพ MRI ความชำนาญของศูนย์ และความต้องการของผู้ป่วย",
+   "ต่อมน้ำเหลืองบวกไม่ใช่ข้อบ่งชี้ของ APR ซึ่งการเลือก APR ขึ้นกับการลุกลามหูรูดเท่านั้น"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ C ความมั่นใจปานกลาง — สไลด์หน้า 57 ให้ intermediate disease ทำ TME alone หรือ SCPRT/CRT ถ้าไม่มั่นใจคุณภาพ ตรงกับ ESMO 2025 ที่ยังใช้แนวคิดนี้ แต่ NCCN Rectal v2.2026 ให้การรักษาก่อนผ่าตัดเป็นหลักใน cT3 หรือ cN+ คำตอบจึงถูกตามแนวทางยุโรปที่ถาม",
+  "mnemonic": "<b>'ยุโรป: ถุงใส + ศัลย์เก่ง = ตัดได้เลย'</b>",
+  "guide": "Hofheinz R-D, et al. Localised rectal cancer: ESMO Clinical Practice Guideline for diagnosis, treatment and follow-up (Ann Oncol 2025) · เดิม Glynne-Jones R, et al. Ann Oncol 2017;28(suppl 4):iv22–iv40; NCCN Clinical Practice Guidelines in Oncology: Rectal Cancer, Version 2.2026; Sabiston Textbook of Surgery 22nd ed. (2025) · Schwartz's Principles of Surgery 11th ed. (2019) · The ASCRS Textbook of Colon and Rectal Surgery 4th ed. (2022)",
+  "variants": [
+   "ชาย 62 ปี cT3b mid rectum MRF ใส ในศูนย์ที่ MRI คุณภาพไม่ดีและไม่มั่นใจ TME → ให้ SCPRT หรือ CRT ก่อน",
+   "หญิง 58 ปี cT3a rectum ส่วนบน cN0 MRF ใส ไม่มี EMVI → ESMO จัดเป็น early ผ่าตัดได้เลย",
+   "ชาย 66 ปี cT3b cN2 มี extranodal spread → ไม่ใช่ intermediate จัดเป็น locally advanced ต้องรักษาก่อนผ่าตัด",
+   "หญิง 61 ปีกลุ่ม intermediate หลัง TME พบ CRM บวก → พิจารณา chemoradiation หลังผ่าตัด"
+  ]
+ },
+ "106": {
+  "stem": "A 55-year-old man has cT4b rectal cancer invading the seminal vesicle with a positive lateral pelvic node. What is the appropriate treatment sequence?",
+  "opts": [
+   "Immediate TME then observation",
+   "Local excision then chemotherapy",
+   "Neoadjuvant therapy, MRI, then surgery",
+   "Palliative colostomy only for every patient",
+   "Surgery first, then radiotherapy if margin positive"
+  ],
+  "ans": 2,
+  "notes": "สไลด์หน้า 57 — ตัวพิมพ์: แผนภูมิ ESMO rectal cancer (Annals of Oncology, Volume 28, Issue suppl_4, July 2017, Pages iv22–iv40 · OXFORD UNIVERSITY PRESS): <b>Very early disease cT1, sm1 cN0</b> → Local RT may be used as an alternative to local surgery (+/- CRT) · TEM if pT1 and no adverse features · TEM plus perioperative CRT if adverse features present · TME if adverse histopathology (sm ≥ 2, G3, V1, L1) | <b>Early disease cT1- cT2; cT3a/b if middle or high cN0 (cN1 if high), MRF clear, no EMVI</b> → TEM, CRT or 'watch-and-wait' for fragile, high-risk patients or those rejecting radical surgery → MRI to re-evaluate tumour · TME in most cases (plus photographic record of specimen and assessment of TME quality) | <b>Intermediate disease cT3a/b very low, levators clear, MRF clear, cT3a/b in mid- or high rectum, cN1-2 (not extranodal), no EMVI</b> → TME alone or SCPRT/CRT if good quality mesorectal excision cannot be assured → MRI to re-evaluate tumour → 'Watch-and-wait' may be considered in high-risk patients if cCR achieved with CRT → TME in most cases (plus photographic record…) | <b>Locally advanced disease cT3c/d or very low, levators not threatened, MRF clear cT3c/d mid-rectum, cN1-N2 (extranodal), EMVI+</b> → SCPRT or CRT → MRI to re-evaluate tumour → 'Watch-and-wait' … if cCR achieved with CRT → TME (plus photographic record of specimen and assessment of TME quality) | <b>Advanced disease cT3 with any MRF involved, cT4b, levators threatened, lateral node+</b> → CRT · SCPRT plus FOLFOX and delay to surgery → MRI to re-evaluate tumour → TME (plus photographic record…) → Futher surgery if needed due to tumour overgrowth<br>รูปในสไลด์หน้า 57: แผนภูมิกล่องสีเขียว/ส้ม 5 คอลัมน์ตามระยะ<br>ลายมือ/ไฮไลต์หน้า 57: ลายมือน้ำเงินใต้แผนภูมิ \"Europe : personalized, individualized\" · ไม่มีขีดเส้น<br>สัญลักษณ์คณะ: ไม่มีสัญลักษณ์ที่พิมพ์มากับสไลด์ (ดาว/สามเหลี่ยม/วงกลม) และไม่มีกากบาท → ถือเป็นหน้าสำคัญทุกหน้า · ขีดเส้นแดง ไฮไลต์ชมพู ลายมือน้ำเงิน (หลัก) และลายมือขาว เป็นของผู้จด (78)",
+  "kimg": [
+   "l34_p57"
+  ],
+  "src": "L34 Colorectal Cancer · สไลด์หน้า 57 · ไม่มีสัญลักษณ์คณะ · ตัวพิมพ์ + รูป + ลายมือ/ไฮไลต์",
+  "tags": [
+   "Colorectal",
+   "Onco"
+  ],
+  "interp": "ชาย 55 ปีก้อน rectum cT4b ลุกลาม seminal vesicle และมีต่อม lateral pelvic บวก ถามลำดับการรักษาที่เหมาะ · ต้องรู้ว่ากลุ่ม advanced ต้องรักษาก่อนผ่าตัด แล้ว MRI ประเมินซ้ำ ก่อนผ่าตัดที่อาจขยายเกิน TME",
+  "why": "แผนภูมิ ESMO ในสไลด์จัด <b>advanced disease</b> คือ <b>cT3 ที่ MRF ถูกลุกลาม, cT4b, levator ถูกคุกคาม หรือ lateral node บวก</b> ให้ <b>การรักษาก่อนผ่าตัด</b> ด้วย CRT หรือ SCPRT ตามด้วย FOLFOX และเลื่อนการผ่าตัด แล้ว <b>MRI ประเมินซ้ำ</b> ก่อนผ่าตัด TME และผ่าตัดเพิ่มเมื่อก้อนยังลุกลามเกินขอบเขต · ก้อน T4b ที่ผ่าตัดทันทีจะได้ CRM บวกเกือบแน่นอน · ปัจจุบัน NCCN Rectal v2.2026 และ ESMO 2025 นิยม <b>total neoadjuvant therapy</b> ในกลุ่มนี้ เพราะ RAPIDO และ PRODIGE 23 ลดการแพร่กระจายไกลและเพิ่ม pCR · หลังรักษาอาจต้องผ่าตัดเกิน TME เช่น ตัด seminal vesicle หรือ pelvic exenteration และเลาะต่อมด้านข้าง · ต้องตรวจ MMR ก่อนเริ่ม · สไลด์หน้า 57 <b>\"Advanced disease cT3 with any MRF involved, cT4b, levators threatened, lateral node+\"</b>",
+  "wrong": {
+   "A": "การผ่าตัด TME ทันทีในก้อนที่ลุกลาม seminal vesicle ได้ CRM บวกเกือบแน่นอนและเสี่ยงกลับเป็นซ้ำ · จะถูกถ้าเป็นชายอายุ 55 ปีก้อน cT2N0 ส่วนกลาง MRF ใส ไม่มี EMVI ซึ่งจัดเป็น early และผ่าตัดได้เลย",
+   "B": "การตัดเฉพาะที่ไม่ได้เอา mesorectum ต่อม หรืออวัยวะที่ถูกลุกลามออก ไม่ใช่การรักษาก้อน T4b · ไม่มีสถานการณ์ใดที่ตัดเฉพาะที่ทางทวารเหมาะกับก้อน T4b ที่ลุกลามอวัยวะข้างเคียง เพราะขอบจะบวกและต่อมยังอยู่",
+   "D": "colostomy อย่างเดียวใช้เมื่อผ่าตัดเอาก้อนออกไม่ได้หรือมีการอุดตันในผู้ที่รักษาหายไม่ได้ ไม่ใช่ทุกราย · จะถูกถ้าเป็นชายอายุ 55 ปีที่ก้อนอุดตันลำไส้จนกินไม่ได้ ซึ่งทำ diverting colostomy ก่อนเริ่มการรักษาก่อนผ่าตัด",
+   "E": "การผ่าตัดก่อนแล้วค่อยให้รังสีด้อยกว่าการรักษาก่อนผ่าตัด และขอบที่บวกแล้วแก้ไขได้ยาก · ไม่มีสถานการณ์ใดที่การผ่าตัดก่อนเป็นมาตรฐานของ cT4b ที่ลุกลามอวัยวะ เพราะรังสีก่อนผ่าตัดดีกว่าหลังผ่าตัดทั้งการควบคุมโรคและผลข้างเคียง"
+  },
+  "trap": "ก้อนใหญ่ลุกลามชวนให้รีบผ่าตัดเอาออก · กลุ่ม <b>advanced (MRF+, cT4b, lateral node+)</b> ต้อง <b>รักษาก่อนผ่าตัด → MRI ซ้ำ → ผ่าตัด</b> ซึ่งปัจจุบันนิยม TNT",
+  "summary": [
+   "advanced disease คือ cT3 ที่ MRF ถูกลุกลาม cT4b levator ถูกคุกคาม หรือ lateral node บวก",
+   "กลุ่มนี้ต้องรักษาก่อนผ่าตัดด้วย CRT หรือ SCPRT ตามด้วยเคมีบำบัด แล้ว MRI ประเมินซ้ำ",
+   "การผ่าตัดทันทีในก้อนที่ลุกลามอวัยวะข้างเคียงได้ CRM บวกเกือบแน่นอนและกลับเป็นซ้ำสูง",
+   "ปัจจุบันนิยม total neoadjuvant therapy ตาม RAPIDO และ PRODIGE 23 ลดการแพร่กระจายไกล",
+   "หลังรักษาอาจต้องผ่าตัดเกิน TME เช่น ตัดอวัยวะข้างเคียงหรือ pelvic exenteration",
+   "lateral pelvic node ที่ยังโตหลังรักษาพิจารณาเลาะต่อมด้านข้างร่วมกับ TME",
+   "ต้องตรวจ MMR ก่อนเริ่ม เพราะ dMMR ใช้ immunotherapy เป็นการรักษาหลัก"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ C ความมั่นใจสูง — สไลด์หน้า 57 จัด advanced disease ให้ CRT หรือ SCPRT ร่วม FOLFOX แล้ว MRI ประเมินซ้ำก่อน TME ตรงกับแนวคิด TNT ใน ESMO 2025 และ NCCN Rectal v2.2026 สไลด์อ้าง ESMO 2017 แต่หลักการตรงกับฉบับปัจจุบัน",
+  "mnemonic": "<b>'ลุกลามมาก = ย่อก่อน ดูซ้ำ แล้วค่อยตัด'</b>",
+  "guide": "Hofheinz R-D, et al. Localised rectal cancer: ESMO Clinical Practice Guideline for diagnosis, treatment and follow-up (Ann Oncol 2025) · เดิม Glynne-Jones R, et al. Ann Oncol 2017;28(suppl 4):iv22–iv40; NCCN Clinical Practice Guidelines in Oncology: Rectal Cancer, Version 2.2026; Bahadoer RR, et al. RAPIDO (Lancet Oncol 2021;22:29–42) · Conroy T, et al. PRODIGE 23 (Lancet Oncol 2021;22:702–715) · Garcia-Aguilar J, et al. OPRA (J Clin Oncol 2022;40:2546–2556); Sabiston Textbook of Surgery 22nd ed. (2025) · Schwartz's Principles of Surgery 11th ed. (2019) · The ASCRS Textbook of Colon and Rectal Surgery 4th ed. (2022)",
+  "variants": [
+   "หญิง 60 ปี cT4b ลุกลามมดลูก หลัง TNT ก้อนยุบแต่ยังติด → ผ่าตัด TME ร่วมตัดมดลูก en bloc",
+   "ชาย 66 ปี cT3 MRF ถูกลุกลาม หลังรักษาก่อนผ่าตัด MRI พบลุกลามต่อมลูกหมากเพิ่ม → พิจารณา pelvic exenteration",
+   "หญิง 57 ปีก้อน advanced อุดตันลำไส้จนกินไม่ได้ → ทำ diverting colostomy ก่อนเริ่มรักษาก่อนผ่าตัด",
+   "ชาย 59 ปี lateral pelvic node ยังโตหลัง TNT → เลาะต่อม lateral pelvic ร่วมกับ TME"
+  ]
+ },
+ "107": {
+  "stem": "After neoadjuvant chemoradiation, how should a 60-year-old woman's rectal tumor be re-evaluated before deciding on surgery?",
+  "opts": [
+   "Plain abdominal radiograph",
+   "Serum CEA alone",
+   "Pelvic MRI",
+   "Barium enema",
+   "Bone scan"
+  ],
+  "ans": 2,
+  "notes": "สไลด์หน้า 57 — ตัวพิมพ์: แผนภูมิ ESMO rectal cancer (Annals of Oncology, Volume 28, Issue suppl_4, July 2017, Pages iv22–iv40 · OXFORD UNIVERSITY PRESS): <b>Very early disease cT1, sm1 cN0</b> → Local RT may be used as an alternative to local surgery (+/- CRT) · TEM if pT1 and no adverse features · TEM plus perioperative CRT if adverse features present · TME if adverse histopathology (sm ≥ 2, G3, V1, L1) | <b>Early disease cT1- cT2; cT3a/b if middle or high cN0 (cN1 if high), MRF clear, no EMVI</b> → TEM, CRT or 'watch-and-wait' for fragile, high-risk patients or those rejecting radical surgery → MRI to re-evaluate tumour · TME in most cases (plus photographic record of specimen and assessment of TME quality) | <b>Intermediate disease cT3a/b very low, levators clear, MRF clear, cT3a/b in mid- or high rectum, cN1-2 (not extranodal), no EMVI</b> → TME alone or SCPRT/CRT if good quality mesorectal excision cannot be assured → MRI to re-evaluate tumour → 'Watch-and-wait' may be considered in high-risk patients if cCR achieved with CRT → TME in most cases (plus photographic record…) | <b>Locally advanced disease cT3c/d or very low, levators not threatened, MRF clear cT3c/d mid-rectum, cN1-N2 (extranodal), EMVI+</b> → SCPRT or CRT → MRI to re-evaluate tumour → 'Watch-and-wait' … if cCR achieved with CRT → TME (plus photographic record of specimen and assessment of TME quality) | <b>Advanced disease cT3 with any MRF involved, cT4b, levators threatened, lateral node+</b> → CRT · SCPRT plus FOLFOX and delay to surgery → MRI to re-evaluate tumour → TME (plus photographic record…) → Futher surgery if needed due to tumour overgrowth<br>รูปในสไลด์หน้า 57: แผนภูมิกล่องสีเขียว/ส้ม 5 คอลัมน์ตามระยะ<br>ลายมือ/ไฮไลต์หน้า 57: ลายมือน้ำเงินใต้แผนภูมิ \"Europe : personalized, individualized\" · ไม่มีขีดเส้น<br>สัญลักษณ์คณะ: ไม่มีสัญลักษณ์ที่พิมพ์มากับสไลด์ (ดาว/สามเหลี่ยม/วงกลม) และไม่มีกากบาท → ถือเป็นหน้าสำคัญทุกหน้า · ขีดเส้นแดง ไฮไลต์ชมพู ลายมือน้ำเงิน (หลัก) และลายมือขาว เป็นของผู้จด (78)",
+  "kimg": [
+   "l34_p57"
+  ],
+  "src": "L34 Colorectal Cancer · สไลด์หน้า 57 · ไม่มีสัญลักษณ์คณะ · ตัวพิมพ์ + รูป + ลายมือ/ไฮไลต์",
+  "tags": [
+   "Colorectal",
+   "Onco"
+  ],
+  "interp": "หลัง chemoradiation ก่อนผ่าตัดในหญิง 60 ปี ถามวิธีประเมินก้อนซ้ำก่อนตัดสินผ่าตัด · ต้องรู้ว่า MRI pelvis ใช้ประเมินซ้ำ ร่วมกับส่องกล้องและ DRE",
+  "why": "ทุกคอลัมน์ของแผนภูมิ ESMO ในสไลด์ที่มีการรักษาก่อนผ่าตัดมีขั้น <b>MRI to re-evaluate tumour</b> ก่อนตัดสินการผ่าตัดหรือ watch-and-wait · <b>pelvic MRI</b> หลังรักษาดูการยุบของก้อน ระยะห่างจาก mesorectal fascia ต่อมน้ำเหลือง EMVI และให้คะแนนการตอบสนองแบบ <b>MRI tumor regression grade (mrTRG)</b> · ใช้ร่วมกับ <b>ส่องกล้องและ DRE</b> เพื่อดูว่าเยื่อบุหายเป็นแผลเป็นขาวเรียบหรือยังมีก้อน ซึ่งทั้งสามอย่างประกอบกันจึงจะบอก clinical complete response ได้ · การประเมินมักทำราว 6–12 สัปดาห์หลังรังสี และหลังจบ TNT · ผลใช้ตัดสินว่าผ่าตัด TME ได้หรือไม่ ต้องขยายการผ่าตัดเกินขอบเขตเดิมหรือไม่ หรือเข้าเกณฑ์ watch-and-wait · CEA ใช้ประกอบแต่ไม่บอกก้อนเฉพาะที่ · สไลด์หน้า 57 <b>\"MRI to re-evaluate tumour\"</b>",
+  "wrong": {
+   "A": "ภาพรังสีช่องท้องธรรมดาไม่เห็นก้อนหรือ mesorectum ใช้ดูลำไส้อุดตันหรือลมรั่ว · จะถูกถ้าเป็นหญิงอายุ 60 ปีที่ระหว่างรังสีเกิดท้องอืดมาก ปวดบิด ไม่ผายลม และต้องการดูว่ามีลำไส้อุดตันหรือไม่",
+   "B": "CEA สะท้อนปริมาณมะเร็งทั้งตัวแต่ไม่บอกการตอบสนองของก้อนเฉพาะที่หรือระยะถึง fascia · ไม่มีสถานการณ์ใดที่ CEA อย่างเดียวใช้ตัดสินการผ่าตัดหลัง chemoradiation เพราะ CEA ปกติได้แม้ยังมีก้อนเหลือ",
+   "D": "barium enema ไม่เห็น mesorectum ต่อมน้ำเหลือง หรือ mesorectal fascia ไม่มีบทบาทในการประเมินหลังรักษา · ไม่มีสถานการณ์ใดที่ barium enema ใช้ประเมินการตอบสนองของมะเร็ง rectum หลัง chemoradiation เพราะไม่ให้ข้อมูลนอกผนังลำไส้",
+   "E": "bone scan ใช้เมื่อมีอาการหรือสงสัยกระดูก ไม่ใช่การประเมินก้อนเฉพาะที่ · จะถูกถ้าเป็นหญิงอายุ 60 ปีที่ระหว่างรักษามีปวดหลังเฉพาะที่ใหม่และ ALP สูงขึ้น ซึ่งสงสัยการแพร่กระจายไปกระดูก"
+  },
+  "trap": "CEA เป็นตัวติดตามที่คุ้นจึงถูกใช้แทนภาพ · การประเมินหลังรักษาก่อนผ่าตัดใช้ <b>MRI pelvis</b> ร่วมกับส่องกล้องและ DRE เพื่อดูก้อนและระยะถึง fascia",
+  "summary": [
+   "หลังรักษาก่อนผ่าตัดต้อง MRI pelvis ประเมินซ้ำก่อนตัดสินผ่าตัดหรือ watch-and-wait",
+   "MRI ดูการยุบของก้อน ระยะถึง mesorectal fascia ต่อมน้ำเหลือง EMVI และให้คะแนน mrTRG",
+   "ใช้ร่วมกับส่องกล้องและ DRE ทั้งสามอย่างประกอบกันจึงบอก clinical complete response ได้",
+   "การประเมินมักทำราว 6–12 สัปดาห์หลังรังสี และหลังจบ total neoadjuvant therapy",
+   "ผลใช้ตัดสินว่าทำ TME ได้ ต้องขยายการผ่าตัด หรือเข้าเกณฑ์ watch-and-wait",
+   "CEA ใช้ประกอบการประเมินได้ แต่ไม่บอกการตอบสนองของก้อนเฉพาะที่หรือระยะถึง fascia",
+   "ทุกคอลัมน์ของแผนภูมิ ESMO ที่มีการรักษาก่อนผ่าตัดมีขั้น MRI to re-evaluate tumour"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ C ความมั่นใจสูง — สไลด์หน้า 57 ใส่ MRI to re-evaluate tumour หลังการรักษาก่อนผ่าตัดทุกกลุ่ม ตรงกับ ESMO 2025 และ NCCN Rectal v2.2026 ที่ใช้ MRI ร่วมกล้องและ DRE ประเมินการตอบสนอง ไม่มีจุดที่สไลด์ต่าง",
+  "mnemonic": "<b>'หลังฉาย ต้อง MRI + กล้อง + นิ้ว'</b> — ก่อนตัดสินใจตัดหรือรอ",
+  "guide": "Hofheinz R-D, et al. Localised rectal cancer: ESMO Clinical Practice Guideline for diagnosis, treatment and follow-up (Ann Oncol 2025) · เดิม Glynne-Jones R, et al. Ann Oncol 2017;28(suppl 4):iv22–iv40; NCCN Clinical Practice Guidelines in Oncology: Rectal Cancer, Version 2.2026; Sabiston Textbook of Surgery 22nd ed. (2025) · Schwartz's Principles of Surgery 11th ed. (2019) · The ASCRS Textbook of Colon and Rectal Surgery 4th ed. (2022)",
+  "variants": [
+   "ชาย 63 ปีหลัง chemoradiation MRI พบ mrTRG 1 กล้องเห็นแผลเป็นขาวเรียบ DRE ปกติ → เข้าเกณฑ์ clinical complete response",
+   "หญิง 66 ปีหลังรักษา MRI ยังมีก้อนเหลือชัดใกล้ fascia → ผ่าตัด TME โดยวางแผนให้ได้ CRM ใส",
+   "ชาย 58 ปีหลังรังสี 4 สัปดาห์ก้อนยังยุบไม่สุด → ประเมินซ้ำได้อีกครั้งเพราะการยุบดำเนินต่อหลายสัปดาห์",
+   "หญิง 70 ปีหลัง TNT CEA ปกติแต่ MRI ยังมีก้อนเหลือ → ตัดสินตาม MRI และกล้อง ไม่ใช่ CEA"
+  ]
+ },
+ "108": {
+  "stem": "After chemoradiation, a 70-year-old man with low rectal cancer has a clinical complete response on endoscopy, digital examination, and MRI. He wishes to avoid a stoma. Which option is reasonable?",
+  "opts": [
+   "Immediate APR regardless of the response seen",
+   "Stop all further follow-up",
+   "Local radiotherapy boost then discharge",
+   "Watch-and-wait with intensive surveillance",
+   "Repeat chemoradiation to full dose again"
+  ],
+  "ans": 3,
+  "notes": "สไลด์หน้า 57 — ตัวพิมพ์: แผนภูมิ ESMO rectal cancer (Annals of Oncology, Volume 28, Issue suppl_4, July 2017, Pages iv22–iv40 · OXFORD UNIVERSITY PRESS): <b>Very early disease cT1, sm1 cN0</b> → Local RT may be used as an alternative to local surgery (+/- CRT) · TEM if pT1 and no adverse features · TEM plus perioperative CRT if adverse features present · TME if adverse histopathology (sm ≥ 2, G3, V1, L1) | <b>Early disease cT1- cT2; cT3a/b if middle or high cN0 (cN1 if high), MRF clear, no EMVI</b> → TEM, CRT or 'watch-and-wait' for fragile, high-risk patients or those rejecting radical surgery → MRI to re-evaluate tumour · TME in most cases (plus photographic record of specimen and assessment of TME quality) | <b>Intermediate disease cT3a/b very low, levators clear, MRF clear, cT3a/b in mid- or high rectum, cN1-2 (not extranodal), no EMVI</b> → TME alone or SCPRT/CRT if good quality mesorectal excision cannot be assured → MRI to re-evaluate tumour → 'Watch-and-wait' may be considered in high-risk patients if cCR achieved with CRT → TME in most cases (plus photographic record…) | <b>Locally advanced disease cT3c/d or very low, levators not threatened, MRF clear cT3c/d mid-rectum, cN1-N2 (extranodal), EMVI+</b> → SCPRT or CRT → MRI to re-evaluate tumour → 'Watch-and-wait' … if cCR achieved with CRT → TME (plus photographic record of specimen and assessment of TME quality) | <b>Advanced disease cT3 with any MRF involved, cT4b, levators threatened, lateral node+</b> → CRT · SCPRT plus FOLFOX and delay to surgery → MRI to re-evaluate tumour → TME (plus photographic record…) → Futher surgery if needed due to tumour overgrowth<br>รูปในสไลด์หน้า 57: แผนภูมิกล่องสีเขียว/ส้ม 5 คอลัมน์ตามระยะ<br>ลายมือ/ไฮไลต์หน้า 57: ลายมือน้ำเงินใต้แผนภูมิ \"Europe : personalized, individualized\" · ไม่มีขีดเส้น<br>สัญลักษณ์คณะ: ไม่มีสัญลักษณ์ที่พิมพ์มากับสไลด์ (ดาว/สามเหลี่ยม/วงกลม) และไม่มีกากบาท → ถือเป็นหน้าสำคัญทุกหน้า · ขีดเส้นแดง ไฮไลต์ชมพู ลายมือน้ำเงิน (หลัก) และลายมือขาว เป็นของผู้จด (78)",
+  "kimg": [
+   "l34_p57"
+  ],
+  "src": "L34 Colorectal Cancer · สไลด์หน้า 57 · ไม่มีสัญลักษณ์คณะ · ตัวพิมพ์ + รูป + ลายมือ/ไฮไลต์",
+  "tags": [
+   "Colorectal",
+   "Onco"
+  ],
+  "interp": "หลัง chemoradiation ชาย 70 ปีก้อน rectum ต่ำตอบสนองสมบูรณ์ทางคลินิกทั้งกล้อง DRE และ MRI ต้องการเลี่ยง stoma ถามทางเลือกที่สมเหตุผล · ต้องรู้ว่าเฝ้าติดตามแบบ watch-and-wait ได้ถ้าติดตามเข้มงวด",
+  "why": "แผนภูมิ ESMO ในสไลด์ระบุว่า <b>watch-and-wait</b> พิจารณาได้เมื่อได้ <b>clinical complete response (cCR) หลัง CRT</b> โดยเฉพาะในผู้เสี่ยงสูงต่อการผ่าตัดหรือไม่ต้องการผ่าตัดใหญ่ · ปัจจุบัน ESMO 2025 และ NCCN Rectal v2.2026 ยอมรับ <b>organ preservation</b> เป็นทางเลือกในศูนย์ที่พร้อม หลังข้อมูลจาก OPRA และ International Watch & Wait Database · ผู้ป่วยราว 25–30% จะมีก้อนกลับโต (regrowth) ส่วนใหญ่ใน 2 ปีแรกและอยู่ที่ผนังลำไส้ ซึ่งผ่าตัด salvage ได้เกือบทั้งหมด · จึงต้อง <b>ติดตามเข้มงวด</b> ด้วย DRE ส่องกล้อง และ MRI ทุก 3–4 เดือนใน 2 ปีแรก ร่วมกับ CEA และ CT ตามระยะ · ผู้ป่วยต้องยอมรับและมาตามนัดได้ · ชายในโจทย์มีก้อนต่ำที่ถ้าผ่าตัดต้อง APR การเฝ้าดูจึงอาจเลี่ยง stoma ได้ · สไลด์หน้า 57 <b>\"'Watch-and-wait' may be considered in high-risk patients if cCR achieved with CRT\"</b>",
+  "wrong": {
+   "A": "APR ทันทีแม้ได้ cCR เป็นทางเลือกมาตรฐานเดิม แต่ไม่ใช่ทางเดียวในผู้ที่ต้องการเลี่ยง stoma · จะถูกถ้าเป็นชายอายุ 70 ปีที่หลังรักษายังมีก้อนเหลือชัดบน MRI และกล้อง ลุกลามหูรูด ซึ่งต้องผ่าตัด APR",
+   "B": "การหยุดติดตามทั้งหมดเสี่ยงพลาดก้อนกลับโตซึ่งเกิดได้ราว 25–30% · ไม่มีสถานการณ์ใดที่ผู้ป่วย watch-and-wait ควรหยุดการติดตาม เพราะการพบก้อนกลับโตเร็วคือสิ่งที่ทำให้ผ่าตัด salvage ได้ทันเวลา",
+   "C": "การให้รังสีเสริมแล้วจำหน่ายไม่ใช่แนวทางมาตรฐาน และยังต้องติดตามอยู่ดี · จะถูกถ้าเป็นชายอายุ 85 ปีผ่าตัดไม่ได้ที่ยังมีก้อนเล็กเหลือหลัง CRT ซึ่งพิจารณา contact brachytherapy เพิ่มเพื่อคุมก้อนเฉพาะที่",
+   "E": "การให้ chemoradiation เต็มขนาดซ้ำเกินขีดจำกัดความทนของเนื้อเยื่อปกติ และไม่จำเป็นเมื่อได้ cCR · ไม่มีสถานการณ์ใดที่ให้ CRT เต็มขนาดซ้ำทันทีในผู้ที่ได้ cCR เพราะไม่มีก้อนให้รักษาและเพิ่มพิษต่ออวัยวะในเชิงกรานมาก"
+  },
+  "trap": "การไม่ผ่าตัดมะเร็งดูเสี่ยงจนเลือก APR ทันที · ผู้ที่ได้ <b>cCR</b> และต้องการเลี่ยง stoma เลือก <b>watch-and-wait</b> ได้ถ้า <b>ติดตามเข้มงวด</b> ในศูนย์ที่พร้อม",
+  "summary": [
+   "watch-and-wait พิจารณาได้เมื่อได้ clinical complete response หลังรักษาก่อนผ่าตัด",
+   "cCR ต้องดูทั้ง DRE ส่องกล้องเห็นแผลเป็นขาวเรียบ และ MRI ที่ไม่มีก้อนเหลือ",
+   "ก้อนกลับโตราว 25–30% ส่วนใหญ่ใน 2 ปีแรก และผ่าตัด salvage ได้เกือบทั้งหมด",
+   "ติดตามเข้มงวดด้วย DRE ส่องกล้อง และ MRI ทุก 3–4 เดือนใน 2 ปีแรก ร่วมกับ CEA และ CT",
+   "OPRA และ International Watch & Wait Database สนับสนุน organ preservation ในศูนย์ที่พร้อม",
+   "ผู้ป่วยต้องยอมรับความเสี่ยงและมาตามนัดได้สม่ำเสมอ จึงจะเหมาะกับ watch-and-wait",
+   "ประโยชน์หลักคือเลี่ยงการผ่าตัดใหญ่ stoma และผลข้างเคียงต่อลำไส้และเพศ"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ D ความมั่นใจสูง — สไลด์หน้า 57 ให้ watch-and-wait เมื่อได้ cCR หลัง CRT ซึ่ง ESMO 2025 และ NCCN Rectal v2.2026 ยอมรับ organ preservation เป็นทางเลือก สไลด์จำกัดไว้ในผู้เสี่ยงสูง ส่วนปัจจุบันขยายถึงผู้ที่ต้องการเลี่ยงผ่าตัดด้วย",
+  "mnemonic": "<b>'หายหมด รอได้ แต่ต้องดูถี่'</b> — cCR → W&W + intensive follow-up",
+  "guide": "Hofheinz R-D, et al. Localised rectal cancer: ESMO Clinical Practice Guideline for diagnosis, treatment and follow-up (Ann Oncol 2025) · เดิม Glynne-Jones R, et al. Ann Oncol 2017;28(suppl 4):iv22–iv40; NCCN Clinical Practice Guidelines in Oncology: Rectal Cancer, Version 2.2026; Bahadoer RR, et al. RAPIDO (Lancet Oncol 2021;22:29–42) · Conroy T, et al. PRODIGE 23 (Lancet Oncol 2021;22:702–715) · Garcia-Aguilar J, et al. OPRA (J Clin Oncol 2022;40:2546–2556); Sabiston Textbook of Surgery 22nd ed. (2025) · Schwartz's Principles of Surgery 11th ed. (2019) · The ASCRS Textbook of Colon and Rectal Surgery 4th ed. (2022)",
+  "variants": [
+   "หญิง 66 ปีระหว่าง watch-and-wait ปีแรก กล้องพบก้อนเล็กกลับโตที่ผนัง → ผ่าตัด salvage TME ทันที",
+   "ชาย 61 ปีหลังรักษามีแผลเล็กเหลือ MRI ไม่ชัด → near-complete response ประเมินซ้ำอีก 6–8 สัปดาห์",
+   "หญิง 72 ปีได้ cCR แต่บ้านไกลมาตามนัดไม่ได้ → ไม่เหมาะกับ watch-and-wait ควรผ่าตัด",
+   "ชาย 59 ปี watch-and-wait มา 3 ปีไม่มีก้อนกลับโต → ความเสี่ยงลดลงมาก ยืดช่วงตรวจได้แต่ติดตามถึง 5 ปี"
+  ]
+ },
+ "109": {
+  "stem": "A 63-year-old woman asks why her rectal cancer plan differs from her friend's. Which principle does the European approach emphasize?",
+  "opts": [
+   "The same radiotherapy for every patient",
+   "Surgery alone for all stages",
+   "Personalized, risk-adapted treatment",
+   "Chemotherapy only for all patients",
+   "Treatment chosen by tumor size alone"
+  ],
+  "ans": 2,
+  "notes": "สไลด์หน้า 57 — ตัวพิมพ์: แผนภูมิ ESMO rectal cancer (Annals of Oncology, Volume 28, Issue suppl_4, July 2017, Pages iv22–iv40 · OXFORD UNIVERSITY PRESS): <b>Very early disease cT1, sm1 cN0</b> → Local RT may be used as an alternative to local surgery (+/- CRT) · TEM if pT1 and no adverse features · TEM plus perioperative CRT if adverse features present · TME if adverse histopathology (sm ≥ 2, G3, V1, L1) | <b>Early disease cT1- cT2; cT3a/b if middle or high cN0 (cN1 if high), MRF clear, no EMVI</b> → TEM, CRT or 'watch-and-wait' for fragile, high-risk patients or those rejecting radical surgery → MRI to re-evaluate tumour · TME in most cases (plus photographic record of specimen and assessment of TME quality) | <b>Intermediate disease cT3a/b very low, levators clear, MRF clear, cT3a/b in mid- or high rectum, cN1-2 (not extranodal), no EMVI</b> → TME alone or SCPRT/CRT if good quality mesorectal excision cannot be assured → MRI to re-evaluate tumour → 'Watch-and-wait' may be considered in high-risk patients if cCR achieved with CRT → TME in most cases (plus photographic record…) | <b>Locally advanced disease cT3c/d or very low, levators not threatened, MRF clear cT3c/d mid-rectum, cN1-N2 (extranodal), EMVI+</b> → SCPRT or CRT → MRI to re-evaluate tumour → 'Watch-and-wait' … if cCR achieved with CRT → TME (plus photographic record of specimen and assessment of TME quality) | <b>Advanced disease cT3 with any MRF involved, cT4b, levators threatened, lateral node+</b> → CRT · SCPRT plus FOLFOX and delay to surgery → MRI to re-evaluate tumour → TME (plus photographic record…) → Futher surgery if needed due to tumour overgrowth<br>รูปในสไลด์หน้า 57: แผนภูมิกล่องสีเขียว/ส้ม 5 คอลัมน์ตามระยะ<br>ลายมือ/ไฮไลต์หน้า 57: ลายมือน้ำเงินใต้แผนภูมิ \"Europe : personalized, individualized\" · ไม่มีขีดเส้น<br>สัญลักษณ์คณะ: ไม่มีสัญลักษณ์ที่พิมพ์มากับสไลด์ (ดาว/สามเหลี่ยม/วงกลม) และไม่มีกากบาท → ถือเป็นหน้าสำคัญทุกหน้า · ขีดเส้นแดง ไฮไลต์ชมพู ลายมือน้ำเงิน (หลัก) และลายมือขาว เป็นของผู้จด (78)",
+  "kimg": [
+   "l34_p57"
+  ],
+  "src": "L34 Colorectal Cancer · สไลด์หน้า 57 · ไม่มีสัญลักษณ์คณะ · ตัวพิมพ์ + รูป + ลายมือ/ไฮไลต์",
+  "tags": [
+   "Colorectal",
+   "Onco"
+  ],
+  "interp": "หญิง 63 ปีถามว่าทำไมแผนรักษามะเร็ง rectum ของเธอต่างจากเพื่อน ถามหลักที่แนวทางยุโรปเน้น · ต้องรู้ว่า ESMO ใช้การรักษาเฉพาะบุคคลตามความเสี่ยงจาก MRI และความต้องการของผู้ป่วย",
+  "why": "ลายมือใต้แผนภูมิ ESMO ในสไลด์สรุปว่าแนวทางยุโรปเป็น <b>personalized, individualized</b> · แผนภูมิแบ่งผู้ป่วยเป็นห้ากลุ่ม คือ very early, early, intermediate, locally advanced และ advanced ตาม <b>ข้อมูล MRI</b> ได้แก่ T sub-stage, ระยะห่างจาก MRF, EMVI, ต่อมน้ำเหลือง, levator และ lateral node แล้วเลือกการรักษาตามความเสี่ยงของแต่ละกลุ่ม ตั้งแต่ตัดเฉพาะที่ TME อย่างเดียว ไปจนถึง CRT หรือ SCPRT ร่วมเคมีบำบัด และ watch-and-wait · ปัจจุบันการรักษาเฉพาะบุคคลขยายไปถึง <b>biomarker</b> เช่น dMMR ที่ใช้ immunotherapy และ <b>ความต้องการของผู้ป่วย</b> เช่น การเก็บอวัยวะ · ผู้ป่วยสองคนที่เป็นมะเร็ง rectum เหมือนกันจึงอาจได้แผนต่างกันโดยสิ้นเชิง · การตัดสินต้องผ่านทีมสหสาขาวิชาชีพ · ลายมือสไลด์หน้า 57 <b>\"Europe : personalized, individualized\"</b>",
+  "wrong": {
+   "A": "การให้รังสีเหมือนกันทุกรายเป็นแนวคิดเก่าที่ทำให้ผู้ป่วยระยะแรกได้ผลข้างเคียงโดยไม่จำเป็น · ไม่มีสถานการณ์ใดที่แนวทางยุโรปให้รังสีเหมือนกันทุกราย เพราะ ESMO แบ่งกลุ่มตาม MRI แล้วเลือกการรักษาตามความเสี่ยง",
+   "B": "การผ่าตัดอย่างเดียวเหมาะกับกลุ่ม early หรือ intermediate บางราย ไม่ใช่ทุกระยะ · จะถูกถ้าเป็นหญิงอายุ 63 ปีก้อน cT2N0 MRF ใส ไม่มี EMVI ซึ่งจัดเป็น early และทำ TME ได้เลยตาม ESMO",
+   "D": "เคมีบำบัดอย่างเดียวไม่ใช่การรักษาหายของมะเร็ง rectum เฉพาะที่ใน pMMR · จะถูกถ้าเป็นหญิงอายุ 63 ปีมะเร็ง rectum แพร่กระจายหลายอวัยวะที่ผ่าตัดไม่ได้ ซึ่งใช้การรักษาทั้งระบบเป็นหลัก",
+   "E": "ขนาดก้อนอย่างเดียวไม่ใช่เกณฑ์ ESMO ใช้หลายปัจจัยจาก MRI เช่น MRF, EMVI และต่อม · ไม่มีสถานการณ์ใดที่ขนาดก้อนอย่างเดียวกำหนดการรักษาตาม ESMO เพราะก้อนเล็กที่มี EMVI เสี่ยงกว่าก้อนใหญ่ที่ MRF ใส"
+  },
+  "trap": "แนวทางมาตรฐานชวนให้คิดว่าทุกคนได้การรักษาเหมือนกัน · ลายมือในสไลด์สรุปว่ายุโรปเน้น <b>personalized, individualized</b> ตามความเสี่ยงจาก MRI",
+  "summary": [
+   "ลายมือในสไลด์สรุปว่าแนวทางยุโรปเป็นแบบ personalized และ individualized",
+   "ESMO แบ่งผู้ป่วยเป็นห้ากลุ่มตาม MRI ตั้งแต่ very early ถึง advanced",
+   "ปัจจัยจาก MRI ได้แก่ T sub-stage, MRF, EMVI, ต่อมน้ำเหลือง, levator และ lateral node",
+   "การรักษาเลือกตามกลุ่ม ตั้งแต่ตัดเฉพาะที่ TME อย่างเดียว จนถึงรักษาก่อนผ่าตัดเต็มรูปแบบ",
+   "การรักษาเฉพาะบุคคลปัจจุบันรวม biomarker เช่น dMMR ที่ใช้ immunotherapy",
+   "ความต้องการของผู้ป่วย เช่น การเก็บอวัยวะ เป็นส่วนหนึ่งของการตัดสินใจ",
+   "การตัดสินแผนรักษาต้องผ่านทีมสหสาขาวิชาชีพทุกราย ได้แก่ ศัลยแพทย์ อายุรแพทย์ และรังสีแพทย์"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ C ความมั่นใจสูง — ลายมือสไลด์หน้า 57 เขียนว่า Europe: personalized, individualized ใต้แผนภูมิ ESMO 2017 ซึ่ง ESMO 2025 ยังใช้หลักเดียวกันและขยายไปถึง biomarker และการเก็บอวัยวะ ไม่มีจุดที่สไลด์ต่าง",
+  "mnemonic": "<b>'คนละก้อน คนละแผน'</b> — personalized, risk-adapted",
+  "guide": "Hofheinz R-D, et al. Localised rectal cancer: ESMO Clinical Practice Guideline for diagnosis, treatment and follow-up (Ann Oncol 2025) · เดิม Glynne-Jones R, et al. Ann Oncol 2017;28(suppl 4):iv22–iv40; NCCN Clinical Practice Guidelines in Oncology: Rectal Cancer, Version 2.2026; Sabiston Textbook of Surgery 22nd ed. (2025) · Schwartz's Principles of Surgery 11th ed. (2019) · The ASCRS Textbook of Colon and Rectal Surgery 4th ed. (2022)",
+  "variants": [
+   "ชาย 64 ปีก้อน cT3b MRF ใส แต่มี EMVI → แม้ก้อนไม่ใหญ่ EMVI ทำให้เสี่ยงสูงขึ้น ต้องรักษาก่อนผ่าตัด",
+   "หญิง 58 ปีต้องการเก็บอวัยวะอย่างมาก ก้อนต่ำ → TNT แล้วประเมินเพื่อ watch-and-wait เป็นทางเลือก",
+   "ชาย 66 ปีแผนรักษาผ่านทีมสหสาขาวิชาชีพ → ลดการรักษาที่ไม่เหมาะและเพิ่มคุณภาพผลลัพธ์",
+   "หญิง 60 ปีผล MMR เป็น dMMR → แผนเปลี่ยนเป็น immunotherapy ซึ่งเป็นตัวอย่างการรักษาตาม biomarker"
+  ]
+ },
+ "110": {
+  "stem": "A 38-year-old woman has locally advanced mid-rectal cancer that is mismatch repair–deficient. What is the preferred initial treatment?",
+  "opts": [
+   "Long-course chemoradiation then TME",
+   "PD-1 inhibitor immunotherapy",
+   "Immediate abdominoperineal resection",
+   "FOLFOX then chemoradiation then TME",
+   "Short-course radiotherapy then TME"
+  ],
+  "ans": 1,
+  "notes": "สไลด์หน้า 58 — ตัวพิมพ์: The NEW ENGLAND JOURNAL of MEDICINE · ESTABLISHED IN 1812 · JUNE 23, 2022 · VOL. 386 NO. 25 · <b>PD-1 Blockade in Mismatch Repair–Deficient, Locally Advanced Rectal Cancer</b><br>รูปในสไลด์หน้า 58: หัวบทความ NEJM (Cercek et al. — dostarlimab)<br>ลายมือ/ไฮไลต์หน้า 58: ไฮไลต์ชมพูทับ PD-1 Blockade in Mismatch Repair–Deficient · ไม่มีลายมือ<br>สไลด์หน้า 59 — ตัวพิมพ์: ตาราง Baseline · 3 Mo · 6 Mo × Endoscopy · Rectal MRI · FDG-PET<br>รูปในสไลด์หน้า 59: ภาพผู้ป่วยรายที่ 1 จาก NEJM 2022: ก้อน rectum ขนาดใหญ่ (baseline) → 3 เดือนยุบลง → 6 เดือนหายหมดทั้งส่องกล้อง MRI (ลูกศรขาว) และ PET (complete clinical response หลัง dostarlimab)<br>ลายมือ/ไฮไลต์หน้า 59: ไม่มีลายมือ/ขีดเส้น<br>สไลด์หน้า 60 — ตัวพิมพ์: ตาราง Baseline · 3 Mo · 6 Mo × Endoscopy · Rectal MRI · FDG-PET<br>รูปในสไลด์หน้า 60: ภาพผู้ป่วยรายที่ 2 จาก NEJM 2022 ก้อนเลือดออกขรุขระ → ยุบ → หาย (cCR) ทั้ง 3 วิธี<br>ลายมือ/ไฮไลต์หน้า 60: ไม่มีลายมือ/ขีดเส้น<br>สัญลักษณ์คณะ: ไม่มีสัญลักษณ์ที่พิมพ์มากับสไลด์ (ดาว/สามเหลี่ยม/วงกลม) และไม่มีกากบาท → ถือเป็นหน้าสำคัญทุกหน้า · ขีดเส้นแดง ไฮไลต์ชมพู ลายมือน้ำเงิน (หลัก) และลายมือขาว เป็นของผู้จด (78)",
+  "kimg": [
+   "l34_p58",
+   "l34_p59",
+   "l34_p60"
+  ],
+  "src": "L34 Colorectal Cancer · สไลด์หน้า 58, 59, 60 · ไม่มีสัญลักษณ์คณะ · ตัวพิมพ์ + รูป + ลายมือ/ไฮไลต์",
+  "tags": [
+   "Colorectal",
+   "Onco"
+  ],
+  "interp": "หญิง 38 ปีมะเร็ง rectum ส่วนกลางลุกลามเฉพาะที่ เป็น dMMR ถามการรักษาแรกที่แนะนำ · ต้องรู้ว่า dMMR ตอบสนองต่อ PD-1 inhibitor ได้ดีมาก จนหายหมดโดยไม่ต้องรังสีหรือผ่าตัด",
+  "why": "บทความ NEJM ปี 2022 ในสไลด์ของ <b>Cercek</b> ให้ <b>dostarlimab</b> (PD-1 inhibitor) 6 เดือนแก่ผู้ป่วยมะเร็ง rectum ระยะลุกลามเฉพาะที่ที่เป็น <b>mismatch repair–deficient</b> ผลคือ <b>ทุกรายที่ครบการรักษาได้ clinical complete response</b> ภาพในสไลด์แสดงก้อนที่หายไปทั้งส่องกล้อง MRI และ PET ที่ 6 เดือน โดยไม่ต้องรังสี เคมีบำบัด หรือผ่าตัด · NCCN Rectal v2.2026 จึงให้ <b>checkpoint inhibitor เป็นการรักษาแรก</b> ใน dMMR/MSI-H ระยะลุกลามเฉพาะที่ · เหตุที่ได้ผลคือ dMMR มี mutation จำนวนมาก สร้าง neoantigen ที่ภูมิคุ้มกันจดจำได้ · มะเร็ง dMMR ยังตอบสนองต่อ chemoradiation ได้น้อยกว่า · ต้องตรวจ MMR ทุกรายตั้งแต่วินิจฉัย · สไลด์หน้า 58 <b>\"PD-1 Blockade in Mismatch Repair–Deficient, Locally Advanced Rectal Cancer\"</b>",
+  "wrong": {
+   "A": "chemoradiation แล้ว TME เป็นการรักษามาตรฐานของ pMMR ไม่ใช่ dMMR ที่ตอบสนองต่อ PD-1 ดีกว่ามาก · จะถูกถ้าเป็นหญิงอายุ 38 ปีมะเร็ง rectum ระยะลุกลามเฉพาะที่ที่ผล IHC ยังมี MMR ครบทั้งสี่ตัว (pMMR)",
+   "C": "APR ทันทีทำให้เสีย stoma ถาวรและเสียโอกาสเก็บอวัยวะ ทั้งที่ dMMR อาจหายหมดด้วยยา · ไม่มีสถานการณ์ใดที่ APR ทันทีเป็นการรักษาแรกที่แนะนำใน dMMR ระยะลุกลามเฉพาะที่ เพราะ PD-1 inhibitor ให้ cCR สูงมาก",
+   "D": "TNT ด้วย FOLFOX แล้ว chemoradiation เป็นทางเลือกของ pMMR กลุ่มเสี่ยงสูง ไม่ใช่การรักษาแรกของ dMMR · จะถูกถ้าเป็นหญิงอายุ 38 ปีก้อน pMMR cT4N2 มี EMVI ซึ่งได้ประโยชน์จากเคมีและรังสีครบก่อนผ่าตัด",
+   "E": "short-course RT แล้ว TME ใช้กับ pMMR บางกลุ่ม ไม่ใช่ dMMR ที่ควรเริ่มด้วย immunotherapy · จะถูกถ้าเป็นหญิงอายุ 38 ปีก้อน pMMR cT3b MRF ใสในศูนย์ที่ไม่มั่นใจคุณภาพ TME ตามแนวทาง ESMO"
+  },
+  "trap": "มะเร็ง rectum ระยะลุกลามชวนให้ใช้ chemoradiation ตามมาตรฐานเดิม · ถ้าเป็น <b>dMMR</b> การรักษาแรกคือ <b>PD-1 inhibitor</b> ซึ่งได้ cCR เกือบทุกราย",
+  "summary": [
+   "dMMR ระยะลุกลามเฉพาะที่ ให้ PD-1 inhibitor เป็นการรักษาแรกตาม NCCN Rectal v2.2026",
+   "Cercek NEJM 2022 ให้ dostarlimab 6 เดือน ทุกรายที่ครบการรักษาได้ clinical complete response",
+   "ผู้ป่วยที่ได้ cCR หลีกเลี่ยงรังสี เคมีบำบัด และการผ่าตัดได้ จึงเก็บอวัยวะและการเจริญพันธุ์",
+   "dMMR มี mutation จำนวนมาก สร้าง neoantigen ที่ภูมิคุ้มกันจดจำได้หลังยับยั้ง PD-1",
+   "มะเร็ง dMMR ตอบสนองต่อ chemoradiation น้อยกว่า pMMR จึงไม่ควรเริ่มด้วยวิธีเดิม",
+   "ต้องตรวจ MMR IHC หรือ MSI ในมะเร็ง rectum ทุกรายตั้งแต่วินิจฉัยก่อนวางแผนรักษา",
+   "ภาพในสไลด์แสดงก้อนหายทั้งส่องกล้อง MRI และ PET ที่ 6 เดือนหลังให้ยา"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ B ความมั่นใจสูง — สไลด์หน้า 58 ไฮไลต์ PD-1 blockade in dMMR และสไลด์หน้า 59–60 แสดงก้อนหายหมดที่ 6 เดือน ตรงกับ NCCN Rectal v2.2026 ที่ให้ checkpoint inhibitor เป็นการรักษาแรกใน dMMR ไม่มีจุดที่สไลด์ต่าง",
+  "mnemonic": "<b>'dMMR = ภูมิคุ้มกันก่อน'</b> — PD-1 first, organ saved",
+  "guide": "Cercek A, et al. PD-1 Blockade in Mismatch Repair–Deficient, Locally Advanced Rectal Cancer (N Engl J Med 2022;386:2363–2376) · Cercek A, et al. N Engl J Med 2025 (dMMR solid tumors update); NCCN Clinical Practice Guidelines in Oncology: Rectal Cancer, Version 2.2026; Hofheinz R-D, et al. Localised rectal cancer: ESMO Clinical Practice Guideline for diagnosis, treatment and follow-up (Ann Oncol 2025) · เดิม Glynne-Jones R, et al. Ann Oncol 2017;28(suppl 4):iv22–iv40; Sabiston Textbook of Surgery 22nd ed. (2025) · Schwartz's Principles of Surgery 11th ed. (2019) · The ASCRS Textbook of Colon and Rectal Surgery 4th ed. (2022)",
+  "variants": [
+   "ชาย 45 ปีมะเร็ง colon dMMR ระยะลุกลามเฉพาะที่ cT4 → neoadjuvant immunotherapy กำลังมีข้อมูลสนับสนุนเช่นกัน",
+   "หญิง 41 ปีพาหะ Lynch มะเร็ง rectum dMMR → ใช้ PD-1 inhibitor และตรวจคัดกรองมะเร็งอื่นของ Lynch",
+   "ชาย 50 ปี dMMR หลัง dostarlimab ก้อนยุบไม่หมด → ผ่าตัด TME หรือพิจารณา chemoradiation ต่อ",
+   "หญิง 36 ปี dMMR ระหว่างได้ PD-1 inhibitor เหนื่อย ขี้หนาว TSH สูง → hypothyroidism จาก immunotherapy"
+  ]
+ }
+}
