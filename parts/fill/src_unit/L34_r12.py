@@ -120,7 +120,7 @@ opinion="เห็นด้วยกับคำตอบ C ความมั�
 mnemonic="<b>'dMMR = มาตรฐาน · pMMR = งานวิจัย'</b> — สำหรับ PD-1",
 guide=G_NCCNR+"; "+G_ESMOR+"; "+G_CERCEK+"; "+G_TXT,
 variants=["หญิง 58 ปี pMMR rectal cancer สนใจ immunotherapy → แนะนำเข้าร่วมการศึกษาทางคลินิกที่เหมาะสม",
-"ชาย 63 ปี pMMR ความเสี่ยงสูง การรักษาก่อนผ่าตัดมาตรฐาน → TNT ด้วยเคมีบำบัดร่วม chemoradiation หรือ short-course RT",
+"ชาย 63 ปี pMMR ได้ PD-1 ในการวิจัยแล้วท้องเสียรุนแรงมีเลือด → immune-related colitis หยุดยาและให้ steroid",
 "หญิง 49 ปี pMMR ที่ตรวจพบ POLE mutation → mutation สูงคล้าย dMMR อาจตอบสนองต่อ PD-1 ได้",
 "ชาย 55 ปีอ่านข่าวว่า PD-1 ทำให้มะเร็งหายทุกราย → ข้อมูลนั้นมาจาก dMMR ไม่ใช้กับ pMMR"])
 
@@ -197,7 +197,7 @@ guide=G_NCCNR+"; "+G_ESMOR+"; "+G_TNT+"; "+G_TXT,
 variants=["หญิง 62 ปีเคส EMVI+ CRM ถูกคุกคาม หลัง TNT MRI พบก้อนยุบและ EMVI หายไป → ผ่าตัด TME ได้ขอบใส",
 "ชาย 58 ปี EMVI+ แต่ CRM ใส → ยังจัดเป็นความเสี่ยงสูงต่อการแพร่กระจาย พิจารณา TNT",
 "หญิง 65 ปี CRM ถูกคุกคามด้านหน้าติดผนังช่องคลอด → ถ้าไม่ยุบวางแผนตัดผนังช่องคลอดร่วม",
-"ชาย 63 ปีหลัง TNT ได้ clinical complete response → พิจารณา watch-and-wait ในศูนย์ที่พร้อม"])
+"ชาย 63 ปีระหว่าง chemoradiation ถ่ายบ่อยและแสบก้นมาก → radiation proctitis เฉียบพลัน รักษาตามอาการ"])
 
 mk(Q,118,[64],
 stem="Before starting chemoradiation for a 60-year-old man's EMVI-positive mid-rectal cancer, which tumor test should be confirmed?",
@@ -220,7 +220,7 @@ opinion="เห็นด้วยกับคำตอบ A ความมั�
 mnemonic="<b>'ก่อนฉาย ถาม MMR ก่อน'</b> — dMMR = PD-1 first",
 guide=G_NCCNR+"; "+G_CERCEK+"; "+G_NCCNG+"; "+G_TXT,
 variants=["หญิง 46 ปีมะเร็ง rectum ผล IHC ขาด MSH2 และ MSH6 → เริ่ม PD-1 inhibitor และส่งตรวจ germline Lynch",
-"ชาย 67 ปีผล IHC มี MMR ครบสี่ตัว (pMMR) และ EMVI+ → ให้ TNT ตามแนวทางมาตรฐานของกลุ่มเสี่ยงสูง",
+"ชาย 67 ปีผล IHC ขาดเฉพาะ PMS2 → เป็น dMMR เช่นกัน เริ่ม PD-1 inhibitor และส่งตรวจ germline PMS2",
 "หญิง 52 ปีชิ้นเนื้อจากกล้องน้อยเกินตรวจ IHC → ตัดชิ้นเนื้อซ้ำหรือตรวจ MSI ด้วย PCR ก่อนเริ่มรักษา",
 "ชาย 58 ปีเริ่ม chemoradiation ไปแล้วจึงพบว่าเป็น dMMR → ปรึกษาทีมเพื่อเปลี่ยนเป็น immunotherapy"])
 
@@ -272,5 +272,5 @@ guide=G_NCCNR+"; "+G_ESMOR+"; "+G_TXT,
 variants=["ชาย 62 ปี MRI พบต่อม mesorectum ห่าง fascia 0.5 mm แม้ก้อนหลักห่าง 6 mm → ยังถือว่า CRM ถูกคุกคาม",
 "หญิง 66 ปี MRI พบ tumor deposit แตะ fascia ด้านซ้าย → MRF involved ต้องรักษาก่อนผ่าตัด",
 "ชาย 59 ปีก้อนห่าง fascia 1.5 mm → ใกล้แต่ไม่ถึงเกณฑ์ บางแห่งยังจัดเป็นช่วงคุกคาม ต้องพิจารณาร่วมทีม",
-"หญิง 60 ปีก้อน rectum ส่วนบนด้านหน้ามี peritoneum คลุม → ผิว peritoneum ไม่ใช่ CRM ประเมินเป็น T4a แทน"])
+"ชาย 70 ปีหลังรักษาก่อนผ่าตัด MRI พบก้อนห่าง fascia 3 mm → MRF ใส คาดว่า TME จะได้ขอบใส"])
 save(Q,'parts/fill/l34_r12.json')

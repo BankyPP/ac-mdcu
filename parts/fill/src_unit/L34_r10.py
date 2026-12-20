@@ -97,7 +97,7 @@ guide=G_NCCNR+"; "+G_HEALD+"; "+G_ESMOR+"; "+G_TXT,
 variants=["ชาย 70 ปีพยาธิหลัง TME พบต่อมน้ำเหลืองห่าง mesorectal fascia 0.6 mm → CRM บวกจากต่อม แม้ก้อนหลักห่างกว่า",
 "หญิง 64 ปีชิ้นเนื้อ TME มี fascia ขาดหลายจุดเข้าไขมัน → คุณภาพ TME ไม่สมบูรณ์ เสี่ยง CRM บวก",
 "ชาย 66 ปี CRM บวกหลังผ่าตัดโดยไม่เคยได้รังสี → พิจารณา chemoradiation หลังผ่าตัด",
-"หญิง 59 ปีก้อน rectum ส่วนบนด้านหน้าถึงผิว peritoneum → เป็นการทะลุ peritoneum (T4a) ไม่ใช่ CRM บวก"])
+"ชาย 61 ปีชิ้นเนื้อ TME วัด CRM ได้ 2 mm → ขอบใสแต่ใกล้ บันทึกระยะไว้และติดตามตามปกติ"])
 
 mk(Q,94,[52],
 stem="Pelvic MRI of a 58-year-old woman's mid-rectal cancer shows tumor 0.5 mm from the mesorectal fascia. What is the next step?",
