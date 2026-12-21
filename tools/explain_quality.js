@@ -30,7 +30,7 @@ function issues(q,opt){
     ls.forEach((L,i)=>{const s=vals[i];
       if(!s)add('wrong',`ช้อย ${L} ว่าง`);
       else if(s.length<MIN.wrong)add('wrong',`ช้อย ${L} สั้น ${s.length}/${MIN.wrong}`);
-      else if(!/จะถูก|จะเป็นคำตอบ|ไม่มีสถานการณ์/.test(s))add('wrong',`ช้อย ${L} ไม่มี "จะถูกถ้า…"`);});
+      else if(!/จะถูก|จะเป็นคำตอบ|ไม่มีสถานการณ์|^ข้อความถูก/.test(s))   /* ข้อ NOT/EXCEPT: "ข้อความถูก: …" ตาม kit78/README.md + gate78.py (21 ธ.ค. 2026) */add('wrong',`ช้อย ${L} ไม่มี "จะถูกถ้า…"`);});
     if(new Set(vals.filter(Boolean)).size<vals.filter(Boolean).length)add('wrong','มีช้อยที่คำอธิบายซ้ำกัน');}
   // กับดัก
   const tr=T(q.trap);if(tr.length<MIN.trap||/^same as/i.test(tr))add('trap',`สั้น ${tr.length}/${MIN.trap}`);
