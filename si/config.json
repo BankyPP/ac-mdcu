@@ -161,35 +161,15 @@
     },
     {
       "id": "obgyn",
-      "name": "Obstetrics-Gynecology",
-      "short": "OB-GYN",
+      "name": "Gynecology",
+      "short": "Gyne",
       "year": "Y4",
       "sub": "SI",
-      "brand": "Past OB-GYN Y4 MCQ",
+      "brand": "Past Gyne Y4 MCQ",
       "dir": "data_obgyn",
-      "scope": "Obstetrics and gynecology: antenatal care, normal and abnormal labour and delivery, obstetric complications and emergencies, postpartum care, gynecologic disorders, gynecologic oncology, reproductive endocrinology and infertility, family planning",
+      "scope": "Gynecology only (no obstetrics): benign gynecologic disorders, gynecologic infections, abnormal uterine bleeding, pelvic pain, gynecologic emergencies, urogynecology, gynecologic oncology, reproductive endocrinology and infertility, menopause, family planning",
       "dates": [],
       "meqTopics": [
-        [
-          "ante",
-          "Antenatal care"
-        ],
-        [
-          "labor",
-          "Labor & delivery"
-        ],
-        [
-          "pp",
-          "Postpartum"
-        ],
-        [
-          "comp",
-          "Obstetric complications"
-        ],
-        [
-          "med",
-          "Medical diseases in pregnancy"
-        ],
         [
           "gyn",
           "Gynecology"
@@ -204,6 +184,18 @@
         ]
       ],
       "mornMEQ": true
+    },
+    {
+      "id": "psychi",
+      "name": "Psychiatry",
+      "short": "Psychi",
+      "year": "Y4",
+      "sub": "SI",
+      "brand": "Past Psychi Y4 MCQ",
+      "dir": "data_psychi",
+      "scope": "Psychiatry",
+      "dates": [],
+      "meqTopics": []
     }
   ],
   "firebase": {
@@ -257,9 +249,16 @@
     },
     {
       "id": "obgyn",
-      "name": "Obstetrics-Gynecology",
+      "name": "Gynecology",
       "wards": [
         "obgyn"
+      ]
+    },
+    {
+      "id": "psychi",
+      "name": "Psychiatry",
+      "wards": [
+        "psychi"
       ]
     }
   ],
