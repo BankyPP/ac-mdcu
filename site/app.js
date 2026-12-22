@@ -270,6 +270,23 @@ const PF=(()=>{let on=false;try{const m=/[?&]perf=([01])/.exec(location.search);
   try{const oF=window.fetch;window.fetch=function(i,...a){const n=decodeURIComponent(String(i&&i.url||i).split("/").pop()).slice(0,40),t=performance.now();mark("กำลังโหลด "+n);
     const p=oF.call(this,i,...a);p.then(()=>{const d=performance.now()-t;mark("โหลดเสร็จ "+n);if(d>1500)log(`📥 ${n} ${(d/1000).toFixed(1)}s`);},()=>{});return p;};}catch(e){}
   try{const SP=Storage.prototype;["setItem","getItem","removeItem"].forEach(k=>{const o=SP[k];SP[k]=function(...a){const t=performance.now();try{return o.apply(this,a);}finally{const d=performance.now()-t;if(d>100)log(`💾 localStorage.${k} ${String(a[0]).slice(0,24)} ${Math.round(d)} ms`);}};});}catch(e){}
+  /* 22 Dec 2026: 🔬 button — on an answered question, re-lays the page out with one block shown at a time and names the blocks that take
+     longest to lay out + draw on this device (the iPad freezes come with no slow code, so it is the layout/drawing of some part of the page) */
+  const probe=async()=>{const main=document.getElementById("main");if(!main)return;const frame=()=>new Promise(r=>requestAnimationFrame(()=>requestAnimationFrame(()=>setTimeout(r,0))));
+    const jig=async()=>{const t=performance.now();main.style.width=(main.offsetWidth-2)+"px";void main.offsetHeight;const tl=performance.now()-t;await frame();const tf=performance.now()-t;main.style.width="";void main.offsetHeight;await frame();return [tl,tf];};
+    const nm=e=>(e.tagName.toLowerCase()+(e.className&&typeof e.className==="string"?"."+e.className.trim().split(/\s+/).slice(0,2).join("."):"")+" “"+(e.textContent||"").replace(/\s+/g," ").trim().slice(0,28)+"”");
+    const run=async(kids,lab)=>{const old=kids.map(k=>k.style.display);kids.forEach(k=>k.style.display="none");const base=(await jig())[1];const r=[];
+      for(const k of kids){k.style.display=old[kids.indexOf(k)];const [tl,tf]=await jig();r.push([tf-base,tl,k]);k.style.display="none";}
+      kids.forEach((k,i)=>k.style.display=old[i]);r.sort((a,b)=>b[0]-a[0]);
+      log(`🔬 ${lab} · ทั้งหน้าว่าง ${Math.round(base)} ms`);r.slice(0,5).forEach(([t,tl,k])=>log(`🔬  +${Math.round(t)} ms (จัดหน้า ${Math.round(tl)}) ${nm(k)}`));return r;};
+    log("🔬 เริ่มวัด… (รอสักครู่ จอจะกะพริบ)");await new Promise(r=>setTimeout(r,50));
+    const top=[...main.children];const r1=await run(top,"ส่วนใหญ่ของหน้า");
+    const ex=main.querySelector(".exp");if(ex&&ex.children.length>1)await run([...ex.children],"ในกล่องเฉลย");
+    const big=r1[0]&&r1[0][2];if(big&&big!==ex&&big.children&&big.children.length>1)await run([...big.children],"ในส่วนที่หนักสุด");
+    log("🔬 วัดเสร็จ");};
+  const addBtn=()=>{if(!document.body){setTimeout(addBtn,300);return;}const b=document.createElement("button");b.type="button";b.textContent="🔬 วัด";
+    b.style.cssText="position:fixed;right:6px;bottom:6px;z-index:100000;padding:8px 12px;border-radius:8px;border:0;background:#222;color:#9f9;font:600 14px ui-monospace,Menlo,monospace";
+    b.onclick=()=>{b.disabled=true;probe().finally(()=>{b.disabled=false;});};document.body.appendChild(b);};addBtn();
   log("เปิดโหมดวัดความเร็ว");
   return {log,mark,time:(s,f)=>{mark(s+" (กำลังทำ)");const a=performance.now();try{return f();}finally{const d=performance.now()-a;mark(s+" เสร็จ");if(d>150)log(`${s} ${Math.round(d)} ms`);}}};
 })();
