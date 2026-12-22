@@ -177,6 +177,18 @@ TAG=lambda src:f'<script src="{src}" onerror="{LOADERR}"></script>\n'
 wtags=''.join(TAG(SRC(fn)) for fn in wsrc)
 if SPLIT and not PACK:   # website: the page holds only its shell, so an extension that scans page text on every DOM change has almost nothing to read (the app code left inline still cost ~2 s per page switch, 4 Nov 2026)
     os.makedirs(OUT,exist_ok=True); k=head.index('<style>')+len('<style>'); css=head[k:]+'\n'+extra
+    # self-hosted fonts (22 Dec 2026, iPad freeze): IBM Plex Sans Thai 400/500/600 + Chakra Petch 500/600/700, one file per weight
+    # (Thai + Latin merged, made from @fontsource with fontTools) in OUT/fonts/, instead of Google Fonts' many unicode-range pieces —
+    # an iPad froze 5–37 s on old-exam answer pages with key pictures + the Google web fonts, and did not with either one switched off
+    os.makedirs(os.path.join(OUT,'fonts'),exist_ok=True);ff=''
+    for fam,stem,ws in (('IBM Plex Sans Thai','ibm-plex-sans-thai',(400,500,600)),('Chakra Petch','chakra-petch',(500,600,700))):
+        for w in ws:
+            fn=f'{stem}-{w}.woff2';b_=open(os.path.join('site','fonts',fn),'rb').read();shutil.copy(os.path.join('site','fonts',fn),os.path.join(OUT,'fonts',fn))
+            ff+=f"@font-face{{font-family:'{fam}';font-style:normal;font-weight:{w};font-display:swap;src:url('fonts/{fn}?v={hashlib.md5(b_).hexdigest()[:8]}') format('woff2')}}\n"
+    css=ff+css
+    head=re.sub(r'<link rel="preconnect" href="https://fonts\.(googleapis|gstatic)\.com"[^>]*>\n?','',head)
+    head=re.sub(r'<link href="https://fonts\.googleapis\.com/css2\?family=Chakra\+Petch[^>]*>\n?','',head)
+    head=head.replace('<style>','<link rel="preload" as="font" type="font/woff2" crossorigin href="fonts/ibm-plex-sans-thai-400.woff2?v='+hashlib.md5(open('site/fonts/ibm-plex-sans-thai-400.woff2','rb').read()).hexdigest()[:8]+'">\n<style>',1)
     core='\n'.join(x for x in js if not x.startswith('const BUILD='))+'\n'   # BUILD stays in the page so core_site.js only changes when its content does
     for fn,txt in (('site.css',css),('core_site.js',core),('app_site.js',appjs+'\n')): open(os.path.join(OUT,fn),'w',encoding='utf-8').write(txt)
     build=[x for x in js if x.startswith('const BUILD=')][0]
