@@ -146,7 +146,7 @@ details.grp li{margin:6px 0}
 .resume.qprog.nolec .go{color:#6B7378}
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .resume.qprog.nolec{background:#2A2E31;border-color:#454B50;color:#A3AAAF}:root:not([data-theme="light"]) .resume.qprog.nolec .go{color:#A3AAAF}}
 :root[data-theme="dark"] .resume.qprog.nolec{background:#2A2E31;border-color:#454B50;color:#A3AAAF}:root[data-theme="dark"] .resume.qprog.nolec .go{color:#A3AAAF}
-.tag{overflow-wrap:anywhere;word-break:break-word}
+.tag{overflow-wrap:break-word;max-width:100%}
 /* ---------- Advisor round ---------- */
 .lbl{font-family:var(--num);font-weight:700;font-size:15px;margin:16px 0 6px}
 .lbl .hint{font-family:var(--body);font-weight:400;font-size:12.5px;margin-left:4px}
@@ -207,7 +207,7 @@ details.tcard .tools{margin-top:10px}
 .field.seen.rel{border-style:dashed}
 .field.seen.new{border-color:var(--rule);color:var(--muted);background:transparent}
 .field.seen.new b{color:var(--muted)}
-.seenbox{border-left:4px solid var(--warn);background:var(--warn-soft);border-radius:4px;padding:8px 10px;margin:8px 0;font-size:14px;overflow-wrap:anywhere}
+.seenbox{border-left:4px solid var(--warn);background:var(--warn-soft);border-radius:4px;padding:8px 10px;margin:8px 0;font-size:14px;overflow-wrap:break-word}
 .seenbox>div{margin:3px 0}
 .kwarn{border-left:4px solid var(--warn);background:var(--warn-soft);border-radius:0 6px 6px 0;padding:7px 10px;margin:8px 0;font-size:13.5px;line-height:1.5;color:var(--ink,inherit)}
 .pts li.psec{display:flex;justify-content:space-between;gap:8px;margin:10px 0 2px;padding:4px 8px;border-radius:4px;background:var(--sheet);font-weight:600;list-style:none}
@@ -221,7 +221,7 @@ details.tcard .tools{margin-top:10px}
 /* ---------- subject tags ---------- */
 .ttags{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin:-4px 0 12px}
 .ttags .tl{font-family:var(--num);font-size:12.5px;font-weight:600;color:var(--muted)}
-.ttags .tt{font-size:12.5px;line-height:1.4;padding:2px 9px;border-radius:999px;background:var(--form-soft);color:var(--form);overflow-wrap:anywhere}
+.ttags .tt{font-size:12.5px;line-height:1.4;padding:2px 9px;border-radius:999px;background:var(--form-soft);color:var(--form);overflow-wrap:break-word;max-width:100%}
 /* sprite images (Claude artifact build) — sized like the <img> they replace */
 .spr{display:block;background-repeat:no-repeat;background-color:#fff}
 .stem-img .spr{width:100%!important}
@@ -1135,6 +1135,7 @@ details.ospic .row2{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margi
 .hysum .hsalt[open]>summary{margin-bottom:6px}
 /* คำยาวที่ไม่มีช่องว่าง (เช่น ชื่อไฟล์ Key_79C_MCQ_…pdf) ต้องตัดบรรทัด ไม่ดันหน้ากว้างเกินจอ — ไม่งั้นมือถือซูมออกแล้วขวาเหลือช่องว่าง (ผู้ใช้แจ้ง 22 ธ.ค. 2026) */
 body{overflow-wrap:break-word}
-#main .exp,#main .mqv{overflow-wrap:anywhere}#main :is(.exp,.mqv) :is(table,button,.chip,.btn){overflow-wrap:break-word}
+/* 22 Dec 2026: break-word, not anywhere — anywhere makes Safari measure every Thai character when sizing boxes, and the whole exam page froze on iPad */
+#main .exp,#main .mqv{overflow-wrap:break-word}#main :is(.exp,.mqv) :is(table,button,.chip,.btn){overflow-wrap:break-word}
 #main :is(.exp,.mqv) table:not([class]){display:block;max-width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch}
 .stfwarn{margin:10px 0 0;padding:8px 12px;border:1px solid var(--warn);border-radius:8px;background:var(--warn-soft);font-size:14px;line-height:1.55}
