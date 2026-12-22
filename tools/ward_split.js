@@ -16,8 +16,15 @@ const cnt={MCQ:(W.QB||[]).filter(q=>!q.notice).length,MEQ:(W.MQ||[]).length,OSCE
 const HQ=["summary","wrong","why","notes","variants","opinion","interp","trap","gray","guide","mnemonic"];
 const XK=["IO","TXT","SUMM","HY","OSREF"];
 const strip=q=>{if(!q||typeof q!=="object")return 0;const h={};let n=0;for(const k of HQ)if(k in q){h[k]=q[k];delete q[k];n++;}return n?h:0;};
-const X={QB:(W.QB||[]).map(strip),UNIT:(W.UNIT||[]).map(L=>L&&Array.isArray(L.QB)?L.QB.map(strip):0)};
-for(const k of XK)if(k in W){X[k]=W[k];delete W[k];}
+const XQ=(W.QB||[]).map(strip),XU=(W.UNIT||[]).map(L=>L&&Array.isArray(L.QB)?L.QB.map(strip):0);
+const X={};for(const k of XK)if(k in W){X[k]=W[k];delete W[k];}
 fs.writeFileSync(path.join(out,base+".json"),JSON.stringify(W));
+/* 22 Dec 2026 (iPad freezes): explanations are no longer one big file — <base>_x.json keeps only Round I/O, textbooks, summaries, OSCE refs;
+   old-exam explanations go in pieces of CH questions (<base>_q<k>.json, aligned by position from o), each Unit chapter in its own file
+   (<base>_u<i>.json). A question page loads only the piece it shows (site/app.js qxNeed) and keeps a few; pages that need every explanation load all. */
 fs.writeFileSync(path.join(out,base+"_x.json"),JSON.stringify(X));
+const CH=50,man={q:[],u:[]};
+for(let o=0;o<XQ.length;o+=CH){const part=XQ.slice(o,o+CH);if(!part.some(Boolean))continue;const fn=base+"_q"+(o/CH)+".json";fs.writeFileSync(path.join(out,fn),JSON.stringify({o,QB:part}));man.q.push([fn,o,part.length]);}
+XU.forEach((a,i)=>{if(!a||!a.some(Boolean))return;const fn=base+"_u"+i+".json";fs.writeFileSync(path.join(out,fn),JSON.stringify({i,U:a}));man.u.push([fn,i]);});
+console.log(JSON.stringify(man));
 console.log(JSON.stringify({[id]:cnt}));

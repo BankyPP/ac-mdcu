@@ -84,6 +84,7 @@ import subprocess,shutil as _sh
 NODE=bool(_sh.which('node'))   # website build needs node to split each ward into JSON (without node: one data_<ward>*.js per ward, loaded whole)
 if SPLIT and not PACK and not NODE: print('WARNING: node not found — wards are built as data_<ward>*.js (no explanation/round split)')
 wcount={}
+wmeta={}   # piece file → {o,n} / {i} (explanation pieces, see tools/ward_split.js)
 wmap={}   # SPLIT website: ward id → its data files, loaded only when the ward is opened (site/app.js loadWard)
 wsrc=[]   # SPLIT: each ward's data goes to its own data_<ward>.js next to the page (an artifact page is capped at 16MB)
 for w in cfg.get('wards',[]):
@@ -143,9 +144,14 @@ for w in cfg.get('wards',[]):
         try:
             o=subprocess.run(['node','tools/ward_split.js',OUT,base,tmp],capture_output=True,text=True,timeout=600)
             if o.returncode!=0: raise SystemExit('ward_split failed for '+w['id']+':\n'+o.stderr[-2000:])
-            wcount.update(json.loads(o.stdout.strip().splitlines()[-1]))
+            lines_=o.stdout.strip().splitlines();wcount.update(json.loads(lines_[-1]));man=json.loads(lines_[-2])
         finally: os.remove(tmp)
-        wmap[w['id']]={'a':[base+'.json'],'x':[base+'_x.json']}
+        # explanation pieces (tools/ward_split.js): xq = old-exam explanations by position (o = first index, n = how many), xu = one Unit chapter (i)
+        for fn_,o_,n_ in man['q']: wmeta[fn_]={'o':o_,'n':n_}
+        for fn_,i_ in man['u']: wmeta[fn_]={'i':i_}
+        for f_ in glob.glob(os.path.join(OUT,base+'_[qu]*.json')):
+            if os.path.basename(f_) not in wmeta: os.remove(f_)   # pieces left from an earlier build
+        wmap[w['id']]={'a':[base+'.json'],'x':[base+'_x.json'],'xq':[m[0] for m in man['q']],'xu':[m[0] for m in man['u']]}
         del js[j0:]
     elif SPLIT:
         if AIP:   # one light WARDS[id]=… line from node (tools/ai_pack.js)
@@ -194,7 +200,7 @@ if SPLIT and not PACK:   # website: the page holds only its shell, so an extensi
     build=[x for x in js if x.startswith('const BUILD=')][0]
     # lazy wards (9 Nov 2026): the page loads only core + app; each ward's data_<ward>*.js is fetched when that ward is opened, so the ward list shows at once on phones
     # (all wards together were ~44 MB of script = ~11 MB download + parsing everything before the first screen). WCOUNT = question counts for the ward list, from node if available.
-    wsrcj={wid:{k:[{'u':SRC(fn),'s':os.path.getsize(os.path.join(OUT,fn))} for fn in fs_] for k,fs_ in parts.items()} for wid,parts in wmap.items()}
+    wsrcj={wid:{k:[dict({'u':SRC(fn),'s':os.path.getsize(os.path.join(OUT,fn))},**wmeta.get(fn,{})) for fn in fs_] for k,fs_ in parts.items()} for wid,parts in wmap.items()}
     lazy='const WSRC='+json.dumps(wsrcj)+';const WCOUNT='+json.dumps(wcount)+';'
     # service worker (sw.js next to the page): versioned files (?v=) come from this phone's cache after the first visit; the page itself always asks the network first
     open(os.path.join(OUT,'sw.js'),'w',encoding='utf-8').write(open('site/sw.js',encoding='utf-8').read())

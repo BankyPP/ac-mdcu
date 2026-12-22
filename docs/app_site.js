@@ -2839,10 +2839,10 @@ function loadWard(id,cb){
     const W=WARDS[id];W._rawQB=(W.QB||[]).slice();W._rawU=(W.UNIT||[]).map(L=>[L,((L&&L.QB)||[]).slice()]);
     initWard(WL.find(x=>x.id===id));WGOT["a:"+id]=1;
     try{const c=wCnt(id);localStorage.setItem("acwc-"+id,JSON.stringify(c));}catch(e){}
-    loadWardX(id).catch(()=>{});
+    loadWardXM(id).catch(()=>{});
   },e=>{delete WDONE["a:"+id];throw e;});}
-/* the ward's second file: explanations go back onto the same question objects, the rest onto the ward */
-function loadWardX(id,cb){
+/* the ward's second file (_x): Round I/O, textbooks, High-yield summaries, OSCE refs (older builds: every explanation too) */
+function loadWardXM(id,cb){
   if(wxLoaded(id))return Promise.resolve();if(WDONE["x:"+id]){if(cb&&WPEND["x:"+id])WPEND["x:"+id].cb=cb;return WDONE["x:"+id];}
   return WDONE["x:"+id]=loadWard(id).then(()=>wFetch("x:"+id,wFiles(id,"x"),cb)).then(txt=>{
     const W=WARDS[id];txt.forEach(t=>{const X=JSON.parse(t);
@@ -2852,6 +2852,33 @@ function loadWardX(id,cb){
     ioSortW(W);WGOT["x:"+id]=1;
     if(ward===id&&view==="home"&&(window.scrollY||0)<80)show("home");   /* Round I/O / summary badges on the ward home */
   },e=>{delete WDONE["x:"+id];throw e;});}
+/* 22 Dec 2026 (iPad froze on old-exam pages, worst after switching back from another app — the whole ward's explanations, 45 MB for Subspe Sx,
+   sat in memory): explanations come in pieces (tools/ward_split.js) — xq = 50 old-exam questions each, xu = one Unit chapter each.
+   A question page loads only the piece of the question it shows and keeps the last QX_CAP pieces (older ones are dropped from the question
+   objects and loaded again if needed) · pages that read every explanation (FULLV, answer-sheet search) load them all = the old behaviour */
+const QX_HQ=["summary","wrong","why","notes","variants","opinion","interp","trap","gray","guide","mnemonic"],QX_CAP=8,QX={};
+const qxW=id=>QX[id]||(QX[id]={got:{},lru:[],all:false,pend:{}});
+const qxPieces=id=>wFiles(id,"xq").concat(wFiles(id,"xu"));
+const wxAll=id=>{const P=qxPieces(id);if(!P.length)return true;const S=qxW(id);return S.all||P.every(f=>S.got[f.u]);};
+function qxApply(W,t){const X=JSON.parse(t);
+  if(X.QB){const raw=W._rawQB||[];X.QB.forEach((h,j)=>{const q=raw[X.o+j];if(h&&q)Object.assign(q,h);});}
+  if(X.U){const e=(W._rawU||[])[X.i];if(e)X.U.forEach((h,j)=>{const q=e[1][j];if(h&&q)Object.assign(q,h);});}}
+function qxDrop(W,f){const clr=q=>{if(q)QX_HQ.forEach(k=>{delete q[k];});};
+  if(f.o!=null){const raw=W._rawQB||[];for(let j=0;j<f.n;j++)clr(raw[f.o+j]);}else if(f.i!=null){const e=(W._rawU||[])[f.i];if(e)e[1].forEach(clr);}}
+function qxOne(id,f){const S=qxW(id);if(S.got[f.u])return Promise.resolve();if(S.pend[f.u])return S.pend[f.u];
+  return S.pend[f.u]=loadWardXM(id).then(()=>wFetch("xp:"+f.u,[f])).then(t=>{qxApply(WARDS[id],t[0]);S.got[f.u]=1;delete S.pend[f.u];},e=>{delete S.pend[f.u];throw e;});}
+function qxTouch(id,f){const S=qxW(id);S.lru=S.lru.filter(u=>u!==f.u);S.lru.push(f.u);if(S.all)return;
+  while(S.lru.length>QX_CAP){const u=S.lru.shift();const g=qxPieces(id).find(x=>x.u===u);if(g&&S.got[u]&&!S.pend[u]){qxDrop(WARDS[id],g);delete S.got[u];}}}
+function qxOf(id,q){const W=WARDS[id];if(!q||!W||!qxPieces(id).length)return null;
+  if(!W._qxI){W._qxI=new Map();(W._rawQB||[]).forEach((x,i)=>W._qxI.set(x,i));W._qxU=new Map();(W._rawU||[]).forEach(([L,qs],i)=>qs.forEach(x=>W._qxU.set(x,i)));}
+  if(W._qxI.has(q)){const i=W._qxI.get(q);return wFiles(id,"xq").find(f=>i>=f.o&&i<f.o+f.n)||null;}
+  if(W._qxU.has(q)){const i=W._qxU.get(q);return wFiles(id,"xu").find(f=>f.i===i)||null;}
+  return null;}
+const qxHas=(id,q)=>{const f=qxOf(id,q);return !f||!!qxW(id).got[f.u];};
+function qxNeed(id,q){const f=qxOf(id,q);if(!f)return Promise.resolve();return qxOne(id,f).then(()=>qxTouch(id,f));}
+/* every explanation of the ward (old behaviour) — for pages that read them all */
+function loadWardX(id,cb){const S=qxW(id);return loadWardXM(id,cb).then(()=>Promise.all(qxPieces(id).map(f=>qxOne(id,f)))).then(()=>{S.all=true;});}
+const FULLV=new Set(["hy","kw","report","legend","exam","lres","lrev","lcase","lhist","adm","spc","admq","teach","tch"]);
 /* Round I/O: every code (L / R / T / N) listed by number ascending within its kind (also at the end of loadWardX) */
 function ioSortW(W){if(!(W&&W.IO&&Array.isArray(W.IO.docs)))return;const numKey=c=>{const m=/^[A-Z]*(\d+(?:\.(?:\d+|[A-Za-z]))*)/i.exec(String(c||""));return m?m[1].split(".").map(x=>/^\d+$/.test(x)?+x:x.toUpperCase().charCodeAt(0)-64):null;};
   const numCmp=(x,y)=>{if(!x||!y)return (x?0:1)-(y?0:1);for(let i=0;i<Math.max(x.length,y.length);i++){const d=(x[i]??-1)-(y[i]??-1);if(d)return d;}return 0;};
@@ -3032,7 +3059,7 @@ function route(){
   if(h.w==="signin"){ward=null;return show("signin");}
   if(h.w==="grades"){ward=null;return show("grades");}
   if(!h.w||!WARDS[h.w]||!WL.some(x=>x.id===h.w)){if(QR)qStop();ward=null;return show("wards");}
-  if(!wLoaded(h.w)||((h.v||"home")!=="home"&&!wxLoaded(h.w)))return rWardLoad(h.w,(h.v||"home")!=="home");
+  {const v0=h.v||"home",all=FULLV.has(v0);if(!wLoaded(h.w)||(v0!=="home"&&(!wxLoaded(h.w)||(all&&!wxAll(h.w)))))return rWardLoad(h.w,v0!=="home",all);}
   if(QR&&QR.ward!==h.w)qStop();
   ward=h.w;qRestore();
   let v=h.v||"home";
@@ -3078,13 +3105,13 @@ $("homeBtn").onclick=()=>{if(view==="home"||!ward)go("");else go(ward);};
 function acCounts(w){const no=w.noExam||[],c=wLoaded(w.id)?{MCQ:(WARDS[w.id].QB||[]).length,MEQ:mqL(w.id,"MEQ").length,OSCE:(WARDS[w.id].OS||[]).length}:wCnt(w.id);
   const t=["MCQ","MEQ","OSCE"].filter(k=>!no.includes(k));return `<span class="acn"><span class="acl">ข้อสอบเก่า AC</span>${t.map(k=>`<span class="act${c[k]?"":" z"}">${k} <b>${c[k]}</b></span>`).join("")}</span>`;}
 /* opening a ward whose exam data isn't loaded yet: progress bar, then the page asked for */
-function rWardLoad(id,needX){const w=WL.find(x=>x.id===id);ward=null;view="load";
+function rWardLoad(id,needX,all){const w=WL.find(x=>x.id===id);ward=null;view="load";
   ["nav","openSheet"].forEach(k=>{$(k).hidden=true;});$("homeBtn").hidden=false;$("brand").textContent=CFG.siteName||CFG.title||"คลังข้อสอบเก่า";
   $("main").innerHTML=`<div class="card wload"><h3>กำลังโหลดข้อสอบ ${esc(w.name)}</h3><div class="wlbar"><span id="wlBar"></span></div><span class="rd" id="wlTxt">ครั้งแรกอาจใช้เวลาสักครู่ ครั้งต่อไปจะเปิดเร็วขึ้น</span></div>`;
   const nA=wLoaded(id)?0:wSize(id,"a"),nX=needX?wSize(id,"x"):0,tot=(nA+nX)||1,bar=f=>{const b=$("wlBar");if(b)b.style.width=Math.round(f*100)+"%";};
   const go_=()=>{if(parseHash().w===id)route();};
   const fail=()=>{if(parseHash().w!==id)return;$("main").innerHTML=`<div class="card"><h3>โหลดข้อสอบ ${esc(w.name)} ไม่สำเร็จ</h3><span class="rd">ตรวจอินเทอร์เน็ตแล้วลองใหม่</span><button class="btn primary" id="wlRetry" type="button">ลองใหม่</button></div>`;$("wlRetry").onclick=()=>route();};
-  loadWard(id,f=>bar(f*nA/tot)).then(()=>needX?loadWardX(id,f=>bar((nA+f*nX)/tot)):0).then(go_,fail);}
+  loadWard(id,f=>bar(f*nA/tot)).then(()=>needX?(all?loadWardX:loadWardXM)(id,f=>bar((nA+f*nX)/tot)):0).then(go_,fail);}
 function rWards(){
   let h=`<h1 class="h1">${esc(CFG.siteName||"คลังข้อสอบเก่า")}</h1><p class="sub">เลือกวอร์ดที่กำลังวนอยู่</p>`;
   if(SUBJ.length)h+=`<button class="grline" id="toGrades" type="button">📊 <b>สรุปเกรด</b>${(()=>{const L_=SUBJ.map(S=>{const G=(st.grades||{})[S.id]||{},g=GPARTS.map(([k])=>G[k]||"–");return g.some(x=>x!=="–")?`${esc(S.name)} ${g.map(esc).join("/")}`:"";}).filter(Boolean);return L_.length?`<span>${L_.join(" · ")}</span>`:`<span>ยังไม่ได้ใส่เกรด</span>`;})()}<span class="go">→</span></button>${SUBJ.some(S=>GPARTS.some(([k])=>((st.grades||{})[S.id]||{})[k]))&&!G1?`<p class="hint" style="margin:-8px 0 12px">เรียง Theory / Competency / Performance</p>`:""}`;
@@ -3847,7 +3874,11 @@ function seenHistHTML(q,rk){const P=P_(),W=W_(),g={},L_=[];
   if(onlySeen.length)h+=`<div><span class="hint">เคยเจอ (ยังไม่ได้ตอบ) ใน:</span> ${esc(rkNames(onlySeen))}</div>`;
   if(rel.length)h+=`<div><span class="hint">ข้อคล้ายกันในคลัง:</span> ${rel.map(x=>`<button class="qref" data-u="${esc(x.uid)}">ข้อ ${x.id}</button> <span class="hint">${esc(x.set)} ${esc(x.ro)}${seenIn(P,x.uid).length?" · เคยเจอใน "+esc(rkNames(seenIn(P,x.uid))):""}</span>`).join(" · ")}</div>`;
   return h+`</div>`;}
-function rQuiz(){const r=pfT("วาดหน้าข้อ",rQuiz0);if(PF)pfImgs();return r;}
+function rQuiz(){const q=curQ(),w_=ward;
+  if(q&&w_&&!qxHas(w_,q)){const u_=q.uid;$("main").innerHTML=`<div class="card wload"><h3>กำลังโหลดข้อ…</h3><span class="rd">โหลดเฉลยเฉพาะชุดนี้ · ครั้งต่อไปจะเร็วขึ้น</span></div>`;
+    qxNeed(w_,q).then(()=>{const c=ward===w_&&curQ();if(c&&c.uid===u_)rQuiz();},()=>{if(ward!==w_)return;$("main").innerHTML=`<div class="card"><h3>โหลดข้อนี้ไม่สำเร็จ</h3><span class="rd">ตรวจอินเทอร์เน็ตแล้วลองใหม่</span><button class="btn primary" id="qxRetry" type="button">ลองใหม่</button></div>`;$("qxRetry").onclick=()=>rQuiz();});return;}
+  if(q&&w_)qxNeed(w_,q).catch(()=>{});
+  const r=pfT("วาดหน้าข้อ",rQuiz0);if(PF)pfImgs();return r;}
 function rQuiz0(){
   const W=W_(),P=P_(),R=W.R,q=curQ();
   {const o=view==="svc"?svcS():isSess()?P.sess:null;rsVisit(P,o,[(view==="svc"?"svc|":"sess|")+ph(),"pg:quality|"+ph()]);}   /* last visit — the home "ทำต่อ" box shows whichever was used last */
@@ -5338,7 +5369,7 @@ function qSearchText(q,rev,bare){if(!q)return "";const W=W_();let t=[q.stem,q.op
   if(rev)t+=" "+["key","interp","why","wrong","trap","summary","notes","mnemonic","guide","opinion","variants","outside","exp","src","flag"].map(k=>flatTxt(q[k])).join(" ");
   return t;}
 function sheetQPaint(n,tot){const el=$("sheetQn");if(el)el.textContent=srchTerms(sheetQ).length?`พบ ${n}${tot!=null?"/"+tot:""} ข้อ`:"";}
-{const qi=$("sheetQ");if(qi){let tm=0;qi.addEventListener("input",()=>{clearTimeout(tm);tm=setTimeout(()=>{sheetQ=qi.value;sheet();},140);});}}
+{const qi=$("sheetQ");if(qi){let tm=0;qi.addEventListener("input",()=>{clearTimeout(tm);tm=setTimeout(()=>{sheetQ=qi.value;if(sheetQ.trim()&&ward&&!wxAll(ward)){const w_=ward;loadWardX(w_).then(()=>{if(ward===w_&&sheetQ.trim())sheet();}).catch(()=>{});}sheet();},140);});}}
 function stats(d,n,r){$("sDone").textContent=`${d}/${n}`;$("sRight").textContent=r;$("sPct").textContent=d?Math.round(r/d*100)+"%":"–";}
 function rows(list,empty){
   {const T=srchTerms(sheetQ),tot=list.length;if(T.length){list=list.filter(x=>!x.lock&&srchHit(qSearchText(x.q,x.rev||(x.a!==undefined&&x.a!==null)),T));if(!list.length)empty=`ไม่พบข้อที่มีคำว่า “${esc(sheetQ.trim())}” ในกระดาษคำตอบนี้`;}sheetQPaint(list.length,tot);}
