@@ -2920,16 +2920,21 @@ const PF=(()=>{let on=false;try{const m=/[?&]perf=([01])/.exec(location.search);
   /* 22 Dec 2026: 🔬 button — on an answered question, re-lays the page out with one block shown at a time and names the blocks that take
      longest to lay out + draw on this device (the iPad freezes come with no slow code, so it is the layout/drawing of some part of the page) */
   const probe=async()=>{const main=document.getElementById("main");if(!main)return;const frame=()=>new Promise(r=>requestAnimationFrame(()=>requestAnimationFrame(()=>setTimeout(r,0))));
-    const jig=async()=>{const t=performance.now();main.style.width=(main.offsetWidth-2)+"px";void main.offsetHeight;const tl=performance.now()-t;await frame();const tf=performance.now()-t;main.style.width="";void main.offsetHeight;await frame();return [tl,tf];};
-    const nm=e=>(e.tagName.toLowerCase()+(e.className&&typeof e.className==="string"?"."+e.className.trim().split(/\s+/).slice(0,2).join("."):"")+" “"+(e.textContent||"").replace(/\s+/g," ").trim().slice(0,28)+"”");
-    const run=async(kids,lab)=>{const old=kids.map(k=>k.style.display);kids.forEach(k=>k.style.display="none");const base=(await jig())[1];const r=[];
-      for(const k of kids){k.style.display=old[kids.indexOf(k)];const [tl,tf]=await jig();r.push([tf-base,tl,k]);k.style.display="none";}
-      kids.forEach((k,i)=>k.style.display=old[i]);r.sort((a,b)=>b[0]-a[0]);
-      log(`🔬 ${lab} · ทั้งหน้าว่าง ${Math.round(base)} ms`);r.slice(0,5).forEach(([t,tl,k])=>log(`🔬  +${Math.round(t)} ms (จัดหน้า ${Math.round(tl)}) ${nm(k)}`));return r;};
-    log("🔬 เริ่มวัด… (รอสักครู่ จอจะกะพริบ)");await new Promise(r=>setTimeout(r,50));
-    const top=[...main.children];const r1=await run(top,"ส่วนใหญ่ของหน้า");
-    const ex=main.querySelector(".exp");if(ex&&ex.children.length>1)await run([...ex.children],"ในกล่องเฉลย");
-    const big=r1[0]&&r1[0][2];if(big&&big!==ex&&big.children&&big.children.length>1)await run([...big.children],"ในส่วนที่หนักสุด");
+    /* 22 Dec 2026 v2: halving search — show half of the page's blocks, lay out + draw, keep the heavier half, repeat, then go inside it (≈15 rounds instead of 60) */
+    const jig=async()=>{const t=performance.now();main.style.width=(main.offsetWidth-2)+"px";void main.offsetHeight;await frame();const tf=performance.now()-t;main.style.width="";void main.offsetHeight;await frame();return tf;};
+    const nm=e=>(e.tagName.toLowerCase()+(e.className&&typeof e.className==="string"?"."+e.className.trim().split(/\s+/).slice(0,2).join("."):"")+" “"+(e.textContent||"").replace(/\s+/g," ").trim().slice(0,26)+"”");
+    const ex=main.querySelector(".exp");let cand=[...main.children].filter(e=>!(ex&&e.contains(ex))).concat(ex?[...ex.children]:[]);
+    const orig=new Map();const keep=e=>{if(!orig.has(e))orig.set(e,e.style.display);};cand.forEach(keep);
+    const only=async set=>{cand.forEach(e=>e.style.display="none");set.forEach(e=>e.style.display=orig.get(e));return jig();};
+    log("🔬 เริ่มวัด… จอจะกะพริบ · บรรทัดผลจะขึ้นทีละรอบ");await new Promise(r=>setTimeout(r,50));
+    try{const base=await only([]);const all=await only(cand);log(`🔬 ซ่อนหมด ${Math.round(base)} ms · โชว์หมด ${Math.round(all)} ms`);
+      let S=cand;for(let round=1;round<=14;round++){
+        if(S.length===1){const e=S[0],kids=[...e.children].filter(k=>k.tagName!=="BR");log(`🔬 ${round}. ตัวที่หนัก: ${nm(e)}`);if(kids.length<2)break;
+          cand.forEach(x=>x.style.display=orig.get(x));kids.forEach(keep);cand=kids;S=kids;continue;}
+        const h=Math.ceil(S.length/2),A=S.slice(0,h),B=S.slice(h);const ta=await only(A),tb=await only(B);
+        log(`🔬 ${round}. ครึ่งแรก ${A.length} ชิ้น ${Math.round(ta)} ms · ครึ่งหลัง ${B.length} ชิ้น ${Math.round(tb)} ms`);S=ta>=tb?A:B;}
+      if(S.length===1)log(`🔬 สรุป: ${nm(S[0])}`);
+    }finally{orig.forEach((d,e)=>{e.style.display=d;});}
     log("🔬 วัดเสร็จ");};
   const addBtn=()=>{if(!document.body){setTimeout(addBtn,300);return;}const b=document.createElement("button");b.type="button";b.textContent="🔬 วัด";
     b.style.cssText="position:fixed;right:6px;bottom:6px;z-index:100000;padding:8px 12px;border-radius:8px;border:0;background:#222;color:#9f9;font:600 14px ui-monospace,Menlo,monospace";
