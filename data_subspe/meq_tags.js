@@ -530,7 +530,7 @@ MT.T={
 "MDCU73|RoD|6":["inst","Basic surgery|Colorectal|Gallstone|MIS"],
 "MDCU73|RoD|8":["inst","Uro"],
 "MDCU73|RoD|SEQ X":["hx","Uro"],
-"MDCU72|RoA|3":["hx","Uro"],
+"MDCU72|RoA|3":["case","Uro"],
 "MDCU72|RoA|5":["inst","Basic surgery|Anorectal|CVT|Pre-op & post-op"],
 "MDCU72|RoA|6":["inst","Uro"],
 "MDCU72|RoA|7":["suture","Basic surgery"],
