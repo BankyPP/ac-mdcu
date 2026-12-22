@@ -2926,11 +2926,13 @@ function PWof(S,id){
 const PF=(()=>{let on=false;try{const m=/[?&]perf=([01])/.exec(location.search);if(m)localStorage.setItem("acperf",m[1]);on=localStorage.getItem("acperf")==="1";}catch(e){}
   if(!on)return null;
   const L=[],t0=performance.now();let last="เปิดหน้า",lastT=0,box=null,hb=performance.now(),vis=0;
-  /* 22 Dec 2026: the box sits on its own layer (opaque, translateZ, contain) and redraws at most every 2 s — redrawing it used to make an iPad
-     under memory pressure redraw the page under it, which froze again, which wrote another line… (an endless 2.9 s loop) */
-  let pT=0,pW=0;const paint=()=>{if(!document.body)return;const n=performance.now();if(n-pT<2000){if(!pW)pW=setTimeout(()=>{pW=0;paint();},2000-(n-pT));return;}pT=n;
-    if(!box){box=document.createElement("div");box.id="pfBox";box.style.cssText="position:fixed;left:4px;bottom:4px;z-index:99999;width:min(560px,96vw);height:30vh;overflow:hidden;background:#111;color:#9f9;font:11px/1.35 ui-monospace,Menlo,monospace;padding:6px 8px;border-radius:6px;white-space:pre-wrap;transform:translateZ(0);will-change:transform;contain:strict";document.body.appendChild(box);}
-    box.textContent="⏱ perf · ปิด: ใส่ ?perf=0 ท้ายลิงก์\n"+L.slice(-16).join("\n");};
+  /* 22 Dec 2026 (21:10): the log no longer redraws by itself at all — a small fixed "⏱ log" button; tap it to open/refresh the log, tap
+     the log to fold it. A box that redraws while the iPad is starved can itself keep the freeze going, so it stays still unless tapped. */
+  let open_=false;const paint=()=>{if(!document.body)return;
+    if(!box){box=document.createElement("div");box.id="pfBox";box.style.cssText="position:fixed;left:4px;bottom:4px;z-index:99999;overflow:hidden;background:#111;color:#9f9;font:12px/1.35 ui-monospace,Menlo,monospace;padding:6px 8px;border-radius:6px;white-space:pre-wrap;transform:translateZ(0);contain:content;cursor:pointer";
+      box.textContent="⏱ log";box.onclick=()=>{open_=!open_;show();};document.body.appendChild(box);}};
+  const show=()=>{if(!box)return;if(open_){box.style.width="min(560px,96vw)";box.style.maxHeight="45vh";box.style.overflow="auto";box.textContent="⏱ perf · แตะเพื่อพับ · แตะ ⏱ log อีกครั้งเพื่อดูบรรทัดใหม่ · ปิด: ใส่ ?perf=0 ท้ายลิงก์\n"+L.slice(-30).join("\n");}
+    else{box.style.width="";box.style.maxHeight="";box.style.overflow="hidden";box.textContent="⏱ log ("+L.length+")";}};
   const log=s=>{L.push(((performance.now()-t0)/1000).toFixed(1)+"s "+s);paint();};
   const mark=s=>{last=s;lastT=performance.now();};
   document.addEventListener("visibilitychange",()=>{vis=performance.now();});
@@ -5521,7 +5523,14 @@ async function initFB(){
     const b="https://www.gstatic.com/firebasejs/10.12.2/";
     const [ap,au,fs]=await Promise.all([import(b+"firebase-app.js"),import(b+"firebase-auth.js"),import(b+"firebase-firestore.js")]);
     const app=ap.initializeApp(CFG.firebase);
-    fb={au,fs,auth:au.getAuth(app),db:fs.getFirestore(app),user:null};loadShared();
+    /* 22 Dec 2026: Firebase's connection stays open all the time and on the iPad each of its long-poll round trips came with a 2.6–15 s
+       freeze, even with nobody touching the page (perf log: "ค้าง … ก่อนค้าง: โหลดเสร็จ channel?gsessionid=…"). Now the connection is
+       switched on only for each read/write and switched off 4 s after the last one finishes. */
+    const db=fs.getFirestore(app),F=Object.assign({},fs);let netOn=true,netT=0,busy=0;
+    const off=()=>{clearTimeout(netT);netT=setTimeout(()=>{if(!busy&&netOn){netOn=false;fs.disableNetwork(db).catch(()=>{});}},4000);};
+    const net=f=>async(...a)=>{busy++;clearTimeout(netT);try{if(!netOn){netOn=true;await fs.enableNetwork(db);}return await f(...a);}finally{busy--;if(!busy)off();}};
+    ["getDoc","getDocs","setDoc","addDoc","updateDoc","deleteDoc","runTransaction"].forEach(k=>{if(typeof fs[k]==="function")F[k]=net(fs[k]);});
+    fb={au,fs:F,auth:au.getAuth(app),db,user:null};off();loadShared();
     try{await au.setPersistence(fb.auth,au.browserLocalPersistence);}catch(e){}
     au.getRedirectResult(fb.auth).then(r=>{if(r&&r.user)markTrusted();}).catch(e=>{authErr=errMsg(e);});
     au.onAuthStateChanged(fb.auth,async u=>{
