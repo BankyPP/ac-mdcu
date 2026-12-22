@@ -2935,24 +2935,34 @@ function mergeSt(a,b){
 async function pull(){
   const {fs}=fb;
   const snap=await fs.getDoc(uref());
-  if(snap.exists()){const d=snap.data();try{const r=JSON.parse(d.d||"null");if(r)mergeSt(st,r);}catch(e){}}
+  if(snap.exists()){const d=snap.data();try{const r=JSON.parse((await stUnpack(d.d))||"null");if(r)mergeSt(st,r);}catch(e){console.warn(e);}}
   const remoteTs={};
   const is=await fs.getDocs(inkCol());
   is.forEach(x=>{const d=x.data();if(!d||!d.k)return;try{const v=JSON.parse(d.d);remoteTs[d.k]=v.ts||0;if(!ink[d.k]||(v.ts||0)>(ink[d.k].ts||0))ink[d.k]=v;}catch(e){}});
   const bTs={};
   try{const bs=await fs.getDocs(bankCol());bs.forEach(x=>{const d=x.data();if(!d||!d.k)return;try{const v=JSON.parse(d.d);bTs[d.k]=v.ts||0;if(!bank[d.k]||(v.ts||0)>(bank[d.k].ts||0))bank[d.k]=v;}catch(e){}});}catch(e){console.warn(e);}
   try{localStorage.setItem(KEY,JSON.stringify(st));localStorage.setItem(IKEY,JSON.stringify(ink));localStorage.setItem(BKEY,JSON.stringify(bank));}catch(e){}
-  await pushNow();
+  await pushNow(1);
   Object.keys(ink).forEach(k=>{if((ink[k].ts||0)>(remoteTs[k]||0))inkDirty.add(k);});
   await flushInk();
   Object.keys(bank).forEach(k=>{if((bank[k].ts||0)>(bTs[k]||0))bankDirty.add(k);});
   await flushBank();
 }
-async function pushNow(){if(!fb||!fb.user)return;clearTimeout(pushT);sync="saving";paintSync();const a=performance.now();
-  try{const d=pfT("ส่งขึ้นบัญชี (เตรียม)",()=>JSON.stringify(st));const p=fb.fs.setDoc(uref(),{d,t:st.t||now(),v:3});if(PF)PF.mark("ส่งขึ้นบัญชี (รอ Firebase)");await p;sync="cloud";if(PF){PF.mark("ส่งขึ้นบัญชีเสร็จ");const ms=performance.now()-a;if(ms>2000)PF.log(`ส่งขึ้นบัญชี ${(ms/1000).toFixed(1)}s ${Math.round(d.length/1024)}K`);}}catch(e){console.warn(e);sync="error";if(PF)PF.log("ส่งขึ้นบัญชีไม่สำเร็จ: "+(e&&e.message||e));}paintSync();}
+/* 22 Dec 2026: progress goes up gzip-packed ("gz:"+base64 in the same d field; ~427K of text → a small fraction), at most once a minute
+   while answering and once more when the page is hidden — and only when something changed. Sending the whole 427K blob after every
+   answer (and on every app switch) froze an iPad for 5–9 s each time (perf log: "ส่งขึ้นบัญชี 8.8s 427K" then "ค้าง 8.6 วิ"). */
+let pushDirty=true,pushLast=0;
+async function stPack(t){try{if(typeof CompressionStream!=="function")return t;
+  const b=await new Response(new Blob([t]).stream().pipeThrough(new CompressionStream("gzip"))).arrayBuffer(),u=new Uint8Array(b);let s="";
+  for(let i=0;i<u.length;i+=0x8000)s+=String.fromCharCode.apply(null,u.subarray(i,i+0x8000));return "gz:"+btoa(s);}catch(e){return t;}}
+async function stUnpack(d){if(typeof d!=="string"||d.slice(0,3)!=="gz:")return d;
+  const s=atob(d.slice(3)),u=new Uint8Array(s.length);for(let i=0;i<s.length;i++)u[i]=s.charCodeAt(i);
+  return await new Response(new Blob([u]).stream().pipeThrough(new DecompressionStream("gzip"))).text();}
+async function pushNow(force){if(!fb||!fb.user)return;clearTimeout(pushT);pushT=null;if(!pushDirty&&!force){paintSync();return;}pushDirty=false;pushLast=Date.now();sync="saving";paintSync();const a=performance.now();
+  try{const raw=pfT("ส่งขึ้นบัญชี (เตรียม)",()=>JSON.stringify(st));const d=await stPack(raw);const p=fb.fs.setDoc(uref(),{d,t:st.t||now(),v:3});if(PF)PF.mark("ส่งขึ้นบัญชี (รอ Firebase)");await p;sync="cloud";if(PF){PF.mark("ส่งขึ้นบัญชีเสร็จ");const ms=performance.now()-a;PF.log(`ส่งขึ้นบัญชี ${(ms/1000).toFixed(1)}s ${Math.round(raw.length/1024)}K → ${Math.round(d.length/1024)}K`);}}catch(e){console.warn(e);pushDirty=true;sync="error";if(PF)PF.log("ส่งขึ้นบัญชีไม่สำเร็จ: "+(e&&e.message||e));}paintSync();}
 /* perf mode: note when each picture of the page finishes downloading (a freeze right after it = decoding the picture) */
 function pfImgs(){document.querySelectorAll("#main img:not([data-pf])").forEach(im=>{im.dataset.pf=1;const t=performance.now(),n=(im.getAttribute("src")||"").split("/").pop().split("?")[0];const f=()=>{PF.mark("รูปโหลดเสร็จ "+n);const d=performance.now()-t;if(d>2000)PF.log(`รูป ${n} ${(d/1000).toFixed(1)}s`);};if(im.complete)return;im.addEventListener("load",f,{once:true});});}
-function cloudPush(){if(cl){clearTimeout(pushT);pushT=setTimeout(clPush,1500);return;}if(!fb||!fb.user)return;clearTimeout(pushT);pushT=setTimeout(pushNow,1500);}
+function cloudPush(){if(cl){clearTimeout(pushT);pushT=setTimeout(clPush,1500);return;}pushDirty=true;if(!fb||!fb.user)return;if(pushT)return;pushT=setTimeout(pushNow,Math.max(1500,pushLast+60000-Date.now()));}
 async function flushInk(){if(!fb||!fb.user)return;clearTimeout(inkT);const ks=[...inkDirty];inkDirty.clear();
   for(const k of ks){try{if(ink[k])await fb.fs.setDoc(fb.fs.doc(inkCol(),inkId(k)),{k,d:JSON.stringify(ink[k]),ts:ink[k].ts||now()});}catch(e){console.warn(e);inkDirty.add(k);sync="error";}}paintSync();}
 async function flushBank(){if(!fb||!fb.user)return;clearTimeout(bankT);const ks=[...bankDirty];bankDirty.clear();
@@ -3024,7 +3034,7 @@ function bindInstCard(){const f=$("instF");if(!f)return;let dest=null;
     if(g){try{ok=(await shaHex((g.salt||"")+i.value))===g.h;}catch(x){}}
     if(!ok){$("instErr").textContent="รหัสไม่ถูกต้อง";i.value="";i.focus();return;}
     try{if(g&&dest.sk)sessionStorage.setItem(dest.sk+"-site-v3-pass",passTok(g));}catch(x){}
-    await pushNow();await flushInk();
+    await pushNow(1);await flushInk();
     if(IN_FRAME){const u=dest.art||dest.url;try{window.open(u,"_blank","noopener");}catch(x){location.href=u;}}else location.href=dest.url||dest.art;};}
 function rSignin(){rSignin0();const m=$("main");if(!m||$("instCard"))return;const c=instCard();if(!c)return;
   m.insertAdjacentHTML("beforeend",c);bindInstCard();}
@@ -3041,7 +3051,7 @@ function rSignin0(){
     <div class="stack"><button class="btn primary" id="back">กลับไปทำข้อสอบ</button><button class="btn ghost" id="out">ออกจากระบบ</button></div>`;
     $("main").innerHTML=h;$("back").onclick=()=>go(st.lastWard&&WARDS[st.lastWard]?st.lastWard:"");
     const tb=$("trustBtn");if(tb)tb.onclick=()=>{markTrusted();toast("ยืนยันเครื่องนี้แล้ว ไม่ต้องใส่รหัสเว็บ "+INST.name+" อีก");rSignin();};
-    $("out").onclick=async()=>{const wipe=await uiAsk("ออกจากระบบ\n\nลบออก = ลบความคืบหน้าออกจากเครื่องนี้ด้วย (แนะนำถ้าเป็นเครื่องคนอื่น — ข้อมูลยังอยู่ในบัญชี)\nเก็บไว้ = เก็บไว้ในเครื่องนี้",{ok:"ลบออก",cancel:"เก็บไว้"});await pushNow();await flushInk();await fb.au.signOut(fb.auth);if(wipe){st={w:{},phase:1,t:0,migrated:1};ink={};persist();try{localStorage.setItem(IKEY,"{}");}catch(e){}}go("");};
+    $("out").onclick=async()=>{const wipe=await uiAsk("ออกจากระบบ\n\nลบออก = ลบความคืบหน้าออกจากเครื่องนี้ด้วย (แนะนำถ้าเป็นเครื่องคนอื่น — ข้อมูลยังอยู่ในบัญชี)\nเก็บไว้ = เก็บไว้ในเครื่องนี้",{ok:"ลบออก",cancel:"เก็บไว้"});await pushNow(1);await flushInk();await fb.au.signOut(fb.auth);if(wipe){st={w:{},phase:1,t:0,migrated:1};ink={};persist();try{localStorage.setItem(IKEY,"{}");}catch(e){}}go("");};
     return;}
   h+=`<p class="sub">ไม่บังคับ — เข้าสู่ระบบเพื่อบันทึกความคืบหน้าในบัญชี แล้วใช้ได้หลายเครื่อง ความคืบหน้าที่ทำไว้ในเครื่องนี้จะรวมเข้าบัญชีให้</p>
   <button class="btn primary gbtn" id="gIn">เข้าสู่ระบบด้วย Google</button>
