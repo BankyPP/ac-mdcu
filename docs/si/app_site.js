@@ -2653,8 +2653,12 @@ document.addEventListener("keydown",e=>{if(FD&&FD.key)FD.key(e);});
    Progress: localStorage per browser; optional Firebase account sync.
    ============================================================ */
 const L="ABCDE";
+/* 22 Dec 2026 — test switches for the iPad freeze (old-exam answer pages only): ?perfx=noimg hides every picture, ?perfx=nofont uses the
+   iPad's own fonts instead of the web fonts, ?perfx=noimg,nofont both, ?perfx=0 back to normal. Kept on this device until changed. */
+const PFX=(()=>{try{const m=/[?&]perfx=([a-z0-9,]+)/.exec(location.search);if(m)localStorage.setItem("acperfx",m[1]==="0"?"":m[1]);const v=localStorage.getItem("acperfx")||"";
+  const o={noimg:/noimg/.test(v),nofont:/nofont/.test(v),v};if(o.nofont){const st_=document.createElement("style");st_.textContent="*{font-family:-apple-system,system-ui,'Thonburi',sans-serif!important}";document.head.appendChild(st_);}return o;}catch(e){return {};}})();
 /* an image is either a file path, or (Claude artifact build) a slot in a sprite sheet {p,w,h,W,H,y} drawn with CSS so it scales like an <img> */
-function imgHTML(k,alt,lazy){const v=IMGS[k];if(!v)return "";if(typeof v==="string")return `<img ${lazy?'loading="lazy" ':""}src="${v}" alt="${alt}" onerror="acImgErr(this)">`;
+function imgHTML(k,alt,lazy){const v=IMGS[k];if(!v)return "";if(PFX.noimg)return `<span class="hint">[รูปซ่อนไว้ทดสอบ · ?perfx=0 เพื่อเปิด]</span>`;if(typeof v==="string")return `<img ${lazy?'loading="lazy" ':""}src="${v}" alt="${alt}" onerror="acImgErr(this)">`;
   /* 16 Nov 2026 (iPad ค้าง): the slot is a real <img> of the whole sheet, shifted inside a clipped box — was a CSS background.
      Sheets are up to 1600×8000 px; Safari decodes a CSS background on the main thread when it paints and can't lazy-load it, so every
      answer / next question / scroll with key pictures could freeze the page. An <img> decodes off the main thread (decoding=async)
@@ -2939,7 +2943,7 @@ const PF=(()=>{let on=false;try{const m=/[?&]perf=([01])/.exec(location.search);
   const addBtn=()=>{if(!document.body){setTimeout(addBtn,300);return;}const b=document.createElement("button");b.type="button";b.textContent="🔬 วัด";
     b.style.cssText="position:fixed;right:6px;bottom:6px;z-index:100000;padding:8px 12px;border-radius:8px;border:0;background:#222;color:#9f9;font:600 14px ui-monospace,Menlo,monospace";
     b.onclick=()=>{b.disabled=true;probe().finally(()=>{b.disabled=false;});};document.body.appendChild(b);};addBtn();
-  log("เปิดโหมดวัดความเร็ว");
+  log("เปิดโหมดวัดความเร็ว"+(PFX.v?" · สวิตช์ทดสอบ: "+PFX.v:""));
   return {log,mark,time:(s,f)=>{mark(s+" (กำลังทำ)");const a=performance.now();try{return f();}finally{const d=performance.now()-a;mark(s+" เสร็จ");if(d>150)log(`${s} ${Math.round(d)} ms`);}}};
 })();
 const pfT=(s,f)=>PF?PF.time(s,f):f();
