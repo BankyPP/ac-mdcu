@@ -2926,8 +2926,11 @@ function PWof(S,id){
 const PF=(()=>{let on=false;try{const m=/[?&]perf=([01])/.exec(location.search);if(m)localStorage.setItem("acperf",m[1]);on=localStorage.getItem("acperf")==="1";}catch(e){}
   if(!on)return null;
   const L=[],t0=performance.now();let last="เปิดหน้า",lastT=0,box=null,hb=performance.now(),vis=0;
-  const paint=()=>{if(!document.body)return;if(!box){box=document.createElement("div");box.id="pfBox";box.style.cssText="position:fixed;left:4px;bottom:4px;z-index:99999;max-width:96vw;max-height:42vh;overflow:auto;background:rgba(0,0,0,.85);color:#9f9;font:11px/1.35 ui-monospace,Menlo,monospace;padding:6px 8px;border-radius:6px;white-space:pre-wrap";document.body.appendChild(box);}
-    box.textContent="⏱ perf · ปิด: ใส่ ?perf=0 ท้ายลิงก์\n"+L.slice(-22).join("\n");};
+  /* 22 Dec 2026: the box sits on its own layer (opaque, translateZ, contain) and redraws at most every 2 s — redrawing it used to make an iPad
+     under memory pressure redraw the page under it, which froze again, which wrote another line… (an endless 2.9 s loop) */
+  let pT=0,pW=0;const paint=()=>{if(!document.body)return;const n=performance.now();if(n-pT<2000){if(!pW)pW=setTimeout(()=>{pW=0;paint();},2000-(n-pT));return;}pT=n;
+    if(!box){box=document.createElement("div");box.id="pfBox";box.style.cssText="position:fixed;left:4px;bottom:4px;z-index:99999;width:min(560px,96vw);height:30vh;overflow:hidden;background:#111;color:#9f9;font:11px/1.35 ui-monospace,Menlo,monospace;padding:6px 8px;border-radius:6px;white-space:pre-wrap;transform:translateZ(0);will-change:transform;contain:strict";document.body.appendChild(box);}
+    box.textContent="⏱ perf · ปิด: ใส่ ?perf=0 ท้ายลิงก์\n"+L.slice(-16).join("\n");};
   const log=s=>{L.push(((performance.now()-t0)/1000).toFixed(1)+"s "+s);paint();};
   const mark=s=>{last=s;lastT=performance.now();};
   document.addEventListener("visibilitychange",()=>{vis=performance.now();});

@@ -69,7 +69,7 @@ if PACK or WEBSPR:
             c=Image.new('RGB',(W,H),'white');y=0;fn='img/pk_%s_%d.jpg'%(g,si)
             for k,im in sh:
                 c.paste(im,(0,y));packs[k]={'p':fn,'w':im.width,'h':im.height,'W':W,'H':H,'y':y};y+=im.height
-            c.save(os.path.join(OUT,fn),quality=82,optimize=True,progressive=True)
+            c.save(os.path.join(OUT,fn),quality=82,optimize=True,progressive=False)   # baseline, not progressive (22 Dec 2026): a progressive JPEG needs a full-size buffer while it decodes — heavy for an iPad short of memory
             if WEBSPR:
                 v=hashlib.md5(open(os.path.join(OUT,fn),'rb').read()).hexdigest()[:8]
                 for k,_ in sh: packs[k]['p']=fn+'?v='+v
