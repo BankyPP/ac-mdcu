@@ -28,6 +28,35 @@
   ],
   "why": "FIGO 2018 ให้ใช้ภาพถ่ายและพยาธิวิทยาร่วมกับการตรวจร่างกาย และเพิ่มกลุ่ม IIIC สำหรับโรคที่ไปต่อมน้ำเหลือง <b>โดยไม่สนขนาดก้อน</b> iliac node อยู่ในกลุ่ม pelvic จึงเป็น <b>IIIC1</b> (เติม r เมื่อรู้จากภาพ) ส่วน para-aortic เป็น IIIC2 ขนาด 3.7 หรือ 4.2 cm จึงแยกได้แค่ IB2 กับ IB3 ในคนที่ node ลบ เมื่อ node บวก การผ่าตัดอย่างเดียวไม่พอและยังต้องฉายแสงตาม จึงให้ <b>CCRT</b> คือ EBRT + cisplatin รายสัปดาห์ แล้วต่อด้วย brachytherapy · ไฟล์เฉลย IIIC1, CCRT ตรงกับรุ่นพี่ที่จด <b>\"Right iliac LN 1.5 cm = pelvic LN metastasis\"</b>"
  },
+ "SI132|Ro402|5": {
+  "interp": "หญิง 50 ปี มะเร็งปากมดลูก ก้อนที่เห็น 3.7 cm แต่ cone วัดรอยโรคได้ 4.2 cm และ <b>MRI พบ right iliac node 1.5 cm</b> ไม่ลามที่อื่น — ถาม <b>FIGO 2018 stage คู่กับการรักษา</b> โดยต่อมน้ำเหลืองเป็นตัวตัดสิน",
+  "trap": "ตัวเลข 3.7 กับ 4.2 cm ล่อให้เถียงกันว่าเป็น IB2 หรือ IB3 แล้วข้ามประโยคสุดท้าย — ให้ดู <b>ต่อมน้ำเหลืองก่อนขนาดก้อน</b> เสมอ เพราะ node บวกยกเป็น IIIC ทันที แล้วแยกต่อด้วย <b>pelvic = C1, para-aortic = C2</b>",
+  "summary": [
+   "FIGO 2018 กลุ่ม IIIC: <b>IIIC1 = pelvic node, IIIC2 = para-aortic node</b> ไม่ขึ้นกับขนาดก้อนหรือการลาม parametrium",
+   "เติม <b>r (imaging) หรือ p (pathology)</b> เพื่อบอกหลักฐาน เช่น IIIC1r; สงสัยไม่แน่ใจให้เลือก stage ต่ำกว่า",
+   "Stage IB แบ่งตามขนาด: <b>IB1 ≤2 cm, IB2 &gt;2–4 cm, IB3 &gt;4 cm</b> และลึกเกิน 5 mm",
+   "iliac และ obturator = <b>pelvic node</b>; ขนาดสั้น &gt;8–10 mm น่าสงสัย ยืนยันได้ด้วย PET/CT หรือชิ้นเนื้อ",
+   "IB1, IB2 และ IIA1 ที่ node ลบ → <b>radical hysterectomy + pelvic lymphadenectomy</b> หรือฉายแสง",
+   "IB3, IIA2 และ IIB–IVA → <b>CCRT</b>: EBRT + cisplatin 40 mg/m² รายสัปดาห์ + brachytherapy ให้จบใน 8 สัปดาห์",
+   "ผ่าแล้วพบ node บวก margin บวก หรือ parametrium บวก → ต้องให้ <b>adjuvant CCRT</b>"
+  ],
+  "mnemonic": "<b>\"Node ชนะขนาด: Pelvic = C1 · Para-aortic = C2 → CCRT ทั้งคู่\"</b>",
+  "guide": "FIGO staging of carcinoma of the cervix uteri (2018); NCCN Guidelines — Cervical Cancer (ฉบับปัจจุบัน); Berek & Novak's Gynecology 17th ed. (2025) — Cervical cancer; Williams Gynecology 4th ed. (2020) — Cervical cancer",
+  "variants": [
+   "ก้อนที่ cervix 1.5 cm แต่ผ่าแล้ว pelvic node บวก 1 ต่อม → <b>stage IIIC1p ให้ adjuvant CCRT</b>",
+   "ก้อน 5 cm ลาม parametrium ไม่ถึงผนังเชิงกราน node ลบ → <b>stage IIB ให้ CCRT</b>",
+   "หญิงมะเร็งปากมดลูก ก้อนติดผนังเชิงกราน ไตบวมน้ำข้างขวา node ลบ → <b>stage IIIB</b>",
+   "ตรวจพบมะเร็งทะลุเยื่อบุกระเพาะปัสสาวะจาก cystoscopic biopsy → <b>stage IVA</b>"
+  ],
+  "why": "FIGO 2018 ให้ใช้ภาพถ่ายและพยาธิวิทยาร่วมกับการตรวจร่างกาย และเพิ่มกลุ่ม IIIC สำหรับโรคที่ไปต่อมน้ำเหลือง <b>โดยไม่สนขนาดก้อน</b> iliac node อยู่ในกลุ่ม pelvic จึงเป็น <b>IIIC1</b> (เติม r เมื่อรู้จากภาพ) ส่วน para-aortic เป็น IIIC2 ขนาด 3.7 หรือ 4.2 cm จึงแยกได้แค่ IB2 กับ IB3 ในคนที่ node ลบ เมื่อ node บวก การผ่าตัดอย่างเดียวไม่พอและยังต้องฉายแสงตาม จึงให้ <b>CCRT</b> คือ EBRT + cisplatin รายสัปดาห์ แล้วต่อด้วย brachytherapy · ไฟล์เฉลย E และรุ่นพี่ตอบ <b>IIIC1, CCRT</b> ตรงกัน",
+  "wrong": {
+   "A": "IB2 คือก้อน &gt;2–4 cm ตรงกับ 3.7 cm ที่ตาเห็น แต่ลืมทั้งผล cone 4.2 cm และ node — จะถูกถ้าเป็นหญิง 45 ปี <b>ก้อน 3 cm จำกัดที่ cervix</b> และ MRI ไม่พบต่อมน้ำเหลืองผิดปกติ",
+   "B": "IB1 คือก้อน ≤2 cm ลึก &gt;5 mm และจำกัดที่ cervix ก้อนนี้ใหญ่เกินไปและมี node แล้ว — จะถูกถ้าเป็นหญิง 42 ปี <b>ก้อน 1.6 cm</b> parametrium ปกติ และ MRI ไม่พบต่อมน้ำเหลืองโต",
+   "C": "IIIC2 ให้ CCRT เหมือนกัน แต่ต้องพบมะเร็งที่ <b>para-aortic node</b> และต้องขยายพื้นที่ฉายแสงขึ้นไปคลุม — จะถูกถ้าเป็นหญิง 52 ปี ก้อน 5 cm และ PET/CT พบ <b>para-aortic node</b> ติดสารใต้ระดับหลอดเลือดไต",
+   "D": "การรักษาถูกแล้ว แต่ IB3 ใช้กับก้อน &gt;4 cm ที่ยัง<b>จำกัดที่ cervix และ node ลบ</b> เมื่อพบ iliac node ต้องยกเป็น IIIC1 — จะถูกถ้าเป็นหญิง 50 ปี ก้อน 4.2 cm และ MRI <b>ไม่พบต่อมน้ำเหลืองโต</b>"
+  },
+  "opinion": "เห็นด้วยกับคำตอบ E <b>ความมั่นใจสูง</b> — ตรงคีย์รุ่นพี่และ FIGO 2018 · ช้อย D ให้ CCRT เหมือนกันแต่ stage ผิด จึงต้องอ่าน node ให้ครบ · ข้อจำกัดคือขนาด 1.5 cm <b>ยังไม่พิสูจน์ว่าเป็นมะเร็ง</b> ควรยืนยันด้วย PET/CT หรือพยาธิ"
+ },
  "SI133|Ro402|20": {
   "interp": "หญิงวัยหมดระดู 60 กว่าปี sampling เป็น <b>endometrial carcinoma ร่วมกับก้อน adnexa กดเจ็บ</b> — ถามว่าก้อนรังไข่ชนิดใดเป็นต้นเหตุของมะเร็งเยื่อบุ ต้องหา tumor ที่<b>สร้าง estrogen</b>",
   "wrong": {

@@ -23,6 +23,22 @@
 - เครื่องมือ/กติกา: `parts/sigyne/` (`REF_GYNE.md` แหล่งอ้างอิงที่ตรวจแล้ว · `BRIEF.md` · `chk.py` · `parse.py`/`items.py`/`gen.py` แกะไฟล์ · `keymap.json` key → เลขข้อรวม)
 - Tag: `tags.js` + `TAGS_VOCAB.md` (17 เรื่อง)
 
+## SI128, 129, 131, 132, 133 (ลง 23 ธ.ค. 2026) — คลังรวม 957 ข้อ
+- **SI133** 210 ข้อ: Ro401 30 · Ro402 34 · Ro403 14 · Ro404 21 · Ro405 1 · Ro406 32 · Ro407 45 · Ro408 33
+- **SI132** 189 ข้อ: Ro401 14 · Ro402 21 · Ro403 18 · Ro404 33 · Ro405 1 · Ro406 32 · Ro407 41 · Ro408 29
+- **SI131** 118 ข้อ: Ro405–406 14 · Ro409–410 19 · Ro411–412 34 · Ro413–414 20 · Ro415–416 31
+- **SI129** 115 ข้อ: Ro401–402 27 · Ro409–410 22 · Ro411–412 25 · Ro415–416 41
+- **SI128** 164 ข้อ: Ro401–402 18 · Ro403–404 19 · Ro405–406 30 · Ro407–408 27 · Ro409–410 2 · Ro411–412 41 · Ro413–414 3 · Ro415–416 24
+- ไฟล์ข้อมูล `data_b8–b40.js` สร้างจาก `parts/sigyne/y5/gen5.py` (อย่าแก้มือ) · คำตอบ/ถ้อยคำที่ต่างจากไฟล์รวมอยู่ใน `ov133.py` · แท็กแก้ใน `tag_*.json` → `tagfix.json`
+- เฉลย `parts/explain/si_data_obgyn/zqY*.json` · กติกาเขียน `parts/sigyne/y5/BRIEF5.md` (MEQ: `BRIEF_MEQ5.md`)
+- SI133: ถ้อยคำยึดไฟล์แยก rotate · SI128–132 ยึดไฟล์รวมแยกบท (ข้อซ้ำใน rotate เดียวกันที่ไฟล์รวมไว้เป็นข้อเดียว orig มีหลายเลข)
+- กฎข้อซ้ำ: ตัดเฉพาะข้อที่ซ้ำกันแน่ ๆ ข้ามไฟล์ในปีและ rotate เดียวกัน (Project doc `kit/กติกาการรวมคีย์หลายปี.md`)
+- ชื่อคนในรูปไฟล์แยก rotate ปิดด้วย `parts/sigyne/y5/redact.py`
+
+## MEQ (`meq_b1.js`) — แบ่ง 3 แบบด้วย `sty` + `meqStyles` ใน `si/config.json`
+Case (MEQ) = `case` · Long answer (SEQ) = `seq` · Short answer (Formative) = `form` (ไฟล์ชื่อขึ้นต้น Form)
+- SI133: Case 7 · SEQ 19 (65 ข้อย่อย) · Ro405 ไม่มี · สร้างจาก `parts/sigyne/y5/meq_*.json` → `meqbuild.py`
+
 ## Reference (ผู้ใช้เลือก 21 ธ.ค. 2026)
 1) RTCOG + สไลด์ศิริราช → 2) ACOG / ESHRE / ASCCP / CDC / FIGO → 3) Berek & Novak 17e (2025), Williams Gynecology 4e (2020) · โจทย์ที่ระบุชื่อ guideline ใช้อันนั้น · ข้อคาบเกี่ยว OB (ectopic ฯลฯ) ลงทุกข้อ
 

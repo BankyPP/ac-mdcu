@@ -51,7 +51,7 @@ guide="RTCOG GY 65-025 Approach to AUB (2565); ACOG Practice Bulletin 228 (2021)
 variants=['หญิง 41 ปี ก้อนแข็ง 3 cm มีก้านโผล่พ้น os เลือดออก → <b>vaginal myomectomy (บิดหรือผูกก้าน)</b>',
 'หญิง 36 ปี อยากมีบุตร myoma type 0 ขนาด 2 cm → <b>hysteroscopic myomectomy</b>',
 'หญิงตั้งครรภ์ 18 สัปดาห์ ปวดตรงก้อน myoma ไข้ 37.8 °C → <b>red degeneration ให้ยาแก้ปวด</b>',
-'หญิง 45 ปี ปวดประจำเดือนมาก มดลูกโตกลมนุ่ม → <b>adenomyosis</b>'])
+'หญิง 45 ปี ปวดประจำเดือนและเลือดมาก มดลูกโตกลมนุ่ม → <b>adenomyosis</b>'])
 
 K='SI129|Ro411–412|7'
 F(K,
@@ -64,10 +64,10 @@ B='ช่วงตกไข่ pituitary ไวต่อ GnRH สูงสุด
 D='ต้น proliferative มี antral follicle พร้อมถูกคัดเลือก flare จึง<b>เร่งให้โตและเกิดถุงน้ำ</b> — จะถูกถ้าเป็นหญิง 40 ปี poor responder ทำ IVF แบบ <b>short (flare) protocol</b> ที่ตั้งใจใช้ FSH ช่วงนี้ช่วยกระตุ้น',
 E='ก่อนตกไข่มี dominant follicle และ estrogen สูง agonist จะ<b>จุด LH surge</b> ทำให้ตกไข่หรือค้างเป็นถุงน้ำ — จะถูกถ้าเป็นหญิง 30 ปี follicle 18 mm ที่ต้องการ<b>กระตุ้นไข่ให้สุกขั้นสุดท้าย</b>ก่อนเก็บไข่'),
 trap='จำว่ายาฮอร์โมน<b>เริ่มวันที่ 1–3 ของรอบ</b>เหมือน COC แล้วตอบ menstruation — นั่นตอบเรื่องตัดการตั้งครรภ์ แต่คำที่ถูกถามคือ <b>avoid flare</b> จึงต้องเลือกช่วงที่ gonadotropin ถูกกดอยู่แล้ว',
-summary=['GnRH agonist: <b>flare 1–2 สัปดาห์ → down-regulation</b> ที่ราว 2–4 สัปดาห์',
+summary=['GnRH agonist: <b>flare 1–2 สัปดาห์ → down-regulation</b> จน estradiol ต่ำระดับวัยหมดประจำเดือนที่ราว 2–4 สัปดาห์',
 'Long protocol ของ IVF: เริ่ม <b>mid-luteal (ราววันที่ 21)</b> ของรอบก่อนกระตุ้นไข่',
 'เริ่ม mid-luteal ต้อง<b>ตัดการตั้งครรภ์</b>หรือคุมกำเนิดในรอบนั้น เพราะอาจตั้งครรภ์อยู่แล้ว',
-'<b>GnRH antagonist</b> (elagolix, relugolix, cetrorelix) กดทันที ไม่มี flare',
+'<b>GnRH antagonist</b> (elagolix, relugolix, cetrorelix) กดทันที ไม่มี flare จึงเริ่มช่วงใดก็ได้เมื่อตัดการตั้งครรภ์แล้ว',
 'ผลข้างเคียง: <b>ร้อนวูบวาบ ช่องคลอดแห้ง กระดูกบาง</b> ใช้เดี่ยวไม่ควรเกิน 6 เดือน',
 '<b>Add-back therapy</b> (norethindrone หรือ estrogen + progestin ขนาดต่ำ) ลดอาการและรักษากระดูก',
 'ก่อนผ่า myoma ให้ราว <b>3 เดือน</b>: ลดขนาดก้อน หยุดเลือด และแก้ภาวะซีด'],
@@ -77,7 +77,7 @@ guide="Berek & Novak's Gynecology 17th ed. (2025) — Endometriosis; Infertility
 variants=['ฉีด leuprolide ได้ 10 วัน เลือดออกคล้ายประจำเดือน → <b>flare แล้ว estrogen ตก อธิบายและเฝ้าดู</b>',
 'ใช้ GnRH agonist ครบ 6 เดือน ต้องใช้ต่อ → <b>ให้ add-back และติดตาม BMD</b>',
 'หญิง 38 ปี myoma Hb 7.5 รอผ่าตัด → <b>GnRH analog + ธาตุเหล็กก่อนผ่า</b>',
-'ต้องการกด estrogen โดยไม่มี flare → <b>oral GnRH antagonist</b>'])
+'หญิง 32 ปี endometriosis ต้องการกด estrogen โดยไม่มี flare → <b>oral GnRH antagonist</b>'])
 S('SI129|Ro415–416|23',K,tail='ไฟล์เฉลย C ส่วนคีย์รุ่นพี่ตอบ <b>menstrual</b> และจดช้อยเป็น 5 ช่วงของรอบเดือนเหมือนอีก rotate',
 opinion='เห็นด้วยกับคำตอบ C <b>ความมั่นใจปานกลาง</b> — คีย์รุ่นพี่ตอบ A และออกซ้ำสอง rotate จึงควรรู้เหตุผลทั้งคู่: <b>A เพื่อแน่ใจว่าไม่ตั้งครรภ์ · C เพื่อลด flare</b> ถ้าคำถามไม่เอ่ยถึง flare คำตอบ A จะมีน้ำหนักขึ้น')
 
@@ -105,7 +105,7 @@ guide="ASRM Practice Committee (2024) — Current evaluation of amenorrhea; Bere
 variants=['หญิง 26 ปี ขาดประจำเดือน 4 เดือน น้ำนมไหล ปวดหัว PRL 180 ng/mL → <b>MRI pituitary</b>',
 'หญิง 21 ปี วิ่งมาราธอน BMI 17 LH ต่ำ → <b>functional hypothalamic amenorrhea</b>',
 'หญิง 33 ปี ขาดประจำเดือนหลังขูดมดลูก 5 เดือน → <b>Asherman syndrome</b>',
-'หญิง 30 ปี ขาดประจำเดือน TSH 45 PRL 60 → <b>ให้ levothyroxine ก่อน ไม่ใช่ cabergoline</b>'])
+'หญิง 30 ปี ขาดประจำเดือน ท้องผูก TSH 45 PRL 60 → <b>ให้ levothyroxine ก่อน ไม่ใช่ cabergoline</b>'])
 
 K='SI129|Ro409–410|39'
 F(K,
@@ -124,12 +124,12 @@ summary=['เลือดขณะกิน COC แสดงแค่ <b>uterus 
 'Progestin challenge: ลบ + EP challenge บวก = <b>ขาด estrogen</b> → ดู FSH แยก POI กับ hypothalamic',
 'FSH ต้องเจาะ<b>หลังหยุด COC</b> เพราะเม็ดยากด FSH ทำให้พลาด POI',
 'POI ต้องตรวจต่อ: <b>karyotype, FMR1 premutation, adrenal และ thyroid antibody</b>',
-'รักษา POI ด้วย <b>ฮอร์โมนทดแทนจนถึงราวอายุ 50 ปี</b> เพื่อรักษากระดูกและหัวใจ'],
+'รักษา POI ด้วย <b>ฮอร์โมนทดแทนจนถึงราวอายุ 50 ปี</b> เพื่อปกป้องกระดูกและหัวใจ และยังตั้งครรภ์เองได้บ้าง'],
 opinion='เห็นด้วยกับคำตอบ D <b>ความมั่นใจปานกลาง</b> ตรงคีย์รุ่นพี่ — เลือกจากความชุกเท่านั้น เพราะประวัติ<b>ตัด POI ไม่ได้จริง</b> ทางเวชปฏิบัติต้องเจาะ FSH ทุกราย และถ้า progestin challenge เป็นลบ POI จะน่าคิดขึ้นทันที',
 mnemonic='<b>"เลือดจาก COC = เยื่อบุดี ไม่ได้แปลว่ารังไข่ดี"</b>',
-guide="ESHRE Guideline on Premature Ovarian Insufficiency (2024); ASRM Practice Committee (2024) — Current evaluation of amenorrhea; International PCOS Guideline (2023); Berek & Novak's Gynecology 17th ed. (2025)",
+guide="ESHRE Guideline on Premature Ovarian Insufficiency (2024); ASRM Practice Committee (2024) — Current evaluation of amenorrhea; International PCOS Guideline (2023); Williams Gynecology 4th ed. (2020)",
 variants=['หญิง 34 ปี ขาดประจำเดือน 6 เดือน ร้อนวูบวาบ FSH 62 → <b>POI ส่ง karyotype และ FMR1</b>',
-'หญิง 28 ปี รอบห่าง ขนดก BMI 31 หลังหยุด COC → <b>PCOS</b>',
+'หญิง 28 ปี หยุด COC แล้วรอบห่างเหมือนเดิม ขนดก BMI 31 TSH และ PRL ปกติ → <b>PCOS</b>',
 'หญิง 35 ปี หยุด COC 2 เดือน ประจำเดือนยังไม่มา ตรวจอะไรก่อน → <b>UPT</b>',
-'หญิง 30 ปี EP challenge ก็ไม่มีเลือด → <b>ปัญหาที่มดลูกหรือทางออก</b>'])
+'หญิง 30 ปี เคยขูดมดลูก กิน estrogen ตามด้วย progestin แล้วไม่มีเลือด → <b>ปัญหาที่มดลูกหรือทางออก</b>'])
 save('D1_2')

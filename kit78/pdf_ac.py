@@ -20,8 +20,9 @@ for k in keys:
     h.append(sec('ช้อยอื่นผิดเพราะ','<div class="wr">'+''.join(f'<p><b>{c}.</b> {v}</p>' for c,v in sorted(q['wrong'].items()))+'</div>'))
     h.append(sec('จุดหลอก',q['trap'])+sec('สรุป',li(q['summary']))+sec('ความเห็น',q['opinion'])+sec('ทริคจำ',q['mnemonic'])+sec('อ้างอิง',q['guide'])+sec('โจทย์แบบอื่น',li(q['variants'])))
     h.append(sec('ข้อความในไฟล์',f'<div class="notes">{q.get("gray") or ""}<br>{q.get("notes") or ""}</div>'))
-    im=[R+'img/'+x+'.jpg' for x in (q.get('kimg') or []) if os.path.exists(R+'img/'+x+'.jpg')]
+    im=[p for x in (q.get('kimg') or []) for p in [next((R+d+x+'.jpg' for d in ('img/','si/img/') if os.path.exists(R+d+x+'.jpg')),None)] if p]
     if im:h.append(sec('รูปจากไฟล์คีย์',''.join(f'<img style="display:block;margin:4px 0;max-width:100%;max-height:85mm;border:1px solid #ccc;border-radius:4px" src="data:image/jpeg;base64,{base64.b64encode(open(x,"rb").read()).decode()}">' for x in im)))
     h.append('</div>')
 open('/tmp/q.html','w',encoding='utf-8').write(''.join(h)+'</body></html>')
-os.system(f'google-chrome --headless --no-sandbox --disable-gpu --no-pdf-header-footer --print-to-pdf="{out}" /tmp/q.html 2>/dev/null')
+CH=next((c for c in ['google-chrome','chromium']+__import__('glob').glob(os.path.expanduser('~/.cache/ms-playwright/chromium-*/chrome-linux*/chrome'))+__import__('glob').glob('/opt/pw-browsers/chromium-*/chrome-linux*/chrome') if __import__('shutil').which(c)),'google-chrome')
+os.system(f'{CH} --headless --no-sandbox --disable-gpu --no-pdf-header-footer --print-to-pdf="{out}" /tmp/q.html 2>/dev/null')

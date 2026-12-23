@@ -40,7 +40,7 @@ summary=['<b>MUI = เล็ดจากการออกแรง + เล็�
 '<b>UUI/OAB</b>: bladder training, antimuscarinic หรือ beta-3 agonist, Botox, neuromodulation',
 'ตรวจพื้นฐาน: <b>UA, cough stress test, PVR</b>, ดู prolapse และ urethral mobility (Q-tip &gt;30°)',
 '<b>Urodynamics</b> พิจารณาก่อนผ่าตัดเมื่ออาการผสม PVR สูง เคยผ่าตัดมาก่อน หรืออาการกับการตรวจไม่ตรงกัน',
-'หลังทำ sling อาการ <b>urgency อาจคงอยู่หรือเกิดใหม่</b> ต้องบอกก่อนผ่าตัด'],
+'หลังทำ sling อาการ <b>urgency อาจคงอยู่หรือเกิดใหม่</b> ต้องบอกก่อนผ่าตัดว่าแก้เฉพาะส่วน stress'],
 opinion='เห็นด้วยกับคำตอบ B <b>ความมั่นใจปานกลางถึงสูง</b> แม้คีย์รุ่น 405 เลือก SUI (ช้อย A) — โจทย์ให้อาการสองแบบชัด · ข้อจำกัดคือไม่ได้บอกว่า<b>เล็ดก่อนถึงห้องน้ำ</b> เคร่งนิยามจึงอาจเป็น SUI ร่วมกับ OAB dry',
 mnemonic='<b>"จาม = Stress · รีบ = Urge · มีสอง = Mixed"</b>',
 guide="ICS/IUGA terminology for female pelvic floor dysfunction (2010); ACOG Practice Bulletin 155: Urinary Incontinence in Women (2015); Berek & Novak's Gynecology 17th ed. (2025) — Lower urinary tract disorders",
@@ -80,7 +80,7 @@ why='เยื่อบุช่องคลอด ท่อปัสสาว�
 tail='ไฟล์เฉลย E ต่างจากรุ่นพี่ที่ตอบ <b>"prevent and treat both SUI and UUI"</b>',
 wrong=dict(
 A='Stress incontinence มาจาก<b>ท่อปัสสาวะขาดการพยุงหรือหูรูดอ่อน</b> estrogen เฉพาะที่ช่วยได้เล็กน้อยและผลไม่สม่ำเสมอ — จะถูกถ้าเป็นการรักษา SUI ด้วย <b>pelvic floor muscle training หรือ midurethral sling</b>',
-B='การใช้เพื่อ<b>ป้องกัน</b>ในคนที่ยังไม่มีอาการไม่มีหลักฐานรองรับ ต่างจากการรักษาคนที่มีอาการแล้ว — จะถูกถ้าเป็นหญิง 63 ปี GSM มี<b>UTI ซ้ำ</b> 4 ครั้งต่อปี ซึ่ง vaginal estrogen ป้องกันได้จริง',
+B='การใช้เพื่อ<b>ป้องกัน</b>ในคนที่ยังไม่มีอาการไม่มีหลักฐานรองรับ ต่างจากการรักษาคนที่มีอาการแล้ว — ไม่มีสถานการณ์ใดที่แนะนำให้เริ่มยาเพื่อกัน urgency incontinence เพราะสิ่งที่ป้องกันได้จริงคือ <b>UTI ซ้ำ</b>',
 C='ไม่มีหลักฐานว่าป้องกัน SUI และ systemic estrogen กลับ<b>เพิ่ม SUI เกิดใหม่</b>ใน WHI — จะถูกถ้าเป็นหญิงหลังคลอดที่ใช้ <b>pelvic floor muscle training</b> เพื่อลดโอกาสเกิด SUI',
 D='กล่าว<b>เกินหลักฐาน</b>ทั้งคำว่าป้องกันและคำว่าทั้งสองชนิด ผลที่ชัดกว่าอยู่ที่การรักษา urgency — จะถูกถ้าเป็น <b>pelvic floor muscle training</b> ซึ่งมีหลักฐานช่วยทั้ง SUI, UUI และช่วยป้องกันในช่วงหลังคลอด'),
 trap='ช้อย D ดู<b>ครอบคลุมที่สุด</b>จึงดึงให้เลือก ทั้งที่คำว่า "prevents and treats both" เกินหลักฐาน — จำว่า <b>เฉพาะที่ = ช่วย urgency, systemic = ทำให้เล็ดแย่ลง</b> และไม่มีแบบใดใช้ป้องกัน',
@@ -130,7 +130,7 @@ opinion='เห็นด้วยกับคำตอบ B <b>ความม�
 F('SI132|Ro404|28',
 interp='หญิง 57 ปีมีก้อนในช่องคลอด POP-Q: <b>Ba +1</b>, C −6, Bp −2, D −8, TVL 9 — ให้แปลว่า<b>ผนังใดหย่อนและ stage ใด</b> หลักคือหาจุดที่ลงต่ำสุดแล้วเทียบกับ hymen',
 why='POP-Q วัดเป็นเซนติเมตรจาก <b>hymen = 0</b> ค่าลบอยู่ข้างใน ค่าบวกยื่นออกนอก Aa, Ba = ผนังหน้า; Ap, Bp = ผนังหลัง; C = ปากมดลูกหรือ cuff; D = posterior fornix จุดที่ต่ำสุดคือ <b>Ba +1 จึงเป็น anterior compartment</b> จัด stage: I ต่ำสุดยังสูงกว่า hymen &gt;1 cm (&lt;−1), <b>II อยู่ระหว่าง −1 ถึง +1</b>, III &gt;+1 แต่ &lt;TVL−2, IV ≥TVL−2 ที่ +1 พอดียังเป็น stage II ส่วน C −6 กับ Bp −2 พยุงดี',
-tail='ไฟล์เฉลย B แต่บันทึกว่ารุ่นพี่จดเพียงช้อย <b>"ไม่มีตาราง"</b> ค่า POP-Q จึงแต่งขึ้นเพื่อฝึก',
+tail='ไฟล์เฉลย B แต่รุ่นพี่จดได้เฉพาะช้อยและเขียนว่า <b>"ไม่มีตาราง"</b> ค่า POP-Q จึงแต่งขึ้นเพื่อฝึก',
 wrong=dict(
 A='ผนังหลังคือ Ap/Bp ซึ่งอยู่ที่ <b>−2 สูงกว่า hymen 2 cm</b> เป็นเพียง stage I ไม่ใช่จุดนำ — จะถูกถ้าเป็นหญิง 65 ปี ต้องใช้นิ้วช่วยถ่ายอุจจาระ <b>Bp +3</b>, Ba −2, C −5, TVL 9',
 C='Apical ดูที่ C และ D ซึ่งอยู่ลึก <b>−6 และ −8</b> แสดงว่ายอดช่องคลอดพยุงดี — จะถูกถ้าเป็นหญิง 60 ปี ปากมดลูกลงมาที่ปากช่องคลอด <b>C 0</b>, Ba −2, Bp −2, TVL 9',
@@ -142,15 +142,15 @@ summary=['วิธีอ่าน: <b>หาจุดที่บวกมา�
 'Aa และ Ap อยู่ <b>3 cm เหนือ hymen</b> ค่าได้เพียง −3 ถึง +3; Ba ต่ำกว่าหรือเท่ากับ Aa เสมอ',
 'D = posterior fornix <b>ไม่มีในคนที่ตัดมดลูกแล้ว</b>; C ห่างจาก D มากให้คิดถึง cervical elongation',
 'Anterior = มัก cystocele: ก้อนถ่วง <b>ปัสสาวะไม่สุด</b>; posterior = rectocele: ต้องใช้นิ้วช่วยถ่าย',
-'รักษาเมื่อมีอาการ: <b>pelvic floor exercise, pessary</b> หรือผ่าตัด; ไม่มีอาการเฝ้าดูได้',
+'รักษาเมื่อมีอาการ: <b>pelvic floor exercise, pessary</b> หรือผ่าตัด; ไม่มีอาการและปัสสาวะสุดดีเฝ้าดูได้',
 'ผ่าตัดผนังหน้า: <b>anterior colporrhaphy</b> และตรวจหา occult SUI โดยดันก้อนขึ้นก่อนไอ'],
 opinion='เห็นด้วยกับคำตอบ B <b>ความมั่นใจสูงตามตัวเลขในเว็บ</b> แต่ต่ำสำหรับข้อสอบจริง เพราะ<b>ค่า POP-Q ไม่ใช่ของเดิม</b>และไม่มีคีย์รุ่นพี่ — ให้ฝึกวิธีอ่าน อย่าจำว่าข้อนี้ตอบผนังหน้า stage 2',
 mnemonic='<b>"บวก 1 ยังแค่ 2 · เกินบวก 1 จึงเป็น 3"</b> — a = anterior, p = posterior, C = cervix',
 guide="Bump RC et al. Am J Obstet Gynecol 1996;175:10–17 (POP-Q); ACOG Practice Bulletin 214: Pelvic Organ Prolapse (2019); Berek & Novak's Gynecology 17th ed. (2025) — Pelvic organ prolapse",
-variants=['Aa −1, Ba −1, C −7, Bp −3, TVL 9 → <b>anterior prolapse stage II</b>',
-'Aa +3, Ba +8, C +8, Bp +7, TVL 9 → <b>stage IV (procidentia)</b>',
+variants=['หญิง 50 ปี Aa −1, Ba −1, C −7, Bp −3, TVL 9 → <b>anterior prolapse stage II</b>',
+'หญิง 78 ปี Aa +3, Ba +8, C +8, Bp +7, TVL 9 → <b>stage IV (procidentia)</b>',
 'หญิง 57 ปี Ba +1 รำคาญก้อนแต่ไม่อยากผ่าตัด → <b>pessary ± pelvic floor muscle training</b>',
-'C +1, D −7, TVL 9 ปากมดลูกยาวผิดปกติ → <b>cervical elongation มากกว่ามดลูกหย่อน</b>',
+'หญิง 45 ปี C +1, D −7, TVL 9 ปากมดลูกยาวผิดปกติ → <b>cervical elongation มากกว่ามดลูกหย่อน</b>',
 ])
 T('SI132|Ro408|3',['Pelvic floor','Menopause'])
 for k in(K,'SI131|Ro405–406|5'):T(k,['Pelvic floor','Operative gynecology'])

@@ -21,7 +21,7 @@ mnemonic='<b>"RVVC: เดิม 4 ใหม่ 3 — ต้องมีอา�
 guide="CDC STI Treatment Guidelines 2021 — Vulvovaginal Candidiasis; Williams Gynecology 4th ed. (2020) — Gynecologic Infection; Berek & Novak's Gynecology 17th ed. (2025) — Genitourinary Infections",
 variants=['หญิงครรภ์ 24 สัปดาห์ เป็น VVC → <b>topical azole 7 วัน เลี่ยง fluconazole กิน</b>',
 'หญิง 45 ปี ตกขาวคันซ้ำ 4 ครั้งใน 8 เดือน ปัสสาวะบ่อย กระหายน้ำ → <b>ตรวจ HbA1c/น้ำตาล</b>',
-'พบ yeast ใน Pap smear ของหญิงไม่มีอาการ → <b>ไม่ต้องรักษา</b>',
+'พบ yeast โดยบังเอิญใน Pap smear ของหญิงไม่มีอาการ → <b>ไม่ต้องรักษา</b>',
 'หญิง 26 ปี VVC ครั้งแรก อาการเล็กน้อย ไม่ตั้งครรภ์ → <b>fluconazole 150 mg ครั้งเดียว</b>'])
 
 F('SI131|Ro411–412|11',
@@ -72,7 +72,7 @@ guide="CDC STI Treatment Guidelines 2021 — Vulvovaginal Itching, Burning, Irri
 variants=['หญิงครรภ์ 34 สัปดาห์ น้ำใสไหลจากช่องคลอด nitrazine เป็นสีน้ำเงิน → <b>สงสัยถุงน้ำคร่ำแตก</b>',
 'Nitrazine บวกหลังมีเพศสัมพันธ์เมื่อคืน ควรยืนยันด้วยอะไร → <b>fern test และดู pooling</b>',
 'หญิง 60 ปี ช่องคลอดแห้ง pH 6.5 ไม่มีเชื้อ → <b>GSM จาก estrogen ต่ำ</b>',
-'หญิง 25 ปี ตกขาวเหม็นคาว วัด pH ได้ 4.0 → <b>BV ไม่น่าใช่ หาเหตุอื่น</b>'])
+'หญิง 25 ปี ตกขาวเหม็นคาว วัด pH ได้ 4.0 → <b>BV ไม่น่าใช่ หาเหตุอื่นด้วย smear</b>'])
 
 F('SI131|Ro413–414|9',
 interp='ก้อนที่ปากมดลูก<b>ลามถึง lower third ของช่องคลอด</b> และลาม parametrium แต่<b>ไม่ถึง pelvic sidewall</b> ไม่มี hydronephrosis — ถามระยะตาม FIGO ต้องเลือกจากตำแหน่งที่ลามไกลที่สุด',
@@ -92,12 +92,12 @@ summary=['IIIA = <b>lower third of vagina</b> ไม่ถึงผนังเ�
 'หลัก: IA–IB2, IIA1 ผ่าตัดได้; <b>IB3, IIA2, IIB–IVA → CCRT + brachytherapy</b>; IVB → ยาทั้งระบบ',
 'FIGO 2018 <b>ใช้ภาพและพยาธิวิทยาช่วยได้</b>; MRI ดู parametrium, PET/CT ดูต่อมน้ำเหลือง'],
 opinion='เห็นด้วยกับคำตอบ D <b>ความมั่นใจสูง</b> — ตรงคีย์รุ่นพี่และนิยาม FIGO 2018 ทุกคำ การลาม <b>parametrium ที่ไม่ถึงผนัง</b>ไม่ลดหรือเพิ่มระยะนี้ แต่ถ้าภาพพบต่อมน้ำเหลืองเชิงกรานโต ระยะจะขยับเป็น <b>IIIC1</b>',
-mnemonic='<b>"IIIA = Al(ล่าง) · IIIB = ข้างชิดผนัง/ไตบวม · IIIC = Node"</b>',
+mnemonic='<b>"IIIA = ล่าง · IIIB = ข้างถึงผนังหรือไตบวม · IIIC = Node"</b>',
 guide="FIGO staging of cervical cancer (2018); NCCN Guidelines — Cervical Cancer (ฉบับปัจจุบัน); Berek & Novak's Gynecology 17th ed. (2025) — Cervical and Vaginal Cancer; Williams Gynecology 4th ed. (2020) — Cervical Cancer",
-variants=['ก้อนปากมดลูก 3 cm MRI พบ pelvic node โต ไม่ลามที่อื่น → <b>IIIC1r</b>',
-'ก้อนปากมดลูกลาม bladder mucosa ชิ้นเนื้อยืนยัน → <b>IVA</b>',
-'ก้อน 5 cm จำกัดที่ปากมดลูก ไม่มีต่อมน้ำเหลืองโต → <b>IB3 รักษาด้วย CCRT</b>',
-'มะเร็งปากมดลูกมี paraaortic node บวก ก้อนอยู่แค่ cervix → <b>IIIC2</b>'])
+variants=['หญิง 42 ปี ก้อนปากมดลูก 3 cm MRI พบ pelvic node โต ไม่ลามที่อื่น → <b>IIIC1r</b>',
+'หญิง 58 ปี ปัสสาวะเป็นเลือด cystoscopy พบมะเร็งปากมดลูกลาม bladder mucosa → <b>IVA</b>',
+'หญิง 47 ปี ก้อน 5 cm จำกัดที่ปากมดลูก ไม่มีต่อมน้ำเหลืองโต → <b>IB3 รักษาด้วย CCRT</b>',
+'หญิง 50 ปี PET/CT พบ para-aortic node บวก แต่ก้อนยังอยู่แค่ cervix → <b>IIIC2</b>'])
 
 F('SI131|Ro415–416|18',
 interp='หญิง 32 ปี มะเร็งรังไข่<b>ข้างขวา</b> ได้ผ่าตัดแบบ <b>fertility-sparing</b> — ถามหัตถการที่ <b>ไม่อยู่</b>ในการผ่าตัดนี้ ต้องแยกส่วนที่ใช้จัดระยะออกจากส่วนที่ทำให้หมดโอกาสมีบุตร',
@@ -121,7 +121,7 @@ mnemonic='<b>"เอาข้างเสีย เก็บข้างดี �
 guide="NCCN Guidelines — Ovarian Cancer (ฉบับปัจจุบัน); Berek & Novak's Gynecology 17th ed. (2025) — Ovarian Cancer; Williams Gynecology 4th ed. (2020) — Epithelial Ovarian Cancer",
 variants=['หญิง 19 ปี dysgerminoma ข้างเดียว ต้องการมีบุตร → <b>USO + staging เก็บมดลูกและรังไข่อีกข้าง</b>',
 'หญิง 60 ปี สงสัยมะเร็งรังไข่ระยะแรก → <b>TAH-BSO พร้อม staging ครบ</b>',
-'ก้อนรังไข่แตกระหว่างผ่า พยาธิเป็นมะเร็ง ที่อื่นลบ → <b>stage IC1</b>',
+'ก้อนรังไข่ข้างเดียวแตกระหว่างผ่า พยาธิเป็นมะเร็ง ที่อื่นลบ → <b>stage IC1</b>',
 'มะเร็งรังไข่มี omental cake 5 cm ascites มาก → <b>cytoreductive surgery + platinum-taxane</b>'])
 
 F('SI131|Ro411–412|2',
@@ -147,5 +147,5 @@ guide="NCCN Guidelines — Cervical Cancer (ฉบับปัจจุบัน
 variants=['หญิง 55 ปี CA cervix ปัสสาวะน้อย Cr 8 ไตบวมสองข้าง → <b>PCN หรือ ureteral stent ก่อนให้ CCRT</b>',
 'หญิง 62 ปี ท้องโต ascites ลำไส้อุดตันซ้ำ CA-125 สูง → <b>มะเร็งรังไข่ระยะลุกลาม</b>',
 'หญิง 45 ปี ก้อนแตกที่ปากมดลูก เลือดซึม ผล Pap เดิมปกติ → <b>punch biopsy</b>',
-'หญิง 38 ปี IB1 หลังผ่าพบ pelvic node บวก → <b>adjuvant CCRT</b>'])
+'หญิง 38 ปี stage IB1 หลัง radical hysterectomy พบ pelvic node บวก → <b>adjuvant CCRT</b>'])
 save('C4_2')
