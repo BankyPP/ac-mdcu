@@ -148,7 +148,7 @@ function rTeach(){
 function tSeg(){return (location.hash||"").replace(/^#\/?/,"").split("/").slice(2).map(x=>{try{return decodeURIComponent(x);}catch(e){return x;}});}
 function rTch(){if(tSeg()[0]==="flash")return rFlash();const a=tSeg(),tool=TK[a[0]]?a[0]:"hx";if(TV.prac&&TV.prac.tool!==tool)TV.prac=null;
   let cp=null;
-  if(tool==="cta"){const O0=tchGet("cta");if(!a[1])return tCtaList(O0);cp=O0.procs.find(p=>p.id===a[1]);if(!cp){go(ward+"/tch/cta");return;}TV.ctaP=cp.id;if(t3Is(cp))return t3Page(O0,cp);}
+  if(tool==="cta"){const O0=tchGet("cta");if(!a[1])return tCtaList(O0);cp=O0.procs.find(p=>p.id===a[1]);if(!cp){go(ward+"/tch/cta");return;}TV.ctaP=cp.id;return t3Page(O0,cp);}
   const tabs=tool==="cta"?[["full","เนื้อหา"],["key","Keyword"],["mine","Wording ของฉัน"],["prac","ฝึก"]]:[["full","ฉบับเต็ม"],["key","Key concept"],["prac","ฝึก"]];
   const tab=TV.tab[tool]&&tabs.some(t=>t[0]===TV.tab[tool])?TV.tab[tool]:"full";
   let h=cp?`<div class="tchv"><a class="ioback" href="#/${esc(ward)}/tch/cta">← CTA</a><div class="whead"><h1 class="h2">${TK.cta.ico} ${esc(cp.name)}</h1></div>`
@@ -273,8 +273,8 @@ const tCtaVis=(p,w)=>!p.ward||p.ward===(w||ward);
 function tCtaList(O){const IX=O.procs.map((p,i)=>tCtaVis(p)?i:-1).filter(i=>i>=0),PR=IX.map(i=>O.procs[i]);TV.prac=null;
   let h=`<div class="tchv"><div class="whead"><h1 class="h2">${TK.cta.ico} CTA</h1><a href="#/${esc(ward)}/teach">Teaching round</a></div>
     <p class="sub" style="margin:0 0 12px">หัตถการของบัญชีนี้ในวอร์ดนี้ (หัตถการที่เพิ่มในวอร์ดไหนขึ้นเฉพาะวอร์ดนั้น) · แตะเพื่อเปิด · ☰ กดค้างแล้วลากขึ้น-ลงเพื่อจัดลำดับ (บันทึกเอง)</p>`;
-  h+=PR.length?`<div class="ctalist">${PR.map((p,i)=>{const T3=t3Is(p),R=T3?t3Prac(p):p.rows||[],n=R.filter(r=>tTxt(r.c)).length,nk=R.filter(r=>tKws(r.k).length).length;
-      return `<div class="trow ctarow" data-i="${i}"><span class="tgrip" data-grip title="กดค้างแล้วลากขึ้น-ลงเพื่อย้าย" aria-label="ลากเพื่อย้าย">☰</span><a class="iorow" href="${tCtaHref(p.id)}"><span class="iocode">${i+1}</span><span class="iot"><b>${esc(p.name)}</b><span class="rd">${n} ${T3?"ข้อ":"ช่อง"} · keyword ${nk}/${R.length}${p.src?` · ${esc(p.src)}`:""}</span></span><span class="go">→</span></a></div>`;}).join("")}</div>`
+  h+=PR.length?`<div class="ctalist">${PR.map((p,i)=>{const R=t3Prac(p),n=R.filter(r=>tTxt(r.c)).length,nk=R.filter(r=>tKws(r.k).length).length;
+      return `<div class="trow ctarow" data-i="${i}"><span class="tgrip" data-grip title="กดค้างแล้วลากขึ้น-ลงเพื่อย้าย" aria-label="ลากเพื่อย้าย">☰</span><a class="iorow" href="${tCtaHref(p.id)}"><span class="iocode">${i+1}</span><span class="iot"><b>${esc(p.name)}</b><span class="rd">${n} ข้อ · keyword ${nk}/${R.length}${p.src?` · ${esc(p.src)}`:""}</span></span><span class="go">→</span></a></div>`;}).join("")}</div>`
     :`<div class="empty">ยังไม่มีหัตถการ — กด “📄 ใส่ไฟล์ CTA” ให้เว็บเติมเนื้อหาตามไฟล์ทุกคำ หรือ “+ เพิ่มหัตถการ” แล้วพิมพ์เอง</div>`;
   h+=`<div class="stack" style="margin-top:12px"><button class="btn primary" id="tcImp" type="button">📄 ใส่ไฟล์ CTA</button><button class="btn" id="cpAdd" type="button">+ เพิ่มหัตถการ</button></div></div>`;
   $("main").innerHTML=h;tCtaBind(O,null);$("tcImp").onclick=()=>tCtaImport(O,null);
@@ -283,7 +283,7 @@ function tCta(O,tab,cur){let h="";
   if(tab==="prac"){TV.ctaP=cur.id;h+=`<div id="tPrac"></div>`;$("tBody").innerHTML=h;
     if(TV.prac&&(TV.prac.tool!=="cta"||TV.prac.proc!==cur.id))TV.prac=null;
     if(TV.prac&&!TV.prac.res)return tPracRun("cta");if(TV.prac&&TV.prac.res)return tPracRes("cta");
-    return tPracCta(cur,t3Is(cur)?t3Prac(cur):cur.rows.map((r,i)=>({id:r.id,h:"ช่องที่ "+(i+1),c:r.c,k:r.k})));}
+    return tPracCta(cur,t3Prac(cur));}
   h+=`<div class="row2" style="margin:8px 0"><span class="spacer"></span>${tab==="full"?`<button class="link" id="tcImp" type="button">📄 ใส่ไฟล์</button>`:""}${tab==="full"&&HAS_CLAUDE()&&CFG.siteUrl?`<button class="link" id="tcWeb" type="button">🌐 ส่ง CTA ไปเว็บ</button>`:""}<button class="link" id="cpRen" type="button">เปลี่ยนชื่อ</button><button class="link" id="cpDel" type="button">ลบหัตถการ</button></div>`;
   h+=tab==="full"?`<p class="hint">${cur.src?`จากไฟล์ ${esc(cur.src)} · `:""}เนื้อหาตามไฟล์ทุกคำ (ลายมือในไฟล์ = <span class="hw">สีน้ำเงิน</span>) · แตะช่องเพื่อแก้ · บันทึกเอง · ☰ ลากขึ้น-ลงเพื่อย้าย · × ลบช่อง</p>`:tab==="key"?`<p class="hint">Keyword ที่ต้องมี “เป๊ะ ๆ” จึงได้คะแนน — 1 คำต่อบรรทัด (หรือคั่นด้วย , ) · คำในวงเล็บ = ใช้แทนคำข้างหน้าได้ เช่น <b>ล้างมือ (hand hygiene)</b></p>`:`<p class="hint">เขียนสิ่งที่ตัวเองจะพูดจริง — จะโชว์ให้ทวนตอนเฉลยในแท็บฝึก</p>`;
   h+=`<div class="ttable cta ${tab}">${cur.rows.map((r,i)=>`<div class="trow" data-i="${i}">${tab==="full"?`<div class="tc" contenteditable="true" data-f="c">${tSan(r.c)}</div><div class="tact"><span class="tgrip" data-grip title="กดค้างแล้วลากขึ้น-ลงเพื่อย้าย" aria-label="ลากเพื่อย้าย">☰</span><button class="tdel" type="button" data-del="${i}" title="ลบช่องนี้" aria-label="ลบช่องนี้">×</button></div>`
@@ -295,7 +295,8 @@ function tCta(O,tab,cur){let h="";
   {const b=$("tAdd");if(b)b.onclick=()=>{cur.rows.push({id:tId(),c:"",k:"",w:""});tchPut("cta",O);rTch();};}
   {const b=$("cpRen");if(b)b.onclick=async()=>{const n=await uiInput("ชื่อหัตถการ",cur.name);if(n&&n.trim()){cur.name=n.trim();tchPut("cta",O);rTch();}};}
   {const b=$("cpDel");if(b)b.onclick=async()=>{if(!await uiAsk(`ลบหัตถการ “${cur.name}” ทั้งหมด?`))return;O.procs=O.procs.filter(p=>p!==cur);if(!O.gone.includes(cur.id))O.gone.push(cur.id);tFileDel(cur.id);TV.ctaP="";TV.prac=null;tchPut("cta",O);go(ward+"/tch/cta");};}}
-/* ---------- CTA in "checklist 3 style" (user 23 Dec 2026: this CTA only = procedures that have CTA_GUIDE) ----------
+/* ---------- CTA in "checklist 3 style" (user 23 Dec 2026: every CTA, ทวทว) ----------
+   CTA_GUIDE[id] = hand-written steps + sub-boxes; a procedure without one (the user's own files, older ones) is laid out from its own text: all-bold cell = black heading, first line of a cell = item, its other lines = sub-boxes, handwriting-only / underlined heading lines = plain lines without a box.
    same look and ticking as the "Checklist ตรวจร่างกาย" artifact, with the CTA tabs (เนื้อหา · Keyword · Wording ของฉัน · ฝึก) on top.
    Text, keywords and wording = the procedure's own rows (tch|all|cta) · ticks, notes, folded sections, order = bank "tchk|<procedure id>" {m,nt,h,o2,f,ord,co} (syncs with the account).
    "✏️" opens the older editable table (edit / move / add / delete cells, import a file, rename, delete). */
@@ -508,19 +509,46 @@ main.wrap{max-width:1100px;padding:8px 8px 24px}
 .subs .su .t{font-size:14.5px}
 @media (min-width:700px){.su .t{font-size:13px}.su .chk span{width:15px;height:15px}.su .chk svg{width:10px;height:10px}}
 .sheet{max-height:min(92%,calc(100% - env(safe-area-inset-top,0px) - 12px))}
-.sh-top h2 b{font-weight:600}`;
-const t3Is=p=>!!(p&&typeof CTA_GUIDE!=="undefined"&&CTA_GUIDE[p.id]);
+.sh-top h2 b{font-weight:600}
+.sl{padding:3px 6px 3px 16px;border-top:1px dotted var(--line);font-size:12px;line-height:1.35;color:var(--muted);overflow-wrap:anywhere}
+.subs .sl{padding-left:2px;font-size:14px}
+.gx{padding:4px 6px;font-size:12px;line-height:1.4;background:var(--accent-soft);overflow-wrap:anywhere}
+.groupname.gt{background:var(--accent);color:#fff;font-weight:600}
+.pic{background:#fff;border:1px solid var(--line);border-radius:12px;padding:10px;text-align:center}.pic svg{max-width:100%;height:auto}
+.hw{color:var(--hw)}.hw.r,.red{color:var(--hwr)}.hw.p{color:var(--hwp)}b.must{color:var(--must);font-weight:700}
+u.pen{text-decoration-color:var(--hw);text-decoration-thickness:1.5px}mark{background:#FFF176;color:#1a1a1a;border-radius:2px}mark.pk{background:#F8BBD0}mark.bl{background:#BBDEFB}`;
+const t3G=p=>(typeof CTA_GUIDE!=="undefined"&&CTA_GUIDE[p.id])||{auto:1,prep:[],foot:"",pos:{},i:{}};
+const t3Dec=h=>tTxt(String(h||"").replace(/<br\s*\/?>/gi," ")).replace(/&amp;/g,"&").replace(/&lt;/g,"<").replace(/&gt;/g,">").replace(/\s+/g," ").trim();
+/* a cell → its lines (tags left open at a line break are closed and opened again on the next line) */
+function t3Lines(h){const out=[];let cur="",st=[];const cut=()=>{out.push(cur+st.slice().reverse().map(t=>`</${t.n}>`).join(""));cur=st.map(t=>t.h).join("");};
+  tSan(h).split(/(<[^>]+>)/).forEach(x=>{const m=x.match(/^<\s*(\/?)\s*([a-z0-9]+)/i);if(!m){cur+=x;return;}const n=m[2].toLowerCase();
+    if(/^(br|div|p|li|ul|ol|tr|table|tbody)$/.test(n)){cut();return;}if(/^(img|hr|input)$/.test(n)){cur+=x;return;}
+    if(m[1]){const k=st.map(t=>t.n).lastIndexOf(n);if(k>=0){st.slice(k).reverse().forEach(t=>cur+=`</${t.n}>`);const re=st.slice(k+1);st=st.slice(0,k).concat(re);cur+=re.map(t=>t.h).join("");}return;}
+    st.push({n,h:x});cur+=x;});cut();
+  return out.filter(l=>t3Dec(l));}
+const t3NoHw=h=>{const d=document.createElement("template");d.innerHTML=h;d.content.querySelectorAll(".hw").forEach(e=>e.remove());return d.innerHTML;};
+const t3Bold=h=>{const d=document.createElement("template");d.innerHTML=t3NoHw(h);if(!t3Dec(d.innerHTML)||d.content.querySelector(".must"))return false;d.content.querySelectorAll("b,strong").forEach(e=>e.remove());return !d.content.textContent.trim();};
 /* rows → sections: ☐ or "| full | part | 0" = an item, an all-bold cell = a heading, the form's title and column heads are left out */
-function t3Parse(cur){const G=CTA_GUIDE[cur.id],S=[];let s=null;
-  (cur.rows||[]).forEach(r=>{const t=tTxt(String(r.c||"").replace(/<br\s*\/?>/gi," ")).replace(/&amp;/g,"&").replace(/\s+/g," ").trim();if(!t||/^หัวข้อการประเมิน/.test(t))return;
+function t3Parse(cur){return t3Doc(cur).S;}
+function t3Doc(cur){const G=t3G(cur),S=[],T=[],foot=[];let s=null,g=null;
+  (cur.rows||[]).forEach(r=>{const t=t3Dec(r.c);if(!t||/^หัวข้อการประเมิน/.test(t))return;
     const m=t.match(/\|\s*(\d+)\s*\|\s*(\d+)\s*\|\s*\d+\s*$/),box=t.includes("☐");
-    if(!m&&!box&&!tTxt(String(r.c).replace(/<(b|strong)\b[^>]*>[\s\S]*?<\/\1>/gi,"").replace(/<br\s*\/?>/gi,""))){s={id:r.id,t,pos:G.pos[r.id]||"",items:[]};S.push(s);return;}
-    if(!s){s={id:"s0",t:"ทั่วไป",pos:"",items:[]};S.push(s);}
+    const L=G.auto?t3Lines(r.c):[];
+    if(G.auto&&!m&&!box){const tt=L.findIndex(l=>/clinical task assessment/i.test(t3Dec(t3NoHw(l))));
+      if(tt>=0){const nm=L.filter((l,i)=>i>tt&&t3Dec(t3NoHw(l))&&/<(b|strong)\b/i.test(l));g={t:nm.map(l=>t3Dec(t3NoHw(l))).join(" "),x:L.filter((l,i)=>i!==tt&&(!nm.includes(l)||t3Dec(t3NoHw(l))!==t3Dec(l)))};T.push(g);s=null;return;}
+      if(/^(นิสิตต้องปฏิบัติทุก|สรุปผลการประเมิน|อาจารย์ผู้ประเมิน)/.test(t)){foot.push(t.replace(/\.{4,}/g,"…"));return;}}
+    const hd=G.auto?L.length<=3&&!/^[\d•☆(-]/.test(t3Dec(t3NoHw(r.c)))&&t3Bold(r.c):!tTxt(String(r.c).replace(/<(b|strong)\b[^>]*>[\s\S]*?<\/\1>/gi,"").replace(/<br\s*\/?>/gi,""));
+    if(!m&&!box&&hd){const hw=t3Dec(t3NoHw(r.c));s={id:r.id,t:G.auto?hw:t,x:G.auto&&hw!==t?tSan(r.c):"",pos:G.pos[r.id]||"",items:[],g};S.push(s);return;}
+    if(!s){s={id:"s0"+(T.length>1?"_"+r.id:""),t:G.auto&&g&&g.t||"ทั่วไป",pos:"",items:[],g};S.push(s);}
     const clean=x=>x.replace(/☐\s*/g,"").replace(/\s*\|\s*\d+\s*\|\s*\d+\s*\|\s*\d+\s*/,"").trim();
-    s.items.push({id:r.id,r,h:clean(tSan(r.c)),n:clean(t),pts:m?[+m[1],+m[2]]:null,g:G.i[r.id]||{},sec:s});});
-  return S.filter(x=>x.items.length);}
+    const it={id:r.id,r,h:clean(tSan(r.c)),n:clean(t),pts:m?[+m[1],+m[2]]:null,g:G.i[r.id]||{},sec:s};
+    if(G.auto&&L.length>1){let k=L.findIndex(l=>t3Dec(t3NoHw(l)));if(k<0)k=0;it.h1=clean(L[k]);it.n=clean(t3Dec(L[k]));
+      it.u=L.map((l,i)=>i===k?null:{h:clean(l),lab:!t3Dec(t3NoHw(l))||/^[\d.\s]*<u>[^<]*<\/u>\s*$/.test(l.trim())}).filter(Boolean);}
+    else it.u=(it.g.u||[]).map(t=>({h:esc(t.replace(/^\+/,"")),x:t[0]==="+"}));
+    s.items.push(it);});
+  return {S:S.filter(x=>x.items.length),T,foot};}
 /* practice: the items only, each named by its section (never by its answer) */
-function t3Prac(cur){let n=0;return t3Parse(cur).flatMap(s=>s.items.map(it=>({id:it.id,h:"ข้อ "+(++n)+" · "+s.t.replace(/\s*\(\d+\)\s*$/,""),c:it.r.c,k:it.r.k})));}
+function t3Prac(cur){let n=0;const D=t3Doc(cur);return D.S.flatMap(s=>s.items.map(it=>({id:it.id,h:"ข้อ "+(++n)+" · "+(D.T.length>1&&s.g&&s.g.t!==s.t?s.g.t+" · ":"")+s.t.replace(/\s*\(\d+\)\s*$/,""),c:it.r.c,k:it.r.k})));}
 const T3I={sit:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><circle cx="10" cy="4.3" r="2.5" fill="currentColor" stroke="none"/><path d="M10 8.5V13.5H16V20.5" stroke-width="3"/><path d="M5 6.5V21M5 16H13.5M13.5 16V21" stroke-width="1.8"/></svg>',
   lith:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><circle cx="4.5" cy="11" r="2.5" fill="currentColor" stroke="none"/><path d="M8 12.5H13L16.5 7L20 11" stroke-width="2.8"/><path d="M2 15.5H17M2 15.5V20M17 15.5V20" stroke-width="1.8"/></svg>',
   lie:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><circle cx="6.5" cy="9.5" r="2.5" fill="currentColor" stroke="none"/><path d="M10 11.5H20.5" stroke-width="3"/><path d="M2.5 7.5V19M2.5 14.5H21.5M21.5 14.5V19" stroke-width="1.8"/></svg>',
@@ -535,12 +563,12 @@ function t3Flush(){if(!t3Wait)return;const w=t3Wait;t3Wait=null;clearTimeout(w.t
 function t3Leave(){if(t3Close)t3Close();t3Flush();}
 window.addEventListener("hashchange",t3Leave);window.addEventListener("pagehide",t3Flush);document.addEventListener("visibilitychange",()=>{if(document.visibilityState==="hidden")t3Flush();},true);
 function t3Page(O,cur){t3Leave();
-  const G=CTA_GUIDE[cur.id],KEY="tchk|"+cur.id,TABS=[["full","เนื้อหา"],["key","Keyword"],["mine","Wording ของฉัน"],["prac","ฝึก"]];
-  let tab=TABS.some(t=>t[0]===TV.tab.cta)?TV.tab.cta:"full";const edit=tab==="full"&&TV.ed3===cur.id;
+  const G=t3G(cur),DOC=t3Doc(cur),KEY="tchk|"+cur.id,TABS=[["full","เนื้อหา"],["key","Keyword"],["mine","Wording ของฉัน"],["prac","ฝึก"]];
+  let tab=TABS.some(t=>t[0]===TV.tab.cta)?TV.tab.cta:"full";const edit=tab==="full"&&(TV.ed3===cur.id||!DOC.S.length);
   const B=bank[KEY]||{},S={c:Object.assign({},B.m),n:Object.assign({},B.nt),h:Object.assign({},B.h),o2:Object.assign({},B.o2),f:B.f||"all",ord:B.ord||"form",co:(B.co||[]).slice()};
   const save=()=>{if(t3Wait)clearTimeout(t3Wait.t);t3Wait={k:KEY,v:{m:S.c,nt:S.n,h:S.h,o2:S.o2,f:S.f,ord:S.ord,co:S.co,c:B.c},t:setTimeout(t3Flush,500)};};
-  const SEC=t3Parse(cur),ALL=SEC.flatMap(s=>s.items),BY={},SB={};ALL.forEach(i=>BY[i.id]=i);SEC.forEach(s=>SB[s.id]=s);
-  const mx=ALL.reduce((a,i)=>a+(i.pts?i.pts[0]:0),0),st3=id=>S.c[id]||0,subs=id=>(BY[id].g.u||[]).map((t,i)=>({k:id+"_"+i,t:t.replace(/^\+/,""),x:t[0]==="+"})),open=k=>S.o2[k]!==0;
+  const SEC=DOC.S,ALL=SEC.flatMap(s=>s.items),BY={},SB={};ALL.forEach(i=>BY[i.id]=i);SEC.forEach(s=>SB[s.id]=s);
+  const mx=ALL.reduce((a,i)=>a+(i.pts?i.pts[0]:0),0),st3=id=>S.c[id]||0,line=id=>BY[id].u.map((u,i)=>({k:id+"_"+i,h:u.h,x:u.x,lab:u.lab})),subs=id=>line(id).filter(u=>!u.lab),open=k=>S.o2[k]!==0;
   $("main").innerHTML=`<div class="tchv"><a class="ioback" href="${tCtaHref()}">← CTA</a><div class="k3host" id="k3"></div>${tab==="prac"||edit?`<div class="${tab==="prac"?"k3wrap":""}" id="tBody"></div>`:""}</div>`;
   const host=$("k3"),R=host.attachShadow({mode:"open"}),q=x=>R.querySelector(x),qa=x=>[...R.querySelectorAll(x)],plain=tab==="prac"||edit;
   {const b=document.querySelector(".bar");host.style.setProperty("--k3top",(b?b.offsetHeight:0)+"px");}
@@ -566,7 +594,7 @@ function t3Page(O,cur){t3Leave();
   const order=()=>{if(S.ord!=="custom")return SEC;const co=S.co.filter(k=>SB[k]);SEC.forEach(s=>{if(!co.includes(s.id))co.push(s.id);});S.co=co;return co.map(k=>SB[k]);};
   const cls1=k=>"row su"+["", " done"," forgot"," wrong"][st3(k)];
   const itc=id=>{const V=[st3(id)].concat(subs(id).map(u=>st3(u.k)));return "it"+(st3(id)===1?" d1":"")+(V.includes(2)?" h2":"")+(V.includes(3)?" h3":"");};
-  const subHTML=id=>subs(id).map(u=>`<button type="button" class="${cls1(u.k)}" data-sub="${esc(u.k)}" data-p="${esc(id)}" role="checkbox" aria-checked="${aria(u.k)}"><span class="chk"><span>${T3I.ck}<b class="ex">!</b>${T3I.x}</span></span><span class="t">${u.x?'<i class="plus" title="เสริม ไม่ได้เขียนในฟอร์ม">＋</i>':""}${esc(u.t)}</span></button>`).join("");
+  const subHTML=id=>line(id).map(u=>u.lab?`<div class="sl">${u.h}</div>`:`<button type="button" class="${cls1(u.k)}" data-sub="${esc(u.k)}" data-p="${esc(id)}" role="checkbox" aria-checked="${aria(u.k)}"><span class="chk"><span>${T3I.ck}<b class="ex">!</b>${T3I.x}</span></span><span class="t">${u.x?'<i class="plus" title="เสริม ไม่ได้เขียนในฟอร์ม">＋</i>':""}${u.h}</span></button>`).join("");
   /* an item from its sub-boxes (kit/checklist-3-style.md): all ✓ = ✓ · any ✕ = ✕ · any ! = ! · else empty */
   const roll=V=>V.includes(3)?3:V.includes(2)?2:V.length&&V.every(x=>x===1)?1:0,allOk=k=>SB[k].items.every(i=>st3(i.id)===1);
   /* a black heading has its own tick (S.h): tapping it changes nothing under it (user 23 Dec 2026, 09:55); it shows ✓ by itself once every item inside is ✓ */
@@ -579,10 +607,11 @@ function t3Page(O,cur){t3Leave();
     U.forEach(s=>{if(tab==="full"&&!col&&acc>0&&acc+wt(s)/2>half)col=1;C[col].push(s);acc+=wt(s);});
     let h=tab==="key"?`<p class="hint">Keyword ที่ต้องมี “เป๊ะ ๆ” จึงได้คะแนนในแท็บฝึก — 1 คำต่อบรรทัด (หรือคั่นด้วย , ) · คำในวงเล็บ = ใช้แทนคำข้างหน้าได้ · แตะช่องเพื่อแก้ บันทึกเอง</p>`
       :tab==="mine"?`<p class="hint">เขียนสิ่งที่ตัวเองจะพูดจริง — จะโชว์ให้ทวนตอนเฉลยในแท็บฝึก · บันทึกเอง</p>`
-      :`<details class="prep"><summary>ก่อนเริ่มตรวจทุกครั้ง <span>${T3I.dn}</span></summary><ol>${G.prep.map(x=>`<li>${esc(x)}</li>`).join("")}</ol></details>`;
+      :!G.prep.length?"":`<details class="prep"><summary>${G.act?"ก่อนเริ่มทำหัตถการทุกครั้ง":"ก่อนเริ่มตรวจทุกครั้ง"} <span>${T3I.dn}</span></summary><ol>${G.prep.map(x=>`<li>${esc(x)}</li>`).join("")}</ol></details>`;
     if(S.ord==="custom")h+=`<details class="coed"${S.o2._co===0?"":" open"}><summary>แก้ลำดับหมวด (เรียงจากบนลงล่าง ซ้ายแล้วขวา) <span>${T3I.dn}</span></summary><ol>${U.map((s,i)=>`<li><span class="i">${i+1}</span><span class="n">${esc(s.t)}</span>${chip(s.pos)}<button type="button" data-mv="${esc(s.id)}" data-d="-1" aria-label="เลื่อน ${esc(s.t)} ขึ้น"${i?"":" disabled"}>▲</button><button type="button" data-mv="${esc(s.id)}" data-d="1" aria-label="เลื่อน ${esc(s.t)} ลง"${i<U.length-1?"":" disabled"}>▼</button></li>`).join("")}</ol></details>`;
-    h+=`<div class="cols">${C.filter(L=>L.length).map(L=>`<div class="col">${L.map(s=>`<section class="sec${open(s.id)?" open":""}" data-s="${esc(s.id)}"><div class="hd"><button type="button" class="${hcls(s.id)}" data-hc="${esc(s.id)}" role="checkbox" aria-checked="${haria(s.id)}" aria-label="หัวข้อ ${esc(s.t)}"><span>${T3I.ck}<b class="ex">!</b>${T3I.x}</span></button><button type="button" class="sechead" data-sec="${esc(s.id)}" aria-expanded="${open(s.id)}"><span class="nm">${esc(s.t)}</span>${chip(s.pos)}<span class="ct"></span>${T3I.dn}<span class="mini"></span></button></div><div class="rows">${s.items.map(it=>
-      `<div class="${itc(it.id)}" data-it="${esc(it.id)}"><div class="${cls(it.id)}" data-r="${esc(it.id)}"><button type="button" class="chk" data-chk="${esc(it.id)}" role="checkbox" aria-checked="${aria(it.id)}" aria-label="${esc(it.n)} (แตะ 1 ครั้ง = ตรวจแล้ว, 2 ครั้ง = ลืมทำ, 3 ครั้ง = ทำผิด/ทำไม่เป็น)"><span>${T3I.ck}<b class="ex">!</b>${T3I.x}</span></button><div class="cell"><button type="button" class="rname" data-open="${esc(it.id)}"><span class="t">${it.h}</span>${tab==="full"?`<span class="note">${esc(noteT(it.id))}</span>`:""}</button>${tab==="full"?"":`<div class="ed" contenteditable="true" data-e="${esc(it.id)}" data-ph="${tab==="key"?"keyword…":"wording ของฉัน…"}">${tSan(tab==="key"?it.r.k:it.r.w)}</div>`}</div></div>${tab==="full"?subHTML(it.id):""}</div>`).join("")}<div class="empty"></div></div></section>`).join("")}</div>`).join("")}</div><div class="foot">${esc(G.foot)}</div>`;
+    const gF=new Map();U.forEach(s=>{if(s.g&&!gF.has(s.g))gF.set(s.g,s);});
+    h+=`<div class="cols">${C.filter(L=>L.length).map(L=>`<div class="col">${L.map(s=>`${s===gF.get(s.g)&&(DOC.T.length>1||s.g.x.length)?`<div class="groupname gt">${esc(s.g.t)}</div>${s.g.x.length?`<div class="gx">${s.g.x.join("<br>")}</div>`:""}`:""}<section class="sec${open(s.id)?" open":""}" data-s="${esc(s.id)}"><div class="hd"><button type="button" class="${hcls(s.id)}" data-hc="${esc(s.id)}" role="checkbox" aria-checked="${haria(s.id)}" aria-label="หัวข้อ ${esc(s.t)}"><span>${T3I.ck}<b class="ex">!</b>${T3I.x}</span></button><button type="button" class="sechead" data-sec="${esc(s.id)}" aria-expanded="${open(s.id)}"><span class="nm">${esc(s.t)}</span>${chip(s.pos)}<span class="ct"></span>${T3I.dn}<span class="mini"></span></button></div><div class="rows">${s.x?`<div class="sl">${s.x}</div>`:""}${s.items.map(it=>
+      `<div class="${itc(it.id)}" data-it="${esc(it.id)}"><div class="${cls(it.id)}" data-r="${esc(it.id)}"><button type="button" class="chk" data-chk="${esc(it.id)}" role="checkbox" aria-checked="${aria(it.id)}" aria-label="${esc(it.n)} (แตะ 1 ครั้ง = ตรวจแล้ว, 2 ครั้ง = ลืมทำ, 3 ครั้ง = ทำผิด/ทำไม่เป็น)"><span>${T3I.ck}<b class="ex">!</b>${T3I.x}</span></button><div class="cell"><button type="button" class="rname" data-open="${esc(it.id)}"><span class="t">${tab==="full"&&it.h1||it.h}</span>${tab==="full"?`<span class="note">${esc(noteT(it.id))}</span>`:""}</button>${tab==="full"?"":`<div class="ed" contenteditable="true" data-e="${esc(it.id)}" data-ph="${tab==="key"?"keyword…":"wording ของฉัน…"}">${tSan(tab==="key"?it.r.k:it.r.w)}</div>`}</div></div>${tab==="full"?subHTML(it.id):""}</div>`).join("")}<div class="empty"></div></div></section>`).join("")}</div>`).join("")}</div><div class="foot">${esc(G.auto?[cur.src?"ตามไฟล์ "+cur.src:""].concat([...new Set(DOC.foot)]).filter(Boolean).join(" · "):G.foot)}</div>`;
     q("#m").innerHTML=h;q("#m").className=mcls();prog();}
   function prog(){const n=v=>ALL.filter(i=>st3(i.id)===v).length,d=n(1),f=n(2),w=n(3),p=ALL.length?Math.round(d/ALL.length*100):0,sc=ALL.reduce((a,i)=>a+(!i.pts?0:st3(i.id)===1?i.pts[0]:st3(i.id)===3?i.pts[1]:0),0);
     q("#pct").innerHTML=p+"%<small>เสร็จแล้ว</small>";q("#pct").classList.toggle("full",p===100);q("#pbar").style.width=p+"%";q("#pbar").classList.toggle("full",p===100);
@@ -605,9 +634,9 @@ function t3Page(O,cur){t3Leave();
   const keys=e=>{if(e.key==="Escape")shut();const f=R.activeElement;if(f&&/TEXTAREA|INPUT/.test(f.tagName))return;if(e.key==="ArrowRight")step(1);if(e.key==="ArrowLeft")step(-1);};
   function mark(){const s=st3(at);[[1,"ทำเครื่องหมายว่าตรวจแล้ว","ตรวจแล้ว (แตะเพื่อเอาออก)"],[2,"ลืมทำ","ลืมทำ (แตะเพื่อเอาออก)"],[3,"ทำผิด/ทำไม่เป็น","ทำผิด/ทำไม่เป็น (แตะเพื่อเอาออก)"]].forEach(([v,a,b])=>{const e=q(`[data-mk="${v}"]`);e.classList.toggle("on",s===v);e.setAttribute("aria-pressed",s===v);e.querySelector("span").textContent=s===v?b:a;});}
   function show3(id){const it=BY[id],g=it.g,A=seqAll(),i=A.indexOf(it);
-    q("#shE").textContent=it.sec.t;q("#shT").innerHTML=it.h;
-    q("#shB").innerHTML=(g.p?`<div class="box say"><h3>บอกผู้ป่วย</h3><p>${esc(g.p)}</p></div>`:"")+(subs(id).length?`<div class="subs"><h3>รายการย่อย</h3>${subHTML(id)}</div>`:"")+((g.s||[]).length?`<div class="steps"><h3>ขั้นตอนการตรวจ</h3><ol>${g.s.map(x=>`<li>${esc(x)}</li>`).join("")}</ol></div>`:"")
-      +((g.f||[]).length?`<div class="box find"><h3>ปกติ / ผิดปกติ</h3><ul>${g.f.map(x=>`<li>${esc(x)}</li>`).join("")}</ul></div>`:"")+(it.pts?`<div class="box pts"><h3>คะแนน</h3><p>สมบูรณ์ ${it.pts[0]} · ไม่สมบูรณ์ ${it.pts[1]} · ไม่ปฏิบัติ 0</p></div>`:"")
+    q("#shE").textContent=it.sec.t;q("#shT").innerHTML=it.h1||it.h;
+    q("#shB").innerHTML=(g.p?`<div class="box say"><h3>บอกผู้ป่วย</h3><p>${esc(g.p)}</p></div>`:"")+(line(id).length?`<div class="subs"><h3>รายการย่อย</h3>${subHTML(id)}</div>`:"")+((g.s||[]).length?`<div class="steps"><h3>${G.act?"ขั้นตอนการทำ":"ขั้นตอนการตรวจ"}</h3><ol>${g.s.map(x=>`<li>${esc(x)}</li>`).join("")}</ol></div>`:"")+(g.im&&CTA_IMG[g.im]?`<div class="pic">${CTA_IMG[g.im]}</div>`:"")
+      +((g.f||[]).length?`<div class="box find"><h3>${G.act?"ข้อควรรู้":"ปกติ / ผิดปกติ"}</h3><ul>${g.f.map(x=>`<li>${esc(x)}</li>`).join("")}</ul></div>`:"")+(it.pts?`<div class="box pts"><h3>คะแนน</h3><p>สมบูรณ์ ${it.pts[0]} · ไม่สมบูรณ์ ${it.pts[1]} · ไม่ปฏิบัติ 0</p></div>`:"")
       +(g.t?`<div class="box tip"><h3>Tip</h3><p style="margin:0">${esc(g.t)}</p></div>`:"")+`<div class="notes"><label for="nta">คำแนะนำ / โน้ตของฉัน</label><textarea id="nta" placeholder="เช่น คำแนะนำจากอาจารย์"></textarea></div>`;
     q("#shB").scrollTop=0;const ta=q("#nta");ta.value=S.n[id]||"";ta.oninput=()=>{if(ta.value.trim())S.n[id]=ta.value;else delete S.n[id];save();const r=qa("[data-r]").find(x=>x.dataset.r===id),e=r&&r.querySelector(".note");if(e)e.textContent=noteT(id);};
     q("#shP").textContent=(i+1)+" / "+A.length;q('[data-st="-1"]').disabled=!i;q('[data-st="1"]').disabled=i===A.length-1;
@@ -636,7 +665,7 @@ function t3Page(O,cur){t3Leave();
   draw();}
 function tCtaLabel(r){const t=String(r.c||"").replace(/<[^>]+>/g," ").replace(/\s+/g," ").trim();return t.length>70?t.slice(0,70)+"…":t||"(ช่องว่าง)";}
 function tCtaBind(O){const b=$("cpAdd");if(!b)return;
-  b.onclick=async()=>{const n=await uiInput("ชื่อหัตถการ (เช่น NG tube insertion)");if(!n||!n.trim())return;const p={id:tId(),name:n.trim(),ward,rows:[{id:tId(),c:"",k:"",w:""}]};O.procs.push(p);TV.ctaP=p.id;TV.tab.cta="full";tchPut("cta",O);go(ward+"/tch/cta/"+encodeURIComponent(p.id));};}
+  b.onclick=async()=>{const n=await uiInput("ชื่อหัตถการ (เช่น NG tube insertion)");if(!n||!n.trim())return;const p={id:tId(),name:n.trim(),ward,rows:[{id:tId(),c:"",k:"",w:""}]};O.procs.push(p);TV.ctaP=p.id;TV.tab.cta="full";TV.ed3=p.id;tchPut("cta",O);go(ward+"/tch/cta/"+encodeURIComponent(p.id));};}
 function tPracCta(cur,R){const box=tT();
   const nk=R.filter(r=>tKws(r.k).length).length;
   box.innerHTML=(`<div class="card"><h3>ฝึก ${esc(cur.name)}</h3><span class="rd">พิมพ์ตอบทุกช่อง (หรือสุ่ม 1 ช่อง) แล้วตรวจว่ามี keyword ครบเป๊ะ ๆ ตาม tab Keyword ไหม — ไม่ใช้ AI · มี keyword แล้ว ${nk}/${R.length} ช่อง</span>
@@ -860,7 +889,7 @@ function tCtaImport(O,cur){const ai=tAI(),dlg=document.createElement("div");dlg.
       if(w==="new"){const n=($("tcName").value||"").trim()||nm||"หัตถการใหม่";p={id:tId(),name:n,ward,rows:R,src:fs.map(f=>f.name).join(", ")};O.procs.push(p);}
       else{p=cur;if(w==="rep"){if(!await uiAsk(`แทนที่เนื้อหาทั้งหมดของ “${cur.name}”?`))return;p.rows=R;}else p.rows=p.rows.filter(r=>String(r.c||"").replace(/<[^>]+>/g,"").trim()||r.k||r.w).concat(R);p.src=fs.map(f=>f.name).join(", ");}
       if(res.pages.length){const old=w==="app"?((await tFileGet(p.id))||[]):[];await tFileSave(p.id,old.concat(res.pages));}
-      TV.ctaP=p.id;TV.tab.cta="full";TV.prac=null;tchPut("cta",O);close();go(ward+"/tch/cta/"+encodeURIComponent(p.id));toast("ใส่เนื้อหาแล้ว — ตรวจทานกับไฟล์ต้นฉบับได้ที่ “ดูไฟล์ต้นฉบับ”");};};}
+      TV.ctaP=p.id;TV.tab.cta="full";TV.ed3="";TV.prac=null;tchPut("cta",O);close();go(ward+"/tch/cta/"+encodeURIComponent(p.id));toast("ใส่เนื้อหาแล้ว — ตรวจทานกับไฟล์ต้นฉบับได้ที่ “ดูไฟล์ต้นฉบับ”");};};}
 /* original pages (this browser only) under the content table */
 async function tCtaOrig(pid){const box=$("tcOrig");if(!box)return;const P=await tFileGet(pid);
   if(!P||!P.length){const D=tCtaDefs().find(d=>d.id===pid),K=((D&&D.img)||[]).filter(k=>IMGS[k]);if(!K.length){box.hidden=true;return;}
