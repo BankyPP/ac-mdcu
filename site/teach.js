@@ -11,8 +11,13 @@ function tchDef(tool){if(tool==="cta")return [];const D=(typeof TCH_DEF!=="undef
 function tchGet(tool){const o=bank["tch|all|"+tool];if(o&&(Array.isArray(o.rows)||Array.isArray(o.procs))){const rows=(o.rows||[]).map(r=>Object.assign({},r)),gone=(o.gone||[]).slice();
     /* rows added to the default table later (nu) also reach tables saved before, unless deleted here */
     if(tool!=="cta")tchDef(tool).forEach((d,i,D)=>{const src=((typeof TCH_DEF!=="undefined"&&TCH_DEF[tool])||[]).find(x=>x.id===d.id)||{};if(!src.nu||gone.includes(d.id)||rows.some(r=>r.id===d.id))return;const prev=D[i-1],j=prev?rows.findIndex(r=>r.id===prev.id):-1;rows.splice(j>=0?j+1:rows.length,0,d);});
-    return {rows,procs:JSON.parse(JSON.stringify(o.procs||[])),gone};}
-  return {rows:tchDef(tool),procs:[],gone:[]};}
+    return tCtaSeed(tool,{rows,procs:JSON.parse(JSON.stringify(o.procs||[])),gone});}
+  return tCtaSeed(tool,{rows:tchDef(tool),procs:[],gone:[]});}
+/* CTA procedures that come with a ward (site/teach_data.js CTA_DEF, by site + ward): added to every account's CTA unless it already has that id (edited copy) or deleted it (id in gone) */
+const tCtaDefs=()=>(typeof CTA_DEF==="undefined"?[]:CTA_DEF).filter(d=>(d.inst||"mdcu")===INST.id);
+function tCtaSeed(tool,o){if(tool!=="cta")return o;
+  tCtaDefs().forEach(d=>{if(o.gone.includes(d.id)||o.procs.some(p=>p.id===d.id))return;o.procs.push({id:d.id,name:d.name,ward:d.ward,src:d.src||"",def:1,rows:d.rows.map(r=>({id:r.id,c:r.c,k:r.k||"",w:""}))});});
+  return o;}
 function tchPut(tool,o){bankPut("tch|all|"+tool,{rows:o.rows,procs:o.procs||[],gone:o.gone||[]});}
 /* the user's own checklist from a Google file (TCH_MINE, e.g. "[AI] HISTORY"), shown under each matching heading */
 /* editable on the web (the file is an [AI] file): the user's edit is kept per account in bank "tmine|<tool>|<rowId>" {h};
@@ -288,7 +293,7 @@ function tCta(O,tab,cur){let h="";
   document.querySelectorAll("[data-del]").forEach(b=>b.onclick=async()=>{if(!await uiAsk("ลบช่องนี้?"))return;cur.rows.splice(+b.dataset.del,1);tchPut("cta",O);rTch();});
   {const b=$("tAdd");if(b)b.onclick=()=>{cur.rows.push({id:tId(),c:"",k:"",w:""});tchPut("cta",O);rTch();};}
   {const b=$("cpRen");if(b)b.onclick=async()=>{const n=await uiInput("ชื่อหัตถการ",cur.name);if(n&&n.trim()){cur.name=n.trim();tchPut("cta",O);rTch();}};}
-  {const b=$("cpDel");if(b)b.onclick=async()=>{if(!await uiAsk(`ลบหัตถการ “${cur.name}” ทั้งหมด?`))return;O.procs=O.procs.filter(p=>p!==cur);tFileDel(cur.id);TV.ctaP="";TV.prac=null;tchPut("cta",O);go(ward+"/tch/cta");};}}
+  {const b=$("cpDel");if(b)b.onclick=async()=>{if(!await uiAsk(`ลบหัตถการ “${cur.name}” ทั้งหมด?`))return;O.procs=O.procs.filter(p=>p!==cur);if(!O.gone.includes(cur.id))O.gone.push(cur.id);tFileDel(cur.id);TV.ctaP="";TV.prac=null;tchPut("cta",O);go(ward+"/tch/cta");};}}
 function tCtaLabel(r){const t=String(r.c||"").replace(/<[^>]+>/g," ").replace(/\s+/g," ").trim();return t.length>70?t.slice(0,70)+"…":t||"(ช่องว่าง)";}
 function tCtaBind(O){const b=$("cpAdd");if(!b)return;
   b.onclick=async()=>{const n=await uiInput("ชื่อหัตถการ (เช่น NG tube insertion)");if(!n||!n.trim())return;const p={id:tId(),name:n.trim(),ward,rows:[{id:tId(),c:"",k:"",w:""}]};O.procs.push(p);TV.ctaP=p.id;TV.tab.cta="full";tchPut("cta",O);go(ward+"/tch/cta/"+encodeURIComponent(p.id));};}
@@ -517,7 +522,9 @@ function tCtaImport(O,cur){const ai=tAI(),dlg=document.createElement("div");dlg.
       if(res.pages.length){const old=w==="app"?((await tFileGet(p.id))||[]):[];await tFileSave(p.id,old.concat(res.pages));}
       TV.ctaP=p.id;TV.tab.cta="full";TV.prac=null;tchPut("cta",O);close();go(ward+"/tch/cta/"+encodeURIComponent(p.id));toast("ใส่เนื้อหาแล้ว — ตรวจทานกับไฟล์ต้นฉบับได้ที่ “ดูไฟล์ต้นฉบับ”");};};}
 /* original pages (this browser only) under the content table */
-async function tCtaOrig(pid){const box=$("tcOrig");if(!box)return;const P=await tFileGet(pid);if(!P||!P.length){box.hidden=true;return;}
+async function tCtaOrig(pid){const box=$("tcOrig");if(!box)return;const P=await tFileGet(pid);
+  if(!P||!P.length){const D=tCtaDefs().find(d=>d.id===pid),K=((D&&D.img)||[]).filter(k=>IMGS[k]);if(!K.length){box.hidden=true;return;}
+    box.hidden=false;box.innerHTML=`<details><summary>📄 ดูไฟล์ต้นฉบับ (${K.length} หน้า${D.src?" · "+esc(D.src):""})</summary><div class="tcpages">${K.map((k,i)=>imgHTML(k,"หน้า "+(i+1),true)).join("")}</div></details>`;return;}
   box.hidden=false;box.innerHTML=`<details><summary>📄 ดูไฟล์ต้นฉบับ (${P.length} หน้า · เก็บในเครื่องนี้)</summary><div class="tcpages">${P.map((b,i)=>`<img alt="หน้า ${i+1}" data-pi="${i}">`).join("")}</div><button class="link" id="tcODel" type="button">ลบไฟล์ต้นฉบับจากเครื่องนี้</button></details>`;
   box.querySelectorAll("img[data-pi]").forEach(im=>{im.src=URL.createObjectURL(P[+im.dataset.pi]);});
   $("tcODel").onclick=async()=>{if(!await uiAsk("ลบรูปไฟล์ต้นฉบับจากเครื่องนี้? (เนื้อหาในตารางยังอยู่)"))return;await tFileDel(pid);box.hidden=true;};}

@@ -29,4 +29,4 @@
 ## อื่น ๆ
 - ยังไม่ทำสรุป High-yield จนกว่าผู้ใช้สั่ง
 - ตั้งค่าใน `si/config.json`: `scope` เฉพาะ Gyne, `meqTopics` 3 หมวด (gyn, onco, repro), `mornMEQ` · จำนวนข้อ/เวลาสอบจริงยังไม่ใส่
-- CTA (ไม่อยู่ในเว็บสาธารณะ): Project doc `obgyn/cta/OB-GYN-CTA-SI.procs.json`
+- CTA การตรวจภายใน และการทำ Pap Smear: ผู้ใช้สั่งเปิดให้ทุกคน 23 ธ.ค. 2026 → `CTA_DEF` ใน `site/teach_data.js` (id `siobcta01`) · สำเนา Project doc `obgyn/cta/OB-GYN-CTA-SI.procs.json` · CTA ตัวอื่นยังไม่ขึ้นเว็บสาธารณะ

@@ -911,7 +911,7 @@ function rLaunch(){
   h+=it("lcase","Long case",`AI ให้ chief complaint แล้วดำเนินเคสทีละขั้น${nLc?` · ทำไปแล้ว ${nLc} เคส`:""}`);
   h+=it(P.leg?"exam":"legend","Legendary round",P.leg?`กำลังสอบอยู่ใน Claude · เหลือเวลา ${hms(P.leg.end-now())}`:"จำลองสอบจริง พร้อมโจทย์ใหม่จาก AI",P.leg?"กำลังสอบ":"");
   if(!(w.noExam||[]).includes("OSCE")){const oc=typeof osRunCur==="function"&&osRunCur();h+=it(oc?"osx":"osl","Legendary round · OSCE",oc?"กำลังสอบ OSCE อยู่ใน Claude — กดเพื่อสอบต่อ":"จำลองสอบ OSCE จริง พร้อมโจทย์ใหม่จาก AI",oc?"กำลังสอบ":"OSCE");}
-  {const C=(bank["tch|all|cta"]||{}).procs||[];h+=it("tch/cta","CTA",`ใส่ไฟล์ให้ AI อ่านเติมเนื้อหา (ตัวพิมพ์ + ลายมือ) · ฝึกพิมพ์ keyword${C.length?` · มี ${C.length} หัตถการ`:""}`);}
+  {const C=typeof tchGet==="function"?tchGet("cta").procs.filter(p=>tCtaVis(p)):((bank["tch|all|cta"]||{}).procs||[]);h+=it("tch/cta","CTA",`ใส่ไฟล์ให้ AI อ่านเติมเนื้อหา (ตัวพิมพ์ + ลายมือ) · ฝึกพิมพ์ keyword${C.length?` · มี ${C.length} หัตถการ`:""}`);}
   if(lr&&!["adm","spc","lcase","legend","exam","home","osl","osx"].includes(lr))h+=it(lr,"หน้าล่าสุดที่ใช้ใน Claude",VN[lr]||lr);
   h+=it("home","หน้าวอร์ด","round อื่น ๆ ทั้งหมด");
   h+=`</div>`+clStartCard();
@@ -2425,7 +2425,7 @@ function checkLegImport(){const m=/[#&](?:legs|bank)=([zj]\.[A-Za-z0-9_-]+)/.exe
     /* CTA from Claude: merge procedures by id (newer copy of the same procedure wins, the website's own procedures stay) */
     {const v=b["tch|all|cta"];if(v&&Array.isArray(v.procs)){const o=bank["tch|all|cta"]||{rows:[],procs:[]},P=(o.procs||[]).slice();
       v.procs.forEach(p=>{if(!p||!p.id||!Array.isArray(p.rows))return;const i=P.findIndex(x=>x.id===p.id);if(i<0)P.push(p);else P[i]=p;nc++;});
-      bankPut("tch|all|cta",{rows:o.rows||[],procs:P});}}
+      bankPut("tch|all|cta",{rows:o.rows||[],procs:P,gone:o.gone||[]});}}
     keys.forEach(k=>{const v=b[k];if(!v||typeof v!=="object")return;if(k.startsWith("leg|")){v.imp=v.imp||now();np++;}if(k.startsWith("adm|")||k.startsWith("spc|")){if(!v.q||!Array.isArray(v.q.opts))return;na++;}if(!bank[k]||(v.ts||0)>=(bank[k].ts||0)){bank[k]=v;cloudBank(k);}});
     try{localStorage.setItem(BKEY,JSON.stringify(bank));}catch(e){}
     toast("นำเข้าจาก Claude แล้ว: "+[np?`ผลสอบ Legendary ${np} ครั้ง`:"",na?`โจทย์ Admission / Specialty ${na} ข้อ`:"",nc?`CTA ${nc} หัตถการ`:""].filter(Boolean).join(" · "));
