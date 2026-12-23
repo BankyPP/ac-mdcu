@@ -118,7 +118,7 @@ summary=[
 'Vasoactive ผ่าน<b>เส้นปลายได้</b> ไม่ต้องรอ central line; แต่ต้องเฝ้าดูยารั่วออกนอกเส้น',
 'Catecholamine-resistant: <b>hydrocortisone 50–100 mg/m²/วัน</b> โดยเฉพาะเสี่ยง adrenal insufficiency',
 'รพ. ที่ไม่มี ICU: เด็กไม่มีความดันต่ำ<b>เลี่ยง bolus</b> ให้ maintenance และเฝ้าดู (จากผล FEAST)'],
-opinion='ไฟล์ไม่มีคีย์ ตอบ A <b>ความมั่นใจปานกลางถึงสูง</b> — ตรงกับ MDCU72 RoA ที่คีย์วง epinephrine แล้วจดว่า septic shock แต่หน้านั้นมีคนตีกรอบ <b>ให้น้ำต่อ</b>ไว้ด้วย ถ้าเป็น hypovolemia ล้วนและดีขึ้นบางส่วน ให้น้ำถึง 60 mL/kg ก็สมเหตุผล',
+opinion='ไฟล์ไม่มีคีย์ ตอบ A <b>ความมั่นใจปานกลางถึงสูง</b> — โจทย์คล้ายกันของ MDCU72 RoA คีย์ขีดฆ่า epinephrine (จดว่าใช้ใน septic shock) แล้วเลือก <b>ให้น้ำต่อ</b> เพราะบอกชัดว่า hypovolemic ถ้าเป็น hypovolemia ล้วนและดีขึ้นบางส่วน ให้น้ำถึง 60 mL/kg ก็สมเหตุผล',
 mnemonic='<b>"40–60 ไม่ขยับ → เลิกเติมน้ำ เติม Epi"</b>',
 guide='Surviving Sepsis Campaign International Guidelines for Sepsis and Septic Shock in Children (2026); AHA/AAP PALS (2025); Nelson Textbook of Pediatrics 22nd ed. (Shock)',
 variants=[
