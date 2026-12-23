@@ -77,3 +77,4 @@ GY 65-024 candida เป็นซ้ำ ≥4 ครั้ง/ปี (CDC ≥3) �
 
 ## Short answer (MEQ)
 MCQ ใช้ zq* + gate78 · short answer ใช้ `kit78/BRIEF_SA.md` + `dump_sa.js` + `gate_sa.py` → `parts/meqaudit/patch_sa_*.json` → `node parts/meqaudit/build_fixes.js` แล้ว commit `parts/meqaudit` กับ `data_<ward>/meq_fixes.js` เองก่อนรัน ship.sh (ship.sh ไม่ได้ add ให้)
+- MEQ แบบเคส: `kit78/BRIEF_CASE.md` + `dump_case.js` + `gate_case.py` (แพตช์ patch_sa_c*)
