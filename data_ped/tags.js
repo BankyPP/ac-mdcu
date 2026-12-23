@@ -689,5 +689,20 @@ W.TAGS={
 "MDCU74|RoD|2":["Genetics"],
 "MDCU74|RoD|3":["Infectious disease"],
 "MDCU74|RoD|4":["GI & Hepatology","Neonatology"],
-"MDCU74|RoD|5":["Hematology"]
+"MDCU74|RoD|5":["Hematology"],
+"MDCU73|RoA|1":["Respiratory"],
+"MDCU73|RoA|2":["Neurology","Endocrinology"],
+"MDCU73|RoA|3":["Neonatology","Emergency & Critical care"],
+"MDCU73|RoA|4":["GI & Hepatology"],
+"MDCU73|RoA|5":["Infectious disease","Emergency & Critical care"],
+"MDCU73|RoA|6":["Nephrology"],
+"MDCU73|RoA|7":["Infectious disease","Neurology"],
+"MDCU73|RoA|8":["Hematology"],
+"MDCU73|RoA|9":["GI & Hepatology","Fluid & Electrolytes"],
+"MDCU73|RoA|10":["Dermatology"],
+"MDCU73|RoA|11":["GI & Hepatology","Nutrition"],
+"MDCU73|RoA|12":["GI & Hepatology"],
+"MDCU73|RoA|13":["Infectious disease"],
+"MDCU73|RoA|14":["Infectious disease","Respiratory"],
+"MDCU73|RoA|15":["Allergy & Immunology"]
 };
