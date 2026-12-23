@@ -22,3 +22,6 @@
 7. ตรวจปิดงาน: `python3 kit78/gate78.py /tmp/all_<DIR>.json parts/explain/<DIR>/z*.json` = OK 0 · บอกผู้ใช้ว่า "งานครบหมดแล้ว" เมื่อครบจริง · อัปเดต project doc สถานะ
 ## Unit round (โจทย์จาก lecture)
 ใช้แบบ Subspe L22/L23: ถอดทุกหน้าสไลด์/ชีทจากรูป (`parts/fill/src_unit/BRIEF_T.md`) → เขียน (`BRIEF_W.md`) → `uchk.py` (เกณฑ์ ≈ p25 ของ L28 ที่ผู้ใช้อนุมัติ) → asm → `tools/unit_full_check.py` ขาด 0
+
+## Short answer (MEQ)
+MCQ ใช้ zq* + gate78 · short answer ใช้ `kit78/BRIEF_SA.md` + `dump_sa.js` + `gate_sa.py` → `parts/meqaudit/patch_sa_*.json` → `node parts/meqaudit/build_fixes.js` แล้ว commit `parts/meqaudit` กับ `data_<ward>/meq_fixes.js` เองก่อนรัน ship.sh (ship.sh ไม่ได้ add ให้)
