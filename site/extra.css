@@ -1156,3 +1156,10 @@ body.xm .bar::after{content:"";position:absolute;left:0;right:0;top:100%;height:
 body.xm main{padding-top:30px}
 .xmas{max-width:760px;margin:32px auto -14px;padding:0 16px;text-align:center;font-family:var(--num);font-weight:600;font-size:15px;color:var(--right)}
 .xmas[hidden]{display:none}
+
+/* High-yield extra pages (hypage.js) */
+.pp-card{display:flex;flex-direction:column;gap:2px;text-decoration:none;color:inherit;border-left:4px solid var(--accent,#2b6cb0)}
+.hypg .pp-s h2{font-size:1.15rem;margin:0 0 8px;display:flex;flex-wrap:wrap;gap:8px;align-items:baseline}.hypg .pp-s h2 .ref{margin-left:auto;font-size:.78rem;opacity:.65;font-weight:400}.hypg .pp-s h3{font-size:1rem;margin:14px 0 6px}
+.hypg .pp-t{overflow-x:auto}.hypg table{width:100%;border-collapse:collapse}.hypg th,.hypg td{text-align:left;vertical-align:top;padding:7px 9px;border:1px solid rgba(128,128,128,.28)}.hypg th{background:rgba(43,108,176,.14)}
+.hypg .pp-c{border-left:3px solid #2b6cb0;background:rgba(43,108,176,.09);padding:8px 10px;margin:6px 0;border-radius:4px}.hypg .pp-n{border-left:3px solid #d08700;background:rgba(208,135,0,.12);padding:7px 10px;margin:6px 0;border-radius:4px;font-size:.94em}.hypg .pp-n.in{display:inline-block;margin:0;padding:1px 7px}.hypg .pp-hw{font-style:italic;color:#7c3aed}
+.hypg #ppQ{width:100%;padding:10px 12px;margin:8px 0;border:1px solid rgba(128,128,128,.4);border-radius:8px;font:inherit;background:transparent;color:inherit}.hypg [hidden]{display:none!important}

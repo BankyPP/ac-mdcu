@@ -74,3 +74,16 @@ rid = ลำดับใน QB รวมทุกไฟล์ data_b1..bN — "�
 - ⚠ ไฟล์รวม AC_PED73_A_C_D: ส่วนที่เขียน "A" = โจทย์ชุดเดียวกับไฟล์ AC73D MCQ (มีลายมือเฉลย) · ส่วน MCQ ที่เขียน "D" = โจทย์ของ 72B · 73A จริง = ไฟล์ ACROCRANIOSYNDACTYLIA · ให้ยึดชื่อไฟล์เดี่ยว
 - ⚠ Pediatrics MCQ Bank by Topic (2 ไฟล์ข้อความเหมือนกัน) ติดป้ายรุ่นผิดบางข้อ: โจทย์ 73A ขึ้นว่า "MDCU71 R1" · โจทย์ 73C ขึ้นว่า "MDCU73 R1" → ใช้เป็นตัวช่วยอ่านเท่านั้น ยึดปีจากหน้าคีย์
 - คีย์: 01_2 Key1 หน้า 3–7 = 72A · 8–16 = 72B · 17–20 = 72C (แคปโพสต์ ห้ามเอาชื่อคนโพสต์ขึ้นเว็บ) · 21–24 = 72D · 26–30 = 71C · 31–33 = PreMCQ (ยังไม่รู้ rotation) · 34–60 = 71 (R3 + โพสต์ ต้องอ่านแยก rotation) · 62–201 = 70–65 · 01_3 Key2 หน้า 2–148 = 70–65 คนละคนเฉลย → รวมเป็นคีย์ที่สอง
+
+## OSCE (รวม MEQ ไว้ในแท็บ OSCE ตามที่ผู้ใช้สั่ง 23 ธ.ค. 2026)
+หัวข้อ 11 หัวข้ออยู่ใน config `osceTopics` · เขียนตาม `kit78/BRIEF_OSCE.md` ตรวจด้วย `node kit78/gate_osce.js data_ped/osce_bN.js` · รูป img/pdos* · ไม่ลงใบหน้าเด็ก ใช้ imgAlt
+| ไฟล์ | ชุด | สถานี |
+|---|---|---|
+| osce_b1–b4 | MDCU73 RoA 16 · RoB 12 · RoC 14 · RoD 16 | 58 |
+| osce_b5–b7 | MDCU72 RoA 14 · RoB 16 · RoD 16 | 46 |
+| osce_b8, b9 | MDCU68 RoC 6 · MDCU66 RoB 9 (จาก MCQs Key1 หน้า 101, 165) | 15 |
+| osce_b10, b11 | MDCU75 RoD MEQ 10 · MDCU74 RoB 16 (จาก OSCE Ped by Kan หน้า 117–121) | 26 |
+
+## Round I/O และหน้าเสริม
+- `io.js` R01 = OSCE Ped by Kan (types OSCE, 44 หน้า) · เขียนตาม `kit78/BRIEF_IO.md` ตรวจด้วย `kit78/gate_io.js` · รูป img/pdr01_*
+- `hypage.js` = หน้าเสริมใน High-yield ชื่อ "Ped Past Paper by 79" (#/ped/hyp/pp79) ถอดทั้งไฟล์ + กล่อง ⚠ Claude เช็คแล้ว · สรุป High-yield ของ Claude ไม่เปลี่ยน

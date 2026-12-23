@@ -14,7 +14,7 @@ const cnt={MCQ:(W.QB||[]).filter(q=>!q.notice).length,MEQ:(W.MQ||[]).length,OSCE
   unit:(W.UNIT||[]).filter(x=>x&&x.id&&Array.isArray(x.QB)).reduce((a,L)=>a+L.QB.length,0)};
 /* shown only after a question is answered (explanation / key panel) */
 const HQ=["summary","wrong","why","notes","variants","opinion","interp","trap","gray","guide","mnemonic"];
-const XK=["IO","TXT","SUMM","HY","OSREF"];
+const XK=["HYP","IO","TXT","SUMM","HY","OSREF"];
 const strip=q=>{if(!q||typeof q!=="object")return 0;const h={};let n=0;for(const k of HQ)if(k in q){h[k]=q[k];delete q[k];n++;}return n?h:0;};
 const XQ=(W.QB||[]).map(strip),XU=(W.UNIT||[]).map(L=>L&&Array.isArray(L.QB)?L.QB.map(strip):0);
 const X={};for(const k of XK)if(k in W){X[k]=W[k];delete W[k];}

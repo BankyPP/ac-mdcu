@@ -241,6 +241,12 @@
     "PD73AQ": "73A_ACROCRANIOSYNDACTYLIA_Ped_MDCU73_Rotate_A.pdf (ACROCRANIOSYNDACTYLIA – MCQ/OSCE Pediatrics Rotate A MDCU73, 12 หน้า · พาร์ท MCQ หน้า 10–12 = 15 ข้อ ไม่มีเลข → เรียงตามลำดับ — ไม่มีไฟล์คีย์)",
     "PD73BQ": "AC73B_PED_rotate_B_MDCU73.pdf (AC PED rotate B MDCU73, 11 หน้า · OSCE หน้า 1–3 · MCQs หน้า 3–11 = 32 ข้อ ไม่มีเลข → เรียงตามลำดับ — ไม่มีไฟล์คีย์)",
     "PDK1": "MCQs Key1 (PDF 201 หน้า · รวมข้อสอบเก่า Ped พร้อมลายมือ: หน้า 3–7 = 72 RoA, 8–16 = 72 RoB, 17–20 = 72 RoC, 21–24 = 72 RoD, 26–30 และ 34–38 = 71 RoC, 31–33 = 71 PreMCQ, 39–54 = 71 RoA, 56–60 = 71 RoB, 63–66 = 70 RoB, 68–71 = 70 RoA, 73–80 = 69 RoB, 82–89 = 69 RoC, 91–94 = 68 RoA, 96–101 = 68 RoC, 103–104 = 68 RoD, 106–109 = 67 RoA, 111–120 = 67 RoB, 122–127 = 67 RoC, 129–157 = 67 RoD และ 64 บางข้อ, 159–161 = 66 RoA, 163–165 = 66 RoB, 167–169 = 66 RoC, 171–179 = 66 RoD, 181–190 = 65 RoA, 192–196 = 65 RoB, 198–201 = 65 RoC) — ใช้เลขหน้าของไฟล์นี้",
+    "PDO73AQ": "73A_ACROCRANIOSYNDACTYLIA_Ped_MDCU73_Rotate_A.pdf พาร์ท OSCE หน้า 4–9 (16 สถานี มีคีย์บางข้อ)",
+    "PDO73BQ": "AC73B_PED_rotate_B_MDCU73.pdf พาร์ท OSCE หน้า 1–2 (12 สถานี ไม่มีเลข)",
+    "PDO73DQ": "AC73D OSCE Ped Rotate D MDCU73 (4 หน้า · 16 สถานี ไม่มีเลข)",
+    "PDO72AQ": "AC72A OSCE เด็ก rotate A (3 หน้า · 14 สถานี)",
+    "PDO72DQ": "AC OSCE Pediatric MDCU72 Rotate D (5 หน้า · 16 สถานี)",
+    "PDKAN": "OSCE ped by Kan.pdf (121 หน้า) — หน้า 117–120 = MDCU75 RoD MEQ, หน้า 121 = MDCU74 RoB OSCE, หน้า 25–50 = ข้อสอบปี 2554–2557 แทรกตามเรื่อง",
     "PD72AQ": "AC72A MCQ (5 หน้า · โจทย์พิมพ์ 27 ข้อ) — ตัวเดียวกับหน้า 3–7 ของ MCQs Key1",
     "PD72BQ": "72B_ACphyxia (โจทย์พิมพ์ MCQ 43 ข้อ + OSCE 16 สถานี) — MCQ ตัวเดียวกับหน้า 8–16 ของ MCQs Key1",
     "PD72DQ": "AC72D MCQ (4 หน้า · โจทย์พิมพ์ 41 ข้อ) — ตัวเดียวกับหน้า 21–24 ของ MCQs Key1",
@@ -400,6 +406,7 @@
       "sub": "MDCU",
       "brand": "AC Ped Y4 MCQ",
       "dir": "data_ped",
+      "osceTopics": [{"id": "proc", "name": "Procedure", "ex": 1, "proc": 1}, {"id": "advice", "name": "Counseling", "ex": 1}, {"id": "hx", "name": "History taking", "ex": 1}, {"id": "pe", "name": "Physical examination", "ex": 1}, {"id": "dev", "name": "Growth & Development"}, {"id": "micro", "name": "Microscope"}, {"id": "img", "name": "Imaging"}, {"id": "ekg", "name": "EKG"}, {"id": "dysm", "name": "Dysmorphic feature"}, {"id": "spot", "name": "Spot diagnosis"}, {"id": "case", "name": "Written case"}],
       "scope": "Pediatrics",
       "dates": [
         {
