@@ -19,7 +19,7 @@
 ## MEQ แบบเคส 45 เคส (176 ข้อย่อย) — ครบ 23 ธ.ค. 2026
 - แพตช์ parts/meqaudit/patch_sa_c1–c5*.json + patch_sa_c9 (แหล่งล้าสมัย CO 764 → CO 831 และ ans 2 ข้อย่อย) · `kit78/BRIEF_CASE.md` · `dump_case.js` · `gate_case.py`
 - เติมโจทย์ต่อยอด 4 ข้อและช่วยจำทุกเคส เขียนกับดัก สรุป ความเห็นใหม่ เทียบ RTCOG · แก้ exp ที่สั้น/ผิด/ล้าสมัย 53 ข้อย่อย
-- รอผู้ใช้ตัดสิน: 79B MEQ 3.7 (ศาลอนุญาตให้สมรส) เว็บยังตอบ True ตามตัวบท 2558 แต่ฉบับที่ 27 พ.ศ. 2562 = False (มีหมายเหตุในข้อแล้ว)
+- 79B MEQ 3.7 (ศาลอนุญาตให้สมรส) เปลี่ยน True → False ตาม ม.277 ฉบับ พ.ศ. 2562 (ผู้ใช้อนุมัติ 23 ธ.ค. 2026) แพตช์ patch_sa_c91
 - ไฟล์ผิด: dexamethasone q6h (ไฟล์ดำ 2, 6, 7) · azithromycin 1 g x 7 วัน (1) · C/S เพราะ cervix ไม่พร้อม (8) · คู่นอน chancroid 60 วัน และ IE prophylaxis ทุกราย (9) · 77B MEQ 2 ไม่ให้ steroid · 77D MEQ 1 aspirin ถึง 28 สัปดาห์
 ## คำตอบเว็บต่างจากคีย์ (79B)
 - Fetal surveillance 2: คีย์ A cord compression · เว็บ B uteroplacental insufficiency (คีย์ผิด)

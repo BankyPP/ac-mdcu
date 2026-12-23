@@ -4,7 +4,7 @@
    High-yield summary members (tools/sumlib.js qKeys / site/hysum.js).
    ผู้ใช้สั่ง 20 ต.ค. 2026: ตรวจเฉลย OB-GYN MEQ ทั้งคลังตามลำดับ reference ใหม่ (RTCOG / ACOG / Williams ชนะ) */
 const fs=require('fs'),path=require('path');const D=__dirname;const FX={};
-const CASE_OK=['interp','approach','trap','summary','opinion','mnemonic','variants'],SUB_OK=['ans','exp','rubric','points','kw','flag'];
+const CASE_OK=['interp','approach','trap','summary','opinion','mnemonic','variants'],SUB_OK=['qx','ans','exp','rubric','points','kw','flag'];
 fs.readdirSync(D).filter(f=>/^patch_.*\.json$/.test(f)).sort().forEach(f=>{const j=JSON.parse(fs.readFileSync(path.join(D,f),'utf8'));
   Object.entries(j).forEach(([k,v])=>{const isSa=/^patch_sa_/.test(f);if(FX[k]&&!isSa)throw new Error('key patched twice: '+k+' ('+f+')');   /* patch_sa_* (เฉลย short answer ระดับ 78, 23 ธ.ค. 2026) ทับรายช่องได้ */
     const ok=k.includes('#')?SUB_OK:CASE_OK;Object.keys(v).forEach(x=>{if(!ok.includes(x))throw new Error('field not allowed: '+k+' .'+x+' ('+f+')');});
