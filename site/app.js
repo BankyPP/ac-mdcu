@@ -9,7 +9,16 @@ const L="ABCDE";
 /* 22 Dec 2026 — test switches for the iPad freeze (old-exam answer pages only): ?perfx=noimg hides every picture, ?perfx=nofont uses the
    iPad's own fonts instead of the web fonts, ?perfx=noimg,nofont both, ?perfx=0 back to normal. Kept on this device until changed. */
 const PFX=(()=>{try{const m=/[?&]perfx=([a-z0-9,]+)/.exec(location.search);if(m)localStorage.setItem("acperfx",m[1]==="0"?"":m[1]);const v=localStorage.getItem("acperfx")||"";
-  const o={noimg:/noimg/.test(v),nofont:/nofont/.test(v),v};if(o.nofont){const st_=document.createElement("style");st_.textContent="*{font-family:-apple-system,system-ui,'Thonburi',sans-serif!important}";document.head.appendChild(st_);}return o;}catch(e){return {};}})();
+  /* 23 Dec 2026 bisect switches (iPad froze at the 1st question even in a private tab with ?perfx=noimg): noexp = no explanation box,
+     nogray = no "ข้อความในไฟล์" box, nobar = no top bar, plain = no transitions/animations/shadows/filters, noscroll = no smooth scroll to the
+     explanation, all = every switch incl. noimg+nofont */
+  const A=/\ball\b/.test(v),has=k=>A||new RegExp("\\b"+k+"\\b").test(v);
+  const o={v};["noimg","nofont","noexp","nogray","nobar","plain","noscroll"].forEach(k=>o[k]=has(k));
+  const css=[];if(o.nofont)css.push("*{font-family:-apple-system,system-ui,'Thonburi',sans-serif!important}");
+  if(o.noexp)css.push(".exp{display:none!important}");if(o.nogray)css.push(".gbox{display:none!important}");
+  if(o.nobar)css.push(".bar,.qbar,#topbar,header{display:none!important}");
+  if(o.plain)css.push("*,*::before,*::after{transition:none!important;animation:none!important;box-shadow:none!important;text-shadow:none!important;filter:none!important;backdrop-filter:none!important;-webkit-backdrop-filter:none!important;scroll-behavior:auto!important}");
+  if(css.length){const st_=document.createElement("style");st_.textContent=css.join("\n");document.head.appendChild(st_);}return o;}catch(e){return {};}})();
 /* an image is either a file path, or (Claude artifact build) a slot in a sprite sheet {p,w,h,W,H,y} drawn with CSS so it scales like an <img> */
 function imgHTML(k,alt,lazy){const v=IMGS[k];if(!v)return "";if(PFX.noimg)return `<span class="hint">[รูปซ่อนไว้ทดสอบ · ?perfx=0 เพื่อเปิด]</span>`;if(typeof v==="string")return `<img ${lazy?'loading="lazy" ':""}src="${v}" alt="${alt}" onerror="acImgErr(this)">`;
   /* 16 Nov 2026 (iPad ค้าง): the slot is a real <img> of the whole sheet, shifted inside a clipped box — was a CSS background.
@@ -1348,7 +1357,7 @@ function confirmAns0(){
     if(s.kind==="mday"){const m1=P.morn[1],mp=s.mp||1,x=m1&&m1.day===s.day&&mp===1?m1:P.mornH[s.day+"|"+mp];if(x){x.ans=x.ans||{};x.ans[q.uid]=pick;cnt(x);x.ts=now();}}}
   else svcS().cur=q.uid;
   save();rQuiz();
-  const e=document.querySelector(".exp");if(e)setTimeout(()=>e.scrollIntoView({behavior:matchMedia("(prefers-reduced-motion: reduce)").matches?"auto":"smooth",block:"start"}),60);
+  const e=!PFX.noscroll&&document.querySelector(".exp");if(e)setTimeout(()=>e.scrollIntoView({behavior:matchMedia("(prefers-reduced-motion: reduce)").matches?"auto":"smooth",block:"start"}),60);
 }
 function step(d){
   if(view==="mq")return mqStep(d);
