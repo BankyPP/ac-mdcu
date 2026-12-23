@@ -3056,8 +3056,8 @@ const PFX=(()=>{try{const m=/[?&]perfx=([a-z0-9,]+)/.exec(location.search);if(m)
   /* 23 Dec 2026 bisect switches (iPad froze at the 1st question even in a private tab with ?perfx=noimg): noexp = no explanation box,
      nogray = no "ข้อความในไฟล์" box, nobar = no top bar, plain = no transitions/animations/shadows/filters, noscroll = no smooth scroll to the
      explanation, all = every switch incl. noimg+nofont */
-  const A=/\ball\b/.test(v),has=k=>A||new RegExp("\\b"+k+"\\b").test(v);
-  const o={v};["noimg","nofont","noexp","nogray","nobar","plain","noscroll"].forEach(k=>o[k]=has(k));
+  const A=/\ball\b/.test(v),has=k=>(A&&k!=="fullx")||new RegExp("\\b"+k+"\\b").test(v);
+  const o={v};["noimg","nofont","noexp","nogray","nobar","plain","noscroll","fullx"].forEach(k=>o[k]=has(k));
   const css=[];if(o.nofont)css.push("*{font-family:-apple-system,system-ui,'Thonburi',sans-serif!important}");
   if(o.noexp)css.push(".exp{display:none!important}");if(o.nogray)css.push(".gbox{display:none!important}");
   if(o.nobar)css.push(".bar,.qbar,#topbar,header{display:none!important}");
@@ -3245,7 +3245,7 @@ function loadWard(id,cb){
     const W=WARDS[id];W._rawQB=(W.QB||[]).slice();W._rawU=(W.UNIT||[]).map(L=>[L,((L&&L.QB)||[]).slice()]);
     initWard(WL.find(x=>x.id===id));WGOT["a:"+id]=1;
     try{const c=wCnt(id);localStorage.setItem("acwc-"+id,JSON.stringify(c));}catch(e){}
-    loadWardXM(id).catch(()=>{});
+    (PFX.fullx?loadWardX:loadWardXM)(id).catch(()=>{});   /* ?perfx=fullx (23 Dec 2026 test): the old way — every explanation of the ward at once, nothing dropped */
   },e=>{delete WDONE["a:"+id];throw e;});}
 /* the ward's second file (_x): Round I/O, textbooks, High-yield summaries, OSCE refs (older builds: every explanation too) */
 function loadWardXM(id,cb){
@@ -3470,7 +3470,7 @@ function route(){
   if(h.w==="signin"){ward=null;return show("signin");}
   if(h.w==="grades"){ward=null;return show("grades");}
   if(!h.w||!WARDS[h.w]||!WL.some(x=>x.id===h.w)){if(QR)qStop();ward=null;return show("wards");}
-  {const v0=h.v||"home",all=FULLV.has(v0);if(!wLoaded(h.w)||(v0!=="home"&&(!wxLoaded(h.w)||(all&&!wxAll(h.w)))))return rWardLoad(h.w,v0!=="home",all);}
+  {const v0=h.v||"home",all=FULLV.has(v0)||!!PFX.fullx;if(!wLoaded(h.w)||(v0!=="home"&&(!wxLoaded(h.w)||(all&&!wxAll(h.w)))))return rWardLoad(h.w,v0!=="home",all);}
   if(QR&&QR.ward!==h.w)qStop();
   ward=h.w;qRestore();
   let v=h.v||"home";
