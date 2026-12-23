@@ -3761,14 +3761,18 @@ function startMorning(){const m=morning(true);if(!m){toast(mOut?"Morning round �
    MCQ = distinct questions answered that day (old exams + Unit + Admission + Specialty + Legendary AI) — taken from the answer history (every answer has its time), so earlier days count too
    MEQ = Parts submitted (and cases), OSCE = stations — logged in P.dlog[day] {meq:{H7(uid)#part:1}, os:{H7(uid):1}} on every submit (mqSubmit / mqSubmitReo);
    before that log existed (submits before DLOG_T0) a fully submitted case/station counts on the day of its last submit (record .at) · Legendary / Quality OSCE runs count from P.osHist (run end) */
+/* user 23 Dec 2026: the same question on the same day counts once PER ROUND (Morning then Service = 2, twice in Service = 1); Advisor round is reading only, never counted
+   MCQ: the round is the 3rd field of every answer · MEQ/OSCE: "@round" at the end of the log key (keys logged before this have none) */
+const dlRK=k=>k==="mday"||k==="mhday"?"morning":k||"";
+const dlRead=k=>k==="advisor";   /* "topic" (ทำโจทย์รายหัวข้อจากรายงาน) is answered, so it counts */
 const DLOG_T0=Date.parse("2026-12-16T07:30:00+07:00");
 function dlogAdd(kind,key){const P=P_();if(!P)return;const L=P.dlog=P.dlog||{},d=mDay(),o=L[d]=L[d]||{},m=o[kind]=o[kind]||{};m[key]=1;}
-function dlogMQ(q,pi){try{if(!q||!q.uid)return;if(mqIsOS())dlogAdd("os",H7(q.uid));else dlogAdd("meq",H7(q.uid)+"#"+(pi||0));}catch(e){}}
+function dlogMQ(q,pi){try{if(!q||!q.uid)return;const rk=dlRK(mqS().v.r||"service");if(dlRead(rk))return;if(mqIsOS())dlogAdd("os",H7(q.uid)+"@"+rk);else dlogAdd("meq",H7(q.uid)+"#"+(pi||0)+"@"+rk);}catch(e){}}
 function dlogMerge(l,r){if(!r.dlog)return;const L=l.dlog=l.dlog||{};for(const d in r.dlog){const a=L[d]=L[d]||{},c=r.dlog[d]||{};["meq","os"].forEach(k=>{if(c[k])a[k]=Object.assign(a[k]||{},c[k]);});}}
 const DL_SRC={ac:"ข้อสอบเก่า",unit:"Unit round",adm:"Admission",spc:"Specialty",lai:"Legendary (AI)"};
 function dayAct(wid){wid=wid||ward;const P=PWof(st,wid),D={};
   const E=d=>D[d]||(D[d]={mcq:{},n:0,meq:{},os:{}});
-  const addM=(src,u,x)=>{const t=x&&x[1];if(!t||typeof t!=="number")return;const e=E(mDay(t)),k=src+"|"+u;let r=e.mcq[k];if(!r)r=e.mcq[k]={src,u,a:x[0],t};else if(t<r.t){r.t=t;r.a=x[0];}e.n++;};
+  const addM=(src,u,x)=>{const t=x&&x[1];if(!t||typeof t!=="number")return;const rk=dlRK(x[2]||(src==="ac"||src==="unit"?"":src));if(dlRead(rk))return;const e=E(mDay(t)),k=src+"|"+u+"|"+rk;let r=e.mcq[k];if(!r)r=e.mcq[k]={src,u,rk,a:x[0],t};else if(t<r.t){r.t=t;r.a=x[0];}e.n++;};
   [1,2].forEach(p=>{const A=(P.att||{})[p]||{};for(const u in A)(A[u]||[]).forEach(x=>addM("ac",u,x));});
   const UA=(P.unit||{}).att||{};for(const u in UA)(UA[u]||[]).forEach(x=>addM("unit",u,x));
   ["adm","spc","lai"].forEach(kd=>bankItems(kd,wid).forEach(it=>{const q=it.q;if(!q||!q.uid)return;
@@ -3776,9 +3780,9 @@ function dayAct(wid){wid=wid||ward;const P=PWof(st,wid),D={};
   ["MEQ","OSCE"].forEach(K=>{const OS=K==="OSCE",m=mqInitP(P,K);[m.a1,m.a2].forEach(A=>{for(const u in A||{}){const r=A[u];if(!r||!r.sub||!r.at||r.at>=DLOG_T0||(!OS&&/^OS\|/.test(u)))continue;const e=E(mDay(r.at));
     if(OS)e.os[H7(u)]=1;else for(let i=0;i<Math.max(1,r.ps||0);i++)e.meq[H7(u)+"#"+i]=1;}});});
   (P.osHist||[]).forEach(rs=>{const t=rs&&(rs.end||rs.ts);if(!t||!Array.isArray(rs.seq)||typeof osOrder!=="function")return;let O;try{O=osOrder(rs);}catch(e){return;}const lim=rs.reached||O.length;
-    rs.seq.forEach((sl,ix)=>{if(sl&&sl.k==="st"&&sl.u&&O.indexOf(ix)<lim)E(mDay(t)).os[H7(sl.u)]=1;});});
+    rs.seq.forEach((sl,ix)=>{if(sl&&sl.k==="st"&&sl.u&&O.indexOf(ix)<lim)E(mDay(t)).os[H7(sl.u)+"@"+(rs.kind||"legend")]=1;});});
   for(const d in P.dlog||{}){const o=P.dlog[d]||{},e=E(d);Object.assign(e.meq,o.meq||{});Object.assign(e.os,o.os||{});}
-  for(const d in D){const e=D[d],ks=Object.keys(e.meq);e.nq=Object.keys(e.mcq).length;e.np=ks.length;e.nc=new Set(ks.map(k=>k.split("#")[0])).size;e.ns=Object.keys(e.os).length;}
+  for(const d in D){const e=D[d];["meq","os"].forEach(m=>{const o=e[m],has=new Set(Object.keys(o).filter(k=>k.includes("@")).map(k=>k.split("@")[0]));Object.keys(o).forEach(k=>{if(!k.includes("@")&&has.has(k))delete o[k];});});const ks=Object.keys(e.meq);e.nq=Object.keys(e.mcq).length;e.np=ks.length;e.nc=new Set(ks.map(k=>k.replace(/#\d+/,""))).size;e.ns=Object.keys(e.os).length;}
   return D;}
 /* exam types this ward really has (MEQ examined together with OSCE = shown under OSCE only) */
 const dlTypes=w=>["MCQ","MEQ","OSCE"].filter(t=>!((w.noExam||[]).includes(t))&&!((w.hyGo||{})[t]));
@@ -3787,14 +3791,14 @@ const dlSA=()=>!!(W_()&&W_().cfg&&W_().cfg.mornSA);
 function dlParts(e,T,big){const b=x=>big?`<b>${x}</b>`:x,o=[];e=e||{nq:0,np:0,nc:0,ns:0};
   if(T.includes("MCQ"))o.push(`MCQ ${b(e.nq)} ข้อ`);if(T.includes("MEQ"))o.push(dlSA()?`MEQ ${b(e.nc)} ข้อ`:`MEQ ${b(e.np)} Part${e.nc?` (${e.nc} เคส)`:""}`);if(T.includes("OSCE"))o.push(`OSCE ${b(e.ns)} สถานี`);return o;}
 function dlHomeCard(){const w=W_().cfg,T=dlTypes(w);if(!T.length)return "";const e=dayAct()[mDay()];
-  return `<a class="dltoday" href="#/${esc(ward)}/dhist"><span class="k">วันนี้ทำไป</span><span class="v">${dlParts(e,T,1).join('<i>·</i>')}</span><span class="go">📅 ประวัติรายวัน →</span><span class="hint">นับตั้งแต่ 07:30 · ทุก round ทั้ง 2 Phase</span></a>`;}
+  return `<a class="dltoday" href="#/${esc(ward)}/dhist"><span class="k">วันนี้ทำไป</span><span class="v">${dlParts(e,T,1).join('<i>·</i>')}</span><span class="go">📅 ประวัติรายวัน →</span><span class="hint">นับตั้งแต่ 07:30 · ข้อซ้ำใน round เดิมนับครั้งเดียว · ไม่นับ Advisor</span></a>`;}
 function rDHist(){const W=W_(),w=W.cfg,T=dlTypes(w),D=dayAct(),today=mDay(),ks=Object.keys(D).filter(d=>{const e=D[d];return e.nq||e.np||e.ns;}).sort();
   const first=ks.length?ks[0]:today,days=[];for(let d=today;d>=first&&days.length<800;d=addDay(d,-1))days.push(d);
   const act=ks.filter(d=>d<=today),sum=k=>act.reduce((a,d)=>a+(D[d][k]||0),0),tq=sum("nq"),tn=sum("n"),tp=sum("np"),ts=sum("ns");
   const tot=e=>(e.nq||0)+(e.np||0)+(e.ns||0),best=act.reduce((b,d)=>!b||tot(D[d])>tot(D[b])?d:b,null),mx=Math.max(1,...act.map(d=>tot(D[d])));
-  let h=`<h1 class="h2">ประวัติรายวัน · ทำไปกี่ข้อ</h1><p class="sub">วอร์ด ${esc(w.name)} · วันนับตั้งแต่ 07:30 ถึง 07:29 ของวันถัดไป (เวลาในเครื่อง เหมือน Morning round) · นับทุก round ทั้ง Phase 1 และ 2 · ข้อเดียวกันทำซ้ำในวันเดียวกันนับ 1 ข้อ${T.includes("MEQ")&&!dlSA()?" · MEQ นับเป็น Part ที่ส่ง":""}${T.includes("OSCE")?" · OSCE นับเป็นสถานี":""}</p>`;
+  let h=`<h1 class="h2">ประวัติรายวัน · ทำไปกี่ข้อ</h1><p class="sub">วอร์ด ${esc(w.name)} · วันนับตั้งแต่ 07:30 ถึง 07:29 ของวันถัดไป (เวลาในเครื่อง เหมือน Morning round) · นับรวม Phase 1 และ 2 · ข้อเดียวกันทำซ้ำใน round เดิมวันเดียวกันนับ 1 · เจอต่าง round นับเพิ่ม round ละ 1 · ไม่นับ Advisor round (อ่านอย่างเดียว)${T.includes("MEQ")&&!dlSA()?" · MEQ นับเป็น Part ที่ส่ง":""}${T.includes("OSCE")?" · OSCE นับเป็นสถานี":""}</p>`;
   h+=`<div class="card mhsum"><div><b>${act.length}</b><span>วันที่ทำ</span></div>${T.includes("MCQ")?`<div><b>${tq}</b><span>MCQ รวม (ข้อ)</span></div><div><b>${act.length?Math.round(tq/act.length):0}</b><span>MCQ เฉลี่ย/วันที่ทำ</span></div>`:""}${T.includes("MEQ")?`<div><b>${tp}</b><span>MEQ รวม (${dlSA()?"ข้อ":"Part"})</span></div>`:""}${T.includes("OSCE")?`<div><b>${ts}</b><span>OSCE รวม (สถานี)</span></div>`:""}<div><b>${best?dayTH(best).replace(/^\S+ /,""):"–"}</b><span>วันที่ทำมากที่สุด</span></div></div>`;
-  if(T.includes("MCQ")&&tn>tq)h+=`<p class="hint" style="margin:4px 2px 10px">MCQ ตอบทั้งหมด ${tn} ครั้ง (รวมข้อที่ทำซ้ำในวันเดียวกัน)</p>`;
+  if(T.includes("MCQ")&&tn>tq)h+=`<p class="hint" style="margin:4px 2px 10px">MCQ ตอบทั้งหมด ${tn} ครั้ง (รวมข้อที่ทำซ้ำใน round เดิมวันเดียวกัน)</p>`;
   if(T.includes("MEQ")||T.includes("OSCE"))h+=`<p class="hint" style="margin:4px 2px 10px">MEQ / OSCE ก่อน 16 ธ.ค. 69 07:30 นับจากเวลาที่ส่งครบทั้งเคส/สถานี (เว็บเพิ่งเริ่มจดเวลาส่งราย Part วันนี้)</p>`;
   const byM={};days.forEach(d=>{(byM[d.slice(0,7)]=byM[d.slice(0,7)]||[]).push(d);});
   h+=`<div class="mhlist">`;
@@ -3803,8 +3807,8 @@ function rDHist(){const W=W_(),w=W.cfg,T=dlTypes(w),D=dayAct(),today=mDay(),ks=O
     L.forEach(d=>{const e=D[d],n=e?tot(e):0,lab=`<span class="mhd${d===today?" now":""}">${dayTH(d)}${d===today?" (วันนี้)":""}</span>`;
       if(!n){h+=`<div class="mhrow dlrow">${lab}<span class="mhs ${d===today?"fut":"miss"}">${d===today?"ยังไม่ได้ทำ":"ไม่ได้ทำ"}</span></div>`;return;}
       const bar=`<span class="dlbar"><i style="width:${Math.max(4,Math.round(n/mx*100))}%"></i></span>`;
-      const src={},rt={ok:0,n:0};Object.values(e.mcq).forEach(r=>{src[r.src]=(src[r.src]||0)+1;const q=qAny(r.u);if(q&&typeof q.ans==="number"&&r.a!=null&&r.a>=0){rt.n++;if(r.a===q.ans)rt.ok++;}});
-      const det=[];if(e.nq){det.push(`<div><b>MCQ ${e.nq} ข้อ</b>${e.n>e.nq?` <span class="hint">(ตอบ ${e.n} ครั้ง)</span>`:""}${rt.n?` · คำตอบแรกของวันถูก ${rt.ok}/${rt.n} (${Math.round(rt.ok/rt.n*100)}%)`:""}</div><div class="hint">${Object.keys(DL_SRC).filter(k=>src[k]).map(k=>`${DL_SRC[k]} ${src[k]}`).join(" · ")}</div>`);}
+      const src={},rds={},rt={ok:0,n:0};Object.values(e.mcq).forEach(r=>{src[r.src]=(src[r.src]||0)+1;rds[r.rk]=(rds[r.rk]||0)+1;const q=qAny(r.u);if(q&&typeof q.ans==="number"&&r.a!=null&&r.a>=0){rt.n++;if(r.a===q.ans)rt.ok++;}});
+      const det=[];if(e.nq){det.push(`<div><b>MCQ ${e.nq} ข้อ</b>${e.n>e.nq?` <span class="hint">(ตอบ ${e.n} ครั้ง)</span>`:""}${rt.n?` · คำตอบแรกถูก ${rt.ok}/${rt.n} (${Math.round(rt.ok/rt.n*100)}%)`:""}</div><div class="hint">${Object.keys(DL_SRC).filter(k=>src[k]).map(k=>`${DL_SRC[k]} ${src[k]}`).join(" · ")}</div>${Object.keys(rds).some(k=>k)?`<div class="hint">แยกตาม round: ${RKO.concat("").filter(k=>rds[k]).map(k=>`${k?RKL[k]:"ไม่ระบุ round"} ${rds[k]}`).join(" · ")}</div>`:""}`);}
       if(e.np&&T.includes("MEQ"))det.push(`<div><b>MEQ ${dlSA()?`${e.nc} ข้อ</b>`:`${e.np} Part</b> จาก ${e.nc} เคส`}</div>`);if(e.ns&&T.includes("OSCE"))det.push(`<div><b>OSCE ${e.ns} สถานี</b></div>`);
       h+=`<details class="mhrow dlrow"${d===today?" open":""}><summary>${lab}<span class="dlv">${dlParts(e,T,1).join(" · ")}</span>${bar}</summary><div class="dldet">${det.join("")}</div></details>`;});
     h+=`</div></details>`;});
