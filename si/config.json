@@ -36,7 +36,7 @@
     "SIM128K": "Key_128_All_Ro_MCQ_Med_SI_SIMD415_Summative128_Key.pdf",
     "SIM129": "Key_129_Many_Ro_MCQ_OSCE_Med_SI_SIMD415_SI129_MCQ_SEQ_Key.pdf",
     "SIM127K": "Key_127_MCQ_SIMD415_Summative127_Key.pdf",
-    "SIM134": "MD441_M18_Summative_Summative134Pdf.pdf", "GYN130": "OG441_M22_รวมข้อสอบเก่าแยกบท_รวมSummative130.pdf"
+    "SIM134": "MD441_M18_Summative_Summative134Pdf.pdf", "GYN130": "OG441_M22_รวมข้อสอบเก่าแยกบท_รวมSummative130.pdf", "GYN128": "OG441_M20_รวมข้อสอบเก่าแยกบท_รวมSummative128.pdf", "GYN129": "OG441_M21_รวมข้อสอบเก่าแยกบท_รวมSummative129.pdf", "GYN131": "OG441_M23_รวมข้อสอบเก่าแยกบท_รวมSummative131.pdf", "GYN132": "OG441_M24_รวมข้อสอบเก่าแยกบท_รวมSummative132.pdf", "GYN133": "OG441_M25_รวมข้อสอบเก่าแยกบท_รวมSummative133.pdf", "GYN133R": "OG441_M01_Summative_รวมSummative133.pdf (แยก rotate) + Key 401–404, 406–408"
   },
   "siteUrl": "https://bankypp.github.io/ac-mdcu/si/",
   "siteName": "คลังข้อสอบเก่า",
@@ -183,7 +183,8 @@
           "Reproductive & family planning"
         ]
       ],
-      "mornMEQ": true
+      "meqStyles": [["case", "Case (MEQ)"], ["seq", "Long answer (SEQ)"], ["form", "Short answer (Formative)"]],
+ "mornMEQ": true
     },
     {
       "id": "psychi",

@@ -1,0 +1,143 @@
+import sys;sys.path.insert(0,'parts/sigyne/y5');from mk import *
+F('SI133|Ro407|2',
+interp='หญิง 47 ปี ใส่ <b>copper IUD</b> อยู่แล้วตั้งครรภ์ มดลูกโตขนาด 8 สัปดาห์ <b>ยังเห็นสาย IUD</b> และต้องการตั้งครรภ์ต่อ — ถามว่าต้องทำอะไร<b>เป็นอย่างแรก</b> ก่อนจัดการกับห่วง',
+why='Copper IUD กันการฝังตัวในโพรงมดลูกได้ดีกว่ากันนอกมดลูก เมื่อคุมพลาดจนตั้งครรภ์ <b>สัดส่วนที่เป็น ectopic จึงสูงขึ้น</b> แม้ความเสี่ยงรวมต่ำกว่าคนไม่คุมกำเนิด มดลูกโต 8 สัปดาห์จากการคลำยังยืนยันตำแหน่งไม่ได้ ขั้นแรกจึงเป็น <b>TVS หาตำแหน่งครรภ์</b> ดูว่ามีหัวใจทารกและห่วงอยู่ตรงไหน เมื่อยืนยันว่าอยู่ในโพรงมดลูกแล้ว ค่อย<b>ถอดห่วงโดยดึงสายเบา ๆ</b> เพื่อลดการแท้ง ติดเชื้อ และคลอดก่อนกำหนด แล้วส่ง ANC',
+tail='ไฟล์เฉลย TVS ตรงกับรุ่นพี่ที่ตีกรอบแดงข้อ 1 และเขียนว่า <b>"ยังไม่รู้ว่าท้องดี/ไม่ดี"</b>',
+wrong=dict(
+B='การให้ antibiotic ป้องกัน 2 สัปดาห์<b>ไม่ลดการแท้งหรือติดเชื้อ</b>จากห่วงที่ค้างอยู่ และยังไม่รู้ตำแหน่งครรภ์ — จะถูกถ้าเป็นหญิงไม่ตั้งครรภ์ ใส่ IUD แล้วเป็น <b>PID ไม่รุนแรง</b> ซึ่งรักษา 14 วันโดยคงห่วงไว้ได้',
+C='คงห่วงไว้ทั้งที่ยังเห็นสายทำให้เสี่ยง<b>แท้ง septic abortion และคลอดก่อนกำหนด</b>มากกว่าการถอด — จะถูกถ้าเป็นหญิงที่ TVS ยืนยันครรภ์ในโพรงมดลูกแล้ว แต่<b>ไม่เห็นสาย</b>และห่วงอยู่ลึกจนถอดเสี่ยงต่อถุงครรภ์',
+D='เป็นขั้นที่ถูกต้องแต่เป็น<b>ลำดับที่สอง</b> ถ้าถอดแล้วส่ง ANC เลยอาจพลาด ectopic ที่กำลังโต — จะถูกถ้าเป็นหญิงใส่ IUD เห็นสาย ที่ <b>TVS พบครรภ์ในโพรงมดลูก</b>มีหัวใจเต้น และต้องการตั้งครรภ์ต่อ',
+E='IUD ที่ค้างอยู่<b>ไม่ใช่ข้อบ่งชี้ให้ยุติการตั้งครรภ์</b> copper IUD ไม่สัมพันธ์กับความพิการแต่กำเนิด และเธอต้องการมีลูก — จะถูกถ้าเป็นหญิงครรภ์ 8 สัปดาห์ในโพรงมดลูกที่<b>ขอยุติการตั้งครรภ์</b>หลังได้รับคำปรึกษาแล้ว'),
+trap='เห็นสายแล้วรีบตอบ <b>"ถอดห่วงส่ง ANC"</b> เพราะจำได้ว่าเห็นสายต้องถอด — คำว่า <b>"first"</b> ถามลำดับ ให้หา <b>ตำแหน่งครรภ์ก่อน</b> เสมอ แล้วจึงถอดห่วง มดลูกโตไม่ได้ตัด ectopic ออก',
+summary=['ตั้งครรภ์ทั้งที่มี IUD: ขั้นแรกคือ <b>TVS แยก ectopic</b> แล้วจึงตัดสินใจเรื่องห่วง',
+'IUD <b>ลดความเสี่ยง ectopic โดยรวม</b> แต่ถ้าตั้งครรภ์ขึ้นมา สัดส่วนที่เป็น ectopic จะสูงกว่าคนทั่วไป',
+'ครรภ์ในโพรงมดลูก + <b>เห็นสายหรือดึงได้ง่าย</b> → ถอดโดยเร็วที่สุด ไม่ว่าจะตั้งครรภ์ต่อหรือไม่',
+'ถอดแล้วความเสี่ยงแท้งลดลงแต่<b>ไม่กลับเป็นศูนย์</b> ต้องบอกผู้ป่วยก่อนดึง',
+'<b>ไม่เห็นสาย</b> → TVS หาห่วง ถ้าอยู่ในโพรงมดลูกมักคงไว้ ถ้าไม่พบให้คิดถึงหลุดหรือทะลุ แล้ว X-ray หลังคลอด',
+'ไข้ ปวดท้อง ตกขาวเป็นหนองขณะตั้งครรภ์และมีห่วง = สงสัย <b>septic abortion</b> → antibiotic ทางหลอดเลือดและเอาสิ่งตกค้างออก',
+'อายุ 47 ปีตั้งครรภ์เอง เสี่ยง<b>แท้งและ aneuploidy สูง</b> ต้องให้คำปรึกษาเพิ่ม'],
+opinion='เห็นด้วยกับคำตอบ A <b>ความมั่นใจสูง</b> — ตรงคีย์รุ่นพี่ และเอกสารที่แปะไว้เขียนว่าขั้นสำคัญคือ diagnose/exclude ectopic แล้วจึงถอดห่วง เข้ากับ <b>US SPR 2024</b> ที่ให้ประเมิน ectopic ก่อนแล้วถอดเมื่อเห็นสาย',
+mnemonic='<b>"ห่วงท้อง: หาที่อยู่ก่อน แล้วค่อยดึงสาย"</b>',
+guide='US Selected Practice Recommendations for Contraceptive Use 2024 (CDC) — IUD users found to be pregnant; ACOG Practice Bulletin 193 (2018); Williams Gynecology 4th ed. (2020) — Contraceptive counseling',
+variants=['หญิง 30 ปี ใส่ IUD ตั้งครรภ์ 7 สัปดาห์ในโพรงมดลูก เห็นสาย อยากมีลูก → <b>ถอดห่วงแล้วฝากครรภ์</b>',
+'หญิงใส่ IUD ขาดประจำเดือน ปวดท้องน้อยขวา ความดัน 80/50 UPT บวก → <b>ผ่าตัดฉุกเฉิน</b>',
+'หญิงใส่ IUD ครรภ์ 12 สัปดาห์ ไข้สูง มดลูกกดเจ็บ หนองที่ปากมดลูก → <b>IV antibiotic และ uterine evacuation</b>',
+'หญิงไม่ตั้งครรภ์ หาสาย IUD ไม่เจอ TVS ไม่พบห่วงในมดลูก → <b>X-ray ท้องและเชิงกราน</b>'])
+R('SI133|Ro407|2',rec='ตัวพิมพ์: ญ 47 ปี multiparous ตอนนี้ใส่ copper IUD อยู่ มาตรวจ pelvic examination เจอ enlarged uterus size 8 week pregnancy ผู้ป่วยบอกว่าอยาก continue pregnancy ส่องดูสายก็ยังเจอสาย IUD เราทำอะไรต่อดีอย่างแรก · ช้อย: 1. TVS เพื่อ exclude ectopic pregnancy 2. ใส่ IUD ไว้ แล้วให้ ATB 2 week 3. ใส่ IUD ไว้ แล้ว.... 4. ถอด IUD ออก ส่งต่อไป ANC 5. ถอด IUD ออก adviceให้ abortion',
+key_='โจทย์และช้อยเหมือนไฟล์โจทย์ · ตีกรอบสีแดงรอบข้อ 1 TVS เพื่อ exclude ectopic pregnancy · ลายมือ (เขียว): ตีกรอบ copper IUD โยงว่า "เป็น Risk factor ของ Ectopic preg" และขีดเส้นใต้ enlarged uterus size 8 week pregnancy โยงว่า "ยังไม่รู้ว่าท้องดี/ไม่ดี" · ข้อความที่แปะ หัวข้อ Pregnancy diagnosed: The important steps are to diagnose/exclude ectopic pregnancy, determine whether the IUD has been expelled or has perforated and to remove the IUD if it is safe to do so. (see below).')
+T('SI133|Ro407|2',['Early pregnancy','Contraception'])
+
+F('SI133|Ro407|16',
+interp='Combined intrauterine and ectopic pregnancy คือ <b>heterotopic pregnancy</b> มีครรภ์ในโพรงมดลูกพร้อมกับครรภ์นอกมดลูก — ถามปัจจัยที่<b>เพิ่มโอกาสเกิดสองครรภ์พร้อมกัน</b> ไม่ใช่ปัจจัยเสี่ยงของ ectopic เดี่ยว',
+why='Heterotopic ต้องมีไข่หรือตัวอ่อน<b>มากกว่าหนึ่ง</b>แล้วไปฝังตัวคนละที่ ตามธรรมชาติพบเพียงราว <b>1 ใน 30,000</b> แต่ในครรภ์จาก ART พบได้ถึงราว <b>1 ใน 100</b> เพราะ ovulation induction ทำให้ไข่ตกหลายใบ การย้ายตัวอ่อนหลายตัวเพิ่มโอกาสหลุดไปท่อนำไข่ และผู้มีบุตรยากมักมี<b>ท่อนำไข่ผิดปกติ</b>อยู่เดิม จึงห้ามวางใจว่าเห็นครรภ์ในมดลูกแล้วไม่มี ectopic ในกลุ่มนี้',
+tail='ไฟล์เฉลย ART/ovulation induction ตรงกับรุ่นพี่ที่วงข้อ 1 <b>"Hx of assist reproductive technology"</b>',
+wrong=dict(
+A='COC <b>ยับยั้งการตกไข่</b> จึงลดการตั้งครรภ์ทุกแบบรวมทั้ง ectopic และทำให้มีไข่หลายใบไม่ได้ — ไม่มีสถานการณ์ใดที่ COC เพิ่ม heterotopic เพราะ<b>กลไกตรงข้าม</b>กับการมีไข่หรือตัวอ่อนหลายใบ',
+B='เคยตั้งครรภ์แฝดในอดีต<b>ไม่ได้บอกว่าครรภ์นี้มีไข่หลายใบ</b> และไม่ใช่ปัจจัยเสี่ยงมาตรฐานของ heterotopic — จะถูกถ้าเป็นหญิงที่ครรภ์ปัจจุบันเป็น<b>แฝดจากการกระตุ้นไข่</b> ซึ่งต้นเหตุจริงคือการรักษามีบุตรยาก',
+D='แผลผ่าคลอดเสี่ยงต่อ <b>cesarean scar pregnancy</b> และ placenta accreta ซึ่งเป็นครรภ์เดียวฝังผิดที่ — จะถูกถ้าเป็นหญิงเคยผ่าคลอด 2 ครั้ง ครรภ์ 6 สัปดาห์ ถุงครรภ์ฝังที่<b>รอยแผลเดิมด้านหน้า</b> และถามปัจจัยเสี่ยง',
+E='IUD เพิ่ม<b>สัดส่วนของ ectopic เดี่ยว</b>เมื่อคุมพลาด แต่ไม่ทำให้มีสองครรภ์พร้อมกัน — จะถูกถ้าเป็นหญิงใส่ IUD ที่ UPT บวก โพรงมดลูกว่าง มีก้อนที่ปีกมดลูก และถามปัจจัยที่ทำให้<b>สงสัย ectopic</b>'),
+trap='อ่านแค่คำว่า ectopic แล้วเลือก <b>IUD</b> ซึ่งเป็นปัจจัยที่ท่องมา — จับคำว่า <b>"combined"</b> ให้ได้ก่อน สองครรภ์ต้องมาจาก<b>หลายไข่หรือหลายตัวอ่อน</b> จึงเหลือ ART/กระตุ้นไข่เท่านั้น',
+summary=['Heterotopic = <b>ครรภ์ในมดลูก + ectopic พร้อมกัน</b> ธรรมชาติราว 1/30,000 แต่หลัง ART ราว 1/100',
+'ปัจจัยหลัก: <b>ovulation induction, IVF ย้ายตัวอ่อนหลายตัว</b> และท่อนำไข่เสียหายเดิม',
+'หลัง ART ที่ปวดท้องหรือมี free fluid แม้<b>เห็นครรภ์ในมดลูกแล้ว ต้องดู adnexa</b> ทุกราย',
+'<b>β-hCG ช่วยน้อย</b> เพราะครรภ์ในมดลูกทำให้ค่าขึ้นปกติ การวินิจฉัยจึงอาศัย TVS หรือ laparoscopy',
+'รักษาเมื่ออยากเก็บครรภ์ในมดลูก: <b>laparoscopic salpingectomy</b> เป็นหลัก',
+'<b>ห้าม systemic methotrexate</b> และห้ามขูดมดลูกเมื่อครรภ์ในมดลูกยังมีชีวิต',
+'ปัจจัยเสี่ยงของ ectopic เดี่ยว: <b>เคย ectopic, เคยผ่าตัดท่อ, PID</b>, สูบบุหรี่ และตั้งครรภ์ขณะมี IUD'],
+opinion='เห็นด้วยกับคำตอบ C <b>ความมั่นใจสูง</b> — ตรงคีย์รุ่นพี่ที่พิมพ์อธิบายว่าพบมากขึ้นใน ART / ovulation induction / multiple embryo transfer · ช้อยที่จดจริงมี 3 ข้อ (ART, multiparous, endometrial อะไรซักอย่าง) <b>ที่เหลือไฟล์เติมเอง</b>',
+mnemonic='<b>"Hetero = หลายไข่ หลายตัวอ่อน → ART"</b>',
+guide='ACOG Practice Bulletin 193 (2018) — Tubal ectopic pregnancy; Berek & Novak\'s Gynecology 17th ed. (2025) — Ectopic pregnancy; Williams Gynecology 4th ed. (2020)',
+variants=['หญิงหลัง IVF 7 สัปดาห์ เห็นถุงครรภ์ในมดลูก แต่ปวดท้องและมีเลือดในช่องท้อง → <b>heterotopic pregnancy</b>',
+'Heterotopic ท่อนำไข่ยังไม่แตก ครรภ์ในมดลูกมีหัวใจเต้น อยากมีลูก → <b>laparoscopic salpingectomy</b>',
+'ผู้มีบุตรยากที่ต้องลดความเสี่ยง heterotopic จากการทำ IVF → <b>single embryo transfer</b>',
+'หญิงเคยเป็น chlamydia PID ครรภ์ 6 สัปดาห์ โพรงมดลูกว่าง ก้อนข้างรังไข่ → <b>tubal ectopic pregnancy</b>'])
+S('SI132|Ro401|8','SI133|Ro407|16',tail='ไฟล์เฉลย C แต่บันทึกว่ารุ่นพี่ติ๊ก <b>use IUD</b> พร้อมเขียน "ไม่เข้าใจโจทย์"',
+opinion='เห็นด้วยกับคำตอบ C <b>ความมั่นใจสูง</b> — คีย์รุ่นพี่ติ๊ก use IUD (ช้อย E) ซึ่งเป็นปัจจัยของ ectopic เดี่ยว ไฟล์จึงแก้เป็น C ตาม SI126 และ SI133 rotate 407 ก็วง ART · จำได้จริงแค่ <b>IUD กับ multiple pregnancy</b> ช้อยอื่นเติมใหม่')
+R('SI133|Ro407|16',rec='ตัวพิมพ์: อะไรเป็น risk ของ combined intrauterine and ectopic pregnancy · ช้อย: 1. Hx of assist reproductive technology 2. Multiparous 3. Endometrial อะไรซักอย่าง',
+key_='โจทย์และช้อยเหมือนไฟล์โจทย์ · วงกลมสีแดงที่ข้อ 1 Hx of assist reproductive technology · ข้อความพิมพ์ใต้ตาราง: Heterotopic pregnancy (combined intrauterine + ectopic) พบความถี่สูงขึ้นมากในการทำ ART / ovulation induction / multiple embryo transfer และในผู้ที่ใช้ยา stimulation')
+for k in('SI133|Ro407|16','SI132|Ro401|8'): T(k,['Early pregnancy','Infertility'])
+
+F('SI133|Ro407|33',
+interp='หญิง 30 กว่าปี เลือดออกผิดปกติ <b>β-hCG 850 mIU/mL</b> และ ultrasound ไม่พบก้อน = ตั้งครรภ์แต่ยังไม่เห็นตำแหน่ง (<b>pregnancy of unknown location</b>) — ถามขั้นต่อไปเมื่อยังวินิจฉัยไม่ได้',
+why='hCG 850 ยังต่ำกว่า <b>discriminatory zone (ราว 3,500 mIU/mL)</b> ครรภ์ปกติก็ยังมองไม่เห็นใน TVS ได้ ผลจึงเป็นได้ทั้งครรภ์อ่อนมาก ครรภ์กำลังแท้ง หรือ ectopic ถ้าอาการคงที่ให้<b>วัด β-hCG ซ้ำใน 48 ชั่วโมง</b> ACOG ใช้อัตราเพิ่มขั้นต่ำของครรภ์ที่ยังอยู่ได้ที่ <b>49%</b> เมื่อค่าเริ่ม &lt;1,500 ถ้าขึ้นดีให้ TVS ซ้ำเมื่อเกินเกณฑ์ ถ้าขึ้นช้าหรือลดช้าให้สงสัยครรภ์ผิดปกติ ถ้าลดเร็วมักเป็นครรภ์ที่กำลังแท้ง',
+tail='ไฟล์เฉลย E ตรงกับรุ่นพี่ที่ระบายแดง <b>"Follow HCG 48 hours"</b> และวงกล่อง hCG 48 hours later ใน flow chart',
+wrong=dict(
+A='ยังไม่เห็นครรภ์ในมดลูกจึง<b>บอกว่าปกติไม่ได้</b> และมีเลือดออกซึ่งเข้ากับ ectopic หรือแท้งด้วย — จะถูกถ้าเป็นหญิง 30 ปี เลือดออกเล็กน้อย ครรภ์ 8 สัปดาห์ที่ TVS เห็น<b>ตัวอ่อนในโพรงมดลูกมีหัวใจเต้น</b>',
+B='Methotrexate ให้เมื่อ<b>ยืนยันว่าเป็น ectopic</b> หรือตัดครรภ์ปกติแล้ว ให้ตอนนี้อาจทำลายครรภ์ในมดลูก — จะถูกถ้าเป็นหญิงอาการคงที่ โพรงมดลูกว่าง <b>ก้อนปีกมดลูก 2.5 cm ไม่มีหัวใจ</b> hCG 4,000 มาตรวจตามนัดได้',
+C='Laparoscopy ในรายที่คงที่และ hCG ต่ำ<b>อาจมองไม่เห็นรอยโรค</b>และเสี่ยงผ่าโดยไม่จำเป็น — จะถูกถ้าเป็นหญิงปวดท้องมาก โพรงมดลูกว่าง เห็น<b>ectopic มีหัวใจเต้น</b>ที่ท่อนำไข่ แต่สัญญาณชีพยังคงที่',
+D='ขูดมดลูกตอนนี้<b>อาจยุติครรภ์ปกติ</b>ที่ยังเล็กเกินกว่าจะเห็น — จะถูกถ้าเป็นหญิงที่ hCG <b>ขึ้นหรือลงช้าผิดปกติ</b> จนรู้แน่ว่าครรภ์ไม่ปกติ โพรงมดลูกว่าง และต้องหา chorionic villi แยกแท้งกับ ectopic'),
+trap='เห็นโพรงมดลูกว่างกับเลือดออกแล้วสรุปว่าเป็น ectopic จึงเลือก <b>methotrexate</b> — ให้เทียบ hCG กับ <b>3,500</b> ก่อน ต่ำกว่าเกณฑ์และคงที่ = ยังไม่รู้ตำแหน่ง ต้อง<b>ดูแนวโน้ม ไม่ใช่รักษา</b>',
+summary=['PUL = <b>UPT บวกแต่ TVS ไม่เห็นครรภ์ทั้งในและนอกมดลูก</b> เป็นสถานะชั่วคราว ไม่ใช่การวินิจฉัยสุดท้าย',
+'คงที่ → <b>β-hCG ซ้ำ 48 ชั่วโมง</b>; ไม่คงที่หรือ peritonism → ผ่าตัดทันทีไม่รอค่า',
+'อัตราเพิ่มขั้นต่ำใน 48 ชั่วโมง (ACOG): <b>49%</b> ถ้า &lt;1,500, 40% ถ้า 1,500–3,000, 33% ถ้า &gt;3,000',
+'Discriminatory zone ใช้ <b>3,500</b> (ศิริราช 3,510) เกินแล้วไม่เห็นถุงครรภ์ = สงสัยครรภ์ผิดปกติ',
+'hCG ขึ้นปกติ<b>ไม่ตัด ectopic</b> ทั้งหมด ต้อง TVS ซ้ำจนเห็นตำแหน่ง',
+'hCG ขึ้นช้าหรือลดช้า → uterine aspiration หา <b>chorionic villi</b> ถ้าไม่พบคิดถึง ectopic',
+'นัดแล้วต้องเตือน <b>ปวดท้องมาก หน้ามืด ปวดไหล่</b> ให้มาทันที เพราะ ectopic แตกได้แม้ hCG ต่ำ'],
+opinion='เห็นด้วยกับคำตอบ E <b>ความมั่นใจสูง</b> — ตรงคีย์รุ่นพี่ และ flow chart ที่แปะซึ่งให้ hCG &lt;3,510 วัดซ้ำ 48 ชั่วโมง เข้ากับ <b>ACOG PB 193 (2018)</b> · ช้อย A ไฟล์เติมเอง ไม่กระทบคำตอบ',
+mnemonic='<b>"ต่ำกว่า 3,500 + ไม่เห็นอะไร + คงที่ = นัด 48 ชั่วโมง"</b>',
+guide='ACOG Practice Bulletin 193 (2018) — Tubal ectopic pregnancy; สไลด์ flow chart hCG 3,510 mIU/mL (แปะในไฟล์ Key 407); Williams Gynecology 4th ed. (2020) — Ectopic pregnancy',
+variants=['PUL hCG 800 → 1,500 ใน 48 ชั่วโมง ไม่ปวด อาการคงที่ → <b>นัด TVS ซ้ำเมื่อ hCG เกินเกณฑ์</b>',
+'PUL hCG 900 → 300 ใน 48 ชั่วโมง เลือดหยุดแล้ว ไม่ปวดท้อง → <b>ติดตาม hCG จนเป็นลบ</b>',
+'hCG 5,200 โพรงมดลูกว่าง ก้อน 4 cm มีหัวใจเต้น → <b>laparoscopy</b>',
+'UPT บวก ท้องแข็งเกร็ง BP 80/40 เลือดเต็มช่องท้อง → <b>resuscitation พร้อมผ่าตัดฉุกเฉิน</b>'])
+R('SI133|Ro407|33',rec='ตัวพิมพ์: ผญ 30 กว่าๆ Abnormal uterine bleeding. HCG850 ultrasound found no mass. What is management · ช้อย: 1.Laparoscopy 2. Methotrexate 3. Follow HCG 48 hours 4. Dilatation and curettage',
+key_='โจทย์และช้อยเหมือนไฟล์โจทย์ · ข้อ 3 Follow HCG 48 hours พิมพ์สีแดง (คำตอบ) · สไลด์ที่แปะ "สรุป Flow chart": hCG &lt; 3510 mIU/mL → hCG 48 hours later (วงสีเขียว) → Normal rising → hCG &gt; 3510 mIU/mL → Transvaginal ultrasound พบ Normal pregnancy / Slow rising/decline → Anormal pregnancy → Abortion หรือ Ectopic pregnancy → Refer OB-GYN')
+T('SI133|Ro407|33',['Early pregnancy'])
+
+F('SI133|Ro408|18',
+interp='<b>Threatened abortion</b> = เลือดออกก่อน 20 สัปดาห์ แต่<b>ปากมดลูกยังปิดและทารกยังมีชีวิต</b>ในโพรงมดลูก — ถามการดูแลที่เหมาะที่สุด โดยแยกสิ่งที่มีหลักฐานออกจากสิ่งที่ทำตามกันมา',
+why='เมื่อ TVS เห็นหัวใจทารกและปากมดลูกปิด ครรภ์ส่วนใหญ่<b>ไปต่อได้เกิน 90%</b> และการแท้งที่เกิดมักมาจากโครโมโซมผิดปกติซึ่งยาหรือการนอนพักแก้ไม่ได้ จึงดูแลแบบ <b>expectant</b> คือ อธิบายให้มั่นใจ นัด ultrasound ซ้ำ และบอกอาการที่ต้องกลับมา <b>Bed rest ไม่ลดการแท้ง</b> ส่วน progestogen อาจช่วยเฉพาะรายที่<b>เคยแท้งมาก่อน</b>',
+tail='ไฟล์เฉลย A แต่รุ่นพี่ระบายแดงข้อ 3 <b>"Admit+bed restแรกสุดหลังจากนั้นค่อยให้Progestrin"</b> ตามสไลด์ที่แปะว่า Analgesics, bed rest, progesterone',
+wrong=dict(
+B='Progestin ช่วยคงเยื่อบุมดลูก แต่ในรายทั่วไป<b>ไม่เพิ่มอัตราเกิดมีชีพชัดเจน</b> จึงไม่ให้ทุกคน — จะถูกถ้าเป็นหญิงครรภ์ 7 สัปดาห์มีหัวใจเต้น เลือดออก และ<b>เคยแท้งมาแล้ว 3 ครั้ง</b> ซึ่ง NICE ให้ vaginal progesterone',
+C='เมื่อเห็นหัวใจทารกแล้ว <b>β-hCG ไม่บอกอะไรเพิ่ม</b> ใช้ ultrasound ติดตามดีกว่า — จะถูกถ้าเป็นหญิงขาดประจำเดือน 5 สัปดาห์ เลือดออก คงที่ และ TVS <b>ยังไม่เห็นถุงครรภ์</b> ทั้งในและนอกมดลูก',
+D='Bed rest เป็นคำแนะนำดั้งเดิม แต่<b>ไม่ลดการแท้ง</b> และเพิ่มความเครียดกับเสี่ยงลิ่มเลือด — จะถูกถ้าเป็นหญิงครรภ์ 9 สัปดาห์ที่<b>เลือดออกมากจนซีดหรือหน้ามืด</b> ต้องรับไว้ให้สารน้ำ ตรวจ Hct และเฝ้าดู',
+E='ทารกยังมีชีวิตและแม่คงที่ จึง<b>ไม่มีเหตุให้ยุติการตั้งครรภ์</b> — จะถูกถ้าเป็นหญิงครรภ์ 10 สัปดาห์ ปากมดลูกเปิด <b>เลือดออกมากจนความดันต่ำ</b> ซึ่งต้อง resuscitate แล้วทำ uterine evacuation ทันที'),
+trap='ท่องคู่ <b>"threatened = bed rest + progesterone"</b> จากสไลด์แล้วเลือกรับไว้นอนพัก — ให้ถามสองข้อ <b>เลือดออกหนักไหม</b> และ<b>ทารกยังมีชีวิตไหม</b> ถ้าคงที่และมีหัวใจเต้น ดูแลแบบผู้ป่วยนอกได้',
+summary=['Threatened abortion: เลือดออก &lt;20 สัปดาห์ + <b>os ปิด + ทารกมีชีวิต</b> → expectant และนัด ultrasound',
+'<b>Inevitable</b> = os เปิดหรือน้ำเดิน; <b>incomplete</b> = ออกบางส่วน; <b>complete</b> = ออกหมด os ปิด; <b>missed</b> = ไม่มีชีวิตแต่ os ปิด',
+'เกณฑ์ครรภ์ไม่ไปต่อ (TVS): <b>CRL ≥7 mm ไม่มีหัวใจ</b> หรือ <b>MSD ≥25 mm ไม่มีตัวอ่อน</b>',
+'<b>Bed rest, sedative และ hCG ซ้ำ</b> ไม่ช่วยเมื่อเห็นหัวใจทารกแล้ว',
+'NICE NG126: vaginal progesterone 400 mg วันละ 2 ครั้ง เมื่อ<b>เลือดออก + เคยแท้ง</b> จนถึง 16 สัปดาห์',
+'ทุกรายต้องตรวจ <b>speculum หาเลือดจากปากมดลูกหรือช่องคลอด</b> และดูหมู่เลือด Rh',
+'กลับมาทันทีเมื่อ<b>เลือดชุ่มผ้าอนามัย 2 แผ่นต่อชั่วโมง 2 ชั่วโมงติดกัน</b> ปวดมาก มีไข้ หรือหน้ามืด'],
+opinion='เห็นด้วยกับคำตอบ A ตามหลักฐาน <b>ความมั่นใจปานกลาง</b> — แต่คีย์รุ่นพี่คือ Admit+bed rest (ช้อย D) ตรงสไลด์สอน และ A เป็นช้อยที่ไฟล์เติมเอง ข้อสอบจริงที่มีแค่ 4 ช้อยเดิมจึงน่าจะต้องตอบ <b>bed rest</b> แม้ ACOG PB 200 ไม่แนะนำ',
+mnemonic='<b>"Threatened: ปิด + มีหัวใจ = รอดู ไม่ใช่นอนนิ่ง"</b>',
+guide='ACOG Practice Bulletin 200 (2018) — Early pregnancy loss; NICE NG126 — Ectopic pregnancy and miscarriage; Williams Gynecology 4th ed. (2020) — First-trimester abortion',
+variants=['ครรภ์ 9 สัปดาห์ เลือดออก ปวดบีบ ปากมดลูกเปิด 2 cm ถุงครรภ์ยังอยู่ → <b>inevitable abortion</b>',
+'ครรภ์ 10 สัปดาห์ os ปิด CRL 9 mm ไม่มีหัวใจ → <b>missed abortion</b>',
+'ครรภ์ 8 สัปดาห์ เลือดออก มีชิ้นเนื้อค้างที่ os ความดัน 80/50 → <b>เอาชิ้นเนื้อออกและ evacuation</b>',
+'ครรภ์ 7 สัปดาห์ หัวใจเต้น เลือดออก เคยแท้ง 2 ครั้ง → <b>vaginal progesterone</b>'])
+R('SI133|Ro408|18',rec='ตัวพิมพ์: เป็น threatened abortion ให้ทำอะไรดี · ช้อย: 1. progrestin 2. Induce abort เพราะไม่ให้แม่ขิต 3. Admit+bed rest 4. วัด betaHCG',
+key_='โจทย์และช้อยเหมือนไฟล์โจทย์ มีข้อความสีแดงเติม: ข้อ 1 progrestin "เสริมให้รกหนาตัว เด็กฝั่งตัวต่อ" · ข้อ 2 Induce abort เพราะไม่ให้แม่ขิต "กรณี heavybleed" · ข้อ 3 พิมพ์แดงทั้งข้อ (คำตอบ) "Admit+bed restแรกสุดหลังจากนั้นค่อยให้Progestrin" · ข้อ 4 วัด betaHCG · สไลด์ที่แปะ Threatened Abortion — Treatment: Symptomatic and supportive treatment: / Analgesics, bed rest, progesterone / Should not use sedatives / Vaginal infections, if present, should be treated. / Heavy bleeding (anemia/hypovolemia): uterine evacuation · ลายมือบนสไลด์: ขีดเส้นใต้หลายคำ ติ๊กที่ anemia/hypovolemia และมีข้อความใต้ uterine evacuation [อ่านไม่ออก]')
+T('SI133|Ro408|18',['Early pregnancy'])
+
+F('SI133|Ro408|20',
+interp='วินิจฉัย <b>ectopic pregnancy</b> แล้ว hCG 2,500 mIU/mL <b>ไม่มีหัวใจทารก ก้อน 3 cm</b> และไม่ได้ระบุอาการแตกหรือช็อก — ถามวิธีรักษา ต้องเทียบเกณฑ์ใช้ยากับข้อบ่งชี้ผ่าตัด',
+why='Methotrexate ยับยั้ง dihydrofolate reductase ทำให้ trophoblast หยุดแบ่งตัว ได้ผลดีเมื่อ<b>คงที่ ก้อนยังไม่แตก hCG ≤5,000 ก้อนเล็ก (&lt;3.5–4 cm) ไม่มีหัวใจ</b> และมาติดตามได้ ข้อมูลที่ให้เข้าเกณฑ์สากลครบ แต่ <b>flowchart ศิริราช (ต.ค. 2563)</b> ให้ยาเฉพาะช่วง hCG 3,510–5,000 ส่วน <b>hCG &lt;3,510 ที่มี adnexal mass → laparoscopy</b> (ทางเลือกคือวัดซ้ำ 48 ชั่วโมง)',
+tail='ไฟล์เฉลย E แต่รุ่นพี่ระบายแดง <b>Laparoscopy</b> พร้อมแปะ flowchart นี้',
+wrong=dict(
+A='Laparoscopy ยืนยันโรคและรักษาจบในครั้งเดียว และ<b>ตรง flowchart ศิริราช</b> แต่ตามเกณฑ์สากลรายที่คงที่ยังใช้ยาได้ — จะถูกถ้าเป็นหญิง ectopic ที่<b>มีหัวใจเต้น</b> hCG 7,000 ก้อน 4.5 cm หรือมาตรวจตามนัดไม่ได้',
+B='Expectant ใช้เมื่อ hCG <b>ต่ำและกำลังลดลงเอง</b> ค่า 2,500 โดยไม่รู้แนวโน้มเสี่ยงแตก — จะถูกถ้าเป็นหญิงไม่ปวด <b>hCG 600 → 380 ใน 48 ชั่วโมง</b> ไม่เห็นก้อนและไม่มีน้ำในช่องท้อง',
+C='D&amp;C เอาได้เฉพาะเนื้อในโพรงมดลูก <b>ไม่ถึงครรภ์ที่ท่อนำไข่</b> — จะถูกถ้าเป็นหญิงที่ hCG ลดช้าผิดปกติ โพรงมดลูกมีเนื้อเยื่อ ตรวจแล้วเป็น <b>incomplete abortion</b> และเลือดยังออกไม่หยุด',
+D='การวัดซ้ำ 48 ชั่วโมงใช้<b>เมื่อยังไม่รู้ตำแหน่งครรภ์</b> รายที่วินิจฉัยแล้วรอไปมีแต่เพิ่มโอกาสแตก — จะถูกถ้าเป็นหญิงคงที่ hCG 900 โพรงมดลูกว่าง และ<b>ไม่เห็นก้อนที่ปีกมดลูก</b>'),
+trap='จำเลข <b>&lt;5,000 และ &lt;3.5 cm</b> แล้วตอบยาทันที โดยไม่รู้ว่า flowchart ศิริราชมีขั้นแรกแยกที่ <b>3,510</b> — ให้ดูก่อนว่าสอบตามเกณฑ์ใด และทุกเกณฑ์ตรงกันว่า<b>ไม่คงที่ = ผ่าตัด</b>',
+summary=['MTX ใช้ได้เมื่อ <b>คงที่ ไม่แตก ไม่มีหัวใจ hCG ≤5,000 ก้อนเล็ก</b> และมาติดตามได้',
+'Flowchart ศิริราช: <b>hCG ≥3,510 + ก้อน ≥3.5 cm</b> หรือมีหัวใจเต้น → laparoscopy',
+'Flowchart ศิริราช: hCG 3,510–5,000 + ก้อน &lt;3.5 cm + ไม่มีหัวใจ + <b>compliance ดี → MTX</b>',
+'Flowchart ศิริราช: <b>hCG &lt;3,510 + มีก้อน → laparoscopy</b> หรือเลือกวัดซ้ำ 48 ชั่วโมง; ไม่มีก้อน → วัดซ้ำ',
+'Single dose: <b>50 mg/m² IM วันที่ 1</b> วัด hCG วันที่ 4 และ 7 ต้องลด ≥15%',
+'ห้าม MTX: <b>ช็อก ให้นม ตับไตบกพร่อง เม็ดเลือดต่ำ peptic ulcer</b> และมีครรภ์ในมดลูกร่วม',
+'ผ่าตัด: <b>salpingectomy</b> เมื่อท่ออีกข้างปกติ; salpingostomy เมื่ออีกข้างเสียหายและอยากมีลูก แล้วติดตาม hCG'],
+opinion='<b>ไม่เห็นด้วยกับคำตอบ E สำหรับสอบศิริราช</b> — คีย์รุ่นพี่ตอบ laparoscopy (ช้อย A) ตรง flowchart ศิริราชที่ hCG &lt;3,510 + มีก้อน ไฟล์อ้างว่า E มาจาก guideline ศิริราชจึงไม่ตรงกับภาพ แต่ E ยัง<b>ถูกตาม ACOG PB 193</b>',
+mnemonic='<b>"ศิริราช: 3,510 แยกทาง · 3.5 cm + 5,000 = เพดานยา"</b>',
+guide='Ectopic pregnancy guideline, Gynecology Division, Siriraj Hospital (update 1 ต.ค. 2020 — แปะในไฟล์ Key 408); ACOG Practice Bulletin 193 (2018) — Tubal ectopic pregnancy',
+variants=['Ectopic คงที่ hCG 4,200 ก้อน 2.8 cm ไม่มีหัวใจ มาตามนัดได้ → <b>methotrexate</b> ทั้งศิริราชและ ACOG',
+'หลัง MTX hCG วันที่ 4 = 3,000 วันที่ 7 = 2,900 → <b>ให้ MTX เข็มที่สอง</b>',
+'Ectopic คงที่ กำลังให้นมบุตรและไม่ต้องการหยุดให้นม → <b>laparoscopic salpingectomy</b>',
+'หลัง MTX 5 วัน ปวดท้องมาก หน้ามืด ชีพจร 130 → <b>สงสัยแตก ผ่าตัดฉุกเฉิน</b>'])
+R('SI133|Ro408|20',rec='ตัวพิมพ์: ectopic pregnancy hCG 2500, no FHB ขนาดก้อน 3 cm ทำอะไรดี · ช้อย: 1. F/U 48 hr 2. methotrexate 3. Expectant management 4. Laparoscopy',
+key_='โจทย์และช้อยเหมือนไฟล์โจทย์ · ข้อ 4 Laparoscopy พิมพ์สีแดง (คำตอบ) · ภาพถ่ายเอกสารที่แปะ "Ectopic pregnancy guideline" (Gynecology Division, Siriraj Hospital, Mahidol University · Version update 1 October 2020): Positive pregnancy test with at least 1 of following: Abdominal or pelvic pain, Vaginal bleeding, Tenderness on PV, Adnexal mass → Unstable vital signs/Peritonism → Emergency Explor. lap.; ถ้าไม่มี → Vaginal U/S → Intrauterine pregnancy หรือ No intrauterine pregnancy (ลายมือติ๊กไว้) แยกเป็น: Extrauterine GS with +ve FHB → Laparoscopy (Explor. Lap. if not suitable for Laparoscopy) · [1] HCG ≥3,510 IU/L with adnexal mass ≥3.5 cm → Laparoscopy · [2] HCG ≥3,510 IU/L with adnexal mass &lt;3.5 cm and no FHB → HCG &lt;5,000 IU/L (ลายมือติ๊กไว้) and good compliance: Yes → Methotrexate, No → Laparoscopy · HCG &lt;3,510 IU/L with adnexal mass → Laparoscopy หรือ Optional HCG at 48 hr. · HCG &lt;3,510 No adnexal mass → HCG at 48 hr. · [3] HCG ≥3,510 IU/L with No adnexal mass → HCG at 48 hr. · หลัง 48 hr.: HCG ≥3,510 → IUP (D&amp;C if abnormal) หรือกลับไปข้อ 1/2/3; HCG &lt;3,510 and decline &lt;15% → HCG at 48 hr. ซ้ำ; Decline ≥15% → Non-viable IUP → D&amp;C หรือถ้า HCG &lt;1,000 IU/L, No adnexal mass, No fluid in CDS, Good compliance → Follow HCG level until &lt;20 IU/L → Methotrexate if decline &lt;50% in 7 days')
+T('SI133|Ro408|20',['Early pregnancy'])
+save('A5_1')

@@ -21,7 +21,7 @@ function hsKeys(L){const c={};L.forEach(q=>{const b=q.set+"|"+(q.ro||"")+"|"+q.o
 function hsItems(type){const W=W_();if(!W)return [];
   if(type==="MCQ"){const K=hsKeys([...W.QB].sort((a,b)=>a.rid-b.rid));return W.QB.map(q=>{let t=qTags(q);if(!t.length){const tp=topicOf(W,q);t=tp&&tp!=="Others"?[tp]:[];}return {key:K.get(q),q,s:null,tags:t,rot:hsRot(q),sty:""};});}
   const L=mqL(ward,type),out=[],K=hsKeys(L);
-  L.forEach(q=>q.subs.forEach(s=>{let t=(s.tags||[]).slice();if(!t.length&&q.topic)t=[q.topic];out.push({key:K.get(q)+"#"+(s._i+1),q,s,tags:t,xt:q.xt||null,rot:hsRot(q),sty:mqSa(q)?"sa":"case"});}));
+  L.forEach(q=>q.subs.forEach(s=>{let t=(s.tags||[]).slice();if(!t.length&&q.topic)t=[q.topic];out.push({key:K.get(q)+"#"+(s._i+1),q,s,tags:t,xt:q.xt||null,rot:hsRot(q),sty:mqStyK(q)});}));
   return out;}
 function hsTopicNames(type){const W=W_();if(type==="MCQ")return null;const T=((type==="OSCE"?W.cfg.osceTopics:W.cfg.meqTopics)||[]).map(t=>Array.isArray(t)?t:[t.id,t.name]);return T;}
 function hsStatus(type,it){const P=P_(),p=ph();
@@ -122,7 +122,7 @@ function rHySum(type){HS_CUR=type;HS_RET=null;
   const AL0=hsItems(type);
   P.hyOpen=P.hyOpen||{};const OPEN=P.hyOpen[type]=P.hyOpen[type]||{};
   const VW=((W.SUMM||{})[type]||[]).some(x=>x.vw),vw=VW?(OPEN._vw==="m"?"m":"x"):"",ALL=vw==="x"?AL0.map(o=>Object.assign({},o,{tags:o.xt||o.tags})):AL0;
-  const STY=type==="MEQ"&&ALL.some(o=>o.sty==="sa")&&ALL.some(o=>o.sty==="case"),sty=STY?(OPEN._sty==="sa"?"sa":"case"):"";
+  const HSS=mqStyC()||HS_STY,STY=type==="MEQ"&&HSS.filter(x=>ALL.some(o=>o.sty===x[0])).length>1,sty=STY?(HSS.some(x=>x[0]===OPEN._sty)?OPEN._sty:"case"):"";
   const its=STY?ALL.filter(o=>o.sty===sty):ALL,byKey={};its.forEach(o=>{byKey[o.key]=o;});
   const SU=((W.SUMM||{})[type]||[]).filter(x=>(!STY||!x.style||x.style===sty)&&(!VW||x.vw===vw)),nm=vw==="m"?null:vw==="x"?(W.cfg.meqTypes||[]).map(t=>[t.id,t.name]):hsTopicNames(type),nameOf=t=>{const s=SU.find(x=>x.tag===t);if(s&&s.title)return s.title;const c=nm&&nm.find(x=>x[0]===t);return c?c[1]:t;};
   const unitW=type==="MCQ"?"ข้อ":"ข้อย่อย",caseW=type==="OSCE"?"สถานี":"ข้อ";
@@ -144,13 +144,13 @@ function rHySum(type){HS_CUR=type;HS_RET=null;
   const top=[];[...all].sort((a,b)=>b.z.nr-a.z.nr||b.z.subs.length-a.z.subs.length).forEach(o=>{if(top.length>=15)return;const A=new Set(o.x.members||[]);
     if(top.some(t2=>{if(t2.t===o.t)return false;const B=t2.x.members||[];const n=B.filter(m=>A.has(m)).length;return n/(A.size+B.length-n)>0.6;}))return;top.push(o);});
   const nQ=new Set(its.map(o=>o.q.uid)).size,nR=new Set(its.map(o=>o.rot)).size,nSec=all.length;
-  const TN=type+(STY?" · "+(sty==="sa"?"Short answer":"Case"):"");
+  const TN=type+(STY?" · "+(HSS.find(x=>x[0]===sty)||["",""])[1]:"");
   HS_LZ={};HS_SETS={};
   let h=`<div class="mqv hysum"><div class="whead"><h1 class="h2">สรุป High-yield · ${TN}</h1><a href="#/${esc(ward)}">กลับหน้าวอร์ด</a></div>`;
   if(!its.length){h+=`<div class="empty">ยังไม่มีข้อสอบ ${type} ในวอร์ดนี้ — สรุปจะขึ้นเองเมื่อเพิ่มข้อสอบเก่าเข้า Service round</div></div>`;$("main").innerHTML=h;return;}
   h+=`<div class="sum-head"><div class="tl-h">สรุปแนวข้อสอบ ${TN} จากคลังทั้งหมด</div><p class="hint">รวบรวมทุกเรื่องที่เคยออกใน ${nQ} ${caseW}${type==="MCQ"?"":` ${its.length} ข้อย่อย`} จาก ${nR} rotation (เฉพาะข้อสอบเก่าใน Service round) แยกตาม ${TOP.length} หัวข้อ → กลุ่ม → เรื่อง${nSec?` (${nSec} เรื่อง)`:""} · rotation = ชุดข้อสอบ (รุ่น + rotation) ที่เรื่องนั้นเคยออก · สถานะข้อเป็นของ Phase ${ph()} · แตะเลขข้อเพื่อไปทำข้อนั้น</p>
     <p class="hint slegend">สถานะข้อ: <span class="ref s-todo"><span class="si">○</span>ยังไม่ทำ</span> <span class="ref s-ok"><span class="si">✓</span>${type==="MCQ"?"ถูก":"ได้เต็ม"}</span>${type==="MCQ"?"":` <span class="ref s-half"><span class="si">◐</span>บางส่วน</span>`} <span class="ref s-no"><span class="si">✗</span>${type==="MCQ"?"ผิด":"ไม่ได้"}</span>${type==="MCQ"?"":` <span class="ref s-done"><span class="si">●</span>ยังไม่ให้คะแนน</span>`}</p>
-    ${STY?`<div class="chips hssty">${HS_STY.map(([k,n])=>`<button class="chip" type="button" data-hssty="${k}" aria-pressed="${sty===k}">${n} <span class="cnt">${ALL.filter(o=>o.sty===k).length} ข้อย่อย</span></button>`).join("")}</div>`:""}
+    ${STY?`<div class="chips hssty">${HSS.map(([k,n])=>`<button class="chip" type="button" data-hssty="${k}" aria-pressed="${sty===k}">${n} <span class="cnt">${ALL.filter(o=>o.sty===k).length} ข้อย่อย</span></button>`).join("")}</div>`:""}
     ${VW?`<div class="tl-h">แยกตาม</div><div class="chips hssty">${HS_VW.map(([k,n])=>`<button class="chip" type="button" data-hsvw="${k}" aria-pressed="${vw===k}">${n}</button>`).join("")}</div>`:""}
     <div class="sum-tools"><button class="chip" type="button" id="hsOpenAll">เปิดทั้งหมด</button><button class="chip" type="button" id="hsCloseAll">ปิดทั้งหมด</button></div></div>`;
   h+=hsStatsHtml(type,its,TOP,OPEN);

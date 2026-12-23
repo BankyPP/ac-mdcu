@@ -1,0 +1,31 @@
+{
+ "SI133|Ro408|1": {
+  "interp": "ถามคู่สาเหตุของ amenorrhea ที่อยู่ <b>compartment เดียวกัน</b> → ต้องจัดแต่ละโรคลงชั้นมดลูก รังไข่ pituitary หรือ hypothalamus ให้ถูกก่อนแล้วค่อยจับคู่",
+  "trap": "คำว่า <b>syndrome</b> ตามด้วยชื่อคนทำให้จำสลับ โดยเฉพาะ Sheehan (pituitary) กับ Asherman (มดลูก) ซึ่งเกิดหลังคลอดได้ทั้งคู่ — Sheehan มาหลัง<b>ตกเลือด</b> ไม่มีน้ำนม · Asherman มาหลัง<b>ขูดมดลูก</b> น้ำนมปกติ",
+  "summary": [
+   "ชั้น 1: Asherman, müllerian agenesis, transverse septum, imperforate hymen, cervical stenosis, <b>androgen insensitivity (ไม่มีมดลูก)</b>",
+   "ชั้น 2: Turner, Swyer, POI, เคมีบำบัด/ฉายรังสี, ตัดรังไข่ → <b>FSH สูง</b>",
+   "ชั้น 3: prolactinoma, เนื้องอกอื่น, Sheehan, empty sella, lymphocytic hypophysitis → <b>FSH ต่ำหรือปกติ</b>",
+   "ชั้น 4: เครียด น้ำหนักลด ออกกำลังหนัก, <b>Kallmann (ไม่ได้กลิ่น)</b>, craniopharyngioma, โรคแทรกซึม",
+   "Prolactinoma: micro &lt;10 mm, macro ≥10 mm · รักษาด้วย <b>dopamine agonist (cabergoline)</b> ก่อนผ่าตัด แม้ก้อนใหญ่",
+   "Empty sella <b>ส่วนใหญ่พบโดยบังเอิญ</b> ฮอร์โมนปกติ พบมากในหญิงอ้วนที่มีบุตรหลายคนและความดันสูง ตรวจฮอร์โมน pituitary เมื่อมีอาการ",
+   "Sheehan: ไม่มีน้ำนม ขนร่วง อ่อนเพลีย → ให้ <b>hydrocortisone ก่อน thyroxine</b>"
+  ],
+  "mnemonic": "<b>'มด-ไข่-พิทู-ไฮโป' = 1 มดลูก, 2 รังไข่, 3 pituitary, 4 hypothalamus</b>",
+  "guide": "Berek & Novak's Gynecology 17th ed. (2025) — Amenorrhea; Williams Gynecology 4th ed. (2020) — Amenorrhea; Endocrine Society Hyperprolactinemia Guideline (2011)",
+  "variants": [
+   "หญิง 18 ปี ไม่เคยมีประจำเดือน ไม่ได้กลิ่นตั้งแต่เด็ก FSH ต่ำ → <b>Kallmann, compartment 4</b>",
+   "หญิง 29 ปี คลอดแล้วตกเลือด 3 L ไม่มีน้ำนม → <b>Sheehan อยู่ชั้นเดียวกับ prolactinoma</b>",
+   "หญิง 34 ปี prolactin 260 ก้อน 18 mm ลานสายตาแคบ → <b>cabergoline เป็นการรักษาแรก</b>",
+   "หญิง 45 ปี MRI เพราะปวดหัวพบ empty sella ประจำเดือนปกติ → ตรวจฮอร์โมนพื้นฐานแล้วติดตาม <b>ไม่ต้องผ่าตัด</b>"
+  ],
+  "why": "จัดสาเหตุตามอวัยวะที่เสีย: <b>1 มดลูกและทางออก</b> — Asherman, müllerian agenesis, imperforate hymen · <b>2 รังไข่</b> — Turner, POI · <b>3 anterior pituitary</b> — prolactinoma, Sheehan, empty sella · <b>4 hypothalamus/CNS</b> — functional hypothalamic amenorrhea, Kallmann · prolactinoma สร้าง prolactin ไปกด GnRH ส่วน <b>empty sella</b> คือน้ำไขสันหลังยื่นลง sella กดจน pituitary แบน ทำให้ฮอร์โมนพร่องหรือ prolactin สูงเล็กน้อยได้ → <b>อยู่ชั้น 3 ทั้งคู่</b> · คีย์รุ่นพี่พิมพ์แดงที่ prolactinoma, empty sella และเขียน <b>\"-&gt; compartment 3\"</b> ตรงกับไฟล์รวม",
+  "wrong": {
+   "A": "Turner (45,X) รังไข่เป็น <b>streak gonad, FSH สูง = ชั้น 2</b> ส่วน prolactinoma อยู่ชั้น 3 · ไม่มีสถานการณ์ใดที่สองโรคนี้อยู่ชั้นเดียวกัน เพราะเสียคนละอวัยวะ และ FSH ไปคนละทาง (สูงกับต่ำ)",
+   "B": "Sheehan คือ pituitary ขาดเลือดหลังตกเลือดคลอด = ชั้น 3 ส่วน müllerian agenesis ไม่มีมดลูกแต่กำเนิด = ชั้น 1 · ไม่มีสถานการณ์ใดที่ตรงกัน เพราะ <b>Sheehan เคยคลอดบุตรจึงต้องมีมดลูก</b>",
+   "C": "Turner เป็น primary amenorrhea จากรังไข่ (ชั้น 2) ส่วน Asherman เป็น<b>พังผืดในโพรงมดลูก</b>หลังขูดหรือติดเชื้อ (ชั้น 1) · ไม่มีสถานการณ์ใดที่อยู่ชั้นเดียวกัน เพราะ E+P test ใน Turner เลือดออก แต่ Asherman ไม่ออก",
+   "E": "ชื่อ empty sella กับ Asherman ไม่ได้บอกอวัยวะให้เห็นชัดจึงลวงง่าย: <b>sella = pituitary (ชั้น 3)</b>, Asherman = โพรงมดลูก (ชั้น 1) · ไม่มีสถานการณ์ใดที่ตรงกัน เพราะ Asherman ฮอร์โมนปกติทุกตัว"
+  },
+  "opinion": "เห็นด้วยกับคำตอบ D <b>ความมั่นใจสูง</b> — รุ่นพี่เขียนกำกับว่า compartment 3 ตรงไฟล์รวม · rotate จดได้แค่ 2 ช้อย ตัวลวงคือ <b>prolactinoma + PCOS</b> ซึ่งผิดเพราะ PCOS จัดเป็น ovarian/anovulation ไม่ใช่โรคของ pituitary ส่วนช้อยที่เหลือมาจากข้อสอบเก่า"
+ }
+}
