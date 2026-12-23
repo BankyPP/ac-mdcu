@@ -61,11 +61,11 @@ trap="เห็นเต้านมโตแล้วคิดว่าต้�
 summary=["นิยาม: <b>หญิง &lt;8 ปี ชาย &lt;9 ปี</b>; ชายมีสาเหตุในสมองบ่อยกว่าหญิงมาก",
 "ลำดับตรวจ: <b>Tanner + growth velocity → bone age → basal LH/FSH/E2 → GnRH stimulation → MRI</b>",
 "LH: <b>basal &gt;0.3 หรือ peak &gt;5 IU/L = central</b>; ถูกกด = peripheral",
-"MRI: <b>ชายทุกราย หญิง &lt;6 ปี</b>; หญิง 6–8 ปีเมื่อลุกลามเร็วหรือมีอาการระบบประสาท",
+"MRI (ES 2026): <b>หญิง &lt;6 ปี ชายอายุน้อย หรือมีอาการทางระบบประสาท</b>; ไม่ทำเป็นประจำในหญิง 6–8 ปีที่ไม่มีอาการ",
 "รักษา: <b>GnRH agonist (leuprolide/triptorelin)</b> เมื่ออายุน้อย ลุกลามเร็ว ส่วนสูงคาดการณ์ลด",
 "Peripheral: <b>McCune-Albright, ถุงน้ำรังไข่, CAH, hypothyroid รุนแรง, ครีมฮอร์โมน</b>",
 "Hypothyroidism รุนแรง: <b>เต้านมโตแต่โตช้าและ bone age ช้า</b> (Van Wyk-Grumbach)"],
-opinion="เห็นด้วยกับคำตอบ D <b>ความมั่นใจสูง</b>ในช้อยที่มี — ไฟล์ไม่มีคีย์ และ<b>ค่า LH เว็บเติม</b> ข้อถกเถียงคือเด็กหญิง 7 ปีไม่ต้อง MRI ทุกราย แต่ Tanner 4 เร็วขนาดนี้ถือว่าควรทำ",
+opinion="เห็นด้วยกับคำตอบ D <b>ความมั่นใจปานกลาง</b> — ดีที่สุดในห้าช้อย แต่ Endocrine Society 2026 <b>ไม่แนะนำ MRI เป็นประจำในเด็กหญิงเกิน 6 ปีที่ไม่มีอาการทางสมอง</b> รายนี้พิจารณาได้เพราะถึง Tanner 4 เร็ว ไฟล์ไม่มีคีย์และค่า LH เว็บเติม",
 variants=["เด็กชาย 7 ปีอัณฑะ 8 mL LH peak 15 หัวเราะเป็นพัก ๆ โดยไม่ขำ → <b>hypothalamic hamartoma</b>",
 "เด็กหญิง 7 ปี central precocious puberty MRI ปกติ โตปีละ 10 cm → <b>GnRH agonist</b>",
 "เด็กหญิง 6 ปีมีขนรักแร้และกลิ่นตัว ไม่มีเต้านม bone age ปกติ → <b>premature adrenarche</b>",
@@ -170,7 +170,7 @@ mnemonic="<b>\"2 ขวบ: 2 คำต่อกัน 2 ขั้นคำส�
 guide="CDC/AAP Developmental Milestones (Pediatrics 2022); Nelson Textbook of Pediatrics 22nd ed. (Language development and communication disorders)")
 ap=mkap(P,K)
 ap(14,'summary',0,' หายใน 1–2 เดือน');ap(14,'summary',5,'เพราะ antibody มีเอง')
-ap(15,'summary',4,'ลงมาก');ap(15,'summary',5,' ทั้งหมด LH ต่ำ');ap(15,'summary',0,' จึงต้องหาให้พบ')
+ap(15,'summary',4,'ลงมาก');ap(15,'summary',5,' ทั้งหมด LH ต่ำ');ap(15,'summary',0,' ใช้ร่วมกับความเร็วของการเปลี่ยนแปลง')
 ap(16,'summary',2,' ให้วัดระดับ inhibitor');ap(16,'summary',3,' ต่อครั้ง ให้ซ้ำตาม half-life');ap(16,'summary',6,' ≥5 นาที')
 ap(17,'interp',0,'ระหว่างรอผลเพาะเชื้อ');ap(17,'variants',1,' หลังคุยกับผู้ปกครอง')
 ap(18,'summary',2,' และหลับสบายหลังมื้อ');ap(18,'summary',6,' เพื่อชั่งน้ำหนักและดูเหลือง');ap(18,'variants',3,' และนัดชั่งซ้ำ')

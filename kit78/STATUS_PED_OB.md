@@ -9,6 +9,8 @@
 - 78 RoD ไฟล์ไม่มีคีย์ทั้งชุด · ไม่มีข้อที่ไม่เห็นด้วยกับคำตอบเว็บ
 - opinion ต่างจากคีย์ 78B: ข้อ 4 (คีย์ D NS1 · เว็บ A CBC) · 14 (คีย์ C ATB · เว็บ A decubitus) · 46 (คีย์ D albumin+furosemide · เว็บ C furosemide) · 57 (คีย์ B? X-ray · เว็บ A ENT) · x6 ไฟล์ไม่มีคีย์ ไม่เห็นด้วยเต็มที่กับคำตอบเว็บ B (เอนไป A dextrose) · 17 คีย์ B,D (เว็บปรับช้อย D)
 - guideline ที่เช็คเพิ่ม: DHHS perinatal HIV มิ.ย. 2026 (เสี่ยงสูง = ZDV/3TC + NVP หรือ DTG) · CAH Endocrine Society 2018 ยังเป็นฉบับล่าสุด · ASH ITP 2026 ปรับเฉพาะผู้ใหญ่ เด็กใช้ 2019 · IDSA/PIDS CAP 2026 (เฉพาะ parapneumonic effusion) · WHO arboviral 2025 · AHA Kawasaki 2024 · AAP UTI ต.ค. 2026 (ยากิน + สั้นลง ≤7 วัน) · AAP AHT policy 2020 + technical report 2025
+- Endocrine Society CPP 2026: ไม่ทำ MRI เป็นประจำในหญิง >6 ปี/ชายโตที่ไม่มีอาการทางสมอง · หญิง B2 ติดตาม 4–6 เดือนก่อนส่ง lab · หยุด GnRHa หญิง 10–11 ชาย 11–12 ปี (แก้ 78B 53, 78D 15 แล้ว) · ARIA-EAACI 2024–2025: INAH+INCS > INCS > INAH · KDIGO NS เด็ก 2025, IgAN/IgAV 2025 · EASL-ERN Wilson 2025
+- PDF ตัวอย่าง: kit78/pdf_ac.py (ใช้ได้ทั้ง Ped/OB-GYN)
 - เขียนครั้งแรกมักได้ summary ~520 และ variants ~285 → ตั้งใจเขียน bullet ละ ~90 และ variant ละ ~80 ตัวอักษร
 - Ped 78 RoA ครบ 74/74 (zq78A_01–06 + zq00) · ถัดไป Ped 78 RoB ข้อ 1 → RoD แล้วส่ง PDF ตัวอย่างก่อนเริ่มปี 77
 - opinion ไม่เห็นด้วยกับคีย์: 78A ข้อ 61 (คีย์ C rub · เว็บ B คอโป่ง) · 78A ข้อ 69 (คีย์ D Chlamydia · เว็บ A pertussis)
