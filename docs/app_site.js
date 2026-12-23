@@ -1690,6 +1690,19 @@ function hsStatsBind(type,OPEN,keep){const SO=OPEN._st;if(!SO)return;const re=()
     $("stCloseAll").onclick=()=>{SO.r={};re();};
     $("stRoAll").onclick=()=>{document.querySelectorAll("th [data-sty]").forEach(b=>{SO.y[b.dataset.sty]=true;});re();};
     $("stRoNone").onclick=()=>{SO.y={};re();};}}
+/* หน้าเสริมของสรุป High-yield (ผู้ใช้สั่ง 23 Dec 2026): <ward>/hypage.js → W.HYP=[{id,title,upd,sub,src,secs:[{t,c,p,h}]}] · เปิดที่ #/<ward>/hyp/<id> · สรุปของ Claude ไม่เปลี่ยน */
+const hypL=()=>((W_()||{}).HYP)||[];
+function hypCards(){return hypL().map(x=>`<a class="card pp-card" href="#/${esc(ward)}/hyp/${esc(x.id)}"><b>📄 ${esc(x.title)}</b><span class="hint">${esc(x.sub||"")} · เปิดอ่านทั้งไฟล์ ›</span></a>`).join("");}
+function rHyp(){const id=(location.hash||"").replace(/^#\/?/,"").split("/")[2]||"",x=hypL().find(a=>a.id===id)||hypL()[0];if(!x)return go(ward+"/hy");
+  $("main").innerHTML=`<div class="mqv hypg"><div class="whead"><h1 class="h2">${esc(x.title)}</h1><a href="#/${esc(ward)}/hy">กลับ High-yield</a></div>
+   <div class="card"><b>${esc(x.sub||"")}</b><p class="hint">ที่มา: ${esc(x.src||"")} · ถอดครบทุกหน้า · อัปเดต ${esc(x.upd||"")}</p><p class="hint"><span class="pp-n in"><b>⚠ Claude เช็คแล้ว</b></span> = จุดที่ไฟล์ต่างจากแนวทางปัจจุบัน เนื้อหาเดิมในไฟล์ไม่ได้แก้</p>
+   <input type="search" id="ppQ" placeholder="ค้นในหน้านี้ เช่น Kawasaki" aria-label="ค้นในหน้านี้"><p class="hint" id="ppN" hidden></p>
+   <div class="chips pp-ix">${x.secs.map((s,i)=>`<button class="chip" type="button" data-pp="${i}">${s.t}</button>`).join("")}</div></div>
+   ${x.secs.map((s,i)=>`<section class="card pp-s" id="pp-${i}"><h2>${s.t}${s.c?` <span class="cnt">${esc(s.c)}</span>`:""}<span class="ref">หน้า ${s.p}</span></h2>${s.h}</section>`).join("")}</div>`;
+  document.querySelectorAll("[data-pp]").forEach(b=>b.onclick=()=>{const e=$("pp-"+b.dataset.pp);e.scrollIntoView({block:"start"});scrollBy(0,-70);});
+  const I=[...document.querySelectorAll(".pp-s tr,.pp-s li,.pp-s .pp-c,.pp-s p")].filter(e=>!e.querySelector("th"));
+  $("ppQ").oninput=e=>{const q=e.target.value.trim().toLowerCase();let n=0;I.forEach(r=>{const ok=!q||r.textContent.toLowerCase().includes(q);r.hidden=!ok;if(ok)n++;});
+    document.querySelectorAll(".pp-s").forEach(s=>{s.hidden=!!q&&!I.some(r=>!r.hidden&&s.contains(r));});$("ppN").hidden=!q;$("ppN").textContent=q?`พบ ${n} รายการ`:"";};}
 function rHySum(type){HS_CUR=type;HS_RET=null;
   const W=W_(),P=P_();
   const AL0=hsItems(type);
@@ -1726,6 +1739,7 @@ function rHySum(type){HS_CUR=type;HS_RET=null;
     ${STY?`<div class="chips hssty">${HSS.map(([k,n])=>`<button class="chip" type="button" data-hssty="${k}" aria-pressed="${sty===k}">${n} <span class="cnt">${ALL.filter(o=>o.sty===k).length} ข้อย่อย</span></button>`).join("")}</div>`:""}
     ${VW?`<div class="tl-h">แยกตาม</div><div class="chips hssty">${HS_VW.map(([k,n])=>`<button class="chip" type="button" data-hsvw="${k}" aria-pressed="${vw===k}">${n}</button>`).join("")}</div>`:""}
     <div class="sum-tools"><button class="chip" type="button" id="hsOpenAll">เปิดทั้งหมด</button><button class="chip" type="button" id="hsCloseAll">ปิดทั้งหมด</button></div></div>`;
+  h+=hypCards();
   h+=hsStatsHtml(type,its,TOP,OPEN);
   if(top.length)h+=`<details class="sumt sumtop" data-k="top" ${OPEN.top!==false?"open":""}><summary><span class="st-name">🔥 เรื่องที่ออกบ่อยที่สุด</span><span class="st-meta">top ${top.length}</span></summary><ol class="toplist">${top.map(o=>{const L=HS_LV(o.z.nr);return `<li><button class="link toplink" type="button" data-hsjump="${esc(o.t.tag+"::"+o.x.id)}">${esc(o.x.title)}</button> <span class="ttag">${esc(o.t.title)}</span> <span class="lv ${L[0]}">${L[1]}</span> <span class="nums">${o.z.nr} rotation · ${o.z.subs.length} ${unitW}</span> ${hsProgTxt(hsProg(type,o.z.subs))}</li>`;}).join("")}</ol></details>`;
   else h+=`<div class="card"><span class="rd">Claude ยังไม่ได้เขียนสรุปของ ${type} วอร์ดนี้ ระหว่างนี้ด้านล่างคือรายการข้อทั้งหมดแยกตามหัวข้อ</span></div>`;
@@ -3256,7 +3270,7 @@ function loadWardXM(id,cb){
     const W=WARDS[id];txt.forEach(t=>{const X=JSON.parse(t);
       (W._rawQB||[]).forEach((q,i)=>{const h=X.QB&&X.QB[i];if(h)Object.assign(q,h);});
       (W._rawU||[]).forEach(([L,qs],i)=>{const a=X.UNIT&&X.UNIT[i];if(a)qs.forEach((q,j)=>{if(a[j])Object.assign(q,a[j]);});});
-      ["IO","TXT","SUMM","HY","OSREF"].forEach(k=>{if(k in X)W[k]=X[k];});});
+      ["HYP","IO","TXT","SUMM","HY","OSREF"].forEach(k=>{if(k in X)W[k]=X[k];});});
     ioSortW(W);WGOT["x:"+id]=1;
     if(ward===id&&view==="home"&&(window.scrollY||0)<80)show("home");   /* Round I/O / summary badges on the ward home */
   },e=>{delete WDONE["x:"+id];throw e;});}
@@ -3481,7 +3495,7 @@ function route(){
   let v=h.v||"home";
   if(v==="sess"&&!validSess())v="home";
   if(v==="result"&&!P_().sess)v="home";
-  if(!["home","service","svc","grand","sess","result","hy","kw","unit","quality","qedit","adm","spc","advisor","report","legend","exam","lres","lrev","admq","lcase","staff","launch","lhist","teach","mhist","dhist","dates","mqr","mq","mqhy","mqin","io","tch","taker","case","osl","osx","osr","osh","osq","osspc"].includes(v))v="home";
+  if(!["home","hyp","service","svc","grand","sess","result","hy","kw","unit","quality","qedit","adm","spc","advisor","report","legend","exam","lres","lrev","admq","lcase","staff","launch","lhist","teach","mhist","dhist","dates","mqr","mq","mqhy","mqin","io","tch","taker","case","osl","osx","osr","osh","osq","osspc"].includes(v))v="home";
   if((v==="mqr"||v==="mqhy")&&!mqL().length&&!mqXAny()&&!(v==="mqhy"&&(((W_()||{}).cfg||{}).hyGo||{})[mqKN()]))v="home";if(v==="mq"&&!mqL().length&&!mqFindU(mqS().v.u))v="home";
   if(v==="osx"&&!osRunCur())v=osLastRes()?"osr":"osl";if(v==="osr"&&!osLastRes())v="osl";
   if(v==="exam"&&!P_().leg)v="legend";
@@ -3506,7 +3520,7 @@ function show(v){
   xmasPaint(v,quiz||mqP||["osx","legend"].includes(v));
   if(!quiz){$("prog").style.width="0";}
   paintAcct();
-  ({wards:rWards,signin:rSignin,grades:rGrades,home:rHome,service:rService,grand:rGrand,svc:rQuiz,sess:rQuiz,result:rResult,hy:rHY,kw:rKW,unit:rUnit,quality:rQuality,qedit:rQEdit,adm:rAdm,spc:rAdm,advisor:rAdvisor,report:rReport,legend:rLegend,exam:rExam,lres:rLRes,lrev:rQuiz,admq:rQuiz,lcase:rLCase,staff:rStaff,launch:rLaunch,lhist:rLHist,teach:rTeach,mhist:rMHist,dhist:rDHist,dates:rDates,mqr:mqRList,mq:mqView,mqhy:mqHY,mqin:mqIn,io:rIO,tch:rTch,taker:rTaker,case:rCase,osl:osSetup,osx:osRunView,osr:osResView,osh:osHistView,osq:osQuality,osspc:osSpcView})[v]();
+  ({wards:rWards,signin:rSignin,grades:rGrades,home:rHome,service:rService,grand:rGrand,svc:rQuiz,sess:rQuiz,result:rResult,hy:rHY,hyp:rHyp,kw:rKW,unit:rUnit,quality:rQuality,qedit:rQEdit,adm:rAdm,spc:rAdm,advisor:rAdvisor,report:rReport,legend:rLegend,exam:rExam,lres:rLRes,lrev:rQuiz,admq:rQuiz,lcase:rLCase,staff:rStaff,launch:rLaunch,lhist:rLHist,teach:rTeach,mhist:rMHist,dhist:rDHist,dates:rDates,mqr:mqRList,mq:mqView,mqhy:mqHY,mqin:mqIn,io:rIO,tch:rTch,taker:rTaker,case:rCase,osl:osSetup,osx:osRunView,osr:osResView,osh:osHistView,osq:osQuality,osspc:osSpcView})[v]();
   if(!quiz&&typeof HS_RET!=="undefined"&&!["mq","result","hy","mqhy"].includes(v))HS_RET=null;
   if(!quiz){if((v==="hy"||v==="mqhy")&&typeof hsRestoreY==="function"&&hsRestoreY())return;window.scrollTo(0,0);}
 }
