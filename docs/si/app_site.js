@@ -2145,7 +2145,7 @@ function tCta(O,tab,cur){let h="";
   {const b=$("cpDel");if(b)b.onclick=async()=>{if(!await uiAsk(`ลบหัตถการ “${cur.name}” ทั้งหมด?`))return;O.procs=O.procs.filter(p=>p!==cur);if(!O.gone.includes(cur.id))O.gone.push(cur.id);tFileDel(cur.id);TV.ctaP="";TV.prac=null;tchPut("cta",O);go(ward+"/tch/cta");};}}
 /* ---------- CTA in "checklist 3 style" (user 23 Dec 2026: this CTA only = procedures that have CTA_GUIDE) ----------
    same look and ticking as the "Checklist ตรวจร่างกาย" artifact, with the CTA tabs (เนื้อหา · Keyword · Wording ของฉัน · ฝึก) on top.
-   Text, keywords and wording = the procedure's own rows (tch|all|cta) · ticks, notes, folded sections, order = bank "tchk|<procedure id>" {m,nt,o2,f,ord,co} (syncs with the account).
+   Text, keywords and wording = the procedure's own rows (tch|all|cta) · ticks, notes, folded sections, order = bank "tchk|<procedure id>" {m,nt,h,o2,f,ord,co} (syncs with the account).
    "✏️" opens the older editable table (edit / move / add / delete cells, import a file, rename, delete). */
 const T3_CSS=`*{box-sizing:border-box}
 h1,h2,h3,.head{font-family:var(--f-head);text-wrap:balance}
@@ -2385,8 +2385,8 @@ window.addEventListener("hashchange",t3Leave);window.addEventListener("pagehide"
 function t3Page(O,cur){t3Leave();
   const G=CTA_GUIDE[cur.id],KEY="tchk|"+cur.id,TABS=[["full","เนื้อหา"],["key","Keyword"],["mine","Wording ของฉัน"],["prac","ฝึก"]];
   let tab=TABS.some(t=>t[0]===TV.tab.cta)?TV.tab.cta:"full";const edit=tab==="full"&&TV.ed3===cur.id;
-  const B=bank[KEY]||{},S={c:Object.assign({},B.m),n:Object.assign({},B.nt),o2:Object.assign({},B.o2),f:B.f||"all",ord:B.ord||"form",co:(B.co||[]).slice()};
-  const save=()=>{if(t3Wait)clearTimeout(t3Wait.t);t3Wait={k:KEY,v:{m:S.c,nt:S.n,o2:S.o2,f:S.f,ord:S.ord,co:S.co,c:B.c},t:setTimeout(t3Flush,500)};};
+  const B=bank[KEY]||{},S={c:Object.assign({},B.m),n:Object.assign({},B.nt),h:Object.assign({},B.h),o2:Object.assign({},B.o2),f:B.f||"all",ord:B.ord||"form",co:(B.co||[]).slice()};
+  const save=()=>{if(t3Wait)clearTimeout(t3Wait.t);t3Wait={k:KEY,v:{m:S.c,nt:S.n,h:S.h,o2:S.o2,f:S.f,ord:S.ord,co:S.co,c:B.c},t:setTimeout(t3Flush,500)};};
   const SEC=t3Parse(cur),ALL=SEC.flatMap(s=>s.items),BY={},SB={};ALL.forEach(i=>BY[i.id]=i);SEC.forEach(s=>SB[s.id]=s);
   const mx=ALL.reduce((a,i)=>a+(i.pts?i.pts[0]:0),0),st3=id=>S.c[id]||0,subs=id=>(BY[id].g.u||[]).map((t,i)=>({k:id+"_"+i,t:t.replace(/^\+/,""),x:t[0]==="+"})),open=k=>S.o2[k]!==0;
   $("main").innerHTML=`<div class="tchv"><a class="ioback" href="${tCtaHref()}">← CTA</a><div class="k3host" id="k3"></div>${tab==="prac"||edit?`<div class="${tab==="prac"?"k3wrap":""}" id="tBody"></div>`:""}</div>`;
@@ -2415,8 +2415,10 @@ function t3Page(O,cur){t3Leave();
   const cls1=k=>"row su"+["", " done"," forgot"," wrong"][st3(k)];
   const itc=id=>{const V=[st3(id)].concat(subs(id).map(u=>st3(u.k)));return "it"+(st3(id)===1?" d1":"")+(V.includes(2)?" h2":"")+(V.includes(3)?" h3":"");};
   const subHTML=id=>subs(id).map(u=>`<button type="button" class="${cls1(u.k)}" data-sub="${esc(u.k)}" data-p="${esc(id)}" role="checkbox" aria-checked="${aria(u.k)}"><span class="chk"><span>${T3I.ck}<b class="ex">!</b>${T3I.x}</span></span><span class="t">${u.x?'<i class="plus" title="เสริม ไม่ได้เขียนในฟอร์ม">＋</i>':""}${esc(u.t)}</span></button>`).join("");
-  /* same rule for an item from its sub-boxes and a section from its items (kit/checklist-3-style.md): all ✓ = ✓ · any ✕ = ✕ · any ! = ! · else empty */
-  const roll=V=>V.includes(3)?3:V.includes(2)?2:V.length&&V.every(x=>x===1)?1:0,hst=k=>roll(SB[k].items.map(i=>st3(i.id)));
+  /* an item from its sub-boxes (kit/checklist-3-style.md): all ✓ = ✓ · any ✕ = ✕ · any ! = ! · else empty */
+  const roll=V=>V.includes(3)?3:V.includes(2)?2:V.length&&V.every(x=>x===1)?1:0,allOk=k=>SB[k].items.every(i=>st3(i.id)===1);
+  /* a black heading has its own tick (S.h): tapping it changes nothing under it (user 23 Dec 2026, 09:55); it shows ✓ by itself once every item inside is ✓ */
+  const hst=k=>S.h[k]||(allOk(k)?1:0);
   const hcls=k=>"chk hc"+["", " done"," forgot"," wrong"][hst(k)],haria=k=>["false","true","mixed","false"][hst(k)];
   const seqAll=()=>order().flatMap(s=>s.items);
   const noteT=id=>{const v=(S.n[id]||"").trim(),U=subs(id);return (U.length?`ย่อย ${U.filter(u=>st3(u.k)===1).length}/${U.length}${v?" · ":""}`:"")+(v?"โน้ต: "+(v.length>60?v.slice(0,60)+"…":v):"");};
@@ -2427,7 +2429,7 @@ function t3Page(O,cur){t3Leave();
       :tab==="mine"?`<p class="hint">เขียนสิ่งที่ตัวเองจะพูดจริง — จะโชว์ให้ทวนตอนเฉลยในแท็บฝึก · บันทึกเอง</p>`
       :`<details class="prep"><summary>ก่อนเริ่มตรวจทุกครั้ง <span>${T3I.dn}</span></summary><ol>${G.prep.map(x=>`<li>${esc(x)}</li>`).join("")}</ol></details>`;
     if(S.ord==="custom")h+=`<details class="coed"${S.o2._co===0?"":" open"}><summary>แก้ลำดับหมวด (เรียงจากบนลงล่าง ซ้ายแล้วขวา) <span>${T3I.dn}</span></summary><ol>${U.map((s,i)=>`<li><span class="i">${i+1}</span><span class="n">${esc(s.t)}</span>${chip(s.pos)}<button type="button" data-mv="${esc(s.id)}" data-d="-1" aria-label="เลื่อน ${esc(s.t)} ขึ้น"${i?"":" disabled"}>▲</button><button type="button" data-mv="${esc(s.id)}" data-d="1" aria-label="เลื่อน ${esc(s.t)} ลง"${i<U.length-1?"":" disabled"}>▼</button></li>`).join("")}</ol></details>`;
-    h+=`<div class="cols">${C.filter(L=>L.length).map(L=>`<div class="col">${L.map(s=>`<section class="sec${open(s.id)?" open":""}" data-s="${esc(s.id)}"><div class="hd"><button type="button" class="${hcls(s.id)}" data-hc="${esc(s.id)}" role="checkbox" aria-checked="${haria(s.id)}" aria-label="ทั้งหมวด ${esc(s.t)}"><span>${T3I.ck}<b class="ex">!</b>${T3I.x}</span></button><button type="button" class="sechead" data-sec="${esc(s.id)}" aria-expanded="${open(s.id)}"><span class="nm">${esc(s.t)}</span>${chip(s.pos)}<span class="ct"></span>${T3I.dn}<span class="mini"></span></button></div><div class="rows">${s.items.map(it=>
+    h+=`<div class="cols">${C.filter(L=>L.length).map(L=>`<div class="col">${L.map(s=>`<section class="sec${open(s.id)?" open":""}" data-s="${esc(s.id)}"><div class="hd"><button type="button" class="${hcls(s.id)}" data-hc="${esc(s.id)}" role="checkbox" aria-checked="${haria(s.id)}" aria-label="หัวข้อ ${esc(s.t)}"><span>${T3I.ck}<b class="ex">!</b>${T3I.x}</span></button><button type="button" class="sechead" data-sec="${esc(s.id)}" aria-expanded="${open(s.id)}"><span class="nm">${esc(s.t)}</span>${chip(s.pos)}<span class="ct"></span>${T3I.dn}<span class="mini"></span></button></div><div class="rows">${s.items.map(it=>
       `<div class="${itc(it.id)}" data-it="${esc(it.id)}"><div class="${cls(it.id)}" data-r="${esc(it.id)}"><button type="button" class="chk" data-chk="${esc(it.id)}" role="checkbox" aria-checked="${aria(it.id)}" aria-label="${esc(it.n)} (แตะ 1 ครั้ง = ตรวจแล้ว, 2 ครั้ง = ลืมทำ, 3 ครั้ง = ทำผิด/ทำไม่เป็น)"><span>${T3I.ck}<b class="ex">!</b>${T3I.x}</span></button><div class="cell"><button type="button" class="rname" data-open="${esc(it.id)}"><span class="t">${it.h}</span>${tab==="full"?`<span class="note">${esc(noteT(it.id))}</span>`:""}</button>${tab==="full"?"":`<div class="ed" contenteditable="true" data-e="${esc(it.id)}" data-ph="${tab==="key"?"keyword…":"wording ของฉัน…"}">${tSan(tab==="key"?it.r.k:it.r.w)}</div>`}</div></div>${tab==="full"?subHTML(it.id):""}</div>`).join("")}<div class="empty"></div></div></section>`).join("")}</div>`).join("")}</div><div class="foot">${esc(G.foot)}</div>`;
     q("#m").innerHTML=h;q("#m").className=mcls();prog();}
   function prog(){const n=v=>ALL.filter(i=>st3(i.id)===v).length,d=n(1),f=n(2),w=n(3),p=ALL.length?Math.round(d/ALL.length*100):0,sc=ALL.reduce((a,i)=>a+(!i.pts?0:st3(i.id)===1?i.pts[0]:st3(i.id)===3?i.pts[1]:0),0);
@@ -2436,14 +2438,14 @@ function t3Page(O,cur){t3Leave();
     qa("[data-s]").forEach(el=>{const I=SB[el.dataset.s].items,k=v=>I.filter(i=>st3(i.id)===v).length,a=k(1),ct=el.querySelector(".ct"),em=el.querySelector(".empty");ct.textContent=a+"/"+I.length;{const hb=el.querySelector("[data-hc]");hb.className=hcls(el.dataset.s);hb.setAttribute("aria-checked",haria(el.dataset.s));}ct.classList.toggle("full",a===I.length);el.querySelector(".mini").style.width=a/I.length*100+"%";
       em.style.display={todo:I.length-a,done:a,forgot:I.filter(i=>itc(i.id).includes("h2")).length,wrong:I.filter(i=>itc(i.id).includes("h3")).length}[S.f]===0?"block":"none";em.textContent=S.f==="todo"?"ครบแล้ว":"ไม่มี";});
     q("#fold").textContent=SEC.every(s=>open(s.id))?"ย่อ":"ขยาย";}
-  /* tapping an item (or a black heading) sets everything under it to the same state; tapping a sub-box works the item and heading out by roll() */
+  /* tapping an item sets its sub-boxes to the same state; tapping a sub-box works the item out by roll() */
   const put=(k,v)=>{if(v)S.c[k]=v;else delete S.c[k];};
   function paint(id){qa("[data-it]").forEach(x=>{if(x.dataset.it===id)x.className=itc(id);});qa("[data-r]").forEach(x=>{if(x.dataset.r===id){x.className=cls(id);x.querySelector(".chk").setAttribute("aria-checked",aria(id));const e=x.querySelector(".note");if(e)e.textContent=noteT(id);}});
-    qa("[data-sub]").forEach(x=>{if(x.dataset.p===id){x.className=cls1(x.dataset.sub);x.setAttribute("aria-checked",aria(x.dataset.sub));}});prog();if(at===id)mark();}
+    qa("[data-sub]").forEach(x=>{if(x.dataset.p===id){x.className=cls1(x.dataset.sub);x.setAttribute("aria-checked",aria(x.dataset.sub));}});if(allOk(BY[id].sec.id))delete S.h[BY[id].sec.id];prog();if(at===id)mark();}
   const setI=(id,v)=>{put(id,v);subs(id).forEach(u=>put(u.k,v));};
   function set(id,v){setI(id,v);save();paint(id);}
   function tap(id){set(id,(st3(id)+1)%4);}
-  function tapH(k){const v=(hst(k)+1)%4,I=SB[k].items;I.forEach(i=>setI(i.id,v));save();I.forEach(i=>paint(i.id));}
+  function tapH(k){const v=(hst(k)+1)%4;if(v)S.h[k]=v;else delete S.h[k];save();prog();}
   function setSub(id,k){put(k,(st3(k)+1)%4);put(id,roll(subs(id).map(u=>st3(u.k))));save();paint(id);}
   function fold(k,o){S.o2[k]=o?1:0;const el=qa("[data-s]").find(x=>x.dataset.s===k);el.classList.toggle("open",o);el.querySelector(".sechead").setAttribute("aria-expanded",o);}
   /* bottom sheet */
@@ -2474,7 +2476,7 @@ function t3Page(O,cur){t3Leave();
   qa("[data-ord]").forEach(b=>b.onclick=()=>{S.ord=b.dataset.ord;save();qa("[data-ord]").forEach(x=>x.setAttribute("aria-pressed",x===b));draw();});
   q("#fold").onclick=()=>{const o=!SEC.every(s=>open(s.id));SEC.forEach(s=>fold(s.id,o));save();prog();};
   {const b=q("#sbt"),pt=()=>b.setAttribute("aria-pressed",S.o2._sub!==0);if(b){pt();b.onclick=()=>{S.o2._sub=S.o2._sub===0?1:0;save();pt();q("#m").className=mcls();};}}
-  q("#rs").onclick=async()=>{if(!await uiAsk("ล้างเครื่องหมายทั้งหมด? (โน้ตที่เขียนไว้ยังอยู่)"))return;S.c={};save();draw();toast("ล้างเครื่องหมายแล้ว");};
+  q("#rs").onclick=async()=>{if(!await uiAsk("ล้างเครื่องหมายทั้งหมด? (โน้ตที่เขียนไว้ยังอยู่)"))return;S.c={};S.h={};save();draw();toast("ล้างเครื่องหมายแล้ว");};
   qa("[data-mk]").forEach(b=>b.onclick=()=>{const v=+b.dataset.mk;set(at,st3(at)===v?0:v);});
   qa("[data-st]").forEach(b=>b.onclick=()=>step(+b.dataset.st));
   q("#shB").addEventListener("click",e=>{const b=e.target.closest("[data-sub]");if(b)setSub(b.dataset.p,b.dataset.sub);});
