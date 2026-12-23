@@ -1,38 +1,362 @@
-const k=s=>s.trim().split(/\s+/).map(x=>x.replace(/^(\d\d)([A-D])(.+)$/,"MDCU$1|Ro$2|$3"));
-SUMM.push({tag:"Child protection & Social pediatrics", title:"Child protection & Social pediatrics",
-  intro:"<ul><li>ออกทุกรุ่น 74–78: <b>red flags ของ physical abuse</b> — ประวัติไม่สอดคล้องพัฒนาการ (ทารก 2–5 เดือน \"ตกเตียงเอง\"), <b>torn frenulum ในทารกที่ยังไม่เดิน</b>, รอยช้ำที่ก้น/ หลัง/ หู/ คอ, posterior rib fracture, <b>shaken baby → subdural hemorrhage</b></li><li>อีกกลุ่มคือ <b>การสื่อสาร</b>: ผู้ปกครองช็อก/ สิ้นหวัง/ อยากใช้สมุนไพร → explore feelings + discuss pros-cons ก่อนเสมอ; บวก neglect (educational) และวินัยเชิงบวก</li></ul>",
-  groups:[
-    {title:"Physical abuse", sections:[
-      {id:"cp-inconsistent", title:"ประวัติไม่สอดคล้องพัฒนาการ / sentinel injury",
-       trend:"ถามบ่อยที่สุด — ทารกที่ยังไม่คลาน/ เดิน แต่มีแผล (77A, 77D, 78B, 75D, 76B)",
-       asked:["ข้อใดน่าสงสัย abuse มากที่สุด → ทารก 3 เดือน frenulum ฉีก / พ่อพาทารก 2 เดือนกะโหลกแตก บอกตกเตียง","ทารก 5 เดือน \"คลานตกเตียง\" → ประวัติไม่สอดคล้องพัฒนาการ"],
-       pattern:["<b>\"Those who don't cruise rarely bruise\"</b>: ทารกที่ยังไม่เดิน (&lt; 6–9 เดือน) มีรอยช้ำ/ แผล = red flag","Sentinel injuries: <b>torn labial frenulum</b>, bruise ในทารก &lt; 4 เดือน, intraoral injury","พัฒนาการอ้างอิง: พลิกคว่ำ 4–6 เดือน, นั่ง 6–7, คลาน 8–9, เดิน 12 เดือน","การตกเตียงสูง &lt; 1 m แทบไม่ทำให้บาดเจ็บรุนแรง"],
-       pearls:["ช้อยลวง: เด็กหัดเดิน/ ขี่จักรยาน มีแผลหน้าแข้ง หน้าผาก เข่า = อุบัติเหตุปกติ"],
-       members:k("78B37 77A34 77D3.1 76B28 75D16")},
-      {id:"cp-bruise", title:"ตำแหน่งรอยช้ำและแผลไหม้",
-       trend:"ถามตำแหน่ง bruise ที่ชี้ abuse (74A, 77A, 77D) และแผลไหม้บุหรี่ (77A, 78A)",
-       asked:["Bruise ตำแหน่งใดไม่น่าเป็นอุบัติเหตุ → ก้น/ sacrum/ หู/ คอ หลายแผลหลายระยะ","แผลไหม้กลมขนาดเท่ากันหลายแผล ไม่มีคำอธิบาย → abuse ชนิดอื่นที่พบร่วมบ่อย = emotional abuse"],
-       pattern:["<b>TEN-4-FACESp</b>: Torso, Ears, Neck, Frenulum, Angle of jaw, Cheek, Eyelid, Subconjunctiva, patterned — ในเด็ก ≤ 4 ปี; ทุกตำแหน่งใน &lt; 4 เดือน","อุบัติเหตุ: bony prominence ด้านหน้า (หน้าแข้ง เข่า ศอก หน้าผาก)","Physical abuse มี emotional abuse ร่วมเสมอ"],
-       members:k("77A72 77D15.2 74A30 78A37 77A71")},
-      {id:"cp-aht", title:"Abusive head trauma และ skeletal injury",
-       trend:"ออก 77B, 77D, 78B",
-       asked:["ทารกซึม อาเจียน ไม่มีแผลภายนอก (shaken baby) → subdural hemorrhage","posteromedial rib fractures หลายระยะ → non-accidental injury","ผมร่วงเป็นหย่อมจากถูกดึง → traumatic alopecia"],
-       pattern:["AHT triad: <b>subdural hemorrhage + retinal hemorrhage + encephalopathy</b>","Skeletal survey ใน &lt; 2 ปี; fracture เฉพาะ: <b>posterior rib</b>, classic metaphyseal lesion, scapula, sternum, spinous process","ต้องแยก scurvy/ OI/ rickets เมื่อมี fracture หลายแห่ง"],
-       members:k("78B61 77D15.1 77B62 77B50")},
-      {id:"cp-sexual", title:"Sexual abuse",
-       trend:"ออกครั้งเดียว (77D)",
-       asked:["เด็กก่อนวัยรุ่นเลือดออกทางช่องคลอดไม่มีคำอธิบาย → แยกเด็กออกจากผู้ดูแลแล้วสัมภาษณ์"],
-       pattern:["สัมภาษณ์เด็กแยกจากผู้ดูแล, ตรวจ STI, เก็บหลักฐาน, รายงานตามกฎหมาย","Anogenital wart/ gonorrhea ในเด็กเล็ก — พิจารณา sexual abuse"],
-       members:k("77D21.1")}]},
-    {title:"Neglect และการสื่อสาร", sections:[
-      {id:"cp-neglect", title:"Neglect และ discipline",
-       trend:"ออก 76A, 76B",
-       asked:["เด็กมาเรียน 2 วัน/สัปดาห์ เพราะพ่อแม่ติดเหล้าไม่พาไป วาด diamond ได้ → educational neglect","แม่ตีลูกเพราะซน → แนะนำ positive discipline + ประเมิน ADHD"],
-       pattern:["Neglect: physical, medical, educational, supervisory","AAP: <b>ไม่แนะนำการตี</b> — positive reinforcement, time-out, consequence"],
-       members:k("76A11 76B46")},
-      {id:"cp-communication", title:"สื่อสารกับผู้ปกครอง: ข่าวร้าย, สิ้นหวัง, สมุนไพร",
-       trend:"ออก 77A, 78D, 76B — ตอบ explore feelings / discuss pros–cons",
-       asked:["พ่อแม่ช็อกหลังทราบว่าลูกเป็น ALL → explore the parents' feelings","พ่อแม่อยากใช้สมุนไพรแทนเคมีบำบัด → discuss benefits and risks"],
-       pattern:["ขั้นแรกเสมอ: <b>empathy — ถามความรู้สึก/ ความกังวล</b> ก่อนให้ข้อมูล","Complementary medicine: ไม่ปฏิเสธทันที ไม่ยอมตาม — คุยข้อดีข้อเสีย หาทางร่วม; ถ้าปฏิเสธการรักษาที่ช่วยชีวิต → ethics/ กฎหมาย (medical neglect)"],
-       members:k("77A65 78D40 76B24")}]}
-  ]});
+SUMM.push({
+ "tag": "Child protection & Social pediatrics",
+ "title": "Child protection & Social pediatrics",
+ "intro": "<ul><li>แกนของหัวข้อ: <b>ประวัติไม่เข้ากับพัฒนาการหรือการบาดเจ็บ</b> และ <b>พามาช้าโดยอธิบายไม่ได้</b> → สงสัย child abuse แล้วประเมินต่อ ไม่ใช่กล่าวหา</li><li>ปีใหม่ (MDCU74–78) ถาม<b>บาดแผลจำเพาะ</b>: frenulum ฉีกในทารก, รอยช้ำที่ก้น / แก้ม / หู, posteromedial rib fracture, subdural + retinal hemorrhage, แผลบุหรี่ → emotional abuse และ<b>การสื่อสาร</b>กับพ่อแม่ที่ช็อกหรือปฏิเสธการรักษา</li><li>ปีเก่า (MDCU66–73) ถาม<b>ecological model</b> (คำตอบ familial), <b>เด็กถูกทิ้ง</b> → สถานสงเคราะห์, <b>คาร์ซีต</b> และ<b>ป้องกันกินสารพิษ</b> → ตู้ล็อก + คนดูแลใกล้ชิด</li></ul>",
+ "groups": [
+  {
+   "title": "Physical และ sexual abuse",
+   "sections": [
+    {
+     "id": "cp-history",
+     "title": "ประวัติไม่เข้ากับพัฒนาการ / พามาช้า",
+     "trend": "มุมที่วนมากที่สุด ออกตั้งแต่ปี 66 ถึง 76",
+     "asked": [
+      "ทารก 5 เดือน (บางปีเป็น Down syndrome) \"คลานตกเตียง\" → ตอบ<b>ประวัติไม่เข้ากับพัฒนาการ</b>",
+      "ทารก Down \"ปีนเตียงแล้วตก\" หมดสติ → ตอบ<b>ประวัติอธิบายการบาดเจ็บไม่ได้</b>",
+      "พ่อพาทารก 2 เดือนกะโหลกแตก บอกกลิ้งตกเตียง → ตอบว่า<b>น่าสงสัยที่สุด</b>",
+      "เด็ก Down ตกเตียงหมดสติ แม่คิดว่าไม่เป็นไรจึงไม่พามา หรือถามสัญญาณที่น่าสงสัย → ตอบ<b>พามาช้าโดยไม่มีเหตุอธิบาย</b>"
+     ],
+     "pattern": [
+      "ถามทุกครั้ง: เด็กวัยนี้<b>ทำเองได้ไหม</b> และแรงพอไหม · พลิก 4–6 เดือน, คลาน 8–10 เดือน, เดินราว 12 เดือน; Down syndrome ช้ากว่านี้",
+      "Red flags: ประวัติเปลี่ยนไปมา, ไม่มีคำอธิบาย, พามาช้า, บาดเจ็บหลายระยะ",
+      "ทำต่อ: รักษา, <b>รับไว้ในที่ปลอดภัย</b>, ตรวจทั้งตัว, skeletal survey ในเด็ก &lt; 2 ปี, แจ้งทีมสหวิชาชีพ / พนักงานเจ้าหน้าที่ตาม พ.ร.บ.คุ้มครองเด็ก พ.ศ. 2546"
+     ],
+     "pearls": [
+      "Down syndrome เคสเดียวกันแต่คำตอบต่างปี: ช้อยมี \"พามาช้า\" ตอบพามาช้า (MDCU73); ช้อยมี \"ประวัติไม่เข้ากับการบาดเจ็บ / พัฒนาการ\" ตอบตัวนั้น (MDCU68, 70)",
+      "ความพิการ รายได้น้อย ครอบครัวแตกแยก เป็นปัจจัยเสี่ยง ไม่ใช่หลักฐาน",
+      "ทารก 5 เดือนกลิ้งตกเตียงได้จริง จึงสงสัยแล้วประเมิน ไม่สรุปทันที"
+     ],
+     "members": [
+      "MDCU76|RoB|28",
+      "MDCU75|RoD|16",
+      "MDCU73|RoD|61",
+      "MDCU70|RoA|x7",
+      "MDCU68|RoA|23",
+      "MDCU68|RoC|89",
+      "MDCU66|RoB|P2.35"
+     ]
+    },
+    {
+     "id": "cp-fracture",
+     "title": "กระดูกหักที่จำเพาะต่อ abuse",
+     "trend": "spiral femur และ rib / scapula",
+     "asked": [
+      "ทารกยังพลิกหรือเดินไม่ได้ femur หักแบบ spiral ไม่มีคำอธิบาย → ตอบ<b>child abuse / maltreatment</b>",
+      "Posteromedial rib fracture หลายซี่ callus ต่างระยะ → ตอบ<b>non-accidental injury</b>",
+      "หักที่ใดน่าสงสัยที่สุด → ตอบ<b>scapula</b>"
+     ],
+     "pattern": [
+      "<b>จำเพาะสูง</b>: classic metaphyseal lesion, <b>posterior rib</b>, <b>scapula</b>, sternum, spinous process",
+      "ปานกลาง: หักหลายแห่งหรือหลายระยะ, digit, กะโหลกซับซ้อน; ต่ำ: clavicle, long bone shaft, กะโหลกเส้นตรง",
+      "แยก OI, rickets, scurvy เมื่อหักหลายแห่ง"
+     ],
+     "pearls": [
+      "Spiral fracture อย่างเดียวไม่จำเพาะ เด็กที่<b>เดินได้แล้ว</b>ล้มบิดก็เกิดได้ (toddler fracture) ตัวตัดสินคือพัฒนาการ",
+      "MDCU71 ต้นฉบับมีช้อยซี่โครงซึ่งจำเพาะสูงเช่นกัน เว็บเปลี่ยนให้เหลือคำตอบเดียว"
+     ],
+     "members": [
+      "MDCU77|RoB|62",
+      "MDCU72|RoD|x10",
+      "MDCU71|RoC|x7",
+      "MDCU71|RoA|x15"
+     ]
+    },
+    {
+     "id": "cp-frenulum",
+     "title": "Torn frenulum ในทารกที่ยังเคลื่อนที่ไม่ได้",
+     "trend": "ปี 77–78 ซ้ำสาม rotation",
+     "asked": [
+      "ข้อใดน่าสงสัย non-accidental trauma ที่สุด → ตอบ<b>torn labial frenulum ในทารก 3–4 เดือน</b>"
+     ],
+     "pattern": [
+      "Sentinel injury: frenulum ฉีก, แผลในปาก, รอยช้ำใด ๆ ในทารกที่ยังไม่เกาะเดิน → ต้องประเมินแม้แผลเล็ก",
+      "กลไก: ยัดขวดนมหรือช้อน, กดปาก"
+     ],
+     "pearls": [
+      "เด็กหัดเดินล้มปากกระแทก frenulum ฉีกได้จากอุบัติเหตุ อายุจึงเป็นตัวตัดสิน"
+     ],
+     "members": [
+      "MDCU78|RoB|37",
+      "MDCU77|RoA|34",
+      "MDCU77|RoD|3.1"
+     ]
+    },
+    {
+     "id": "cp-bruise",
+     "title": "ตำแหน่งรอยช้ำ",
+     "trend": "ถามว่าตำแหน่งใดไม่ใช่อุบัติเหตุ",
+     "asked": [
+      "รอยช้ำแบบใดน่าสงสัย → ตอบ<b>ก้น แก้ม sacrum</b> หรือ<b>หลายระยะที่หู คอ ก้น</b>"
+     ],
+     "pattern": [
+      "<b>TEN-4-FACESp</b>: Torso, Ears, Neck ในเด็ก &lt; 4 ปี หรือรอยช้ำใด ๆ ใน ≤ 4 เดือน + Frenulum, Angle of jaw, Cheek (ส่วนนิ่ม), Eyelid, Subconjunctiva, patterned",
+      "อุบัติเหตุ: ปุ่มกระดูกด้านหน้า (หน้าแข้ง เข่า ศอก หน้าผาก)"
+     ],
+     "pearls": [
+      "สีของรอยช้ำบอกอายุแผลแม่นยำไม่ได้",
+      "รอยเขียวเทาที่ก้นแต่เกิด = dermal melanocytosis"
+     ],
+     "members": [
+      "MDCU77|RoA|72",
+      "MDCU77|RoD|15.2",
+      "MDCU74|RoA|30"
+     ]
+    },
+    {
+     "id": "cp-aht",
+     "title": "Abusive head trauma",
+     "trend": "ถามไปกลับระหว่าง subdural กับ retinal hemorrhage",
+     "asked": [
+      "ทารก 4 เดือนซึม retinal hemorrhage หลายชั้น จะพบอะไรร่วม → ตอบ<b>subdural hemorrhage</b>",
+      "บาดเจ็บศีรษะ สิ่งใดสนับสนุน AHT มากที่สุด → ตอบ<b>extensive retinal hemorrhages</b>"
+     ],
+     "pattern": [
+      "เขย่า → <b>bridging vein</b> ฉีก → subdural + retinal hemorrhage หลายชั้นถึงขอบจอตา + encephalopathy",
+      "ทำ: CT brain ก่อนเมื่อไม่คงที่, จักษุตรวจ dilated fundus, skeletal survey, coagulation"
+     ],
+     "pearls": [
+      "Epidural hematoma มักเป็นอุบัติเหตุกระแทกตรง"
+     ],
+     "members": [
+      "MDCU78|RoB|61",
+      "MDCU77|RoD|15.1",
+      "MDCU69|RoB|100"
+     ]
+    },
+    {
+     "id": "cp-burn",
+     "title": "แผลบุหรี่จี้ → abuse ชนิดที่พบร่วม",
+     "trend": "ปี 77–78",
+     "asked": [
+      "เด็กร่าเริง แผลกลมขนาดเท่ากันหลายแผล พ่อแม่อธิบายไม่ได้ ถ้าซักต่อจะพบอะไร → ตอบ<b>emotional abuse</b>"
+     ],
+     "pattern": [
+      "แผลบุหรี่: กลม ขอบชัด ราว 8–10 mm ลึกเท่ากัน หลายแผล ในที่เด็กเอื้อมไม่ถึง",
+      "ถูกทำร้ายร่างกายมักมี emotional abuse ร่วม (poly-victimization)"
+     ],
+     "pearls": [
+      "Bullous impetigo คล้ายได้ แต่ขนาดไม่เท่ากันและตื้น"
+     ],
+     "members": [
+      "MDCU78|RoA|37",
+      "MDCU77|RoA|71"
+     ]
+    },
+    {
+     "id": "cp-sexual",
+     "title": "Sexual abuse: ทำอะไรก่อน",
+     "trend": "ปี 73 และ 77",
+     "asked": [
+      "พ่อพาลูกสาวเลือดออกทางช่องคลอด อ้างกระแทกขอบโต๊ะหรืออธิบายไม่ได้ สัญญาณชีพคงที่ → ตอบ<b>แยกเด็กจากผู้ปกครองแล้วคุย / ตรวจในที่ปลอดภัย</b>"
+     ],
+     "pattern": [
+      "คำถามปลายเปิด ไม่ชี้นำ จดคำพูดเด็กตรงตัว → ตรวจโดยผู้ชำนาญ เก็บหลักฐาน ตรวจ STI / ตั้งครรภ์ตามวัย พิจารณา HIV PEP ภายใน 72 ชม. → แจ้งทีมคุ้มครองเด็ก"
+     ],
+     "pearls": [
+      "ช็อกหรือเลือดออกมาก → กู้ชีพและห้ามเลือดก่อน",
+      "ตรวจอวัยวะเพศปกติไม่ได้ตัด sexual abuse"
+     ],
+     "members": [
+      "MDCU77|RoD|21.1",
+      "MDCU73|RoD|45"
+     ]
+    },
+    {
+     "id": "cp-hair",
+     "title": "ผมร่วงจากถูกดึง",
+     "trend": "ปี 77",
+     "asked": [
+      "เพื่อนดึงผมบ่อย หย่อมผมสั้นยาวไม่เท่ากัน จุดดำที่โคน ไม่มีขุยหรืออักเสบ → ตอบ<b>traumatic alopecia</b>"
+     ],
+     "pattern": [
+      "Alopecia areata: ผิวเรียบ exclamation mark hair · tinea capitis: ขุย ต่อมน้ำเหลืองโต KOH บวก"
+     ],
+     "pearls": [
+      "จุดดำที่โคนผมพบใน tinea ได้ ดูขุยและประวัติประกอบ"
+     ],
+     "members": [
+      "MDCU77|RoB|50"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "ครอบครัว สังคม และการสื่อสาร",
+   "sections": [
+    {
+     "id": "cp-abandoned",
+     "title": "เด็กถูกทิ้งและการรับบุตรบุญธรรม",
+     "trend": "เด็กถูกทิ้งซ้ำสาม rotation (71–72)",
+     "asked": [
+      "ทารกถูกทิ้ง แข็งแรงแล้ว หาญาติไม่พบ ส่งไปไหน → ตอบ<b>สถานสงเคราะห์เด็กของรัฐหรือมูลนิธิ</b>",
+      "ครอบครัวใดพร้อมรับบุตรบุญธรรมที่สุด → ตอบ<b>คู่ที่มีบุตรยาก อายุ 30 กว่า สุขภาพดี งานมั่นคง</b>"
+     ],
+     "pattern": [
+      "โรงพยาบาลยกเด็กให้ใครเองไม่ได้: นักสังคมสงเคราะห์แจ้งพนักงานเจ้าหน้าที่ → บ้านพักเด็กและครอบครัว / สถานสงเคราะห์",
+      "กฎหมายไทย: ผู้รับอายุ <b>≥ 25 ปี และแก่กว่าเด็ก ≥ 15 ปี</b>, คู่สมรสยินยอม, ทดลองเลี้ยงดูผู้เยาว์ ≥ 6 เดือน"
+     ],
+     "pearls": [
+      "ต้นฉบับบางปีมีช้อย foster family ซึ่งหลักสากลให้มาก่อนสถานสงเคราะห์ถ้ารัฐจัดให้ได้ แต่คีย์เก่าตอบสถานสงเคราะห์",
+      "คำตอบเรื่องครอบครัวที่พร้อม ความมั่นใจปานกลาง คีย์ใส่เครื่องหมายคำถาม"
+     ],
+     "members": [
+      "MDCU72|RoD|x17",
+      "MDCU71|RoA|x23",
+      "MDCU71|RoB|x2",
+      "MDCU69|RoC|38"
+     ]
+    },
+    {
+     "id": "cp-ecological",
+     "title": "Socio-ecological model: ปัญหาอยู่ระดับไหน",
+     "trend": "ปี 72–73 คำตอบเดิมทุกครั้ง",
+     "asked": [
+      "เด็กถูกพ่อเลี้ยงทำร้าย ย้ายไปอยู่ยาย ยายดูแลไม่ไหวจึงกลับบ้านแล้วถูกทำร้ายซ้ำ → ตอบ<b>familial</b>",
+      "อาเจียนเป็นเลือด 9 ชม. จึงพามา ทั้งที่บ้านใกล้และมีรถ → ตอบ<b>familial</b>"
+     ],
+     "pattern": [
+      "ระดับ: individual → <b>family / relationship</b> → community → society",
+      "หาว่า<b>อะไรเปลี่ยนก่อนเกิดเหตุ</b> และใครตัดสินใจ: ผู้ดูแล = familial; ไม่มีโรงพยาบาลหรือรถ = community; กฎหมาย / ความเชื่อ = society"
+     ],
+     "pearls": [
+      "MDCU73 ไฟล์ไม่มีคีย์ เว็บตอบตาม MDCU72 ที่มีคีย์"
+     ],
+     "members": [
+      "MDCU73|RoB|17",
+      "MDCU72|RoA|21",
+      "MDCU72|RoD|x22"
+     ]
+    },
+    {
+     "id": "cp-comm",
+     "title": "พ่อแม่ช็อก ปฏิเสธการรักษา หรืออยากใช้สมุนไพร",
+     "trend": "ปี 76–78 โจทย์ leukemia ทั้งหมด",
+     "asked": [
+      "เพิ่งทราบว่าลูกเป็น ALL พ่อแม่สิ้นหวัง ปฏิเสธการรักษา → ตอบ<b>explore the parents' feelings and concerns</b>",
+      "อยากใช้สมุนไพรแทนเคมีบำบัด → ตอบ<b>คุยข้อดีข้อเสียของทั้งสองทาง</b>"
+     ],
+     "pattern": [
+      "SPIKES: หลังแจ้งข่าว (Knowledge) คือ <b>Emotion / Empathy</b> ก่อน Strategy",
+      "ALL เด็กหายได้ราว 85–90% ด้วยเคมีบำบัด ใช้ข้อมูลนี้หลังรับฟังแล้ว",
+      "ยังปฏิเสธและเด็กเสี่ยงถึงชีวิต → ทีม / ethics / กลไกคุ้มครองเด็ก"
+     ],
+     "pearls": [
+      "ช้อยหลอก: ให้ข้อมูลเพิ่มทันที, บอกว่าไม่ต้องกังวล, แจ้งความ, ปล่อยตามใจ"
+     ],
+     "members": [
+      "MDCU78|RoD|40",
+      "MDCU77|RoA|65",
+      "MDCU76|RoB|24"
+     ]
+    },
+    {
+     "id": "cp-neglect",
+     "title": "Educational neglect และการตีลูก",
+     "trend": "ปี 76",
+     "asked": [
+      "เรียนไม่ดี วาด diamond ได้ ไปเรียนสัปดาห์ละ 2 วันเพราะพ่อแม่ติดเหล้าไม่พาไป → ตอบ<b>educational neglect</b>",
+      "8 ขวบอยู่ไม่นิ่ง แม่ตีเพราะซน ไม่มีบาดแผล → ตอบ<b>แนะนำไม่ตี สอน positive discipline และประเมิน ADHD</b>"
+     ],
+     "pattern": [
+      "วาด diamond ได้ = visuomotor ราว 6–7 ปี สติปัญญาไม่น่าช้า",
+      "Neglect: physical, medical, educational, emotional, supervisory",
+      "AAP ไม่แนะนำการตี: ชมพฤติกรรมดี, time-out, ผลที่ตามมาสม่ำเสมอ"
+     ],
+     "pearls": [
+      "เคสการตีไม่มีคีย์ในไฟล์ ถ้าถามแค่วินิจฉัยอาจเป็น ADHD"
+     ],
+     "members": [
+      "MDCU76|RoA|11",
+      "MDCU76|RoB|46"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "ป้องกันอุบัติเหตุและสารพิษ",
+   "sections": [
+    {
+     "id": "cp-poison-prev",
+     "title": "ป้องกันเด็กกินสารพิษหรือยา",
+     "trend": "ปี 66–70",
+     "asked": [
+      "กินน้ำยาล้างพื้น ป้องกันซ้ำอย่างไร → ตอบ<b>เก็บในตู้ที่ล็อก ภาชนะเดิม พ้นมือเด็ก</b>",
+      "ทารกวัยหัดเดินกินยาเกิน พ่อแม่มีลูก 3 คน ปัจจัยใด → ตอบ<b>ขาดการดูแลใกล้ชิดและเก็บยาไม่ปลอดภัย</b>"
+     ],
+     "pattern": [
+      "อายุเสี่ยงสุด <b>1–3 ปี</b>: เดิน ปีน เอาของเข้าปาก แต่ไม่รู้อันตราย",
+      "มาตรการที่ไม่พึ่งความจำของเด็กได้ผลกว่าการสอน: ตู้ล็อก, ฝาเปิดยาก, ขวดเดิมมีฉลาก"
+     ],
+     "pearls": [
+      "MDCU67 คีย์เลือก \"พ่อแม่ไม่มีเวลาให้\" เว็บเลือกขาดการดูแล + ที่เก็บยา เพราะใกล้เหตุกว่าและแก้ได้",
+      "ห้ามถ่ายใส่ขวดน้ำดื่ม"
+     ],
+     "members": [
+      "MDCU70|RoB|57",
+      "MDCU68|RoA|17",
+      "MDCU67|RoD|Am15",
+      "MDCU66|RoC|P2.2"
+     ]
+    },
+    {
+     "id": "cp-carseat",
+     "title": "คาร์ซีตตามวัย",
+     "trend": "ปี 67–69 เปลี่ยนแค่อายุ",
+     "asked": [
+      "9 เดือน / 1 ปี / 2 ปีที่ยังไม่เกินพิกัด → ตอบ<b>rear-facing ที่เบาะหลัง</b>",
+      "1 ปี ระดับสายรัด → ตอบ<b>ที่ไหล่หรือต่ำกว่าไหล่</b>",
+      "4 ปี เกินพิกัด rear-facing → ตอบ<b>forward-facing มี harness เบาะหลัง สายที่ไหล่หรือสูงกว่า</b>"
+     ],
+     "pattern": [
+      "AAP 2018: <b>rear-facing นานที่สุด</b>จนเกินน้ำหนัก / ส่วนสูงของที่นั่ง (ไม่มีเกณฑ์อายุ 2 ปีแล้ว) → forward-facing + harness → booster จนเข็มขัดพอดี (ราว 145 cm) → เบาะหลังถึง 13 ปี",
+      "ห้ามวาง rear-facing หน้าถุงลม"
+     ],
+     "pearls": [
+      "สายรัด: หันหลัง = ต่ำ, หันหน้า = สูง"
+     ],
+     "members": [
+      "MDCU69|RoB|x10",
+      "MDCU68|RoA|35",
+      "MDCU67|RoA|x7",
+      "MDCU67|RoD|Am11"
+     ]
+    },
+    {
+     "id": "cp-safety1y",
+     "title": "ความปลอดภัยเด็ก 1 ปี: baby walker",
+     "trend": "ปี 69",
+     "asked": [
+      "คำแนะนำใดถูกในเด็ก 1 ปี → ตอบ<b>ไม่แนะนำรถหัดเดิน (infant walker)</b>"
+     ],
+     "pattern": [
+      "Walker: ตกบันได น้ำร้อนลวก จมน้ำ และไม่ช่วยให้เดินเร็วขึ้น",
+      "ของเล่นชิ้นเล็กและอาหารกลมแข็ง = เสี่ยงสำลัก"
+     ],
+     "pearls": [
+      "คีย์ไฟล์เลือกช้อยของเล่นชิ้นเล็ก เว็บไม่เห็นด้วยเพราะเสี่ยงสำลัก"
+     ],
+     "members": [
+      "MDCU69|RoB|33"
+     ]
+    },
+    {
+     "id": "cp-fasd",
+     "title": "แม่ใช้สารเสพติดอยากตั้งครรภ์",
+     "trend": "ปี 68",
+     "asked": [
+      "สารใดมีหลักฐานแรงที่สุดว่าทำลายสมองและโครงสร้างทารกถาวร → ตอบ<b>alcohol</b>"
+     ],
+     "pattern": [
+      "FASD: philtrum เรียบ, ริมฝีปากบนบาง, palpebral fissure สั้น, ตัวเล็ก, สมองเล็ก; ไม่มีปริมาณหรือไตรมาสที่ปลอดภัย"
+     ],
+     "pearls": [
+      "คีย์ไฟล์ตอบช้อยอื่น เว็บเติม alcohol และปรับคำถาม ความมั่นใจปานกลาง"
+     ],
+     "members": [
+      "MDCU68|RoC|86"
+     ]
+    }
+   ]
+  }
+ ]
+});

@@ -110,7 +110,7 @@ SUMM.push({tag:"Respiratory", title:"Respiratory",
        asked:["โจทย์ให้ 2 เดือน ไข้ ไอ wheeze + <b>น้ำหนักไม่ขึ้น เหงื่อออกตอนดูดนม holosystolic murmur LLSB ตับโต</b> → ตอบ<b>large VSD with heart failure</b>","โจทย์ให้ tachypnea + tachycardia + wheeze + <b>hepatomegaly</b> → ตอบ<b>heart failure</b> (ไม่ใช่ RAD, bronchiolitis)"],
        pattern:["PVR ลดเมื่ออายุ 4–8 สัปดาห์ → L-to-R shunt มากขึ้น → ปอดคั่ง → cardiac wheeze","ส่ง CXR (cardiomegaly, ปอดคั่ง) + echo; furosemide 1 mg/kg, เพิ่มแคลอรี, ปรึกษาหัวใจ"],
        pearls:["Hyperinflation ดันตับลงได้ ให้ดู<b>ตับโตจริง + murmur + FTT + เหงื่อ</b>","MDCU78 ต้นฉบับจดแค่ไข้ murmur wheeze อาจถามแค่ส่งอะไร → CXR / echo"],
-       members:["MDCU69|RoB|x22","MDCU78|RoB|x7","MDCU69|RoB|22"]}]},
+       members:["MDCU69|RoB|x22","MDCU78|RoB|x7",]}]},
     {title:"Upper airway: croup, stridor และการติดเชื้อที่คอ", sections:[
       {id:"croup", title:"Viral croup: ให้คะแนนแล้วเลือก dexamethasone ± nebulized epinephrine",
        trend:"ถามการรักษาเมื่อมี stridor ขณะพัก",
