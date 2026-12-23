@@ -1272,14 +1272,15 @@ mark{background:#FFF176;color:#1a1a1a;border-radius:2px}mark.pk{background:#F8BB
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .iov .glsec .glh{color:#90CAF9}}
 :root[data-theme="dark"] .iov .glsec .glh{color:#90CAF9}
 /* recall text from the AC file under the question — collapsible, default closed (st.grayOpen) */
-details.gbox{margin:8px 0 0;border-left:2px solid var(--rule);padding-left:12px}
-details.gbox>summary{cursor:pointer;color:var(--muted);font-size:13.5px;list-style:none;padding:2px 0;user-select:none;display:flex;flex-wrap:wrap;align-items:center;gap:4px 8px}
-details.gbox>summary::-webkit-details-marker{display:none}
-details.gbox>summary .gt::before{content:"▸";display:inline-block;width:1em;transition:transform .15s}
-details.gbox[open]>summary .gt::before{transform:rotate(90deg)}
-details.gbox .gwarn{font-size:12px;opacity:.75;margin-left:4px}
-details.gbox>.gray{border-left:0;padding-left:0;margin:4px 0 0}
-details.gbox .chip.gdef{font-size:12px;padding:0 9px;line-height:1.6;white-space:nowrap;color:var(--muted)}
+/* 23 Dec 2026: the recall box is a plain div + header (was <details>/<summary>, suspected of freezing iPad Safari on old-exam pages) — same look */
+.gbox{margin:8px 0 0;border-left:2px solid var(--rule);padding-left:12px}
+.gbox>.gsum{cursor:pointer;color:var(--muted);font-size:13.5px;padding:2px 0;user-select:none;-webkit-user-select:none;display:flex;flex-wrap:wrap;align-items:center;gap:4px 8px}
+.gbox>.gsum .gt::before{content:"▸";display:inline-block;width:1em;transition:transform .15s}
+.gbox.open>.gsum .gt::before{transform:rotate(90deg)}
+.gbox .gwarn{font-size:12px;opacity:.75;margin-left:4px}
+.gbox>.gray{border-left:0;padding-left:0;margin:4px 0 0}
+.gbox:not(.open)>.gray{display:none}
+.gbox .chip.gdef{font-size:12px;padding:0 9px;line-height:1.6;white-space:nowrap;color:var(--muted)}
 /* 22 Nov 2026: ใส่รูปเองในสถานี OSCE ที่ไม่มีรูป (ทุก round) */
 details.ospic{margin:6px 0 10px;padding:6px 10px;border:1px dashed var(--rule);border-radius:6px;font-size:13px}
 details.ospic summary{cursor:pointer;color:var(--muted)}

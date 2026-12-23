@@ -3422,13 +3422,16 @@ const grayDef=ty=>{ty=GRAY_TN[ty]?ty:"MCQ";const g=st.grayOpen;if(g&&typeof g===
 /* one chip right of the title: shows the current default of this tab, tap = switch it (fits on one line on a phone) */
 const grayChip=(d,ty)=>{ty=GRAY_TN[ty]?ty:"MCQ";return `<button type="button" class="chip gdef" data-gdef="${d?0:1}" data-gty="${ty}" title="ค่าเริ่มต้นของทุกข้อในแท็บ ${ty} (แยกจากแท็บอื่น) — แตะเพื่อสลับ">ค่าเริ่มต้น ${ty}: ${d?"เปิด":"ปิด"}</button>`;};
 function grayBox(t,k,cls,ty){if(!t)return "";ty=GRAY_TN[ty]?ty:"MCQ";const o=Object.prototype.hasOwnProperty.call(grayU,k)?grayU[k]:grayDef(ty),d=grayDef(ty);
-  return `<details class="gbox${cls?" "+cls:""}" data-grk="${esc(k)}" data-gty="${ty}"${o?" open":""}><summary><span class="gt">📄 ข้อความในไฟล์ <span class="gwarn">อาจมีเฉลย/คำใบ้</span></span>${grayChip(d,ty)}</summary><p class="gray">${esc(t)}</p></details>`;}
-document.addEventListener("toggle",e=>{const d=e.target;if(d&&d.classList&&d.classList.contains("gbox"))grayU[d.dataset.grk]=d.open;},true);
+  return `<div class="gbox${cls?" "+cls:""}${o?" open":""}" data-grk="${esc(k)}" data-gty="${ty}"><div class="gsum" role="button" aria-expanded="${o?"true":"false"}"><span class="gt">📄 ข้อความในไฟล์ <span class="gwarn">อาจมีเฉลย/คำใบ้</span></span>${grayChip(d,ty)}</div><p class="gray">${esc(t)}</p></div>`;}
+/* 23 Dec 2026: plain div instead of <details> (iPad Safari froze on old-exam pages — the only pages with this box) · tap the header = open/close */
+const graySet=(x,on)=>{x.classList.toggle("open",on);const h=x.querySelector(":scope>.gsum");if(h)h.setAttribute("aria-expanded",on?"true":"false");};
+document.addEventListener("click",e=>{const t=e.target;if(!t||!t.closest||t.closest("[data-gdef]"))return;const h=t.closest(".gbox>.gsum");if(!h)return;
+  const x=h.parentElement,on=!x.classList.contains("open");graySet(x,on);grayU[x.dataset.grk]=on;});
 document.addEventListener("click",e=>{const b=e.target&&e.target.closest&&e.target.closest("[data-gdef]");if(!b)return;e.preventDefault();
-  const on=b.dataset.gdef==="1",ty=GRAY_TN[b.dataset.gty]?b.dataset.gty:"MCQ",me=b.closest("details.gbox");
+  const on=b.dataset.gdef==="1",ty=GRAY_TN[b.dataset.gty]?b.dataset.gty:"MCQ",me=b.closest(".gbox");
   const g={};Object.keys(GRAY_TN).forEach(x=>g[x]=grayDef(x));g[ty]=on;st.grayOpen=g;save();
-  document.querySelectorAll("details.gbox").forEach(x=>{if((x.dataset.gty||"MCQ")!==ty)return;if(x!==me){x.open=on;delete grayU[x.dataset.grk];}x.querySelectorAll("[data-gdef]").forEach(c=>c.outerHTML=grayChip(on,ty));});   /* the box being used stays as it is; every other box of this tab follows the new default */
-  if(me)grayU[me.dataset.grk]=me.open;
+  document.querySelectorAll(".gbox").forEach(x=>{if((x.dataset.gty||"MCQ")!==ty)return;if(x!==me){graySet(x,on);delete grayU[x.dataset.grk];}x.querySelectorAll("[data-gdef]").forEach(c=>c.outerHTML=grayChip(on,ty));});   /* the box being used stays as it is; every other box of this tab follows the new default */
+  if(me)grayU[me.dataset.grk]=me.classList.contains("open");
   toast(`ค่าเริ่มต้น ${ty}: ${on?"เปิด":"ปิด"}ข้อความในไฟล์ทุกข้อ`);});
 const shuffle=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]];}return a;};
 
