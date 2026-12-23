@@ -187,7 +187,7 @@ if SPLIT and not PACK:   # website: the page holds only its shell, so an extensi
     # (Thai + Latin merged, made from @fontsource with fontTools) in OUT/fonts/, instead of Google Fonts' many unicode-range pieces —
     # an iPad froze 5–37 s on old-exam answer pages with key pictures + the Google web fonts, and did not with either one switched off
     os.makedirs(os.path.join(OUT,'fonts'),exist_ok=True);ff=''
-    for fam,stem,ws in (('IBM Plex Sans Thai','ibm-plex-sans-thai',(400,500,600)),('Chakra Petch','chakra-petch',(500,600,700))):
+    for fam,stem,ws in (('IBM Plex Sans Thai','ibm-plex-sans-thai',(400,500,600)),('Chakra Petch','chakra-petch',(500,600,700)),('Kanit','kanit',(500,600)),('Sarabun','sarabun',(400,700))):   # Kanit + Sarabun: only the CTA checklist page uses them, so other pages never download them
         for w in ws:
             fn=f'{stem}-{w}.woff2';b_=open(os.path.join('site','fonts',fn),'rb').read();shutil.copy(os.path.join('site','fonts',fn),os.path.join(OUT,'fonts',fn))
             ff+=f"@font-face{{font-family:'{fam}';font-style:normal;font-weight:{w};font-display:swap;src:url('fonts/{fn}?v={hashlib.md5(b_).hexdigest()[:8]}') format('woff2')}}\n"
