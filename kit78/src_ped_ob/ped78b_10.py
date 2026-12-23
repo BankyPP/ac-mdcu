@@ -40,7 +40,7 @@ summary=["Dysentery: <b>ไข้ + มูกเลือด + ปวดเบ�
 "Salmonella non-typhi: <b>ไม่ให้ยาในเด็กแข็งแรง</b> ให้ใน &lt;3 เดือน ภูมิต่ำ หรือ thalassemia",
 "EHEC O157: <b>เลือดมากแต่ไข้ต่ำ</b> เลี่ยง antibiotic และ antimotility เฝ้า HUS 5–10 วัน",
 "Amebiasis: <b>trophozoite กิน RBC</b> → metronidazole แล้วตามด้วย paromomycin",
-"ทุกราย: <b>ORS osmolarity ต่ำ + zinc 20 mg/วัน 10–14 วัน</b> (10 mg ถ้า &lt;6 เดือน) ให้อาหารต่อ"],
+"ทุกราย: <b>ORS osmolarity ต่ำ + zinc 10–14 วัน</b> (WHO 2024 ใช้ 5 mg/วัน เดิม 20 mg) ให้อาหารต่อ"],
 opinion="เห็นด้วยกับคำตอบ C <b>ความมั่นใจสูง</b> — คีย์เขียนแบบไม่แน่ใจว่า <b>\"Stool มั้ย\"</b> เพราะช้อยที่จดมามีแค่ UA กับ H/C แต่ตามหลัก IDSA มูกเลือด + ไข้เป็นข้อบ่งชี้ stool culture ชัดเจน",
 variants=["เด็ก 3 ปีไข้ 40 °C ชัก แล้วถ่ายมูกเลือด → <b>Shigella ให้ azithromycin หรือ ceftriaxone</b>",
 "เด็ก 4 ปีถ่ายเป็นเลือดมาก ไม่มีไข้ 6 วันต่อมาซีด ปัสสาวะน้อย → <b>HUS จาก EHEC</b>",
