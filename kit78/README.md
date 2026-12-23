@@ -1,6 +1,9 @@
 # kit78 — ทำให้ "ทุกวอร์ดที่อัพข้อสอบเก่า" ได้เฉลยระดับ Subspe 78 / Gen Sx อัตโนมัติ (ผู้ใช้สั่ง 28 พ.ย. 2026 12:31)
 มาตรฐาน: project doc `kit/มาตรฐานเฉลย-แบบ78-GenSx.md` · ด่าน build: `tools/explain_quality.js` (DEPTH78) + `tools/explain_gate.js`
 
+## แหล่งอ้างอิงตามวอร์ด
+- **OB-GYN MDCU → `kit78/REFS_OBGYN.md` (บังคับอ่าน)** · วอร์ดอื่น: guideline/textbook ล่าสุด (T) > สไลด์ (L) > resource (R) > โน้ต (N)
+
 ## ด่านที่บังคับเอง (ไม่ต้องจำ)
 - `python3 tools/explain_build.py <DIR>` ตรวจ**ทุกข้อในแพตช์ `parts/explain/<DIR>/zq*.json` และ `zz*.json`** ด้วย DEPTH78 — ไม่ผ่านแม้ข้อเดียว = build หยุด ห้าม push
   - DEPTH78: interp ≥120 · why ≥350 · ทุกช้อยผิด ≥110 + มี "จะถูกถ้า/ไม่มีสถานการณ์ใด/ข้อความถูก" · trap ≥130 · summary ≥5 bullet รวม ≥550 · opinion ≥120 · variants ≥4 ข้อ รวม ≥300 · mnemonic + guide ไม่ว่าง · ห้าม "นอกสไลด์" / "จะถูกถ้าคำถาม"

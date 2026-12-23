@@ -6,6 +6,11 @@
 - **YUZU ครบ 412 ข้อ** (zqYZ_01a, 01–17 = 411 + zq00 1) · **รวม OB-GYN 739/739 ครบทุกปี**
 - zq00_approved.json = 3 ข้อที่อนุมัติแล้ว (78C ANC 7 · 79B Puerperium 1 · YUZU 10.12)
 - วิธีที่ใช้ได้เร็ว: แชทหลักเขียน 6 ข้อแรก → fork 2 ชุด + แชทหลักเขียนชุดที่ 3 พร้อมกัน (~5–6 นาที/16 ข้อ) → แชทหลักอ่านตรวจทุกชุด
+## รอบ RTCOG (23 ธ.ค. 2026 เย็น · ผู้ใช้สั่งยึด RTCOG)
+- แพตช์ zqZ_00–06 (สคริปต์ obrt_0–6.py → ต้องรัน `kit78/rt_fix.py` ต่อเสมอ) แก้ 259 ข้อ · อ้าง RTCOG 226 ข้อ (เดิม 0) · ข้อที่ไม่มี RTCOG/ACOG/Williams เหลือ 105 (เดิม 170) เพราะเป็น anatomy, สถิติ, HIV/STI ของ CDC, GTD ฯลฯ หรือ CPG ที่ยังเปิดไม่ได้
+- ไม่ได้เปลี่ยนคำตอบข้อใด · ข้อที่ RTCOG กระทบคำตอบ ให้ผู้ใช้เช็กสไลด์: 78B 32 (NDDG = ปกติ แต่ RTCOG = GDM · โจทย์ระบุ NDDG) · YUZU 42.7 (RTCOG ทำ McRoberts + suprapubic พร้อมกัน คีย์ B จึงมีเหตุผล) · YUZU 20.1 (แผนภูมิ RTCOG 2563 หนุนผ่าคลอดเมื่อปากมดลูกไม่พร้อม = ช้อย B) · 78C Hypertensive 1 (B หรือ C) · 35.6, 35.14 (RTCOG ยอมรับมากกว่า 1 ช้อย) · 35.13 (ACOG 2025 ให้เสนอทางลดปวด)
+- รอ PDF จากผู้ใช้: OB 69-046, 68-041, 68-040, 69-044, GY 68-038, 68-037, 69-040, 63-015, 64-017, 64-018
+- % รกเกาะลึก (OB 67-037) อ่านผ่านตัวสรุป ยังไม่ยืนยันว่านับ "เคยผ่า" หรือ "ผ่าครั้งนี้"
 ## คำตอบเว็บต่างจากคีย์ (79B)
 - Fetal surveillance 2: คีย์ A cord compression · เว็บ B uteroplacental insufficiency (คีย์ผิด)
 - อื่น ๆ 3: คีย์ D 90% · เว็บ A 33% (คำนวณได้ 45/140 = 32%)
@@ -37,7 +42,7 @@
 - ACOG Committee Statement 26 Maternal Immunizations 2026 (flu ทุกไตรมาส · Tdap 27–36 · RSV 32–36+6) · ACOG cervical screening เม.ย. 2026 (30–65 ปี HPV ทุก 5 ปีเป็นหลัก) · ASCCP 2019 ยังใช้อยู่ · ACOG RhIG <12 สัปดาห์ งดได้ (2024) · ACOG CC5 EIN 2023
 - ยังเป็นฉบับปัจจุบัน: PB 222 preeclampsia · PB 226 aneuploidy · PB 227 FGR · PB 231 multifetal · PB 146 postterm · CO 713 steroid · CO 518 IPV + USPSTF IPV 2025 · SMFM #37 vasa previa (reaffirmed 2024)
 - WHO/FIGO/ICM PPH ต.ค. 2025 (300 mL + vital signs ผิดปกติ · ATB prophylaxis เมื่อล้วงรก) · CDC STI 2021 ยังใช้อยู่ · DHHS perinatal HIV มี.ค. 2026 · FIGO GTD 2025 + EOTTD/ESGO 2025 · AUA Vasectomy 2026 (ตรวจน้ำอสุจิได้ตั้งแต่ 8 สัปดาห์ · RNMS ≤100,000/mL)
-- ยังไม่ได้อ่าน: Williams 27e (ห้ามอ้างตัวเลข) · แนวทาง HIV ไทยฉบับใหม่ปี 2568 (พบแค่ถูกอ้างถึง ยังไม่เจอต้นฉบับ) · RTCOG CPG ฉบับเต็มค้นไม่เจอ
+- ยังไม่ได้อ่าน: Williams 27e (ห้ามอ้างตัวเลข) · แนวทาง HIV ไทยฉบับใหม่ปี 2568 (พบแค่ถูกอ้างถึง ยังไม่เจอต้นฉบับ) · RTCOG เปิดได้แล้ว ดู kit78/REFS_OBGYN.md
 - เพิ่มรอบ 78B: ACOG menopause ต.ค. 2026 (HT สำหรับ VMS) + FDA ถอด boxed warning พ.ย. 2025 · ESC CVD & pregnancy 2025 (บทคัดย่อ) · ACOG BV partner therapy ต.ค. 2025 (เฉพาะเป็นซ้ำ) · SMFM #70 short cervix 2024 (≤20 mm progesterone · 21–25 พิจารณา) · SMFM #72 TTTS 2024 · IUGA OASI 2026 · RCOG GTG 69 2024 · Endocrine Society DM & pregnancy 2025 · US MEC 2024 (DVT เสี่ยงซ้ำ: CHC 4 · DMPA 3 · LNG-IUD/implant/POP 2 · Cu 1) · AUA stone 2026 · PB 178/189/190/192/193 ยังใช้อยู่ (critical titer 1:16 · Kell 1:4)
 - เพิ่มรอบ 78C/D: ACOG Clinical Consensus 4 UTI 2023 (ASB 5–7 วัน · pyelo รับไว้ รวม 14 วัน) · ACOG CPU IAI ก.ค. 2024 · ASRM RPL 2026 (≥2 ครั้ง) · ESGO–ESTRO–ESP endometrial 2025 · US SPR 2024 (ลืมยาคุม · EC มีแค่ Cu-IUD) · SMFM #52 FGR · DHHS prepregnancy HIV · IOM 2009 ยังใช้อยู่ · fFN เลิกผลิต (NHS England)
 - PB 226 ถูกแทนด้วย **ACOG Practice Advisory: Screening for Fetal Chromosomal Abnormalities (ม.ค. 2026)** (ยืนยันจากพอดแคสต์สรุป ยังไม่ได้เปิดต้นฉบับ) · CPG 11 (ก.พ. 2026) ครอบเฉพาะการวินิจฉัย endometriosis ยังไม่พบว่าแทน CO 760 · MgSO4 >9/>12/>30 mg/dL ตรงแหล่งอ้างอิง

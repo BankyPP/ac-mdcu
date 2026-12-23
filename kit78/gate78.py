@@ -28,5 +28,9 @@ for p in sys.argv[2:]:
     if re.search('คีย์.*(ไม่ตรง|ต่าง)|Claude ตอบ',T(q.get('key'))+T(q.get('notes'))) and 'คีย์' not in T(q.get('opinion'))+T(q.get('trap')):e('คำตอบเว็บ ≠ คีย์ แต่ opinion/trap ไม่บอกคีย์')
     b=BAN.findall(json.dumps({f:v.get(f) for f in OKF-{'notes','kimg','src'}},ensure_ascii=False))
     if b:e(f'คำต้องห้าม {sorted(set(b))}')
+if any('data_obgyn' in p for p in sys.argv[2:]):
+  D={k:v for p in sys.argv[2:] for k,v in json.load(open(p)).items() if 'guide' in v}
+  n=[k for k,v in D.items() if not re.search('RTCOG|ACOG|Williams',v['guide'])]
+  if n:print(f'⚠ เตือน (ไม่บล็อก): {len(n)} ข้อไม่มี RTCOG/ACOG/Williams ใน guide — อ่าน kit78/REFS_OBGYN.md แล้วเช็กว่าไม่มีแหล่งลำดับ 1 จริง:',' · '.join(n[:15]))
 print('\n'.join(err) if err else 'OK',len(err))
 sys.exit(1 if err else 0)

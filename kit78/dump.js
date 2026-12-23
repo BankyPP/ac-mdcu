@@ -8,3 +8,5 @@ const F=['ro','set','orig','stem','opts','ans','key','notes','img','imgNote','ki
 const out={};for(const q of QB){const k=q.set+'|'+(q.ro||'')+'|'+q.orig,n=oc.get(q),key=cnt[k]>1?k+'@p'+q.page+(cp[k+'@'+q.page]>1?'#'+n:''):k;
  const o={};F.forEach(f=>{if(q[f]!==undefined)o[f]=q[f]});out[key]=o;}
 require('fs').writeFileSync(OUT,JSON.stringify(out));console.log(Object.keys(out).length,'ข้อ →',OUT);
+
+if(/data_obgyn$/.test(process.argv[2]||'')&&!/^si/.test(process.argv[2]))console.log('📚 OB-GYN MDCU: อ่าน kit78/REFS_OBGYN.md ก่อนเขียนเฉลย (RTCOG ไทย · ACOG · Williams = ลำดับ 1)');
