@@ -54,7 +54,7 @@ WEBSPR=SPLIT and not PACK and '--no-sprites' not in sys.argv   # website: images
 if PACK or WEBSPR:
     from PIL import Image
     groups={}
-    for k in imgs: groups.setdefault(re.sub(r'_[^_]*$','',k),[]).append(k)
+    for k in imgs: groups.setdefault((PACK and (m:=re.match(r'g[a-z]+1(?!30)\d\d(?=_)',k)) and m[0]) or re.sub(r'_[^_]*$','',k),[]).append(k)   # artifact: Gyne SI รวมเป็นชุดต่อปี (ไฟล์น้อยลง)
     os.makedirs(os.path.join(OUT,'img'),exist_ok=True)
     if WEBSPR:
         for f in glob.glob(os.path.join(OUT,'img','*')): os.remove(f)   # drop single images / old sheets

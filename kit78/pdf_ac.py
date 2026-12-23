@@ -14,7 +14,7 @@ for k in keys:
     q=D[k];a=q['ans'];st,ro,n=k.split('|')
     li=lambda x:'<ul>'+''.join(f'<li>{y}</li>' for y in x)+'</ul>'
     h.append(f'<div class="q"><h1>{title}</h1><div class="sub">ข้อสอบเก่า MCQ · ตัวอย่างเฉลยให้ตรวจ</div>')
-    h.append(f'<span class="num">{ro} ข้อ {n}</span><span class="tag">เฉลย {L[a]}</span><span class="tag">คีย์ในไฟล์: {q["key"].split(" (")[0]}</span>')
+    h.append(f'<span class="num">{st} {ro} ข้อ {n}</span><span class="tag">เฉลย {L[a]}</span><span class="tag">คีย์ในไฟล์: {q["key"].split(" (")[0]}</span>')
     h.append(f'<div class="stem">{q["stem"]}</div><ol class="op">'+''.join(f'<li class="{"ok" if i==a else ""}">{o}</li>' for i,o in enumerate(q['opts']))+'</ol>')
     h.append(sec('ตีความโจทย์',q['interp'])+sec(f'ทำไมตอบ {L[a]}',q['why'],'yel'))
     h.append(sec('ช้อยอื่นผิดเพราะ','<div class="wr">'+''.join(f'<p><b>{c}.</b> {v}</p>' for c,v in sorted(q['wrong'].items()))+'</div>'))
