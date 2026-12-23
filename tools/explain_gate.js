@@ -20,6 +20,14 @@ if(missing.length)console.log('❌ key ไม่ตรงข้อใด: '+miss
 if(bad.length){console.log(`❌ gate ${slug}: ${bad.length} ข้อในแพตช์ zq* ยังไม่ผ่านมาตรฐานระดับ 78 (kit/มาตรฐานเฉลย-แบบ78-GenSx.md · tools/explain_quality.js DEPTH78) — แก้ก่อน build/push`);
   bad.slice(0,40).forEach(([k,is])=>console.log('  '+k+' → '+is.map(x=>x.f+': '+x.m).join(' · ')));process.exit(1);}
 if(missing.length)process.exit(1);
+// ด่านตัวหนา (23 ธ.ค. 2026 — SI130 เคยขึ้นเว็บโดยไม่มีตัวหนา): โฟลเดอร์ที่มีไฟล์ _bold_required.txt ต้องมี <b> ทุกช่อง
+if(fs.existsSync(path.join(R,'parts/explain',slug,'_bold_required.txt'))){const nb=[];
+  for(const [k,qs] of hit)for(const q of qs){const f=[];for(const x of ['interp','why','trap','opinion'])if(!/<b>/.test(q[x]||''))f.push(x);
+    for(const [L,w] of Object.entries(q.wrong||{}))if(!/<b>/.test(w))f.push('wrong '+L);
+    for(const x of ['summary','variants'])(q[x]||[]).forEach((v,i)=>{if(!/<b>/.test(v))f.push(x+'['+i+']');});
+    if(f.length)nb.push(k+' → '+f.join(', '));}
+  if(nb.length){console.log(`❌ gate ${slug}: ${nb.length} ข้อตัวหนาไม่ครบทุกช่อง`);nb.slice(0,20).forEach(x=>console.log('  '+x));process.exit(1);}
+  console.log(`✅ ตัวหนาครบทุกช่องทุกข้อ (${hit.size} ข้อ)`);}
 // รายงานเทียบ Gen Sx (มัธยฐาน ตัวอักษร) — แนบให้ผู้ใช้ทุกครั้งที่ push
 const med=a=>{a=a.slice().sort((x,y)=>x-y);return a.length?a[a.length>>1]:0};
 const M={interp:q=>T(q.interp).length,why:q=>T(q.why).length,'wrong/ช้อย':q=>{const v=Object.values(q.wrong||{}).map(T);return v.length?Math.round(v.join('').length/v.length):0},trap:q=>T(q.trap).length,summary:q=>(q.summary||[]).map(T).join('').length,opinion:q=>T(q.opinion).length,variants:q=>(q.variants||[]).map(x=>T(typeof x==='string'?x:JSON.stringify(x))).join('').length};
