@@ -5,6 +5,10 @@
 ลำดับ: Ped 78 A→B→D → 77 A→B→D → 76 A→B→D → 75 D → 74 A→B→D → OB-GYN 79 B → 78 B→C→D → YUZU
 
 ## ความคืบหน้า (อัปเดต 23 ธ.ค. 2026)
+- **Ped 78 RoB ครบ 75/75** (zq78B_01–12) · รวม Ped 151/690 · ถัดไป Ped 78 RoD (50 ข้อ) แล้วส่ง PDF ปี 78 ก่อนเริ่มปี 77
+- opinion ต่างจากคีย์ 78B: ข้อ 4 (คีย์ D NS1 · เว็บ A CBC) · 14 (คีย์ C ATB · เว็บ A decubitus) · 46 (คีย์ D albumin+furosemide · เว็บ C furosemide) · 57 (คีย์ B? X-ray · เว็บ A ENT) · x6 ไฟล์ไม่มีคีย์ ไม่เห็นด้วยเต็มที่กับคำตอบเว็บ B (เอนไป A dextrose) · 17 คีย์ B,D (เว็บปรับช้อย D)
+- guideline ที่เช็คเพิ่ม: DHHS perinatal HIV มิ.ย. 2026 (เสี่ยงสูง = ZDV/3TC + NVP หรือ DTG) · CAH Endocrine Society 2018 ยังเป็นฉบับล่าสุด · ASH ITP 2026 ปรับเฉพาะผู้ใหญ่ เด็กใช้ 2019 · IDSA/PIDS CAP 2026 (เฉพาะ parapneumonic effusion) · WHO arboviral 2025 · AHA Kawasaki 2024 · AAP UTI ต.ค. 2026 (ยากิน + สั้นลง ≤7 วัน) · AAP AHT policy 2020 + technical report 2025
+- เขียนครั้งแรกมักได้ summary ~520 และ variants ~285 → ตั้งใจเขียน bullet ละ ~90 และ variant ละ ~80 ตัวอักษร
 - Ped 78 RoA ครบ 74/74 (zq78A_01–06 + zq00) · ถัดไป Ped 78 RoB ข้อ 1 → RoD แล้วส่ง PDF ตัวอย่างก่อนเริ่มปี 77
 - opinion ไม่เห็นด้วยกับคีย์: 78A ข้อ 61 (คีย์ C rub · เว็บ B คอโป่ง) · 78A ข้อ 69 (คีย์ D Chlamydia · เว็บ A pertussis)
 - สคริปต์: kit78/src_ped_ob/ped78a_0N.py + _save.py (from _save import save → save(P,'data_ped','zq78B_01')) · ap(n,field,i,text) ใช้เติมความยาวท้าย bullet
