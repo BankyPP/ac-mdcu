@@ -738,5 +738,17 @@ W.TOPIC={
 "YUZU||ปก.5":"Puberty, amenorrhea & menopause",
 "YUZU||ปก.6":"Puberty, amenorrhea & menopause",
 "YUZU||ปก.7":"Puberty, amenorrhea & menopause",
-"YUZU||ปก.8":"Puberty, amenorrhea & menopause"
+"YUZU||ปก.8":"Puberty, amenorrhea & menopause",
+"MDCU77|RoA|1":"Gynecologic anatomy",
+"MDCU77|RoA|2":"Medical diseases in pregnancy",
+"MDCU77|RoA|3":"Infections in pregnancy",
+"MDCU77|RoA|4":"Ethics, epidemiology & others",
+"MDCU77|RoA|5":"Infections in pregnancy",
+"MDCU77|RoA|6":"Sexual assault & sexual health",
+"MDCU77|RoA|7":"Infections in pregnancy",
+"MDCU77|RoA|8":"Infertility",
+"MDCU77|RoA|9":"Infertility",
+"MDCU77|RoA|10":"Puberty, amenorrhea & menopause",
+"MDCU77|RoA|11":"Vulvar & vaginal disease",
+"MDCU77|RoA|12":"Uterine & endometrial disease"
 };

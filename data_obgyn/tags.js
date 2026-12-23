@@ -738,5 +738,17 @@ W.TAGS={
 "YUZU||ปก.5":["Menopause","Reproductive endocrinology"],
 "YUZU||ปก.6":["Menopause","Vulva & vagina"],
 "YUZU||ปก.7":["Reproductive endocrinology"],
-"YUZU||ปก.8":["Menopause","Reproductive endocrinology"]
+"YUZU||ปก.8":["Menopause","Reproductive endocrinology"],
+"MDCU77|RoA|1":["Anatomy"],
+"MDCU77|RoA|2":["Medical disease in pregnancy","ANC"],
+"MDCU77|RoA|3":["Infection in pregnancy","Vaginitis & STI"],
+"MDCU77|RoA|4":["Medical disease in pregnancy"],
+"MDCU77|RoA|5":["Infection in pregnancy"],
+"MDCU77|RoA|6":["Sexual assault","Infection in pregnancy"],
+"MDCU77|RoA|7":["Infection in pregnancy","Vaginitis & STI"],
+"MDCU77|RoA|8":["Infertility","Reproductive endocrinology"],
+"MDCU77|RoA|9":["Infertility","Reproductive endocrinology"],
+"MDCU77|RoA|10":["Reproductive endocrinology","Anatomy"],
+"MDCU77|RoA|11":["Vulva & vagina","Vaginitis & STI"],
+"MDCU77|RoA|12":["Uterus & endometrium"]
 };

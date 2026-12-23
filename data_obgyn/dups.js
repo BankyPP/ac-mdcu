@@ -48,7 +48,6 @@ W.DUP=[
 ["YUZU||35.5","MDCU78|RoD|Cervical screening 2"],
 ["YUZU||35.6","MDCU79|RoB|Gyn Cervical screening 1"],
 ["YUZU||36.1","MDCU78|RoD|Cervical screening 1"],
-["MDCU78|RoB|19","MDCU78|RoC|Gyn Infertility 1","YUZU||32.2"],
 ["YUZU||46.10","MDCU79|RoB|อื่น ๆ 6"],
 ["YUZU||46.11","MDCU79|RoB|Gyn Anatomy 1"],
 ["YUZU||46.8","MDCU78|RoC|อื่น ๆ 5"],
@@ -128,12 +127,14 @@ W.DUP=[
 ["YUZU||21.1","MDCU78|RoC|Anemia 3"],
 ["MDCU78|RoB|31","MDCU78|RoC|Anemia 1","MDCU78|RoD|Anemia 2","YUZU||21.2","YUZU||21.4","YUZU||21.7"],
 ["MDCU78|RoC|Anemia 2","MDCU78|RoD|Anemia 3","YUZU||21.3"],
-["MDCU78|RoB|32","MDCU78|RoC|ANC 2","YUZU||23.2"],
 ["MDCU78|RoB|37","MDCU78|RoD|Medical disease 3","YUZU||23.3"],
 ["YUZU||24.2","YUZU||24.3","MDCU78|RoC|Medical disease 1"],
 ["MDCU78|RoB|33","MDCU78|RoC|Medical disease 2","MDCU78|RoC|Medical disease 5","YUZU||25.2"],
 ["YUZU||26.1","MDCU78|RoC|Infection 2"],
 ["YUZU||26.2","YUZU||26.4"],
 ["MDCU78|RoB|51","MDCU78|RoD|Menopause 3","MDCU78|RoC|Gyn POP & UI 2","MDCU78|RoD|Menopause 1","YUZU||ปก.6","YUZU||ปก.8","YUZU||27.5"],
-["YUZU||28.1","MDCU78|RoC|Gyn Sexual problems 1"]
+["YUZU||28.1","MDCU78|RoC|Gyn Sexual problems 1"],
+["MDCU77|RoA|1","MDCU79|RoB|Gyn Anatomy 2"],
+["MDCU78|RoB|32","MDCU78|RoC|ANC 2","YUZU||23.2","MDCU77|RoA|2"],
+["MDCU78|RoB|19","MDCU78|RoC|Gyn Infertility 1","YUZU||32.2","MDCU77|RoA|8"]
 ];
