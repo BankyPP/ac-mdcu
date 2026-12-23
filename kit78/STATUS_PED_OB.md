@@ -31,3 +31,6 @@
 - สคริปต์: kit78/src_ped_ob/ped78a_0N.py + _save.py (from _save import save → save(P,'data_ped','zq78B_01')) · ap(n,field,i,text) ใช้เติมความยาวท้าย bullet
 - เขียน summary รวม ~600–750 และ variants รวม ~330 ตั้งแต่แรก จะได้ไม่ต้องกลับมาเติม (เกณฑ์ 550/300)
 - guideline ที่เช็คแล้ว: SSC Children 2026 · Endocrine Society CPP 2026 · ESPGHAN/NASPGHAN constipation 2026 (ยังเปิดฉบับเต็มไม่ได้) · ISPAD 2024 + ADA 2026 · AAP hyperbilirubinemia 2022 · AHA/AAP PALS+BLS 2025 (สำลักเด็ก = ตบหลัง 5 + กดท้อง 5) · WHO TPT 2024 · แนวทางตรวจ HIV กรมควบคุมโรค 2563 (inconclusive = ซ้ำ 2 สัปดาห์) · AAP GDD/ID genetics 2025 · ATLS 11e ออก 2025 (ยังไม่ได้อ่าน) · ฉันทามติ JMG ยุโรปออก ธ.ค. 2026 (ยังไม่ได้อ่าน)
+
+## OSCE Ped (24 ธ.ค. 2026)
+MDCU64–75 รวม 195 สถานี (osce_b1–b16) · R01 Kan + R02 Summary ลง Round I/O แล้ว · หน้า Ped Past Paper by 79 ลงแล้ว · คู่มือ OSCE Review Guide v2 (312 หน้า) ยังไม่ลง รอผู้ใช้ตัดสิน

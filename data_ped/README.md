@@ -83,7 +83,11 @@ rid = ลำดับใน QB รวมทุกไฟล์ data_b1..bN — "�
 | osce_b5–b7 | MDCU72 RoA 14 · RoB 16 · RoD 16 | 46 |
 | osce_b8, b9 | MDCU68 RoC 6 · MDCU66 RoB 9 (จาก MCQs Key1 หน้า 101, 165) | 15 |
 | osce_b10, b11 | MDCU75 RoD MEQ 10 · MDCU74 RoB 16 (จาก OSCE Ped by Kan หน้า 117–121) | 26 |
+| osce_b12–b16 | MDCU67 10 · MDCU66 9 · MDCU65 14 · MDCU64 15 · MDCU71 RoX 2 (ข้อที่จดแทรกใน OSCE Ped by Kan หน้า 11–50; orig = Kan n) | 50 |
+
+จำนวนข้อ/เวลาสอบจริง = 16 สถานี × 4 นาที (จากหัวกระดาษ MDCU72 RoA, RoD) · ข้ามเพราะไฟล์ไม่มีโจทย์: 2556 R3 "ดู film chest"
 
 ## Round I/O และหน้าเสริม
 - `io.js` R01 = OSCE Ped by Kan (types OSCE, 44 หน้า) · เขียนตาม `kit78/BRIEF_IO.md` ตรวจด้วย `kit78/gate_io.js` · รูป img/pdr01_*
+- R02 = OSCE Ped Summary 15 pages (AI) ครบ 21 หน้า PDF → 43 หน้า · รูป img/pdr02_*
 - `hypage.js` = หน้าเสริมใน High-yield ชื่อ "Ped Past Paper by 79" (#/ped/hyp/pp79) ถอดทั้งไฟล์ + กล่อง ⚠ Claude เช็คแล้ว · สรุป High-yield ของ Claude ไม่เปลี่ยน

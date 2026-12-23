@@ -48,5 +48,43 @@ W.RES=[
 "Biliary atresia: ฉี่เข้ม อึซีด DB สูง → US → intraoperative cholangiography → Kasai ก่อน 60 วัน (p38, 92)",
 "CAH: Na ↓ K ↑ acidosis น้ำตาลต่ำ ผิวคล้ำ ambiguous genitalia → 17-OHP; ช็อกให้ hydrocortisone ไม่รอผล (p39, 92, 114–115)"
 ]
+},
+{
+"code": "R02",
+"title": "OSCE Ped Summary (15 pages)",
+"kw": "\\bosce\\b|denver|lumbar puncture|nebuli[sz]|spacer|tuberculin|anaphyla|kawasaki|scarlet|herpangina|mononucleosis|henoch|iga vasculitis|biliary atresia|croup|febrile (seizure|convulsion)|constipation|hirschsprung|pyloric stenosis|umbilical (venous|arterial)|vesicoureteral|vcug|trisomy|down syndrome|pfeiffer|apert|crouzon|beckwith|congenital hypothyroid|target cell|bite cell|spherocyt|enterobius|strongyloid|diphtheria|supraventricular|short stature|constitutional delay",
+"topic": "OSCE",
+"tags": [
+"OSCE"
+],
+"type": "สรุปพิมพ์ (AI)",
+"url": "",
+"note": "สรุป OSCE เด็กฉบับพิมพ์ 21 หน้า ครบทุกหัวข้อ + ใบประเมินหัตถการ + คำถามฝึก 112 ข้อพร้อมเฉลย + สไลด์ spot diagnosis 188 ภาพ (ตาราง)",
+"points": [
+"Anaphylaxis = epinephrine 1:1,000 0.01 mL/kg IM กลางต้นขาด้านนอก ซ้ำทุก 5–15 นาที · SBP ต่ำในเด็ก 1–10 ปี = &lt; 70 + 2 × อายุ (p1)",
+"TST 5–10–15 mm = ภูมิต่ำ–สงสัยเป็นโรค–ผู้สัมผัสไม่มีอาการ · ตัด active TB ก่อน แล้ว &lt; 5 ปีหรือ HIV ให้ TPT เลย (p1)",
+"ใบประเมินฉีดยา ขั้นที่ต้องผ่าน: SC หยิบผิว 45° · ID ผิวตึง 5–15° bevel หงาย · IM 90° (&lt; 3 ปีต้นขา, ≥ 3 ปี deltoid) (p2)",
+"LP ใช้ช่อง L3–L4 หรือ L4–L5 ทุกอายุ (ใบประเมินเขียน L2–L3 ในเด็กเล็ก ไม่ปลอดภัย) · pMDI สูดช้า DPI สูดเร็ว (p2)",
+"Counseling = SPIKES ทุกสถานี · PMTCT: ยา–ผ่าถ้า VL &gt; 1,000–งดนม · นมพอ = อึ 4 ฉี่ 6 + น้ำหนักขึ้น (p3)",
+"ซักประวัติ: LODCRAFT + red flag · อาเจียนพุ่ง 1.5 เดือน = HPS, 1.5 ปี = intussusception · simple FS = 15–1–ทั้งตัว (p4)",
+"SBP ต่ำสุดตามอายุ: neonate 60 · < 1 ปี 70 · 1–10 ปี 70 + 2 × อายุ · ≥ 11 ปี 90; RR เร็วเมื่อ ≥ 60/50/40/30 (p5)",
+"Denver II: F → suspect, R → untestable, NO ไม่นับ; 1 delay หรือ 2 caution = ตรวจซ้ำ 1–2 สัปดาห์ (p5)",
+"เส้น 12 เดือน: ยังไม่เดิน = ปกติ แต่เหนี่ยวตัวยืนไม่ได้ = delay; เส้น 24 เดือน: ไม่พูด 2 คำต่อกัน = caution (p6)",
+"PBS: pencil = IDA, target + poikilo 3+ = thalassemia, bite = G6PD, spherocyte เกาะกลุ่ม = AIHA, schistocyte + platelet ต่ำ = MAHA (p7)",
+"CSF: PMN + sugar ต่ำ = bacterial; mono + sugar ปกติ = viral; mono + sugar ต่ำ = TB/crypto; Eo ≥ 10% = พยาธิ (p8)",
+"หัวสั้นตาโปนให้ดูมือ: ปกติ Crouzon, ติดกัน Apert, โป้งใหญ่ Pfeiffer; ลิ้นโตสะดือจุ่น: BWS เจาะ DTX, CH ส่ง TSH/FT4 (p9)",
+"CXR ทารกหอบ: ปอดเล็ก + ground glass = RDS; ปอดโต + perihilar streak = TTNB; ปอดโต + ปื้นหยาบ = MAS; ทุกรายส่ง CXR, Hct, DTX (p10)",
+"นับถุงลม: 2 = duodenal, 3 = jejunal atresia; หลาย loop + ไม่มีลมใน rectum → contrast enema; อาเจียนเขียว = volvulus จนกว่าจะพิสูจน์ (p11)",
+"DSS: NSS 10 mL/kg → 7 → 5 → 3 → 1.5; Hct ↑ = dextran-40, Hct ↓ = เลือด, ไม่ดีขึ้นหา ABCS (p12)",
+"Kawasaki AHA 2024: IVIG 2 g/kg + ASA; อายุ ≤ 6 เดือนหรือ Z ≥ 2.5 = high-risk เพิ่ม steroid; ยังไข้ที่ 36 ชม. = IVIG-resistant (p12)",
+"Measles: บ่อยสุด OM, ระยะยาว SSPE, ตายบ่อยสุด pneumonia; varicella: เลือก secondary bacterial skin infection ก่อน pneumonia (p13)",
+"ตัวเลขที่ไฟล์ขัดกัน: epinephrine ซ้ำ 5–15 นาที, dexamethasone croup 0.6 mg/kg, febrile seizure 6 เดือน–5 ปี, anti-HIV 18 เดือน (p16)",
+"Practice 112 ข้อ: เฉลยส่วนใหญ่ถูก แต่ข้อ 90 (รูปเป็น WBC cast) และข้อ 92 (รูปเดียวกับสไลด์ PUV) รูปไม่ตรงคีย์ (p17–18, 20–21)",
+"ยา/การรักษาที่ห้ามรอ: epinephrine IM, antitoxin คอตีบ, ATB ใน meningitis, ATRA ใน APL, hydrocortisone ใน CAH (p18)",
+"ปอดขาวข้างเดียวดู trachea: ดึงเข้า = atelectasis ผลักออก = effusion · minor fissure ยก = atelectasis (p18, 19)",
+"เงาหัวใจ: boot + ปอดดำ = TOF, egg on string = TGA, snowman = TAPVR, water bottle = pericardial effusion (p19)",
+"ดำกลางแผล: ไม่เจ็บ + ไข้ = scrub typhus · เจ็บ + ช็อก/neutropenia = ecthyma gangrenosum (Pseudomonas) (p20)",
+"ตัวเลขวัดการโต: tourniquet กึ่งกลาง 5 นาที, Trousseau เหนือ SBP 3 นาที, TH = MPH ± 7–8, U/L NB 1.7 → 3 ปี 1.3 → 10 ปี 1 (p20–21)"
+]
 }
 ];
