@@ -86,5 +86,29 @@ W.RES=[
 "ดำกลางแผล: ไม่เจ็บ + ไข้ = scrub typhus · เจ็บ + ช็อก/neutropenia = ecthyma gangrenosum (Pseudomonas) (p20)",
 "ตัวเลขวัดการโต: tourniquet กึ่งกลาง 5 นาที, Trousseau เหนือ SBP 3 นาที, TH = MPH ± 7–8, U/L NB 1.7 → 3 ปี 1.3 → 10 ปี 1 (p20–21)"
 ]
+},
+{
+"code": "R03",
+"title": "Pediatric OSCE Review Guide v2 (ส่วนเสริม)",
+"kw": "\\bosce\\b|denver|lumbar puncture|nebuli[sz]|spacer|tuberculin|anaphyla|kawasaki|scarlet|herpangina|mononucleosis|henoch|iga vasculitis|biliary atresia|croup|febrile (seizure|convulsion)|constipation|hirschsprung|pyloric stenosis|umbilical (venous|arterial)|vesicoureteral|vcug|trisomy|down syndrome|pfeiffer|apert|crouzon|beckwith|congenital hypothyroid|target cell|bite cell|spherocyt|enterobius|strongyloid|diphtheria|supraventricular|short stature|constitutional delay",
+"topic": "OSCE",
+"tags": [
+"OSCE"
+],
+"type": "คู่มือ OSCE",
+"url": "",
+"note": "เฉพาะส่วนที่ R01/R02 ยังไม่มี: สัดส่วนคะแนน ความถี่ที่ออก บทพูดไทย จุดที่ชีทขัดกัน และ cram sheet คืนสุดท้าย",
+"points": [
+"Denver เล่าเรื่อง 9 เดือน: เลียนเสียงพูดไม่ได้ (imitate speech sounds) = delay → Suspect; ยังไม่ jabber = caution → Normal ต้องอ่านคำให้ขาด (p104–105)",
+"Denver: เขียน C(F) / C(R) / D(R) แยกกองก่อนรวมผล และเตรียมคำแนะนำแม่ให้ครบ เพราะเคยมีค่า 40/100 (p99, 103–104)",
+"Blood smear: บรรยาย ~70 วินิจฉัย ~30; ครึ่งหนึ่งของสไลด์ที่ออกคือ thalassemia หรือ IDA; polychromasia/nRBC ชัด → thalassemia (p115–116, 128–131)",
+"ทารกบนไม้วัด ลิ้นโต สะดือจุ่นมีผิวหนังคลุม ผิวแห้ง = congenital hypothyroidism; BWS ต้องมี omphalocele/รอยหู (p181–182)",
+"VUR พูดตาม grade: I–III มักหายเอง เน้นกันติดเชื้อ; V สองข้าง → urosurgery + CAP บอกข้างเสมอ (p219–222)",
+"Spot ที่ออกบ่อยสุดคือแผลในปาก/ทอนซิล 9 รอบ รองลงมา RBC cast 5 รอบ; ทุกโรคติดเชื้อเตรียมประโยคบอกแม่ + อาการที่ต้องกลับมา (p225–249)",
+"ไข้หาสาเหตุไม่ได้ ถามตรวจ 4 ข้อ = CBC, UA, H/C, CXR; ถาม 5 ข้อหรือมีอาการทางสมอง เติม LP (p251–255)",
+"Hb 7.6 MCV 50 ชุดเดียวกัน: เหลือง + ตับม้ามโต = thalassemia; platelet สูง + นมแม่อย่างเดียว = IDA (p257–260)",
+"CAH ถาม “ความผิดปกติ” ใช้ lab ได้ (Na ต่ำ K สูง acidosis); ถาม “ตรวจร่างกาย” ตอบเฉพาะสิ่งที่ตรวจพบ (p264–267)",
+"ขนาดสูงสุดของ epinephrine 0.3/0.5 mL เป็นต่อครั้ง ไม่ใช่ต่อ kg; ความดันน้ำไขสันหลังหน่วย cmH₂O (p303–309)"
+]
 }
 ];

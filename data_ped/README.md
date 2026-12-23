@@ -90,4 +90,6 @@ rid = ลำดับใน QB รวมทุกไฟล์ data_b1..bN — "�
 ## Round I/O และหน้าเสริม
 - `io.js` R01 = OSCE Ped by Kan (types OSCE, 44 หน้า) · เขียนตาม `kit78/BRIEF_IO.md` ตรวจด้วย `kit78/gate_io.js` · รูป img/pdr01_*
 - R02 = OSCE Ped Summary 15 pages (AI) ครบ 21 หน้า PDF → 43 หน้า · รูป img/pdr02_*
+- R03 = Pediatric OSCE Review Guide v2 เฉพาะส่วนเสริม 13 หน้า (ผู้ใช้เลือก 24 ธ.ค.)
+- `sum_mcq_*` / `sum_osce_*` = High-yield เขียนใหม่ทุกปี 24 ธ.ค. (brief `kit78/BRIEF_HY.md`, dump `kit78/hyped.js`) · ค้าง: Fluid & Electrolytes, Child protection ยังเป็นฉบับเดิม (74–79) · ยังไม่ผ่านผู้ตรวจอิสระ
 - `hypage.js` = หน้าเสริมใน High-yield ชื่อ "Ped Past Paper by 79" (#/ped/hyp/pp79) ถอดทั้งไฟล์ + กล่อง ⚠ Claude เช็คแล้ว · สรุป High-yield ของ Claude ไม่เปลี่ยน
