@@ -445,12 +445,16 @@ function show(v){
   $("brand").classList.toggle("long",!!w&&!quiz&&!mqP);
   $("brand").textContent=w?(quiz?fill(CFG.quizBrand||"AC {short} {type}","MCQ"):fill(CFG.homeBrand||w.cfg.brand||w.cfg.name)):(CFG.siteName||CFG.title||"คลังข้อสอบเก่า");
   document.title=CFG.title||"คลังข้อสอบเก่า";
+  xmasPaint(v,quiz||mqP||["osx","legend"].includes(v));
   if(!quiz){$("prog").style.width="0";}
   paintAcct();
   ({wards:rWards,signin:rSignin,grades:rGrades,home:rHome,service:rService,grand:rGrand,svc:rQuiz,sess:rQuiz,result:rResult,hy:rHY,kw:rKW,unit:rUnit,quality:rQuality,qedit:rQEdit,adm:rAdm,spc:rAdm,advisor:rAdvisor,report:rReport,legend:rLegend,exam:rExam,lres:rLRes,lrev:rQuiz,admq:rQuiz,lcase:rLCase,staff:rStaff,launch:rLaunch,lhist:rLHist,teach:rTeach,mhist:rMHist,dhist:rDHist,dates:rDates,mqr:mqRList,mq:mqView,mqhy:mqHY,mqin:mqIn,io:rIO,tch:rTch,taker:rTaker,case:rCase,osl:osSetup,osx:osRunView,osr:osResView,osh:osHistView,osq:osQuality,osspc:osSpcView})[v]();
   if(!quiz&&typeof HS_RET!=="undefined"&&!["mq","result","hy","mqhy"].includes(v))HS_RET=null;
   if(!quiz){if((v==="hy"||v==="mqhy")&&typeof hsRestoreY==="function"&&hsRestoreY())return;window.scrollTo(0,0);}
 }
+/* Christmas & New Year trim (user 23 Dec 2026: same theme, just a little) — string lights under the top bar + faint snowflakes on non-question pages, greeting on the ward list and ward home only.
+   Static pictures, no animation (iPad). Never on question pages. Goes away by itself on 8 Jan 2027 07:30 (Bangkok). To remove: delete this function, its call, #xmas in body.html and the "xm" block in extra.css */
+function xmasPaint(v,onQ){const on=!onQ&&Date.now()<Date.parse("2027-01-08T07:30:00+07:00");document.body.classList.toggle("xm",on);$("xmas").hidden=!(on&&(v==="wards"||v==="home"));}
 /* the AI-case engine serves two rounds: Admission ("adm") and Specialty ("spc", site/spc.js) — AM says which; bank kind = AM */
 let AM="adm";
 const AS=wid=>PWof(st,wid||ward)[AM];
