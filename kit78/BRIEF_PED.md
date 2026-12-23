@@ -21,3 +21,7 @@
 - เหล็ก รักษา 3–6 ป้องกัน 1–2 mg/kg/วัน · levothyroxine CH 10–15 mcg/kg/วัน · epinephrine 0.01 mg/kg IM · adenosine 0.1→0.2 mg/kg · furosemide 1 mg/kg
 - T1DM/DKA ISPAD 2024, ADA 2026 · asthma GINA 2026 · CAP/พาราพนิวโมนิก IDSA/PIDS 2026 · SSC children 2026 · ITP เด็ก ASH 2019 · แพ้ไข่ฉีด flu ได้ · 6 เดือน–8 ปีครั้งแรก 2 เข็มห่าง ≥4 สัปดาห์
 - AR ARIA-EAACI 2024–2025: INAH+INCS > INCS > INAH · constipation: ล้างก้อน PEG 1–1.5 g/kg/วัน 3–6 วัน แล้ว maintenance
+- UTI เพาะเชื้อจากสวน ≥10,000 CFU/mL (AAP 2026 เดิม 50,000) · cystitis ≥2 ปี 3–5 วัน · febrile UTI 5–7 วัน
+- polycythemia: venous Hct >65% + มีอาการ หรือ >70–75% ไม่มีอาการ → partial exchange ด้วย NSS เป้า 55%
+- nebulized epinephrine croup 1:1000 0.5 mL/kg สูงสุด 5 mL · dexamethasone 0.6 mg/kg · octreotide 1–2 mcg/kg แล้ว 1–2 mcg/kg/ชม.
+- why ให้ยาว ≥450 ตั้งแต่แรก (รอบ 76 หลายข้อได้แค่ ~435)
