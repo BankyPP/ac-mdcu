@@ -29,3 +29,4 @@ for p in sys.argv[2:]:
     b=BAN.findall(json.dumps({f:v.get(f) for f in OKF-{'notes','kimg','src'}},ensure_ascii=False))
     if b:e(f'คำต้องห้าม {sorted(set(b))}')
 print('\n'.join(err) if err else 'OK',len(err))
+sys.exit(1 if err else 0)

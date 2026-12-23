@@ -151,4 +151,8 @@ ap(27,'interp',0,'เพื่อกันหัวใจหยุด');ap(27,'s
 ap(28,'summary',0,' เล่นกีฬาได้');ap(28,'summary',2,' เพราะกลายเป็น complete block ได้');ap(28,'summary',3,' หรือ congenital heart disease');ap(28,'summary',6,' ก่อนสรุปว่าปกติ');ap(28,'variants',1,'จาก anti-Ro/SSA');ap(28,'variants',3,' ติดตามได้')
 ap(29,'interp',0,' ตามปริมาณต่อส่วนที่กินจริง');ap(29,'summary',3,' เช่นไส้กรอก');ap(29,'variants',0,' และจำกัดปริมาณ');ap(29,'variants',1,' ร่วมกับ phosphate binder');ap(29,'variants',2,' แล้วจึงลด K')
 ap(30,'summary',0,' แล้วแต่อย่างใดถึงก่อน');ap(30,'summary',6,'หลังลูกได้วัคซีน');ap(30,'variants',1,' นับเป็นเข็มแรก');ap(30,'variants',2,'บ้านและนับเป็นเข็มที่ 1')
+ap(25,'summary',1,' ในหนอง')
+ap(26,'summary',2,' ปีกคอ')
+ap(27,'summary',6,'ที่ดื้อยา')
+ap(29,'summary',0,' โดยเฉพาะแบบดิบ');ap(29,'summary',6,'ที่ปรับ')
 save(P,'data_ped','zq78B_05')

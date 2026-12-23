@@ -20,3 +20,4 @@ for p in sys.argv[1:]:
         if sum(len(T(x)) for x in v[f])>m:e.append(f'{f} ยาว {sum(len(T(x)) for x in v[f])}>{m}')
     if e:n+=1;print(k,' · '.join(e))
 print('BOLD OK' if not n else f'ไม่ผ่าน {n} ข้อ')
+sys.exit(1 if n else 0)
