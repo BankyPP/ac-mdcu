@@ -71,7 +71,7 @@ summary=['Primary: เริ่ม <b>6–12 เดือนหลัง menarch
 'รักษา primary: <b>NSAID เริ่มก่อนหรือทันทีที่ปวด</b> หรือ hormonal contraceptive ถ้าต้องการคุมกำเนิด',
 'ไม่ดีขึ้นใน <b>3–6 เดือน</b> แม้กินยาถูกวิธี → ประเมินหา secondary ด้วยตรวจร่างกายและ ultrasound',
 'ปวดตั้งแต่ menarche → คิดถึง <b>Müllerian anomaly ที่อุดตัน</b> เช่น OHVIRA'],
-opinion='เห็นด้วยกับคำตอบ B <b>ความมั่นใจสูง</b> เพราะเป็นข้อเดียวที่ไม่บอกพยาธิสภาพ — แต่ไฟล์เตือนถูกว่า<b>อายุอย่างเดียวไม่ชี้ขาด</b> และ rotation ของข้อนี้ผู้ทำไฟล์คาดว่าเป็น 411–412',
+opinion='เห็นด้วยกับคำตอบ B <b>ความมั่นใจสูง</b> เพราะเป็นข้อเดียวที่ไม่มีสัญญาณของโรค — แต่ไฟล์เตือนถูกว่า<b>อายุอย่างเดียวไม่ชี้ขาด</b> และ rotation ของข้อนี้ผู้ทำไฟล์คาดว่าเป็น 411–412',
 mnemonic='<b>"Primary = Prostaglandin, PV ปกติ, Post-menarche ไม่นาน"</b>',
 guide='ACOG Committee Opinion 760 (2018) Dysmenorrhea and Endometriosis in the Adolescent; '+BN+' — Pelvic pain and dysmenorrhea',
 variants=['หญิง 14 ปี ปวดระดู 2 วันแรก ตรวจปกติ ยังไม่เคยรักษา ให้ยาใดก่อน → <b>NSAID</b>',
