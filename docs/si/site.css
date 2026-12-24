@@ -1346,3 +1346,10 @@ body.xm main{padding-top:30px}
 .hypg .pp-t{overflow-x:auto}.hypg table{width:100%;border-collapse:collapse}.hypg th,.hypg td{text-align:left;vertical-align:top;padding:7px 9px;border:1px solid rgba(128,128,128,.28)}.hypg th{background:rgba(43,108,176,.14)}
 .hypg .pp-c{border-left:3px solid #2b6cb0;background:rgba(43,108,176,.09);padding:8px 10px;margin:6px 0;border-radius:4px}.hypg .pp-n{border-left:3px solid #d08700;background:rgba(208,135,0,.12);padding:7px 10px;margin:6px 0;border-radius:4px;font-size:.94em}.hypg .pp-n.in{display:inline-block;margin:0;padding:1px 7px}.hypg .pp-hw{font-style:italic;color:#7c3aed}
 .hypg #ppQ{width:100%;padding:10px 12px;margin:8px 0;border:1px solid rgba(128,128,128,.4);border-radius:8px;font:inherit;background:transparent;color:inherit}.hypg [hidden]{display:none!important}
+
+/* Parallel Quiz (24 Dec 2026): a related question opened over the round */
+.pqbar{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;margin:0 0 12px}
+.pqbar.on{border:1.5px dashed var(--form);border-radius:8px;padding:10px 12px}
+.pqbar .pqt{flex:1 1 220px;min-width:0;font-size:13px;color:var(--muted)}
+.pqbar .pqt b{display:block;font-family:var(--num);font-size:16px;color:var(--form)}
+.pqbar .btn{white-space:normal;text-align:left}
