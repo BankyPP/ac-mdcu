@@ -343,7 +343,8 @@ SUMM.push({
      "members": [
       "MDCU77|RoD|18.2",
       "MDCU73|RoD|46",
-      "MDCU72|RoC|x1"
+      "MDCU72|RoC|x1",
+      "MDCU77|RoX|52"
      ]
     },
     {

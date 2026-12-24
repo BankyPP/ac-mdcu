@@ -94,7 +94,8 @@ SUMM.push({
       "MDCU77|RoA|29",
       "MDCU77|RoD|7.5",
       "MDCU75|RoD|10",
-      "MDCU71|RoA|x25"
+      "MDCU71|RoA|x25",
+      "MDCU77|RoX|64"
      ]
     },
     {
@@ -388,7 +389,8 @@ SUMM.push({
       "MDCU77|RoD|7.4",
       "MDCU76|RoA|1",
       "MDCU71|RoA|x29",
-      "MDCU69|RoC|41"
+      "MDCU69|RoC|41",
+      "MDCU77|RoX|63"
      ]
     },
     {
@@ -451,7 +453,8 @@ SUMM.push({
       "MDCU72|RoD|x21",
       "MDCU72|RoD|x27",
       "MDCU71|RoX|7",
-      "MDCU65|RoA|x15"
+      "MDCU65|RoA|x15",
+      "MDCU77|RoX|65"
      ]
     },
     {
@@ -561,7 +564,8 @@ SUMM.push({
       "MDCU74|RoB|XX",
       "MDCU71|RoC|x10",
       "MDCU71|RoA|x3",
-      "MDCU70|RoB|96"
+      "MDCU70|RoB|96",
+      "MDCU77|RoX|67"
      ]
     },
     {
@@ -578,7 +582,7 @@ SUMM.push({
       "มีอาการ + glucose &lt; 40 mg/dL → <b>D10W 2 mL/kg (200 mg/kg) IV ช้า ๆ ~5 นาที → GIR 5–8 mg/kg/min</b> (D10W 80–100 mL/kg/วัน) → ตรวจซ้ำ 15–30 นาที เป้า ≥ 45–50",
       "อาการ: jittery ซึม ดูดไม่ดี หอบ เขียว apnea ชัก ตัวเย็น",
       "GIR = (%dextrose × mL/kg/วัน) ÷ 144",
-      "หลัง 48 ชม. ค่า &lt; 50 ถือว่าต่ำ (PES) → วันที่ 2 ค่า 40 จึงผิดปกติ"
+      "เป้า &gt; 50 mg/dL ใน 48 ชม.แรก และ &gt; 60 หลังจากนั้น (PES) → วันที่ 2 ค่า 40 จึงผิดปกติ"
      ],
      "pearls": [
       "ช้อยหลอก: dextrose gel อย่างเดียว, drip ไม่มี bolus, 25% / 50% dextrose, IM glucagon, early feeding",
@@ -591,7 +595,8 @@ SUMM.push({
       "MDCU76|RoA|2",
       "MDCU71|RoC|x15",
       "MDCU67|RoB|126",
-      "MDCU64|RoC|Nb10"
+      "MDCU64|RoC|Nb10",
+      "MDCU77|RoX|62"
      ]
     },
     {
@@ -621,7 +626,8 @@ SUMM.push({
       "MDCU64|RoC|Nb12",
       "MDCU65|RoA|x8",
       "MDCU72|RoD|x25",
-      "MDCU65|RoB|x1"
+      "MDCU65|RoB|x1",
+      "MDCU77|RoX|66"
      ]
     },
     {
@@ -696,7 +702,8 @@ SUMM.push({
      ],
      "members": [
       "MDCU77|RoA|87",
-      "MDCU76|RoA|39"
+      "MDCU76|RoA|39",
+      "MDCU77|RoX|60"
      ]
     }
    ]
@@ -758,7 +765,8 @@ SUMM.push({
       "MDCU77|RoD|7.6",
       "MDCU74|RoA|33",
       "MDCU71|RoA|x14",
-      "MDCU71|RoB|x5"
+      "MDCU71|RoB|x5",
+      "MDCU77|RoX|68"
      ]
     },
     {
@@ -788,7 +796,8 @@ SUMM.push({
       "MDCU77|RoA|61",
       "MDCU76|RoB|39",
       "MDCU73|RoD|48",
-      "MDCU71|RoC|x30"
+      "MDCU71|RoC|x30",
+      "MDCU77|RoX|61"
      ]
     },
     {
@@ -990,7 +999,8 @@ SUMM.push({
       "MDCU73|RoD|31",
       "MDCU72|RoD|88",
       "MDCU71|RoC|R3.8",
-      "MDCU71|RoC|R3.9"
+      "MDCU71|RoC|R3.9",
+      "MDCU77|RoX|59"
      ]
     },
     {
@@ -1083,7 +1093,8 @@ SUMM.push({
       "MDCU69|RoB|x5",
       "MDCU69|RoC|17",
       "MDCU68|RoA|25",
-      "MDCU68|RoC|x2"
+      "MDCU68|RoC|x2",
+      "MDCU77|RoX|69"
      ]
     },
     {

@@ -1,6 +1,6 @@
 (function(){
 /* Pediatrics MDCU77 RoD (ต่อ) — PD77DQ + PD77DK · ไฟล์นี้: บท 11–21 (บท 21 = \"ข้อสอบรอบที่ 2 Rotate D\") */
-const LT="ABCDE",KS=" (คีย์ในไฟล์ Key 77D by Vchakarn RoA)",NK="ไม่มีเฉลยในไฟล์ (เฉลยโดย Claude)";
+const LT="ABCDE",KS=" (คีย์ในไฟล์ Key 77D)",NK="ไม่มีเฉลยในไฟล์ (เฉลยโดย Claude)";
 const KN={"11.3":2,"11.6":2,"13.1":2,"13.3":2,"13.5":2,"15.1":2,"16.1":2,"16.3":2,"16.4":2,"17.1":2,"18.1":2,"18.2":2,"19.1":2,"20.3":2,"20.4":2,"20.5":2,"21.6":2};
 const KI=n=>Array.from({length:KN[n]||1},(_,j)=>"kp77d_"+n.replace(".","-")+(j?"_"+"bcd"[j-1]:""));
 const D_=o=>{const q=Object.assign({set:"MDCU77",ro:"RoD",file:"PD77DQ",kfile:"PD77DK",opinion:"",mnemonic:"",notes:"",trap:""},o);

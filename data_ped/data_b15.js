@@ -1,6 +1,6 @@
 (function(){
 /* Pediatrics MDCU77 RoD — PD77DQ + PD77DK · ไฟล์ recall จัดตามระบบ (ไม่มีเลขข้อรวม) → orig = "บท.ข้อ" (บทอยู่ใน data_ped/chapters.js) · ไฟล์นี้: บท 1–10 */
-const LT="ABCDE",KS=" (คีย์ในไฟล์ Key 77D by Vchakarn RoA)",NK="ไม่มีเฉลยในไฟล์ (เฉลยโดย Claude)";
+const LT="ABCDE",KS=" (คีย์ในไฟล์ Key 77D)",NK="ไม่มีเฉลยในไฟล์ (เฉลยโดย Claude)";
 const KN={"1.1":2,"2.2":2,"2.3":2,"2.4":2,"2.5":2,"4.2":2,"5.2":2,"5.3":2,"6.1":2,"6.2":2,"6.3":3,"7.1":4,"7.5":3,"7.7":2,"8.1":2,"8.4":2,"8.6":2,"10.2":2};
 const KI=n=>Array.from({length:KN[n]||1},(_,j)=>"kp77d_"+n.replace(".","-")+(j?"_"+"bcd"[j-1]:""));
 const D_=o=>{const q=Object.assign({set:"MDCU77",ro:"RoD",file:"PD77DQ",kfile:"PD77DK",opinion:"",mnemonic:"",notes:"",trap:""},o);

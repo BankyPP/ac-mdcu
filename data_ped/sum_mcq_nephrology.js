@@ -66,7 +66,8 @@ SUMM.push({
       "MDCU73|RoD|25",
       "MDCU72|RoC|x4",
       "MDCU67|RoB|x3",
-      "MDCU65|RoA|x4"
+      "MDCU65|RoA|x4",
+      "MDCU77|RoX|34"
      ]
     },
     {
@@ -198,7 +199,8 @@ SUMM.push({
       "MDCU68|RoC|103",
       "MDCU67|RoB|119",
       "MDCU67|RoD|R10",
-      "MDCU66|RoD|48"
+      "MDCU66|RoD|48",
+      "MDCU77|RoX|38"
      ]
     },
     {
@@ -226,7 +228,8 @@ SUMM.push({
       "MDCU76|RoB|14",
       "MDCU76|RoA|4",
       "MDCU67|RoD|R12",
-      "MDCU66|RoD|P2.26"
+      "MDCU66|RoD|P2.26",
+      "MDCU77|RoX|37"
      ]
     },
     {
@@ -289,7 +292,7 @@ SUMM.push({
      ],
      "pattern": [
       "มี target-organ symptom (ปวดหัว ตามัว ชัก ซึม) = <b>emergency</b> → ยาหยดที่ปรับขนาดได้: <b>nicardipine 0.5–1 mcg/kg/min</b> เพิ่มทุก 15–30 นาที สูงสุด 4–5",
-      "ลดไม่เกิน <b>25%</b> ของส่วนที่ต้องลดใน 8 ชม.แรก แล้วค่อยลงสู่เป้าใน 24–48 ชม. · furosemide เป็นยาร่วมเมื่อน้ำเกิน"
+      "ลดไม่เกิน <b>25%</b> ของส่วนที่ต้องลดใน 8 ชม.แรก แล้วค่อยลงสู่เป้าใน 12–24 ชม. · furosemide เป็นยาร่วมเมื่อน้ำเกิน"
      ],
      "pearls": [
       "Furosemide ถูกเมื่อ PSGN ความดันสูง<b>ไม่มีอาการสมอง</b>; มีปวดหัว / ตามัวเปลี่ยนเป็น nicardipine",
@@ -410,7 +413,8 @@ SUMM.push({
      "members": [
       "MDCU77|RoA|45",
       "MDCU67|RoD|R5",
-      "MDCU67|RoD|R7"
+      "MDCU67|RoD|R7",
+      "MDCU77|RoX|35"
      ]
     },
     {
@@ -548,7 +552,8 @@ SUMM.push({
      "members": [
       "MDCU71|RoX|2",
       "MDCU66|RoD|47",
-      "MDCU65|RoC|72"
+      "MDCU65|RoC|72",
+      "MDCU77|RoX|36"
      ]
     },
     {
@@ -896,7 +901,8 @@ SUMM.push({
       "MDCU76|RoA|9",
       "MDCU76|RoB|42",
       "MDCU72|RoD|x8",
-      "MDCU71|RoC|x26"
+      "MDCU71|RoC|x26",
+      "MDCU77|RoX|33"
      ]
     },
     {

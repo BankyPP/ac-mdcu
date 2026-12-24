@@ -40,7 +40,8 @@ SUMM.push({
       "MDCU66|RoA|33",
       "MDCU65|RoA|x14",
       "MDCU65|RoC|41",
-      "MDCU65|RoB|47"
+      "MDCU65|RoB|47",
+      "MDCU77|RoX|10"
      ]
     },
     {
@@ -374,7 +375,8 @@ SUMM.push({
      ],
      "members": [
       "MDCU76|RoB|20",
-      "MDCU66|RoB|P2.13"
+      "MDCU66|RoB|P2.13",
+      "MDCU77|RoX|96"
      ]
     },
     {
@@ -468,7 +470,9 @@ SUMM.push({
       "MDCU71|RoC|R3.13",
       "MDCU68|RoD|38",
       "MDCU67|RoB|37",
-      "MDCU67|RoC|35"
+      "MDCU67|RoC|35",
+      "MDCU77|RoX|9",
+      "MDCU77|RoX|99"
      ]
     },
     {
@@ -713,7 +717,8 @@ SUMM.push({
      "members": [
       "MDCU73|RoD|8",
       "MDCU71|RoA|x1",
-      "MDCU71|RoB|x9"
+      "MDCU71|RoB|x9",
+      "MDCU77|RoX|30"
      ]
     },
     {
@@ -760,7 +765,8 @@ SUMM.push({
       "MDCU73|RoD|60",
       "MDCU69|RoB|101",
       "MDCU67|RoD|G1",
-      "MDCU66|RoD|P2.32"
+      "MDCU66|RoD|P2.32",
+      "MDCU77|RoX|12"
      ]
     }
    ]

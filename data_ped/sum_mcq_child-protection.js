@@ -33,7 +33,8 @@ SUMM.push({
       "MDCU70|RoA|x7",
       "MDCU68|RoA|23",
       "MDCU68|RoC|89",
-      "MDCU66|RoB|P2.35"
+      "MDCU66|RoB|P2.35",
+      "MDCU77|RoX|13"
      ]
     },
     {
@@ -86,7 +87,8 @@ SUMM.push({
      "title": "ตำแหน่งรอยช้ำ",
      "trend": "ถามว่าตำแหน่งใดไม่ใช่อุบัติเหตุ",
      "asked": [
-      "รอยช้ำแบบใดน่าสงสัย → ตอบ<b>ก้น แก้ม sacrum</b> หรือ<b>หลายระยะที่หู คอ ก้น</b>"
+      "รอยช้ำแบบใดน่าสงสัย → ตอบ<b>ก้น แก้ม sacrum</b> หรือ<b>หลายระยะที่หู คอ ก้น</b>",
+      "5 ปี กลัวผู้ใหญ่ มีรอยช้ำ ลักษณะใดชี้ abuse → ตอบ<b>รอยเขียวและม่วงหลายระยะร่วมกัน</b>"
      ],
      "pattern": [
       "<b>TEN-4-FACESp</b>: Torso, Ears, Neck ในเด็ก &lt; 4 ปี หรือรอยช้ำใด ๆ ใน ≤ 4 เดือน + Frenulum, Angle of jaw, Cheek (ส่วนนิ่ม), Eyelid, Subconjunctiva, patterned",
@@ -99,7 +101,8 @@ SUMM.push({
      "members": [
       "MDCU77|RoA|72",
       "MDCU77|RoD|15.2",
-      "MDCU74|RoA|30"
+      "MDCU74|RoA|30",
+      "MDCU77|RoX|7"
      ]
     },
     {
@@ -158,7 +161,8 @@ SUMM.push({
      ],
      "members": [
       "MDCU77|RoD|21.1",
-      "MDCU73|RoD|45"
+      "MDCU73|RoD|45",
+      "MDCU77|RoX|8"
      ]
     },
     {

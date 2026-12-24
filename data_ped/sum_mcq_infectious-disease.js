@@ -238,7 +238,8 @@ SUMM.push({
      "title": "Airborne isolation: ใครต้องห้องความดันลบ / N95",
      "trend": "คำถามสั้น ช้อยชุดเดิม",
      "asked": [
-      "โรคใดต้องอยู่ห้องแรงดันลบ / ผู้ป่วย OPD รายใดต้อง airborne isolation / โรคใดบุคลากรต้องใส่ N95 → <b>measles</b> (ช้อยหลอก mumps, pertussis, influenza, rubella, HFMD)"
+      "โรคใดต้องอยู่ห้องแรงดันลบ / ผู้ป่วย OPD รายใดต้อง airborne isolation / โรคใดบุคลากรต้องใส่ N95 → <b>measles</b> (ช้อยหลอก mumps, pertussis, influenza, rubella, HFMD)",
+      "TB มี cavity ต้องคุมเชื้ออย่างไร → ตอบ<b>airborne infection isolation room</b> (ผู้ป่วยใส่ surgical mask, บุคลากรใส่ N95)"
      ],
      "pattern": [
       "<b>Airborne</b>: measles, varicella (และ zoster แพร่กระจาย), tuberculosis → ห้องเดี่ยวแรงดันลบ ≥ 12 air changes/ชม. ปิดประตู + N95",
@@ -251,7 +252,8 @@ SUMM.push({
      "members": [
       "MDCU78|RoB|48",
       "MDCU75|RoD|39",
-      "MDCU70|RoB|75"
+      "MDCU70|RoB|75",
+      "MDCU77|RoX|41"
      ]
     },
     {
@@ -292,7 +294,8 @@ SUMM.push({
       "HSV = กลุ่มตุ่มน้ำรอบปาก / อวัยวะเพศ เป็นซ้ำที่เดิม ไม่เรียงตาม dermatome · varicella = กระจายทั้งตัว"
      ],
      "members": [
-      "MDCU78|RoA|60"
+      "MDCU78|RoA|60",
+      "MDCU77|RoX|40"
      ]
     },
     {
@@ -377,7 +380,8 @@ SUMM.push({
       "MDCU71|RoA|x19",
       "MDCU71|RoB|d3",
       "MDCU68|RoC|131",
-      "MDCU67|RoD|S1"
+      "MDCU67|RoD|S1",
+      "MDCU77|RoX|71"
      ]
     },
     {
@@ -468,7 +472,7 @@ SUMM.push({
       "ขูดผิวหนังพบตัวไร ในช้อยไม่มี permethrin → ตอบ<b>benzyl benzoate lotion</b>"
      ],
      "pattern": [
-      "5% permethrin ทิ้งไว้ <b>8–14 ชม. ซ้ำใน 1 สัปดาห์</b> ใช้ได้ตั้งแต่อายุ 2 เดือน; เด็กเล็กทาศีรษะด้วย",
+      "5% permethrin ทิ้งไว้ <b>8–14 ชม. ซ้ำใน 1–2 สัปดาห์</b> ใช้ได้ตั้งแต่อายุ 2 เดือน; เด็กเล็กทาศีรษะด้วย",
       "ทารก &lt;2 เดือน / ตั้งครรภ์ = sulfur 5–10% ointment 3 คืน",
       "รักษาคนในบ้านทุกคนพร้อมกันแม้ไม่คัน + ซักผ้าน้ำร้อน; คันต่อได้ 2–4 สัปดาห์"
      ],
@@ -612,7 +616,8 @@ SUMM.push({
       "MDCU73|RoD|25",
       "MDCU72|RoC|x4",
       "MDCU67|RoB|x3",
-      "MDCU65|RoA|x4"
+      "MDCU65|RoA|x4",
+      "MDCU77|RoX|34"
      ]
     },
     {
@@ -718,7 +723,7 @@ SUMM.push({
      ],
      "pattern": [
       "เกณฑ์เริ่ม: <b>&lt; 1 ปีทุกราย</b> · 1–5 ปี CD4 &lt; 500 หรือ &lt; 22% · <b>≥ 6 ปี CD4 &lt; 200 หรือ &lt; 14%</b>",
-      "TMP-SMX: TMP 5 mg/kg/วัน ทุกวันหรือ 3 วัน/สัปดาห์; แพ้ sulfa → atovaquone, pentamidine พ่น, dapsone (ตรวจ G6PD ก่อน)",
+      "TMP-SMX: TMP 5–10 mg/kg/วัน (สูงสุด 320 mg) ทุกวันหรือ 3 วัน/สัปดาห์; แพ้ sulfa → atovaquone, pentamidine พ่น, dapsone (ตรวจ G6PD ก่อน)",
       "รักษา PCP: TMP 15–20 mg/kg/วัน 21 วัน + steroid เมื่อ hypoxemia",
       "บันได CD4: &lt; 200 PCP → &lt; 100 crypto, toxoplasma, Talaromyces → &lt; 50 MAC, CMV"
      ],
@@ -729,7 +734,8 @@ SUMM.push({
       "MDCU77|RoA|96",
       "MDCU77|RoD|21.7",
       "MDCU74|RoB|68",
-      "MDCU73|RoC|2"
+      "MDCU73|RoC|2",
+      "MDCU77|RoX|46"
      ]
     },
     {
@@ -895,7 +901,8 @@ SUMM.push({
       "MDCU78|RoA|69",
       "MDCU74|RoB|1",
       "MDCU73|RoD|68",
-      "MDCU72|RoB|8"
+      "MDCU72|RoB|8",
+      "MDCU77|RoX|74"
      ]
     },
     {
@@ -1019,7 +1026,8 @@ SUMM.push({
       "MDCU75|RoD|59",
       "MDCU73|RoA|13",
       "MDCU71|RoA|x34",
-      "MDCU68|RoC|x13"
+      "MDCU68|RoC|x13",
+      "MDCU77|RoX|43"
      ]
     },
     {
@@ -1030,7 +1038,8 @@ SUMM.push({
       "10 ปี ไข้ ไอ น้ำหนักลด 1 เดือน CXR ฝ้าปอดกลีบบนซ้าย → <b>sputum GeneXpert</b>",
       "ตุ่มเหลืองข้าง cornea / limbus (phlyctenule) + ก้อนแดงที่หน้าแข้ง (erythema nodosum) → <b>tuberculin skin test</b>",
       "ไอเรื้อรัง pleural effusion + perihilar node, TST 16 mm, AFB ลบ ถามกลไกของน้ำ → <b>delayed hypersensitivity ต่อ mycobacterial antigen</b>",
-      "ทารก 4 เดือนแม่เป็น TB, PPD 14 mm + perihilar infiltration ทำไมจึงป่วย / ภูมิส่วนใดของทารกบกพร่อง → <b>immature (inadequate) cell-mediated immunity</b>"
+      "ทารก 4 เดือนแม่เป็น TB, PPD 14 mm + perihilar infiltration ทำไมจึงป่วย / ภูมิส่วนใดของทารกบกพร่อง → <b>immature (inadequate) cell-mediated immunity</b>",
+      "ไข้ต่ำ ไอ น้ำหนักลด LUL infiltrate ไม่ดีขึ้นหลัง azithromycin ยืนยันด้วยอะไร → ตอบ<b>sputum Xpert MTB/RIF</b> ไม่ใช่ TST"
      ],
      "pattern": [
       "เด็กโต (≥ 10 ปี) = adult type กลีบบน เสมหะได้เอง → <b>Xpert Ultra + เพาะเชื้อก่อนเริ่มยา</b>; เด็กเล็ก = hilar node → induced sputum, gastric aspirate, NPA หรืออุจจาระ; Xpert ลบไม่ตัด TB",
@@ -1050,7 +1059,8 @@ SUMM.push({
       "MDCU71|RoA|x18",
       "MDCU67|RoA|x1",
       "MDCU67|RoC|87",
-      "MDCU67|RoD|C1"
+      "MDCU67|RoD|C1",
+      "MDCU77|RoX|45"
      ]
     },
     {
@@ -1129,7 +1139,7 @@ SUMM.push({
       "ทารก 1 เดือน ตุ่มแดงแข็งมีหนองเล็กตรงกลางที่ต้นแขนซ้าย ได้วัคซีนแรกเกิด สบายดี รักแร้ไม่โต → <b>reassure: normal BCG reaction</b>"
      ],
      "pattern": [
-      "ลำดับปกติ: ตุ่มแดง 2–4 สัปดาห์ → หนอง / แผล 6–8 สัปดาห์ → แผลเป็น 2–3 เดือน; รักษาความสะอาด ไม่บีบ ไม่ทายา",
+      "ลำดับปกติ: ตุ่มแดง 2–4 สัปดาห์ → หนอง / แผล 4–8 สัปดาห์ → แผลเป็น 2–3 เดือน; รักษาความสะอาด ไม่บีบ ไม่ทายา",
       "BCG lymphadenitis (รักแร้ซ้าย): ไม่มีหนอง → observe; fluctuant → needle aspiration",
       "BCG กระจาย → หา SCID, CGD, IFN-γ/IL-12 defect, HIV; M. bovis BCG ดื้อ pyrazinamide"
      ],
@@ -1304,7 +1314,8 @@ SUMM.push({
       "MDCU73|RoD|15",
       "MDCU72|RoD|40",
       "MDCU67|RoD|N5",
-      "MDCU65|RoC|117"
+      "MDCU65|RoC|117",
+      "MDCU77|RoX|49"
      ]
     },
     {
@@ -1505,7 +1516,7 @@ SUMM.push({
      "pattern": [
       "PSGN: 1–2 สัปดาห์หลังคออักเสบ, 3–6 สัปดาห์หลังผิวหนัง; subepithelial hump; <b>C3 ต่ำ C4 ปกติ</b> กลับปกติใน 6–8 สัปดาห์",
       "หลังผิวหนังติดเชื้อ <b>ASO มักไม่ขึ้น → ใช้ anti-DNase B</b>",
-      "ARF ยาหลัก benzathine penicillin G IM ครั้งเดียว 600,000 U (≤27 kg) หรือ 1.2 ล้าน U",
+      "ARF ยาหลัก benzathine penicillin G IM ครั้งเดียว 600,000 U (&lt;27 kg) หรือ 1.2 ล้าน U (≥27 kg)",
       "แพ้ penicillin: erythromycin / clarithromycin / clindamycin / cephalexin <b>10 วัน</b>, azithromycin <b>5 วัน</b>"
      ],
      "pearls": [
@@ -1664,7 +1675,8 @@ SUMM.push({
       "MDCU75|RoD|33",
       "MDCU73|RoD|56",
       "MDCU71|RoB|18",
-      "MDCU69|RoC|18"
+      "MDCU69|RoC|18",
+      "MDCU77|RoX|47"
      ]
     },
     {
@@ -1711,7 +1723,7 @@ SUMM.push({
       "พบมากอายุ 2–4 ปี (retropharyngeal node ฝ่อราว 4–5 ปี)",
       "Film ผิดปกติ: หน้า C2 &gt;7 mm หรือหน้า C6 &gt;14 mm (ถ่ายแหงนคอ หายใจเข้า)",
       "CT แยก cellulitis กับฝี และวางแผนระบาย; ยา ampicillin-sulbactam หรือ clindamycin ± vancomycin",
-      "ผ่าระบายเมื่อทางหายใจถูกกด ฝีใหญ่ &gt;2 cm หรือไม่ดีขึ้น 24–48 ชม."
+      "ผ่าระบายเมื่อทางหายใจถูกกด ฝีใหญ่ ≥2 cm หรือไม่ดีขึ้น 24–48 ชม."
      ],
      "pearls": [
       "ทางหายใจไม่มั่นคง ห้ามให้นอนราบไป CT → จัดการ airway ก่อน",
@@ -1756,7 +1768,8 @@ SUMM.push({
       "≥ 5 ปี ไข้ต่ำ ไอแห้งนาน ไม่ดีขึ้นด้วย <b>amoxicillin</b> → <b>Mycoplasma pneumoniae</b>",
       "ไอ 1 เดือน + <b>urticaria</b> ± otitis media / ไข้ ไอ ผื่น perihilar หรือ interstitial infiltrate → <b>Mycoplasma</b>",
       "Patchy RLL + <b>cold agglutinin บวก</b> → <b>Mycoplasma</b>",
-      "ปอดบวม + smear มี red cell agglutination ส่งอะไร → <b>Mycoplasma IgM</b>"
+      "ปอดบวม + smear มี red cell agglutination ส่งอะไร → <b>Mycoplasma IgM</b>",
+      "7 ปี ไอแห้ง 4 วัน + bullous myringitis → ตอบ<b>erythromycin</b> (macrolide)"
      ],
      "pattern": [
       "ไม่มีผนังเซลล์ → beta-lactam ไม่ได้ผล; ใช้ <b>azithromycin</b> 10 mg/kg วันแรก แล้ว 5 mg/kg/วัน อีก 4 วัน; ไข้ไม่ลง 48–72 ชม. สงสัยดื้อ → doxycycline / levofloxacin",
@@ -1772,7 +1785,8 @@ SUMM.push({
       "MDCU71|RoX|8",
       "MDCU67|RoA|x3",
       "MDCU67|RoC|x5",
-      "MDCU67|RoD|I2"
+      "MDCU67|RoD|I2",
+      "MDCU77|RoX|70"
      ]
     },
     {
@@ -2395,7 +2409,8 @@ SUMM.push({
       "MDCU76|RoB|15",
       "MDCU76|RoA|13",
       "MDCU73|RoA|5",
-      "MDCU73|RoB|21"
+      "MDCU73|RoB|21",
+      "MDCU77|RoX|44"
      ]
     },
     {
@@ -2420,7 +2435,8 @@ SUMM.push({
       "MDCU76|RoB|33",
       "MDCU72|RoA|6",
       "MDCU72|RoB|37",
-      "MDCU66|RoC|10"
+      "MDCU66|RoC|10",
+      "MDCU77|RoX|50"
      ]
     },
     {
@@ -2440,7 +2456,8 @@ SUMM.push({
      "members": [
       "MDCU77|RoD|8.4",
       "MDCU73|RoD|10",
-      "MDCU73|RoD|40"
+      "MDCU73|RoD|40",
+      "MDCU77|RoX|42"
      ]
     },
     {
@@ -2452,7 +2469,7 @@ SUMM.push({
       "ไข้ cough coryza conjunctivitis + ผื่น แทรกซ้อน<b>พบบ่อยสุด</b> → ตอบ<b>otitis media</b>"
      ],
      "pattern": [
-      "HFMD (CVA16, CVA6, EV-A71) อันตรายเมื่อ: ไข้ &gt;3 วัน, <b>myoclonic jerk</b>, ซึม เดินเซ อาเจียน หอบ ชีพจรเร็ว → brainstem encephalitis / pulmonary edema",
+      "HFMD (CVA16, CVA6, EV-A71) อันตรายเมื่อ: ไข้สูง ≥3 วัน, <b>myoclonic jerk</b>, ซึม เดินเซ อาเจียน หอบ ชีพจรเร็ว → brainstem encephalitis / pulmonary edema",
       "Measles: otitis media พบบ่อยสุด, <b>pneumonia ทำให้ตายบ่อยสุด</b>, SSPE หลังหลายปี",
       "Vitamin A 2 วัน: &lt;6 เดือน 50,000 · 6–11 เดือน 100,000 · ≥12 เดือน 200,000 IU/วัน; airborne จนครบ 4 วันหลังผื่น"
      ],

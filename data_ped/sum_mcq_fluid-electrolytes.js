@@ -61,7 +61,8 @@ SUMM.push({
       "MDCU73|RoD|44",
       "MDCU72|RoB|33",
       "MDCU71|RoX|3",
-      "MDCU71|RoC|x27"
+      "MDCU71|RoC|x27",
+      "MDCU77|RoX|39"
      ]
     },
     {
@@ -433,7 +434,8 @@ SUMM.push({
      "members": [
       "MDCU78|RoB|46",
       "MDCU78|RoB|47",
-      "MDCU78|RoD|3"
+      "MDCU78|RoD|3",
+      "MDCU77|RoX|37"
      ]
     },
     {
@@ -443,7 +445,8 @@ SUMM.push({
      "asked": [
       "ท้องเสียรุนแรง ชีพจรเบา ความดันต่ำ → ตอบ<b>FENa &lt; 1%</b>",
       "ขาดน้ำ ให้น้ำพอแล้วปัสสาวะยังน้อย FENa 3.5% → ตอบ<b>acute tubular necrosis</b>",
-      "ถ่ายเหลว 3 วัน CRT 4 วินาที Cr 2.8, US และตะกอนปกติ → ต้นเหตุคือ<b>severe dehydration</b>"
+      "ถ่ายเหลว 3 วัน CRT 4 วินาที Cr 2.8, US และตะกอนปกติ → ต้นเหตุคือ<b>severe dehydration</b>",
+      "ท้องเสีย ปากแห้ง BUN 35 Cr 1.2 จะพบอะไร → ตอบ<b>FENa ราว 1%</b> (ไม่ใช่ urine Na 60 หรือ osm 150)"
      ],
      "pattern": [
       "<b>Prerenal</b>: FENa &lt; 1%, urine Na &lt; 20, urine osm &gt; 500, ตะกอนปกติ, ดีขึ้นหลังให้น้ำ",
@@ -455,7 +458,8 @@ SUMM.push({
      "members": [
       "MDCU77|RoA|45",
       "MDCU67|RoD|R5",
-      "MDCU67|RoD|R7"
+      "MDCU67|RoD|R7",
+      "MDCU77|RoX|35"
      ]
     }
    ]
