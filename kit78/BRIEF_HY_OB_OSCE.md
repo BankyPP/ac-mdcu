@@ -1,0 +1,5 @@
+# High-yield OSCE OB-GYN MDCU (เริ่มใหม่ มีแค่ปี 76 RoB RoC RoD 29 สถานี)
+ทำงานใน `/home/claude/hyw` · อ่าน `kit78/BRIEF_HY.md` (หัวข้อเขียน/กฎ ใช้ทั้งหมดยกเว้นชื่อวอร์ด) · แบบอย่าง: 2 section แรกของ `data_subspe/sum_osce_img.js` · ข้อมูล: `node tools/sumdump.js data_obgyn OSCE <topic>`
+เขียน `data_obgyn/sum_osce_<topic>.js` (tag = topic id ตรงตัว, title = ชื่ออังกฤษใน config) · section = 1 หัตถการ/1 โรค/1 เรื่อง รวมสถานีเรื่องเดียวกันข้าม Ro · title ห้ามใช้ < >
+ทุก section มี asked, flow, pattern, kw, members (pearls, ddx ตามเหมาะ) · pattern = พูด/เขียนอะไรให้ได้คะแนนเต็มทีละงาน ยาเป็น order ครบ (ชื่อ ขนาด ทาง ความถี่ ระยะเวลา) · สถานีที่ไฟล์ให้มาแค่หัวเรื่องแล้วเว็บแต่งเคส ให้บอกใน pearls ว่า "ไฟล์จดไว้แค่…" เพื่อไม่ให้จำรายละเอียดที่แต่งเป็นของจริง · ทุก bullet มี <b> · &gt; &lt; ในข้อความ · ห้าม "ข้อ"+ตัวเลข, ตาราง, ชื่อคน, "นอกสไลด์" · เนื้อหาจาก dump เท่านั้น
+ตรวจ: `node tools/sumcheck.js data_obgyn OSCE "<topic>"` bad 0 · ห้ามแตะ git, build, ไฟล์อื่น, project docs, memory · ห้าม spawn agent · ไม่ใช้เว็บ · รายงาน ≤ 6 บรรทัด
