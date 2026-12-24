@@ -1,0 +1,341 @@
+[
+ {
+  "set": "SI133",
+  "ro": "Ro401",
+  "file": "GYN133R",
+  "sec": "Long answer (SEQ)",
+  "sa": true,
+  "page": 6,
+  "orig": "SEQ 1",
+  "tags": [
+   "onco"
+  ],
+  "stem": "A 60-year-old woman has had abnormal uterine bleeding for 2 months, using 2 sanitary pads per day, with fatigue. Her last menstrual period was at age 50. According to the FIGO classification, give 2 differential diagnoses.",
+  "gray": "1. หญิง 60 ปี AUB 2 เดือน ใช้ผ้าอนามัย 2 ผืน/วัน อ่อนเพลีย เมนส์หมดตั้งแต่ 50 ตามหลัก FIGO ให้ DDx 2 โรค",
+  "parts": [
+   {
+    "subs": [
+     {
+      "tags": [
+       "onco"
+      ],
+      "marks": 4,
+      "flag": "⚠ ไฟล์ไม่บอกคะแนน — marks เป็นค่าประมาณ",
+      "gray": "ตามหลัก FIGO ให้ DDx 2 โรค",
+      "q": "According to the FIGO classification (PALM-COEIN), give 2 differential diagnoses with your reasons.",
+      "ctx": "หญิง 60 ปี หมดระดูมา 10 ปี เลือดออก 2 เดือน ใช้ผ้าอนามัย 2 ผืน/วัน และอ่อนเพลีย",
+      "qx": "เขียนชื่อโรค 2 โรค พร้อมหมวดใน PALM-COEIN และเหตุผลสั้น ๆ",
+      "rubric": "<b>ได้</b>: malignancy/hyperplasia (AUB-M) และ endometrial polyp (AUB-P) พร้อมเหตุผล · <b>บางส่วน</b>: ได้โรคเดียว หรือได้ครบแต่ไม่โยงกับ FIGO · <b>ไม่ได้</b>: ตอบสาเหตุของวัยเจริญพันธุ์ เช่น PCOS หรือไม่มีมะเร็งเยื่อบุโพรงมดลูกในรายการ",
+      "key": "ตาม FIGO PALM-COEIN นึกถึงสาเหตุหลัก 2 โรค คือ (1) Malignancy ได้แก่มะเร็งเยื่อบุโพรงมดลูกหรือเยื่อบุโพรงมดลูกหนาตัวแบบมี atypia ซึ่งต้องรีบตัดออกก่อน และ (2) Polyps ในโพรงมดลูก สาเหตุที่พบบ่อยของ PMB ทำให้เลือดออกเรื้อรังและซึมได้ · ประเมินเบื้องต้นด้วย TVU วัดความหนาเยื่อบุโพรงมดลูก และ endometrium sampling ± hysteroscopy เพื่อยืนยันวินิจฉัยและวางแผนรักษา (เฉลยรุ่นพี่ในไฟล์ Key 401)",
+      "kimg": [
+       "gmr133_401_6",
+       "gms133_401_14"
+      ],
+      "ans": "ภาวะนี้คือ <b>postmenopausal bleeding</b> DDx 2 โรคตาม PALM-COEIN: <b>1) AUB-M — endometrial carcinoma หรือ endometrial hyperplasia with atypia (EIN)</b> ต้องตัดออกก่อนเสมอ เพราะอายุ 60 ปีและหมดระดูแล้ว 10 ปี · <b>2) AUB-P — endometrial polyp</b> พบบ่อยหลังหมดระดู ทำให้เลือดออกกะปริบกะปรอยเรื้อรัง · แผนยืนยัน: ตรวจภายใน, CBC, <b>TVS และ endometrial sampling</b> ± hysteroscopy",
+      "exp": "<p><b>ตั้งหลัก:</b> เลือดออกหลังขาดระดู &gt; 12 เดือนคือ <b>postmenopausal bleeding</b> ถือว่าเป็นมะเร็งไว้ก่อนจนกว่าจะพิสูจน์ได้ว่าไม่ใช่</p><ul><li><b>AUB-M (malignancy and hyperplasia):</b> หลังหมดระดูไม่มี progesterone มาคุม หากมี estrogen จากไขมันหรือยา เยื่อบุจะหนาตัวจนเป็น EIN และมะเร็ง · พบมะเร็งเยื่อบุราว <b>9%</b> ของหญิงที่มี PMB</li><li><b>AUB-P (polyp):</b> ติ่งเนื้อมีแกนหลอดเลือดเปราะ ผิวถลอกง่าย จึงออกซ้ำ ๆ · ส่วนใหญ่ไม่ร้าย แต่หลังหมดระดูที่มีอาการควรตัดส่งพยาธิ</li><li><b>อ่อนเพลีย:</b> ชวนนึกถึงซีดจากการเสียเลือดต่อเนื่อง 2 เดือน จึงต้องส่ง CBC</li><li><b>หมวดอื่นที่เป็นไปได้น้อยกว่า:</b> adenomyosis และ leiomyoma มักสงบหลังหมดระดู · ovulatory dysfunction ไม่เกิดแล้ว · iatrogenic ให้ถาม hormone, tamoxifen, ยาละลายลิ่มเลือด</li><li><b>Endometrial atrophy:</b> เป็นสาเหตุที่พบบ่อยของ PMB แต่ PALM-COEIN ไม่มีหมวดนี้โดยตรง และมักออกน้อยกว่า 2 ผืน/วัน</li></ul><p><b>ที่ไฟล์เขียน:</b> (1) malignancy ได้แก่ endometrial cancer หรือ hyperplasia แบบมี atypia (2) polyps แล้วประเมินด้วย TVU และ endometrial sampling ± hysteroscopy</p>",
+      "points": [
+       "Malignancy: endometrial carcinoma หรือ hyperplasia/EIN (AUB-M)",
+       "Endometrial polyp (AUB-P)",
+       "โยงกับ PALM-COEIN หรือ postmenopausal bleeding",
+       "ยืนยันด้วย TVS และ endometrial sampling"
+      ],
+      "kw": [
+       [
+        "malignan|endometri\\w*\\s*(ca\\b|cancer|carcinoma)|hyperplasia|EIN|มะเร็งเยื่อบุ|มะเร็งโพรงมดลูก"
+       ],
+       [
+        "polyp|ติ่งเนื้อ"
+       ],
+       [
+        "PALM|COEIN|AUB-?[MP]|post\\s*-?menopaus|PMB|หมดประจำเดือน|หมดระดู"
+       ],
+       [
+        "TVS|TVU|ultrasound|sampling|biopsy|hysteroscop|ชิ้นเนื้อ|อัลตราซาวด์"
+       ]
+      ]
+     }
+    ]
+   }
+  ],
+  "interp": "ถาม <b>2 โรคที่น่าจะเป็นที่สุด</b> ใน PALM-COEIN ของหญิงที่หมดระดูแล้ว 10 ปี — คะแนนอยู่ที่ต้องมี <b>malignancy/hyperplasia</b> อยู่ในคำตอบ และเลือกอีกโรคที่ยังเกิดได้หลังหมดระดู",
+  "trap": "คนมักไล่ PALM-COEIN แล้วหยิบ <b>leiomyoma, adenomyosis หรือ ovulatory dysfunction</b> มาตอบ ทั้งที่ 3 อย่างนี้ขึ้นกับฮอร์โมนรังไข่และมักสงบหลังหมดระดู · อีกจุดคือตอบ <b>atrophy</b> เป็นโรคแรกโดยไม่มีมะเร็งในรายการ จะเสียคะแนนหลัก · วิธีแยก: ถามตัวเองว่าโรคนี้<b>ยังเกิดได้โดยไม่ต้องมีรอบเดือน</b>หรือไม่",
+  "summary": [
+   "<b>Postmenopausal bleeding</b> = เลือดออกหลังขาดระดูเกิน 12 เดือน ต้องตัดมะเร็งเยื่อบุโพรงมดลูกออกก่อนทุกครั้ง",
+   "<b>PALM</b> = Polyp, Adenomyosis, Leiomyoma, Malignancy/hyperplasia เป็นกลุ่มที่เห็นรอยโรคได้",
+   "<b>COEIN</b> = Coagulopathy, Ovulatory dysfunction, Endometrial, Iatrogenic, Not otherwise classified",
+   "หลังหมดระดูให้ตอบ <b>AUB-M และ AUB-P</b> ก่อน แล้วค่อยเสริม atrophy และยาที่ใช้",
+   "RTCOG GY 65-025 (2565): AUB อายุ &gt; 45 ปี <b>ทำ endometrial sampling ทุกราย</b> และใช้ TVS เป็นภาพแรก",
+   "เยื่อบุ <b>≤ 4 mm</b> เสี่ยงมะเร็งต่ำ (&lt; 1% ตาม RTCOG) แต่ ACOG เม.ย. 2026 ให้ทำทั้ง TVS และ sampling ตั้งแต่แรก",
+   "ปัจจัยเสี่ยงที่ต้องถาม: <b>อ้วน เบาหวาน unopposed estrogen tamoxifen</b> และประวัติครอบครัว Lynch syndrome"
+  ],
+  "opinion": "เห็นด้วยกับคีย์รุ่นพี่ทั้ง 2 โรค <b>ความมั่นใจสูง</b> · ข้อสังเกตคือ PALM-COEIN ออกแบบมาสำหรับ<b>วัยเจริญพันธุ์</b> จึงไม่มีช่องให้ atrophy ซึ่งพบบ่อยใน PMB · ตอนสอบเขียน AUB-M กับ AUB-P เป็นคำตอบหลัก แล้วเติม atrophy ต่อท้ายได้ · เรื่องตรวจ RTCOG ยังใช้เกณฑ์ ≤ 4 mm ส่วน ACOG 2026 ให้ <b>TVS คู่ sampling</b>",
+  "mnemonic": "<b>\"หมดเมนส์แล้วเลือดมา — M ก่อน P\"</b> (Malignancy แล้วค่อย Polyp)",
+  "variants": [
+   "หญิง 60 ปี PMB, TVS เยื่อบุหนา 14 mm → <b>endometrial sampling ทันที</b>",
+   "หญิง 62 ปี กินยา tamoxifen มา 3 ปี เลือดออกกะปริบกะปรอย → <b>นึกถึง polyp และมะเร็งเยื่อบุ ต้องเก็บชิ้นเนื้อ</b>",
+   "หญิง 58 ปี PMB sampling ปกติแต่เลือดยังออกซ้ำ → <b>hysteroscopy with directed biopsy</b>",
+   "หญิง 65 ปี เลือดซึมน้อย ช่องคลอดบางแห้ง ผลตรวจเยื่อบุปกติ → <b>atrophy รักษาด้วย vaginal estrogen</b>"
+  ],
+  "guide": "RTCOG GY 65-025 Approach to AUB (2565) · FIGO AUB PALM-COEIN (2018) · ACOG Clinical Practice Update PMB (16 เม.ย. 2026) · Berek & Novak's Gynecology 17th ed. (2025); Williams Gynecology 4th ed. (2020) — Abnormal uterine bleeding",
+  "notes": "<b>โจทย์ (ไฟล์รวม 133 หน้า 6 หัวข้อ Short essay):</b> 1. หญิง 60 ปี AUB 2 เดือน ใช้ผ้าอนามัย 2 ผืน/วัน อ่อนเพลีย เมนส์หมดตั้งแต่ 50 ตามหลัก FIGO ให้ DDx 2 โรค<br><b>เฉลยรุ่นพี่ (Key 401 หน้า 14 ตัวพิมพ์สีน้ำเงิน):</b> ผู้ป่วยหญิงอายุ 60 ปีมีเลือดออกหลังหมดประจำเดือนนาน 2 เดือน ใช้ผ้าอนามัยวันละ 2 ผืนและมีอาการอ่อนเพลีย ตาม FIGO PALM-COEIN ควรนึกถึงสาเหตุหลัก 2 โรคคือ (1) Malignancy ได้แก่มะเร็งเยื่อบุโพรงมดลูกหรือเยื่อบุโพรงมดลูกหนาตัวแบบมี atypia ซึ่งต้องรีบตัดออกก่อน และ (2) Polyps ในโพรงมดลูกที่เป็นสาเหตุที่พบบ่อยของ PMB ทำให้เลือดออกเรื้อรังและซึมได้ การประเมินเบื้องต้นควรทำ TVU ประเมินความหนาเยื่อบุโพรงมดลูก และ endometrium sampling ± hysteroscopy เพื่อยืนยันวินิจฉัยและวางแผนรักษา<br><b>ลายมือ:</b> ไม่มี<br><b>ที่ปรับในเว็บ:</b> เติมชื่อหมวด AUB-M/AUB-P, atrophy, เกณฑ์ RTCOG และ ACOG 2026 · คะแนนเป็นค่าประมาณ"
+ },
+ {
+  "set": "SI133",
+  "ro": "Ro401",
+  "file": "GYN133R",
+  "sec": "Long answer (SEQ)",
+  "sa": true,
+  "page": 6,
+  "orig": "SEQ 2",
+  "tags": [
+   "gyn"
+  ],
+  "stem": "A woman at 6 weeks of gestation presents with vaginal bleeding. A right adnexal mass is found. Give the provisional diagnosis, 2 differential diagnoses, and 2 investigations.",
+  "gray": "2. ผญท้อง 6 weeks มีเลือดออกทางช่องคลอด พบก้อนที่ right adnexa จงบอก Provisional dx และ ddx 2 โรค, บอก Ix มา 2 วิธี",
+  "parts": [
+   {
+    "subs": [
+     {
+      "tags": [
+       "gyn"
+      ],
+      "marks": 3,
+      "flag": "⚠ ไฟล์ไม่บอกคะแนน — marks เป็นค่าประมาณ · แยกคำถามเดียวในไฟล์เป็น 2 ข้อย่อย",
+      "gray": "จงบอก Provisional dx และ ddx 2 โรค",
+      "q": "Give the provisional diagnosis and 2 differential diagnoses.",
+      "ctx": "ตั้งครรภ์ 6 สัปดาห์ เลือดออกทางช่องคลอด และมีก้อนที่ปีกมดลูกขวา",
+      "qx": "เขียน provisional diagnosis 1 โรค และ DDx 2 โรค",
+      "rubric": "<b>ได้</b>: ectopic (tubal) pregnancy + DDx ถูก 2 โรค · <b>บางส่วน</b>: ectopic ถูกแต่ DDx ได้โรคเดียว · <b>ไม่ได้</b>: ไม่ได้ให้ ectopic เป็นโรคแรก",
+      "key": "โจทย์ส่อเรื่อง early pregnancy complications 3 โรคหลัก ได้แก่ abortion, ectopic pregnancy, molar pregnancy · สงสัย ectopic ที่สุดเพราะมี adnexal mass น่าจะเป็น non-intrauterine pregnancy มักเจอที่ fallopian tube มาโรงพยาบาลตอน 6–8 wks GA เพราะเริ่มใหญ่จนปวด (ข้อมูลไม่บอกว่าปวดท้องน้อยด้วยไหม น่าจะจำไม่ครบ) · Provisional dx: unruptured tubal pregnancy (unruptured ectopic pregnancy ก็ได้) · DDx เลือก 2: early viable intrauterine pregnancy / abortion / molar pregnancy (rare สุด ก้อน adnexa อาจเป็น theca lutein cyst) (เฉลยรุ่นพี่ในไฟล์ Key 401)",
+      "kimg": [
+       "gmr133_401_6",
+       "gms133_401_14"
+      ],
+      "ans": "<b>Provisional diagnosis: right tubal (ectopic) pregnancy, unruptured</b> · <b>DDx (เลือก 2):</b> 1) <b>abortion</b> (threatened/incomplete) ร่วมกับ corpus luteum cyst ข้างขวา 2) <b>early intrauterine pregnancy</b> ร่วมกับ corpus luteum cyst 3) <b>molar pregnancy</b> ร่วมกับ theca lutein cyst",
+      "exp": "<p><b>ทำไม ectopic มาก่อน:</b> ตั้งครรภ์ไตรมาสแรก + เลือดออก + <b>ก้อนข้างมดลูก</b> คือชุดอาการที่ต้องตัดออกก่อนเพราะแตกแล้วเสียชีวิตได้ · กว่า 90% อยู่ที่ท่อนำไข่ โดยเฉพาะ ampulla และมักมีอาการช่วง <b>6–8 สัปดาห์</b> เพราะตัวอ่อนโตจนยืดท่อ เลือดออกจาก decidua ที่หลุดเมื่อ hCG ไม่พอพยุง</p><ul><li><b>Unruptured:</b> เลือกคำนี้เพราะไม่มีข้อมูล shock, peritonism หรือปวดเฉียบพลัน</li><li><b>Abortion:</b> เป็นสาเหตุเลือดออกไตรมาสแรกที่พบบ่อยกว่า ก้อนที่คลำได้อาจเป็น corpus luteum ธรรมดา</li><li><b>Early IUP:</b> อายุครรภ์น้อยอาจยังเห็นถุงไม่ชัด การพบ corpus luteum ไม่ได้แปลว่าผิดปกติ</li><li><b>Molar pregnancy:</b> hCG สูงมากกระตุ้นรังไข่จนเกิด <b>theca lutein cyst</b> แต่มักเป็น 2 ข้างและมดลูกโตกว่าอายุครรภ์ จึงไว้ท้ายสุด</li></ul><p><b>ที่ไฟล์เขียน:</b> unruptured tubal pregnancy และ DDx early viable intrauterine pregnancy, abortion, molar pregnancy</p>",
+      "points": [
+       "Provisional diagnosis: ectopic / tubal pregnancy",
+       {
+        "label": "Differential diagnosis 2 โรค",
+        "any": [
+         "Abortion",
+         "Early intrauterine pregnancy (± corpus luteum cyst)",
+         "Molar pregnancy (theca lutein cyst)"
+        ],
+        "need": 2
+       }
+      ],
+      "kw": [
+       [
+        "ectopic|tubal\\s*preg|นอกมดลูก|ท่อนำไข่"
+       ],
+       [
+        [
+         "abort|miscarr|แท้ง"
+        ],
+        [
+         "intra\\s*-?uterine|\\bIUP\\b|corpus\\s*lute|ในโพรงมดลูก"
+        ],
+        [
+         "mol(ar|e)|hydatid|theca|GTD|ไข่ปลาอุก"
+        ]
+       ]
+      ]
+     },
+     {
+      "tags": [
+       "gyn"
+      ],
+      "marks": 2,
+      "flag": "⚠ ไฟล์ไม่บอกคะแนน — marks เป็นค่าประมาณ",
+      "gray": "บอก Ix มา 2 วิธี",
+      "q": "Give 2 investigations and state what each one tells you.",
+      "ctx": "สงสัย ectopic pregnancy ที่อาการยังคงที่",
+      "qx": "เขียนการตรวจ 2 อย่างและเหตุผลที่ส่ง",
+      "rubric": "<b>ได้</b>: transvaginal ultrasound + serum quantitative β-hCG พร้อมเหตุผล · <b>บางส่วน</b>: ได้อย่างเดียว หรือไม่บอกว่าใช้ทำอะไร · <b>ไม่ได้</b>: ส่ง CT หรือ laparoscopy เป็นขั้นแรกทั้งที่อาการคงที่",
+      "key": "Ix: B-hCG, TVS คู่กัน · TVS ใช้เพื่อ R/O intrauterine pregnancy และวัดขนาดประเมิน management ต่อไป · B-hCG ใช้เพื่อดูวิธีการ management และ timing ในการรักษา · แปะแผนภูมิ Ectopic pregnancy guideline ของสาขานรีเวช ศิริราช (เฉลยรุ่นพี่ในไฟล์ Key 401)",
+      "kimg": [
+       "gmr133_401_6",
+       "gms133_401_14",
+       "gms133_401_15"
+      ],
+      "ans": "<b>1) Transvaginal ultrasound (TVS)</b> หาถุงการตั้งครรภ์ในโพรงมดลูก ดูก้อน adnexa ขนาด หัวใจทารก และน้ำใน cul-de-sac · <b>2) Serum quantitative β-hCG</b> แปลคู่กับ TVS และตรวจซ้ำที่ <b>48 ชั่วโมง</b> ถ้ายังบอกตำแหน่งไม่ได้ ใช้เลือก methotrexate หรือผ่าตัดด้วย · ส่งเพิ่มเพื่อความปลอดภัย: CBC, blood group และ Rh",
+      "exp": "<ul><li><b>TVS:</b> การเห็น intrauterine pregnancy แทบตัด ectopic ออกได้ (ยกเว้น heterotopic) · เห็นถุงหรือหัวใจทารกนอกมดลูก = วินิจฉัยได้เลย · ขนาดก้อนและ FHB ใช้ตัดสินวิธีรักษา</li><li><b>β-hCG:</b> ค่าเดียวไม่บอกตำแหน่ง ต้องเทียบกับ TVS · แผนภูมิของศิริราชใช้ <b>2,000 IU/L</b> เป็นระดับที่ควรเห็นถุงในมดลูก ส่วน ACOG PB 193 (2018) แนะนำเผื่อสูงถึง <b>3,500</b> เพื่อไม่ทำลายครรภ์ปกติ</li><li><b>ตรวจซ้ำ 48 ชั่วโมง:</b> ครรภ์ปกติที่ค่าเริ่ม &lt; 1,500 ควรขึ้นอย่างน้อย <b>49%</b> ขึ้นช้ากว่านี้สงสัย ectopic หรือแท้ง</li><li><b>ใช้เลือกการรักษาตามแผนภูมิศิริราช:</b> hCG ≥ 2,000 และก้อน <b>≥ 3.5 cm</b> → laparoscopy · ก้อน &lt; 3.5 cm ไม่มี FHB, hCG <b>&lt; 5,000</b> และมาติดตามได้ → methotrexate หรือ laparoscopy · มี FHB นอกมดลูก → ผ่าตัด</li><li><b>Unstable:</b> ไม่ต้องรอผลสองอย่างนี้ ไปผ่าตัดฉุกเฉิน</li></ul><p><b>ที่ไฟล์เขียน:</b> ส่ง B-hCG คู่ TVS โดย TVS ตัด intrauterine pregnancy และวัดขนาด ส่วน hCG ใช้เลือกวิธีและเวลารักษา</p>",
+      "points": [
+       "Transvaginal ultrasound",
+       "Serum β-hCG (quantitative)",
+       "เหตุผลของ TVS: หา intrauterine pregnancy / ขนาดก้อน",
+       "เหตุผลของ hCG: แปลคู่ TVS ตรวจซ้ำ 48 ชม. หรือเลือกการรักษา"
+      ],
+      "kw": [
+       [
+        "TVS|TVU|trans\\s*-?vaginal|ultrasound|อัลตราซาวด์"
+       ],
+       [
+        "hCG"
+       ],
+       [
+        "intra\\s*-?uterine|\\bIUP\\b|gestational\\s*sac|ในโพรงมดลูก|ถุงการตั้งครรภ์|ขนาด|size"
+       ],
+       [
+        "48|serial|ซ้ำ|methotrexate|MTX|management|รักษา|discriminatory"
+       ]
+      ]
+     }
+    ]
+   }
+  ],
+  "interp": "ถาม 3 อย่างรวด: <b>provisional diagnosis 1, DDx 2 และ investigation 2</b> — คำชี้คือ<b>ก้อน adnexa ในครรภ์อ่อนที่มีเลือดออก</b> ต้องให้ ectopic เป็นโรคแรก แล้วตรวจคู่ TVS กับ hCG",
+  "trap": "คนมักเขียน <b>threatened abortion</b> เป็นโรคแรกเพราะพบบ่อยกว่า แต่ก้อน adnexa ทำให้ต้องตัด ectopic ก่อน · อีกจุดคือเขียนแค่ <b>UPT</b> ซึ่งบอกได้แค่ว่าท้อง ต้องเป็น <b>serum quantitative β-hCG</b> จึงใช้ติดตามและเลือกการรักษาได้ · อย่าเขียนว่า ruptured เมื่อไม่มี shock หรือ peritonism",
+  "summary": [
+   "<b>ตั้งครรภ์ไตรมาสแรก + เลือดออก + ก้อน adnexa</b> = ectopic pregnancy จนกว่าจะพิสูจน์ได้ว่าไม่ใช่",
+   "DDx ชุดประจำ: <b>abortion, early IUP ร่วมกับ corpus luteum cyst, molar pregnancy</b> ซึ่งก้อนเป็น theca lutein cyst",
+   "ตรวจคู่กันเสมอ: <b>TVS และ serum β-hCG</b> แล้วส่ง CBC, blood group, Rh เพิ่ม",
+   "แผนภูมิศิริราช: hCG <b>&lt; 2,000</b> และไม่เห็นถุง → ตรวจ hCG ซ้ำที่ 48 ชั่วโมง",
+   "hCG ≥ 2,000 กับก้อน <b>≥ 3.5 cm</b> → laparoscopy · ก้อนเล็กกว่า ไม่มี FHB และ hCG &lt; 5,000 → methotrexate ได้",
+   "<b>Unstable, สับสน หรือ peritonism</b> → emergency exploratory laparotomy ไม่รอผลตรวจ",
+   "ปัจจัยเสี่ยงที่ต้องถาม: <b>เคยท้องนอกมดลูก PID ผ่าตัดท่อนำไข่ สูบบุหรี่</b> และท้องขณะใส่ห่วงหรือหลังทำหมัน"
+  ],
+  "opinion": "เห็นด้วยกับคีย์รุ่นพี่ <b>ความมั่นใจสูง</b> ทั้งโรคและการตรวจ · จุดที่แหล่งต่างกันคือ discriminatory zone: แผนภูมิศิริราชใช้ <b>2,000 IU/L</b> ส่วน ACOG PB 193 (2018) เผื่อถึง 3,500 และใช้ก้อน &gt; 4 cm เป็นข้อห้ามสัมพัทธ์ของ methotrexate · ตอนสอบที่ศิริราชใช้ตัวเลขใน<b>แผนภูมิของสาขา</b>",
+  "mnemonic": "<b>\"ท้อง + เลือด + ก้อน = Ectopic · ส่งคู่ TVS–hCG\"</b>",
+  "variants": [
+   "ท้อง 7 สัปดาห์ ปวดท้องทันที หน้ามืด BP 80/50 mmHg ท้องแข็งเกร็ง → <b>resuscitate และผ่าตัดฉุกเฉิน</b>",
+   "ไม่เห็นถุงทั้งในและนอกมดลูก hCG 900 IU/L อาการคงที่ ไม่ปวดท้อง → <b>ตรวจ hCG ซ้ำที่ 48 ชั่วโมง</b>",
+   "ก้อนท่อนำไข่ 2.5 cm ไม่มีหัวใจ hCG 3,200 IU/L มาตามนัดได้ → <b>methotrexate ได้</b>",
+   "ถุงนอกมดลูกเห็นหัวใจทารกเต้น อาการคงที่ → <b>laparoscopy ไม่ใช้ methotrexate</b>"
+  ],
+  "guide": "แผนภูมิ Ectopic pregnancy guideline สาขานรีเวชวิทยา ศิริราช (รูปในไฟล์ Key 401) · ACOG PB 193 Tubal ectopic pregnancy (2018) · Berek & Novak's Gynecology 17th ed. (2025); Williams Gynecology 4th ed. (2020) — Ectopic pregnancy",
+  "notes": "<b>โจทย์ (ไฟล์รวม 133 หน้า 6 หัวข้อ Short essay):</b> 2. ผญท้อง 6 weeks มีเลือดออกทางช่องคลอด พบก้อนที่ right adnexa จงบอก Provisional dx และ ddx 2 โรค, บอก Ix มา 2 วิธี<br><b>เฉลยรุ่นพี่ (Key 401 หน้า 14–15 ตัวพิมพ์):</b> พยายามส่อมาเรื่อง early pregnancy complications มี 3 โรคหลักได้แก่ Abortion, ectopic pregnancy, molar pregnancy · ในรายนี้สงสัย ectopic ที่สุดเนื่องจากมีก้อนที่ adnexal mass ซึ่งน่าจะเป็น non-intrauterine pregnancy มักเจอที่ fallopian tube + อาการคือมีเลือดออกทางช่องคลอด มักมาโรงบาลตอน 6-8 wks GA เพราะเริ่มใหญ่จนปวด แต่ข้อมูลไม่บอกว่าปวดท้องน้อยด้วยมั้ย (อีกอาการเด่นของ ectopic) แต่คิดว่าน่าจะจำไม่ครบ · Provisional dx: unruptured tubal pregnancy (unruptured ectopic pregnancy ก็ได้) · DDx เลือกมา 2: early viable intrauterine pregnancy (ไม่รู้ว่ามี intrauterine จากแค่ PV อย่างเดียวไม่ได้), abortion (เจอบ่อย ถ้าประวัติท้องแล้วมีเลือดออก เพราะเป็นอาการเด่นกว่าปวด), molar pregnancy (rare สุด ไว้ท้าย, ก้อนที่ adnexal อาจเป็น theca lutein cyst ได้) · Ix: B-hCG, TVS คู่กัน — TVS ใช้เพื่อ R/O intrauterine pregnancy และวัดขนาดประเมิน management ต่อไป, B-hCG ใช้เพื่อดูวิธีการ management และ timing ในการรักษา<br><b>รูปที่แปะ (หน้า 15):</b> Ectopic pregnancy guideline, Division of Gynecology, Siriraj Hospital — positive pregnancy test + อย่างน้อย 1 อย่าง (abdominal/pelvic pain, vaginal bleeding, tenderness on PV, adnexal mass) → unstable vital signs/confusion or agitation/peritonism → Emergency Explor. Lap. · stable → Vaginal U/S → ไม่มี intrauterine pregnancy: (ก) extrauterine GS with +ve FHB → laparoscopy or explor. lap. (ข) hCG ≥ 2000 + adnexal mass ≥ 3.5 cm → laparoscopy (ค) hCG ≥ 2000 + mass &lt; 3.5 cm + no FHB → hCG &lt; 5000 and good compliance: yes → methotrexate or laparoscopy, no → laparoscopy (ง) hCG &lt; 2000 → hCG at 48 hr: ≥ 2000 → IUP (D&C if abnormal) หรือกลับไป (ข)/(ค) · &lt; 2000 or decline &lt; 15% → hCG at 48 hr อีกครั้ง ถ้ายัง &lt; 2000 → hCG twice a week until &lt; 20 · decline ≥ 15% → non-viable IUP → D&C หรือ (hCG &lt; 1000, no adnexal mass, no fluid in cul de sac, good compliance) → hCG twice a week until &lt; 20 → methotrexate if decline &lt; 50% in 7 days · * if clinical unstable (VS, abdomen, Hct) → explor. lap / lap. Sx.<br><b>ลายมือ:</b> ไม่มี<br><b>ที่ปรับในเว็บ:</b> แยกเป็น 2 ข้อย่อย · เติม corpus luteum cyst อธิบายก้อนใน DDx, CBC/blood group และเกณฑ์ ACOG · คะแนนเป็นค่าประมาณ"
+ },
+ {
+  "set": "SI133",
+  "ro": "Ro401",
+  "file": "GYN133R",
+  "sec": "Long answer (SEQ)",
+  "sa": true,
+  "page": 6,
+  "orig": "SEQ 3",
+  "tags": [
+   "onco"
+  ],
+  "stem": "A young sexually active woman with 4 sexual partners is tested and found to be positive for HPV non-16/18 with normal cytology. State the specific management and give advice on prevention.",
+  "gray": "3. ผญอายุแบบยังเด็กๆอยู่ มีเพศสัมพันธ์ มีคู่นอน 4 คน มาตรวจพบ HPV non-16,18 Cytology ปกติ จงบอก Specific management และ ให้คำแนะนำ prevention",
+  "parts": [
+   {
+    "subs": [
+     {
+      "tags": [
+       "onco"
+      ],
+      "marks": 3,
+      "flag": "⚠ ไฟล์ไม่บอกคะแนน — marks เป็นค่าประมาณ · ไฟล์ไม่ระบุอายุ (จดว่า “ยังเด็กๆอยู่”) เฉลยเขียนแบบอายุ ≥ 25 ปีเป็นหลัก",
+      "gray": "จงบอก Specific management",
+      "q": "State the specific management.",
+      "ctx": "หญิงอายุน้อย คู่นอน 4 คน ผล HPV กลุ่มเสี่ยงสูงชนิดที่ไม่ใช่ 16/18 เป็นบวก cytology ปกติ (NILM)",
+      "qx": "บอกว่าทำอะไรต่อ เมื่อไร และผลรอบถัดไปแบบใดจึงส่ง colposcopy",
+      "rubric": "<b>ได้</b>: co-testing ซ้ำที่ 1 ปี และยังไม่ส่ง colposcopy · <b>บางส่วน</b>: บอกให้ตรวจซ้ำแต่เวลาผิดหรือไม่ระบุ · <b>ไม่ได้</b>: ส่ง colposcopy/LEEP ทันที หรือกลับไปคัดกรองตามรอบปกติ",
+      "key": "HPV non-16/18 positive + cytology ปกติ ให้ทำ co testing 1 ปีหลังจากนี้ (เฉลยรุ่นพี่ในไฟล์ Key 401)",
+      "kimg": [
+       "gmr133_401_6",
+       "gms133_401_15"
+      ],
+      "ans": "<b>นัดทำ co-testing (HPV + cytology) ซ้ำใน 1 ปี ยังไม่ต้อง colposcopy และไม่มียารักษา HPV</b> · ครบ 1 ปี: ผลลบทั้งคู่ → กลับไปคัดกรองตามปกติ · <b>HPV ยังบวก หรือ cytology ≥ ASC-US → colposcopy</b> · อธิบายว่าส่วนใหญ่เชื้อหายเองใน 1–2 ปี และผลนี้ไม่ใช่มะเร็ง · หากอายุ &lt; 25 ปี ปกติยังไม่คัดกรอง ยกเว้นกลุ่มเสี่ยงสูงเช่นมีคู่นอนหลายคน และไม่ควรรักษาเกินจำเป็น",
+      "exp": "<p><b>เหตุผล:</b> RTCOG GY 68-038 (2568) แยกตามชนิดเชื้อ เพราะความเสี่ยงไม่เท่ากัน</p><ul><li><b>HPV 16/18 บวก:</b> สองชนิดนี้ก่อมะเร็งปากมดลูกราว 70% จึงส่ง <b>colposcopy แม้ cytology ปกติ</b></li><li><b>HPV กลุ่มเสี่ยงสูงชนิดอื่น + NILM:</b> โอกาสมี CIN 3 ขณะนั้นต่ำ จึง <b>co-test ที่ 1 ปี</b> เพื่อดูว่าเชื้อหายหรือคงอยู่</li><li><b>เชื้อคงอยู่ (persistent)</b> คือตัวที่ทำให้เกิด precancer ดังนั้นบวกซ้ำรอบ 1 ปีจึงส่ง colposcopy ตรงกับแผนภูมิ co-testing ที่แปะในไฟล์เฉลย Ro404</li><li><b>อายุน้อย:</b> การติดเชื้อมักชั่วคราวและหายเอง ถ้า &lt; 25 ปี RTCOG ไม่แนะนำให้คัดกรอง ยกเว้นเสี่ยงสูง เช่น HIV หรือมีคู่นอนหลายคน</li><li><b>สิ่งที่ไม่ทำ:</b> ไม่จี้ ไม่ตัดปากมดลูก และไม่ให้ยาต้านไวรัส เพราะยังไม่มีรอยโรคให้รักษา และการตัดปากมดลูกเพิ่มความเสี่ยงคลอดก่อนกำหนด</li></ul><p><b>ที่ไฟล์เขียน:</b> HPV non-16/18 positive + cytology ปกติ ให้ทำ co-testing 1 ปีหลังจากนี้</p>",
+      "points": [
+       "Co-testing (HPV + cytology) ซ้ำ",
+       "ระยะเวลา 1 ปี",
+       "ยังไม่ต้อง colposcopy / ส่งเมื่อรอบ 1 ปียังผิดปกติ"
+      ],
+      "kw": [
+       [
+        "co\\s*-?\\s*test|ตรวจซ้ำ|repeat|HPV[\\s\\S]*(cytology|pap)"
+       ],
+       [
+        "(^|\\D)1\\s*(ปี|year|yr|y\\b)|12\\s*(เดือน|mo)|หนึ่งปี"
+       ],
+       [
+        "colposcop|ส่องกล้องปากมดลูก|คอลโปสโคป"
+       ]
+      ]
+     },
+     {
+      "tags": [
+       "onco"
+      ],
+      "marks": 4,
+      "flag": "⚠ ไฟล์ไม่บอกคะแนน — marks เป็นค่าประมาณ",
+      "gray": "ให้คำแนะนำ prevention",
+      "q": "Give advice on prevention.",
+      "ctx": "หญิงอายุน้อยที่ตรวจพบ HPV แล้วและมีคู่นอนหลายคน",
+      "qx": "บอกวิธีป้องกันการติดเชื้อใหม่ การป้องกันมะเร็ง และการคัดกรอง",
+      "rubric": "<b>ได้</b>: ≥ 3 อย่าง โดยต้องมี HPV vaccine และการตรวจติดตาม/คัดกรอง · <b>บางส่วน</b>: ได้ 2 อย่าง · <b>ไม่ได้</b>: ได้ ≤ 1 อย่าง หรือบอกว่าฉีดวัคซีนไม่ได้แล้ว",
+      "key": "HPV vaccination · ใช้ถุงยางอนามัยทุกครั้ง: ลดความเสี่ยงการติดโรคทางเพศสัมพันธ์ · ลดจำนวนคู่ · ตรวจ Pap smear/HPV ตาม guideline: ผู้หญิงอายุ ≥ 21 ปี Pap smear ทุก 3 ปี หรือ HPV testing ทุก 5 ปี · คนที่ HPV positive ต้อง follow-up ตาม protocol (เฉลยรุ่นพี่ในไฟล์ Key 401)",
+      "kimg": [
+       "gmr133_401_6",
+       "gms133_401_15"
+      ],
+      "ans": "<b>1) HPV vaccine</b> ยังฉีดได้แม้ติดเชื้อแล้ว เริ่มเมื่ออายุ ≥ 15 ปีใช้ <b>3 เข็ม (0, 2, 6 เดือน)</b> ป้องกันชนิดที่ยังไม่เคยติด แต่ไม่รักษาเชื้อเดิม · <b>2) ใช้ถุงยางอนามัยทุกครั้ง</b> และลดจำนวนคู่นอน · <b>3) งดบุหรี่</b> · <b>4) คัดกรองสม่ำเสมอ</b> ตาม RTCOG: อายุ 25–65 ปี HPV หรือ co-test ทุก 5 ปี หรือ cytology ทุก 2 ปี (ครั้งนี้มาตาม 1 ปีก่อน) · <b>5) ตรวจโรคติดต่อทางเพศสัมพันธ์อื่น</b> และคุมกำเนิดที่เหมาะสม",
+      "exp": "<ul><li><b>วัคซีน (primary prevention):</b> กระตุ้น antibody กันเชื้อเข้าเซลล์ฐาน จึงได้ผลกับชนิดที่ยังไม่เคยติด · 9-valent ครอบคลุม 6, 11, 16, 18, 31, 33, 45, 52, 58 · คนที่ติดชนิดอื่นแล้วยังได้ประโยชน์จาก 16/18 โดยเฉพาะ</li><li><b>ถุงยาง:</b> ลดแต่ไม่กันได้ทั้งหมด เพราะ HPV ติดจากผิวหนังที่ถุงยางไม่คลุม และยังช่วยกัน HIV, หนองใน, chlamydia</li><li><b>ลดจำนวนคู่:</b> คู่นอน 4 คนคือปัจจัยเสี่ยงตรง ๆ ของการได้เชื้อหลายชนิด</li><li><b>งดบุหรี่:</b> สารจากบุหรี่กดภูมิคุ้มกันเฉพาะที่ของปากมดลูก ทำให้เชื้อคงอยู่นานขึ้น</li><li><b>คัดกรอง (secondary prevention):</b> RTCOG GY 68-038 ให้เริ่ม <b>25 ปี</b> และ cytology อย่างเดียวตรวจ <b>ทุก 2 ปี</b> · ฉีดวัคซีนแล้วยังต้องตรวจ เพราะวัคซีนไม่คลุมทุกชนิด</li></ul><p><b>ที่ไฟล์เขียน:</b> HPV vaccination, ถุงยาง, ลดจำนวนคู่ และตรวจ Pap ทุก 3 ปีเมื่ออายุ ≥ 21 ปี หรือ HPV ทุก 5 ปี ซึ่งเป็นตัวเลขของสหรัฐ ไม่ใช่ของไทย</p>",
+      "points": [
+       "HPV vaccination",
+       "ใช้ถุงยางอนามัย",
+       "ลดจำนวนคู่นอน",
+       "ตรวจคัดกรอง/ติดตามตามนัด",
+       {
+        "label": "คำแนะนำเสริม",
+        "any": [
+         "งดบุหรี่",
+         "ตรวจโรคติดต่อทางเพศสัมพันธ์อื่น"
+        ],
+        "need": 1
+       }
+      ],
+      "kw": [
+       [
+        "vaccin|วัคซีน"
+       ],
+       [
+        "condom|ถุงยาง"
+       ],
+       [
+        "partner|จำนวนคู่|คู่นอน"
+       ],
+       [
+        "screen|คัดกรอง|pap|follow|ติดตาม|co\\s*-?\\s*test"
+       ],
+       [
+        [
+         "smok|บุหรี่"
+        ],
+        [
+         "STI|STD|HIV|โรคติดต่อทางเพศ"
+        ]
+       ]
+      ]
+     }
+    ]
+   }
+  ],
+  "interp": "ถาม 2 ส่วน: <b>แปลผล HPV non-16/18 + cytology ปกติ</b> แล้วทำอะไรต่อ และ<b>คำแนะนำป้องกัน</b> — ส่วนแรกคะแนนอยู่ที่เวลา 1 ปี ส่วนหลังต้องไล่ทั้ง primary และ secondary prevention",
+  "trap": "เห็นคำว่า HPV บวกแล้วส่ง <b>colposcopy ทันที</b> ซึ่งใช้กับ 16/18 เท่านั้น ชนิดอื่นที่ cytology ปกติให้รอ co-test 1 ปี · อีกจุดคือบอกว่า<b>ติดเชื้อแล้วฉีดวัคซีนไม่ได้</b> ความจริงยังฉีดได้เพื่อกันชนิดอื่น · และอย่าเขียนรอบ Pap แบบสหรัฐ (ทุก 3 ปี) ในข้อสอบไทยที่ใช้<b>ทุก 2 ปี</b>",
+  "summary": [
+   "<b>HPV non-16/18 + NILM</b> → co-testing ซ้ำที่ 1 ปี ไม่ส่ง colposcopy ทันที เพราะความเสี่ยงรอยโรคขั้นสูงขณะนั้นยังต่ำ",
+   "<b>HPV 16/18 บวก</b> → colposcopy แม้ cytology ปกติ เพราะก่อมะเร็งปากมดลูกราว 70%",
+   "รอบ 1 ปี: ลบทั้งคู่ → กลับรอบปกติ · <b>HPV ยังบวกหรือ ≥ ASC-US → colposcopy</b>",
+   "RTCOG GY 68-038 (2568): เริ่ม <b>25 ปี</b> หยุดหลัง 65 ปี · HPV หรือ co-test ทุก 5 ปี · cytology ทุก 2 ปี",
+   "วัคซีนเริ่มเมื่ออายุ <b>≥ 15 ปี = 3 เข็ม 0, 2, 6 เดือน</b> ป้องกันเชื้อใหม่ ไม่รักษาเชื้อเดิม และฉีดแล้วยังต้องคัดกรอง",
+   "Prevention ที่ต้องเขียน: <b>วัคซีน ถุงยาง ลดคู่นอน งดบุหรี่ คัดกรองตามนัด</b>",
+   "การติดเชื้อในคนอายุน้อย<b>ส่วนใหญ่หายเองใน 1–2 ปี</b> จึงไม่ควรรีบรักษา"
+  ],
+  "opinion": "เห็นด้วยกับคีย์เรื่อง <b>co-testing ที่ 1 ปี ความมั่นใจสูง</b> ตรงกับ RTCOG GY 68-038 · ไม่เห็นด้วยกับรอบคัดกรองในคีย์ (≥ 21 ปี Pap ทุก 3 ปี) ซึ่งเป็นแนวสหรัฐเดิม ตอนสอบเขียนแบบไทย คือเริ่ม <b>25 ปี cytology ทุก 2 ปี</b> · ไฟล์ไม่ระบุอายุ ถ้า &lt; 25 ปี RTCOG ปกติไม่คัดกรอง แต่เปิดช่องให้คนเสี่ยงสูงเช่นคู่นอนหลายคน",
+  "mnemonic": "<b>\"16/18 ส่องเลย — ชนิดอื่นรอ 1 ปี\"</b>",
+  "variants": [
+   "หญิง 32 ปี ตรวจคัดกรองพบ HPV 18 บวก cytology ปกติ → <b>colposcopy ทันที ไม่รอ 1 ปี</b>",
+   "ครบ 1 ปี มาทำ co-test ซ้ำ HPV ชนิดอื่นยังบวก cytology เป็น NILM → <b>colposcopy เพราะเชื้อคงอยู่</b>",
+   "หญิง 35 ปี สุขภาพดี co-test พบ ASC-US และ HPV ลบ → <b>co-test ซ้ำ 3 ปีตาม RTCOG</b>",
+   "หญิงติดเชื้อ HIV อายุ 28 ปี ผล ASC-US และ HPV ลบ → <b>co-test ซ้ำ 1 ปี</b> ไม่ใช่ 3 ปี"
+  ],
+  "guide": "RTCOG GY 68-038 Gynecologic Cancer Screening (2568) · RTCOG GY 66-029 คัดกรองในสตรีภูมิคุ้มกันต่ำ (2566) · ASCCP Risk-Based Management Consensus Guidelines (2019) · Berek & Novak's Gynecology 17th ed. (2025) — Cervical intraepithelial disease",
+  "notes": "<b>โจทย์ (ไฟล์รวม 133 หน้า 6 หัวข้อ Short essay):</b> 3. ผญอายุแบบยังเด็กๆอยู่ มีเพศสัมพันธ์ มีคู่นอน 4 คน มาตรวจพบ HPV non-16,18 Cytology ปกติ จงบอก Specific management และ ให้คำแนะนำ prevention<br><b>เฉลยรุ่นพี่ (Key 401 หน้า 15 ตัวพิมพ์):</b> HPV non-16/18 positive + cytology ปกติ ให้ทำ co testing 1 ปีหลังจากนี้ · Prevention: HPV vaccination · ใช้ถุงยางอนามัยทุกครั้ง: ลดความเสี่ยงการติดโรคทางเพศสัมพันธ์ · ลดจำนวนคู่ · ตรวจ Pap smear / HPV ตาม guideline: ผู้หญิงอายุ ≥ 21 ปี: Pap smear ทุก 3 ปี หรือ HPV testing ทุก 5 ปี สำหรับคนที่ HPV positive ต้อง follow-up ตาม protocol<br><b>ลายมือ:</b> ไม่มี<br><b>ที่ปรับในเว็บ:</b> แยกเป็น 2 ข้อย่อย · เปลี่ยนรอบคัดกรองเป็นของ RTCOG 2568 · เติมผลรอบ 1 ปี, งดบุหรี่, ตรวจโรคติดต่อทางเพศสัมพันธ์ · อายุไม่มีในไฟล์จึงคงคำว่า young · คะแนนเป็นค่าประมาณ"
+ }
+]

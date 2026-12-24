@@ -1,0 +1,318 @@
+[
+ {
+  "set": "MDCU77",
+  "ro": "RoA",
+  "file": "O77AQ",
+  "kfile": "-",
+  "page": 5,
+  "page2": "-",
+  "orig": "37",
+  "stem": "A healthy nonpregnant woman has no symptoms. A routine urinalysis shows white blood cells 10 to 20 per high-power field, red blood cells 0 to 1, and epithelial cells 0 to 1. What is the most appropriate management?",
+  "gray": "pt ไม่มีอาการไรเลย UA WBC 10-20 cells/HPF, RBC 0-1, epithelium 0-1 รักษายังไง ออกสองรอบเลย — a. reassure b. amoxicillin 500 mg po tid",
+  "opts": [
+   "Reassurance",
+   "Amoxicillin 500 mg orally three times daily",
+   "Nitrofurantoin 100 mg orally twice daily",
+   "Intravenous ceftriaxone",
+   "Cystoscopy"
+  ],
+  "ans": 0,
+  "key": "ไม่มีเฉลยในไฟล์ (เฉลยโดย Claude)",
+  "notes": "ไฟล์โจทย์ 77A ไม่มีเฉลยและไม่มีลายมือ · ต้นฉบับมีช้อย a, b และหมายเหตุ \"ออกสองรอบเลย\" · เติมว่าไม่ตั้งครรภ์และช้อย C–E",
+  "tp": "Medical diseases in pregnancy",
+  "tg": [
+   "Medical disease in pregnancy"
+  ],
+  "flag": "⚠ ไฟล์ไม่ได้บอกสถานะตั้งครรภ์ — เว็บเติมว่าไม่ตั้งครรภ์ (ถ้าตั้งครรภ์ต้องส่งเพาะเชื้อก่อน)"
+ },
+ {
+  "set": "MDCU77",
+  "ro": "RoA",
+  "file": "O77AQ",
+  "kfile": "-",
+  "page": 5,
+  "page2": "-",
+  "orig": "38",
+  "stem": "A pregnant woman at 14 weeks of gestation has no symptoms. Urinalysis shows white blood cells 50 to 100 per high-power field, red blood cells 0 to 1, and epithelial cells 0 to 1. Urine culture grows Escherichia coli 10<sup>5</sup> CFU/mL that is susceptible to all tested antibiotics. What is the most appropriate management?",
+  "gray": "pt ไม่มีอาการไรเลย UA WBC 50-100 cells/HPF, RBC 0-1, epithelium 0-1 urine culture: E.coli 10^5 CFU/mL รักษายังไง — a. reassure b. amoxicillin 500 mg po tid",
+  "opts": [
+   "Reassurance",
+   "Amoxicillin 500 mg orally three times daily",
+   "Ciprofloxacin 500 mg orally twice daily",
+   "Intravenous ceftriaxone until delivery",
+   "Treatment only if symptoms develop"
+  ],
+  "ans": 1,
+  "key": "ไม่มีเฉลยในไฟล์ (เฉลยโดย Claude)",
+  "notes": "ไฟล์โจทย์ 77A ไม่มีเฉลยและไม่มีลายมือ · ต้นฉบับมีช้อย a, b · เติมว่าตั้งครรภ์ 14 สัปดาห์และเชื้อไวต่อยาทุกตัว เพื่อให้มีคำตอบเดียว · ช้อย C–E เติมเอง",
+  "tp": "Medical diseases in pregnancy",
+  "tg": [
+   "Medical disease in pregnancy",
+   "ANC"
+  ],
+  "flag": "⚠ ไฟล์ไม่ได้บอกสถานะตั้งครรภ์ — เว็บเติมว่าตั้งครรภ์และเชื้อไวต่อยา (ถ้าไม่ตั้งครรภ์ตอบ reassure)"
+ },
+ {
+  "set": "MDCU77",
+  "ro": "RoA",
+  "file": "O77AQ",
+  "kfile": "-",
+  "page": 5,
+  "page2": "-",
+  "orig": "39",
+  "stem": "A pregnant woman at 24 weeks of gestation has had three episodes of asymptomatic bacteriuria in this pregnancy. Each episode was treated with a complete course of antibiotics according to susceptibility. What is the most appropriate management?",
+  "gray": "recurrent asymptomatic bacteriuria 3 รอบ ให้ยายังไง ตรงแอค — a. nitrofurantoin 100 mg ทุกวันจนคลอด",
+  "opts": [
+   "Nitrofurantoin 100 mg daily until delivery",
+   "Ciprofloxacin 250 mg daily until delivery",
+   "Doxycycline 100 mg daily until delivery",
+   "Intravenous ceftriaxone for 14 days",
+   "No further treatment unless symptoms develop"
+  ],
+  "ans": 0,
+  "key": "ไม่มีเฉลยในไฟล์ (เฉลยโดย Claude) — ผู้จดใส่คำตอบไว้: nitrofurantoin 100 mg ทุกวันจนคลอด",
+  "notes": "ไฟล์โจทย์ 77A ไม่มีเฉลยและไม่มีลายมือ · ต้นฉบับมีช้อยเดียวและหมายเหตุ \"ตรงแอค\" · เติมอายุครรภ์ ประวัติรักษาครบ และช้อย B–E",
+  "tp": "Medical diseases in pregnancy",
+  "tg": [
+   "Medical disease in pregnancy",
+   "ANC"
+  ],
+  "flag": "⚠ recall ไม่ครบ — ไฟล์มีช้อยเดียว ช้อยอื่นเว็บเติม"
+ },
+ {
+  "set": "MDCU77",
+  "ro": "RoA",
+  "file": "O77AQ",
+  "kfile": "-",
+  "page": 6,
+  "page2": "-",
+  "orig": "40",
+  "stem": "A 26-year-old woman at 32 weeks of gestation is admitted with acute pyelonephritis, and intravenous ceftriaxone has been started. She has contractions every 5 minutes, and her cervix is 2 cm dilated with intact membranes. Her blood pressure is 110/70 mmHg, her lungs are clear, and there is no uterine tenderness. The fetal heart rate tracing is category I. What is the most appropriate additional management?",
+  "gray": "acute pyelonephritis + preterm labor GA 3X wk มั้ง รักษายังไง — a. immediate C/S b. oral abx c. ไม่มีช้อย IV abx",
+  "opts": [
+   "Immediate cesarean delivery",
+   "Change to oral antibiotics",
+   "Nifedipine and corticosteroids",
+   "Oxytocin augmentation of labor",
+   "Percutaneous nephrostomy"
+  ],
+  "ans": 2,
+  "key": "ไม่มีเฉลยในไฟล์ (เฉลยโดย Claude)",
+  "notes": "ไฟล์โจทย์ 77A ไม่มีเฉลยและไม่มีลายมือ · ต้นฉบับมีช้อย a, b และหมายเหตุ \"ไม่มีช้อย IV abx\" อายุครรภ์จดว่า 3X · เว็บจึงให้ IV ceftriaxone ไปแล้วในโจทย์ ใช้ 32 สัปดาห์ แล้วถามการรักษาเพิ่ม · ช้อย C–E เติมเอง",
+  "tp": "Preterm labor & PROM",
+  "tg": [
+   "Preterm & PROM",
+   "Medical disease in pregnancy"
+  ],
+  "flag": "⚠ recall ไม่ครบ — ไฟล์มีแค่ช้อย C/S กับ oral antibiotic และบอกว่าไม่มีช้อย IV antibiotic ช้อยที่ถูกเว็บเติมเอง"
+ },
+ {
+  "set": "MDCU77",
+  "ro": "RoA",
+  "file": "O77AQ",
+  "kfile": "-",
+  "page": 6,
+  "page2": "-",
+  "orig": "41",
+  "stem": "A primigravida at 42 weeks of gestation is in active labor at 5 cm. Her membranes rupture, revealing thick meconium-stained amniotic fluid. The fetal heart rate tracing is category I. Which of the following is NOT appropriate?",
+  "gray": "อะไรไม่ต้องทำใน GA 42 wk thick meconium stain — a. C/S ป้องกัน meconium aspiration syndrome b. fetal surveillance ใดใด",
+  "opts": [
+   "Cesarean delivery to prevent meconium aspiration",
+   "Continuous electronic fetal monitoring",
+   "Neonatal resuscitation team at delivery",
+   "Assessment for signs of intraamniotic infection",
+   "Oxytocin augmentation if labor progress is slow"
+  ],
+  "ans": 0,
+  "key": "ไม่มีเฉลยในไฟล์ (เฉลยโดย Claude)",
+  "notes": "ไฟล์โจทย์ 77A ไม่มีเฉลยและไม่มีลายมือ · ต้นฉบับมีช้อย a, b · เติมว่าอยู่ใน active labor และ EFM เป็น category I · ช้อย C–E เติมเอง",
+  "tp": "Postterm & induction of labor",
+  "tg": [
+   "Induction of labor",
+   "Fetal surveillance"
+  ],
+  "flag": "⚠ recall ไม่ครบ — ไฟล์มี 2 ช้อย เว็บเติมรายละเอียดการคลอดและช้อย C–E"
+ },
+ {
+  "set": "MDCU77",
+  "ro": "RoA",
+  "file": "O77AQ",
+  "kfile": "-",
+  "page": 6,
+  "page2": "-",
+  "orig": "42",
+  "stem": "What is the most common cause of precocious puberty in girls?",
+  "gray": "Most common cause precocious puberty ตรงแอค — a. Idiopathic",
+  "opts": [
+   "Idiopathic",
+   "Granulosa cell tumor",
+   "Congenital adrenal hyperplasia",
+   "Hypothalamic hamartoma",
+   "McCune-Albright syndrome"
+  ],
+  "ans": 0,
+  "key": "ไม่มีเฉลยในไฟล์ (เฉลยโดย Claude) — ผู้จดใส่คำตอบไว้: Idiopathic",
+  "notes": "ไฟล์โจทย์ 77A ไม่มีเฉลยและไม่มีลายมือ · ต้นฉบับมีช้อยเดียวและหมายเหตุ \"ตรงแอค\" · เติมว่าเป็นเด็กหญิงและช้อย B–E",
+  "tp": "Puberty, amenorrhea & menopause",
+  "tg": [
+   "Reproductive endocrinology"
+  ],
+  "flag": "⚠ recall ไม่ครบ — ไฟล์มีช้อยเดียว ช้อยอื่นเว็บเติม"
+ },
+ {
+  "set": "MDCU77",
+  "ro": "RoA",
+  "file": "O77AQ",
+  "kfile": "-",
+  "page": 6,
+  "page2": "-",
+  "orig": "43",
+  "stem": "A woman with gestational diabetes mellitus has followed medical nutrition therapy for 2 weeks. Which of the following self-monitored blood glucose results is the threshold for starting insulin?",
+  "gray": "คนไข้ GDM คนไหนควร start insulin — a. 2 hr postprandial glucose always above 140 mg/dL b. 2 hr postprandial glucose always above 120 mg/dL c. 1 hr postprandial glucose always above 100 mg/dL d. fasting > 80 mg/dL e. glucose before meal > 95 mg/dL",
+  "opts": [
+   "2-hour postprandial glucose always above 140 mg/dL",
+   "2-hour postprandial glucose always above 120 mg/dL",
+   "1-hour postprandial glucose always above 100 mg/dL",
+   "Fasting glucose above 80 mg/dL",
+   "Glucose before one meal above 95 mg/dL once"
+  ],
+  "ans": 1,
+  "key": "ไม่มีเฉลยในไฟล์ (เฉลยโดย Claude)",
+  "notes": "ไฟล์โจทย์ 77A ไม่มีเฉลยและไม่มีลายมือ · ช้อย a–e ครบตามไฟล์ · ช้อย E ไฟล์เขียน \"glucose before meal > 95 mg/dL\" โดยไม่มีคำว่า always เว็บจึงระบุว่าเกินครั้งเดียว เพราะถ้าเกินต่อเนื่องจะถูกด้วย · เติมว่าคุมอาหารมา 2 สัปดาห์",
+  "tp": "Medical diseases in pregnancy",
+  "tg": [
+   "Medical disease in pregnancy"
+  ],
+  "flag": "⚠ ช้อย E ในไฟล์ (before meal >95) ถูกได้ถ้าเกินต่อเนื่อง — เว็บเติมว่าเกินครั้งเดียวให้เหลือคำตอบเดียว"
+ },
+ {
+  "set": "MDCU77",
+  "ro": "RoA",
+  "file": "O77AQ",
+  "kfile": "-",
+  "page": 6,
+  "page2": "-",
+  "orig": "44",
+  "stem": "A woman at 30 weeks of gestation has confirmed preterm prelabor rupture of membranes. She has no uterine contractions, no fever, and no uterine tenderness. The fetal heart rate tracing is normal, and antenatal corticosteroids have been given. What is the most appropriate additional management?",
+  "gray": "GA 30 weeks PPROM no UC ถาม management — a. Antibiotics",
+  "opts": [
+   "Antibiotics",
+   "Immediate induction of labor",
+   "Cesarean delivery",
+   "Prophylactic cerclage",
+   "Discharge home with weekly visits"
+  ],
+  "ans": 0,
+  "key": "ไม่มีเฉลยในไฟล์ (เฉลยโดย Claude) — ผู้จดใส่คำตอบไว้: Antibiotics",
+  "notes": "ไฟล์โจทย์ 77A ไม่มีเฉลยและไม่มีลายมือ · ต้นฉบับมีช้อยเดียว · เติมว่าไม่มีไข้ ทารกปกติ ได้ corticosteroid แล้ว และช้อย B–E",
+  "tp": "Preterm labor & PROM",
+  "tg": [
+   "Preterm & PROM"
+  ],
+  "flag": "⚠ recall ไม่ครบ — ไฟล์มีช้อยเดียว เว็บเติมว่าได้ corticosteroid แล้วและเติมช้อยอื่น"
+ },
+ {
+  "set": "MDCU77",
+  "ro": "RoA",
+  "file": "O77AQ",
+  "kfile": "-",
+  "page": 6,
+  "page2": "-",
+  "orig": "45",
+  "stem": "A healthy 19-year-old sexually active nulligravid woman requests the most effective reversible contraception. She has no contraindications to any method, and her pregnancy test is negative. Which of the following is the most appropriate recommendation?",
+  "gray": "Female 19 years old, active SI — a. OCP b. IUD",
+  "opts": [
+   "Oral contraceptive pills",
+   "Intrauterine device",
+   "Male condom alone",
+   "Transdermal contraceptive patch",
+   "Fertility awareness method"
+  ],
+  "ans": 1,
+  "key": "ไม่มีเฉลยในไฟล์ (เฉลยโดย Claude)",
+  "notes": "ไฟล์โจทย์ 77A ไม่มีเฉลยและไม่มีลายมือ · ต้นฉบับเขียนแค่ \"Female 19 years old, active SI\" มีช้อย a, b · เติมว่าต้องการวิธีชั่วคราวที่ได้ผลที่สุด ไม่มีข้อห้าม และช้อย C–E",
+  "tp": "Contraception & abortion",
+  "tg": [
+   "Contraception"
+  ],
+  "flag": "⚠ recall ไม่ครบ — ไฟล์ไม่ได้บอกความต้องการของผู้ป่วย เว็บเติมว่าต้องการวิธีชั่วคราวที่ได้ผลที่สุด (ถ้าต้องการคุมรอบเดือน/สิว OCP ก็เหมาะ)"
+ },
+ {
+  "set": "MDCU77",
+  "ro": "RoA",
+  "file": "O77AQ",
+  "kfile": "-",
+  "page": 6,
+  "page2": "-",
+  "orig": "46",
+  "stem": "A woman was admitted to the intensive care unit for dyspnea. She was diagnosed with pulmonary arterial hypertension 1 month ago and is now found to be pregnant at 9 weeks of gestation. The cardiology team consults you. What is the most appropriate management?",
+  "gray": "Consult จาก cardiomed ด้วยเรื่องผู้ป่วย pulmonary hypertension diagnosed 1 เดือนก่อนเข้า ICU เพราะ dyspnea ตรวจพบว่าตั้งครรภ์ 9 สัปดาห์ จะดูแลอย่างไร — a. Routine ANC b. ANC with cardiomed consultation q 1-2 mo c. TOP is not recommended",
+  "opts": [
+   "Routine antenatal care",
+   "Antenatal care with cardiology visits every 1 to 2 months",
+   "Advise against termination of pregnancy",
+   "Counsel on and offer termination of pregnancy",
+   "Start bosentan and continue the pregnancy"
+  ],
+  "ans": 3,
+  "key": "ไม่มีเฉลยในไฟล์ (เฉลยโดย Claude)",
+  "notes": "ไฟล์โจทย์ 77A ไม่มีเฉลยและไม่มีลายมือ · ต้นฉบับมีช้อย a–c และไม่มีช้อยที่ถูกชัดเจน ช้อย c เขียน \"TOP is not recommended\" · เติมช้อย D (คำตอบ) และ E · ระบุว่าเป็น pulmonary arterial hypertension",
+  "tp": "Medical diseases in pregnancy",
+  "tg": [
+   "Medical disease in pregnancy",
+   "Abortion"
+  ],
+  "flag": "⚠ recall ไม่ครบ — 3 ช้อยในไฟล์ไม่มีข้อที่ถูก เว็บเติมช้อยแนะนำยุติการตั้งครรภ์ (ช้อย c อาจจดคลาดจาก TOP is recommended)"
+ },
+ {
+  "set": "MDCU77",
+  "ro": "RoA",
+  "file": "O77AQ",
+  "kfile": "-",
+  "page": 6,
+  "page2": "-",
+  "orig": "47",
+  "stem": "Ultrasonography at 32 weeks of gestation shows asymmetrical fetal growth restriction. Uteroplacental insufficiency is suspected. Which of the following findings is expected?",
+  "gray": "Asymmetrical IUGR, suspected uteroplacental insufficiency ส่ง investigation จะเปนไง — a. increase umbilical artery resistance b. decrease umbilical artery resistance c. increase MCA resistance",
+  "opts": [
+   "Increased umbilical artery resistance",
+   "Decreased umbilical artery resistance",
+   "Increased middle cerebral artery resistance",
+   "Increased cerebroplacental ratio",
+   "Increased amniotic fluid volume"
+  ],
+  "ans": 0,
+  "key": "ไม่มีเฉลยในไฟล์ (เฉลยโดย Claude)",
+  "notes": "ไฟล์โจทย์ 77A ไม่มีเฉลยและไม่มีลายมือ · ช้อย a–c ตามไฟล์ · เติมอายุครรภ์ 32 สัปดาห์และช้อย D, E",
+  "tp": "Fetal surveillance & FGR",
+  "tg": [
+   "Fetal surveillance"
+  ]
+ },
+ {
+  "set": "MDCU77",
+  "ro": "RoA",
+  "file": "O77AQ",
+  "kfile": "-",
+  "page": 7,
+  "page2": "-",
+  "orig": "48",
+  "stem": "A pregnant woman whose expected date of confinement was established by ultrasonography at 8 weeks of gestation attends a routine antenatal visit. She has no symptoms, and her examination is normal except that her fundal height is the same as it was 4 weeks ago. Which of the following should be suspected?",
+  "gray": "คุณแม่ EDC by ultrasound at GA 8 weeks มา ANC อาการปกติดีหมด, วัด fundal height ได้เท่ากับเมื่อ 4 weeks ago สงสัยภาวะอะไร — a. IUGR b. GA ไม่ถูก",
+  "opts": [
+   "Fetal growth restriction",
+   "Incorrect gestational age",
+   "Polyhydramnios",
+   "Multifetal gestation",
+   "Normal fetal growth"
+  ],
+  "ans": 0,
+  "key": "ไม่มีเฉลยในไฟล์ (เฉลยโดย Claude)",
+  "notes": "ไฟล์โจทย์ 77A ไม่มีเฉลยและไม่มีลายมือ · ช้อย a, b ตามไฟล์ · ช้อย C–E เติมเอง",
+  "tp": "Fetal surveillance & FGR",
+  "tg": [
+   "Fetal surveillance",
+   "ANC"
+  ]
+ }
+]

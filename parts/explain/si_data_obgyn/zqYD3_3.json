@@ -1,0 +1,205 @@
+{
+ "SI129|Ro409–410|5": {
+  "interp": "หญิงมี<b>แผลที่ปากมดลูกไม่ยอมหาย</b> มองเห็นด้วยตาเปล่า — ถามขั้นถัดไป ต้องแยกระหว่าง<b>การคัดกรอง</b> (คนไม่มีรอยโรค) กับ<b>การวินิจฉัย</b> (เห็นรอยโรคแล้ว)",
+  "wrong": {
+   "B": "การรอ 3 เดือนทำให้มะเร็งที่อาจเป็นอยู่<b>เลื่อน stage</b> ทั้งที่ตัดชิ้นเนื้อได้ทันที — จะถูกถ้าเป็นหญิง 30 ปี <b>เพิ่งทำ LEEP 2 สัปดาห์</b> แผลสะอาดกำลังหาย และผลพยาธิขอบชิ้นเนื้อปลอดโรค",
+   "C": "Estrogen cream ช่วยเยื่อบุที่บางจากขาดฮอร์โมน แต่ให้ก่อนรู้ชนิดของแผลเท่ากับ<b>รักษาโดยไม่มีการวินิจฉัย</b> — จะถูกถ้าเป็นหญิง 65 ปี ใส่ pessary แล้วมี<b>รอยถลอกตื้นที่ผนังช่องคลอด</b> ปากมดลูกปกติ",
+   "D": "Pap smear เป็น<b>เครื่องมือคัดกรองคนที่ปากมดลูกดูปกติ</b> ผลลบในคนที่มีแผลไม่ตัดมะเร็ง — จะถูกถ้าเป็นหญิง 35 ปี ไม่มีอาการ <b>ปากมดลูกเรียบปกติ</b> และครบกำหนดตรวจ",
+   "E": "Cone biopsy ใช้เมื่อ<b>ไม่เห็นรอยโรคหรือผลขัดกัน</b> ตัดผ่านก้อนมะเร็งอาจเลือดออกมากและเสียแผนรักษา — จะถูกถ้าเป็นหญิง 40 ปี cytology HSIL <b>colposcopy ไม่เห็นรอยโรค</b>และ ECC บวก"
+  },
+  "trap": "คุ้นกับลำดับ Pap → colposcopy → biopsy จึงเริ่มที่ Pap — ลำดับนั้นใช้กับ<b>ปากมดลูกที่ดูปกติ</b> เมื่อเห็นแผลหรือก้อนด้วยตาแล้วให้<b>ข้ามไป biopsy ทันที</b> และไม่ต้องรอ colposcopy",
+  "summary": [
+   "เห็นรอยโรคที่ปากมดลูกด้วยตา = <b>biopsy ตรงจุดทันที</b> ไม่ใช่ Pap, HPV test หรือ VIA ซึ่งเป็นการคัดกรองคนไม่มีรอยโรค",
+   "ตำแหน่งตัด: <b>ขอบรอยโรค</b>ที่ยังมีเนื้อดี หลีกเลี่ยงกลางแผลที่ necrosis",
+   "ห้ามเลือดหลังตัด: <b>กดด้วยผ้าก๊อซ, Monsel solution</b> หรือ silver nitrate",
+   "ผล benign แต่ลักษณะยังน่าสงสัย: <b>ตัดซ้ำให้ลึกหรือหลายจุด</b> ห้ามหยุดที่ผลลบ",
+   "พบ invasive cancer: จัดระยะตาม <b>FIGO 2018</b> ด้วยการตรวจร่างกาย ภาพถ่าย และพยาธิ แล้วจึงเลือกผ่าตัดหรือ CCRT",
+   "แผลปากมดลูกจากติดเชื้อ: <b>syphilis (ไม่เจ็บ), HSV (หลายแผลตื้น), TB, chancroid</b>",
+   "อาการเตือนของมะเร็งปากมดลูก: <b>postcoital bleeding</b> ตกขาวเหม็นเป็นน้ำ และปวดหลัง/ขาบวมในระยะท้าย"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ A <b>ความมั่นใจสูง</b> ตรงคีย์รุ่นพี่ — ช้อยเดิมมี <b>colposcopy</b> ด้วย ซึ่งช่วยเลือกจุดตัดได้แต่ไม่จำเป็นเมื่อเห็นแผลชัด E ให้ชิ้นเนื้อเหมือนกันแต่เสี่ยงเกินไปเป็นขั้นแรก",
+  "mnemonic": "<b>\"เห็นด้วยตา ตัดด้วย punch — Pap ไว้ใช้ตอนมองไม่เห็น\"</b>",
+  "guide": "Berek & Novak's Gynecology 17th ed. (2025) — Cervical cancer; Williams Gynecology 4th ed. (2020) — Cervical cancer; RTCOG GY 68-038 Gynecologic Cancer Screening (2568)",
+  "variants": [
+   "หญิงท้อง 16 สัปดาห์ มีก้อนเปื่อยที่ปากมดลูก → <b>biopsy ได้ แต่ไม่ทำ ECC</b>",
+   "หญิง 50 ปี แผลปากมดลูก biopsy ครั้งแรกได้แต่ necrosis → <b>ตัดซ้ำที่ขอบแผลที่เป็นเนื้อดี</b>",
+   "หญิง 70 ปี prolapse ออกมานอกช่องคลอด มีแผลที่ปากมดลูกไม่หาย → <b>biopsy ก่อนวางแผนผ่าตัด</b>",
+   "หญิง 45 ปี punch พบ microinvasion ไม่เห็นก้อน → <b>conization เพื่อวัดความลึก</b>"
+  ],
+  "why": "แผลเรื้อรังที่ปากมดลูกต้องคิดถึง <b>invasive cervical cancer</b> จนกว่าจะพิสูจน์ได้ว่าไม่ใช่ การวินิจฉัยต้องเห็นเซลล์ลุกลามผ่าน basement membrane จึงต้องได้ <b>ชิ้นเนื้อ</b> วิธีที่เร็วสุดคือ punch biopsy ที่ OPD โดยตัดที่<b>ขอบแผลติดเนื้อดี</b> เลี่ยงกลางแผลที่เป็นเนื้อตาย ส่วน cytology จากก้อนที่เปื่อยมีเลือดและ necrosis ปน จึงให้ผลลบลวงได้ ผลลบจึงห้ามใช้ตัดมะเร็ง แผลอาจเกิดจาก syphilis, HSV หรือ TB ได้ด้วย ชิ้นเนื้อช่วยแยก · ไฟล์เฉลย A ตรงกับรุ่นพี่ที่ตอบ <b>punch biopsy</b>"
+ },
+ "SI129|Ro409–410|P2-2": {
+  "interp": "ผล cytology <b>ASC-US ร่วมกับ high-risk HPV บวก</b> — ถามขั้นถัดไปโดยไม่มีประวัติผลเดิม ต้องใช้ผล HPV เป็นตัว<b>แยกว่าใครเสี่ยง CIN 3+ พอจะส่องกล้อง</b>",
+  "wrong": {
+   "A": "ตรวจ cytology ซ้ำ 6 เดือนเป็นทางของ<b>คนอายุน้อยที่ HPV มักหายเอง</b>หรือที่ไม่มี HPV test — จะถูกถ้าเป็นหญิง <b>23 ปี</b> คู่นอนหลายคน ผล ASC-US ซึ่ง RTCOG ให้ cytology ซ้ำที่ 6 เดือน 2 ครั้ง",
+   "B": "เว้น 5 ปีใช้ได้เฉพาะคนที่ <b>HPV ลบ</b> เพราะความเสี่ยงต่ำนาน เมื่อ HPV บวกจะปล่อยให้ CIN 3 โตโดยไม่รู้ — จะถูกถ้าเป็นหญิง 35 ปี <b>co-test ลบทั้ง cytology และ HPV</b>",
+   "D": "ตรวจ HPV ซ้ำ 1 ปีใช้เมื่อความเสี่ยงต่ำกว่า 4% เช่นมี<b>ผลลบเดิมที่เชื่อถือได้</b> — จะถูกถ้าเป็นหญิง 34 ปี <b>cytology NILM แต่ HPV ชนิดที่ไม่ใช่ 16/18 บวก</b>เป็นครั้งแรก",
+   "E": "ตัดมดลูกโดยยังไม่มีชิ้นเนื้อ<b>เกินจำเป็นและอาจพลาดมะเร็งลุกลาม</b>ที่ต้องผ่าแบบ radical — จะถูกถ้าเป็นหญิง 46 ปี มีบุตรพอแล้ว conization พบ <b>AIS</b> ขอบปลอดโรค และไม่มี invasion"
+  },
+  "trap": "เห็นว่า ASC-US เป็นความผิดปกติเบาที่สุดจึงเลือกตรวจซ้ำ — ตัวตัดสินคือ<b>ผล HPV ไม่ใช่ชื่อ cytology</b> ASC-US + HPV บวกเสี่ยงใกล้ LSIL จึงส่องกล้อง ส่วน LSIL + HPV ลบกลับซ้ำ 1 ปีได้",
+  "summary": [
+   "ASC-US + <b>hrHPV บวก → colposcopy</b>; ASC-US + <b>hrHPV ลบ → co-test/HPV ซ้ำ 3 ปี</b>",
+   "ASCCP 2019: ส่องกล้องเมื่อ <b>immediate CIN 3+ risk ≥4%</b>; ตัด LEEP ได้เลยโดยไม่ต้อง biopsy ก่อนเป็นทางเลือกเมื่อ ≥25%",
+   "<b>HPV 16/18 บวก → colposcopy แม้ cytology ปกติ</b> เพราะเป็นเหตุของมะเร็งปากมดลูกราว 70%",
+   "LSIL → colposcopy; <b>LSIL + HPV ลบ → ซ้ำ 1 ปี</b>",
+   "<b>ASC-H, HSIL, AGC → colposcopy ทุกราย</b> ไม่ต้องรอผล HPV; AGC ต้องประเมิน endocervix และ endometrium ด้วย",
+   "HIV/ภูมิต่ำ (RTCOG 66-029): ASC-US + HPV บวก → colposcopy; <b>HPV ลบ → ซ้ำ 1 ปี</b> ไม่ใช่ 3 ปี",
+   "ตั้งครรภ์: ส่องกล้องได้ ตัดชิ้นเนื้อเมื่อสงสัย <b>CIN 3+</b> และ<b>ห้ามทำ ECC</b>"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ C <b>ความมั่นใจสูง</b> ตรงคีย์รุ่นพี่ และ RTCOG GY 68-038 กับ ASCCP 2019 — ข้อยกเว้นคือ ASCCP ให้ซ้ำ 1 ปี (D) ได้เมื่อ<b>เพิ่งมี HPV ลบหรือ colposcopy &lt;CIN 2</b> แต่ไม่มีประวัตินั้นให้มา",
+  "mnemonic": "<b>\"ASC-US ถาม HPV: บวก = ส่อง · ลบ = 3 ปี\"</b>",
+  "guide": "RTCOG GY 68-038 Gynecologic Cancer Screening (2568); ASCCP Risk-Based Management Consensus Guidelines (2019); Berek & Novak's Gynecology 17th ed. (2025)",
+  "variants": [
+   "หญิง 32 ปี ASC-US, HPV ลบ ไม่มีประวัติผิดปกติ → <b>co-test ซ้ำใน 3 ปี ไม่ต้องส่องกล้อง</b>",
+   "หญิง 38 ปี cytology ปกติ แต่ HPV 18 บวก → <b>colposcopy และประเมิน endocervix</b>",
+   "หญิง 29 ปี ติดเชื้อ HIV ผล ASC-US, HPV ลบ กิน ARV สม่ำเสมอ → <b>co-test ซ้ำ 1 ปี</b>",
+   "หญิง 41 ปี cytology คัดกรองได้ผล AGC ไม่มีเลือดออก → <b>colposcopy + ECC + endometrial sampling</b>"
+  ],
+  "why": "ASC-US แปลว่าเซลล์ผิดปกติแบบ<b>ยังแยกไม่ได้ว่าเกิดจากการอักเสบหรือ HPV</b> จึงใช้ hrHPV เป็น triage ผลลบเสี่ยง CIN 3+ ต่ำมาก ส่วนผลบวกโดยไม่ทราบผลเดิมมี <b>immediate CIN 3+ risk ราว 4.4%</b> ถึงเกณฑ์ ASCCP ที่ ≥4% ให้ส่ง <b>colposcopy</b> เพื่อเลือกจุด biopsy RTCOG GY 68-038 ก็ให้ ASC-US ที่ HPV บวกส่องกล้อง ส่วน HPV ลบ co-test ซ้ำใน 3 ปี และอายุ &lt;25 ปีใช้ cytology ซ้ำที่ 6 เดือน 2 ครั้งแทน · ไฟล์เฉลย C ตรงกับรุ่นพี่ที่เลือก <b>ASC-US with HPV positive</b> เป็นรายที่ต้องส่ง colposcopy"
+ },
+ "SI129|Ro411–412|3": {
+  "interp": "<b>Co-testing ลบ</b> คือ cytology ปกติและ high-risk HPV ลบ ถามระยะตรวจซ้ำตาม <b>ACOG (2019)</b> — ต้องจับคู่<b>วิธีคัดกรองกับช่วงห่าง</b>ให้ถูก และไม่สับสนกับ cytology อย่างเดียว",
+  "wrong": {
+   "B": "ทุก 2 ปีเป็นช่วงของ <b>cytology อย่างเดียวตาม RTCOG</b> ไม่ใช่ co-testing — จะถูกถ้าเป็นหญิงไทย 35 ปี ตรวจ <b>Pap อย่างเดียว</b> ผลปกติ และใช้แนวทาง RTCOG GY 68-038",
+   "C": "6 เดือนเป็นช่วง<b>ติดตามหลังรักษาหรือผลผิดปกติบางกลุ่ม</b> ไม่ใช่คัดกรองคนปกติ — จะถูกถ้าเป็นหญิง 34 ปี <b>เพิ่งทำ LEEP เพราะ CIN 3</b> ซึ่ง ASCCP ให้ HPV-based test ครั้งแรกที่ 6 เดือน",
+   "D": "ทุกปีเป็นแนวเดิมก่อนมี HPV test ปัจจุบันใช้กับ<b>กลุ่มที่ต้องเฝ้าใกล้ชิด</b> — จะถูกถ้าเป็นหญิง 36 ปี <b>cytology NILM แต่ HPV ชนิดอื่นที่ไม่ใช่ 16/18 บวก</b> ให้ co-test ซ้ำใน 1 ปี",
+   "E": "ทุก 3 ปีเป็นช่วงของ <b>cytology อย่างเดียว</b>ในแนวทางสหรัฐ คนมักสับสนกับ co-testing — จะถูกถ้าเป็นหญิง <b>25 ปี ในสหรัฐ ตรวจ Pap อย่างเดียว</b> ผลปกติ ตามแนว ACOG"
+  },
+  "trap": "จำเลข 3 ปีของ Pap มาใช้กับ co-testing — กฎสั้นคือ <b>มี HPV test ลบ = 5 ปี</b> ไม่มี HPV test จึงเป็น 3 ปี (สหรัฐ) หรือ <b>2 ปี (ไทย)</b> และช่วงนี้ใช้กับคนเสี่ยงปกติเท่านั้น",
+  "summary": [
+   "Co-testing หรือ primary HPV ลบ: <b>ทุก 5 ปี</b> เหมือนกันทั้ง ACOG และ RTCOG",
+   "Cytology อย่างเดียว: <b>สหรัฐทุก 3 ปี · RTCOG GY 68-038 ทุก 2 ปี</b>",
+   "RTCOG เริ่มคัดกรอง<b>อายุ 25 ปี</b> ยกเว้นเสี่ยงสูง เช่น HIV หรือคู่นอนหลายคน ซึ่งเริ่มเร็วกว่านั้นได้",
+   "หยุดหลัง 65 ปีเมื่อใน 10 ปีมี<b>HPV/co-test ปกติ 2 ครั้งติด หรือ cytology 5 ครั้งติด</b>",
+   "ACS ปรับ ธ.ค. 2025: <b>primary HPV ทุก 5 ปีเป็นวิธีที่เลือกก่อน</b> อายุ 25–65 และรับ self-collection",
+   "ตัดมดลูกพร้อมปากมดลูกและ<b>ไม่เคยเป็น CIN 2–3</b>: หยุดคัดกรองได้ เพราะ vaginal cancer พบน้อยมาก",
+   "HIV/ภูมิต่ำ: <b>HPV หรือ co-test ทุก 3 ปี</b>เมื่ออายุเกิน 25 ปี และไม่มีอายุหยุดตรวจ"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ A <b>ความมั่นใจสูง</b> — คีย์รุ่นพี่เขียนตัว E ของช้อยไทยชุดเดิม ซึ่งไม่ได้จดเนื้อหา จึงไม่ถือว่าตอบ 3 ปี ตามหลัก <b>co-testing ลบ = 5 ปี</b> ทั้ง ACOG และ RTCOG ตรงกัน",
+  "mnemonic": "<b>\"มี HPV ลบ = 5 · Pap เดี่ยว = 3 (US) / 2 (ไทย)\"</b>",
+  "guide": "RTCOG GY 68-038 Gynecologic Cancer Screening (2568); ACS Cervical Cancer Screening Guideline 2020 (update ธ.ค. 2025); Berek & Novak's Gynecology 17th ed. (2025)",
+  "variants": [
+   "หญิง 40 ปี เก็บตัวอย่างเองตรวจ primary HPV อย่างเดียว ผลลบ → <b>ตรวจซ้ำ 5 ปี</b>",
+   "หญิง 66 ปี co-test ปกติเมื่ออายุ 60 และ 65 ไม่เคยผิดปกติ → <b>หยุดคัดกรองได้</b>",
+   "หญิง 30 ปี ติดเชื้อ HIV มาคัดกรอง co-test ลบทั้งคู่ → <b>ตรวจซ้ำ 3 ปี</b>",
+   "หญิง 48 ปี ตัดมดลูกจาก myoma ไม่มี cervix ไม่เคยเป็น CIN → <b>ไม่ต้องตรวจ vaginal cuff cytology</b>"
+  ],
+  "why": "การติดเชื้อ HPV ใหม่ใช้เวลา<b>หลายปีถึงสิบปี</b>กว่าจะเป็น CIN 3 และมะเร็ง HPV test มี sensitivity ต่อ CIN 3+ ราว 90–95% เมื่อ <b>HPV ลบจึงเสี่ยง CIN 3+ ใน 5 ปีเพียงราว 0.1%</b> เว้นได้ 5 ปีทั้ง co-testing และ primary HPV ส่วน cytology อย่างเดียวไวแค่ราว 50–70% ต้องตรวจถี่กว่า คือ <b>ทุก 3 ปีในสหรัฐ และทุก 2 ปีตาม RTCOG</b> การตรวจถี่กว่านี้ทำให้พบการติดเชื้อชั่วคราวและส่องกล้องเกินจำเป็น · ไฟล์เฉลย A แต่จดว่า <b>รุ่นพี่ตอบ E</b> ตามลำดับช้อยเดิมที่เป็นภาษาไทย"
+ },
+ "SI129|Ro415–416|41": {
+  "interp": "ผลชิ้นเนื้อจาก colposcopy ยืนยัน <b>CIN 3 (HSIL)</b> แล้ว — ถามขั้นถัดไป คือเลือกวิธีรักษาที่<b>กำจัด transformation zone และได้ชิ้นเนื้อตรวจ invasion</b>",
+  "wrong": {
+   "A": "Reflex HPV ใช้ <b>triage ผล ASC-US</b> ก่อนตัดสินใจส่องกล้อง เมื่อมีชิ้นเนื้อ CIN 3 แล้วผล HPV ไม่เปลี่ยนการรักษา — จะถูกถ้าเป็นหญิง 33 ปี ผล <b>cytology ASC-US</b> ยังไม่ทราบ HPV",
+   "B": "ตัดมดลูก<b>ไม่ใช่การรักษาแรกของ CIN</b> และเสี่ยงพบมะเร็งลุกลามหลังผ่าแบบ simple — จะถูกถ้าเป็นหญิง 49 ปี มีบุตรพอแล้ว <b>LEEP แล้วขอบยังมี CIN 3 และตัดซ้ำไม่ได้</b> โดยตัด invasion ออกแล้ว",
+   "C": "ติดตาม cytology ปล่อยให้ precancer อยู่ต่อ <b>CIN 3 ไม่ให้เฝ้าดู</b>ในคนไม่ตั้งครรภ์ — จะถูกถ้าเป็นหญิง <b>23 ปี cytology เป็น LSIL</b> ซึ่ง RTCOG ให้ตรวจ cytology ซ้ำที่ 6 เดือน 2 ครั้ง",
+   "E": "Cryotherapy ทำลายเนื้อโดย<b>ไม่มีชิ้นเนื้อให้ตรวจ</b> และลงลึกได้จำกัด — จะถูกถ้าเป็นหญิง 28 ปี CIN 2–3 รอยโรคเล็ก <b>เห็นครบทั้งขอบ ECC ลบ</b> ไม่สงสัย invasion และอยู่พื้นที่ไม่มี LEEP"
+  },
+  "trap": "เลือก cryoablation เพราะเจ็บน้อยและเก็บปากมดลูก หรือเลือกตัดมดลูกเพราะชื่อ CIN 3 ฟังรุนแรง — <b>ablation ใช้ได้เฉพาะเมื่อเห็นรอยโรคครบและตัด invasion แล้ว</b> ส่วนค่าเริ่มต้นคือ <b>excision</b>",
+  "summary": [
+   "CIN 3 ไม่ตั้งครรภ์: <b>รักษาทุกราย เลือก LEEP/conization ก่อน ablation</b>",
+   "CIN 1: <b>ติดตาม</b> เพราะหายเองได้มาก; รักษาเมื่อค้าง ≥2 ปีหรือผลก่อนหน้าเป็น HSIL",
+   "CIN 2 ที่กังวลเรื่องมีบุตร: <b>เฝ้าดู colposcopy + HPV-based test/cytology ทุก 6 เดือน</b>ได้",
+   "เงื่อนไข ablation: <b>เห็น SCJ และรอยโรคครบ ECC ลบ</b> ไม่สงสัย invasion หรือ glandular disease",
+   "เลือก <b>cold-knife cone</b> เมื่อสงสัย AIS หรือ microinvasion ที่ต้องอ่านขอบชัด",
+   "ผลเสีย LEEP: เลือดออก, cervical stenosis และ<b>เสี่ยงคลอดก่อนกำหนด</b>ตามความลึกที่ตัด",
+   "ตั้งครรภ์และ CIN 3: <b>ติดตามทุก 12–24 สัปดาห์</b> รักษาหลังคลอด; ตัดเมื่อสงสัย invasion เท่านั้น"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ D <b>ความมั่นใจสูง</b> — คีย์รุ่นพี่จดแค่ตัว B ของลำดับเดิม และช้อยที่ 5 ไฟล์เติมเอง จึงไม่ใช่หลักฐานว่าตอบ hysterectomy ตาม <b>ASCCP 2019</b> excision มาก่อนทั้ง E และ B",
+  "mnemonic": "<b>\"CIN 1 เฝ้า · CIN 3 ตัด (LEEP) · มดลูกไว้ทีหลัง\"</b>",
+  "guide": "ASCCP Risk-Based Management Consensus Guidelines (2019); Berek & Novak's Gynecology 17th ed. (2025) — Intraepithelial disease; Williams Gynecology 4th ed. (2020) — Preinvasive lesions",
+  "variants": [
+   "หญิงท้อง 14 สัปดาห์ biopsy CIN 3 ไม่สงสัย invasion → <b>ส่องกล้องติดตาม รักษาหลังคลอด</b>",
+   "หญิง 36 ปี LEEP พบ CIN 3 ขอบ endocervix บวก → <b>ตรวจ HPV-based test + ECC ที่ 6 เดือน หรือตัดซ้ำ</b>",
+   "หญิง 30 ปี biopsy พบ AIS ยังอยากมีบุตร → <b>conization ให้ได้ขอบปลอดโรค</b>",
+   "หญิง 27 ปี CIN 1 หลัง cytology LSIL ส่องกล้องเห็นครบ → <b>ติดตามด้วย HPV-based test 1 ปี</b>"
+  ],
+  "why": "CIN 3 เป็น precancer จริง ถ้าไม่รักษาจะกลายเป็นมะเร็ง<b>ราว 30% ใน 30 ปี</b> จึงต้องรักษาทุกรายที่ไม่ตั้งครรภ์ ASCCP 2019 เลือก <b>excision มากกว่า ablation</b> สำหรับ histologic HSIL เพราะได้ชิ้นเนื้อดูขอบและหา microinvasion ที่ punch biopsy พลาด <b>LEEP</b> ใช้ลวดไฟฟ้าตัด transformation zone ทำที่ OPD ใต้ยาชาได้ เลือดออกน้อย หลังรักษาต้องตรวจ <b>HPV-based test ที่ 6 เดือน</b> แล้วทุกปีจนลบ 3 ครั้งติด ก่อนเว้นเป็นทุก 3 ปีอย่างน้อย 25 ปี · ไฟล์เฉลย D และจดว่า <b>รุ่นพี่ตอบ B</b> ตามลำดับช้อยเดิม"
+ },
+ "SI129|Ro415–416|50": {
+  "interp": "ภาพปากมดลูกเป็น<b>ก้อน exophytic เปื่อยยุ่ยเลือดออกง่าย</b> = สงสัย invasive cervical cancer อย่างมาก — ถามขั้นถัดไปเพื่อให้ได้ <b>tissue diagnosis</b>",
+  "wrong": {
+   "A": "Conization ใช้เมื่อ<b>ไม่เห็นก้อน</b>แต่สงสัยโรคใน canal หรือวัดความลึก microinvasion ตัดผ่านก้อนใหญ่เสี่ยงเลือดออกมาก — จะถูกถ้าเป็นหญิง 39 ปี ปากมดลูกดูปกติ <b>punch biopsy พบ microinvasion</b>",
+   "B": "VIA และ colposcopy ใช้<b>หารอยโรคที่ตาเปล่ามองไม่เห็น</b> ก้อนชัดแล้วจึงไม่เพิ่มข้อมูลและทำให้ช้า — จะถูกถ้าเป็นหญิง 35 ปี <b>HPV 16 บวก</b> ปากมดลูกเรียบปกติ",
+   "D": "Pap smear จากก้อนเปื่อยมีเลือดและเนื้อตายปน <b>ผลลบไม่ตัดมะเร็ง</b> และผลบวกก็ยังต้อง biopsy อยู่ดี — จะถูกถ้าเป็นหญิง 40 ปี ไม่มีอาการ <b>ปากมดลูกปกติ</b> มาตรวจตามกำหนด",
+   "E": "โดยเทคนิคคือการตัดบางส่วนของก้อน ซึ่ง<b>ซ้อนกับ cervical biopsy</b> แต่ชื่อมักใช้กับการกรีดด้วยมีดในก้อนผิวหนังหรือก้อนลึก — จะถูกถ้าเป็นหญิง 60 ปี มี<b>ก้อนแข็งที่ vulva 4 cm</b> ต้องเอาชิ้นเนื้อก่อนวางแผนผ่าตัด"
+  },
+  "trap": "ลังเลระหว่าง C กับ E เพราะทั้งสองได้ชิ้นเนื้อจากก้อน — เลือกคำที่<b>ตรงอวัยวะและเป็นศัพท์มาตรฐาน</b>คือ cervical biopsy ส่วนกับดักใหญ่คือเลือก Pap หรือ VIA ทั้งที่<b>เห็นก้อนชัดแล้ว</b>",
+  "summary": [
+   "ก้อนที่ปากมดลูกเห็นด้วยตา: <b>direct cervical biopsy</b> ก่อนการตรวจอื่นทั้งหมด",
+   "ตัดจาก<b>ส่วนที่ยังมีชีวิตของก้อน</b> ไม่ใช่เนื้อตาย และเตรียม Monsel/packing เพราะเลือดออกง่าย",
+   "หลังยืนยันมะเร็ง: ตรวจ <b>parametrium ด้วย PV/PR</b>, MRI, CT หรือ PET-CT และดูไต",
+   "FIGO 2018: <b>IB1 &lt;2 cm · IB2 2 ถึง &lt;4 cm · IB3 ≥4 cm · IIB ลาม parametrium · IIIC ต่อมน้ำเหลือง</b>",
+   "รักษา: ระยะต้นถึง <b>IB2/IIA1 ผ่าตัดหรือฉายรังสี</b>; ตั้งแต่ <b>IB3/IIA2–IVA ใช้ CCRT</b>",
+   "เลือดออกมากจากก้อน: <b>vaginal packing</b> ให้เลือด แล้วพิจารณาฉายรังสีหรือ embolization",
+   "ชนิดพยาธิที่พบมาก: <b>squamous cell carcinoma ราว 70–80%</b> รองลงมาคือ adenocarcinoma"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ C <b>ความมั่นใจสูง</b>เรื่องหลักการ ตรงคีย์รุ่นพี่ — จุดอ่อนของข้อสอบคือ <b>E ซ้อนความหมายกับ C</b> เพราะ punch biopsy ก็เป็น incisional biopsy ชนิดหนึ่ง แต่ C ระบุอวัยวะตรงกว่า",
+  "mnemonic": "<b>\"ก้อนชัด = ตัดเลย · ไม่เห็นก้อน = ส่องก่อน\"</b>",
+  "guide": "FIGO staging of carcinoma of the cervix uteri (2018); Berek & Novak's Gynecology 17th ed. (2025) — Cervical cancer; Williams Gynecology 4th ed. (2020) — Cervical cancer",
+  "variants": [
+   "หญิง 47 ปี ก้อนปากมดลูก 5 cm biopsy เป็น SCC ไม่ลาม parametrium → <b>IB3 รักษาด้วย CCRT</b>",
+   "หญิง 44 ปี มะเร็งปากมดลูก เลือดออกจากก้อนมาก ความดันต่ำ → <b>resuscitate + vaginal packing</b>",
+   "หญิง 52 ปี ก้อนลาม parametrium และมี hydronephrosis → <b>FIGO IIIB</b>",
+   "หญิง 38 ปี ก้อนเรียบมีก้านยื่นจาก os เนื้อแน่น → <b>prolapsed submucous myoma</b>"
+  ],
+  "why": "ก้อนยื่นออกมา ผิวเปื่อย แตะแล้วเลือดออก เกิดจาก<b>เส้นเลือดใหม่ที่เปราะและเนื้อตาย</b>ของมะเร็ง เมื่อเห็นก้อนแล้วต้องตัดชิ้นเนื้อจากก้อนโดยตรงด้วย <b>biopsy forceps ที่ OPD</b> เลือกส่วนที่ไม่ใช่เนื้อตาย และเตรียมห้ามเลือดด้วย Monsel solution หรือ packing การคัดกรองไม่ช่วยเพราะเลือดและ necrosis ทำให้<b>ผลลบลวง</b> เมื่อพยาธิยืนยันจึงจัดระยะ <b>FIGO 2018</b> ซึ่งก้อนที่เห็นด้วยตามักเป็น IB ขึ้นไป แล้วเลือก radical hysterectomy หรือ CCRT · ไฟล์เฉลย C ตรงกับรุ่นพี่ที่ตอบ <b>C (cervical biopsy)</b>"
+ },
+ "SI129|Ro415–416|8": {
+  "interp": "หญิงมี dysuria และ<b>หนองไหลออกจาก os</b> ลงมาที่ posterior fornix = <b>mucopurulent cervicitis</b> — ถามการตรวจที่เหมาะที่สุด ต้องครอบคลุมทั้ง gonorrhea และ chlamydia",
+  "wrong": {
+   "A": "Pap smear คัดกรอง<b>เซลล์ก่อนมะเร็ง</b> ไม่ใช่หาเชื้อ และหนองทำให้อ่านยาก ควรรักษาการติดเชื้อก่อน — จะถูกถ้าเป็นหญิง 32 ปี <b>ไม่มีอาการ ปากมดลูกปกติ</b> และไม่เคยตรวจคัดกรอง",
+   "B": "Wet smear เห็น <b>trichomonas, clue cell, yeast</b> และ WBC แต่หา gonorrhea กับ chlamydia ไม่ได้ จึงใช้เสริม — จะถูกถ้าเป็นหญิง 26 ปี ตกขาวเทาบาง<b>กลิ่นคาวปลา</b> ปากมดลูกปกติไม่มีหนอง",
+   "D": "Culture จำเพาะและทดสอบความไวยาได้ แต่<b>พลาด chlamydia</b> ซึ่งพบบ่อยกว่า และไวน้อยกว่า NAAT — จะถูกถ้าเป็นหญิง 29 ปี ยืนยัน gonorrhea ได้ <b>ceftriaxone ครบแล้วยังมีหนอง</b> สงสัยเชื้อดื้อยา",
+   "E": "Ultrasound ไม่บอกชนิดเชื้อ ใช้เมื่อสงสัย<b>ภาวะแทรกซ้อนใน upper tract</b> — จะถูกถ้าเป็นหญิง 24 ปี ตกขาวเป็นหนอง ไข้ กดเจ็บ adnexa และคลำได้ก้อน สงสัย <b>tubo-ovarian abscess</b>"
+  },
+  "trap": "เห็นหนองแล้วคิดถึง gonorrhea อย่างเดียวจึงเลือก culture — <b>gonorrhea และ chlamydia มาด้วยกันบ่อยและแยกจากอาการไม่ได้</b> การตรวจที่ดีต้องเก็บได้ทั้งคู่ ซึ่งคือ <b>NAAT</b>",
+  "summary": [
+   "Mucopurulent cervicitis: <b>หนองที่ endocervix หรือเลือดออกง่ายเมื่อแตะ os</b>",
+   "ส่ง <b>NAAT หา GC + CT</b> ทุกราย ร่วมกับตรวจ BV, trichomonas และพิจารณา M. genitalium เมื่อไม่หาย",
+   "Gram stain: <b>intracellular gram-negative diplococci</b> ช่วยยืนยัน GC แต่ผลลบไม่ตัดโรคในผู้หญิง",
+   "รักษา GC: <b>ceftriaxone 500 mg IM ครั้งเดียว</b> (1 g ถ้า ≥150 kg)",
+   "รักษา CT: <b>doxycycline 100 mg bid 7 วัน</b>; ตั้งครรภ์ใช้ <b>azithromycin 1 g</b>",
+   "ตรวจภายในหา <b>cervical motion/adnexal tenderness</b> ทุกราย ถ้ามีให้รักษาเป็น PID และเพิ่ม metronidazole",
+   "รักษาคู่นอนใน <b>60 วันก่อน</b> งดเพศสัมพันธ์ 7 วัน ตรวจ HIV และ syphilis ตรวจซ้ำที่ 3 เดือน"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ C <b>ความมั่นใจสูง</b> แม้ต่างจากคีย์รุ่นพี่ที่เลือก culture (D) — culture พลาด chlamydia ส่วน <b>CDC 2021 แนะนำ NAAT</b> จุดอ่อนของ C คือ Gram stain อย่างเดียวก็หา chlamydia ไม่ได้ คำว่า NAAT ทำให้ถูก",
+  "mnemonic": "<b>\"หนองจาก os = GC + CT → NAAT คู่ ยาคู่\"</b>",
+  "guide": "CDC STI Treatment Guidelines 2021 — Cervicitis, Gonococcal and Chlamydial Infections; Berek & Novak's Gynecology 17th ed. (2025); Williams Gynecology 4th ed. (2020)",
+  "variants": [
+   "หญิงท้อง 12 สัปดาห์ NAAT chlamydia บวก → <b>azithromycin 1 g และ test of cure ราว 4 สัปดาห์</b>",
+   "หญิง 22 ปี cervicitis ร่วมกับกดเจ็บเมื่อโยกปากมดลูก → <b>รักษาแบบ PID ทันที</b>",
+   "หญิง 25 ปี ได้ doxycycline ครบแล้วยังมีหนอง GC/CT ลบ → <b>ตรวจ M. genitalium</b>",
+   "หญิง 23 ปี gonorrhea ที่ pharynx รักษาแล้ว → <b>test of cure ที่ 7–14 วัน</b>"
+  ],
+  "why": "หนองมาจาก <b>endocervix</b> ไม่ใช่ผนังช่องคลอด เพราะ N. gonorrhoeae และ C. trachomatis ติดเฉพาะ<b>columnar epithelium</b> และมักติด urethra ด้วยจึงปัสสาวะแสบ Gram stain เห็น <b>intracellular gram-negative diplococci</b> ได้ผลเร็วแต่ในผู้หญิงไวแค่ราว 50% และไม่เห็น chlamydia ซึ่งอยู่ในเซลล์ <b>NAAT</b> จาก vaginal/endocervical swab ไวสุดและตรวจได้ทั้งสองเชื้อ ระหว่างรอผลให้ยาครอบคลุมได้: ceftriaxone 500 mg IM + doxycycline 100 mg bid 7 วัน · ไฟล์เฉลย C แต่รุ่นพี่ตอบ <b>cervical swab culture for N. gonorrhoeae</b>"
+ },
+ "SI128|Ro411–412|18": {
+  "interp": "หญิงมี dysuria และ<b>หนองไหลออกจาก os</b> ลงมาที่ posterior fornix = <b>mucopurulent cervicitis</b> — ถามการตรวจที่เหมาะที่สุด ต้องครอบคลุมทั้ง gonorrhea และ chlamydia",
+  "trap": "เห็นหนองแล้วคิดถึง gonorrhea อย่างเดียวจึงเลือก culture — <b>gonorrhea และ chlamydia มาด้วยกันบ่อยและแยกจากอาการไม่ได้</b> การตรวจที่ดีต้องเก็บได้ทั้งคู่ ซึ่งคือ <b>NAAT</b>",
+  "summary": [
+   "Mucopurulent cervicitis: <b>หนองที่ endocervix หรือเลือดออกง่ายเมื่อแตะ os</b>",
+   "ส่ง <b>NAAT หา GC + CT</b> ทุกราย ร่วมกับตรวจ BV, trichomonas และพิจารณา M. genitalium เมื่อไม่หาย",
+   "Gram stain: <b>intracellular gram-negative diplococci</b> ช่วยยืนยัน GC แต่ผลลบไม่ตัดโรคในผู้หญิง",
+   "รักษา GC: <b>ceftriaxone 500 mg IM ครั้งเดียว</b> (1 g ถ้า ≥150 kg)",
+   "รักษา CT: <b>doxycycline 100 mg bid 7 วัน</b>; ตั้งครรภ์ใช้ <b>azithromycin 1 g</b>",
+   "ตรวจภายในหา <b>cervical motion/adnexal tenderness</b> ทุกราย ถ้ามีให้รักษาเป็น PID และเพิ่ม metronidazole",
+   "รักษาคู่นอนใน <b>60 วันก่อน</b> งดเพศสัมพันธ์ 7 วัน ตรวจ HIV และ syphilis ตรวจซ้ำที่ 3 เดือน"
+  ],
+  "mnemonic": "<b>\"หนองจาก os = GC + CT → NAAT คู่ ยาคู่\"</b>",
+  "guide": "CDC STI Treatment Guidelines 2021 — Cervicitis, Gonococcal and Chlamydial Infections; Berek & Novak's Gynecology 17th ed. (2025); Williams Gynecology 4th ed. (2020)",
+  "variants": [
+   "หญิงท้อง 12 สัปดาห์ NAAT chlamydia บวก → <b>azithromycin 1 g และ test of cure ราว 4 สัปดาห์</b>",
+   "หญิง 22 ปี cervicitis ร่วมกับกดเจ็บเมื่อโยกปากมดลูก → <b>รักษาแบบ PID ทันที</b>",
+   "หญิง 25 ปี ได้ doxycycline ครบแล้วยังมีหนอง GC/CT ลบ → <b>ตรวจ M. genitalium</b>",
+   "หญิง 23 ปี gonorrhea ที่ pharynx รักษาแล้ว → <b>test of cure ที่ 7–14 วัน</b>"
+  ],
+  "why": "หนองมาจาก <b>endocervix</b> ไม่ใช่ผนังช่องคลอด เพราะ N. gonorrhoeae และ C. trachomatis ติดเฉพาะ<b>columnar epithelium</b> และมักติด urethra ด้วยจึงปัสสาวะแสบ Gram stain เห็น <b>intracellular gram-negative diplococci</b> ได้ผลเร็วแต่ในผู้หญิงไวแค่ราว 50% และไม่เห็น chlamydia ซึ่งอยู่ในเซลล์ <b>NAAT</b> จาก vaginal/endocervical swab ไวสุดและตรวจได้ทั้งสองเชื้อ ระหว่างรอผลให้ยาครอบคลุมได้: ceftriaxone 500 mg IM + doxycycline 100 mg bid 7 วัน · ไฟล์ปี 128 เฉลย C โดยจดช้อยเดิมว่า <b>wet smear, Gram stain for GC and chlamydia, swab culture</b> ไม่มีคำตอบรุ่นพี่",
+  "wrong": {
+   "A": "Pap smear คัดกรอง<b>เซลล์ก่อนมะเร็ง</b> ไม่ใช่หาเชื้อ และหนองทำให้อ่านยาก ควรรักษาการติดเชื้อก่อน — จะถูกถ้าเป็นหญิง 32 ปี <b>ไม่มีอาการ ปากมดลูกปกติ</b> และไม่เคยตรวจคัดกรอง",
+   "B": "Wet smear เห็น <b>trichomonas, clue cell, yeast</b> และ WBC แต่หา gonorrhea กับ chlamydia ไม่ได้ จึงใช้เสริม — จะถูกถ้าเป็นหญิง 26 ปี ตกขาวเทาบาง<b>กลิ่นคาวปลา</b> ปากมดลูกปกติไม่มีหนอง",
+   "D": "Culture จำเพาะและทดสอบความไวยาได้ แต่<b>พลาด chlamydia</b> ซึ่งพบบ่อยกว่า และไวน้อยกว่า NAAT — จะถูกถ้าเป็นหญิง 29 ปี ยืนยัน gonorrhea ได้ <b>ceftriaxone ครบแล้วยังมีหนอง</b> สงสัยเชื้อดื้อยา",
+   "E": "Ultrasound ไม่บอกชนิดเชื้อ ใช้เมื่อสงสัย<b>ภาวะแทรกซ้อนใน upper tract</b> — จะถูกถ้าเป็นหญิง 24 ปี ตกขาวเป็นหนอง ไข้ กดเจ็บ adnexa และคลำได้ก้อน สงสัย <b>tubo-ovarian abscess</b>"
+  },
+  "opinion": "เห็นด้วยกับคำตอบ C <b>ความมั่นใจสูง</b> — ปีนี้ไม่ได้จดคีย์รุ่นพี่ ช้อยเดิมเขียน Gram stain for chlamydia ซึ่งไม่ตรงหลักวิชาเพราะเชื้ออยู่ในเซลล์ ไฟล์จึงเติม <b>NAAT</b> ทำให้ C ครอบคลุมทั้งสองเชื้อ"
+ }
+}

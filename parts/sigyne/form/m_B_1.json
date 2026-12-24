@@ -1,0 +1,358 @@
+[
+ {
+  "id": "4.4",
+  "tags": [
+   "gyn"
+  ],
+  "title": "SIS — intracavitary mass",
+  "stem": "The picture is shown below.",
+  "gray": "",
+  "subs": [
+   {
+    "sid": "1",
+    "gray": "จงบอกชื่อหัตถการที่ใช้ตรวจยืนยัน",
+    "q": "Name the procedure used to confirm the diagnosis.",
+    "tags": [
+     "gyn"
+    ],
+    "marks": 5,
+    "ctx": "ภาพอัลตราซาวด์ของมดลูกที่มีแถบสีดำอยู่ตรงกลาง",
+    "qx": "เขียนชื่อหัตถการที่สร้างภาพนี้ 1 ชื่อ เขียนชื่อเต็มก่อนตัวย่อ",
+    "rubric": "<b>ได้</b>: saline infusion sonohysterography (SIS) หรือ sonohysterography/hydrosonography · <b>บางส่วน</b>: transvaginal ultrasound โดยไม่บอกว่าใส่น้ำเกลือ · <b>ไม่ได้</b>: HSG หรือ hysteroscopy เพราะไม่ใช่ภาพแบบนี้",
+    "key": "Saline infusion sonohysterography (SIS)",
+    "ans": "<b>Saline infusion sonohysterography (SIS)</b> หรือเรียก sonohysterography — ทำ transvaginal ultrasound พร้อมใส่น้ำเกลือปลอดเชื้อเข้าโพรงมดลูก",
+    "exp": "<p><b>อ่านภาพทีละจุด:</b></p><ul><li><b>หัวตรวจโค้งอยู่ชิดมดลูกด้านบนสุด</b> และเห็น myometrium ละเอียด = ตรวจทางช่องคลอด</li><li><b>แถบดำสนิทในโพรงมดลูก</b> = น้ำ (anechoic) ปกติผนังโพรงแนบกันเป็นเส้น ไม่กางออกเอง จึงบอกว่ามีการใส่น้ำเกลือ</li><li><b>ก้อนยื่นเข้ามาในน้ำ 2 ตำแหน่ง</b> จากผนังคนละด้าน น้ำช่วยตัดขอบก้อนให้ชัด ซึ่ง TVS ธรรมดาเห็นแค่เยื่อบุหนา</li></ul><p><b>วิธีทำ:</b> สอดสายเล็กผ่านปากมดลูก ใส่น้ำเกลือทีละน้อยพร้อมดู TVS ควรทำ<b>หลังประจำเดือนหมดใหม่ ๆ</b> เพราะเยื่อบุบางและมั่นใจว่าไม่ตั้งครรภ์ · ห้ามทำเมื่อ<b>ตั้งครรภ์หรือมี PID</b></p><p><b>แยกจาก:</b> HSG เป็นภาพเอกซเรย์และใช้สารทึบรังสี เห็นโพรงเป็นสีขาว · hysteroscopy เป็นภาพสีจากกล้อง</p>",
+    "points": [
+     "Saline infusion sonohysterography (SIS)"
+    ],
+    "kw": [
+     [
+      "\\bSIS\\b|saline\\s*(infusion|instillation)|sono-?\\s*hystero|hydro-?\\s*sono|ใส่น้ำเกลือ|ฉีดน้ำเกลือ"
+     ]
+    ]
+   },
+   {
+    "sid": "2",
+    "gray": "จงบอกการรักษา",
+    "q": "State the treatment.",
+    "tags": [
+     "gyn"
+    ],
+    "marks": 5,
+    "ctx": "ภาพเดียวกัน มีก้อนเนื้อยื่นเข้าไปในโพรงมดลูก",
+    "qx": "เขียนชื่อการผ่าตัด 1 อย่าง พร้อมช่องทางที่เข้าทำ",
+    "rubric": "<b>ได้</b>: myomectomy ตามคีย์ (ควรระบุ hysteroscopic) หรือ hysteroscopic polypectomy · <b>บางส่วน</b>: polypectomy เฉย ๆ ไม่บอกช่องทาง · <b>ไม่ได้</b>: hysterectomy เป็นทางแรก หรือ laparoscopic myomectomy",
+    "key": "Myomectomy (hysteroscopic myomectomy) — เฉลยรอบนี้ตีความเป็น submucous myoma · หากมองเป็น endometrial polyp การรักษาคือ hysteroscopic polypectomy — ทั้งสองกรณีรักษาผ่าน hysteroscopy",
+    "ans": "<b>Hysteroscopic myomectomy</b> (คิดว่าก้อนเป็น submucous myoma) — ถ้าผลเป็น endometrial polyp ให้ทำ <b>hysteroscopic polypectomy</b> และส่งชิ้นเนื้อตรวจพยาธิวิทยาทุกครั้ง",
+    "exp": "<p><b>ทำไมต้องผ่าน hysteroscopy:</b> ก้อนอยู่<b>ในโพรงมดลูก</b> กล้องเข้าทางปากมดลูกถึงก้อนโดยตรง ไม่ต้องกรีด myometrium จึงฟื้นตัวเร็วและเก็บมดลูกไว้ได้ ทั้งยังได้ชิ้นเนื้อไปยืนยันชนิดก้อน</p><ul><li><b>Submucous myoma:</b> echo ใกล้เคียงหรือดำกว่า myometrium ฐานกว้าง มักมีเงาดำด้านหลัง → <b>ตัดด้วย resectoscope หรือ morcellator</b> เหมาะกับ FIGO type 0–2</li><li><b>Endometrial polyp:</b> echo ขาวสม่ำเสมอเท่าเยื่อบุ มีก้านและหลอดเลือดเลี้ยงเส้นเดียว → <b>ตัดถึงฐาน (polypectomy)</b></li><li><b>ก้อนในภาพ:</b> ค่อนข้างขาว ขอบมน ไม่มีเงาดำชัด จึง<b>เป็น polyp ได้ไม่น้อยกว่า myoma</b> แต่ช่องทางรักษาเหมือนกัน</li></ul><p><b>ไม่เลือก:</b> laparoscopic myomectomy ใช้กับก้อนที่อยู่ลึกหรือยื่นออกนอกมดลูก · blind curettage พลาดก้อนได้ง่าย · hysterectomy เกินจำเป็นสำหรับก้อนเล็กในโพรง</p>",
+    "points": [
+     "ตัดก้อนออก: myomectomy หรือ polypectomy",
+     "ทำผ่าน hysteroscopy"
+    ],
+    "kw": [
+     [
+      "myomectomy|polypectomy|ตัด(ก้อน)?(เนื้องอก|ติ่งเนื้อ|myoma|polyp)|resection"
+     ],
+     [
+      "hysteroscop|TCR|กล้อง(ส่อง)?(ผ่าน)?โพรงมดลูก|ส่องกล้องโพรงมดลูก"
+     ]
+    ]
+   }
+  ],
+  "interp": "ถาม 2 ขั้น คือ <b>ชื่อการตรวจที่ทำให้เกิดภาพนี้</b> แล้วต่อด้วย<b>วิธีเอาก้อนออก</b> — คำถามแรกไม่ได้ถามชื่อโรค และคำถามหลังควรบอกช่องทางผ่าตัดด้วย",
+  "trap": "คนมักตอบแค่ <b>transvaginal ultrasound</b> เพราะเห็นหัวตรวจ โดยไม่สังเกตว่า<b>โพรงมดลูกถูกถ่างด้วยน้ำสีดำ</b> · อีกจุดคือเขียน myomectomy เฉย ๆ ผู้ตรวจจะไม่รู้ว่าทำทางไหน — ก้อนในโพรงต้องเติมคำว่า <b>hysteroscopic</b>",
+  "summary": [
+   "<b>SIS = TVS + น้ำเกลือในโพรงมดลูก</b> จุดจำคือแถบดำที่ล้อมก้อน เพราะน้ำไม่สะท้อนเสียง",
+   "RTCOG GY 65-025: <b>TVS เป็นภาพแรก</b> เมื่อสงสัย polyp หรือ submucous myoma และทำ <b>SIS เมื่อ TVS ไม่ชัด</b>",
+   "<b>Hysteroscopy แม่นที่สุด</b>และตัดก้อนได้ในครั้งเดียวกัน",
+   "ทำ SIS ช่วง<b>หลังหมดประจำเดือนรอบนั้นทันที</b> เยื่อบุบาง อ่านง่าย และไม่เสี่ยงรบกวนการตั้งครรภ์",
+   "ข้อห้ามของ SIS: <b>ตั้งครรภ์ และการติดเชื้อในอุ้งเชิงกราน</b>",
+   "<b>Polyp ขาวและมีก้าน · myoma ดำกว่าและฐานกว้าง</b> แต่ภาพทับกันได้ ผลพยาธิเป็นตัวตัดสิน",
+   "ก้อนในโพรง (<b>FIGO type 0–2 หรือ polyp</b>) รักษาผ่าน hysteroscopy ส่วนก้อนลึกกว่านั้นใช้ laparoscopy หรือ laparotomy"
+  ],
+  "opinion": "เห็นด้วยกับคีย์เรื่อง SIS <b>ความมั่นใจสูง</b> · เรื่องชนิดก้อน<b>มั่นใจปานกลาง</b> คีย์อ่านเป็น submucous myoma แต่ก้อนค่อนข้างขาวและไม่มีเงาดำ จึงดูคล้าย polyp มากกว่า คีย์เองก็ยอมรับทั้งสองทาง — เขียน hysteroscopic นำหน้าปลอดภัยที่สุด",
+  "mnemonic": "<b>\"SIS = Saline In, Seen\"</b> — ใส่น้ำเกลือเข้าไป ก้อนในโพรงจึงเห็นชัด",
+  "variants": [
+   "TVS เห็นเยื่อบุหนาเฉพาะที่แต่บอกชนิดไม่ได้ → <b>ทำ SIS หรือ hysteroscopy ต่อ</b>",
+   "หญิง 32 ปี SIS พบก้อนขาวมีก้าน หลอดเลือดเส้นเดียว → <b>endometrial polyp ทำ hysteroscopic polypectomy</b>",
+   "นัดทำ SIS แต่ประจำเดือนขาด 6 สัปดาห์ → <b>ตรวจ UPT ก่อน งด SIS</b>",
+   "ภาพโพรงมดลูกสีขาวจากสารทึบรังสีและเห็นท่อนำไข่ → <b>hysterosalpingography ไม่ใช่ SIS</b>"
+  ],
+  "guide": "RTCOG GY 65-025 Approach to AUB (2565) · ACOG PB 228 Uterine leiomyomas (2021) · Berek & Novak’s Gynecology 17th ed. (2025); Williams Gynecology 4th ed. (2020) — Sonohysterography, Leiomyoma, Endometrial polyp",
+  "notes": "<b>โจทย์ (ตัวพิมพ์):</b> 1) จงบอกชื่อหัตถการที่ใช้ตรวจยืนยัน 2) จงบอกการรักษา (ไม่มีโจทย์นำ)<br><b>หัวข้อหน้าเฉลย:</b> SIS — intracavitary mass<br><b>เฉลย:</b> 1) Saline infusion sonohysterography (SIS) 2) Myomectomy (hysteroscopic myomectomy)<br><b>เกณฑ์/หมายเหตุ:</b> เฉลยรอบนี้ตีความเป็น submucous myoma · หากมองเป็น endometrial polyp การรักษาคือ hysteroscopic polypectomy — ทั้งสองกรณีรักษาผ่าน hysteroscopy<br><b>จุดเน้น / เสริมโจทย์ / ลายมือ:</b> ไม่มี<br><b>รูป:</b> อัลตราซาวด์ทางช่องคลอดขาวดำ มีคำว่า HD ที่มุมบน โพรงมดลูกมีน้ำสีดำรูปคล้ายตัว S และมีก้อนค่อนข้างขาวยื่นเข้ามา 2 ตำแหน่ง ก้อนหนึ่งจากผนังด้านไกลหัวตรวจ อีกก้อนจากผนังด้านใกล้หัวตรวจ<br><b>ที่ปรับในเว็บ:</b> แปลคำถามเป็นอังกฤษ · รับทั้ง myomectomy และ polypectomy ผ่าน hysteroscopy · ไฟล์ไม่บอกคะแนน ให้ 5 คะแนนต่อคำถาม"
+ },
+ {
+  "id": "4.5",
+  "tags": [
+   "gyn"
+  ],
+  "title": "TVS — submucous myoma",
+  "stem": "The picture is shown below.",
+  "gray": "",
+  "subs": [
+   {
+    "sid": "1",
+    "gray": "จากรูป จงให้การวินิจฉัย",
+    "q": "What is the diagnosis from the picture?",
+    "tags": [
+     "gyn"
+    ],
+    "marks": 5,
+    "ctx": "ภาพอัลตราซาวด์ทางช่องคลอดของมดลูก มีก้อนที่ถูกวัดขนาดไว้ 1.90 และ 0.993 cm",
+    "qx": "เขียนชื่อโรค 1 ชื่อ พร้อมตำแหน่งของก้อนเทียบกับโพรงมดลูก",
+    "rubric": "<b>ได้</b>: submucous (submucosal) myoma uteri จะใส่ FIGO type หรือไม่ก็ได้ · <b>บางส่วน</b>: myoma uteri อย่างเดียวได้ 2 คะแนน · <b>ไม่ได้</b>: endometrial polyp, adenomyosis หรือ intramural myoma",
+    "key": "Submucous myoma uteri (FIGO type 2) — ตอบ myoma uteri อย่างเดียวได้ 2 คะแนน",
+    "ans": "<b>Submucous myoma uteri</b> (submucosal leiomyoma) — คีย์ให้เป็น <b>FIGO type 2</b>",
+    "exp": "<p><b>อ่านภาพทีละจุด:</b></p><ul><li><b>ก้อนค่อนข้างดำ เนื้อไม่สม่ำเสมอ</b> คล้าย myometrium และมี<b>เงาดำทอดลงด้านหลัง</b> = กล้ามเนื้อเรียบและ fibrous tissue หนาแน่นดูดกลืนเสียง จึงเป็น myoma</li><li><b>เส้นเยื่อบุสีขาวถูกดันโค้งขึ้นคลุมยอดก้อน</b> และมีน้ำสีดำในโพรงอยู่สองข้าง = ก้อนดันจากใต้เยื่อบุเข้าโพรง คือ <b>submucous</b></li></ul><p><b>FIGO type:</b> 0 = อยู่ในโพรงทั้งก้อน · 1 = อยู่ใน myometrium &lt; 50% · <b>2 = อยู่ใน myometrium ≥ 50%</b> · จุดวัดบนภาพดูเหมือนวัดทั้งก้อน 1.90 cm และส่วนที่ยื่น 0.993 cm คือยื่นราวครึ่งหนึ่ง จึงอยู่<b>คาบเส้นระหว่าง type 1 กับ 2</b></p><p><b>แยกจาก polyp:</b> polyp ขาวเท่าเยื่อบุ รูปรีหรือยาว ไม่มีเงาดำ และมี<b>หลอดเลือดเลี้ยงเส้นเดียว</b> ส่วน myoma มีหลอดเลือดวิ่งรอบก้อน · <b>แยกจาก adenomyosis:</b> ขอบเขตไม่ชัด ไม่เป็นก้อน</p>",
+    "points": [
+     "Myoma uteri / leiomyoma (2 คะแนน)",
+     "ตำแหน่ง submucous / submucosal (3 คะแนน)"
+    ],
+    "kw": [
+     [
+      "myoma|fibroid|leiomyoma|เนื้องอกกล้ามเนื้อมดลูก|เนื้องอกมดลูก"
+     ],
+     [
+      "sub-?\\s*muco(us|sal)|ใต้เยื่อบุ|FIGO\\s*(type\\s*)?[0-2]"
+     ]
+    ]
+   },
+   {
+    "sid": "2",
+    "gray": "จงบอกอาการแสดงของผู้ป่วยที่มีภาวะนี้มา 2 ข้อ",
+    "q": "Give 2 clinical manifestations of patients with this condition.",
+    "tags": [
+     "gyn"
+    ],
+    "marks": 5,
+    "ctx": "ถามต่อจากภาวะที่วินิจฉัยได้จากภาพเดียวกัน",
+    "qx": "เขียนอาการ 2 อย่าง อย่างละ 2.5 คะแนน เกินกว่านั้นตรวจเฉพาะ 2 อย่างแรก",
+    "rubric": "<b>ได้</b>: ถูก 2 อย่างจาก AUB (heavy/prolonged menstruation), dysmenorrhea, infertility, ไม่มีอาการ · <b>บางส่วน</b>: ถูก 1 อย่าง ได้ 2.5 คะแนน · <b>ไม่ได้</b>: อาการกดเบียดของก้อนใหญ่อย่างเดียว เช่น ปัสสาวะบ่อย ท้องผูก",
+    "key": "Abnormal uterine bleeding — heavy / prolonged menstruation (hypermenorrhea), dysmenorrhea, asymptomatic, infertility — ข้อละ 2.5 คะแนน · ตอบเกิน 2 ข้อ ตรวจเฉพาะ 2 ข้อแรก",
+    "ans": "<b>1) Abnormal uterine bleeding</b> — ประจำเดือนมามากหรือนานผิดปกติ (heavy / prolonged menstrual bleeding) · <b>2) Infertility</b> (มีบุตรยาก)",
+    "exp": "<p><b>ทำไมก้อนเล็กก็มีอาการ:</b> submucous myoma อยู่ติดโพรงมดลูก ขนาดแค่ 1–2 cm จึงรบกวนการมีประจำเดือนและการฝังตัวได้ ต่างจาก subserous ที่ต้องโตมากจึงกดเบียด</p><ul><li><b>เลือดออกมากหรือนาน:</b> ก้อนเพิ่มพื้นที่เยื่อบุ ทำให้หลอดเลือดดำขยาย ผิวเยื่อบุบนก้อนเป็นแผลง่าย และ<b>ขัดขวางการหดตัวของมดลูก</b> จัดเป็น AUB-L ชนิด submucosal · ถามอาการซีดต่อเสมอ</li><li><b>ปวดประจำเดือน:</b> มดลูกบีบตัวแรงเพื่อขับลิ่มเลือดหรือพยายามดันก้อนออก</li><li><b>มีบุตรยากหรือแท้งซ้ำ:</b> โพรงมดลูกบิดเบี้ยวและเยื่อบุบนก้อนรับ embryo ได้ไม่ดี เป็น<b>ชนิดของ myoma ที่มีผลต่อการตั้งครรภ์ชัดที่สุด</b></li><li><b>ไม่มีอาการ:</b> คีย์รับ เพราะ myoma จำนวนมากพบโดยบังเอิญ</li></ul><p><b>เลือกเขียน:</b> เริ่มด้วยเลือดออกมากหรือนานเพราะจำเพาะที่สุด แล้วเลือกอีกอย่างจากคนละกลุ่ม เช่น infertility</p>",
+    "points": [
+     {
+      "label": "อาการของ submucous myoma 2 อย่าง",
+      "any": [
+       "AUB: heavy / prolonged menstrual bleeding",
+       "Dysmenorrhea",
+       "Infertility",
+       "Asymptomatic"
+      ],
+      "need": 2
+     }
+    ],
+    "kw": [
+     [
+      [
+       "AUB|abnormal\\s*uterine|heavy|prolong|hypermenorrh|menorrhag|ประจำเดือน(มา)?(มาก|นาน)|ระดู(มา)?(มาก|นาน)|เลือดออก(มาก|ผิดปกติ|นาน)|เมนส์(มา)?(มาก|นาน)"
+      ],
+      [
+       "dysmenorrh|ปวด(ท้อง)?(ประจำเดือน|ระดู|เมนส์)"
+      ],
+      [
+       "infertil|subfertil|มีบุตรยาก|มีลูกยาก"
+      ],
+      [
+       "asymptom|ไม่มีอาการ"
+      ]
+     ]
+    ]
+   }
+  ],
+  "interp": "ถาม<b>ชื่อโรคพร้อมตำแหน่งของก้อน</b> ไม่ใช่แค่บอกว่าเป็น myoma — คำว่า submucous มีน้ำหนักมากกว่าครึ่งของคะแนน แล้วต่อด้วย<b>อาการ 2 อย่าง</b>ที่สัมพันธ์กับตำแหน่งนั้น",
+  "trap": "คนมักเขียนแค่ <b>myoma uteri</b> แล้วได้เพียง 2 คะแนน หรือสับสนเป็น <b>endometrial polyp</b> เพราะก้อนอยู่ในโพรง — ดูความขาวของก้อน polyp ขาวเท่าเยื่อบุ ส่วน myoma ดำกว่าและมีเงาทอดด้านหลัง · อาการเกิน 2 อย่างไม่ได้คะแนนเพิ่ม",
+  "summary": [
+   "<b>Submucous myoma</b> = ก้อนดำกว่าเยื่อบุ ดันเส้นเยื่อบุสีขาวให้โค้งเข้าโพรงมดลูก และมีเงาทอดด้านหลัง",
+   "<b>FIGO type 0, 1, 2</b> = submucous: อยู่ในโพรงทั้งก้อน · ฝังใน myometrium &lt; 50% · ฝัง ≥ 50%",
+   "<b>Polyp</b> ขาว รูปรี หลอดเลือดเลี้ยงเส้นเดียว · <b>myoma</b> ดำ กลม มีเงา หลอดเลือดรอบก้อน",
+   "อาการเด่นคือ <b>ประจำเดือนมามากหรือนาน</b> จนซีด แม้ก้อนมีขนาดแค่ 1–2 cm",
+   "<b>Infertility</b> สัมพันธ์กับ myoma ที่ทำให้โพรงบิดเบี้ยวมากที่สุด",
+   "TVS ไม่ชัด → <b>ทำ SIS หรือ hysteroscopy ต่อ</b> ตาม RTCOG GY 65-025 (2565)",
+   "รักษาเมื่อมีอาการ: <b>hysteroscopic myomectomy</b> สำหรับผู้ที่ต้องการเก็บมดลูก · ถ้าไม่มีอาการติดตามดูได้"
+  ],
+  "opinion": "เห็นด้วยกับคีย์เรื่อง submucous myoma <b>ความมั่นใจสูง</b> · เลข FIGO <b>มั่นใจปานกลาง</b> คีย์ให้ type 2 แต่ตัวเลขบนภาพดูยื่นราว 52% ซึ่งเอนไป type 1 ได้ · ตอนสอบเขียน submucous myoma uteri ให้ครบก่อน แล้วค่อยเติม type 2 ตามคีย์",
+  "mnemonic": "<b>\"ใต้เยื่อบุ เลือดดุ ลูกยาก\"</b> — submucous ให้ bleeding กับ infertility",
+  "variants": [
+   "ก้อนขาวรูปรีในโพรง หลอดเลือดเลี้ยงเส้นเดียว → <b>endometrial polyp</b>",
+   "Submucous myoma 2 cm ประจำเดือนมากจนซีด ยังอยากมีบุตร → <b>แก้ภาวะซีดแล้วทำ hysteroscopic myomectomy</b>",
+   "Myoma ยื่นออกนอกมดลูก 8 cm ปัสสาวะบ่อย ประจำเดือนปกติ → <b>subserous myoma กดกระเพาะปัสสาวะ</b>",
+   "ก้อนอยู่ในโพรงมดลูกทั้งก้อน มีก้านติดผนัง → <b>FIGO type 0</b>"
+  ],
+  "guide": "FIGO AUB PALM-COEIN และ leiomyoma subclassification (2018) · RTCOG GY 65-025 Approach to AUB (2565) · ACOG PB 228 Uterine leiomyomas (2021) · Berek & Novak’s Gynecology 17th ed. (2025); Williams Gynecology 4th ed. (2020) — Leiomyoma",
+  "notes": "<b>โจทย์ (ตัวพิมพ์):</b> 1) จากรูป จงให้การวินิจฉัย 2) จงบอกอาการแสดงของผู้ป่วยที่มีภาวะนี้มา 2 ข้อ (ไม่มีโจทย์นำ)<br><b>หัวข้อหน้าเฉลย:</b> TVS — submucous myoma<br><b>เฉลย:</b> 1) Submucous myoma uteri (FIGO type 2) 2) Abnormal uterine bleeding — heavy / prolonged menstruation (hypermenorrhea), dysmenorrhea, asymptomatic, infertility<br><b>เกณฑ์/หมายเหตุ:</b> ตอบ myoma uteri อย่างเดียวได้ 2 คะแนน · ข้อละ 2.5 คะแนน ตอบเกิน 2 ข้อ ตรวจเฉพาะ 2 ข้อแรก<br><b>จุดเน้น:</b> แยก submucous myoma กับ endometrial polyp: myoma มี echo คล้าย myometrium (ค่อนข้างดำ) และรูปร่างกลม · polyp มี echo ขาวกว่า รูปรี/ยาว มักมี feeding vessel เส้นเดียว<br><b>เสริมโจทย์ / ลายมือ:</b> ไม่มี<br><b>รูป:</b> ภาพถ่ายหน้าจอ TVS มดลูก ก้อนค่อนข้างดำเนื้อไม่สม่ำเสมอกลางมดลูก มีเงาดำด้านหลัง ยอดก้อนมีเส้นขาวคลุม มีน้ำสีดำในโพรงสองข้างของก้อน มุมล่างซ้ายเขียน Dist 1.90 cm และ Dist 0.993 cm<br><b>ที่ปรับในเว็บ:</b> แปลคำถามเป็นอังกฤษ · แบ่งคะแนนคำถามแรกเป็น myoma 2 และ submucous 3 ตามเกณฑ์ในไฟล์ · เติมข้อสังเกตเรื่อง FIGO type จากตัวเลขบนภาพ"
+ },
+ {
+  "id": "4.6",
+  "tags": [
+   "gyn"
+  ],
+  "title": "TVS — submucous myoma FIGO type 1",
+  "stem": "The picture is shown below.",
+  "gray": "",
+  "subs": [
+   {
+    "sid": "1",
+    "gray": "จงให้การวินิจฉัย (ระบุ FIGO type)",
+    "q": "What is the diagnosis? Specify the FIGO type.",
+    "tags": [
+     "gyn"
+    ],
+    "marks": 5,
+    "ctx": "ภาพอัลตราซาวด์มดลูกตามยาว มีก้อนที่วัดไว้ 15.6, 18.7 และ 12.5 mm",
+    "qx": "เขียนชื่อโรค ตำแหน่ง และเลข FIGO type ให้ครบในบรรทัดเดียว",
+    "rubric": "<b>ได้</b>: submucous myoma, FIGO type 1 · <b>บางส่วน</b>: submucous myoma แต่ไม่บอก type หรือบอก type 0/2 · <b>ไม่ได้</b>: endometrial polyp หรือ intramural/subserous myoma",
+    "key": "Submucous myoma, FIGO type 1 — type 1 = ส่วนใหญ่อยู่ในโพรงมดลูก (intramural &lt; 50%)",
+    "ans": "<b>Submucous myoma uteri, FIGO type 1</b> — ก้อนยื่นเข้าโพรงมดลูกเป็นส่วนใหญ่ ฝังใน myometrium &lt; 50%",
+    "exp": "<p><b>อ่านภาพทีละจุด:</b></p><ul><li><b>น้ำสีดำในโพรงมดลูกโค้งไปตามยอดก้อน</b> = ก้อนดันเข้าโพรงจริง ไม่ใช่แค่อยู่ในผนัง</li><li><b>ก้อนกลม ดำกว่าเนื้อมดลูกรอบ ๆ</b> และมีเส้นเยื่อบุขาวบางคลุมยอด = myoma ใต้เยื่อบุ ไม่ใช่ polyp ที่ขาวเท่าเยื่อบุ</li><li><b>ฐานก้อนยังจมอยู่ในผนังมดลูกด้านไกลหัวตรวจ</b> = ไม่ใช่ type 0</li></ul><p><b>ตัดสิน type 1 จากอะไร:</b> ดูสัดส่วนที่อยู่ใน myometrium · จุดวัดดูเหมือนวัดส่วนที่ยื่นเข้าโพรง 15.6 mm และส่วนที่ฝัง 12.5 mm รวม 28.1 mm คิดเป็น<b>ฝังราว 44% คือ &lt; 50%</b> ส่วน 18.7 mm น่าจะเป็นความกว้างที่คอก้อน</p><p><b>FIGO ที่ต้องแยก:</b> 0 = ทั้งก้อนอยู่ในโพรง มีก้าน · <b>1 = ฝัง &lt; 50%</b> · 2 = ฝัง ≥ 50% · 3 = อยู่ในผนังทั้งก้อนแต่แตะเยื่อบุ</p><p><b>ทำไมต้องรู้เลข:</b> ยิ่งฝังลึก ยิ่งตัดผ่านกล้องหมดในครั้งเดียวได้ยาก และเสี่ยงมดลูกทะลุกับน้ำเกิน</p>",
+    "points": [
+     "Myoma / leiomyoma",
+     "Submucous (submucosal)",
+     "FIGO type 1"
+    ],
+    "kw": [
+     [
+      "myoma|fibroid|leiomyoma|เนื้องอก(กล้ามเนื้อ)?มดลูก"
+     ],
+     [
+      "sub-?\\s*muco(us|sal)|ใต้เยื่อบุ"
+     ],
+     [
+      "(FIGO|type|ชนิด(ที่)?)\\s*(type\\s*)?(1\\b|I\\b)"
+     ]
+    ]
+   },
+   {
+    "sid": "2",
+    "gray": "จงบอกการรักษาที่จำเพาะ",
+    "q": "State the specific treatment.",
+    "tags": [
+     "gyn"
+    ],
+    "marks": 5,
+    "ctx": "ถามต่อจากก้อนเดียวกันในภาพ",
+    "qx": "เขียนชื่อการผ่าตัด 1 อย่าง พร้อมช่องทางที่เหมาะกับ FIGO type",
+    "rubric": "<b>ได้</b>: hysteroscopic myomectomy หรือ myomectomy ตามคีย์ · <b>บางส่วน</b>: laparoscopic/abdominal myomectomy หรือยาลดเลือดอย่างเดียว · <b>ไม่ได้</b>: polypectomy, curettage หรือ hysterectomy เป็นทางแรก",
+    "key": "Myomectomy — FIGO type 0–2 → hysteroscopic myomectomy · type อื่น → laparoscopic / abdominal myomectomy",
+    "ans": "<b>Hysteroscopic myomectomy</b> (transcervical resection of myoma) แล้วส่งก้อนตรวจพยาธิวิทยา",
+    "exp": "<p><b>หลักเลือกช่องทาง:</b> ไปทางที่ก้อนยื่นออกมา · type 1 ยื่นเข้าโพรงเป็นส่วนใหญ่ → <b>เข้าทางปากมดลูก</b> ไม่ต้องกรีดผนังมดลูกจากด้านนอก</p><ul><li><b>ทำอย่างไร:</b> ถ่างโพรงด้วยน้ำ แล้วใช้ resectoscope ตัดเป็นชิ้นหรือใช้ mechanical tissue removal ก้อนรวมไม่ถึง 3 cm จึงเหมาะ</li><li><b>ต้องระวัง:</b> น้ำถูกดูดซึมเข้าหลอดเลือด · BSGE/ESGE 2016 ให้หยุดเมื่อขาดดุล <b>2,500 mL สำหรับ isotonic</b> และ <b>1,000 mL สำหรับ hypotonic</b> เพราะเสี่ยง hyponatremia และน้ำท่วมปอด · นอกนั้นคือมดลูกทะลุ เลือดออก พังผืดในโพรง</li><li><b>ก่อนผ่าตัด:</b> ตรวจ CBC, UPT แก้ภาวะซีด บางรายใช้ GnRH analog ให้ก้อนเล็กและหยุดเลือด</li></ul><p><b>ช่องทางอื่น:</b> FIGO type 3–7 อยู่ลึกหรือยื่นออกนอก → <b>laparoscopic หรือ abdominal myomectomy</b> · มีบุตรพอแล้วและอาการมาก → hysterectomy เป็นวิธีหายขาด · tranexamic acid หรือ hormone คุมเลือดได้แต่<b>ไม่ได้เอาก้อนออก</b> จึงไม่ใช่การรักษาจำเพาะ</p>",
+    "points": [
+     "Myomectomy",
+     "ทำผ่าน hysteroscopy (เหมาะกับ FIGO type 0–2)"
+    ],
+    "kw": [
+     [
+      "myomectomy|resection of (the )?myoma|TCRM|ตัด(ก้อน)?(เนื้องอก|myoma)"
+     ],
+     [
+      "hysteroscop|transcervical|TCRM|กล้อง(ส่อง)?(ผ่าน)?โพรงมดลูก|ส่องกล้องโพรงมดลูก"
+     ]
+    ]
+   }
+  ],
+  "interp": "ถาม<b>โรคพร้อมเลข FIGO type</b> และ<b>การผ่าตัดที่ตรงกับ type นั้น</b> — เลขไม่ได้มีไว้จำเฉย ๆ แต่เป็นตัวกำหนดว่าจะเข้าทางโพรงมดลูกหรือทางหน้าท้อง",
+  "trap": "คนมักสลับ <b>type 1 กับ type 2</b> — ให้จำว่าเลขน้อยอยู่ในโพรงมาก เลขมากฝังลึก · อีกจุดคือตอบ laparoscopic myomectomy ตามความเคยชิน ทั้งที่<b>ก้อน submucous type 0–2 เข้าทาง hysteroscopy</b> ได้โดยไม่มีแผลหน้าท้อง",
+  "summary": [
+   "<b>Type 0</b> อยู่ในโพรงทั้งก้อน · <b>type 1</b> ฝัง &lt; 50% · <b>type 2</b> ฝัง ≥ 50%",
+   "<b>Type 3–4</b> อยู่ในผนัง · <b>type 5–7</b> ยื่นออกนอกมดลูก · <b>type 8</b> ตำแหน่งอื่น เช่น ปากมดลูก หรือ parasitic myoma",
+   "<b>Type 0–2 → hysteroscopic myomectomy</b> · type อื่น → laparoscopic หรือ abdominal",
+   "ประเมินสัดส่วนที่ฝังด้วย <b>TVS ± SIS</b> ก่อนผ่าตัดเสมอ และดูระยะจากก้อนถึง serosa เพื่อกันมดลูกทะลุ",
+   "ขาดดุลน้ำสูงสุดที่ยอมรับ <b>2,500 mL (isotonic) · 1,000 mL (hypotonic)</b> เกินแล้วหยุดผ่าตัด",
+   "Type 2 ที่ก้อนใหญ่อาจ<b>ต้องผ่ามากกว่า 1 ครั้ง</b> ควรแจ้งไว้ก่อนผ่าตัด",
+   "<b>แก้ภาวะซีดและตรวจ UPT ก่อนผ่าตัด</b> และส่งก้อนตรวจพยาธิวิทยาทุกครั้ง"
+  ],
+  "opinion": "เห็นด้วยกับคีย์ทั้งสองคำตอบ <b>ความมั่นใจค่อนข้างสูง</b> ตัวเลขบนภาพเข้ากับ type 1 แม้มองด้วยตาจะเห็นส่วนฝังค่อนข้างลึก · คีย์เขียนแค่ myomectomy แต่ตอนสอบควรเติม <b>hysteroscopic</b> เพราะหมายเหตุของคีย์เองผูกช่องทางไว้กับ type 0–2",
+  "mnemonic": "<b>\"0 ลอย · 1 โผล่มาก · 2 จมมาก\"</b> — สามเลขนี้เข้าทาง hysteroscope",
+  "variants": [
+   "Submucous myoma ฝังใน myometrium 70% → <b>FIGO type 2 เพราะฝังเกินครึ่ง</b>",
+   "Myoma type 6 ขนาด 7 cm อยากมีบุตร → <b>laparoscopic หรือ abdominal myomectomy</b>",
+   "ใช้ glycine ขณะตัดก้อน ขาดดุล 1,200 mL แล้วสับสน → <b>หยุดผ่าตัด ตรวจ Na สงสัย hyponatremia</b>",
+   "หญิง 47 ปี มีบุตรครบแล้ว myoma หลายก้อน เลือดออกมากดื้อยา → <b>hysterectomy</b>"
+  ],
+  "guide": "FIGO leiomyoma subclassification (2018) · ACOG PB 228 Uterine leiomyomas (2021) · BSGE/ESGE guideline on fluid distension media in operative hysteroscopy (2016) · Berek & Novak’s Gynecology 17th ed. (2025); Williams Gynecology 4th ed. (2020) — Leiomyoma, Hysteroscopy",
+  "notes": "<b>โจทย์ (ตัวพิมพ์):</b> 1) จงให้การวินิจฉัย (ระบุ FIGO type) 2) จงบอกการรักษาที่จำเพาะ (ไม่มีโจทย์นำ)<br><b>หัวข้อหน้าเฉลย:</b> TVS — submucous myoma FIGO type 1<br><b>เฉลย:</b> 1) Submucous myoma, FIGO type 1 2) Myomectomy<br><b>เกณฑ์/หมายเหตุ:</b> type 1 = ส่วนใหญ่อยู่ในโพรงมดลูก (intramural &lt; 50%) · FIGO type 0–2 → hysteroscopic myomectomy · type อื่น → laparoscopic / abdominal myomectomy<br><b>จุดเน้น / เสริมโจทย์ / ลายมือ:</b> ไม่มี<br><b>รูป:</b> อัลตราซาวด์ขาวดำ เขียน GE และ LONG UTERUS โพรงมดลูกมีน้ำสีดำโค้งไปตามยอดก้อนกลมที่ดำกว่าเนื้อรอบ ๆ มีจุดวัดหลายจุด ด้านล่างเขียน 15.6mm, 18.7mm, 12.5mm<br><b>ที่ปรับในเว็บ:</b> แปลคำถามเป็นอังกฤษ · คำตอบเติมคำว่า hysteroscopic ตามหมายเหตุในไฟล์ · การจับคู่ตัวเลขกับจุดวัดเป็นการอ่านภาพเพิ่ม ไฟล์ไม่ได้บอก · ไฟล์ไม่บอกคะแนน ให้ 5 คะแนนต่อคำถาม"
+ },
+ {
+  "id": "4.7",
+  "tags": [
+   "gyn"
+  ],
+  "title": "Hysteroscopy — submucous myoma",
+  "stem": "The picture is shown below.",
+  "gray": "",
+  "subs": [
+   {
+    "sid": "1",
+    "gray": "จงบอกชื่อหัตถการ",
+    "q": "Name the procedure.",
+    "tags": [
+     "gyn"
+    ],
+    "marks": 5,
+    "ctx": "ภาพสีจากกล้อง เห็นภายในโพรงของอวัยวะ มีก้อนกลมอยู่กลางภาพ",
+    "qx": "เขียนชื่อหัตถการ 1 ชื่อ ไม่ใช่ชื่อกล้องหรือชื่อเครื่องมือ",
+    "rubric": "<b>ได้</b>: hysteroscopy (การส่องกล้องตรวจโพรงมดลูก) · <b>บางส่วน</b>: operative/diagnostic endoscopy ที่บอกว่าตรวจโพรงมดลูกแต่ไม่ใช้ชื่อหัตถการ · <b>ไม่ได้</b>: hysteroscope (ชื่อกล้อง), laparoscopy, colposcopy, HSG",
+    "key": "Hysteroscopy — ตอบ “hysteroscope” ไม่ได้ — นั่นคือชื่อกล้อง ไม่ใช่ชื่อหัตถการ",
+    "ans": "<b>Hysteroscopy</b> (การส่องกล้องตรวจโพรงมดลูก)",
+    "exp": "<p><b>อ่านภาพทีละจุด:</b></p><ul><li><b>ภาพสีเป็นวงกลมขอบดำ</b> = มองผ่านเลนส์กล้อง ไม่ใช่อัลตราซาวด์หรือเอกซเรย์</li><li><b>ผนังสีชมพูล้อมรอบก้อนใกล้มาก</b> เป็นโพรงแคบที่ถูกถ่างด้วยน้ำ = โพรงมดลูก บุด้วย endometrium</li><li><b>ไม่เห็นลำไส้ ไขมัน ท่อนำไข่ หรือผิวนอกมดลูก</b> = ไม่ใช่ laparoscopy</li></ul><p><b>แยกจาก colposcopy:</b> colposcopy ดูปากมดลูกจากภายนอก จะเห็นรู os และ transformation zone</p><p><b>ชื่อที่ได้คะแนน:</b> คำลงท้าย <b>-scopy</b> = การตรวจ ส่วน <b>-scope</b> = ตัวกล้อง คำถามให้ระบุหัตถการ จึงต้องใช้ hysteroscopy</p><p><b>ใช้เมื่อไร:</b> หาสาเหตุ AUB เมื่อ TVS หรือ SIS พบรอยโรคในโพรง · RTCOG GY 65-025 จัดเป็นวิธีที่<b>แม่นที่สุดและตัดรอยโรคได้ในครั้งเดียว</b> · ห้ามทำเมื่อตั้งครรภ์ มี PID หรือเป็นมะเร็งปากมดลูกอยู่</p>",
+    "points": [
+     "Hysteroscopy (ไม่ใช่ hysteroscope)"
+    ],
+    "kw": [
+     [
+      "hysteroscopy|hysteroscopic|ส่องกล้อง(ตรวจ|เข้า|ใน)?(ใน)?โพรงมดลูก"
+     ]
+    ]
+   },
+   {
+    "sid": "2",
+    "gray": "จงบอกการวินิจฉัยที่เป็นไปได้มากที่สุด",
+    "q": "What is the most likely diagnosis?",
+    "tags": [
+     "gyn"
+    ],
+    "marks": 5,
+    "ctx": "ภาพเดียวกัน ก้อนกลมใหญ่ผิวเรียบอยู่ในโพรง มีจุดและปื้นแดงบนผิว",
+    "qx": "เขียนชื่อโรค 1 ชื่อ โดยต้องมีทั้งตำแหน่ง (3 คะแนน) และชนิดก้อน (2 คะแนน)",
+    "rubric": "<b>ได้</b>: submucous/submucosal myoma uteri (fibroid) หรือ FIGO type 0/type 1 myoma · <b>บางส่วน</b>: myoma uteri อย่างเดียว ไม่บอก submucous ได้ 2 คะแนน · <b>ไม่ได้</b>: endometrial polyp หรือ endometrial cancer",
+    "key": "Submucous myoma (uteri) — ก้อนกลม ขอบเรียบ แข็ง สีซีดกว่า endometrium มีหลอดเลือดบนผิว",
+    "ans": "<b>Submucous myoma uteri</b> (submucosal fibroid; FIGO type 0 หรือ type 1)",
+    "exp": "<p><b>อ่านภาพทีละจุด:</b></p><ul><li><b>ก้อนกลมใหญ่ ขอบเรียบ ดูตึงแน่น</b> = กล้ามเนื้อเรียบและ fibrous tissue ไม่ใช่เนื้อนิ่มแกว่งตามน้ำ</li><li><b>สีซีดออกขาวกว่าเยื่อบุรอบ ๆ</b> เพราะเยื่อบุถูกดันจนบาง มองเห็นเนื้อก้อนสีขาวข้างใต้</li><li><b>เส้นเลือดฝอยและจุดแดงบนผิว</b> = หลอดเลือดที่ถูกยืดและจุดเลือดออก ตรงกับอาการประจำเดือนมามาก</li></ul><p><b>แยกจาก:</b> <b>endometrial polyp</b> รูปรีหรือหยดน้ำ มีก้าน นิ่ม สีชมพูเดียวกับเยื่อบุ · <b>endometrial cancer</b> ผิวขรุขระ เปื่อยยุ่ย มีเนื้อตาย หลอดเลือดผิดรูป</p><p><b>FIGO type:</b> เห็นก้อนโผล่เข้าโพรงเกือบทั้งลูก จึงเข้ากับ <b>type 0 (ทั้งก้อนอยู่ในโพรง) หรือ type 1 (ฝัง &lt; 50%)</b> ภาพมุมเดียวไม่เห็นฐาน จึงบอกเลขเดียวไม่ได้</p><p><b>ขั้นต่อไป:</b> hysteroscopic myomectomy แล้วส่งพยาธิวิทยายืนยัน</p>",
+    "points": [
+     "Submucous / submucosal (3 คะแนน)",
+     "Myoma uteri / fibroid (2 คะแนน)"
+    ],
+    "kw": [
+     [
+      "sub-?\\s*muco(us|sal)|ใต้เยื่อบุ|type\\s*[01]\\b"
+     ],
+     [
+      "myoma|fib[r]?[oi]+[a-z]*d|leiomyoma|เนื้องอก(กล้ามเนื้อ)?มดลูก"
+     ]
+    ]
+   }
+  ],
+  "interp": "ภาพเดียวถาม 2 อย่าง คือ <b>ชื่อหัตถการ</b>ที่ได้ภาพนี้มา และ<b>ชื่อโรคของก้อน</b>ในโพรงมดลูก — คำตอบแรกต้องเป็นชื่อการตรวจ คำตอบหลังต้องมีทั้งตำแหน่งและชนิดก้อน",
+  "trap": "คนมักเสียคะแนนง่าย ๆ เพราะเขียน <b>hysteroscope</b> ซึ่งเป็นชื่อกล้อง · ส่วนชนิดก้อนมักสลับกับ <b>endometrial polyp</b> — ก้อนที่<b>กลม แน่น และซีดกว่าเยื่อบุ</b>คือ myoma ส่วนก้อนรี นิ่ม สีเดียวกับเยื่อบุคือ polyp",
+  "summary": [
+   "<b>Hysteroscopy</b> = หัตถการ · <b>hysteroscope</b> = ตัวกล้อง ถ้าเขียนสลับกันจะไม่ได้คะแนน",
+   "<b>Submucous myoma</b>: กลม แน่น ซีดกว่าเยื่อบุ มีหลอดเลือดบนผิว เพราะเยื่อบุที่คลุมถูกยืดจนบาง",
+   "<b>Endometrial polyp</b>: รี มีก้าน นิ่ม สีเดียวกับเยื่อบุ เพราะเป็นเยื่อบุที่งอกเกิน",
+   "<b>Endometrial cancer</b>: ผิวขรุขระ ยุ่ย เนื้อตาย หลอดเลือดผิดรูป ต้องตัดชิ้นเนื้อส่งตรวจทันที",
+   "คะแนนชื่อโรคแบ่งเป็น <b>submucous 3 + myoma/fibroid 2</b>",
+   "อาการที่มากับก้อนนี้: <b>ประจำเดือนมามากหรือนาน ซีด มีบุตรยาก</b> ส่วนบางรายไม่มีอาการเลยและพบโดยบังเอิญ",
+   "การรักษา <b>FIGO type 0–2 = hysteroscopic myomectomy</b> และส่งตรวจพยาธิวิทยาทุกครั้ง"
+  ],
+  "opinion": "เห็นด้วยกับคีย์ทุกชุดที่ออกภาพนี้ <b>ความมั่นใจสูง</b> · คีย์ต่างกันแค่ความละเอียด บางชุดรับ type 0 หรือ type 1 บางชุดแยกคะแนน submucous 3 กับ myoma 2 · เขียน <b>submucous myoma uteri</b> เต็ม ๆ ได้ครบทุกแบบ",
+  "mnemonic": "<b>\"-scopy คือทำ -scope คือกล้อง\"</b> · <b>\"กลมซีด = myoma รีชมพู = polyp\"</b>",
+  "variants": [
+   "ภาพกล้องเห็นก้อนรีมีก้าน สีชมพูเดียวกับเยื่อบุ → <b>endometrial polyp</b>",
+   "ภาพกล้องเห็นก้อนนูนที่ผิวนอกมดลูก มีลำไส้ข้าง ๆ → <b>laparoscopy พบ subserous myoma</b>",
+   "หญิง 63 ปี เลือดออก กล้องเห็นก้อนยุ่ยมีเนื้อตาย → <b>ตัดชิ้นเนื้อ สงสัย endometrial cancer</b>",
+   "Submucous myoma type 1 ขนาด 2.5 cm ซีด → <b>แก้ซีดแล้วทำ hysteroscopic myomectomy</b>"
+  ],
+  "guide": "RTCOG GY 65-025 Approach to AUB (2565) · FIGO leiomyoma subclassification (2018) · ACOG PB 228 Uterine leiomyomas (2021) · Berek & Novak’s Gynecology 17th ed. (2025); Williams Gynecology 4th ed. (2020) — Hysteroscopy, Leiomyoma",
+  "notes": "<b>โจทย์ (ตัวพิมพ์):</b> 1) จงบอกชื่อหัตถการ 2) จงบอกการวินิจฉัยที่เป็นไปได้มากที่สุด (ไม่มีโจทย์นำ · รอบอื่นที่ใช้รูปเดียวกันมีโจทย์นำว่า “จากภาพเป็นการตรวจโพรงมดลูก”)<br><b>หัวข้อหน้าเฉลย:</b> Hysteroscopy — submucous myoma<br><b>เฉลย:</b> 1) Hysteroscopy 2) Submucous myoma (uteri)<br><b>เกณฑ์/หมายเหตุ:</b> ตอบ “hysteroscope” ไม่ได้ — นั่นคือชื่อกล้อง ไม่ใช่ชื่อหัตถการ · ก้อนกลม ขอบเรียบ แข็ง สีซีดกว่า endometrium มีหลอดเลือดบนผิว<br><b>จุดเน้น / เสริมโจทย์ / ลายมือ:</b> ไม่มี<br><b>รูป:</b> ภาพสีจากกล้องในโพรงมดลูก ก้อนกลมใหญ่เกือบเต็มภาพ ผิวเรียบสีชมพูซีดถึงขาว มีจุดแดงและปื้นแดงกระจายบนผิว ผนังโพรงสีชมพูอยู่รอบก้อน<br><b>ที่ปรับในเว็บ:</b> แปลคำถามเป็นอังกฤษ · ใช้การแบ่งคะแนน submucous 3 และ myoma/fibroid 2 จากรอบที่ใช้รูปเดียวกัน"
+ }
+]

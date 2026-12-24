@@ -1,0 +1,281 @@
+{
+ "MDCU78|RoD|23": {
+  "interp": "ชายผู้ติดเชื้อ HIV CD4 &lt; 100 มีไข้และปวดศีรษะแบบกึ่งเฉียบพลัน 2 สัปดาห์ คอแข็งเล็กน้อย ไม่มี focal deficit และ CT ปกติ → meningitis จากเชื้อฉวยโอกาส (ไม่ใช่ก้อนในสมอง) ถามเชื้อที่เป็นไปได้มากที่สุด",
+  "wrong": {
+   "A": "Toxoplasmosis เป็นก้อนในสมอง (encephalitis) มาด้วยอ่อนแรงครึ่งซีก ชัก สับสน ภาพเห็น ring-enhancing หลายก้อนที่ basal ganglia/grey–white junction — CT จะไม่ปกติ; จะถูกถ้าผู้ป่วย HIV CD4 &lt; 100 มีไข้ อ่อนแรงครึ่งซีก และ CT/MRI เห็น ring-enhancing หลายก้อนที่ basal ganglia (anti-Toxoplasma IgG บวก)",
+   "C": "Taenia solium ทำให้ neurocysticercosis ซึ่งไม่ใช่เชื้อฉวยโอกาสของ HIV มักมาด้วยชักและภาพถุงน้ำมี scolex ไม่ใช่ meningitis ที่ CT ปกติ; จะถูกถ้าผู้ป่วยชักครั้งแรก CT เห็นถุงน้ำเล็กหลายก้อนที่มีจุดตรงกลางและหินปูน",
+   "D": "JC virus ทำให้ PML: อ่อนแรง พูดลำบาก หรือตามัวครึ่งซีกค่อย ๆ เป็นหลายสัปดาห์ ไม่มีไข้ ไม่มีคอแข็ง; จะถูกถ้าผู้ป่วย HIV CD4 ต่ำ มีอาการทางระบบประสาทเฉพาะที่ค่อยเป็นค่อยไป MRI เห็นรอยโรค white matter ไม่ enhance ไม่มี mass effect",
+   "E": "Pneumococcal meningitis เป็นเฉียบพลันรุนแรงภายใน 1–2 วัน ไข้สูง คอแข็งชัด ซึมเร็ว ไม่ใช่ปวดศีรษะกึ่งเฉียบพลัน 2 สัปดาห์; จะถูกถ้าผู้ป่วยไข้สูง ปวดศีรษะ คอแข็ง ซึมลงภายใน 24 ชม. CSF เม็ดเลือดขาว neutrophil เด่น glucose ต่ำมาก"
+  },
+  "trap": "คิดว่า meningitis ต้องคอแข็งชัดและเฉียบพลัน — cryptococcal meningitis มักกึ่งเฉียบพลัน อาการเยื่อหุ้มสมองอักเสบน้อย แต่ <b>ICP สูงมาก</b> (opening pressure สูง) · HIV + ไข้ + ปวดศีรษะ: CT ปกติ/ไม่มี focal deficit → crypto · มีก้อน ring-enhancing + focal deficit → toxo · focal deficit ค่อยเป็นไม่มีไข้ → PML",
+  "summary": [
+   "Cryptococcal meningitis: เชื้อฉวยโอกาสในระบบประสาทที่พบบ่อยที่สุดในผู้ป่วย HIV ในไทย · CD4 &lt; 100 · ปวดศีรษะ ไข้ กึ่งเฉียบพลัน คอแข็งน้อย ตามัว/CN VI palsy จาก ICP สูง",
+   "วินิจฉัย: LP วัด opening pressure (มักสูง) · CSF CrAg (ไวที่สุด) · India ink · เพาะเชื้อ · serum CrAg ใช้คัดกรอง",
+   "รักษา (WHO 2022): induction ด้วย liposomal amphotericin B ขนาดสูงครั้งเดียว + flucytosine และ fluconazole 14 วัน (หรือ amphotericin B 1 สัปดาห์ + flucytosine) → consolidation fluconazole 800 mg 8 สัปดาห์ → maintenance 200 mg จน CD4 ฟื้น",
+   "ICP สูง: therapeutic LP ซ้ำ (เมื่อ opening pressure ≥ 25 cmH<sub>2</sub>O หรือมีอาการ) · ไม่ใช้ steroid, acetazolamide, mannitol",
+   "เริ่ม ART หลังเริ่มยาฆ่าเชื้อราราว 4–6 สัปดาห์ (เริ่มเร็วเกินเพิ่มการเสียชีวิตจาก IRIS — COAT trial)",
+   "CD4 &lt; 100: คัดกรอง serum CrAg → บวกแต่ไม่มีอาการ → LP และให้ fluconazole แบบ pre-emptive"
+  ],
+  "variants": [
+   "ผู้ป่วย HIV CD4 40 ไข้ ชัก อ่อนแรงซีกขวา MRI ring-enhancing หลายก้อนที่ basal ganglia → toxoplasmosis: pyrimethamine + sulfadiazine + leucovorin",
+   "ผู้ป่วย cryptococcal meningitis opening pressure 35 cmH<sub>2</sub>O ปวดศีรษะมาก → therapeutic LP ซ้ำจนความดันลดลง",
+   "ผู้ป่วย cryptococcal meningitis เพิ่งเริ่ม amphotericin B ควรเริ่ม ART เมื่อใด → หลังราว 4–6 สัปดาห์",
+   "ผู้ป่วย HIV CD4 60 ไม่มีอาการ serum CrAg บวก → LP แยก meningitis แล้วให้ fluconazole แบบ pre-emptive"
+  ]
+ },
+ "MDCU78|RoD|24": {
+  "interp": "ชายอายุ 80 ปีปวดศีรษะรุนแรงทันทีถึงจุดสูงสุดใน 1 นาที (thunderclap) เมื่อ 12 ชม.ก่อน ตรวจระบบประสาทปกติ CT ไม่ฉีดสีปกติ → ยังตัด SAH ไม่ได้เพราะทำ CT หลัง 6 ชม. ถามขั้นต่อไป",
+  "why": "Thunderclap headache ต้องหา <b>SAH</b> ก่อนเสมอ · CT ไม่ฉีดสีภายใน 6 ชม.หลังเริ่มปวดไวเกือบ 100% แต่หลังจากนั้นความไวลดลงเรื่อย ๆ (เลือดถูกชะล้าง) · รายนี้ทำ CT ที่ 12 ชม. ผลปกติจึงตัด SAH ไม่ได้ → <b>lumbar puncture</b> หา xanthochromia และนับเม็ดเลือดแดงหลอดแรกเทียบหลอดสุดท้าย · เวลา 12 ชม.เหมาะพอดีเพราะ bilirubin ต้องใช้ราว 12 ชม.จึงตรวจพบ · CTA เป็นทางเลือกแทน LP ได้ (แต่จะเจอ aneurysm เล็กที่ยังไม่แตกได้ราว 2–3%) · ถ้า LP บวก → CTA/DSA หา aneurysm แล้วรักษา",
+  "wrong": {
+   "B": "MRI (FLAIR, SWI) ไวต่อเลือดเก่าและช่วยหาสาเหตุอื่นของ thunderclap ได้ แต่ไม่ใช่ขั้นมาตรฐานถัดไปเมื่อ CT ลบ; จะถูกถ้าผู้ป่วยมาหลังเริ่มปวดหลายวันและทำ LP ไม่ได้ (เช่นกินยาต้านการแข็งตัวของเลือด) หรือสงสัย cerebral venous thrombosis (ทำ MRV)",
+   "C": "ESR ใช้เมื่อสงสัย giant cell arteritis ซึ่งปวดศีรษะใหม่แบบค่อยเป็นค่อยไป ไม่ใช่ปวดทันที; จะถูกถ้าผู้สูงอายุปวดขมับข้างเดียวมาหลายสัปดาห์ เจ็บกรามเวลาเคี้ยว และตามัวชั่วคราว",
+   "D": "ให้กลับบ้านเสี่ยงพลาด SAH ซึ่งเลือดออกซ้ำได้ในวันแรก ๆ และเสียชีวิตสูง — ไม่มีสถานการณ์ใดที่ปวดศีรษะ thunderclap ที่ CT ปกติหลัง 6 ชม. ควรได้แค่ยาแก้ปวดโดยไม่ตรวจต่อ เพราะยังต้องทำ LP หรือ CTA เพื่อตัด SAH",
+   "E": "CT ซ้ำยิ่งช้ายิ่งไวน้อยลง ไม่ช่วยตัด SAH; จะถูกถ้าผู้ป่วยมี ICH ที่ยืนยันแล้วและต้องติดตามการขยายของก้อนเลือด หรืออาการแย่ลงหลัง CT ครั้งแรก"
+  },
+  "trap": "CT ปกติไม่ได้แปลว่าไม่มี SAH ถ้าทำหลัง 6 ชม. · ห้ามรีบ LP ก่อน 12 ชม. (xanthochromia ยังไม่เกิด) — รายนี้ 12 ชม. พอดี · ผู้สูงอายุปวดศีรษะใหม่ให้นึกถึง GCA ด้วย แต่ลักษณะ thunderclap ชี้ไปทางเลือดออก",
+  "summary": [
+   "Thunderclap headache: ปวดสุดภายใน 1 นาที → หา SAH ก่อน · สาเหตุอื่น: RCVS, cerebral venous thrombosis, cervical artery dissection, pituitary apoplexy, ICH",
+   "Ottawa SAH rule (ผู้ป่วยปวดศีรษะรุนแรง ตรวจระบบประสาทปกติ): อายุ ≥ 40 ปี · ปวด/แข็งคอ · หมดสติ · เริ่มขณะออกแรง · thunderclap · งอคอได้จำกัด — มีข้อใดข้อหนึ่งต้องสืบค้น SAH",
+   "CT ไม่ฉีดสี: ภายใน 6 ชม. ไวเกือบ 100% · หลัง 6 ชม. ความไวลดลง (ราว 50% ที่ 1 สัปดาห์)",
+   "CT ลบหลัง 6 ชม. → LP (≥ 12 ชม.หลังเริ่มปวด) หา xanthochromia หรือ CTA หา aneurysm",
+   "Xanthochromia พบได้ถึงราว 2 สัปดาห์ · traumatic tap RBC ลดลงจากหลอดแรกถึงหลอดสุดท้ายและไม่มี xanthochromia · ดูข้อ 78B เลข 62",
+   "ยืนยัน SAH → CTA/DSA → coiling หรือ clipping เร็ว (ภายใน 24–72 ชม.) · nimodipine · คุม SBP &lt; 160 ก่อนรักษา aneurysm"
+  ],
+  "variants": [
+   "ผู้ป่วยปวดศีรษะ thunderclap 3 ชม. ตรวจระบบประสาทปกติ CT ปกติ → SAH แทบตัดได้",
+   "LP ผู้ป่วย thunderclap พบ xanthochromia → CTA หรือ DSA หา aneurysm",
+   "หญิงหลังคลอดปวดศีรษะ thunderclap ซ้ำหลายครั้ง CT/LP ปกติ CTA เห็นหลอดเลือดตีบสลับขยายหลายตำแหน่ง → RCVS",
+   "ผู้ป่วย SAH จาก aneurysm ยาที่ให้ทุกรายเพื่อลด delayed cerebral ischemia → nimodipine"
+  ]
+ },
+ "MDCU78|RoD|25": {
+  "why": "ATLS แบ่งความรุนแรงของการบาดเจ็บศีรษะตาม GCS หลัง resuscitation: <b>mild 13–15 · moderate 9–12 · severe 3–8</b> → GCS 9 = moderate · ผู้ป่วยกลุ่ม moderate ต้องทำ CT สมองทุกราย รับไว้สังเกตอาการทางระบบประสาทและ GCS ซ้ำบ่อย (ราว 10–20% แย่ลงเป็น severe) ทำ CT ซ้ำเมื่ออาการแย่ลง และป้องกัน secondary brain injury (หลีกเลี่ยง hypoxia และ hypotension) · GCS 9 ยังไม่ถึงเกณฑ์ใส่ท่อช่วยหายใจตาม GCS แต่ต้องเฝ้าระวังทางเดินหายใจใกล้ชิด · ประเมิน GCS ให้ถูกต้องเมื่อไม่มี hypoxia/hypotension และไม่มีฤทธิ์ยา/สุรา",
+  "wrong": {
+   "A": "Mild head injury คือ GCS 13–15 — GCS 9 ต่ำกว่ามาก; จะถูกถ้าผู้ป่วยหลังอุบัติเหตุ GCS 14 สับสนเล็กน้อย",
+   "C": "Severe head injury คือ GCS 3–8 ซึ่งต้อง secure airway — GCS 9 ยังไม่ถึงเกณฑ์; จะถูกถ้าผู้ป่วย GCS 8 หรือต่ำกว่า เช่น ลืมตาเมื่อเจ็บ ส่งเสียงไม่เป็นคำ และดึงแขนหนี (E2V2M4)",
+   "D": "Minimal head injury (บางระบบใช้) คือ GCS 15 ไม่หมดสติ ไม่มีความจำเสื่อม; จะถูกถ้าผู้ป่วย GCS 15 ไม่หมดสติ ไม่มีความจำเสื่อมหลังเกิดเหตุ",
+   "E": "การแบ่งความรุนแรงตาม GCS ทำได้จากการตรวจร่างกายโดยไม่ต้องรอ CT (CT ใช้หาชนิดรอยโรค); จะถูกถ้าผู้ป่วยได้ยาสลบ/ยานอนหลับหรือเมาสุรามากจนประเมิน GCS ที่แท้จริงไม่ได้จนกว่าฤทธิ์ยาหมด"
+  },
+  "trap": "สับสนขอบเขต 8 กับ 9 — GCS 8 = severe (≤ 8 intubate) · GCS 9 = moderate · และต้องประเมินหลังแก้ hypoxia/hypotension เพราะสมองขาดออกซิเจนทำให้ GCS ต่ำเกินจริง",
+  "summary": [
+   "ความรุนแรง TBI (ATLS): mild GCS 13–15 · moderate 9–12 · severe 3–8",
+   "Moderate TBI: CT ทุกราย · admit · GCS/pupil ซ้ำบ่อย · CT ซ้ำเมื่อแย่ลง · ราว 10–20% แย่ลง",
+   "Severe TBI: intubate · ป้องกัน hypoxia (SpO<sub>2</sub> &gt; 94%) และ hypotension (SBP ≥ 100–110 ตามอายุ) · ปรึกษาประสาทศัลยแพทย์ · พิจารณา ICP monitoring",
+   "ICP monitoring (BTF): severe TBI ที่ CT ผิดปกติ หรือ CT ปกติแต่มีปัจจัยเสี่ยง · เป้า ICP &lt; 22 mmHg และ CPP 60–70 mmHg",
+   "Mild TBI: ใช้ Canadian CT head rule (GCS &lt; 15 ที่ 2 ชม., สงสัยกะโหลกแตก, อาเจียน ≥ 2 ครั้ง, อายุ ≥ 65 ปี) ตัดสินทำ CT · กินยาต้านการแข็งตัวของเลือดทำ CT ต่ำ",
+   "GCS ประเมินหลัง resuscitation ไม่มีฤทธิ์ยา · รายงานแยกส่วน E-V-M"
+  ],
+  "opinion": "ไม่มีไฟล์เฉลย 78D — เฉลยโดยผม ตอบ B ความมั่นใจสูง; ต้นฉบับจดแค่ GCS 9 และช้อย mild/moderate/severe ซึ่งตอบได้ตรงจากเกณฑ์ ATLS",
+  "variants": [
+   "ผู้ป่วยบาดเจ็บศีรษะ GCS 12 → moderate: CT สมอง admit สังเกตอาการทางระบบประสาท",
+   "ผู้ป่วยบาดเจ็บศีรษะ GCS 7 → severe: ใส่ท่อช่วยหายใจ ป้องกัน hypoxia/hypotension",
+   "ผู้ป่วยอายุ 70 ปีล้มศีรษะกระแทก GCS 15 หมดสติสั้น ๆ → ทำ CT สมอง (อายุ ≥ 65 ปี ตาม Canadian CT head rule)",
+   "ผู้ป่วยบาดเจ็บศีรษะ ความดัน 70/40 SpO<sub>2</sub> 85% GCS 8 → แก้ hypoxia/hypotension ก่อนแล้วประเมิน GCS ซ้ำ"
+  ]
+ },
+ "MDCU78|RoD|41": {
+  "interp": "ถามกายวิภาคหลอดเลือดหัวใจ: จับคู่หลอดเลือดหลักกับแขนงให้ถูกทั้งสามคู่ ในหัวใจแบบ right dominant (PDA มาจาก RCA)",
+  "why": "แขนงหลัก: <b>LAD</b> → diagonal (ผนัง anterolateral) และ septal perforators (2/3 หน้าของ septum) · <b>LCx</b> → obtuse marginal (ผนัง lateral) · <b>RCA</b> → conus, SA nodal (ราว 60%), acute marginal (ผนัง RV) และใน right dominance ให้ <b>PDA และ posterolateral branch</b> · dominance กำหนดจากว่า PDA มาจากหลอดเลือดใด: right ราว 70–85%, left (จาก LCx) ราว 5–10%, co-dominant ที่เหลือ · ช้อย B ถูกครบทั้งสามคู่ (LAD–diagonal, LCx–OM, RCA–posterolateral)",
+  "wrong": {
+   "A": "LAD–obtuse marginal และ LCx–diagonal สลับกัน (OM มาจาก LCx, diagonal มาจาก LAD) แม้คู่ RCA–PDA จะถูกใน right dominance — ไม่มีสถานการณ์ใดที่ obtuse marginal มาจาก LAD เพราะชื่อแขนงตั้งตามหลอดเลือดต้นทาง",
+   "C": "สลับคู่ LAD กับ LCx เหมือนช้อย A แม้ RCA–posterolateral จะถูก — ไม่มีสถานการณ์ใดที่ diagonal มาจาก LCx เพราะ diagonal คือแขนงของ LAD ที่ไปผนัง anterolateral",
+   "D": "PDA ไม่ได้มาจาก LAD (LAD ชนิด wraparound เลี้ยงปลายผนังล่างได้แต่ไม่ใช่ PDA) และ acute marginal เป็นแขนงของ RCA ที่เลี้ยง RV ไม่ใช่ LCx — ไม่มีสถานการณ์ใดที่ acute marginal มาจาก LCx",
+   "E": "คู่ LCx–PDA ถูกได้ใน left-dominant circulation (ราว 5–10%) แต่โจทย์กำหนด right dominance และ obtuse marginal ไม่เคยมาจาก RCA — ไม่มีสถานการณ์ใดที่ทั้งสามคู่ในช้อยนี้ถูกพร้อมกัน"
+  },
+  "trap": "จำชื่อแขนงคู่กับหลอดเลือดต้นทาง: <b>D</b>iagonal–LA<b>D</b> · <b>O</b>btuse marginal–circumfle<b>x</b> (ผนังข้าง) · <b>A</b>cute marginal–RCA (ขอบขวาคม) · PDA ขึ้นกับ dominance ไม่ได้ตายตัว — ถ้าโจทย์ไม่บอก ให้ถือว่า right dominant",
+  "summary": [
+   "LAD: diagonal + septal perforators → ผนัง anterior, anterolateral, 2/3 หน้าของ septum, apex · ECG V1–V4",
+   "LCx: obtuse marginal → ผนัง lateral · ECG I, aVL, V5–V6 · ใน left dominance ให้ PDA ด้วย",
+   "RCA: conus, SA nodal, acute marginal (RV), PDA + posterolateral (right dominance) → ผนัง inferior, RV, 1/3 หลังของ septum · ECG II, III, aVF · RV infarct ดู V4R",
+   "SA node: RCA ราว 60% · AV node: จาก dominant artery (RCA ราว 80–90%) → inferior MI มักมี bradycardia/AV block",
+   "Inferior MI + ความดันต่ำ ปอดใส JVP สูง → RV infarct: ให้สารน้ำ เลี่ยง nitrate",
+   "CABG: LIMA → LAD ให้ patency ดีที่สุด (มากกว่า 90% ที่ 10 ปี) · saphenous vein graft อุดตันได้มากกว่าในระยะยาว"
+  ],
+  "opinion": "ไม่มีไฟล์เฉลย 78D — เฉลยโดยผม ตอบ B ความมั่นใจสูง; ต้นฉบับใช้รูปแบบ \"LAD : OM\" เราเขียนเป็นคำแทนเครื่องหมายและกำหนด right dominance ในโจทย์ให้คำตอบมีข้อเดียว",
+  "variants": [
+   "ผู้ป่วย STEMI ที่ II, III, aVF ร่วมกับ complete heart block → RCA อุดตัน (AV nodal artery มาจาก RCA)",
+   "ผู้ป่วยเจ็บหน้าอก ECG ST ยกที่ V1–V4 หลอดเลือดที่อุดตัน → LAD (ผนัง anterior)",
+   "ผู้ป่วย inferior MI ความดันต่ำ ปอดใส JVP สูง ST ยกที่ V4R → RV infarct: ให้สารน้ำ เลี่ยง nitrate",
+   "การทำ CABG หลอดเลือดที่ควรใช้ต่อกับ LAD → left internal mammary artery (LIMA)"
+  ]
+ },
+ "MDCU78|RoD|42": {
+  "wrong": {
+   "A": "ก้อน spiculated 3.5 cm ในผู้สูบบุหรี่จัดมีโอกาสมะเร็งสูงมาก การปลอบใจและติดตามด้วย CXR ทำให้มะเร็งลุกลามเกินระยะผ่าตัดได้ — ไม่มีสถานการณ์ใดที่ติดตามก้อนลักษณะนี้ด้วย CXR เพราะ CXR ไม่ไวพอและก้อนมีลักษณะมะเร็งชัด",
+   "B": "Antibiotics แล้ว CT ซ้ำใช้เมื่อภาพเข้ากับการติดเชื้อ (ไข้ ไอเสมหะ consolidation) ไม่ใช่ก้อน spiculated ที่ PET บวกเฉพาะที่; จะถูกถ้าผู้ป่วยไข้ ไอเสมหะ CXR เป็น consolidation ใหม่ แล้วนัด CT ซ้ำหลังรักษาเพื่อดูว่ามีก้อนซ่อนอยู่หรือไม่",
+   "C": "Bronchoscopy with lavage ได้ผลต่ำในก้อนส่วนปลาย และผลลบไม่ตัดมะเร็ง — ผู้ที่ผ่าตัดได้และโอกาสมะเร็งสูงไปผ่าตัดเพื่อวินิจฉัยและรักษาพร้อมกันได้; จะถูกถ้าก้อนอยู่ central ในหลอดลมใหญ่ หรือผู้ป่วยผ่าตัดไม่ได้และต้องได้ชิ้นเนื้อก่อน SBRT/chemoradiation",
+   "E": "Chemotherapy อย่างเดียวไม่ใช่การรักษา NSCLC ระยะต้นที่ผ่าตัดได้ ยาใช้เป็น adjuvant/neoadjuvant ร่วมกับผ่าตัดหรือในระยะลุกลาม; จะถูก (ใกล้เคียง) ถ้าเป็น small cell lung cancer ระยะ extensive ซึ่งรักษาด้วย platinum–etoposide ร่วมกับ immunotherapy"
+  },
+  "trap": "คิดว่าต้องได้ชิ้นเนื้อก่อนผ่าตัดทุกราย — ก้อนโอกาสมะเร็งสูงในผู้ที่ผ่าตัดได้และ staging ไม่พบการลุกลาม ไปผ่าตัดได้เลย (frozen section ระหว่างผ่าตัด) · ก้อน 3.5 cm ใหญ่เกินเกณฑ์ segmentectomy (≤ 2 cm ส่วนปลาย) จึงทำ lobectomy · ต้องเลาะหรือเก็บตัวอย่างต่อมน้ำเหลือง mediastinum เสมอเพื่อ staging",
+  "summary": [
+   "ประเมินโอกาสมะเร็งของก้อน: อายุ สูบบุหรี่ ขนาด ขอบ spiculated upper lobe โตขึ้น PET บวก · โอกาสสูงและผ่าตัดได้ → ผ่าตัดเลย · ปานกลาง → PET/biopsy · ต่ำ → CT ติดตาม",
+   "Staging: CT chest/upper abdomen → PET–CT → EBUS-TBNA เมื่อต่อมน้ำเหลืองโต/PET บวก/ก้อนกลางหรือ &gt; 3 cm → MRI brain ในระยะที่สูงขึ้น",
+   "T: T1 ≤ 3 cm · T2a &gt; 3–4 cm · T2b &gt; 4–5 cm · T3 &gt; 5–7 cm · T4 &gt; 7 cm (AJCC 8) · ก้อนนี้ T2a N0 M0 = stage IB",
+   "Stage I–II ผ่าตัดได้: lobectomy + mediastinal lymph node dissection/sampling · segmentectomy ในก้อนส่วนปลาย ≤ 2 cm (JCOG0802, CALGB 140503) · ผ่าตัดไม่ได้ → SBRT",
+   "เสริมหลังผ่าตัด: EGFR บวก stage IB–IIIA → osimertinib (ADAURA) · stage II–IIIA → chemotherapy ± immunotherapy · ก่อนผ่าตัด neoadjuvant chemo-immunotherapy ในระยะ II–IIIA (CheckMate 816)",
+   "ประเมินก่อนผ่าตัด: FEV<sub>1</sub> และ DLCO ทำนายหลังผ่าตัด &gt; 60% ผ่าตัดได้ ต่ำกว่านั้นทำ exercise test"
+  ],
+  "variants": [
+   "ก้อน 1.8 cm ส่วนปลายของปอด ไม่มีต่อมน้ำเหลือง → segmentectomy หรือ lobectomy + lymph node sampling",
+   "ผู้ป่วย NSCLC stage I แต่ FEV<sub>1</sub> ต่ำมาก ผ่าตัดไม่ได้ → stereotactic body radiotherapy (SBRT)",
+   "หลังผ่าตัด lobectomy พบ adenocarcinoma stage IIA EGFR exon 19 deletion → adjuvant osimertinib",
+   "PET–CT พบต่อมน้ำเหลือง mediastinum ข้างเดียวกันจับสารสูง → EBUS-TBNA ยืนยันก่อนวางแผนรักษา"
+  ]
+ },
+ "MDCU78|RoD|43": {
+  "wrong": {
+   "B": "VSD ให้ holosystolic murmur ที่ LLSB (ยิ่งรูเล็กยิ่งดัง) ไม่มี fixed split S2 · VSD ใหญ่มีอาการหัวใจล้มเหลวที่อายุ 1–2 เดือน; จะถูกถ้าทารก 2 เดือนฟังได้ harsh holosystolic murmur ที่ LLSB",
+   "C": "PDA ให้ continuous machinery murmur ใต้ไหปลาร้าซ้าย ชีพจรเต้นแรง pulse pressure กว้าง ไม่ใช่ ejection murmur กับ fixed split S2; จะถูกถ้าทารกมี continuous murmur ใต้ไหปลาร้าซ้ายและ bounding pulse",
+   "D": "TOF มี harsh ejection murmur จาก RVOT obstruction แต่ S2 เดี่ยว (P2 เบา) และมักเขียว ไม่ใช่ fixed split; จะถูกถ้าทารกเขียวเวลาร้อง ฟังได้ harsh SEM ที่ LUSB S2 เดี่ยว",
+   "E": "Coarctation ฟังได้ murmur ที่หลังระหว่างสะบัก ชีพจรขาเบาและช้ากว่าแขน ความดันแขนสูงกว่าขา ไม่มี fixed split S2; จะถูกถ้าทารกคลำ femoral pulse ได้เบามากเทียบกับ radial และความดันแขนขวาสูงกว่าขา 25 mmHg"
+  },
+  "trap": "คิดว่า murmur ของ ASD เกิดจากเลือดไหลผ่านรู — ความดันระหว่าง atrium ต่างกันน้อยจึงไม่มีเสียงจากรู เสียงที่ได้ยินคือ <b>pulmonary flow murmur</b> (ejection ที่ LUSB) และจุดเด่นที่ต้องจับคือ <b>wide fixed split S2</b> · ทารกเล็กที่มี murmur เบาที่ upper sternal border ร้าวไปรักแร้/หลังอาจเป็น peripheral pulmonary stenosis ซึ่งเป็น innocent murmur และหายใน 6 เดือน",
+  "summary": [
+   "ASD: left-to-right ระดับ atrium → RV volume overload · ejection murmur ที่ LUSB + wide fixed split S2 ± mid-diastolic rumble ที่ LLSB (tricuspid flow) ถ้า shunt มาก",
+   "ชนิด: secundum (บ่อยสุด ปิดด้วย device ได้) · primum (ส่วนหนึ่งของ AVSD พบใน Down syndrome ต้องผ่าตัด) · sinus venosus (มักร่วม PAPVR ต้องผ่าตัด)",
+   "มักไม่มีอาการในวัยเด็ก · ECG: right axis deviation, RBBB ไม่สมบูรณ์ (primum: left axis) · echo ยืนยัน",
+   "Secundum &lt; 5 mm มักปิดเองในขวบปีแรก · รูใหญ่หรือ RV โต → ปิดด้วย device หรือผ่าตัดช่วงอายุ 2–5 ปี · ไม่ปิดในผู้ใหญ่ → AF, RV failure, paradoxical embolism, pulmonary hypertension",
+   "Innocent murmur ในทารก: peripheral pulmonary stenosis (เบา ร้าวไปรักแร้/หลัง หายใน 6 เดือน) · เด็กโต: Still's murmur (เสียงดนตรีที่ LLSB) · venous hum (ต่อเนื่องใต้ไหปลาร้า หายเมื่อนอน)"
+  ],
+  "variants": [
+   "เด็ก 4 ปีไม่มีอาการ ejection murmur ที่ LUSB + fixed split S2 echo secundum ASD 15 mm RV โต → ปิดด้วย device ทางสายสวน",
+   "ทารก Down syndrome ECG left axis deviation echo มีรูที่ atrium ส่วนล่างต่อกับ ventricle → atrioventricular septal defect: ผ่าตัด",
+   "ทารก 1 เดือน murmur เบาที่ upper sternal border ร้าวไปรักแร้และหลัง โตดี → peripheral pulmonary stenosis (innocent) ติดตามจนหาย",
+   "ผู้ใหญ่ ASD ไม่เคยปิดมาด้วย stroke หลังเบ่ง → paradoxical embolism ผ่าน ASD"
+  ]
+ },
+ "MDCU78|RoD|44": {
+  "interp": "หญิงอายุ 38 ปี severe rheumatic MS มีอาการ ทำ balloon valvotomy ไม่ได้ จึงต้องเปลี่ยนลิ้น และต้องการตั้งครรภ์มาก → ถามการเลือกชนิดลิ้นพร้อมเหตุผลที่ถูก ซึ่งต้องคำนึงถึงยาต้านการแข็งตัวของเลือดระหว่างตั้งครรภ์",
+  "wrong": {
+   "A": "Mechanical valve ทนทานกว่าจริง แต่ต้องกิน warfarin ตลอดชีวิต ซึ่งระหว่างตั้งครรภ์เสี่ยงทั้ง warfarin embryopathy และลิ้นเป็นลิ่มเลือด (การตั้งครรภ์ทำให้เลือดแข็งตัวง่าย); จะถูกถ้าเป็นชายอายุ 45 ปีหรือหญิงที่ไม่ต้องการมีบุตร อายุน้อยกว่าราว 50 ปี และกิน warfarin ได้ปลอดภัย",
+   "C": "Mechanical valve ไม่ได้รับประกันว่าไม่ต้องผ่าตัดซ้ำ ยังผ่าตัดซ้ำได้จาก valve thrombosis, pannus, paravalvular leak หรือ endocarditis และเหตุผลนี้ไม่ได้คำนึงถึงการตั้งครรภ์ — ไม่มีสถานการณ์ใดที่ใช้เหตุผล \"ไม่ต้องผ่าตัดซ้ำ\" เป็นข้อเท็จจริงในการเลือก mechanical valve",
+   "D": "Bioprosthetic และ mechanical valve มีความเสี่ยง prosthetic valve endocarditis ใกล้เคียงกัน เหตุผลนี้จึงผิดแม้ชนิดลิ้นจะถูก — ไม่มีสถานการณ์ใดที่ความเสี่ยงติดเชื้อที่ต่ำกว่าเป็นเหตุผลเลือก bioprosthetic valve เพราะข้อมูลไม่สนับสนุน",
+   "E": "Severe MS ที่มีอาการทนการเพิ่มของปริมาตรเลือดและหัวใจเต้นเร็วระหว่างตั้งครรภ์ไม่ได้ เสี่ยงน้ำท่วมปอดและเสียชีวิต จึงต้องแก้ลิ้นก่อนตั้งครรภ์; จะถูกถ้าผู้ป่วยเป็น MS เล็กน้อย (MVA &gt; 1.5 cm²) ไม่มีอาการ ซึ่งตั้งครรภ์ได้ภายใต้การติดตามใกล้ชิด"
+  },
+  "trap": "เลือก mechanical เพราะผู้ป่วยอายุน้อยและอยากให้ลิ้นอยู่นาน — สิ่งที่สำคัญกว่าในหญิงที่จะตั้งครรภ์คือการหลีกเลี่ยง warfarin · ช้อย D ชนิดลิ้นถูกแต่เหตุผลผิด อ่านเหตุผลในช้อยด้วย · ถ้ากายวิภาคเหมาะ (Wilkins ≤ 8 ไม่มี MR มาก ไม่มีลิ่มเลือดใน LA) balloon valvotomy ดีกว่าเปลี่ยนลิ้น",
+  "summary": [
+   "Severe MS: MVA ≤ 1.5 cm² · มีอาการหรือก่อนตั้งครรภ์ → percutaneous mitral balloon commissurotomy ถ้า Wilkins ≤ 8 ไม่มี MR ปานกลางขึ้นไป ไม่มี LA thrombus · ไม่เหมาะ → ผ่าตัด",
+   "เลือกลิ้น: mechanical ทนทานแต่ต้อง warfarin ตลอดชีวิต · bioprosthetic ไม่ต้อง warfarin ระยะยาวแต่เสื่อมเร็วในคนอายุน้อย (ต้องผ่าตัด/ทำ valve-in-valve ภายหลัง) · ตัดสินร่วมกับผู้ป่วย",
+   "หญิงที่ต้องการตั้งครรภ์ → bioprosthetic valve (ACC/AHA 2020, ESC 2021)",
+   "ตั้งครรภ์กับ mechanical valve: ความเสี่ยงสูงที่สุดกลุ่มหนึ่ง · warfarin ≤ 5 mg/วันใช้ต่อได้ · ขนาดสูงกว่า → LMWH ปรับตาม anti-Xa ในไตรมาสแรก · เปลี่ยนเป็น heparin ก่อนคลอด",
+   "Warfarin embryopathy: ไตรมาสแรก (สัปดาห์ 6–12) จมูกแบน epiphysis เป็นจุด · ใกล้คลอดเสี่ยงเลือดออกในสมองทารก"
+  ],
+  "opinion": "ไม่มีไฟล์เฉลย 78D — เฉลยโดยผม ตอบ B ความมั่นใจสูงตาม ACC/AHA 2020 และ ESC 2021; ต้นฉบับช้อย D เขียนว่า biologic valve แต่ผู้จดจำเหตุผลไม่ได้ เราจึงแต่งเหตุผลของ D ให้ผิด (ความเสี่ยงติดเชื้อ) เพื่อให้ B เป็นคำตอบเดียว",
+  "variants": [
+   "หญิงอายุ 25 ปี severe MS มีอาการ Wilkins score 7 ไม่มี LA thrombus อยากตั้งครรภ์ → percutaneous mitral balloon commissurotomy",
+   "หญิงตั้งครรภ์ 8 สัปดาห์มี mechanical mitral valve กิน warfarin 7 mg/วัน → เปลี่ยนเป็น LMWH ปรับตาม anti-Xa ในไตรมาสแรก",
+   "ชายอายุ 45 ปีต้องเปลี่ยนลิ้น aortic ไม่มีข้อห้าม warfarin → mechanical valve",
+   "ทารกเกิดจากแม่ที่กิน warfarin ไตรมาสแรก จมูกแบน epiphysis เป็นจุด → warfarin embryopathy"
+  ]
+ },
+ "MDCU78|RoD|61": {
+  "wrong": {
+   "B": "Frontal (temporal) branch ของ facial nerve วิ่งจากใต้ tragus ราว 0.5 cm ไปเหนือหางคิ้วราว 1.5 cm (Pitanguy line) บาดเจ็บแล้วยักคิ้วไม่ได้ ไม่มีน้ำใสไหล; จะถูกถ้าแผลที่ขมับเหนือ zygomatic arch และผู้ป่วยยักคิ้วข้างนั้นไม่ได้",
+   "C": "Marginal mandibular branch วิ่งตามขอบล่างของ mandible บาดเจ็บแล้วดึงมุมปากล่างลงไม่ได้ (ยิ้มเบี้ยว); จะถูกถ้าแผลตามขอบล่างขากรรไกร และผู้ป่วยเบะปากล่างข้างนั้นไม่ได้",
+   "D": "Infraorbital nerve ออกจาก infraorbital foramen ใต้ขอบตา ให้ความรู้สึกแก้ม ริมฝีปากบน และข้างจมูก ไม่มีน้ำใสไหล; จะถูกถ้ากระดูกโหนกแก้มหรือพื้นเบ้าตาแตก และผู้ป่วยชาแก้มกับริมฝีปากบน",
+   "E": "Facial artery ข้ามขอบล่างของ mandible หน้าต่อ masseter บาดเจ็บแล้วเลือดแดงพุ่ง ไม่ใช่น้ำใส; จะถูกถ้าแผลที่ขอบล่างขากรรไกรหน้าต่อ masseter มีเลือดแดงพุ่งเป็นจังหวะ"
+  },
+  "trap": "แผลแนวเดียวกันอาจบาดเจ็บทั้ง Stensen duct และ buccal branch ของ facial nerve — <b>น้ำใสไหลจากแผล</b> (น้ำลาย) ชี้ duct · ต้องตรวจ facial nerve ทุกแขนงก่อนฉีดยาชา · แผลที่ duct ถ้าเย็บปิดผิวหนังโดยไม่ซ่อม duct จะเกิด sialocele หรือ fistula",
+  "summary": [
+   "Stensen (parotid) duct: อยู่ตรงกลาง 1/3 ของเส้นจาก tragus ถึงกึ่งกลางริมฝีปากบน · ข้ามผิว masseter แล้วเจาะ buccinator เปิดตรงข้ามฟันกรามบนซี่ที่ 2",
+   "Buccal branch ของ facial nerve วิ่งใกล้ duct · แผลหลังเส้นแนวดิ่งจาก lateral canthus ลงมา → เสี่ยงทั้ง duct และเส้นประสาท ต้องซ่อมในห้องผ่าตัด",
+   "ทดสอบ duct: ใส่สายเล็กทาง papilla ในปาก ฉีด saline/methylene blue ดูว่าออกที่แผล",
+   "ซ่อม: microsurgical repair ปลายต่อปลายบน stent ทิ้งไว้ราว 2 สัปดาห์ · ซ่อมไม่ได้ (ใกล้ต่อม) → ผูก duct ให้ต่อมฝ่อ · ภาวะแทรกซ้อน sialocele (เจาะดูด + พันกด ± botulinum toxin) หรือ salivary fistula",
+   "Facial nerve บาดเจ็บ: ซ่อมภายใน 72 ชม. (ยังกระตุ้นปลายประสาทหาได้) · แผลด้านในต่อเส้นแนวดิ่งจาก lateral canthus แขนงเล็กมีทางเชื่อมกัน มักไม่ต้องซ่อม"
+  ],
+  "opinion": "ไม่มีไฟล์เฉลย 78D — เฉลยโดยผม ตอบ A ความมั่นใจปานกลาง–สูง; ต้นฉบับจดแค่ \"ฟันหน้า ตรงแอค\" ซึ่งเราตีความว่าตรงกับข้อสอบ AC 78B เรื่องแผลที่แก้ม (คีย์ Stensen duct) จึงแต่งแนวแผลและน้ำใสไหลให้ตอบได้ข้อเดียว",
+  "variants": [
+   "แผลที่ขมับเหนือ zygomatic arch ยักคิ้วข้างนั้นไม่ได้ → frontal branch ของ facial nerve: ซ่อมภายใน 72 ชม.",
+   "แผลตามขอบล่างขากรรไกร มุมปากล่างดึงลงไม่ได้ → marginal mandibular branch บาดเจ็บ",
+   "ใส่สายทาง papilla ตรงข้ามฟันกรามบนซี่ที่ 2 ฉีด methylene blue แล้วสีออกที่แผลแก้ม → Stensen duct ขาด: ซ่อมบน stent",
+   "หลังเย็บแผลที่แก้มมีก้อนนุ่มบวมขึ้นเรื่อย ๆ เจาะได้น้ำใส → sialocele: เจาะดูดและพันกด"
+  ]
+ },
+ "MDCU78|RoD|62": {
+  "wrong": {
+   "B": "STSG ใช้กับ deep partial หรือ full thickness ที่จะไม่หายเองใน 3 สัปดาห์ — แผลชมพูชื้นเจ็บกดจางเป็น superficial partial ซึ่งหายเองใน 2–3 สัปดาห์; จะถูกถ้าแผลที่รักแร้เป็นสีขาวซีดเป็นจ้ำ เจ็บน้อย และยังไม่หายเมื่อครบ 3 สัปดาห์",
+   "C": "FTSG ใช้ปิด defect เล็กในตำแหน่งที่ต้องการผลด้านความสวยงาม/ไม่หดรั้ง (หน้า มือ) หรือหลังแก้แผลเป็นหดรั้ง ไม่ใช่แผลไหม้ใหม่ที่ตื้น; จะถูกถ้าผู้ป่วยมีแผลเป็นหดรั้งที่รักแร้หลังแผลหายแล้วยกแขนไม่ขึ้น (ผ่าตัดคลายแล้วปิดด้วย graft/flap)",
+   "D": "Escharotomy ใช้กับ full-thickness burn ที่รอบแขนขาหรืออกทั้งวง ซึ่ง eschar แข็งรัดจนขาดเลือดหรือหายใจไม่ได้ — แผลตื้นไม่มี eschar; จะถูกถ้า full-thickness burn รอบแขนทั้งวง นิ้วเย็นซีด capillary refill ช้า",
+   "E": "Tangential excision ตัดเนื้อตายเป็นชั้นจนถึงเนื้อดีใน deep partial/full thickness ภายในสัปดาห์แรกแล้วปิดด้วย graft — แผลตื้นไม่มีเนื้อตายให้ตัด; จะถูกถ้าผู้ป่วยไฟไหม้ deep partial 15% ที่ลำตัว ซึ่งคาดว่าจะไม่หายใน 3 สัปดาห์"
+  },
+  "trap": "แยกความลึกจากลักษณะแผล: ชมพู ชื้น พอง เจ็บมาก <b>กดแล้วจาง</b> = superficial partial (หายเอง) · ซีดเป็นจ้ำ กดไม่จาง เจ็บน้อย = deep partial (มักต้อง graft) · ขาว/น้ำตาลแข็ง ไม่เจ็บ = full thickness · รักแร้เป็นข้อพับ ถ้าลึกต้องระวังแผลเป็นหดรั้ง",
+  "summary": [
+   "Superficial partial thickness: ชมพู ชื้น พอง เจ็บมาก กดจาง · หายใน 2–3 สัปดาห์ แผลเป็นน้อย → ล้าง ทำแผล คุมปวด",
+   "แผลตื้นใช้ dressing ชนิด non-adherent, silver dressing หรือ biologic dressing ได้ดี (เปลี่ยนน้อยครั้ง เจ็บน้อย) · silver sulfadiazine ใช้ได้แต่อาจชะลอการหาย และเกิด pseudoeschar",
+   "SSD ข้อควรระวัง: แพ้ sulfa · ตั้งครรภ์ใกล้คลอดและทารก &lt; 2 เดือน (kernicterus) · เม็ดเลือดขาวต่ำชั่วคราว",
+   "Deep partial/full thickness → early tangential excision + STSG ภายในราว 3–7 วัน · FTSG/flap สำหรับหน้า มือ หรือแก้แผลเป็นหดรั้ง",
+   "ข้อพับ (รักแร้ ข้อศอก คอ): จัดท่าให้ยืดต้านการหดรั้ง (รักแร้: กางแขนราว 90°) และทำกายภาพ ป้องกันแผลเป็นหดรั้ง"
+  ],
+  "opinion": "ไม่มีไฟล์เฉลย 78D — เฉลยโดยผม ตอบ A ความมั่นใจปานกลาง–สูง; ต้นฉบับมีช้อย sulfadiazine, STSG, FTSG ซึ่งในชีวิตจริงแผลตื้นนิยม dressing ชนิดอื่นมากกว่า SSD แต่ในบรรดาช้อย SSD เป็นการรักษาแบบไม่ผ่าตัดอย่างเดียว",
+  "variants": [
+   "แผลน้ำร้อนลวกที่หลังมือ ซีดเป็นจ้ำ เจ็บน้อย กดไม่จาง 3 สัปดาห์ยังไม่หาย → deep partial: excision + STSG",
+   "ผู้ป่วยแพ้ยากลุ่ม sulfa มีแผลไฟไหม้ตื้น → ใช้ silver dressing หรือ non-adherent dressing แทน SSD",
+   "ผู้ป่วยแผลเป็นหดรั้งที่รักแร้หลังไฟไหม้ ยกแขนได้ไม่เกิน 60° → ผ่าตัดคลายแผลเป็น + skin graft/flap (เช่น Z-plasty)",
+   "หลังไฟไหม้ deep partial ที่รักแร้ ระหว่างรักษาควรจัดท่าแขนอย่างไร → กางแขนราว 90° ต้านการหดรั้ง"
+  ]
+ },
+ "MDCU78|RoD|63": {
+  "interp": "ทารกมี cleft palate อย่างเดียว (ไม่มี cleft lip) → ถามอายุที่ผ่าตัดซ่อมเพดานโหว่ (palatoplasty) ตามมาตรฐาน",
+  "why": "<b>Palatoplasty</b> นิยมทำที่อายุราว <b>9–12 เดือน</b> และไม่ควรเกิน 18 เดือน · เหตุผล: ต้องซ่อมก่อนเด็กเริ่มพูดเป็นคำ เพื่อให้กล้ามเนื้อเพดานอ่อน (levator veli palatini) ทำงานปิด velopharynx ได้และพัฒนาการพูดดี — ซ่อมช้ากว่านี้เสี่ยงเสียงขึ้นจมูก (hypernasality) และการออกเสียงชดเชยผิด ๆ · แต่ไม่เร็วเกินไปเพราะการผ่าตัดเพดานแข็งรบกวนการเจริญของ maxilla และทารกเล็กเสี่ยงทางเดินหายใจหลังผ่าตัดมากกว่า · ช้อยที่ตรงที่สุดจึงเป็น 1 ปี",
+  "trap": "สับสนเวลาซ่อมปากแหว่งกับเพดานโหว่ — cleft lip ซ่อมราว 3 เดือน (rule of 10s) ส่วน cleft palate ราว 9–12 เดือน · ใช้ช่วงอายุเดียวกันทุกที่ (9–12 เดือน ไม่เกิน 18 เดือน)",
+  "summary": [
+   "ลำดับดูแลปากแหว่งเพดานโหว่: ให้นมด้วยขวด/จุกพิเศษ (ดูดไม่ได้) → nasoalveolar molding ก่อนซ่อมปาก → cheiloplasty ราว 3 เดือน (rule of 10s: 10 สัปดาห์, 10 ปอนด์, Hb 10 g/dL) → palatoplasty 9–12 เดือน",
+   "ต่อมา: ตรวจการได้ยินและหูชั้นกลาง (otitis media with effusion บ่อย ใส่ ventilation tube) · speech therapy · alveolar bone graft ราว 8–11 ปีก่อนเขี้ยวแท้ขึ้น · orthognathic surgery หลังโตเต็มที่",
+   "Velopharyngeal insufficiency หลังซ่อม (เสียงขึ้นจมูก) → speech therapy แล้วผ่าตัด pharyngeal flap/sphincter pharyngoplasty",
+   "Isolated cleft palate สัมพันธ์กับกลุ่มอาการมากกว่า cleft lip: Pierre Robin sequence (micrognathia, glossoptosis, ทางเดินหายใจอุดกั้น), 22q11.2 deletion, Stickler",
+   "ปัจจัยเสี่ยง: พันธุกรรม · สูบบุหรี่ขณะตั้งครรภ์ · ยากันชัก (phenytoin, valproate) · ขาด folate"
+  ],
+  "variants": [
+   "ทารก cleft lip อายุ 10 สัปดาห์ น้ำหนัก 5 kg Hb 11 g/dL → พร้อมผ่าตัดซ่อมปากแหว่ง (rule of 10s)",
+   "เด็ก cleft palate หลังผ่าตัดซ่อมพูดเสียงขึ้นจมูก → velopharyngeal insufficiency: speech therapy แล้วพิจารณา pharyngeal flap",
+   "ทารกคางเล็ก ลิ้นตกไปด้านหลัง หายใจลำบาก มี cleft palate รูปตัว U → Pierre Robin sequence: นอนคว่ำ/ดูแลทางเดินหายใจ",
+   "เด็ก cleft lip and palate อายุ 9 ปี เขี้ยวแท้กำลังจะขึ้นแนว alveolar cleft → alveolar bone graft"
+  ]
+ },
+ "MDCU78|RoD|65": {
+  "wrong": {
+   "A": "Exposure keratitis จากตาโปนเป็นปัญหาที่ต้องดูแลเร็ว (หยอดน้ำตาเทียม ป้ายยา ± tarsorrhaphy) แต่การมองเห็นและสมองที่เสียจาก ICP สูงที่มี papilledema แล้วต้องผ่าตัดเร่งด่วนกว่า; จะถูกถ้าเด็ก Crouzon ตาโปนมากจนหนังตาปิดไม่สนิท กระจกตาเป็นแผล โดยไม่มีอาการ ICP สูง",
+   "C": "Malocclusion (class III จาก midface hypoplasia) แก้ภายหลังด้วยจัดฟันและ midface advancement ไม่เร่งด่วน; จะถูกถ้าวัยรุ่น Crouzon ที่ไม่มีปัญหาทางเดินหายใจหรือ ICP มาปรึกษาเรื่องฟันสบไม่ได้ (Le Fort III/monobloc ช่วงเหมาะสม)",
+   "D": "Conductive hearing loss จากหูชั้นกลางผิดรูปหรือน้ำในหูชั้นกลางพบบ่อย ดูแลด้วย ventilation tube หรือเครื่องช่วยฟัง ไม่เร่งด่วน; จะถูกถ้าเด็ก Crouzon พูดช้า ตรวจพบ middle ear effusion และ conductive hearing loss โดยไม่มีอาการ ICP สูง",
+   "E": "รูปศีรษะผิดปกติเป็นปัญหาความสวยงาม/จิตใจ ผ่าตัดตามแผนปกติ; จะถูกถ้าทารก isolated sagittal craniosynostosis ศีรษะยาว ไม่มีอาการ ICP สูง นัดผ่าตัดตามอายุที่เหมาะ (ราว 3–12 เดือน)"
+  },
+  "trap": "เห็นตาโปนมากใน Crouzon แล้วตอบ keratitis — ต้องเรียงลำดับความเร่งด่วน: <b>ทางเดินหายใจ (OSA จาก midface hypoplasia) → ICP สูง → ป้องกันตา</b> · ปวดศีรษะตอนเช้า อาเจียน papilledema คือ ICP สูง ซึ่งถ้าไม่แก้จะเกิด optic atrophy ตาบอดถาวรและพัฒนาการเสีย",
+  "summary": [
+   "Crouzon syndrome (FGFR2, autosomal dominant): craniosynostosis หลาย suture (มัก coronal → brachycephaly) + midface hypoplasia + exorbitism · มือเท้าปกติ (ต่างจาก Apert ที่นิ้วติดกัน)",
+   "ปัญหาตามลำดับความเร่งด่วน: ทางเดินหายใจอุดกั้น/OSA → ICP สูง (ปวดศีรษะ อาเจียน papilledema ตามัว) → ตาโปนจน keratitis หรือลูกตาหลุดออกนอกเบ้า → การได้ยิน ฟัน รูปหน้า",
+   "ICP สูง: cranial vault expansion (posterior vault distraction หรือ fronto-orbital advancement) · ตรวจหา hydrocephalus, Chiari I, venous hypertension ร่วม",
+   "Midface: monobloc หรือ Le Fort III advancement (± distraction) แก้ทั้งทางเดินหายใจ ตาโปน และฟันสบ",
+   "Isolated single-suture craniosynostosis: sagittal (บ่อยสุด ศีรษะยาว scaphocephaly) · coronal ข้างเดียว (plagiocephaly) · ผ่าตัดราว 3–12 เดือน (endoscopic เร็วกว่า 3–4 เดือน)"
+  ],
+  "variants": [
+   "เด็ก Crouzon นอนกรนมาก หยุดหายใจขณะหลับ SpO<sub>2</sub> ตกกลางคืน → OSA จาก midface hypoplasia: ดูแลทางเดินหายใจก่อน (± midface advancement)",
+   "เด็กกะโหลกปิดเร็วร่วมกับนิ้วมือนิ้วเท้าติดกันทั้งหมด → Apert syndrome",
+   "ทารกศีรษะยาวหน้าหลัง แคบด้านข้าง คลำได้สันกลางกระหม่อม → sagittal craniosynostosis: ผ่าตัดราว 3–12 เดือน",
+   "เด็ก Crouzon ตาโปนมาก หลับตาไม่สนิท กระจกตาแห้งเป็นแผล → ป้องกันกระจกตา (lubricant, tarsorrhaphy) ด่วน"
+  ]
+ },
+ "MDCU78|RoD|81": {
+  "interp": "ชายอายุ 52 ปี ไม่มีอาการทางเดินปัสสาวะ ไม่มีประวัติครอบครัว อยากตรวจคัดกรองมะเร็งต่อมลูกหมาก → ถามคำแนะนำที่ถูกตาม guideline ปัจจุบัน ซึ่งการตรวจ PSA ในวัยนี้ต้องตัดสินใจร่วมกัน",
+  "wrong": {
+   "A": "ไม่มีสถานการณ์ใดที่ DRE อย่างเดียวทุกปีเป็นวิธีคัดกรองมะเร็งต่อมลูกหมากที่แนะนำ เพราะความไวและความจำเพาะต่ำ และไม่ลดการตายจากมะเร็ง — DRE ใช้ร่วมกับ PSA เมื่อประเมินผู้ที่มีอาการหรือ PSA ผิดปกติ",
+   "B": "Annual DRE + PSA แบบ routine ทุกคนไม่มี guideline แนะนำโดยไม่ทำ shared decision ก่อน (ต้องคุยข้อดี–ข้อเสีย: overdiagnosis, biopsy complication) และ PSA ทุก 2–4 ปีอาจเพียงพอ · จะถูกถ้าผู้ป่วยตัดสินใจร่วมกับแพทย์แล้วเลือกตรวจคัดกรอง",
+   "C": "ไม่ใช่ห้ามคัดกรอง — USPSTF ให้ห้ามใน ≥ 70 ปี ส่วน 55–69 ปี (หรือ 50+ ตาม AUA/EAU) ให้ตัดสินใจร่วมกัน · จะถูกถ้าผู้ป่วยอายุ ≥ 70 ปีหรือคาดว่าจะมีชีวิต &lt; 10 ปี",
+   "D": "รอเริ่มคัดกรองที่อายุ 60 ปีไม่ตรงกับแนวทางใด — AUA 2023 ให้เริ่มคุยตั้งแต่ราว 45–50 ปี (ความเสี่ยงสูงเริ่ม 40–45 ปี) USPSTF ให้คุยตั้งแต่ 55 ปี · ไม่มีสถานการณ์ใดตาม guideline ปัจจุบันที่ใช้อายุ 60 ปีเป็นจุดเริ่มต้นการคัดกรอง"
+  },
+  "trap": "ตอบ annual DRE + PSA ตามความเคยชิน — ปัจจุบันไม่แนะนำคัดกรองแบบอัตโนมัติ ต้องอธิบายประโยชน์และโทษให้ผู้ป่วยตัดสินใจร่วม (shared decision-making) ก่อน · DRE อย่างเดียวไม่ใช้คัดกรอง · ไม่ได้ห้ามคัดกรองในวัยนี้ (ห้ามในอายุ ≥ 70 ปี)",
+  "summary": [
+   "PSA screening: USPSTF 2018 — อายุ 55–69 ปี ตัดสินใจร่วมกัน (grade C) · ≥ 70 ปี ไม่แนะนำ (grade D) · AUA/SUO 2023 — เริ่มคุย/ตรวจ baseline ราว 45–50 ปี ตรวจซ้ำทุก 2–4 ปีถึง 70 ปี",
+   "กลุ่มเสี่ยงสูง (ประวัติครอบครัวสายตรง, เชื้อสายแอฟริกัน, BRCA2) เริ่มคุยตั้งแต่ 40–45 ปี",
+   "ประโยชน์: ลดการเสียชีวิตจากมะเร็งต่อมลูกหมากเล็กน้อย (ERSPC) · โทษ: false positive, ภาวะแทรกซ้อนจาก biopsy, overdiagnosis/overtreatment (ปัสสาวะเล็ด, หย่อนสมรรถภาพทางเพศ)",
+   "PSA สูง → ตรวจซ้ำ แก้ปัจจัยหลอก (ติดเชื้อ, หลังหลั่ง, 5-ARI ทำให้ PSA ลดราวครึ่ง) → multiparametric MRI ก่อน biopsy (PI-RADS ≥ 3)",
+   "มะเร็งความเสี่ยงต่ำ (Grade group 1) → active surveillance เป็นมาตรฐาน · DRE อย่างเดียวไม่แนะนำเป็นการคัดกรอง"
+  ],
+  "opinion": "ไม่มีไฟล์เฉลย 78D — เฉลยโดยผม ตอบ E ความมั่นใจสูง; ต้นฉบับผู้จดจำอาการนำไม่ได้ เราจึงเติมว่าไม่มีอาการและไม่มีประวัติครอบครัว ทำให้เป็นคำถามคัดกรองตาม guideline ซึ่งทุกแนวทางให้ตัดสินใจร่วมกันในวัยนี้",
+  "variants": [
+   "ชายอายุ 75 ปี ไม่มีอาการ ขอตรวจ PSA → ไม่แนะนำคัดกรอง",
+   "ชายอายุ 42 ปี พ่อและพี่ชายเป็นมะเร็งต่อมลูกหมาก → เริ่มคุยเรื่องคัดกรอง PSA ได้ (กลุ่มเสี่ยงสูง)",
+   "ชายอายุ 60 ปี PSA 6 ng/mL ตรวจซ้ำยังสูง → multiparametric MRI ก่อน biopsy",
+   "ชายกิน finasteride มา 2 ปี PSA 2.0 ng/mL → แปลผลโดยคูณ 2 (ราว 4.0 ng/mL)"
+  ]
+ }
+}

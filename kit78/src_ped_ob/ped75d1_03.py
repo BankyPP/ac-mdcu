@@ -1,0 +1,123 @@
+from _save import save,mkap
+P={}
+K=lambda n:f'MDCU75|RoD|{n}'
+P[K(11)]=dict(
+interp="วัยรุ่น 15 ปีใช้ยาแล้ว<b>ม่านตาขยาย เหงื่อท่วมรักแร้ หัวใจเร็ว ความดันสูง</b> = <b>sympathomimetic toxidrome</b> — ให้หายาในช้อยที่กระตุ้น sympathetic",
+why="Pseudoephedrine ทำให้ปลายประสาท<b>หลั่ง norepinephrine</b> และกระตุ้น α/β receptor ผลคือ α1 ทำให้<b>ม่านตาขยายและหลอดเลือดหด</b> ความดันจึงสูง β1 ทำให้หัวใจเร็ว และเหงื่อออกจากการกระตุ้น sympathetic ที่ต่อมเหงื่อ จุดตัดสินคือ<b>ผิวเปียก</b> เพราะ anticholinergic ก็ม่านตาขยายและหัวใจเร็วแต่ผิวแห้ง ยานี้เป็นสารตั้งต้นของ methamphetamine ในไทยจึงคุมเป็น<b>วัตถุออกฤทธิ์ประเภท 2</b> รักษาด้วย benzodiazepine และลดอุณหภูมิ · ไฟล์ไม่มีคีย์ โจทย์เดิมจดว่า <b>\"ม่านตาขยาย เหงื่อแตกเยอะมากที่รักแร้\"</b> เว็บเลือก B",
+wrong=dict(
+A="Codeine เป็น opioid ให้<b>ม่านตาเล็ก ซึม หายใจช้า ความดันต่ำ</b> ตรงข้ามกับภาพนี้ — จะถูกถ้าเป็นวัยรุ่นดื่ม<b>ยาแก้ไอผสมน้ำอัดลม</b> แล้วซึม pupil 1 mm RR 8",
+C="Benzodiazepine กดสมองผ่าน GABA ทำให้<b>ซึม พูดไม่ชัด เดินเซ</b> สัญญาณชีพมักปกติ และเป็นยารักษาภาวะนี้ — จะถูกถ้าเป็นวัยรุ่น<b>หลับลึกหลังกินยานอนหลับของยาย</b> RR 14 pupil ปกติ",
+D="Morphine ให้ภาพ <b>coma + pinpoint pupil + หายใจช้า</b> แก้ด้วย naloxone — จะถูกถ้าเป็นวัยรุ่น<b>มีรอยเข็มที่แขน ปลุกไม่ตื่น RR 6</b> ลำไส้เงียบ แล้วตื่นหลังได้ naloxone",
+E="Chlorpheniramine มีฤทธิ์ anticholinergic ม่านตาขยายและหัวใจเร็วเหมือนกัน แต่<b>ผิวแห้งแดง</b> — จะถูกถ้าเป็นวัยรุ่นกินยาแก้แพ้ 40 เม็ด <b>เพ้อ รักแร้แห้ง ปัสสาวะไม่ออก</b>"),
+trap="เห็น<b>ม่านตาขยาย + หัวใจเร็ว</b>แล้วตอบ chlorpheniramine — จับที่<b>รักแร้</b>: <b>เปียก = sympathomimetic · แห้ง = anticholinergic</b> ผู้ออกข้อสอบใส่คำว่าเหงื่อที่รักแร้มาเพื่อแยกสองตัวนี้",
+summary=["Sympathomimetic: <b>ตื่นตัว ม่านตาขยาย เหงื่อออก ชีพจรเร็ว ความดันสูง ไข้</b> ลำไส้ยังทำงาน",
+"ตัวอย่างยา: <b>pseudoephedrine, amphetamine, cocaine, MDMA, methylphenidate, caffeine</b>",
+"แยก anticholinergic: <b>ผิวแห้งแดง ปัสสาวะคั่ง ลำไส้เงียบ พูดพึมพำ</b> ม่านตาไม่ตอบสนองต่อแสง",
+"Opioid และ sedative ให้ภาพตรงข้าม: <b>ซึม หายใจช้า</b>; opioid ต่างที่ pinpoint pupil",
+"รักษา: <b>benzodiazepine IV, ลดอุณหภูมิ, ให้น้ำ</b>; ความดันยังสูง → phentolamine หรือ nitroprusside",
+"เลี่ยง <b>β-blocker เดี่ยว</b> เพราะเหลือ α ทำงานฝ่ายเดียว ความดันยิ่งสูงและหลอดเลือดหัวใจหด",
+"ตรวจ <b>ECG, CK, creatinine, Na, น้ำตาล</b>; urine amphetamine อาจ<b>บวกลวงจาก pseudoephedrine</b>"],
+opinion="ไม่มีคีย์ในไฟล์ เห็นด้วยกับ B <b>ความมั่นใจสูง</b> — เป็นช้อยเดียวที่กระตุ้น sympathetic ส่วน opioid 2 ตัวกับ benzodiazepine กดประสาท และ<b>เหงื่อออกมาก</b>ตัด chlorpheniramine ออก",
+variants=["วัยรุ่นใช้ยาไอซ์ ไข้ 41 °C เกร็ง CK 30,000 → <b>ลดอุณหภูมิเร็ว benzodiazepine และให้น้ำกันไตวาย</b>",
+"วัยรุ่นกินยาแก้หวัดสูตรผสม ผิวแห้งแดง QRS กว้าง → <b>sodium bicarbonate IV</b>",
+"วัยรุ่นหลังใช้ MDMA ในงานเต้นรำ ชัก Na 117 → <b>3% NaCl</b>",
+"วัยรุ่นเจ็บอกหลังสูด cocaine ST ยก → <b>benzodiazepine, nitroglycerin, aspirin งด β-blocker</b>"],
+mnemonic="<b>\"รักแร้เปียก = Sympatho · รักแร้แห้ง = Anticholinergic\"</b>",
+guide="Goldfrank's Toxicologic Emergencies 11th ed. (2019); Nelson Textbook of Pediatrics 22nd ed. (Poisoning)")
+
+P[K(12)]=dict(
+interp="เด็กโรคตับเรื้อรัง ตับม้ามโต <b>CBC และ platelet ปกติ aPTT 55 วินาที แต่ PT 12 วินาทีปกติ</b> = <b>isolated prolonged aPTT</b> — ถามสาเหตุที่ทำให้ยาวเฉพาะ intrinsic pathway",
+why="aPTT ยาวตัวเดียวแปลว่าผิดที่ <b>factor VIII, IX, XI, XII</b> หรือมีตัวยับยั้ง/heparin ถ้าเป็นจากตับเสียหน้าที่หรือขาด vitamin K <b>factor VII ซึ่งครึ่งชีวิตสั้นสุด (~4–6 ชม.) จะลดก่อน PT จึงต้องยาวก่อน</b> และ factor VIII ในโรคตับมักปกติหรือสูง ดังนั้นที่เหลือคือ<b>แอนติบอดีต่อ factor VIII (acquired hemophilia)</b> ยืนยันด้วย mixing study ที่<b>ไม่แก้หลัง incubate 2 ชั่วโมง</b> factor VIII ต่ำ และวัด inhibitor เป็น Bethesda unit · ไฟล์ไม่มีคีย์ โจทย์เดิมจดว่า <b>\"Plt ไม่ต่ำ APTT 55 (สูง) PT 12 (ปกติ)\"</b> เว็บเลือก B",
+wrong=dict(
+A="Dysfibrinogenemia พบในโรคตับเรื้อรังได้จริง แต่กระทบ common pathway จึง<b>TT และ PT ยาวด้วย</b> — จะถูกถ้าเป็นเด็กตับแข็ง <b>PT, aPTT, TT ยาวทั้งหมด</b> fibrinogen antigen ปกติแต่ activity ต่ำ",
+C="ขาด vitamin K ลด factor II, VII, IX, X โดย<b>PT ยาวก่อนและมากกว่า aPTT</b> — จะถูกถ้าเป็นทารก 2 เดือน <b>biliary atresia อุจจาระซีด PT 45 aPTT 70</b> แล้วดีขึ้นหลังได้ vitamin K",
+D="ละลายลิ่มเลือดน้อยลงทำให้<b>เสี่ยงลิ่มเลือดอุดตัน</b> ไม่ใช่เลือดแข็งตัวช้า — <b>ไม่มีสถานการณ์ใดที่ hypofibrinolysis ทำให้ aPTT ยาว</b> เพราะ aPTT วัดเพียงถึงขั้นสร้าง fibrin",
+E="DIC ใช้ทั้ง factor และเกล็ดเลือด จึงมี <b>platelet ต่ำ PT/aPTT ยาว fibrinogen ต่ำ D-dimer สูง</b> — จะถูกถ้าเป็นเด็ก<b>meningococcemia ช็อก จ้ำม่วง platelet 30,000</b>"),
+trap="เห็น<b>โรคตับ</b>แล้วตอบ vitamin K deficiency หรือ dysfibrinogenemia ทันที — ให้เริ่มจาก<b>รูปแบบ lab</b>: โรคตับและ vitamin K <b>ต้องมี PT ยาว</b> ถ้า PT ปกติให้ออกไปหา factor VIII/IX/XI หรือ inhibitor",
+summary=["aPTT ยาวตัวเดียว: <b>ขาด VIII, IX, XI, XII · vWD · inhibitor · lupus anticoagulant · heparin</b>",
+"PT ยาวตัวเดียว: <b>ขาด factor VII, vitamin K ระยะแรก, โรคตับระยะแรก, warfarin</b>",
+"ยาวทั้งคู่: <b>DIC, โรคตับรุนแรง, ขาด vitamin K มาก, fibrinogen/II/V/X ผิดปกติ</b>",
+"Mixing study: <b>แก้ได้ = ขาด factor · แก้ไม่ได้ = inhibitor</b>; แอนติบอดี factor VIII ต้อง incubate จึงเห็นชัด",
+"แยกโรคตับกับ vitamin K: <b>factor V ต่ำ = ตับเสีย</b>; factor V ปกติ + VII ต่ำ = ขาด vitamin K",
+"Acquired hemophilia: <b>จ้ำใหญ่ เลือดออกกล้ามเนื้อ เลือดออกในข้อน้อย</b> พบน้อยมากในเด็ก สัมพันธ์กับ autoimmune ยา มะเร็ง",
+"รักษา: <b>rFVIIa หรือ aPCC เมื่อเลือดออก + steroid/rituximab กด inhibitor</b> เลี่ยงฉีด IM และ aspirin"],
+opinion="ไม่มีคีย์ในไฟล์ เห็นด้วยกับ B <b>ความมั่นใจปานกลาง</b> — ผล lab ชี้ intrinsic pathway แต่โรคนี้<b>พบน้อยมากในเด็ก</b> และถ้าผู้ออกข้อสอบเน้นโรคตับอาจตั้งใจให้เป็น dysfibrinogenemia ซึ่ง TT ต้องยาว จึงควรดู TT และ mixing study",
+variants=["เด็กชาย 1 ปีข้อเข่าบวม aPTT 90 mixing แก้ได้ → <b>hemophilia A/B ตรวจ factor VIII, IX</b>",
+"เด็ก aPTT 60 ไม่มีเลือดออก mixing ไม่แก้ หลังติดเชื้อไวรัส → <b>lupus anticoagulant ชั่วคราว</b>",
+"ทารก 5 สัปดาห์กินนมแม่ ไม่ได้ vitamin K ชัก PT ยาวมาก → <b>late VKDB ให้ vitamin K + FFP</b>",
+"เลือดเจาะจากสาย arterial line aPTT 120 เด็กปกติดี → <b>ปน heparin เจาะใหม่จากหลอดเลือดดำ</b>"],
+mnemonic="<b>\"ตับ/วิต K → PT นำ · PT ปกติ aPTT ยาว → แปด เก้า สิบเอ็ด หรือ inhibitor\"</b>",
+guide="International Recommendations on the Diagnosis and Treatment of Acquired Hemophilia A (Haematologica 2020); Nelson Textbook of Pediatrics 22nd ed. (Hemostasis)")
+
+P[K(13)]=dict(
+interp="เด็กหญิง 6 ปี<b>แสบขัด ปัสสาวะบ่อย ไม่มีไข้ ดูดี ดื่มน้ำได้ ปัสสาวะมีหนองและแบคทีเรีย</b> = <b>acute cystitis</b> — ถามว่าเลือกยากินหรือฉีด และตัวใด",
+why="ไม่มีไข้หรือปวดเอวแปลว่าเชื้อจำกัดที่กระเพาะปัสสาวะ ผู้ป่วยดูดีและกินได้จึงใช้<b>ยากินแบบผู้ป่วยนอก</b> เชื้อราว 80–90% เป็น <b>E. coli</b> ซึ่งดื้อ amoxicillin สูง <b>cefixime 8 mg/kg/วัน</b> ครอบคลุม gram-negative และขับออกทางปัสสาวะได้พอ เด็กโตที่ไม่ซับซ้อนใช้สั้นเพียง <b>3–5 วัน</b> ต้องเก็บ <b>midstream urine เพาะเชื้อก่อนยา</b> แล้วปรับให้แคบลงตามผล พร้อมถามท้องผูกและการกลั้นปัสสาวะซึ่งเป็นเหตุให้เป็นซ้ำ · ไฟล์ไม่มีคีย์ โจทย์เดิมจดว่า <b>\"UTI afebrile\"</b> ช้อย 3 คือ <b>\"Cefixime PO\"</b> เว็บเลือก C",
+wrong=dict(
+A="Amoxicillin เดี่ยวถูกทำลายโดย <b>β-lactamase ของ E. coli</b> จึงไม่ใช้ก่อนรู้ผลเพาะเชื้อ — จะถูกถ้าเป็นเด็กหญิง 6 ปีที่<b>เพาะเชื้อขึ้น Enterococcus faecalis ไวต่อ ampicillin</b> และอาการไม่รุนแรง",
+B="Cefotaxime ฉีดครอบคลุมเชื้อดีแต่<b>ต้องเปิดเส้นและนอนโรงพยาบาลเกินจำเป็น</b>ในเด็กที่กินได้ — จะถูกถ้าเป็นเด็ก 6 ปี<b>ไข้ 39.8 °C ปวดเอว อาเจียนทุกมื้อ</b> ดูซึม",
+D="Ciprofloxacin กินได้และครอบคลุม Pseudomonas แต่<b>เก็บไว้ใช้เมื่อไม่มียาอื่น</b> เพราะเอ็น ข้อ และเชื้อดื้อ — จะถูกถ้าเป็นเด็ก 6 ปี neurogenic bladder <b>เพาะเชื้อขึ้น Pseudomonas ไวต่อ cipro</b>",
+E="รอดูอาการทำให้ปวดนานและเชื้อ<b>อาจลามขึ้นไต</b>ทั้งที่มีอาการพร้อมหนองในปัสสาวะ — จะถูกถ้าเป็นเด็กหญิง 6 ปี<b>ไม่มีอาการใด เพาะเชื้อพบโดยบังเอิญ</b> (asymptomatic bacteriuria)"),
+trap="เห็นคำว่า UTI แล้วเลือก<b>ยาฉีดเพราะกลัวไตเป็นแผล</b> หรือเลือก amoxicillin เพราะคุ้น — ถามสามอย่างก่อน: <b>ไข้ไหม กินได้ไหม ดูป่วยไหม</b> ถ้าไม่มีไข้ กินได้ ดูดี = <b>ยากินที่ E. coli ยังไว</b>",
+summary=["เลือกทางให้ยาจาก<b>ความรุนแรงและการกินได้</b> ไม่ใช่จากผล pyuria; ยากินได้ผลเท่ายาฉีดถ้าดูดซึมได้",
+"ระยะเวลา: <b>cystitis เด็ก ≥2 ปี 3–5 วัน · febrile UTI 5–7 วัน</b> ถ้าตอบสนองดี",
+"ยาแคบกว่าที่ใช้ได้: <b>cephalexin, TMP-SMX, nitrofurantoin</b> (เฉพาะ cystitis เพราะไม่ขึ้นระดับในไต)",
+"เก็บปัสสาวะ: <b>midstream ≥100,000 CFU/mL</b>; สวนใช้เกณฑ์ต่ำกว่า; ตรวจภายใน 1 ชม.หรือแช่เย็น",
+"แสบขัดแต่ปัสสาวะปกติ: <b>vulvovaginitis, พยาธิเข็มหมุด, ระคายเคืองจากสบู่, สิ่งแปลกปลอม, ถูกล่วงละเมิด</b>",
+"Imaging: cystitis ครั้งแรกไม่ต้องทำ; ทำ <b>ultrasound เมื่อมีไข้ เป็นซ้ำ ปัสสาวะไม่พุ่ง หรือความดันสูง</b>",
+"กันซ้ำ: <b>แก้ท้องผูก ปัสสาวะทุก 2–3 ชั่วโมง ปัสสาวะให้สุด</b>; ไม่ต้องให้ยาป้องกันหลังครั้งแรก"],
+opinion="ไม่มีคีย์ในไฟล์ เห็นด้วยกับ C <b>ความมั่นใจสูง</b>ในช้อยที่ให้ — แต่เพื่อลดเชื้อดื้อยา หลายแนวทางเลือก <b>cephalexin หรือ nitrofurantoin ก่อน</b> cephalosporin รุ่น 3 และอายุ 6 ปีเว็บเติมเอง ต้นฉบับไม่ได้จด",
+variants=["เด็ก 6 ปีกิน cefixime 48 ชั่วโมงยังแสบ เพาะเชื้อเป็น ESBL ไวต่อ nitrofurantoin → <b>เปลี่ยนเป็น nitrofurantoin</b>",
+"เด็กหญิง 5 ปีคันก้นตอนกลางคืน แสบขัด UA ปกติ → <b>พยาธิเข็มหมุด ให้ albendazole</b>",
+"เด็ก 7 ปี UTI 3 ครั้งใน 1 ปี ถ่าย 4 วันครั้ง → <b>รักษาท้องผูกและฝึกปัสสาวะ</b>",
+"เด็กชาย 6 ปีปัสสาวะสีแดงสด แสบ เพาะเชื้อไม่ขึ้น → <b>adenovirus hemorrhagic cystitis</b>"],
+mnemonic="<b>\"ไม่ไข้ กินได้ ดูดี = กินยา 3–5 วัน\"</b>",
+guide="AAP Clinical Practice Guideline: UTI in Children 8 Days to 5 Years (2026) ใช้เทียบหลักการ; Nelson Textbook of Pediatrics 22nd ed. (Urinary tract infections)")
+
+P[K(14)]=dict(
+interp="ทารก 4 สัปดาห์มี<b>สะเก็ดมันสีเหลืองที่หนังศีรษะ ผื่นแดงมีสะเก็ดมันที่คิ้วและหลังหู ไม่คัน กินนมดี</b> — ถามชื่อโรคจาก<b>ตำแหน่ง ลักษณะสะเก็ด และอาการคัน</b>",
+why="ต่อมไขมันของทารกยังถูกกระตุ้นด้วย <b>androgen จากแม่</b> ไขมันที่มากทำให้ยีสต์ <b>Malassezia</b> เพิ่มและย่อยเป็นกรดไขมันที่ระคายผิว ผื่นจึงอยู่ตรงที่มีต่อมไขมันมาก คือหนังศีรษะ (cradle cap) คิ้ว ร่องจมูก หลังหู และข้อพับ เริ่มตั้งแต่<b>สัปดาห์ที่ 2–3 ถึง 3 เดือน</b> จุดแยกสำคัญคือ<b>ไม่คัน เด็กอารมณ์ดี</b> วินิจฉัยจากการดูได้เลย หายเองใน 6–12 เดือน ดูแลด้วยน้ำมันนุ่มสะเก็ดแล้วสระและแปรงเบา ๆ · ไฟล์ไม่มีคีย์ แต่ผู้จดเขียนว่า <b>\"ตอบ seborrheic dermatitis\"</b> และมีช้อย impetigo ตรงกับคำตอบ A",
+wrong=dict(
+B="Impetigo เป็นติดเชื้อ S. aureus/GAS ให้<b>สะเก็ดเหลืองน้ำผึ้งแห้งบนแผลถลอก</b> ไม่ใช่สะเก็ดมันสมมาตร — จะถูกถ้าเป็นเด็ก 4 ปี<b>ตุ่มน้ำแตกรอบจมูก 3 วัน</b> พี่เป็นเหมือนกัน",
+C="Atopic dermatitis ต้อง<b>คัน</b> มักเริ่มหลัง 2–3 เดือนที่แก้มและด้านนอกแขนขา ผิวแห้ง — จะถูกถ้าเป็นทารก 5 เดือน<b>ถูแก้มกับที่นอน นอนไม่หลับ</b> แม่เป็นหอบหืด",
+D="Tinea capitis พบใน<b>เด็กวัยเรียน</b> มีผมร่วงเป็นหย่อม เส้นผมหัก ต่อมน้ำเหลืองท้ายทอยโต — จะถูกถ้าเป็นเด็ก 6 ปี<b>เลี้ยงลูกแมว ผมร่วงเป็นวงมีขุย</b> KOH พบ hyphae",
+E="Psoriasis ให้<b>ปื้นแดงขอบชัด สะเก็ดเงินหนาและแห้ง</b> พบน้อยในทารก — จะถูกถ้าเป็นเด็ก 9 ปี<b>ปื้นที่ศอก เข่า ไรผม เล็บเป็นหลุม</b> พ่อเป็นโรคเดียวกัน"),
+trap="เห็น<b>สะเก็ดสีเหลือง</b>แล้วตอบ impetigo หรือเห็นผื่นหน้าทารกแล้วตอบ atopic — สะเก็ดของ impetigo <b>แห้งกรอบบนแผล</b> ส่วน seborrheic <b>มันและไม่มีแผล</b> และถามแม่คำเดียวว่า<b>เด็กเกาหรือกวนไหม</b>",
+summary=["แกนวินิจฉัย: <b>อายุ &lt;3 เดือน + สะเก็ดมันเหลือง + ตำแหน่งต่อมไขมัน + ไม่คัน</b>",
+"ผ้าอ้อมและข้อพับเป็นได้ใน seborrheic แต่ <b>atopic มักเว้นบริเวณผ้าอ้อม</b>เพราะชื้น",
+"ดูแล: <b>mineral/baby oil 15–30 นาที → สระแชมพูเด็ก → แปรงนุ่ม</b> ไม่แกะสะเก็ดแห้ง",
+"ไม่ดีขึ้น: <b>ketoconazole 2% หรือ hydrocortisone 1% ระยะสั้น</b> เลี่ยงแชมพู salicylic acid ในทารกเพราะดูดซึม",
+"บอกพ่อแม่: <b>ไม่ใช่ความสกปรก ไม่ใช่แพ้นม ไม่ติดต่อ</b> และให้นมแม่ต่อได้",
+"สัญญาณโรคอื่น: <b>petechiae, แผลในข้อพับ, หูน้ำหนวก, ตับม้ามโต</b> → ตัดชิ้นเนื้อหา LCH",
+"ผื่นแดงทั้งตัว + ท้องเสีย + ไม่โต → <b>immunodeficiency</b>; ผื่นรอบปาก ก้น + ผมร่วง → <b>ขาด zinc</b>"],
+opinion="เห็นด้วยกับ A <b>ความมั่นใจสูง</b> — ผู้จดระบุคำตอบไว้ตรงกัน และอายุ 4 สัปดาห์กับสะเก็ดมันที่ศีรษะเป็นภาพตรงแบบ <b>รายละเอียดคิ้ว หลังหู และไม่คันเว็บเติมให้</b> เพราะต้นฉบับมีเพียงรูป",
+variants=["ทารก 3 เดือนผื่นศีรษะดื้อยา มี petechiae และม้ามโต → <b>ตัดชิ้นเนื้อหา LCH (CD1a+)</b>",
+"ทารก 3 สัปดาห์ตุ่มแดงตุ่มหนองที่แก้ม ไม่มีสะเก็ดมัน → <b>neonatal cephalic pustulosis หายเอง</b>",
+"ทารก 5 เดือนหย่านมแม่ ผื่นรอบปากและก้น ผมร่วง ท้องเสีย → <b>acrodermatitis enteropathica ให้ zinc</b>",
+"วัยรุ่นรังแคหนา คันร่องจมูก → <b>แชมพู ketoconazole หรือ selenium sulfide</b>"],
+mnemonic="<b>\"มัน-เหลือง-ไม่คัน = Seb · แห้ง-แดง-คัน = Atopic · น้ำผึ้ง = Impetigo\"</b>",
+guide="Nelson Textbook of Pediatrics 22nd ed. (Seborrheic dermatitis); Hurwitz Clinical Pediatric Dermatology 6th ed. (2022)")
+
+P[K(15)]=dict(
+interp="วัยรุ่นชาย<b>หนองไหลจากท่อปัสสาวะ Gram stain พบ gram-negative intracellular diplococci</b> = <b>gonococcal urethritis</b> — ถามการรักษา ซึ่งต้องคิดถึง chlamydia ที่ติดร่วมด้วย",
+why="N. gonorrhoeae ดื้อ penicillin, tetracycline และ quinolone แล้ว เหลือ <b>cephalosporin รุ่น 3 แบบฉีด</b>เป็นหลัก Gram stain บอกหนองในได้แต่<b>ไม่ตัด Chlamydia trachomatis</b> จึงต้องให้ยาคลุมด้วย สูตรเดิมคู่กับ azithromycin 1 g ปัจจุบัน CDC ใช้ <b>ceftriaxone 500 mg IM ครั้งเดียว + doxycycline 100 mg เช้าเย็น 7 วัน</b> เมื่อยังไม่ตัด chlamydia ส่ง NAAT, HIV, syphilis และรักษาคู่นอนใน 60 วัน · ไฟล์ไม่มีคีย์ ช้อยเดิมจดว่า <b>\"cefotaxime + Azithro\"</b> เว็บเลือก B และเติม ceftriaxone เข้าไปในช้อย",
+wrong=dict(
+A="Cefotaxime ฆ่าหนองในได้แต่ระดับในเลือดอยู่สั้นกว่า ceftriaxone และ<b>ไม่คลุม chlamydia</b> — จะถูกถ้าเป็นวัยรุ่นที่<b>NAAT chlamydia ลบแล้ว และไม่มี ceftriaxone ใช้</b>",
+C="Ciprofloxacin เลิกใช้เป็นยาตั้งต้นเพราะ<b>เชื้อดื้อสูงมากโดยเฉพาะในเอเชีย</b> — จะถูกถ้าเป็นวัยรุ่น<b>แพ้ cephalosporin รุนแรง และผลเพาะเชื้อหรือ gyrA ยืนยันว่ายังไว</b>",
+D="Doxycycline คลุม chlamydia ได้ดี แต่ amoxicillin <b>ถูก penicillinase ของหนองในทำลาย</b> — <b>ไม่มีสถานการณ์ใดที่ใช้คู่นี้เป็นยาตั้งต้นของหนองใน</b> เพราะเท่ากับไม่ได้รักษา N. gonorrhoeae",
+E="Metronidazole ออกฤทธิ์กับ<b>โปรโตซัวและ anaerobe</b> ไม่ฆ่าหนองใน — จะถูกถ้าเป็นวัยรุ่นหนองใสเรื้อรัง <b>ได้ยาหนองในและ chlamydia ครบแล้วไม่หาย NAAT พบ Trichomonas</b>"),
+trap="Gram stain เห็นหนองในชัดจึงเลือก<b>ยาตัวเดียว</b> — Gram stain <b>มองไม่เห็น chlamydia</b> ยาตัวที่สองจึงมีไว้คลุมเชื้อที่มองไม่เห็น ไม่ใช่เพื่อเสริมฤทธิ์ และตัดออกได้เมื่อ <b>NAAT ลบ</b>",
+summary=["หนองในไม่ซับซ้อน: <b>ceftriaxone 500 mg IM ครั้งเดียว</b> (น้ำหนัก ≥150 kg ใช้ 1 g)",
+"คลุม chlamydia: <b>doxycycline 100 mg bid 7 วัน</b>; ตั้งครรภ์หรือกินยาไม่ครบแน่ → azithromycin 1 g",
+"แพ้ cephalosporin รุนแรง: <b>gentamicin 240 mg IM + azithromycin 2 g กิน</b> ครั้งเดียว",
+"ยาใหม่ <b>gepotidacin และ zoliflodacin</b> (FDA อนุมัติหนองในอวัยวะเพศ ธ.ค. 2025 อายุ ≥12 ปี) เก็บไว้เมื่อใช้ยาหลักไม่ได้",
+"ตรวจร่วมทุกราย: <b>NAAT, HIV, syphilis, HBV</b> และเก็บคอ/ทวารหนักตามพฤติกรรม",
+"คู่นอนใน <b>60 วัน</b>ต้องรักษา งดเพศสัมพันธ์ 7 วัน ตรวจซ้ำที่ 3 เดือน; ที่คอทำ test of cure 7–14 วัน",
+"วัยรุ่น: <b>รักษาความลับ ประเมินการถูกบังคับ</b> ให้วัคซีน HPV/HBV ถุงยาง และเสนอ PrEP"],
+opinion="ไม่มีคีย์ในไฟล์ เห็นด้วยกับ B <b>ความมั่นใจสูง</b>ในช้อยที่ให้ เพราะเป็นข้อเดียวที่คลุมทั้งสองเชื้อ แต่ในเวชปฏิบัติ<b>ควรใช้ ceftriaxone + doxycycline</b> ตาม CDC 2021 ไม่ใช่ cefotaxime + azithromycin",
+variants=["วัยรุ่นหนองในหาย 2 สัปดาห์แล้วหนองกลับ คู่นอนไม่ได้รักษา → <b>ติดซ้ำ รักษาทั้งคู่</b>",
+"วัยรุ่นหญิงปวดท้องน้อย โยกปากมดลูกเจ็บ → <b>PID: ceftriaxone + doxycycline + metronidazole 14 วัน</b>",
+"วัยรุ่นไข้ เอ็นข้อมืออักเสบ ตุ่มหนองที่นิ้ว → <b>disseminated GC ให้ ceftriaxone 1 g/วัน</b>",
+"ทารก 3 วันตาบวม หนองข้นมาก → <b>GC conjunctivitis ให้ ceftriaxone ครั้งเดียว + ล้างตา</b>"],
+mnemonic="<b>\"หนองข้น = Cef ฉีด · มองไม่เห็น Chlamydia = Doxy แถม\"</b>",
+guide="CDC Sexually Transmitted Infections Treatment Guidelines (2021); NYC Health Department: New Gonorrhea Treatment Options; AAP Red Book 2024–2027")
+save(P,'data_ped','zq75D1_03')

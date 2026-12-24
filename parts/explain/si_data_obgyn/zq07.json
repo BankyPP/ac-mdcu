@@ -1,0 +1,466 @@
+{
+ "SI130|Ro413–414|21": {
+  "interp": "หญิงที่กิน <b>tetracycline</b> ซึ่งเป็นยาปฏิชีวนะออกฤทธิ์กว้าง ถามว่าเสี่ยงโรคใดเพิ่มขึ้น → ต้องรู้ว่ายาฆ่าเชื้อตัวไหนในช่องคลอด และเชื้อใดที่ยานี้ไม่มีผลจึงโตแทนที่",
+  "why": "ช่องคลอดปกติมี <b>Lactobacillus</b> เป็นเชื้อเด่น สร้าง lactic acid คุม pH 3.8–4.5 และแย่งที่เกาะเยื่อบุ · tetracycline ยับยั้ง ribosome 30S ของแบคทีเรีย จึงกด lactobacilli ไปด้วย แต่<b>ไม่มีผลต่อเชื้อรา</b> → Candida ที่อาศัยอยู่เดิมแบบไม่มีอาการ (พบได้ราว 10–20% ของหญิง) เพิ่มจำนวนและรุกเยื่อบุ เกิด <b>vulvovaginal candidiasis (VVC)</b> คือคัน แสบ ตกขาวข้นเป็นก้อน · ความเสี่ยงสูงขึ้นถ้ามีเบาหวานคุมไม่ดี ตั้งครรภ์ ได้ steroid หรือภูมิคุ้มกันต่ำร่วมด้วย · ไฟล์เฉลย B ตรงกับรุ่นพี่ที่ตอบ candida พร้อมเหตุผล <b>\"Broad-spectrum antibiotics kill protective lactobacilli, allowing Candida overgrowth\"</b>",
+  "wrong": {
+   "A": "Trichomoniasis ต้องได้รับ <i>T. vaginalis</i> จากคู่นอน การกินยาปฏิชีวนะ<b>ไม่ได้ทำให้มีเชื้อขึ้นมาเอง</b> · จะถูกถ้าเป็นหญิง 28 ปี ไม่ได้กินยาใด เพิ่งรู้ว่า<b>สามีตรวจพบ trichomonads ในปัสสาวะ</b>และมีเพศสัมพันธ์กันโดยไม่ใช้ถุงยาง",
+   "C": "Gonorrhea <b>ติดทางเพศสัมพันธ์และเกิดที่ปากมดลูก</b> ไม่ใช่ผลจากเสียสมดุลเชื้อประจำถิ่น · จะถูกถ้าเป็นหญิง 22 ปี ที่คู่นอนมีหนองไหลจากท่อปัสสาวะ 3 วัน ย้อมพบ <b>gram-negative intracellular diplococci</b>",
+   "D": "BV ก็เกิดเมื่อ lactobacilli ลดลง จึงเป็นตัวลวงที่ใกล้สุด แต่<b>เชื้อที่โตแทนเป็นแบคทีเรีย</b> ความสัมพันธ์กับยาปฏิชีวนะจึงอ่อนกว่าเชื้อรา · จะถูกถ้าเป็นหญิง 30 ปี ไม่ได้กินยา แต่<b>สวนล้างช่องคลอดทุกวันและเพิ่งเปลี่ยนคู่นอน</b>",
+   "E": "Atrophic vaginitis เกิดจาก<b>ขาด estrogen</b> ทำให้เยื่อบุบางและ glycogen ลด ไม่เกี่ยวกับยาปฏิชีวนะ · จะถูกถ้าเป็นหญิง 34 ปี กำลัง<b>ให้นมบุตรล้วน หรือได้ aromatase inhibitor</b> รักษามะเร็งเต้านม"
+  },
+  "trap": "ลังเลระหว่าง <b>Candida</b> กับ <b>BV</b> เพราะทั้งคู่เกิดเมื่อ lactobacilli หาย — แยกด้วยคำถามว่า \"ยานี้ฆ่าเชื้อตัวที่จะโตแทนได้ไหม\" · tetracycline ยังกดแบคทีเรียได้บางส่วน แต่ไม่มีผลต่อเชื้อราเลย ผู้ชนะจึงเป็น Candida",
+  "summary": [
+   "ยาปฏิชีวนะออกฤทธิ์กว้าง (tetracycline, ampicillin, cephalosporin) → <b>lactobacilli ลด → Candida overgrowth</b>",
+   "ปัจจัยเสี่ยง VVC อื่น: <b>เบาหวานคุมไม่ดี, SGLT2 inhibitor, ตั้งครรภ์</b>, corticosteroid, HIV และภาวะ estrogen สูง",
+   "เชื้อก่อโรคส่วนใหญ่คือ <i>C. albicans</i> · รองลงมา <i>C. glabrata</i> ซึ่ง<b>มักดื้อ azole</b>",
+   "ลักษณะเด่น: คันมาก แสบ ปากช่องคลอดแดงบวม <b>ตกขาวข้นขาวคล้ายนมบูด</b> ไม่มีกลิ่น · pH ปกติ (≤4.5)",
+   "ยืนยันด้วย 10% KOH เห็น <b>budding yeast และ pseudohyphae</b> · KOH ลบแต่อาการชัด → เพาะเชื้อรา",
+   "รักษา uncomplicated: topical azole 1–7 วัน หรือ <b>fluconazole 150 mg กินครั้งเดียว</b> · ตั้งครรภ์ใช้ topical azole 7 วัน",
+   "<b>ไม่ต้องรักษาคู่นอนเป็น routine</b> และไม่ต้องให้ยาป้องกันเชื้อราทุกคนที่กินยาปฏิชีวนะ"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ B <b>ความมั่นใจสูง</b> — ตรงทั้งเฉลยในไฟล์และคีย์รุ่นพี่ (candida) · CDC 2021 และตำรานรีเวชระบุตรงกันว่า<b>ยาปฏิชีวนะเป็นปัจจัยกระตุ้น VVC</b> · BV เกี่ยวกับการเสีย lactobacilli เหมือนกัน แต่หลักฐานจากยาปฏิชีวนะอ่อนกว่า",
+  "mnemonic": "<b>'Antibiotic ฆ่าแลคโต — ราโตแทน'</b>",
+  "guide": "CDC STI Treatment Guidelines 2021 — Vulvovaginal Candidiasis; Berek & Novak's Gynecology 17th ed. (2025) — Genitourinary infections; Williams Gynecology 4th ed. (2020) — Gynecologic infection",
+  "variants": [
+   "หญิง 26 ปี กิน doxycycline รักษาสิว 3 สัปดาห์ เริ่มคันและตกขาวเป็นก้อน pH 4.0 → ตรวจ KOH แล้วให้ <b>topical azole หรือ fluconazole 150 mg</b>",
+   "หญิงตั้งครรภ์ 20 สัปดาห์ เป็น VVC หลังได้ ampicillin → <b>clotrimazole ทางช่องคลอด 7 วัน</b> เลี่ยง fluconazole กิน",
+   "หญิง 48 ปี เริ่ม empagliflozin แล้วคันช่องคลอด → <b>VVC จากน้ำตาลในปัสสาวะ</b>",
+   "ใช้ azole ครบไม่ดีขึ้น เพาะได้ <i>C. glabrata</i> → <b>boric acid 600 mg เหน็บช่องคลอด</b>วันละครั้ง 3 สัปดาห์"
+  ]
+ },
+ "SI130|Ro413–414|13": {
+  "interp": "ถามเชื้อที่พบบ่อยสุดของ <b>\"silent\" PID</b> คือการอักเสบของมดลูกและท่อนำไข่ที่แทบไม่มีอาการ มารู้ตัวตอนมีบุตรยากหรือท้องนอกมดลูก → ต้องหาเชื้อที่ติดแล้วเงียบแต่ทำลายท่อได้มาก",
+  "why": "<b>Chlamydia trachomatis</b> เป็นแบคทีเรียที่อยู่ในเซลล์ (obligate intracellular) แบ่งตัวช้าในเซลล์ columnar ของปากมดลูกและท่อนำไข่ จึงอักเสบเฉียบพลันน้อย หญิงส่วนใหญ่ไม่มีอาการ · ความเสียหายมาจาก<b>ภูมิคุ้มกันของร่างกายเอง</b>ต่อการติดเชื้อที่คงอยู่หรือซ้ำ (เช่น ต่อ heat shock protein 60) → cilia เสีย เกิดพังผืดและท่อตัน · หลักฐานคือหญิงที่มีบุตรยากจากท่อนำไข่จำนวนมากมี antibody ต่อ Chlamydia ทั้งที่ไม่เคยรู้ว่าเป็น PID · gonorrhea ตรงข้าม คือเรียก neutrophil มาก จึงปวดและไข้ชัด · ไฟล์เฉลย E พร้อมเหตุผล <b>\"often asymptomatic or mild ('silent PID') yet causes tubal damage, infertility and ectopic pregnancy\"</b>",
+  "wrong": {
+   "A": "Gonococcus ทำให้เกิด PID ได้จริง แต่ endotoxin (LOS) กระตุ้นการอักเสบแรง จึง<b>มักมาแบบเฉียบพลัน ไข้ ปวด หนอง</b> · ไม่มีสถานการณ์ใดที่เป็นเชื้ออันดับหนึ่งของ silent PID เพราะ<b>พบน้อยกว่า Chlamydia</b> และมักมีอาการพาไปตรวจ",
+   "B": "Candida ก่อโรคที่<b>เยื่อบุ squamous ของช่องคลอดและปากช่องคลอด</b> ทำให้คันและตกขาวเป็นก้อน · ไม่มีสถานการณ์ใดที่เป็นเชื้อหลักของ PID แบบใด เพราะ<b>ไม่ลุกลามขึ้นท่อนำไข่</b>ผ่านปากมดลูกตามปกติ",
+   "C": "Trichomonas ทำให้ช่องคลอดอักเสบ และพบร่วมกับ PID ได้โดยเฉพาะในหญิงติดเชื้อ HIV แต่<b>เป็นตัวร่วมมากกว่าตัวก่อโรคหลัก</b> · ไม่มีสถานการณ์ใดที่เป็นเชื้ออันดับหนึ่งของ silent PID เพราะ<b>อยู่ที่ช่องคลอดเป็นหลัก</b>",
+   "D": "<i>E. coli</i> พบใน PID ชนิดหลายเชื้อ โดยเฉพาะ <b>tubo-ovarian abscess และหญิงวัยหมดประจำเดือน</b> ซึ่งมีไข้และปวดชัด · ไม่มีสถานการณ์ใดที่เป็นเชื้ออันดับหนึ่งของ silent PID เพราะ<b>ก่อหนองเฉียบพลันมากกว่าติดเงียบ</b>"
+  },
+  "trap": "เห็นคำว่า PID แล้วตอบ <b>N. gonorrhoeae</b> เพราะภาพจำคือหนองกับไข้สูง — คำที่ตัดสินคือ <b>silent</b> · แยกด้วยความแรงของการอักเสบ: gonococcus = เฉียบพลัน มีอาการ · Chlamydia = เงียบ แต่ท่อนำไข่พังสะสม",
+  "summary": [
+   "<b>Silent (subclinical) PID → Chlamydia เด่นสุด</b> · acute PID มีไข้ หนอง ปวดมาก → นึกถึง gonococcus มากขึ้น",
+   "PID เป็น <b>polymicrobial</b>: gonococcus, Chlamydia, <i>Mycoplasma genitalium</i>, anaerobes, gram-negative rods และ streptococci",
+   "Chlamydia ที่ไม่รักษา<b>ลุกเป็น PID ได้ราว 10–15%</b>",
+   "ผลระยะยาว: tubal infertility, ectopic pregnancy, chronic pelvic pain · ข้อมูล Weström: <b>ท่อตันราว 8%, 20%, 40%</b> หลัง PID 1, 2, 3 ครั้ง",
+   "คัดกรอง Chlamydia และ gonorrhea <b>ปีละครั้งในหญิงมีเพศสัมพันธ์อายุ &lt;25 ปี</b> หรือแก่กว่านั้นที่เสี่ยง ด้วย NAAT จาก vaginal swab",
+   "รักษา cervicitis จาก Chlamydia: <b>doxycycline 100 mg วันละ 2 ครั้ง 7 วัน</b> · ตั้งครรภ์ใช้ azithromycin 1 g ครั้งเดียว",
+   "รักษาคู่นอนใน 60 วันที่ผ่านมา งดเพศสัมพันธ์ 7 วัน และ<b>ตรวจซ้ำที่ 3 เดือน</b>เพราะติดซ้ำบ่อย"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ E <b>ความมั่นใจสูง</b> — Chlamydia เป็น<b>สาเหตุที่ยอมรับทั่วไปของ PID ที่ไม่มีอาการ</b> และเป็นเหตุผลที่ CDC 2021 ให้คัดกรองหญิงอายุ &lt;25 ปีทุกปี · <i>Mycoplasma genitalium</i> อาจมีบทบาทคล้ายกัน แต่หลักฐานยังน้อยกว่าและไม่อยู่ในช้อย",
+  "mnemonic": "<b>'Chlamydia = เงียบแต่ท่อพัง · Gonorrhea = เจ็บแล้วโวย'</b>",
+  "guide": "CDC STI Treatment Guidelines 2021 — Chlamydial Infections; Pelvic Inflammatory Disease; Berek & Novak's Gynecology 17th ed. (2025) — Genitourinary infections; Weström L et al. Sex Transm Dis 1992 — PID and fertility",
+  "variants": [
+   "หญิง 31 ปี มีบุตรยาก 2 ปี ไม่เคยปวดท้องน้อย HSG พบท่อนำไข่ตันสองข้าง → นึกถึง <b>Chlamydia ในอดีต</b>",
+   "หญิง 21 ปี ปวดท้องน้อย ไข้ 38.8 °C หนองที่ปากมดลูก กด adnexa เจ็บ → acute PID ให้ <b>ceftriaxone + doxycycline + metronidazole</b>",
+   "หญิง 24 ปี PID ร่วมกับปวดชายโครงขวาเวลาหายใจ LFT ปกติ → <b>Fitz-Hugh–Curtis syndrome</b>",
+   "หญิง 23 ปี ไม่มีอาการ มาขอคุมกำเนิด → ควรได้ <b>NAAT คัดกรอง Chlamydia/gonorrhea</b>"
+  ]
+ },
+ "SI130|Ro405–406|7, 16": {
+  "interp": "ถามปัจจัยที่<b>ไม่ใช่</b>กลไกเกิด PID → ต้องไล่เส้นทางที่เชื้อขึ้นจากช่องคลอดผ่านปากมดลูกไปท่อนำไข่ (ascending infection) แล้วหาข้อที่ไม่ได้อยู่ในเส้นทางนี้",
+  "why": "PID เกิดจากเชื้อ<b>ไล่ขึ้น</b>จากช่องคลอดและปากมดลูกไปเยื่อบุโพรงมดลูก ท่อนำไข่ และเยื่อบุช่องท้อง · ด่านสำคัญคือ <b>cervical mucus</b> ซึ่งเป็นทั้งกำแพงและแหล่งสารต้านเชื้อ ด่านนี้อ่อนลงเมื่อติดเชื้อ gonococcus/Chlamydia, ช่วงตกไข่ และช่วงมีประจำเดือนที่ mucus plug หลุดและเลือดเป็นอาหารเลี้ยงเชื้อ อาการจึงมักเริ่มระหว่างหรือหลังมีประจำเดือน · เพศสัมพันธ์นำเชื้อเข้ามา และ anaerobes ร่วมทำลายเยื่อบุท่อ · การผ่าตัดท่อนำไข่ไม่ได้เปิดทางให้เชื้อขึ้น และการทำหมันกลับตัดทางขึ้น · คีย์รุ่นพี่ตอบ cervical mucus แต่ไฟล์เฉลย E เพราะ <b>\"Tubal surgery is not a mechanism of ascending infection\"</b>",
+  "wrong": {
+   "A": "ข้อความถูก: <b>การเสียกำแพง cervical mucus เป็นขั้นแรก</b>ที่เชื้อผ่านจากช่องคลอดขึ้นโพรงมดลูก · <b>progestin ทำให้มูกข้นเหนียว</b> จึงเป็นเหตุผลหนึ่งที่หญิงใช้ฮอร์โมนคุมกำเนิดมี PID แบบมีอาการน้อยลง",
+   "B": "ข้อความถูก: เพศสัมพันธ์เป็น<b>ทางหลักที่ได้รับ gonococcus และ Chlamydia</b> และเชื่อว่า<b>ตัวอสุจิกับการบีบตัวของมดลูกช่วยพาเชื้อขึ้น</b> · เสี่ยงเพิ่มเมื่อมีคู่นอนหลายคน คู่นอนใหม่ หรือไม่ใช้ถุงยาง",
+   "C": "ข้อความถูก: ช่วงมีประจำเดือน <b>mucus plug หลุด ปากมดลูกเปิด</b> เลือดเป็นอาหารเชื้อ และ<b>เลือดไหลย้อนพาเชื้อเข้าท่อนำไข่</b>ได้ · PID จาก gonococcus จึงมักเริ่มมีอาการในช่วงต้นรอบเดือน",
+   "D": "ข้อความถูก: anaerobes เช่น <i>Bacteroides</i> และเชื้อกลุ่ม BV ร่วมใน PID ซึ่งเป็น <b>polymicrobial และทำลายเยื่อบุท่อโดยตรง</b> · เป็นเหตุผลที่ CDC 2021 <b>เพิ่ม metronidazole</b> ในสูตรรักษา PID"
+  },
+  "trap": "อ่าน \"cervical mucus\" ว่าเป็นตัวป้องกันแล้วเลือกเป็นข้อที่ไม่ใช่ — ช้อยเขียนว่า <b>disruption</b> of the barrier คือกำแพงเสีย ซึ่งเป็นกลไกจริง · อีกจุดคือจำว่าผ่าตัดท่อนำไข่เสี่ยง <b>ectopic pregnancy</b> แล้วโยงมาเป็น PID",
+  "summary": [
+   "เส้นทาง PID: endocervicitis → <b>mucus barrier เสีย → endometritis → salpingitis</b> → oophoritis/TOA → peritonitis",
+   "ปัจจัยเสี่ยง: <b>อายุ &lt;25 ปี, หลายคู่นอน</b>, เคยเป็น PID หรือ STI, BV, สวนล้างช่องคลอด",
+   "หัตถการผ่านปากมดลูก (ใส่ IUD, ขูดมดลูก, HSG) พาเชื้อขึ้นได้ · ความเสี่ยงจาก IUD อยู่ใน <b>3 สัปดาห์แรกหลังใส่</b>เป็นหลัก",
+   "ตัวที่ลดความเสี่ยง: <b>ถุงยาง, ฮอร์โมนคุมกำเนิดที่ทำให้มูกข้น</b>, การทำหมันหญิง (ลดแต่ไม่ถึงศูนย์)",
+   "เริ่มรักษาเมื่อหญิงเสี่ยงปวดท้องน้อย ไม่พบสาเหตุอื่น และมี <b>CMT, uterine tenderness หรือ adnexal tenderness อย่างน้อย 1 ข้อ</b>",
+   "สูตรผู้ป่วยนอก: <b>ceftriaxone 500 mg IM ครั้งเดียว + doxycycline 100 mg bid</b> + metronidazole 500 mg bid นาน 14 วัน",
+   "รับไว้รักษาเมื่อมี <b>TOA, ตั้งครรภ์, ไข้สูงอาเจียน</b>, แยกโรคผ่าตัดไม่ได้ หรือกินยาแล้วไม่ดีขึ้นใน 72 ชม."
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ E <b>ความมั่นใจสูง</b> — คีย์รุ่นพี่ตอบ cervical mucus แต่จดเองว่า \"หมายถึงมีแล้วเพิ่ม risk except?\" แปลว่าช้อยเดิมน่าจะกำกวม · เมื่อเขียนเป็น disruption of the barrier ข้อนั้นเป็นกลไกแน่นอน <b>จึงเหลือ previous tubal surgery ข้อเดียว</b>",
+  "mnemonic": "<b>'Sex พาเชื้อ — มูกพัง — เมนส์เปิดทาง — anaerobe ซ้ำ' = PID</b>",
+  "guide": "CDC STI Treatment Guidelines 2021 — Pelvic Inflammatory Disease; Berek & Novak's Gynecology 17th ed. (2025) — Genitourinary infections; US MEC/SPR 2024 — IUD and PID",
+  "variants": [
+   "หญิง 27 ปี ปวดท้องน้อยและไข้ 10 วันหลังใส่ IUD → PID จากหัตถการ <b>ให้ยาได้โดยไม่ต้องถอด IUD ทันที</b> ประเมินซ้ำใน 48–72 ชม.",
+   "หญิง 36 ปี ทำหมันแล้ว ปวดท้องน้อยและ CMT บวก → <b>PID ยังเป็นไปได้</b> อย่าตัดทิ้งเพราะทำหมัน",
+   "หญิง 30 ปี เคยผ่าตัดแก้ท่อนำไข่ตัน ขาดประจำเดือน 6 สัปดาห์และปวดท้อง → คิดถึง <b>ectopic pregnancy</b>",
+   "หญิง 22 ปี PID อัลตราซาวด์พบก้อนหนองปีกมดลูก 6 cm → <b>TOA รับไว้ให้ยาทางหลอดเลือด</b>"
+  ]
+ },
+ "SI130|Ro405–406|5": {
+  "interp": "ถามข้อที่<b>ไม่ใช่</b>กลไกที่ Lactobacillus ปกป้องช่องคลอด → ต้องแยกสิ่งที่แบคทีเรียทำเอง (กรด, H2O2, ฟิล์มเคลือบผิว) ออกจากงานของระบบภูมิคุ้มกันร่างกาย",
+  "why": "Estrogen ทำให้เยื่อบุช่องคลอดหนาและสะสม <b>glycogen</b> ซึ่งถูกย่อยเป็นน้ำตาลให้ lactobacilli หมักเป็น <b>lactic acid</b> → pH 3.8–4.5 ที่แบคทีเรียก่อโรคโตยาก · lactobacilli ยังสร้าง <b>hydrogen peroxide</b> และ bacteriocin ฆ่าเชื้ออื่น และเกาะเยื่อบุเป็น <b>biofilm</b> ที่แย่งที่ยึดเกาะ (competitive exclusion) · ทุกอย่างเป็นการกันเชื้อแบบ<b>ไม่จำเพาะที่ผิวเยื่อบุ</b> ไม่ต้องอาศัย T/B cell ที่จำเชื้อได้ · ผลต่อภูมิคุ้มกันที่มีรายงานอยู่ฝั่ง innate และการลดการอักเสบ ไม่ใช่การกระตุ้น adaptive immunity · ไฟล์เฉลย E ตรงกับรุ่นพี่ที่ตอบ E และจดแก้ adaptive เป็น innate พร้อมเหตุผล <b>\"They do not act by stimulating adaptive immunity\"</b>",
+  "wrong": {
+   "A": "ข้อความถูก: lactobacilli <b>หมักน้ำตาลจาก glycogen ได้ lactic acid</b> ซึ่งนอกจากลด pH แล้ว รูปที่ยังไม่แตกตัวซึมผ่านเยื่อหุ้มเซลล์แบคทีเรียและไวรัสได้ จึง<b>ยับยั้งเชื้อได้แรงกว่ากรดชนิดอื่นที่ pH เท่ากัน</b>",
+   "B": "ข้อความถูก: <b>ความเป็นกรดคือผลลัพธ์ของการสร้าง lactic acid</b> · ที่ pH 3.8–4.5 เชื้ออย่าง Gardnerella, anaerobes และ Trichomonas โตไม่ดี จึงใช้ <b>pH &gt;4.5 เป็นสัญญาณว่าเสียสมดุล</b>เชื้อประจำถิ่น",
+   "C": "ข้อความถูก: สายพันธุ์ที่สร้าง H2O2 เช่น <i>L. crispatus</i> <b>พบมากในหญิงที่ไม่เป็น BV</b> และการหายไปของกลุ่มนี้เป็นลักษณะหลักของ BV · H2O2 <b>เป็นพิษต่อ anaerobes ที่ไม่มี catalase</b>",
+   "D": "ข้อความถูก: lactobacilli เกาะกันเป็นฟิล์มบาง ๆ <b>คลุมเยื่อบุและแย่งตำแหน่งยึดเกาะ</b> เชื้อก่อโรคจึงเกาะไม่ได้ · อย่าสับสนกับ <b>biofilm ของ Gardnerella</b> ซึ่งเป็นตัวก่อโรคและทำให้ BV กลับเป็นซ้ำ"
+  },
+  "trap": "เห็นคำว่า <b>biofilm</b> แล้วคิดว่าเป็นเรื่องของเชื้อก่อโรคเสมอ จึงเลือก D — biofilm ของ lactobacilli คือเกราะ ส่วนของ Gardnerella คือปัญหา · จุดตัดสินคือ <b>adaptive</b> ซึ่งหมายถึงภูมิคุ้มกันที่จำเพาะและมีความจำ ไม่ใช่งานของเชื้อประจำถิ่น",
+  "summary": [
+   "กลไกของ lactobacilli: <b>lactic acid → pH ต่ำ · H2O2 · bacteriocin</b> · biofilm/แย่งที่เกาะ · แย่งอาหาร",
+   "ลำดับ: <b>estrogen → เยื่อบุหนา มี glycogen → lactobacilli โต → กรด</b> · ขาด estrogen จึง pH สูงและติดเชื้อง่าย",
+   "ชนิดเด่น: <i>L. crispatus, L. gasseri, L. jensenii, L. iners</i> · <b>iners ปกป้องได้อ่อนกว่า</b>และเปลี่ยนไปเป็น BV ง่าย",
+   "สิ่งที่ทำให้ lactobacilli ลด: <b>ยาปฏิชีวนะ, สวนล้างช่องคลอด</b>, เลือดประจำเดือนและน้ำอสุจิ (เป็นด่าง), หมดประจำเดือน",
+   "เมื่อ lactobacilli หาย: <b>เสี่ยง BV, การติดเชื้อ HIV และ STI อื่น</b>, คลอดก่อนกำหนด และติดเชื้อหลังผ่าตัด",
+   "Innate = <b>ด่านแรก ไม่จำเพาะ</b> (เยื่อบุ, มูก, neutrophil, defensin) · adaptive = จำเพาะ มีความจำ (T cell, B cell, antibody)",
+   "CDC 2021 <b>ไม่แนะนำ lactobacillus/probiotic</b> แทนหรือเสริมยารักษา BV เพราะหลักฐานไม่พอ"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ E <b>ความมั่นใจสูง</b> — ตรงทั้งเฉลยในไฟล์และคีย์รุ่นพี่ (E) · ไฟล์เตือนว่า lactobacilli มีปฏิสัมพันธ์กับภูมิคุ้มกันอยู่บ้าง แต่<b>ไม่ใช่กลไกหลัก</b> และอีก 4 ช้อยเป็นกลไกที่ยอมรับแล้วทั้งหมด",
+  "mnemonic": "<b>Lacto = 'กรด–เปอร์ออกไซด์–ฟิล์ม' ไม่ใช่ 'ภูมิจำเพาะ'</b>",
+  "guide": "Berek & Novak's Gynecology 17th ed. (2025) — Genitourinary infections (normal vagina); Williams Gynecology 4th ed. (2020) — Gynecologic infection; CDC STI Treatment Guidelines 2021 — Bacterial Vaginosis",
+  "variants": [
+   "หญิง 25 ปี ไม่มีอาการ ย้อม Gram เห็นแท่งยาวติดสีม่วงจำนวนมาก pH 4.0 → <b>เชื้อประจำถิ่นปกติ ไม่ต้องรักษา</b>",
+   "หญิง 60 ปี pH ช่องคลอด 6.0 ไม่ได้ใช้ฮอร์โมน → <b>glycogen ลดเพราะขาด estrogen</b> lactobacilli จึงน้อย",
+   "เด็กหญิง 5 ปี ช่องคลอดอักเสบจากเชื้อผิวหนังและทางเดินอาหาร → <b>เยื่อบุบาง ไม่มีกรดปกป้อง</b>ก่อนวัยเจริญพันธุ์",
+   "หญิงขอกิน probiotic แทน metronidazole รักษา BV → ไม่แนะนำ <b>ให้ยาปฏิชีวนะตามมาตรฐาน</b>"
+  ]
+ },
+ "SI130|Ro405–406|3": {
+  "interp": "หญิง<b>คันช่องคลอด</b>หลังมีเพศสัมพันธ์ไม่ป้องกันระหว่างเที่ยว ถามโรคที่น่าจะเป็นที่สุด → ใช้ 2 เบาะแสพร้อมกันคือ ต้องเป็น <b>STI</b> และต้องมีอาการเด่นเป็น<b>คัน</b>",
+  "why": "<i>Trichomonas vaginalis</i> เป็น protozoa มี flagella ติดต่อทางเพศสัมพันธ์ เกาะและทำลายเยื่อบุ squamous ของช่องคลอด → อักเสบจริง คัน แสบ ตกขาวเหลืองเขียวเป็นฟอง ระยะฟักตัวราว 5–28 วัน · ไล่ตามเบาะแส: STI ที่ทำให้<b>คันในช่องคลอด</b>คือ trichomoniasis ส่วน gonorrhea อยู่ที่ปากมดลูกและเริมมาเป็นแผลเจ็บ · candidiasis คันมากแต่ไม่จัดเป็น STI และ BV มีกลิ่นมากกว่าคัน · ยืนยันด้วย NAAT เพราะ wet mount ไวเพียง 44–68% · ไฟล์เฉลย E ตรงกับรุ่นพี่ที่ตอบ trichomoniasis พร้อมหมายเหตุ <b>\"the emphasis on unprotected sex with a new partner points to an STI\"</b>",
+  "wrong": {
+   "A": "Candida เป็นสาเหตุของอาการคันที่พบบ่อยที่สุดในชีวิตจริง แต่เป็น<b>เชื้อประจำถิ่นที่โตเกิน ไม่ต้องอาศัยคู่นอน</b> · จะถูกถ้าเป็นหญิง 27 ปี หลังเที่ยวและกินยาปฏิชีวนะ คันมาก ตกขาวเป็นก้อน <b>pH 4.0 KOH พบ pseudohyphae</b>",
+   "B": "เริมเป็น STI และแสบคันก่อนตุ่มขึ้นได้ แต่อาการเด่นคือ<b>กลุ่มตุ่มน้ำแตกเป็นแผลตื้นที่เจ็บมาก</b> · จะถูกถ้าเป็นหญิง 24 ปี หลังมีคู่นอนใหม่ 5 วัน มี<b>แผลตื้นหลายจุดที่ labia</b> ปัสสาวะแสบ ไข้ ต่อมน้ำเหลืองขาหนีบโต",
+   "C": "Gonorrhea เป็น STI แต่เกิดที่ endocervix <b>หญิงส่วนใหญ่ไม่มีอาการ</b> หรือมีหนองกับปัสสาวะแสบมากกว่าคัน · จะถูกถ้าเป็นหญิง 23 ปี หลังมีคู่นอนใหม่ 1 สัปดาห์ มี<b>หนองจากปากมดลูก</b> ย้อมพบ gram-negative intracellular diplococci",
+   "D": "BV สัมพันธ์กับเพศสัมพันธ์แต่ไม่ถือเป็น STI แบบดั้งเดิม และ<b>เยื่อบุไม่อักเสบจึงไม่ค่อยคัน</b> · จะถูกถ้าเป็นหญิง 30 ปี ตกขาวเทาบางกลิ่นคาวปลาหลังมีเพศสัมพันธ์ ไม่คัน พบ <b>clue cells และ pH 5.0</b>"
+  },
+  "trap": "เห็น \"คัน\" แล้วตอบ <b>candidiasis</b> ทันที — ในข้อสอบ ประวัติ unprotected sex กับคนใหม่คือคำใบ้ว่าต้องการ STI · เวชปฏิบัติจริงแยกสองโรคด้วยอาการไม่ได้ ต้องวัด pH และดูกล้อง: Candida pH ≤4.5 · Trichomonas pH &gt;4.5",
+  "summary": [
+   "STI + คัน + ตกขาวเหลืองเขียวเป็นฟอง → <b>trichomoniasis</b>",
+   "หญิงติดเชื้อจำนวนมากไม่มีอาการหรือมีน้อย · <b>strawberry cervix เห็นด้วยตาเปล่าเพียงราว 2%</b>",
+   "ตรวจ: <b>NAAT ไวสุด (&gt;95%)</b> · wet mount เห็นตัวกระตุกแต่พลาดได้มาก · pH มัก &gt;4.5 · whiff test บวกได้",
+   "รักษาหญิง: <b>metronidazole 500 mg วันละ 2 ครั้ง 7 วัน</b> (ดีกว่า 2 g ครั้งเดียว) · ชาย: metronidazole 2 g ครั้งเดียว · tinidazole 2 g เป็นทางเลือก",
+   "ต้องรักษา<b>คู่นอน</b>พร้อมกันและงดเพศสัมพันธ์จนครบยาและหายทั้งคู่ · ใช้ metronidazole gel แทนไม่ได้เพราะไม่ถึง urethra และต่อมรอบข้าง",
+   "<b>ตรวจซ้ำที่ 3 เดือน</b>หลังรักษา เพราะติดซ้ำบ่อย",
+   "พบหนึ่ง STI ให้ตรวจ <b>HIV, syphilis, gonorrhea</b> และ Chlamydia ด้วย"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ E <b>ความมั่นใจปานกลาง</b> — ตรงเฉลยในไฟล์และคีย์รุ่นพี่ (STI ที่มีอาการคัน) · ที่ไม่ให้สูงเพราะข้อมูลมีแค่อาการคันกับประวัติเพศสัมพันธ์ <b>ไม่มี pH หรือ wet smear</b> และ candidiasis พบบ่อยกว่ามากในหญิงที่มาด้วยอาการคัน",
+  "mnemonic": "<b>'Trich = Trip + คัน + ฟอง → รักษาทั้งคู่'</b>",
+  "guide": "CDC STI Treatment Guidelines 2021 — Trichomoniasis; Berek & Novak's Gynecology 17th ed. (2025) — Genitourinary infections",
+  "variants": [
+   "หญิง 29 ปี เป็น trichomoniasis รักษาครบ 7 วันแต่กลับมาเป็นใน 1 เดือน สามียังไม่ได้ยา → <b>ติดซ้ำจากคู่นอน</b> รักษาทั้งคู่ใหม่",
+   "หญิงตั้งครรภ์ 16 สัปดาห์มีอาการจาก trichomoniasis → ให้ <b>metronidazole 500 mg bid 7 วัน</b>ได้",
+   "หญิงสงสัย trichomoniasis แต่ wet mount ไม่พบเชื้อ → <b>ส่ง NAAT</b> อย่าเพิ่งตัดโรคทิ้ง",
+   "ชายคู่นอนไม่มีอาการเลย → ยังต้องได้ <b>metronidazole 2 g ครั้งเดียว</b>"
+  ]
+ },
+ "SI130|Ro405–406|11": {
+  "interp": "ตกขาวเทาบางเนื้อเดียว กลิ่นคาวปลา และพบ <b>clue cells</b> → ครบ 3 ข้อของ Amsel criteria จึงเป็น bacterial vaginosis (BV) · ถามเชื้อที่สัมพันธ์กับภาวะนี้มากที่สุด",
+  "why": "BV คือการเสียสมดุลเชื้อ: lactobacilli ที่สร้าง H2O2 หายไป แล้ว <b>Gardnerella vaginalis</b> กับ anaerobes (<i>Prevotella, Mobiluncus, Fannyhessea vaginae</i>) เพิ่มขึ้นมาก · Gardnerella เริ่มเกาะเยื่อบุเป็น <b>biofilm</b> ให้เชื้ออื่นมาเกาะต่อ → squamous cell ที่แบคทีเรียเกาะแน่นจนขอบเลือนคือ <b>clue cell</b> · anaerobes สร้าง amine ที่ระเหยเมื่อเจอด่าง จึงได้กลิ่นคาวปลา · เชื้อไม่รุกเข้าเนื้อเยื่อ จึงมี WBC น้อยและเยื่อบุไม่แดง · ไฟล์เฉลย E ตรงกับรุ่นพี่ที่ตอบ Gardnerella พร้อมเหตุผล <b>\"BV is polymicrobial, characterized by Gardnerella vaginalis and anaerobes with loss of H2O2-producing lactobacilli\"</b>",
+  "wrong": {
+   "A": "Gonococcus เป็น gram-negative diplococci ในเซลล์ neutrophil <b>ติดที่ endocervix ไม่เกาะ squamous cell</b> จึงไม่ทำให้เกิด clue cell · จะถูกถ้าเป็นหญิง 22 ปี มี<b>หนองข้นจากปากมดลูก</b> แตะแล้วเลือดออกง่าย WBC เต็มกล้อง",
+   "B": "<i>L. crispatus</i> คือ<b>เชื้อดีที่ลดลงใน BV</b> ไม่ใช่ตัวที่เพิ่ม · จะถูกถ้าเป็นหญิง 25 ปี ตกขาวขาวใสไม่มีกลิ่น pH 4.0 wet smear เห็น<b>แท่งยาวจำนวนมากและ squamous cell ขอบคม</b>",
+   "C": "Trichomonas มีกลิ่นและ pH สูงคล้าย BV ได้ แต่ wet smear เห็น<b>ตัวเชื้อหางแส้เคลื่อนแบบกระตุกและ WBC มาก</b> · จะถูกถ้าเป็นหญิง 28 ปี คัน <b>ตกขาวเหลืองเขียวเป็นฟอง</b> ปากมดลูกมีจุดเลือดออกคล้ายสตรอว์เบอร์รี",
+   "D": "Candida ให้ตกขาวข้นเป็นก้อน คัน <b>ไม่มีกลิ่น และ pH ≤4.5</b> · KOH เห็น budding yeast กับ pseudohyphae · จะถูกถ้าเป็นหญิง 26 ปี หลังกินยาปฏิชีวนะ คันมาก ปากช่องคลอดแดง <b>ตกขาวเหมือนนมบูด</b>"
+  },
+  "trap": "จำว่า BV เป็น <b>polymicrobial</b> แล้วลังเลที่จะเลือกเชื้อตัวเดียว — คำถามใช้คำว่า <b>most associated</b> จึงตอบ Gardnerella ได้ · อีกจุดคือเห็นชื่อ Lactobacillus แล้วเลือกเพราะพบในช่องคลอดบ่อย ทั้งที่ BV คือภาวะที่เชื้อนี้หายไป",
+  "summary": [
+   "<b>Amsel ≥3 ใน 4</b>: ตกขาวเทาขาวบางเนื้อเดียว · pH &gt;4.5 · whiff test บวก (10% KOH) · clue cells &gt;20% ของ epithelial cell",
+   "Nugent score (Gram stain): 0–3 ปกติ · 4–6 ก้ำกึ่ง · <b>7–10 = BV</b> · เป็นมาตรฐานอ้างอิงทางห้องปฏิบัติการ",
+   "เชื้อใน BV: <i><b>Gardnerella, Prevotella, Mobiluncus</b>, Fannyhessea (Atopobium) vaginae</i> และ <b>BVAB</b>",
+   "การเพาะ <i>G. vaginalis</i> ไม่ช่วยวินิจฉัย เพราะ<b>พบในหญิงปกติได้มาก</b>",
+   "Clue cell = squamous cell ที่มี <b>coccobacilli เกาะจนขอบเลือน</b>และดูเป็นเม็ดทราย",
+   "BV เพิ่มความ<b>เสี่ยงติดและแพร่ HIV/STI</b>, PID หลังหัตถการ, คลอดก่อนกำหนด และ cuff cellulitis หลังตัดมดลูก",
+   "Biofilm ของ Gardnerella ทนยา อธิบายว่าทำไม<b>กลับเป็นซ้ำใน 12 เดือนได้เกินครึ่ง</b>"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ E <b>ความมั่นใจสูง</b> — ตรงทั้งเฉลยในไฟล์และคีย์รุ่นพี่ (Gardnerella vaginalis) · CDC 2021 อธิบาย BV เป็นการเสียสมดุลเชื้อหลายชนิด Gardnerella จึงเป็น<b>เชื้อที่สัมพันธ์ที่สุด ไม่ใช่สาเหตุเดียว</b>",
+  "mnemonic": "<b>'Clue = Gardnerella เกาะเซลล์ · กลิ่นปลา = amine'</b>",
+  "guide": "CDC STI Treatment Guidelines 2021 — Bacterial Vaginosis; Berek & Novak's Gynecology 17th ed. (2025) — Genitourinary infections",
+  "variants": [
+   "หญิง 33 ปี ตกขาวเทาบาง pH 5.0 whiff test บวก แต่ไม่มีกล้องดู clue cells → <b>ครบ Amsel 3 ข้อ วินิจฉัย BV ได้</b>",
+   "ผลเพาะเชื้อช่องคลอดพบ <i>G. vaginalis</i> ในหญิงไม่มีอาการ pH 4.0 → <b>ไม่ใช่ BV ไม่ต้องรักษา</b>",
+   "Gram stain ช่องคลอดได้ Nugent score 8 <b>→ BV</b>",
+   "Pap smear รายงาน \"shift in flora suggestive of BV\" ในหญิงไม่มีอาการ → <b>ซักอาการและตรวจ Amsel ก่อน</b> ไม่ให้ยาจาก Pap อย่างเดียว"
+  ]
+ },
+ "SI130|Ro407–408|14": {
+  "interp": "ให้ผลตรวจตกขาวมาเป็นชุด: <b>สีเทา ฟอง 1+ WBC 0–1+ ไม่มี parabasal cell pH 4.5–5.5</b> ถามว่าเป็นภาวะใด → อ่านทีละตัวคือ pH แล้ว WBC แล้วชนิดเซลล์",
+  "why": "อ่านเป็นขั้น: <b>pH 4.5–5.5</b> สูงกว่าปกติ (3.8–4.5) → เหลือ BV, trichomoniasis, atrophic vaginitis · <b>WBC 0–1+</b> คือไม่มีการอักเสบ → ตัด trichomoniasis และ atrophic vaginitis ที่ WBC มักมาก · <b>ไม่มี parabasal cell</b> ย้ำว่า estrogen พอ · เหลือ <b>BV</b> ซึ่งเป็นการเสียสมดุลเชื้อโดยไม่รุกเยื่อบุ จึงเรียก vagin<b>osis</b> ไม่ใช่ vagin<b>itis</b> เข้ากับตกขาวสีเทา · ฟองเพียง 1+ พบใน BV ได้ เพราะ anaerobes สร้างก๊าซ จึงใช้เดี่ยว ๆ ชี้ Trichomonas ไม่ได้ · ไฟล์เฉลย B พร้อมเหตุผล <b>\"Gray homogeneous discharge with raised pH and few WBCs (non-inflammatory) is BV\"</b> (ไม่มีบันทึกคำตอบรุ่นพี่)",
+  "wrong": {
+   "A": "VVC เป็นการติดเชื้อราที่<b>เกิดใน pH ปกติ ตกขาวข้นขาวเป็นก้อน</b> ไม่เทาและไม่เป็นฟอง · จะถูกถ้าผลเป็นตกขาวขาวข้น pH 4.0 WBC 1+ และ <b>KOH พบ budding yeast กับ pseudohyphae</b> ในหญิง 25 ปีที่คันมาก",
+   "C": "ตกขาวปกติมี <b>pH ≤4.5 สีขาวหรือใส ไม่มีฟอง</b> และมี lactobacilli มาก · จะถูกถ้าผลเป็นตกขาวใสถึงขาว pH 4.0 WBC 0–1+ เห็น <b>squamous cell ขอบชัดกับแท่งยาว</b>ในหญิง 24 ปีที่ไม่มีอาการ",
+   "D": "Trichomoniasis มีฟองเด่นและ pH สูงจึงใกล้ที่สุด แต่<b>เป็นการอักเสบจริง WBC ต้องมาก</b> · จะถูกถ้าผลเป็นตกขาวเหลืองเขียว <b>ฟอง 3+ WBC 3–4+ pH 6.0</b> เห็นตัวเคลื่อนไหวแบบกระตุกในหญิง 30 ปีที่คัน",
+   "E": "Atrophic vaginitis ก็มี pH สูง แต่เยื่อบุบางจนเซลล์ชั้นล่างหลุดออกมา จึง<b>ต้องเห็น parabasal cell มากกับ WBC</b> · จะถูกถ้าผลเป็น pH 6.5 <b>parabasal cell 3+ WBC 2+</b> ในหญิง 62 ปีที่ช่องคลอดแห้งและเจ็บเวลาร่วมเพศ"
+  },
+  "trap": "เห็นคำว่า <b>froth</b> แล้วตอบ trichomoniasis — ฟอง 1+ ไม่จำเพาะ ให้ถ่วงด้วย <b>WBC</b>: Trichomonas ทำให้อักเสบ WBC มาก · BV แทบไม่มี WBC · ถ้าพบ BV แต่ WBC มาก ให้หา trichomoniasis หรือ cervicitis ที่เป็นร่วมกัน",
+  "summary": [
+   "อ่าน wet smear 3 คำถาม: <b>pH เกิน 4.5 ไหม → WBC มากไหม</b> → เห็นเซลล์/เชื้ออะไร",
+   "BV: เทา/ขาวบาง · pH &gt;4.5 · <b>WBC น้อย · clue cells</b> · lactobacilli หาย · whiff บวก",
+   "Trichomoniasis: เหลืองเขียวเป็นฟอง · pH มัก &gt;5 · <b>WBC มาก · motile trichomonads</b> · whiff บวกได้",
+   "VVC: ขาวข้นเป็นก้อน · <b>pH ≤4.5</b> · WBC น้อยถึงปานกลาง · hyphae/pseudohyphae · whiff ลบ",
+   "Atrophic: เหลืองบาง · pH &gt;5 · <b>parabasal cell เด่น</b> · WBC เพิ่ม · lactobacilli น้อย",
+   "ปกติ: pH 3.8–4.5 · <b>squamous cell ขอบคม · lactobacilli เด่น</b> · WBC ไม่เกินจำนวน epithelial cell",
+   "pH อ่านผิดได้เมื่อ<b>ปนเลือด น้ำอสุจิ มูกปากมดลูก หรือน้ำคร่ำ</b> — ป้ายจากผนังช่องคลอดด้านข้าง"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ B <b>ความมั่นใจปานกลางถึงสูง</b> — <b>สีเทา pH สูง และ WBC น้อยเข้ากับ BV</b> ที่สุดในช้อย · ที่ไม่เต็มเพราะผลไม่ได้รายงาน clue cells, whiff test หรือ trichomonads และมีฟอง 1+ ในเวชปฏิบัติจึงควรดูให้ครบ Amsel",
+  "mnemonic": "<b>'pH สูง + WBC น้อย = BV · pH สูง + WBC มาก = TV หรือ atrophic'</b>",
+  "guide": "CDC STI Treatment Guidelines 2021 — Diseases Characterized by Vulvovaginal Itching, Burning, Irritation, Odor, or Discharge; Berek & Novak's Gynecology 17th ed. (2025) — Genitourinary infections",
+  "variants": [
+   "หญิง 29 ปี clue cells มาก แต่ WBC 3+ และปากมดลูกแตะแล้วเลือดออก → <b>BV ร่วมกับ cervicitis</b> ส่ง NAAT หา GC/CT/TV",
+   "วัด pH ช่องคลอดได้ 7 ในวันที่มีประจำเดือน → <b>แปลผลไม่ได้เพราะเลือดเป็นด่าง</b> ตรวจซ้ำหลังหมดเลือด",
+   "ตกขาวเทา pH 5.0 หยด KOH แล้วได้กลิ่นคาว → <b>whiff test บวก สนับสนุน BV</b>",
+   "หญิงคัน pH 4.0 ไม่มีกลิ่น wet smear ปกติ → <b>เพาะเชื้อราก่อน</b>สรุปว่าไม่ใช่ VVC"
+  ]
+ },
+ "SI130|Ro409–410|4": {
+  "interp": "<b>Cervicitis</b> ในที่ทรัพยากรจำกัด ตรวจแยกเชื้อไม่ได้ จึงรักษาตามกลุ่มอาการ (syndromic) → ต้องเลือกสูตรที่คลุมทั้ง <b>gonorrhea และ Chlamydia</b> ในครั้งเดียว",
+  "why": "เชื้อหลักของ mucopurulent cervicitis คือ <i>C. trachomatis</i> และ <i>N. gonorrhoeae</i> ซึ่งติดร่วมกันบ่อยและแยกด้วยอาการไม่ได้ เมื่อไม่มี NAAT จึงต้องรักษาสองเชื้อพร้อมกัน · <b>ceftriaxone 500 mg IM ครั้งเดียว</b> (1 g ถ้าน้ำหนัก ≥150 kg) ฆ่า gonococcus ที่ดื้อ penicillin และ quinolone แล้ว แต่ใช้กับ Chlamydia ไม่ได้ผล · <b>doxycycline 100 mg วันละ 2 ครั้ง 7 วัน</b> เข้าเซลล์จึงกำจัด Chlamydia · CDC 2021 เลือก doxycycline แทน azithromycin เพราะได้ผลดีกว่าโดยเฉพาะที่ทวารหนัก · คีย์รุ่นพี่ตอบ ceftriaxone + azithromycin จากช้อยที่จำได้ แต่จดว่ารอดูช้อยอื่น <b>\"เผื่อมี cef3 + doxy\"</b> ซึ่งตรงกับไฟล์เฉลย E",
+  "wrong": {
+   "A": "สองยานี้คลุม Chlamydia ซ้ำกัน แต่<b>ไม่มีตัวใดฆ่า gonococcus ได้น่าเชื่อถือ</b>เพราะดื้อสูง · ไม่มีสถานการณ์ใดที่เป็นสูตรดีที่สุดของ cervicitis เพราะถ้าเป็น Chlamydia อย่างเดียว <b>doxycycline ตัวเดียวก็พอ</b>",
+   "B": "Erythromycin มีฤทธิ์ต่อ Chlamydia อยู่บ้าง แต่<b>ไม่คลุม gonorrhea</b> ต้องกินวันละ 4 ครั้งและคลื่นไส้มาก · ไม่มีสถานการณ์ใดที่ดีที่สุดสำหรับ cervicitis เพราะหญิงตั้งครรภ์ที่ใช้ doxycycline ไม่ได้<b>ก็ใช้ azithromycin แทน</b>",
+   "C": "Metronidazole ฆ่า Trichomonas และ anaerobes แต่<b>ไม่มีผลต่อ gonococcus หรือ Chlamydia</b> · จะถูกถ้าเป็นหญิง 30 ปี ปากมดลูกอักเสบมีจุดเลือดออก NAAT ของ gonorrhea และ Chlamydia ลบ แต่ <b>wet smear พบ trichomonads</b>",
+   "D": "Ampicillin เคยรักษา gonorrhea ได้ แต่ปัจจุบันเชื้อ<b>สร้าง penicillinase เป็นส่วนใหญ่</b> และยา<b>ไม่กำจัด Chlamydia ในเซลล์</b> · ไม่มีสถานการณ์ใดที่เป็นสูตรดีที่สุด เพราะไม่คลุมเชื้อหลักของ cervicitis ทั้งสองตัว"
+  },
+  "trap": "เลือกสูตรที่มียา 2 ตัวโดยไม่ดูว่าคลุมเชื้ออะไร เช่น erythromycin + doxycycline ซึ่งคลุม Chlamydia ซ้ำกัน — เช็กทีละเชื้อ: \"ตัวไหนฆ่า <b>GC</b>\" (ceftriaxone) และ \"ตัวไหนฆ่า <b>CT</b>\" (doxycycline หรือ azithromycin)",
+  "summary": [
+   "Cervicitis ตรวจไม่ได้หรือเสี่ยงสูง → <b>ceftriaxone 500 mg IM</b> ครั้งเดียว + <b>doxycycline 100 mg bid 7 วัน</b>",
+   "เกณฑ์วินิจฉัย: <b>หนอง/mucopus ที่ endocervix หรือเลือดออกง่ายเมื่อแตะ</b>ด้วย swab · WBC ใน vaginal fluid มากช่วยสนับสนุน",
+   "มี NAAT และติดตามได้: <b>ให้ doxycycline ก่อน</b> เพิ่ม ceftriaxone เมื่อเสี่ยง gonorrhea สูงหรือความชุกในพื้นที่สูง · เสี่ยงต่ำรอผลได้",
+   "ตั้งครรภ์: <b>ceftriaxone + azithromycin 1 g</b> ครั้งเดียว แทน doxycycline",
+   "สาเหตุอื่น: <i><b>T. vaginalis</b></i>, <b>HSV-2</b>, <i><b>Mycoplasma genitalium</b></i> และ BV ที่พบร่วม",
+   "ก่อนจบต้องตรวจว่าไม่มี CMT หรือ adnexal tenderness — <b>ถ้ามีคือ PID ต้องให้ 14 วันและเพิ่ม metronidazole</b>",
+   "<b>รักษาคู่นอนใน 60 วัน</b> · งดเพศสัมพันธ์ 7 วัน · ตรวจ HIV และ syphilis · ตรวจซ้ำ 3 เดือน"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ E <b>ความมั่นใจสูง</b> — ตรงกับการรักษาแบบครอบคลุมใน CDC 2021 · คีย์รุ่นพี่ ceftriaxone + azithromycin เป็น<b>สูตรของ CDC 2015 ที่ปรับแล้ว</b> ยังใช้ในหญิงตั้งครรภ์หรือกิน doxycycline ไม่ได้ · ขนาด ceftriaxone ต่างกันตามแนวทางแต่ละประเทศ",
+  "mnemonic": "<b>'Cef ฆ่า GC — Doxy ฆ่า CT' = Cervicitis ต้องคู่</b>",
+  "guide": "CDC STI Treatment Guidelines 2021 — Cervicitis; Gonococcal Infections; Chlamydial Infections; Berek & Novak's Gynecology 17th ed. (2025) — Genitourinary infections",
+  "variants": [
+   "หญิงตั้งครรภ์ 12 สัปดาห์ มีหนองที่ปากมดลูก ตรวจ NAAT ไม่ได้ → <b>ceftriaxone 500 mg IM + azithromycin 1 g</b>",
+   "หญิง 35 ปี NAAT พบ Chlamydia อย่างเดียว → <b>doxycycline 100 mg bid 7 วัน</b> ไม่ต้องเพิ่ม ceftriaxone",
+   "หญิงหนัก 155 kg เป็น gonorrhea → <b>ceftriaxone 1 g IM</b>",
+   "รักษาครบแล้วปากมดลูกยังอักเสบ GC/CT ลบ คู่นอนรักษาแล้ว → ตรวจ <i><b>M. genitalium</b></i> และ <b>Trichomonas</b>"
+  ]
+ },
+ "SI130|Ro411–412|13": {
+  "interp": "หญิง 30 ปี <b>สวนล้างช่องคลอดบ่อย</b> ตกขาวขาวมีกลิ่นเหม็น แต่เยื่อบุและปากมดลูก<b>ปกติ</b> → มีกลิ่นโดยไม่อักเสบ ถามการวินิจฉัย ต้องโยงปัจจัยเสี่ยงกับการเสียสมดุลเชื้อประจำถิ่น",
+  "why": "การสวนล้าง (douching) ชะ <b>lactobacilli</b> และกรดออก ทำให้ pH สูงขึ้นและ anaerobes โตแทน จึงเป็นปัจจัยเสี่ยงที่รู้จักดีของ <b>bacterial vaginosis (BV)</b> · anaerobes สร้าง amine เช่น trimethylamine และ putrescine → <b>กลิ่นเหม็นคาว</b> · เชื้อเกาะแค่ผิวเซลล์ ไม่รุกเยื่อบุ → mucosa และ cervix ดูปกติ ไม่แดง ไม่มีหนอง ซึ่งต่างจาก trichomoniasis, candidiasis และ cervicitis ที่ต้องเห็นการอักเสบ · ขั้นต่อไปคือยืนยันด้วย pH, whiff test และ wet smear แล้วรักษาพร้อมแนะนำให้เลิกสวนล้าง · ไฟล์เฉลย E ตรงกับรุ่นพี่ที่ตอบ BV พร้อมเหตุผล <b>\"Douching disrupts lactobacilli (dysbiosis) and is a classic risk factor for BV\"</b>",
+  "wrong": {
+   "A": "Cervicitis ต้องเห็นหนองที่ endocervix หรือเลือดออกง่ายเมื่อแตะ แต่<b>ที่นี่ปากมดลูกปกติ</b> · จะถูกถ้าเป็นหญิง 30 ปี มีคู่นอนใหม่ เลือดออกหลังมีเพศสัมพันธ์ เปิด speculum พบ <b>mucopus ไหลจาก os</b> และปากมดลูกแดง",
+   "B": "Trichomoniasis มีกลิ่นได้ แต่<b>เยื่อบุอักเสบแดง คัน และตกขาวเหลืองเขียวเป็นฟอง</b> · จะถูกถ้าเป็นหญิง 30 ปี คันมา 1 สัปดาห์ ผนังช่องคลอดแดง ปากมดลูกมีจุดเลือดออก และ wet smear เห็น<b>เชื้อเคลื่อนไหวแบบกระตุก</b>",
+   "C": "ตกขาวปกติเป็นสีขาวหรือใสและเยื่อบุปกติเหมือนกัน แต่ต้อง<b>ไม่มีกลิ่นเหม็น</b> · จะถูกถ้าเป็นหญิง 30 ปี ตกขาวใสยืดเพิ่มขึ้นกลางรอบเดือน ไม่มีกลิ่น ไม่คัน pH 4.0",
+   "D": "Candidiasis ตกขาวขาวเหมือนกัน แต่<b>เป็นก้อนเกาะผนัง คันมาก แดง และแทบไม่มีกลิ่น</b> · จะถูกถ้าเป็นหญิง 30 ปี เบาหวานคุมไม่ดี คันและแสบ ปากช่องคลอดบวมแดงมีรอยเกา <b>ตกขาวเป็นก้อนเหมือนนมบูด</b>"
+  },
+  "trap": "เห็นคำว่า <b>whitish</b> แล้วตอบ candidiasis หรือเห็น normal mucosa แล้วตอบ normal discharge — ให้ใช้<b>กลิ่น</b>ตัดสิน: ขาว + คัน = Candida · ขาว + เหม็น + ไม่อักเสบ = BV · ขาว + ไม่มีกลิ่น ไม่คัน = ปกติ",
+  "summary": [
+   "<b>Douching + กลิ่นเหม็น + เยื่อบุและปากมดลูกปกติ</b> → BV",
+   "ปัจจัยเสี่ยง BV: <b>สวนล้าง, คู่นอนใหม่หรือหลายคน</b>, ไม่ใช้ถุงยาง, คู่นอนหญิงที่เป็น BV, ขาด lactobacilli",
+   "Douching ยังสัมพันธ์กับ <b>PID และ ectopic pregnancy</b> เพราะพาเชื้อขึ้นและบดบังอาการ จึงแนะนำให้เลิกทุกราย",
+   "ดูแลที่ถูก: <b>ล้างเฉพาะภายนอก</b>ด้วยน้ำหรือสบู่อ่อน ช่องคลอดทำความสะอาดตัวเองได้",
+   "หญิงที่เป็น BV ราวครึ่งหนึ่งหรือมากกว่าไม่มีอาการ · <b>รักษาเฉพาะที่มีอาการ</b>",
+   "ตำแหน่งบอกโรค: ผนังช่องคลอดแดง = vaginitis · หนองจาก os = cervicitis · <b>ไม่แดงเลย + เหม็น = BV</b>",
+   "กลิ่นเหม็นเน่าร่วมกับเลือดปนให้มองหา<b>สิ่งแปลกปลอมค้าง (tampon) หรือมะเร็งปากมดลูก</b>ก่อน"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ E <b>ความมั่นใจสูง</b> — ตรงทั้งเฉลยในไฟล์และคีย์รุ่นพี่ (BV) · <b>ประวัติสวนล้าง กลิ่นเหม็น และการไม่มีการอักเสบ</b>ชี้ไปทางเดียวกัน แม้ไม่มีผล pH หรือ clue cells ให้ยืนยันครบ Amsel",
+  "mnemonic": "<b>'สวนล้าง ล้างแลคโต — เหม็นแต่ไม่แดง = BV'</b>",
+  "guide": "Berek & Novak's Gynecology 17th ed. (2025) — Genitourinary infections; CDC STI Treatment Guidelines 2021 — Bacterial Vaginosis",
+  "variants": [
+   "หญิง 19 ปี ลืม tampon ไว้ 10 วัน ตกขาวสีน้ำตาลเหม็นเน่ามาก → <b>เอาสิ่งแปลกปลอมออก</b> มักหายเอง",
+   "หญิง 52 ปี ตกขาวเหม็นปนเลือด ปากมดลูกมีก้อนแตกง่าย → <b>biopsy หามะเร็งปากมดลูก</b>",
+   "หญิงที่เลิกสวนล้างแล้ว ไม่มีอาการ แต่ Gram stain เข้าได้กับ BV → <b>ไม่ต้องรักษา</b>",
+   "หญิงขอน้ำยาสวนล้างเพื่อดับกลิ่นหลังหายจาก BV → <b>ไม่แนะนำ</b> เพราะทำให้กลับเป็นซ้ำง่ายขึ้น"
+  ]
+ },
+ "SI130|Ro407–408|11": {
+  "interp": "ไข้ 3 วัน ผื่น maculopapular ที่ลำตัว<b>รวมฝ่ามือฝ่าเท้า</b> ร่วมกับรอยโรคที่อวัยวะเพศ มีคู่นอน 3 คน → ผื่นฝ่ามือฝ่าเท้าในคนเสี่ยง STI ถามโรคและระยะ",
+  "why": "<i>Treponema pallidum</i> เข้าทางรอยถลอก เกิด <b>chancre</b> ไม่เจ็บ (primary) แล้วเชื้อกระจายทางเลือด 6 สัปดาห์ถึง 6 เดือนต่อมาเกิด <b>secondary syphilis</b>: ไข้ ต่อมน้ำเหลืองโต ผื่น maculopapular ไม่คันทั่วตัว<b>รวมฝ่ามือฝ่าเท้า</b>, mucous patch และ <b>condylomata lata</b> (ก้อนแบนชื้นที่อวัยวะเพศ เชื้อมากและติดต่อง่าย) · ยืนยันด้วย nontreponemal (VDRL/RPR) คู่กับ treponemal test ซึ่งระยะนี้แทบบวกทุกราย · รักษาด้วย <b>benzathine penicillin G 2.4 ล้านยูนิต IM ครั้งเดียว</b> · รุ่นพี่จดว่า <b>\"ข้อสอบเก่าที่มีตุ่มไม่เจ็บขึ้นตามตัว\"</b> คำตอบ syphilis stage 2 ตรงกับไฟล์เฉลย B",
+  "wrong": {
+   "A": "Acute retroviral syndrome มีไข้และผื่นได้ใน 2–4 สัปดาห์หลังติดเชื้อ จึงเป็นตัวลวงที่ใกล้สุด แต่<b>ผื่นมักอยู่ลำตัวและใบหน้า</b> · จะถูกถ้าเป็นหญิง 25 ปี ไข้ เจ็บคอ ต่อมน้ำเหลืองโต ผื่นที่ลำตัว <b>p24 antigen บวก RPR ลบ</b>",
+   "C": "Chancroid (<i>Haemophilus ducreyi</i>) เป็น<b>โรคเฉพาะที่ ไม่กระจายเป็นผื่นทั่วตัว</b> · จะถูกถ้าเป็นหญิง 28 ปี มี<b>แผลอวัยวะเพศลึกขอบนุ่ม เจ็บมาก</b> ก้นแผลสกปรก ต่อมน้ำเหลืองขาหนีบโตเจ็บเป็นหนอง",
+   "D": "HSV ครั้งแรกมีไข้และรอยโรคที่อวัยวะเพศได้ แต่<b>เป็นตุ่มน้ำเป็นกลุ่มที่แตกเป็นแผลเจ็บ ไม่มีผื่นฝ่ามือ</b> · จะถูกถ้าเป็นหญิง 22 ปี ไข้ แผลตื้นเจ็บหลายจุดที่ labia สองข้าง ปัสสาวะแสบ <b>PCR พบ HSV-2</b>",
+   "E": "Primary syphilis เป็นเชื้อเดียวกันแต่คนละระยะ คือ<b>แผลเดียวขอบแข็งไม่เจ็บ</b> เกิดราว 3 สัปดาห์หลังรับเชื้อ ยังไม่มีไข้หรือผื่น · จะถูกถ้าเป็นหญิง 26 ปี มีแผลสะอาดไม่เจ็บ 1 แผลที่ labia <b>ไม่มีผื่นตามตัว</b>"
+  },
+  "trap": "เห็น \"genital lesions\" แล้วตอบ <b>primary</b> syphilis — ถ้ามีผื่นทั่วตัวหรือไข้แล้วคือ secondary แม้ chancre จะยังไม่หายก็ตาม · อีกตัวคือ acute HIV: แยกด้วยฝ่ามือฝ่าเท้าและ serology แต่ต้องตรวจ HIV ควบคู่เสมอ",
+  "summary": [
+   "ผื่นฝ่ามือฝ่าเท้า + เสี่ยง STI → <b>secondary syphilis</b> จนกว่าจะพิสูจน์เป็นอย่างอื่น",
+   "Primary: <b>chancre 10–90 วัน (เฉลี่ย 21 วัน)</b> หายเองใน 3–6 สัปดาห์ · serology อาจยังลบ",
+   "Latent: ไม่มีอาการ serology บวก · <b>early = ติดเชื้อภายใน 1 ปี</b> · late หรือไม่ทราบเวลา = เกิน 1 ปี",
+   "Tertiary: gumma, aortitis · <b>neurosyphilis</b> และ ocular syphilis <b>เกิดได้ทุกระยะ</b>",
+   "Primary/secondary/early latent: <b>benzathine penicillin G 2.4 MU IM ครั้งเดียว</b> · late latent: สัปดาห์ละครั้ง 3 ครั้ง · neurosyphilis: penicillin G ทางหลอดเลือด 10–14 วัน",
+   "ติดตามด้วย RPR/VDRL ตัวเดิม ควร<b>ลด ≥4 เท่าใน 12 เดือน</b> · treponemal test มักบวกตลอดชีวิต",
+   "<b>คู่นอนใน 90 วันก่อนวินิจฉัยให้รักษาเลย</b>แม้ serology ลบ · ตรวจ HIV และ STI อื่นทุกราย"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ B <b>ความมั่นใจสูง</b> — ตรงเฉลยในไฟล์และบันทึกรุ่นพี่ (syphilis stage 2) · ไฟล์เตือนว่า acute retroviral syndrome มีไข้กับผื่นได้เช่นกัน จึงต้อง<b>ตรวจ HIV Ag/Ab พร้อม RPR</b> แต่ฝ่ามือฝ่าเท้าและรอยโรคที่อวัยวะเพศหนุน syphilis มากกว่า",
+  "mnemonic": "<b>1 = แผลเดียวไม่เจ็บ · 2 = ผื่น 2 มือ 2 เท้า · 3 = หัวใจ–gumma</b>",
+  "guide": "CDC STI Treatment Guidelines 2021 — Syphilis; Williams Gynecology 4th ed. (2020) — Gynecologic infection; Berek & Novak's Gynecology 17th ed. (2025) — Genitourinary infections",
+  "variants": [
+   "หลังฉีด benzathine penicillin 8 ชม. มีไข้ หนาวสั่น ปวดเมื่อย ผื่นเข้มขึ้น → <b>Jarisch–Herxheimer reaction</b> รักษาตามอาการ ไม่ใช่แพ้ยา",
+   "หญิงตั้งครรภ์เป็น syphilis และแพ้ penicillin → <b>desensitize แล้วให้ penicillin</b> เท่านั้น",
+   "ผื่นฝ่ามือชัดแต่ VDRL ลบ → สงสัย <b>prozone phenomenon</b> ขอเจือจางซีรัมตรวจซ้ำ",
+   "RPR 1:64 หลังรักษา 12 เดือนเหลือ 1:8 → <b>ลดลง 8 เท่า ตอบสนองดี</b>"
+  ]
+ },
+ "SI130|Ro407–408|8": {
+  "interp": "ถามประโยชน์หลักของ <b>wet smear (saline wet mount)</b> → ต้องรู้ว่าหยด normal saline แล้วส่องสดเห็นอะไรได้: ตัวเชื้อที่เคลื่อนไหวและลักษณะ squamous cell",
+  "why": "Saline wet mount คือป้ายตกขาวผสม 0.9% NaCl ปิด cover slip แล้วส่องทันทีโดยไม่ย้อมสี จึงเหมาะกับสิ่งที่<b>ใหญ่พอและดูสดได้</b>: <b>trichomonads</b> ที่ว่ายแบบกระตุก (jerky) และ <b>clue cells</b> ของ BV รวมทั้งประเมิน WBC, lactobacilli และ parabasal cell · อีกสไลด์หยด <b>10% KOH</b> ละลายเซลล์ให้เห็นเชื้อราชัด และดมกลิ่น amine (whiff test) · เชื้อที่เล็กหรืออยู่ในเซลล์ เช่น gonococcus, Chlamydia, <i>T. pallidum</i> และไวรัส มองไม่เห็นด้วยวิธีนี้ · ไฟล์เฉลย D ตรงกับรุ่นพี่ที่วงทั้ง TV และ BV พร้อมจด <b>\"TV: jerky movement; BV: clue cells\"</b>",
+  "wrong": {
+   "A": "Syphilis ใช้ <b>dark-field microscopy จากแผลหรือ serology</b> ส่วน chancroid ใช้เพาะเชื้อพิเศษหรือ PCR · ไม่มีสถานการณ์ใดที่ wet smear วินิจฉัยคู่นี้ได้ เพราะ <b>treponeme บางเกินกว่าจะเห็น</b>ด้วยกล้องแสงธรรมดา",
+   "B": "HSV ยืนยันด้วย <b>PCR/NAAT จากตุ่มหรือแผล</b> ส่วน HPV ดูหูดด้วยตา ตรวจ HPV DNA หรือ cytology · ไม่มีสถานการณ์ใดที่ wet smear วินิจฉัยคู่นี้ได้ เพราะ<b>ไวรัสเล็กกว่าความละเอียดของกล้องแสง</b>",
+   "C": "Actinomyces มักพบใน Pap smear หรือชิ้นเนื้อเป็น <b>sulfur granule ในหญิงใส่ IUD นาน</b> ส่วน TB ใช้ AFB, เพาะเชื้อ หรือ NAAT จากเยื่อบุมดลูก · ไม่มีสถานการณ์ใดที่ wet smear ใช้ได้ เพราะ<b>ทั้งคู่ต้องย้อมหรือเพาะเชื้อ</b>",
+   "E": "Gonorrhea และ Chlamydia <b>ใช้ NAAT เป็นหลัก</b> · gonorrhea ยังดู Gram stain และเพาะเชื้อได้ · ไม่มีสถานการณ์ใดที่ wet smear วินิจฉัยคู่นี้ได้ เพราะ Chlamydia อยู่ในเซลล์ และ <b>gonococcus ต้องย้อม Gram</b> จึงแยกชนิดได้"
+  },
+  "trap": "สลับหน้าที่ของสองสไลด์: <b>saline</b> = Trichomonas + clue cells · <b>KOH</b> = เชื้อรา + กลิ่น · อีกจุดคือคิดว่า wet smear ลบแล้วตัดโรคได้ ทั้งที่พลาด trichomoniasis ได้เกือบครึ่ง ต้องส่ง NAAT ต่อถ้ายังสงสัย",
+  "summary": [
+   "Saline: <b>motile trichomonads, clue cells</b>, WBC, parabasal cell, lactobacilli · KOH: hyphae/budding yeast + whiff test",
+   "<b>ความไวต่อ Trichomonas ราว 44–68%</b> และลดลงเร็วเมื่อทิ้งไว้ ต้องส่องสดภายในไม่กี่นาทีถึง 1 ชม.",
+   "BV: <b>clue cells &gt;20%</b> นับเป็น 1 ใน 4 ข้อของ Amsel ต้องใช้ร่วมกับ pH, ลักษณะตกขาว และ whiff",
+   "<b>วัด pH จากผนังช่องคลอดก่อนหยดน้ำยา</b> เพราะ saline และ KOH ทำให้ค่าเปลี่ยน",
+   "WBC &gt;10 ต่อ HPF โดยไม่มี Trichomonas ให้มองหา <b>cervicitis จาก gonorrhea/Chlamydia</b>",
+   "การตรวจที่ตรงเชื้อ: <b>GC/CT/TV → NAAT</b> · syphilis → RPR + treponemal · HSV → PCR · candida ดื้อยาหรือ KOH ลบ → เพาะเชื้อ",
+   "ที่ไม่มีกล้อง: ใช้ <b>molecular panel สำหรับ vaginitis</b> หรือ rapid antigen test ของ Trichomonas แทนได้"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ D <b>ความมั่นใจสูง</b> — ตรงเฉลยในไฟล์และคีย์รุ่นพี่ที่วงทั้ง TV และ BV · ช้อยถูกสร้างใหม่เป็นคู่ เพราะ recall จำช้อยเดิมได้แค่ TV กับ BV ซึ่งถูกทั้งคู่ · <b>wet smear เห็นเชื้อราได้บ้างแต่ KOH ดีกว่า</b>",
+  "mnemonic": "<b>'น้ำเกลือ = ตัวว่าย + clue · KOH = รา + กลิ่น'</b>",
+  "guide": "CDC STI Treatment Guidelines 2021 — Trichomoniasis; Bacterial Vaginosis; Berek & Novak's Gynecology 17th ed. (2025) — Genitourinary infections",
+  "variants": [
+   "สไลด์น้ำเกลือทิ้งไว้ 2 ชม. ไม่เห็นเชื้อเคลื่อนไหว ในหญิงตกขาวเป็นฟอง → เชื้ออาจตายแล้ว <b>เก็บใหม่หรือส่ง NAAT</b>",
+   "ต้องการยืนยัน pseudohyphae ในหญิงคัน → <b>หยด 10% KOH</b>",
+   "แผลไม่เจ็บที่ labia มีน้ำเหลืองใส ต้องการเห็นเชื้อทันที → <b>dark-field microscopy</b>",
+   "หญิงใส่ copper IUD 8 ปี ไม่มีอาการ Pap พบ Actinomyces → <b>ไม่ต้องถอด IUD หรือให้ยา</b>"
+  ]
+ },
+ "SI130|Ro407–408|15": {
+  "interp": "Wet smear เห็น <b>superficial squamous cell เด่น</b> คือเซลล์ที่โตเต็มที่แล้ว ถามภาวะที่<b>เป็นไปได้น้อยที่สุด</b> → ใช้ระดับ estrogen และความสุกของเยื่อบุตัดสิน",
+  "why": "เยื่อบุช่องคลอดเรียงจากล่างขึ้นบนเป็น <b>parabasal → intermediate → superficial</b> · <b>estrogen</b> เป็นตัวผลักให้เซลล์สุกจนถึงชั้น superficial · เมื่อขาด estrogen เยื่อบุเหลือไม่กี่ชั้น เซลล์ที่หลุดออกมาจึงเป็น <b>parabasal cell</b> (กลม เล็ก นิวเคลียสโต) → smear ที่ superficial cell เด่นขัดกับ <b>atrophic vaginitis</b> โดยตรง · aerobic vaginitis (AV) มี parabasal cell ได้เช่นกันแต่เด่นในรายปานกลางถึงรุนแรง รายเบายังเห็น squamous cell ปกติ · คีย์รุ่นพี่ตอบ C aerobic vaginitis แต่ไฟล์เฉลย B เพราะ <b>\"Atrophic vaginitis is the classic parabasal-dominant smear\"</b>",
+  "wrong": {
+   "A": "ข้อความถูก: BV เป็นไปได้กับ smear นี้ เพราะเป็น<b>การเสียสมดุลเชื้อ ไม่ใช่ความผิดปกติของการสุกของเซลล์</b> · clue cell เองก็คือ <b>superficial/intermediate squamous cell ที่มีแบคทีเรียเกาะ</b>จนขอบเลือน",
+   "C": "ข้อความถูก: AV ยังเป็นไปได้ แม้คีย์รุ่นพี่เลือกข้อนี้ เพราะ<b>รายเบามี parabasal cell น้อยมาก</b>และ squamous cell ปกติยังเด่น · ลักษณะหลักคือ <b>WBC พิษ (toxic), lactobacilli หาย</b> และแบคทีเรีย aerobic จากลำไส้",
+   "D": "ข้อความถูก: candidiasis เป็นไปได้ และ<b>เกิดง่ายเมื่อ estrogen สูง</b> ซึ่งเป็นสภาพที่ superficial cell เด่นพอดี · จึงพบบ่อยใน<b>วัยเจริญพันธุ์และหญิงตั้งครรภ์</b> แต่พบน้อยในหญิงหมดประจำเดือนที่ไม่ใช้ฮอร์โมน",
+   "E": "ข้อความถูก: เยื่อบุปกติของวัยเจริญพันธุ์มี <b>superficial และ intermediate cell เด่นอยู่แล้ว</b> โดยเฉพาะ<b>ช่วงก่อนตกไข่ที่ estrogen สูงสุด</b> · จะเห็นร่วมกับ lactobacilli จำนวนมากและ WBC น้อย"
+  },
+  "trap": "จำว่า AV ก็มี <b>parabasal cell</b> จึงเลือก C ตามคีย์เดิม — ถามต่อว่าโรคไหน<b>ต้องมี</b> parabasal เด่นตามนิยาม · atrophic = ทุกรายเพราะขาด estrogen · AV = เฉพาะรายรุนแรง · และคำถามกลับทิศเป็น least possible",
+  "summary": [
+   "Estrogen พอ → superficial cell เด่น · <b>estrogen ขาด → parabasal cell เด่น</b> (vaginal maturation index เลื่อนซ้าย)",
+   "Superficial: เซลล์แบนใหญ่เหลี่ยม <b>นิวเคลียสเล็กจิ๋ว (pyknotic)</b> · parabasal: กลมเล็ก นิวเคลียสใหญ่ cytoplasm เข้ม",
+   "Atrophic vaginitis พบใน: <b>หมดประจำเดือน, ให้นมบุตร, GnRH agonist</b>, aromatase inhibitor, ตัดรังไข่ · pH &gt;5",
+   "รักษา atrophic: moisturizer/lubricant ก่อน ไม่พอให้ <b>low-dose vaginal estrogen</b>, vaginal DHEA หรือ ospemifene",
+   "AV: ตกขาวเหลือง แสบ เยื่อบุแดง WBC มาก แต่<b>ไม่มีกลิ่นคาวแบบ BV และ whiff test ลบ</b>",
+   "AV รุนแรง (desquamative inflammatory vaginitis): parabasal cell + WBC มาก → <b>clindamycin 2% หรือ hydrocortisone ทางช่องคลอด</b>",
+   "Progesterone (หลังตกไข่ ตั้งครรภ์) ทำให้ <b>intermediate cell เด่น</b> ไม่ใช่ parabasal"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ B <b>ความมั่นใจปานกลางถึงสูง</b> — คีย์รุ่นพี่ตอบ C aerobic vaginitis ซึ่งมี parabasal cell ได้จริงในรายรุนแรง แต่ <b>atrophic vaginitis ขัดกับ superficial cell เด่น</b>ตามกลไกโดยตรง · ถ้า recall ตกคำว่า WBC ไป น้ำหนักอาจเปลี่ยน",
+  "mnemonic": "<b>'Estrogen สูง = เซลล์บน · Estrogen หมด = เซลล์ล่าง (parabasal)'</b>",
+  "guide": "Berek & Novak's Gynecology 17th ed. (2025) — Genitourinary infections; Donders GGG et al. BJOG 2002 — Definition of aerobic vaginitis; Williams Gynecology 4th ed. (2020) — Gynecologic infection",
+  "variants": [
+   "หญิง 58 ปี ช่องคลอดแห้ง pH 6.5 smear เห็น parabasal cell เกือบทั้งหมด → <b>atrophic vaginitis</b>",
+   "หญิง 45 ปี ตกขาวเหลืองมาก แสบ เยื่อบุแดงลอก parabasal cell กับ WBC มาก ประจำเดือนยังปกติ → <b>AV รุนแรง/DIV</b>",
+   "หญิงหลังคลอด 3 เดือน ให้นมล้วน เจ็บเวลาร่วมเพศ → <b>ช่องคลอดฝ่อจาก estrogen ต่ำ</b> ใช้ lubricant ก่อน",
+   "หญิง 65 ปี smear กลับพบ superficial cell เด่น ไม่ได้ใช้ยา → หาแหล่ง estrogen เช่น <b>granulosa cell tumor</b>"
+  ]
+ },
+ "SI130|Ro407–408|18": {
+  "interp": "ตกขาวเหลือง ปากมดลูกมีหนอง สามีมีหลายคู่นอน แต่<b>ไม่มี CMT</b> → mucopurulent cervicitis ที่ยังไม่ลุกเป็น PID · ถามการตรวจที่<b>ช่วยน้อยที่สุด</b>",
+  "why": "ปัญหาอยู่ที่ <b>endocervix</b> จากเชื้อที่ติดทางเพศสัมพันธ์ (gonococcus, Chlamydia ± Trichomonas) คำตอบจึงได้จาก<b>สิ่งส่งตรวจ</b> ไม่ใช่ภาพ · <b>NAAT</b> ไวและจำเพาะที่สุดทั้ง GC/CT เก็บจากช่องคลอด ปากมดลูก หรือปัสสาวะได้ · Gram stain เห็น intracellular diplococci · culture ให้ผลดื้อยา · wet smear ดู WBC และ Trichomonas · <b>TVS</b> ดูโครงสร้างอุ้งเชิงกราน ปกติแม้มี cervicitis และจะมีประโยชน์เมื่อสงสัย PID/TOA ซึ่งที่นี่ไม่มี CMT · ไฟล์เฉลย E ตรงกับรุ่นพี่ที่ตอบ E พร้อมเหตุผล <b>\"Without CMT or adnexal signs of PID, TVS adds nothing\"</b>",
+  "wrong": {
+   "A": "ข้อความถูก: wet smear ช่วย เพราะทำได้ทันทีข้างเตียง <b>หา Trichomonas ซึ่งทำให้ปากมดลูกอักเสบได้</b> และ <b>WBC &gt;10 ต่อ HPF</b> สนับสนุนการติดเชื้อที่ปากมดลูก แม้ไม่บอกว่าเป็น GC หรือ CT",
+   "B": "ข้อความถูก: Gram stain จาก endocervix ช่วย ถ้าเห็น <b>gram-negative intracellular diplococci</b> ใน neutrophil จะจำเพาะต่อ gonorrhea และรักษาได้เลย แต่ในหญิงไวเพียงราวครึ่งหนึ่ง <b>ผลลบจึงตัดโรคไม่ได้</b>",
+   "C": "ข้อความถูก: culture ช่วย โดยเพาะ gonococcus บน <b>Thayer–Martin</b> (chocolate agar ผสมยาปฏิชีวนะ) ได้ผลความไวต่อยา จึงจำเป็นเมื่อรักษาแล้วไม่หายหรือ<b>สงสัยเชื้อดื้อ ceftriaxone</b>",
+   "D": "ข้อความถูก: PCR/NAAT ช่วยที่สุดและเป็น<b>วิธีหลักของ gonorrhea กับ Chlamydia</b> · ใช้ <b>vaginal swab ที่เก็บเองได้</b> ไวกว่า culture มาก และตรวจ Trichomonas กับ <i>M. genitalium</i> จากตัวอย่างเดียวกันได้"
+  },
+  "trap": "คิดว่า <b>wet smear</b> ช่วยน้อยสุดเพราะไม่เห็น GC/CT — แต่ยังช่วยหา Trichomonas และ WBC ในรอยโรคเดียวกัน · TVS ตอบคนละคำถามคือมีก้อนหรือหนองในอุ้งเชิงกรานไหม ซึ่งไม่มีอาการแสดงใดชี้ไป",
+  "summary": [
+   "Cervicitis: ตรวจสิ่งส่งตรวจ (NAAT GC/CT ± TV) · <b>TVS ใช้เมื่อสงสัย PID ที่ซับซ้อนหรือ TOA</b>",
+   "ต้องหา <b>CMT, uterine และ adnexal tenderness</b> ในหญิงทุกรายที่ปากมดลูกมีหนอง เพื่อแยก PID ก่อน",
+   "TVS ใน PID: ท่อหนา &gt;5 mm มีของเหลว, cogwheel sign, ก้อน TOA · <b>TVS ปกติไม่ตัด PID</b>",
+   "ข้อบ่งชี้ภาพ: คลำได้ก้อน, ตรวจไม่ได้เพราะเจ็บมาก, <b>ไม่ดีขึ้นใน 72 ชม.</b>, แยก ectopic หรือ appendicitis",
+   "ระยะฟักตัว: <b>gonorrhea ราว 2–10 วัน</b> · Chlamydia ราว 1–3 สัปดาห์ · สัมผัสเชื้อเพียงไม่กี่วันอาจต้องตรวจซ้ำ",
+   "รอยแดงที่ปากมดลูกอาจเป็น ectropion ปกติ · cervicitis <b>ต้องมีหนองหรือเลือดออกง่ายเมื่อแตะ</b>",
+   "<b>ตรวจ HIV และ syphilis</b> พร้อมกัน และพาสามีมาตรวจรักษา"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ E <b>ความมั่นใจสูง</b> — ตรงทั้งเฉลยในไฟล์และคีย์รุ่นพี่ (E) · CDC 2021 ให้ประเมิน cervicitis ด้วย NAAT ของ GC/CT และตรวจหา BV กับ trichomoniasis โดย<b>ไม่มี TVS เป็นการตรวจประจำ</b>เมื่อไม่มีอาการแสดงของ PID",
+  "mnemonic": "<b>'หนองที่ปากมดลูก → ส่งเชื้อ · เจ็บข้างใน → ส่ง TVS'</b>",
+  "guide": "CDC STI Treatment Guidelines 2021 — Cervicitis; Pelvic Inflammatory Disease; Berek & Novak's Gynecology 17th ed. (2025) — Genitourinary infections",
+  "variants": [
+   "หญิง 25 ปี หนองที่ปากมดลูก ไข้ CMT บวก คลำก้อนปีกมดลูกซ้าย → <b>TVS หา TOA</b> จึงมีประโยชน์มาก",
+   "รักษา gonorrhea ด้วย ceftriaxone แล้วยังมีหนองโดยไม่มีเพศสัมพันธ์ซ้ำ → <b>culture + ความไวต่อยา</b>",
+   "หญิงปฏิเสธตรวจภายในแต่กังวล STI → <b>vaginal swab เก็บเองส่ง NAAT</b>",
+   "หญิงกินยาคุม ปากมดลูกแดงรอบ os ไม่มีหนอง ไม่เลือดออก NAAT ลบ → <b>ectropion ไม่ต้องรักษา</b>"
+  ]
+ },
+ "SI130|Ro409–410|14": {
+  "interp": "ถามนิยาม <b>recurrent vulvovaginal candidiasis (RVVC)</b> ตาม CDC → ต้องมี 3 ส่วนครบคือ <b>จำนวนครั้ง</b>, <b>มีอาการ</b> และ<b>กรอบเวลา 1 ปี</b> แล้วหาช้อยที่ใกล้ที่สุด",
+  "why": "CDC 2021 นิยาม RVVC ว่า <b>มีอาการ ≥3 ครั้งในเวลา &lt;1 ปี</b> พบในหญิงน้อยกว่า 5% ส่วนนิยามเดิมและ IDSA 2016 ใช้ <b>≥4 ครั้งต่อปี</b> · หัวใจคือจำนวนครั้งที่<b>มีอาการ</b> เพราะการพบ Candida โดยไม่มีอาการเป็นแค่ colonization (หญิงราว 10–20%) ไม่นับและไม่รักษา · ช้อยส่วนใหญ่ไม่ระบุจำนวนครั้ง จึงแยก \"เป็นครั้งแรก\" กับ \"เป็นซ้ำ\" ไม่ได้ เหลือ E ข้อเดียวที่มีทั้งจำนวนและกรอบ 1 ปี แม้คำว่า asymptomatic ในช้อยจะผิดนิยาม · รุ่นพี่ใส่ <b>'???'</b> ไม่มีคำตอบ โดยอ้าง CDC ≥3 symptomatic episodes · ไฟล์เฉลย E และยอมรับว่า <b>\"No recorded choice matches the CDC definition exactly\"</b>",
+  "wrong": {
+   "A": "การมีอาการเป็นเงื่อนไขที่ถูก แต่<b>ขาดทั้งจำนวนครั้งและเวลา</b> จึงเท่ากับ VVC ทั่วไป · ไม่มีสถานการณ์ใดที่ข้อความนี้เป็นนิยาม RVVC เพราะหญิงที่<b>เป็นครั้งแรกในชีวิตก็เข้าข้อนี้</b>",
+   "B": "ใกล้ CDC ตรงที่นับเฉพาะรายมีอาการและมีกรอบ 1 ปี แต่<b>ไม่บอกว่ากี่ครั้ง</b> · ไม่มีสถานการณ์ใดที่ใช้เป็นนิยาม RVVC ได้ เพราะ<b>เป็นครั้งเดียวในปีนั้นก็เข้าเกณฑ์</b> ทั้งที่ยังเป็น uncomplicated VVC",
+   "C": "รวม<b>คนไม่มีอาการซึ่งเป็นแค่ colonization</b> และไม่มีทั้งจำนวนกับเวลา · ไม่มีสถานการณ์ใดที่ข้อความนี้เป็นนิยาม RVVC เพราะจะรวม<b>หญิงปกติที่เพาะพบเชื้อราโดยบังเอิญ</b> 1 ใน 5–10 คน",
+   "D": "เพิ่มกรอบ 1 ปีจาก C แต่ยัง<b>ขาดจำนวนครั้งและยังนับคนไม่มีอาการ</b> · ไม่มีสถานการณ์ใดที่ข้อความนี้เป็นนิยาม RVVC เพราะ<b>พบเชื้อครั้งเดียวโดยไม่มีอาการ</b>ก็เข้าข้อนี้ ทั้งที่ไม่ต้องรักษา"
+  },
+  "trap": "จำได้ว่า asymptomatic ไม่นับ แล้วตัด E ทิ้งไปเลือก B — B ไม่มี<b>จำนวนครั้ง</b> ซึ่งเป็นแก่นของคำว่า recurrent · ในห้องสอบให้เลือกข้อที่มีตัวเลข และจำเกณฑ์จริงติดตัวไว้: CDC 2021 = <b>≥3 ครั้งมีอาการใน &lt;1 ปี</b>",
+  "summary": [
+   "RVVC: <b>CDC 2021 = มีอาการ ≥3 ครั้งใน &lt;1 ปี</b> · IDSA 2016 และ CDC ฉบับก่อน = ≥4 ครั้งใน 1 ปี",
+   "Complicated VVC = <b>เป็นซ้ำ, อาการรุนแรง, non-albicans</b> หรือภูมิคุ้มกันต่ำ/เบาหวานคุมไม่ดี (เข้าข้อใดข้อหนึ่งก็พอ)",
+   "ต้องยืนยันด้วย KOH และ<b>เพาะเชื้อ</b>แยกชนิดกับความไวต่อยา เพราะ non-albicans พบได้ราว 10–20% ของ RVVC",
+   "Induction: topical azole 7–14 วัน หรือ <b>fluconazole 150 mg วันที่ 1, 4, 7</b>",
+   "Maintenance: fluconazole 100–200 mg <b>สัปดาห์ละครั้ง 6 เดือน</b> · หยุดแล้วกลับเป็นซ้ำได้ราว 30–50%",
+   "หาปัจจัยแก้ได้: <b>เบาหวาน, ยาปฏิชีวนะ, steroid</b>, SGLT2 inhibitor, HIV · ส่วนใหญ่หาไม่พบสาเหตุ",
+   "ไม่ต้องรักษาคู่นอนเป็นประจำ <b>ยกเว้นชายที่มี balanitis</b>"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ E เฉพาะในฐานะข้อใกล้สุด <b>ความมั่นใจต่ำ</b> — ไม่มีช้อยใดตรง CDC 2021 (<b>มีอาการ ≥3 ครั้งใน &lt;1 ปี</b>) · E มีจำนวนครั้งตามเกณฑ์เดิม ≥4 แต่ส่วน asymptomatic ผิด · คีย์รุ่นพี่ใส่ '???' ช้อยเดิมน่าจะจดมาไม่ครบ",
+  "mnemonic": "<b>CDC 2021: '3 ครั้ง มีอาการ ใน 1 ปี' → fluconazole ทุกสัปดาห์ 6 เดือน</b>",
+  "guide": "CDC STI Treatment Guidelines 2021 — Vulvovaginal Candidiasis; IDSA Clinical Practice Guideline for the Management of Candidiasis 2016",
+  "variants": [
+   "หญิง 31 ปี VVC มีอาการ 3 ครั้งใน 9 เดือน KOH บวกทุกครั้ง → <b>เข้าเกณฑ์ RVVC ตาม CDC 2021</b>",
+   "หญิงไม่มีอาการ Pap พบ Candida ทุกปี 4 ปีติดกัน → <b>colonization ไม่ใช่ RVVC</b> ไม่รักษา",
+   "หญิงซื้อยาเหน็บเอง 5 ครั้งต่อปี ไม่เคยตรวจ → <b>ตรวจ pH, KOH และเพาะเชื้อก่อน</b>เรียก RVVC",
+   "หญิง RVVC วางแผนตั้งครรภ์ถาม oteseconazole → <b>ห้ามใช้ในหญิงที่ยังมีโอกาสตั้งครรภ์</b>"
+  ]
+ },
+ "SI130|Ro409–410|15": {
+  "interp": "หญิง 32 ปี ตกขาวขาวกลิ่นเหม็นมากขึ้น<b>ตอนและหลังมีเพศสัมพันธ์</b> ไม่มีช่องคลอดหรือปากมดลูกอักเสบ → bacterial vaginosis (BV) ที่มีอาการ ถามว่าควรจัดการอย่างไร",
+  "why": "น้ำอสุจิเป็นด่าง (pH ราว 7.2–8.0) ทำให้ amine จาก anaerobes ระเหย กลิ่นจึงแรงขึ้นหลังมีเพศสัมพันธ์ หลักเดียวกับหยด KOH ใน whiff test → เข้ากับ <b>BV</b> · BV ที่<b>มีอาการ</b>ต้องรักษา: <b>metronidazole 500 mg กินวันละ 2 ครั้ง 7 วัน</b> หรือ 0.75% gel ทางช่องคลอดวันละครั้ง 5 วัน หรือ clindamycin cream 2% ก่อนนอน 7 วัน · ยาออกฤทธิ์ต่อ anaerobes แต่กระทบ lactobacilli น้อย · CDC 2021 ไม่ให้รักษาคู่นอนเป็น routine เพราะงานวิจัยก่อนหน้าไม่ลดการเป็นซ้ำ · ไฟล์เฉลย A ตรงกับรุ่นพี่ที่ตอบ A พร้อมเหตุผล <b>\"Routine partner treatment is not recommended by CDC 2021; douching increases BV risk\"</b>",
+  "wrong": {
+   "B": "<b>ตกขาวปกติไม่มีกลิ่นคาว</b> กลิ่นที่แรงหลังมีเพศสัมพันธ์คืออาการของ BV จึงควรรักษา · จะถูกถ้าเป็นหญิง 32 ปี ตกขาวใสถึงขาวเพิ่มช่วงก่อนมีประจำเดือน ไม่มีกลิ่น ไม่คัน <b>pH 4.0 ไม่พบ clue cells</b>",
+   "C": "การให้ยาคู่นอนชายใน <b>BV ครั้งแรกยังไม่ใช่ routine</b> · จะถูกถ้าเป็นหญิง 32 ปี มีสามีคนเดียว รักษา BV ครบแล้ว<b>กลับเป็นซ้ำหลายครั้งในปีเดียว</b> ซึ่ง ACOG 2025 ให้พิจารณารักษาคู่นอนชายพร้อมกันทั้งยากินและยาทา",
+   "D": "ยาต้านเชื้อรา<b>ไม่มีผลต่อ anaerobes</b> และเชื้อราไม่ทำให้มีกลิ่นคาว · จะถูกถ้าเป็นหญิง 32 ปี คันมาก ตกขาวเป็นก้อนไม่มีกลิ่น ปากช่องคลอดแดง pH 4.0 และ <b>KOH พบ pseudohyphae</b>",
+   "E": "<b>การสวนล้างชะ lactobacilli ออก</b> ทำให้เกิดและกลับเป็น BV ง่ายขึ้น ทั้งยังสัมพันธ์กับ PID · ไม่มีสถานการณ์ใดที่ควรแนะนำสวนล้างบ่อยเพื่อป้องกันโรค เพราะ<b>ช่องคลอดรักษาความเป็นกรดได้เอง</b>และไม่มีหลักฐานว่าช่วย"
+  },
+  "trap": "กลิ่นขึ้น<b>หลังมีเพศสัมพันธ์</b>ทำให้คิดว่าเป็น STI แล้วเลือกรักษาคู่นอนด้วย — เพศสัมพันธ์แค่ทำให้กลิ่นชัดขึ้นเพราะน้ำอสุจิเป็นด่าง · trichomoniasis ต้องรักษาคู่นอนทุกราย ส่วน BV ครั้งแรกไม่ต้อง",
+  "summary": [
+   "<b>รักษา BV เมื่อมีอาการ</b> ทั้งในหญิงไม่ตั้งครรภ์และตั้งครรภ์ · ไม่มีอาการไม่ต้องคัดกรองหรือรักษา",
+   "ทางเลือกอื่น: tinidazole, secnidazole 2 g ครั้งเดียว, <b>clindamycin กิน 300 mg bid 7 วัน</b> หรือชนิดเหน็บ",
+   "CDC 2021: <b>ไม่จำเป็นต้องงดแอลกอฮอล์</b>ระหว่างกิน metronidazole · clindamycin cream ทำให้ถุงยาง latex อ่อนตัวได้ถึง 5 วัน",
+   "ระหว่างรักษา<b>งดเพศสัมพันธ์หรือใช้ถุงยาง</b> และไม่สวนล้าง",
+   "กลับเป็นซ้ำใน 12 เดือนได้ราว 50–60% · ซ้ำบ่อย: <b>metronidazole gel สัปดาห์ละ 2 ครั้งอย่างน้อย 3 เดือน</b>",
+   "Vodstrcil NEJM 2025: รักษาคู่นอนชายในคู่ผัวเดียวเมียเดียว ลด BV ซ้ำใน 12 สัปดาห์<b>เหลือ 35% เทียบกับ 63%</b>",
+   "สูตรคู่นอนชายในงานนั้น: <b>metronidazole 400 mg กิน + clindamycin cream 2%</b> ทาองคชาต วันละ 2 ครั้ง 7 วัน"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ A <b>ความมั่นใจสูง</b> — ตรงเฉลยในไฟล์และคีย์รุ่นพี่ (A) · ACOG ต.ค. 2025 ให้พิจารณา<b>รักษาคู่นอนชายเฉพาะ BV ที่เป็นซ้ำและมีอาการ</b> ที่นี่ไม่มีประวัติเป็นซ้ำ C จึงยังไม่ใช่ · ควรยืนยันด้วย pH และ wet smear ก่อนให้ยา",
+  "mnemonic": "<b>'BV ครั้งแรกรักษาคนเดียว · BV ซ้ำค่อยคิดถึงคู่ · TV รักษาคู่เสมอ'</b>",
+  "guide": "CDC STI Treatment Guidelines 2021 — Bacterial Vaginosis; ACOG Clinical Practice Update (Oct 2025) — male partner therapy for recurrent BV; Vodstrcil LA et al. N Engl J Med 2025",
+  "variants": [
+   "หญิงตั้งครรภ์ 14 สัปดาห์ เป็น BV มีกลิ่น → <b>metronidazole 500 mg bid 7 วัน</b>ได้",
+   "หญิงไม่มีอาการ ตรวจก่อนใส่ IUD พบ clue cells → <b>ไม่ต้องเลื่อนใส่ IUD และไม่ต้องรักษา</b>",
+   "หญิงรักษา BV ด้วย clindamycin cream และใช้ถุงยางคุมกำเนิด → <b>ต้องใช้วิธีอื่นร่วมช่วงใช้ยาและ 5 วันหลังหยุด</b>",
+   "หญิง BV ที่จะตัดมดลูกสัปดาห์หน้า → <b>รักษาก่อนผ่าตัด</b> ลด cuff cellulitis"
+  ]
+ },
+ "SI130|Ro411–412|1": {
+  "interp": "หญิง 19 ปี ตกขาวมากและ<b>คันช่องคลอด</b> โดย<b>ไม่เคยมีเพศสัมพันธ์</b> → ถามโรคที่น่าจะเป็นที่สุด ให้ตัดกลุ่ม STI ออกก่อน แล้วหาโรคที่ทำให้คันโดยไม่ต้องติดจากคู่นอน",
+  "why": "Candida เป็นเชื้อประจำถิ่นที่มาจากทางเดินอาหาร จึงเกิด <b>vulvovaginal candidiasis (VVC)</b> ได้แม้<b>ไม่เคยมีเพศสัมพันธ์</b> และพบบ่อยหลังเข้าวัยรุ่น เพราะ estrogen ทำให้เยื่อบุมี glycogen ให้เชื้อเกาะและโต · อาการเด่นคือ<b>คัน</b>ร่วมกับตกขาวข้นขาว · trichomoniasis, gonorrhea และเริมต้องมีการสัมผัสทางเพศ จึงน่าจะเป็นน้อย ส่วน Behçet's disease ให้แผลเจ็บ ไม่ใช่ตกขาวคัน · หญิงที่ไม่เคยมีเพศสัมพันธ์ไม่ต้องใส่ speculum ใช้ swab เล็กเก็บตกขาววัด pH และทำ KOH ได้ · ไฟล์เฉลย E พร้อมเหตุผล <b>\"Candidiasis is not sexually transmitted and commonly causes pruritus with thick white discharge\"</b>",
+  "wrong": {
+   "A": "Behçet's disease เป็น vasculitis ให้<b>แผลในปากและอวัยวะเพศที่เจ็บและเป็นซ้ำ</b> ไม่ใช่ตกขาวคัน · จะถูกถ้าเป็นหญิง 19 ปี แผลในปากเป็นซ้ำหลายครั้งต่อปี มีแผลลึกเจ็บที่ labia ตาแดงปวดจาก <b>uveitis และ HSV PCR ลบ</b>",
+   "B": "Trichomoniasis คันและตกขาวมากเหมือนกัน แต่<b>ติดต่อทางเพศสัมพันธ์เกือบทั้งหมด</b> · จะถูกถ้าเป็นหญิง 19 ปี มีคู่นอนใหม่ไม่ใช้ถุงยาง <b>ตกขาวเหลืองเขียวเป็นฟอง pH 6.0</b> และ NAAT พบ <i>T. vaginalis</i>",
+   "C": "Gonorrhea ติดทางเพศสัมพันธ์ เกิดที่ปากมดลูก <b>ส่วนใหญ่ไม่มีอาการและไม่เด่นเรื่องคัน</b> · จะถูกถ้าเป็นหญิง 19 ปี มีแฟนที่ปัสสาวะเป็นหนอง ตรวจพบ<b>หนองจากปากมดลูก</b>และ NAAT พบ <i>N. gonorrhoeae</i>",
+   "D": "เริมที่อวัยวะเพศให้<b>ตุ่มน้ำและแผลตื้นที่เจ็บแสบ</b> อาการไม่ใช่ตกขาวเป็นหลัก · จะถูกถ้าเป็นหญิง 19 ปี หลังมี oral sex ครั้งแรก 6 วัน มีไข้ แผลตื้นเจ็บหลายจุดที่ vulva และ <b>PCR พบ HSV-1</b>"
+  },
+  "trap": "เห็นตกขาวคันแล้วเลือก <b>trichomoniasis</b> โดยข้ามคำว่า \"denies any history of sexual intercourse\" — บรรทัดนี้ตั้งใจตัด STI ทั้งกลุ่ม · ในชีวิตจริงให้ถามซ้ำแบบส่วนตัวและไม่ตัดสิน เพราะวัยรุ่นอาจไม่กล้าบอกต่อหน้าผู้ปกครอง",
+  "summary": [
+   "ไม่เคยมีเพศสัมพันธ์ + คัน + ตกขาว → <b>VVC เป็นอันดับแรก</b> · รองลงมาคือผื่นสัมผัสหรือผิวหนังอักเสบ",
+   "<b>หญิงราว 75% เป็น VVC อย่างน้อย 1 ครั้งในชีวิต</b> และ 40–45% เป็น ≥2 ครั้ง (CDC)",
+   "เด็กก่อนวัยรุ่น<b>เป็น VVC น้อยเพราะ estrogen ต่ำ</b> · ตกขาวในเด็กคิดถึง nonspecific vulvovaginitis, สิ่งแปลกปลอม, พยาธิเข็มหมุด",
+   "Physiologic leukorrhea: เริ่มราว 6–12 เดือนก่อนมีประจำเดือนครั้งแรก <b>ขาวใส ไม่คัน ไม่มีกลิ่น</b>",
+   "ผู้ไม่เคยมีเพศสัมพันธ์: <b>fluconazole 150 mg กินครั้งเดียว</b>สะดวกกว่ายาเหน็บ หรือใช้ครีม azole ทา vulva",
+   "แนะนำ: <b>เลี่ยงสบู่หอมและแผ่นอนามัยอับชื้น</b> ใส่ชุดชั้นในผ้าฝ้าย ไม่สวนล้าง",
+   "พบ STI ในเด็กหรือผู้ที่ปฏิเสธเพศสัมพันธ์ ต้องคิดถึง<b>การถูกล่วงละเมิดทางเพศ</b>และดูแลให้ปลอดภัย"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ E <b>ความมั่นใจสูง</b> — ตรงเฉลยในไฟล์ และเป็นช้อยเดียวที่ทำให้<b>คันโดยไม่ต้องอาศัยเพศสัมพันธ์</b> · CDC 2021 ไม่จัด VVC เป็น STI · ควรยืนยันด้วย KOH เพราะอาการคันอย่างเดียวไม่จำเพาะ",
+  "mnemonic": "<b>'ไม่เคยมีเพศสัมพันธ์ + คัน = Candida'</b>",
+  "guide": "CDC STI Treatment Guidelines 2021 — Vulvovaginal Candidiasis; Berek & Novak's Gynecology 17th ed. (2025) — Genitourinary infections; Pediatric and adolescent gynecology",
+  "variants": [
+   "เด็กหญิง 12 ปี ยังไม่มีประจำเดือน ตกขาวใสไม่มีกลิ่นไม่คัน → <b>physiologic leukorrhea</b> อธิบายให้สบายใจ",
+   "เด็กหญิง 6 ปี คันรอบก้นและ vulva ตอนกลางคืน → <b>พยาธิเข็มหมุด ทำ scotch tape test</b>",
+   "หญิง 18 ปี คัน vulva หลังเปลี่ยนน้ำยาซักผ้า KOH ลบ → <b>contact dermatitis</b> หยุดสิ่งกระตุ้น",
+   "หญิง 19 ปี VVC เป็นซ้ำ ปัสสาวะบ่อย น้ำหนักลด → <b>ตรวจน้ำตาลหาเบาหวาน</b>"
+  ]
+ }
+}

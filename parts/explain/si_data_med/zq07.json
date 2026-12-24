@@ -1,0 +1,582 @@
+{
+ "SI134|Ro401–404|NR3": {
+  "interp": "ผู้สูงอายุ<b>ความจำเสื่อมแบบค่อยเป็นค่อยไป</b> จำหน้าหลานไม่ได้ เสียความสามารถทั้ง <b>BADL และ IADL</b> และ TMSE 18–19/30 — ถามการวินิจฉัย ต้องตัดสินก่อนว่าเป็น dementia หรือไม่ (เกณฑ์คือเสีย function) แล้วจึงแยกชนิดตามลักษณะการดำเนินโรคและอาการเด่น",
+  "why": "ขั้นแรกแยก <b>dementia (major neurocognitive disorder)</b> จาก MCI ด้วย <b>function</b>: cognition ลดลงชัดเจนจนเสียความเป็นอิสระใน IADL (จัดยา ใช้เงิน ทำอาหาร เดินทาง) = dementia ส่วน MCI ยังทำ IADL ได้เอง · TMSE (Thai MMSE) เต็ม 30 จุดตัดที่ใช้กันคือ <b>≤23 = ผิดปกติ</b> ค่า 18–19 จึงเข้ากับ dementia ระดับ mild–moderate และการเสีย BADL บ่งว่าเริ่มเข้าระยะ moderate · ขั้นต่อมาแยกชนิด: <b>Alzheimer disease</b> พบบ่อยสุด (~60–70%) อาการ <b>insidious onset ค่อย ๆ แย่ลงต่อเนื่อง</b> เด่นที่ <b>amnestic (episodic memory)</b> จากพยาธิสภาพที่ hippocampus/medial temporal lobe (amyloid plaque + neurofibrillary tangle) ต่อมาลามเป็น aphasia, apraxia, agnosia รวมถึง <b>prosopagnosia</b> จำหน้าคนในบ้านไม่ได้ · ต่างจาก vascular dementia ที่ stepwise และมี focal sign, delirium ที่เฉียบพลันขึ้นลง และ depression ที่มีอารมณ์เศร้าและตอบว่า 'ไม่รู้' · ก่อนสรุปต้องตรวจหาสาเหตุที่แก้ได้ (TSH, B12, glucose, electrolytes, calcium, LFT, RFT, ภาพสมอง) · ไฟล์ SI134 เฉลย <b>D Alzheimer disease</b> พร้อมเหตุผล <b>\"gradual, amnestic onset in the elderly with prosopagnosia\"</b>",
+  "wrong": {
+   "A": "Depression with cognitive impairment (เดิมเรียก pseudodementia) ความจำแย่จากสมาธิและแรงจูงใจลดลง เริ่มค่อนข้างเร็ว มีอารมณ์เศร้า ผู้ป่วยบ่นเรื่องความจำเองมาก และตอบ 'ไม่รู้' แต่ไม่ถึงขั้นจำหน้าหลานไม่ได้ · จะถูกถ้าเป็นหญิงอายุ 70 ปี หลังสามีเสียชีวิต 3 เดือน นอนไม่หลับ เบื่ออาหาร บ่นว่าความจำแย่ TMSE 22 แต่ตอบคำถามแบบไม่พยายาม และดีขึ้นหลังได้ SSRI",
+   "B": "Mild cognitive impairment คือ cognition ลดลงกว่าวัยแต่ <b>ยังทำ IADL ได้เอง</b> (อาจช้าลงหรือต้องพยายามมากขึ้น) ซึ่งเป็นเส้นแบ่งสำคัญกับ dementia — รายนี้เสียทั้ง BADL และ IADL จึงเกิน MCI · จะถูกถ้าเป็นชายอายุ 72 ปี ลืมนัดและวางของผิดที่บ่อยขึ้นใน 1 ปี MoCA 23 แต่ยังขับรถ จ่ายบิล และจัดยาเองได้ครบ",
+   "C": "Delirium เป็น acute confusional state เกิดเป็นชั่วโมงถึงวัน <b>inattention</b> เด่น อาการขึ้นลงในวัน (แย่ตอนกลางคืน) และมีสาเหตุทางกาย เช่น ติดเชื้อ ยา electrolyte · รายนี้ดำเนินโรคแบบค่อยเป็นค่อยไปเรื้อรัง · จะถูกถ้าเป็นหญิงอายุ 85 ปี ไข้จาก UTI 2 วัน แล้วสับสน สลับหลับตื่น พูดไม่รู้เรื่องช่วงกลางคืน CAM positive",
+   "E": "Vascular dementia เกิดจาก stroke หลายครั้งหรือ small vessel disease ดำเนินโรคแบบ <b>stepwise</b> มี focal neurological deficit, gait disturbance และ executive dysfunction เด่นกว่าความจำ ภาพสมองเห็น infarct/white matter lesion · จะถูกถ้าเป็นชายอายุ 74 ปี HT DM เคย stroke 2 ครั้ง ความคิดช้าลงเป็นขั้น ๆ หลังแต่ละครั้ง มี hemiparesis และ MRI เห็น multiple lacunar infarcts"
+  },
+  "trap": "คนลังเลระหว่าง MCI กับ dementia เพราะไม่ได้ยึดเกณฑ์ function หรือเลือก vascular dementia เพราะเป็นผู้สูงอายุที่น่าจะมีโรคหลอดเลือด — วิธีแยกคือ <b>ดู function ก่อนตัวเลข</b> (เสีย IADL = dementia) แล้วดู <b>รูปแบบเวลา</b>: ค่อย ๆ แย่ต่อเนื่องและเด่นความจำ = Alzheimer · เป็นขั้น ๆ มี focal sign = vascular · เฉียบพลันขึ้นลง = delirium · ไม่มีข้อมูล stroke หรือ focal sign จึงไม่ควรตอบ vascular",
+  "summary": [
+   "แกนของคำถาม: <b>dementia = cognition ลดลงจนเสีย IADL</b> · ค่อยเป็นค่อยไปและเด่น episodic memory ในผู้สูงอายุ = <b>Alzheimer disease</b> (สาเหตุ dementia ที่พบบ่อยสุด ~60–70%)",
+   "MCI: cognition ต่ำกว่าวัยแต่ IADL ยังทำได้เอง · กลายเป็น dementia ราว 10–15% ต่อปี จึงต้องติดตามทุก 6–12 เดือน",
+   "Thai MMSE (TMSE) เต็ม 30 · จุดตัดทั่วไป ≤23 ผิดปกติ (ต้องปรับตามการศึกษา) · MoCA ไวกว่าใน MCI (จุดตัด &lt;25 ในฉบับไทย)",
+   "พยาธิ Alzheimer: amyloid-β plaque + tau neurofibrillary tangle เริ่มที่ entorhinal cortex/hippocampus → atrophy ของ medial temporal lobe และ parietal · ปัจจัยเสี่ยงหลักคืออายุและ APOE ε4",
+   "ก่อนวินิจฉัยต้องหา reversible cause: hypothyroidism, B12 deficiency, depression, ยา anticholinergic/benzodiazepine, NPH, chronic subdural hematoma, neurosyphilis",
+   "รักษา: cholinesterase inhibitor (donepezil, rivastigmine, galantamine) ใน mild–moderate · memantine ใน moderate–severe · ร่วมกับดูแลผู้ดูแล ความปลอดภัย และวางแผนล่วงหน้า",
+   "แยกชนิดอื่น: Lewy body (fluctuation, visual hallucination, parkinsonism) · FTD (บุคลิกเปลี่ยน/ภาษาเสียก่อนความจำ อายุน้อยกว่า) · vascular (stepwise, focal sign)"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ D ความมั่นใจสูง — ผู้สูงอายุความจำเสื่อมค่อยเป็นค่อยไป เสีย BADL/IADL และ TMSE ต่ำกว่าจุดตัดคือ dementia ซึ่งชนิดที่พบบ่อยสุดและเข้ากับรูปแบบ amnestic คือ Alzheimer ตรงกับเฉลยไฟล์ SI134 และเกณฑ์ NIA-AA 2011 / DSM-5-TR · ข้อสังเกตคือในเวชปฏิบัติต้องตรวจ reversible cause และภาพสมองก่อนจึงจะสรุปว่าเป็น probable Alzheimer disease",
+  "mnemonic": "<b>เสีย IADL = dementia · ค่อย ๆ + ลืมก่อน = Alzheimer · เป็นขั้น = vascular · ขึ้นลงเฉียบพลัน = delirium</b>",
+  "guide": "NIA-AA Diagnostic Guidelines for Alzheimer's Disease (McKhann et al., 2011) · DSM-5-TR (APA 2022) · Harrison's Principles of Internal Medicine 21e (2022) · แนวทางเวชปฏิบัติภาวะสมองเสื่อม สถาบันประสาทวิทยา",
+  "variants": [
+   "หญิงอายุ 78 ปี ความจำแย่ลงช้า ๆ 3 ปี เริ่มหลงทางในหมู่บ้าน ทำอาหารเองไม่ได้ TMSE 17 TSH และ B12 ปกติ → probable Alzheimer disease เริ่ม donepezil",
+   "ชายอายุ 70 ปี ความจำแย่ มีเห็นภาพคนในบ้านชัดเจน อาการตื่นตัวขึ้นลงในวัน และเดินช้าตัวแข็ง → dementia with Lewy bodies (หลีกเลี่ยง antipsychotic)",
+   "ชายอายุ 58 ปี บุคลิกเปลี่ยน พูดหยาบ ใช้เงินฟุ่มเฟือย ไม่สนใจครอบครัว ความจำค่อนข้างดี → behavioral variant frontotemporal dementia",
+   "หญิงอายุ 80 ปี dementia ระยะ moderate–severe TMSE 10 ต้องมีคนช่วยอาบน้ำแต่งตัว → พิจารณา memantine ร่วมหรือแทน cholinesterase inhibitor"
+  ]
+ },
+ "SI134|Ro401–404|NR4": {
+  "interp": "ผู้สูงอายุหลังผ่าตัด <b>กระสับกระส่ายเฉียบพลัน</b> <b>สมาธิบกพร่อง</b> และสับสนเวลา สถานที่ บุคคล — ถามการวินิจฉัย ต้องใช้เกณฑ์ acute onset + inattention + disorganized thinking/altered consciousness ของ delirium และนึกถึงสาเหตุที่กระตุ้นหลังผ่าตัด",
+  "why": "<b>Delirium</b> คือ acute brain dysfunction ที่มีลักษณะหลัก 4 อย่างตาม <b>CAM</b>: (1) <b>acute onset และ fluctuating course</b> (2) <b>inattention</b> (3) disorganized thinking (4) altered level of consciousness — วินิจฉัยเมื่อมี 1+2 ร่วมกับ 3 หรือ 4 · <b>Postoperative delirium</b> พบได้ 15–50% ในผู้สูงอายุหลังผ่าตัดใหญ่ (สะโพก หัวใจ) มักเกิดวันที่ 1–3 หลังผ่าตัด ปัจจัยเสี่ยงเดิมคืออายุมาก dementia เดิม การได้ยิน/มองเห็นบกพร่อง และปัจจัยกระตุ้นคือ <b>ปวด ยา (opioid, benzodiazepine, anticholinergic) hypoxia ติดเชื้อ electrolyte ปัสสาวะคั่ง ท้องผูก นอนไม่หลับ</b> · ชนิด hyperactive (กระสับกระส่าย) เห็นชัด แต่ hypoactive (ซึมเงียบ) พบบ่อยกว่าและพลาดง่าย · การดูแลเน้น <b>non-pharmacologic</b> (HELP: reorientation, แว่น เครื่องช่วยฟัง นอนเป็นเวลา เคลื่อนไหวเร็ว) และแก้สาเหตุ · antipsychotic ใช้เฉพาะเมื่อกระสับกระส่ายจนอันตราย ขนาดต่ำระยะสั้น · ไฟล์ SI134 เฉลย <b>B Postoperative delirium</b> โดยเขียนว่า <b>\"acute onset of inattention and disorientation (fluctuating) after surgery\"</b> และให้หาสาเหตุ pain, drugs, infection, hypoxia, urinary retention",
+  "wrong": {
+   "A": "Dementia เป็นภาวะเรื้อรังค่อยเป็นค่อยไปเป็นเดือนถึงปี ระดับความรู้สึกตัวและสมาธิมักปกติในระยะแรก ไม่ได้เกิดเฉียบพลันหลังผ่าตัด (แม้ dementia จะเป็นปัจจัยเสี่ยงของ delirium) · จะถูกถ้าเป็นหญิงอายุ 80 ปี ลืมง่ายขึ้นเรื่อย ๆ มา 2 ปี หลงทางในบ้านเอง ทำกับข้าวไม่ได้ แต่ตื่นตัวดีและให้ความสนใจคำถามได้",
+   "C": "Acute psychosis (เช่น brief psychotic disorder, schizophrenia) มี hallucination, delusion แต่ <b>orientation และสมาธิมักปกติ</b> มักเริ่มในวัยหนุ่มสาว · การสับสนเวลาสถานที่บุคคลในผู้สูงอายุชี้ไปทางสาเหตุทางกาย · จะถูกถ้าเป็นชายอายุ 22 ปี ได้ยินเสียงสั่ง หวาดระแวงว่ามีคนจะทำร้าย มา 1 สัปดาห์ หลังความเครียดสูง รู้วันเวลาสถานที่ถูกต้อง ตรวจร่างกายและ lab ปกติ",
+   "D": "Major depressive disorder มีอารมณ์เศร้าหรือเบื่อหน่ายอย่างน้อย 2 สัปดาห์ ร่วมกับนอนไม่หลับ เบื่ออาหาร คิดช้า แต่ไม่ทำให้สับสนเรื่องบุคคลเฉียบพลัน · จะถูกถ้าเป็นหญิงอายุ 65 ปี เศร้า ไม่อยากทำอะไร นอนตื่นเช้ามืด น้ำหนักลด รู้สึกไร้ค่า มา 1 เดือน orientation ปกติ",
+   "E": "Mild cognitive impairment เป็นการเสื่อมเล็กน้อยแบบเรื้อรัง ยังทำกิจวัตรได้เอง ไม่มีความผิดปกติของสมาธิหรือ orientation เฉียบพลัน · จะถูกถ้าเป็นชายอายุ 73 ปี บ่นลืมชื่อคนและนัดบ่อยขึ้นใน 1 ปี MoCA 22 แต่ยังจัดการการเงินและขับรถเองได้"
+  },
+  "trap": "คนเลือก dementia เพราะเห็นผู้สูงอายุสับสน หรือเลือก acute psychosis เพราะกระสับกระส่าย — ตัวแยกคือ <b>เวลา + สมาธิ</b>: เกิดเฉียบพลันเป็นชั่วโมงถึงวันหลังผ่าตัด และ inattention (เช่น นับเลขถอยหลัง เดือนถอยหลังไม่ได้) = delirium · psychosis มักรู้ orientation ปกติ · dementia เรื้อรัง · อีกกับดักคือให้ benzodiazepine ระงับ ซึ่งทำให้ delirium แย่ลง (ยกเว้น alcohol withdrawal)",
+  "summary": [
+   "แกนของคำถาม: <b>acute onset + inattention + fluctuating</b> ± disorientation/altered consciousness = <b>delirium</b> · หลังผ่าตัดในผู้สูงอายุพบ 15–50%",
+   "CAM: (1) acute onset/fluctuating (2) inattention + (3) disorganized thinking หรือ (4) altered LOC · ใน ICU ใช้ CAM-ICU · 4AT ใช้คัดกรองเร็วในหอผู้ป่วย",
+   "ชนิด: hyperactive, hypoactive (พบบ่อยสุด ถูกมองข้ามและพยากรณ์แย่กว่า), mixed",
+   "สาเหตุหลังผ่าตัด: ปวด, opioid/benzodiazepine/anticholinergic, hypoxia, hypoglycemia, hyponatremia, infection (UTI, pneumonia, แผล), urinary retention, ท้องผูก, alcohol withdrawal, MI/stroke",
+   "ป้องกันและรักษา: multicomponent non-pharmacologic (reorientation, แว่น/เครื่องช่วยฟัง, sleep hygiene, early mobilization, hydration, คุมปวดดี) ลดอุบัติการณ์ได้ราวหนึ่งในสาม",
+   "Antipsychotic (haloperidol, quetiapine) ขนาดต่ำ ระยะสั้น เฉพาะเมื่อกระสับกระส่ายจนเป็นอันตราย · ไม่ช่วยลดระยะเวลา delirium · หลีกเลี่ยง benzodiazepine ยกเว้น alcohol/benzodiazepine withdrawal",
+   "Delirium สัมพันธ์กับนอนโรงพยาบาลนาน เสียชีวิตเพิ่ม และ cognition เสื่อมระยะยาว จึงต้องติดตามหลังจำหน่าย"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ B ความมั่นใจสูง — ภาพ acute agitation หลังผ่าตัดร่วมกับ inattention และ disorientation เข้าเกณฑ์ CAM ตรงตามเฉลยไฟล์ SI134 และ American Geriatrics Society Clinical Practice Guideline for Postoperative Delirium (2015) ซึ่งเน้นหาสาเหตุและใช้ non-pharmacologic เป็นหลัก · ข้อควรรู้เพิ่มคือ delirium ซ้อนบน dementia ได้ จึงต้องถามญาติถึง baseline cognition ก่อนผ่าตัดเสมอ",
+  "mnemonic": "<b>DELIRIUM ต้นเหตุ = Drugs, Electrolytes, Lack of drugs (withdrawal), Infection, Reduced sensory, Intracranial, Urinary retention/constipation, Myocardial/hypoxia</b>",
+  "guide": "American Geriatrics Society Expert Panel on Postoperative Delirium in Older Adults: Clinical Practice Guideline (J Am Geriatr Soc 2015) · NICE Guideline CG103 Delirium (updated 2023) · Harrison's Principles of Internal Medicine 21e (2022)",
+  "variants": [
+   "หญิงอายุ 82 ปี หลังผ่าตัดสะโพกวันที่ 2 ซึมลง ตอบช้า หลับทั้งวัน เรียกตื่นได้แต่ไม่สนใจคำถาม → hypoactive delirium ตรวจหาสาเหตุ เช่น hyponatremia, opioid, UTI",
+   "ชายอายุ 76 ปี หลังผ่าตัดลำไส้ กระสับกระส่ายดึงสาย ท้องน้อยโป่ง คลำ bladder ได้ → urinary retention เป็นตัวกระตุ้น ใส่สายสวนปัสสาวะ",
+   "ชายอายุ 55 ปี ดื่มสุราหนัก หลังผ่าตัด 48–72 ชม. สับสน มือสั่น เหงื่อออก HR 120 เห็นภาพหลอน → alcohol withdrawal delirium ให้ benzodiazepine และ thiamine",
+   "ผู้ป่วย delirium หลังผ่าตัดจะดึงท่อช่วยหายใจและทำร้ายพยาบาล non-pharmacologic ไม่ได้ผล → haloperidol ขนาดต่ำระยะสั้น พร้อมตรวจ QTc"
+  ]
+ },
+ "SI134|Ro401–404|NR5": {
+  "interp": "ผู้ป่วยมี<b>อาการกระตุกซ้ำ ๆ ที่แขนและขาซีกซ้าย</b> เป็นพัก ๆ โดย<b>รู้สึกตัวดีตลอด</b> — ถามการวินิจฉัย ต้องแยกว่าเป็นชักชนิด focal หรือ generalized และ awareness ถูกกระทบหรือไม่ แล้วแยกออกจาก movement disorder อย่าง hemiballismus",
+  "why": "ILAE 2017 จำแนกชักตาม <b>onset</b> (focal, generalized, unknown) แล้วตาม <b>awareness</b> ใน focal seizure: <b>focal aware seizure</b> (ชื่อเดิม <b>simple partial seizure</b>) รู้ตัวตลอดและจำเหตุการณ์ได้ · <b>focal impaired awareness seizure</b> (เดิม complex partial) เหม่อ ไม่ตอบสนอง มี automatism และจำไม่ได้ · อาการกระตุกแบบ clonic ของแขนและขาซีกซ้ายเป็น <b>focal motor seizure</b> ที่มีจุดกำเนิดจาก <b>primary motor cortex ซีกขวา</b> (precentral gyrus) อาจลามแบบ <b>Jacksonian march</b> จากมือ → แขน → หน้า และหลังชักอาจมี Todd paralysis · การเกิดซ้ำเป็นพัก ๆ แบบ stereotyped ช่วยยืนยันว่าเป็นชัก ไม่ใช่ movement disorder ซึ่งมักต่อเนื่องและหายเวลาหลับ · ผู้ใหญ่ที่ชักแบบ focal ต้องหารอยโรคในสมองซีกตรงข้าม (stroke, tumor, AVM, infection) ด้วย <b>MRI brain</b> และทำ EEG · ไฟล์ SI134 เฉลย <b>D Simple partial seizure</b> และอธิบายว่า \"Hemiclonus\" เป็นแค่คำบรรยายอาการกระตุกครึ่งซีก ไม่ใช่การวินิจฉัย",
+  "wrong": {
+   "A": "Hemiclonus เป็นคำบรรยาย sign คือ clonic jerk ครึ่งซีก ไม่ได้บอกกลไกหรือชนิดของชัก — การวินิจฉัยที่สมบูรณ์ต้องบอกว่าเป็น focal aware motor seizure · ไม่มีสถานการณ์ใดที่ hemiclonus จะเป็นคำตอบของคำถามที่ถามการวินิจฉัย เพราะเป็นเพียงชื่อเรียกอาการ ไม่ใช่โรคหรือชนิดของชักตามการจำแนกของ ILAE",
+   "B": "Generalized tonic-clonic seizure เกิดจากสมองทั้งสองซีกตั้งแต่ต้น หมดสติทันที เกร็งทั้งตัวแล้วกระตุกสองข้าง ตามด้วย postictal confusion และจำเหตุการณ์ไม่ได้ · รายนี้รู้ตัวตลอดและเป็นซีกเดียว · จะถูกถ้าเป็นชายอายุ 18 ปี อดนอน แล้วร้องเสียงดัง ล้มหมดสติ เกร็งแล้วกระตุกทั้งตัว 2 นาที กัดลิ้น ปัสสาวะราด ตื่นมาสับสน",
+   "C": "Hemiballismus คือการสะบัดแขนขาซีกเดียวแรง ๆ เป็นวงกว้าง <b>ต่อเนื่องไม่เป็นพัก</b> ไม่ใช่กระตุกจังหวะ จาก lesion ที่ <b>subthalamic nucleus ซีกตรงข้าม</b> (lacunar infarct) หรือ nonketotic hyperglycemia · จะถูกถ้าเป็นหญิงอายุ 70 ปี DM คุมไม่ดี glucose 450 มีแขนขาขวาสะบัดเหวี่ยงตลอดเวลาขณะตื่น หายตอนหลับ CT เห็น hyperdensity ที่ putamen ซ้าย",
+   "E": "Complex partial seizure (focal impaired awareness) มีการเปลี่ยนแปลงของ awareness เหม่อ จ้องนิ่ง ไม่ตอบสนอง มี automatism เช่น ขยับปาก ดึงเสื้อ และจำเหตุการณ์ไม่ได้ มักมาจาก temporal lobe · รายนี้รู้สึกตัวดี · จะถูกถ้าเป็นหญิงอายุ 30 ปี มีอาการจุกลิ้นปี่ขึ้นมาก่อน แล้วจ้องนิ่ง ขยับปากเคี้ยว เรียกไม่ตอบ 1 นาที หลังจากนั้นจำไม่ได้"
+  },
+  "trap": "คนเลือก hemiclonus เพราะตรงกับคำบรรยายอาการตามตัวอักษร หรือเลือก hemiballismus เพราะเป็นซีกเดียว — วิธีแยกคือ <b>รูปแบบการเคลื่อนไหว + เวลา</b>: ชักเป็นพัก ๆ เป็นจังหวะ stereotyped อาจตามด้วย Todd paralysis · ballismus เหวี่ยงไม่เป็นจังหวะต่อเนื่องทั้งวัน · จากนั้นถาม <b>awareness</b> เพื่อแยก simple (aware) กับ complex (impaired)",
+  "summary": [
+   "แกนของคำถาม: กระตุกซีกเดียว + รู้ตัวตลอด = <b>focal aware motor seizure (simple partial)</b> จาก motor cortex ซีกตรงข้าม",
+   "ILAE 2017: focal / generalized / unknown onset → focal แบ่ง aware กับ impaired awareness → motor กับ non-motor onset · focal to bilateral tonic-clonic แทนคำว่า secondary generalization",
+   "Jacksonian march: อาการลามตาม homunculus จากนิ้วมือ → มือ → แขน → หน้า · Todd paralysis อ่อนแรงชั่วคราวหลังชัก หายใน 48 ชม.",
+   "Focal seizure ในผู้ใหญ่ = ต้องหา structural lesion: MRI brain (ดีกว่า CT) + EEG · สาเหตุบ่อย: stroke, tumor, trauma, infection (NCC, abscess), cortical malformation",
+   "ยาสำหรับ focal epilepsy: levetiracetam, lamotrigine, carbamazepine/oxcarbazepine · ผู้หญิงวัยเจริญพันธุ์หลีกเลี่ยง valproate",
+   "Movement disorder ที่สับสนกับชัก: hemiballismus (subthalamic nucleus), hemichorea (nonketotic hyperglycemia), myoclonus, tremor — มักไม่เป็น stereotyped episode และไม่มี postictal phase",
+   "Epilepsia partialis continua คือ focal motor seizure ต่อเนื่องเป็นชั่วโมงถึงวันโดยรู้ตัว — พบใน stroke, nonketotic hyperglycemia, Rasmussen encephalitis"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ D ความมั่นใจสูง — ชักซีกเดียวซ้ำ ๆ โดยรู้ตัวตลอดคือ focal aware motor seizure ซึ่งชื่อเดิมคือ simple partial seizure ตรงกับเฉลยไฟล์ SI134 · ตามศัพท์ ILAE 2017 ควรเรียกว่า focal aware motor (clonic) seizure และการพบครั้งแรกในผู้ใหญ่ต้องหารอยโรคที่ motor cortex ซีกขวาด้วย MRI เสมอ",
+  "mnemonic": "<b>Aware = Simple · Impaired = Complex · ซีกซ้ายกระตุก = cortex ขวา</b>",
+  "guide": "ILAE 2017 Operational Classification of Seizure Types (Fisher et al., Epilepsia 2017) · Harrison's Principles of Internal Medicine 21e (2022) · NICE Guideline NG217 Epilepsies (2022)",
+  "variants": [
+   "ชายอายุ 60 ปี เคยมี stroke ซีกขวา มีมือซ้ายกระตุกลามขึ้นแขนและหน้า รู้ตัวดี 2 นาที → focal aware motor seizure จาก post-stroke epilepsy เริ่ม levetiracetam",
+   "หญิงอายุ 25 ปี มีกลิ่นเหม็นไหม้แปลก ๆ ก่อน แล้วจ้องนิ่ง ขยับปาก จำไม่ได้ → focal impaired awareness seizure จาก mesial temporal lobe",
+   "ชายอายุ 45 ปี ชักซีกขวาแล้วลามเป็นเกร็งกระตุกทั้งตัว หมดสติ → focal to bilateral tonic-clonic seizure ส่ง MRI หา lesion ซีกซ้าย",
+   "ผู้ป่วยกระตุกนิ้วมือซ้ายต่อเนื่องหลายวัน รู้ตัวดี EEG มี epileptiform discharge ที่ motor cortex ขวา → epilepsia partialis continua"
+  ]
+ },
+ "SI134|Ro401–404|NR6": {
+  "interp": "ผู้สูงอายุ dementia ค่อยเป็นค่อยไป ภาพสมองเห็น <b>diffuse cortical atrophy</b> ร่วมกับ <b>ventriculomegaly ที่ได้สัดส่วนกับ atrophy</b> — ถามการวินิจฉัย ต้องรู้ว่าโพรงสมองโตจากเนื้อสมองหาย (ex vacuo) ต่างจาก NPH ที่โพรงโตเกินสัดส่วน และรู้ลักษณะภาพของ dementia แต่ละชนิด",
+  "why": "ภาพสมองใน dementia มีบทบาทหลักคือ <b>ตัดสาเหตุที่แก้ได้</b> (tumor, subdural hematoma, NPH) และดู <b>pattern ของ atrophy</b> · ใน <b>Alzheimer disease</b> เซลล์ประสาทตายทั่ว cortex โดยเด่นที่ <b>medial temporal lobe (hippocampus)</b> และ parietal → sulci กว้าง เนื้อสมองบาง และ ventricle โตขึ้นตามเนื้อสมองที่หายไป = <b>hydrocephalus ex vacuo</b> ซึ่ง ventricle กับ sulci โต<b>ไปด้วยกัน</b> · ต่างจาก <b>NPH</b> ที่ ventricle โต <b>out of proportion</b> กับ sulci (Evans index &gt;0.3, callosal angle แคบ, DESH คือ sulci บนยอดศีรษะแน่นแต่ Sylvian fissure กว้าง) และมี triad <b>gait apraxia – urinary incontinence – dementia</b> · FTLD เห็น atrophy เฉพาะ frontal/anterior temporal (knife-edge) · vascular dementia เห็น infarct/white matter hyperintensity · DLB มักไม่มี atrophy เด่นที่ medial temporal · ไฟล์ SI134 เฉลย <b>D Alzheimer disease</b> โดยเขียนว่า ventricular enlargement <b>\"PROPORTIONATE to the atrophy (ex vacuo)\"</b> และหมายเหตุว่าเคยออกใน 403-404 เป็นหญิงอายุ 75 ปี อาการ 3 ปี",
+  "wrong": {
+   "A": "Dementia with Lewy bodies มี fluctuating cognition, recurrent well-formed visual hallucination, REM sleep behavior disorder และ parkinsonism · ภาพ MRI มักรักษา medial temporal lobe ไว้ได้ดีกว่า AD และ DaT scan ลดการจับที่ striatum · จะถูกถ้าเป็นชายอายุ 72 ปี ความจำขึ้นลงในวัน เห็นเด็กเล็กเดินในบ้าน ละเมอต่อยตอนหลับ ตัวแข็งเดินช้า และแพ้ haloperidol รุนแรง",
+   "B": "Normal pressure hydrocephalus เป็น communicating hydrocephalus ที่ ventricle โต<b>เกินสัดส่วน</b>กับ atrophy (Evans index &gt;0.3) ร่วมกับ triad เดินลำบากแบบเท้าติดพื้น ปัสสาวะราด และ dementia · แก้ได้ด้วย VP shunt · จะถูกถ้าเป็นชายอายุ 74 ปี เดินขาถ่างเท้าติดพื้นเป็นอาการแรก ตามด้วยกลั้นปัสสาวะไม่อยู่และคิดช้า CT ventricle โตมากแต่ sulci ไม่กว้าง ดีขึ้นหลัง tap test",
+   "C": "Frontotemporal lobar degeneration เริ่มอายุน้อยกว่า (45–65 ปี) เด่นที่บุคลิกภาพ พฤติกรรม หรือภาษา ความจำค่อนข้างดีในระยะแรก ภาพเห็น atrophy <b>เฉพาะ frontal และ anterior temporal</b> ไม่ใช่ diffuse · จะถูกถ้าเป็นหญิงอายุ 56 ปี ขาดความยับยั้งชั่งใจ กินจุ ทำซ้ำ ๆ ไม่สนใจคนอื่น MRI เห็น frontal และ anterior temporal atrophy ชัดเจนเฉพาะที่",
+   "E": "Vascular dementia เกิดจาก infarct หลายจุด strategic infarct หรือ small vessel disease ภาพเห็น <b>infarct, lacune และ white matter hyperintensity</b> กว้าง ดำเนินโรคแบบ stepwise มี focal sign · จะถูกถ้าเป็นชายอายุ 70 ปี HT สูบบุหรี่ ความคิดช้าลงเป็นขั้น ๆ เดินก้าวสั้น MRI เห็น confluent white matter hyperintensity และ lacunar infarcts หลายตำแหน่ง"
+  },
+  "trap": "คนเห็นคำว่า ventriculomegaly แล้วเลือก NPH ทันที — แต่หัวใจคือ <b>สัดส่วน</b>: ventricle โตไปพร้อมกับ sulci กว้าง = เนื้อสมองหายไป (ex vacuo) = degenerative เช่น Alzheimer · ventricle โตเกิน sulci + triad = NPH · อีกจุดคือ atrophy แบบ diffuse ไม่ใช่ focal frontal/temporal จึงไม่ใช่ FTLD",
+  "summary": [
+   "แกนของคำถาม: dementia + <b>diffuse cortical atrophy + ventricle โตได้สัดส่วน (ex vacuo)</b> = Alzheimer disease · เด่นที่ hippocampus/medial temporal และ parietal",
+   "NPH: ventricle โตเกินสัดส่วน (Evans index &gt;0.3, callosal angle &lt;90°, DESH) + triad gait – urinary incontinence – dementia (wet, wobbly, wacky) · ทดสอบด้วย high-volume lumbar tap 30–50 mL ก่อน VP shunt",
+   "FTLD: atrophy เฉพาะ frontal และ anterior temporal (knife-edge) · อายุเริ่มน้อย บุคลิกหรือภาษาเสียก่อนความจำ",
+   "Vascular dementia: infarct, lacune, white matter hyperintensity · stepwise · Fazekas score ใช้ให้คะแนน white matter lesion",
+   "DLB: hippocampus ค่อนข้างรักษาไว้ · DaT scan ลด striatal uptake · cingulate island sign ใน FDG-PET",
+   "PET/biomarker ของ AD: FDG-PET hypometabolism ที่ temporoparietal และ posterior cingulate · CSF Aβ42 ต่ำ p-tau สูง · amyloid PET บวก · ปัจจุบันมี plasma p-tau217",
+   "ภาพสมองใน dementia ทุกรายเพื่อตัด chronic subdural hematoma, tumor และ NPH ที่แก้ไขได้"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ D ความมั่นใจสูง — ventricle โตได้สัดส่วนกับ cortical atrophy แบบกระจายคือ ex vacuo ของโรคเสื่อม ซึ่งเข้ากับ Alzheimer มากที่สุดในตัวเลือก ตรงกับเฉลยไฟล์ SI134 · ข้อจำกัดคือภาพอย่างเดียวไม่จำเพาะต่อ AD ในทางปฏิบัติใช้ร่วมกับประวัติ amnestic และ biomarker ตาม NIA-AA Revised Criteria 2024",
+  "mnemonic": "<b>Ventricle โต + sulci กว้าง = เนื้อหาย (AD) · Ventricle โต + sulci แน่น = น้ำเกิน (NPH)</b>",
+  "guide": "NIA-AA Revised Criteria for Diagnosis and Staging of Alzheimer's Disease (Jack et al., Alzheimer's & Dementia 2024) · Harrison's Principles of Internal Medicine 21e (2022) · Japanese Guidelines for Management of Idiopathic NPH, 3rd ed (2021)",
+  "variants": [
+   "หญิงอายุ 75 ปี ลืมง่ายค่อย ๆ แย่ลง 3 ปี MRI เห็น hippocampal atrophy ทั้งสองข้างเด่น → Alzheimer disease",
+   "ชายอายุ 76 ปี เดินลำบากเท้าติดพื้นก่อน ตามด้วยปัสสาวะราด CT ventricle โตมาก sulci ยอดศีรษะแน่น → NPH ทำ lumbar tap test แล้วพิจารณา VP shunt",
+   "ชายอายุ 80 ปี ล้มเล็กน้อย 6 สัปดาห์ก่อน สับสนมากขึ้น ปวดศีรษะ CT เห็น crescent hypodensity ใต้กะโหลก → chronic subdural hematoma",
+   "หญิงอายุ 62 ปี พูดไม่คล่อง ไวยากรณ์ผิด แต่เข้าใจดี MRI เห็น left inferior frontal atrophy → nonfluent variant primary progressive aphasia (กลุ่ม FTLD)"
+  ]
+ },
+ "SI134|Ro401–404|NR7": {
+  "interp": "ผู้ป่วยมี<b>ชาและอ่อนแรงแบบสมมาตรที่ปลายมือปลายเท้า</b> แบบ <b>glove-and-stocking</b> — ถามการวินิจฉัย ต้องระบุตำแหน่งรอยโรค (localization) ว่าเป็น peripheral nerve แบบ length-dependent ไม่ใช่ spinal cord, NMJ หรือ CNS",
+  "why": "เส้นประสาทที่<b>ยาวที่สุดเสียก่อน</b> (length-dependent axonopathy) เพราะ axon ยาวต้องพึ่ง axonal transport และพลังงานมาก จึงเกิดอาการที่ <b>นิ้วเท้า → เท้า → ขา</b> ก่อน เมื่อขึ้นถึงระดับเข่าจึงเริ่มที่ปลายนิ้วมือ ได้ภาพ <b>glove-and-stocking</b> ร่วมกับ ankle reflex ลดหรือหาย และอ่อนแรงส่วนปลาย = <b>distal symmetric polyneuropathy (DSPN)</b> · สาเหตุที่พบบ่อยสุดคือ <b>diabetes</b> (~50% ของผู้ป่วย DM ระยะยาว) รองลงมา alcohol, <b>vitamin B12 deficiency</b>, uremia, hypothyroidism, HIV, ยา (isoniazid, metronidazole, vincristine, cisplatin) และ paraproteinemia · การตรวจเบื้องต้น: <b>FBS/HbA1c, B12, TSH, Cr และ serum protein electrophoresis</b> · ADA แนะนำคัดกรองทุกปีด้วย 10-g monofilament ร่วมกับ vibration (128 Hz) หรือ pinprick · ไฟล์ SI134 เฉลย <b>C Distal symmetric polyneuropathy</b> เรียกว่า <b>\"length-dependent distal symmetric polyneuropathy (diabetes, alcohol, B12, uremia, drugs)\"</b>",
+  "wrong": {
+   "A": "Cervical myelopathy คือ spinal cord ถูกกดที่คอ ทำให้มี <b>UMN sign</b> ที่ขา (hyperreflexia, Babinski, spasticity) มือเก้งก้าง กลัดกระดุมไม่ได้ และ <b>sensory level</b> ไม่ใช่ glove-and-stocking · จะถูกถ้าเป็นชายอายุ 65 ปี ปวดคอ มือชาเก้งก้าง เดินขาแข็ง reflex ขาไวทั้งสองข้าง Hoffmann sign บวก MRI เห็น cervical spondylosis กด cord",
+   "B": "Myasthenia gravis เป็นโรคของ neuromuscular junction (anti-AChR) อ่อนแรงแบบ fatigable เด่นที่ตาและกล้ามเนื้อต้นแขนขา <b>ไม่มีอาการชา</b> และ reflex ปกติ · จะถูกถ้าเป็นหญิงอายุ 30 ปี หนังตาตกและเห็นภาพซ้อนแย่ลงตอนเย็น ยกแขนนานไม่ได้ ไม่มีชา ice pack test บวก",
+   "D": "Multiple sclerosis เป็น demyelination ของ CNS ที่กระจายตาม <b>เวลาและตำแหน่ง</b> อาการเป็น relapse เช่น optic neuritis, INO, transverse myelitis มี UMN sign และ sensory level ไม่ใช่ length-dependent · จะถูกถ้าเป็นหญิงอายุ 28 ปี เคยตามัวปวดตาข้างเดียว 1 ปีก่อน ตอนนี้ชาจากอกลงไป MRI เห็น periventricular และ spinal cord lesion CSF มี oligoclonal band",
+   "E": "Guillain–Barré syndrome เป็น acute immune-mediated polyradiculoneuropathy อ่อนแรง<b>เฉียบพลันใน 2–4 สัปดาห์</b> ascending เด่นด้าน motor reflex หายทั่ว อาจมีหน้าเบี้ยวสองข้างและหายใจล้มเหลว มักตามหลังติดเชื้อ · จะถูกถ้าเป็นชายอายุ 35 ปี หลังท้องเสีย 2 สัปดาห์ ขาอ่อนแรงลามขึ้นแขนใน 5 วัน areflexia CSF protein สูงแต่เซลล์ปกติ"
+  },
+  "trap": "คนเลือก GBS เพราะมีทั้งชาและอ่อนแรงที่ปลายแขนขาเหมือนกัน — ตัวแยกคือ <b>เวลาและความเด่น</b>: GBS เฉียบพลันเป็นวัน motor เด่นและ reflex หายทั้งตัว · DSPN ค่อยเป็นค่อยไปเป็นเดือนปี sensory เด่นเริ่มที่เท้าก่อนมือ · ส่วน myelopathy และ MS ให้ UMN sign + sensory level ไม่ใช่ถุงมือถุงเท้า",
+  "summary": [
+   "แกนของคำถาม: ชา/อ่อนแรง <b>สมมาตร ส่วนปลาย เท้าก่อนมือ</b> = length-dependent <b>distal symmetric polyneuropathy</b> · สาเหตุอันดับหนึ่งคือ DM",
+   "Localization: glove-and-stocking = peripheral nerve · sensory level + UMN = spinal cord · fatigable ไม่ชา = NMJ · proximal weakness ไม่ชา = myopathy",
+   "สาเหตุ DSPN: DM, alcohol, B12 deficiency (รวมจาก metformin ระยะยาว), uremia, hypothyroidism, HIV, leprosy, paraprotein, ยา (INH → ให้ pyridoxine, metronidazole, vincristine, platinum)",
+   "ตรวจเบื้องต้น: FBS/HbA1c, B12, TSH, Cr, SPEP · NCS ช่วยแยก axonal กับ demyelinating",
+   "คัดกรอง diabetic neuropathy ทุกปี (ADA 2025): 10-g monofilament + vibration 128 Hz/pinprick/temperature/ankle reflex เพื่อหาเท้าเสี่ยงแผล",
+   "รักษา painful DPN: pregabalin/gabapentin, duloxetine หรือ TCA (amitriptyline) · คุมน้ำตาลช่วยชะลอแต่ไม่ย้อนกลับ",
+   "Sensory loss แบบ non-length-dependent หรือไม่สมมาตร ให้คิดถึง mononeuritis multiplex (vasculitis, DM, leprosy) หรือ sensory neuronopathy (Sjögren, paraneoplastic)"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ C ความมั่นใจสูง — glove-and-stocking สมมาตรเป็นลักษณะจำเพาะของ length-dependent polyneuropathy ตรงตามเฉลยไฟล์ SI134 และ ADA Standards of Care in Diabetes 2025 · ในเว็บมีการปรับช้อย E จาก \"Guillain–Barré syndrome (GBS)\" เป็น \"Guillain–Barré syndrome\" เพื่อตัดวงเล็บตามกติกาเว็บ ซึ่งไม่เปลี่ยนความหมาย",
+  "mnemonic": "<b>ถุงมือถุงเท้า = เส้นยาวเสียก่อน · หาสาเหตุ: เบาหวาน สุรา B12 ไตวาย ไทรอยด์ ยา</b>",
+  "guide": "ADA Standards of Care in Diabetes—2025 (Section 12 Retinopathy, Neuropathy, and Foot Care) · AAN/AANEM Practice Parameter: Evaluation of Distal Symmetric Polyneuropathy (2009) · Harrison's Principles of Internal Medicine 21e (2022)",
+  "variants": [
+   "ชาย DM 15 ปี ปวดแสบร้อนเท้าสองข้างตอนกลางคืน monofilament ไม่รู้สึก → painful diabetic peripheral neuropathy ให้ pregabalin หรือ duloxetine และดูแลเท้า",
+   "ชาย DM กิน metformin 10 ปี ชาปลายเท้า MCV 108 → ตรวจ vitamin B12 deficiency",
+   "ผู้ป่วยวัณโรคได้ isoniazid 2 เดือน ชาปลายมือปลายเท้า → INH neuropathy จากขาด pyridoxine ให้ vitamin B6",
+   "หญิงอายุ 50 ปี ชาเท้าซ้ายแล้วตามด้วยมือขวาและเท้าขวาแบบไม่สมมาตร มีผื่นจ้ำ ANCA บวก → mononeuritis multiplex จาก vasculitis"
+  ]
+ },
+ "SI134|Ro401–404|NR8": {
+  "interp": "หญิงมี<b>หนังตาตกและเห็นภาพซ้อนที่แย่ลงช่วงบ่าย</b> ร่วมกับ<b>กล้ามเนื้อต้นแขนขาอ่อนแรง</b> — ถามการวินิจฉัย ต้องจับลักษณะ fatigability (แย่ลงเมื่อใช้งาน/ช่วงท้ายวัน) ซึ่งเป็นเอกลักษณ์ของโรค neuromuscular junction ชนิด postsynaptic",
+  "why": "<b>Myasthenia gravis</b> เกิดจาก autoantibody ต่อ <b>acetylcholine receptor (AChR ~85% ของ generalized MG)</b> หรือ MuSK/LRP4 ที่ <b>postsynaptic membrane</b> ทำให้จำนวน receptor ลดลง · เมื่อใช้กล้ามเนื้อซ้ำ ACh ที่ปล่อยแต่ละครั้งลดลงตามธรรมชาติ จนไม่ถึง threshold → <b>fatigable weakness</b> แย่ลงตอนเย็นและดีขึ้นเมื่อพัก · กล้ามเนื้อที่ถูกกระทบบ่อยสุดคือ <b>extraocular และ levator palpebrae</b> (ptosis ไม่สมมาตร diplopia) ต่อมา bulbar (กลืนลำบาก พูดเสียงขึ้นจมูก) และ <b>proximal limb</b> · <b>รูม่านตาปกติ ไม่มีชา reflex ปกติ</b> · ตรวจ bedside: <b>ice pack test</b> (ความเย็นยับยั้ง acetylcholinesterase ptosis ดีขึ้น ≥2 mm) · ยืนยันด้วย anti-AChR antibody, repetitive nerve stimulation (decremental response &gt;10%) หรือ single-fiber EMG (ไวสุด) · ต้องทำ <b>CT chest หา thymoma</b> (~10–15%) · ไฟล์ SI134 เฉลย <b>C Myasthenia gravis</b> โดยเขียนว่า <b>\"Fatigable ptosis and diplopia worse in the afternoon plus proximal weakness\"</b> และให้ตรวจ anti-AChR, ice-pack/neostigmine test",
+  "wrong": {
+   "A": "Multiple sclerosis ทำให้เห็นภาพซ้อนได้จาก <b>internuclear ophthalmoplegia</b> (MLF lesion) แต่อาการคงอยู่เป็นวันถึงสัปดาห์ ไม่ขึ้นลงในวัน และมี CNS sign อื่น เช่น optic neuritis, UMN sign, sensory level · จะถูกถ้าเป็นหญิงอายุ 27 ปี เห็นภาพซ้อนเมื่อมองด้านข้าง ตาข้างหนึ่งหุบเข้าไม่ได้ อีกข้างมี nystagmus เป็นมา 5 วัน MRI เห็น periventricular lesions",
+   "B": "Horner syndrome เกิดจาก sympathetic pathway เสีย มี <b>partial ptosis คงที่ + miosis + anhidrosis</b> ไม่ fatigable และไม่ทำให้เห็นภาพซ้อนหรืออ่อนแรงแขนขา · จะถูกถ้าเป็นชายอายุ 60 ปี สูบบุหรี่จัด ไอเป็นเลือด หนังตาขวาตกเล็กน้อย รูม่านตาขวาเล็ก ไม่มีเหงื่อหน้าซีกขวา CXR เห็นก้อนที่ปอดขวาบน (Pancoast tumor)",
+   "D": "Lambert–Eaton myasthenic syndrome เป็น antibody ต่อ <b>presynaptic voltage-gated calcium channel</b> อ่อนแรง proximal ขาเด่น <b>ดีขึ้นชั่วคราวเมื่อออกแรงซ้ำ</b> reflex ลดแต่ดีขึ้นหลังเกร็ง มี autonomic symptom (ปากแห้ง ท้องผูก impotence) อาการตาน้อย สัมพันธ์กับ small cell lung cancer · จะถูกถ้าเป็นชายอายุ 62 ปี สูบบุหรี่ ลุกจากเก้าอี้ลำบาก ปากแห้ง reflex ลดแต่แรงขึ้นหลังบีบมือซ้ำ CT chest เห็นก้อนที่ hilum",
+   "E": "Botulism เป็น toxin ยับยั้งการปล่อย ACh จาก presynaptic อาการ <b>descending paralysis</b> เริ่มที่ cranial nerve (ptosis, diplopia, dysarthria, dysphagia) แล้วลงแขนขาและหายใจ มี <b>รูม่านตาขยาย</b> ปากแห้ง ไม่ขึ้นลงในวัน เกิดเฉียบพลันหลังกินอาหาร · จะถูกถ้าเป็นกลุ่มชาวบ้านหลายคนกินหน่อไม้ปี๊บ 1 วันก่อน แล้วหนังตาตก กลืนลำบาก รูม่านตาขยาย อ่อนแรงลามลงแขนขา"
+  },
+  "trap": "คนเลือก Lambert–Eaton เพราะมี proximal weakness เหมือนกัน หรือเลือก Horner เพราะเห็นคำว่า ptosis — ตัวแยกคือ <b>ทิศของ fatigability</b>: MG แย่ลงเมื่อใช้ซ้ำ/ตอนเย็น และตาเด่น · LEMS ดีขึ้นเมื่อออกแรงซ้ำและตาน้อย มี autonomic · Horner ptosis คงที่และมี miosis · botulism เฉียบพลัน descending รูม่านตาขยาย",
+  "summary": [
+   "แกนของคำถาม: ptosis/diplopia ที่ <b>แย่ลงตอนเย็น ดีขึ้นเมื่อพัก</b> + proximal weakness ไม่มีชา รูม่านตาปกติ = <b>myasthenia gravis</b>",
+   "กลไก: antibody ต่อ AChR (~85% generalized, ~50% ocular) หรือ MuSK (หญิง bulbar เด่น) หรือ LRP4 ที่ postsynaptic membrane",
+   "ตรวจ: ice pack test ≥2 mm ดีขึ้น · anti-AChR/anti-MuSK · RNS decrement &gt;10% ที่ 3 Hz · single-fiber EMG jitter (ไวที่สุด) · CT chest หา thymoma",
+   "รักษา: pyridostigmine (อาการ) + immunotherapy (prednisolone, azathioprine, mycophenolate) · thymectomy ใน AChR+ generalized MG อายุ 18–65 ปี (MGTX trial) และทุกรายที่มี thymoma",
+   "Myasthenic crisis: หายใจล้มเหลว (FVC &lt;20 mL/kg, NIF แย่กว่า −30 cmH2O) → ICU, IVIG หรือ plasma exchange · ระวังยากระตุ้น เช่น aminoglycoside, fluoroquinolone, magnesium, β-blocker",
+   "LEMS: presynaptic VGCC antibody, proximal ขา, autonomic, reflex เพิ่มหลังเกร็ง, RNS increment &gt;100% ที่ high frequency · ~50–60% สัมพันธ์ SCLC",
+   "Botulism: descending paralysis + dilated pupil · ในไทยพบจากหน่อไม้ปี๊บ · รักษาด้วย antitoxin และ supportive"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ C ความมั่นใจสูง — fatigable ptosis/diplopia ที่แย่ลงช่วงบ่ายร่วมกับ proximal weakness เป็นภาพคลาสสิกของ MG ตรงกับเฉลยไฟล์ SI134 และ International Consensus Guidance for Management of Myasthenia Gravis (2020 update) · ตัวเลือกอื่นแต่ละตัวมีจุดตัดชัด (MS เป็น CNS, Horner มี miosis, LEMS ดีขึ้นเมื่อใช้, botulism เฉียบพลันรูม่านตาขยาย)",
+  "mnemonic": "<b>MG ใช้แล้วล้า (ตาก่อน) · LEMS ใช้แล้วแรงขึ้น (ขาก่อน + ปากแห้ง)</b>",
+  "guide": "International Consensus Guidance for Management of Myasthenia Gravis: 2020 Update (Narayanaswami et al., Neurology 2021) · Harrison's Principles of Internal Medicine 21e (2022) · MGTX trial (Wolfe et al., NEJM 2016)",
+  "variants": [
+   "หญิงอายุ 35 ปี หนังตาตกซ้าย ไม่มีอาการอื่นนาน 2 ปี anti-AChR บวก → ocular MG ให้ pyridostigmine ± steroid",
+   "ชาย MG ได้ ciprofloxacin เพื่อรักษา UTI แล้วกลืนลำบาก หายใจตื้น FVC 15 mL/kg → myasthenic crisis ใส่ท่อช่วยหายใจและให้ IVIG หรือ plasma exchange",
+   "หญิงอายุ 40 ปี MG CT chest เห็น anterior mediastinal mass → thymoma ทำ thymectomy",
+   "ชายอายุ 65 ปี สูบบุหรี่ ขาอ่อนแรงลุกยาก ปากแห้ง reflex เพิ่มหลังเกร็ง → Lambert–Eaton ค้นหา small cell lung cancer"
+  ]
+ },
+ "SI134|Ro401–404|NR9": {
+  "interp": "ผู้ป่วยปวดศีรษะ<b>ข้างเดียวรุนแรงรอบตาและขมับ</b>เป็นพัก ๆ ร่วมกับ<b>น้ำตาไหลและตาแดงข้างเดียวกัน</b> — ถามการวินิจฉัย ต้องจับคู่ unilateral severe periorbital pain + ipsilateral cranial autonomic symptoms ซึ่งเป็นแกนของ trigeminal autonomic cephalalgia",
+  "why": "<b>Cluster headache</b> เป็น <b>trigeminal autonomic cephalalgia (TAC)</b> ที่พบบ่อยสุด เกิดจาก hypothalamic activation (เป็นนาฬิกา circadian) กระตุ้น trigeminovascular reflex ร่วมกับ parasympathetic outflow ผ่าน sphenopalatine ganglion · เกณฑ์ ICHD-3: ปวด<b>รุนแรงมากข้างเดียว</b>ที่ orbital/supraorbital/temporal <b>15–180 นาที</b> ถ้าไม่รักษา ความถี่ตั้งแต่วันเว้นวันจนถึง 8 ครั้งต่อวัน ร่วมกับ ipsilateral <b>conjunctival injection, lacrimation, nasal congestion/rhinorrhea, ptosis/miosis, eyelid edema, forehead sweating</b> หรือกระสับกระส่ายเดินไปมา · มักเกิดเวลาเดิมของวัน (ตื่นกลางคืน) เป็นชุด (cluster period) หลายสัปดาห์ พบในชายมากกว่า สูบบุหรี่ และสุรากระตุ้นได้ · <b>Acute</b>: <b>100% O2 12–15 L/min ทาง non-rebreather 15 นาที</b> หรือ <b>sumatriptan 6 mg SC</b> · <b>Preventive</b>: <b>verapamil</b> (ตรวจ EKG ระหว่างปรับยา) · transitional: steroid หรือ greater occipital nerve block · ไฟล์ SI134 เฉลย <b>E Cluster headache</b> โดยระบุ acute treatment 100% O2 หรือ sumatriptan และ verapamil prevention",
+  "wrong": {
+   "A": "Migraine ปวดตุบ ๆ ข้างเดียวหรือสองข้าง <b>4–72 ชั่วโมง</b> ร่วมกับ nausea/vomiting, photophobia, phonophobia แย่ลงเมื่อเคลื่อนไหว ผู้ป่วยอยากนอนนิ่งในห้องมืด ไม่มี autonomic sign เด่นข้างเดียว · จะถูกถ้าเป็นหญิงอายุ 25 ปี ปวดตุบ ๆ ขมับซ้ายนาน 1 วัน คลื่นไส้ กลัวแสง ปวดช่วงมีประจำเดือน บางครั้งเห็นแสงซิกแซกนำมาก่อน",
+   "B": "Tension-type headache ปวดตื้อ ๆ รัดรอบศีรษะ <b>สองข้าง</b> ความรุนแรงน้อยถึงปานกลาง ไม่แย่ลงเมื่อทำกิจกรรม ไม่มี nausea ไม่มี autonomic sign เป็นชนิดปวดศีรษะที่พบบ่อยที่สุดในประชากร · จะถูกถ้าเป็นหญิงพนักงานออฟฟิศอายุ 35 ปี ปวดรัดหน้าผากและท้ายทอยทั้งสองข้างช่วงบ่ายหลังทำงานหน้าคอม ไม่คลื่นไส้ ทำงานต่อได้",
+   "C": "Myofascial pain syndrome คือปวดจาก <b>trigger point</b> ในกล้ามเนื้อ (trapezius, sternocleidomastoid, temporalis) กดแล้วเจ็บและร้าวไปตำแหน่งเฉพาะ (referred pain) ไม่มีน้ำตาไหลหรือตาแดง · จะถูกถ้าเป็นชายอายุ 40 ปี ปวดต้นคอร้าวขึ้นขมับข้างขวา กดกล้ามเนื้อ upper trapezius เจอปมแข็งที่เจ็บแล้วร้าวขึ้นศีรษะ ดีขึ้นหลังฉีด trigger point",
+   "D": "Occipital neuralgia เป็นปวดแปล๊บแบบไฟช็อตสั้น ๆ ตาม<b>แนว greater/lesser occipital nerve</b> ท้ายทอยร้าวขึ้นกลางศีรษะ กดที่จุดออกของเส้นประสาทแล้วเจ็บ ไม่มี autonomic sign · จะถูกถ้าเป็นหญิงอายุ 50 ปี ปวดแปล๊บเป็นวินาทีที่ท้ายทอยขวาร้าวขึ้นกลางศีรษะ หวีผมแล้วเจ็บ อาการหายหลังฉีด greater occipital nerve block"
+  },
+  "trap": "คนเลือก migraine เพราะเป็นปวดข้างเดียวรุนแรงเหมือนกัน — ตัวแยกคือ <b>ระยะเวลา + autonomic + พฤติกรรม</b>: cluster สั้น 15–180 นาที มีน้ำตาไหลตาแดงคัดจมูกข้างเดียวกัน ผู้ป่วยกระสับกระส่ายเดินไปมา · migraine ยาว 4–72 ชม. คลื่นไส้กลัวแสง อยากนอนนิ่งในห้องมืด",
+  "summary": [
+   "แกนของคำถาม: ปวด <b>orbital/temporal ข้างเดียว รุนแรงมาก + ipsilateral autonomic</b> (น้ำตา ตาแดง คัดจมูก ptosis/miosis) = <b>cluster headache</b> (TAC)",
+   "ICHD-3 cluster: 15–180 นาที วันเว้นวันถึง 8 ครั้ง/วัน · episodic (มี remission ≥3 เดือน) vs chronic · ชาย:หญิง ~3:1 สูบบุหรี่บ่อย",
+   "Acute: 100% O2 12–15 L/min non-rebreather 15–20 นาที · sumatriptan 6 mg SC หรือ zolmitriptan nasal",
+   "Preventive: verapamil 240–960 mg/วัน (EKG ดู PR/heart block) · transitional: prednisolone หรือ suboccipital steroid injection · ทางเลือก lithium, galcanezumab (episodic)",
+   "TAC อื่น: paroxysmal hemicrania (2–30 นาที บ่อย หญิงมากกว่า ตอบสนอง indomethacin ทั้งหมด) · SUNCT/SUNA (วินาที)",
+   "Migraine: 4–72 ชม. + nausea/photophobia/phonophobia · tension-type: สองข้าง รัด ไม่รุนแรง ไม่แย่ลงเมื่อเคลื่อนไหว",
+   "TAC ครั้งแรกหรือมีลักษณะไม่ตรงแบบ ควรทำ MRI brain/pituitary เพื่อตัด secondary cause (pituitary tumor, carotid dissection)"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ E ความมั่นใจสูง — ปวดรุนแรงรอบตาข้างเดียวเป็นพัก ๆ ร่วมกับน้ำตาไหลและตาแดงข้างเดียวกันคือ cluster headache ตามเกณฑ์ ICHD-3 ตรงกับเฉลยไฟล์ SI134 · การรักษาที่ไฟล์ระบุ (O2, sumatriptan, verapamil) สอดคล้องกับ AHS Guideline 2016 และ EAN Guideline on TACs 2023",
+  "mnemonic": "<b>Cluster = ผู้ชาย ตาแดงน้ำตาไหลข้างเดียว เดินวน 1 ชม. ตรงเวลาเดิม → O2 100% · Verapamil กัน</b>",
+  "guide": "International Classification of Headache Disorders, 3rd edition (ICHD-3, 2018) · AHS Evidence-Based Guideline: Treatment of Cluster Headache (Robbins et al., Headache 2016) · EAN Guideline on Management of Trigeminal Autonomic Cephalalgias (May et al., 2023)",
+  "variants": [
+   "ชายอายุ 32 ปี สูบบุหรี่ ตื่นตี 2 ทุกคืนมา 3 สัปดาห์ ปวดรอบตาขวารุนแรง 45 นาที น้ำตาไหล คัดจมูกขวา → acute ให้ 100% O2 ทาง non-rebreather",
+   "ผู้ป่วย cluster headache ช่วง cluster period ต้องการยาป้องกัน → verapamil พร้อมตรวจ EKG เมื่อปรับขนาดยา",
+   "หญิงอายุ 40 ปี ปวดรอบตาซ้ายข้างเดียว 10 นาที วันละ 15 ครั้ง มีน้ำตาไหล หายสนิทด้วย indomethacin → paroxysmal hemicrania",
+   "ผู้ป่วย cluster headache มี ischemic heart disease → หลีกเลี่ยง triptan ใช้ 100% O2 เป็นหลัก"
+  ]
+ },
+ "SI134|Ro401–404|NR10": {
+  "interp": "ชาย HT ที่กิน amlodipine มาด้วย<b>อ่อนแรงซีกซ้ายเฉียบพลัน</b> CT เห็น <b>right basal ganglia hemorrhage</b> BP 170/110 — ถามการจัดการความดันใน acute ICH ต้องรู้เป้าหมาย SBP และยาที่ควรใช้หรือห้ามใช้ แล้วเลือกจากช้อยที่มี (ไม่มี nicardipine/labetalol ให้เลือก)",
+  "why": "Basal ganglia (putamen) เป็นตำแหน่ง <b>hypertensive ICH</b> ที่พบบ่อยสุด จาก lipohyalinosis และ Charcot–Bouchard microaneurysm ของ lenticulostriate arteries · ใน 24 ชม.แรก ~1/3 มี <b>hematoma expansion</b> ซึ่งสัมพันธ์กับ SBP สูง · AHA/ASA ICH Guideline 2022: SBP <b>150–220 mmHg</b> ที่ไม่มีข้อห้าม การลดลงเป้า <b>~140 mmHg (คุมอยู่ 130–150)</b> ปลอดภัยและอาจช่วย functional outcome แต่<b>ห้ามลดต่ำกว่า 130</b> และหลีกเลี่ยงการลดฮวบ (&gt;70 mmHg ใน 1 ชม.) ซึ่งเพิ่ม AKI และอาจลด perfusion · ยาที่เหมาะคือ <b>titratable IV</b> ได้แก่ <b>nicardipine infusion</b> หรือ <b>labetalol</b> · ยาที่ไม่ควรใช้: <b>nitroprusside และ nitroglycerin</b> เป็น venodilator ขยายหลอดเลือดสมอง <b>เพิ่ม ICP</b> · nifedipine ออกฤทธิ์เร็วคาดเดาไม่ได้ ลดฮวบจนสมองขาดเลือด · amlodipine กินคุมไม่ได้แบบนาที · จึงเหลือ <b>monitor BP อย่างใกล้ชิด</b>เป็นตัวเลือกที่ไม่ก่ออันตรายที่สุด พร้อมคุม ICP, reverse anticoagulant และประเมินผ่าตัด · ไฟล์ SI134 เฉลย <b>D Monitor BP closely, withhold drugs</b> เป็น intended answer ของข้อสอบเก่า และ ⚠ ว่าแนวทาง AHA/ESO ปัจจุบันจะเลือก IV nicardipine ถ้ามีในช้อย",
+  "wrong": {
+   "A": "IV nitroglycerin เป็น venodilator เด่น ลด preload ใช้ใน <b>ACS และ acute pulmonary edema</b> · ใน ICH ทำให้หลอดเลือดสมองขยาย cerebral blood volume เพิ่มและ <b>ICP สูงขึ้น</b> จึงหลีกเลี่ยง · จะถูกถ้าเป็นชายอายุ 65 ปี BP 210/120 หอบเหนื่อยนอนราบไม่ได้ crepitation ทั้งสองปอด CXR เห็น pulmonary edema (hypertensive emergency with acute LV failure)",
+   "B": "Nifedipine แบบออกฤทธิ์เร็ว (อมใต้ลิ้นหรือ bolus) ลดความดันฮวบแบบคุมขนาดไม่ได้ ทำให้สมองและหัวใจขาดเลือด จึงเลิกใช้ใน hypertensive urgency/emergency ทุกชนิด · IV nifedipine bolus ไม่ใช่รูปแบบยาที่ใช้ในเวชปฏิบัติ · ไม่มีสถานการณ์ใดที่ nifedipine bolus เป็นคำตอบของการลดความดันเฉียบพลัน เพราะคาดเดาระดับ BP ไม่ได้ · ที่ใกล้เคียงคือ immediate-release oral nifedipine ใน severe hypertension ของหญิงตั้งครรภ์ตาม ACOG",
+   "C": "IV sodium nitroprusside ฤทธิ์แรงและ titrate ได้ดี แต่ขยายหลอดเลือดสมอง <b>เพิ่ม ICP</b> ลด autoregulation และเสี่ยง cyanide/thiocyanate toxicity เมื่อใช้นานหรือไตเสื่อม · จะถูกถ้าเป็นชายอายุ 55 ปี เจ็บหน้าอกทะลุหลังเฉียบพลัน BP 200/110 CTA เห็น type B aortic dissection หลังได้ IV esmolol ให้ HR &lt;60 แล้ว SBP ยังสูง",
+   "E": "Continue oral amlodipine เป็นการคุมความดันระยะยาว ออกฤทธิ์ช้า (peak 6–12 ชม.) ไม่สามารถ titrate ในระยะเฉียบพลันได้ และผู้ป่วย ICH อาจกลืนไม่ได้ · ยากินกลับมาใช้เมื่อพ้นระยะเฉียบพลันเพื่อ secondary prevention (เป้า &lt;130/80) · จะถูกถ้าเป็นชายรายเดิมในวันที่ 5 หลัง ICH อาการคงที่ กลืนได้ดี และเปลี่ยนจาก IV nicardipine มาเป็นยากินเพื่อคุมความดันระยะยาว"
+  },
+  "trap": "คนเลือก nitroprusside เพราะจำว่าเป็นยา hypertensive emergency ที่ titrate ได้ดีที่สุด — แต่ในโรคทางสมอง (ICH, ICP สูง) venodilator เพิ่ม ICP จึงไม่ใช้ · อีกกับดักคือรู้ว่าต้องลด SBP เป็น 140 แต่ไม่มี nicardipine/labetalol ในช้อย · ต้องตัดยาที่<b>เป็นอันตราย</b>ก่อน แล้วเลือกตัวที่ปลอดภัยที่สุด คือ monitor ใกล้ชิด",
+  "summary": [
+   "แกนของคำถาม: acute hypertensive ICH SBP 150–220 → <b>ลดเป้า ~140 (คุม 130–150) ด้วย titratable IV (nicardipine, labetalol)</b> · ห้ามต่ำกว่า 130 และหลีกเลี่ยงลดฮวบ",
+   "ตำแหน่ง hypertensive ICH: putamen/basal ganglia &gt; thalamus &gt; pons &gt; cerebellum · lobar ICH ในผู้สูงอายุ คิดถึง cerebral amyloid angiopathy",
+   "Hematoma expansion เกิดใน 24 ชม.แรก (~1/3) · spot sign ใน CTA บ่งความเสี่ยง · ICH score (GCS, volume ≥30 mL, IVH, infratentorial, อายุ ≥80) ใช้พยากรณ์",
+   "ยาที่เลี่ยงในโรคสมอง: nitroprusside, nitroglycerin (เพิ่ม ICP) · nifedipine ออกฤทธิ์เร็ว (ลดฮวบ)",
+   "การจัดการร่วม: reverse anticoagulant (warfarin → 4F-PCC + vitamin K · dabigatran → idarucizumab · factor Xa inhibitor → andexanet/PCC) · หยุด antiplatelet · หัวสูง 30° · คุม glucose ไข้",
+   "ผ่าตัด: cerebellar hemorrhage &gt;3 cm หรือกดก้านสมอง/hydrocephalus → evacuation · IVH + hydrocephalus → EVD",
+   "Secondary prevention หลัง ICH: BP เป้า &lt;130/80 ระยะยาว · stroke ชนิด ischemic ที่ไม่ได้ thrombolysis ยอมให้ BP ถึง 220/120 ได้ — คนละเป้ากับ ICH"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ D ความมั่นใจปานกลาง — ในบรรดาช้อยที่มี การ monitor ใกล้ชิดปลอดภัยที่สุด เพราะ nitroprusside/nitroglycerin เพิ่ม ICP nifedipine ลดฮวบ และ amlodipine กินคุมไม่ได้ ตรงกับเฉลยไฟล์ SI134 · แต่ตาม AHA/ASA ICH Guideline 2022 และ ESO ICH Guideline 2025 BP 170/110 ใน ICH ควรลด SBP ลงราว 140 ด้วย IV nicardipine หรือ labetalol ไม่ใช่เพียงเฝ้าดู ไฟล์เองก็ ⚠ ไว้ว่าถ้าช้อยมี nicardipine ให้เลือกตัวนั้น · คำว่า withhold drugs ควรเข้าใจว่าไม่ให้ยาในช้อยที่เป็นอันตราย",
+  "mnemonic": "<b>ICH: 140 เป้า · ห้ามต่ำกว่า 130 · Nicardipine/Labetalol ใช่ · Nitro ทั้งคู่ห้าม (ICP ขึ้น)</b>",
+  "guide": "2022 AHA/ASA Guideline for the Management of Patients With Spontaneous Intracerebral Hemorrhage (Greenberg et al., Stroke 2022) · European Stroke Organisation (ESO) Guidelines on the Management of Spontaneous Intracerebral Hemorrhage (2025 update) · INTERACT2 (NEJM 2013), ATACH-2 (NEJM 2016)",
+  "variants": [
+   "ชายอายุ 60 ปี putaminal ICH BP 190/110 → IV nicardipine infusion ไต่ระดับให้ SBP ~140 ภายใน 1–2 ชม. และไม่ต่ำกว่า 130",
+   "หญิงอายุ 70 ปี กิน warfarin INR 3.5 มี lobar ICH → หยุด warfarin ให้ 4-factor PCC ร่วมกับ vitamin K IV",
+   "ชายอายุ 65 ปี cerebellar hemorrhage 4 cm ซึมลง มี hydrocephalus → ส่งผ่าตัด suboccipital decompression/evacuation",
+   "ผู้ป่วย acute ischemic stroke นอกหน้าต่าง thrombolysis BP 200/105 ไม่มีข้อบ่งชี้อื่น → ไม่ต้องลดความดัน ยอมให้ถึง 220/120 (permissive hypertension)"
+  ]
+ },
+ "SI134|Ro401–404|NR11": {
+  "interp": "ผู้ป่วยปวดศีรษะที่<b>แย่ลงเมื่อนอนราบ</b> และ<b>อาเจียนโดยไม่มีคลื่นไส้นำ</b> — ถามภาวะเบื้องหลัง ต้องจำ red flag ของ secondary headache ที่บ่งความดันในกะโหลกสูง ซึ่งต้องทำภาพสมองด่วน",
+  "why": "เมื่อนอนราบ venous return จากสมองลดลง ศีรษะอยู่ระดับเดียวกับหัวใจ และขณะหลับมี <b>hypoventilation → PaCO2 สูง → cerebral vasodilation</b> ปริมาตรเลือดในสมองจึงเพิ่ม ในคนที่ intracranial compliance ต่ำ ICP จึงสูงขึ้นมาก → <b>ปวดมากตอนเช้าตื่นนอน/นอนราบ</b> แย่ลงเมื่อไอ จาม เบ่ง (Valsalva) · ICP สูงกระตุ้น <b>area postrema</b> ที่พื้น fourth ventricle โดยตรง → <b>อาเจียนพุ่งโดยไม่คลื่นไส้นำ</b> (projectile vomiting) · อาการร่วม: <b>papilledema</b>, CN VI palsy (false localizing sign), ซึมลง และ <b>Cushing triad</b> (HT, bradycardia, irregular respiration) ในระยะท้าย · สาเหตุ: <b>mass</b> (tumor, abscess, hematoma), <b>hydrocephalus</b>, cerebral venous sinus thrombosis, <b>idiopathic intracranial hypertension</b> (หญิงอ้วนวัยเจริญพันธุ์) · ต้องทำ <b>CT/MRI brain ก่อน</b> lumbar puncture เสมอ · red flag อื่นตาม SNNOOP10 เช่น ไข้ ไม่มีภูมิคุ้มกัน neuro deficit ปวดครั้งแรกหลังอายุ 50 · ไฟล์ SI134 เฉลย <b>B Raised intracranial pressure</b> โดยระบุ <b>\"often without preceding nausea, early morning\"</b> และให้ urgent imaging",
+  "wrong": {
+   "A": "Migraine without aura ปวดตุบ ๆ 4–72 ชม. มัก<b>มีคลื่นไส้นำก่อนอาเจียน</b> กลัวแสงเสียง ปวดแย่ลงเมื่อเคลื่อนไหว และ<b>ดีขึ้นเมื่อได้นอนพัก</b>ในห้องมืด ไม่ได้แย่ลงจากท่านอน · จะถูกถ้าเป็นหญิงอายุ 22 ปี ปวดตุบ ๆ ข้างขวาเป็นครั้ง ๆ เดือนละ 2 ครั้ง คลื่นไส้แล้วอาเจียน กลัวแสง นอนพักในห้องมืดแล้วดีขึ้น ตรวจระบบประสาทปกติ",
+   "C": "Occipital neuralgia เป็นปวดแปล๊บเป็นวินาทีตามแนว occipital nerve ท้ายทอยร้าวขึ้นกระหม่อม กดเจ็บที่ nerve exit ไม่มีอาเจียนหรือ positional pattern · จะถูกถ้าเป็นชายอายุ 55 ปี มี cervical spondylosis ปวดแปล๊บเหมือนไฟช็อตที่ท้ายทอยซ้ายร้าวขึ้นกลางศีรษะ แตะหนังศีรษะแล้วเจ็บ อาการหายด้วย occipital nerve block",
+   "D": "Cluster headache ปวดรุนแรงรอบตาข้างเดียว 15–180 นาที มีน้ำตาไหลตาแดงข้างเดียวกัน มักเกิดตอนกลางคืนเวลาเดิม แต่<b>ไม่ได้เกิดจากท่านอน</b>และไม่มีอาเจียนพุ่ง ผู้ป่วยมักลุกเดินไปมา · จะถูกถ้าเป็นชายอายุ 30 ปี ตื่นกลางดึกด้วยปวดรอบตาซ้ายรุนแรง 1 ชม. น้ำตาไหล คัดจมูกซ้าย เป็นทุกคืนมา 2 สัปดาห์",
+   "E": "Tension-type headache ปวดรัดสองข้าง ไม่รุนแรง <b>ไม่มีคลื่นไส้อาเจียน</b> และไม่แย่ลงตามท่า สัมพันธ์กับความเครียดและกล้ามเนื้อคอบ่าตึง · จะถูกถ้าเป็นนักศึกษาอายุ 21 ปี ช่วงสอบปวดตื้อรัดรอบศีรษะตอนบ่าย ไม่คลื่นไส้ ไม่กลัวแสง ตรวจระบบประสาทปกติ กินพาราเซตามอลแล้วดีขึ้น"
+  },
+  "trap": "คนเลือก migraine เพราะมีปวดศีรษะร่วมกับอาเจียน — ตัวแยกคือ <b>ทิศของท่า + ลักษณะอาเจียน</b>: migraine ดีขึ้นเมื่อนอนพักและมีคลื่นไส้นำ · ICP สูงแย่ลงเมื่อนอนราบ/ตอนเช้า/ไอเบ่ง และอาเจียนพุ่งไม่มีคลื่นไส้ · ส่วนปวดที่แย่ลงเมื่อลุกนั่งยืนและดีขึ้นเมื่อนอนคือ <b>intracranial hypotension</b> (post-dural puncture, CSF leak) ซึ่งตรงข้ามกัน",
+  "summary": [
+   "แกนของคำถาม: ปวดศีรษะ<b>แย่ลงเมื่อนอนราบ/ตอนเช้า/ไอเบ่ง</b> + อาเจียนพุ่งไม่คลื่นไส้ = <b>raised ICP</b> → CT/MRI brain ด่วน",
+   "กลไก: นอนราบ venous return ลด + hypoventilation ขณะหลับ → CO2 สูง → vasodilation → ICP เพิ่ม · area postrema ถูกกระตุ้นตรง → อาเจียนไม่มีคลื่นไส้",
+   "Sign: papilledema, CN VI palsy, ซึม · Cushing triad (HT, bradycardia, irregular breathing) = ใกล้ herniation",
+   "สาเหตุ: brain tumor, abscess, subdural hematoma, hydrocephalus, CVST, IIH (หญิงอ้วน ตามัวชั่วครู่ ได้ยินเสียงฟู่ตามชีพจร opening pressure &gt;25 cmH2O)",
+   "Red flags (SNNOOP10): systemic symptom/ไข้, neoplasm history, neuro deficit, onset ฟ้าผ่า, older &gt;50, pattern change, positional, precipitated by Valsalva, papilledema, pregnancy, immunocompromise, painkiller overuse",
+   "ห้ามเจาะหลังก่อนภาพสมองเมื่อสงสัย mass หรือ ICP สูง · รักษาเบื้องต้น: หัวสูง 30°, osmotherapy (mannitol 0.5–1 g/kg หรือ hypertonic saline), dexamethasone ถ้าเป็น vasogenic edema จาก tumor",
+   "Intracranial hypotension ตรงข้าม: แย่เมื่อลุกยืน ดีขึ้นเมื่อนอน · MRI เห็น pachymeningeal enhancement · รักษาด้วย epidural blood patch"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ B ความมั่นใจสูง — ปวดศีรษะที่แย่ลงเมื่อนอนราบร่วมกับอาเจียนไม่มีคลื่นไส้นำเป็น red flag คลาสสิกของ ICP สูง ตรงกับเฉลยไฟล์ SI134 และหลัก SNNOOP10 (Do et al., Neurology 2019) · ข้อนี้ถามภาวะเบื้องหลังจึงตอบเป็นกลไก ส่วนขั้นตอนถัดไปคือภาพสมองก่อน LP เสมอ",
+  "mnemonic": "<b>นอนแล้วปวด = ความดันสูง · ลุกแล้วปวด = ความดันต่ำ (CSF leak) · อาเจียนพุ่งไม่คลื่นไส้ = area postrema</b>",
+  "guide": "SNNOOP10 list of red flags for secondary headache (Do et al., Neurology 2019) · International Classification of Headache Disorders, 3rd edition (ICHD-3, 2018) · Harrison's Principles of Internal Medicine 21e (2022)",
+  "variants": [
+   "หญิงอายุ 28 ปี BMI 35 ปวดศีรษะทุกเช้า ตามัวชั่วครู่ เห็นภาพซ้อน papilledema ทั้งสองข้าง MRI ปกติ → idiopathic intracranial hypertension ยืนยันด้วย LP opening pressure แล้วให้ acetazolamide และลดน้ำหนัก",
+   "ชายอายุ 60 ปี ปวดศีรษะแย่ลงตอนเช้า 1 เดือน แขนขวาอ่อนแรงทีละน้อย → สงสัย brain tumor ทำ MRI brain with contrast",
+   "หญิงหลังได้ spinal anesthesia 2 วัน ปวดศีรษะเมื่อลุกนั่ง หายเมื่อนอน → post-dural puncture headache พิจารณา epidural blood patch",
+   "หญิงหลังคลอด 1 สัปดาห์ ปวดศีรษะรุนแรงขึ้นเรื่อย ๆ ชัก papilledema → cerebral venous sinus thrombosis ทำ MR venography"
+  ]
+ },
+ "SI134|Ro401–404|NR12": {
+  "interp": "ผู้ป่วยมี<b>กระตุกซ้ำ ๆ ที่แขนและขาซ้าย 5–30 นาที</b> รู้สึกตัวดีตลอด และหลังจบมี<b>อ่อนแรงชั่วคราวของแขนขาข้างนั้น</b> — ถามการวินิจฉัย ต้องจับว่า postictal weakness (Todd paralysis) ยืนยันว่าเป็นชักชนิด focal และ awareness ที่คงอยู่บอกว่าเป็นชนิด aware",
+  "why": "อาการกระตุกจังหวะ (clonic) จำกัดซีกเดียวที่เกิดเป็น episode แล้วตามด้วย <b>Todd paralysis</b> คือหลักฐานว่าเกิดจาก <b>cortical epileptic discharge</b> — Todd paralysis เกิดจาก neuronal exhaustion/ภาวะยับยั้งหลังชักใน motor cortex ซีกตรงข้าม อ่อนแรงอยู่เป็นนาทีถึงชั่วโมง (ส่วนใหญ่หายใน 15 ชม. ไม่เกิน 48 ชม.) · เมื่อ <b>awareness คงอยู่</b>ตลอด = <b>focal aware motor seizure</b> (simple partial) · ระยะเวลาที่ยาวถึง 5–30 นาทีต้องระวัง เพราะ focal seizure ที่ต่อเนื่องนานเป็น <b>focal status epilepticus</b> (ILAE 2015 กำหนด t1 = 10 นาทีสำหรับชนิด impaired awareness และจัด focal motor SE แบบรู้ตัวไว้ในกลุ่มเดียวกัน) จึงควรเริ่ม benzodiazepine และยากันชัก · การแยก Todd paralysis จาก stroke สำคัญมาก: ถ้าไม่มีประวัติชักที่เห็นชัด อ่อนแรงเฉียบพลันอาจเป็น <b>stroke mimic</b> หรือ stroke ที่มีชักตอนเริ่มก็ได้ ต้องทำภาพสมองและพิจารณาให้ดีก่อน thrombolysis · ผู้ใหญ่ที่ชักแบบ focal ต้องทำ MRI brain และ EEG · ไฟล์ SI134 เฉลย <b>E Simple partial seizure</b> โดยระบุว่าอ่อนแรงชั่วคราวคือ <b>\"Todd paralysis\"</b> และ hemiballismus/hemichorea ไม่ตามด้วย Todd paralysis",
+  "wrong": {
+   "A": "Hemichorea คือการเคลื่อนไหวไม่เป็นจังหวะ ไหลต่อเนื่องเหมือนเต้นรำ ไม่ stereotyped ของครึ่งซีก จาก lesion ที่ basal ganglia ซีกตรงข้าม พบบ่อยใน <b>nonketotic hyperglycemia</b> และ stroke เป็นต่อเนื่องไม่ใช่เป็นพักแล้วตามด้วยอ่อนแรง · จะถูกถ้าเป็นหญิงอายุ 75 ปี DM น้ำตาล 500 ไม่มี ketone มีมือแขนขาซ้ายบิดไปมาไม่หยุดหลายวัน CT เห็น hyperdensity ที่ putamen ขวา ดีขึ้นเมื่อคุมน้ำตาล",
+   "B": "Hemiballismus คือการเหวี่ยงแขนขาซีกเดียวแรงเป็นวงกว้างจาก proximal joint ต่อเนื่องขณะตื่น หายเวลาหลับ เกิดจาก lesion ที่ <b>subthalamic nucleus ซีกตรงข้าม</b> ไม่มี postictal weakness · จะถูกถ้าเป็นชายอายุ 68 ปี HT มีแขนขวาเหวี่ยงแรงอย่างควบคุมไม่ได้ตลอดวันมา 3 วัน MRI เห็น lacunar infarct ที่ subthalamic nucleus ซ้าย",
+   "C": "Complex partial seizure (focal impaired awareness) ผู้ป่วยเหม่อ ไม่ตอบสนอง มี automatism และจำเหตุการณ์ไม่ได้ อาจมี Todd paralysis ได้เช่นกันแต่ awareness ต้องเสีย · รายนี้รู้ตัวตลอด · จะถูกถ้าเป็นชายอายุ 35 ปี มีอาการกระตุกแขนซ้ายร่วมกับจ้องนิ่ง เรียกไม่ตอบ เคี้ยวปาก 2 นาที หลังจากนั้นงงและจำเหตุการณ์ไม่ได้",
+   "D": "Generalized tonic-clonic seizure หมดสติตั้งแต่ต้น เกร็งแล้วกระตุกทั้งสองข้าง ตามด้วย postictal confusion/หลับลึก ไม่ใช่รู้ตัวดีและเป็นซีกเดียว · จะถูกถ้าเป็นหญิงอายุ 20 ปี juvenile myoclonic epilepsy อดนอนแล้วล้มหมดสติ เกร็งกระตุกทั้งตัว 90 วินาที กัดลิ้นด้านข้าง ตื่นมาสับสนและปวดกล้ามเนื้อ"
+  },
+  "trap": "คนเลือก complex partial เพราะเห็นว่ามีอาการหลังชัก (postictal) หรือเลือก hemiballismus/hemichorea เพราะเป็นการเคลื่อนไหวครึ่งซีก — แต่ <b>Todd paralysis ยืนยันว่าเป็นชัก</b> (movement disorder ไม่มี) และ<b>คำว่า complex อิงจาก awareness</b> ไม่ใช่ความยาวหรืออาการหลังชัก · รู้ตัวตลอด = simple partial แม้จะชักนานและมีอ่อนแรงตามมา",
+  "summary": [
+   "แกนของคำถาม: กระตุกครึ่งซีก + <b>รู้ตัวตลอด</b> + <b>Todd paralysis</b> หลังจบ = <b>focal aware motor seizure (simple partial)</b> จาก motor cortex ซีกตรงข้าม",
+   "Todd paralysis: อ่อนแรงชั่วคราวหลังชักในส่วนที่ชัก หายในชั่วโมงถึง 48 ชม. · ถ้าไม่หายต้องหา structural lesion เช่น stroke, tumor",
+   "การตั้งชื่อ ILAE 2017: simple partial → focal aware · complex partial → focal impaired awareness · secondary generalized → focal to bilateral tonic-clonic",
+   "Status epilepticus ILAE 2015: convulsive t1 = 5 นาที · focal with impaired awareness t1 = 10 นาที → เริ่มรักษา · focal ที่ยาว 5–30 นาทีจึงต้องให้ยาหยุดชัก",
+   "Stroke mimic ที่พบบ่อย: seizure + Todd paralysis, hypoglycemia, migraine with aura, conversion · ตรวจ glucose ทุกรายก่อนตัดสิน thrombolysis",
+   "Movement disorder ครึ่งซีก (hemiballismus, hemichorea) ไม่มี postictal phase · nonketotic hyperglycemia ทำได้ทั้ง hemichorea และ focal seizure (epilepsia partialis continua)",
+   "ตรวจหาสาเหตุ focal seizure ในผู้ใหญ่: glucose, Na, Ca, MRI brain, EEG · ในไทยนึกถึง neurocysticercosis และ tuberculoma ด้วย"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ E ความมั่นใจสูง — กระตุกครึ่งซีกโดยรู้ตัวและมี Todd paralysis ตามมาคือ focal aware motor seizure ตรงกับเฉลยไฟล์ SI134 · ข้อควรระวังตาม ILAE 2015 คือถ้าชักยาวถึง 10–30 นาทีจริงต้องถือว่าเป็น focal status epilepticus และให้ benzodiazepine ร่วมกับยากันชัก ไม่ใช่เพียงวินิจฉัยแล้วรอ",
+  "mnemonic": "<b>ชักแล้วอ่อนแรง = Todd (ยืนยันว่าชัก) · รู้ตัว = Simple · เหม่อจำไม่ได้ = Complex</b>",
+  "guide": "ILAE 2017 Operational Classification of Seizure Types (Fisher et al., Epilepsia 2017) · ILAE Definition and Classification of Status Epilepticus (Trinka et al., Epilepsia 2015) · AHA/ASA 2019 Guidelines for Early Management of Acute Ischemic Stroke",
+  "variants": [
+   "ชายอายุ 50 ปี ชักกระตุกแขนขวา รู้ตัวดี แล้วแขนขวาอ่อนแรง 3 ชม. ก่อนหายสนิท glucose ปกติ MRI ไม่มี infarct → Todd paralysis หลัง focal aware seizure",
+   "หญิงอายุ 70 ปี อ่อนแรงซีกซ้ายตื่นมาพบ ไม่มีใครเห็นชัก มีรอยกัดลิ้น → ต้องแยก stroke กับ Todd paralysis ด้วย CT/CTA และ MRI DWI ก่อนตัดสินใจ thrombolysis",
+   "ผู้ป่วยกระตุกแขนซ้ายต่อเนื่อง 15 นาที ยังรู้ตัว → focal status epilepticus ให้ IV lorazepam/diazepam แล้วตามด้วย levetiracetam หรือ phenytoin",
+   "ชายอายุ 30 ปี ชาวชนบท ชักกระตุกแขนขวา CT เห็น cyst เล็กที่มี scolex และจุดหินปูนหลายจุด → neurocysticercosis"
+  ]
+ },
+ "SI134|Ro401–404|NR13": {
+  "interp": "ชายอายุ 68 ปี <b>แขนขวาอ่อนแรงทันที 10 นาทีแล้วหายสนิท</b> CT ไม่มีเลือดออก EKG sinus rhythm และ<b>ไม่พบ cardioembolic source</b> — เป็น <b>TIA ชนิด non-cardioembolic</b> ถามยาที่เริ่มเพื่อ secondary prevention ต้องเลือกระหว่าง antiplatelet, anticoagulant และ thrombolysis ตามกลไก",
+  "why": "<b>TIA</b> (นิยามแบบ tissue-based) คือ focal neurological deficit จาก ischemia ที่หายภายใน 24 ชม. (ส่วนใหญ่ &lt;1 ชม.) และ<b>ไม่มี infarct ใน MRI DWI</b> · ความเสี่ยง stroke หลัง TIA สูงที่สุดใน <b>48 ชม.–7 วันแรก</b> (~5–10% ใน 90 วันถ้าไม่รักษา) จึงต้องประเมินด่วน · <b>ABCD2</b> ของชายรายนี้: Age ≥60 (1) + Clinical unilateral weakness (2) + Duration 10–59 นาที (1) = อย่างน้อย 4 → <b>high-risk TIA</b> · กลไก non-cardioembolic (large artery atherosclerosis, small vessel) เกิดจาก <b>platelet-rich thrombus</b> จึงรักษาด้วย <b>antiplatelet</b>: <b>aspirin 160–325 mg loading แล้ว 81–325 mg/วัน</b> · TIA high-risk (ABCD2 ≥4) หรือ minor stroke (NIHSS ≤3) ให้ <b>DAPT aspirin + clopidogrel (loading 300 mg) 21 วัน</b> แล้วเหลือยาเดียว (CHANCE, POINT) · ร่วมกับ <b>high-intensity statin</b> (เป้า LDL &lt;70 mg/dL), BP &lt;130/80, หยุดบุหรี่ และหา carotid stenosis (≥70% symptomatic → CEA ภายใน 2 สัปดาห์) · ไฟล์ SI134 เฉลย <b>A Oral aspirin</b> และเขียนเพิ่มว่า <b>\"dual antiplatelet aspirin + clopidogrel for 21 days in high-risk minor stroke/TIA\"</b> plus statin",
+  "wrong": {
+   "B": "Heparin infusion (full anticoagulation) ไม่มีประโยชน์ใน non-cardioembolic TIA/stroke เพิ่ม hemorrhagic transformation และเลือดออกโดยไม่ลด recurrent stroke (IST trial) · ใช้ในภาวะ thrombosis ทางหลอดเลือดดำ · จะถูกถ้าเป็นหญิงอายุ 30 ปี หลังคลอดกินยาคุม ปวดศีรษะรุนแรงขึ้นเรื่อย ๆ ชัก MRV เห็น superior sagittal sinus thrombosis (CVST) ให้ heparin แม้มี venous hemorrhage",
+   "C": "ไม่ให้ antithrombotic เลยหลัง TIA ทั้งที่ความเสี่ยง stroke สูงที่สุดในสัปดาห์แรก เป็นการปล่อยโอกาสป้องกัน (aspirin เริ่มเร็วลด early recurrent stroke ได้มาก) · ไม่ให้ antithrombotic เมื่อมีเลือดออก · จะถูกถ้าเป็นชายอายุ 68 ปี อ่อนแรงแขนขวาเฉียบพลัน CT พบ intracerebral hemorrhage ที่ thalamus ซ้าย (ห้าม antiplatelet ระยะเฉียบพลัน)",
+   "D": "Alteplase (rtPA) ใช้ใน acute ischemic stroke ที่<b>ยังมี deficit ซึ่งทำให้พิการ</b> ภายใน 4.5 ชม. · TIA ที่หายสนิทแล้วไม่มีอะไรให้สลาย ความเสี่ยงเลือดออกจึงไม่คุ้ม · จะถูกถ้าเป็นชายอายุ 68 ปี อ่อนแรงแขนขาขวาและพูดไม่ได้มา 2 ชม. ยังไม่ดีขึ้น NIHSS 10 CT ไม่มีเลือดออก BP 170/95 ไม่มีข้อห้าม (หรือ tenecteplase 0.25 mg/kg)",
+   "E": "Warfarin (หรือ DOAC) ใช้ป้องกัน stroke เมื่อกลไกเป็น <b>cardioembolic</b> เช่น AF, mechanical valve, LV thrombus · ใน non-cardioembolic เปรียบเทียบกับ aspirin แล้วไม่ดีกว่าแต่เลือดออกมากกว่า (WARSS, WASID) · จะถูกถ้าเป็นหญิงอายุ 60 ปี rheumatic moderate–severe mitral stenosis มี AF แล้วเกิด TIA แขนขวาอ่อนแรง 15 นาที (ข้อบ่งชี้ warfarin ไม่ใช่ DOAC)"
+  },
+  "trap": "คนเลือก heparin หรือ warfarin เพราะคิดว่า TIA ต้องการยาต้านลิ่มเลือดที่แรงกว่า หรือเลือก alteplase เพราะเป็น stroke เฉียบพลัน — หลักคือ <b>เลือกยาตามกลไก</b>: arterial/atherosclerotic = antiplatelet · cardioembolic (AF, valve) = anticoagulant · deficit ยังอยู่ในหน้าต่าง = thrombolysis · TIA หายแล้วไม่มี cardioembolic source จึงเป็น aspirin (± clopidogrel 21 วันถ้า high risk)",
+  "summary": [
+   "แกนของคำถาม: <b>non-cardioembolic TIA → antiplatelet</b> (aspirin) · high-risk TIA (ABCD2 ≥4) หรือ minor stroke NIHSS ≤3 → <b>DAPT aspirin + clopidogrel 21 วัน</b> แล้วยาเดียวต่อ",
+   "ABCD2: Age ≥60 (1), BP ≥140/90 (1), Clinical: unilateral weakness (2)/speech alone (1), Duration ≥60 (2)/10–59 นาที (1), Diabetes (1) · ≥4 = high risk",
+   "ความเสี่ยง stroke หลัง TIA สูงสุดใน 48 ชม. → ประเมินและเริ่มยาภายใน 24 ชม. · ทำ MRI DWI, carotid imaging, EKG ± Holter หา paroxysmal AF",
+   "Cardioembolic (AF) → DOAC ดีกว่า warfarin ยกเว้น mechanical valve และ moderate–severe mitral stenosis ที่ต้องใช้ warfarin",
+   "Symptomatic carotid stenosis 70–99% → carotid endarterectomy ภายใน 2 สัปดาห์ · 50–69% พิจารณาตามผู้ป่วย",
+   "Risk factor: high-intensity statin (LDL &lt;70 mg/dL), BP &lt;130/80, หยุดบุหรี่, คุมเบาหวาน, ออกกำลังกาย",
+   "Thrombolysis (alteplase 0.9 mg/kg หรือ tenecteplase 0.25 mg/kg) ภายใน 4.5 ชม. เฉพาะ disabling deficit ที่ยังอยู่ · ไม่ใช้ใน TIA ที่หายแล้ว"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ A ความมั่นใจสูง — TIA ไม่มี cardioembolic source ต้องเริ่ม antiplatelet ทันที ตรงกับเฉลยไฟล์ SI134 · ตาม AHA/ASA 2021 Secondary Stroke Prevention Guideline และ ESO 2021 ชายรายนี้ ABCD2 ≥4 จึงควรได้ aspirin ร่วมกับ clopidogrel 21 วัน แต่ในช้อยมีเฉพาะ aspirin จึงเป็นคำตอบที่ถูกที่สุด",
+  "mnemonic": "<b>Artery = Antiplatelet · AF/วาล์ว = Anticoagulant · ABCD2 ≥4 = Aspirin + Clopidogrel 21 วัน</b>",
+  "guide": "2021 AHA/ASA Guideline for the Prevention of Stroke in Patients With Stroke and TIA (Kleindorfer et al., Stroke 2021) · ESO Guideline on Management of TIA (Fonseca et al., 2021) · CHANCE (NEJM 2013), POINT (NEJM 2018)",
+  "variants": [
+   "หญิงอายุ 72 ปี พูดไม่ชัดและแขนซ้ายอ่อนแรง 30 นาทีแล้วหาย BP 160/90 DM → ABCD2 = 6 high-risk TIA ให้ aspirin + clopidogrel loading แล้วต่อ 21 วัน",
+   "ชายอายุ 75 ปี TIA และ Holter พบ paroxysmal AF → เริ่ม DOAC (apixaban) แทน antiplatelet",
+   "ชายอายุ 66 ปี TIA ตามัวข้างขวาชั่วคราว (amaurosis fugax) carotid duplex พบ right ICA stenosis 80% → carotid endarterectomy ภายใน 2 สัปดาห์",
+   "ผู้ป่วย minor ischemic stroke NIHSS 2 มาภายใน 3 ชม. อาการไม่ทำให้พิการ → DAPT ดีกว่าการให้ alteplase (PRISMS, ARAMIS)"
+  ]
+ },
+ "SI134|Ro401–404|NR14": {
+  "interp": "หญิงอายุ 72 ปี คัดกรอง cognition ในการตรวจสุขภาพประจำปี <b>TMSE 26/30</b> ทำ ADL ได้เองทั้งหมด และ<b>ไม่มีอาการบ่นเรื่องความจำ</b> — ถามการจัดการ ต้องรู้ว่าคะแนนนี้อยู่ในช่วงปกติ และ dementia ต้องอาศัยการเสีย function ไม่ใช่ตัวเลขอย่างเดียว",
+  "why": "การวินิจฉัย <b>dementia</b> ต้องมีทั้ง <b>cognitive decline จากระดับเดิม</b> (ประวัติจากผู้ป่วยหรือญาติ + การทดสอบ) และ <b>เสียความเป็นอิสระในกิจวัตร</b> · <b>TMSE</b> (Thai Mental State Examination) เต็ม 30 ใช้จุดตัด <b>≤23 ว่าผิดปกติ</b> คะแนน 26 จึงอยู่ในเกณฑ์ปกติ · เธอไม่มี subjective complaint ไม่มีญาติสังเกตความเปลี่ยนแปลง และทำ ADL ครบ จึงไม่เข้า dementia หรือแม้แต่ MCI (ซึ่งต้องมี concern เรื่อง cognition + ผลทดสอบต่ำกว่าวัย + function คงอยู่) · USPSTF 2020 ระบุว่าหลักฐานไม่พอที่จะแนะนำหรือคัดค้านการคัดกรอง cognitive impairment ในผู้สูงอายุที่ไม่มีอาการ (I statement) และ<b>การรักษาด้วยยาในคนไม่มีอาการไม่มีประโยชน์</b> · สิ่งที่ควรทำคือ <b>แจ้งว่าปกติ ติดตามและประเมินซ้ำ</b> (เช่นทุกปี หรือเมื่อมีอาการ) ควบคุมปัจจัยเสี่ยงที่แก้ได้ (HT, DM, ได้ยินลดลง, ไม่ออกกำลังกาย, สูบบุหรี่, แยกตัวจากสังคม) · หมายเหตุว่า MMSE/TMSE ไม่ไวต่อ MCI ถ้าสงสัยจริงใช้ <b>MoCA</b> · ไฟล์ SI134 เฉลย <b>E Follow up and reassess</b> โดยเขียนว่า <b>\"TMSE 26/30 (normal) in an independent older woman without cognitive complaints does not indicate dementia or MCI\"</b>",
+  "wrong": {
+   "A": "Severe dementia คือเสีย BADL (อาบน้ำ แต่งตัว กินข้าว ขับถ่าย) ต้องมีคนดูแลตลอด สื่อสารได้น้อย คะแนน MMSE มักต่ำกว่า 10 · หญิงคนนี้คะแนนปกติและทำทุกอย่างเองได้ · จะถูกถ้าเป็นหญิงอายุ 86 ปี Alzheimer 8 ปี จำลูกไม่ได้ พูดได้ไม่กี่คำ ต้องป้อนข้าวและใส่ผ้าอ้อม TMSE 6/30",
+   "B": "Antipsychotic ใช้เฉพาะ psychosis หรือ behavioral and psychological symptoms of dementia (BPSD) ที่รุนแรงเป็นอันตรายหลังแนวทางที่ไม่ใช้ยาล้มเหลว และมี black box warning เพิ่มการเสียชีวิตและ stroke ในผู้สูงอายุ dementia · จะถูกถ้าเป็นชายอายุ 80 ปี Alzheimer ระยะ moderate มีหูแว่วระแวงว่าภรรยาวางยา ทำร้ายคนในบ้าน แก้สาเหตุและปรับสิ่งแวดล้อมแล้วไม่ดีขึ้น (risperidone หรือ quetiapine ขนาดต่ำระยะสั้น)",
+   "C": "Donepezil (acetylcholinesterase inhibitor) ใช้ใน Alzheimer dementia ระดับ mild ถึง severe ช่วยอาการเล็กน้อย ไม่มีประโยชน์ใน cognition ปกติหรือ MCI และมีผลข้างเคียง bradycardia คลื่นไส้ ท้องเสีย ฝันร้าย · จะถูกถ้าเป็นหญิงอายุ 76 ปี ความจำแย่ลงต่อเนื่อง 2 ปี เริ่มจ่ายเงินและกินยาเองไม่ถูก TMSE 20 ตรวจหาสาเหตุแก้ได้แล้วปกติ",
+   "D": "Alzheimer disease ทางคลินิกต้องมี dementia (หรืออย่างน้อย MCI) ที่ค่อย ๆ แย่ลงแบบ amnestic · การวินิจฉัยจาก biomarker อย่างเดียวในคนไม่มีอาการยังไม่ใช้ในเวชปฏิบัติ · หญิงคนนี้ cognition ปกติ · จะถูกถ้าเป็นหญิงอายุ 74 ปี ลืมเหตุการณ์ใหม่และถามซ้ำบ่อยมา 2 ปี เริ่มจัดยาเองไม่ได้ TMSE 21 MRI เห็น hippocampal atrophy ผลเลือดหาสาเหตุอื่นปกติ"
+  },
+  "trap": "คนเห็นว่าคะแนนไม่เต็ม 30 หรือเห็นผู้สูงอายุแล้วรีบวินิจฉัยหรือให้ยา — หลักคือ <b>ตัวเลขต้องเทียบกับจุดตัดและการศึกษา</b> และ <b>dementia ต้องมีการเสีย function</b> · TMSE 26 + ADL ครบ + ไม่มีอาการ = ปกติ ไม่ใช่โรค การให้ยาในคนไม่ป่วยมีแต่ผลข้างเคียง · ทางเลือกที่ถูกคือแจ้งผล ติดตาม และลดปัจจัยเสี่ยง",
+  "summary": [
+   "แกนของคำถาม: TMSE 26/30 (เกินจุดตัด ≤23) + ADL ครบ + ไม่มีอาการ = <b>cognition ปกติ</b> → <b>follow up and reassess</b> ไม่ต้องวินิจฉัยหรือให้ยา",
+   "Dementia = cognitive decline + เสีย function (IADL) · MCI = cognitive concern + ทดสอบต่ำกว่าวัย + function คงอยู่ · ปกติ = ไม่มีทั้งสองอย่าง",
+   "เครื่องมือ: TMSE/MMSE (จุดตัดขึ้นกับการศึกษา) · MoCA ไวต่อ MCI กว่า · Mini-Cog คัดกรองเร็ว 3 นาที",
+   "USPSTF 2020: หลักฐานไม่พอเรื่องคัดกรอง cognitive impairment ในผู้สูงอายุไม่มีอาการ (I statement) · ควรประเมินเมื่อผู้ป่วยหรือญาติกังวล",
+   "Lancet Commission 2024: ปัจจัยเสี่ยงที่แก้ได้ 14 อย่าง เช่น การศึกษาน้อย ได้ยินลดลง LDL สูง HT DM สูบบุหรี่ อ้วน ไม่ออกกำลังกาย ซึมเศร้า แยกตัว สุรา มลพิษ การมองเห็นลดลง → ป้องกันได้ราว 45%",
+   "Cholinesterase inhibitor (donepezil, rivastigmine, galantamine) ใช้ใน AD dementia · ไม่แนะนำใน MCI · memantine ใน moderate–severe",
+   "Antipsychotic ใน dementia มี black box warning (เสียชีวิตและ stroke เพิ่ม) ใช้เฉพาะ BPSD รุนแรงหลัง non-pharmacologic ล้มเหลว"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ E ความมั่นใจสูง — TMSE 26 อยู่ในเกณฑ์ปกติ และไม่มีทั้ง cognitive complaint และการเสีย function จึงไม่มีการวินิจฉัยหรือยาที่ต้องให้ ตรงกับเฉลยไฟล์ SI134 · สอดคล้องกับ USPSTF 2020 ที่ไม่สนับสนุนการรักษาในคนที่คัดกรองแล้วไม่มีอาการ และ Lancet Commission 2024 ที่เน้นลดปัจจัยเสี่ยงระหว่างติดตาม",
+  "mnemonic": "<b>คะแนนดี + ทำเองได้ + ไม่บ่น = ปกติ → นัดตามดู ไม่ต้องยา</b>",
+  "guide": "USPSTF Recommendation Statement: Screening for Cognitive Impairment in Older Adults (JAMA 2020) · Lancet Commission on Dementia Prevention, Intervention, and Care (Livingston et al., 2024) · NIA-AA Diagnostic Guidelines for MCI due to AD (Albert et al., 2011)",
+  "variants": [
+   "ชายอายุ 70 ปี ลูกสาวสังเกตว่าลืมนัดบ่อยขึ้นใน 1 ปี MoCA 23 แต่ยังทำทุกอย่างเองได้ → MCI ติดตามทุก 6–12 เดือน ไม่ต้องเริ่ม donepezil",
+   "หญิงอายุ 68 ปี จบ ป.4 TMSE 22 ทำ ADL ได้เองทั้งหมด ไม่มีใครสังเกตความเปลี่ยนแปลง → แปลผลตามระดับการศึกษา ประเมินซ้ำก่อนสรุป",
+   "ผู้สูงอายุมีความดันสูง ได้ยินลดลง แยกตัวอยู่บ้าน cognition ปกติ → คุมความดัน ใส่เครื่องช่วยฟัง ส่งเสริมกิจกรรมสังคม เพื่อลดความเสี่ยงสมองเสื่อม",
+   "หญิงอายุ 75 ปี TMSE 18 ทำอาหารและจ่ายเงินเองไม่ได้แล้ว → dementia ตรวจ TSH B12 และภาพสมองหา reversible cause"
+  ]
+ },
+ "SI134|Ro401–404|NR15": {
+  "interp": "หญิงอายุ 70 ปี <b>หลงลืมมากขึ้นและทำกิจวัตรลำบาก</b> ร่วมกับ<b>ผิวแห้ง ท้องผูก หัวใจเต้นช้า และ delayed relaxation of DTR</b> — ถามการตรวจหาสาเหตุสมองเสื่อมที่แก้ได้ ต้องจับกลุ่มอาการ hypothyroidism และรู้ว่า TFT อยู่ในชุดตรวจ reversible dementia",
+  "why": "<b>Hypothyroidism</b> ลด metabolic rate ทั่วร่างกาย อาการทาง cognition คือคิดช้า ความจำและสมาธิแย่ ซึมเศร้า (เคยเรียก <b>myxedema madness</b> ถ้ามี psychosis) · อาการร่วมที่จำเพาะ: <b>ขี้หนาว ผิวแห้งหยาบ ผมร่วง ท้องผูก น้ำหนักขึ้น เสียงแหบ bradycardia</b> และ sign ที่จำเพาะที่สุดคือ <b>delayed relaxation phase of ankle reflex</b> (hung-up reflex) · ผู้สูงอายุมักมาไม่ตรงแบบ อาการถูกมองว่าแก่ตามวัยหรือสมองเสื่อม · การตรวจ: <b>TSH</b> เป็นตัวคัดกรองที่ดีที่สุดใน primary hypothyroidism (TSH สูง + <b>FT4 ต่ำ</b>) · สาเหตุพบบ่อย Hashimoto (anti-TPO บวก), หลัง RAI/ผ่าตัด, ยา (amiodarone, lithium) · รักษาด้วย <b>levothyroxine</b> ในผู้สูงอายุหรือมีโรคหัวใจเริ่มขนาดต่ำ <b>12.5–25 µg/วัน</b> แล้วเพิ่มช้า ๆ ทุก 4–6 สัปดาห์ cognition มักดีขึ้นบางส่วน · AAN แนะนำตรวจ <b>TSH และ B12</b> ในผู้ป่วยสมองเสื่อมทุกราย · ไฟล์ SI134 เฉลย <b>B Thyroid function test</b> พร้อมเขียนว่าเป็น <b>\"a reversible cause of dementia → TFT (TSH, FT4)\"</b> และให้ตรวจ B12, depression, drugs, NPH, subdural hematoma",
+  "wrong": {
+   "A": "Plasma D-dimer เป็น fibrin degradation product ใช้ <b>rule out</b> VTE (DVT, PE) ในคนความน่าจะเป็นต่ำ ไวแต่ไม่จำเพาะ ไม่ได้บอกสาเหตุ cognitive decline · ไม่มีสถานการณ์ใดที่ D-dimer เป็นการตรวจหาสาเหตุที่แก้ได้ของสมองเสื่อมแบบค่อยเป็นค่อยไป เพราะไม่มีภาวะ thrombosis ที่ทำให้ความจำเสื่อมเรื้อรังซึ่งวินิจฉัยด้วย D-dimer (CVST ก็ต้องยืนยันด้วย MRV)",
+   "C": "Serum uric acid ใช้ประกอบการดูแล gout (เป้า &lt;6 mg/dL ระหว่าง urate-lowering therapy) และ tumor lysis syndrome · ไม่สัมพันธ์กับภาวะสมองเสื่อมที่แก้ได้ · ไม่มีสถานการณ์ใดที่ uric acid เป็นการตรวจหาสาเหตุที่แก้ได้ของ cognitive decline เพราะ hyperuricemia ไม่ได้ทำให้ความจำเสื่อม และระดับต่ำหรือสูงไม่เปลี่ยนการรักษาสมองเสื่อม",
+   "D": "Serum troponin ใช้วินิจฉัย myocardial injury/infarction · bradycardia ในหญิงคนนี้อธิบายได้จาก hypothyroidism ไม่มีเจ็บอกหรืออาการเฉียบพลัน · ไม่มีสถานการณ์ใดที่ troponin เป็นการตรวจหาสาเหตุที่แก้ได้ของสมองเสื่อมแบบค่อยเป็นค่อยไป เพราะ MI ทำให้สับสนได้แบบเฉียบพลัน (delirium) ไม่ใช่ความจำเสื่อมเรื้อรังหลายเดือน",
+   "E": "Serum amylase (ร่วมกับ lipase ซึ่งจำเพาะกว่า) ใช้วินิจฉัย acute pancreatitis เมื่อสูง &gt;3 เท่าของค่าปกติร่วมกับปวดท้องร้าวทะลุหลัง · ไม่มีสถานการณ์ใดที่ amylase เป็นการตรวจหาสาเหตุที่แก้ได้ของ cognitive decline เพราะโรคตับอ่อนไม่ใช่สาเหตุของสมองเสื่อมเรื้อรัง และหญิงคนนี้ไม่มีอาการทางท้องเฉียบพลัน"
+  },
+  "trap": "ช้อยหลอกทั้งหมดเป็นการตรวจที่ไม่เกี่ยวข้อง กับดักจริงคือ <b>ไม่ได้รวบอาการ</b> — ผิวแห้ง ท้องผูก bradycardia และ hung-up reflex ไปด้วยกันเป็น hypothyroidism · บางคนเห็น bradycardia แล้วนึกถึงหัวใจ (troponin) · หลักคือในผู้สูงอายุสมองเสื่อมทุกราย <b>ตรวจ TSH และ B12 เสมอ</b> แม้ไม่มีอาการชี้นำ",
+  "summary": [
+   "แกนของคำถาม: cognitive decline + ผิวแห้ง ท้องผูก bradycardia + <b>delayed relaxation of DTR</b> = <b>hypothyroidism</b> → ตรวจ <b>TSH, FT4</b>",
+   "Reversible causes of dementia: hypothyroidism, B12 deficiency, depression, ยา (anticholinergic, benzodiazepine), NPH, chronic subdural hematoma, neurosyphilis, HIV, tumor, hypercalcemia",
+   "AAN แนะนำตรวจในผู้ป่วยสมองเสื่อมทุกราย: TSH, B12, CBC, electrolytes, glucose, Ca, RFT, LFT และภาพสมอง (CT/MRI) · คัด depression",
+   "Primary hypothyroidism: TSH สูง FT4 ต่ำ · subclinical: TSH สูง FT4 ปกติ · central (pituitary): TSH ต่ำหรือปกติ FT4 ต่ำ — ต้องดู FT4 ด้วย",
+   "Levothyroxine: คนหนุ่มสาว ~1.6 µg/kg/วัน · ผู้สูงอายุ/CAD เริ่ม 12.5–25 µg/วัน เพิ่มทุก 4–6 สัปดาห์ · กินตอนท้องว่างห่างจาก Ca/Fe",
+   "Myxedema coma: ซึม hypothermia hyponatremia hypoventilation → IV levothyroxine + hydrocortisone (ก่อน T4 เพื่อป้องกัน adrenal crisis)",
+   "สมองเสื่อมจาก hypothyroidism ดีขึ้นได้บางส่วนหลังรักษา แต่ถ้าเป็นนานหรือมี AD ร่วมอาจไม่กลับเป็นปกติ"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ B ความมั่นใจสูง — อาการทางกายครบกลุ่ม hypothyroidism ร่วมกับสมองเสื่อมทำให้ TFT เป็นการตรวจหาสาเหตุที่แก้ได้ชัดเจนที่สุด ตรงกับเฉลยไฟล์ SI134 และ AAN Practice Parameter on Diagnosis of Dementia ที่ให้ตรวจ TSH และ B12 ทุกราย · ช้อยอื่นไม่มีความเกี่ยวข้องกับ reversible dementia",
+  "mnemonic": "<b>สมองเสื่อมทุกราย: TSH + B12 + ภาพสมอง · Hung-up reflex = ไทรอยด์ต่ำ</b>",
+  "guide": "ATA Guidelines for the Treatment of Hypothyroidism (Jonklaas et al., Thyroid 2014) · AAN Practice Parameter: Diagnosis of Dementia (Knopman et al., Neurology 2001; reaffirmed) · Harrison's Principles of Internal Medicine 21e (2022)",
+  "variants": [
+   "ชายอายุ 75 ปี กิน metformin 12 ปี ความจำแย่ลง ชาเท้า เดินเซ MCV สูง → ตรวจ vitamin B12",
+   "ชายอายุ 80 ปี ล้มเล็กน้อยเมื่อ 1 เดือนก่อน สับสนมากขึ้นและอ่อนแรงซีกซ้ายเล็กน้อย → CT brain หา chronic subdural hematoma",
+   "หญิงอายุ 72 ปี ความจำแย่ ซึม เบื่ออาหาร นอนไม่หลับ ไม่อยากทำอะไร หลังสามีเสีย → คัด depression (PHQ-9/TGDS) เพราะรักษาได้",
+   "หญิงอายุ 68 ปี ซึม ตัวเย็น อุณหภูมิ 34°C Na 122 ใบหน้าบวม TSH สูงมาก → myxedema coma ให้ IV hydrocortisone แล้ว IV levothyroxine"
+  ]
+ },
+ "SI134|Ro401–404|NR16": {
+  "interp": "ชายอายุ 50 ปี มี<b>อาการเกร็งกระตุกทั้งตัวนาน 7 นาที</b>โดย<b>ไม่ฟื้นคืนสติ</b> — ถามการวินิจฉัย ต้องรู้นิยามปฏิบัติของ status epilepticus (t1 = 5 นาทีใน convulsive) ซึ่งเป็นภาวะฉุกเฉินที่ต้องเริ่มยาทันที",
+  "why": "ชักปกติหยุดเองใน 1–2 นาทีจากกลไกยับยั้งในสมอง · เมื่อชักยาวเกินนี้ GABA-A receptor ถูกดึงเข้าเซลล์ (internalization) ส่วน NMDA receptor เพิ่มขึ้น ชักจึง<b>หยุดเองยากและดื้อต่อ benzodiazepine มากขึ้นตามเวลา</b> · ILAE 2015 นิยาม convulsive SE ด้วยเวลา 2 จุด: <b>t1 = 5 นาที</b> (ชักต่อเนื่องหรือชักซ้ำโดยไม่ฟื้นระหว่างครั้ง → เริ่มรักษา) และ <b>t2 = 30 นาที</b> (เริ่มเกิด neuronal injury ถาวร) · การรักษาตาม AES 2016: 0–5 นาที <b>ABC, O2, ตรวจ glucose</b> (ต่ำให้ thiamine 100 mg แล้ว 50% glucose) · 5–20 นาที <b>benzodiazepine</b>: lorazepam 0.1 mg/kg IV (สูงสุด 4 mg) หรือ <b>diazepam 0.15–0.2 mg/kg IV</b> (สูงสุด 10 mg) หรือ <b>midazolam 10 mg IM</b> ถ้าไม่มี IV · 20–40 นาที <b>second-line</b>: fosphenytoin 20 PE/kg หรือ <b>phenytoin 20 mg/kg (≤50 mg/min ติด EKG)</b>, <b>valproate 40 mg/kg</b> หรือ <b>levetiracetam 60 mg/kg</b> (ESETT: ได้ผลใกล้เคียงกัน ~45–47%) · ยังไม่หยุด = refractory SE → intubate + midazolam/propofol infusion + continuous EEG · หาสาเหตุ: หยุดยากันชัก, สุรา, electrolyte, stroke, CNS infection · ไฟล์ SI134 เฉลย <b>C Status epilepticus</b> นิยามว่า <b>\"Continuous generalized tonic-clonic seizure ≥5 minutes (or recurrent seizures without recovery between them)\"</b>",
+  "wrong": {
+   "A": "Myoclonus ที่สัมพันธ์กับ anxiety หรือ psychogenic nonepileptic seizure (PNES) มักมีการเคลื่อนไหวไม่สมมาตรเป็นพัก ๆ หลับตาแน่นต้านการเปิดตา ส่ายศีรษะไปมา เกิดต่อหน้าผู้คน ไม่มี postictal confusion และรู้ตัวบางส่วน · ไม่ทำให้หมดสติจริงต่อเนื่อง · จะถูกถ้าเป็นหญิงอายุ 25 ปี ช่วงเครียดมีการสั่นกระตุกแขนขาสลับข้าง 10 นาที หลับตาแน่นต้านแรงเปิด จำเหตุการณ์ได้บางส่วน video-EEG ปกติระหว่างอาการ",
+   "B": "Syncope เกิดจาก cerebral hypoperfusion ชั่วคราว หมดสติสั้น <b>&lt;1 นาที</b> ฟื้นเร็วและสมบูรณ์เมื่อล้มลงนอน อาจมี myoclonic jerk ไม่กี่ครั้ง (convulsive syncope) ไม่มี postictal confusion นาน · จะถูกถ้าเป็นชายอายุ 50 ปี ยืนนานในงานศพ ร้อน เหงื่อออก ใจสั่น หน้ามืดแล้วล้ม หมดสติ 20 วินาที กระตุกแขน 2–3 ครั้ง ลุกขึ้นมาพูดคุยรู้เรื่องทันที",
+   "D": "Parkinson disease มี resting tremor 4–6 Hz, bradykinesia, rigidity และ postural instability รู้ตัวดีตลอด tremor หายเมื่อเคลื่อนไหวหรือหลับ ไม่ทำให้หมดสติหรือเกร็งกระตุกทั้งตัว · จะถูกถ้าเป็นชายอายุ 68 ปี มือขวาสั่นตอนพักเหมือนปั้นยาลูกกลอน 1 ปี เคลื่อนไหวช้า ลายมือเล็กลง เดินก้าวสั้น ตรวจพบ cogwheel rigidity",
+   "E": "Essential tremor เป็น action/postural tremor ทั้งสองมือ 4–12 Hz มีประวัติครอบครัว ดีขึ้นเมื่อดื่มสุรา ไม่มี bradykinesia และรู้ตัวดีตลอด · จะถูกถ้าเป็นชายอายุ 50 ปี มือสั่นสองข้างเวลาถือแก้วน้ำหรือเขียนหนังสือ เสียงสั่น พ่อเป็นเหมือนกัน ดื่มเบียร์แล้วอาการลดลง"
+  },
+  "trap": "ช้อยอื่นเป็นภาวะที่<b>รู้ตัวดี</b>หรือหมดสติสั้น จึงตัดได้ง่าย กับดักที่แท้คือ<b>ใช้นิยามเดิม 30 นาที</b>แล้วไม่กล้าตอบ status epilepticus หรือรอให้ชักหยุดเอง · นิยามปฏิบัติปัจจุบันคือ <b>≥5 นาที</b> ใน convulsive seizure → ให้ benzodiazepine ทันที · syncope แยกได้ด้วยหมดสติสั้นและฟื้นเร็ว",
+  "summary": [
+   "แกนของคำถาม: generalized tonic-clonic <b>≥5 นาที</b> หรือชักซ้ำโดยไม่ฟื้นระหว่างครั้ง = <b>status epilepticus</b> (ILAE 2015 t1 = 5 นาที, t2 = 30 นาที)",
+   "0–5 นาที: ABC, O2, monitor, glucose (ถ้าต่ำ: thiamine 100 mg ก่อน glucose), เปิด IV, ส่ง electrolyte, Ca, Mg, ระดับยากันชัก",
+   "5–20 นาที first-line: lorazepam 0.1 mg/kg IV (≤4 mg) · diazepam 0.15–0.2 mg/kg IV (≤10 mg) · midazolam 10 mg IM (&gt;40 kg) · ทำซ้ำได้ 1 ครั้ง",
+   "20–40 นาที second-line: fosphenytoin 20 PE/kg · phenytoin 20 mg/kg (≤50 mg/min ระวัง arrhythmia/hypotension) · valproate 40 mg/kg (เลี่ยงในตั้งครรภ์/โรคตับ) · levetiracetam 60 mg/kg (≤4,500 mg)",
+   "Refractory SE (ล้มเหลว 2 ขั้น): intubate + continuous midazolam, propofol หรือ thiopental + continuous EEG · super-refractory ≥24 ชม.",
+   "Nonconvulsive SE: ไม่ฟื้นสติหลังชักหยุดหรือซึมไม่อธิบายได้ → EEG ยืนยัน",
+   "หาสาเหตุ: ยากันชักต่ำ/หยุดยา, alcohol withdrawal, hypoglycemia, hyponatremia, hypocalcemia, stroke, encephalitis/meningitis, ยา (tramadol, isoniazid → ให้ pyridoxine)"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ C ความมั่นใจสูง — ชักทั้งตัว 7 นาทีโดยไม่ฟื้นสติเกินนิยาม t1 = 5 นาทีของ ILAE 2015 จึงเป็น status epilepticus ตรงกับเฉลยไฟล์ SI134 · ขั้นตอนรักษาที่ไฟล์ระบุ (benzodiazepine แล้วตามด้วย phenytoin/valproate/levetiracetam) สอดคล้องกับ AES Guideline 2016 และผล ESETT trial 2019",
+  "mnemonic": "<b>5 นาที = เริ่มยา · Benzo → Phenytoin/Valproate/Levetiracetam → ใส่ท่อ + infusion</b>",
+  "guide": "ILAE Definition and Classification of Status Epilepticus (Trinka et al., Epilepsia 2015) · AES Evidence-Based Guideline: Treatment of Convulsive Status Epilepticus (Glauser et al., Epilepsy Curr 2016) · ESETT (Kapur et al., NEJM 2019)",
+  "variants": [
+   "ชาย epilepsy หยุดยาเอง ชักทั้งตัวต่อเนื่อง 6 นาที ยังไม่เปิดเส้น → midazolam 10 mg IM",
+   "ผู้ป่วยได้ diazepam 10 mg IV 2 ครั้งแล้วยังชัก → second-line เช่น levetiracetam 60 mg/kg หรือ phenytoin 20 mg/kg IV",
+   "ผู้ป่วยชักหยุดแล้ว 40 นาทียังไม่ตื่น ตากระตุกเล็กน้อย → สงสัย nonconvulsive status epilepticus ทำ EEG",
+   "ชายดื่มสุราประจำ ชักต่อเนื่อง glucose 40 mg/dL → thiamine 100 mg IV ก่อนให้ 50% glucose ร่วมกับ benzodiazepine"
+  ]
+ },
+ "SI134|Ro401–404|NR17": {
+  "interp": "ชายอายุ 30 ปี <b>ขาอ่อนแรงสองข้างมากขึ้นใน 4 วันหลังท้องเสีย</b> ตรวจพบ <b>symmetric ascending weakness, reflex ลดลง</b> และชาปลายมือปลายเท้า — ถามการวินิจฉัย ต้องจับ acute LMN-type polyradiculoneuropathy หลังติดเชื้อ",
+  "why": "<b>Guillain–Barré syndrome</b> เป็น acute immune-mediated polyradiculoneuropathy จาก <b>molecular mimicry</b>: antibody ต่อเชื้อ (<b>Campylobacter jejuni</b> ~25–30%, CMV, EBV, Zika, influenza, COVID-19) ไป cross-react กับ ganglioside บนเส้นประสาท · ชนิดหลัก <b>AIDP</b> (demyelinating) และ <b>AMAN</b> (axonal, anti-GM1 สัมพันธ์กับ C. jejuni พบบ่อยในเอเชีย) · อาการ <b>อ่อนแรงสมมาตร เริ่มที่ขาแล้วลามขึ้น</b> ถึงจุดแย่สุดภายใน <b>4 สัปดาห์</b> (ส่วนใหญ่ 2 สัปดาห์) <b>reflex ลดหรือหาย</b> ชาปลายเล็กน้อย ปวดหลัง อาจมี facial diplegia, dysautonomia (BP/HR แกว่ง) และ<b>หายใจล้มเหลว ~20–30%</b> · CSF <b>albuminocytologic dissociation</b> (protein สูง เซลล์ &lt;50/µL — อาจปกติในสัปดาห์แรก) · NCS ยืนยันชนิด · เฝ้าระวัง <b>FVC/NIF</b>: กฎ <b>20/30/40</b> (FVC &lt;20 mL/kg, MIP แย่กว่า −30, MEP &lt;40) → ใส่ท่อ · รักษา <b>IVIG 0.4 g/kg/วัน × 5 วัน</b> หรือ <b>plasma exchange 5 ครั้ง</b> ภายใน 2–4 สัปดาห์ในคนที่เดินเองไม่ได้ · <b>steroid ไม่ช่วย</b> · ไฟล์ SI134 เฉลย <b>B Guillain–Barré syndrome</b> โดยระบุ <b>\"after diarrhea (Campylobacter jejuni)\"</b> และให้ monitor vital capacity, IVIG or plasma exchange",
+  "wrong": {
+   "A": "Myasthenia gravis อ่อนแรงแบบ fatigable ขึ้นลงในวัน เด่นที่ตาและ bulbar ร่วม proximal <b>reflex และความรู้สึกปกติ</b> ไม่ได้เป็นแบบ ascending หลังท้องเสีย · จะถูกถ้าเป็นหญิงอายุ 30 ปี หนังตาตกและเห็นภาพซ้อนแย่ลงตอนเย็นมา 2 เดือน เคี้ยวนาน ๆ แล้วกรามล้า reflex ปกติ ไม่มีชา anti-AChR บวก",
+   "C": "Cervical myelopathy เป็นรอยโรค spinal cord ให้ <b>UMN sign</b> ในขา (spasticity, hyperreflexia, Babinski) และ <b>sensory level</b> มักค่อยเป็นค่อยไปในผู้สูงอายุ หรือเฉียบพลันจาก trauma/disc · reflex ลดลงทั่วจึงไม่เข้า (ยกเว้น spinal shock ระยะแรก) · จะถูกถ้าเป็นชายอายุ 62 ปี มือเก้งก้าง เดินขาแข็งมา 6 เดือน reflex ขาไว Babinski บวก Hoffmann บวก MRI เห็น cord compression ระดับ C4–C6",
+   "D": "Amyotrophic lateral sclerosis เป็นโรค motor neuron เสื่อมที่มี <b>UMN และ LMN sign ปนกัน</b> (fasciculation, atrophy ร่วมกับ hyperreflexia) <b>ไม่มีอาการชา</b> และดำเนินช้าเป็นเดือนถึงปี ไม่ใช่ 4 วัน · จะถูกถ้าเป็นชายอายุ 58 ปี มือขวาลีบอ่อนแรงมา 8 เดือน มี fasciculation ที่ลิ้นและแขน reflex ไวทั้งที่กล้ามเนื้อลีบ ไม่มีชา EMG พบ denervation หลายส่วน",
+   "E": "Multiple sclerosis เป็น CNS demyelination ทำให้เกิด UMN sign (hyperreflexia, Babinski), optic neuritis, INO, sensory level จาก transverse myelitis มักในหญิงอายุ 20–40 ปี reflex ไม่ได้ลดลง · จะถูกถ้าเป็นหญิงอายุ 26 ปี ขาสองข้างอ่อนแรงและชาจากระดับสะดือลงมา 5 วัน reflex ขาไว เคยมี optic neuritis MRI เห็น cord lesion และ periventricular plaques"
+  },
+  "trap": "คนลังเลกับ MS หรือ cervical myelopathy เพราะอ่อนแรงขาสองข้างคล้ายรอยโรคไขสันหลัง — ตัวแยกคือ <b>reflex</b>: GBS (LMN) reflex ลด/หาย · cord/MS (UMN) reflex ไว Babinski บวกและมี sensory level · ระวังว่า acute transverse myelitis ระยะ spinal shock reflex ลดได้ แต่จะมี sensory level และปัสสาวะคั่งชัด",
+  "summary": [
+   "แกนของคำถาม: อ่อนแรง<b>สมมาตร ascending ใน 4 สัปดาห์</b> + <b>reflex ลด/หาย</b> หลังติดเชื้อ (C. jejuni) = <b>Guillain–Barré syndrome</b>",
+   "ชนิด: AIDP (demyelinating, ตะวันตกบ่อย) · AMAN/AMSAN (axonal, anti-GM1/GD1a, C. jejuni, เอเชียบ่อย) · Miller Fisher (ophthalmoplegia + ataxia + areflexia, anti-GQ1b)",
+   "CSF: albuminocytologic dissociation (เซลล์ &gt;50/µL ให้คิดโรคอื่น เช่น HIV, lymphoma, polio) · NCS: conduction block/slowing หรือ axonal",
+   "เฝ้าระวัง: FVC ทุก 4–6 ชม. · 20/30/40 rule → intubate · EGRIS ทำนายการใช้เครื่องช่วยหายใจ · dysautonomia (arrhythmia, BP แกว่ง) · DVT prophylaxis",
+   "รักษา: IVIG 0.4 g/kg/วัน × 5 วัน หรือ PLEX 5 ครั้งใน 2 สัปดาห์ (ได้ผลเท่ากัน ไม่ใช้ร่วมกัน) · steroid ไม่มีประโยชน์",
+   "พยากรณ์: ~80% เดินได้เองใน 6 เดือน · ตาย 3–7% · ไม่ดีถ้าอายุมาก ท้องเสียนำ อ่อนแรงรุนแรงเร็ว (mEGOS)",
+   "Ddx acute flaccid weakness: hypokalemic periodic paralysis, myasthenic crisis, botulism, tick paralysis, acute myelopathy (spinal shock), porphyria"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ B ความมั่นใจสูง — อ่อนแรง ascending สมมาตรใน 4 วันหลังท้องเสีย reflex ลดและชาปลายเป็นภาพคลาสสิกของ GBS ตรงกับเฉลยไฟล์ SI134 และ EAN/PNS Guideline on Guillain–Barré Syndrome 2023 · ในคลินิกต้องประเมิน FVC และ swallowing ตั้งแต่แรก เพราะอาจหายใจล้มเหลวได้ภายในไม่กี่วัน",
+  "mnemonic": "<b>GBS = ท้องเสียนำ → ขาขึ้นแขน → reflex หาย → วัด FVC (20/30/40) → IVIG/PLEX ไม่ใช่ steroid</b>",
+  "guide": "European Academy of Neurology/Peripheral Nerve Society Guideline on Diagnosis and Treatment of Guillain–Barré Syndrome (van Doorn et al., 2023) · Leonhard et al., Diagnosis and management of GBS in ten steps (Nat Rev Neurol 2019) · Harrison's Principles of Internal Medicine 21e (2022)",
+  "variants": [
+   "ชาย GBS วันที่ 5 FVC ลดจาก 40 เป็น 18 mL/kg ไอไม่มีแรง → ย้าย ICU และใส่ท่อช่วยหายใจ",
+   "หญิงอายุ 40 ปี หลังเป็นหวัด มีกลอกตาไม่ได้ เดินเซ reflex หาย แต่แขนขาแรงดี → Miller Fisher syndrome ตรวจ anti-GQ1b",
+   "ชายอายุ 25 ปี อ่อนแรงแขนขาทั้งตัวตื่นมาพบหลังกินข้าวเหนียวมาก K 2.1 reflex ลด ไม่มีชา → hypokalemic periodic paralysis (ตรวจ thyroid หา thyrotoxic periodic paralysis)",
+   "ผู้ป่วย GBS เดินเองไม่ได้ อาการเริ่ม 7 วัน → IVIG 0.4 g/kg/วัน 5 วัน (ไม่ให้ steroid)"
+  ]
+ },
+ "SI134|Ro401–404|NR18": {
+  "interp": "ชายอายุ 70 ปี มี <b>resting tremor, bradykinesia, rigidity และ shuffling gait</b> ซึ่ง<b>รบกวนการเดินและกิจวัตรมาก</b> — เป็น Parkinson disease ที่อาการทำให้เสีย function ถามยารักษาตามอาการที่เหมาะที่สุด ต้องรู้ว่ายาตัวไหนแก้ dopamine deficiency ได้ดีที่สุด และยาตัวไหนทำให้แย่ลง",
+  "why": "<b>Parkinson disease</b> เกิดจาก dopaminergic neuron ใน <b>substantia nigra pars compacta</b> ตาย (Lewy body ที่มี α-synuclein) ทำให้ dopamine ใน striatum ลดลง เมื่อสูญเสีย ~50–60% ของเซลล์จึงเริ่มมีอาการ · เกณฑ์ MDS: <b>bradykinesia</b> (จำเป็น) ร่วมกับ resting tremor หรือ rigidity · <b>Levodopa</b> เป็น precursor ที่ผ่าน blood–brain barrier แล้วถูกเปลี่ยนเป็น dopamine ในสมอง ให้ร่วมกับ <b>carbidopa (หรือ benserazide)</b> ซึ่งเป็น peripheral dopa-decarboxylase inhibitor ลดคลื่นไส้และ orthostatic hypotension และเพิ่มยาเข้าสมอง · เป็น<b>ยาที่ได้ผลดีที่สุดต่อ motor symptom</b> โดยเฉพาะ bradykinesia และ rigidity · AAN 2021 แนะนำ <b>levodopa เป็นยาเริ่มต้น</b>ในผู้ป่วย early PD ที่ต้องการรักษาเพราะอาการรบกวน function (ดีกว่า dopamine agonist ด้าน motor และผลข้างเคียงน้อยกว่า) · dopamine agonist (pramipexole, ropinirole) หรือ MAO-B inhibitor อาจเลือกในคนอายุน้อยอาการเบาเพื่อเลื่อน dyskinesia แต่มีปัญหา impulse control disorder, ง่วง, hallucination · ผู้สูงอายุ 70 ปีอาการรบกวนการเดินจึงควรได้ levodopa · ไฟล์ SI134 เฉลย <b>B Levodopa/carbidopa</b> เขียนว่า <b>\"the most effective symptomatic treatment\"</b> และ haloperidol ทำให้ parkinsonism แย่ลง",
+  "wrong": {
+   "A": "Pyridostigmine เป็น acetylcholinesterase inhibitor เพิ่ม ACh ที่ neuromuscular junction ใช้รักษา<b>อาการของ myasthenia gravis</b> · ใน PD ไม่ช่วย bradykinesia และการเพิ่ม cholinergic ไม่แก้ dopamine deficiency (บางครั้งใช้แก้ neurogenic orthostatic hypotension ใน PD แต่ไม่ใช่ motor symptom) · จะถูกถ้าเป็นหญิงอายุ 35 ปี หนังตาตกแย่ลงตอนเย็น เคี้ยวนานแล้วกรามล้า anti-AChR บวก ต้องการยาแก้อาการ",
+   "C": "Phenytoin เป็น sodium channel blocker ใช้รักษาชัก (focal และ status epilepticus) ไม่มีผลต่อ PD และผลข้างเคียงทำให้เดินเซ (ataxia), nystagmus, gum hypertrophy · จะถูกถ้าเป็นชายอายุ 70 ปี ชักทั้งตัวต่อเนื่องหลังได้ benzodiazepine แล้วยังไม่หยุด ต้องการยา second-line (phenytoin 20 mg/kg IV ช้า ๆ)",
+   "D": "Propranolol เป็น non-selective β-blocker ใช้รักษา <b>essential tremor</b> (action/postural tremor) ได้ผลดีพร้อม primidone · ใน PD ช่วย tremor ได้เล็กน้อยเท่านั้น <b>ไม่แก้ bradykinesia, rigidity หรือ gait</b> ซึ่งเป็นปัญหาหลัก การใช้ยาเดี่ยวจึงไม่พอ · จะถูกถ้าเป็นชายอายุ 50 ปี มือสั่นสองข้างเวลาถือแก้วหรือเขียน พ่อเป็นเหมือนกัน ดื่มเหล้าแล้วดีขึ้น ไม่มี bradykinesia หรือ rigidity",
+   "E": "Haloperidol เป็น typical antipsychotic ปิด <b>D2 receptor</b> ใน striatum ทำให้ parkinsonism แย่ลงอย่างมาก (และเสี่ยง neuroleptic malignant syndrome) จึงต้องหลีกเลี่ยงใน PD · ถ้า PD มี psychosis ใช้ quetiapine, clozapine หรือ pimavanserin · จะถูกถ้าเป็นชายอายุ 30 ปี ไม่มีโรคทางระบบประสาท มี acute psychosis กระสับกระส่ายรุนแรงจนเป็นอันตรายในห้องฉุกเฉิน"
+  },
+  "trap": "คนลังเลกับ propranolol เพราะเห็นอาการสั่นเด่นในโจทย์ หรือคิดว่าผู้สูงอายุควรเลี่ยง levodopa เพื่อชะลอ dyskinesia — แต่ปัญหาหลักคือ <b>bradykinesia และ gait</b> ซึ่งแก้ได้ด้วย dopamine เท่านั้น · หลักฐานปัจจุบันชี้ว่าการเลื่อน levodopa ไม่ได้ป้องกัน dyskinesia ในระยะยาว (LEAP, PD MED) และผู้สูงอายุทนยา agonist ได้แย่กว่า",
+  "summary": [
+   "แกนของคำถาม: PD ที่อาการ motor <b>รบกวน function</b> → <b>levodopa/carbidopa</b> ได้ผลดีที่สุด เป็นยาเริ่มต้นตาม AAN 2021 โดยเฉพาะผู้สูงอายุ",
+   "เกณฑ์ MDS 2015: bradykinesia + (resting tremor 4–6 Hz หรือ rigidity) · supportive: ตอบสนอง levodopa ชัด, hyposmia · red flag ของ atypical parkinsonism: ล้มเร็ว, symmetric, dysautonomia รุนแรง, vertical gaze palsy",
+   "Carbidopa/benserazide ยับยั้ง peripheral decarboxylase → ลดคลื่นไส้และ orthostatic hypotension · กินห่างจากมื้อโปรตีนสูง",
+   "ทางเลือกอื่น: dopamine agonist (pramipexole, ropinirole — ระวัง impulse control disorder, ง่วงหลับ) · MAO-B inhibitor (rasagiline, selegiline — อาการน้อย) · anticholinergic (trihexyphenidyl — tremor ในคนอายุน้อย เลี่ยงในผู้สูงอายุ)",
+   "Motor complication ระยะยาว: wearing-off, on–off, peak-dose dyskinesia → แบ่งมื้อ เพิ่ม COMT inhibitor (entacapone), MAO-B, amantadine (dyskinesia) หรือ DBS",
+   "ยาที่ทำให้แย่ลง: haloperidol, risperidone, metoclopramide, prochlorperazine, flunarizine/cinnarizine (พบบ่อยในไทย) · psychosis ใน PD ใช้ quetiapine/clozapine",
+   "Non-motor: constipation, hyposmia, REM sleep behavior disorder, depression, orthostatic hypotension, dementia (rivastigmine)"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ B ความมั่นใจสูง — PD ที่อาการรบกวนการเดินและกิจวัตรในชายอายุ 70 ปี ควรเริ่ม levodopa/carbidopa ตาม AAN Practice Guideline 2021 (Pringsheim et al.) และ MDS Evidence-Based Review 2018 ตรงกับเฉลยไฟล์ SI134 · ช้อยอื่นเป็นยาโรคอื่นหรือทำให้ parkinsonism แย่ลง",
+  "mnemonic": "<b>Parkinson ขาด Dopamine → เติม Levodopa (+ Carbidopa กันคลื่นไส้) · Haloperidol/Metoclopramide/Flunarizine ห้าม</b>",
+  "guide": "AAN Practice Guideline: Dopaminergic Therapy for Motor Symptoms in Early Parkinson Disease (Pringsheim et al., Neurology 2021) · MDS Clinical Diagnostic Criteria for Parkinson's Disease (Postuma et al., 2015) · MDS Evidence-Based Medicine Review of Treatments for Motor Symptoms of PD (Fox et al., 2018)",
+  "variants": [
+   "ชาย PD กิน levodopa 6 ปี อาการกลับมาก่อนถึงมื้อยาถัดไป → wearing-off แบ่งมื้อถี่ขึ้นหรือเพิ่ม entacapone/MAO-B inhibitor",
+   "ชาย PD มี peak-dose dyskinesia รบกวน → amantadine หรือลดขนาด levodopa ต่อมื้อ",
+   "หญิงอายุ 72 ปี กิน flunarizine แก้เวียนศีรษะนาน 1 ปี มีมือสั่นและเคลื่อนไหวช้าทั้งสองข้าง → drug-induced parkinsonism หยุดยา",
+   "ผู้ป่วย PD มีเห็นภาพหลอนและระแวง → ลดยาที่กระตุ้น แล้วให้ quetiapine หรือ clozapine ไม่ใช้ haloperidol"
+  ]
+ },
+ "SI134|Ro401–404|NR19": {
+  "interp": "หญิงอายุ 28 ปี ptosis/diplopia และอ่อนแรงที่<b>ขึ้นลง แย่ลงตอนเย็น ดีขึ้นเมื่อพัก</b> <b>ice pack test บวก</b> และ <b>anti-AChR บวก</b> — วินิจฉัย myasthenia gravis ยืนยันแล้ว ถามยารักษาตามอาการ ต้องรู้กลไกยาที่เพิ่ม ACh ที่ neuromuscular junction",
+  "why": "ใน MG จำนวน AChR ที่ postsynaptic ลดลงจาก autoantibody และ complement · <b>Pyridostigmine</b> เป็น <b>acetylcholinesterase inhibitor</b> ชนิด quaternary amine (ไม่ผ่าน BBB) ยับยั้งการทำลาย ACh ทำให้ ACh อยู่ใน synaptic cleft นานขึ้นและจับ receptor ที่เหลือได้มากขึ้น · ขนาดเริ่ม <b>30–60 mg ทุก 4–6 ชม.</b> ออกฤทธิ์ใน 15–30 นาที นาน 3–4 ชม. · ผลข้างเคียง <b>muscarinic</b>: ปวดท้อง ท้องเสีย น้ำลายและเสมหะมาก เหงื่อออก bradycardia (แก้ด้วย glycopyrrolate) · ขนาดเกินทำให้เกิด <b>cholinergic crisis</b> (อ่อนแรงจาก depolarizing block) · pyridostigmine <b>รักษาอาการ ไม่เปลี่ยนการดำเนินโรค</b> ต้องให้ <b>immunotherapy</b> ร่วมเมื่อยังไม่ถึงเป้า: prednisolone (เริ่มต่ำแล้วเพิ่มช้าเพราะอาจแย่ลงชั่วคราว), steroid-sparing (azathioprine, mycophenolate), rituximab (MuSK), complement/FcRn inhibitor ในรายดื้อยา · ทำ <b>CT chest หา thymoma</b> และพิจารณา <b>thymectomy</b> ใน AChR+ generalized MG อายุ 18–65 ปี · ไฟล์ SI134 เฉลย <b>C Pyridostigmine</b> พร้อมเขียนว่าให้ <b>\"plus immunotherapy and CT for thymoma\"</b> และ phenytoin กับ propranolol อาจทำให้ MG แย่ลง",
+  "wrong": {
+   "A": "Propranolol เป็น β-blocker ใช้ใน hypertension, essential tremor, migraine prophylaxis และ performance anxiety · β-blocker อยู่ในกลุ่มยาที่<b>ทำให้ MG แย่ลง</b>ได้ (ลด neuromuscular transmission) · จะถูกถ้าเป็นชายอายุ 45 ปี มือสั่นสองข้างตอนถือของ (postural/action tremor) ประวัติครอบครัวเป็นเหมือนกัน ดื่มสุราแล้วดีขึ้น ตรวจไม่พบ bradykinesia",
+   "B": "Haloperidol เป็น antipsychotic ที่ block D2 ใช้ใน acute psychosis, delirium กระสับกระส่ายรุนแรง และ Tourette · ไม่มีผลต่อ neuromuscular junction และ antipsychotic บางตัวทำให้ MG แย่ลงได้ · จะถูกถ้าเป็นชายอายุ 40 ปี schizophrenia หยุดยา มีหูแว่ว ระแวง ก้าวร้าวรุนแรงในห้องฉุกเฉินจนต้องได้ยาสงบอาการ",
+   "D": "Phenytoin เป็น sodium channel blocker ใช้รักษา focal/generalized seizure และ status epilepticus · มีรายงานทำให้อาการ MG แย่ลง และไม่มีบทบาทรักษาอาการอ่อนแรง · จะถูกถ้าเป็นชายอายุ 50 ปี ชักทั้งตัวต่อเนื่อง 10 นาทีหลังได้ diazepam 2 ครั้งแล้วยังไม่หยุด ต้องการยา second-line",
+   "E": "Levodopa เป็น dopamine precursor ใช้รักษาอาการ motor ของ Parkinson disease (bradykinesia, rigidity, tremor) ไม่มีผลต่อ neuromuscular transmission · จะถูกถ้าเป็นชายอายุ 68 ปี มือขวาสั่นขณะพัก เคลื่อนไหวช้า ตัวแข็งแบบ cogwheel เดินก้าวสั้น อาการรบกวนการทำงาน"
+  },
+  "trap": "ช้อยหลอกเป็นยาของโรคอื่นทั้งหมด กับดักจึงอยู่ที่การ<b>จับคู่โรค–ยา</b>ผิด เช่น จำสลับ pyridostigmine กับ levodopa เพราะทั้งคู่เป็นยา 'ระบบประสาทเพิ่มสารสื่อประสาท' · หลักคือ MG ขาด ACh ที่ receptor → <b>ยับยั้ง AChE (pyridostigmine)</b> · PD ขาด dopamine → <b>levodopa</b> · และจำว่า β-blocker, phenytoin, aminoglycoside, fluoroquinolone, magnesium ทำให้ MG แย่ลง",
+  "summary": [
+   "แกนของคำถาม: MG ยืนยัน (ice pack บวก, anti-AChR บวก) → symptomatic treatment = <b>pyridostigmine</b> (AChE inhibitor) 30–60 mg ทุก 4–6 ชม.",
+   "Pyridostigmine ไม่ผ่าน BBB · ผลข้างเคียง muscarinic (ท้องเสีย ปวดบิด น้ำลายมาก bradycardia) · เกินขนาด → cholinergic crisis",
+   "Immunotherapy: prednisolone (เริ่มต่ำเพิ่มช้า) + steroid-sparing (azathioprine, mycophenolate) · รายดื้อยา: rituximab (MuSK+), eculizumab/ravulizumab (complement), efgartigimod (FcRn)",
+   "Thymectomy: ทุกรายที่มี thymoma · AChR+ generalized MG อายุ 18–65 ปีแม้ไม่มี thymoma ลด steroid และอาการ (MGTX)",
+   "Myasthenic crisis (หายใจล้มเหลว): ICU, intubation, IVIG 2 g/kg หรือ plasma exchange · หยุด pyridostigmine ชั่วคราวเมื่อใส่ท่อเพื่อลดเสมหะ",
+   "ยาที่ทำให้ MG แย่ลง: aminoglycoside, fluoroquinolone, macrolide, magnesium IV, β-blocker, phenytoin, neuromuscular blocker, immune checkpoint inhibitor · ห้าม D-penicillamine",
+   "MG ในหญิงวัยเจริญพันธุ์: อาการอาจแย่ลงในไตรมาสแรกหรือหลังคลอด · ลูกอาจมี transient neonatal MG · หลีกเลี่ยง mycophenolate/methotrexate ระหว่างตั้งครรภ์"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ C ความมั่นใจสูง — MG ที่ยืนยันแล้วใช้ pyridostigmine เป็นยารักษาตามอาการขั้นแรก ตรงกับเฉลยไฟล์ SI134 และ International Consensus Guidance for MG 2020 update · ข้อเน้นคือ pyridostigmine ไม่ได้แก้กลไกภูมิคุ้มกัน ถ้ายังไม่ถึง minimal manifestation status ต้องเพิ่ม immunotherapy และประเมิน thymectomy",
+  "mnemonic": "<b>MG ขาด ACh → ห้ามทำลาย (Pyridostigmine) · PD ขาด Dopamine → เติม (Levodopa) · อย่าจับคู่สลับ</b>",
+  "guide": "International Consensus Guidance for Management of Myasthenia Gravis: 2020 Update (Narayanaswami et al., Neurology 2021) · MGTX trial (Wolfe et al., NEJM 2016) · Harrison's Principles of Internal Medicine 21e (2022)",
+  "variants": [
+   "หญิง MG ได้ pyridostigmine ขนาดสูงแล้วอ่อนแรงมากขึ้น น้ำลายมาก ปวดบิด รูม่านตาเล็ก → cholinergic crisis หยุด pyridostigmine ให้ atropine และดูแลการหายใจ",
+   "หญิงอายุ 30 ปี MG AChR+ generalized ไม่มี thymoma ใช้ pyridostigmine แล้วยังอ่อนแรง → เพิ่ม prednisolone และพิจารณา thymectomy",
+   "ผู้ป่วย MG ติดเชื้อทางเดินหายใจ หายใจลำบาก FVC 14 mL/kg → myasthenic crisis ใส่ท่อ ให้ IVIG หรือ plasma exchange",
+   "หญิงอายุ 40 ปี MuSK-positive MG อาการ bulbar เด่น ตอบสนอง pyridostigmine ไม่ดี → rituximab เป็นทางเลือกที่ได้ผลดี"
+  ]
+ },
+ "SI134|Ro401–404|RH1": {
+  "interp": "ชายอายุ 67 ปี <b>ปวดเข่าสองข้าง 1 เดือนแย่ลงเมื่อเดิน</b> มี swelling และ <b>crepitus</b> = knee osteoarthritis ร่วมกับ <b>Cr 2.0 mg/dL</b> (eGFR ราว 35) — ถามยาคุมปวด ต้องเลือกยาที่ได้ผลใน OA และปลอดภัยต่อไต",
+  "why": "<b>Osteoarthritis</b> เข่าวินิจฉัยทางคลินิกได้ (ACR): อายุ ≥50 ปี ปวดเชิงกล แย่ลงเมื่อใช้งาน morning stiffness &lt;30 นาที crepitus และ bony enlargement · การรักษาหลักคือ <b>ลดน้ำหนัก ออกกำลังกาย</b> (quadriceps strengthening) ร่วมกับยา · <b>Topical NSAID</b> (เช่น diclofenac gel) ได้รับคำแนะนำแบบ <b>strong</b> ใน knee OA (ACR 2019, OARSI 2019) เพราะได้ผลใกล้ oral NSAID ในข้อที่อยู่ตื้นแต่ระดับยาในเลือดเพียง <b>~5–10%</b> ของยากิน จึงปลอดภัยกว่าสำหรับไต กระเพาะ และหัวใจ · ชายรายนี้ Cr 2.0 อายุ 67 ปี eGFR (CKD-EPI 2021) ~35 mL/min/1.73m² = <b>CKD G3b</b> · <b>systemic NSAID ทั้ง non-selective และ COX-2 selective</b> ยับยั้ง prostaglandin ที่คุม afferent arteriolar dilation → GFR ลด, AKI, hyperkalemia, Na/น้ำคั่ง และ BP สูง จึงควรเลี่ยงเมื่อ eGFR &lt;30 และระวังมากที่ 30–59 (KDIGO 2024 แนะนำเลี่ยงใช้ระยะยาว) · ทางเลือกเสริม: paracetamol (ผลน้อย), topical capsaicin, intra-articular steroid · ไฟล์ SI134 เฉลย <b>C Topical analgesic</b> โดยเขียนว่า <b>\"systemic NSAIDs — naproxen and also celecoxib — should be avoided\"</b> ในไตเสื่อม",
+  "wrong": {
+   "A": "Naproxen เป็น non-selective NSAID ได้ผลดีใน OA และมี CV risk ต่ำในกลุ่ม NSAID แต่ยับยั้ง renal prostaglandin ทำให้ GFR ลด AKI hyperkalemia และ GI bleed โดยเฉพาะผู้สูงอายุที่ eGFR ~35 · จะถูกถ้าเป็นชายอายุ 55 ปี knee OA หลายข้อปวดมาก ไตปกติ (Cr 0.9) ไม่มีโรคหัวใจหรือแผลในกระเพาะ topical NSAID ไม่พอ (ใช้ขนาดต่ำสุดสั้นที่สุด ± PPI)",
+   "B": "Celecoxib เป็น COX-2 selective inhibitor ลดผลข้างเคียงทางกระเพาะ แต่ <b>COX-2 มีอยู่ในไตด้วย</b> จึงมีผลต่อไต (GFR ลด Na คั่ง hyperkalemia) ใกล้เคียง non-selective NSAID และเพิ่ม CV risk · ไม่ได้ปลอดภัยต่อไตกว่า · จะถูกถ้าเป็นหญิงอายุ 60 ปี knee OA ปวดมาก ไตปกติ ไม่มีโรคหัวใจ เคยมี peptic ulcer bleeding จาก ibuprofen (COX-2 inhibitor + PPI ลด GI risk)",
+   "D": "Levofloxacin เป็น fluoroquinolone ไม่มีฤทธิ์แก้ปวด ไม่มีบทบาทใน OA และยังเพิ่มความเสี่ยง tendinopathy/tendon rupture ในผู้สูงอายุ · ไม่มีสถานการณ์ใดที่ levofloxacin เป็นยาคุมปวดข้อ เพราะยาฆ่าเชื้อลดปวดได้เฉพาะเมื่อรักษาการติดเชื้อที่เป็นสาเหตุ และ septic arthritis ใช้ยากลุ่มอื่นร่วมกับการระบายหนอง ไม่ใช่การรักษาอาการปวด",
+   "E": "Colchicine ยับยั้ง microtubule polymerization ของ neutrophil ใช้ใน <b>crystal arthritis</b> (gout flare, CPPD) และ pericarditis · ไม่ได้ผลใน OA และต้องลดขนาดเมื่อไตเสื่อม (เสี่ยง myopathy, neuropathy, bone marrow suppression) · จะถูกถ้าเป็นชายอายุ 50 ปี ปวดบวมแดงร้อนนิ้วหัวแม่เท้าเฉียบพลันข้ามคืน ไตปกติ เริ่มภายใน 12 ชม. (1.2 mg แล้ว 0.6 mg ใน 1 ชม.)"
+  },
+  "trap": "คนเลือก celecoxib เพราะจำว่า COX-2 inhibitor 'ปลอดภัยกว่า' — ซึ่งจริงเฉพาะเรื่อง<b>กระเพาะ</b> ไม่ใช่ไต · หลักการเลือกยา OA คือดูอวัยวะที่เสี่ยง: <b>ไตเสื่อม/หัวใจล้มเหลว = เลี่ยง systemic NSAID ทุกชนิด</b> → topical NSAID · GI risk สูงแต่ไตดี = COX-2 หรือ NSAID + PPI · ส่วน swelling ใน OA ไม่ได้แปลว่าเป็น crystal arthritis",
+  "summary": [
+   "แกนของคำถาม: knee OA + <b>CKD (Cr 2.0, eGFR ~35)</b> → <b>topical NSAID</b> (strong recommendation ACR 2019/OARSI 2019) เลี่ยง systemic NSAID ทั้ง non-selective และ COX-2",
+   "Knee OA วินิจฉัยทางคลินิก: อายุ ≥50, ปวดเชิงกล, stiffness &lt;30 นาที, crepitus, bony enlargement · X-ray: joint space narrowing, osteophyte, subchondral sclerosis/cyst",
+   "Non-pharmacologic เป็นแกน: ลดน้ำหนัก ≥5–10%, ออกกำลังกาย (strengthening, aerobic, tai chi), ไม้เท้าข้างตรงข้าม, knee brace",
+   "NSAID กับไต: ยับยั้ง PGE2/PGI2 → afferent vasoconstriction → GFR ลด · triple whammy (NSAID + ACEI/ARB + diuretic) เสี่ยง AKI สูง",
+   "ยาอื่น: paracetamol (ผลน้อย ใช้ระยะสั้น) · duloxetine (conditional) · intra-articular corticosteroid (ปวดกำเริบ ได้ผล 4–8 สัปดาห์) · tramadol (conditional ระวังผู้สูงอายุ)",
+   "ACR 2019 แนะนำไม่ใช้: glucosamine, chondroitin (เข่า/สะโพก), hyaluronic acid (เข่า conditional against), PRP, stem cell",
+   "ผ่าตัด total knee arthroplasty เมื่อปวดรุนแรงและเสีย function แม้รักษาเต็มที่"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ C ความมั่นใจสูง — topical NSAID เป็น first-line ยาของ knee OA และปลอดภัยในผู้ป่วย CKD ที่ต้องเลี่ยง systemic NSAID ตรงกับเฉลยไฟล์ SI134 · สอดคล้องกับ ACR/Arthritis Foundation 2019 Guideline for OA, OARSI 2019 และ KDIGO 2024 CKD Guideline ที่ให้หลีกเลี่ยง NSAID ระยะยาวใน CKD",
+  "mnemonic": "<b>OA + ไตไม่ดี = ทาไม่กิน · COX-2 ถนอมกระเพาะ ไม่ถนอมไต</b>",
+  "guide": "2019 ACR/Arthritis Foundation Guideline for the Management of Osteoarthritis of the Hand, Hip, and Knee (Kolasinski et al.) · OARSI Guidelines for Non-surgical Management of Knee, Hip, and Polyarticular OA (Bannuru et al., 2019) · KDIGO 2024 Clinical Practice Guideline for Evaluation and Management of CKD",
+  "variants": [
+   "หญิงอายุ 70 ปี knee OA และ heart failure EF 30% ปวดเข่า → topical diclofenac หลีกเลี่ยง oral NSAID (Na/น้ำคั่ง)",
+   "ชายอายุ 62 ปี knee OA ปวดกำเริบบวมน้ำในข้อ ไม่ติดเชื้อ topical ไม่ได้ผล → intra-articular corticosteroid injection",
+   "หญิงอายุ 58 ปี knee OA BMI 32 → ลดน้ำหนัก ≥5% ร่วมกับ quadriceps strengthening เป็นการรักษาหลัก",
+   "ชายอายุ 65 ปี knee OA ปวดมาก ไตปกติ เคยมี GI bleed → celecoxib ร่วมกับ PPI ขนาดต่ำสุดระยะสั้น"
+  ]
+ },
+ "SI134|Ro401–404|RH2": {
+  "interp": "ผู้สูงอายุ<b>ปวดเรื้อรังที่ข้อมือและเข่าสองข้าง</b> X-ray ข้อมือเห็น <b>linear calcification ที่ TFCC ทั้งสองข้าง</b> (chondrocalcinosis) — ถามการวินิจฉัย ต้องรู้ว่า chondrocalcinosis = calcium pyrophosphate deposition และรู้ phenotype ของ CPPD ที่ช้อยใช้ชื่อเรียก",
+  "why": "<b>Calcium pyrophosphate deposition (CPPD)</b> เกิดจาก inorganic pyrophosphate เกินในกระดูกอ่อน (เกี่ยวกับอายุ OA และโรคเมตาบอลิก) จับกับ calcium เป็นผลึก CPP ใน <b>fibrocartilage และ hyaline cartilage</b> · ภาพ X-ray ที่จำเพาะคือ <b>chondrocalcinosis</b> เป็นเส้นบางขนานกับผิวข้อ ตำแหน่งคลาสสิก <b>TFCC ของข้อมือ</b>, meniscus เข่า และ symphysis pubis · Phenotype (EULAR 2011): asymptomatic chondrocalcinosis · <b>OA with CPPD</b> (pseudo-OA พบบ่อยสุด) · <b>acute CPP crystal arthritis</b> (pseudogout) · <b>chronic CPP inflammatory arthritis</b> ซึ่งเป็น polyarthritis หลายข้อสมมาตร ข้อมือ MCP เข่า คล้าย RA = <b>pseudo-rheumatoid</b> · ข้อสังเกต: primary OA <b>ไม่ค่อยเป็นที่ radiocarpal joint</b> (ยกเว้น 1st CMC) การปวดข้อมือสองข้างร่วมกับ TFCC calcification จึงชี้ CPPD · ยืนยันด้วย synovial fluid เห็น <b>rhomboid crystal weakly positive birefringence</b> · ผู้ป่วยอายุ &lt;60 ปีหรือหลายข้อ ต้องหาโรคร่วม: <b>hyperparathyroidism, hemochromatosis, hypomagnesemia, hypophosphatasia</b> · ไฟล์ SI134 เฉลย <b>D Pseudorheumatoid arthritis</b> และ ⚠ ว่า <b>\"CPPD disease\" ไม่ได้อยู่ในช้อย</b> pseudorheumatoid คือ phenotype แบบ RA-like ของ CPPD",
+  "wrong": {
+   "A": "Reactive arthritis เป็น sterile <b>asymmetric oligoarthritis</b> ของข้อขา เกิด 1–4 สัปดาห์หลังติดเชื้อทางเดินอาหาร (Salmonella, Shigella, Campylobacter) หรือ Chlamydia ร่วมกับ enthesitis, dactylitis, urethritis, conjunctivitis ในคนหนุ่มสาว ไม่มี calcification ในกระดูกอ่อน · จะถูกถ้าเป็นชายอายุ 25 ปี 2 สัปดาห์หลังปัสสาวะแสบขัด มีเข่าขวาและข้อเท้าซ้ายบวม ตาแดง ปวดส้นเท้า HLA-B27 บวก",
+   "B": "Osteoarthritis เป็นข้อเสื่อมพบบ่อยในผู้สูงอายุ X-ray เห็น joint space narrowing, osteophyte, subchondral sclerosis แต่ไม่มี TFCC chondrocalcinosis และ <b>primary OA มักไม่เป็นที่ข้อมือ</b> (ยกเว้น 1st CMC) · ในกรณีนี้ OA อาจอยู่ร่วมได้ แต่ไม่อธิบาย calcification · จะถูกถ้าเป็นหญิงอายุ 68 ปี ปวดเข่าเมื่อเดิน มี Heberden node และ 1st CMC เสื่อม X-ray เข่าเห็น medial joint space แคบกับ osteophyte ไม่มี chondrocalcinosis",
+   "C": "SLE เป็น multisystem autoimmune ในหญิงวัยเจริญพันธุ์ ข้ออักเสบแบบ non-erosive (Jaccoud arthropathy) ร่วมกับผื่น malar, oral ulcer, serositis, nephritis, cytopenia และ ANA บวก ไม่มี chondrocalcinosis · จะถูกถ้าเป็นหญิงอายุ 24 ปี ปวดข้อนิ้วมือสองข้าง ผื่นแดงที่แก้มเมื่อโดนแดด แผลในปาก ปัสสาวะมีโปรตีน ANA และ anti-dsDNA บวก C3 ต่ำ",
+   "E": "Psoriatic arthritis มีหลายรูปแบบ เช่น DIP arthritis, asymmetric oligoarthritis, dactylitis, arthritis mutilans และ axial ร่วมกับผื่น psoriasis และ nail pitting · X-ray เห็น pencil-in-cup และ periostitis ไม่ใช่ chondrocalcinosis · จะถูกถ้าเป็นชายอายุ 45 ปี มีผื่นแดงขุยเงินที่ข้อศอก เล็บเป็นหลุม นิ้วกลางบวมทั้งนิ้วเหมือนไส้กรอก ข้อ DIP อักเสบ"
+  },
+  "trap": "คนเลือก osteoarthritis เพราะเป็นผู้สูงอายุปวดข้อเรื้อรังและ CPPD มักมาคู่กับ OA — แต่<b>คำถามให้ TFCC chondrocalcinosis มาเป็นเบาะแสหลัก</b> ซึ่ง OA ธรรมดาไม่ให้ และข้อมือไม่ใช่ข้อของ primary OA · อีกจุดคือช้อยไม่มีคำว่า CPPD ตรง ๆ ต้องรู้ว่า <b>pseudo-rheumatoid</b> = CPPD ที่เป็น polyarthritis หลายข้อคล้าย RA",
+  "summary": [
+   "แกนของคำถาม: ผู้สูงอายุปวดข้อมือ/เข่าสองข้าง + <b>chondrocalcinosis ที่ TFCC</b> = <b>CPPD</b> · phenotype หลายข้อเรื้อรังคล้าย RA = <b>pseudorheumatoid arthritis</b>",
+   "EULAR phenotype: asymptomatic chondrocalcinosis · OA with CPPD (pseudo-OA, บ่อยสุด) · acute CPP arthritis (pseudogout เข่า/ข้อมือ) · chronic CPP inflammatory arthritis (pseudo-RA)",
+   "ตำแหน่ง chondrocalcinosis: TFCC ข้อมือ, meniscus เข่า, symphysis pubis, acetabular labrum · ข้อ MCP 2–3 hook-like osteophyte ให้คิด hemochromatosis",
+   "ยืนยัน: synovial fluid rhomboid crystal, weakly positive birefringent (urate = needle, strongly negative)",
+   "หาโรคร่วมเมื่ออายุ &lt;60 หรือเป็นมาก: Ca/PTH (hyperparathyroidism), ferritin/transferrin saturation (hemochromatosis), Mg, ALP (hypophosphatasia)",
+   "รักษา acute: aspiration + intra-articular steroid, NSAID, colchicine หรือ oral steroid · chronic: NSAID/colchicine ต่อเนื่องขนาดต่ำ, hydroxychloroquine หรือ methotrexate (หลักฐานจำกัด) · ไม่มียาสลายผลึก CPP",
+   "ACR/EULAR 2023 CPPD Classification Criteria: entry = ปวดบวมข้อ + sufficient: CPP crystal ใน synovial fluid หรือ crowned dens syndrome · ใช้คะแนนจากอาการ ตำแหน่ง และ imaging"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ D ความมั่นใจปานกลาง — TFCC chondrocalcinosis ชี้ CPPD ชัดเจน และในช้อยไม่มี CPPD โดยตรง ไฟล์ SI134 จึงเฉลย pseudorheumatoid ซึ่งเป็น phenotype แบบหลายข้อคล้าย RA · ข้อโต้แย้งคือตาม EULAR 2011 phenotype ที่พบบ่อยสุดของ CPPD เรื้อรังคือ OA with CPPD (pseudo-OA) ถ้าผู้ป่วยไม่มีอาการอักเสบเลย ภาพอาจเอนไปทาง pseudo-OA แต่ช้อย OA ธรรมดาไม่อธิบาย calcification และข้อมือไม่ใช่ข้อของ primary OA จึงยังเลือก D",
+  "mnemonic": "<b>เส้นขาวใน TFCC = CPPD · Pseudo-gout (เฉียบพลัน 1 ข้อ) · Pseudo-OA (เสื่อม) · Pseudo-RA (หลายข้อสมมาตร)</b>",
+  "guide": "EULAR Recommendations for CPPD: Terminology and Diagnosis (Zhang et al., Ann Rheum Dis 2011) · 2023 ACR/EULAR Classification Criteria for Calcium Pyrophosphate Deposition Disease (Abhishek et al.) · Kelley & Firestein's Textbook of Rheumatology 11e (2021)",
+  "variants": [
+   "หญิงอายุ 78 ปี เข่าขวาบวมแดงร้อนเฉียบพลันหลังผ่าตัดถุงน้ำดี synovial fluid มี rhomboid crystal weakly positive → acute CPP crystal arthritis (pseudogout) เจาะดูดและฉีด steroid ในข้อ",
+   "ชายอายุ 50 ปี มี chondrocalcinosis หลายข้อ hook-like osteophyte ที่ MCP 2–3 ผิวคล้ำ เบาหวานเพิ่งเป็น → ตรวจ ferritin และ transferrin saturation หา hemochromatosis",
+   "หญิงอายุ 82 ปี ปวดคอรุนแรง ไข้ CRP สูง CT เห็น calcification รอบ dens → crowned dens syndrome (CPPD) ไม่ใช่ meningitis",
+   "หญิงอายุ 55 ปี chondrocalcinosis ที่เข่าทั้งสองข้าง Ca 11.2 PTH สูง → primary hyperparathyroidism เป็นโรคร่วมของ CPPD"
+  ]
+ },
+ "SI134|Ro401–404|RH3": {
+  "interp": "หญิงสาวมี<b>ปวดข้อแบบย้ายที่ (migratory)</b> — ถามการวินิจฉัย ข้อมูลน้อยจึงต้องใช้ระบาดวิทยา: ช้อยใดเป็นสาเหตุ migratory polyarthralgia/arthritis ในหญิงวัยเจริญพันธุ์ที่มีเพศสัมพันธ์ ซึ่งคือ disseminated gonococcal infection",
+  "why": "<b>Disseminated gonococcal infection (DGI)</b> เกิดใน 0.5–3% ของการติดเชื้อ Neisseria gonorrhoeae พบในหญิงมากกว่าชาย เพราะการติดเชื้อที่ปากมดลูกมักไม่มีอาการ และเสี่ยงช่วง<b>มีประจำเดือน ตั้งครรภ์ หลังคลอด</b> และ <b>complement deficiency (C5–C9)</b> · แบ่ง 2 รูปแบบ: (1) <b>arthritis–dermatitis syndrome</b>: <b>triad ของ migratory polyarthralgia + tenosynovitis</b> (ข้อมือ นิ้ว ข้อเท้า) + <b>dermatitis</b> (vesiculopustule ไม่กี่เม็ดที่แขนขา) ร่วมกับไข้ (2) <b>purulent arthritis</b> ข้อเดียวหรือน้อยข้อ (เข่า ข้อมือ ข้อเท้า) ไม่มีผื่น · การวินิจฉัย: <b>NAAT</b> จากปากมดลูก ท่อปัสสาวะ คอหอย ทวารหนัก (ไวกว่า culture ของเลือดหรือน้ำในข้อ) + blood culture + synovial fluid · รักษาตาม CDC 2021: <b>ceftriaxone 1 g IV/IM ทุก 24 ชม.</b> เปลี่ยนเป็นยากินตามผลเชื้อหลังดีขึ้น 24–48 ชม. รวมอย่างน้อย 7 วัน · ถ้ายังไม่ตัด chlamydia ให้ <b>doxycycline 100 mg bid 7 วัน</b> · รักษาคู่นอน และตรวจ HIV/syphilis · ไฟล์ SI134 เฉลย <b>C Gonococcal arthritis</b> และ ⚠ ว่า recall ได้เพียง <b>\"young woman, migratory joint pain → GC arthritis\"</b> ช้อยเขียนขึ้นใหม่ และจงใจไม่ใส่ acute rheumatic fever",
+  "wrong": {
+   "A": "Osteoarthritis เป็นข้อเสื่อมเรื้อรังในผู้สูงอายุ ปวดเชิงกลในข้อที่รับน้ำหนัก (เข่า สะโพก) และมือ (DIP, PIP, 1st CMC) ปวดคงที่ในข้อเดิม ไม่ย้ายที่ ไม่มีไข้หรือผื่น · จะถูกถ้าเป็นหญิงอายุ 65 ปี BMI 30 ปวดเข่าทั้งสองข้างเวลาเดินขึ้นบันไดมา 2 ปี ข้อฝืดตอนเช้าไม่ถึง 30 นาที มี crepitus และ Heberden node",
+   "B": "Acute gouty arthritis เป็น <b>monoarthritis</b> เฉียบพลันรุนแรง (1st MTP, ข้อเท้า, เข่า) ในชายวัยกลางคนหรือหญิงหลังหมดประจำเดือน หายเองใน 1–2 สัปดาห์ ไม่ใช่ migratory polyarthritis และพบน้อยมากในหญิงก่อนหมดประจำเดือน (estrogen เพิ่มการขับ urate) · จะถูกถ้าเป็นชายอายุ 48 ปี ดื่มเบียร์ กิน hydrochlorothiazide ตื่นมาด้วยนิ้วหัวแม่เท้าซ้ายบวมแดงร้อน ปวดจนผ้าห่มแตะไม่ได้",
+   "D": "Rheumatoid arthritis เป็น <b>symmetric polyarthritis เรื้อรัง</b> ของข้อเล็ก (MCP, PIP, ข้อมือ) ข้อฝืดตอนเช้า &gt;1 ชม. อยู่ในข้อเดิมต่อเนื่อง ≥6 สัปดาห์ ไม่ย้ายที่ มี RF/anti-CCP บวก · จะถูกถ้าเป็นหญิงอายุ 40 ปี ปวดบวมข้อ MCP และ PIP ทั้งสองมือ และข้อมือมา 3 เดือน ฝืดตอนเช้า 2 ชม. anti-CCP บวก ESR สูง",
+   "E": "Pseudogout (acute CPP crystal arthritis) เป็น <b>monoarthritis เฉียบพลัน</b> ที่เข่าหรือข้อมือในผู้สูงอายุ (&gt;60–65 ปี) มักกระตุ้นจากผ่าตัด เจ็บป่วยหนัก X-ray เห็น chondrocalcinosis ไม่ย้ายที่และพบน้อยมากในหญิงสาว · จะถูกถ้าเป็นหญิงอายุ 80 ปี หลังผ่าตัดสะโพก 3 วัน เข่าขวาบวมแดงร้อน X-ray เห็น meniscal calcification synovial fluid มี rhomboid weakly positive crystal"
+  },
+  "trap": "ข้อมูลในโจทย์มีน้อยมาก กับดักคือ<b>ไม่ใช้อายุ เพศ และรูปแบบ migratory</b> เป็นตัวตัด — OA, gout และ pseudogout เป็นโรคผู้สูงอายุ/ชาย และไม่ย้ายที่ · RA เรื้อรังสมมาตรอยู่กับที่ · เหลือ gonococcal ที่เป็นสาเหตุ migratory arthritis ที่สำคัญในหญิงสาว · ในชีวิตจริงต้องนึกถึง <b>acute rheumatic fever</b> (เด็ก 5–15 ปี หลัง strep throat), viral arthritis (parvovirus B19, chikungunya), SLE ด้วย",
+  "summary": [
+   "แกนของคำถาม: <b>หญิงสาว + migratory polyarthralgia/arthritis</b> → นึกถึง <b>disseminated gonococcal infection</b> โดยเฉพาะมี tenosynovitis + pustule ไม่กี่เม็ด",
+   "DGI: triad migratory polyarthralgia + tenosynovitis (ข้อมือ นิ้ว ข้อเท้า) + dermatitis (vesiculopustule) หรือ purulent mono/oligoarthritis · เสี่ยงช่วงประจำเดือน ตั้งครรภ์ terminal complement deficiency",
+   "วินิจฉัย: NAAT จากปากมดลูก/ท่อปัสสาวะ/คอหอย/ทวารหนัก ไวที่สุด · blood culture และ synovial fluid culture บวกน้อย (&lt;50%) · gram stain เห็น gram-negative diplococci",
+   "รักษา (CDC 2021): ceftriaxone 1 g IV/IM ทุก 24 ชม. ≥7 วัน (เปลี่ยนยากินตามผลไวหลังดีขึ้น 24–48 ชม.) + doxycycline 7 วันถ้าไม่ตัด chlamydia · รักษาคู่นอน ตรวจ HIV/syphilis",
+   "Migratory arthritis Ddx: acute rheumatic fever (Jones criteria, ASO), DGI, viral (parvovirus B19, hepatitis B prodrome, chikungunya), SLE, Lyme, sarcoidosis (Löfgren), bacterial endocarditis",
+   "Non-gonococcal septic arthritis: S. aureus มักเป็นข้อเดียวเข่า ข้อถูกทำลายเร็ว ต้องเจาะระบายและ antibiotic ทันที",
+   "แยกจาก reactive arthritis: เกิด 1–4 สัปดาห์หลังติดเชื้อ asymmetric oligoarthritis ข้อขา culture ข้อเป็นลบ ไม่ตอบสนอง antibiotic"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ C ความมั่นใจปานกลาง — ในช้อยที่มี gonococcal arthritis เป็นโรคเดียวที่ทำให้ migratory arthritis ในหญิงสาว ตรงกับเฉลยไฟล์ SI134 · แต่ไฟล์ ⚠ ว่าจำโจทย์ได้เพียง young woman + migratory joint pain ช้อยเป็นการเขียนขึ้นใหม่ และจงใจไม่ใส่ acute rheumatic fever ซึ่งก็เป็น migratory arthritis คลาสสิก (โดยเฉพาะเด็กและวัยรุ่น) ถ้าในห้องสอบมี ARF ร่วมกับประวัติเจ็บคอนำ ต้องชั่งน้ำหนักจากอายุและอาการร่วม · การรักษาให้ยึด CDC STI Treatment Guidelines 2021",
+  "mnemonic": "<b>หญิงสาว + ข้อย้ายที่ + เอ็นอักเสบ + ตุ่มหนองไม่กี่เม็ด = DGI → Ceftriaxone 1 g/วัน + รักษาคู่นอน</b>",
+  "guide": "CDC Sexually Transmitted Infections Treatment Guidelines, 2021 (Workowski et al., MMWR) · Harrison's Principles of Internal Medicine 21e (2022) · Kelley & Firestein's Textbook of Rheumatology 11e (2021)",
+  "variants": [
+   "หญิงอายุ 22 ปี ไข้ ปวดข้อมือ ข้อเท้า ย้ายที่ มี tenosynovitis หลังมือ และตุ่มหนอง 4 เม็ดที่แขน ระหว่างมีประจำเดือน → DGI ส่ง NAAT ปากมดลูก ให้ ceftriaxone 1 g IV ทุก 24 ชม.",
+   "เด็กชายอายุ 10 ปี เจ็บคอ 3 สัปดาห์ก่อน ปวดบวมเข่าแล้วย้ายไปข้อศอก มี murmur ใหม่ ASO สูง → acute rheumatic fever (Jones criteria)",
+   "หญิงอายุ 30 ปี DGI ครั้งที่สอง → ตรวจ terminal complement deficiency (CH50)",
+   "ชายอายุ 35 ปี เข่าขวาบวมแดงร้อนเฉียบพลัน ไข้สูง synovial WBC 80,000 neutrophil เด่น gram-positive cocci in clusters → S. aureus septic arthritis เจาะระบายและให้ cloxacillin/cefazolin (หรือ vancomycin ถ้าสงสัย MRSA)"
+  ]
+ }
+}

@@ -1,0 +1,582 @@
+{
+ "SI134|Ro401–404|GI5": {
+  "interp": "ผู้ป่วยมีไข้และ ascites เจาะท้องส่งเพาะเชื้อขึ้น<b>หลายชนิดพร้อมกัน</b> (gram-positive cocci, gram-positive rods และ gram-negative rods) — ถามการวินิจฉัย ต้องใช้หลักว่า SBP เกือบทั้งหมดเป็น <b>monomicrobial</b> ส่วน polymicrobial ชี้ว่ามีรูรั่วหรือหนองจากอวัยวะในช่องท้อง = secondary peritonitis",
+  "why": "SBP เกิดจาก <b>bacterial translocation</b> ของเชื้อลำไส้ผ่านผนังลำไส้ที่ permeability เพิ่มในคน cirrhosis เข้าน้ำในท้องที่ opsonic activity ต่ำ จึงได้เชื้อ<b>ตัวเดียว</b> (E. coli, Klebsiella, streptococci) และวินิจฉัยด้วย <b>ascitic PMN ≥250 cells/mm³</b> · ถ้าเพาะเชื้อได้<b>หลายชนิด รวม anaerobe หรือ gram-positive rods</b> ต้องคิดถึง <b>secondary bacterial peritonitis</b> จากลำไส้ทะลุหรือฝีแตก · เกณฑ์ <b>Runyon</b> ช่วยแยก: ascitic total protein &gt;1 g/dL, glucose &lt;50 mg/dL และ LDH สูงกว่าค่าปกติบนของ serum (มี 2 ใน 3) · ตัวช่วยเพิ่มของ perforation คือ ascitic CEA &gt;5 ng/mL หรือ ALP &gt;240 U/L · การจัดการ: <b>CT abdomen</b> หา free air/ฝี ปรึกษาศัลยกรรมเร็ว และให้ยาครอบคลุม anaerobe (เช่น ceftriaxone + metronidazole หรือ piperacillin-tazobactam) — การรักษาแบบ SBP อย่างเดียวมีอัตราตายสูงมาก · ไฟล์ SI134 เฉลย <b>A Secondary bacterial peritonitis</b> โดยเขียนว่า polymicrobial culture ชี้ perforated/abscessed viscus และ SBP แทบทั้งหมดเป็น monomicrobial",
+  "wrong": {
+   "B": "Malignant ascites เกิดจาก peritoneal carcinomatosis (มะเร็งรังไข่ กระเพาะ ลำไส้ ตับอ่อน) ได้ SAAG &lt;1.1 g/dL protein สูง cytology บวก และ<b>เพาะเชื้อไม่ขึ้น</b> จึงอธิบายเชื้อหลายชนิดไม่ได้ · จะถูกถ้าเป็นหญิงอายุ 58 ปี ท้องโตและน้ำหนักลด 2 เดือน ไม่มีไข้ CA-125 สูง น้ำในท้อง SAAG 0.8 cytology พบ adenocarcinoma cells",
+   "C": "TB peritonitis ทำให้ ascites แบบ exudate <b>lymphocyte เด่น</b> SAAG &lt;1.1 ADA สูง (ราว &gt;39 U/L) เพาะเชื้อ AFB ขึ้นน้อยและไม่ใช่เชื้อแบคทีเรียผสมหลายชนิด · จะถูกถ้าเป็นชายอายุ 35 ปี HIV ไข้ต่ำ ๆ เหงื่อออกกลางคืน 6 สัปดาห์ ท้องโต น้ำในท้อง WBC 1,500 lymphocyte 85% ADA 60 U/L",
+   "D": "Chylous ascites มีลักษณะขาวขุ่นเหมือนน้ำนม <b>triglyceride &gt;200 mg/dL</b> จากท่อน้ำเหลืองรั่วหรืออุดตัน (lymphoma, หลังผ่าตัด retroperitoneum, trauma, filariasis) ปกติไม่ติดเชื้อ · จะถูกถ้าเป็นชายอายุ 60 ปี non-Hodgkin lymphoma ท้องโตขึ้น เจาะได้น้ำสีขาวนม ascitic TG 450 mg/dL ไม่มีไข้",
+   "E": "SBP คือการติดเชื้อน้ำในท้องโดยไม่มีแหล่งในช่องท้องที่ผ่าตัดได้ ในคน cirrhosis วินิจฉัยด้วย PMN ≥250 และเพาะเชื้อได้<b>ตัวเดียว</b> (ส่วนใหญ่ E. coli, Klebsiella) — เชื้อหลายชนิดรวม gram-positive rods จึงไม่เข้ากับ SBP · จะถูกถ้าเป็นชายอายุ 55 ปี alcoholic cirrhosis Child C ไข้ต่ำ ๆ ซึมเล็กน้อย ascitic PMN 600 cells/mm³ เพาะเชื้อขึ้น E. coli ชนิดเดียว"
+  },
+  "trap": "คนเห็นคำว่า fever + ascites แล้วตอบ SBP ทันทีเพราะเป็นการติดเชื้อน้ำในท้องที่พบบ่อยที่สุดในคน cirrhosis — แต่คำใบ้หลักอยู่ที่<b>จำนวนชนิดของเชื้อ</b>: เชื้อเดียว = SBP · หลายชนิด (โดยเฉพาะมี anaerobe หรือ gram-positive rods) = secondary peritonitis · ถ้าเจาะแล้วสงสัยว่าเข็มทะลุลำไส้ก็ได้ polymicrobial เช่นกัน แต่ PMN จะไม่สูงมาก · ใช้ Runyon criteria และ CT ช่วยยืนยัน",
+  "summary": [
+   "<b>Polymicrobial ascitic culture</b> = secondary bacterial peritonitis (ลำไส้ทะลุ ฝีแตก) จนกว่าจะพิสูจน์ว่าไม่ใช่ · SBP เกือบทั้งหมดเป็น monomicrobial",
+   "SBP วินิจฉัยด้วย ascitic PMN ≥250 cells/mm³ ไม่ต้องรอผลเพาะเชื้อ · เพาะเชื้อให้ส่งน้ำในท้องลงขวด blood culture ข้างเตียงอย่างน้อย 10 mL ต่อขวด เพิ่มโอกาสขึ้นเชื้อ",
+   "Runyon criteria ของ secondary peritonitis: total protein &gt;1 g/dL, glucose &lt;50 mg/dL, LDH &gt; ULN ของ serum (2 ใน 3) · ascitic CEA &gt;5 ng/mL หรือ ALP &gt;240 U/L ชี้ลำไส้ทะลุ",
+   "Secondary peritonitis → CT abdomen หา free air/ฝี + ปรึกษาศัลยกรรม + antibiotic ครอบคลุม gram-negative และ anaerobe · รักษาแบบ SBP อย่างเดียวมีอัตราตายสูง",
+   "SBP รักษาด้วย cefotaxime หรือ ceftriaxone (ติดเชื้อใน รพ. หรือเคยได้ยาบ่อยใช้ยากว้างขึ้น) + <b>IV albumin 1.5 g/kg วันที่ 1 และ 1 g/kg วันที่ 3</b> เมื่อ Cr &gt;1, BUN &gt;30 หรือ bilirubin &gt;4 เพื่อลด HRS",
+   "SAAG ≥1.1 g/dL = portal hypertension (cirrhosis, heart failure, Budd-Chiari) · &lt;1.1 = peritoneal disease (มะเร็ง TB pancreatitis nephrotic) · TB เด่น lymphocyte ADA สูง · chylous TG &gt;200 mg/dL",
+   "หลัง SBP ครั้งแรกให้ secondary prophylaxis (เช่น norfloxacin หรือ ciprofloxacin ระยะยาว) และพิจารณาส่งประเมิน liver transplant เพราะพยากรณ์โรคไม่ดี"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ A ความมั่นใจสูง — ตรงกับคีย์ในไฟล์ SI134 และหลักของ AASLD 2021 ascites/SBP guidance ว่าการเพาะเชื้อได้เชื้อหลายชนิดต้องค้นหาแหล่งในช่องท้องที่ผ่าตัดได้ · ข้อสังเกตคือหากเจาะแล้ว PMN ต่ำแต่ได้เชื้อหลายชนิด อาจเป็นเข็มเจาะทะลุลำไส้ (needle enterocentesis) ซึ่งไม่ได้อยู่ในช้อย ในห้องสอบช้อยที่ดีที่สุดจึงยังเป็น secondary peritonitis",
+  "mnemonic": "<b>One bug = SBP · Many bugs = a Hole (secondary)</b>",
+  "guide": "AASLD Practice Guidance: Diagnosis, Evaluation, and Management of Ascites, Spontaneous Bacterial Peritonitis and Hepatorenal Syndrome (Hepatology 2021) · EASL Clinical Practice Guidelines for the management of patients with decompensated cirrhosis (2018) · Harrison's Principles of Internal Medicine 21e (2022)",
+  "variants": [
+   "ชายอายุ 50 ปี cirrhosis ไข้ ปวดท้อง ascitic PMN 4,000 protein 2.5 g/dL glucose 30 mg/dL LDH สูงกว่า serum → secondary peritonitis ตาม Runyon ส่ง CT หา free air",
+   "หญิงอายุ 62 ปี cirrhosis ไข้ต่ำ ๆ ascitic PMN 320 แต่เพาะเชื้อไม่ขึ้น → culture-negative neutrocytic ascites รักษาเหมือน SBP",
+   "ชาย cirrhosis เจาะท้องได้ PMN 80 เพาะเชื้อขึ้น E. coli ไม่มีอาการ → monomicrobial non-neutrocytic bacterascites เจาะซ้ำก่อนตัดสินใจให้ยา",
+   "ชาย cirrhosis ได้รับการวินิจฉัย SBP Cr 1.6 mg/dL → ceftriaxone ร่วมกับ IV albumin 1.5 g/kg วันแรกและ 1 g/kg วันที่ 3 ลดการเกิด hepatorenal syndrome"
+  ]
+ },
+ "SI134|Ro401–404|GI6": {
+  "interp": "ชายดื่มสุราเรื้อรัง ปวดท้องรุนแรงเฉียบพลัน <b>hypotension + tachycardia</b> ตรวจพบ <b>shifting dullness</b> และ rebound tenderness = มีของเหลวจำนวนมากในช่องท้องร่วมกับ shock และ peritonism → ภาพของ <b>hemoperitoneum</b> — ถามสาเหตุที่น่าจะเป็นที่สุด ต้องนึกถึงก้อนในตับที่แตก",
+  "why": "อาการ <b>ปวดท้องทันที + shock + ท้องมีน้ำ (shifting dullness) + peritoneal irritation</b> เป็นภาพของ<b>เลือดออกในช่องท้อง</b> เพราะเลือดระคายเยื่อบุช่องท้องและปริมาณมากพอจะเคาะได้ shifting dullness (ต้องมีราว ≥1,500 mL) · ในคนดื่มสุราเรื้อรัง ตับแข็งเป็นพื้นของ <b>hepatocellular carcinoma</b> ซึ่งก้อนที่อยู่ชิดผิวตับแตกได้เอง (spontaneous rupture พบราว 3–15% ของ HCC ในเอเชีย) ทำให้เกิด hematoma ใต้แคปซูลแล้วแตกเข้าช่องท้อง · การวินิจฉัย: <b>FAST</b> หรือ ultrasound ข้างเตียงเห็นน้ำในท้อง เจาะได้<b>เลือดไม่แข็งตัว</b> แล้วทำ <b>multiphasic contrast CT</b> เห็นก้อนในตับมี active extravasation · การรักษา: resuscitation (เลือด, แก้ coagulopathy) แล้ว <b>transarterial embolization (TAE)</b> เป็นวิธีหยุดเลือดอันดับแรก ตามด้วย staged hepatectomy ถ้าตับดีพอ · ไฟล์ SI134 เฉลย <b>B Ruptured liver hematoma</b> = hemoperitoneum จาก ruptured liver lesion (hematoma/hepatoma) และเตือนว่าสาเหตุที่พบบ่อยที่สุดในคนตับแข็งคือ ruptured HCC",
+  "wrong": {
+   "A": "Acute cholecystitis ปวด RUQ ต่อเนื่องหลายชั่วโมง ไข้ Murphy sign บวก WBC สูง ultrasound เห็นถุงน้ำดีผนังหนามีนิ่ว — ไม่ทำให้ shock ทันทีหรือมีน้ำ/เลือดจำนวนมากในท้อง · จะถูกถ้าเป็นหญิงอายุ 45 ปี อ้วน ปวด RUQ หลังกินอาหารมันมา 1 วัน ไข้ 38.5 °C Murphy sign บวก ultrasound เห็นนิ่วและ pericholecystic fluid",
+   "C": "Perforated peptic ulcer ปวดลิ้นปี่ทันทีรุนแรงแล้วท้องแข็ง <b>board-like rigidity</b> มี free air ใต้กระบังลมใน upright CXR (ราว 75%) เป็น chemical peritonitis ที่ไม่ทำให้มีน้ำมากพอจะ shifting dullness ในระยะแรก · จะถูกถ้าเป็นชายอายุ 50 ปี กิน NSAID ประจำ ปวดลิ้นปี่ทันทีเหมือนมีดแทง ท้องแข็งทั้งท้อง upright CXR เห็น free air ใต้กระบังลมขวา",
+   "D": "Acute pancreatitis ปวดลิ้นปี่ร้าวทะลุหลัง คลื่นไส้อาเจียน lipase &gt;3 เท่าของค่าปกติ พบได้ในคนดื่มสุรา อาจ shock จาก SIRS แต่ไม่ได้เกิด hemoperitoneum เฉียบพลันและ rebound มักไม่เด่น · จะถูกถ้าเป็นชายอายุ 40 ปี ดื่มเหล้าหนักทุกวัน ปวดลิ้นปี่ร้าวไปหลัง 12 ชั่วโมง โน้มตัวไปข้างหน้าแล้วดีขึ้น serum lipase 1,800 U/L",
+   "E": "Ruptured AAA มี triad ปวดท้องหรือหลัง/สีข้าง + hypotension + ก้อนเต้นตามชีพจร ส่วนใหญ่แตกเข้า<b>retroperitoneum</b> จึงไม่ค่อยมี shifting dullness ชัด และมักเป็นชายสูงอายุสูบบุหรี่ · จะถูกถ้าเป็นชายอายุ 72 ปี สูบบุหรี่ HT ปวดหลังทันที เป็นลม BP 80/50 คลำได้ก้อนเต้นตามชีพจรเหนือสะดือ"
+  },
+  "trap": "ช้อยทั้งหมดเป็น acute abdomen ในคนดื่มสุราได้ ทำให้คนเลือก pancreatitis (นึกถึงเหล้า) หรือ perforated ulcer (นึกถึง rebound) — วิธีแยกคือดู<b>สามอย่างร่วมกัน</b>: shock ทันที + มีน้ำปริมาณมากในท้อง (shifting dullness) + peritonism = เลือดในช่องท้อง · แล้วถามต่อว่าเลือดมาจากไหน ในคนดื่มสุรา/ตับแข็งให้คิดถึงก้อนในตับ (HCC) แตก · AAA แตกเข้า retroperitoneum ไม่ค่อยมีน้ำในท้อง",
+  "summary": [
+   "ปวดท้องทันที + shock + shifting dullness + peritonism = <b>hemoperitoneum</b> · ในคนดื่มสุรา/ตับแข็ง สาเหตุสำคัญที่สุดคือ <b>ruptured HCC</b> (ก้อน subcapsular แตก)",
+   "สาเหตุ spontaneous hepatic hemorrhage อื่น: hepatic adenoma ในหญิงที่กินยาคุม (ก้อน &gt;5 cm เสี่ยงแตก), HELLP syndrome, peliosis hepatis, amyloidosis, hemangioma ขนาดใหญ่",
+   "วินิจฉัย: FAST/ultrasound เห็นน้ำในท้อง → เจาะได้เลือดไม่แข็งตัว → multiphasic CT เห็นก้อน arterial enhancement + washout ร่วมกับ active contrast extravasation",
+   "Ruptured HCC: resuscitation + แก้ coagulopathy → <b>TAE</b> หยุดเลือด (สำเร็จสูงและเลี่ยงผ่าตัดฉุกเฉินในตับแข็ง) → staged hepatectomy ถ้า Child-Pugh และ liver reserve ดี",
+   "Perforated peptic ulcer: free air ใต้กระบังลม board-like rigidity · ruptured AAA: ปวดหลัง ก้อนเต้นตามชีพจร shock แตกเข้า retroperitoneum",
+   "Acute pancreatitis วินิจฉัย 2 ใน 3: ปวดลิ้นปี่ร้าวหลัง, lipase/amylase &gt;3 เท่า ULN, ภาพ CT/US เข้าได้ · hemorrhagic pancreatitis อาจมี Grey Turner/Cullen sign",
+   "HCC surveillance ในคนตับแข็ง: ultrasound ± AFP ทุก 6 เดือน ช่วยพบก้อนก่อนแตก"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ B ความมั่นใจปานกลางถึงสูง — ในช้อยที่ให้มา มีเพียงก้อนในตับแตกที่อธิบาย shock ร่วมกับน้ำจำนวนมากในช่องท้องได้ ตรงกับคีย์ในไฟล์ SI134 · ไฟล์เตือนไว้ (⚠) ว่าในคนตับแข็งสาเหตุที่พบบ่อยที่สุดของ spontaneous hemoperitoneum คือ <b>ruptured hepatocellular carcinoma</b> ไม่ใช่ hematoma ล้วน ๆ ถ้าข้อสอบจริงมีช้อย ruptured HCC ควรเลือกตัวนั้น และให้ TAE ตาม EASL HCC guideline",
+  "mnemonic": "<b>เหล้า + shock + ท้องมีน้ำ + rebound = ตับแตก (HCC) → TAE</b>",
+  "guide": "EASL Clinical Practice Guidelines: Management of hepatocellular carcinoma (J Hepatol 2018) · AASLD Practice Guidance on Prevention, Diagnosis, and Treatment of Hepatocellular Carcinoma (Hepatology 2023) · Sabiston Textbook of Surgery 21e (2022)",
+  "variants": [
+   "หญิงอายุ 30 ปี กินยาคุมกำเนิดมา 10 ปี ปวดท้องขวาบนทันทีและ BP ตก CT เห็นก้อนตับ 7 cm มีเลือดออก → ruptured hepatic adenoma",
+   "หญิงตั้งครรภ์ 34 สัปดาห์ BP 160/110 platelet 60,000 AST สูง ปวด RUQ แล้ว shock → subcapsular liver hematoma แตกจาก HELLP syndrome",
+   "ชาย HBV cirrhosis ปวดท้องทันที Hb ลดจาก 12 เหลือ 8 CT เห็นก้อนตับ 6 cm มี contrast extravasation → transarterial embolization เป็นการหยุดเลือดอันดับแรก",
+   "ชายอายุ 75 ปี ปวดหลังทันที เป็นลม คลำได้ก้อนเต้นตามชีพจรเหนือสะดือ → ruptured AAA ส่งผ่าตัด/EVAR ด่วนโดยใช้ permissive hypotension"
+  ]
+ },
+ "SI134|Ro401–404|GI7": {
+  "interp": "ผู้ป่วยตัวเหลืองแบบ <b>cholestatic pattern</b> (direct bilirubin และ ALP/GGT สูงเด่นกว่า AST/ALT) สงสัย<b>มะเร็งตับอ่อนหรือท่อน้ำดี</b> — ถามเฉพาะ tumor marker ที่เหมาะที่สุด ต้องรู้ว่า marker แต่ละตัวผูกกับมะเร็งอวัยวะใดและข้อจำกัดของ marker ในภาวะท่อน้ำดีอุดตัน",
+  "why": "<b>CA 19-9</b> (sialylated Lewis-a antigen) เป็น tumor marker หลักของ <b>pancreatic adenocarcinoma และ cholangiocarcinoma</b> ใช้ cutoff 37 U/mL ความไวราว 80% ความจำเพาะราว 80–90% สำหรับมะเร็งตับอ่อนที่มีอาการ · ข้อจำกัดสำคัญ: (1) <b>ท่อน้ำดีอุดตันหรือ cholangitis เองทำให้ CA 19-9 สูงได้</b> จึงควรวัดซ้ำหลังระบายน้ำดีแล้ว (2) คนที่เป็น <b>Lewis antigen–negative</b> ราว 5–10% สร้าง CA 19-9 ไม่ได้เลย (3) ห้ามใช้คัดกรองในคนไม่มีอาการ · ประโยชน์หลักคือสนับสนุนการวินิจฉัยร่วมกับภาพ บอกพยากรณ์ (ค่าสูงมากสัมพันธ์กับโรคที่ผ่าตัดไม่ได้) และติดตามหลังผ่าตัด/เคมีบำบัด · การสืบค้นแรกของ cholestatic jaundice ยังคือ <b>ultrasound</b> ตามด้วย pancreatic-protocol CT, MRCP หรือ EUS-FNA · ไฟล์ SI134 เฉลย <b>A Serum CA 19-9</b> และเขียนเตือนว่า CA 19-9 สูงจาก obstructive jaundice ได้ จึงสนับสนุนแต่ไม่ยืนยันการวินิจฉัย และ imaging ต้องมาก่อน",
+  "wrong": {
+   "B": "AFP (alpha-fetoprotein) เป็น marker ของ <b>hepatocellular carcinoma</b> และ non-seminomatous germ cell tumor (yolk sac) ไม่ได้สัมพันธ์กับมะเร็งตับอ่อนหรือท่อน้ำดี · จะถูกถ้าเป็นชายอายุ 60 ปี HBV cirrhosis ultrasound surveillance พบก้อนตับใหม่ 3 cm และต้องการ marker ช่วยสนับสนุน HCC",
+   "C": "PSA (prostate-specific antigen) ผลิตจากเซลล์ต่อมลูกหมาก ใช้คัดกรองและติดตาม <b>prostate cancer</b> ร่วมกับ DRE/MRI · จะถูกถ้าเป็นชายอายุ 68 ปี ปัสสาวะลำบาก ปวดกระดูกหลัง DRE คลำต่อมลูกหมากแข็งเป็นปุ่ม และต้องการ tumor marker ก่อน biopsy",
+   "D": "CA-125 เป็น marker ของ <b>epithelial ovarian cancer</b> และสูงได้จากภาวะที่ระคายเยื่อบุช่องท้อง/เยื่อหุ้มต่าง ๆ (endometriosis, ascites, ตั้งครรภ์) ความจำเพาะต่ำในวัยก่อนหมดประจำเดือน · จะถูกถ้าเป็นหญิงวัยหมดประจำเดือนอายุ 62 ปี ท้องโต อิ่มเร็ว ultrasound พบก้อนรังไข่ solid-cystic มี ascites",
+   "E": "CEA เป็น marker หลักของ <b>colorectal cancer</b> ใช้ติดตามหลังผ่าตัดและหา recurrence สูงได้ในมะเร็งตับอ่อนบางราย แต่ความไวต่ำกว่า CA 19-9 มาก และสูงได้ในคนสูบบุหรี่ · จะถูกถ้าเป็นชายอายุ 58 ปี หลังผ่าตัด sigmoid cancer stage III และต้องการ marker สำหรับติดตามทุก 3–6 เดือน"
+  },
+  "trap": "คนเลือก CEA เพราะจำว่าเป็น marker ทางเดินอาหารทั่วไป หรือเลือก AFP เพราะคำว่า jaundice ชวนให้นึกถึงตับ — โจทย์บอกชัดว่าสงสัย <b>pancreatobiliary</b> ซึ่งคู่กับ CA 19-9 · อีกกับดักคือคิดว่า marker ใช้ยืนยันโรค ที่จริง CA 19-9 สูงได้จากการอุดตันของท่อน้ำดีเอง และในทางปฏิบัติต้องเริ่มที่ ultrasound/CT ก่อน",
+  "summary": [
+   "มะเร็งตับอ่อน/ท่อน้ำดี → <b>CA 19-9</b> (cutoff 37 U/mL) ใช้สนับสนุน บอกพยากรณ์ และติดตาม ไม่ใช้คัดกรอง",
+   "CA 19-9 false positive: biliary obstruction, cholangitis, pancreatitis, cirrhosis · false negative: Lewis-negative ราว 5–10% · วัดหลัง biliary drainage จะแปลผลได้ดีกว่า",
+   "คู่ marker ที่ต้องจำ: AFP = HCC/germ cell · CEA = colorectal · CA-125 = ovarian · PSA = prostate · β-hCG = choriocarcinoma/germ cell · calcitonin = medullary thyroid",
+   "Painless jaundice + Courvoisier sign (ถุงน้ำดีโตคลำได้ไม่เจ็บ) → นึกถึงมะเร็ง periampullary/หัวตับอ่อน",
+   "ลำดับสืบค้น: ultrasound (ท่อน้ำดีขยาย) → <b>pancreatic-protocol multiphasic CT</b> ประเมิน resectability → EUS-FNA ถ้าต้องการชิ้นเนื้อ · MRCP ดูโครงสร้างท่อน้ำดีโดยละเอียด",
+   "Resectability ขึ้นกับการสัมผัสหลอดเลือด SMA, celiac axis, SMV/portal vein · resectable → Whipple (pancreaticoduodenectomy) + adjuvant chemotherapy (เช่น modified FOLFIRINOX)",
+   "CA 19-9 ที่ลดลงหลังผ่าตัดหรือเคมีบำบัดสัมพันธ์กับพยากรณ์ดีขึ้น · ค่าที่กลับสูงขึ้นในการติดตามชี้ recurrence"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ A ความมั่นใจสูง — ตรงกับคีย์ในไฟล์ SI134 และ NCCN Guidelines Pancreatic Adenocarcinoma (2025) ที่แนะนำวัด CA 19-9 ก่อนรักษา (หลังแก้ภาวะท่อน้ำดีอุดตันแล้ว) · ไฟล์เตือนไว้ถูกต้องว่าสิ่งแรกที่ต้องทำในตัวเหลืองแบบ cholestatic คือ imaging ไม่ใช่ marker คำถามนี้ล็อกให้เลือกเฉพาะ marker จึงตอบ CA 19-9",
+  "mnemonic": "<b>19-9 = ตับอ่อน/ท่อน้ำดี · AFP = ตับ · CEA = ลำไส้ใหญ่ · 125 = รังไข่</b>",
+  "guide": "NCCN Clinical Practice Guidelines in Oncology: Pancreatic Adenocarcinoma (Version 2025) · ACG Clinical Guideline: Evaluation of Abnormal Liver Chemistries (Am J Gastroenterol 2017) · Harrison's Principles of Internal Medicine 21e (2022)",
+  "variants": [
+   "ชายอายุ 66 ปี ตัวเหลือง CA 19-9 820 U/mL แต่มีไข้หนาวสั่นจาก cholangitis → ระบายท่อน้ำดีก่อนแล้ววัด CA 19-9 ซ้ำจึงแปลผลได้",
+   "หญิงอายุ 60 ปี CT พบก้อนหัวตับอ่อน 3 cm แต่ CA 19-9 ปกติ → อาจเป็นคน Lewis-negative ค่า marker ปกติไม่ตัดมะเร็งทิ้ง",
+   "ชาย cirrhosis จาก HBV พบก้อนตับ 4 cm arterial enhancement + washout → วินิจฉัย HCC ได้จากภาพ (LI-RADS 5) AFP ใช้ประกอบ",
+   "ชายหลังผ่าตัด Whipple CA 19-9 กลับสูงขึ้นต่อเนื่องในการติดตาม → ทำ CT หา recurrence"
+  ]
+ },
+ "SI134|Ro401–404|GI8": {
+  "interp": "ผู้ป่วยแน่นลิ้นปี่เรื้อรัง อาเจียนบางครั้ง <b>ไม่มี alarm features</b> (น้ำหนักลด เลือดออก กลืนลำบาก) และ<b>ไม่มี heartburn หรือ regurgitation</b> — ถามการวินิจฉัยที่น่าจะเป็นที่สุด ต้องใช้หลักว่า dyspepsia ส่วนใหญ่เป็น functional และ GERD ต้องมีอาการเฉพาะของกรดไหลย้อน",
+  "why": "<b>Dyspepsia</b> คืออาการปวด/แสบลิ้นปี่ อิ่มเร็ว หรือแน่นหลังอาหาร · เมื่อส่องกล้องแล้วราว <b>70–80% ไม่พบโรคเชิงโครงสร้าง = functional dyspepsia</b> ส่วน PUD พบราว 10% และมะเร็งพบน้อยมากในคนไม่มี alarm features · <b>Rome IV</b>: มีอาการ postprandial fullness, early satiation, epigastric pain หรือ epigastric burning อย่างน้อยหนึ่งอย่าง ไม่มีโรคโครงสร้างอธิบายได้ อาการเข้าเกณฑ์ใน 3 เดือนล่าสุดและเริ่มมาอย่างน้อย 6 เดือน แบ่งเป็น <b>postprandial distress syndrome</b> และ <b>epigastric pain syndrome</b> · กลไกคือ delayed gastric emptying, impaired fundic accommodation, visceral hypersensitivity, duodenal low-grade inflammation และ gut-brain axis · การดูแล: ตรวจ <b>H. pylori (test-and-treat)</b> ให้ PPI 8 สัปดาห์ ต่อด้วย low-dose TCA หรือ prokinetic เมื่อไม่ตอบสนอง · คนที่ไม่มี heartburn/regurgitation จึงไม่ใช่ GERD · ไฟล์ SI134 เฉลย <b>B Functional dyspepsia</b> โดยเขียนว่าเป็น chronic epigastric discomfort ที่ไม่มี heartburn/regurgitation และไม่มี alarm features (หลังการประเมินปกติ)",
+  "wrong": {
+   "A": "Gastric cancer มักมาด้วย alarm features: น้ำหนักลด ซีดจาก iron deficiency อาเจียนต่อเนื่อง อิ่มเร็วจนกินไม่ได้ เลือดออก หรือคลำก้อนได้ และพบในคนอายุมาก — ไม่มี alarm features ทำให้โอกาสต่ำมาก · จะถูกถ้าเป็นชายอายุ 65 ปี แน่นลิ้นปี่ 3 เดือน น้ำหนักลด 8 kg ซีด Hb 9 g/dL MCV 70 และคลำได้ต่อมน้ำเหลืองเหนือไหปลาร้าซ้าย",
+   "C": "GERD วินิจฉัยจากอาการเด่นคือ <b>heartburn</b> (แสบร้อนหลังกระดูกอก) และ <b>regurgitation</b> ซึ่งโจทย์ปฏิเสธทั้งสองอย่าง จึงไม่เข้ากับ GERD · จะถูกถ้าเป็นชายอายุ 40 ปี อ้วน แสบร้อนกลางอกขึ้นคอหลังอาหารและตอนนอนราบ มีน้ำเปรี้ยวขย้อนขึ้นปาก ดีขึ้นด้วย PPI 8 สัปดาห์",
+   "D": "Chronic pancreatitis ปวดลิ้นปี่ร้าวทะลุหลังเป็นพัก ๆ หรือต่อเนื่อง ร่วมกับ <b>steatorrhea</b> น้ำหนักลด เบาหวาน และหินปูนในตับอ่อน มักพบในคนดื่มสุราหนัก · จะถูกถ้าเป็นชายอายุ 45 ปี ดื่มเหล้าหนัก 20 ปี ปวดลิ้นปี่ร้าวหลัง ถ่ายเป็นมันลอยน้ำ น้ำหนักลด CT เห็น pancreatic calcification",
+   "E": "Peptic ulcer disease ปวดแสบลิ้นปี่สัมพันธ์กับมื้ออาหาร (duodenal ulcer ปวดตอนหิว/กลางดึกดีขึ้นเมื่อกิน) สาเหตุหลัก H. pylori และ NSAID ต้องยืนยันด้วย EGD · ไม่มีประวัติ NSAID หรือลักษณะเฉพาะของแผล จึงเป็นไปได้น้อยกว่า functional · จะถูกถ้าเป็นชายอายุ 50 ปี กิน ibuprofen ทุกวันจากข้อเสื่อม ปวดแสบลิ้นปี่ตอนท้องว่าง ถ่ายดำ 1 ครั้ง EGD พบ duodenal ulcer"
+  },
+  "trap": "คนเลือก PUD เพราะเป็นโรคลิ้นปี่ที่คุ้นเคย หรือเลือก GERD เพราะนึกว่า dyspepsia กับ GERD คือเรื่องเดียวกัน — ตัวแยกคือ GERD ต้องมี <b>heartburn/regurgitation</b> ส่วน PUD/มะเร็ง มักมี NSAID, H. pylori หรือ alarm features · ไม่มีทั้งสองกลุ่มและอาการเรื้อรัง = functional dyspepsia ซึ่งเป็นสาเหตุที่พบมากที่สุดของ dyspepsia",
+  "summary": [
+   "Dyspepsia เรื้อรัง ไม่มี heartburn/regurgitation ไม่มี alarm features → สาเหตุส่วนใหญ่ (ราว 70–80%) คือ <b>functional dyspepsia</b>",
+   "Rome IV FD: postprandial fullness, early satiation, epigastric pain หรือ burning ≥1 อย่าง · ไม่มีโรคโครงสร้าง · อาการ 3 เดือนล่าสุด เริ่มมา ≥6 เดือน · subtype PDS กับ EPS",
+   "Alarm features: น้ำหนักลดโดยไม่ตั้งใจ กลืนลำบาก/กลืนเจ็บที่เป็นมากขึ้น อาเจียนต่อเนื่อง GI bleeding iron-deficiency anemia คลำก้อนได้ ประวัติครอบครัวมะเร็งกระเพาะ · ACG/CAG ใช้อายุ ≥60 เป็นเกณฑ์ส่องกล้อง ในเอเชียมักใช้อายุต่ำกว่านี้",
+   "อายุน้อยไม่มี alarm → <b>H. pylori test-and-treat</b> (UBT หรือ stool antigen) → ถ้ายังมีอาการให้ PPI 8 สัปดาห์ → TCA ขนาดต่ำ (amitriptyline 10–25 mg) หรือ prokinetic",
+   "GERD: heartburn + regurgitation เป็นอาการจำเพาะ ใช้ PPI trial วินิจฉัยและรักษาได้ · ส่องกล้องเมื่อมี alarm หรือไม่ตอบสนอง",
+   "PUD: H. pylori และ NSAID เป็นสาเหตุหลัก · gastric ulcer ต้อง biopsy และส่องซ้ำดูการหายเพื่อแยกมะเร็ง",
+   "Chronic pancreatitis: ปวดร้าวหลัง + exocrine insufficiency (steatorrhea) + endocrine (DM) + หินปูนในตับอ่อน"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ B ความมั่นใจปานกลางถึงสูง — ตรงกับคีย์ในไฟล์ SI134 และ ACG/CAG Clinical Guideline: Management of Dyspepsia (2017) · ข้อควรรู้คือ นิยามจริงของ functional dyspepsia ต้องไม่พบโรคโครงสร้างจากการประเมิน (ไฟล์ใส่วงเล็บว่า after a normal evaluation) ก่อนส่องกล้องเรียกว่า uninvestigated dyspepsia แต่ในช้อยที่มี FD คือสาเหตุที่น่าจะเป็นมากที่สุด",
+  "mnemonic": "<b>ไม่แสบร้อน ไม่เปรี้ยว ไม่มี alarm = Functional</b>",
+  "guide": "ACG and CAG Clinical Guideline: Management of Dyspepsia (Am J Gastroenterol 2017) · Rome IV Criteria for Functional Gastroduodenal Disorders (Gastroenterology 2016) · ACG Clinical Guideline for the Diagnosis and Management of GERD (2022)",
+  "variants": [
+   "หญิงอายุ 28 ปี อิ่มเร็วและแน่นท้องหลังอาหาร 8 เดือน ไม่มี alarm features → ตรวจ H. pylori stool antigen ก่อน ถ้าบวกให้ eradication",
+   "ชายอายุ 35 ปี FD ไม่ตอบสนอง PPI 8 สัปดาห์ H. pylori ลบ → amitriptyline ขนาดต่ำก่อนนอน",
+   "ชายอายุ 62 ปี แน่นลิ้นปี่ครั้งแรก 2 เดือน → ส่อง EGD เลยเพราะอายุเข้าเกณฑ์ alarm",
+   "หญิงอายุ 45 ปี แสบร้อนกลางอกและเปรี้ยวขึ้นคอหลังอาหารมื้อใหญ่ ไม่มี alarm → PPI trial 8 สัปดาห์ (GERD)"
+  ]
+ },
+ "SI134|Ro401–404|GI9": {
+  "interp": "ผู้ป่วยปวดลิ้นปี่ร่วมกับ <b>alarm features</b> ทางเดินอาหาร — ถามการสืบค้นถัดไปที่เหมาะที่สุด ต้องใช้หลักว่า alarm features บ่งความเสี่ยงต่อมะเร็งหรือแผลที่มีภาวะแทรกซ้อน จึงต้องได้เห็นเยื่อบุและตัดชิ้นเนื้อด้วย <b>upper GI endoscopy</b>",
+  "why": "Alarm features ของ dyspepsia ได้แก่ <b>น้ำหนักลดโดยไม่ตั้งใจ, กลืนลำบากหรือกลืนเจ็บที่เป็นมากขึ้น, อาเจียนต่อเนื่อง, GI bleeding (hematemesis/melena), iron-deficiency anemia, คลำก้อนได้หรือต่อมน้ำเหลือง, ประวัติครอบครัวมะเร็งทางเดินอาหารส่วนบน</b> และอายุมาก (ACG/CAG 2017 ใช้ ≥60 ปี) · เมื่อมีข้อใดข้อหนึ่งต้องทำ <b>EGD (esophagogastroduodenoscopy)</b> เพราะเป็นการตรวจเดียวที่เห็นเยื่อบุโดยตรง ตัด<b>ชิ้นเนื้อ</b>ยืนยัน gastric cancer, lymphoma หรือ Barrett ได้ ตรวจ H. pylori ด้วย rapid urease test/histology และทำหัตถการรักษาได้ (หยุดเลือด, ขยายตีบ) · gastric ulcer ทุกแผลต้อง biopsy หลายชิ้นจากขอบแผล และส่องซ้ำหลังรักษา 8–12 สัปดาห์ให้เห็นว่าหาย · ภาพรังสีด้วย barium ไม่สามารถตัดชิ้นเนื้อได้และพลาดรอยโรคเรียบแบนบ่อย · ไฟล์ SI134 เฉลย <b>D Upper GI endoscopy (gastroscopy)</b> โดยเขียนว่า epigastric pain with alarm features → upper GI endoscopy with biopsy",
+  "wrong": {
+   "A": "Upper GI contrast study (barium swallow/meal) เห็นรูปร่างภายนอกของหลอดอาหารและกระเพาะ ตัดชิ้นเนื้อไม่ได้ และไวต่ำต่อรอยโรคเล็กหรือแบน · ยังมีที่ใช้ในการประเมินการกลืนและกายวิภาค · จะถูกถ้าเป็นหญิงอายุ 70 ปี กลืนลำบากเรื้อรังมีเสียงก๊อกในคอ สำรอกอาหารไม่ย่อยและกลิ่นปาก สงสัย Zenker diverticulum ก่อนส่องกล้อง",
+   "B": "Colonoscopy ตรวจลำไส้ใหญ่และ terminal ileum ใช้กับอาการทางเดินอาหารส่วนล่าง (ถ่ายเป็นเลือดสด เปลี่ยนนิสัยการขับถ่าย) และคัดกรอง CRC · ไม่ได้ดูกระเพาะ · จะถูกถ้าเป็นชายอายุ 60 ปี ถ่ายอุจจาระลำเล็กลงและมีเลือดปน 2 เดือน น้ำหนักลด 4 kg ไม่มีอาการลิ้นปี่",
+   "C": "Stool occult blood/FIT เป็นการตรวจ<b>คัดกรอง</b> colorectal cancer ในกลุ่มเสี่ยงเฉลี่ยที่ไม่มีอาการ ผลบวกหรือลบก็ไม่บอกตำแหน่งและไม่เปลี่ยนความจำเป็นต้องส่องกล้องในคนที่มี alarm · จะถูกถ้าเป็นหญิงอายุ 55 ปี สุขภาพดี ไม่มีอาการ ไม่มีประวัติครอบครัว มาขอคัดกรองมะเร็งลำไส้ใหญ่ประจำปี",
+   "E": "Abdominal ultrasonography ดูตับ ถุงน้ำดี ท่อน้ำดี และไต ใช้ในปวด RUQ/biliary colic แต่ประเมินเยื่อบุกระเพาะไม่ได้ · จะถูกถ้าเป็นหญิงอายุ 42 ปี อ้วน ปวดใต้ชายโครงขวาร้าวไปสะบักหลังอาหารมันเป็นพัก ๆ ครั้งละ 1–2 ชั่วโมง สงสัยนิ่วถุงน้ำดี"
+  },
+  "trap": "คนบางส่วนเลือก barium study เพราะคิดว่าไม่ invasive และปลอดภัยกว่า หรือเลือก stool occult blood เพราะเห็นคำว่า bleeding/anemia — แต่หลักคือ alarm features ต้องการ <b>การวินิจฉัยที่ยืนยันด้วยชิ้นเนื้อ</b> ซึ่งได้จาก EGD เท่านั้น · ถ้าเป็น iron-deficiency anemia ในชายหรือหญิงหมดประจำเดือน ต้องส่องทั้งบนและล่าง (bidirectional endoscopy)",
+  "summary": [
+   "Dyspepsia + <b>alarm features</b> → <b>EGD with biopsy</b> ทันที ไม่ใช้ PPI trial หรือ H. pylori test-and-treat แทน",
+   "Alarm features: weight loss, progressive dysphagia/odynophagia, persistent vomiting, GI bleeding, IDA, palpable mass/lymphadenopathy, family history upper GI cancer, อายุ ≥60 ปี (ACG/CAG 2017)",
+   "EGD ให้ทั้งการวินิจฉัย (เห็นเยื่อบุ biopsy ตรวจ H. pylori) และการรักษา (endoscopic hemostasis, dilatation, stent)",
+   "Gastric ulcer: biopsy หลายชิ้นจากขอบแผลเพื่อแยกมะเร็ง แล้วส่องซ้ำหลังรักษา 8–12 สัปดาห์ · duodenal ulcer มะเร็งพบน้อยไม่ต้องส่องซ้ำถ้าอาการหาย",
+   "Iron-deficiency anemia ในชายหรือหญิงวัยหมดประจำเดือน → bidirectional endoscopy (EGD + colonoscopy) ตาม AGA 2020 · ตรวจ celiac serology ร่วมเมื่อเหมาะสม",
+   "Barium study: ใช้ประเมินการกลืน Zenker diverticulum achalasia (bird-beak) และกายวิภาคหลังผ่าตัด ไม่ใช่ตัวแรกเมื่อสงสัยมะเร็ง",
+   "FIT/FOBT = คัดกรองมะเร็งลำไส้ใหญ่ในคนไม่มีอาการ · มีอาการแล้วต้องส่องกล้องตามตำแหน่งที่สงสัย"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ D ความมั่นใจสูง — ตรงกับคีย์ในไฟล์ SI134 และ ACG/CAG Clinical Guideline: Management of Dyspepsia (2017) ที่ให้ส่องกล้องเมื่ออายุ ≥60 หรือมี alarm features ที่สำคัญ · ในบริบทไทยและเอเชียที่ gastric cancer พบมากกว่าตะวันตก แพทย์มักส่องกล้องที่เกณฑ์อายุต่ำกว่านี้ ยิ่งสนับสนุนคำตอบเดียวกัน",
+  "mnemonic": "<b>Alarm ดัง → ส่องกล้อง + biopsy (ไม่ใช่ถ่ายรูปแป้ง)</b>",
+  "guide": "ACG and CAG Clinical Guideline: Management of Dyspepsia (Am J Gastroenterol 2017) · AGA Clinical Practice Guidelines on the Gastrointestinal Evaluation of Iron Deficiency Anemia (Gastroenterology 2020) · Harrison's Principles of Internal Medicine 21e (2022)",
+  "variants": [
+   "ชายอายุ 58 ปี กลืนลำบากต่ออาหารแข็งแล้วลามถึงน้ำ น้ำหนักลด 7 kg → EGD with biopsy สงสัย esophageal cancer",
+   "EGD พบ gastric ulcer 2 cm ที่ lesser curvature → biopsy หลายชิ้นจากขอบแผล รักษา PPI แล้วส่องซ้ำใน 8–12 สัปดาห์",
+   "หญิงอายุ 65 ปี วัยหมดประจำเดือน ferritin 8 ng/mL ไม่มีอาการทางเดินอาหาร → EGD และ colonoscopy (bidirectional)",
+   "ชายอายุ 30 ปี ปวดลิ้นปี่ 2 เดือน ไม่มี alarm features → H. pylori test-and-treat ก่อน ไม่จำเป็นต้องส่องกล้องทันที"
+  ]
+ },
+ "SI134|Ro401–404|GI10": {
+  "interp": "ชายอายุ 70 ปี เคยปฏิเสธการคัดกรองมะเร็งลำไส้ใหญ่ ตอนนี้<b>พี่/น้องชาย (first-degree relative) เพิ่งเป็น colon cancer</b> จึงมาขอคัดกรอง — ถามขั้นตอนต่อไป ต้องรู้ช่วงอายุคัดกรองและว่าประวัติครอบครัวสายตรงทำให้เป็นกลุ่มเสี่ยงสูงกว่าเฉลี่ยที่ควรใช้ colonoscopy",
+  "why": "การคัดกรอง CRC ในคน<b>เสี่ยงเฉลี่ย</b>เริ่มที่ <b>45 ปีถึง 75 ปี</b> (USPSTF 2021) อายุ 76–85 ตัดสินเป็นรายบุคคล และ &gt;85 ไม่แนะนำ · วิธีมีทั้ง stool-based (FIT ทุกปี, multitarget stool DNA) และ direct visualization (colonoscopy ทุก 10 ปี, CT colonography ทุก 5 ปี) · การมี <b>first-degree relative เป็น CRC</b> เพิ่มความเสี่ยงราว 2–4 เท่า: USMSTF 2017 แนะนำว่าถ้าญาติสายตรงเป็นก่อนอายุ 60 หรือมีญาติสายตรง 2 คน ให้ <b>colonoscopy ทุก 5 ปี</b> เริ่มอายุ 40 หรือ 10 ปีก่อนอายุญาติที่เป็นเร็วที่สุด · ชายรายนี้อายุ 70 ยังอยู่ในช่วงคัดกรอง แข็งแรงพอและต้องการตรวจ ไม่เคยตรวจมาก่อน และมีญาติสายตรงเป็นมะเร็ง — <b>colonoscopy</b> เหมาะที่สุดเพราะเห็นทั้งลำไส้ ตัด polyp (therapeutic) และเก็บชิ้นเนื้อได้ในครั้งเดียว ไม่ต้องมีขั้นที่สองถ้าผลผิดปกติ · ไฟล์ SI134 เฉลย <b>C Do the colonoscopy</b> โดยให้เหตุผลว่า first-degree relative เพิ่มความเสี่ยงและอายุ 70 ยังอยู่ในช่วงคัดกรอง 45–75",
+  "wrong": {
+   "A": "CT colonography (virtual colonoscopy) ทำทุก 5 ปีในกลุ่มเสี่ยงเฉลี่ย ต้องเตรียมลำไส้ ได้รับรังสี ตัด polyp หรือตัดชิ้นเนื้อไม่ได้ ถ้าพบ polyp ≥6 mm ต้องตามด้วย colonoscopy · จะถูกถ้าเป็นชายอายุ 68 ปี ทำ colonoscopy แล้วส่องไม่ผ่านเพราะลำไส้คดเคี้ยวมาก (incomplete colonoscopy) และต้องการดูส่วนที่เหลือ",
+   "B": "การบอกว่าไม่ต้องคัดกรองผิดเพราะอายุ 70 ยังอยู่ในช่วงแนะนำแม้ในกลุ่มเสี่ยงเฉลี่ย และตอนนี้มีญาติสายตรงเป็นมะเร็ง · จะถูกถ้าเป็นชายอายุ 88 ปี ติดเตียง มี metastatic lung cancer คาดว่าชีวิตเหลือไม่กี่เดือน ประโยชน์จากการคัดกรองไม่คุ้มกับความเสี่ยง",
+   "D": "Stool occult blood/FIT ใช้คัดกรองกลุ่มเสี่ยงเฉลี่ยทุกปี ราคาถูก ไม่ invasive แต่พลาด advanced adenoma ได้มาก และผลบวกต้องตามด้วย colonoscopy · จะถูกถ้าเป็นหญิงอายุ 55 ปี ไม่มีประวัติครอบครัว ไม่มีอาการ ไม่ต้องการส่องกล้อง และต้องการวิธีคัดกรองที่ทำได้ที่บ้าน",
+   "E": "อายุ 70 ไม่ใช่เหตุผลให้เลื่อน — USPSTF ให้คัดกรองถึง 75 และ 76–85 ตัดสินตามสุขภาพ อายุขัยคาดการณ์ และประวัติการตรวจเดิม (คนที่ไม่เคยตรวจได้ประโยชน์มากกว่า) · จะถูกถ้าเป็นชายอายุ 86 ปี ทำ colonoscopy ปกติมาตลอดทุก 10 ปี ครั้งล่าสุดอายุ 75 ปี และไม่มีอาการ"
+  },
+  "trap": "คนเลือก FIT เพราะเป็นวิธีคัดกรองที่ใช้ในโครงการระดับประเทศ หรือเลือกเลื่อนเพราะคิดว่า 70 ปีแก่เกินไป — ประเด็นของคำถามคือ <b>มีญาติสายตรงเป็นมะเร็ง + ไม่เคยตรวจมาก่อน + อายุยังอยู่ในช่วง 45–75</b> = ควรใช้วิธีที่ตรวจได้ครบและตัด polyp ได้ในครั้งเดียว คือ colonoscopy · FIT ที่ผลบวกก็ต้องไปส่องกล้องอยู่ดี",
+  "summary": [
+   "ไม่เคยคัดกรอง + ญาติสายตรงเป็น CRC + อายุในช่วง 45–75 + แข็งแรง → <b>colonoscopy</b> (ตรวจและรักษาได้ในครั้งเดียว)",
+   "Average risk (USPSTF 2021): เริ่ม 45 ปี ถึง 75 ปี · 76–85 ตัดสินรายบุคคล · &gt;85 ไม่แนะนำ",
+   "วิธีคัดกรอง: FIT ทุกปี · stool DNA-FIT ทุก 1–3 ปี · colonoscopy ทุก 10 ปี · CT colonography หรือ flexible sigmoidoscopy ทุก 5 ปี · ผล non-colonoscopy ที่ผิดปกติต้องตามด้วย colonoscopy",
+   "ญาติสายตรงเป็น CRC หรือ advanced adenoma ก่อนอายุ 60 หรือมีญาติสายตรง ≥2 คน → colonoscopy ทุก 5 ปี เริ่มอายุ 40 หรือ 10 ปีก่อนอายุญาติที่เป็นเร็วที่สุด (USMSTF 2017)",
+   "ญาติสายตรง 1 คนเป็นหลังอายุ 60 → เริ่มคัดกรองอายุ 40 ด้วยวิธีและช่วงห่างแบบเสี่ยงเฉลี่ย",
+   "Hereditary syndromes: Lynch (Amsterdam II, MSI/MMR) → colonoscopy ทุก 1–2 ปี เริ่ม 20–25 ปี · FAP → sigmoidoscopy/colonoscopy เริ่มวัยรุ่น",
+   "Colonoscopy คุณภาพดี: cecal intubation, bowel prep ดี, adenoma detection rate ≥25% (เป้าหมายรวม) · ความเสี่ยง perforation และเลือดออกหลังตัด polyp"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ C ความมั่นใจสูง — ตรงกับคีย์ในไฟล์ SI134 และสอดคล้องกับ USPSTF 2021 (คัดกรองถึง 75 ปี) และ USMSTF 2017 ที่ให้ colonoscopy เป็นวิธีหลักในคนมีญาติสายตรงเป็นมะเร็ง · แม้ญาติจะเป็นหลังอายุ 60 (คำถามไม่ได้บอกอายุ) ซึ่ง USMSTF ยอมให้ใช้ FIT ได้ แต่ในคนที่ไม่เคยตรวจเลยและขอตรวจ colonoscopy เป็นตัวเลือกที่ดีที่สุดในช้อย",
+  "mnemonic": "<b>45–75 คัดกรอง · ญาติสายตรงเป็น = ส่องกล้อง (40 หรือ 10 ปีก่อนญาติ ทุก 5 ปี)</b>",
+  "guide": "USPSTF Recommendation Statement: Screening for Colorectal Cancer (JAMA 2021) · US Multi-Society Task Force on Colorectal Cancer: Colorectal Cancer Screening (Gastroenterology/AJG 2017) · ACG Clinical Guidelines: Colorectal Cancer Screening (2021)",
+  "variants": [
+   "ชายอายุ 38 ปี พ่อเป็นมะเร็งลำไส้ใหญ่ตอนอายุ 46 → ควรเริ่มตั้งแต่อายุ 36 (10 ปีก่อนอายุพ่อ) จึงส่อง colonoscopy ได้ทันทีและทำซ้ำทุก 5 ปี",
+   "หญิงอายุ 50 ปี เสี่ยงเฉลี่ย FIT บวก → colonoscopy ภายในไม่กี่สัปดาห์ ไม่ทำ FIT ซ้ำ",
+   "ครอบครัวมี CRC 3 คนใน 2 รุ่น หนึ่งคนเป็นก่อนอายุ 50 → สงสัย Lynch syndrome ส่งตรวจ MMR/MSI ในเนื้องอกและ colonoscopy ทุก 1–2 ปี",
+   "ชายอายุ 80 ปี แข็งแรง ไม่เคยคัดกรองเลย → พิจารณาคัดกรองได้เป็นรายบุคคล เพราะคนที่ไม่เคยตรวจได้ประโยชน์มากกว่า"
+  ]
+ },
+ "SI134|Ro401–404|GI11": {
+  "interp": "ผู้ป่วยแน่นลิ้นปี่เรื้อรัง <b>น้ำหนักลด</b> และ<b>ซีด</b> blood smear เป็น <b>hypochromic microcytic</b> = iron-deficiency anemia จากการเสียเลือดเรื้อรังทางเดินอาหาร ร่วมกับ alarm features — ถามการสืบค้นที่เหมาะที่สุด ต้องหาแหล่งเสียเลือดในทางเดินอาหารส่วนบน",
+  "why": "Hypochromic microcytic anemia ในผู้ใหญ่ที่ไม่มีประจำเดือนมากหรือตั้งครรภ์ ให้ถือว่าเป็น <b>iron deficiency จากการเสียเลือดในทางเดินอาหาร</b>จนกว่าจะพิสูจน์ได้ว่าไม่ใช่ · ยืนยันด้วย <b>ferritin ต่ำ</b> (AGA 2020 ใช้ &lt;45 ng/mL) transferrin saturation ต่ำ TIBC สูง RDW กว้าง · เมื่อมีอาการลิ้นปี่ร่วมกับ<b>น้ำหนักลด</b>และซีด = alarm features ครบ ต้องทำ <b>EGD with biopsy</b> หา gastric cancer, peptic ulcer, erosive gastritis หรือ esophagitis · ในชายหรือหญิงหมดประจำเดือนที่ EGD ไม่พบสาเหตุชัด ต้องทำ <b>colonoscopy</b> ต่อ (bidirectional endoscopy) เพราะมะเร็งลำไส้ใหญ่ด้านขวามักมาด้วยซีดจากขาดเหล็กโดยไม่มีอาการถ่าย และตรวจ celiac serology/H. pylori ประกอบ · ในประเทศไทยต้องนึกถึง thalassemia trait ด้วย แต่ thalassemia ไม่ทำให้น้ำหนักลดหรือปวดลิ้นปี่ · ไฟล์ SI134 เฉลย <b>E Esophagogastroduodenoscopy (EGD)</b> โดยเขียนว่า epigastric discomfort + weight loss + iron-deficiency anemia = alarm features → EGD with biopsy และระบุว่า rotation 403-404 ก็ออกแบบ fecal occult blood บวก → gastroscopy",
+  "wrong": {
+   "A": "Direct antiglobulin test (Coombs) ใช้วินิจฉัย <b>autoimmune hemolytic anemia</b> ซึ่งมักเป็น normocytic หรือ macrocytic (reticulocyte มาก) มี spherocytes indirect bilirubin และ LDH สูง haptoglobin ต่ำ · ไม่ได้ทำให้ hypochromic microcytic · จะถูกถ้าเป็นหญิงอายุ 30 ปี SLE ซีดเร็วใน 2 สัปดาห์ ตาเหลือง smear เห็น spherocytes reticulocyte 12% LDH สูง",
+   "B": "Vitamin B12 deficiency ทำให้ <b>macrocytic anemia</b> (MCV &gt;100) hypersegmented neutrophils glossitis และ neuropathy (subacute combined degeneration) จาก pernicious anemia, หลังผ่าตัดกระเพาะ หรือ metformin ระยะยาว · ไม่เข้ากับ microcytic · จะถูกถ้าเป็นชายอายุ 65 ปี ซีด ชาปลายเท้า เดินเซ MCV 115 smear เห็น macro-ovalocytes และ hypersegmented neutrophils",
+   "C": "Hemoglobin typing ใช้วินิจฉัย <b>thalassemia/hemoglobinopathy</b> ซึ่งพบบ่อยในไทยและเป็น microcytic เช่นกัน แต่มัก RBC count สูง Mentzer index (MCV/RBC) &lt;13 RDW ปกติ เห็น target cells ferritin ปกติ และไม่ทำให้น้ำหนักลด · จะถูกถ้าเป็นหญิงอายุ 24 ปี ตรวจก่อนตั้งครรภ์ Hb 11 MCV 62 RBC 6.0 ล้าน ferritin ปกติ ไม่มีอาการ",
+   "D": "Bone marrow examination เคยเป็น gold standard ประเมิน iron stores แต่ invasive ปัจจุบันใช้ ferritin แทน ทำเมื่อสงสัยโรคไขกระดูก (pancytopenia, blast, MDS, sideroblastic anemia ที่ต้องดู ring sideroblasts) · จะถูกถ้าเป็นชายอายุ 70 ปี pancytopenia MCV 104 smear เห็น pseudo-Pelger-Huët และ dysplastic neutrophils สงสัย MDS"
+  },
+  "trap": "ในไทย hypochromic microcytic ชวนให้นึกถึง thalassemia ก่อนจึงเลือก Hb typing หรือเห็นคำว่า anemia แล้วไปนึกถึงการตรวจเลือด/ไขกระดูก — แต่คำถามให้บริบททางเดินอาหารพร้อม<b>น้ำหนักลด</b> จึงต้องตอบที่ต้นเหตุของการเสียเลือด · ผู้ใหญ่ microcytic + อาการทางเดินอาหาร/น้ำหนักลด = ส่องกล้อง ไม่ใช่แค่ให้เหล็กกินแล้วจบ",
+  "summary": [
+   "ผู้ใหญ่ที่เป็น <b>iron-deficiency anemia</b> + dyspepsia + น้ำหนักลด = alarm features → <b>EGD with biopsy</b> หาแหล่งเสียเลือด/มะเร็ง",
+   "ยืนยัน IDA: ferritin ต่ำ (&lt;30 แน่นอน AGA ใช้ &lt;45 ng/mL) TSAT &lt;20% TIBC สูง RDW กว้าง · ferritin เป็น acute phase reactant อาจปกติปลอมเมื่อมีการอักเสบ",
+   "ชายและหญิงวัยหมดประจำเดือนที่เป็น IDA → <b>bidirectional endoscopy</b> (EGD + colonoscopy) · มะเร็งลำไส้ใหญ่ด้านขวามักมาด้วยซีดอย่างเดียว",
+   "แยก microcytic anemia: IDA (ferritin ต่ำ RDW กว้าง) · thalassemia trait (RBC สูง Mentzer &lt;13 target cells) · anemia of chronic disease (ferritin ปกติ/สูง TIBC ต่ำ) · sideroblastic (ring sideroblasts)",
+   "Macrocytic: B12/folate deficiency (hypersegmented neutrophils) MDS alcohol liver disease hypothyroidism · B12 ขาดต้องดูอาการทางประสาทด้วย",
+   "Hemolysis: reticulocyte สูง indirect bilirubin สูง LDH สูง haptoglobin ต่ำ · DAT บวก = immune hemolysis",
+   "รักษา IDA: ferrous sulfate วันเว้นวันหรือวันละครั้ง (ดูดซึมดีกว่ากินหลายมื้อต่อวัน) · IV iron เมื่อกินไม่ได้ ไม่ดูดซึม หรือเสียเลือดต่อเนื่อง · หาสาเหตุเสมอ"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ E ความมั่นใจสูง — ตรงกับคีย์ในไฟล์ SI134 และ AGA Clinical Practice Guidelines on the GI Evaluation of Iron Deficiency Anemia (2020) · ไฟล์ระบุว่า rotation 403-404 ก็ออกแนวเดียวกัน (fecal occult blood บวก → gastroscopy) ซึ่งเข้ากันดี เพราะอาการนำอยู่ที่ลิ้นปี่ · ถ้า EGD ไม่พบสาเหตุ ต้องทำ colonoscopy ต่อด้วย",
+  "mnemonic": "<b>ผู้ใหญ่ซีดขาดเหล็ก = เลือดออกในลำไส้จนกว่าจะพิสูจน์ว่าไม่ใช่ → ส่องบนและล่าง</b>",
+  "guide": "AGA Clinical Practice Guidelines on the Gastrointestinal Evaluation of Iron Deficiency Anemia (Gastroenterology 2020) · ACG and CAG Clinical Guideline: Management of Dyspepsia (2017) · Harrison's Principles of Internal Medicine 21e (2022)",
+  "variants": [
+   "ชายอายุ 68 ปี ซีด ferritin 6 ng/mL ไม่มีอาการทางเดินอาหาร EGD ปกติ → colonoscopy ต่อ พบก้อนที่ cecum",
+   "หญิงอายุ 22 ปี ประจำเดือนมามาก Hb 9 MCV 68 ferritin 5 ng/mL ไม่มีอาการอื่น → ให้ iron supplement และรักษาประจำเดือนมาก ไม่จำเป็นต้องส่องกล้องทันที",
+   "ชาย Hb 12 MCV 64 RBC 6.3 ล้าน ferritin ปกติ ไม่มีอาการ → Hb typing สงสัย thalassemia trait",
+   "ผู้ป่วย IDA ไม่ตอบสนองต่อเหล็กกินทั้งที่กินสม่ำเสมอ → ตรวจ celiac serology และ H. pylori และพิจารณา IV iron"
+  ]
+ },
+ "SI134|Ro401–404|GI12": {
+  "interp": "ชาย<b>เบาหวาน</b> ปวดตื้อ ๆ ใต้ชายโครงขวาร่วมกับไข้ 10 วัน ได้ยาฆ่าเชื้อ 5 วันแล้วยังไม่ดีขึ้น — ถามการสืบค้นถัดไป ต้องนึกถึง <b>liver abscess</b> (pyogenic, melioidosis, amoebic) ที่ต้องหาตำแหน่ง ขนาด และอาจต้องระบาย จึงต้องทำ imaging ตัวแรกคือ ultrasound",
+  "why": "ไข้ + ปวด RUQ ที่ไม่ตอบสนองต่อยาปฏิชีวนะ = ต้องหา<b>หนองที่ยาเข้าไม่ถึง</b> ซึ่งตำแหน่งที่พบบ่อยคือ <b>ตับ</b> · ในคนเบาหวานในไทยเชื้อสำคัญคือ <b>Klebsiella pneumoniae</b> (hypervirulent K1/K2 แพร่ไปตาและสมองได้) และ <b>Burkholderia pseudomallei (melioidosis)</b> ที่ให้ฝีหลายก้อนเล็กในตับและม้าม ลักษณะ honeycomb/Swiss cheese ส่วน <b>amoebic liver abscess</b> มักเป็นก้อนเดี่ยวที่กลีบขวา · การตรวจแรกคือ <b>ultrasound ช่องท้อง</b>: ไวราว 85–95% ทำข้างเตียงได้ ไม่มีรังสี ราคาถูก ดูท่อน้ำดีและม้ามได้พร้อมกัน และ<b>ใช้นำทางเจาะดูด/ใส่สายระบาย</b>เพื่อเพาะเชื้อได้ · CT ไวกว่าเล็กน้อย ใช้เมื่อ ultrasound ไม่ชัด ต้องการวางแผนระบายหรือหาแหล่งในช่องท้อง · serology เป็นเพียงตัวช่วยหาเชื้อ ไม่บอกตำแหน่งหรือขนาด · ไฟล์ SI134 เฉลย <b>A Abdominal ultrasonography</b> โดยเขียนว่าต้องหา liver abscess (pyogenic/melioid/amoebic) ที่อาจต้องระบาย และ CT เก็บไว้ใช้เมื่อ ultrasound ไม่ชัดเจน",
+  "wrong": {
+   "B": "Viral hepatitis serology (HBsAg, anti-HAV IgM, anti-HCV) ใช้เมื่อมีภาพ hepatitis คือ ALT/AST สูงมาก ตัวเหลือง อ่อนเพลีย ซึ่งไข้มักลดลงเมื่อตัวเหลืองขึ้น และไม่ได้อธิบายไข้ต่อเนื่องหลังให้ยาปฏิชีวนะ · จะถูกถ้าเป็นชายอายุ 25 ปี ไข้ต่ำ ๆ 3 วัน แล้วไข้ลงตัวเหลือง ปัสสาวะสีชา ALT 2,400 U/L ไปกินอาหารทะเลดิบมา",
+   "C": "Melioidosis titer (IHA) ช่วยสนับสนุน แต่ในพื้นที่ระบาด เช่น อีสาน คนปกติจำนวนมากมี titer บวกจากการสัมผัสดิน จึงแปลผลยาก การยืนยันต้องใช้ <b>เพาะเชื้อ</b> และยังต้องหาตำแหน่งหนองด้วยภาพก่อน · จะถูก (ในฐานะตัวช่วยวินิจฉัย) ถ้าเป็นชายชาวนาอายุ 50 ปี เบาหวาน ultrasound แล้วพบฝีหลายก้อนเล็กในตับและม้าม ผลเพาะเชื้อยังไม่ออก",
+   "D": "Entamoeba histolytica serology ช่วยบอกสาเหตุ amoebic liver abscess (ไวราว 90% ขึ้นไปหลังป่วย 7 วัน) แต่บอกตำแหน่งหรือขนาดไม่ได้ และบวกค้างได้นานในพื้นที่ระบาด · จะถูกถ้าเป็นชายอายุ 35 ปี ดื่มสุรา ultrasound พบก้อนเดี่ยว hypoechoic 7 cm กลีบขวาของตับ และต้องการแยก amoebic จาก pyogenic ก่อนเลือกยา",
+   "E": "CT abdomen with contrast ไวต่อฝีในตับสูงมาก (ราว 95% ขึ้นไป) เห็นแหล่งในช่องท้อง (diverticulitis, appendicitis) และวางแผนระบายได้ดี แต่มีรังสี ใช้สารทึบรังสี ราคาสูง จึงเป็นขั้นถัดไป · จะถูกถ้าเป็นชายเบาหวาน ไข้และปวด RUQ แต่ ultrasound ถูกบดบังด้วยลมในลำไส้มากจนประเมินตับไม่ได้ หรือต้องวางแผนใส่สายระบายฝีที่อยู่ลึกติดกระบังลม"
+  },
+  "trap": "คนในไทยเห็นเบาหวาน + ฝีตับแล้วรีบเลือก melioidosis titer หรือเห็นว่า CT ไวกว่าจึงเลือก CT — แต่คำถามถามการสืบค้นถัดไปเมื่อยังไม่รู้ว่ามีหนองตรงไหน · สิ่งแรกที่ต้องรู้คือ<b>มีฝีไหม อยู่ไหน กี่ก้อน ขนาดเท่าไร</b> ซึ่ง ultrasound ตอบได้และใช้นำทางเจาะเพาะเชื้อได้ทันที serology ไม่เปลี่ยนการจัดการขั้นนี้",
+  "summary": [
+   "ไข้ + ปวด RUQ ไม่ตอบสนองยาปฏิชีวนะ → หา <b>liver abscess</b> ด้วย <b>ultrasound</b> ก่อน · CT เมื่อ US ไม่ชัดหรือวางแผนระบาย",
+   "Pyogenic liver abscess: สาเหตุจากท่อน้ำดีบ่อยสุด รองลงมา portal (diverticulitis, appendicitis) · เชื้อเด่นในเอเชียคือ <b>K. pneumoniae</b> (ในเบาหวาน) แพร่ไป endophthalmitis/meningitis ได้",
+   "Melioidosis (B. pseudomallei) พบมากในอีสาน ติดจากดิน/น้ำ เสี่ยงในเบาหวาน CKD ดื่มสุรา · ฝีหลายก้อนในตับม้าม · รักษา ceftazidime หรือ meropenem IV ≥10–14 วัน (ฝีลึกนานกว่านั้น) ตามด้วย TMP-SMX 3–6 เดือน",
+   "Amoebic liver abscess: ชายวัยหนุ่ม ดื่มสุรา ก้อนเดี่ยวกลีบขวา หนองคล้าย anchovy paste · รักษา metronidazole 7–10 วัน ตามด้วย luminal agent (paromomycin/diloxanide) · ส่วนใหญ่ไม่ต้องเจาะ",
+   "การยืนยันเชื้อ: hemoculture + เจาะดูดหนองนำทางด้วย US ส่ง gram stain/culture · serology เป็นตัวช่วย ไม่ใช่ตัวหาตำแหน่ง",
+   "Empirical regimen pyogenic: ceftriaxone + metronidazole หรือ piperacillin-tazobactam · ในเบาหวานพื้นที่ระบาด melioidosis ให้ ceftazidime/meropenem ไว้ก่อน",
+   "ฝีในตับจาก K. pneumoniae ในคนอายุมาก มีรายงานสัมพันธ์กับมะเร็งลำไส้ใหญ่ ควรพิจารณา colonoscopy หลังหาย"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ A ความมั่นใจสูง — ตรงกับคีย์ในไฟล์ SI134 และแนวปฏิบัติทั่วไปที่ใช้ ultrasound เป็น imaging แรกของไข้ร่วมปวด RUQ (ACR Appropriateness Criteria: Right Upper Quadrant Pain) · CT ไวกว่าเล็กน้อยและบางสถาบันเลือกใช้ก่อน แต่ในบริบทไทยและตามเหตุผลของไฟล์ ultrasound เหมาะเป็นขั้นแรกเพราะทำได้เร็วและนำทางเจาะได้",
+  "mnemonic": "<b>ไข้ + RUQ + ยาไม่ตอบ = หาหนอง → US ก่อน (เจาะได้) · เบาหวานอีสาน = นึก melioid</b>",
+  "guide": "ACR Appropriateness Criteria: Right Upper Quadrant Pain (2022 update) · Wiersinga WJ, Currie BJ, Peacock SJ. Melioidosis (NEJM 2012) · Harrison's Principles of Internal Medicine 21e (2022)",
+  "variants": [
+   "ชายชาวนาอายุ 55 ปี เบาหวาน ไข้ 2 สัปดาห์ US พบฝีเล็กหลายก้อนในตับและม้ามแบบ honeycomb → สงสัย melioidosis ให้ ceftazidime หรือ meropenem",
+   "ชายอายุ 32 ปี ดื่มสุรา ไข้และปวด RUQ US พบก้อนเดี่ยว 6 cm กลีบขวา amoeba serology บวก → metronidazole ตามด้วย luminal agent",
+   "ชายเบาหวาน ฝีตับจาก K. pneumoniae แล้วตามัวปวดตาข้างหนึ่ง → endogenous endophthalmitis ส่งจักษุแพทย์ด่วน",
+   "ผู้ป่วยไข้และปวด RUQ แต่ US เห็นตับไม่ชัดเพราะลมในลำไส้ → CT abdomen with contrast"
+  ]
+ },
+ "SI134|Ro401–404|GI13": {
+  "interp": "ชายอายุ 50 ปี ไข้ ปวด RUQ ultrasound เห็นก้อน hypoechoic <b>ก้อนเดียว ขนาด 3.5 cm</b> เข้าได้กับ pyogenic liver abscess และ<b>hemodynamics คงที่</b> — ถามการจัดการเริ่มต้น ต้องรู้ว่ายาปฏิชีวนะเป็นแกนของการรักษาทุกราย ส่วนการระบายขึ้นกับขนาด จำนวน และการตอบสนอง",
+  "why": "การรักษา pyogenic liver abscess มีสองแกน: <b>ยาปฏิชีวนะทางหลอดเลือด</b> (เริ่มทันทีหลังเก็บ hemoculture) และ<b>การระบายหนอง</b>ตามความจำเป็น · ฝีขนาดเล็ก (&lt;3 cm) ตอบสนองต่อยาอย่างเดียวได้ดี ฝีขนาดกลาง 3–5 cm ใช้ยาร่วมกับ needle aspiration ได้ และฝี <b>≥5 cm</b> ใช้ percutaneous catheter drainage · ไม่ว่าจะระบายหรือไม่ ขั้นแรกคือ <b>IV antibiotics</b> ครอบคลุม gram-negative enteric และ anaerobe เช่น <b>ceftriaxone + metronidazole</b> หรือ piperacillin-tazobactam (ในเบาหวานพื้นที่ระบาด melioidosis ให้ ceftazidime/meropenem) ให้ IV 2–3 สัปดาห์แล้วเปลี่ยนเป็นยากินรวม <b>4–6 สัปดาห์</b> ติดตามด้วยไข้ WBC CRP และ ultrasound · ถ้าไม่ดีขึ้นใน 48–72 ชั่วโมงให้เพิ่มการระบาย · การผ่าตัดใช้เมื่อฝีแตก ระบายทางผิวหนังล้มเหลว หรือมีโรคในช่องท้องที่ต้องผ่าตัดร่วม · ไฟล์ SI134 เฉลย <b>C Intravenous antibiotics</b> โดยเขียนว่าฝีเล็ก (&lt;5 cm) ในคน stable รักษาด้วย IV antibiotics และเพิ่มการระบายเมื่อฝี ≥5 cm หรือไม่ตอบสนองใน 48–72 ชม.",
+  "wrong": {
+   "A": "Percutaneous drainage (needle aspiration หรือ catheter) เป็นส่วนสำคัญของการรักษาฝีขนาดใหญ่ แต่คำว่า <b>in every case</b> ผิด เพราะฝีเล็กในคน stable หายได้ด้วยยาอย่างเดียว · จะถูก (ระบายด้วยสาย) ถ้าเป็นชายอายุ 60 ปี เบาหวาน ฝีตับก้อนเดียว 8 cm มีผนังบาง ไข้ไม่ลงหลังได้ยา 72 ชั่วโมง",
+   "B": "Emergency surgical drainage ใช้เมื่อฝี<b>แตกเข้าช่องท้อง</b>มี generalized peritonitis ฝีหลายช่องหนองข้นที่ระบายทางผิวหนังไม่สำเร็จ หรือมีโรคในช่องท้องที่ต้องผ่าตัดอยู่แล้ว · จะถูกถ้าเป็นชายอายุ 55 ปี ฝีตับ 9 cm แล้วปวดทั่วท้องทันที ท้องแข็ง BP ตก CT เห็นฝีแตกและหนองกระจายในช่องท้อง",
+   "D": "Hepatic lobectomy/resection ใช้กับโรคที่ทำลายกลีบตับถาวร เช่น <b>hepatolithiasis</b> (recurrent pyogenic cholangitis) ที่ฝีเกิดซ้ำในกลีบเดิม กลีบตับฝ่อ หรือสงสัยมะเร็งท่อน้ำดีร่วม · จะถูกถ้าเป็นหญิงอายุ 50 ปี ฝีในตับกลีบซ้ายเกิดซ้ำ 3 ครั้ง CT เห็นนิ่วเต็มท่อน้ำดีกลีบซ้ายและกลีบซ้ายฝ่อ",
+   "E": "Chemotherapy ใช้กับมะเร็ง เช่น liver metastasis หรือ HCC ที่ผ่าตัดไม่ได้ ก้อน hypoechoic ร่วมกับไข้และปวดเข้าได้กับฝีมากกว่าเนื้องอก และการให้ยากดภูมิในคนที่มีฝีอันตราย · จะถูกถ้าเป็นชายอายุ 60 ปี หลังผ่าตัดมะเร็งลำไส้ใหญ่ CT เห็นก้อนในตับหลายก้อน biopsy ยืนยัน metastatic adenocarcinoma ไม่มีไข้"
+  },
+  "trap": "คนเลือก percutaneous drainage เพราะจำได้ว่าหนองต้องระบาย — กับดักอยู่ที่คำว่า <b>in every case</b> และ<b>ขนาด 3.5 cm ในคน stable</b> · การรักษาเริ่มต้นทุกรายคือ IV antibiotics แล้วตัดสินใจระบายตามขนาด จำนวนช่อง และการตอบสนองใน 48–72 ชั่วโมง · ช้อยที่มีคำเด็ดขาด เช่น every, always มักเป็นตัวหลอก",
+  "summary": [
+   "Pyogenic liver abscess ทุกราย: <b>IV antibiotics</b> + เก็บ hemoculture ก่อนให้ยา · การระบายขึ้นกับขนาด จำนวนช่อง ความหนืด และการตอบสนอง",
+   "ขนาดกับการระบาย (แนวทางทั่วไป): &lt;3 cm ยาอย่างเดียว · 3–5 cm ยา ± needle aspiration · ≥5 cm percutaneous catheter drainage · ไม่ดีขึ้นใน 48–72 ชม. ให้ระบายเพิ่ม",
+   "Empirical: ceftriaxone + metronidazole หรือ piperacillin-tazobactam · รวมระยะเวลา 4–6 สัปดาห์ (IV 2–3 สัปดาห์แล้วเปลี่ยนเป็นยากินตามเชื้อ)",
+   "เชื้อ: K. pneumoniae (เอเชีย เบาหวาน) E. coli Streptococcus anginosus group anaerobe · S. anginosus หรือ anaerobe ในเลือดให้หาแหล่งในลำไส้",
+   "ที่มา: biliary (นิ่ว มะเร็งท่อน้ำดี) พบบ่อยสุด · portal (diverticulitis, appendicitis) · hematogenous · cryptogenic · ต้องหาและแก้ต้นเหตุ เช่น ERCP เมื่อมีท่ออุดตัน",
+   "ผ่าตัดเมื่อ: ฝีแตก + peritonitis, ระบายทางผิวหนังล้มเหลว, ฝีหลายช่องหนาข้น, โรคร่วมที่ต้องผ่าตัด · lobectomy ในกลีบตับที่ถูกทำลายจาก hepatolithiasis",
+   "ติดตามด้วยอาการ ไข้ CRP และ ultrasound · ภาพฝีหายช้ากว่าอาการทางคลินิกหลายสัปดาห์ ไม่ใช่เหตุผลเดียวในการให้ยาต่อ"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ C ความมั่นใจสูงสำหรับคำถามนี้ — ตรงกับคีย์ในไฟล์ SI134 · ช้อยอื่นมีคำเด็ดขาดหรือเป็นการรักษาของภาวะอื่น · ข้อควรรู้: เกณฑ์ขนาดที่ใช้ตัดสินระบายต่างกันตามแหล่ง ไฟล์ใช้ 5 cm แต่หลายแหล่ง (Sabiston 21e, Harrison 21e) แนะนำ needle aspiration ร่วมด้วยตั้งแต่ราว 3 cm ขึ้นไป ดังนั้นในชีวิตจริงฝี 3.5 cm อาจได้เจาะดูดเพื่อเพาะเชื้อร่วมด้วย แต่สิ่งแรกที่ต้องเริ่มยังคือยาปฏิชีวนะ",
+  "mnemonic": "<b>ยาทุกราย · &lt;3 ยาเดี่ยว · 3–5 เจาะดูด · ≥5 ใส่สาย · แตก = ผ่า</b>",
+  "guide": "Sabiston Textbook of Surgery 21e (2022) — Liver abscess · Harrison's Principles of Internal Medicine 21e (2022) — Intraabdominal infections and abscesses · IDSA/SIS Guidelines for Complicated Intra-abdominal Infection (Solomkin et al., Clin Infect Dis 2010)",
+  "variants": [
+   "ชายอายุ 58 ปี ฝีตับก้อนเดียว 7 cm ได้ยา 3 วันไข้ยังสูง → percutaneous catheter drainage ร่วมกับยาต่อ",
+   "หญิงอายุ 70 ปี ไข้หนาวสั่นตัวเหลือง US เห็นท่อน้ำดีขยายและฝีเล็กหลายก้อนในตับ → ยาปฏิชีวนะ + ERCP ระบายท่อน้ำดีที่เป็นต้นเหตุ",
+   "ฝีตับที่เพาะเชื้อได้ Streptococcus anginosus ร่วมกับ anaerobe → ค้นหาแหล่งในลำไส้ เช่น diverticulitis หรือ appendicitis",
+   "ชายเบาหวานฝีตับ K. pneumoniae ไข้ลงดี ได้ IV 2 สัปดาห์ → เปลี่ยนเป็นยากินตามผลความไวจนครบราว 4–6 สัปดาห์"
+  ]
+ },
+ "SI134|Ro401–404|GI14": {
+  "interp": "ชายอายุ 65 ปี <b>ตัวเหลืองไม่เจ็บ ค่อย ๆ มากขึ้น</b> ปัสสาวะสีเข้ม อุจจาระซีด direct bilirubin และ ALP สูง = <b>obstructive (extrahepatic cholestatic) jaundice</b> ในผู้สูงอายุ สงสัยมะเร็ง periampullary — ถาม imaging ตัวแรก ต้องใช้หลักว่าเริ่มด้วยการดูว่าท่อน้ำดีขยายหรือไม่",
+  "why": "ตัวเหลืองแบบ direct hyperbilirubinemia + ALP สูง แยกเป็น intrahepatic cholestasis (ยา, PBC, infiltrative) กับ <b>extrahepatic obstruction</b> (นิ่ว, มะเร็งหัวตับอ่อน, cholangiocarcinoma, ampullary cancer) ด้วยคำถามเดียวคือ <b>ท่อน้ำดีขยายไหม</b> · <b>Ultrasound ช่องท้องส่วนบน</b> เป็นการตรวจแรก ไวต่อการขยายของท่อน้ำดีสูงมาก (CBD ปกติราว ≤6 mm ใหญ่ขึ้นได้ตามอายุและหลังตัดถุงน้ำดี) บอกระดับการอุด เห็นนิ่ว ถุงน้ำดีโต (<b>Courvoisier sign</b>) ก้อนตับ และ metastasis ไม่มีรังสี ราคาถูก · ขั้นต่อไป: ถ้าสงสัยมะเร็งทำ <b>pancreatic-protocol multiphasic CT</b> ประเมิน staging/resectability, MRCP ดูโครงสร้างท่อละเอียด และ <b>EUS</b> ± FNA ดูก้อนเล็ก · <b>ERCP</b> เป็นหัตถการรักษา (ใส่ stent, เอานิ่วออก, brush cytology) มีความเสี่ยง pancreatitis/cholangitis/perforation จึงไม่ใช้เป็นการตรวจแรกทุกราย · ไฟล์ SI134 เฉลย <b>B Upper abdominal ultrasonography</b> โดยเขียนว่า first imaging คือ upper abdominal ultrasound หาท่อน้ำดีขยาย ระดับและสาเหตุ แล้วจึง CT/MRCP และ ERCP เป็นการรักษา",
+  "wrong": {
+   "A": "Intravenous pyelography ฉีดสารทึบรังสีดูระบบทางเดินปัสสาวะ (ไต ท่อไต กระเพาะปัสสาวะ) ปัจจุบันถูกแทนด้วย CT urography ไม่ได้ดูทางเดินน้ำดี · จะถูกถ้าเป็นชายอายุ 45 ปี ปวดบั้นเอวร้าวลงขาหนีบเป็นพัก ๆ ปัสสาวะมีเลือด ในสถานที่ที่ไม่มี CT และต้องการดูนิ่วอุดท่อไต",
+   "C": "ERCP เป็นทั้งการวินิจฉัยและการรักษา (sphincterotomy เอานิ่ว ใส่ stent brush cytology) แต่ invasive เสี่ยง post-ERCP pancreatitis ราว 3–10% จึงใช้เมื่อรู้แล้วว่าต้องทำหัตถการ — คำว่า <b>immediately in every case</b> ผิด · จะถูกถ้าเป็นหญิงอายุ 70 ปี ไข้หนาวสั่น ตัวเหลือง ปวด RUQ BP ตก (acute cholangitis grade III) US เห็นนิ่วใน CBD และท่อขยาย",
+   "D": "Plain abdominal radiograph เห็นลมอิสระ ลำไส้อุดตัน หินปูนในตับอ่อน (chronic pancreatitis) และนิ่วถุงน้ำดีที่ทึบรังสีราว 10–15% เท่านั้น เห็นท่อน้ำดีขยายไม่ได้ · จะถูกถ้าเป็นชายอายุ 60 ปี ปวดท้องอืด ไม่ผายลม อาเจียนเป็นอุจจาระ สงสัย bowel obstruction และต้องการภาพแรกดู air-fluid levels",
+   "E": "Colonoscopy ตรวจลำไส้ใหญ่ ใช้กับอาการทางเดินอาหารส่วนล่าง ไม่ช่วยประเมินตัวเหลืองแบบอุดตัน · จะถูกถ้าเป็นชายอายุ 65 ปี ถ่ายเป็นเลือดปนมูก อุจจาระลำเล็กลง และซีดจากขาดเหล็ก ไม่มีตัวเหลือง"
+  },
+  "trap": "คนเลือก ERCP เพราะรู้ว่าเป็นการตรวจที่ทั้งเห็นและรักษาท่อน้ำดีได้ — แต่คำถามถาม <b>initial imaging</b> และช้อยมีคำ <b>immediately in every case</b> · ERCP สงวนไว้เมื่อรู้ระดับการอุดและต้องระบาย (cholangitis, นิ่วใน CBD, ต้องใส่ stent) ส่วนการตรวจแรกต้องปลอดภัย ไม่ invasive และบอกว่าท่อขยายหรือไม่ = ultrasound",
+  "summary": [
+   "Painless progressive jaundice + direct hyperbilirubinemia + ALP สูง + อุจจาระซีด = <b>obstructive jaundice</b> → imaging แรก <b>ultrasound</b> ดูท่อน้ำดีขยายหรือไม่",
+   "ท่อขยาย = extrahepatic obstruction · ท่อไม่ขยาย = intrahepatic cholestasis (ยา, PBC ตรวจ AMA, PSC, infiltrative เช่น lymphoma, TB, amyloid)",
+   "Courvoisier law: ตัวเหลืองไม่เจ็บ + ถุงน้ำดีโตคลำได้ = มะเร็งอุดใต้ cystic duct (หัวตับอ่อน, ampulla, distal CBD) มากกว่านิ่ว",
+   "สงสัยมะเร็ง → <b>pancreatic-protocol multiphasic CT</b> (staging + resectability) · MRCP ดูโครงสร้างท่อ · EUS-FNA ก้อนเล็กหรือเอาชิ้นเนื้อ",
+   "ERCP = การรักษา: เอานิ่ว CBD, ใส่ stent ระบาย, brush cytology · ภาวะแทรกซ้อน post-ERCP pancreatitis, cholangitis, เลือดออก, ทะลุ",
+   "Pre-operative biliary drainage ไม่ทำทุกราย ใช้เมื่อมี cholangitis, ต้องให้ neoadjuvant therapy หรือต้องเลื่อนผ่าตัด",
+   "Cholangitis (Charcot triad: ไข้ ปวด RUQ ตัวเหลือง · Reynolds pentad เพิ่ม shock และซึม) → ยาปฏิชีวนะ + biliary drainage ตามความรุนแรง (Tokyo Guidelines 2018)"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ B ความมั่นใจสูง — ตรงกับคีย์ในไฟล์ SI134 และ ACR Appropriateness Criteria: Jaundice ที่ให้ ultrasound เป็นการตรวจเริ่มต้นของ cholestatic jaundice · ในชายสูงอายุที่ตัวเหลืองไม่เจ็บ แม้ความสงสัยมะเร็งตับอ่อนจะสูงพอให้บางสถาบันส่ง pancreatic-protocol CT ได้ทันที แต่ในช้อยที่มี ultrasound คือคำตอบที่ถูกที่สุด",
+  "mnemonic": "<b>เหลืองแบบอุดตัน → US ดูท่อก่อน → CT/MRCP/EUS → ERCP เมื่อจะรักษา</b>",
+  "guide": "ACR Appropriateness Criteria: Jaundice · ACG Clinical Guideline: Evaluation of Abnormal Liver Chemistries (Am J Gastroenterol 2017) · Tokyo Guidelines 2018 (TG18) for acute cholangitis · NCCN Pancreatic Adenocarcinoma (2025)",
+  "variants": [
+   "ชายอายุ 68 ปี ตัวเหลืองไม่เจ็บ US เห็น CBD และ intrahepatic duct ขยาย คลำถุงน้ำดีได้ → pancreatic-protocol CT หาและ stage ก้อนหัวตับอ่อน",
+   "หญิงอายุ 55 ปี คันตัว ALP สูง US ท่อน้ำดีไม่ขยาย → ตรวจ antimitochondrial antibody สงสัย primary biliary cholangitis",
+   "หญิงอายุ 45 ปี ปวด RUQ ตัวเหลือง US เห็นนิ่วใน CBD และท่อขยาย ไม่มีไข้ → ERCP เอานิ่วออก แล้ววางแผนตัดถุงน้ำดี",
+   "ผู้ป่วยตัวเหลือง ไข้หนาวสั่น ปวด RUQ ซึมและ BP ตก → Reynolds pentad ให้ยาปฏิชีวนะและระบายท่อน้ำดีด่วน"
+  ]
+ },
+ "SI134|Ro401–404|GI15": {
+  "interp": "หญิงอายุ 30 ปี ปวดท้องเป็น ๆ หาย ๆ 1 ปี ท้องอืด ท้องผูกสลับท้องเสีย อาการปวด<b>สัมพันธ์กับการถ่ายและความถี่ของอุจจาระ</b> และ<b>ไม่มี alarm features</b> (น้ำหนักลด ถ่ายเป็นเลือด ซีด ประวัติครอบครัว CRC) — ถามการวินิจฉัย ต้องใช้ Rome IV ของ irritable bowel syndrome",
+  "why": "<b>Rome IV IBS</b>: ปวดท้องซ้ำ ๆ <b>เฉลี่ย ≥1 วันต่อสัปดาห์ใน 3 เดือนล่าสุด</b> ร่วมกับอย่างน้อย 2 ใน 3: (1) <b>สัมพันธ์กับการถ่าย</b> (2) สัมพันธ์กับการเปลี่ยน<b>ความถี่</b>ของอุจจาระ (3) สัมพันธ์กับการเปลี่ยน<b>ลักษณะ</b>ของอุจจาระ และอาการเริ่มมา ≥6 เดือน · แบ่ง subtype ตาม Bristol stool form ในวันที่ผิดปกติ: IBS-C, IBS-D, <b>IBS-M (mixed — ผูกสลับท้องเสียแบบหญิงรายนี้)</b> และ IBS-U · กลไก: visceral hypersensitivity, gut motility ผิดปกติ, gut–brain axis, post-infectious low-grade inflammation, microbiota · ACG 2021 แนะนำ <b>positive diagnostic strategy</b> แทนการตรวจแบบ exclusion: CBC, CRP/fecal calprotectin และ celiac serology ในกลุ่มที่มีท้องเสีย ไม่ต้องส่องกล้องในคนอายุ &lt;45 ที่ไม่มี alarm · การรักษา: อธิบายโรค, <b>low-FODMAP diet</b>, soluble fiber (psyllium), antispasmodic, TCA ขนาดต่ำสำหรับปวด, linaclotide ใน IBS-C, rifaximin ใน IBS-D, gut-directed psychotherapy · ไฟล์ SI134 เฉลย <b>B Irritable bowel syndrome</b> โดยเขียนว่าปวดสัมพันธ์กับการถ่าย เปลี่ยนความถี่/ลักษณะ (alternating) ท้องอืด &gt;6 เดือน ไม่มี alarm features = IBS (Rome IV)",
+  "wrong": {
+   "A": "Celiac disease เป็น immune enteropathy ต่อ gluten ทำให้ท้องเสียเรื้อรัง ท้องอืด น้ำหนักลด ซีดจากขาดเหล็ก และ dermatitis herpetiformis พบน้อยในคนไทย ตรวจ tTG-IgA ร่วมกับ total IgA · จะถูกถ้าเป็นหญิงอายุ 28 ปี เชื้อสายยุโรป ท้องเสียเรื้อรังเป็นมัน น้ำหนักลด ferritin ต่ำ tTG-IgA สูงมาก duodenal biopsy เห็น villous atrophy",
+   "C": "Ulcerative colitis ทำให้<b>ถ่ายเป็นเลือดปนมูก</b> ปวดเบ่ง (tenesmus) เป็นต่อเนื่องจาก rectum ขึ้นไป ร่วมกับซีด CRP และ fecal calprotectin สูง — ไม่มีเลือดออกและไม่มีซีดจึงไม่เข้า · จะถูกถ้าเป็นชายอายุ 26 ปี ถ่ายเหลวปนเลือดและมูก 8 ครั้งต่อวัน 6 สัปดาห์ ปวดเบ่ง colonoscopy เห็นเยื่อบุอักเสบต่อเนื่องจาก rectum",
+   "D": "Crohn disease เป็น transmural inflammation แบบ skip lesions มักปวด RLQ ท้องเสียเรื้อรัง <b>น้ำหนักลด</b> มี fistula/perianal disease aphthous ulcer และ inflammatory markers สูง · จะถูกถ้าเป็นชายอายุ 22 ปี สูบบุหรี่ ปวด RLQ ท้องเสีย 4 เดือน น้ำหนักลด 6 kg มี perianal fistula CT เห็น terminal ileum หนาตัว",
+   "E": "Colorectal cancer ทำให้นิสัยการขับถ่ายเปลี่ยนแบบใหม่ ถ่ายเป็นเลือด น้ำหนักลด ซีดจากขาดเหล็ก พบมากในอายุ ≥45 หรือมีประวัติครอบครัว — อายุ 30 ไม่มี alarm ใด ๆ และเป็นมา 1 ปีโดยไม่แย่ลงจึงไม่น่าใช่ · จะถูกถ้าเป็นชายอายุ 62 ปี ท้องผูกสลับท้องเสียเพิ่งเริ่ม 3 เดือน อุจจาระลำเล็ก มีเลือดปน น้ำหนักลด 5 kg Hb 9.5 g/dL"
+  },
+  "trap": "คนกลัวพลาดโรคร้ายจึงเลือก IBD หรือมะเร็ง — วิธีแยกคือไล่ <b>alarm features</b> ที่คำถามปฏิเสธไว้ครบ (น้ำหนักลด เลือดออก ซีด ประวัติครอบครัว) ร่วมกับลักษณะ<b>ปวดที่สัมพันธ์กับการถ่าย</b>และเป็นเรื้อรังคงที่ในคนอายุน้อย = IBS ตาม Rome IV · celiac ต้องมีลักษณะ malabsorption และพบน้อยในไทย",
+  "summary": [
+   "ปวดท้องซ้ำ ๆ สัมพันธ์กับการถ่าย + เปลี่ยนความถี่/ลักษณะอุจจาระ + ไม่มี alarm features = <b>IBS (Rome IV)</b> · ปวดเฉลี่ย ≥1 วัน/สัปดาห์ใน 3 เดือน เริ่ม ≥6 เดือน",
+   "Subtype ตาม Bristol stool form: IBS-C (type 1–2 &gt;25%), IBS-D (type 6–7 &gt;25%), <b>IBS-M</b> (ทั้งสองแบบ &gt;25%), IBS-U",
+   "Alarm features: อายุ ≥45 ที่เริ่มมีอาการ ถ่ายเป็นเลือด น้ำหนักลด IDA อาการตอนกลางคืนจนตื่น ไข้ ประวัติครอบครัว CRC/IBD/celiac → ต้อง colonoscopy",
+   "Workup ขั้นต่ำ (ACG 2021): CBC, CRP หรือ fecal calprotectin (IBS-D/M), celiac serology (IBS-D/M) · ไม่ต้องส่องกล้องในคนอายุ &lt;45 ไม่มี alarm",
+   "รักษา: low-FODMAP diet, psyllium (soluble fiber ไม่ใช่ insoluble), antispasmodic (hyoscine, peppermint oil), TCA ขนาดต่ำ (ปวด), SSRI, CBT/gut-directed hypnotherapy",
+   "IBS-C: PEG, linaclotide/plecanatide, lubiprostone · IBS-D: loperamide (ลดถ่ายไม่ลดปวด), rifaximin, eluxadoline, alosetron (หญิง severe)",
+   "IBD แยกด้วยเลือดออก น้ำหนักลด ซีด CRP/calprotectin สูง · UC ต่อเนื่องจาก rectum เฉพาะเยื่อบุ · Crohn skip lesions transmural fistula perianal disease"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ B ความมั่นใจสูง — เข้าเกณฑ์ Rome IV ครบ (ปวดสัมพันธ์กับการถ่ายและการเปลี่ยนความถี่ เป็นมา 1 ปี) และปฏิเสธ alarm features ทั้งหมด ตรงกับคีย์ในไฟล์ SI134 และ ACG Clinical Guideline: Management of Irritable Bowel Syndrome (2021) ที่สนับสนุนการวินิจฉัยเชิงบวกโดยไม่ต้องตรวจมากเกินจำเป็น",
+  "mnemonic": "<b>IBS = ปวดดีขึ้น/แย่ลงตามการถ่าย + ไม่มี alarm · Rome IV 1-3-6 (1 วัน/สัปดาห์, 3 เดือน, เริ่ม 6 เดือน)</b>",
+  "guide": "ACG Clinical Guideline: Management of Irritable Bowel Syndrome (Lacy et al., Am J Gastroenterol 2021) · Rome IV Criteria for Functional Bowel Disorders (Gastroenterology 2016) · British Society of Gastroenterology guidelines on the management of IBS (Gut 2021)",
+  "variants": [
+   "หญิงอายุ 25 ปี IBS-D ท้องเสียบ่อยหลังอาหาร → ตรวจ CBC CRP celiac serology ถ้าปกติเริ่ม low-FODMAP diet และ loperamide",
+   "ชายอายุ 50 ปี เริ่มท้องผูกสลับท้องเสียครั้งแรก 2 เดือน ตื่นมาถ่ายตอนกลางคืน → มี alarm ต้อง colonoscopy ก่อนวินิจฉัย IBS",
+   "หญิงอายุ 35 ปี IBS-C ไม่ดีขึ้นด้วย psyllium และ PEG → linaclotide",
+   "หญิงอายุ 32 ปี IBS ปวดท้องเด่นแม้ปรับอาหารแล้ว → amitriptyline ขนาดต่ำก่อนนอน หรือ gut-directed psychotherapy"
+  ]
+ },
+ "SI134|Ro401–404|GI16": {
+  "interp": "หญิงอายุ 30 ปี แน่นลิ้นปี่ คลื่นไส้ อิ่มเร็ว อาเจียนบางครั้ง 3 เดือน <b>น้ำหนักขึ้น 5 kg</b> ไม่มี alarm features และการประเมินไม่พบโรคโครงสร้าง = <b>functional dyspepsia</b> (เด่นแบบ postprandial distress) — คำถามแบบ<b>ปฏิเสธ</b> ถามการรักษาที่ไม่เหมาะเป็น first-line แบบ routine",
+  "why": "การรักษา <b>functional dyspepsia</b> ตาม ACG/CAG 2017 และ Rome IV เรียงเป็นขั้น: (1) อธิบายโรค ให้ความมั่นใจ ปรับอาหาร (มื้อเล็ก ลดไขมัน เลี่ยงอาหารที่กระตุ้น) และ<b>ควบคุมน้ำหนัก</b>ถ้าน้ำหนักขึ้น (2) ตรวจและกำจัด <b>H. pylori</b> (3) <b>PPI trial 8 สัปดาห์</b> โดยได้ผลดีในกลุ่ม epigastric pain syndrome (4) ไม่ตอบสนอง → <b>TCA ขนาดต่ำ</b> (amitriptyline) หรือ <b>prokinetic</b> ในรายที่เลือกแล้ว เช่น อิ่มเร็ว แน่นหลังอาหารเด่น (domperidone ระวัง QT, metoclopramide ระวัง EPS/tardive dyskinesia ไม่เกิน 12 สัปดาห์, itopride, acotiamide) และ psychological therapy · <b>5-HT3 antagonist</b> (ondansetron) เป็นยาแก้อาเจียนระยะสั้นสำหรับ chemotherapy, postoperative nausea หรือ gastroenteritis ไม่มีหลักฐานว่ารักษา FD ทำให้ท้องผูก ปวดศีรษะ และ QT ยาว การใช้แบบ <b>routine long-term</b> จึงไม่เหมาะที่สุด · ไฟล์ SI134 เฉลย <b>C Routine long-term 5-HT3 antagonist</b> และระบุว่าเป็นคำถามแบบ least appropriate ส่วน weight management เหมาะเพราะน้ำหนักขึ้น 5 kg ซึ่งทำให้อาการแย่ลงได้",
+  "wrong": {
+   "A": "ข้อความถูก: การปรับอาหาร (มื้อเล็กลง ลดไขมันและอาหารมันทอด เลี่ยงอาหารที่ทำให้อาการกำเริบ กินช้า) เป็นคำแนะนำพื้นฐานของ FD โดยเฉพาะชนิด postprandial distress ที่อาการเกิดหลังอาหาร · ไม่มีสถานการณ์ใดที่การปรับอาหารเป็นทางเลือกที่ไม่เหมาะใน FD เพราะปลอดภัยและใช้ร่วมกับการรักษาอื่นได้ทุกราย",
+   "B": "ข้อความถูก: PPI trial 8 สัปดาห์ เป็นยาขั้นแรกที่มีหลักฐานดีที่สุดใน FD (ACG/CAG 2017) ได้ผลมากในกลุ่ม epigastric pain/burning ถ้าไม่ดีขึ้นให้หยุดและเปลี่ยนแนว ไม่ใช้ยาวโดยไม่ทบทวน · จะถูก (ในฐานะยาแรก) เช่นในหญิงอายุ 35 ปี แสบลิ้นปี่เป็นช่วง ๆ ไม่มี alarm H. pylori ลบ",
+   "D": "ข้อความถูก: prokinetic ใช้ได้ในผู้ป่วยที่เลือกแล้ว โดยเฉพาะอาการอิ่มเร็ว แน่นหลังอาหาร คลื่นไส้ (postprandial distress) เมื่อ PPI/H. pylori eradication ไม่ได้ผล แต่หลักฐานอ่อนและต้องระวังผลข้างเคียง (QT, EPS) · จะถูก (ในฐานะทางเลือก) เช่นในหญิงอายุ 40 ปี อิ่มเร็วเด่น ไม่ดีขึ้นหลัง PPI 8 สัปดาห์",
+   "E": "ข้อความถูก: การควบคุมน้ำหนักเหมาะเมื่อมีน้ำหนักเกินหรือน้ำหนักขึ้น เพราะความดันในช่องท้องที่เพิ่มและการกินมื้อใหญ่ทำให้อาการ dyspepsia/reflux แย่ลง หญิงรายนี้น้ำหนักขึ้น 5 kg ใน 2 เดือน · จะถูก (ในฐานะคำแนะนำ) เช่นในชายอายุ 38 ปี BMI 31 แน่นท้องหลังอาหารและเรอบ่อย"
+  },
+  "trap": "เพราะผู้ป่วยมีคลื่นไส้อาเจียน คนจึงคิดว่ายาแก้อาเจียนเหมาะและไปตัดช้อย prokinetic หรือ weight management แทน — คำถามเป็น <b>least appropriate</b> และคำสำคัญคือ <b>routine long-term</b>: ondansetron ใช้ระยะสั้นตามข้อบ่งชี้เฉพาะ ไม่ใช่ยารักษา FD · ส่วน prokinetic เขียนว่า in selected patients ซึ่งถูกต้องตามแนวทาง · น้ำหนักขึ้น (ไม่ใช่ลด) ทำให้ไม่มี alarm",
+  "summary": [
+   "FD first-line: อธิบายโรค + ปรับอาหาร/น้ำหนัก + <b>H. pylori test-and-treat</b> + <b>PPI 8 สัปดาห์</b> · <b>5-HT3 antagonist ระยะยาวไม่ใช่การรักษา FD</b>",
+   "Second-line: TCA ขนาดต่ำ (amitriptyline 10–25 mg) ได้ผลใน EPS · prokinetic ใน PDS (หลักฐานอ่อน) · mirtazapine เมื่อมีน้ำหนักลด/อิ่มเร็ว · psychological therapy",
+   "Prokinetic: domperidone (QT prolongation, ระวังใน cardiac disease) · metoclopramide (EPS, tardive dyskinesia ไม่ใช้เกิน 12 สัปดาห์) · itopride/mosapride/acotiamide ใช้ในเอเชีย",
+   "Ondansetron: ใช้ป้องกัน CINV, PONV, gastroenteritis ในเด็ก · ผลข้างเคียง ท้องผูก ปวดศีรษะ QT ยาว · ใช้ใน IBS-D ได้บางกรณี",
+   "FD subtype: postprandial distress syndrome (อิ่มเร็ว แน่นหลังอาหาร) · epigastric pain syndrome (ปวด/แสบลิ้นปี่) · ซ้อนกันได้",
+   "คลื่นไส้อาเจียนเด่นเรื้อรังต้องแยก gastroparesis (เบาหวาน gastric emptying study), cannabinoid hyperemesis, chronic nausea and vomiting syndrome, ตั้งครรภ์, ยา",
+   "คำถามแบบ least/except: ทุกช้อยที่เหลือเป็นการรักษาที่ใช้ได้จริง มองหาคำเด็ดขาด เช่น routine, long-term, every case"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ C ความมั่นใจสูง — ตรงกับคีย์ในไฟล์ SI134 และ ACG/CAG Clinical Guideline: Management of Dyspepsia (2017) ที่ไม่มี 5-HT3 antagonist อยู่ในการรักษา FD เลย · ไฟล์เตือน (⚠) ว่าเป็นคำถามแบบปฏิเสธ จึงต้องเลือกตัวที่ผิด ส่วนช้อยที่เหลือมีหลักฐานรองรับทั้งหมด แม้ prokinetic จะเป็น conditional recommendation ก็ตาม",
+  "mnemonic": "<b>FD: อาหาร + HP + PPI → TCA/prokinetic · Ondansetron ไม่อยู่ในบันได</b>",
+  "guide": "ACG and CAG Clinical Guideline: Management of Dyspepsia (Am J Gastroenterol 2017) · Rome IV Criteria for Functional Gastroduodenal Disorders (Gastroenterology 2016) · British Society of Gastroenterology guidelines on the management of functional dyspepsia (Gut 2022)",
+  "variants": [
+   "หญิงอายุ 33 ปี FD แบบปวดแสบลิ้นปี่ H. pylori บวก → eradication therapy ก่อน แล้วประเมินอาการซ้ำ",
+   "ชายอายุ 40 ปี FD ไม่ดีขึ้นหลัง PPI 8 สัปดาห์ → amitriptyline ขนาดต่ำก่อนนอน",
+   "หญิงเบาหวานมา 15 ปี คลื่นไส้อาเจียนอาหารที่กินไปหลายชั่วโมง อิ่มเร็ว → gastric emptying study สงสัย diabetic gastroparesis",
+   "ชายอายุ 28 ปี ใช้กัญชาทุกวัน อาเจียนเป็นรอบ ๆ ดีขึ้นเมื่ออาบน้ำร้อน → cannabinoid hyperemesis syndrome รักษาด้วยการหยุดกัญชา"
+  ]
+ },
+ "SI134|Ro401–404|NE1": {
+  "interp": "ผู้ป่วยคลื่นไส้อาเจียน 2 สัปดาห์ ซึม Na 122, <b>K 6.0</b>, HCO₃ 10 และ creatinine สูงมาก = ไตวายระดับรุนแรงร่วม uremia, metabolic acidosis และ hyperkalemia แต่ <b>EKG ไม่มีการเปลี่ยนแปลง</b> — ถามการรักษาเร่งด่วนเฉพาะ hyperkalemia ต้องรู้ว่ายาแต่ละตัวทำงานด้วยกลไกใด (stabilize, shift, remove)",
+  "why": "การรักษา hyperkalemia แบ่งเป็น 3 กลไก: (1) <b>stabilize membrane</b> ด้วย IV calcium (ไม่ลด K) ใช้เมื่อมี<b>EKG เปลี่ยน</b>หรือ K สูงมาก (2) <b>shift K เข้าเซลล์</b> ด้วย <b>regular insulin 10 units IV + glucose 25 g (50% dextrose 50 mL)</b> ซึ่งกระตุ้น Na⁺/K⁺-ATPase เริ่มออกฤทธิ์ 10–20 นาที สูงสุด 30–60 นาที ลด K ได้ราว 0.6–1.0 mEq/L อยู่ 4–6 ชั่วโมง เสริมด้วย nebulized salbutamol 10–20 mg (3) <b>remove K</b> ด้วย potassium binder (SZC, patiromer, SPS), loop diuretic ถ้ายังมีปัสสาวะ และ <b>hemodialysis</b> · K 6.0 ไม่มี EKG change จึงไม่จำเป็นต้องให้ calcium แต่ควร shift ด้วย insulin-glucose เพราะไตขับเองไม่ได้ (UKKA ใช้ K ≥6.0 เป็นเกณฑ์ให้) ต้องเจาะ glucose ทุกชั่วโมงอย่างน้อย 6 ชั่วโมงเพราะเสี่ยง hypoglycemia โดยเฉพาะในไตวาย · ภาพรวม ซึม + uremia + acidosis HCO₃ 10 + hyperkalemia ต้องเตรียม<b>urgent dialysis</b> · ไฟล์ SI134 เฉลย <b>B Insulin with 50% dextrose</b> โดยให้เหตุผลว่าไม่มี EKG change จึง shift K ด้วย insulin + 50% dextrose ร่วมกับการขับ K และเตือนว่ารายนี้น่าจะต้อง dialysis",
+  "wrong": {
+   "A": "7.5% NaHCO₃ เป็น hypertonic bicarbonate (ราว 0.9 mEq/mL) ช่วยดึง K เข้าเซลล์ได้น้อยและช้าเมื่อให้เดี่ยว เพิ่มภาระ Na/น้ำ และอาจลด ionized calcium จึงเป็นยาเสริม ไม่ใช่ยาหลัก · จะถูก (ในฐานะยาเสริม) ถ้าเป็นชายอายุ 50 ปี ท้องเสียรุนแรง AKI จาก volume depletion pH 7.08 HCO₃ 6 K 6.2 ไม่มีน้ำเกินและยังรอ dialysis",
+   "C": "3% NaCl เป็น hypertonic saline ใช้รักษา <b>severe symptomatic hyponatremia</b> (ชัก โคม่า) โดย bolus 150 mL ใน 20 นาที ไม่มีผลลด K · Na 122 กับอาการซึมในไตวายมีสาเหตุจาก uremia ร่วมด้วย · จะถูกถ้าเป็นหญิงอายุ 35 ปี วิ่งมาราธอนแล้วดื่มน้ำเปล่ามาก ชักเกร็ง Na 116 mEq/L (คำถามถามการรักษาเร่งด่วนของ hyponatremia)",
+   "D": "0.9% NaCl คืนปริมาตรในภาวะขาดน้ำ ช่วยให้ไตที่เป็น prerenal กลับมาขับ K ได้ แต่ไม่ได้ลด K เร็วในไตวายรุนแรงที่ creatinine สูงมาก และเสี่ยงน้ำเกิน · จะถูกถ้าเป็นชายอายุ 65 ปี อาเจียนท้องเสีย 3 วัน BP 90/60 ปากแห้ง prerenal AKI creatinine 2.4 K 5.7 EKG ปกติ ปัสสาวะออกน้อย",
+   "E": "10% calcium gluconate (10–30 mL IV ช้า ๆ) ทำให้ membrane ของกล้ามเนื้อหัวใจเสถียรภายใน 1–3 นาที อยู่ 30–60 นาที แต่<b>ไม่ลด K</b> และใช้เมื่อมี EKG change · EKG ปกติจึงไม่ใช่ตัวแรก · จะถูกถ้าเป็นชาย ESRD ขาดการฟอกเลือด 1 สัปดาห์ K 7.4 EKG เห็น peaked T, PR ยาว และ QRS กว้าง"
+  },
+  "trap": "คนเลือก calcium gluconate เพราะจำว่าเป็นยาตัวแรกของ hyperkalemia — แต่ calcium คือการปกป้องหัวใจเมื่อ<b>มี EKG เปลี่ยน</b> ไม่ใช่การลด K · คำถามบอกชัดว่า EKG ปกติ และถาม treatment for the hyperkalemia จึงต้องเลือกตัวที่ลด K เร็วที่สุด = insulin + glucose · อีกกับดักคือ Na 122 กับซึม ชวนให้เลือก 3% NaCl ทั้งที่คำถามถามเรื่อง K",
+  "summary": [
+   "Hyperkalemia <b>ไม่มี EKG change</b> → shift ด้วย <b>insulin 10 U + glucose 25 g</b> · มี EKG change → <b>calcium ก่อน</b> แล้วตามด้วย insulin-glucose",
+   "Stabilize: 10% calcium gluconate 30 mL หรือ 10% calcium chloride 10 mL (central line) ออกฤทธิ์ 1–3 นาที อยู่ 30–60 นาที ให้ซ้ำได้ถ้า EKG ยังผิดปกติ",
+   "Shift: insulin-glucose ลด K ราว 0.6–1.0 mEq/L ใน 30–60 นาที · salbutamol nebulized 10–20 mg เสริม · NaHCO₃ ใช้เมื่อมี severe acidosis",
+   "Remove: SZC หรือ patiromer (เร็วกว่าและปลอดภัยกว่า SPS) · loop diuretic ถ้ายังมีปัสสาวะ · <b>hemodialysis</b> เป็นวิธีขับ K ที่เร็วและแน่นอนที่สุด",
+   "เฝ้าระวัง hypoglycemia หลัง insulin: เจาะ glucose ทุกชั่วโมงอย่างน้อย 6 ชั่วโมง เสี่ยงสูงในไตวายและ glucose เริ่มต้นต่ำ",
+   "Urgent dialysis (AEIOU): Acidosis รุนแรงที่แก้ไม่ได้ · Electrolyte (K สูงไม่ตอบสนอง) · Intoxication (lithium, methanol) · Overload ไม่ตอบสนองยาขับปัสสาวะ · Uremia (encephalopathy, pericarditis, bleeding)",
+   "UKKA 2020: mild 5.5–5.9 · moderate 6.0–6.4 · severe ≥6.5 mmol/L · หา pseudohyperkalemia (hemolysis, เกล็ดเลือด/WBC สูงมาก) ก่อนถ้าไม่เข้ากับคลินิก"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ B ความมั่นใจสูง — ตรงกับคีย์ในไฟล์ SI134 และ UK Kidney Association Clinical Practice Guideline: Treatment of Acute Hyperkalaemia in Adults (2020) ที่ให้ insulin-glucose เมื่อ K ≥6.0 และให้ calcium เฉพาะเมื่อมี EKG change · ไฟล์เตือน (⚠) ถูกต้องว่าผู้ป่วยซึมร่วมกับ uremia, acidosis และ hyperkalemia มีข้อบ่งชี้ urgent dialysis การให้ insulin-glucose จึงเป็นมาตรการเชื่อมระหว่างรอฟอกเลือด",
+  "mnemonic": "<b>C BIG K DROP</b> = Calcium (เมื่อ EKG เปลี่ยน), Bicarb/β-agonist, Insulin + Glucose, Kayexalate/binder, Diuretic, Dialysis",
+  "guide": "UK Kidney Association Clinical Practice Guideline: Treatment of Acute Hyperkalaemia in Adults (2020) · KDIGO Conference Report: Potassium homeostasis and management of dyskalemia (Kidney Int 2020) · Harrison's Principles of Internal Medicine 21e (2022)",
+  "variants": [
+   "ชาย CKD stage 5 K 6.8 EKG peaked T และ QRS กว้าง → 10% calcium gluconate IV ก่อน ตามด้วย insulin-glucose และ dialysis",
+   "หญิง AKI K 6.2 EKG ปกติ glucose 60 mg/dL → insulin 10 U ร่วมกับ glucose และเจาะ glucose ทุกชั่วโมง",
+   "ชายเบาหวาน DKA glucose 500 K 6.0 → ให้ IV fluid + insulin infusion ซึ่งลด K เอง ไม่ต้องให้ dextrose ร่วมตั้งแต่แรก และต้องเริ่มเติม K เมื่อ K ลดลงต่ำกว่าราว 5.0",
+   "ชาย ESRD ซึม pericardial rub BUN 150 → uremic pericarditis เป็นข้อบ่งชี้ urgent hemodialysis"
+  ]
+ },
+ "SI134|Ro401–404|NE2": {
+  "interp": "หญิงเป็น HT 15 ปีและเบาหวาน 6 ปี BUN 80 creatinine 8 = <b>advanced CKD</b> (ราว stage 5) มี <b>HCO₃ 15</b> = metabolic acidosis — ถามกลไกที่อธิบาย acidosis ในไตวายเรื้อรัง ต้องรู้ว่าไตรักษาสมดุลกรด-ด่างด้วยการขับ H⁺ และ<b>สร้าง bicarbonate ใหม่</b>",
+  "why": "ร่างกายผลิตกรดที่ไม่ระเหย (fixed acid) จากการเผาผลาญโปรตีนวันละราว <b>1 mEq/kg</b> (50–100 mEq/วัน) ซึ่งกิน HCO₃ ในเลือดไป ไตต้อง<b>สร้าง HCO₃ ใหม่</b> ให้เท่ากันผ่านการขับ H⁺ 2 ทาง: <b>NH₄⁺ excretion</b> (proximal tubule ย่อย glutamine ได้ NH₄⁺ + HCO₃⁻ ใหม่ เป็นทางหลักราว 2/3 และเพิ่มได้มากเมื่อมีกรด) และ <b>titratable acid</b> (H⁺ จับ phosphate ราว 1/3) · ใน CKD จำนวน nephron ลดลงจึง<b>สร้าง NH₄⁺ ได้น้อย</b>และขับ titratable acid ได้น้อย → <b>bicarbonate regeneration ลดลง</b> → HCO₃ ต่ำ · ระยะแรก (GFR ราว 20–50) เป็น normal anion gap (hyperchloremic) ระยะท้าย (GFR &lt;15–20) มีการคั่งของ sulfate, phosphate, urate, hippurate ทำให้ <b>high anion gap</b> · ผลเสีย: กระดูกบาง กล้ามเนื้อสลาย CKD แย่ลงเร็ว · KDIGO 2024 ให้พิจารณารักษาด้วย oral sodium bicarbonate เพื่อไม่ให้ HCO₃ ต่ำกว่า 18 · ไฟล์ SI134 เฉลย <b>D Decreased bicarbonate regeneration</b> โดยเขียนว่า nephron mass ที่ลดลงขับ H⁺ เป็น NH₄⁺/titratable acid ได้ไม่พอ จึงไม่ได้สร้าง bicarbonate ใหม่ และ ammonium กับ titratable acid excretion นั้นลดลง ไม่ใช่เพิ่ม",
+  "wrong": {
+   "A": "Dietary acid เป็นแหล่งกรดปกติที่ไตปกติจัดการได้ทั้งหมด การกินโปรตีนสัตว์มากทำให้ acidosis ใน CKD แย่ลงเล็กน้อยแต่ไม่ใช่กลไกหลัก (ปัญหาอยู่ที่ขับไม่ได้) · จะถูกถ้าเป็นผู้ป่วยไตปกติที่ได้ TPN ซึ่งมี amino acid ในรูป hydrochloride (arginine HCl, lysine HCl) ปริมาณมากจน HCO₃ ลดลงแบบ normal anion gap",
+   "B": "NH₄⁺ excretion ที่เพิ่มขึ้นคือ<b>การชดเชย</b>ของไตปกติเมื่อมีกรด เพราะ NH₄⁺ ทุกตัวที่ขับออกแลกกับการสร้าง HCO₃⁻ ใหม่หนึ่งตัว จึงทำให้ HCO₃ สูงขึ้น ไม่ใช่ต่ำลง — ใน CKD กลับลดลง · ไม่มีสถานการณ์ใดที่การขับ NH₄⁺ เพิ่มเป็นสาเหตุของ metabolic acidosis (เห็นได้ใน diarrhea ที่ urine anion gap ติดลบ แต่เป็นการตอบสนอง)",
+   "C": "การดูดกลับ HCO₃ เพิ่มขึ้นทำให้ HCO₃ ในเลือด<b>สูง</b> เป็นกลไกคงสภาพ metabolic alkalosis (volume contraction, hypokalemia, hyperaldosteronism) ตรงข้ามกับคำถาม · ไม่มีสถานการณ์ใดที่ bicarbonate reabsorption เพิ่มขึ้นแล้วทำให้เกิด metabolic acidosis เพราะเป็นการเก็บด่างไว้ (การดูดกลับ<b>ลดลง</b>ต่างหากที่เป็น proximal RTA type 2)",
+   "E": "Titratable acid excretion (H⁺ จับ HPO₄²⁻ หรือ anion อื่น) ที่เพิ่มขึ้นเป็นการขับกรดและสร้าง HCO₃ ใหม่ จึงเป็นการชดเชย ไม่ใช่สาเหตุ · ใน CKD ลดลงเพราะ nephron น้อย · ไม่มีสถานการณ์ใดที่ titratable acid excretion เพิ่มขึ้นเป็นสาเหตุของ acidosis เพราะทุกหน่วย H⁺ ที่ขับออก = HCO₃ ใหม่ (เช่นใน DKA ketoacid ถูกขับเป็น titratable acid เพื่อชดเชย)"
+  },
+  "trap": "ช้อย B, E เป็นคำศัพท์ที่ถูกต้องเกี่ยวกับการขับกรดของไต คนจึงสับสนทิศทาง — หลักคือ <b>ขับ NH₄⁺/titratable acid = สร้าง HCO₃ ใหม่</b> ดังนั้นการเพิ่มขึ้นของสองตัวนี้คือการแก้ acidosis · CKD เป็นปัญหาที่<b>ทำได้น้อยลง</b> · ช้อย C เพิ่มด่างจึงตรงข้าม ช้อย A เป็นภาระกรดปกติที่ไตปกติรับได้",
+  "summary": [
+   "Metabolic acidosis ใน CKD เกิดจาก <b>ลดการสร้าง HCO₃ ใหม่</b> เพราะ ammoniagenesis และ titratable acid excretion ลดลงตามจำนวน nephron",
+   "Net acid excretion = NH₄⁺ + titratable acid − HCO₃ ที่หลุดในปัสสาวะ · ปกติเท่ากับกรดที่ผลิตราว 1 mEq/kg/วัน · NH₄⁺ เป็นส่วนที่ปรับเพิ่มได้มากที่สุด",
+   "ระยะ: GFR ปานกลาง → normal AG (hyperchloremic) · GFR &lt;15–20 → high AG จากการคั่ง sulfate, phosphate, urate · มักพบ HCO₃ ราว 12–20 และไม่ค่อยต่ำกว่า 10 เพราะกระดูกช่วยบัฟเฟอร์",
+   "ผลเสีย: bone buffering → renal osteodystrophy · muscle protein catabolism · insulin resistance · CKD progression เร็วขึ้น · hyperkalemia แย่ลง",
+   "KDIGO 2024: พิจารณา pharmacological treatment (oral NaHCO₃) ± ลดโปรตีนสัตว์/เพิ่มผักผลไม้ เพื่อป้องกัน HCO₃ &lt;18 mmol/L และไม่ให้เกินค่าปกติ",
+   "Urine anion gap (Na + K − Cl): ติดลบ = NH₄⁺ ขับได้ดี (diarrhea) · บวกในภาวะ normal AG acidosis = ไตขับ NH₄⁺ ไม่ได้ (distal RTA, CKD)",
+   "RTA: type 1 distal (หลั่ง H⁺ ไม่ได้ urine pH &gt;5.5 K ต่ำ นิ่ว) · type 2 proximal (ดูดกลับ HCO₃ ไม่ได้ Fanconi) · type 4 (hypoaldosteronism K สูง พบในเบาหวาน)"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ D ความมั่นใจสูง — ตรงกับคีย์ในไฟล์ SI134 และพยาธิสรีรวิทยามาตรฐาน (Harrison 21e, Brenner &amp; Rector) · ช้อยอื่นเป็นกลไกชดเชยหรือกลไกที่ทำให้ HCO₃ สูงขึ้น · ในเชิงคลินิก ภาวะ HCO₃ 15 ใน CKD ควรรักษาด้วย oral sodium bicarbonate ตาม KDIGO 2024 CKD guideline ระวัง Na load ในคนบวมและความดันสูง",
+  "mnemonic": "<b>ขับ NH₄⁺ 1 ตัว = ได้ HCO₃ ใหม่ 1 ตัว · CKD = โรงงาน NH₄⁺ ปิด</b>",
+  "guide": "KDIGO 2024 Clinical Practice Guideline for the Evaluation and Management of Chronic Kidney Disease (Kidney Int 2024) · Harrison's Principles of Internal Medicine 21e (2022) — Acidosis and Alkalosis · Brenner and Rector's The Kidney 11e (2020)",
+  "variants": [
+   "ชาย CKD stage 4 HCO₃ 16 mmol/L → oral sodium bicarbonate เพื่อคงค่าไม่ให้ต่ำกว่า 18 และชะลอการเสื่อมของไต",
+   "ผู้ป่วยท้องเสียเรื้อรัง normal AG metabolic acidosis urine anion gap ติดลบ → ไตตอบสนองด้วยการขับ NH₄⁺ เพิ่ม (สาเหตุจากลำไส้)",
+   "หญิงอายุ 30 ปี Sjögren normal AG acidosis K ต่ำ urine pH 6.5 มีนิ่วไต → distal (type 1) RTA",
+   "ชายเบาหวาน CKD stage 3 K 5.8 normal AG acidosis renin และ aldosterone ต่ำ → type 4 RTA (hyporeninemic hypoaldosteronism)"
+  ]
+ },
+ "SI134|Ro401–404|NE3": {
+  "interp": "ผู้ป่วย<b>มะเร็งปอด</b>เกิด hyponatremia จาก <b>SIADH</b> (euvolemic, urine เข้มข้นไม่เหมาะสม) ไม่ได้บอกอาการทางสมองรุนแรง — ถามการจัดการเริ่มต้น ต้องรู้ว่า SIADH เป็นปัญหา<b>น้ำเกิน</b>สัมพัทธ์ ไม่ใช่ขาดเกลือ และรู้ว่าสารน้ำชนิดใดทำให้ Na แย่ลง",
+  "why": "SIADH เกิดจาก ADH หลั่งโดยไม่ตอบสนองต่อ osmolality (ในที่นี้คือ <b>ectopic ADH จาก small cell lung cancer</b>) ไตดูดน้ำกลับตลอด → <b>euvolemic hypotonic hyponatremia</b> วินิจฉัยด้วย serum osm &lt;275, <b>urine osm &gt;100</b> (มักสูงกว่า 300), <b>urine Na &gt;30</b>, ไม่มี hypovolemia/edema และ thyroid/adrenal ปกติ · ไม่มีอาการรุนแรง → <b>fluid restriction</b> (ราว &lt;800–1,000 mL/วัน หรือต่ำกว่าปริมาณปัสสาวะ 500 mL) เป็นขั้นแรก · ทำนายว่าจะล้มเหลวเมื่อ urine osm &gt;500, (urine Na + K)/serum Na &gt;1 หรือ Na ไม่ขึ้นใน 24–48 ชม. → เพิ่ม solute ด้วย <b>oral urea</b> หรือ salt tablet + loop diuretic หรือ tolvaptan · หลักสำคัญ: เมื่อ urine osm สูงกว่า osm ของสารน้ำที่ให้ (NSS ~308) Na จะ<b>ลดลง</b>เพราะเกลือถูกขับทิ้งแต่น้ำค้าง · อาการรุนแรง (ชัก ซึมมาก) → 3% NaCl 150 mL ใน 20 นาที · จำกัดการแก้ไม่เกิน 10 mmol/L ใน 24 ชม.แรก (8 ในกลุ่มเสี่ยง ODS) · ไฟล์ SI134 เฉลย <b>A Fluid restriction</b> โดยเขียนว่า SIADH ที่ไม่มีอาการทางระบบประสาทรุนแรงให้ fluid restriction ก่อน 0.9% NaCl ทำให้ Na แย่ลงได้ และ salt tablets ± furosemide, urea, tolvaptan เป็น second-line",
+  "wrong": {
+   "B": "Acetar (acetated Ringer's) เป็น balanced crystalloid ที่ Na ต่ำกว่า plasma เล็กน้อยและ osmolality ราว 270 ซึ่งต่ำกว่า urine osm ใน SIADH มาก จึงเพิ่ม free water และทำให้ Na ลดลง · จะถูกถ้าเป็นชายอายุ 45 ปี ท้องเสียรุนแรงจาก cholera ขาดน้ำ BP 80/50 Na 128 HCO₃ 14 urine Na &lt;20 (hypovolemic hyponatremia ร่วม metabolic acidosis)",
+   "C": "0.9% NaCl เป็นการรักษาของ <b>hypovolemic hyponatremia</b> ที่ ADH หลั่งจากปริมาตรลด เมื่อคืนปริมาตรแล้ว ADH หยุดและ Na ขึ้น · ใน SIADH urine osm สูงกว่า 308 เกลือถูกขับทิ้งแต่น้ำถูกเก็บไว้ Na จึงลดลง · จะถูกถ้าเป็นหญิงอายุ 70 ปี อาเจียนมา 4 วัน ปากแห้ง orthostatic hypotension Na 124 urine Na 10 mEq/L",
+   "D": "Salt tablets ร่วมกับ loop diuretic (furosemide ลด medullary concentration gradient ทำให้ urine เจือจางลงและขับ free water ได้) เป็น<b>second-line</b> ของ SIADH เมื่อ fluid restriction ไม่ได้ผล · จะถูกถ้าเป็นชายมะเร็งปอด SIADH จำกัดน้ำ 800 mL/วัน มา 3 วัน Na ยังคง 124 urine osm 620 (urine Na+K)/serum Na &gt;1",
+   "E": "Salt tablets อย่างเดียวเพิ่ม solute ช่วยขับน้ำได้บ้างแต่ใน SIADH ที่ urine เข้มข้นมาก เกลือส่วนใหญ่ถูกขับทิ้ง ควรใช้คู่กับ loop diuretic หรือใช้ urea · ใช้เดี่ยวได้ในภาวะ solute ต่ำ · จะถูกถ้าเป็นชายอายุ 60 ปี ดื่มเบียร์วันละมาก ๆ กินอาหารน้อย (beer potomania) Na 120 urine osm 80 ต้องเพิ่ม solute อย่างระวัง"
+  },
+  "trap": "คนเห็น Na ต่ำแล้วนึกถึงการให้เกลือ (NSS หรือ salt tablet) ทันที — แต่ SIADH คือ<b>น้ำเกิน</b>ไม่ใช่เกลือขาด และ NSS ทำให้ Na แย่ลงเมื่อ urine osm &gt;300 · ต้องแยก volume status ก่อน: hypovolemic → NSS · euvolemic SIADH → จำกัดน้ำ · ใช้ urine osm และ urine Na ช่วยแยก",
+  "summary": [
+   "SIADH ไม่มีอาการรุนแรง → <b>fluid restriction</b> (&lt;800–1,000 mL/วัน) เป็นขั้นแรก · อาการรุนแรง (ชัก โคม่า) → 3% NaCl 150 mL ใน 20 นาที ซ้ำได้ 2–3 ครั้ง",
+   "เกณฑ์ SIADH: serum osm &lt;275 · urine osm &gt;100 · urine Na &gt;30 · euvolemia · thyroid และ adrenal ปกติ · ไม่ได้ใช้ยาขับปัสสาวะ",
+   "สาเหตุ SIADH: small cell lung cancer, โรคปอด (pneumonia, TB), โรคสมอง (meningitis, SAH, trauma), ยา (SSRI, carbamazepine, cyclophosphamide, vincristine), ปวด/คลื่นไส้หลังผ่าตัด",
+   "ทำนาย fluid restriction ล้มเหลว: urine osm &gt;500 · (urine Na + K)/serum Na &gt;1 · urine output &lt;1.5 L/วัน · Na ไม่ขึ้นภายใน 24–48 ชม.",
+   "Second-line: oral urea 15–60 g/วัน · salt tablet + loop diuretic · tolvaptan (V2 receptor antagonist ระวัง overcorrection และพิษต่อตับ FDA จำกัดการใช้ใน hyponatremia ไม่เกิน 30 วันและห้ามในโรคตับ)",
+   "จำกัดการแก้ Na: ไม่เกิน 10 mmol/L ใน 24 ชม.แรก · กลุ่มเสี่ยง ODS (Na &lt;105–110, alcoholism, malnutrition, hypokalemia, liver disease) ไม่เกิน 8 · overcorrection → ให้ D5W ± desmopressin",
+   "Isotonic saline ทำให้ Na ใน SIADH ลดลงเมื่อ urine osm สูงกว่า osm ของสารน้ำ (เกลือออก น้ำค้าง) — 'desalination' ของสารน้ำ"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ A ความมั่นใจสูง — ตรงกับคีย์ในไฟล์ SI134 และ European Clinical Practice Guideline on diagnosis and treatment of hyponatraemia (ESE/ESICM/ERBP 2014) ที่ให้ fluid restriction เป็น first-line ของ SIADH ระดับปานกลางถึงรุนแรงน้อย · การรักษาต้นเหตุ (chemotherapy ของ SCLC) ก็ช่วยให้ SIADH ดีขึ้นในระยะยาว",
+  "mnemonic": "<b>SIADH = น้ำเกิน ไม่ใช่เกลือขาด → จำกัดน้ำ · NSS ใน SIADH = เกลือออก น้ำค้าง</b>",
+  "guide": "Clinical practice guideline on diagnosis and treatment of hyponatraemia (ESE/ESICM/ERBP, Eur J Endocrinol 2014) · Verbalis JG et al. Diagnosis, evaluation, and treatment of hyponatremia: expert panel recommendations (Am J Med 2013) · Harrison's Principles of Internal Medicine 21e (2022)",
+  "variants": [
+   "ชายมะเร็งปอด Na 112 ชักเกร็ง → 3% NaCl 150 mL IV ใน 20 นาที ซ้ำได้จน Na ขึ้น 4–6 mmol/L แล้วหยุดไล่",
+   "หญิงกิน SSRI แล้ว Na 127 euvolemic urine osm 450 urine Na 50 ไม่มีอาการ → หยุดหรือเปลี่ยนยาร่วมกับจำกัดน้ำ",
+   "ผู้ป่วย SIADH ได้ 3% NaCl แล้ว Na ขึ้น 12 mmol/L ใน 12 ชม. → ให้ D5W ± desmopressin เพื่อดึง Na ลง ป้องกัน osmotic demyelination",
+   "หญิงสูงอายุกินแต่ชาและขนมปัง (tea and toast) Na 122 urine osm 90 → เพิ่ม solute intake (โปรตีน เกลือ) ไม่ใช่จำกัดน้ำเพียงอย่างเดียว"
+  ]
+ },
+ "SI134|Ro401–404|NE4": {
+  "interp": "ชายอายุ 20 ปี บวมทั้งตัว <b>heavy proteinuria</b> triglyceride สูง และปัสสาวะมี <b>oval fat bodies</b> = <b>nephrotic syndrome</b> ในคนหนุ่ม ไม่มีลักษณะ nephritic (hematuria, HT, ไตวาย) — ถามโรคไตที่น่าจะเป็นที่สุด ต้องรู้การกระจายสาเหตุของ nephrotic ตามอายุ",
+  "why": "<b>Nephrotic syndrome</b> = proteinuria &gt;3.5 g/วัน (ผู้ใหญ่) + albumin &lt;3.0 g/dL + edema + hyperlipidemia + <b>lipiduria</b> (oval fat bodies, fatty casts เห็น Maltese cross ใต้ polarized light) · กลไก: podocyte/GBM เสียหาย → albumin รั่ว → ตับสร้าง lipoprotein เพิ่ม · <b>Minimal change disease</b> เป็นสาเหตุ ~90% ในเด็ก และราว 10–15% ในผู้ใหญ่ พบบ่อยในคนอายุน้อย อาการเริ่มเร็ว บวมมาก ไม่มี hematuria เด่น ความดันและไตมักปกติ · พยาธิ: light microscopy ปกติ IF ลบ <b>EM เห็น diffuse podocyte foot process effacement</b> · สาเหตุทุติยภูมิ: NSAID, lithium, Hodgkin lymphoma, atopy · ปัจจุบันพบ <b>anti-nephrin antibody</b> ในผู้ป่วยจำนวนมาก · รักษาด้วย <b>prednisolone 1 mg/kg/วัน (สูงสุด 80 mg)</b> อย่างน้อย 4 สัปดาห์ และนานถึง 16 สัปดาห์ในผู้ใหญ่ที่ตอบสนองช้า (KDIGO 2021) ผู้ใหญ่ราว 80–90% เข้าสู่ remission แต่ relapse บ่อย · ในผู้ใหญ่ต้อง biopsy เพราะต้องแยก FSGS และ MN · ไฟล์ SI134 เฉลย <b>C Minimal change disease</b> โดยเขียนว่า nephrotic syndrome ในคนหนุ่มสาว MCD น่าจะเป็นที่สุดในช้อย IgAN และ PSGN เป็น nephritic MN พบในผู้ใหญ่อายุมากกว่า",
+  "wrong": {
+   "A": "Membranous nephropathy เป็นสาเหตุ nephrotic ที่พบบ่อยในผู้ใหญ่วัย <b>40–60 ปี</b> มี anti-PLA2R ราว 70–80% เสี่ยง VTE/renal vein thrombosis สูง และต้องหาสาเหตุทุติยภูมิ (HBV, SLE class V, มะเร็ง, ยา) · ในคนอายุ 20 ไม่ใช่สาเหตุอันดับแรก · จะถูกถ้าเป็นชายอายุ 55 ปี บวม proteinuria 8 g/วัน albumin 2.0 creatinine ปกติ anti-PLA2R บวก",
+   "B": "IgA nephropathy เป็น GN ที่พบบ่อยที่สุดในโลกและเอเชีย มาด้วย<b>hematuria หลังติดเชื้อทางเดินหายใจ 1–3 วัน</b> (synpharyngitic) proteinuria มักไม่ถึง nephrotic C3 ปกติ · จะถูกถ้าเป็นชายอายุ 22 ปี ปัสสาวะเป็นสีโคล่า 2 วันหลังเจ็บคอ dysmorphic RBC proteinuria 1 g/วัน C3 ปกติ",
+   "D": "Diabetic nephropathy (diabetic kidney disease) ต้องมีเบาหวานนานพอ (type 1 ราว 10 ปีขึ้นไป) มักมี retinopathy ร่วม albuminuria ค่อย ๆ เพิ่มจาก moderately increased ไป nephrotic range · ไม่มีเบาหวานจึงไม่ใช่ · จะถูกถ้าเป็นหญิงอายุ 55 ปี T2DM 15 ปี มี proliferative retinopathy proteinuria 4 g/วัน eGFR 40",
+   "E": "PSGN เป็น <b>nephritic syndrome</b> (hematuria, RBC casts, HT, บวมจากเกลือ-น้ำคั่ง, AKI) 1–3 สัปดาห์หลัง pharyngitis หรือ 3–6 สัปดาห์หลัง impetigo C3 ต่ำ ASO/anti-DNase B สูง พบมากในเด็ก 5–12 ปี · จะถูกถ้าเป็นเด็กชายอายุ 8 ปี หน้าบวม ปัสสาวะสีโคล่า BP 150/95 หลังเป็นแผลพุพอง 3 สัปดาห์ C3 ต่ำ"
+  },
+  "trap": "คนเห็นอายุ 20 ปีแล้วไม่แน่ใจว่าเป็นเด็กหรือผู้ใหญ่ หรือจำได้ว่า MN เป็นสาเหตุอันดับต้นของผู้ใหญ่จึงเลือก MN — ในช้อยที่ให้ คนหนุ่มสาวที่ nephrotic บริสุทธิ์ (ไม่มี hematuria/HT) เข้ากับ MCD มากที่สุด · IgAN และ PSGN เป็น nephritic ส่วน diabetic ต้องมีเบาหวาน · ในชีวิตจริงต้องคิดถึง FSGS ด้วย ซึ่งไม่อยู่ในช้อย",
+  "summary": [
+   "Nephrotic syndrome ในเด็ก/คนหนุ่มสาว ไม่มี hematuria → <b>minimal change disease</b> · ผู้ใหญ่ → MN และ FSGS พบบ่อยกว่า",
+   "Nephrotic: proteinuria &gt;3.5 g/วัน, albumin &lt;3.0, edema, hyperlipidemia, lipiduria (oval fat bodies, Maltese cross) · nephritic: hematuria + RBC cast + HT + AKI",
+   "MCD: LM ปกติ · IF ลบ · EM foot process effacement · secondary: NSAID, lithium, Hodgkin lymphoma · anti-nephrin antibody ในหลายราย",
+   "รักษา MCD ผู้ใหญ่ (KDIGO 2021): prednisolone 1 mg/kg/วัน (สูงสุด 80 mg) อย่างน้อย 4 สัปดาห์ จนถึง 16 สัปดาห์ แล้วค่อยลด · relapse บ่อยหรือ steroid-dependent → cyclophosphamide, rituximab, CNI",
+   "FSGS: proteinuria มักร่วม HT/hematuria ตอบสนอง steroid น้อยกว่า · secondary (obesity, HIV, heroin, APOL1, reflux nephropathy)",
+   "ภาวะแทรกซ้อน nephrotic: VTE (โดยเฉพาะ MN), ติดเชื้อ (SBP จาก pneumococcus ในเด็ก), hyperlipidemia, AKI · ให้ ACEi/ARB, diuretic, statin ตามความเหมาะสม",
+   "Membranous: anti-PLA2R · IgAN: synpharyngitic hematuria · PSGN: หลังติดเชื้อ 1–3 สัปดาห์ C3 ต่ำ"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ C ความมั่นใจปานกลางถึงสูง — ตรงกับคีย์ในไฟล์ SI134 และ KDIGO 2021 Glomerular Diseases guideline · ข้อควรรู้: ในผู้ใหญ่อายุ 20 ปี FSGS ก็พบบ่อยใกล้เคียงกันและต้องทำ kidney biopsy ก่อนรักษาเสมอ (ต่างจากเด็กที่ให้ steroid ได้เลย) แต่ FSGS ไม่มีในช้อย จึงเลือก MCD",
+  "mnemonic": "<b>เด็ก/หนุ่มสาว Nephrotic = Minimal change · 40+ PLA2R = Membranous · เจ็บคอแล้วฉี่แดง = IgA (1–3 วัน) / PSGN (1–3 สัปดาห์)</b>",
+  "guide": "KDIGO 2021 Clinical Practice Guideline for the Management of Glomerular Diseases (Kidney Int 2021) · KDIGO 2025 Clinical Practice Guideline for the Management of IgA Nephropathy and IgA Vasculitis · Harrison's Principles of Internal Medicine 21e (2022)",
+  "variants": [
+   "เด็กชายอายุ 4 ปี หนังตาบวม proteinuria 4+ albumin 1.8 ไม่มี hematuria → ให้ prednisolone ได้เลยโดยไม่ biopsy (สันนิษฐาน MCD)",
+   "ชายอายุ 30 ปี Hodgkin lymphoma บวมทั้งตัว nephrotic range proteinuria → MCD ชนิด secondary",
+   "หญิงอายุ 25 ปี nephrotic ที่ไม่ตอบสนอง prednisolone 16 สัปดาห์ → biopsy ซ้ำ สงสัย FSGS และพิจารณา calcineurin inhibitor",
+   "ผู้ป่วย nephrotic ปวดบั้นเอวทันที hematuria และ LDH สูง → renal vein thrombosis (พบบ่อยใน MN)"
+  ]
+ },
+ "SI134|Ro401–404|NE5": {
+  "interp": "ผู้ป่วยปัสสาวะมาก <b>4,500 mL/วัน</b> แต่<b>ปัสสาวะเข้มข้น (SpGr 1.030)</b> และ <b>glucose 3+</b> — ถามกลไกของ polyuria ต้องแยก <b>solute (osmotic) diuresis</b> ที่ urine เข้มข้น จาก <b>water diuresis</b> (DI, primary polydipsia) ที่ urine เจือจาง",
+  "why": "Polyuria = ปัสสาวะ <b>&gt;3 L/วัน</b> ในผู้ใหญ่ · แยกกลไกด้วย <b>urine osmolality</b>: <b>water diuresis</b> urine osm &lt;300 (มักต่ำกว่า 150, SpGr &lt;1.005) จาก diabetes insipidus หรือ primary polydipsia · <b>solute (osmotic) diuresis</b> urine osm &gt;300 ขับ solute รวม &gt;1,000 mOsm/วัน (ปกติราว 600–900) · ใน hyperglycemia glucose ในเลือดเกิน <b>renal threshold ราว 180 mg/dL</b> → glucose ที่ไม่ถูกดูดกลับ (SGLT2 อิ่มตัว) ค้างใน tubule ดึงน้ำและ Na ออกมาด้วย → ปัสสาวะมากและเข้มข้น · glucose ยังทำให้ SpGr สูงเกินจริงเมื่อเทียบกับ osmolality (โมเลกุลหนัก) · ผลที่ตามมา: ขาดน้ำ ขาด Na/K hypernatremia ใน HHS · สาเหตุอื่นของ osmotic diuresis: mannitol, urea (post-obstructive, high-protein tube feeding, recovery AKI), saline loading, SGLT2 inhibitor · ไฟล์ SI134 เฉลย <b>C Osmotic diuresis</b> โดยเขียนว่า polyuria ที่ SpGr สูง (1.030) ร่วม glycosuria = osmotic diuresis จาก glucose ส่วน DI และ primary polydipsia ให้ urine เจือจาง (SpGr &lt;1.005) และระบุว่า rotation 403-404 ออกซ้ำแบบ urine glucose 4+",
+  "wrong": {
+   "A": "Primary polydipsia ดื่มน้ำมากจาก psychiatric หรือ hypothalamic thirst ผิดปกติ ADH ถูกกด → ปัสสาวะ<b>เจือจางมาก</b> (urine osm &lt;100, SpGr ~1.001) serum Na ปกติต่ำหรือต่ำ · จะถูกถ้าเป็นหญิงอายุ 35 ปี schizophrenia ดื่มน้ำวันละ 8 ลิตร ปัสสาวะ 7 L/วัน urine osm 70 serum Na 132 water deprivation test แล้ว urine เข้มข้นขึ้นได้",
+   "B": "Post-obstructive diuresis เกิดหลังแก้การอุดตันทางเดินปัสสาวะทั้งสองข้าง (เช่น urinary retention เรื้อรังจาก BPH) จาก urea และ Na ที่คั่ง ร่วมกับ tubule ที่เสียความสามารถในการ concentrate (&gt;200 mL/ชม. 2 ชั่วโมงติด หรือ &gt;3 L/วัน) · ไม่มี glycosuria · จะถูกถ้าเป็นชายอายุ 75 ปี BPH ปัสสาวะไม่ออก ใส่สายสวนได้ 2.5 L creatinine 4 แล้วปัสสาวะออก 300 mL/ชม. ต่อเนื่อง",
+   "D": "Loop diuretic ยับยั้ง NKCC2 ที่ thick ascending limb ทำลาย medullary gradient → ขับ Na และน้ำมาก urine เป็น <b>isosthenuric</b> (osm ใกล้ plasma) ไม่ได้ SpGr 1.030 และไม่ทำให้มี glycosuria · จะถูกถ้าเป็นชายอายุ 70 ปี heart failure ได้ furosemide 80 mg IV แล้วปัสสาวะออก 4 L ใน 24 ชม. urine Na สูง ไม่มี glucose ในปัสสาวะ",
+   "E": "Diabetes insipidus (central ขาด ADH หรือ nephrogenic ไตไม่ตอบสนอง) ทำให้ water diuresis ปัสสาวะ<b>เจือจาง</b> (urine osm &lt;300 มัก &lt;200, SpGr &lt;1.005) ร่วมกับ serum Na สูงปกติหรือสูง ไม่มี glycosuria · คำว่า diabetes ในชื่อเป็นกับดัก · จะถูกถ้าเป็นชายอายุ 30 ปี หลังอุบัติเหตุศีรษะ ปัสสาวะ 6 L/วัน urine osm 120 serum Na 150 และตอบสนองต่อ desmopressin"
+  },
+  "trap": "คนเห็น polyuria แล้วนึกถึง diabetes insipidus ทันทีเพราะชื่อมีคำว่า diabetes — แต่ตัวแยกคือ<b>ความเข้มข้นของปัสสาวะ</b>: SpGr 1.030 (เข้มข้น) ตัด DI และ primary polydipsia ทิ้งทันที เพราะสองโรคนี้ปัสสาวะเจือจาง · glucose 3+ บอกชัดว่า solute ที่ดึงน้ำออกมาคือ glucose = osmotic diuresis จากเบาหวานคุมไม่ได้",
+  "summary": [
+   "Polyuria (&gt;3 L/วัน) + <b>urine เข้มข้น</b> + glycosuria = <b>osmotic diuresis จาก glucose</b> (เบาหวานคุมไม่ได้)",
+   "แยกด้วย urine osm: &lt;300 (มัก &lt;150) = water diuresis (DI, primary polydipsia) · &gt;300 = solute diuresis · solute excretion = urine osm × volume (&gt;1,000 mOsm/วัน = osmotic)",
+   "Renal glucose threshold ราว 180 mg/dL · SGLT2 inhibitor ลด threshold จึงมี glycosuria แม้ glucose ปกติ (ทำให้ euglycemic DKA ได้)",
+   "Osmotic diuresis อื่น: mannitol, urea (high-protein tube feeding, post-obstructive, recovery AKI), saline loading หลังผ่าตัด",
+   "Central DI vs nephrogenic DI: water deprivation test → ให้ desmopressin ถ้า urine osm เพิ่ม &gt;50% = central · ไม่เพิ่ม = nephrogenic (lithium, hypercalcemia, hypokalemia) · copeptin ช่วยแยก",
+   "Primary polydipsia: serum Na ต่ำ-ปกติ urine เจือจาง แต่เข้มข้นขึ้นได้เมื่ออดน้ำ",
+   "HHS: glucose &gt;600 mg/dL serum osm &gt;320 ไม่มี ketoacidosis มาก ขาดน้ำรุนแรงจาก osmotic diuresis → ให้สารน้ำเป็นหลักก่อน insulin"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ C ความมั่นใจสูง — ตรงกับคีย์ในไฟล์ SI134 และหลักการประเมิน polyuria ใน Harrison 21e · ไฟล์ระบุว่า rotation 403-404 ออกซ้ำด้วยภาพ uncontrolled DM urine glucose 4+ ซึ่งคำตอบเดียวกัน · ถ้าเป็นชีวิตจริงควรวัด urine osm และ serum glucose ยืนยัน และระวังภาวะขาดน้ำหรือ HHS",
+  "mnemonic": "<b>ฉี่มาก + ข้น = มี solute (glucose/urea/mannitol) · ฉี่มาก + ใส = น้ำล้วน (DI/ดื่มมาก)</b>",
+  "guide": "Harrison's Principles of Internal Medicine 21e (2022) — Azotemia and urinary abnormalities · ADA Standards of Care in Diabetes 2025 · Hyperglycemic Crises in Adults With Diabetes: A Consensus Report (Diabetes Care 2024)",
+  "variants": [
+   "ชายอายุ 65 ปี HHS glucose 900 serum osm 350 ซึมลง ปัสสาวะมาก → IV 0.9% NaCl ปริมาณมากก่อนแล้วจึงเริ่ม insulin",
+   "ผู้ป่วยหลังใส่สายสวนแก้ urinary retention ปัสสาวะออก 250 mL/ชม. ต่อเนื่อง → post-obstructive diuresis ทดแทนสารน้ำบางส่วนและติดตาม electrolyte",
+   "ผู้ป่วยกิน lithium มา 10 ปี ปัสสาวะมาก urine osm 150 ให้ desmopressin แล้วไม่เข้มข้นขึ้น → nephrogenic DI",
+   "ผู้ป่วยได้ tube feeding โปรตีนสูง ปัสสาวะมาก Na ขึ้นเป็น 152 urine osm 600 → urea-induced osmotic diuresis ลดโปรตีนและให้ free water"
+  ]
+ },
+ "SI134|Ro401–404|NE6": {
+  "interp": "ผู้ป่วย CKD อายุ 65 ปี K 5.5 แต่ <b>EKG มี tall peaked T waves</b> hemodynamics คงที่ — ถามการรักษาเร่งด่วนที่สุด ต้องใช้หลักว่าเมื่อ hyperkalemia มีผลต่อหัวใจ (EKG เปลี่ยน) ไม่ว่า K เท่าไร ต้อง<b>ปกป้องกล้ามเนื้อหัวใจก่อน</b>",
+  "why": "K สูงทำให้ resting membrane potential ของเซลล์หัวใจสูงขึ้น (less negative) → Na channel ถูก inactivate → การนำไฟฟ้าช้าลงและเสี่ยง VF/asystole · EKG เปลี่ยนตามลำดับ: <b>peaked T</b> → PR ยาว P แบน/หาย → <b>QRS กว้าง</b> → sine wave → VF/asystole แต่ระดับ K สัมพันธ์กับ EKG ไม่แน่นอน หัวใจอาจหยุดโดยไม่ผ่านทุกขั้น · เมื่อมี EKG change ให้ <b>IV 10% calcium gluconate</b> (UKKA แนะนำ 30 mL ใน 5–10 นาที หรือ calcium chloride 10 mL ทาง central line) ทันที calcium ยก threshold potential คืนความต่างระหว่าง resting กับ threshold ทำให้ membrane เสถียร ออกฤทธิ์ <b>1–3 นาที</b> อยู่ <b>30–60 นาที</b> ทำ EKG ซ้ำ ถ้ายังผิดปกติให้ซ้ำได้ · <b>calcium ไม่ลด K</b> จึงต้องตามด้วย insulin 10 U + glucose 25 g (± salbutamol) แล้วขับ K ด้วย binder หรือ dialysis และหยุดยาที่เพิ่ม K (ACEi/ARB, MRA, NSAID, trimethoprim) · ไฟล์ SI134 เฉลย <b>E IV 10% calcium gluconate</b> โดยเขียนว่า hyperkalemia ที่มี EKG change (peaked T) ให้ calcium ก่อนเพื่อ stabilize cardiac membrane แล้วตามด้วย insulin-glucose และการขับ K",
+  "wrong": {
+   "A": "Oral KCl เป็นการ<b>เพิ่ม</b> K ใช้รักษา hypokalemia จะทำให้ hyperkalemia แย่ลงและเสี่ยงหัวใจหยุดเต้น · จะถูก (ในคำถามการรักษาความผิดปกติของ K) ถ้าเป็นหญิงอายุ 50 ปี กิน hydrochlorothiazide อ่อนแรง K 2.9 EKG เห็น U wave ไตปกติ",
+   "B": "การเฝ้าดูเฉย ๆ ไม่ปลอดภัยเมื่อ EKG เปลี่ยนแล้ว เพราะ arrhythmia เกิดได้ทันทีโดยไม่มีสัญญาณเตือน · การไม่ให้ยาเร่งด่วนใช้ได้เฉพาะ K สูงเล็กน้อยที่ EKG ปกติ · จะถูกถ้าเป็นชาย CKD stage 3 อายุ 60 ปี K 5.4 EKG ปกติ ไม่มีอาการ ให้ปรับอาหารลด K ตรวจซ้ำ และทบทวนยาโดยไม่ต้องรักษาฉุกเฉิน",
+   "C": "Oral NaHCO₃ ออกฤทธิ์ช้าหลายชั่วโมงถึงวัน ช่วยลด K ในระยะยาวเฉพาะคน CKD ที่มี metabolic acidosis เรื้อรัง ไม่ใช่ยาฉุกเฉิน · จะถูก (ในการดูแลระยะยาว) ถ้าเป็นหญิง CKD stage 4 K 5.3 HCO₃ 16 EKG ปกติ ต้องการคุม K และ acidosis ไปพร้อมกัน",
+   "D": "IV furosemide ช่วยขับ K ทางปัสสาวะได้เมื่อไตยังทำงานและมีน้ำเกิน แต่ออกฤทธิ์ช้า ได้ผลน้อยใน CKD ระยะท้าย และ<b>ไม่ปกป้องหัวใจ</b> การให้อย่างเดียว (only) จึงไม่พอ · จะถูก (เป็นส่วนหนึ่งของการขับ K) ถ้าเป็นชาย heart failure น้ำเกิน ปัสสาวะยังออกดี eGFR 45 K 5.8 EKG ปกติ"
+  },
+  "trap": "คนเห็น K 5.5 ซึ่งสูงเพียงเล็กน้อยแล้วเลือกเฝ้าดูหรือให้ยาออกฤทธิ์ช้า — หลักสำคัญคือ<b>ตัดสินจาก EKG ไม่ใช่จากตัวเลข K อย่างเดียว</b>: มี EKG change = ภาวะฉุกเฉิน ต้อง calcium ทันที · อีกกับดักคือคิดว่า calcium ลด K ได้ ที่จริงต้องให้ insulin-glucose ตามเสมอ",
+  "summary": [
+   "Hyperkalemia + <b>EKG change</b> (peaked T, PR ยาว, QRS กว้าง, sine wave, arrhythmia) → <b>IV calcium ทันที</b> ไม่ว่าระดับ K เท่าไร",
+   "10% calcium gluconate 30 mL IV ใน 5–10 นาที (UKKA 2020) หรือ 10% CaCl₂ 10 mL ทาง central line (calcium มากกว่า 3 เท่า ระคายหลอดเลือด) · ซ้ำได้ถ้า EKG ไม่ดีขึ้น",
+   "Calcium ออกฤทธิ์ 1–3 นาที อยู่ 30–60 นาที และ<b>ไม่ลด K</b> → ต้องตามด้วย insulin-glucose (± salbutamol) ทันที",
+   "ลำดับ EKG: peaked T → PR ยาว/P แบน → QRS กว้าง → sine wave → VF/asystole · ความสัมพันธ์กับระดับ K ไม่แน่นอน",
+   "ผู้ป่วยได้ digoxin: ให้ calcium ได้แต่ช้า ๆ (หลักฐานใหม่ไม่ยืนยัน stone heart) · ถ้าเป็น digoxin toxicity ให้ digoxin-specific Fab",
+   "ขับ K: SZC/patiromer, loop diuretic (ถ้ามีปัสสาวะ), dialysis · หยุดยาที่เพิ่ม K: ACEi/ARB, MRA, NSAID, trimethoprim, β-blocker, heparin",
+   "ตรวจ pseudohyperkalemia (hemolysis, รัดสายนาน, platelet/WBC สูงมาก) เมื่อ K สูงไม่เข้ากับคลินิก แต่ถ้า EKG เปลี่ยนให้รักษาก่อน"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ E ความมั่นใจสูง — ตรงกับคีย์ในไฟล์ SI134 และ UK Kidney Association Clinical Practice Guideline: Treatment of Acute Hyperkalaemia in Adults (2020) ที่ให้ IV calcium เมื่อมี EKG change ทุกระดับ K · ข้อสังเกตคือ peaked T ที่ K 5.5 อาจเป็น T wave สูงจากสาเหตุอื่นได้ ในชีวิตจริงควรตรวจ K ซ้ำและเทียบ EKG เดิม แต่ในข้อสอบให้ถือว่าเป็นผลจาก hyperkalemia",
+  "mnemonic": "<b>EKG เปลี่ยน → Calcium ก่อน (ปกป้อง ไม่ลด) → Insulin-Glucose (ดึงเข้า) → ขับออก</b>",
+  "guide": "UK Kidney Association Clinical Practice Guideline: Treatment of Acute Hyperkalaemia in Adults (2020) · 2020 American Heart Association Guidelines for CPR and ECC — cardiac arrest in special circumstances (hyperkalemia) · Harrison's Principles of Internal Medicine 21e (2022)",
+  "variants": [
+   "ชาย ESRD K 7.8 EKG เห็น sine wave → 10% calcium gluconate IV ทันที insulin-glucose และ emergency hemodialysis",
+   "หญิง CKD ได้ spironolactone K 6.3 EKG ปกติ → หยุด spironolactone ให้ insulin-glucose และ potassium binder",
+   "ผู้ป่วยได้ calcium gluconate แล้ว 5 นาที EKG ยังเห็น QRS กว้าง → ให้ calcium ซ้ำได้",
+   "ผลเลือด K 6.8 แต่ EKG ปกติ ตัวอย่างเลือด hemolyzed platelet 900,000 → สงสัย pseudohyperkalemia ตรวจซ้ำจาก plasma"
+  ]
+ },
+ "SI134|Ro401–404|NE7": {
+  "interp": "ชายอายุ 40 ปี บวมขาสองข้าง ปัสสาวะเป็นฟอง proteinuria 6 g/วัน albumin 2.0 hyperlipidemia ไตปกติ = <b>nephrotic syndrome</b> ในผู้ใหญ่วัยกลางคน และตรวจพบ <b>anti-PLA2R antibody</b> — ถามการวินิจฉัย ต้องรู้ว่า anti-PLA2R เป็น autoantibody จำเพาะของ primary membranous nephropathy",
+  "why": "<b>Primary membranous nephropathy</b> เป็นสาเหตุ nephrotic syndrome ที่พบบ่อยในผู้ใหญ่ อายุ 40–60 ปี ชายมากกว่าหญิง · กลไก: autoantibody (IgG4) ต่อ <b>phospholipase A2 receptor (PLA2R)</b> บน podocyte ราว 70–80% ของ primary MN (ส่วนน้อยเป็น THSD7A และ antigen อื่น) → immune complex ใต้ podocyte (<b>subepithelial deposits</b>) → complement ทำลาย podocyte · พยาธิ: GBM หนา เห็น <b>spikes</b> ใน silver stain IF granular IgG4 และ C3 · KDIGO 2021 ระบุว่าคนที่ nephrotic + anti-PLA2R บวก + eGFR ปกติ อาจไม่ต้อง biopsy เพื่อยืนยัน · ต้องหาสาเหตุทุติยภูมิเสมอ: <b>HBV</b>, SLE class V, มะเร็ง (ปอด ลำไส้ใหญ่ ในคนสูงอายุ), ยา (NSAID, gold, penicillamine) · ภาวะแทรกซ้อนเด่น: <b>VTE/renal vein thrombosis</b> · ธรรมชาติ rule of thirds · การรักษา: supportive (ACEi/ARB, diuretic, statin) ทุกราย กลุ่มเสี่ยงปานกลาง-สูงให้ <b>rituximab</b>, calcineurin inhibitor หรือ cyclophosphamide + steroid ติดตามระดับ anti-PLA2R เพื่อดู immunologic remission · ไฟล์ SI134 เฉลย <b>A Membranous nephropathy</b> โดยเขียนว่า nephrotic ในผู้ใหญ่วัยกลางคนที่มี anti-PLA2R = primary MN และเสี่ยง VTE สูง",
+  "wrong": {
+   "B": "ATN เป็น AKI จาก ischemia หรือ nephrotoxin (aminoglycoside, contrast, rhabdomyolysis) ทำให้ creatinine สูงขึ้นเร็ว ปัสสาวะมี <b>muddy brown granular casts</b> FENa &gt;2% proteinuria น้อย (tubular) ไม่ถึง nephrotic · ไตปกติและไม่มี AKI จึงไม่ใช่ · จะถูกถ้าเป็นชายอายุ 60 ปี septic shock 2 วัน creatinine เพิ่มจาก 1.0 เป็น 3.5 ปัสสาวะน้อย UA เห็น muddy brown casts",
+   "C": "MCD เป็นสาเหตุหลักของ nephrotic ในเด็ก (~90%) และพบในคนหนุ่มสาว บวมเร็ว LM ปกติ EM foot process effacement ตอบสนอง steroid ดี และ <b>anti-PLA2R ลบ</b> · จะถูกถ้าเป็นชายอายุ 19 ปี บวมทั้งตัวทันทีใน 1 สัปดาห์ หลังกิน NSAID ต่อเนื่อง proteinuria 10 g/วัน ไม่มี hematuria anti-PLA2R ลบ",
+   "D": "IgA nephropathy มาด้วย hematuria (มักเป็นช่วงเดียวกับ URI) ± proteinuria ระดับไม่ nephrotic biopsy เห็น mesangial IgA deposits ไม่สัมพันธ์กับ anti-PLA2R · จะถูกถ้าเป็นชายอายุ 28 ปี ปัสสาวะสีโคล่าเป็นพัก ๆ ทุกครั้งที่เป็นหวัด microscopic hematuria ตลอด proteinuria 1.2 g/วัน C3 ปกติ",
+   "E": "PSGN เป็น nephritic syndrome (hematuria, RBC casts, HT, AKI) หลัง streptococcal pharyngitis 1–3 สัปดาห์หรือ impetigo 3–6 สัปดาห์ C3 ต่ำชั่วคราว (กลับปกติใน 6–8 สัปดาห์) พบในเด็กเป็นหลัก · จะถูกถ้าเป็นเด็กชายอายุ 9 ปี หน้าบวม ปัสสาวะสีน้ำล้างเนื้อ BP 150/100 หลังเจ็บคอ 2 สัปดาห์ ASO สูง C3 ต่ำ"
+  },
+  "trap": "คนสลับ MCD กับ MN เพราะทั้งสองเป็น nephrotic ที่ไม่มี hematuria เด่น — ตัวแยกในคำถามคือ<b>อายุ 40</b> และ <b>anti-PLA2R บวก</b> ซึ่งจำเพาะต่อ primary MN สูงมาก (specificity ราว 99%) · MCD เป็นคนอายุน้อย บวมเร็ว PLA2R ลบ · อย่าลืมหาสาเหตุทุติยภูมิ (HBV เด่นในไทย, SLE, มะเร็ง) แม้ PLA2R บวก",
+  "summary": [
+   "Nephrotic ในผู้ใหญ่ + <b>anti-PLA2R บวก</b> = <b>primary membranous nephropathy</b> · KDIGO 2021: PLA2R บวก + eGFR ปกติ อาจไม่ต้อง biopsy",
+   "พยาธิ: GBM หนา, spikes (silver stain), IF granular IgG4/C3, EM subepithelial deposits · antigen อื่น THSD7A, NELL-1 (สัมพันธ์มะเร็ง), exostosin (lupus)",
+   "Secondary MN: HBV (สำคัญในไทยและเด็ก), SLE class V, มะเร็ง (solid tumor ในคนสูงอายุ), ยา NSAID/gold/penicillamine, HCV, syphilis",
+   "Rule of thirds: ~1/3 remission เอง · ~1/3 proteinuria คงอยู่ ไตคงที่ · ~1/3 ไตเสื่อมจน ESKD",
+   "รักษา: supportive ทุกราย (ACEi/ARB, diuretic, จำกัดเกลือ, statin) · เสี่ยงปานกลาง-สูง → <b>rituximab</b> หรือ CNI หรือ cyclophosphamide + glucocorticoid (modified Ponticelli) · ติดตาม anti-PLA2R titer",
+   "MN มีความเสี่ยง VTE สูงสุดในบรรดา GN · พิจารณา prophylactic anticoagulation เมื่อ albumin ต่ำมาก (ราว &lt;2.0–2.5 g/dL) และ bleeding risk ต่ำ",
+   "MCD: เด็ก/หนุ่มสาว LM ปกติ steroid ตอบสนองดี · IgAN: hematuria หลัง URI · PSGN: nephritic หลังติดเชื้อ C3 ต่ำ · ATN: muddy brown casts"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ A ความมั่นใจสูง — ตรงกับคีย์ในไฟล์ SI134 และ KDIGO 2021 Clinical Practice Guideline for the Management of Glomerular Diseases ที่ยอมรับ anti-PLA2R เป็นเครื่องมือวินิจฉัย primary MN · ในบริบทไทยควรตรวจ HBsAg, ANA และคัดกรองมะเร็งตามอายุทุกรายก่อนให้ยากดภูมิ",
+  "mnemonic": "<b>PLA2R = Primary MN · 40–60 ปี · ลิ่มเลือด (renal vein thrombosis) · Rule of thirds</b>",
+  "guide": "KDIGO 2021 Clinical Practice Guideline for the Management of Glomerular Diseases (Kidney Int 2021) · Ronco P et al. Membranous nephropathy (Nat Rev Dis Primers 2021) · Harrison's Principles of Internal Medicine 21e (2022)",
+  "variants": [
+   "ชายอายุ 45 ปี MN anti-PLA2R บวก proteinuria 10 g/วัน albumin 1.8 ไม่มี bleeding risk → พิจารณา prophylactic anticoagulation ร่วมกับ rituximab",
+   "ชายอายุ 35 ปี nephrotic biopsy เห็น MN anti-PLA2R ลบ HBsAg บวก → HBV-associated MN รักษาด้วย antiviral ไม่ให้ยากดภูมิเดี่ยว ๆ",
+   "หญิงอายุ 30 ปี nephrotic ANA บวก anti-dsDNA บวก biopsy เห็น subepithelial deposits ร่วมกับ full-house IF → lupus nephritis class V",
+   "ชายอายุ 70 ปี MN anti-PLA2R ลบ น้ำหนักลด → ค้นหามะเร็ง (CT อกและช่องท้อง colonoscopy) เพราะเป็น secondary MN ได้"
+  ]
+ },
+ "SI134|Ro401–404|NE8": {
+  "interp": "ชายอายุ 35 ปี ความดันสูง <b>ประวัติครอบครัวเป็นโรคไต</b> ปวดสีข้างเป็นพัก ๆ ultrasound เห็น<b>ไตโตทั้งสองข้างมีถุงน้ำจำนวนมาก</b> — ถามการวินิจฉัย ต้องนึกถึงโรคไตทางพันธุกรรมแบบ autosomal dominant",
+  "why": "<b>ADPKD (autosomal dominant polycystic kidney disease)</b> เป็นโรคไตทางพันธุกรรมที่พบบ่อยที่สุด (ราว 1 ใน 400–1,000) เกิดจาก mutation ของ <b>PKD1</b> (โครโมโซม 16 ราว 78–85% รุนแรงกว่า ESKD เร็วกว่า) หรือ <b>PKD2</b> (โครโมโซม 4) · ถุงน้ำเกิดจาก cilia ของ tubular cell ผิดปกติ → cAMP เพิ่ม → เซลล์แบ่งตัวและหลั่งน้ำ → ไตโตขึ้นเรื่อย ๆ · อาการ: <b>HT เกิดเร็ว</b> (ก่อนไตเสื่อม จาก RAAS) ปวดสีข้าง/หลัง hematuria จาก cyst rupture นิ่วไต cyst infection และ CKD ค่อย ๆ แย่ลงจน ESKD ราวอายุ 50–60 ปี (PKD1) · นอกไต: <b>liver cysts</b> (พบบ่อยที่สุด) <b>intracranial aneurysm</b> (ราว 9–12% ตรวจ MRA ในคนที่มีประวัติครอบครัว aneurysm/SAH) mitral valve prolapse colonic diverticula hernia · เกณฑ์ ultrasound ในคนที่มีประวัติครอบครัว (Pei/Ravine): อายุ 15–39 ปี มีถุงน้ำรวม ≥3 ก้อน · 40–59 ปี ≥2 ก้อนในแต่ละข้าง · ≥60 ปี ≥4 ก้อนในแต่ละข้าง · ชะลอโรคด้วย <b>tolvaptan</b> ในกลุ่มเสี่ยงเร็ว (Mayo class 1C–1E) คุมความดันด้วย ACEi/ARB ดื่มน้ำมาก · ไฟล์ SI134 เฉลย <b>B Polycystic kidney disease</b> โดยเขียนว่า HT + ปวดสีข้าง + ประวัติครอบครัว + ไตโตสองข้างถุงน้ำจำนวนมาก = ADPKD",
+  "wrong": {
+   "A": "Medullary sponge kidney เป็นความผิดปกติแต่กำเนิดของ collecting duct ใน medullary pyramids ที่ขยายเป็นถุงเล็ก ทำให้<b>นิ่วไตและ nephrocalcinosis</b> ไตขนาดปกติ ไม่ทำให้ไตโตหรือไตวาย มักไม่ถ่ายทอดในครอบครัว · ภาพ IVP/CT urography เป็น paintbrush/bouquet of flowers · จะถูกถ้าเป็นหญิงอายุ 35 ปี นิ่วไตเกิดซ้ำหลายครั้ง CT urography เห็น linear striations ใน papillae ทั้งสองข้าง ไตขนาดปกติ",
+   "C": "Acute pyelonephritis ทำให้ไข้หนาวสั่น ปวดสีข้าง เคาะ CVA เจ็บ ปัสสาวะมี pyuria/WBC casts ไตอาจบวมข้างเดียว ultrasound มักปกติหรือเห็นไตบวม ไม่ใช่ถุงน้ำจำนวนมากสองข้าง · จะถูกถ้าเป็นหญิงอายุ 28 ปี ไข้ 39 °C หนาวสั่น ปวดสีข้างขวา CVA tenderness ปัสสาวะมี WBC เต็ม และ WBC casts",
+   "D": "Simple renal cyst พบบ่อยขึ้นตามอายุ (มากกว่าครึ่งของคนอายุเกิน 50) มักมี 1–2 ก้อน ผนังบางเรียบ (Bosniak I) ไตขนาดปกติ ไม่ทำให้ HT หรือไตเสื่อม ไม่ต้องติดตาม · จะถูกถ้าเป็นชายอายุ 65 ปี ตรวจสุขภาพ ultrasound เห็นถุงน้ำผนังบาง 2 cm ที่ไตซ้ายหนึ่งก้อน ไตทำงานปกติ ไม่มีอาการ",
+   "E": "Hydronephrosis คือ pelvicalyceal system ขยายจากการอุดตันหรือ reflux ภาพ ultrasound เป็นช่องน้ำ<b>ที่เชื่อมต่อกัน</b>ไปยัง renal pelvis ต่างจากถุงน้ำแยกกันใน ADPKD · จะถูกถ้าเป็นชายอายุ 70 ปี BPH ปัสสาวะลำบาก กระเพาะปัสสาวะโป่ง ultrasound เห็น renal pelvis และ calyces ขยายทั้งสองข้าง creatinine สูงขึ้น"
+  },
+  "trap": "คนเห็นคำว่า cysts แล้วเลือก simple cyst หรือสับสนกับ hydronephrosis — ตัวแยกคือ<b>ไตโตสองข้าง + ถุงน้ำจำนวนมาก + ประวัติครอบครัว + HT ในคนอายุน้อย</b> = ADPKD · simple cyst มีน้อยก้อนและไตขนาดปกติ · hydronephrosis เป็นช่องน้ำที่ต่อกันไปยัง pelvis · ARPKD เป็นในเด็กทารก",
+  "summary": [
+   "HT อายุน้อย + ปวดสีข้าง/hematuria + ประวัติครอบครัว + <b>ไตโตสองข้างถุงน้ำมาก</b> = <b>ADPKD</b> (PKD1 โครโมโซม 16, PKD2 โครโมโซม 4)",
+   "เกณฑ์ ultrasound (มีประวัติครอบครัว, Pei/Ravine): 15–39 ปี ≥3 ถุงรวม · 40–59 ปี ≥2 ถุงต่อข้าง · ≥60 ปี ≥4 ถุงต่อข้าง · MRI ไวกว่าในคนอายุน้อย",
+   "Extrarenal: liver cysts (พบบ่อยสุด เด่นในหญิงที่ได้ estrogen) · intracranial aneurysm (คัดกรอง MRA ถ้ามีประวัติครอบครัว aneurysm/SAH หรืออาชีพเสี่ยง) · MVP · colonic diverticula · hernia",
+   "ภาวะแทรกซ้อนไต: HT (เกิดเร็ว) cyst hemorrhage cyst infection (ยาที่เข้าถุงได้ดี เช่น fluoroquinolone, TMP-SMX) นิ่วไต (uric acid, calcium oxalate) CKD",
+   "ชะลอโรค: <b>tolvaptan</b> (V2 receptor antagonist) ในกลุ่มที่ไตโตเร็ว (Mayo class 1C–1E) ติดตาม LFT · BP control ด้วย ACEi/ARB · ดื่มน้ำมาก ลดเกลือ",
+   "Total kidney volume (TKV) จาก MRI เป็นตัวบอกพยากรณ์ที่สำคัญ · ARPKD (PKHD1) เป็นในทารก ไตโตมาก + congenital hepatic fibrosis",
+   "แยกโรคถุงน้ำ: simple cyst (Bosniak I) · acquired cystic kidney disease ในคน dialysis นาน (ไตเล็ก) · tuberous sclerosis (angiomyolipoma) · VHL (ถุงน้ำ + RCC)"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ B ความมั่นใจสูง — ลักษณะครบทั้งพันธุกรรม HT และภาพ ultrasound ตรงกับคีย์ในไฟล์ SI134 และ KDIGO 2025 Clinical Practice Guideline for the Evaluation, Management, and Treatment of ADPKD · ช้อยอื่นไม่อธิบายไตโตสองข้างร่วมกับประวัติครอบครัว",
+  "mnemonic": "<b>ไตโตสองข้าง ถุงเต็ม + พ่อแม่เป็น + ความดันสูงตั้งแต่หนุ่ม = ADPKD · ตับมีถุง สมองมี aneurysm</b>",
+  "guide": "KDIGO 2025 Clinical Practice Guideline for the Evaluation, Management, and Treatment of Autosomal Dominant Polycystic Kidney Disease (Kidney Int 2025) · Pei Y et al. Unified criteria for ultrasonographic diagnosis of ADPKD (J Am Soc Nephrol 2009) · Harrison's Principles of Internal Medicine 21e (2022)",
+  "variants": [
+   "ชายอายุ 38 ปี ADPKD ปวดศีรษะรุนแรงที่สุดในชีวิตทันที → สงสัย SAH จาก ruptured intracranial aneurysm ทำ CT brain ด่วน",
+   "หญิงอายุ 30 ปี ADPKD eGFR 75 แต่ TKV โตเร็ว (Mayo class 1D) → พิจารณา tolvaptan และติดตาม liver enzyme",
+   "ผู้ป่วย ADPKD ไข้ ปวดสีข้าง hemoculture บวก ultrasound เห็นถุงน้ำผนังหนา → cyst infection ให้ยาที่ซึมเข้าถุงได้ เช่น fluoroquinolone",
+   "ชายอายุ 25 ปี พ่อเป็น ADPKD ultrasound ไม่พบถุงน้ำ → ยังตัดโรคไม่ได้แน่นอน ใช้ MRI หรือ genetic testing ถ้าต้องการคำตอบชัด เช่น เป็นผู้บริจาคไต"
+  ]
+ }
+}

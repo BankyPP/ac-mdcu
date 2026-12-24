@@ -1,0 +1,296 @@
+{
+ "MDCU77|RoB|Ped 3": {
+  "interp": "ข้อ <b>LEAST</b> — เด็กปวดท้องน้อยซ้าย (ต้นฉบับจดว่า \"แถว internal iliac artery\") ถามการตรวจที่<b>มีประโยชน์น้อยที่สุดเป็นการตรวจแรก</b> → หลักคือในเด็กเลี่ยงรังสีก่อน (ALARA)",
+  "why": "เด็กปวดท้อง การตรวจแรกคือซักประวัติตรวจร่างกาย (รวมตรวจอัณฑะในเด็กชาย) แล้วเลือกการตรวจพื้นฐานที่ไม่มีรังสี: CBC (การอักเสบ/ติดเชื้อ), UA และเพาะเชื้อ (UTI, ปัสสาวะเป็นเลือดจากนิ่ว), electrolyte/creatinine (ขาดน้ำ การทำงานไต) และ <b>US ช่องท้อง/อุ้งเชิงกราน</b> เป็นภาพแรก (ไส้ติ่ง รังไข่บิด ลำไส้ซ้อน ไตบวมน้ำ) · <b>CT</b> ให้รังสีสูงและเด็กไวต่อรังสีมากกว่าผู้ใหญ่ (เสี่ยงมะเร็งสะสม) ตามหลัก <b>ALARA</b> (as low as reasonably achievable) และ ACR Appropriateness Criteria จึงเก็บไว้เมื่อ US ไม่ได้ข้อสรุป (หลายที่ใช้ MRI แทน) หรือบาดเจ็บช่องท้อง · จึงเป็นการตรวจแรกที่เหมาะน้อยที่สุด",
+  "wrong": {
+   "A": "US เป็นภาพแรกที่เลือกในเด็กปวดท้อง ไม่มีรังสี ไม่ต้องดมยา; จะถูก (เป็นคำตอบของข้อ LEAST) ถ้าเด็กไข้สูง ไอ หายใจเร็ว ปวดท้องจากปอดอักเสบกลีบล่าง — CXR ช่วยมากกว่า US ช่องท้อง",
+   "B": "CBC ช่วยดูการอักเสบและติดเชื้อ (คีย์ลังเลข้อนี้ แต่ยังมีประโยชน์); จะถูก (เป็นคำตอบของข้อ LEAST) ถ้าเด็กมีอาการท้องผูกชัด ถ่ายแข็งห่าง คลำได้ก้อนอุจจาระที่ท้องน้อยซ้าย ไม่มีไข้ — CBC แทบไม่ช่วย",
+   "C": "UA และเพาะเชื้อช่วยวินิจฉัย UTI/pyelonephritis และปัสสาวะเป็นเลือดจากนิ่ว ซึ่งทำให้ปวดท้องน้อยในเด็กได้บ่อย; จะถูก (เป็นคำตอบของข้อ LEAST) ถ้าเด็กชายปวดท้องน้อยทันทีร่วมกับอัณฑะบวมเจ็บยกสูง — ต้องรีบ US/ผ่าตัดหา testicular torsion ไม่ต้องรอ UA",
+   "E": "Electrolyte และ creatinine ช่วยดูการขาดน้ำจากอาเจียน/ท้องเสียและการทำงานของไต; จะถูก (เป็นคำตอบของข้อ LEAST) ถ้าเด็กปวดท้องเล็กน้อย กินดื่มได้ ไม่อาเจียน ไม่มีภาวะขาดน้ำ"
+  },
+  "trap": "ส่ง CT เป็นการตรวจแรกเหมือนผู้ใหญ่ — ในเด็กเริ่มที่ US ก่อนเสมอ CT ใช้เมื่อ US ไม่ได้ข้อสรุปหรือบาดเจ็บรุนแรง ส่วน CBC/UA ไม่มีรังสีและยังช่วยแยกติดเชื้อ",
+  "summary": [
+   "ALARA: เด็กไวต่อรังสีและมีชีวิตยาวพอให้มะเร็งจากรังสีเกิด → US และ MRI ก่อน CT · ถ้าต้องทำ CT ปรับขนาดรังสีตามตัวเด็ก",
+   "สงสัยไส้ติ่งอักเสบในเด็ก: คะแนน PAS/Alvarado + US · US ไม่ชัด → ตรวจซ้ำ/สังเกตอาการ หรือ MRI ก่อน CT",
+   "เด็กหญิงวัยรุ่นปวดท้องน้อย: β-hCG และ US อุ้งเชิงกราน (ovarian torsion, ถุงน้ำรังไข่ ตั้งครรภ์นอกมดลูก)",
+   "เด็กชายปวดท้องน้อย: ตรวจอัณฑะทุกราย เพราะ testicular torsion ปวดร้าวมาท้องน้อยได้",
+   "ปวดท้องน้อยซ้ายในเด็ก DDx: ท้องผูก (พบบ่อยสุด), UTI/pyelonephritis, นิ่ว, รังไข่บิด/ถุงน้ำรังไข่, mesenteric adenitis · ไส้ติ่งอักเสบมักอยู่ขวาแต่ต้องนึกถึงเสมอ",
+   "Red flag ในเด็กปวดท้องที่ต้องสืบค้น: อาเจียนน้ำดี ถ่ายเป็นเลือด ท้องแข็ง ปวดจนตื่นกลางคืน น้ำหนักลด ไข้สูง"
+  ],
+  "opinion": "คีย์ลังเลระหว่าง B? กับ D? — ผมตอบ D ตามหลัก ALARA ความมั่นใจต่ำ–ปานกลาง เพราะ CBC และ UA ยังมีประโยชน์ในเด็กปวดท้อง (แยกติดเชื้อ/UTI) · โจทย์ต้นฉบับจดไม่ชัด (\"แถว internal iliac artery\") ช้อย 4 ตัว เราเติม E",
+  "variants": [
+   "เด็กสงสัยไส้ติ่งอักเสบ US เห็นไส้ติ่งไม่ชัด อาการยังไม่ชัด → สังเกตอาการ ตรวจซ้ำ หรือ MRI ก่อนใช้ CT",
+   "เด็กหญิงอายุ 13 ปีปวดท้องน้อยขวาทันทีร่วมกับอาเจียน US รังไข่ขวาโตไม่มีเลือดไหลเวียน → ผ่าตัดส่องกล้องคลายการบิดเก็บรังไข่ไว้ (แม้ดูคล้ำ)",
+   "เด็กล้มกระแทกแฮนด์จักรยานที่ลิ้นปี่ ปวดท้องมาก สัญญาณชีพคงที่ → CT ช่องท้องฉีดสี (บาดเจ็บช่องท้องเป็นข้อบ่งชี้ CT ในเด็ก — หา pancreatic/duodenal injury)"
+  ]
+ },
+ "MDCU77|RoB|Ped 4": {
+  "interp": "เด็ก 3 ขวบไข้และซึม มีประวัติหูน้ำหนวก ภาพสมองฉีดสีเป็นก้อนวงแหวนผนังบางเรียบมี edema รอบ (ring-enhancing lesion) = brain abscess ที่ลามจากหู → ถามเชื้อที่พบบ่อยที่สุด",
+  "why": "Brain abscess ในเด็กที่มีต้นเหตุจากการติดเชื้อข้างเคียง (หูชั้นกลาง/mastoid, ไซนัส, ฟัน) ลามผ่านกระดูกหรือหลอดเลือดดำเข้าสมอง เชื้อที่พบบ่อยที่สุดคือ <b>Streptococcus</b> (viridans และกลุ่ม S. anginosus/milleri ทั้งที่ใช้และไม่ใช้ออกซิเจน) มักปนกับ anaerobe (Bacteroides, Fusobacterium) และในหูน้ำหนวกเรื้อรังอาจมี Proteus/Pseudomonas · ตำแหน่ง: จากหู → temporal lobe/cerebellum · จากไซนัส/ฟัน → frontal lobe · ยาเริ่มต้น: cefotaxime/ceftriaxone + metronidazole (เพิ่มยาครอบคลุม Pseudomonas ในหูน้ำหนวกเรื้อรัง) · ระบายหนอง (aspiration) เมื่อก้อน > 2.5 cm, มี mass effect หรือไม่ตอบสนองยา และรักษาต้นเหตุ (mastoidectomy)",
+  "wrong": {
+   "A": "Candida ทำ brain abscess ในทารกคลอดก่อนกำหนด ผู้ที่มีสายสวนหลอดเลือดดำ หรือภูมิคุ้มกันต่ำ (neutropenia) · จะถูกถ้าทารก preterm ใน NICU ที่ได้ TPN/broad-spectrum antibiotics นานแล้วเกิด candidemia",
+   "B": "Nocardia ทำ brain abscess ในผู้ภูมิคุ้มกันต่ำ (transplant, steroid) มักมีรอยโรคปอดร่วม · จะถูกถ้าผู้ใหญ่ที่ได้ยากดภูมิมีก้อนในปอดและ brain abscess หลายก้อน",
+   "C": "Fusobacterium เป็น anaerobe ที่พบร่วมใน polymicrobial otogenic/odontogenic abscess และเป็นเชื้อของ Lemierre syndrome แต่ไม่ใช่เชื้อหลักที่พบบ่อยที่สุด · จะถูกถ้าวัยรุ่นหลังเจ็บคอมี septic thrombophlebitis ของ internal jugular vein และ septic emboli ไปปอด",
+   "E": "Toxoplasma gondii ทำ multiple ring-enhancing lesions ที่ basal ganglia ในผู้ติดเชื้อ HIV ที่ CD4 &lt; 100 · จะถูกถ้าผู้ป่วย AIDS มีไข้ ชัก และ toxoplasma IgG บวก"
+  },
+  "trap": "เห็นฝีในสมองแล้วนึกถึงเชื้อฉวยโอกาส (เชื้อรา Nocardia Toxoplasma) — เด็กภูมิคุ้มกันปกติที่มีหูน้ำหนวกเป็นต้นเหตุ เชื้อหลักคือ Streptococcus ร่วมกับ anaerobe",
+  "summary": [
+   "ปัจจัยเสี่ยงในเด็ก: cyanotic heart disease (TOF — เลือดดำไม่ผ่านการกรองที่ปอด) · ติดเชื้อหู ไซนัส ฟัน · ทารกหลัง meningitis จากเชื้อแกรมลบ (Citrobacter, Cronobacter)",
+   "อาการครบ 3 อย่าง (ไข้ ปวดหัว อาการทางระบบประสาทเฉพาะที่) พบไม่ถึงครึ่ง · เด็กเล็กอาจมาด้วยซึม อาเจียน ชัก",
+   "ภาพ: MRI ฉีดสี (DWI จำกัดการแพร่ในหนอง แยกจากเนื้องอกที่ตายตรงกลาง) หรือ CT ฉีดสี",
+   "ห้ามเจาะหลัง (เสี่ยงสมองเคลื่อน และผล CSF ไม่ช่วยหาเชื้อ)",
+   "ระยะยารวมราว 6 สัปดาห์ (ESCMID 2024 เปลี่ยนเป็นยากินได้หลังยาฉีดราว 2 สัปดาห์ในรายที่ดีขึ้น) · ตาม MRI จนก้อนยุบ",
+   "ภาวะแทรกซ้อน: ฝีแตกเข้า ventricle (ventriculitis — อัตราตายสูง) · hydrocephalus · ชัก (ให้ยากันชักร่วม)"
+  ],
+  "opinion": "เห็นด้วยกับคีย์ D ความมั่นใจสูง (ไฟล์ Key 77B: brain abscess ติดจาก otitis media ซึ่งมี strep เป็นเชื้อหลัก) · ต้นฉบับเขียนว่า CT แต่ภาพในไฟล์ดูเป็น MRI ฉีดสี และก้อนบันทึกว่าอยู่ frontal (ตำแหน่งที่เข้ากับไซนัสมากกว่าหู) — ไม่เปลี่ยนคำตอบเพราะเชื้อหลักก็เป็น Streptococcus เช่นกัน · ช้อย 4 ตัว เราเติม E",
+  "variants": [
+   "เด็ก 6 ขวบ tetralogy of Fallot ที่ยังไม่ผ่าตัด มีไข้ ปวดหัว ภาพสมองเป็นก้อนวงแหวน → brain abscess จาก right-to-left shunt (เชื้อไม่ผ่านการกรองที่ปอด)",
+   "วัยรุ่นหลังผ่าตัดสมองหรือกะโหลกแตกแบบเปิด เกิด brain abscess → ครอบคลุม Staphylococcus aureus (เพิ่ม vancomycin)",
+   "เด็กที่สงสัย brain abscess ก้อนใหญ่มี mass effect ควรเจาะหลังส่ง CSF หรือไม่ → ไม่ควร เสี่ยงสมองเคลื่อน ให้เจาะดูดหนองจากก้อนส่งเพาะเชื้อแทน"
+  ]
+ },
+ "MDCU77|RoB|Ped 5": {
+  "interp": "เด็กชาย 12 ปีหนังหุ้มรูดไม่ลง โป่งขณะปัสสาวะ มีหนังหุ้มอักเสบซ้ำ และรูหนังหุ้มเป็นแผลเป็นที่ไม่ดีขึ้นหลังทา steroid = <b>pathologic phimosis</b> → ถามการรักษาที่เหมาะสม",
+  "wrong": {
+   "A": "Ventral slit ไม่ใช้ เพราะเสี่ยงบาดเจ็บท่อปัสสาวะและ frenulum — การผ่าหนังหุ้มเร่งด่วนใช้ dorsal slit; จะถูก (ในรูป dorsal slit) ถ้าเด็กมีหนังหุ้มรูดค้างหลังหัวองคชาตบวมมาก และบีบดันกลับไม่สำเร็จ",
+   "C": "Manual reduction ใช้กับ paraphimosis ไม่ใช่ phimosis; จะถูกถ้าเด็กรูดหนังหุ้มลงไปแล้วดึงกลับไม่ได้หลายชั่วโมง หัวองคชาตบวม — บีบลดบวมแล้วดันหัวองคชาตกลับ",
+   "D": "สวนปัสสาวะไม่จำเป็นเมื่อปัสสาวะออกได้ และใส่ยากผ่านรูหนังหุ้มที่ตีบ · จะถูกถ้าเด็กมี acute urinary retention",
+   "E": "การรอดูไม่เหมาะเมื่อมีอาการ แผลเป็น และติดเชื้อซ้ำแม้ใช้ยาแล้ว · จะถูกถ้าเด็กเล็กที่หนังหุ้มรูดไม่ลงแต่ไม่มีอาการ ไม่มีแผลเป็น (physiologic phimosis)"
+  },
+  "trap": "สับสน phimosis (หนังหุ้มรูดไม่ลง) กับ paraphimosis (รูดลงแล้วกลับไม่ได้ ฉุกเฉิน) · และอย่าผ่าตัดเด็กเล็กที่แค่หนังหุ้มโป่งเวลาปัสสาวะโดยไม่มีแผลเป็น เพราะเป็นภาวะปกติ",
+  "summary": [
+   "Physiologic phimosis: ทารกเกือบทุกคน หายเองเมื่อโต · หนังหุ้มโป่งขณะปัสสาวะอย่างเดียวไม่ใช่ข้อบ่งชี้ผ่าตัด · ห้ามรูดหนังหุ้มแรง ๆ (เกิดแผลเป็น)",
+   "Pathologic phimosis: รูหนังหุ้มเป็นวงแผลเป็นขาวแข็ง (มักเป็น lichen sclerosus/BXO) ไม่ยืดออก",
+   "BXO ลามถึงรูท่อปัสสาวะจนตีบ (meatal stenosis) ได้ — ตรวจรูปัสสาวะทุกราย",
+   "ขั้นแรกเมื่อมีอาการ: ทา steroid 4–8 สัปดาห์ ได้ผลราว 70–90% ในรายที่ไม่มีแผลเป็น",
+   "ข้อบ่งชี้ circumcision: pathologic phimosis/BXO · steroid ไม่ได้ผล · หนังหุ้มอักเสบซ้ำ · UTI ซ้ำในเด็กที่มีความผิดปกติทางเดินปัสสาวะ · ส่งชิ้นเนื้อตรวจหา BXO",
+   "Paraphimosis: ฉุกเฉิน → บีบลดบวมแล้วดันกลับ → dorsal slit ถ้าไม่สำเร็จ → circumcision ภายหลัง"
+  ],
+  "variants": [
+   "ทารกชายมีรูเปิดท่อปัสสาวะอยู่ด้านล่างขององคชาตและหนังหุ้มด้านล่างขาด (hypospadias) → ห้าม circumcision เก็บหนังหุ้มไว้ใช้ซ่อม",
+   "เด็กชาย 2 ขวบมี UTI มีไข้ซ้ำหลายครั้งร่วมกับ VUR ระดับสูง → circumcision ช่วยลดความเสี่ยง UTI ซ้ำ",
+   "ชายเบาหวานคุมไม่ดี หนังหุ้มตีบแตกเป็นร่องและติดเชื้อราซ้ำ → คุมน้ำตาล รักษาเชื้อรา และพิจารณา circumcision"
+  ]
+ },
+ "MDCU77|RoB|Ped 6": {
+  "interp": "ข้อ <b>NOT</b> — ทารกแรกเกิดภาพรังสีเป็น double bubble (กระเพาะ + duodenum ส่วนต้นโป่ง = อุดตันระดับ duodenum) ถามโรคที่<b>ไม่อยู่</b>ในการวินิจฉัยแยกโรค",
+  "why": "Double bubble บอกว่ามีการอุดตันที่ duodenum · สาเหตุในทารก: duodenal atresia/stenosis/web · annular pancreas · malrotation (Ladd bands หรือ midgut volvulus) · preduodenal portal vein · jejunal atresia ส่วนต้นอาจให้ภาพคล้ายกัน (ฟองที่ 3 เล็ก) · <b>SMA syndrome</b> คือ duodenum ส่วนที่ 3 ถูกกดระหว่าง SMA กับ aorta เพราะไขมันรอบ SMA หายไปจนมุมแคบ เกิดใน<b>เด็กโต/วัยรุ่นที่น้ำหนักลดเร็ว</b> (หลังผ่าตัด scoliosis, ใส่เฝือกตัว, anorexia nervosa, ไฟไหม้รุนแรง) ไม่ใช่ในทารกแรกเกิด",
+  "wrong": {
+   "A": "Duodenal atresia เป็นสาเหตุคลาสสิกของ double bubble (ไม่มีลมส่วนปลาย สัมพันธ์ Down syndrome); จะถูก (เป็นคำตอบของข้อ NOT) ถ้าภาพเป็นลำไส้โป่งหลายห่วงทั่วท้อง (อุดตันส่วนปลาย) ซึ่ง duodenal atresia ไม่ให้ภาพแบบนี้",
+   "B": "Jejunal atresia ส่วนต้นให้ภาพฟองลม 3 ฟอง (triple bubble) ที่ดูคล้าย double bubble จึงอยู่ใน DDx ของการอุดตันส่วนต้น; จะถูก (เป็นคำตอบของข้อ NOT) ถ้าเป็น ileal atresia ส่วนปลายซึ่งให้ลำไส้โป่งหลายห่วง ไม่ใช่ double bubble",
+   "D": "Annular pancreas เป็นวงเนื้อตับอ่อนรัดรอบ duodenum ส่วนที่ 2 ทำ double bubble ได้; จะถูก (เป็นคำตอบของข้อ NOT) ถ้าภาพเป็น single bubble — กระเพาะโป่งฟองเดียวไม่มีลมผ่าน pylorus เลย (pyloric atresia)",
+   "E": "Malrotation with midgut volvulus ทำ duodenal obstruction ได้และต้องแยกเสมอเพราะฉุกเฉิน; จะถูก (เป็นคำตอบของข้อ NOT) ถ้า UGI study แล้ว DJ junction อยู่ซ้ายของกระดูกสันหลังระดับ pylorus (ตำแหน่งปกติ) — ตัด malrotation ได้"
+  },
+  "trap": "เห็น SMA syndrome เป็นการอุดตันของ duodenum เหมือนกันจึงคิดว่าอยู่ใน DDx — แต่เป็นโรคของเด็กโต/ผู้ใหญ่ที่น้ำหนักลด ไม่ใช่ความผิดปกติแต่กำเนิดในทารก",
+  "summary": [
+   "Double bubble ไม่มีลมส่วนปลาย → atresia (ผ่าตัดไม่ฉุกเฉิน) · มีลมส่วนปลาย → stenosis, web หรือ malrotation → UGI study ด่วนหา volvulus",
+   "Annular pancreas: ซ่อมด้วย duodenoduodenostomy ข้ามวงตับอ่อน ห้ามตัดตับอ่อน (เกิด fistula/ตับอ่อนอักเสบ)",
+   "SMA syndrome: duodenum ส่วนที่ 3 ถูกกด มุม aortomesenteric < 25° · ปวดท้อง อาเจียนหลังกิน ดีขึ้นเมื่อนอนคว่ำหรือตะแคงซ้าย · UGI/CT เห็น duodenum ถูกตัดขาดแนวตั้ง · รักษาด้วยโภชนาการ (สายให้อาหารผ่าน jejunum) ก่อน ไม่ดีขึ้น → duodenojejunostomy",
+   "Duodenal atresia: ส่วนใหญ่อาเจียนมีน้ำดีเพราะอุดใต้ ampulla · สัมพันธ์ Down syndrome ราว 30% · ตรวจหัวใจร่วม",
+   "ระดับการอุดตันในทารก: double bubble = duodenum · triple bubble = jejunum ส่วนต้น · หลายห่วง = ileum/ลำไส้ใหญ่"
+  ],
+  "opinion": "เห็นด้วยกับคีย์ C ความมั่นใจปานกลาง–สูง · ไฟล์ Key 77B ตอบ C แต่ให้เหตุผลว่า SMA syndrome \"น่าจะเจอ pneumatosis intestinalis\" ซึ่งไม่ถูก — เหตุผลจริงคือเป็นโรคของเด็กโตที่น้ำหนักลด · ช้อยครบ 5 ตัวตามต้นฉบับ ไม่มีรูปในไฟล์",
+  "variants": [
+   "วัยรุ่นอายุ 15 ปีน้ำหนักลด 10 kg หลังผ่าตัดแก้ scoliosis มีอาเจียนน้ำดีและปวดท้องหลังกิน ดีขึ้นเมื่อนอนคว่ำ → SMA syndrome: ให้อาหารทางสาย jejunum เพิ่มน้ำหนัก",
+   "ทารก double bubble มีลมในลำไส้ส่วนปลายบ้าง อาเจียนน้ำดี → UGI study ด่วนหา malrotation with volvulus",
+   "ทารก Down syndrome อาเจียนน้ำดีตั้งแต่วันแรก ภาพ double bubble ไม่มีลมส่วนปลาย สัญญาณชีพคงที่ → duodenal atresia: NG decompression แล้วผ่าตัด duodenoduodenostomy (ไม่ฉุกเฉินเท่า volvulus)"
+  ]
+ },
+ "MDCU77|RoB|Ped 7": {
+  "why": "Anorectal malformation (ARM) มักมีความผิดปกติร่วมตามกลุ่ม <b>VACTERL</b> โดยเฉพาะไขสันหลัง (tethered cord, spinal dysraphism) พบราว 1/4–1/3 แม้กระดูก sacrum ดูปกติ และถ้าพลาดจะทำให้ขาอ่อนแรง กลั้นปัสสาวะ/อุจจาระไม่ได้ ซึ่งยิ่งแย่หลังซ่อมทวาร · ทารก<b>อายุ < 3 เดือน</b> ส่วนหลังของกระดูกสันหลังยังเป็นกระดูกอ่อน US มองผ่านเห็นไขสันหลังได้ จึงใช้ <b>spinal US</b> คัดกรองได้โดยไม่ต้องดมยาและไม่มีรังสี · ถ้า US ผิดปกติ ไม่ชัด หรือเด็กโตกว่านั้น → MRI (บางสถาบันทำ MRI ทุกราย)",
+  "wrong": {
+   "A": "การรอดูอาจพลาด tethered cord จนเกิดอาการทางประสาทที่ไม่ฟื้น; จะถูกถ้าคัดกรองด้วย US แล้วปกติ — ติดตามพัฒนาการ การเดิน และการขับถ่ายตามนัดตามปกติ",
+   "B": "เฝ้าดูอาการทางประสาทอย่างเดียวช้าไป เพราะเมื่อมีอาการแล้วมักไม่กลับคืน; จะถูกถ้า MRI พบความผิดปกติเล็กน้อย (เช่น filum มีไขมันเล็กน้อย) โดยไม่มีอาการ และศัลยแพทย์ประสาทเลือกติดตามอาการ",
+   "D": "MRI แม่นที่สุดแต่ในทารกต้องดมยา จึงใช้เป็นขั้นต่อจาก US; จะถูกถ้าเด็กอายุเกิน 3–6 เดือน (กระดูกปิด US มองไม่เห็น) หรือ US ผิดปกติ/ไม่ชัด",
+   "E": "X-ray เห็นแค่กระดูก ไม่เห็นไขสันหลัง และไม่ต้องรอ 1 ปี; จะถูกถ้าพ่อแม่ถามโอกาสกลั้นอุจจาระได้หลังซ่อมทวาร — X-ray วัด sacral ratio ตั้งแต่แรกเกิด (< 0.4 พยากรณ์แย่)"
+  },
+  "trap": "เห็น sacrum ปกติแล้วคิดว่าไม่ต้องตรวจไขสันหลัง — tethered cord เกิดได้แม้กระดูกปกติ และทารกเล็กใช้ US คัดกรองได้ก่อน MRI",
+  "summary": [
+   "ตรวจหาความผิดปกติร่วม (VACTERL): echo หัวใจ · US ไตและทางเดินปัสสาวะ (พบบ่อยสุด) · spinal US/MRI · X-ray sacrum · ใส่ NG ดู esophageal atresia · ตรวจแขน (radius)",
+   "Tethered cord: ไขสันหลังถูกดึงเมื่อเด็กโต → ขาอ่อนแรง เท้าผิดรูป กลั้นปัสสาวะ/อุจจาระไม่ได้ · รอยที่ผิวหนังหลังส่วนล่าง: ขนกระจุก รอยบุ๋ม ก้อนไขมัน",
+   "รอราว 24 ชม. ก่อนตัดสินใจ ให้ขี้เทาเคลื่อนลงมาแสดง fistula ที่ฝีเย็บหรือในปัสสาวะ",
+   "ทารกชาย: perineal fistula → anoplasty · ขี้เทาในปัสสาวะ/ไม่เห็น fistula → colostomy ก่อน แล้ว PSARP ภายหลัง",
+   "ทารกหญิง: ส่วนใหญ่เป็น rectovestibular fistula · รูเปิดเดียวที่ฝีเย็บ = cloaca (ดู hydrocolpos และไต)",
+   "Sacral ratio < 0.4 และความผิดปกติของไขสันหลังพยากรณ์การกลั้นอุจจาระแย่"
+  ],
+  "variants": [
+   "ทารกชายไม่มีรูทวาร มีขี้เทาปนในปัสสาวะ → rectourethral fistula: colostomy ก่อน แล้วค่อยทำ PSARP",
+   "ทารกชายไม่มีรูทวาร เห็นขี้เทาออกที่รูเล็กบนฝีเย็บด้านหน้า → perineal fistula: anoplasty ไม่ต้อง colostomy",
+   "ทารกหญิงมีรูเปิดเดียวที่ฝีเย็บ ท้องน้อยมีก้อน → cloaca ร่วม hydrocolpos: US ระบายช่องคลอด และ colostomy"
+  ]
+ },
+ "MDCU77|RoB|Ped 8": {
+  "interp": "ภาพในข้อ (ตามที่บันทึกไว้) เป็นทารกที่ลำไส้หลายห่วงอยู่นอกผนังหน้าท้อง<b>ไม่มีถุงหุ้ม</b> ลำไส้บวมแดงคล้ำ = gastroschisis → ถามข้อความที่ถูก",
+  "why": "Gastroschisis ส่วนใหญ่ไม่มีความผิดปกติของโครโมโซมหรืออวัยวะอื่นร่วม พยากรณ์โรคจึง<b>ขึ้นกับสภาพลำไส้</b>: <b>simple</b> (ลำไส้บวมแต่ต่อเนื่องดี) อัตรารอดมากกว่า 90% · <b>complex</b> (มี atresia, ทะลุ, ลำไส้ตาย, volvulus หรือรูปิดเองรัดลำไส้ในครรภ์ — closing gastroschisis) ราว 10–15% อยู่โรงพยาบาลนาน ต้อง TPN นาน เสี่ยง short bowel และตับเสียจาก TPN · ลำไส้ที่แช่น้ำคร่ำบวมหนามี peel ทำให้บีบตัวและดูดซึมช้าเป็นสัปดาห์แม้ใน simple · ต่างจาก omphalocele ที่พยากรณ์ขึ้นกับความผิดปกติร่วม (หัวใจ โครโมโซม)",
+  "wrong": {
+   "A": "ความผิดปกติของโครโมโซมสัมพันธ์กับ omphalocele ส่วน gastroschisis ส่วนใหญ่เป็นความผิดปกติเดี่ยว; จะถูกถ้าทารกมีถุงหุ้มลำไส้ที่ฐานสายสะดือ ร่วมกับนิ้วมือกำซ้อนกันและหัวใจมีรูรั่ว (omphalocele ใน trisomy 18)",
+   "C": "Atresia เป็นความผิดปกติร่วมที่พบบ่อยที่สุดของ gastroschisis แต่พบราว 10% ไม่ใช่เกือบทุกราย (คีย์ระบุว่าผิดที่คำว่า almost all); จะถูก (ว่ามี atresia) ถ้าทารก gastroschisis ที่ลำไส้เป็นช่วงตันและหลังปิดหน้าท้องยังกินไม่ได้ contrast study พบลำไส้ตัน",
+   "D": "ตับออกมานอกช่องท้องพบใน omphalocele ขนาดใหญ่ ส่วน gastroschisis รูเล็กจึงมีแค่ลำไส้ (± กระเพาะ รังไข่/อัณฑะ); จะถูกถ้าเป็น giant omphalocele (รู > 5 cm) หรือ omphalocele ที่ถุงแตกจนตับโผล่",
+   "E": "Gastroschisis เกือบทั้งหมดอยู่<b>ทางขวา</b>ของสายสะดือ; จะถูกถ้าเป็น gastroschisis ด้านซ้ายซึ่งพบได้น้อยมาก (มีรายงานเป็นรายกรณี)"
+  },
+  "trap": "จำสลับกับ omphalocele — gastroschisis ไม่มีถุง อยู่ขวา ความผิดปกติร่วมน้อย พยากรณ์ขึ้นกับลำไส้ · omphalocele มีถุง อยู่กลาง ความผิดปกติร่วมมาก พยากรณ์ขึ้นกับโรคร่วม",
+  "summary": [
+   "Simple vs complex gastroschisis: complex = atresia, ทะลุ, ลำไส้ตาย, volvulus, closing gastroschisis → ระยะ TPN นาน short bowel อัตราตายสูงกว่า",
+   "ปัจจัยเสี่ยง gastroschisis: แม่อายุน้อย (< 20 ปี) สูบบุหรี่ ดื่มแอลกอฮอล์ ใช้ยาเสพติดหรือยาหดหลอดเลือด (เช่น pseudoephedrine) ช่วงไตรมาสแรก",
+   "ก่อนคลอด: AFP ในเลือดแม่สูง · US เห็นลำไส้ลอยในน้ำคร่ำ · วางแผนคลอดที่ รพ.ที่มีศัลยแพทย์เด็ก (คลอดทางช่องคลอดได้ ไม่จำเป็นต้องผ่าคลอด)",
+   "แรกเกิด: ใส่ลำไส้ในถุงปลอดเชื้อ ตะแคงขวา NG สารน้ำมาก คุมอุณหภูมิ",
+   "ปิดผนังหน้าท้อง: primary closure หรือ silo แล้วค่อย ๆ ดันกลับ · ระวัง abdominal compartment syndrome",
+   "ระยะยาว: กินได้ช้า ไม่ทนอาหาร เสี่ยง NEC ตับเสียจาก TPN"
+  ],
+  "opinion": "เห็นด้วยกับคีย์ B ความมั่นใจสูง (ไฟล์ Key 77B: gastroschisis เหมือนเดิม ข้อ C ผิดเพราะ not \"almost all\") · ช้อยตามต้นฉบับ 4 ตัว เราเติม E",
+  "variants": [
+   "US ตอนตั้งครรภ์เห็นลำไส้ทารกลอยในน้ำคร่ำทางขวาของสายสะดือ ไม่มีถุงหุ้ม → gastroschisis: วางแผนคลอดที่ รพ.ที่มีศัลยแพทย์เด็ก",
+   "ทารก gastroschisis ที่รูปิดแคบรัดลำไส้จนตายไปส่วนใหญ่ตั้งแต่ในครรภ์ (closing gastroschisis) → short bowel syndrome: TPN นาน + โปรแกรมฟื้นฟูลำไส้",
+   "ทารก gastroschisis หลังปิดหน้าท้อง 3 สัปดาห์ เริ่มกินนมแล้วท้องอืด ถ่ายเป็นเลือด ภาพรังสีเห็นลมในผนังลำไส้ → NEC: งดนม ยาปฏิชีวนะ"
+  ]
+ },
+ "MDCU77|RoB|Ped 9": {
+  "interp": "ทารก 6 เดือน ร้องเป็นพัก ๆ ขาหดเข้าท้อง ถ่ายมีเลือด คลำได้ก้อนที่ท้องขวาบน = intussusception (ileocolic) → ถามการตรวจที่เหมาะที่สุดเพื่อยืนยันก่อนตัดสินใจทำ enema reduction",
+  "why": "ทารก 6 เดือน (ช่วงพบบ่อย 3 เดือน–3 ปี) ร้องกวนเป็นพัก ๆ ขาหดเข้าท้อง ถ่ายมีเลือด คลำได้ก้อนรูปไส้กรอกที่ RUQ = intussusception · <b>ultrasonography</b> เป็นการตรวจแรกที่เลือก: ความไวและความจำเพาะราว 98–100% เห็น target/doughnut sign (ภาพตัดขวาง) และ pseudokidney sign (ภาพตามยาว) ไม่มีรังสี ทำข้างเตียงได้ และยังดู lead point, น้ำในช่องท้อง และเลือดไปเลี้ยงลำไส้ส่วนที่ซ้อนได้ · ถ้า US ยืนยันและไม่มีข้อห้าม → แก้ภาวะขาดน้ำก่อน แล้วทำ air หรือ hydrostatic enema reduction ภายใต้ fluoroscopy หรือ US",
+  "wrong": {
+   "A": "ภาพรังสีช่องท้องธรรมดาไม่ไวพอ อาจปกติหรือเห็นแค่เงาก้อนและลมน้อยในท้องขวาล่าง ใช้ยืนยันหรือแยกโรคไม่ได้; จะถูกถ้าทารกที่สงสัยลำไส้ซ้อนมีไข้ ท้องแข็งทั้งท้อง ต้องการดู free air ก่อนตัดสินใจว่าทำ enema ได้หรือไม่",
+   "C": "CT มีรังสีสูง ทารกต้องให้ยานอนหลับ และไม่จำเป็นเมื่อ US วินิจฉัยได้; จะถูกถ้าเป็นผู้ใหญ่ปวดท้องเป็นพัก ๆ สงสัยลำไส้ซ้อนซึ่งในผู้ใหญ่ส่วนใหญ่มีเนื้องอกเป็นหัวนำ",
+   "D": "Colonoscopy ไม่ใช่วิธีวินิจฉัยลำไส้ซ้อนในทารก ต้องดมยาและเสี่ยงทะลุในลำไส้ที่บวมขาดเลือด; จะถูกถ้าเด็ก 4 ขวบถ่ายเลือดสดเป็นครั้ง ๆ ไม่ปวดท้อง สงสัย juvenile polyp (ส่องแล้วตัดได้เลย)",
+   "E": "UGI contrast study ใช้หา malrotation/midgut volvulus (ดูตำแหน่ง duodenojejunal junction) ไม่เห็นลำไส้ซ้อนที่ ileocolic; จะถูกถ้าทารกที่เคยสบายดีอาเจียนเป็นน้ำดีสีเขียวกะทันหัน ต้องรีบหา malrotation with volvulus"
+  },
+  "trap": "ทารกถ่ายเป็นเลือดร่วมกับอาการลำไส้อุดตัน แล้วส่ง plain film หรือ CT ก่อน — US แม่นกว่าและไม่มีรังสี · plain film ใช้เฉพาะสงสัยทะลุ ส่วน contrast/air enema ปัจจุบันใช้เป็นการรักษามากกว่าการวินิจฉัย",
+  "summary": [
+   "Triad ปวดบีบเป็นพัก + อาเจียน + currant jelly stool พบไม่ถึงครึ่ง · ทารกบางรายมาด้วยซึมอย่างเดียว · คลำก้อนรูปไส้กรอกที่ RUQ และท้องขวาล่างว่าง (Dance sign)",
+   "US: target/doughnut sign (ตัดขวาง) · pseudokidney sign (ตามยาว) · Doppler ไม่มีเลือดไปเลี้ยงหรือมีน้ำติดอยู่ระหว่างชั้นลำไส้ = โอกาส reduction สำเร็จลดลง",
+   "Ileoileal intussusception สั้น (< 3.5 cm) ไม่มีอาการอุดตัน มักหายเองชั่วคราว → ติดตามด้วย US ซ้ำ ไม่ต้อง enema",
+   "Plain film: ไม่ไว ใช้หา free air/ลำไส้อุดตันเมื่อสงสัยทะลุ · CT: ผู้ใหญ่หรือรายที่สงสัยเนื้องอกเป็นหัวนำ",
+   "ความแม่นของ US ขึ้นกับผู้ทำ · ถ้า US ไม่ชัดแต่สงสัยมาก → contrast/air enema ได้ทั้งวินิจฉัยและรักษาในครั้งเดียว",
+   "หลังยืนยัน: สารน้ำ → enema reduction · ห้ามทำเมื่อ peritonitis, free air, ช็อกที่แก้ไม่ได้ → ผ่าตัด"
+  ],
+  "opinion": "เห็นด้วยกับคีย์ B ความมั่นใจสูง (ไฟล์ Key 77B: Dx intussusception → Ix US) · ต้นฉบับมีช้อย 3 ตัว เราเติม D, E · ข้อ RoA Ped 13 ของชุดนี้ถามการวินิจฉัยโรคเดียวกัน ส่วนข้อนี้ถามการตรวจยืนยัน",
+  "variants": [
+   "เด็ก 4 ขวบ มีจ้ำเลือดนูนที่ขาและก้น ปวดข้อ ต่อมาปวดท้องบีบเป็นพักและถ่ายมีเลือด → สงสัยลำไส้ซ้อนจาก HSP (มักเป็น ileoileal): ส่ง US ท้อง",
+   "ทารก 6 สัปดาห์ อาเจียนพุ่งไม่มีน้ำดีหลังกินนมทุกมื้อ หิวตลอด คลำได้ก้อนรูปมะกอกเหนือสะดือ → hypertrophic pyloric stenosis: US วัดความหนากล้ามเนื้อ pylorus",
+   "ทารก 10 เดือน US ยืนยันลำไส้ซ้อน air enema ครั้งแรกไม่สำเร็จแต่ลำไส้ขยับได้บางส่วน สัญญาณชีพคงที่ → delayed repeat enema หลังรอ 30 นาทีได้ ถ้าไม่สำเร็จจึงผ่าตัด"
+  ]
+ },
+ "MDCU77|RoB|Neuro 1": {
+  "interp": "ปวดศีรษะ 1 เดือนแล้วแย่ลง + focal deficit + ภาพเป็นก้อนในสมองที่มี edema รอบมาก → อาการเกิดจาก vasogenic edema และ mass effect · ถามการรักษาเบื้องต้นก่อนการรักษาหลัก (ผ่าตัด/ฉายแสง)",
+  "why": "Edema รอบเนื้องอก (primary หรือ metastasis) เป็น <b>vasogenic edema</b> จาก blood–brain barrier รั่ว · <b>corticosteroid (dexamethasone)</b> ลดการรั่วของหลอดเลือด ลด edema และ mass effect ทำให้ปวดศีรษะและ focal deficit ดีขึ้นภายใน 24–72 ชม. จึงเป็นการรักษาเบื้องต้นก่อนผ่าตัดหรือฉายแสง · steroid เป็นการรักษาอาการ ไม่ได้ทำให้เนื้องอกเล็กลง (ยกเว้น lymphoma) — เมื่ออาการคงที่จึงวางแผนผ่าตัด ฉายแสง หรือ radiosurgery ตามชนิดและจำนวนก้อน",
+  "wrong": {
+   "A": "Hyperventilation ลด PaCO₂ ทำหลอดเลือดสมองหดตัว ลด ICP ได้เร็วแต่ชั่วคราวและเสี่ยงสมองขาดเลือด ไม่ได้แก้ edema; จะถูกถ้าผู้ป่วยรายนี้ซึมลงเร็ว pupil ข้างหนึ่งโต (กำลัง herniation) — ใช้เป็นสะพานระหว่างรอ osmotherapy และผ่าตัด",
+   "B": "ยากันชักให้เมื่อมีอาการชักแล้ว ผู้ป่วยเนื้องอกสมองที่ไม่เคยชักไม่แนะนำให้ยาป้องกัน และยาไม่ลด edema; จะถูกถ้าผู้ป่วยเนื้องอกสมองมาด้วยชักเกร็งกระตุกทั้งตัว (เลือก levetiracetam ซึ่งไม่ทำปฏิกิริยากับยาเคมีบำบัด)",
+   "D": "ความดันที่สูงในผู้ป่วย ICP สูงช่วยคง cerebral perfusion pressure (CPP = MAP − ICP) การลดความดันมากทำให้สมองขาดเลือดเพิ่ม; จะถูกถ้าผู้ป่วยความดันสูงมีเลือดออกในเนื้อสมอง (คุม SBP ราว 140 mmHg) หรือความดันสูงวิกฤตร่วมกับ hypertensive encephalopathy",
+   "E": "LP ในผู้ป่วยที่มีก้อนในสมองและ mass effect เสี่ยง herniation (ความดันในช่องไขสันหลังลดลงเร็วกว่าในกะโหลก) และไม่ได้รักษาอะไร; จะถูกถ้าผู้ป่วยมีไข้ คอแข็ง ซึม CT สมองไม่มีก้อน (สงสัย meningitis)"
+  },
+  "trap": "เห็น BP 160/100 แล้วรีบลดความดัน — ความดันที่สูงเป็นการตอบสนองต่อ ICP สูงและปวด ลดลงจะทำ CPP ตก · ปัญหาหลักคือ edema รอบก้อน ซึ่ง steroid ลดได้ตรงจุด",
+  "summary": [
+   "Vasogenic edema (เนื้องอก ฝีในสมอง) อยู่ใน white matter รูปนิ้วมือ ตอบสนองต่อ steroid · cytotoxic edema (infarct, บาดเจ็บสมอง) ไม่ตอบสนอง",
+   "Dexamethasone (เลือกเพราะฤทธิ์ mineralocorticoid ต่ำ · Congress of Neurological Surgeons 2019, brain metastases): อาการน้อย 4–8 mg/วัน · อาการมากหรือมี mass effect ≥ 16 mg/วัน แบ่งให้ · ไม่มีอาการจาก edema ไม่ต้องให้ · ลดขนาดเมื่อดีขึ้นเพื่อเลี่ยงผลข้างเคียง (น้ำตาลสูง กล้ามเนื้อต้นแขนต้นขาอ่อนแรง ติดเชื้อ)",
+   "สงสัย primary CNS lymphoma (ก้อนลึกรอบ ventricle เข้าสีสม่ำเสมอ ภูมิคุ้มกันต่ำ) → biopsy ก่อนให้ steroid ถ้าอาการไม่วิกฤต เพราะ steroid ทำให้ก้อนยุบจนชิ้นเนื้อไม่ได้ผล",
+   "ICP สูงเฉียบพลัน/herniation: หัวสูง 30° · mannitol หรือ hypertonic saline · hyperventilation ชั่วคราว (PaCO₂ 30–35) · ผ่าตัดลดก้อน",
+   "ยากันชัก (ASCO/SNO 2021): ให้เมื่อชักแล้ว (levetiracetam) · ไม่ให้ป้องกันในผู้ไม่เคยชัก · ให้หลังผ่าตัดในผู้ไม่เคยชักได้แล้วหยุดหลังสัปดาห์แรก",
+   "ผู้ใหญ่ที่มีก้อนในสมอง: metastasis พบบ่อยกว่า primary — หาต้นกำเนิด (ปอด เต้านม melanoma ไต ลำไส้ใหญ่)"
+  ],
+  "opinion": "เห็นด้วยกับคีย์ C ความมั่นใจสูง (ไฟล์ Key 77B: brain tumor → steroid ลด vasogenic edema) · ต้นฉบับจดว่าให้รูป brain tumor มาแต่ไม่มีรูปในไฟล์ เราบรรยายภาพไว้ในโจทย์และเติมช้อย E",
+  "variants": [
+   "ผู้ป่วยมะเร็งปอด MRI พบ metastasis ก้อนเดียวในสมองขนาด 1.5 cm ไม่มี edema ไม่มีอาการ → ไม่ต้องให้ steroid: stereotactic radiosurgery",
+   "ผู้ป่วยบาดเจ็บศีรษะ CT มี contusion และสมองบวมรอบ ๆ → ไม่ให้ steroid (CRASH trial: ตายมากขึ้น) ดูแล ICP ด้วยวิธีอื่น",
+   "ผู้ป่วย glioblastoma อาการดีขึ้นหลังได้ dexamethasone 16 mg/วัน ผ่าตัดและฉายแสงเสร็จแล้ว ไม่มีอาการ → ค่อย ๆ ลดขนาดจนหยุด (ใช้ขนาดต่ำสุดที่คุมอาการได้)"
+  ]
+ },
+ "MDCU77|RoB|Neuro 2": {
+  "interp": "ถูกกระแทกศีรษะขวา (สงสัยก้อนเลือดฝั่งขวา) + pupil ขวาโต 5 mm ไม่ตอบสนอง (CN III ข้างเดียวกันถูกกด) + decerebrate posturing (midbrain ถูกกด) → ถามชนิดของ herniation",
+  "why": "ก้อนเลือดหรือสมองบวมด้านขวาดัน <b>uncus</b> (ส่วนในของ temporal lobe) ผ่านขอบ tentorium ลงมา กดโครงสร้างตามลำดับ: (1) <b>CN III ข้างเดียวกัน</b> — เส้นใย parasympathetic อยู่ผิวนอกของเส้นประสาทจึงถูกกดก่อน pupil ข้างเดียวกันโตและไม่ตอบสนองต่อแสง (2) cerebral peduncle ข้างเดียวกัน → อ่อนแรงซีกตรงข้าม (3) midbrain → ซึมลง posturing จาก decorticate เป็น decerebrate · pupil ซ้ายที่ยังตอบสนองช้า ๆ บอกว่าภาพยังเริ่มจากข้างเดียว ไม่ใช่ central herniation ที่ pupil สองข้างเปลี่ยนพร้อมกัน · เป็นภาวะฉุกเฉิน ต้องลด ICP ทันทีแล้ว CT และผ่าตัดเอาก้อนออก",
+  "wrong": {
+   "A": "Central herniation: diencephalon และ midbrain เลื่อนลงตรงกลางจากสมองบวมทั้งสองข้างหรือก้อนที่อยู่กลาง — pupil เล็กสองข้างก่อนแล้วค่อยกลางค้างพร้อมกัน ซึมลง หายใจแบบ Cheyne–Stokes ไม่มี pupil โตข้างเดียวตั้งแต่ต้น; จะถูกถ้าผู้ป่วยสมองบวมทั่วทั้งสองซีกหลังหัวใจหยุดเต้น ซึมลงเรื่อย ๆ pupil เล็กสองข้างเท่ากัน แล้วเกิด decorticate posturing",
+   "C": "Subfalcine herniation: cingulate gyrus เลื่อนใต้ falx (เห็นเป็น midline shift บน CT พบบ่อยที่สุด) อาจกด anterior cerebral artery → ขาอ่อนแรงซีกตรงข้าม ไม่มี pupil เปลี่ยนหรือ posturing; จะถูกถ้าผู้ป่วย subdural hematoma ข้างเดียวรู้สึกตัวดี pupil ปกติ CT เห็น midline shift 8 mm",
+   "D": "Tonsillar herniation: cerebellar tonsils ลงผ่าน foramen magnum กด medulla → หยุดหายใจ ความดันแกว่ง หัวใจหยุดเต้น ไม่ใช่ pupil โตข้างเดียว; จะถูกถ้าผู้ป่วยเลือดออกใน cerebellum ขนาดใหญ่ ปวดท้ายทอย อาเจียน แล้วหยุดหายใจทันที",
+   "E": "Upward transtentorial herniation: ก้อนใน posterior fossa ดัน cerebellum ขึ้นผ่าน tentorial notch กด midbrain จากด้านล่าง — ตาเหลือบขึ้นไม่ได้ ซึมลง pupil เล็ก; จะถูกถ้าผู้ป่วยก้อนใน cerebellum ที่มี hydrocephalus ใส่ EVD แล้วระบายน้ำ CSF เร็วเกินจนซึมลงทันที"
+  },
+  "trap": "เห็น posturing และ pupil อีกข้างตอบสนองช้าแล้วคิดว่าเป็น central herniation — ตัวแยกคือ pupil โตข้างเดียวด้านเดียวกับรอยโรค (CN III) = uncal · central เริ่มจาก pupil เล็กสองข้างเท่ากัน",
+  "summary": [
+   "ชนิด herniation: subfalcine (cingulate ใต้ falx, พบบ่อยสุด) · uncal/lateral transtentorial · central transtentorial · upward (จาก posterior fossa) · tonsillar (foramen magnum) · transcalvarial (ผ่านรูกะโหลกที่เปิด)",
+   "Uncal: pupil โตข้างเดียวกับรอยโรค → อ่อนแรงซีกตรงข้าม → ซึม/posturing · กด posterior cerebral artery ข้างเดียวกัน → occipital infarct ตามมา",
+   "Kernohan notch: peduncle ฝั่งตรงข้ามถูกกดกับขอบ tentorium → อ่อนแรงข้างเดียวกับรอยโรค (false localizing) — ข้างของ pupil ที่โตบอกตำแหน่งรอยโรคได้แม่นกว่า",
+   "Central: pupil เล็กสองข้าง → กลางค้าง, decorticate → decerebrate, Cheyne–Stokes · ดึงหลอดเลือดแขนง basilar ขาด → Duret hemorrhage ใน pons",
+   "Tonsillar: กด medulla → หยุดหายใจ · Cushing triad (ความดันสูง ชีพจรช้า หายใจผิดปกติ) บอกว่า ICP สูงใกล้ herniation",
+   "รักษาเบื้องต้น: หัวสูง 30° · ใส่ท่อช่วยหายใจ · mannitol 0.25–1 g/kg หรือ hypertonic saline · hyperventilation ชั่วคราว (PaCO₂ 30–35) เป็นสะพาน · CT แล้วผ่าตัดเอาก้อนออก/decompressive craniectomy"
+  ],
+  "opinion": "เห็นด้วยกับคีย์ B ความมั่นใจสูง (ไฟล์ Key 77B: CN III ข้างเดียวกัน + อ่อนแรงซีกตรงข้าม = uncal herniation) · ต้นฉบับมีช้อย 3 ตัว เราเติม D, E · ชุดเดียวกันมี RoC Neuro 2 ถามเรื่องเดียวกันโดยมีช้อย Kernohan",
+  "variants": [
+   "เด็กถูกตีศีรษะขวา รู้สึกตัวดีช่วงหนึ่งแล้วซึมลง pupil ขวาโต CT เห็นก้อนเลือดรูปเลนส์ใต้กะโหลกขวา → epidural hematoma กำลัง uncal herniation: ผ่าตัดเอาก้อนออกด่วน",
+   "ผู้ป่วยบาดเจ็บศีรษะ ซึมลง ความดัน 190/100 ชีพจร 48 หายใจไม่สม่ำเสมอ → Cushing reflex จาก ICP สูงมาก: ห้ามลดความดัน ลด ICP แล้วผ่าตัด",
+   "ผู้ป่วยที่รอดจาก uncal herniation ด้านซ้าย ต่อมาตามองไม่เห็นซีกขวาของลานสายตาทั้งสองตา → occipital infarct จาก posterior cerebral artery ซ้ายถูกกด"
+  ]
+ },
+ "MDCU77|RoB|Neuro 3": {
+  "interp": "ปวดศีรษะรุนแรงทันที (thunderclap) + ภาพในข้อ (ตามที่บันทึกไว้) เป็น CT ไม่ฉีดสีเห็นเลือด hyperdense ใน sulci และ fissure หลายตำแหน่ง = subarachnoid hemorrhage → เห็นเลือดแล้ว ถามขั้นต่อไปคือหาต้นเหตุ",
+  "why": "SAH ที่ไม่ได้เกิดจากอุบัติเหตุราว 85% มาจาก <b>aneurysm แตก</b> · เมื่อ CT ยืนยันเลือดแล้ว ขั้นต่อไปคือ <b>CT angiography</b> หา aneurysm ทำต่อได้ทันทีในห้อง CT และวางแผน coiling หรือ clipping ได้ · ถ้า CTA ไม่พบแต่ยังสงสัยสูง → DSA ซึ่งเป็นมาตรฐาน · aneurysm ที่แตกต้อง secure เร็วที่สุดเพราะ rebleeding ช่วงแรกมีอัตราตายสูง จึงต้องรู้ตำแหน่งและรูปร่าง aneurysm ก่อนตัดสินใจทุกอย่าง",
+  "wrong": {
+   "A": "Corticosteroid ไม่ลด vasospasm และไม่ช่วยผลการรักษาใน SAH; จะถูกถ้าผู้ป่วยปวดศีรษะมา 1 เดือน มี focal deficit และ CT เห็นก้อนในสมองที่มี edema รอบมาก (vasogenic edema จากเนื้องอก)",
+   "C": "LP ใช้เมื่อ CT ไม่พบเลือดแต่ยังสงสัย SAH (หา xanthochromia) — รายนี้ CT เห็นเลือดแล้วจึงไม่ช่วย และอันตรายถ้ามี hematoma หรือ hydrocephalus; จะถูกถ้าผู้ป่วยปวดศีรษะทันทีรุนแรงมา 10 ชม. CT ไม่ฉีดสีปกติ",
+   "D": "ยาต้านการแข็งตัวของเลือดห้ามใน SAH จาก aneurysm ที่ยังไม่ secure เพราะเพิ่ม rebleeding; จะถูกถ้าหญิงหลังคลอดปวดศีรษะมากขึ้นเรื่อย ๆ ชัก MR venography พบ superior sagittal sinus อุดตัน (cerebral venous thrombosis — ให้ heparin แม้มีเลือดออกในสมองร่วม)",
+   "E": "Mannitol ลด ICP ใช้เมื่อมีสัญญาณ ICP สูงหรือ herniation ไม่ใช่ขั้นแรกของการหาสาเหตุ; จะถูกถ้าผู้ป่วย SAH ที่มีก้อนเลือดใหญ่ใน temporal lobe ซึมลงเร็ว pupil ข้างหนึ่งโต ระหว่างเตรียมผ่าตัด"
+  },
+  "trap": "เห็นช้อย LP แล้วนึกถึงลำดับ \"CT แล้ว LP\" ของปวดศีรษะ thunderclap — LP ใช้เฉพาะเมื่อ CT ปกติ · เมื่อ CT เห็นเลือดแล้ว คำถามเปลี่ยนเป็น \"เลือดมาจากไหน\" → CTA",
+  "summary": [
+   "อาการ: ปวดศีรษะรุนแรงที่สุดทันที (ถึงจุดสูงสุดใน < 1 นาที) คอแข็ง อาเจียน ซึม · บางรายมี sentinel headache ก่อนหน้า",
+   "CT ไม่ฉีดสีภายใน 6 ชม. แทบไม่พลาด · หลัง 6 ชม. ความไวลดลง → LP หา xanthochromia (ทำหลังเริ่มปวด ≥ 12 ชม.) หรือ CTA",
+   "หาต้นเหตุ: CTA → DSA ถ้า CTA ลบแต่สงสัยสูง · SAH รอบ midbrain (perimesencephalic) ที่ CTA ปกติ มักไม่ใช่ aneurysm พยากรณ์ดี",
+   "Grading: Hunt–Hess / WFNS (อาการ) · modified Fisher (ปริมาณเลือดบน CT ทำนาย vasospasm)",
+   "รักษา (AHA/ASA 2023): secure aneurysm ด้วย coiling หรือ clipping ภายใน 24 ชม. ถ้าทำได้ · nimodipine 60 mg ทุก 4 ชม. 21 วัน (ลด poor outcome) · คุม SBP < 160 ก่อน secure · euvolemia",
+   "ภาวะแทรกซ้อน: rebleeding (24 ชม.แรก) · hydrocephalus (EVD) · vasospasm/delayed cerebral ischemia วันที่ 3–14 · hyponatremia (SIADH หรือ cerebral salt wasting)"
+  ],
+  "opinion": "เห็นด้วยกับคีย์ B ความมั่นใจสูง (ไฟล์ Key 77B: SAH → vascular study = CTA) · ผู้จดบอกว่ารูปในไฟล์เป็นคนละรูปกับที่สอบ แต่ทั้งโจทย์และคีย์ตรงกับ SAH · ต้นฉบับมีช้อย 4 ตัว เราเติม E",
+  "variants": [
+   "ผู้ป่วย SAH มีหนังตาตกและ pupil ข้างเดียวกันโต → CN III palsy จาก posterior communicating artery aneurysm กด: CTA แล้ว secure aneurysm ด่วน",
+   "ผู้ป่วย SAH วันแรก ซึมลงทีละน้อย CT ซ้ำเห็น temporal horns โต → acute hydrocephalus: ใส่ external ventricular drain",
+   "ผู้ป่วย SAH วันที่ 5 โซเดียม 126 ปัสสาวะออกมาก ความดันต่ำ → cerebral salt wasting: ให้ NaCl และสารน้ำ ห้ามจำกัดน้ำ"
+  ]
+ },
+ "MDCU77|RoB|Neuro 4": {
+  "interp": "ผู้ป่วยความดันสูง ชาและอ่อนแรงซีกขวาทันที + ภาพในข้อ (ตามที่บันทึกไว้) เป็น CT ไม่ฉีดสีเห็นก้อนเลือด hyperdense ติดผนัง third ventricle ด้านซ้าย มีเลือดใน ventricle ร่วม → ถามตำแหน่งต้นเหตุของเลือดออก",
+  "why": "<b>Thalamus</b> อยู่ด้านข้างของ third ventricle และอยู่ medial ต่อ posterior limb ของ internal capsule · ก้อนเลือดที่ติดผนัง third ventricle จึงเป็น thalamic hemorrhage ซึ่งเป็นตำแหน่งพบบ่อยอันดับสองของ hypertensive ICH (หลอดเลือด thalamoperforating เสื่อมจากความดันสูง) · อาการเด่นคือ <b>ชาซีกตรงข้าม</b> เพราะ thalamus เป็นสถานีถ่ายทอดความรู้สึก ± อ่อนแรงถ้ากด internal capsule และอาการตา (เหลือบขึ้นไม่ได้ ตามองลงและเข้าใน) · เพราะติด ventricle จึงแตกเข้า ventricle บ่อย (เลือดใน ventricle ในภาพ) และเสี่ยง obstructive hydrocephalus",
+  "wrong": {
+   "A": "Putaminal (basal ganglia) hemorrhage พบบ่อยที่สุด อยู่ lateral ต่อ internal capsule ไม่ติด third ventricle อาการเด่นเป็นอ่อนแรงซีกตรงข้ามมากกว่าชา และตาเหลือบไปทางรอยโรค; จะถูกถ้าผู้ป่วยความดันสูงแขนขาขวาอ่อนแรงทันที ตาเหลือบไปทางซ้าย CT เห็นก้อนเลือดด้านนอก internal capsule ซ้าย",
+   "C": "Secondary IVH คือเลือดที่ล้นเข้า ventricle จากก้อนในเนื้อสมอง มีในภาพจริงแต่เป็นผลที่ตามมา ไม่ใช่ตำแหน่งต้นเหตุ; จะถูกถ้าผู้ป่วย thalamic hemorrhage ซึมลงแล้ว CT ซ้ำเห็นเลือดล้นเข้า lateral ventricles — ภาวะที่เกิดเพิ่มคือ secondary IVH",
+   "D": "Lobar hemorrhage อยู่ใน cortex/subcortical white matter ใกล้ผิวสมอง มักจาก amyloid angiopathy ในผู้สูงอายุหรือ AVM ในคนอายุน้อย; จะถูกถ้าผู้ป่วยอายุ 78 ปี ความจำเสื่อม ชักและแขนอ่อนแรง CT เห็นก้อนเลือดที่ frontal lobe ใกล้ผิวสมอง",
+   "E": "Cerebellar hemorrhage อยู่ใน posterior fossa มาด้วยเวียนศีรษะ อาเจียน เดินเซ แขนขาไม่อ่อนแรง; จะถูกถ้าผู้ป่วยความดันสูงปวดท้ายทอย อาเจียนมาก ยืนเดินไม่ได้ ตากระตุก โดยแขนขามีแรงปกติ"
+  },
+  "trap": "เห็นเลือดใน ventricle แล้วตอบ secondary IVH หรือเห็นเลือดใน deep grey matter แล้วตอบ basal ganglia ทันที — ดูว่าก้อนอยู่ด้านในหรือด้านนอกของ internal capsule",
+  "summary": [
+   "อาการตามตำแหน่ง hypertensive ICH: putamen = อ่อนแรงซีกตรงข้าม ตาเหลือบไปทางรอยโรค · thalamus = ชาซีกตรงข้าม ตามองลง-เข้าใน · pons = โคม่าเร็ว pupil เล็กเท่าเข็มหมุด อ่อนแรงทั้งสี่ · cerebellum = เวียน อาเจียน เดินเซ",
+   "กายวิภาคบน CT: caudate ติด frontal horn ของ lateral ventricle · internal capsule เป็นแถบระหว่าง thalamus/caudate (ด้านใน) กับ putamen (ด้านนอก)",
+   "Thalamic ICH แตกเข้า ventricle บ่อย → obstructive hydrocephalus (ซึมลง temporal horns โต) → external ventricular drain",
+   "การผ่าตัดเอาก้อนออกไม่ช่วยใน ICH ลึกอย่าง thalamus · cerebellar ICH ผ่าทันทีเมื่อปริมาตร ≥ 15 mL ร่วมกับอาการแย่ลง กด brainstem หรือมี hydrocephalus (AHA/ASA 2022)",
+   "ดูแลทั่วไป: คุม SBP ราว 140 mmHg (AHA 2022) · แก้ coagulopathy · ICH ในคนอายุน้อยหรือไม่มีความดันสูง → หาหลอดเลือดผิดปกติ (CTA)"
+  ],
+  "opinion": "เห็นด้วยกับคีย์ B ความมั่นใจสูง (ไฟล์ Key 77B: thalamic hemorrhage ข้าง 3rd ventricle) · ต้นฉบับจดแค่ \"ให้อาการมา ถาม Diagnosis\" ช้อย 3 ตัว เราเติมอาการในโจทย์และช้อย D, E · คู่กับ RoA Neuro 2 ที่ภาพเป็น basal ganglia hemorrhage",
+  "variants": [
+   "ผู้ป่วยความดันสูง โคม่าทันที pupil เล็กเท่าเข็มหมุดสองข้าง หายใจผิดปกติ อ่อนแรงทั้งสี่ → pontine hemorrhage: ดูแลประคับประคอง ไม่ผ่าตัด",
+   "ผู้ป่วย cerebellar hemorrhage 20 mL ซึมลง CT เห็น fourth ventricle ถูกกด → suboccipital craniectomy เอาก้อนออก (ไม่ใช่ใส่ EVD อย่างเดียว)",
+   "ผู้ป่วยหลัง thalamic hemorrhage 3 เดือน ปวดแสบร้อนรุนแรงซีกที่เคยชา → thalamic pain syndrome (Dejerine–Roussy): ยากลุ่ม neuropathic pain เช่น amitriptyline หรือ gabapentinoid"
+  ]
+ },
+ "MDCU77|RoB|Neuro 5": {
+  "interp": "หญิง 25 ปี ปวดศีรษะเป็นซ้ำ รักษาแบบ migraine มา 1 ปี → ถามสิ่งตรวจพบที่เป็น <b>red flag</b> ซึ่งบอกว่าอาจไม่ใช่ migraine และต้องตรวจเพิ่ม",
+  "why": "<b>Papilledema</b> = ขั้วประสาทตาบวมจาก ICP สูง เป็นสิ่งตรวจพบที่ migraine ไม่มีทางทำให้เกิด จึงต้องหาสาเหตุของ ICP สูง: ก้อนในสมอง, cerebral venous thrombosis, hydrocephalus หรือ idiopathic intracranial hypertension (IIH) · ลำดับคือ MRI สมอง + MR venography ก่อน แล้วค่อย LP วัด opening pressure เมื่อไม่มีก้อน · หญิงวัยเจริญพันธุ์ปวดศีรษะเรื้อรัง (ยิ่งถ้าอ้วนหรือน้ำหนักขึ้น) ต้องนึกถึง IIH ซึ่งทำให้ตาบอดถาวรได้ถ้าไม่รักษา · ช้อยอื่นเป็นอาการที่พบร่วมกับ migraine ได้ตามปกติ",
+  "wrong": {
+   "A": "Dizziness เป็นอาการไม่จำเพาะ พบร่วม migraine ได้บ่อย ไม่ใช่ red flag เดี่ยว · จะถูกถ้าเวียนศีรษะร่วมกับ focal neurological deficit หรือ syncope หลัง thunderclap headache",
+   "B": "Vertigo พบใน vestibular migraine และ migraine with brainstem aura · จะถูกถ้า vertigo เกิดใหม่ร่วมกับ diplopia, dysarthria, ataxia (สงสัย posterior circulation stroke/cerebellar mass)",
+   "D": "Photophobia เป็นอาการตามเกณฑ์วินิจฉัย migraine (ICHD-3) ไม่ใช่ red flag · จะถูกถ้า photophobia ร่วมกับไข้และคอแข็ง (สงสัย meningitis)",
+   "E": "Nausea เป็นอาการตามเกณฑ์ migraine เช่นกัน · จะถูกถ้าอาเจียนพุ่งตอนเช้าร่วมกับปวดศีรษะที่แย่ลงเรื่อย ๆ (ICP สูง)"
+  },
+  "trap": "ทุกช้อยที่เหลือเป็นอาการตามเกณฑ์ migraine (nausea, photophobia) หรือพบร่วมได้ (vertigo, dizziness) — red flag ต้องเป็นสิ่งที่ migraine ไม่มี เช่น papilledema, focal deficit ที่ไม่หาย, ปวดแบบใหม่หรือเปลี่ยนรูปแบบ",
+  "summary": [
+   "Red flags (SNOOP4): Systemic (ไข้ น้ำหนักลด มะเร็ง HIV) · Neurologic deficit/papilledema/ชัก · Onset ทันที (thunderclap) · Older > 50 ปีปวดแบบใหม่ · Pattern เปลี่ยน · Positional · Precipitated by Valsalva · Progressive",
+   "Papilledema → MRI สมอง + MRV ก่อน LP (กัน herniation ถ้ามีก้อน และหา venous sinus thrombosis)",
+   "IIH (modified Dandy): papilledema + opening pressure ≥ 25 cmH₂O + CSF ปกติ + imaging ไม่มีก้อนหรือหลอดเลือดดำอุดตัน · อาการ: ตามัววูบเมื่อลุก เห็นภาพซ้อน (CN VI) เสียงหวีดในหูตามชีพจร",
+   "รักษา IIH: ลดน้ำหนัก + acetazolamide · ตามัวลงเร็ว → optic nerve sheath fenestration หรือ CSF shunt/venous sinus stenting",
+   "Migraine (ICHD-3): ≥ 5 ครั้ง นาน 4–72 ชม. มี 2 ใน 4 (ข้างเดียว ตุบ ๆ ปานกลาง–มาก แย่ลงเมื่อเคลื่อนไหว) + คลื่นไส้/อาเจียน หรือกลัวแสงและเสียง",
+   "หญิงตั้งครรภ์ หลังคลอด หรือกินยาคุมกำเนิด ปวดศีรษะ + papilledema ต้องนึกถึง cerebral venous thrombosis"
+  ],
+  "opinion": "เห็นด้วยกับคีย์ C ความมั่นใจสูง (ไฟล์ Key 77B: sign of increased ICP) · ต้นฉบับมีช้อย 3 ตัว เราเติม D, E",
+  "variants": [
+   "หญิงอ้วน 28 ปี ปวดศีรษะ ตามัววูบเมื่อลุก เห็นภาพซ้อน papilledema สองข้าง MRI/MRV ปกติ opening pressure 32 cmH₂O → IIH: ลดน้ำหนัก + acetazolamide",
+   "ชาย 68 ปี ปวดขมับข้างเดียวแบบใหม่ เคี้ยวแล้วปวดกราม ESR สูง → giant cell arteritis: ให้ steroid ทันที แล้ว biopsy หลอดเลือดขมับ",
+   "หญิง 35 ปี ปวดศีรษะเกือบทุกวันมา 4 เดือน กินยาแก้ปวดเกือบทุกวัน ตรวจร่างกายปกติ → medication overuse headache: หยุดยาที่ใช้เกิน + เริ่มยาป้องกัน"
+  ]
+ }
+}

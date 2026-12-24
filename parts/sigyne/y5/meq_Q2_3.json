@@ -1,0 +1,532 @@
+[
+ {
+  "set": "SI133",
+  "ro": "Ro408",
+  "file": "GYN133R",
+  "sec": "Long answer (SEQ)",
+  "sa": true,
+  "page": 51,
+  "orig": "SEQ 1",
+  "tags": [
+   "repro"
+  ],
+  "stem": "A woman in her 30s has been using DMPA for 7–8 months without any problems. Today she presents with light bleeding (oozing) from the genital tract.",
+  "gray": "1. ผู้หญิงอายุ 30 กว่าๆ ใช้ DMPA มา 7-8 เดือนแล้วไม่มีปัญหามาตลอด โผล่มาวันนี้มีเลือดซึมออกจากทางอวัยวะเพศ",
+  "parts": [
+   {
+    "subs": [
+     {
+      "gray": "1.1 หลักการว่าเกิดขึ้นได้ไง",
+      "q": "1.1 Explain the mechanism by which this bleeding occurs.",
+      "tags": [
+       "repro"
+      ],
+      "marks": 3,
+      "flag": "⚠ ไฟล์ไม่ระบุคะแนน — ค่าประมาณ",
+      "ctx": "หญิง 30 กว่าปี ใช้ DMPA 7–8 เดือน มีเลือดซึมทางช่องคลอด",
+      "qx": "อธิบายลำดับจาก progestin จนถึงเลือดออก",
+      "rubric": "<b>ได้</b>: progestin เด่นต่อเนื่อง → เยื่อบุฝ่อบาง → หลอดเลือดเปราะ → unscheduled bleeding · <b>บางส่วน</b>: บอก atrophic endometrium โดยไม่อธิบายหลอดเลือด · <b>ไม่ได้</b>: อธิบายว่าเยื่อบุหนาจาก estrogen",
+      "key": "P → atrophic endometrium → vessel fragile → unscheduled bleeding (เฉลยรุ่นพี่ในไฟล์ Key 408)",
+      "kimg": [
+       "gmr133_408_51",
+       "gms133_408_17"
+      ],
+      "ans": "DMPA ให้ <b>progestin ระดับสูงต่อเนื่อง</b> กด HPO axis ไข่ไม่ตกและ estrogen ต่ำลง → <b>endometrium บางและฝ่อ</b> → หลอดเลือดผิวเยื่อบุขยาย ผนังบาง <b>เปราะแตกง่าย</b> และ stroma พยุงไม่ดี → เลือดซึมไม่ตรงรอบ (<b>unscheduled/breakthrough bleeding</b>) โดยไม่ใช่การลอกตัวของเยื่อบุแบบระดู",
+      "exp": "<ul><li><b>Progestin ต่อเนื่อง:</b> DMPA 150 mg IM ออกฤทธิ์ราว 3 เดือน กด LH surge และ FSH จึงไม่มีการตกไข่และ E2 ต่ำ</li><li><b>Atrophic endometrium:</b> progestin หยุดการแบ่งตัวและ downregulate estrogen receptor ต่อมเล็กลง ชั้น functionalis บาง ไม่มีเยื่อบุให้ลอกเป็นรอบ</li><li><b>หลอดเลือดเปราะ:</b> เส้นเลือดฝอยใต้ผิวขยาย ผนังบาง pericyte และ basement membrane พยุงน้อยลง ร่วมกับ matrix metalloproteinase เพิ่ม จึงรั่วเป็นหย่อม ๆ เกิด<b>เลือดซึม</b> ไม่ใช่เลือดมาก</li><li><b>ทำไมเกิดหลังใช้มาหลายเดือน:</b> เลือดกะปริดกะปรอยพบมากในช่วงปีแรก แล้วค่อยลดลงจนขาดระดู ถ้าไม่มีปัญหามานานแล้วเพิ่งออก ต้องถามว่า<b>ฉีดช้าหรือไม่</b>และหาสาเหตุอื่นก่อนสรุป</li></ul><p><b>ต่างจาก estrogen breakthrough:</b> PCOS เยื่อบุหนาแล้วหลุดเป็นหย่อม เลือดมักมาก ส่วน progestin breakthrough เยื่อบุบางและเลือดน้อย การให้ progestin เพิ่มจึงไม่แก้ที่ต้นเหตุ</p><p><b>ที่ไฟล์เขียน:</b> -P -&gt; Atrophic endometrium -&gt; vessel fragile -&gt; unscheduled bleeding</p>",
+      "points": [
+       "Progestin เด่นต่อเนื่อง",
+       "Endometrium บาง/ฝ่อ (atrophic)",
+       "หลอดเลือดเปราะแตกง่าย",
+       "Unscheduled / breakthrough bleeding"
+      ],
+      "kw": [
+       [
+        "progest|\\bP\\b",
+        "โปรเจส"
+       ],
+       [
+        "atroph|thin",
+        "ฝ่อ|บาง"
+       ],
+       [
+        "fragil|vessel|vascular",
+        "เปราะ|หลอดเลือด|เส้นเลือด"
+       ],
+       [
+        "unscheduled|break\\s*through|irregular|spotting",
+        "กะปริดกะปรอย|กระปริดกระปรอย|ไม่ตรงรอบ"
+       ]
+      ]
+     },
+     {
+      "gray": "1.2 วิธีแก้",
+      "q": "1.2 How would you manage it?",
+      "tags": [
+       "repro"
+      ],
+      "marks": 4,
+      "flag": "⚠ ไฟล์ไม่ระบุคะแนน — ค่าประมาณ",
+      "ctx": "เลือดซึมขณะใช้ DMPA 7–8 เดือน",
+      "qx": "ตัดสาเหตุอื่นก่อน แล้วให้ความมั่นใจ และบอกยาที่ใช้ได้เมื่อรบกวนชีวิต",
+      "rubric": "<b>ได้</b>: ตัด pregnancy + infection/รอยโรค แล้ว reassure และมีทางเลือกยา (NSAIDs หรือ estrogen/COC ระยะสั้น) · <b>บางส่วน</b>: reassure อย่างเดียว หรือให้ยาโดยไม่ตัดสาเหตุ · <b>ไม่ได้</b>: หยุดยาทันทีหรือขูดมดลูกทุกราย",
+      "key": "R/o other causes ex. Pregnancy, Inf then Reassure (เฉลยรุ่นพี่ในไฟล์ Key 408)",
+      "kimg": [
+       "gmr133_408_51",
+       "gms133_408_17",
+       "gms133_408_18"
+      ],
+      "ans": "1. <b>ตัดสาเหตุอื่น:</b> UPT, วันฉีดครั้งล่าสุด, speculum/PV ดู cervicitis, polyp, รอยโรคปากมดลูก และตรวจ STI ตามความเสี่ยง<br>2. <b>Reassure:</b> เป็นผลของยา ไม่อันตราย มักลดลงเมื่อใช้ต่อ และฉีดตามนัดทุก 12–13 สัปดาห์<br>3. <b>ถ้ารบกวน ให้ยาระยะสั้น:</b> NSAIDs 5–7 วัน เช่น mefenamic acid 500 mg วันละ 2–3 ครั้ง · เลือดมาก/นานและไม่มีข้อห้าม estrogen → COC ขนาดต่ำหรือ estrogen 10–20 วัน<br>4. <b>ไม่ดีขึ้นหรือรับไม่ได้</b> → ประเมินด้วย TVS และเปลี่ยนวิธีคุมกำเนิด",
+      "exp": "<ul><li><b>ตัดสาเหตุอื่นก่อน:</b> เลือดซึมที่เพิ่งเริ่มหลังไม่มีปัญหามานานอาจเป็น <b>pregnancy</b> (โดยเฉพาะฉีดช้า &gt; 15 สัปดาห์), cervicitis จาก chlamydia/gonorrhea, polyp, myoma, thyroid หรือยาที่ตีกัน ตาม US SPR 2024</li><li><b>Reassure:</b> เยื่อบุฝ่อไม่ใช่โรค และอัตรา<b>ขาดระดูราว 50% ที่ 1 ปี</b> เมื่อใช้ต่อ การให้คำปรึกษาก่อนและระหว่างใช้ช่วยลดการเลิกยา</li><li><b>NSAIDs 5–7 วัน:</b> ลด prostaglandin ทำให้หลอดเลือดหดตัวดีขึ้น เป็นตัวเลือกแรกของเลือดกะปริดกะปรอย</li><li><b>COC หรือ estrogen 10–20 วัน:</b> กระตุ้นเยื่อบุงอกปิดหลอดเลือดที่เปราะ ใช้เมื่อเลือดมากหรือนาน และ<b>ไม่มีข้อห้าม</b>เช่น VTE, migraine with aura, สูบบุหรี่อายุ ≥ 35 ปี ผลมักอยู่เฉพาะช่วงที่ให้ยา</li><li><b>เมื่อใดต้องสืบค้นต่อ:</b> RTCOG 65-025 ให้ประเมินซ้ำเมื่อ AUB ขณะใช้ฮอร์โมนนาน 3–6 เดือน ด้วย TVS ± SIS หรือเยื่อบุ</li></ul><p><b>ที่ไฟล์เขียน:</b> R/o other causes ex. Pregnancy, Inf then Reassure (ไม่ได้บอกยา)</p>",
+      "points": [
+       "ตัด pregnancy (UPT)",
+       "ตัด infection / รอยโรคของ cervix และมดลูก",
+       "Reassure ว่าเป็นผลของยา",
+       {
+        "label": "ยาเมื่อรบกวนชีวิต",
+        "any": [
+         "NSAIDs ระยะสั้น 5–7 วัน",
+         "COC ขนาดต่ำ / estrogen 10–20 วัน"
+        ],
+        "need": 1
+       }
+      ],
+      "kw": [
+       [
+        "pregnan|\\bUPT\\b|hCG",
+        "ตั้งครรภ์|ท้อง"
+       ],
+       [
+        "infect|\\bSTI\\b|cervicitis|polyp|speculum|\\bPV\\b",
+        "ติดเชื้อ|อักเสบ|ตรวจภายใน"
+       ],
+       [
+        "reassur|counsel",
+        "ให้ความมั่นใจ|อธิบาย|ไม่อันตราย"
+       ],
+       [
+        [
+         "NSAID|mefenamic|ibuprofen|ponstan"
+        ],
+        [
+         "\\bCOCs?\\b|\\bOCPs?\\b|estrogen|estradiol",
+         "เอสโตรเจน"
+        ]
+       ]
+      ]
+     },
+     {
+      "gray": "1.3 ผลข้างเคียงของ DMPA",
+      "q": "1.3 List the side effects of DMPA.",
+      "tags": [
+       "repro"
+      ],
+      "marks": 4,
+      "flag": "⚠ ไฟล์ไม่ระบุคะแนน — ค่าประมาณ",
+      "ctx": "ถามความรู้: ผลข้างเคียงของ DMPA",
+      "qx": "บอกผลข้างเคียงหลักด้านระดู กระดูก น้ำหนัก และการกลับมาตั้งครรภ์",
+      "rubric": "<b>ได้</b>: unscheduled bleeding, amenorrhea, delayed return of fertility และอีกอย่างน้อย 1 อย่าง เช่น BMD ลด น้ำหนักเพิ่ม · <b>บางส่วน</b>: 2–3 อย่าง · <b>ไม่ได้</b>: ไม่เกิน 1 อย่าง หรือบอกว่าทำให้เป็นหมันถาวร",
+      "key": "Unscheduled bleeding, Amenorrhea, delayed return fertility · สไลด์ DMPA Side Effects: unscheduled bleeding; amenorrhea (50% of users by 1 year, 80% of users by 3 years); headache, breast tenderness, weight change, dizziness, abdominal bloating and discomfort, mood changes (เฉลยรุ่นพี่ในไฟล์ Key 408)",
+      "kimg": [
+       "gmr133_408_51",
+       "gms133_408_18"
+      ],
+      "ans": "1. <b>Unscheduled bleeding/spotting</b> โดยเฉพาะปีแรก<br>2. <b>Amenorrhea</b> ราว 50% ที่ 1 ปี<br>3. <b>Delayed return of fertility</b><br>4. <b>Bone mineral density ลดลง</b> (กลับคืนได้หลังหยุดยา)<br>5. <b>น้ำหนักเพิ่ม</b><br>6. อื่น ๆ: headache, dizziness, breast tenderness, abdominal bloating, mood changes",
+      "exp": "<ul><li><b>Unscheduled bleeding:</b> เยื่อบุฝ่อ หลอดเลือดเปราะ เป็นเหตุผลอันดับต้นที่เลิกยา</li><li><b>Amenorrhea:</b> เยื่อบุบางจนไม่มีอะไรลอก สไลด์ระบุ <b>50% ที่ 1 ปี และ 80% ที่ 3 ปี</b> ไม่อันตรายและไม่ใช่เลือดคั่ง</li><li><b>Delayed return of fertility:</b> ยาค้างในกล้ามเนื้อ การตกไข่กลับมาส่วนใหญ่ในช่วง <b>15–49 สัปดาห์</b> หลังเข็มสุดท้าย (US SPR 2024) จึงไม่เหมาะกับคนที่อยากมีบุตรเร็ว แต่<b>ไม่ทำให้เป็นหมัน</b></li><li><b>BMD ลดลง:</b> E2 ต่ำทำให้สลายกระดูกมากขึ้น FDA มีคำเตือนเรื่องใช้นานเกิน 2 ปี แต่มวลกระดูกฟื้นได้หลังหยุด และไม่ต้องตรวจ DXA เป็นประจำ</li><li><b>น้ำหนักเพิ่ม:</b> พบชัดกว่าวิธีฮอร์โมนอื่น โดยเฉพาะวัยรุ่นที่อ้วนอยู่เดิม</li><li><b>อาการทั่วไป:</b> headache, dizziness, breast tenderness, bloating, mood changes มักไม่รุนแรง</li></ul><p><b>ควรเลี่ยงในใคร:</b> มะเร็งเต้านมปัจจุบัน (category 4) และเลือดออกผิดปกติที่ยังไม่รู้สาเหตุก่อนเริ่มยา</p><p><b>ที่ไฟล์เขียน:</b> Unscheduled bleeding, Amenorrhea, delayed return fertility พร้อมสไลด์ที่เพิ่ม headache, breast tenderness, weight change, dizziness, abdominal bloating, mood changes</p>",
+      "points": [
+       "Unscheduled bleeding / spotting",
+       "Amenorrhea",
+       "Delayed return of fertility",
+       {
+        "label": "อื่น ๆ อย่างน้อย 1",
+        "any": [
+         "Bone mineral density ลดลง",
+         "Weight change",
+         "Headache / dizziness",
+         "Breast tenderness",
+         "Mood changes",
+         "Abdominal bloating"
+        ],
+        "need": 1
+       }
+      ],
+      "kw": [
+       [
+        "unscheduled|spotting|irregular\\s*bleed|break\\s*through",
+        "กะปริดกะปรอย|กระปริดกระปรอย|เลือดออก"
+       ],
+       [
+        "amenorr",
+        "ขาดระดู|ไม่มีประจำเดือน|ประจำเดือนไม่มา"
+       ],
+       [
+        "fertil",
+        "(มีบุตร|ตั้งครรภ์|ท้อง).{0,12}ช้า|กลับมา.{0,12}ช้า"
+       ],
+       [
+        [
+         "\\bBMD\\b|bone|osteop",
+         "กระดูก"
+        ],
+        [
+         "weight",
+         "น้ำหนัก"
+        ],
+        [
+         "headache|dizz",
+         "ปวดหัว|เวียน"
+        ],
+        [
+         "breast|mastalgia",
+         "เต้านม"
+        ],
+        [
+         "mood|depress",
+         "อารมณ์|ซึมเศร้า"
+        ],
+        [
+         "bloat|abdominal",
+         "ท้องอืด"
+        ]
+       ]
+      ]
+     }
+    ]
+   }
+  ],
+  "interp": "ถาม 3 มุมของ <b>เลือดออกขณะใช้ DMPA</b> คือกลไก การแก้ไข และผลข้างเคียง — แกนเดียวกันคือ progestin ทำให้เยื่อบุฝ่อ แล้วอย่าลืมตัดสาเหตุอื่นก่อนบอกว่าไม่เป็นไร",
+  "trap": "ตอบว่า <b>เยื่อบุหนาจากฮอร์โมน</b> ซึ่งกลับทางกับความจริง DMPA ทำให้เยื่อบุบาง อีกจุดคือบอก reassure ทันทีโดยไม่ตรวจ <b>UPT และปากมดลูก</b> ทั้งที่เลือดเพิ่งเริ่มหลังไม่มีปัญหามา 7–8 เดือน ต้องถามวันฉีดครั้งล่าสุด ส่วนผลข้างเคียงมักลืม <b>BMD ลดลง</b> และ delayed return of fertility",
+  "summary": [
+   "<b>กลไก</b>: progestin ต่อเนื่อง → atrophic endometrium → หลอดเลือดเปราะ → unscheduled bleeding",
+   "<b>ก่อน reassure</b>: UPT, วันฉีดครั้งล่าสุด, speculum/PV หา cervicitis จาก STI, polyp หรือ myoma",
+   "<b>ยา</b> (US SPR 2024): NSAIDs 5–7 วัน · เลือดมาก/นาน ใช้ COC ขนาดต่ำหรือ estrogen 10–20 วันเมื่อไม่มีข้อห้าม",
+   "<b>ฉีดทุก 13 สัปดาห์</b> ช้าได้ไม่เกิน 2 สัปดาห์ (≤ 15 สัปดาห์) เกินนั้นตัดตั้งครรภ์และใช้ถุงยาง 7 วัน",
+   "<b>Amenorrhea</b> ราว 50% ที่ 1 ปี ไม่ต้องรักษา แต่ถ้าขาดระดูกะทันหันให้ตรวจ UPT",
+   "<b>BMD ลดลง</b>แต่กลับคืนได้ · ไข่ตกกลับมาช้า 15–49 สัปดาห์หลังเข็มสุดท้าย",
+   "เลือดออกนาน <b>3–6 เดือน</b> ขณะใช้ฮอร์โมน → ประเมินด้วย TVS ± SIS หรือเก็บเยื่อบุ (RTCOG 65-025)"
+  ],
+  "opinion": "เห็นด้วยกับคีย์เรื่องกลไกและหลักตัดสาเหตุก่อน reassure <b>ความมั่นใจสูง</b> · คีย์ยังไม่ครบ คือ<b>ไม่ได้บอกยา</b> และไม่มี BMD ลดลงในผลข้างเคียง ตอนสอบเขียนตามคีย์แล้วเติม <b>NSAIDs 5–7 วัน</b> กับ BMD หลักฐานเรื่องยายังจำกัด US SPR 2024 จึงให้เป็นทางเลือกเมื่อผู้ใช้ต้องการ ไม่ใช่ทุกราย",
+  "mnemonic": "<b>“ฝ่อ–เปราะ–ซึม”</b> = กลไก · <b>“B-A-B-Y”</b> = Bleeding, Amenorrhea, Bone loss, Yet-to-conceive (ท้องช้า)",
+  "variants": [
+   "เลือดซึมร่วมกับฉีดเข็มล่าสุดเมื่อ 17 สัปดาห์ก่อน → <b>UPT ก่อน แล้วฉีดได้เมื่อมั่นใจว่าไม่ท้อง + ถุงยาง 7 วัน</b>",
+   "ใช้ DMPA 14 เดือน ไม่มีระดูเลย UPT ลบ → <b>reassure ไม่ต้องรักษา ฉีดต่อได้</b>",
+   "เลือดออกมาก 10 วัน เคยเป็น DVT → <b>ใช้ NSAIDs เลี่ยง COC/estrogen</b>",
+   "วางแผนมีบุตรใน 6 เดือน ขอ DMPA → <b>แนะนำวิธีอื่น เช่น POP หรือถุงยาง</b> เพราะไข่ตกกลับมาช้า"
+  ],
+  "guide": "US Selected Practice Recommendations for Contraceptive Use (CDC, 2024); RTCOG GY 65-025: Approach to AUB (2565); WHO Medical Eligibility Criteria for Contraceptive Use, 6th ed. (2025); Berek & Novak's Gynecology 17th ed. (2025) — Contraception",
+  "notes": "โจทย์ (Ro408 หน้า 51): “1. ผู้หญิงอายุ 30 กว่าๆ ใช้ DMPA มา 7-8 เดือนแล้วไม่มีปัญหามาตลอด โผล่มาวันนี้มีเลือดซึมออกจากทางอวัยวะเพศ 1.1 หลักการว่าเกิดขึ้นได้ไง 1.2 วิธีแก้ 1.3 ผลข้างเคียงของ DMPA” · เฉลยรุ่นพี่ (Key 408 หน้า 17–18) ตัวพิมพ์แดง: 1.1 -P → Atrophic endometrium → vessel fragile → unscheduled bleeding · 1.2 -R/o other causes ex. Pregnancy, Inf then Reassure · 1.3 -Unscheduled bleeding, Amenorrhea, delayed return fertility · สไลด์ศิริราชที่แปะ “DMPA Side Effects”: unscheduled bleeding · Amenorrhea 50% of users by 1 year, 80% of users by 3 years · Headache, breast tenderness, Weight change, Dizziness, Abdominal bloating and discomfort, Mood changes (อ้าง Berek & Novak's Gynecology 17 Edition และ Family Planning: A Global Handbook for Providers 2022) · ลายมือ: ขีดเส้นใต้และไฮไลต์หัวข้อหลักบนสไลด์ ไม่มีข้อความเพิ่ม · ที่ปรับในเว็บ: เติมยา NSAIDs/COC/estrogen, เกณฑ์ฉีดช้า และ BMD ลดลง; คะแนนเป็นค่าประมาณ"
+ },
+ {
+  "set": "SI133",
+  "ro": "Ro408",
+  "file": "GYN133R",
+  "sec": "Long answer (SEQ)",
+  "sa": true,
+  "page": 51,
+  "orig": "SEQ 2",
+  "tags": [
+   "gyn"
+  ],
+  "stem": "A pregnant woman whose last menstrual period was 6–8 weeks ago has vaginal bleeding. A mass is found at the right adnexa. Give the provisional diagnosis and 2 differential diagnoses, and name 2 investigations.",
+  "gray": "2. ผญท้องเมนส์มาล่าสุด 6-8 weeks ก่อน มีเลือดออกทางช่องคลอด พบก้อนที่ right adnexa จงบอก Provisional dx และ ddx 2 โรค, บอก Ix มา 2 วิธี",
+  "parts": [
+   {
+    "subs": [
+     {
+      "gray": "จงบอก Provisional dx และ ddx 2 โรค, บอก Ix มา 2 วิธี",
+      "q": "Give the provisional diagnosis, 2 differential diagnoses, and 2 investigations.",
+      "tags": [
+       "gyn"
+      ],
+      "marks": 5,
+      "flag": "⚠ ไฟล์ไม่ระบุคะแนน — 5 เป็นค่าประมาณ (provisional 1, DDx 2, Ix 2)",
+      "ctx": "หญิงตั้งครรภ์ GA 6–8 สัปดาห์จาก LMP เลือดออกทางช่องคลอด มีก้อน right adnexa",
+      "qx": "provisional 1 โรค · DDx 2 โรค · investigation 2 อย่าง",
+      "rubric": "<b>ได้</b>: ectopic pregnancy + DDx 2 โรคที่เข้าได้ + TVS และ serum β-hCG · <b>บางส่วน</b>: provisional ถูกแต่ DDx หรือ Ix ขาด · <b>ไม่ได้</b>: ไม่นึกถึง ectopic pregnancy",
+      "key": "Provisional: Ectopic pregnancy · DDx: Spontaneous abortion, Rupture corpus luteal cyst · Ix: TVS, B-HCG · สไลด์ flow chart: hCG &lt; 3510 mIU/mL → hCG 48 hours later → normal rising → hCG &gt; 3510 mIU/mL → transvaginal ultrasound พบ normal pregnancy; slow rising/decline → abnormal pregnancy → abortion หรือ ectopic pregnancy → refer OB-GYN (เฉลยรุ่นพี่ในไฟล์ Key 408)",
+      "kimg": [
+       "gmr133_408_51",
+       "gms133_408_18"
+      ],
+      "ans": "<b>Provisional diagnosis:</b> right tubal <b>ectopic pregnancy</b><br><b>DDx:</b><br>1. <b>Spontaneous abortion</b> (threatened/incomplete) ร่วมกับ corpus luteum cyst ข้างขวา<br>2. <b>Ruptured/hemorrhagic right corpus luteum cyst</b> ในครรภ์ในมดลูก<br><b>Investigation:</b><br>1. <b>Transvaginal ultrasound (TVS)</b><br>2. <b>Quantitative serum β-hCG</b> ซ้ำใน 48 ชั่วโมงเมื่อยังระบุตำแหน่งไม่ได้",
+      "exp": "<ul><li><b>Ectopic pregnancy:</b> ขาดระดู 6–8 สัปดาห์ + เลือดออก + ก้อน adnexa ครบภาพ ส่วนใหญ่อยู่ที่ ampulla เป็นสาเหตุการตายที่ต้องตัดออกก่อน</li><li><b>Spontaneous abortion:</b> เลือดออกในไตรมาสแรกที่พบบ่อยที่สุด ก้อนที่คลำได้อาจเป็น corpus luteum ปกติ แยกด้วยการเห็น<b>ถุงในมดลูก</b></li><li><b>Ruptured corpus luteum cyst:</b> ปวดเฉียบพลันและมีน้ำในช่องท้องคล้าย ectopic มาก แต่ก้อนอยู่<b>ในรังไข่</b>และขยับไปกับรังไข่</li><li><b>TVS:</b> หา gestational sac + yolk sac ในมดลูก ถ้ามดลูกว่างร่วมกับ adnexal mass แยกจากรังไข่ โอกาส ectopic สูง</li><li><b>β-hCG:</b> ใช้แปลผลคู่กับ TVS ACOG PB 193 ให้ discriminatory level สูงถึง <b>3,500 mIU/mL</b> · ครรภ์ปกติขึ้นอย่างน้อยใน 48 ชั่วโมง <b>49%</b> (&lt; 1,500), 40% (1,500–3,000), 33% (&gt; 3,000)</li></ul><p><b>ระวัง:</b> มีอาการและก้อนแล้วให้ <b>TVS ทันที</b> ไม่รอ hCG ถึง 3,510 เพราะ ectopic แตกได้ทุกระดับ hCG · ประเมิน vital signs, CBC และหมู่เลือด/Rh เสมอ</p><p><b>ที่ไฟล์เขียน:</b> Provisional: Ectopic pregnancy · Ddx: Spontaneous Abortion, Rupture corpus luteal cyst · Ix: TVS, B-HCG พร้อมสไลด์ flow chart ที่ใช้จุดตัด 3,510 mIU/mL</p>",
+      "points": [
+       "Provisional: ectopic pregnancy",
+       {
+        "label": "DDx 2 โรค",
+        "any": [
+         "Spontaneous abortion (threatened / incomplete)",
+         "Ruptured / hemorrhagic corpus luteum cyst",
+         "Ovarian torsion / ovarian tumor ในครรภ์",
+         "Molar pregnancy + theca lutein cyst"
+        ],
+        "need": 2
+       },
+       "Transvaginal ultrasound",
+       "Serum β-hCG (quantitative / serial)"
+      ],
+      "kw": [
+       [
+        "ectopic",
+        "ท้องนอกมดลูก|ครรภ์นอกมดลูก"
+       ],
+       [
+        [
+         "abortion|miscarriage",
+         "แท้ง"
+        ],
+        [
+         "corpus\\s*lute"
+        ],
+        [
+         "torsion|dermoid|ovarian\\s*(tumou?r|cyst)",
+         "บิดขั้ว|ซีสต์รังไข่"
+        ],
+        [
+         "molar|\\bmole\\b|theca",
+         "ครรภ์ไข่ปลาอุก"
+        ]
+       ],
+       [
+        "\\bTVS\\b|\\bTVUS\\b|transvaginal|ultraso|\\bU/?S\\b",
+        "อัลตราซาวด์"
+       ],
+       [
+        "hCG"
+       ]
+      ]
+     }
+    ]
+   }
+  ],
+  "interp": "ถาม <b>เลือดออกในไตรมาสแรกร่วมกับ adnexal mass</b> — ต้องเขียนครบ 5 รายการ คือ provisional 1 โรค DDx 2 โรค และ investigation 2 อย่าง โดย ectopic pregnancy ต้องมาก่อนเสมอ",
+  "trap": "เขียน Ix เป็นแค่ <b>UPT</b> ทั้งที่รู้แล้วว่าตั้งครรภ์ ต้องเป็น <b>quantitative serum β-hCG</b> คู่กับ TVS และอย่ายึดจุดตัดในสไลด์จนเลื่อน ultrasound ออกไป ผู้หญิงที่มีอาการและคลำก้อนได้ต้อง <b>TVS ทันที</b>ไม่ว่า hCG เท่าไร ส่วน DDx มักเผลอตอบ PID หรือ torsion ก่อน ซึ่งอธิบายเลือดออกได้น้อยกว่า",
+  "summary": [
+   "ตั้งครรภ์ 6–8 สัปดาห์ + เลือดออก + adnexal mass = <b>ectopic pregnancy จนกว่าจะพิสูจน์เป็นอื่น</b>",
+   "DDx: <b>spontaneous abortion</b> และ <b>ruptured corpus luteum cyst</b> แยกด้วยการหาถุงในมดลูกและตำแหน่งก้อน",
+   "Ix คู่กัน: <b>TVS + quantitative β-hCG</b> · เสริม CBC, หมู่เลือด/Rh",
+   "<b>Discriminatory level</b> ราว 3,500 mIU/mL (ACOG PB 193) สไลด์ใช้ 3,510 เกินนี้ต้องเห็นถุงในมดลูก",
+   "hCG ใน 48 ชั่วโมงขึ้นน้อยกว่า <b>49%</b> เมื่อค่าเริ่มต้น &lt; 1,500 = สงสัยครรภ์ผิดปกติ",
+   "Stable และเข้าเกณฑ์ → <b>methotrexate</b> · ข้อห้ามสัมพัทธ์: hCG &gt; 5,000, มี fetal cardiac activity, ก้อน &gt; 4 cm",
+   "<b>Vital signs ไม่คงที่หรือสงสัยแตก</b> → resuscitate และผ่าตัดทันที ไม่รอผล hCG หรือ TVS ซ้ำ"
+  ],
+  "opinion": "เห็นด้วยกับคีย์ทุกส่วน <b>ความมั่นใจสูง</b> · จุดที่ต้องอ่านให้ถูกคือ flow chart ในสไลด์ใช้กับ <b>pregnancy of unknown location</b> ที่อาการคงที่ ไม่ใช่เหตุให้รอ hCG ถึง 3,510 ก่อนทำ TVS เมื่อมีก้อนและเลือดออกแล้ว ค่า 3,510 สอดคล้องกับ ACOG PB 193 ที่ใช้ได้ถึง 3,500 ส่วนจุดตัดเก่า 1,500–2,000 เสี่ยงวินิจฉัยเกิน",
+  "mnemonic": "<b>“ท้อง + เลือด + ก้อน = Ectopic”</b> ตรวจคู่ <b>“ส่อง + เจาะ”</b> (TVS + β-hCG)",
+  "variants": [
+   "BP 80/50 ท้องแข็ง UPT บวก free fluid มาก → <b>ruptured ectopic ให้สารน้ำ/เลือดและผ่าตัดทันที</b>",
+   "hCG 900 → 1,000 ใน 48 ชั่วโมง มดลูกว่าง → <b>ขึ้นแค่ 11% = ครรภ์ผิดปกติ ประเมิน ectopic ต่อ</b>",
+   "Stable ก้อน 2.5 cm ไม่มีหัวใจเต้น hCG 1,800 → <b>methotrexate ได้เมื่อไม่มีข้อห้ามและมาติดตามได้</b>",
+   "TVS พบถุงพร้อม yolk sac ในมดลูก ก้อนในรังไข่ → <b>threatened abortion + corpus luteum cyst</b>"
+  ],
+  "guide": "ACOG Practice Bulletin No. 193: Tubal Ectopic Pregnancy (2018); Berek & Novak's Gynecology 17th ed. (2025) — Early pregnancy loss and ectopic pregnancy; Williams Gynecology 4th ed. (2020) — Ectopic pregnancy",
+  "notes": "โจทย์ (Ro408 หน้า 51): “2. ผญท้องเมนส์มาล่าสุด 6-8 weeks ก่อน มีเลือดออกทางช่องคลอด พบก้อนที่ right adnexa จงบอก Provisional dx และ ddx 2 โรค, บอก Ix มา 2 วิธี” · เฉลยรุ่นพี่ (Key 408 หน้า 18) ตัวพิมพ์แดง: -Provisional: Ectopic pregnancy · Ddx: Spontaneous Abortion, Rupture corpus luteal cyst · Ix: TVS, B-HCG · สไลด์ที่แปะ “สรุป Flow chart”: hCG &lt; 3510 mIU/mL → hCG 48 hours later → Normal rising → hCG &gt; 3510 mIU/mL → Transvaginal ultrasound พบ Normal pregnancy | Slow rising/decline → Anormal pregnancy (สะกดตามสไลด์) → Abortion หรือ Ectopic pregnancy → Refer OB-GYN · ลายมือ: โน้ตเล็กสีน้ำเงิน ข้างลูกศร Abortion อ่านได้ราว “conceptus ใน uterine cav.” ข้างลูกศร Ectopic “adnexal mass” และเติม b ให้ Anormal เป็น Abnormal · ที่ปรับในเว็บ: ระบุข้างขวา, ใช้คำว่า quantitative β-hCG, เติมเกณฑ์ hCG rise ของ ACOG; คะแนนเป็นค่าประมาณ"
+ },
+ {
+  "set": "SI133",
+  "ro": "Ro408",
+  "file": "GYN133R",
+  "sec": "Long answer (SEQ)",
+  "sa": true,
+  "page": 51,
+  "orig": "SEQ 3",
+  "tags": [
+   "onco"
+  ],
+  "stem": "Give the guideline-based management for each of the following women with these cervical cancer screening results.",
+  "gray": "3. จงให้แนวทางการดูแลตาม guideline ของบุคคลเหล่านี้\n3.1 &gt;25, AUS\n3.2 &gt;25, AUS, non-16,18 HPV (HPV51)\n3.3 &gt;25, NILM, non-16,18 HPV (HPV51)\n3.4 &lt;25, AUS",
+  "parts": [
+   {
+    "subs": [
+     {
+      "gray": "3.1 &gt;25, AUS",
+      "q": "3.1 Age &gt; 25 years, cytology AUS (atypical squamous cells of undetermined significance; HPV status not given)",
+      "tags": [
+       "onco"
+      ],
+      "marks": 3,
+      "flag": "⚠ ไฟล์ไม่ระบุคะแนน — ค่าประมาณ",
+      "ctx": "อายุ &gt; 25 ปี cytology ASC-US ยังไม่มีผล HPV",
+      "qx": "บอกการตรวจถัดไป และทำอย่างไรต่อเมื่อผล HPV บวกหรือลบ",
+      "rubric": "<b>ได้</b>: reflex high-risk HPV แล้วแยก บวก → colposcopy, ลบ → co-test 3 ปี · <b>บางส่วน</b>: บอก HPV test โดยไม่บอกขั้นต่อไป หรือเลือกแนวทางอื่นที่ใช้ได้เพียงอย่างเดียว · <b>ไม่ได้</b>: LEEP/รักษาทันที หรือกลับไปคัดกรองปกติ",
+      "key": "3.1 ตาม guideline ด้านล่างเลยน่าจะดีสุด — หน้าที่แปะ (แนวทางการป้องกันและรักษามะเร็งปากมดลูก) อายุ ≥ 25 ปีมี 3 แนวทาง: 1) reflex high-risk HPV testing: ไม่พบเชื้อ → HPV ร่วมกับเซลล์วิทยาซ้ำที่ 3 ปี, พบเชื้อ → colposcopy ถ้าไม่พบ CIN ให้ HPV ร่วมกับเซลล์วิทยาซ้ำที่ 1 ปี 2) colposcopy: ไม่เห็นรอยโรค/inadequate/TZ type 3 ทำ ECS ด้วย ECC หรือ ECB, colposcopy ปกติ นัดเซลล์วิทยาซ้ำที่ 1 ปี 3) เซลล์วิทยาทุก 6 เดือน 2 ครั้ง: ปกติทั้ง 2 ครั้งกลับไปคัดกรองตามปกติ, ≥ ASC-US → colposcopy (เฉลยรุ่นพี่ในไฟล์ Key 408)",
+      "kimg": [
+       "gmr133_408_51",
+       "gmr133_408_52",
+       "gms133_408_18",
+       "gms133_408_19",
+       "gms133_408_20"
+      ],
+      "ans": "<b>Reflex high-risk HPV testing</b> (แนวทางหลัก)<br>• <b>HPV บวก</b> → <b>colposcopy</b> ถ้าไม่พบ CIN → co-test ซ้ำที่ 1 ปี<br>• <b>HPV ลบ</b> → <b>co-testing ที่ 3 ปี</b><br>ทางเลือกเมื่อตรวจ HPV ไม่ได้: cytology ซ้ำทุก 6 เดือน 2 ครั้ง (ผล ≥ ASC-US → colposcopy) หรือ colposcopy เลยในรายที่กังวล เสี่ยงสูง หรือมาติดตามไม่ได้",
+      "exp": "<ul><li><b>ทำไมใช้ HPV แยก:</b> ASC-US เป็นเซลล์ผิดปกติที่ก้ำกึ่ง หลายรายเกิดจากการอักเสบหรือฝ่อ เอกสารที่รุ่นพี่แปะให้โอกาสพบ <b>HSIL/AIS 5.3–16.6%</b> และมะเร็งลุกลาม 0–2.8% ผล HPV จึงแยกคนเสี่ยงจริงออกจากคนเสี่ยงต่ำ</li><li><b>HPV บวก → colposcopy:</b> ความเสี่ยง CIN 3+ สูงพอที่จะดูและ biopsy ถ้าไม่พบ CIN ยังมีเชื้ออยู่จึงนัด co-test 1 ปี</li><li><b>HPV ลบ → 3 ปี:</b> ความเสี่ยงต่ำแต่ไม่เท่าคนที่ผลปกติทั้งคู่ จึงสั้นกว่ารอบปกติ 5 ปี</li><li><b>Cytology ทุก 6 เดือน 2 ครั้ง:</b> ใช้เมื่อไม่มี HPV test ปกติทั้ง 2 ครั้งกลับไปคัดกรองตามเดิม</li><li><b>Colposcopy ทันที:</b> เหมาะกับที่ที่พร้อม หรือเสี่ยงขาดการติดตาม ถ้าไม่เห็นรอยโรคหรือ TZ type 3 ให้ทำ <b>ECC/ECB</b></li></ul><p><b>เทียบแหล่ง:</b> RTCOG GY 68-038 (2568) ตรงกันว่า HPV บวก → colposcopy, ลบ → co-test 3 ปี · สไลด์ศิริราชให้ลบ → co-test 3 ปี <b>หรือ cytology ที่ 1 ปี</b> · HIV/ภูมิคุ้มกันต่ำใช้ RTCOG 66-029 ซึ่ง HPV ลบซ้ำที่ 1 ปี</p><p><b>ที่ไฟล์เขียน:</b> “3.1 &amp; 3.4 ตาม guideline ด้านล่างเลยน่าจะดีสุด” แล้วแปะ 3 แนวทางของอายุ ≥ 25 ปี</p>",
+      "points": [
+       "ตรวจ high-risk HPV (reflex)",
+       "HPV บวก → colposcopy",
+       "HPV ลบ → co-test 3 ปี",
+       {
+        "label": "บอกทางเลือกอื่น",
+        "any": [
+         "Cytology ซ้ำทุก 6 เดือน 2 ครั้ง",
+         "Colposcopy ทันทีในรายเสี่ยง/ติดตามไม่ได้"
+        ],
+        "need": 1
+       }
+      ],
+      "kw": [
+       [
+        "HPV"
+       ],
+       [
+        "colposcop",
+        "ส่องกล้องปากมดลูก"
+       ],
+       [
+        "3\\s*(years?|yrs?|y\\b)",
+        "3\\s*ปี"
+       ],
+       [
+        [
+         "6\\s*(months?|mo\\b)",
+         "6\\s*เดือน"
+        ],
+        [
+         "(immediate|direct)[^\\n]{0,20}colposcop",
+         "colposcopy[^\\n]{0,12}(เลย|ทันที)"
+        ]
+       ]
+      ]
+     },
+     {
+      "gray": "3.2 &gt;25, AUS, non-16,18 HPV (HPV51)",
+      "q": "3.2 Age &gt; 25 years, cytology AUS, positive for non-16/18 HPV (HPV51)",
+      "tags": [
+       "onco"
+      ],
+      "marks": 2,
+      "flag": "⚠ ไฟล์ไม่ระบุคะแนน — ค่าประมาณ",
+      "ctx": "อายุ &gt; 25 ปี ASC-US และ HPV51 บวก",
+      "qx": "บอกขั้นถัดไป 1 อย่าง พร้อมเหตุผล",
+      "rubric": "<b>ได้</b>: colposcopy (± biopsy) เพราะ HPV51 เป็น high-risk type · <b>บางส่วน</b>: colposcopy แต่บอกว่า HPV51 เป็น low-risk · <b>ไม่ได้</b>: co-test 1 ปี หรือคัดกรองตามปกติ",
+      "key": "3.2 ตาม slide อาจารย์ — สไลด์ Cotesting (RTCOG): ผล ≥ ASC-US และ positive hr-HPV → colposcopy (เฉลยรุ่นพี่ในไฟล์ Key 408)",
+      "kimg": [
+       "gmr133_408_51",
+       "gmr133_408_52",
+       "gms133_408_18",
+       "gms133_408_21"
+      ],
+      "ans": "<b>Colposcopy</b> (± directed biopsy, ECC เมื่อเห็น transformation zone ไม่ครบ) เพราะ <b>HPV51 เป็น high-risk HPV</b> และ cytology ≥ ASC-US แล้ว ไม่ต้องรอแยก genotype 16/18 · ถ้าไม่พบ CIN → co-test ซ้ำที่ 1 ปี",
+      "exp": "<ul><li><b>HPV51 คือ high-risk:</b> กลุ่ม high-risk ได้แก่ 16, 18, 31, 33, 35, 39, 45, <b>51</b>, 52, 56, 58, 59 การไม่ใช่ 16/18 แปลว่าเสี่ยงน้อยกว่า 16/18 ไม่ได้แปลว่าไม่เสี่ยง</li><li><b>ทำไม colposcopy:</b> มีทั้งเซลล์ผิดปกติและเชื้อก่อมะเร็งพร้อมกัน โอกาสมี CIN 2–3 สูงกว่าผลอย่างใดอย่างหนึ่ง จึงต้องเห็นรอยโรคและ biopsy</li><li><b>Genotype ใช้เมื่อไร:</b> การแยก 16/18 เปลี่ยนการตัดสินใจเฉพาะตอน <b>cytology ปกติ</b> เท่านั้น เมื่อเป็น ASC-US แล้ว hr-HPV ชนิดใดบวกก็ไป colposcopy</li><li><b>หลัง colposcopy:</b> ไม่พบ CIN → co-test 1 ปี · CIN 2–3 ในอายุ ≥ 25 ปี → excision เช่น LEEP</li></ul><p><b>เทียบแหล่ง:</b> RTCOG GY 68-038, เอกสารที่แปะ และสไลด์<b>ตรงกันทั้งหมด</b> ส่วน ASCCP 2019 คิดตามความเสี่ยงและดูประวัติเดิม ถ้าเคยมี HPV ลบก่อนหน้าอาจติดตาม 1 ปีได้</p><p><b>ที่ไฟล์เขียน:</b> “3.2 &amp; 3.3 ตาม slide อาจารย์” สไลด์ Cotesting ระบุ ≥ ASC-US และ positive hr-HPV → Colposcopy</p>",
+      "points": [
+       "Colposcopy",
+       "HPV51 เป็น high-risk HPV"
+      ],
+      "kw": [
+       [
+        "colposcop",
+        "ส่องกล้องปากมดลูก"
+       ],
+       [
+        "high.?risk|\\bhr.?HPV\\b|oncogenic",
+        "ความเสี่ยงสูง|เสี่ยงสูง"
+       ]
+      ]
+     },
+     {
+      "gray": "3.3 &gt;25, NILM, non-16,18 HPV (HPV51)",
+      "q": "3.3 Age &gt; 25 years, cytology NILM, positive for non-16/18 HPV (HPV51)",
+      "tags": [
+       "onco"
+      ],
+      "marks": 2,
+      "flag": "⚠ ไฟล์ไม่ระบุคะแนน — ค่าประมาณ",
+      "ctx": "อายุ &gt; 25 ปี NILM และ HPV51 บวก",
+      "qx": "บอกขั้นถัดไปและเวลา แล้วบอกเงื่อนไขที่ต้องส่ง colposcopy",
+      "rubric": "<b>ได้</b>: co-testing ซ้ำที่ 1 ปี และบอกว่าผลผิดปกติครั้งหน้า → colposcopy · <b>บางส่วน</b>: ซ้ำ 1 ปีแต่ไม่บอกขั้นต่อไป · <b>ไม่ได้</b>: colposcopy ทันทีแบบ HPV 16/18 หรือรอ 5 ปี",
+      "key": "3.3 ตาม slide อาจารย์ — สไลด์ Cotesting (RTCOG): cytology ปกติและ positive hr-HPV → HPV16/18 genotyping → ตรวจไม่พบ HPV 16/18 → co-testing ที่ 1 ปี (หรือไม่มีผล genotype → co-testing ที่ 1 ปี: ปกติทั้งคู่ → คัดกรองตามปกติ; HPV ยังบวก หรือ ≥ ASC-US → colposcopy) (เฉลยรุ่นพี่ในไฟล์ Key 408)",
+      "kimg": [
+       "gmr133_408_51",
+       "gmr133_408_52",
+       "gms133_408_18",
+       "gms133_408_21"
+      ],
+      "ans": "<b>Co-testing ซ้ำที่ 1 ปี</b> (ไม่ต้อง colposcopy ตอนนี้)<br>• cytology ปกติ + HPV ลบ → กลับไปคัดกรองตามกำหนดปกติ<br>• <b>HPV ยังบวก</b> แม้ cytology ปกติ → colposcopy<br>• <b>≥ ASC-US</b> ไม่ว่าผล HPV เป็นอย่างไร → colposcopy",
+      "exp": "<ul><li><b>ทำไมรอ 1 ปีได้:</b> เซลล์ยังปกติ และการติดเชื้อ HPV ส่วนใหญ่ร่างกาย<b>กำจัดได้เองภายใน 1–2 ปี</b> การส่องกล้องทันทีจึงเจอรอยโรคที่หายเองและรักษาเกิน</li><li><b>ทำไมไม่รอ 5 ปี:</b> HPV51 เป็น high-risk ถ้าเชื้อ<b>คงอยู่</b>จะพัฒนาเป็น CIN 2–3 ได้ การตรวจซ้ำที่ 1 ปีคือการหา persistence</li><li><b>ต่างจาก HPV 16/18:</b> สองชนิดนี้เสี่ยง CIN 3+ สูงสุดและ 18 สัมพันธ์กับ adenocarcinoma ที่ cytology พลาดง่าย จึง<b>ไป colposcopy แม้ NILM</b></li><li><b>ผลที่ 1 ปี:</b> ลบทั้งคู่ = เชื้อหายแล้ว · HPV บวกซ้ำ = persistent infection → colposcopy · ≥ ASC-US → colposcopy</li></ul><table><tr><th>ผลร่วมกับ NILM</th><th>ทำต่อ</th></tr><tr><td>HPV ลบ</td><td>คัดกรองปกติ (ทุก 5 ปี)</td></tr><tr><td>HPV อื่นบวก</td><td>co-test 1 ปี</td></tr><tr><td>HPV 16/18 บวก</td><td>colposcopy</td></tr></table><p><b>เทียบแหล่ง:</b> RTCOG GY 68-038 และสไลด์<b>ตรงกัน</b> คือ co-test 1 ปี</p><p><b>ที่ไฟล์เขียน:</b> “ตาม slide อาจารย์” สไลด์: ตรวจไม่พบ HPV 16/18 → Co-testing ที่ 1 ปี</p>",
+      "points": [
+       "Co-testing ซ้ำที่ 1 ปี",
+       "ผลซ้ำผิดปกติ (HPV ยังบวก หรือ ≥ ASC-US) → colposcopy"
+      ],
+      "kw": [
+       [
+        "(1|one)\\s*-?\\s*(year|yr|y\\b)|12\\s*month",
+        "1\\s*ปี|12\\s*เดือน|หนึ่งปี"
+       ],
+       [
+        "colposcop",
+        "ส่องกล้องปากมดลูก"
+       ]
+      ]
+     },
+     {
+      "gray": "3.4 &lt;25, AUS",
+      "q": "3.4 Age &lt; 25 years, cytology AUS",
+      "tags": [
+       "onco"
+      ],
+      "marks": 3,
+      "flag": "⚠ ไฟล์ไม่ระบุคะแนน — ค่าประมาณ",
+      "ctx": "อายุ &lt; 25 ปี cytology ASC-US",
+      "qx": "บอกวิธีติดตาม ระยะเวลา และเกณฑ์ที่ต้องส่ง colposcopy",
+      "rubric": "<b>ได้</b>: repeat cytology ทุก 6 เดือน 2 ครั้ง และบอกเกณฑ์ส่ง colposcopy · <b>บางส่วน</b>: ติดตาม cytology แต่ระยะเวลาไม่ตรงหรือไม่บอกเกณฑ์ · <b>ไม่ได้</b>: colposcopy หรือ LEEP ทันที",
+      "key": "3.4 ตาม guideline ด้านล่างเลยน่าจะดีสุด — หน้าที่แปะ อายุ &lt; 25 ปี: ตรวจติดตามด้วยเซลล์วิทยาทุก 6 เดือน 2 ครั้งหรือตรวจหา high-risk HPV · ปกติทั้ง 2 ครั้ง → เซลล์วิทยาซ้ำอีกครั้งที่ 1 ปี · ที่ 6 เดือน ≥ ASC-H หรือที่ 12 เดือน ≥ ASC-US → colposcopy · ตรวจ HPV ไม่พบเชื้อ → คัดกรองตามปกติ, พบเชื้อ → เซลล์วิทยาทุก 6 เดือน 2 ครั้ง ทั่วไปไม่แนะนำ colposcopy แต่อาจพิจารณาในรายเสี่ยงสูง เช่น HIV คู่นอนหลายคน โรคติดเชื้อทางเพศสัมพันธ์ (เฉลยรุ่นพี่ในไฟล์ Key 408)",
+      "kimg": [
+       "gmr133_408_51",
+       "gmr133_408_52",
+       "gms133_408_18",
+       "gms133_408_19"
+      ],
+      "ans": "<b>Repeat cytology ทุก 6 เดือน 2 ครั้ง</b> (ไม่ส่ง colposcopy ทันที)<br>• ปกติทั้ง 2 ครั้ง → cytology ซ้ำอีกครั้งที่ 1 ปี แล้วกลับไปคัดกรองตามวัย<br>• ที่ 6 เดือน <b>≥ ASC-H</b> หรือที่ 12 เดือน <b>≥ ASC-US</b> → colposcopy<br>• ถ้าตรวจ HPV แล้วบวก ยังติดตาม cytology แบบเดิม พิจารณา colposcopy เฉพาะรายเสี่ยงสูง เช่น HIV",
+      "exp": "<ul><li><b>ทำไมต่างจากอายุ ≥ 25 ปี:</b> วัยนี้ติดเชื้อ HPV <b>ชั่วคราวบ่อยมาก</b> และมะเร็งปากมดลูกพบน้อยมาก CIN ส่วนใหญ่หายเอง HPV test จึงบวกบ่อยแต่ช่วยแยกความเสี่ยงได้น้อย</li><li><b>ทำไมไม่รีบ colposcopy:</b> นำไปสู่ biopsy และ LEEP เกินจำเป็น ซึ่งเพิ่มความเสี่ยง <b>cervical insufficiency และคลอดก่อนกำหนด</b> ในคนที่ยังไม่มีบุตร</li><li><b>เกณฑ์ส่ง colposcopy:</b> ที่ 6 เดือนรอให้ถึง <b>≥ ASC-H</b> เพราะ ASC-US/LSIL ยังหายเองได้ ที่ 12 เดือนลดเหลือ <b>≥ ASC-US</b> เพราะบอกว่าผิดปกติคงอยู่</li><li><b>กลุ่มยกเว้น:</b> HIV คู่นอนหลายคน หรือ STI พิจารณา colposcopy ได้เร็วขึ้น</li></ul><p><b>เทียบแหล่ง:</b> RTCOG GY 68-038 ให้ cytology ซ้ำ 6 เดือน 2 ครั้ง <b>ตรงกับเอกสารที่แปะ</b> และปกติ<b>ยังไม่คัดกรองก่อนอายุ 25 ปี</b> เว้นแต่เสี่ยงสูง · ASCCP 2019 สำหรับอายุ 21–24 ปี ให้ cytology ซ้ำที่ 1 และ 2 ปี ซึ่งห่างกว่า</p><p><b>ที่ไฟล์เขียน:</b> “3.1 &amp; 3.4 ตาม guideline ด้านล่างเลยน่าจะดีสุด” แล้วแปะแนวทางของอายุ &lt; 25 ปี</p>",
+      "points": [
+       "Repeat cytology (ไม่ colposcopy ทันที)",
+       "ทุก 6 เดือน 2 ครั้ง",
+       "ผลผิดปกติคงอยู่/รุนแรงขึ้น → colposcopy"
+      ],
+      "kw": [
+       [
+        "cytolog|pap|\\bLBC\\b|smear",
+        "เซลล์วิทยา|แป๊ป"
+       ],
+       [
+        "6\\s*(-|\\s)?(months?|mo\\b)",
+        "6\\s*เดือน"
+       ],
+       [
+        "ASC-?H|colposcop",
+        "ส่องกล้องปากมดลูก"
+       ]
+      ]
+     }
+    ]
+   }
+  ],
+  "interp": "ถาม<b>การจัดการผลคัดกรองปากมดลูก 4 สถานการณ์</b> ที่ต่างกันแค่อายุ cytology และ HPV — ต้องบอกขั้นถัดไปพร้อมเวลา และใช้อายุ 25 ปีกับชนิด HPV เป็นตัวตัดสิน",
+  "trap": "คนมักคิดว่า <b>HPV51 ไม่ใช่ 16/18 จึงเป็น low-risk</b> ที่จริงเป็น high-risk ดังนั้น ASC-US + HPV51 ไป <b>colposcopy</b> แต่ NILM + HPV51 รอ co-test 1 ปีได้ ต่างกันที่ cytology อีกจุดคือใช้แนวทางผู้ใหญ่กับอายุ &lt; 25 ปี แล้วส่ง colposcopy เร็วเกิน และสลับ <b>3 ปี</b> (ASC-US, HPV ลบ) กับ 1 ปี (NILM, HPV อื่นบวก)",
+  "summary": [
+   "<b>≥ 25 ปี ASC-US</b>: reflex high-risk HPV · บวก → colposcopy · ลบ → co-test ที่ 3 ปี · ไม่มี HPV test → cytology ทุก 6 เดือน 2 ครั้ง",
+   "<b>ASC-US + hr-HPV ชนิดใดก็ตาม</b> (รวม HPV51) → colposcopy ไม่ต้องรอแยก 16/18",
+   "<b>NILM + non-16/18</b> → co-test 1 ปี · ยังบวกหรือ ≥ ASC-US → colposcopy",
+   "<b>NILM + HPV 16/18</b> → colposcopy ทันที เพราะเสี่ยง CIN 3+ สูงสุด",
+   "<b>&lt; 25 ปี ASC-US</b>: cytology ทุก 6 เดือน 2 ครั้ง · 6 เดือน ≥ ASC-H หรือ 12 เดือน ≥ ASC-US → colposcopy",
+   "<b>ASC-H, HSIL, AGC</b> → colposcopy ทุกราย ไม่ต้องดูผล HPV ก่อนและไม่ใช้ cytology ซ้ำ",
+   "RTCOG GY 68-038 (2568): เริ่มคัดกรอง <b>อายุ 25 ปี</b> · primary HPV หรือ co-test ทุก 5 ปี · cytology อย่างเดียวทุก 2 ปี"
+  ],
+  "opinion": "เห็นด้วยกับคีย์ทั้ง 4 สถานการณ์ <b>ความมั่นใจสูง</b> เทียบ RTCOG GY 68-038 แล้วไม่มีจุดที่เปลี่ยนคำตอบหลัก · ต่างเล็กน้อยคือ ASC-US ที่ HPV ลบ สไลด์ยอมให้ <b>cytology ที่ 1 ปี</b>แทน co-test 3 ปี และ ASCCP 2019 ติดตามอายุ 21–24 ปีห่างกว่า ตอนสอบใช้ <b>RTCOG</b> · ต้นฉบับเขียน AUS ซึ่งในบริบทนี้คือ ASC-US",
+  "mnemonic": "<b>“US + HPV = ส่อง · NILM + อื่น = 1 ปี · US ลบ = 3 ปี · เด็กกว่า 25 = 6 เดือน × 2”</b>",
+  "variants": [
+   "อายุ 32 ปี NILM, HPV 18 บวก → <b>colposcopy ทันที</b> แม้ cytology ปกติ",
+   "อายุ 30 ปี ASC-US, HPV ลบ → <b>co-testing ที่ 3 ปี</b> ไม่ต้อง colposcopy",
+   "อายุ 35 ปี ติดเชื้อ HIV ASC-US, HPV ลบ → <b>co-test ซ้ำที่ 1 ปี</b> ตาม RTCOG 66-029 ไม่ใช่ 3 ปีแบบคนทั่วไป",
+   "อายุ 23 ปี cytology เป็น HSIL → <b>colposcopy</b> ไม่ใช้การติดตาม cytology 6 เดือน เพราะเสี่ยง CIN 2–3 สูง"
+  ],
+  "guide": "RTCOG GY 68-038: Gynecologic Cancer Screening (2568); RTCOG GY 66-029: การคัดกรองในสตรีภูมิคุ้มกันต่ำ/HIV (2566); ASCCP Risk-Based Management Consensus Guidelines (2019)",
+  "notes": "โจทย์ (Ro408 หน้า 51–52): “3. จงให้แนวทางการดูแลตาม guideline ของบุคคลเหล่านี้ 3.1 &gt;25, AUS · 3.2 &gt;25, AUS, non-16,18 HPV (HPV51) · 3.3 &gt;25, NILM, non-16,18 HPV (HPV51) · 3.4 &lt;25, AUS” · เฉลยรุ่นพี่ (Key 408 หน้า 18) ตัวพิมพ์แดง: 3.1 & 3.4 ตาม guideline ด้านล่างเลยน่าจะดีสุด · 3.2 & 3.3 ตาม slide อาจารย์ · หน้าที่แปะ (หน้า 19–20; “แนวทางการป้องกันและรักษามะเร็งปากมดลูก” หน้า 23): ASC-US มีโอกาสพบ HSIL และ AIS ร้อยละ 5.3–16.6 มะเร็งระยะลุกลามร้อยละ 0–2.8 การดูแลมี 3 แนวทาง (เซลล์วิทยาทุก 6 เดือน 2 ครั้ง / high-risk HPV / colposcopy) · อายุ &lt;25: เซลล์วิทยาทุก 6 เดือน 2 ครั้งหรือตรวจ HPV; ปกติทั้ง 2 ครั้ง → ซ้ำอีกครั้งที่ 1 ปี; ที่ 6 เดือน ≥ ASC-H หรือ 12 เดือน ≥ ASC-US → colposcopy; HPV ลบ → คัดกรองปกติ, HPV บวก → เซลล์วิทยาทุก 6 เดือน 2 ครั้ง ทั่วไปไม่แนะนำ colposcopy เว้นรายเสี่ยงสูง · อายุ ≥25: (1) reflex HPV: ลบ → HPV ร่วมเซลล์วิทยาที่ 3 ปี, บวก → colposcopy ไม่พบ CIN → ซ้ำที่ 1 ปี (2) colposcopy ± ECS (ECC/ECB); ปกติ → เซลล์วิทยาที่ 1 ปี (3) เซลล์วิทยาทุก 6 เดือน 2 ครั้ง; ปกติ → คัดกรองปกติ, ≥ ASC-US → colposcopy · สไลด์ศิริราช “Cotesting” (หน้า 21, มุมล่างเขียน RTCOG202… ตัดขอบ): ปกติ + HPV ลบ → คัดกรองปกติ; ASC-US + HPV ลบ → co-testing ที่ 3 ปีหรือ cytology ที่ 1 ปี; ปกติ + HPV บวก → co-testing ที่ 1 ปี หรือ HPV16/18 genotyping (พบ → colposcopy, ไม่พบ → co-testing ที่ 1 ปี); ≥ ASC-US + HPV บวก และผล &gt; ASC-US → colposcopy · ลายมือ: “ทุก 5 yr.” เหนือช่องคัดกรองตามกำหนดการปกติ และ “ไม่มีผล” เหนือเส้นไป co-testing ที่ 1 ปี · ที่ปรับในเว็บ: ตีความ AUS เป็น ASC-US, เทียบกับ RTCOG GY 68-038; ไฟล์ไม่ได้ระบุปีของเอกสารที่แปะ; คะแนนเป็นค่าประมาณ"
+ }
+]

@@ -1,0 +1,366 @@
+#!/usr/bin/env python3
+"""สรุป High-yield · Short answer (Formative) Gyne SI → si/data_obgyn/sum_meq_form_{gyn,onco,repro}.js
+รันจาก root ของ repo: python3 parts/sigyne/form/src/hy_form.py
+G("4.7","4.8:1") = key ทุก rotation ของรูปนั้น (หรือเฉพาะข้อย่อย) · กรองตาม tag ของไฟล์ · เรียงกลุ่ม/section ตามจำนวน rotation ให้เอง"""
+import json,glob,re
+KM=json.load(open('parts/sigyne/form/keymap.json'))
+TG={}
+for f in glob.glob('parts/sigyne/form/m_*.json'):
+    for d in json.load(open(f)):
+        for s in d['subs']:TG[d['id'],str(s['sid'])]=s['tags']
+def G(*ids):
+    o=[]
+    for x in ids:
+        i,_,s=x.partition(':')
+        for sid in ([s] if s else KM[i]):o+=[(k,i,sid) for k in KM[i][sid]]
+    return o
+def S(id,title,mem,trend,asked,pattern,kw,pearls):
+    return dict(id='form-'+id,title=title,trend=trend,asked=asked,pattern=pattern,kw=kw,pearls=pearls,members=mem)
+esc=lambda s:re.sub(r'<(?!/?(?:b|ul|li)>)','&lt;',s)
+def fix(x):
+    if isinstance(x,str):return esc(x)
+    if isinstance(x,list):return [fix(i) for i in x]
+    return {k:(v if k in('members','id') else fix(v)) for k,v in x.items()}
+ro=lambda ks:len({k.rsplit('|',1)[0] for k in ks})
+def out(tag,title,intro,groups):
+    gs=[]
+    for t,secs in groups:
+        for s in secs:s['members']=list(dict.fromkeys(k for k,i,sid in s['members'] if tag in TG[i,sid]))
+        secs.sort(key=lambda s:-ro(s['members']))
+        gs.append(dict(title=t,sections=secs))
+    gs.sort(key=lambda g:(-ro([k for s in g['sections'] for k in s['members']]),-ro(g['sections'][0]['members'])))
+    d=fix(dict(tag=tag,style='form',title=title,intro='<ul>'+''.join(f'<li>{x}</li>' for x in intro)+'</ul>',groups=gs))
+    open(f'si/data_obgyn/sum_meq_form_{tag}.js','w').write('SUMM.push('+json.dumps(d,ensure_ascii=False,indent=1)+');\n')
+    for g in gs:print(tag,'|',g['title'],'|',', '.join(f"{s['id'][5:]} {ro(s['members'])}Ro/{len(s['members'])}" for s in g['sections']))
+
+FORMAT="รูปแบบสอบ: ดูรูปแล้วตอบสั้น รอบละ 10 รูป รูปละ 90 วินาที ส่วนใหญ่รูปละ 2 คำถาม คำถามละ 5 คะแนน → ฝึกแบบ <b>เห็นรูปนี้ = เขียนคำนี้</b>"
+
+# ===== เรื่องที่อยู่มากกว่า 1 tag =====
+def tischler():return S('tischler','Tischler biopsy forceps',G('12.5'),
+ "เครื่องมือที่ผูกกับการวินิจฉัยมะเร็งปากมดลูก",
+ ["รูปเครื่องมือด้ามไกปืน ก้านยาว ปลายงับ → ชื่อเครื่องมือ","ใช้ทำอะไร"],
+ ["<b>เห็น</b>: ด้ามไกปืนมีห่วงนิ้ว + ก้านยาวตรงผอม + ปลายเล็กงับตัดเนื้อ","<b>ชื่อ</b>: Tischler biopsy forceps (cervical punch biopsy forceps)","<b>ใช้</b>: cervical punch biopsy = incisional biopsy ของรอยโรคที่ปากมดลูก ส่งพยาธิ มักทำพร้อม colposcopy + acetic acid","เก็บจากจุดผิดปกติที่สุด 2–4 จุด (ASCCP) · เห็นก้อนมะเร็งด้วยตา → ตัดที่ขอบก้อนได้เลย ไม่รอ Pap","ห้ามเลือด: กด, Monsel solution, silver nitrate"],
+ ["Tischler biopsy forceps","cervical punch biopsy","incisional biopsy"],
+ ["เขียน biopsy เฉย ๆ โดยไม่บอกว่าเป็น<b>ปากมดลูก</b> = ได้บางส่วน","Tenaculum / Allis = ด้ามกรรไกร ใช้จับ ไม่ได้ตัด","Punch biopsy บอกความลึกไม่ได้ → สงสัย microinvasion ทำ conization"])
+
+def pmb(tag):
+    a=["รูปแผ่นอนามัยเปื้อนเลือดในหญิงหมดระดู → การตรวจเพิ่มเติมที่เหมาะสมที่สุด 1 อย่าง"]
+    if tag=='gyn':a.append("สาเหตุที่พบบ่อยที่สุด")
+    return S('pmb','Postmenopausal bleeding',G('3.4'),
+ "ถามคู่กันระหว่างการตรวจกับสาเหตุ คำตอบคนละทาง",a,
+ ["<b>เห็น</b>: เลือดซึมเปื้อนแผ่นอนามัย + ประวัติหมดระดู → ปริมาณน้อยแค่ไหนก็ต้องตัด endometrial cancer ออก","<b>ตรวจ</b>: <b>endometrial sampling / biopsy</b> ส่งพยาธิ (fractional curettage รับ แต่บางรอบหักเล็กน้อย)","<b>สาเหตุบ่อยสุด</b>: atrophic endometrium / atrophic vaginitis จากขาด estrogen · มะเร็งเยื่อบุพบราว 10%","เยื่อบุ ≤ 4 mm = เสี่ยงต่ำ ไม่ใช่ศูนย์ · RTCOG GY 65-025: AUB อายุ > 45 ปี ทำ endometrial sampling ทุกราย","ผลปกติแต่ยังเลือดออก → hysteroscopy with directed biopsy"],
+ ["endometrial sampling / biopsy","fractional curettage","atrophic endometrium","atrophic vaginitis"],
+ ["ตอบ endometrial cancer เป็นสาเหตุบ่อยสุด = ผิด มันคือโรคที่ต้องตัดออก","Pap smear คัดกรองปากมดลูก ไม่ใช่เยื่อบุโพรงมดลูก","ACOG เม.ย. 2026 ให้ส่วนใหญ่ทำทั้ง TVS และ sampling ตั้งแต่แรก · ถ้าให้เลือกอย่างเดียวเขียน endometrial sampling (TVS รับแค่บางรอบ)"])
+
+# ===== GYN =====
+contra=("คุมกำเนิด",[
+ S('implant','ยาฝังคุมกำเนิด: 1 หลอด vs 2 หลอด',G('9.3','9.4','402.2'),
+  "นับจำนวนหลอดก่อน แล้วตอบชื่อยาคู่กับจำนวนปี",
+  ["รูปต้นแขนด้านในคลำได้แท่งยา → ชื่อวิธีคุมกำเนิด, ชื่อ progestin, คุมได้กี่ปี","รูปแท่งยา 2 แท่งคู่กับ trocar → ชื่อฮอร์โมน, กี่ปี","รูปเครื่องฝังสำเร็จรูปด้ามขาว ปุ่มเลื่อนสีม่วง → ชื่อยา, กี่ปี"],
+  ["<b>แท่งใต้ผิวหนังด้านในต้นแขน</b> = subdermal contraceptive implant (ยาฝังคุมกำเนิด) ชนิด 1 หลอด เช่น Implanon / Nexplanon","<b>1 หลอด</b> หรือ<b>เครื่องฝังสำเร็จรูปเข็มเดี่ยว</b> = <b>etonogestrel 68 mg</b> → <b>3 ปี</b>","<b>2 หลอด + trocar โลหะ</b> (Jadelle) = <b>levonorgestrel 75 mg × 2</b> → <b>5 ปี</b>","กลไก: ยับยั้งการตกไข่ มูกปากมดลูกข้น เยื่อบุบาง · ไม่มี estrogen ใช้ช่วงให้นมได้","ผลข้างเคียงบ่อยสุด: เลือดออกกะปริบกะปรอย · ฝังแล้วต้องคลำได้เสมอ"],
+  ["contraceptive implant","etonogestrel","3 years","levonorgestrel","5 years"],
+  ["ตอบแค่ progestin = 2 จาก 5","ห้ามสลับคู่ยากับปี: etonogestrel–3, levonorgestrel–5","ถามชื่อยา อย่าเขียนแค่ชื่อการค้า","US FDA ม.ค. 2026 ขยาย etonogestrel เป็น 5 ปี · สอบเขียน 3 ปีนำแล้ววงเล็บ · คีย์ 3–5 ปีของบางรอบรวมชนิด 2 หลอดไว้"]),
+ S('copper-iud','Copper T 380A IUD',G('9.1'),
+  "ต้องบอกเลขรุ่น แล้วตอบอายุ กลไก และข้อดี",
+  ["รูปห่วงรูปตัว T มีลวดทองแดง → ชนิดของห่วง","คุมกำเนิดได้กี่ปี","กลไก 2 อย่าง","ข้อดี 3 อย่าง"],
+  ["<b>เห็น</b>: ลวดทองแดงพันก้าน + ปลอกทองแดงที่แขน 2 ข้าง → <b>Copper T 380A</b>","<b>อายุ</b>: <b>10 ปี</b> (มีข้อมูลรองรับถึง 12 ปี)","<b>กลไก</b>: 1) sterile inflammatory (foreign-body) reaction ในโพรงมดลูก 2) copper ion เป็นพิษต่ออสุจิ (spermicidal) ไม่เกิดการปฏิสนธิ","<b>ข้อดี</b>: ไม่รบกวนน้ำนม (คะแนนย่อยสูงสุด 4) · long-acting 3 · reversible 3 · ไม่มีฮอร์โมน 3","ใช้เป็น emergency contraception ได้ภายใน 5 วัน"],
+  ["Copper T 380A","10 years","sterile inflammatory reaction","spermicidal copper ion","long-acting","reversible","hormone-free","ไม่รบกวนการสร้างน้ำนม"],
+  ["ตอบแค่ copper IUD = 2.5 จาก 5 · ตอบแค่ IUD ไม่ได้เต็ม","ไม่ยับยั้งการตกไข่ และไม่ได้ทำให้แท้ง","ตอบข้อดีเกิน 3 อย่าง ตรวจ 3 อย่างแรก · ป้องกัน STI และลดระดู = ผิด"]),
+ S('female-condom','Female condom',G('9.5'),
+  "ชื่ออุปกรณ์คู่กับข้อดี 2 อย่าง",
+  ["รูปถุงใสมีวงแหวน 2 วง → ชื่ออุปกรณ์","ข้อดี 2 อย่าง"],
+  ["<b>เห็น</b>: ถุงใสกว้าง มีวงแหวนนอกใหญ่ที่ปลายเปิด + วงแหวนในเล็กที่ปลายตัน → <b>female condom</b> (ถุงยางอนามัยสตรี)","<b>ข้อดี</b>: ป้องกัน STI / HIV · ผู้หญิงควบคุมเองได้ ใช้เมื่อฝ่ายชายไม่ยอมใส่ถุงยาง · ไม่มีฮอร์โมน","ใช้ครั้งเดียวทิ้ง ใส่ก่อนได้ถึง 8 ชั่วโมง ไม่ใช้พร้อมถุงยางชาย"],
+  ["female condom","STI / HIV protection","female-controlled","non-hormonal"],
+  ["ตอบ condom เฉย ๆ = ได้บางส่วน","Vaginal ring มีแต่วง ไม่มีถุง · diaphragm เป็นถ้วยขอบวงเดียว","อย่าตอบว่าประสิทธิภาพสูง: ใช้จริงล้มเหลวราว 21% ในปีแรก"]),
+ S('lng-ius','LNG-IUS (ห่วงฮอร์โมน)',G('9.2'),
+  "ฮอร์โมนในห่วง + โรคที่ใช้รักษา",
+  ["รูปห่วงตัว T ก้านเป็นกระเปาะเรียบ → ฮอร์โมนที่เป็นส่วนประกอบ","โรคที่ใช้รักษาได้ 2 โรค"],
+  ["<b>เห็น</b>: ก้านหนาเป็นกระเปาะผิวเรียบ ไม่มีขดลวด แขนไม่มีปลอก → LNG-IUS 52 mg","<b>ฮอร์โมน</b>: <b>levonorgestrel</b> ปล่อยราว 20 µg/วัน","<b>รักษา</b>: heavy menstrual bleeding · adenomyosis · endometriosis · endometrial hyperplasia without atypia","กลไก: เยื่อบุฝ่อบาง + มูกปากมดลูกข้น"],
+  ["levonorgestrel","heavy menstrual bleeding","adenomyosis","endometriosis","endometrial hyperplasia"],
+  ["ตอบแค่ progestin = 4 จาก 5","สีน้ำตาลในรูปหลอกให้ตอบ copper → ดูว่ามีขดลวดหรือไม่","Etonogestrel อยู่ใน implant ไม่ใช่ในห่วง","คีย์ใช้ได้ 5 ปี = ฉลากเดิม ปัจจุบันฉลากสหรัฐ 8 ปี","Myoma ได้ผลแค่เรื่องเลือดระดู เลือกโรคอื่นก่อน"]),
+ S('ec-pill','ยาคุมกำเนิดฉุกเฉิน levonorgestrel',G('9.6'),
+  "ต้องครบทั้งชื่อยา ข้อบ่งใช้ และวิธีกิน",
+  ["รูปกล่องยาและแผง 2 เม็ด → ยาอะไร ใช้เมื่อไร","วิธีรับประทาน"],
+  ["<b>เห็น</b>: แผง 2 เม็ด = <b>levonorgestrel 0.75 mg/เม็ด</b> ยาคุมกำเนิดฉุกเฉิน","<b>ใช้เมื่อ</b>: มีเพศสัมพันธ์โดยไม่ได้ป้องกัน / การคุมกำเนิดล้มเหลว (ถุงยางแตก ลืมกินยา) / ถูกล่วงละเมิด","<b>วิธีกิน</b>: 2 เม็ดพร้อมกันครั้งเดียว (1.5 mg) <b>หรือ</b> 1 เม็ดทันที แล้วอีก 1 เม็ดห่าง 12 ชม.","<b>เวลา</b>: เร็วที่สุดภายใน <b>72 ชม.</b> (ใช้ได้ถึง 5 วัน แต่ผลลดลง)","กลไก: ชะลอ / ยับยั้งการตกไข่ · อาเจียนภายใน 2 ชม. กินซ้ำ"],
+  ["levonorgestrel 0.75 mg","emergency contraception","2 เม็ดครั้งเดียว","ห่าง 12 ชั่วโมง","ภายใน 72 ชั่วโมง"],
+  ["ลืมกรอบเวลา 72 ชม. = ได้บางส่วน","ไม่ใช่ยาทำแท้ง และไม่ใช่ยาคุมที่กินประจำ","ได้ผลดีที่สุดคือ copper IUD ภายใน 5 วัน"]),
+ S('coc','ประโยชน์ของ COC นอกจากคุมกำเนิด',G('9.7'),
+  "ต้องเขียน 4 อย่างที่ไม่ซ้ำกลุ่ม",
+  ["รูปแผงยา 21 เม็ดขาว + 7 เม็ดแดง → non-contraceptive benefits 4 อย่าง"],
+  ["<b>เห็น</b>: 21 เม็ดฮอร์โมน + 7 เม็ดไม่มีฮอร์โมน = combined oral contraceptive","1) รอบระดูสม่ำเสมอ 2) ลดเลือดระดู / ภาวะซีด 3) ลดปวดระดูและปวดจาก endometriosis 4) ลดมะเร็งรังไข่และมะเร็งเยื่อบุโพรงมดลูก","ตัวสำรอง: ลดสิว / ขนดก · PMS / PMDD · functional cyst · ectopic pregnancy · มะเร็งลำไส้ใหญ่ · benign breast disease"],
+  ["cycle control","less menstrual bleeding / anemia","less dysmenorrhea","lower ovarian and endometrial cancer risk","less acne / hirsutism"],
+  ["ลดระดูกับลดซีดนับเป็นเรื่องเดียวกัน","ไม่ลดมะเร็งเต้านม ไม่กัน STI และเพิ่มความเสี่ยง VTE"]),
+])
+infect=("ตกขาวและการติดเชื้อ",[
+ S('candida','Vulvovaginal candidiasis: ตกขาว + wet smear',G('10.1','10.2','402.1'),
+  "ออกทั้งรูปตรวจภายในและรูปกล้องจุลทรรศน์",
+  ["รูปตกขาวเป็นก้อนเกาะผนัง ผู้ป่วยคันครั้งแรก → บรรยายตกขาว, วินิจฉัย, ยา 1 ชนิด","รูป wet smear มียีสต์และเส้นใย → บรรยาย / เห็นอะไร, วินิจฉัย, ยา"],
+  ["<b>ตกขาว</b>: white, thick, <b>curd-like</b> (cottage cheese) เกาะผนังช่องคลอดและปากมดลูก","<b>Wet smear</b>: <b>budding yeast</b> 2.5 + <b>pseudohyphae</b> 2.5 (Candida spp.) ชัดขึ้นเมื่อหยด 10% KOH","<b>วินิจฉัย</b>: <b>vulvovaginal candidiasis</b> · pH < 4.5","<b>ยา</b>: fluconazole 150 mg กินครั้งเดียว <b>หรือ</b> clotrimazole เหน็บ 100 mg 7 วัน / 200 mg 3 วัน / 500 mg ครั้งเดียว · ชื่อยาถูกก็ได้เต็ม","ตั้งครรภ์: ยาเหน็บกลุ่ม azole 7 วัน งด fluconazole ชนิดกิน · ไม่ต้องรักษาคู่นอนเป็น routine"],
+  ["curd-like discharge","budding yeast","pseudohyphae","vulvovaginal candidiasis","fluconazole","clotrimazole"],
+  ["เขียน candidiasis เฉย ๆ = 0.5 · candida infection = 2 จาก 5 → ต้องมี vaginal / vulvovaginal","ให้บรรยายแต่ตอบชื่อโรค = เสียคะแนน ต้องบอกสี เนื้อ และตำแหน่ง","Metronidazole ไม่มีผลต่อเชื้อรา"]),
+ S('trichomonas','Trichomoniasis: เชื้อ + strawberry cervix',G('10.3','10.4'),
+  "เห็นได้ทั้งรูปเชื้อและรูปปากมดลูก การรักษาต้องมีคู่นอน",
+  ["รูป wet smear เซลล์รูปลูกแพร์มีหนวด → ชื่อสิ่งที่พบ, อาการและอาการแสดง, การรักษา 2 อย่าง หรือชื่อยา","รูปปากมดลูกมีจุดแดงกระจาย → บรรยาย, วินิจฉัยเบื้องต้น"],
+  ["<b>เห็นเซลล์รูปลูกแพร์ มีหนวด</b> → <b><u>Trichomonas vaginalis</u></b> (ขีดเส้นใต้)".replace('<u>','').replace('</u>',''),"<b>เห็นจุดเลือดออกเล็ก ๆ ทั่วปากมดลูก</b> → <b>strawberry cervix</b> (colpitis macularis) → <b>trichomoniasis</b>","<b>อาการ</b>: ตกขาวมาก เหลืองเขียว มีฟอง เหม็น · คัน แสบ · ปัสสาวะแสบ · strawberry cervix · pH > 4.5","<b>รักษา 2 อย่าง</b>: 1) metronidazole 500 mg วันละ 2 ครั้ง 7 วัน (หรือ 2 g ครั้งเดียว; tinidazole 2 g) 2) <b>รักษาคู่นอนพร้อมกัน</b> + งดร่วมเพศจนครบ + ตรวจ STI อื่น","Wet mount ไวเพียง 44–68% ผลลบส่ง NAAT"],
+  ["Trichomonas vaginalis","strawberry cervix","trichomoniasis","frothy yellow-green discharge","metronidazole","treat partner"],
+  ["เขียนแค่ Trichomonas = 2.5 จาก 5","ยา 2 ตัวที่แทนกันได้ไม่นับเป็นการรักษา 2 อย่าง ต้องมีคู่นอน","CDC 2021: ผู้หญิงใช้สูตร 7 วัน · คีย์ / ตำราศิริราชยังให้ 2 g ครั้งเดียวนำ รับทั้งคู่ · CDC ไม่บังคับงดแอลกอฮอล์แล้ว","ปื้นแดงรอบ os = ectropion คนละอย่างกับจุดแดงกระจาย"]),
+ S('gonorrhea','Neisseria gonorrhoeae',G('10.7'),
+  "คะแนนแตกตามคำ ต้องเขียนครบทุกคำ",
+  ["รูป Gram stain เชื้อคู่สีแดงใน PMN → บรรยายเชื้อ","ชื่อเต็มของเชื้อ","ยามาตรฐาน"],
+  ["<b>บรรยาย</b>: <b>intracellular</b> (2) <b>gram-negative</b> (2) <b>diplococci</b> (1) ใน PMN","<b>ชื่อ</b>: <b>Neisseria gonorrhoeae</b> ขีดเส้นใต้แยก genus กับ species","<b>ยา</b>: <b>ceftriaxone 500 mg IM ครั้งเดียว</b> (CDC 2021; หนัก ≥ 150 kg ใช้ 1 g) · ยังไม่ตัด Chlamydia เพิ่ม doxycycline 100 mg วันละ 2 ครั้ง 7 วัน · รักษาคู่นอน","ในผู้หญิงยืนยันด้วย NAAT เพราะ Gram stain ลบไม่ตัดโรค"],
+  ["intracellular","gram-negative","diplococci","Neisseria gonorrhoeae","ceftriaxone IM single dose"],
+  ["ลืม intracellular เสีย 2 คะแนน","เขียนแค่ Neisseria หรือ gonorrhoeae = 2 จาก 5","Gonorrhea คือชื่อโรค ไม่ใช่ชื่อเชื้อ","ตำราศิริราช ceftriaxone 250 mg + azithromycin 1 g เป็นสูตรเดิม ยังรับ แต่ควรเขียนแบบ CDC 2021"]),
+ S('bv','Bacterial vaginosis: clue cells',G('10.5','10.6'),
+  "ถามสิ่งที่เห็น ยา หรือเกณฑ์ที่เหลือของ Amsel",
+  ["รูป squamous cell มีแบคทีเรียเกาะเต็ม → เห็นอะไร, วินิจฉัย","ยามาตรฐาน 1 ชนิด","เกณฑ์วินิจฉัยอื่นนอกจากสิ่งที่เห็นในรูป"],
+  ["<b>เห็น</b>: squamous epithelial cell ที่แบคทีเรียเกาะจนขอบไม่ชัด = <b>clue cells</b> → <b>bacterial vaginosis</b>","<b>ยา</b>: <b>metronidazole 500 mg กินวันละ 2 ครั้ง 7 วัน</b> หรือ 0.75% gel 5 วัน หรือ 2% clindamycin cream 7 วัน · ชื่อยาถูกก็เต็ม","<b>Amsel ≥ 3 ใน 4</b>: ตกขาวบาง ขาวเทา เนียนสม่ำเสมอ · pH > 4.5 · whiff test บวก (10% KOH กลิ่นคาวปลา) · clue cells","Nugent score จาก Gram stain ≥ 7 = BV · ศิริราชเพิ่ม WBC/RBC น้อยมาก และ lactobacillus น้อยมาก"],
+  ["clue cells","bacterial vaginosis","metronidazole","thin homogeneous gray-white discharge","pH > 4.5","positive whiff test"],
+  ["ถามว่าเห็นอะไร ให้ตอบ clue cells ไม่ใช่ชื่อโรค","ถามเกณฑ์อื่น อย่าเขียน clue cells ซ้ำ และ pH ต้องมีตัวเลข","คู่นอนครั้งแรกไม่ต้องรักษา · BV เป็นซ้ำ ACOG ต.ค. 2025 ให้พิจารณารักษาคู่นอนชาย","คีย์บางรอบใช้ 400 mg วันละ 3 ครั้ง → เขียน 500 mg วันละ 2 ครั้งตาม CDC"]),
+ S('fitz-hugh','Fitz-Hugh–Curtis syndrome',G('10.8'),
+  "เห็นตับ แต่คำตอบคือโรคในอุ้งเชิงกราน",
+  ["รูปส่องกล้องเห็นพังผืดเส้นบางเหนือตับ → ชื่อ syndrome หรือสิ่งที่เห็น","พบบ่อยในโรคใด"],
+  ["<b>เห็น</b>: <b>violin-string adhesions</b> ระหว่าง liver capsule กับผนังหน้าท้อง (perihepatitis) = <b>Fitz-Hugh–Curtis syndrome</b>","<b>โรค</b>: <b>(chronic) pelvic inflammatory disease</b> จาก Chlamydia trachomatis / N. gonorrhoeae","อาการ: ปวดใต้ชายโครงขวาเจ็บเวลาหายใจ · liver enzyme มักปกติเพราะโรคอยู่ที่ capsule"],
+  ["Fitz-Hugh–Curtis syndrome","violin-string adhesions","perihepatitis","chronic pelvic inflammatory disease"],
+  ["เขียนตัวย่อ <b>PID</b> อย่างเดียวได้ไม่เต็ม → เขียนเต็มแล้ววงเล็บตัวย่อ","ไม่ใช่โรคตับหรือถุงน้ำดี"]),
+ S('syphilis','Secondary syphilis',G('10.9'),
+  "ต้องระบุระยะและจำนวนเข็ม",
+  ["แผลที่อวัยวะเพศ + รูปผื่นฝ่ามือ → วินิจฉัย","ยามาตรฐาน"],
+  ["<b>เห็น</b>: papulosquamous rash สีน้ำตาลแดง (copper penny) ที่ฝ่ามือ + genital ulcer → <b>secondary syphilis</b>","<b>ยา</b>: <b>benzathine penicillin G 2.4 ล้านยูนิต IM ครั้งเดียว</b>","แพ้ penicillin: doxycycline 100 mg วันละ 2 ครั้ง 14 วัน · ตั้งครรภ์ต้อง desensitize","ติดตาม VDRL/RPR ที่ 6 และ 12 เดือน ต้องลด ≥ 4 เท่า · ตรวจ HIV"],
+  ["secondary syphilis","benzathine penicillin G","2.4 million units IM","single dose"],
+  ["ไม่บอกระยะ หรือตอบ primary = ได้บางส่วน","3 เข็มเป็นสูตรของ late latent"]),
+])
+uterus=("ก้อนในมดลูก: polyp, myoma, adenomyosis",[
+ S('sis','Saline infusion sonohysterography (SIS)',G('4.2','4.3','4.4'),
+  "รูปหลายใบแต่ชื่อหัตถการเดียวกัน ต่างกันที่คำถามต่อ",
+  ["รูปอัลตราซาวด์มีน้ำสีดำถ่างโพรงมดลูกล้อมก้อน → ชื่อหัตถการ","DDx 2 โรค / วินิจฉัย / การรักษา"],
+  ["<b>เห็น</b>: แถบดำสนิทถ่างโพรงมดลูก + ก้อนยื่นเข้าน้ำ → <b>saline infusion sonohysterography (SIS)</b>","<b>ก้อนเดี่ยว ถาม DDx 2</b>: <b>endometrial polyp</b> + <b>submucous myoma uteri</b>","<b>หลายก้อนเล็ก สว่าง ผิวเรียบ</b> → <b>endometrial polyps</b>","<b>รักษา</b>: <b>hysteroscopic</b> myomectomy / polypectomy แล้วส่งพยาธิ","Polyp = สว่างเท่าเยื่อบุ หลอดเลือดเลี้ยงเส้นเดียว · myoma = เข้มกว่า ฐานกว้าง มีเงาดำ · ทำหลังระดูหมดก่อนไข่ตก ห้ามเมื่อตั้งครรภ์หรือ PID"],
+  ["saline infusion sonohysterography","endometrial polyp","submucous myoma","hysteroscopic myomectomy / polypectomy"],
+  ["ตอบแค่ TVS ไม่บอกใส่น้ำเกลือ = ได้บางส่วน","เขียน polyp / myoma เฉย ๆ ไม่บอก endometrial / submucous = 1 จาก 2.5","ช่องดำไม่ใช่ gestational sac: ไม่มีขอบสว่างหนา และต่อเนื่องถึงคอมดลูก","รูปที่คีย์ตอบ myomectomy ก้อนดูคล้าย polyp ได้ → เขียน hysteroscopic นำหน้าไว้"]),
+ S('hysteroscopy','Hysteroscopy: submucous myoma vs endometrial polyp',G('4.7','4.8'),
+  "ชื่อหัตถการซ้ำทุกครั้ง แยกโรคจากรูปทรงและสี",
+  ["รูปวงกลมจากกล้องในโพรงมดลูก → ชื่อหัตถการ","วินิจฉัยก้อนที่เห็น"],
+  ["<b>เห็น</b>: ภาพสีขอบวงกลมดำ โพรงผนังชมพู → <b>hysteroscopy</b>","<b>ก้อนกลม แน่น ซีดกว่าเยื่อบุ มีหลอดเลือดบนผิว</b> → <b>submucous myoma uteri</b> (FIGO type 0–1)","<b>ก้อนรี นิ่ม สีเดียวกับเยื่อบุ มีก้าน</b> → <b>endometrial polyp</b>","รักษา: hysteroscopic myomectomy / polypectomy ส่งพยาธิ"],
+  ["hysteroscopy","submucous myoma uteri","endometrial polyp"],
+  ["<b>hysteroscope ≠ hysteroscopy</b>: -scope คือกล้อง ตอบแล้วไม่ได้คะแนน","เขียน myoma uteri ไม่บอก submucous = 2 จาก 5","เขียน polyp เฉย ๆ = ได้บางส่วน"]),
+ S('submucous-tvs','Submucous myoma จาก TVS และ FIGO type',G('4.5','4.6'),
+  "ถามโรค อาการ 2 อย่าง หรือ FIGO type + การรักษา",
+  ["รูป TVS ก้อนดำดันเยื่อบุเข้าโพรง → วินิจฉัย (บางรอบให้ระบุ FIGO type)","อาการ 2 อย่าง","การรักษาจำเพาะ"],
+  ["<b>เห็น</b>: ก้อนดำกว่า myometrium มีเงาด้านหลัง ดันเส้นเยื่อบุขาวโค้งเข้าโพรง → <b>submucous myoma uteri</b>","<b>FIGO</b>: 0 = ในโพรงทั้งก้อน · 1 = ฝัง < 50% · 2 = ฝัง ≥ 50%","<b>อาการ</b>: heavy / prolonged menstrual bleeding + infertility (หรือ dysmenorrhea, ไม่มีอาการ)","<b>รักษา</b>: type 0–2 → <b>hysteroscopic myomectomy</b> · type 3–7 → laparoscopic / abdominal"],
+  ["submucous myoma uteri","FIGO type 1","heavy / prolonged menstrual bleeding","infertility","hysteroscopic myomectomy"],
+  ["เขียน myoma uteri อย่างเดียว = 2 คะแนน","อาการเกิน 2 อย่าง ตรวจ 2 อย่างแรก · ปัสสาวะบ่อย / ท้องผูกไม่ใช่อาการของก้อน submucous เล็ก","รูปที่คีย์ให้ type 2 คาบเส้นกับ type 1 → เขียน submucous myoma ให้ครบก่อน แล้วค่อยเติม type"]),
+ S('subserosal','Subserosal myoma จาก laparoscopy',G('4.9'),
+  "โรค + ตำแหน่งบนมดลูก ต้องตั้งทิศภาพให้ได้",
+  ["รูปส่องกล้องเห็นก้อนนูนออกนอกมดลูก → วินิจฉัย","ก้อนอยู่ตำแหน่งใด"],
+  ["<b>เห็น</b>: ก้อนสีคล้ายผิวมดลูก นูนออกใต้ serosa ต่อกับตัวมดลูก คอดที่ฐาน → <b>subserosal myoma uteri</b> (เข้ากับ FIGO type 7)","<b>ตำแหน่ง</b>: <b>posterior corpus of uterus</b> (posterior to uterus)","<b>ตั้งทิศ</b>: บนของภาพ = anterior ล่าง = posterior · เห็น round ligament, tube, utero-ovarian ligament อยู่หน้าก้อน","FIGO: 5 = ฝัง ≥ 50% · 6 = ฝัง < 50% · 7 = มีก้าน"],
+  ["subserosal myoma uteri","posterior corpus of uterus"],
+  ["เขียน myoma uteri อย่างเดียว หรือบอกตัวมดลูกแต่ไม่บอกด้าน = ได้บางส่วน","ไม่ใช่ ovarian tumor เพราะก้อนต่อกับตัวมดลูก"]),
+ S('endocervical-polyp','Endocervical polyp',G('4.1'),
+  "วินิจฉัย + การรักษาที่ต้องมีส่งพยาธิ",
+  ["เลือดออกกะปริบกะปรอย + รูปติ่งแดงที่ปากมดลูก → วินิจฉัย","การรักษา"],
+  ["<b>เห็น</b>: ติ่งแดงสด เรียบ มัน ยื่นจาก external os → <b>endocervical (cervical) polyp</b> · ตอบ endometrial polyp ที่ยื่นออกมาก็ได้ 5","<b>รักษา</b>: <b>polypectomy</b> (ring forceps จับโคนแล้วบิด) 4 + <b>ส่งพยาธิ</b> 1","ก้านใหญ่ / ไม่เห็นโคน → electrosurgical excision หรือ hysteroscopic removal"],
+  ["endocervical polyp","twisted polypectomy","send for pathology"],
+  ["ลืมส่งพยาธิ เสีย 1 คะแนน","เขียน polyp ไม่บอกตำแหน่ง = ได้บางส่วน","Cervical cancer ขรุขระ ยุ่ย เนื้อตาย ไม่ใช่ติ่งเรียบ"]),
+ S('adenomyosis','Adenomyosis: TVS + gross specimen',G('4.11','4.12'),
+  "สองรูปต่างกัน แต่คำตอบและอาการชุดเดียวกัน",
+  ["รูป TVS มดลูกโตกลม ผนังลายไม่สม่ำเสมอ → วินิจฉัย","รูปชิ้นเนื้อมดลูกโต ผนังหนาเป็นริ้ว → วินิจฉัย","อาการ / อาการแสดง 2 อย่าง"],
+  ["<b>TVS</b>: globular uterus, heterogeneous myometrium, ผนังหนาไม่เท่ากัน ขอบเขตไม่ชัด → <b>adenomyosis</b>","<b>Gross</b>: มดลูกโตทั้งลูก ผิวเรียบ หน้าตัด trabecular มีจุดเลือดออก <b>ไม่มี capsule</b>","<b>อาการ 2 อย่าง</b>: heavy / prolonged menstruation + <b>progressive dysmenorrhea</b> (หรือ infertility)","ตรวจภายใน: มดลูกโตสม่ำเสมอ นุ่ม กดเจ็บ"],
+  ["adenomyosis","heavy menstrual bleeding","progressive dysmenorrhea"],
+  ["Myoma = ก้อนขาวขอบชัด ลายวน มี pseudocapsule → วาดเส้นรอบก้อนได้","อย่าเขียน endometriosis เฉย ๆ · endometriosis of uterus ในคีย์เป็นชื่อเก่า","คะแนนอาการอย่างละ 2.5 ตรวจ 2 อย่างแรก"]),
+ S('intramural','Intramural myoma + laparoscopic myomectomy',G('4.10'),
+  "ภาพผ่าตัดเรียงขั้นตอน ถามโรคและหัตถการ",
+  ["รูปส่องกล้อง 4 ช่อง กรีดมดลูก เลาะก้อน เย็บปิด → วินิจฉัย","หัตถการที่กำลังทำ"],
+  ["<b>เห็น</b>: ก้อนขาวแน่นฝังใน myometrium เลาะแล้วเหลือโพรงลึก → <b>intramural myoma uteri</b>","<b>หัตถการ</b>: <b>laparoscopic myomectomy</b>","ลำดับ: กรีด serosa → เลาะตาม pseudocapsule → เย็บปิดเป็นชั้น"],
+  ["intramural myoma uteri","laparoscopic myomectomy"],
+  ["ขาดคำว่า intramural หรือ laparoscopic = ได้บางส่วน","เห็นเย็บปิดผนังมดลูก = เก็บมดลูกไว้ ไม่ใช่ hysterectomy"]),
+])
+aub=("เลือดออกผิดปกติและศัพท์ระดู",[
+ S('menstrual-pattern','อ่านแผนภาพ pattern of bleeding',G('3.2','3.3'),
+  "แผนภาพ 5 แถวหรือ 7 แถว ให้ตอบเป็นศัพท์",
+  ["แผนภาพระดูเทียบแถว eumenorrhea → แถวที่ถามเป็น pattern ใด","จับคู่ทุกแถวกับศัพท์ หรือถามเฉพาะบางแถว"],
+  ["<b>ดูจังหวะก่อน</b>: มาตรงทุกเดือน → ดูความสูง · ห่าง / ถี่ → oligo / poly · หาจังหวะไม่ได้ → metro / menometro","แถบเตี้ยตรงเดือน = <b>hypomenorrhea</b> · แถบสูงตรงเดือน = <b>hypermenorrhea (menorrhagia)</b>","ห่าง > 35 วัน = <b>oligomenorrhea</b> · ถี่ < 21 วัน = <b>polymenorrhea</b>","ระดูหลักครบทุกเดือน + เลือดแทรก = <b>intermenstrual bleeding</b>","ไม่เป็นรอบ = <b>metrorrhagia</b> · ไม่เป็นรอบ + มาก / นาน = <b>menometrorrhagia</b>"],
+  ["hypomenorrhea","hypermenorrhea (menorrhagia)","oligomenorrhea","polymenorrhea","intermenstrual bleeding","metrorrhagia","menometrorrhagia"],
+  ["Hypo = น้อย · oligo = ห่าง","IMB ต้องมีรอบปกติเป็นพื้น ถ้าไม่มีคือ metrorrhagia","ตัวอักษรของแถวในแผนภาพ 5 แถวกับ 7 แถว<b>ไม่ตรงกัน</b> ให้อ่านรูป อย่าจำตัวอักษร","ตอบ heavy / light menstrual bleeding = ได้บางส่วน เพราะต้องใช้ศัพท์เดิม แม้ FIGO 2018 เลิกใช้แล้ว (ปกติ 24–38 วัน นาน ≤ 8 วัน)"]),
+ S('palm-coein','FIGO PALM-COEIN',G('3.1'),
+  "เขียนขยายครบทุกตัวอักษร",
+  ["รูปฝ่ามือกับเหรียญ → สาเหตุ AUB ตาม PALM-COEIN ครบทุกตัว"],
+  ["<b>PALM (โครงสร้าง)</b>: Polyp · Adenomyosis · Leiomyoma · <b>Malignancy and hyperplasia</b> (2 คะแนน)","<b>COEIN (ไม่ใช่โครงสร้าง)</b>: Coagulopathy · Ovulatory dysfunction · Endometrial · Iatrogenic · Not otherwise classified","ตัวละ 1 คะแนน รวม 10"],
+  ["Polyp","Adenomyosis","Leiomyoma","Malignancy and hyperplasia","Coagulopathy","Ovulatory dysfunction","Endometrial","Iatrogenic","Not otherwise classified"],
+  ["เขียน M แค่ malignancy = 1 จาก 2","O = ไข่ไม่ตก รอบไม่แน่นอน · E = รอบสม่ำเสมอแต่เยื่อบุห้ามเลือดไม่ดี","คีย์ใช้ not yet classified (ชื่อเดิม) · FIGO 2018 ย้าย anticoagulant ไปอยู่ I"]),
+ pmb('gyn'),
+])
+instr=("เครื่องมือและหัตถการในโพรงมดลูก",[
+ S('endometrial-sampler','Endosampler และ Endocell',G('12.1','12.2'),
+  "มี syringe หรือไม่ คือจุดแยก",
+  ["รูปท่อพลาสติกเล็ก (มี / ไม่มี syringe) → ชื่อเครื่องมือ","ประโยชน์ 1 อย่าง"],
+  ["<b>ท่อเล็กปลายโค้ง + syringe</b> → <b>MedGyn endosampler</b>","<b>ท่อตรงเส้นเดียว มีแกนดูด (piston) ข้างใน</b> → <b>Endocell</b> (disposable endometrial cell sampler; แบบเดียวกับ Pipelle)","<b>ใช้</b>: <b>office endometrial biopsy / endometrial sampling</b> หา hyperplasia / cancer ใน AUB หรือ postmenopausal bleeding","ห้ามทำเมื่อตั้งครรภ์ หรือ acute PID · ผลลบแต่เลือดยังออก → hysteroscopy with directed biopsy"],
+  ["MedGyn endosampler","Endocell","endometrial biopsy / sampling"],
+  ["ตอบ MedGyn อย่างเดียว บางรอบได้ 3–4 จาก 5","คีย์รอบหนึ่งเฉลย Endocell ให้รูปที่มี syringe → ไม่ตรงกับรูป ยึด Endosampler","MVA กระบอกใหญ่ราว 60 mL ใช้ดูดชิ้นส่วนการตั้งครรภ์","ตอบว่าตรวจมะเร็ง โดยไม่บอกว่าเก็บเยื่อบุ = ได้บางส่วน"]),
+ S('curette','Sims uterine curette',G('12.3'),
+  "ชื่อเครื่องมือคู่กับการใช้",
+  ["รูปด้ามโลหะยาวปลายเป็นห่วงหยดน้ำหลายขนาด → ชื่อ","ประโยชน์"],
+  ["<b>เห็น</b>: ปลายห่วงโปร่งรูปหยดน้ำ → <b>Sims uterine curette</b>","<b>ใช้</b>: ขูดมดลูก — <b>dilatation and curettage (D&C) / fractional curettage</b> · วินิจฉัย AUB, หยุดเลือดออกมาก, evacuation".replace('&C','&amp;C'),"Fractional: ขูด endocervix ก่อน แล้ว sound → dilate → ขูด endometrium แยกขวด"],
+  ["uterine curette","dilatation and curettage","fractional curettage"],
+  ["เขียน curette เฉย ๆ = ได้บางส่วน","Hegar dilator เป็นแท่งตัน · LEEP เป็นลวดบางต่อไฟฟ้า","ยุติการตั้งครรภ์ยังรับเป็นคำตอบ แต่ WHO ให้ใช้ vacuum aspiration หรือยาแทน"]),
+ S('sound','Uterine sound',G('12.4','402.5'),
+  "ถามหน้าที่ หรือถามหัตถการที่ต้องใช้ อ่านคำถามให้ดี",
+  ["รูปแท่งโลหะปลายโค้งมีตุ่ม มีขีดวัด → ชื่อ","ใช้ทำอะไร","หัตถการที่ต้องใช้เครื่องมือนี้"],
+  ["<b>เห็น</b>: แท่งตัน ปลายตุ่มมน มีตัวเลขตามแกน → <b>(Sims) uterine sound</b>","<b>หน้าที่</b>: วัด<b>ความลึก</b>โพรงมดลูก <b>และ</b>ดู<b>ทิศทาง</b>ของมดลูก","<b>หัตถการ</b>: fractional curettage · endometrial sampling · IUD insertion","ปกติลึกราว 6–8 cm · copper T380A ใส่เมื่อได้ 6–9 cm · ลึกเกินคาดไม่มีแรงต้าน = สงสัยมดลูกทะลุ"],
+  ["uterine sound","uterine depth","uterine direction","IUD insertion","fractional curettage","endometrial sampling"],
+  ["ตอบความลึกอย่างเดียว ลืมทิศทาง = ได้บางส่วน","ถามหัตถการแต่ตอบหน้าที่ = ได้บางส่วน","LEEP / Pap / colposcopy ทำที่ปากมดลูก ไม่ต้อง sound"]),
+ S('allis-packing','Allis vs uterine packing forceps',G('12.6'),
+  "ชื่อทั้งสองชิ้น แล้วเลือกตัวที่จับปากมดลูก",
+  ["รูปเครื่องมือ A และ B → ชื่อทั้งคู่","ถ้าต้องจับปากมดลูกจะเลือกชิ้นใด"],
+  ["<b>A ปลายบาน ฟันเล็กเรียง 4–5 ซี่</b> → <b>Allis tissue forceps</b>","<b>B ยาว ผอม โค้งน้อย ไม่มีเขี้ยว</b> → <b>uterine packing (dressing) forceps</b> ใช้ pack ก๊อซ","<b>จับปากมดลูก</b>: <b>Allis tissue forceps</b> เพราะจับแน่นแต่ช้ำน้อย"],
+  ["Allis tissue forceps","uterine packing forceps"],
+  ["ตอบแค่ตัวอักษร A = 1 จาก 3 → เขียนชื่อเต็ม","Tenaculum = เขี้ยวเดี่ยว ใช้เมื่อปากมดลูกแข็ง"]),
+ tischler(),
+ S('mva','Manual vacuum aspirator (MVA)',G('12.8'),
+  "คำลงท้ายตัดสินคะแนน",
+  ["รูปกระบอกสูบใหญ่คู่กับ plastic cannula → ชื่อเครื่องมือ","ใช้ทำอะไร"],
+  ["<b>เห็น</b>: กระบอกราว 60 mL มีวาล์ว + cannula → <b>manual vacuum aspirator (MVA)</b>","<b>ใช้</b>: <b>uterine evacuation</b> — surgical abortion ไตรมาสแรก / incomplete abortion และ endometrial sampling","WHO 2022: vacuum aspiration เมื่อ < 14 สัปดาห์ ไม่แนะนำ sharp curettage"],
+  ["manual vacuum aspirator","uterine evacuation","incomplete abortion","endometrial sampling"],
+  ["<b>aspirator ≠ aspiration</b>: -ion คือชื่อหัตถการ ได้บางส่วน","Vacuum extractor = ช่วยคลอด"]),
+])
+ovary=("รังไข่ ท่อนำไข่ และ endometriosis",[
+ S('endometrioma-scope','Endometrioma จากภาพส่องกล้อง',G('7.3','7.4'),
+  "เห็นของเหลวช็อกโกแลต ต้องบอกข้างทุกครั้ง",
+  ["รูปส่องกล้องก้อนรังไข่น้ำเงินคล้ำ / ของเหลวน้ำตาลไหล → วินิจฉัย","การผ่าตัด 1 วิธี","อาการ / อาการแสดง 2 อย่าง"],
+  ["<b>เห็น</b>: ก้อนน้ำเงินคล้ำ หรือ chocolate fluid → <b>endometriotic (chocolate) cyst of left / right ovary</b>","<b>อ่านข้าง</b>: ภาพส่องกล้อง<b>ไม่กลับข้าง</b> ซ้ายของภาพ = ซ้ายของผู้ป่วย ใช้มดลูกเป็นจุดอ้างอิง","<b>ผ่าตัด</b>: laparoscopic left <b>ovarian cystectomy</b> (เลือกก่อน) หรือ left (salpingo-)oophorectomy","<b>อาการ</b>: progressive dysmenorrhea + dyspareunia หรือ infertility"],
+  ["left endometriotic cyst","right endometriotic cyst","ovarian cystectomy","progressive dysmenorrhea","dyspareunia","infertility"],
+  ["ไม่บอกข้าง = 3 จาก 5 ทั้งชื่อโรคและการผ่าตัด","ตอบ <b>hypermenorrhea ไม่ได้คะแนน</b> (เป็นของ adenomyosis / submucous myoma)","เจาะดูดหรือให้ยาไม่ใช่คำตอบของการผ่าตัด"]),
+ S('endometrioma-tvs','Endometrioma จาก TVS',G('7.1','7.2'),
+  "ให้บรรยายภาพเป็นคำที่มีคะแนนย่อย",
+  ["รูปอัลตราซาวด์รังไข่ขวา → บรรยายสิ่งที่เห็น, วินิจฉัย","รูปเดียวกันแบบไม่บอกข้าง → วินิจฉัย, อาการที่พบบ่อย 2 อย่าง"],
+  ["<b>บรรยาย</b>: <b>unilocular cyst</b> (2) + <b>no solid part / papillary projection</b> (1) + <b>homogeneous ground-glass echo</b> (2)","<b>วินิจฉัย</b>: right endometriotic (chocolate) cyst = endometrioma","<b>อาการ</b>: secondary progressive dysmenorrhea + deep dyspareunia (หรือ dyschezia, infertility, chronic pelvic pain)","แยก: ดำสนิท = simple cyst · ร่างแห = hemorrhagic cyst ยุบใน 6–12 สัปดาห์ · ก้อนสว่างมีเงา = dermoid"],
+  ["unilocular cyst","no solid part","ground-glass echo","right endometriotic cyst","dysmenorrhea","dyspareunia"],
+  ["เขียนแค่ ground-glass = เสียอีก 3 คะแนน","โจทย์ให้ข้างแล้วลืมเขียน right เสีย 1 · โจทย์ไม่บอกข้างไม่ต้องเดา","ปวดท้องเฉย ๆ กว้างไป ใช้ศัพท์เฉพาะ"]),
+ S('dermoid','Dermoid cyst (mature cystic teratoma)',G('5.1','5.2','402.6'),
+  "เห็นผมหรือฟันคือจบเรื่องวินิจฉัย เหลือภาวะแทรกซ้อนกับการผ่าตัด",
+  ["รูปชิ้นเนื้อรังไข่ซ้ายมีฟัน / ผม → วินิจฉัย, การรักษา","รูปถุงเปิดเห็นผมและไข → บรรยายและวินิจฉัย, ภาวะแทรกซ้อนที่พบบ่อย, การรักษา","รูปส่องกล้องเห็นผม → วินิจฉัย, การผ่าตัด 1 วิธี"],
+  ["<b>บรรยาย</b>: unilocular thick-walled cyst มี <b>hair, sebum, Rokitansky protuberance</b> ± ฟัน / กระดูก","<b>วินิจฉัย</b>: <b>mature cystic teratoma (dermoid cyst)</b> · โจทย์บอกข้างให้เขียน <b>left</b>","<b>ภาวะแทรกซ้อนบ่อยสุด</b>: <b>torsion</b> (ราว 3–16%) · rupture 1–4% · มะเร็ง 1–2% · ติดเชื้อ 1%","<b>รักษา</b>: <b>ovarian cystectomy</b> (วัยเจริญพันธุ์) หรือ <b>salpingo-oophorectomy</b> (มีบุตรพอ หมดระดู เนื้อตาย)","ของในถุงหก → chemical peritonitis ล้างช่องท้องมาก ๆ · เป็นสองข้างราว 10–15%"],
+  ["mature cystic teratoma","dermoid cyst","hair and sebum","Rokitansky protuberance","torsion","ovarian cystectomy","salpingo-oophorectomy"],
+  ["ลืมข้างเมื่อโจทย์บอก = 4 จาก 5 ทั้งสองคำถาม","ตอบ teratoma โดยไม่มี mature = ได้บางส่วน","ตอบ rupture / มะเร็งเป็นภาวะที่พบบ่อยสุด = ไม่ใช่","คีย์ให้ตัดเมื่อ gangrene · ACOG CO 783 (2019): คลายขั้วและเก็บรังไข่ก่อน แม้สีคล้ำ"]),
+ S('torsion','Ovarian torsion (twisted ovarian cyst)',G('5.3'),
+  "โรค + อาการสำคัญที่ต้องมีคำว่าเฉียบพลัน",
+  ["รูปก้อนรังไข่มีขั้วบวมม่วงบิด → วินิจฉัย","อาการสำคัญ"],
+  ["<b>เห็น</b>: ก้อนรังไข่ + ขั้วแดงม่วงบวมพาดบิด → <b>twisted ovarian cyst / tumor (ovarian torsion)</b>","<b>อาการ</b>: <b>sudden (2) severe pelvic / lower abdominal pain (3)</b> ข้างเดียว + คลื่นไส้อาเจียน","ตรวจ hCG ทุกราย + TVS · Doppler ปกติไม่ตัดโรค · รักษา detorsion ± cystectomy ด่วน"],
+  ["twisted ovarian cyst","ovarian torsion","sudden / acute","severe pelvic pain"],
+  ["เขียนแค่ pelvic pain = 3 จาก 5","เขียน ovarian cyst ไม่บอก twisted = ได้บางส่วน","ข้างดูจากรูปไม่ได้แน่ ไม่บังคับ (คีย์บางรอบให้ right)"]),
+ S('peritoneal-endometriosis','Pelvic (peritoneal) endometriosis',G('7.5'),
+  "หลายภาพในรูปเดียว ต้องตอบโรคที่คลุมทุกภาพ",
+  ["รูปส่องกล้องอุ้งเชิงกราน 4 ราย → วินิจฉัย","ชนิดของรอยโรคที่เห็น 2 แบบ"],
+  ["<b>วินิจฉัย</b>: <b>pelvic (peritoneal) endometriosis</b>","<b>รอยโรค</b>: <b>powder-burn</b> (ดำ / น้ำเงินดำ) · <b>white scarring</b> ดึงรั้งเยื่อบุ · blue-black cyst (endometrioma)","สีแดง / ถุงใส = ใหม่ active · ดำ = คลาสสิกจาก hemosiderin · ขาว = แผลเป็นเก่า"],
+  ["pelvic endometriosis","powder-burn lesion","peritoneal scarring","red flame-like lesion"],
+  ["ตอบ endometrioma อย่างเดียว = ได้บางส่วน","Clear vesicle อยู่ในคีย์แต่เห็นไม่ชัดในรูป เลือกแบบที่เห็นจริง","ไฟล์เขียนว่า laparoscopy เป็น gold standard · ACOG 2026 / ESHRE 2022 ไม่ต้องส่องกล้องก่อนเริ่มยา"]),
+ S('ectopic','Ectopic pregnancy',G('402.7'),
+  "ต้องอ่านสองภาพคู่กัน",
+  ["ครรภ์ 8 สัปดาห์ เลือดออก + รูป TVS 2 ภาพ → วินิจฉัย","ชื่อยาที่ใช้รักษา"],
+  ["<b>เห็น</b>: มดลูกว่าง + ถุงมี yolk sac อยู่นอกมดลูก → <b>ectopic (tubal) pregnancy</b>","<b>ยา</b>: <b>methotrexate</b> 50 mg/m² IM ครั้งเดียว","ใช้เมื่อ stable, unruptured, ก้อน ≤ 3.5–4 cm, hCG < 5,000, ไม่มี fetal cardiac activity, ติดตามได้ · hCG วันที่ 4 → 7 ต้องลด ≥ 15%"],
+  ["ectopic pregnancy","tubal pregnancy","methotrexate"],
+  ["ดูภาพถุงภาพเดียวแล้วตอบ threatened abortion = ผิด","Misoprostol ใช้กับแท้งในโพรงมดลูก"]),
+])
+vulva=("ปากช่องคลอดและอุ้งเชิงกราน",[
+ S('bartholin','Bartholin duct cyst / abscess + marsupialization',G('12.9','402.8'),
+  "รูปเดียว ถามได้ทั้งหัตถการ โรค และหน้าที่ของต่อม",
+  ["รูปรูเปิดข้าง introitus เย็บขอบรอบ → ชื่อหัตถการ","ใช้รักษาโรคอะไร","หน้าที่ปกติของอวัยวะที่เป็นโรค"],
+  ["<b>เห็น</b>: กรีดเปิดถุงแล้วเย็บขอบวนรอบให้เปิดค้าง → <b>marsupialization</b>","<b>โรค</b>: <b>Bartholin's duct cyst / abscess</b>","<b>หน้าที่ต่อม</b>: สร้าง<b>เมือกหล่อลื่น</b> vestibule และช่องคลอด","ปากท่ออยู่ที่ vestibule 4 และ 8 นาฬิกา · abscess: I&amp;D ± Word catheter 4–6 สัปดาห์ · อายุ ≥ 40 ปี biopsy ตัดมะเร็ง"],
+  ["marsupialization","Bartholin's duct cyst","Bartholin's duct abscess","lubricating mucus"],
+  ["Incision and drainage ไม่มีการเย็บขอบ","อ่านว่าถามโรคหรือหัตถการ อย่าตอบสลับช่อง","เขียนแค่สร้าง secretion ไม่บอกว่าหล่อลื่น = ได้บางส่วน","ไฟล์เขียน 5 และ 7 นาฬิกา ตำราใช้ 4 และ 8"]),
+ S('pop','Pelvic organ prolapse',G('11.1'),
+  "วินิจฉัย + ปัจจัยเสี่ยงอย่างเดียว",
+  ["หญิง 70 ปี ก้อนยื่นออกทางช่องคลอดเป็น ๆ หาย ๆ 2 ปี → วินิจฉัย","ปัจจัยเสี่ยง 1 อย่าง"],
+  ["<b>เห็น</b>: ก้อนเยื่อบุเรียบมันยื่นพ้น hymen จากด้านหน้า ไม่เห็น cervical os → <b>pelvic organ prolapse</b> (cystocele / anterior vaginal wall prolapse)","<b>ปัจจัยเสี่ยง</b>: <b>multiparity</b> · operative vaginal delivery · ไอเรื้อรัง ท้องผูก ยกของหนัก อ้วน · menopause / อายุมาก","POP-Q stage 2 = ภายใน ±1 cm จาก hymen · 3 = เลยเกิน 1 cm · 4 = ยื่นเกือบหมด"],
+  ["pelvic organ prolapse","cystocele","multiparity","menopause"],
+  ["ตอบ uterine prolapse ต้องเห็น cervical os (รูปนี้ไม่เห็น ได้เต็มแค่บางรอบ)","Vaginal stump prolapse คีย์รับ แต่ต้องมีประวัติตัดมดลูก"]),
+])
+out('gyn','Gynecology',[FORMAT,
+ "ชุดที่กลับมาบ่อย: <b>คุมกำเนิด</b> (ยาฝัง, Copper T 380A), <b>ตกขาว / wet smear</b> (candida, Trichomonas, clue cells, gonorrhea), <b>ก้อนในโพรงมดลูก</b> (SIS, hysteroscopy) และ<b>เครื่องมือ</b> (Endosampler, curette)",
+ "คะแนนหายที่ความเฉพาะของคำ: <b>ข้าง</b> (left / right), <b>ตำแหน่ง</b> (submucous, endometrial, vaginal), <b>เลขรุ่น</b> (380A), <b>ชื่อเต็ม</b>ของเชื้อและโรค",
+ "ถาม<b>หัตถการ</b>ลงท้าย -scopy / -graphy · ถาม<b>เครื่องมือ</b>ลงท้าย -scope / -or · ให้<b>บรรยาย</b>อย่าตอบเป็นชื่อโรค",
+ "ให้ตอบกี่อย่างเขียนเท่านั้น เพราะหลายเกณฑ์ตรวจเฉพาะคำตอบแรก ๆ"],
+ [contra,infect,uterus,aub,instr,ovary,vulva])
+
+# ===== ONCO =====
+out('onco','Gynecologic oncology',[FORMAT,
+ "แกนหลักคือ<b>ปากมดลูก</b>: เห็นก้อนมะเร็ง → biopsy และเห็นลวด loop → LEEP รักษา HSIL",
+ "รองลงมาคือ <b>molar pregnancy</b> จากอัลตราซาวด์ และการตรวจใน<b>เลือดออกหลังหมดระดู</b>",
+ "คำที่ต้องมี: <b>biopsy</b> (ไม่ใช่ Pap / colposcopy), <b>ชื่อเต็มของ LEEP</b>, คำบรรยาย <b>snowstorm / small cysts</b>"],
+ [("ปากมดลูก: มะเร็งและรอยโรคก่อนมะเร็ง",[
+  S('cervical-cancer','Cervical cancer: เห็นรอยโรคแล้ว biopsy',G('8.1','8.2'),
+   "จุดวัดคือข้ามการคัดกรองไปตัดชิ้นเนื้อเลย",
+   ["รูปปากมดลูกมีก้อนขรุขระเลือดออก → การวินิจฉัยที่น่าจะเป็นที่สุด","การตรวจที่ให้ definite diagnosis","45 ปี postcoital bleeding เห็นรอยโรค → ทำไมไม่ทำ colposcopy หรือ Pap smear ก่อน"],
+   ["<b>เห็น</b>: ก้อน exophytic / cauliflower-like ขรุขระ เปราะ เลือดออกง่าย → <b>cervical cancer (CA cervix)</b>","<b>Definite diagnosis</b>: <b>cervical punch biopsy</b> จากรอยโรค ± endocervical curettage ส่งพยาธิ","<b>เหตุผล เขียนให้ครบ 2 ส่วน</b>: 1) Pap = คัดกรอง และ colposcopy = หาตำแหน่งตัดเมื่อผลคัดกรองผิดปกติแต่ตาเปล่า<b>ไม่เห็นรอยโรค</b> → เห็น gross lesion แล้ว biopsy ทันที 2) Pap มี <b>false negative</b> สูงเมื่อมีเลือด / เนื้อตายปน","ตัดที่ขอบรอยโรค เลี่ยงเนื้อตาย · ตั้งครรภ์ห้ามทำ endocervical curettage"],
+   ["cervical cancer","cervical punch biopsy","gross lesion → immediate biopsy","Pap smear = screening","false negative"],
+   ["ตอบ Pap smear, HPV test หรือ colposcopy อย่างเดียว = ไม่ได้คะแนน · colposcopy with biopsy = ได้บางส่วน","ตอบแค่ cervical mass ไม่บอกว่ามะเร็ง = ได้บางส่วน","บอกแต่ false negative = ได้ครึ่งเดียว","รูปบอกระยะหรือชนิดเซลล์ไม่ได้ ไม่ต้องเขียน stage"]),
+  S('leep','LEEP / LLETZ',G('12.7'),
+   "ชื่อเต็มของหัตถการคู่กับโรคที่รักษา",
+   ["รูปลวด loop ปลายด้าม → ชื่อเต็มของหัตถการที่ใช้เครื่องมือนี้","ใช้รักษาโรคอะไร"],
+   ["<b>เห็น</b>: ลวดบางโค้งบนแกนฉนวนหลายขนาด ± ball electrode → <b>loop electrosurgical excision procedure (LEEP)</b> หรือ <b>large loop excision of the transformation zone (LLETZ)</b>","<b>รักษา</b>: <b>HSIL (CIN 2–3)</b> · รับ persistent LSIL และ cervical cancer stage IA1","LSIL / CIN 1 รักษาเมื่อคงอยู่ ≥ 2 ปี · IA1 = ลึก ≤ 3 mm ไม่มี LVSI","ข้อดี: ได้ชิ้นเนื้อดู margin · ข้อเสีย: เลือดออก, cervical stenosis, คลอดก่อนกำหนด"],
+   ["loop electrosurgical excision procedure","large loop excision of the transformation zone","HSIL","CIN 2–3"],
+   ["ตอบตัวย่อ LEEP / LLETZ อย่างเดียว = 2 จาก 5","อย่าตกคำว่า <b>excision</b>","เขียน early cervical cancer ไม่บอกระยะ = ได้บางส่วน → ใช้ HSIL (CIN 2–3) ปลอดภัยทุกชุด"]),
+  tischler()]),
+ ("มดลูกและ trophoblastic disease",[
+  S('mole','Hydatidiform mole',G('8.3'),
+   "บรรยายภาพก่อน แล้วค่อยให้ชื่อโรค",
+   ["24 ปี ครรภ์ราว 6 สัปดาห์ เลือดออก + รูป TVS → บรรยายสิ่งที่เห็น","วินิจฉัย","อาการ อาการแสดง หรือภาวะแทรกซ้อน 2 อย่าง"],
+   ["<b>บรรยาย</b>: <b>numerous small cystic echo densities / snowstorm (vesicular) pattern</b> เต็มโพรงมดลูก ไม่เห็นตัวอ่อน","<b>วินิจฉัย</b>: <b>molar pregnancy (hydatidiform mole)</b> จะเขียน complete หรือ partial ก็ได้ (รูปเข้ากับ complete)","<b>เลือก 2</b>: เลือดออกผิดปกติ · มดลูกโตกว่าอายุครรภ์ · hyperemesis · preeclampsia ก่อน 20 สัปดาห์ · hyperthyroidism · theca-lutein cysts · trophoblastic embolization","รักษา suction curettage → ติดตาม β-hCG ทุก 1–2 สัปดาห์จนปกติ + คุมกำเนิด","Complete 46,XX ไม่มีตัวอ่อน p57 ลบ · partial triploid 69 p57 บวก · GTN หลัง complete 15–20% หลัง partial 1–5%"],
+   ["snowstorm pattern","multiple small cysts","no embryo","molar pregnancy","uterus larger than date","theca-lutein cysts"],
+   ["ช่องบรรยายแต่เขียนชื่อโรค = เสียคะแนน","ตอบ uterine cancer = 3 คะแนน","ช่องดำเล็กจำนวนมากไม่มีขอบสว่าง ≠ gestational sac","ตอบเกิน 2 อย่าง ตรวจ 2 อย่างแรก"]),
+  pmb('onco')])])
+
+# ===== REPRO =====
+out('repro','Reproductive medicine',[FORMAT,
+ "ที่ออกซ้ำมากสุดคือ <b>imperforate hymen</b>, <b>IUD ทะลุมดลูก</b> และ <b>endometrioma</b> (การผ่าตัดและอาการ)",
+ "อีกกลุ่มคืออ่านกราฟและภาพ: <b>ฮอร์โมนในรอบระดู</b>, <b>PCOS จาก TVS</b>, <b>HSG</b>",
+ "คำที่ต้องมี: <b>cyclic</b> pelvic pain, <b>copper</b> IUD, <b>estradiol</b> ไม่ใช่ estrogen, <b>ข้าง</b>ของรอยโรค, <b>-graphy</b> ไม่ใช่ -gram"],
+ [("ระดู การตกไข่ และทางออกของระดู",[
+  S('imperforate-hymen','Imperforate hymen',G('2.1'),
+   "โจทย์เดิมทุกครั้ง อาการมีคะแนนย่อย",
+   ["14 ปี primary amenorrhea + รูปเยื่อโป่งสีม่วงที่ปากช่องคลอด → วินิจฉัย","อาการที่พบบ่อย 1 อย่าง"],
+   ["<b>เห็น</b>: เยื่อบางตึงโป่ง สีม่วงคล้ำ ไม่มีรูเปิด → <b>imperforate hymen</b> with hematocolpos","<b>อาการ</b>: <b>cyclic (2) pelvic pain (3)</b> · cyclic dysmenorrhea ได้","Secondary sex characteristics ปกติ เพราะรังไข่ปกติ · ก้อนกดทำให้ปัสสาวะลำบาก","รักษา hymenotomy / hymenectomy (cruciate) ไม่เจาะดูดด้วยเข็ม"],
+   ["imperforate hymen","hematocolpos","cyclic pelvic pain"],
+   ["ลืม <b>cyclic</b> = 3 จาก 5","ตอบ hematocolpos อย่างเดียว = ได้บางส่วน","MRKH: ไม่มีก้อนโป่ง ไม่ปวดตามรอบ · อย่าตอบ amenorrhea ซ้ำโจทย์"]),
+  S('cycle-hormones','กราฟฮอร์โมนในรอบระดู',G('1.1'),
+   "จับคู่เส้นกับฮอร์โมน 4 ตัว ตัวละ 2.5 คะแนน",
+   ["กราฟ ovulatory cycle 4 เส้น → ชื่อฮอร์โมน A, B, C, D"],
+   ["<b>A ยอดก่อน ovulation แล้วยังสูงใน luteal</b> = <b>estradiol (E2)</b>","<b>B โดมสูงกลาง luteal phase</b> = <b>progesterone</b>","<b>C ยอดแหลมสูงสุดก่อน ovulation</b> = <b>LH</b>","<b>D เตี้ย สูงต้นรอบ + ยอดเล็กกลางรอบ</b> = <b>FSH</b>","E2 สูงราว 2 วัน → positive feedback → LH surge · ไข่ตก 34–36 ชม. หลังเริ่ม surge หรือ 10–12 ชม. หลังยอด"],
+   ["estradiol","progesterone","luteinizing hormone (LH)","follicle-stimulating hormone (FSH)"],
+   ["ตอบ <b>estrogen</b> = 1 จาก 2.5","Progestin / progestogen และ gonadotropin เฉย ๆ = ได้บางส่วน","A กับ B สลับง่าย: ดูตำแหน่งยอด"]),
+  S('pcos','PCOS จาก TVS',G('6.1'),
+   "บรรยายภาพ + โรค + อาการ 2 อย่าง",
+   ["รูป TVS รังไข่มีถุงเล็กเรียงขอบ → บรรยาย","วินิจฉัย","อาการหรืออาการแสดง 2 อย่าง"],
+   ["<b>บรรยาย</b>: <b>multiple small follicles เรียงรอบขอบรังไข่ (string of pearls / necklace sign)</b> + <b>hyperechoic thick stroma</b>","<b>วินิจฉัย</b>: <b>polycystic ovary syndrome (PCOS)</b>","<b>อาการ</b>: <b>oligo- / amenorrhea</b> + <b>hyperandrogenism</b> (hirsutism, acne) · สำรอง infertility, obesity / insulin resistance","Rotterdam ≥ 2 ใน 3: oligo-/anovulation, hyperandrogenism, PCOM · PCOM (Guideline 2023) ≥ 20 ใบ/รังไข่ หรือ volume ≥ 10 mL"],
+   ["string of pearls","hyperechoic stroma","polycystic ovary syndrome","oligomenorrhea","hyperandrogenism"],
+   ["เขียนแค่ polycystic ovary ในช่องบรรยาย = ได้บางส่วน","สิวกับขนดกเป็นกลุ่มเดียวกัน นับเป็นอย่างเดียว","เกณฑ์ ≥ 12 ใบเป็นของ Rotterdam 2003 · วัยรุ่นไม่ใช้ ultrasound วินิจฉัย"])]),
+ ("คุมกำเนิดและภาวะแทรกซ้อน",[
+  S('iud-perforation','Copper IUD ทะลุมดลูก',G('9.9','9.10','9.11'),
+   "มีทั้งภาพส่องกล้องและภาพวาด คำตอบเดียวกัน",
+   ["รูปส่องกล้องเห็นห่วงในอุ้งเชิงกราน → ชื่ออุปกรณ์, ภาวะแทรกซ้อนที่เห็น","รูปห่วงในช่องท้อง → ภาวะแทรกซ้อนของอุปกรณ์นี้ 3 อย่าง","ภาพวาดห่วงอยู่นอกมดลูก → อุปกรณ์, เกิดภาวะใด"],
+   ["<b>เห็น</b>: ลวดสีทองแดงพันแกนตัว T → <b>copper-T IUD (Copper T380A)</b>","<b>อยู่นอกมดลูก</b> → <b>uterine perforation</b> ราว 1 ใน 1,000 ของการใส่ มักเกิดขณะใส่","<b>ภาวะแทรกซ้อน 3 อย่าง</b>: uterine perforation · PID / Actinomyces infection · ectopic pregnancy เมื่อคุมล้มเหลว (สำรอง expulsion, ระดูมาก / ปวดระดู)","คลำไม่พบสาย: UPT → TVS → X-ray ช่องท้องและเชิงกราน → นำออกด้วย laparoscopy"],
+   ["copper-T IUD","uterine perforation","PID / Actinomyces","ectopic pregnancy","expulsion"],
+   ["ตอบแค่ <b>IUD</b> = 3 จาก 5","Expulsion = หลุดออกทางช่องคลอด ไม่ใช่อยู่ในช่องท้อง","เขียน ectopic ต้องเติมว่าเมื่อคุมล้มเหลว เพราะความเสี่ยงรวมต่ำกว่าไม่คุม","ภาพวาด: มดลูกคืออันที่มี tube และ round ligament ออกสองข้าง"]),
+  S('dmpa','DMPA',G('9.8'),
+   "วิธีให้ยาต้องครบขนาด ทาง และความถี่",
+   ["รูปขวด medroxyprogesterone acetate 150 mg/mL → วิธีบริหารยา","ข้อดี 3 อย่าง"],
+   ["<b>วิธี</b>: <b>DMPA 150 mg deep IM ทุก 12 สัปดาห์ (3 เดือน)</b> · เข็มแรกภายใน 7 วันแรกของรอบระดู · ห้ามนวด","<b>ข้อดี</b>: ไม่ต้องใช้ทุกวัน · ไม่มี estrogen ใช้ช่วงให้นมและผู้ห้ามใช้ estrogen ได้ · ลดเลือดระดู / ซีด","สำรอง: ลดปวดจาก endometriosis, ลด PID และมะเร็งเยื่อบุโพรงมดลูก","ข้อเสีย: เลือดกะปริบกะปรอย น้ำหนักขึ้น มวลกระดูกลด ภาวะเจริญพันธุ์กลับช้า"],
+   ["DMPA 150 mg","deep IM","every 12 weeks","ใช้ได้ระหว่างให้นม","no estrogen"],
+   ["เขียนแค่ฉีดทุก 3 เดือน ขาดขนาดและทาง = ได้บางส่วน","ฉีดทุกเดือนเป็นของยาฉีดฮอร์โมนรวม","คีย์ว่าช้าได้ 6 สัปดาห์ = ล้าสมัย: WHO 4 สัปดาห์ · CDC 2 สัปดาห์"])]),
+ ("Endometriosis และภาวะมีบุตรยาก",[
+  S('endometrioma-surgery','Endometrioma: การผ่าตัด',G('7.3'),
+   "เขียนวิธีเดียวแต่ต้องมีข้าง",
+   ["รูปส่องกล้องก้อนรังไข่ซ้ายน้ำเงินคล้ำ → การผ่าตัด 1 วิธี"],
+   ["<b>คำตอบ</b>: <b>laparoscopic left ovarian cystectomy</b> (เลือกก่อน เก็บรังไข่และการเจริญพันธุ์)","หรือ <b>left (salpingo-)oophorectomy</b> เมื่อมีบุตรพอ เป็นซ้ำ หรือสงสัยมะเร็ง","ESHRE 2022: cystectomy เป็นซ้ำน้อยกว่าเจาะดูดแล้วจี้ · ovarian reserve ลดได้ ต้องคุยก่อน · ก่อน IVF ไม่ผ่าเป็น routine"],
+   ["left ovarian cystectomy","left salpingo-oophorectomy"],
+   ["ไม่บอกข้าง = 3 จาก 5","ภาพส่องกล้องไม่กลับข้าง ซ้ายของภาพ = ซ้ายของผู้ป่วย","เจาะดูดหรือให้ยา = ไม่ได้คะแนน"]),
+  S('endometrioma-symptoms','Endometrioma: อาการ 2 อย่าง',G('7.2','7.4'),
+   "ออกได้ทั้งจากภาพ TVS และภาพส่องกล้อง",
+   ["รูป TVS ถุง ground-glass → อาการที่พบบ่อย 2 อย่าง","รูปส่องกล้องของเหลวช็อกโกแลตจากรังไข่ขวา → อาการหรืออาการแสดง 2 อย่าง"],
+   ["<b>เลือก 2</b>: <b>progressive (secondary) dysmenorrhea</b> · <b>deep dyspareunia</b> · <b>infertility</b> · dyschezia · chronic pelvic pain","ตรวจพบได้: ก้อนปีกมดลูกขยับน้อย, มดลูกคว่ำหลังตรึงแน่น, ปุ่มที่ uterosacral ligament","ความปวดไม่สัมพันธ์กับระยะโรค"],
+   ["progressive dysmenorrhea","dyspareunia","infertility"],
+   ["<b>Hypermenorrhea ไม่ได้คะแนน</b> → เป็นของ adenomyosis / submucous myoma","ปวดท้องเฉย ๆ กว้างเกินไป"]),
+  S('hsg','Hysterosalpingography (HSG)',G('12.10','402.4'),
+   "ชื่อวิธีตรวจ แล้วแปลว่าท่อเปิดหรือตันข้างใด",
+   ["ภาพรังสีเห็นโพรงมดลูกและท่อนำไข่ → ชื่อการตรวจ","ภาพที่ได้เรียกว่าอะไร แสดงอะไร","วินิจฉัยจากท่อที่โป่ง"],
+   ["<b>การตรวจ</b>: <b>hysterosalpingography (HSG)</b> · <b>ภาพ</b>: hysterosalpingogram","<b>มี free spill สองข้าง ขอบฟุ้ง</b> → โพรงมดลูกปกติ <b>bilateral tubal patency</b>","<b>ท่อโป่งคล้ายไส้กรอก ขอบคม ไม่มี spill</b> → <b>left tubal obstruction / left hydrosalpinx</b>","<b>ดูเครื่องหมาย R</b>: ขวาของภาพรังสี = ซ้ายของผู้ป่วย","ทำหลังระดูหมดก่อนไข่ตก · ห้ามเมื่อตั้งครรภ์ PID หรือเลือดออกมาก · hydrosalpinx ตัด / อุดท่อก่อน IVF"],
+   ["hysterosalpingography","hysterosalpingogram","free spill","bilateral tubal patency","left hydrosalpinx"],
+   ["ตอบ hysterosalpingogram หรือย่อ HSG เมื่อถามชื่อการตรวจ = ได้บางส่วน","ไม่บอกข้าง = ได้บางส่วน · ผิดข้าง = ไม่ได้","Chromopertubation ฉีดสีดูผ่าน laparoscope คนละวิธี (ลายมือบนรูปเขียนผิด)","ท่อเปิดตัดสินที่ spill ไม่ใช่แค่เห็นเส้นท่อ"])])])

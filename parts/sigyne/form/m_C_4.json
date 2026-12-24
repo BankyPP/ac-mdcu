@@ -1,0 +1,302 @@
+[
+ {
+  "id": "7.4",
+  "tags": [
+   "gyn",
+   "repro"
+  ],
+  "title": "Right endometrioma จากภาพส่องกล้อง และอาการ",
+  "stem": "The picture is shown below.",
+  "gray": "",
+  "subs": [
+   {
+    "sid": "1",
+    "gray": "จงให้การวินิจฉัย",
+    "q": "Give the diagnosis.",
+    "tags": [
+     "gyn"
+    ],
+    "marks": 5,
+    "ctx": "ภาพส่องกล้องในอุ้งเชิงกราน เห็นมดลูกตรงกลางและปีกมดลูกทั้งสองข้าง",
+    "qx": "ชื่อโรค 1 โรค พร้อมระบุข้าง",
+    "rubric": "<b>ได้</b>: right endometriotic cyst, right chocolate cyst หรือ right endometrioma · <b>บางส่วน</b>: ชื่อโรคถูกแต่ไม่บอกข้างหรือบอกผิดข้าง · <b>ไม่ได้</b>: ตอบ ruptured ectopic pregnancy, hemorrhagic cyst หรือ dermoid cyst",
+    "key": "Right endometriotic (chocolate) cyst · เกณฑ์/หมายเหตุ: เห็นสารเหลวสีน้ำตาลเข้มคล้ายช็อกโกแลตไหลออกจากรังไข่ขวา",
+    "ans": "<b>Right endometriotic cyst (right chocolate cyst / right ovarian endometrioma)</b>",
+    "exp": "<p><b>อ่านภาพ:</b></p><ul><li><b>มดลูกสีชมพูแดงอยู่กลางภาพ</b> ใช้เป็นจุดอ้างอิง</li><li><b>ฝั่งขวาของภาพ</b> รังไข่โตและมี<b>ของเหลวข้นสีน้ำตาลเข้มเป็นมัน</b>ไหลออกมา = เลือดเก่าในถุง endometriosis</li><li><b>ฝั่งซ้ายของภาพ</b> รังไข่สีขาวนวลขนาดปกติ ใช้เทียบว่าข้างขวาผิดปกติ</li></ul><p><b>ข้าง:</b> ภาพส่องกล้องมองจากสะดือลงอุ้งเชิงกราน จึงไม่กลับข้าง ขวาของภาพ = <b>ขวาของผู้ป่วย</b></p><p><b>ทำไมสีช็อกโกแลต:</b> เยื่อบุในรังไข่มีเลือดออกทุกรอบเดือนและค้างนาน hemoglobin สลายเป็น hemosiderin ของเหลวจึงข้นและน้ำตาลเข้ม</p><p><b>แยกจาก:</b> ectopic pregnancy ที่แตกเป็นเลือดแดงสดหรือลิ่มเลือดและพองที่ท่อนำไข่ · hemorrhagic corpus luteum เลือดใหม่ ไม่ข้นเหนียว · dermoid มีไขมันเหลืองและผม</p>",
+    "points": [
+     "Endometriotic cyst / chocolate cyst / endometrioma",
+     "ระบุข้างขวา"
+    ],
+    "kw": [
+     [
+      "endometrio(ma|tic|sis)|chocolate|ช็อกโกแลต|ช็อคโกแลต|เยื่อบุโพรงมดลูกเจริญผิดที่"
+     ],
+     [
+      "\\bright\\b|\\brt\\b|ขวา|\\bRSO\\b"
+     ]
+    ]
+   },
+   {
+    "sid": "2",
+    "gray": "จงบอกอาการ/อาการแสดงมา 2 อาการ",
+    "q": "Give 2 symptoms or signs.",
+    "tags": [
+     "gyn",
+     "repro"
+    ],
+    "marks": 5,
+    "ctx": "ภาพส่องกล้องเดิม ไม่มีประวัติประกอบ",
+    "qx": "อาการหรืออาการแสดง 2 อย่าง",
+    "rubric": "<b>ได้</b>: ตอบถูก 2 อย่างจาก progressive dysmenorrhea, dyspareunia, infertility (รับ dyschezia และ chronic pelvic pain ด้วย) · <b>บางส่วน</b>: ตอบถูกอย่างเดียว ได้ครึ่งหนึ่ง · <b>ไม่ได้</b>: ตอบ hypermenorrhea ไฟล์ระบุชัดว่าไม่ได้คะแนน",
+    "key": "Progressive dysmenorrhea, dyspareunia, infertility · เกณฑ์/หมายเหตุ: ตอบ hypermenorrhea ไม่ได้คะแนน",
+    "ans": "(1) <b>Progressive dysmenorrhea</b> (2) <b>Dyspareunia</b> หรือ <b>infertility</b> · อื่น ๆ ที่พบ: dyschezia, chronic pelvic pain และคลำได้ก้อนที่ปีกมดลูก",
+    "exp": "<p><b>อาการมาจากไหน:</b></p><ul><li><b>Progressive dysmenorrhea:</b> รอยโรคหลั่ง prostaglandin และอักเสบสะสม จึงปวดมากขึ้นเรื่อย ๆ ต่างจาก primary dysmenorrhea ที่ค่อนข้างคงที่</li><li><b>Dyspareunia:</b> พังผืดและรอยโรคที่ cul-de-sac กับ uterosacral ligament ทำให้เจ็บลึก</li><li><b>Infertility:</b> พังผืดเปลี่ยนตำแหน่งท่อนำไข่ การอักเสบกระทบไข่ และถุงกินเนื้อรังไข่</li></ul><p><b>ทำไม hypermenorrhea ไม่ได้คะแนน:</b> รอยโรคอยู่<b>นอกโพรงมดลูก</b> เลือดที่ออกจึงค้างในรังไข่หรือช่องท้อง ไม่ได้ไหลทางช่องคลอด ประจำเดือนมามากชี้ไปที่ <b>adenomyosis หรือ submucous leiomyoma</b> ซึ่งรบกวนการหดตัวและเยื่อบุของมดลูก</p><p><b>อาการแสดงจากการตรวจ:</b> ก้อนปีกมดลูกที่ขยับได้น้อย · มดลูกคว่ำหลังตรึงแน่น · ปุ่มกดเจ็บที่ uterosacral ligament</p>",
+    "points": [
+     {
+      "label": "อาการ 2 อย่าง",
+      "any": [
+       "Dysmenorrhea (secondary, progressive)",
+       "Dyspareunia",
+       "Dyschezia",
+       "Infertility",
+       "Chronic pelvic pain"
+      ],
+      "need": 2
+     }
+    ],
+    "kw": [
+     [
+      [
+       "dysmenorr?h|ปวดประจำเดือน|ปวดระดู|ปวดเมนส์"
+      ],
+      [
+       "dyspareuni|เจ็บ.{0,12}เพศสัมพันธ์|ปวด.{0,12}เพศสัมพันธ์"
+      ],
+      [
+       "dysche|(ปวด|เจ็บ).{0,8}(ถ่าย|อุจจาระ)|ถ่าย.{0,12}(ปวด|เจ็บ)"
+      ],
+      [
+       "infertil|subfertil|มีบุตรยาก|มีลูกยาก"
+      ],
+      [
+       "chronic.{0,15}pain|pelvic\\s*pain|ปวดท้องน้อย|ปวดอุ้งเชิงกราน|ปวดเรื้อรัง"
+      ]
+     ]
+    ]
+   }
+  ],
+  "interp": "ถาม<b>ชื่อโรคพร้อมข้างจากภาพส่องกล้อง แล้วอาการ 2 อย่าง</b> ตัวชี้คือของเหลวสีช็อกโกแลตฝั่งขวาของมดลูก และอาการต้องเป็นของ endometriosis จริง <b>ไม่ใช่เลือดประจำเดือนมาก</b>",
+  "trap": "คนมักตอบ <b>hypermenorrhea</b> เพราะเห็นเลือดในภาพ ซึ่งไฟล์ระบุว่าไม่ได้คะแนน รอยโรคอยู่นอกโพรงมดลูกจึงไม่ทำให้ประจำเดือนมามาก · อีกจุดคือ<b>กลับข้าง</b>แบบอ่าน CT ทั้งที่ภาพส่องกล้องไม่กลับข้าง",
+  "summary": [
+   "<b>ของเหลวข้นสีช็อกโกแลต</b>จากรังไข่ ให้นึกถึง endometrioma ก่อน เพราะเป็นเลือดเก่าที่ค้างหลายรอบเดือน",
+   "หา<b>มดลูกเป็นจุดอ้างอิง</b>ก่อน แล้วอ่านข้างตามภาพโดยไม่ต้องกลับ",
+   "อาการที่ได้คะแนน: <b>progressive dysmenorrhea, dyspareunia, infertility</b> เลือกเขียนเพียงสองอย่าง",
+   "<b>Hypermenorrhea</b> ให้คิดถึง adenomyosis และ submucous leiomyoma แทน",
+   "รักษาด้วยยา: <b>NSAIDs, COC, progestin</b> แล้วจึงใช้ GnRH agonist/antagonist",
+   "ผ่าตัด: <b>cystectomy</b> เป็นหลักในวัยเจริญพันธุ์ ระวัง ovarian reserve ลดลงหลังผ่าตัด",
+   "ถุงแตกเองทำให้<b>ปวดท้องเฉียบพลันและเยื่อบุช่องท้องอักเสบ</b> ต้องแยกจาก ectopic pregnancy ด้วย hCG"
+  ],
+  "opinion": "เห็นด้วยกับคีย์ <b>ความมั่นใจสูง</b> ทั้งโรค ข้าง และการไม่ให้คะแนน hypermenorrhea · endometriosis อาจมีเลือดกะปริบกะปรอยก่อนรอบเดือนได้ แต่<b>ไม่ใช่อาการเด่น</b> จึงไม่ควรเลือกตอบ",
+  "mnemonic": "<b>“ช็อกโกแลต = เจ็บกับไม่ท้อง ไม่ใช่เลือดมาก”</b>",
+  "variants": [
+   "ภาพเดียวกันแต่ของเหลวอยู่ฝั่งซ้ายของมดลูก → <b>left endometriotic cyst</b>",
+   "ประจำเดือนมามาก ปวดประจำเดือน มดลูกโตกลมนุ่ม → <b>adenomyosis</b>",
+   "รังไข่มีไขมันเหลืองและผมไหลออกมา → <b>ruptured dermoid cyst ล้างช่องท้อง</b>",
+   "หญิง 32 ปี endometrioma เดิม ปวดท้องเฉียบพลัน hCG ลบ มีน้ำในอุ้งเชิงกราน → <b>ruptured endometrioma ประเมินผ่าตัด</b>"
+  ],
+  "guide": "ACOG CPG 11 (2026) Diagnosis of Endometriosis · ESHRE Guideline Endometriosis (2022) · Berek & Novak's Gynecology 17th ed. (2025) · Williams Gynecology 4th ed. (2020)",
+  "notes": "<b>คำถาม:</b> (1) จงให้การวินิจฉัย (2) จงบอกอาการ/อาการแสดงมา 2 อาการ · ไม่มีโจทย์นำ มีแต่รูป<br><b>หัวเรื่องหน้าเฉลย:</b> Laparoscopy — right endometrioma<br><b>เฉลย (1):</b> Right endometriotic (chocolate) cyst · เกณฑ์/หมายเหตุ: เห็นสารเหลวสีน้ำตาลเข้มคล้ายช็อกโกแลตไหลออกจากรังไข่ขวา<br><b>เฉลย (2):</b> Progressive dysmenorrhea, dyspareunia, infertility · เกณฑ์/หมายเหตุ: ตอบ hypermenorrhea ไม่ได้คะแนน<br><b>คะแนน:</b> ไฟล์ไม่ได้ระบุ<br><b>รูป:</b> ภาพส่องกล้อง มดลูกสีชมพูแดงกลางภาพ รังไข่ขาวนวลฝั่งซ้าย ฝั่งขวามีของเหลวข้นสีน้ำตาลเข้มเป็นมันอยู่ในรังไข่ที่โต<br><b>ที่ปรับในเว็บ:</b> แปลโจทย์เป็นอังกฤษ เติมโจทย์นำสั้น ๆ ให้คะแนนคำถามละ 5 และอธิบายเหตุผลที่ hypermenorrhea ไม่ได้คะแนน"
+ },
+ {
+  "id": "7.5",
+  "tags": [
+   "gyn"
+  ],
+  "title": "Peritoneal endometriosis: รอยโรคจากการส่องกล้อง",
+  "stem": "The pictures show laparoscopic findings in the pelvis of 4 patients.",
+  "gray": "ภาพจากการส่องกล้องตรวจในอุ้งเชิงกราน (laparoscopy) ของผู้ป่วย 4 ราย",
+  "subs": [
+   {
+    "sid": "1",
+    "gray": "จงให้การวินิจฉัย",
+    "q": "Give the diagnosis.",
+    "tags": [
+     "gyn"
+    ],
+    "marks": 5,
+    "ctx": "ภาพส่องกล้อง 4 ภาพจากผู้ป่วย 4 ราย เห็นเยื่อบุช่องท้องและอวัยวะในอุ้งเชิงกราน",
+    "qx": "ชื่อโรคเดียวที่อธิบายได้ทั้ง 4 ภาพ",
+    "rubric": "<b>ได้</b>: pelvic endometriosis หรือ peritoneal endometriosis · <b>บางส่วน</b>: ตอบ endometrioma อย่างเดียว ซึ่งไม่ครอบคลุมรอยโรคที่เยื่อบุช่องท้อง · <b>ไม่ได้</b>: ตอบ PID, carcinomatosis หรือ tuberculous peritonitis",
+    "key": "Pelvic (peritoneal) endometriosis",
+    "ans": "<b>Pelvic (peritoneal) endometriosis</b>",
+    "exp": "<p><b>โรคเดียวอธิบายได้ทั้ง 4 ภาพ:</b></p><ul><li><b>บนซ้าย:</b> จุดสีดำน้ำเงินรวมกลุ่มบนเยื่อบุช่องท้อง = powder-burn lesion แบบคลาสสิก</li><li><b>บนขวา:</b> พังผืดขาวดึงรั้งเยื่อบุเป็นรัศมี มีหลอดเลือดแดงแตกแขนงมาก</li><li><b>ล่างซ้าย:</b> ถุงกลมสีน้ำเงินคล้ำ เข้ากับถุงที่มีเลือดเก่าข้างใน</li><li><b>ล่างขวา:</b> รังไข่มีรอยแดงเลือดออก และมีของเหลวแดงคล้ำหลังมดลูก</li></ul><p><b>กลไกหลัก:</b> retrograde menstruation พาเยื่อบุไปฝังที่จุดต่ำของอุ้งเชิงกราน แล้วเกิดเลือดออก อักเสบ และแผลเป็นซ้ำ ๆ รอยโรคจึง<b>เปลี่ยนสีตามอายุ</b></p><p><b>แยกจาก:</b> PID เห็นหนองและพังผืดบางใส · carcinomatosis เป็นก้อนขาวแข็งกระจายพร้อม ascites · วัณโรคเป็นเม็ดขาวเล็กทั่วเยื่อบุ ไม่มีจุดดำหรือถุงน้ำเงิน</p>",
+    "points": [
+     "Endometriosis (pelvic / peritoneal)"
+    ],
+    "kw": [
+     [
+      "endometriosis|เยื่อบุโพรงมดลูกเจริญผิดที่"
+     ]
+    ]
+   },
+   {
+    "sid": "2",
+    "gray": "จงบรรยายลักษณะรอยโรคที่เห็นมา 2 ลักษณะ",
+    "q": "Describe 2 types of lesion seen.",
+    "tags": [
+     "gyn"
+    ],
+    "marks": 5,
+    "ctx": "ภาพส่องกล้อง 4 ภาพเดิม แต่ละภาพมีรอยโรคคนละแบบ",
+    "qx": "ชื่อหรือคำบรรยายรอยโรค 2 แบบ",
+    "rubric": "<b>ได้</b>: ตอบถูก 2 แบบจาก powder-burn, red flame-like/vesicular, clear vesicle, scarring/defect, endometrioma · <b>บางส่วน</b>: ตอบถูกแบบเดียว หรือบอกแค่สีโดยไม่บอกว่าเป็นรอยโรคแบบใด · <b>ไม่ได้</b>: บรรยายเป็นหนอง ก้อนเนื้อขาวกระจาย หรือลักษณะที่ไม่มีในภาพ",
+    "key": "Powder-burn (black / blue-black) lesions, red flame-like / vesicular lesions, clear vesicles, peritoneal scarring / defect, ovarian endometrioma (cyst สีน้ำเงินคล้ำ)",
+    "ans": "(1) <b>Powder-burn lesion</b> สีดำหรือน้ำเงินดำบนเยื่อบุช่องท้อง (2) <b>Peritoneal scarring</b> สีขาวดึงรั้งและมีหลอดเลือดมาก · อื่น ๆ: ถุงสีน้ำเงินคล้ำ (blue-black cystic lesion) และรอยโรคสีแดง",
+    "exp": "<p><b>จับคู่รอยโรคกับอายุของโรค:</b></p><ul><li><b>สีแดงหรือถุงใส:</b> รอยโรคใหม่ มีหลอดเลือดมากและ active</li><li><b>สีดำหรือน้ำเงินดำ (powder-burn):</b> แบบคลาสสิก มี hemosiderin จากเลือดเก่าค้างในพังผืด</li><li><b>สีขาว:</b> แผลเป็นและพังผืด รอยโรคเก่าที่สงบ บางครั้งดึงเยื่อบุจนเป็นหลุม (peritoneal defect)</li><li><b>ถุงน้ำเงินคล้ำ:</b> มีเลือดเก่าอยู่ข้างใน อยู่ที่รังไข่เรียก endometrioma</li></ul><p><b>ในภาพชุดนี้เห็นชัดที่สุด</b> คือ powder-burn (บนซ้าย) แผลเป็นขาวดึงรั้ง (บนขวา) และถุงสีน้ำเงินคล้ำ (ล่างซ้าย) จึงเลือกตอบสองจากสามอย่างนี้ปลอดภัยที่สุด ส่วน clear vesicle ไม่เห็นชัด</p><p><b>เวลาผ่าตัดจริง:</b> ต้องไล่ดู ovarian fossa, uterosacral ligament และ cul-de-sac เพราะรอยโรคแดงและขาว<b>มองข้ามง่ายกว่าสีดำ</b> และตัดชิ้นเนื้อเพื่อยืนยัน gland กับ stroma</p>",
+    "points": [
+     {
+      "label": "รอยโรค 2 แบบ",
+      "any": [
+       "Powder-burn / black / blue-black lesion",
+       "Red flame-like / vesicular lesion",
+       "Clear vesicle",
+       "Peritoneal scarring / adhesion / defect",
+       "Endometrioma / ถุงสีน้ำเงินคล้ำ"
+      ],
+      "need": 2
+     }
+    ],
+    "kw": [
+     [
+      [
+       "powder|gun\\s*-?\\s*shot|black|จุด.{0,6}ดำ|สีดำ|รอยไหม้|เขม่า"
+      ],
+      [
+       "\\bred\\b|flame|สีแดง|เปลวไฟ|petech"
+      ],
+      [
+       "clear\\s*(vesic|lesion|bleb)|ถุงใส|ตุ่มใส"
+      ],
+      [
+       "scar|adhes|defect|white|fibro|แผลเป็น|พังผืด|ดึงรั้ง|หลุม"
+      ],
+      [
+       "endometrioma|chocolate|(blue|dark).{0,15}cyst|ถุง.{0,12}(น้ำเงิน|คล้ำ)|ช็อกโกแลต"
+      ]
+     ]
+    ]
+   }
+  ],
+  "interp": "ถาม<b>โรคเดียวที่อธิบายรอยโรคต่างหน้าตากัน 4 ภาพ</b> แล้วให้บรรยายรอยโรค 2 แบบ วัดว่ารู้ไหมว่า endometriosis ที่เยื่อบุช่องท้อง<b>มีได้ทั้งดำ แดง ขาว และถุงน้ำเงินคล้ำ</b>",
+  "trap": "คนมักตอบ <b>endometrioma</b> เพราะเห็นถุงน้ำเงิน ซึ่งครอบคลุมภาพเดียว ต้องตอบ pelvic/peritoneal endometriosis · อีกจุดคือท่องชื่อ <b>clear vesicle</b> มาเขียนทั้งที่ภาพไม่ชัด ให้เลือกแบบที่เห็นจริง",
+  "summary": [
+   "<b>ดำ/น้ำเงินดำ</b> = powder-burn รอยโรคคลาสสิกจากเลือดเก่าที่สลายเป็น hemosiderin",
+   "<b>แดงหรือใส</b> = รอยโรคใหม่ active · <b>ขาว</b> = แผลเป็นเก่า",
+   "ตำแหน่งบ่อย: <b>ovary, cul-de-sac, uterosacral ligament, ovarian fossa</b>",
+   "Laparoscopy <b>เห็นรอยโรคโดยตรง</b> และยืนยันด้วย histology ที่พบ endometrial gland กับ stroma",
+   "ปัจจุบัน<b>ไม่ต้องส่องกล้องก่อนเริ่มยา</b> วินิจฉัยทางคลินิกร่วมกับ TVS ได้ (ACOG 2026, ESHRE 2022)",
+   "TVS หรือ MRI ปกติ<b>ไม่ตัด superficial peritoneal disease</b> เพราะรอยโรคบางเกินกว่าภาพจะเห็น",
+   "ส่องกล้องเมื่อ<b>ภาพปกติแต่ยังสงสัย ยาไม่ได้ผล</b> หรือต้องการรักษาไปพร้อมกัน เช่น excision หรือ ablation"
+  ],
+  "opinion": "เห็นด้วยกับคีย์ชื่อโรค <b>ความมั่นใจสูง</b> · รอยโรคในคีย์บางแบบ เช่น clear vesicle ไม่ชัดในภาพ <b>ความมั่นใจกลาง</b> · ไฟล์เขียนว่า laparoscopy เป็น gold standard แต่ ESHRE 2022 และ ACOG 2026 <b>ไม่บังคับส่องกล้องก่อนรักษา</b>แล้ว",
+  "mnemonic": "<b>“แดงใหม่ ดำเก่า ขาวแผลเป็น”</b> — สีบอกอายุรอยโรค",
+  "variants": [
+   "รอยโรคแดงคล้ายเปลวไฟบนเยื่อบุช่องท้อง หญิง 20 ปีปวดประจำเดือน → <b>early active endometriosis</b>",
+   "ปวดประจำเดือนมาก TVS ปกติ ยังไม่อยากมีบุตร → <b>เริ่มยาฮอร์โมนได้โดยไม่ต้องส่องกล้อง</b>",
+   "พบรอยดำเล็กโดยบังเอิญตอนทำหมัน ไม่มีอาการ → <b>ไม่ตัดหรือจี้เป็น routine (ESHRE 2022)</b>",
+   "เม็ดขาวเล็กทั่วเยื่อบุช่องท้องพร้อม ascites → <b>แยก TB peritonitis กับ carcinomatosis ตัดชิ้นเนื้อ</b>"
+  ],
+  "guide": "ACOG CPG 11 (2026) Diagnosis of Endometriosis · ESHRE Guideline Endometriosis (2022) · Berek & Novak's Gynecology 17th ed. (2025) · Williams Gynecology 4th ed. (2020)",
+  "notes": "<b>โจทย์นำ:</b> ภาพจากการส่องกล้องตรวจในอุ้งเชิงกราน (laparoscopy) ของผู้ป่วย 4 ราย<br><b>คำถาม:</b> (1) จงให้การวินิจฉัย (2) จงบรรยายลักษณะรอยโรคที่เห็นมา 2 ลักษณะ<br><b>เสริมโจทย์:</b> เพิ่มบริบทของภาพ และเพิ่มคำถามที่สอง (ของเดิมถามเพียงการวินิจฉัย) = ผู้ทำไฟล์แต่งเพิ่ม <b>ไม่ใช่โจทย์เดิม</b><br><b>หัวเรื่องหน้าเฉลย:</b> Peritoneal endometriosis<br><b>เฉลย (1):</b> Pelvic (peritoneal) endometriosis<br><b>เฉลย (2):</b> Powder-burn (black / blue-black) lesions, red flame-like / vesicular lesions, clear vesicles, peritoneal scarring / defect, ovarian endometrioma (cyst สีน้ำเงินคล้ำ)<br><b>จุดเน้น:</b> Gold standard ของการวินิจฉัย endometriosis คือ laparoscopy (± ยืนยันทางพยาธิวิทยา)<br><b>คะแนน:</b> ไฟล์ไม่ได้ระบุ<br><b>รูป:</b> 4 ภาพ — บนซ้าย กลุ่มจุดดำน้ำเงินบนเยื่อบุช่องท้องข้างปลายเครื่องมือ · บนขวา แผลเป็นขาวดึงรั้งและหลอดเลือดแดงแตกแขนง · ล่างซ้าย ถุงกลมสีน้ำเงินคล้ำ · ล่างขวา มดลูก รังไข่ที่มีรอยแดงเลือดออก และของเหลวแดงคล้ำหลังมดลูก<br><b>ที่ปรับในเว็บ:</b> แปลโจทย์เป็นอังกฤษ ให้คะแนนคำถามละ 5 จับคู่คำบรรยายกับแต่ละภาพ และแก้เรื่อง gold standard ให้ตรงแนวทางปัจจุบัน"
+ },
+ {
+  "id": "402.6",
+  "tags": [
+   "gyn"
+  ],
+  "title": "Dermoid cyst จากภาพส่องกล้อง และการผ่าตัด",
+  "stem": "The picture is shown below.",
+  "gray": "",
+  "subs": [
+   {
+    "sid": "1",
+    "gray": "จงบอกการวินิจฉัยโรค",
+    "q": "Give the diagnosis.",
+    "tags": [
+     "gyn"
+    ],
+    "marks": 5,
+    "ctx": "ภาพส่องกล้องขณะผ่าตัดในอุ้งเชิงกราน เห็นเครื่องมือและของที่ออกมาจากก้อน",
+    "qx": "ชื่อโรค 1 โรค",
+    "rubric": "<b>ได้</b>: mature cystic teratoma หรือ dermoid cyst · <b>บางส่วน</b>: ตอบ teratoma หรือ germ cell tumor โดยไม่บอกว่า mature · <b>ไม่ได้</b>: ตอบ endometrioma, tubo-ovarian abscess หรือถุงน้ำชนิดอื่น",
+    "key": "ลายมือ: Mature cystic teratoma / Dermoid cyst",
+    "ans": "<b>Mature cystic teratoma (dermoid cyst) of the ovary</b>",
+    "exp": "<p><b>เห็นอะไรถึงบอกได้:</b></p><ul><li><b>กระจุกเส้นผมสีดำ</b>ที่ปลายเครื่องมือ และเส้นผมยาวโค้งด้านบน เป็นตัวชี้โรคที่ก้อนรังไข่ชนิดอื่นไม่มี</li><li><b>ก้อนสีขาวและเหลืองเป็นไข</b> = sebum กับเศษ keratin จากผิวหนังและต่อมไขมัน</li><li><b>ก้อนเปิดออกแล้ว</b> ของข้างในจึงโผล่ออกมาระหว่างผ่าตัด</li></ul><p><b>กลไก:</b> germ cell ในรังไข่เจริญเป็นเนื้อเยื่อโตเต็มที่จากหลายชั้น เด่นที่ <b>ectoderm</b> จึงได้ผิวหนัง ผม ต่อมไขมัน และฟัน</p><p><b>แยกจาก:</b> endometrioma ได้ของเหลวข้นสีช็อกโกแลต · tubo-ovarian abscess ได้หนอง ไม่มีผม และเนื้อเยื่อรอบอักเสบมาก · mucinous cystadenoma ได้เมือกใสเหนียว</p><p>ภาพไม่ได้ระบุข้างและไม่เห็นจุดอ้างอิงชัด จึง<b>ไม่ต้องเดาข้าง</b></p>",
+    "points": [
+     "Mature cystic teratoma / dermoid cyst"
+    ],
+    "kw": [
+     [
+      "dermoid|teratoma|เดอร์มอยด์|เทอราโทมา|เทราโตมา"
+     ]
+    ]
+   },
+   {
+    "sid": "2",
+    "gray": "จงบอกการรักษาด้วยวิธีการผ่าตัดมา 1 วิธี",
+    "q": "Give 1 surgical treatment.",
+    "tags": [
+     "gyn"
+    ],
+    "marks": 5,
+    "ctx": "ภาพส่องกล้องเดิม ไม่ได้บอกอายุหรือความต้องการมีบุตร",
+    "qx": "ชื่อการผ่าตัด 1 วิธี",
+    "rubric": "<b>ได้</b>: ovarian cystectomy หรือ salpingo-oophorectomy อย่างใดอย่างหนึ่ง · <b>บางส่วน</b>: ตอบว่าส่องกล้องผ่าตัดโดยไม่บอกชื่อหัตถการ · <b>ไม่ได้</b>: ตอบเจาะดูดถุงน้ำ ให้ยา หรือตัดมดลูก",
+    "key": "ลายมือ: Cystectomy, salpingo-oophorectomy",
+    "ans": "<b>Laparoscopic ovarian cystectomy</b> ในวัยเจริญพันธุ์ (หรือ salpingo-oophorectomy เมื่อมีบุตรพอแล้ว หมดระดู หรือไม่เหลือเนื้อรังไข่ดี)",
+    "exp": "<p><b>ทำไมเลือก cystectomy ก่อน:</b> เป็นเนื้องอกไม่ร้าย พบมากในวัยเจริญพันธุ์ การลอกถุงออกทั้งใบรักษาโรคได้และ<b>เก็บฮอร์โมนกับไข่ไว้</b></p><ul><li><b>Salpingo-oophorectomy:</b> หมดระดู มีบุตรพอแล้ว ก้อนกินเนื้อรังไข่หมด หรือสงสัยมะเร็ง</li><li><b>Aspiration:</b> ไม่ได้ผล ผมและไขอุดเข็ม ผนังยังอยู่จึงเป็นซ้ำ และของในถุงรั่วได้</li></ul><p><b>จุดสำคัญจากภาพ:</b> เมื่อผมและไขออกมานอกถุงแล้ว ต้อง<b>เก็บของออกใส่ถุงเก็บชิ้นเนื้อและล้างช่องท้องด้วยน้ำเกลืออุ่นมาก ๆ</b> เพราะ sebum ที่ค้างทำให้เกิด chemical peritonitis และพังผืด</p><p><b>ก่อนจบการผ่าตัด:</b> ดูรังไข่อีกข้าง เพราะเป็นสองข้างราว 10–15% และส่งพยาธิวิทยาเพื่อแยก immature teratoma กับมะเร็งแทรก (ราว 1–2%)</p>",
+    "points": [
+     {
+      "label": "การผ่าตัดอย่างใดอย่างหนึ่ง",
+      "any": [
+       "Ovarian cystectomy",
+       "Salpingo-oophorectomy"
+      ],
+      "need": 1
+     }
+    ],
+    "kw": [
+     [
+      [
+       "cystectom|เลาะ(ถุงน้ำ|ซีสต์|ซีสท์|ก้อน)|ตัด(เฉพาะ)?(ถุงน้ำ|ซีสต์)"
+      ],
+      [
+       "oo?phorectom|\\bL?R?SO\\b|ตัดรังไข่|ตัดปีกมดลูก"
+      ]
+     ]
+    ]
+   }
+  ],
+  "interp": "ถาม<b>ชื่อโรคและการผ่าตัด 1 วิธีจากภาพระหว่างส่องกล้อง</b> ตัวชี้คือ<b>ผมกับไขที่ออกมาจากก้อน</b> เมื่อรู้ว่าเป็นเนื้องอกไม่ร้ายของรังไข่ ก็เลือกวิธีที่เก็บรังไข่ก่อน",
+  "trap": "คนมักเห็นสีดำแล้วตอบ <b>endometriosis</b> ให้ดูว่าสีดำเป็น<b>เส้น ๆ ของผม</b>ไม่ใช่ของเหลว · อีกจุดคือตอบแค่ laparoscopy ซึ่งเป็นช่องทางผ่าตัด ไม่ใช่ชื่อหัตถการ ต้องเขียน cystectomy หรือ salpingo-oophorectomy",
+  "summary": [
+   "<b>ผม + ไข (sebum) + ฟัน</b> จากก้อนรังไข่ = mature cystic teratoma วินิจฉัยได้จากสิ่งที่เห็น",
+   "วัยเจริญพันธุ์เลือก <b>ovarian cystectomy</b> เพื่อเก็บรังไข่ ฮอร์โมน และการมีบุตร",
+   "หมดระดู มีบุตรพอแล้ว หรือไม่เหลือเนื้อดี → <b>salpingo-oophorectomy</b> ได้เลย",
+   "ของในถุงหก → <b>ล้างช่องท้องมาก ๆ</b> ป้องกัน chemical peritonitis และพังผืดหลังผ่าตัด",
+   "ใช้<b>ถุงเก็บชิ้นเนื้อ (endobag)</b> ลดการปนเปื้อนทั้งช่องท้องและแผลหน้าท้อง",
+   "ภาวะแทรกซ้อนที่พบบ่อยสุดคือ <b>torsion</b> ปวดท้องน้อยทันทีและอาเจียน ต้องผ่าตัดฉุกเฉิน",
+   "เป็น<b>สองข้างราว 10–15%</b> และกลายเป็นมะเร็งราว 1–2% จึงต้องดูรังไข่อีกข้างและส่งพยาธิวิทยาเสมอ"
+  ],
+  "opinion": "เห็นด้วยกับคีย์ลายมือทั้งสองส่วน <b>ความมั่นใจสูง</b> เพราะเห็นผมและไขชัด · คีย์เป็นของผู้จด ไม่ใช่เฉลยทางการ และไม่บอกข้าง · ตอนสอบเลือก <b>ovarian cystectomy</b> เป็นคำตอบเดียวก็พอ",
+  "mnemonic": "<b>“เจอผม เจอไข → เลาะถุง เก็บไข่”</b>",
+  "variants": [
+   "หญิง 21 ปี ส่องกล้องพบก้อนซ้ายมีผมและไข ถุงยังไม่แตก → <b>left ovarian cystectomy ใส่ endobag</b>",
+   "หลังผ่า dermoid ที่ถุงแตก มีไข้ ท้องอืด ปวดทั่วท้อง → <b>สงสัย chemical peritonitis</b>",
+   "ก้อนเดียวกันในหญิง 60 ปี → <b>salpingo-oophorectomy และส่งพยาธิวิทยา</b>",
+   "ผลพยาธิวิทยาพบ immature neuroepithelium → <b>immature teratoma ส่งต่อ gynecologic oncology</b>"
+  ],
+  "guide": "ACOG PB 174 (2016) Evaluation and Management of Adnexal Masses · Berek & Novak's Gynecology 17th ed. (2025) · Williams Gynecology 4th ed. (2020)",
+  "notes": "<b>โจทย์พิมพ์บนสไลด์ (ลำดับที่ 6 ของชุด):</b> 6.1 จงบอกการวินิจฉัยโรค · 6.2 จงบอกการรักษาด้วยวิธีการผ่าตัดมา 1 วิธี<br><b>ลายมือสีเขียวเข้ม (เฉลยผู้จด):</b> 6.1 Mature cystic teratoma / Dermoid cyst · 6.2 Cystectomy, salpingo-oophorectomy<br><b>เกณฑ์คะแนน:</b> ไฟล์ไม่ได้ระบุ<br><b>รูป:</b> ภาพถ่ายจากจอ เป็นภาพส่องกล้อง มีเครื่องมือจับด้านบนซ้ายและเครื่องมือก้านดำด้านขวา ตรงกลางมีก้อนไขสีขาวเหลืองและกระจุกผมสีดำออกมาจากก้อน มีเส้นผมยาวโค้งด้านบน<br><b>ที่ปรับในเว็บ:</b> แปลโจทย์เป็นอังกฤษ เติมโจทย์นำสั้น ๆ ให้คะแนนคำถามละ 5 และเพิ่มการจัดการเมื่อของในถุงหก"
+ }
+]

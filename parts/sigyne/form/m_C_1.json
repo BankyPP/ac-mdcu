@@ -1,0 +1,334 @@
+[
+ {
+  "id": "5.1",
+  "tags": [
+   "gyn"
+  ],
+  "title": "Left dermoid cyst: การวินิจฉัยจากชิ้นเนื้อและการผ่าตัด",
+  "stem": "The picture shows a surgical specimen of the left ovary.",
+  "gray": "จากภาพเป็นชิ้นเนื้อรังไข่ด้านซ้ายที่ผ่าตัดออกมา",
+  "subs": [
+   {
+    "sid": "1",
+    "gray": "จงให้การวินิจฉัย",
+    "q": "Give the diagnosis.",
+    "tags": [
+     "gyn"
+    ],
+    "marks": 5,
+    "ctx": "ชิ้นเนื้อรังไข่ข้างซ้ายที่ผ่าเปิดให้เห็นของข้างใน",
+    "qx": "ชื่อโรค 1 โรค พร้อมระบุข้าง (ข้าง 1 คะแนน + การวินิจฉัย 4 คะแนน)",
+    "rubric": "<b>ได้</b>: left dermoid cyst หรือ left mature cystic teratoma · <b>บางส่วน</b>: ชื่อโรคถูกแต่ไม่บอกข้าง ได้ 4 คะแนน · <b>ไม่ได้</b>: ตอบ endometrioma, hemorrhagic cyst หรือ immature teratoma",
+    "key": "Left dermoid cyst / mature cystic teratoma · เกณฑ์/หมายเหตุ: ข้าง 1 คะแนน + การวินิจฉัย 4 คะแนน",
+    "ans": "<b>Left ovarian dermoid cyst (mature cystic teratoma)</b>",
+    "exp": "<p><b>อ่านชิ้นเนื้อ:</b> เป็นถุงผนังชัดที่มีของหลายชนิดปนกันอยู่ข้างใน</p><ul><li><b>ก้อนขาวผิวเรียบมันและก้อนเหลืองแข็ง:</b> หน้าตาแบบฟันหรือกระดูก เป็นจุดที่ชี้โรคแรงที่สุด</li><li><b>กลุ่มสีดำเข้ม:</b> เข้ากับกระจุกผมที่จับตัวกับไขมัน</li><li><b>เนื้อน้ำตาลเหลืองรอบ ๆ:</b> เข้ากับ sebum และเนื้อเยื่อผิวหนัง</li></ul><p><b>กลไก:</b> เกิดจาก germ cell ที่เจริญเป็นเนื้อเยื่อโตเต็มที่จาก 3 ชั้น เด่นที่ <b>ectoderm</b> คือผิวหนัง ผม และฟัน จึงมีของที่รังไข่ปกติไม่มี</p><p><b>แยกจาก:</b> endometrioma มีแต่ของเหลวข้นสีช็อกโกแลต · hemorrhagic cyst มีลิ่มเลือดอย่างเดียว ทั้งคู่ไม่มีฟัน · immature teratoma มักเป็นก้อนเนื้อตันและพบในอายุน้อย ต้องยืนยันด้วยพยาธิวิทยา</p>",
+    "points": [
+     "Dermoid cyst / mature cystic teratoma",
+     "ระบุข้างซ้าย"
+    ],
+    "kw": [
+     [
+      "dermoid|teratoma|เดอร์มอยด์|เทอราโทมา|เทราโตมา"
+     ],
+     [
+      "\\bleft\\b|\\blt\\b|ซ้าย|\\bLSO\\b"
+     ]
+    ]
+   },
+   {
+    "sid": "2",
+    "gray": "จงบอกการรักษาที่เหมาะสม",
+    "q": "State the appropriate treatment.",
+    "tags": [
+     "gyn"
+    ],
+    "marks": 5,
+    "ctx": "ชิ้นเนื้อรังไข่ข้างซ้ายชิ้นเดียวกัน ไม่ได้บอกอายุหรือความต้องการมีบุตร",
+    "qx": "ชื่อการผ่าตัด 1 วิธี พร้อมระบุข้าง (ข้าง 1 คะแนน + การรักษา 4 คะแนน)",
+    "rubric": "<b>ได้</b>: left ovarian cystectomy หรือ left salpingo-oophorectomy · <b>บางส่วน</b>: วิธีผ่าตัดถูกแต่ไม่บอกข้าง ได้ 4 คะแนน · <b>ไม่ได้</b>: ให้ยา ให้เคมีบำบัด หรือเจาะดูดถุงน้ำอย่างเดียว",
+    "key": "Left ovarian cystectomy หรือ left salpingo-oophorectomy · เกณฑ์/หมายเหตุ: ข้าง 1 คะแนน + การรักษา 4 คะแนน · หญิงวัยเจริญพันธุ์เลือก cystectomy เพื่อเก็บรังไข่",
+    "ans": "<b>Left ovarian cystectomy</b> เพื่อเก็บเนื้อรังไข่ในวัยเจริญพันธุ์ หรือ <b>left salpingo-oophorectomy</b> เมื่อมีบุตรพอแล้ว ใกล้หมดระดู หรือไม่เหลือเนื้อรังไข่ดี แล้วส่งชิ้นเนื้อตรวจพยาธิวิทยา",
+    "exp": "<p><b>ทำไมต้องผ่าตัด:</b> ถุงมีไขมัน ผม และฟันจริง จึง<b>ไม่ยุบเองและไม่ตอบสนองต่อฮอร์โมน</b> การเจาะดูดก็ทิ้งผนังที่สร้าง sebum ไว้ จะกลับเป็นซ้ำและเสี่ยงรั่ว</p><ul><li><b>Cystectomy:</b> เลาะเฉพาะถุงออกจากเนื้อรังไข่ รักษาฮอร์โมนและการเจริญพันธุ์ เป็นตัวเลือกแรกในวัยเจริญพันธุ์</li><li><b>Salpingo-oophorectomy:</b> เหมาะเมื่อหมดระดู มีบุตรพอแล้ว ก้อนกินรังไข่หมด หรือสงสัยมะเร็ง</li><li><b>ระหว่างผ่าตัด:</b> ใช้ถุงเก็บชิ้นเนื้อเพื่อลดการหก หากของในถุงรั่วให้ล้างช่องท้องมาก ๆ เพราะ sebum ทำให้เกิด <b>chemical peritonitis</b></li><li><b>ดูรังไข่อีกข้างด้วย:</b> พบสองข้างราว <b>10–15%</b></li></ul><p>ก้อนเล็กที่ไม่มีอาการและภาพตรงแบบ ติดตามด้วย ultrasound ได้ แต่คำถามนี้มีชิ้นเนื้อที่ผ่าออกแล้วจึงให้ตอบชื่อการผ่าตัด</p>",
+    "points": [
+     {
+      "label": "การผ่าตัดอย่างใดอย่างหนึ่ง",
+      "any": [
+       "Ovarian cystectomy",
+       "Salpingo-oophorectomy"
+      ],
+      "need": 1
+     },
+     "ระบุข้างซ้าย"
+    ],
+    "kw": [
+     [
+      [
+       "cystectom|เลาะ(ถุงน้ำ|ซีสต์|ซีสท์|ก้อน)|ตัด(เฉพาะ)?(ถุงน้ำ|ซีสต์)"
+      ],
+      [
+       "oo?phorectom|\\bL?R?SO\\b|ตัดรังไข่|ตัดปีกมดลูก"
+      ]
+     ],
+     [
+      "\\bleft\\b|\\blt\\b|ซ้าย|\\bLSO\\b"
+     ]
+    ]
+   }
+  ],
+  "interp": "ถาม<b>ชื่อโรคและการผ่าตัดจากชิ้นเนื้อรังไข่ข้างเดียว</b> ตัวชี้คือของแข็งคล้ายฟันกับผมในถุง และโจทย์นำบอกข้างไว้ให้แล้ว จึงต้อง<b>เขียนข้างในคำตอบทั้งสองส่วน</b>",
+  "trap": "คนมักเสียคะแนนเพราะ<b>ลืมเขียน left</b> ทั้งที่ข้างมีค่า 1 คะแนนในทั้งสองคำถาม · อีกจุดคือเห็นสีน้ำตาลดำแล้วตอบ endometrioma วิธีแยกคือ<b>มองหาของแข็งคล้ายฟันหรือผม</b> ซึ่ง endometrioma ไม่มี",
+  "summary": [
+   "<b>Dermoid cyst = mature cystic teratoma</b> เป็น germ cell tumor ชนิดไม่ร้ายที่พบบ่อยในวัยเจริญพันธุ์",
+   "ของข้างใน: <b>sebum ผม ฟัน กระดูก</b> มาจาก ectoderm เป็นหลัก เห็นอย่างใดอย่างหนึ่งก็ชี้โรคได้",
+   "พบ<b>สองข้างราว 10–15%</b> จึงต้องดูรังไข่อีกข้างเสมอ",
+   "Ultrasound: ก้อน <b>hyperechoic มีเงาดำด้านหลัง</b> และเส้นขีดกับจุดจากเส้นผม (dermoid mesh)",
+   "วัยเจริญพันธุ์ → <b>ovarian cystectomy</b> · หมดระดูหรือมีบุตรพอแล้ว → <b>salpingo-oophorectomy</b>",
+   "ระวังของในถุงหก → <b>chemical peritonitis</b> ให้ล้างช่องท้องจนสะอาดก่อนปิดแผล",
+   "กลายเป็นมะเร็งราว <b>1–2%</b> ส่วนใหญ่เป็น squamous cell carcinoma จึงส่งพยาธิวิทยาทุกราย"
+  ],
+  "opinion": "เห็นด้วยกับคีย์ทั้งสองส่วน <b>ความมั่นใจสูง</b> เพราะเห็นของคล้ายฟันและผมชัด · โจทย์ไม่บอกอายุ คีย์จึงรับได้ทั้งสองวิธี ตอนสอบเขียน <b>left ovarian cystectomy</b> เป็นหลักแล้วต่อด้วยเงื่อนไขที่เลือก left salpingo-oophorectomy",
+  "mnemonic": "<b>“ผม–มัน–ฟัน”</b> ในถุงรังไข่ = dermoid และอย่าลืมเขียน<b>ข้าง</b>",
+  "variants": [
+   "หญิง 24 ปี ก้อน dermoid ข้างขวา 7 cm ยังไม่มีบุตร ผ่าอะไร → <b>right ovarian cystectomy</b>",
+   "หญิง 58 ปี หมดระดู dermoid ข้างซ้าย 8 cm → <b>left salpingo-oophorectomy</b>",
+   "ถุงแตกระหว่างผ่าตัด มีไขมันและผมหก → <b>ล้างช่องท้องด้วยน้ำเกลืออุ่นปริมาณมาก</b> ป้องกัน chemical peritonitis",
+   "ผลพยาธิวิทยาพบ squamous cell carcinoma ใน dermoid → <b>malignant transformation ส่งต่อ gynecologic oncology</b>"
+  ],
+  "guide": "ACOG PB 174 (2016) Evaluation and Management of Adnexal Masses · Berek & Novak's Gynecology 17th ed. (2025) · Williams Gynecology 4th ed. (2020)",
+  "notes": "<b>โจทย์นำ:</b> จากภาพเป็นชิ้นเนื้อรังไข่ด้านซ้ายที่ผ่าตัดออกมา<br><b>คำถาม:</b> (1) จงให้การวินิจฉัย (2) จงบอกการรักษาที่เหมาะสม<br><b>หัวเรื่องหน้าเฉลย:</b> Dermoid cyst — Dx &amp; Tx<br><b>เฉลย (1):</b> Left dermoid cyst / mature cystic teratoma · เกณฑ์/หมายเหตุ: ข้าง 1 คะแนน + การวินิจฉัย 4 คะแนน<br><b>เฉลย (2):</b> Left ovarian cystectomy หรือ left salpingo-oophorectomy · เกณฑ์/หมายเหตุ: ข้าง 1 คะแนน + การรักษา 4 คะแนน · หญิงวัยเจริญพันธุ์เลือก cystectomy เพื่อเก็บรังไข่<br><b>รูป:</b> ชิ้นเนื้อผ่าเปิดเป็นถุงผนังแดงน้ำตาล ข้างในมีก้อนขาวผิวมันและก้อนเหลืองคล้ายฟัน กลุ่มสีดำคล้ายผม และเนื้อน้ำตาลเหลือง มีข้อความเครดิตภาพมุมล่างซ้าย<br><b>ที่ปรับในเว็บ:</b> แปลโจทย์เป็นอังกฤษ และเพิ่มเงื่อนไขการเลือกวิธีผ่าตัดกับการป้องกัน chemical peritonitis"
+ },
+ {
+  "id": "5.2",
+  "tags": [
+   "gyn"
+  ],
+  "title": "Mature cystic teratoma: ลักษณะ gross ภาวะแทรกซ้อน และการรักษา",
+  "stem": "The picture is shown below.",
+  "gray": "",
+  "subs": [
+   {
+    "sid": "1",
+    "gray": "จงบรรยายลักษณะที่เห็น และให้การวินิจฉัย",
+    "q": "Describe the findings and give the diagnosis.",
+    "tags": [
+     "gyn"
+    ],
+    "marks": 5,
+    "ctx": "รูปก้อนถุงน้ำที่ผ่าเปิดบนพื้นดำ เห็นผนังและของข้างใน",
+    "qx": "บรรยายผนังและของในถุง แล้วสรุปชื่อโรค 1 โรค",
+    "rubric": "<b>ได้</b>: บรรยาย unilocular thick-walled cyst ที่มี hair, sebum และ Rokitansky protuberance พร้อมวินิจฉัย mature cystic teratoma/dermoid cyst · <b>บางส่วน</b>: วินิจฉัยถูกแต่บรรยายไม่ครบ หรือบรรยายถูกแต่ไม่สรุปชื่อโรค · <b>ไม่ได้</b>: วินิจฉัยเป็นถุงน้ำชนิดอื่นที่ไม่มีผม เช่น endometrioma หรือ mucinous cystadenoma",
+    "key": "Mature cystic teratoma (dermoid cyst): unilocular thick-walled cyst ภายในมี hair, sebum และ Rokitansky protuberance (nodule) · เกณฑ์/หมายเหตุ: 5 คะแนน · อาจพบฟันหรือกระดูกบริเวณ Rokitansky nodule",
+    "ans": "<b>Unilocular thick-walled cyst</b> ภายในมี <b>hair, sebum และ Rokitansky protuberance</b> (ปุ่มนูนจากผนังที่มีผมงอกออกมา) → วินิจฉัย <b>mature cystic teratoma (dermoid cyst) of ovary</b>",
+    "exp": "<p><b>อ่านทีละจุด:</b></p><ul><li><b>โพรงเดียว ผนังหนาสีเหลืองครีม:</b> ไม่มีผนังกั้นแบ่งห้อง = unilocular thick-walled cyst</li><li><b>เส้นผมสีดำน้ำตาล:</b> มีทั้งเส้นกระจายทั่วผิวในและเป็นปอยโค้งข้ามโพรง ชี้ว่ามีเนื้อเยื่อผิวหนังอยู่จริง</li><li><b>ผิวในมันวาว:</b> เข้ากับ sebum จากต่อมไขมัน</li><li><b>ปุ่มนูนที่ขอบล่าง:</b> คือ <b>Rokitansky protuberance</b> เป็นจุดที่ผมงอกออกมา และมักเป็นที่อยู่ของฟันหรือกระดูก จุดนี้พยาธิแพทย์ตัดตรวจเป็นหลักเพราะมะเร็งที่เกิดแทรกมักเริ่มใกล้บริเวณนี้</li></ul><p><b>แยกจาก:</b> endometrioma เป็นของเหลวข้นสีช็อกโกแลต · mucinous cystadenoma มักหลายห้องและมีเมือก · serous cystadenoma ผนังบางน้ำใส ทั้งหมด<b>ไม่มีผม</b></p>",
+    "points": [
+     "Unilocular / thick-walled cyst",
+     "มี hair",
+     "มี sebum หรือ Rokitansky protuberance",
+     "Mature cystic teratoma / dermoid cyst"
+    ],
+    "kw": [
+     [
+      "unilocular|single\\s*-?\\s*locul|thick\\s*-?\\s*wall|โพรงเดียว|ห้องเดียว|ผนังหนา"
+     ],
+     [
+      "hair|ผม|ขน"
+     ],
+     [
+      "sebum|sebaceous|fat|rokitansky|protuberance|nodule|ไขมัน|ไขผิวหนัง|ปุ่มนูน|ฟัน|teeth|tooth"
+     ],
+     [
+      "dermoid|teratoma|เดอร์มอยด์|เทอราโทมา|เทราโตมา"
+     ]
+    ]
+   },
+   {
+    "sid": "2",
+    "gray": "จงบอกภาวะแทรกซ้อนที่พบได้บ่อย",
+    "q": "State the common complication.",
+    "tags": [
+     "gyn"
+    ],
+    "marks": 5,
+    "ctx": "รูปเดิม เป็นก้อนของรังไข่ที่ผ่าออกมา",
+    "qx": "ภาวะแทรกซ้อนที่พบบ่อยที่สุด 1 อย่าง",
+    "rubric": "<b>ได้</b>: torsion หรือ twisted ovarian cyst/รังไข่บิดขั้ว · <b>บางส่วน</b>: ตอบ rupture หรือ infection ซึ่งเกิดได้จริงแต่พบน้อยกว่า · <b>ไม่ได้</b>: ตอบมะเร็งเป็นภาวะที่พบบ่อยที่สุด หรือตอบอาการโดยไม่บอกภาวะ",
+    "key": "Torsion (twisted) ของก้อน/รังไข่ · เกณฑ์/หมายเหตุ: บิดจนขาดเลือด → gangrene · อื่น ๆ: rupture (chemical peritonitis), infection, malignant transformation (พบน้อย)",
+    "ans": "<b>Torsion ของก้อนหรือรังไข่ (twisted ovarian cyst)</b> ทำให้ปวดท้องน้อยเฉียบพลัน และขาดเลือดจนเกิด gangrene ได้",
+    "exp": "<p><b>ทำไมบิดง่าย:</b> ก้อนมีไขมันและของแข็งปนกันจึงหนักไม่สมดุล ผิวเรียบ และมัก<b>ไม่มีพังผืดยึด</b> จึงแกว่งรอบขั้ว (infundibulopelvic กับ utero-ovarian ligament) ได้อิสระ</p><p><b>ลำดับเหตุการณ์:</b> หลอดเลือดดำและน้ำเหลืองถูกกดก่อน → รังไข่บวมคั่งเลือด → หลอดเลือดแดงตัน → <b>ขาดเลือดและ gangrene</b> · อาการคือปวดท้องน้อยข้างเดียวทันที มักคลื่นไส้อาเจียน</p><p><b>เทียบความถี่:</b></p><ul><li><b>Torsion ราว 3–16%</b> พบบ่อยที่สุด</li><li><b>Rupture ราว 1–4%</b> ของในถุงหกทำให้เกิด chemical peritonitis</li><li><b>Malignant transformation ราว 1–2%</b> มักพบหลังหมดระดู</li><li><b>Infection ราว 1%</b></li></ul><p>แยกจาก endometrioma ที่มักมีพังผืดยึด จึงบิดขั้วน้อยกว่า</p>",
+    "points": [
+     "Torsion / twisted ของก้อนหรือรังไข่"
+    ],
+    "kw": [
+     [
+      "torsion|twist|บิดขั้ว|บิด"
+     ]
+    ]
+   },
+   {
+    "sid": "3",
+    "gray": "จงบอกวิธีการรักษา",
+    "q": "State the treatment.",
+    "tags": [
+     "gyn"
+    ],
+    "marks": 5,
+    "ctx": "รูปเดิม ไม่ได้บอกอายุหรือสภาพเนื้อรังไข่",
+    "qx": "ชื่อการผ่าตัด พร้อมเงื่อนไขว่าใช้เมื่อไร",
+    "rubric": "<b>ได้</b>: ovarian cystectomy หรือ salpingo-oophorectomy · <b>บางส่วน</b>: ตอบว่าผ่าตัดโดยไม่บอกชื่อหัตถการ · <b>ไม่ได้</b>: ให้ยาคุมกำเนิด ยาปฏิชีวนะ หรือเจาะดูดอย่างเดียว",
+    "key": "Ovarian cystectomy (ถ้ารังไข่ยังดี) / salpingo-oophorectomy (ถ้า gangrene)",
+    "ans": "<b>Ovarian cystectomy</b> เมื่อรังไข่ยังดี หรือ <b>salpingo-oophorectomy</b> เมื่อเนื้อรังไข่ตายแล้ว หมดระดูแล้ว หรือไม่เหลือเนื้อดีให้เก็บ แล้วส่งตรวจพยาธิวิทยา",
+    "exp": "<p><b>หลักเลือก:</b> ถุงมีผมและไขมันจริง จึงไม่ยุบเองและยาไม่ได้ผล ต้อง<b>เอาผนังถุงออกทั้งหมด</b> ส่วนจะเก็บรังไข่ไหมดูที่อายุและสภาพเนื้อเยื่อ</p><ul><li><b>Ovarian cystectomy:</b> วัยเจริญพันธุ์และเลาะถุงออกได้หมด เก็บฮอร์โมนกับไข่ไว้ได้</li><li><b>Salpingo-oophorectomy:</b> เนื้อตายจริง หมดระดู ไม่เหลือเนื้อรังไข่ดี หรือสงสัยมะเร็ง</li><li><b>กรณีบิดขั้ว:</b> คลายขั้ว (detorsion) ก่อน แล้วประเมินใหม่ · <b>สีคล้ำอย่างเดียวไม่ใช่ข้อบ่งชี้ให้ตัด</b> เพราะรังไข่ส่วนใหญ่ฟื้นหลังคลายขั้ว ACOG CO 783 (2019) แนะนำให้เก็บรังไข่ไว้ในวัยรุ่น</li><li><b>เทคนิค:</b> ใส่ถุงเก็บชิ้นเนื้อ และล้างช่องท้องมาก ๆ เมื่อมี sebum หก</li></ul><p>ก้อนเล็ก ไม่มีอาการ ภาพตรงแบบ เฝ้าติดตามด้วย ultrasound ได้</p>",
+    "points": [
+     {
+      "label": "การผ่าตัดอย่างใดอย่างหนึ่ง",
+      "any": [
+       "Ovarian cystectomy",
+       "Salpingo-oophorectomy"
+      ],
+      "need": 1
+     }
+    ],
+    "kw": [
+     [
+      [
+       "cystectom|เลาะ(ถุงน้ำ|ซีสต์|ซีสท์|ก้อน)|ตัด(เฉพาะ)?(ถุงน้ำ|ซีสต์)"
+      ],
+      [
+       "oo?phorectom|\\bL?R?SO\\b|ตัดรังไข่|ตัดปีกมดลูก"
+      ]
+     ]
+    ]
+   },
+   {
+    "sid": "1b",
+    "gray": "จงให้การวินิจฉัย",
+    "q": "Give the diagnosis.",
+    "tags": [
+     "gyn"
+    ],
+    "marks": 5,
+    "ctx": "รูปก้อนถุงน้ำที่ผ่าเปิดบนพื้นดำ เห็นผนังและของข้างใน",
+    "qx": "ชื่อโรค 1 โรค (5 คะแนน)",
+    "rubric": "<b>ได้</b>: mature cystic teratoma of ovary หรือ dermoid cyst · <b>บางส่วน</b>: ตอบ teratoma หรือ germ cell tumor โดยไม่บอกว่า mature · <b>ไม่ได้</b>: ตอบถุงน้ำชนิดอื่นที่ไม่มีผม เช่น endometrioma หรือ cystadenoma",
+    "key": "Mature cystic teratoma of ovary / Dermoid cyst (5 คะแนน) · ลายมือ: ddx กับโรค calculi, acute appendicitis · เจอในหญิงวัยเจริญพันธุ์",
+    "ans": "<b>Mature cystic teratoma of the ovary (dermoid cyst)</b>",
+    "exp": "<p><b>เห็นอะไรถึงบอกได้:</b></p><ul><li><b>เส้นผมยาวเป็นปอย</b>ในโพรงและเส้นเล็กทั่วผิวใน เป็นตัวชี้โรคที่ถุงน้ำรังไข่ชนิดอื่นไม่มี</li><li><b>โพรงเดียว ผนังหนา</b> ผิวในมันจาก sebum</li><li><b>ปุ่มนูนจากผนังด้านล่าง</b> ที่ผมงอกออกมา คือ Rokitansky protuberance</li></ul><p><b>กลไก:</b> germ cell เจริญเป็นเนื้อเยื่อโตเต็มที่ เด่นที่ ectoderm จึงได้ผิวหนัง ผม ต่อมไขมัน และฟัน · พบบ่อยในวัยเจริญพันธุ์</p><p><b>แยกจาก:</b> endometrioma มีของเหลวสีช็อกโกแลต · mucinous cystadenoma หลายห้องมีเมือก · <b>immature teratoma</b> มักเป็นเนื้อตันและเห็น neuroepithelium จากกล้องจุลทรรศน์</p><p><b>ที่จดเรื่อง calculi กับ appendicitis:</b> ใช้เมื่อก้อนบิดขั้วแล้วปวดเฉียบพลัน จึงต้องแยกจากนิ่วในท่อไตและไส้ติ่งอักเสบ</p>",
+    "points": [
+     "Mature cystic teratoma / dermoid cyst"
+    ],
+    "kw": [
+     [
+      "dermoid|teratoma|เดอร์มอยด์|เทอราโทมา|เทราโตมา"
+     ]
+    ]
+   }
+  ],
+  "interp": "ใช้รูปก้อนผ่าเปิดรูปเดียวถาม<b>การวินิจฉัย ภาวะแทรกซ้อนที่พบบ่อย และการผ่าตัด</b> จุดชี้โรคคือเส้นผมกับปุ่มนูนที่ผนัง เมื่อได้ชื่อโรคแล้วคำตอบส่วนอื่นตามมาเป็นชุดเดียวกัน",
+  "trap": "คนมักตอบ<b>มะเร็งหรือถุงแตก</b>เป็นภาวะแทรกซ้อนที่พบบ่อย ทั้งที่พบน้อยกว่า torsion ชัดเจน · เมื่อถูกถามให้บรรยายด้วย การเขียนแค่ชื่อโรคจะขาดส่วน<b>ผนังหนาโพรงเดียว ผม sebum และ Rokitansky protuberance</b>",
+  "summary": [
+   "ลักษณะ gross: <b>unilocular thick-walled cyst</b> มีผม sebum และ Rokitansky protuberance",
+   "<b>Rokitansky protuberance</b> = ปุ่มนูนจากผนังที่ผมงอก และเป็นที่อยู่ของฟันหรือกระดูก ต้องตัดตรวจทางพยาธิวิทยา",
+   "ภาวะแทรกซ้อนที่พบบ่อยสุดคือ <b>torsion ราว 3–16%</b> เพราะก้อนหนักและไม่มีพังผืดยึด",
+   "พบน้อยกว่า: <b>rupture 1–4% · มะเร็ง 1–2% · ติดเชื้อ 1%</b>",
+   "Torsion = ปวดท้องน้อยข้างเดียวทันที มีคลื่นไส้อาเจียน <b>ต้องผ่าตัดฉุกเฉิน</b> และตรวจ hCG ก่อนเสมอ",
+   "รังไข่ยังดี → <b>ovarian cystectomy</b> · เนื้อตายจริงหรือหมดระดู → <b>salpingo-oophorectomy</b>",
+   "รังไข่สีคล้ำหลังบิดขั้ว<b>ยังฟื้นได้</b> ให้คลายขั้วและประเมินก่อนตัดสินใจตัด"
+  ],
+  "opinion": "เห็นด้วยกับคีย์ทุกส่วน <b>ความมั่นใจสูง</b> · จุดที่ต้องเสริมคือคีย์ให้ตัดเมื่อ gangrene แต่แนวทางใหม่ เช่น ACOG CO 783 (2019) เน้น <b>detorsion และเก็บรังไข่</b>แม้สีคล้ำ จะตัดเมื่อเนื้อตายชัดเจนเท่านั้น",
+  "mnemonic": "<b>“T-R-I-M”</b> — Torsion (บ่อยสุด), Rupture, Infection, Malignant change",
+  "variants": [
+   "หญิง 22 ปี มี dermoid 8 cm ปวดท้องน้อยขวาทันที อาเจียน → <b>ovarian torsion ผ่าตัดฉุกเฉิน</b>",
+   "ส่องกล้องพบรังไข่บิดขั้วสีคล้ำในหญิง 20 ปี → <b>detorsion และเก็บรังไข่</b>",
+   "Dermoid แตกเอง ท้องแข็งทั่ว ๆ → <b>chemical peritonitis ผ่าตัดและล้างช่องท้อง</b>",
+   "ปุ่มนูนที่ผนังซึ่งพบฟันได้เรียกว่าอะไร → <b>Rokitansky protuberance (dermoid plug)</b>"
+  ],
+  "guide": "ACOG PB 174 (2016) Evaluation and Management of Adnexal Masses · ACOG CO 783 (2019) Adnexal Torsion in Adolescents · Berek & Novak's Gynecology 17th ed. (2025) · Williams Gynecology 4th ed. (2020)",
+  "notes": "<b>คำถาม:</b> (1) จงบรรยายลักษณะที่เห็น และให้การวินิจฉัย (2) จงบอกภาวะแทรกซ้อนที่พบได้บ่อย (3) จงบอกวิธีการรักษา · ไม่มีโจทย์นำ มีแต่รูป<br><b>หัวเรื่องหน้าเฉลย:</b> Dermoid cyst — gross &amp; complication<br><b>เฉลย (1):</b> Mature cystic teratoma (dermoid cyst): unilocular thick-walled cyst ภายในมี hair, sebum และ Rokitansky protuberance (nodule) · เกณฑ์/หมายเหตุ: 5 คะแนน · อาจพบฟันหรือกระดูกบริเวณ Rokitansky nodule<br><b>เฉลย (2):</b> Torsion (twisted) ของก้อน/รังไข่ · เกณฑ์/หมายเหตุ: บิดจนขาดเลือด → gangrene · อื่น ๆ: rupture (chemical peritonitis), infection, malignant transformation (พบน้อย)<br><b>เฉลย (3):</b> Ovarian cystectomy (ถ้ารังไข่ยังดี) / salpingo-oophorectomy (ถ้า gangrene)<br><b>แบบที่ถามในไฟล์แยก:</b> จงให้การวินิจฉัย → Mature cystic teratoma of ovary / Dermoid cyst (5 คะแนน) · ลายมือ: ddx กับโรค calculi, acute appendicitis · เจอในหญิงวัยเจริญพันธุ์ · Tx: salpingo-oophorectomy (ถ้าเกิด gangrene ไปแล้ว), ovarian cystectomy (เลาะออกได้หมด) · Twist หรือ torsion ของตัวก้อนหรือรังไข่ (5 คะแนน) → มี acute pelvic pain<br><b>รูป:</b> ถุงโพรงเดียวผนังหนาสีครีมบนพื้นดำ ผิวในมัน มีเส้นผมกระจายและปอยผมดำโค้งข้ามโพรง ขอบล่างมีปุ่มนูนสีเหลืองที่มีผมงอก<br><b>ที่ปรับในเว็บ:</b> แปลโจทย์เป็นอังกฤษ เติมโจทย์นำสั้น ๆ และเพิ่มตัวเลขความถี่ของภาวะแทรกซ้อนกับแนวทางเก็บรังไข่"
+ },
+ {
+  "id": "5.3",
+  "tags": [
+   "gyn"
+  ],
+  "title": "Ovarian torsion: twisted ovarian cyst",
+  "stem": "The picture is shown below.",
+  "gray": "",
+  "subs": [
+   {
+    "sid": "1",
+    "gray": "จงให้การวินิจฉัยโรคนี้",
+    "q": "Give the diagnosis.",
+    "tags": [
+     "gyn"
+    ],
+    "marks": 5,
+    "ctx": "ภาพในอุ้งเชิงกรานจากการส่องกล้อง เห็นก้อนและเนื้อเยื่อที่ต่อกับก้อน",
+    "qx": "ชื่อโรค 1 โรค ต้องบอกทั้งว่าเป็นก้อนรังไข่และเกิดอะไรกับก้อน",
+    "rubric": "<b>ได้</b>: twisted ovarian cyst/tumor หรือ ovarian torsion ไม่บังคับบอกข้าง · <b>บางส่วน</b>: ตอบ ovarian cyst โดยไม่บอกว่าบิดขั้ว · <b>ไม่ได้</b>: ตอบ endometrioma, ectopic pregnancy หรือ tubo-ovarian abscess",
+    "key": "Twisted (torsion) ovarian cyst / tumor · เกณฑ์/หมายเหตุ: ไม่ต้องบอกข้าง (ดูยากจากภาพ) · รอบ 402 เฉลย right twisted ovarian cyst",
+    "ans": "<b>Twisted ovarian cyst or tumor (ovarian torsion)</b> — คีย์บางรอบระบุข้างขวา (<b>twisted right ovarian cyst</b>)",
+    "exp": "<p><b>อ่านภาพ:</b></p><ul><li><b>ก้อนกลมใหญ่ผิวเรียบสีเหลืองนวล</b>ที่มีจุดเลือดออกบนผิว = ถุงน้ำหรือก้อนรังไข่ที่เริ่มคั่งเลือด</li><li><b>เนื้อเยื่อแดงม่วงเข้ม บวมมัน พาดโค้งเหนือก้อน</b> = ขั้วและปีกมดลูกที่บิดจนเลือดดำคั่ง จุดนี้คือตัวตัดสิน</li></ul><p><b>กลไก:</b> ก้อนถ่วงให้รังไข่หมุนรอบ infundibulopelvic และ utero-ovarian ligament → หลอดเลือดดำซึ่งผนังบางถูกกดก่อน จึง<b>บวมม่วงคล้ำ</b> → หลอดเลือดแดงตันจนเนื้อตาย</p><p><b>แยกจาก:</b> ectopic pregnancy พองที่ท่อนำไข่และมีเลือดในช่องท้อง · endometrioma สีน้ำเงินคล้ำและมีพังผืด · tubo-ovarian abscess มีหนองและเนื้อเยื่ออักเสบติดกัน</p><p><b>เรื่องข้าง:</b> ภาพนี้ไม่เห็นมดลูกชัด จึงบอกข้างจากรูปไม่ได้แน่ แต่ทางสถิติพบข้างขวามากกว่า เพราะข้างซ้ายมี sigmoid colon กันที่ไว้</p>",
+    "points": [
+     "Torsion / twisted",
+     "ของ ovarian cyst หรือ tumor"
+    ],
+    "kw": [
+     [
+      "torsion|twist|บิดขั้ว|บิด"
+     ],
+     [
+      "ovar|adnex|รังไข่|ปีกมดลูก"
+     ]
+    ]
+   },
+   {
+    "sid": "2",
+    "gray": "จงบอกอาการที่สำคัญของโรคนี้",
+    "q": "State the key symptom of this condition.",
+    "tags": [
+     "gyn"
+    ],
+    "marks": 5,
+    "ctx": "ภาพส่องกล้องเดิม ไม่ได้ให้ประวัติ",
+    "qx": "อาการหลัก 1 อย่าง ต้องมีทั้งความเฉียบพลัน (2 คะแนน) และตำแหน่งปวด (3 คะแนน)",
+    "rubric": "<b>ได้</b>: sudden หรือ acute + pelvic/abdominal pain · <b>บางส่วน</b>: ตอบแค่ pelvic pain ไม่บอกว่าเฉียบพลัน ได้ 3 คะแนน · <b>ไม่ได้</b>: ตอบเลือดออกทางช่องคลอด ไข้ หรือปวดประจำเดือนเป็นอาการหลัก",
+    "key": "Sudden (acute) severe pelvic / abdominal pain · เกณฑ์/หมายเหตุ: sudden 2 คะแนน + abdominal/pelvic pain 3 คะแนน · มักมีคลื่นไส้อาเจียนร่วม",
+    "ans": "<b>Sudden (acute) severe pelvic / lower abdominal pain</b> มักปวดข้างเดียวและมีคลื่นไส้อาเจียนร่วมด้วย",
+    "exp": "<p><b>ทำไมปวดทันที:</b> ขั้วรังไข่บิดแล้วหลอดเลือดถูกปิดในเวลาสั้น เนื้อรังไข่บวมตึงและ<b>ขาดเลือดเฉียบพลัน</b> จึงปวดรุนแรงฉับพลัน ต่างจากก้อนทั่วไปที่แค่หน่วง</p><ul><li><b>ปวดข้างเดียว</b> มักเริ่มหลังขยับตัวหรือออกกำลัง และอาจ<b>เป็น ๆ หาย ๆ</b> เมื่อขั้วบิดแล้วคลาย</li><li><b>คลื่นไส้อาเจียน</b> พบบ่อย มาจาก reflex ของระบบประสาทอัตโนมัติ</li><li><b>ไข้ต่ำ ๆ</b> มักมาช้า ชวนให้คิดถึงเนื้อตาย</li></ul><p><b>โรคที่ต้องแยก:</b> ectopic pregnancy (ตรวจ hCG ทุกราย) · ruptured hemorrhagic cyst · appendicitis ปวดย้ายจากรอบสะดือ · ureteric stone ปวดร้าวไปขาหนีบ · PID ไข้และตกขาว</p><p><b>ขั้นถัดไป:</b> TVS ช่วยได้ แต่ <b>Doppler ที่ยังมีเลือดไหลไม่ตัดโรคนี้ทิ้ง</b> หากสงสัยสูงให้ส่องกล้องเลย</p>",
+    "points": [
+     "Sudden / acute",
+     "Pelvic หรือ abdominal pain"
+    ],
+    "kw": [
+     [
+      "sudden|acute|abrupt|เฉียบพลัน|ทันที|ฉับพลัน|กะทันหัน"
+     ],
+     [
+      "(pelvi|abdom).{0,25}pain|pain.{0,25}(pelvi|abdom)|ปวดท้อง|ปวด.{0,12}(อุ้งเชิงกราน|ท้อง)"
+     ]
+    ]
+   }
+  ],
+  "interp": "ถาม<b>ภาวะฉุกเฉินของก้อนรังไข่จากภาพส่องกล้อง</b> ต้องอ่านให้ออกว่าขั้วบิด ไม่ใช่แค่มีก้อน แล้วเชื่อมกับ<b>อาการที่เริ่มทันที</b> ซึ่งแยกคะแนนระหว่างความเฉียบพลันกับตำแหน่งปวด",
+  "trap": "คนมักเขียนแค่ <b>pelvic pain</b> แล้วเสียคะแนนคำว่า sudden/acute ไป 2 คะแนน · อีกจุดคือตอบแค่ ovarian cyst โดยไม่บอกว่า <b>twisted</b> ให้มองที่ขั้วสีแดงม่วงบวม ไม่ใช่มองที่ตัวก้อนอย่างเดียว",
+  "summary": [
+   "<b>Ovarian torsion</b> = รังไข่หมุนรอบขั้ว กดหลอดเลือดดำก่อน แล้วจึงหลอดเลือดแดง รังไข่จึงบวมม่วงก่อนเนื้อตาย",
+   "ก้อนที่บิดบ่อยคือ <b>dermoid และถุงน้ำขนาด ≥ 5 cm</b> ที่ไม่มีพังผืดยึด จึงแกว่งรอบขั้วได้ง่าย",
+   "พบข้าง<b>ขวา</b>มากกว่า เพราะข้างซ้ายมี sigmoid colon กันที่",
+   "อาการหลัก: <b>ปวดท้องน้อยข้างเดียวทันที</b> และคลื่นไส้อาเจียน บางรายปวดเป็น ๆ หาย ๆ",
+   "ตรวจ <b>hCG ทุกราย</b> และทำ TVS · Doppler ปกติไม่ตัดโรค เพราะรังไข่มีเลือดเลี้ยงจากสองทาง",
+   "รักษา: <b>ส่องกล้องฉุกเฉิน detorsion ± cystectomy</b> เก็บรังไข่ไว้ในวัยเจริญพันธุ์",
+   "ตัดปีกมดลูกเมื่อ<b>เนื้อตายชัด หมดระดู หรือสงสัยมะเร็ง</b> ไม่ใช่เพราะสีคล้ำอย่างเดียว"
+  ],
+  "opinion": "เห็นด้วยกับคีย์ <b>ความมั่นใจสูง</b>เรื่องโรคและอาการ · เรื่องข้าง<b>ความมั่นใจต่ำ</b> เพราะรูปไม่มีจุดอ้างอิง คีย์บางรอบให้ข้างขวา ส่วนไฟล์รวมไม่บังคับ · สีม่วงคล้ำอยู่ที่ขั้วเป็นหลัก ตัวก้อนออกเหลืองนวล",
+  "mnemonic": "<b>“บิดปุ๊บ ปวดปั๊บ อ้วกตาม”</b> — torsion = sudden pain + vomiting",
+  "variants": [
+   "หญิง 25 ปี ปวดท้องน้อยขวาทันที อาเจียน hCG ลบ TVS พบก้อน 7 cm → <b>ovarian torsion</b>",
+   "Doppler ยังเห็นเลือดไหลในรังไข่ แต่อาการเข้าได้มาก → <b>ยังไม่ตัดโรค ทำ diagnostic laparoscopy</b>",
+   "หลังคลายขั้วแล้วรังไข่ยังคล้ำในหญิง 19 ปี → <b>เก็บรังไข่และติดตามด้วย ultrasound</b>",
+   "ปวดท้องน้อยเฉียบพลัน hCG บวก ไม่พบถุงในมดลูก → <b>คิดถึง ectopic pregnancy ก่อน</b>"
+  ],
+  "guide": "ACOG CO 783 (2019) Adnexal Torsion in Adolescents · ACOG PB 174 (2016) Evaluation and Management of Adnexal Masses · Berek & Novak's Gynecology 17th ed. (2025) · Williams Gynecology 4th ed. (2020)",
+  "notes": "<b>คำถาม:</b> (1) จงให้การวินิจฉัยโรคนี้ (2) จงบอกอาการที่สำคัญของโรคนี้ · ไม่มีโจทย์นำ มีแต่รูป<br><b>หัวเรื่องหน้าเฉลย:</b> Twisted ovarian cyst<br><b>เฉลย (1):</b> Twisted (torsion) ovarian cyst / tumor · เกณฑ์/หมายเหตุ: ไม่ต้องบอกข้าง (ดูยากจากภาพ) · รอบ 402 เฉลย right twisted ovarian cyst<br><b>เฉลย (2):</b> Sudden (acute) severe pelvic / abdominal pain · เกณฑ์/หมายเหตุ: sudden 2 คะแนน + abdominal/pelvic pain 3 คะแนน · มักมีคลื่นไส้อาเจียนร่วม<br><b>จุดเน้น:</b> ภาพ laparoscopy: ก้อนรังไข่สีคล้ำ/ม่วงจากเลือดคั่ง และเห็นขั้ว (pedicle) บิดเป็นเกลียว — เป็นภาวะฉุกเฉินที่ต้องผ่าตัด detorsion ± cystectomy<br><b>คีย์ในไฟล์แยก:</b> Twisted right ovarian cyst or tumor · Acute pelvic pain หรือ Sudden pelvic pain<br><b>รูป:</b> ภาพส่องกล้อง ก้อนกลมสีเหลืองนวลมีจุดเลือดออก มีเนื้อเยื่อแดงม่วงเข้มบวมพาดโค้งด้านบนและด้านข้างของก้อน<br><b>ที่ปรับในเว็บ:</b> แปลโจทย์เป็นอังกฤษ เติมโจทย์นำสั้น ๆ และอธิบายว่าสีม่วงอยู่ที่ขั้วเป็นหลักตามที่เห็นในรูป"
+ }
+]

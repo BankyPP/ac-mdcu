@@ -1,0 +1,277 @@
+[
+ {
+  "set": "MDCU77",
+  "ro": "RoC",
+  "file": "O77CQ",
+  "kfile": "O77CK",
+  "page": 8,
+  "page2": "9",
+  "orig": "19",
+  "stem": "Each of the following women is recently postmenopausal. Which of them is the most appropriate candidate for systemic oral hormone replacement therapy?",
+  "gray": "Hormone replacement candidate — A. 50 y/o female with maternal Hx of MI at age 59 B. 50 y/o female with idiopathic osteopenia at lumbar L1-L4 with benign cystic breast lesion C. ….with TG>250 D. ….with active liver disease",
+  "opts": [
+   "A 50-year-old woman whose mother had a myocardial infarction at age 59",
+   "A 50-year-old woman with idiopathic osteopenia at L1 to L4 and a benign cystic breast lesion",
+   "A 50-year-old woman with a fasting triglyceride level above 250 mg/dL",
+   "A 50-year-old woman with active liver disease",
+   "A 50-year-old woman with a previous deep vein thrombosis"
+  ],
+  "ans": 1,
+  "key": "ไม่มีเฉลยในไฟล์ (เฉลยโดย Claude)",
+  "notes": "แถว 19 ของไฟล์คีย์ว่างทั้งช่องเฉลยและคำอธิบาย · ช้อย C, D ในไฟล์มีแค่ท้ายประโยค (\"….with TG>250\", \"….with active liver disease\") เว็บเติมอายุ 50 ปีให้เหมือนช้อยอื่น · เติมในโจทย์ว่าเพิ่งหมดประจำเดือนและเป็นยากิน · ช้อย E เติมเอง",
+  "tp": "Puberty, amenorrhea & menopause",
+  "tg": [
+   "Menopause"
+  ],
+  "flag": "⚠ recall ไม่ครบ — ช้อย C, D จดมาแค่บางส่วน และคีย์ข้อนี้เว้นว่าง"
+ },
+ {
+  "set": "MDCU77",
+  "ro": "RoC",
+  "file": "O77CQ",
+  "kfile": "O77CK",
+  "page": 8,
+  "page2": "-",
+  "orig": "19.1",
+  "stem": "Which of the following is an absolute contraindication to amniotomy?",
+  "gray": "Absolute contraindication of amniotomy — Transverse lie",
+  "opts": [
+   "Polyhydramnios",
+   "Group B streptococcal colonization",
+   "Transverse lie",
+   "Previous low transverse cesarean delivery",
+   "Fetal macrosomia"
+  ],
+  "ans": 2,
+  "key": "ไม่มีเฉลยในไฟล์ (เฉลยโดย Claude) — ผู้จดใส่คำตอบไว้: Transverse lie",
+  "notes": "แถวไม่มีเลขข้อ ไม่มีในไฟล์คีย์ · ต้นฉบับมีคำตอบเดียวในช่องตัวเลือกคือ \"Transverse lie\" · ช้อยอื่นเติมเอง",
+  "tp": "Postterm & induction of labor",
+  "tg": [
+   "Induction of labor",
+   "Labor"
+  ]
+ },
+ {
+  "set": "MDCU77",
+  "ro": "RoC",
+  "file": "O77CQ",
+  "kfile": "O77CK",
+  "page": 8,
+  "page2": "-",
+  "orig": "19.2",
+  "stem": "A 28-year-old primigravida at 39 weeks of gestation has a prolonged second stage of labor. The pelvis is adequate and uterine contractions are adequate. The cervix is fully dilated, and the fetal head is in left occiput transverse position at station +2. The fetal heart rate tracing is normal. What is the most appropriate management?",
+  "gray": "Prolonged second stage of labor, Pelvic adequate, UC adequate, LOT station 2+ ทำไงดี — V/E",
+  "opts": [
+   "Cesarean delivery",
+   "Oxytocin augmentation",
+   "Outlet forceps delivery",
+   "Vacuum extraction",
+   "Fundal pressure"
+  ],
+  "ans": 3,
+  "key": "ไม่มีเฉลยในไฟล์ (เฉลยโดย Claude) — ผู้จดใส่คำตอบไว้: V/E",
+  "notes": "แถวไม่มีเลขข้อ ไม่มีในไฟล์คีย์ · ช่องตัวเลือกเขียนคำตอบเดียวว่า \"V/E\" · เติมอายุ ครรภ์แรก 39 สัปดาห์ ปากมดลูกเปิดหมด และ FHR ปกติ · ช้อยอื่นเติมเอง",
+  "tp": "Normal & abnormal labor",
+  "tg": [
+   "Labor",
+   "Operative delivery"
+  ]
+ },
+ {
+  "set": "MDCU77",
+  "ro": "RoC",
+  "file": "O77CQ",
+  "kfile": "O77CK",
+  "page": 8,
+  "page2": "9",
+  "orig": "20",
+  "stem": "A fetus is in left occiput transverse position at station +2. If forceps are applied, what is this type of forceps delivery called?",
+  "gray": "เด็กท่า LOT station 2+ ใช้ forceps apply จะเรียกว่าอะไร — A. Deep forceps B. High forceps",
+  "opts": [
+   "Deep forceps",
+   "High forceps",
+   "Low forceps",
+   "Midforceps",
+   "Outlet forceps"
+  ],
+  "ans": 2,
+  "key": "C Low forceps (คีย์ในไฟล์ Key 77C เขียน \"Low forceps\" ไม่ระบุตัวอักษร)",
+  "notes": "ไฟล์โจทย์จดช้อยมาแค่ A. Deep forceps, B. High forceps · คีย์ 77C: \"Low forceps\" พร้อมสไลด์ Low Forceps Extraction ACOG (1988): 1) Outlet — ศีรษะลงต่ำถึงบริเวณฝีเย็บ มองเห็นศีรษะโดยไม่ต้องแหวก labia แนว sagittal suture อยู่แนวตรงหน้าหลังหรือเอียงไม่เกิน 45 องศา · 2) Low (ไฮไลต์เหลือง) — ศีรษะลงมาถึงระดับ +2 หรือต่ำกว่า แบ่งเป็นเอียงน้อยกว่า 45 องศา และมากกว่า 45 องศา · 3) Mid — ศีรษะ engage แล้วแต่ยังสูงกว่า +2 · high คือศีรษะยังไม่ engage ไม่ใช้แล้ว · ช้อย C–E เว็บเติม",
+  "tp": "Normal & abnormal labor",
+  "tg": [
+   "Operative delivery",
+   "Labor"
+  ],
+  "kimg": [
+   "kob77c_20"
+  ],
+  "flag": "⚠ recall ไม่ครบ — ช้อยในไฟล์มีแค่ deep กับ high คำตอบตามคีย์ (low) เว็บเติมเป็นช้อย C"
+ },
+ {
+  "set": "MDCU77",
+  "ro": "RoC",
+  "file": "O77CQ",
+  "kfile": "O77CK",
+  "page": 8,
+  "page2": "9",
+  "orig": "21",
+  "stem": "An ultrasound image of a twin pregnancy in the second trimester is shown. Which of the following is a specific complication of this type of twin pregnancy?",
+  "gray": "(ภาพ ultrasound แฝด A และ B) ให้ภาพ A มาแล้วถามว่า specific condition ที่เป็นไปได้ — A. Cord entanglement B. TTTS C. TOPS D. TAPS",
+  "opts": [
+   "Cord entanglement",
+   "Twin-twin transfusion syndrome",
+   "Twin oligohydramnios-polyhydramnios sequence",
+   "Twin anemia-polycythemia sequence",
+   "Selective fetal growth restriction"
+  ],
+  "ans": 0,
+  "key": "A Cord entanglement (คีย์ในไฟล์ Key 77C)",
+  "notes": "ไฟล์แปะภาพคู่ A, B และบอกว่าข้อสอบให้ภาพ A · ภาพ A: ลำตัวทารกสองคนอยู่ชิดกันในน้ำคร่ำเดียวกัน ไม่เห็นเยื่อกั้น · ภาพ B: color Doppler เห็นสายสะดือพันกัน (เว็บตัดออกเพราะข้อสอบให้แค่ภาพ A และภาพ B บอกคำตอบ) · คีย์ 77C: \"A — MCMA มีโอกาสเกิด cord entanglement ได้\" · ช้อย E เติมเอง",
+  "tp": "Multifetal gestation & amniotic fluid",
+  "tg": [
+   "Multifetal"
+  ],
+  "img": [
+   "qob77c_21"
+  ],
+  "kimg": [
+   "kob77c_21"
+  ]
+ },
+ {
+  "set": "MDCU77",
+  "ro": "RoC",
+  "file": "O77CQ",
+  "kfile": "O77CK",
+  "page": 8,
+  "page2": "-",
+  "orig": "21.1",
+  "stem": "A 45-year-old woman has bothersome urine leakage when she coughs or sneezes. She has no urgency or nocturia. Urinalysis is normal, and there is no pelvic organ prolapse. What is the most appropriate initial management?",
+  "gray": "Stress incontinence Management — Pelvic floor exercise",
+  "opts": [
+   "Midurethral sling",
+   "Oxybutynin",
+   "Pelvic floor muscle exercise",
+   "Vaginal estrogen",
+   "Timed voiding every 2 hours"
+  ],
+  "ans": 2,
+  "key": "ไม่มีเฉลยในไฟล์ (เฉลยโดย Claude) — ผู้จดใส่คำตอบไว้: Pelvic floor exercise",
+  "notes": "แถวไม่มีเลขข้อ ไม่มีในไฟล์คีย์ · ต้นฉบับมีแค่ \"Stress incontinence Management\" กับคำตอบ \"Pelvic floor exercise\" · เติมเคสหญิง 45 ปี และคำว่า initial · ช้อยอื่นเติมเอง",
+  "tp": "Pelvic organ prolapse & incontinence",
+  "tg": [
+   "Pelvic floor"
+  ],
+  "flag": "⚠ recall ไม่ครบ — ไฟล์ไม่มีเคส เว็บเติมเคสและคำว่า initial เพื่อให้มีคำตอบเดียว"
+ },
+ {
+  "set": "MDCU77",
+  "ro": "RoC",
+  "file": "O77CQ",
+  "kfile": "O77CK",
+  "page": 8,
+  "page2": "-",
+  "orig": "21.2",
+  "stem": "A newborn has Erb palsy after a delivery complicated by shoulder dystocia. Which nerve roots are injured?",
+  "gray": "Erb palsy จาก nerve root ไหนพัง — C5-C6",
+  "opts": [
+   "C3 and C4",
+   "C5 and C6",
+   "C7 alone",
+   "C8 and T1",
+   "C5 through T1"
+  ],
+  "ans": 1,
+  "key": "ไม่มีเฉลยในไฟล์ (เฉลยโดย Claude) — ผู้จดใส่คำตอบไว้: C5-C6",
+  "notes": "แถวไม่มีเลขข้อ ไม่มีในไฟล์คีย์ · ช่องตัวเลือกเขียนคำตอบเดียวว่า \"C5-C6\" · เติมบริบทว่าไหล่ติดตอนคลอด · ช้อยอื่นเติมเอง",
+  "tp": "Neonate & lactation",
+  "tg": [
+   "Neonate",
+   "Operative delivery"
+  ]
+ },
+ {
+  "set": "MDCU77",
+  "ro": "RoC",
+  "file": "O77CQ",
+  "kfile": "O77CK",
+  "page": 8,
+  "page2": "-",
+  "orig": "21.3",
+  "stem": "Which of the following is a contraindication to aerobic exercise during pregnancy?",
+  "gray": "Contraindication of aerobic exercise in pregnancy — Premature labor in this preg",
+  "opts": [
+   "Previous low transverse cesarean delivery",
+   "Well-controlled gestational diabetes mellitus",
+   "Prepregnancy body mass index of 32 kg/m²",
+   "Premature labor in the current pregnancy",
+   "One previous first-trimester miscarriage"
+  ],
+  "ans": 3,
+  "key": "ไม่มีเฉลยในไฟล์ (เฉลยโดย Claude) — ผู้จดใส่คำตอบไว้: Premature labor in this preg",
+  "notes": "แถวไม่มีเลขข้อ ไม่มีในไฟล์คีย์ · ช่องตัวเลือกเขียนคำตอบเดียวว่า \"Premature labor in this preg\" · ช้อยอื่นเติมเอง",
+  "tp": "Antenatal care & prenatal diagnosis",
+  "tg": [
+   "ANC",
+   "Preterm & PROM"
+  ]
+ },
+ {
+  "set": "MDCU77",
+  "ro": "RoC",
+  "file": "O77CQ",
+  "kfile": "O77CK",
+  "page": 8,
+  "page2": "9",
+  "orig": "22",
+  "stem": "A 30-year-old woman at 26 weeks of gestation has two abnormal values on a 100-g oral glucose tolerance test. Her fasting plasma glucose is normal, and her 2-hour postprandial glucose is 110 mg/dL. What is the most appropriate management?",
+  "gray": "ทำ 100g OGTT มีค่าผิดปกติ 2 ค่า, 2hr postprandial glucose ได้ 110 mg/dl ถามว่า Manage ไง — A. Diet control B. Insulin injection",
+  "opts": [
+   "Diet control",
+   "Insulin injection",
+   "Metformin",
+   "Repeat 100-g OGTT at 32 weeks",
+   "Routine antenatal care only"
+  ],
+  "ans": 0,
+  "key": "A Diet control (คีย์ในไฟล์ Key 77C)",
+  "notes": "โจทย์คร่อมหน้า 8–9 ของ PDF · คีย์ 77C: \"A — 2hr postprandial glucose ได้ 110 mg/dl &lt; 120 ยังไม่ใช่ GDM A2\" · เติมอายุ 26 สัปดาห์ และ fasting ปกติ · ช้อย C–E เติมเอง",
+  "tp": "Medical diseases in pregnancy",
+  "tg": [
+   "Medical disease in pregnancy",
+   "ANC"
+  ],
+  "kimg": [
+   "kob77c_22"
+  ]
+ },
+ {
+  "set": "MDCU77",
+  "ro": "RoC",
+  "file": "O77CQ",
+  "kfile": "O77CK",
+  "page": 9,
+  "page2": "9",
+  "orig": "23",
+  "stem": "Which of the following parameters represents frequency data?",
+  "gray": "Which parameters show the frequency data — A. Contraceptive prevalence B. Relative risk",
+  "opts": [
+   "Contraceptive prevalence",
+   "Relative risk",
+   "Odds ratio",
+   "Attributable risk",
+   "Hazard ratio"
+  ],
+  "ans": 0,
+  "key": "A Contraceptive prevalence (คีย์ในไฟล์ Key 77C)",
+  "notes": "คีย์ 77C: \"A — Frequency ก็น่าจะต้อง prevalence\" · ไฟล์โจทย์มีช้อย A, B · ช้อย C–E เติมเอง",
+  "tp": "Ethics, epidemiology & others",
+  "tg": [
+   "Ethics & epidemiology",
+   "Contraception"
+  ],
+  "kimg": [
+   "kob77c_23"
+  ]
+ }
+]

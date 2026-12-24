@@ -1,0 +1,582 @@
+{
+ "SI134|Ro401–404|CV1": {
+  "interp": "EKG 12 lead พร้อม rhythm strip lead II เป็น <b>regular narrow-complex tachycardia</b> rate ราว 150/min ระหว่าง QRS เห็นคลื่นขึ้นลงต่อเนื่องไม่มี isoelectric baseline — ถามชนิดจังหวะ ต้องแยก atrial flutter, SVT, AF, VT และ AV block ด้วย rate ความสม่ำเสมอ ความกว้าง QRS และสิ่งที่อยู่ระหว่าง QRS",
+  "why": "ในรูป R–R สม่ำเสมอ ห่างกันราว <b>2 ช่องใหญ่</b> (300 ÷ 2 = <b>~150/min</b>) นับ QRS ใน rhythm strip 10 วินาทีได้ราว 25 ตัว QRS แคบ (&lt;120 ms) และใน <b>II, III, aVF</b> baseline ระหว่าง QRS เป็นคลื่นต่อเนื่องแบบฟันเลื่อยไม่มีช่วงแบนราบ มีคลื่นสองลูกต่อหนึ่ง QRS (ลูกหนึ่งจมอยู่ใน ST/T) = <b>typical atrial flutter with 2:1 AV block</b> · กลไกคือ <b>macro-reentry รอบ tricuspid annulus</b> ผ่าน cavotricuspid isthmus (CTI) แบบทวนเข็มนาฬิกา ให้ atrial rate ~300/min และ AV node นำไฟได้ครึ่งเดียว ventricular rate จึง<b>คงที่ใกล้ 150</b> · flutter wave เป็น<b>ลบ</b>ใน inferior leads และบวกใน V1 · กฎจำ: regular narrow tachycardia ที่ rate 150 พอดีให้สงสัย flutter 2:1 ไว้ก่อนเสมอ ถ้าไม่แน่ใจให้ adenosine หรือ vagal maneuver เพื่อเพิ่ม AV block ชั่วคราว จะเห็น flutter wave ชัดขึ้นแต่จังหวะไม่หยุด · การรักษา: unstable → synchronized cardioversion (ใช้พลังงานต่ำ 50–100 J ได้ผลดี) · stable → rate control ด้วย β-blocker หรือ diltiazem/verapamil · ป้องกันซ้ำด้วย <b>CTI ablation</b> (สำเร็จ &gt;90%) · ความเสี่ยง stroke ใช้ CHA2DS2-VA และ anticoagulation เหมือน AF · ไฟล์ SI134 เฉลย <b>D Atrial flutter</b> โดยเขียนว่า <b>\"Regular narrow-complex tachycardia at ~150/min with saw-tooth flutter waves best seen in II, III, aVF\"</b> = typical flutter 2:1 (atrial rate ~300)",
+  "wrong": {
+   "A": "VT เป็น <b>wide-complex tachycardia</b> (QRS ≥120 ms) เกิดจาก ventricle เอง มี AV dissociation, capture/fusion beat และ precordial concordance — รูปนี้ QRS แคบทุก lead จึงตัดทิ้งได้ทันที · จะถูกถ้าเป็นชายอายุ 62 ปี เคยมี anterior MI ใจสั่นหน้ามืด EKG regular rate 170 QRS กว้าง 160 ms มี capture beat ใน rhythm strip",
+   "B": "AV block คือการนำไฟจาก atrium ลง ventricle ช้าหรือหลุด ทำให้ PR ยาว, P wave ไม่ตาม QRS หรือ ventricular rate ช้า — flutter 2:1 ก็มี AV block ทางสรีรวิทยาอยู่ แต่ชื่อจังหวะหลักคือ flutter ไม่ใช่ AV block และ rate 150 ไม่ใช่ภาพ bradycardia · จะถูกถ้าเป็นหญิงอายุ 78 ปี หน้ามืดหมดสติ HR 36 EKG เห็น P wave rate 80 เดินอิสระไม่สัมพันธ์กับ wide QRS escape (complete heart block)",
+   "C": "SVT (AVNRT/AVRT) เป็น regular narrow tachycardia เหมือนกัน แต่ rate มัก <b>180–220</b> P wave จมใน QRS หรือเห็นเป็น pseudo-r' ใน V1 และ baseline ระหว่าง QRS แบนราบ ไม่มีคลื่นฟันเลื่อย · adenosine ทำให้ SVT หยุดทันที แต่ flutter ไม่หยุด · จะถูกถ้าเป็นหญิงอายุ 28 ปี ใจสั่นเริ่มและหยุดทันที HR 195 regular narrow QRS ไม่เห็น P wave baseline เรียบ และหยุดหลังทำ modified Valsalva",
+   "E": "AF ไม่มี organized atrial activity มีแต่ fibrillatory wave เล็กไม่สม่ำเสมอ ventricular response เป็น <b>irregularly irregular</b> — รูปนี้ R–R สม่ำเสมอตลอด strip จึงไม่ใช่ (ระวัง flutter with variable block ก็ irregular ได้ แต่ยังเห็นฟันเลื่อย) · จะถูกถ้าเป็นชายอายุ 74 ปี HT ใจสั่นเหนื่อย EKG narrow QRS rate 130 R–R ไม่สม่ำเสมอเลย ไม่เห็น P wave baseline ยุกยิก"
+  },
+  "trap": "คนเลือก SVT เพราะเห็น regular narrow tachycardia แล้วไม่ได้นับ rate และไม่ได้มองหาคลื่นใน inferior leads เพราะ flutter wave ลูกหนึ่งซ่อนอยู่ใน QRS/T จึงดูเหมือน P หาย — วิธีแยกคือ<b>วัด rate ก่อน</b> ถ้าคงที่ใกล้ 150 ให้ส่อง II, III, aVF และ V1 หา baseline ที่ไม่แบน (คว่ำกระดาษหรือหาคลื่นที่ระยะห่างเท่ากันครึ่งหนึ่งของ R–R) · ยังไม่แน่ใจ → adenosine เปิดเผย flutter wave",
+  "summary": [
+   "Regular narrow-complex tachycardia rate <b>คงที่ ~150/min</b> + sawtooth ใน II, III, aVF = <b>typical atrial flutter with 2:1 block</b> (atrial rate ~300)",
+   "Typical (CTI-dependent) flutter ทวนเข็มนาฬิกา: flutter wave ลบใน inferior leads บวกใน V1 · atypical flutter มักเกิดหลังผ่าตัดหัวใจหรือ ablation รอบ scar",
+   "แนวอ่าน narrow QRS tachycardia: regular ไหม → เห็น P/flutter wave ไหม → atrial:ventricular ratio · irregular = AF, MAT หรือ flutter variable block",
+   "Adenosine/vagal maneuver: หยุด AVNRT/AVRT ได้ แต่ใน flutter แค่เพิ่ม block ชั่วคราวให้เห็นคลื่นชัด จึงเป็นเครื่องมือช่วยวินิจฉัย",
+   "Unstable flutter (hypotension, ซึม, เจ็บอกขาดเลือด, pulmonary edema) → synchronized cardioversion พลังงานต่ำ · stable → β-blocker หรือ non-DHP CCB คุม rate",
+   "Rhythm control ระยะยาว: <b>CTI ablation</b> เป็น first-line ในผู้ที่มีอาการหรือเป็นซ้ำ (สำเร็จ &gt;90%) · ยา class IC ต้องให้ร่วมกับ AV nodal blocker เพราะอาจเกิด 1:1 conduction",
+   "Flutter มีความเสี่ยง thromboembolism ใกล้ AF ใช้ CHA2DS2-VA ตัดสิน anticoagulation และต้อง anticoagulate ≥3 สัปดาห์ก่อน cardioversion ถ้าเป็นนาน ≥48 ชม. หรือทำ TEE ก่อน"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ D ความมั่นใจสูง — วัดจากรูปได้ R–R ห่าง ~2 ช่องใหญ่ (~150/min) สม่ำเสมอ QRS แคบ และ baseline ใน II, III, aVF เป็นคลื่นต่อเนื่องไม่มีช่วงราบ ตรงกับคีย์ในไฟล์ SI134 และเป็นข้อเดียวกับที่ไฟล์ระบุว่าออกซ้ำใน SI127 และ SI132 · แนวทาง ESC 2019 SVT และ ESC 2024 AF แนะนำ CTI ablation และใช้หลัก anticoagulation แบบ AF กับ flutter · ถ้าในห้องสอบ rate 180–220 และ baseline ราบ ให้เปลี่ยนเป็น SVT",
+  "mnemonic": "<b>150 คงที่ = Flutter 2:1 จนกว่าจะพิสูจน์ได้ว่าไม่ใช่ · หาฟันเลื่อยใน II, III, aVF</b>",
+  "guide": "2019 ESC Guidelines for the management of patients with supraventricular tachycardia · 2024 ESC Guidelines for the management of atrial fibrillation · 2023 ACC/AHA/ACCP/HRS Guideline for the Diagnosis and Management of Atrial Fibrillation · Harrison's Principles of Internal Medicine 21e (2022)",
+  "variants": [
+   "Regular narrow tachycardia 150/min ให้ adenosine 6 mg แล้ว QRS หายไป 3–4 วินาที เห็นคลื่นฟันเลื่อย 300/min ต่อเนื่อง → atrial flutter (adenosine ช่วยวินิจฉัย ไม่ได้รักษา)",
+   "ผู้ป่วย atrial flutter 2:1 rate 150 BP 75/40 เหงื่อแตก ซึม → synchronized cardioversion ทันที เริ่มพลังงานต่ำได้",
+   "ผู้ป่วยได้ flecainide รักษา flutter โดยไม่ได้ให้ β-blocker ร่วม แล้วเกิด wide-complex tachycardia rate 250 → flutter 1:1 conduction ต้องให้ AV nodal blocker ร่วมกับ class IC เสมอ",
+   "Atrial flutter เป็นซ้ำหลายครั้งแม้ได้ยา ในชายอายุ 60 ปีที่หัวใจโครงสร้างปกติ → cavotricuspid isthmus ablation (first-line ของ typical flutter ที่มีอาการ)"
+  ]
+ },
+ "SI134|Ro401–404|CV3": {
+  "interp": "ผู้ป่วยมี <b>migratory polyarthritis หลัง pharyngitis</b> เข้าได้กับ acute rheumatic fever (ARF) — ถามอาการแสดงทางหัวใจที่สัมพันธ์กับ ARF ต้องรู้ว่า rheumatic carditis เป็น pancarditis และแยกจากโรคที่ไม่ใช่ cardiac หรือไม่ใช่ผลของ ARF ในช้อยที่ให้มา",
+  "why": "ARF เป็นปฏิกิริยา<b>ภูมิคุ้มกันข้ามแบบ molecular mimicry</b> ต่อ M protein ของ <b>group A Streptococcus</b> หลังคออักเสบ 2–4 สัปดาห์ · อาการแสดงทางหัวใจคือ <b>rheumatic carditis</b> พบ 50–70% เป็น <b>pancarditis</b> ทั้ง endocardium (valvulitis), myocardium และ pericardium · พยาธิสภาพจำเพาะคือ <b>Aschoff body</b> ใน myocardium (มี Anitschkow cell) ซึ่งเป็นเหตุผลที่ตำราเรียกว่า rheumatic myocarditis · ทางคลินิก <b>valvulitis ของ mitral valve</b> สำคัญที่สุด (ได้ยิน apical pansystolic murmur ของ MR หรือ Carey Coombs mid-diastolic murmur) รองลงมาคือ aortic regurgitation ส่วน myocarditis แสดงเป็น tachycardia เกินไข้ หัวใจโต หรือ heart failure และ pericarditis พบน้อยกว่าและไม่ทิ้งผลระยะยาว · เกณฑ์ <b>Revised Jones 2015</b>: major = carditis (รวม subclinical จาก echo), arthritis, chorea, erythema marginatum, subcutaneous nodules · ต้องมีหลักฐานการติดเชื้อ GAS (ASO, anti-DNase B, throat culture) · ไฟล์ SI134 เฉลย <b>D Myocarditis</b> โดยเขียนว่า <b>\"Rheumatic carditis is a PANcarditis\"</b> และเตือนว่าช้อย valvulitis ซึ่งพบบ่อยและสำคัญที่สุดไม่ได้อยู่ในตัวเลือก",
+  "wrong": {
+   "A": "Infective endocarditis คือการติดเชื้อแบคทีเรียบนลิ้น มี vegetation และ blood culture ขึ้นเชื้อ ไม่ใช่ปฏิกิริยาภูมิคุ้มกันแบบ ARF — คำว่า endocarditis ใน ARF หมายถึง valvulitis ที่ไม่มีเชื้อ แต่ RHD เดิมเป็นปัจจัยเสี่ยงของ IE ได้ · จะถูกถ้าเป็นชายอายุ 34 ปีฉีดยาเสพติด ไข้สูง blood culture ขึ้น S. aureus 3 ขวด แล้วถามภาวะหัวใจที่สัมพันธ์มากที่สุด (tricuspid valve IE)",
+   "B": "Uveitis เป็นการอักเสบในลูกตา ไม่ใช่อาการทางหัวใจและไม่อยู่ในเกณฑ์ Jones · ไม่มีสถานการณ์ใดที่ uveitis เป็น cardiac manifestation เพราะเป็นอวัยวะคนละระบบ — uveitis พบใน HLA-B27 spondyloarthritis, Behçet, sarcoidosis และ JIA",
+   "C": "Pericarditis เกิดได้จริงเป็นส่วนหนึ่งของ pancarditis ใน ARF (เจ็บอก friction rub effusion เล็กน้อย) แต่พบน้อยกว่าและไม่ทิ้ง sequelae ไฟล์จึงไม่เลือก · จะถูกถ้าเป็นหญิงอายุ 27 ปี SLE ปวดข้อ ผื่น malar แล้วถามอาการทางหัวใจที่พบบ่อยที่สุดของโรค (pericarditis พบบ่อยสุดใน SLE)",
+   "E": "Glomerulonephritis หลังติดเชื้อ GAS คือ <b>PSGN</b> ซึ่งเป็นคนละภาวะกับ ARF (ตามหลังทั้งคออักเสบและผิวหนังอักเสบ แต่ ARF ตามหลังคออักเสบเท่านั้น) และไม่ใช่อาการทางหัวใจ · ไม่มีสถานการณ์ใดที่ GN เป็น cardiac manifestation เพราะเป็นโรคของไต — ถ้าถามโรคไตหลัง impetigo จึงจะตอบ PSGN"
+  },
+  "trap": "หลายคนเลือก infective endocarditis เพราะท่องว่า ARF ทำให้ endocarditis/valvulitis แต่คำว่า <b>infective</b> หมายถึงการติดเชื้อบนลิ้นซึ่งเป็นคนละกลไก · บางคนเลือก pericarditis เพราะเป็นส่วนหนึ่งของ pancarditis — ให้จำว่าในช้อยที่ไม่มี valvulitis ไฟล์เลือก myocarditis ซึ่งเป็นที่อยู่ของ Aschoff body และเป็นชั้นที่ทำให้หัวใจล้มเหลวเฉียบพลัน",
+  "summary": [
+   "ARF = autoimmune จาก molecular mimicry หลัง <b>GAS pharyngitis 2–4 สัปดาห์</b> (ไม่เกิดหลัง impetigo) · พบมากอายุ 5–15 ปี",
+   "Rheumatic carditis = <b>pancarditis</b> · ที่สำคัญที่สุดคือ valvulitis ของ <b>mitral (MR)</b> > aortic · Aschoff body ใน myocardium เป็นรอยโรคจำเพาะ",
+   "Revised Jones 2015: วินิจฉัยครั้งแรก = 2 major หรือ 1 major + 2 minor + หลักฐาน GAS · major: carditis (รวม subclinical ทาง echo), arthritis, Sydenham chorea, erythema marginatum, subcutaneous nodules",
+   "Minor: fever, ESR/CRP สูง, PR prolong, arthralgia · ในประชากรเสี่ยงปานกลาง–สูง นับ monoarthritis หรือ polyarthralgia เป็น major ได้",
+   "Arthritis ของ ARF เป็น migratory ข้อใหญ่ ตอบสนองต่อ aspirin/NSAID ดีมากภายใน 48 ชม. · chorea เกิดช้า (1–8 เดือน) และอาจเป็นอาการเดียว",
+   "รักษา: กำจัดเชื้อด้วย penicillin · aspirin/NSAID สำหรับ arthritis · steroid พิจารณาใน severe carditis · heart failure รักษาตามมาตรฐาน",
+   "Secondary prophylaxis: <b>benzathine penicillin G 1.2 MU IM ทุก 3–4 สัปดาห์</b> · มี carditis + residual valve disease ให้ 10 ปีหรือถึงอายุ 40 ปี (เลือกที่นานกว่า)"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ D ความมั่นใจปานกลาง — ตรงกับคีย์ในไฟล์ SI134 และไฟล์ระบุว่าออกซ้ำหลายชุด (SI127, SI128, SI132, SI133) · แต่ไฟล์เองเตือนว่าคำตอบที่ถูกที่สุดตามความรู้จริงคือ <b>valvulitis (rheumatic endocarditis) ของ mitral valve</b> ซึ่งไม่อยู่ในช้อย คีย์จึงเลือก myocarditis ในฐานะชั้นของ pancarditis ที่เหลืออยู่ · ถ้าข้อสอบจริงมีช้อย valvulitis หรือ mitral regurgitation ให้เลือกช้อยนั้นตาม AHA Revised Jones Criteria 2015",
+  "mnemonic": "<b>J♥NES: Joints, ♥ carditis (pancarditis — valve สำคัญสุด), Nodules, Erythema marginatum, Sydenham chorea</b>",
+  "guide": "AHA Scientific Statement: Revision of the Jones Criteria for the Diagnosis of Acute Rheumatic Fever in the Era of Doppler Echocardiography (Circulation 2015) · WHO Rheumatic Heart Disease guidance (2024) · Harrison's Principles of Internal Medicine 21e (2022)",
+  "variants": [
+   "เด็กหญิงอายุ 10 ปี ไข้ ปวดข้อเข่าแล้วย้ายไปข้อเท้า ASO สูง ได้ยิน apical pansystolic murmur ใหม่ → ARF with carditis (mitral valvulitis)",
+   "เด็กหญิงอายุ 12 ปี เคลื่อนไหวแขนขาแบบกระตุกไม่ตั้งใจ อารมณ์แปรปรวน 4 เดือนหลังเจ็บคอ ผลตรวจอื่นปกติ → Sydenham chorea วินิจฉัย ARF ได้แม้เป็นอาการเดียว",
+   "ผู้ป่วยเคยเป็น ARF มี carditis และยังมี mitral regurgitation ค้างอยู่ → benzathine penicillin G ทุก 3–4 สัปดาห์ 10 ปีหรือจนอายุ 40 ปี",
+   "เด็กอายุ 8 ปี ตัวบวม ปัสสาวะสีโคล่า BP สูง หลัง impetigo 3 สัปดาห์ C3 ต่ำ → post-streptococcal GN ไม่ใช่ ARF"
+  ]
+ },
+ "SI134|Ro401–404|CV4": {
+  "interp": "ผู้ป่วย HT และสูบบุหรี่ ปวดขาเมื่อเดินได้ระยะเท่าเดิม (~100 เมตร) และหายเมื่อหยุดพัก = ลักษณะ <b>intermittent claudication</b> — ถามการวินิจฉัย ต้องแยกปวดขาจากหลอดเลือดแดงตีบ เส้นประสาทถูกกด หลอดเลือดดำ และ vasculitis ด้วยลักษณะสิ่งกระตุ้นและสิ่งที่ทำให้หาย",
+  "why": "<b>Intermittent claudication</b> เกิดเมื่อกล้ามเนื้อขาต้องการเลือดมากขึ้นตอนออกแรงแต่หลอดเลือดแดงที่ตีบจาก <b>atherosclerosis</b> ส่งเลือดได้ไม่พอ จึงปวดตึงที่ระยะทางเดิมทุกครั้ง (reproducible) และหายภายใน ~10 นาทีเมื่อหยุดยืนพักโดยไม่ต้องเปลี่ยนท่า · ตำแหน่งปวดบอกระดับรอยโรค: น่อง = femoropopliteal (superficial femoral artery พบบ่อยสุด), สะโพก/ก้น = aortoiliac (ร่วมกับ erectile dysfunction เป็น Leriche syndrome) · ปัจจัยเสี่ยงหลัก <b>สูบบุหรี่และเบาหวาน</b> รองลงมาคือ HT และ dyslipidemia · ตรวจยืนยันด้วย <b>ankle-brachial index (ABI) ≤0.90</b> ถ้า ABI &gt;1.40 (หลอดเลือดแข็งในเบาหวาน/CKD) ใช้ toe-brachial index &lt;0.70 · การรักษา: เลิกบุหรี่, <b>supervised exercise therapy</b> ≥3 ครั้ง/สัปดาห์ ≥12 สัปดาห์, high-intensity statin, antiplatelet (aspirin หรือ clopidogrel) ± rivaroxaban 2.5 mg วันละ 2 ครั้ง, ควบคุม BP/เบาหวาน · cilostazol ช่วยเพิ่มระยะเดิน (ห้ามใน heart failure) · revascularization เมื่ออาการจำกัดชีวิตแม้รักษาเต็มที่ หรือเป็น chronic limb-threatening ischemia · ไฟล์ SI134 เฉลย <b>B Peripheral arterial disease</b> โดยเขียนว่าเป็น intermittent claudication ในคนสูบบุหรี่และ HT ให้วัด <b>\"ankle-brachial index (&lt;0.9)\"</b>",
+  "wrong": {
+   "A": "Nerve root compression จาก lumbar spinal stenosis ทำให้ <b>neurogenic claudication</b> ปวดชาร้าวลงขาเมื่อยืนหรือเดิน แต่<b>ต้องนั่งหรือก้มตัวไปข้างหน้า</b>จึงหาย (shopping cart sign) ยืนพักเฉย ๆ ไม่หาย ชีพจรปกติ · จะถูกถ้าเป็นชายอายุ 70 ปี ปวดชาร้าวลงขาสองข้างเมื่อเดินหรือยืนนาน ดีขึ้นเมื่อนั่งหรือโน้มตัวเข็นรถเข็นในห้าง ชีพจรเท้าปกติ ABI 1.1",
+   "C": "Vasculitis ของหลอดเลือดแขนขาเช่น <b>thromboangiitis obliterans (Buerger)</b> หรือ Takayasu มีลักษณะเฉพาะ เช่น อายุน้อย หลอดเลือดส่วนปลายเล็ก แผลปลายนิ้ว Raynaud หรืออาการทั่วร่างกาย ไม่ใช่ claudication แบบคลาสสิกของคนสูงอายุ · จะถูกถ้าเป็นชายอายุ 32 ปีสูบบุหรี่จัด ปวดฝ่าเท้าเวลาเดิน มีแผลที่ปลายนิ้วเท้า Raynaud และ migratory superficial thrombophlebitis",
+   "D": "Chronic venous insufficiency ทำให้ขาหนักตึง บวม ปวดเมื่อยมากตอนเย็นหลังยืนนาน <b>ดีขึ้นเมื่อยกขาสูง</b> มี varicose vein, hyperpigmentation, lipodermatosclerosis และแผลที่ medial malleolus ไม่ใช่ปวดตามระยะทางเดิน · จะถูกถ้าเป็นหญิงอายุ 55 ปี ขายหมูยืนทั้งวัน ขาบวมหนักตอนเย็น ยกขาแล้วดีขึ้น มีเส้นเลือดขอดและผิวคล้ำรอบตาตุ่ม",
+   "E": "DVT ทำให้ขาข้างเดียวบวม ร้อน กดเจ็บน่อง <b>ปวดตลอดเวลาแม้พัก</b> ไม่สัมพันธ์กับระยะเดิน ชีพจรแดงปกติ วินิจฉัยด้วย Wells score, D-dimer และ compression ultrasound · จะถูกถ้าเป็นหญิงอายุ 45 ปี หลังผ่าตัดเปลี่ยนข้อสะโพก 5 วัน น่องซ้ายบวมกว่าขวา 4 ซม. ร้อนกดเจ็บ"
+  },
+  "trap": "บางคนเลือก nerve root compression เพราะปวดขาตอนเดินเหมือนกัน — จุดแยกอยู่ที่<b>สิ่งที่ทำให้หาย</b>: claudication จากหลอดเลือดหายเมื่อหยุดยืนพัก ส่วน neurogenic ต้องนั่งหรือก้มตัว และชีพจรเท้าปกติ · ส่วน DVT/venous ปวดบวมขณะพักและดีขึ้นด้วยการยกขา ไม่ใช่ปวดตามระยะทางที่เดิน",
+  "summary": [
+   "ปวดขาเมื่อเดินระยะเท่าเดิม หายเมื่อหยุดยืนพัก + สูบบุหรี่/HT/DM = <b>intermittent claudication จาก PAD</b>",
+   "วินิจฉัย: <b>ABI ≤0.90</b> · 0.91–0.99 borderline (ทำ exercise ABI) · &gt;1.40 noncompressible ใช้ toe-brachial index &lt;0.70 · ภาพ anatomy ด้วย duplex US, CTA หรือ MRA เมื่อวางแผน revascularization",
+   "ตำแหน่งปวดบอกระดับ: ก้น/สะโพก = aortoiliac · ต้นขา = common femoral · น่อง = superficial femoral/popliteal (พบบ่อยสุด) · ฝ่าเท้า = tibial/pedal",
+   "PAD = coronary risk equivalent ต้องให้ high-intensity statin, antiplatelet (clopidogrel หรือ aspirin) และพิจารณา rivaroxaban 2.5 mg bid + aspirin ในผู้เสี่ยงสูง (COMPASS, VOYAGER PAD)",
+   "รักษาอาการ: เลิกบุหรี่ + supervised exercise therapy 30–60 นาที ≥3 ครั้ง/สัปดาห์ ≥12 สัปดาห์ · cilostazol เพิ่มระยะเดิน ห้ามใน heart failure",
+   "Chronic limb-threatening ischemia = ปวดขณะพัก (มักกลางคืน ห้อยขาแล้วดีขึ้น), แผลไม่หาย หรือ gangrene นาน &gt;2 สัปดาห์ → ต้อง revascularization",
+   "Acute limb ischemia (6P: pain, pallor, pulselessness, paresthesia, paralysis, poikilothermia) → heparin ทันทีและผ่าตัด/endovascular ด่วน"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ B ความมั่นใจสูง — ปวดขาที่ระยะทางเดิมและหายเมื่อพักในคนสูบบุหรี่และ HT เป็นนิยามของ intermittent claudication ตรงกับคีย์ในไฟล์ SI134 · การยืนยันด้วย ABI ≤0.90 และแนวทางรักษา (เลิกบุหรี่ exercise therapy statin antiplatelet) สอดคล้องกับ 2024 ACC/AHA Lower Extremity PAD guideline และ 2024 ESC Peripheral Arterial and Aortic Diseases guideline",
+  "mnemonic": "<b>เดินแล้วปวด ยืนพักหาย = เส้นเลือดแดง · ต้องนั่ง/ก้มถึงหาย = เส้นประสาท · ยกขาแล้วดี = เส้นเลือดดำ</b>",
+  "guide": "2024 ACC/AHA/AACVPR/APMA/ABC/SCAI/SVM/SVN/SVS/SIR/VESS Guideline for the Management of Lower Extremity Peripheral Artery Disease · 2024 ESC Guidelines for the management of peripheral arterial and aortic diseases · Harrison's Principles of Internal Medicine 21e (2022)",
+  "variants": [
+   "ชายอายุ 65 ปี สูบบุหรี่ ปวดน่องขวาเมื่อเดิน 200 เมตร ABI ขวา 0.65 ซ้าย 0.95 → PAD ของ femoropopliteal ขวา เริ่มเลิกบุหรี่ supervised exercise statin และ antiplatelet",
+   "ชายเบาหวานอายุ 70 ปี ปวดเท้าตอนกลางคืน ต้องห้อยขาลงข้างเตียงจึงดีขึ้น มีแผลที่นิ้วโป้งเท้า 3 สัปดาห์ → chronic limb-threatening ischemia ต้อง revascularization",
+   "ชายอายุ 55 ปี ปวดก้นและต้นขาสองข้างเวลาเดิน ร่วมกับ erectile dysfunction ชีพจร femoral คลำไม่ได้ → Leriche syndrome (aortoiliac occlusive disease)",
+   "ผู้ป่วย AF หยุดยา anticoagulant เอง ขาซ้ายปวดเฉียบพลัน ซีด เย็น ชา คลำชีพจรไม่ได้ → acute limb ischemia จาก embolism ให้ heparin และ embolectomy ด่วน"
+  ]
+ },
+ "SI134|Ro401–404|CV5": {
+  "interp": "ผู้ใหญ่สุขภาพดี ไม่มีอาการ ไม่มีโรคร่วม วัด BP ที่ตรวจสุขภาพได้ <b>140/90 mmHg ครั้งเดียว</b> — ถามขั้นตอนถัดไป ต้องรู้ว่าการวินิจฉัย hypertension ต้องยืนยันด้วยการวัดซ้ำหลายครั้งหรือวัดนอกคลินิกก่อน และการเริ่มยาขึ้นกับระดับ BP ที่ยืนยันแล้วกับความเสี่ยงหัวใจ",
+  "why": "BP จากการวัดครั้งเดียวในคลินิกมีความแปรปรวนสูงและอาจเป็น <b>white-coat hypertension</b> (พบได้ 15–30%) การวินิจฉัย hypertension จึงต้อง<b>วัดซ้ำด้วยเทคนิคที่ถูกต้อง</b> (นั่งพัก 5 นาที แขนระดับหัวใจ cuff ขนาดพอดี วัด 2–3 ครั้งห่าง 1 นาทีแล้วเฉลี่ย) ใน ≥2 visit หรือยืนยันด้วย <b>home BP monitoring</b> (≥135/85) หรือ <b>24-h ABPM</b> (เฉลี่ย 24 ชม. ≥130/80, กลางวัน ≥135/85) · ระหว่างนั้นให้ <b>lifestyle modification</b> ทันที: ลดเกลือ (โซเดียม &lt;2 g/วัน), DASH diet, ลดน้ำหนัก, ออกกำลังกายแบบ aerobic ≥150 นาที/สัปดาห์, จำกัดแอลกอฮอล์, เลิกบุหรี่ · เมื่อยืนยันแล้วจึงประเมิน HMOD (creatinine, urine albumin, EKG, lipid, glucose) และความเสี่ยง CV เพื่อตัดสินเริ่มยา · ESC 2024 ให้เริ่มยาเมื่อ office BP ยืนยันแล้ว ≥140/90 · AHA/ACC 2025 จัด ≥140/90 เป็น stage 2 และแนะนำเริ่มยาหลังยืนยัน · ไม่มี HMOD หรืออาการจึงไม่ใช่ภาวะเร่งด่วน · ไฟล์ SI134 เฉลย <b>C Repeat measurements and lifestyle advice</b> โดยเขียนว่า <b>\"A single office BP of 140/90 does not establish hypertension\"</b> ต้องยืนยันด้วยการวัดซ้ำต่างวันหรือ home/ambulatory BP",
+  "wrong": {
+   "A": "การไม่ทำอะไรต่อใช้ได้เมื่อ BP อยู่ในเกณฑ์ปกติ แต่ 140/90 อยู่ที่จุดตัดวินิจฉัยของทุก guideline จึงต้องยืนยันและให้คำแนะนำ ไม่ใช่ปล่อยผ่าน · จะถูกถ้าเป็นชายอายุ 30 ปี ไม่มีปัจจัยเสี่ยง วัด BP ซ้ำได้ 112/72 mmHg ซึ่งปกติ แค่ตรวจคัดกรองซ้ำตามรอบ (ทุก 3–5 ปีในอายุ 18–39 ปีที่ BP ปกติ)",
+   "B": "เริ่มยาสองตัว (ควรเป็น single-pill combination เช่น ACEI/ARB + CCB หรือ thiazide) เป็นแนวทางของ hypertension ที่<b>ยืนยันแล้ว</b>และ BP สูงชัดเจน ไม่ใช่ตัวเลขครั้งเดียว 140/90 · จะถูกถ้าเป็นชายอายุ 52 ปี วัดที่คลินิก 2 visit เฉลี่ย 168/102 และ home BP เฉลี่ย 160/98 ไม่มีข้อห้ามยา",
+   "D": "การเริ่มยาทันทีโดยไม่ยืนยันอาจรักษา white-coat hypertension ให้ได้ผลข้างเคียงฟรี · การเริ่มยาเหมาะเมื่อ BP ยืนยันแล้วและมีความเสี่ยงสูงหรือ HMOD · จะถูกถ้าเป็นชายอายุ 58 ปี เบาหวานมี albuminuria BP ที่คลินิกเฉลี่ย 2 visit 150/94 และ home BP 146/92 ยืนยันแล้ว",
+   "E": "Admit เพื่อลด BP ทางหลอดเลือดดำสงวนไว้สำหรับ <b>hypertensive emergency</b> คือ BP สูงมาก (มัก≥180/120) ร่วมกับอวัยวะเสียหายเฉียบพลัน เช่น encephalopathy, AKI, pulmonary edema, aortic dissection · จะถูกถ้าเป็นชายอายุ 45 ปี BP 230/135 สับสน ตามัวจาก papilledema และ creatinine ขึ้นเฉียบพลัน"
+  },
+  "trap": "ตัวเลข 140/90 ทำให้หลายคนนึกว่าเป็น hypertension แล้วรีบเลือกเริ่มยา — แต่โจทย์ให้แค่การวัดครั้งเดียวในคนไม่มีอาการและไม่มีโรคร่วม หลักคือ<b>ยืนยันก่อนวินิจฉัย</b> (วัดซ้ำต่าง visit หรือ HBPM/ABPM) พร้อมให้ lifestyle advice ทันที · ช้อย admit และสองตัวยาใช้กับ BP สูงมากหรือมีอวัยวะเสียหายเท่านั้น",
+  "summary": [
+   "BP สูงจากการวัดครั้งเดียว <b>ยังไม่ใช่ hypertension</b> ต้องยืนยันด้วย office BP ซ้ำ ≥2 visit หรือ HBPM/ABPM และให้ lifestyle advice ไปพร้อมกัน",
+   "เกณฑ์นอกคลินิก: HBPM ≥135/85 · ABPM กลางวัน ≥135/85 · 24 ชม. ≥130/80 · กลางคืน ≥120/70",
+   "White-coat HT = คลินิกสูง บ้านปกติ · masked HT = คลินิกปกติ บ้านสูง (เสี่ยงเท่า HT จริง) — จับได้ด้วยการวัดนอกคลินิกเท่านั้น",
+   "ESC 2024: non-elevated &lt;120/70 · elevated 120–139/70–89 · hypertension ≥140/90 · AHA/ACC 2025: stage 1 130–139/80–89, stage 2 ≥140/90",
+   "Lifestyle: โซเดียม &lt;2 g/วัน, DASH, ลดน้ำหนัก (ลด ~1 mmHg ต่อ 1 kg), aerobic ≥150 นาที/สัปดาห์, จำกัดแอลกอฮอล์, เพิ่มโพแทสเซียมจากอาหารถ้าไตปกติ",
+   "หลังยืนยัน: ตรวจ HMOD และ CV risk (creatinine/eGFR, urine ACR, electrolyte, glucose, lipid, EKG) · ยาหลัก ACEI/ARB, DHP-CCB, thiazide-like · ส่วนใหญ่เริ่ม low-dose 2-drug SPC",
+   "Hypertensive emergency = BP สูงมาก + target-organ damage เฉียบพลัน → admit IV drug ลด BP ไม่เกิน 25% ในชั่วโมงแรก · ไม่มี TOD = urgency รักษาด้วยยากินแบบผู้ป่วยนอก"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ C ความมั่นใจสูง — ตรงกับคีย์ในไฟล์ SI134 และทุก guideline ปัจจุบัน (2024 ESC Hypertension, 2025 AHA/ACC High Blood Pressure, แนวทางสมาคมความดันโลหิตสูงแห่งประเทศไทย 2019) ที่กำหนดให้ยืนยันด้วยการวัดซ้ำหรือวัดนอกคลินิกก่อนวินิจฉัย · ข้อสังเกตคือหาก BP ยืนยันแล้วยังเป็น ≥140/90 แนวทางใหม่ทั้ง ESC และ AHA/ACC ให้เริ่มยาร่วมกับ lifestyle ได้เลยไม่ต้องรอนาน",
+  "mnemonic": "<b>ครั้งเดียวยังไม่ใช่ — วัดซ้ำ/วัดที่บ้าน + ปรับชีวิตก่อน · ยาหลังยืนยัน</b>",
+  "guide": "2024 ESC Guidelines for the management of elevated blood pressure and hypertension · 2025 AHA/ACC/Multisociety Guideline for the Prevention, Detection, Evaluation and Management of High Blood Pressure in Adults · 2019 Thai Guidelines on the Treatment of Hypertension (Thai Hypertension Society)",
+  "variants": [
+   "หญิงอายุ 50 ปี BP ที่คลินิก 150/95 ทุกครั้ง แต่ home BP เฉลี่ย 122/78 ABPM ปกติ → white-coat hypertension ยังไม่ต้องเริ่มยา ให้ lifestyle และติดตาม",
+   "ชายอายุ 45 ปี BP ที่คลินิก 128/82 แต่ home BP 142/90 และมี LVH → masked hypertension ต้องรักษาเหมือน hypertension จริง",
+   "ชายอายุ 60 ปี BP 190/115 ไม่มีอาการ ตรวจไม่พบ target-organ damage เฉียบพลัน → hypertensive urgency ให้ยากินและนัดติดตามใกล้ชิด ไม่ต้อง admit",
+   "ชายอายุ 40 ปี BP ยืนยัน 165/100 ร่วมกับ hypokalemia ไม่ได้กินยาขับปัสสาวะ → คัดกรอง primary aldosteronism ด้วย aldosterone/renin ratio"
+  ]
+ },
+ "SI134|Ro401–404|CV6": {
+  "interp": "ผู้ป่วยสูบบุหรี่ ปวดขาเมื่อออกแรงเดิน ตรวจพบ <b>right carotid bruit</b> และ<b>ชีพจรขาขวาเบาลง (1+)</b> ขณะที่ตำแหน่งอื่นปกติ — ถามการวินิจฉัย ต้องเชื่อม exertional leg pain + arterial pulse ลดลงข้างเดียว + atherosclerosis หลายตำแหน่ง แยกจากโรคหลอดเลือดดำ ผิวหนัง และไต",
+  "why": "หลักฐานในโจทย์มีสามชั้นที่ชี้ไปทางเดียวกัน: <b>อาการ</b> ปวดขาตอนออกแรงเดิน (claudication) · <b>ตรวจร่างกาย</b> ชีพจรขาขวาลดลงข้างเดียวซึ่งบอกว่ามีหลอดเลือดแดงตีบต้นทาง และ <b>carotid bruit</b> ซึ่งบอกว่ามี atherosclerosis กระจายหลายเตียงหลอดเลือด (<b>polyvascular disease</b>) · ทั้งหมดในคนสูบบุหรี่ = <b>peripheral arterial disease</b> · การตรวจชีพจรควรคลำ femoral, popliteal, dorsalis pedis และ posterior tibial ทั้งสองข้าง ฟัง bruit ที่ carotid, abdominal และ femoral · คนที่มี PAD ราว 1 ใน 3–1 ใน 2 มี coronary artery disease ร่วม จึงถือเป็นกลุ่มเสี่ยงสูงต่อ MI และ stroke ต้องให้ high-intensity statin (เป้า LDL &lt;55 mg/dL ตาม ESC), antiplatelet และเลิกบุหรี่ · ขั้นต่อไปคือวัด <b>ABI</b> ยืนยัน และทำ <b>carotid duplex ultrasound</b> เพราะ bruit ไม่ได้บอกความรุนแรงของการตีบ (asymptomatic stenosis ส่วนใหญ่รักษาด้วยยา การผ่าตัด CEA พิจารณาในตีบ 60/70–99% ที่อายุขัยยืนและความเสี่ยงผ่าตัดต่ำ) · ไฟล์ SI134 เฉลย <b>B Peripheral arterial disease</b> โดยเขียนว่า <b>\"diminished pulses in one leg and a carotid bruit (generalized atherosclerosis) in a smoker\"</b>",
+  "wrong": {
+   "A": "Nephrotic syndrome ทำให้บวมกดบุ๋มทั้งสองขาหรือทั้งตัว ปัสสาวะเป็นฟอง proteinuria &gt;3.5 g/วัน albumin ต่ำ ไขมันสูง ไม่ทำให้ชีพจรแดงลดลงหรือปวดตามการเดิน · จะถูกถ้าเป็นชายอายุ 40 ปี ตาบวมตอนเช้าและขาบวมกดบุ๋มสองข้าง ปัสสาวะเป็นฟอง albumin 2.1 g/dL UPCR 6 g/g cholesterol 350",
+   "C": "DVT ทำให้ขาข้างเดียวบวม ร้อน ตึงน่อง ปวดแม้พัก แต่<b>ชีพจรแดงปกติ</b> และไม่เกี่ยวกับ carotid bruit · จะถูกถ้าเป็นหญิงอายุ 60 ปี มะเร็งรังไข่ได้เคมีบำบัด น่องขวาบวมกว่าซ้าย 3.5 ซม. ร้อนกดเจ็บ มี pitting edema ข้างเดียว ชีพจรเท้าปกติ",
+   "D": "Cellulitis คือการติดเชื้อของ dermis และ subcutaneous tissue (มัก streptococci) ขาแดง ร้อน บวม ขอบเขตไม่ชัด มีไข้ ปวดตลอดเวลา ไม่ลดชีพจรแดง · จะถูกถ้าเป็นชายเบาหวานอายุ 58 ปี ไข้ 38.8 °C หน้าแข้งซ้ายแดงร้อนกดเจ็บลามเร็วจากแผลที่ซอกนิ้วเท้า (tinea pedis) ชีพจรเท้าปกติ",
+   "E": "Chronic venous insufficiency ปวดหนักเมื่อยและบวมหลังยืนนาน ดีขึ้นเมื่อยกขา มี varicose vein, skin pigmentation และแผลบริเวณตาตุ่มใน ชีพจรแดงปกติ · จะถูกถ้าเป็นหญิงอายุ 62 ปี ครูยืนสอนทั้งวัน ขาสองข้างบวมตอนเย็น ผิวรอบตาตุ่มคล้ำแข็ง มีแผลตื้นเหนือ medial malleolus"
+  },
+  "trap": "ช้อยหลอกส่วนใหญ่เป็นโรคที่ทำให้ขาปวดหรือบวมได้ (DVT, venous, cellulitis, nephrotic) จึงดูเข้าได้ถ้าอ่านแค่ปวดขา — กุญแจคือ<b>ชีพจรแดงลดลง</b>ซึ่งไม่มีโรคหลอดเลือดดำหรือผิวหนังทำได้ และ <b>carotid bruit</b> ที่บอก atherosclerosis ทั่วร่าง · อ่านโจทย์ให้ครบทั้งอาการและการตรวจร่างกายก่อนเลือก",
+  "summary": [
+   "Exertional leg pain + <b>ชีพจรแดงลดลง</b> + carotid bruit ในคนสูบบุหรี่ = <b>PAD ร่วมกับ polyvascular atherosclerosis</b>",
+   "ตรวจชีพจร 4 ตำแหน่งทั้งสองข้าง (femoral, popliteal, dorsalis pedis, posterior tibial) และฟัง bruit ที่ carotid, abdomen, femoral · ภาวะเดียวที่ในช้อยทำให้ชีพจรลดคือโรคหลอดเลือดแดง",
+   "ยืนยันด้วย ABI ≤0.90 · ร่วมกับ carotid bruit ให้ทำ carotid duplex · ประเมิน coronary risk เพราะ PAD มี CAD ร่วมบ่อย",
+   "Secondary prevention: high-intensity statin (ESC: LDL &lt;55 mg/dL และลด ≥50%), antiplatelet, เลิกบุหรี่, ควบคุม BP และเบาหวาน (SGLT2i/GLP-1 RA ถ้ามีข้อบ่งชี้)",
+   "Asymptomatic carotid stenosis: รักษาด้วยยาเป็นหลัก · พิจารณา CEA เมื่อตีบรุนแรงและมีลักษณะเสี่ยงสูง · symptomatic 70–99% (TIA/stroke ภายใน 6 เดือน) → CEA ภายใน 2 สัปดาห์",
+   "โรคหลอดเลือดดำ (DVT, CVI) และ cellulitis: ปวดบวมแม้พัก ชีพจรแดงปกติ · nephrotic: บวมสองข้างร่วมกับ proteinuria และ hypoalbuminemia",
+   "PAD ที่ปวดขณะพักหรือมีแผลไม่หาย = chronic limb-threatening ischemia ต้องส่ง vascular surgeon เพื่อ revascularization"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ B ความมั่นใจสูง — ชีพจรแดงลดลงข้างเดียวร่วมกับ claudication และ carotid bruit ในคนสูบบุหรี่ไม่เข้ากับช้อยอื่นเลย ตรงกับคีย์ในไฟล์ SI134 · แนวทาง 2024 ESC Peripheral Arterial and Aortic Diseases และ 2024 ACC/AHA PAD guideline เน้นว่าต้องมองเป็นโรค atherosclerosis ทั่วร่างและให้ secondary prevention เต็มที่ ไม่ใช่รักษาแค่ขา",
+  "mnemonic": "<b>ชีพจรหาย + bruit = หลอดเลือดแดงตัน (PAD) · บวมแต่ชีพจรดี = ดำ/ผิว/ไต</b>",
+  "guide": "2024 ESC Guidelines for the management of peripheral arterial and aortic diseases · 2024 ACC/AHA Multisociety Guideline for the Management of Lower Extremity Peripheral Artery Disease · 2023 ESVS Clinical Practice Guidelines on the Management of Atherosclerotic Carotid and Vertebral Artery Disease",
+  "variants": [
+   "ชายอายุ 68 ปี สูบบุหรี่ ชีพจร femoral ขวาเบา มี femoral bruit ปวดต้นขาขวาเวลาเดินขึ้นบันได → PAD ระดับ iliac ขวา",
+   "ชายที่มี PAD ได้ยิน carotid bruit ไม่มีอาการทางสมอง duplex พบ ICA ตีบ 50% → รักษาด้วยยา (statin, antiplatelet, คุม BP) ไม่ผ่าตัด",
+   "ชายอายุ 70 ปี ตามัวข้างเดียวชั่วคราวเหมือนม่านดึงลง 10 นาที (amaurosis fugax) duplex พบ ICA ข้างเดียวกันตีบ 80% → carotid endarterectomy ภายใน 2 สัปดาห์",
+   "ชายเบาหวาน CKD คลำชีพจรเท้าไม่ได้แต่ ABI 1.6 → หลอดเลือดแข็งกดไม่ลง ใช้ toe-brachial index เพื่อวินิจฉัย PAD"
+  ]
+ },
+ "SI134|Ro401–404|CV7": {
+  "interp": "ผู้ป่วย HT มานาน เจ็บหน้าอกรุนแรงเฉียบพลัน 10/10 และ <b>BP แขนสองข้างต่างกัน</b> — ถามการวินิจฉัย ต้องแยกเจ็บหน้าอกเฉียบพลันที่อันตรายถึงชีวิต (dissection, MI, PE, tension pneumothorax, ruptured aneurysm) โดยใช้ pulse/BP deficit เป็นสัญญาณจำเพาะ",
+  "why": "<b>Acute aortic dissection</b> เกิดจาก intimal tear ให้เลือดแทรกเข้า media แยกเป็น false lumen ซึ่งไปบีบหรือปิดรูเปิดของแขนงหลอดเลือด จึงเกิด <b>pulse deficit/BP แขนต่างกัน &gt;20 mmHg</b> (พบ ~20–30%) · อาการเด่นคือเจ็บแบบ<b>ฉีกหรือแทง รุนแรงสุดตั้งแต่เริ่ม</b> ร้าวไปหลังหรือระหว่างสะบัก · ปัจจัยเสี่ยงที่พบบ่อยที่สุดคือ <b>hypertension</b> (~70%) อื่น ๆ: Marfan, bicuspid aortic valve, Ehlers-Danlos ชนิด vascular, Turner, cocaine, ตั้งครรภ์ · ภาวะแทรกซ้อนบอกตำแหน่ง: aortic regurgitation (early diastolic murmur), tamponade, inferior STEMI จากการลามไป RCA, stroke, mesenteric/renal ischemia, paraplegia · ใช้ <b>ADD-RS</b> ร่วม D-dimer ช่วยคัดกรอง ภาพยืนยันคือ <b>CT angiography</b> (ไม่เสถียรใช้ TEE ข้างเตียง) · <b>Stanford A</b> (ascending) → ผ่าตัดด่วน · <b>Stanford B</b> → IV β-blocker (esmolol/labetalol) ให้ HR &lt;60 และ SBP 100–120 mmHg ก่อนแล้วจึงเพิ่ม vasodilator ส่วน complicated type B → TEVAR · <b>ห้ามให้ thrombolysis/anticoagulant</b> · ไฟล์ SI134 เฉลย <b>D Aortic dissection</b> โดยเขียนว่า <b>\"inter-arm BP difference = acute aortic dissection → CT angiography; avoid thrombolysis/anticoagulation\"</b> และจดว่าชุด 403-404 recall ว่ามี tearing pain ร้าวหลังและ early diastolic murmur ใหม่",
+  "wrong": {
+   "A": "Pulmonary embolism ทำให้เหนื่อยเฉียบพลัน เจ็บอกแบบ pleuritic หัวใจเร็ว hypoxemia มีปัจจัยเสี่ยง VTE แต่<b>ไม่ทำให้ BP แขนต่างกัน</b> · จะถูกถ้าเป็นหญิงอายุ 35 ปี กินยาคุมกำเนิด นั่งเครื่องบิน 12 ชม. เหนื่อยหอบเฉียบพลัน HR 120 SpO2 88% น่องซ้ายบวม",
+   "B": "Tension pneumothorax ทำให้เหนื่อยมาก hypoxia ฟังเสียงหายใจข้างหนึ่งไม่ได้ เคาะโปร่ง trachea เบี้ยวไปฝั่งตรงข้าม JVP สูงและ hypotension ไม่ใช่ BP แขนต่างกัน · จะถูกถ้าเป็นชายอายุ 25 ปี ถูกแทงหน้าอกขวา หายใจเร็ว BP 80/50 ฟังเสียงหายใจขวาไม่ได้ trachea เบี้ยวไปซ้าย",
+   "C": "Ruptured aortic aneurysm (มักเป็น AAA) ทำให้ปวดท้องหรือหลังเฉียบพลัน hypotension/shock และคลำได้ก้อนเต้นในท้อง พบในชายสูงอายุสูบบุหรี่ ไม่ใช่ inter-arm BP difference · จะถูกถ้าเป็นชายอายุ 74 ปี สูบบุหรี่ ปวดหลังและท้องเฉียบพลัน BP 75/40 คลำได้ก้อน pulsatile เหนือสะดือ",
+   "E": "Acute MI เจ็บแน่นกดทับค่อย ๆ เพิ่ม ร้าวไปแขนซ้ายหรือกราม เหงื่อแตก EKG ST elevation ตาม territory ชีพจรแขนสองข้างเท่ากัน · จะถูกถ้าเป็นชายอายุ 60 ปี เบาหวาน แน่นหน้าอกเหมือนมีของหนักทับ 1 ชม. เหงื่อแตก EKG ST elevation V1–V4 BP แขนทั้งสองเท่ากัน"
+  },
+  "trap": "จุดหลอกคือ<b>เจ็บหน้าอกรุนแรงในคน HT</b> ทำให้คิดถึง MI ก่อนเพราะพบบ่อยกว่า — แต่สัญญาณจำเพาะคือ BP แขนต่างกัน/pulse deficit ซึ่ง MI และ PE ไม่ทำ และ dissection อาจลามปิด RCA จนเกิด inferior STEMI ร่วมได้ ถ้าเข้าใจผิดแล้วให้ thrombolysis จะอันตรายถึงชีวิต จึงต้องคลำชีพจรและวัด BP สองแขนในทุกคนที่เจ็บหน้าอกก่อนให้ยาสลายลิ่มเลือด",
+  "summary": [
+   "เจ็บหน้าอกฉีกรุนแรงสุดตั้งแต่แรก ร้าวหลัง + HT + <b>BP แขนต่างกัน/pulse deficit</b> = <b>acute aortic dissection</b>",
+   "Stanford A (ascending, ไม่ว่าเริ่มที่ใด) → ผ่าตัดด่วน ตายเพิ่ม ~1–2%/ชั่วโมงช่วงแรก · Stanford B (หลัง left subclavian) → ยา ± TEVAR ถ้า complicated (malperfusion, rupture, ปวดไม่หาย)",
+   "Anti-impulse therapy: IV β-blocker ก่อน (esmolol, labetalol) เป้า HR &lt;60, SBP 100–120 → แล้วจึงเพิ่ม nitroprusside/nicardipine เพื่อไม่ให้ reflex tachycardia",
+   "ภาพ: CTA ทั้ง aorta เป็นมาตรฐาน · ไม่เสถียร → TEE ข้างเตียง · CXR อาจเห็น mediastinum กว้างแต่ปกติก็ตัดไม่ได้",
+   "ภาวะแทรกซ้อน: AR (early diastolic murmur), tamponade, inferior MI (RCA), stroke, paraplegia, mesenteric/renal ischemia, limb ischemia",
+   "ห้าม thrombolysis/anticoagulant · ADD-RS 0–1 ร่วม D-dimer &lt;500 ng/mL ช่วยตัดออกได้ในผู้ที่โอกาสต่ำ",
+   "AAA: ผ่าตัดเมื่อ ≥5.5 ซม. ในชาย (≥5.0 ซม. ในหญิง) หรือโต &gt;1 ซม./ปี หรือมีอาการ · ruptured AAA = ปวดหลัง/ท้อง + shock + pulsatile mass → ผ่าตัดด่วน"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ D ความมั่นใจสูง — inter-arm BP difference เป็นลักษณะจำเพาะของ dissection ในบรรดาช้อยทั้งหมด ตรงกับคีย์ในไฟล์ SI134 และไฟล์บันทึกว่าออกทั้งชุด 401-402 และ 403-404 (เวอร์ชันหลังเพิ่ม tearing pain ร้าวหลังและ early diastolic murmur ของ AR) · แนวทาง 2024 ESC Peripheral Arterial and Aortic Diseases และ 2022 ACC/AHA Aortic Disease guideline ยืนยันการใช้ CTA และ anti-impulse therapy",
+  "mnemonic": "<b>ฉีก-ร้าวหลัง-แขนไม่เท่ากัน = Dissection · ห้าม lysis · β-blocker ก่อน vasodilator</b>",
+  "guide": "2024 ESC Guidelines for the management of peripheral arterial and aortic diseases · 2022 ACC/AHA Guideline for the Diagnosis and Management of Aortic Disease · Harrison's Principles of Internal Medicine 21e (2022)",
+  "variants": [
+   "ชายอายุ 50 ปี HT เจ็บอกฉีกร้าวหลัง EKG ST elevation II, III, aVF และได้ยิน early diastolic murmur ใหม่ → type A dissection ลามถึง RCA ห้ามให้ streptokinase ส่ง CTA และผ่าตัดด่วน",
+   "CTA พบ dissection เริ่มหลัง left subclavian artery ไม่มี malperfusion ความดันคุมได้ → Stanford B รักษาด้วยยา IV β-blocker และติดตามภาพ",
+   "ชายรูปร่างสูงผอม แขนยาว เลนส์ตาเคลื่อน เจ็บอกเฉียบพลันร้าวหลัง → aortic dissection จาก Marfan syndrome",
+   "ผู้ป่วย dissection HR 110 BP 180/100 แพทย์ให้ nitroprusside ก่อน β-blocker → ผิดลำดับ เพราะ reflex tachycardia เพิ่ม shear stress ต้องให้ esmolol ก่อน"
+  ]
+ },
+ "SI134|Ro401–404|CV8": {
+  "interp": "EKG มี ST elevation ใน II, III, aVF (= inferior STEMI) ตรวจพบ <b>JVP สูง 5 ซม. เหนือ sternal angle แต่ปอดไม่มี crepitation</b> — ถามการวินิจฉัย ต้องตีความ JVP สูง + ปอดใส ว่าเป็นผลของ right ventricle ล้มเหลว ไม่ใช่ left heart failure และแยกจาก posterior extension หรือ pericarditis",
+  "why": "Inferior wall เลี้ยงโดย <b>RCA</b> (~80–90% right-dominant) ถ้าอุดตันที่<b>ต้น RCA ก่อน RV marginal branch</b> จะเกิด <b>RV infarction</b> ร่วม (พบ 30–50% ของ inferior STEMI แต่ทำให้ hemodynamics แย่ ~10%) · RV ที่บีบตัวไม่ได้ส่งเลือดไปปอดและ LV ไม่พอ จึงได้ <b>triad: hypotension + JVP สูง + ปอดใส</b> อาจมี Kussmaul sign · ยืนยันด้วย <b>right-sided leads V3R/V4R</b>: ST elevation ≥0.5 mm (≥1 mm ในชายอายุ &lt;30 ปี) ตาม Fourth Universal Definition of MI · echo เห็น RV โตบีบตัวลดลง · การรักษา: reperfusion ด่วน (primary PCI) · RV <b>preload-dependent</b> จึง<b>ห้าม nitrate, morphine และ diuretic</b> และให้ IV fluid bolus อย่างระวังเมื่อ hypotension โดยไม่มีภาวะคั่งในปอด · ถ้าไม่ดีขึ้นให้ inotrope (dobutamine) · inferior/RV MI มักมี bradycardia และ AV block (AV nodal artery มาจาก RCA) อาจต้อง atropine หรือ temporary pacing และต้องรักษา AV synchrony · ไฟล์ SI134 เฉลย <b>E Inferior STEMI with RV infarction</b> โดยเขียนว่า <b>\"a raised JVP with CLEAR lungs (± hypotension, Kussmaul sign) = right ventricular infarction (check V4R)\"</b>",
+  "wrong": {
+   "A": "Posterior extension (มักจาก LCx หรือ RCA) แสดงเป็น <b>ST depression ใน V1–V3 พร้อม R สูง (R/S &gt;1 ใน V2) และ T ตั้ง</b> ยืนยันด้วย ST elevation ใน V7–V9 ไม่ได้ทำให้ JVP สูงปอดใส · จะถูกถ้าเป็นชายอายุ 60 ปี เจ็บอก EKG ST elevation II, III, aVF ร่วมกับ ST depression V1–V3 R wave สูงใน V2 และ ST elevation ใน V7–V9",
+   "B": "NSTEMI ไม่มี ST elevation (อาจเป็น ST depression หรือ T inversion) troponin สูง — EKG ในโจทย์มี ST elevation ใน inferior leads ชัด จึงตัดได้ทันที · จะถูกถ้าเป็นหญิงอายุ 66 ปี เจ็บอก 4 ชม. EKG ST depression V4–V6 ไม่มี ST elevation hs-troponin ขึ้นจาก 30 เป็น 120 ng/L",
+   "C": "Inferior STEMI ที่มี <b>left heart failure</b> จะมี crepitation ในปอด เหนื่อยนอนราบไม่ได้ S3 และ CXR มี pulmonary congestion (Killip II–IV) ปอดใสในโจทย์จึงขัดกับข้อนี้ · จะถูกถ้าเป็นชายอายุ 70 ปี inferior STEMI เหนื่อยนอนราบไม่ได้ ได้ยิน crepitation ครึ่งปอดล่างสองข้าง SpO2 90% CXR มี pulmonary edema",
+   "D": "Pericarditis ให้ <b>ST elevation กระจายหลาย territory แบบเว้าหงาย PR depression ไม่มี reciprocal change</b> เจ็บแบบ pleuritic ดีขึ้นเมื่อโน้มตัวไปข้างหน้า และ friction rub — ไม่ได้อธิบาย JVP สูงปอดใสแบบ RV MI · จะถูกถ้าเป็นชายอายุ 62 ปี วันที่ 3 หลัง inferior STEMI เจ็บอกแบบ pleuritic ได้ยิน pericardial friction rub EKG ST elevation กระจายหลาย lead (early post-infarction pericarditis)"
+  },
+  "trap": "คนเห็น JVP สูงแล้วเลือก heart failure ทันที — แต่ heart failure ที่ทำให้ JVP สูง<b>ร่วมกับปอดชื้น</b>คือ LV failure ส่วน<b>JVP สูงแต่ปอดใส</b>ใน inferior STEMI คือ RV infarct · ความผิดพลาดในห้องฉุกเฉินคือให้ nitroglycerin หรือ morphine แล้ว BP ตกวูบ จึงต้องทำ V4R ในทุก inferior STEMI ก่อนให้ nitrate",
+  "summary": [
+   "Inferior STEMI + <b>JVP สูง + ปอดใส ± hypotension</b> = <b>RV infarction</b> (proximal RCA occlusion) · Kussmaul sign ได้",
+   "ยืนยัน: ST elevation ≥0.5 mm ใน <b>V3R/V4R</b> (≥1 mm ในชาย &lt;30 ปี) · ST elevation III &gt; II ก็ชี้ RCA มากกว่า LCx",
+   "RV MI = preload-dependent: <b>ห้าม nitrate, morphine, diuretic</b> · ให้ IV crystalloid bolus ทีละน้อยพร้อมประเมิน · ไม่ดีขึ้น → dobutamine",
+   "Bradycardia/AV block พบบ่อยใน inferior MI (AV nodal artery จาก RCA) → atropine, temporary pacing · AF ทำให้เสีย atrial kick ควร cardiovert เร็ว",
+   "Posterior MI: ST depression V1–V3 + R/S &gt;1 ใน V2 → ยืนยันด้วย V7–V9 ST elevation ≥0.5 mm",
+   "Killip class: I ไม่มี HF · II crepitation/S3 · III pulmonary edema · IV cardiogenic shock — ปอดชื้นบอก LV ไม่ใช่ RV",
+   "STEMI ทุกชนิด: primary PCI ภายใน 120 นาทีหลังวินิจฉัย ถ้าทำไม่ได้ให้ fibrinolysis ภายใน 10 นาที (ESC 2023) ร่วม DAPT และ anticoagulation"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ E ความมั่นใจสูง — JVP สูงโดยปอดใสใน inferior STEMI เป็นภาพคลาสสิกของ RV infarction ตรงกับคีย์ในไฟล์ SI134 และไฟล์ระบุว่าออกซ้ำใน SI127, SI128 และ SI131 · หลักห้าม nitrate/morphine และให้สารน้ำอย่างระวังสอดคล้องกับ 2023 ESC ACS guideline และ 2025 ACC/AHA ACS guideline",
+  "mnemonic": "<b>Inferior + คอโป่ง + ปอดใส = RV MI → V4R · ให้น้ำ ห้าม nitrate/morphine</b>",
+  "guide": "2023 ESC Guidelines for the management of acute coronary syndromes · 2025 ACC/AHA/ACEP/NAEMSP/SCAI Guideline for the Management of Patients With Acute Coronary Syndromes · Fourth Universal Definition of Myocardial Infarction (2018)",
+  "variants": [
+   "ชายอายุ 58 ปี inferior STEMI ได้ sublingual nitroglycerin แล้ว BP ตกจาก 110/70 เป็น 70/40 JVP สูง ปอดใส → RV infarction หยุด nitrate ให้ IV NSS bolus และส่ง primary PCI",
+   "Inferior STEMI HR 38 เป็น complete heart block narrow QRS escape BP 85/50 → atropine และ temporary transvenous pacing ระหว่างรอ PCI",
+   "EKG ST depression V1–V3 R สูงใน V2 ร่วมเจ็บอกแบบขาดเลือด ทำ V7–V9 พบ ST elevation → posterior STEMI ต้อง reperfusion ด่วนเหมือน STEMI",
+   "Inferior STEMI วันที่ 4 เหนื่อยเฉียบพลัน pulmonary edema ได้ยิน holosystolic murmur ใหม่ที่ apex → papillary muscle rupture (posteromedial) ต้องผ่าตัดด่วน"
+  ]
+ },
+ "SI134|Ro401–404|CV9": {
+  "interp": "ผู้ป่วย HT กินยาหลายตัวรวมถึง <b>amlodipine</b> แล้วเกิด<b>ขาบวมสองข้าง</b> — ถามสาเหตุที่เป็นไปได้มากที่สุด ต้องรู้ผลข้างเคียงของ dihydropyridine CCB และใช้หลักแยกขาบวมสองข้างตาม JVP, proteinuria, ข้างเดียว/สองข้าง และประวัติยา",
+  "why": "<b>Dihydropyridine CCB</b> (amlodipine, nifedipine, felodipine) ขยาย<b>หลอดเลือดแดงก่อน capillary (precapillary arteriole)</b> มากกว่าหลอดเลือดดำ ทำให้ hydrostatic pressure ใน capillary สูงขึ้นและน้ำรั่วออกสู่ interstitium เกิด <b>pitting edema ที่ข้อเท้าสองข้าง</b> พบมากเมื่อยืนนาน · ขึ้นกับขนาดยา: amlodipine 10 mg พบได้ราว 10% หรือมากกว่า ผู้หญิงพบมากกว่าผู้ชาย · ไม่ได้เกิดจากการคั่งของเกลือและน้ำในร่างกาย <b>จึงตอบสนองต่อ diuretic น้อย</b> · การแก้: ลดขนาด, เปลี่ยนเป็น DHP ที่ lipophilic กว่า (lercanidipine) หรือยากลุ่มอื่น หรือ<b>เพิ่ม ACEI/ARB</b> ซึ่งขยายหลอดเลือดดำ (postcapillary) ทำให้ความดันใน capillary สมดุลขึ้น · ก่อนสรุปว่าเป็นยาต้องตัดสาเหตุ systemic: JVP สูง/S3/crepitation (heart failure), proteinuria/hypoalbuminemia (nephrotic), ตับแข็ง, hypothyroidism และดูยาอื่นที่ทำให้บวม เช่น NSAID, pioglitazone, steroid, minoxidil, gabapentin/pregabalin · ไฟล์ SI134 เฉลย <b>C Drug-induced edema</b> โดยเขียนว่า <b>\"dihydropyridine CCB-induced edema (precapillary arteriolar dilation; dose-dependent; not responsive to diuretics)\"</b> แก้โดยลดขนาด เปลี่ยนยา หรือเพิ่ม ACEI/ARB",
+  "wrong": {
+   "A": "DVT มักทำให้<b>ขาข้างเดียว</b>บวม ร้อน กดเจ็บ (bilateral DVT พบน้อย) มีปัจจัยเสี่ยงเช่นนอนนาน ผ่าตัด มะเร็ง · ขาบวมสองข้างหลังเริ่ม amlodipine จึงไม่เข้า · จะถูกถ้าเป็นหญิงอายุ 70 ปี นอนติดเตียงหลังกระดูกสะโพกหัก 1 สัปดาห์ ขาซ้ายบวมกว่าขวา 4 ซม. น่องกดเจ็บ compression US พบลิ่มเลือดใน popliteal vein",
+   "B": "Nephrotic syndrome ทำให้บวมทั้งตัวรวมถึงหนังตาตอนเช้า ปัสสาวะเป็นฟอง proteinuria &gt;3.5 g/วัน albumin &lt;3 g/dL และไขมันสูง — ต้องตรวจ urine dipstick หรือ UPCR ก่อนโทษยา · จะถูกถ้าเป็นชายอายุ 45 ปี ความดันสูง หนังตาบวมตอนเช้าและขาบวมสองข้าง urine protein 4+ UPCR 5 g/g albumin 2.2 g/dL",
+   "D": "Heart failure ทำให้ขาบวมสองข้างร่วมกับ<b>JVP สูง, hepatojugular reflux, S3, crepitation</b> และเหนื่อยนอนราบไม่ได้ ตอบสนองต่อ diuretic ดี · ในโจทย์ไม่มีสัญญาณ congestion · จะถูกถ้าเป็นชายอายุ 68 ปี HT นาน เหนื่อยเวลาเดิน นอนราบไม่ได้ JVP สูง ได้ยิน S3 และ crepitation ที่ฐานปอด NT-proBNP สูงมาก",
+   "E": "Chronic venous insufficiency บวมแบบเรื้อรังหลายปี ร่วมกับ varicose vein, hyperpigmentation, lipodermatosclerosis และแผลเหนือ medial malleolus อาการดีขึ้นเมื่อยกขา ไม่ใช่บวมใหม่หลังเริ่มยา · จะถูกถ้าเป็นหญิงอายุ 60 ปี ขายของยืนทั้งวันมา 20 ปี ขาสองข้างบวมตอนเย็นมีเส้นเลือดขอดและผิวคล้ำแข็งรอบตาตุ่ม"
+  },
+  "trap": "หลายคนเลือก heart failure เพราะคนไข้ HT ขาบวมสองข้าง หรือเลือก nephrotic เพราะบวมสองข้างเหมือนกัน — กุญแจคือ<b>ประวัติยา amlodipine</b> และไม่มีหลักฐาน congestion หรือ proteinuria · ถ้าแพทย์ไม่รู้แล้วให้ furosemide เพิ่ม จะไม่ยุบแต่เกิด prescribing cascade ทำให้ hypokalemia และขาดน้ำได้",
+  "summary": [
+   "ขาบวมสองข้างหลังเริ่มหรือเพิ่มขนาด <b>amlodipine</b> = <b>DHP-CCB-induced edema</b> จาก precapillary vasodilation",
+   "ลักษณะ: dose-dependent, ผู้หญิงและคนยืนนานพบมาก, เป็น pitting edema ข้อเท้า, ไม่มี JVP สูงหรือ proteinuria, <b>diuretic ช่วยน้อย</b>",
+   "แก้ไข: ลดขนาด · เปลี่ยนเป็น lercanidipine หรือยากลุ่มอื่น · เพิ่ม ACEI/ARB (postcapillary venodilation) · ไม่ควรแก้ด้วยการเพิ่ม furosemide",
+   "ยาอื่นที่ทำให้บวม: NSAID, glitazone, corticosteroid, estrogen, minoxidil, hydralazine, gabapentin/pregabalin",
+   "Approach ขาบวมสองข้าง: JVP/S3/crepitation (HF) → urine protein/albumin (nephrotic) → LFT/stigmata (cirrhosis) → TSH (myxedema) → ยา → venous/lymphatic",
+   "ขาบวมข้างเดียวเฉียบพลัน = DVT จนกว่าจะพิสูจน์ได้ (Wells score, D-dimer, compression US)",
+   "Non-DHP CCB (verapamil, diltiazem) บวมน้อยกว่าแต่ทำให้ bradycardia และ constipation (verapamil) · ห้ามใน HFrEF"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ C ความมั่นใจสูง — ขาบวมสองข้างในผู้ใช้ amlodipine โดยไม่มีลักษณะ heart failure หรือ nephrotic เข้ากับยาที่สุด ตรงกับคีย์ในไฟล์ SI134 และไฟล์ระบุว่าออกซ้ำในหลายชุด (SI127, SI128, SI131) · ข้อมูลกลไกและวิธีแก้ตรงกับ 2024 ESC Hypertension guideline ที่ระบุ peripheral edema เป็นผลข้างเคียงของ DHP-CCB และการใช้ร่วมกับ RAS blocker ช่วยลดบวม",
+  "mnemonic": "<b>Amlodipine บวม = แดงขยาย ดำไม่ขยาย → แก้ด้วย ACEI/ARB ไม่ใช่ furosemide</b>",
+  "guide": "2024 ESC Guidelines for the management of elevated blood pressure and hypertension · 2025 AHA/ACC High Blood Pressure Guideline · Goodman & Gilman's The Pharmacological Basis of Therapeutics 14e (2023)",
+  "variants": [
+   "หญิงอายุ 62 ปี เพิ่ม amlodipine เป็น 10 mg แล้วข้อเท้าบวมสองข้าง แพทย์ให้ furosemide แล้วไม่ยุบ → ลดขนาด amlodipine และเพิ่ม ARB แทน",
+   "ชายอายุ 55 ปี กิน pioglitazone คุมเบาหวานแล้วขาบวมและน้ำหนักขึ้น มี HFrEF → ต้องหยุด glitazone เพราะเพิ่ม fluid retention",
+   "ชายอายุ 50 ปี ขาบวมสองข้าง ตาบวมตอนเช้า urine protein 4+ albumin 2.0 → nephrotic syndrome ต้องตรวจ UPCR และหาสาเหตุ",
+   "หญิงอายุ 58 ปี ขาบวมแบบกดไม่บุ๋ม ผิวแห้ง น้ำหนักขึ้น ขี้หนาว ท้องผูก → myxedema ตรวจ TSH"
+  ]
+ },
+ "SI134|Ro401–404|CV10": {
+  "interp": "ผู้ป่วยแน่นหน้าอกหลังกระดูกอกนานหลายชั่วโมง ไม่สัมพันธ์กับท่า ไม่มีจุดกดเจ็บผนังอก EKG <b>ไม่มี ST elevation</b> แต่ <b>troponin สูง</b> — ถามการวินิจฉัย ต้องใช้นิยาม myocardial infarction (troponin + ischemia) แยก NSTEMI จาก unstable angina, pericarditis, PE และ dissection",
+  "why": "<b>Fourth Universal Definition of MI</b>: มี <b>cardiac troponin ขึ้นหรือลง</b>อย่างน้อยหนึ่งค่าเกิน <b>99th percentile URL</b> ร่วมกับหลักฐานขาดเลือด (อาการ, EKG ใหม่, Q wave, imaging) · ถ้า EKG ไม่มี persistent ST elevation = <b>NSTEMI</b> (EKG อาจปกติ, ST depression หรือ T inversion) · แยกกับ <b>unstable angina</b> ด้วย troponin ที่ไม่ขึ้น (ยุค hs-troponin พบ UA น้อยลงมาก) · ESC 2023 ใช้ <b>hs-cTn 0h/1h หรือ 0h/2h algorithm</b> rule-in/rule-out · จัดระดับความเสี่ยงเพื่อกำหนดเวลา angiography: <b>very high risk</b> (shock, เจ็บไม่หายแม้รักษา, VT/VF, mechanical complication, acute HF) → invasive ทันที &lt;2 ชม. · <b>high risk</b> (NSTEMI ยืนยันแล้ว, dynamic ST/T, transient ST elevation, GRACE &gt;140) → early invasive &lt;24 ชม. · การรักษา: aspirin loading 150–300 mg, P2Y12 inhibitor, parenteral anticoagulant (fondaparinux/enoxaparin/UFH), high-intensity statin, β-blocker ถ้าไม่มีข้อห้าม, nitrate บรรเทาอาการ · <b>ไม่ให้ fibrinolysis ใน NSTE-ACS</b> · ไฟล์ SI134 เฉลย <b>E NSTE myocardial infarction</b> โดยเขียนว่า <b>\"Prolonged ischemic chest pain with no ST elevation but a RISING troponin = NSTEMI. Unstable angina has normal troponin\"</b>",
+  "wrong": {
+   "A": "Acute pericarditis เจ็บแหลมแบบ pleuritic <b>ขึ้นกับท่า</b> (ดีขึ้นเมื่อนั่งโน้มตัวไปข้างหน้า) friction rub EKG ST elevation กระจายหลาย lead แบบเว้าหงายพร้อม PR depression troponin อาจขึ้นได้ถ้ามี myopericarditis · โจทย์ระบุว่าไม่สัมพันธ์กับท่า · จะถูกถ้าเป็นชายอายุ 25 ปี หลังเป็นหวัด 1 สัปดาห์ เจ็บอกแหลม นอนราบแย่ลง นั่งโน้มไปข้างหน้าดีขึ้น ได้ยิน rub EKG ST elevation ทุก lead และ PR depression",
+   "B": "Aortic dissection เจ็บฉีกรุนแรงสุดตั้งแต่เริ่ม ร้าวหลัง มี pulse deficit, BP แขนต่างกัน หรือ AR murmur ใหม่ ไม่ใช่แน่นหน้าอกหลายชั่วโมงแบบ ischemic · จะถูกถ้าเป็นชายอายุ 55 ปี HT คุมไม่ได้ เจ็บอกฉีกร้าวไปหลังทันทีทันใด BP แขนขวา 170/100 แขนซ้าย 130/80 CXR mediastinum กว้าง",
+   "C": "Unstable angina คือ ischemic chest pain ขณะพัก เพิ่งเริ่ม หรือรุนแรงขึ้น (crescendo) <b>แต่ troponin ไม่ขึ้น</b> เพราะยังไม่มีกล้ามเนื้อหัวใจตาย · โจทย์ troponin สูงจึงเป็น infarction แล้ว · จะถูกถ้าเป็นหญิงอายุ 65 ปี เจ็บแน่นอกขณะพัก 20 นาทีครั้งแรก EKG T inversion V2–V4 hs-troponin 0 และ 1 ชม. อยู่ต่ำกว่า 99th percentile",
+   "D": "Acute PE ทำให้เหนื่อยเฉียบพลัน pleuritic chest pain หัวใจเร็ว hypoxemia มีปัจจัยเสี่ยง VTE troponin สูงได้จาก <b>RV strain</b> ไม่ใช่จาก coronary ischemia · จะถูกถ้าเป็นหญิงอายุ 40 ปี หลังผ่าตัดเข่า 7 วัน หอบเหนื่อยเฉียบพลัน SpO2 86% HR 125 EKG S1Q3T3 troponin สูง CTPA พบลิ่มเลือดใน pulmonary artery"
+  },
+  "trap": "ความสับสนหลักคือระหว่าง <b>unstable angina กับ NSTEMI</b> เพราะ EKG แยกไม่ได้ (ทั้งคู่ไม่มี ST elevation) — ตัวแยกคือ troponin เท่านั้น: ขึ้น = NSTEMI · ไม่ขึ้น = UA · อีกจุดคือการใส่ pericarditis หรือ PE เมื่อเห็น troponin ขึ้น ให้ใช้ลักษณะอาการ (ขึ้นกับท่า, hypoxemia, ปัจจัยเสี่ยง VTE) ช่วยแยก",
+  "summary": [
+   "เจ็บอกแบบขาดเลือด + <b>ไม่มี ST elevation</b> + <b>troponin ขึ้น/ลงเกิน 99th percentile</b> = <b>NSTEMI</b> · troponin ปกติ = unstable angina",
+   "ESC 2023: hs-cTn <b>0h/1h</b> (หรือ 0h/2h) algorithm ใช้ทั้ง rule-in และ rule-out · เจาะซ้ำเมื่อค่าอยู่ใน observe zone",
+   "Very high risk (shock, เจ็บต่อเนื่อง, arrhythmia รุนแรง, mechanical complication, acute HF) → angiography &lt;2 ชม. · high risk → &lt;24 ชม. · ที่เหลือพิจารณา selective invasive",
+   "ยา: aspirin 150–300 mg loading → P2Y12 (ticagrelor/prasugrel หรือ clopidogrel) · anticoagulant (fondaparinux, enoxaparin, UFH) · high-intensity statin · β-blocker · nitrate บรรเทาอาการ",
+   "<b>ห้าม fibrinolysis ใน NSTE-ACS</b> — fibrinolysis ใช้เฉพาะ STEMI ที่ทำ PCI ไม่ทันใน 120 นาที",
+   "Troponin สูงได้จากสาเหตุอื่น (type 2 MI, myocarditis, PE, sepsis, CKD, heart failure) ต้องดูการเปลี่ยนแปลงแบบ rise/fall ร่วมกับบริบท",
+   "Discharge: DAPT 12 เดือนโดยทั่วไป (ปรับตามความเสี่ยงเลือดออก), statin เป้า LDL &lt;55 mg/dL, cardiac rehabilitation, เลิกบุหรี่"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ E ความมั่นใจสูง — เจ็บอกแบบขาดเลือดหลายชั่วโมง ไม่มี ST elevation และ troponin สูง เป็นนิยามตรงตัวของ NSTEMI ตามคีย์ในไฟล์ SI134 (ออกซ้ำใน SI127 และ SI129) · สอดคล้องกับ Fourth Universal Definition of MI 2018, 2023 ESC ACS guideline และ 2025 ACC/AHA ACS guideline",
+  "mnemonic": "<b>ไม่มี ST↑: troponin ขึ้น = NSTEMI · troponin ปกติ = UA · ห้าม lysis</b>",
+  "guide": "2023 ESC Guidelines for the management of acute coronary syndromes · 2025 ACC/AHA/ACEP/NAEMSP/SCAI Guideline for the Management of Patients With Acute Coronary Syndromes · Fourth Universal Definition of Myocardial Infarction (2018)",
+  "variants": [
+   "ชายอายุ 62 ปี NSTEMI เจ็บอกไม่หายแม้ให้ nitrate BP 80/50 มี VT เป็นช่วง ๆ → immediate invasive strategy ภายใน 2 ชม.",
+   "หญิงอายุ 70 ปี ไตวาย eGFR 25 NSTEMI ต้องเลือก anticoagulant → UFH ปรับตาม aPTT เพราะ fondaparinux/enoxaparin สะสมในไตเสื่อมรุนแรง",
+   "ชายอายุ 75 ปี septic shock hs-troponin สูงเล็กน้อย EKG ไม่เปลี่ยน ไม่มีเจ็บอก → type 2 MI/myocardial injury จาก supply-demand mismatch รักษาที่ sepsis",
+   "หญิงอายุ 55 ปี เจ็บแน่นอก 30 นาที EKG ปกติ hs-troponin 0 และ 1 ชม. ต่ำมาก ไม่ขยับ → rule-out MI ตาม 0h/1h algorithm พิจารณา outpatient workup"
+  ]
+ },
+ "SI134|Ro401–404|CV11": {
+  "interp": "ผู้ป่วย septic arthritis จาก <b>Streptococcus agalactiae (group B strep)</b> ได้ยาครบแล้ว ต่อมาเกิด<b>เหนื่อยมากขึ้นและอาการหัวใจล้มเหลว</b> — ถามการวินิจฉัย ต้องเชื่อม bacteremia จาก septic arthritis กับการไปเกาะลิ้นหัวใจจนลิ้นรั่วเฉียบพลัน และแยกจากภาวะหัวใจที่ตามหลังเชื้ออื่น",
+  "why": "Septic arthritis มักเกิดจาก<b>เชื้อเข้ากระแสเลือด</b>แล้วไปเกาะข้อ เชื้อเดียวกันจึงไปเกาะ<b>ลิ้นหัวใจ</b>ได้ · <b>GBS infective endocarditis</b> พบในผู้ใหญ่ที่มีเบาหวาน ตับแข็ง มะเร็ง สูงอายุ หรือตั้งครรภ์/หลังคลอด มักเป็น <b>acute IE</b> ที่ vegetation ใหญ่ ทำลายลิ้นเร็ว (mitral/aortic regurgitation เฉียบพลัน) เกิด <b>heart failure</b> และ emboli บ่อย อัตราตายสูง · หาก septic arthritis เป็นหลายข้อหรือ bacteremia ต่อเนื่อง ต้อง<b>ทำ echocardiography</b> หา IE · การวินิจฉัยใช้ <b>Duke-ISCVID 2023 / ESC 2023</b>: major = blood culture ขึ้นเชื้อ typical ≥2 ชุด และ imaging พบ vegetation, abscess หรือลิ้นรั่วใหม่ · TTE ก่อน ถ้าไม่ชัดหรือสงสัยสูงทำ TEE · รักษา GBS IE ด้วย <b>penicillin G หรือ ampicillin/ceftriaxone</b> 4–6 สัปดาห์ (บางสถาบันเติม gentamicin ช่วงแรก) · heart failure จากลิ้นรั่วรุนแรงเป็น<b>ข้อบ่งชี้ผ่าตัดลิ้นหัวใจเร่งด่วน</b>ตาม ESC 2023 · การให้ยารักษาข้อครบไม่ได้แปลว่า IE ที่ซ่อนอยู่หาย เพราะ IE ต้องยาขนาดสูงและนานกว่ามาก · ไฟล์ SI134 เฉลย <b>E Infective endocarditis</b> โดยเขียนว่า <b>\"group B strep bacteremia (from septic arthritis) can seed heart valves → infective endocarditis with acute valvular regurgitation and heart failure; GBS endocarditis is aggressive\"</b>",
+  "wrong": {
+   "A": "Acute rheumatic carditis เป็นภูมิคุ้มกันต่อ M protein ของ <b>group A</b> Streptococcus หลัง<b>คออักเสบ</b> 2–4 สัปดาห์ ไม่เกิดหลังเชื้อ group B หรือการติดเชื้อที่ข้อ · จะถูกถ้าเป็นเด็กชายอายุ 11 ปี เจ็บคอเมื่อ 3 สัปดาห์ก่อน ตามด้วยไข้ ข้ออักเสบย้ายที่ ASO สูง และเกิด mitral regurgitation ใหม่กับ heart failure",
+   "B": "Dilated cardiomyopathy คือ LV โตบีบตัวลดลง (LVEF ต่ำ) เกิดช้าเป็นเดือนถึงปี สาเหตุจาก genetic, แอลกอฮอล์, anthracycline, peripartum หรือหลัง viral myocarditis ไม่ใช่ผลเฉียบพลันของ streptococcal bacteremia · จะถูกถ้าเป็นชายอายุ 45 ปี ดื่มสุราหนัก 15 ปี เหนื่อยค่อย ๆ มากขึ้นหลายเดือน echo LV โต LVEF 25% ไม่มี vegetation",
+   "C": "Infective myocarditis ส่วนใหญ่เกิดจาก<b>ไวรัส</b> (coxsackie B, adenovirus, parvovirus B19, SARS-CoV-2) ทำให้เจ็บอก arrhythmia troponin สูง และ heart failure เฉียบพลัน ไม่ใช่ภาวะแทรกซ้อนตามปกติของ GBS bacteremia · จะถูกถ้าเป็นชายอายุ 22 ปี ไข้หวัด 1 สัปดาห์ ตามด้วยเจ็บอก เหนื่อย troponin สูง echo LV บีบตัวลดลงทั่ว ๆ coronary angiogram ปกติ cardiac MRI มี late gadolinium enhancement",
+   "D": "Pericarditis เจ็บอกแบบ pleuritic ขึ้นกับท่า friction rub EKG ST elevation กระจาย อาจมี effusion หรือ tamponade (purulent pericarditis พบได้แต่น้อย) ไม่ใช่ progressive heart failure จากลิ้นรั่ว · จะถูกถ้าเป็นหญิงอายุ 30 ปี เจ็บอกแหลมดีขึ้นเมื่อนั่งโน้มไปข้างหน้า ได้ยิน friction rub EKG ST elevation ทุก lead และ PR depression"
+  },
+  "trap": "หลายคนเลือก rheumatic carditis เพราะเห็นคำว่า Streptococcus กับข้ออักเสบ — แต่ ARF ต้องเป็น <b>group A + pharyngitis</b> ส่วน S. agalactiae คือ group B ที่ก่อโรคแบบรุกรานผ่าน bacteremia · อีกกับดักคือคิดว่ายาครบแล้วหายแน่ ซึ่ง IE ต้องการ antibiotic ขนาดสูงนาน 4–6 สัปดาห์ จึงต้องสงสัย IE ทุกครั้งที่ streptococcal bacteremia แล้วมี murmur หรือ heart failure ใหม่",
+  "summary": [
+   "Streptococcal bacteremia (เช่นจาก septic arthritis) + <b>heart failure/ลิ้นรั่วใหม่</b> = <b>infective endocarditis</b> จนกว่าจะพิสูจน์ได้ว่าไม่ใช่",
+   "GBS IE: ผู้ใหญ่เบาหวาน ตับแข็ง มะเร็ง สูงอายุ · เป็น acute IE vegetation ใหญ่ emboli บ่อย ทำลายลิ้นเร็ว มักต้องผ่าตัด",
+   "Duke-ISCVID 2023: major = blood culture typical organism ≥2 ชุด + imaging (vegetation, abscess, ลิ้นรั่วใหม่) · definite = 2 major, 1 major + 3 minor หรือ 5 minor",
+   "Minor: predisposition (ลิ้นผิดปกติ, IVDU), ไข้ ≥38 °C, vascular (emboli, Janeway, ICH, mycotic aneurysm), immunologic (Osler, Roth, GN)",
+   "ESC 2023 ข้อบ่งชี้ผ่าตัด: heart failure จากลิ้นรั่วรุนแรง, infection คุมไม่ได้ (abscess, bacteremia ไม่หาย), ป้องกัน emboli (vegetation ใหญ่ร่วมกับ embolic event)",
+   "Streptococcal IE ที่ไวต่อ penicillin: penicillin G หรือ ceftriaxone 4 สัปดาห์ (native valve) · prosthetic valve 6 สัปดาห์",
+   "ARF = group A หลังคออักเสบ (autoimmune) · PSGN = group A หลังคอหรือผิวหนัง · GBS = invasive infection (neonatal sepsis, bacteremia, IE, septic arthritis)"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ E ความมั่นใจสูง — S. agalactiae เป็นเชื้อที่ก่อ bacteremia และ IE แบบรุนแรง การเกิด heart failure หลัง septic arthritis จึงเข้ากับลิ้นรั่วจาก IE มากที่สุด ตรงกับคีย์ในไฟล์ SI134 · สอดคล้องกับ 2023 ESC Endocarditis guideline และ Duke-ISCVID 2023 ซึ่งให้ทำ echo เมื่อ streptococcal bacteremia ร่วมกับอาการหัวใจ และแนะนำผ่าตัดเร่งด่วนเมื่อ heart failure จากลิ้นรั่ว",
+  "mnemonic": "<b>Group A + คอ = ARF · Group B + เลือด/ข้อ = IE · เชื้อในเลือด + HF ใหม่ → echo หา vegetation</b>",
+  "guide": "2023 ESC Guidelines for the management of endocarditis · 2023 Duke-ISCVID Infective Endocarditis Criteria (Clin Infect Dis 2023) · AHA Scientific Statement: Infective Endocarditis in Adults (2015) · Harrison's Principles of Internal Medicine 21e (2022)",
+  "variants": [
+   "ชายเบาหวานอายุ 60 ปี GBS bacteremia จากแผลเท้า ต่อมาเหนื่อยมาก ได้ยิน early diastolic murmur ใหม่ echo พบ vegetation 15 มม. ที่ aortic valve และ severe AR → IE ที่ต้องผ่าตัดลิ้นเร่งด่วน",
+   "ผู้ป่วย IE ได้ยาครบสัปดาห์ที่ 2 ยังไข้ blood culture ยังขึ้น echo พบ perivalvular abscess → uncontrolled infection เป็นข้อบ่งชี้ผ่าตัด",
+   "ชายอายุ 70 ปี มี S. gallolyticus (bovis) IE → ต้องส่องกล้องลำไส้ใหญ่หามะเร็ง",
+   "หญิงหลังคลอด 5 วัน ไข้สูง blood culture ขึ้น GBS ไม่มี murmur echo ปกติ → bacteremia จาก endometritis รักษาด้วย penicillin ไม่ต้องให้นานแบบ IE"
+  ]
+ },
+ "SI134|Ro401–404|CV12": {
+  "interp": "หญิงที่คำนวณ <b>10-year ASCVD risk ได้ 2.6%</b> ไม่มีโรคหัวใจและหลอดเลือดอยู่เดิม — ถามการจัดการที่เหมาะสม ต้องรู้การแบ่งระดับความเสี่ยงใน primary prevention และเกณฑ์เริ่ม statin, aspirin และยาลดความดัน",
+  "why": "ใน <b>primary prevention</b> ใช้ 10-year ASCVD risk (Pooled Cohort Equations หรือ PREVENT 2023) แบ่งเป็น: <b>low &lt;5%</b> · borderline 5–&lt;7.5% · intermediate 7.5–&lt;20% · high ≥20% ตาม 2018 AHA/ACC Cholesterol และ 2019 ACC/AHA Primary Prevention guideline · ความเสี่ยง <b>2.6% = low risk</b> คำแนะนำหลักคือ <b>lifestyle modification</b>: อาหารเน้นผัก ผลไม้ ธัญพืชไม่ขัดสี ปลา ลดไขมันอิ่มตัวและ trans, ออกกำลังกายระดับปานกลาง ≥150 นาที/สัปดาห์, คุมน้ำหนัก, เลิกบุหรี่ · <b>statin มีข้อบ่งชี้โดยไม่ต้องคำนวณ risk</b> เมื่อ LDL ≥190 mg/dL (high-intensity), เบาหวานอายุ 40–75 ปี (อย่างน้อย moderate-intensity) หรือมี clinical ASCVD · intermediate risk → moderate-intensity statin หลังคุยร่วมกัน และใช้ risk enhancer หรือ <b>coronary artery calcium</b> ช่วยตัดสินใน borderline/intermediate · <b>aspirin primary prevention</b> ไม่แนะนำในความเสี่ยงต่ำ (ประโยชน์น้อยกว่าเลือดออก) และ USPSTF 2022 ไม่ให้เริ่มในอายุ ≥60 ปี · ACEI/ARB ใช้เมื่อมี hypertension, เบาหวานที่มี albuminuria หรือ HFrEF เท่านั้น · ไฟล์ SI134 เฉลย <b>C Lifestyle modification</b> โดยเขียนว่า <b>\"10-year ASCVD risk 2.6% is LOW (&lt;5%) without established CVD → lifestyle modification only\"</b>",
+  "wrong": {
+   "A": "High-intensity statin (atorvastatin 40–80 mg, rosuvastatin 20–40 mg) ลด LDL ≥50% ใช้ใน clinical ASCVD, LDL ≥190 mg/dL หรือความเสี่ยงสูงหลายปัจจัย ไม่ใช่ low risk 2.6% · จะถูกถ้าเป็นหญิงอายุ 42 ปี ไม่มีโรคประจำตัว LDL 230 mg/dL มี tendon xanthoma และพ่อเป็น MI ตอนอายุ 45 ปี (familial hypercholesterolemia)",
+   "B": "Enalapril (ACEI) เป็นยาลดความดันและป้องกันไต/หัวใจ ใช้เมื่อมี hypertension, เบาหวานที่มี albuminuria, HFrEF หรือหลัง MI — การมี ASCVD risk ต่ำโดยไม่มีข้อบ่งชี้เหล่านี้ไม่ใช่เหตุให้เริ่มยา · จะถูกถ้าเป็นหญิงอายุ 55 ปี เบาหวาน BP ยืนยัน 145/92 และ urine albumin-to-creatinine ratio 120 mg/g",
+   "D": "Aspirin ใน primary prevention ลด MI เล็กน้อยแต่เพิ่ม major GI bleeding และ intracranial hemorrhage — แนวทาง 2019 ACC/AHA ให้พิจารณาเฉพาะอายุ 40–70 ปีที่ความเสี่ยงสูงและเลือดออกต่ำ · USPSTF 2022 ไม่แนะนำเริ่มในอายุ ≥60 ปี · จะถูกถ้าเป็นหญิงอายุ 50 ปี ความเสี่ยง ASCVD 10 ปี 14% ไม่มีประวัติเลือดออกหรือแผลในกระเพาะ และตัดสินใจร่วมกันหลังได้ข้อมูลครบ",
+   "E": "Losartan (ARB) ใช้แทน ACEI เมื่อไอหรือมีข้อบ่งชี้เดียวกัน (HT, diabetic kidney disease, HFrEF) ไม่ได้ใช้ลดความเสี่ยงหัวใจในคนที่ไม่มีความดันสูง · จะถูกถ้าเป็นหญิงอายุ 60 ปี hypertension ยืนยันแล้ว ได้ enalapril แล้วไอแห้งเรื้อรังจนทนไม่ได้"
+  },
+  "trap": "ช้อยยามีหลายตัวทำให้รู้สึกว่าต้องให้อะไรสักอย่าง แต่ตัวเลข <b>2.6% = low risk</b> คำตอบจึงเป็น lifestyle อย่างเดียว · จุดที่ต้องระวังคือถ้าหญิงคนเดียวกันมี LDL ≥190 หรือเบาหวาน statin จะมีข้อบ่งชี้ทันทีโดยไม่ต้องดูเปอร์เซ็นต์ และจำว่า aspirin ใน primary prevention ถูกถอยลงมากในแนวทางใหม่",
+  "summary": [
+   "10-year ASCVD risk <b>&lt;5% = low</b> → lifestyle modification · 5–&lt;7.5% borderline · 7.5–&lt;20% intermediate · ≥20% high",
+   "Statin โดยไม่ต้องคิด risk: clinical ASCVD · <b>LDL ≥190 mg/dL</b> (high-intensity) · เบาหวานอายุ 40–75 ปี (moderate-intensity ขึ้นไป)",
+   "Intermediate risk → moderate-intensity statin เมื่อคุยร่วมกัน · ไม่แน่ใจใช้ risk enhancers (FH ในครอบครัว, CKD, metabolic syndrome, preeclampsia/premature menopause, Lp(a) สูง, inflammatory disease) หรือ CAC score",
+   "CAC = 0 เลื่อนการเริ่ม statin ได้ (ยกเว้นสูบบุหรี่ เบาหวาน FH) · CAC ≥100 หรือ ≥75th percentile → เริ่ม statin",
+   "Aspirin primary prevention: ไม่ใช้ใน low risk · USPSTF 2022: อายุ 40–59 ปี risk ≥10% ตัดสินรายบุคคล · ≥60 ปีไม่เริ่มใหม่",
+   "Lifestyle: อาหารแบบ Mediterranean/DASH, ไขมันอิ่มตัว &lt;10% ของพลังงาน, ออกกำลังกาย ≥150 นาที/สัปดาห์, BMI เหมาะสม, เลิกบุหรี่",
+   "ESC ใช้ SCORE2/SCORE2-OP แทน PCE และแนะนำให้ประเมินซ้ำทุก 5 ปีในความเสี่ยงต่ำ"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ C ความมั่นใจสูง — 10-year ASCVD risk 2.6% อยู่ในกลุ่ม low risk ซึ่งทุกแนวทาง (2018 AHA/ACC Cholesterol, 2019 ACC/AHA Primary Prevention, USPSTF 2022 statin และ aspirin) แนะนำ lifestyle อย่างเดียว ตรงกับคีย์ในไฟล์ SI134 และไฟล์ระบุว่าออกซ้ำใน SI129 · ข้อควรรู้คือ AHA 2023 เสนอ PREVENT equations ซึ่งให้ตัวเลขต่ำกว่า PCE แต่หลักการแบ่งระดับยังใช้ได้",
+  "mnemonic": "<b>&lt;5 ต่ำ ใช้ชีวิต · 5–7.5 ก้ำกึ่ง · 7.5–20 กลาง statin · ≥20 สูง · LDL 190/DM/ASCVD ข้ามคิดเลข</b>",
+  "guide": "2019 ACC/AHA Guideline on the Primary Prevention of Cardiovascular Disease · 2018 AHA/ACC Guideline on the Management of Blood Cholesterol · USPSTF Aspirin Use to Prevent Cardiovascular Disease (2022) · USPSTF Statin Use for Primary Prevention (2022)",
+  "variants": [
+   "ชายอายุ 55 ปี ไม่มีเบาหวาน LDL 150 10-year ASCVD risk 12% → moderate-intensity statin หลังคุยร่วมกัน",
+   "หญิงอายุ 50 ปี ASCVD risk 6% มีประวัติ preeclampsia และ Lp(a) สูง → borderline risk + risk enhancers พิจารณาเริ่ม statin",
+   "ชายอายุ 48 ปี ASCVD risk 9% ไม่อยากกินยา ทำ CAC ได้ 0 และไม่สูบบุหรี่ → เลื่อนการเริ่ม statin ทำ lifestyle และประเมินซ้ำ",
+   "หญิงอายุ 45 ปี เบาหวานชนิดที่ 2 LDL 120 ASCVD risk 4% → moderate-intensity statin เพราะเบาหวานอายุ 40–75 ปีเป็นข้อบ่งชี้โดยไม่ต้องคิด risk"
+  ]
+ },
+ "SI134|Ro401–404|CV13": {
+  "interp": "หญิงอายุ 55 ปี เหนื่อยมากขึ้น ตรวจพบ <b>loud S1, opening snap, low-pitched diastolic rumble ที่ apex</b> และ <b>RV heave</b> EKG ไม่มี P wave R–R irregularly irregular — ถามการวินิจฉัย ต้องรวม 3 องค์ประกอบ: ลิ้นที่ผิดปกติ ภาวะที่ทำให้ RV heave และจังหวะหัวใจ",
+  "why": "องค์ประกอบที่หนึ่ง <b>mitral stenosis</b>: loud S1 (ลิ้นหนาปิดแรงจาก LA pressure สูง), <b>opening snap</b> หลัง S2 (ช่วง A2–OS ยิ่งสั้นยิ่งตีบมาก) และ <b>mid-diastolic rumble ที่ apex</b> เสียงต่ำได้ยินชัดด้วย bell ในท่านอนตะแคงซ้าย · สาเหตุส่วนใหญ่คือ <b>rheumatic heart disease</b> (พบมากในไทย) ในผู้สูงอายุอาจเป็น calcific MS · องค์ประกอบที่สอง <b>pulmonary hypertension</b>: LA pressure สูงส่งย้อนเข้าหลอดเลือดปอด (group 2 PH) ทำให้ RV pressure overload เกิด <b>RV (parasternal) heave</b> และ loud P2 · องค์ประกอบที่สาม <b>atrial fibrillation</b>: LA โตจากการตีบ ทำให้ไม่มี P wave และ R–R irregularly irregular (presystolic accentuation ของ murmur จะหายไป) · MS ร่วม AF เสี่ยง stroke สูงมาก <b>ต้องให้ warfarin (VKA) ทุกราย</b> ไม่ต้องคิด CHA2DS2-VA และ<b>ห้ามใช้ DOAC ใน moderate–severe MS</b> (INVICTUS 2022 rivaroxaban ด้อยกว่า VKA) · MVA &lt;1.5 cm² = severe ที่มีอาการ → <b>percutaneous mitral balloon commissurotomy (PMBC)</b> เมื่อลักษณะลิ้นเหมาะ ไม่มี LA thrombus และ MR ไม่เกิน mild · ไฟล์ SI134 เฉลย <b>C Mitral stenosis with pulmonary hypertension and atrial fibrillation</b> และเขียนว่าให้ <b>\"anticoagulate with warfarin (DOACs are not used in moderate-severe MS)\"</b>",
+  "wrong": {
+   "A": "MR + PH + AF: จังหวะและ PH ถูก แต่ MR ให้ <b>holosystolic murmur ที่ apex ร้าวไป axilla</b> S1 เบา อาจมี S3 ไม่มี opening snap หรือ diastolic rumble · จะถูกถ้าเป็นหญิงอายุ 65 ปี เหนื่อย ได้ยิน blowing holosystolic murmur ที่ apex ร้าวไปรักแร้ S1 เบา RV heave loud P2 EKG irregularly irregular ไม่มี P wave",
+   "B": "MS + PH ถูก แต่ sinus tachycardia ต้องมี <b>P wave นำหน้า QRS ทุกตัวและ R–R สม่ำเสมอ</b> ขัดกับ EKG ที่ไม่มี P wave และ irregularly irregular · จะถูกถ้าเป็นหญิงตั้งครรภ์ 28 สัปดาห์ เหนื่อยมากขึ้น ได้ยิน opening snap และ diastolic rumble ที่ apex RV heave EKG HR 120 regular P wave upright ใน II (P mitrale)",
+   "D": "AS + AF: AS ให้ <b>ejection systolic murmur แบบ crescendo-decrescendo ที่ right 2nd ICS ร้าวไป carotid</b> ชีพจร slow-rising และ S2 เบา ไม่ใช่ diastolic rumble และไม่ได้ทำให้ RV heave โดยตรง · จะถูกถ้าเป็นชายอายุ 78 ปี เจ็บอกและเป็นลมเวลาออกแรง ได้ยิน harsh ESM ร้าวไปคอ pulsus parvus et tardus EKG irregularly irregular",
+   "E": "MR + PH + sinus tachycardia ผิดสองจุด: murmur ของ MR เป็น systolic ไม่ใช่ diastolic rumble และจังหวะไม่ใช่ sinus · จะถูกถ้าเป็นชายอายุ 58 ปี MI เก่า เหนื่อย holosystolic murmur ที่ apex ร้าวไปรักแร้ RV heave loud P2 EKG HR 112 regular มี P wave นำทุก QRS"
+  },
+  "trap": "ช้อยออกแบบให้ถูกครึ่งเดียว — ต้องตรวจทีละส่วน: <b>ลิ้น</b> (diastolic rumble + OS = MS, holosystolic = MR, ESM = AS) → <b>RV heave</b> (= PH) → <b>จังหวะ</b> (ไม่มี P + irregularly irregular = AF ไม่ใช่ sinus tachycardia) · ช้อยที่ผ่านครบทั้งสามมีตัวเดียว และอย่าสับสนว่า loud S1 เป็นของ MR ซึ่งจริง ๆ MR ให้ S1 เบา",
+  "summary": [
+   "Loud S1 + <b>opening snap</b> + <b>mid-diastolic rumble ที่ apex</b> = <b>mitral stenosis</b> (rheumatic เป็นสาเหตุหลัก) · RV heave/loud P2 = PH · ไม่มี P + irregularly irregular = AF",
+   "ความรุนแรง MS: MVA ปกติ 4–6 cm² · <b>severe ≤1.5 cm²</b> · A2–OS สั้นและ murmur ยาวขึ้นบอกความรุนแรงมากขึ้น",
+   "อาการกำเริบเมื่อหัวใจเร็ว (AF, ตั้งครรภ์, ไข้) เพราะเวลา diastolic filling สั้นลง → rate control ด้วย β-blocker หรือ non-DHP CCB",
+   "MS + AF: <b>VKA (warfarin) INR 2–3 ทุกราย</b> · DOAC ห้ามใน moderate–severe MS และ mechanical valve (INVICTUS 2022)",
+   "Severe MS มีอาการ + ลิ้นเหมาะ (Wilkins score ≤8, ไม่มี LA thrombus, MR ≤ mild) → PMBC · ไม่เหมาะ → mitral valve replacement",
+   "MR: holosystolic ที่ apex ร้าว axilla, S1 เบา, S3 · AS: ESM ร้าว carotid, slow-rising pulse, S2 เบา · AR: early diastolic decrescendo ที่ left sternal border, pulse pressure กว้าง",
+   "Secondary prophylaxis ของ RHD: benzathine penicillin G ตามระยะเวลาที่กำหนดเพื่อป้องกัน ARF ซ้ำ"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ C ความมั่นใจสูง — ทั้ง murmur, RV heave และ EKG เข้ากับ MS + PH + AF ครบเพียงช้อยเดียว ตรงกับคีย์ในไฟล์ SI134 · การให้ VKA และหลีกเลี่ยง DOAC ใน moderate–severe MS สอดคล้องกับ 2025 ESC/EACTS Valvular Heart Disease guideline, 2024 ESC AF guideline และ 2020 ACC/AHA VHD guideline",
+  "mnemonic": "<b>Loud S1 + snap + rumble = MS → LA โต → AF (warfarin ไม่ใช่ DOAC) → PH → RV heave</b>",
+  "guide": "2025 ESC/EACTS Guidelines for the management of valvular heart disease · 2020 ACC/AHA Guideline for the Management of Patients With Valvular Heart Disease · 2024 ESC Guidelines for the management of atrial fibrillation · INVICTUS trial (NEJM 2022)",
+  "variants": [
+   "หญิงอายุ 30 ปี ตั้งครรภ์ 30 สัปดาห์ เหนื่อยและไอเป็นเลือด ได้ยิน opening snap และ diastolic rumble HR 115 → MS กำเริบจากหัวใจเร็ว ให้ β-blocker และ diuretic พิจารณา PMBC ถ้าไม่ดีขึ้น",
+   "ผู้ป่วย rheumatic MS ร่วม AF แพทย์จะสั่ง apixaban → ไม่เหมาะ ต้องใช้ warfarin INR 2–3",
+   "Severe MS MVA 0.9 cm² Wilkins score 7 ไม่มี LA thrombus ใน TEE MR mild → percutaneous mitral balloon commissurotomy",
+   "หญิงอายุ 45 ปี MS ร่วม AF อ่อนแรงซีกขวาเฉียบพลัน → cardioembolic stroke จาก LA appendage thrombus"
+  ]
+ },
+ "SI134|Ro401–404|CV14": {
+  "interp": "ผู้ป่วยอายุ 70 ปี AF กิน <b>warfarin</b> สม่ำเสมอ ได้ antibiotic รักษา acute pyelonephritis เมื่อสัปดาห์ก่อน วันนี้ <b>INR 6.0</b> — ถาม antibiotic ตัวใดในช้อยน่าจะทำให้ INR สูง ต้องรู้ drug interaction ของ warfarin และยาที่ใช้รักษา pyelonephritis จริง",
+  "why": "Warfarin เป็น racemic mixture: <b>S-warfarin</b> (แรงกว่า 3–5 เท่า) ถูกทำลายผ่าน <b>CYP2C9</b> ส่วน R-warfarin ผ่าน CYP1A2 และ 3A4 · antibiotic เพิ่ม INR ได้สองกลไก: <b>ยับยั้งการทำลาย warfarin</b> และ<b>ลด gut flora ที่สร้าง vitamin K2</b> · <b>Fluoroquinolone (ciprofloxacin)</b> ยับยั้ง CYP1A2/3A4 ร่วมกับลด flora มีรายงานชัดว่า INR สูงและเลือดออก และเป็นยาที่ใช้รักษา pyelonephritis แบบผู้ป่วยนอกได้จริง ในช้อยที่ให้จึงเป็นตัวที่น่าจะเกี่ยวที่สุด · ตัวที่ interaction แรงที่สุดในชีวิตจริงคือ <b>co-trimoxazole และ metronidazole</b> (ยับยั้ง CYP2C9) รวมถึง fluconazole และ amiodarone · nitrofurantoin และ fosfomycin ไม่ถึงระดับในเนื้อไต จึง<b>ไม่ใช้รักษา pyelonephritis</b> และแทบไม่มี interaction · การจัดการ INR 4.5–10 ที่ไม่มีเลือดออก: <b>งด warfarin 1–2 มื้อ</b> และเจาะ INR ซ้ำ ไม่ต้องให้ vitamin K เป็นประจำ (CHEST) ถ้า INR &gt;10 ให้ oral vitamin K 2.5–5 mg · major bleeding → <b>4-factor PCC + IV vitamin K 5–10 mg</b> · ไฟล์ SI134 เฉลย <b>E Ciprofloxacin</b> โดยเขียนว่า <b>\"Ciprofloxacin inhibits CYP1A2/3A4 and alters gut flora, raising warfarin effect (INR 6)\"</b>",
+  "wrong": {
+   "A": "Fosfomycin 3 g ครั้งเดียวใช้รักษา uncomplicated cystitis ไม่ได้ผ่าน CYP และไม่มี interaction กับ warfarin ที่มีนัยสำคัญ อีกทั้งไม่ใช่ยาหลักของ pyelonephritis · ไม่มีสถานการณ์ใดที่ fosfomycin เป็นตัวการหลักของ INR สูงจาก warfarin เพราะไม่ยับยั้ง CYP2C9/1A2/3A4 และให้แค่ครั้งเดียวจนไม่กระทบ gut flora ระยะยาว",
+   "B": "Ceftriaxone เป็นยาหลักของ pyelonephritis ที่ admit ไม่มี NMTT side chain (ต่างจาก cefoperazone, cefotetan ที่ยับยั้ง vitamin K epoxide reductase) จึงมีผลต่อ INR น้อย มีเพียงลด gut flora · จะถูกถ้าเป็นชายอายุ 80 ปี กิน warfarin นอน ICU กินอาหารไม่ได้ 2 สัปดาห์ ได้ ceftriaxone ต่อเนื่องโดยไม่มียาอื่นที่มี interaction แล้ว INR ขึ้นจาก vitamin K deficiency",
+   "C": "Nitrofurantoin ใช้รักษา cystitis เพราะความเข้มข้นสูงเฉพาะในปัสสาวะ ไม่ถึงระดับในเนื้อไตจึง<b>ห้ามใช้ใน pyelonephritis</b> และไม่มี interaction กับ warfarin ที่สำคัญ ควรเลี่ยงใน CrCl &lt;30 · ไม่มีสถานการณ์ใดที่ nitrofurantoin เป็นตัวการหลักของ INR สูง เพราะไม่ผ่าน CYP ที่ทำลาย warfarin และถูกขับออกทางปัสสาวะเร็ว",
+   "D": "Amoxicillin มีรายงาน INR ขึ้นเล็กน้อยจากการลด gut flora แต่ไม่ยับยั้ง CYP และไม่แนะนำใช้เดี่ยวใน pyelonephritis เพราะ E. coli ดื้อสูง · จะถูกถ้าเป็นหญิงอายุ 72 ปี กิน warfarin ได้ amoxicillin-clavulanate รักษา sinusitis ร่วมกับกินอาหารได้น้อยและท้องเสีย แล้ว INR ขึ้นจาก 2.5 เป็น 4.2 โดยไม่มียาอื่นเปลี่ยน"
+  },
+  "trap": "หลายคนท่องว่า co-trimoxazole และ metronidazole คือตัวร้ายของ warfarin แล้วไม่รู้จะเลือกอะไรเมื่อไม่มีในช้อย — ให้ถามต่อว่าในช้อยที่เหลือ<b>ตัวไหนยับยั้ง CYP</b> และใช้รักษา pyelonephritis ได้จริง: ciprofloxacin ตอบทั้งสองข้อ · nitrofurantoin และ fosfomycin ใช้แค่ cystitis ส่วน ceftriaxone/amoxicillin มีผลแค่ผ่าน gut flora",
+  "summary": [
+   "Warfarin + <b>ciprofloxacin</b> → INR สูง (ยับยั้ง CYP1A2/3A4 + ลด gut flora ที่สร้าง vitamin K2) · ในช้อยที่ให้เป็นตัวที่เกี่ยวที่สุด",
+   "Interaction แรงที่สุด (ยับยั้ง CYP2C9 ของ S-warfarin): <b>co-trimoxazole, metronidazole, fluconazole, amiodarone</b> · ต้องลดขนาด warfarin หรือเลือกยาอื่นและตรวจ INR ใน 3–5 วัน",
+   "ลด INR (enzyme inducer): rifampicin, carbamazepine, phenytoin, phenobarbital, St John's wort · อาหาร vitamin K สูงก็ลด INR",
+   "Pyelonephritis: ciprofloxacin/levofloxacin หรือ ceftriaxone · nitrofurantoin และ fosfomycin ใช้ได้เฉพาะ cystitis เพราะไม่ถึงเนื้อไต",
+   "INR สูงไม่มีเลือดออก: 4.5–10 → งด 1–2 มื้อ ตรวจซ้ำ (ไม่ต้อง vitamin K เป็นประจำ) · &gt;10 → งด + oral vitamin K 2.5–5 mg",
+   "Major/life-threatening bleeding → หยุด warfarin + <b>4-factor PCC</b> (หรือ FFP ถ้าไม่มี) + IV vitamin K 5–10 mg ช้า ๆ",
+   "เป้า INR 2.0–3.0 สำหรับ AF และ VTE · mechanical mitral valve 2.5–3.5"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ E ความมั่นใจปานกลางถึงสูง — ciprofloxacin เป็นยาเดียวในช้อยที่ทั้งยับยั้ง CYP และใช้รักษา pyelonephritis ได้ ตรงกับคีย์ในไฟล์ SI134 · แต่ควรรู้ว่าในชีวิตจริง interaction ของ cipro อยู่ระดับปานกลาง ตัวที่แรงที่สุดคือ co-trimoxazole และ metronidazole ตามที่ไฟล์ระบุ (ไฟล์มีอีกเวอร์ชันของคำถามแนวเดียวกันที่ช้อยมี co-trimoxazole และตอบตัวนั้น) · การจัดการ INR สูงอิง CHEST antithrombotic guideline และ 2020 ACC Expert Consensus on bleeding with oral anticoagulants",
+  "mnemonic": "<b>Warfarin ร้ายสุด: SMX-TMP, Metronidazole, Fluconazole, Amiodarone (+ Cipro รอง) · Rifampicin ลด INR</b>",
+  "guide": "2020 ACC Expert Consensus Decision Pathway on Management of Bleeding in Patients on Oral Anticoagulants · Antithrombotic Therapy and Prevention of Thrombosis 9th ed: ACCP Evidence-Based Clinical Practice Guidelines (CHEST 2012) · IDSA/ESCMID Guideline for Acute Uncomplicated Cystitis and Pyelonephritis in Women (2011)",
+  "variants": [
+   "หญิงอายุ 75 ปี กิน warfarin INR 2.5 เป็น cystitis ไม่มีไข้ → nitrofurantoin หรือ fosfomycin (interaction น้อย) ตรวจ INR ซ้ำหลังจบยา",
+   "ชายกิน warfarin ได้ rifampicin รักษาวัณโรค INR ลดเหลือ 1.2 → enzyme induction ต้องเพิ่มขนาด warfarin มากและตรวจ INR ถี่",
+   "ผู้ป่วยกิน warfarin INR 8 ไม่มีเลือดออก → งด warfarin ตรวจ INR ซ้ำ ไม่จำเป็นต้องให้ vitamin K",
+   "ผู้ป่วยกิน warfarin INR 9 มี intracranial hemorrhage → หยุดยา ให้ 4-factor PCC และ vitamin K 10 mg IV"
+  ]
+ },
+ "SI134|Ro401–404|CV15": {
+  "interp": "ชายอายุ 30 ปี ไข้ 2 สัปดาห์ ได้ยิน<b>holosystolic murmur ใหม่ที่ apex ร้าวไป axilla</b> blood culture จากหลายตัวอย่างขึ้น <b>Streptococcus</b> และ echo พบ <b>vegetation บน mitral valve ร่วม severe MR</b> — ถามการวินิจฉัย ต้องใช้ Duke criteria และแยก IE จากโรคที่ทำให้ murmur หรือไข้แต่ไม่มี vegetation/bacteremia",
+  "why": "ข้อมูลในโจทย์ครบ <b>2 major Duke criteria</b>: (1) <b>microbiologic</b> — blood culture ขึ้นเชื้อ typical ของ IE (viridans streptococci, S. gallolyticus, HACEK, S. aureus, Enterococcus faecalis) ≥2 ชุดแยกกัน (2) <b>imaging</b> — echo พบ vegetation และลิ้นรั่วใหม่ จึงเป็น <b>definite infective endocarditis</b> (Duke-ISCVID 2023/ESC 2023: definite = 2 major, 1 major + 3 minor หรือ 5 minor) · ไข้ 2 สัปดาห์กับ streptococci ชี้ <b>subacute IE</b> จาก viridans group ซึ่งเข้ากระแสเลือดจากช่องปากหรือฟันผุ · murmur holosystolic ร้าวไปรักแร้คือ MR จาก vegetation ทำลาย leaflet หรือ chordae · การรักษา penicillin-susceptible streptococci บน native valve: <b>penicillin G หรือ ceftriaxone 2 g/วัน 4 สัปดาห์</b> (หรือ 2 สัปดาห์ร่วม gentamicin ในรายไม่ซับซ้อน) · <b>severe MR ที่ทำให้ heart failure = ข้อบ่งชี้ผ่าตัดเร่งด่วน</b> ตาม ESC 2023 · ส่งทันตกรรมรักษาฟัน · ไฟล์ SI134 เฉลย <b>E Infective endocarditis</b> โดยเขียนว่า <b>\"positive blood cultures with streptococci from separate samples and a mitral vegetation = infective endocarditis with mitral regurgitation (two major Duke criteria)\"</b>",
+  "wrong": {
+   "A": "Acute pericarditis เจ็บอกแบบ pleuritic ขึ้นกับท่า มี friction rub (เสียงขูดสามองค์ประกอบ ไม่ใช่ holosystolic murmur) และ EKG ST elevation กระจาย ไม่มี vegetation หรือ bacteremia · จะถูกถ้าเป็นชายอายุ 28 ปี ไข้ต่ำ ๆ หลังเป็นหวัด เจ็บอกแหลมดีขึ้นเมื่อนั่งโน้มตัว ได้ยิน scratchy rub EKG ST elevation ทุก lead PR depression",
+   "B": "ARF ทำให้ mitral valvulitis และ MR ได้ แต่เป็น autoimmune หลัง GAS pharyngitis — <b>blood culture ไม่ขึ้นเชื้อ</b> และ echo เห็นลิ้นหนา nodule เล็ก ๆ ไม่ใช่ vegetation ติดเชื้อ ต้องใช้ Jones criteria · จะถูกถ้าเป็นเด็กชายอายุ 10 ปี เจ็บคอ 3 สัปดาห์ก่อน ไข้ ข้ออักเสบย้ายที่ murmur MR ใหม่ ASO สูง blood culture ไม่ขึ้นเชื้อ",
+   "C": "HCM มี septal hypertrophy (≥15 mm) ทำให้ LVOT obstruction ได้ยิน <b>systolic murmur ที่ left sternal border ดังขึ้นเมื่อ Valsalva/ยืน</b> และเบาลงเมื่อนั่งยองหรือ handgrip ไม่มีไข้หรือ bacteremia · จะถูกถ้าเป็นชายอายุ 19 ปี นักฟุตบอล เป็นลมขณะซ้อม ได้ยิน systolic murmur ที่ LLSB ดังขึ้นเมื่อยืน echo septum หนา 22 mm",
+   "D": "Mitral stenosis ให้ <b>mid-diastolic rumble</b> + opening snap + loud S1 ไม่ใช่ holosystolic murmur ร้าวไปรักแร้ และส่วนใหญ่เป็นผลระยะยาวของ RHD ไม่ใช่ไข้กับ bacteremia · จะถูกถ้าเป็นหญิงอายุ 40 ปี เหนื่อยค่อย ๆ มากขึ้น ได้ยิน opening snap และ diastolic rumble ที่ apex echo MVA 1.0 cm² ลิ้นหนาเป็นรูป hockey stick"
+  },
+  "trap": "ARF ล่อเพราะ streptococcus + mitral regurgitation ใหม่เหมือนกัน — แต่ ARF เป็น group A หลังคออักเสบและ blood culture ไม่ขึ้นเชื้อ ส่วนโจทย์นี้มี <b>bacteremia จริงหลายขวดและ vegetation</b> ซึ่งเป็น Duke major ทั้งสองข้อ · อย่าสับสนเสียง: holosystolic ร้าวรักแร้ = MR · diastolic rumble = MS",
+  "summary": [
+   "ไข้ + murmur ลิ้นรั่วใหม่ + blood culture ขึ้น typical organism ≥2 ชุด + vegetation = <b>definite IE (2 major Duke)</b>",
+   "Duke-ISCVID 2023 major: microbiologic (typical organism ≥2 ชุด, Coxiella serology) และ imaging (echo, cardiac CT, PET-CT) · definite = 2 major, 1 major + 3 minor, 5 minor",
+   "Subacute IE (viridans strep, จากช่องปาก) ไข้หลายสัปดาห์ น้ำหนักลด splenomegaly · acute IE (S. aureus) ไข้สูงทำลายลิ้นเร็วภายในวัน",
+   "Penicillin-susceptible streptococci (native valve): penicillin G หรือ ceftriaxone 4 สัปดาห์ · S. aureus MSSA: cloxacillin/cefazolin · MRSA: vancomycin หรือ daptomycin",
+   "ESC 2023 ข้อบ่งชี้ผ่าตัด: <b>heart failure จากลิ้นรั่วรุนแรง</b>, uncontrolled infection (abscess, fistula, bacteremia ไม่หาย), vegetation ใหญ่ร่วม embolic event",
+   "Peripheral signs: Osler node (เจ็บ ปลายนิ้ว), Janeway lesion (ไม่เจ็บ ฝ่ามือฝ่าเท้า), Roth spot, splinter hemorrhage, conjunctival petechiae",
+   "Antibiotic prophylaxis ก่อนทำฟัน (amoxicillin 2 g) เฉพาะกลุ่มเสี่ยงสูง: prosthetic valve, เคยเป็น IE, cyanotic congenital heart disease บางชนิด"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ E ความมั่นใจสูง — โจทย์ให้ major Duke criteria ครบทั้ง microbiologic และ imaging จึงเป็น definite IE ตรงกับคีย์ในไฟล์ SI134 · การรักษาและข้อบ่งชี้ผ่าตัดเร่งด่วนเมื่อ severe MR ทำให้ heart failure สอดคล้องกับ 2023 ESC Endocarditis guideline และ Duke-ISCVID 2023",
+  "mnemonic": "<b>Duke = เลือดขึ้นเชื้อ 2 ขวด + echo เห็น vegetation → 2 major = definite IE</b>",
+  "guide": "2023 ESC Guidelines for the management of endocarditis · 2023 Duke-ISCVID Infective Endocarditis Criteria (Clin Infect Dis 2023) · AHA Scientific Statement: Infective Endocarditis in Adults (2015) · Harrison's Principles of Internal Medicine 21e (2022)",
+  "variants": [
+   "ชายอายุ 28 ปี ฉีดยาเสพติด ไข้สูง septic pulmonary emboli หลายจุด blood culture ขึ้น S. aureus → tricuspid valve IE",
+   "ผู้ป่วย IE จาก viridans streptococci หลังถอนฟัน vegetation 8 mm hemodynamics ปกติ → penicillin G หรือ ceftriaxone 4 สัปดาห์ ไม่ต้องผ่าตัด",
+   "ผู้ป่วยไข้ 3 สัปดาห์ murmur ใหม่ blood culture ไม่ขึ้นแต่เคยได้ antibiotic มาก่อน → culture-negative IE ส่ง serology (Coxiella, Bartonella) และทำ TEE",
+   "ผู้ป่วย IE ที่ mitral valve อ่อนแรงซีกซ้ายเฉียบพลัน vegetation 14 mm → embolic stroke ประเมินผ่าตัดเร็วเพื่อป้องกัน emboli ซ้ำ"
+  ]
+ },
+ "SI134|Ro401–404|CV16": {
+  "interp": "หญิงอายุ 70 ปี AF กิน <b>warfarin</b> เป็น UTI ได้ antibiotic แล้ว<b>เลือดออกตามไรฟัน INR 6.2</b> — ถามยาที่สัมพันธ์กับ interaction นี้มากที่สุด ต้องรู้ยาที่ยับยั้ง CYP2C9 ของ S-warfarin และยาทางเดินปัสสาวะที่ไม่มี interaction",
+  "why": "<b>Co-trimoxazole (TMP-SMX)</b> เป็น antibiotic ที่มี interaction กับ warfarin<b>แรงที่สุดตัวหนึ่ง</b>: sulfamethoxazole <b>ยับยั้ง CYP2C9</b> ซึ่งทำลาย <b>S-warfarin</b> (isomer ที่แรงกว่า) และ<b>แย่งที่จับกับ albumin</b> ทำให้ warfarin อิสระเพิ่มขึ้น ร่วมกับลด gut flora · INR มักขึ้นภายใน 3–5 วัน การศึกษาแบบ case-control ในผู้สูงอายุพบความเสี่ยงเลือดออกเพิ่มชัดเจนกว่า antibiotic อื่น · ยาที่แรงในกลุ่มเดียวกัน: <b>metronidazole, fluconazole, amiodarone</b> · ในผู้ใช้ warfarin ที่เป็น cystitis ให้เลือก <b>nitrofurantoin</b> (CrCl ≥30) หรือ <b>fosfomycin</b> ซึ่ง interaction น้อย ถ้าจำเป็นต้องใช้ TMP-SMX ให้ลดขนาด warfarin ราว 10–20% และตรวจ INR ใน 3–5 วัน · การจัดการเลือดออกตามไรฟันซึ่งเป็น <b>minor bleeding</b> ร่วม INR 6.2: <b>งด warfarin</b>, ให้ vitamin K ทางปาก 1–2.5 mg, ห้ามเลือดเฉพาะที่ (กดหรือ tranexamic acid บ้วนปาก) และตรวจ INR ซ้ำ · major bleeding → 4-factor PCC + IV vitamin K · ไฟล์ SI134 เฉลย <b>B Co-trimoxazole</b> โดยเขียนว่า <b>\"strongly potentiates warfarin (inhibits CYP2C9 and displaces it from albumin)\"</b> และแนะนำให้ใช้ nitrofurantoin, fosfomycin ในผู้ใช้ warfarin",
+  "wrong": {
+   "A": "Nitrofurantoin ทำลายเชื้อผ่านการสร้าง reactive intermediate ในปัสสาวะ ไม่ผ่าน CYP2C9 และไม่จับ albumin จนแย่งที่ warfarin จึงเป็นยาที่แนะนำสำหรับ cystitis ในผู้ใช้ warfarin (เลี่ยงใน CrCl &lt;30 และระวัง pulmonary toxicity ในผู้สูงอายุ) · ไม่มีสถานการณ์ใดที่ nitrofurantoin เป็นยาที่สัมพันธ์กับ interaction ของ warfarin มากที่สุด เพราะกลไกไม่แตะการทำลาย warfarin",
+   "C": "Amoxicillin เดี่ยว ๆ อาจทำให้ INR ขึ้นเล็กน้อยจากการลด gut flora ที่สร้าง vitamin K2 แต่ไม่ยับยั้ง CYP · E. coli ในชุมชนดื้อ amoxicillin สูงจึงไม่ใช่ยาหลักของ UTI · จะถูกถ้าเป็นชายอายุ 75 ปี กิน warfarin ได้ amoxicillin รักษา pneumonia ร่วมกับกินข้าวได้น้อยมาก 1 สัปดาห์ แล้ว INR ขึ้นเป็น 4.5 และช้อยอื่นไม่มีตัวที่ยับยั้ง CYP",
+   "D": "Fosfomycin trometamol 3 g ครั้งเดียวรักษา uncomplicated cystitis ไม่ผ่าน CYP และให้ครั้งเดียวจึงไม่มี interaction ที่มีนัยสำคัญ — เป็นทางเลือกที่ปลอดภัยในผู้ใช้ warfarin · ไม่มีสถานการณ์ใดที่ fosfomycin เป็นยาที่สัมพันธ์กับ INR สูงมากที่สุด เพราะไม่กระทบการทำลายหรือการจับโปรตีนของ warfarin",
+   "E": "Phenazopyridine เป็น azo dye บรรเทาปวดแสบขัดทางเดินปัสสาวะ ไม่ใช่ antibiotic ทำให้ปัสสาวะสีส้มแดง ระวัง methemoglobinemia และ hemolysis ใน G6PD deficiency ไม่มี interaction กับ warfarin ที่สำคัญ · ไม่มีสถานการณ์ใดที่ phenazopyridine เป็นตัวที่สัมพันธ์กับ warfarin interaction มากที่สุด เพราะไม่ผ่าน CYP2C9 และไม่ฆ่าเชื้อจนลด gut flora"
+  },
+  "trap": "ช้อยหลอกส่วนใหญ่เป็นยา UTI ที่ปลอดภัยกับ warfarin เพื่อทดสอบว่าจำตัวร้ายได้ไหม · บางคนเลือก amoxicillin เพราะเคยได้ยินว่า antibiotic ทุกตัวเพิ่ม INR — ที่จริงตัวที่แรงคือยาที่<b>ยับยั้ง CYP2C9</b> (SMX, metronidazole, fluconazole, amiodarone) · phenazopyridine ไม่ใช่ antibiotic ด้วยซ้ำ",
+  "summary": [
+   "Warfarin + <b>co-trimoxazole</b> → INR สูงมาก/เลือดออก จาก <b>ยับยั้ง CYP2C9 (S-warfarin)</b> + แย่งที่จับ albumin + ลด gut flora",
+   "Interaction แรงกลุ่มเดียวกัน: metronidazole, fluconazole/miconazole, amiodarone, fluoroquinolone (ปานกลาง), macrolide (clarithromycin/erythromycin)",
+   "UTI ในผู้ใช้ warfarin: cystitis → nitrofurantoin หรือ fosfomycin · pyelonephritis → ceftriaxone หรือ fluoroquinolone พร้อมตรวจ INR",
+   "Minor bleeding + INR สูง → งด warfarin, vitamin K oral 1–2.5 mg, ห้ามเลือดเฉพาะที่ (tranexamic acid mouthwash) และตรวจ INR ใน 24 ชม.",
+   "Major bleeding → หยุดยา + 4-factor PCC 25–50 U/kg ตาม INR + IV vitamin K 5–10 mg · ไม่มี PCC ใช้ FFP",
+   "ถ้าต้องใช้ยาที่มี interaction: ลดขนาด warfarin ล่วงหน้า (TMP-SMX ~10–20%, metronidazole ~25–35%) และตรวจ INR ใน 3–5 วัน",
+   "Phenazopyridine: บรรเทาอาการ dysuria ไม่เกิน 2 วัน ปัสสาวะสีส้ม ระวัง hemolysis ใน G6PD deficiency และ methemoglobinemia"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ B ความมั่นใจสูง — co-trimoxazole เป็นยาที่มีหลักฐาน interaction กับ warfarin แรงที่สุดในช้อย ตรงกับคีย์ในไฟล์ SI134 (ไฟล์ระบุว่าเป็นเวอร์ชัน 403-404 ที่ออกซ้ำใน SI128) · การจัดการเลือดออกเล็กน้อยกับ INR สูงอิง 2020 ACC Expert Consensus on bleeding with oral anticoagulants และ CHEST antithrombotic guideline",
+  "mnemonic": "<b>UTI + warfarin: ปลอดภัย = Nitrofurantoin/Fosfomycin · อันตราย = Co-trimoxazole (CYP2C9 + แย่ง albumin)</b>",
+  "guide": "2020 ACC Expert Consensus Decision Pathway on Management of Bleeding in Patients on Oral Anticoagulants · Antithrombotic Therapy and Prevention of Thrombosis 9th ed: ACCP Evidence-Based Clinical Practice Guidelines (CHEST 2012) · Goodman & Gilman's The Pharmacological Basis of Therapeutics 14e (2023)",
+  "variants": [
+   "ชายอายุ 65 ปี กิน warfarin ได้ metronidazole รักษา C. difficile แล้ว INR ขึ้นเป็น 7 ไม่มีเลือดออก → งด warfarin ตรวจ INR ซ้ำ เปลี่ยนไปใช้ oral vancomycin หรือ fidaxomicin ได้",
+   "หญิงกิน warfarin ต้องรักษา PJP ด้วย TMP-SMX ขนาดสูง → ลดขนาด warfarin ล่วงหน้าและตรวจ INR ทุก 2–3 วัน",
+   "ผู้ป่วยกิน warfarin INR 6 เลือดออกในทางเดินอาหาร BP 85/50 → major bleeding ให้ 4-factor PCC และ IV vitamin K",
+   "หญิงกิน warfarin เป็น cystitis ครั้งแรก CrCl 60 → nitrofurantoin 5 วัน ไม่ต้องปรับ warfarin"
+  ]
+ },
+ "SI134|Ro401–404|CV17": {
+  "interp": "ชายอายุ 45 ปี <b>ถ่ายเป็นน้ำปริมาณมากและอาเจียน 2 วัน</b> BP 80/60 HR 125 <b>JVP ต่ำ ปลายมือปลายเท้าเย็น</b> ไม่มีภาวะคั่งในปอด — ถามชนิดของ shock ต้องใช้ hemodynamic profile (preload/JVP, cardiac output, SVR, อุณหภูมิผิว) ร่วมกับสาเหตุนำ",
+  "why": "แบ่ง shock ตามกลไก 4 กลุ่มด้วย <b>JVP/CVP, ผิวอุ่นหรือเย็น และ cardiac output</b>: <b>hypovolemic</b> = preload ต่ำ (JVP ต่ำ) CO ต่ำ SVR สูง (เย็น ซีด capillary refill ช้า) · <b>cardiogenic</b> = JVP สูง ปอดชื้น CO ต่ำ เย็น · <b>obstructive</b> (tamponade, tension pneumothorax, massive PE) = JVP สูง ปอดใส CO ต่ำ เย็น · <b>distributive</b> (septic, anaphylactic, neurogenic) = SVR ต่ำ ผิวอุ่นช่วงแรก CO มักสูง · โจทย์นี้สูญเสียน้ำทางทางเดินอาหาร JVP ต่ำ ปลายเย็น HR เร็วเพื่อชดเชย = <b>hypovolemic shock</b> · การรักษา: เปิดเส้นใหญ่ 2 เส้น ให้ <b>isotonic crystalloid bolus</b> (เลือก balanced crystalloid เช่น Ringer's lactate/acetate ช่วยลด hyperchloremic acidosis) 500–1000 mL แล้วประเมินซ้ำ (BP, HR, urine output ≥0.5 mL/kg/ชม., lactate, mental status) · ท้องเสียแบบ cholera รุนแรงให้ตามแนวทาง WHO 100 mL/kg ใน 3 ชม. (30 mL/kg ใน 30 นาทีแรก) · ตรวจและแก้ hypokalemia, metabolic acidosis (bicarbonate loss) และ AKI · ไฟล์ SI134 เฉลย <b>D Hypovolemic shock</b> โดยเขียนว่า <b>\"hypotension, tachycardia, LOW JVP and cold extremities = hypovolemic shock → rapid isotonic crystalloid\"</b>",
+  "wrong": {
+   "A": "Septic shock เป็น distributive shock: ไข้หรือตัวเย็น มีแหล่งติดเชื้อ <b>ผิวอุ่น pulse pressure กว้าง</b>ช่วงแรก ต้องใช้ vasopressor เมื่อ MAP &lt;65 แม้ได้สารน้ำพอ และ lactate &gt;2 mmol/L (Sepsis-3) · ท้องเสียติดเชื้อก็เกิด sepsis ได้แต่โจทย์ไม่มีไข้และภาพเป็นขาดน้ำ · จะถูกถ้าเป็นหญิงอายุ 60 ปี ไข้ 39.5 °C ปัสสาวะแสบขัดปวดเอว BP 78/40 ปลายมืออุ่น lactate 5 ยังต่ำหลังให้ crystalloid 30 mL/kg",
+   "B": "Obstructive shock เกิดจากสิ่งขวางการไหลเวียน (tamponade, tension pneumothorax, massive PE) ทำให้ <b>JVP สูง</b> ปอดใส CO ต่ำ — ขัดกับ JVP ต่ำในโจทย์ · จะถูกถ้าเป็นหญิงอายุ 50 ปี หลังผ่าตัดสะโพก 6 วัน หอบเหนื่อยเฉียบพลัน BP 80/50 JVP สูง SpO2 85% echo RV โตและ D-shaped septum (massive PE)",
+   "C": "Cardiogenic shock เกิดจากหัวใจบีบตัวไม่พอ (MI, myocarditis, arrhythmia, ลิ้นรั่วเฉียบพลัน) มี <b>JVP สูง ปอดชื้น S3</b> ปลายเย็น cardiac index &lt;2.2 — โจทย์ JVP ต่ำและไม่มีปอดชื้น · จะถูกถ้าเป็นชายอายุ 65 ปี anterior STEMI 6 ชม. BP 75/50 JVP สูง crepitation ทั้งสองปอด ปลายมือเย็น ปัสสาวะออกน้อย",
+   "E": "Neurogenic shock เกิดจาก spinal cord injury เหนือ T6 เสีย sympathetic tone ทำให้ hypotension ร่วม <b>bradycardia</b> และผิวอุ่นแห้ง — โจทย์ HR 125 และปลายเย็นจึงไม่เข้า · จะถูกถ้าเป็นชายอายุ 25 ปี ตกจากที่สูงคอกระแทก แขนขาอ่อนแรงทั้งหมด BP 80/45 HR 48 ผิวอุ่นแห้ง"
+  },
+  "trap": "บางคนเลือก septic shock เพราะท้องเสียมักเกิดจากการติดเชื้อ — แต่โจทย์ไม่มีไข้ ปลายเย็น JVP ต่ำ ภาพหลักคือ<b>สูญเสียน้ำ</b> · หลักแยกเร็ว: <b>JVP ต่ำ = hypovolemic หรือ distributive</b> · <b>JVP สูง = cardiogenic หรือ obstructive</b> (ปอดชื้นช่วยแยก cardiogenic) · HR ช้าใน shock = นึกถึง neurogenic หรือยา β-blocker",
+  "summary": [
+   "Shock + สูญเสียน้ำ + <b>JVP ต่ำ + ปลายเย็น + HR เร็ว</b> = <b>hypovolemic shock</b>",
+   "Profile: hypovolemic (CVP↓ CO↓ SVR↑) · cardiogenic (CVP↑ PCWP↑ CO↓ SVR↑) · obstructive (CVP↑ CO↓ SVR↑ ปอดใส) · distributive (CVP ปกติ/↓ CO↑ SVR↓ ผิวอุ่น)",
+   "รักษา hypovolemic: crystalloid bolus 500–1000 mL ซ้ำตามการตอบสนอง · balanced crystalloid ลด hyperchloremic acidosis เมื่อให้ปริมาณมาก",
+   "ท้องเสียรุนแรง (cholera): WHO plan C 100 mL/kg Ringer's lactate ใน 3 ชม. แล้วเปลี่ยนเป็น ORS เมื่อกินได้ · ระวัง hypokalemia และ non-anion gap metabolic acidosis",
+   "เป้าหมายการ resuscitate: MAP ≥65 mmHg, urine output ≥0.5 mL/kg/ชม., lactate ลดลง, capillary refill ดีขึ้น, ระดับความรู้สึกตัวดีขึ้น",
+   "Hemorrhagic shock (ATLS class): สูญเสีย &gt;30% → BP ตก HR &gt;120 → ให้เลือดแบบ balanced (1:1:1) และหยุดเลือด ไม่ให้ crystalloid มากเกิน",
+   "Septic shock: crystalloid 30 mL/kg ใน 3 ชม., antibiotic ภายใน 1 ชม., norepinephrine เป็น vasopressor แรก เป้า MAP ≥65 (SSC 2021)"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ D ความมั่นใจสูง — สาเหตุสูญเสียน้ำชัดเจน JVP ต่ำ ปลายเย็น HR เร็ว ไม่มีปอดคั่ง ตรงกับคีย์ในไฟล์ SI134 และไฟล์ระบุว่าออกซ้ำใน SI131 · การรักษาด้วย isotonic crystalloid แล้วประเมินซ้ำตรงกับหลัก resuscitation ปัจจุบัน ส่วนการให้สารน้ำในท้องเสียรุนแรงอิง WHO และ Surviving Sepsis Campaign 2021 สำหรับกรณีที่เป็น septic shock",
+  "mnemonic": "<b>คอแฟบ+เย็น = ขาดน้ำ · คอโป่ง+ปอดชื้น = ปั๊มพัง · คอโป่ง+ปอดใส = มีอะไรขวาง · อุ่น = ท่อขยาย · ช้า = ไขสันหลัง</b>",
+  "guide": "Surviving Sepsis Campaign: International Guidelines for Management of Sepsis and Septic Shock 2021 · ESICM Consensus on Circulatory Shock and Hemodynamic Monitoring (2014) · WHO Treatment of Diarrhoea manual · ATLS 10th edition (2018) · Harrison's Principles of Internal Medicine 21e (2022)",
+  "variants": [
+   "ชายอายุ 30 ปี ถ่ายเป็นน้ำซาวข้าวปริมาณมาก BP 70/40 ตาลึก ผิวเหี่ยว → severe dehydration จาก cholera ให้ Ringer's lactate 100 mL/kg ใน 3 ชม. และ doxycycline",
+   "ชายอายุ 40 ปี ถูกต่อยหลังกินกุ้ง ผื่นลมพิษทั้งตัว หายใจมีเสียงวี้ด BP 70/40 → anaphylactic shock ให้ epinephrine 0.5 mg IM ที่ต้นขาทันที",
+   "ชายอายุ 55 ปี อุบัติเหตุรถ BP 85/50 JVP สูง trachea เบี้ยวไปขวา เสียงหายใจซ้ายหายไป → tension pneumothorax ทำ needle decompression ทันทีโดยไม่รอ CXR",
+   "หญิงอายุ 70 ปี pneumonia ได้สารน้ำ 30 mL/kg แล้ว MAP ยัง 58 lactate 4 → septic shock เริ่ม norepinephrine"
+  ]
+ },
+ "SI134|Ro401–404|CV18": {
+  "interp": "ชายอายุ 58 ปี <b>เจ็บอกแบบบีบรัด 1 ชม.</b> เหงื่อแตก EKG <b>ST elevation ใน V1–V4 พร้อม reciprocal ST depression ใน inferior leads</b> — ถามการวินิจฉัย ต้องรู้นิยาม STEMI, การแปลตำแหน่ง infarct ตาม lead และหลอดเลือดที่รับผิดชอบ",
+  "why": "STEMI ตาม <b>Fourth Universal Definition</b>: ST elevation ใหม่ที่ J point ใน ≥2 lead ติดกัน ≥1 mm ทุก lead ยกเว้น <b>V2–V3</b> ที่ต้อง ≥2 mm ในชายอายุ ≥40 ปี (≥2.5 mm ชาย &lt;40 ปี, ≥1.5 mm ในหญิง) · การแปลตำแหน่ง: <b>V1–V2 septal · V3–V4 anterior · V5–V6, I, aVL lateral · II, III, aVF inferior</b> · ST elevation V1–V4 = <b>anterior (anteroseptal) STEMI</b> จากการอุดตันของ <b>LAD</b> · <b>reciprocal ST depression</b> ใน inferior leads ยืนยันว่าเป็น infarction จริง (ช่วยแยกจาก pericarditis และ early repolarization) และสัมพันธ์กับการอุดตันที่ proximal LAD ซึ่งพยากรณ์แย่กว่า · การรักษา: <b>primary PCI</b> โดยเป้า diagnosis-to-wire ≤90 นาที (≤60 นาทีถ้าอยู่ในโรงพยาบาลที่ทำ PCI ได้) ถ้าคาดว่าทำ PCI ไม่ได้ภายใน <b>120 นาที</b> ให้ <b>fibrinolysis ภายใน 10 นาที</b>หลังวินิจฉัย (ในไทยมักใช้ streptokinase หรือ tenecteplase) แล้วส่งทำ angiography ใน 2–24 ชม. · ยา: aspirin loading, P2Y12 inhibitor, anticoagulant, high-intensity statin · ภาวะแทรกซ้อนเด่นของ anterior MI: cardiogenic shock, LV thrombus/aneurysm, VSR, Mobitz II/complete heart block แบบ infranodal · ไฟล์ SI134 เฉลย <b>E Anterior STEMI</b> โดยเขียนว่า <b>\"ST elevation in V1–V4 with reciprocal inferior ST depression = anterior (LAD) STEMI → immediate reperfusion\"</b>",
+  "wrong": {
+   "A": "Acute pericarditis ให้ <b>ST elevation กระจายหลาย territory แบบเว้าหงาย</b> PR depression และ<b>ไม่มี reciprocal ST depression</b> (ยกเว้น aVR และ V1) เจ็บแบบ pleuritic ขึ้นกับท่า · จะถูกถ้าเป็นชายอายุ 26 ปี หลังหวัด เจ็บอกแหลม นอนราบแย่ลง นั่งโน้มตัวดีขึ้น friction rub EKG ST elevation I, II, aVF, V2–V6 และ PR depression",
+   "B": "Inferior STEMI = ST elevation ใน <b>II, III, aVF</b> (RCA หรือ LCx) มักมี reciprocal ST depression ใน I และ aVL — โจทย์กลับกันคือ ST elevation อยู่ที่ precordial และ inferior เป็นฝั่ง reciprocal · จะถูกถ้าเป็นชายอายุ 62 ปี เจ็บอก 2 ชม. คลื่นไส้ HR 50 EKG ST elevation II, III, aVF และ ST depression ใน I, aVL",
+   "C": "Pulmonary embolism อาจมี sinus tachycardia, S1Q3T3, RBBB หรือ T inversion V1–V4 จาก RV strain แต่ไม่ใช่ ST elevation เป็น territory พร้อม reciprocal change และอาการเด่นคือเหนื่อยเฉียบพลันกับ hypoxemia · จะถูกถ้าเป็นหญิงอายุ 45 ปี กินยาคุม หอบเหนื่อยเฉียบพลัน SpO2 87% HR 125 EKG S1Q3T3 T inversion V1–V3 CTPA พบลิ่มเลือด",
+   "D": "NSTEMI ไม่มี persistent ST elevation (EKG อาจปกติ, ST depression หรือ T inversion) troponin สูง · ST elevation V1–V4 ในโจทย์จึงตัดทิ้งได้ทันที · จะถูกถ้าเป็นชายอายุ 60 ปี เจ็บแน่นอก 3 ชม. EKG ST depression 1 mm ใน V4–V6 hs-troponin ขึ้นจาก 20 เป็น 150 ng/L"
+  },
+  "trap": "บางคนเห็น ST depression ใน inferior leads แล้วสับสนว่าเป็น inferior MI หรือ NSTEMI — ต้องหา<b>lead ที่ ST ยก</b>ก่อนเพื่อบอกตำแหน่ง แล้วจึงตีความ ST depression ฝั่งตรงข้ามว่าเป็น reciprocal · อีกกับดักคือ pericarditis ซึ่ง ST elevation กระจายและไม่มี reciprocal change ที่ชัดแบบนี้",
+  "summary": [
+   "ST elevation <b>V1–V4</b> + reciprocal ST depression inferior = <b>anterior STEMI (LAD)</b> · proximal LAD มักมี ST↑ ใน aVL ร่วมและพยากรณ์แย่",
+   "เกณฑ์ STEMI: ≥1 mm ใน ≥2 lead ติดกัน · V2–V3: ชาย ≥40 ปี ≥2 mm, ชาย &lt;40 ปี ≥2.5 mm, หญิง ≥1.5 mm · new LBBB ร่วมอาการให้ถือเป็น STEMI equivalent ตาม Sgarbossa",
+   "Territory: V1–V2 septal · V3–V4 anterior · V5–V6/I/aVL lateral (LCx/diagonal) · II/III/aVF inferior (RCA &gt; LCx) · V7–V9 posterior · V4R right ventricle",
+   "Reperfusion (ESC 2023): primary PCI ถ้าทำได้ภายใน 120 นาทีจากวินิจฉัย · ไม่ทัน → fibrinolysis ภายใน 10 นาที แล้ว angiography 2–24 ชม. (rescue PCI ถ้า ST ลดลง &lt;50% ใน 60–90 นาที)",
+   "ยาเสริม: aspirin 150–300 mg, P2Y12 (prasugrel/ticagrelor สำหรับ PCI, clopidogrel กับ fibrinolysis), UFH/enoxaparin, high-intensity statin",
+   "ห้าม fibrinolysis: เคยมี ICH, ischemic stroke ใน 6 เดือน, เนื้องอกสมอง, aortic dissection, เลือดออกภายในที่ active, สมองหรือศีรษะบาดเจ็บรุนแรงใน 1 เดือน",
+   "ภาวะแทรกซ้อนหลัง anterior MI: cardiogenic shock, LV aneurysm (ST ยกค้าง), LV thrombus, VSR (holosystolic murmur + O2 step-up), complete heart block แบบ wide escape"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ E ความมั่นใจสูง — ST elevation V1–V4 พร้อม reciprocal change ใน inferior leads และอาการเจ็บอกแบบขาดเลือดเป็นภาพคลาสสิกของ anterior STEMI ตรงกับคีย์ในไฟล์ SI134 ซึ่งระบุว่าเป็นคำถามแนวเดียวกับที่ออกใน SI127, SI128 และ SI131 · การรักษาอิง 2023 ESC ACS guideline และ 2025 ACC/AHA ACS guideline",
+  "mnemonic": "<b>ST↑ ที่ไหน = ตายที่นั่น · ST↓ ฝั่งตรงข้าม = กระจกเงา · V1–V4 = LAD</b>",
+  "guide": "2023 ESC Guidelines for the management of acute coronary syndromes · 2025 ACC/AHA/ACEP/NAEMSP/SCAI Guideline for the Management of Patients With Acute Coronary Syndromes · Fourth Universal Definition of Myocardial Infarction (2018)",
+  "variants": [
+   "ชายอายุ 55 ปี anterior STEMI มาถึงโรงพยาบาลชุมชนที่ใกล้ศูนย์ PCI 4 ชม. → fibrinolysis ภายใน 10 นาทีแล้วส่งต่อทำ angiography ภายใน 2–24 ชม.",
+   "หลังให้ streptokinase 90 นาที ยังเจ็บอก ST ลดลงไม่ถึง 50% → rescue PCI",
+   "ผู้ป่วย anterior MI 2 สัปดาห์ก่อน EKG ยังมี ST elevation V1–V4 ไม่ลง ร่วมกับ Q wave → LV aneurysm ตรวจ echo หา LV thrombus",
+   "Anterior STEMI วันที่ 5 เหนื่อยเฉียบพลัน hypotension ได้ยิน harsh holosystolic murmur ที่ left sternal border พร้อม thrill → ventricular septal rupture ต้องผ่าตัดหรือปิดด่วน"
+  ]
+ },
+ "SI134|Ro401–404|CV19": {
+  "interp": "หญิงอายุ 60 ปี เหนื่อยเวลาออกแรงมากขึ้น ตรวจพบ <b>RV heave เด่นและ loud P2</b> EKG เป็น AF echo พบ <b>estimated pulmonary artery systolic pressure สูง</b> — ถามความผิดปกติที่อธิบาย RV heave ได้ดีที่สุด ต้องรู้ว่า RV heave เกิดจาก RV pressure/volume overload และสัญญาณของ pulmonary hypertension",
+  "why": "<b>RV (left parasternal) heave</b> คือการคลำได้ RV ดันผนังอกบริเวณ left sternal border ตอน systole เกิดเมื่อ RV หนาหรือโตจาก <b>pressure overload</b> ซึ่งสาเหตุหลักคือ <b>pulmonary hypertension</b> · ร่วมกับ <b>loud P2</b> (pulmonic valve ปิดแรงจาก PA pressure สูง) และ echo ที่ PASP สูง (ใช้ TR velocity &gt;2.8 m/s เป็นค่าบ่งชี้) จึงเข้ากับ PH ทุกองค์ประกอบ · นิยามใหม่ <b>ESC/ERS 2022: mean PAP &gt;20 mmHg</b> ขณะพักวัดด้วย right heart catheterization · precapillary PH: PAWP ≤15 และ PVR &gt;2 WU · แบ่ง 5 กลุ่ม: (1) PAH (2) <b>left heart disease</b> ซึ่งพบบ่อยที่สุด เช่น MS, HFpEF (3) โรคปอด/hypoxia เช่น COPD, ILD, OSA (4) CTEPH (5) multifactorial · AF ในหญิงวัยนี้ร่วมกับ PH ต้องคิดถึงโรคลิ้น mitral หรือ HFpEF ที่ทำให้ LA โต · อาการอื่นของ PH: JVP สูง prominent a/v wave, TR murmur ดังขึ้นเมื่อหายใจเข้า (Carvallo sign), ขาบวม ตับโต · ไฟล์ SI134 เฉลย <b>D Pulmonary hypertension</b> โดยเขียนว่า <b>\"Exertional dyspnea, RV heave and loud P2 with raised pulmonary pressure on echo = pulmonary hypertension causing RV pressure overload\"</b>",
+  "wrong": {
+   "A": "Isolated sinus tachycardia เป็นแค่จังหวะหัวใจเร็วจากสาเหตุอื่น ไม่ทำให้ RV โตหรือ P2 ดัง และ EKG โจทย์เป็น AF ไม่ใช่ sinus · ไม่มีสถานการณ์ใดที่ sinus tachycardia อธิบาย RV heave ได้ เพราะ heave ต้องมีการเปลี่ยนแปลงทางโครงสร้างของ RV จาก pressure หรือ volume overload ซึ่งจังหวะเร็วอย่างเดียวไม่ก่อ",
+   "B": "Aortic regurgitation ทำให้ <b>LV volume overload</b>: apex beat เคลื่อนลงซ้ายและ hyperdynamic, early diastolic murmur ที่ left sternal border, pulse pressure กว้าง (water-hammer pulse) ไม่ได้ทำให้ RV heave โดยตรง · ไม่มีสถานการณ์ใดที่ AR อธิบาย RV heave ได้ดีกว่า PH เพราะแม้ AR ระยะท้ายจะทำให้ LV ล้มจนเกิด PH ตามมา สิ่งที่อธิบาย heave ก็ยังเป็น PH",
+   "C": "LVH ทำให้ <b>sustained apex beat</b> ที่ตำแหน่งปกติหรือเคลื่อนเล็กน้อย (LV heave) มี S4 และ EKG voltage สูงใน lateral leads จาก HT หรือ AS ไม่ใช่ parasternal heave ของ RV · ไม่มีสถานการณ์ใดที่ LVH อธิบาย RV heave ได้ เพราะเป็นการหนาตัวของห้องหัวใจคนละข้างและตำแหน่งที่คลำได้ต่างกัน",
+   "E": "MVP ที่ไม่มี regurgitation ให้ <b>mid-systolic click</b> (เคลื่อนเข้าใกล้ S1 เมื่อยืนหรือ Valsalva) พบในหญิงอายุน้อยรูปร่างผอม ไม่เพิ่ม LA หรือ pulmonary pressure · ไม่มีสถานการณ์ใดที่ MVP without regurgitation อธิบาย RV heave และ loud P2 ได้ เพราะไม่มีการไหลย้อนของเลือดที่จะดันความดันในปอดขึ้น"
+  },
+  "trap": "AF ในโจทย์ทำให้บางคนไปมองหาคำตอบเรื่องจังหวะหรือลิ้นหัวใจด้านซ้าย — แต่คำถามล็อกว่าให้อธิบาย <b>RV heave</b> ซึ่งต้องเป็นภาวะที่เพิ่มความดันใน RV · ให้จำคู่: RV heave + loud P2 + PASP สูง = PH · ส่วน LV heave/apex เคลื่อน = LVH, AR, MR",
+  "summary": [
+   "<b>RV heave + loud P2 + PASP สูงจาก echo</b> = <b>pulmonary hypertension</b> ทำให้ RV pressure overload",
+   "นิยาม ESC/ERS 2022: <b>mPAP &gt;20 mmHg</b> จาก right heart catheterization · precapillary: PAWP ≤15, PVR &gt;2 WU · postcapillary: PAWP &gt;15",
+   "WHO group: 1 PAH (idiopathic, CTD เช่น scleroderma, HIV, portal HT, CHD, ยา) · 2 left heart disease (พบบ่อยสุด) · 3 lung disease/hypoxia · 4 CTEPH · 5 multifactorial",
+   "Echo: TR peak velocity &gt;2.8 m/s ชี้ PH (&gt;3.4 m/s โอกาสสูง) · RV โต, D-shaped septum, TAPSE ต่ำ",
+   "อาการแสดง: เหนื่อยออกแรง, syncope ขณะออกแรง (รุนแรง), JVP สูง, TR murmur ดังขึ้นเมื่อหายใจเข้า, Graham Steell murmur, ขาบวม ตับโต",
+   "ตรวจหาสาเหตุ: echo (หัวใจซ้าย), PFT/CT chest (ปอด), <b>V/Q scan</b> คัดกรอง CTEPH (ปกติตัดออกได้), CTD serology, HIV, LFT",
+   "รักษาตามกลุ่ม: group 2/3 รักษาโรคต้นเหตุ · PAH ใช้ยา ERA, PDE5i, prostacyclin pathway · CTEPH → anticoagulant ตลอดชีวิตและ pulmonary endarterectomy"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ D ความมั่นใจสูง — RV heave, loud P2 และ PASP สูงจาก echo ชี้ PH อย่างชัดเจน และไม่มีช้อยอื่นที่อธิบาย RV pressure overload ได้ ตรงกับคีย์ในไฟล์ SI134 ซึ่งระบุว่าออกซ้ำใน SI131 และ SI133 · นิยามและการแบ่งกลุ่มอิง 2022 ESC/ERS Pulmonary Hypertension guideline",
+  "mnemonic": "<b>RV heave + P2 ดัง = ปอดความดันสูง · LV heave/apex เคลื่อน = ฝั่งซ้าย</b>",
+  "guide": "2022 ESC/ERS Guidelines for the diagnosis and treatment of pulmonary hypertension · 7th World Symposium on Pulmonary Hypertension (2024) · Harrison's Principles of Internal Medicine 21e (2022)",
+  "variants": [
+   "หญิงอายุ 32 ปี เหนื่อยและเป็นลมขณะออกแรง loud P2 RV heave echo ปกติฝั่งซ้าย PFT ปกติ V/Q ปกติ RHC mPAP 45 PAWP 10 → idiopathic PAH",
+   "ชายอายุ 55 ปี เคยเป็น PE เมื่อ 6 เดือนก่อน ยังเหนื่อยแม้ได้ anticoagulant echo PASP 70 V/Q scan มี mismatched defect หลายจุด → CTEPH",
+   "ชาย COPD รุนแรง SpO2 86% ขาบวม JVP สูง RV heave → cor pulmonale (group 3 PH) ให้ long-term oxygen therapy",
+   "หญิงอายุ 50 ปี systemic sclerosis เหนื่อยมากขึ้น DLCO ลดลงโดย FVC ปกติ → คัดกรอง PAH ด้วย echo"
+  ]
+ },
+ "SI134|Ro401–404|CV20": {
+  "interp": "ชายอายุ 55 ปี essential hypertension กิน <b>amlodipine 5 mg/วัน</b> สม่ำเสมอ BP ทั้งที่บ้านและคลินิก <b>~150/90</b> ไม่มีผลข้างเคียงหรือข้อห้ามยา — ถามขั้นต่อไปที่สมเหตุสมผล ต้องรู้ขั้นตอนปรับยาเมื่อ BP ไม่ถึงเป้าหลังยืนยัน adherence และตัดช้อยที่อันตรายหรือไม่ถูกหลัก",
+  "why": "BP ยังไม่ถึงเป้า (ESC 2024: SBP <b>120–129 mmHg</b> ถ้าทนได้ · AHA/ACC 2025: &lt;130/80) แม้กินยาสม่ำเสมอ และ<b>ยืนยันแล้วทั้ง home และ clinic</b> จึงไม่ใช่ white-coat · ขั้นต่อไปคือ<b>เพิ่มความเข้มข้นของการรักษา</b> ทำได้สองทาง: <b>เพิ่มขนาด amlodipine เป็น 10 mg</b> หรือ<b>เพิ่มยากลุ่มที่สอง</b> (ACEI/ARB หรือ thiazide-like diuretic) ซึ่งหลักฐาน meta-analysis พบว่าการเพิ่มยาตัวที่สองลด BP ได้มากกว่าการเพิ่มขนาดยาเดิมเป็นเท่าตัว และแนวทางปัจจุบันนิยม <b>single-pill combination</b> · ในช้อยที่ให้มา มีเพียงการเพิ่ม amlodipine ที่เป็นทางเลือกที่ถูกหลัก ส่วนการเพิ่มขนาดต้องเฝ้าระวัง ankle edema ซึ่งพบมากขึ้นที่ 10 mg · ก่อนปรับยาควรทบทวน: เทคนิควัด BP, ยาที่เพิ่ม BP (NSAID, decongestant, ยาคุม), เกลือ, แอลกอฮอล์ และ secondary cause ถ้าคุมยาก · ถ้าใช้ 3 กลุ่ม (ACEI/ARB + CCB + thiazide) ขนาดเต็มแล้วยังไม่ถึงเป้า = <b>resistant hypertension</b> → เพิ่ม <b>spironolactone</b> · ไฟล์ SI134 เฉลย <b>A Increase amlodipine to 10 mg/day</b> โดยเขียนว่า <b>\"increase amlodipine to 10 mg (or add an ACEI/ARB/thiazide)\"</b> และ β-blocker ไม่ใช่ first-line ใน uncomplicated hypertension",
+  "wrong": {
+   "B": "IV nitroprusside เป็น arterial/venous vasodilator ออกฤทธิ์เร็วมาก ใช้ใน <b>hypertensive emergency</b> ใน ICU ที่มี arterial line เพราะ BP ตกเร็วและเสี่ยง cyanide toxicity เมื่อใช้นานหรือไตเสื่อม — BP 150/90 ไม่มีอาการไม่ใช่ข้อบ่งชี้ · จะถูกถ้าเป็นชายอายุ 50 ปี BP 240/140 เหนื่อยหอบ pulmonary edema เฉียบพลัน (hypertensive emergency) ต้องลด BP ใน ICU",
+   "C": "Propranolol (non-selective β-blocker) ไม่ใช่ first-line สำหรับ uncomplicated hypertension เพราะป้องกัน stroke ได้น้อยกว่ายากลุ่มอื่น ใช้เมื่อมีข้อบ่งชี้ร่วม · จะถูก (เพิ่ม β-blocker) ถ้าเป็นชายอายุ 58 ปี HT ร่วมกับ post-MI angina หรือ HFrEF หรือต้องคุม rate ของ AF โดยใช้ β-blocker ที่มีหลักฐาน (bisoprolol, metoprolol succinate, carvedilol)",
+   "D": "Furosemide เป็น loop diuretic ฤทธิ์สั้น ลด BP ระยะยาวได้น้อย ใช้เมื่อมี volume overload หรือ eGFR ต่ำมาก การหยุด amlodipine ซึ่งได้ผลบางส่วนแล้วเปลี่ยนเป็น furosemide เดี่ยวจึงไม่ถูกหลัก · จะถูกถ้าเป็นชายอายุ 65 ปี CKD stage 4 (eGFR 20) HT ร่วมกับขาบวมและ volume overload ต้องใช้ loop diuretic คุมน้ำร่วมกับยาลดความดันอื่น",
+   "E": "การหยุดยาทั้งหมดทำให้ BP สูงขึ้นอีกและเพิ่มความเสี่ยง stroke และ MI · การลดหรือหยุดยาพิจารณาเฉพาะเมื่อ BP ต่ำเกินมีอาการ หรือในผู้สูงอายุเปราะบาง · จะถูก (ลดหรือหยุดยา) ถ้าเป็นหญิงอายุ 88 ปี frail กินยาลดความดัน 3 ตัว BP 98/60 หน้ามืดหกล้มบ่อยจาก orthostatic hypotension"
+  },
+  "trap": "บางคนเลือก propranolol เพราะคิดว่าเพิ่มยาตัวที่สองย่อมดีกว่าเพิ่มขนาด — หลักถูกแต่<b>เลือกกลุ่มยาผิด</b>: ยาที่ควรเพิ่มคือ ACEI/ARB หรือ thiazide ไม่ใช่ β-blocker ที่ไม่มีข้อบ่งชี้เฉพาะ · คำว่า solely for BP control ในช้อยบอกใบ้ว่าไม่มีข้อบ่งชี้อื่น · ในช้อยที่ให้จึงเหลือการเพิ่มขนาด amlodipine เป็นทางเลือกเดียวที่สมเหตุสมผล",
+  "summary": [
+   "BP ไม่ถึงเป้าแม้ adherence ดีและยืนยันด้วย home BP → <b>เพิ่มความเข้มข้น</b>: เพิ่มขนาดยาเดิม (amlodipine 10 mg) หรือ<b>เพิ่มยากลุ่มที่สอง</b>",
+   "การเพิ่มยาตัวที่สองลด BP ได้มากกว่าการเพิ่มยาเดิมเป็นเท่าตัว · แนวทางปัจจุบันเริ่มด้วย low-dose 2-drug SPC ในคนส่วนใหญ่",
+   "ยาหลัก: ACEI/ARB, DHP-CCB, thiazide-like (chlorthalidone, indapamide) · ห้ามใช้ ACEI ร่วม ARB",
+   "เป้า BP: ESC 2024 SBP 120–129 ถ้าทนได้ · AHA/ACC 2025 &lt;130/80 · ผู้สูงอายุเปราะบางปรับตามความทนได้",
+   "Resistant HT = ไม่ถึงเป้าแม้ใช้ 3 กลุ่ม (รวม diuretic) ขนาดเหมาะสม → ตัด pseudo-resistance (เทคนิค, adherence, white-coat) → เพิ่ม <b>spironolactone</b> และหา secondary cause (primary aldosteronism, OSA, renal artery stenosis)",
+   "β-blocker ใช้เมื่อมีข้อบ่งชี้: angina, post-MI, HFrEF, AF rate control, ตั้งครรภ์วางแผน · ไม่ใช่ first-line ใน uncomplicated HT",
+   "IV nitroprusside/nicardipine/labetalol ใช้เฉพาะ hypertensive emergency (target-organ damage เฉียบพลัน) ลด BP ไม่เกิน 25% ในชั่วโมงแรก"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ A ความมั่นใจสูงในบรรดาช้อยที่ให้ — ตรงกับคีย์ในไฟล์ SI134 ซึ่งเขียนเองว่าทางเลือกเทียบเท่าคือเพิ่ม ACEI/ARB หรือ thiazide · ข้อควรรู้คือ 2024 ESC Hypertension และ 2025 AHA/ACC guideline นิยมการใช้ยาร่วมแบบ single-pill combination มากกว่าการเพิ่มขนาดยาเดี่ยวจนเต็ม ถ้าในห้องสอบมีช้อยเพิ่ม ARB หรือ thiazide ให้พิจารณาช้อยนั้นด้วย",
+  "mnemonic": "<b>ไม่ถึงเป้า → เช็กวัด/กินยา → เพิ่มยาตัวที่ 2 (A+C+D) หรือเพิ่มขนาด → 3 ตัวไม่ถึง = spironolactone</b>",
+  "guide": "2024 ESC Guidelines for the management of elevated blood pressure and hypertension · 2025 AHA/ACC/Multisociety Guideline for the Prevention, Detection, Evaluation and Management of High Blood Pressure in Adults · 2019 Thai Guidelines on the Treatment of Hypertension (Thai Hypertension Society)",
+  "variants": [
+   "ชายอายุ 60 ปี กิน amlodipine 10 mg + losartan 100 mg + hydrochlorothiazide ขนาดเต็ม home BP ยัง 148/92 adherence ดี → resistant hypertension เพิ่ม spironolactone และคัดกรอง primary aldosteronism",
+   "หญิงอายุ 50 ปี HT คุมไม่ได้ กิน ibuprofen ทุกวันเพราะปวดเข่า → หยุด NSAID ก่อนเพิ่มยาลดความดัน",
+   "ชายอายุ 58 ปี HT ร่วม stable angina HR 90 → เพิ่ม β-blocker เพราะมีข้อบ่งชี้ร่วม",
+   "ชายอายุ 45 ปี HT ใหม่ BP ยืนยัน 160/100 ไม่มีข้อห้าม → เริ่ม low-dose ARB + amlodipine แบบ single-pill combination"
+  ]
+ },
+ "SI134|Ro401–404|CV21": {
+  "interp": "ชายอายุ 55 ปี เหนื่อยและ <b>hypotension</b> ตรวจพบ <b>JVP สูง เสียงหัวใจเบา</b> และ <b>SBP ลดลงขณะหายใจเข้า 16 mmHg</b> (pulsus paradoxus) — ถามการวินิจฉัย ต้องจำ Beck triad และกลไกของ pulsus paradoxus แยกจากโรคลิ้นหัวใจและ PH",
+  "why": "<b>Cardiac tamponade</b> คือน้ำในเยื่อหุ้มหัวใจที่ความดันสูงพอจะ<b>บีบห้องหัวใจขณะ diastole</b> ทำให้เติมเลือดไม่ได้ stroke volume ลด · <b>Beck triad</b> = hypotension + JVP สูง + เสียงหัวใจเบา (muffled) · <b>pulsus paradoxus</b> = SBP ลดลง <b>&gt;10 mmHg ขณะหายใจเข้า</b> เพราะตอนหายใจเข้าเลือดไหลเข้า RV มากขึ้นแต่เยื่อหุ้มหัวใจขยายไม่ได้ septum จึงเบียดไปทาง LV (<b>ventricular interdependence</b>) ทำให้ LV stroke volume ลด · EKG: low voltage, <b>electrical alternans</b>, sinus tachycardia · echo: effusion ร่วม <b>RA collapse</b> ช่วงปลาย diastole (ไวสุด) และ <b>RV diastolic collapse</b> (จำเพาะ) IVC โป่งไม่ยุบ · การรักษา: <b>pericardiocentesis</b> ด่วน (echo-guided subxiphoid) หรือ surgical drainage ใน hemopericardium จาก trauma, aortic dissection หรือ free wall rupture · ระหว่างรอให้ IV fluid bolus ประคอง · <b>ห้าม diuretic, nitrate และระวัง positive-pressure ventilation</b> เพราะลด preload · สาเหตุในไทยที่ต้องคิด: <b>มะเร็ง, TB, uremia</b>, viral/idiopathic, หลังผ่าตัดหัวใจ · ไฟล์ SI134 เฉลย <b>B Cardiac tamponade</b> โดยเขียนว่า <b>\"Hypotension, raised JVP and muffled heart sounds (Beck triad) with pulsus paradoxus (inspiratory SBP fall &gt;10 mmHg) = cardiac tamponade\"</b>",
+  "wrong": {
+   "A": "Mitral regurgitation ให้ <b>apical holosystolic murmur ร้าวไป axilla</b> S1 เบา S3 ถ้ารุนแรงเฉียบพลันจะเกิด pulmonary edema และ cardiogenic shock แต่ไม่ทำให้เสียงหัวใจเบาทั้งหมดหรือ pulsus paradoxus · จะถูกถ้าเป็นชายอายุ 62 ปี inferior MI วันที่ 4 หอบเฉียบพลัน BP 85/50 crepitation ทั้งปอด ได้ยิน holosystolic murmur ใหม่ที่ apex (papillary muscle rupture)",
+   "C": "Pulmonary hypertension ให้ <b>loud P2, RV heave</b> TR murmur JVP สูงและขาบวม ไม่ใช่เสียงหัวใจเบาหรือ pulsus paradoxus · จะถูกถ้าเป็นหญิงอายุ 35 ปี เหนื่อยและเป็นลมขณะออกแรง ได้ยิน loud P2 คลำ RV heave echo TR velocity 4 m/s ไม่มี pericardial effusion",
+   "D": "Aortic stenosis ให้ <b>harsh ejection systolic murmur ที่ right 2nd ICS ร้าวไป carotid</b> pulsus parvus et tardus S2 เบา อาการคลาสสิก angina, syncope, heart failure ขณะออกแรง ไม่ทำให้ JVP สูงร่วม pulsus paradoxus · จะถูกถ้าเป็นชายอายุ 78 ปี เป็นลมขณะเดินขึ้นบันได เจ็บอกเวลาออกแรง ได้ยิน ESM ร้าวไปคอ ชีพจรขึ้นช้า echo AVA 0.7 cm²",
+   "E": "Essential hypertension คือ BP สูงโดยไม่มีสาเหตุ ไม่ทำให้ hypotension, JVP สูง หรือ pulsus paradoxus · จะถูกถ้าเป็นชายอายุ 48 ปี ตรวจสุขภาพ BP 150/95 ยืนยันด้วย home BP เฉลี่ย 145/92 ตรวจไม่พบสาเหตุ secondary และไม่มีอาการ"
+  },
+  "trap": "บางคนเห็น JVP สูง + เหนื่อยแล้วเลือก PH หรือ heart failure — ตัวแยกคือ<b>เสียงหัวใจเบา</b> (มีน้ำคั่นระหว่างหัวใจกับผนังอก) และ <b>pulsus paradoxus</b> ซึ่งเป็นลักษณะของ tamponade · ระวังสับสนกับ constrictive pericarditis ที่มี Kussmaul sign และ pericardial knock แต่ pulsus paradoxus พบน้อยกว่า",
+  "summary": [
+   "<b>Beck triad</b> (hypotension + JVP สูง + muffled heart sounds) + <b>pulsus paradoxus &gt;10 mmHg</b> = <b>cardiac tamponade</b>",
+   "กลไก pulsus paradoxus: หายใจเข้า RV เติมเลือดมากขึ้น septum เบียด LV (ventricular interdependence) → LV stroke volume และ SBP ลด",
+   "EKG: low voltage, <b>electrical alternans</b>, sinus tachycardia · CXR: หัวใจโตทรง water bottle ถ้าน้ำสะสมช้า",
+   "Echo: effusion + RA collapse (ไว) + RV diastolic collapse (จำเพาะ) + IVC plethora + respiratory variation ของ mitral inflow &gt;25%",
+   "รักษา: <b>pericardiocentesis</b> (echo-guided) · surgical drainage ใน trauma, aortic dissection, free wall rupture · ระหว่างรอให้สารน้ำ ห้าม diuretic/nitrate",
+   "สาเหตุ: มะเร็ง (ปอด เต้านม lymphoma), TB (ไทยพบบ่อย), uremia, viral/idiopathic, หลังผ่าตัดหัวใจ/หัตถการ, SLE, hypothyroidism",
+   "Constrictive pericarditis: Kussmaul sign, pericardial knock, เยื่อหุ้มหนา/calcified, square root sign · tamponade: pulsus paradoxus เด่น ไม่มี Kussmaul"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ B ความมั่นใจสูง — Beck triad ครบร่วมกับ pulsus paradoxus 16 mmHg เป็นภาพคลาสสิกที่สุดของ tamponade ตรงกับคีย์ในไฟล์ SI134 ซึ่งระบุว่าออกซ้ำในเกือบทุกชุด (SI127, SI128, SI129, SI131, SI133) · การวินิจฉัยด้วย echo และรักษาด้วย pericardiocentesis สอดคล้องกับ 2025 ESC Myocarditis and Pericarditis guideline",
+  "mnemonic": "<b>Beck 3 ต่ำ-สูง-เบา (BP ต่ำ, JVP สูง, เสียงเบา) + หายใจเข้า BP ตก &gt;10 = Tamponade → เจาะน้ำ</b>",
+  "guide": "2025 ESC Guidelines for the management of myocarditis and pericarditis · 2015 ESC Guidelines for the diagnosis and management of pericardial diseases · Harrison's Principles of Internal Medicine 21e (2022)",
+  "variants": [
+   "ชายอายุ 60 ปี มะเร็งปอด เหนื่อยมากขึ้น HR 120 BP 85/60 EKG low voltage และ electrical alternans → malignant pericardial effusion with tamponade ทำ pericardiocentesis",
+   "ชายถูกแทงที่หน้าอกซ้าย BP 70/40 JVP สูง เสียงหัวใจเบา FAST เห็นน้ำในเยื่อหุ้มหัวใจ → traumatic tamponade ต้องผ่าตัด (thoracotomy/sternotomy)",
+   "ผู้ป่วย ESRD ไม่ได้ฟอกไต 3 สัปดาห์ เจ็บอก มี friction rub และ effusion ปานกลางไม่มี tamponade → uremic pericarditis ต้องฟอกไตอย่างเข้มข้น",
+   "ชายอายุ 40 ปี เคยเป็น TB pericarditis ขาบวม ท้องมาน JVP สูงขึ้นเมื่อหายใจเข้า CT เยื่อหุ้มหัวใจหนามี calcification → constrictive pericarditis ทำ pericardiectomy"
+  ]
+ }
+}

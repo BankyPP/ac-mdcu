@@ -1,0 +1,292 @@
+{
+ "SI132|Ro407|18, 25, 36": {
+  "interp": "ถามปัจจัยสำคัญที่<b>จุดชนวน LH surge</b> จนเกิดการตกไข่ → ต้องรู้ว่าฮอร์โมนตัวใดเปลี่ยนจาก <b>negative เป็น positive feedback</b> ช่วงปลาย follicular phase",
+  "wrong": {
+   "A": "Kisspeptin จาก hypothalamus กระตุ้น GnRH neuron จริง แต่เป็น<b>ตัวกลางรับคำสั่งจาก estrogen</b> ไม่ใช่ตัวเริ่ม — จะถูกถ้าเป็นหญิงที่<b>ยีน KISS1R เสีย</b> ไม่เข้าวัยสาวและไม่ตกไข่ เพราะขาดสัญญาณนี้",
+   "C": "Prostaglandin เพิ่มขึ้น<b>หลัง</b> LH surge ช่วยให้ผนัง follicle แตกและปล่อยไข่ — จะถูกถ้าเป็นหญิงที่กิน <b>NSAID ขนาดสูงช่วงกลางรอบ</b> มี LH surge ปกติแต่ follicle ไม่แตก (LUF syndrome)",
+   "D": "Progesterone ขึ้นเล็กน้อยก่อนไข่ตกช่วยเสริม surge แต่ระดับสูงจริงเกิด<b>หลังตกไข่จาก corpus luteum</b>และกลับไปกด LH — ไม่มีสถานการณ์ใดที่เป็นตัวเริ่มหลัก เพราะต้องมี <b>estrogen นำก่อน</b>",
+   "E": "GnRH agonist เป็นยา ให้ครั้งเดียวกระตุ้น LH surge ได้จาก flare แต่ให้ต่อเนื่องจะ<b>กดการตกไข่</b> และไม่ใช่กลไกตามธรรมชาติ — จะถูกถ้าเป็นหญิงทำ IVF เสี่ยง OHSS ที่<b>ใช้ยานี้ trigger แทน hCG</b>"
+  },
+  "trap": "Kisspeptin เป็นช้อยที่ชวนให้เลือกเพราะดูใหม่และอยู่เหนือ GnRH — ให้ถามว่า<b>อะไรสั่ง kisspeptin</b> คำตอบคือ <b>estradiol ที่สูงและนานพอ</b> ส่วน prostaglandin กับ progesterone ทำงานหลัง surge เริ่มแล้ว",
+  "summary": [
+   "LH surge เกิดจาก <b>estradiol &gt;200 pg/mL นานราว 48 ชม.</b> → positive feedback ที่ hypothalamus และ pituitary",
+   "ไข่ตก <b>34–36 ชม. หลัง LH surge เริ่ม</b> หรือ 10–12 ชม. หลัง LH สูงสุด",
+   "Two-cell theory: <b>theca + LH → androgen</b>; <b>granulosa + FSH → aromatase → estradiol</b> จาก dominant follicle",
+   "LH surge ทำให้ไข่ <b>จบ meiosis I</b> แล้วหยุดที่ metaphase II จนกว่าจะปฏิสนธิ",
+   "LH กระตุ้น <b>prostaglandin และ proteolytic enzyme</b> ให้ผนัง follicle แตก",
+   "หลังตกไข่ corpus luteum สร้าง <b>progesterone สูงสุดราว 7 วัน</b> ใช้ยืนยันการตกไข่ (mid-luteal &gt;3 ng/mL)",
+   "COC กันการตกไข่โดยกด FSH/LH จึง<b>ไม่มี estradiol พุ่ง และไม่มี LH surge</b>"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ B <b>ความมั่นใจสูง</b> — รุ่นพี่ตอบ estrogen ตรงกัน และ estradiol เป็นตัวเริ่ม positive feedback ช้อยที่โต้แย้งได้คือ <b>kisspeptin</b> แต่เป็นเพียงตัวกลางของสัญญาณนี้",
+  "mnemonic": "<b>\"E 200 นาน 48 → LH พุ่ง → 36 ชม. ไข่ตก\"</b>",
+  "guide": "Berek & Novak's Gynecology 17th ed. (2025) — Reproductive physiology; Williams Gynecology 4th ed. (2020) — Reproductive endocrinology",
+  "variants": [
+   "หญิงทำ IUI ฉีด hCG เวลา 22.00 น. ควรฉีดเชื้อเมื่อใด → <b>ราว 36 ชั่วโมงหลังฉีด</b>",
+   "หญิงรอบ 28 วัน เจาะ progesterone วันที่ 21 ได้ 12 ng/mL → <b>มีการตกไข่แล้ว</b>",
+   "หญิงรอบ 35 วันสม่ำเสมอ น่าจะตกไข่วันที่เท่าใด → <b>ราววันที่ 21</b> เพราะ luteal phase คงที่ 14 วัน",
+   "หญิงตรวจ urine LH ได้ผลบวกวันนี้ ควรมีเพศสัมพันธ์เมื่อใด → <b>วันนี้และวันพรุ่งนี้</b>"
+  ],
+  "why": "ช่วงปลาย follicular phase dominant follicle สร้าง estradiol เพิ่มเร็ว เมื่อระดับ<b>สูงเกินราว 200 pg/mL นานราว 48 ชั่วโมง</b> ผลต่อ hypothalamus และ pituitary จะกลับจาก negative เป็น <b>positive feedback</b> เกิด LH surge ไข่ตกราว <b>34–36 ชั่วโมงหลัง surge เริ่ม</b> หรือ 10–12 ชั่วโมงหลัง LH สูงสุด kisspeptin เป็นตัวส่งสัญญาณจาก estrogen ไปยัง GnRH neuron ส่วน progesterone ช่วยเสริม surge และ prostaglandin ช่วยให้ follicle แตก แต่ตัวเริ่มคือ <b>estrogen</b> · ไฟล์เฉลย B ตรงกับรุ่นพี่ที่ตอบ <b>estrogen</b> และจดว่า \"ไม่มีช้อยส์ LH\""
+ },
+ "SI132|Ro408|21": {
+  "interp": "ถามปัจจัยสำคัญที่<b>จุดชนวน LH surge</b> จนเกิดการตกไข่ → ต้องรู้ว่าฮอร์โมนตัวใดเปลี่ยนจาก <b>negative เป็น positive feedback</b> ช่วงปลาย follicular phase",
+  "trap": "Kisspeptin เป็นช้อยที่ชวนให้เลือกเพราะดูใหม่และอยู่เหนือ GnRH — ให้ถามว่า<b>อะไรสั่ง kisspeptin</b> คำตอบคือ <b>estradiol ที่สูงและนานพอ</b> ส่วน prostaglandin กับ progesterone ทำงานหลัง surge เริ่มแล้ว",
+  "summary": [
+   "LH surge เกิดจาก <b>estradiol &gt;200 pg/mL นานราว 48 ชม.</b> → positive feedback ที่ hypothalamus และ pituitary",
+   "ไข่ตก <b>34–36 ชม. หลัง LH surge เริ่ม</b> หรือ 10–12 ชม. หลัง LH สูงสุด",
+   "Two-cell theory: <b>theca + LH → androgen</b>; <b>granulosa + FSH → aromatase → estradiol</b> จาก dominant follicle",
+   "LH surge ทำให้ไข่ <b>จบ meiosis I</b> แล้วหยุดที่ metaphase II จนกว่าจะปฏิสนธิ",
+   "LH กระตุ้น <b>prostaglandin และ proteolytic enzyme</b> ให้ผนัง follicle แตก",
+   "หลังตกไข่ corpus luteum สร้าง <b>progesterone สูงสุดราว 7 วัน</b> ใช้ยืนยันการตกไข่ (mid-luteal &gt;3 ng/mL)",
+   "COC กันการตกไข่โดยกด FSH/LH จึง<b>ไม่มี estradiol พุ่ง และไม่มี LH surge</b>"
+  ],
+  "mnemonic": "<b>\"E 200 นาน 48 → LH พุ่ง → 36 ชม. ไข่ตก\"</b>",
+  "guide": "Berek & Novak's Gynecology 17th ed. (2025) — Reproductive physiology; Williams Gynecology 4th ed. (2020) — Reproductive endocrinology",
+  "variants": [
+   "หญิงทำ IUI ฉีด hCG เวลา 22.00 น. ควรฉีดเชื้อเมื่อใด → <b>ราว 36 ชั่วโมงหลังฉีด</b>",
+   "หญิงรอบ 28 วัน เจาะ progesterone วันที่ 21 ได้ 12 ng/mL → <b>มีการตกไข่แล้ว</b>",
+   "หญิงรอบ 35 วันสม่ำเสมอ น่าจะตกไข่วันที่เท่าใด → <b>ราววันที่ 21</b> เพราะ luteal phase คงที่ 14 วัน",
+   "หญิงตรวจ urine LH ได้ผลบวกวันนี้ ควรมีเพศสัมพันธ์เมื่อใด → <b>วันนี้และวันพรุ่งนี้</b>"
+  ],
+  "why": "ช่วงปลาย follicular phase dominant follicle สร้าง estradiol เพิ่มเร็ว เมื่อระดับ<b>สูงเกินราว 200 pg/mL นานราว 48 ชั่วโมง</b> ผลต่อ hypothalamus และ pituitary จะกลับจาก negative เป็น <b>positive feedback</b> เกิด LH surge ไข่ตกราว <b>34–36 ชั่วโมงหลัง surge เริ่ม</b> หรือ 10–12 ชั่วโมงหลัง LH สูงสุด kisspeptin เป็นตัวส่งสัญญาณจาก estrogen ไปยัง GnRH neuron ส่วน progesterone ช่วยเสริม surge และ prostaglandin ช่วยให้ follicle แตก แต่ตัวเริ่มคือ <b>estrogen</b> · ไฟล์เฉลย B ส่วน rotate นี้จดได้แค่ <b>\"mechanism ของ pre-ovulatory phase\"</b>",
+  "wrong": {
+   "A": "Kisspeptin จาก hypothalamus กระตุ้น GnRH neuron จริง แต่เป็น<b>ตัวกลางรับคำสั่งจาก estrogen</b> ไม่ใช่ตัวเริ่ม — จะถูกถ้าเป็นหญิงที่<b>ยีน KISS1R เสีย</b> ไม่เข้าวัยสาวและไม่ตกไข่ เพราะขาดสัญญาณนี้",
+   "C": "Prostaglandin เพิ่มขึ้น<b>หลัง</b> LH surge ช่วยให้ผนัง follicle แตกและปล่อยไข่ — จะถูกถ้าเป็นหญิงที่กิน <b>NSAID ขนาดสูงช่วงกลางรอบ</b> มี LH surge ปกติแต่ follicle ไม่แตก (LUF syndrome)",
+   "D": "Progesterone ขึ้นเล็กน้อยก่อนไข่ตกช่วยเสริม surge แต่ระดับสูงจริงเกิด<b>หลังตกไข่จาก corpus luteum</b>และกลับไปกด LH — ไม่มีสถานการณ์ใดที่เป็นตัวเริ่มหลัก เพราะต้องมี <b>estrogen นำก่อน</b>",
+   "E": "GnRH agonist เป็นยา ให้ครั้งเดียวกระตุ้น LH surge ได้จาก flare แต่ให้ต่อเนื่องจะ<b>กดการตกไข่</b> และไม่ใช่กลไกตามธรรมชาติ — จะถูกถ้าเป็นหญิงทำ IVF เสี่ยง OHSS ที่<b>ใช้ยานี้ trigger แทน hCG</b>"
+  },
+  "opinion": "เห็นด้วยกับคำตอบ B <b>ความมั่นใจปานกลางถึงสูง</b> — กลไก estradiol → positive feedback ชัดเจน แต่ rotate 408 <b>จดได้แค่หัวข้อ</b> โจทย์และช้อยจึงยืมจาก Ro407 ที่รุ่นพี่ตอบ estrogen"
+ },
+ "SI132|Ro407|19, 40": {
+  "interp": "ถามปัจจัยที่ <b>ไม่</b>มีผลต่ออายุที่หมดประจำเดือน → หลักคือสิ่งที่เปลี่ยน<b>จำนวน follicle หรือเลือดเลี้ยงรังไข่</b>จะเลื่อนอายุนี้ได้ ส่วนสิ่งที่แตะเฉพาะท่อนำไข่ไม่ควรเปลี่ยน",
+  "wrong": {
+   "A": "ข้อความถูก: พันธุกรรมเป็น<b>ปัจจัยที่มีผลมากที่สุด</b> แม่หรือพี่สาวหมดประจำเดือนเร็ว ลูกมักเร็วด้วย รวมถึง <b>FMR1 premutation</b> และ Turner mosaic ที่ทำให้เกิด POI",
+   "B": "ข้อความถูก: คางทูมหลังวัยสาวทำให้เกิด <b>oophoritis</b> ในหญิงส่วนน้อย การอักเสบทำลาย follicle จึงอาจทำให้<b>หมดประจำเดือนก่อนวัย</b>ได้ แม้พบไม่บ่อย",
+   "C": "ข้อความถูก: เคมีบำบัดโดยเฉพาะ <b>alkylating agent เช่น cyclophosphamide</b> ทำลาย primordial follicle ความเสี่ยงขึ้นกับ<b>อายุและขนาดยาสะสม</b> อายุยิ่งมากยิ่งเสี่ยง",
+   "D": "ข้อความถูก: จำนวนการตั้งครรภ์มีผล หญิงที่<b>ไม่เคยคลอดบุตรหมดประจำเดือนเร็วกว่า</b> ส่วนคนมีบุตรหลายคนมักช้ากว่า อธิบายว่าช่วงตั้งครรภ์<b>ไม่มีการตกไข่</b>"
+  },
+  "trap": "เห็นคำว่าผ่าตัดสองข้างแล้วคิดว่าเหมือนตัดรังไข่ — แยก <b>salpingectomy (ท่อนำไข่)</b> กับ <b>oophorectomy (รังไข่)</b> ให้ออก ถ้าเป็นอย่างหลังจะหมดประจำเดือนทันที และช้อย mumps ดูแปลกแต่<b>มีผลจริง</b>",
+  "summary": [
+   "อายุหมดประจำเดือนเฉลี่ยราว <b>50 ปี</b> กำหนดโดย<b>พันธุกรรมเป็นหลัก</b> ให้ถามอายุที่แม่หมดประจำเดือน",
+   "ทำให้เร็วขึ้น: <b>สูบบุหรี่ (1–2 ปี)</b>, ไม่เคยคลอดบุตร, ผอมมาก, เคมีบำบัด, ฉายแสงเชิงกราน",
+   "ทำให้ช้าลง: <b>มีบุตรหลายคน</b>, BMI สูง และใช้ COC นาน (ผลน้อยและข้อมูลไม่ตรงกันทุกการศึกษา)",
+   "<b>Hysterectomy แม้เก็บรังไข่</b> อาจทำให้รังไข่หยุดทำงานเร็วขึ้นราว 1–2 ปี",
+   "<b>Bilateral oophorectomy</b> = surgical menopause ทันที อาการรุนแรงกว่าตามธรรมชาติ พิจารณา MHT",
+   "<b>Opportunistic salpingectomy</b> ลดความเสี่ยงมะเร็งรังไข่ชนิด serous โดยยังเก็บการทำงานของรังไข่",
+   "อายุที่มี <b>menarche ไม่ใช่ตัวกำหนด</b>ที่ชัดเจนของอายุหมดประจำเดือน"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ E <b>ความมั่นใจสูง</b> — ตรงกับรุ่นพี่และเป็นช้อยเดียวที่ไม่ทำลาย follicle ข้อมูลระยะยาวหลัง salpingectomy <b>ยังติดตามต่อ</b> แต่ผลระยะสั้นไม่พบว่ารังไข่เสื่อมเร็วขึ้น",
+  "mnemonic": "<b>\"ตัดท่อไม่แก่ · ตัดไข่แก่ทันที\"</b>",
+  "guide": "ACOG Committee Opinion 774 (2019) Opportunistic salpingectomy; Berek & Novak's Gynecology 17th ed. (2025) — Menopause; Williams Gynecology 4th ed. (2020) — Menopausal transition",
+  "variants": [
+   "หญิง 45 ปี จะตัดมดลูกจาก fibroid เก็บรังไข่ ควรคุยเรื่องใดเพิ่ม → <b>opportunistic salpingectomy</b>",
+   "หญิง 30 ปี มะเร็งเต้านมจะได้ cyclophosphamide ยังอยากมีบุตร → <b>fertility preservation ก่อนให้ยา</b>",
+   "หญิง 41 ปี สูบบุหรี่วันละซอง ถามวิธีชะลอการหมดประจำเดือน → <b>หยุดสูบบุหรี่</b>",
+   "หญิง 40 ปี BRCA1 ตัดท่อนำไข่และรังไข่ 2 ข้าง ร้อนวูบวาบทันที → <b>surgical menopause</b>"
+  ],
+  "why": "อายุหมดประจำเดือนขึ้นกับ<b>จำนวน follicle ตั้งต้นและความเร็วที่ลดลง</b> พันธุกรรมสำคัญที่สุด ดูจากอายุของแม่ สูบบุหรี่ทำให้เร็วขึ้นราว 1–2 ปี ไม่เคยคลอดบุตรมีแนวโน้มเร็วขึ้น ส่วน<b>เคมีบำบัด ฉายแสง ผ่าตัดรังไข่ และ mumps oophoritis</b> ทำลาย follicle โดยตรง <b>Bilateral salpingectomy</b> ตัดเฉพาะท่อนำไข่ รังไข่ยังได้เลือดจาก ovarian artery ข้อมูลปัจจุบันไม่พบว่าฮอร์โมนหรืออายุหมดประจำเดือนเปลี่ยนชัดเจน · ไฟล์เฉลย E ตรงกับรุ่นพี่ที่ตอบ <b>bilateral salpingectomy</b>"
+ },
+ "SI132|Ro407|28": {
+  "interp": "หญิง 42 ปี <b>ตัดมดลูกและรังไข่สองข้างจาก severe endometriosis</b> แล้วร้อนวูบวาบ = surgical menopause ก่อนวัย — ถามยาที่คุมอาการได้โดย<b>ไม่กระตุ้น endometriosis ที่เหลือ</b>",
+  "wrong": {
+   "B": "SERM เช่น raloxifene ต้าน estrogen ที่ศูนย์ควบคุมอุณหภูมิ จึง<b>ทำให้ร้อนวูบวาบมากขึ้น</b> — จะถูกถ้าเป็นหญิง 60 ปี <b>กระดูกสันหลังพรุน</b> ไม่มีร้อนวูบวาบ เสี่ยงมะเร็งเต้านม และไม่เคยมีลิ่มเลือด",
+   "C": "แคลเซียมช่วยเสริมกระดูกแต่<b>ไม่ลดร้อนวูบวาบ</b>เลย ใช้เป็นส่วนเสริมเท่านั้น — จะถูกถ้าเป็นหญิงหลังหมดประจำเดือนที่<b>ไม่มีอาการ</b> กินแคลเซียมจากอาหารได้น้อย และต้องการดูแลกระดูกพื้นฐาน",
+   "D": "Progestin-only pill เป็นยาคุมกำเนิดขนาดต่ำ <b>ไม่ทดแทน estrogen</b> ที่หายไปและไม่ป้องกันกระดูก — จะถูกถ้าเป็นหญิง 30 ปี <b>endometriosis ที่ยังมีรังไข่</b> ปวดประจำเดือน และให้นมบุตรอยู่",
+   "E": "Vaginal estrogen ขนาดต่ำออกฤทธิ์เฉพาะที่ รักษา <b>GSM</b> แต่ดูดซึมน้อยเกินกว่าจะลดร้อนวูบวาบ — จะถูกถ้าเป็นหญิง 58 ปี <b>ช่องคลอดแห้ง เจ็บเวลาร่วมเพศ</b> โดยไม่มีร้อนวูบวาบ"
+  },
+  "trap": "จำสูตร \"ตัดมดลูกแล้ว = estrogen อย่างเดียว\" แล้วเลือก vaginal estrogen ที่เห็นคำว่า estrogen — ข้อนี้มี <b>severe endometriosis</b> จึงต้องมีฤทธิ์ progestin ร่วม และต้องเป็นยา<b>ที่ออกฤทธิ์ทั้งระบบ</b>",
+  "summary": [
+   "ตัดรังไข่ก่อนวัยหมดประจำเดือน → ให้ <b>MHT ถึงอายุราว 50 ปี</b> ถ้าไม่มีข้อห้าม เพื่อกันกระดูกพรุนและโรคหัวใจ",
+   "ตัดมดลูกจากโรคทั่วไป → <b>estrogen อย่างเดียว</b> เพราะไม่มีเยื่อบุให้ต้องป้องกัน",
+   "ตัดมดลูกจาก <b>endometriosis</b> → <b>continuous estrogen + progestogen หรือ tibolone</b> (ESHRE 2022)",
+   "Tibolone <b>2.5 mg/วัน</b> ลดร้อนวูบวาบ เพิ่ม BMD และช่วยเรื่อง libido",
+   "ห้าม tibolone ใน <b>มะเร็งเต้านม</b> และระวังในหญิง<b>สูงอายุ &gt;60 ปี</b> เพราะเพิ่ม stroke",
+   "Raloxifene: ดีต่อกระดูกและเต้านม แต่<b>เพิ่มร้อนวูบวาบและ VTE</b>",
+   "GSM อย่างเดียว → <b>vaginal estrogen ขนาดต่ำ</b> ไม่ต้องเติม progestin เพราะดูดซึมเข้าเลือดน้อยมาก"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ A <b>ความมั่นใจสูง</b> — เป็นยาทั้งระบบตัวเดียวในช้อยที่ลดร้อนวูบวาบ และตรงกับ ESHRE 2022 และรุ่นพี่ (STEAR) ในเวชปฏิบัติ <b>estrogen เดี่ยว</b>ก็ยังมีผู้ใช้เพราะโอกาสกลับเป็นซ้ำต่ำ",
+  "mnemonic": "<b>\"ตัดหมดเพราะ endometriosis → อย่าให้ E เดี่ยว: E+P หรือ Tibolone\"</b>",
+  "guide": "ESHRE Endometriosis guideline 2022; ACOG Clinical Practice Guideline No. 13 (2026) Menopause; Berek & Novak's Gynecology 17th ed. (2025) — Menopause; Williams Gynecology 4th ed. (2020) — The mature woman",
+  "variants": [
+   "หญิง 43 ปี TAH+BSO จาก fibroid ร้อนวูบวาบ ไม่มีข้อห้าม → <b>estrogen อย่างเดียว</b>",
+   "หญิง 45 ปี เคย TAH+BSO จาก endometriosis ใช้ estrogen เดี่ยวแล้วปวดท้องน้อย → <b>สงสัยกลับเป็นซ้ำ ตรวจภาพและเปลี่ยนเป็น E+P</b>",
+   "หญิง 41 ปี หลัง BSO มีประวัติมะเร็งเต้านม → <b>SNRI ห้าม tibolone</b>",
+   "หญิง 57 ปี ใช้ raloxifene แล้วขาบวมข้างเดียว → <b>สงสัย DVT หยุดยา</b>"
+  ],
+  "why": "ตัดรังไข่ตอนอายุ 42 ทำให้ estrogen หายทันที จึงควรได้<b>ฮอร์โมนถึงอายุหมดประจำเดือนตามธรรมชาติ</b>เพื่อลดอาการและกันกระดูกพรุน ปกติคนตัดมดลูกแล้วใช้ estrogen อย่างเดียว แต่ <b>severe endometriosis อาจมีรอยโรคเหลือ</b> estrogen เดี่ยวจึงเสี่ยงกระตุ้นให้กลับมาหรือกลายเป็นมะเร็ง ESHRE 2022 แนะนำ <b>combined estrogen–progestogen หรือ tibolone</b> tibolone เป็น STEAR มีฤทธิ์ estrogen, progestin และ androgen ในตัวเดียว · ไฟล์เฉลย A ตรงกับรุ่นพี่ที่ตอบ <b>STEAR</b> (= tibolone)"
+ },
+ "SI128|Ro403–404|2": {
+  "interp": "หญิง 42 ปี <b>ตัดมดลูกและรังไข่สองข้างจาก severe endometriosis</b> แล้วร้อนวูบวาบ = surgical menopause ก่อนวัย — ถามยาที่คุมอาการได้โดย<b>ไม่กระตุ้น endometriosis ที่เหลือ</b>",
+  "trap": "จำสูตร \"ตัดมดลูกแล้ว = estrogen อย่างเดียว\" แล้วเลือก vaginal estrogen ที่เห็นคำว่า estrogen — ข้อนี้มี <b>severe endometriosis</b> จึงต้องมีฤทธิ์ progestin ร่วม และต้องเป็นยา<b>ที่ออกฤทธิ์ทั้งระบบ</b>",
+  "summary": [
+   "ตัดรังไข่ก่อนวัยหมดประจำเดือน → ให้ <b>MHT ถึงอายุราว 50 ปี</b> ถ้าไม่มีข้อห้าม เพื่อกันกระดูกพรุนและโรคหัวใจ",
+   "ตัดมดลูกจากโรคทั่วไป → <b>estrogen อย่างเดียว</b> เพราะไม่มีเยื่อบุให้ต้องป้องกัน",
+   "ตัดมดลูกจาก <b>endometriosis</b> → <b>continuous estrogen + progestogen หรือ tibolone</b> (ESHRE 2022)",
+   "Tibolone <b>2.5 mg/วัน</b> ลดร้อนวูบวาบ เพิ่ม BMD และช่วยเรื่อง libido",
+   "ห้าม tibolone ใน <b>มะเร็งเต้านม</b> และระวังในหญิง<b>สูงอายุ &gt;60 ปี</b> เพราะเพิ่ม stroke",
+   "Raloxifene: ดีต่อกระดูกและเต้านม แต่<b>เพิ่มร้อนวูบวาบและ VTE</b>",
+   "GSM อย่างเดียว → <b>vaginal estrogen ขนาดต่ำ</b> ไม่ต้องเติม progestin เพราะดูดซึมเข้าเลือดน้อยมาก"
+  ],
+  "mnemonic": "<b>\"ตัดหมดเพราะ endometriosis → อย่าให้ E เดี่ยว: E+P หรือ Tibolone\"</b>",
+  "guide": "ESHRE Endometriosis guideline 2022; ACOG Clinical Practice Guideline No. 13 (2026) Menopause; Berek & Novak's Gynecology 17th ed. (2025) — Menopause; Williams Gynecology 4th ed. (2020) — The mature woman",
+  "variants": [
+   "หญิง 43 ปี TAH+BSO จาก fibroid ร้อนวูบวาบ ไม่มีข้อห้าม → <b>estrogen อย่างเดียว</b>",
+   "หญิง 45 ปี เคย TAH+BSO จาก endometriosis ใช้ estrogen เดี่ยวแล้วปวดท้องน้อย → <b>สงสัยกลับเป็นซ้ำ ตรวจภาพและเปลี่ยนเป็น E+P</b>",
+   "หญิง 41 ปี หลัง BSO มีประวัติมะเร็งเต้านม → <b>SNRI ห้าม tibolone</b>",
+   "หญิง 57 ปี ใช้ raloxifene แล้วขาบวมข้างเดียว → <b>สงสัย DVT หยุดยา</b>"
+  ],
+  "why": "ตัดรังไข่ตอนอายุ 42 ทำให้ estrogen หายทันที จึงควรได้<b>ฮอร์โมนถึงอายุหมดประจำเดือนตามธรรมชาติ</b>เพื่อลดอาการและกันกระดูกพรุน ปกติคนตัดมดลูกแล้วใช้ estrogen อย่างเดียว แต่ <b>severe endometriosis อาจมีรอยโรคเหลือ</b> estrogen เดี่ยวจึงเสี่ยงกระตุ้นให้กลับมาหรือกลายเป็นมะเร็ง ESHRE 2022 แนะนำ <b>combined estrogen–progestogen หรือ tibolone</b> tibolone เป็น STEAR มีฤทธิ์ estrogen, progestin และ androgen ในตัวเดียว · ไฟล์เฉลย A และบันทึกว่ารุ่นพี่ปีนี้เลือกช้อย <b>STEAR</b> ซึ่งก็คือ tibolone",
+  "wrong": {
+   "B": "SERM เช่น raloxifene ต้าน estrogen ที่ศูนย์ควบคุมอุณหภูมิ จึง<b>ทำให้ร้อนวูบวาบมากขึ้น</b> — จะถูกถ้าเป็นหญิง 60 ปี <b>กระดูกสันหลังพรุน</b> ไม่มีร้อนวูบวาบ เสี่ยงมะเร็งเต้านม และไม่เคยมีลิ่มเลือด",
+   "C": "แคลเซียมช่วยเสริมกระดูกแต่<b>ไม่ลดร้อนวูบวาบ</b>เลย ใช้เป็นส่วนเสริมเท่านั้น — จะถูกถ้าเป็นหญิงหลังหมดประจำเดือนที่<b>ไม่มีอาการ</b> กินแคลเซียมจากอาหารได้น้อย และต้องการดูแลกระดูกพื้นฐาน",
+   "D": "Progestin-only pill เป็นยาคุมกำเนิดขนาดต่ำ <b>ไม่ทดแทน estrogen</b> ที่หายไปและไม่ป้องกันกระดูก — จะถูกถ้าเป็นหญิง 30 ปี <b>endometriosis ที่ยังมีรังไข่</b> ปวดประจำเดือน และให้นมบุตรอยู่",
+   "E": "Vaginal estrogen ขนาดต่ำออกฤทธิ์เฉพาะที่ รักษา <b>GSM</b> แต่ดูดซึมน้อยเกินกว่าจะลดร้อนวูบวาบ — จะถูกถ้าเป็นหญิง 58 ปี <b>ช่องคลอดแห้ง เจ็บเวลาร่วมเพศ</b> โดยไม่มีร้อนวูบวาบ"
+  },
+  "opinion": "เห็นด้วยกับคำตอบ A <b>ความมั่นใจสูง</b> — ช้อยเดิมเขียนว่า <b>STEAR</b> และรุ่นพี่ตอบตัวนี้ ตัดช้อยอื่นได้หมดเพราะ B ทำให้ร้อนวูบวาบเพิ่ม ส่วน C, D, E ไม่ได้ทดแทน estrogen ทั้งระบบ ข้อนี้ออกซ้ำใน SI132"
+ },
+ "SI132|Ro407|30": {
+  "interp": "ถามยาที่ทำให้<b>ขาดประจำเดือน</b> → ต้องหายาที่<b>ปิดกั้น dopamine D2 receptor</b> ทำให้ prolactin สูงจนกด GnRH ซึ่งเป็นกลไกหลักของ drug-induced amenorrhea",
+  "wrong": {
+   "A": "Mefenamic acid เป็น NSAID ลด prostaglandin จึง<b>ลดปวดและลดปริมาณเลือดประจำเดือน</b> แต่ไม่ทำให้ประจำเดือนหาย — ไม่มีสถานการณ์ใดที่เป็นสาเหตุของ amenorrhea เพราะ<b>ไม่ยุ่งกับ prolactin หรือการตกไข่</b>",
+   "B": "Cimetidine ขนาดสูงเพิ่ม prolactin ได้<b>แต่พบน้อยมาก</b>และมักเป็น gynecomastia ในชาย จึงสู้ haloperidol ไม่ได้ — จะถูกถ้าเป็นหญิงที่ได้ <b>cimetidine ขนาดสูงทางหลอดเลือดดำ</b> prolactin สูง และไม่ได้ยาอื่นเลย",
+   "C": "Chlorpheniramine เป็น antihistamine ชนิด H1 ทำให้ง่วงและปากแห้ง <b>ไม่ปิดกั้น D2 receptor</b> — ไม่มีสถานการณ์ใดที่ยานี้ในขนาดปกติทำให้ขาดประจำเดือน เพราะ<b>ไม่มีผลต่อแกน HPO</b>",
+   "E": "Ceftriaxone เป็นยาปฏิชีวนะ ยับยั้งผนังเซลล์แบคทีเรีย <b>ไม่มีผลต่อฮอร์โมนเพศ</b> — ไม่มีสถานการณ์ใดที่ทำให้ขาดประจำเดือน แม้ใช้รักษาหนองในหรือ PID เพราะ<b>ออกฤทธิ์ที่แบคทีเรียเท่านั้น</b>"
+  },
+  "trap": "เลือก cimetidine เพราะเคยจำว่าทำให้ <b>gynecomastia</b> — ยานั้นเพิ่ม prolactin ได้น้อยและพบไม่บ่อย ให้มองหา <b>ยาจิตเวชหรือยาแก้คลื่นไส้ที่ปิด D2</b> ก่อนเสมอ ซึ่งในช้อยมี haloperidol ตัวเดียว",
+  "summary": [
+   "ยาปิดกั้น <b>D2 receptor</b> → prolactin สูง → GnRH ต่ำ → ขาดประจำเดือน + น้ำนมไหล และกระดูกบางเมื่อเป็นนาน",
+   "ยาจิตเวชที่เป็นบ่อย: <b>haloperidol, risperidone, paliperidone</b>; เป็นน้อย: <b>aripiprazole</b>, clozapine",
+   "ยาทางเดินอาหาร: <b>metoclopramide, domperidone</b>; ยาอื่น: verapamil, methyldopa, opioid",
+   "ตรวจก่อนสรุป: <b>UPT, TSH, creatinine</b> และซักยา แล้วจึงคิดถึง prolactinoma",
+   "Prolactin <b>&gt;200–250 ng/mL</b> ปวดศีรษะ ตามัว หรือสูงโดยหาสาเหตุไม่ได้ → <b>MRI pituitary</b>",
+   "จัดการ: หยุดหรือเปลี่ยนยา โดย<b>ปรึกษาจิตแพทย์ก่อนเสมอ</b> ห้ามหยุดยาเอง",
+   "Prolactinoma รักษาแรกด้วย <b>dopamine agonist (cabergoline)</b> ไม่ใช่ผ่าตัด"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ D <b>ความมั่นใจสูง</b> — เป็น D2 antagonist ที่แรงและพบบ่อยที่สุดในช้อย ตรงกับรุ่นพี่ ช้อย B ทำให้ prolactin สูงได้<b>น้อยมาก</b> จึงไม่เปลี่ยนคำตอบ",
+  "mnemonic": "<b>\"ปิด Dopamine = Prolactin พุ่ง = ประจำเดือนหาย\"</b>",
+  "guide": "Endocrine Society Guideline: Hyperprolactinemia (2011); Berek & Novak's Gynecology 17th ed. (2025) — Amenorrhea; Williams Gynecology 4th ed. (2020) — Amenorrhea",
+  "variants": [
+   "หญิง 27 ปี จิตเภท ใช้ risperidone ขาดประจำเดือน prolactin 80 ng/mL → <b>ปรึกษาจิตแพทย์เปลี่ยนเป็น aripiprazole</b>",
+   "หญิง 33 ปี น้ำนมไหล prolactin 320 ng/mL ลานสายตาแคบ → <b>MRI pituitary + cabergoline</b>",
+   "หญิง 30 ปี prolactin 45 ng/mL TSH 60 mIU/L → <b>รักษา hypothyroidism ก่อน</b>",
+   "หญิงให้นมบุตรน้ำนมน้อย ได้ domperidone เพราะอะไร → <b>ปิด D2 เพิ่ม prolactin</b>"
+  ],
+  "why": "Dopamine จาก hypothalamus <b>ยับยั้งการหลั่ง prolactin</b> ตลอดเวลา <b>haloperidol ปิดกั้น D2 receptor</b> ที่ pituitary จึงทำให้ prolactin สูง prolactin ที่สูงไปกด kisspeptin และ GnRH ทำให้ LH/FSH และ estradiol ต่ำ เกิด<b>ขาดประจำเดือน น้ำนมไหล และมีบุตรยาก</b> ยากลุ่มเดียวกันคือ risperidone, metoclopramide และ domperidone ระดับ prolactin จากยามักอยู่ราว 25–100 ng/mL ก่อนโทษยาต้องตัด <b>การตั้งครรภ์และ hypothyroidism</b> ก่อน · ไฟล์เฉลย D ตรงกับรุ่นพี่ที่ตอบ <b>haloperidol</b>"
+ },
+ "SI132|Ro407|33, 49": {
+  "interp": "ถามโรคที่ <b>ไม่ใช่</b>สาเหตุของ primary amenorrhea → ต้องแยกโรคที่ทำให้<b>ไม่เคยมีประจำเดือนเลย</b> ออกจากโรคที่มักเกิดในผู้ใหญ่ซึ่งเคยมีประจำเดือนแล้ว",
+  "wrong": {
+   "A": "ข้อความถูก: constitutional delay คือแกน HPO เริ่มทำงานช้าแต่ปกติ เป็นสาเหตุ<b>ที่พบบ่อยของวัยสาวช้า</b> มัก<b>มีประวัติครอบครัว</b> bone age ช้า และตามทันเองภายหลัง",
+   "B": "ข้อความถูก: craniopharyngioma เป็นเนื้องอกเหนือ sella กด hypothalamus และ pituitary ทำให้ <b>LH/FSH ต่ำ</b> พบในเด็กได้บ่อย มักมี<b>ปวดศีรษะ ตามัวด้านข้าง ตัวเตี้ย</b> และเบาจืด",
+   "C": "ข้อความถูก: Kallmann syndrome <b>ขาด GnRH แต่กำเนิดร่วมกับดมกลิ่นไม่ได้</b> จึงไม่มีเต้านมและไม่มีประจำเดือน FSH/LH ต่ำ แต่<b>มดลูกและโครโมโซม 46,XX ปกติ</b>",
+   "E": "ข้อความถูก: AIS เป็น 46,XY ที่ androgen receptor เสีย อัณฑะสร้าง AMH จึง<b>ไม่มีมดลูก</b> เต้านมขึ้นดีแต่<b>ขนน้อยและไม่มีประจำเดือนเลย</b> ควรตัด gonad หลังวัยสาว"
+  },
+  "trap": "เห็น craniopharyngioma แล้วคิดว่าไม่เกี่ยวกับนรีเวชจึงเลือกเป็นคำตอบ — ให้ถามว่า<b>โรคเกิดก่อนวัยสาวไหม</b> เนื้องอกนี้เป็นในเด็กและกด <b>GnRH/LH/FSH</b> ส่วน Cushing มักเกิดหลังเคยมีประจำเดือนแล้ว",
+  "summary": [
+   "สาเหตุ primary amenorrhea แบ่ง 4 ระดับ: <b>hypothalamus, pituitary, รังไข่, มดลูก/ทางออก</b>",
+   "FSH ต่ำ: <b>constitutional delay, Kallmann, craniopharyngioma</b>, น้ำหนักน้อย, prolactinoma",
+   "FSH สูง: <b>Turner (45,X)</b> พบบ่อยที่สุด; 46,XX และ 46,XY gonadal dysgenesis (Swyer) สูงปกติ",
+   "เต้านมปกติ ไม่มีมดลูก: <b>MRKH</b> (46,XX ขนปกติ) กับ <b>AIS</b> (46,XY ขนน้อย)",
+   "มีโครโมโซม Y ใน gonadal dysgenesis → <b>ตัด gonad ทันที</b>; CAIS รอหลังวัยสาวได้",
+   "Cushing: <b>ท้องลายสีม่วงกว้าง กล้ามเนื้อต้นแขนขาอ่อนแรง</b> ช้ำง่าย ความดันสูง",
+   "คัดกรอง Cushing: <b>24-hr urinary free cortisol, late-night salivary cortisol, 1 mg DST</b>"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ D <b>ความมั่นใจสูง</b> — อีก 4 ช้อยเป็นสาเหตุคลาสสิก และรุ่นพี่ตอบตรงกัน ข้อสังเกตคือ Cushing ในเด็ก<b>ทำให้วัยสาวช้าได้</b>แต่พบน้อยมาก จึงเป็น \"น้อยที่สุด\" ไม่ใช่เป็นไปไม่ได้",
+  "mnemonic": "<b>\"ไม่เคยมา = เกิดมาเป็น (Kallmann, AIS, Turner) · เคยมาแล้วหาย = Cushing, PCOS\"</b>",
+  "guide": "ACOG Committee Opinion 651 (2015) Menstruation in girls and adolescents; Berek & Novak's Gynecology 17th ed. (2025) — Amenorrhea; Williams Gynecology 4th ed. (2020) — Amenorrhea",
+  "variants": [
+   "หญิง 15 ปี ไม่มีเต้านม ปวดศีรษะ ปัสสาวะมาก ตัวเตี้ย → <b>craniopharyngioma ส่ง MRI</b>",
+   "หญิง 18 ปี ไม่มีเต้านม ไม่ได้กลิ่นกาแฟ FSH 1 IU/L → <b>Kallmann syndrome</b>",
+   "หญิง 35 ปี ประจำเดือนหาย หน้ากลม ท้องลายม่วง → <b>1 mg dexamethasone suppression test</b>",
+   "หญิง 16 ปี เต้านมปกติ ขนน้อย คลำก้อนที่ขาหนีบ 2 ข้าง → <b>AIS ตรวจ karyotype</b>"
+  ],
+  "why": "Primary amenorrhea เกิดจากความผิดปกติที่มี<b>ตั้งแต่ก่อนวัยสาว</b> ได้แก่ สมองไม่สั่ง (<b>Kallmann, craniopharyngioma, constitutional delay</b>) รังไข่ไม่เจริญ (Turner) และไม่มีมดลูกหรือทางออกตัน (MRKH, <b>AIS</b>, imperforate hymen) ส่วน <b>Cushing syndrome</b> มักเกิดในผู้ใหญ่ cortisol ที่สูงกด GnRH และมี androgen เกินร่วม จึงทำให้ประจำเดือน<b>ห่างหรือขาดไปทีหลัง = secondary amenorrhea</b> ในเด็กพบได้น้อยและมักเด่นที่อ้วนแต่หยุดสูง · ไฟล์เฉลย D ตรงกับรุ่นพี่ที่ตอบ <b>Cushing syndrome</b>"
+ },
+ "SI132|Ro408|24": {
+  "interp": "ให้คู่ค่า <b>FSH กับ estradiol (E2)</b> แล้วถามว่าคู่ใดเข้ากับ primary ovarian insufficiency ที่สุด → รังไข่ล้มเหลวต้องได้ <b>FSH สูงคู่กับ E2 ต่ำ</b>",
+  "wrong": {
+   "A": "FSH 45 เกินเกณฑ์แล้ว แต่ E2 55 pg/mL <b>สูงที่สุดในทุกช้อย</b> แปลว่ายังมี follicle ทำงานบ้าง จึงเข้ารูปแบบน้อยกว่า B — ไม่มีสถานการณ์ใดที่คู่นี้เข้ากว่า B เพราะ B มีทั้ง <b>FSH สูงกว่าและ E2 ต่ำกว่า</b>",
+   "C": "FSH 55 เท่ากับ B แต่ <b>E2 45 สูงกว่า 35</b> จึงเป็นรองเพียงเล็กน้อย ทางคลินิกถือว่า POI ได้เหมือนกัน — ไม่มีสถานการณ์ใดที่คู่นี้เข้ากว่า B เพราะ <b>FSH เท่ากันแต่ E2 สูงกว่า</b>",
+   "D": "FSH 15 ยังไม่ถึง 25 และ E2 45 พอมี เข้ากับ<b>ไข่สำรองเริ่มลด</b>มากกว่ารังไข่ล้มเหลว — จะถูกถ้าเป็นหญิง 39 ปี ประจำเดือนยังมาทุกเดือน มีบุตรยาก AMH ต่ำ ซึ่งเป็น <b>diminished ovarian reserve</b>",
+   "E": "E2 ต่ำแต่ <b>FSH ไม่สูงถึงเกณฑ์</b> รังไข่จึงไม่ใช่ตัวเสียที่ชัดเจน ต้องคิดถึงสมองสั่งไม่พอ — จะถูกถ้าเป็นหญิง 22 ปี น้ำหนักลดมาก ขาดประจำเดือน ที่สงสัย <b>hypothalamic amenorrhea</b>"
+  },
+  "trap": "มองแค่ FSH แล้วตัดสินไม่ได้ระหว่างสามช้อย หรือเห็น E2 35 แล้วเลือกคู่ที่ FSH 15 — ดู<b>สองค่าคู่กัน</b>: FSH <b>สูง</b> = เสียที่รังไข่, FSH <b>ไม่สูง</b>ทั้งที่ E2 ต่ำ = เสียที่สมอง",
+  "summary": [
+   "POI = <b>FSH สูง + E2 ต่ำ</b> (hypergonadotropic hypogonadism) อายุ &lt;40 ปี และ LH มักสูงตาม",
+   "เกณฑ์ ESHRE 2024: <b>FSH &gt;25 IU/L ครั้งเดียว</b> + ประจำเดือนขาด/ห่าง ≥4 เดือน; ซ้ำเมื่อไม่แน่ใจ",
+   "<b>E2 ไม่อยู่ในเกณฑ์</b> เพราะ POI ระยะแรกขึ้นลงได้ แต่ค่าต่ำช่วยสนับสนุน",
+   "FSH ต่ำหรือปกติ + E2 ต่ำ = <b>hypothalamus/pituitary</b> → ดูน้ำหนัก prolactin และ MRI",
+   "FSH ปกติ + E2 ปกติ + ขาดประจำเดือน → <b>PCOS หรือ anovulation</b> และ PCT มักมีเลือดออก",
+   "แปลผลไม่ได้เมื่อ<b>กำลังใช้ COC หรือฮอร์โมน</b> เพราะกด FSH ต้องหยุดยาก่อนเจาะ",
+   "<b>AMH ต่ำ</b>บอกไข่สำรองน้อย ใช้เสริมได้เมื่อ FSH ไม่ชัด แต่ใช้วินิจฉัย POI ตัวเดียวไม่ได้"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ B <b>ความมั่นใจปานกลาง</b> — FSH สูงสุดคู่ E2 ต่ำสุดจึงเข้ารูปแบบที่สุดและตรงกับรุ่นพี่ แต่ตามเกณฑ์จริง <b>A และ C ก็มี FSH &gt;25</b> จึงเป็น POI ได้เหมือนกันถ้าอาการครบ",
+  "mnemonic": "<b>\"FSH ขึ้น E2 ลง = รังไข่พัง · ลงทั้งคู่ = สมองไม่สั่ง\"</b>",
+  "guide": "ESHRE Premature Ovarian Insufficiency guideline 2024; Berek & Novak's Gynecology 17th ed. (2025) — Amenorrhea; Williams Gynecology 4th ed. (2020) — Amenorrhea",
+  "variants": [
+   "หญิง 26 ปี FSH 2 IU/L E2 15 pg/mL prolactin ปกติ BMI 16 → <b>functional hypothalamic amenorrhea</b>",
+   "หญิง 31 ปี FSH 6 LH 14 IU/L E2 60 pg/mL ขนดก รอบเดือนห่าง → <b>PCOS</b>",
+   "หญิง 37 ปี FSH 30 IU/L ขาดประจำเดือน 5 เดือน ตาม ESHRE 2024 → <b>วินิจฉัย POI ได้</b>",
+   "หญิง 33 ปี สงสัย POI แต่กิน COC อยู่ FSH 4 IU/L → <b>หยุด COC แล้วเจาะซ้ำ</b>"
+  ],
+  "why": "เมื่อ follicle เหลือน้อย granulosa cell สร้าง estradiol และ inhibin B ลดลง pituitary จึงหลั่ง <b>FSH สูงขึ้นชดเชย</b> เรียก <b>hypergonadotropic hypogonadism</b> เกณฑ์ ESHRE 2024 คืออายุ &lt;40 ปี ประจำเดือนขาดหรือห่าง ≥4 เดือน และ <b>FSH &gt;25 IU/L</b> (เกณฑ์เดิม &gt;40 สองครั้ง) ไม่มีเส้นตัดของ E2 ในเกณฑ์ แต่ยิ่งต่ำยิ่งเข้ารูปแบบ คู่ <b>FSH 55 กับ E2 35</b> ซึ่ง FSH สูงสุดและ E2 ต่ำสุดจึงเข้าที่สุด · ไฟล์เฉลย B ตรงกับรุ่นพี่ที่ตอบ <b>FSH 55, 35</b> โดย rotate นี้จดหัวตารางเป็น FSH/LH"
+ },
+ "SI131|Ro415–416|8": {
+  "interp": "ให้คู่ค่า <b>FSH กับ estradiol (E2)</b> แล้วถามว่าคู่ใดเข้ากับ primary ovarian insufficiency ที่สุด → รังไข่ล้มเหลวต้องได้ <b>FSH สูงคู่กับ E2 ต่ำ</b>",
+  "trap": "มองแค่ FSH แล้วตัดสินไม่ได้ระหว่างสามช้อย หรือเห็น E2 35 แล้วเลือกคู่ที่ FSH 15 — ดู<b>สองค่าคู่กัน</b>: FSH <b>สูง</b> = เสียที่รังไข่, FSH <b>ไม่สูง</b>ทั้งที่ E2 ต่ำ = เสียที่สมอง",
+  "summary": [
+   "POI = <b>FSH สูง + E2 ต่ำ</b> (hypergonadotropic hypogonadism) อายุ &lt;40 ปี และ LH มักสูงตาม",
+   "เกณฑ์ ESHRE 2024: <b>FSH &gt;25 IU/L ครั้งเดียว</b> + ประจำเดือนขาด/ห่าง ≥4 เดือน; ซ้ำเมื่อไม่แน่ใจ",
+   "<b>E2 ไม่อยู่ในเกณฑ์</b> เพราะ POI ระยะแรกขึ้นลงได้ แต่ค่าต่ำช่วยสนับสนุน",
+   "FSH ต่ำหรือปกติ + E2 ต่ำ = <b>hypothalamus/pituitary</b> → ดูน้ำหนัก prolactin และ MRI",
+   "FSH ปกติ + E2 ปกติ + ขาดประจำเดือน → <b>PCOS หรือ anovulation</b> และ PCT มักมีเลือดออก",
+   "แปลผลไม่ได้เมื่อ<b>กำลังใช้ COC หรือฮอร์โมน</b> เพราะกด FSH ต้องหยุดยาก่อนเจาะ",
+   "<b>AMH ต่ำ</b>บอกไข่สำรองน้อย ใช้เสริมได้เมื่อ FSH ไม่ชัด แต่ใช้วินิจฉัย POI ตัวเดียวไม่ได้"
+  ],
+  "mnemonic": "<b>\"FSH ขึ้น E2 ลง = รังไข่พัง · ลงทั้งคู่ = สมองไม่สั่ง\"</b>",
+  "guide": "ESHRE Premature Ovarian Insufficiency guideline 2024; Berek & Novak's Gynecology 17th ed. (2025) — Amenorrhea; Williams Gynecology 4th ed. (2020) — Amenorrhea",
+  "variants": [
+   "หญิง 26 ปี FSH 2 IU/L E2 15 pg/mL prolactin ปกติ BMI 16 → <b>functional hypothalamic amenorrhea</b>",
+   "หญิง 31 ปี FSH 6 LH 14 IU/L E2 60 pg/mL ขนดก รอบเดือนห่าง → <b>PCOS</b>",
+   "หญิง 37 ปี FSH 30 IU/L ขาดประจำเดือน 5 เดือน ตาม ESHRE 2024 → <b>วินิจฉัย POI ได้</b>",
+   "หญิง 33 ปี สงสัย POI แต่กิน COC อยู่ FSH 4 IU/L → <b>หยุด COC แล้วเจาะซ้ำ</b>"
+  ],
+  "why": "เมื่อ follicle เหลือน้อย granulosa cell สร้าง estradiol และ inhibin B ลดลง pituitary จึงหลั่ง <b>FSH สูงขึ้นชดเชย</b> เรียก <b>hypergonadotropic hypogonadism</b> เกณฑ์ ESHRE 2024 คืออายุ &lt;40 ปี ประจำเดือนขาดหรือห่าง ≥4 เดือน และ <b>FSH &gt;25 IU/L</b> (เกณฑ์เดิม &gt;40 สองครั้ง) ไม่มีเส้นตัดของ E2 ในเกณฑ์ แต่ยิ่งต่ำยิ่งเข้ารูปแบบ คู่ <b>FSH 55 กับ E2 35</b> ซึ่ง FSH สูงสุดและ E2 ต่ำสุดจึงเข้าที่สุด · ไฟล์เฉลย B ตรงกับรุ่นพี่ที่ตอบ <b>FSH 55, E 35</b> และจดช้อยมาครบ",
+  "wrong": {
+   "A": "FSH 45 เกินเกณฑ์แล้ว แต่ E2 55 pg/mL <b>สูงที่สุดในทุกช้อย</b> แปลว่ายังมี follicle ทำงานบ้าง จึงเข้ารูปแบบน้อยกว่า B — ไม่มีสถานการณ์ใดที่คู่นี้เข้ากว่า B เพราะ B มีทั้ง <b>FSH สูงกว่าและ E2 ต่ำกว่า</b>",
+   "C": "FSH 55 เท่ากับ B แต่ <b>E2 45 สูงกว่า 35</b> จึงเป็นรองเพียงเล็กน้อย ทางคลินิกถือว่า POI ได้เหมือนกัน — ไม่มีสถานการณ์ใดที่คู่นี้เข้ากว่า B เพราะ <b>FSH เท่ากันแต่ E2 สูงกว่า</b>",
+   "D": "FSH 15 ยังไม่ถึง 25 และ E2 45 พอมี เข้ากับ<b>ไข่สำรองเริ่มลด</b>มากกว่ารังไข่ล้มเหลว — จะถูกถ้าเป็นหญิง 39 ปี ประจำเดือนยังมาทุกเดือน มีบุตรยาก AMH ต่ำ ซึ่งเป็น <b>diminished ovarian reserve</b>",
+   "E": "E2 ต่ำแต่ <b>FSH ไม่สูงถึงเกณฑ์</b> รังไข่จึงไม่ใช่ตัวเสียที่ชัดเจน ต้องคิดถึงสมองสั่งไม่พอ — จะถูกถ้าเป็นหญิง 22 ปี น้ำหนักลดมาก ขาดประจำเดือน ที่สงสัย <b>hypothalamic amenorrhea</b>"
+  },
+  "opinion": "เห็นด้วยกับคำตอบ B <b>ความมั่นใจปานกลาง</b> — ปีนี้รุ่นพี่จดช้อยครบและระบุชัดว่าเป็น FSH กับ E2 คู่นี้เข้ารูปแบบที่สุด แต่ A และ C ก็มี <b>FSH เกิน 25 IU/L</b> จึงเข้าเกณฑ์ ESHRE 2024 ได้เช่นกัน"
+ },
+ "SI132|Ro403|16": {
+  "interp": "ถามสิ่งที่ <b>ไม่ได้ประเมิน</b>ใน semen analysis ปกติ → ต้องแยก<b>ค่าที่วัดได้จากตัวน้ำเชื้อ</b> ออกจาก<b>ความสามารถจริงในการปฏิสนธิกับไข่</b> ซึ่งต้องใช้การทดสอบอีกแบบ",
+  "wrong": {
+   "A": "ข้อความถูก: concentration เป็น<b>ค่าหลัก</b>ของการตรวจ เกณฑ์ล่างคือ <b>≥16 ล้าน/mL</b> ถ้าต่ำกว่าเรียก oligozoospermia และถ้าต่ำมากต้องตรวจ FSH, testosterone และ karyotype",
+   "B": "ข้อความถูก: วัด pH ทุกครั้ง ค่าปกติ <b>≥7.2</b> ถ้าเป็นกรดร่วมกับปริมาณน้อยและไม่มีอสุจิให้คิดถึง <b>ejaculatory duct ตัน หรือไม่มี vas deferens</b> แต่กำเนิด (CBAVD)",
+   "C": "ข้อความถูก: น้ำเชื้อควร<b>ละลายตัวภายใน 60 นาที</b> และไม่ยืดเป็นสายยาวเกิน 2 cm ถ้าข้นหรือไม่ละลายจะ<b>รบกวนการวัด motility</b> และสัมพันธ์กับการอักเสบ",
+   "E": "ข้อความถูก: ปริมาณเป็นค่าที่ต้องรายงาน เกณฑ์ล่าง <b>≥1.4 mL</b> ถ้าน้อยให้ถามก่อนว่า<b>เก็บครบหรือไม่</b> แล้วจึงคิดถึง retrograde ejaculation หรือท่อตัน"
+  },
+  "trap": "เลือก pH หรือ viscosity เพราะคิดว่าไม่เกี่ยวกับอสุจิ — ทั้งคู่<b>อยู่ในรายงานมาตรฐาน WHO</b> จุดตัดสินคือคำว่า <b>capacity</b> ซึ่งเป็นการทำงานจริง ไม่ใช่ค่าที่นับหรือวัดจากน้ำเชื้อได้",
+  "summary": [
+   "เกณฑ์ล่าง WHO 2021: <b>volume 1.4 mL, concentration 16 ล้าน/mL</b>, total 39 ล้าน",
+   "<b>Total motility 42%, progressive 30%</b>, morphology ปกติ <b>4%</b>, vitality 54%, pH ≥7.2",
+   "เก็บหลังงดหลั่ง <b>2–7 วัน</b> ส่งถึงห้องแล็บภายใน 1 ชั่วโมง และเก็บอุณหภูมิใกล้ร่างกาย",
+   "ผลผิดปกติ → <b>ตรวจซ้ำอย่างน้อย 1 ครั้ง</b> ห่างราว 1–3 เดือน เพราะการสร้างอสุจิใช้ราว 74 วัน",
+   "Azoospermia: FSH ปกติ + อัณฑะขนาดปกติ → <b>obstructive</b>; FSH สูง + อัณฑะเล็ก → <b>non-obstructive</b>",
+   "เลือกรักษาตามความรุนแรง: น้อย → <b>IUI</b>; รุนแรงหรืออสุจิจากอัณฑะ → <b>ICSI</b>",
+   "ฝ่ายชายเกี่ยวข้องราว<b>ครึ่งหนึ่งของคู่มีบุตรยาก</b> จึงตรวจพร้อมฝ่ายหญิงตั้งแต่แรก"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบ D <b>ความมั่นใจสูง</b> — ช้อยอื่นอยู่ในรายงาน WHO 2021 ทั้งหมด และรุ่นพี่ตอบ fertilizability ตรงกัน RTCOG 65-023 ก็จัด <b>semen analysis เป็นการตรวจพื้นฐาน</b>ของคู่มีบุตรยาก",
+  "mnemonic": "<b>\"น้ำเชื้อบอกจำนวน–วิ่ง–รูปร่าง แต่ไม่บอกว่าเจาะไข่ได้\"</b>",
+  "guide": "RTCOG Clinical Practice Guideline GY 65-023 Infertility (2565); WHO Laboratory Manual for Human Semen 6th ed. (2021); Berek & Novak's Gynecology 17th ed. (2025) — Infertility; Williams Gynecology 4th ed. (2020) — Evaluation of the infertile couple",
+  "variants": [
+   "ชาย 32 ปี ผล semen ครั้งแรก concentration 9 ล้าน/mL ค่าอื่นปกติ → <b>ตรวจซ้ำก่อนสรุป</b>",
+   "ชาย 30 ปี azoospermia ปริมาณ 0.8 mL pH 6.5 คลำ vas ไม่ได้ → <b>CBAVD ตรวจ CFTR</b>",
+   "ชาย 35 ปี azoospermia อัณฑะเล็ก FSH 28 IU/L → <b>karyotype หา Klinefelter และ Y microdeletion</b>",
+   "คู่สมรส semen ปกติ แต่ IVF ไม่ปฏิสนธิเลย รอบต่อไป → <b>ICSI</b>"
+  ],
+  "why": "Semen analysis ตาม WHO 2021 ดูลักษณะน้ำเชื้อ (<b>ปริมาณ, pH, liquefaction, viscosity</b>) และตัวอสุจิ (<b>concentration, motility, morphology, vitality</b>) รวมถึงเม็ดเลือดขาว ค่าเหล่านี้บอกแค่<b>โอกาส</b>มีบุตร ไม่ได้พิสูจน์ว่าอสุจิเจาะ zona และปฏิสนธิได้ คนที่ผลปกติก็ยังปฏิสนธิล้มเหลวได้ <b>Fertilizing capacity</b> จะรู้จริงเมื่อทำ IVF หรือการทดสอบเฉพาะทางในงานวิจัย จึงไม่อยู่ในการตรวจ routine · ไฟล์เฉลย D ตรงกับรุ่นพี่ที่ตอบ <b>fertilizability</b>"
+ }
+}

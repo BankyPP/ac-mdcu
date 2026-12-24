@@ -1,0 +1,263 @@
+{
+ "MDCU79|RoB|26": {
+  "interp": "เด็กชาย 9 ปี มีไข้ 2 วันแล้วปัสสาวะสีน้ำตาลเข้ม ซีด เหลือง Hb 7.8 และ <b>dipstick blood 4+ แต่ RBC แค่ 0–2/HPF</b> = <b>hemoglobinuria จาก acute intravascular hemolysis</b> — ถามโรคต้นเหตุที่พบบ่อยที่สุดในเด็กชาย",
+  "why": "Dipstick ตรวจ <b>ฤทธิ์ peroxidase ของ heme</b> จึงบวกได้ทั้ง RBC, free hemoglobin และ myoglobin เมื่อบวกมากแต่<b>แทบไม่เห็น RBC ในกล้อง</b> แปลว่าเป็น pigment ในปัสสาวะ พอมีซีด เหลือง และ Hb ต่ำร่วมด้วยจึงเป็น <b>intravascular hemolysis</b> ไม่ใช่กล้ามเนื้อสลาย เม็ดเลือดแดงที่ขาด <b>G6PD (X-linked)</b> สร้าง NADPH ไม่พอจะคง reduced glutathione เมื่อเจอไข้/ติดเชื้อ ยา oxidant หรือถั่วปากอ้า Hb จะตกตะกอนเป็น Heinz body แล้วเซลล์แตกใน 1–3 วัน เข้ากับเด็กชายที่ปัสสาวะดำหลังไข้ · ไฟล์ไม่มีคีย์ ผู้จดเขียนไว้ว่า <b>\"ไข้ฉี่ดำ แต่ lymphocyte ไม่ขึ้น\"</b> และช้อย G6PD กับ PNH",
+  "wrong": {
+   "B": "PNH ทำ <b>hemoglobinuria</b> ได้จริง แต่เป็นโรค clonal ในผู้ใหญ่ เรื้อรัง และมักมี <b>cytopenia กับ thrombosis</b> (รายนี้ platelet ปกติ) — จะถูกถ้าเป็นหญิง 32 ปี ปัสสาวะดำตอนเช้าเป็น ๆ หาย ๆ pancytopenia และเกิด <b>hepatic vein thrombosis</b>",
+   "C": "APSGN ปัสสาวะสีโคล่าจาก <b>hematuria จริง</b> ในกล้องต้องเห็น RBC จำนวนมาก dysmorphic RBC และ RBC cast อีกทั้งไม่ทำให้เหลือง — จะถูกถ้าเป็นเด็ก 7 ปี เจ็บคอเมื่อ 2 สัปดาห์ก่อน แล้ว<b>บวม ความดันสูง</b> C3 ต่ำ และพบ <b>RBC cast</b>",
+   "D": "Rhabdomyolysis ให้ <b>dipstick บวกแต่ RBC น้อย</b>เหมือนกัน (myoglobin) แต่ไม่ทำให้ซีดหรือเหลือง และ Hb ไม่ลด — จะถูกถ้าเป็นชาย 20 ปี ปวดกล้ามเนื้อรุนแรงหลังวิ่งกลางแดด ปัสสาวะสีน้ำตาล <b>CK 45,000 U/L</b> และ Hb ปกติ",
+   "E": "Hereditary spherocytosis แตกที่ม้ามเป็นหลัก (<b>extravascular hemolysis</b>) จึงเหลืองและม้ามโตแต่ไม่ค่อยมีปัสสาวะดำ — จะถูกถ้าเป็นเด็ก 6 ปี ซีดเหลืองเป็น ๆ หาย ๆ <b>ม้ามโต พ่อเคยตัดม้าม</b> smear เป็น spherocyte และ MCHC สูง"
+  },
+  "trap": "เห็น blood 4+ แล้วรีบคิดว่าเป็น hematuria จึงตอบ glomerulonephritis — ให้ดู <b>จำนวน RBC ในกล้อง</b>ก่อนเสมอ ถ้าไม่มี RBC ให้แยกต่อด้วย <b>ซีด + เหลือง = hemoglobin</b> ส่วน <b>ปวดกล้ามเนื้อ + CK สูง = myoglobin</b>",
+  "summary": [
+   "Dipstick blood บวก + <b>RBC ในกล้องน้อย</b> = hemoglobinuria หรือ myoglobinuria; ถ้า RBC มากจึงเป็น hematuria จริง",
+   "แยก pigment: hemoglobinuria → <b>ซีด เหลือง haptoglobin ต่ำ พลาสมาสีชมพู</b>; myoglobinuria → <b>CK สูงมาก พลาสมาใส</b>",
+   "G6PD deficiency เป็น <b>X-linked</b> พบบ่อยในไทย ตัวกระตุ้นหลักคือ<b>การติดเชื้อ ยา oxidant และถั่วปากอ้า</b>",
+   "ยาที่ต้องเลี่ยง: <b>primaquine, dapsone, rasburicase, methylene blue</b>; ระวัง sulfonamide และ nitrofurantoin",
+   "Smear ช่วง acute: <b>bite cell, blister cell</b> และเห็น <b>Heinz body</b> เมื่อย้อม supravital",
+   "วัดระดับ enzyme ช่วง acute อาจ<b>ปกติลวง</b> เพราะ reticulocyte มี G6PD สูง → ตรวจซ้ำใน <b>2–3 เดือน</b>",
+   "รักษา: หยุดตัวกระตุ้น ให้น้ำป้องกัน <b>pigment nephropathy</b> และให้เลือดเมื่อซีดมากหรือมีอาการ"
+  ],
+  "opinion": "ไม่มีคีย์ในไฟล์ เลือก A ความมั่นใจ<b>ปานกลางถึงสูง</b> — เด็กชาย + ไข้ + ปัสสาวะดำ + ซีดเหลืองเข้ากับ G6PD ที่สุด ที่ไม่เต็มร้อยเพราะ recall จดแค่ <b>\"UA: RBC 4+\"</b> ซึ่งตีความเป็น dipstick ถ้าเป็น RBC ในกล้องจริงต้องคิดถึง GN",
+  "variants": [
+   "เด็กชาย G6PD deficiency ผลสงสัยจากอาการแต่ระดับ enzyme วันแรกปกติ ควรทำอย่างไร → <b>ตรวจซ้ำใน 2–3 เดือน</b>",
+   "ชาย 25 ปี ติดเชื้อ P. vivax ก่อนให้ primaquine ต้องตรวจอะไร → <b>ระดับ G6PD</b>",
+   "เด็กชายปัสสาวะดำหลังกินถั่วปากอ้า ย้อม supravital เห็นอะไร → <b>Heinz body</b>",
+   "นักวิ่งปัสสาวะสีน้ำตาล dipstick blood 3+ RBC 0–1/HPF ส่งตรวจอะไรต่อ → <b>serum CK</b>"
+  ],
+  "mnemonic": "<b>\"Blood บวก แต่ RBC ไม่มี = pigment\"</b> — ซีดเหลืองคือ Hb, ปวดกล้ามคือ myoglobin",
+  "guide": "Nelson Textbook of Pediatrics 22nd ed. (G6PD deficiency); Harrison's Principles of Internal Medicine 22nd ed. 2025 (Hemolytic anemias)"
+ },
+ "MDCU76|RoC|15": {
+  "interp": "หญิง 64 ปี ปวดมือ 2 ปีที่ <b>1st CMC + PIP + DIP</b> ปวดเวลาใช้งาน พักแล้วดีขึ้น ฝืดเช้าไม่ถึง 15 นาที และกระดูกข้อโตแข็งไม่อุ่น = <b>hand osteoarthritis</b> — ถามการตรวจที่เหมาะที่สุดเพื่อสนับสนุนการวินิจฉัย",
+  "why": "OA คือ<b>กระดูกอ่อนผิวข้อเสื่อมร่วมกับกระดูกงอกใหม่</b> ที่มือชอบเป็น DIP (<b>Heberden node</b>), PIP (<b>Bouchard node</b>) และโคนนิ้วโป้ง 1st CMC โดยเว้น MCP กับข้อมือ อาการเป็นแบบ mechanical และฝืดเช้าน้อยกว่า 30 นาที การตรวจที่แสดงพยาธิสภาพนี้ตรงที่สุดคือ <b>plain radiograph ของมือ</b> เห็น joint space แคบไม่สม่ำเสมอ osteophyte, subchondral sclerosis และ cyst ส่วนเลือดและน้ำไขข้อจะไม่บ่งการอักเสบจึงไม่ช่วยยืนยัน · ตรงคีย์ในไฟล์ที่วง a และแปะภาพ OA hand โดยลายมือเขียนว่า <b>\"OA\"</b> พร้อมขีดเส้นใต้ distal interphalangeal joint pain",
+  "wrong": {
+   "B": "Arthrocentesis ใช้แยก <b>ข้อติดเชื้อกับ crystal</b> เมื่อข้อบวมแดงร้อนมีน้ำ แต่รายนี้ปวดเรื้อรังแบบ mechanical และ<b>ไม่มี effusion</b> ให้เจาะ — จะถูกถ้าเป็นชาย 60 ปี <b>เข่าบวมแดงร้อนเฉียบพลัน</b> มีไข้และขยับข้อไม่ได้",
+   "C": "RF/anti-CCP ใช้เมื่อสงสัย RA ซึ่งเป็นที่ <b>MCP, PIP และข้อมือ ไม่ค่อยเป็น DIP</b> และฝืดเช้านานเกิน 1 ชั่วโมง — จะถูกถ้าเป็นหญิง 40 ปี <b>MCP และข้อมือบวมนุ่ม 2 ข้าง</b> 8 สัปดาห์ ฝืดเช้า 2 ชั่วโมง และ ESR สูง",
+   "D": "Serum uric acid ใช้<b>ติดตามการรักษา gout</b> มากกว่าวินิจฉัย เพราะช่วง attack อาจปกติ และ gout มาด้วยข้ออักเสบเฉียบพลันเป็นครั้ง ๆ — จะถูกถ้าเป็นชาย 50 ปี ที่ยืนยัน gout แล้วและกิน allopurinol ต้อง<b>ปรับยาให้ถึงเป้า &lt;6 mg/dL</b>",
+   "E": "HLA-B27 สัมพันธ์กับ <b>axial spondyloarthritis</b> ซึ่งเด่นที่หลังและ SI joint ไม่ใช่ข้อนิ้วเสื่อม — จะถูกถ้าเป็นชาย 25 ปี <b>ปวดหลังแบบ inflammatory</b> เกิน 3 เดือน ดีขึ้นเมื่อขยับ เคยมี uveitis และภาพ SI joint ยังไม่ชัด"
+  },
+  "trap": "เห็นปวดข้อนิ้วหลายข้อสองข้างแล้วรีบส่ง RF/anti-CCP — ให้ดู<b>ตำแหน่งข้อ</b>กับ<b>เวลาฝืดเช้า</b>ก่อน ถ้าเป็น <b>DIP + โคนนิ้วโป้ง</b>และฝืดไม่ถึง 30 นาทีคือ OA; RF ยังบวกลวงได้ในผู้สูงอายุ",
+  "summary": [
+   "Hand OA: <b>DIP, PIP และ 1st CMC</b> ปวดเวลาใช้งาน ฝืดเช้า <b>&lt;30 นาที</b> ข้อโตแข็งไม่อุ่น",
+   "RA: <b>MCP, PIP, ข้อมือ</b> บวมนุ่ม ฝืดเช้า <b>&gt;1 ชั่วโมง</b> X-ray เห็น marginal erosion และ periarticular osteopenia",
+   "Psoriatic arthritis เป็น DIP ได้เหมือน OA แต่มี <b>nail pitting, dactylitis</b> และภาพ <b>pencil-in-cup</b>",
+   "X-ray ของ OA: <b>joint space แคบไม่สม่ำเสมอ, osteophyte, subchondral sclerosis, cyst</b>",
+   "OA มือ<b>วินิจฉัยจากอาการและตรวจร่างกายได้</b> ใช้ X-ray เมื่อไม่ชัดหรือต้องแยกโรคอื่น",
+   "รักษา: ให้ความรู้ ออกกำลังมือ <b>orthosis โคนนิ้วโป้ง</b> และ <b>topical NSAID เป็นยาแรก</b>; oral NSAID ใช้ระยะสั้น",
+   "ไม่ใช้ <b>methotrexate หรือยาชีวภาพ</b>ใน hand OA เพราะไม่ได้ประโยชน์"
+  ],
+  "opinion": "เห็นด้วยกับคีย์ A <b>ความมั่นใจสูง</b> — ตำแหน่ง CMC + PIP + DIP ชี้ OA ชัดและตรงกับลายมือ \"OA\" ข้อสังเกตคือ EULAR ถือว่า<b>วินิจฉัยทางคลินิกได้</b>โดยไม่ต้องมีภาพทุกราย แต่ในช้อยที่มี X-ray เหมาะที่สุด",
+  "variants": [
+   "หญิง 60 ปี hand OA ปวดเวลาใช้งาน ยังไม่เคยรักษา ควรเริ่มยาอะไรก่อน → <b>topical NSAID</b>",
+   "ชาย 45 ปี DIP บวมทั้งนิ้ว เล็บเป็นหลุม ผื่นขุยที่ศอก → <b>psoriatic arthritis</b>",
+   "หญิง 55 ปี X-ray PIP เห็น central erosion แบบ gull-wing → <b>erosive OA</b>",
+   "หญิง 70 ปี ข้อเข่าอักเสบเฉียบพลัน X-ray เห็น chondrocalcinosis → <b>CPPD (pseudogout)</b>"
+  ],
+  "mnemonic": "<b>\"DIP + โคนนิ้วโป้ง = OA · MCP + ข้อมือ = RA\"</b>",
+  "guide": "EULAR recommendations for the management of hand osteoarthritis (2018 update); Harrison's Principles of Internal Medicine 22nd ed. 2025 (Osteoarthritis)"
+ },
+ "MDCU67|RoD|37": {
+  "interp": "ผื่นขาแดงสด นูน <b>ขอบชัด</b> = <b>erysipelas จาก group A streptococcus</b> ผู้ป่วยแพ้ β-lactam และเคยเป็น C. difficile colitis หลังได้ clindamycin — ถามยาที่ครอบคลุม streptococcus โดย<b>ไม่ติดข้อห้ามทั้งสองข้อ</b>",
+  "why": "Erysipelas เป็นการติดเชื้อชั้น <b>upper dermis และท่อน้ำเหลืองตื้น</b> ขอบจึงนูนชัด เชื้อหลักคือ <b>S. pyogenes</b> ยาแรกคือ <b>penicillin</b> ตามสไลด์คือ Pen V 500 mg ทุก 6 ชม. แต่ประวัติแพ้ β-lactam ตัด penicillin และ cephalosporin ออก ส่วนประวัติ <b>C. difficile จาก clindamycin</b> ตัดทางเลือกมาตรฐานอีกตัว จึงเหลือ <b>macrolide</b> คือ erythromycin 500 mg ทุก 6 ชม. ซึ่งจับ 50S ribosome ครอบคลุม streptococcus ได้ แต่ต้องระวังเชื้อดื้อ · ตรงคีย์ในไฟล์ที่ขีดข้อ 2 ลายมือเขียน <b>\"erysipelas\"</b> และ <b>\"Pen V (ยาแรก)\"</b> มีลูกศรชี้ไป erythromycin",
+  "wrong": {
+   "A": "Penicillin V เป็น<b>ยาแรกของ erysipelas</b> และ GAS ยังไวทุกสายพันธุ์ แต่ใช้ไม่ได้เพราะ<b>แพ้ β-lactam</b> — จะถูกถ้าเป็นหญิง 50 ปี ขาแดงขอบชัดแบบเดียวกัน ไข้ต่ำ กินยาได้ และ<b>ไม่มีประวัติแพ้ยา</b>",
+   "C": "Vancomycin IV เก็บไว้สำหรับรายรุนแรงหรือ <b>MRSA</b> ในผื่นที่ไม่มีอาการทั่วไปจึงเกินจำเป็น — จะถูกถ้าเป็นชาย 60 ปี เคย anaphylaxis จาก penicillin มาด้วยผื่นลามเร็ว <b>ไข้สูง ความดันต่ำ</b> และมีหนองเสี่ยง MRSA",
+   "D": "Ceftriaxone ฆ่า streptococcus ได้ดี แต่เป็น <b>β-lactam เหมือนกัน</b> เมื่อประวัติแพ้ไม่บอกชนิดและความรุนแรงจึงควรเลี่ยง — จะถูกถ้าเป็นชาย 55 ปี <b>ไม่แพ้ยา</b> erysipelas มีไข้ 39 °C และต้องให้<b>ยาฉีดในโรงพยาบาล</b>",
+   "E": "Clindamycin เป็นทางเลือกมาตรฐานเมื่อแพ้ penicillin แต่รายนี้<b>เคยเป็น C. difficile colitis จากยานี้</b> จึงเสี่ยงเป็นซ้ำ — จะถูกถ้าเป็นหญิง 45 ปี แพ้ penicillin แบบ anaphylaxis และ<b>ไม่เคยท้องเสียจาก antibiotic</b>"
+  },
+  "trap": "จำว่าแพ้ penicillin แล้วเปลี่ยนเป็น ceftriaxone หรือ clindamycin ทันที — ต้องอ่านว่าแพ้<b>ทั้งกลุ่ม β-lactam</b> ซึ่งรวม cephalosporin และดู<b>ประวัติ C. difficile</b> ที่ใส่มาเพื่อตัด clindamycin",
+  "summary": [
+   "Erysipelas: <b>upper dermis + ท่อน้ำเหลือง</b> แดงสด นูน ขอบชัด เชื้อหลัก <b>S. pyogenes</b>",
+   "Cellulitis: <b>dermis ลึก + subcutaneous</b> ขอบไม่ชัด เชื้อคือ streptococcus และ <b>S. aureus โดยเฉพาะเมื่อมีหนอง</b>",
+   "ยาแรกของ erysipelas: <b>penicillin V กิน</b>; รุนแรงใช้ <b>penicillin G ฉีด</b> (สไลด์ 1–2 mU ทุก 6 ชม.)",
+   "แพ้ β-lactam: <b>clindamycin หรือ macrolide</b>; รุนแรงหรือสงสัย MRSA ใช้ <b>vancomycin</b>",
+   "Cellulitis ที่คิดถึง MSSA: <b>dicloxacillin, cephalexin</b> หรือ IV <b>cloxacillin, cefazolin</b>",
+   "แพ้ penicillin จริงข้ามไป cephalosporin รุ่น 3 <b>ราว 1–2%</b> แต่ถ้าแพ้ทั้ง β-lactam หรือไม่ทราบชนิดให้เลี่ยง",
+   "ป้องกันเป็นซ้ำ: รักษา <b>tinea pedis</b> ลดบวม และดูแลผิวแตกซึ่งเป็นทางเข้าของเชื้อ"
+  ],
+  "opinion": "เห็นด้วยกับคีย์ B ความมั่นใจ<b>ปานกลางถึงสูง</b> — ตรงตามสไลด์ในไฟล์ แต่ปัจจุบัน <b>GAS ดื้อ macrolide</b> ในบางพื้นที่ โดยทั่วไป clindamycin ก็ตอบได้ จึงเติมประวัติ C. difficile ไว้ในเว็บให้เหลือคำตอบเดียว",
+  "variants": [
+   "หญิง 50 ปี erysipelas ไม่แพ้ยา ไม่มีไข้สูง → <b>penicillin V</b>",
+   "ชาย 30 ปี ฝีที่ต้นขา 4 cm รอบ ๆ แดง ขั้นแรกคืออะไร → <b>incision and drainage</b>",
+   "ชาย 65 ปี ขาบวมแดง ปวดเกินที่ตาเห็น มี crepitus และ shock → <b>ผ่าตัด debridement ด่วน (necrotizing fasciitis)</b>",
+   "หญิงได้ clindamycin 7 วันแล้วถ่ายเหลววันละ 8 ครั้ง ส่งตรวจอะไร → <b>C. difficile toxin/NAAT ในอุจจาระ</b>"
+  ],
+  "mnemonic": "<b>\"Erysipelas = Edge ชัด = Strep = Penicillin\"</b> แพ้ → macrolide/clindamycin",
+  "guide": "IDSA Practice Guidelines for Skin and Soft Tissue Infections (2014); Harrison's Principles of Internal Medicine 22nd ed. 2025"
+ },
+ "MDCU78|RoA|58": {
+  "interp": "เด็ก 7 ปีเป็น asthma หอบ มี retraction และลมเข้าปอดน้อย พ่น salbutamol 2 ครั้งแล้ว<b>ยังหอบชัด</b> = <b>moderate–severe exacerbation ที่ตอบสนองต่อ SABA ไม่พอ</b> — ถามยาที่ต้องเพิ่มเป็นขั้นถัดไป",
+  "why": "SABA แก้ได้แค่<b>กล้ามเนื้อหลอดลมหดตัว</b> แต่ exacerbation ที่ไม่ดีขึ้นมี<b>เยื่อบุบวม อักเสบ และเสมหะอุด</b> จึงต้องเพิ่ม <b>systemic corticosteroid ภายใน 1 ชั่วโมงแรก</b> เพราะยาใช้เวลาหลายชั่วโมงกว่าจะออกฤทธิ์ ให้ช้าจะเสี่ยงนอนโรงพยาบาลมากขึ้น ขนาดในเด็กคือ <b>prednisolone 1–2 mg/kg/วัน สูงสุด 40 mg นาน 3–5 วัน</b> กินได้ผลเท่าฉีด ใช้ IV เมื่ออาเจียนหรือหอบจนกินไม่ได้ ระหว่างนั้นพ่น SABA ซ้ำทุก 20 นาทีร่วมกับ <b>ipratropium</b> · ตรงคีย์ในไฟล์ตอบ B โดยช้อยต้นฉบับเขียนว่า <b>\"IV/oral? corticosteroids\"</b>",
+  "wrong": {
+   "A": "Salbutamol ใน exacerbation ให้ทาง<b>สูดพ่น</b> เพราะถึงหลอดลมเร็วและผลข้างเคียงน้อย การฉีด IM ไม่ใช่ทางมาตรฐาน — <b>ไม่มีสถานการณ์ใดที่ salbutamol IM เป็นขั้นถัดไป</b> เพราะยาที่ฉีด IM เมื่อหอบจาก anaphylaxis คือ epinephrine",
+   "C": "Aminophylline ขยายหลอดลมได้น้อยกว่า SABA และมี <b>therapeutic index แคบ</b> เสี่ยงชักและ arrhythmia — <b>ไม่มีสถานการณ์ใดที่ใช้ก่อน steroid</b> เพราะเมื่อไม่ตอบสนองต่อ SABA + ipratropium + steroid ขั้นถัดไปคือ IV MgSO4",
+   "D": "Montelukast เป็น <b>ยาควบคุมระยะยาว</b> ออกฤทธิ์ไม่ทันและไม่ช่วยตอนหอบเฉียบพลัน — จะถูกถ้าเป็นเด็ก 8 ปี <b>ไม่ได้หอบอยู่</b> มี allergic rhinitis คุมอาการไม่ดีด้วย low-dose ICS และครอบครัวใช้ยาสูดตัวอื่นเพิ่มไม่ได้",
+   "E": "ICS เดี่ยวเป็นแกนของ<b>การป้องกันระยะยาว</b> แต่แรงไม่พอแทน systemic steroid ในเด็กที่มี retraction และ poor air entry — จะถูกถ้าเป็นเด็ก 7 ปี <b>อาการสงบแล้ว</b> มีอาการสัปดาห์ละ 3 วัน และยังไม่เคยได้ controller"
+  },
+  "trap": "พ่น SABA ซ้ำไปเรื่อย ๆ หรือกระโดดไป aminophylline/MgSO4 — ถ้าพ่นแล้วไม่ดีขึ้นให้นึกถึง<b>การอักเสบ</b>และให้ <b>systemic steroid ก่อน</b> ส่วน MgSO4 เป็นขั้นหลังจากได้ครบทั้ง SABA, ipratropium และ steroid",
+  "summary": [
+   "ลำดับยา: <b>SABA ซ้ำทุก 20 นาทีในชั่วโมงแรก → systemic steroid ภายใน 1 ชม. → ipratropium → IV MgSO4</b>",
+   "Steroid เด็ก: <b>prednisolone 1–2 mg/kg/วัน สูงสุด 40 mg</b> นาน 3–5 วัน ไม่ต้องค่อย ๆ ลดยา",
+   "Ipratropium เพิ่มใน <b>moderate–severe</b> หรือเมื่อตอบสนองต่อ SABA แรกไม่พอ ช่วยลดการนอนโรงพยาบาล",
+   "MgSO4 IV <b>25–50 mg/kg สูงสุด 2 g ใน 20 นาที</b> เมื่อยังรุนแรงหลังรักษาครบชั่วโมงแรก ระวังความดันต่ำ",
+   "O2 ตาม GINA 2026: ให้เมื่อ <b>SpO2 &lt;92%</b> และปรับให้อยู่ที่ <b>92–95%</b> ในเด็ก 6–11 ปี",
+   "สัญญาณใกล้หยุดหายใจ: <b>silent chest ซึม cyanosis</b> และ <b>PaCO2 ปกติหรือสูง</b>ทั้งที่หอบ",
+   "ก่อนกลับบ้าน: ต้องมี <b>ICS-containing controller</b> สอนเทคนิคพ่น และนัดติดตามใน 1–2 วันทำการ"
+  ],
+  "opinion": "เห็นด้วยกับคีย์ B <b>ความมั่นใจสูง</b> — เด็กยังมี retraction หลัง SABA 2 ครั้งต้องได้ systemic steroid ตาม GINA 2026 เฉลยเดิมในเว็บเขียนเป้า <b>SpO2 94–98%</b> ซึ่งเป็นของรุ่นเก่า จึงใช้ 92–95%",
+  "variants": [
+   "เด็ก 8 ปี ได้ SABA + ipratropium + steroid ครบ 1 ชม. ยังหอบมาก → <b>IV magnesium sulfate</b>",
+   "เด็ก 6 ปี หอบมาก ซึม ฟังปอดเงียบ PaCO2 48 → <b>เตรียมช่วยหายใจและย้าย ICU</b>",
+   "เด็ก 9 ปี exacerbation อาเจียนทุกครั้งที่กิน prednisolone → <b>IV methylprednisolone หรือ hydrocortisone</b>",
+   "เด็ก 7 ปี หอบหลังกินกุ้ง มีลมพิษและความดันต่ำ → <b>IM epinephrine</b>"
+  ],
+  "mnemonic": "<b>\"SABA ไม่พอ → Steroid ใน 1 ชม. → Mag ทีหลัง\"</b>",
+  "guide": "GINA Global Strategy for Asthma Management and Prevention 2026; Nelson Textbook of Pediatrics 22nd ed. (Childhood asthma)"
+ },
+ "MDCU76|RoA|31": {
+  "interp": "ทารก 6 เดือนเป็น tuberous sclerosis มีอาการ<b>งอแขน ขา ลำตัวสั้น ๆ เป็นชุด 6–7 ครั้ง</b> = <b>infantile epileptic spasms</b> — ถามยาแรก ซึ่งคำตอบขึ้นกับว่า<b>ต้นเหตุเป็น TSC หรือไม่</b>",
+  "why": "Infantile spasms เริ่มช่วง <b>3–12 เดือน</b> ชักเป็นชุดโดยเฉพาะตอนตื่นนอน EEG มักเป็น <b>hypsarrhythmia</b> และถ้าปล่อยไว้พัฒนาการจะถดถอย จึงต้องรักษาทันที ใน TSC การขาด hamartin/tuberin ทำให้ <b>mTOR ทำงานเกิน</b> และมี cortical tuber ที่ชักง่าย <b>vigabatrin</b> ยับยั้ง GABA transaminase ทำให้ GABA ในสมองเพิ่ม ได้ผลดีเป็นพิเศษในกลุ่มนี้ จึงเป็น<b>ยาแรกของ spasms จาก TSC</b> ส่วนสาเหตุอื่นใช้ ACTH หรือ prednisolone ขนาดสูงก่อน · ตรงคีย์ในไฟล์ตอบ A และแปะสไลด์ <b>\"West syndrome\"</b> ที่อาจารย์เน้น",
+  "wrong": {
+   "B": "Valproic acid เป็นยา broad-spectrum แต่<b>ไม่ใช่ยาแรกของ spasms</b> และเสี่ยง <b>hepatotoxicity สูงในเด็กต่ำกว่า 2 ปี</b> — จะถูกถ้าเป็นเด็กชาย 15 ปี กระตุกแขนตอนเช้าและชักเกร็งกระตุกเมื่ออดนอน (<b>juvenile myoclonic epilepsy</b>)",
+   "C": "Phenytoin กด sodium channel ใช้กับชักเฉพาะที่หรือเกร็งกระตุก แต่<b>ไม่ได้ผลกับ epileptic spasms</b> — จะถูกถ้าเป็นเด็ก 5 ปี <b>status epilepticus</b> ที่ยังไม่หยุดหลังได้ benzodiazepine 2 ครั้ง และต้องให้ยากันชักทางหลอดเลือด",
+   "D": "Reassurance ใช้ไม่ได้ เพราะ spasms ที่รักษาช้าทำให้<b>พัฒนาการถดถอยถาวร</b> — จะถูกถ้าเป็นทารก 1 เดือน กระตุก<b>เฉพาะตอนหลับ</b> ปลุกแล้วหาย พัฒนาการและ EEG ปกติ (<b>benign neonatal sleep myoclonus</b>)",
+   "E": "Carbamazepine เป็นยาของ <b>focal seizure</b> และอาจ<b>ทำให้ spasms หรือ myoclonus แย่ลง</b> — จะถูกถ้าเป็นเด็ก 8 ปี ชักที่หน้าและมุมปากข้างเดียวตอนกลางคืน มี <b>centrotemporal spikes</b> และชักบ่อยจนต้องใช้ยา"
+  },
+  "trap": "จำว่า West syndrome ให้ ACTH เสมอ หรือเห็นงอตัวสั้น ๆ แล้วคิดว่าเป็น Moro reflex หรือโคลิก — ให้มองหา<b>ต้นเหตุ TSC</b> ก่อนเลือกยา และจำว่า<b>งอเป็นชุดซ้ำ ๆ</b> ในวัย 3–12 เดือนคือ spasms จนกว่า EEG จะบอกว่าไม่ใช่",
+  "summary": [
+   "West syndrome = <b>epileptic spasms + hypsarrhythmia + พัฒนาการถดถอย</b> เริ่มอายุ 3–12 เดือน",
+   "เลือกยา: เกิดจาก TSC → <b>vigabatrin</b>; สาเหตุอื่น → <b>ACTH หรือ prednisolone ขนาดสูง</b>",
+   "ผลข้างเคียงสำคัญของ vigabatrin คือ <b>ลานสายตาแคบถาวร</b> ต้องติดตามตา และอาจเห็น MRI ผิดปกติชั่วคราว",
+   "ACTH/steroid ระวัง <b>ความดันสูง ติดเชื้อ และน้ำตาลสูง</b>",
+   "TSC เป็น <b>autosomal dominant</b> (TSC1 hamartin, TSC2 tuberin) ทำให้ mTOR ทำงานเกิน",
+   "รอยโรค TSC: <b>ash-leaf macule, facial angiofibroma, shagreen patch, cortical tuber, SEGA</b>",
+   "อวัยวะอื่น: <b>cardiac rhabdomyoma</b> พบตั้งแต่แรกเกิด, <b>renal angiomyolipoma</b> และ LAM ในหญิงผู้ใหญ่"
+  ],
+  "opinion": "เห็นด้วยกับคีย์ A <b>ความมั่นใจสูง</b> — spasms ในเด็กที่เป็น TSC เป็นข้อบ่งชี้ที่ชัดที่สุดของ vigabatrin ไฟล์จดคำว่า \"myoclonic jerk\" แต่ลักษณะ<b>งอแขนขาเป็นชุด</b>เข้ากับ spasms มากกว่า และไม่เปลี่ยนคำตอบ",
+  "variants": [
+   "ทารก 7 เดือน spasms + hypsarrhythmia ตรวจไม่พบ TSC → <b>ACTH หรือ prednisolone ขนาดสูง</b>",
+   "ทารกแรกเกิดมีก้อนในหัวใจหลายก้อน ชนิด rhabdomyoma คิดถึงโรคใด → <b>tuberous sclerosis complex</b>",
+   "เด็กได้ vigabatrin 6 เดือน ต้องติดตามอะไรเป็นพิเศษ → <b>การตรวจตาและลานสายตา</b>",
+   "เด็ก TSC 10 ปี ปวดหัว อาเจียน พบก้อนใกล้ foramen of Monro → <b>SEGA</b>"
+  ],
+  "mnemonic": "<b>\"Tuberous → Vigabatrin · ไม่ใช่ Tuberous → ACTH\"</b>",
+  "guide": "International TSC Consensus Recommendations (updated 2021); Nelson Textbook of Pediatrics 22nd ed. (Infantile epileptic spasms syndrome)"
+ },
+ "MDCU74|RoA|34": {
+  "interp": "เด็กชาย 4 ปีติดเชื้อและได้ antibiotic แล้ว <b>3 วันต่อมาปัสสาวะดำ</b> ภาพ smear เห็น <b>bite cell</b> = <b>oxidative hemolysis เฉียบพลัน</b> — ถามโรคต้นเหตุจากรูปเม็ดเลือดแดงและช่วงเวลา",
+  "why": "เม็ดเลือดแดงที่ขาด <b>G6PD</b> สร้าง NADPH ได้น้อย จึงคง reduced glutathione ไว้ต้าน oxidant ไม่ได้ เมื่อติดเชื้อหรือได้ยา oxidant เช่น sulfonamide หรือ nitrofurantoin Hb จะเสียสภาพเป็น <b>Heinz body</b> แล้วถูก macrophage ในม้ามดึงออก ทิ้งรอยแหว่งเป็น <b>bite cell</b> ส่วนเซลล์ที่แตกในหลอดเลือดปล่อย Hb ออกมาเป็น<b>ปัสสาวะสีเข้มภายใน 1–3 วัน</b> เป็น X-linked จึงพบในเด็กชาย รูปเม็ดเลือดและลำดับเวลาจึงเข้ากันพอดี · ไฟล์ไม่มีคีย์และจดช้อยไว้ตัวเดียวคือ <b>\"A. G6PD\"</b>",
+  "wrong": {
+   "B": "Hereditary spherocytosis มี smear เป็น <b>spherocyte ไม่มี bite cell</b> เป็นเรื้อรังและแตกที่ม้าม ปัสสาวะจึงไม่ค่อยดำ — จะถูกถ้าเป็นเด็ก 5 ปี เหลืองเป็น ๆ หาย ๆ <b>ม้ามโต MCHC สูง</b> แม่เคยตัดม้าม และ EMA binding ลดลง",
+   "C": "AIHA มี <b>spherocyte และ DAT บวก</b> เพราะแอนติบอดีเกาะผิวเม็ดเลือด ไม่ใช่ oxidative injury — จะถูกถ้าเป็นเด็ก 4 ปี ซีดเหลืองเร็วหลังติดเชื้อไวรัส smear เห็น spherocyte และ <b>direct Coombs บวก</b>",
+   "D": "Thalassemia เป็น<b>ซีดเรื้อรังแบบ microcytic</b> smear เห็น target cell ไม่ใช่ปัสสาวะดำเฉียบพลันหลังยา — จะถูกถ้าเป็นเด็ก 2 ปี ซีดตั้งแต่ขวบแรก โตช้า <b>ตับม้ามโต MCV 60</b> และ Hb typing พบ HbE กับ HbF สูง",
+   "E": "HUS มี <b>schistocyte + platelet ต่ำ + ไตวาย</b> จากหลอดเลือดเล็กอุดตัน ไม่ใช่ bite cell — จะถูกถ้าเป็นเด็ก 3 ปี <b>ถ่ายเป็นเลือดนำมา 5 วัน</b> แล้วซีด ปัสสาวะน้อย platelet 40,000 และ creatinine สูง"
+  },
+  "trap": "เห็นปัสสาวะดำหลังติดเชื้อในเด็กแล้วตอบ HUS หรือ AIHA — ให้ยึด<b>รูปเม็ดเลือดแดง</b>เป็นตัวตัดสิน: <b>bite cell = oxidative</b>, <b>spherocyte = HS/AIHA</b>, <b>schistocyte = microangiopathic</b>",
+  "summary": [
+   "G6PD deficiency: hemolysis เกิด <b>1–3 วันหลังเจอตัวกระตุ้น</b> คือติดเชื้อ ยา oxidant หรือถั่วปากอ้า",
+   "Smear: <b>bite cell และ blister cell</b>; ย้อม supravital เห็น <b>Heinz body</b>",
+   "แยกด้วย smear: <b>spherocyte</b> → HS/AIHA (แยกด้วย DAT), <b>schistocyte</b> → HUS/TTP/DIC, <b>target cell</b> → thalassemia",
+   "ผลเลือด: Hb ต่ำ reticulocyte สูง <b>LDH และ indirect bilirubin สูง haptoglobin ต่ำ</b> DAT ลบ",
+   "ระดับ G6PD ช่วง acute อาจ<b>ปกติลวง</b> เพราะเซลล์แก่แตกไปแล้ว → ตรวจซ้ำใน <b>2–3 เดือน</b>",
+   "รักษา: <b>หยุดยาต้นเหตุ ให้น้ำ</b> ติดตามไต และให้เลือดเมื่อ Hb ต่ำมากหรือมีอาการ",
+   "ทารกแรกเกิดที่ขาด G6PD เสี่ยง<b>ตัวเหลืองรุนแรงและ kernicterus</b>"
+  ],
+  "opinion": "ไม่มีคีย์ในไฟล์ เลือก A <b>ความมั่นใจสูง</b> — bite cell คู่กับปัสสาวะดำหลังได้ยาเป็นภาพจำเพาะของ G6PD และไฟล์จดช้อยนี้ไว้ตัวเดียว <b>ช้อย B–E เติมเองในเว็บ</b> จึงอาจไม่ตรงกับข้อสอบจริง",
+  "variants": [
+   "เด็กชาย 5 ปี ปัสสาวะดำหลังได้ co-trimoxazole ขั้นแรกของการรักษา → <b>หยุดยาและให้น้ำ</b>",
+   "เด็ก 4 ปี ซีดเหลืองเฉียบพลัน smear เป็น spherocyte ตรวจอะไรแยก HS กับ AIHA → <b>direct Coombs test</b>",
+   "ทารก 3 วัน ชาย เหลืองมาก หมู่เลือดเข้ากับแม่ DAT ลบ ควรตรวจ → <b>ระดับ G6PD</b>",
+   "เด็ก 3 ปี ท้องเสียเป็นเลือดแล้วซีด smear เห็น schistocyte → <b>HUS</b>"
+  ],
+  "mnemonic": "<b>\"Bite = G6PD · Sphere = HS/AIHA · Schisto = HUS\"</b>",
+  "guide": "Nelson Textbook of Pediatrics 22nd ed. (Glucose-6-phosphate dehydrogenase deficiency)"
+ },
+ "MDCU79|RoB|Puerperium 1": {
+  "interp": "หญิงให้นมบุตรได้รับการวินิจฉัย <b>mastitis</b> แล้ว — ถามยาปฏิชีวนะที่เหมาะที่สุด จึงต้องเลือกยาที่<b>ครอบคลุม Staphylococcus aureus</b> กินได้ และ<b>ปลอดภัยต่อทารกที่ดูดนม</b>",
+  "why": "Lactational mastitis เกิดจาก<b>ท่อน้ำนมบวมตีบและน้ำนมคั่ง</b> แล้วเชื้อจากผิวหนังหรือปากทารกตามเข้าไป เชื้อหลักคือ <b>S. aureus</b> รองลงมาคือ streptococcus ยาแรกตาม ABM Protocol #36 คือ <b>dicloxacillin/flucloxacillin หรือ cephalexin 500 mg วันละ 4 ครั้ง 10–14 วัน</b> Cephalexin เป็น 1st-generation cephalosporin คลุม MSSA และ streptococcus ผ่านน้ำนมน้อย จึงให้นมต่อได้ และเป็นตัวเดียวในช้อยที่ตรงเชื้อ · ตรงกับที่ผู้จดเขียน <b>\"3\"</b> = Cephalexin ในช่องเฉลยของไฟล์โจทย์ (ไฟล์ Key ว่าง)",
+  "wrong": {
+   "A": "TMP-SMX คลุม S. aureus รวม <b>MRSA</b> แต่คลุม streptococcus ไม่แน่นอน จึงเป็นยาสำรอง และต้องเลี่ยงเมื่อทารก<b>คลอดก่อนกำหนด ตัวเหลือง หรือขาด G6PD</b> — จะถูกถ้าเป็นมารดาทารก 3 เดือนแข็งแรง ที่เพาะเชื้อน้ำนมพบ <b>MRSA</b>",
+   "B": "Gentamicin คลุม <b>gram-negative</b> เป็นหลัก ต้องฉีด และไม่ใช่ยาเดี่ยวของเชื้อผิวหนัง — จะถูกถ้าเป็นมารดาหลังผ่าคลอด 2 วัน ไข้ มดลูกกดเจ็บ น้ำคาวปลาเหม็น (<b>postpartum endometritis</b>) โดยให้<b>คู่กับ clindamycin</b>",
+   "D": "Metronidazole คลุม <b>anaerobe และ protozoa</b> ไม่คลุม S. aureus จึงไม่รักษาต้นเหตุ — จะถูกถ้าเป็นหญิงให้นมที่มีตกขาวเทาเหม็นคาว pH 5 และพบ <b>clue cell</b> (bacterial vaginosis)",
+   "E": "Fluconazole เป็น<b>ยาต้านเชื้อรา</b> ไม่มีฤทธิ์ต่อแบคทีเรีย — จะถูกถ้าเป็นมารดาที่<b>หัวนมแดงเงา แสบร้าว</b>ระหว่างและหลังให้นม ไม่มีไข้หรือก้อน และทารกมี <b>oral thrush</b>"
+  },
+  "trap": "เลือก Bactrim เพราะคิดว่าคลุมกว้างถึง MRSA — mastitis ทั่วไปเริ่มจาก <b>MSSA</b> จึงใช้ <b>β-lactam ต้าน staph</b> ก่อน และอย่าสั่ง<b>หยุดให้นม</b> เพราะทำให้น้ำนมคั่งและเสี่ยงเป็นฝี",
+  "summary": [
+   "Mastitis หลังคลอด: เต้าข้างเดียว<b>แดง ร้อน เจ็บเป็นลิ่ม</b> ร่วมกับไข้ มักเกิดใน 6 สัปดาห์แรก เชื้อหลัก <b>S. aureus</b>",
+   "พื้นฐานทุกราย: <b>ให้นมต่อตามปกติ</b> ประคบเย็น NSAID และ<b>ไม่ปั๊มหรือบีบนวดแรงเกิน</b>",
+   "ยาแรก: <b>dicloxacillin หรือ cephalexin 500 mg วันละ 4 ครั้ง 10–14 วัน</b>",
+   "แพ้ β-lactam รุนแรง → <b>clindamycin</b>; สงสัย MRSA → <b>TMP-SMX หรือ clindamycin</b>; sepsis → vancomycin IV",
+   "ไม่ดีขึ้นใน <b>48 ชั่วโมง</b>หรือคลำได้ก้อน → <b>ultrasound หาฝี</b> และส่งเพาะเชื้อน้ำนม",
+   "ฝีเต้านม: <b>ดูดระบายด้วยเข็มหรือสายระบาย</b> + antibiotic และยังให้นมต่อได้",
+   "รักษาแล้วก้อนหรือผิวแดงไม่หาย ต้องคิดถึง <b>inflammatory breast cancer</b> และตัดชิ้นเนื้อ"
+  ],
+  "opinion": "เห็นด้วยกับคำตอบที่ผู้จดเขียนไว้ (C) <b>ความมั่นใจสูง</b> — ไฟล์ Key ข้อนี้ว่าง แต่ cephalexin เป็นยาแรกตาม ABM #36 และเป็น<b>ตัวเดียวในช้อย</b>ที่เหมาะกับ MSSA ในหญิงให้นม ถ้ามี dicloxacillin ก็ถูกเท่ากัน",
+  "variants": [
+   "หญิงให้นม mastitis เคย anaphylaxis จาก penicillin → <b>clindamycin</b>",
+   "หญิงให้นมเป็น mastitis ถามว่าต้องหยุดให้นมข้างที่เป็นไหม → <b>ให้นมต่อทั้งสองข้าง</b>",
+   "Mastitis ได้ยา 3 วันยังไข้ มีก้อนกดบุ๋มนุ่ม 3 cm ทำอะไรต่อ → <b>ultrasound และดูดระบายหนอง</b>",
+   "หญิงหลังผ่าคลอด 2 วัน ไข้ มดลูกกดเจ็บ ให้ยาอะไร → <b>clindamycin + gentamicin IV</b>"
+  ],
+  "mnemonic": "<b>\"Mastitis = Staph → Cephalexin/Diclox + ให้นมต่อ\"</b>",
+  "guide": "ABM Clinical Protocol #36: The Mastitis Spectrum (Revised 2022)"
+ },
+ "MDCU78|RoC|ANC 7": {
+  "interp": "G2P1 เป็น <b>GDM ที่ใช้ insulin (A2)</b> อายุครรภ์ 38 สัปดาห์ และ <b>EFW 4,700 g</b> = suspected macrosomia ในแม่เบาหวาน — ถามแผนการคลอดที่ลดความเสี่ยง <b>shoulder dystocia</b> ดีที่สุด",
+  "why": "ทารกของแม่เบาหวานสะสมไขมันที่<b>ไหล่และลำตัวมากกว่าศีรษะ</b> ที่น้ำหนักเท่ากันจึงติดไหล่ง่ายกว่าทารกของแม่ปกติ ACOG PB 216 จึงแยกเกณฑ์พิจารณา <b>planned cesarean</b> ไว้ที่ <b>EFW ≥4,500 g เมื่อแม่เป็นเบาหวาน</b> และ ≥5,000 g เมื่อไม่เป็น เพื่อลด shoulder dystocia และ brachial plexus injury รายนี้ EFW 4,700 g ร่วมกับ GDM จึงเกินเกณฑ์แล้ว การผ่าคลอดตามแผนเหมาะกว่าการชักนำคลอดหรือรอเจ็บครรภ์เอง · ไฟล์ไม่มีคีย์ ผู้จดเขียนไว้แค่คำว่า <b>\"Macrosomia\"</b> และช้อย \"???\"",
+  "wrong": {
+   "A": "ชักนำคลอดที่ 39 สัปดาห์เป็นแผนปกติของ <b>A2GDM ที่คุมน้ำตาลได้ดี</b> แต่ EFW 4,700 g เกินเกณฑ์ที่ควรเลี่ยงคลอดทางช่องคลอด — จะถูกถ้าเป็นหญิง GDM ใช้ insulin คุมน้ำตาลได้ดี และ <b>EFW 3,400 g</b>",
+   "B": "รอถึง 41 สัปดาห์ทำให้<b>ทารกโตขึ้นอีก</b> และ A2GDM ไม่ควรตั้งครรภ์เกิน <b>39 สัปดาห์ 6 วัน</b> เพราะเสี่ยงทารกตายในครรภ์ — จะถูกถ้าเป็นหญิงครรภ์<b>ความเสี่ยงต่ำ</b> ไม่มีเบาหวาน EFW 3,200 g และต้องการรอเจ็บครรภ์เอง",
+   "D": "ชักนำทันทีที่ 38 สัปดาห์<b>เพราะทารกตัวโตอย่างเดียว</b>ไม่แนะนำ และยังจบด้วยการคลอดทางช่องคลอดที่เสี่ยงติดไหล่ — จะถูกถ้าเป็นหญิง 38 สัปดาห์ EFW 3,000 g ปากมดลูกยังไม่พร้อม และเป็น <b>preeclampsia</b>",
+   "E": "การวางแผนใช้ forceps/vacuum ดึงทารกตัวโต<b>เพิ่มโอกาสติดไหล่</b>และการบาดเจ็บของแม่กับลูก — จะถูกถ้าเป็นหญิง<b>โรคหัวใจที่ห้ามเบ่งนาน</b> ปากมดลูกเปิดหมด ศีรษะลงต่ำ และ EFW 2,900 g"
+  },
+  "trap": "จำเกณฑ์เดียวว่า macrosomia คือ 4,000 g แล้วผ่าทุกราย หรือจำแค่ 5,000 g แล้วลืมว่าแม่เป็นเบาหวาน — ให้ถามก่อนว่า<b>แม่เป็นเบาหวานไหม</b> แล้วใช้ <b>4,500 g (เบาหวาน)</b> หรือ <b>5,000 g (ไม่เบาหวาน)</b>",
+  "summary": [
+   "Planned cesarean พิจารณาเมื่อ EFW <b>≥4,500 g ในแม่เบาหวาน</b> หรือ <b>≥5,000 g ในแม่ไม่เบาหวาน</b>",
+   "Macrosomia นิยามที่ <b>4,000 หรือ 4,500 g</b> โดยความเสี่ยงเพิ่มชัดเมื่อเกิน 4,500 g",
+   "สงสัย macrosomia อย่างเดียว<b>ไม่ใช่ข้อบ่งชี้ชักนำคลอดก่อน 39 สัปดาห์</b>",
+   "ปัจจัยเสี่ยง: <b>เบาหวาน อ้วน น้ำหนักขึ้นมาก ครรภ์เกินกำหนด</b> และเคยคลอดลูกตัวโต",
+   "ผลต่อทารก: <b>shoulder dystocia, Erb palsy (C5–C6), clavicle หัก, hypoglycemia</b>; ผลต่อแม่: PPH และฝีเย็บฉีกขาดรุนแรง",
+   "เวลาคลอดของ GDM: <b>A1 รอได้ถึง 40 สัปดาห์ 6 วัน</b>; <b>A2 คุมได้ดี 39 สัปดาห์ 0–6 วัน</b>",
+   "EFW จาก ultrasound <b>คลาดเคลื่อนมากขึ้นเมื่อทารกตัวโต</b> จึงต้องคุยข้อดีข้อเสียกับแม่ก่อนตัดสินใจ"
+  ],
+  "opinion": "ไม่มีคีย์ในไฟล์ เลือก C <b>ความมั่นใจสูงสำหรับโจทย์ในเว็บ</b> เพราะเกินเกณฑ์ ACOG PB 216 ชัดเจน แต่<b>โจทย์และช้อยแต่งใหม่ทั้งหมด</b>จากคำว่า \"Macrosomia\" คำเดียว ข้อสอบจริงอาจถามนิยามหรือภาวะแทรกซ้อนแทน",
+  "variants": [
+   "หญิงไม่เป็นเบาหวาน 39 สัปดาห์ EFW 4,600 g ศีรษะเป็นส่วนนำ → <b>คลอดทางช่องคลอดได้ ยังไม่ถึงเกณฑ์ผ่า</b>",
+   "ระหว่างคลอด ศีรษะออกแล้วไหล่ติด ท่าแรกที่ทำ → <b>McRoberts maneuver + suprapubic pressure</b>",
+   "ทารก 4,600 g แขนขวาหุบ หมุนเข้าใน คว่ำมือ → <b>Erb palsy (C5–C6)</b>",
+   "ทารกของแม่ GDM ตัวโต 1 ชม.แรกต้องเฝ้าระวังอะไร → <b>neonatal hypoglycemia</b>"
+  ],
+  "mnemonic": "<b>\"หวาน 4.5 · ไม่หวาน 5\"</b> กิโลกรัม → พิจารณาผ่าคลอด",
+  "guide": "ACOG Practice Bulletin No. 216: Macrosomia (2020, reaffirmed 2023); ACOG Practice Bulletin No. 190: Gestational Diabetes Mellitus (2018)"
+ },
+ "YUZU||10.12": {
+  "interp": "หญิง 16 ปีที่ให้บริการทางเพศมี<b>ตกขาวผิดปกติ 3 สัปดาห์ และไม่ตอบสนองต่อ antibiotic</b> — ถามสาเหตุที่น่าจะเป็นที่สุด โดยคำชี้ขาดคือ<b>ยาฆ่าเชื้อไม่ได้ผล</b> ไม่ใช่อาชีพ",
+  "why": "ตกขาวเรื้อรังที่ให้ antibiotic แล้วไม่หาย แปลว่ายังมี<b>ต้นเหตุค้างอยู่ในช่องคลอด</b> ที่พบบ่อยในวัยรุ่นคือ <b>tampon หรือถุงยางอนามัยที่หลุดค้าง</b> สิ่งแปลกปลอมทำให้เยื่อบุอักเสบและเป็นที่เกาะของ anaerobe จึงมีตกขาวเหม็น บางครั้งปนเลือด ยาอาจทุเลาชั่วคราวแต่กลับมาอีกจนกว่าจะ<b>เอาออก</b> การวินิจฉัยและรักษาจึงทำพร้อมกันด้วย <b>speculum examination</b> แล้วคีบออกและล้างช่องคลอด · ตรงคีย์ในไฟล์ทั้งสองเวอร์ชันที่วง A โดย ver.1 เขียนว่า <b>\"นึกถึงมากที่สุด\"</b> และขีดเส้นใต้ \"no response to antibiotics\"",
+  "wrong": {
+   "B": "Cervical polyp มักทำให้<b>เลือดออกหลังมีเพศสัมพันธ์</b>หรือมีมูกเล็กน้อย และพบในวัย 40–50 ปีมากกว่า — จะถูกถ้าเป็นหญิง 45 ปี เลือดออกกะปริบกะปรอย ตรวจเห็น<b>ก้อนแดงนุ่มมีก้านยื่นจาก cervical os</b>",
+   "C": "มะเร็งปากมดลูกหรือช่องคลอดทำให้ตกขาวเหม็นปนเลือดได้ แต่<b>พบน้อยมากในอายุ 16 ปี</b> — จะถูกถ้าเป็นหญิง 52 ปี ไม่เคยตรวจคัดกรอง ตกขาวเหม็นปนเลือด และเห็น<b>ก้อนแตกเป็นแผลที่ปากมดลูก</b>",
+   "D": "Atrophic vaginitis เกิดจาก <b>estrogen ต่ำ</b> ทำให้ช่องคลอดแห้ง แสบ และเจ็บเวลาร่วมเพศ ไม่เข้ากับวัยรุ่น — จะถูกถ้าเป็นหญิง 60 ปี <b>หมดประจำเดือน 10 ปี</b> เยื่อบุซีดบางเลือดออกง่าย และ pH สูง",
+   "E": "หนองในเข้ากับอาชีพ แต่ให้<b>ตกขาวแบบหนองกับ dysuria</b> และควรดีขึ้นหลังได้ ceftriaxone — จะถูกถ้าเป็นหญิง 20 ปี ปัสสาวะแสบและมีหนอง 4 วันหลังมีคู่นอนใหม่ <b>ยังไม่ได้รับยา</b> และ NAAT พบ gonorrhea"
+  },
+  "trap": "คำว่า <b>\"sex worker\"</b> ดึงให้ตอบ STI ทั้งที่คำตัดสินคือ <b>\"no response to antibiotics\"</b> — ถ้าให้ยาแล้วไม่หายให้<b>ส่องดูด้วย speculum</b> ก่อนเปลี่ยนยา อย่างไรก็ตามยังต้องตรวจ STI ร่วมด้วยเสมอ",
+  "summary": [
+   "ตกขาวเหม็นเรื้อรัง <b>ไม่ตอบสนองต่อ antibiotic</b> ในเด็กหรือวัยรุ่น → คิดถึง <b>foreign body</b> ก่อน",
+   "สิ่งที่พบบ่อย: เด็กเล็ก = <b>กระดาษชำระ</b>; วัยรุ่นและผู้ใหญ่ = <b>tampon หรือถุงยางค้าง</b>",
+   "ตรวจด้วย <b>speculum</b>; เด็กเล็กใช้ <b>vaginoscopy ภายใต้การดมยา</b> แล้วเอาออกและล้างช่องคลอด",
+   "BV: เทาบาง เหม็นคาว <b>clue cell pH &gt;4.5</b>; Candida: ก้อนขาว คัน <b>pH ปกติ</b>; Trichomonas: <b>เหลืองเขียวเป็นฟอง</b>",
+   "Tampon ค้าง + ไข้สูง ผื่นแดงทั่ว ความดันต่ำ = <b>toxic shock syndrome</b> ต้องเอาออกทันที",
+   "เด็กเล็กที่มีเลือดหรือก้อนคล้ายพวงองุ่น ต้องแยก <b>sarcoma botryoides</b>",
+   "อายุ 16 ปีที่ให้บริการทางเพศต้อง<b>ประเมินการถูกแสวงหาประโยชน์</b> ตรวจ STI/HIV การตั้งครรภ์ และคุมกำเนิด"
+  ],
+  "opinion": "เห็นด้วยกับคีย์ A <b>ความมั่นใจสูง</b> ทั้งสองเวอร์ชันตอบตรงกัน — จุดที่ต้องแก้คือลายมือ ver.1 ที่ว่า <b>polyp \"ไม่เกี่ยวกับ Discharge\"</b> เพราะ polyp ทำให้มีมูกหรือเลือดปนได้ เพียงแต่ไม่เข้ากับอายุและเรื่องยา",
+  "variants": [
+   "เด็กหญิง 5 ปี ตกขาวเหม็นปนเลือด 1 เดือน ได้ยาแล้วไม่หาย → <b>foreign body เช่น กระดาษชำระ</b>",
+   "หญิง 19 ปี ลืม tampon 2 วัน ไข้ 39.5 °C ผื่นแดงทั่วตัว ความดันต่ำ → <b>toxic shock syndrome</b>",
+   "หญิง 22 ปี ตกขาวเหลืองเขียวเป็นฟอง ปากมดลูกจุดแดง → <b>trichomoniasis</b>",
+   "เด็กหญิง 3 ปี มีก้อนคล้ายพวงองุ่นยื่นจากช่องคลอด → <b>sarcoma botryoides</b>"
+  ],
+  "mnemonic": "<b>\"ตกขาวเหม็น + ยาไม่หาย = หาของค้าง\"</b>",
+  "guide": "Berek & Novak's Gynecology 17th ed. 2025; CDC STI Treatment Guidelines 2021"
+ }
+}
