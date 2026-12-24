@@ -62,11 +62,11 @@ if PACK or WEBSPR:
         ims=[(k,Image.open(J(imgs[k])).convert('RGB')) for k in ks]
         sheets=[[]];h=0
         for k,im in ims:
-            if h+im.height>(30000 if PACK else 2000) and sheets[-1]: sheets.append([]);h=0
+            if h+im.height>((16000 if re.search(r'(12[4-7]|134)$',g) else 30000) if PACK else 2000) and sheets[-1]: sheets.append([]);h=0
             sheets[-1].append((k,im));h+=im.height
         for si,sh in enumerate(sheets):
             W=max(im.width for _,im in sh);H=sum(im.height for _,im in sh)
-            c=Image.new('RGB',(W,H),'white');y=0;wp=WEBSPR and re.match(r'g(q|k|r|s|ms|mr|mq|mk)1\d\d(?=_)',g);fn='img/pk_%s_%d.%s'%(g,si,'webp' if wp else 'jpg')   # 24 Dec 2026: หน้าตัวหนังสือของ Gyne SI เป็น WebP — เว็บรวมชนเพดาน GitHub Pages 1 GB
+            c=Image.new('RGB',(W,H),'white');y=0;wp=WEBSPR and re.match(r'g(q|k|r|s|ms|mr|mq|mk)1\d\d(?=_)',g) or PACK and re.match(r'g(q|k|r|s|ms|mr)(12[4-7]|134)$',g);fn='img/pk_%s_%d.%s'%(g,si,'webp' if wp else 'jpg')   # 24 Dec 2026: หน้าตัวหนังสือของ Gyne SI เป็น WebP — เว็บรวมชนเพดาน GitHub Pages 1 GB
             for k,im in sh:
                 c.paste(im,(0,y));packs[k]={'p':fn,'w':im.width,'h':im.height,'W':W,'H':H,'y':y};y+=im.height
             c.save(os.path.join(OUT,fn),'WEBP',quality=55,method=4) if wp else c.save(os.path.join(OUT,fn),quality=82,optimize=True,progressive=False)   # baseline, not progressive (22 Dec 2026): a progressive JPEG needs a full-size buffer while it decodes — heavy for an iPad short of memory
