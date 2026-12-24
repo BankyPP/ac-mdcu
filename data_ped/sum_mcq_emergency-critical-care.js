@@ -321,17 +321,17 @@ SUMM.push({
     {
      "id": "em-asphyxia",
      "title": "คลอดแล้วเขียวหอบทันที: asphyxia หรือ CDH",
-     "trend": "คำตอบตามคีย์มีข้อโต้แย้ง",
+     "trend": "คีย์ในไฟล์ตอบ asphyxia เว็บตอบ CDH",
      "asked": [
-      "Term 3 kg ผ่าคลอดเพราะ prolapsed cord Apgar 6, 4 polyhydramnios เขียวหอบทันที barrel chest crackles ขวา murmur → ตอบตามคีย์<b>severe perinatal asphyxia</b>"
+      "Term 3 kg ผ่าคลอดเพราะ prolapsed cord Apgar 6, 4 polyhydramnios เขียวหอบทันที barrel chest crackles ขวา murmur → ตอบ<b>CDH</b> (คีย์ในไฟล์ตอบ severe perinatal asphyxia)"
      ],
      "pattern": [
-      "เหตุผลของคีย์: สายสะดือย้อย → ขาดออกซิเจนหลายอวัยวะ (ปอด: PPHN / สำลัก, หัวใจ: TR murmur)",
+      "เหตุผลของคีย์ที่ตอบ asphyxia: สายสะดือย้อย → ขาดออกซิเจนหลายอวัยวะ (ปอด: PPHN / สำลัก, หัวใจ: TR murmur)",
       "HIE ปานกลาง–รุนแรง GA ≥ 36 wk → <b>therapeutic hypothermia 33.5 °C 72 ชม. เริ่มใน 6 ชม.</b>",
       "CDH: polyhydramnios + อกถังเบียร์ + ท้องแฟบ + หัวใจย้ายข้าง → <b>ใส่ท่อ + OG tube ห้าม bag-mask</b>"
      ],
      "pearls": [
-      "Polyhydramnios + อกถังเบียร์ + เขียวทันทีเข้ากับ <b>CDH</b> มากกว่า · ถ้าโจทย์เพิ่มท้องแฟบ, เสียงลมลดข้างเดียว หรือหัวใจย้ายข้าง ให้ตอบ CDH"
+      "Polyhydramnios + อกถังเบียร์ + เขียวทันทีเข้ากับ <b>CDH</b> มากกว่า เพราะ asphyxia ไม่ทำให้น้ำคร่ำมาก · ท้องแฟบ เสียงลมลดข้างเดียว หรือหัวใจย้ายข้างยิ่งยืนยัน"
      ],
      "members": [
       "MDCU77|RoD|7.5"
@@ -548,7 +548,7 @@ SUMM.push({
       "Ambiguous genitalia Na 125 K 7 CO2 10 หลังให้สารน้ำ → ตอบ<b>IV hydrocortisone</b>",
       "CAH ที่ได้ fluid resuscitation แล้ว ให้อะไรต่อ → ตอบ<b>IV hydrocortisone</b>",
       "CAH ช็อก Na 118 K 8 glucose 35 ถาม initial (ช้อยรวม) → ตอบ<b>NSS bolus + IV glucose + IV hydrocortisone</b>",
-      "CAH ซึม jittery glucose 37 Na 124 K 6.8 → เว็บตอบ<b>stress-dose hydrocortisone</b>"
+      "CAH ซึม jittery glucose 37 Na 124 K 6.8 → ตอบ<b>IV dextrose ก่อน</b> แล้วตามด้วย hydrocortisone ทันที"
      ],
      "pattern": [
       "<b>NSS 10–20 mL/kg → D10W 2–5 mL/kg ถ้าน้ำตาลต่ำ → hydrocortisone 50–100 mg/m² IV (ทารกราว 25 mg)</b> ให้พร้อมกัน แล้ว 50–100 mg/m²/วัน แบ่งทุก 6 ชม.",
@@ -557,7 +557,7 @@ SUMM.push({
      ],
      "pearls": [
       "Fludrocortisone กิน = ระยะต่อเนื่อง ไม่ใช่ช่วงวิกฤต · 3% NaCl, NaHCO3, Kayexalate, insulin ไม่แก้ต้นเหตุ",
-      "<b>น้ำตาล 37 + มีอาการ</b> (MDCU78, ไฟล์ไม่มีคีย์): ในทางปฏิบัติ dextrose มาก่อน แต่ช้อยเขียน <b>25%</b> dextrose ซึ่งเข้มเกินไปในทารก ถ้าช้อยเป็น D10W 2 mL/kg และถามอย่างแรกสุด ให้เลือก dextrose",
+      "<b>น้ำตาล 37 + มีอาการ</b> (MDCU78, ไฟล์ไม่มีคีย์): dextrose มาก่อนเสมอ แม้ช้อยเขียน <b>25%</b> ซึ่งเข้มเกินไปในทารก (ของจริงใช้ D10W 2–5 mL/kg)",
       "ถ้าถามอย่างแรกสุดในรายที่ช็อกยังไม่ได้น้ำ → NSS"
      ],
      "members": [

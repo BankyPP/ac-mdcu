@@ -539,7 +539,6 @@ SUMM.push({
       "Testosterone ขนาดสูงระยะยาวผิด เพราะปิดกระดูกเร็ว"
      ],
      "members": [
-      "MDCU78|RoD|44",
       "MDCU77|RoA|79",
       "MDCU77|RoD|12.2",
       "MDCU75|RoD|52",
@@ -585,7 +584,7 @@ SUMM.push({
       "ชาย 6 ปี เตี้ย P3 อะไรบอกว่าผิดปกติ → ตอบ<b>height velocity 3 cm/ปี</b> (ไม่ใช่ BW 3 kg, bone age 6 ปี, พ่อแม่เตี้ย)",
       "ชาย 10 ปี P3 มาตลอด โตปกติ พ่อ 158 แม่ 148 bone age เท่าอายุ → ตอบ<b>familial short stature</b>",
       "ชาย 15 ปี P3 MPH P3 วัยหนุ่มปกติ คาดว่าพบ → ตอบ<b>bone age เท่าอายุจริง</b>",
-      "กราฟเด็กชายอยู่ราว P3 ตลอด มี growth spurt ที่ 12–14 ปี เข้าหา midparental height → ตอบ<b>เริ่ม puberty ตามปกติ</b> (familial short stature)"
+      "กราฟเด็กชายเตี้ยราว P3 พุ่งที่ 12–13 ปี เข้าหา MPH → ตอบ<b>เริ่ม puberty ตามปกติ</b> (ช้อยอื่นเป็นลักษณะ CDGP)"
      ],
      "pattern": [
       "ดู <b>height velocity</b> ก่อน: วัยเรียนปกติ 5–6 cm/ปี · &lt; 4–5 cm/ปี = หาโรค (hypothyroid, GH deficiency, Cushing, celiac, โรคไต, Turner)",
@@ -601,7 +600,8 @@ SUMM.push({
       "MDCU66|RoB|P2.13",
       "MDCU65|RoA|x26",
       "MDCU65|RoB|31",
-      "MDCU77|RoX|96"
+      "MDCU77|RoX|96",
+      "MDCU78|RoD|44"
      ]
     },
     {
@@ -647,7 +647,7 @@ SUMM.push({
      ],
      "pearls": [
       "Fludrocortisone มีแต่ชนิดกินและไม่แก้ cortisol จึงไม่ใช่ตัวแรก · hydrocortisone ขนาดสูงมีฤทธิ์ mineralocorticoid พอ",
-      "MDCU78 RoB ทารกน้ำตาล 37 มีอาการ: เว็บตอบ hydrocortisone แต่ถ้าถามว่าให้สิ่งใดเป็นอย่างแรกสุดเมื่อน้ำตาลต่ำมีอาการ dextrose มีเหตุผลกว่า (ไฟล์ไม่มีคีย์ และช้อยเป็น 25% dextrose ซึ่งเข้มเกินสำหรับทารก)"
+      "MDCU78 RoB ทารกน้ำตาล 37 มีอาการ: ตอบ <b>IV dextrose ก่อน</b> แล้วตามด้วย hydrocortisone (ไฟล์ไม่มีคีย์ · ช้อยเป็น 25% dextrose แต่ของจริงในทารกใช้ D10W)"
      ],
      "members": [
       "MDCU78|RoA|25",

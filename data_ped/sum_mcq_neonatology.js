@@ -78,7 +78,7 @@ SUMM.push({
      "asked": [
       "C/S จาก cord prolapse, polyhydramnios, เขียวทันที barrel chest + <b>scaphoid abdomen</b> crackles ข้างขวา หัวใจเลื่อน → <b>CDH</b>",
       "น้ำคร่ำขี้เทาข้น เขียว หัวใจได้ยินชัดด้านขวา ท้องแฟบ → <b>CDH</b> ไม่ใช่ MAS",
-      "โจทย์ cord prolapse เดียวกันแต่<b>ไม่มี scaphoid abdomen</b> Apgar 6 → 4 (MDCU77 RoD) → เว็บตามคีย์ <b>severe perinatal asphyxia</b>"
+      "โจทย์ cord prolapse เดียวกันแต่<b>ไม่มี scaphoid abdomen</b> Apgar 6 → 4 (MDCU77 RoD) → เว็บตอบ <b>CDH</b> เช่นกัน (คีย์ในไฟล์ตอบ severe perinatal asphyxia)"
      ],
      "pattern": [
       "Bochdalek ซ้าย ~85% → ลำไส้ในอก, lung hypoplasia + PPHN",
@@ -86,7 +86,7 @@ SUMM.push({
       "HIE: ≥ 36 สัปดาห์ &lt; 6 ชม. moderate–severe → therapeutic hypothermia 33.5 °C 72 ชม."
      ],
      "pearls": [
-      "คำตอบขัดกันข้ามปี: ชุด cord prolapse + polyhydramnios + barrel chest ตอบ <b>CDH ใน MDCU71, 75, 78</b> แต่ <b>asphyxia ใน MDCU77 RoD</b> — polyhydramnios ไม่เข้ากับ asphyxia จึงควรเลือก CDH ถ้ามี scaphoid abdomen / หัวใจเลื่อน / เสียงหายใจลดข้างเดียว",
+      "ชุด cord prolapse + polyhydramnios + barrel chest ตอบ <b>CDH ทุกปี</b> (คีย์ MDCU77 RoD ตอบ asphyxia แต่ polyhydramnios ไม่เข้ากับ asphyxia) · scaphoid abdomen / หัวใจเลื่อน / เสียงหายใจลดข้างเดียวยิ่งยืนยัน",
       "Tension pneumothorax: ทรุดเร็ว transilluminate บวก ไม่มี polyhydramnios"
      ],
      "members": [
@@ -953,7 +953,7 @@ SUMM.push({
      "trend": "1–3 สัปดาห์ อาเจียน Na ต่ำ K สูง ผิวคล้ำ",
      "asked": [
       "2 สัปดาห์ genitalia กำกวม คลำ gonad ไม่ได้ ผิวคล้ำ Na 125 K 7.0 HCO3 14 → <b>IV hydrocortisone</b>",
-      "CAH ที่รู้อยู่ ซึม jittery DTX 37 Na 124 K 6.8 → <b>IV stress-dose hydrocortisone</b>",
+      "CAH ที่รู้อยู่ ซึม jittery DTX 37 Na 124 K 6.8 → <b>IV dextrose ก่อน</b> แล้วตามด้วย hydrocortisone",
       "46,XX clitoromegaly + ผิวคล้ำ อาเจียน → <b>CAH (21-hydroxylase deficiency)</b>",
       "3 สัปดาห์ ชัก ขาดน้ำ Na 110–120 K 7.8 glucose 30–40 ผิวคล้ำ (หญิงกำกวม หรือ<b>ชาย genitalia ปกติ</b>) → <b>CAH</b>",
       "1 สัปดาห์ ambiguous + อาเจียน → lab ที่คาด = <b>17-OHP สูง</b>"
@@ -965,7 +965,7 @@ SUMM.push({
      ],
      "pearls": [
       "fludrocortisone กินไม่ใช่คำตอบใน crisis · K สูงมักลงเองเมื่อได้น้ำ + hydrocortisone อย่าให้ insulin ตอนน้ำตาลต่ำ",
-      "เคส DTX 37: ช้อย dextrose เป็น <b>25%</b> ซึ่งไม่ใช้ในทารก เว็บจึงตอบ hydrocortisone; ถ้าช้อยเป็น D10W 2 mL/kg และถาม “อย่างแรก” ให้คิดถึง dextrose ก่อน",
+      "เคส DTX 37 มีอาการ: dextrose มาก่อน แม้ช้อยเขียน <b>25%</b> (ของจริงในทารกใช้ D10W 2–5 mL/kg)",
       "MDCU68 คีย์สองชุดขัดกับ isolated hypoaldosteronism — น้ำตาลต่ำ + ผิวคล้ำ = ขาด cortisol ด้วย จึงเป็น CAH",
       "แยก pyloric stenosis: K ต่ำ Cl ต่ำ alkalosis"
      ],

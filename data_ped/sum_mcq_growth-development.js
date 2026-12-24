@@ -270,7 +270,6 @@ SUMM.push({
       "ช่วงที่เพื่อนพุ่ง กราฟจะห่างเส้นชั่วคราว ไม่ใช่ GH deficiency"
      ],
      "members": [
-      "MDCU78|RoD|44",
       "MDCU77|RoA|79",
       "MDCU77|RoD|12.2",
       "MDCU75|RoD|52",
@@ -362,7 +361,8 @@ SUMM.push({
      "trend": "แยกจาก CDGP ด้วย bone age",
      "asked": [
       "10 ปี โตตาม P3 ตลอด velocity ปกติ พ่อ 158 แม่ 148 bone age = อายุ → ตอบ<b>familial short stature</b>",
-      "15 ปี P3 MPH ก็ P3 velocity และ puberty ปกติ → ตอบ<b>bone age = chronological age</b>"
+      "15 ปี P3 MPH ก็ P3 velocity และ puberty ปกติ → ตอบ<b>bone age = chronological age</b>",
+      "กราฟเด็กชายเตี้ยราว P3 พุ่งที่ 12–13 ปี เข้าหา MPH → ตอบ<b>เริ่ม puberty ตามปกติ</b> (ช้อยอื่นเป็นลักษณะ CDGP)"
      ],
      "pattern": [
       "<b>Familial</b>: bone age = อายุจริง · puberty ตรงเวลา · final height เตี้ยตาม MPH",
@@ -376,7 +376,8 @@ SUMM.push({
      "members": [
       "MDCU76|RoB|20",
       "MDCU66|RoB|P2.13",
-      "MDCU77|RoX|96"
+      "MDCU77|RoX|96",
+      "MDCU78|RoD|44"
      ]
     },
     {
