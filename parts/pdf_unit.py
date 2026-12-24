@@ -5,7 +5,7 @@ import os
 R=os.path.dirname(os.path.dirname(os.path.abspath(__file__)))+'/'
 F='/tmp/fs/'
 L_=sys.argv[1]; nums=sys.argv[2].split(','); out=sys.argv[3]
-TITLE={'L24':'L24 Genitourinary tumors','L25':'L25 Gut obstruction','L26':'L26 Brain Tumors','L27':'L27 Cerebrovascular Disease','L29':'L29 Common problems in Pediatric Surgery','L30':'L30 Urolithiasis','L31':'L31 UTI + STD','L32':'L32 Common pediatric urologic problems','L38':'L38 Craniofacial Anomalies and Cleft Lip and Palate','L33.2':'L33.2 URO · Prostate Cancer','L33.1':'L33.1 URO · Benign Prostatic Hyperplasia','L37':'L37 PLASTIC · Cancer of Oral Cavity','L34':'L34 COLO · Colorectal Cancer'}[L_]
+TITLE={'L24':'L24 Genitourinary tumors','L25':'L25 Gut obstruction','L99.08':'L99.08 Brain Tumors','L99.07':'L99.07 Cerebrovascular Disease','L27':'L27 Common problems in Pediatric Surgery','L99.05':'L99.05 Urolithiasis','L99.06':'L99.06 UTI + STD','L28':'L28 Common pediatric urologic problems','L34':'L34 Craniofacial Anomalies and Cleft Lip and Palate','L29.2':'L29.2 URO · Prostate Cancer','L29.1':'L29.1 URO · Benign Prostatic Hyperplasia','L33':'L33 PLASTIC · Cancer of Oral Cavity','L30':'L30 COLO · Colorectal Cancer'}[L_]
 Q={}
 import glob
 for f in glob.glob(R+'parts/fill/'+L_.lower()+'_r*.json'): Q.update(json.load(open(f,encoding='utf-8')))

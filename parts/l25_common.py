@@ -1,4 +1,4 @@
-"""helper สร้างข้อ Unit L25 Gut obstruction แบบ 78/Gen Sx (ต้นแบบ L28) — ไฟล์สไลด์เดียว (jodx78 · 74 หน้า)
+"""helper สร้างข้อ Unit L25 Gut obstruction แบบ 78/Gen Sx (ต้นแบบ L26) — ไฟล์สไลด์เดียว (jodx78 · 74 หน้า)
 from l25_common import mk, save · mk(Q, n, pages, stem=…, opts=[…], interp=…, why=…, wrong={…}, trap=…, summary=[…], opinion=…, mnemonic=…, guide=…, variants=[…])
 pages = เลขหน้าสไลด์ (int) · ans/tags จาก parts/L25_orig.json (PLAN) · notes/kimg/src จาก parts/notes_L25_pages.py · ห้ามใช้หน้า 1 (วัตถุประสงค์) 74 (ปิดท้าย)"""
 import json, os, sys

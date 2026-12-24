@@ -1,4 +1,4 @@
-"""helper สร้างข้อ Unit L24 แบบ 78/Gen Sx (ต้นแบบ L28/L23)
+"""helper สร้างข้อ Unit L24 แบบ 78/Gen Sx (ต้นแบบ L26/L23)
 from l24_common import mk, save · mk(Q, n, pages, stem=…, opts=[…], interp=…, why=…, wrong={…}, trap=…, summary=[…], opinion=…, mnemonic=…, guide=…, variants=[…])
 pages = เลขหน้าสไลด์ (int) หรือ 'sN' = หน้าชีท · ans/tags จาก parts/L24_orig.json (กำหนดล่วงหน้าตาม PLAN) · notes/kimg/src สร้างจาก parts/notes_L24_pages.py"""
 import json, os, sys

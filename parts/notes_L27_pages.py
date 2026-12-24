@@ -1,8 +1,8 @@
-# ตัวพิมพ์ครบทั้งหน้า + รูปในสไลด์ + ลายมือ/ไฮไลต์ ของ L27 Cerebrovascular Disease (Subspe · term 10 ธ.ค. 2026)
-# สไลด์ L27_Cerebrovascular_Disease_jodx78.pdf (68 หน้า สไลด์ละหน้า · นพ.ปกฤษณ์ จิตตภิรมย์ศักดิ์ หน่วยประสาทศัลยศาสตร์ รพ.จุฬาฯ)
-#   ไฮไลต์เหลือง/ม่วง/น้ำตาล + ลายมือน้ำเงินเข้ม (ไทย+อังกฤษ) + ดาวแดงวาดมือ (p6, p8, p16, p20, p28, p62) → รูป img/l27_p<N>.jpg (1100 px · เบลอแถบชื่อบนฟิล์ม p50, p52)
-#   p12 (ตาราง MRI signal ของ ICH) มีกากบาทแดง × + ลายมือ "(ไม่ท่อง)" → ถือเป็น ❌ ไม่ออก (ไม่ใช้ใน Unit round)
-# PG[N] = (ตัวพิมพ์, รูปในสไลด์ หรือ None, ลายมือ + ไฮไลต์) — parts/notes_pg/L27/*.json
+# ตัวพิมพ์ครบทั้งหน้า + รูปในสไลด์ + ลายมือ/ไฮไลต์ ของ L27 Common problems in Pediatric Surgery (Subspe · term 28 พ.ย. 2026)
+# 2 ไฟล์ของสไลด์ชุดเดียวกัน (42 สไลด์ เรียง 1:1 · Nimmita Srisan, MD · 2025/2026):
+#   ไฟล์ 79 = L29_PED_01_Common_Problems_in_PedSx_79.pdf (handout 4 สไลด์/หน้า + ลายมือ) → รูป img/l27h_p<N>.jpg (ครอปทีละสไลด์)
+#   ไฟล์ 78 = L29_Common_Ped_Surg_78.pdf (1 สไลด์/หน้า + ไฮไลต์ม่วง + ลายมือ) → รูป img/l27_p<N>.jpg
+# PG[N] = (ตัวพิมพ์, รูปในสไลด์ หรือ None, ลายมือ/ไฮไลต์ไฟล์ 78, ลายมือ/ไฮไลต์ไฟล์ 79) — parts/notes_pg/L27/*.json
 import json as _j, glob as _g, os as _o
 PG = {}
 for _f in sorted(_g.glob(_o.path.join(_o.path.dirname(_o.path.abspath(__file__)), 'notes_pg', 'L27', '*.json'))):

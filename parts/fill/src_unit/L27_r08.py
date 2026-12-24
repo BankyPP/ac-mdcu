@@ -1,159 +1,328 @@
-import sys; sys.path.insert(0,'/home/claude/ac-mdcu/parts')
+import sys,json,os; sys.path.insert(0,'/home/claude/ac-mdcu/parts')
 from l27_common import mk, save
-Q={}
-G_AHA="Greenberg SM, et al. 2022 Guideline for the Management of Patients With Spontaneous ICH: AHA/ASA. Stroke 2022;53:e282–e361"
-G_HART="Hart RG, et al. Avoiding central nervous system bleeding during antithrombotic therapy. Stroke 2005;36:1588–1593"
-G_GRIS="Grisold W, Oberndorfer S, Struhal W. Stroke and cancer: a review. Acta Neurol Scand 2009;119:1–16"
-G_FUJ="Fujii Y, et al. Hematoma enlargement in spontaneous intracerebral hemorrhage. J Neurosurg 1994;80:51–57"
-G_GRE="Greenberg MS. Handbook of Neurosurgery, 10th ed. 2023"
-mk(Q,71,[30],
-stem="A 72-year-old man with atrial fibrillation is reviewing antithrombotic options. Based on annual rates of intracerebral hemorrhage, which regimen carries the highest risk?",
-opts=["Aspirin alone at any dose","Warfarin at INR 2.5 plus aspirin","Aspirin plus clopidogrel","No antithrombotic drug, background risk only","Warfarin alone at a target INR of 2.5"],
-interp="AF เลือกยา → ถาม regimen ที่<b>อัตรา ICH ต่อปีสูงสุด</b> ต้องรู้ลำดับตาราง Hart 2005: ไม่ได้ยา 0.15% → aspirin 0.2% → aspirin+clopidogrel 0.3% → warfarin 0.3–0.6% → <b>warfarin+aspirin 0.5–1.0%</b>",
-why="สไลด์ Medications/Coagulopathy (Hart RG, Stroke 2005) ให้อัตรา ICH ต่อปี: ประชากรทั่วไปอายุราว 70 ปี <b>0.15%/y</b> · aspirin ใน AF 0.2%/y · aspirin + clopidogrel ใน AF 0.3%/y · warfarin (INR 2.5) ใน AF 0.3–0.6%/y · <b>warfarin (INR 2.5) + aspirin 0.5–1.0%/y</b> ซึ่งสูงที่สุด · หลักคือความเสี่ยงสะสมเมื่อเพิ่มยา: ยาต้านเกล็ดเลือดตัวเดียวเพิ่มน้อย สองตัวเพิ่มอีก ยาต้านการแข็งตัวของเลือดเพิ่มมากกว่า และการรวม anticoagulant กับ antiplatelet เพิ่มมากที่สุด ทั้งยังเพิ่มเลือดออกในทางเดินอาหาร · ในทางปฏิบัติจึงเลี่ยงการให้ aspirin ร่วม warfarin ใน AF ถ้าไม่มีข้อบ่งชี้ชัด เช่น เพิ่งใส่ coronary stent · ภาพ CT ในสไลด์เป็นเลือดออกหลายตำแหน่งในผู้ที่ได้ยา · สไลด์หน้า 30 <b>\"Warfarin (INR 2.5) plus aspirin 0.5–1.0%/y\"</b>",
-wrong={"A":"Aspirin ตัวเดียวเพิ่ม ICH เพียงเล็กน้อยจาก 0.15% เป็นราว 0.2%/y ใน AF · ไม่มีสถานการณ์ใดที่ aspirin เดี่ยวเสี่ยง ICH สูงกว่า regimen ที่มียาต้านการแข็งตัวของเลือด เพราะยาต้านเกล็ดเลือดตัวเดียวรบกวน hemostasis น้อยที่สุด",
-"C":"Aspirin + clopidogrel ใน AF 0.3%/y ต่ำกว่า warfarin + aspirin · ไม่มีสถานการณ์ใดที่ยาต้านเกล็ดเลือดสองตัวเสี่ยง ICH สูงกว่า warfarin ร่วม aspirin เพราะการยับยั้งทั้ง coagulation cascade และเกล็ดเลือดรบกวนมากกว่า",
-"D":"ไม่ได้ยาใดมีความเสี่ยงพื้นฐาน 0.15%/y ต่ำที่สุดในตาราง แม้จะเพิ่มความเสี่ยง ischemic stroke · ไม่มีสถานการณ์ใดที่การไม่ให้ยาเสี่ยง ICH มากที่สุด เพราะยาทุกกลุ่มในตารางเพิ่มความเสี่ยงจากระดับพื้นฐานนี้",
-"E":"Warfarin เดี่ยวที่ INR 2.5 เสี่ยง 0.3–0.6%/y ใน AF ต่ำกว่าการให้ aspirin ร่วม · ไม่มีสถานการณ์ใดที่ warfarin เดี่ยวเสี่ยงสูงกว่า warfarin + aspirin ที่ INR เดียวกัน เพราะ aspirin ซ้อนกลไกยับยั้งเกล็ดเลือดเข้าไปอีก"},
-trap="ช้อย E (warfarin เดี่ยว) กับ C (ยาต้านเกล็ดเลือดสองตัว) ดูเสี่ยงสูงทั้งคู่ · ตารางแสดงว่าความเสี่ยง<b>สะสมเมื่อรวมยาต่างกลุ่ม</b> → <b>anticoagulant + antiplatelet</b> สูงสุด 0.5–1.0%/y",
-summary=["อัตรา ICH ต่อปีสูงสุด = warfarin (INR 2.5) + aspirin 0.5–1.0%/y (สไลด์หน้า 30)","ลำดับใน AF: ไม่ได้ยา 0.15 → aspirin 0.2 → aspirin+clopidogrel 0.3 → warfarin 0.3–0.6 → warfarin+aspirin 0.5–1.0","ผู้ป่วย cerebrovascular disease เสี่ยงสูงกว่า AF ในทุก regimen (เช่น warfarin 0.4–1.0%/y)","เลี่ยง aspirin ร่วม anticoagulant ถ้าไม่มีข้อบ่งชี้ชัด เช่น เพิ่งใส่ coronary stent","DOAC ทำให้ ICH น้อยกว่า warfarin ราวครึ่งหนึ่ง → เป็นยาแรกใน AF ปัจจุบัน","ICH จากยาต้านการแข็งตัวของเลือดก้อนใหญ่และโตต่อนาน → ต้อง reverse ทันที"],
-opinion="เห็นด้วยกับคำตอบ B ความมั่นใจสูง — ตรงตารางสไลด์หน้า 30 จาก Hart 2005 · ตัวเลขเป็นยุค warfarin ปัจจุบัน AF ส่วนใหญ่ใช้ DOAC ซึ่ง ICH ต่ำกว่า แต่หลักว่าการรวมยาต่างกลุ่มเพิ่มความเสี่ยงยังใช้ได้",
-mnemonic="<b>‘ยิ่งซ้อนยา ยิ่งเลือดออก’ — warfarin + aspirin อยู่บนสุดของบันได</b>",
-guide=G_HART+"; Joglar JA, et al. 2023 ACC/AHA/ACCP/HRS Guideline for the Diagnosis and Management of Atrial Fibrillation. Circulation 2024;149:e1–e156",
-variants=["ผู้ป่วย AF ที่มี coronary disease คงที่และกิน DOAC → ไม่เพิ่ม aspirin เพราะเลือดออกเพิ่มโดยไม่ลด stroke","ผู้ป่วย AF ไม่มีข้อห้าม → เลือก DOAC มากกว่า warfarin เพราะ ICH น้อยกว่า","ผู้ป่วยกิน warfarin ที่ INR สูงเกินเป้า → ความเสี่ยง ICH เพิ่มชัดเมื่อ INR เกินราว 4","ผู้ป่วยหลัง ischemic stroke กิน aspirin + clopidogrel นานเกิน 90 วัน → เลือดออกเพิ่มโดยประโยชน์ไม่เพิ่ม"])
-mk(Q,72,[30],
-stem="A 70-year-old woman on warfarin for atrial fibrillation presents 2 hours after onset of right hemiparesis. CT shows a 25-mL left putaminal hemorrhage, and INR is 4.5. What is the most urgent management?",
-opts=["Repeat CT at 24 hours before deciding on any reversal","Stop warfarin and give 4-factor PCC with intravenous vitamin K","Hold warfarin and give oral vitamin K, rechecking INR the next day","Transfuse platelets to counteract the antithrombotic effect","Fresh frozen plasma at 15 mL per kg instead of PCC"],
-interp="ICH ขณะกิน <b>warfarin INR 4.5</b> มาใน 2 ชม. → ถามการจัดการเร่งด่วน ต้องรู้ว่า warfarin-ICH ก้อน<b>โตต่อนาน</b> ต้อง<b>หยุดยาและ reverse ทันที</b>ด้วย <b>4F-PCC + vitamin K IV</b>",
-why="สไลด์หน้านี้แสดงว่า warfarin เพิ่มอัตรา ICH ต่อปีเป็น <b>0.3–0.6%/y</b> ใน AF เทียบกับ 0.15%/y ของประชากรทั่วไป และภาพ CT เป็นเลือดออกในผู้ที่ได้ยา · ICH จาก warfarin ก้อนมักใหญ่กว่าและ<b>โตต่อนานกว่า</b> ICH ทั่วไป อัตราตายสูง ยิ่ง INR สูงยิ่งเสี่ยง · จึงต้อง<b>หยุดยาและ reverse ทันที</b>: AHA/ASA 2022 แนะนำ <b>4-factor PCC</b> (เป้า INR &lt; 1.3 ภายในไม่กี่นาที) ร่วม <b>vitamin K 10 mg IV</b> เพื่อไม่ให้ INR กลับขึ้นเมื่อ PCC หมดฤทธิ์ · FFP ได้ผลช้า ต้องปริมาณมาก เสี่ยง volume overload จึงใช้เมื่อไม่มี PCC · ร่วมกับคุมความดันเป้า SBP 140 · สไลด์หน้า 30 <b>\"Warfarin (INR 2.5): Atrial fibrillation 0.3–0.6%/y\"</b>",
-wrong={"A":"การรอ CT ซ้ำก่อน reverse ปล่อยให้ก้อนโตต่อในช่วงที่แก้ไขได้ · ไม่มีสถานการณ์ใดที่ควรรอดูก้อนก่อน reverse ใน ICH ที่ INR สูงจาก warfarin เพราะ hematoma expansion เกิดเร็วและเป็นปัจจัยตายที่แก้ไขได้",
-"C":"Vitamin K ทางปากใช้เวลาเป็นวันกว่า INR จะลด ไม่ทันก้อนโต · จะถูกถ้าผู้ป่วยกิน warfarin มี INR 12 โดยไม่มีเลือดออกเลย ซึ่งหยุดยา ให้ vitamin K ทางปากขนาดต่ำ แล้วตรวจ INR ซ้ำวันถัดไป",
-"D":"Platelet transfusion ไม่แก้ฤทธิ์ warfarin ซึ่งยับยั้ง vitamin K–dependent factors · ไม่มีสถานการณ์ใดที่ให้เกล็ดเลือดเพื่อ reverse warfarin เพราะยาไม่ได้ทำให้เกล็ดเลือดต่ำหรือทำงานผิดปกติ",
-"E":"FFP แก้ INR ได้แต่ช้า ต้องปริมาณมาก และเสี่ยง volume overload · จะถูกถ้าผู้ป่วย ICH จาก warfarin อยู่ในโรงพยาบาลที่ไม่มี PCC จึงให้ FFP ร่วม vitamin K IV ระหว่างรอส่งต่อ"},
-trap="สไลด์ส่วนการรักษาและตำราเก่าใช้ <b>FFP</b> จึงชวนเลือก · แนวทางปัจจุบันเลือก <b>4F-PCC</b> ที่แก้ INR ได้ในไม่กี่นาทีโดยไม่ต้องให้สารน้ำมาก และต้องให้ <b>vitamin K IV</b> คู่กันเสมอ",
-summary=["ICH + warfarin INR สูง → หยุดยา + 4F-PCC + vitamin K 10 mg IV ทันที","Warfarin-ICH ก้อนใหญ่และโตต่อนานกว่า ICH ทั่วไป → reverse คือการลด expansion","Warfarin (INR 2.5) เพิ่ม ICH เป็น 0.3–0.6%/y ใน AF (สไลด์หน้า 30)","FFP ช้า ปริมาณมาก เสี่ยง volume overload → ใช้เมื่อไม่มี PCC","Vitamin K IV ป้องกัน INR rebound หลัง PCC หมดฤทธิ์","DOAC: dabigatran → idarucizumab · factor Xa inhibitor → andexanet alfa หรือ 4F-PCC"],
-opinion="เห็นด้วยกับคำตอบ B ความมั่นใจสูง — สไลด์ส่วนการรักษาเขียนให้ FFP ตามแนวทางเก่า แต่ AHA/ASA ICH 2022 แนะนำ 4F-PCC ร่วม vitamin K IV เพราะ INR กลับปกติเร็วกว่าและก้อนโตน้อยกว่า FFP (INCH trial)",
-mnemonic="<b>‘Warfarin เลือดออก → PCC + K (IV)’ — เร็วทั้งคู่ ทันก้อนโต</b>",
-guide=G_AHA+"; Steiner T, et al. FFP versus PCC for warfarin-related ICH (INCH). Lancet Neurol 2016;15:566–573",
-variants=["ผู้ป่วยกิน dabigatran มี ICH → idarucizumab","ผู้ป่วยกิน apixaban มี ICH ภายใน 12 ชม. → andexanet alfa หรือ 4F-PCC","ผู้ป่วยได้ unfractionated heparin infusion แล้วเกิด ICH → หยุดยาและให้ protamine sulfate","ผู้ป่วย ICH จาก warfarin หลัง reverse แล้ว → ทบทวนการเริ่มยาต้านลิ่มเลือดใหม่ราว 1–2 สัปดาห์ตามความเสี่ยง"])
-mk(Q,73,[31,32],
-stem="A 58-year-old man who had a melanoma excised 2 years ago presents with headache and confusion. Non-contrast CT shows three hemorrhagic lesions at the gray-white junction with edema disproportionate to their size. What is the most appropriate next investigation?",
-opts=["Catheter angiography to search for a ruptured aneurysm","Contrast-enhanced MRI of the brain","Lumbar puncture for cerebrospinal fluid cytology","MRI susceptibility sequence alone to count microbleeds","Repeat non-contrast CT in 6 hours to assess expansion"],
-interp="ประวัติ <b>melanoma</b> + ICH <b>หลายก้อน</b>ที่รอยต่อ gray–white + <b>บวมเกินขนาดก้อน</b> → สงสัย hemorrhagic metastasis ถามการตรวจขั้นต่อไป ต้องรู้ลายมือ \"เห็น blood + ก้อนกลม → ส่ง CT c̄ contrast\" (หรือ MRI ฉีดสี)",
-why="ลายมือเหนือสไลด์ Tumors เขียนว่า <b>เห็น blood + ก้อนกลม ๆ → ส่ง CT c̄ contrast</b> และแบ่ง primary กับ <b>2° (พบเยอะกว่า 1° มาก) e.g. metas from melanoma, renal cell</b> · สไลด์ระบุกลไก <b>hemorrhage into metastasis</b> เป็นตัวแดง · รายการ secondary มี melanoma, lung, renal cell, choriocarcinoma, germ cell และลายมือหน้าถัดไปย้ำให้<b>ซักประวัติว่ามี tumor มาก่อน</b> · คำใบ้ของเลือดออกในเนื้องอกคือหลายก้อน อยู่รอยต่อ gray–white บวมรอบก้อนมากตั้งแต่แรก และตำแหน่งไม่เข้ากับ hypertensive ICH · MRI ฉีด gadolinium ไวที่สุดในการเห็นเนื้องอกที่ enhance และก้อนเล็กอื่น ๆ ใช้วางแผนผ่าตัดหรือ radiosurgery · สไลด์หน้า 31 <b>\"B. Hemorrhage into metastasis\"</b>",
-wrong={"A":"Angiography หา aneurysm หรือ AVM ซึ่งให้ SAH หรือ ICH ก้อนเดียว ไม่ใช่หลายก้อนพร้อมบวมมาก · จะถูกถ้าผู้ป่วยปวดหัวรุนแรงทันที CT พบเลือดใน basal cistern และ CTA ไม่ชัดว่ามีถุงโป่งที่ anterior communicating artery",
-"C":"การเจาะหลังในผู้ที่มีหลายก้อนและบวมเสี่ยง herniation และ cytology ไม่บอก parenchymal metastasis · จะถูกถ้าผู้ป่วยมะเร็งปวดหัวร่วม cranial nerve palsy หลายเส้น MRI ไม่มี mass effect สงสัย leptomeningeal carcinomatosis",
-"D":"SWI นับ microbleeds ใช้กับ CAA หรือ hypertensive arteriopathy แต่ไม่แยกเนื้องอกจากเลือด · จะถูกถ้าหญิงอายุ 78 ปีไม่มีความดันสูงมี lobar ICH ซ้ำ และต้องหา lobar microbleeds ตาม Boston criteria",
-"E":"CT ซ้ำใช้ดู hematoma expansion แต่ไม่ตอบว่ามีเนื้องอกหรือไม่ · จะถูกถ้าผู้ป่วยความดันสูงมี ICH ก้อนเดียวที่ putamen ทำ CT ภายในชั่วโมงแรก และต้องติดตามว่าก้อนโตหรือไม่"},
-trap="ภาพเป็นก้อนเลือดจึงชวนไปหาสาเหตุทางหลอดเลือด · แต่<b>ประวัติ melanoma + หลายก้อน + บวมเกินขนาด</b>ชี้ hemorrhage into metastasis ซึ่งต้อง<b>ฉีดสี</b>ให้เห็นเนื้องอกที่ซ่อนอยู่ใต้เลือด",
-summary=["เลือดออก + ก้อนกลมหรือหลายก้อน + บวมมาก → CT หรือ MRI ฉีดสี (ลายมือหน้า 31)","Secondary พบมากกว่า primary มาก: melanoma, renal cell, lung, choriocarcinoma, germ cell, thyroid","Primary ที่เลือดออกบ่อย: pituitary adenoma, glioblastoma, oligodendroglioma","ซักประวัติมะเร็งเดิมทุกราย (ลายมือหน้า 32)","กลไกเลือดออกอื่นในผู้ป่วยมะเร็ง: coagulation disorder, leukemia, sinus thrombosis, emboli, neoplastic aneurysm","Lung ให้จำนวนเลือดออกรวมมากเพราะกระจายมาสมองบ่อยที่สุด แม้อัตราเลือดออกต่อก้อนต่ำกว่า melanoma"],
-opinion="เห็นด้วยกับคำตอบ B ความมั่นใจสูง — ตรงลายมือสไลด์หน้า 31 ที่ให้ฉีดสีเมื่อเห็นเลือดร่วมก้อน · ในทางปฏิบัติ MRI ฉีดสีไวกว่า CT ฉีดสี และ AHA/ASA ICH 2022 แนะนำ MRI เมื่อสงสัยเนื้องอกหรือสาเหตุอื่นที่ไม่ใช่ความดัน",
-mnemonic="<b>‘MR CT’ — Melanoma, Renal cell, Choriocarcinoma, Thyroid มะเร็งที่ชอบเลือดออกในสมอง</b>",
-guide=G_GRIS+"; "+G_AHA,
-variants=["ผู้ป่วยมะเร็งไตมี ICH ก้อนเดียวรอบบวมมาก → renal cell metastasis ชนิดที่เลือดออกบ่อย","ผู้ป่วย AML เกล็ดเลือดต่ำมาก มีเลือดออกเป็นหย่อมหลายตำแหน่ง → patchy hemorrhage จาก leukemia และ coagulopathy","ชายอายุ 65 ปี ICH ก้อนเดียว MRI ฉีดสีพบขอบ enhance หนาไม่เรียบ → glioblastoma ที่เลือดออก","ผู้ป่วยมะเร็งเต้านมปวดหัว ชัก มีเลือดออกที่ cortex ติด sagittal sinus → cerebral venous sinus thrombosis"])
-mk(Q,74,[31,32],
-stem="A 27-year-old woman who had a molar pregnancy evacuated 4 months ago presents with seizures. CT shows multiple hemorrhagic brain lesions, chest radiograph shows several lung nodules, and serum β-hCG is markedly elevated. Which tumor is most likely?",
-opts=["Hemorrhagic glioblastoma","Metastatic choriocarcinoma","Pituitary adenoma with apoplexy","Metastatic renal cell carcinoma","Primary central nervous system lymphoma"],
-interp="หญิงหลัง<b>ครรภ์ไข่ปลาอุก</b> มี ICH <b>หลายก้อน</b> ก้อนในปอด และ <b>β-hCG สูงมาก</b> → ถามชนิดมะเร็ง ต้องรู้ว่า <b>choriocarcinoma</b> อยู่ในรายการ secondary ที่เลือดออกบ่อยมาก",
-why="สไลด์ Tumors แบ่งเนื้องอกที่ทำให้ ICH เป็น primary และ <b>secondary</b> ซึ่งรายการมี melanoma, lung, renal cell, <b>choriocarcinoma</b>, germ cell และ hematologic malignancies · ลายมือเน้นว่า <b>2° พบเยอะกว่า 1° มาก</b> และให้<b>ซักประวัติว่า tumor มาก่อน</b> · choriocarcinoma เป็น gestational trophoblastic neoplasia ที่ตามหลังครรภ์ไข่ปลาอุก แท้ง หรือคลอดปกติได้ trophoblast รุกล้ำหลอดเลือดโดยธรรมชาติ จึงกระจายทางเลือดไปปอดก่อนแล้วไปสมอง และก้อนในสมองเลือดออกบ่อยมาก · <b>β-hCG สูงมาก</b>เป็นทั้งตัววินิจฉัยและตัวติดตาม · โรคนี้ตอบสนองต่อเคมีบำบัดดีมากแม้มี brain metastasis · สไลด์หน้า 32 <b>\"Secondary: Melanoma · Lung · Renal cell · Choriocarcinoma\"</b>",
-wrong={"A":"Glioblastoma เป็น primary tumor ที่เลือดออกได้ แต่มักก้อนเดียว อายุมากกว่า และไม่ทำให้ β-hCG สูง · จะถูกถ้าชายอายุ 65 ปีมี focal deficit ค่อย ๆ แย่ลง MRI พบก้อนเดียวขอบ enhance หนาไม่เรียบมีเนื้อตายและเลือดออกตรงกลาง",
-"C":"Pituitary apoplexy เป็นเลือดออกในก้อนที่ sella ทำให้ปวดหัวทันทีและตามัว ไม่ใช่ก้อนหลายตำแหน่งในสมอง · จะถูกถ้าชายมีปวดหัวรุนแรงทันที ตามัวสองข้าง หนังตาตก และ MRI พบก้อนเลือดใน sella",
-"D":"Renal cell carcinoma เลือดออกบ่อยแต่ไม่สัมพันธ์กับการตั้งครรภ์และไม่ทำให้ β-hCG สูงมาก · จะถูกถ้าชายอายุ 60 ปีปัสสาวะเป็นเลือด มีก้อนที่ไต และมีก้อนเลือดออกในสมองที่บวมรอบก้อนมาก",
-"E":"Primary CNS lymphoma มักอยู่รอบ ventricle enhance สม่ำเสมอ และเลือดออกน้อย · จะถูกถ้าผู้ป่วยติดเชื้อ HIV มีก้อน periventricular enhance สม่ำเสมอหลายก้อน และ CSF พบ EBV DNA"},
-trap="หญิงอายุน้อยมี ICH หลายก้อนชวนคิดถึง eclampsia หรือ venous thrombosis หลังคลอด · คำใบ้คือ<b>ครรภ์ไข่ปลาอุก + ก้อนในปอด + β-hCG สูงมาก</b> ซึ่งชี้ choriocarcinoma ที่กระจายและเลือดออกง่าย",
-summary=["หลังครรภ์ไข่ปลาอุก แท้ง หรือคลอด + ICH หลายก้อน + β-hCG สูง → choriocarcinoma metastasis","Choriocarcinoma รุกล้ำหลอดเลือด → กระจายทางเลือดไปปอดก่อนแล้วไปสมอง และเลือดออกบ่อยมาก","Secondary tumor ที่เลือดออก (สไลด์หน้า 32): melanoma, lung, renal cell, choriocarcinoma, germ cell","Germ cell tumor ของอัณฑะก็หลั่ง β-hCG และเลือดออกในสมองได้","β-hCG ใช้ทั้งวินิจฉัยและติดตามการรักษา","ตอบสนองต่อเคมีบำบัดดีมากแม้มี brain metastasis → ไม่ถือว่าเป็นระยะสุดท้าย"],
-opinion="เห็นด้วยกับคำตอบ B ความมั่นใจสูง — choriocarcinoma อยู่ในรายการ secondary สไลด์หน้า 32 · ข้อนี้ต้องใช้ความรู้ประกอบเรื่อง β-hCG และครรภ์ไข่ปลาอุก ซึ่งช่วยวินิจฉัยโรคที่รักษาหายได้ด้วยเคมีบำบัดแม้กระจายไปสมอง",
-mnemonic="<b>‘ไข่ปลาอุก + ปอด + สมองเลือดออก + hCG พุ่ง = chorio’</b>",
-guide="Ngan HYS, et al. FIGO cancer report 2021: Diagnosis and management of gestational trophoblastic disease. Int J Gynaecol Obstet 2021;155 Suppl 1:86–93; "+G_GRIS,
-variants=["ชายอายุ 25 ปีมีก้อนอัณฑะ ก้อนในปอด ICH หลายก้อน β-hCG สูงมาก → nonseminomatous germ cell tumor ที่มี choriocarcinoma","หญิงหลังคลอด 1 สัปดาห์ปวดหัว ชัก มีเลือดออกที่ cortex ติด sagittal sinus → cerebral venous sinus thrombosis","หญิงหลังดูดครรภ์ไข่ปลาอุก β-hCG ไม่ลดลงตามนัด → gestational trophoblastic neoplasia ต้องหาการกระจายรวมถึงสมอง"])
-mk(Q,75,[31,32],
-stem="A 52-year-old man has a sudden severe headache, vomiting, bitemporal visual loss and right ptosis. CT shows a hyperdense mass expanding the sella turcica. Which underlying tumor most often causes this event?",
-opts=["Metastatic melanoma to the pituitary stalk","Craniopharyngioma","Meningioma of the tuberculum sellae","Glioma of the optic chiasm","Pituitary adenoma"],
-interp="ปวดหัวรุนแรง<b>ทันที</b> + ตามัว bitemporal + <b>หนังตาตก</b> + ก้อนเลือดขยาย <b>sella</b> → pituitary apoplexy ถามเนื้องอกต้นเหตุ ต้องรู้ว่าส่วนใหญ่คือ <b>pituitary adenoma</b> ซึ่งเป็น primary tumor ตัวแรกในรายการ",
-why="สไลด์ Tumors แสดงกลไกเลือดออกในผู้ป่วยเนื้องอกเป็นภาพ และข้อ <b>I. Pituitary apoplexy</b> ชี้ตำแหน่งที่ sella · หน้าถัดมารายการ <b>primary</b> เริ่มด้วย <b>pituitary adenoma</b> ซึ่งลายมือยกตัวอย่างไว้ว่า <b>1° e.g. pituitary tumor, glioblastoma</b> · pituitary apoplexy คือเลือดออกหรือขาดเลือดเฉียบพลันใน pituitary adenoma (มักเป็น nonfunctioning macroadenoma ที่ไม่รู้มาก่อน) ก้อนขยายทันทีจึงกด chiasm ทำให้ตามัวแบบ bitemporal และกด cavernous sinus ทำให้ CN III palsy · อาการปวดหัวทันทีคล้าย SAH จึงหลอกง่าย · ต้องรีบให้ <b>hydrocortisone</b> เพราะ adrenal insufficiency เฉียบพลันอันตรายถึงตาย และผ่าตัดทาง transsphenoidal เมื่อตามัวรุนแรงหรือแย่ลง · สไลด์หน้า 32 <b>\"Primary: Pituitary adenoma\"</b>",
-wrong={"A":"Metastasis ไป pituitary พบน้อยและมักทำให้ diabetes insipidus มากกว่าเลือดออกเฉียบพลัน · จะถูกถ้าผู้ป่วยมะเร็งเต้านมระยะแพร่กระจายมีปัสสาวะมากกระหายน้ำ และ MRI พบก้อนหนาที่ pituitary stalk",
-"B":"Craniopharyngioma อยู่เหนือ sella มี cyst และหินปูน อาการค่อยเป็นค่อยไปและพบในเด็กบ่อย · จะถูกถ้าเด็กอายุ 8 ปีตัวเตี้ย ตามัวแบบ bitemporal ช้า ๆ และ CT พบก้อน suprasellar ที่มี cyst และแคลเซียม",
-"C":"Meningioma ของ tuberculum sellae โตช้าและทำให้ตามัวค่อยเป็นค่อยไป เลือดออกเฉียบพลันพบน้อย · จะถูกถ้าหญิงวัยกลางคนตามัวข้างเดียวช้า ๆ เป็นปี และ MRI พบก้อน enhance สม่ำเสมอมี dural tail เหนือ sella",
-"D":"Optic pathway glioma เป็นเนื้องอกของเด็กที่สัมพันธ์กับ NF1 และโตช้า · จะถูกถ้าเด็กที่มี café-au-lait spots หลายจุดตามัวและตาโปน และ MRI พบ optic nerve และ chiasm หนาตัว"},
-trap="ปวดหัวรุนแรงทันทีพร้อมอาเจียนชวนคิดถึง <b>SAH จาก aneurysm</b> และ CN III palsy ยิ่งชวนคิดถึง PComm aneurysm · แต่<b>ตามัว bitemporal + ก้อนขยาย sella</b> ชี้ pituitary apoplexy ซึ่งเกิดใน <b>adenoma</b>",
-summary=["Pituitary apoplexy = เลือดออกหรือขาดเลือดเฉียบพลันใน pituitary adenoma (primary tumor)","อาการ: ปวดหัวทันที อาเจียน ตามัว bitemporal, ophthalmoplegia (CN III บ่อยสุด), ซึม","รักษาเร่งด่วน: hydrocortisone ขนาด stress ก่อน เพราะ adrenal insufficiency เฉียบพลัน","Transsphenoidal decompression เมื่อตามัวรุนแรง แย่ลง หรือซึมลง","Primary tumor ที่เลือดออก: pituitary adenoma, glioblastoma, oligodendroglioma, hemangiopericytoma, meningioma","แยกจาก PComm aneurysm: ภาพเห็นก้อนใน sella และตามัวแบบ bitemporal"],
-opinion="เห็นด้วยกับคำตอบ E ความมั่นใจสูง — pituitary apoplexy และ pituitary adenoma อยู่ในสไลด์หน้า 31 และ 32 · ข้อนี้หลอกด้วยอาการคล้าย SAH การนึกถึงได้เร็วสำคัญเพราะต้องให้ steroid ก่อนผลฮอร์โมนกลับมา",
-mnemonic="<b>‘ปวดหัวฟ้าผ่า + ตาพร่าด้านนอก + ก้อนใน sella = apoplexy → สเตียรอยด์ก่อน’</b>",
-guide="Rajasekaran S, et al. UK guidelines for the management of pituitary apoplexy. Clin Endocrinol 2011;74:9–20; "+G_GRIS,
-variants=["หญิงหลังคลอดตกเลือดมาก ไม่มีน้ำนม ประจำเดือนไม่มา → Sheehan syndrome ต่อมใต้สมองขาดเลือดโดยไม่มีก้อนมาก่อน","ผู้ป่วย pituitary apoplexy ความดันต่ำ โซเดียมต่ำ → ให้ hydrocortisone ทันทีก่อนรอผลฮอร์โมน","ปวดหัวทันที CN III palsy ม่านตาขยาย แต่ไม่มีก้อนใน sella และลานสายตาปกติ → PComm aneurysm"])
-mk(Q,76,[33],
-stem="A 60-year-old man with months of pulsatile tinnitus develops a left frontal lobar hemorrhage. Angiography shows meningeal arteries draining directly into a dilated cortical vein at the dura. What are the diagnosis and its mechanism of bleeding?",
-opts=["Pial AVM rupturing at an intranidal aneurysm","Cavernous malformation leaking from slow-flow sinusoids","Dural AV fistula with cortical venous hypertension","Carotid-cavernous fistula with orbital venous congestion","Developmental venous anomaly with a thrombosed collector vein"],
-interp="เสียงฟู่ในหู<b>ตามชีพจร</b> + <b>lobar ICH</b> + angiogram <b>meningeal artery ต่อตรงเข้า cortical vein</b> → ถาม dx และกลไก ต้องรู้ว่าเป็น <b>dural AV fistula</b> ที่เลือดแดงความดันสูงเข้า vein → vein ตึงแตก",
-why="สไลด์ Dural Arteriovenous Fistula แสดง CT เลือดออกเล็กใน frontal lobe ซึ่งลายมือเขียนว่า <b>lobar hemorrhage</b> และ angiogram ที่แขนงหลอดเลือดแดงของเยื่อหุ้มสมองต่อตรงเข้า vein ที่โป่งคดเคี้ยว ลายมือบนภาพเขียน <b>รอยรั่ว at เยื่อหุ้มสมอง</b> · กลไกตามลายมือคือ <b>abnormal vss → decongest เข้า vein → vein ตึง: แตก</b> เลือดแดงความดันสูงไหลย้อนเข้า cortical vein ซึ่งผนังบาง เกิด venous hypertension แล้วแตกเป็น lobar ICH · cortical venous reflux เป็นตัวบอกความเสี่ยงเลือดออก (Borden II–III, Cognard IIb ขึ้นไป) ซึ่งต้องปิดรอยรั่วด้วย embolization หรือผ่าตัด · เสียงฟู่ตามชีพจรเกิดเมื่อรอยรั่วอยู่ใกล้ transverse–sigmoid sinus · สไลด์หน้า 33 <b>\"Dural Arteriovenous Fistula\"</b>",
-wrong={"A":"Pial AVM มี nidus ในเนื้อสมองที่รับเลือดจาก pial artery ไม่ใช่ meningeal artery ที่ dura · จะถูกถ้าชายอายุ 25 ปีมี lobar ICH และ angiography พบ nidus ใน parietal lobe ที่รับเลือดจาก MCA ร่วมถุงโป่งภายใน nidus",
-"B":"Cavernoma flow ช้า angiography ปกติ และไม่ทำให้เกิดเสียงฟู่ · จะถูกถ้าหญิงอายุน้อยมีอาการเดี๋ยวดีเดี๋ยวแย่ angiography ปกติ และ MRI SWI พบก้อน popcorn ขอบดำ",
-"D":"Carotid-cavernous fistula ระบายเลือดเข้า superior ophthalmic vein ทำให้ตาโปนตาแดง ไม่ได้มาด้วย lobar ICH · จะถูกถ้าผู้ป่วยหลังศีรษะกระแทกมีตาโปนเต้นตามชีพจร chemosis และได้ยินเสียงฟู่ที่ตา",
-"E":"DVA เป็นหลอดดำปกติแปรผันไม่มีเลือดแดงเข้าโดยตรง เลือดออกพบน้อยและมักจากหลอดดำอุดตัน · จะถูกถ้าผู้ป่วยมี venous infarct ที่มีเลือดออก และ MRI พบหลอดดำรูปร่มที่มีลิ่มเลือดใน collector vein"},
-trap="ช้อย A กับ C เป็น AV shunt ทั้งคู่ · คำที่ตัดสินคือ <b>meningeal artery + รอยรั่วที่ dura</b> (dAVF) ซึ่งไม่มี nidus ในเนื้อสมอง และเลือดออกจาก <b>vein ที่ตึง</b> ไม่ใช่จาก artery",
-summary=["dAVF = dural artery ต่อตรงเข้า sinus หรือ cortical vein ที่ dura (ลายมือ: รอยรั่ว at เยื่อหุ้มสมอง)","กลไก ICH: เลือดแดงเข้า vein → venous hypertension → vein ตึงแตก → lobar hemorrhage","Cortical venous reflux = เสี่ยงเลือดออกสูง (Borden II–III, Cognard IIb ขึ้นไป) → ต้องรักษา","อาการ: pulsatile tinnitus (transverse–sigmoid), ICH, venous congestion ทำให้ชักหรือสมองเสื่อม","มักเกิดภายหลัง สัมพันธ์กับ sinus thrombosis, บาดเจ็บ หรือผ่าตัด","รักษา: endovascular embolization หรือผ่าตัดตัด draining vein"],
-opinion="เห็นด้วยกับคำตอบ C ความมั่นใจสูง — ตรงภาพและลายมือสไลด์หน้า 33 · สิ่งที่ควรเพิ่มคือการดู cortical venous reflux บน angiography เพราะเป็นตัวตัดสินว่าต้องปิดรอยรั่วหรือเฝ้าดูได้",
-mnemonic="<b>‘dAVF = แดงรั่วที่ dura → ดำตึง → แตก’</b>",
-guide="Gross BA, Du R. The natural history of cerebral dural arteriovenous fistulae. Neurosurgery 2012;71:594–603; "+G_GRE,
-variants=["dAVF ที่ transverse sinus ระบายเข้า sinus อย่างเดียว ไม่มี cortical venous reflux อาการแค่เสียงฟู่ → เฝ้าดูได้ (Borden I)","ผู้ป่วยหลัง cerebral venous sinus thrombosis มีเสียงฟู่ในหูตามชีพจรขึ้นใหม่ → นึกถึง dAVF ที่เกิดภายหลัง","dAVF ที่มี cortical venous reflux แม้ยังไม่เคยเลือดออก → ควรรักษาด้วย embolization หรือผ่าตัด"])
-mk(Q,77,[35,36],
-stem="A 64-year-old man with hypertension has CT 45 minutes after symptom onset showing a 12-mL thalamic hemorrhage. During which period after onset is hematoma growth most likely?",
-opts=["Between 2 and 4 hours","Between 4 and 6 hours","Within the first hour","After 6 hours, once edema starts","Between 1 and 2 hours"],
-interp="ICH ที่ CT เร็ว <b>45 นาที</b>หลังเริ่มอาการ → ถามช่วงเวลาที่ก้อน<b>โตบ่อยที่สุด</b> ต้องรู้ตาราง Fujii: <b>0–1 ชม. 26.1%</b> แล้วลดลงเรื่อย ๆ จน &gt; 6 ชม. 1.4%",
-why="ตาราง Progression of Hematoma (Fujii, J Neurosurg 1994) แสดงอุบัติการณ์ก้อนโตตามเวลาที่ทำ CT แรก: <b>0–1 ชม. 26.1%</b> · &gt;1–2 ชม. 14.8% · &gt;2–4 ชม. 9.0% · &gt;4–6 ชม. 8.8% · <b>&gt;6 ชม. 1.4%</b> (รวม 14.3%) · ภาพ CT ของ Qureshi เทียบ 1 ชม. กับ 6 ชม. เห็นก้อนเล็กที่ thalamus โตจนทะลุ ventricle และลายมืออธิบาย <b>ใน first 6 hr → มี hematoma growth → เบียด cell ข้าง ๆ = แตกตาม</b> จนความดันในกะโหลกสูงพอจึงหยุด · ดังนั้นยิ่ง CT เร็วยิ่งเสี่ยงก้อนโต และชั่วโมงแรกเสี่ยงที่สุด ซึ่งเป็นเหตุผลที่ต้องคุมความดันและ reverse ยาต้านลิ่มเลือดเร็ว และทำ CT ซ้ำเมื่ออาการแย่ลง · สไลด์หน้า 36 <b>\"0–1 → 35 / 99 / 134 / 26.1%\"</b>",
-wrong={"A":"ช่วง 2–4 ชม. อุบัติการณ์ลดเหลือ 9.0% ราวหนึ่งในสามของชั่วโมงแรก · ไม่มีสถานการณ์ใดที่ช่วงนี้เสี่ยงก้อนโตมากที่สุด เพราะตารางแสดงอุบัติการณ์ลดลงต่อเนื่องตามเวลาหลังเริ่มอาการ",
-"B":"ช่วง 4–6 ชม. ใกล้เคียงช่วง 2–4 ชม. ที่ 8.8% ยังโตได้แต่ต่ำกว่าชั่วโมงแรกมาก · ไม่มีสถานการณ์ใดที่ช่วงนี้มีอุบัติการณ์สูงสุด เพราะก้อนโตส่วนใหญ่เกิดก่อนความดันในกะโหลกจะสูงพอกดจุดเลือดออก",
-"D":"หลัง 6 ชม. ก้อนแทบไม่โต (1.4%) สิ่งที่เพิ่มคือ edema รอบก้อน · ไม่มีสถานการณ์ใดที่ช่วงนี้เป็นช่วงก้อนโตบ่อยที่สุด เพราะแม้ ICH จากยาต้านการแข็งตัวของเลือดที่โตได้นานกว่า ก็ยังโตมากที่สุดในชั่วโมงแรก ๆ",
-"E":"ช่วง 1–2 ชม. อุบัติการณ์ 14.8% สูงเป็นอันดับสองแต่ต่ำกว่าชั่วโมงแรกเกือบครึ่ง · ไม่มีสถานการณ์ใดที่ช่วงนี้สูงกว่าชั่วโมงแรก เพราะหลอดเลือดรอบก้อนแตกตามมากที่สุดทันทีหลังเริ่มเลือดออก"},
-trap="ลายมือพูดถึง <b>~6 hr</b> บ่อยจึงชวนเลือกช่วงใกล้ 6 ชม. · แต่ 6 ชม. คือ<b>ช่วงสิ้นสุด</b>ของการโต ส่วนช่วงที่โตบ่อยที่สุดคือ<b>ชั่วโมงแรก</b> 26.1%",
-summary=["Hematoma growth บ่อยที่สุดในชั่วโมงแรก 26.1% (สไลด์หน้า 36)","ลดลงตามเวลา: 1–2 ชม. 14.8% · 2–4 ชม. 9.0% · 4–6 ชม. 8.8% · &gt; 6 ชม. 1.4%","กลไก (ลายมือหน้า 35): ก้อนเบียดหลอดเลือดข้าง ๆ แตกตาม จน ICP สูงพอจึงหยุด ~6 ชม.","ก้อนโตพบราว 1/4 ของผู้ป่วย · เป็นตัวทำนายตายและพิการที่แก้ไขได้","ป้องกัน: คุมความดันเร็ว, reverse ยาต้านลิ่มเลือด, CT ซ้ำเมื่ออาการแย่ลง","CTA spot sign บ่งชี้ความเสี่ยงก้อนโตสูง"],
-opinion="เห็นด้วยกับคำตอบ C ความมั่นใจสูง — ตรงตารางสไลด์หน้า 36 และภาพหน้า 35 · ข้อมูลรุ่นใหม่ยืนยันว่าก้อนโตส่วนใหญ่เกิดในไม่กี่ชั่วโมงแรก ซึ่งเป็นเหตุผลของการรักษาแบบเร่งด่วนเหมือน ischemic stroke",
-mnemonic="<b>‘ชั่วโมงทอง = ชั่วโมงก้อนโต’ — 26 → 15 → 9 → 9 → 1</b>",
-guide=G_FUJ+"; "+G_AHA,
-variants=["ผู้ป่วย ICH ที่ CTA พบ spot sign ในก้อน → เสี่ยงก้อนโตสูง ต้องเฝ้าระวังใกล้ชิด","ผู้ป่วย ICH มาถึงภายใน 1 ชม. → คุมความดันให้ถึงเป้าเร็วเพื่อลดโอกาสก้อนโต","ICH ขณะกิน warfarin → ก้อนโตได้นานถึง 12–24 ชม. ต่างจาก ICH ทั่วไป","ICH ที่มีเลือดออกเข้า ventricle ร่วมตั้งแต่แรก → พยากรณ์แย่กว่าและเสี่ยง hydrocephalus"])
-mk(Q,78,[35,36],
-stem="A 66-year-old woman with a putaminal hemorrhage arrives 10 hours after symptom onset. She takes no antithrombotic drug, and her CT shows a stable hematoma. What is her approximate risk of further hematoma growth?",
-opts=["About 26%, as in the first hour","About 14%, the overall average of all patients","About 1%","About 9%, as at 2 to 6 hours","Over 50%, because edema is beginning"],
-interp="ICH มาถึง <b>10 ชม.</b>หลังเริ่มอาการ ไม่มียาต้านลิ่มเลือด → ถามโอกาสก้อนโตต่อ ต้องรู้ตัวเลข<b>&gt; 6 ชม. = 1.4%</b> (วงกลมในตาราง) และป้ายม่วง \"ถ้า 6 hr ผ่านไปก็ไม่โต\"",
-why="ตาราง Fujii วงกลมแถว <b>&gt;6 ชม.</b> ซึ่งมีก้อนโตเพียง 1 ใน 74 ราย <b>1.4%</b> ต่างจากชั่วโมงแรก 26.1% · ลายมือหน้า Qureshi อธิบายว่าก้อนโต<b>ใน first 6 hr</b> แล้วหยุดเพราะ ICP สูงจน<b>ขยายไม่ได้ ∵ มี skull ปิดไว้</b> และป้ายม่วงสรุปว่า <b>ถ้า 6 hr ผ่านไปก็ไม่โต = ไม่น่าโตแล้ว แต่ก็อาจบวมได้</b> · ผู้ป่วยที่มาหลัง 6 ชม.โดยไม่มี coagulopathy จึงมีโอกาสก้อนโตต่อราว 1% สิ่งที่ต้องเฝ้าระวังแทนคือ perihematomal edema ซึ่งเพิ่มมากในวันที่ 3–7 และ hydrocephalus · ยกเว้นผู้ที่ได้ warfarin หรือ DOAC ซึ่งก้อนโตได้นานกว่า · สไลด์หน้า 36 <b>\"&gt;6 → 1 / 73 / 74 / 1.4%\"</b>",
-wrong={"A":"26% คือโอกาสเมื่อทำ CT ภายในชั่วโมงแรก ไม่ใช่ที่ 10 ชม. · จะถูกถ้าผู้ป่วย ICH ที่ไม่ได้กินยาต้านลิ่มเลือดทำ CT ครั้งแรกภายใน 45 นาทีหลังเริ่มอาการ ซึ่งเป็นช่วงที่ก้อนโตบ่อยที่สุด",
-"B":"14% เป็นค่าเฉลี่ยของผู้ป่วยทุกช่วงเวลารวมกัน ไม่ใช่ของผู้ที่มาหลัง 6 ชม. · ไม่มีสถานการณ์ใดที่ใช้ค่าเฉลี่ยรวมแทนความเสี่ยงของผู้ที่รู้เวลาเริ่มอาการแน่นอน เพราะความเสี่ยงลดลงชัดตามเวลา",
-"D":"ราว 9% คือช่วง 2–6 ชม. ซึ่งผ่านมาแล้ว · จะถูกถ้าผู้ป่วย ICH ที่ไม่ได้กินยาต้านลิ่มเลือดมาถึงโรงพยาบาลและทำ CT ครั้งแรกที่ 3 ชม.หลังเริ่มอาการ",
-"E":"หลัง 6 ชม. ก้อนแทบไม่โต สิ่งที่เพิ่มคือ edema รอบก้อน · ไม่มีสถานการณ์ใดที่ edema ทำให้ hematoma growth เกินครึ่ง เพราะ edema เป็นน้ำในเนื้อสมองรอบก้อน ไม่ใช่เลือดที่ออกเพิ่ม"},
-trap="ป้ายม่วงเขียนว่า<b>อาจบวมได้</b> จึงชวนคิดว่าก้อนยังโต · แต่การบวมคือ <b>edema รอบก้อน</b> ส่วนตัวก้อนหลัง 6 ชม. โตเพียง <b>1.4%</b>",
-summary=["มาหลัง 6 ชม. โดยไม่มี coagulopathy → โอกาสก้อนโตต่อ ~1% (1.4% · สไลด์หน้า 36)","ป้ายม่วง: 6 ชม. ผ่านไปไม่โต = ไม่น่าโตแล้ว แต่อาจบวมได้","หลัง 6 ชม. เฝ้าระวัง perihematomal edema (สูงสุดราววันที่ 3–7) และ hydrocephalus","ยกเว้น ICH จาก warfarin หรือ DOAC → ก้อนโตได้นานกว่า ต้อง reverse","เวลาเริ่มอาการกำหนดความเสี่ยง: ยิ่ง CT เร็วยิ่งเสี่ยงก้อนโต","ICP ที่สูงขึ้นช่วยกดจุดเลือดออกให้หยุด (ลายมือ: มี skull ปิดไว้)"],
-opinion="เห็นด้วยกับคำตอบ C ความมั่นใจสูง — ตรงวงกลมในตารางสไลด์หน้า 36 และป้ายม่วงหน้า 35 · ข้อควรระวังคือตัวเลขนี้มาจากผู้ป่วยที่ไม่ได้ยาต้านการแข็งตัวของเลือด ผู้ที่ได้ยาต้องถือว่ายังเสี่ยงและ reverse ทันที",
-mnemonic="<b>‘พ้น 6 ชม. ก้อนพัก แต่สมองยังบวม’</b>",
-guide=G_FUJ+"; "+G_AHA,
-variants=["ผู้ป่วย ICH ที่มาหลัง 6 ชม.แล้วซึมลงวันที่ 4 ก้อนขนาดเดิม → perihematomal edema","ผู้ป่วยกิน apixaban มี ICH มาถึงที่ 8 ชม. → ยังเสี่ยงก้อนโต ต้อง reverse","ผู้ป่วย thalamic ICH ซึมลงวันที่ 2 ร่วมเลือดใน ventricle → acute hydrocephalus ต้องทำ EVD"])
-mk(Q,79,[35,36],
-stem="A 58-year-old man has CT 1 hour after onset showing a small left thalamic hemorrhage. Five hours later he becomes drowsy and his hemiparesis worsens. What is the most likely cause of the deterioration?",
-opts=["Hematoma expansion","Perihematomal edema reaching its peak","Cerebral vasospasm of the middle cerebral artery","Ischemic infarction of the surrounding brain","Postictal state after a nonconvulsive seizure"],
-interp="CT <b>1 ชม.</b> ก้อนเล็กที่ thalamus แล้ว<b>ซึมลงที่ 5 ชม.</b> → ถามสาเหตุที่น่าจะเป็นที่สุด ต้องรู้ว่าช่วง <b>6 ชม.แรก</b> คือช่วงก้อนโต (ภาพ Qureshi 1 vs 6 ชม.)",
-why="CT สองช่วงเวลาของผู้ป่วยหนึ่งรายในสไลด์ Progression of Hematoma (Qureshi, NEJM 2001) แสดงก้อนเล็กที่ thalamus ติด internal capsule ที่ <b>1 hour</b> แล้วโตมากที่ <b>6 hours</b> จนทะลุเข้า ventricle และดันเส้นกลาง · ลายมือเขียน <b>ช่วงที่ hematoma growth</b> และ <b>(พบได้ ~1/4 ของคนไข้)</b> · ตาราง Fujii ยืนยันว่า CT ภายใน 1 ชม. มีก้อนโต 26.1% สูงสุด · การซึมลงและอ่อนแรงมากขึ้นภายใน 6 ชม.แรกจึงอธิบายด้วยก้อนโตหรือแตกเข้า ventricle มากที่สุด ต้องทำ CT ซ้ำทันที คุมความดัน และประเมิน hydrocephalus · ส่วน edema รอบก้อนมากสุดในหลายวันต่อมา · สไลด์หน้า 35 <b>\"1 hour · 6 hours\"</b>",
-wrong={"B":"Perihematomal edema เพิ่มช้าและสูงสุดราววันที่ 3–7 ไม่ใช่ใน 5 ชม.แรก · จะถูกถ้าผู้ป่วย ICH ที่ basal ganglia ทรงตัวดีสามวันแล้วซึมลงวันที่ 4 และ CT พบก้อนขนาดเดิมแต่บวมรอบก้อนมากขึ้นดันเส้นกลาง",
-"C":"Vasospasm เป็นภาวะแทรกซ้อนของ aneurysmal SAH ในวันที่ 4–14 ไม่ใช่ thalamic ICH ในชั่วโมงแรก · จะถูกถ้าผู้ป่วย aSAH ที่ปิด aneurysm แล้วมีแขนอ่อนแรงใหม่วันที่ 7 และ transcranial Doppler พบความเร็ว MCA สูง",
-"D":"เนื้อสมองรอบก้อนแย่ลงจากการถูกกดและ edema มากกว่าขาดเลือด · ไม่มีสถานการณ์ใดที่ infarct รอบก้อนเป็นสาเหตุที่น่าจะเป็นที่สุดของการแย่ลงใน 6 ชม.แรกหลัง ICH เพราะช่วงนี้ก้อนโตพบบ่อยกว่ามาก",
-"E":"ชักเกิดหลัง ICH ได้โดยเฉพาะ lobar แต่ thalamic ICH ชักน้อยและไม่อธิบายอ่อนแรงมากขึ้น · จะถูกถ้าผู้ป่วย lobar ICH ที่ cortex ซึมลงแบบเป็น ๆ หาย ๆ ก้อนขนาดเดิม และ EEG พบ nonconvulsive seizure"},
-trap="Edema และชักเป็นเหตุแย่ลงที่พบได้จริง · แต่<b>เวลา 5 ชม.หลังเริ่มอาการ</b>คือช่วงที่ก้อนโต (~1/4) ภาพ Qureshi จึงเป็นคำตอบ ส่วน edema มากสุดหลายวันต่อมา",
-summary=["ซึมลงหรืออ่อนแรงมากขึ้นภายใน 6 ชม.แรก → hematoma expansion จนกว่าจะพิสูจน์ได้ว่าไม่ใช่","ภาพ Qureshi: thalamic ICH 1 ชม. → 6 ชม. ก้อนโตทะลุ ventricle (สไลด์หน้า 35)","ก้อนโตพบราว 1/4 ของผู้ป่วย (ลายมือ)","ทำ CT ซ้ำทันที · คุมความดัน · reverse ยา · ประเมิน IVH และ hydrocephalus","Thalamic ICH อยู่ชิด ventricle → แตกเข้า ventricle และ hydrocephalus บ่อย","สาเหตุแย่ลงในวันต่อมา: edema (วันที่ 3–7), hydrocephalus, ชัก"],
-opinion="เห็นด้วยกับคำตอบ A ความมั่นใจสูง — ตรงภาพและลายมือสไลด์หน้า 35 กับตารางหน้า 36 · ในทางปฏิบัติ GCS ลดลงตั้งแต่ 2 แต้มหรือ NIHSS แย่ลงในวันแรกควรทำ CT ซ้ำทันที เพราะผลเปลี่ยนการรักษา",
-mnemonic="<b>‘ซึมในหกชั่วโมง = ก้อนโต · ซึมหลังสามวัน = บวม’</b>",
-guide="Qureshi AI, et al. Spontaneous intracerebral hemorrhage. N Engl J Med 2001;344:1450–1460; "+G_AHA,
-variants=["ผู้ป่วย thalamic ICH ซึมลงวันแรก ก้อนขนาดเดิมแต่ ventricle ขยาย → acute hydrocephalus ต้องทำ EVD","ผู้ป่วย ICH ที่กิน warfarin ซึมลงใน 3 ชม.แรก → ก้อนโต ต้อง reverse ทันทีพร้อม CT ซ้ำ","ผู้ป่วย ICH ที่ทำ CT ครั้งแรกภายใน 30 นาที → นัด CT ซ้ำภายใน 24 ชม. แม้อาการคงที่"])
-mk(Q,80,[37],
-stem="On CT, an intracerebral hematoma measures 6 cm in its largest diameter and 4 cm perpendicular to it on the slice with the largest area. It appears on 10 consecutive slices of 5-mm thickness. What is the estimated hematoma volume using the ABC/2 method?",
-opts=["30 mL","120 mL","600 mL","24 mL","60 mL"],
-interp="ก้อน A 6 cm · B 4 cm · ปรากฏ 10 slice หนา 5 mm → ถามปริมาตร ต้องใช้สูตร <b>A × B × C / 2</b> โดย C = จำนวน slice × ความหนา<b>เป็น cm</b> = 10 × 0.5 = 5 cm",
-why="สไลด์ Volume ให้สูตร <b>Volume (cc) = A × B × C / 2</b> โดย A คือเส้นผ่านศูนย์กลางยาวสุดบน slice ที่ก้อนใหญ่สุด B ตั้งฉากกับ A และ C คือความสูงของก้อน = <b>จำนวน slice × ความหนา (cm)</b> · คำนวณ C = 10 × 0.5 cm = 5 cm ดังนั้นปริมาตร = 6 × 4 × 5 / 2 = <b>60 mL</b> · ลายมือบอกว่าสูตรนี้<b>มาจาก 4/3 πr³</b> คือประมาณก้อนเป็นทรงรี (π/6 × A × B × C) แล้วปัด π เป็น 3 จึงเหลือหาร 2 · ป้ายม่วงให้รายงานก้อนเลือดครบ: lobe, โครงสร้างที่เกี่ยว, ข้าง, ขนาด และ volume · ปริมาตรใช้ใน ICH score (≥ 30 mL ได้ 1 แต้ม) และตัดสินผ่าตัด เช่น cerebellar ICH ≥ 15 mL · สไลด์หน้า 37 <b>\"Volume (cc) = A × B × C / 2\"</b>",
-wrong={"A":"30 mL ได้เมื่อใช้ C ครึ่งหนึ่งของความจริงหรือหาร 2 ซ้ำ · จะถูกถ้าก้อนอีกรายมี A 6 cm และ B 4 cm แต่ปรากฏเพียง 5 slice หนา 5 mm ซึ่ง C = 2.5 cm",
-"B":"120 mL คือผลเมื่อลืมหาร 2 · จะถูกถ้าก้อนอีกรายมี A 8 cm, B 6 cm และปรากฏ 10 slice หนา 5 mm ซึ่ง 8 × 6 × 5 / 2 = 120 mL",
-"C":"600 mL เกิดจากใช้ C เป็น mm (50) แทน cm · ไม่มีสถานการณ์ใดที่ได้ค่านี้จากสูตรที่ใช้ถูก เพราะสูตรกำหนดทุกค่าเป็น cm และปริมาตรนี้ใกล้ครึ่งหนึ่งของปริมาตรกะโหลกทั้งหมด",
-"D":"24 mL ได้เมื่อนับความสูงก้อนเพียง 2 cm · จะถูกถ้าก้อนอีกรายมี A 6 cm และ B 4 cm แต่ปรากฏเพียง 4 slice หนา 5 mm ซึ่ง C = 2 cm"},
-trap="จุดผิดบ่อยมีสองจุด: ลืมแปลง <b>slice thickness เป็น cm</b> (5 mm = 0.5 cm) และลืม<b>หาร 2</b> · ทำ C ก่อนเสมอ = จำนวน slice × ความหนา (cm)",
-summary=["ICH volume = A × B × C / 2 (สไลด์หน้า 37)","A = เส้นยาวสุดบน slice ที่ก้อนใหญ่สุด · B = ตั้งฉาก A · C = จำนวน slice × ความหนา (cm)","มาจากปริมาตรทรงรี π/6 × A × B × C โดยปัด π ≈ 3 (ลายมือ: 4/3 πr³)","รายงานก้อนเลือด: lobe, โครงสร้างที่เกี่ยว, ข้าง, ขนาด, volume (ป้ายม่วง)","ICH score: volume ≥ 30 mL = 1 แต้ม · ปริมาตรเป็นตัวทำนายตาย 30 วันที่สำคัญ","Cerebellar ICH ≥ 15 mL หรือกดก้านสมองหรือ hydrocephalus → ผ่าตัด (AHA 2022)"],
-opinion="เห็นด้วยกับคำตอบ E ความมั่นใจสูง — ตรงสูตรสไลด์หน้า 37 · ABC/2 ประมาณเกินเล็กน้อยในก้อนรูปร่างไม่สม่ำเสมอ เช่น ICH จากยาต้านการแข็งตัวของเลือด แต่ใช้ได้รวดเร็วข้างเตียงและเป็นมาตรฐานในงานวิจัย",
-mnemonic="<b>‘ABC หาร 2 — C ต้องเป็น cm’</b>",
-guide="Kothari RU, et al. The ABCs of measuring intracerebral hemorrhage volumes. Stroke 1996;27:1304–1305; Hsieh PC, et al. Neurol Clin 2006;24:745–764",
-variants=["ICH supratentorial GCS 7 volume 35 mL มี IVH อายุ 82 ปี → ICH score 4","ก้อนรูปร่างไม่สม่ำเสมอจากยาต้านการแข็งตัวของเลือด → ABC/2 มักประมาณเกิน ใช้ planimetry ถ้าต้องการค่าแม่น","ICH volume มากกว่า 60 mL ร่วม GCS ≤ 8 → อัตราตาย 30 วันสูงมากราว 90%"])
-save(Q,'parts/fill/l27_r08.json')
+OUT='parts/fill/l27_r08.json'
+Q=json.load(open('/home/claude/ac-mdcu/'+OUT)) if os.path.exists('/home/claude/ac-mdcu/'+OUT) else {}
+G_BA="""Holcomb and Ashcraft's Pediatric Surgery 7th ed. (2020) — Biliary atresia; Tam PKH et al. Biliary atresia. Nat Rev Dis Primers 2024;10:47"""
+G_CC="""Holcomb and Ashcraft's Pediatric Surgery 7th ed. (2020) — Choledochal cyst; Soares KC et al. Pediatric choledochal cysts: diagnosis and current management. Pediatr Surg Int 2017;33:637–650"""
+ONLY=[int(x) for x in sys.argv[1:]]
+def want(n): return not ONLY or n in ONLY
+
+# ---------- 71 ----------
+if want(71): mk(Q, 71, [28, 41],
+stem="""A 75-day-old girl has had jaundice since 2 weeks of age with acholic stools. Intraoperative cholangiography confirms biliary atresia. The liver is firm but not nodular, the spleen is not palpable, and there is no ascites. Liver biopsy shows bridging fibrosis without cirrhosis. Her parents ask whether surgery is still worthwhile because she is older than 60 days. What is the most appropriate management?""",
+opts=["Evaluation for primary liver transplantation",
+"Ursodeoxycholic acid with bilirubin monitoring",
+"High-dose corticosteroids as sole therapy",
+"Kasai portoenterostomy without delay",
+"Percutaneous transhepatic biliary drainage"],
+interp="""ทารก 75 วัน BA ยืนยันด้วย IOC ตับยังไม่แข็ง ไม่มี ascites ไม่มีม้ามโต → ถามการรักษาเมื่ออายุเลย 60 วัน ต้องรู้ว่า 60 วันไม่ใช่เส้นห้ามทำ Kasai และ primary transplant ใช้เมื่อตับแข็งแล้ว""",
+why="""อายุตอนทำ <b>Kasai portoenterostomy (KPE)</b> เป็นปัจจัยที่แก้ไขได้สำคัญสุด เพราะ BA เป็นการอักเสบและพังผืดที่<b>ลุกลามต่อเนื่อง</b> ยิ่งช้าท่อเล็กที่ porta hepatis ยิ่งฝ่อ · แต่ <b>&lt;60 วันคือเป้าที่ดีที่สุด ไม่ใช่เส้นตัด</b> — ผ่าหลัง 60 หรือ 90 วัน อัตราหายเหลืองและ native-liver survival ลดลงเป็นขั้น แต่ยังมีส่วนหนึ่งที่ระบายน้ำดีได้ และช่วยเลื่อนการปลูกถ่ายจนเด็กโตขึ้น · ข้อบ่งชี้ <b>primary liver transplantation</b> (ข้าม Kasai) คือมาช้าร่วมกับ <b>cirrhosis ชัด ascites portal hypertension หรือ synthetic failure</b> ซึ่งโจทย์ไม่มี · จึง<b>ทำ KPE ทันที</b> ไม่รอต่อ เพราะทุกสัปดาห์ fibrosis เพิ่ม · steroid และ UDCA เป็นยาเสริมหลังผ่า ไม่แทนการผ่า · สไลด์หน้า 28 <b>"Time to KPE"</b> <b>"As early as possible, &lt;60 days"</b>""",
+wrong={
+"A":"""Primary transplant ใช้เมื่อมาช้าและตับแข็งแล้ว — ราย&#8203;นี้ยังไม่มี cirrhosis หรือ portal hypertension การข้าม KPE เสียโอกาสรอดด้วยตับตัวเอง · จะถูกถ้าทารก BA อายุ 130 วัน ตับแข็งเป็นปุ่ม มี ascites ม้ามโต INR สูง""",
+"B":"""UDCA ช่วยการไหลของน้ำดีเมื่อท่อเปิดอยู่ และใช้เสริมหลัง Kasai — ใน BA ท่อตันเป็นพังผืด ยาไม่ทำให้ท่อเปิด การรอดู bilirubin เสียเวลาทอง · จะถูกถ้าทารก 10 สัปดาห์ที่ IOC เห็นท่อน้ำดีเปิดตลอดสาย cholestasis จาก parenteral nutrition""",
+"C":"""Steroid ขนาดสูงหลัง Kasai ไม่เพิ่มการหายเหลืองหรือ native-liver survival (START trial, JAMA 2014) และให้เดี่ยวไม่แก้ท่อที่ตัน · จะถูกถ้าเด็ก 8 ปีตับอักเสบ ANA และ ASMA บวก IgG สูง biopsy เป็น interface hepatitis""",
+"E":"""PTBD ระบายท่อในตับที่ขยาย — ใน BA ท่อในตับไม่ขยาย เข็มเข้าไม่ได้ และไม่แก้ท่อนอกตับที่ตัน · จะถูกถ้าเด็ก 6 ปีหลังตัด choledochal cyst + Roux-en-Y HJ เกิดรอยต่อตีบ ท่อในตับขยาย มี cholangitis และส่องกล้องเข้า Roux loop ไม่ถึง"""},
+trap="""เห็นอายุ 75 วันแล้วจำว่า 'เลย 60 วัน = ไป transplant' — 60 วันคือเป้าที่ดีที่สุด ไม่ใช่เส้นห้าม · ตัวแยกคือสภาพตับ: ยังไม่ cirrhosis ไม่มี portal hypertension → Kasai ทันที · ตับแข็ง มี ascites แล้ว → primary transplant""",
+summary=[
+"""<b>BA อายุเลย 60 วันแต่ตับยังไม่แข็ง → Kasai ทันที</b> ไม่ข้ามไป transplant""",
+"""เป้า KPE <b>&lt;60 วัน</b> ผลดีที่สุด · ผลลดลงเป็นขั้นหลัง 60 และ 90 วัน แต่ยังได้ประโยชน์""",
+"""Primary liver transplant: มาช้า + <b>cirrhosis · ascites · portal hypertension · synthetic failure</b>""",
+"""ปัจจัยต่อผล KPE: อายุ · biomarker (APRi, GGT, MMP-7) · fibrosis · ความชำนาญทีม""",
+"""หลัง KPE TB <b>&lt;2 mg/dL ภายใน 3 เดือน</b> = พยากรณ์ดี · ไม่หาย → ประเมิน transplant""",
+"""ลายมือไฟล์ 78 สไลด์หน้า 41 "ผ่าใน 60-90 day" ขัดตัวพิมพ์สไลด์หน้า 28 — ยึดเร็วที่สุด &lt;60 วัน"""],
+opinion="""เห็นด้วยกับคำตอบ D ความมั่นใจสูง — Holcomb and Ashcraft 7e (2020) ไม่มีอายุตัดเด็ดขาด ใช้สภาพตับตัดสิน · ลายมือไฟล์ 78 สไลด์หน้า 41 'ผ่าใน 60-90 day' ขัดกับ '&lt;60 days' ของสไลด์หน้า 28 ให้ยึด &lt;60 วัน · ไฟล์ 79 หน้าเดียวกัน '(first 60 d ต้อง Dx.)' สอดคล้อง""",
+mnemonic="""<b>'60 = เป้า ไม่ใช่กำแพง'</b> — ตับยังนุ่ม → Kasai · ตับแข็งมีน้ำในท้อง → Transplant""",
+guide=G_BA+"""; Bezerra JA et al. (START trial) JAMA 2014;311:1750–1759""",
+variants=[
+"""ทารก BA อายุ 50 วัน ได้คิวผ่าตัดอีก 3 สัปดาห์ → เลื่อนให้ทำ KPE เร็วที่สุด เพราะทุกสัปดาห์ fibrosis เพิ่ม""",
+"""ทารกหลัง KPE 2 สัปดาห์ มีไข้ อุจจาระกลับซีด TB สูงขึ้น → ascending cholangitis ให้ IV antibiotic ทันที""",
+"""ทารก BA ร่วม polysplenia และ preduodenal portal vein (BASM) → ยังทำ KPE แต่ผลมักแย่กว่า ต้องวางแผนหลอดเลือดก่อนผ่า"""])
+
+# ---------- 72 ----------
+if want(72): mk(Q, 72, [29],
+stem="""A 4-year-old girl has congenital dilatation of the common bile duct on ultrasonography. Which statement about this condition is correct?""",
+opts=["It is an acquired lesion caused by gallstone obstruction",
+"Its incidence is higher in Asian populations",
+"It occurs predominantly in boys",
+"It is confined to the intrahepatic ducts",
+"It usually resolves spontaneously by school age"],
+interp="""เด็กหญิง 4 ปี US พบท่อน้ำดีร่วมโป่งแต่กำเนิด = choledochal cyst → ถามข้อเท็จจริงพื้นฐานของโรค ต้องรู้นิยาม ระบาดวิทยา (เอเชียสูงกว่าตะวันตก หญิงมากกว่าชาย) และธรรมชาติของโรค""",
+why="""Choledochal cyst คือ<b>การโป่งพองแต่กำเนิดของท่อน้ำดี (congenital dilatation of the biliary tree)</b> ได้ทั้งนอกและในตับ · ระบาดวิทยาเด่น: <b>พบในเอเชียสูงกว่าตะวันตกมาก</b> (เอเชีย ~1:13,000 ตะวันตก ~1:100,000–150,000 ญี่ปุ่นบางรายงานสูงถึง ~1:1,000) · <b>หญิง:ชาย ~3–4:1</b> · ส่วนใหญ่วินิจฉัยใน<b>วัยเด็ก</b> และพบจาก prenatal US มากขึ้น · ชนิดพบบ่อยสุดคือ <b>Todani I</b> (ท่อนอกตับโป่ง) ส่วน Caroli ที่โป่งเฉพาะในตับพบน้อยสุด · สาเหตุหลักคือ <b>APBDU</b> ไม่ใช่นิ่ว · โรค<b>ไม่ยุบเอง</b> และเสี่ยง<b>มะเร็งท่อน้ำดีและถุงน้ำดีที่เพิ่มตามอายุ</b> จึงต้องผ่าตัดเอาถุงออก ไม่ใช่เฝ้าดู · สไลด์หน้า 29 <b>"Asian - 1:13,000"</b> ลายมือไฟล์ 79 <b>"incidence สูงกว่ามาก"</b>""",
+wrong={
+"A":"""CBD ขยายจากนิ่วอุดปลายเป็นภาวะ<b>ทุติยภูมิ</b> ท่อขยายสม่ำเสมอเหนือจุดอุด ไม่ใช่ congenital cyst · จะถูกถ้าหญิง 55 ปีปวดท้องขวาบน เหลือง US พบนิ่วอุดปลาย CBD ท่อขยายทั้งสายเหนือนิ่ว ภาพเก่าเมื่อปีก่อนท่อขนาดปกติ""",
+"C":"""ผิด — choledochal cyst พบใน<b>หญิงมากกว่าชาย ~3–4:1</b> · จะถูกถ้าทารกชาย 4 สัปดาห์อาเจียนพุ่งไม่มีน้ำดีหลังกินนม คลำได้ก้อนรูปมะกอกที่ลิ้นปี่ (hypertrophic pyloric stenosis ชาย:หญิง ~4:1)""",
+"D":"""การโป่งเฉพาะในตับโดยท่อนอกตับปกติคือ Todani V (Caroli) ซึ่งพบน้อยที่สุด — โจทย์ระบุ CBD โป่ง และชนิดส่วนใหญ่เป็นท่อนอกตับ · จะถูกถ้าเด็ก 10 ปี cholangitis ซ้ำ MRCP พบถุงน้ำหลายถุงในตับต่อกับท่อน้ำดี CBD ขนาดปกติ""",
+"E":"""Choledochal cyst ไม่ยุบเอง แทรกซ้อนเพิ่มตามเวลา (cholangitis, นิ่ว, มะเร็ง) จึงต้องผ่าตัด · จะถูกถ้าเด็ก 1 ปีมีก้อนนุ่มที่สะดือ ผิวหนังปกติคลุม ดันกลับได้ รู fascia ~1 cm (umbilical hernia ส่วนใหญ่ปิดเองภายใน 4–5 ปี)"""},
+trap="""จำว่าโรคท่อน้ำดีพบในชาวตะวันตกหรือเพศชายมากกว่า หรือคิดว่าถุงน้ำในเด็กยุบเองได้ — choledochal cyst: เอเชีย &gt; ตะวันตก · หญิง &gt; ชาย · ไม่ยุบเอง ต้องตัดออกเพราะเสี่ยงมะเร็ง""",
+summary=[
+"""นิยาม: <b>congenital dilatation of the biliary tree</b> — นอกตับ ในตับ หรือทั้งคู่""",
+"""<b>Asian ~1:13,000 &gt; Western ~1:100,000</b> · ญี่ปุ่นบางรายงาน ~1:1,000""",
+"""<b>หญิง:ชาย ~3–4:1</b> · ส่วนใหญ่วินิจฉัยในวัยเด็ก · prenatal US พบมากขึ้น""",
+"""สาเหตุหลัก <b>APBDU</b> — ลายมือไฟล์ 78 "ตรงที่ bile duct &amp; pancreatic duct มาเจอกัน\"""",
+"""ชนิดพบบ่อยสุด Todani I · Caroli (V) พบน้อยสุด""",
+"""ไม่ยุบเอง · เสี่ยง cholangiocarcinoma และ GB cancer เพิ่มตามอายุ → excision"""],
+opinion="""เห็นด้วยกับคำตอบ B ความมั่นใจสูง — ตรงตัวพิมพ์สไลด์หน้า 29 (Asian 1:13,000 เทียบ Western 1:100,000) และลายมือไฟล์ 79 'incidence สูงกว่ามาก' · ตรงกับ Holcomb and Ashcraft 7e (2020) · ตัวเลขอุบัติการณ์ต่างกันตามรายงาน แต่ทิศทางเอเชียสูงกว่าตรงกันทุกแหล่ง""",
+mnemonic="""<b>'Cyst ชอบ Asian Girl'</b> — เอเชีย · หญิง""",
+guide=G_CC,
+variants=[
+"""หญิงตั้งครรภ์ 22 สัปดาห์ US เห็นถุงน้ำใต้ตับทารกแยกจาก GB → สงสัย choledochal cyst ตรวจ US ซ้ำหลังคลอด""",
+"""เด็กหญิง 6 ปีปวดท้องเป็นพัก ๆ ไม่เหลือง US พบ CBD โป่งรูปกระสวย → ยังต้องผ่าตัด แม้ไม่เหลือง""",
+"""ผู้ใหญ่ 45 ปีเคยทำ cystoduodenostomy ตอนเด็ก → เสี่ยง cholangiocarcinoma สูง ควรตัดถุงที่เหลือออก"""])
+
+# ---------- 73 ----------
+if want(73): mk(Q, 73, [29],
+stem="""A 3-year-old girl has recurrent upper abdominal pain. MRCP shows fusiform dilatation of the common bile duct, and the common bile duct and pancreatic duct join outside the duodenal wall, forming a long common channel. Bile obtained at surgery has a markedly elevated amylase level. Which mechanism best explains this bile duct abnormality?""",
+opts=["Intrauterine viral obliteration of the extrahepatic ducts",
+"Reflux of pancreatic juice into the bile duct",
+"Obstruction of the duct by an impacted gallstone",
+"Immune-mediated fibrosing stricture of the bile ducts",
+"Chronic liver fluke infestation of the bile ducts"],
+interp="""เด็ก 3 ปี CBD โป่ง ท่อตับอ่อนกับท่อน้ำดีบรรจบนอกผนัง duodenum เป็น long common channel น้ำดีมี amylase สูง → ถามกลไกการเกิดถุง ต้องรู้ทฤษฎี APBDU ที่น้ำย่อยตับอ่อนไหลย้อน""",
+why="""ปกติท่อน้ำดีกับท่อตับอ่อนบรรจบกัน<b>ในผนัง duodenum</b> ซึ่ง sphincter of Oddi คุมทั้งสองท่อ · ใน <b>APBDU</b> จุดบรรจบอยู่<b>นอกผนัง duodenum</b> เกิด<b>ทางร่วมยาว (long common channel)</b> ที่ sphincter คุมไม่ได้ และเพราะ<b>ความดันท่อตับอ่อนสูงกว่าท่อน้ำดี</b> น้ำย่อยตับอ่อนจึง<b>ไหลย้อนเข้าท่อน้ำดี</b> เอนไซม์ที่ถูกกระตุ้นทำลายผนังท่อ → อักเสบ ผนังอ่อน → โป่ง · หลักฐานคือ <b>amylase ในน้ำดีสูง</b> · พบ APBDU ในผู้ป่วย choledochal cyst ส่วนใหญ่ · reflux ยังทำให้เยื่อบุเกิด dysplasia → <b>มะเร็งท่อน้ำดีและถุงน้ำดี</b> และ protein plug ในทางร่วม → <b>pancreatitis</b> · ทฤษฎีอื่นในสไลด์ (ผนังท่ออ่อน ท่อส่วนปลายอุด sphincter ผิดปกติ) อธิบายรายที่ไม่มี APBDU · สไลด์หน้า 29 <b>"Anomalous pancreaticobiliary union (APBDU)"</b> ลายมือไฟล์ 78 <b>"ตรงที่ bile duct &amp; pancreatic duct มาเจอกัน"</b>""",
+wrong={
+"A":"""การอักเสบทำลายท่อนอกตับจนตันเป็นพังผืดคือกลไกที่เสนอใน BA — ท่อ<b>ตัน ไม่โป่ง</b> และไม่เกี่ยวกับรอยต่อท่อตับอ่อน · จะถูกถ้าทารก 6 สัปดาห์เหลือง อุจจาระซีด US เห็น triangular cord และ IOC ไม่เห็นท่อนอกตับ""",
+"C":"""นิ่วอุดปลาย CBD ทำให้ท่อเหนือจุดอุดขยายแบบทุติยภูมิ รอยต่อท่อปกติ และน้ำดีไม่มี amylase สูง · จะถูกถ้าเด็ก 10 ปี hereditary spherocytosis เหลือง US พบนิ่วอุดปลาย CBD ท่อขยายเหนือนิ่ว รอยต่อปกติ""",
+"D":"""Primary sclerosing cholangitis ทำให้ท่อตีบสลับขยายเป็นลูกปัด (beading) ไม่ใช่ถุงโป่งเดี่ยวกับ long common channel · จะถูกถ้าวัยรุ่น 15 ปีเป็น ulcerative colitis ALP สูง MRCP เห็นท่อในและนอกตับตีบสลับขยายเป็นลูกปัด""",
+"E":"""Opisthorchis viverrini พบมากในอีสาน ทำให้ท่อในตับอักเสบเรื้อรัง ขยาย และเป็นปัจจัยเสี่ยงหลักของ cholangiocarcinoma ในไทย — พบในผู้ใหญ่ที่กินปลาดิบ · จะถูกถ้าชาย 50 ปีชาวอีสานกินก้อยปลาดิบประจำ อุจจาระพบไข่พยาธิ ท่อในตับขยายทั่วไป"""},
+trap="""เห็น CBD โป่งแล้วคิดว่าต้องมีอะไรอุดปลายท่อ (นิ่ว) — ตัวชี้คือ long common channel + amylase ในน้ำดีสูง = น้ำย่อยตับอ่อนไหลย้อนกัดผนังท่อ · อุดจากนิ่ว → ท่อขยายทุติยภูมิ รอยต่อปกติ""",
+summary=[
+"""<b>APBDU</b> = ท่อน้ำดีกับท่อตับอ่อนบรรจบ<b>นอกผนัง duodenum</b> → long common channel พ้นการคุมของ sphincter of Oddi""",
+"""ความดันท่อตับอ่อน &gt; ท่อน้ำดี → <b>pancreatic juice reflux</b> → ผนังท่ออักเสบ อ่อน โป่ง""",
+"""หลักฐาน: <b>amylase ในน้ำดีสูง</b>""",
+"""ผลตามมา: cholangitis · <b>pancreatitis</b> (protein plug) · dysplasia → <b>cholangiocarcinoma, GB cancer</b>""",
+"""สาเหตุอื่นในสไลด์: weak bile duct wall · distal biliary obstruction · sphincter of Oddi dysfunction""",
+"""ผ่าตัดต้องตัดถุงลงไปถึงรอยต่อ เพื่อแยกทางน้ำดีออกจากทางน้ำย่อยตับอ่อน"""],
+opinion="""เห็นด้วยกับคำตอบ B ความมั่นใจสูง — สไลด์หน้า 29 ให้ APBDU เป็นสาเหตุแรก ลายมือไฟล์ 78 และไฟล์ 79 'pancreatobiliary junction. abn.' ตรงกัน · Holcomb and Ashcraft 7e (2020) ถือ reflux เป็นกลไกหลักแต่ไม่อธิบายทุกราย สอดคล้องกับสไลด์ 'incompletely understood'""",
+mnemonic="""<b>'Channel ยาว น้ำย่อยย้อน ท่อโป่ง'</b>""",
+guide=G_CC,
+variants=[
+"""ผู้ใหญ่ 50 ปีมี APBDU แต่ท่อน้ำดีไม่โป่ง → เสี่ยงมะเร็งถุงน้ำดีสูง แนะนำ prophylactic cholecystectomy""",
+"""เด็ก 5 ปี pancreatitis ซ้ำ MRCP พบ long common channel มี protein plug → APBDU เป็นสาเหตุ""",
+"""ระหว่างตัดถุง ศัลยแพทย์เลาะส่วนปลายลงในเนื้อตับอ่อน → ตัดให้ชิดรอยต่อแต่ไม่ทำลาย pancreatic duct"""])
+
+# ---------- 74 ----------
+if want(74): mk(Q, 74, [30],
+stem="""A 3-year-old girl has a choledochal cyst. Which Todani type is most likely?""",
+opts=["Type II, a diverticulum of the duct",
+"Type III, a choledochocele",
+"Type IVa, intra- and extrahepatic cysts",
+"Type V, Caroli disease",
+"Type I, extrahepatic dilatation"],
+interp="""เด็กหญิง 3 ปีเป็น choledochal cyst ไม่มีภาพบอกชนิด → ถามชนิดตาม Todani ที่น่าจะเป็นที่สุด ต้องรู้สัดส่วนแต่ละชนิด: type I ท่อนอกตับโป่งพบมากที่สุด รองลงมา IVa""",
+why="""<b>Todani classification</b> แบ่งตามตำแหน่งและรูปร่างท่อที่โป่ง: <b>I</b> ท่อนอกตับโป่ง (Ia cystic · Ib focal · Ic fusiform) · <b>II</b> diverticulum ยื่นจาก CBD · <b>III</b> choledochocele โป่งที่ปลาย CBD ในผนัง duodenum · <b>IVa</b> โป่งทั้งในและนอกตับ · <b>IVb</b> หลายถุงนอกตับ · <b>V</b> Caroli เฉพาะในตับ · สัดส่วน: <b>type I พบมากที่สุด</b> (~50–90% ตามรายงาน มักอ้าง ~80%) · <b>IVa</b> อันดับสอง · II, III, V แต่ละชนิดเพียงไม่กี่เปอร์เซ็นต์ · ไม่มีข้อมูลภาพเพิ่ม → <b>น่าจะเป็น type I</b> · แยก type เพราะกำหนดการผ่าตัด: I และ IVa ตัดท่อนอกตับ + Roux-en-Y HJ · III มักทำ endoscopic sphincterotomy · V จำกัดกลีบ → hepatectomy ทั่วตับ → transplant · สไลด์หน้า 30 ลายมือไฟล์ 78 <b>"เจอบ่อยในเด็ก"</b> ลายมือไฟล์ 79 <b>"MIC"</b>""",
+wrong={
+"A":"""Type II เป็นถุงยื่นจากผนังด้านข้าง CBD มีคอเชื่อม ท่อหลักขนาดปกติ พบน้อยมาก · จะถูกถ้าเด็ก 8 ปีปวดท้องขวาบน MRCP พบถุงกลมยื่นจากด้านข้าง CBD มีคอเล็กเชื่อม CBD เหนือและใต้ถุงขนาดปกติ""",
+"B":"""Choledochocele คือปลาย CBD โป่งอยู่ในผนัง duodenum พบน้อย มักมาในผู้ใหญ่ด้วย pancreatitis · จะถูกถ้าหญิง 30 ปี pancreatitis ซ้ำ ERCP เห็นถุงนูนเข้าใน lumen duodenum ที่ปลาย CBD ส่วนท่อเหนือขึ้นไปปกติ""",
+"C":"""IVa มีถุงทั้งในและนอกตับ เป็นชนิดพบบ่อยอันดับสอง ไม่ใช่อันดับแรก · จะถูกถ้าเด็ก 5 ปี MRCP พบ CBD โป่งเป็นถุงร่วมกับท่อในตับโป่งเป็นถุงหลายตำแหน่ง ไม่ใช่แค่ขยายเป็นกรวยเหนือถุง""",
+"D":"""Caroli คือการโป่งเป็นถุงของท่อ<b>ในตับเท่านั้น</b> พบน้อยที่สุด สัมพันธ์ ARPKD และ congenital hepatic fibrosis · จะถูกถ้าเด็ก 10 ปี cholangitis ซ้ำ MRCP เห็นถุงในตับหลายถุงมี central dot sign โดย CBD ขนาดปกติ"""},
+trap="""จำว่า type IV 'มีทั้งในและนอกตับ' แล้วคิดว่าครอบคลุมจึงพบบ่อย หรือสับสนกับ Caroli — ภาพหลักของโรคคือ CBD โป่ง = type I · IVa อันดับสอง · II, III, V พบน้อย""",
+summary=[
+"""<b>Todani I (ท่อนอกตับโป่ง) พบบ่อยที่สุด</b> มักอ้าง ~80% · IVa อันดับสอง""",
+"""Type I: Ia cystic · Ib focal · Ic fusiform""",
+"""II diverticulum · III choledochocele ในผนัง duodenum · IVb หลายถุงนอกตับ""",
+"""V Caroli: เฉพาะในตับ ไม่มี extrahepatic dilatation พบน้อยสุด""",
+"""รักษาตาม type: I และ IVa → excision + Roux-en-Y HJ · III → endoscopic sphincterotomy · V → hepatectomy หรือ transplant""",
+"""ลายมือไฟล์ 79 สไลด์หน้า 30 "Tx. ด้วย Kasai ASAP within 60 d" เป็นเรื่อง BA ไม่ใช่การรักษา choledochal cyst"""],
+opinion="""เห็นด้วยกับคำตอบ E ความมั่นใจสูง — ลายมือสองไฟล์ตรงกัน (78 'เจอบ่อยในเด็ก' · 79 'MIC') และตรง Soares 2017 · ระวัง: ลายมือไฟล์ 79 หน้าเดียวกัน 'Tx. ด้วย Kasai ASAP within 60 d' จดผิดที่ เป็นการรักษา BA ส่วน choledochal cyst ใช้ cyst excision + Roux-en-Y HJ""",
+mnemonic="""<b>'I = อันดับ 1 · V = ในตับล้วน หายากสุด'</b>""",
+guide=G_CC+"""; Todani T et al. Congenital bile duct cysts: classification, operative procedures, and review of thirty-seven cases. Am J Surg 1977;134:263–269""",
+variants=[
+"""ทารก 3 เดือน prenatal US พบถุงใต้ตับ MRCP เป็น CBD โป่งทั้งสาย ท่อในตับปกติ → type Ia ผ่าตัดตัดถุงในขวบปีแรก""",
+"""เด็ก 7 ปีหลังตัดถุง type IVa ยังมีถุงในตับเหลือ → ติดตามระยะยาว เสี่ยงนิ่วในตับ cholangitis และมะเร็ง""",
+"""เด็ก 6 ปี MRCP เห็นถุงหลายถุงเรียงตามแนว CBD ท่อในตับปกติ → type IVb"""])
+
+# ---------- 75 ----------
+if want(75): mk(Q, 75, [30],
+stem="""A 9-year-old boy has had three episodes of fever, right upper quadrant pain, and jaundice in 1 year. MRCP shows multiple saccular dilatations of the intrahepatic bile ducts communicating with the biliary tree. The common hepatic and common bile ducts are of normal caliber. Contrast-enhanced CT shows small enhancing dots within the dilated ducts. Which Todani type is this?""",
+opts=["Type Ia", "Type III", "Type IVa", "Type V", "Type IVb"],
+interp="""เด็ก 9 ปี cholangitis ซ้ำ MRCP มีถุงหลายถุงเฉพาะท่อในตับ ท่อนอกตับขนาดปกติ CT มีจุด enhance ในถุง → ถามชนิด Todani ต้องแยก V (ในตับล้วน) จาก IVa (ในและนอกตับ)""",
+why="""ตัวตัดสินคือ<b>ท่อนอกตับขนาดปกติ</b> — ถุงอยู่<b>เฉพาะในตับ</b> = <b>Todani V (Caroli disease)</b> · ถ้า CBD โป่งร่วมด้วยจะเป็น IVa · Caroli คือการโป่งเป็นถุงแต่กำเนิดของท่อในตับขนาดใหญ่จาก ductal plate malformation สัมพันธ์กับ <b>ARPKD</b> · ถ้ามี <b>congenital hepatic fibrosis</b> ร่วม = <b>Caroli syndrome</b> → portal hypertension · <b>central dot sign</b> = กิ่ง portal vein อยู่กลางท่อที่โป่ง ยืนยันว่าเป็นท่อน้ำดี ไม่ใช่ซีสต์ตับธรรมดา · แทรกซ้อนจากน้ำดีค้าง: <b>cholangitis ซ้ำ นิ่วในตับ ฝีในตับ</b> และ cholangiocarcinoma · รักษาต่างจาก type I: <b>จำกัดกลีบเดียว → hepatectomy</b> · ทั่วตับหรือ Caroli syndrome → <b>liver transplant</b> เพราะไม่มีถุงนอกตับให้ตัดแล้วทำ HJ · สไลด์หน้า 30 <b>"Caroli disease - intrahepatic cystic dilatation without extrahepatic dilatation"</b>""",
+wrong={
+"A":"""Ia คือท่อนอกตับโป่งเป็นถุงทั้งสาย ท่อในตับปกติหรือขยายเล็กน้อยเหนือถุง — ตรงข้ามกับโจทย์ที่ท่อนอกตับปกติ · จะถูกถ้าเด็ก 3 ปี MRCP พบ CBD และ CHD โป่งเป็นถุงใหญ่ตลอดสาย ท่อในตับขนาดปกติ""",
+"B":"""Choledochocele คือปลาย CBD โป่งในผนัง duodenum ท่อในตับปกติ · จะถูกถ้าชาย 40 ปีปวดท้องหลังอาหาร endoscopic US พบถุงผนังบางที่ปลาย CBD ยื่นเข้าใน lumen duodenum ท่อเหนือขึ้นไปปกติ""",
+"C":"""IVa มีถุงทั้งในและนอกตับ — ภาพในตับคล้าย Caroli แต่ CBD ต้องโป่งด้วย ซึ่งโจทย์ระบุว่าปกติ · จะถูกถ้าเด็ก 6 ปี MRCP พบถุงหลายถุงในตับร่วมกับ CBD โป่งเป็นถุงขนาด 3 cm""",
+"E":"""IVb คือถุงหลายถุงตามท่อนอกตับ ท่อในตับปกติ — ตรงข้ามกับโจทย์ · จะถูกถ้าเด็ก 7 ปี MRCP พบ CBD โป่งเป็นถุงหลายตำแหน่งต่อกันเป็นพวง ท่อในตับขนาดปกติ"""},
+trap="""เห็นถุงหลายถุงในตับแล้วตอบ IVa เพราะจำว่า IV = multiple cysts — IVa ต้องมีท่อนอกตับโป่งด้วย · ในตับล้วน + CBD ปกติ = V (Caroli) · central dot sign ช่วยยืนยันว่าเป็นท่อ""",
+summary=[
+"""<b>ถุงเฉพาะท่อในตับ + ท่อนอกตับปกติ = Todani V (Caroli)</b>""",
+"""IVa = ในตับ + นอกตับ · IVb = หลายถุงนอกตับ · I = นอกตับ""",
+"""<b>Central dot sign</b> = กิ่ง portal vein กลางท่อที่โป่ง""",
+"""สัมพันธ์ <b>ARPKD</b> · ร่วม congenital hepatic fibrosis = <b>Caroli syndrome</b> → portal hypertension""",
+"""แทรกซ้อน: cholangitis ซ้ำ · นิ่วในตับ · ฝีในตับ · cholangiocarcinoma""",
+"""รักษา: จำกัดกลีบ → <b>hepatectomy</b> · ทั่วตับ → <b>liver transplant</b>"""],
+opinion="""เห็นด้วยกับคำตอบ D ความมั่นใจสูง — ตรงนิยามตัวพิมพ์สไลด์หน้า 30 ที่ไฟล์ 78 ไฮไลต์ไว้ และ Soares 2017 · ข้อสังเกต: ผู้เชี่ยวชาญบางส่วนแยก Caroli ออกจากกลุ่ม choledochal cyst เพราะกลไกเป็น ductal plate malformation และรักษาต่างกัน แต่ใน Todani ยังเป็น type V""",
+mnemonic="""<b>'Caroli = Contained ในตับ'</b> · CBD ปกติ = V · CBD โป่ง = IVa""",
+guide=G_CC+"""; Todani T et al. Am J Surg 1977;134:263–269""",
+variants=[
+"""เด็ก 12 ปี Caroli จำกัดเฉพาะกลีบซ้าย cholangitis ซ้ำ → left hepatectomy""",
+"""วัยรุ่น Caroli ม้ามโต เกล็ดเลือดต่ำ มี varices → Caroli syndrome ประเมิน liver transplant""",
+"""เด็กไตโตสองข้างจาก ARPKD เริ่มมีไข้ ALP สูง → ตรวจ MRCP หา Caroli""",
+"""เด็ก Caroli มีไข้ หนาวสั่น เหลือง → IV antibiotic ครอบคลุม gram-negative และ anaerobe ก่อน"""])
+
+# ---------- 76 ----------
+if want(76): mk(Q, 76, [31],
+stem="""A 4-year-old girl has had intermittent jaundice and colicky right upper abdominal pain for 3 months. Ultrasonography shows a 4-cm cystic dilatation of the common bile duct. Which additional finding completes the classic triad of this condition?""",
+opts=["High fever with shaking chills",
+"Right upper quadrant mass",
+"Acholic stools",
+"Palpable flank mass",
+"Stools resembling currant jelly"],
+interp="""เด็กหญิง 4 ปี เหลืองเป็นพัก ๆ ปวดท้องขวาบน US พบ CBD โป่ง = choledochal cyst → ถามองค์ประกอบที่สามของ classic triad ต้องรู้ว่า triad คือ jaundice + abdominal pain + RUQ mass และส่วนใหญ่มาไม่ครบ""",
+why="""<b>Classic triad ของ choledochal cyst = jaundice + abdominal pain + RUQ mass</b> — ก้อนคือถุงท่อน้ำดีที่โป่งคลำได้ใต้ชายโครงขวา · triad <b>ครบพบส่วนน้อย</b> (ผู้ใหญ่ ~10–20% เด็กพบบ่อยกว่าแต่ยังไม่ใช่ส่วนใหญ่) จึงห้ามรอให้ครบก่อนนึกถึงโรค · รูปแบบตามอายุ: <b>ทารก</b> มักมาด้วยเหลือง อุจจาระซีด และก้อน คล้าย BA · <b>เด็กโต</b> มักปวดท้องเป็นพัก ๆ จาก cholangitis หรือ <b>pancreatitis</b> · บางรายพบจาก prenatal US ก่อนมีอาการ · เหลืองเป็นแบบ obstructive (DB สูง) จากตะกอนหรือ protein plug อุดเป็นครั้งคราว อาการจึงขึ้น ๆ ลง ๆ · ต่างจาก Charcot triad (ไข้ ปวดท้องขวาบน เหลือง) ของ cholangitis · สไลด์หน้า 31 <b>"Classic triad – Jaundice, Abdominal pain, and Right upper quadrant mass"</b> ลายมือไฟล์ 79 <b>"(ไม่ครบ)"</b>""",
+wrong={
+"A":"""ไข้หนาวสั่น + ปวดท้องขวาบน + เหลือง คือ <b>Charcot triad</b> ของ acute cholangitis — เป็นภาวะแทรกซ้อนของ choledochal cyst ได้ แต่ไม่ใช่ classic triad ของตัวโรค · จะถูกถ้าหญิง 50 ปีปวดท้องขวาบน เหลือง US พบนิ่วอุด CBD (acute cholangitis)""",
+"C":"""อุจจาระซีดเกิดเมื่อน้ำดีลงลำไส้ไม่ได้ — พบใน choledochal cyst ทารกได้ แต่ไม่ใช่องค์ประกอบของ classic triad · จะถูกถ้าทารก 6 สัปดาห์เหลืองนานและปัสสาวะสีเข้ม สงสัย BA (triad: เหลือง ปัสสาวะเข้ม อุจจาระซีด)""",
+"D":"""ก้อนที่สีข้างร่วมกับปวดสีข้างและปัสสาวะเป็นเลือดคือ classic triad ของ renal cell carcinoma — ก้อนของ choledochal cyst อยู่ใต้ชายโครงขวา ไม่ใช่สีข้าง · จะถูกถ้าชาย 60 ปีปัสสาวะเป็นเลือดไม่ปวด และปวดสีข้างซ้าย CT พบก้อนที่ไตซ้าย""",
+"E":"""อุจจาระสีแยมลูกเกด (currant jelly) ร่วมกับปวดท้องเป็นพักและก้อนรูปไส้กรอกคือ triad ของ intussusception · จะถูกถ้าเด็ก 9 เดือนร้องกวนเป็นพัก ๆ ขาพับเข้าท้อง คลำได้ก้อนรูปไส้กรอกที่ท้องขวาบน US เห็น target sign"""},
+trap="""จำ Charcot triad ของ cholangitis (ไข้ ปวด เหลือง) แล้วตอบไข้ — triad ของ choledochal cyst ใช้ 'ก้อน' แทน 'ไข้' · และส่วนใหญ่มาไม่ครบ อย่ารอให้คลำได้ก้อนก่อนส่ง US""",
+summary=[
+"""<b>Classic triad = jaundice + abdominal pain + RUQ mass</b>""",
+"""<b>ครบทั้งสามพบส่วนน้อย</b> (ผู้ใหญ่ ~10–20%) — ลายมือไฟล์ 79 "{ ไม่ค่อยมีครบ.\"""",
+"""ทารก: เหลือง อุจจาระซีด ก้อน คล้าย BA · เด็กโต: ปวดท้องเป็นพัก ๆ""",
+"""แทรกซ้อนที่พาให้มา: <b>cholangitis, pancreatitis</b> · ตับผิดปกติ coagulopathy portal hypertension""",
+"""prenatal US พบถุงได้ก่อนมีอาการ""",
+"""Charcot triad (ไข้ ปวด เหลือง) = cholangitis ≠ classic triad ของ choledochal cyst"""],
+opinion="""เห็นด้วยกับคำตอบ B ความมั่นใจสูง — ตรงตัวพิมพ์สไลด์หน้า 31 ที่ทั้งสองไฟล์ไฮไลต์ และไฟล์ 79 วงรอบสามคำพร้อมลายมือ '(ไม่ครบ)' · ตรงกับ Holcomb and Ashcraft 7e (2020) ว่า triad ครบพบส่วนน้อย ตัวเลขสัดส่วนต่างกันตามรายงานและอายุ""",
+mnemonic="""<b>'เหลือง ปวด ก้อน — Cyst ใช้ก้อน Cholangitis ใช้ไข้'</b>""",
+guide=G_CC,
+variants=[
+"""ทารก 5 สัปดาห์เหลือง อุจจาระซีด คลำได้ก้อนใต้ชายโครงขวา → US แยก choledochal cyst จาก BA""",
+"""เด็ก 6 ปีปวดท้องเป็นพัก ๆ lipase สูง ไม่เหลือง ไม่มีก้อน → ยังต้อง US หา choledochal cyst""",
+"""เด็กหญิง 5 ปีคลำได้ก้อนใต้ชายโครงขวาอย่างเดียว ไม่ปวดไม่เหลือง → US ก่อน ไม่ด่วนสรุปว่าเป็นก้อนไต"""])
+
+# ---------- 77 ----------
+if want(77): mk(Q, 77, [31],
+stem="""A 4-year-old girl is admitted with her third episode of acute pancreatitis in 1 year, with serum lipase 6 times the upper limit of normal. She takes no medications, has no history of trauma, and her triglyceride and calcium levels are normal. Between episodes she has had transient jaundice, and 2 months ago she was treated for fever with jaundice. Her complete blood count is normal, and there is no family history of pancreatitis. Which underlying condition is most likely?""",
+opts=["Choledochal cyst", "Hereditary pancreatitis", "Pancreas divisum", "Hemolytic pigment gallstones", "Biliary ascariasis"],
+interp="""เด็กหญิง 4 ปี pancreatitis ซ้ำ 3 ครั้ง ร่วมเหลืองเป็นพักและเคยมีไข้กับเหลือง ไม่มียา trauma CBC ปกติ → ถามโรคพื้นฐาน ต้องรู้ว่า pancreatitis + cholangitis ในเด็กชี้ choledochal cyst""",
+why="""Pancreatitis ในเด็กต่างจากผู้ใหญ่: สาเหตุหลักคือ<b>ความผิดปกติทางกายวิภาคของท่อ</b> พันธุกรรม ยา trauma และนิ่ว ไม่ใช่สุรา · เมื่อ pancreatitis ซ้ำ<b>มาพร้อมอาการท่อน้ำดีอุด</b> (เหลืองเป็นพัก) และ<b>ไข้ร่วมเหลือง = cholangitis</b> ต้องนึกถึง <b>choledochal cyst</b> ก่อน · กลไก: <b>APBDU</b> ทำให้มี long common channel น้ำดีและน้ำย่อยไหลย้อนถึงกัน และ <b>protein plug</b> หรือตะกอนในทางร่วมอุดเป็นครั้งคราว → pancreatitis ร่วม cholestasis ที่ขึ้น ๆ ลง ๆ ส่วนน้ำดีค้างในถุง → cholangitis · ข้อมูลในโจทย์ตัดสาเหตุอื่น: CBC ปกติ (ไม่มี hemolysis) ไม่มีประวัติครอบครัว · ตรวจต่อ: <b>US ก่อน</b> แล้ว <b>MRCP</b> ดูถุงและรอยต่อท่อ · cyst excision + Roux-en-Y HJ หยุด pancreatitis ซ้ำได้ · สไลด์หน้า 31 <b>"Cholangitis, Pancreatitis"</b>""",
+wrong={
+"B":"""Hereditary pancreatitis (PRSS1, SPINK1, CFTR) เป็นสาเหตุสำคัญของ pancreatitis ซ้ำในเด็ก แต่ไม่ก่อ cholangitis และมักมีประวัติครอบครัว · จะถูกถ้าเด็ก 6 ปี pancreatitis ซ้ำ บิดาและปู่เป็นเหมือนกัน ท่อน้ำดีปกติ ตรวจพบ PRSS1 mutation""",
+"C":"""Pancreas divisum ให้น้ำย่อยส่วนใหญ่ระบายผ่าน minor papilla ที่แคบ → pancreatitis ซ้ำได้ แต่ไม่เกี่ยวท่อน้ำดี จึงไม่มี cholangitis · จะถูกถ้าเด็ก 10 ปี pancreatitis ซ้ำ ไม่เคยเหลือง MRCP เห็น dorsal duct แยกระบายผ่าน minor papilla""",
+"D":"""นิ่วสีดำจาก hemolysis (spherocytosis, thalassemia) ทำให้ทั้ง pancreatitis และ cholangitis ในเด็กได้ — แต่โจทย์ CBC ปกติ · จะถูกถ้าเด็ก 8 ปีเป็น β-thalassemia/HbE ซีด ม้ามโต ปวดท้องขวาบน lipase สูง US พบนิ่วหลายก้อนใน GB และ CBD""",
+"E":"""พยาธิไส้เดือนไชเข้า ampulla ทำให้ pancreatitis และ cholangitis ได้ในถิ่นสุขอนามัยต่ำ แต่ไม่ใช่โรคพื้นฐานของท่อ · จะถูกถ้าเด็ก 7 ปีในชนบทเคยถ่ายพยาธิไส้เดือนออกมา ปวดท้องขวาบน lipase สูง US เห็นโครงสร้างยาวเป็นท่อขนานใน CBD"""},
+trap="""เห็น pancreatitis ซ้ำในเด็กแล้วนึกถึงพันธุกรรมหรือ pancreas divisum อย่างเดียว — ตัวชี้คืออาการท่อน้ำดีร่วม (เหลืองเป็นพัก ไข้ร่วมเหลือง) = ปัญหาที่รอยต่อท่อน้ำดีกับตับอ่อน → choledochal cyst""",
+summary=[
+"""<b>Pancreatitis ซ้ำ + cholestasis หรือ cholangitis ในเด็ก → นึกถึง choledochal cyst</b>""",
+"""กลไก: <b>APBDU</b> long common channel · <b>protein plug</b> อุดเป็นครั้งคราว · น้ำดีค้างในถุง""",
+"""สาเหตุ pancreatitis เด็ก: กายวิภาคท่อ · พันธุกรรม (PRSS1, SPINK1, CFTR) · ยา · trauma · นิ่ว""",
+"""Pancreas divisum และ hereditary pancreatitis → pancreatitis แต่ไม่มี cholangitis""",
+"""ตรวจ: <b>US ก่อน → MRCP</b> ดูถุงและรอยต่อท่อ""",
+"""รักษาที่ต้นเหตุ: cyst excision + Roux-en-Y HJ หยุดการอักเสบซ้ำ"""],
+opinion="""เห็นด้วยกับคำตอบ A ความมั่นใจสูง — สไลด์หน้า 31 ให้ cholangitis และ pancreatitis เป็นอาการนำ ไฮไลต์ทั้งไฟล์ 78 และ 79 · INSPPIRE (JAMA Pediatr 2016) พบความผิดปกติทางกายวิภาคของท่อเป็นปัจจัยเสี่ยงสำคัญของ pancreatitis ซ้ำในเด็ก · MRCP ปกติจึงตรวจพันธุกรรมต่อ""",
+mnemonic="""<b>'ตับอ่อนอักเสบซ้ำ + เหลือง = ดูรอยต่อท่อ'</b>""",
+guide=G_CC+"""; Kumar S et al. Risk factors associated with pediatric acute recurrent and chronic pancreatitis: lessons from INSPPIRE. JAMA Pediatr 2016;170:562–569""",
+variants=[
+"""เด็ก 7 ปีหลังตัด choledochal cyst ยัง pancreatitis ซ้ำ → สงสัยถุงส่วนปลายในตับอ่อนเหลือ ทำ MRCP ดู intrapancreatic remnant""",
+"""เด็ก 5 ปี pancreatitis ครั้งแรก US พบ CBD โป่ง → รักษา pancreatitis ให้สงบก่อน แล้วผ่าตัด elective""",
+"""เด็ก 3 ปีมีไข้ เหลือง ปวดท้อง US พบ CBD โป่งมีตะกอน → cholangitis ให้ IV antibiotic ก่อน ผ่าตัดเมื่อสงบ"""])
+
+# ---------- 78 ----------
+if want(78): mk(Q, 78, [31],
+stem="""A 3-year-old girl has intermittent jaundice and a right upper quadrant mass. What is the initial imaging study?""",
+opts=["Magnetic resonance cholangiopancreatography",
+"Contrast-enhanced computed tomography",
+"Endoscopic retrograde cholangiopancreatography",
+"Abdominal ultrasonography",
+"Plain abdominal radiography"],
+interp="""เด็กหญิง 3 ปีเหลืองเป็นพักร่วมก้อนใต้ชายโครงขวา สงสัยโรคท่อน้ำดีโป่ง → ถามภาพถ่ายชิ้นแรก ต้องรู้หลักเลือกในเด็ก: ไม่มีรังสี ไม่ต้องดมยา ให้ข้อมูลพอเริ่มต้น""",
+why="""<b>Ultrasonography เป็น first-line</b> ในเด็กเหลืองร่วมก้อนใต้ชายโครงขวา เพราะ<b>ไม่มีรังสี ไม่ต้องดมยา ทำข้างเตียงได้ ราคาถูก</b> และให้ข้อมูลพอเริ่มต้น: ท่อนอกตับโป่งเป็นถุงหรือกระสวย ขนาด ท่อในตับ ตะกอนหรือนิ่ว ถุงน้ำดี และแยกจากก้อนอื่น (ไต hepatoblastoma neuroblastoma) · ใช้ติดตามถุงที่พบตั้งแต่ prenatal ได้ · ข้อจำกัดคือเห็นรอยต่อท่อตับอ่อน (APBDU) และท่อในตับไม่ละเอียด จึงตามด้วย <b>MRCP</b> เพื่อวางแผนผ่าตัด · CT มีรังสี · ERCP invasive ต้องดมยา เสี่ยง pancreatitis เก็บไว้ทำหัตถการ · plain film ไม่เห็นท่อน้ำดี · สไลด์หน้า 31 ลายมือไฟล์ 78 <b>"1st"</b> ลายมือไฟล์ 79 <b>"1st ∵ ped."</b>""",
+wrong={
+"A":"""MRCP เห็นท่อน้ำดีและรอยต่อท่อตับอ่อนชัดที่สุดโดยไม่มีรังสี แต่ใช้เวลานาน เด็กเล็กต้องดมยา และรอคิว จึงเป็นขั้นที่สองหลัง US · จะถูกถ้าเด็ก 3 ปีที่ US ยืนยัน CBD โป่งแล้ว และศัลยแพทย์ต้องการเห็นรอยต่อท่อตับอ่อนก่อนผ่าตัด""",
+"B":"""CT เห็นถุงและอวัยวะรอบข้างได้ แต่มีรังสี และเห็นรอยต่อท่อไม่ดีเท่า MRCP — ไม่ใช่ชิ้นแรกในเด็กที่สงสัยโรคท่อน้ำดี · จะถูกถ้าเด็ก 10 ปีหลังรถชน hemodynamic คงที่ มีรอยเข็มขัดนิรภัยที่ท้อง AST ALT สูง""",
+"C":"""ERCP เห็นรอยต่อท่อชัดและทำหัตถการได้ แต่ invasive ต้องดมยา มีรังสี เสี่ยง pancreatitis และ cholangitis · ไม่มีสถานการณ์ใดที่ ERCP เป็นภาพชิ้นแรก เพราะต้องมี US หรือ MRCP นำก่อนเพื่อเลือกรายที่ต้องทำหัตถการ""",
+"E":"""ภาพรังสีช่องท้องธรรมดาไม่เห็นท่อน้ำดีหรือถุงน้ำ บอกได้แค่เงาก้อนดันลำไส้ · จะถูกถ้าทารกคลอดก่อนกำหนด 10 วันท้องอืด ถ่ายเป็นเลือด สงสัย NEC → AXR หา pneumatosis intestinalis"""},
+trap="""คิดว่าต้องได้ภาพละเอียดที่สุด (MRCP) ตั้งแต่แรก — คำถาม 'initial' ในเด็กให้เลือกสิ่งที่ปลอดภัย ไม่มีรังสี ไม่ต้องดมยา = US · MRCP เป็นขั้นที่สองเพื่อวางแผนผ่าตัด""",
+summary=[
+"""<b>US = first-line</b> ในเด็กสงสัย choledochal cyst — ไม่มีรังสี ไม่ต้องดมยา""",
+"""US เห็น: ถุงนอกตับ ขนาด ท่อในตับ ตะกอน นิ่ว ถุงน้ำดี และแยกก้อนอื่น""",
+"""ขั้นที่สอง: <b>MRCP</b> ไม่มีรังสี แต่รอนาน เด็กเล็กต้องดมยา — ดูรอยต่อท่อ""",
+"""CT มีรังสี · ERCP invasive เสี่ยง pancreatitis เก็บไว้ทำหัตถการ""",
+"""Prenatal US พบถุงได้ → US ซ้ำหลังคลอด""",
+"""ลายมือไฟล์ 79 สไลด์หน้า 31 "1st ∵ ped." · ไฟล์ 78 "1st\""""],
+opinion="""เห็นด้วยกับคำตอบ D ความมั่นใจสูง — ลายมือทั้งสองไฟล์เขียน '1st' ท้าย Ultrasound และไฟล์ 79 ให้เหตุผลว่าเป็นเด็ก ตรง Holcomb and Ashcraft 7e (2020) และหลัก ALARA · ลายมือไฟล์ 79 เขียน '2nd' สองตำแหน่ง (ระวัง rad. กับ No rad.) ปัจจุบันเลือก MRCP ก่อน CT""",
+mnemonic="""<b>'เด็กเริ่มด้วยเสียง (US) ก่อนแม่เหล็ก (MRCP)'</b>""",
+guide=G_CC,
+variants=[
+"""ทารกแรกเกิดที่ prenatal US เห็นถุงใต้ตับ ไม่เหลือง → US ซ้ำในสัปดาห์แรก แล้ว MRCP ก่อนผ่าตัด""",
+"""เด็ก 5 ปี lipase สูงซ้ำ US ท่อน้ำดีปกติ → MRCP หา APBDU ที่ไม่มีถุง""",
+"""เด็ก 2 ปีก้อนท้องขวาบน US เห็นก้อนเนื้อตันในตับ ไม่ใช่ถุงท่อน้ำดี → ส่ง AFP และ imaging แนว hepatoblastoma"""])
+
+# ---------- 79 ----------
+if want(79): mk(Q, 79, [31, 32],
+stem="""A 6-year-old girl has ultrasonography showing a 5-cm fusiform dilatation of the common bile duct. Before excision, the surgeon wants to define the intrahepatic ducts and the pancreaticobiliary junction without ionizing radiation or an invasive procedure. Which study is most appropriate?""",
+opts=["Endoscopic retrograde cholangiopancreatography",
+"Contrast-enhanced abdominal computed tomography",
+"Hepatobiliary iminodiacetic acid scan",
+"Percutaneous transhepatic cholangiography",
+"Magnetic resonance cholangiopancreatography"],
+interp="""เด็ก 6 ปี US พบ CBD โป่งรูปกระสวย 5 cm ศัลยแพทย์ต้องการเห็นท่อในตับและรอยต่อท่อตับอ่อนก่อนผ่าตัด โดยไม่มีรังสีและไม่ invasive → ถามการตรวจที่เหมาะสม ต้องรู้ข้อดีข้อจำกัดของแต่ละวิธี""",
+why="""หลัง US ยืนยันถุง ต้องได้<b>แผนที่ท่อน้ำดีทั้งระบบ</b>ก่อนผ่าตัด: ขอบเขตถุง ท่อในตับโป่งด้วยไหม (แยก I จาก IVa) นิ่ว และ<b>รอยต่อท่อน้ำดีกับท่อตับอ่อน (APBDU, long common channel)</b> ซึ่งบอกว่าต้องเลาะส่วนปลายลงไปแค่ไหนโดยไม่ทำลาย pancreatic duct · <b>MRCP</b> ใช้ heavily T2-weighted ให้ของเหลวในท่อสว่าง เห็นท่อทั้งสองโดย<b>ไม่ฉีดสี ไม่มีรังสี ไม่ invasive</b> = <b>preferred</b> · ข้อจำกัด: ใช้เวลานาน รอคิว เด็กเล็กต้อง sedation หรือดมยา ท่อเล็กในทารกอาจเห็นไม่ชัด → เสริมด้วย intraoperative cholangiography · ERCP และ PTC เห็นละเอียดแต่ invasive และมีรังสี · CT มีรังสี · HIDA ไม่ให้กายวิภาคละเอียด · สไลด์หน้า 31 ลายมือไฟล์ 79 <b>"(prefer - rad แต่รอนาน)"</b> ลายมือไฟล์ 78 <b>"คิวนาน"</b>""",
+wrong={
+"A":"""ERCP ฉีดสีย้อนผ่าน ampulla เห็นรอยต่อท่อชัดที่สุด แต่ invasive ต้องดมยา มีรังสี เสี่ยง pancreatitis และ cholangitis · จะถูกถ้าเด็ก 12 ปี MRCP สงสัย choledochocele และต้องการทั้งยืนยันและทำ endoscopic sphincterotomy ในครั้งเดียว""",
+"B":"""CT เห็นถุงและอวัยวะรอบข้าง แต่มีรังสี และเห็นท่อตับอ่อนกับรอยต่อไม่ดีเท่า MRCP · จะถูกถ้าเด็ก 8 ปีหลังตัดถุง 5 วัน ไข้สูง ปวดท้อง สงสัยรอยต่อรั่วเป็น collection หลายตำแหน่ง ต้องการวางแผนเจาะระบาย""",
+"C":"""HIDA scan ดูการขับน้ำดีลงลำไส้ ใช้สารกัมมันตรังสี ไม่ให้รายละเอียดกายวิภาคหรือรอยต่อท่อ · จะถูกถ้าทารก 6 สัปดาห์ cholestasis US ไม่เห็น triangular cord ต้องการดูว่าน้ำดีลงลำไส้ได้ไหมเพื่อตัด BA""",
+"D":"""PTC แทงเข็มผ่านตับเข้าท่อในตับที่ขยาย ฉีดสีและระบายได้ — invasive มีรังสี เสี่ยงเลือดออก ใช้เมื่อต้องระบาย · จะถูกถ้าชาย 70 ปี hilar cholangiocarcinoma ท่อในตับขยาย มี cholangitis ต้องการทั้งภาพและระบายท่อ"""},
+trap="""เลือก ERCP เพราะเห็นรอยต่อท่อชัดที่สุด หรือ CT เพราะเร็ว — โจทย์ตั้งเงื่อนไข ไม่มีรังสี + ไม่ invasive → MRCP · ERCP เก็บไว้เมื่อจะทำหัตถการ""",
+summary=[
+"""<b>MRCP = preferred</b> ก่อนผ่าตัด: เห็นท่อในตับ ถุง และรอยต่อท่อตับอ่อน โดยไม่มีรังสี ไม่ invasive""",
+"""สิ่งที่ต้องรู้ก่อนตัด: type (I หรือ IVa) · นิ่ว · APBDU และความยาว common channel""",
+"""ข้อจำกัด: รอนาน คิวนาน เด็กเล็กต้อง sedation · ทารกท่อเล็กเห็นไม่ชัด → intraoperative cholangiography เสริม""",
+"""ERCP, PTC: invasive + รังสี ใช้เมื่อต้องทำหัตถการ · CT มีรังสี""",
+"""ลำดับ: US (1st) → MRCP (2nd)""",
+"""สไลด์หน้า 32 ชิ้นเนื้อจริง ลายมือไฟล์ 79 "dilated CBD" ต่อกับ "GB" — ขอบเขตที่ MRCP ต้องบอกก่อนตัด"""],
+opinion="""เห็นด้วยกับคำตอบ E ความมั่นใจสูง — สไลด์หน้า 31 ไฟล์ 79 ไฮไลต์ MRCP พร้อมลายมือ prefer และไม่มีรังสี ไฟล์ 78 เขียน 'คิวนาน' ตรง Holcomb and Ashcraft 7e (2020) · ข้อสังเกต: ทารกเล็ก MRCP อาจเห็นรอยต่อท่อไม่ครบ จึงมักทำ intraoperative cholangiography เสริม""",
+mnemonic="""<b>'MRCP = Map ท่อ ไม่มีรังสี แต่ต้องรอ'</b>""",
+guide=G_CC,
+variants=[
+"""เด็ก 2 ปีต้องทำ MRCP แต่ไม่อยู่นิ่ง → นัด sedation หรือดมยาสั้นเพื่อทำ MRCP""",
+"""เด็ก 8 ปี MRCP เห็นท่อในตับโป่งเป็นถุงร่วม CBD → วางแผนแบบ IVa และติดตามถุงในตับหลังผ่าตัด""",
+"""ทารก 2 เดือน MRCP เห็นรอยต่อท่อไม่ชัด → intraoperative cholangiography ก่อนตัดส่วนปลายถุง"""])
+
+# ---------- 80 ----------
+if want(80): mk(Q, 80, [32, 33],
+stem="""A 5-year-old girl has a Todani type I choledochal cyst confirmed on MRCP. An episode of cholangitis has resolved with intravenous antibiotics. What is the definitive operation?""",
+opts=["Cyst excision with cholecystectomy and Roux-en-Y hepaticojejunostomy",
+"Kasai portoenterostomy at the porta hepatis with a Roux-en-Y limb",
+"Roux-en-Y cystojejunostomy leaving the cyst wall and gallbladder in place",
+"Endoscopic unroofing of the cyst with biliary sphincterotomy",
+"Left hepatectomy including the dilated segmental bile ducts"],
+interp="""เด็กหญิง 5 ปี choledochal cyst Todani I ยืนยันด้วย MRCP cholangitis สงบแล้ว → ถามการผ่าตัด definitive ต้องรู้ว่าต้องตัดถุงทั้งหมด + cholecystectomy + Roux-en-Y HJ เพราะเสี่ยงมะเร็ง""",
+why="""เป้าหมาย definitive คือ<b>เอาเยื่อบุที่เสี่ยงมะเร็งออกทั้งหมด</b>และ<b>แยกทางน้ำดีออกจากทางน้ำย่อยตับอ่อน</b>: (1) <b>ตัดถุงทั้งหมด</b>ตั้งแต่ใต้ hepatic duct bifurcation ลงถึงรอยต่อกับท่อตับอ่อน (ระวัง pancreatic duct) (2) <b>cholecystectomy</b> เพราะถุงน้ำดีสัมผัส pancreatic reflux และเสี่ยงมะเร็ง (3) ต่อท่อตับกับ <b>Roux-en-Y jejunal limb (hepaticojejunostomy)</b> ให้น้ำดีลงลำไส้โดยอาหารไม่ไหลย้อน · ทำแบบ elective หลัง cholangitis สงบ เปิดหรือ laparoscopic ได้ · <b>internal drainage (cystoduodenostomy, cystojejunostomy) เลิกใช้</b> เพราะ cholangitis นิ่ว และมะเร็งในถุงที่เหลือสูง · หลังผ่าต้อง<b>ติดตามระยะยาว</b> (รอยต่อตีบ นิ่วในตับ มะเร็งในส่วนที่เหลือ) · สไลด์หน้า 33 <b>"Resection of the extrahepatic biliary tree and cholecystectomy with hepaticoenterostomy"</b>""",
+wrong={
+"B":"""Kasai ตัดพังผืดที่ porta hepatis เย็บ Roux loop กับ portal plate ใช้เมื่อไม่มีท่อนอกตับ — choledochal cyst มีท่อตับให้ต่อแบบ duct-to-mucosa · จะถูกถ้าทารก 6 สัปดาห์อุจจาระซีด IOC ไม่เห็นท่อนอกตับ""",
+"C":"""ระบายถุงเข้าลำไส้โดยทิ้งถุงไว้เคยใช้ในอดีต แต่ทิ้งเยื่อบุที่เสี่ยงมะเร็ง cholangitis นิ่ว และมะเร็งสูง · ไม่มีสถานการณ์ใดที่เป็น definitive operation ในปัจจุบัน เพราะ type I เอาถุงออกได้ รายวิกฤติใช้ external drainage ชั่วคราว""",
+"D":"""Endoscopic unroofing + sphincterotomy ใช้กับ choledochocele (type III) ที่ถุงอยู่ในผนัง duodenum — type I อยู่นอกลำไส้ ส่องกล้องไม่ถึง · จะถูกถ้าหญิง 30 ปี pancreatitis ซ้ำ MRCP พบถุงที่ปลาย CBD นูนเข้า duodenum ท่อเหนือขึ้นไปปกติ""",
+"E":"""Hepatectomy ใช้กับถุงในตับที่จำกัดกลีบ เช่น Caroli — type I ไม่มีถุงในตับ · จะถูกถ้าเด็ก 12 ปี Caroli ถุงในตับเฉพาะกลีบซ้าย cholangitis ซ้ำ CBD ขนาดปกติ"""},
+trap="""เห็นลายมือ 'คล้าย Kasai' แล้วตอบ Kasai หรือเลือกระบายถุงเพราะง่ายกว่า — choledochal cyst ต้อง 'ตัดถุงออก' + cholecystectomy + HJ · Kasai ต่อที่ porta hepatis สำหรับ BA""",
+summary=[
+"""<b>Type I definitive = cyst excision + cholecystectomy + Roux-en-Y hepaticojejunostomy</b>""",
+"""ตัดถุงจากใต้ bifurcation ถึงรอยต่อท่อตับอ่อน — ระวัง pancreatic duct""",
+"""<b>ห้าม internal drainage</b> (cystoduodenostomy, cystojejunostomy): cholangitis นิ่ว มะเร็งสูง""",
+"""cholangitis → antibiotic ให้สงบก่อน แล้วผ่าตัด elective""",
+"""ติดตามระยะยาว: รอยต่อตีบ นิ่วในตับ มะเร็งในส่วนที่เหลือ — ลายมือไฟล์ 79 "(อาจมี remnant)\"""",
+"""ต่างจาก Kasai: HJ ต่อท่อกับ mucosa · Kasai ต่อ Roux loop กับ portal plate หลังตัดพังผืด""",
+"""สไลด์หน้า 32 ชิ้นเนื้อ GB ต่อกับ dilated CBD ที่ตัดออกเป็นชิ้นเดียว"""],
+opinion="""เห็นด้วยกับคำตอบ A ความมั่นใจสูง — ตรงสไลด์หน้า 33 ที่สองไฟล์ไฮไลต์ และ Holcomb and Ashcraft 7e (2020) · ลายมือไฟล์ 79 '~ Kasai + cholecystec.' และ 'คล้าย Kasai' หมายถึงใช้ Roux loop เหมือนกัน ไม่ใช่ทำ Kasai · hepaticoduodenostomy ใช้ได้แต่ bile reflux มากกว่า""",
+mnemonic="""<b>'ตัด-ตัด-ต่อ'</b> — ตัดถุง · ตัดถุงน้ำดี · ต่อ Roux-en-Y HJ""",
+guide=G_CC+"""; Sabiston Textbook of Surgery 21st ed. (2022) — Pediatric surgery""",
+variants=[
+"""ทารก 2 เดือน prenatal Dx choledochal cyst ไม่มีอาการ → ผ่าตัด excision แบบ elective ภายในขวบปีแรก""",
+"""เด็กมีถุงทะลุ น้ำดีในช่องท้อง sepsis → external drainage ชั่วคราว แล้วค่อยตัดถุงเมื่อพร้อม""",
+"""ผู้ใหญ่ 10 ปีหลัง HJ ไข้ เหลือง MRCP พบรอยต่อตีบและนิ่วในตับ → แก้รอยต่อ revision HJ หรือขยายผ่าน PTBD"""])
+
+save(Q, OUT)
+
+# ===== แก้หลังตรวจอิสระ (รันซ้ำได้) =====
+def _fx(Q, k, fld, old, new):
+    q = Q[str(k)]
+    def rep(s):
+        if old in s: return s.replace(old, new)
+        assert new in s, (k, fld, old[:40])
+        return s
+    if isinstance(q[fld], str): q[fld] = rep(q[fld])
+    elif isinstance(q[fld], list): q[fld] = [rep(s) if (old in s or new in s) else s for s in q[fld]]; assert any(new in s for s in q[fld]), (k, fld)
+    else: raise ValueError(fld)
+_fx(Q, 73, 'opinion', "ลายมือไฟล์ 78 และไฟล์ 79 'pancreatobiliary junction. abn.' ตรงกัน", "ลายมือไฟล์ 79 'pancreatobiliary junction. abn.' ตรงกับไฟล์ 78")
+_fx(Q, 78, 'opinion', "เขียน '1st' ท้าย Ultrasound", "เขียน '1st' ที่บรรทัด Ultrasound")
+save(Q, OUT)

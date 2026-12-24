@@ -1,0 +1,914 @@
+{
+ "id": "L33", "key": "L37",
+ "title": "L33 PLASTIC · Cancer of Oral Cavity",
+ "short": "L33",
+ "src": "L33 Intraoral cancer (Cancer of Oral Cavity) — Pasu Promniyom, MD (Plastic) · L37_Intraoral_cancer__78_.pdf · 43 หน้า (ไฮไลต์ + ลายมือ) · เบลอตาผู้ป่วย p21 p35 p36 p39",
+ "tags": [
+  "Head & neck",
+  "Plastic",
+  "Onco"
+ ],
+ "head": "/* Unit round — L33 PLASTIC · Cancer of Oral Cavity · term (ผู้ใช้สั่ง 19 ธ.ค. 2026) · 100 ข้อ ตามแผนครอบคลุม parts/PLAN_L33.json (สไลด์ 43 หน้า · เนื้อหา 41 หน้า)\n   เฉลยแบบ 78/Gen Sx ตามต้นแบบ L26/L34/L29.1 · ประกอบด้วย python3 parts/asm_unit.py L33 จาก parts/fill/l33_r*.json (สร้างด้วย parts/l33_common.py) + parts/L33_orig.json (ans/tags จากแผน)\n   case-based · kimg = img/l33_p<N>.jpg · notes = parts/notes_L33_pages.py (ถอดครบทุกหน้า parts/notes_pg/L33/) */",
+ "QB": [
+  {
+   "n": 1,
+   "ans": 0,
+   "tags": [
+    "Head & neck",
+    "Plastic",
+    "Onco"
+   ]
+  },
+  {
+   "n": 2,
+   "ans": 4,
+   "tags": [
+    "Head & neck",
+    "Plastic",
+    "Onco"
+   ]
+  },
+  {
+   "n": 3,
+   "ans": 2,
+   "tags": [
+    "Head & neck",
+    "Plastic",
+    "Onco"
+   ]
+  },
+  {
+   "n": 4,
+   "ans": 4,
+   "tags": [
+    "Head & neck",
+    "Plastic",
+    "Onco"
+   ]
+  },
+  {
+   "n": 5,
+   "ans": 1,
+   "tags": [
+    "Head & neck",
+    "Plastic",
+    "Onco"
+   ]
+  },
+  {
+   "n": 6,
+   "ans": 1,
+   "tags": [
+    "Head & neck",
+    "Plastic",
+    "Onco"
+   ]
+  },
+  {
+   "n": 7,
+   "ans": 1,
+   "tags": [
+    "Head & neck",
+    "Plastic",
+    "Onco"
+   ]
+  },
+  {
+   "n": 8,
+   "ans": 0,
+   "tags": [
+    "Head & neck",
+    "Plastic",
+    "Onco"
+   ]
+  },
+  {
+   "n": 9,
+   "ans": 3,
+   "tags": [
+    "Head & neck",
+    "Plastic",
+    "Onco"
+   ]
+  },
+  {
+   "n": 10,
+   "ans": 1,
+   "tags": [
+    "Head & neck",
+    "Plastic",
+    "Onco"
+   ]
+  },
+  {
+   "n": 11,
+   "ans": 2,
+   "tags": [
+    "Head & neck",
+    "Plastic",
+    "Onco"
+   ]
+  },
+  {
+   "n": 12,
+   "ans": 4,
+   "tags": [
+    "Head & neck",
+    "Plastic",
+    "Onco"
+   ]
+  },
+  {
+   "n": 13,
+   "ans": 3,
+   "tags": [
+    "Head & neck",
+    "Plastic",
+    "Onco"
+   ]
+  },
+  {
+   "n": 14,
+   "ans": 3,
+   "tags": [
+    "Head & neck",
+    "Plastic",
+    "Onco"
+   ]
+  },
+  {
+   "n": 15,
+   "ans": 0,
+   "tags": [
+    "Head & neck",
+    "Plastic",
+    "Onco"
+   ]
+  },
+  {
+   "n": 16,
+   "ans": 0,
+   "tags": [
+    "Head & neck",
+    "Plastic",
+    "Onco"
+   ]
+  },
+  {
+   "n": 17,
+   "ans": 0,
+   "tags": [
+    "Head & neck",
+    "Plastic",
+    "Onco"
+   ]
+  },
+  {
+   "n": 18,
+   "ans": 1,
+   "tags": [
+    "Head & neck",
+    "Plastic",
+    "Onco"
+   ]
+  },
+  {
+   "n": 19,
+   "ans": 3,
+   "tags": [
+    "Head & neck",
+    "Plastic",
+    "Onco"
+   ]
+  },
+  {
+   "n": 20,
+   "ans": 2,
+   "tags": [
+    "Head & neck",
+    "Plastic",
+    "Onco"
+   ]
+  },
+  {
+   "n": 21,
+   "ans": 4,
+   "tags": [
+    "Head & neck",
+    "Plastic",
+    "Onco"
+   ]
+  },
+  {
+   "n": 22,
+   "ans": 3,
+   "tags": [
+    "Head & neck",
+    "Plastic",
+    "Onco"
+   ]
+  },
+  {
+   "n": 23,
+   "ans": 0,
+   "tags": [
+    "Head & neck",
+    "Plastic",
+    "Onco"
+   ]
+  },
+  {
+   "n": 24,
+   "ans": 4,
+   "tags": [
+    "Head & neck",
+    "Plastic",
+    "Onco"
+   ]
+  },
+  {
+   "n": 25,
+   "ans": 1,
+   "tags": [
+    "Head & neck",
+    "Plastic",
+    "Onco"
+   ]
+  },
+  {
+   "n": 26,
+   "ans": 3,
+   "tags": [
+    "Head & neck",
+    "Plastic",
+    "Onco"
+   ]
+  },
+  {
+   "n": 27,
+   "ans": 3,
+   "tags": [
+    "Head & neck",
+    "Plastic",
+    "Onco"
+   ]
+  },
+  {
+   "n": 28,
+   "ans": 3,
+   "tags": [
+    "Head & neck",
+    "Plastic",
+    "Onco"
+   ]
+  },
+  {
+   "n": 29,
+   "ans": 4,
+   "tags": [
+    "Head & neck",
+    "Plastic",
+    "Onco"
+   ]
+  },
+  {
+   "n": 30,
+   "ans": 1,
+   "tags": [
+    "Head & neck",
+    "Plastic",
+    "Onco"
+   ]
+  },
+  {
+   "n": 31,
+   "ans": 0,
+   "tags": [
+    "Head & neck",
+    "Plastic",
+    "Onco"
+   ]
+  },
+  {
+   "n": 32,
+   "ans": 4,
+   "tags": [
+    "Head & neck",
+    "Plastic",
+    "Onco"
+   ]
+  },
+  {
+   "n": 33,
+   "ans": 0,
+   "tags": [
+    "Head & neck",
+    "Plastic",
+    "Onco"
+   ]
+  },
+  {
+   "n": 34,
+   "ans": 0,
+   "tags": [
+    "Head & neck",
+    "Plastic",
+    "Onco"
+   ]
+  },
+  {
+   "n": 35,
+   "ans": 0,
+   "tags": [
+    "Head & neck",
+    "Plastic",
+    "Onco"
+   ]
+  },
+  {
+   "n": 36,
+   "ans": 3,
+   "tags": [
+    "Head & neck",
+    "Plastic",
+    "Onco"
+   ]
+  },
+  {
+   "n": 37,
+   "ans": 2,
+   "tags": [
+    "Head & neck",
+    "Plastic",
+    "Onco"
+   ]
+  },
+  {
+   "n": 38,
+   "ans": 1,
+   "tags": [
+    "Head & neck",
+    "Plastic",
+    "Onco"
+   ]
+  },
+  {
+   "n": 39,
+   "ans": 2,
+   "tags": [
+    "Head & neck",
+    "Plastic",
+    "Onco"
+   ]
+  },
+  {
+   "n": 40,
+   "ans": 4,
+   "tags": [
+    "Head & neck",
+    "Plastic",
+    "Onco"
+   ]
+  },
+  {
+   "n": 41,
+   "ans": 2,
+   "tags": [
+    "Head & neck",
+    "Plastic",
+    "Onco"
+   ]
+  },
+  {
+   "n": 42,
+   "ans": 2,
+   "tags": [
+    "Head & neck",
+    "Plastic",
+    "Onco"
+   ]
+  },
+  {
+   "n": 43,
+   "ans": 1,
+   "tags": [
+    "Head & neck",
+    "Plastic",
+    "Onco"
+   ]
+  },
+  {
+   "n": 44,
+   "ans": 2,
+   "tags": [
+    "Head & neck",
+    "Plastic",
+    "Onco"
+   ]
+  },
+  {
+   "n": 45,
+   "ans": 4,
+   "tags": [
+    "Head & neck",
+    "Plastic",
+    "Onco"
+   ]
+  },
+  {
+   "n": 46,
+   "ans": 4,
+   "tags": [
+    "Head & neck",
+    "Plastic",
+    "Onco"
+   ]
+  },
+  {
+   "n": 47,
+   "ans": 4,
+   "tags": [
+    "Head & neck",
+    "Plastic",
+    "Onco"
+   ]
+  },
+  {
+   "n": 48,
+   "ans": 3,
+   "tags": [
+    "Head & neck",
+    "Plastic",
+    "Onco"
+   ]
+  },
+  {
+   "n": 49,
+   "ans": 1,
+   "tags": [
+    "Head & neck",
+    "Plastic",
+    "Onco"
+   ]
+  },
+  {
+   "n": 50,
+   "ans": 2,
+   "tags": [
+    "Head & neck",
+    "Plastic",
+    "Onco"
+   ]
+  },
+  {
+   "n": 51,
+   "ans": 0,
+   "tags": [
+    "Head & neck",
+    "Plastic",
+    "Onco"
+   ]
+  },
+  {
+   "n": 52,
+   "ans": 3,
+   "tags": [
+    "Head & neck",
+    "Plastic",
+    "Onco"
+   ]
+  },
+  {
+   "n": 53,
+   "ans": 2,
+   "tags": [
+    "Head & neck",
+    "Plastic",
+    "Onco"
+   ]
+  },
+  {
+   "n": 54,
+   "ans": 0,
+   "tags": [
+    "Head & neck",
+    "Plastic",
+    "Onco"
+   ]
+  },
+  {
+   "n": 55,
+   "ans": 0,
+   "tags": [
+    "Head & neck",
+    "Plastic",
+    "Onco"
+   ]
+  },
+  {
+   "n": 56,
+   "ans": 4,
+   "tags": [
+    "Head & neck",
+    "Plastic",
+    "Onco"
+   ]
+  },
+  {
+   "n": 57,
+   "ans": 2,
+   "tags": [
+    "Head & neck",
+    "Plastic",
+    "Onco"
+   ]
+  },
+  {
+   "n": 58,
+   "ans": 0,
+   "tags": [
+    "Head & neck",
+    "Plastic",
+    "Onco"
+   ]
+  },
+  {
+   "n": 59,
+   "ans": 0,
+   "tags": [
+    "Head & neck",
+    "Plastic",
+    "Onco"
+   ]
+  },
+  {
+   "n": 60,
+   "ans": 3,
+   "tags": [
+    "Head & neck",
+    "Plastic",
+    "Onco"
+   ]
+  },
+  {
+   "n": 61,
+   "ans": 1,
+   "tags": [
+    "Head & neck",
+    "Plastic",
+    "Onco"
+   ]
+  },
+  {
+   "n": 62,
+   "ans": 2,
+   "tags": [
+    "Head & neck",
+    "Plastic",
+    "Onco"
+   ]
+  },
+  {
+   "n": 63,
+   "ans": 1,
+   "tags": [
+    "Head & neck",
+    "Plastic",
+    "Onco"
+   ]
+  },
+  {
+   "n": 64,
+   "ans": 0,
+   "tags": [
+    "Head & neck",
+    "Plastic",
+    "Onco"
+   ]
+  },
+  {
+   "n": 65,
+   "ans": 1,
+   "tags": [
+    "Head & neck",
+    "Plastic",
+    "Onco"
+   ]
+  },
+  {
+   "n": 66,
+   "ans": 3,
+   "tags": [
+    "Head & neck",
+    "Plastic",
+    "Onco"
+   ]
+  },
+  {
+   "n": 67,
+   "ans": 3,
+   "tags": [
+    "Head & neck",
+    "Plastic",
+    "Onco"
+   ]
+  },
+  {
+   "n": 68,
+   "ans": 4,
+   "tags": [
+    "Head & neck",
+    "Plastic",
+    "Onco"
+   ]
+  },
+  {
+   "n": 69,
+   "ans": 2,
+   "tags": [
+    "Head & neck",
+    "Plastic",
+    "Onco"
+   ]
+  },
+  {
+   "n": 70,
+   "ans": 3,
+   "tags": [
+    "Head & neck",
+    "Plastic",
+    "Onco"
+   ]
+  },
+  {
+   "n": 71,
+   "ans": 2,
+   "tags": [
+    "Head & neck",
+    "Plastic",
+    "Onco"
+   ]
+  },
+  {
+   "n": 72,
+   "ans": 3,
+   "tags": [
+    "Head & neck",
+    "Plastic",
+    "Onco"
+   ]
+  },
+  {
+   "n": 73,
+   "ans": 0,
+   "tags": [
+    "Head & neck",
+    "Plastic",
+    "Onco"
+   ]
+  },
+  {
+   "n": 74,
+   "ans": 1,
+   "tags": [
+    "Head & neck",
+    "Plastic",
+    "Onco"
+   ]
+  },
+  {
+   "n": 75,
+   "ans": 4,
+   "tags": [
+    "Head & neck",
+    "Plastic",
+    "Onco"
+   ]
+  },
+  {
+   "n": 76,
+   "ans": 4,
+   "tags": [
+    "Head & neck",
+    "Plastic",
+    "Onco"
+   ]
+  },
+  {
+   "n": 77,
+   "ans": 4,
+   "tags": [
+    "Head & neck",
+    "Plastic",
+    "Onco"
+   ]
+  },
+  {
+   "n": 78,
+   "ans": 2,
+   "tags": [
+    "Head & neck",
+    "Plastic",
+    "Onco"
+   ]
+  },
+  {
+   "n": 79,
+   "ans": 2,
+   "tags": [
+    "Head & neck",
+    "Plastic",
+    "Onco"
+   ]
+  },
+  {
+   "n": 80,
+   "ans": 1,
+   "tags": [
+    "Head & neck",
+    "Plastic",
+    "Onco"
+   ]
+  },
+  {
+   "n": 81,
+   "ans": 3,
+   "tags": [
+    "Head & neck",
+    "Plastic",
+    "Onco"
+   ]
+  },
+  {
+   "n": 82,
+   "ans": 4,
+   "tags": [
+    "Head & neck",
+    "Plastic",
+    "Onco"
+   ]
+  },
+  {
+   "n": 83,
+   "ans": 4,
+   "tags": [
+    "Head & neck",
+    "Plastic",
+    "Onco"
+   ]
+  },
+  {
+   "n": 84,
+   "ans": 3,
+   "tags": [
+    "Head & neck",
+    "Plastic",
+    "Onco"
+   ]
+  },
+  {
+   "n": 85,
+   "ans": 1,
+   "tags": [
+    "Head & neck",
+    "Plastic",
+    "Onco"
+   ]
+  },
+  {
+   "n": 86,
+   "ans": 1,
+   "tags": [
+    "Head & neck",
+    "Plastic",
+    "Onco"
+   ]
+  },
+  {
+   "n": 87,
+   "ans": 3,
+   "tags": [
+    "Head & neck",
+    "Plastic",
+    "Onco"
+   ]
+  },
+  {
+   "n": 88,
+   "ans": 3,
+   "tags": [
+    "Head & neck",
+    "Plastic",
+    "Onco"
+   ]
+  },
+  {
+   "n": 89,
+   "ans": 2,
+   "tags": [
+    "Head & neck",
+    "Plastic",
+    "Onco"
+   ]
+  },
+  {
+   "n": 90,
+   "ans": 1,
+   "tags": [
+    "Head & neck",
+    "Plastic",
+    "Onco"
+   ]
+  },
+  {
+   "n": 91,
+   "ans": 2,
+   "tags": [
+    "Head & neck",
+    "Plastic",
+    "Onco"
+   ]
+  },
+  {
+   "n": 92,
+   "ans": 0,
+   "tags": [
+    "Head & neck",
+    "Plastic",
+    "Onco"
+   ]
+  },
+  {
+   "n": 93,
+   "ans": 4,
+   "tags": [
+    "Head & neck",
+    "Plastic",
+    "Onco"
+   ]
+  },
+  {
+   "n": 94,
+   "ans": 0,
+   "tags": [
+    "Head & neck",
+    "Plastic",
+    "Onco"
+   ]
+  },
+  {
+   "n": 95,
+   "ans": 1,
+   "tags": [
+    "Head & neck",
+    "Plastic",
+    "Onco"
+   ]
+  },
+  {
+   "n": 96,
+   "ans": 0,
+   "tags": [
+    "Head & neck",
+    "Plastic",
+    "Onco"
+   ]
+  },
+  {
+   "n": 97,
+   "ans": 4,
+   "tags": [
+    "Head & neck",
+    "Plastic",
+    "Onco"
+   ]
+  },
+  {
+   "n": 98,
+   "ans": 1,
+   "tags": [
+    "Head & neck",
+    "Plastic",
+    "Onco"
+   ]
+  },
+  {
+   "n": 99,
+   "ans": 2,
+   "tags": [
+    "Head & neck",
+    "Plastic",
+    "Onco"
+   ]
+  },
+  {
+   "n": 100,
+   "ans": 2,
+   "tags": [
+    "Head & neck",
+    "Plastic",
+    "Onco"
+   ]
+  }
+ ]
+}

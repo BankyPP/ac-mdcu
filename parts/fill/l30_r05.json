@@ -1,452 +1,475 @@
 {
  "41": {
-  "stem": "A 62-year-old woman with recurrent urinary infections has a large branched stone in the right kidney. Urine culture grows Proteus mirabilis and urine pH is 8.0. Which stone composition is most likely?",
+  "stem": "A 68-year-old woman's colon cancer specimen has no positive lymph nodes among 16 examined, but two discrete tumor deposits in the mesentery. Which N category applies?",
   "opts": [
-   "Uric acid",
-   "Calcium oxalate monohydrate",
-   "Cystine",
-   "Xanthine",
-   "Struvite"
+   "N0",
+   "N1c",
+   "N1a",
+   "M1a, distant metastasis",
+   "N2a"
   ],
-  "ans": 4,
-  "notes": "สไลด์หน้า 12 — ตัวพิมพ์: <b>Causes · Struvite</b> · Urinary tract infection with urease-splitting organism in alkaline urine – Proteus species – Klebsiella<br>ลายมือ/ไฮไลต์หน้า 12: ไฮไลต์เหลือง \"Struvite\" · ไฮไลต์เหลือง+ม่วง \"Urinary tract infection\", \"urease-splitting organism\", \"alkaline urine\", \"Proteus\", \"Klebsiella\" · ลายมือน้ำเงิน: <b>\"⚠ E. coli ไม่มี urease → ไม่เกิด Struvite stone\"</b> (ไฮไลต์ม่วง) กิ่งล่าง <b>\"└ มักเป็น 2° infection ไม่ได้เป็นสาเหตุนิ่ว\"</b><br>สัญลักษณ์คณะ: ไม่มีสัญลักษณ์ที่พิมพ์มากับสไลด์ (ดาว/สามเหลี่ยม/วงกลม) และไม่มีกากบาท → ถือเป็นหน้าสำคัญทุกหน้า",
+  "ans": 1,
+  "notes": "สไลด์หน้า 19 — ตัวพิมพ์: แผนภาพ TNM AJCC 8th: <b>Tis</b> Involvement of lamina propria with no extension through muscularis mucosae · <b>T1</b> Tumor invades the submucosa · <b>T2</b> Tumor invades the muscularis propria · <b>T3</b> Tumor invades through the muscularis propria into pericolorectal tissues · <b>T4a</b> Tumor invades through the visceral peritoneum (including gross perforation of the bowel through tumor and continuous invasion of tumor through areas of inflammation to the surface of the visceral peritoneum) · <b>T4b</b> Tumor directly invades or adheres to adjacent organs or structures · <b>N0</b> No regional lymph node metastasis · <b>N1a</b> 1 + node (= 1 node) · <b>N1b</b> 2 or 3 nodes · <b>N1c</b> No positive nodes, but tumor deposits in the: Subserosa Mesentery Nonperitonealized pericolic, or perirectal/mesorectal tissues · <b>N2a</b> 4 to 6 nodes · <b>N2b</b> 7 or more nodes · <b>M0</b> No metastasis · <b>M1a</b> Metastasis to one site or organ is identified without peritoneal metastasis · <b>M1b</b> Metastasis to two or more sites or organs is identified without peritoneal metastasis · <b>M1c</b> Metastasis to the peritoneal surface is identified alone or with other site or organ metastases<br>รูปในสไลด์หน้า 19: ภาพ 3 มิติผนังลำไส้ก้อนสีน้ำเงินลึกขึ้นเรื่อย ๆ · ต่อมน้ำเหลืองสีเขียวเรียงเป็นแถว · ตับมีจุดแพร่กระจาย · เยื่อบุช่องท้องมีก้อน<br>ลายมือ/ไฮไลต์หน้า 19: ไฮไลต์ชมพูบนคำ (ในภาพ): no extension through muscularis mucosae · invades the submucosa · invades the muscularis propria · invades through the muscularis propria into pericolorectal tissues · adjacent organs or structures · visceral peritoneum · 1 + node · 2 or 3 nodes · 4 to 6 nodes · ลายมือน้ำเงิน \"ดูความลึก\" (เหนือ T1) · \"ดูจำนวน LN\" (เหนือ N0)<br>สัญลักษณ์คณะ: ไม่มีสัญลักษณ์ที่พิมพ์มากับสไลด์ (ดาว/สามเหลี่ยม/วงกลม) และไม่มีกากบาท → ถือเป็นหน้าสำคัญทุกหน้า · ขีดเส้นแดง ไฮไลต์ชมพู ลายมือน้ำเงิน (หลัก) และลายมือขาว เป็นของผู้จด (78)",
   "kimg": [
-   "l30_p12"
+   "l30_p19"
   ],
-  "src": "L30 Urolithiasis · สไลด์หน้า 12 · ไม่มีสัญลักษณ์คณะ · ตัวพิมพ์ + ลายมือ + ไฮไลต์",
+  "src": "L30 Colorectal Cancer · สไลด์หน้า 19 · ไม่มีสัญลักษณ์คณะ · ตัวพิมพ์ + รูป + ลายมือ/ไฮไลต์",
   "tags": [
-   "Urology"
+   "Colorectal",
+   "Onco"
   ],
-  "interp": "หญิง UTI ซ้ำ นิ่วแตกแขนง <b>Proteus mirabilis</b> <b>urine pH 8.0</b> → ถามชนิดนิ่ว → สไลด์หน้า 12 <b>Struvite: UTI with urease-splitting organism in alkaline urine – Proteus</b>",
-  "why": "<b>Proteus mirabilis</b> เป็นเชื้อสร้าง <b>urease</b> ที่สำคัญที่สุด · urease ย่อย urea → <b>ammonia + CO<sub>2</sub></b> → ammonia จับ H<sup>+</sup> เป็น ammonium ทำให้<b>ปัสสาวะด่างมาก (pH &gt; 7.2)</b> → magnesium ammonium phosphate (<b>struvite</b>) และ carbonate apatite ตกผลึกเร็ว · นิ่วโตเร็วเป็น<b>staghorn</b> ภายในสัปดาห์ถึงเดือน · แบคทีเรียฝังในนิ่ว ยาปฏิชีวนะเข้าไม่ถึง จึงติดเชื้อซ้ำไม่หยุดจนกว่าจะเอานิ่วออกหมด · ผู้หญิงเป็นมากกว่าชายเพราะ UTI บ่อยกว่า · รักษา: <b>PCNL</b> สำหรับ staghorn + ยาปฏิชีวนะตามผลเพาะเชื้อ ± acetohydroxamic acid ถ้าผ่าตัดไม่ได้ · สไลด์หน้า 12 ไฮไลต์ <b>Struvite</b> · <b>urease-splitting organism</b> · <b>alkaline urine</b> · <b>Proteus</b>",
+  "interp": "มะเร็ง colon ของหญิง 68 ปีไม่พบต่อมน้ำเหลืองบวกใน 16 ต่อม แต่มี tumor deposit แยกเดี่ยว 2 ก้อนใน mesentery ถาม N category · ต้องรู้ว่า tumor deposit โดยไม่มีต่อมบวกคือ N1c",
+  "why": "<b>tumor deposit</b> คือก้อนมะเร็งแยกเดี่ยวในไขมันรอบลำไส้หรือ mesentery ที่ไม่มีโครงสร้างต่อมน้ำเหลืองเหลืออยู่ อาจมาจากการลุกลามตามหลอดเลือด เส้นประสาท หรือต่อมน้ำเหลืองที่ถูกแทนที่หมด · AJCC 8th ให้ <b>N1c</b> เมื่อ <b>ไม่มีต่อมน้ำเหลืองบวก แต่มี tumor deposit</b> ใน subserosa, mesentery หรือไขมันรอบ colon หรือ mesorectum ที่ไม่มี peritoneum คลุม · ถ้ามีต่อมน้ำเหลืองบวกอยู่แล้ว deposit ไม่เปลี่ยน N category แต่ให้บันทึกไว้เป็นปัจจัยพยากรณ์ · N1c ทำให้เป็น <b>ระยะ III</b> แม้ต่อมทั้งหมดปกติ จึงต้องให้เคมีบำบัดเสริม · ต่างจากการแพร่กระจายไกลที่ต้องอยู่นอกบริเวณต่อมน้ำเหลืองของลำไส้ส่วนนั้น · สไลด์หน้า 19 <b>\"N1c No positive nodes, but tumor deposits in the\"</b>",
   "wrong": {
-   "A": "Uric acid เกิดใน urine <b>กรด</b> pH ต่ำกว่า 5.5 ตรงข้ามกับ pH 8.0 และไม่สัมพันธ์กับ Proteus · จะถูกถ้าเป็นชายเป็น gout และเบาหวาน urine pH 5.0 และนิ่วไม่เห็นบน KUB",
-   "B": "Calcium oxalate monohydrate ไม่ขึ้นกับ pH และไม่ต้องมีเชื้อ ไม่ใช่นิ่วแตกแขนงที่โตเร็วจาก Proteus · จะถูกถ้าเป็นผู้ใหญ่ไม่มี UTI นิ่ว 8 mm ทึบรังสีชัด และดื้อต่อ shock wave",
-   "C": "Cystine เกิดใน urine กรดจากโรคพันธุกรรม ไม่เกี่ยวกับการติดเชื้อ · จะถูกถ้าเป็นวัยรุ่นนิ่วซ้ำตั้งแต่อายุ 13 ผลึกหกเหลี่ยม และ cystine ในปัสสาวะ 24 ชม. สูง",
-   "D": "Xanthine stone พบน้อยมาก เกิดจากขาด xanthine oxidase หรือได้ allopurinol ขนาดสูง ไม่เกี่ยวกับ Proteus · จะถูกถ้าเป็นผู้ป่วย Lesch–Nyhan ที่ได้ allopurinol ขนาดสูงแล้วมีนิ่วใสชนิดใหม่"
+   "A": "N0 คือไม่มีมะเร็งในต่อมน้ำเหลืองและไม่มี tumor deposit ด้วย · จะถูกถ้าเป็นหญิงอายุ 68 ปีที่ตรวจต่อมน้ำเหลือง 16 ต่อมแล้วปกติทั้งหมดและพยาธิไม่พบก้อนมะเร็งแยกเดี่ยวใน mesentery",
+   "C": "N1a คือต่อมน้ำเหลืองบวก 1 ต่อม ซึ่งต้องเห็นโครงสร้างต่อมน้ำเหลือง ไม่ใช่ deposit ที่ไม่มีโครงสร้างต่อม · จะถูกถ้าเป็นหญิงอายุ 68 ปีที่พยาธิพบมะเร็งในต่อมน้ำเหลือง 1 จาก 16 ต่อม และไม่มี deposit",
+   "D": "M1a คือการแพร่กระจายไปอวัยวะเดียวหรือต่อมน้ำเหลืองนอกบริเวณ ไม่ใช่ deposit ใน mesentery ของลำไส้ส่วนนั้น · จะถูกถ้าเป็นหญิงอายุ 68 ปีที่มีก้อนแพร่กระจายในตับหลายก้อนโดยไม่มีการแพร่ไปปอดหรือเยื่อบุช่องท้อง",
+   "E": "N2a คือต่อมน้ำเหลืองบวก 4–6 ต่อม และ deposit ไม่ถูกนับรวมเป็นจำนวนต่อม · จะถูกถ้าเป็นหญิงอายุ 68 ปีที่พยาธิพบมะเร็งในต่อมน้ำเหลือง 5 จาก 16 ต่อม ไม่มีการแพร่กระจายไกล"
   },
-  "trap": "นิ่วแตกแขนงชวนคิดว่าเป็น cystine หรือ uric acid ก็ได้ · ตัวชี้ขาดคือ <b>Proteus + urine pH 8</b> = <b>struvite</b>",
+  "trap": "deposit ใน mesentery ทำให้คิดว่าเป็นการแพร่กระจายไกลหรือนับเป็นต่อม · AJCC ให้ <b>ไม่มีต่อมบวก + มี deposit = N1c</b> ซึ่งเป็นระยะ III",
   "summary": [
-   "Struvite: UTI with urease-splitting organism in alkaline urine (หน้า 12)",
-   "Proteus · Klebsiella (หน้า 12) · Providencia · Serratia · Staphylococcus (EAU 2026)",
-   "Urease: urea → ammonia → urine pH > 7.2 → MAP + carbonate apatite",
-   "โตเร็วเป็น staghorn · แบคทีเรียฝังในนิ่ว ยาเข้าไม่ถึง",
-   "รักษา: เอาออกให้หมด (PCNL) + ATB ตามเพาะเชื้อ ± AHA ถ้าผ่าตัดไม่ได้",
-   "ติดตามทุกเดือนจน urine sterile หลายเดือน (หน้า 45)"
+   "tumor deposit คือก้อนมะเร็งแยกเดี่ยวในไขมันรอบลำไส้หรือ mesentery ที่ไม่มีโครงสร้างต่อมน้ำเหลือง",
+   "N1c คือไม่มีต่อมน้ำเหลืองบวก แต่มี tumor deposit ใน subserosa, mesentery หรือไขมันรอบลำไส้",
+   "ถ้ามีต่อมน้ำเหลืองบวกอยู่แล้ว deposit ไม่เปลี่ยน N category แต่บันทึกเป็นปัจจัยพยากรณ์",
+   "N1c ทำให้เป็นระยะ III แม้ต่อมน้ำเหลืองทั้งหมดปกติ จึงต้องให้เคมีบำบัดเสริมหลังผ่าตัด",
+   "deposit อยู่ในบริเวณระบายน้ำเหลืองของลำไส้ส่วนนั้น ต่างจากการแพร่กระจายไกลที่เป็น M1",
+   "tumor deposit สัมพันธ์กับพยากรณ์ที่แย่กว่า และอาจมาจากการลุกลามตามหลอดเลือดหรือเส้นประสาท",
+   "ลายมือในสไลด์ย้ำว่า N ดูจากจำนวนต่อมน้ำเหลือง ส่วน deposit จัดเป็นหมวดพิเศษ N1c"
   ],
-  "opinion": "เห็นด้วยกับคำตอบ E ความมั่นใจสูง — สไลด์หน้า 12 ไฮไลต์ Proteus และ alkaline urine เป็นเงื่อนไขของ struvite ตรงกรณีนี้ · EAU 2026 ให้เอานิ่วติดเชื้อออกทั้งหมด",
-  "mnemonic": "<b>'Proteus ทำฉี่ด่าง → Struvite เขากวาง'</b>",
-  "guide": "EAU Guidelines on Urolithiasis, limited update March 2026 (Skolarikos A, et al.) — infection stones; bladder stones; Campbell-Walsh-Wein Urology 12th ed. (2021) — Urinary lithiasis; lower urinary tract calculi; Smith & Tanagho's General Urology 19th ed. (2020)",
+  "opinion": "เห็นด้วยกับคำตอบ B ความมั่นใจสูง — สไลด์หน้า 19 นิยาม N1c ว่าไม่มีต่อมบวกแต่มี tumor deposit ใน subserosa หรือ mesentery ตรงกับ AJCC 8th ไม่มีจุดที่สไลด์ต่างจาก guideline ในข้อนี้",
+  "mnemonic": "<b>'N1c = Clump ไม่มี node'</b> — deposit ลอย ๆ ไม่มีต่อมบวก",
+  "guide": "AJCC Cancer Staging Manual, 8th ed. (2017) — Colon and Rectum · AJCC Version 9 colon/rectum กำหนดใช้ 2027; NCCN Clinical Practice Guidelines in Oncology: Colon Cancer, Version 3.2026; Sabiston Textbook of Surgery 22nd ed. (2025) · Schwartz's Principles of Surgery 11th ed. (2019) · The ASCRS Textbook of Colon and Rectal Surgery 4th ed. (2022)",
   "variants": [
-   "ผู้ป่วยไขสันหลังบาดเจ็บสวนปัสสาวะ Proteus urine pH 8 นิ่วโตเร็ว → struvite staghorn",
-   "หญิง UTI Klebsiella urine pH 7.8 นิ่วแตกแขนง → struvite เช่นกัน",
-   "struvite staghorn ผู้ป่วยติดเตียงผ่าตัดไม่ได้ → acetohydroxamic acid + ATB",
-   "ผู้ป่วย UTI E. coli นิ่ว calcium oxalate → E. coli เป็น secondary infection"
+   "ชาย 62 ปีมะเร็ง colon ต่อมน้ำเหลืองบวก 2 ต่อมและมี deposit 3 ก้อน → N1b ส่วน deposit บันทึกเป็นปัจจัยพยากรณ์",
+   "หญิง 66 ปี T3N1c M0 หลังผ่าตัด colon → ระยะ III ต้องได้เคมีบำบัดเสริมหลังผ่าตัด",
+   "ชาย 69 ปีมะเร็ง rectum พบ deposit ใน mesorectum ไม่มีต่อมบวก → N1c เช่นเดียวกับใน colon",
+   "หญิง 58 ปีพยาธิพบก้อนมะเร็งในไขมันรอบลำไส้ที่ยังเห็นโครงสร้างต่อมน้ำเหลืองบางส่วน → นับเป็นต่อมบวก"
   ]
  },
  "42": {
-  "stem": "How do urease-producing bacteria promote struvite stone formation?",
+  "stem": "A 64-year-old man with colon cancer has liver and lung metastases but no peritoneal disease. Which M category applies?",
   "opts": [
-   "They acidify urine to pH 5",
-   "They split urea into ammonia",
-   "They secrete oxalate into urine",
-   "They block urinary citrate excretion",
-   "They increase calcium absorption from the gut"
+   "M1b",
+   "M1a",
+   "M1c",
+   "M0",
+   "M1a with regional nodal disease"
   ],
-  "ans": 1,
-  "notes": "สไลด์หน้า 12 — ตัวพิมพ์: <b>Causes · Struvite</b> · Urinary tract infection with urease-splitting organism in alkaline urine – Proteus species – Klebsiella<br>ลายมือ/ไฮไลต์หน้า 12: ไฮไลต์เหลือง \"Struvite\" · ไฮไลต์เหลือง+ม่วง \"Urinary tract infection\", \"urease-splitting organism\", \"alkaline urine\", \"Proteus\", \"Klebsiella\" · ลายมือน้ำเงิน: <b>\"⚠ E. coli ไม่มี urease → ไม่เกิด Struvite stone\"</b> (ไฮไลต์ม่วง) กิ่งล่าง <b>\"└ มักเป็น 2° infection ไม่ได้เป็นสาเหตุนิ่ว\"</b><br>สัญลักษณ์คณะ: ไม่มีสัญลักษณ์ที่พิมพ์มากับสไลด์ (ดาว/สามเหลี่ยม/วงกลม) และไม่มีกากบาท → ถือเป็นหน้าสำคัญทุกหน้า",
+  "ans": 0,
+  "notes": "สไลด์หน้า 19 — ตัวพิมพ์: แผนภาพ TNM AJCC 8th: <b>Tis</b> Involvement of lamina propria with no extension through muscularis mucosae · <b>T1</b> Tumor invades the submucosa · <b>T2</b> Tumor invades the muscularis propria · <b>T3</b> Tumor invades through the muscularis propria into pericolorectal tissues · <b>T4a</b> Tumor invades through the visceral peritoneum (including gross perforation of the bowel through tumor and continuous invasion of tumor through areas of inflammation to the surface of the visceral peritoneum) · <b>T4b</b> Tumor directly invades or adheres to adjacent organs or structures · <b>N0</b> No regional lymph node metastasis · <b>N1a</b> 1 + node (= 1 node) · <b>N1b</b> 2 or 3 nodes · <b>N1c</b> No positive nodes, but tumor deposits in the: Subserosa Mesentery Nonperitonealized pericolic, or perirectal/mesorectal tissues · <b>N2a</b> 4 to 6 nodes · <b>N2b</b> 7 or more nodes · <b>M0</b> No metastasis · <b>M1a</b> Metastasis to one site or organ is identified without peritoneal metastasis · <b>M1b</b> Metastasis to two or more sites or organs is identified without peritoneal metastasis · <b>M1c</b> Metastasis to the peritoneal surface is identified alone or with other site or organ metastases<br>รูปในสไลด์หน้า 19: ภาพ 3 มิติผนังลำไส้ก้อนสีน้ำเงินลึกขึ้นเรื่อย ๆ · ต่อมน้ำเหลืองสีเขียวเรียงเป็นแถว · ตับมีจุดแพร่กระจาย · เยื่อบุช่องท้องมีก้อน<br>ลายมือ/ไฮไลต์หน้า 19: ไฮไลต์ชมพูบนคำ (ในภาพ): no extension through muscularis mucosae · invades the submucosa · invades the muscularis propria · invades through the muscularis propria into pericolorectal tissues · adjacent organs or structures · visceral peritoneum · 1 + node · 2 or 3 nodes · 4 to 6 nodes · ลายมือน้ำเงิน \"ดูความลึก\" (เหนือ T1) · \"ดูจำนวน LN\" (เหนือ N0)<br>สัญลักษณ์คณะ: ไม่มีสัญลักษณ์ที่พิมพ์มากับสไลด์ (ดาว/สามเหลี่ยม/วงกลม) และไม่มีกากบาท → ถือเป็นหน้าสำคัญทุกหน้า · ขีดเส้นแดง ไฮไลต์ชมพู ลายมือน้ำเงิน (หลัก) และลายมือขาว เป็นของผู้จด (78)",
   "kimg": [
-   "l30_p12"
+   "l30_p19"
   ],
-  "src": "L30 Urolithiasis · สไลด์หน้า 12 · ไม่มีสัญลักษณ์คณะ · ตัวพิมพ์ + ลายมือ + ไฮไลต์",
+  "src": "L30 Colorectal Cancer · สไลด์หน้า 19 · ไม่มีสัญลักษณ์คณะ · ตัวพิมพ์ + รูป + ลายมือ/ไฮไลต์",
   "tags": [
-   "Urology"
+   "Colorectal",
+   "Onco"
   ],
-  "interp": "ถามกลไกที่เชื้อสร้าง urease ทำให้เกิด struvite → สไลด์หน้า 12 <b>urease-splitting organism in alkaline urine</b>",
-  "why": "<b>Urease</b> เป็นเอนไซม์ของแบคทีเรีย (ไม่มีในคน) ที่<b>ย่อย urea เป็น ammonia 2 โมเลกุลและ CO<sub>2</sub></b> · ammonia จับ H<sup>+</sup> เป็น <b>ammonium (NH<sub>4</sub><sup>+</sup>)</b> ทำให้ <b>urine pH สูงเกิน 7.2</b> · ที่ pH นี้ phosphate อยู่ในรูป PO<sub>4</sub><sup>3−</sup> มากขึ้น จับกับ magnesium และ ammonium เป็น <b>magnesium ammonium phosphate (struvite)</b> และ CO<sub>2</sub> กลายเป็น carbonate จับ calcium เป็น <b>carbonate apatite</b> · ammonia ยังทำลายชั้น glycosaminoglycan ที่ผิว urothelium ทำให้ผลึกและแบคทีเรียเกาะง่าย · ผลลัพธ์คือนิ่วโตเร็วและติดเชื้อเรื้อรัง · ยับยั้ง urease ได้ด้วย <b>acetohydroxamic acid</b> · สไลด์หน้า 12 ไฮไลต์ <b>urease-splitting organism</b> และ <b>alkaline urine</b>",
+  "interp": "ชาย 64 ปีมะเร็ง colon แพร่กระจายไปตับและปอด ไม่มีที่เยื่อบุช่องท้อง ถาม M category · ต้องรู้ว่า M1b คือแพร่ไปตั้งแต่ 2 อวัยวะขึ้นไปโดยไม่มีเยื่อบุช่องท้อง",
+  "why": "AJCC 8th แบ่ง M1 เป็นสามกลุ่มตาม <b>จำนวนอวัยวะและเยื่อบุช่องท้อง</b> · <b>M1a</b> แพร่ไปอวัยวะหรือตำแหน่งเดียว เช่น ตับอย่างเดียว หรือต่อมน้ำเหลืองไกลกลุ่มเดียว โดยไม่มีเยื่อบุช่องท้อง · <b>M1b</b> แพร่ไป <b>ตั้งแต่ 2 อวัยวะหรือตำแหน่งขึ้นไป</b> โดยไม่มีเยื่อบุช่องท้อง เช่น ตับร่วมกับปอด · <b>M1c</b> แพร่ไปเยื่อบุช่องท้อง ไม่ว่าจะมีอวัยวะอื่นร่วมหรือไม่ · การแยกเยื่อบุช่องท้องออกมาเพราะพยากรณ์แย่ที่สุด · ชายในโจทย์มีตับและปอดจึงเป็น M1b ระยะ IVB · ตับเป็นตำแหน่งแพร่กระจายที่พบบ่อยที่สุดผ่าน portal vein ตามด้วยปอด · ก้อนในตับและปอดที่จำนวนจำกัดยังพิจารณาผ่าตัดร่วมกับเคมีบำบัดได้ · สไลด์หน้า 19 <b>\"M1b Metastasis to two or more sites or organs is identified without peritoneal metastasis\"</b>",
   "wrong": {
-   "A": "Urease ทำให้ urine <b>ด่าง</b> ไม่ใช่กรด · urine pH 5 สัมพันธ์กับนิ่ว uric acid · จะถูกถ้าเป็นการถามสภาพปัสสาวะที่ทำให้เกิดนิ่ว uric acid ในผู้ป่วยเบาหวานและ metabolic syndrome",
-   "C": "แบคทีเรียสร้าง urease ไม่ได้หลั่ง oxalate · oxalate ในปัสสาวะสูงมาจากอาหาร ลำไส้ หรือ primary hyperoxaluria · จะถูกถ้าเป็นการถามกลไกนิ่วในผู้ป่วยตัดลำไส้เล็กส่วนปลายที่ดูดซึม oxalate มาก",
-   "D": "การยับยั้ง citrate ไม่ใช่กลไกหลักของ struvite แม้การติดเชื้อบางชนิดย่อย citrate ได้ · จะถูกถ้าเป็นการถามกลไก hypocitraturia ใน distal RTA ที่ proximal tubule ดูด citrate กลับมาก",
-   "E": "แบคทีเรียในทางเดินปัสสาวะไม่ได้เพิ่มการดูดซึม calcium ในลำไส้ · จะถูกถ้าเป็นการถามกลไก absorptive hypercalciuria หรือ sarcoidosis ที่ calcitriol สูงทำให้ลำไส้ดูด calcium มาก"
+   "B": "M1a คือการแพร่กระจายไปอวัยวะเดียว ซึ่งน้อยกว่าตับร่วมกับปอด · จะถูกถ้าเป็นชายอายุ 64 ปีที่มีก้อนแพร่กระจายในตับ 3 ก้อนอย่างเดียว ไม่มีในปอด และไม่มีที่เยื่อบุช่องท้อง",
+   "C": "M1c คือการแพร่ไปเยื่อบุช่องท้อง ซึ่งโจทย์ระบุว่าไม่มี · จะถูกถ้าเป็นชายอายุ 64 ปีที่ CT พบก้อนกระจายบนเยื่อบุช่องท้องและน้ำในช่องท้อง ไม่ว่าจะมีก้อนในตับร่วมหรือไม่",
+   "D": "M0 คือไม่มีการแพร่กระจายไกล ซึ่งขัดกับก้อนในตับและปอด · จะถูกถ้าเป็นชายอายุ 64 ปีที่ CT ทรวงอก ช่องท้อง อุ้งเชิงกรานไม่พบก้อนแพร่กระจาย และ CEA ลดลงปกติหลังผ่าตัด",
+   "E": "ต่อมน้ำเหลืองบริเวณลำไส้ส่วนนั้นนับเป็น N ไม่ใช่ M และไม่เปลี่ยนการแพร่สองอวัยวะเป็น M1a · ไม่มีสถานการณ์ใดที่ตับร่วมกับปอดจัดเป็น M1a เพราะนิยาม M1a ต้องเป็นอวัยวะหรือตำแหน่งเดียวเท่านั้น"
   },
-  "trap": "จำผิดว่าการติดเชื้อทำให้ปัสสาวะเป็นกรดเสมอ · urease ทำ <b>ammonia → ด่าง</b> → ได้ magnesium <b>ammonium</b> phosphate",
+  "trap": "M1a กับ M1b สับสนเพราะต่างที่จำนวน · <b>1 อวัยวะ = M1a · ≥ 2 อวัยวะ = M1b · เยื่อบุช่องท้อง = M1c</b> ไม่ว่ามีอวัยวะอื่นร่วมหรือไม่",
   "summary": [
-   "Struvite: urease-splitting organism in alkaline urine (หน้า 12)",
-   "Urease: urea → 2 ammonia + CO2 → NH4+ → urine pH > 7.2",
-   "pH สูง → PO4 3− มากขึ้น → magnesium ammonium phosphate อิ่มตัวยิ่งยวดและตกผลึก",
-   "CO2 → carbonate → carbonate apatite ร่วมในนิ่ว",
-   "Ammonia ทำลายชั้น GAG ของ urothelium → ผลึก/เชื้อเกาะง่าย",
-   "ยับยั้ง urease: acetohydroxamic acid (เมื่อผ่าตัดไม่ได้)"
+   "M1a คือแพร่กระจายไปอวัยวะหรือตำแหน่งเดียว โดยไม่มีเยื่อบุช่องท้อง",
+   "M1b คือแพร่กระจายไปตั้งแต่ 2 อวัยวะหรือตำแหน่งขึ้นไป โดยไม่มีเยื่อบุช่องท้อง",
+   "M1c คือแพร่ไปเยื่อบุช่องท้อง ไม่ว่าจะมีอวัยวะอื่นร่วมด้วยหรือไม่ ซึ่งพยากรณ์แย่ที่สุด",
+   "ต่อมน้ำเหลืองไกลนอกบริเวณของลำไส้ส่วนนั้น เช่น para-aortic นับเป็น M ไม่ใช่ N",
+   "M1a, M1b และ M1c ตรงกับระยะ IVA, IVB และ IVC ตาม AJCC 8th ซึ่งพยากรณ์แย่ลงตามลำดับ",
+   "ตับเป็นตำแหน่งแพร่กระจายที่พบบ่อยที่สุดผ่าน portal vein รองลงมาคือปอด",
+   "ก้อนแพร่กระจายในตับและปอดที่จำนวนจำกัดยังพิจารณาผ่าตัดร่วมกับเคมีบำบัดได้"
   ],
-  "opinion": "เห็นด้วยกับคำตอบ B ความมั่นใจสูง — สไลด์หน้า 12 ระบุ urease-splitting organism และ alkaline urine ซึ่งเป็นผลจากการย่อย urea เป็น ammonia · ตำรา Campbell-Walsh-Wein อธิบายกลไกเดียวกัน",
-  "mnemonic": "<b>'Urease ย่อย Urea → Ammonia → ด่าง → MAP'</b>",
-  "guide": "Campbell-Walsh-Wein Urology 12th ed. (2021) — Urinary lithiasis; lower urinary tract calculi; Smith & Tanagho's General Urology 19th ed. (2020); EAU Guidelines on Urolithiasis, limited update March 2026 (Skolarikos A, et al.) — infection stones; bladder stones",
+  "opinion": "เห็นด้วยกับคำตอบ A ความมั่นใจสูง — สไลด์หน้า 19 นิยาม M1b ว่าแพร่ไปตั้งแต่ 2 ตำแหน่งขึ้นไปโดยไม่มีเยื่อบุช่องท้อง ตรงกับ AJCC 8th ไม่มีจุดที่สไลด์ต่างจาก guideline ในข้อนี้",
+  "mnemonic": "<b>'a = alone · b = both · c = cavity'</b> — อวัยวะเดียว · หลายอวัยวะ · เยื่อบุช่องท้อง",
+  "guide": "AJCC Cancer Staging Manual, 8th ed. (2017) — Colon and Rectum · AJCC Version 9 colon/rectum กำหนดใช้ 2027; NCCN Clinical Practice Guidelines in Oncology: Colon Cancer, Version 3.2026; Sabiston Textbook of Surgery 22nd ed. (2025) · Schwartz's Principles of Surgery 11th ed. (2019) · The ASCRS Textbook of Colon and Rectal Surgery 4th ed. (2022)",
   "variants": [
-   "UTI Proteus urine pH 8.2 ผลึก coffin-lid → struvite จากกลไก urease",
-   "ผู้ป่วย gout urine pH 5.0 → uric acid ตกผลึกใน urine กรด",
-   "ผู้ป่วยตัดลำไส้เล็ก oxalate ในปัสสาวะสูง → enteric hyperoxaluria",
-   "struvite ผ่าตัดไม่ได้ → acetohydroxamic acid ยับยั้ง urease"
+   "หญิง 70 ปีมะเร็ง colon แพร่ไปตับ 2 ก้อนและต่อมน้ำเหลือง para-aortic → M1b เพราะสองตำแหน่ง",
+   "ชาย 59 ปีมะเร็ง rectum แพร่ไปปอดหลายก้อนอย่างเดียว ไม่มีที่ตับ → M1a ระยะ IVA",
+   "ชาย 70 ปีมะเร็ง colon แพร่ไปต่อมน้ำเหลืองเหนือไหปลาร้าซ้ายอย่างเดียว → ต่อมไกลกลุ่มเดียว จัดเป็น M1a",
+   "ชาย 75 ปีแพร่ไปตับ ปอด และกระดูก ไม่มีเยื่อบุช่องท้อง → M1b ระยะ IVB เน้นการรักษาทั้งระบบ"
   ]
  },
  "43": {
-  "stem": "A 55-year-old diabetic woman has a partial staghorn stone. Urine pH is 7.8 and culture grows Klebsiella pneumoniae. A colleague says the stone cannot be struvite because Proteus was not isolated. Which statement is correct?",
+  "stem": "A 57-year-old woman with colon cancer has peritoneal nodules only. Which M category applies?",
   "opts": [
-   "Klebsiella can also cause struvite",
-   "Only Proteus species produce urease",
-   "Klebsiella causes uric acid stones instead",
-   "Klebsiella makes the urine strongly acidic",
-   "Struvite needs anaerobic bacteria growing in the bladder"
+   "M1c",
+   "M1a",
+   "M1b",
+   "T4a",
+   "N1c with tumor deposits"
   ],
   "ans": 0,
-  "notes": "สไลด์หน้า 12 — ตัวพิมพ์: <b>Causes · Struvite</b> · Urinary tract infection with urease-splitting organism in alkaline urine – Proteus species – Klebsiella<br>ลายมือ/ไฮไลต์หน้า 12: ไฮไลต์เหลือง \"Struvite\" · ไฮไลต์เหลือง+ม่วง \"Urinary tract infection\", \"urease-splitting organism\", \"alkaline urine\", \"Proteus\", \"Klebsiella\" · ลายมือน้ำเงิน: <b>\"⚠ E. coli ไม่มี urease → ไม่เกิด Struvite stone\"</b> (ไฮไลต์ม่วง) กิ่งล่าง <b>\"└ มักเป็น 2° infection ไม่ได้เป็นสาเหตุนิ่ว\"</b><br>สัญลักษณ์คณะ: ไม่มีสัญลักษณ์ที่พิมพ์มากับสไลด์ (ดาว/สามเหลี่ยม/วงกลม) และไม่มีกากบาท → ถือเป็นหน้าสำคัญทุกหน้า",
+  "notes": "สไลด์หน้า 19 — ตัวพิมพ์: แผนภาพ TNM AJCC 8th: <b>Tis</b> Involvement of lamina propria with no extension through muscularis mucosae · <b>T1</b> Tumor invades the submucosa · <b>T2</b> Tumor invades the muscularis propria · <b>T3</b> Tumor invades through the muscularis propria into pericolorectal tissues · <b>T4a</b> Tumor invades through the visceral peritoneum (including gross perforation of the bowel through tumor and continuous invasion of tumor through areas of inflammation to the surface of the visceral peritoneum) · <b>T4b</b> Tumor directly invades or adheres to adjacent organs or structures · <b>N0</b> No regional lymph node metastasis · <b>N1a</b> 1 + node (= 1 node) · <b>N1b</b> 2 or 3 nodes · <b>N1c</b> No positive nodes, but tumor deposits in the: Subserosa Mesentery Nonperitonealized pericolic, or perirectal/mesorectal tissues · <b>N2a</b> 4 to 6 nodes · <b>N2b</b> 7 or more nodes · <b>M0</b> No metastasis · <b>M1a</b> Metastasis to one site or organ is identified without peritoneal metastasis · <b>M1b</b> Metastasis to two or more sites or organs is identified without peritoneal metastasis · <b>M1c</b> Metastasis to the peritoneal surface is identified alone or with other site or organ metastases<br>รูปในสไลด์หน้า 19: ภาพ 3 มิติผนังลำไส้ก้อนสีน้ำเงินลึกขึ้นเรื่อย ๆ · ต่อมน้ำเหลืองสีเขียวเรียงเป็นแถว · ตับมีจุดแพร่กระจาย · เยื่อบุช่องท้องมีก้อน<br>ลายมือ/ไฮไลต์หน้า 19: ไฮไลต์ชมพูบนคำ (ในภาพ): no extension through muscularis mucosae · invades the submucosa · invades the muscularis propria · invades through the muscularis propria into pericolorectal tissues · adjacent organs or structures · visceral peritoneum · 1 + node · 2 or 3 nodes · 4 to 6 nodes · ลายมือน้ำเงิน \"ดูความลึก\" (เหนือ T1) · \"ดูจำนวน LN\" (เหนือ N0)<br>สัญลักษณ์คณะ: ไม่มีสัญลักษณ์ที่พิมพ์มากับสไลด์ (ดาว/สามเหลี่ยม/วงกลม) และไม่มีกากบาท → ถือเป็นหน้าสำคัญทุกหน้า · ขีดเส้นแดง ไฮไลต์ชมพู ลายมือน้ำเงิน (หลัก) และลายมือขาว เป็นของผู้จด (78)",
   "kimg": [
-   "l30_p12"
+   "l30_p19"
   ],
-  "src": "L30 Urolithiasis · สไลด์หน้า 12 · ไม่มีสัญลักษณ์คณะ · ตัวพิมพ์ + ลายมือ + ไฮไลต์",
+  "src": "L30 Colorectal Cancer · สไลด์หน้า 19 · ไม่มีสัญลักษณ์คณะ · ตัวพิมพ์ + รูป + ลายมือ/ไฮไลต์",
   "tags": [
-   "Urology"
+   "Colorectal",
+   "Onco"
   ],
-  "interp": "หญิงเบาหวาน staghorn urine pH 7.8 เพาะเชื้อได้ <b>Klebsiella</b> แต่มีคนแย้งว่าไม่มี Proteus → ถามข้อที่ถูก → สไลด์หน้า 12 ไฮไลต์ทั้ง <b>Proteus</b> และ <b>Klebsiella</b>",
-  "why": "เชื้อที่สร้าง <b>urease</b> มีหลายชนิด ไม่ใช่แค่ Proteus · สไลด์หน้า 12 ระบุทั้ง <b>Proteus species</b> และ <b>Klebsiella</b> · EAU 2026 เพิ่ม <b>Providencia stuartii, Serratia marcescens, Staphylococcus spp.</b> (รวม S. saprophyticus) และ Ureaplasma urealyticum ซึ่งเพาะเชื้อธรรมดาไม่ขึ้น · Proteus สร้าง urease แรงที่สุดและพบบ่อยที่สุด แต่ <b>Klebsiella</b> ส่วนใหญ่ก็สร้าง urease ได้ จึงทำให้ urine ด่างและเกิด struvite ได้ · ในกรณีนี้ urine pH 7.8 + staghorn + Klebsiella จึงเข้ากับ struvite · การรักษาเหมือนกัน: เอานิ่วออกให้หมด + ยาปฏิชีวนะตามผลเพาะเชื้อ (ควรเพาะเชื้อจากนิ่วด้วย) · สไลด์หน้า 12 ไฮไลต์ <b>Proteus</b> และ <b>Klebsiella</b>",
+  "interp": "หญิง 57 ปีมะเร็ง colon มีก้อนที่เยื่อบุช่องท้องอย่างเดียว ถาม M category · ต้องรู้ว่าการแพร่ไปเยื่อบุช่องท้องเป็น M1c แม้มีตำแหน่งเดียว เพราะพยากรณ์แย่ที่สุด",
+  "why": "AJCC 8th แยก <b>peritoneal metastasis</b> ออกเป็น <b>M1c</b> ไม่ว่าจะเป็นตำแหน่งเดียวหรือมีอวัยวะอื่นร่วม เพราะผู้ป่วยกลุ่มนี้พยากรณ์แย่กว่าการแพร่ไปตับหรือปอดที่จำนวนเท่ากันชัดเจน · หญิงในโจทย์มีก้อนที่เยื่อบุช่องท้องอย่างเดียวจึงเป็น M1c ระยะ IVC ไม่ใช่ M1a ที่หมายถึงอวัยวะเดียวที่ไม่ใช่เยื่อบุช่องท้อง · peritoneal carcinomatosis มาจากการแพร่ภายในช่องท้อง (intraperitoneal spread) และมักวินิจฉัยยากด้วย CT เพราะก้อนเล็ก · การรักษาคือเคมีบำบัดทั้งระบบเป็นหลัก ในผู้ป่วยที่เลือกได้ เช่น PCI ต่ำ ตัดออกได้หมด พิจารณา cytoreductive surgery ในศูนย์เฉพาะ · ก้อนรังไข่จากมะเร็งลำไส้ก็ถือเป็นรูปแบบหนึ่งของ carcinomatosis · สไลด์หน้า 19 <b>\"M1c Metastasis to the peritoneal surface is identified alone or with other site or organ metastases\"</b>",
   "wrong": {
-   "B": "Urease ไม่ได้มีเฉพาะ Proteus · Klebsiella, Providencia, Serratia และ Staphylococcus บางชนิดก็สร้างได้ · ไม่มีสถานการณ์ใดที่สรุปได้ว่ามีแต่ Proteus ที่สร้าง urease เพราะทั้งสไลด์และ EAU ระบุเชื้ออื่นด้วย",
-   "C": "Klebsiella ไม่ได้ทำนิ่ว uric acid ซึ่งเกิดใน urine กรด · จะถูกถ้าเป็นการถามนิ่วในผู้ป่วยเบาหวานที่ urine pH 5.0 ไม่มีการติดเชื้อ และนิ่วไม่เห็นบน KUB",
-   "D": "Klebsiella ที่สร้าง urease ทำให้ urine <b>ด่าง</b> ไม่ใช่กรด ตรงกับ pH 7.8 · จะถูกถ้าเป็นการถามผลของการให้ ammonium chloride ที่ใช้ทำ urine เป็นกรดในผู้ป่วย struvite บางราย",
-   "E": "Struvite ไม่ต้องอาศัยแบคทีเรียไม่ใช้ออกซิเจน เชื้อหลักเป็น facultative gram-negative · ไม่มีสถานการณ์ใดที่ต้องพบ anaerobe จึงวินิจฉัย struvite เพราะ Proteus และ Klebsiella เติบโตได้ทั้งมีและไม่มีออกซิเจน"
+   "B": "M1a คือแพร่ไปอวัยวะเดียวที่ไม่ใช่เยื่อบุช่องท้อง แม้เยื่อบุช่องท้องเป็นตำแหน่งเดียวก็ไม่จัดเป็น M1a · จะถูกถ้าเป็นหญิงอายุ 57 ปีที่มีก้อนแพร่กระจายในปอดอย่างเดียว ไม่มีที่ตับหรือเยื่อบุช่องท้อง",
+   "C": "M1b คือแพร่ไปตั้งแต่ 2 อวัยวะโดยไม่มีเยื่อบุช่องท้อง · จะถูกถ้าเป็นหญิงอายุ 57 ปีที่มีก้อนแพร่กระจายทั้งในตับและปอด แต่ CT และการผ่าตัดไม่พบก้อนบนเยื่อบุช่องท้อง",
+   "D": "T4a บอกว่าก้อนหลักทะลุ visceral peritoneum ของลำไส้ส่วนนั้น ไม่ใช่ก้อนกระจายบนเยื่อบุช่องท้องที่อื่น · จะถูกถ้าเป็นหญิงอายุ 57 ปีที่ก้อนหลักทะลุผิว serosa แต่ไม่มีก้อนกระจายบนเยื่อบุช่องท้องส่วนอื่น",
+   "E": "N1c คือ tumor deposit ในไขมันรอบลำไส้หรือ mesentery ของบริเวณนั้น ไม่ใช่ก้อนบนผิวเยื่อบุช่องท้อง · จะถูกถ้าเป็นหญิงอายุ 57 ปีที่ต่อมน้ำเหลืองปกติแต่มีก้อนมะเร็งแยกเดี่ยวในไขมัน mesentery ใกล้ก้อนหลัก"
   },
-  "trap": "จำว่า struvite = Proteus อย่างเดียว · สไลด์ไฮไลต์ <b>Klebsiella</b> ด้วย และ EAU ระบุเชื้อ urease อีกหลายชนิด",
+  "trap": "เยื่อบุช่องท้องเป็นตำแหน่งเดียวจึงชวนเลือก M1a · AJCC ให้ <b>เยื่อบุช่องท้อง = M1c เสมอ</b> เพราะพยากรณ์แย่กว่าการแพร่ไปอวัยวะอื่น",
   "summary": [
-   "Struvite: Proteus species – Klebsiella (หน้า 12)",
-   "EAU 2026 เพิ่ม: Providencia · Serratia · Staphylococcus · Ureaplasma",
-   "Proteus urease แรงสุดและพบบ่อยสุด · Klebsiella ส่วนใหญ่สร้าง urease ได้เช่นกัน",
-   "E. coli ไม่มี urease (ลายมือหน้า 12) · มีเพียง 0–5% ของสายพันธุ์",
-   "เพาะเชื้อจากนิ่วช่วยเลือกยาเมื่อผล urine ไม่ชัดหรือไม่ตรงกับเชื้อในนิ่ว",
-   "รักษา: เอาออกหมด + ATB ตามเพาะเชื้อ"
+   "การแพร่ไปเยื่อบุช่องท้องเป็น M1c เสมอ แม้เป็นตำแหน่งเดียวหรือมีอวัยวะอื่นร่วม",
+   "M1c แยกออกมาเพราะพยากรณ์แย่กว่าการแพร่ไปตับหรือปอดที่จำนวนตำแหน่งเท่ากัน",
+   "peritoneal carcinomatosis มาจาก intraperitoneal spread ซึ่ง CT มักเห็นได้ไม่ดีเมื่อก้อนเล็ก",
+   "T4a หมายถึงก้อนหลักทะลุ visceral peritoneum ไม่ใช่ก้อนกระจายบนเยื่อบุช่องท้องส่วนอื่น",
+   "การรักษา M1c หลักคือเคมีบำบัดทั้งระบบ ส่วนผู้ป่วยที่เลือกได้พิจารณา cytoreductive surgery",
+   "ก้อนที่รังไข่จากมะเร็งลำไส้เป็นรูปแบบหนึ่งของ carcinomatosis ตามลายมือในสไลด์ท้ายบท",
+   "M1a, M1b และ M1c ตรงกับระยะ IVA, IVB และ IVC ตาม AJCC 8th ซึ่งพยากรณ์แย่ลงตามลำดับ"
   ],
-  "opinion": "เห็นด้วยกับคำตอบ A ความมั่นใจสูง — สไลด์หน้า 12 ไฮไลต์ทั้ง Proteus และ Klebsiella เป็นเชื้อของ struvite · EAU 2026 ระบุ Klebsiella ในรายชื่อเชื้อสร้าง urease เช่นกัน",
-  "mnemonic": "<b>'Struvite ไม่ได้มีแค่ Proteus: PKPSS — Proteus Klebsiella Providencia Serratia Staph'</b>",
-  "guide": "EAU Guidelines on Urolithiasis, limited update March 2026 (Skolarikos A, et al.) — infection stones; bladder stones; Campbell-Walsh-Wein Urology 12th ed. (2021) — Urinary lithiasis; lower urinary tract calculi; Smith & Tanagho's General Urology 19th ed. (2020)",
+  "opinion": "เห็นด้วยกับคำตอบ A ความมั่นใจสูง — สไลด์หน้า 19 นิยาม M1c ว่าแพร่ไปเยื่อบุช่องท้องอย่างเดียวหรือร่วมกับอวัยวะอื่น ตรงกับ AJCC 8th ไม่มีจุดที่สไลด์ต่างจาก guideline ในข้อนี้",
+  "mnemonic": "<b>'c = cavity'</b> — เยื่อบุช่องท้องที่ไหนก็ M1c",
+  "guide": "AJCC Cancer Staging Manual, 8th ed. (2017) — Colon and Rectum · AJCC Version 9 colon/rectum กำหนดใช้ 2027; NCCN Clinical Practice Guidelines in Oncology: Colon Cancer, Version 3.2026; Sabiston Textbook of Surgery 22nd ed. (2025) · Schwartz's Principles of Surgery 11th ed. (2019) · The ASCRS Textbook of Colon and Rectal Surgery 4th ed. (2022)",
   "variants": [
-   "UTI Providencia ในผู้ป่วยติดเตียงคาสาย urine pH 8 → struvite",
-   "หญิงสาว UTI Staphylococcus saprophyticus urine ด่าง นิ่วเล็ก → struvite ได้",
-   "UTI E. coli นิ่ว calcium oxalate → E. coli เป็น secondary infection",
-   "Staghorn เพาะเชื้อ urine ไม่ขึ้นแต่ urine ด่าง → นึกถึง Ureaplasma"
+   "ชาย 61 ปีมะเร็ง colon มีก้อนที่ตับและเยื่อบุช่องท้อง → M1c เพราะเยื่อบุช่องท้องมาก่อนจำนวนอวัยวะ",
+   "หญิง 54 ปีผ่าตัดพบก้อนเล็กกระจายบน omentum ที่ CT ไม่เห็น → peritoneal metastasis จัดเป็น M1c",
+   "ชาย 66 ปีมะเร็งไส้ติ่งชนิด mucinous กระจายทั่วช่องท้อง → pseudomyxoma peritonei ต่างจาก CRC peritoneal mets",
+   "หญิง 59 ปีมะเร็ง colon น้ำในช่องท้องตรวจพบเซลล์มะเร็งและก้อนบน omentum → peritoneal carcinomatosis จัดเป็น M1c"
   ]
  },
  "44": {
-  "stem": "A 30-year-old woman has a 7-mm calcium oxalate stone in the right proximal ureter with fever and pyuria. Urine culture grows Escherichia coli, and urine pH is 6.0. How is the infection best related to her stone?",
+  "stem": "A pathologist examines a right hemicolectomy specimen from a 69-year-old man. What minimum number of lymph nodes is recommended for adequate staging?",
   "opts": [
-   "The E. coli infection is secondary to the stone",
-   "E. coli produced a struvite stone",
-   "E. coli digested citrate and formed the stone",
-   "E. coli causes uric acid stones in acidic urine",
-   "The stone must be struvite because the urine is infected"
+   "4 nodes",
+   "12 nodes",
+   "6 nodes",
+   "20 nodes",
+   "Only the single sentinel lymph node"
   ],
-  "ans": 0,
-  "notes": "สไลด์หน้า 12 — ตัวพิมพ์: <b>Causes · Struvite</b> · Urinary tract infection with urease-splitting organism in alkaline urine – Proteus species – Klebsiella<br>ลายมือ/ไฮไลต์หน้า 12: ไฮไลต์เหลือง \"Struvite\" · ไฮไลต์เหลือง+ม่วง \"Urinary tract infection\", \"urease-splitting organism\", \"alkaline urine\", \"Proteus\", \"Klebsiella\" · ลายมือน้ำเงิน: <b>\"⚠ E. coli ไม่มี urease → ไม่เกิด Struvite stone\"</b> (ไฮไลต์ม่วง) กิ่งล่าง <b>\"└ มักเป็น 2° infection ไม่ได้เป็นสาเหตุนิ่ว\"</b><br>สัญลักษณ์คณะ: ไม่มีสัญลักษณ์ที่พิมพ์มากับสไลด์ (ดาว/สามเหลี่ยม/วงกลม) และไม่มีกากบาท → ถือเป็นหน้าสำคัญทุกหน้า",
+  "ans": 1,
+  "notes": "สไลด์หน้า 19 — ตัวพิมพ์: แผนภาพ TNM AJCC 8th: <b>Tis</b> Involvement of lamina propria with no extension through muscularis mucosae · <b>T1</b> Tumor invades the submucosa · <b>T2</b> Tumor invades the muscularis propria · <b>T3</b> Tumor invades through the muscularis propria into pericolorectal tissues · <b>T4a</b> Tumor invades through the visceral peritoneum (including gross perforation of the bowel through tumor and continuous invasion of tumor through areas of inflammation to the surface of the visceral peritoneum) · <b>T4b</b> Tumor directly invades or adheres to adjacent organs or structures · <b>N0</b> No regional lymph node metastasis · <b>N1a</b> 1 + node (= 1 node) · <b>N1b</b> 2 or 3 nodes · <b>N1c</b> No positive nodes, but tumor deposits in the: Subserosa Mesentery Nonperitonealized pericolic, or perirectal/mesorectal tissues · <b>N2a</b> 4 to 6 nodes · <b>N2b</b> 7 or more nodes · <b>M0</b> No metastasis · <b>M1a</b> Metastasis to one site or organ is identified without peritoneal metastasis · <b>M1b</b> Metastasis to two or more sites or organs is identified without peritoneal metastasis · <b>M1c</b> Metastasis to the peritoneal surface is identified alone or with other site or organ metastases<br>รูปในสไลด์หน้า 19: ภาพ 3 มิติผนังลำไส้ก้อนสีน้ำเงินลึกขึ้นเรื่อย ๆ · ต่อมน้ำเหลืองสีเขียวเรียงเป็นแถว · ตับมีจุดแพร่กระจาย · เยื่อบุช่องท้องมีก้อน<br>ลายมือ/ไฮไลต์หน้า 19: ไฮไลต์ชมพูบนคำ (ในภาพ): no extension through muscularis mucosae · invades the submucosa · invades the muscularis propria · invades through the muscularis propria into pericolorectal tissues · adjacent organs or structures · visceral peritoneum · 1 + node · 2 or 3 nodes · 4 to 6 nodes · ลายมือน้ำเงิน \"ดูความลึก\" (เหนือ T1) · \"ดูจำนวน LN\" (เหนือ N0)<br>สไลด์หน้า 21 — ตัวพิมพ์: ตาราง AJCC stage (ภาพ): Stage 0–I · Stage 0 Tis (intramucosal carcinoma) · T1 spread to submucosa OR T2 spread to muscle layers · N0 no spread to lymph nodes · M0 no distant metastases · Stage II (IIA IIB IIC · All stages are N0, M0): T3 spread to serosa · T4a spread through all layers but not grown into nearby tissues · T4b spread through all layers and attached or has grown into nearby tissues · Stage III (IIIA IIIB IIIC · All stages are M0): T1/T2; N1 spread into 1-3 nearby lymph nodes / N1c spread into fat near lymph nodes but not the nodes themselves OR T1; N2a spread into 4-6 nearby lymph nodes · T3/T4a; N1/N1c OR T2/T3; N2a OR T1/T2; N2b spread into >7 nearby lymph nodes · T4a; N2a OR T3/T4a; N2b OR T4b; N1/N2 · Stage IV (IVA IVB IVC · Any T, Any N): M1a spread into one distant organ OR one distant set of lymph nodes · M1b spread into >1 distant organ OR >1 distant set of lymph nodes · M1c spread into distant parts of peritoneum (the lining of the abdominal cavity) and may or may not into distant organs, lymph nodes · <b>Relative survival rate: 1 Year; 3 Years; 5 Years*</b> Stage 0–I 99.3% · 98.8% · 98.6% · Stage II 96.4%; 92.9%; 88.6% · Stage III 93.5%; 79.1%; 71.3% · Stage IV 49.3%; 22.8%; 13.4%<br>รูปในสไลด์หน้า 21: ภาพลำไส้ใหญ่ + ภาพตัดขวางผนัง (mucosa submucosa muscle layers serosa) + ภาพก้อนลุกลามแต่ละ stage + ตับ/ปอด<br>ลายมือ/ไฮไลต์หน้า 21: ไม่มีลายมือ/ขีดเส้น<br>สัญลักษณ์คณะ: ไม่มีสัญลักษณ์ที่พิมพ์มากับสไลด์ (ดาว/สามเหลี่ยม/วงกลม) และไม่มีกากบาท → ถือเป็นหน้าสำคัญทุกหน้า · ขีดเส้นแดง ไฮไลต์ชมพู ลายมือน้ำเงิน (หลัก) และลายมือขาว เป็นของผู้จด (78)",
   "kimg": [
-   "l30_p12"
+   "l30_p19",
+   "l30_p21"
   ],
-  "src": "L30 Urolithiasis · สไลด์หน้า 12 · ไม่มีสัญลักษณ์คณะ · ตัวพิมพ์ + ลายมือ + ไฮไลต์",
+  "src": "L30 Colorectal Cancer · สไลด์หน้า 19, 21 · ไม่มีสัญลักษณ์คณะ · ตัวพิมพ์ + รูป + ลายมือ/ไฮไลต์",
   "tags": [
-   "Urology"
+   "Colorectal",
+   "Onco"
   ],
-  "interp": "หญิงนิ่ว calcium oxalate ใน ureter มีไข้ เพาะได้ <b>E. coli</b> urine pH 6.0 → ถามความสัมพันธ์ของเชื้อกับนิ่ว → ลายมือหน้า 12 <b>E. coli ไม่มี urease · มักเป็น 2° infection ไม่ได้เป็นสาเหตุนิ่ว</b>",
-  "why": "<b>E. coli</b> เป็นเชื้อก่อ UTI ที่พบบ่อยที่สุด แต่<b>แทบไม่สร้าง urease</b> (EAU 2026: มีเพียง 0–5% ของสายพันธุ์) จึงไม่ทำให้ urine ด่างและไม่ก่อ struvite · เมื่อพบ E. coli ร่วมกับนิ่ว calcium oxalate ความสัมพันธ์คือ<b>นิ่วอุดและทำให้ปัสสาวะค้าง → ติดเชื้อตามมา (secondary infection)</b> · ภาวะนี้คือ <b>obstructed infected kidney</b> ซึ่งเป็นภาวะฉุกเฉิน: ให้ยาปฏิชีวนะทันที + <b>ระบายด่วน</b>ด้วย ureteral stent หรือ nephrostomy (ได้ผลเท่ากัน) + <b>เลื่อนการเอานิ่วออก</b>จนหาย sepsis ตาม EAU 2026 · หลังหายติดเชื้อจึงรักษานิ่วด้วย URS หรือ SWL · ลายมือสไลด์หน้า 12 <b>\"⚠ E. coli ไม่มี urease → ไม่เกิด Struvite stone └ มักเป็น 2° infection ไม่ได้เป็นสาเหตุนิ่ว\"</b>",
+  "interp": "พยาธิแพทย์ตรวจชิ้นเนื้อ right hemicolectomy ของชาย 69 ปี ถามจำนวนต่อมน้ำเหลืองขั้นต่ำเพื่อ staging เพียงพอ · ต้องรู้ว่าต้องตรวจอย่างน้อย 12 ต่อม ถ้าน้อยกว่านี้ถือเป็นความเสี่ยงสูงในระยะ II",
+  "why": "N category ตามลายมือที่เขียนว่า <b>ดูจำนวน LN</b> แม่นยำได้ก็ต่อเมื่อตรวจต่อมน้ำเหลืองมากพอ · NCCN Colon v3.2026 และ AJCC กำหนดว่าควรตรวจ <b>อย่างน้อย 12 ต่อม</b> จึงถือว่า staging เพียงพอ · ถ้าได้น้อยกว่า 12 ต่อมในผู้ป่วยที่ผลเป็น N0 อาจเป็นระยะ III ที่ถูกจัดต่ำกว่าจริง (understaging) จึงนับเป็น <b>ลักษณะความเสี่ยงสูงของระยะ II</b> ที่ต้องพิจารณาเคมีบำบัดเสริม · จำนวนต่อมที่ได้ขึ้นกับทั้งศัลยแพทย์ที่ตัด mesentery ให้กว้างถึงรากหลอดเลือด และพยาธิแพทย์ที่ค้นหาอย่างละเอียด ซึ่งเชื่อมกับหลัก CME และ central vascular ligation · ผู้ป่วย rectum ที่ได้รังสีก่อนผ่าตัดอาจได้ต่อมน้อยกว่าได้ · sentinel node ไม่ใช่มาตรฐานในมะเร็งลำไส้ใหญ่ · ลายมือสไลด์หน้า 19 <b>\"ดูจำนวน LN\"</b>",
   "wrong": {
-   "B": "E. coli ไม่สร้าง urease จึงไม่ทำ struvite และนิ่วกรณีนี้เป็น calcium oxalate · จะถูกถ้าเพาะเชื้อได้ Proteus mirabilis urine pH 8 และนิ่วแตกแขนงที่ผลวิเคราะห์เป็น magnesium ammonium phosphate",
-   "C": "เชื้อบางชนิดย่อย citrate ได้แต่ไม่ใช่กลไกหลักที่อธิบายนิ่ว calcium oxalate ในกรณีนี้ · ไม่มีสถานการณ์ใดที่ถือว่า E. coli ย่อย citrate เป็นสาเหตุหลักของนิ่ว calcium oxalate เพราะนิ่วเกิดก่อนแล้วจึงติดเชื้อตามมา",
-   "D": "E. coli ไม่ได้ทำให้เกิดนิ่ว uric acid ซึ่งขึ้นกับ urine pH ต่ำและกรดยูริกสูง · จะถูกถ้าเป็นผู้ป่วย gout ไม่มีการติดเชื้อ urine pH 5.0 และนิ่วไม่เห็นบน KUB",
-   "E": "ปัสสาวะติดเชื้อไม่ได้แปลว่านิ่วเป็น struvite นิ่ว calcium oxalate ติดเชื้อซ้ำได้บ่อย · ไม่มีสถานการณ์ใดที่ใช้การติดเชื้ออย่างเดียวสรุปว่านิ่วเป็น struvite เพราะต้องมีเชื้อ urease และ urine ด่างร่วมด้วย"
+   "A": "4 ต่อมน้อยเกินไปที่จะบอกว่าไม่มีต่อมน้ำเหลืองบวกจริง เสี่ยงจัดระยะต่ำกว่าความจริง · ไม่มีสถานการณ์ใดที่แนวทางยอมรับ 4 ต่อมเป็นจำนวนขั้นต่ำของ staging มะเร็ง colon เพราะการศึกษาพบว่าความแม่นยำลดลงชัดเมื่อน้อยกว่า 12 ต่อม",
+   "C": "6 ต่อมเป็นเกณฑ์ขั้นต่ำของบางมะเร็งในอดีต ไม่ใช่มะเร็ง colon · ไม่มีสถานการณ์ใดที่ 6 ต่อมถือว่าเพียงพอสำหรับ staging มะเร็ง colon ในปัจจุบัน เพราะเกณฑ์ที่ใช้กันทั่วโลกคืออย่างน้อย 12 ต่อม",
+   "D": "20 ต่อมเป็นจำนวนที่ได้บ่อยในการผ่าตัดที่ดี แต่ไม่ใช่ขั้นต่ำที่กำหนด · จะถูกถ้าเป็นการถามจำนวนต่อมน้ำเหลืองที่มักได้จาก complete mesocolic excision with central ligation ในศูนย์ที่ทำมาก",
+   "E": "sentinel lymph node biopsy ไม่ใช่มาตรฐานในมะเร็งลำไส้ใหญ่ เพราะยังต้องเลาะต่อมน้ำเหลืองตามแนวหลอดเลือดทั้งหมด · จะถูกถ้าเป็นหญิงอายุ 50 ปีมะเร็งเต้านมระยะแรกคลำต่อมรักแร้ไม่ได้ ซึ่งใช้ sentinel node แทนการเลาะทั้งหมด"
   },
-  "trap": "เห็น UTI + นิ่วแล้วสรุปว่าเป็น struvite · ต้องดู<b>ชนิดเชื้อ (urease?) + urine pH</b> · E. coli + pH 6 = <b>secondary infection</b>",
+  "trap": "ตัวเลขต่อมน้ำเหลืองของมะเร็งแต่ละชนิดปนกันง่าย · มะเร็งลำไส้ใหญ่ต้องตรวจ <b>อย่างน้อย 12 ต่อม</b> และระยะ II ที่ได้น้อยกว่านี้นับเป็นความเสี่ยงสูง",
   "summary": [
-   "E. coli ไม่มี urease → ไม่เกิด struvite · มักเป็น 2° infection (ลายมือหน้า 12)",
-   "Struvite ต้องมี urease-splitting organism + alkaline urine (หน้า 12)",
-   "EAU 2026: E. coli, Enterococcus, Pseudomonas สร้าง urease เพียง 0–5%",
-   "นิ่วอุด + ไข้ = obstructed infected kidney → ฉุกเฉิน",
-   "ATB ทันที + ระบายด่วน (stent = nephrostomy) + เลื่อนการเอานิ่วออก",
-   "หลังหาย sepsis จึง URS หรือ SWL"
+   "staging มะเร็ง colon ที่เพียงพอต้องตรวจต่อมน้ำเหลืองอย่างน้อย 12 ต่อม",
+   "ต่อมน้ำเหลืองน้อยกว่า 12 ต่อมเสี่ยงจัดระยะต่ำกว่าจริง จากระยะ III กลายเป็นระยะ II",
+   "ระยะ II ที่ได้ต่อมน้อยกว่า 12 ต่อมนับเป็นลักษณะความเสี่ยงสูง ต้องพิจารณาเคมีบำบัดเสริม",
+   "จำนวนต่อมขึ้นกับศัลยแพทย์ที่ตัด mesentery ถึงรากหลอดเลือด และพยาธิแพทย์ที่ค้นอย่างละเอียด",
+   "complete mesocolic excision with central ligation มักได้ต่อมน้ำเหลืองมากกว่าการผ่าตัดแบบเดิม",
+   "มะเร็ง rectum ที่ได้รังสีก่อนผ่าตัดอาจได้ต่อมน้ำเหลืองน้อยกว่า 12 ต่อมได้",
+   "sentinel node biopsy ไม่ใช่มาตรฐานของมะเร็งลำไส้ใหญ่ ยังต้องเลาะต่อมน้ำเหลืองตามแนวหลอดเลือด"
   ],
-  "opinion": "เห็นด้วยกับคำตอบ A ความมั่นใจสูง — ลายมือสไลด์หน้า 12 เขียนตรงว่า E. coli มักเป็น 2° infection ไม่ได้เป็นสาเหตุนิ่ว · EAU 2026 ให้ระบายและเลื่อนการเอานิ่วออกเมื่อนิ่วอุดร่วมติดเชื้อ",
-  "mnemonic": "<b>'E. coli มาทีหลัง นิ่วมาก่อน'</b>",
-  "guide": "EAU Guidelines on Urolithiasis, limited update March 2026 (Skolarikos A, et al.) — infection stones; bladder stones; Campbell-Walsh-Wein Urology 12th ed. (2021) — Urinary lithiasis; lower urinary tract calculi; Smith & Tanagho's General Urology 19th ed. (2020)",
+  "opinion": "เห็นด้วยกับคำตอบ B ความมั่นใจสูง — ลายมือสไลด์หน้า 19 เขียนว่าดูจำนวน LN และสไลด์หน้า 21 แสดงการแบ่งระยะตามจำนวนต่อม NCCN Colon v3.2026 กำหนดขั้นต่ำ 12 ต่อม สไลด์ไม่ได้ระบุตัวเลขนี้แต่ไม่ขัดกับ guideline",
+  "mnemonic": "<b>'ต่อมโหลหนึ่ง = 12'</b> — น้อยกว่าโหล = staging ไม่พอ",
+  "guide": "NCCN Clinical Practice Guidelines in Oncology: Colon Cancer, Version 3.2026; AJCC Cancer Staging Manual, 8th ed. (2017) — Colon and Rectum · AJCC Version 9 colon/rectum กำหนดใช้ 2027; Sabiston Textbook of Surgery 22nd ed. (2025) · Schwartz's Principles of Surgery 11th ed. (2019) · The ASCRS Textbook of Colon and Rectal Surgery 4th ed. (2022)",
   "variants": [
-   "นิ่ว ureter + ไข้ E. coli ความดันต่ำ → ATB + stent หรือ PCN ด่วน เลื่อน URS",
-   "UTI Proteus urine pH 8 นิ่วแตกแขนง → struvite (เชื้อเป็นสาเหตุ)",
-   "หลังระบายหาย sepsis นิ่ว 7 mm ยังอยู่ → URS ภายหลัง",
-   "หญิง UTI E. coli ไม่มีนิ่ว ไม่มีไข้ ปัสสาวะแสบ → cystitis ทั่วไป"
+   "ชาย 70 ปีมะเร็ง colon T3N0 ได้ต่อมน้ำเหลือง 8 ต่อม → ระยะ II ความเสี่ยงสูง พิจารณาเคมีบำบัดเสริม",
+   "หญิง 65 ปีมะเร็ง rectum หลังรังสีก่อนผ่าตัดได้ต่อมน้ำเหลือง 9 ต่อม → พบได้หลังรังสี ไม่ใช่การผ่าตัดไม่ดีเสมอไป",
+   "ชาย 58 ปีผ่าตัด CME with central ligation ได้ต่อมน้ำเหลือง 32 ต่อม → สะท้อนการเลาะ mesocolon ที่ครบ",
+   "ชาย 61 ปีพยาธิแพทย์ใช้เทคนิค fat clearing กับ mesentery → พบต่อมน้ำเหลืองมากขึ้น staging แม่นยำขึ้น"
   ]
  },
  "45": {
-  "stem": "Which urinary pathogen is usually NOT a urease producer?",
+  "stem": "A 63-year-old man has a pT3N0M0 sigmoid adenocarcinoma. What is his overall stage?",
   "opts": [
-   "Proteus mirabilis",
-   "Klebsiella pneumoniae",
-   "Providencia stuartii",
-   "Staphylococcus saprophyticus",
-   "Escherichia coli"
+   "Stage I",
+   "Stage III",
+   "Stage IV",
+   "Stage II",
+   "Stage 0"
   ],
-  "ans": 4,
-  "notes": "สไลด์หน้า 12 — ตัวพิมพ์: <b>Causes · Struvite</b> · Urinary tract infection with urease-splitting organism in alkaline urine – Proteus species – Klebsiella<br>ลายมือ/ไฮไลต์หน้า 12: ไฮไลต์เหลือง \"Struvite\" · ไฮไลต์เหลือง+ม่วง \"Urinary tract infection\", \"urease-splitting organism\", \"alkaline urine\", \"Proteus\", \"Klebsiella\" · ลายมือน้ำเงิน: <b>\"⚠ E. coli ไม่มี urease → ไม่เกิด Struvite stone\"</b> (ไฮไลต์ม่วง) กิ่งล่าง <b>\"└ มักเป็น 2° infection ไม่ได้เป็นสาเหตุนิ่ว\"</b><br>สัญลักษณ์คณะ: ไม่มีสัญลักษณ์ที่พิมพ์มากับสไลด์ (ดาว/สามเหลี่ยม/วงกลม) และไม่มีกากบาท → ถือเป็นหน้าสำคัญทุกหน้า",
+  "ans": 3,
+  "notes": "สไลด์หน้า 20 — ตัวพิมพ์: <b>Staging and prognosis</b> · 5 yrs survival (%) · Stage I : T1-2 N0 M0 90 - 95 · Stage II : T3-4 N0 M0 80 - 85 · Stage III : T1-4 (ANY) N1-2 M0 40 - 60 · Stage IV : T1-4 (ANY) N0-3 (ANY) M1 <10<br>รูปในสไลด์หน้า 20: ไม่มีรูป<br>ลายมือ/ไฮไลต์หน้า 20: ลายมือขาว \"TNM\" เหนือหัวเรื่อง · ลายมือขาว \"ANY\" ทับตัวเลขเดิม (Stage III T ANY · Stage IV T ANY, N ANY) · ตัว T1-2, T3-4, N1-2, M1 เป็นสีฟ้าและมีขีดเส้นแดงทับทั้ง 4 จุด<br>สัญลักษณ์คณะ: ไม่มีสัญลักษณ์ที่พิมพ์มากับสไลด์ (ดาว/สามเหลี่ยม/วงกลม) และไม่มีกากบาท → ถือเป็นหน้าสำคัญทุกหน้า · ขีดเส้นแดง ไฮไลต์ชมพู ลายมือน้ำเงิน (หลัก) และลายมือขาว เป็นของผู้จด (78)",
   "kimg": [
-   "l30_p12"
+   "l30_p20"
   ],
-  "src": "L30 Urolithiasis · สไลด์หน้า 12 · ไม่มีสัญลักษณ์คณะ · ตัวพิมพ์ + ลายมือ + ไฮไลต์",
+  "src": "L30 Colorectal Cancer · สไลด์หน้า 20 · ไม่มีสัญลักษณ์คณะ · ตัวพิมพ์ + ลายมือ/ไฮไลต์",
   "tags": [
-   "Urology"
+   "Colorectal",
+   "Onco"
   ],
-  "interp": "ถามเชื้อก่อโรคทางเดินปัสสาวะตัวใดที่<b>ปกติไม่สร้าง urease</b> จึงไม่ทำให้เกิด struvite → ลายมือหน้า 12 <b>E. coli ไม่มี urease</b>",
-  "why": "เชื้อที่<b>สร้าง urease</b> ได้แก่ <b>Proteus</b> (แรงที่สุด) <b>Klebsiella</b> (สไลด์หน้า 12) <b>Providencia</b> <b>Serratia</b> <b>Morganella</b> <b>Staphylococcus</b> (รวม S. saprophyticus) Corynebacterium urealyticum และ Ureaplasma · ส่วน <b>Escherichia coli</b> เชื้อก่อ UTI อันดับหนึ่ง <b>ส่วนใหญ่ไม่สร้าง urease</b> (EAU 2026 ระบุ 0–5% ของสายพันธุ์ เช่นเดียวกับ Enterococcus และ Pseudomonas) · ความหมาย: UTI จาก E. coli ไม่ทำให้ urine ด่างมากและไม่ก่อ struvite ถ้าเจอ E. coli กับนิ่ว มักเป็นการติดเชื้อตามหลังนิ่ว · ถ้า urine ด่างมากร่วม UTI ต้องคิดถึงเชื้อกลุ่ม urease · สไลด์หน้า 12 ลายมือ <b>\"⚠ E. coli ไม่มี urease → ไม่เกิด Struvite stone\"</b>",
+  "interp": "ชาย 63 ปีมะเร็ง sigmoid pT3N0M0 ถามระยะรวม · ต้องรู้ว่าระยะ II คือ T3–4 N0 M0 ส่วนระยะ I คือ T1–2 N0 และระยะ III คือมีต่อมน้ำเหลืองบวกไม่ว่า T ใด",
+  "why": "การจัดระยะรวมใช้ TNM ตามลายมือที่เขียน <b>TNM</b> เหนือหัวตาราง · <b>ระยะ I</b> คือ T1–2 N0 M0 รอดชีวิต 5 ปี 90–95% · <b>ระยะ II</b> คือ <b>T3–4 N0 M0</b> รอดชีวิต 80–85% · ระยะ III คือ T ใดก็ได้ (ANY) ที่ N1–2 M0 · ระยะ IV คือ M1 ไม่ว่า T และ N · ชายในโจทย์ก้อนผ่านกล้ามเนื้อเข้าไขมันรอบลำไส้ (T3) ไม่มีต่อมน้ำเหลืองบวกและไม่มีการแพร่กระจาย จึงเป็น <b>ระยะ II (IIA)</b> · ระยะ II ส่วนใหญ่ผ่าตัดอย่างเดียวพอ ยกเว้นมีลักษณะเสี่ยงสูง เช่น T4 ต่อมน้อยกว่า 12 ต่อม LVI PNI ลำไส้อุดตันหรือทะลุ หรือ grade สูง จึงพิจารณาเคมีบำบัดเสริม · ระยะ II ที่เป็น dMMR พยากรณ์ดีและไม่ให้ 5-FU เดี่ยว · สไลด์หน้า 20 <b>\"Stage II : T3-4 N0 M0 80 - 85\"</b>",
   "wrong": {
-   "A": "Proteus mirabilis สร้าง urease แรงที่สุดและเป็นเชื้อหลักของ struvite · จะถูกถ้าเป็นการถามเชื้อที่พบบ่อยที่สุดในนิ่ว struvite staghorn ที่ urine pH 8",
-   "B": "Klebsiella pneumoniae ส่วนใหญ่สร้าง urease และอยู่ในสไลด์หน้า 12 · จะถูกถ้าเป็นการถามเชื้อ gram-negative ตัวที่สองที่สไลด์ไฮไลต์ว่าทำให้เกิด struvite",
-   "C": "Providencia stuartii สร้าง urease และพบบ่อยในผู้ป่วยคาสายสวนปัสสาวะนาน · จะถูกถ้าเป็นผู้ป่วยในสถานดูแลระยะยาวที่คาสายสวนเรื้อรัง urine ด่าง และสายอุดตันด้วยตะกอน",
-   "D": "Staphylococcus saprophyticus สร้าง urease และพบในหญิงวัยเจริญพันธุ์ที่มี cystitis · จะถูกถ้าเป็นหญิงสาว UTI หลังมีเพศสัมพันธ์ที่ urine ด่างและพบนิ่ว struvite เล็ก ๆ"
+   "A": "ระยะ I คือ T1–2 N0 M0 ซึ่งก้อนยังไม่ผ่านชั้นกล้ามเนื้อ · จะถูกถ้าเป็นชายอายุ 63 ปีที่พยาธิพบก้อนลงถึง muscularis propria แต่ไม่ผ่านออก (T2) ไม่มีต่อมน้ำเหลืองบวกและไม่มีการแพร่กระจาย",
+   "B": "ระยะ III ต้องมีต่อมน้ำเหลืองบวกหรือ tumor deposit ซึ่งโจทย์เป็น N0 · จะถูกถ้าเป็นชายอายุ 63 ปีที่ก้อน T3 และพยาธิพบต่อมน้ำเหลืองมีมะเร็งอย่างน้อย 1 ต่อม โดยไม่มีการแพร่กระจายไกล",
+   "C": "ระยะ IV ต้องมีการแพร่กระจายไกล M1 ซึ่งโจทย์เป็น M0 · จะถูกถ้าเป็นชายอายุ 63 ปีที่ก้อน T3N0 แต่ CT พบก้อนแพร่กระจายในตับ ไม่ว่าต่อมน้ำเหลืองจะเป็นอย่างไร",
+   "E": "ระยะ 0 คือ Tis หรือ intramucosal carcinoma ที่ยังไม่ลงถึง submucosa · จะถูกถ้าเป็นชายอายุ 63 ปีที่ตัด polyp แล้วพยาธิพบมะเร็งอยู่เฉพาะใน lamina propria ไม่ผ่าน muscularis mucosae"
   },
-  "trap": "E. coli เป็นเชื้อ UTI ที่พบบ่อยที่สุดจึงคิดว่าต้องเป็นเชื้อหลักของ struvite · ความจริง <b>E. coli ไม่มี urease</b>",
+  "trap": "ก้อนผ่านกล้ามเนื้อออกไปแล้วดูน่าจะเป็นระยะ III · ระยะ III ต้องมี <b>ต่อมน้ำเหลืองบวก</b> ส่วน T3–4 ที่ N0 M0 ยังเป็น <b>ระยะ II</b>",
   "summary": [
-   "E. coli ไม่มี urease → ไม่เกิด struvite (ลายมือหน้า 12)",
-   "Urease (+): Proteus · Klebsiella · Providencia · Serratia · Morganella · Staphylococcus",
-   "Ureaplasma · Corynebacterium urealyticum ก็สร้าง urease (เพาะเชื้อธรรมดาไม่ขึ้น)",
-   "EAU 2026: E. coli, Enterococcus, Pseudomonas สร้าง urease เพียง 0–5%",
-   "UTI + urine ด่างมาก → คิดถึงเชื้อ urease",
-   "E. coli + นิ่ว = ติดเชื้อตามหลังนิ่ว (2° infection)"
+   "ระยะ I คือ T1–2 N0 M0 ก้อนยังไม่ผ่านชั้นกล้ามเนื้อ รอดชีวิต 5 ปีตามสไลด์ 90–95%",
+   "ระยะ II คือ T3–4 N0 M0 รอดชีวิต 5 ปีตามสไลด์ 80–85% แบ่งย่อย IIA T3 IIB T4a IIC T4b",
+   "ระยะ III คือ T ใดก็ได้ที่มีต่อมน้ำเหลืองบวก N1–2 และไม่มีการแพร่กระจายไกล M0",
+   "ระยะ IV คือมีการแพร่กระจายไกล M1 ไม่ว่า T และ N จะเป็นอย่างไร ตามลายมือ ANY",
+   "ระยะ II ส่วนใหญ่ผ่าตัดอย่างเดียว ยกเว้นมีลักษณะเสี่ยงสูงจึงพิจารณาเคมีบำบัดเสริม",
+   "ลักษณะเสี่ยงสูงของระยะ II ได้แก่ T4 ต่อมน้อยกว่า 12 LVI PNI อุดตันหรือทะลุ และ grade สูง",
+   "ลายมือในสไลด์เขียน TNM และ ANY เพื่อย้ำว่าระยะ III ใช้ T ใดก็ได้ และระยะ IV ใช้ T, N ใดก็ได้"
   ],
-  "opinion": "เห็นด้วยกับคำตอบ E ความมั่นใจสูง — ลายมือสไลด์หน้า 12 ระบุ E. coli ไม่มี urease · EAU 2026 ยืนยันว่ามีเพียง 0–5% ของสายพันธุ์ E. coli ที่สร้าง urease ได้",
-  "mnemonic": "<b>'E. coli ไม่มี U (urease)'</b>",
-  "guide": "EAU Guidelines on Urolithiasis, limited update March 2026 (Skolarikos A, et al.) — infection stones; bladder stones; Campbell-Walsh-Wein Urology 12th ed. (2021) — Urinary lithiasis; lower urinary tract calculi; Smith & Tanagho's General Urology 19th ed. (2020)",
+  "opinion": "เห็นด้วยกับคำตอบ D ความมั่นใจสูง — สไลด์หน้า 20 ให้ระยะ II คือ T3–4 N0 M0 ตรงกับ AJCC 8th ตัวเลขรอดชีวิต 80–85% ในสไลด์ใกล้เคียงข้อมูลปัจจุบันของระยะ II ไม่มีจุดที่สไลด์ต่างจาก guideline ในข้อนี้",
+  "mnemonic": "<b>'I ไม่ทะลุ · II ทะลุไม่มีต่อม · III มีต่อม · IV ไปไกล'</b>",
+  "guide": "AJCC Cancer Staging Manual, 8th ed. (2017) — Colon and Rectum · AJCC Version 9 colon/rectum กำหนดใช้ 2027; NCCN Clinical Practice Guidelines in Oncology: Colon Cancer, Version 3.2026; Sabiston Textbook of Surgery 22nd ed. (2025) · Schwartz's Principles of Surgery 11th ed. (2019) · The ASCRS Textbook of Colon and Rectal Surgery 4th ed. (2022)",
   "variants": [
-   "ผู้ป่วยคาสายสวนนาน สายอุดตะกอน urine ด่าง → Providencia หรือ Proteus",
-   "หญิงสาว cystitis หลังเพศสัมพันธ์ urine ด่าง → Staphylococcus saprophyticus",
-   "UTI E. coli urine pH 6 นิ่ว calcium oxalate → secondary infection",
-   "Staghorn urine ด่าง เพาะเชื้อไม่ขึ้น → Ureaplasma"
+   "หญิง 70 ปีมะเร็ง colon T4bN0M0 → ระยะ IIC ซึ่งพิจารณาเคมีบำบัดเสริมเพราะเป็นความเสี่ยงสูง",
+   "ชาย 59 ปี T3N0M0 dMMR ไม่มีลักษณะเสี่ยงอื่น → ไม่ให้ 5-FU เดี่ยว เฝ้าติดตาม",
+   "หญิง 62 ปี T3N0M0 มาด้วยลำไส้อุดตันต้องผ่าตัดฉุกเฉิน → ระยะ II ความเสี่ยงสูง พิจารณาเคมีบำบัด",
+   "ชาย 66 ปี T1N0M0 จากการผ่าตัดลำไส้ → ระยะ I ผ่าตัดอย่างเดียว ไม่ต้องเคมีบำบัดเสริม"
   ]
  },
  "46": {
-  "stem": "Why does Escherichia coli rarely cause struvite stones despite being the commonest urinary pathogen?",
+  "stem": "A 59-year-old woman has a pT2N1aM0 transverse colon adenocarcinoma. What is her overall stage?",
   "opts": [
-   "It strongly acidifies the urine",
-   "It lacks urease",
-   "It cannot adhere to the urothelium",
-   "It is killed by alkaline urine",
-   "It only infects the lower urinary tract"
+   "Stage I",
+   "Stage II",
+   "Stage IV",
+   "Stage III",
+   "Stage 0, carcinoma in situ"
   ],
-  "ans": 1,
-  "notes": "สไลด์หน้า 12 — ตัวพิมพ์: <b>Causes · Struvite</b> · Urinary tract infection with urease-splitting organism in alkaline urine – Proteus species – Klebsiella<br>ลายมือ/ไฮไลต์หน้า 12: ไฮไลต์เหลือง \"Struvite\" · ไฮไลต์เหลือง+ม่วง \"Urinary tract infection\", \"urease-splitting organism\", \"alkaline urine\", \"Proteus\", \"Klebsiella\" · ลายมือน้ำเงิน: <b>\"⚠ E. coli ไม่มี urease → ไม่เกิด Struvite stone\"</b> (ไฮไลต์ม่วง) กิ่งล่าง <b>\"└ มักเป็น 2° infection ไม่ได้เป็นสาเหตุนิ่ว\"</b><br>สัญลักษณ์คณะ: ไม่มีสัญลักษณ์ที่พิมพ์มากับสไลด์ (ดาว/สามเหลี่ยม/วงกลม) และไม่มีกากบาท → ถือเป็นหน้าสำคัญทุกหน้า",
+  "ans": 3,
+  "notes": "สไลด์หน้า 20 — ตัวพิมพ์: <b>Staging and prognosis</b> · 5 yrs survival (%) · Stage I : T1-2 N0 M0 90 - 95 · Stage II : T3-4 N0 M0 80 - 85 · Stage III : T1-4 (ANY) N1-2 M0 40 - 60 · Stage IV : T1-4 (ANY) N0-3 (ANY) M1 <10<br>รูปในสไลด์หน้า 20: ไม่มีรูป<br>ลายมือ/ไฮไลต์หน้า 20: ลายมือขาว \"TNM\" เหนือหัวเรื่อง · ลายมือขาว \"ANY\" ทับตัวเลขเดิม (Stage III T ANY · Stage IV T ANY, N ANY) · ตัว T1-2, T3-4, N1-2, M1 เป็นสีฟ้าและมีขีดเส้นแดงทับทั้ง 4 จุด<br>สัญลักษณ์คณะ: ไม่มีสัญลักษณ์ที่พิมพ์มากับสไลด์ (ดาว/สามเหลี่ยม/วงกลม) และไม่มีกากบาท → ถือเป็นหน้าสำคัญทุกหน้า · ขีดเส้นแดง ไฮไลต์ชมพู ลายมือน้ำเงิน (หลัก) และลายมือขาว เป็นของผู้จด (78)",
   "kimg": [
-   "l30_p12"
+   "l30_p20"
   ],
-  "src": "L30 Urolithiasis · สไลด์หน้า 12 · ไม่มีสัญลักษณ์คณะ · ตัวพิมพ์ + ลายมือ + ไฮไลต์",
+  "src": "L30 Colorectal Cancer · สไลด์หน้า 20 · ไม่มีสัญลักษณ์คณะ · ตัวพิมพ์ + ลายมือ/ไฮไลต์",
   "tags": [
-   "Urology"
+   "Colorectal",
+   "Onco"
   ],
-  "interp": "ถามว่าทำไม E. coli ซึ่งพบบ่อยที่สุดกลับไม่ค่อยทำ struvite → ลายมือหน้า 12 <b>E. coli ไม่มี urease → ไม่เกิด Struvite stone</b>",
-  "why": "การเกิด struvite ต้องอาศัย <b>urease</b> เท่านั้น เพราะ urease เป็นแหล่งของ <b>ammonium</b> และ<b>ความเป็นด่าง</b>ที่ทำให้ magnesium ammonium phosphate อิ่มตัวยิ่งยวด · ปัสสาวะคนปกติไม่มีทั้งสองอย่างพอ · <b>E. coli ส่วนใหญ่ไม่มียีน urease</b> แม้จะเกาะ urothelium ได้ดี (มี fimbriae) และติดเชื้อได้ทั้งทางเดินปัสสาวะส่วนบนและล่าง · ดังนั้น UTI จาก E. coli ไม่ว่าจะบ่อยแค่ไหนก็ไม่ทำให้เกิด struvite · บทบาทของ E. coli ต่อนิ่วจึงเป็น<b>การติดเชื้อซ้ำในนิ่วที่มีอยู่แล้ว</b> โดยเฉพาะเมื่อนิ่วอุดจนปัสสาวะค้าง · สไลด์หน้า 12 ลายมือ <b>\"⚠ E. coli ไม่มี urease → ไม่เกิด Struvite stone\"</b>",
+  "interp": "หญิง 59 ปีมะเร็ง transverse colon pT2N1aM0 ถามระยะรวม · ต้องรู้ว่ามีต่อมน้ำเหลืองบวกแม้ T ต่ำก็เป็นระยะ III เพราะระยะ III คือ T ใดก็ได้ที่ N1–2 M0",
+  "why": "ลายมือในสไลด์เขียน <b>ANY</b> ทับตัวเลขของระยะ III เพื่อย้ำว่า <b>ระยะ III คือ T ใดก็ได้ที่มีต่อมน้ำเหลืองบวก (N1–2) และ M0</b> · ก้อนในโจทย์ลงถึง muscularis propria (T2) ซึ่งถ้า N0 จะเป็นระยะ I แต่เมื่อมีต่อมน้ำเหลืองบวก 1 ต่อม (N1a) ระยะจึงขึ้นเป็น <b>ระยะ III (IIIA)</b> · ต่อมน้ำเหลืองเป็นปัจจัยพยากรณ์ที่สำคัญกว่าความลึกของก้อน และเป็นตัวตัดสินการให้เคมีบำบัดเสริม · NCCN Colon v3.2026 ให้ระยะ III ทุกรายได้ <b>oxaliplatin-based adjuvant chemotherapy</b> โดยกลุ่มความเสี่ยงต่ำ (T1–3 N1) ใช้ CAPOX 3 เดือนได้ตามผล IDEA · ระยะ IIIA บางกลุ่มรอดชีวิตดีกว่าระยะ IIC · สไลด์หน้า 20 <b>\"Stage III : T1-4 (ANY) N1-2 M0 40 - 60\"</b>",
   "wrong": {
-   "A": "E. coli ไม่ได้ทำให้ปัสสาวะเป็นกรดมากจนป้องกัน struvite เหตุผลหลักคือไม่มี urease · ไม่มีสถานการณ์ใดที่ใช้การทำ urine เป็นกรดของ E. coli อธิบายว่าทำไมไม่เกิด struvite เพราะ E. coli แทบไม่เปลี่ยน urine pH",
-   "C": "E. coli เกาะ urothelium ได้ดีมากด้วย type 1 และ P fimbriae จึงเป็นเชื้อ UTI อันดับหนึ่ง · จะถูกถ้าเป็นการถามว่าทำไม E. coli ที่มี P fimbriae ทำให้เกิด pyelonephritis ได้บ่อย",
-   "D": "E. coli ไม่ได้ตายใน urine ด่าง และเติบโตได้ในช่วง pH กว้าง · ไม่มีสถานการณ์ใดที่ urine ด่างฆ่า E. coli จนไม่เกิดนิ่ว เพราะเชื้อทนได้ทั้ง urine กรดและด่าง",
-   "E": "E. coli ติดเชื้อได้ทั้ง cystitis และ pyelonephritis จึงไปถึงไตได้ · จะถูกถ้าเป็นการถามเชื้อที่พบบ่อยที่สุดของ acute pyelonephritis ในหญิงที่ไม่มีโรคร่วม"
+   "A": "ระยะ I คือ T1–2 N0 M0 ซึ่งต้องไม่มีต่อมน้ำเหลืองบวก · จะถูกถ้าเป็นหญิงอายุ 59 ปีที่ก้อนลงถึง muscularis propria (T2) และพยาธิพบต่อมน้ำเหลืองปกติทั้ง 15 ต่อม ไม่มีการแพร่กระจาย",
+   "B": "ระยะ II คือ T3–4 N0 M0 ซึ่งต้องไม่มีต่อมน้ำเหลืองบวกเช่นกัน · จะถูกถ้าเป็นหญิงอายุ 59 ปีที่ก้อนผ่านกล้ามเนื้อเข้าไขมันรอบลำไส้ (T3) ต่อมน้ำเหลืองปกติทั้งหมด และไม่มีการแพร่กระจาย",
+   "C": "ระยะ IV ต้องมีการแพร่กระจายไกล ซึ่งโจทย์เป็น M0 · จะถูกถ้าเป็นหญิงอายุ 59 ปีที่ก้อน T2N1a แต่ CT พบก้อนแพร่กระจายในปอด ซึ่งทำให้เป็นระยะ IV ไม่ว่า T และ N จะเป็นอย่างไร",
+   "E": "ระยะ 0 คือ Tis ที่มะเร็งอยู่ในเยื่อบุยังไม่ลงถึง submucosa และไม่มีต่อมน้ำเหลือง · จะถูกถ้าเป็นหญิงอายุ 59 ปีที่ตัด polyp แล้วพบ intramucosal carcinoma ขอบใส ไม่มีลักษณะลุกลาม"
   },
-  "trap": "คิดว่าเชื้อที่พบบ่อยที่สุดต้องทำนิ่วติดเชื้อมากที่สุด · struvite ขึ้นกับ <b>urease</b> ไม่ใช่ความถี่ของ UTI",
+  "trap": "ก้อน T2 ตื้นจึงดูเหมือนระยะ I ที่ผ่าตัดอย่างเดียวพอ · ต่อมน้ำเหลืองบวก <b>ทำให้เป็นระยะ III ทันทีไม่ว่า T ใด</b> ตามลายมือ ANY ในสไลด์",
   "summary": [
-   "E. coli ไม่มี urease → ไม่เกิด struvite (ลายมือหน้า 12)",
-   "Struvite ต้องมี urease-splitting organism + alkaline urine (หน้า 12)",
-   "Urease → ammonium + ด่าง → magnesium ammonium phosphate อิ่มตัวยิ่งยวด",
-   "E. coli เกาะ urothelium ดี (fimbriae) · ติดเชื้อบนและล่างได้",
-   "E. coli + นิ่ว = ติดเชื้อซ้ำในนิ่วเดิม (2° infection)",
-   "EAU 2026: E. coli สร้าง urease เพียง 0–5% ของสายพันธุ์"
+   "ระยะ III คือ T ใดก็ได้ที่มีต่อมน้ำเหลืองบวก N1–2 และไม่มีการแพร่กระจาย M0",
+   "ต่อมน้ำเหลืองเป็นปัจจัยพยากรณ์ที่สำคัญกว่าความลึกของก้อน และเป็นตัวตัดสินเคมีบำบัดเสริม",
+   "T1–2 N1 M0 คือระยะ IIIA ซึ่งรอดชีวิตดีกว่าระยะ IIB และ IIC ที่เป็น T4 N0",
+   "ระยะ III ทุกรายควรได้ oxaliplatin-based adjuvant chemotherapy หลังผ่าตัด",
+   "กลุ่มความเสี่ยงต่ำ T1–3 N1 ใช้ CAPOX 3 เดือนได้ตามผลการศึกษา IDEA",
+   "กลุ่มความเสี่ยงสูง T4 หรือ N2 ใช้เคมีบำบัดเสริมนานราว 6 เดือนตามผลการศึกษา IDEA",
+   "ลายมือในสไลด์เขียน ANY ทับตัวเลข T ของระยะ III และ T, N ของระยะ IV"
   ],
-  "opinion": "เห็นด้วยกับคำตอบ B ความมั่นใจสูง — ลายมือสไลด์หน้า 12 อธิบายตรงว่า E. coli ไม่มี urease จึงไม่เกิด struvite · ตำราจุลชีววิทยาและ EAU 2026 สนับสนุนเช่นกัน",
-  "mnemonic": "<b>'ไม่มี urease ไม่มี struvite'</b>",
-  "guide": "EAU Guidelines on Urolithiasis, limited update March 2026 (Skolarikos A, et al.) — infection stones; bladder stones; Campbell-Walsh-Wein Urology 12th ed. (2021) — Urinary lithiasis; lower urinary tract calculi; Smith & Tanagho's General Urology 19th ed. (2020)",
+  "opinion": "เห็นด้วยกับคำตอบ D ความมั่นใจสูง — สไลด์หน้า 20 ให้ระยะ III คือ T ANY N1–2 M0 และลายมือเขียน ANY ไว้ ตรงกับ AJCC 8th ส่วนตัวเลขรอดชีวิต 40–60% ในสไลด์ต่ำกว่าข้อมูลปัจจุบันราว 70% แต่ไม่กระทบการจัดระยะในข้อนี้",
+  "mnemonic": "<b>'มีต่อม = III เสมอ'</b> — ANY T + N+ + M0",
+  "guide": "AJCC Cancer Staging Manual, 8th ed. (2017) — Colon and Rectum · AJCC Version 9 colon/rectum กำหนดใช้ 2027; NCCN Clinical Practice Guidelines in Oncology: Colon Cancer, Version 3.2026; Sabiston Textbook of Surgery 22nd ed. (2025) · Schwartz's Principles of Surgery 11th ed. (2019) · The ASCRS Textbook of Colon and Rectal Surgery 4th ed. (2022)",
   "variants": [
-   "หญิง UTI E. coli ซ้ำหลายครั้ง ไม่มีนิ่ว → ไม่เสี่ยง struvite จากเชื้อนี้",
-   "UTI Proteus ครั้งเดียวแต่คาสายนาน → struvite ได้เร็ว",
-   "E. coli P fimbriae ในหญิงไข้สูงปวดเอว → acute pyelonephritis",
-   "นิ่ว calcium oxalate อุด + E. coli → secondary infection ต้องระบาย"
+   "ชาย 64 ปีมะเร็ง colon T4aN2bM0 → ระยะ IIIC ความเสี่ยงสูง ให้เคมีบำบัดเสริมราว 6 เดือน",
+   "ชาย 57 ปีมะเร็ง colon T2N2aM0 → ระยะ IIIB แม้ก้อนตื้น เพราะต่อมน้ำเหลืองบวก 4–6 ต่อม",
+   "ชาย 70 ปี T1N1aM0 จากการผ่าตัดหลังตัด malignant polyp → ระยะ IIIA ต้องได้เคมีบำบัดเสริม",
+   "หญิง 55 ปีมะเร็ง colon T1N1cM0 จาก tumor deposit อย่างเดียว → ระยะ IIIA เช่นเดียวกับต่อมบวก"
   ]
  },
  "47": {
-  "stem": "A 45-year-old man with spinal cord injury performs clean intermittent self-catheterization. Cystoscopy shows several bladder stones, and when one is split open its core contains a curled hair. What is the main mechanism of stone formation?",
+  "stem": "A 58-year-old man completes surgery and adjuvant chemotherapy for stage III colon cancer. His approximate 5-year relative survival based on current data is closest to which value?",
   "opts": [
-   "A foreign body acting as a nidus",
-   "Cystinuria with tubular cystine loss",
-   "Primary hyperparathyroidism",
-   "Distal renal tubular acidosis",
-   "Upper tract stones that migrated into the bladder"
+   "Less than 10 percent",
+   "About 70 percent",
+   "About 40 percent",
+   "About 95 percent",
+   "About 25 percent"
   ],
-  "ans": 0,
-  "notes": "สไลด์หน้า 14 — ตัวพิมพ์: <b>Causes · Lower urinary tract calculi</b> · Foreign material · Inadequate bladder emptying – Neurogenic bladder – Chronic bladder outlet obstruction<br>ลายมือ/ไฮไลต์หน้า 14: ไฮไลต์เหลือง หัวข้อ, \"Neurogenic bladder\", \"bladder outlet obstruction\" · ไฮไลต์เหลือง+ม่วง Foreign material, Inadequate bladder emptying · ลายมือน้ำเงิน: ใต้หัวข้อ <b>\"└ อดีต : มักเกิดจาก malnutrition\"</b> · Foreign material <b>\"e.g. CIC → push เอา pubic hair เข้าไป : stone เกาะได้\"</b> ใต้ pubic hair <b>\"└ nidus ในกระเพาะปัสสาวะ\"</b> · bladder outlet obstruction <b>\"มักเกิดใน ♂\"</b> + <b>\"BPH\"</b> · มุมล่างซ้าย กรอบ <b>\"Stone formation\"</b> + <b>\"· Ca จับ oxalate → เกิดนิ่วเล็ก ๆ → ใหญ่พอ = obstruction ที่ kidney, ureter, bladder, urethra\"</b> (ไฮไลต์ม่วง)<br>สัญลักษณ์คณะ: ไม่มีสัญลักษณ์ที่พิมพ์มากับสไลด์ (ดาว/สามเหลี่ยม/วงกลม) และไม่มีกากบาท → ถือเป็นหน้าสำคัญทุกหน้า",
+  "ans": 1,
+  "notes": "สไลด์หน้า 20 — ตัวพิมพ์: <b>Staging and prognosis</b> · 5 yrs survival (%) · Stage I : T1-2 N0 M0 90 - 95 · Stage II : T3-4 N0 M0 80 - 85 · Stage III : T1-4 (ANY) N1-2 M0 40 - 60 · Stage IV : T1-4 (ANY) N0-3 (ANY) M1 <10<br>รูปในสไลด์หน้า 20: ไม่มีรูป<br>ลายมือ/ไฮไลต์หน้า 20: ลายมือขาว \"TNM\" เหนือหัวเรื่อง · ลายมือขาว \"ANY\" ทับตัวเลขเดิม (Stage III T ANY · Stage IV T ANY, N ANY) · ตัว T1-2, T3-4, N1-2, M1 เป็นสีฟ้าและมีขีดเส้นแดงทับทั้ง 4 จุด<br>สไลด์หน้า 21 — ตัวพิมพ์: ตาราง AJCC stage (ภาพ): Stage 0–I · Stage 0 Tis (intramucosal carcinoma) · T1 spread to submucosa OR T2 spread to muscle layers · N0 no spread to lymph nodes · M0 no distant metastases · Stage II (IIA IIB IIC · All stages are N0, M0): T3 spread to serosa · T4a spread through all layers but not grown into nearby tissues · T4b spread through all layers and attached or has grown into nearby tissues · Stage III (IIIA IIIB IIIC · All stages are M0): T1/T2; N1 spread into 1-3 nearby lymph nodes / N1c spread into fat near lymph nodes but not the nodes themselves OR T1; N2a spread into 4-6 nearby lymph nodes · T3/T4a; N1/N1c OR T2/T3; N2a OR T1/T2; N2b spread into >7 nearby lymph nodes · T4a; N2a OR T3/T4a; N2b OR T4b; N1/N2 · Stage IV (IVA IVB IVC · Any T, Any N): M1a spread into one distant organ OR one distant set of lymph nodes · M1b spread into >1 distant organ OR >1 distant set of lymph nodes · M1c spread into distant parts of peritoneum (the lining of the abdominal cavity) and may or may not into distant organs, lymph nodes · <b>Relative survival rate: 1 Year; 3 Years; 5 Years*</b> Stage 0–I 99.3% · 98.8% · 98.6% · Stage II 96.4%; 92.9%; 88.6% · Stage III 93.5%; 79.1%; 71.3% · Stage IV 49.3%; 22.8%; 13.4%<br>รูปในสไลด์หน้า 21: ภาพลำไส้ใหญ่ + ภาพตัดขวางผนัง (mucosa submucosa muscle layers serosa) + ภาพก้อนลุกลามแต่ละ stage + ตับ/ปอด<br>ลายมือ/ไฮไลต์หน้า 21: ไม่มีลายมือ/ขีดเส้น<br>สัญลักษณ์คณะ: ไม่มีสัญลักษณ์ที่พิมพ์มากับสไลด์ (ดาว/สามเหลี่ยม/วงกลม) และไม่มีกากบาท → ถือเป็นหน้าสำคัญทุกหน้า · ขีดเส้นแดง ไฮไลต์ชมพู ลายมือน้ำเงิน (หลัก) และลายมือขาว เป็นของผู้จด (78)",
   "kimg": [
-   "l30_p14"
+   "l30_p20",
+   "l30_p21"
   ],
-  "src": "L30 Urolithiasis · สไลด์หน้า 14 · ไม่มีสัญลักษณ์คณะ · ตัวพิมพ์ + ลายมือ + ไฮไลต์",
+  "src": "L30 Colorectal Cancer · สไลด์หน้า 20, 21 · ไม่มีสัญลักษณ์คณะ · ตัวพิมพ์ + รูป + ลายมือ/ไฮไลต์",
   "tags": [
-   "Urology"
+   "Colorectal",
+   "Onco"
   ],
-  "interp": "ชายไขสันหลังบาดเจ็บทำ <b>CIC</b> นิ่วกระเพาะปัสสาวะหลายก้อน <b>แกนกลางเป็นขน</b> → ถามกลไก → ลายมือหน้า 14 <b>Foreign material e.g. CIC → push เอา pubic hair เข้าไป : stone เกาะได้ (nidus)</b>",
-  "why": "สิ่งแปลกปลอมในกระเพาะปัสสาวะเป็น<b>พื้นผิวให้ผลึกและแบคทีเรียเกาะ (nidus)</b> → ผลึกเกาะเป็นชั้น ๆ จนเป็นนิ่ว · ในผู้ที่ทำ <b>clean intermittent catheterization (CIC)</b> สายสวนอาจดัน<b>ขนบริเวณหัวหน่าว</b>หรือเศษสิ่งสกปรกเข้าไป · ผู้ป่วยไขสันหลังบาดเจ็บยังมีปัจจัยเสริม: <b>neurogenic bladder</b> ปัสสาวะค้าง · UTI ซ้ำด้วยเชื้อ urease · นอนนานจน calcium ออกจากกระดูก · นิ่วจึงมักเป็น struvite หรือ calcium phosphate · สิ่งแปลกปลอมอื่น: ไหมเย็บที่ไม่ละลาย สาย/บอลลูนที่ขาด DJ stent ที่ลืมเอาออก วัตถุที่ใส่เอง (หน้า 25–26) · รักษา: เอานิ่วออก (ส่องกล้อง) + สอนเทคนิค CIC ที่สะอาด + ดูแลการติดเชื้อ · ลายมือสไลด์หน้า 14 <b>\"e.g. CIC → push เอา pubic hair เข้าไป : stone เกาะได้\"</b>",
+  "interp": "ชาย 58 ปีผ่าตัดและได้เคมีบำบัดเสริมครบสำหรับมะเร็ง colon ระยะ III ถามอัตรารอดชีวิต 5 ปีตามข้อมูลปัจจุบัน · ต้องรู้ว่าตัวเลข 40–60% ในตารางเก่าต่ำกว่าข้อมูลปัจจุบันที่ราว 70%",
+  "why": "ตารางระยะในสไลด์หน้า 20 ให้ระยะ III รอดชีวิต 5 ปี <b>40–60%</b> ซึ่งเป็นข้อมูลยุคก่อนเคมีบำบัดที่มี oxaliplatin · ข้อมูลปัจจุบันจาก SEER ที่สไลด์หน้า 21 นำมาแสดงให้ <b>relative survival ระยะ III ที่ 5 ปีราว 71.3%</b> ซึ่งตรงกับตัวเลขที่ NCCN และ ACS ใช้ราว 70% · การดีขึ้นมาจากการผ่าตัดที่ได้ต่อมน้ำเหลืองครบขึ้น เคมีบำบัดเสริมแบบ FOLFOX หรือ CAPOX และการติดตามที่พบการกลับเป็นซ้ำเร็วจนผ่าตัดได้ · ระยะ III ยังแตกต่างกันมากตาม substage IIIA ดีกว่า 85% ส่วน IIIC ราว 50% · ตัวเลขในตารางสไลด์จึงใช้เรียงลำดับความรุนแรงได้ แต่ไม่ควรใช้ให้คำปรึกษาผู้ป่วยปัจจุบัน · สไลด์หน้า 21 <b>\"Stage III 93.5%; 79.1%; 71.3%\"</b>",
   "wrong": {
-   "B": "Cystinuria ทำนิ่ว cystine ในทางเดินปัสสาวะส่วนบนตั้งแต่อายุน้อย ไม่มีแกนเป็นขน · จะถูกถ้าเป็นวัยรุ่นนิ่วไตซ้ำ ผลึกหกเหลี่ยม และนิ่วเป็น cystine ล้วน",
-   "C": "Primary hyperparathyroidism ทำนิ่ว calcium ในไตจาก hypercalciuria ไม่ใช่นิ่วกระเพาะปัสสาวะที่มีแกนเป็นสิ่งแปลกปลอม · จะถูกถ้าเป็นหญิงนิ่วไตซ้ำ calcium และ PTH ในเลือดสูง",
-   "D": "Distal RTA ทำ calcium phosphate stone และ nephrocalcinosis ในไต ไม่เกี่ยวกับ CIC หรือแกนเป็นขน · จะถูกถ้าเป็นหญิง hypokalemic acidosis urine pH 6.8 และหินปูนในเนื้อไตสองข้าง",
-   "E": "นิ่วจากไตหลุดลงมาค้างในกระเพาะปัสสาวะได้ แต่จะไม่มีแกนเป็นขนและมักเป็นก้อนเดียว · จะถูกถ้าเป็นชายที่เคยปวดเอวแล้วอาการหายไป ต่อมาพบนิ่วชนิดเดียวกับนิ่วไตอยู่ในกระเพาะปัสสาวะ"
+   "A": "ต่ำกว่า 10% เป็นตัวเลขของระยะ IV ในตารางเก่า ไม่ใช่ระยะ III · จะถูกถ้าเป็นการถามอัตรารอดชีวิต 5 ปีของระยะ IV ตามตารางในสไลด์หน้า 20 ในชายอายุ 58 ปีที่มะเร็งแพร่กระจายไปตับหลายก้อน",
+   "C": "ราว 40% เป็นขอบล่างของช่วง 40–60% ในตารางเก่า ต่ำกว่าข้อมูลปัจจุบันมาก · ไม่มีสถานการณ์ใดที่ข้อมูลปัจจุบันให้ระยะ III ทั้งกลุ่มรอดชีวิต 5 ปีเพียงราว 40% เพราะ SEER และ NCCN ให้ราว 70% หลังมีเคมีบำบัดเสริม",
+   "D": "ราว 95% เป็นตัวเลขของระยะ I ซึ่งก้อนไม่ทะลุชั้นกล้ามเนื้อและไม่มีต่อมน้ำเหลือง · จะถูกถ้าเป็นชายอายุ 58 ปีที่มะเร็ง colon เป็น T2N0M0 หลังผ่าตัด ซึ่งรอดชีวิต 5 ปีราว 90–95%",
+   "E": "ราว 25% ใกล้ตัวเลขรอดชีวิต 3 ปีของระยะ IV ในข้อมูลปัจจุบัน ไม่ใช่ระยะ III ที่ 5 ปี · จะถูกถ้าเป็นการถามอัตรารอดชีวิต 3 ปีของระยะ IV ตามตารางในสไลด์หน้า 21 ซึ่งราว 22.8%"
   },
-  "trap": "ผู้ป่วยไขสันหลังบาดเจ็บมีหลายปัจจัย จึงตอบ neurogenic bladder อย่างเดียว · เบาะแส<b>แกนเป็นขน</b>ชี้ว่า <b>foreign body เป็น nidus</b>",
+  "trap": "ตาราง 40–60% ในสไลด์ดูเป็นตัวเลขทางการที่ต้องจำ · ข้อมูลปัจจุบันให้ระยะ III <b>ราว 70%</b> ตามตัวเลข 71.3% ที่สไลด์หน้าถัดมาแสดงไว้",
   "summary": [
-   "Lower urinary tract calculi: foreign material · inadequate bladder emptying (หน้า 14)",
-   "CIC → push pubic hair เข้าไป → nidus ในกระเพาะปัสสาวะ (ลายมือหน้า 14)",
-   "สิ่งแปลกปลอม: ไหมเย็บ · เศษสาย/บอลลูน · stent ที่ลืม · วัตถุที่ใส่เอง (หน้า 25–26)",
-   "ไขสันหลังบาดเจ็บ: neurogenic bladder + UTI urease + immobilization",
-   "นิ่วมักเป็น struvite หรือ calcium phosphate",
-   "รักษา: ส่องกล้องเอานิ่ว + แก้เทคนิค CIC + คุมการติดเชื้อ"
+   "ข้อมูลปัจจุบันให้มะเร็งลำไส้ใหญ่ระยะ III รอดชีวิต 5 ปีราว 70% ตาม SEER ที่สไลด์ให้ 71.3%",
+   "ตัวเลข 40–60% ในตารางเก่าเป็นข้อมูลก่อนมีเคมีบำบัดเสริมแบบ oxaliplatin",
+   "ระยะ III แตกต่างกันมากตาม substage โดย IIIA ดีกว่า 85% และ IIIC ราว 50%",
+   "การดีขึ้นมาจากการผ่าตัดที่ได้ต่อมน้ำเหลืองครบ เคมีบำบัดเสริม และการติดตามที่ดีขึ้น",
+   "ระยะ I และ II รอดชีวิต 5 ปีราว 90% ขึ้นไปและราว 80–88% ตามลำดับในข้อมูลปัจจุบัน",
+   "ระยะ IV รอดชีวิต 5 ปีราว 13% ในข้อมูลปัจจุบัน ไม่ใช่น้อยกว่า 10% ตามตารางเก่า",
+   "การให้คำปรึกษาผู้ป่วยควรใช้ตัวเลขปัจจุบัน ไม่ใช่ตัวเลขจากตารางเก่าในสไลด์"
   ],
-  "opinion": "เห็นด้วยกับคำตอบ A ความมั่นใจสูง — ลายมือสไลด์หน้า 14 ยกตัวอย่าง CIC ดัน pubic hair เข้าไปเป็น nidus ตรงกรณีนี้ · EAU 2026 จัดสิ่งแปลกปลอมเป็นสาเหตุนิ่วกระเพาะปัสสาวะ",
-  "mnemonic": "<b>'มีแกนแปลกปลอม = มีนิ่วเกาะ'</b>",
-  "guide": "EAU Guidelines on Urolithiasis, limited update March 2026 (Skolarikos A, et al.) — infection stones; bladder stones; Campbell-Walsh-Wein Urology 12th ed. (2021) — Urinary lithiasis; lower urinary tract calculi; Smith & Tanagho's General Urology 19th ed. (2020)",
+  "opinion": "เห็นด้วยกับคำตอบ B ความมั่นใจสูง — สไลด์หน้า 20 ให้ระยะ III 40–60% ซึ่งเป็นตัวเลขเก่า ส่วนสไลด์หน้า 21 แสดง relative survival 71.3% ตรงกับข้อมูล SEER ปัจจุบันราว 70% จึงตอบตามตัวเลขปัจจุบันและถือว่าตารางหน้า 20 ล้าสมัย",
+  "mnemonic": "<b>'90 · 85 · 70 · 13'</b> — รอดชีวิต 5 ปีปัจจุบันของระยะ I · II · III · IV",
+  "guide": "NCCN Clinical Practice Guidelines in Oncology: Colon Cancer, Version 3.2026; AJCC Cancer Staging Manual, 8th ed. (2017) — Colon and Rectum · AJCC Version 9 colon/rectum กำหนดใช้ 2027; American Cancer Society Guideline for Colorectal Cancer Screening — 2026 update (27 พ.ค. 2026); Sabiston Textbook of Surgery 22nd ed. (2025) · Schwartz's Principles of Surgery 11th ed. (2019) · The ASCRS Textbook of Colon and Rectal Surgery 4th ed. (2022)",
   "variants": [
-   "หญิงหลังผ่าตัดกระเพาะปัสสาวะ นิ่วเกาะไหมเย็บที่ไม่ละลาย → foreign body nidus",
-   "DJ stent ที่ลืมเอาออก 2 ปี มีนิ่วเกาะทั้งเส้น → encrusted stent",
-   "ชาย BPH ปัสสาวะค้างมาก นิ่วไม่มีแกนแปลกปลอม → chronic BOO",
-   "ผู้ป่วยจิตเวชใส่นาฬิกาเข้ากระเพาะปัสสาวะ → นิ่วหุ้มสิ่งแปลกปลอม"
+   "หญิง 60 ปีระยะ III ถามว่าทำไมตารางเก่าต่ำกว่าปัจจุบัน → ยุคนั้นยังไม่มีเคมีบำบัดเสริมแบบ oxaliplatin",
+   "ชาย 66 ปีระยะ IIIC T4bN2 → รอดชีวิต 5 ปีต่ำกว่ากลุ่มระยะ III อื่น ราวครึ่งหนึ่ง",
+   "หญิง 55 ปีระยะ III ปฏิเสธเคมีบำบัดเสริม → เสียประโยชน์ลดการกลับเป็นซ้ำและเพิ่มรอดชีวิตราว 10–15%",
+   "ชาย 62 ปีมะเร็ง colon ระยะ II T3N0 ถามโอกาสรอดชีวิต 5 ปี → ราว 80–88% ตามข้อมูลปัจจุบัน"
   ]
  },
  "48": {
-  "stem": "After cystotomy closed with nonabsorbable suture, a woman develops a bladder stone on the suture. Cause category?",
+  "stem": "A 61-year-old woman has newly diagnosed stage IV colon cancer. What is the approximate 5-year relative survival based on current data?",
   "opts": [
-   "Inherited metabolic defect",
-   "Chronic dehydration",
-   "Myeloproliferative disease",
-   "Idiopathic hypercalciuria",
-   "Foreign material"
+   "About 13 percent",
+   "About half of patients",
+   "About 70 percent",
+   "About 88 percent",
+   "Nearly 0 percent at five years"
   ],
-  "ans": 4,
-  "notes": "สไลด์หน้า 14 — ตัวพิมพ์: <b>Causes · Lower urinary tract calculi</b> · Foreign material · Inadequate bladder emptying – Neurogenic bladder – Chronic bladder outlet obstruction<br>ลายมือ/ไฮไลต์หน้า 14: ไฮไลต์เหลือง หัวข้อ, \"Neurogenic bladder\", \"bladder outlet obstruction\" · ไฮไลต์เหลือง+ม่วง Foreign material, Inadequate bladder emptying · ลายมือน้ำเงิน: ใต้หัวข้อ <b>\"└ อดีต : มักเกิดจาก malnutrition\"</b> · Foreign material <b>\"e.g. CIC → push เอา pubic hair เข้าไป : stone เกาะได้\"</b> ใต้ pubic hair <b>\"└ nidus ในกระเพาะปัสสาวะ\"</b> · bladder outlet obstruction <b>\"มักเกิดใน ♂\"</b> + <b>\"BPH\"</b> · มุมล่างซ้าย กรอบ <b>\"Stone formation\"</b> + <b>\"· Ca จับ oxalate → เกิดนิ่วเล็ก ๆ → ใหญ่พอ = obstruction ที่ kidney, ureter, bladder, urethra\"</b> (ไฮไลต์ม่วง)<br>สัญลักษณ์คณะ: ไม่มีสัญลักษณ์ที่พิมพ์มากับสไลด์ (ดาว/สามเหลี่ยม/วงกลม) และไม่มีกากบาท → ถือเป็นหน้าสำคัญทุกหน้า",
+  "ans": 0,
+  "notes": "สไลด์หน้า 20 — ตัวพิมพ์: <b>Staging and prognosis</b> · 5 yrs survival (%) · Stage I : T1-2 N0 M0 90 - 95 · Stage II : T3-4 N0 M0 80 - 85 · Stage III : T1-4 (ANY) N1-2 M0 40 - 60 · Stage IV : T1-4 (ANY) N0-3 (ANY) M1 <10<br>รูปในสไลด์หน้า 20: ไม่มีรูป<br>ลายมือ/ไฮไลต์หน้า 20: ลายมือขาว \"TNM\" เหนือหัวเรื่อง · ลายมือขาว \"ANY\" ทับตัวเลขเดิม (Stage III T ANY · Stage IV T ANY, N ANY) · ตัว T1-2, T3-4, N1-2, M1 เป็นสีฟ้าและมีขีดเส้นแดงทับทั้ง 4 จุด<br>สไลด์หน้า 21 — ตัวพิมพ์: ตาราง AJCC stage (ภาพ): Stage 0–I · Stage 0 Tis (intramucosal carcinoma) · T1 spread to submucosa OR T2 spread to muscle layers · N0 no spread to lymph nodes · M0 no distant metastases · Stage II (IIA IIB IIC · All stages are N0, M0): T3 spread to serosa · T4a spread through all layers but not grown into nearby tissues · T4b spread through all layers and attached or has grown into nearby tissues · Stage III (IIIA IIIB IIIC · All stages are M0): T1/T2; N1 spread into 1-3 nearby lymph nodes / N1c spread into fat near lymph nodes but not the nodes themselves OR T1; N2a spread into 4-6 nearby lymph nodes · T3/T4a; N1/N1c OR T2/T3; N2a OR T1/T2; N2b spread into >7 nearby lymph nodes · T4a; N2a OR T3/T4a; N2b OR T4b; N1/N2 · Stage IV (IVA IVB IVC · Any T, Any N): M1a spread into one distant organ OR one distant set of lymph nodes · M1b spread into >1 distant organ OR >1 distant set of lymph nodes · M1c spread into distant parts of peritoneum (the lining of the abdominal cavity) and may or may not into distant organs, lymph nodes · <b>Relative survival rate: 1 Year; 3 Years; 5 Years*</b> Stage 0–I 99.3% · 98.8% · 98.6% · Stage II 96.4%; 92.9%; 88.6% · Stage III 93.5%; 79.1%; 71.3% · Stage IV 49.3%; 22.8%; 13.4%<br>รูปในสไลด์หน้า 21: ภาพลำไส้ใหญ่ + ภาพตัดขวางผนัง (mucosa submucosa muscle layers serosa) + ภาพก้อนลุกลามแต่ละ stage + ตับ/ปอด<br>ลายมือ/ไฮไลต์หน้า 21: ไม่มีลายมือ/ขีดเส้น<br>สัญลักษณ์คณะ: ไม่มีสัญลักษณ์ที่พิมพ์มากับสไลด์ (ดาว/สามเหลี่ยม/วงกลม) และไม่มีกากบาท → ถือเป็นหน้าสำคัญทุกหน้า · ขีดเส้นแดง ไฮไลต์ชมพู ลายมือน้ำเงิน (หลัก) และลายมือขาว เป็นของผู้จด (78)",
   "kimg": [
-   "l30_p14"
+   "l30_p20",
+   "l30_p21"
   ],
-  "src": "L30 Urolithiasis · สไลด์หน้า 14 · ไม่มีสัญลักษณ์คณะ · ตัวพิมพ์ + ลายมือ + ไฮไลต์",
+  "src": "L30 Colorectal Cancer · สไลด์หน้า 20, 21 · ไม่มีสัญลักษณ์คณะ · ตัวพิมพ์ + รูป + ลายมือ/ไฮไลต์",
   "tags": [
-   "Urology"
+   "Colorectal",
+   "Onco"
   ],
-  "interp": "หลังผ่าตัดเปิดกระเพาะปัสสาวะเย็บด้วย<b>ไหมไม่ละลาย</b> เกิดนิ่วเกาะไหม → ถามกลุ่มสาเหตุ → สไลด์หน้า 14 <b>Foreign material</b>",
-  "why": "ไหมเย็บชนิด<b>ไม่ละลาย</b> (เช่น silk, nylon, polypropylene) ที่โผล่เข้าไปในโพรงกระเพาะปัสสาวะเป็น<b>สิ่งแปลกปลอม</b>ที่ปัสสาวะสัมผัสตลอดเวลา → ผลึกและแบคทีเรียเกาะ → นิ่วโตรอบไหม · จึงต้องใช้<b>ไหมละลาย</b> (เช่น polyglactin, chromic catgut) ในการเย็บเยื่อบุทางเดินปัสสาวะเสมอ · สิ่งแปลกปลอมกลุ่มเดียวกัน: staple หรือ clip ที่หลุดเข้ากระเพาะปัสสาวะหลังผ่าตัดไส้เลื่อนหรือมดลูก · mesh ที่ทะลุเข้ากระเพาะปัสสาวะหลังผ่าตัดกลั้นปัสสาวะไม่อยู่ · stent หรือสายที่ค้าง · การรักษาคือส่องกล้องเอานิ่วและ<b>ตัดไหมหรือเอาสิ่งแปลกปลอมออก</b> ไม่งั้นจะเกิดนิ่วซ้ำ · สไลด์หน้า 14 ไฮไลต์ <b>Foreign material</b>",
+  "interp": "หญิง 61 ปีเพิ่งวินิจฉัยมะเร็ง colon ระยะ IV ถามอัตรารอดชีวิต 5 ปีตามข้อมูลปัจจุบัน · ต้องรู้ว่าตารางเก่าให้น้อยกว่า 10% แต่ข้อมูลปัจจุบันราว 13–15%",
+  "why": "ตารางในสไลด์หน้า 20 ให้ระยะ IV รอดชีวิต 5 ปี <b>น้อยกว่า 10%</b> ส่วนข้อมูล SEER ในสไลด์หน้า 21 ให้ relative survival ที่ 5 ปี <b>13.4%</b> ซึ่งตรงกับตัวเลขปัจจุบันของ ACS และ NCCN ราว 13–15% · การดีขึ้นมาจากเคมีบำบัดหลายสูตร ยามุ่งเป้า (anti-VEGF, anti-EGFR ใน RAS wild-type, encorafenib ใน BRAF V600E) immunotherapy ใน dMMR และ <b>การผ่าตัดก้อนแพร่กระจาย</b> ในตับหรือปอดที่ตัดได้ ซึ่งรอดชีวิต 5 ปีราว 40–50% ในกลุ่มนั้น · ระยะ IV จึงไม่ใช่กลุ่มที่หมดหวังทั้งหมด ต้องแยกว่าตัดได้หรือไม่ · มัธยฐานการรอดชีวิตของระยะ IV ที่ได้รักษาเต็มที่ปัจจุบันราว 30 เดือน · สไลด์หน้า 21 <b>\"Stage IV 49.3%; 22.8%; 13.4%\"</b>",
   "wrong": {
-   "A": "ความผิดปกติเมตาบอลิกแต่กำเนิด เช่น cystinuria หรือ primary hyperoxaluria ทำนิ่วซ้ำในไตตั้งแต่อายุน้อย ไม่ใช่นิ่วเกาะไหมหลังผ่าตัด · จะถูกถ้าเป็นเด็กนิ่วไตซ้ำหลายครั้งและพี่น้องเป็นเหมือนกัน",
-   "B": "การขาดน้ำเรื้อรังเพิ่มนิ่วโดยทั่วไป โดยเฉพาะ uric acid แต่ไม่อธิบายนิ่วที่เกาะเฉพาะบนไหม · จะถูกถ้าเป็นคนงานหน้าเตาที่ปัสสาวะน้อย urine pH 5.0 และมีนิ่ว uric acid ในไต",
-   "C": "Myeloproliferative disease ทำให้ uric acid สูงและนิ่ว uric acid ในไต ไม่เกี่ยวกับไหมเย็บ · จะถูกถ้าเป็นผู้ป่วย polycythemia vera ที่ปวดเอวและ KUB ไม่เห็นนิ่ว",
-   "D": "Idiopathic hypercalciuria เป็นสาเหตุนิ่ว calcium ในไตที่พบบ่อยที่สุด แต่ไม่ได้ทำให้นิ่วเกาะไหมโดยเฉพาะ · จะถูกถ้าเป็นชายนิ่ว calcium ไตซ้ำ ผล calcium ในปัสสาวะ 24 ชม. สูงและ calcium ในเลือดปกติ"
+   "B": "ราวครึ่งหนึ่งเป็นตัวเลขของระยะ IV ที่รอดชีวิต 1 ปี หรือของกลุ่มที่ตัดก้อนในตับได้หมด ไม่ใช่ระยะ IV ทั้งกลุ่มที่ 5 ปี · จะถูกถ้าเป็นการถามอัตรารอดชีวิต 1 ปีของระยะ IV ตามตารางในสไลด์หน้า 21 ซึ่งราว 49.3%",
+   "C": "ราว 70% เป็นตัวเลขรอดชีวิต 5 ปีของระยะ III ไม่ใช่ระยะ IV · จะถูกถ้าเป็นหญิงอายุ 61 ปีที่มะเร็ง colon ระยะ III หลังผ่าตัดและเคมีบำบัดเสริมครบ ไม่มีการแพร่กระจายไกล",
+   "D": "ราว 88% เป็นตัวเลขรอดชีวิต 5 ปีของระยะ II ตามข้อมูลปัจจุบัน · จะถูกถ้าเป็นหญิงอายุ 61 ปีที่มะเร็ง colon เป็น T3N0M0 หลังผ่าตัด ซึ่งรอดชีวิต 5 ปีราว 88.6% ตามตารางในสไลด์หน้า 21",
+   "E": "การบอกว่ารอดชีวิตเกือบศูนย์ไม่ตรงข้อมูลปัจจุบัน และทำให้ผู้ป่วยที่ตัดก้อนได้เสียโอกาส · ไม่มีสถานการณ์ใดที่ข้อมูลประชากรปัจจุบันให้ระยะ IV ทั้งกลุ่มรอดชีวิต 5 ปีเกือบศูนย์ เพราะกลุ่มที่ตัดก้อนแพร่กระจายได้มีผู้รอดชีวิตระยะยาวจริง"
   },
-  "trap": "คิดหาโรคเมตาบอลิกเพราะเป็นนิ่ว · นิ่วที่<b>เกาะบนวัตถุ</b> = <b>foreign material</b> → ต้องเอาวัตถุออกด้วยไม่งั้นนิ่วกลับมา",
+  "trap": "ตาราง &lt;10% ในสไลด์และความรู้สึกว่าระยะ IV หมดหวังทำให้เลือกเกือบศูนย์ · ข้อมูลปัจจุบันคือ <b>ราว 13%</b> และกลุ่มที่ตัดก้อนแพร่กระจายได้รอดชีวิตนานกว่านั้นมาก",
   "summary": [
-   "Lower urinary tract calculi: Foreign material (หน้า 14) · เกิดบนวัตถุในกระเพาะปัสสาวะ",
-   "ไหมไม่ละลายในโพรงกระเพาะปัสสาวะ → nidus → ผลึกและเชื้อเกาะ → นิ่ว",
-   "เย็บเยื่อบุทางเดินปัสสาวะด้วยไหมละลายเสมอ (polyglactin, chromic)",
-   "สิ่งแปลกปลอมอื่น: staple/clip · mesh ทะลุ · stent/สายค้าง · pubic hair จาก CIC",
-   "รักษา: ส่องกล้องเอานิ่ว + ตัด/เอาสิ่งแปลกปลอมออก",
-   "ไม่เอาวัตถุออก → นิ่วเกิดซ้ำ"
+   "ระยะ IV รอดชีวิต 5 ปีราว 13–15% ตามข้อมูลปัจจุบัน สไลด์แสดง SEER ไว้ 13.4%",
+   "ตารางเก่าในสไลด์ให้ระยะ IV น้อยกว่า 10% ซึ่งเป็นตัวเลขก่อนมียาใหม่และการผ่าตัดก้อนแพร่กระจาย",
+   "การดีขึ้นมาจากเคมีบำบัดหลายสูตร ยามุ่งเป้าตาม RAS และ BRAF และ immunotherapy ใน dMMR",
+   "ก้อนแพร่กระจายในตับที่ตัดได้หมด รอดชีวิต 5 ปีราว 40–50% ในกลุ่มนั้น",
+   "ระยะ IV ต้องแยกว่าตัดได้หรือไม่ เพราะแนวทางการรักษาและพยากรณ์ต่างกันมาก",
+   "ระยะ IV รอดชีวิต 1 ปีและ 3 ปีราว 49.3% และ 22.8% ตามตาราง relative survival ในสไลด์",
+   "การให้คำปรึกษาผู้ป่วยควรใช้ตัวเลขปัจจุบันและบอกทางเลือกที่ตัดก้อนได้ ไม่ใช่บอกว่าหมดหวัง"
   ],
-  "opinion": "เห็นด้วยกับคำตอบ E ความมั่นใจสูง — สไลด์หน้า 14 ไฮไลต์ Foreign material เป็นสาเหตุนิ่วทางเดินปัสสาวะส่วนล่าง · หลักการใช้ไหมละลายมาจากตำราศัลยศาสตร์ยูโรวิทยา",
-  "mnemonic": "<b>'ไหมที่ไม่ละลาย = นิ่วที่ไม่หยุด'</b>",
-  "guide": "Campbell-Walsh-Wein Urology 12th ed. (2021) — Urinary lithiasis; lower urinary tract calculi; Smith & Tanagho's General Urology 19th ed. (2020); EAU Guidelines on Urolithiasis, limited update March 2026 (Skolarikos A, et al.) — infection stones; bladder stones",
+  "opinion": "เห็นด้วยกับคำตอบ A ความมั่นใจสูง — สไลด์หน้า 20 ให้ระยะ IV น้อยกว่า 10% ซึ่งเป็นตัวเลขเก่า ส่วนสไลด์หน้า 21 แสดง 13.4% ตรงกับข้อมูล SEER และ ACS ปัจจุบันราว 13–15% จึงตอบตามตัวเลขปัจจุบัน",
+  "mnemonic": "<b>'IV = 13 ไม่ใช่ศูนย์'</b> — ตัดก้อนแพร่กระจายได้ = 40–50%",
+  "guide": "NCCN Clinical Practice Guidelines in Oncology: Colon Cancer, Version 3.2026; American Cancer Society Guideline for Colorectal Cancer Screening — 2026 update (27 พ.ค. 2026); AJCC Cancer Staging Manual, 8th ed. (2017) — Colon and Rectum · AJCC Version 9 colon/rectum กำหนดใช้ 2027; Sabiston Textbook of Surgery 22nd ed. (2025) · Schwartz's Principles of Surgery 11th ed. (2019) · The ASCRS Textbook of Colon and Rectal Surgery 4th ed. (2022)",
   "variants": [
-   "หลังผ่าตัด sling ด้วย mesh มีนิ่วกระเพาะปัสสาวะ ส่องกล้องเห็น mesh ทะลุ → foreign material",
-   "clip จากผ่าตัดไส้เลื่อนหลุดเข้ากระเพาะปัสสาวะ มีนิ่วหุ้ม → foreign body",
-   "DJ stent ค้าง 18 เดือน นิ่วเกาะ → encrustation ต้องส่องกล้องร่วมยิงนิ่ว",
-   "ผู้ป่วยไขสันหลังบาดเจ็บทำ CIC นิ่วแกนเป็นขน → pubic hair nidus"
+   "ชาย 55 ปีระยะ IV ถามเป้าหมายการรักษา → ถ้าตัดก้อนได้หมดหวังหายขาด ถ้าตัดไม่ได้มุ่งคุมโรคให้นาน",
+   "หญิง 68 ปีระยะ IV dMMR แพร่กระจายหลายที่ → immunotherapy ตอบสนองนานและพยากรณ์ดีกว่ากลุ่ม pMMR",
+   "ชาย 60 ปีระยะ IV MSS มี BRAF V600E → พยากรณ์แย่กว่ากลุ่ม BRAF wild-type ชัดเจน",
+   "หญิง 63 ปีระยะ IV RAS wild-type ก้อนอยู่ด้านซ้าย → anti-EGFR ร่วมเคมีบำบัดได้ประโยชน์มากกว่า"
   ]
  },
  "49": {
-  "stem": "A 72-year-old man has a weak urinary stream, nocturia and a post-void residual of 250 mL. Digital rectal examination shows a smooth, enlarged prostate. Cystoscopy finds three bladder stones, and he has no neurological disease or kidney stones. What is the underlying cause of his stones?",
+  "stem": "A staging chart labels T3 as 'spread to serosa'. A 65-year-old woman's tumor penetrates the serosa to the peritoneal surface without adhering to other organs. Which T category applies?",
   "opts": [
-   "Migration of stones from the kidney",
-   "Chronic bladder outlet obstruction",
-   "Primary hyperoxaluria",
-   "Cystinuria",
-   "Neurogenic detrusor underactivity from spinal disease"
+   "T2",
+   "T4b",
+   "T3 because the serosa is involved",
+   "N1c",
+   "T4a"
   ],
-  "ans": 1,
-  "notes": "สไลด์หน้า 14 — ตัวพิมพ์: <b>Causes · Lower urinary tract calculi</b> · Foreign material · Inadequate bladder emptying – Neurogenic bladder – Chronic bladder outlet obstruction<br>ลายมือ/ไฮไลต์หน้า 14: ไฮไลต์เหลือง หัวข้อ, \"Neurogenic bladder\", \"bladder outlet obstruction\" · ไฮไลต์เหลือง+ม่วง Foreign material, Inadequate bladder emptying · ลายมือน้ำเงิน: ใต้หัวข้อ <b>\"└ อดีต : มักเกิดจาก malnutrition\"</b> · Foreign material <b>\"e.g. CIC → push เอา pubic hair เข้าไป : stone เกาะได้\"</b> ใต้ pubic hair <b>\"└ nidus ในกระเพาะปัสสาวะ\"</b> · bladder outlet obstruction <b>\"มักเกิดใน ♂\"</b> + <b>\"BPH\"</b> · มุมล่างซ้าย กรอบ <b>\"Stone formation\"</b> + <b>\"· Ca จับ oxalate → เกิดนิ่วเล็ก ๆ → ใหญ่พอ = obstruction ที่ kidney, ureter, bladder, urethra\"</b> (ไฮไลต์ม่วง)<br>สัญลักษณ์คณะ: ไม่มีสัญลักษณ์ที่พิมพ์มากับสไลด์ (ดาว/สามเหลี่ยม/วงกลม) และไม่มีกากบาท → ถือเป็นหน้าสำคัญทุกหน้า",
+  "ans": 4,
+  "notes": "สไลด์หน้า 21 — ตัวพิมพ์: ตาราง AJCC stage (ภาพ): Stage 0–I · Stage 0 Tis (intramucosal carcinoma) · T1 spread to submucosa OR T2 spread to muscle layers · N0 no spread to lymph nodes · M0 no distant metastases · Stage II (IIA IIB IIC · All stages are N0, M0): T3 spread to serosa · T4a spread through all layers but not grown into nearby tissues · T4b spread through all layers and attached or has grown into nearby tissues · Stage III (IIIA IIIB IIIC · All stages are M0): T1/T2; N1 spread into 1-3 nearby lymph nodes / N1c spread into fat near lymph nodes but not the nodes themselves OR T1; N2a spread into 4-6 nearby lymph nodes · T3/T4a; N1/N1c OR T2/T3; N2a OR T1/T2; N2b spread into >7 nearby lymph nodes · T4a; N2a OR T3/T4a; N2b OR T4b; N1/N2 · Stage IV (IVA IVB IVC · Any T, Any N): M1a spread into one distant organ OR one distant set of lymph nodes · M1b spread into >1 distant organ OR >1 distant set of lymph nodes · M1c spread into distant parts of peritoneum (the lining of the abdominal cavity) and may or may not into distant organs, lymph nodes · <b>Relative survival rate: 1 Year; 3 Years; 5 Years*</b> Stage 0–I 99.3% · 98.8% · 98.6% · Stage II 96.4%; 92.9%; 88.6% · Stage III 93.5%; 79.1%; 71.3% · Stage IV 49.3%; 22.8%; 13.4%<br>รูปในสไลด์หน้า 21: ภาพลำไส้ใหญ่ + ภาพตัดขวางผนัง (mucosa submucosa muscle layers serosa) + ภาพก้อนลุกลามแต่ละ stage + ตับ/ปอด<br>ลายมือ/ไฮไลต์หน้า 21: ไม่มีลายมือ/ขีดเส้น<br>สัญลักษณ์คณะ: ไม่มีสัญลักษณ์ที่พิมพ์มากับสไลด์ (ดาว/สามเหลี่ยม/วงกลม) และไม่มีกากบาท → ถือเป็นหน้าสำคัญทุกหน้า · ขีดเส้นแดง ไฮไลต์ชมพู ลายมือน้ำเงิน (หลัก) และลายมือขาว เป็นของผู้จด (78)",
   "kimg": [
-   "l30_p14"
+   "l30_p21"
   ],
-  "src": "L30 Urolithiasis · สไลด์หน้า 14 · ไม่มีสัญลักษณ์คณะ · ตัวพิมพ์ + ลายมือ + ไฮไลต์",
+  "src": "L30 Colorectal Cancer · สไลด์หน้า 21 · ไม่มีสัญลักษณ์คณะ · ตัวพิมพ์ + รูป · ไม่มีลายมือ",
   "tags": [
-   "Urology"
+   "Colorectal",
+   "Onco"
   ],
-  "interp": "ชาย 72 ปี ปัสสาวะไม่พุ่ง <b>PVR 250 mL</b> ต่อมลูกหมากโต นิ่วกระเพาะปัสสาวะ 3 ก้อน ไม่มีโรคประสาท → ถามสาเหตุ → สไลด์หน้า 14 <b>Chronic bladder outlet obstruction</b> ลายมือ <b>มักเกิดใน ♂ (BPH)</b>",
-  "why": "นิ่วกระเพาะปัสสาวะในผู้ใหญ่ส่วนใหญ่เป็น<b>นิ่วที่เกิดในกระเพาะปัสสาวะเอง</b>จาก<b>ปัสสาวะค้าง (urinary stasis)</b> · สาเหตุที่พบบ่อยที่สุดคือ <b>bladder outlet obstruction จาก BPH</b> ในชายสูงอายุ (อื่น ๆ: urethral stricture, bladder neck contracture) · ปัสสาวะที่ค้างทำให้ผลึกตกตะกอนและเกาะกันได้นาน ร่วมกับ UTI ซ้ำ · นิ่วมักเป็น <b>uric acid</b> หรือ calcium oxalate และมักหลายก้อน · การรักษาต้อง<b>ทำทั้งสองอย่าง</b>: เอานิ่วออก (transurethral cystolithotripsy เป็นอันดับแรกตาม EAU 2026) <b>และแก้การอุดตัน</b> (TURP หรือ enucleation มักทำในครั้งเดียวกัน) ไม่งั้นนิ่วกลับมาอีก · สไลด์หน้า 14 ไฮไลต์ <b>bladder outlet obstruction</b> ลายมือ <b>\"มักเกิดใน ♂ (BPH)\"</b>",
+  "interp": "แผนภาพ staging เขียน T3 ว่า spread to serosa ส่วนก้อนของหญิง 65 ปีทะลุ serosa ถึงผิวเยื่อบุช่องท้องโดยไม่ติดอวัยวะอื่น ถาม T · ต้องรู้ว่าทะลุ visceral peritoneum คือ T4a ไม่ใช่ T3",
+  "why": "รูปในสไลด์เขียน <b>T3 spread to serosa</b> ซึ่งไม่ตรงกับนิยามของ AJCC 8th · ตามนิยามจริง <b>T3</b> คือก้อนผ่าน muscularis propria เข้าเนื้อเยื่อรอบลำไส้ (pericolorectal tissue) ซึ่งอยู่ใต้ serosa ยังไม่ถึงผิว · ส่วน <b>T4a</b> คือก้อน <b>ทะลุ visceral peritoneum</b> ซึ่งก็คือ serosa ไปถึงผิวเยื่อบุช่องท้อง รวมถึงก้อนที่ทะลุลำไส้หรือลุกลามผ่านการอักเสบไปถึงผิว · T4b คือติดหรือลุกลามอวัยวะข้างเคียง · ก้อนของหญิงในโจทย์ทะลุถึงผิวโดยไม่ติดอวัยวะอื่นจึงเป็น T4a ซึ่งถ้า N0 จะเป็นระยะ IIB ที่มีความเสี่ยงสูงและพิจารณาเคมีบำบัดเสริม · การอ่าน T3 ว่าเป็นการลุกลามถึง serosa ตามรูปจึงทำให้จัดระยะต่ำกว่าจริง · สไลด์หน้า 21 <b>\"T3 spread to serosa\"</b>",
   "wrong": {
-   "A": "นิ่วไตหลุดลงมาค้างในกระเพาะปัสสาวะได้แต่พบส่วนน้อย และกรณีนี้ไม่มีนิ่วไตหรือประวัติ colic · จะถูกถ้าเป็นชายที่ปวดเอวร้าวขาหนีบเมื่อเดือนก่อน แล้วพบนิ่วชนิดเดียวกับนิ่วไตอยู่ในกระเพาะปัสสาวะ",
-   "C": "Primary hyperoxaluria เป็นโรคพันธุกรรมที่ทำนิ่ว calcium oxalate ในไตตั้งแต่เด็กและไตวาย · จะถูกถ้าเป็นเด็กนิ่วไตซ้ำ nephrocalcinosis และ oxalate ในปัสสาวะสูงมาก",
-   "D": "Cystinuria ทำนิ่ว cystine ในไตตั้งแต่อายุน้อย ไม่ใช่นิ่วกระเพาะปัสสาวะในชายสูงอายุที่มี BPH · จะถูกถ้าเป็นวัยรุ่นนิ่วไตซ้ำและผลึกหกเหลี่ยมในปัสสาวะ",
-   "E": "กล้ามเนื้อกระเพาะปัสสาวะบีบตัวอ่อนจากโรคไขสันหลังทำปัสสาวะค้างได้ แต่ผู้ป่วยไม่มีโรคประสาท และต่อมลูกหมากโตชัด · จะถูกถ้าเป็นผู้ป่วย spina bifida หรือไขสันหลังบาดเจ็บที่ urodynamics พบ detrusor underactivity"
+   "A": "T2 คือก้อนลงถึง muscularis propria ยังไม่ผ่านออกนอกผนัง · จะถูกถ้าเป็นหญิงอายุ 65 ปีที่พยาธิพบก้อนลุกลามเข้าชั้นกล้ามเนื้อหลักของผนังลำไส้แต่ไขมันรอบลำไส้และ serosa ปกติ",
+   "B": "T4b ต้องลุกลามหรือติดอวัยวะข้างเคียง ซึ่งโจทย์ระบุว่าไม่ติด · จะถูกถ้าเป็นหญิงอายุ 65 ปีที่ก้อนทะลุ serosa และลุกลามเข้าผนังกระเพาะปัสสาวะหรือมดลูกจนต้องตัดออกพร้อมกัน",
+   "C": "การจัด T3 เพราะเกี่ยวข้องกับ serosa ตามรูปในสไลด์ ทำให้จัดระยะต่ำกว่าจริง · ไม่มีสถานการณ์ใดที่ก้อนทะลุ serosa ถึงผิวเยื่อบุช่องท้องถูกจัดเป็น T3 ตาม AJCC 8th เพราะนิยามนั้นคือ T4a",
+   "D": "N1c เป็นหมวดของ tumor deposit ในไขมันรอบลำไส้เมื่อไม่มีต่อมน้ำเหลืองบวก ไม่ใช่การบอกความลึกของก้อน · จะถูกถ้าเป็นหญิงอายุ 65 ปีที่ต่อมน้ำเหลืองปกติแต่พบก้อนมะเร็งแยกเดี่ยวใน subserosa"
   },
-  "trap": "ไปหาโรคเมตาบอลิกเพราะมีนิ่วหลายก้อน · นิ่วกระเพาะปัสสาวะในชายสูงอายุ + PVR สูง + ต่อมลูกหมากโต = <b>BOO จาก BPH</b> → ต้องแก้การอุดตันด้วย",
+  "trap": "รูปในสไลด์เขียน T3 spread to serosa จึงเลือก T3 ตามรูป · นิยามที่ถูกคือ <b>T3 = ไขมันรอบลำไส้ใต้ serosa</b> ส่วน <b>ทะลุ serosa ถึงผิว = T4a</b>",
   "summary": [
-   "Inadequate bladder emptying: neurogenic bladder · chronic bladder outlet obstruction (หน้า 14)",
-   "BOO มักเกิดใน ♂ จาก BPH (ลายมือหน้า 14)",
-   "ปัสสาวะค้าง → ผลึกตกตะกอน + UTI → นิ่วหลายก้อน (uric acid/CaOx)",
-   "สาเหตุ BOO อื่น: urethral stricture · bladder neck contracture",
-   "รักษา: TUCL (EAU 2026 first-line) + TURP/enucleation ในครั้งเดียว",
-   "ไม่แก้การอุดตัน → ปัสสาวะยังค้าง → นิ่วซ้ำ"
+   "T3 คือก้อนผ่าน muscularis propria เข้าเนื้อเยื่อรอบลำไส้ใต้ serosa ยังไม่ถึงผิว",
+   "T4a คือก้อนทะลุ visceral peritoneum หรือ serosa ถึงผิวเยื่อบุช่องท้อง",
+   "T4a รวมถึงก้อนที่ทะลุลำไส้ และก้อนที่ลุกลามผ่านการอักเสบไปถึงผิวเยื่อบุช่องท้อง",
+   "T4b คือก้อนที่ลุกลามหรือติดอวัยวะหรือโครงสร้างข้างเคียง เช่น กระเพาะปัสสาวะหรือมดลูก",
+   "รูปในสไลด์เขียน T3 spread to serosa ซึ่งทำให้จัดระยะต่ำกว่าจริงถ้าเชื่อตามรูป",
+   "T4aN0M0 คือระยะ IIB ซึ่งมีความเสี่ยงสูงและพิจารณาเคมีบำบัดเสริมหลังผ่าตัด",
+   "rectum ส่วนล่างที่ไม่มี peritoneum คลุมไม่มี T4a ก้อนที่ลุกลามเลยผนังเป็น T3 จนกว่าจะถึงอวัยวะอื่น"
   ],
-  "opinion": "เห็นด้วยกับคำตอบ B ความมั่นใจสูง — สไลด์หน้า 14 ไฮไลต์ bladder outlet obstruction และลายมือเขียนมักเกิดในชาย BPH · EAU 2026 ให้รักษานิ่วร่วมกับแก้สาเหตุ",
-  "mnemonic": "<b>'ต่อมโต ฉี่ค้าง นิ่วตกตะกอน'</b>",
-  "guide": "EAU Guidelines on Urolithiasis, limited update March 2026 (Skolarikos A, et al.) — infection stones; bladder stones; Campbell-Walsh-Wein Urology 12th ed. (2021) — Urinary lithiasis; lower urinary tract calculi; Smith & Tanagho's General Urology 19th ed. (2020)",
+  "opinion": "เห็นด้วยกับคำตอบ E ความมั่นใจสูง — รูปสไลด์หน้า 21 เขียน T3 spread to serosa แต่ AJCC 8th ให้ T3 คือ pericolorectal tissue และการทะลุ serosa คือ T4a รูปจึงคลาดเคลื่อน ควรใช้นิยามของ AJCC ซึ่งแผนภาพ TNM ของบทแสดงไว้ถูกต้อง",
+  "mnemonic": "<b>'ถึง serosa = ยังอยู่ใต้ผิว (T3) · ทะลุ serosa = T4a'</b>",
+  "guide": "AJCC Cancer Staging Manual, 8th ed. (2017) — Colon and Rectum · AJCC Version 9 colon/rectum กำหนดใช้ 2027; NCCN Clinical Practice Guidelines in Oncology: Colon Cancer, Version 3.2026; Sabiston Textbook of Surgery 22nd ed. (2025) · Schwartz's Principles of Surgery 11th ed. (2019) · The ASCRS Textbook of Colon and Rectal Surgery 4th ed. (2022)",
   "variants": [
-   "ชาย BPH นิ่วกระเพาะปัสสาวะ 2 cm → transurethral cystolithotripsy + TURP ในครั้งเดียว",
-   "ชายหลังฉายแสงต่อมลูกหมาก urethral stricture ปัสสาวะค้าง นิ่ว → แก้ stricture ด้วย",
-   "ผู้ป่วย spina bifida ปัสสาวะค้าง นิ่วกระเพาะปัสสาวะ → neurogenic bladder",
-   "ชายปวดเอวเมื่อเดือนก่อน แล้วพบนิ่วชนิดเดียวกันในกระเพาะปัสสาวะ → migrated stone"
+   "ชาย 70 ปีพยาธิรายงานก้อนอยู่ใน subserosa ยังไม่ถึงผิว serosa → T3 ไม่ใช่ T4a",
+   "หญิง 82 ปี T4aN0 ระยะ IIB มีโรคร่วมหลายโรค → ชั่งประโยชน์ที่น้อยกับพิษของ oxaliplatin ก่อนตัดสินให้ยา",
+   "ชาย 66 ปีก้อนลุกลามผ่านผิว serosa ร่วมกับมีก้อนกระจายบน omentum ไกลออกไป → T4a ร่วมกับ M1c",
+   "หญิง 59 ปีก้อน cecum ทะลุ serosa และลุกลามเข้าผนังหน้าท้อง → T4b เพราะติดโครงสร้างข้างเคียง"
   ]
  },
  "50": {
-  "stem": "Decades ago, many young boys in rural northeastern Thailand developed bladder stones, a problem that has since become uncommon. Which factor was most strongly associated with these childhood bladder stones?",
+  "stem": "A 72-year-old man has a sigmoid cancer that caused a localized perforation through the tumor, without invasion of adjacent organs. Which T category applies?",
   "opts": [
-   "Malnutrition",
-   "Cystinuria",
-   "Posterior urethral valves",
-   "Vesicoureteral reflux",
-   "Primary hyperparathyroidism in childhood"
+   "T4a",
+   "T3",
+   "T4b",
+   "T2",
+   "T3 with tumor deposits"
   ],
   "ans": 0,
-  "notes": "สไลด์หน้า 14 — ตัวพิมพ์: <b>Causes · Lower urinary tract calculi</b> · Foreign material · Inadequate bladder emptying – Neurogenic bladder – Chronic bladder outlet obstruction<br>ลายมือ/ไฮไลต์หน้า 14: ไฮไลต์เหลือง หัวข้อ, \"Neurogenic bladder\", \"bladder outlet obstruction\" · ไฮไลต์เหลือง+ม่วง Foreign material, Inadequate bladder emptying · ลายมือน้ำเงิน: ใต้หัวข้อ <b>\"└ อดีต : มักเกิดจาก malnutrition\"</b> · Foreign material <b>\"e.g. CIC → push เอา pubic hair เข้าไป : stone เกาะได้\"</b> ใต้ pubic hair <b>\"└ nidus ในกระเพาะปัสสาวะ\"</b> · bladder outlet obstruction <b>\"มักเกิดใน ♂\"</b> + <b>\"BPH\"</b> · มุมล่างซ้าย กรอบ <b>\"Stone formation\"</b> + <b>\"· Ca จับ oxalate → เกิดนิ่วเล็ก ๆ → ใหญ่พอ = obstruction ที่ kidney, ureter, bladder, urethra\"</b> (ไฮไลต์ม่วง)<br>สัญลักษณ์คณะ: ไม่มีสัญลักษณ์ที่พิมพ์มากับสไลด์ (ดาว/สามเหลี่ยม/วงกลม) และไม่มีกากบาท → ถือเป็นหน้าสำคัญทุกหน้า",
+  "notes": "สไลด์หน้า 21 — ตัวพิมพ์: ตาราง AJCC stage (ภาพ): Stage 0–I · Stage 0 Tis (intramucosal carcinoma) · T1 spread to submucosa OR T2 spread to muscle layers · N0 no spread to lymph nodes · M0 no distant metastases · Stage II (IIA IIB IIC · All stages are N0, M0): T3 spread to serosa · T4a spread through all layers but not grown into nearby tissues · T4b spread through all layers and attached or has grown into nearby tissues · Stage III (IIIA IIIB IIIC · All stages are M0): T1/T2; N1 spread into 1-3 nearby lymph nodes / N1c spread into fat near lymph nodes but not the nodes themselves OR T1; N2a spread into 4-6 nearby lymph nodes · T3/T4a; N1/N1c OR T2/T3; N2a OR T1/T2; N2b spread into >7 nearby lymph nodes · T4a; N2a OR T3/T4a; N2b OR T4b; N1/N2 · Stage IV (IVA IVB IVC · Any T, Any N): M1a spread into one distant organ OR one distant set of lymph nodes · M1b spread into >1 distant organ OR >1 distant set of lymph nodes · M1c spread into distant parts of peritoneum (the lining of the abdominal cavity) and may or may not into distant organs, lymph nodes · <b>Relative survival rate: 1 Year; 3 Years; 5 Years*</b> Stage 0–I 99.3% · 98.8% · 98.6% · Stage II 96.4%; 92.9%; 88.6% · Stage III 93.5%; 79.1%; 71.3% · Stage IV 49.3%; 22.8%; 13.4%<br>รูปในสไลด์หน้า 21: ภาพลำไส้ใหญ่ + ภาพตัดขวางผนัง (mucosa submucosa muscle layers serosa) + ภาพก้อนลุกลามแต่ละ stage + ตับ/ปอด<br>ลายมือ/ไฮไลต์หน้า 21: ไม่มีลายมือ/ขีดเส้น<br>สัญลักษณ์คณะ: ไม่มีสัญลักษณ์ที่พิมพ์มากับสไลด์ (ดาว/สามเหลี่ยม/วงกลม) และไม่มีกากบาท → ถือเป็นหน้าสำคัญทุกหน้า · ขีดเส้นแดง ไฮไลต์ชมพู ลายมือน้ำเงิน (หลัก) และลายมือขาว เป็นของผู้จด (78)",
   "kimg": [
-   "l30_p14"
+   "l30_p21"
   ],
-  "src": "L30 Urolithiasis · สไลด์หน้า 14 · ไม่มีสัญลักษณ์คณะ · ตัวพิมพ์ + ลายมือ + ไฮไลต์",
+  "src": "L30 Colorectal Cancer · สไลด์หน้า 21 · ไม่มีสัญลักษณ์คณะ · ตัวพิมพ์ + รูป · ไม่มีลายมือ",
   "tags": [
-   "Urology"
+   "Colorectal",
+   "Onco"
   ],
-  "interp": "อดีตเด็กชายชนบทอีสานเป็นนิ่วกระเพาะปัสสาวะมาก ปัจจุบันพบน้อย → ถามปัจจัยที่สัมพันธ์ → ลายมือหน้า 14 <b>อดีต : มักเกิดจาก malnutrition</b>",
-  "why": "<b>Endemic bladder stone</b> ในเด็กพบมากในชนบท<b>ไทยภาคอีสาน</b> ปากีสถาน อินเดีย และตะวันออกกลางในอดีต · สัมพันธ์กับ<b>ภาวะทุพโภชนาการ</b>: ทารกได้นมแม่น้อยและเริ่มกินข้าว (ข้าวเหนียว) เร็ว ทำให้<b>โปรตีนสัตว์และ phosphate ต่ำ</b> + ผักที่มี oxalate สูง + ขาดน้ำจากอากาศร้อนหรือท้องเสีย → ปัสสาวะมี ammonium สูง phosphate ต่ำ citrate ต่ำ → นิ่ว <b>ammonium acid urate</b> และ calcium oxalate ในกระเพาะปัสสาวะ · มักเป็นเด็กชายอายุต่ำกว่า 10 ปี ทั้งที่ไม่มีความผิดปกติทางกายวิภาค · พบน้อยลงมากเมื่อโภชนาการดีขึ้น นมและโปรตีนเพียงพอ · ลายมือสไลด์หน้า 14 ใต้หัวข้อ Lower urinary tract calculi <b>\"└ อดีต : มักเกิดจาก malnutrition\"</b>",
+  "interp": "ชาย 72 ปีมะเร็ง sigmoid ทำให้ลำไส้ทะลุเฉพาะที่ผ่านก้อน แต่ไม่ลุกลามอวัยวะข้างเคียง ถาม T · ต้องรู้ว่า AJCC รวมการทะลุของลำไส้ผ่านก้อนไว้ใน T4a",
+  "why": "AJCC 8th นิยาม <b>T4a</b> ว่าก้อนทะลุ visceral peritoneum และระบุชัดว่ารวมถึง <b>gross perforation ของลำไส้ผ่านก้อน</b> และการลุกลามต่อเนื่องผ่านบริเวณอักเสบไปถึงผิวเยื่อบุช่องท้อง · ตารางในสไลด์อธิบาย T4a ว่าก้อน <b>spread through all layers but not grown into nearby tissues</b> คือทะลุทุกชั้นของผนังแต่ยังไม่ลุกลามเข้าอวัยวะข้างเคียง ซึ่งถ้าลุกลามจะกลายเป็น T4b · การทะลุของก้อนเป็นทั้งเหตุผ่าตัดฉุกเฉินและ <b>ลักษณะความเสี่ยงสูง</b> ที่ทำให้ระยะ II ต้องพิจารณาเคมีบำบัดเสริม เพราะเซลล์มะเร็งอาจหลุดเข้าช่องท้อง · การผ่าตัดยังต้องยึดหลักมะเร็ง คือตัดลำไส้พร้อม mesentery และต่อมน้ำเหลืองตามแนวหลอดเลือด แม้ในภาวะฉุกเฉิน ซึ่งอาจต้องทำ stoma ชั่วคราว · สไลด์หน้า 21 <b>\"T4a spread through all layers but not grown into nearby tissues\"</b>",
   "wrong": {
-   "B": "Cystinuria ทำนิ่ว cystine ซ้ำในไต เป็นโรคพันธุกรรมที่ลายมือบอกว่าไม่ค่อยพบในไทย และไม่ลดลงตามโภชนาการ · จะถูกถ้าเป็นเด็กนิ่วไตซ้ำ ผลึกหกเหลี่ยม และพี่น้องเป็นด้วย",
-   "C": "Posterior urethral valves ทำให้ปัสสาวะค้างและอาจมีนิ่วได้ แต่เป็นความผิดปกติแต่กำเนิดที่พบน้อยและไม่ได้เป็นโรคประจำถิ่น · จะถูกถ้าเป็นทารกชายปัสสาวะไม่พุ่ง กระเพาะปัสสาวะโต และ VCUG เห็น posterior urethra ขยาย",
-   "D": "Vesicoureteral reflux ทำให้ UTI ซ้ำและแผลเป็นที่ไต ไม่ใช่สาเหตุหลักของนิ่วกระเพาะปัสสาวะประจำถิ่น · จะถูกถ้าเป็นเด็กไข้ UTI ซ้ำและ VCUG เห็นสีย้อนขึ้นท่อไต",
-   "E": "Hyperparathyroidism ในเด็กพบน้อยมากและทำนิ่วในไต ไม่ใช่นิ่วกระเพาะปัสสาวะที่สัมพันธ์กับความยากจนในชนบท · จะถูกถ้าเป็นวัยรุ่นนิ่วไตซ้ำ calcium และ PTH ในเลือดสูง"
+   "B": "T3 คือก้อนผ่านกล้ามเนื้อเข้าไขมันรอบลำไส้โดยยังไม่ทะลุผิว ซึ่งไม่ตรงกับก้อนที่ทำให้ลำไส้ทะลุ · จะถูกถ้าเป็นชายอายุ 72 ปีที่พยาธิพบก้อนเข้าไขมัน mesocolon แต่ผนังลำไส้ไม่ทะลุและผิว serosa ปกติ",
+   "C": "T4b ต้องลุกลามหรือติดอวัยวะข้างเคียง ซึ่งโจทย์ระบุว่าไม่มี · จะถูกถ้าเป็นชายอายุ 72 ปีที่ก้อน sigmoid ทะลุแล้วลุกลามเข้าผนังกระเพาะปัสสาวะจนเกิด colovesical fistula",
+   "D": "T2 คือก้อนลงถึง muscularis propria ยังไม่ผ่านออกนอกผนัง และไม่ทำให้ลำไส้ทะลุผ่านก้อน · จะถูกถ้าเป็นชายอายุ 72 ปีที่พยาธิพบก้อนในชั้นกล้ามเนื้อหลักโดยไขมันรอบลำไส้ปกติและไม่มีการทะลุ",
+   "E": "tumor deposit เป็นเรื่องของ N ไม่ใช่ T และไม่ได้อธิบายการทะลุผ่านก้อน · ไม่มีสถานการณ์ใดที่การทะลุของลำไส้ผ่านก้อนจัดเป็น T3 ร่วมกับ deposit เพราะ AJCC รวม gross perforation ไว้ในนิยามของ T4a โดยตรง"
   },
-  "trap": "นิ่วในเด็กชวนคิดถึงโรคพันธุกรรมหรือกายวิภาค · นิ่ว<b>กระเพาะปัสสาวะประจำถิ่นในชนบทอดีต</b> = <b>malnutrition</b> (โปรตีน/phosphate ต่ำ)",
+  "trap": "ก้อนไม่ติดอวัยวะอื่นจึงดูเหมือน T3 · AJCC ให้ <b>ก้อนที่ทำให้ลำไส้ทะลุ = T4a</b> และยังเป็นลักษณะความเสี่ยงสูงของระยะ II",
   "summary": [
-   "Lower urinary tract calculi → อดีต : มักเกิดจาก malnutrition (ลายมือหน้า 14)",
-   "Endemic bladder stone: เด็กชาย < 10 ปี ชนบทอีสาน ปากีสถาน อินเดีย",
-   "ทารกกินข้าวเร็ว นมแม่น้อย → โปรตีนสัตว์และ phosphate ต่ำ",
-   "ร่วมกับ oxalate สูง ขาดน้ำ ท้องเสีย → ammonium acid urate + CaOx",
-   "ไม่มีความผิดปกติทางกายวิภาค ต่างจากนิ่วเด็กปัจจุบันที่ต้องหาสาเหตุ",
-   "ลดลงมากเมื่อโภชนาการดีขึ้น นมและโปรตีนเพียงพอ"
+   "T4a รวมถึงก้อนที่ทำให้ลำไส้ทะลุ (gross perforation) ผ่านก้อนโดยตรง",
+   "T4a ยังรวมถึงก้อนที่ลุกลามต่อเนื่องผ่านบริเวณอักเสบไปถึงผิวเยื่อบุช่องท้อง",
+   "ตารางในสไลด์อธิบาย T4a ว่าทะลุทุกชั้นของผนังแต่ยังไม่ลุกลามเข้าเนื้อเยื่อข้างเคียง",
+   "ถ้าก้อนที่ทะลุลุกลามเข้าอวัยวะข้างเคียงหรือเกิด fistula จะเป็น T4b",
+   "การทะลุของลำไส้เป็นลักษณะความเสี่ยงสูงของระยะ II ที่ต้องพิจารณาเคมีบำบัดเสริม",
+   "การผ่าตัดฉุกเฉินยังต้องยึดหลักมะเร็ง คือตัดลำไส้พร้อม mesentery และต่อมน้ำเหลือง",
+   "ผ่าตัดฉุกเฉินจากลำไส้ทะลุอาจต้องทำ end colostomy แบบ Hartmann แล้วต่อลำไส้ภายหลัง"
   ],
-  "opinion": "เห็นด้วยกับคำตอบ A ความมั่นใจสูง — ลายมือสไลด์หน้า 14 เขียนว่าอดีตมักเกิดจาก malnutrition · งานวิจัยในไทยและตำรา Campbell-Walsh-Wein อธิบาย endemic bladder stone ด้วยโภชนาการ",
-  "mnemonic": "<b>'ข้าวเหนียวไม่มีนม → นิ่วกระเพาะเด็กอีสาน (สมัยก่อน)'</b>",
-  "guide": "Campbell-Walsh-Wein Urology 12th ed. (2021) — Urinary lithiasis; lower urinary tract calculi; Smith & Tanagho's General Urology 19th ed. (2020)",
+  "opinion": "เห็นด้วยกับคำตอบ A ความมั่นใจสูง — สไลด์หน้า 21 อธิบาย T4a ว่าทะลุทุกชั้นแต่ยังไม่ลุกลามเนื้อเยื่อข้างเคียง ตรงกับ AJCC 8th ที่รวม gross perforation ไว้ใน T4a ไม่มีจุดที่สไลด์หน้านี้ต่างจาก guideline สำหรับ T4a",
+  "mnemonic": "<b>'ทะลุผ่านก้อน = 4a · ทะลุเข้าเพื่อนบ้าน = 4b'</b>",
+  "guide": "AJCC Cancer Staging Manual, 8th ed. (2017) — Colon and Rectum · AJCC Version 9 colon/rectum กำหนดใช้ 2027; NCCN Clinical Practice Guidelines in Oncology: Colon Cancer, Version 3.2026; Vogel JD, et al. ASCRS Clinical Practice Guidelines for the Management of Colon Cancer (Dis Colon Rectum 2022;65:148–177); Sabiston Textbook of Surgery 22nd ed. (2025) · Schwartz's Principles of Surgery 11th ed. (2019) · The ASCRS Textbook of Colon and Rectal Surgery 4th ed. (2022)",
   "variants": [
-   "เด็กชายอีสานสมัยก่อนฉี่สะดุด ดึงอวัยวะเพศ นิ่วกระเพาะปัสสาวะ → endemic bladder stone",
-   "ทารกชายฉี่ไม่พุ่ง กระเพาะปัสสาวะโต → posterior urethral valves",
-   "เด็กนิ่วไตซ้ำ ผลึกหกเหลี่ยม → cystinuria",
-   "ปัจจุบันเด็กมีนิ่ว → ต้องหาสาเหตุ metabolic และกายวิภาคทุกราย"
+   "หญิง 78 ปีมะเร็ง sigmoid ทะลุ ช่องท้องปนเปื้อนอุจจาระ ไม่คงที่ → Hartmann procedure ตัดลำไส้พร้อม mesentery",
+   "ชาย 69 ปีมะเร็ง sigmoid ทะลุเข้ากระเพาะปัสสาวะเกิด pneumaturia → colovesical fistula จัดเป็น T4b",
+   "หญิง 70 ปีลำไส้ทะลุเหนือก้อนอุดตันที่ cecum จากแรงดัน ไม่ใช่ที่ก้อน → ก้อนยังจัด T ตามความลึกจริง",
+   "ชาย 64 ปีก้อน cecum ทะลุแบบปิดเป็นฝีรอบก้อน ไม่ติดอวัยวะอื่น → ยังจัดเป็น T4a ไม่ใช่ T4b"
   ]
  }
 }

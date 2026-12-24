@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """ประกอบ data_subspe/unit_L22.js (Subspe)
-ข้อที่เขียนใหม่ (แบบ 78/Gen Sx ตามต้นแบบ L28/L05) อยู่ใน parts/fill/l22_r*.json (dict "n" → ข้อเต็ม · สร้างด้วย parts/l22_common.py)
+ข้อที่เขียนใหม่ (แบบ 78/Gen Sx ตามต้นแบบ L26/L05) อยู่ใน parts/fill/l22_r*.json (dict "n" → ข้อเต็ม · สร้างด้วย parts/l22_common.py)
 ข้อที่ยังไม่ทำใหม่ใช้ของเดิมจาก parts/L22_orig.json (สำเนาไฟล์เดิมก่อนทำใหม่ 26 พ.ย. 2026)
 python3 parts/asm_L22.py   (รันจาก root ของ repo)"""
 import glob,json,re
@@ -47,7 +47,7 @@ done=sorted(Q)
 dist={}
 for q in QB: k='ABCDE'[q['ans']]; dist[k]=dist.get(k,0)+1
 head=f'''/* Unit round — L22 Skin and Subcutaneous Tissue · term (ผู้ใช้สั่ง 23 พ.ย. 2026) · 150 ข้อ ตามแผนครอบคลุม parts/PLAN_L22.json (76 ประเด็น: สไลด์ 50 + ชีท 26 · staging p51–53 ❌ คณะ ไม่ออก)
-   ทำใหม่ทั้งเฉลยแบบ 78/Gen Sx ตามต้นแบบ L28/L05 (ผู้ใช้สั่ง 26 พ.ย. 2026) · ทำใหม่แล้ว {len(done)}/150 · ประกอบด้วย parts/asm_L22.py จาก parts/fill/l22_r*.json + parts/L22_orig.json
+   ทำใหม่ทั้งเฉลยแบบ 78/Gen Sx ตามต้นแบบ L26/L05 (ผู้ใช้สั่ง 26 พ.ย. 2026) · ทำใหม่แล้ว {len(done)}/150 · ประกอบด้วย parts/asm_L22.py จาก parts/fill/l22_r*.json + parts/L22_orig.json
    case-based ทุกข้อ · คำตอบ A–E ละ 30 · kimg = img/l22_p<N>.jpg (สไลด์) + img/l22s_p<N>.jpg (ชีท อ.พรเทพ · N = เลขหน้าที่พิมพ์) · notes = parts/notes_L22_pages.py */
 '''
 U={k:v for k,v in orig.items() if k!='QB'}|{"QB":QB}

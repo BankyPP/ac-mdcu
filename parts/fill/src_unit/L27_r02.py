@@ -1,154 +1,404 @@
-import sys; sys.path.insert(0,'/home/claude/ac-mdcu/parts')
+import sys,json,os; sys.path.insert(0,'/home/claude/ac-mdcu/parts')
 from l27_common import mk, save
-Q={}
-mk(Q,11,[6,34],
-stem="A 70-year-old woman with atrial fibrillation had a large right MCA infarct five days ago and was started on full-dose anticoagulation. She becomes drowsier. CT shows hypodensity of the entire MCA territory with curvilinear hyperdensity following the cortical gyri. What is the diagnosis?",
-opts=["Hypertensive putaminal hemorrhage","Hemorrhagic transformation of the infarct","Acute subdural hematoma over the convexity","Ruptured MCA aneurysm with subarachnoid blood","Cortical vein thrombosis with venous infarction"],
-interp="ผู้ป่วย AF มี <b>large MCA infarct</b> แล้วได้ <b>anticoagulant</b> ต่อมาซึมลง CT <b>พื้นดำทั้ง territory + เส้นขาวคดตาม gyrus</b> → ถามการวินิจฉัย ต้องจำภาพของ hemorrhagic transformation",
-why="ภาพ CT ที่เป็น<b>พื้น hypodense ตาม territory ของหลอดเลือดแดง</b> (คือ infarct) แล้วมี<b>ความหนาแน่นสูงคดตามผิว cortex/gyrus</b> คือ <b>hemorrhagic infarct หรือ post-infarct hemorrhagic transformation</b> ไม่ใช่ primary ICH ซึ่งจะเป็นก้อนเลือดกลมในเนื้อสมองปกติ · ปัจจัยเสี่ยงในผู้ป่วยนี้ครบ: infarct ใหญ่ (MCA ทั้ง territory), สาเหตุ cardioembolic จาก AF และได้ anticoagulant เต็มขนาดเร็ว เลือดจึงรั่วผ่าน BBB ที่เสียหายเข้าเนื้อสมองที่ตาย · การจัดการคือหยุด anticoagulant ประเมินขนาดเลือดและอาการ แล้วค่อยกลับมาเริ่มยาเมื่อปลอดภัย · สไลด์หน้า 34 ลายมือ <b>\"Post infarct hemorrhagic transformation = hypodensity ตาม territory ที่ infarct\"</b> และบนภาพ A <b>\"พื้นดำ = infarct, เลือดค่อย ๆ ซึมตาม sulci, gyrus\"</b>",
-wrong={"A":"Hypertensive putaminal hemorrhage เป็นก้อนเลือดกลมใน putamen บนเนื้อสมองที่ไม่ได้ดำทั้ง territory · จะถูกถ้าชาย 65 ปี HT คุมไม่ดีอ่อนแรงซีกซ้ายทันทีโดยไม่เคยมี infarct และ CT มีก้อนเลือดใน right putamen",
-"C":"Acute SDH เป็นเลือดรูปจันทร์เสี้ยวนอกผิวสมองใต้ dura ไม่ได้คดตาม gyrus ภายในเนื้อ infarct · จะถูกถ้าผู้สูงอายุที่ได้ anticoagulant ลื่นล้มศีรษะกระแทกแล้วซึมลง CT มีเลือดรูปจันทร์เสี้ยวคลุม convexity",
-"D":"MCA aneurysm แตกจะมีเลือดใน Sylvian cistern ± ก้อนใน temporal มักปวดหัวทันที ไม่ใช่ภาพพื้นดำทั้ง territory ก่อน · จะถูกถ้าหญิงวัยกลางคนปวดหัวรุนแรงทันทีแล้ว CT มีเลือดใน Sylvian fissure ร่วมก้อนเลือด temporal",
-"E":"Cortical vein thrombosis ทำให้ venous infarct ที่ไม่ตาม territory หลอดเลือดแดงและมักมีปวดหัว/ชักนำมาก่อน · จะถูกถ้าหญิงหลังคลอดปวดหัวหลายวันแล้วชัก CT มีเลือดออกใต้ cortex ร่วม cord sign ของ vein ที่อุดตัน"},
-trap="เห็นเลือดในผู้ป่วยกิน anticoagulant ทำให้คิดว่าเป็น ICH จากยาทั่วไป · ตัวชี้ขาดคือ<b>พื้นดำตาม territory ที่ infarct เกิดก่อน</b> แล้วเลือดซึมตาม gyrus = hemorrhagic transformation ซึ่งการรักษาเรื่องเวลาเริ่ม anticoagulant ต่างกัน",
-summary=["พื้น hypodense ตาม territory หลอดเลือดแดง + เลือดคดตาม gyrus = hemorrhagic transformation ของ infarct (สไลด์หน้า 34)","กลไก: BBB ในพื้นที่ขาดเลือดเสีย + reperfusion → เลือดรั่วเข้าเนื้อสมองที่ตาย","ปัจจัยเสี่ยง: infarct ใหญ่ · cardioembolic (AF) · anticoagulant/thrombolysis/thrombectomy · BP สูง","มี 2 แบบ: petechial ตาม gyrus (subtle) กับ parenchymal hematoma เป็นก้อน","จัดการ: หยุด anticoagulant ชั่วคราว คุม BP แล้วประเมินเวลาเริ่มยาใหม่","ต่างจาก primary ICH ที่เป็นก้อนเลือดกลมในเนื้อสมองที่ไม่มี infarct"],
-opinion="เห็นด้วยกับคำตอบ B ความมั่นใจสูง — ภาพตรงกับสไลด์หน้า 34 และลายมือหน้า 6 · แนวทางปัจจุบันให้เลื่อนการเริ่ม anticoagulant ใน AF ตามขนาด infarct เพื่อลดความเสี่ยงนี้ แม้การศึกษาใหม่ (ELAN 2023) จะพบว่าเริ่มเร็วในบางกลุ่มปลอดภัย",
-mnemonic="<b>‘ดำก่อน ขาวตามร่อง’ — พื้นดำ infarct แล้วเลือดซึมตาม gyrus = hemorrhagic transformation</b>",
-guide="Greenberg SM, et al. 2022 AHA/ASA Guideline for Spontaneous ICH. Stroke 2022;53:e282–e361; Fischer U, et al. ELAN trial. N Engl J Med 2023;388:2411–2421",
-variants=["ผู้ป่วยได้ alteplase 4 ชม.ก่อน แล้วปวดหัวอาเจียน CT มีก้อนเลือดในพื้นที่ infarct → symptomatic ICH หลังยา หยุดยาให้ cryoprecipitate","CT วันที่ 7 ของ infarct เห็นจุดขาวจาง ๆ ตาม cortex ไม่มีอาการใหม่ → petechial transformation ติดตามได้","หญิงปวดหัวหลายวัน ชัก CT มีเลือดใต้ cortex ไม่ตาม territory หลอดเลือดแดง → นึกถึง venous infarct จาก sinus thrombosis"])
-mk(Q,12,[7],
-stem="A 64-year-old man develops sudden left hemiparesis followed within an hour by headache, repeated vomiting and drowsiness. What best explains the headache, vomiting and drowsiness?",
-opts=["Rising intracranial pressure from a hematoma","Meningeal irritation from blood within the cisterns","Seizure activity arising from the cortex","Hypoglycemia from prolonged vomiting","Reflex vagal stimulation by brainstem ischemia"],
-interp="อ่อนแรงครึ่งซีกเฉียบพลันตามด้วย<b>ปวดหัว อาเจียนซ้ำ และซึม</b> → ถามว่าสามอาการนี้อธิบายด้วยกลไกใด ต้องรู้กลุ่มอาการ <b>ICP สูง</b> ใน hemorrhagic stroke",
-why="Hemorrhagic stroke มาด้วย <b>sudden onset neurological deficit</b> ตามตำแหน่งก้อน (ในโจทย์คืออ่อนแรงซีกซ้าย) ร่วมกับกลุ่มอาการที่เกิดจาก<b>ก้อนเลือดเพิ่มปริมาตรในกะโหลก</b> คือ <b>ปวดหัว คลื่นไส้อาเจียน และระดับความรู้สึกตัวลดลง</b> ซึ่งลายมือในสไลด์โยงทั้งสามอาการเข้าด้วยกันว่าเกิดจาก <b>ICP สูง</b> · อาการเหล่านี้ช่วยแยกจาก ischemic stroke ที่มักไม่ปวดหัวรุนแรงและไม่ซึมเร็ว แต่การแยกแน่นอนต้องใช้ CT · การที่อาการซึมเพิ่มขึ้นในชั่วโมงแรกยังบอกว่าก้อนอาจกำลังโต (hematoma expansion) ต้องเฝ้าระวังใกล้ชิด · สไลด์หน้า 7 ลายมือที่ Headache <b>\"∵ ICP↑\"</b>",
-wrong={"B":"Meningeal irritation จากเลือดใน cistern ทำให้คอแข็งและปวดหัวใน SAH ไม่ได้อธิบายการซึมร่วมอาการอ่อนแรงครึ่งซีกที่มาก่อน · จะถูกถ้าหญิงปวดหัวรุนแรงทันทีแล้วคอแข็ง CT มีเลือดใน basal cistern โดยไม่มีอ่อนแรงแขนขา",
-"C":"ชักเกิดเมื่อรอยโรคถึง cortex เช่น AVM หรือ lobar ICH แต่ไม่ใช่กลไกของปวดหัวและอาเจียนต่อเนื่อง · จะถูกถ้าหญิงอายุน้อยมี lobar ICH แล้วซึมหลังชักเกร็งกระตุกทั้งตัว (postictal) ที่ดีขึ้นใน 1–2 ชั่วโมง",
-"D":"น้ำตาลต่ำทำให้ซึมได้จริงและต้องตรวจทุกราย แต่ไม่อธิบายปวดหัวรุนแรงร่วมอ่อนแรงครึ่งซีกที่เกิดทันที · จะถูกถ้าผู้ป่วยเบาหวานใช้ insulin อดอาหารแล้วซึม เหงื่อแตก อ่อนแรงครึ่งซีกที่หายทันทีหลังให้ glucose",
-"E":"Vagal reflex จาก brainstem ทำให้คลื่นไส้หรือหัวใจช้าได้บ้าง แต่ไม่อธิบายทั้งปวดหัวและซึม และก้อนในโจทย์ไม่ได้อยู่ที่ brainstem · ไม่มีสถานการณ์ใดที่ vagal reflex อธิบายกลุ่มอาการ headache, vomiting, drowsiness ได้ดีกว่า ICP สูง"},
-trap="อาเจียนซ้ำ ๆ ล่อให้คิดถึงสาเหตุทางเมตาบอลิก และปวดหัวล่อให้ตอบ meningeal irritation · ให้จำลูกศรในลายมือ: <b>headache – N/V – impaired consciousness = ICP↑</b> เป็นกลุ่มเดียวกัน",
-summary=["ปวดหัว + คลื่นไส้อาเจียน + ซึม ใน hemorrhagic stroke = อาการ ICP สูง (ลายมือหน้า 7)","Clinical presentation หลัก: sudden onset neurological deficit + ICP สูง ± seizure","Headache เด่นใน SAH (สไลด์ SAH***) · seizure เด่นใน AVM (AVM***)","ischemic stroke อาการตาม territory · hemorrhagic ไม่เลือก vss บอกเป็น common area (ลายมือ)","ซึมลงในชั่วโมงแรก → นึกถึงก้อนโต ต้องเฝ้าระวัง/CT ซ้ำ","แยก ischemic กับ hemorrhagic ด้วยอาการอย่างเดียวไม่ได้ ต้อง CT"],
-opinion="เห็นด้วยกับคำตอบ A ความมั่นใจสูง — ตรงลายมือหน้า 7 ที่โยงสามอาการกับ ICP สูง · AHA/ASA 2022 ระบุว่าปวดหัว อาเจียน ความรู้สึกตัวลด และ BP สูงมาก ชวนนึกถึง ICH แต่ต้องยืนยันด้วย neuroimaging เสมอ",
-mnemonic="<b>‘ปวด–อ้วก–ซึม = ICP สูง’</b>",
-guide="Greenberg SM, et al. 2022 AHA/ASA Guideline for Spontaneous ICH. Stroke 2022;53:e282–e361; Greenberg MS. Handbook of Neurosurgery, 10th ed. 2023",
-variants=["หญิง 50 ปีปวดหัวรุนแรงที่สุดทันที คอแข็ง ไม่อ่อนแรง → SAH เลือดระคาย meninges","ชาย 60 ปีอ่อนแรงครึ่งซีกทันทีไม่ปวดหัว ตื่นดี → อาจเป็น ischemic stroke แต่ยังต้อง CT แยก","หญิง 20 ปีชักครั้งแรก CT lobar ICH ติด cortex → ชักเพราะรอยโรค involve cortex นึกถึง AVM"])
-mk(Q,13,[7],
-stem="A 24-year-old woman with no medical history has her first generalized tonic-clonic seizure. CT shows a small hemorrhage in the right frontal lobe extending to the cortex, with a few calcifications nearby. Which cause should be suspected first?",
-opts=["Arteriovenous malformation","Hypertensive deep hemorrhage","Cerebral amyloid angiopathy","Hemorrhagic metastasis","Post-infarct hemorrhagic transformation"],
-interp="หญิงอายุน้อยไม่มีโรค <b>ชักครั้งแรก</b> CT มีเลือดออก <b>lobar ติด cortex</b> ร่วม calcification → ถามสาเหตุที่ต้องนึกถึงก่อน ต้องรู้ว่า <b>seizure ผูกกับ AVM</b> และอายุน้อยต้องคิดหลอดเลือดผิดปกติ",
-why="ในสไลด์ clinical presentation เน้นว่า <b>seizure (AVM***)</b> เพราะ AVM มักอยู่ที่ผิวสมองทำให้รอยโรค <b>involve cortex</b> จึงกระตุ้นชักได้ ต่างจาก hypertensive ICH ที่อยู่ลึก · AVM เป็นความผิดปกติแต่กำเนิดที่มักวินิจฉัย<b>ก่อนอายุ 40</b> และเป็นสาเหตุ ICH ที่สำคัญในคนอายุน้อย อาการแรกคือ hemorrhage 65% และ seizure 15–35% · calcification ผิดที่โดยเฉพาะรูปลิ่มติด cortex ก็ชี้ AVM · ดังนั้นต้องส่ง <b>CTA/MRI และ angiography</b> ต่อ เพราะเป็นโรคที่รักษาให้หายได้ · สไลด์หน้า 7 ลายมือ <b>\"involve cerebral cortex · lesion involve ตั้งแต่ cortex ลงไป\"</b>",
-wrong={"B":"Hypertensive hemorrhage เกิดที่ deep nuclei ในวัยกลางคนถึงสูงอายุที่มี HT ไม่ใช่ lobar ในหญิง 24 ปีไม่มีโรค · จะถูกถ้าชาย 60 ปี HT คุมไม่ดีอ่อนแรงครึ่งซีกทันทีและ CT มีก้อนเลือดใน putamen โดยไม่ชัก",
-"C":"CAA ทำให้ lobar ICH ได้แต่เกือบทั้งหมดในผู้สูงอายุ &gt; 70 ปีที่ไม่มี HT · จะถูกถ้าหญิง 83 ปีความจำเสื่อมมี lobar ICH ครั้งที่สองต่างตำแหน่ง และ MRI มี lobar microbleeds หลายจุด",
-"D":"Hemorrhagic metastasis ต้องมีประวัติหรือหลักฐานมะเร็ง ก้อนมักหลายก้อนและ edema มาก · จะถูกถ้าหญิงที่เคยผ่าตัด melanoma ชักครั้งแรก แล้ว MRI พบก้อนเลือดหลายก้อนมีเนื้อเยื่อ enhance รอบ ๆ",
-"E":"Hemorrhagic transformation ต้องมี infarct นำมาก่อนและพื้นดำตาม territory หลอดเลือด · จะถูกถ้าผู้ป่วย AF มี MCA infarct แล้วได้ anticoagulant จากนั้นซึมลงและ CT มีเลือดซึมตาม gyrus ในบริเวณ infarct"},
-trap="ชักครั้งแรกในคนอายุน้อยอาจชวนคิดเรื่อง tumor ก่อน · แต่เลือดออก lobar ติด cortex + calcification + อายุน้อย คือภาพคลาสสิกของ AVM ซึ่งสไลด์ผูก seizure กับ AVM ไว้ชัด",
-summary=["ชัก + lobar ICH ติด cortex ในคนอายุน้อย → คิด AVM ก่อน (สไลด์หน้า 7 AVM***)","ชักเกิดเพราะรอยโรค involve cerebral cortex (ลายมือ)","AVM: วินิจฉัยก่อนอายุ 40 · อาการแรก hemorrhage 65% · seizure 15–35%","Calcification รูปลิ่มติด cortex → มักเป็น AVM → ส่ง vascular study (ลายมือหน้า 13)","Workup: CTA/MRI → angiography (DSA) เพราะต้องรู้ feeder/drainage ก่อนรักษา","Hypertensive ICH อยู่ลึก ไม่ค่อยชัก · CAA ผู้สูงอายุ · metastasis มีประวัติมะเร็ง"],
-opinion="เห็นด้วยกับคำตอบ A ความมั่นใจสูง — ตรงสไลด์หน้า 7 และ AHA/ASA 2022 ที่แนะนำ CTA ใน lobar ICH อายุ &lt; 70 ปี · ภาพ calcification ชี้ AVM มากกว่า cavernoma ที่มักเห็นเป็น popcorn ใน MRI",
-mnemonic="<b>‘หนุ่มสาว + ชัก + lobar = AVM’</b>",
-guide="Derdeyn CP, et al. Management of Brain AVMs: AHA/ASA Scientific Statement. Stroke 2017;48:e200–e224; Greenberg SM, et al. AHA/ASA ICH Guideline 2022",
-variants=["ชาย 30 ปีปวดหัวเรื้อรัง ชักบ่อย CT มี calcification รูปลิ่มติด cortex ไม่มีเลือด → unruptured AVM ส่ง MRI/angiography","หญิง 35 ปีชัก MRI ก้อน popcorn ขอบดำ angiography ปกติ → cavernoma","ชาย 65 ปี HT อ่อนแรงครึ่งซีก ICH ที่ putamen ไม่ชัก → hypertensive ICH"])
-mk(Q,14,[8],
-stem="A right-handed 59-year-old man has a hematoma in the left putamen. Which combination of findings is most consistent with this lesion?",
-opts=["Right hemiparesis, aphasia, gaze deviated leftward","Left hemiparesis, left neglect, eyes deviated to the left","Pinpoint pupils, quadriparesis and coma","Vertigo, ataxia, no limb weakness","Pure contralateral sensory loss with intact power"],
-interp="ICH ที่ <b>left putamen</b> ในคนถนัดขวา (left hemisphere = dominant) → ถามกลุ่มอาการที่เข้ากัน ต้องรู้อาการของ <b>basal ganglia ICH</b>: อ่อนแรงซีกตรงข้าม aphasia และตาเบนเข้าหาด้านก้อน",
-why="ตารางอาการตามตำแหน่งในสไลด์ให้ <b>basal ganglia ICH</b> = <b>massive contralateral hemiparesis, hemisensory loss, homonymous hemianopia</b> + <b>aphasia with dominant hemisphere</b> + <b>conjugate deviation of eye toward the side of the hematoma</b> · ก้อนที่ <b>left putamen</b> จึงทำให้อ่อนแรงซีก<b>ขวา</b> (ตรงข้าม) และเพราะคนถนัดขวา left hemisphere เป็น dominant จึงมี <b>aphasia</b> · ตาเบนไป<b>ทางซ้าย</b> คือมองเข้าหาด้านที่มีรอยโรค เพราะ frontal eye field/ทางเดินที่ควบคุมการมองไปด้านตรงข้ามถูกทำลาย · อาการเหล่านี้หนักกว่า lacunar infarct ที่ internal capsule มาก · สไลด์หน้า 8 ไฮไลต์ <b>\"Massive contralateral hemiparesis, hemisensory loss, and homonymous hemianopia · Aphasia with dominant hemisphere\"</b>",
-wrong={"B":"อ่อนแรงซีกซ้ายร่วม neglect เป็นอาการของรอยโรค<b>ขวา</b> (non-dominant) ไม่ใช่ left putamen · จะถูกถ้าชายถนัดขวามีก้อนเลือดที่ right putamen แล้วอ่อนแรงซีกซ้าย ไม่สนใจซีกซ้ายของร่างกาย และตาเบนไปทางขวา",
-"C":"รูม่านตาเล็กเท่าเข็มหมุด quadriparesis และ coma ทันทีเป็นภาพของ pontine hemorrhage · จะถูกถ้าชาย 60 ปี HT หมดสติทันที หายใจผิดปกติ รูม่านตาเล็กมากสองข้าง และ CT มีเลือดกลาง pons",
-"D":"เวียนหัว เดินเซ ไม่อ่อนแรงแขนขาเป็นภาพของ cerebellar hemorrhage · จะถูกถ้าชาย 65 ปีปวดท้ายทอย อาเจียน เวียนหัว เดินเซ โดยกำลังแขนขาปกติ และ CT มีก้อนเลือดใน cerebellar hemisphere",
-"E":"ชาครึ่งซีกล้วนโดยกำลังปกติเข้ากับ lacunar infarct หรือ ICH เล็กมากที่ thalamus ส่วน sensory nucleus · จะถูกถ้าชาย 55 ปีมีชาครึ่งซีกซ้ายทั้งหน้า แขน ขา โดยไม่อ่อนแรง และ MRI มีรอยโรคเล็กที่ right thalamus"},
-trap="จุดหลอกคือทิศของ<b>ตา</b>: ใน supratentorial lesion ตาเบน<b>เข้าหา</b>รอยโรค (มองหนีซีกที่อ่อนแรง) · อย่าสับสนกับ pontine lesion ที่ตาเบนหนีรอยโรค และอย่าลืมว่า left hemisphere ในคนถนัดขวา = aphasia",
-summary=["Left putamen ICH (ถนัดขวา) = right hemiparesis + hemisensory loss + homonymous hemianopia + aphasia + ตาเบนไปซ้าย","Basal ganglia ICH อาการหนัก (massive) เพราะกด internal capsule ด้วย (สไลด์หน้า 8)","Supratentorial lesion: ตาเบนเข้าหาด้าน hematoma · ก้อนใหญ่ → obtundation, stupor, coma","Dominant hemisphere → aphasia · non-dominant → neglect","Putamen = ตำแหน่ง hypertensive ICH ที่พบบ่อยที่สุด · เลี้ยงด้วย lenticulostriate จาก MCA"],
-opinion="เห็นด้วยกับคำตอบ A ความมั่นใจสูง — ตรงตารางสไลด์หน้า 8 (MacWalter 2001) และตำราประสาทวิทยามาตรฐาน · ในทางคลินิกอาการตามตำแหน่งช่วยสงสัย แต่ยืนยันด้วย CT เสมอ",
-mnemonic="<b>‘ตามองหาก้อน แขนขาอ่อนฝั่งตรงข้าม’ — putamen ซ้าย: ขวาอ่อน พูดไม่ได้ ตาซ้าย</b>",
-guide="MacWalter RS, et al. Gerontology 2001 (ตารางในสไลด์); Greenberg MS. Handbook of Neurosurgery, 10th ed. Thieme 2023 — Intracerebral hemorrhage by location",
-variants=["ICH ที่ right putamen ในคนถนัดขวา → อ่อนแรงซีกซ้าย + left neglect + ตาเบนไปขวา","ICH ที่ left thalamus → ชาครึ่งซีกขวาเด่น อ่อนแรง ± ตามองลงล่าง","ICH ที่ pons → coma ทันที pinpoint pupils quadriparesis หายใจผิดจังหวะ พยากรณ์แย่สุด","ICH ที่ right frontal lobe ติด cortex ในคนอายุน้อย → ชักร่วมอ่อนแรงซีกซ้าย ต้องหา AVM"])
-mk(Q,15,[8],
-stem="A 66-year-old man with hypertension has sudden right-sided weakness and receptive and expressive aphasia. Both eyes are deviated conjugately to the left. Where is the hemorrhage most likely located?",
-opts=["Right cerebellar hemisphere","Left basal ganglia","Central pons","Right putamen","Left occipital lobe"],
-interp="อ่อนแรง<b>ซีกขวา</b> + <b>aphasia</b> + ตาทั้งสองเบนไป<b>ซ้าย</b> ในผู้ป่วย HT → ถามตำแหน่งเลือดออก ต้องใช้หลัก<b>ตาเบนเข้าหาด้านก้อนใน supratentorial lesion</b>",
-why="อาการสามอย่างชี้ตำแหน่งเดียวกัน: อ่อนแรง<b>ซีกขวา</b>บอกรอยโรคที่ <b>left hemisphere</b> · <b>aphasia</b> บอกว่าอยู่ใน dominant hemisphere (ซ้าย) · <b>ตาเบนไปทางซ้าย</b> ตามตารางในสไลด์คือ conjugate deviation <b>toward the side of the hematoma</b> ของรอยโรค basal ganglia · ในผู้ป่วยอายุ 66 ที่มี HT ตำแหน่งที่เข้ากับอาการ massive hemiparesis + aphasia + gaze deviation และพบบ่อยที่สุดคือ <b>left basal ganglia (putamen)</b> ซึ่งเลี้ยงด้วย lenticulostriate arteries · ถ้าตาเบนหนีด้านก้อนจะชี้ pontine lesion แทน · สไลด์หน้า 8 แถว Basal ganglia <b>\"Conjugate deviation of eye downward or toward the side of the hematoma\"</b>",
-wrong={"A":"Cerebellar hemorrhage ทำให้เวียนหัว เดินเซ ataxia ข้างเดียวกับก้อน ไม่ทำให้ aphasia หรืออ่อนแรงครึ่งซีกชัด · จะถูกถ้าชาย 65 ปีปวดท้ายทอย อาเจียน เวียนหัว ยืนไม่ได้ แขนขาไม่อ่อนแรง และ CT มีก้อนใน cerebellum",
-"C":"Pontine hemorrhage มักทำให้ coma ทันที pinpoint pupils quadriparesis ไม่ใช่ aphasia กับตาเบนเข้าหาซีกเดียว · จะถูกถ้าชายสูงอายุ HT หมดสติทันที รูม่านตาเล็กเท่าเข็มหมุดสองข้าง และหายใจผิดจังหวะ",
-"D":"Right putamen ทำให้อ่อนแรงซีก<b>ซ้าย</b> ตาเบนไป<b>ขวา</b> และมักมี neglect มากกว่า aphasia · จะถูกถ้าชายถนัดขวามีอ่อนแรงซีกซ้าย ไม่สนใจด้านซ้าย พูดได้ปกติ และตาเบนไปทางขวา",
-"E":"Left occipital ทำให้ homonymous hemianopia ด้านขวาเป็นหลักโดยไม่ทำให้อ่อนแรงครึ่งซีกรุนแรง · จะถูกถ้าหญิง 70 ปีปวดหัวและมองไม่เห็นซีกขวาทั้งสองตาโดยกำลังแขนขาปกติ และ CT มีเลือดที่ left occipital"},
-trap="หลายคนคิดว่าตาเบนไปทางซีกที่อ่อนแรง · ความจริงใน hemispheric lesion ตา<b>เบนเข้าหารอยโรค</b> (มองหนีซีกที่อ่อน) ดังนั้นอ่อนขวา + ตาซ้าย = รอยโรคซ้าย",
-summary=["อ่อนแรงขวา + aphasia + ตาเบนซ้าย = left basal ganglia (putamen) ICH","Supratentorial lesion: ตาเบนเข้าหาด้าน hematoma (สไลด์หน้า 8)","Pontine lesion: ตาเบนหนีด้านรอยโรค + pinpoint pupils","Aphasia = dominant hemisphere (ซ้ายในคนถนัดขวาส่วนใหญ่) · neglect = non-dominant","Basal ganglia ICH = massive contralateral hemiparesis, hemisensory loss, homonymous hemianopia"],
-opinion="เห็นด้วยกับคำตอบ B ความมั่นใจสูง — ตรงตารางสไลด์หน้า 8 และหลัก gaze deviation ในตำราประสาทวิทยา · ในผู้ป่วย HT อายุ 66 ตำแหน่งนี้เป็น hypertensive ICH คลาสสิก",
-mnemonic="<b>‘ตามองหารอยโรค’ (hemisphere) — ‘ตามองหนีรอยโรค’ (pons)</b>",
-guide="MacWalter RS, et al. Gerontology 2001; Greenberg MS. Handbook of Neurosurgery, 10th ed. 2023",
-variants=["ICH ที่ right basal ganglia → อ่อนแรงซ้าย ตาเบนขวา มี left neglect","ICH ที่ right pons → ตาเบนไปซ้าย (หนีรอยโรค) ร่วมอ่อนแรงซีกซ้าย","ICH ที่ thalamus → ตามักเบนลงล่าง/เข้าใน ร่วมชาครึ่งซีกเด่น","ICH ที่ left occipital → มองไม่เห็นซีกขวาของลานสายตาทั้งสองตาโดยไม่อ่อนแรง"])
-mk(Q,16,[8,17],
-stem="A 65-year-old man with hypertension has sudden occipital headache, repeated vomiting and vertigo. He cannot stand because of truncal ataxia, but limb power is normal. Which location of hemorrhage should be suspected?",
-opts=["Putamen","Cerebellum","Thalamus","Frontal lobe","Internal capsule"],
-interp="ผู้ป่วย HT <b>ปวดท้ายทอย อาเจียน เวียนหัว ยืนไม่ได้จาก ataxia</b> แต่<b>กำลังแขนขาปกติ</b> → ถามตำแหน่ง ICH ต้องรู้ภาพของ <b>cerebellar hemorrhage</b>",
-why="ตารางในสไลด์ให้อาการของ <b>cerebellar hemorrhage</b> คือ <b>severe headache, N/V, ↓consciousness, vertigo, dysarthria, hemiataxia, meningism, hydrocephalus</b> ร่วมกับ small reactive pupils และ skew deviation · จุดเด่นคือ<b>ไม่มีอ่อนแรงแขนขา</b> เพราะ corticospinal tract ไม่ได้ผ่าน cerebellum ผู้ป่วยจึงอาจถูกมองข้ามว่าเป็นแค่เวียนหัว · ตำแหน่งนี้สำคัญมากเพราะอยู่ใน posterior fossa ที่ที่แคบ ก้อนเล็กก็กดก้านสมองและ 4th ventricle จน<b>ซึมลงช้า ๆ หรือ hydrocephalus</b> ได้ แต่ถ้าจับได้เร็วและผ่าตัด decompress ผลดีที่สุดในทุกตำแหน่ง · สไลด์หน้า 8 แถว Cerebellum ไฮไลต์ <b>\"Severe headache, N/V\"</b>",
-wrong={"A":"Putamen ICH ทำให้ massive contralateral hemiparesis + hemisensory loss + gaze deviation ซึ่งขัดกับกำลังแขนขาปกติ · จะถูกถ้าชาย 62 ปี HT อ่อนแรงซีกซ้ายทันที ชาซีกซ้าย และตาเบนไปทางขวา",
-"C":"Thalamic ICH ทำให้ชาครึ่งซีกเด่นร่วมอ่อนแรงครึ่งซีกและตามองลงล่าง ไม่ใช่ ataxia ล้วนที่กำลังปกติ · จะถูกถ้าหญิง 70 ปี HT ชาครึ่งซีกขวาทั้งตัว อ่อนแรงซีกขวา และตาทั้งสองมองลงล่าง",
-"D":"Frontal lobar ICH มักมีอ่อนแรงขาหรือแขนตรงข้าม เปลี่ยนบุคลิก หรือชัก ไม่ได้ทำให้ vertigo + truncal ataxia เด่น · จะถูกถ้าหญิง 30 ปีชักและอ่อนแรงขาซ้าย CT มีก้อนเลือดที่ right frontal lobe ติด cortex",
-"E":"Internal capsule ทำให้ hemisensory loss ± hemiparesis แบบ pure motor/sensory ไม่ทำให้อาเจียนเวียนหัวเด่นโดยกำลังปกติ · จะถูกถ้าชาย 58 ปี HT อ่อนแรงครึ่งซีกซ้ายทั้งหน้า แขน ขา เท่า ๆ กันโดยรู้ตัวดี"},
-trap="ผู้ป่วยที่<b>ไม่อ่อนแรง</b>ทำให้หลายคนคิดว่าไม่ใช่ stroke หรือเป็นแค่ vestibular · เวียนหัว + อาเจียน + ยืนไม่ได้ + HT + ปวดท้ายทอยทันที ต้องคิด cerebellar hemorrhage และ CT ด่วน",
-summary=["Cerebellar ICH: severe headache, N/V, vertigo, dysarthria, ataxia, meningism, hydrocephalus · มักไม่อ่อนแรงแขนขา","Small reactive pupils, skew deviation · late-developing stupor/coma (สไลด์หน้า 8)","Posterior fossa แคบ → กดก้านสมอง/4th ventricle → hydrocephalus ได้เร็ว","พยากรณ์ระยะยาวดีที่สุดถ้า early detection + surgical decompression (ลายมือหน้า 17)","Cerebellar ICH ใหญ่หรือแย่ลง → ผ่าตัดเอาก้อนออก (สไลด์ &gt; 3 cm · AHA ≥ 15 mL)"],
-opinion="เห็นด้วยกับคำตอบ B ความมั่นใจสูง — ตรงตารางหน้า 8 และลายมือหน้า 17 · AHA/ASA 2022 เน้นว่า cerebellar ICH ต้องเฝ้าระวังใกล้ชิดและผ่าตัดทันทีเมื่อมี deterioration, brainstem compression หรือ hydrocephalus",
-mnemonic="<b>‘เวียน–อ้วก–เซ แต่แขนขาแรงดี = cerebellum’</b>",
-guide="Greenberg SM, et al. 2022 AHA/ASA Guideline for Spontaneous ICH. Stroke 2022;53:e282–e361; MacWalter RS, et al. Gerontology 2001",
-variants=["cerebellar ICH 3.5 cm เริ่มซึม CT มี 4th ventricle ถูกกด + hydrocephalus → ผ่าตัด suboccipital decompression ด่วน","ICH ที่ pons → coma ทันที pinpoint pupils ผ่าตัดไม่ได้","ICH ที่ thalamus → ชาครึ่งซีก + อ่อนแรง + ตามองลงล่าง","vestibular neuritis → เวียนหัวอาเจียนแต่เดินได้ ไม่มีปวดหัวรุนแรงทันที CT ปกติ"])
-mk(Q,17,[8,17],
-stem="A 71-year-old woman with a 2.5-cm cerebellar hemorrhage is alert on arrival. Over the next 12 hours she becomes progressively drowsy without new limb weakness. Which process is the most likely cause of the deterioration?",
-opts=["A new hemorrhage in the opposite putamen","Seizure arising from the cerebral cortex","Delayed vasospasm of the middle cerebral artery branches","Hydrocephalus and brainstem compression","Hypoglycemia from poor oral intake"],
-interp="ผู้ป่วย <b>cerebellar ICH</b> ตื่นดีตอนมาแล้ว<b>ค่อย ๆ ซึมลง</b>ใน 12 ชม. โดยไม่มีอ่อนแรงใหม่ → ถามกลไก ต้องรู้ว่าก้อนใน posterior fossa <b>กด 4th ventricle และก้านสมอง</b>",
-why="สไลด์ระบุอาการ cerebellar hemorrhage ว่ามี <b>hydrocephalus</b> และ <b>late-developing stupor or coma</b> · เพราะ cerebellum อยู่ใน <b>posterior fossa ที่แคบ</b> ก้อนเลือดและสมองบวมรอบก้อนจึง<b>กด 4th ventricle</b> ทำให้ CSF ไหลไม่ได้เกิด <b>obstructive hydrocephalus</b> และ<b>กดก้านสมอง</b>โดยตรง ผู้ป่วยจึงค่อย ๆ ซึมโดยไม่มีอ่อนแรงแขนขาใหม่ · ภาวะนี้เปลี่ยนการรักษาทันที: ต้อง CT ซ้ำและปรึกษาประสาทศัลยแพทย์เพื่อ<b>ผ่าตัดเอาก้อนออก (suboccipital decompression) ± EVD</b> ซึ่งทำให้ผู้ป่วยกลับมาเดินได้ (ลายมือหน้า 17) · สไลด์หน้า 8 แถว Cerebellum <b>\"hydrocephalus … obtundation, late-developing stupor or coma\"</b>",
-wrong={"A":"เลือดออกใหม่ที่ putamen อีกข้างจะทำให้อ่อนแรงครึ่งซีกใหม่ ซึ่งไม่มีในโจทย์ และพบได้น้อยในช่วงชั่วโมงแรก · จะถูกถ้าผู้ป่วยที่ cerebellar ICH คงที่แล้วกลับมาด้วยอ่อนแรงซีกซ้ายทันทีร่วม aphasia ไม่ได้ และ CT ใหม่มีก้อนใน putamen",
-"B":"ชักต้องมีรอยโรคที่ cortex ซึ่ง cerebellar ICH ไม่ได้ involve และการซึมจากชักมักมีเหตุการณ์ชักนำ · จะถูกถ้าผู้ป่วย lobar ICH ติด cortex มีเกร็งกระตุกแล้วซึมช่วงสั้นและกลับมาดีขึ้นภายในชั่วโมง",
-"C":"Vasospasm เป็นภาวะแทรกซ้อนของ aneurysmal SAH ช่วงวันที่ 3–14 ไม่ใช่ใน 12 ชม.แรกของ cerebellar ICH · จะถูกถ้าผู้ป่วย aSAH วันที่ 7 มีอ่อนแรงใหม่หรือซึมลงโดย CT ไม่มีเลือดใหม่หรือ hydrocephalus",
-"E":"น้ำตาลต่ำทำให้ซึมได้และต้องตรวจทุกราย แต่ไม่ใช่กลไกที่คาดได้จากตำแหน่ง cerebellar ICH · จะถูกถ้าผู้ป่วยเบาหวานใช้ insulin งดอาหารหลังเข้า รพ. แล้วซึม เหงื่อแตก และดีขึ้นทันทีหลังให้ glucose"},
-trap="ช้อย vasospasm และชักล่อเพราะเป็นสาเหตุซึมที่พบในเลือดออกในสมองชนิดอื่น · สำหรับ <b>posterior fossa ICH</b> ให้นึกเสมอว่า <b>hydrocephalus + brainstem compression</b> คือเหตุของการซึมที่ต้องผ่าตัดด่วน",
-summary=["Cerebellar ICH ซึมลงช้า ๆ = obstructive hydrocephalus (กด 4th ventricle) + brainstem compression","สไลด์หน้า 8: cerebellum มี hydrocephalus และ late-developing stupor/coma","Posterior fossa แคบ — ก้อนเล็กก็อันตราย (ลายมือหน้า 50 ที่มีนิดเดียว → ควรรีบ Sx)","การรักษา: suboccipital craniotomy เอาก้อนออก ± EVD · EVD อย่างเดียวไม่แนะนำ","ถ้าผ่าตัดทันเวลา พยากรณ์ดีที่สุดในทุกตำแหน่ง (ลายมือหน้า 17)","AHA 2022: cerebellar ICH ที่แย่ลง/กดก้านสมอง/hydrocephalus/≥ 15 mL → ผ่าตัดทันที"],
-opinion="เห็นด้วยกับคำตอบ D ความมั่นใจสูง — ตรงสไลด์หน้า 8 และหน้า 50 · AHA/ASA 2022 ให้ Class 1 สำหรับการผ่าตัดเอาก้อนออกทันทีใน cerebellar ICH ที่มี deterioration, brainstem compression หรือ hydrocephalus",
-mnemonic="<b>‘หลังคาแคบ ก้อนเล็กก็กดท่อน้ำ’ — cerebellar ICH ซึม = hydrocephalus + กดก้านสมอง</b>",
-guide="Greenberg SM, et al. 2022 AHA/ASA Guideline for Spontaneous ICH. Stroke 2022;53:e282–e361; Greenberg MS. Handbook of Neurosurgery, 10th ed. 2023",
-variants=["cerebellar ICH 4 cm GCS ลดจาก 15 เป็น 11 → suboccipital craniotomy เอาก้อนออก ± EVD","cerebellar ICH 1.5 cm ตื่นดี ventricle ปกติ → admit ICU สังเกตอาการใกล้ชิด CT ซ้ำ","ผู้ป่วย aSAH วันที่ 6 ซึมลงโดยไม่มีเลือดใหม่ → vasospasm/DCI ให้ nimodipine และประเมิน"])
-mk(Q,18,[8,17],
-stem="A 63-year-old man with untreated hypertension collapses and is immediately comatose. He has pinpoint but reactive pupils, quadriparesis and irregular breathing. He has not taken any opioid. Where is the hemorrhage most likely located?",
-opts=["Right putamen","Pons","Left thalamus","Cerebellar vermis","Right frontal lobe"],
-interp="ผู้ป่วย HT <b>coma ทันที</b> <b>รูม่านตาเล็กเท่าเข็มหมุด</b> quadriparesis หายใจผิดปกติ ไม่ได้ใช้ opioid → ถามตำแหน่ง ICH ต้องรู้ภาพของ <b>pontine hemorrhage</b>",
-why="ตารางในสไลด์ให้ <b>brain stem hemorrhage</b> = cranial nerve palsies, hemiataxia, <b>pin-point pupils (pontine lesion)</b>, gaze paresis, decerebration, flaccidity, <b>respiratory problems, coma</b> · รูม่านตาเล็กเท่าเข็มหมุดเกิดจาก<b>ทางเดิน sympathetic ที่ผ่าน pons ถูกทำลาย</b> เหลือ parasympathetic ทำงาน ขณะที่ reticular activating system และ corticospinal tract ทั้งสองข้างถูกทำลายจึง coma ทันทีและอ่อนแรงทั้งสี่ขา · เมื่อไม่ได้ใช้ opioid (อีกสาเหตุหลักของรูม่านตาเล็ก) ภาพนี้ชี้ pontine hemorrhage จาก basilar perforating arteries ในผู้ป่วย HT · ตำแหน่งนี้มีพยากรณ์แย่ที่สุดและผ่าตัดยาก · สไลด์หน้า 8 แถว Brain stem <b>\"pin-point pupils (pontine lesion)\"</b>",
-wrong={"A":"Putamen ICH ทำให้อ่อนแรงครึ่งซีกตรงข้ามและตาเบนเข้าหาก้อน ไม่ทำให้ pinpoint pupils ทั้งสองข้าง · จะถูกถ้าชาย 62 ปี HT อ่อนแรงซีกซ้ายทันที ตาเบนไปขวา และรู้สึกตัวพอสมควรในชั่วโมงแรก",
-"C":"Thalamic ICH ทำให้ชาครึ่งซีกเด่น อ่อนแรงครึ่งซีก และตามองลงล่าง รูม่านตาอาจเล็กแต่ไม่ coma ทันทีร่วม quadriparesis · จะถูกถ้าหญิง 70 ปีชาครึ่งซีกขวาทั้งตัวทันทีร่วมอ่อนแรงซีกขวาและตามองลงต่ำ",
-"D":"Cerebellar vermis hemorrhage ทำให้ปวดหัว อาเจียน เวียนหัว truncal ataxia และซึมทีหลังเมื่อกดก้านสมอง ไม่ใช่ coma ทันทีตั้งแต่แรก · จะถูกถ้าชาย 66 ปีปวดท้ายทอยอาเจียน ยืนไม่ได้แต่แขนขาแรงดี แล้วค่อย ๆ ซึมลง",
-"E":"Frontal lobar ICH ทำให้อ่อนแรงซีกตรงข้าม เปลี่ยนพฤติกรรมหรือชัก โดยมักรู้ตัวในช่วงแรก ไม่มี pinpoint pupils · จะถูกถ้าหญิงอายุน้อยชักครั้งแรกร่วมอ่อนแรงขาซ้าย และ CT มีก้อนเลือดที่ right frontal"},
-trap="รูม่านตาเล็กมากทำให้คิดถึง opioid overdose ก่อน · โจทย์ตัดไว้แล้ว และ<b>coma ทันที + quadriparesis + หายใจผิดปกติ + HT</b> คือ pontine hemorrhage ซึ่งพยากรณ์แย่ที่สุด",
-summary=["Pontine ICH: coma ทันที + pinpoint pupils + quadriparesis + หายใจผิดปกติ + gaze paresis/CN palsy + decerebration","Pinpoint pupils เพราะ sympathetic pathway ใน pons ถูกทำลาย","เลี้ยงด้วย basilar/pontine perforating vessels (ลายมือหน้า 16) · pons ~4% ของ ICH","พยากรณ์แย่สุด (เส้นที่ 4 ในกราฟหน้า 17) · Sx ยาก (ลายมือ)","แยกจาก opioid overdose ด้วยประวัติ/naloxone และ CT"],
-opinion="เห็นด้วยกับคำตอบ B ความมั่นใจสูง — ภาพคลาสสิกตามตารางสไลด์หน้า 8 และตำราประสาทศัลยศาสตร์ · การรักษาส่วนใหญ่เป็น medical/supportive เพราะการผ่าตัด brainstem hemorrhage มีที่ใช้น้อยมาก",
-mnemonic="<b>‘Pons = Pinpoint + Paralysis ทั้งตัว + Pass out ทันที’</b>",
-guide="MacWalter RS, et al. Gerontology 2001; Greenberg MS. Handbook of Neurosurgery, 10th ed. 2023; Greenberg SM, et al. AHA/ASA ICH Guideline 2022",
-variants=["ชายติดเฮโรอีนหมดสติ รูม่านตาเล็กมาก หายใจช้า ฟื้นหลังให้ naloxone → opioid overdose ไม่ใช่ pontine ICH","ICH ที่ cerebellum → ปวดหัว อาเจียน เดินเซ ซึมลงช้า ๆ ผ่าตัดช่วยได้","ICH ที่ thalamus → ชาครึ่งซีก อ่อนแรง ตามองลงล่าง","ผู้ป่วยตาเบนหนีด้านรอยโรคร่วม coma ทันที → ก้านสมอง (pons) ไม่ใช่ hemisphere"])
-mk(Q,19,[8,17],
-stem="Two patients with similar-sized hematomas are admitted on the same night: one in the pons and one in the cerebellum. The pontine patient's family asks how his long-term outlook compares. Which statement is most accurate?",
-opts=["Pontine bleeds have the poorest survival and are rarely operable","Pontine hemorrhage carries the best survival because pontine bleeds are small","Both locations carry identical long-term survival","Cerebellar hemorrhage carries the worst survival of all locations","Long-term survival depends only on volume, not on location"],
-interp="ICH ขนาดใกล้กันที่ <b>pons</b> กับ <b>cerebellum</b> → ญาติถามพยากรณ์ระยะยาวของ pons ต้องรู้กราฟ <b>long-term mortality ตามตำแหน่ง</b> และบทบาทของการผ่าตัด",
-why="กราฟ Kaplan–Meier ในสไลด์ (Flaherty 2006) แสดงการรอดชีวิต 5 ปีหลัง ICH แยกตามตำแหน่ง: <b>cerebellum ดีที่สุด</b> ตามด้วย deep cerebral และ lobar ส่วน <b>brainstem แย่ที่สุด</b> โดยเส้นตกลงเหลือราวหนึ่งในสามตั้งแต่ช่วงแรก · เหตุผลคือ pons มีศูนย์ควบคุมการหายใจ ความรู้สึกตัว และทางเดินประสาทหนาแน่น ก้อนเล็กก็ทำลายหน้าที่สำคัญ และ<b>ผ่าตัดเอาก้อนออกได้ยากมาก</b> ขณะที่ cerebellar ICH ถ้าจับได้เร็วแล้วผ่าตัด decompress ผู้ป่วยกลับมาเดินได้ · ข้อมูลนี้ใช้ให้คำปรึกษาญาติอย่างตรงไปตรงมา แต่ไม่ใช้เป็นเหตุจำกัดการรักษาในวันแรก · สไลด์หน้า 17 ลายมือ <b>\"แย่สุด\"</b> ที่ Brainstem และ <b>\"Sx ยาก\"</b>",
-wrong={"B":"Pons ไม่ได้รอดดีที่สุด ขนาดเล็กไม่ได้ช่วยเพราะทำลายโครงสร้างสำคัญ กราฟแสดงว่ารอดต่ำสุด · ไม่มีสถานการณ์ใดในกราฟของสไลด์ที่ pontine hemorrhage มีการรอดชีวิตดีที่สุดเมื่อเทียบกับตำแหน่งอื่น",
-"C":"สองตำแหน่งมีพยากรณ์ต่างกันชัดเจน cerebellum ดีที่สุดส่วน brainstem แย่ที่สุด · ไม่มีสถานการณ์ใดที่ข้อมูลในสไลด์สนับสนุนว่า cerebellar กับ pontine hemorrhage รอดระยะยาวเท่ากัน",
-"D":"Cerebellar hemorrhage รอดดีที่สุดในกราฟ ไม่ใช่แย่สุด เพราะผ่าตัด decompress ได้ · จะถูกถ้าผู้ป่วยถามว่าตำแหน่งใดที่ถ้าตรวจพบเร็วและผ่าตัดทัน มีโอกาสกลับมาเดินได้ปกติมากที่สุด ซึ่งก็คือ cerebellum",
-"E":"ปริมาตรสำคัญ (≥ 30 mL ได้คะแนนใน ICH score) แต่ตำแหน่งก็มีผล infratentorial ได้คะแนนเพิ่มเช่นกัน · ไม่มีสถานการณ์ใดที่พยากรณ์ ICH ขึ้นกับปริมาตรอย่างเดียวโดยไม่สนใจตำแหน่ง เพราะ ICH score รวมทั้งสองอย่าง"},
-trap="คนมักคิดว่า posterior fossa ทั้งหมดพยากรณ์แย่เหมือนกัน · ต้องแยก <b>cerebellum (ผ่าตัดช่วยได้ → ดีสุด)</b> กับ <b>brainstem (ผ่าตัดยาก → แย่สุด)</b> ตามกราฟหน้า 17",
-summary=["Long-term survival หลัง ICH: cerebellum ดีสุด → deep → lobar → brainstem แย่สุด (สไลด์หน้า 17)","Cerebellum: early detection + surgical decompression → กลับมาเดินได้ปกติ (ลายมือ)","Brainstem: โครงสร้างสำคัญหนาแน่น ผ่าตัดยาก (ลายมือ \"Sx ยาก\")","ICH score: GCS · volume ≥ 30 · IVH · infratentorial · อายุ ≥ 80","ใช้พยากรณ์ให้คำปรึกษา แต่ไม่ควรจำกัดการรักษาใน 24 ชม.แรก (AHA 2022/ESO 2025)"],
-opinion="เห็นด้วยกับคำตอบ A ความมั่นใจสูง — ตรงกราฟและลายมือสไลด์หน้า 17 · ตำราปัจจุบันยังระบุ pontine hemorrhage ขนาดใหญ่ตายสูงมาก ส่วนก้อนเล็กบางรายฟื้นได้ จึงต้องประเมินรายบุคคล",
-mnemonic="<b>‘สมองน้อยรอด ก้านสมองร่วง’ — cerebellum ดีสุด brainstem แย่สุด</b>",
-guide="Flaherty ML, et al. Neurology 2006; Greenberg SM, et al. 2022 AHA/ASA Guideline for Spontaneous ICH. Stroke 2022;53:e282–e361",
-variants=["ญาติถามว่า ICH ตำแหน่งใดถ้าผ่าตัดทันมีโอกาสกลับมาเดินได้ดีที่สุด → cerebellum","ICH 40 mL GCS 7 มี IVH อายุ 82 → ICH score สูง พยากรณ์แย่ แต่ยังให้การรักษาเต็มที่ใน 24 ชม.แรก","pontine hemorrhage ขนาดเล็กมาก รู้ตัวดี → ดูแลแบบ medical บางรายฟื้นได้"])
-mk(Q,20,[8],
-stem="A 70-year-old woman with hypertension has sudden numbness of the entire right side of her body, right-sided weakness, and both eyes deviated downward. Where is the hemorrhage most likely located?",
-opts=["Right cerebellar hemisphere","Left occipital lobe","Pons","Right frontal lobe","Left thalamus"],
-interp="ผู้ป่วย HT <b>ชาครึ่งซีกขวาทั้งตัวเด่น</b> + อ่อนแรงซีกขวา + <b>ตาทั้งสองมองลงล่าง</b> → ถามตำแหน่ง ICH ต้องรู้ภาพของ <b>thalamic hemorrhage</b>",
-why="ตารางในสไลด์ให้ <b>thalamus</b> = <b>massive hemiplegia ± hemisensory loss</b> · thalamus เป็นสถานีรับส่งความรู้สึกจึงทำให้<b>ชาครึ่งซีกตรงข้ามทั้งตัวเด่น</b> และเพราะอยู่ติด internal capsule จึงอ่อนแรงครึ่งซีกด้วย · thalamic hemorrhage ที่ขยายลงไปกด<b>บริเวณ dorsal midbrain</b> ทำให้<b>ตามองลงล่าง</b> (ตาเหมือนมองที่ปลายจมูก) ซึ่งเป็นลักษณะเฉพาะที่ช่วยแยกจาก putamen ที่ตาเบนเข้าหาก้อนด้านข้าง · อาการซีกขวาบอกรอยโรคที่ <b>left thalamus</b> ซึ่งเลี้ยงด้วย thalamoperforating/thalamogeniculate arteries จาก PCA/PComm · ก้อนที่ thalamus ยังอยู่ชิด ventricle จึงแตกเข้า ventricle ได้บ่อย · สไลด์หน้า 8 แถว Thalamus <b>\"Massive hemiplegia ± hemisensory loss\"</b>",
-wrong={"A":"Cerebellar hemorrhage ทำให้เวียนหัว อาเจียน ataxia โดยไม่ชาครึ่งซีกทั้งตัวหรืออ่อนแรงครึ่งซีกชัด · จะถูกถ้าหญิง 70 ปี HT ปวดท้ายทอย อาเจียน เวียนหัว ยืนไม่ได้ แต่ความรู้สึกและกำลังแขนขาปกติ",
-"B":"Left occipital ทำให้มองไม่เห็นซีกขวาทั้งสองตา (homonymous hemianopia) เป็นหลัก ไม่ชาหรืออ่อนแรงครึ่งซีกชัด · จะถูกถ้าหญิงชนสิ่งของด้านขวาบ่อยหลังปวดหัวเฉียบพลัน ตรวจพบลานสายตาซีกขวาหายโดยกำลังปกติ",
-"C":"Pontine hemorrhage ทำให้ coma ทันที pinpoint pupils quadriparesis มากกว่าชาครึ่งซีกในผู้ป่วยที่ยังตื่น · จะถูกถ้าชาย HT หมดสติทันที รูม่านตาเล็กเท่าเข็มหมุดสองข้าง หายใจผิดจังหวะ",
-"D":"Right frontal จะทำให้อาการซีก<b>ซ้าย</b> ไม่ใช่ซีกขวา และไม่ทำให้ตามองลงล่าง · จะถูกถ้าหญิงอายุน้อยชักครั้งแรกร่วมอ่อนแรงขาซ้ายเล็กน้อย และ CT มีก้อนเลือด lobar ที่ right frontal ติด cortex"},
-trap="อ่อนแรงครึ่งซีกทำให้คิดถึง putamen ทันที · ตัวแยกคือ<b>ชาครึ่งซีกเด่น + ตามองลงล่าง</b> = thalamus ส่วน putamen ตาเบนไปด้านข้างเข้าหาก้อน",
-summary=["Thalamic ICH: ชาครึ่งซีกตรงข้ามเด่น + hemiplegia + ตามองลงล่าง (กด dorsal midbrain)","สไลด์หน้า 8: thalamus = massive hemiplegia ± hemisensory loss","Thalamus ~20–23% ของ ICH (สไลด์/ลายมือหน้า 16) · เลี้ยงด้วย thalamoperforating/geniculate จาก PCA/PComm","ชิด ventricle → secondary IVH และ hydrocephalus ได้บ่อย","Putamen: ตาเบนเข้าหาก้อน · pons: pinpoint + coma · cerebellum: ataxia ไม่อ่อนแรง"],
-opinion="เห็นด้วยกับคำตอบ E ความมั่นใจสูง — ตรงตารางหน้า 8 และตำราประสาทวิทยาที่ระบุ downward gaze เป็นลักษณะเด่นของ thalamic hemorrhage · ลายมือหน้า 16 เรียกหลอดเลือดว่า thalamostriate ซึ่งจริงเป็นชื่อ vein",
-mnemonic="<b>‘Thalamus = ชาเด่น ตาก้มมองจมูก’</b>",
-guide="MacWalter RS, et al. Gerontology 2001; Greenberg MS. Handbook of Neurosurgery, 10th ed. Thieme 2023",
-variants=["ICH ที่ right thalamus แตกเข้า ventricle แล้วซึมลง → secondary IVH + hydrocephalus ต้อง EVD","ICH ที่ left putamen → อ่อนแรงขวา aphasia ตาเบนซ้าย","ICH เล็กที่ thalamus ชาครึ่งซีกล้วน → พยากรณ์ดี ดูแล medical","ICH ที่ cerebellum → เวียนหัว เดินเซ ไม่ชาไม่อ่อนแรงครึ่งซีก ต้องเฝ้า hydrocephalus"])
-save(Q,'parts/fill/l27_r02.json')
+OUT='parts/fill/l27_r02.json'
+Q=json.load(open('/home/claude/ac-mdcu/'+OUT)) if os.path.exists('/home/claude/ac-mdcu/'+OUT) else {}
+G_IH='Holcomb and Ashcraft’s Pediatric Surgery 7th ed. (2020) — Inguinal hernias and hydroceles; Khan FA, et al. Assessment and Management of Inguinal Hernias in Children. Pediatrics 2023;152(1):e2023062510 (AAP Clinical Report)'
+
+# ---------------- 11 ----------------
+mk(Q, 11, [9],
+stem='A 3-year-old boy has an intermittent groin bulge, absent today. His silk glove sign is positive. What is felt?',
+opts=['Fluid within the tunica vaginalis around the testis',
+      'Two layers of an empty hernia sac rubbing together',
+      'A thickened vas deferens from chronic epididymitis',
+      'A retractile testis gliding up into the inguinal canal',
+      'An enlarged lymph node rolling under the fingertip'],
+interp='เด็กชาย 3 ปี มีก้อนขาหนีบเป็น ๆ หาย ๆ วันตรวจไม่มีก้อน แต่ <b>silk glove sign บวก</b> → ถามว่านิ้วผู้ตรวจคลำได้อะไร ต้องรู้ว่า sign นี้คือการคลำ<b>ผนังถุง processus vaginalis ที่เปิดค้าง</b> (ถุง hernia ว่าง) ถูกันบน spermatic cord',
+why='Silk glove sign ใช้ตอน<b>ก้อนไม่โผล่ขณะตรวจ</b>: วางนิ้วชี้บน spermatic cord ตรงระดับ <b>pubic tubercle</b> แล้วคลึงไปมาด้านข้างเทียบกับอีกข้าง — ถ้ามี <b>patent processus vaginalis (PPV)</b> ซึ่งก็คือถุง hernia ที่ว่างอยู่ <b>ผนัง peritoneum สองชั้นของถุงจะเสียดสีกัน</b> รู้สึกลื่นเหมือนถูผ้าไหมสองชั้นเข้าหากัน หรือคลำได้ cord หนากว่าอีกข้าง · ความหมายคือ<b>หลักฐานของ PPV → indirect inguinal hernia</b> ซึ่งเป็นชนิด 95–99% ในเด็ก ใช้ร่วมกับประวัติก้อนเป็น ๆ หาย ๆ ชัดตอนร้องหรือเบ่ง (intra-abdominal pressure สูง) · เป็น sign ที่ขึ้นกับผู้ตรวจ ใช้เสริม ไม่ได้แทนประวัติ — ประวัติชัดหรือมีรูปถ่ายก้อนก็นัดผ่าได้ ไม่ต้อง lab/US · สิ่งที่<b>ไม่ได้</b>คลำคือน้ำ (hydrocele = cystic ส่องไฟผ่าน get above ได้) vas deferens ที่ปกติคลำเป็นเส้นแข็ง หรือต่อมน้ำเหลือง · สไลด์หน้า 9 ลายมือ 79 <b>": คลำได้ patent process. vag. , rubbing กับ spermatic cord."</b>',
+wrong={
+'A':'น้ำใน tunica vaginalis คือ hydrocele — คลำเป็นก้อน cystic นุ่มตึง ส่องไฟผ่าน และ get above mass ได้ คือมีก้อนให้คลำจริง ไม่ใช่ความรู้สึกเยื่อบางถูกันบน cord ที่ไม่มีก้อน · ไม่มีสถานการณ์ใดที่ silk glove sign บวกหมายถึงน้ำรอบอัณฑะ เพราะ sign นี้คลำผนังถุงที่อยู่เหนืออัณฑะบน cord แม้ communicating hydrocele จะมี PPV ให้ sign บวกได้ สิ่งที่คลำก็ยังเป็นผนังถุง ไม่ใช่น้ำ',
+'C':'Vas deferens ปกติคลำได้เป็นเส้นกลมแข็งคล้ายเชือกอยู่ใน cord (ลายมือ 78 เขียนกำกับ spermatic cord ว่า "แข็งๆ") ส่วน vas หนาเป็นปุ่มพบใน chronic หรือ TB epididymitis ของผู้ใหญ่ ไม่ได้ให้ความรู้สึกลื่นเหมือนผ้าไหม · ไม่มีสถานการณ์ใดที่ silk glove sign บวกหมายถึง vas หนาจาก epididymitis เพราะ sign นี้นิยามจากผนัง PPV สองชั้นเสียดสีกัน ไม่ใช่ความแข็งของท่อ',
+'D':'Retractile testis คืออัณฑะที่ cremasteric reflex ดึงขึ้นไปขาหนีบ ประเมินโดยดึงอัณฑะลงถุงแล้วดูว่าอยู่ได้หลังปล่อย ไม่ได้ประเมินด้วยการคลึง cord และไม่ทำให้รู้สึกเยื่อถูกัน · ไม่มีสถานการณ์ใดที่ silk glove sign บวกหมายถึงอัณฑะเลื่อนขึ้นลง เพราะ sign นี้ทำขณะอัณฑะอยู่ในถุงและคลำเฉพาะ cord เหนืออัณฑะ',
+'E':'ต่อมน้ำเหลืองขาหนีบคลำเป็นก้อนกลมแข็งกลิ้งได้ อยู่ใต้หรือขนานกับ inguinal ligament ในชั้นใต้ผิวหนัง ถ้าอักเสบจะแดงเจ็บ ไม่ได้อยู่ใน cord และไม่ยุบเวลาหยุดร้อง · ไม่มีสถานการณ์ใดที่ silk glove sign บวกหมายถึงต่อมน้ำเหลือง เพราะ sign นี้ไม่ใช่การคลำก้อน แต่เป็นความรู้สึกผนังถุงสองชั้นเสียดสีกันบน cord'},
+trap='คำว่า silk ชวนนึกถึงความนุ่มลื่นของน้ำใน hydrocele หรือคิดว่าคลำได้ vas — ให้จำว่า sign นี้ใช้ตอน<b>ไม่มีก้อน</b> สิ่งที่คลำคือ<b>ถุงว่าง</b> = ผนัง PPV สองชั้นถูกัน จึงบอก hernia ไม่ใช่ hydrocele',
+summary=['Silk glove sign = คลำ cord ที่ pubic tubercle คลึงด้านข้าง รู้สึกผนัง PPV สองชั้น (ถุง hernia ว่าง) ถูกันเหมือนผ้าไหม หรือ cord หนากว่าอีกข้าง',
+ 'ใช้เมื่อตรวจไม่เห็นก้อน · บวก = หลักฐาน PPV → สนับสนุน indirect inguinal hernia (95–99% ของ hernia เด็ก)',
+ 'อาการหลัก: ก้อนขาหนีบ ± ถุงอัณฑะ เป็น ๆ หาย ๆ ไม่เจ็บ ชัดตอนร้องหรือเบ่ง',
+ 'Dx จาก Hx + PE ไม่ต้อง lab/imaging routine · รูปถ่ายก้อนจากผู้ปกครองช่วยยืนยัน',
+ 'แยก hydrocele: cystic · transillumination + · get above mass ได้',
+ 'สไลด์หน้า 9 ลายมือ 78: "คลำว่ามี processus vaginalis, spermatic cord" · "~คล้ายไหม" · ลายมือ 79: "คล้าย silk"'],
+opinion='เห็นด้วยกับคำตอบ B ความมั่นใจสูง — Holcomb 7e อธิบาย silk glove sign ว่าเป็นการเสียดสีของผนังถุง PPV ขณะคลึง cord ตรงกับลายมือทั้งสองไฟล์ในสไลด์หน้า 9 · จุดต่างเล็กน้อย: ลายมือเขียนว่า PPV "rubbing กับ spermatic cord" ส่วนตำราอธิบายว่าเป็นผนังถุงสองชั้นถูกันเอง ทั้งสองแบบหมายถึง PPV เหมือนกัน · sign นี้ขึ้นกับผู้ตรวจ แนวปฏิบัติปัจจุบัน (AAP Clinical Report 2023) ยังวินิจฉัยจากประวัติและตรวจร่างกายเป็นหลัก',
+mnemonic='<b>‘Silk = Sac ว่าง’ — คลึงแล้วลื่น = ถุง PPV สองชั้นถูกัน</b>',
+guide=G_IH,
+variants=['เด็กชาย 4 ปี แม่เล่าก้อนขาหนีบซ้ายโผล่ตอนเบ่งอุจจาระ ตรวจไม่เห็นก้อนแม้ให้เป่าลูกโป่ง แต่ cord ซ้ายหนากว่าขวา → occult indirect inguinal hernia นัด herniotomy แบบ elective',
+ 'ทารกชาย 2 เดือน ถุงอัณฑะขวาบวมตึงใส ส่องไฟผ่าน คลำขอบบนของก้อนได้ใต้ external ring → hydrocele เฝ้าดูได้',
+ 'เด็กชาย 3 ปี ก้อนแข็งกลิ้งได้ใต้ inguinal ligament แดงเจ็บ มีแผลติดเชื้อที่เท้าข้างเดียวกัน → inguinal lymphadenitis',
+ 'เด็กชาย 5 ปี ถุงอัณฑะว่างตอนตรวจ ดึงอัณฑะลงถุงได้และอยู่ได้หลังปล่อย → retractile testis ติดตามทุกปี'])
+
+# ---------------- 12 ----------------
+mk(Q, 12, [9],
+stem='A 2-year-old boy is referred because his mother has repeatedly seen a right groin swelling that appears when he cries or strains and disappears while he sleeps. In clinic, no swelling is visible even during vigorous crying, and both testes are in the scrotum. Rolling the right spermatic cord over the pubic tubercle reveals a thickened cord with a smooth, silky sensation that is absent on the left. What is the most likely underlying abnormality?',
+opts=['Weakness of the transversalis fascia in the inguinal floor',
+      'A patent processus vaginalis',
+      'Retraction of a normal testis by the cremaster',
+      'An encysted hydrocele of the spermatic cord',
+      'A lipoma of the spermatic cord'],
+interp='เด็กชาย 2 ปี ก้อนขาหนีบขวาโผล่ตอนร้อง/เบ่ง หายตอนหลับ วันตรวจไม่เห็นก้อน อัณฑะอยู่ในถุงทั้งสองข้าง แต่ cord ขวาหนาและลื่นแบบผ้าไหม → ถามความผิดปกติพื้นฐาน ต้องแปล silk glove sign ว่าเป็น PPV ซึ่งเป็นกลไกของ indirect hernia',
+why='ประวัติก้อนเป็น ๆ หาย ๆ ตามความดันในท้อง + ตรวจไม่เห็นก้อน + <b>silk glove sign บวกข้างเดียว</b> = หลักฐานว่ามี<b>ถุง peritoneum ว่างค้างอยู่ใน cord</b> คือ <b>patent processus vaginalis (PPV)</b> · Processus vaginalis เป็นถุง peritoneum ที่ยื่นตาม testis ลงผ่าน deep ring ช่วงเดือนที่ 7 ปกติส่วนบนจะปิดหลังคลอดเหลือเพียง tunica vaginalis หุ้มอัณฑะ ถ้าไม่ปิด → <b>รูกว้างให้ลำไส้ลงมา = indirect inguinal hernia</b> (lateral ต่อ inferior epigastric vessels) · <b>รูแคบผ่านได้แค่น้ำ = communicating hydrocele</b> จึงเป็น spectrum เดียวกัน · ในเด็ก hernia เกือบทั้งหมดเป็น congenital จาก PPV ไม่ใช่ผนังท้องอ่อนแบบผู้ใหญ่ การรักษาจึงแค่ผูกถุงที่ deep ring ไม่ต้องซ่อม floor · การแปลผลนี้พอให้นัด herniotomy แบบ elective ได้โดยไม่ต้อง US · สไลด์หน้า 9 ลายมือ 78 <b>"คลำว่ามี processus vaginalis, spermatic cord"</b>',
+wrong={
+'A':'Transversalis fascia อ่อนบริเวณ Hesselbach triangle คือกลไกของ <b>direct</b> inguinal hernia ซึ่งเป็น acquired defect พบในผู้ใหญ่ ก้อนโผล่ medial ต่อ inferior epigastric vessels และไม่ลงถุงอัณฑะ แทบไม่พบในเด็ก · จะถูกถ้าชายอายุ 68 ปีไอเรื้อรังจาก COPD มีก้อนกลมโผล่ตรงหัวหน่าวด้าน medial ต่อ inferior epigastric vessels เวลายืน ไม่ลงถุงอัณฑะ',
+'C':'Cremaster หดดึงอัณฑะปกติขึ้นไปขาหนีบคือ retractile testis ทำให้ถุงอัณฑะดูว่างเป็นครั้งคราว ไม่ทำให้มีก้อนโผล่ตอนร้องขณะที่อัณฑะยังอยู่ในถุง และไม่ทำให้ cord หนาลื่น · จะถูกถ้าเด็กชาย 5 ปีที่แม่เห็นถุงอัณฑะขวาว่างตอนอาบน้ำเย็น ตรวจพบอัณฑะที่ขาหนีบ ดึงลงถุงได้และอยู่ได้หลังปล่อย',
+'D':'Encysted hydrocele of the cord คือ processus ส่วนกลางค้างเป็นถุงน้ำปิดหัวท้าย คลำได้ก้อนรี cystic ขนาดคงที่บน cord ส่องไฟผ่าน get above ได้ ไม่หายตอนหลับและไม่ให้ความรู้สึกเยื่อถูกัน · จะถูกถ้าเด็กชาย 3 ปีมีก้อนรีนุ่มขนาดคงที่เหนืออัณฑะ แยกจากอัณฑะได้ ส่องไฟผ่าน และขยับลงตามเมื่อดึงอัณฑะ',
+'E':'Lipoma of the cord คือไขมัน preperitoneal ที่เลื่อนเข้า inguinal canal ตาม cord พบในผู้ใหญ่ คลำเป็นก้อนนุ่มไม่ยุบตามการร้องหรือนอน และไม่มีถุง peritoneum ให้เสียดสี · จะถูกถ้าชายอายุ 50 ปีมีก้อนนุ่มขาหนีบขนาดคงที่ไม่ยุบเมื่อนอน ผ่าตัดพบก้อนไขมันใน cord โดยไม่มีถุง hernia'},
+trap='เห็นเด็กโตแล้วนึกว่าผนังท้องอ่อนแบบผู้ใหญ่ (direct) หรือเห็นก้อนหายแล้วนึกว่าอัณฑะเลื่อน — ตัวตัดสินคือ <b>cord ลื่นแบบผ้าไหม + อัณฑะอยู่ในถุง</b> = ถุง PPV ว่าง → indirect hernia แบบ congenital',
+summary=['ก้อนขาหนีบเป็น ๆ หาย ๆ ตามการร้อง/เบ่ง + silk glove sign บวก = PPV → indirect inguinal hernia',
+ 'PPV: ถุง peritoneum ตาม testis ลงเดือนที่ 7 · ปกติส่วนบนปิดหลังคลอด เหลือ tunica vaginalis',
+ 'รูกว้าง = hernia (ลำไส้ลงได้) · รูแคบ = communicating hydrocele (ผ่านได้แค่น้ำ) — spectrum เดียวกัน',
+ 'Direct hernia = transversalis fascia อ่อนใน Hesselbach triangle · medial ต่อ IEV · acquired · ไม่ลงถุงอัณฑะ · แทบไม่พบในเด็ก',
+ 'Hernia เด็กรักษาด้วย herniotomy (ผูกถุงที่ deep ring) ไม่ต้องซ่อม floor/ mesh',
+ 'สไลด์หน้า 9 ลายมือ 79: "คลำได้ patent.... rubbing กับ spermatic cord" · "(เด็ก skin บาง)"'],
+opinion='เห็นด้วยกับคำตอบ B ความมั่นใจสูง — ประวัติก้อนตามความดันในท้อง + cord หนาลื่นข้างเดียวขณะอัณฑะอยู่ในถุง ตรงกับ PPV ตามสไลด์หน้า 9 และ Holcomb 7e · ลายมือ 79 เขียน "(เด็ก skin บาง)" ซึ่งอธิบายว่าทำไมคลำได้ชัดในเด็ก · ข้อสังเกต: AAP Clinical Report 2023 ระบุว่าการพบ PPV โดยบังเอิญ (เช่นข้างตรงข้ามระหว่างส่องกล้อง) ยังไม่มีหลักฐานพอให้ผ่าทุกราย แต่ในโจทย์มีอาการก้อนชัด จึงเป็น hernia ที่ต้องผ่า',
+mnemonic='<b>‘เด็ก = ถุงค้าง (PPV) · ผู้ใหญ่ = ผนังพัง (transversalis)’</b>',
+guide=G_IH,
+variants=['ทารกชาย 6 เดือน ถุงอัณฑะขวาเล็กตอนเช้าใหญ่ตอนเย็น ส่องไฟผ่าน ไม่เคยเห็นไส้ → communicating hydrocele จาก PPV รูแคบ',
+ 'เด็กหญิง 1 ปี ก้อนนุ่มที่ labia majora ขวาโผล่ตอนร้อง → indirect inguinal hernia จาก canal of Nuck ที่ไม่ปิด',
+ 'เด็กหญิงหน้าตาภายนอกเป็นหญิงอายุ 2 ปี hernia สองข้าง ผ่าตัดพบ gonad ลักษณะ testis ในถุง → สงสัย complete androgen insensitivity ส่ง karyotype',
+ 'ชาย 30 ปี ก้อนขาหนีบลงถุงอัณฑะตั้งแต่เด็ก โผล่ lateral ต่อ IEV → indirect hernia จาก PPV ที่ค้างมาถึงวัยผู้ใหญ่'])
+
+# ---------------- 13 ----------------
+mk(Q, 13, [9, 16],
+stem='An 8-month-old boy has had an intermittent right inguinoscrotal swelling for 2 weeks that enlarges with crying and at times disappears completely. Today a soft, nontender swelling fills the right hemiscrotum; the testis is palpable at its lower pole, and the examiner cannot palpate an upper border of the swelling because it continues into the inguinal canal. He is feeding well and afebrile. What is the most likely diagnosis?',
+opts=['Non-communicating scrotal hydrocele',
+      'Encysted hydrocele of the spermatic cord',
+      'Indirect inguinal hernia',
+      'Acute inguinal lymphadenitis',
+      'Torsion of the appendix testis'],
+interp='ทารกชาย 8 เดือน ก้อนขาหนีบ–ถุงอัณฑะขวาโตตอนร้อง บางครั้งหายหมด วันนี้ก้อนนุ่มไม่เจ็บ คลำอัณฑะได้ที่ขั้วล่าง และ <b>คลำขอบบนไม่ได้เพราะก้อนต่อเข้า inguinal canal</b> → ถามวินิจฉัย ต้องใช้หลัก get above mass แยก hernia กับ hydrocele',
+why='หลักตรวจก้อนถุงอัณฑะข้อแรกคือ<b>คลำขอบบนของก้อน (get above the mass) ได้หรือไม่</b> — ถ้าก้อนต่อเนื่องขึ้นไปใน inguinal canal จนนิ้วจับเหนือก้อนไม่ได้ แปลว่าก้อนมาจากช่องท้องผ่าน deep ring = <b>inguinal hernia</b> (เด็กเกือบทั้งหมดเป็น indirect ผ่าน PPV) · ส่วน <b>hydrocele</b> น้ำอยู่ใน tunica vaginalis รอบอัณฑะ จึง<b>คลำขอบบนได้</b>ใต้ external ring เนื้อ cystic และส่องไฟผ่าน · ประวัติช่วยเสริม: ก้อนโตตอนร้องและ<b>หายหมด</b>ได้ = มีของจากช่องท้องเข้าออก ขณะที่ non-communicating hydrocele ขนาดคงที่ และ communicating hydrocele เปลี่ยนขนาดช้า ๆ ตามท่าทางในวัน · <b>transillumination ใช้แยกไม่ได้เด็ดขาดในทารก</b> เพราะลำไส้บางมีลมก็ส่องผ่านได้ · ยืนยันด้วย Hx + PE แล้วนัด herniotomy เร็ว · สไลด์หน้า 9 ลายมือ 79 <b>"• get above mass ไม่ได้"</b> เทียบหน้า 16 ลายมือ 78 <b>"- can get above mass"</b>',
+wrong={
+'A':'Non-communicating hydrocele คือน้ำค้างใน tunica vaginalis ที่ส่วนบนของ processus ปิดแล้ว ก้อนจึงขนาดคงที่ ไม่ยุบหาย เนื้อ cystic ตึง ส่องไฟผ่าน และคลำขอบบนได้ใต้ external ring · จะถูกถ้าทารกชาย 3 เดือนมีถุงอัณฑะขวาบวมใสตึงขนาดเท่าเดิมทั้งวัน ส่องไฟผ่าน และคลำขอบบนของก้อนได้ชัด',
+'B':'Encysted hydrocele of the cord คือ processus ส่วนกลางค้างเป็นถุงน้ำแยกเดี่ยวบน cord ปลายบนและล่างปิด จึงคลำขอบบนได้ แยกจากอัณฑะ ขนาดคงที่ และเลื่อนลงตามเมื่อดึงอัณฑะ ไม่ยุบหายตอนหยุดร้อง · จะถูกถ้าเด็กชาย 2 ปีมีก้อนรี cystic ขนาดคงที่อยู่เหนืออัณฑะในขาหนีบ ส่องไฟผ่าน คลำขอบบนได้ และขยับลงเมื่อดึงอัณฑะ',
+'D':'Inguinal lymphadenitis เป็นต่อมน้ำเหลืองอักเสบใต้ผิวหนังบริเวณใต้ inguinal ligament มักมีไข้ ก้อนแดง ร้อน กดเจ็บ ไม่ลงถุงอัณฑะ และไม่ยุบตามการร้อง · จะถูกถ้าทารกชาย 10 เดือนมีไข้ 2 วัน ก้อนแข็งแดงกดเจ็บใต้ขาหนีบขวา ถุงอัณฑะปกติ และมีผื่นผ้าอ้อมติดเชื้อข้างเดียวกัน',
+'E':'Torsion of the appendix testis เกิดในเด็กวัยก่อนรุ่น (~7–12 ปี) ปวดถุงอัณฑะเฉียบพลัน กดเจ็บจุดเดียวที่ขั้วบนของอัณฑะ อาจเห็น blue dot sign ไม่ใช่ก้อนนุ่มไม่เจ็บที่ยุบหายได้ · จะถูกถ้าเด็กชาย 10 ปีปวดถุงอัณฑะซ้ายเฉียบพลัน กดเจ็บเฉพาะขั้วบน เห็นจุดสีน้ำเงินใต้ผิว และ cremasteric reflex ยังปกติ'},
+trap='เห็นก้อนอยู่ในถุงอัณฑะ นุ่ม ไม่เจ็บ แล้วตอบ hydrocele เพราะพบบ่อยในทารก — ให้ตรวจขอบบนก่อนเสมอ: <b>คลำเหนือก้อนไม่ได้ + ก้อนหายหมดได้ = hernia</b> · อย่าพึ่ง transillumination อย่างเดียวในทารก',
+summary=['Get above the mass ไม่ได้ (ก้อนต่อเข้า inguinal canal) = inguinal hernia · get above ได้ = hydrocele/ ก้อนในถุงอัณฑะ',
+ 'Hernia เด็ก: ก้อนเป็น ๆ หาย ๆ ตามการร้อง หายหมดได้ · ส่วนใหญ่เป็น indirect ผ่าน PPV',
+ 'Hydrocele: cystic · transillumination + · คลำขอบบนได้ · non-communicating ขนาดคงที่ · communicating เล็กเช้าใหญ่เย็น',
+ 'Encysted hydrocele of the cord: ถุงน้ำแยกบน cord · คลำขอบบนได้ · เลื่อนตามเมื่อดึงอัณฑะ',
+ 'Transillumination ไม่ใช่ตัวตัดสินในทารก — ลำไส้บางมีลมส่องผ่านได้',
+ 'สไลด์หน้า 16 ลายมือ 78: "- transillumination +ve · - can get above mass · - cystic consistency" · ลายมือ 79 หน้า 9: "• get above mass ไม่ได้"'],
+opinion='เห็นด้วยกับคำตอบ C ความมั่นใจสูง — คลำขอบบนไม่ได้ + ก้อนหายหมดได้ตามการร้อง ตรงกับ hernia ตามลายมือ 79 สไลด์หน้า 9 และตรงข้ามกับเกณฑ์ hydrocele ในหน้า 16 · Holcomb 7e ใช้หลักเดียวกัน และ AAP Clinical Report 2023 วินิจฉัยจาก Hx + PE เป็นหลัก · ข้อจำกัด: hydrocele ขนาดใหญ่ที่ยื่นเข้า canal (abdominoscrotal) อาจคลำขอบบนไม่ได้เช่นกัน แต่จะขนาดคงที่และไม่หายหมด ต่างจากโจทย์',
+mnemonic='<b>‘จับหัวได้ = น้ำ · จับหัวไม่ได้ = ไส้’</b>',
+guide=G_IH,
+variants=['ทารกชาย 5 เดือน ก้อนถุงอัณฑะคลำขอบบนไม่ได้ แต่ขนาดคงที่ตลอดวัน ตึง ส่องไฟผ่าน และกดแล้วนูนขึ้นในท้องน้อย → abdominoscrotal hydrocele ผ่าตัด',
+ 'ทารกหญิง 3 เดือน ก้อนแข็งเล็กกลิ้งได้ไม่เจ็บที่ labia ขวา ดันกลับไม่ได้ → ovary ใน hernia sac ทำ US ดูเลือดเลี้ยง และผ่าตัดภายในไม่กี่วัน',
+ 'ทารกชาย 7 เดือน ก้อนขาหนีบยุบไม่ได้ ร้องกวน 3 ชม. ผิวสีปกติ ไม่อาเจียนเขียว → incarcerated hernia ให้ sedation แล้วลด manual reduction'])
+
+# ---------------- 14 ----------------
+mk(Q, 14, [9],
+stem='A 3-month-old boy born at term is brought for a right inguinal bulge that appears when he cries. The bulge reduces easily with gentle pressure, he feeds and grows well, and examination shows no tenderness or skin changes. His parents ask when the hernia should be repaired. What is the most appropriate timing?',
+opts=['Emergently, within the next few hours',
+      'After discharge from neonatal intensive care',
+      'Only once it causes pain or other symptoms',
+      'After observing to age two for spontaneous closure',
+      'Electively within the next two to four weeks'],
+interp='ทารกครบกำหนดอายุ 3 เดือน มี <b>reducible</b> inguinal hernia ดันกลับง่าย ไม่มีอาการ ไม่มี sign incarceration → ถามจังหวะผ่าตัด ต้องรู้ว่า hernia ไม่หายเองและเสี่ยง incarceration สูงสุดในขวบปีแรก จึงผ่าแบบ elective แต่ไม่รอ',
+why='Inguinal hernia ในเด็กเกิดจาก PPV ที่ไส้ลงได้แล้ว <b>ไม่ปิดเอง</b> (ต่างจาก umbilical hernia และ hydrocele) การรักษาเดียวคือผ่าตัด · คำถามคือ "เร็วแค่ไหน" — <b>reducible ไม่ใช่ emergency</b> ไม่ต้องผ่าคืนนี้ แต่<b>ความเสี่ยง incarceration สูงสุดในขวบปีแรก</b> (โดยเฉพาะทารกเล็ก/ คลอดก่อนกำหนด) และ incarceration อาจทำให้ลำไส้ขาดเลือด อัณฑะขาดเลือดจาก cord ถูกกด หรือ ovary บิดในเด็กหญิง · ข้อมูล cohort (CMAJ 2008) พบว่ารอผ่าเกิน ~14 วันในเด็กเล็กเพิ่มความเสี่ยง incarceration ราว 2 เท่า จึงนัด<b>ผ่าแบบ elective ในไม่กี่สัปดาห์</b> (~2–4 สัปดาห์) · ข้อยกเว้นคือ<b>ทารกคลอดก่อนกำหนดที่ยังอยู่ NICU</b> ซึ่ง AAP 2023 และ HIP trial (JAMA 2024) สนับสนุนให้เลื่อนไปผ่าหลังจำหน่าย เพราะลดภาวะแทรกซ้อนทางหายใจ · ระหว่างรอสอนผู้ปกครองให้รู้อาการ incarceration (ก้อนแข็งดันไม่กลับ ร้องกวน อาเจียน) แล้วมาทันที · สไลด์หน้า 9 ลายมือ 79 <b>"reducible ไม่ emer แต่ก็ within 2-4 wk"</b>',
+wrong={
+'A':'ผ่าภายในไม่กี่ชั่วโมงใช้เมื่อมี incarceration ที่ลดไม่ได้ หรือมี sign strangulation (ผิวแดงคล้ำ ไข้ อาเจียนเขียว ท้องอืด) — hernia ที่ดันกลับง่ายและเด็กสบายดีไม่ต้องผ่าฉุกเฉินกลางคืน · จะถูกถ้าทารกชาย 5 เดือนมีก้อนขาหนีบแข็งดันไม่กลับ ผิวเหนือก้อนแดงคล้ำ อาเจียนเขียว และท้องอืด',
+'B':'เลื่อนไปผ่าหลังจำหน่ายจาก NICU เป็นแนวทางของทารกคลอดก่อนกำหนดที่ยังนอนโรงพยาบาล เพื่อลดปัญหา apnea และการใส่ท่อช่วยหายใจซ้ำ (AAP 2023, HIP trial 2024) ไม่เกี่ยวกับทารกครบกำหนดที่อยู่บ้าน · จะถูกถ้าทารกคลอดอายุครรภ์ 27 สัปดาห์ยังอยู่ NICU มี reducible inguinal hernia ไม่มี incarceration',
+'C':'Watchful waiting จนมีอาการเป็นทางเลือกของผู้ใหญ่ที่ hernia ไม่มีอาการหรืออาการน้อย (HerniaSurge 2018) เพราะ incarceration ในผู้ใหญ่ต่ำ — ในทารก hernia ไม่ปิดเองและ incarceration สูงจึงไม่ใช้ · จะถูกถ้าชายอายุ 74 ปีมี inguinal hernia ขนาดเล็กดันกลับได้ ไม่มีอาการ ขอไม่ผ่าตัด',
+'D':'รอดูถึงอายุ 2 ปีให้ปิดเองเป็นธรรมชาติของ hydrocele ในทารกที่ส่วนใหญ่หายภายใน 1–2 ปี ไม่ใช่ inguinal hernia ที่ไส้ลงได้แล้ว PPV ไม่ปิดเอง · จะถูกถ้าทารกชาย 4 เดือนมีถุงอัณฑะบวมใสขนาดคงที่ ส่องไฟผ่าน คลำขอบบนได้ ไม่มีอาการ'},
+trap='สับสน "ไม่ emergency" กับ "รอได้นาน" หรือเอาธรรมชาติของ hydrocele/ umbilical hernia มาใช้ — inguinal hernia เด็ก <b>ไม่หายเอง</b> ยิ่งรอยิ่งเสี่ยง incarceration จึงผ่า elective เร็ว (ยกเว้น preterm ใน NICU)',
+summary=['Reducible inguinal hernia เด็ก: ไม่ emergency แต่ผ่า elective เร็ว ~2–4 สัปดาห์',
+ 'Hernia ไม่ปิดเอง · incarceration สูงสุดในขวบปีแรก โดยเฉพาะทารกเล็กและ preterm',
+ 'รอผ่าเกิน ~14 วันในเด็กเล็ก → incarceration ราว 2 เท่า (CMAJ 2008)',
+ 'Preterm ใน NICU: เลื่อนไปผ่าหลังจำหน่าย (AAP 2023 · HIP trial JAMA 2024)',
+ 'Incarceration ที่ลดไม่ได้/ strangulation → ผ่าฉุกเฉิน · ลดได้ → ผ่าใน 24–48 ชม.',
+ 'สไลด์หน้า 9 ลายมือ 79: "reducible ไม่ emer แต่ก็ within 2-4 wk" → "กลัว complication"'],
+opinion='เห็นด้วยกับคำตอบ E ความมั่นใจสูง — ตรงกับลายมือ 79 สไลด์หน้า 9 และ Holcomb 7e ที่ให้ผ่าทารกครบกำหนดแบบ elective ไม่นานหลังวินิจฉัย · ตัวเลข 2–4 สัปดาห์เป็นแนวปฏิบัติ ไม่ใช่เกณฑ์ตายตัว บางสถาบันนัดเร็วกว่านั้น · สไลด์ไม่ได้พูดถึงทารก preterm ใน NICU ซึ่งปัจจุบัน AAP Clinical Report 2023 และ HIP trial (JAMA 2024) สนับสนุนให้เลื่อนผ่าไปหลังจำหน่าย',
+mnemonic='<b>‘ไม่ฉุกเฉิน แต่ไม่รอ — 2–4 สัปดาห์’</b>',
+guide=G_IH + '; Zamakhshary M, et al. Risk of incarceration of inguinal hernia among infants and young children awaiting elective surgery. CMAJ 2008;179(10):1001–5; HIP Trial Writing Group. Effect of Early vs Late Inguinal Hernia Repair on Serious Adverse Event Rates in Preterm Infants. JAMA 2024;331(12):1035–44',
+variants=['ทารกคลอด 26 สัปดาห์ มี BPD ยังอยู่ NICU พบ reducible hernia สองข้าง → นัดผ่าหลังจำหน่ายพร้อมสอนอาการ incarceration',
+ 'เด็กชาย 6 ปี hernia ขวาดันกลับได้ ไม่มีอาการ → ยังต้องผ่า elective เพราะ PPV ไม่ปิดเอง ไม่มี watchful waiting แบบผู้ใหญ่',
+ 'ทารกหญิง 2 เดือน ก้อนแข็งเล็กใน labia ดันกลับไม่ได้ ไม่เจ็บ → ovary ใน sac ผ่าภายในไม่กี่วันเพราะเสี่ยง ovarian torsion',
+ 'ทารกชาย 4 เดือน ระหว่างรอผ่าตัดมีก้อนแข็งดันไม่กลับ ร้องกวน 3 ชม. → incarceration มา รพ. ทันทีเพื่อ manual reduction'])
+
+# ---------------- 15 ----------------
+mk(Q, 15, [9, 41],
+stem='A 7-month-old boy has a reducible right inguinal hernia that appears when he cries. He also has a soft 1-cm umbilical hernia. His mother notes that his older sister’s navel bulge closed by itself, and his grandmother advises waiting for both to resolve. Examination shows no tenderness, and he is thriving. What is the most appropriate advice?',
+opts=['Observe both hernias until four to five years of age',
+      'Repair both hernias together under one anesthetic now',
+      'Arrange early groin repair and observe the navel',
+      'Request groin ultrasound before deciding on surgery',
+      'Reassess at age two, as most such swellings resolve'],
+interp='ทารก 7 เดือนมีสอง hernia: <b>inguinal (reducible)</b> + <b>umbilical 1 cm</b> ข้อมูลล่อคือประสบการณ์ของพี่สาวและคำแนะนำให้รอทั้งคู่ → ถามคำแนะนำ ต้องแยก natural history: สะดือปิดเองได้ ขาหนีบไม่ปิดเอง',
+why='สอง hernia นี้<b>ธรรมชาติต่างกันคนละขั้ว</b>: <b>umbilical hernia</b> เกิดจาก umbilical ring ยังปิดไม่สนิท ส่วนใหญ่<b>ปิดเองภายใน 3–5 ปี</b> incarceration พบน้อยมาก จึงเฝ้าดูได้ ผ่าเมื่อยังอยู่หลังอายุ 4–5 ปี มีอาการ หรือ fascial defect &gt;1.5 cm — ส่วน <b>inguinal hernia</b> เกิดจาก PPV ที่ไส้ลงได้แล้ว <b>ไม่ปิดเอง</b> และ incarceration สูงที่สุดในขวบปีแรก จึงต้อง<b>นัดผ่า elective เร็ว</b> (~2–4 สัปดาห์) · ประสบการณ์ของพี่สาวถูกต้องสำหรับสะดือ แต่เอามาใช้กับขาหนีบไม่ได้ · defect สะดือ 1 cm ในทารก 7 เดือนยังไม่เข้าเกณฑ์ผ่า จึงไม่ต้องผ่าพร้อมกัน (การผ่าพร้อมกันเหมาะเมื่อสะดือเข้าเกณฑ์แล้ว) · วินิจฉัย inguinal hernia จาก Hx + PE พอ ไม่ต้อง US · สไลด์หน้า 9 ลายมือ 79 <b>"กลัว complication"</b> ขณะที่หน้า 41 ลายมือ 79 จัด hydrocele/ umbilical hernia เป็น <b>"} advice (ไม่รีบ)"</b>',
+wrong={
+'A':'การรอถึงอายุ 4–5 ปีเป็นเกณฑ์ของ umbilical hernia เท่านั้น เพราะ umbilical ring ปิดเองได้ — inguinal hernia ที่ไส้ลงได้แล้วไม่ปิดเอง และรอนานยิ่งเสี่ยง incarceration · ไม่มีสถานการณ์ใดที่เด็กมี inguinal hernia ที่ไส้ลงได้แล้วควรเฝ้าดูถึงอายุ 4–5 ปี เพราะ PPV ที่กว้างพอให้ไส้ผ่านไม่ obliterate เองและความเสี่ยง incarceration สะสมตลอดเวลาที่รอ',
+'B':'ผ่าทั้งสองตำแหน่งในการดมยาครั้งเดียวสมเหตุผลเมื่อ<b>ทั้งคู่</b>เข้าเกณฑ์ผ่าตัด — สะดือ 1 cm ในทารก 7 เดือนยังมีโอกาสปิดเองสูง ผ่าตอนนี้จึงเกินจำเป็น · จะถูกถ้าเด็กชาย 5 ปีมี reducible inguinal hernia ร่วมกับ umbilical hernia ที่ยังไม่ปิดและ fascial defect 2 cm',
+'D':'US ขาหนีบไม่จำเป็นเมื่อประวัติและตรวจร่างกายเห็นก้อนดันกลับได้ชัด เพราะผลไม่เปลี่ยนการตัดสินใจผ่า · จะถูกถ้าเด็กชาย 3 ปีมีประวัติก้อนขาหนีบไม่ชัด ผู้ปกครองไม่มีรูปถ่าย ตรวจหลายครั้งไม่พบก้อน และ silk glove sign ไม่ชัด จึงใช้ US หา PPV ก่อนตัดสินใจผ่า',
+'E':'รอดูถึงอายุ 2 ปีเพราะส่วนใหญ่หายเองเป็นธรรมชาติของ congenital hydrocele ที่ส่วนใหญ่หายภายใน 1–2 ปี ไม่ใช่ inguinal hernia · จะถูกถ้าทารกชาย 7 เดือนมีถุงอัณฑะขวาบวมใสขนาดคงที่ ส่องไฟผ่าน คลำขอบบนได้ ไม่มีอาการ'},
+trap='ข้อมูลล่อ 3 ชั้น: สะดือพี่หายเอง · ยายให้รอ · มีสะดือจุ่นร่วม → ชวนให้รอทั้งคู่หรือผ่าทั้งคู่ — ให้แยกทีละตำแหน่ง: <b>ขาหนีบ = ไม่หายเอง ผ่าเร็ว · สะดือ = หายเองได้ รอ 4–5 ปี</b>',
+summary=['คนละโรค คนละธรรมชาติ: inguinal hernia ไม่ปิดเอง → elective repair เร็ว · umbilical hernia ปิดเองส่วนใหญ่ใน 3–5 ปี → เฝ้าดู',
+ 'เกณฑ์ผ่า umbilical hernia: ยังอยู่หลังอายุ 4–5 ปี · มีอาการ/ incarceration · fascial defect &gt;1.5 cm',
+ 'Inguinal hernia เด็ก: incarceration สูงสุดขวบปีแรก · reducible → ผ่าใน ~2–4 สัปดาห์',
+ 'ผ่าพร้อมกันได้เมื่อทั้งสองเข้าเกณฑ์ผ่าตัด',
+ 'Hydrocele ทารก: ส่วนใหญ่หายใน 1–2 ปี (เฝ้าดู q3–6 เดือน)',
+ 'สไลด์หน้า 41: "Some common conditions can be managed expectedly – Hydrocele – Umbilical hernia" · ลายมือ 79 "} advice (ไม่รีบ)"'],
+opinion='เห็นด้วยกับคำตอบ C ความมั่นใจสูง — สไลด์หน้า 41 แยกชัดว่า hydrocele และ umbilical hernia "managed expectedly" ส่วน incarcerated hernia อยู่ในกลุ่ม urgent และลายมือ 79 หน้า 9 ให้ reducible hernia ผ่าใน 2–4 สัปดาห์ · Holcomb 7e และ AAP Clinical Report 2023 สอดคล้องกัน · สไลด์ใช้คำว่า "expectedly" ซึ่งน่าจะหมายถึง expectantly (เฝ้าดู) ความหมายไม่เปลี่ยน',
+mnemonic='<b>‘สะดือรอได้ ขาหนีบรอไม่ได้’</b>',
+guide=G_IH + '; Holcomb and Ashcraft’s Pediatric Surgery 7th ed. (2020) — Umbilical and other abdominal wall hernias',
+variants=['เด็ก 6 ปี umbilical hernia defect 1 cm ยังไม่ปิด ไม่มีอาการ → เข้าเกณฑ์ผ่า (เกินอายุ 4–5 ปี)',
+ 'ทารก 4 เดือน umbilical hernia ดันกลับได้ แม่อยากเอาเหรียญกดสะดือ → ไม่แนะนำ strapping เพราะไม่ช่วยปิดและทำผิวหนังอักเสบ',
+ 'ทารกชาย 7 เดือน hernia ขาหนีบซ้ายร่วม hydrocele ขวาขนาดคงที่ → ผ่าเฉพาะขาหนีบซ้าย ส่วน hydrocele ขวาเฝ้าดู',
+ 'เด็กหญิง 2 ปี ก้อนแข็งเหนือสะดือแนวกลางท้อง เจ็บเป็นครั้งคราว → epigastric hernia ไม่ปิดเอง นัดผ่า'])
+
+# ---------------- 16 ----------------
+mk(Q, 16, [9, 41],
+stem='A 9-month-old boy is brought 4 hours after his known right inguinal hernia became firm and would not go back in. He is irritable but consolable, has not vomited, and is afebrile with normal vital signs. The groin swelling is tense and mildly tender, the overlying skin is normal in color, and the abdomen is soft and not distended. What is the most appropriate next step?',
+opts=['Emergency groin exploration without any attempt at reduction',
+      'Sedation and manual reduction, then repair within one to two days',
+      'Groin ultrasound to confirm the sac contents before intervening',
+      'Discharge with elective repair scheduled in two to four weeks',
+      'Intravenous fluids and nasogastric decompression with serial examinations'],
+interp='ทารก 9 เดือน hernia ขาหนีบดันไม่กลับมา 4 ชม. = <b>incarcerated</b> แต่ไม่อาเจียน ไม่มีไข้ ผิวสีปกติ ท้องไม่อืด = <b>ยังไม่มี sign strangulation</b> → ถาม initial management ต้องรู้ลำดับ: sedation + manual reduction ก่อน แล้วผ่าเมื่อบวมยุบ',
+why='Incarcerated hernia ในเด็กแยกด้วยคำถามเดียวคือ<b>มี sign strangulation หรือไม่</b> (ผิวแดงคล้ำ/ บวมแดง ไข้ อาเจียนเขียว ท้องอืด peritonitis เลือดออกทางทวาร shock) · ถ้า<b>ไม่มี</b> → ให้ analgesia/ <b>sedation</b> จัดท่าศีรษะต่ำเล็กน้อย แล้วทำ <b>manual reduction (taxis)</b> แบบสองมือ: มือหนึ่งประคองคอถุงที่ external ring ให้ตรง อีกมือบีบไล่ของในถุงขึ้นช้า ๆ ต่อเนื่อง ไม่ใช้แรงกระแทก ส่วนใหญ่สำเร็จ · หลังลดได้ให้นอนสังเกตอาการ (ระวัง peritonitis จากลำไส้ที่ขาดเลือดแต่ถูกดันกลับ) แล้ว<b>ผ่า herniotomy ใน 24–48 ชม.</b> เมื่อถุงและ cord ยุบบวม เนื้อเยื่อไม่เปื่อย ผ่าง่ายและปลอดภัยขึ้น — ไม่ปล่อยกลับไปรอหลายสัปดาห์เพราะ incarcerate ซ้ำได้ · ลดไม่สำเร็จหรือมี sign strangulation → <b>ผ่าฉุกเฉิน</b> · ภาวะแทรกซ้อนที่ต้องเฝ้าคือลำไส้ขาดเลือดและอัณฑะขาดเลือดจาก cord ถูกกด · สไลด์หน้า 41 <b>"Early recognition of urgent conditions and knowing the initial management – Incarcerated hernia"</b>',
+wrong={
+'A':'ผ่าทันทีโดยไม่ลองลดเป็นแนวทางเมื่อมี <b>sign strangulation</b> หรือ peritonitis เพราะการดันลำไส้ที่ตายแล้วกลับท้องอันตราย — ในโจทย์ยังไม่มี sign เหล่านี้ การลดก่อนแล้วผ่าแบบไม่บวมปลอดภัยกว่า · จะถูกถ้าทารกชาย 6 เดือนก้อนขาหนีบดันไม่กลับ 18 ชม. ผิวเหนือก้อนแดงคล้ำ มีไข้ อาเจียนเขียว และท้องอืดกดเจ็บ',
+'C':'US ไม่จำเป็นก่อนลดเมื่อวินิจฉัย incarcerated hernia ได้จากประวัติ hernia เดิมและตรวจร่างกาย การรอ US ทำให้ลดช้า · US มีที่ใช้เมื่อสงสัย ovary ในถุงซึ่งไม่ควรดันแรงและต้องดูเลือดเลี้ยง · จะถูกถ้าทารกหญิง 3 เดือนมีก้อนแข็งเล็กกลิ้งได้ใน labia majora ดันไม่กลับ ไม่เจ็บ และไม่ร้องกวน',
+'D':'นัดผ่า elective ใน 2–4 สัปดาห์ใช้กับ hernia ที่ดันกลับง่ายและไม่เคย incarcerate — ทารกในโจทย์ยังมีของติดค้างในถุง ส่งกลับบ้านเสี่ยงลำไส้และอัณฑะขาดเลือด · จะถูกถ้าทารกชาย 3 เดือนมี hernia ขาหนีบขวาโผล่ตอนร้อง ดันกลับง่าย ไม่เจ็บ และไม่เคยติดค้าง',
+'E':'NG decompression + IV fluid + ตรวจซ้ำคือ non-operative trial ของ adhesive small bowel obstruction ที่ไม่มี sign strangulation ไม่ใช่การแก้ hernia ที่ติดค้าง ซึ่งต้องลดหรือผ่าจึงจะหาย · จะถูกถ้าเด็ก 5 ปีหลังผ่าตัดไส้ติ่งแตก 2 เดือน ปวดบิด อาเจียน ท้องอืด ไม่มีไข้ ไม่มี peritonitis และไม่มี hernia'},
+trap='คิดว่า hernia ติดค้าง = ผ่าทันทีเสมอแบบผู้ใหญ่ หรือกลัวทำ taxis — ในเด็ก ถ้า<b>ไม่มี sign strangulation ให้ sedation + taxis ก่อน</b> แล้วผ่าใน 24–48 ชม. ผ่าทันทีเฉพาะลดไม่ได้หรือมี strangulation',
+summary=['Incarcerated hernia เด็ก ไม่มี sign strangulation → analgesia/ sedation + manual reduction (taxis) → admit สังเกต → herniotomy ใน 24–48 ชม.',
+ 'Sign strangulation: ผิวแดงคล้ำ · ไข้ · อาเจียนเขียว · ท้องอืด/ peritonitis · เลือดออกทางทวาร · shock → ผ่าฉุกเฉิน ห้ามดัน',
+ 'ลดไม่สำเร็จ → ผ่าฉุกเฉิน',
+ 'รอ 24–48 ชม. ให้ถุงและ cord ยุบบวม เนื้อเยื่อไม่เปื่อย — ไม่รอหลายสัปดาห์เพราะ incarcerate ซ้ำได้',
+ 'ภาวะแทรกซ้อน: ลำไส้ขาดเลือด · อัณฑะขาดเลือดจาก cord ถูกกด · ovary บิดในเด็กหญิง',
+ 'สไลด์หน้า 41 take-home: initial management ของ incarcerated hernia เป็นเรื่องที่ต้องรู้ · สไลด์หน้า 9: Complications: Incarceration, Strangulation'],
+opinion='เห็นด้วยกับคำตอบ B ความมั่นใจสูง — Holcomb 7e และแนวปฏิบัติศัลยกรรมเด็กทั่วไปให้ sedation + taxis เมื่อไม่มี strangulation แล้วผ่าใน 24–48 ชม. · สไลด์ไม่ได้ลงรายละเอียดวิธีจัดการ บอกเพียงหน้า 41 ว่าต้องรู้ initial management และหน้า 9 ระบุ complication incarceration/ strangulation · ตัวเลข 24–48 ชม. เป็นแนวปฏิบัติที่ยอมรับกว้าง บางสถาบันผ่าในวันถัดไปหรือก่อนจำหน่าย',
+mnemonic='<b>‘ติดแต่ไม่ตาย → นอน (sedate) – ดัน (taxis) – รอบวมยุบ – ผ่า 24–48 ชม.’</b>',
+guide=G_IH + '; Sabiston Textbook of Surgery 21st ed. (2022) — Pediatric surgery',
+variants=['ทารกชาย 5 เดือน incarcerated hernia 3 ชม. ให้ sedation แล้วลดไม่สำเร็จสองครั้ง → ผ่าตัดฉุกเฉิน',
+ 'ทารกหลังลดสำเร็จ 6 ชม. เริ่มมีไข้ ท้องอืด กดเจ็บทั่วท้อง → สงสัยลำไส้ขาดเลือดที่ถูกดันกลับ ผ่าสำรวจช่องท้อง',
+ 'ผ่าตัด incarcerated hernia พบอัณฑะสีคล้ำหลังคลาย cord แล้วสีดีขึ้น → เก็บอัณฑะไว้ ไม่ตัดทิ้ง และนัดติดตามขนาด'])
+
+# ---------------- 17 ----------------
+mk(Q, 17, [9],
+stem='A 6-year-old boy has a reducible right indirect inguinal hernia confirmed on examination. His father, who recently underwent mesh repair of his own inguinal hernia, asks for the same stronger repair with mesh to prevent recurrence. The surgeon plans an open approach. Which procedure is most appropriate?',
+opts=['Lichtenstein tension-free onlay mesh repair',
+      'Shouldice multilayer repair of the posterior wall',
+      'McVay repair of the floor to Cooper ligament',
+      'Totally extraperitoneal preperitoneal mesh repair',
+      'Herniotomy with high ligation of the sac'],
+interp='เด็ก 6 ปี indirect inguinal hernia ดันกลับได้ พ่อขอ mesh แบบที่ตัวเองผ่า (ข้อมูลล่อ) ศัลยแพทย์เลือก open → ถามหัตถการที่เหมาะ ต้องรู้ว่า hernia เด็กเป็น <b>PPV</b> ผนังหลังปกติ จึงทำแค่ <b>herniotomy</b>',
+why='Hernia เด็กเป็น <b>congenital</b>: ปัญหาคือ<b>ถุง PPV ค้าง</b> ส่วน <b>posterior wall (transversalis fascia) ยังแข็งแรงปกติ</b> — ต่างจากผู้ใหญ่ที่เป็นการเสื่อมของผนัง (acquired) จึงต้องเสริม floor ด้วย mesh หรือ tissue repair · การรักษาเด็กจึงเป็น <b>herniotomy</b>: เปิด inguinal canal แยกถุงออกจาก vas และ vessels แล้ว<b>ผูกตัดถุงที่ระดับ deep ring (high ligation)</b> จบ ไม่ต้องซ่อม floor · recurrence หลัง herniotomy ต่ำ (~1%) · การใส่ mesh ในเด็กไม่เพิ่มประโยชน์แต่เพิ่มความเสี่ยง: พังผืดรัด vas (ส่งผลต่อ fertility) cord ถูกรั้ง ติดเชื้อ ปวดเรื้อรัง และผนังที่ยังโตไม่เต็มที่ · tissue repair แบบผู้ใหญ่ (Shouldice/ Bassini/ McVay) ก็ไม่จำเป็นเพราะ floor ไม่ได้เสีย · ข้อยกเว้นในวัยรุ่นที่ deep ring กว้างมากอาจเย็บ deep ring ให้แคบลงเพิ่ม (Marcy) · สไลด์หน้า 9 ลายมือ 79 <b>"(ไม่เหมือน adult-herniorrhaphy)"</b>',
+wrong={
+'A':'Lichtenstein คือการเย็บ mesh ทับ posterior wall แบบ tension-free เป็นมาตรฐาน open repair ของผู้ใหญ่ที่ผนังเสื่อม — เด็กมีผนังหลังปกติ mesh ไม่เพิ่มประโยชน์แต่เสี่ยงพังผืดรัด vas · จะถูกถ้าชายอายุ 58 ปีมี primary unilateral inguinal hernia ที่มีอาการ และเลือกผ่าตัดแบบเปิด',
+'B':'Shouldice คือ tissue repair ที่เย็บ transversalis fascia ซ้อนหลายชั้น เป็น non-mesh repair ที่ดีที่สุดของผู้ใหญ่ — ใช้แก้ floor ที่อ่อน ไม่จำเป็นในเด็กที่ floor ปกติ · จะถูกถ้าชายอายุ 40 ปีมี primary indirect inguinal hernia ข้างเดียว และปฏิเสธการใส่ mesh',
+'C':'McVay เย็บ conjoint tendon/ transversalis เข้ากับ Cooper ligament ซ่อมได้ทั้ง inguinal floor และปิด femoral canal ใช้เมื่อเลี่ยง mesh เช่นแผลปนเปื้อน — ไม่ใช่การรักษา PPV ในเด็ก · จะถูกถ้าหญิงอายุ 72 ปีมี strangulated femoral hernia ต้องตัดต่อลำไส้ในแผลเดียวกันจึงเลี่ยง mesh',
+'D':'TEP เป็นการส่องกล้องวาง mesh ใน preperitoneal space ของผู้ใหญ่ เหมาะกับ bilateral หรือ recurrent หลัง open repair — ในเด็กการส่องกล้องที่ใช้คือปิด deep ring ด้วยไหม (LPEC/ purse-string) ไม่ใช่ mesh · จะถูกถ้าชายอายุ 50 ปีมี inguinal hernia สองข้างที่มีอาการและแข็งแรงพอดมยาสลบ'},
+trap='เชื่อว่า mesh = แข็งแรงกว่าเสมอ (ความเชื่อของผู้ปกครองที่ผ่าเอง) — ให้ถามว่า "พยาธิสภาพอยู่ที่ไหน": เด็กอยู่ที่<b>ถุง</b> (PPV) ผู้ใหญ่อยู่ที่<b>ผนัง</b> → เด็กผูกถุงพอ',
+summary=['Hernia เด็ก = PPV · floor ปกติ → herniotomy (high ligation ที่ deep ring) ไม่ต้อง mesh/ tissue repair',
+ 'Mesh ในเด็ก: เสี่ยงพังผืดรัด vas (fertility) · cord ถูกรั้ง · ติดเชื้อ · ปวดเรื้อรัง · ไม่ลด recurrence',
+ 'Recurrence หลัง herniotomy ต่ำ ~1%',
+ 'ผู้ใหญ่: Lichtenstein (open mesh) · TEP/ TAPP (bilateral, recurrent, หญิง) · Shouldice (non-mesh ที่ดีที่สุด) · McVay (femoral/ ปนเปื้อน)',
+ 'วัยรุ่นที่ deep ring กว้าง → herniotomy + เย็บ deep ring แคบลง (Marcy)',
+ 'สไลด์หน้า 9 ลายมือ 79: "ผูกตัดถุง patent ออก" · "(ไม่เหมือน adult-herniorrhaphy)" · ลายมือ 78: "ไปผูกตัดถุง processus vaginalis"'],
+opinion='เห็นด้วยกับคำตอบ E ความมั่นใจสูง — สไลด์หน้า 9 ระบุ Open – Herniotomy และลายมือทั้งสองไฟล์ตรงกันว่าผูกตัดถุงอย่างเดียว ไม่เหมือน adult herniorrhaphy · Holcomb 7e และ AAP Clinical Report 2023 ใช้ open high ligation หรือ laparoscopic closure เป็นมาตรฐาน ไม่มีที่ใช้ของ mesh ในเด็กเล็ก · ส่วนผู้ใหญ่ตาม HerniaSurge 2018 ใช้ mesh เป็นหลัก — ความต่างนี้คือหัวใจของข้อ',
+mnemonic='<b>‘เด็กผูกถุง ผู้ใหญ่ซ่อมผนัง’</b>',
+guide=G_IH + '; HerniaSurge Group. International guidelines for groin hernia management. Hernia 2018;22:1–165',
+variants=['วัยรุ่นชาย 16 ปี indirect hernia ผ่าตัดพบ deep ring กว้างมาก → herniotomy + เย็บ deep ring ให้แคบลง (Marcy repair)',
+ 'เด็กชาย 4 ปี hernia ร่วมกับอัณฑะข้างเดียวกันค้างที่ขาหนีบ → orchidopexy พร้อมผูกถุง PPV ในการผ่าตัดเดียว',
+ 'ผ่าตัด herniotomy เด็กชาย 2 ปี พบ vas deferens ติดผนังถุง → เลาะถุงออกจาก vas อย่างระวัง ห้ามจับ vas ด้วย forceps',
+ 'หญิงอายุ 45 ปี inguinal hernia ข้างเดียว → พิจารณา laparo-endoscopic mesh repair เพราะเสี่ยงมี femoral hernia ร่วม'])
+
+# ---------------- 18 ----------------
+mk(Q, 18, [9, 10],
+stem='A 2-year-old boy undergoes open repair of an indirect inguinal hernia. Which step is essential?',
+opts=['Reinforcing the inguinal floor with mesh',
+      'Narrowing the deep ring with transversalis sutures',
+      'Repairing the posterior wall at Hesselbach triangle',
+      'Closing the femoral canal against Cooper ligament',
+      'Ligating the sac at the level of the deep ring'],
+interp='เด็กชาย 2 ปี ผ่าตัดเปิด indirect inguinal hernia → ถามขั้นตอนที่ขาดไม่ได้ ต้องรู้ว่า herniotomy แก้ที่ PPV จึงหัวใจคือ<b>ผูกถุงให้สูงถึงระดับ deep ring</b> (high ligation) ไม่ใช่ซ่อมผนัง',
+why='Herniotomy มีเป้าหมายเดียวคือ<b>ปิด PPV ที่จุดสูงสุด</b>: ลงแผลตามรอยพับผิวหนังขาหนีบ (ทารกเล็ก external ring เกือบทับ deep ring อาจไม่ต้องเปิด external oblique) → หา cord แล้ว<b>แยกถุงซึ่งอยู่ด้าน anteromedial ออกจาก vas และ testicular vessels อย่างนุ่มนวล</b> (ไม่จับ vas ด้วย forceps) → เปิดดูของในถุง → บิดถุงแล้วเย็บผูก <b>transfix ที่คอถุงระดับ deep ring</b> (สังเกตจาก preperitoneal fat) → ตัดถุงส่วนเกิน · ถ้าผูกต่ำกว่า deep ring จะเหลือ diverticulum → <b>recurrence</b> · ปลายล่างของถุงเปิดทิ้งไว้ (ไม่ต้องลอกออกจากอัณฑะ) และดึงอัณฑะกลับลงถุงทุกครั้งกันอัณฑะค้างขึ้นสูงจากแผล · ไม่ต้องซ่อม floor หรือใส่ mesh เพราะผนังหลังของเด็กปกติ · ภาวะแทรกซ้อนสำคัญ: บาดเจ็บ vas, testicular atrophy, iatrogenic ascent, recurrence (~1%) · สไลด์หน้า 9 ลายมือ 78 <b>"ไปผูกตัดถุง processus vaginalis"</b> และหน้า 10 ลายมือ 79 ชี้ตำแหน่ง <b>"deep ring"</b>',
+wrong={
+'A':'เสริม floor ด้วย mesh คือ Lichtenstein ของผู้ใหญ่ที่ผนังหลังเสื่อม — เด็กผนังปกติ mesh ไม่จำเป็นและเสี่ยงพังผืดรัด vas · จะถูกถ้าชายอายุ 65 ปีมี direct inguinal hernia ข้างเดียวที่มีอาการ และผ่าตัดแบบเปิด',
+'B':'เย็บ transversalis ให้ deep ring แคบลง (Marcy repair) ใช้เพิ่มจาก high ligation เมื่อ deep ring ถูกถ่างกว้างมากในวัยรุ่น/ ผู้ใหญ่ตอนต้น — ในเด็ก 2 ปี ring ไม่ได้กว้างผิดปกติ ผูกถุงอย่างเดียวพอ · จะถูกถ้าวัยรุ่นชาย 16 ปีมี indirect hernia มานาน ผ่าตัดพบ deep ring กว้างจนสอดได้สองนิ้ว',
+'C':'ซ่อม posterior wall ที่ Hesselbach triangle เป็นการรักษา direct hernia ซึ่งพบน้อยมากในเด็ก (มักพบหลังเคยผ่า indirect หรือมี connective tissue disorder) ไม่ใช่ indirect ที่ผ่าน deep ring · จะถูกถ้าเด็กชาย 8 ปีที่เคยทำ herniotomy มีก้อนโผล่ใหม่ ผ่าตัดพบ defect medial ต่อ inferior epigastric vessels โดย deep ring ปิดดี',
+'D':'ปิด femoral canal กับ Cooper ligament คือการซ่อม femoral hernia ซึ่งพบน้อยในเด็กและมักวินิจฉัยผิดเป็น indirect ก่อน ก้อนอยู่ใต้ inguinal ligament medial ต่อ femoral vein · จะถูกถ้าเด็กหญิง 7 ปีที่ก้อนกลับมาหลัง herniotomy ตรวจพบก้อนใต้ inguinal ligament ชิด femoral vein'},
+trap='เห็นคำว่า repair แล้วนึกถึงการ "เสริม/ ซ่อมผนัง" แบบผู้ใหญ่ — hernia เด็กไม่มีผนังเสีย หัวใจคือ<b>ผูกถุงให้สูงถึง deep ring</b> ผูกต่ำ = recurrence',
+summary=['Herniotomy = แยกถุงจาก vas/ vessels → high ligation ที่คอถุงระดับ deep ring → ตัดถุง',
+ 'ผูกต่ำกว่า deep ring → เหลือ diverticulum → recurrence',
+ 'ปลายล่างของถุงเปิดทิ้ง · ดึงอัณฑะกลับลงถุงทุกครั้ง (กัน iatrogenic ascent)',
+ 'ไม่ซ่อม floor/ ไม่ใส่ mesh · Marcy (เย็บ ring แคบ) เฉพาะวัยรุ่นที่ ring กว้าง',
+ 'Direct/ femoral hernia ในเด็กพบน้อย มักพบเมื่อก้อนกลับมาหลัง herniotomy',
+ 'สไลด์หน้า 9 ลายมือ 79: "ผูกตัดถุง patent ออก" · ลายมือ 78: "ไปผูกตัดถุง processus vaginalis"'],
+opinion='เห็นด้วยกับคำตอบ E ความมั่นใจสูง — สไลด์หน้า 9 ระบุ Open – Herniotomy และลายมือทั้งสองไฟล์ให้ความหมายเดียวกันว่าผูกตัดถุง processus vaginalis ส่วนหน้า 10 ชี้ deep ring ซึ่งเป็นระดับที่ต้องผูก · Holcomb 7e เน้น high ligation เป็นขั้นตอนหลัก · สไลด์ไม่ได้เขียนคำว่า high ligation ตรง ๆ ลายมือ 79 มีคำว่า high แต่ส่วนต่อไปอ่านไม่ออก จึงไม่ใช้เป็นจุดตัดสิน',
+mnemonic='<b>‘High & tight — ผูกถุงให้ถึง deep ring’</b>',
+guide=G_IH,
+variants=['ระหว่าง herniotomy ทารกหญิง 3 เดือน พบ ovary และท่อนำไข่ติดผนังถุง (sliding hernia) → ดันกลับแล้วเย็บปิดคอถุงแบบ purse-string โดยไม่ตัดผนังส่วนที่มีอวัยวะ',
+ 'หลัง herniotomy 6 เดือน อัณฑะข้างเดียวกันอยู่สูงในขาหนีบ → iatrogenic ascent ทำ orchidopexy',
+ 'เด็กชาย 3 ปี hernia กลับเป็นซ้ำหลัง herniotomy ผ่าตัดพบถุงเหลือเหนือรอยผูกเดิม → ผูกถุงใหม่ให้สูงถึง deep ring'])
+
+# ---------------- 19 ----------------
+mk(Q, 19, [9, 10],
+stem='A 3-year-old boy with a reducible right inguinal hernia and no previous groin surgery is scheduled for repair. His parents ask what laparoscopic percutaneous extracorporeal closure offers compared with open herniotomy. What is the main advantage of this approach for him?',
+opts=['Can be done under local anesthesia alone',
+      'Avoids dissection through a previously operated groin',
+      'Eliminates any risk of testicular complications',
+      'Inspection of the contralateral internal ring',
+      'Localization and orchidopexy of an intra-abdominal testis'],
+interp='เด็กชาย 3 ปี hernia ขวา ยังไม่เคยผ่าขาหนีบ วางแผน LPEC → ถามข้อดีหลักของการส่องกล้องเทียบ open herniotomy สำหรับเด็กในโจทย์ ต้องรู้ว่าการมองจากในท้อง<b>เห็น deep ring ทั้งสองข้าง</b>',
+why='LPEC คือการส่องกล้องผ่านสะดือแล้ว<b>สอดเข็มผ่านผิวหนัง</b>ร้อยไหมอ้อมรอบ deep ring ในชั้นนอก peritoneum (เลี่ยง vas และ vessels) แล้ว<b>ผูกปมนอกช่องท้องใต้ผิวหนัง</b> = high ligation ของ PPV จากด้านใน · ข้อดีที่โดดเด่นที่สุดคือ<b>มองเห็น internal ring ข้างตรงข้าม</b>ได้ทันที — พบ contralateral PPV ได้บ่อยในเด็กที่มีอาการข้างเดียว และปิดได้ในการดมยาครั้งเดียว ลดโอกาส <b>metachronous contralateral hernia</b> ที่รายงานราว 5–15% หลังผ่าเปิดข้างเดียว (สูงกว่าในทารก) · ข้อดีอื่น: แผลเล็ก ไม่ต้องเลาะ cord โดยตรง เหมาะกับ recurrent hernia และเห็น direct/ femoral hernia ที่ไม่คาดคิด · recurrence ใกล้เคียง open ในมือผู้ชำนาญ · ข้อจำกัด: ต้อง GA + pneumoperitoneum · AAP 2023 ยังไม่มีหลักฐานพอให้ปิด contralateral PPV ที่ไม่มีอาการทุกราย ให้ตัดสินร่วมกับครอบครัวก่อนผ่าตัด · สไลด์หน้า 9 ลายมือ 79 <b>"laparo ข้อดี → เห็น 2 ข้าง//"</b>',
+wrong={
+'A':'การส่องกล้องในเด็กต้อง<b>ดมยาสลบ</b>เพราะต้องเป่าลมเข้าช่องท้อง (pneumoperitoneum) — local anesthesia อย่างเดียวเป็นข้อดีของ open repair ในผู้ใหญ่ · จะถูกถ้าชายอายุ 82 ปีมีโรคหัวใจรุนแรงและ inguinal hernia ที่มีอาการ ผ่าตัดแบบเปิดด้วย Lichtenstein',
+'B':'เลี่ยงการเลาะผ่านพังผืดจากแผลเดิมเป็นข้อดีจริงของ laparoscopy แต่ใช้เฉพาะเด็กที่เคยผ่าขาหนีบมาก่อน — เด็กในโจทย์ไม่เคยผ่า · จะถูกถ้าเด็กชาย 4 ปีมี inguinal hernia กลับเป็นซ้ำหลังเคยทำ open herniotomy ข้างเดียวกัน',
+'C':'ไม่มีวิธีใดตัดความเสี่ยงต่ออัณฑะได้ทั้งหมด — laparoscopy ลดการจับ cord แต่ยังเกิด testicular atrophy, iatrogenic ascent หรือเข็มแทงโดน vessels ได้แม้พบน้อย · ไม่มีสถานการณ์ใดที่การผ่าตัด hernia แบบใดก็ตามปราศจากความเสี่ยงต่ออัณฑะทั้งหมด เพราะทุกวิธีต้องปิดถุงที่อยู่ชิด vas และ testicular vessels',
+'E':'หาและดึงอัณฑะในช่องท้องลงถุงเป็นบทบาทของ diagnostic laparoscopy ใน non-palpable testis ไม่เกี่ยวกับเด็กในโจทย์ที่อัณฑะไม่ได้มีปัญหา · จะถูกถ้าเด็กชาย 1 ปีคลำอัณฑะซ้ายไม่ได้ทั้งในถุงอัณฑะและขาหนีบภายใต้การดมยา'},
+trap='ข้อดีที่ "ฟังดูดี" แต่ไม่จริงหรือไม่เกี่ยวกับเด็กในโจทย์ (ไม่มีความเสี่ยงเลย, ใช้ local ได้, เคยผ่ามาก่อน) — ให้ยึดสิ่งที่กล้องทำได้แต่แผลเปิดข้างเดียวทำไม่ได้: <b>มองเห็นอีกข้าง</b>',
+summary=['ข้อดีหลักของ laparoscopic repair: เห็น contralateral internal ring → ปิด PPV อีกข้างในการดมยาครั้งเดียว',
+ 'Metachronous contralateral hernia หลัง open ข้างเดียว ราว 5–15% (สูงในทารก)',
+ 'LPEC = เข็มผ่านผิวหนังร้อยไหมรอบ deep ring นอก peritoneum ผูกปมใต้ผิวหนัง (extracorporeal) · intracorporeal = เย็บ purse-string/ N-shaped ในท้อง',
+ 'ข้อดีอื่น: แผลเล็ก · ไม่เลาะ cord โดยตรง · ดีใน recurrent · เห็น direct/ femoral ที่ไม่คาดคิด',
+ 'ข้อจำกัด: ต้อง GA + pneumoperitoneum · recurrence ใกล้เคียง open',
+ 'AAP 2023: ปิด contralateral PPV ที่ไม่มีอาการ — หลักฐานไม่พอ ตัดสินร่วมกับครอบครัว',
+ 'สไลด์หน้า 9 ลายมือ 79: "bilateral hernia" · "laparo ข้อดี → เห็น 2 ข้าง//" · หน้า 10 ลายมือ 79: "Extracorporeal"'],
+opinion='เห็นด้วยกับคำตอบ D ความมั่นใจสูง — ลายมือ 79 สไลด์หน้า 9 เขียนตรงว่า laparo ข้อดีคือเห็น 2 ข้าง และ AAP Clinical Report 2023 ระบุว่า laparoscopic repair อย่างน้อยได้ผลเท่า open high ligation · จุดที่ควรรู้เพิ่ม: เห็น contralateral PPV ไม่ได้แปลว่าต้องปิดทุกราย เพราะ PPV ส่วนใหญ่ไม่กลายเป็น hernia AAP 2023 ให้คุยกับครอบครัวก่อนผ่าตัด',
+mnemonic='<b>‘Lap = Look both sides’</b>',
+guide=G_IH + '; Takehara H, et al. Laparoscopic percutaneous extraperitoneal closure for inguinal hernia in children. J Pediatr Surg 2006;41:1999–2003',
+variants=['ทารกชาย 2 เดือนมี hernia ขวา ครอบครัวกังวลเรื่องดมยาซ้ำ → เลือกส่องกล้องเพื่อตรวจและปิดข้างซ้ายในคราวเดียวหลังคุยข้อดีข้อเสีย',
+ 'เด็กหญิง 5 ปี hernia สองข้าง → laparoscopic repair ปิดได้ทั้งสองข้างผ่านแผลเดียวกัน',
+ 'ระหว่าง LPEC เด็กชาย 3 ปีพบ defect medial ต่อ inferior epigastric vessels โดย deep ring ปิดดี → direct hernia ที่ไม่คาดคิด ต้องซ่อม posterior wall'])
+
+# ---------------- 20 ----------------
+mk(Q, 20, [9, 10, 11],
+stem='A 4-year-old girl undergoes laparoscopic repair of a right inguinal hernia. Through the umbilical camera, the surgeon passes a suture around the peritoneal margin of the open internal ring using only intra-abdominal instruments, then ties the knot inside the abdomen so the opening closes like a drawstring. Which technique is being performed?',
+opts=['Intracorporeal purse-string closure',
+      'Laparoscopic percutaneous extracorporeal closure',
+      'Totally extraperitoneal mesh repair',
+      'Transabdominal preperitoneal mesh repair',
+      'Open herniotomy with high ligation'],
+interp='เด็กหญิง 4 ปี ส่องกล้องซ่อม hernia เย็บไหมรอบขอบ peritoneum ของ internal ring ด้วยเครื่องมือในท้องทั้งหมด <b>ผูกปมในท้อง</b> ให้รูรูดปิดแบบหูรูดถุง → ถามชื่อเทคนิค ต้องแยก intracorporeal กับ extracorporeal (LPEC) จากตำแหน่งผูกปม',
+why='การส่องกล้องซ่อม hernia เด็กมีสองกลุ่มใหญ่ ทั้งคู่ไม่ใช้ mesh แต่<b>ปิด PPV ที่ deep ring</b> เหมือน high ligation: <b>(1) intracorporeal suture</b> — เย็บด้วย needle holder ในช่องท้องทั้งหมด ร้อยไหมเป็นวงรอบขอบรู (<b>purse-string</b>) หรือเป็นรูป N/ Z แล้ว<b>ผูกปมในท้อง</b> · <b>(2) extracorporeal/ percutaneous</b> เช่น <b>LPEC</b> — สอดเข็มผ่านผิวหนังร้อยไหมรอบ ring นอก peritoneum แล้ว<b>ผูกปมนอกช่องท้องใต้ผิวหนัง</b> · ตัวแยกคือ<b>ไหมผ่านผิวหนังหรือไม่ และผูกปมที่ไหน</b> · ในเด็กหญิงไม่มี vas และ vessels ที่ deep ring จึงเย็บรอบได้เต็มวง (เด็กชายต้องเลี่ยง vas/ vessels ที่ขอบล่าง) · TEP/ TAPP เป็นเทคนิคผู้ใหญ่ที่วาง mesh · สไลด์หน้า 9 <b>"Intracorporeal suture – purse string, N"</b> และหน้า 11 ลายมือ 78 <b>"เย็บจากด้านใน"</b>',
+wrong={
+'B':'LPEC ใช้เข็มพิเศษสอดผ่านผิวหนังเหนือ deep ring ภายใต้กล้อง ร้อยไหมอ้อมรอบ ring ในชั้นนอก peritoneum แล้ว<b>ผูกปมนอกช่องท้องใต้ผิวหนัง</b> ต่างจากโจทย์ที่ใช้เครื่องมือในท้องและผูกปมในท้อง · จะถูกถ้าเด็กชาย 3 ปีที่ศัลยแพทย์สอดเข็มผ่านผิวหนังขาหนีบ ร้อยไหมรอบ deep ring นอก peritoneum แล้วผูกปมใต้ผิวหนังนอกช่องท้อง',
+'C':'TEP เป็นการส่องกล้องใน preperitoneal space โดย<b>ไม่เข้าช่องท้อง</b> แล้ววาง mesh คลุม myopectineal orifice ใช้ในผู้ใหญ่ ไม่ได้เย็บรอบ internal ring จากในท้อง · จะถูกถ้าชายอายุ 52 ปีมี inguinal hernia สองข้าง ศัลยแพทย์ขยาย preperitoneal space ด้วย balloon แล้ววาง mesh โดยไม่เข้าช่องท้อง',
+'D':'TAPP เข้าช่องท้องเหมือนโจทย์ แต่เปิด peritoneal flap แล้ว<b>วาง mesh</b> ใน preperitoneal space ก่อนเย็บ flap ปิด เป็นเทคนิคผู้ใหญ่ ไม่ใช่การรูดปิดรูด้วยไหมอย่างเดียว · จะถูกถ้าหญิงอายุ 45 ปีมี inguinal hernia ส่องกล้องผ่านช่องท้อง เปิด peritoneum เหนือ deep ring วาง mesh แล้วเย็บปิด peritoneum',
+'E':'Open herniotomy ลงแผลที่ขาหนีบ เลาะถุงจากด้านนอกแล้วผูกที่ระดับ deep ring ไม่ได้ใช้กล้องหรือเครื่องมือในช่องท้อง · จะถูกถ้าเด็กชาย 2 ปีที่ศัลยแพทย์ลงแผลตามรอยพับขาหนีบ แยกถุงออกจาก vas และ vessels แล้วผูกคอถุงที่ deep ring'},
+trap='ภาพ LPEC กับ intracorporeal ดูคล้ายกันมากบนจอ (ไหมรอบ deep ring ทั้งคู่) — ตัวแยกคือ<b>ปมอยู่ที่ไหน</b>: ในท้อง = intracorporeal · ใต้ผิวหนัง (เข็มผ่านผิว) = extracorporeal/ LPEC · มี mesh = TEP/ TAPP ของผู้ใหญ่',
+summary=['Intracorporeal: เย็บและผูกปมในช่องท้องทั้งหมด (purse-string, N/ Z) ปิด deep ring',
+ 'Extracorporeal (LPEC): เข็มผ่านผิวหนัง ร้อยไหมรอบ ring นอก peritoneum ผูกปมใต้ผิวหนัง',
+ 'ทั้งสองแบบ = high ligation จากด้านใน ไม่ใช้ mesh · ข้อดีร่วม: เห็นอีกข้าง',
+ 'TEP (ไม่เข้าช่องท้อง) และ TAPP (เข้าช่องท้อง เปิด flap) = mesh repair ของผู้ใหญ่',
+ 'เด็กหญิง: ไม่มี vas/ vessels ที่ ring เย็บรอบได้เต็มวง · ตรวจ ovary/ ท่อนำไข่ใน sac',
+ 'สไลด์หน้า 10 ลายมือ 79: "Extracorporeal" · หน้า 11 ลายมือ 79: "Intracorporeal." · ลายมือ 78: "เย็บจากด้านใน"'],
+opinion='เห็นด้วยกับคำตอบ A ความมั่นใจสูง — สไลด์หน้า 9 แบ่ง MIS เป็น LPEC กับ Intracorporeal suture – purse string, N และภาพหน้า 10 กับ 11 ลายมือทั้งสองไฟล์ติดป้าย Extracorporeal กับ Intracorporeal แยกกันชัด · ลายมือ 78 หน้า 11 สะกด "intracoporeal" ตกตัว r ความหมายไม่เปลี่ยน · ตาม Holcomb 7e ทั้งสองเทคนิคได้ผลใกล้เคียงกัน การเลือกขึ้นกับความถนัดของศัลยแพทย์',
+mnemonic='<b>‘ปมใน = Intra · ปมใต้ผิว = Extra (LPEC) · มี mesh = ผู้ใหญ่’</b>',
+guide=G_IH + '; Takehara H, et al. J Pediatr Surg 2006;41:1999–2003 (LPEC)',
+variants=['เด็กหญิงอายุ 3 ปี hernia สองข้าง ระหว่างส่องกล้องเห็นรังไข่อยู่ใกล้รูข้างขวา → ดันกลับแล้วปิดรูทั้งสองข้างในการดมยาครั้งเดียว',
+ 'เด็กหญิงลักษณะภายนอกปกติ hernia สองข้าง ส่องกล้องไม่พบมดลูก gonad อยู่ที่ deep ring → สงสัย complete androgen insensitivity ส่ง karyotype',
+ 'เด็กชาย 2 ปี LPEC ข้างขวา ศัลยแพทย์ร้อยไหมเลี่ยง vas และ testicular vessels ที่ขอบล่างของ ring → ป้องกันบาดเจ็บ cord'])
+
+save(Q, OUT)
+
+# ===== แก้หลังตรวจอิสระ (reviewer) — ทับค่าหลัง mk =====
+def _rep(n, fld, old, new, key=None):
+    q = Q[str(n)]
+    if key is not None:
+        assert old in q[fld][key], (n, fld, key, old); q[fld][key] = q[fld][key].replace(old, new)
+    elif isinstance(q[fld], list):
+        hit = [i for i, s in enumerate(q[fld]) if old in s]; assert hit, (n, fld, old)
+        for i in hit: q[fld][i] = q[fld][i].replace(old, new)
+    else:
+        assert old in q[fld], (n, fld, old); q[fld] = q[fld].replace(old, new)
+def _set(n, fld, val, key=None):
+    if key is not None: Q[str(n)][fld][key] = val
+    else: Q[str(n)][fld] = val
+# Q11 — opinion/ wrong A, C กระชับ
+_set(11, 'opinion', 'เห็นด้วยกับคำตอบ B ความมั่นใจสูง — Holcomb 7e อธิบาย silk glove sign ว่าเป็นผนังถุง PPV สองชั้นเสียดสีกันขณะคลึง cord ตรงกับลายมือทั้งสองไฟล์ในสไลด์หน้า 9 · ลายมือ 79 เขียนว่า "rubbing กับ spermatic cord" ต่างจากตำราเล็กน้อย แต่หมายถึง PPV เหมือนกัน · sign นี้ขึ้นกับผู้ตรวจ AAP Clinical Report 2023 ยังวินิจฉัยจาก Hx + PE เป็นหลัก')
+_set(11, 'wrong', 'น้ำใน tunica vaginalis คือ hydrocele — คลำเป็นก้อน cystic ตึง ส่องไฟผ่าน get above ได้ คือมีก้อนจริง ไม่ใช่ความรู้สึกเยื่อบางถูกันบน cord ที่ไม่มีก้อน · ไม่มีสถานการณ์ใดที่ silk glove sign บวกหมายถึงน้ำรอบอัณฑะ เพราะ sign นี้คลำผนังถุงบน cord เหนืออัณฑะ แม้ communicating hydrocele ให้ sign บวกได้ สิ่งที่คลำก็ยังเป็นผนังถุง', key='A')
+_set(11, 'wrong', 'Vas deferens ปกติคลำเป็นเส้นกลมแข็งใน cord (ลายมือ 78 กำกับ spermatic cord ว่า "แข็งๆ") vas หนาเป็นปุ่มพบใน chronic หรือ TB epididymitis ของผู้ใหญ่ ไม่ลื่นแบบผ้าไหม · ไม่มีสถานการณ์ใดที่ silk glove sign บวกหมายถึง vas หนา เพราะ sign นี้นิยามจากผนัง PPV สองชั้นเสียดสีกัน ไม่ใช่ความแข็งของท่อ', key='C')
+# Q12 — opinion/ wrong A กระชับ
+_set(12, 'opinion', 'เห็นด้วยกับคำตอบ B ความมั่นใจสูง — ก้อนตามความดันในท้อง + cord หนาลื่นข้างเดียวขณะอัณฑะอยู่ในถุง ตรงกับ PPV ตามสไลด์หน้า 9 และ Holcomb 7e · ลายมือ 79 "(เด็ก skin บาง)" อธิบายว่าทำไมคลำได้ชัดในเด็ก · AAP Clinical Report 2023: PPV ที่พบโดยบังเอิญยังไม่มีหลักฐานพอให้ปิดทุกราย แต่ผู้ป่วยในโจทย์มีก้อนชัด = hernia ที่ต้องผ่า')
+_set(12, 'wrong', 'Transversalis fascia อ่อนใน Hesselbach triangle คือกลไกของ <b>direct</b> inguinal hernia แบบ acquired ของผู้ใหญ่ ก้อนโผล่ medial ต่อ inferior epigastric vessels ไม่ลงถุงอัณฑะ แทบไม่พบในเด็ก · จะถูกถ้าชายอายุ 68 ปีไอเรื้อรังจาก COPD มีก้อนกลมโผล่ตรงหัวหน่าวด้าน medial ต่อ inferior epigastric vessels เวลายืน ไม่ลงถุงอัณฑะ', key='A')
+# Q13 — opinion กระชับ
+_set(13, 'opinion', 'เห็นด้วยกับคำตอบ C ความมั่นใจสูง — คลำขอบบนไม่ได้ + ก้อนหายหมดได้ตามการร้อง ตรงกับลายมือ 79 สไลด์หน้า 9 และตรงข้ามเกณฑ์ hydrocele ในหน้า 16 (Holcomb 7e ใช้หลักเดียวกัน) · ข้อจำกัด: hydrocele ใหญ่ที่ยื่นเข้า canal (abdominoscrotal) ก็คลำขอบบนไม่ได้ แต่ขนาดคงที่และไม่หายหมด ต่างจากโจทย์')
+# Q15 — wrong A กระชับ
+_set(15, 'wrong', 'รอถึงอายุ 4–5 ปีเป็นเกณฑ์ของ umbilical hernia เท่านั้น เพราะ umbilical ring ปิดเองได้ — inguinal hernia ที่ไส้ลงได้แล้วไม่ปิดเอง ยิ่งรอยิ่งเสี่ยง incarceration · ไม่มีสถานการณ์ใดที่ควรเฝ้าดู inguinal hernia ที่ไส้ลงได้แล้วถึงอายุ 4–5 ปี เพราะ PPV ที่กว้างพอให้ไส้ผ่านไม่ปิดเอง และความเสี่ยง incarceration สะสมตลอดที่รอ', key='A')
+# Q16 — opinion กระชับ
+_set(16, 'opinion', 'เห็นด้วยกับคำตอบ B ความมั่นใจสูง — Holcomb 7e ให้ sedation + taxis เมื่อไม่มี strangulation แล้วผ่าใน 24–48 ชม. · สไลด์ไม่ได้ลงรายละเอียดวิธีจัดการ บอกเพียงหน้า 41 ว่าต้องรู้ initial management และหน้า 9 ระบุ Incarceration, Strangulation · 24–48 ชม. เป็นแนวปฏิบัติที่ยอมรับกว้าง บางสถาบันผ่าก่อนจำหน่ายในวันถัดไป')
+# Q17 — opinion ตัดท่อนซ้ำ
+_rep(17, 'opinion', ' — ความต่างนี้คือหัวใจของข้อ', '')
+# Q18 — wrong C กระชับ
+_rep(18, 'wrong', ' (มักพบหลังเคยผ่า indirect หรือมี connective tissue disorder)', '', key='C')
+# ===== ตัดความยาว 8 ธ.ค. (เพดาน lenchk) — ทับทั้งช่อง =====
+def _rr(s,pairs):
+    for a,b in pairs:
+        assert a in s,(a,); s=s.replace(a,b)
+    return s
+
+Q["11"]["interp"]="""เด็กชาย 3 ปี ก้อนขาหนีบเป็น ๆ หาย ๆ วันตรวจไม่มีก้อน แต่ <b>silk glove sign บวก</b> → ถามว่านิ้วคลำได้อะไร ต้องรู้ว่าคือ<b>ผนังถุง processus vaginalis ที่เปิดค้าง</b> ถูกันบน spermatic cord"""
+Q["11"]["why"]=_rr(Q["11"]["why"],[("รู้สึกลื่นเหมือนถูผ้าไหมสองชั้นเข้าหากัน หรือคลำได้ cord หนากว่าอีกข้าง","ลื่นเหมือนผ้าไหมถูกัน หรือ cord หนากว่าอีกข้าง"),("ประวัติก้อนเป็น ๆ หาย ๆ ชัดตอนร้องหรือเบ่ง (intra-abdominal pressure สูง)","ประวัติก้อนเป็น ๆ หาย ๆ ตอนร้องหรือเบ่ง"),("แล้วคลึงไปมาด้านข้างเทียบกับอีกข้าง","แล้วคลึงไปมาเทียบอีกข้าง")])
+Q["11"]["opinion"]="""เห็นด้วยกับคำตอบ B ความมั่นใจสูง — Holcomb 7e อธิบาย silk glove sign ว่าเป็นผนังถุง PPV สองชั้นเสียดสีกัน ตรงลายมือสไลด์หน้า 9 · ลายมือ 79 "rubbing กับ spermatic cord" ก็หมายถึง PPV · sign ขึ้นกับผู้ตรวจ วินิจฉัยหลักยังเป็น Hx + PE (AAP 2023)"""
+Q["11"]["variants"]=["""เด็กชาย 4 ปี แม่เห็นก้อนขาหนีบซ้ายตอนเบ่ง ตรวจไม่เห็นก้อน แต่ cord ซ้ายหนากว่าขวา → occult indirect hernia นัด herniotomy elective""","""ทารกชาย 2 เดือน ถุงอัณฑะขวาบวมตึงใส ส่องไฟผ่าน คลำขอบบนได้ → hydrocele เฝ้าดูได้""","""เด็กชาย 3 ปี ก้อนแข็งใต้ inguinal ligament แดงเจ็บ มีแผลติดเชื้อที่เท้าข้างเดียวกัน → inguinal lymphadenitis""","""เด็กชาย 5 ปี ถุงอัณฑะว่างตอนตรวจ ดึงลงถุงได้และอยู่ได้หลังปล่อย → retractile testis ติดตามทุกปี"""]
+Q["11"]["wrong"]["A"]="""น้ำใน tunica vaginalis คือ hydrocele — คลำเป็นก้อน cystic ส่องไฟผ่าน get above ได้ ไม่ใช่ความรู้สึกเยื่อถูกันบน cord · ไม่มีสถานการณ์ใดที่ silk glove sign บวกหมายถึงน้ำรอบอัณฑะ เพราะ sign นี้คลำผนังถุงบน cord เหนืออัณฑะ"""
+Q["11"]["wrong"]["C"]="""Vas deferens ปกติคลำเป็นเส้นกลมแข็งใน cord (ลายมือ 78 กำกับ spermatic cord ว่า "แข็งๆ") ไม่ลื่น · ไม่มีสถานการณ์ใดที่ silk glove sign บวกหมายถึง vas หนา เพราะ sign นี้นิยามจากผนัง PPV สองชั้นเสียดสีกัน ไม่ใช่ความแข็งของท่อ"""
+Q["11"]["wrong"]["D"]="""Retractile testis คืออัณฑะที่ cremasteric reflex ดึงขึ้นขาหนีบ ประเมินโดยดึงลงถุง ไม่ใช่การคลึง cord · ไม่มีสถานการณ์ใดที่ silk glove sign บวกหมายถึงอัณฑะเลื่อนขึ้นลง เพราะ sign นี้ทำขณะอัณฑะอยู่ในถุงและคลำเฉพาะ cord"""
+Q["11"]["wrong"]["E"]="""ต่อมน้ำเหลืองขาหนีบคลำเป็นก้อนกลมแข็งกลิ้งได้ใต้ผิวหนังแนว inguinal ligament ไม่อยู่ใน cord · ไม่มีสถานการณ์ใดที่ silk glove sign บวกหมายถึงต่อมน้ำเหลือง เพราะ sign นี้ไม่ใช่การคลำก้อน แต่เป็นผนังถุงสองชั้นเสียดสีกันบน cord"""
+Q["12"]["interp"]="""เด็กชาย 2 ปี ก้อนขาหนีบขวาโผล่ตอนร้อง หายตอนหลับ วันตรวจไม่เห็นก้อน อัณฑะอยู่ในถุง แต่ cord ขวาหนาลื่นแบบผ้าไหม → ถามความผิดปกติพื้นฐาน ต้องแปล silk glove sign ว่าเป็น PPV กลไกของ indirect hernia"""
+Q["12"]["why"]=_rr(Q["12"]["why"],[("ลงผ่าน deep ring ช่วงเดือนที่ 7 ปกติส่วนบนจะปิดหลังคลอดเหลือเพียง tunica vaginalis หุ้มอัณฑะ","ลงผ่าน deep ring ปกติส่วนบนจะปิดเหลือเพียง tunica vaginalis")])
+Q["12"]["opinion"]="""เห็นด้วยกับคำตอบ B ความมั่นใจสูง — ก้อนตามความดันในท้อง + cord หนาลื่นข้างเดียว ตรงกับ PPV ตามสไลด์หน้า 9 และ Holcomb 7e · ลายมือ 79 "(เด็ก skin บาง)" อธิบายว่าคลำได้ชัด · AAP 2023: PPV ที่พบโดยบังเอิญไม่ต้องปิดทุกราย แต่โจทย์มีก้อนชัด = hernia ต้องผ่า"""
+Q["12"]["variants"]=["""ทารกชาย 6 เดือน ถุงอัณฑะขวาเล็กตอนเช้าใหญ่ตอนเย็น ส่องไฟผ่าน → communicating hydrocele จาก PPV รูแคบ""","""เด็กหญิง 1 ปี ก้อนนุ่มที่ labia majora ขวาโผล่ตอนร้อง → indirect hernia จาก canal of Nuck ที่ไม่ปิด""","""เด็กหญิง 2 ปี hernia สองข้าง ผ่าตัดพบ gonad ลักษณะ testis ในถุง → สงสัย complete androgen insensitivity ส่ง karyotype""","""ชาย 30 ปี ก้อนขาหนีบลงถุงอัณฑะตั้งแต่เด็ก โผล่ lateral ต่อ IEV → indirect hernia จาก PPV ที่ค้างถึงวัยผู้ใหญ่"""]
+Q["12"]["wrong"]["A"]="""Transversalis fascia อ่อนใน Hesselbach triangle คือกลไกของ <b>direct</b> hernia แบบ acquired ก้อนโผล่ medial ต่อ IEV ไม่ลงถุงอัณฑะ · จะถูกถ้าชาย 68 ปีไอเรื้อรังจาก COPD มีก้อนกลมโผล่ตรงหัวหน่าว medial ต่อ IEV เวลายืน ไม่ลงถุงอัณฑะ"""
+Q["12"]["wrong"]["C"]="""Cremaster ดึงอัณฑะปกติขึ้นขาหนีบคือ retractile testis ถุงดูว่างเป็นครั้งคราว ไม่ทำให้มีก้อนโผล่ขณะอัณฑะอยู่ในถุง · จะถูกถ้าเด็กชาย 5 ปีที่แม่เห็นถุงอัณฑะขวาว่างตอนอาบน้ำเย็น ตรวจพบอัณฑะที่ขาหนีบ ดึงลงถุงได้และอยู่ได้หลังปล่อย"""
+Q["12"]["wrong"]["D"]="""Encysted hydrocele of the cord คือ processus ส่วนกลางค้างเป็นถุงน้ำปิดหัวท้าย ขนาดคงที่ get above ได้ ไม่หายตอนหลับ · จะถูกถ้าเด็กชาย 3 ปีมีก้อนรีนุ่มขนาดคงที่เหนืออัณฑะ แยกจากอัณฑะได้ ส่องไฟผ่าน และขยับลงตามเมื่อดึงอัณฑะ"""
+Q["12"]["wrong"]["E"]="""Lipoma of the cord คือไขมัน preperitoneal ที่เลื่อนเข้า canal ตาม cord พบในผู้ใหญ่ ก้อนนุ่มไม่ยุบตามการร้อง ไม่มีถุงให้เสียดสี · จะถูกถ้าชาย 50 ปีมีก้อนนุ่มขาหนีบขนาดคงที่ไม่ยุบเมื่อนอน ผ่าตัดพบก้อนไขมันใน cord โดยไม่มีถุง hernia"""
+Q["13"]["interp"]="""ทารกชาย 8 เดือน ก้อนขาหนีบ–ถุงอัณฑะขวาโตตอนร้อง บางครั้งหายหมด คลำอัณฑะได้ที่ขั้วล่าง <b>คลำขอบบนไม่ได้เพราะก้อนต่อเข้า inguinal canal</b> → ถามวินิจฉัย ใช้หลัก get above mass แยก hernia กับ hydrocele"""
+Q["13"]["opinion"]="""เห็นด้วยกับคำตอบ C ความมั่นใจสูง — คลำขอบบนไม่ได้ + ก้อนหายหมดได้ ตรงกับลายมือ 79 สไลด์หน้า 9 และตรงข้ามเกณฑ์ hydrocele หน้า 16 (Holcomb 7e เช่นกัน) · abdominoscrotal hydrocele ก็คลำขอบบนไม่ได้ แต่ขนาดคงที่ไม่หายหมด ต่างจากโจทย์"""
+Q["13"]["wrong"]["A"]="""Non-communicating hydrocele คือน้ำค้างใน tunica vaginalis ที่ส่วนบนปิดแล้ว ขนาดคงที่ ไม่ยุบหาย ส่องไฟผ่าน คลำขอบบนได้ · จะถูกถ้าทารกชาย 3 เดือนมีถุงอัณฑะขวาบวมใสตึงขนาดเท่าเดิมทั้งวัน ส่องไฟผ่าน และคลำขอบบนของก้อนได้ชัด"""
+Q["13"]["wrong"]["B"]="""Encysted hydrocele of the cord คือถุงน้ำแยกเดี่ยวบน cord ปลายบนล่างปิด คลำขอบบนได้ ขนาดคงที่ เลื่อนลงตามเมื่อดึงอัณฑะ · จะถูกถ้าเด็กชาย 2 ปีมีก้อนรี cystic ขนาดคงที่เหนืออัณฑะในขาหนีบ ส่องไฟผ่าน คลำขอบบนได้ และขยับลงเมื่อดึงอัณฑะ"""
+Q["13"]["wrong"]["D"]="""Inguinal lymphadenitis เป็นต่อมน้ำเหลืองอักเสบใต้ inguinal ligament มีไข้ ก้อนแดงร้อนกดเจ็บ ไม่ยุบตามการร้อง · จะถูกถ้าทารกชาย 10 เดือนไข้ 2 วัน ก้อนแข็งแดงกดเจ็บใต้ขาหนีบขวา ถุงอัณฑะปกติ มีผื่นผ้าอ้อมติดเชื้อข้างเดียวกัน"""
+Q["13"]["wrong"]["E"]="""Torsion of appendix testis พบวัย ~7–12 ปี ปวดเฉียบพลัน กดเจ็บจุดเดียวที่ขั้วบน ไม่ใช่ก้อนนุ่มที่ยุบหายได้ · จะถูกถ้าเด็กชาย 10 ปีปวดถุงอัณฑะซ้ายเฉียบพลัน กดเจ็บเฉพาะขั้วบน เห็นจุดสีน้ำเงินใต้ผิว cremasteric reflex ปกติ"""
+Q["14"]["interp"]="""ทารกครบกำหนด 3 เดือน มี <b>reducible</b> inguinal hernia ไม่มีอาการ ไม่มี sign incarceration → ถามจังหวะผ่าตัด ต้องรู้ว่า hernia ไม่หายเองและ incarceration สูงสุดในขวบปีแรก จึงผ่า elective แต่ไม่รอ"""
+Q["14"]["why"]=_rr(Q["14"]["why"],[(" และ incarceration อาจทำให้ลำไส้ขาดเลือด อัณฑะขาดเลือดจาก cord ถูกกด หรือ ovary บิดในเด็กหญิง",""),("พบว่ารอผ่าเกิน ~14 วันในเด็กเล็กเพิ่มความเสี่ยง incarceration ราว 2 เท่า","รอเกิน ~14 วันเสี่ยง incarceration ราว 2 เท่า")])
+Q["14"]["opinion"]="""เห็นด้วยกับคำตอบ E ความมั่นใจสูง — ตรงกับลายมือ 79 สไลด์หน้า 9 และ Holcomb 7e ที่ให้ผ่า elective ไม่นานหลังวินิจฉัย · 2–4 สัปดาห์เป็นแนวปฏิบัติ ไม่ใช่เกณฑ์ตายตัว · สไลด์ไม่ได้พูดถึง preterm ใน NICU ซึ่ง AAP 2023 และ HIP trial 2024 ให้เลื่อนไปผ่าหลังจำหน่าย"""
+Q["14"]["variants"]=["""ทารกคลอด 26 สัปดาห์ มี BPD ยังอยู่ NICU พบ reducible hernia สองข้าง → นัดผ่าหลังจำหน่าย สอนอาการ incarceration""","""เด็กชาย 6 ปี hernia ดันกลับได้ ไม่มีอาการ → ยังต้องผ่า elective เพราะ PPV ไม่ปิดเอง ไม่ใช้ watchful waiting""","""ทารกหญิง 2 เดือน ก้อนแข็งเล็กใน labia ดันไม่กลับ ไม่เจ็บ → ovary ใน sac ผ่าภายในไม่กี่วัน เสี่ยง torsion""","""ทารกชาย 4 เดือนระหว่างรอผ่า ก้อนแข็งดันไม่กลับ ร้องกวน 3 ชม. → incarceration มา รพ. ทันทีเพื่อ manual reduction"""]
+Q["14"]["wrong"]["A"]="""ผ่าภายในไม่กี่ชั่วโมงใช้เมื่อ incarceration ลดไม่ได้หรือมี sign strangulation — hernia ที่ดันกลับง่ายและเด็กสบายดีไม่ต้องผ่าฉุกเฉิน · จะถูกถ้าทารกชาย 5 เดือนมีก้อนขาหนีบแข็งดันไม่กลับ ผิวเหนือก้อนแดงคล้ำ อาเจียนเขียว และท้องอืด"""
+Q["14"]["wrong"]["B"]="""เลื่อนไปผ่าหลังจำหน่ายจาก NICU เป็นแนวทางของทารกคลอดก่อนกำหนดที่ยังนอน รพ. เพื่อลด apnea (AAP 2023, HIP trial 2024) ไม่ใช่ทารกครบกำหนด · จะถูกถ้าทารกคลอด 27 สัปดาห์ยังอยู่ NICU มี reducible inguinal hernia ไม่มี incarceration"""
+Q["14"]["wrong"]["C"]="""Watchful waiting เป็นทางเลือกของผู้ใหญ่ที่ hernia อาการน้อย (HerniaSurge 2018) เพราะ incarceration ต่ำ — ทารก hernia ไม่ปิดเองและ incarceration สูง · จะถูกถ้าชาย 74 ปีมี inguinal hernia ขนาดเล็กดันกลับได้ ไม่มีอาการ ขอไม่ผ่าตัด"""
+Q["15"]["opinion"]="""เห็นด้วยกับคำตอบ C ความมั่นใจสูง — สไลด์หน้า 41 ให้ hydrocele และ umbilical hernia "managed expectedly" ลายมือ 79 หน้า 9 ให้ reducible hernia ผ่าใน 2–4 สัปดาห์ ตรงกับ Holcomb 7e และ AAP 2023 · "expectedly" น่าจะหมายถึง expectantly"""
+Q["15"]["wrong"]["A"]="""รอถึงอายุ 4–5 ปีเป็นเกณฑ์ของ umbilical hernia เพราะ umbilical ring ปิดเองได้ — inguinal hernia ไม่ปิดเอง · ไม่มีสถานการณ์ใดที่ควรเฝ้าดู inguinal hernia ที่ไส้ลงได้แล้วถึงอายุ 4–5 ปี เพราะ PPV ที่กว้างพอให้ไส้ผ่านไม่ปิดเอง"""
+Q["15"]["wrong"]["B"]="""ผ่าสองตำแหน่งในการดมยาครั้งเดียวสมเหตุผลเมื่อ<b>ทั้งคู่</b>เข้าเกณฑ์ผ่า — สะดือ 1 cm ในทารก 7 เดือนยังปิดเองได้สูง · จะถูกถ้าเด็กชาย 5 ปีมี reducible inguinal hernia ร่วมกับ umbilical hernia ที่ยังไม่ปิดและ fascial defect 2 cm"""
+Q["15"]["wrong"]["D"]="""US ไม่จำเป็นเมื่อประวัติและตรวจเห็นก้อนดันกลับได้ชัด เพราะไม่เปลี่ยนการตัดสินใจ · จะถูกถ้าเด็กชาย 3 ปีประวัติก้อนขาหนีบไม่ชัด ไม่มีรูปถ่าย ตรวจหลายครั้งไม่พบก้อน silk glove sign ไม่ชัด จึงใช้ US หา PPV ก่อนตัดสินใจผ่า"""
+Q["12"]["variants"]=["""ทารกชาย 6 เดือน ถุงอัณฑะขวาเล็กตอนเช้าใหญ่ตอนเย็น ส่องไฟผ่าน → communicating hydrocele จาก PPV รูแคบ""","""เด็กหญิง 1 ปี ก้อนนุ่มที่ labia majora ขวาโผล่ตอนร้อง → indirect hernia จาก canal of Nuck ที่ไม่ปิด""","""เด็กหญิง 2 ปี hernia สองข้าง ผ่าตัดพบ gonad ลักษณะ testis ในถุง → สงสัย complete androgen insensitivity ส่ง karyotype""","""ชาย 30 ปี ก้อนขาหนีบลงถุงอัณฑะตั้งแต่เด็ก lateral ต่อ IEV → indirect hernia จาก PPV ค้างถึงผู้ใหญ่"""]
+Q["14"]["variants"]=["""ทารกคลอด 26 สัปดาห์ยังอยู่ NICU มี reducible hernia สองข้าง → นัดผ่าหลังจำหน่าย สอนอาการ incarceration""","""เด็กชาย 6 ปี hernia ดันกลับได้ ไม่มีอาการ → ยังต้องผ่า elective เพราะ PPV ไม่ปิดเอง ไม่ใช้ watchful waiting""","""ทารกหญิง 2 เดือน ก้อนแข็งเล็กใน labia ดันไม่กลับ ไม่เจ็บ → ovary ใน sac ผ่าภายในไม่กี่วัน เสี่ยง torsion""","""ทารก 4 เดือนรอผ่า ก้อนแข็งดันไม่กลับ ร้องกวน 3 ชม. → incarceration มา รพ. ทันทีเพื่อ manual reduction"""]
+Q["16"]["interp"]="""ทารก 9 เดือน hernia ดันไม่กลับ 4 ชม. = <b>incarcerated</b> แต่ไม่อาเจียน ไม่มีไข้ ผิวปกติ ท้องไม่อืด = <b>ไม่มี sign strangulation</b> → ถาม initial management: sedation + manual reduction ก่อน แล้วผ่าเมื่อบวมยุบ"""
+Q["16"]["why"]=_rr(Q["16"]["why"],[("จัดท่าศีรษะต่ำเล็กน้อย ",""),("แบบสองมือ: มือหนึ่งประคองคอถุงที่ external ring ให้ตรง อีกมือบีบไล่ของในถุงขึ้นช้า ๆ ต่อเนื่อง ไม่ใช้แรงกระแทก ส่วนใหญ่สำเร็จ","สองมือ: ประคองคอถุงที่ external ring อีกมือบีบไล่ขึ้นช้า ๆ ต่อเนื่อง ส่วนใหญ่สำเร็จ"),("เมื่อถุงและ cord ยุบบวม เนื้อเยื่อไม่เปื่อย ผ่าง่ายและปลอดภัยขึ้น","เมื่อบวมยุบ ผ่าง่ายและปลอดภัยขึ้น"),(" · ภาวะแทรกซ้อนที่ต้องเฝ้าคือลำไส้ขาดเลือดและอัณฑะขาดเลือดจาก cord ถูกกด","")])
+Q["16"]["opinion"]="""เห็นด้วยกับคำตอบ B ความมั่นใจสูง — Holcomb 7e ให้ sedation + taxis เมื่อไม่มี strangulation แล้วผ่าใน 24–48 ชม. · สไลด์หน้า 41 บอกเพียงว่าต้องรู้ initial management และหน้า 9 ระบุ Incarceration, Strangulation · บางสถาบันผ่าก่อนจำหน่ายในวันถัดไป"""
+Q["16"]["wrong"]["A"]="""ผ่าทันทีโดยไม่ลองลดใช้เมื่อมี <b>sign strangulation</b> หรือ peritonitis เพราะดันลำไส้ที่ตายกลับท้องอันตราย — โจทย์ยังไม่มี sign เหล่านี้ · จะถูกถ้าทารกชาย 6 เดือนก้อนขาหนีบดันไม่กลับ 18 ชม. ผิวแดงคล้ำ มีไข้ อาเจียนเขียว และท้องอืดกดเจ็บ"""
+Q["16"]["wrong"]["C"]="""US ไม่จำเป็นก่อนลดเมื่อวินิจฉัยจากประวัติและตรวจได้ การรอทำให้ลดช้า · US มีที่ใช้เมื่อสงสัย ovary ในถุงซึ่งไม่ควรดันแรง · จะถูกถ้าทารกหญิง 3 เดือนมีก้อนแข็งเล็กกลิ้งได้ใน labia majora ดันไม่กลับ ไม่เจ็บ และไม่ร้องกวน"""
+Q["16"]["wrong"]["D"]="""นัดผ่า elective ใน 2–4 สัปดาห์ใช้กับ hernia ที่ดันกลับง่ายไม่เคย incarcerate — ทารกในโจทย์ยังมีของค้างในถุง · จะถูกถ้าทารกชาย 3 เดือนมี hernia ขาหนีบขวาโผล่ตอนร้อง ดันกลับง่าย ไม่เจ็บ และไม่เคยติดค้าง"""
+Q["16"]["wrong"]["E"]="""NG + IV fluid + ตรวจซ้ำคือ non-operative trial ของ adhesive SBO ไม่ใช่การแก้ hernia ติดค้างซึ่งต้องลดหรือผ่า · จะถูกถ้าเด็ก 5 ปีหลังผ่าตัดไส้ติ่งแตก 2 เดือน ปวดบิด อาเจียน ท้องอืด ไม่มีไข้ ไม่มี peritonitis และไม่มี hernia"""
+Q["17"]["why"]=_rr(Q["17"]["why"],[("(ส่งผลต่อ fertility) cord ถูกรั้ง ติดเชื้อ ปวดเรื้อรัง และผนังที่ยังโตไม่เต็มที่","(ต่อ fertility) ติดเชื้อ ปวดเรื้อรัง")])
+Q["17"]["opinion"]="""เห็นด้วยกับคำตอบ E ความมั่นใจสูง — สไลด์หน้า 9 ระบุ Open – Herniotomy ลายมือว่าผูกตัดถุงอย่างเดียว ไม่เหมือน adult herniorrhaphy · Holcomb 7e และ AAP 2023 ใช้ high ligation หรือ laparoscopy ไม่ใช้ mesh ในเด็ก ต่างจากผู้ใหญ่ที่ใช้ mesh (HerniaSurge 2018)"""
+Q["17"]["variants"]=["""วัยรุ่นชาย 16 ปี indirect hernia พบ deep ring กว้างมาก → herniotomy + เย็บ deep ring ให้แคบ (Marcy)""","""เด็กชาย 4 ปี hernia ร่วมกับอัณฑะข้างเดียวกันค้างที่ขาหนีบ → orchidopexy พร้อมผูกถุงในการผ่าตัดเดียว""","""herniotomy เด็ก 2 ปี พบ vas ติดผนังถุง → เลาะถุงออกจาก vas อย่างระวัง ห้ามจับ vas ด้วย forceps""",Q["17"]["variants"][3]]
+Q["17"]["wrong"]["A"]="""Lichtenstein คือเย็บ mesh ทับ posterior wall แบบ tension-free มาตรฐาน open repair ผู้ใหญ่ — เด็กผนังหลังปกติ mesh เสี่ยงพังผืดรัด vas · จะถูกถ้าชาย 58 ปีมี primary unilateral inguinal hernia ที่มีอาการ และเลือกผ่าแบบเปิด"""
+Q["17"]["wrong"]["B"]="""Shouldice คือ tissue repair เย็บ transversalis fascia ซ้อนหลายชั้น เป็น non-mesh repair ที่ดีที่สุดของผู้ใหญ่ — ไม่จำเป็นในเด็กที่ floor ปกติ · จะถูกถ้าชาย 40 ปีมี primary indirect inguinal hernia ข้างเดียว และปฏิเสธการใส่ mesh"""
+Q["17"]["wrong"]["C"]="""McVay เย็บ conjoint tendon/ transversalis เข้ากับ Cooper ligament ปิดได้ทั้ง floor และ femoral canal — ไม่ใช่การรักษา PPV · จะถูกถ้าหญิง 72 ปีมี strangulated femoral hernia ต้องตัดต่อลำไส้ในแผลเดียวกันจึงเลี่ยง mesh"""
+Q["17"]["wrong"]["D"]="""TEP คือส่องกล้องวาง mesh ใน preperitoneal space ของผู้ใหญ่ เหมาะกับ bilateral หรือ recurrent — เด็กใช้กล้องปิด deep ring ด้วยไหม (LPEC) ไม่ใช่ mesh · จะถูกถ้าชาย 50 ปีมี inguinal hernia สองข้างที่มีอาการและแข็งแรงพอดมยาสลบ"""
+Q["18"]["why"]=_rr(Q["18"]["why"],[(" (ทารกเล็ก external ring เกือบทับ deep ring อาจไม่ต้องเปิด external oblique)","")])
+Q["18"]["opinion"]="""เห็นด้วยกับคำตอบ E ความมั่นใจสูง — สไลด์หน้า 9 ระบุ Open – Herniotomy ลายมือทั้งสองไฟล์ว่าผูกตัดถุง processus vaginalis หน้า 10 ชี้ deep ring ที่ต้องผูก ตรงกับ Holcomb 7e ที่เน้น high ligation · ลายมือ 79 มีคำว่า high แต่ส่วนต่ออ่านไม่ออก จึงไม่ใช้ตัดสิน"""
+Q["18"]["wrong"]["B"]="""เย็บ transversalis ให้ deep ring แคบ (Marcy) ใช้เพิ่มจาก high ligation เมื่อ ring ถูกถ่างกว้างมากในวัยรุ่น — เด็ก 2 ปี ring ไม่กว้างผิดปกติ · จะถูกถ้าวัยรุ่นชาย 16 ปีมี indirect hernia ผ่าตัดพบ deep ring กว้างจนสอดได้สองนิ้ว"""
+Q["18"]["wrong"]["C"]="""ซ่อม posterior wall ที่ Hesselbach triangle คือรักษา direct hernia ซึ่งพบน้อยมากในเด็ก · จะถูกถ้าเด็กชาย 8 ปีที่เคยทำ herniotomy มีก้อนใหม่ ผ่าตัดพบ defect medial ต่อ IEV โดย deep ring ปิดดี"""
+Q["18"]["wrong"]["D"]="""ปิด femoral canal กับ Cooper ligament คือซ่อม femoral hernia พบน้อยในเด็ก ก้อนอยู่ใต้ inguinal ligament medial ต่อ femoral vein · จะถูกถ้าเด็กหญิง 7 ปีที่ก้อนกลับมาหลัง herniotomy ตรวจพบก้อนใต้ inguinal ligament ชิด femoral vein"""
+Q["19"]["why"]=_rr(Q["19"]["why"],[(" (สูงกว่าในทารก)",""),("ข้อดีอื่น: แผลเล็ก ไม่ต้องเลาะ cord โดยตรง เหมาะกับ recurrent hernia และเห็น direct/ femoral hernia ที่ไม่คาดคิด","ข้อดีอื่น: ไม่ต้องเลาะ cord โดยตรง เหมาะกับ recurrent hernia")])
+Q["19"]["opinion"]="""เห็นด้วยกับคำตอบ D ความมั่นใจสูง — ลายมือ 79 สไลด์หน้า 9 ว่า laparo ข้อดีคือเห็น 2 ข้าง และ AAP 2023 ระบุว่า laparoscopic repair ได้ผลอย่างน้อยเท่า open · แต่เห็น contralateral PPV ไม่ได้แปลว่าต้องปิดทุกราย เพราะส่วนใหญ่ไม่กลายเป็น hernia ให้คุยกับครอบครัวก่อน"""
+Q["19"]["wrong"]["A"]="""การส่องกล้องในเด็กต้อง<b>ดมยาสลบ</b>เพราะต้องทำ pneumoperitoneum — local anesthesia เป็นข้อดีของ open repair ในผู้ใหญ่ · จะถูกถ้าชายอายุ 82 ปีมีโรคหัวใจรุนแรงและ inguinal hernia ที่มีอาการ ผ่าตัดแบบเปิดด้วย Lichtenstein"""
+Q["19"]["wrong"]["C"]="""ไม่มีวิธีใดตัดความเสี่ยงต่ออัณฑะได้ทั้งหมด — laparoscopy ลดการจับ cord แต่ยังเกิด testicular atrophy หรือ ascent ได้ · ไม่มีสถานการณ์ใดที่การผ่าตัด hernia ปราศจากความเสี่ยงต่ออัณฑะ เพราะทุกวิธีต้องปิดถุงที่ชิด vas และ vessels"""
+Q["20"]["interp"]="""เด็กหญิง 4 ปี ส่องกล้องซ่อม hernia เย็บไหมรอบขอบ internal ring ด้วยเครื่องมือในท้อง <b>ผูกปมในท้อง</b> รูดปิดแบบหูรูดถุง → ถามชื่อเทคนิค แยก intracorporeal กับ extracorporeal (LPEC) จากตำแหน่งผูกปม"""
+Q["20"]["opinion"]="""เห็นด้วยกับคำตอบ A ความมั่นใจสูง — สไลด์หน้า 9 แบ่ง MIS เป็น LPEC กับ Intracorporeal suture – purse string, N และหน้า 10–11 ลายมือทั้งสองไฟล์ติดป้าย Extracorporeal กับ Intracorporeal แยกชัด · Holcomb 7e: สองเทคนิคได้ผลใกล้เคียงกัน เลือกตามความถนัด"""
+Q["20"]["wrong"]["B"]="""LPEC สอดเข็มผ่านผิวหนังร้อยไหมอ้อม deep ring นอก peritoneum แล้ว<b>ผูกปมนอกช่องท้องใต้ผิวหนัง</b> ต่างจากโจทย์ · จะถูกถ้าเด็กชาย 3 ปีที่ศัลยแพทย์สอดเข็มผ่านผิวหนังขาหนีบ ร้อยไหมรอบ deep ring นอก peritoneum แล้วผูกปมใต้ผิวหนัง"""
+Q["20"]["wrong"]["C"]="""TEP ส่องกล้องใน preperitoneal space <b>ไม่เข้าช่องท้อง</b> วาง mesh ในผู้ใหญ่ ไม่ได้เย็บรอบ internal ring · จะถูกถ้าชาย 52 ปีมี inguinal hernia สองข้าง ศัลยแพทย์ขยาย preperitoneal space ด้วย balloon แล้ววาง mesh โดยไม่เข้าช่องท้อง"""
+Q["20"]["wrong"]["D"]="""TAPP เข้าช่องท้องเหมือนโจทย์ แต่เปิด peritoneal flap แล้ว<b>วาง mesh</b> เป็นเทคนิคผู้ใหญ่ ไม่ใช่รูดปิดด้วยไหม · จะถูกถ้าหญิง 45 ปีมี inguinal hernia ส่องกล้องผ่านช่องท้อง เปิด peritoneum เหนือ deep ring วาง mesh แล้วเย็บปิด peritoneum"""
+save(Q, OUT)

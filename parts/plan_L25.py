@@ -1,4 +1,4 @@
-# สร้าง parts/PLAN_L25.json + parts/L25_orig.json (ประเด็น P1–P80 + มุมโจทย์ 150 ข้อ) · L25 Gut obstruction (Subspe · term 18 ธ.ค. 2026) · แม่แบบ parts/plan_L32.py
+# สร้าง parts/PLAN_L25.json + parts/L25_orig.json (ประเด็น P1–P80 + มุมโจทย์ 150 ข้อ) · L25 Gut obstruction (Subspe · term 18 ธ.ค. 2026) · แม่แบบ parts/plan_L28.py
 import json,random
 P={ # id: (pages, level, desc)
 'P1':([2],'M','bilious vomiting ในทารก = surgical condition จนกว่าจะพิสูจน์ไม่ใช่ · NG content bile > 20 ml = significant'),
@@ -258,14 +258,14 @@ plan={'code':'L25','questions':150,
   'ลายมือ p60 "cecum/appendix อยู่ LUQ" หลัง Ladd → ตำราว่า cecum วางท้องซ้าย (มักซ้ายล่าง LLQ) · ประเด็นหลักคือ appendix ไม่อยู่ RLQ จึงตัดทิ้ง',
   'ลายมือ p39/p33 "barium enema" → ทารกปัจจุบันใช้ water-soluble contrast (ลายมือ p39 เขียนเอง) · Hirschsprung วินิจฉัยแน่นอนด้วย rectal biopsy (ERNICA 2020)',
   'p15 US IHPS > 4 mm / > 16 mm → หลายตำราใช้ ≥ 3 mm และ ≥ 15–17 mm',
-  'p62 peak age 3–8 เดือน · L28 ใช้ 4–9 เดือน · ตำรา 4–9/5–9 เดือน',
+  'p62 peak age 3–8 เดือน · L26 ใช้ 4–9 เดือน · ตำรา 4–9/5–9 เดือน',
   'p69 ความดัน ≤ 120 mmHg 3 ครั้ง → ESPR 2026: ความดันทั่วไป 80–120 mmHg · ทำ delayed repeat ได้ถ้า stable และลดได้บางส่วน',
   'p40 ลายมือ "ถ้ามี 1 ชั้นก็ไม่ใช่ Hirschsprung" → ตำรา: วินิจฉัยด้วย absence ของ ganglion ใน submucosa (suction biopsy) + hypertrophic nerve/calretinin negative',
   'p11 ลายมือ delayed repair "ห่างเกิน 4 vertebra" · immediate "< 2 vertebra" → long-gap ตาม ERNICA ไม่มีนิยามเดียว (มักใช้ > 3 vertebral bodies)',
   'ไม่มีสัญลักษณ์คณะพิมพ์มา/กากบาท → ทุกหน้าเนื้อหา = ต้องรู้ (ยกเว้นรายละเอียด = รอง) · ★ แดง p10 p36 + ★ น้ำเงิน p17 p37 เป็นลายมือ']}
 json.dump(plan,open('/home/claude/ac-mdcu/parts/PLAN_L25.json','w',encoding='utf-8'),ensure_ascii=False,indent=1)
 orig={'id':'L25','title':'L25 Gut obstruction','short':'L25','src':'__L25_Gut_Obstruction_jodx78.pdf (74 หน้า สไลด์ + ลายมือ)','topic':'Pediatric surgery','tags':['Pediatric surgery'],
- 'head':'/* Unit round — L25 Gut obstruction · term (ผู้ใช้สั่ง 18 ธ.ค. 2026) · 150 ข้อ ตามแผนครอบคลุม parts/PLAN_L25.json (80 ประเด็น · สไลด์ 74 หน้า)\n   เฉลยแบบ 78/Gen Sx ตามต้นแบบ L28 · ประกอบด้วย python3 parts/asm_unit.py L25 จาก parts/fill/l25_r*.json (สร้างด้วย parts/l25_common.py) + parts/L25_orig.json (ans/tags จากแผน)\n   case-based ทุกข้อ · kimg = img/l25_p<N>.jpg · notes = parts/notes_L25_pages.py (ถอดครบทุกหน้า parts/notes_pg/L25/) */',
+ 'head':'/* Unit round — L25 Gut obstruction · term (ผู้ใช้สั่ง 18 ธ.ค. 2026) · 150 ข้อ ตามแผนครอบคลุม parts/PLAN_L25.json (80 ประเด็น · สไลด์ 74 หน้า)\n   เฉลยแบบ 78/Gen Sx ตามต้นแบบ L26 · ประกอบด้วย python3 parts/asm_unit.py L25 จาก parts/fill/l25_r*.json (สร้างด้วย parts/l25_common.py) + parts/L25_orig.json (ans/tags จากแผน)\n   case-based ทุกข้อ · kimg = img/l25_p<N>.jpg · notes = parts/notes_L25_pages.py (ถอดครบทุกหน้า parts/notes_pg/L25/) */',
  'QB':[{'n':int(k),'ans':'ABCDE'.index(v['ans']),'tags':v['tags']} for k,v in sorted(qs.items(),key=lambda x:int(x[0]))]}
 json.dump(orig,open('/home/claude/ac-mdcu/parts/L25_orig.json','w',encoding='utf-8'),ensure_ascii=False,indent=1)
 from collections import Counter

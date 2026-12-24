@@ -1,4 +1,4 @@
-# แสดงช่องที่สั้นกว่าเกณฑ์ bitchk พร้อมข้อความ: python3 parts/fill/src_unit/showshort.py parts/fill/l32_rNN.json
+# แสดงช่องที่สั้นกว่าเกณฑ์ bitchk พร้อมข้อความ: python3 parts/fill/src_unit/showshort.py parts/fill/l28_rNN.json
 import json,re,sys
 T=lambda x:len(re.sub(r'<[^>]+>','',x).replace('&lt;','<').replace('&gt;','>').replace('&amp;','&'))
 for k,q in json.load(open(sys.argv[1],encoding='utf-8')).items():

@@ -257,7 +257,7 @@ variants=["หญิง 60 ปีซีสต์ไต Bosniak IIF ตามภ�
 "MRI พบซีสต์ไตสว่างไม่สม่ำเสมอบน fat-saturated T1 ไม่มีส่วนหนา → IIF ตามเกณฑ์ MRI"])
 save(Q, OUT)
 
-# ---------- ตัดความยาว 8 ธ.ค. (ผู้ใช้สั่ง: ยาวเท่า Gen Sx / 78 / L28 ไม่เกิน — เนื้อหา/คำตอบเดิม) ----------
+# ---------- ตัดความยาว 8 ธ.ค. (ผู้ใช้สั่ง: ยาวเท่า Gen Sx / 78 / L26 ไม่เกิน — เนื้อหา/คำตอบเดิม) ----------
 Q["1"]["interp"]="ชาย DM ไข้สูงหนาวสั่น ปวดสีข้าง CVA tenderness ปัสสาวะมี WBC + bacteria · CT ก้อนน้ำ rim enhance + fat stranding → ถามวินิจฉัย · ต้องใช้หลักว่า inflammatory process แสดงเป็น mass-like lesion ได้"
 Q["1"]["why"]="ก้อนไตต้องแยกก่อนว่าเป็น<b>การอักเสบหรือเนื้องอก</b> — ราย&#8203;นี้มี<b>ไข้สูง หนาวสั่น CVA tenderness pyuria + bacteriuria</b> ร่วมกับ<b>เบาหวาน</b> และ CT เป็นก้อน<b>ภายในเป็นน้ำ ผนังหนา enhance เป็นวง (rim enhancement)</b> + <b>perinephric fat stranding</b> = <b>renal abscess</b> · ส่วนใหญ่เป็น<b>ascending infection</b> (E. coli, Klebsiella) จาก pyelonephritis · ในไทยผู้ป่วย DM ที่มีฝีหลายอวัยวะต้องนึกถึง<b>melioidosis</b> · รักษา: IV antibiotic · ก้อน &lt;3 cm มักหายด้วยยา ก้อน ~3–5 cm ขึ้นไปหรือไม่ดีขึ้นใน 48–72 ชม. → <b>percutaneous drainage</b> · ตามภาพจนก้อนหายเพราะ RCC เนื้อตายเลียนแบบได้ · สไลด์หน้า 3 ลายมือเหนือ Inflammatory <b>\"อาจแสดงเป็น mass-like lesion\"</b> และชีทหน้า 3 <b>\"Renal abscess จะมีประวัติการอักเสบ ผู้ป่วยมักเป็นเบาหวานหรือมีการอักเสบที่ไต และมักจะพบเม็ดโลหิตขาวในปัสสาวะ\"</b>"
 Q["1"]["opinion"]="เห็นด้วยกับคำตอบ B ความมั่นใจสูง — ไข้ DM pyuria CVA tenderness และ rim enhancement เป็นภาพ abscess ไม่มีนิ่ว (ตัด XGP) มีผนังหุ้มหนอง (ตัด focal pyelonephritis) · สไลด์หน้า 3 และชีทหน้า 3 สอดคล้องกัน · เกณฑ์เจาะระบาย ~3–5 cm มาจาก Campbell-Walsh-Wein 13e"
