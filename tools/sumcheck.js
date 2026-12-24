@@ -21,6 +21,7 @@ W.SUMM[type].filter(s=>s.vw&&(!only||s.tag===only)).forEach(s=>{const tg=o=>s.vw
   s.groups.forEach(g=>g.sections.forEach(id=>{const x=W.SUMM.MEQS[id];if(!x)return err(`${s.tag}: no section ${id}`);x.members.forEach(m=>{if(byKey[m]&&tg(byKey[m]).includes(s.tag))cov.add(m);});}));
   const mine=its.filter(o=>tg(o).includes(s.tag)),miss=mine.filter(o=>!cov.has(o.key));
   console.log(`[${s.vw}] ${s.tag}: ${s.groups.length} groups · covers ${mine.length-miss.length}/${mine.length}`);if(miss.length)err(`${miss.length} items not in any section: ${miss.map(o=>o.key).join(' , ')}`);});
+const dzCov=new Set();
 const S=W.SUMM[type].filter(s=>!s.vw&&(!only||s.tag===only)),seenTag={};
 S.forEach(s=>{console.log(`${s._file}: tag "${s.tag}"`);
   if(!s.tag||!s.title||!Array.isArray(s.groups))return err('needs tag, title and groups[]');
@@ -38,9 +39,11 @@ S.forEach(s=>{console.log(`${s._file}: tag "${s.tag}"`);
       const txt=[x.trend,...(x.asked||[]),...(x.flow||[]),...(x.pattern||[]),...(x.kw||[]),...(x.ddx||[]),...(x.pearls||[])].join(' ');
       if(/ข้อ\s*\d/.test(txt))err(`${where}: has "ข้อ"+number — say เคส / ข้อย่อย / the rotation instead`);
       if(/<table/i.test(txt))err(`${where}: tables not allowed — use bullets`);});});
+  if(s.dz){s.groups.forEach(g=>g.sections.forEach(x=>{if(!x.ov||!x.ov.ask||!x.ov.ans)err(`section "${x.title}" needs ov:{ask,ans}`);}));cov.forEach(k=>dzCov.add(k));console.log(`  ${s.groups.length} groups · ${nsec} โรค · ${cov.size} ข้อย่อย`);return;}
   const mine=its.filter(o=>o.tags.includes(s.tag)&&(!s.style||o.sty===s.style)),miss=mine.filter(o=>!cov.has(o.key));
   console.log(`  ${s.groups.length} groups · ${nsec} sections · covers ${mine.length-miss.length}/${mine.length} tagged items`);
   if(miss.length)err(`${miss.length} tagged items not in any section: ${miss.map(o=>o.key).join(' , ')}`);});
+if(!only&&W.SUMM[type].some(x=>x.dz)){const L=its.filter(o=>o.sty==='case'),m=L.filter(o=>!dzCov.has(o.key));console.log(`Case รายโรค: covers ${L.length-m.length}/${L.length}`);if(m.length)err(`${m.length} case items not in any disease: ${m.map(o=>o.key).join(' , ')}`);}
 if(!only){const have=new Set(W.SUMM[type].map(s=>s.tag)),c={};its.forEach(o=>o.tags.forEach(t=>c[t]=(c[t]||0)+1));
   const todo=Object.keys(c).filter(t=>!have.has(t));if(todo.length)console.log(`no summary yet (site lists their items automatically): ${todo.map(t=>t+' ('+c[t]+')').join(', ')}`);}
 console.log('bad '+bad);process.exit(bad?1:0);
