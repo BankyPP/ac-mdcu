@@ -7,11 +7,11 @@ def fx(s):
 def text(f,segs,col=None):
     d=D.setdefault(f,pymupdf.open(f));O=[]
     for p,a,b in segs:
-        if 'K403' in f: b-=11
+        if 'K403' in f: a+=6;b-=11
         P=d[p-1];F=[x['rect'] for x in P.get_drawings() if x.get('fill') and x['fill'] not in((1,1,1),(0,0,0)) and 6<x['rect'].height<60 and x['rect'].width<P.rect.width*.9]
         for bl in P.get_text('dict')['blocks']:
             for l in bl.get('lines',[]):
-                t=fx(''.join(s['text'] for s in l['spans'])).strip()
+                t=fx(''.join(s['text'] for s in l['spans'] if 'SFUI' not in s['font'])).strip()
                 y=(l['bbox'][1]+l['bbox'][3])/2
                 if not t or not a+2<=y<=b+4 or t in NAMES: continue
                 r=pymupdf.Rect(l['bbox']);h=any(g.y0<=y<=g.y1 and min(r.x1,g.x1)-max(r.x0,g.x0)>.3*min(r.width,g.width) for g in F)
