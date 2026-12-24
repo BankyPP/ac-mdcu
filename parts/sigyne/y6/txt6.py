@@ -14,7 +14,7 @@ def text(f,segs,col=None):
                 t=fx(''.join(s['text'] for s in l['spans'])).strip()
                 y=(l['bbox'][1]+l['bbox'][3])/2
                 if not t or not a+2<=y<=b+4 or t in NAMES: continue
-                r=pymupdf.Rect(l['bbox']);h=any(not (r&g).is_empty and (r&g).get_area()>.3*min(r.get_area(),g.get_area()) for g in F)
+                r=pymupdf.Rect(l['bbox']);h=any(g.y0<=y<=g.y1 and min(r.x1,g.x1)-max(r.x0,g.x0)>.3*min(r.width,g.width) for g in F)
                 c={s['color'] for s in l['spans'] if s['text'].strip()};red=bool(c&{0xff0000,0xff3131,0xbf63,0xb91c30,0xd5a6bd,0xc27ba0,0xd2f0c5})
                 O.append((p,(1 if col and l['bbox'][0]>col else 0),round(l['bbox'][1]/4),l['bbox'][0],t,h,red))
     O.sort(key=lambda r:r[:4]);S=''
