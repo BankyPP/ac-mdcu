@@ -6,9 +6,9 @@ ov:{ask:"Dx พร้อมเหตุผล → management ละเอีย�
 ans:"<b>HMB จาก adenomyosis (AUB-A)</b> มดลูก globular 12 wk · CBC + TVS, แก้ซีด, <b>LNG-IUS 52 mg</b> เป็นยาตัวแรก, มีบุตรพอ/ไม่ตอบสนอง → <b>total hysterectomy</b>"},
 trend:"ถามสั้นแค่ Dx กับ management แต่ต้องเขียน management ให้ครบทุกขั้น",
 asked:[
-"โจทย์ให้หญิง 42 ปี P2 ทำหมันแล้ว ประจำเดือนมากมา 3 เดือน ปวดประจำเดือน หน้ามืด มดลูก globular 12 wk → Dx ตอบ<b>HMB with secondary dysmenorrhea, suspected adenomyosis (AUB-A) with symptomatic anemia</b>",
-"โจทย์ให้หญิง 43 ปี บุตร 2 คน ทำหมันแล้ว ประจำเดือนมากและนานขึ้น 6 เดือน รอบเท่าเดิม ปัสสาวะบ่อย มดลูก globular 12 wk → Dx พร้อมเหตุผล ตอบ<b>AUB-A จาก adenomyosis (วินิจฉัยทางคลินิก รอ TVS ยืนยัน)</b>",
-"ทั้งสองแบบถาม management ละเอียด → ตอบ<b>ยืนยันด้วย TVS → แก้ซีด → LNG-IUS หรือยา → hysterectomy เมื่อมีบุตรพอหรือยาไม่ได้ผล</b>"],
+"โจทย์ให้หญิง 42 ปี P2 ทำหมันแล้ว ประจำเดือนมากมา 3 เดือน ปวดประจำเดือน หน้ามืด มดลูก globular 12 wk → Dx ตอบ <b>HMB with secondary dysmenorrhea, suspected adenomyosis (AUB-A) with symptomatic anemia</b>",
+"โจทย์ให้หญิง 43 ปี บุตร 2 คน ทำหมันแล้ว ประจำเดือนมากและนานขึ้น 6 เดือน รอบเท่าเดิม ปัสสาวะบ่อย มดลูก globular 12 wk → Dx พร้อมเหตุผล ตอบ <b>AUB-A จาก adenomyosis (วินิจฉัยทางคลินิก รอ TVS ยืนยัน)</b>",
+"ทั้งสองแบบถาม management ละเอียด → ตอบ <b>ยืนยันด้วย TVS → แก้ซีด → LNG-IUS หรือยา → hysterectomy เมื่อมีบุตรพอหรือยาไม่ได้ผล</b>"],
 flow:[
 "<b>ให้ครบในตอนเดียว:</b> อายุ จำนวนบุตร ทำหมัน ลักษณะประจำเดือน และผลตรวจภายใน แล้วถาม Dx ต่อด้วย management โดยไม่มีข้อมูลเพิ่ม",
 "<b>แบบเด่นที่ปวดและซีด:</b> มี dysmenorrhea + หน้ามืดเป็นลม → ต้องใส่ symptomatic anemia ใน Dx และเริ่ม management ที่การประเมินซีด",
@@ -48,10 +48,10 @@ ov:{ask:"Dx → ส่งตรวจ + management ละเอียด โด�
 ans:"<b>Myoma uteri with HMB (AUB-L)</b> ± anemia / infertility · แก้ซีดก่อน · มีบุตรพอ → <b>TAH</b> เก็บรังไข่ได้ · อยากมีบุตร → ตรวจ infertility ทั้งคู่ + <b>myomectomy</b>"},
 trend:"ออกสองหน้า: วัย 45 มีบุตรพอแล้ว กับวัย 25 ที่มีบุตรยากร่วม คำตอบผ่าตัดต่างกัน",
 asked:[
-"โจทย์ให้หญิง 45 ปี P2 ทำหมันแล้ว ประจำเดือน 10 แผ่น/วัน เวียนหัวเป็นลม มดลูกขรุขระ 16 wk → Dx ตอบ<b>myoma uteri with HMB (AUB-L) and symptomatic anemia</b>",
-"เคสเดียวกันถาม investigation + management → ตอบ<b>CBC, UPT, US, เก็บชิ้นเนื้อเยื่อบุ → แก้ซีด → total abdominal hysterectomy</b>",
-"โจทย์ให้หญิง 25 ปี มีบุตรยาก 2 ปี ประจำเดือนมากขึ้น มดลูก 12 wk TVS ก้อน 6 cm ผนังหลัง → Dx ตอบ<b>intramural myoma uteri with HMB and infertility</b>",
-"เคสเดียวกันถาม management → ตอบ<b>คุมเลือดด้วยยาที่ไม่คุมกำเนิด + ตรวจ infertility ทั้งคู่ + myomectomy</b>"],
+"โจทย์ให้หญิง 45 ปี P2 ทำหมันแล้ว ประจำเดือน 10 แผ่น/วัน เวียนหัวเป็นลม มดลูกขรุขระ 16 wk → Dx ตอบ <b>myoma uteri with HMB (AUB-L) and symptomatic anemia</b>",
+"เคสเดียวกันถาม investigation + management → ตอบ <b>CBC, UPT, US, เก็บชิ้นเนื้อเยื่อบุ → แก้ซีด → total abdominal hysterectomy</b>",
+"โจทย์ให้หญิง 25 ปี มีบุตรยาก 2 ปี ประจำเดือนมากขึ้น มดลูก 12 wk TVS ก้อน 6 cm ผนังหลัง → Dx ตอบ <b>intramural myoma uteri with HMB and infertility</b>",
+"เคสเดียวกันถาม management → ตอบ <b>คุมเลือดด้วยยาที่ไม่คุมกำเนิด + ตรวจ infertility ทั้งคู่ + myomectomy</b>"],
 flow:[
 "<b>แบบมีบุตรพอ:</b> ไล่เวลาให้ว่าเลือดมากมา 2 ปี ซีดมา 1 ปี คลำก้อนได้มา 4 เดือน แล้วให้ PV มดลูกขรุขระ 16 wk คลำ adnexa ไม่ได้ → Dx → ส่งตรวจ + management รวมในคำถามเดียว",
 "<b>แบบมีบุตรยาก:</b> ให้ PV และ TVS มาตั้งแต่ต้น ไม่ได้บอกเรื่องปวดประจำเดือนหรือความสัมพันธ์กับโพรงมดลูก → Dx → management ที่ต้องเก็บมดลูก",
@@ -97,12 +97,12 @@ ov:{ask:"ซักประวัติ → DDx 5 โรค → ส่งตร�
 ans:"<b>Endometrial hyperplasia without atypia (AUB-M)</b> + ซีด + อ้วน · จาก unopposed estrogen · <b>LNG-IUS 52 mg</b> หรือ MPA 10–20 mg/วัน ต่อเนื่อง ≥ 6 เดือน + เก็บชิ้นเนื้อซ้ำ ไม่ตัดมดลูกเป็นทางแรก"},
 trend:"เคสที่ถามครบทุกหมวดในเคสเดียว ตั้งแต่ซักประวัติถึงอธิบายผู้ป่วยและสั่งยา",
 asked:[
-"โจทย์ให้หญิง 43 ปี เลือดออก 15 วัน LMP 6 สัปดาห์ก่อน → ซักประวัติเพิ่ม ตอบ<b>ลักษณะเลือด, อาการซีด, การตั้งครรภ์, ยา/โรคเลือด, ปัจจัยเสี่ยงมะเร็งเยื่อบุ</b>",
-"ให้ประวัติทำหมัน อ้วน ซีดเล็กน้อย PV มดลูกปกติ → DDx 5 โรค ตอบ<b>hyperplasia/carcinoma, polyp, submucous myoma, adenomyosis, anovulation</b>",
-"ถามส่งตรวจเพิ่ม → ตอบ<b>UPT, CBC, TVS และ endometrial sampling</b>",
-"ให้ TVS ปกติ + F/C simple hyperplasia without atypia → Dx ตอบ<b>endometrial hyperplasia without atypia (AUB-M) with mild anemia and obesity</b>",
-"ให้อธิบายสาเหตุกับผู้ป่วย → ตอบ<b>เยื่อบุถูกกระตุ้นด้วย estrogen โดยไม่มี progesterone มาต้าน จากความอ้วนและไข่ไม่ตก</b>",
-"ให้เขียนการรักษาพร้อม dose และ route → ตอบ<b>LNG-IUS 52 mg หรือ MPA กิน + เก็บชิ้นเนื้อซ้ำ + iron + ลดน้ำหนัก</b>"],
+"โจทย์ให้หญิง 43 ปี เลือดออก 15 วัน LMP 6 สัปดาห์ก่อน → ซักประวัติเพิ่ม ตอบ <b>ลักษณะเลือด, อาการซีด, การตั้งครรภ์, ยา/โรคเลือด, ปัจจัยเสี่ยงมะเร็งเยื่อบุ</b>",
+"ให้ประวัติทำหมัน อ้วน ซีดเล็กน้อย PV มดลูกปกติ → DDx 5 โรค ตอบ <b>hyperplasia/carcinoma, polyp, submucous myoma, adenomyosis, anovulation</b>",
+"ถามส่งตรวจเพิ่ม → ตอบ <b>UPT, CBC, TVS และ endometrial sampling</b>",
+"ให้ TVS ปกติ + F/C simple hyperplasia without atypia → Dx ตอบ <b>endometrial hyperplasia without atypia (AUB-M) with mild anemia and obesity</b>",
+"ให้อธิบายสาเหตุกับผู้ป่วย → ตอบ <b>เยื่อบุถูกกระตุ้นด้วย estrogen โดยไม่มี progesterone มาต้าน จากความอ้วนและไข่ไม่ตก</b>",
+"ให้เขียนการรักษาพร้อม dose และ route → ตอบ <b>LNG-IUS 52 mg หรือ MPA กิน + เก็บชิ้นเนื้อซ้ำ + iron + ลดน้ำหนัก</b>"],
 flow:[
 "<b>ตอนแรก:</b> ให้แค่อายุ ระยะเวลาเลือดออก และ LMP → ถามซักประวัติ",
 "<b>ตอนสอง:</b> บุตร 3 คน ทำหมันแล้ว spotting 15 วัน ไม่ปวด เดิมรอบสม่ำเสมอ · 83 kg 153 cm ซีดเล็กน้อย · old blood ในช่องคลอด มดลูกปกติ → DDx แล้วส่งตรวจ",

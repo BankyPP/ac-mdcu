@@ -3,8 +3,8 @@ SUMM.push({tag:"pe", title:"Physical examination",
  groups:[{title:"การตรวจครรภ์", sections:[
   {id:"pe-leopold", title:"Obstetric abdominal examination (Leopold maneuvers)", trend:"ลำดับตายตัว ฝึกพูดไปทำไปให้จบใน 5 นาที",
    asked:[
-    "ตรวจครรภ์ให้ครบพร้อมบรรยาย → ตอบ<b>ปัสสาวะก่อน → ดู → fundal height → LG1–4 → FHS เต็ม 1 นาที</b>",
-    "รายงานผล → ตอบ<b>FH เทียบ GA, lie, presentation, หลัง, engagement, FHS + สรุปหนึ่งบรรทัด</b>"],
+    "ตรวจครรภ์ให้ครบพร้อมบรรยาย → ตอบ <b>ปัสสาวะก่อน → ดู → fundal height → LG1–4 → FHS เต็ม 1 นาที</b>",
+    "รายงานผล → ตอบ <b>FH เทียบ GA, lie, presentation, หลัง, engagement, FHS + สรุปหนึ่งบรรทัด</b>"],
    flow:[
     "ล้างมือ ขออนุญาต ทวน GA <b>ให้ปัสสาวะก่อน</b>",
     "นอนหงายศีรษะสูงเล็กน้อย <b>ชันเข่า</b> → ดูหน้าท้อง",

@@ -7,11 +7,11 @@ groups:[
   ans:"<b>Primary amenorrhea + cyclic pain จาก imperforate hymen with hematocolpos</b> (DDx transverse vaginal septum) → pelvic US → <b>cruciate hymenotomy ในห้องผ่าตัด ไม่เจาะดูดด้วยเข็ม</b>"},
  trend:"เคสเดียวกันถูกนำกลับมาใช้ น้ำหนักอยู่ที่ตารางประวัติสองรอบพร้อมเหตุผล",
  asked:[
-  "โจทย์ให้วัยรุ่นปวดท้อง 2 วัน ถามประวัติ + เหตุผล → ตอบ<b>ลักษณะปวด, ปวดเป็นรอบไหม, menarche / LMP, เพศสัมพันธ์, ไข้ / GI / ปัสสาวะ</b> คู่กับโรคที่แยก",
-  "โจทย์ให้ไม่เคยมีประจำเดือน ปวดแบบนี้ 3–4 เดือน เดือนละ 2–3 วัน ถามประวัติต่อ → ตอบ<b>พัฒนาการทางเพศ, อาการกดเบียด, menarche ของแม่และพี่สาว, ผ่าตัดรังไข่ / ฉายรังสี / เคมีบำบัด</b>",
-  "โจทย์ให้แม่และพี่สาวมีประจำเดือนตามวัย ไม่เคยผ่าตัด / รังสี / เคมี ถาม Dx, DDx และความหมายของประวัติ → ตอบ<b>outflow tract obstruction, imperforate hymen มากที่สุด</b> และอธิบายว่าประวัติลดโอกาส constitutional delay กับ POI",
-  "โจทย์ถามตรวจร่างกายที่มองหาและส่งตรวจ → ตอบ<b>Tanner, ก้อนเหนือหัวหน่าว, bluish bulging hymen, rectal exam + UPT, pelvic US, renal US ± MRI</b>",
-  "โจทย์ให้เยื่อสีน้ำเงินโป่งที่ปากช่องคลอด US เลือดคั่ง ถาม Dx + ส่งตรวจ + management + counselling → ตอบ<b>imperforate hymen with hematocolpos → hymenotomy</b>"],
+  "โจทย์ให้วัยรุ่นปวดท้อง 2 วัน ถามประวัติ + เหตุผล → ตอบ <b>ลักษณะปวด, ปวดเป็นรอบไหม, menarche / LMP, เพศสัมพันธ์, ไข้ / GI / ปัสสาวะ</b> คู่กับโรคที่แยก",
+  "โจทย์ให้ไม่เคยมีประจำเดือน ปวดแบบนี้ 3–4 เดือน เดือนละ 2–3 วัน ถามประวัติต่อ → ตอบ <b>พัฒนาการทางเพศ, อาการกดเบียด, menarche ของแม่และพี่สาว, ผ่าตัดรังไข่ / ฉายรังสี / เคมีบำบัด</b>",
+  "โจทย์ให้แม่และพี่สาวมีประจำเดือนตามวัย ไม่เคยผ่าตัด / รังสี / เคมี ถาม Dx, DDx และความหมายของประวัติ → ตอบ <b>outflow tract obstruction, imperforate hymen มากที่สุด</b> และอธิบายว่าประวัติลดโอกาส constitutional delay กับ POI",
+  "โจทย์ถามตรวจร่างกายที่มองหาและส่งตรวจ → ตอบ <b>Tanner, ก้อนเหนือหัวหน่าว, bluish bulging hymen, rectal exam + UPT, pelvic US, renal US ± MRI</b>",
+  "โจทย์ให้เยื่อสีน้ำเงินโป่งที่ปากช่องคลอด US เลือดคั่ง ถาม Dx + ส่งตรวจ + management + counselling → ตอบ <b>imperforate hymen with hematocolpos → hymenotomy</b>"],
  flow:[
   "<b>ตอนแรก:</b> ปวดท้อง 2 วันอย่างเดียว อย่าหยุดที่ไส้ติ่งหรือ torsion ให้ซักกว้าง",
   "<b>ตอนสอง:</b> เฉลยว่าไม่เคยมีประจำเดือนและปวดเป็นรอบ → ซักรอบสองเจาะ primary amenorrhea",
@@ -51,10 +51,10 @@ groups:[
   ans:"<b>Infertility จาก endometriosis, semen ปกติ</b> → <b>TVUS + laparoscopy</b> → ตรวจ ovulation / tube, ผ่าตัดรอยโรค แล้วเลือก <b>COH + IUI หรือ IVF ตามอายุและ stage</b> ไม่ใช้ฮอร์โมนกดไข่"},
  trend:"เคสเดินครบตั้งแต่ประวัติคู่ถึงแผนมีบุตร จุดตัดคือแปล semen ให้ถูกและไม่ให้ OCP",
  asked:[
-  "โจทย์ให้คู่มาคลินิกมีบุตรยาก ถามประวัติเป็นตาราง → ตอบ<b>ระยะเวลา, ความถี่เพศสัมพันธ์, รอบเดือน, อาการ endometriosis, PID / ผ่าตัด, ฝ่ายชาย</b> พร้อมเหตุผล",
-  "โจทย์ให้ dysmenorrhea แย่ลง deep dyspareunia ปวดเชิงกราน ให้เลือก 2 การตรวจ → ตอบ<b>transvaginal ultrasound และ laparoscopy</b>",
-  "โจทย์ให้ volume 2.1 mL, 30 ล้าน/mL, motility 50%, morphology 6%, liquefaction 20 นาที ให้แปลผล → ตอบ<b>normal semen analysis ไม่พบ male factor</b>",
-  "โจทย์ถาม management ต่อ → ตอบ<b>ประเมินฝ่ายหญิงให้ครบ → รักษา endometriosis ด้วยการผ่าตัดเมื่อเหมาะ → IUI / IVF ตามปัจจัย</b>"],
+  "โจทย์ให้คู่มาคลินิกมีบุตรยาก ถามประวัติเป็นตาราง → ตอบ <b>ระยะเวลา, ความถี่เพศสัมพันธ์, รอบเดือน, อาการ endometriosis, PID / ผ่าตัด, ฝ่ายชาย</b> พร้อมเหตุผล",
+  "โจทย์ให้ dysmenorrhea แย่ลง deep dyspareunia ปวดเชิงกราน ให้เลือก 2 การตรวจ → ตอบ <b>transvaginal ultrasound และ laparoscopy</b>",
+  "โจทย์ให้ volume 2.1 mL, 30 ล้าน/mL, motility 50%, morphology 6%, liquefaction 20 นาที ให้แปลผล → ตอบ <b>normal semen analysis ไม่พบ male factor</b>",
+  "โจทย์ถาม management ต่อ → ตอบ <b>ประเมินฝ่ายหญิงให้ครบ → รักษา endometriosis ด้วยการผ่าตัดเมื่อเหมาะ → IUI / IVF ตามปัจจัย</b>"],
  flow:[
   "<b>ตอนแรก:</b> คู่สมรสยังไม่ท้อง → ซักประวัติสองฝ่าย",
   "<b>ตอนสอง:</b> ให้อาการ endometriosis → เลือกการตรวจสำคัญที่สุดสองอย่าง",
@@ -92,10 +92,10 @@ groups:[
   ans:"<b>Late menopausal transition, STRAW+10 stage −1</b> with VMS + GSM → มีมดลูก: <b>estrogen + cyclic progestogen</b> · ตัดมดลูกแล้ว: <b>estrogen อย่างเดียว</b> · ตรวจ TSH/FT4 เพราะ goiter"},
  trend:"ถามลึกถึงเลข stage และการเลือกสูตรฮอร์โมนตามการมีมดลูก",
  asked:[
-  "โจทย์ให้ประจำเดือนทุก 2–3 เดือนมา 6 เดือน ร้อนวูบวาบ เหงื่อกลางคืน ช่องคลอดแห้ง FSH 60 ถาม Dx → ตอบ<b>perimenopause (late menopausal transition) with VMS and GSM + diffuse goiter</b>",
-  "โจทย์ขอเลข STRAW+10 พร้อมเกณฑ์ → ตอบ<b>stage −1: amenorrhea ≥ 60 วัน, FSH ≥ 25 IU/L, มี vasomotor symptoms</b>",
-  "โจทย์ถามหลักการให้ฮอร์โมนในรายนี้ → ตอบ<b>indication → ตัดข้อห้าม → E + P แบบ cyclic เพราะมีมดลูกและยังมีประจำเดือน → ขนาด / ทาง → ติดตาม</b>",
-  "โจทย์สมมติว่าตัดมดลูกแล้ว → ตอบ<b>estrogen-alone ไม่ต้องมี progestogen</b> ยกเว้น endometriosis, subtotal hysterectomy, เคยมี hyperplasia / cancer"],
+  "โจทย์ให้ประจำเดือนทุก 2–3 เดือนมา 6 เดือน ร้อนวูบวาบ เหงื่อกลางคืน ช่องคลอดแห้ง FSH 60 ถาม Dx → ตอบ <b>perimenopause (late menopausal transition) with VMS and GSM + diffuse goiter</b>",
+  "โจทย์ขอเลข STRAW+10 พร้อมเกณฑ์ → ตอบ <b>stage −1: amenorrhea ≥ 60 วัน, FSH ≥ 25 IU/L, มี vasomotor symptoms</b>",
+  "โจทย์ถามหลักการให้ฮอร์โมนในรายนี้ → ตอบ <b>indication → ตัดข้อห้าม → E + P แบบ cyclic เพราะมีมดลูกและยังมีประจำเดือน → ขนาด / ทาง → ติดตาม</b>",
+  "โจทย์สมมติว่าตัดมดลูกแล้ว → ตอบ <b>estrogen-alone ไม่ต้องมี progestogen</b> ยกเว้น endometriosis, subtotal hysterectomy, เคยมี hyperplasia / cancer"],
  flow:[
   "<b>ข้อมูลมาครั้งเดียวครบ:</b> อายุ 50 ปี para 3-0-0-3 ทำหมันแล้ว, อาการ, ต่อมไทรอยด์โต, FSH 60, mammogram BI-RADS 1, EKG ปกติ",
   "<b>ถามไล่ลึก:</b> Dx → stage → หลักฮอร์โมน → เปลี่ยนเงื่อนไขเป็นไม่มีมดลูก"],
@@ -127,8 +127,8 @@ groups:[
   ans:"<b>POP (POP-Q stage __) with cystocele + rectocele</b> + ปัจจัยเสี่ยง → <b>ลดน้ำหนัก เลิกบุหรี่ แก้ท้องผูก เลี่ยงยกของ + Kegel → pessary → anterior / posterior colporrhaphy</b> ไม่ทำ colpocleisis"},
  trend:"ออกเป็น long case สองคำถาม คะแนนอยู่ที่บันไดการรักษาครบขั้น",
  asked:[
-  "โจทย์ให้ cystocele + rectocele พร้อมระยะ cm ถาม Dx → ตอบ<b>pelvic organ prolapse ระบุ POP-Q stage + anterior และ posterior compartment + ปัจจัยเสี่ยง</b>",
-  "โจทย์ถาม management ละเอียด → ตอบ<b>ปรับปัจจัยเสี่ยง → PFMT → pessary → reconstructive surgery ตาม compartment</b>"],
+  "โจทย์ให้ cystocele + rectocele พร้อมระยะ cm ถาม Dx → ตอบ <b>pelvic organ prolapse ระบุ POP-Q stage + anterior และ posterior compartment + ปัจจัยเสี่ยง</b>",
+  "โจทย์ถาม management ละเอียด → ตอบ <b>ปรับปัจจัยเสี่ยง → PFMT → pessary → reconstructive surgery ตาม compartment</b>"],
  flow:[
   "<b>ข้อมูลมาครั้งเดียว:</b> ยกของหนัก BMI 40 สูบบุหรี่ 5 ปี ท้องผูก 2 ปี ปัสสาวะปกติ + ค่าตรวจ prolapse → ถาม Dx",
   "<b>ต่อด้วย management:</b> ให้ร่ายตั้งแต่ conservative จนถึงหลังผ่าตัด"],
@@ -160,9 +160,9 @@ groups:[
   ans:"<b>Consent แยก 3 เรื่อง + เก็บหลักฐานแบบ chain of custody</b> → UPT, HIV / STI baseline → <b>EC ≤ 120 ชม., HIV PEP ≤ 72 ชม. × 28 วัน, ceftriaxone + doxycycline + metronidazole, HBV / Td</b> → OSCC + นัดติดตาม"},
  trend:"สถานการณ์ตรงกับ AC เดิม แต่คำถามย่อยไม่ได้จดไว้ เตรียมให้ครบทั้งสามด้าน",
  asked:[
-  "โจทย์ให้หญิงมาตรวจหลังถูกล่วงละเมิด ถามประวัติ ตรวจ และเก็บหลักฐาน → ตอบ<b>ห้องส่วนตัว + chaperone + consent แยก → ประวัติเหตุการณ์ → ตรวจทั้งตัว → swab ตามชุดหลักฐาน</b>",
-  "โจทย์ถามส่งตรวจและยาป้องกัน → ตอบ<b>baseline UPT, HIV, HBV, HCV, syphilis, GC / CT + EC, STI prophylaxis, HIV PEP, HBV vaccine, Td</b>",
-  "โจทย์ถาม counselling ส่งต่อ กฎหมาย ติดตาม → ตอบ<b>จิตใจ + OSCC + บันทึก / แจ้งความตามความสมัครใจ + นัด 1–2 สัปดาห์, 4–6 สัปดาห์, 3 และ 6 เดือน</b>"],
+  "โจทย์ให้หญิงมาตรวจหลังถูกล่วงละเมิด ถามประวัติ ตรวจ และเก็บหลักฐาน → ตอบ <b>ห้องส่วนตัว + chaperone + consent แยก → ประวัติเหตุการณ์ → ตรวจทั้งตัว → swab ตามชุดหลักฐาน</b>",
+  "โจทย์ถามส่งตรวจและยาป้องกัน → ตอบ <b>baseline UPT, HIV, HBV, HCV, syphilis, GC / CT + EC, STI prophylaxis, HIV PEP, HBV vaccine, Td</b>",
+  "โจทย์ถาม counselling ส่งต่อ กฎหมาย ติดตาม → ตอบ <b>จิตใจ + OSCC + บันทึก / แจ้งความตามความสมัครใจ + นัด 1–2 สัปดาห์, 4–6 สัปดาห์, 3 และ 6 เดือน</b>"],
  flow:[
   "<b>โจทย์เปิด:</b> ถูกล่วงละเมิด เลือดออกเล็กน้อย ปัสสาวะแสบ พบแผลด้านหน้าลำตัว",
   "<b>ลำดับตอบ:</b> ประวัติ / ตรวจ / หลักฐาน → investigation + prophylaxis → counselling + กฎหมาย + ติดตาม"],
@@ -195,9 +195,9 @@ groups:[
   ans:"<b>False ทั้งสามข้อความ</b>: ผิด<b>มาตรา 277 แม้ยินยอม</b> แต่ผู้กระทำเป็นเยาวชนไม่ต้องส่งตำรวจทันที · ผู้ปกครองเรียกค่าเสียหายได้ · กฎหมายปัจจุบันไม่มีเรื่องให้สมรส"},
  trend:"พ่วงท้ายเคส torsion ในวัยรุ่น เป็นถูกผิดที่คะแนนต่อข้อความสูง",
  asked:[
-  "โจทย์ว่าแฟนทำผิดอาญาและต้องถูกส่งสถานีตำรวจทันที → ตอบ<b>False</b> เพราะผิด ม.277 จริง แต่ผู้กระทำอายุ 16 ปีเข้ากระบวนการศาลเยาวชนและครอบครัว ไม่ใช่ส่งตำรวจทันที",
-  "โจทย์ว่าผู้ปกครองเรียกร้องทางแพ่งไม่ได้เพราะทั้งคู่ยินยอม → ตอบ<b>False</b> ความยินยอมของเด็กไม่ลบความผิด เรียกค่าสินไหมฐานละเมิดได้",
-  "โจทย์ว่าศาลเยาวชนอาจให้สมรสโดยมีเงื่อนไขเพื่อลดโทษเพราะอายุใกล้กัน → ตอบ<b>False</b> ตามฉบับแก้ไข พ.ศ. 2562 ซึ่งใช้มาตรการคุ้มครองสวัสดิภาพแทน"],
+  "โจทย์ว่าแฟนทำผิดอาญาและต้องถูกส่งสถานีตำรวจทันที → ตอบ <b>False</b> เพราะผิด ม.277 จริง แต่ผู้กระทำอายุ 16 ปีเข้ากระบวนการศาลเยาวชนและครอบครัว ไม่ใช่ส่งตำรวจทันที",
+  "โจทย์ว่าผู้ปกครองเรียกร้องทางแพ่งไม่ได้เพราะทั้งคู่ยินยอม → ตอบ <b>False</b> ความยินยอมของเด็กไม่ลบความผิด เรียกค่าสินไหมฐานละเมิดได้",
+  "โจทย์ว่าศาลเยาวชนอาจให้สมรสโดยมีเงื่อนไขเพื่อลดโทษเพราะอายุใกล้กัน → ตอบ <b>False</b> ตามฉบับแก้ไข พ.ศ. 2562 ซึ่งใช้มาตรการคุ้มครองสวัสดิภาพแทน"],
  flow:[
   "<b>ที่มา:</b> หลังผ่าตัด torsion แฟนอายุ 16 ปีมาเยี่ยม แม่รู้ว่ามีเพศสัมพันธ์และจะแจ้งความข่มขืน",
   "<b>รูปแบบถาม:</b> ให้ข้อความกฎหมายมาทีละข้อความ ให้ตอบ True / False"],

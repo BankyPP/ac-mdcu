@@ -71,3 +71,8 @@
 - เพิ่ม: ACOG postmenopausal bleeding เม.ย. 2026 (TVS + sampling ทั้งคู่ · อ่านจากบทความสรุป) · JAMA Surgery ต.ค. 2026 BRCA1 55% / BRCA2 24% (มะเร็งรังไข่) · Nexplanon 5 ปี (FDA ม.ค. 2026) · SOGC 461 (2025) · US MEC 2024 โรคตับ
 - ACOG CPU เม.ย. 2026 (เลือดออกหลังหมดประจำเดือน = TVS + ชิ้นเนื้อในคนส่วนใหญ่) แก้ย้อนใน 78C Endometrium 1 · 78D Menopause 4 · 79B Endometrial cancer 1 · YUZU 35.12, 37.1 แล้ว
 - EOTTD/ESGO GTD 2025 · FIGO GTD 2025 · CDC STI 2021 (หูด · HIV)
+
+## เสร็จ 24 ธ.ค. 2026 (ปี 76–77 ครบทั้ง 21 ไฟล์ + High-yield)
+- MCQ 77A 84 · 77B 90 · 77C 79 · 76B 65 · 76C 34 = 352 ข้อ · MEQ 76B/76C 8 เคส + 20 recall · OSCE 76B/C/D 29 สถานี (เปิดแท็บ OSCE ใหม่) · เติมตัวหนา interp/approach เคสเดิม 45 เคส (`kit78/boldcase.py`)
+- High-yield: MCQ 38 หัวข้อเติมปี 76–77 (`BRIEF_HY_OB.md`, `hydump2.js`) · MEQ แท็บ Case = รายโรค 36 โรค ไฟล์ `sum_meq_case_dz-*.js` (dz:1, ov:{ask,ans} · `BRIEF_HY_CASE_DZ.md`) + ภาพรวมทุกโรค (hysum.js) · แท็บ Short answer 8 หัวข้อ · OSCE 8 หัวข้อ (`BRIEF_HY_OB_OSCE.md`)
+- มีไฟล์ใหม่: เพิ่มข้อ → sumcheck จะบอกข้อที่ยังไม่อยู่ในโรคไหน → เติม section เดิมหรือโรคใหม่

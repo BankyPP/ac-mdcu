@@ -7,10 +7,10 @@ groups:[
   ans:"<b>PPROM</b> ยืนยันด้วย sterile speculum + nitrazine/fern (ห้าม PV) · <b>expectant ถึง 34 wk</b> + ampicillin + macrolide 7 วัน + dexamethasone (MgSO4 ถ้าคลอด &lt; 32 wk)"},
  trend:"โจทย์สั้น ถามครบตั้งแต่ซักประวัติถึง management และต่อด้วยไข้กับน้ำคร่ำเหม็นได้",
  asked:[
- "โจทย์ให้ 30–32 wk น้ำไหลทางช่องคลอด → ซักประวัติ: ตอบ<b>ลักษณะน้ำ, อาการติดเชื้อ, เจ็บครรภ์, ลูกดิ้น, เลือดออก, ปัจจัยเสี่ยง, แพ้ยา</b>",
- "โจทย์ให้บอก PE และ lab ที่ใช้วินิจฉัย → ตอบ<b>sterile speculum (น้ำไหลจาก os, pooling) + nitrazine, fern, Nile blue ± U/S</b> และห้าม PV",
- "โจทย์ให้ยืนยันถุงน้ำแตกแล้ว → Dx: ตอบ<b>G1P0 GA 32 wk with preterm premature rupture of membranes</b>",
- "โจทย์ให้ไม่มีไข้ ไม่เจ็บครรภ์ FHR ดี → management: ตอบ<b>expectant ถึง 34 wk + latency antibiotic 7 วัน + dexamethasone</b> พร้อมเกณฑ์ให้คลอด"],
+ "โจทย์ให้ 30–32 wk น้ำไหลทางช่องคลอด → ซักประวัติ: ตอบ <b>ลักษณะน้ำ, อาการติดเชื้อ, เจ็บครรภ์, ลูกดิ้น, เลือดออก, ปัจจัยเสี่ยง, แพ้ยา</b>",
+ "โจทย์ให้บอก PE และ lab ที่ใช้วินิจฉัย → ตอบ <b>sterile speculum (น้ำไหลจาก os, pooling) + nitrazine, fern, Nile blue ± U/S</b> และห้าม PV",
+ "โจทย์ให้ยืนยันถุงน้ำแตกแล้ว → Dx: ตอบ <b>G1P0 GA 32 wk with preterm premature rupture of membranes</b>",
+ "โจทย์ให้ไม่มีไข้ ไม่เจ็บครรภ์ FHR ดี → management: ตอบ <b>expectant ถึง 34 wk + latency antibiotic 7 วัน + dexamethasone</b> พร้อมเกณฑ์ให้คลอด"],
  flow:[
  "<b>แบบ 32 wk ครรภ์แรก:</b> น้ำใสไหลมาก ไม่เจ็บครรภ์ ลูกดิ้นดี → <b>Hx + PE + lab รวมกัน → Dx → management</b> จบ",
  "<b>แบบ 30 wk (ปี 78):</b> <b>Hx → PE + lab → management</b> → 2 วันต่อมาไข้ น้ำเหม็น → กลายเป็น<b>chorioamnionitis</b>"],
@@ -42,9 +42,9 @@ groups:[
   ans:"<b>PPROM 34–36+6 wk, breech</b> · counsel <b>expectant หรือให้คลอด</b> · dexamethasone 1 course ถ้าไม่เคยได้ · <b>ไม่ให้ latency ATB, MgSO4, tocolytic</b> · ท่าก้น = <b>C/S</b>"},
  trend:"ออกคู่กับท่าก้นเสมอ ตั้งใจวัดว่าจำเส้นแบ่ง 34 wk ได้ และเห็นความเสี่ยงสายสะดือย้อย",
  asked:[
- "โจทย์ให้น้ำเดิน 5 ชม. 34–35 wk → ซักประวัติเพิ่ม: ตอบ<b>ลักษณะน้ำ, ไข้, เจ็บครรภ์, ลูกดิ้น, STI, ยากดภูมิ, แพ้ยา</b>",
- "โจทย์ให้บอก PE และ lab → ตอบ<b>sterile speculum + nitrazine/fern/Nile blue + U/S + NST + CBC, UA/UC, GBS swab</b>",
- "โจทย์ให้ 34 wk ท่าก้น fern และ Nile blue positive ไม่มีไข้ → management: ตอบ<b>counsel 2 ทางเลือก + steroid + เฝ้าติดเชื้อ + วางแผน C/S</b>",
+ "โจทย์ให้น้ำเดิน 5 ชม. 34–35 wk → ซักประวัติเพิ่ม: ตอบ <b>ลักษณะน้ำ, ไข้, เจ็บครรภ์, ลูกดิ้น, STI, ยากดภูมิ, แพ้ยา</b>",
+ "โจทย์ให้บอก PE และ lab → ตอบ <b>sterile speculum + nitrazine/fern/Nile blue + U/S + NST + CBC, UA/UC, GBS swab</b>",
+ "โจทย์ให้ 34 wk ท่าก้น fern และ Nile blue positive ไม่มีไข้ → management: ตอบ <b>counsel 2 ทางเลือก + steroid + เฝ้าติดเชื้อ + วางแผน C/S</b>",
  "โจทย์ให้ 35 wk ท่าก้น cervix 4 cm ไม่เจ็บครรภ์ → ตอบโครงเดียวกัน แต่<b>เอนไปทางให้คลอดด้วย C/S</b> เพราะเสี่ยง cord prolapse"],
  flow:[
  "<b>แบบ 34 wk G2P1:</b> ซักประวัติ → ให้ผลตรวจครบ (ท่าก้น น้ำใส ไม่มีไข้) → <b>management</b> จบ",
@@ -69,14 +69,14 @@ groups:[
  "<b>8) ให้คลอดทันทีเมื่อ</b> มีไข้หรือ chorioamnionitis, non-reassuring FHR, abruption, labor, cord prolapse"],
  kw:["PPROM GA 34–36+6 wk","breech presentation","sterile speculum","fern / nitrazine / Nile blue","counselling: expectant vs delivery","dexamethasone single course","ไม่ให้ latency antibiotic","ไม่ให้ MgSO4 / tocolytic","GBS prophylaxis","NST ทุกวัน","cesarean section","เสี่ยง cord prolapse"],
  ddx:["<b>PPROM ก่อน 34 wk</b>: รอเป็นหลัก + <b>ให้ latency antibiotic</b>","<b>Term PROM</b> (≥ 37 wk): <b>ให้คลอด</b> ไม่ต้องให้ steroid","<b>Chorioamnionitis</b>: <b>ไข้ ชีพจรเร็ว น้ำเหม็น</b> → ให้คลอด + ampicillin + gentamicin","<b>ปัสสาวะเล็ด / ตกขาว</b>: speculum <b>ไม่มีน้ำไหลจาก os</b>"],
- pearls:["ลอกสูตร &lt; 34 wk มาใช้ทั้งชุด (<b>latency ATB, MgSO4, tocolytic</b>) = พลาดมากสุด","<b>ลืมพูดถึงท่าก้น</b> ทั้งวิธีคลอดและ cord prolapse","<b>คีย์ปี 77</b>: ไม่ให้ steroid และไม่ต้อง U/S หรือตรวจทารก → เว็บตอบ<b>ให้ 1 course และตรวจทั้งสองอย่าง</b> ตาม RTCOG 2567","<b>คีย์ไฟล์ดำ</b>: dexamethasone q 6 h → เว็บใช้ <b>q 12 h × 4</b>","เขียนเป็น<b>counselling 2 ทางเลือก</b> ปลอดภัยกว่าฟันธงทางเดียว"],
+ pearls:["ลอกสูตร &lt; 34 wk มาใช้ทั้งชุด (<b>latency ATB, MgSO4, tocolytic</b>) = พลาดมากสุด","<b>ลืมพูดถึงท่าก้น</b> ทั้งวิธีคลอดและ cord prolapse","<b>คีย์ปี 77</b>: ไม่ให้ steroid และไม่ต้อง U/S หรือตรวจทารก → เว็บตอบ <b>ให้ 1 course และตรวจทั้งสองอย่าง</b> ตาม RTCOG 2567","<b>คีย์ไฟล์ดำ</b>: dexamethasone q 6 h → เว็บใช้ <b>q 12 h × 4</b>","เขียนเป็น<b>counselling 2 ทางเลือก</b> ปลอดภัยกว่าฟันธงทางเดียว"],
  members:["ไฟล์ดำ||ข้อ 2#1","ไฟล์ดำ||ข้อ 2#2","MDCU77|RoB|MEQ 2#1","MDCU77|RoB|MEQ 2#2","MDCU77|RoB|MEQ 2#3"]}]},
 {title:"ภาวะแทรกซ้อนหลังน้ำเดิน", sections:[
 {id:"dz-chorio", title:"Chorioamnionitis",
  ov:{ask:"PPROM 30 wk รอ 2 วันแล้วไข้ + น้ำเหม็น → Dx + management",
   ans:"<b>PPROM with clinical chorioamnionitis</b> → <b>หยุด expectant ให้คลอดทุกอายุครรภ์</b> + ampicillin + gentamicin ทันที · ทางช่องคลอดก่อน C/S เฉพาะข้อบ่งชี้ · ไม่รอ steroid"},
  trend:"มาเป็นตอนจบของเคส PPROM วัดว่ากล้าเลิก expectant หรือไม่",
- asked:["โจทย์ให้ PPROM 30 wk อยู่ รพ. 2 วัน มีไข้ น้ำคร่ำเหม็น → Dx: ตอบ<b>GA 30 wk with PPROM complicated by clinical chorioamnionitis (intra-amniotic infection)</b>","โจทย์ให้บอก management ต่อ → ตอบ<b>ให้คลอดโดยเร็ว + ampicillin + gentamicin + MgSO4 + แจ้ง NICU</b>"],
+ asked:["โจทย์ให้ PPROM 30 wk อยู่ รพ. 2 วัน มีไข้ น้ำคร่ำเหม็น → Dx: ตอบ <b>GA 30 wk with PPROM complicated by clinical chorioamnionitis (intra-amniotic infection)</b>","โจทย์ให้บอก management ต่อ → ตอบ <b>ให้คลอดโดยเร็ว + ampicillin + gentamicin + MgSO4 + แจ้ง NICU</b>"],
  flow:["<b>ก่อนหน้า:</b> PPROM 30 wk ไม่มีไข้ ไม่เจ็บครรภ์ เลือก expectant ให้ ATB และ steroid","<b>ให้เพิ่ม:</b> 2 วันต่อมาไข้ น้ำคร่ำเหม็น → <b>Dx + management ในคำถามเดียว</b>"],
  pattern:[
  "<b>▶ หาหลักฐานติดเชื้อ</b>",
@@ -99,7 +99,7 @@ groups:[
  ov:{ask:"PPROM 35 wk ท่าก้น เป็นลมในห้องน้ำ BP 80/50 เห็นสายสะดือโผล่ → management",
   ans:"<b>Umbilical cord prolapse + maternal shock</b> (สงสัยรกลอก/trauma) → กู้ชีพแม่ + <b>ยกส่วนนำไม่ให้กดสายสะดือ</b> + <b>emergency C/S ใต้ GA</b> ทำพร้อมกัน"},
  trend:"ตอนจบแบบฉุกเฉินของเคสน้ำเดินท่าก้น วัดการทำหลายอย่างพร้อมกัน",
- asked:["โจทย์ให้ระหว่างรอคลอดเป็นลมในห้องน้ำ BP 80/50 ทารกไม่ดี UC q 5 min สายสะดือโผล่พ้นช่องคลอด → management: ตอบ<b>เรียกทีม → กู้ชีพแม่ + funic decompression → emergency C/S → เตรียม PPH และ NICU</b>"],
+ asked:["โจทย์ให้ระหว่างรอคลอดเป็นลมในห้องน้ำ BP 80/50 ทารกไม่ดี UC q 5 min สายสะดือโผล่พ้นช่องคลอด → management: ตอบ <b>เรียกทีม → กู้ชีพแม่ + funic decompression → emergency C/S → เตรียม PPH และ NICU</b>"],
  flow:["<b>ก่อนหน้า:</b> PPROM 35 wk ท่าก้น cervix 4 cm ยังไม่เจ็บครรภ์ = มี<b>สัญญาณเตือน cord prolapse</b> ครบ","<b>ให้เพิ่ม:</b> เป็นลม BP 80/50 ทารกแย่ เจ็บครรภ์ สายสะดือย้อย → <b>management อย่างเดียว</b> แต่ควรเขียน Dx นำ"],
  pattern:[
  "<b>▶ Dx นำก่อน</b>",

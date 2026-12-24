@@ -11,8 +11,8 @@ SUMM.push({
      "title": "Molar pregnancy อายุ ≥40 + มีบุตรพอ → hysterectomy",
      "trend": "ใส่อายุ 43–45 ปี มีบุตรแล้ว ไม่อยากมีเพิ่ม เพื่อเปลี่ยนคำตอบจาก suction curettage",
      "asked": [
-      "โจทย์ให้ 43–45 ปี มีบุตรพอแล้ว วินิจฉัย hydatidiform mole อาการคงที่ → ตอบ<b>(total abdominal) hysterectomy</b>",
-      "โจทย์ให้ mole ในคนอายุน้อย ยังอยากมีบุตร หรือไม่บอกอายุ / ความต้องการบุตร → ตอบ<b>suction curettage</b>"
+      "โจทย์ให้ 43–45 ปี มีบุตรพอแล้ว วินิจฉัย hydatidiform mole อาการคงที่ → ตอบ <b>(total abdominal) hysterectomy</b>",
+      "โจทย์ให้ mole ในคนอายุน้อย ยังอยากมีบุตร หรือไม่บอกอายุ / ความต้องการบุตร → ตอบ <b>suction curettage</b>"
      ],
      "pattern": [
       "<b>Suction curettage คือวิธีมาตรฐาน</b>ของ mole ทุกขนาดมดลูก (ACOG PB 53 / Williams)",
@@ -38,9 +38,9 @@ SUMM.push({
      "title": "Complete (diploid) vs partial (triploid): karyotype ที่เป็นไปไม่ได้คือ 46,YY",
      "trend": "ให้พยาธิวิทยา + ploidy แล้วถามชนิด หรือถาม karyotype ที่เป็นไปไม่ได้",
      "asked": [
-      "ถาม karyotype ที่<b>เป็นไปไม่ได้</b>ใน molar pregnancy → ตอบ<b>46,YY</b>",
-      "โจทย์ให้ hydropic villi + trophoblast เพิ่มจำนวน + minimal embryonic vessels + <b>diploid</b> → ตอบ<b>complete hydatidiform mole</b>",
-      "โจทย์ให้ trophoblastic proliferation ร่วมกับ amnion, chorion และ embryo ถาม karyotype → ตอบ<b>69,XXY</b> (partial)"
+      "ถาม karyotype ที่<b>เป็นไปไม่ได้</b>ใน molar pregnancy → ตอบ <b>46,YY</b>",
+      "โจทย์ให้ hydropic villi + trophoblast เพิ่มจำนวน + minimal embryonic vessels + <b>diploid</b> → ตอบ <b>complete hydatidiform mole</b>",
+      "โจทย์ให้ trophoblastic proliferation ร่วมกับ amnion, chorion และ embryo ถาม karyotype → ตอบ <b>69,XXY</b> (partial)"
      ],
      "pattern": [
       "<b>Partial mole = triploid 69,XXY</b> (รองลงมา 69,XXX, 69,XYY) จาก dispermy; มี embryo / amnion / fetal tissue, villi 2 กลุ่ม (hydropic + normal), focal trophoblastic hyperplasia, <b>p57 positive</b>, hCG ไม่สูงมาก, เสี่ยง GTN ~1–5%",
@@ -66,10 +66,10 @@ SUMM.push({
      "title": "Mole: ประเมินก่อน → suction curettage → ตาม hCG ทุก 1–2 สัปดาห์",
      "trend": "ถามขั้นแรก วิธีที่ไม่เหมาะ และการติดตามหลังดูด",
      "asked": [
-      "โจทย์ให้อาเจียนมาก hCG สูงมาก snowstorm ถาม initial management → ตอบ<b>metastatic survey</b> (ประเมินก่อนดูด)",
-      "โจทย์ให้ GA 12 สัปดาห์ มดลูกถึงสะดือ เป็น mole ถามวิธีที่<b>เหมาะน้อยที่สุด</b> → ตอบ<b>hysterectomy</b> (ไม่บอกอายุ / ความต้องการบุตร)",
-      "ถามวิธีติดตามหลังดูด mole ที่ไม่มีภาวะแทรกซ้อน → ตอบ<b>serum β-hCG ทุก 1–2 สัปดาห์จนตรวจไม่พบ</b>",
-      "โจทย์ให้มดลูก 20 สัปดาห์หลังดูด mole ถามการดูแลต่อ → ตอบ<b>Both A and B</b> (ตาม hCG + คุมกำเนิด และให้เคมีถ้า hCG ขึ้น)"
+      "โจทย์ให้อาเจียนมาก hCG สูงมาก snowstorm ถาม initial management → ตอบ <b>metastatic survey</b> (ประเมินก่อนดูด)",
+      "โจทย์ให้ GA 12 สัปดาห์ มดลูกถึงสะดือ เป็น mole ถามวิธีที่<b>เหมาะน้อยที่สุด</b> → ตอบ <b>hysterectomy</b> (ไม่บอกอายุ / ความต้องการบุตร)",
+      "ถามวิธีติดตามหลังดูด mole ที่ไม่มีภาวะแทรกซ้อน → ตอบ <b>serum β-hCG ทุก 1–2 สัปดาห์จนตรวจไม่พบ</b>",
+      "โจทย์ให้มดลูก 20 สัปดาห์หลังดูด mole ถามการดูแลต่อ → ตอบ <b>Both A and B</b> (ตาม hCG + คุมกำเนิด และให้เคมีถ้า hCG ขึ้น)"
      ],
      "pattern": [
       "<b>Evaluate ก่อน</b> (ACOG PB 53): quantitative hCG baseline, CBC, blood group และ Rh, LFT / renal function, TFT, coagulation, <b>CXR (metastatic survey)</b>; แก้ภาวะขาดน้ำ / electrolyte ในรายอาเจียนมาก",
@@ -82,7 +82,7 @@ SUMM.push({
      "pearls": [
       "การติดตาม: ช้อยในคีย์ปี 76 คือ ‘ทุก 2 สัปดาห์ hCG และ ultrasound’ เว็บปรับเป็น <b>hCG อย่างเดียวเป็นหลัก</b>; ultrasound ทำเมื่อ hCG ไม่ลงหรือเลือดออก",
       "โน้ตปี 76 ให้ตามรายเดือนครบ 1 ปี ซึ่ง<b>นานกว่าแนวทางปัจจุบัน</b> (FIGO: partial ยืนยันที่ 1 เดือน, complete ตามต่อไม่กี่เดือน)",
-      "Initial management: ผู้จดสองเวอร์ชันตอบต่างกัน (metastatic survey กับ repeat hCG) เว็บตอบ<b>metastatic survey</b>; D&amp;C เพื่อวินิจฉัยและให้เคมีทันทีผิด",
+      "Initial management: ผู้จดสองเวอร์ชันตอบต่างกัน (metastatic survey กับ repeat hCG) เว็บตอบ <b>metastatic survey</b>; D&amp;C เพื่อวินิจฉัยและให้เคมีทันทีผิด",
       "ขูดซ้ำที่ 2 สัปดาห์และ <b>prophylactic methotrexate ไม่ทำเป็นรูทีน</b>"
      ],
      "members": [
@@ -97,8 +97,8 @@ SUMM.push({
      "title": "วินิจฉัย mole: มดลูกโตกว่าอายุครรภ์ + snowstorm",
      "trend": "ให้มดลูกโตกว่าวันที่ + เลือดออกไตรมาสแรก แล้วถามวินิจฉัยหรือการจัดการ",
      "asked": [
-      "โจทย์ให้ LMP 8 สัปดาห์ มดลูก 12 สัปดาห์ + spot bleeding → ตอบ<b>molar pregnancy</b>",
-      "โจทย์ให้ GA 12 สัปดาห์ มดลูกถึงสะดือ US multiple vesicles ไม่มีทารก ถามวิธีที่เหมาะน้อยที่สุด → ตอบ<b>hysterectomy</b>"
+      "โจทย์ให้ LMP 8 สัปดาห์ มดลูก 12 สัปดาห์ + spot bleeding → ตอบ <b>molar pregnancy</b>",
+      "โจทย์ให้ GA 12 สัปดาห์ มดลูกถึงสะดือ US multiple vesicles ไม่มีทารก ถามวิธีที่เหมาะน้อยที่สุด → ตอบ <b>hysterectomy</b>"
      ],
      "pattern": [
       "<b>Complete mole</b>: เลือดออกทางช่องคลอด (พบมากสุด), มดลูกโตกว่าอายุครรภ์, hyperemesis, preeclampsia ก่อน 20 สัปดาห์, hyperthyroidism (hCG กระตุ้น TSH receptor), theca lutein cyst, hCG สูงมาก; US เห็น snowstorm / cluster of grapes / vesicular pattern และไม่มีทารก",
@@ -123,9 +123,9 @@ SUMM.push({
      "title": "Post-molar GTN: plateau 4 ค่า / 3 สัปดาห์, เพิ่ม 3 ค่า / 2 สัปดาห์",
      "trend": "ให้ค่า hCG รายสัปดาห์ หรือถามว่าข้อใดเข้าเกณฑ์ FIGO ต้องนับทั้งจำนวนค่าและช่วงเวลา",
      "asked": [
-      "ถามว่าข้อใดเข้าเกณฑ์ FIGO ของ GTN หลังดูด mole → ตอบ<b>hCG เพิ่ม 20% ใน 3 ค่ารายสัปดาห์ช่วง 2 สัปดาห์</b>",
-      "โจทย์ให้ hCG 100,000 → 5,000 → 5,200 → 5,300 (วันที่ 7, 14, 21) ไม่มีอาการ → ตอบ<b>ติดตาม hCG ต่ออีก 1 สัปดาห์</b>",
-      "โจทย์ให้มดลูก 20 สัปดาห์หลังดูด mole ถามการดูแลต่อ → ตอบ<b>Both A and B</b> (ตาม hCG + คุมกำเนิด และให้เคมีถ้า hCG ขึ้น)"
+      "ถามว่าข้อใดเข้าเกณฑ์ FIGO ของ GTN หลังดูด mole → ตอบ <b>hCG เพิ่ม 20% ใน 3 ค่ารายสัปดาห์ช่วง 2 สัปดาห์</b>",
+      "โจทย์ให้ hCG 100,000 → 5,000 → 5,200 → 5,300 (วันที่ 7, 14, 21) ไม่มีอาการ → ตอบ <b>ติดตาม hCG ต่ออีก 1 สัปดาห์</b>",
+      "โจทย์ให้มดลูก 20 สัปดาห์หลังดูด mole ถามการดูแลต่อ → ตอบ <b>Both A and B</b> (ตาม hCG + คุมกำเนิด และให้เคมีถ้า hCG ขึ้น)"
      ],
      "pattern": [
       "<b>เกณฑ์ post-molar GTN (ACOG PB 53; FIGO 2018 ตรงกันใน 2 ข้อแรก)</b>: (1) hCG plateau — 4 ค่า (±10%) ในช่วง ≥3 สัปดาห์ (วันที่ 1, 7, 14, 21); (2) hCG เพิ่ม &gt;10% — 3 ค่าติดต่อกันในช่วง ≥2 สัปดาห์ (วันที่ 1, 7, 14); (3) histology เป็น choriocarcinoma (ACOG PB 53 ยังมีเกณฑ์ ‘ตรวจพบ hCG นาน ≥6 เดือนหลังขูด’ ด้วย แต่ FIGO 2018 ตัดออก)",
@@ -135,8 +135,8 @@ SUMM.push({
      "pearls": [
       "เห็น hCG ไม่ลงแล้วรีบให้เคมี — plateau ต้องครบ <b>4 ค่า</b> การเพิ่มต้อง <b>&gt;10% ครบ 3 ค่า</b>",
       "hCG ยังตรวจพบที่ 6 สัปดาห์, มดลูกโตกว่าอายุครรภ์ และ hCG &gt;100,000 ก่อนดูด เป็นแค่<b>ปัจจัยเสี่ยงหรือยังไม่ครบเกณฑ์</b> ไม่ใช่การวินิจฉัย",
-      "คีย์ปี 77 เขียน B&gt;A เพราะ A ไม่บอกว่าวัด 4 ครั้ง เว็บตอบ<b>B</b> เช่นกัน แต่เหตุผลหลักคือ A ไม่ได้บอกว่าค่าคงที่",
-      "เคส 5,200 → 5,300: ผู้จดลังเล เว็บตอบ<b>ติดตามต่อ</b> เพราะนับ plateau ได้แค่ 3 ค่าและเพิ่มเพียง ~6%"
+      "คีย์ปี 77 เขียน B&gt;A เพราะ A ไม่บอกว่าวัด 4 ครั้ง เว็บตอบ <b>B</b> เช่นกัน แต่เหตุผลหลักคือ A ไม่ได้บอกว่าค่าคงที่",
+      "เคส 5,200 → 5,300: ผู้จดลังเล เว็บตอบ <b>ติดตามต่อ</b> เพราะนับ plateau ได้แค่ 3 ค่าและเพิ่มเพียง ~6%"
      ],
      "members": [
       "MDCU78|RoB|9",
@@ -154,9 +154,9 @@ SUMM.push({
      "title": "GTN แพร่กระจาย: ตรวจ hCG ก่อน แล้ว staging ห้าม biopsy",
      "trend": "ให้อาการนอกมดลูก (ปอด, vulva) หลังตั้งครรภ์ แล้วถามการตรวจถัดไป",
      "asked": [
-      "โจทย์ให้หลังคลอด 4 เดือน เลือดออก + ไอเป็นเลือด + ก้อนกลมหลายก้อนในปอด → ตอบ<b>serum β-hCG</b>",
-      "โจทย์ให้ประวัติ mole + ก้อนคล้ำ เปราะที่ labia minora → ตอบ<b>serum hCG</b>",
-      "โจทย์ให้สงสัย choriocarcinoma hCG 1,000,000 + cotton ball → ตอบ<b>metastatic workup</b>"
+      "โจทย์ให้หลังคลอด 4 เดือน เลือดออก + ไอเป็นเลือด + ก้อนกลมหลายก้อนในปอด → ตอบ <b>serum β-hCG</b>",
+      "โจทย์ให้ประวัติ mole + ก้อนคล้ำ เปราะที่ labia minora → ตอบ <b>serum hCG</b>",
+      "โจทย์ให้สงสัย choriocarcinoma hCG 1,000,000 + cotton ball → ตอบ <b>metastatic workup</b>"
      ],
      "pattern": [
       "Choriocarcinoma ตามหลังการตั้งครรภ์ได้ทุกชนิด (mole ~50%, abortion, term); หญิงวัยเจริญพันธุ์ที่มีเลือดออกผิดปกติ &gt;6 สัปดาห์หลังคลอด หรือมีก้อนในปอดหลายก้อน → <b>ตรวจ serum β-hCG เสมอ</b>",
@@ -170,7 +170,7 @@ SUMM.push({
      ],
      "pearls": [
       "หลังคลอด + ไอเป็นเลือดแล้วคิด PE / TB — นึกถึง <b>choriocarcinoma</b>; transbronchial biopsy และ sputum AFB เป็นตัวหลอก",
-      "ก้อนที่ vulva: ผู้จดสองเวอร์ชันตอบต่างกัน เว็บตอบ<b>serum hCG</b> เพราะ biopsy เสี่ยงเลือดออกรุนแรง; ถ้า hCG ปกติจึงค่อย biopsy",
+      "ก้อนที่ vulva: ผู้จดสองเวอร์ชันตอบต่างกัน เว็บตอบ <b>serum hCG</b> เพราะ biopsy เสี่ยงเลือดออกรุนแรง; ถ้า hCG ปกติจึงค่อย biopsy",
       "hCG สูงมากแล้วรีบให้เคมี — <b>ต้อง staging ก่อน</b>"
      ],
      "members": [
@@ -189,8 +189,8 @@ SUMM.push({
      "title": "ชนิด GTN จากชิ้นเนื้อ: มี villi = invasive mole, ไม่มี villi + hCG ต่ำ = PSTT",
      "trend": "ให้ histology มาจับคู่ โดยดู villi และชนิดเซลล์ trophoblast",
      "asked": [
-      "โจทย์ให้ complete mole แล้วพบ trophoblast รุกเข้ากล้ามเนื้อมดลูก → ตอบ<b>invasive mole</b>",
-      "โจทย์ให้ 44 ปี ตัดมดลูก ก้อนเปราะมีเลือดออก เป็น intermediate trophoblast ไม่มี villi → ตอบ<b>PSTT</b>"
+      "โจทย์ให้ complete mole แล้วพบ trophoblast รุกเข้ากล้ามเนื้อมดลูก → ตอบ <b>invasive mole</b>",
+      "โจทย์ให้ 44 ปี ตัดมดลูก ก้อนเปราะมีเลือดออก เป็น intermediate trophoblast ไม่มี villi → ตอบ <b>PSTT</b>"
      ],
      "pattern": [
       "<b>Invasive mole</b>: ยังมี hydropic villi + trophoblast บุกรุก myometrium (พบ ~15% หลัง complete mole); ตอบ single-agent chemo ดี",

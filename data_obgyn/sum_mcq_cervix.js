@@ -11,11 +11,11 @@ SUMM.push({
      "title": "AGC / AIS: colposcopy + ECC ก่อน, favor neoplastic หรือไม่เห็นรอยโรค → cold knife conization",
      "trend": "ดูว่าส่องกล้องแล้วหรือยัง: ยัง → colposcopy + ECC; ส่องแล้วไม่พบ → ตัดกรวย",
      "asked": [
-      "โจทย์ให้ 45–48 ปี AGC <b>favor neoplastic</b> ส่องกล้องไม่เห็นรอยโรคหรือเห็น SCJ ไม่ครบ → ตอบ<b>cold knife conization</b>",
-      "โจทย์ให้ 50 ปี AGC ส่องกล้องไม่พบรอยโรค → ตอบ<b>cold knife conization</b>",
-      "โจทย์ให้ 38 ปี Pap = AIS, colposcopy TZ type 3 → ตอบ<b>diagnostic excisional procedure</b>",
-      "โจทย์ให้ 24 ปี <b>AGC-NOS</b> ยังไม่ได้ส่องกล้อง → ตอบ<b>colposcopy + ECC + cervical biopsy</b>",
-      "โจทย์ให้ 55 ปี เลือดออกผิดปกติ ถามข้อบ่งชี้ fractional curettage → ตอบ<b>Pap เป็น AGC</b>"
+      "โจทย์ให้ 45–48 ปี AGC <b>favor neoplastic</b> ส่องกล้องไม่เห็นรอยโรคหรือเห็น SCJ ไม่ครบ → ตอบ <b>cold knife conization</b>",
+      "โจทย์ให้ 50 ปี AGC ส่องกล้องไม่พบรอยโรค → ตอบ <b>cold knife conization</b>",
+      "โจทย์ให้ 38 ปี Pap = AIS, colposcopy TZ type 3 → ตอบ <b>diagnostic excisional procedure</b>",
+      "โจทย์ให้ 24 ปี <b>AGC-NOS</b> ยังไม่ได้ส่องกล้อง → ตอบ <b>colposcopy + ECC + cervical biopsy</b>",
+      "โจทย์ให้ 55 ปี เลือดออกผิดปกติ ถามข้อบ่งชี้ fractional curettage → ตอบ <b>Pap เป็น AGC</b>"
      ],
      "pattern": [
       "<b>ทุก AGC</b> (ยกเว้น atypical endometrial cells): colposcopy + endocervical sampling (ECC) ± biopsy รอยโรค <b>ไม่ว่าผล HPV</b> และไม่ต่างในอายุ &lt;25 ปี; ถ้า <b>อายุ ≥35 ปีหรือมี AUB / อ้วน / anovulation → เพิ่ม endometrial sampling</b>",
@@ -45,9 +45,9 @@ SUMM.push({
      "title": "ผลเบา: ASC-US → HPV, LSIL → colposcopy, NILM + HPV ชนิดอื่น → ซ้ำ 1 ปี",
      "trend": "แยกแนวทางตามระดับผล Pap และชนิด HPV",
      "asked": [
-      "โจทย์ให้ 35 ปี co-test: <b>NILM + HPV ชนิดอื่นที่ไม่ใช่ 16/18</b> บวก → ตอบ<b>co-test ซ้ำ 1 ปี</b>",
-      "โจทย์ให้ 66 ปี ASC-US ผล 3 ปีก่อนปกติ → ตอบ<b>HPV DNA testing</b>",
-      "โจทย์ให้ 35 ปี LSIL ไม่บอกผล HPV → ตอบ<b>colposcopy</b>"
+      "โจทย์ให้ 35 ปี co-test: <b>NILM + HPV ชนิดอื่นที่ไม่ใช่ 16/18</b> บวก → ตอบ <b>co-test ซ้ำ 1 ปี</b>",
+      "โจทย์ให้ 66 ปี ASC-US ผล 3 ปีก่อนปกติ → ตอบ <b>HPV DNA testing</b>",
+      "โจทย์ให้ 35 ปี LSIL ไม่บอกผล HPV → ตอบ <b>colposcopy</b>"
      ],
      "pattern": [
       "<b>ASC-US ≥25 ปี</b>: HPV testing (reflex) เป็น preferred (ACOG / ASCCP) — HPV positive → colposcopy; HPV negative → ตรวจ HPV-based ซ้ำที่ 3 ปี (ASCCP 2019; ASCCP 2012 เดิมให้ 5 ปี); ทางเลือก repeat cytology 12 เดือน หรือ colposcopy ทันที; <b>อายุ 21–24</b>: repeat cytology 12 เดือน",
@@ -72,7 +72,7 @@ SUMM.push({
      "title": "Pap = HSIL → colposcopy + biopsy",
      "trend": "ถามขั้นถัดไปตรง ๆ ช้อยหลอกคือ repeat Pap, HPV, LEEP, hysterectomy",
      "asked": [
-      "โจทย์ให้ 35–38 ปี Pap = HSIL ไม่ตั้งครรภ์ → ตอบ<b>colposcopy + biopsy</b>"
+      "โจทย์ให้ 35–38 ปี Pap = HSIL ไม่ตั้งครรภ์ → ตอบ <b>colposcopy + biopsy</b>"
      ],
      "pattern": [
       "<b>HSIL = colposcopy + biopsy ทุกราย</b> (ความเสี่ยง CIN2+ ราว 50–70%, invasive ca ~1–2%); ห้าม repeat cytology, ห้ามตรวจ HPV แล้วรอ, ไม่ข้ามไปตัดมดลูก",
@@ -82,7 +82,7 @@ SUMM.push({
       "Schiller’s test + biopsy คือวิธีเก่า <b>ไม่ใช่คำตอบ</b>"
      ],
      "pearls": [
-      "LEEP ทันทีทำได้ตาม ASCCP เมื่อเสี่ยงสูงมาก แต่ถ้าช้อยมี colposcopy + biopsy ให้ตอบ<b>colposcopy + biopsy</b>"
+      "LEEP ทันทีทำได้ตาม ASCCP เมื่อเสี่ยงสูงมาก แต่ถ้าช้อยมี colposcopy + biopsy ให้ตอบ <b>colposcopy + biopsy</b>"
      ],
      "members": [
       "MDCU79|RoB|Gyn Cervical screening 1",
@@ -94,8 +94,8 @@ SUMM.push({
      "title": "CIN 2/3: ตัดกรวยเมื่อ TZ type 3 หรือผลเซลล์กับชิ้นเนื้อขัดกัน",
      "trend": "ถามว่าตัดกรวยเพื่ออะไร หรือเมื่อไร",
      "asked": [
-      "โจทย์ให้ 55 ปี HSIL, TZ type 3, biopsy = chronic cervicitis → ตอบ<b>cold knife conization</b>",
-      "โจทย์ให้ 45 ปี HSIL, TZ type 2, biopsy = CIN3, ECC ลบ ถามเหตุผลที่ทำ cold knife conization → ตอบ<b>รักษา CIN3 ที่ยืนยันแล้ว</b>"
+      "โจทย์ให้ 55 ปี HSIL, TZ type 3, biopsy = chronic cervicitis → ตอบ <b>cold knife conization</b>",
+      "โจทย์ให้ 45 ปี HSIL, TZ type 2, biopsy = CIN3, ECC ลบ ถามเหตุผลที่ทำ cold knife conization → ตอบ <b>รักษา CIN3 ที่ยืนยันแล้ว</b>"
      ],
      "pattern": [
       "<b>CIN3 (HSIL) ต้องรักษาทุกราย</b> (ยกเว้นตั้งครรภ์): รักษาด้วย excision (LEEP / CKC) หรือ ablation ตาม ASCCP 2019 (ACOG รับรอง) — excision ได้ margin และตัด occult invasion; ablation (cryo / thermal) ทำได้เมื่อ TZ เห็นครบ (type 1–2), ECC negative, ไม่สงสัย glandular หรือ invasive; <b>hysterectomy ไม่ใช่การรักษาแรก</b>",
@@ -119,7 +119,7 @@ SUMM.push({
      "title": "ผลแทรกซ้อนของ LEEP: cervical incompetence และปากมดลูกตีบ",
      "trend": "ถามผลระยะยาวของการตัดปากมดลูก",
      "asked": [
-      "ถาม complication / long-term effect ของ LEEP → ตอบ<b>cervical incompetence (± stricture)</b>"
+      "ถาม complication / long-term effect ของ LEEP → ตอบ <b>cervical incompetence (± stricture)</b>"
      ],
      "pattern": [
       "ตัด stroma ออก → ปากมดลูกสั้นและรับแรงได้น้อยลง → <b>cervical insufficiency, แท้งไตรมาส 2, คลอดก่อนกำหนด, PPROM</b>; ยิ่งลึก &gt;10 mm หรือทำซ้ำยิ่งเสี่ยง",
@@ -141,7 +141,7 @@ SUMM.push({
      "title": "Precancer ของมะเร็งปากมดลูก = CIN 2/3 (histology) ไม่ใช่ผลเซลล์",
      "trend": "ปน cytology กับ histology ในช้อย",
      "asked": [
-      "ถาม precancerous lesion ของมะเร็งปากมดลูก → ตอบ<b>CIN 2</b>"
+      "ถาม precancerous lesion ของมะเร็งปากมดลูก → ตอบ <b>CIN 2</b>"
      ],
      "pattern": [
       "Precancer ของ squamous ca = <b>CIN</b> (histology): CIN1 ≈ LSIL, <b>CIN2 / CIN3 ≈ HSIL</b> ต้องรักษา; AIS = precancer ของ adenocarcinoma",
@@ -149,7 +149,7 @@ SUMM.push({
       "HPV 16 / 18 ติดต่อเนื่อง → CIN → invasive ใช้เวลาเฉลี่ย 10–15 ปี; <b>CIN grade ไม่ใช่ FIGO stage</b> (CIN3 = carcinoma in situ ไม่นับเป็น stage ใน FIGO ปัจจุบัน)"
      ],
      "pearls": [
-      "ช้อยมีทั้ง CIN 2 และ CIN III ซึ่งเป็น precancer ทั้งคู่ ผู้จดทั้งสองเวอร์ชันและเว็บตอบ<b>CIN 2</b> (ความมั่นใจปานกลาง)",
+      "ช้อยมีทั้ง CIN 2 และ CIN III ซึ่งเป็น precancer ทั้งคู่ ผู้จดทั้งสองเวอร์ชันและเว็บตอบ <b>CIN 2</b> (ความมั่นใจปานกลาง)",
       "ASC, AGC, ASC-US เป็น<b>ผลเซลล์</b> ไม่ใช่รอยโรค"
      ],
      "members": [
@@ -166,10 +166,10 @@ SUMM.push({
      "title": "เห็นก้อนที่ปากมดลูก → biopsy ทันที; อาการแรกคือเลือดออกผิดปกติ",
      "trend": "เห็นก้อนแล้วถามขั้นถัดไป ตำแหน่งตัด หรืออาการนำ",
      "asked": [
-      "โจทย์ให้ก้อนที่ปากมดลูก (1.5 cm contact bleeding / friable mass) ถามขั้นถัดไป → ตอบ<b>punch biopsy ก้อนทันที</b>",
-      "ถาม early sign ที่พบบ่อยที่สุดของมะเร็งปากมดลูก → ตอบ<b>abnormal vaginal bleeding</b>",
-      "โจทย์ให้ก้อน cauliflower 3 cm มี necrosis ถามตำแหน่ง biopsy → ตอบ<b>ก้อนพร้อมเนื้อดีข้างเคียง</b>",
-      "โจทย์ให้ GA 8 สัปดาห์ เลือดออก 1 สัปดาห์ พบแผล → ตอบ<b>cervical biopsy</b>"
+      "โจทย์ให้ก้อนที่ปากมดลูก (1.5 cm contact bleeding / friable mass) ถามขั้นถัดไป → ตอบ <b>punch biopsy ก้อนทันที</b>",
+      "ถาม early sign ที่พบบ่อยที่สุดของมะเร็งปากมดลูก → ตอบ <b>abnormal vaginal bleeding</b>",
+      "โจทย์ให้ก้อน cauliflower 3 cm มี necrosis ถามตำแหน่ง biopsy → ตอบ <b>ก้อนพร้อมเนื้อดีข้างเคียง</b>",
+      "โจทย์ให้ GA 8 สัปดาห์ เลือดออก 1 สัปดาห์ พบแผล → ตอบ <b>cervical biopsy</b>"
      ],
      "pattern": [
       "<b>Gross lesion ที่สงสัยมะเร็ง → biopsy ทันที</b> ไม่ต้องรอ Pap / colposcopy (Pap ลบเทียมได้เมื่อมี necrosis / เลือดออก)",
@@ -198,9 +198,9 @@ SUMM.push({
      "title": "FIGO 2018 มะเร็งปากมดลูก: IIB / IIIB / IIIC และ IVB",
      "trend": "แยกระยะด้วย pelvic wall และ node แล้วจับคู่การรักษา",
      "asked": [
-      "โจทย์ให้ parametrium ลามแต่<b>ไม่ถึงผนังเชิงกราน</b> + external iliac node โตสงสัยแพร่กระจาย → ตอบ<b>IIIC</b>",
-      "โจทย์ให้เลือดออกหลังร่วมเพศ ก้อนลาม<b>ถึง pelvic wall</b> ถามระยะและการรักษา → ตอบ<b>IIIB, concurrent chemoradiation</b>",
-      "โจทย์ให้ก้อนถึง pelvic side wall + left supraclavicular node โต ถามการตรวจเพื่อ staging → ตอบ<b>lymph node biopsy</b>"
+      "โจทย์ให้ parametrium ลามแต่<b>ไม่ถึงผนังเชิงกราน</b> + external iliac node โตสงสัยแพร่กระจาย → ตอบ <b>IIIC</b>",
+      "โจทย์ให้เลือดออกหลังร่วมเพศ ก้อนลาม<b>ถึง pelvic wall</b> ถามระยะและการรักษา → ตอบ <b>IIIB, concurrent chemoradiation</b>",
+      "โจทย์ให้ก้อนถึง pelvic side wall + left supraclavicular node โต ถามการตรวจเพื่อ staging → ตอบ <b>lymph node biopsy</b>"
      ],
      "pattern": [
       "<b>FIGO 2018</b>: I = จำกัดที่ cervix (IA1 &lt;3 mm, IA2 3–&lt;5 mm, IB1 ≥5 mm และ &lt;2 cm, IB2 ≥2–&lt;4 cm, IB3 ≥4 cm); II = เลย uterus ไม่ถึง pelvic wall / lower 1/3 vagina (IIA ไม่มี parametrium, IIB parametrium); III = lower 1/3 vagina (IIIA) และ / หรือ pelvic wall / hydronephrosis (IIIB) หรือ node (IIIC1 pelvic, IIIC2 para-aortic); IVA = bladder / rectum; IVB = distant",
@@ -214,7 +214,7 @@ SUMM.push({
       "IIIB คู่กับ radical hysterectomy เป็นช้อยหลอก — <b>ตั้งแต่ IIB ใช้ CCRT</b>",
       "ก้อนถึงผนังเชิงกรานเป็น IIIB แล้วจึงไม่สนใจ supraclavicular node — ถ้าชิ้นเนื้อบวกเป็น <b>IVB</b> แผนรักษาเปลี่ยน",
       "Pelvic brim ไม่ใช่เกณฑ์ stage — คำตัดสินคือ <b>pelvic wall หรือ hydronephrosis</b>",
-      "Supraclavicular node: ผู้จดเวอร์ชันหนึ่งลังเลกับ CT เว็บตอบ<b>lymph node biopsy</b> เพราะต้องยืนยันด้วยชิ้นเนื้อ"
+      "Supraclavicular node: ผู้จดเวอร์ชันหนึ่งลังเลกับ CT เว็บตอบ <b>lymph node biopsy</b> เพราะต้องยืนยันด้วยชิ้นเนื้อ"
      ],
      "members": [
       "YUZU||35.4",
@@ -228,7 +228,7 @@ SUMM.push({
      "title": "มะเร็งปากมดลูกระยะต้น: ร่างกายพร้อม → ผ่าตัด",
      "trend": "ถามคำแนะนำในคนสูงอายุที่มีโรคประจำตัว",
      "asked": [
-      "โจทย์ให้ 60 ปี HT + DM มะเร็งระยะต้น 7 mm ถามคำแนะนำ → ตอบ<b>ผ่าตัด เพราะร่างกายพร้อม</b>"
+      "โจทย์ให้ 60 ปี HT + DM มะเร็งระยะต้น 7 mm ถามคำแนะนำ → ตอบ <b>ผ่าตัด เพราะร่างกายพร้อม</b>"
      ],
      "pattern": [
       "‘Microinvasive’ (IA) หมายถึงลึก ≤5 mm; ตัวเลข <b>7 mm ลึก = IB1</b> (FIGO 2018) ไม่ใช่ microinvasive จริง",
@@ -254,9 +254,9 @@ SUMM.push({
      "title": "คัดกรอง: เริ่ม 21 ปี (ACS 25), หยุดหลัง 65 ปีเมื่อผลปกติครบ, HIV ปีละครั้ง",
      "trend": "ถามว่าใครยังไม่ต้องตรวจ ใครหยุดได้ และความถี่ในกลุ่มพิเศษ",
      "asked": [
-      "โจทย์ให้ 18 ปี แข็งแรง ขอตรวจคัดกรอง → ตอบ<b>ยังไม่ต้องตรวจตอนนี้</b>",
-      "ถามว่าใครไม่ต้องคัดกรอง (ACOG / USPSTF) → ตอบ<b>70 ปี ผลปกติสม่ำเสมอตั้งแต่ 60</b>",
-      "โจทย์ให้ HIV ตรวจทุก 6 เดือน ปกติ 2 ครั้งติด ถามครั้งต่อไป → ตอบ<b>1 ปี</b>"
+      "โจทย์ให้ 18 ปี แข็งแรง ขอตรวจคัดกรอง → ตอบ <b>ยังไม่ต้องตรวจตอนนี้</b>",
+      "ถามว่าใครไม่ต้องคัดกรอง (ACOG / USPSTF) → ตอบ <b>70 ปี ผลปกติสม่ำเสมอตั้งแต่ 60</b>",
+      "โจทย์ให้ HIV ตรวจทุก 6 เดือน ปกติ 2 ครั้งติด ถามครั้งต่อไป → ตอบ <b>1 ปี</b>"
      ],
      "pattern": [
       "<b>ACOG (Screening for Cervical Cancer, เม.ย. 2026)</b>: &lt;21 ปี ไม่คัดกรอง; 21–29 ปี cytology ทุก 3 ปี; 30–65 ปี primary hrHPV ทุก 5 ปี (preferred), cotest ทุก 5 ปี (เมื่อไม่มี primary HPV หรือผู้ป่วยเลือก), cytology ทุก 3 ปี (เมื่อไม่มี HPV); self-collected hrHPV ทุก 3 ปีได้เมื่อมีระบบแจ้งผลและติดตาม; USPSTF 2018: cytology ทุก 3 ปี / hrHPV ทุก 5 ปี / cotest ทุก 5 ปี; ACS 2020 (tier 3, มีฉบับปรับปรุง ธ.ค. 2025) เริ่ม 25 ปี primary HPV ทุก 5 ปี; ไทย (สิทธิประโยชน์): HPV DNA ในหญิง 30–60 ปี ทุก 5 ปี (self-sampling ได้)",
@@ -282,8 +282,8 @@ SUMM.push({
      "title": "Pap smear: fix ทันทีใน 95% ethanol 30 นาที, หล่อลื่นด้วยน้ำ",
      "trend": "ถามความเข้มข้นแอลกอฮอล์และห้ามปล่อยแห้ง",
      "asked": [
-      "ถามวิธีเตรียมสไลด์ conventional Pap ที่ถูก → ตอบ<b>fix ใน 95% ethanol นาน 30 นาที</b> (ไม่ปล่อยแห้งก่อน)",
-      "ถามสารหล่อลื่น bivalve speculum ตอนเก็บเซลล์ → ตอบ<b>tap water</b>"
+      "ถามวิธีเตรียมสไลด์ conventional Pap ที่ถูก → ตอบ <b>fix ใน 95% ethanol นาน 30 นาที</b> (ไม่ปล่อยแห้งก่อน)",
+      "ถามสารหล่อลื่น bivalve speculum ตอนเก็บเซลล์ → ตอบ <b>tap water</b>"
      ],
      "pattern": [
       "<b>หล่อลื่น speculum ด้วยน้ำอุ่น / NSS</b> ไม่ใช้เจล KY, Vaseline หรือสารฆ่าเชื้อ (เคลือบเซลล์ เกิด artifact); ถ้าจำเป็นให้เจลบางเฉพาะ blade ด้านนอก",
@@ -306,8 +306,8 @@ SUMM.push({
      "title": "Punch biopsy ปากมดลูก: ไม่ต้องใช้ยาชา ไม่ต้องเตรียม",
      "trend": "ถามการระงับปวดหรือการเตรียม คำตอบไปทางเดียวกัน",
      "asked": [
-      "ถามวิธีระงับปวดของ cervical punch biopsy → ตอบ<b>no anesthesia used</b>",
-      "ถามการเตรียมก่อน cervical punch biopsy → ตอบ<b>nothing</b>"
+      "ถามวิธีระงับปวดของ cervical punch biopsy → ตอบ <b>no anesthesia used</b>",
+      "ถามการเตรียมก่อน cervical punch biopsy → ตอบ <b>nothing</b>"
      ],
      "pattern": [
       "Punch biopsy ที่ <b>ectocervix ไม่ต้องให้ยาชา / ไม่ต้องเตรียมพิเศษ</b> ตามตำราดั้งเดิมและคีย์ผู้จด (ปลายประสาทรับปวดน้อย หัตถการเร็ว และการฉีดยาชาเองเจ็บ); แต่ <b>ACOG Clinical Consensus (พ.ค. 2025)</b> ให้เสนอการระงับปวดแก่ผู้ป่วยในหัตถการ in-office และระบุว่า lidocaine spray / ฉีด อาจลดปวด biopsy ได้ (ใช้เวลาเพิ่ม); ทางเลือก: lidocaine spray / gel, 1% lidocaine ที่ขอบรอยโรค, NSAID ก่อนทำ",
@@ -316,7 +316,7 @@ SUMM.push({
       "ตั้งครรภ์: ตัด biopsy ได้เมื่อสงสัยมะเร็ง แต่<b>ห้าม ECC</b>"
      ],
      "pearls": [
-      "ผู้จดเวอร์ชันหนึ่งวง no anesthesia แต่ไฮไลต์ paracervical block เว็บตอบ<b>no anesthesia</b> — paracervical block เป็นของ LEEP / conization / ขูดมดลูก",
+      "ผู้จดเวอร์ชันหนึ่งวง no anesthesia แต่ไฮไลต์ paracervical block เว็บตอบ <b>no anesthesia</b> — paracervical block เป็นของ LEEP / conization / ขูดมดลูก",
       "ACOG 2025 ให้<b>เสนอการระงับปวด</b>ได้ ถ้าโจทย์อ้างแนวทางนี้ ช้อย local anesthesia ก็มีเหตุผล"
      ],
      "members": [
@@ -329,7 +329,7 @@ SUMM.push({
      "title": "VIA บวกที่ปฐมภูมิ → ส่งต่อสูตินรีแพทย์",
      "trend": "คำว่า local health center คือตัวชี้คำตอบ",
      "asked": [
-      "โจทย์ให้ 35 ปี VIA พบรอยขาวหนาที่ปากมดลูก ที่ศูนย์สุขภาพชุมชน → ตอบ<b>refer to gynecologist</b>"
+      "โจทย์ให้ 35 ปี VIA พบรอยขาวหนาที่ปากมดลูก ที่ศูนย์สุขภาพชุมชน → ตอบ <b>refer to gynecologist</b>"
      ],
      "pattern": [
       "VIA: ทาน้ำส้มสายชู 3–5% นาน 1 นาที → <b>positive</b> เมื่อเห็นรอยขาวทึบชัดติดกับ SCJ",
@@ -350,7 +350,7 @@ SUMM.push({
      "title": "HPV vaccine: วัยรุ่น 17 ปียังไม่เคยฉีด → ฉีด",
      "trend": "ถามวัยรุ่นว่าควรทำอะไร คำตอบคือวัคซีนไม่ใช่คัดกรอง",
      "asked": [
-      "โจทย์ให้ 17 ปี ยังไม่เคยฉีด HPV vaccine → ตอบ<b>HPV vaccination</b>"
+      "โจทย์ให้ 17 ปี ยังไม่เคยฉีด HPV vaccine → ตอบ <b>HPV vaccination</b>"
      ],
      "pattern": [
       "ACOG CO 704 (2017, ยึด ACIP): <b>routine 11–12 ปี</b> (เริ่มได้ที่ 9 ปี), catch-up ถึง 26 ปี, 27–45 ปี shared decision",
@@ -375,8 +375,8 @@ SUMM.push({
      "title": "Nabothian cyst: ถุงใสที่ปากมดลูก ไม่ต้องรักษา",
      "trend": "ถุงน้ำที่ anterior lip ของปากมดลูก ถามวินิจฉัย",
      "asked": [
-      "โจทย์ให้ถุงผิวเรียบขาวเหลืองใส 8 mm ที่ปากมดลูก ผลคัดกรองปกติ → ตอบ<b>Nabothian cyst</b>",
-      "โจทย์ให้ถุง 5 cm ที่ anterior lip หญิง 40 ปี → ตอบ<b>Nabothian cyst</b>"
+      "โจทย์ให้ถุงผิวเรียบขาวเหลืองใส 8 mm ที่ปากมดลูก ผลคัดกรองปกติ → ตอบ <b>Nabothian cyst</b>",
+      "โจทย์ให้ถุง 5 cm ที่ anterior lip หญิง 40 ปี → ตอบ <b>Nabothian cyst</b>"
      ],
      "pattern": [
       "<b>Nabothian cyst</b> = retention cyst จาก squamous metaplasia ใน transformation zone ปิดรูต่อมเมือก endocervical gland; ผิวเรียบ ขาว-เหลืองโปร่งแสง อาจมีเส้นเลือดเล็กผ่าน ไม่มีอาการ → <b>ไม่ต้องรักษา</b>",
@@ -397,7 +397,7 @@ SUMM.push({
      "title": "หูดที่ปากมดลูก: excision สำเร็จสูงและกลับซ้ำต่ำ",
      "trend": "ก้อน cauliflower ในหญิงอายุน้อยที่คัน ต้องแยกหูดกับมะเร็ง",
      "asked": [
-      "โจทย์ให้ 25 ปี คัน พบก้อนคล้ายดอกกะหล่ำที่ปากมดลูก ถามวิธีที่สำเร็จสูงสุดและกลับซ้ำต่ำสุด → ตอบ<b>excision</b>"
+      "โจทย์ให้ 25 ปี คัน พบก้อนคล้ายดอกกะหล่ำที่ปากมดลูก ถามวิธีที่สำเร็จสูงสุดและกลับซ้ำต่ำสุด → ตอบ <b>excision</b>"
      ],
      "pattern": [
       "Condyloma acuminata: HPV 6 / 11; หูดที่ปากมดลูกต้อง <b>biopsy ยืนยันก่อน</b> เพื่อแยก CIN / มะเร็ง",
@@ -407,7 +407,7 @@ SUMM.push({
       "ไม่มีวิธีกำจัดไวรัส <b>กลับเป็นซ้ำได้</b>; HPV vaccine 4 / 9 สายพันธุ์ป้องกันหูด"
      ],
      "pearls": [
-      "ผู้จดสองเวอร์ชันตอบ LEEP กับ excision เว็บตอบ<b>excision</b> (ความมั่นใจปานกลาง) เพราะได้ชิ้นเนื้อแยกมะเร็งด้วย",
+      "ผู้จดสองเวอร์ชันตอบ LEEP กับ excision เว็บตอบ <b>excision</b> (ความมั่นใจปานกลาง) เพราะได้ชิ้นเนื้อแยกมะเร็งด้วย",
       "Laser เป็นตัวหลอก — ถ้าถามหูดทั่วไปและมีช้อย <b>electrosurgery</b> วิธีนั้นกลับซ้ำน้อยที่สุด ไม่ใช่ laser"
      ],
      "members": [

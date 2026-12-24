@@ -6,13 +6,13 @@ ov:{ask:"Risk จากใบ ANC / ซักประวัติเพิ่�
 ans:"<b>Preeclampsia with severe features</b> (BP ≥ 160/110) → <b>MgSO4 4–6 g IV แล้ว 1–2 g/h</b> + labetalol/hydralazine/nifedipine → GA ≥ 34 wk <b>ให้คลอดหลัง stabilize</b> · C/S ตามข้อบ่งชี้ · ห้าม ergot"},
 trend:"ให้ BP สูงมาก + โปรตีน แต่ไม่มีอาการ แล้วถาม Dx กับ management ยาว ตัวแปรที่เปลี่ยนคือ GA, ท่าเด็ก, FGR และการไม่ฝากครรภ์",
 asked:[
-"โจทย์ให้ไม่เคยฝากครรภ์ มาครั้งแรก 37 wk ถาม risk → ตอบ<b>unbooked/late ANC: ไม่มี lab, GA ไม่แน่นอน, ไม่ได้คัดกรอง GDM/anomaly, ไม่ได้วัคซีน</b> + ความเสี่ยงที่เห็นในใบ",
-"โจทย์ให้เจ็บครรภ์ 39 wk ถามประวัติเพิ่ม → ตอบ<b>labor, อาการ severe preeclampsia, ซีด/หัวใจ, OB history, โรคประจำตัว</b>",
-"โจทย์ให้เวียนหัว ไม่มีตามัว/จุกลิ้นปี่ ถาม PE + lab → ตอบ<b>วัด BP ซ้ำ, DTR, ปอด, ครรภ์ + PV; CBC, urine protein, lab ANC ที่ขาด, lab HELLP</b>",
-"โจทย์ให้ BP 170/120 protein 2+ ถาม Dx → ตอบ<b>G1P0 GA 39 wk in labor with preeclampsia with severe features, no ANC until 37 wk</b>",
-"โจทย์ให้ 34 wk ฝากครรภ์ครั้งแรก BP 160/120 protein 4+ เจ็บครรภ์ cervix 2 cm ท่าก้น ถาม Dx → ตอบ<b>preeclampsia with severe features + preterm labor + breech</b>",
-"โจทย์ให้ 35 ปี ท้องแรก 35 wk BP 180/120 albumin 4+ มดลูกไม่โต 1 เดือน ถาม Dx → ตอบ<b>preeclampsia with severe features + suspected FGR + advanced maternal age</b>",
-"โจทย์ให้ BP 170/110 ที่ปลายครรภ์ ถาม management → ตอบ<b>MgSO4 + ลด BP + ประเมินแม่ลูก + ให้คลอด</b>"],
+"โจทย์ให้ไม่เคยฝากครรภ์ มาครั้งแรก 37 wk ถาม risk → ตอบ <b>unbooked/late ANC: ไม่มี lab, GA ไม่แน่นอน, ไม่ได้คัดกรอง GDM/anomaly, ไม่ได้วัคซีน</b> + ความเสี่ยงที่เห็นในใบ",
+"โจทย์ให้เจ็บครรภ์ 39 wk ถามประวัติเพิ่ม → ตอบ <b>labor, อาการ severe preeclampsia, ซีด/หัวใจ, OB history, โรคประจำตัว</b>",
+"โจทย์ให้เวียนหัว ไม่มีตามัว/จุกลิ้นปี่ ถาม PE + lab → ตอบ <b>วัด BP ซ้ำ, DTR, ปอด, ครรภ์ + PV; CBC, urine protein, lab ANC ที่ขาด, lab HELLP</b>",
+"โจทย์ให้ BP 170/120 protein 2+ ถาม Dx → ตอบ <b>G1P0 GA 39 wk in labor with preeclampsia with severe features, no ANC until 37 wk</b>",
+"โจทย์ให้ 34 wk ฝากครรภ์ครั้งแรก BP 160/120 protein 4+ เจ็บครรภ์ cervix 2 cm ท่าก้น ถาม Dx → ตอบ <b>preeclampsia with severe features + preterm labor + breech</b>",
+"โจทย์ให้ 35 ปี ท้องแรก 35 wk BP 180/120 albumin 4+ มดลูกไม่โต 1 เดือน ถาม Dx → ตอบ <b>preeclampsia with severe features + suspected FGR + advanced maternal age</b>",
+"โจทย์ให้ BP 170/110 ที่ปลายครรภ์ ถาม management → ตอบ <b>MgSO4 + ลด BP + ประเมินแม่ลูก + ให้คลอด</b>"],
 flow:[
 "<b>แบบไม่ฝากครรภ์ถึง term</b>: ANC แรก 37 wk → risk → 39 wk เจ็บครรภ์ → ประวัติ → เวียนหัว → PE/lab → BP 170/120 protein 2+ → Dx, management",
 "<b>แบบ 34 wk ท่าก้น</b>: ให้ข้อมูลครบในย่อหน้าเดียว (contraction q 4–5 นาที, cervix 2 cm 80%, ท่าก้น, DTR 2+) → Dx แล้ว management ละเอียด → จบที่ <b>C/S เพราะท่าก้น</b>",
@@ -37,10 +37,10 @@ ov:{ask:"Lab ใน ANC แรก → problem list → แผนดูแล 3 t
 ans:"<b>Chronic HT with superimposed preeclampsia</b> → baseline UPCR/Cr/platelet, หยุด ACEi/ARB, <b>aspirin 81 mg</b> · 34 wk + severe → <b>MgSO4 + ลด BP + คลอดหลัง stabilize</b>; ไม่ severe → เฝ้าถึง 37 wk"},
 trend:"เคสเดินตามอายุครรภ์ตั้งแต่ ANC แรกถึง 34 wk เน้นการวางแผนมากกว่าการวินิจฉัย",
 asked:[
-"โจทย์ให้ chronic HT มาฝากครรภ์ไตรมาสแรก ถาม investigation → ตอบ<b>BP ซ้ำ, CBC, BUN/Cr, electrolyte, AST/ALT, UPCR ± 24-h urine protein, EKG ± echo, dating U/S</b>",
-"โจทย์ให้ผล lab ปกติ ถาม problem list → ตอบ<b>chronic HT ไม่มี end-organ damage + เสี่ยง superimposed, FGR, abruption, preterm + ยาที่ต้องเปลี่ยน + ต้องให้ aspirin</b>",
-"โจทย์ถาม management ไตรมาส 1, 2, 3 → ตอบ<b>T1 baseline + aspirin + เปลี่ยนยา · T2 BP + anomaly scan + คัด superimposed · T3 growth + NST + กำหนดคลอด</b>",
-"โจทย์ให้ 34 wk มี superimposed preeclampsia ถาม investigation และ management → ตอบ<b>แยก severe หรือไม่ severe ก่อน</b> แล้ววางแผนสองทาง"],
+"โจทย์ให้ chronic HT มาฝากครรภ์ไตรมาสแรก ถาม investigation → ตอบ <b>BP ซ้ำ, CBC, BUN/Cr, electrolyte, AST/ALT, UPCR ± 24-h urine protein, EKG ± echo, dating U/S</b>",
+"โจทย์ให้ผล lab ปกติ ถาม problem list → ตอบ <b>chronic HT ไม่มี end-organ damage + เสี่ยง superimposed, FGR, abruption, preterm + ยาที่ต้องเปลี่ยน + ต้องให้ aspirin</b>",
+"โจทย์ถาม management ไตรมาส 1, 2, 3 → ตอบ <b>T1 baseline + aspirin + เปลี่ยนยา · T2 BP + anomaly scan + คัด superimposed · T3 growth + NST + กำหนดคลอด</b>",
+"โจทย์ให้ 34 wk มี superimposed preeclampsia ถาม investigation และ management → ตอบ <b>แยก severe หรือไม่ severe ก่อน</b> แล้ววางแผนสองทาง"],
 flow:[
 "<b>ไตรมาสแรก</b>: chronic HT มา ANC แรก → ถาม lab → ให้ผล (BP 150/95, UPCR &lt; 0.3, lab/EKG ปกติ ซึ่ง<b>เว็บแต่งเติม</b>) → ถาม problem list และแผนสามไตรมาส",
 "<b>34 wk</b>: มาด้วยอาการ superimposed preeclampsia โดยผู้จดจำค่าไม่ได้ → ถาม investigation + management จึงต้องเขียน <b>ทั้งกรณี severe และไม่ severe</b>"],
@@ -63,8 +63,8 @@ ov:{ask:"VDRL reactive 1:8 anti-HIV ลบ → สาเหตุ 5 อย่า
 ans:"<b>ถือเป็น syphilis จนกว่าจะพิสูจน์ว่าไม่ใช่</b> · อื่น ๆ = biological false positive (ครรภ์, SLE/APS, ติดเชื้ออื่น, IVDU) → ยืนยันด้วย <b>treponemal test (TPHA/TPPA/FTA-ABS)</b> + ตรวจคู่"},
 trend:"เป็นตอนแทรกกลางเคสฝากครรภ์ ถามสั้นแบบ list ไม่ได้ถามการรักษา",
 asked:[
-"โจทย์ให้ VDRL reactive 1:8, anti-HIV ลบ ที่ 12 wk ถามสาเหตุ 5 อย่าง → ตอบ<b>syphilis · pregnancy (BFP) · autoimmune · การติดเชื้ออื่น · IV drug use/มะเร็ง/วัคซีน/lab error</b>",
-"โจทย์ถาม investigation to confirm → ตอบ<b>treponemal test: TPHA, TPPA, FTA-ABS หรือ EIA/CIA</b>"],
+"โจทย์ให้ VDRL reactive 1:8, anti-HIV ลบ ที่ 12 wk ถามสาเหตุ 5 อย่าง → ตอบ <b>syphilis · pregnancy (BFP) · autoimmune · การติดเชื้ออื่น · IV drug use/มะเร็ง/วัคซีน/lab error</b>",
+"โจทย์ถาม investigation to confirm → ตอบ <b>treponemal test: TPHA, TPPA, FTA-ABS หรือ EIA/CIA</b>"],
 flow:["<b>แทรกในเคสยาว</b>: hyperemesis ต้นครรภ์ → 12 wk U/S ทารกเดี่ยวมีชีวิต + ผล ANC <b>VDRL 1:8</b> → สาเหตุ 5 อย่าง → ตรวจยืนยัน → เคสไปต่อที่ preeclampsia"],
 pattern:[
 "<b>สาเหตุ 5 อย่าง</b>: 1) <b>Syphilis (true positive)</b> primary/secondary/early latent 2) pregnancy = biological false positive 3) autoimmune: SLE, APS, RA, Sjögren 4) ติดเชื้ออื่น: hepatitis B/C, EBV, varicella, TB, leprosy, malaria, leptospirosis, yaws/pinta/bejel 5) IV drug use, สูงอายุ, มะเร็ง, เพิ่งได้วัคซีน, lab error",
@@ -81,8 +81,8 @@ ov:{ask:"Dx + ภาวะที่น่าจะเกิดร่วม → m
 ans:"<b>Preeclampsia with severe features + probable abruptio placentae, active labor</b> → MgSO4, ลด BP, G/M + <b>coag/fibrinogen (DIC)</b>, EFM → <b>ARM คลอดทางช่องคลอด</b> ไม่เร่ง oxytocin · ห้าม ergot"},
 trend:"สองโรคซ้อนในคนเดียว ต้องจับ abruption จากมดลูกหดถี่ + เลือดออก แล้วเขียน management ครอบทั้งคู่",
 asked:[
-"โจทย์ให้ 37 wk ปวดท้องถี่ เลือดออก BP 150/110 contraction ทุก 1:45 นาที ถาม Dx และภาวะร่วม → ตอบ<b>G2P1 GA 37 wk active phase with preeclampsia with severe features + probable abruptio placentae</b>",
-"โจทย์ถาม management ถึงหลังคลอด → ตอบ<b>MgSO4 + ลด BP + เตรียมเลือด/แก้ DIC + EFM + ARM คลอดทางช่องคลอด + กัน PPH ด้วย oxytocin</b>"],
+"โจทย์ให้ 37 wk ปวดท้องถี่ เลือดออก BP 150/110 contraction ทุก 1:45 นาที ถาม Dx และภาวะร่วม → ตอบ <b>G2P1 GA 37 wk active phase with preeclampsia with severe features + probable abruptio placentae</b>",
+"โจทย์ถาม management ถึงหลังคลอด → ตอบ <b>MgSO4 + ลด BP + เตรียมเลือด/แก้ DIC + EFM + ARM คลอดทางช่องคลอด + กัน PPH ด้วย oxytocin</b>"],
 flow:["<b>ให้ข้อมูลครบทีเดียว</b>: 37 ปี G2P1 ฝากครรภ์สม่ำเสมอ U/S 24 wk ปกติ → ปวดท้องถี่ + เลือดออก ลูกดิ้นดี ไม่มีอาการเตือน BP 150/110 FHR 156 cervix 5 cm 80% station 0 ถุงน้ำตึง protein 1+ → ถาม Dx + ภาวะร่วม → management ถึงหลังคลอด"],
 pattern:[
 "<b>เขียน Dx</b>: G2P1 GA 37 wk in active phase of labor with <b>preeclampsia with severe features</b> (DBP 110) with second-half bleeding, <b>probably abruptio placentae</b> · เหตุผล: เลือดออก + ปวด + contraction ถี่และแรง + BP สูง",
@@ -101,8 +101,8 @@ ov:{ask:"Approach เหนื่อยง่าย + diastolic murmur → manag
 ans:"<b>Rheumatic mitral stenosis, NYHA II</b> → echo + cardiologist, <b>β-blocker</b> ± furosemide · <b>คลอดทางช่องคลอด + epidural + ช่วยคลอดระยะที่ 2</b> · เฝ้า 24–72 ชม. หลังคลอด ห้าม ergot"},
 trend:"ให้เสียงหัวใจมาตรง ๆ แล้วถามวิธีคิดกับแผนครบสามช่วง",
 asked:[
-"โจทย์ให้ 26 wk เหนื่อยง่าย + mid-diastolic rumbling murmur ที่ apex ถาม approach → ตอบ<b>diastolic murmur = pathologic → mitral stenosis จาก rheumatic heart disease → ยืนยันด้วย echo</b>",
-"โจทย์ถาม management 3 ช่วง → ตอบ<b>antepartum คุม HR/น้ำ · intrapartum ลดการเบ่ง · postpartum ระวัง pulmonary edema</b>"],
+"โจทย์ให้ 26 wk เหนื่อยง่าย + mid-diastolic rumbling murmur ที่ apex ถาม approach → ตอบ <b>diastolic murmur = pathologic → mitral stenosis จาก rheumatic heart disease → ยืนยันด้วย echo</b>",
+"โจทย์ถาม management 3 ช่วง → ตอบ <b>antepartum คุม HR/น้ำ · intrapartum ลดการเบ่ง · postpartum ระวัง pulmonary edema</b>"],
 flow:["<b>เคสเดียวสองคำถาม</b>: 36 ปี G2P1 ฝากครรภ์ครั้งแรก 26 wk งานบ้านเบา ๆ ก็เหนื่อยกว่าปกติ แต่อาบน้ำแปรงฟันได้ → approach to diagnosis → management ก่อน/ระหว่าง/หลังคลอด โดย<b>ไม่ให้ผล echo</b>"],
 pattern:[
 "<b>Approach</b>: เหนื่อยในครรภ์ → physiologic หรือ pathologic (หัวใจ ปอด anemia thyroid) → <b>diastolic murmur เป็น pathologic เสมอ</b> → mid-diastolic rumble ที่ apex = mitral stenosis → สาเหตุหลัก rheumatic",

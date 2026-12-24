@@ -4,8 +4,8 @@ SUMM.push({tag:"proc", title:"Procedure",
  {title:"ห้องคลอด", sections:[
   {id:"proc-shoulder", title:"Shoulder dystocia", trend:"เหตุฉุกเฉินที่ให้คะแนนการสั่งทีมเสียงดังพอ ๆ กับท่าที่ทำ",
    asked:[
-    "ศีรษะคลอดแล้วหดกลับแนบฝีเย็บ ไหล่ไม่ตาม → สาธิตการช่วยพร้อมสั่งทีม → ตอบ<b>ประกาศ shoulder dystocia → เรียกคน จับเวลา → McRoberts + suprapubic pressure → หมุนไหล่ → คลอดแขนหลัง</b>",
-    "ดูแลแม่และทารกหลังคลอด → ตอบ<b>หา brachial plexus/clavicle injury ในทารก + PPH และแผลฉีกในแม่ + บันทึกเวลาและลำดับท่า</b>"],
+    "ศีรษะคลอดแล้วหดกลับแนบฝีเย็บ ไหล่ไม่ตาม → สาธิตการช่วยพร้อมสั่งทีม → ตอบ <b>ประกาศ shoulder dystocia → เรียกคน จับเวลา → McRoberts + suprapubic pressure → หมุนไหล่ → คลอดแขนหลัง</b>",
+    "ดูแลแม่และทารกหลังคลอด → ตอบ <b>หา brachial plexus/clavicle injury ในทารก + PPH และแผลฉีกในแม่ + บันทึกเวลาและลำดับท่า</b>"],
    flow:[
     "เห็น <b>turtle sign</b> → ประกาศ เรียกคน จับเวลา",
     "บอกแม่<b>หยุดเบ่ง</b> เลื่อนก้นมาขอบเตียง สวนปัสสาวะ",
@@ -33,8 +33,8 @@ SUMM.push({tag:"proc", title:"Procedure",
    members:["MDCU76|RoC|7#1","MDCU76|RoC|7#2"]},
   {id:"proc-breech", title:"Assisted vaginal breech delivery", trend:"วัดว่ารู้จังหวะมือ: รอถึงสะดือก่อนแล้วจึงช่วย",
    asked:[
-    "หุ่นท่าก้น ให้ nerve block ทายา ปูผ้าแล้ว → ช่วยคลอดพร้อมบรรยาย → ตอบ<b>ไม่ดึงจนสะดือพ้น → Pinard → Løvset → Mauriceau–Smellie–Veit + suprapubic pressure</b>",
-    "ตัวออกแล้วศีรษะไม่ตาม → ตอบ<b>เรียกช่วย + MSV ซ้ำ → Piper forceps · ปากมดลูกรัดศีรษะ → Dührssen incision</b>"],
+    "หุ่นท่าก้น ให้ nerve block ทายา ปูผ้าแล้ว → ช่วยคลอดพร้อมบรรยาย → ตอบ <b>ไม่ดึงจนสะดือพ้น → Pinard → Løvset → Mauriceau–Smellie–Veit + suprapubic pressure</b>",
+    "ตัวออกแล้วศีรษะไม่ตาม → ตอบ <b>เรียกช่วย + MSV ซ้ำ → Piper forceps · ปากมดลูกรัดศีรษะ → Dührssen incision</b>"],
    flow:[
     "เรียกทีม ยืนยัน<b>ปากมดลูกเปิดหมด</b> กระเพาะปัสสาวะว่าง FHR ปกติ",
     "<b>Hands off</b> ถึงสะดือ ให้แม่เบ่งเอง",
@@ -63,8 +63,8 @@ SUMM.push({tag:"proc", title:"Procedure",
    members:["MDCU76|RoB|2#1","MDCU76|RoB|2#2"]},
   {id:"proc-placenta", title:"Manual removal of placenta", trend:"คะแนนอยู่ที่ขั้นเตรียม มือที่กด fundus และการตรวจรกหลังออก",
    asked:[
-    "รกไม่คลอด 40 นาที เลือดออก 600 mL → สาธิตบนหุ่น → ตอบ<b>manual removal: มือหนึ่งกด fundus อีกมือเลาะด้วยสันมือ นำออกครั้งเดียว แล้วสำรวจโพรงมดลูก</b>",
-    "เขียน order หลังล้วงรก → ตอบ<b>oxytocin drip + antibiotic ครั้งเดียว + เฝ้า V/S, uterine tone, bleeding ตามเวลา</b>"],
+    "รกไม่คลอด 40 นาที เลือดออก 600 mL → สาธิตบนหุ่น → ตอบ <b>manual removal: มือหนึ่งกด fundus อีกมือเลาะด้วยสันมือ นำออกครั้งเดียว แล้วสำรวจโพรงมดลูก</b>",
+    "เขียน order หลังล้วงรก → ตอบ <b>oxytocin drip + antibiotic ครั้งเดียว + เฝ้า V/S, uterine tone, bleeding ตามเวลา</b>"],
    flow:[
     "บอกข้อบ่งชี้ <b>retained placenta &gt; 30 นาที</b> → เรียกทีม consent",
     "IV 2 เส้น จองเลือด <b>ระงับความรู้สึก antibiotic สวนปัสสาวะ</b>",
@@ -96,8 +96,8 @@ SUMM.push({tag:"proc", title:"Procedure",
  {title:"หัตถการทางช่องคลอดและโพรงมดลูก", sections:[
   {id:"proc-fb", title:"Vaginal foreign body removal", trend:"หัตถการเดียวที่ออกซ้ำสอง Ro ลำดับมือเหมือนกันทุกครั้ง",
    asked:[
-    "หุ่นมีแป้งเลอะหรือมีของค้างในช่องคลอด → สาธิตเอาออก → ตอบ<b>speculum → เช็ดให้เห็น → คีบใต้การมองเห็น → ตรวจซ้ำทุก fornix</b>",
-    "ดูแลต่อและคำแนะนำ → ตอบ<b>ไม่ต้องให้ antibiotic ทุกราย + ตรวจ STI ตามเสี่ยง + สัญญาณ toxic shock + วิธีป้องกันซ้ำ</b>"],
+    "หุ่นมีแป้งเลอะหรือมีของค้างในช่องคลอด → สาธิตเอาออก → ตอบ <b>speculum → เช็ดให้เห็น → คีบใต้การมองเห็น → ตรวจซ้ำทุก fornix</b>",
+    "ดูแลต่อและคำแนะนำ → ตอบ <b>ไม่ต้องให้ antibiotic ทุกราย + ตรวจ STI ตามเสี่ยง + สัญญาณ toxic shock + วิธีป้องกันซ้ำ</b>"],
    flow:[
     "ถามชนิด จำนวน เวลา → <b>V/S คัด toxic shock</b>",
     "<b>Consent + chaperone</b> ปัสสาวะทิ้ง lithotomy",
@@ -127,8 +127,8 @@ SUMM.push({tag:"proc", title:"Procedure",
    members:["MDCU76|RoC|9#1","MDCU76|RoC|9#2","MDCU76|RoD|1c#1","MDCU76|RoD|1c#2"]},
   {id:"proc-fc", title:"Fractional curettage", trend:"จุดตัดคะแนนคือขูดคอมดลูกก่อน sound และแยก 2 ขวด",
    asked:[
-    "หุ่นทายา ปูผ้าแล้ว → ทำ fractional curettage ทีละขั้น → ตอบ<b>PV → ECC → sound → dilate → curette → แยก 2 ขวด</b>",
-    "ภาวะแทรกซ้อนและคำแนะนำก่อนกลับ → ตอบ<b>มดลูกทะลุ เลือดออก ติดเชื้อ + อาการที่ต้องกลับมา + นัดฟังผลชิ้นเนื้อ</b>"],
+    "หุ่นทายา ปูผ้าแล้ว → ทำ fractional curettage ทีละขั้น → ตอบ <b>PV → ECC → sound → dilate → curette → แยก 2 ขวด</b>",
+    "ภาวะแทรกซ้อนและคำแนะนำก่อนกลับ → ตอบ <b>มดลูกทะลุ เลือดออก ติดเชื้อ + อาการที่ต้องกลับมา + นัดฟังผลชิ้นเนื้อ</b>"],
    flow:[
     "ทวนชื่อ consent แพ้ยา ไม่ท้อง ปัสสาวะทิ้ง <b>เตรียม formalin 2 ขวด</b>",
     "<b>PV</b> บอกขนาดและทิศมดลูก → เปลี่ยนถุงมือ",
@@ -156,8 +156,8 @@ SUMM.push({tag:"proc", title:"Procedure",
    members:["MDCU76|RoB|1#1","MDCU76|RoB|1#2"]},
   {id:"proc-iud", title:"Copper IUD insertion", trend:"พูดว่า “แกนนิ่ง ดึงท่อ” ให้ examiner ได้ยิน · การให้คำปรึกษาเรื่องห่วงอยู่ในหัวข้อ Counseling",
    asked:[
-    "สาธิตใส่ห่วงบนหุ่น → ตอบ<b>PV → antiseptic → tenaculum → sound → withdrawal technique → ตัดสาย</b>",
-    "คำแนะนำหลังใส่ → ตอบ<b>อายุห่วง + อาการปกติ + คลำสาย + นัด 4–6 สัปดาห์ + PAINS</b>"],
+    "สาธิตใส่ห่วงบนหุ่น → ตอบ <b>PV → antiseptic → tenaculum → sound → withdrawal technique → ตัดสาย</b>",
+    "คำแนะนำหลังใส่ → ตอบ <b>อายุห่วง + อาการปกติ + คลำสาย + นัด 4–6 สัปดาห์ + PAINS</b>"],
    flow:[
     "Consent <b>ถามข้อห้าม UPT</b> ปัสสาวะทิ้ง ตรวจซอง",
     "<b>PV</b> → เปลี่ยนถุงมือปลอดเชื้อ",
@@ -186,8 +186,8 @@ SUMM.push({tag:"proc", title:"Procedure",
    members:["MDCU76|RoD|1b#1","MDCU76|RoD|1b#2"]},
   {id:"proc-packing", title:"Vaginal packing", trend:"หัตถการซื้อเวลา ต้องพูดเรื่อง Foley นับก๊อซ และเวลาเอาออกเสมอ",
    asked:[
-    "เลือดซึมจากก้อนที่ปากมดลูก เย็บไม่ได้ → สาธิต pack → ตอบ<b>ก๊อซผืนยาวผืนเดียว อัดจาก fornix ออกมาเป็นชั้น เหลือปลาย + Foley</b>",
-    "Order และแผนหลัง pack → ตอบ<b>เฝ้า V/S กับเลือดซึม + เอาออกใน 24 ชม. ไม่เกิน 48 ชม. + รักษาสาเหตุ</b>"],
+    "เลือดซึมจากก้อนที่ปากมดลูก เย็บไม่ได้ → สาธิต pack → ตอบ <b>ก๊อซผืนยาวผืนเดียว อัดจาก fornix ออกมาเป็นชั้น เหลือปลาย + Foley</b>",
+    "Order และแผนหลัง pack → ตอบ <b>เฝ้า V/S กับเลือดซึม + เอาออกใน 24 ชม. ไม่เกิน 48 ชม. + รักษาสาเหตุ</b>"],
    flow:[
     "ประเมิน V/S <b>IV 2 เส้น CBC, coag, G/M</b> ยาแก้ปวด consent",
     "ถามแพ้ iodine และยาละลายลิ่มเลือด → <b>Foley</b>",

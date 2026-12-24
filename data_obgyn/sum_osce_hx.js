@@ -3,9 +3,9 @@ SUMM.push({tag:"hx", title:"History taking",
  groups:[{title:"นรีเวช", sections:[
   {id:"hx-prolapse", title:"Pelvic organ prolapse (POP)", trend:"คนไข้จำลองเปลี่ยนคำตอบ ต้องถามเจาะเป็นสถานการณ์แล้วทวน",
    asked:[
-    "หญิง 60 ปี มีก้อนนอกช่องคลอด → ซักประวัติ → ตอบ<b>ลักษณะก้อน + ปัสสาวะ + ขับถ่าย + การคลอด/หมดระดู + แรงดันในท้อง + red flags</b>",
-    "Problem list → ตอบ<b>reducible vaginal mass, stress incontinence, urgency, voiding difficulty, constipation + ปัจจัยเสี่ยง</b>",
-    "Diagnosis → ตอบ<b>pelvic organ prolapse</b>"],
+    "หญิง 60 ปี มีก้อนนอกช่องคลอด → ซักประวัติ → ตอบ <b>ลักษณะก้อน + ปัสสาวะ + ขับถ่าย + การคลอด/หมดระดู + แรงดันในท้อง + red flags</b>",
+    "Problem list → ตอบ <b>reducible vaginal mass, stress incontinence, urgency, voiding difficulty, constipation + ปัจจัยเสี่ยง</b>",
+    "Diagnosis → ตอบ <b>pelvic organ prolapse</b>"],
    flow:[
     "เปิดเรื่อง รับรองความลับ → <b>ก้อน</b>",
     "<b>ปัสสาวะ</b> 3 แบบ: stress, urgency, ไม่สุด",
@@ -37,9 +37,9 @@ SUMM.push({tag:"hx", title:"History taking",
    members:["MDCU76|RoB|6#1","MDCU76|RoB|6#2","MDCU76|RoB|6#3"]},
   {id:"hx-imperforate", title:"Imperforate hymen (primary amenorrhea)", trend:"เต้านมปกติ + ปวดทุกเดือน + ก้อนท้องน้อย ให้คิดทางออกตันก่อน",
    asked:[
-    "เด็กสาวไม่เคยมีประจำเดือน ปวดทุกเดือน มีก้อนในท้อง → ซักประวัติ → ตอบ<b>ปวดเป็นรอบ + ก้อน + พัฒนาการเต้านม + อาการกดเบียด + คุยลำพัง</b>",
-    "ตรวจอะไร ส่งอะไร วินิจฉัยอะไร → ตอบ<b>imperforate hymen: ดูเยื่อโป่งสีน้ำเงิน + transabdominal ultrasound</b>",
-    "อธิบายโรคและการรักษาให้เด็กกับแม่ → ตอบ<b>ผ่าตัดเปิดเยื่อ (cruciate hymenotomy) มีลูกได้ใกล้เคียงคนทั่วไป</b>"],
+    "เด็กสาวไม่เคยมีประจำเดือน ปวดทุกเดือน มีก้อนในท้อง → ซักประวัติ → ตอบ <b>ปวดเป็นรอบ + ก้อน + พัฒนาการเต้านม + อาการกดเบียด + คุยลำพัง</b>",
+    "ตรวจอะไร ส่งอะไร วินิจฉัยอะไร → ตอบ <b>imperforate hymen: ดูเยื่อโป่งสีน้ำเงิน + transabdominal ultrasound</b>",
+    "อธิบายโรคและการรักษาให้เด็กกับแม่ → ตอบ <b>ผ่าตัดเปิดเยื่อ (cruciate hymenotomy) มีลูกได้ใกล้เคียงคนทั่วไป</b>"],
    flow:[
     "คุยพร้อมแม่ก่อน บอกว่า<b>จะขอคุยลำพัง</b>",
     "<b>ประจำเดือน ปวดเป็นรอบ ก้อน</b>",
@@ -72,8 +72,8 @@ SUMM.push({tag:"hx", title:"History taking",
    members:["MDCU76|RoC|6#1","MDCU76|RoC|6#2","MDCU76|RoC|6#3"]},
   {id:"hx-menopause", title:"Menopause", trend:"คำถามกว้าง คนไข้พูดน้อย ต้องไล่ให้ครบหมวดเอง",
    asked:[
-    "มาปรึกษาเรื่อง menopause → ซักประวัติ → ตอบ<b>LMP + เลือดออกหลังหมดระดู + vasomotor/อารมณ์-นอน/ช่องคลอด-ปัสสาวะ + ข้อห้ามฮอร์โมน + กระดูก หัวใจ คัดกรอง</b>",
-    "Problem list → ตอบ<b>menopause with VMS, GSM, เสี่ยง osteoporosis, เสี่ยงหัวใจ, การคัดกรองที่ขาด</b>"],
+    "มาปรึกษาเรื่อง menopause → ซักประวัติ → ตอบ <b>LMP + เลือดออกหลังหมดระดู + vasomotor/อารมณ์-นอน/ช่องคลอด-ปัสสาวะ + ข้อห้ามฮอร์โมน + กระดูก หัวใจ คัดกรอง</b>",
+    "Problem list → ตอบ <b>menopause with VMS, GSM, เสี่ยง osteoporosis, เสี่ยงหัวใจ, การคัดกรองที่ขาด</b>"],
    flow:[
     "เปิดกว้าง ฟังให้จบ → <b>เมนส์</b>",
     "<b>ร้อนวูบวาบ → นอน/อารมณ์</b>",

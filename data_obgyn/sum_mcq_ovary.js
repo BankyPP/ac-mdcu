@@ -11,12 +11,12 @@ SUMM.push({
      "title": "Germ cell tumor: ก้อน solid ในเด็ก / วัยรุ่น, LDH และ Turner ที่มี Y",
      "trend": "เด็กหรือวัยรุ่นมีก้อนรังไข่เนื้อตัน ให้นึก germ cell แล้วจับคู่ marker; รุ่นหลังถาม Turner ที่มี Y",
      "asked": [
-      "โจทย์ให้เด็ก 6 ปี ปวดท้อง + ก้อนเชิงกราน / ก้อนรังไข่เนื้อตันขนาดใหญ่ → ตอบ<b>malignant germ cell tumor</b>",
-      "โจทย์ให้วัยรุ่น 13 ปี ท้องโต ก้อน solid ผ่าแล้วเป็นมะเร็ง ถามชนิดที่พบบ่อยที่สุด → ตอบ<b>dysgerminoma</b>",
-      "โจทย์ให้วัยรุ่น 16 ปี solid adnexal mass ถาม tumor marker → ตอบ<b>LDH</b> ไม่ใช่ CA-125",
-      "โจทย์ให้ Turner syndrome หลายแบบ ถามแบบที่เสี่ยง germ cell tumor ที่ gonad สูงสุด → ตอบ<b>45,X/46,XY</b> (แบบที่มี Y)",
-      "ถามมะเร็งรังไข่ที่ ‘most progressive’ → ตอบ<b>dysgerminoma</b>",
-      "ถามว่าข้อใดไม่ใช่ sex cord-stromal tumor → ตอบ<b>dysgerminoma</b> (มาจาก germ cell)"
+      "โจทย์ให้เด็ก 6 ปี ปวดท้อง + ก้อนเชิงกราน / ก้อนรังไข่เนื้อตันขนาดใหญ่ → ตอบ <b>malignant germ cell tumor</b>",
+      "โจทย์ให้วัยรุ่น 13 ปี ท้องโต ก้อน solid ผ่าแล้วเป็นมะเร็ง ถามชนิดที่พบบ่อยที่สุด → ตอบ <b>dysgerminoma</b>",
+      "โจทย์ให้วัยรุ่น 16 ปี solid adnexal mass ถาม tumor marker → ตอบ <b>LDH</b> ไม่ใช่ CA-125",
+      "โจทย์ให้ Turner syndrome หลายแบบ ถามแบบที่เสี่ยง germ cell tumor ที่ gonad สูงสุด → ตอบ <b>45,X/46,XY</b> (แบบที่มี Y)",
+      "ถามมะเร็งรังไข่ที่ ‘most progressive’ → ตอบ <b>dysgerminoma</b>",
+      "ถามว่าข้อใดไม่ใช่ sex cord-stromal tumor → ตอบ <b>dysgerminoma</b> (มาจาก germ cell)"
      ],
      "pattern": [
       "เด็ก / วัยรุ่น: ก้อนรังไข่ราว <b>60–70% เป็น germ cell tumor</b> (ผู้ใหญ่ ~90% ของมะเร็งเป็น epithelial); เด็กก่อนวัยรุ่นที่ปวดท้อง + คลำก้อน → นึก <b>malignant germ cell tumor</b> ก่อน",
@@ -50,9 +50,9 @@ SUMM.push({
      "title": "Granulosa cell tumor: estrogen เกิน → inhibin (กลุ่ม sex cord-stromal)",
      "trend": "ให้อาการจาก estrogen เกินคู่ก้อนรังไข่ หรือถามว่าเนื้องอกใดอยู่กลุ่ม sex cord-stromal",
      "asked": [
-      "โจทย์ให้หญิงหมดประจำเดือน AUB + ก้อน solid สีเหลือง + endometrial hyperplasia ถาม marker ติดตาม → ตอบ<b>inhibin</b>",
-      "โจทย์ให้เด็ก 6 ปี เต้านมโต + เลือดออกช่องคลอด + ก้อน solid-cystic 10 cm, hCG / AFP ปกติ → ตอบ<b>granulosa cell tumor</b>",
-      "ถามว่าข้อใดไม่ใช่ sex cord-stromal tumor (ช้อยอื่น thecoma, fibroma, granulosa, Sertoli-Leydig) → ตอบ<b>dysgerminoma</b>"
+      "โจทย์ให้หญิงหมดประจำเดือน AUB + ก้อน solid สีเหลือง + endometrial hyperplasia ถาม marker ติดตาม → ตอบ <b>inhibin</b>",
+      "โจทย์ให้เด็ก 6 ปี เต้านมโต + เลือดออกช่องคลอด + ก้อน solid-cystic 10 cm, hCG / AFP ปกติ → ตอบ <b>granulosa cell tumor</b>",
+      "ถามว่าข้อใดไม่ใช่ sex cord-stromal tumor (ช้อยอื่น thecoma, fibroma, granulosa, Sertoli-Leydig) → ตอบ <b>dysgerminoma</b>"
      ],
      "pattern": [
       "<b>Granulosa cell tumor</b>: สร้าง estrogen → เด็ก = isosexual precocious <b>pseudopuberty</b> (peripheral, LH / FSH ต่ำ); วัยเจริญพันธุ์ = AUB; หลังหมดประจำเดือน = PMB, endometrial hyperplasia ~25–50%, endometrial cancer ~5–10% → ต้องตรวจ endometrium ทุกราย",
@@ -78,8 +78,8 @@ SUMM.push({
      "title": "Dermoid (mature cystic teratoma): ผม, dot-dash และบิดขั้ว",
      "trend": "ให้รูปถุงน้ำมีผม หรือภาพ US dot-dash แล้วถามภาวะแทรกซ้อน",
      "asked": [
-      "โจทย์ให้ 30 ปี ปวดเชิงกราน ผ่าก้อนแล้วเห็นเส้นผม → ตอบ<b>benign mature teratoma</b>",
-      "โจทย์ให้ก้อนรังไข่ US เป็น dot-dash แล้วปวดท้องฉับพลัน ถามภาวะแทรกซ้อน → ตอบ<b>twisted ovarian cyst</b>"
+      "โจทย์ให้ 30 ปี ปวดเชิงกราน ผ่าก้อนแล้วเห็นเส้นผม → ตอบ <b>benign mature teratoma</b>",
+      "โจทย์ให้ก้อนรังไข่ US เป็น dot-dash แล้วปวดท้องฉับพลัน ถามภาวะแทรกซ้อน → ตอบ <b>twisted ovarian cyst</b>"
      ],
      "pattern": [
       "<b>Mature cystic teratoma</b>: ถุงน้ำ unilocular มี sebum, ผม, ฟัน; benign ovarian neoplasm ที่พบบ่อยที่สุดในหญิงอายุน้อย; bilateral ~10–15%",
@@ -103,7 +103,7 @@ SUMM.push({
      "title": "Struma ovarii: hyperthyroid ที่ต่อมไทรอยด์ไม่โต + ก้อนรังไข่",
      "trend": "ให้อาการไทรอยด์เป็นพิษแต่คอปกติ แล้วมีก้อนรังไข่",
      "asked": [
-      "โจทย์ให้ 22 ปี น้ำหนักลด ใจสั่น เหงื่อออก ต่อมไทรอยด์ไม่โต + ก้อนรังไข่ solid-cystic → ตอบ<b>struma ovarii</b>"
+      "โจทย์ให้ 22 ปี น้ำหนักลด ใจสั่น เหงื่อออก ต่อมไทรอยด์ไม่โต + ก้อนรังไข่ solid-cystic → ตอบ <b>struma ovarii</b>"
      ],
      "pattern": [
       "<b>Struma ovarii</b> = monodermal teratoma ที่มีเนื้อไทรอยด์ &gt;50%; ~5–8% ทำให้ hyperthyroidism โดยต่อมไทรอยด์ปกติ",
@@ -130,9 +130,9 @@ SUMM.push({
      "title": "ปวดท้องน้อยฉับพลัน: ออกกำลัง + ไม่มีก้อน = ถุงแตก, dermoid + ก้อน = บิดขั้ว",
      "trend": "แยกถุงแตกกับบิดขั้วด้วยก้อน อาเจียน และภาพ US; ตรวจ hCG ก่อนเสมอ",
      "asked": [
-      "โจทย์ให้ 24–26 ปี ปวดฉับพลันขณะ aerobic มี CMT หรือ guarding / rebound <b>คลำก้อนไม่ได้ ไม่อาเจียน</b> hCG ลบ → ตอบ<b>ruptured ovarian cyst</b>",
-      "โจทย์ให้ก้อนรังไข่ <b>dot-dash</b> แล้วปวดฉับพลัน → ตอบ<b>twisted ovarian cyst</b>",
-      "โจทย์ให้ปวด RLQ อาเจียน ก้อน cul-de-sac <b>pregnancy test ลบ</b> ถามข้อที่ไม่ใช่ ddx → ตอบ<b>ectopic pregnancy</b>"
+      "โจทย์ให้ 24–26 ปี ปวดฉับพลันขณะ aerobic มี CMT หรือ guarding / rebound <b>คลำก้อนไม่ได้ ไม่อาเจียน</b> hCG ลบ → ตอบ <b>ruptured ovarian cyst</b>",
+      "โจทย์ให้ก้อนรังไข่ <b>dot-dash</b> แล้วปวดฉับพลัน → ตอบ <b>twisted ovarian cyst</b>",
+      "โจทย์ให้ปวด RLQ อาเจียน ก้อน cul-de-sac <b>pregnancy test ลบ</b> ถามข้อที่ไม่ใช่ ddx → ตอบ <b>ectopic pregnancy</b>"
      ],
      "pattern": [
       "<b>Ruptured / hemorrhagic cyst</b>: ปวดรุนแรงฉับพลันต่อเนื่องหลังออกกำลังกายหนัก / เพศสัมพันธ์ (luteal), guarding / rebound จากเลือด, US free fluid; stable → observe + analgesia, unstable / เลือดออกมาก → ผ่าตัด",
@@ -142,7 +142,7 @@ SUMM.push({
       "<b>Dermoid</b> เป็นก้อนที่บิดขั้วบ่อย เพราะหนัก ผิวเรียบ ไม่ติดเนื้อรอบข้าง → ผ่าตัดคลายขั้วโดยเร็ว"
      ],
      "pearls": [
-      "ปวดขณะออกกำลัง: คีย์ปี 76 ตอบ twisted cyst แต่คีย์ปี 77 และเว็บตอบ<b>ruptured cyst</b> เพราะปวดสัมพันธ์กับกิจกรรมและคลำก้อนไม่ได้",
+      "ปวดขณะออกกำลัง: คีย์ปี 76 ตอบ twisted cyst แต่คีย์ปี 77 และเว็บตอบ <b>ruptured cyst</b> เพราะปวดสัมพันธ์กับกิจกรรมและคลำก้อนไม่ได้",
       "ถ้าโจทย์เติม<b>ก้อน ≥5 cm + คลื่นไส้อาเจียน + ปวดเป็นพัก ๆ</b> ให้เปลี่ยนเป็นบิดขั้ว",
       "CMT ไม่ได้แปลว่า PID เสมอ — เลือดระคายเยื่อบุช่องท้องก็เจ็บได้ และ<b>ไม่มีไข้</b>"
      ],
@@ -159,10 +159,10 @@ SUMM.push({
      "title": "Simple / follicular cyst: ถุงใสช่องเดียว ≤10 cm ไม่มีอาการ → ติดตาม",
      "trend": "ถุง anechoic ในคนไม่มีอาการ ตอบติดตาม ไม่ตรวจ CA-125 ไม่ผ่า",
      "asked": [
-      "โจทย์ให้ 30 ปี ไม่มีอาการ ถุงใสช่องเดียว 7 cm ผนังเรียบ ไม่มีเนื้อตัน → ตอบ<b>follow-up and observation</b>",
-      "ถามลักษณะ US ของ follicular cyst → ตอบ<b>simple cyst</b>",
-      "โจทย์ให้ 45 ปี ไม่มีอาการ ถุงรังไข่ 3 cm (± myoma 10 cm) → ตอบ<b>follow-up</b>; 20 ปี ถุง anechoic 2 cm มาวางแผนครอบครัว → ตอบ<b>observe</b>",
-      "โจทย์ให้ 55 ปี หมดประจำเดือน ได้ HT ถุงใส 3×4 cm → ตอบ<b>follow-up TVS 3 เดือน</b>"
+      "โจทย์ให้ 30 ปี ไม่มีอาการ ถุงใสช่องเดียว 7 cm ผนังเรียบ ไม่มีเนื้อตัน → ตอบ <b>follow-up and observation</b>",
+      "ถามลักษณะ US ของ follicular cyst → ตอบ <b>simple cyst</b>",
+      "โจทย์ให้ 45 ปี ไม่มีอาการ ถุงรังไข่ 3 cm (± myoma 10 cm) → ตอบ <b>follow-up</b>; 20 ปี ถุง anechoic 2 cm มาวางแผนครอบครัว → ตอบ <b>observe</b>",
+      "โจทย์ให้ 55 ปี หมดประจำเดือน ได้ HT ถุงใส 3×4 cm → ตอบ <b>follow-up TVS 3 เดือน</b>"
      ],
      "pattern": [
       "<b>Follicular cyst</b> = simple cyst: ผนังบางเรียบ, anechoic, posterior acoustic enhancement, ไม่มี septation / solid / flow; หายเองใน 2–3 รอบเดือน; corpus luteum cyst ผนังหนากว่า ring of fire; hemorrhagic = lace / reticular",
@@ -174,9 +174,9 @@ SUMM.push({
       "COC ไม่ทำให้ functional cyst ที่มีอยู่ยุบเร็ว แต่<b>ลดการเกิดใหม่</b>"
      ],
      "pearls": [
-      "ถุง 7 cm ชวนให้ผ่าหรือส่ง CA-125 / HE4 — คีย์ปี 77 และเว็บตอบ<b>ติดตาม</b> เพราะ ACOG ใช้เกณฑ์ 10 cm; ถ้ายึด RCOG ขนาด 7 cm อยู่บนเส้นแบ่งพอดี",
+      "ถุง 7 cm ชวนให้ผ่าหรือส่ง CA-125 / HE4 — คีย์ปี 77 และเว็บตอบ <b>ติดตาม</b> เพราะ ACOG ใช้เกณฑ์ 10 cm; ถ้ายึด RCOG ขนาด 7 cm อยู่บนเส้นแบ่งพอดี",
       "หมดประจำเดือนแล้วไม่น่ามี functional cyst จึงผ่า — ถุงใสเล็กไม่มีเนื้อตันยัง<b>ติดตามได้</b> (ผู้จดบางเวอร์ชันวงผ่าตัด ความมั่นใจปานกลาง)",
-      "ถุง 3 cm ใน 45 ปี ผู้จดลังเลกับ CA-125 เว็บตอบ<b>ติดตาม</b> เพราะ CA-125 ก่อนหมดประจำเดือนไม่จำเพาะ",
+      "ถุง 3 cm ใน 45 ปี ผู้จดลังเลกับ CA-125 เว็บตอบ <b>ติดตาม</b> เพราะ CA-125 ก่อนหมดประจำเดือนไม่จำเพาะ",
       "มีประวัติปวดประจำเดือนแต่ถุง <b>anechoic</b> 2 cm ไม่ใช่ endometrioma ไม่ต้องให้ DMPA"
      ],
      "members": [
@@ -199,10 +199,10 @@ SUMM.push({
      "title": "BRCA และการป้องกันมะเร็งรังไข่: RRSO, OCP",
      "trend": "ให้ประวัติครอบครัวมะเร็งรังไข่ / เต้านม แล้วถามความเสี่ยงหรือวิธีป้องกัน",
      "asked": [
-      "โจทย์ให้แม่เป็นมะเร็งรังไข่ 48 ปี น้องสาวมะเร็งเต้านม 39 ปี ถามมะเร็งนรีเวชที่เสี่ยงทางพันธุกรรมสูงสุด → ตอบ<b>epithelial ovarian cancer</b>",
-      "โจทย์ให้ 35 ปี แม่และป้าเสียชีวิตจากมะเร็งรังไข่ ถามการป้องกัน → ตอบ<b>prophylactic BSO</b>",
-      "ถามมะเร็งที่สัมพันธ์กับ BRCA1 มากที่สุด → ตอบ<b>breast cancer</b>",
-      "ถามสิ่งที่ลดความเสี่ยงมะเร็งรังไข่ได้มากที่สุด (ช้อยอื่น PCOS, early menarche, nulliparity, obesity) → ตอบ<b>OCPs</b>"
+      "โจทย์ให้แม่เป็นมะเร็งรังไข่ 48 ปี น้องสาวมะเร็งเต้านม 39 ปี ถามมะเร็งนรีเวชที่เสี่ยงทางพันธุกรรมสูงสุด → ตอบ <b>epithelial ovarian cancer</b>",
+      "โจทย์ให้ 35 ปี แม่และป้าเสียชีวิตจากมะเร็งรังไข่ ถามการป้องกัน → ตอบ <b>prophylactic BSO</b>",
+      "ถามมะเร็งที่สัมพันธ์กับ BRCA1 มากที่สุด → ตอบ <b>breast cancer</b>",
+      "ถามสิ่งที่ลดความเสี่ยงมะเร็งรังไข่ได้มากที่สุด (ช้อยอื่น PCOS, early menarche, nulliparity, obesity) → ตอบ <b>OCPs</b>"
      ],
      "pattern": [
       "<b>HBOC (BRCA1 / BRCA2)</b> (ACOG PB 182, 2017): autosomal dominant; ovarian lifetime risk BRCA1 ~40% (24–46%), BRCA2 ~10–27% (ประชากรทั่วไป ~1.3%); breast BRCA1 50–80% → <b>BRCA1 mostly associated = breast</b> รองลงมา ovarian (high-grade serous)",
@@ -215,7 +215,7 @@ SUMM.push({
      "pearls": [
       "เลือก TAH + BSO เพราะตัดให้หมด — BRCA ตัด<b>เฉพาะท่อนำไข่ + รังไข่</b>; TAH + BSO เป็นของ Lynch",
       "รอหมดประจำเดือนแล้วค่อยตัด — ผิด ทำหลังมีบุตรครบที่ <b>35–40 ปี (BRCA1) / 40–45 ปี (BRCA2)</b>",
-      "การป้องกัน: ผู้จดสองเวอร์ชันของ YUZU ตอบ BSO กับ OCP เว็บตอบ<b>BSO</b> เพราะลดความเสี่ยงได้มากที่สุดในคนเสี่ยงทางพันธุกรรม",
+      "การป้องกัน: ผู้จดสองเวอร์ชันของ YUZU ตอบ BSO กับ OCP เว็บตอบ <b>BSO</b> เพราะลดความเสี่ยงได้มากที่สุดในคนเสี่ยงทางพันธุกรรม",
       "BRCA1: ต้นฉบับติ๊กทั้ง breast และ ovarian เว็บเลือก <b>breast</b> เพราะความเสี่ยงสัมบูรณ์สูงกว่า",
       "ถ้าประวัติครอบครัวเป็น<b>ลำไส้ใหญ่ + เยื่อบุโพรงมดลูก</b> → Lynch → ตอบ endometrial cancer"
      ],
@@ -231,10 +231,10 @@ SUMM.push({
      "title": "Mucinous tumor: ก้อนหลายช่องขนาดใหญ่, CA 19-9 และ pseudomyxoma",
      "trend": "ก้อน multilocular ขนาดใหญ่ → mucinous แล้วถาม marker หรือวุ้นในช่องท้อง",
      "asked": [
-      "โจทย์ให้ 35 ปี ท้องโตขึ้น US ถุงหลายช่องขนาดใหญ่ ผนังกั้นหนา เนื้อหนืด → ตอบ<b>mucinous cystadenoma</b>",
-      "โจทย์ให้ 50 ปี ก้อน 6×6 cm มี septation ไม่สม่ำเสมอ → ตอบ<b>mucinous cystadenoma</b>",
-      "ถาม marker ที่จำเพาะที่สุดของ mucinous cystadenoma → ตอบ<b>CA 19-9</b>",
-      "โจทย์ให้ผ่าถุงน้ำรังไข่แล้วพบวุ้นที่ cul-de-sac → ตอบ<b>pseudomyxoma peritonei</b>"
+      "โจทย์ให้ 35 ปี ท้องโตขึ้น US ถุงหลายช่องขนาดใหญ่ ผนังกั้นหนา เนื้อหนืด → ตอบ <b>mucinous cystadenoma</b>",
+      "โจทย์ให้ 50 ปี ก้อน 6×6 cm มี septation ไม่สม่ำเสมอ → ตอบ <b>mucinous cystadenoma</b>",
+      "ถาม marker ที่จำเพาะที่สุดของ mucinous cystadenoma → ตอบ <b>CA 19-9</b>",
+      "โจทย์ให้ผ่าถุงน้ำรังไข่แล้วพบวุ้นที่ cul-de-sac → ตอบ <b>pseudomyxoma peritonei</b>"
      ],
      "pattern": [
       "<b>Mucinous cystadenoma</b>: ใหญ่ที่สุดในกลุ่ม epithelial (20–30 cm ได้), multilocular, stained-glass / internal low-level echoes, ข้างเดียว ~95%; ถ้า 2 ข้างให้นึก metastasis จาก GI",
@@ -259,8 +259,8 @@ SUMM.push({
      "title": "ก้อนรังไข่: เริ่มที่ ultrasound และภาพที่ชี้ว่าร้าย",
      "trend": "ให้ภาพ US หลายภาพให้เลือกภาพที่ร้าย หรือถามการตรวจแรกของก้อนเชิงกราน",
      "asked": [
-      "โจทย์ให้หญิง 60 ปี ก้อนขนาด 20 สัปดาห์ + ascites มาก ก้อนติด cul-de-sac ถาม initial step → ตอบ<b>pelvic ultrasound</b>",
-      "โจทย์ให้ภาพ US 4 ภาพ ถามว่าภาพใดไม่ใช่ลักษณะ benign / ภาพใดน่าสงสัยมะเร็งที่สุด → ตอบ<b>ภาพที่หลายช่อง ผนังกั้นหนาไม่สม่ำเสมอ และมีเนื้อตันยื่นเข้าโพรง</b>"
+      "โจทย์ให้หญิง 60 ปี ก้อนขนาด 20 สัปดาห์ + ascites มาก ก้อนติด cul-de-sac ถาม initial step → ตอบ <b>pelvic ultrasound</b>",
+      "โจทย์ให้ภาพ US 4 ภาพ ถามว่าภาพใดไม่ใช่ลักษณะ benign / ภาพใดน่าสงสัยมะเร็งที่สุด → ตอบ <b>ภาพที่หลายช่อง ผนังกั้นหนาไม่สม่ำเสมอ และมีเนื้อตันยื่นเข้าโพรง</b>"
      ],
      "pattern": [
       "<b>ลักษณะร้าย (IOTA M-features)</b>: เนื้อตันขอบไม่เรียบ · ascites · papillary ≥4 · multilocular-solid ไม่เรียบ ≥100 mm · เลือดเลี้ยงมาก",
@@ -284,8 +284,8 @@ SUMM.push({
      "title": "มะเร็งรังไข่ลุกลาม: platinum-based chemo และ neoadjuvant 3 รอบ",
      "trend": "ผ่าไม่หมดให้เคมีต่อ และถามชื่อเรียกเคมีที่ให้ก่อนผ่าตัด",
      "asked": [
-      "โจทย์ให้ 60 ปี ระยะลุกลาม ผ่าแล้ว suboptimal เหลือรอยโรค diaphragm 2 cm ตัดไม่ได้ → ตอบ<b>platinum-based chemotherapy</b>",
-      "ถามชื่อเรียกการให้เคมี 3 รอบก่อนผ่าตัดเอาก้อนมะเร็งออก → ตอบ<b>neoadjuvant chemotherapy</b>"
+      "โจทย์ให้ 60 ปี ระยะลุกลาม ผ่าแล้ว suboptimal เหลือรอยโรค diaphragm 2 cm ตัดไม่ได้ → ตอบ <b>platinum-based chemotherapy</b>",
+      "ถามชื่อเรียกการให้เคมี 3 รอบก่อนผ่าตัดเอาก้อนมะเร็งออก → ตอบ <b>neoadjuvant chemotherapy</b>"
      ],
      "pattern": [
       "Epithelial ovarian cancer stage III–IV: cytoreduction + <b>carboplatin + paclitaxel ×6 รอบ</b> ทุก 3 สัปดาห์ ± bevacizumab; maintenance PARP inhibitor (olaparib, niraparib) ใน BRCA-mutated / HRD",
@@ -309,8 +309,8 @@ SUMM.push({
      "title": "FIGO 2014 มะเร็งรังไข่: ผิวตับ = III, แยก IIIB / IIIC ที่ 2 cm",
      "trend": "แยกผิวตับกับเนื้อตับ แล้วใช้ขนาด 2 cm ตัด IIIB กับ IIIC",
      "asked": [
-      "โจทย์ให้ retroperitoneal LN + ก้อน 2 cm ที่ผิวตับ + omentum → ตอบ<b>IIIB</b>",
-      "โจทย์ให้ retroperitoneal LN + liver surface ไม่บอกขนาด → ตอบ<b>IIIC</b>"
+      "โจทย์ให้ retroperitoneal LN + ก้อน 2 cm ที่ผิวตับ + omentum → ตอบ <b>IIIB</b>",
+      "โจทย์ให้ retroperitoneal LN + liver surface ไม่บอกขนาด → ตอบ <b>IIIC</b>"
      ],
      "pattern": [
       "Stage III = peritoneal metastasis นอกอุ้งเชิงกราน และ/หรือ positive retroperitoneal LN: <b>IIIA1</b> LN อย่างเดียว · <b>IIIA2</b> microscopic extrapelvic peritoneal · <b>IIIB</b> macroscopic ≤2 cm · <b>IIIC</b> macroscopic &gt;2 cm (ทั้งหมด ± retroperitoneal LN)",
@@ -333,7 +333,7 @@ SUMM.push({
      "title": "Borderline tumor (LMP): ผ่าตัดอย่างเดียว ติดตาม CA-125",
      "trend": "ก้อนใหญ่ + serous LMP → ไม่ต้องให้เคมี",
      "asked": [
-      "โจทย์ให้ 54 ปี ก้อน 22 cm staging แล้วเป็น serous low malignant potential → ตอบ<b>ติดตามด้วย CA-125</b> ไม่ให้เคมี"
+      "โจทย์ให้ 54 ปี ก้อน 22 cm staging แล้วเป็น serous low malignant potential → ตอบ <b>ติดตามด้วย CA-125</b> ไม่ให้เคมี"
      ],
      "pattern": [
       "<b>Borderline (LMP) tumor</b>: epithelial proliferation + atypia ไม่มี stromal invasion; serous พบบ่อยสุด (ราวครึ่งหนึ่ง bilateral), mucinous ใหญ่ข้างเดียว; อายุเฉลี่ย 40–50 ปี; stage I 5-year survival &gt;95%",
@@ -343,7 +343,7 @@ SUMM.push({
      ],
      "pearls": [
       "LMP ก้อน 22 cm แล้วให้ carboplatin — ผิด <b>ก้อนใหญ่ไม่ได้แปลว่าร้าย</b> และ LMP ไม่มี stromal invasion",
-      "LMP: ผู้จดลังเลระหว่าง CA-125 กับ observe เว็บตอบ<b>CA-125</b> (ความมั่นใจต่ำ) หลักที่ใช้ตัดช้อยคือไม่ให้เคมี / ฉายแสง"
+      "LMP: ผู้จดลังเลระหว่าง CA-125 กับ observe เว็บตอบ <b>CA-125</b> (ความมั่นใจต่ำ) หลักที่ใช้ตัดช้อยคือไม่ให้เคมี / ฉายแสง"
      ],
      "members": [
       "YUZU||39.15"
@@ -359,10 +359,10 @@ SUMM.push({
      "title": "Endometrioma: ก้อนใหญ่ / มีบุตรยาก → cystectomy, หลังผ่ายังไม่อยากมีบุตร → dienogest",
      "trend": "เลือกผ่าหรือให้ยาตามขนาด อาการ และความต้องการบุตร; หลังผ่าต้องให้ยาต่อ",
      "asked": [
-      "โจทย์ให้ก้อน 5–6 cm + ปวดมากขึ้น หรือ infertility (31–32 ปี ovarian reserve ดี) → ตอบ<b>laparoscopic ovarian cystectomy</b>",
-      "โจทย์ให้ 25 ปี โสด ก้อนข้างเดียว 11 cm → ตอบ<b>cystectomy</b>; มีบุตรยาก + ก้อนสองข้าง 6 cm → ตอบ<b>surgical removal of cysts</b>",
-      "โจทย์ให้ 29 ปี <b>ผ่าออกแล้ว</b> ยังไม่อยากมีบุตรใน 3 ปี → ตอบ<b>dienogest</b>",
-      "โจทย์ให้ 25 ปี ปวดเรื้อรัง ตอบ mefenamic acid ถุง anechoic จะแต่งงานปีหน้า → ตอบ<b>DMPA</b>"
+      "โจทย์ให้ก้อน 5–6 cm + ปวดมากขึ้น หรือ infertility (31–32 ปี ovarian reserve ดี) → ตอบ <b>laparoscopic ovarian cystectomy</b>",
+      "โจทย์ให้ 25 ปี โสด ก้อนข้างเดียว 11 cm → ตอบ <b>cystectomy</b>; มีบุตรยาก + ก้อนสองข้าง 6 cm → ตอบ <b>surgical removal of cysts</b>",
+      "โจทย์ให้ 29 ปี <b>ผ่าออกแล้ว</b> ยังไม่อยากมีบุตรใน 3 ปี → ตอบ <b>dienogest</b>",
+      "โจทย์ให้ 25 ปี ปวดเรื้อรัง ตอบ mefenamic acid ถุง anechoic จะแต่งงานปีหน้า → ตอบ <b>DMPA</b>"
      ],
      "pattern": [
       "หลัก <b>Pain OR Fertility</b>: ดู chief complaint ก่อน — ปวด / ยังไม่ต้องการบุตร → ยา; infertility / ก้อนใหญ่ → ผ่าตัดเก็บรังไข่",
@@ -395,8 +395,8 @@ SUMM.push({
      "title": "Endometrioma: ground-glass, ยืนยันด้วย laparoscopy",
      "trend": "ให้ภาพ ground-glass + ปวดประจำเดือนมากขึ้นเรื่อย ๆ",
      "asked": [
-      "โจทย์ให้ 32 ปี dysmenorrhea + dyspareunia ก้อนติดแน่น / ถุงเดียว 5 cm echo ต่ำสม่ำเสมอ (ground-glass) → ตอบ<b>endometrioma</b>",
-      "โจทย์ให้ 35 ปี progressive dysmenorrhea + uterosacral nodularity + ก้อน 4 cm ถามวิธียืนยัน → ตอบ<b>diagnostic laparoscopy</b>"
+      "โจทย์ให้ 32 ปี dysmenorrhea + dyspareunia ก้อนติดแน่น / ถุงเดียว 5 cm echo ต่ำสม่ำเสมอ (ground-glass) → ตอบ <b>endometrioma</b>",
+      "โจทย์ให้ 35 ปี progressive dysmenorrhea + uterosacral nodularity + ก้อน 4 cm ถามวิธียืนยัน → ตอบ <b>diagnostic laparoscopy</b>"
      ],
      "pattern": [
       "<b>Endometrioma (chocolate cyst)</b>: TVS = unilocular cyst, <b>homogeneous low-level echoes (ground-glass)</b>, ไม่มี solid / ไม่มี flow ภายใน; เคลื่อนที่ไม่ได้ (adhesion)",
@@ -425,10 +425,10 @@ SUMM.push({
      "title": "ก้อนรังไข่ในครรภ์: corpus luteum → ตามไตรมาส 2, สองข้างในครรภ์แฝด → hyperreactio luteinalis",
      "trend": "ก้อนไตรมาสแรกส่วนใหญ่ functional ตอบติดตาม",
      "asked": [
-      "โจทย์ให้ GA 8 สัปดาห์ ถุงช่องเดียวไม่มี papilla / septum → ตอบ<b>follow-up TVS ไตรมาส 2</b>",
-      "โจทย์ให้ GA 8 สัปดาห์ ถุง 3 cm ข้างเดียว ถามวินิจฉัย → ตอบ<b>corpus luteum</b>",
-      "โจทย์ให้ครรภ์แฝดไตรมาสแรก ถุงหลายช่องข้างเดียว 6 cm → ตอบ<b>follow-up ไตรมาส 2</b>",
-      "โจทย์ให้ครรภ์แฝด รังไข่โต<b>สองข้าง</b> ถุงผนังบางหลายถุง → ตอบ<b>hyperreactio luteinalis</b>"
+      "โจทย์ให้ GA 8 สัปดาห์ ถุงช่องเดียวไม่มี papilla / septum → ตอบ <b>follow-up TVS ไตรมาส 2</b>",
+      "โจทย์ให้ GA 8 สัปดาห์ ถุง 3 cm ข้างเดียว ถามวินิจฉัย → ตอบ <b>corpus luteum</b>",
+      "โจทย์ให้ครรภ์แฝดไตรมาสแรก ถุงหลายช่องข้างเดียว 6 cm → ตอบ <b>follow-up ไตรมาส 2</b>",
+      "โจทย์ให้ครรภ์แฝด รังไข่โต<b>สองข้าง</b> ถุงผนังบางหลายถุง → ตอบ <b>hyperreactio luteinalis</b>"
      ],
      "pattern": [
       "Adnexal mass ในครรภ์ ~1–2%; ส่วนใหญ่ <b>corpus luteum cyst</b> (progesterone ถึง ~10–12 สัปดาห์ แล้ว luteal-placental shift) ยุบเองก่อน 14–16 สัปดาห์",
@@ -459,7 +459,7 @@ SUMM.push({
      "title": "PCOS: ลักษณะเด่นคือ androgen และ estrogen สูง",
      "trend": "hirsutism + oligomenorrhea แล้วถามลักษณะที่แทน PCOS",
      "asked": [
-      "โจทย์ให้ 25 ปี hirsutism + oligomenorrhea ถามลักษณะของ PCOS → ตอบ<b>testosterone และ estrogen สูง</b>"
+      "โจทย์ให้ 25 ปี hirsutism + oligomenorrhea ถามลักษณะของ PCOS → ตอบ <b>testosterone และ estrogen สูง</b>"
      ],
      "pattern": [
       "<b>Rotterdam 2003</b> (ต้อง 2 ใน 3 หลังตัดโรคอื่น): oligo / anovulation · hyperandrogenism (hirsutism / acne หรือ testosterone สูง) · polycystic ovarian morphology (follicle ≥20 ต่อรังไข่ หรือ volume ≥10 mL; guideline 2023 ใช้ AMH แทน US ในผู้ใหญ่ได้)",

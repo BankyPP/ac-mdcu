@@ -42,7 +42,7 @@ SUMM.push({
   {id:"efm-record-risks", title:"Labor record with many hidden risks: arrest, chorioamnionitis, tachysystole",
    trend:"ผู้จดเตือนว่าให้ดูละเอียดมาก เพราะมีความเสี่ยงมากกว่าที่คิด",
    asked:[
-    "ให้ labor record ทั้งใบ → list ความเสี่ยงและสิ่งผิดปกติ ตอบ<b>ให้ครบทั้งประวัติ การคลอด แม่ และทารก</b>",
+    "ให้ labor record ทั้งใบ → list ความเสี่ยงและสิ่งผิดปกติ ตอบ <b>ให้ครบทั้งประวัติ การคลอด แม่ และทารก</b>",
     "6 cm คงที่นาน หดรัดตัวแรงดี มีไข้ FHR เร็ว → Dx ตอบ <b>arrest of dilatation (สงสัย CPD) + intraamniotic infection + tachysystole ที่ทารกเริ่มแย่</b>",
     "แผนขณะนั้น → ตอบ <b>stop oxytocin + emergency C/S + ampicillin + gentamicin + เตรียม PPH และทารก</b>"],
    flow:[
