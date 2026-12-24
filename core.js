@@ -1,2 +1,0 @@
-const IMGS={};
-const QB=[];
