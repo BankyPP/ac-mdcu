@@ -1387,7 +1387,7 @@ function ioTopics(wid){const m=new Map();ioAll(wid).forEach(x=>((x.p.topics&&x.p
   Object.keys(ioMerged(wid)).forEach(t=>{if(!m.has(t))m.set(t,[]);});return m;}
 function ioSeenS(){const P=P_();return P.ioSeen||(P.ioSeen={});}
 const ioRev=p=>+p.rev||1;
-function ioNewP(p){return (ioSeenS()[p.id]||0)<ioRev(p);}
+function ioNewP(p){return (ioSeenS()[p.sk||p.id]||0)<ioRev(p);}
 function ioNewT(t,xs){const M=ioMerged()[t];return M?(ioSeenS()["T:"+t]||0)<(+M.rev||1):xs.some(x=>ioNewP(x.p));}
 function ioNewD(d){return (d.pages||[]).some(ioNewP);}
 function ioNewK(k){if(k==="M"){for(const [t,xs] of ioTopics())if(ioNewT(t,xs))return true;return false;}return ioD().filter(d=>d.kind===k).some(ioNewD);}
@@ -1425,7 +1425,7 @@ function rIO(){const a=(location.hash||"").replace(/^#\/?/,"").split("/").slice(
   else if(K==="p"){const x=ioAll().find(y=>y.p.id===a[1]);if(!x){go(ward+"/io");return;}const {d,p,i}=x,ps=d.pages||[],one=ps.length===1,KN=IO_K.find(y=>y[0]===d.kind)||["","ไฟล์"];
     h+=back(one?ioHref(d.kind):ioHref("d",d.code),one?KN[1]:`${d.code} ${d.title}`)+`<div class="iohead"><span class="iocode">${esc(d.code)}${one?"":` · ${i+1}/${ps.length}`}</span><h1 class="h2">${esc(p.title)}</h1><p class="sub" style="margin:0">${esc(d.title)}${p.upd?` · อัปเดต ${ioDate(p.upd)}`:""}${(p.topics||[]).length?` · ${p.topics.map(t=>`<a href="${ioHref("t",t)}">${esc(t)}</a>`).join(", ")}`:""}</p></div>${ioLegend(d)}<div class="iobody">${ioRich(p.html,p)}</div>${ioRefs(p)}`;
     h+=`<div class="ionav">${i>0?`<a class="btn ghost" href="${ioHref("p",ps[i-1].id)}">‹ ${esc(ps[i-1].title)}</a>`:"<span></span>"}${i<ps.length-1?`<a class="btn primary" href="${ioHref("p",ps[i+1].id)}">${esc(ps[i+1].title)} ›</a>`:`<a class="btn" href="${one?ioHref(d.kind):ioHref("d",d.code)}">กลับรายการ</a>`}</div>`;
-    ioMark([[p.id,ioRev(p)]]);}
+    ioMark([[p.sk||p.id,ioRev(p)]]);}
   else if(K==="M"){const TP=[...ioTopics()];h+=back(ioHref(),"Round I/O")+`<h1 class="h2">รวมตามเรื่อง</h1><p class="sub" style="margin:0 0 10px">ทุก L / R / T / N ของเรื่องเดียวกันอยู่ในหน้าเดียว</p>`;
     h+=TP.length?`<div class="iolist">`+TP.map(([t,xs])=>ioRow(ioHref("t",t),"",t,`${[...new Set(xs.map(x=>x.d.code))].join(" · ")||"สรุปรวม"} · ${xs.length} หัวข้อย่อย`,ioNewT(t,xs))).join("")+`</div>`:`<div class="empty">ยังไม่มีเนื้อหา</div>`;}
   else if(K==="t"){const t=a[1],xs=ioTopics().get(t);if(!xs){go(ward+"/io/M");return;}const M=ioMerged()[t];
@@ -1433,7 +1433,7 @@ function rIO(){const a=(location.hash||"").replace(/^#\/?/,"").split("/").slice(
     if(M)h+=`<div class="iobody">${ioRich(M.html)}</div>`;
     if(xs.length){h+=`<div class="iotoc"><b>ในหน้านี้</b>${xs.map((x,j)=>`<button type="button" class="linkbtn" data-iojump="ios${j}">${esc(x.d.code)} · ${esc(x.p.title)}</button>`).join("")}</div>`;
       h+=xs.map((x,j)=>`<section class="iosec" id="ios${j}"><h2 class="iosrc"><span class="iocode">${esc(x.d.code)}</span> ${esc(x.p.title)} <a class="iosrcl" href="${ioHref("p",x.p.id)}">เปิดหน้าเดี่ยว →</a></h2>${ioLegend(x.d)}<div class="iobody">${ioRich(x.p.html,x.p)}</div>${ioRefs(x.p)}</section>`).join("");}
-    ioMark((M?[["T:"+t,+M.rev||1]]:[]).concat(xs.map(x=>[x.p.id,ioRev(x.p)])));}
+    ioMark((M?[["T:"+t,+M.rev||1]]:[]).concat(xs.map(x=>[x.p.sk||x.p.id,ioRev(x.p)])));}
   else{go(ward+"/io");return;}
   h+=`</div>`;$("main").innerHTML=h;ioRefsWire();
   document.querySelectorAll("[data-iojump]").forEach(b=>b.onclick=()=>{const el=$(b.dataset.iojump);if(el)el.scrollIntoView({block:"start"});});}
@@ -1459,7 +1459,7 @@ const SPC_KN={R:"Resource (R)",T:"Textbook (T)",N:"โน้ตวอร์ด (
 function spcUnits(wid,ty){wid=wid||ward;const W=WARDS[wid],o=[],ioR=new Set();
   ioD(wid,ty||"MCQ").forEach(d=>{if(!["R","T","N","L"].includes(d.kind))return;if(d.kind==="R"||d.kind==="T")ioR.add(d.code);
     (d.pages||[]).forEach(p=>{const t=ioPlain(p.html);if(!t)return;
-      o.push({key:"p:"+p.id,id:p.id,kind:d.kind,code:d.kind==="N"?"N":d.code,doc:d.kind==="N"?"โน้ตวอร์ด":d.title,title:p.title,topics:(p.topics&&p.topics.length)?p.topics:["อื่น ๆ"],rev:+p.rev||1,text:t.slice(0,9000)});});});
+      o.push({key:"p:"+(p.sk||p.id),id:p.sk||p.id,kind:d.kind,code:d.kind==="N"?"N":d.code,doc:d.kind==="N"?"โน้ตวอร์ด":d.title,title:p.title,topics:(p.topics&&p.topics.length)?p.topics:["อื่น ๆ"],rev:+p.rev||1,text:t.slice(0,9000)});});});
   [["R",resOf(W)],["T",txtOf(W)]].forEach(([K,L_])=>L_.forEach(r=>{if(!resPts(r).length||(r.code&&ioR.has(r.code)))return;
     const tp=[].concat(r.tags||[]);if(r.topic&&!tp.includes(r.topic))tp.push(r.topic);
     o.push({key:(K==="T"?"t:":"r:")+(r.code||"")+"|"+r.title,kind:K,code:r.code||K,doc:r.title,title:r.title,topics:tp.length?tp:["อื่น ๆ"],rev:1,text:"- "+resPts(r).join("\n- ")});}));
@@ -1505,7 +1505,7 @@ function spcScore(A,q,i){const R_=A.run||(A.run={n:0,r:0,byT:{},t0:now()}),ok=i=
 function spcSharedSel(L_){const A=spcA(),S=A.sel;if(S.all)return L_;const keys=new Set(spcPool().map(u=>u.key));if(!keys.size)return [];
   return L_.filter(x=>keys.has(x.q.srcKey)||(x.q.spcT||[]).some(t=>S.T.includes(t)));}
 /* explanation: the file and the lines that answer this question + a link to that Round I/O page */
-function spcSrcBox(q){return `<div class="spcsrc"><div class="spch">📄 ที่มาในไฟล์ของวอร์ด: <b>${esc(q.srcRes||"ไฟล์ของวอร์ด")}</b></div>${q.quote?`<div class="spcq">${q.quote}</div>`:""}${q.conflict?`<div class="spcwarn">⚠ ${q.conflict}</div>`:""}${q.srcPage&&ioAll().some(x=>x.p.id===q.srcPage)?`<a class="linkbtn" href="${ioHref("p",q.srcPage)}">เปิดหน้านี้ใน Round I/O →</a>`:""}</div>`;}
+function spcSrcBox(q){return `<div class="spcsrc"><div class="spch">📄 ที่มาในไฟล์ของวอร์ด: <b>${esc(q.srcRes||"ไฟล์ของวอร์ด")}</b></div>${q.quote?`<div class="spcq">${q.quote}</div>`:""}${q.conflict?`<div class="spcwarn">⚠ ${q.conflict}</div>`:""}${q.srcPage&&ioAll().some(x=>(x.p.sk||x.p.id)===q.srcPage)?`<a class="linkbtn" href="${ioHref("p",ioAll().find(x=>(x.p.sk||x.p.id)===q.srcPage).p.id)}">เปิดหน้านี้ใน Round I/O →</a>`:""}</div>`;}
 function spcSelTxt(wid){const A=spcA(wid),S=A.sel;if(S.all)return "สุ่มจากทุกเรื่อง"+(S.L?" (รวม L)":"");
   const us=spcAvail(wid).filter(u=>S.U.includes(u.key)),a=S.T.slice(0,3).concat(us.slice(0,3-Math.min(3,S.T.length)).map(u=>u.kind==="N"?u.title:u.code));
   const n=S.T.length+us.length;return n?a.join(", ")+(n>a.length?` และอีก ${n-a.length}`:""):"ยังไม่ได้เลือก";}
@@ -1690,6 +1690,19 @@ function hsStatsBind(type,OPEN,keep){const SO=OPEN._st;if(!SO)return;const re=()
     $("stCloseAll").onclick=()=>{SO.r={};re();};
     $("stRoAll").onclick=()=>{document.querySelectorAll("th [data-sty]").forEach(b=>{SO.y[b.dataset.sty]=true;});re();};
     $("stRoNone").onclick=()=>{SO.y={};re();};}}
+/* หน้าเสริมของสรุป High-yield (ผู้ใช้สั่ง 23 Dec 2026): <ward>/hypage.js → W.HYP=[{id,title,upd,sub,src,secs:[{t,c,p,h}]}] · เปิดที่ #/<ward>/hyp/<id> · สรุปของ Claude ไม่เปลี่ยน */
+const hypL=()=>((W_()||{}).HYP)||[];
+function hypCards(){return hypL().map(x=>`<a class="card pp-card" href="#/${esc(ward)}/hyp/${esc(x.id)}"><b>📄 ${esc(x.title)}</b><span class="hint">${esc(x.sub||"")} · เปิดอ่านทั้งไฟล์ ›</span></a>`).join("");}
+function rHyp(){const id=(location.hash||"").replace(/^#\/?/,"").split("/")[2]||"",x=hypL().find(a=>a.id===id)||hypL()[0];if(!x)return go(ward+"/hy");
+  $("main").innerHTML=`<div class="mqv hypg"><div class="whead"><h1 class="h2">${esc(x.title)}</h1><a href="#/${esc(ward)}/hy">กลับ High-yield</a></div>
+   <div class="card"><b>${esc(x.sub||"")}</b><p class="hint">ที่มา: ${esc(x.src||"")} · ถอดครบทุกหน้า · อัปเดต ${esc(x.upd||"")}</p><p class="hint"><span class="pp-n in"><b>⚠ Claude เช็คแล้ว</b></span> = จุดที่ไฟล์ต่างจากแนวทางปัจจุบัน เนื้อหาเดิมในไฟล์ไม่ได้แก้</p>
+   <input type="search" id="ppQ" placeholder="ค้นในหน้านี้ เช่น Kawasaki" aria-label="ค้นในหน้านี้"><p class="hint" id="ppN" hidden></p>
+   <div class="chips pp-ix">${x.secs.map((s,i)=>`<button class="chip" type="button" data-pp="${i}">${s.t}</button>`).join("")}</div></div>
+   ${x.secs.map((s,i)=>`<section class="card pp-s" id="pp-${i}"><h2>${s.t}${s.c?` <span class="cnt">${esc(s.c)}</span>`:""}<span class="ref">หน้า ${s.p}</span></h2>${s.h}</section>`).join("")}</div>`;
+  document.querySelectorAll("[data-pp]").forEach(b=>b.onclick=()=>{const e=$("pp-"+b.dataset.pp);e.scrollIntoView({block:"start"});scrollBy(0,-70);});
+  const I=[...document.querySelectorAll(".pp-s tr,.pp-s li,.pp-s .pp-c,.pp-s p")].filter(e=>!e.querySelector("th"));
+  $("ppQ").oninput=e=>{const q=e.target.value.trim().toLowerCase();let n=0;I.forEach(r=>{const ok=!q||r.textContent.toLowerCase().includes(q);r.hidden=!ok;if(ok)n++;});
+    document.querySelectorAll(".pp-s").forEach(s=>{s.hidden=!!q&&!I.some(r=>!r.hidden&&s.contains(r));});$("ppN").hidden=!q;$("ppN").textContent=q?`พบ ${n} รายการ`:"";};}
 function rHySum(type){HS_CUR=type;HS_RET=null;
   const W=W_(),P=P_();
   const AL0=hsItems(type);
@@ -1726,6 +1739,7 @@ function rHySum(type){HS_CUR=type;HS_RET=null;
     ${STY?`<div class="chips hssty">${HSS.map(([k,n])=>`<button class="chip" type="button" data-hssty="${k}" aria-pressed="${sty===k}">${n} <span class="cnt">${ALL.filter(o=>o.sty===k).length} ข้อย่อย</span></button>`).join("")}</div>`:""}
     ${VW?`<div class="tl-h">แยกตาม</div><div class="chips hssty">${HS_VW.map(([k,n])=>`<button class="chip" type="button" data-hsvw="${k}" aria-pressed="${vw===k}">${n}</button>`).join("")}</div>`:""}
     <div class="sum-tools"><button class="chip" type="button" id="hsOpenAll">เปิดทั้งหมด</button><button class="chip" type="button" id="hsCloseAll">ปิดทั้งหมด</button></div></div>`;
+  h+=hypCards();
   h+=hsStatsHtml(type,its,TOP,OPEN);
   if(top.length)h+=`<details class="sumt sumtop" data-k="top" ${OPEN.top!==false?"open":""}><summary><span class="st-name">🔥 เรื่องที่ออกบ่อยที่สุด</span><span class="st-meta">top ${top.length}</span></summary><ol class="toplist">${top.map(o=>{const L=HS_LV(o.z.nr);return `<li><button class="link toplink" type="button" data-hsjump="${esc(o.t.tag+"::"+o.x.id)}">${esc(o.x.title)}</button> <span class="ttag">${esc(o.t.title)}</span> <span class="lv ${L[0]}">${L[1]}</span> <span class="nums">${o.z.nr} rotation · ${o.z.subs.length} ${unitW}</span> ${hsProgTxt(hsProg(type,o.z.subs))}</li>`;}).join("")}</ol></details>`;
   else h+=`<div class="card"><span class="rd">Claude ยังไม่ได้เขียนสรุปของ ${type} วอร์ดนี้ ระหว่างนี้ด้านล่างคือรายการข้อทั้งหมดแยกตามหัวข้อ</span></div>`;
@@ -3191,7 +3205,7 @@ function initWard(w){
   /* Round I/O: every code (L / R / T / N) always listed by number ascending within its kind — L02 < L07.1 < L10 < L99.03 · R00 < R00.A < R00.C < R01 (letter sub-codes, 16 Nov 2026) · R01 < R22 · T01 < T03 (also orders "รวมตามเรื่อง" and Specialty-round lists) */
   ioSortW(W);
   W.byLec={};
-  W.UNIT.forEach(Lc=>{W.byLec[Lc.id]=Lc;Lc.QB.forEach((q,i)=>{q.unit=Lc.id;q.n=q.n||i+1;q.id="U"+q.n;q.set=Lc.short||Lc.title;q.ro="Unit";q.uid="U|"+Lc.id+"|"+q.n;W.byU[q.uid]=q;});
+  W.UNIT.forEach(Lc=>{W.byLec[Lc.id]=Lc;Lc.QB.forEach((q,i)=>{q.unit=Lc.id;q.n=q.n||i+1;q.id="U"+q.n;q.set=Lc.short||Lc.title;q.ro="Unit";q.uid="U|"+(Lc.key||Lc.id)+"|"+q.n;/* Lc.key = the chapter code before a renumbering (24 Dec 2026): saved answers stay with their chapter */W.byU[q.uid]=q;});
     /* question numbers follow the slides (user 19 Dec 2026, every chapter): Lc.ord = questions in slide/topic order, shown as U1, U2, … in that order ·
        q.n / q.uid stay the file's own number, so progress, notes and history are untouched (QB order is kept too — the _x answer file matches by position) */
     Lc.ord=uOrdOf(Lc);Lc.ord.forEach((q,k)=>{q.id="U"+(k+1);});});
@@ -3202,7 +3216,7 @@ function uOrdOf(Lc){const Q=Lc.QB;if(Array.isArray(Lc.slideOrd)&&Lc.slideOrd.len
     Q.forEach((q,i)=>{if(!got.has(q)){const prev=i?o.indexOf(Q[i-1]):-1;o.splice(prev+1,0,q);got.add(q);}});return o;}
   return uSlideOrd(Q).map(i=>Q[i]);}
 /*UORD>*/
-/* slide order of a Unit chapter from each question's q.src ("L28 … · หน้า 4, 5 · …", "ไฟล์ A หน้า 1·3 + ไฟล์ B หน้า 2", "สไลด์หน้า 2 + ชีท อ.พรเทพ หน้า 3") ·
+/* slide order of a Unit chapter from each question's q.src ("L26 … · หน้า 4, 5 · …", "ไฟล์ A หน้า 1·3 + ไฟล์ B หน้า 2", "สไลด์หน้า 2 + ชีท อ.พรเทพ หน้า 3") ·
    reference file = the slides (no label / "สไลด์" / ไฟล์ A), else the most-cited file · pages of other files are placed on the slides' page scale through
    questions that cite both · key = earliest page cited · same key → the file's own order · no page → stays right after the question before it */
 function uPages(src){const s=String(src||"").replace(/\([^()]*\)/g," "),out=[];
@@ -3256,7 +3270,7 @@ function loadWardXM(id,cb){
     const W=WARDS[id];txt.forEach(t=>{const X=JSON.parse(t);
       (W._rawQB||[]).forEach((q,i)=>{const h=X.QB&&X.QB[i];if(h)Object.assign(q,h);});
       (W._rawU||[]).forEach(([L,qs],i)=>{const a=X.UNIT&&X.UNIT[i];if(a)qs.forEach((q,j)=>{if(a[j])Object.assign(q,a[j]);});});
-      ["IO","TXT","SUMM","HY","OSREF"].forEach(k=>{if(k in X)W[k]=X[k];});});
+      ["HYP","IO","TXT","SUMM","HY","OSREF"].forEach(k=>{if(k in X)W[k]=X[k];});});
     ioSortW(W);WGOT["x:"+id]=1;
     if(ward===id&&view==="home"&&(window.scrollY||0)<80)show("home");   /* Round I/O / summary badges on the ward home */
   },e=>{delete WDONE["x:"+id];throw e;});}
@@ -3481,7 +3495,7 @@ function route(){
   let v=h.v||"home";
   if(v==="sess"&&!validSess())v="home";
   if(v==="result"&&!P_().sess)v="home";
-  if(!["home","service","svc","grand","sess","result","hy","kw","unit","quality","qedit","adm","spc","advisor","report","legend","exam","lres","lrev","admq","lcase","staff","launch","lhist","teach","mhist","dhist","dates","mqr","mq","mqhy","mqin","io","tch","taker","case","osl","osx","osr","osh","osq","osspc"].includes(v))v="home";
+  if(!["home","hyp","service","svc","grand","sess","result","hy","kw","unit","quality","qedit","adm","spc","advisor","report","legend","exam","lres","lrev","admq","lcase","staff","launch","lhist","teach","mhist","dhist","dates","mqr","mq","mqhy","mqin","io","tch","taker","case","osl","osx","osr","osh","osq","osspc"].includes(v))v="home";
   if((v==="mqr"||v==="mqhy")&&!mqL().length&&!mqXAny()&&!(v==="mqhy"&&(((W_()||{}).cfg||{}).hyGo||{})[mqKN()]))v="home";if(v==="mq"&&!mqL().length&&!mqFindU(mqS().v.u))v="home";
   if(v==="osx"&&!osRunCur())v=osLastRes()?"osr":"osl";if(v==="osr"&&!osLastRes())v="osl";
   if(v==="exam"&&!P_().leg)v="legend";
@@ -3506,7 +3520,7 @@ function show(v){
   xmasPaint(v,quiz||mqP||["osx","legend"].includes(v));
   if(!quiz){$("prog").style.width="0";}
   paintAcct();
-  ({wards:rWards,signin:rSignin,grades:rGrades,home:rHome,service:rService,grand:rGrand,svc:rQuiz,sess:rQuiz,result:rResult,hy:rHY,kw:rKW,unit:rUnit,quality:rQuality,qedit:rQEdit,adm:rAdm,spc:rAdm,advisor:rAdvisor,report:rReport,legend:rLegend,exam:rExam,lres:rLRes,lrev:rQuiz,admq:rQuiz,lcase:rLCase,staff:rStaff,launch:rLaunch,lhist:rLHist,teach:rTeach,mhist:rMHist,dhist:rDHist,dates:rDates,mqr:mqRList,mq:mqView,mqhy:mqHY,mqin:mqIn,io:rIO,tch:rTch,taker:rTaker,case:rCase,osl:osSetup,osx:osRunView,osr:osResView,osh:osHistView,osq:osQuality,osspc:osSpcView})[v]();
+  ({wards:rWards,signin:rSignin,grades:rGrades,home:rHome,service:rService,grand:rGrand,svc:rQuiz,sess:rQuiz,result:rResult,hy:rHY,hyp:rHyp,kw:rKW,unit:rUnit,quality:rQuality,qedit:rQEdit,adm:rAdm,spc:rAdm,advisor:rAdvisor,report:rReport,legend:rLegend,exam:rExam,lres:rLRes,lrev:rQuiz,admq:rQuiz,lcase:rLCase,staff:rStaff,launch:rLaunch,lhist:rLHist,teach:rTeach,mhist:rMHist,dhist:rDHist,dates:rDates,mqr:mqRList,mq:mqView,mqhy:mqHY,mqin:mqIn,io:rIO,tch:rTch,taker:rTaker,case:rCase,osl:osSetup,osx:osRunView,osr:osResView,osh:osHistView,osq:osQuality,osspc:osSpcView})[v]();
   if(!quiz&&typeof HS_RET!=="undefined"&&!["mq","result","hy","mqhy"].includes(v))HS_RET=null;
   if(!quiz){if((v==="hy"||v==="mqhy")&&typeof hsRestoreY==="function"&&hsRestoreY())return;window.scrollTo(0,0);}
 }

@@ -66,10 +66,10 @@ if PACK or WEBSPR:
             sheets[-1].append((k,im));h+=im.height
         for si,sh in enumerate(sheets):
             W=max(im.width for _,im in sh);H=sum(im.height for _,im in sh)
-            c=Image.new('RGB',(W,H),'white');y=0;fn='img/pk_%s_%d.jpg'%(g,si)
+            c=Image.new('RGB',(W,H),'white');y=0;wp=WEBSPR and re.match(r'g(q|k|r|s|ms|mr|mq|mk)1\d\d(?=_)',g);fn='img/pk_%s_%d.%s'%(g,si,'webp' if wp else 'jpg')   # 24 Dec 2026: หน้าตัวหนังสือของ Gyne SI เป็น WebP — เว็บรวมชนเพดาน GitHub Pages 1 GB
             for k,im in sh:
                 c.paste(im,(0,y));packs[k]={'p':fn,'w':im.width,'h':im.height,'W':W,'H':H,'y':y};y+=im.height
-            c.save(os.path.join(OUT,fn),quality=82,optimize=True,progressive=False)   # baseline, not progressive (22 Dec 2026): a progressive JPEG needs a full-size buffer while it decodes — heavy for an iPad short of memory
+            c.save(os.path.join(OUT,fn),'WEBP',quality=55,method=4) if wp else c.save(os.path.join(OUT,fn),quality=82,optimize=True,progressive=False)   # baseline, not progressive (22 Dec 2026): a progressive JPEG needs a full-size buffer while it decodes — heavy for an iPad short of memory
             if WEBSPR:
                 v=hashlib.md5(open(os.path.join(OUT,fn),'rb').read()).hexdigest()[:8]
                 for k,_ in sh: packs[k]['p']=fn+'?v='+v

@@ -35,6 +35,12 @@
 - กฎข้อซ้ำ: ตัดเฉพาะข้อที่ซ้ำกันแน่ ๆ ข้ามไฟล์ในปีและ rotate เดียวกัน (Project doc `kit/กติกาการรวมคีย์หลายปี.md`)
 - ชื่อคนในรูปไฟล์แยก rotate ปิดด้วย `parts/sigyne/y5/redact.py`
 
+## SI124–127, SI134 (ลง 24 ธ.ค. 2026) — คลังรวม 2,140 ข้อ
+- **SI134** 212 ข้อ (Ro401–404, 408; Ro405–407 ไฟล์ว่าง) · **SI127** 267 · **SI126** 285 (Pool 124–126 ที่ไม่รู้ rotate = `RoX` 46 ข้อ) · **SI125** 264 · **SI124** 155
+- `data_b41–b75.js` สร้างจาก `parts/sigyne/y6/gen6.py` (อย่าแก้มือ) · โจทย์/คำตอบ/ข้อที่ปรับของ SI134 อยู่ใน `s134.py` · เฉลย `zqZ*.json` · กติกา `BRIEF6.md`
+- MEQ/SEQ SI134 20 ข้อ 59 ข้อย่อย = `meq_b2.js` จาก `meqbuild6.py`
+- รูปหน้าไฟล์ Gyne บนเว็บเป็น WebP q55 (build_site.py) เพราะเว็บรวม MDCU+SI ~968 MB ใกล้เพดาน GitHub Pages 1 GB
+
 ## MEQ (`meq_b1.js`) — แบ่ง 3 แบบด้วย `sty` + `meqStyles` ใน `si/config.json`
 Case (MEQ) = `case` · Long answer (SEQ) = `seq` · Short answer (Formative) = `form` (ไฟล์ชื่อขึ้นต้น Form)
 - SI133: Case 7 · SEQ 19 (65 ข้อย่อย) · Ro405 ไม่มี · สร้างจาก `parts/sigyne/y5/meq_*.json` → `meqbuild.py`
@@ -43,6 +49,6 @@ Case (MEQ) = `case` · Long answer (SEQ) = `seq` · Short answer (Formative) = `
 1) RTCOG + สไลด์ศิริราช → 2) ACOG / ESHRE / ASCCP / CDC / FIGO → 3) Berek & Novak 17e (2025), Williams Gynecology 4e (2020) · โจทย์ที่ระบุชื่อ guideline ใช้อันนั้น · ข้อคาบเกี่ยว OB (ectopic ฯลฯ) ลงทุกข้อ
 
 ## อื่น ๆ
-- ยังไม่ทำสรุป High-yield จนกว่าผู้ใช้สั่ง
+- **สรุป High-yield (Phase 2) ครบ 24 ธ.ค. 2026**: `sum_mcq_*.js` 17 เรื่อง + `sum_meq_case_*` / `sum_meq_seq_*` · สคริปต์ `parts/sigyne/y6/src/hy_*.py` (ห้ามรันซ้ำโดยไม่เช็ก เพราะแก้แท็กหลังสร้าง) · brief `parts/sigyne/y6/BRIEF_HY.md` · ลงข้อเพิ่มแล้วต้องเพิ่ม key ใน section และรัน `node tools/sumcheck.js si/data_obgyn MCQ`
 - ตั้งค่าใน `si/config.json`: `scope` เฉพาะ Gyne, `meqTopics` 3 หมวด (gyn, onco, repro), `mornMEQ` · จำนวนข้อ/เวลาสอบจริงยังไม่ใส่
 - CTA การตรวจภายใน และการทำ Pap Smear: ผู้ใช้สั่งเปิดให้ทุกคน 23 ธ.ค. 2026 → `CTA_DEF` ใน `site/teach_data.js` (id `siobcta01`) · สำเนา Project doc `obgyn/cta/OB-GYN-CTA-SI.procs.json` · CTA ที่ส่งใหม่ขึ้นให้ทุกคนตั้งแต่แรก
