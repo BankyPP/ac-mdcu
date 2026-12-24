@@ -12,5 +12,5 @@ G.sort(key=lambda g:-len({k.rsplit('|',1)[0] for k in g['k']}))
 print(f'# {t}: {len(K)} ข้อ · {len(G)} กลุ่มคำถาม · {len({k.rsplit("|",1)[0] for k in K})} rotations')
 for i,g in enumerate(G,1):
     k=g['k'][0];q=A[k];print(f'\n== กลุ่ม {i} · {len(g["k"])} ข้อ · tags {", ".join(TG[k])}');print('Q:',T(q['stem'])[:420]);print('ตอบ:',q['opts'][q['ans']],'| ตัวลวง:',' / '.join(o[:45] for j,o in enumerate(q['opts']) if j!=q['ans']))
-    print('why:',T(q['why'])[:420]);print('trap:',T(q['trap'])[:200])
-    print('members:',json.dumps(g['k'],ensure_ascii=False))
+    print('why:',T(q['why'])[:300]);print('trap:',T(q['trap'])[:130])
+    print('ปี:',', '.join(sorted({x[:5] for x in g['k']},reverse=True)),'· key ตัวแทน',k)
