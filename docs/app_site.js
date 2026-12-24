@@ -1387,7 +1387,7 @@ function ioTopics(wid){const m=new Map();ioAll(wid).forEach(x=>((x.p.topics&&x.p
   Object.keys(ioMerged(wid)).forEach(t=>{if(!m.has(t))m.set(t,[]);});return m;}
 function ioSeenS(){const P=P_();return P.ioSeen||(P.ioSeen={});}
 const ioRev=p=>+p.rev||1;
-function ioNewP(p){return (ioSeenS()[p.id]||0)<ioRev(p);}
+function ioNewP(p){return (ioSeenS()[p.sk||p.id]||0)<ioRev(p);}
 function ioNewT(t,xs){const M=ioMerged()[t];return M?(ioSeenS()["T:"+t]||0)<(+M.rev||1):xs.some(x=>ioNewP(x.p));}
 function ioNewD(d){return (d.pages||[]).some(ioNewP);}
 function ioNewK(k){if(k==="M"){for(const [t,xs] of ioTopics())if(ioNewT(t,xs))return true;return false;}return ioD().filter(d=>d.kind===k).some(ioNewD);}
@@ -1425,7 +1425,7 @@ function rIO(){const a=(location.hash||"").replace(/^#\/?/,"").split("/").slice(
   else if(K==="p"){const x=ioAll().find(y=>y.p.id===a[1]);if(!x){go(ward+"/io");return;}const {d,p,i}=x,ps=d.pages||[],one=ps.length===1,KN=IO_K.find(y=>y[0]===d.kind)||["","ไฟล์"];
     h+=back(one?ioHref(d.kind):ioHref("d",d.code),one?KN[1]:`${d.code} ${d.title}`)+`<div class="iohead"><span class="iocode">${esc(d.code)}${one?"":` · ${i+1}/${ps.length}`}</span><h1 class="h2">${esc(p.title)}</h1><p class="sub" style="margin:0">${esc(d.title)}${p.upd?` · อัปเดต ${ioDate(p.upd)}`:""}${(p.topics||[]).length?` · ${p.topics.map(t=>`<a href="${ioHref("t",t)}">${esc(t)}</a>`).join(", ")}`:""}</p></div>${ioLegend(d)}<div class="iobody">${ioRich(p.html,p)}</div>${ioRefs(p)}`;
     h+=`<div class="ionav">${i>0?`<a class="btn ghost" href="${ioHref("p",ps[i-1].id)}">‹ ${esc(ps[i-1].title)}</a>`:"<span></span>"}${i<ps.length-1?`<a class="btn primary" href="${ioHref("p",ps[i+1].id)}">${esc(ps[i+1].title)} ›</a>`:`<a class="btn" href="${one?ioHref(d.kind):ioHref("d",d.code)}">กลับรายการ</a>`}</div>`;
-    ioMark([[p.id,ioRev(p)]]);}
+    ioMark([[p.sk||p.id,ioRev(p)]]);}
   else if(K==="M"){const TP=[...ioTopics()];h+=back(ioHref(),"Round I/O")+`<h1 class="h2">รวมตามเรื่อง</h1><p class="sub" style="margin:0 0 10px">ทุก L / R / T / N ของเรื่องเดียวกันอยู่ในหน้าเดียว</p>`;
     h+=TP.length?`<div class="iolist">`+TP.map(([t,xs])=>ioRow(ioHref("t",t),"",t,`${[...new Set(xs.map(x=>x.d.code))].join(" · ")||"สรุปรวม"} · ${xs.length} หัวข้อย่อย`,ioNewT(t,xs))).join("")+`</div>`:`<div class="empty">ยังไม่มีเนื้อหา</div>`;}
   else if(K==="t"){const t=a[1],xs=ioTopics().get(t);if(!xs){go(ward+"/io/M");return;}const M=ioMerged()[t];
@@ -1433,7 +1433,7 @@ function rIO(){const a=(location.hash||"").replace(/^#\/?/,"").split("/").slice(
     if(M)h+=`<div class="iobody">${ioRich(M.html)}</div>`;
     if(xs.length){h+=`<div class="iotoc"><b>ในหน้านี้</b>${xs.map((x,j)=>`<button type="button" class="linkbtn" data-iojump="ios${j}">${esc(x.d.code)} · ${esc(x.p.title)}</button>`).join("")}</div>`;
       h+=xs.map((x,j)=>`<section class="iosec" id="ios${j}"><h2 class="iosrc"><span class="iocode">${esc(x.d.code)}</span> ${esc(x.p.title)} <a class="iosrcl" href="${ioHref("p",x.p.id)}">เปิดหน้าเดี่ยว →</a></h2>${ioLegend(x.d)}<div class="iobody">${ioRich(x.p.html,x.p)}</div>${ioRefs(x.p)}</section>`).join("");}
-    ioMark((M?[["T:"+t,+M.rev||1]]:[]).concat(xs.map(x=>[x.p.id,ioRev(x.p)])));}
+    ioMark((M?[["T:"+t,+M.rev||1]]:[]).concat(xs.map(x=>[x.p.sk||x.p.id,ioRev(x.p)])));}
   else{go(ward+"/io");return;}
   h+=`</div>`;$("main").innerHTML=h;ioRefsWire();
   document.querySelectorAll("[data-iojump]").forEach(b=>b.onclick=()=>{const el=$(b.dataset.iojump);if(el)el.scrollIntoView({block:"start"});});}
@@ -1459,7 +1459,7 @@ const SPC_KN={R:"Resource (R)",T:"Textbook (T)",N:"โน้ตวอร์ด (
 function spcUnits(wid,ty){wid=wid||ward;const W=WARDS[wid],o=[],ioR=new Set();
   ioD(wid,ty||"MCQ").forEach(d=>{if(!["R","T","N","L"].includes(d.kind))return;if(d.kind==="R"||d.kind==="T")ioR.add(d.code);
     (d.pages||[]).forEach(p=>{const t=ioPlain(p.html);if(!t)return;
-      o.push({key:"p:"+p.id,id:p.id,kind:d.kind,code:d.kind==="N"?"N":d.code,doc:d.kind==="N"?"โน้ตวอร์ด":d.title,title:p.title,topics:(p.topics&&p.topics.length)?p.topics:["อื่น ๆ"],rev:+p.rev||1,text:t.slice(0,9000)});});});
+      o.push({key:"p:"+(p.sk||p.id),id:p.sk||p.id,kind:d.kind,code:d.kind==="N"?"N":d.code,doc:d.kind==="N"?"โน้ตวอร์ด":d.title,title:p.title,topics:(p.topics&&p.topics.length)?p.topics:["อื่น ๆ"],rev:+p.rev||1,text:t.slice(0,9000)});});});
   [["R",resOf(W)],["T",txtOf(W)]].forEach(([K,L_])=>L_.forEach(r=>{if(!resPts(r).length||(r.code&&ioR.has(r.code)))return;
     const tp=[].concat(r.tags||[]);if(r.topic&&!tp.includes(r.topic))tp.push(r.topic);
     o.push({key:(K==="T"?"t:":"r:")+(r.code||"")+"|"+r.title,kind:K,code:r.code||K,doc:r.title,title:r.title,topics:tp.length?tp:["อื่น ๆ"],rev:1,text:"- "+resPts(r).join("\n- ")});}));
@@ -1505,7 +1505,7 @@ function spcScore(A,q,i){const R_=A.run||(A.run={n:0,r:0,byT:{},t0:now()}),ok=i=
 function spcSharedSel(L_){const A=spcA(),S=A.sel;if(S.all)return L_;const keys=new Set(spcPool().map(u=>u.key));if(!keys.size)return [];
   return L_.filter(x=>keys.has(x.q.srcKey)||(x.q.spcT||[]).some(t=>S.T.includes(t)));}
 /* explanation: the file and the lines that answer this question + a link to that Round I/O page */
-function spcSrcBox(q){return `<div class="spcsrc"><div class="spch">📄 ที่มาในไฟล์ของวอร์ด: <b>${esc(q.srcRes||"ไฟล์ของวอร์ด")}</b></div>${q.quote?`<div class="spcq">${q.quote}</div>`:""}${q.conflict?`<div class="spcwarn">⚠ ${q.conflict}</div>`:""}${q.srcPage&&ioAll().some(x=>x.p.id===q.srcPage)?`<a class="linkbtn" href="${ioHref("p",q.srcPage)}">เปิดหน้านี้ใน Round I/O →</a>`:""}</div>`;}
+function spcSrcBox(q){return `<div class="spcsrc"><div class="spch">📄 ที่มาในไฟล์ของวอร์ด: <b>${esc(q.srcRes||"ไฟล์ของวอร์ด")}</b></div>${q.quote?`<div class="spcq">${q.quote}</div>`:""}${q.conflict?`<div class="spcwarn">⚠ ${q.conflict}</div>`:""}${q.srcPage&&ioAll().some(x=>(x.p.sk||x.p.id)===q.srcPage)?`<a class="linkbtn" href="${ioHref("p",ioAll().find(x=>(x.p.sk||x.p.id)===q.srcPage).p.id)}">เปิดหน้านี้ใน Round I/O →</a>`:""}</div>`;}
 function spcSelTxt(wid){const A=spcA(wid),S=A.sel;if(S.all)return "สุ่มจากทุกเรื่อง"+(S.L?" (รวม L)":"");
   const us=spcAvail(wid).filter(u=>S.U.includes(u.key)),a=S.T.slice(0,3).concat(us.slice(0,3-Math.min(3,S.T.length)).map(u=>u.kind==="N"?u.title:u.code));
   const n=S.T.length+us.length;return n?a.join(", ")+(n>a.length?` และอีก ${n-a.length}`:""):"ยังไม่ได้เลือก";}
@@ -3205,7 +3205,7 @@ function initWard(w){
   /* Round I/O: every code (L / R / T / N) always listed by number ascending within its kind — L02 < L07.1 < L10 < L99.03 · R00 < R00.A < R00.C < R01 (letter sub-codes, 16 Nov 2026) · R01 < R22 · T01 < T03 (also orders "รวมตามเรื่อง" and Specialty-round lists) */
   ioSortW(W);
   W.byLec={};
-  W.UNIT.forEach(Lc=>{W.byLec[Lc.id]=Lc;Lc.QB.forEach((q,i)=>{q.unit=Lc.id;q.n=q.n||i+1;q.id="U"+q.n;q.set=Lc.short||Lc.title;q.ro="Unit";q.uid="U|"+Lc.id+"|"+q.n;W.byU[q.uid]=q;});
+  W.UNIT.forEach(Lc=>{W.byLec[Lc.id]=Lc;Lc.QB.forEach((q,i)=>{q.unit=Lc.id;q.n=q.n||i+1;q.id="U"+q.n;q.set=Lc.short||Lc.title;q.ro="Unit";q.uid="U|"+(Lc.key||Lc.id)+"|"+q.n;/* Lc.key = the chapter code before a renumbering (24 Dec 2026): saved answers stay with their chapter */W.byU[q.uid]=q;});
     /* question numbers follow the slides (user 19 Dec 2026, every chapter): Lc.ord = questions in slide/topic order, shown as U1, U2, … in that order ·
        q.n / q.uid stay the file's own number, so progress, notes and history are untouched (QB order is kept too — the _x answer file matches by position) */
     Lc.ord=uOrdOf(Lc);Lc.ord.forEach((q,k)=>{q.id="U"+(k+1);});});
@@ -3216,7 +3216,7 @@ function uOrdOf(Lc){const Q=Lc.QB;if(Array.isArray(Lc.slideOrd)&&Lc.slideOrd.len
     Q.forEach((q,i)=>{if(!got.has(q)){const prev=i?o.indexOf(Q[i-1]):-1;o.splice(prev+1,0,q);got.add(q);}});return o;}
   return uSlideOrd(Q).map(i=>Q[i]);}
 /*UORD>*/
-/* slide order of a Unit chapter from each question's q.src ("L28 … · หน้า 4, 5 · …", "ไฟล์ A หน้า 1·3 + ไฟล์ B หน้า 2", "สไลด์หน้า 2 + ชีท อ.พรเทพ หน้า 3") ·
+/* slide order of a Unit chapter from each question's q.src ("L26 … · หน้า 4, 5 · …", "ไฟล์ A หน้า 1·3 + ไฟล์ B หน้า 2", "สไลด์หน้า 2 + ชีท อ.พรเทพ หน้า 3") ·
    reference file = the slides (no label / "สไลด์" / ไฟล์ A), else the most-cited file · pages of other files are placed on the slides' page scale through
    questions that cite both · key = earliest page cited · same key → the file's own order · no page → stays right after the question before it */
 function uPages(src){const s=String(src||"").replace(/\([^()]*\)/g," "),out=[];
