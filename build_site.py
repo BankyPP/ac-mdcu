@@ -62,7 +62,7 @@ if PACK or WEBSPR:
         ims=[(k,Image.open(J(imgs[k])).convert('RGB')) for k in ks]
         sheets=[[]];h=0
         for k,im in ims:
-            if h+im.height>((16000 if re.search(r'(12[4-7]|134)$',g) else 30000) if PACK else 2000) and sheets[-1]: sheets.append([]);h=0
+            if h+im.height>((16000 if re.match(r'g[a-z]+(12[4-7]|134)$',g) else 30000) if PACK else 2000) and sheets[-1]: sheets.append([]);h=0
             sheets[-1].append((k,im));h+=im.height
         for si,sh in enumerate(sheets):
             W=max(im.width for _,im in sh);H=sum(im.height for _,im in sh)
