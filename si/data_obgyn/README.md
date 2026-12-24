@@ -44,6 +44,10 @@
 ## MEQ (`meq_b1.js`) — แบ่ง 3 แบบด้วย `sty` + `meqStyles` ใน `si/config.json`
 Case (MEQ) = `case` · Long answer (SEQ) = `seq` · Short answer (Formative) = `form` (ไฟล์ชื่อขึ้นต้น Form)
 - SI133: Case 7 · SEQ 19 (65 ข้อย่อย) · Ro405 ไม่มี · สร้างจาก `parts/sigyne/y5/meq_*.json` → `meqbuild.py`
+- **Short answer (Formative) 179 ข้อ 391 ข้อย่อย (ลง 24 ธ.ค. 2026)** = `meq_b3.js` สร้างจาก `parts/sigyne/form/build.py` (อย่าแก้มือ): ต้นแบบเฉลย 68 ชิ้น `m_*.json` + ไฟล์แยก rotate `sep.py` → แจกทุกรอบที่ออก · เกณฑ์ `chk.py` · รูป `imgs.py` (คนในรูปถ่ายปิดเทา)
+  - ปี/Ro (ผู้ใช้สั่ง 24 ธ.ค.): ไฟล์แยก Form_402/403/404/408 = SI134 · ไฟล์รวมใช้ปีที่ไฟล์บอก (SI130 411–412 · SI131 407–408, 411–412 · SI132 402, 407 · SI133 401, 403, 407) · ไม่บอกรุ่น = ปี "Form" (404, 405, 406, 409, 413–414 ก, 413–414 ข) · ไม่รู้ Ro = XX, YY, ZZ, AA… (ยังไม่ได้ใช้) · ซ้ำข้ามรอบลงทุกรอบ
+  - ไฟล์รวมบอก OG441 = ชุดเดียวกับ 403 จึงไม่ลงแยก (เนื้อหาตรงกับไฟล์ Form_404) · Ro406 ในไฟล์รวมมีแค่ 9 ข้อ
+  - High-yield แยกแท็บของตัวเอง `sum_meq_form_{gyn,onco,repro}.js` จาก `parts/sigyne/form/src/hy_form.py` (ไม่ปนกับ Case/SEQ)
 
 ## Reference (ผู้ใช้เลือก 21 ธ.ค. 2026)
 1) RTCOG + สไลด์ศิริราช → 2) ACOG / ESHRE / ASCCP / CDC / FIGO → 3) Berek & Novak 17e (2025), Williams Gynecology 4e (2020) · โจทย์ที่ระบุชื่อ guideline ใช้อันนั้น · ข้อคาบเกี่ยว OB (ectopic ฯลฯ) ลงทุกข้อ

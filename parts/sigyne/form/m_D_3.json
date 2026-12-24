@@ -1,0 +1,304 @@
+[
+ {
+  "id": "11.1",
+  "tags": [
+   "gyn"
+  ],
+  "title": "Pelvic organ prolapse",
+  "stem": "A 70-year-old woman has had an intermittent mass protruding from the vagina for 2 years.",
+  "gray": "หญิงอายุ 70 ปี มีก้อนยื่นทางช่องคลอดเป็น ๆ หาย ๆ มา 2 ปี",
+  "subs": [
+   {
+    "sid": "1",
+    "gray": "จงให้การวินิจฉัยโรค",
+    "q": "Give the diagnosis.",
+    "tags": [
+     "gyn"
+    ],
+    "marks": 5,
+    "ctx": "หญิง 70 ปี มีก้อนยื่นทางช่องคลอดเป็น ๆ หาย ๆ 2 ปี และภาพอวัยวะเพศภายนอก",
+    "qx": "เขียนชื่อโรค 1 โรค ถ้าบอกได้ให้ระบุส่วนที่หย่อน",
+    "rubric": "<b>ได้</b>: pelvic organ prolapse, cystocele / anterior vaginal wall prolapse หรือ prolapse of vaginal stump อย่างใดอย่างหนึ่ง · <b>บางส่วน</b>: ตอบ uterine prolapse (ภาพไม่เห็น cervical os แต่บางรอบผู้สอนให้คะแนน) หรือเขียนแค่ก้อนที่ช่องคลอด · <b>ไม่ได้</b>: Bartholin cyst, vaginal cancer, cervical polyp",
+    "key": "Pelvic organ prolapse — cystocele (anterior vaginal wall prolapse) / prolapse of vaginal stump · เกณฑ์/หมายเหตุ: ตอบอย่างใดอย่างหนึ่งได้ 5 คะแนน · ถ้าเห็น cervical os ให้ตอบ uterine prolapse",
+    "ans": "<b>Pelvic organ prolapse (POP)</b> — เข้ากับ <b>cystocele (anterior vaginal wall prolapse)</b> ที่ยื่นพ้น hymen โดยไม่เห็น cervical os",
+    "exp": "<p><b>อ่านรูปทีละจุด:</b></p><ul><li><b>ก้อนรีเรียบมันสีชมพูยื่นพ้นปากช่องคลอด</b> ผิวเป็นเยื่อบุช่องคลอด ไม่ใช่ผิวหนัง</li><li><b>ก้อนต่อเนื่องลงมาจากด้านบน (ด้านหน้า)</b> และมีขอบล่างกับ hymen แยกเห็นได้ จึงเข้ากับผนังช่องคลอดด้านหน้าหย่อนพากระเพาะปัสสาวะลงมา</li><li><b>ไม่เห็น cervical os ที่ปลายก้อน</b> จึงไม่สนับสนุน uterine prolapse</li></ul><p><b>ประวัติ:</b> เป็น ๆ หาย ๆ เข้ากับ POP เพราะยื่นออกเมื่อยืนหรือเบ่ง และ<b>กลับเข้าเมื่อนอน</b></p><p><b>แยกจาก:</b> rectocele นูนจากผนังด้านหลัง · <b>vaginal stump (vault) prolapse</b> หน้าตาคล้ายกันได้แต่ต้องมีประวัติตัดมดลูก · Bartholin cyst อยู่ข้างเดียวที่ตำแหน่ง 4 หรือ 8 นาฬิกา · มะเร็งผิวขรุขระและเป็นแผล</p><p><b>ยืนยัน:</b> ใช้ speculum กดผนังทีละด้านขณะเบ่ง แล้วให้ระยะด้วย <b>POP-Q</b></p>",
+    "points": [
+     "Pelvic organ prolapse",
+     "ระบุส่วนที่หย่อน: cystocele / anterior vaginal wall หรือ vaginal stump",
+     "ไม่เห็น cervical os"
+    ],
+    "kw": [
+     [
+      "pelvic\\s*organ\\s*prolapse|\\bPOP\\b|prolapse|cystocele|หย่อน"
+     ],
+     [
+      "cystocele|anterior\\s*(vaginal\\s*)?wall|stump|vault|กระเพาะปัสสาวะหย่อน"
+     ],
+     [
+      "cervical\\s*os|(no|without)\\s*(cervix|os)|ไม่เห็นปากมดลูก"
+     ]
+    ]
+   },
+   {
+    "sid": "2",
+    "gray": "จงบอกปัจจัยเสี่ยงของการเกิดภาวะนี้มา 1 ข้อ",
+    "q": "Give 1 risk factor for this condition.",
+    "tags": [
+     "gyn"
+    ],
+    "marks": 5,
+    "ctx": "ภาวะเดียวกับที่วินิจฉัยจากภาพ",
+    "qx": "เขียนปัจจัยเสี่ยง 1 อย่าง",
+    "rubric": "<b>ได้</b>: multiparity, operative vaginal delivery, ความดันในช่องท้องสูงเรื้อรัง (ไอ ท้องผูก ยกของหนัก อ้วน), menopause หรืออายุมาก อย่างใดอย่างหนึ่ง · <b>บางส่วน</b>: ตอบกว้างว่าเคยคลอดหรือกล้ามเนื้ออ่อนแรงโดยไม่บอกสาเหตุ · <b>ไม่ได้</b>: ตอบปัจจัยเสี่ยงของมะเร็ง เช่น HPV หรือ nulliparity",
+    "key": "Multiparity, operative vaginal delivery, ความดันในช่องท้องสูงเรื้อรัง (ไอเรื้อรัง ท้องผูก ยกของหนัก อ้วน), menopause / อายุมาก · เกณฑ์/หมายเหตุ: ตอบข้อใดข้อหนึ่งได้ 5 คะแนน",
+    "ans": "<b>Multiparity (คลอดทางช่องคลอดหลายครั้ง)</b> · คำตอบอื่นที่ใช้ได้: operative vaginal delivery, ความดันในช่องท้องสูงเรื้อรัง (ไอเรื้อรัง ท้องผูก ยกของหนัก อ้วน), menopause, อายุมาก",
+    "exp": "<p><b>หลักคิด:</b> อวัยวะในอุ้งเชิงกรานอยู่ได้ด้วย <b>levator ani</b> ที่ปิด genital hiatus ร่วมกับ <b>endopelvic fascia และ uterosacral–cardinal ligament</b> ปัจจัยเสี่ยงจึงแบ่งเป็น 3 กลุ่ม</p><ul><li><b>ฉีกหรือยืดตอนคลอด:</b> multiparity เป็นปัจจัยหลัก · <b>forceps</b> ทำให้ levator ani หลุดจาก pubis ได้ · ทารกตัวโต เบ่งนาน</li><li><b>แรงดันจากด้านบนซ้ำ ๆ:</b> ไอเรื้อรัง/COPD ท้องผูก ยกของหนัก อ้วน</li><li><b>เนื้อเยื่อเสื่อม:</b> อายุมาก menopause ทำให้ collagen และเลือดเลี้ยงลดลง · โรคเนื้อเยื่อเกี่ยวพัน เช่น Ehlers–Danlos · เคยตัดมดลูกทำให้ยอดช่องคลอดขาดที่ยึด</li></ul><p><b>เลือกตอบอย่างไร:</b> หญิง 70 ปีมี<b>อายุมากและ menopause</b> อยู่ในโจทย์แล้ว แต่ multiparity เป็นคำตอบที่ตรงที่สุดในเชิงกลไก เขียนได้อย่างเดียวให้เลือกคำที่ชัด</p><p><b>นำไปใช้:</b> ปัจจัยที่แก้ได้คือน้ำหนัก ไอ และท้องผูก ควรแก้ก่อนผ่าตัดเพื่อลดการเป็นซ้ำ</p>",
+    "points": [
+     {
+      "label": "ปัจจัยเสี่ยง 1 อย่าง",
+      "any": [
+       "Multiparity / คลอดทางช่องคลอดหลายครั้ง",
+       "Operative vaginal delivery",
+       "ความดันในช่องท้องสูงเรื้อรัง",
+       "Menopause / estrogen ต่ำ",
+       "อายุมาก",
+       "อ้วน",
+       "เคยตัดมดลูก / เคยผ่าตัด prolapse",
+       "โรคเนื้อเยื่อเกี่ยวพันหรือประวัติครอบครัว"
+      ],
+      "need": 1
+     }
+    ],
+    "kw": [
+     [
+      [
+       "multipar|parity|vaginal\\s*(deliver|birth)|คลอด(ทางช่องคลอด|บุตร|ลูก|หลายครั้ง)|มีบุตรหลายคน"
+      ],
+      [
+       "operative|forceps|vacuum|ใช้คีม|เครื่องดูดสุญญากาศ|หัตถการช่วยคลอด"
+      ],
+      [
+       "(abdominal|intra-?abdominal)\\s*pressure|ความดันในช่องท้อง|cough|ไอเรื้อรัง|constipat|ท้องผูก|lift|ยกของหนัก|COPD"
+      ],
+      [
+       "menopaus|estrogen|หมดประจำเดือน|หมดระดู|วัยทอง"
+      ],
+      [
+       "old\\s*age|advanced\\s*age|aging|ageing|elderly|อายุมาก|สูงอายุ|สูงวัย"
+      ],
+      [
+       "obes|\\bBMI\\b|อ้วน|น้ำหนักเกิน"
+      ],
+      [
+       "hysterectomy|ตัดมดลูก|prior\\s*(pelvic\\s*)?surgery"
+      ],
+      [
+       "connective|collagen|ehlers|marfan|family|ครอบครัว|เนื้อเยื่อเกี่ยวพัน"
+      ]
+     ]
+    ]
+   }
+  ],
+  "interp": "ให้ภาพก้อนยื่นจากช่องคลอดในหญิงสูงอายุ ถาม<b>ชื่อโรค</b>และ<b>ปัจจัยเสี่ยงเพียง 1 อย่าง</b> — กุญแจในภาพคือดูว่าเห็น <b>cervical os</b> ที่ปลายก้อนหรือไม่",
+  "trap": "เห็นก้อนยื่นแล้วตอบ <b>uterine prolapse</b> ทันที ทั้งที่ปลายก้อนไม่มี cervical os · เขียนคำกว้าง <b>pelvic organ prolapse</b> ก่อนแล้วค่อยระบุ cystocele จะปลอดภัยที่สุด · vaginal stump prolapse ใช้ได้เมื่อ<b>เคยตัดมดลูก</b> ซึ่งโจทย์ไม่ได้บอก",
+  "summary": [
+   "<b>POP แบ่งตามส่วน</b>: anterior (cystocele) · apical (uterus หรือ vault) · posterior (rectocele, enterocele)",
+   "ส่วนที่หย่อนบ่อยที่สุดคือ <b>anterior compartment</b>",
+   "<b>POP-Q</b> วัดเทียบ hymen: stage 1 สูงกว่า hymen เกิน 1 cm · 2 อยู่ใน ±1 cm · 3 ต่ำกว่าเกิน 1 cm · 4 ยื่นเกือบหมด",
+   "อาการ: <b>รู้สึกมีก้อนหน่วง</b> ปัสสาวะไม่สุด ต้องดันก้อนก่อนปัสสาวะ ท้องผูก แผลเสียดสี",
+   "ไม่มีอาการ → <b>เฝ้าดูได้</b> · มีอาการ → <b>pelvic floor muscle training หรือ pessary</b> ก่อนหรือแทนผ่าตัด",
+   "ผ่าตัดตามส่วน: <b>anterior colporrhaphy</b> · posterior colporrhaphy · apical suspension · colpocleisis ในผู้ที่ไม่ต้องการมีเพศสัมพันธ์",
+   "ก่อนผ่าตัดต้องหา <b>occult stress incontinence</b> โดยดันก้อนกลับแล้วให้ไอ"
+  ],
+  "opinion": "เห็นด้วยกับคีย์ <b>ความมั่นใจสูง</b>ว่าเป็น POP · มั่นใจ<b>ปานกลาง</b>เรื่องชนิด เพราะภาพนิ่งแยก cystocele กับ vaginal stump prolapse ไม่ได้หากไม่รู้ประวัติตัดมดลูก คีย์จึงรับทั้งสองคำ · uterine prolapse ไม่ตรงภาพแม้บางรอบจะให้คะแนน",
+  "mnemonic": "<b>\"เห็น os = มดลูก · ไม่เห็น os = ผนังหรือ stump\"</b>",
+  "variants": [
+   "ก้อนยื่น ปลายก้อนเห็น cervical os → <b>uterine prolapse</b>",
+   "เคยตัดมดลูก 10 ปีก่อน ก้อนยื่นจากยอดช่องคลอด → <b>vaginal vault (stump) prolapse</b>",
+   "ก้อนนูนจากผนังช่องคลอดด้านหลัง ต้องใช้นิ้วดันช่วยถ่ายอุจจาระ → <b>rectocele (posterior vaginal wall prolapse)</b>",
+   "หญิง 82 ปี โรคหัวใจรุนแรง ก้อนยื่นรบกวนมาก → <b>pessary พร้อมนัดล้างและตรวจแผลกดทับ</b>"
+  ],
+  "guide": "ACOG Practice Bulletin No. 214 Pelvic Organ Prolapse (2019) · Berek & Novak's Gynecology 17th ed. (2025); Williams Gynecology 4th ed. (2020) — Pelvic organ prolapse",
+  "notes": "<b>โจทย์:</b> หญิงอายุ 70 ปี มีก้อนยื่นทางช่องคลอดเป็น ๆ หาย ๆ มา 2 ปี 1) จงให้การวินิจฉัยโรค 2) จงบอกปัจจัยเสี่ยงของการเกิดภาวะนี้มา 1 ข้อ<br><b>เฉลย:</b> 1) Pelvic organ prolapse — cystocele (anterior vaginal wall prolapse) / prolapse of vaginal stump — เกณฑ์/หมายเหตุ: ตอบอย่างใดอย่างหนึ่งได้ 5 คะแนน · ถ้าเห็น cervical os ให้ตอบ uterine prolapse 2) Multiparity, operative vaginal delivery, ความดันในช่องท้องสูงเรื้อรัง (ไอเรื้อรัง ท้องผูก ยกของหนัก อ้วน), menopause / อายุมาก — เกณฑ์/หมายเหตุ: ตอบข้อใดข้อหนึ่งได้ 5 คะแนน<br><b>ลายมือ:</b> ไม่มี<br><b>รูป:</b> อวัยวะเพศภายนอกของหญิงสูงอายุ มีก้อนรีผิวเรียบสีชมพูยื่นพ้นปากช่องคลอด ไม่เห็น cervical os มีติ่งเนื้อเล็กที่ขอบล่างใกล้ hymen และมีเคอร์เซอร์เมาส์ทับบนรูป<br><b>ที่ปรับในเว็บ:</b> แปลโจทย์เป็นอังกฤษ · เติม POP-Q และแนวรักษา"
+ },
+ {
+  "id": "12.1",
+  "tags": [
+   "gyn"
+  ],
+  "title": "Endosampler (MedGyn endosampler)",
+  "stem": "The picture is shown below.",
+  "gray": "",
+  "subs": [
+   {
+    "sid": "1",
+    "gray": "จงบอกชื่อเครื่องมือในภาพ",
+    "q": "Name the instrument in the picture.",
+    "tags": [
+     "gyn"
+    ],
+    "marks": 5,
+    "ctx": "ภาพเครื่องมือ 2 ชุด แต่ละชุดมีท่อพลาสติกใสเรียวยาวและ syringe",
+    "qx": "เขียนชื่อเครื่องมือ 1 ชื่อ",
+    "rubric": "<b>ได้</b>: Endosampler / MedGyn endosampler · <b>บางส่วน</b>: ตอบ MedGyn อย่างเดียว (บางรอบให้เต็ม บางรอบให้ 3–4 คะแนน) หรือตอบ Endocell / Pipelle ซึ่งเป็น endometrial sampler คนละแบบ (รอบหนึ่งเฉลย Endocell) · <b>ไม่ได้</b>: MVA syringe, uterine curette, uterine sound, IUD inserter",
+    "key": "Endosampler® (MedGyn endosampler) · เกณฑ์/หมายเหตุ: รอบ 407 (SI133) เฉลย “Endocell” (ตอบ MedGyn ได้ 4) — แต่ Endocell เป็นแบบแกนดูด ไม่มี syringe",
+    "ans": "<b>Endosampler (MedGyn endosampler)</b> — ท่อพลาสติกปลายโค้งที่ต่อกับ syringe ใช้เก็บเยื่อบุโพรงมดลูก",
+    "exp": "<p><b>อ่านรูป:</b></p><ul><li><b>ท่อพลาสติกใสเรียวเล็ก</b> ปลายโค้งเล็กน้อยตามแนวมดลูก มี<b>ขีดบอกความลึก</b>ตามท่อ</li><li><b>Syringe พลาสติก</b> ต่อที่โคนท่อ เป็นตัวสร้างแรงดูด · รูปบนประกอบแล้ว รูปล่างแยกชิ้น</li></ul><p><b>สเปกผู้ผลิต:</b> ท่อกึ่งแข็งปลายเรียวขนาด <b>3 mm</b> และ syringe 10 mL ทำที่ OPD ได้โดยไม่ต้องดมยา</p><p><b>แยกจากเครื่องมือที่คล้าย:</b></p><ul><li><b>Endocell / Pipelle:</b> ท่อเดียวมี<b>แกนดูด (piston) อยู่ข้างใน</b> ไม่มี syringe</li><li><b>MVA:</b> กระบอกใหญ่ราว 60 mL มีวาล์ว ใช้ท่อใหญ่กว่าเพื่อดูดชิ้นส่วนการตั้งครรภ์</li><li><b>Novak curette:</b> โลหะ มีช่องและฟันที่ปลาย ต่อ syringe ได้</li><li><b>Uterine sound:</b> แท่งโลหะตัน ใช้วัดความลึก ไม่ได้เก็บเนื้อ</li></ul><p><b>ตัวตัดสินคือ syringe</b> เห็นท่อเล็กต่อ syringe ให้ตอบ Endosampler</p>",
+    "points": [
+     "Endosampler (MedGyn endosampler)",
+     "ท่อพลาสติกต่อ syringe"
+    ],
+    "kw": [
+     [
+      "endo\\s*-?\\s*sampler|med\\s*-?\\s*gyn|เอนโดแซมเพลอร์"
+     ],
+     [
+      "syringe|ไซริงค์|กระบอกฉีด|หลอดฉีด|suction|ดูด"
+     ]
+    ]
+   },
+   {
+    "sid": "2",
+    "gray": "จงบอกประโยชน์ของเครื่องมือในภาพมา 1 ข้อ",
+    "q": "Give 1 use of the instrument in the picture.",
+    "tags": [
+     "gyn"
+    ],
+    "marks": 5,
+    "ctx": "เครื่องมือเดียวกัน: ท่อพลาสติกเล็กต่อกับ syringe",
+    "qx": "เขียนประโยชน์ 1 อย่าง",
+    "rubric": "<b>ได้</b>: endometrial biopsy / endometrial sampling หรือดูดชิ้นเนื้อในโพรงมดลูกส่งตรวจ · <b>บางส่วน</b>: ตอบว่าตรวจหามะเร็งหรือตรวจ AUB โดยไม่บอกว่าเก็บเยื่อบุ · <b>ไม่ได้</b>: วัดความลึกโพรงมดลูก, ใส่ห่วง, ตัดชิ้นเนื้อปากมดลูก, ยุติการตั้งครรภ์",
+    "key": "Office endometrial biopsy / endometrial sampling · เกณฑ์/หมายเหตุ: เช่น AUB อายุ ≥ 35 ปี, postmenopausal bleeding, แยก endometrial hyperplasia/cancer",
+    "ans": "<b>ดูดเก็บชิ้นเนื้อเยื่อบุโพรงมดลูกส่งตรวจทางพยาธิวิทยา (office endometrial biopsy / endometrial sampling)</b> เพื่อหา endometrial hyperplasia หรือ cancer ใน AUB หรือ postmenopausal bleeding",
+    "exp": "<p><b>ใช้อย่างไร:</b> ตรวจ UPT ก่อน → ตรวจภายในดูทิศมดลูก → จับปากมดลูกให้นิ่ง → วัดความลึก → สอดท่อถึง fundus แล้วถอยเล็กน้อย → <b>ดึง syringe สร้างแรงดูด</b> หมุนและเลื่อนเข้าออกหลายครั้งขณะถอยลงมา → ใส่ชิ้นเนื้อใน formalin</p><ul><li><b>ทำเมื่อ:</b> RTCOG GY 65-025 ให้เก็บเยื่อบุใน <b>AUB อายุ &gt; 45 ปีทุกราย</b> · อายุน้อยกว่านี้เมื่อเสี่ยงสูง เช่น อ้วน PCOS unopposed estrogen tamoxifen หรือรักษาด้วยยาไม่ดีขึ้น · postmenopausal bleeding</li><li><b>เกณฑ์ ≥ 35 ปี</b> เป็นตัวเลขเดิมที่ยังพบในเอกสารสอน</li><li><b>ห้ามทำ:</b> ตั้งครรภ์ · PID เฉียบพลัน · เลือดออกง่ายผิดปกติที่ยังไม่แก้</li></ul><p><b>ข้อจำกัด:</b> เก็บได้แค่บางส่วนของผิวโพรงมดลูก <b>รอยโรคเฉพาะที่ เช่น polyp หรือมะเร็งก้อนเล็กอาจพลาด</b> ผลลบแต่เลือดยังออกต้องทำ hysteroscopy with directed biopsy</p>",
+    "points": [
+     {
+      "label": "ประโยชน์ 1 อย่าง",
+      "any": [
+       "เก็บชิ้นเนื้อเยื่อบุโพรงมดลูกส่งพยาธิวิทยา"
+      ],
+      "need": 1
+     },
+     "หา endometrial hyperplasia / cancer ใน AUB หรือ postmenopausal bleeding"
+    ],
+    "kw": [
+     [
+      [
+       "endometri\\w*\\s*(biops|sampl)|\\bEMB\\b|(ดูด|เก็บ|ตัด)?\\s*ชิ้นเนื้อ|เยื่อบุ(โพรง)?มดลูก"
+      ]
+     ],
+     [
+      "hyperplasia|cancer|carcinoma|มะเร็ง|\\bAUB\\b|post\\s*-?menopaus|เลือดออก"
+     ]
+    ]
+   }
+  ],
+  "interp": "ข้อสอบดูเครื่องมือ ถาม<b>ชื่อ</b>และ<b>ประโยชน์ 1 อย่าง</b> — ต้องสังเกตว่ามี <b>syringe แยกชิ้น</b> เพราะเครื่องมือเก็บเยื่อบุแต่ละแบบต่างกันที่วิธีสร้างแรงดูด",
+  "trap": "ชื่อที่สับสนที่สุดคือ <b>Endocell กับ Endosampler</b> ใช้งานเหมือนกันแต่ Endocell ไม่มี syringe · อีกจุดคือตอบชื่อบริษัท <b>MedGyn อย่างเดียว</b> ซึ่งบางรอบได้ไม่เต็ม ให้เขียน MedGyn endosampler · อย่าสลับกับ MVA ที่กระบอกใหญ่กว่ามาก",
+  "summary": [
+   "<b>ท่อเล็ก + syringe = Endosampler</b> · ท่อเดียวมีแกนดูดข้างใน = Endocell หรือ Pipelle",
+   "ประโยชน์หลักคือ <b>office endometrial biopsy</b> ไม่ต้องถ่างปากมดลูกหรือดมยาในรายส่วนใหญ่",
+   "<b>RTCOG 2565:</b> AUB อายุ &gt; 45 ปีเก็บเยื่อบุทุกราย อายุน้อยกว่านี้ดูปัจจัยเสี่ยง",
+   "<b>ACOG เม.ย. 2026:</b> postmenopausal bleeding ส่วนใหญ่ให้ทำทั้ง TVS และ endometrial sampling ตั้งแต่แรก",
+   "ก่อนทำต้องแน่ใจว่า<b>ไม่ตั้งครรภ์</b> และไม่มีการติดเชื้อในอุ้งเชิงกราน",
+   "ภาวะแทรกซ้อน: <b>ปวดบีบ vasovagal reaction</b> เลือดออก ติดเชื้อ มดลูกทะลุ (พบน้อย)",
+   "ผลปกติหรือเนื้อไม่พอแต่<b>เลือดยังออก</b> → ทำต่อด้วย hysteroscopy with directed biopsy"
+  ],
+  "opinion": "เห็นด้วยกับคีย์ที่ว่า <b>Endosampler</b> ความมั่นใจสูง เพราะเห็น syringe ชัด · ไม่เห็นด้วยกับคีย์รอบหนึ่งที่เฉลย Endocell เพราะรุ่นนั้นเป็นแกนดูดในท่อ · คีย์ให้คะแนนคำว่า MedGyn ไม่เท่ากัน จึงควรเขียน <b>MedGyn endosampler</b> เต็ม ๆ",
+  "mnemonic": "<b>\"Sampler มี Syringe · Cell มีแกน\"</b> (S คู่ S)",
+  "variants": [
+   "หญิง 52 ปี เลือดออกผิดปกติ 3 เดือน UPT ลบ → <b>endometrial sampling ได้ที่ OPD</b>",
+   "ท่อพลาสติกเส้นเดียว มีแกนดึงข้างใน ไม่มี syringe → <b>Endocell หรือ Pipelle</b>",
+   "กระบอกใหญ่ 60 mL มีวาล์ว ต่อท่อพลาสติกใหญ่ → <b>MVA ใช้ดูดชิ้นส่วนการตั้งครรภ์</b>",
+   "Sampling ปกติ แต่ TVS เห็นก้อนเฉพาะที่ในโพรงมดลูก → <b>hysteroscopy ตัดก้อนส่งพยาธิ</b>"
+  ],
+  "guide": "RTCOG GY 65-025 Approach to AUB (2565) · ACOG Clinical Practice Update PMB (16 เม.ย. 2026) · ข้อมูลผลิตภัณฑ์ MedGyn EndoSampler (022720) · Berek & Novak's Gynecology 17th ed. (2025); Williams Gynecology 4th ed. (2020) — Endometrial biopsy",
+  "notes": "<b>โจทย์ (มีแต่รูปกับคำถาม ไม่มีโจทย์นำ):</b> 1) จงบอกชื่อเครื่องมือในภาพ 2) จงบอกประโยชน์ของเครื่องมือในภาพมา 1 ข้อ<br><b>เฉลย:</b> 1) Endosampler® (MedGyn endosampler) — เกณฑ์/หมายเหตุ: รอบ 407 (SI133) เฉลย “Endocell” (ตอบ MedGyn ได้ 4) — แต่ Endocell เป็นแบบแกนดูด ไม่มี syringe (ไฟล์ให้ดูโจทย์ Endocell ถัดไปเทียบ) 2) Office endometrial biopsy / endometrial sampling — เกณฑ์/หมายเหตุ: เช่น AUB อายุ ≥ 35 ปี, postmenopausal bleeding, แยก endometrial hyperplasia/cancer<br><b>จุดเน้น:</b> เครื่องมือ office endometrial sampling: Novak curette, Endocell®, Endosampler®, Pipelle®, Vabra aspirator · ขั้นตอน: ใช้ Allis clamp จับปากมดลูก สอดอุปกรณ์ถึง fundus แล้วดูดเนื้อเยื่อขณะถอยลงมา<br><b>ลายมือ:</b> ไม่มี<br><b>รูป:</b> พื้นขาว มีท่อพลาสติกใสปลายโค้ง 2 เส้น เส้นบนต่อกับ syringe แล้ว เส้นล่างวางแยกกับ syringe<br><b>ที่ปรับในเว็บ:</b> เติมโจทย์นำสั้น ๆ ว่ามีรูป · แปลเป็นอังกฤษ · เติมเกณฑ์อายุตาม RTCOG · ไฟล์ไม่บอกคะแนนเต็ม ใช้คำถามละ 5"
+ },
+ {
+  "id": "12.2",
+  "tags": [
+   "gyn"
+  ],
+  "title": "Endocell (endometrial cell sampler)",
+  "stem": "The picture is shown below.",
+  "gray": "",
+  "subs": [
+   {
+    "sid": "1",
+    "gray": "เครื่องมือนี้คืออะไร",
+    "q": "What is this instrument?",
+    "tags": [
+     "gyn"
+    ],
+    "marks": 5,
+    "ctx": "ภาพเครื่องมือแบบเดียวกัน 3 อันบนพื้นดำ",
+    "qx": "เขียนชื่อเครื่องมือ 1 ชื่อ",
+    "rubric": "<b>ได้</b>: Endocell / disposable endometrial cell sampler · <b>บางส่วน</b>: ตอบ Pipelle หรือ endometrial sampler (ชนิดเดียวกันแต่ไม่ใช่ชื่อในเฉลย) หรือตอบ Endosampler · <b>ไม่ได้</b>: uterine sound, uterine curette, cytobrush, IUD inserter",
+    "key": "Endocell® (disposable endometrial cell sampler) · เกณฑ์/หมายเหตุ: ดึงแกนกลาง (piston) เพื่อสร้างแรงดูด",
+    "ans": "<b>Endocell (disposable endometrial cell sampler)</b> — ท่อพลาสติกบางที่มีแกนดูด (piston) อยู่ข้างใน",
+    "exp": "<p><b>อ่านรูป:</b></p><ul><li><b>ท่อเรียวตรงยาวเส้นเดียว</b> โคนมี<b>ด้ามแบนสีขาวเล็ก ๆ</b> ต่อกับแกนที่โผล่พ้นท่อ คือ piston สำหรับดึง</li><li><b>ขีดบอกความลึก</b>อยู่ครึ่งปลายของท่อ</li><li><b>ปลายมน มีช่องเล็กด้านข้าง</b> ให้เนื้อเยื่อถูกดูดเข้า</li><li><b>ไม่มี syringe</b></li></ul><p><b>แยกจากเครื่องมือที่คล้าย:</b> Endosampler ใช้ syringe แยก · uterine sound เป็นแท่งโลหะตันปลายโค้งมีตุ่ม · cytobrush มีขนแปรง ใช้กับปากมดลูก · <b>Pipelle ทำงานแบบเดียวกันและหน้าตาแทบแยกไม่ออก</b> ต่างกันที่ยี่ห้อ จึงควรเขียนชื่อชนิด endometrial sampler กำกับไว้ด้วย</p>",
+    "points": [
+     "Endocell / endometrial cell sampler",
+     "แกนดูด (piston) ในท่อ ไม่มี syringe"
+    ],
+    "kw": [
+     [
+      "endo\\s*-?\\s*cell|endometrial\\s*(cell\\s*)?sampler|เอนโดเซลล์"
+     ],
+     [
+      "piston|plunger|แกน|no\\s*syringe|ไม่มี\\s*syringe"
+     ]
+    ]
+   },
+   {
+    "sid": "2",
+    "gray": "ใช้ทำอะไร",
+    "q": "What is it used for?",
+    "tags": [
+     "gyn"
+    ],
+    "marks": 5,
+    "ctx": "เครื่องมือเดียวกัน: ท่อเล็กมีด้ามดึงที่โคนและขีดบอกความลึก",
+    "qx": "เขียนการใช้งานหลัก 1 อย่าง",
+    "rubric": "<b>ได้</b>: endometrial biopsy / endometrial sampling · <b>บางส่วน</b>: ตอบว่าตรวจหามะเร็งโพรงมดลูกหรือตรวจ AUB โดยไม่บอกว่าเก็บเยื่อบุ · <b>ไม่ได้</b>: Pap smear, วัดความลึกโพรงมดลูก, ขูดมดลูกเพื่อรักษา, ยุติการตั้งครรภ์",
+    "key": "Endometrial biopsy / sampling",
+    "ans": "<b>Endometrial biopsy / endometrial sampling</b> — เก็บเยื่อบุโพรงมดลูกที่ OPD ส่งตรวจทางพยาธิวิทยา หา endometrial hyperplasia หรือ cancer",
+    "exp": "<p><b>วิธีใช้:</b> ใส่ speculum และทำความสะอาด → วัดความลึกโพรงมดลูกด้วย sound → สอดท่อโดย<b>ดันแกนไว้สุด</b>จนถึง fundus ไม่ฝืนแรง → <b>ดึงแกนถอยสุดเพื่อสร้างสุญญากาศ</b> → หมุนและเลื่อนเข้าออก 3–4 ครั้ง → เอาออก ตัดปลายท่อแล้วดันแกนไล่เนื้อลงน้ำยา</p><ul><li><b>ข้อบ่งใช้ตามผู้ผลิต:</b> หามะเร็งและรอยโรคก่อนมะเร็งของเยื่อบุ · ดูการตอบสนองต่อฮอร์โมน · หาสาเหตุมีบุตรยาก · เพาะเชื้อจากโพรงมดลูก</li><li><b>ห้ามใช้:</b> ตั้งครรภ์หรือสงสัยตั้งครรภ์ · acute PID · เลือดแข็งตัวผิดปกติ · ใส่ไม่ได้เมื่อ cervical stenosis</li></ul><p><b>ทำไมไม่ใช่ D&amp;C:</b> เครื่องมือนี้ได้เนื้อน้อย ใช้<b>วินิจฉัย ไม่ได้ใช้รักษาหรือหยุดเลือด</b> · ถ้าเนื้อไม่พอหรือเลือดยังออกทั้งที่ผลปกติ ต้องทำ hysteroscopy ร่วมกับตัดชิ้นเนื้อ</p>",
+    "points": [
+     "Endometrial biopsy / sampling",
+     "หา hyperplasia หรือ cancer / ส่งพยาธิวิทยา"
+    ],
+    "kw": [
+     [
+      "endometri\\w*\\s*(biops|sampl)|\\bEMB\\b|(เก็บ|ดูด|ตัด).{0,12}(ชิ้นเนื้อ|เยื่อบุ)|เยื่อบุ(โพรง)?มดลูก"
+     ],
+     [
+      "hyperplasia|cancer|มะเร็ง|พยาธิ|patholog"
+     ]
+    ]
+   }
+  ],
+  "interp": "ข้อสอบดูเครื่องมือ ถาม<b>ชื่อ</b>และ<b>การใช้งาน</b> — รูปมีแท่งแบบเดียวกัน 3 อัน จุดที่ต้องจับคือ<b>ด้ามดึงที่โคนท่อ</b>และขีดบอกความลึก ไม่ใช่จำนวนอัน",
+  "trap": "มีขีดบอกความลึกเหมือน <b>uterine sound</b> จึงตอบผิดง่าย ดูที่โคนว่ามี<b>แกนดึง</b>หรือเป็นด้ามโลหะ · อีกคู่คือ <b>Endosampler</b> ที่ต้องเห็น syringe · ส่วนคำว่า cell ในชื่อไม่ได้แปลว่าใช้ทำ cytology ของปากมดลูก",
+  "summary": [
+   "<b>Endocell</b> = suction piston ในท่อเดียว ใช้ครั้งเดียวทิ้ง หลักการเดียวกับ Pipelle",
+   "<b>Endosampler</b> = ท่อต่อ syringe · <b>Vabra</b> = ต่อเครื่องดูดสุญญากาศ · <b>Novak</b> = curette โลหะ",
+   "ใช้เก็บเยื่อบุโพรงมดลูกใน <b>AUB, postmenopausal bleeding</b> และติดตาม hyperplasia หลังให้ progestin",
+   "<b>RTCOG 2565:</b> AUB อายุ &gt; 45 ปีให้ endometrial sampling ทุกราย",
+   "ดึง piston <b>หลังท่อถึง fundus แล้ว</b> เท่านั้น ดึงก่อนจะไม่มีแรงดูดเหลือ",
+   "<b>ห้ามใช้ในหญิงตั้งครรภ์</b> acute PID หรือเลือดแข็งตัวผิดปกติ จึงต้องตรวจ UPT ก่อนทำ",
+   "เก็บแบบสุ่มจึง<b>พลาดรอยโรคเฉพาะที่ได้</b> เลือดยังออกต้องทำ TVS/SIS หรือ hysteroscopy ต่อ แม้ผลปกติ"
+  ],
+  "opinion": "เห็นด้วยกับคีย์ <b>ความมั่นใจสูง</b>เรื่องการใช้งาน · เรื่องชื่อมั่นใจ<b>ปานกลาง</b> เพราะรูปไม่มียี่ห้อ และ Pipelle หน้าตาใกล้เคียงกันมาก ให้ตอบ Endocell ตามคีย์แล้วกำกับว่าเป็น <b>endometrial sampler แบบ piston</b>",
+  "mnemonic": "<b>\"Endocell — ดึงแกน แทนไซริงค์\"</b>",
+  "variants": [
+   "ท่อพลาสติกเล็กปลายโค้งต่อ syringe 10 mL → <b>Endosampler ใช้เก็บเยื่อบุเหมือนกัน</b>",
+   "แท่งโลหะตัน ปลายโค้งมีตุ่ม มีตัวเลขบอกความลึก → <b>uterine sound</b>",
+   "หญิง 38 ปี อ้วน PCOS เลือดออกมา 4 เดือน → <b>endometrial sampling แม้อายุไม่ถึง 45 ปี</b>",
+   "ใส่ท่อไม่ผ่านเพราะ cervical stenosis ในหญิงหมดระดูที่เลือดออก → <b>TVS และทำ hysteroscopy ในห้องผ่าตัด</b>"
+  ],
+  "guide": "Endocell Instructions for Use, CooperSurgical/Wallach · RTCOG GY 65-025 Approach to AUB (2565) · Berek & Novak's Gynecology 17th ed. (2025); Williams Gynecology 4th ed. (2020) — Endometrial biopsy",
+  "notes": "<b>โจทย์ (มีแต่รูปกับคำถาม ไม่มีโจทย์นำ):</b> 1) เครื่องมือนี้คืออะไร 2) ใช้ทำอะไร<br><b>เฉลย:</b> 1) Endocell® (disposable endometrial cell sampler) — เกณฑ์/หมายเหตุ: ดึงแกนกลาง (piston) เพื่อสร้างแรงดูด 2) Endometrial biopsy / sampling<br><b>ลายมือ:</b> ไม่มี<br><b>รูป:</b> พื้นดำ มีท่อเรียวยาว 3 อันวางเฉียงขนานกัน โคนเป็นด้ามแบนสีขาว ครึ่งปลายมีขีดบอกความลึก ปลายมน<br><b>ที่ปรับในเว็บ:</b> เติมโจทย์นำสั้น ๆ ว่ามีรูป · แปลเป็นอังกฤษ · เติมวิธีใช้ และข้อห้ามจากเอกสารผู้ผลิต · ไฟล์ไม่บอกคะแนน ใช้คำถามละ 5"
+ }
+]

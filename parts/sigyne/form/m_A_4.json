@@ -1,0 +1,162 @@
+[
+ {
+  "id": "4.2",
+  "tags": [
+   "gyn"
+  ],
+  "title": "Saline infusion sonohysterography: ก้อนเดี่ยวในโพรงมดลูก",
+  "stem": "The picture is shown below.",
+  "gray": "",
+  "subs": [
+   {
+    "sid": "1",
+    "gray": "จงบอกชื่อเทคนิค/หัตถการที่ใช้ตรวจวินิจฉัยในภาพ",
+    "q": "Name the diagnostic technique/procedure shown in the picture.",
+    "tags": [
+     "gyn"
+    ],
+    "marks": 5,
+    "ctx": "ภาพอัลตราซาวด์ของมดลูก 1 ภาพ ไม่มีประวัติประกอบ",
+    "qx": "เขียนชื่อเทคนิคแบบเจาะจง 1 ชื่อ",
+    "rubric": "<b>ได้</b>: Saline infusion sonohysterography หรือ saline infusion sonography (SIS) ได้ 5 คะแนน · <b>บางส่วน</b>: ตอบแค่ transvaginal ultrasound ไม่บอกว่าใส่น้ำเกลือ · <b>ไม่ได้</b>: Hysteroscopy หรือ hysterosalpingography",
+    "key": "Saline infusion sonohysterography (SIS) · เกณฑ์/หมายเหตุ: 5 คะแนน",
+    "ans": "<b>Saline infusion sonohysterography (SIS)</b> หรือ saline infusion sonography",
+    "exp": "<p><b>อ่านรูป:</b> เป็นภาพอัลตราซาวด์ ในมดลูกมี<b>แถบดำสนิท (anechoic) ถ่างโพรงมดลูก</b>ออกจากกัน ปกติโพรงมดลูกเป็นช่องแฟบ เห็นแค่เส้นเยื่อบุสีขาว ของเหลวสีดำนี้จึงมาจากน้ำเกลือที่ใส่เข้าไป</p><ul><li><b>วิธีทำ:</b> ใส่สายเล็กผ่านปากมดลูก ค่อย ๆ ฉีดน้ำเกลือปลอดเชื้อขณะทำ TVS น้ำเกลือเป็นพื้นดำ ก้อนในโพรงจึงเด่นขึ้น</li><li><b>เวลาที่เหมาะ:</b> หลังระดูหมดแต่ก่อนไข่ตก เยื่อบุยังบางและไม่น่าตั้งครรภ์</li><li><b>ห้ามทำ:</b> ตั้งครรภ์ หรือกำลังติดเชื้อในอุ้งเชิงกราน</li><li><b>ข้อบ่งชี้:</b> RTCOG GY 65-025 ให้ใช้เมื่อ TVS ไม่ชัด ส่วน hysteroscopy แม่นที่สุดและตัดรอยโรคได้</li><li><b>แยกจาก HSG:</b> HSG เป็นภาพเอกซเรย์ สารทึบรังสีสีขาว ใช้ดูท่อนำไข่</li><li><b>แยกจาก hysteroscopy:</b> เป็นภาพสีจากกล้อง เห็นผิวเยื่อบุจริง</li></ul>",
+    "points": [
+     "Saline infusion sonohysterography / sonography (SIS)"
+    ],
+    "kw": [
+     [
+      "saline\\s*(infusion|instillation|contrast)?\\s*sono\\w*|sono\\s*-?\\s*hystero\\s*(graphy|gram|salpingography)?|hystero\\s*-?\\s*sono\\s*graph|\\bSIS\\b|\\bSHG\\b|(ฉีด|ใส่)\\s*น้ำเกลือ"
+     ]
+    ]
+   },
+   {
+    "sid": "2",
+    "gray": "จงบอกการวินิจฉัยแยกโรคมา 2 โรค",
+    "q": "Give 2 differential diagnoses.",
+    "tags": [
+     "gyn"
+    ],
+    "marks": 5,
+    "ctx": "ภาพอัลตราซาวด์ของมดลูก 1 ภาพ ไม่มีประวัติประกอบ",
+    "qx": "เขียนชื่อโรคเต็ม 2 โรค ระบุตำแหน่งของก้อนในชื่อด้วย",
+    "rubric": "<b>ได้</b>: Endometrial polyp 2.5 คะแนน และ submucous myoma uteri 2.5 คะแนน · type 0/1 myoma ก็ได้ · <b>บางส่วน</b>: ตอบแค่ “polyp” หรือ “myoma” ไม่บอกตำแหน่ง ได้ 1 คะแนน · <b>ไม่ได้</b>: Intramural หรือ subserous myoma, adenomyosis",
+    "key": "Endometrial polyp และ Submucous myoma (uteri) · เกณฑ์/หมายเหตุ: ข้อละ 2.5 คะแนน · ตอบแค่ “polyp” หรือ “myoma” ได้ 1 คะแนน",
+    "ans": "1) <b>Endometrial polyp</b> · 2) <b>Submucous myoma uteri</b> (FIGO type 0 หรือ 1)",
+    "exp": "<p><b>อ่านรูป:</b> มี<b>ก้อนเดี่ยวรูปรี ผิวเรียบ สีเทาสว่าง</b> ยื่นจากผนังเข้าในโพรงที่มีน้ำเกลือล้อมอยู่ จึงเป็นรอยโรคในโพรงมดลูก (intracavitary) ซึ่งมี 2 โรคหลัก</p><ul><li><b>Endometrial polyp:</b> echogenic ใกล้เคียงเยื่อบุ เนื้อสม่ำเสมอ แนวเยื่อบุกับกล้ามเนื้อไม่ถูกรบกวน Doppler มักเห็นหลอดเลือดเลี้ยงเส้นเดียว</li><li><b>Submucous myoma:</b> มักเข้มกว่า (hypoechoic) ฐานกว้าง ต่อเนื่องกับ myometrium มีเงาด้านหลัง และมีเยื่อบุสีขาวคลุมบนผิว</li><li><b>ภาพนี้เอนไปทางใด:</b> ก้อนค่อนข้างสว่าง ไม่มีเงาชัด จึงเอนไปทาง polyp แต่ฐานกว้าง ยังตัด myoma ไม่ได้</li><li><b>FIGO type:</b> 0 = อยู่ในโพรงทั้งก้อน · 1 = ฝังใน myometrium &lt; 50% · 2 = ฝัง ≥ 50%</li><li><b>ข้อจำกัด:</b> focal hyperplasia และมะเร็งเยื่อบุหน้าตาคล้ายกันได้ จึงต้องยืนยันด้วย<b>ชิ้นเนื้อจาก hysteroscopy</b></li></ul>",
+    "points": [
+     "Endometrial polyp",
+     "Submucous myoma uteri (type 0/1)"
+    ],
+    "kw": [
+     [
+      "endometrial\\s*polyp|ติ่งเนื้อ.{0,12}(เยื่อบุ|โพรงมดลูก)"
+     ],
+     [
+      "sub\\s*-?\\s*muco\\w*\\s*(uterine\\s*)?(leio)?(myoma|fibroid)|(leio)?(myoma|fibroid).{0,15}(sub\\s*-?\\s*muco|type\\s*[01])|type\\s*[012/ ]+\\s*(leio)?(myoma|fibroid)"
+     ]
+    ]
+   }
+  ],
+  "interp": "มีแต่ภาพ ไม่มีประวัติ ต้องดูให้ออกว่า<b>สีดำในโพรงมดลูกคือน้ำเกลือที่ใส่เข้าไป</b> แล้วบอก 2 โรคที่เป็นก้อนยื่นในโพรง — ชื่อโรค<b>ต้องมีตำแหน่ง</b>จึงได้เต็ม",
+  "trap": "คนมักเขียนแค่ <b>“polyp, myoma”</b> ได้เพียง 1 คะแนน ต้องเขียน <b>endometrial</b> polyp และ <b>submucous</b> myoma · อีกจุดคือตอบ TVS เฉย ๆ ทั้งที่มีน้ำเกลือถ่างโพรงมดลูกชัดเจน",
+  "summary": [
+   "<b>SIS</b> = TVS + ฉีดน้ำเกลือเข้าโพรงมดลูก พื้นหลังดำทำให้เห็นก้อนในโพรงชัดกว่า TVS ธรรมดา",
+   "ทำ<b>หลังระดูหมดก่อนไข่ตก</b> ห้ามทำเมื่อตั้งครรภ์หรือกำลังมี PID",
+   "<b>Endometrial polyp</b>: สว่างเท่าเยื่อบุ ก้านแคบ หลอดเลือดเลี้ยงเส้นเดียว แนวเยื่อบุกับกล้ามเนื้อไม่เสีย",
+   "<b>Submucous myoma</b>: เข้มกว่า ฐานกว้าง มีเงา เยื่อบุสีขาวคลุมบนผิว",
+   "FIGO submucous: <b>type 0 ในโพรงทั้งก้อน, type 1 ฝัง &lt; 50%, type 2 ฝัง ≥ 50%</b>",
+   "ลำดับตรวจตาม RTCOG: <b>TVS → SIS เมื่อไม่ชัด → hysteroscopy</b> ซึ่งแม่นสุดและรักษาได้",
+   "รักษาด้วย <b>hysteroscopic polypectomy หรือ myomectomy</b> แล้วส่งพยาธิทุกครั้ง เพราะมะเร็งเลียนแบบได้"
+  ],
+  "opinion": "เห็นด้วยกับคีย์ทุกไฟล์ <b>ความมั่นใจสูง</b>ทั้งชื่อหัตถการและ 2 โรค · ถ้าให้เลือกโรคเดียว ก้อนที่สว่างใกล้เยื่อบุ<b>เอนไปทาง endometrial polyp</b> แต่ภาพนิ่งไม่มี Doppler จึงฟันธงไม่ได้",
+  "mnemonic": "<b>“Polyp สว่าง ก้านแคบ · Myoma มืด ฐานกว้าง”</b>",
+  "variants": [
+   "ก้อน hypoechoic ในโพรง ฝังใน myometrium 30% → <b>submucous myoma FIGO type 1</b>",
+   "หญิงอยากมีบุตร SIS พบ polyp 1.5 cm → <b>hysteroscopic polypectomy</b>",
+   "หญิง 52 ปี เลือดออกผิดปกติ SIS พบก้อนผิวขรุขระฐานกว้าง → <b>hysteroscopy with directed biopsy หามะเร็ง</b>",
+   "ภาพเอกซเรย์ สารทึบรังสีสีขาวเต็มโพรงมดลูกและท่อนำไข่ → <b>hysterosalpingography (HSG)</b>"
+  ],
+  "guide": "RTCOG GY 65-025 Approach to AUB (2565) · FIGO Two AUB Systems, PALM-COEIN (Munro et al. 2018) · RadioGraphics — Sonohysterographic findings (2002) · Berek & Novak's Gynecology 17th ed. (2025); Williams Gynecology 4th ed. (2020) — Pelvic imaging, Abnormal uterine bleeding",
+  "notes": "<b>โจทย์:</b> มีเฉพาะภาพ ไม่มีโจทย์นำ · 1) จงบอกชื่อเทคนิค/หัตถการที่ใช้ตรวจวินิจฉัยในภาพ 2) จงบอกการวินิจฉัยแยกโรคมา 2 โรค<br><b>เฉลย:</b> 1) Saline infusion sonohysterography (SIS) — เกณฑ์/หมายเหตุ: 5 คะแนน · 2) Endometrial polyp และ Submucous myoma (uteri) — เกณฑ์/หมายเหตุ: ข้อละ 2.5 คะแนน · ตอบแค่ “polyp” หรือ “myoma” ได้ 1 คะแนน<br><b>จุดเน้น:</b> SIS = ใส่สายฉีดน้ำเกลือเข้าโพรงมดลูกขณะทำ TVS ให้โพรงมดลูกพองเป็นพื้นหลังสีดำ จึงเห็น intracavitary lesion ชัดขึ้น<br><b>ลายมือ:</b> ไม่มีในไฟล์รวม<br><b>รูป:</b> ภาพอัลตราซาวด์ขาวดำ โพรงมดลูกถูกถ่างด้วยของเหลวสีดำ มีก้อนรูปรีสีเทาสว่างผิวเรียบยื่นจากผนัง (ภาพในไฟล์รวมมีเครื่องหมายวัดขนาด 2 แนว)<br><b>ที่ปรับในเว็บ:</b> แปลโจทย์เป็นอังกฤษ · เติมวิธีทำ ข้อห้าม FIGO type และวิธีแยก polyp กับ myoma"
+ },
+ {
+  "id": "4.3",
+  "tags": [
+   "gyn"
+  ],
+  "title": "Saline infusion sonohysterography: endometrial polyps",
+  "stem": "The picture is shown below.",
+  "gray": "",
+  "subs": [
+   {
+    "sid": "1",
+    "gray": "จากภาพเป็นการทำหัตถการใด",
+    "q": "What procedure is shown in the picture?",
+    "tags": [
+     "gyn"
+    ],
+    "marks": 5,
+    "ctx": "ภาพอัลตราซาวด์ของมดลูก มีลูกศรสีขาวชี้ 3 จุด ไม่มีประวัติประกอบ",
+    "qx": "เขียนชื่อหัตถการแบบเจาะจง 1 ชื่อ",
+    "rubric": "<b>ได้</b>: Saline infusion sonohysterography หรือ saline infusion sonography (SIS) · <b>บางส่วน</b>: ตอบแค่ transvaginal ultrasound ไม่บอกว่าใส่น้ำเกลือ · <b>ไม่ได้</b>: Hysteroscopy, hysterosalpingography หรือ ultrasound ถุงการตั้งครรภ์",
+    "key": "Saline infusion sonohysterography (SIS)",
+    "ans": "<b>Saline infusion sonohysterography (SIS)</b>",
+    "exp": "<p><b>อ่านรูป:</b> ภาพอัลตราซาวด์รูปพัด กลางมดลูกมี<b>ช่องดำสนิท</b>ถ่างโพรงมดลูก และแคบลงเป็นแถบดำยาวไปทางปากมดลูก แปลว่าของเหลวเต็มโพรงต่อเนื่องถึงคอมดลูก ตรงกับน้ำเกลือที่ฉีดผ่านปากมดลูก</p><ul><li><b>หลักการ:</b> น้ำเกลือไม่สะท้อนเสียงจึงดำ ส่วนเยื่อบุและก้อนสะท้อนเสียงจึงสว่าง รอยโรคที่ TVS ธรรมดาเห็นแค่เยื่อบุหนา จะแยกเป็นก้อน ๆ ได้</li><li><b>ไม่ใช่ถุงการตั้งครรภ์:</b> gestational sac เป็นวงกลมมีขอบสว่างหนา และไม่ต่อกับคอมดลูก ในทางปฏิบัติต้องตรวจ UPT ก่อนทำเสมอ</li><li><b>ไม่ใช่ HSG:</b> HSG เป็นเอกซเรย์ ใช้สารทึบรังสี</li><li><b>เตรียมก่อนทำ:</b> เลือกช่วงหลังระดูหมดก่อนไข่ตก และเลื่อนถ้ามีการติดเชื้อในอุ้งเชิงกราน</li><li><b>ผลข้างเคียง:</b> ปวดบีบท้องน้อย เลือดซึม ติดเชื้อพบน้อย</li></ul>",
+    "points": [
+     "Saline infusion sonohysterography (SIS)"
+    ],
+    "kw": [
+     [
+      "saline\\s*(infusion|instillation|contrast)?\\s*sono\\w*|sono\\s*-?\\s*hystero\\s*(graphy|gram|salpingography)?|hystero\\s*-?\\s*sono\\s*graph|\\bSIS\\b|\\bSHG\\b|(ฉีด|ใส่)\\s*น้ำเกลือ"
+     ]
+    ]
+   },
+   {
+    "sid": "2",
+    "gray": "จงให้การวินิจฉัย",
+    "q": "What is the diagnosis?",
+    "tags": [
+     "gyn"
+    ],
+    "marks": 5,
+    "ctx": "ภาพอัลตราซาวด์ของมดลูก มีลูกศรสีขาวชี้ 3 จุด ไม่มีประวัติประกอบ",
+    "qx": "เขียนชื่อโรค 1 โรค ตามสิ่งที่ลูกศรชี้",
+    "rubric": "<b>ได้</b>: Endometrial polyp หรือ endometrial polyps · <b>บางส่วน</b>: ตอบแค่ polyp หรือ intracavitary mass · <b>ไม่ได้</b>: Intramural myoma, adenomyosis หรือการตั้งครรภ์",
+    "key": "Endometrial polyp(s) · เกณฑ์/หมายเหตุ: รอยโรค echogenic ยื่นจากผนังเข้าในโพรงที่มีน้ำเกลือ (ลูกศรชี้)",
+    "ans": "<b>Endometrial polyps</b> (multiple)",
+    "exp": "<p><b>อ่านรูปตามลูกศร:</b> มี<b>ก้อนเล็กผิวเรียบมน 3 ก้อน</b> สองก้อนยื่นจากผนังด้านบน อีกก้อนยื่นจากผนังด้านล่าง ทุกก้อนสว่างใกล้เคียงเยื่อบุข้างเคียงและมีน้ำเกลือล้อม</p><ul><li><b>ทำไมเป็น polyp:</b> echogenic เหมือนเยื่อบุ เนื้อสม่ำเสมอ ไม่มีเงาด้านหลัง และเป็นหลายก้อนเล็ก</li><li><b>Submucous myoma:</b> มักเข้มกว่า ฐานกว้างต่อกับ myometrium มีเงา แต่บางก้อนแยกจากภาพไม่ได้ ต้องดูชิ้นเนื้อ</li><li><b>Endometrial hyperplasia หรือมะเร็ง:</b> มักหนาตัวทั่ว ผิวไม่เรียบ แต่แบบเป็นก้อนเฉพาะที่เลียนแบบ polyp ได้</li><li><b>เส้นสว่างบาง ๆ พาดในโพรง:</b> อาจเป็นสายหรือพังผืดบาง ๆ ไม่ใช่สิ่งที่ลูกศรชี้</li><li><b>กลไกและอาการ:</b> เยื่อบุงอกเฉพาะที่รอบแกนหลอดเลือด ทำให้เลือดออกระหว่างรอบ ระดูมาก หรือมีบุตรยาก</li><li><b>รักษา:</b> <b>hysteroscopic polypectomy</b> ส่งพยาธิ ดีกว่าขูดมดลูกแบบมองไม่เห็นซึ่งพลาดก้อนได้</li></ul>",
+    "points": [
+     "Endometrial polyp(s)"
+    ],
+    "kw": [
+     [
+      "endometrial\\s*polyp|ติ่งเนื้อ.{0,12}(เยื่อบุ|โพรงมดลูก)"
+     ]
+    ]
+   }
+  ],
+  "interp": "ดูภาพแล้วตอบ 2 ชั้น: <b>หัตถการที่ทำให้โพรงมดลูกมีน้ำดำ</b> และ<b>โรคของก้อนที่ลูกศรชี้</b> — ลูกศร 3 อันชี้ก้อนชนิดเดียวกัน จึงตอบโรคเดียว",
+  "trap": "คนมักเห็นช่องดำในมดลูกแล้วคิดว่าเป็น <b>gestational sac</b> — ถุงครรภ์มีขอบสว่างหนาเป็นวง ส่วนนี้เป็นน้ำเกลือที่ต่อไปถึงคอมดลูก · อีกจุดคือตอบแค่ <b>polyp</b> โดยไม่เขียน endometrial",
+  "summary": [
+   "ช่องดำถ่างโพรงมดลูกในอัลตราซาวด์ = <b>น้ำเกลือจาก SIS</b> ถ้าไม่มีประวัติใส่น้ำเกลือให้ตรวจ UPT",
+   "<b>ก้อนเล็กสว่างหลายก้อน</b>ผิวเรียบยื่นจากผนัง = endometrial polyps",
+   "Polyp แยกจาก myoma ด้วย <b>ความสว่าง ฐาน เงาด้านหลัง และหลอดเลือดเลี้ยง</b>",
+   "อาการ: <b>intermenstrual bleeding</b> ระดูมาก เลือดออกหลังหมดระดู หรือมีบุตรยาก",
+   "ปัจจัยเสี่ยง: อายุมากขึ้น อ้วน และ <b>tamoxifen</b> เสี่ยงมะเร็งเพิ่มเมื่อหมดระดูแล้วและมีเลือดออก",
+   "รักษาด้วย <b>hysteroscopic polypectomy และส่งพยาธิ</b> เมื่อมีอาการ หลังหมดระดู หรือมีบุตรยาก",
+   "Polyp เล็ก &lt; 1 cm ไม่มีอาการในวัยเจริญพันธุ์ <b>หายเองได้ เฝ้าดูได้</b> ถ้าไม่มีปัจจัยเสี่ยง"
+  ],
+  "opinion": "เห็นด้วยกับคีย์ <b>ความมั่นใจสูง</b>เรื่อง SIS และค่อนข้างสูงเรื่อง polyps เพราะหลายก้อนเล็กและสว่างเท่าเยื่อบุ · ภาพนิ่งตัด <b>submucous myoma หรือ polypoid hyperplasia</b> ไม่ได้สนิท ผลชิ้นเนื้อเป็นตัวตัดสิน",
+  "mnemonic": "<b>“น้ำดำ ก้อนขาว = SIS เห็น polyp”</b>",
+  "variants": [
+   "หญิง 26 ปี polyp 6 mm พบบังเอิญ ไม่มีอาการ → <b>เฝ้าดู ตรวจซ้ำได้</b>",
+   "หญิง 60 ปี กิน tamoxifen เลือดซึม SIS พบ polyp → <b>hysteroscopic polypectomy ส่งพยาธิ</b>",
+   "หลังขูดมดลูก ระดูน้อยลง SIS เห็นแถบพาดยึดผนังสองด้าน → <b>intrauterine adhesions (Asherman syndrome)</b>",
+   "SIS โพรงเรียบ แต่เยื่อบุหนาทั่ว 18 mm → <b>endometrial sampling หา hyperplasia</b>"
+  ],
+  "guide": "RTCOG GY 65-025 Approach to AUB (2565) · FIGO Two AUB Systems, PALM-COEIN (Munro et al. 2018) · RadioGraphics — Sonohysterographic findings (2002) · Berek & Novak's Gynecology 17th ed. (2025); Williams Gynecology 4th ed. (2020) — Pelvic imaging, Abnormal uterine bleeding",
+  "notes": "<b>โจทย์:</b> มีเฉพาะภาพ ไม่มีโจทย์นำ · 1) จากภาพเป็นการทำหัตถการใด 2) จงให้การวินิจฉัย<br><b>เฉลย:</b> 1) Saline infusion sonohysterography (SIS) · 2) Endometrial polyp(s) — เกณฑ์/หมายเหตุ: รอยโรค echogenic ยื่นจากผนังเข้าในโพรงที่มีน้ำเกลือ (ลูกศรชี้)<br><b>จุดเน้น:</b> ไม่มีในไฟล์<br><b>ลายมือ:</b> ไม่มี<br><b>รูป:</b> ภาพถ่ายจออัลตราซาวด์ โพรงมดลูกมีของเหลวสีดำต่อเนื่องถึงคอมดลูก มีก้อนสว่างผิวเรียบ 3 ก้อน (ผนังบน 2 ผนังล่าง 1) ลูกศรขาวชี้ก้อนละอัน และมีเส้นสว่างบาง ๆ พาดในโพรง<br><b>ที่ปรับในเว็บ:</b> แปลโจทย์เป็นอังกฤษ · ไฟล์ไม่บอกคะแนน จึงใส่ 5 · เติมการแยกโรคและแผนรักษา"
+ }
+]

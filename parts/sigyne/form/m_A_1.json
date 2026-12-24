@@ -1,0 +1,295 @@
+[
+ {
+  "id": "1.1",
+  "tags": [
+   "repro"
+  ],
+  "title": "ระดับฮอร์โมนในรอบระดู (ovulatory cycle)",
+  "stem": "The diagram shows hormone levels across the phases of the menstrual cycle (non-pregnant cycle). Name hormones A, B, C and D.",
+  "gray": "จาก diagram แสดงระดับฮอร์โมนที่เปลี่ยนแปลงในแต่ละช่วงของรอบระดู (non-pregnant cycle) จงบอกชื่อของฮอร์โมน A, B, C และ D",
+  "subs": [
+   {
+    "sid": "1",
+    "gray": "ฮอร์โมน A",
+    "q": "Name hormone A.",
+    "tags": [
+     "repro"
+    ],
+    "marks": 2.5,
+    "ctx": "กราฟเส้นสีน้ำเงิน แกนนอนแบ่งเป็น follicular phase, ovulation และ luteal phase",
+    "qx": "เขียนชื่อฮอร์โมน 1 ชื่อ แบบเจาะจงชนิด",
+    "rubric": "<b>ได้</b>: Estradiol (E2) ได้เต็ม 2.5 คะแนน · <b>บางส่วน</b>: ตอบแค่ estrogen ได้ 1 จาก 2.5 คะแนน · <b>ไม่ได้</b>: progesterone, LH หรือ FSH",
+    "key": "Estradiol (E2) · เกณฑ์/หมายเหตุ: ตอบ “estrogen” ได้ 1 จาก 2.5 คะแนน",
+    "ans": "<b>Estradiol (E2)</b>",
+    "exp": "<p><b>อ่านเส้น A:</b> ต่ำมากต้นรอบ แล้วไต่ขึ้นเร็วตลอด follicular phase ถึงยอดใกล้เส้น ovulation จากนั้นลดช้า ๆ ใน luteal phase และดิ่งลงปลายรอบ</p><ul><li><b>ที่มาของการไต่ขึ้น:</b> theca cell รับ LH สร้าง androgen แล้ว granulosa cell รับ FSH ใช้ aromatase เปลี่ยนเป็น estradiol ยิ่ง dominant follicle โต E2 ยิ่งสูง</li><li><b>ยอดก่อนไข่ตก:</b> E2 สูงราว 200 pg/mL ขึ้นไปนานประมาณ 2 วัน เปลี่ยนจาก negative เป็น <b>positive feedback</b> จึงจุดให้เกิด LH surge</li><li><b>ยังสูงใน luteal phase:</b> corpus luteum สร้าง E2 ต่อ ตำราจึงวาดเป็นยอดที่สอง แต่ภาพนี้เห็นเป็นเส้นค่อย ๆ ลาดลง</li><li><b>แยกจาก B:</b> A มียอดใกล้ ovulation ส่วน B มียอดกลาง luteal phase</li><li><b>ทำไม estrogen ได้ไม่เต็ม:</b> estrogen เป็นชื่อกลุ่ม (E1, E2, E3) ตัวที่รังไข่วัยเจริญพันธุ์สร้างเป็นหลักคือ E2</li></ul>",
+    "points": [
+     "Estradiol (E2)"
+    ],
+    "kw": [
+     [
+      "estradiol|oestradiol|\\bE2\\b|เอสตราไดออล|เอสตร้าไดออล"
+     ]
+    ]
+   },
+   {
+    "sid": "2",
+    "gray": "ฮอร์โมน B",
+    "q": "Name hormone B.",
+    "tags": [
+     "repro"
+    ],
+    "marks": 2.5,
+    "ctx": "กราฟเส้นสีชมพู แกนนอนแบ่งเป็น follicular phase, ovulation และ luteal phase",
+    "qx": "เขียนชื่อฮอร์โมน 1 ชื่อ",
+    "rubric": "<b>ได้</b>: Progesterone · <b>บางส่วน</b>: ตอบ progestogen หรือ progestin ซึ่งเป็นชื่อกลุ่มหรือยาสังเคราะห์ · <b>ไม่ได้</b>: estradiol, LH หรือ FSH",
+    "key": "Progesterone",
+    "ans": "<b>Progesterone</b>",
+    "exp": "<p><b>อ่านเส้น B:</b> หลังเส้น ovulation เส้นนี้พุ่งขึ้นเป็นเส้นที่สูงที่สุด ยอดเป็นโดมกว้างกลาง luteal phase แล้วตกลงเร็วก่อนระดูมา</p><ul><li><b>ที่มา:</b> หลังไข่ตก follicle เปลี่ยนเป็น <b>corpus luteum</b> ซึ่งสร้าง progesterone ปริมาณมาก ยอดอยู่ราว 7 วันหลังไข่ตก</li><li><b>ทำไมตกตอนปลาย:</b> ไม่ตั้งครรภ์จึงไม่มี hCG มาพยุง corpus luteum ฝ่อในราว 14 วัน ระดับฮอร์โมนที่ลดทำให้เยื่อบุหลุดเป็นระดู</li><li><b>ใช้ในคลินิก:</b> progesterone กลาง luteal phase &gt; 3 ng/mL แปลว่ามีไข่ตกแล้ว ในรอบ 28 วันมักเจาะราววันที่ 21</li><li><b>จุดที่ภาพไม่ตรงของจริง:</b> ภาพวาดให้ B ไต่ขึ้นตั้งแต่ต้น follicular phase แต่จริง ๆ ช่วงนั้น progesterone ต่ำเกือบแบน เริ่มขยับเล็กน้อยใกล้ LH surge จึงควรตัดสินจากยอดหลังไข่ตก</li></ul>",
+    "points": [
+     "Progesterone"
+    ],
+    "kw": [
+     [
+      "progesterone|โปรเจสเตอโรน|โพรเจสเทอโรน|\\bP4\\b"
+     ]
+    ]
+   },
+   {
+    "sid": "3",
+    "gray": "ฮอร์โมน C",
+    "q": "Name hormone C.",
+    "tags": [
+     "repro"
+    ],
+    "marks": 2.5,
+    "ctx": "กราฟเส้นสีน้ำตาลแดง แกนนอนแบ่งเป็น follicular phase, ovulation และ luteal phase",
+    "qx": "เขียนชื่อฮอร์โมน 1 ชื่อ",
+    "rubric": "<b>ได้</b>: Luteinizing hormone หรือ LH · <b>บางส่วน</b>: ตอบ gonadotropin โดยไม่ระบุชนิด · <b>ไม่ได้</b>: FSH หรือ estradiol",
+    "key": "Luteinizing hormone (LH)",
+    "ans": "<b>Luteinizing hormone (LH)</b>",
+    "exp": "<p><b>อ่านเส้น C:</b> แบนติดฐานเกือบตลอดครึ่งแรก แล้วพุ่งเป็น<b>ยอดแหลมที่สุดในภาพ</b>ก่อนถึงเส้น ovulation เล็กน้อย คือ LH surge</p><ul><li><b>กลไก:</b> estradiol ที่สูงค้างราว 2 วันให้ positive feedback ต่อ hypothalamus และ pituitary จึงหลั่ง LH ปริมาณมาก</li><li><b>เวลา:</b> ไข่ตกราว 34–36 ชั่วโมงหลัง<b>เริ่ม</b> surge หรือ 10–12 ชั่วโมงหลัง<b>ยอด</b> LH ตรงกับภาพที่ยอด C มาก่อนเส้น ovulation</li><li><b>หน้าที่:</b> ให้ oocyte จบ meiosis I, ทำให้ follicle แตก และเปลี่ยน granulosa cell ให้สร้าง progesterone</li><li><b>แยกจาก D:</b> FSH ขึ้นพร้อมกันกลางรอบแต่ยอดเตี้ยกว่ามาก</li><li><b>จุดที่ภาพไม่ตรงของจริง:</b> ภาพวาดให้ C ลดช้าตลอด luteal phase ของจริง LH ตกกลับในราว 1–2 วัน</li></ul>",
+    "points": [
+     "Luteinizing hormone (LH)"
+    ],
+    "kw": [
+     [
+      "lutein\\w*\\s*hormone|\\bLH\\b|แอลเอช|ลูทิไนซิ"
+     ]
+    ]
+   },
+   {
+    "sid": "4",
+    "gray": "ฮอร์โมน D",
+    "q": "Name hormone D.",
+    "tags": [
+     "repro"
+    ],
+    "marks": 2.5,
+    "ctx": "กราฟเส้นสีเขียว แกนนอนแบ่งเป็น follicular phase, ovulation และ luteal phase",
+    "qx": "เขียนชื่อฮอร์โมน 1 ชื่อ",
+    "rubric": "<b>ได้</b>: Follicle-stimulating hormone หรือ FSH · <b>บางส่วน</b>: ตอบ gonadotropin โดยไม่ระบุชนิด · <b>ไม่ได้</b>: LH, progesterone หรือ inhibin",
+    "key": "Follicle-stimulating hormone (FSH)",
+    "ans": "<b>Follicle-stimulating hormone (FSH)</b>",
+    "exp": "<p><b>อ่านเส้น D:</b> เป็นเส้นที่เตี้ยที่สุดเกือบทั้งรอบ มี 3 จุดที่ใช้จำ คือสูงตอนต้นรอบ มียอดเล็กกลางรอบ และเริ่มสูงขึ้นอีกปลาย luteal phase</p><ul><li><b>สูงต้นรอบและปลายรอบ:</b> corpus luteum ฝ่อ ทำให้ E2, progesterone และ inhibin A ลดลง pituitary จึงหลุดจากการกดและหลั่ง FSH มา <b>recruit follicle ชุดใหม่</b></li><li><b>ลดลงกลาง follicular phase:</b> E2 และ inhibin B จาก follicle กด FSH เหลือเพียง dominant follicle ที่ไวพอจะโตต่อ</li><li><b>ยอดเล็กกลางรอบ:</b> ขึ้นพร้อม LH surge เพราะ GnRH กระตุ้น gonadotroph ตัวเดียวกัน แต่เตี้ยกว่า LH มาก</li><li><b>แยกจาก C:</b> LH ไม่สูงตอนต้นรอบ และยอดกลางรอบสูงแหลมกว่า</li><li><b>ใช้ในคลินิก:</b> เจาะ FSH วันที่ 2–4 ของรอบเพื่อดู ovarian reserve</li></ul>",
+    "points": [
+     "Follicle-stimulating hormone (FSH)"
+    ],
+    "kw": [
+     [
+      "follicle?[\\s-]*stimulating|\\bFSH\\b|เอฟเอสเอช"
+     ]
+    ]
+   }
+  ],
+  "interp": "ให้จับคู่เส้นกราฟ 4 เส้นกับ<b>ฮอร์โมนจากรังไข่ 2 ตัวและจาก pituitary 2 ตัว</b> — ดูว่ายอดของแต่ละเส้นอยู่ตรงไหนเทียบกับ ovulation ไม่ต้องดูตัวเลขเพราะแกนตั้งไม่มีหน่วย",
+  "trap": "คนมักสลับ <b>A กับ B</b> เพราะทั้งคู่สูงในครึ่งหลัง — ให้ดูยอด: ใกล้ ovulation คือ estradiol, กลาง luteal คือ progesterone · อีกจุดคือตอบ <b>estrogen</b> เฉย ๆ ได้แค่ 1 จาก 2.5 คะแนน",
+  "summary": [
+   "<b>Estradiol</b> ขึ้นตาม dominant follicle ยอดก่อนไข่ตก แล้วสูงอีกช่วงกลาง luteal phase",
+   "<b>LH surge</b> คือยอดแหลมที่สุด เกิดจาก estradiol ที่สูงนานราว 2 วันให้ positive feedback",
+   "ไข่ตกราว <b>34–36 ชั่วโมงหลังเริ่ม surge</b> หรือ 10–12 ชั่วโมงหลังยอด LH",
+   "<b>Progesterone</b> มาจาก corpus luteum ยอดราว 7 วันหลังไข่ตก และตกก่อนระดูมาเพราะ corpus luteum ฝ่อ",
+   "<b>FSH</b> สูงต้นรอบ มียอดเล็กกลางรอบ และขึ้นใหม่ปลายรอบเพื่อ recruit follicle ชุดถัดไป",
+   "<b>Luteal phase ค่อนข้างคงที่ราว 14 วัน</b> รอบที่ยาวหรือสั้นต่างกันจึงมักมาจาก follicular phase",
+   "ถ้าตั้งครรภ์ <b>hCG พยุง corpus luteum</b> progesterone จึงไม่ตก ระดูไม่มา"
+  ],
+  "opinion": "เห็นด้วยกับคีย์ทั้ง 4 เส้น <b>ความมั่นใจสูง</b> · ภาพเป็นแผนผังอย่างง่าย เส้น progesterone ที่ไต่ขึ้นตั้งแต่ต้นรอบและ LH ที่ลดช้าไม่ตรงสรีรวิทยาจริง แต่<b>ตำแหน่งยอด</b>ยังแยกได้ชัด ตอนสอบเขียน estradiol (E2) อย่าเขียนแค่ estrogen",
+  "mnemonic": "<b>“E ก่อน L แหลม P ทีหลัง F หัวท้าย”</b> — E2 ยอดก่อนไข่ตก, LH แหลมสุด, Progesterone หลังไข่ตก, FSH สูงต้นและปลายรอบ",
+  "variants": [
+   "รอบ 28 วัน progesterone วันที่ 21 ได้ 12 ng/mL แปลว่าอะไร → <b>มีไข่ตกแล้ว</b>",
+   "รอบ 35 วันสม่ำเสมอ ไข่น่าจะตกวันที่เท่าไร → <b>ราววันที่ 21 (35 ลบ 14)</b>",
+   "ชุดตรวจไข่ตกจากปัสสาวะวัดฮอร์โมนใด → <b>LH</b> บวกแล้วไข่มักตกใน 1–2 วัน",
+   "หญิง 35 ปี ขาดระดู 6 เดือน FSH 60 IU/L estradiol ต่ำ → <b>นึกถึง premature ovarian insufficiency</b> เพราะรังไข่ไม่สร้างฮอร์โมนมากด pituitary"
+  ],
+  "guide": "Berek & Novak's Gynecology 17th ed. (2025); Williams Gynecology 4th ed. (2020) — Reproductive endocrinology, menstrual cycle · ESHRE Guideline Premature Ovarian Insufficiency (2024)",
+  "notes": "<b>โจทย์:</b> จาก diagram แสดงระดับฮอร์โมนที่เปลี่ยนแปลงในแต่ละช่วงของรอบระดู (non-pregnant cycle) จงบอกชื่อของฮอร์โมน A, B, C และ D · 1) ฮอร์โมน A 2) ฮอร์โมน B 3) ฮอร์โมน C 4) ฮอร์โมน D<br><b>เฉลย:</b> 1) Estradiol (E2) — เกณฑ์/หมายเหตุ: ตอบ “estrogen” ได้ 1 จาก 2.5 คะแนน · 2) Progesterone · 3) Luteinizing hormone (LH) · 4) Follicle-stimulating hormone (FSH)<br><b>จุดเน้น:</b> อ่านกราฟจาก “จุดเด่น” ของแต่ละเส้น: C มี surge แหลมสูงตรง ovulation = LH surge · A ค่อย ๆ ขึ้นช่วง follicular ถึงยอดก่อน ovulation แล้วมียอดที่สองช่วง luteal = estradiol · B สูงช่วง luteal (mid-luteal peak) = progesterone · D มี peak เล็ก ๆ ร่วมกับ LH surge และเริ่มสูงขึ้นปลาย luteal phase เพื่อ recruit follicle รอบถัดไป = FSH<br><b>ลายมือ:</b> ไม่มี<br><b>รูป:</b> กราฟหัวข้อ “Ovulation Cycle Hormone Levels (Non Pregnant Cycle)” มี 4 เส้น A น้ำเงิน, B ชมพู, C น้ำตาลแดง, D เขียว มีเส้นตั้งแบ่งที่ ovulation<br><b>ที่ปรับในเว็บ:</b> แปลโจทย์เป็นอังกฤษ · เกณฑ์ข้อย่อย B, C, D ไฟล์ไม่ได้ระบุคะแนน จึงให้เท่ากับ A ที่ 2.5 · เติมกลไก เวลาไข่ตก และจุดที่กราฟวาดไม่ตรงสรีรวิทยา"
+ },
+ {
+  "id": "2.1",
+  "tags": [
+   "repro"
+  ],
+  "title": "Imperforate hymen และ hematocolpos",
+  "stem": "A 14-year-old girl presents with primary amenorrhea. Physical examination reveals the finding shown in the picture.",
+  "gray": "ผู้หญิงอายุ 14 ปี มาด้วย primary amenorrhea ตรวจร่างกายพบลักษณะดังรูป",
+  "subs": [
+   {
+    "sid": "1",
+    "gray": "จงให้การวินิจฉัยโรค",
+    "q": "What is the diagnosis?",
+    "tags": [
+     "repro"
+    ],
+    "marks": 5,
+    "ctx": "หญิง 14 ปี primary amenorrhea ภาพตรวจอวัยวะเพศภายนอกขณะแหวก labia",
+    "qx": "เขียนชื่อโรค 1 โรค",
+    "rubric": "<b>ได้</b>: Imperforate hymen (มี hematocolpos ร่วมด้วยได้) · <b>บางส่วน</b>: ตอบ hematocolpos หรือ outflow tract obstruction โดยไม่บอกสาเหตุ · <b>ไม่ได้</b>: Müllerian agenesis, Bartholin cyst หรือ prolapse",
+    "key": "Imperforate hymen · เกณฑ์/หมายเหตุ: ผู้ป่วยมี secondary sex characteristics ปกติ (breast, pubic hair) เพราะรังไข่ทำงานปกติ · เยื่อพรหมจารีโป่งสีม่วงคล้ำจากเลือดคั่ง (hematocolpos)",
+    "ans": "<b>Imperforate hymen</b> with hematocolpos",
+    "exp": "<p><b>อ่านรูป:</b> ที่ปากช่องคลอดมี<b>เยื่อบางตึงโป่งนูน ผิวมัน สีม่วงคล้ำ</b> ไม่เห็นรูเปิด และมีขนหัวหน่าวแล้ว</p><ul><li><b>สีม่วงคล้ำมาจากไหน:</b> เลือดระดูเก่าที่ออกไม่ได้คั่งในช่องคลอด (hematocolpos) ดันเยื่อพรหมจารีบาง ๆ ให้โป่ง</li><li><b>กลไก:</b> ส่วนกลางของ hymen ไม่สลายเป็นรูตามปกติช่วงใกล้คลอด มดลูกและรังไข่ปกติ จึงมีระดูแต่ออกไม่ได้ เรียกว่า cryptomenorrhea</li><li><b>Transverse vaginal septum:</b> ผนังกั้นอยู่ลึกกว่าและหนากว่า ปากช่องคลอดดูปกติหรือโป่งสีชมพู ไม่บางจนเห็นสีม่วง</li><li><b>Müllerian agenesis (MRKH):</b> ช่องคลอดตื้นเป็นแอ่ง ไม่มีก้อนโป่ง ไม่มีเลือดคั่ง ไม่ปวดตามรอบเดือน</li><li><b>Bartholin cyst:</b> อยู่ค่อนไปด้านล่างข้างเดียวใน labia และรอบเดือนมาปกติ</li><li><b>การรักษา:</b> hymenotomy หรือ hymenectomy แบบ cruciate หรือ elliptical ในห้องผ่าตัด ไม่เจาะดูดด้วยเข็ม เพราะเลือดข้นระบายไม่หมดและเสี่ยงติดเชื้อ</li></ul>",
+    "points": [
+     "Imperforate hymen"
+    ],
+    "kw": [
+     [
+      "imperf\\w*\\s*hymen|เยื่อพรหมจารี(ย์)?\\s*(ไม่เปิด|ไม่มีรู|ปิด|ไม่ทะลุ)"
+     ]
+    ]
+   },
+   {
+    "sid": "2",
+    "gray": "จงบอกอาการที่พบได้บ่อยมา 1 ข้อ",
+    "q": "Give 1 common symptom of this condition.",
+    "tags": [
+     "repro"
+    ],
+    "marks": 5,
+    "ctx": "หญิง 14 ปี primary amenorrhea มีลักษณะที่อวัยวะเพศภายนอกตามรูป",
+    "qx": "เขียนอาการ 1 อย่าง ระบุทั้งจังหวะเวลาและตำแหน่ง",
+    "rubric": "<b>ได้</b>: cyclic pelvic pain (cyclic 2 คะแนน + pelvic pain 3 คะแนน) หรือ cyclic dysmenorrhea · <b>บางส่วน</b>: ตอบ pelvic pain โดยไม่บอกว่าเป็นรอบ ได้ 3 คะแนน · <b>ไม่ได้</b>: ตอบ amenorrhea ซ้ำกับที่โจทย์ให้ หรืออาการที่ไม่เกี่ยว",
+    "key": "Cyclic pelvic pain · เกณฑ์/หมายเหตุ: cyclic 2 คะแนน + pelvic pain 3 คะแนน · ตอบ cyclic dysmenorrhea ได้ · อาจมีปัสสาวะลำบาก/คั่งค้างจากก้อนกดทับ",
+    "ans": "<b>Cyclic pelvic pain</b> — ปวดท้องน้อยเป็นรอบทุกเดือนโดยไม่มีเลือดระดูออก",
+    "exp": "<p><b>ทำไมปวดเป็นรอบ:</b> แกน hypothalamus–pituitary–ovary ทำงานปกติ เยื่อบุโพรงมดลูกจึงหลุดทุกเดือน แต่เลือดออกไม่ได้ ช่องคลอดถูกถ่างและมดลูกบีบแรงขึ้น จึง<b>ปวดท้องน้อยทุกราว 4 สัปดาห์และแรงขึ้นเรื่อย ๆ</b></p><ul><li><b>ลำดับการคั่ง:</b> hematocolpos → hematometra → hematosalpinx เลือดไหลย้อนเข้าช่องท้องได้ จึงสัมพันธ์กับ endometriosis</li><li><b>อาการจากก้อนกด:</b> ปัสสาวะลำบากหรือปัสสาวะไม่ออก ท้องผูก ปวดหลัง คลำได้ก้อนที่ท้องน้อย</li><li><b>ทำไมต้องเขียน cyclic:</b> คำนี้แยก outflow obstruction ออกจาก MRKH และ androgen insensitivity ซึ่ง primary amenorrhea แบบไม่ปวด</li><li><b>เรื่องอายุ:</b> เกณฑ์ primary amenorrhea คือ 15 ปี หรือ 13 ปีที่ยังไม่มี thelarche (ACOG CO 651) อายุ 14 ปีที่ปวดเป็นรอบแบบนี้ให้ตรวจเลย ไม่ต้องรอ</li><li><b>ยืนยัน:</b> transabdominal ultrasound เห็นของเหลว echo ต่ำถ่างช่องคลอด</li></ul>",
+    "points": [
+     "Cyclic: เป็นรอบทุกเดือน",
+     "Pelvic pain: ปวดท้องน้อย หรือ dysmenorrhea"
+    ],
+    "kw": [
+     [
+      "cycli|เป็นรอบ|ทุกเดือน|ตามรอบ|monthly|dysmenorr"
+     ],
+     [
+      "pelvic\\s*pain|abdominal\\s*pain|dysmenorr|ปวดท้อง|ปวดอุ้งเชิงกราน|ปวดประจำเดือน"
+     ]
+    ]
+   }
+  ],
+  "interp": "ภาพกับประวัติชี้ไปที่ <b>outflow tract obstruction</b> ในเด็กสาวที่เข้าสู่วัยสาวแล้ว — ต้องบอกชื่อโรคจากสีและตำแหน่งที่โป่ง แล้วบอกอาการเด่น 1 อย่างซึ่ง<b>แบ่งคะแนนเป็น 2 ส่วน</b>",
+  "trap": "คนมักเขียนแค่ <b>pelvic pain</b> แล้วเสีย 2 คะแนนของคำว่า cyclic · หรือเห็น primary amenorrhea แล้วตอบ <b>MRKH</b> ซึ่งไม่มีก้อนโป่งและไม่ปวดเป็นรอบ — ให้ถามตัวเองก่อนว่ามีเลือดคั่งหรือไม่",
+  "summary": [
+   "<b>Imperforate hymen</b> = เยื่อบางโป่งสีม่วงคล้ำที่ปากช่องคลอด ไม่มีรูเปิด",
+   "รังไข่และมดลูกปกติ จึงมี<b>เต้านมและขนหัวหน่าวตามวัย</b> ช่วยชี้ว่าปัญหาอยู่ที่ทางออก",
+   "อาการเด่น: <b>cyclic pelvic pain</b> ร่วมกับ primary amenorrhea เพราะมีระดูแต่ออกไม่ได้",
+   "ก้อนกดทำให้<b>ปัสสาวะลำบากหรือปัสสาวะไม่ออก</b> และท้องผูก",
+   "ตรวจยืนยันด้วย<b>อัลตราซาวด์ผ่านหน้าท้อง</b> ใช้ MRI เมื่อสงสัย transverse vaginal septum หรือ anomaly ซับซ้อน",
+   "รักษาด้วย <b>hymenotomy/hymenectomy</b> ไม่เจาะดูดด้วยเข็มเพราะเสี่ยงติดเชื้อและเลือดข้นระบายไม่หมด",
+   "หลังระบายเลือดแล้ว<b>ระดูและภาวะเจริญพันธุ์มักปกติ</b> ต่างจาก MRKH ที่ไม่มีมดลูกใช้งานได้"
+  ],
+  "opinion": "เห็นด้วยกับคีย์ทุกไฟล์ <b>ความมั่นใจสูง</b> เพราะเยื่อโป่งสีม่วงร่วมกับ primary amenorrhea เข้ากันดี · ภาพถ่ายเอียง ก้อนจึงดูค่อนไปข้างหนึ่งคล้าย Bartholin cyst ได้ ให้<b>ใช้ประวัติช่วยตัดสิน</b>",
+  "mnemonic": "<b>“ม่วงโป่ง ปวดเป็นรอบ = hymen ไม่เปิด”</b> · แอ่งตื้น ไม่ปวด = MRKH",
+  "variants": [
+   "หญิง 16 ปี เต้านมปกติ ไม่เคยมีระดู ไม่ปวด ช่องคลอดตื้น ไม่พบมดลูก 46,XX → <b>Müllerian agenesis (MRKH)</b>",
+   "หญิง 17 ปี เต้านมโต ขนหัวหน่าวน้อย ไม่มีมดลูก testosterone ระดับชาย → <b>androgen insensitivity ส่ง karyotype</b>",
+   "หญิง 13 ปี ปวดเป็นรอบ ปากช่องคลอดปกติ พบผนังกั้นหนาด้านใน → <b>transverse vaginal septum ทำ MRI</b>",
+   "Imperforate hymen ปวดมาก ปัสสาวะไม่ออก → <b>สวนปัสสาวะ แล้วทำ hymenotomy</b>"
+  ],
+  "guide": "ACOG Committee Opinion 780 Hymenal Variants (2019) · ACOG Committee Opinion 651 Menstruation in Girls and Adolescents (2015) · Berek & Novak's Gynecology 17th ed. (2025); Williams Gynecology 4th ed. (2020) — Anatomic disorders, Amenorrhea",
+  "notes": "<b>โจทย์:</b> ผู้หญิงอายุ 14 ปี มาด้วย primary amenorrhea ตรวจร่างกายพบลักษณะดังรูป · 1) จงให้การวินิจฉัยโรค 2) จงบอกอาการที่พบได้บ่อยมา 1 ข้อ<br><b>เฉลย:</b> 1) Imperforate hymen — เกณฑ์/หมายเหตุ: ผู้ป่วยมี secondary sex characteristics ปกติ (breast, pubic hair) เพราะรังไข่ทำงานปกติ · เยื่อพรหมจารีโป่งสีม่วงคล้ำจากเลือดคั่ง (hematocolpos) · 2) Cyclic pelvic pain — เกณฑ์/หมายเหตุ: cyclic 2 คะแนน + pelvic pain 3 คะแนน · ตอบ cyclic dysmenorrhea ได้ · อาจมีปัสสาวะลำบาก/คั่งค้างจากก้อนกดทับ<br><b>จุดเน้น:</b> การรักษา: hymenotomy (cruciate/elliptical incision) เพื่อระบายเลือดที่คั่ง — ควรแยกจาก transverse vaginal septum และ Müllerian agenesis (MRKH) ซึ่งจะไม่เห็นเยื่อโป่ง<br><b>ลายมือ:</b> ไม่มีในไฟล์รวม<br><b>รูป:</b> ภาพถ่ายอวัยวะเพศหญิงภายนอก มือสวมถุงมือแหวก labia เห็นเยื่อโป่งตึงผิวมันสีม่วงคล้ำรูปรี มีขนหัวหน่าวแล้ว<br><b>ที่ปรับในเว็บ:</b> แปลโจทย์เป็นอังกฤษ · เติมการแยกโรค วิธียืนยัน เหตุผลที่ไม่เจาะดูด และเกณฑ์อายุของ primary amenorrhea"
+ },
+ {
+  "id": "3.1",
+  "tags": [
+   "gyn"
+  ],
+  "title": "FIGO PALM-COEIN",
+  "stem": "The picture of a palm and a coin refers to the FIGO classification system for the causes of abnormal uterine bleeding (AUB).",
+  "gray": "ภาพ “ฝ่ามือ (palm) + เหรียญ (coin)” สื่อถึงระบบการจำแนกสาเหตุของเลือดออกผิดปกติจากโพรงมดลูก (AUB) ตาม FIGO",
+  "subs": [
+   {
+    "sid": "1",
+    "gray": "จงบอกสาเหตุของ AUB ตามระบบ PALM-COEIN ให้ครบทุกตัวอักษร",
+    "q": "List the causes of AUB according to the PALM-COEIN system, covering every letter.",
+    "tags": [
+     "gyn"
+    ],
+    "marks": 10,
+    "ctx": "รูปฝ่ามือคู่กับเหรียญ ใช้เป็นคำใบ้ชื่อระบบจำแนก",
+    "qx": "เขียนชื่อเต็มของทั้ง 9 ตัวอักษร",
+    "rubric": "<b>ได้</b>: ครบ 9 ตัว ตัวละ 1 คะแนน ยกเว้น Malignancy &amp; hyperplasia 2 คะแนน รวม 10 · <b>บางส่วน</b>: ได้คะแนนตามจำนวนตัวที่ถูก · M เขียนแค่ malignancy ขาด hyperplasia ได้ 1 จาก 2 · <b>ไม่ได้</b>: เขียนแค่คำว่า PALM-COEIN โดยไม่ขยาย",
+    "key": "Polyp · Adenomyosis · Leiomyoma · Malignancy &amp; hyperplasia · Coagulopathy · Ovulatory dysfunction · Endometrial · Iatrogenic · Not yet classified · เกณฑ์/หมายเหตุ: ตัวละ 1 คะแนน (Malignancy &amp; hyperplasia = 2 คะแนน) · PALM = สาเหตุเชิงโครงสร้าง (ตรวจด้วย imaging/histology) · COEIN = สาเหตุไม่ใช่โครงสร้าง",
+    "ans": "<b>PALM (structural):</b> Polyp · Adenomyosis · Leiomyoma · Malignancy and hyperplasia<br><b>COEIN (non-structural):</b> Coagulopathy · Ovulatory dysfunction · Endometrial · Iatrogenic · Not otherwise classified (เดิม not yet classified)",
+    "exp": "<p><b>หลักของระบบ:</b> แยกสาเหตุ AUB ในวัยเจริญพันธุ์ที่ไม่ตั้งครรภ์เป็น PALM ซึ่งเห็นได้จากภาพหรือชิ้นเนื้อ กับ COEIN ซึ่งต้องใช้ประวัติและผลเลือด</p><table><tr><th>ตัว</th><th>ตัวอย่าง</th></tr><tr><td><b>P</b></td><td>endometrial หรือ endocervical polyp</td></tr><tr><td><b>A</b></td><td>มดลูกโตทั่ว ปวดระดู</td></tr><tr><td><b>L</b></td><td>submucous (type 0–2) เลือดออกมากสุด</td></tr><tr><td><b>M</b></td><td>EIN, endometrial cancer</td></tr><tr><td><b>C</b></td><td>von Willebrand disease, ITP</td></tr><tr><td><b>O</b></td><td>PCOS, ไทรอยด์, prolactin สูง, วัยแรกรุ่น ใกล้หมดระดู</td></tr><tr><td><b>E</b></td><td>รอบสม่ำเสมอ ไม่พบรอยโรค กลไกห้ามเลือดในเยื่อบุผิดปกติ</td></tr><tr><td><b>I</b></td><td>IUD, ฮอร์โมน, anticoagulant</td></tr><tr><td><b>N</b></td><td>AV malformation, cesarean scar niche</td></tr></table><p><b>จุดที่ปรับใน FIGO 2018:</b> anticoagulant ย้ายจาก C ไปอยู่ <b>I</b> และ N เปลี่ยนชื่อเป็น <b>not otherwise classified</b> · คนหนึ่งมีได้หลายสาเหตุพร้อมกัน เช่น AUB-L ร่วมกับ AUB-O</p>",
+    "points": [
+     "Polyp",
+     "Adenomyosis",
+     "Leiomyoma",
+     "Malignancy และ hyperplasia",
+     "Coagulopathy",
+     "Ovulatory dysfunction",
+     "Endometrial",
+     "Iatrogenic",
+     "Not otherwise classified หรือ not yet classified"
+    ],
+    "kw": [
+     [
+      "polyp|ติ่งเนื้อ"
+     ],
+     [
+      "adenomyosis|อะดีโนไมโอ"
+     ],
+     [
+      "leiomyoma|myoma|fibroid|เนื้องอกมดลูก"
+     ],
+     [
+      "malignan\\w*.{0,12}hyperplasia|hyperplasia.{0,12}malignan|malignan|มะเร็ง"
+     ],
+     [
+      "coagulopath|bleeding\\s*disorder|การแข็งตัวของเลือด"
+     ],
+     [
+      "ovulat\\w*\\s*(dys|disorder)|ovulatory|ไข่ไม่ตก|การตกไข่"
+     ],
+     [
+      "endometrial(?!\\s*(polyp|cancer|hyper))|เยื่อบุโพรงมดลูก"
+     ],
+     [
+      "iatrogen|จากการรักษา|จากยา"
+     ],
+     [
+      "not\\s*(yet|otherwise)?\\s*classified|unclassified|จำแนกไม่ได้|ยังไม่จำแนก"
+     ]
+    ]
+   }
+  ],
+  "interp": "ภาพฝ่ามือกับเหรียญเป็นคำใบ้ของ <b>PALM-COEIN</b> ต้องขยายทั้ง 9 ตัวอักษรเป็นชื่อเต็ม — คะแนนนับรายตัว และตัว M <b>ต้องมีทั้ง malignancy และ hyperplasia</b>",
+  "trap": "คนมักเขียน M แค่ <b>malignancy</b> ลืม hyperplasia เสีย 1 คะแนน · และสลับ <b>E กับ O</b> — O คือไข่ไม่ตก รอบจึงไม่สม่ำเสมอ ส่วน E คือไข่ตก รอบสม่ำเสมอแต่เยื่อบุห้ามเลือดได้ไม่ดี",
+  "summary": [
+   "<b>PALM = โครงสร้าง</b> เห็นได้ด้วยภาพหรือชิ้นเนื้อ: Polyp, Adenomyosis, Leiomyoma, Malignancy/hyperplasia",
+   "<b>COEIN = ไม่ใช่โครงสร้าง</b>: Coagulopathy, Ovulatory, Endometrial, Iatrogenic, Not otherwise classified",
+   "ก่อนใช้ระบบนี้ให้<b>ตัดการตั้งครรภ์ออกก่อน</b> ด้วย UPT เสมอ",
+   "<b>AUB-O</b>: รอบไม่แน่นอน นึกถึง PCOS โรคไทรอยด์ และ prolactin สูง ส่วน AUB-E รอบยังสม่ำเสมอ",
+   "<b>AUB-C</b>: ระดูมากตั้งแต่เริ่มมีระดู ให้หา von Willebrand disease ก่อนโรคเลือดอื่น",
+   "<b>Anticoagulant</b> อยู่หมวด I ตาม FIGO 2018 (เดิมอยู่ C)",
+   "RTCOG GY 65-025 (2565): AUB อายุ &gt; 45 ปี <b>ทำ endometrial sampling ทุกราย</b> เพื่อหา AUB-M"
+  ],
+  "opinion": "เห็นด้วยกับคีย์ <b>ความมั่นใจสูง</b> · จุดที่เก่าคือ N ปัจจุบันใช้ <b>not otherwise classified</b> และจุดเน้นใส่ anticoagulant ไว้ทั้ง C กับ I แต่ FIGO 2018 จัดเป็น <b>AUB-I</b> · เขียน not yet classified ตามคีย์ก็ควรได้คะแนน",
+  "mnemonic": "<b>“ฝ่ามือจับได้ เหรียญต้องคิด”</b> — PALM เห็นรอยโรค, COEIN ต้องซักประวัติกับตรวจเลือด",
+  "variants": [
+   "หญิง 15 ปี ระดูมากตั้งแต่ครั้งแรก เลือดกำเดาบ่อย → <b>AUB-C ตรวจ von Willebrand disease</b>",
+   "หญิง 28 ปี อ้วน สิว ระดูมาทุก 2–3 เดือน → <b>AUB-O จาก PCOS</b>",
+   "หญิง 40 ปี กิน warfarin ระดูมากขึ้น ultrasound ปกติ → <b>AUB-I ตาม FIGO 2018</b>",
+   "หญิง 34 ปี เคยผ่าคลอด เลือดซึมหลังหมดระดูทุกเดือน พบรอยเว้าที่แผล → <b>AUB-N จาก cesarean scar niche</b>"
+  ],
+  "guide": "FIGO Two AUB Systems, PALM-COEIN revision (Munro et al. 2018) · RTCOG GY 65-025 Approach to AUB (2565) · Berek & Novak's Gynecology 17th ed. (2025); Williams Gynecology 4th ed. (2020) — Abnormal uterine bleeding",
+  "notes": "<b>โจทย์:</b> ภาพ “ฝ่ามือ (palm) + เหรียญ (coin)” สื่อถึงระบบการจำแนกสาเหตุของเลือดออกผิดปกติจากโพรงมดลูก (AUB) ตาม FIGO · 1) จงบอกสาเหตุของ AUB ตามระบบ PALM-COEIN ให้ครบทุกตัวอักษร<br><b>เสริมโจทย์ (ผู้ทำไฟล์แต่งเพิ่ม ไม่ใช่โจทย์เดิม):</b> เติมคำอธิบายภาพในโจทย์ (ข้อเดิมมีเพียงภาพและคำถาม)<br><b>เฉลย:</b> Polyp · Adenomyosis · Leiomyoma · Malignancy &amp; hyperplasia · Coagulopathy · Ovulatory dysfunction · Endometrial · Iatrogenic · Not yet classified — เกณฑ์/หมายเหตุ: ตัวละ 1 คะแนน (Malignancy &amp; hyperplasia = 2 คะแนน) · PALM = สาเหตุเชิงโครงสร้าง (ตรวจด้วย imaging/histology) · COEIN = สาเหตุไม่ใช่โครงสร้าง<br><b>จุดเน้น:</b> ตัวอย่างในแต่ละหมวด: C — von Willebrand disease, ITP, anticoagulant · O — PCOS, hypothyroidism, hyperprolactinemia, วัยแรกรุ่น/ใกล้หมดระดู · I — IUD, hormonal contraception, anticoagulant · N — AV malformation, cesarean scar niche (isthmocele)<br><b>ลายมือ:</b> ไม่มี<br><b>รูป:</b> ซ้ายเป็นฝ่ามือกางนิ้ว ขวาเป็นเหรียญ 1 ดอลลาร์<br><b>ที่ปรับในเว็บ:</b> แปลโจทย์เป็นอังกฤษ · คะแนนรวม 10 มาจากเกณฑ์รายตัวในไฟล์ · ปรับชื่อ N และตำแหน่งของ anticoagulant ตาม FIGO 2018"
+ }
+]

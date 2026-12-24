@@ -1,0 +1,8 @@
+# สรุป High-yield · Short answer (Formative) Gyne SI — `si/data_obgyn/sum_meq_form_{gyn,onco,repro}.js` (style:"form")
+ผู้ใช้สั่งแยก Formative ออกจาก Case และ Long answer (SEQ) · กติกาและโครงไฟล์: `parts/SUMMARY_HY_BRIEF.md` (ยกเว้น OB-GYN reference order) + `parts/sigyne/y6/BRIEF_HY.md` · ตัวอย่างโครงและน้ำเสียงจริง: `si/data_obgyn/sum_meq_seq_gyn.js`
+เนื้อหา: อ่านต้นแบบทั้ง 68 ชิ้นใน `parts/sigyne/form/m_*.json` (ans, rubric, exp, trap, summary, opinion) ให้ครบ — ไม่ต้องอ่าน sumdump เพราะเป็นข้อเดียวกันซ้ำหลาย rotation
+members: `KM=json.load(open('parts/sigyne/form/keymap.json'))` ได้ {id:{sid:[key…]}} · เขียนสคริปต์ `parts/sigyne/form/src/hy_form.py` ที่มี helper `G("4.7","4.8:1")` ขยายเป็น key ทุก rotation แล้วออกไฟล์ JS ด้วย json.dumps ต่อ 1 tag 1 ไฟล์ · section ใส่เฉพาะ key ที่ tag ของข้อย่อย (subs[].tags) มี tag ของไฟล์นั้น · ข้อย่อยหลาย tag ต้องอยู่ทุกไฟล์ของ tag นั้น
+- รูปแบบสอบจริง: ดูรูป → ตอบสั้น 2 คำถาม รอบละ 10 รูป รูปละ 90 วินาที คำถามละ 5 คะแนน → เขียนให้ใช้อ่านก่อนสอบแบบ "เห็นรูปนี้ = ตอบคำนี้"
+- 1 section = 1 รูป/1 เรื่อง (รวมเรื่องที่เป็นภาพเดียวกันหรือโรคเดียวกัน เช่น candida clinical + wet smear) · asked = รูปอะไร + ถามอะไร · pattern = เห็นอะไรในรูปจึงบอกได้ + คำตอบเต็มที่ได้คะแนน + ตัวเลข/ยา/เกณฑ์ · kw (ต้องมีทุก section) = คำที่ต้องเขียน · pearls = คำที่ได้คะแนนไม่เต็ม (เช่น hysteroscope ≠ hysteroscopy, ไม่บอกข้าง, PID ตัวย่อ, progestin) + จุดที่คีย์ล้าสมัย · trend สั้น ๆ ไม่ใส่จำนวนรอบ
+- จัดกลุ่มตามเรื่องคลินิก เรียงกลุ่ม/section ตามจำนวน rotation มาก → น้อย · ครบทุกข้อย่อย
+ตรวจ: `node tools/sumcheck.js si/data_obgyn MEQ "gyn"` (onco, repro) → `bad 0` · ห้าม "ข้อ"+ตัวเลข · ห้ามแตะ git/build/ไฟล์อื่น · ห้าม spawn agent · รายงาน ≤8 บรรทัด

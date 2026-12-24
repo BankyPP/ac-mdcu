@@ -1,0 +1,269 @@
+[
+ {
+  "id": "8.3",
+  "tags": [
+   "onco"
+  ],
+  "title": "Hydatidiform mole",
+  "stem": "A 24-year-old woman is found to be about 6 weeks pregnant and has vaginal bleeding. Transvaginal ultrasonography shows the finding in the picture.",
+  "gray": "หญิง 24 ปี ตรวจพบว่าตั้งครรภ์ประมาณ 6 สัปดาห์ มีเลือดออกทางช่องคลอด ผลตรวจ transvaginal ultrasonography พบดังรูป",
+  "subs": [
+   {
+    "sid": "1",
+    "gray": "จงบรรยายลักษณะที่ตรวจพบ",
+    "q": "Describe the ultrasound findings.",
+    "tags": [
+     "onco"
+    ],
+    "marks": 5,
+    "ctx": "ภาพ transvaginal ultrasonography ของมดลูกในหญิงตั้งครรภ์ที่มีเลือดออก",
+    "qx": "บรรยายสิ่งที่เห็นในโพรงมดลูก ยังไม่ใช่ชื่อโรค",
+    "rubric": "<b>ได้</b>: numerous small cystic echo densities หรือ snowstorm / vesicular pattern · <b>บางส่วน</b>: บอกแค่ว่ามีก้อนหรือ echo ผิดปกติในโพรงมดลูก หรือบอกแค่ว่าไม่เห็นตัวอ่อน · <b>ไม่ได้</b>: บรรยายเป็น normal gestational sac, empty uterus หรือก้อนที่รังไข่",
+    "key": "Numerous small cystic echo densities / snowstorm (vesicular) pattern ไม่เห็นตัวอ่อน · เกณฑ์/หมายเหตุ: 5 คะแนน",
+    "ans": "โพรงมดลูกมี<b>เนื้อ echogenic ปนถุงน้ำเล็ก ๆ จำนวนมาก (numerous small cystic echo densities / snowstorm หรือ vesicular pattern)</b> ไม่เห็น gestational sac หรือตัวอ่อน",
+    "exp": "<p><b>อ่านรูปทีละจุด:</b></p><ul><li><b>พื้นสีเทาขาวเต็มโพรงมดลูก</b> คือเนื้อรกที่โตผิดปกติ</li><li><b>จุดดำกลมเล็กจำนวนมากกระจายทั่วก้อน</b> คือ chorionic villi ที่บวมน้ำ (hydropic villi) น้ำไม่สะท้อนเสียงจึงเห็นเป็น anechoic</li><li><b>ช่องดำรูปร่างไม่สม่ำเสมอที่ใหญ่กว่าจุดอื่น</b> อาจเป็นถุงน้ำที่รวมกันหรือเลือดค้าง</li><li><b>ไม่เห็นถุงการตั้งครรภ์ ตัวอ่อน หรือหัวใจเต้น</b></li></ul><p><b>ที่มาของชื่อ snowstorm:</b> เครื่องรุ่นเก่าความละเอียดต่ำแยกถุงน้ำเล็กไม่ได้ จึงเห็นเป็นจุดขาวฟุ้งเหมือนพายุหิมะ เครื่องปัจจุบันเห็นเป็น<b>ถุงน้ำเล็กหลายถุงคล้ายรวงผึ้งหรือพวงองุ่น</b> แบบในรูป</p><p><b>แยกจาก:</b> incomplete abortion เป็นเนื้อปนเลือดไม่มีถุงน้ำสม่ำเสมอ · hydropic abortion มีถุงน้ำน้อยและ hCG ต่ำ · fibroid ขอบชัดและอยู่ในกล้ามเนื้อมดลูก</p>",
+    "points": [
+     "Numerous small cystic spaces ในโพรงมดลูก",
+     "Snowstorm / vesicular pattern",
+     "ไม่เห็นตัวอ่อนหรือ gestational sac"
+    ],
+    "kw": [
+     [
+      "cystic|vesic|ถุงน้ำ|hydropic|anechoic|honeycomb|รวงผึ้ง"
+     ],
+     [
+      "snow\\s*-?\\s*storm|vesicular|grape|พวงองุ่น|พายุหิมะ"
+     ],
+     [
+      "(no|absent|without)\\s*(fetus|fetal|embryo|gestational)|ไม่เห็น|ไม่มี(ตัวอ่อน|ทารก|ถุง)"
+     ]
+    ]
+   },
+   {
+    "sid": "2",
+    "gray": "จงให้การวินิจฉัย",
+    "q": "Give the diagnosis.",
+    "tags": [
+     "onco"
+    ],
+    "marks": 5,
+    "ctx": "หญิงตั้งครรภ์อ่อน เลือดออก และภาพ ultrasound ผิดปกติดังรูป",
+    "qx": "เขียนชื่อโรค 1 โรค",
+    "rubric": "<b>ได้</b>: molar pregnancy / hydatidiform mole (complete หรือ partial ก็ได้) · <b>บางส่วน</b>: ตอบ uterine cancer ได้ 3 คะแนน · ตอบกว้างว่า gestational trophoblastic disease · <b>ไม่ได้</b>: threatened abortion, incomplete abortion, ectopic pregnancy",
+    "key": "Molar pregnancy / hydatidiform mole · เกณฑ์/หมายเหตุ: complete หรือ partial ก็ได้ · ตอบ uterine cancer ได้ 3 คะแนน",
+    "ans": "<b>Molar pregnancy (hydatidiform mole)</b> — รูปเข้ากับ <b>complete mole</b> มากกว่า เพราะไม่เห็นตัวอ่อนหรือ gestational sac",
+    "exp": "<p><b>ทำไมเป็น mole:</b> หญิงตั้งครรภ์มีเลือดออก และโพรงมดลูกเต็มไปด้วย<b>ถุงน้ำเล็กจำนวนมาก</b> ซึ่งคือ villi บวมน้ำร่วมกับ trophoblast เจริญเกิน</p><table><tr><th></th><th>Complete</th><th>Partial</th></tr><tr><td>Karyotype</td><td>46,XX เป็นส่วนใหญ่ มาจากพ่อทั้งหมด</td><td>69,XXY หรือ 69,XXX (triploid)</td></tr><tr><td>ตัวอ่อน</td><td>ไม่มี</td><td>มักมีชิ้นส่วนหรือทารกผิดปกติ</td></tr><tr><td>p57</td><td>ลบ</td><td>บวก</td></tr><tr><td>hCG</td><td>มักสูงมาก (&gt; 100,000 mIU/mL)</td><td>สูงน้อยกว่า</td></tr></table><p><b>ยืนยัน:</b> serum β-hCG ก่อนรักษา และ<b>ผลพยาธิวิทยาจากชิ้นเนื้อที่ดูดออกมา</b></p><p><b>รักษา:</b> suction curettage ภายใต้ ultrasound ให้ anti-D ถ้า Rh ลบ แล้วติดตาม β-hCG ทุก 1–2 สัปดาห์จนปกติ พร้อมคุมกำเนิด ต่อด้วยทุกเดือนตามชนิดของ mole</p>",
+    "points": [
+     "Molar pregnancy / hydatidiform mole"
+    ],
+    "kw": [
+     [
+      "\\bmolar?\\b|\\bmoles?\\b|hydatid|ครรภ์ไข่ปลาอุก|ไข่ปลาอุก"
+     ]
+    ]
+   },
+   {
+    "sid": "3",
+    "gray": "จงบอกอาการ/อาการแสดงหรือภาวะแทรกซ้อนที่พบร่วมได้มา 2 ข้อ",
+    "q": "Give 2 associated symptoms, signs or complications.",
+    "tags": [
+     "onco"
+    ],
+    "marks": 5,
+    "ctx": "ภาวะเดียวกับที่วินิจฉัยจากภาพ ultrasound",
+    "qx": "เขียน 2 อย่าง ถ้าเขียนเกิน ผู้ตรวจดู 2 อย่างแรก",
+    "rubric": "<b>ได้</b>: ถูก 2 อย่างจากรายการในเฉลย (อย่างละ 2.5 คะแนน) · <b>บางส่วน</b>: ถูก 1 อย่าง ได้ 2.5 คะแนน · <b>ไม่ได้</b>: ตอบอาการที่ไม่เกี่ยวกับ hCG สูงหรือการลุกลามของ trophoblast",
+    "key": "เลือดออกผิดปกติ, มดลูกโตกว่าอายุครรภ์, แพ้ท้องรุนแรง, ครรภ์เป็นพิษก่อน 20 สัปดาห์, ไทรอยด์เป็นพิษ, theca-lutein cysts, trophoblastic embolization · เกณฑ์/หมายเหตุ: ข้อละ 2.5 คะแนน · ตอบเกิน 2 ข้อ ตรวจ 2 ข้อแรก",
+    "ans": "<b>1) เลือดออกทางช่องคลอดผิดปกติ 2) มดลูกโตกว่าอายุครรภ์</b> · คำตอบอื่นที่ใช้แทนได้: hyperemesis gravidarum, preeclampsia ก่อน 20 สัปดาห์, hyperthyroidism, theca-lutein cysts, trophoblastic embolization",
+    "exp": "<p><b>แบ่งตามกลไก 2 กลุ่ม:</b></p><ul><li><b>เนื้อรกโตผิดปกติในมดลูก:</b> villi หลุดจากผนังทำให้<b>เลือดออก</b> (อาการที่พบบ่อยที่สุด) อาจมีถุงน้ำหลุดออกมา · ก้อนรกและเลือดค้างทำให้<b>มดลูกโตกว่าอายุครรภ์</b> · trophoblast หลุดไปปอดทำให้หายใจลำบากหลังดูดมดลูก</li><li><b>hCG สูงมาก:</b> กระตุ้น<b>รังไข่</b> → theca-lutein cysts สองข้าง · จับ <b>TSH receptor</b> เพราะ alpha subunit เหมือนกัน → hyperthyroidism · ทำให้<b>แพ้ท้องรุนแรง</b></li><li><b>Preeclampsia ก่อน 20 สัปดาห์:</b> มาจากสารต้านการสร้างหลอดเลือดที่รกผิดปกติหลั่งมาก พบความดันสูงเร็วขนาดนี้ต้องนึกถึง mole</li></ul><p><b>ปัจจุบัน:</b> ตรวจพบด้วย ultrasound เร็ว ภาวะแทรกซ้อนจาก hCG จึงพบน้อยลง เหลือ<b>เลือดออกเป็นหลัก</b> · ภาวะระยะยาวคือ GTN พบราว 15–20% หลัง complete mole และ 1–5% หลัง partial mole</p>",
+    "points": [
+     {
+      "label": "อาการ อาการแสดง หรือภาวะแทรกซ้อน 2 อย่าง",
+      "any": [
+       "เลือดออกทางช่องคลอดผิดปกติ",
+       "มดลูกโตกว่าอายุครรภ์",
+       "แพ้ท้องรุนแรง (hyperemesis gravidarum)",
+       "Preeclampsia ก่อน 20 สัปดาห์",
+       "Hyperthyroidism",
+       "Theca-lutein cysts",
+       "Trophoblastic embolization",
+       "Gestational trophoblastic neoplasia",
+       "ซีด / anemia"
+      ],
+      "need": 2
+     }
+    ],
+    "kw": [
+     [
+      [
+       "bleed|เลือดออก|\\bAUB\\b"
+      ],
+      [
+       "(large|larger|size)[^.]{0,25}(date|gestation)|size\\s*(>|&gt;)\\s*date|มดลูกโต|enlarged\\s*uterus"
+      ],
+      [
+       "hyperemesis|severe\\s*(nausea|vomit)|แพ้ท้อง|อาเจียน"
+      ],
+      [
+       "pre-?eclampsia|ครรภ์เป็นพิษ|hypertens|ความดัน"
+      ],
+      [
+       "hyperthyroid|thyrotoxic|ไทรอยด์|thyroid\\s*storm"
+      ],
+      [
+       "theca|lutein"
+      ],
+      [
+       "emboli|respiratory\\s*distress|หายใจลำบาก"
+      ],
+      [
+       "\\bGTN\\b|trophoblastic\\s*neoplasia|invasive\\s*mole|choriocarcinoma"
+      ],
+      [
+       "an[a]?emia|ซีด|โลหิตจาง"
+      ]
+     ]
+    ]
+   }
+  ],
+  "interp": "ให้ภาพ TVS ของครรภ์อ่อนที่มีเลือดออก แล้วไล่ <b>บรรยายภาพ → ชื่อโรค → สิ่งที่พบร่วม</b> (บางรอบถามแค่ 2 ขั้นแรก) ต้องแยกให้ออกว่าคำถามแรกอยากได้<b>คำบรรยาย ไม่ใช่ชื่อโรค</b>",
+  "trap": "จุดเสียคะแนนคือเขียน <b>molar pregnancy ในช่องบรรยายภาพ</b> โดยไม่บอกลักษณะถุงน้ำ · อีกจุดคืออ่านช่องดำว่าเป็น gestational sac แล้วตอบ threatened abortion ทั้งที่ช่องดำใน mole <b>เล็ก จำนวนมาก และไม่มีขอบ echogenic เป็นวง</b>",
+  "summary": [
+   "<b>Snowstorm / multiple small cysts</b> เต็มโพรงมดลูกและไม่มีตัวอ่อน = complete mole",
+   "<b>Partial mole</b> เป็น triploid มีตัวอ่อนหรือถุงได้ มักถูกเข้าใจว่าเป็นแท้ง จึงต้องส่งชิ้นเนื้อทุกครั้ง",
+   "ก่อนรักษาตรวจ <b>β-hCG, CBC, blood group/Rh, thyroid function</b> และ chest X-ray",
+   "รักษาด้วย <b>suction curettage</b> ไม่ใช้ยาเร่งคลอดเป็นวิธีหลัก · ไม่ต้องการมีบุตรแล้วเลือก hysterectomy ได้ แต่ยังต้องตาม hCG",
+   "ติดตาม: hCG ทุก 1–2 สัปดาห์จนปกติ แล้ว <b>complete ทุกเดือน 6 เดือน</b> · partial ตรวจซ้ำอีกครั้งที่ 1 เดือน",
+   "สงสัย <b>GTN</b> เมื่อ hCG คงที่ 4 ครั้งใน 3 สัปดาห์ หรือเพิ่ม 3 ครั้งติดกันใน 2 สัปดาห์",
+   "<b>คุมกำเนิดระหว่างติดตาม</b> ใช้ยาเม็ดฮอร์โมนรวมได้ · เลี่ยง IUD จนกว่า hCG ปกติ"
+  ],
+  "opinion": "เห็นด้วยกับคีย์ทุกส่วน <b>ความมั่นใจสูง</b> · คีย์รับทั้ง complete และ partial แต่ภาพเข้ากับ <b>complete</b> มากกว่า · อายุครรภ์ 6 สัปดาห์ถือว่าเร็ว เพราะ snowstorm มักชัดช้ากว่านี้ · ตัวเลขเสี่ยง GTN ต่างกันเล็กน้อยตามแหล่ง",
+  "mnemonic": "<b>\"HET = hCG สูง\"</b> — <b>H</b>yperemesis, <b>E</b>arly preeclampsia, <b>T</b>hyrotoxicosis และ Theca-lutein cyst",
+  "variants": [
+   "หลังดูดมดลูก hCG คงที่ 4 ครั้งใน 3 สัปดาห์ → <b>postmolar GTN ต้องประเมินระยะและให้เคมีบำบัด</b>",
+   "ชิ้นเนื้อ triploid และ p57 บวก → <b>partial mole</b>",
+   "ความดัน 160/100 โปรตีนในปัสสาวะ ที่ 14 สัปดาห์ → <b>นึกถึง molar pregnancy ทำ ultrasound</b>",
+   "หายใจลำบากหลังดูดมดลูกที่โต 20 สัปดาห์ → <b>trophoblastic embolization ให้การประคับประคอง</b>"
+  ],
+  "guide": "FIGO Cancer Report: Diagnosis and management of gestational trophoblastic disease (2021 update) · Berek & Novak's Gynecology 17th ed. (2025); Williams Gynecology 4th ed. (2020) — Gestational trophoblastic disease",
+  "notes": "<b>โจทย์:</b> หญิง 24 ปี ตรวจพบว่าตั้งครรภ์ประมาณ 6 สัปดาห์ มีเลือดออกทางช่องคลอด ผลตรวจ transvaginal ultrasonography พบดังรูป 1) จงบรรยายลักษณะที่ตรวจพบ 2) จงให้การวินิจฉัย 3) จงบอกอาการ/อาการแสดงหรือภาวะแทรกซ้อนที่พบร่วมได้มา 2 ข้อ<br><b>เฉลย:</b> 1) Numerous small cystic echo densities / snowstorm (vesicular) pattern ไม่เห็นตัวอ่อน — เกณฑ์/หมายเหตุ: 5 คะแนน 2) Molar pregnancy / hydatidiform mole — เกณฑ์/หมายเหตุ: complete หรือ partial ก็ได้ · ตอบ uterine cancer ได้ 3 คะแนน 3) เลือดออกผิดปกติ, มดลูกโตกว่าอายุครรภ์, แพ้ท้องรุนแรง, ครรภ์เป็นพิษก่อน 20 สัปดาห์, ไทรอยด์เป็นพิษ, theca-lutein cysts, trophoblastic embolization — เกณฑ์/หมายเหตุ: ข้อละ 2.5 คะแนน · ตอบเกิน 2 ข้อ ตรวจ 2 ข้อแรก<br><b>จุดเน้น:</b> การรักษา: suction curettage แล้วติดตาม serial β-hCG จนเป็นปกติ พร้อมคุมกำเนิดระหว่างติดตาม · complete mole กลายเป็น GTN ได้ราว 20% (partial ราว 1–6%)<br><b>เสริมโจทย์ (ผู้ทำไฟล์ประกอบเพิ่ม):</b> คำถามที่สามนำมาจากรอบ 405 (ภาพโจทย์รอบนั้นไม่ได้ถูกบันทึกไว้) จึงไม่ใช่คำถามเดิมของรอบที่ใช้รูปนี้<br><b>ลายมือ:</b> ไม่มี<br><b>รูป:</b> ภาพ transvaginal ultrasound โพรงมดลูกเต็มด้วยเนื้อ echogenic ปนช่องดำเล็กจำนวนมาก ไม่เห็นตัวอ่อน<br><b>ที่ปรับในเว็บ:</b> แปลโจทย์เป็นอังกฤษ · เติมตารางแยก complete/partial และเกณฑ์ GTN"
+ },
+ {
+  "id": "402.7",
+  "tags": [
+   "gyn"
+  ],
+  "title": "Ectopic pregnancy",
+  "stem": "A 24-year-old woman is found to be about 8 weeks pregnant and has vaginal bleeding. Transvaginal ultrasonography shows the findings in the pictures.",
+  "gray": "หญิง 24 ปี ตรวจพบว่าตั้งครรภ์ประมาณ 8 สัปดาห์ มีเลือดออกทางช่องคลอด ผลตรวจ Transvaginal ultrasonography พบดังรูป",
+  "subs": [
+   {
+    "sid": "1",
+    "gray": "จงให้การวินิจฉัย",
+    "q": "Give the diagnosis.",
+    "tags": [
+     "gyn"
+    ],
+    "marks": 5,
+    "ctx": "หญิงตั้งครรภ์ราว 8 สัปดาห์มีเลือดออก มีภาพ TVS 2 ภาพ",
+    "qx": "เขียนชื่อโรค 1 โรค",
+    "rubric": "<b>ได้</b>: ectopic pregnancy / tubal pregnancy · <b>บางส่วน</b>: ตอบ pregnancy of unknown location หรือบอกแค่ว่าครรภ์ผิดปกติ · <b>ไม่ได้</b>: threatened abortion, complete abortion, intrauterine pregnancy, molar pregnancy",
+    "key": "Ectopic pregnancy",
+    "ans": "<b>Ectopic pregnancy</b> (น่าจะเป็น tubal pregnancy) — โพรงมดลูกว่าง แต่พบ gestational sac ที่มี yolk sac อยู่นอกมดลูก",
+    "exp": "<p><b>ต้องอ่าน 2 ภาพคู่กัน:</b></p><ul><li><b>ภาพซ้าย:</b> มดลูกตามยาว เห็นเส้นเยื่อบุบางเส้นเดียวตรงกลาง <b>ไม่มีถุงการตั้งครรภ์ในโพรงมดลูก (empty uterus)</b></li><li><b>ภาพขวา:</b> ถุงน้ำสีดำขอบขาวหนา ข้างในมีวงขาวเล็กติดผนัง คือ <b>gestational sac ที่มี yolk sac</b></li></ul><p><b>แปลรวมกัน:</b> ครรภ์ 8 สัปดาห์ต้องเห็นถุงในมดลูกแล้ว เมื่อมดลูกว่างแต่มีถุงที่อื่น จึงเป็นครรภ์นอกมดลูก การเห็น <b>yolk sac หรือตัวอ่อนนอกมดลูกถือว่าวินิจฉัยได้แน่นอน</b> ไม่ต้องรอ hCG ซ้ำ · ตำแหน่งที่พบบ่อยที่สุดคือท่อนำไข่ โดยเฉพาะ ampulla</p><p><b>แยกจาก:</b> complete abortion มดลูกว่างเหมือนกันแต่ไม่มีถุงนอกมดลูก · threatened abortion มีถุงในมดลูก · <b>pregnancy of unknown location</b> คือไม่เห็นครรภ์ที่ใดเลย · corpus luteum มีวงหลอดเลือดแต่อยู่ในรังไข่และไม่มี yolk sac</p>",
+    "points": [
+     "Ectopic / tubal pregnancy",
+     "โพรงมดลูกว่าง (empty uterus)",
+     "Gestational sac / yolk sac นอกมดลูก"
+    ],
+    "kw": [
+     [
+      "ectopic|tubal\\s*preg|extra-?uterine\\s*preg|ท้องนอกมดลูก|ครรภ์นอกมดลูก|ท่อนำไข่"
+     ],
+     [
+      "empty\\s*uterus|มดลูกว่าง|ไม่มี(ถุง|ครรภ์)ในมดลูก|no\\s*intrauterine"
+     ],
+     [
+      "gestational\\s*sac|yolk\\s*sac|adnexal|ถุง(การตั้ง)?ครรภ์|นอกมดลูก"
+     ]
+    ]
+   },
+   {
+    "sid": "2",
+    "gray": "จงบอกยาที่ใช้รักษาโรคนี้",
+    "q": "Name the drug used to treat this condition.",
+    "tags": [
+     "gyn"
+    ],
+    "marks": 5,
+    "ctx": "ภาวะเดียวกับที่วินิจฉัยจากภาพ ultrasound",
+    "qx": "เขียนชื่อยา 1 ตัว ถ้าจำได้ให้เติมขนาดและเงื่อนไข",
+    "rubric": "<b>ได้</b>: methotrexate · <b>บางส่วน</b>: ตอบชื่อกลุ่ม เช่น antimetabolite หรือ folic acid antagonist · <b>ไม่ได้</b>: misoprostol, mifepristone อย่างเดียว, oxytocin, progesterone",
+    "key": "Methotrexate",
+    "ans": "<b>Methotrexate 50 mg/m² IM ครั้งเดียว</b> ให้เมื่อ vital signs คงที่ ครรภ์ยังไม่แตก ไม่มีข้อห้าม และมาติดตาม hCG ได้",
+    "exp": "<p><b>กลไก:</b> methotrexate ยับยั้ง <b>dihydrofolate reductase</b> เซลล์ขาด folate ที่ใช้สร้าง DNA trophoblast ซึ่งแบ่งตัวเร็วจึงหยุดโตและฝ่อ</p><ul><li><b>เหมาะเมื่อ:</b> stable · ก้อนไม่เกิน 3.5–4 cm · hCG &lt; 5,000 mIU/mL · ไม่มี fetal cardiac activity · ติดตามได้</li><li><b>ห้ามให้:</b> ครรภ์แตกหรือ vital signs ไม่คงที่ · มีครรภ์ในมดลูกร่วม · ให้นมบุตร · โรคตับ ไต เม็ดเลือด · ภูมิคุ้มกันต่ำ · peptic ulcer หรือโรคปอดที่กำเริบ</li><li><b>ก่อนให้:</b> CBC, creatinine, liver enzymes, blood group/Rh</li><li><b>ติดตาม:</b> hCG <b>วันที่ 4 ถึงวันที่ 7 ต้องลด ≥ 15%</b> แล้วตรวจทุกสัปดาห์จนตรวจไม่พบ ลดไม่ถึงให้ยาซ้ำหรือผ่าตัด</li></ul><p><b>ระหว่างรักษา:</b> งด folic acid แอลกอฮอล์ NSAIDs และเพศสัมพันธ์ · ปวดท้องมากหรือหน้ามืดต้องกลับมาทันที เพราะแตกได้แม้ hCG กำลังลด</p>",
+    "points": [
+     "Methotrexate",
+     "50 mg/m² IM",
+     {
+      "label": "เงื่อนไขการให้ยา",
+      "any": [
+       "Vital signs คงที่ / ไม่แตก",
+       "ก้อนเล็ก (ไม่เกิน 3.5–4 cm)",
+       "hCG &lt; 5,000",
+       "ไม่มี fetal cardiac activity",
+       "ติดตาม hCG ได้"
+      ],
+      "need": 1
+     }
+    ],
+    "kw": [
+     [
+      "methotrexate|\\bMTX\\b|เมโธเทรกเซต|เมทโทเทรกเซท"
+     ],
+     [
+      "50\\s*mg|\\bIM\\b|ฉีดเข้ากล้าม"
+     ],
+     [
+      [
+       "stable|คงที่|(not|un)\\s*-?ruptured|ไม่แตก"
+      ],
+      [
+       "(3\\.5|4)\\s*(cm|ซม)|ก้อนเล็ก|small\\s*(mass|sac)"
+      ],
+      [
+       "5,?000"
+      ],
+      [
+       "cardiac|heart|หัวใจเต้น|หัวใจทารก"
+      ],
+      [
+       "follow|ติดตาม|มาตรวจตามนัด"
+      ]
+     ]
+    ]
+   }
+  ],
+  "interp": "ให้ภาพ TVS 2 ภาพของครรภ์อ่อนที่มีเลือดออก ต้อง<b>อ่านทั้งสองภาพแล้วรวมเป็นโรคเดียว</b> จากนั้นถาม<b>ชื่อยา</b> ไม่ได้ถามการผ่าตัด จึงตอบชื่อยาเป็นหลัก",
+  "trap": "พลาดเพราะ<b>ดูภาพขวาภาพเดียว</b> เห็น gestational sac กับ yolk sac แล้วตอบครรภ์ในมดลูกหรือ threatened abortion · ภาพซ้ายที่มดลูกว่างคือตัวตัดสิน · เรื่องยาอย่าสลับกับ <b>misoprostol</b> ซึ่งใช้กับแท้งในโพรงมดลูก",
+  "summary": [
+   "<b>Empty uterus + extrauterine sac ที่มี yolk sac</b> = ectopic pregnancy แน่นอน",
+   "หญิงวัยเจริญพันธุ์ที่<b>ปวดท้องหรือเลือดออก ต้องตรวจ UPT ก่อนเสมอ</b> แล้วจึงทำ TVS",
+   "ไม่เห็นครรภ์ที่ใด = <b>pregnancy of unknown location</b> → hCG และ TVS ซ้ำใน 48 ชั่วโมงถ้าอาการคงที่",
+   "<b>Discriminatory level</b> ราว 3,500 mIU/mL (ACOG PB 193) เกินนี้แล้วมดลูกยังว่าง ให้สงสัย ectopic",
+   "<b>Methotrexate 50 mg/m² IM</b> ใช้ใน stable, unruptured และติดตามได้ · วันที่ 4 → 7 ต้องลด ≥ 15%",
+   "<b>ผ่าตัด</b> salpingectomy หรือ salpingostomy เมื่อแตก vital signs ไม่คงที่ หรือมีข้อห้ามใช้ยา",
+   "ปัจจัยเสี่ยง: <b>เคย ectopic, PID, เคยผ่าตัดท่อนำไข่</b>, สูบบุหรี่ และท้องขณะใส่ IUD"
+  ],
+  "opinion": "เห็นด้วยกับคีย์ที่เป็นลายมือผู้จด <b>ความมั่นใจสูง</b> · โจทย์ไม่บอก hCG, vital signs หรือหัวใจทารก จึงยังตัดสินไม่ได้ว่าควรให้ methotrexate จริง ถ้า<b>เห็นหัวใจเต้น</b> ความล้มเหลวสูงและควรผ่าตัด · ภาพขวาไม่ระบุตำแหน่ง ต้องดูคู่ภาพซ้าย",
+  "mnemonic": "<b>\"มดลูกว่าง ถุงอยู่นอก — MTX 50, วันที่ 4–7 ลด 15\"</b>",
+  "variants": [
+   "BP 80/50 ท้องแข็ง UPT บวก → <b>resuscitate แล้วผ่าตัดทันที ไม่ให้ methotrexate</b>",
+   "มดลูกว่าง ไม่เห็นก้อนข้างมดลูก hCG 900 อาการคงที่ → <b>PUL ตรวจ hCG ซ้ำ 48 ชั่วโมง</b>",
+   "หลังให้ยา hCG วันที่ 4 = 2,000 วันที่ 7 = 1,900 → <b>ลดไม่ถึง 15% ให้ยาซ้ำหรือผ่าตัด</b>",
+   "Ectopic มีหัวใจทารกเต้น hCG 9,000 อาการคงที่ → <b>laparoscopic surgery เหมาะกว่ายา</b>"
+  ],
+  "guide": "ACOG Practice Bulletin No. 193 Tubal Ectopic Pregnancy (2018) · Berek & Novak's Gynecology 17th ed. (2025); Williams Gynecology 4th ed. (2020) — Ectopic pregnancy",
+  "notes": "<b>โจทย์ (รูปถ่ายจอ ลำดับที่ 7):</b> หญิง 24 ปี ตรวจพบว่าตั้งครรภ์ประมาณ 8 สัปดาห์ มีเลือดออกทางช่องคลอด ผลตรวจ Transvaginal ultrasonography พบดังรูป 7.1 จงให้การวินิจฉัย 7.2 จงบอกยาที่ใช้รักษาโรคนี้<br><b>ลายมือสีเขียวเข้ม (เฉลยผู้จด):</b> 7.1 Ectopic pregnancy · 7.2 Methotrexate · บนรูปซ้ายเขียน “empty uterus” · บนรูปขวาเขียน “Gestational sac + yolk sac” และวาดหน้ายิ้มทับ yolk sac<br><b>เกณฑ์คะแนน:</b> ไฟล์ไม่ได้บอก<br><b>รูป:</b> ภาพซ้าย TVS มดลูกตามยาวเห็นเส้นเยื่อบุ ไม่มีถุงการตั้งครรภ์ · ภาพขวา TVS เห็นถุงดำขอบขาว มีวงขาวเล็กอยู่ภายใน<br><b>ที่ปรับในเว็บ:</b> ลบลายมือออกจากรูปโจทย์ · แปลโจทย์เป็นอังกฤษ · เติมขนาดยา เงื่อนไข และการติดตามหลังให้ยา · ให้คำถามละ 5 คะแนน"
+ }
+]

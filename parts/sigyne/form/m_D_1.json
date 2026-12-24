@@ -1,0 +1,194 @@
+[
+ {
+  "id": "8.1",
+  "tags": [
+   "onco"
+  ],
+  "title": "Cervical cancer",
+  "stem": "Pelvic examination shows the finding in the picture.",
+  "gray": "จากการตรวจภายในพบลักษณะดังรูป",
+  "subs": [
+   {
+    "sid": "1",
+    "gray": "จงให้การวินิจฉัยโรคที่นึกถึงมากที่สุด",
+    "q": "Give the most likely diagnosis.",
+    "tags": [
+     "onco"
+    ],
+    "marks": 5,
+    "ctx": "ภาพปากมดลูกจากการเปิด speculum",
+    "qx": "เขียนชื่อโรคที่น่าจะเป็นที่สุดเพียงโรคเดียว",
+    "rubric": "<b>ได้</b>: Cervical cancer / CA cervix / carcinoma of the cervix · <b>บางส่วน</b>: ตอบแค่ cervical mass หรือ abnormal cervix โดยไม่บอกว่าเป็นมะเร็ง · <b>ไม่ได้</b>: cervicitis, ectropion, polyp หรือตอบแค่ CIN/HSIL",
+    "key": "Cervical cancer (CA cervix) · เกณฑ์/หมายเหตุ: ก้อน exophytic / cauliflower-like เปราะ เลือดออกง่าย · ภาพ ก เป็นรอยโรคแบบ ulcerative-exophytic",
+    "ans": "<b>Cervical cancer (carcinoma of the cervix)</b> — เห็นรอยโรคผิวขรุขระแบบ exophytic ที่ปากมดลูก เปราะและมีเลือดออก",
+    "exp": "<p><b>อ่านรูป:</b> ผิวปากมดลูกที่ปกติควรเรียบ ชมพู มันวาว แต่ในรูปมีเนื้อผิดปกติที่มองเห็นได้ด้วยตาเปล่า</p><ul><li><b>ผิวขรุขระเป็นปุ่มปม</b> แบบ exophytic คล้ายดอกกะหล่ำ อยู่รอบหรือแทนที่ external os</li><li><b>จุดเลือดออกและเนื้อเปราะ</b> เพราะหลอดเลือดใหม่ของเนื้องอกผนังบาง แตะแล้วเลือดออก จึงมาด้วย postcoital bleeding ได้</li><li><b>บริเวณซีดเหลืองหรือเป็นแผล</b> เข้ากับเนื้อตายหรือสารคัดหลั่งบนผิวเนื้องอก</li></ul><p><b>แยกจากโรคที่คล้าย:</b> ectropion เป็นปื้นแดงกำมะหยี่ ขอบชัด ไม่มีก้อน · cervicitis แดงทั่วและมีหนองจาก os · polyp เป็นติ่งเรียบมีขั้ว · CIN มองตาเปล่ามักไม่เห็น ต้องทา acetic acid</p><p><b>กลไก:</b> HPV ชนิดเสี่ยงสูงติดเชื้อเรื้อรังที่ transformation zone โดย <b>HPV 16/18 พบราว 70%</b> ของมะเร็งปากมดลูก</p>",
+    "points": [
+     "Cervical cancer / carcinoma of the cervix",
+     "รอยโรค exophytic ผิวขรุขระ",
+     "เปราะ เลือดออกง่าย"
+    ],
+    "kw": [
+     [
+      "cervical\\s*(cancer|carcinoma|ca\\b)|ca\\.?\\s*cervix|(cancer|carcinoma)\\s*(of\\s*)?(the\\s*)?cervix|มะเร็งปากมดลูก"
+     ],
+     [
+      "exophytic|cauliflower|ดอกกะหล่ำ|ขรุขระ|ulcer|mass|ก้อน"
+     ],
+     [
+      "friable|bleed|เปราะ|เลือดออก"
+     ]
+    ]
+   },
+   {
+    "sid": "2",
+    "gray": "จงบอกการตรวจเพื่อยืนยันการวินิจฉัย (definite diagnosis)",
+    "q": "Name the investigation that gives the definite diagnosis.",
+    "tags": [
+     "onco"
+    ],
+    "marks": 5,
+    "ctx": "ภาพเดียวกัน เห็นความผิดปกติที่ปากมดลูกได้ด้วยตาเปล่า",
+    "qx": "เขียนชื่อการตรวจที่ให้ผลพยาธิวิทยายืนยัน 1 อย่าง",
+    "rubric": "<b>ได้</b>: cervical biopsy / punch biopsy จากรอยโรค (± endocervical curettage) · <b>บางส่วน</b>: ตอบ colposcopy with biopsy (ได้ผลชิ้นเนื้อเหมือนกันแต่เพิ่มขั้นที่ไม่จำเป็น) หรือตอบแค่ส่งชิ้นเนื้อโดยไม่บอกตำแหน่ง · <b>ไม่ได้</b>: Pap smear, HPV test, colposcopy อย่างเดียว, CT หรือ MRI",
+    "key": "Cervical (punch) biopsy ± endocervical curettage · เกณฑ์/หมายเหตุ: เห็นรอยโรคชัดแล้ว biopsy ได้ทันที ไม่ต้องทำ Pap smear หรือ colposcopy ก่อน",
+    "ans": "<b>Cervical punch biopsy</b> จากรอยโรคที่มองเห็น ± endocervical curettage แล้วส่งตรวจทางพยาธิวิทยา",
+    "exp": "<p><b>หลักคิด:</b> definite diagnosis ของมะเร็งคือ<b>ผลชิ้นเนื้อ</b> เมื่อเห็นรอยโรคด้วยตาเปล่าให้ตัดชิ้นเนื้อเลย ไม่ว่าผล cytology จะเป็นอย่างไร</p><ul><li><b>ตำแหน่งที่ตัด:</b> ขอบของรอยโรคที่ยังมีเนื้อดี เลี่ยงกลางแผลเนื้อตายเพราะอาจได้แต่ necrosis</li><li><b>Endocervical curettage:</b> เสริมเมื่อสงสัยว่ารอยโรคลามเข้า canal หรือสงสัย adenocarcinoma · ไม่ทำในหญิงตั้งครรภ์</li><li><b>เลือดออกหลังตัด:</b> กดด้วยผ้าก๊อซหรือทา Monsel solution</li></ul><p><b>ทำไมไม่ใช่อย่างอื่น:</b> Pap smear และ HPV test เป็นการคัดกรองในคนไม่มีรอยโรค และให้ผลลบลวงได้เมื่อมีเลือดหรือเนื้อตายปน · colposcopy ใช้หาตำแหน่งตัดเมื่อตาเปล่าไม่เห็น · conization ใช้เมื่อ biopsy บอกความลึกไม่ได้หรือสงสัย microinvasion · CT/MRI ใช้<b>ประเมินระยะหลังรู้ผลพยาธิ</b></p>",
+    "points": [
+     "Cervical / punch biopsy จากรอยโรค",
+     "ส่งตรวจทางพยาธิวิทยา",
+     "± endocervical curettage (ECC)"
+    ],
+    "kw": [
+     [
+      "biops|ตัดชิ้นเนื้อ|ชิ้นเนื้อ"
+     ],
+     [
+      "patholog|histolog|พยาธิ|biops"
+     ],
+     [
+      "endocervical\\s*curett|\\bECC\\b"
+     ]
+    ]
+   }
+  ],
+  "interp": "ให้รูปปากมดลูกแล้วถาม <b>2 ขั้นต่อกัน</b> คือโรคที่นึกถึงและการตรวจยืนยัน — คำว่า definite แปลว่าต้องตอบ<b>การตรวจที่ได้ผลพยาธิวิทยา</b> ไม่ใช่การคัดกรอง",
+  "trap": "คำตอบที่พลาดบ่อยคือ <b>Pap smear หรือ colposcopy</b> เพราะติดภาพ flow การคัดกรอง · จุดแยกคือ<b>มองเห็นก้อนด้วยตาเปล่าหรือไม่</b> ถ้าเห็นแล้วข้ามไป biopsy ได้เลย ผล cytology ปกติก็ไม่ช่วยตัดมะเร็งออก",
+  "summary": [
+   "<b>Gross cervical lesion → biopsy ทันที</b> ไม่รอ Pap smear ไม่รอ HPV test",
+   "รูปของมะเร็งปากมดลูกมี <b>exophytic, ulcerative และ endophytic (barrel-shaped)</b> แบบหลังผิวอาจดูเรียบแต่ปากมดลูกโตแข็ง",
+   "อาการที่ชวนสงสัยคือ <b>postcoital bleeding</b> ตกขาวปนเลือดหรือมีกลิ่น เลือดออกหลังหมดระดู",
+   "ชนิดที่พบมากที่สุดคือ <b>squamous cell carcinoma</b> รองลงมาคือ adenocarcinoma",
+   "หลังได้ผลชิ้นเนื้อจึงประเมินระยะตาม <b>FIGO 2018</b> ซึ่งใช้ภาพถ่ายและผลพยาธิร่วมได้",
+   "แนวรักษา: ระยะต้น (IA–IB2, IIA1) <b>ผ่าตัดได้</b> · ระยะ IB3, IIA2 และ IIB–IVA ใช้ <b>concurrent chemoradiation</b>",
+   "ป้องกันด้วย<b>วัคซีน HPV</b> และคัดกรองตาม RTCOG 2568 เริ่มอายุ 25 ปี ด้วย primary HPV ทุก 5 ปี"
+  ],
+  "opinion": "เห็นด้วยกับคีย์ทั้งสองคำถาม <b>ความมั่นใจสูง</b> · คีย์บางรอบเขียนแค่ cervical biopsy บางรอบเติม endocervical curettage คำหลักที่ต้องมีคือ <b>biopsy</b> · รูปอย่างเดียวบอกชนิดเซลล์หรือระยะไม่ได้ จึงไม่ควรเขียน stage เพิ่มเอง",
+  "mnemonic": "<b>\"ตาเห็นก้อน มือหยิบ biopsy\"</b> — ไม่เห็นก้อนค่อยใช้ Pap/HPV แล้ว colposcopy",
+  "variants": [
+   "ปากมดลูกดูปกติ แต่ผล Pap เป็น HSIL → <b>colposcopy with directed biopsy</b>",
+   "เห็นก้อนที่ปากมดลูก แต่ Pap smear เดือนก่อนปกติ → <b>ยังต้อง biopsy ก้อนทันที</b>",
+   "Biopsy เป็น squamous cell carcinoma และลาม parametrium (IIB) → <b>concurrent chemoradiation</b>",
+   "ผล punch biopsy สงสัย microinvasion แต่บอกความลึกไม่ได้ → <b>conization เพื่อวัดความลึก</b>"
+  ],
+  "guide": "RTCOG GY 68-038 Gynecologic Cancer Screening (2568) · FIGO staging of cervical cancer (2018) · American Family Physician: Cervical Cancer: Evaluation and Management (2018) · Berek & Novak's Gynecology 17th ed. (2025); Williams Gynecology 4th ed. (2020) — Cervical cancer",
+  "notes": "<b>โจทย์:</b> จากการตรวจภายในพบลักษณะดังรูป (ภาพ ก และ ภาพ ข มาจากคนละรอบสอบ แต่คำถามเหมือนกัน) 1) จงให้การวินิจฉัยโรคที่นึกถึงมากที่สุด 2) จงบอกการตรวจเพื่อยืนยันการวินิจฉัย (definite diagnosis)<br><b>เฉลย:</b> 1) Cervical cancer (CA cervix) — เกณฑ์/หมายเหตุ: ก้อน exophytic / cauliflower-like เปราะ เลือดออกง่าย · ภาพ ก เป็นรอยโรคแบบ ulcerative-exophytic 2) Cervical (punch) biopsy ± endocervical curettage — เกณฑ์/หมายเหตุ: เห็นรอยโรคชัดแล้ว biopsy ได้ทันที ไม่ต้องทำ Pap smear หรือ colposcopy ก่อน<br><b>ลายมือ:</b> ไม่มี<br><b>รูป:</b> ภาพ ก ปากมดลูกมีเนื้อผิวขรุขระรอบ external os สีแดงสลับซีด มีจุดเลือดออก · ภาพ ข ก้อนใหญ่ผิวขรุขระแทบเต็มปากมดลูก มีเลือดออกหลายจุดและเนื้อสีเหลืองน้ำตาลที่ os มีตัวหนังสือ “IODINE” มุมบน (รูปในไฟล์แยกเป็นภาพ ข ที่ถ่ายจากจอ)<br><b>ที่ปรับในเว็บ:</b> ตัดประโยคที่บอกว่าภาพมาจากคนละรอบ · แปลโจทย์เป็นอังกฤษ · ไฟล์ไม่บอกคะแนน ใช้คำถามละ 5"
+ },
+ {
+  "id": "8.2",
+  "tags": [
+   "onco"
+  ],
+  "title": "Cervical lesion: definite diagnosis",
+  "stem": "A 45-year-old woman presents with postcoital bleeding. Pelvic examination shows the cervical lesion in the picture. The doctor suspects cervical cancer.",
+  "gray": "หญิงอายุ 45 ปี มาด้วยเลือดออกหลังมีเพศสัมพันธ์ (postcoital bleeding) ตรวจภายในพบรอยโรคที่ปากมดลูกดังภาพ แพทย์สงสัยมะเร็งปากมดลูก",
+  "subs": [
+   {
+    "sid": "1",
+    "gray": "จงบอกการตรวจเพื่อให้ได้ definite diagnosis",
+    "q": "Name the investigation that gives the definite diagnosis.",
+    "tags": [
+     "onco"
+    ],
+    "marks": 5,
+    "ctx": "หญิง 45 ปี postcoital bleeding เห็นรอยโรคที่ปากมดลูก และแพทย์สงสัยมะเร็งแล้ว",
+    "qx": "เขียนชื่อการตรวจยืนยัน 1 อย่าง",
+    "rubric": "<b>ได้</b>: cervical biopsy / directed punch biopsy จากรอยโรค · <b>บางส่วน</b>: ตอบ colposcopy with biopsy หรือเขียนแค่ส่งชิ้นเนื้อโดยไม่บอกตำแหน่ง · <b>ไม่ได้</b>: Pap smear, HPV test, colposcopy อย่างเดียว, ภาพถ่ายรังสี",
+    "key": "Cervical biopsy (directed punch biopsy จากรอยโรค)",
+    "ans": "<b>Cervical biopsy — directed punch biopsy จากรอยโรคที่มองเห็น</b> แล้วส่งตรวจทางพยาธิวิทยา",
+    "exp": "<p><b>อ่านรูป:</b> รอบ external os มีปื้นแดงขอบไม่สม่ำเสมอ มีเลือดซึมที่ os และบริเวณข้างเคียง ผิวรอบนอกยังเรียบชมพู <b>ไม่เห็นก้อนใหญ่</b> รูปจึงแยก ectropion หรือ cervicitis กับมะเร็งระยะต้นด้วยตาไม่ได้</p><ul><li><b>เหตุที่ต้องตัดชิ้นเนื้อ:</b> มี postcoital bleeding ร่วมกับรอยโรคที่แพทย์สงสัย ต้องได้<b>ผลพยาธิวิทยา</b>เท่านั้นจึงยืนยันหรือตัดมะเร็งออกได้</li><li><b>วิธีทำ:</b> ใช้ punch biopsy forceps ตัดตรงบริเวณที่ผิดปกติที่สุดหรือขอบรอยโรค ได้เนื้อถึง stroma เพื่อดูการลุกลาม</li><li><b>ห้ามเลือด:</b> กด ทา Monsel solution หรือ silver nitrate</li></ul><p><b>ผลที่ตามมา:</b> invasive cancer → ประเมินระยะตาม FIGO 2018 · CIN 2–3 → excision เช่น LEEP · ผลไม่เข้ากับภาพที่สงสัย → <b>ตัดซ้ำหรือทำ cone biopsy</b> ไม่ควรหยุดแค่ผลลบครั้งเดียว</p>",
+    "points": [
+     "Cervical / directed punch biopsy",
+     "ตัดจากรอยโรคที่มองเห็น",
+     "ส่งตรวจทางพยาธิวิทยา"
+    ],
+    "kw": [
+     [
+      "biops|ตัดชิ้นเนื้อ|ชิ้นเนื้อ"
+     ],
+     [
+      "direct|lesion|รอยโรค|มองเห็น|punch"
+     ],
+     [
+      "patholog|histolog|พยาธิ|biops"
+     ]
+    ]
+   },
+   {
+    "sid": "2",
+    "gray": "เหตุใดจึงไม่ส่ง colposcopy หรือ Pap smear เป็นขั้นต่อไป",
+    "q": "Explain why colposcopy or a Pap smear is not the next step.",
+    "tags": [
+     "onco"
+    ],
+    "marks": 5,
+    "ctx": "เห็นรอยโรคที่ปากมดลูกด้วยตาเปล่าแล้ว และแพทย์สงสัยมะเร็ง",
+    "qx": "อธิบายเหตุผลที่ข้ามการตรวจ 2 อย่างนี้",
+    "rubric": "<b>ได้</b>: Pap/colposcopy ใช้เมื่อไม่เห็นรอยโรคด้วยตาเปล่าหรือผลคัดกรองผิดปกติ และเมื่อเห็น gross lesion ให้ biopsy ทันที · <b>บางส่วน</b>: ได้เหตุผลเดียว เช่น บอกแค่ว่า Pap มี false negative · <b>ไม่ได้</b>: บอกว่าเพราะแพงหรือเจ็บ หรือบอกว่าต้องทำ Pap ก่อน",
+    "key": "Pap smear / colposcopy ใช้สำหรับผล screening ผิดปกติในรายที่ไม่เห็นรอยโรคด้วยตาเปล่า — เมื่อเห็น gross lesion ให้ biopsy ทันที · เกณฑ์/หมายเหตุ: Pap smear ในรอยโรคที่มีเนื้อตายและเลือดปนมี false negative สูง",
+    "ans": "<b>Pap smear เป็นการคัดกรอง</b> และ <b>colposcopy ใช้หาตำแหน่งตัดชิ้นเนื้อเมื่อมองตาเปล่าไม่เห็นรอยโรค</b> (เช่น ผลคัดกรองผิดปกติ) · ในรายนี้เห็น gross lesion แล้ว จึง<b>ตัดชิ้นเนื้อได้ทันที</b> · Pap smear ยังเกิด <b>false negative</b> ได้สูงเมื่อมีเลือดหรือเนื้อตายปน การรอผลจึงทำให้วินิจฉัยช้า",
+    "exp": "<p><b>แต่ละการตรวจตอบคำถามคนละแบบ:</b></p><ul><li><b>Pap smear / HPV test</b> ถามว่า “คนที่ไม่มีอาการเสี่ยงไหม” ผลที่ได้คือความเสี่ยง ไม่ใช่การวินิจฉัย จึงไม่เปลี่ยนการตัดสินใจเมื่อเห็นรอยโรคแล้ว</li><li><b>Colposcopy</b> ถามว่า “ควรตัดตรงไหน” ใช้กล้องขยายร่วมกับ acetic acid และ iodine เมื่อ<b>ผลคัดกรองผิดปกติแต่ตาเปล่าไม่เห็น</b></li><li><b>Biopsy</b> ถามว่า “เป็นอะไร” และเป็นตัวเดียวที่ให้ definite diagnosis</li></ul><p><b>ทำไม Pap ลบลวงในมะเร็ง:</b> ผิวเนื้องอกปกคลุมด้วยเลือด หนอง และเซลล์ตาย ตัวอย่างจึงอ่านไม่ได้หรือไม่ได้เซลล์มะเร็งจริง ผลปกติจะทำให้<b>วางใจผิดและส่งต่อช้า</b></p><p><b>ข้อยกเว้นที่ใช้กล้องได้:</b> รอยโรคเล็กหรือขอบไม่ชัด colposcopy ช่วยเล็งตำแหน่งและทำพร้อม biopsy ในครั้งเดียวได้ แต่ต้องไม่เป็นเหตุให้เลื่อนการตัดชิ้นเนื้อ</p>",
+    "points": [
+     "Pap smear เป็นการตรวจคัดกรอง ไม่ใช่การวินิจฉัย",
+     "Colposcopy ใช้เมื่อไม่เห็นรอยโรคด้วยตาเปล่า / ผลคัดกรองผิดปกติ",
+     "เห็น gross lesion แล้วให้ biopsy ทันที",
+     "Pap มี false negative สูงเมื่อมีเลือดหรือเนื้อตาย"
+    ],
+    "kw": [
+     [
+      "screen|คัดกรอง"
+     ],
+     [
+      "(ไม่เห็น|มองไม่เห็น|ตาเปล่า|not\\s*visible|invisible|no\\s*(gross|visible))|abnormal\\s*(screen|pap|cytolog)|ผล.*ผิดปกติ"
+     ],
+     [
+      "(gross|visible)\\s*lesion|biops|ชิ้นเนื้อ|เห็นรอยโรค"
+     ],
+     [
+      "false\\s*-?\\s*negative|ลบลวง|เนื้อตาย|necro"
+     ]
+    ]
+   }
+  ],
+  "interp": "ทดสอบว่ารู้ <b>ลำดับการตรวจเมื่อเห็นรอยโรคที่ปากมดลูกแล้ว</b> — คำถามแรกถามตัวตรวจ คำถามหลังให้<b>อธิบายว่าทำไมไม่ใช้การคัดกรอง</b> จึงต้องเขียนเหตุผล ไม่ใช่แค่ชื่อ",
+  "trap": "หลายคนตอบ <b>colposcopy</b> เพราะรูปดูไม่เป็นก้อนใหญ่ แต่โจทย์บอกแล้วว่าเห็นรอยโรคและสงสัยมะเร็ง · คำถามอธิบายเหตุผลมักได้ครึ่งเดียวเพราะเขียนแต่ <b>false negative</b> แล้วลืมบอกว่า Pap กับ colposcopy ใช้ในคนที่<b>ไม่เห็นรอยโรค</b>",
+  "summary": [
+   "<b>เห็น lesion + สงสัยมะเร็ง → punch biopsy</b> ในการตรวจครั้งนั้น ไม่ว่า Pap จะปกติหรือไม่",
+   "<b>Pap / HPV = screening</b> ใช้ในหญิงไม่มีอาการและไม่เห็นรอยโรค",
+   "<b>Colposcopy = ตรวจต่อจากผลคัดกรองผิดปกติ</b> เช่น LSIL, ASC-H, HSIL, AGC หรือ HPV 16/18 บวก (RTCOG 2568)",
+   "ผลลบลวงของ Pap มาจาก<b>เลือด หนอง เนื้อตาย</b> และการเก็บไม่ถึง endocervix",
+   "Postcoital bleeding แยก <b>cervicitis, ectropion, polyp, CIN และมะเร็ง</b> ต้องเปิด speculum ดูทุกราย",
+   "ผล biopsy ไม่เข้ากับลักษณะที่เห็น → <b>ตัดซ้ำหรือ conization</b> อย่าหยุดที่ผลลบ",
+   "ในหญิงตั้งครรภ์ที่สงสัยมะเร็ง <b>punch biopsy ทำได้</b> แต่ห้ามทำ endocervical curettage"
+  ],
+  "opinion": "เห็นด้วยกับคีย์เรื่อง <b>biopsy ทันที</b> ความมั่นใจสูง · ภาพนี้ดูเป็นปื้นแดงมีเลือดซึมมากกว่าก้อนชัด ๆ และคล้าย ectropion ได้ จึงมั่นใจ<b>ปานกลาง</b>ว่าเป็นมะเร็งจริง แต่ไม่เปลี่ยนคำตอบ เพราะยิ่งแยกด้วยตาไม่ได้ยิ่งต้องใช้ชิ้นเนื้อ",
+  "mnemonic": "<b>\"Pap หาคน · Colpo หาจุด · Biopsy หาคำตอบ\"</b>",
+  "variants": [
+   "หญิง 30 ปี ไม่มีอาการ ปากมดลูกปกติ HPV 16 บวก → <b>colposcopy แม้ cytology ปกติ</b>",
+   "Postcoital bleeding ปากมดลูกแดง มีหนองจาก os → <b>ตรวจ NAAT หา gonorrhea/chlamydia</b>",
+   "หญิงตั้งครรภ์ 14 สัปดาห์ เห็นก้อนที่ปากมดลูก → <b>punch biopsy ได้ ไม่ทำ endocervical curettage</b>",
+   "รอยโรคน่าสงสัยมาก แต่ biopsy ได้แค่เนื้อตาย → <b>ตัดซ้ำที่ขอบรอยโรค</b>"
+  ],
+  "guide": "RTCOG GY 68-038 Gynecologic Cancer Screening (2568) · ASCCP Risk-Based Management Guidelines (2019) · American Family Physician: Cervical Cancer: Evaluation and Management (2018) · Berek & Novak's Gynecology 17th ed. (2025); Williams Gynecology 4th ed. (2020) — Cervical cancer",
+  "notes": "<b>โจทย์:</b> หญิงอายุ 45 ปี มาด้วยเลือดออกหลังมีเพศสัมพันธ์ (postcoital bleeding) ตรวจภายในพบรอยโรคที่ปากมดลูกดังภาพ แพทย์สงสัยมะเร็งปากมดลูก 1) จงบอกการตรวจเพื่อให้ได้ definite diagnosis 2) เหตุใดจึงไม่ส่ง colposcopy หรือ Pap smear เป็นขั้นต่อไป<br><b>เฉลย:</b> 1) Cervical biopsy (directed punch biopsy จากรอยโรค) 2) Pap smear / colposcopy ใช้สำหรับผล screening ผิดปกติในรายที่ไม่เห็นรอยโรคด้วยตาเปล่า — เมื่อเห็น gross lesion ให้ biopsy ทันที — เกณฑ์/หมายเหตุ: Pap smear ในรอยโรคที่มีเนื้อตายและเลือดปนมี false negative สูง<br><b>เสริมโจทย์ (ผู้ทำไฟล์แต่งเพิ่ม ไม่ใช่โจทย์เดิม):</b> แต่งประวัติผู้ป่วยและเพิ่มคำถามที่สอง · โจทย์เดิมมีเพียง “definite diagnosis ด้วยอะไร”<br><b>ลายมือ:</b> ไม่มี<br><b>รูป:</b> ปากมดลูกในเครื่องถ่างช่องคลอด มีปื้นแดงขอบไม่สม่ำเสมอรอบ external os และเลือดซึม<br><b>ที่ปรับในเว็บ:</b> แปลโจทย์เป็นอังกฤษ · ไฟล์ไม่บอกคะแนน ใช้คำถามละ 5"
+ }
+]
