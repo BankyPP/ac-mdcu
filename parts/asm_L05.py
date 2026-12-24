@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """ประกอบ data_subspe/unit_L05.js (Subspe เท่านั้น — ห้ามแตะ data/unit_L05.js ของ Gen Sx)
-ข้อที่เขียนใหม่ (แบบ 78/Gen Sx ตามต้นแบบ L28) อยู่ใน parts/fill/l05_r*.json (dict "n" → ข้อเต็ม)
+ข้อที่เขียนใหม่ (แบบ 78/Gen Sx ตามต้นแบบ L26) อยู่ใน parts/fill/l05_r*.json (dict "n" → ข้อเต็ม)
 ข้อที่ยังไม่ทำใหม่ใช้ของเดิมจาก parts/L05_orig.json (สำเนาไฟล์เดิมก่อนทำใหม่ 26 พ.ย. 2026)
 python3 parts/asm_L05.py   (รันจาก root ของ repo)"""
 import glob,json,re
@@ -43,7 +43,7 @@ done=sorted(Q)
 dist={}
 for q in QB: k='ABCDE'[q['ans']]; dist[k]=dist.get(k,0)+1
 head=f'''/* Unit round — L05 Basic plastic surgery · term (ผู้ใช้สั่ง 23 พ.ย. 2026) · 150 ข้อ ตามแผนครอบคลุม parts/PLAN_L05.json (65 ประเด็น · หน้า 18, 22 ❌ คณะ ไม่ออก)
-   ทำใหม่ทั้งเฉลยแบบ 78/Gen Sx ตามต้นแบบ L28 (ผู้ใช้สั่ง 26 พ.ย. 2026 — Subspe เท่านั้น ไม่แตะ data/unit_L05.js ของ Gen Sx) · ทำใหม่แล้ว {len(done)}/150 · ประกอบด้วย parts/asm_L05.py จาก parts/fill/l05_r*.json + parts/L05_orig.json
+   ทำใหม่ทั้งเฉลยแบบ 78/Gen Sx ตามต้นแบบ L26 (ผู้ใช้สั่ง 26 พ.ย. 2026 — Subspe เท่านั้น ไม่แตะ data/unit_L05.js ของ Gen Sx) · ทำใหม่แล้ว {len(done)}/150 · ประกอบด้วย parts/asm_L05.py จาก parts/fill/l05_r*.json + parts/L05_orig.json
    ไฟล์: __L05_Basic_plastic_surgery_jod.pdf (41 หน้า สไลด์ + ไฮไลต์ + ลายมือ, หน้า 39–41 ภาพถ่ายจอ) · case-based ทุกข้อ · คำตอบ A–E ละ 30 · kimg = img/l05_p<N>.jpg · notes = parts/notes_L05_pages.py · รูปโจทย์ img/l05_q<n>.jpg */
 '''
 U={k:v for k,v in orig.items() if k!='QB'}|{"QB":QB}

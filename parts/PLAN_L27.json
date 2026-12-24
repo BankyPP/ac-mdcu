@@ -1,15 +1,14 @@
 {
  "code": "L27",
- "questions": 150,
- "tier_reason": "63 หน้าเนื้อหา (ไม่นับปก p1, หน้าคั่น p14/p55/p66, p12 ❌) · ประเด็นต้องรู้ 65 × 2 = 130 + รอง 6 = 136 > 100 และ ≤ 150 → ขั้น 150 · เหลือ 14 ข้อเติมรอบที่ 3 ให้ประเด็นเน้น (ดาววาดมือ/ตัวแดง/ลายมือ/จุดต่าง guideline): P4, P13, P19, P25, P36, P38, P42, P45, P47, P50, P52, P55, P63, P64, P66, P33",
+ "questions": 100,
+ "tier_reason": "35 หน้าเนื้อหา · ประเด็นต้องรู้ 47 × 2 = 94 + รอง 3 = 97 ≤ 100 → ขั้น 100 (ไม่ต้องปัดขึ้น) · เหลือ 3 ข้อเติมรอบที่ 3 ให้ P28 (🔴 prolonged jaundice), P34 (timing Kasai — ลายมือขัดกัน), P25 (UDT non-palpable mgmt)",
  "points": {
   "P1": {
    "pages": [
-    2,
-    3
+    5
    ],
    "level": "M",
-   "desc": "hemorrhagic stroke 3 ชนิด: ICH = เลือดออกในเนื้อสมอง · SAH/IVH = นอกเนื้อสมอง · ischemic = ส่วนใหญ่ · trauma (EDH/SDH/contusion) แยกต่างหาก",
+   "desc": "indirect inguinal hernia = ชนิดที่พบบ่อยที่สุดในเด็ก (95–99%) ทั้งชายและหญิง · lateral ต่อ inferior epigastric vessels",
    "asked": [
     1,
     2
@@ -17,179 +16,183 @@
   },
   "P2": {
    "pages": [
-    4
+    5
    ],
-   "level": "M",
-   "desc": "สัดส่วน: ischemic ~80% · ICH ~10–15% · SAH ~5–10% · primary IVH < 1%",
+   "level": "m",
+   "desc": "epidemiology: lifetime ~5% ในชาย · M:F = 5–10:1",
    "asked": [
-    3,
-    4
+    3
    ]
   },
   "P3": {
    "pages": [
-    5
+    5,
+    6,
+    13
    ],
    "level": "M",
-   "desc": "case fatality: ICH สูงสุด 50% ใน 30 วัน / 62% ใน 1 ปี · SAH 46/48 · infarct 10/23 · เหตุ: ICP สูง + inflammation มากกว่า",
+   "desc": "pathophysiology = patent processus vaginalis (กลไกเดียวกับ communicating hydrocele ต่างกันที่ขนาดรู)",
+   "asked": [
+    4,
+    25
+   ]
+  },
+  "P4": {
+   "pages": [
+    6,
+    19
+   ],
+   "level": "M",
+   "desc": "embryology: testis เริ่ม retroperitoneum · gubernaculum ดึงลง · vaginal process (peritoneum ยื่นตาม) เดือนที่ 7 · หลังคลอดส่วนบนปิด เหลือ tunica vaginalis",
    "asked": [
     5,
     6
    ]
   },
-  "P4": {
-   "pages": [
-    6
-   ],
-   "level": "M",
-   "desc": "สาเหตุ ICH ที่พบบ่อยที่สุด = hypertension (การเสื่อมของหลอดเลือดเล็ก)",
-   "asked": [
-    7,
-    8,
-    9
-   ]
-  },
   "P5": {
-   "pages": [
-    6,
-    34
-   ],
-   "level": "M",
-   "desc": "post-infarct hemorrhagic transformation: พบมากขึ้นเพราะ thrombolysis/thrombectomy/anticoag · BBB เสียแล้ว + reperfusion → เลือดออก · CT พื้นดำตาม territory + เลือดตาม gyrus",
-   "asked": [
-    10,
-    11
-   ]
-  },
-  "P6": {
    "pages": [
     7
    ],
    "level": "M",
-   "desc": "อาการ: sudden onset deficit + ICP สูง (headache, N/V, ↓LOC) · headache เด่น SAH · seizure เด่น AVM (lesion ถึง cortex) · ischemic อาการตาม territory, hemorrhagic ไม่ตาม territory",
+   "desc": "indirect vs direct: deep ring/lateral IEV/PPV/ลงถุงอัณฑะได้ vs Hesselbach/medial IEV/acquired/ลงถุงไม่ได้",
    "asked": [
-    12,
-    13
+    7,
+    8
+   ]
+  },
+  "P6": {
+   "pages": [
+    8,
+    9
+   ],
+   "level": "M",
+   "desc": "อาการ: asymptomatic intermittent inguinal/scrotal bulge เห็นชัดตอนร้อง (↑intra-abdominal P) · Dx จาก Hx+PE ไม่ต้อง lab/imaging (รูปจากมือถือพ่อแม่ใช้ได้)",
+   "asked": [
+    9,
+    10
    ]
   },
   "P7": {
    "pages": [
-    8
+    9
    ],
    "level": "M",
-   "desc": "basal ganglia ICH: massive contralateral hemiparesis + hemisensory loss + homonymous hemianopia · aphasia (dominant) · ตาเบนเข้าหาด้าน hematoma",
+   "desc": "silk glove sign = คลำ PPV ถูไปมากับ spermatic cord รู้สึกเหมือนผ้าไหม",
+   "asked": [
+    11,
+    12
+   ]
+  },
+  "P8": {
+   "pages": [
+    9
+   ],
+   "level": "M",
+   "desc": "complication incarceration/strangulation (เด็ก > ผู้ใหญ่ โดยเฉพาะขวบปีแรก) · reducible ไม่ emergency แต่ผ่าตัดเร็ว ~2–4 wk · hernia ไม่หายเอง",
    "asked": [
     14,
     15
    ]
   },
-  "P8": {
-   "pages": [
-    8,
-    17
-   ],
-   "level": "M",
-   "desc": "cerebellar ICH: severe headache, N/V, vertigo, dysarthria, hemiataxia, meningism, hydrocephalus, small reactive pupils, skew deviation, ซึมลงช้า ๆ → ต้องจับเร็ว",
-   "asked": [
-    16,
-    17
-   ]
-  },
   "P9": {
    "pages": [
-    8,
-    17
+    9,
+    16
    ],
    "level": "M",
-   "desc": "brainstem (pontine) ICH: coma, pinpoint pupils, cranial nerve palsy, gaze paresis, decerebration, หายใจผิดปกติ · พยากรณ์แย่สุด · ผ่าตัดยาก",
+   "desc": "hernia vs hydrocele บน PE: get above mass ไม่ได้ = hernia · hydrocele get above ได้, cystic, transillumination +",
    "asked": [
-    18,
-    19
+    13,
+    29
    ]
   },
   "P10": {
    "pages": [
-    8
+    9,
+    10
    ],
-   "level": "m",
-   "desc": "thalamus = massive hemiplegia ± hemisensory loss · internal capsule = hemisensory loss ± hemianopia/ataxia · intraventricular = autonomic change, vomiting, deterioration เร็ว, hydrocephalus · cortex = focal deficit + seizure",
+   "level": "M",
+   "desc": "open herniotomy = ผูกตัดถุง PV ที่ระดับ deep ring (high ligation) ไม่ต้อง repair posterior wall/mesh ต่างจาก adult herniorrhaphy",
    "asked": [
-    20
+    17,
+    18
    ]
   },
   "P11": {
    "pages": [
-    9
+    9,
+    10,
+    11
    ],
    "level": "M",
-   "desc": "initial assessment: ซักจากญาติ/พยานถ้าผู้ป่วยซึม · trauma (ล้มก่อนหรือวูบก่อน · ประกัน) · HT · prior stroke · DM · smoking · alcohol/drugs · warfarin/aspirin/antithrombotic",
+   "desc": "laparoscopic repair: LPEC (extracorporeal) / intracorporeal purse-string ปิด deep ring · ข้อดีเห็น contralateral PPV (bilateral)",
    "asked": [
-    21,
-    22
+    19,
+    20
    ]
   },
   "P12": {
    "pages": [
-    10
+    12
    ],
    "level": "M",
-   "desc": "routine lab: CBC · PT/PTT · electrolytes (Na ผิดปกติ → ซึม) · BUN/Cr (ไตวาย → ซึม + coagulopathy) · glucose (hypo/hyper → ซึม) · EKG (cardioembolic · MI อาจผ่าตัดไม่ได้) · CXR · toxicology/pregnancy (optional)",
+   "desc": "hydrocele = fluid ใน tunica vaginalis · แบ่งตามตำแหน่ง (vaginal vs hydrocele of spermatic cord = PV ส่วนกลางค้าง) และตามการเชื่อม (บอก management)",
    "asked": [
-    23,
-    24
+    22,
+    23
    ]
   },
   "P13": {
    "pages": [
-    11
+    12,
+    13
    ],
    "level": "M",
-   "desc": "CT ไม่ฉีดสี = ตรวจแรก/gold standard ภาวะเฉียบพลัน (stroke fast track · trauma และ non-trauma) · เลือดใหม่ hyperdense · ischemic hypodense",
+   "desc": "communicating (ทางเชื่อมเล็ก น้ำผ่านได้ ไส้ผ่านไม่ได้ ขนาดเปลี่ยนในวัน) vs non-communicating (PV ส่วนบน obliterate ขนาดคงที่)",
    "asked": [
-    25,
-    26,
-    27
+    24,
+    26
    ]
   },
   "P14": {
    "pages": [
-    11
+    14
    ],
-   "level": "M",
-   "desc": "CT evolution: 1 d ขาวชัด → 3 wk จางลงจากขอบ (macrophage กินเลือด, ring) → 10 wk hypodense แยกจาก infarct เก่าไม่ได้ (แต่รักษาป้องกันคล้ายกัน) · ต้อง localize จากอาการก่อนเพราะ CT อาจมีรอยเก่า",
+   "level": "m",
+   "desc": "แผนภาพ classification hydrocele Type 0–7 (J Ultrasound Med 2023) แยกตามตำแหน่งน้ำ/การเชื่อม เช่น ถุงน้ำแยกกลาง cord",
    "asked": [
-    28,
-    29
+    27
    ]
   },
   "P15": {
    "pages": [
-    11,
-    13
+    15,
+    16
    ],
    "level": "M",
-   "desc": "CTA เมื่อสงสัยหลอดเลือดผิดปกติ (stroke in the young → ruptured AVM) · calcification ปกติ (globus pallidus, pineal, tentorium, choroid plexus) vs ผิดที่ (wedge ติด cortex = AVM) → vascular study",
+   "desc": "clinical: painless scrotal/inguinal swelling · transillumination positive (ไม่ใช่ตัวตัดสิน 100% ในทารก ลำไส้ทารกก็ส่องผ่านได้)",
    "asked": [
-    30,
-    31
+    28,
+    30
    ]
   },
   "P16": {
    "pages": [
-    11
+    15
    ],
-   "level": "m",
-   "desc": "CT with contrast: aneurysm/AVM/tumor (tumor: มีอาการนำมาก่อน ไม่ sudden) · ต้องดูไต (Cr)",
+   "level": "M",
+   "desc": "natural history: congenital hydrocele ส่วนใหญ่หายใน 1 ปี → F/U q3–6 mo · persist เกิน 1–2 ปี → ผ่าตัด",
    "asked": [
+    31,
     32
    ]
   },
   "P17": {
    "pages": [
-    11
+    15
    ],
    "level": "M",
-   "desc": "MRI/MRA: เห็น structural lesion, edema, herniation ชัด ดูเนื้อสมองดีกว่า CT แต่นาน ไม่เหมาะเร่งด่วน · DSA = gold standard vascular study แต่ invasive มีเฉพาะ รร.แพทย์ → CTA/MRA แทนได้",
+   "desc": "ผ่าเร็วกว่า: แยก hernia ไม่ได้ · ใหญ่/มีอาการ/ตึง (↑ขนาดหรือ pressure → urgent evaluation) · communicating น้ำเข้าออกมาก → potential hernia",
    "asked": [
     33,
     34
@@ -197,10 +200,10 @@
   },
   "P18": {
    "pages": [
-    13
+    17
    ],
    "level": "M",
-   "desc": "ข้อบ่งชี้ DSA: SAH · abnormal calcification · obvious vascular abnormality · blood in unusual location · no obvious source e.g. primary IVH",
+   "desc": "umbilical hernia: umbilical ring ไม่ปิดหลังคลอด · bulge ที่สะดือ esp. ร้อง · ส่วนใหญ่หายเองภายใน 3–5 ปี",
    "asked": [
     35,
     36
@@ -208,79 +211,77 @@
   },
   "P19": {
    "pages": [
-    15,
-    16
+    18
    ],
    "level": "M",
-   "desc": "ตำแหน่ง ICH: deep (basal ganglia/putamen) พบมากที่สุดในตาราง · lobar ~30% → อาจมีโรคอื่นแฝง (AVM, hemorrhagic transformation, dural venous sinus thrombosis, dAVF) ต้อง consult/หาสาเหตุ",
+   "desc": "ข้อบ่งชี้ผ่าตัด umbilical hernia: persist หลังอายุ 4–5 ปี · symptomatic · fascial defect >1.5 cm (วัดที่ sheath ไม่ใช่ขนาดผิวหนังที่ยื่น)",
    "asked": [
     37,
-    38,
-    39
+    38
    ]
   },
   "P20": {
    "pages": [
-    16,
     19
    ],
    "level": "M",
-   "desc": "หลอดเลือด: basal ganglia = lenticulostriate (perforating จาก MCA) · thalamus = thalamoperforating/geniculate (PCA/PComm) · pons = basilar perforating · cerebellum = circumferential · pathophysiology เดียวกับ lacunar infarct",
+   "desc": "UDT (cryptorchidism) = testis ลงไม่ถึง scrotum · etiology multifactorial (hormones + genetics)",
    "asked": [
-    40,
-    41
+    39,
+    40
    ]
   },
   "P21": {
    "pages": [
-    17
+    20
    ],
    "level": "M",
-   "desc": "long-term mortality: cerebellum รอดดีสุด (early detection + surgical decompression กลับมาเดินได้) · brainstem แย่สุด",
+   "desc": "ตำแหน่ง: true UDT ตามแนวทางลงปกติ (intra-abdominal, inguinal canal, suprascrotal) vs ectopic นอกแนว (superficial pouch, transverse scrotal, perineal, femoral — rare) จาก gubernaculum เกาะผิดที่",
    "asked": [
-    42,
-    43
+    41,
+    42
    ]
   },
   "P22": {
    "pages": [
-    18
+    21
    ],
    "level": "M",
-   "desc": "risk factors ICH: อายุ (ทุก 10 ปี RR 2) · ชาย 3.7 · HT 3.7 · alcohol 3.4 · smoking 1.3 · DM 1.3 = risk factor cerebro/cardiovascular",
+   "desc": "Dx Hx+PE: ตรวจขณะ relax · palpable? · uni/bilat · genitalia ปกติไหม · bilateral non-palpable หรือ ambiguous genitalia → karyotype (DSD/CAH 46,XX)",
    "asked": [
-    44,
-    45
+    43,
+    44
    ]
   },
   "P23": {
    "pages": [
-    19
+    21
    ],
    "level": "M",
-   "desc": "hypertensive hemorrhage: small penetrating arteries (lenticulostriate, thalamic perforators) ถูก HT ทำลาย = hyalinosis/lipohyalinosis · Charcot–Bouchard microaneurysm แตก",
+   "desc": "investigation: US เป็นแค่ adjunct (guideline ไม่ต้องทำ routine ก่อน refer) · MRI ไม่ทำ (ต้อง GA, yield ต่ำ)",
    "asked": [
-    46,
-    47
+    45,
+    46
    ]
   },
   "P24": {
    "pages": [
-    19,
-    39
+    21
    ],
-   "level": "m",
-   "desc": "hypertensive ICH มี hematoma enlargement และ peri-hematoma edema ต่อหลังเลือดออกครั้งแรก",
+   "level": "M",
+   "desc": "associated risks: malignancy (seminoma, 3rd–4th decade, esp. intra-abdominal) · infertility (อุณหภูมิสูงเกิน) · torsion (fixation ไม่ปกติ)",
    "asked": [
+    47,
     48
    ]
   },
   "P25": {
    "pages": [
-    20
+    22,
+    23
    ],
    "level": "M",
-   "desc": "AVM: congenital · nidus ไม่มี capillary · 4% ของ ICH · วินิจฉัยก่อนอายุ 40 (20–40) · rupture 2–4%/ปี · แตกซ้ำ 18% ในปีแรก",
+   "desc": "management: palpable → inguinal/scrotal orchidopexy · non-palpable → diagnostic laparoscopy ± lap orchidopexy (single/two-stage) หรือ orchiectomy (ฝ่อ/nubbin) · vas+vessels เข้า internal ring → explore inguinal",
    "asked": [
     49,
     50,
@@ -289,10 +290,10 @@
   },
   "P26": {
    "pages": [
-    21
+    22
    ],
    "level": "M",
-   "desc": "AVM อาการแรก: hemorrhage 65% · seizure 15–35% · headache 15% · focal deficit < 10% · asymptomatic 2–4% · MRI + angiography จำเป็นต่อการวางแผน (lobe ไหน feeder อะไร)",
+   "desc": "timing orchidopexy 6–18 เดือน · spontaneous descent ช่วงต้นของชีวิต (guideline: ส่วนใหญ่ภายใน 6 เดือน corrected age; สไลด์เขียน 3–12 mo) → ไม่ผ่าก่อน 6 เดือน",
    "asked": [
     52,
     53
@@ -300,10 +301,10 @@
   },
   "P27": {
    "pages": [
-    22
+    25
    ],
    "level": "M",
-   "desc": "เคส 15 ปี ปวดหัวไม่มี deficit lobar ICH (ก้อนกลมมีก้อนใน, subfalcine) → angiography AVM feed by ACA → รักษาได้",
+   "desc": "biliary atresia = most common cause of obstructive cholestasis in neonate · progressive inflammatory obliterative cholangiopathy · East Asia พบมากกว่า (1:5,000–9,000)",
    "asked": [
     54,
     55
@@ -311,498 +312,263 @@
   },
   "P28": {
    "pages": [
-    23
+    26
    ],
    "level": "M",
-   "desc": "AVM treatment: surgery · endovascular embolization · radiosurgery · combined (เลือกตามขนาด ตำแหน่ง deep/eloquent drainage)",
+   "desc": "🔴 Prolonged jaundice >2 wk + pale stool + dark urine (+ hepatomegaly = late) → อย่าเหมาว่า breast milk jaundice ต้องเจาะ fractionated bilirubin",
    "asked": [
     56,
-    57
+    57,
+    58
    ]
   },
   "P29": {
    "pages": [
-    24
+    26
    ],
    "level": "M",
-   "desc": "ICH ในเด็ก: AVM 44% อันดับ 1 · aneurysm 34% · moyamoya 6% → ต้อง vascular study",
+   "desc": "lab: direct bilirubin เด่น · ↑GGT/ALP/AST/ALT · PT/INR ยาว (vit K ดูดซึมไม่ได้) · albumin ต่ำเมื่อ late",
    "asked": [
-    58,
-    59
+    59,
+    60
    ]
   },
   "P30": {
    "pages": [
-    25
+    26
    ],
    "level": "M",
-   "desc": "CAA: amyloid β (congophilic) ในผนังหลอดเลือด cortical/leptomeningeal · สัมพันธ์ Alzheimer · lobar ICH หลายครั้ง/ซ้ำ ในผู้สูงอายุไม่มี HT (>70–80)",
+   "desc": "US: triangular cord sign (fibrous remnant ที่ porta hepatis) · gallbladder ghost triad (GB เล็ก ผนังไม่เรียบ) · GB ปกติ → BA ไม่น่าใช่",
    "asked": [
-    60,
-    61
+    61,
+    62
    ]
   },
   "P31": {
    "pages": [
-    25,
     26
    ],
    "level": "M",
-   "desc": "CAA วินิจฉัย definite ต้องพยาธิ แต่ส่วนใหญ่ไม่ตัดชิ้นเนื้อ → Boston 2.0 probable จาก MRI (lobar microbleeds/siderosis) · ความชุกเพิ่มตามอายุ (60s 22% → >90 60%)",
+   "desc": "DISIDA: isotope ออกลำไส้ = exclude BA (r/o ได้ แต่ Dx ไม่ได้) · flowchart: ไม่พบ triangular cord + อายุ <60 วัน → DISIDA · >60 วัน หรือ triangular cord + → IOC · liver biopsy accuracy ~90% (NA/UK; ไทยไม่ค่อยทำ)",
    "asked": [
-    62,
-    63
+    63,
+    64
    ]
   },
   "P32": {
    "pages": [
+    26,
     27
    ],
    "level": "M",
-   "desc": "cavernoma: ความผิดปกติของ small vein เลือดค่อย ๆ ซึม (ไม่ sudden) · อาการน้อยกว่าภาพ (ร่างกายปรับตัว) · tumor-like waxing–waning · 63–81% supratentorial · พยาธิ sinusoid บุ endothelium ชั้นเดียว ไม่มี elastin/กล้ามเนื้อ ไม่มีเนื้อสมองคั่น",
+   "desc": "definitive Dx (gold standard) = IOC (laparotomy/laparoscopy) · white bile ใน GB · contrast ไม่ขึ้น hepatic duct",
    "asked": [
-    64,
-    65
+    65,
+    66
    ]
   },
   "P33": {
    "pages": [
+    27,
     28
    ],
    "level": "M",
-   "desc": "cavernoma: angiography negative (occult) · MRI gradient-echo/SWI ไวที่สุด (blooming) · presentation hemorrhage/seizure/focal deficit",
+   "desc": "Kasai portoenterostomy: ตัด fibrous remnant ที่ porta hepatis + Roux-en-Y jejunal loop รับ bile (ส่ง liver biopsy ด้วย)",
    "asked": [
-    66,
     67,
     68
    ]
   },
   "P34": {
    "pages": [
+    28,
+    41
+   ],
+   "level": "M",
+   "desc": "outcome: time to KPE เร็วที่สุด <60 วัน (สำคัญสุด) · biomarker (APRi, GGT, MMP-7) · fibrosis · expertise · native liver ~50% · failed Kasai/cirrhosis → liver transplant (living donor)",
+   "asked": [
+    69,
+    70,
+    71
+   ]
+  },
+  "P36": {
+   "pages": [
     29
    ],
    "level": "M",
-   "desc": "sympathomimetic (amphetamine, PPA, pseudoephedrine) → acute hypertension + angiographic vasculitis-like (beading) → ICH คนอายุน้อย",
+   "desc": "choledochal cyst: congenital dilatation of biliary tree · Asian 1:13,000 > Western 1:100,000 · APBDU (long common channel → pancreatic reflux)",
    "asked": [
-    69,
-    70
+    72,
+    73
    ]
   },
-  "P35": {
+  "P37": {
    "pages": [
     30
    ],
    "level": "M",
-   "desc": "ยา: warfarin เสี่ยง ICH สูงกว่า aspirin · warfarin+aspirin สูงสุด 0.5–1%/ปี · aspirin 0.2–0.3%/ปี · ประชากรทั่วไป 0.15%",
+   "desc": "Todani: I extrahepatic (MC) · II diverticulum · III choledochocele · IVa intra+extra / IVb multiple extra · V Caroli (intrahepatic only)",
    "asked": [
-    71,
-    72
+    74,
+    75
    ]
   },
-  "P36": {
+  "P38": {
+   "pages": [
+    31
+   ],
+   "level": "M",
+   "desc": "clinical: classic triad jaundice + abdominal pain + RUQ mass (ส่วนใหญ่ไม่ครบ) · cholangitis, pancreatitis · prenatal Dx ได้",
+   "asked": [
+    76,
+    77
+   ]
+  },
+  "P39": {
    "pages": [
     31,
     32
    ],
    "level": "M",
-   "desc": "tumor: เลือด + ก้อนกลม → CT with contrast/MRI · ซักประวัติมะเร็ง · metastasis (melanoma, RCC, choriocarcinoma, lung) มากกว่า primary (GBM, pituitary adenoma → apoplexy)",
+   "desc": "investigation: US first (เด็ก ไม่มีรังสี) · MRCP preferred (no radiation แต่รอนาน/ต้องดมยา) · CT (รังสี) · ERCP (invasive)",
    "asked": [
-    73,
-    74,
-    75
-   ]
-  },
-  "P37": {
-   "pages": [
-    33
-   ],
-   "level": "M",
-   "desc": "dural AVF: หลอดเลือดแดงเยื่อหุ้มสมองต่อตรงเข้า vein/sinus → vein ตึง แตก → lobar hemorrhage · รอยรั่วที่ dura",
-   "asked": [
-    76
-   ]
-  },
-  "P38": {
-   "pages": [
-    35,
-    36
-   ],
-   "level": "M",
-   "desc": "hematoma growth: เกิดมากที่สุดชั่วโมงแรก (26%) ลดลงตามเวลา >6 ชม. 1.4% · ~1/4 ของผู้ป่วย · มักจบใน ~6 ชม. · หลัง 6 ชม. ไม่โตแต่บวมได้",
-   "asked": [
-    77,
     78,
     79
    ]
   },
-  "P39": {
+  "P40": {
    "pages": [
-    37
+    32,
+    33
    ],
    "level": "M",
-   "desc": "ICH volume = A×B×C/2 (A ยาวสุด · B ตั้งฉาก · C = จำนวน slice × ความหนา) มาจาก 4/3πr³",
+   "desc": "definitive Tx = cyst excision + cholecystectomy + Roux-en-Y hepaticojejunostomy (ไม่ใช่ internal drainage/cystoenterostomy · ไม่ใช่ Kasai)",
    "asked": [
     80,
     81
    ]
   },
-  "P40": {
-   "pages": [
-    37
-   ],
-   "level": "m",
-   "desc": "describe hematoma: lobe/ตำแหน่ง · structure ที่ involve · ข้าง · ขนาด · ปริมาตร",
-   "asked": [
-    82
-   ]
-  },
   "P41": {
    "pages": [
-    38
+    33
    ],
    "level": "M",
-   "desc": "angiographic yield (putamen/thalamus/posterior fossa): อายุ ≤45 ไม่มี HT 48% · >45 ไม่มี HT 7% · มี HT 0% → คนอายุน้อยไม่มี HT ต้อง angiography",
+   "desc": "malignant potential: cholangiocarcinoma, GB cancer → long-term F/U แม้ excise แล้ว (remnant)",
    "asked": [
-    83,
-    84
+    82,
+    83
    ]
   },
   "P42": {
    "pages": [
-    39
+    35
    ],
    "level": "M",
-   "desc": "secondary injury: avalanche/snowball · shift → secondary infarct/hemorrhage, herniation (uncal, subfalcine กด ACA ตรงข้าม) · hydrocephalus (กด CSF tract) · early edema peak 4–5 วัน (cytokine) · delayed edema 2–4 สัปดาห์ · แย่สุด 3–4 วันแรก → admit ทุกราย",
+   "desc": "TGDC: thyroid descend จาก foramen cecum · failure of involution · midline neck mass ขยับตามการกลืนและแลบลิ้น",
    "asked": [
-    85,
-    86,
-    87
+    84,
+    85
    ]
   },
   "P43": {
    "pages": [
-    40
+    35
    ],
-   "level": "M",
-   "desc": "รักษา: admit stroke unit/ICU · เป้าหมาย: ป้องกันตายเร็วจาก herniation · ลดพิการจากก้อน+secondary injury · ฟื้นฟูเร็ว",
+   "level": "m",
+   "desc": "DDx midline neck mass: ectopic thyroid, dermoid, lipoma, sebaceous cyst, submental LN",
    "asked": [
-    88,
-    89
+    86
    ]
   },
   "P44": {
    "pages": [
-    41
+    36
    ],
    "level": "M",
-   "desc": "fluid: NSS (isotonic) ไม่ให้น้ำตาล (ช่วงแรกน้ำตาลสูง + น้ำอิสระทำให้บวม) · glucose target 140–180 mg/dL",
+   "desc": "investigation: US = imaging of choice · thyroid scan ถ้ามี hypothyroid หรือ US ไม่เห็น thyroid ปกติ (ectopic thyroid) · TFT",
    "asked": [
-    90,
-    91
+    87,
+    88
    ]
   },
   "P45": {
    "pages": [
-    41
+    36
    ],
    "level": "M",
-   "desc": "steroid ห้าม (ไม่ลด ICP ใน ICH) · AED: สไลด์ brief prophylactic ใน lobar (esp AVM) ไม่ต้องให้ทุกราย → guideline ปัจจุบันไม่ให้ prophylaxis",
+   "desc": "Sistrunk: excise cyst + central hyoid + tract ถึง foramen cecum · ไม่ตัด hyoid → recurrence",
    "asked": [
-    92,
-    93,
-    94
+    89,
+    90
    ]
   },
   "P46": {
    "pages": [
-    42
+    37
    ],
    "level": "M",
-   "desc": "temperature management: มีไข้ให้ลดไข้ (ไข้เพิ่ม metabolism/สมองบาดเจ็บ) · ไม่ทำ cooling ป้องกัน",
+   "desc": "cystic hygroma = MC subtype lymphangioma (lymphatic malformation) · venolymphatic communication ล้มเหลว · posterior triangle neck/clavicle/axilla · large diffuse painless · compressive (stridor)",
    "asked": [
-    95
+    91,
+    92
    ]
   },
   "P47": {
    "pages": [
-    42
+    38
    ],
    "level": "M",
-   "desc": "reversal: warfarin → vitamin K IV + FFP (สไลด์) / 4F-PCC (ปัจจุบัน) · heparin → protamine · antiplatelet → platelet transfusion questionable (ปัจจุบันอันตรายถ้าไม่ผ่าตัด) · DDAVP · thrombolytic → cryoprecipitate",
+   "desc": "types micro/macro (>1 cm)/combined · Tx observation, surgery, sclerotherapy (bleomycin, doxycycline, OK-432) esp. macrocystic",
    "asked": [
-    96,
-    97,
-    98
+    93,
+    94
    ]
   },
   "P48": {
    "pages": [
-    43
+    39,
+    40
    ],
    "level": "M",
-   "desc": "DVT prevention: mobilize เมื่อก้อน stable · IPC (สไลด์ compression stockings) · LMWH/heparin หลังก้อนคงที่ 24–48 ชม. · nutrition ใน subacute phase 1–2 วัน",
+   "desc": "tongue tie: short/thick lingual frenulum · infant poor latch, BF difficulty, poor weight gain · older articulation (ร/ล) · heart-shaped tongue tip",
+   "asked": [
+    95,
+    96
+   ]
+  },
+  "P49": {
+   "pages": [
+    40
+   ],
+   "level": "M",
+   "desc": "Tx: symptomatic → lingual frenotomy (newborn: clamp + Metzenbaum) · asymptomatic ไม่ต้องทำ",
+   "asked": [
+    97,
+    98
+   ]
+  },
+  "P50": {
+   "pages": [
+    41
+   ],
+   "level": "M",
+   "desc": "take-home: urgent (incarcerated hernia, BA) vs expectant (hydrocele, umbilical hernia) · natural history + timing of referral",
    "asked": [
     99,
     100
    ]
   },
-  "P49": {
-   "pages": [
-    43
-   ],
-   "level": "m",
-   "desc": "rehabilitation + psychosocial support เป็นส่วนหนึ่งของการรักษา · ให้อาหารเมื่อ stable (หลัง swallow screen)",
-   "asked": [
-    101
-   ]
-  },
-  "P50": {
-   "pages": [
-    44
-   ],
-   "level": "M",
-   "desc": "ICP: head up 30° · CSF drainage (EVD โดย NeuroSx ห้าม GP LP) · analgesia/sedation · 20% mannitol 0.5–1 g/kg (ซื้อเวลา) · hyperventilation PaCO₂ 30–35 ชั่วคราว · barbiturate coma",
-   "asked": [
-    102,
-    103,
-    104
-   ]
-  },
   "P51": {
    "pages": [
-    45
+    9,
+    41
    ],
    "level": "M",
-   "desc": "BP: สูง → ก้อนโต · ต่ำ → CPP ลด · CPP = MAP − ICP (≥ 60–70) · AHA 2007: SBP > 200/MAP > 150 aggressive · > 180 + ICP สูง → CPP 60–80 · ไม่มี ICP → 160/90",
+   "desc": "incarcerated hernia initial mgmt: ไม่มี sign strangulation → analgesia/sedation + manual reduction (taxis) แล้ว herniotomy ใน 24–48 ชม. · strangulated/reduce ไม่ได้ → emergency surgery",
    "asked": [
-    105,
-    106
-   ]
-  },
-  "P52": {
-   "pages": [
-    45,
-    47
-   ],
-   "level": "M",
-   "desc": "INTERACT: target 140 ลดก้อนโต (36% vs 14%) · AHA 2022: SBP 150–220 → 140 (คง 130–150) เริ่มใน 2 ชม. ห้าม < 130 · ลายมือ 160–180 เก่า",
-   "asked": [
-    107,
-    108,
-    109
-   ]
-  },
-  "P53": {
-   "pages": [
-    46
-   ],
-   "level": "M",
-   "desc": "ยาลด BP IV: nicardipine (CCB) · labetalol (β-blocker) เป็นหลัก · esmolol, enalapril, hydralazine, nitroprusside, NTG",
-   "asked": [
-    110,
-    111
-   ]
-  },
-  "P54": {
-   "pages": [
-    48,
-    49
-   ],
-   "level": "M",
-   "desc": "STICH: early surgery ใน supratentorial ICH ไม่ดีกว่า initial conservative (favourable 26 vs 24%) · craniotomy ไม่ใช่ทุกราย",
-   "asked": [
-    112,
-    113
-   ]
-  },
-  "P55": {
-   "pages": [
-    50
-   ],
-   "level": "M",
-   "desc": "craniotomy: cerebellar hemorrhage > 3 cm ที่ neuro แย่ลง/กดก้านสมอง/hydrocephalus → รีบผ่า · lobar clot ภายใน 1 cm จากผิว",
-   "asked": [
-    114,
-    115,
-    116
-   ]
-  },
-  "P56": {
-   "pages": [
-    51
-   ],
-   "level": "M",
-   "desc": "MIS: endoscopic aspiration (scope ดูด clot) · stereotactic + thrombolysis · ทางเลือกลดการทำลายสมอง (ENRICH lobar)",
-   "asked": [
-    117,
-    118
-   ]
-  },
-  "P57": {
-   "pages": [
-    52
-   ],
-   "level": "M",
-   "desc": "decompressive craniectomy: ก้อนใหญ่มาก/ICP ดื้อยา → life-saving ลด ICP protect สมองที่เหลือ",
-   "asked": [
-    119,
-    120
-   ]
-  },
-  "P58": {
-   "pages": [
-    53
-   ],
-   "level": "M",
-   "desc": "recurrent ICH risk: อายุ > 65 · HT · smoking · heavy alcohol · ลด SBP 10 mmHg → stroke ลด ~30%",
-   "asked": [
-    121,
-    122
-   ]
-  },
-  "P59": {
-   "pages": [
-    54
-   ],
-   "level": "M",
-   "desc": "annual recurrent hemorrhage: aneurysm 50% ใน 6 เดือน (สูงสุด) · AVM 18% · CAA 10.5% · cavernoma 4.5% · HT 2% · venous angioma 0.15%",
-   "asked": [
-    123,
-    124
-   ]
-  },
-  "P60": {
-   "pages": [
-    56
-   ],
-   "level": "M",
-   "desc": "SAH: ตายก่อนถึง รพ. 20% · mortality 32–67% · กลับไปทำงาน/ใช้ชีวิตเดิม < 1/3 · NeuroSx มีบทบาทมากกว่า ICH",
-   "asked": [
-    125,
-    126
-   ]
-  },
-  "P61": {
-   "pages": [
-    57
-   ],
-   "level": "M",
-   "desc": "SAH สาเหตุอันดับ 1 = ruptured aneurysm (saccular) → ต้อง vascular study · พบหลายลูก 25%",
-   "asked": [
-    127,
-    128
-   ]
-  },
-  "P62": {
-   "pages": [
-    58
-   ],
-   "level": "m",
-   "desc": "risk factors SAH: smoking · HT · excessive alcohol · nonwhite (คล้าย ICH)",
-   "asked": [
-    129
-   ]
-  },
-  "P63": {
-   "pages": [
-    59
-   ],
-   "level": "M",
-   "desc": "SAH อาการ: sudden severe headache · ↓consciousness · neck stiffness (meningeal irritation) · subhyaloid/vitreous hemorrhage 25% · focal deficit · CN III palsy",
-   "asked": [
-    130,
-    131,
-    132
-   ]
-  },
-  "P64": {
-   "pages": [
-    60
-   ],
-   "level": "M",
-   "desc": "CT: sensitivity 93–100% ขึ้นกับเวลา (เร็วไวกว่า) · aneurysm แตกเป็น ICH/IVH ได้ (mimic ICH/lobar) — MCA bifurcation → temporal + Sylvian · ACoA → frontal + IVH",
-   "asked": [
-    133,
-    134,
-    135
-   ]
-  },
-  "P65": {
-   "pages": [
-    61
-   ],
-   "level": "M",
-   "desc": "CT ลบแต่สงสัย → LP · xanthochromia (bilirubin) เกิด 2–12 ชม. หายใน 2 สัปดาห์",
-   "asked": [
-    136,
-    137
-   ]
-  },
-  "P66": {
-   "pages": [
-    62
-   ],
-   "level": "M",
-   "desc": "traumatic tap vs true SAH: opening pressure ปกติ vs สูง · xanthochromia ไม่มี vs มี · 3-tube RBC ลดลง vs คงที่ · clot เกิดได้ vs ไม่มี · crenated RBC/erythrophage ไม่มี vs มี",
-   "asked": [
-    138,
-    139,
-    140
-   ]
-  },
-  "P67": {
-   "pages": [
-    63
-   ],
-   "level": "M",
-   "desc": "flowchart: suspected SAH → CT (+) → angiography · CT (−) → LP (+) → angiography · (−) → no SAH · aneurysm → clipping/coiling + medical · ไม่พบ + perimesencephalic → medical · ไม่ใช่ → angiography ซ้ำ",
-   "asked": [
-    141,
-    142
-   ]
-  },
-  "P68": {
-   "pages": [
-    64
-   ],
-   "level": "M",
-   "desc": "รักษา aSAH: clipping (ผ่าไปหนีบ) · trapping ± bypass · coiling (สายสวนใส่ขดลวด) · medical: กันแตกซ้ำ, คุม BP, vasospasm (nimodipine)",
-   "asked": [
-    143,
-    144
-   ]
-  },
-  "P69": {
-   "pages": [
-    65
-   ],
-   "level": "M",
-   "desc": "เลือก coiling vs clipping: elder/poor grade → coil · wide-neck → clip · posterior circulation → coil · มีก้อนเลือด mass lesion → clip · contrast adverse effect → coil มีความเสี่ยง",
-   "asked": [
-    145,
-    146
-   ]
-  },
-  "P70": {
-   "pages": [
-    67
-   ],
-   "level": "M",
-   "desc": "IVH: primary (เลือดใน ventricle อย่างเดียว พบน้อย) → vascular imaging หา AVM/aneurysm/moyamoya/tumor · secondary = 40% ของ ICH ใกล้ ventricle มักเป็น hypertensive ไม่ต้อง work up ต่อ",
-   "asked": [
-    147,
-    148
-   ]
-  },
-  "P71": {
-   "pages": [
-    68
-   ],
-   "level": "M",
-   "desc": "รักษา IVH: EVD (เจาะระบาย) · ใส่ fibrinolytic (urokinase/tPA) ผ่าน EVD · CSF shunt ระยะยาวสำหรับ hydrocephalus",
-   "asked": [
-    149,
-    150
+    16,
+    21
    ]
   }
  },
@@ -812,980 +578,1024 @@
     "P1"
    ],
    "pages": [
-    2,
-    3
+    5
    ],
-   "angle": "ผู้ป่วยปวดหัวเฉียบพลัน CT เลือดอยู่ใน basal cistern/ร่อง sulci ไม่มีก้อนในเนื้อสมอง → จัดเป็น hemorrhagic stroke ชนิดใด (SAH = นอกเนื้อสมอง)",
-   "tags": [
-    "Neuro"
-   ],
+   "ans": "B",
    "trick": false,
-   "short": false,
-   "ans": "C"
+   "short": true,
+   "angle": "เด็กชาย 2 ปี ก้อนขาหนีบ — ชนิด hernia ที่พบบ่อยที่สุดในเด็ก",
+   "tags": [
+    "Pediatric surgery",
+    "Uro"
+   ]
   },
   "2": {
    "pt": [
     "P1"
    ],
    "pages": [
-    2,
-    3
+    5,
+    7
    ],
-   "angle": "ชายสูงอายุล้มหัวฟาดพื้นพบเลือดรูปเลนส์/จันทร์เสี้ยว → ไม่จัดเป็น spontaneous hemorrhagic stroke (trauma: EDH/SDH/contusion) เทียบกับ ICH ที่ไม่ใช่อุบัติเหตุ",
-   "tags": [
-    "Neuro"
-   ],
-   "trick": true,
+   "ans": "C",
+   "trick": false,
    "short": false,
-   "ans": "E"
+   "angle": "ทารกหญิงคลอดก่อนกำหนดมีก้อนขาหนีบ (คลำได้ ovary ในถุง) — ยังเป็น indirect ผ่าน deep ring lateral ต่อ IEV",
+   "tags": [
+    "Pediatric surgery",
+    "Uro"
+   ]
   },
   "3": {
    "pt": [
     "P2"
    ],
    "pages": [
-    4
+    5
    ],
-   "angle": "ผู้ป่วย stroke ใหม่ 100 ราย → คาดว่าเป็น ICH ประมาณกี่ราย (10–15)",
+   "ans": "C",
+   "trick": false,
+   "short": true,
+   "angle": "แม่ถามความเสี่ยง — ตัวเลข epidemiology: M:F 5–10:1 / lifetime ~5% ในชาย",
    "tags": [
-    "Neuro"
-   ],
-   "trick": true,
-   "short": false,
-   "ans": "B"
+    "Pediatric surgery",
+    "Uro"
+   ]
   },
   "4": {
    "pt": [
-    "P2"
+    "P3"
    ],
    "pages": [
-    4
+    5,
+    6
    ],
-   "angle": "ภาวะใดพบน้อยที่สุดในบรรดา stroke (primary IVH < 1%)",
-   "tags": [
-    "Neuro"
-   ],
+   "ans": "D",
    "trick": false,
    "short": false,
-   "ans": "C"
+   "angle": "ทารกชายมีก้อนขาหนีบ — กลไกพื้นฐานของโรคคือ PPV (ช้อยล่อ weak transversalis fascia)",
+   "tags": [
+    "Pediatric surgery",
+    "Uro"
+   ]
   },
   "5": {
    "pt": [
-    "P3"
+    "P4"
    ],
    "pages": [
-    5
+    6
    ],
-   "angle": "เทียบ 3 ชนิด stroke → ชนิดใดตายใน 30 วันสูงที่สุด (primary ICH ~50%)",
-   "tags": [
-    "Neuro"
-   ],
+   "ans": "C",
    "trick": false,
-   "short": false,
-   "ans": "D"
+   "short": true,
+   "angle": "โครงสร้าง embryology ที่ดึง testis ลงถุงอัณฑะ = gubernaculum",
+   "tags": [
+    "Pediatric surgery",
+    "Uro"
+   ]
   },
   "6": {
    "pt": [
-    "P3"
+    "P4"
    ],
    "pages": [
-    5
+    6,
+    19
    ],
-   "angle": "ญาติถามพยากรณ์ ICH vs infarct ขนาดใกล้กัน → เหตุผลที่ ICH ตายมากกว่า (ICP สูง/mass effect + inflammation)",
-   "tags": [
-    "Neuro"
-   ],
+   "ans": "C",
    "trick": false,
    "short": false,
-   "ans": "E"
+   "angle": "ในคนปกติ processus vaginalis ส่วนที่เหลือหลังคลอดกลายเป็นอะไร (tunica vaginalis) + testis ลงถุงช่วงเดือนที่ 7",
+   "tags": [
+    "Pediatric surgery",
+    "Uro"
+   ]
   },
   "7": {
    "pt": [
-    "P4"
+    "P5"
    ],
    "pages": [
-    6
+    7
    ],
-   "angle": "ชาย 62 ปี HT คุมไม่ดี ICH ที่ putamen → สาเหตุที่พบบ่อยที่สุด",
-   "tags": [
-    "Neuro"
-   ],
+   "ans": "A",
    "trick": false,
-   "short": false,
-   "ans": "C"
+   "short": true,
+   "angle": "ผ่าตัดเด็กพบถุง hernia โผล่ผ่าน deep ring — ตำแหน่งสัมพันธ์ inferior epigastric vessels (lateral)",
+   "tags": [
+    "Pediatric surgery",
+    "Uro"
+   ]
   },
   "8": {
    "pt": [
-    "P4"
+    "P5"
    ],
    "pages": [
-    6
+    7
    ],
-   "angle": "ผู้ป่วย ICH deep อายุ 68 มี LVH/hypertensive retinopathy → กลไกหลักของโรค (degeneration ของ small penetrating arteries จาก HT)",
-   "tags": [
-    "Neuro"
-   ],
-   "trick": false,
+   "ans": "D",
+   "trick": true,
    "short": false,
-   "ans": "C"
+   "angle": "ข้อใดไม่ใช่ลักษณะของ direct inguinal hernia (EXCEPT: ลงถุงอัณฑะได้)",
+   "tags": [
+    "Pediatric surgery",
+    "Uro"
+   ]
   },
   "9": {
    "pt": [
-    "P4"
+    "P6"
    ],
    "pages": [
-    6
+    8,
+    9
    ],
-   "angle": "นิสิตถามสาเหตุ spontaneous ICH ที่ป้องกันได้มากที่สุดในประชากร → HT",
-   "tags": [
-    "Neuro"
-   ],
+   "ans": "E",
    "trick": false,
-   "short": true,
-   "ans": "E"
+   "short": false,
+   "angle": "รูปถ่ายทารก bulge ขาหนีบลงถุงอัณฑะ เป็น ๆ หาย ๆ ชัดตอนร้อง — วินิจฉัย",
+   "tags": [
+    "Pediatric surgery",
+    "Uro"
+   ]
   },
   "10": {
    "pt": [
-    "P5"
+    "P6"
    ],
    "pages": [
-    6,
-    34
+    9
    ],
-   "angle": "ผู้ป่วย ischemic stroke ได้ IV thrombolysis/thrombectomy แล้วซึมลง CT พบเลือดในบริเวณ infarct → กลไก (BBB เสีย + reperfusion)",
-   "tags": [
-    "Neuro"
-   ],
+   "ans": "A",
    "trick": false,
    "short": false,
-   "ans": "D"
+   "angle": "พ่อแม่เอารูปก้อนจากมือถือมา ตรวจวันนี้ไม่เจอก้อน — next step: Dx จาก Hx+PE นัดผ่าตัด ไม่ต้อง US",
+   "tags": [
+    "Pediatric surgery",
+    "Uro"
+   ]
   },
   "11": {
    "pt": [
-    "P5"
+    "P7"
    ],
    "pages": [
-    6,
-    34
+    9
    ],
-   "angle": "ผู้ป่วย AF ได้ anticoagulant หลัง large MCA infarct แล้วอาการแย่ลง CT พื้นดำทั้ง territory + เส้นขาวตาม gyrus → dx hemorrhagic transformation",
-   "tags": [
-    "Neuro"
-   ],
+   "ans": "B",
    "trick": false,
-   "short": false,
-   "ans": "B"
+   "short": true,
+   "angle": "silk glove sign หมายถึงอะไร",
+   "tags": [
+    "Pediatric surgery",
+    "Uro"
+   ]
   },
   "12": {
    "pt": [
-    "P6"
+    "P7"
    ],
    "pages": [
-    7
+    9
    ],
-   "angle": "ผู้ป่วยอ่อนแรงครึ่งซีกเฉียบพลัน + ปวดหัว อาเจียน ซึม → กลุ่มอาการ headache/N/V/ซึมอธิบายด้วยอะไร (ICP สูง)",
-   "tags": [
-    "Neuro"
-   ],
+   "ans": "B",
    "trick": false,
-   "short": true,
-   "ans": "A"
+   "short": false,
+   "angle": "PE ไม่เห็นก้อน คลำ cord บนหัวหน่าวรู้สึกเนื้อไหมถูกัน — แปลผลว่า PPV",
+   "tags": [
+    "Pediatric surgery",
+    "Uro"
+   ]
   },
   "13": {
    "pt": [
-    "P6"
+    "P9"
    ],
    "pages": [
-    7
+    9,
+    16
    ],
-   "angle": "หญิง 24 ปี ชักเกร็งกระตุกครั้งแรก CT มีเลือด lobar ติด cortex → สาเหตุที่ต้องนึกถึงมากที่สุด (AVM) และทำไมชัก (lesion involve cortex)",
-   "tags": [
-    "Neuro"
-   ],
+   "ans": "C",
    "trick": false,
    "short": false,
-   "ans": "A"
+   "angle": "ก้อนขาหนีบ–ถุงอัณฑะ get above mass ไม่ได้ — แยก hernia จาก hydrocele",
+   "tags": [
+    "Pediatric surgery",
+    "Uro"
+   ]
   },
   "14": {
    "pt": [
-    "P7"
+    "P8"
    ],
    "pages": [
-    8
+    9
    ],
-   "angle": "ชายขวาถนัด ICH ที่ left putamen → อาการที่เข้ากันได้ (right hemiparesis + aphasia + ตาเบนไปซ้าย)",
-   "tags": [
-    "Neuro"
-   ],
+   "ans": "E",
    "trick": false,
-   "short": true,
-   "ans": "A"
+   "short": false,
+   "angle": "reducible inguinal hernia ในทารก — timing ผ่าตัด (elective เร็ว ~2–4 wk ไม่ใช่รอโต)",
+   "tags": [
+    "Pediatric surgery",
+    "Uro"
+   ]
   },
   "15": {
    "pt": [
-    "P7"
+    "P8"
    ],
    "pages": [
-    8
+    9
    ],
-   "angle": "ผู้ป่วย ICH มีตาทั้งสองเบนไปทางซ้ายร่วมอ่อนแรงซีกขวา → ตำแหน่งรอยโรค (left basal ganglia)",
-   "tags": [
-    "Neuro"
-   ],
-   "trick": false,
+   "ans": "C",
+   "trick": true,
    "short": false,
-   "ans": "B"
+   "angle": "แม่ขอรอให้หายเองเหมือนสะดือจุ่น — ข้อมูลล่อ: hernia ขาหนีบไม่หายเอง เสี่ยง incarceration สูงสุดขวบปีแรก",
+   "tags": [
+    "Pediatric surgery",
+    "Uro"
+   ]
   },
   "16": {
    "pt": [
-    "P8"
+    "P51"
    ],
    "pages": [
-    8,
-    17
+    9,
+    41
    ],
-   "angle": "ชาย 65 ปี HT ปวดท้ายทอย อาเจียน เวียนหัว เดินเซ ไม่อ่อนแรงแขนขา → ตำแหน่ง ICH ที่ต้องนึกถึง (cerebellum)",
-   "tags": [
-    "Neuro"
-   ],
+   "ans": "B",
    "trick": false,
    "short": false,
-   "ans": "B"
+   "angle": "ทารก incarcerated hernia 4 ชม. ไม่มี sign strangulation — sedation + manual reduction แล้วผ่าใน 24–48 ชม.",
+   "tags": [
+    "Pediatric surgery",
+    "Uro"
+   ]
   },
   "17": {
-   "pt": [
-    "P8"
-   ],
-   "pages": [
-    8,
-    17
-   ],
-   "angle": "ผู้ป่วย cerebellar ICH ระหว่างสังเกตอาการค่อย ๆ ซึมลง → กลไกที่ต้องระวัง (hydrocephalus/กดก้านสมอง)",
-   "tags": [
-    "Neuro"
-   ],
-   "trick": true,
-   "short": false,
-   "ans": "D"
-  },
-  "18": {
-   "pt": [
-    "P9"
-   ],
-   "pages": [
-    8,
-    17
-   ],
-   "angle": "ผู้ป่วย coma ทันที รูม่านตาเล็กเท่าเข็มหมุดสองข้าง หายใจผิดปกติ ไม่ได้ใช้ opioid → ตำแหน่ง ICH (pons)",
-   "tags": [
-    "Neuro"
-   ],
-   "trick": false,
-   "short": false,
-   "ans": "B"
-  },
-  "19": {
-   "pt": [
-    "P9"
-   ],
-   "pages": [
-    8,
-    17
-   ],
-   "angle": "ญาติถามพยากรณ์ pontine hemorrhage เทียบ cerebellar → brainstem แย่สุดและผ่าตัดยาก",
-   "tags": [
-    "Neuro"
-   ],
-   "trick": false,
-   "short": true,
-   "ans": "A"
-  },
-  "20": {
    "pt": [
     "P10"
    ],
    "pages": [
-    8
+    9
    ],
-   "angle": "ผู้ป่วย ICH มีชาครึ่งซีกเด่น + อ่อนแรงครึ่งซีก ตามองลงล่าง → ตำแหน่ง (thalamus)",
+   "ans": "E",
+   "trick": true,
+   "short": false,
+   "angle": "open repair ในเด็ก — ล่อด้วย Lichtenstein mesh/posterior wall repair · คำตอบ herniotomy",
    "tags": [
-    "Neuro"
+    "Pediatric surgery",
+    "Uro"
+   ]
+  },
+  "18": {
+   "pt": [
+    "P10"
    ],
+   "pages": [
+    9,
+    10
+   ],
+   "ans": "E",
+   "trick": false,
+   "short": true,
+   "angle": "ขั้นตอนหลักของ herniotomy = high ligation ถุง PV ที่ระดับ deep ring",
+   "tags": [
+    "Pediatric surgery",
+    "Uro"
+   ]
+  },
+  "19": {
+   "pt": [
+    "P11"
+   ],
+   "pages": [
+    9,
+    10
+   ],
+   "ans": "D",
    "trick": false,
    "short": false,
-   "ans": "E"
+   "angle": "ภาพ lap (LPEC/extracorporeal) — ข้อดีของ laparoscopic repair: เห็น contralateral PPV",
+   "tags": [
+    "Pediatric surgery",
+    "Uro"
+   ]
+  },
+  "20": {
+   "pt": [
+    "P11"
+   ],
+   "pages": [
+    11
+   ],
+   "ans": "A",
+   "trick": false,
+   "short": false,
+   "angle": "ภาพ lap เห็นไหมรัดรอบ deep ring จากด้านใน — ชื่อเทคนิค intracorporeal purse-string",
+   "tags": [
+    "Pediatric surgery",
+    "Uro"
+   ]
   },
   "21": {
    "pt": [
-    "P11"
+    "P51"
    ],
    "pages": [
-    9
+    9,
+    41
    ],
-   "angle": "ผู้ป่วยซึมพบนอนในห้องน้ำมีแผลศีรษะ CT ก้อนเลือดใน putamen → ประวัติจากพยานที่สำคัญที่สุดเพื่อแยกว่าล้มเพราะวูบ (spontaneous ICH) หรือ trauma",
-   "tags": [
-    "Neuro"
-   ],
+   "ans": "E",
    "trick": false,
-   "short": true,
-   "ans": "E"
+   "short": false,
+   "angle": "incarcerated hernia ผิวแดงคล้ำ ไข้ อาเจียนเขียว — emergency surgery ห้าม taxis",
+   "tags": [
+    "Pediatric surgery",
+    "Uro"
+   ]
   },
   "22": {
    "pt": [
-    "P11"
+    "P12"
    ],
    "pages": [
-    9
+    12
    ],
-   "angle": "ผู้ป่วย ICH ที่ซึม สื่อสารไม่ได้ → ข้อมูลยาที่ต้องรีบถามญาติก่อน (warfarin/antithrombotic) เพราะเปลี่ยนการรักษาทันที",
-   "tags": [
-    "Neuro"
-   ],
+   "ans": "B",
    "trick": false,
-   "short": false,
-   "ans": "C"
+   "short": true,
+   "angle": "hydrocele นิยามคือ fluid ในชั้นไหน (tunica vaginalis)",
+   "tags": [
+    "Pediatric surgery",
+    "Uro"
+   ]
   },
   "23": {
    "pt": [
     "P12"
    ],
    "pages": [
-    10
+    12
    ],
-   "angle": "ผู้ป่วย ICH ซึมมากเกินขนาดก้อน → lab ที่ช่วยหาเหตุซึมอื่นที่แก้ได้ (glucose/Na/BUN-Cr)",
-   "tags": [
-    "Neuro"
-   ],
+   "ans": "A",
    "trick": false,
    "short": false,
-   "ans": "A"
+   "angle": "ก้อน cystic แยกจาก testis อยู่บน cord — hydrocele of spermatic cord (PV ส่วนกลางค้าง)",
+   "tags": [
+    "Pediatric surgery",
+    "Uro"
+   ]
   },
   "24": {
-   "pt": [
-    "P12"
-   ],
-   "pages": [
-    10
-   ],
-   "angle": "ก่อนผ่าตัดเอาก้อนเลือดออก EKG พบ ST elevation → ความหมายของ EKG ในชุด lab ICH (MI ทำให้ผ่าตัดไม่ได้/เลื่อน)",
-   "tags": [
-    "Neuro"
-   ],
-   "trick": false,
-   "short": false,
-   "ans": "E"
-  },
-  "25": {
    "pt": [
     "P13"
    ],
    "pages": [
-    11
+    12,
+    13
    ],
-   "angle": "ผู้ป่วยอ่อนแรงเฉียบพลัน 1 ชม. ใน stroke fast track → imaging แรก (CT ไม่ฉีดสี)",
-   "tags": [
-    "Neuro"
-   ],
+   "ans": "C",
    "trick": false,
    "short": false,
-   "ans": "A"
+   "angle": "ถุงน้ำเล็กตอนเช้าใหญ่ตอนเย็น — communicating hydrocele (ทางเชื่อมเล็ก ไส้ผ่านไม่ได้)",
+   "tags": [
+    "Pediatric surgery",
+    "Uro"
+   ]
+  },
+  "25": {
+   "pt": [
+    "P3"
+   ],
+   "pages": [
+    13
+   ],
+   "ans": "D",
+   "trick": false,
+   "short": false,
+   "angle": "ทำไม communicating hydrocele กับ inguinal hernia จัดเป็น spectrum เดียวกัน (PPV ต่างกันที่ขนาดรู)",
+   "tags": [
+    "Pediatric surgery",
+    "Uro"
+   ]
   },
   "26": {
    "pt": [
     "P13"
    ],
    "pages": [
-    11
+    13
    ],
-   "angle": "CT ไม่ฉีดสีพบรอยโรคสีขาวใน thalamus → แปลว่าอะไร (เลือดใหม่ hyperdense) เทียบ infarct ที่ hypodense",
-   "tags": [
-    "Neuro"
-   ],
+   "ans": "D",
    "trick": false,
-   "short": true,
-   "ans": "C"
+   "short": false,
+   "angle": "ถุงน้ำขนาดคงที่ บีบไม่ยุบ — non-communicating (PV ส่วนบน obliterate) และผลต่อ management",
+   "tags": [
+    "Pediatric surgery",
+    "Uro"
+   ]
   },
   "27": {
    "pt": [
-    "P13"
+    "P14"
    ],
    "pages": [
-    11
+    14
    ],
-   "angle": "รพ.ชุมชนมี CT และ MRI → ผู้ป่วยสงสัย stroke 40 นาที ควรเลือก CT เพราะ time is brain (MRI นาน)",
-   "tags": [
-    "Neuro"
-   ],
+   "ans": "B",
    "trick": false,
    "short": false,
-   "ans": "C"
+   "angle": "แผนภาพ classification (Type 0–7) — ภาพถุงน้ำแยกกลาง cord ปลายบนและล่างปิด = ชนิดใด",
+   "tags": [
+    "Pediatric surgery",
+    "Uro"
+   ]
   },
   "28": {
    "pt": [
-    "P14"
+    "P15"
    ],
    "pages": [
-    11
+    15,
+    16
    ],
-   "angle": "ผู้ป่วยมา 3 สัปดาห์หลังเริ่มอาการ CT พบรอยโรค isodense มีวงขอบ → อธิบายภาพ (เลือดเริ่มถูกกิน/ดูดซึม)",
-   "tags": [
-    "Neuro"
-   ],
+   "ans": "E",
    "trick": false,
-   "short": false,
-   "ans": "E"
+   "short": true,
+   "angle": "ถุงอัณฑะบวมไม่เจ็บ ส่องไฟผ่านแดงทั้งถุง — Dx",
+   "tags": [
+    "Pediatric surgery",
+    "Uro"
+   ]
   },
   "29": {
    "pt": [
-    "P14"
+    "P9"
    ],
    "pages": [
-    11
+    16
    ],
-   "angle": "CT ผู้ป่วยสูงอายุมี hypodense หลายจุด + อาการใหม่ซีกขวา → หลักการอ่าน (localize จากอาการก่อน แยกรอยเก่าจากใหม่)",
-   "tags": [
-    "Neuro"
-   ],
+   "ans": "D",
    "trick": false,
-   "short": true,
-   "ans": "E"
+   "short": false,
+   "angle": "PE ชุด hydrocele: get above ได้ + cystic + transillum + — เลือกชุดที่เข้ากับ hydrocele",
+   "tags": [
+    "Pediatric surgery",
+    "Uro"
+   ]
   },
   "30": {
    "pt": [
     "P15"
    ],
    "pages": [
-    11,
-    13
+    15,
+    16
    ],
-   "angle": "ชาย 19 ปี ไม่มี HT ICH lobar → investigation ถัดไป (CTA)",
-   "tags": [
-    "Neuro"
-   ],
-   "trick": false,
+   "ans": "D",
+   "trick": true,
    "short": false,
-   "ans": "C"
+   "angle": "ทารก 1 เดือน ก้อนส่องไฟผ่าน — ล่อว่าตัด hernia ได้ · ลำไส้ทารกที่มีลมก็ transilluminate ได้",
+   "tags": [
+    "Pediatric surgery",
+    "Uro"
+   ]
   },
   "31": {
    "pt": [
-    "P15"
+    "P16"
    ],
    "pages": [
-    11,
-    13
+    15
    ],
-   "angle": "CT ไม่ฉีดสีพบ calcification รูปลิ่มติด cortex ร่วมเลือดออก → ส่งอะไรต่อ (vascular study) และตำแหน่ง calcification ที่ปกติ",
-   "tags": [
-    "Neuro"
-   ],
+   "ans": "E",
    "trick": false,
-   "short": false,
-   "ans": "C"
+   "short": true,
+   "angle": "ทารก 3 เดือน hydrocele ไม่มีอาการ — observe F/U q3–6 mo",
+   "tags": [
+    "Pediatric surgery",
+    "Uro"
+   ]
   },
   "32": {
    "pt": [
     "P16"
    ],
    "pages": [
-    11
+    15
    ],
-   "angle": "ผู้ป่วยมีปวดหัวและอ่อนแรงค่อยเป็นค่อยไป 3 สัปดาห์ แล้วแย่ลงเฉียบพลัน CT ก้อนเลือดรูปร่างไม่เรียบ → investigation ถัดไป (CT/MRI with contrast หา tumor)",
-   "tags": [
-    "Neuro"
-   ],
+   "ans": "C",
    "trick": false,
    "short": false,
-   "ans": "D"
+   "angle": "เด็ก 2½ ปี hydrocele ยังอยู่ — ผ่าตัด (persist >1–2 ปี)",
+   "tags": [
+    "Pediatric surgery",
+    "Uro"
+   ]
   },
   "33": {
    "pt": [
     "P17"
    ],
    "pages": [
-    11
+    15
    ],
-   "angle": "ICH lobar ในผู้ป่วยอายุน้อย CTA ปกติ แต่ยังสงสัยรอยโรคแฝง (cavernoma, tumor) → imaging ถัดไป (MRI)",
-   "tags": [
-    "Neuro"
-   ],
+   "ans": "C",
    "trick": false,
    "short": false,
-   "ans": "E"
+   "angle": "hydrocele ทารก 8 เดือน ใหญ่ขึ้นเรื่อย ๆ ตึง — urgent evaluation/ผ่าเร็ว",
+   "tags": [
+    "Pediatric surgery",
+    "Uro"
+   ]
   },
   "34": {
    "pt": [
     "P17"
    ],
    "pages": [
-    11
+    15
    ],
-   "angle": "ข้อใดถูกเกี่ยวกับ cerebral angiography (DSA): gold standard ของ vascular study แต่ invasive/ไม่มีทุกที่",
-   "tags": [
-    "Neuro"
-   ],
+   "ans": "A",
    "trick": false,
    "short": false,
-   "ans": "A"
+   "angle": "communicating hydrocele น้ำเข้าออกปริมาณมาก/แยก hernia ไม่ได้ อายุ <2 ปี — ผ่าเร็วเพราะ potential hernia",
+   "tags": [
+    "Pediatric surgery",
+    "Uro"
+   ]
   },
   "35": {
    "pt": [
     "P18"
    ],
    "pages": [
-    13
+    17
    ],
-   "angle": "ผู้ป่วยมีเลือดออกเฉพาะใน lateral ventricle ไม่มีก้อนในเนื้อสมอง → ควรส่งตรวจอะไร (angiography หา source)",
-   "tags": [
-    "Neuro"
-   ],
+   "ans": "E",
    "trick": false,
-   "short": false,
-   "ans": "C"
+   "short": true,
+   "angle": "สะดือจุ่นในทารก — pathophysiology umbilical ring ไม่ปิด",
+   "tags": [
+    "Pediatric surgery"
+   ]
   },
   "36": {
    "pt": [
     "P18"
    ],
    "pages": [
-    13
+    17
    ],
-   "angle": "ข้อใดไม่ใช่ข้อบ่งชี้ของ cerebral angiography (ICH putamen ในผู้สูงอายุ HT)",
+   "ans": "D",
+   "trick": true,
+   "short": false,
+   "angle": "ทารก 6 เดือน สะดือจุ่นนูนตอนร้อง — ล่อ coin strapping/ผ่าทันที · คำตอบ reassure ส่วนใหญ่หายใน 3–5 ปี",
    "tags": [
-    "Neuro"
-   ],
-   "trick": false,
-   "short": true,
-   "ans": "E"
+    "Pediatric surgery"
+   ]
   },
   "37": {
    "pt": [
     "P19"
    ],
    "pages": [
-    15,
-    16
+    18
    ],
-   "angle": "ตำแหน่งที่พบ hypertensive ICH บ่อยที่สุด (putamen/basal ganglia)",
+   "ans": "A",
+   "trick": false,
+   "short": true,
+   "angle": "เด็ก 5 ปี สะดือจุ่นยังอยู่ — management",
    "tags": [
-    "Neuro"
-   ],
-   "trick": true,
-   "short": false,
-   "ans": "B"
+    "Pediatric surgery"
+   ]
   },
   "38": {
    "pt": [
     "P19"
    ],
    "pages": [
-    15,
-    16
+    18
    ],
-   "angle": "หญิง 52 ปี lobar ICH frontal ไม่มี HT → เหตุที่ต้องหาสาเหตุเพิ่ม (pathology อื่นแฝง: AVM, dAVF, venous sinus thrombosis)",
+   "ans": "D",
+   "trick": true,
+   "short": false,
+   "angle": "เด็ก 2 ปี ผิวสะดือยื่นยาว (proboscis) แต่ fascial defect 0.8 cm — ข้อมูลล่อขนาดผิวหนัง · ยัง observe",
    "tags": [
-    "Neuro"
-   ],
-   "trick": false,
-   "short": true,
-   "ans": "A"
+    "Pediatric surgery"
+   ]
   },
   "39": {
    "pt": [
-    "P19"
+    "P20"
    ],
    "pages": [
-    15,
-    16
+    19
    ],
-   "angle": "ICH basal ganglia ผู้ป่วย HT เรื้อรังอายุ 70 → ต้อง Ix หาสาเหตุเพิ่มหรือไม่ (ส่วนใหญ่ไม่ต้อง รักษาเลย)",
-   "tags": [
-    "Neuro"
-   ],
+   "ans": "B",
    "trick": false,
-   "short": false,
-   "ans": "E"
+   "short": true,
+   "angle": "นิยาม cryptorchidism — testis ลงไม่ถึง scrotum",
+   "tags": [
+    "Pediatric surgery",
+    "Uro"
+   ]
   },
   "40": {
    "pt": [
     "P20"
    ],
    "pages": [
-    16,
     19
    ],
-   "angle": "ICH ที่ putamen เกิดจากการแตกของหลอดเลือดใด (lenticulostriate จาก MCA)",
-   "tags": [
-    "Neuro"
-   ],
+   "ans": "E",
    "trick": false,
    "short": false,
-   "ans": "E"
+   "angle": "สาเหตุ UDT — multifactorial (hormonal + genetic)",
+   "tags": [
+    "Pediatric surgery",
+    "Uro"
+   ]
   },
   "41": {
    "pt": [
-    "P20"
+    "P21"
    ],
    "pages": [
-    16,
-    19
+    20
    ],
-   "angle": "กลไกเดียวกันของ perforating artery ถ้าตันแทนแตกจะเกิดอะไร (lacunar infarct)",
-   "tags": [
-    "Neuro"
-   ],
+   "ans": "C",
    "trick": false,
    "short": false,
-   "ans": "C"
+   "angle": "testis คลำได้ที่ perineum — ectopic (gubernaculum เกาะผิดที่)",
+   "tags": [
+    "Pediatric surgery",
+    "Uro"
+   ]
   },
   "42": {
    "pt": [
     "P21"
    ],
    "pages": [
-    17
+    20
    ],
-   "angle": "ICH ตำแหน่งใดพยากรณ์ระยะยาวดีที่สุด และเพราะอะไร (cerebellum ผ่าตัด decompress ได้)",
-   "tags": [
-    "Neuro"
-   ],
+   "ans": "D",
    "trick": false,
-   "short": false,
-   "ans": "C"
+   "short": true,
+   "angle": "ตำแหน่งใดเป็น true UDT (ตามแนวทางลงปกติ)",
+   "tags": [
+    "Pediatric surgery",
+    "Uro"
+   ]
   },
   "43": {
    "pt": [
-    "P21"
+    "P22"
    ],
    "pages": [
-    17
+    21
    ],
-   "angle": "ICH 4 ราย ปริมาตรใกล้กันต่างตำแหน่ง → รายใดเสี่ยงตายระยะยาวสูงสุด (brainstem)",
-   "tags": [
-    "Neuro"
-   ],
-   "trick": true,
+   "ans": "C",
+   "trick": false,
    "short": false,
-   "ans": "A"
+   "angle": "ตรวจ testis ให้ได้ผลแม่น — ตรวจขณะเด็ก relax (อุ่น ท่า frog-leg)",
+   "tags": [
+    "Pediatric surgery",
+    "Uro"
+   ]
   },
   "44": {
    "pt": [
     "P22"
    ],
    "pages": [
-    18
+    21
    ],
-   "angle": "ชาย 55 ดื่มสุราหนัก HT สูบบุหรี่ DM → ปัจจัยใดสัมพันธ์ ICH อ่อนที่สุดในตาราง (DM/smoking) หรือปัจจัยที่แก้ได้ที่สำคัญที่สุด (HT)",
-   "tags": [
-    "Neuro"
-   ],
+   "ans": "E",
    "trick": false,
    "short": false,
-   "ans": "A"
+   "angle": "bilateral non-palpable testes + hypospadias — next step karyotype (r/o CAH 46,XX)",
+   "tags": [
+    "Pediatric surgery",
+    "Uro"
+   ]
   },
   "45": {
    "pt": [
-    "P22"
+    "P23"
    ],
    "pages": [
-    18
+    21
    ],
-   "angle": "ข้อใดไม่ใช่ปัจจัยเสี่ยงของ ICH ตาม cohort (เช่น female sex/ hypercholesterolemia สูงลดความเสี่ยง?) → ใช้ male, age, HT, alcohol",
-   "tags": [
-    "Neuro"
-   ],
+   "ans": "C",
    "trick": true,
    "short": false,
-   "ans": "A"
+   "angle": "เด็ก 8 เดือน unilateral non-palpable — ล่อ US/CT/MRI · คำตอบ refer/diagnostic laparoscopy ไม่ต้อง imaging",
+   "tags": [
+    "Pediatric surgery",
+    "Uro"
+   ]
   },
   "46": {
    "pt": [
     "P23"
    ],
    "pages": [
-    19
+    21
    ],
-   "angle": "พยาธิสภาพของหลอดเลือดที่แตกใน hypertensive ICH (lipohyalinosis + Charcot–Bouchard microaneurysm)",
-   "tags": [
-    "Neuro"
-   ],
+   "ans": "E",
    "trick": false,
-   "short": false,
-   "ans": "B"
+   "short": true,
+   "angle": "เหตุผลที่ไม่ทำ MRI ใน UDT เด็ก",
+   "tags": [
+    "Pediatric surgery",
+    "Uro"
+   ]
   },
   "47": {
    "pt": [
-    "P23"
+    "P24"
    ],
    "pages": [
-    19
+    21
    ],
-   "angle": "ผลชันสูตร ICH ที่ thalamus พบถุงโป่งเล็ก ๆ ที่หลอดเลือดแดงเล็ก → ชื่อ (Charcot–Bouchard) และสัมพันธ์โรคใด (HT)",
-   "tags": [
-    "Neuro"
-   ],
+   "ans": "B",
    "trick": false,
    "short": false,
-   "ans": "E"
+   "angle": "ผู้ชาย 32 ปี ประวัติ intra-abdominal testis — มะเร็งชนิดที่พบบ่อยที่สุด (seminoma)",
+   "tags": [
+    "Pediatric surgery",
+    "Uro",
+    "Onco"
+   ]
   },
   "48": {
    "pt": [
     "P24"
    ],
    "pages": [
-    19,
-    39
+    21
    ],
-   "angle": "ICH วันที่ 4 ซึมลงโดยก้อนเลือดขนาดเท่าเดิม CT พบ hypodense รอบก้อนกว้างขึ้น → สาเหตุ (perihematomal edema peak 4–5 วัน)",
-   "tags": [
-    "Neuro"
-   ],
+   "ans": "B",
    "trick": false,
    "short": false,
-   "ans": "E"
+   "angle": "กลไก infertility ใน UDT (อุณหภูมิสูงเกิน) / torsion risk",
+   "tags": [
+    "Pediatric surgery",
+    "Uro"
+   ]
   },
   "49": {
    "pt": [
     "P25"
    ],
    "pages": [
-    20
+    22
    ],
-   "angle": "ชาย 28 ปี AVM แตกครั้งแรก → ความเสี่ยงแตกซ้ำในปีแรก (18%)",
-   "tags": [
-    "Neuro"
-   ],
+   "ans": "D",
    "trick": false,
    "short": true,
-   "ans": "A"
+   "angle": "palpable UDT ที่ inguinal canal — ผ่าตัดอะไร",
+   "tags": [
+    "Pediatric surgery",
+    "Uro"
+   ]
   },
   "50": {
    "pt": [
     "P25"
    ],
    "pages": [
-    20
+    22,
+    23
    ],
-   "angle": "AVM ที่ไม่เคยแตกพบโดยบังเอิญ → annual rupture risk (2–4%)",
-   "tags": [
-    "Neuro"
-   ],
+   "ans": "A",
    "trick": false,
    "short": false,
-   "ans": "C"
+   "angle": "non-palpable UDT — investigation/treatment ขั้นแรกคือ diagnostic laparoscopy",
+   "tags": [
+    "Pediatric surgery",
+    "Uro"
+   ]
   },
   "51": {
    "pt": [
     "P25"
    ],
    "pages": [
-    20
+    22,
+    23
    ],
-   "angle": "ลักษณะทางกายวิภาคของ AVM (feeding artery → nidus → draining vein ไม่มี capillary bed) เทียบ cavernoma/dAVF",
+   "ans": "C",
+   "trick": false,
+   "short": false,
+   "angle": "lap พบ vas + vessels วิ่งเข้า internal ring — next step inguinal exploration (nubbin → excise)",
    "tags": [
-    "Neuro"
-   ],
-   "trick": true,
-   "short": true,
-   "ans": "B"
+    "Pediatric surgery",
+    "Uro"
+   ]
   },
   "52": {
    "pt": [
     "P26"
    ],
    "pages": [
-    21
+    22
    ],
-   "angle": "อาการนำที่พบบ่อยที่สุดของ AVM (hemorrhage)",
-   "tags": [
-    "Neuro"
-   ],
+   "ans": "D",
    "trick": false,
    "short": true,
-   "ans": "A"
+   "angle": "อายุที่เหมาะสมทำ orchidopexy",
+   "tags": [
+    "Pediatric surgery",
+    "Uro"
+   ]
   },
   "53": {
    "pt": [
     "P26"
    ],
    "pages": [
-    21
+    22
    ],
-   "angle": "ผู้ป่วย AVM ก่อนวางแผนรักษา → ต้องตรวจอะไร (MRI + angiography หา lobe/feeder/drainage)",
+   "ans": "A",
+   "trick": true,
+   "short": false,
+   "angle": "ทารก 2 เดือน UDT ข้างเดียว แม่อยากผ่าเลย — ล่อ · รอ spontaneous descent ตรวจซ้ำที่ ~6 เดือน",
    "tags": [
-    "Neuro"
-   ],
-   "trick": false,
-   "short": true,
-   "ans": "E"
+    "Pediatric surgery",
+    "Uro"
+   ]
   },
   "54": {
    "pt": [
     "P27"
    ],
    "pages": [
-    22
+    25
    ],
-   "angle": "เด็กหญิง 15 ปี ปวดหัว ไม่มี neuro deficit CT lobar ICH ติด falx → สาเหตุที่น่าจะเป็นที่สุดและ next step (AVM → angiography)",
-   "tags": [
-    "Neuro"
-   ],
+   "ans": "C",
    "trick": false,
    "short": true,
-   "ans": "E"
+   "angle": "สาเหตุที่พบบ่อยที่สุดของ obstructive cholestasis ในทารกแรกเกิด",
+   "tags": [
+    "Pediatric surgery"
+   ]
   },
   "55": {
    "pt": [
     "P27"
    ],
    "pages": [
-    22
+    25
    ],
-   "angle": "angiogram เห็น nidus ได้เลือดจาก ACA ในผู้ป่วยวัยรุ่น lobar ICH → การแปลผล + ทางเลือกรักษา",
-   "tags": [
-    "Neuro"
-   ],
+   "ans": "B",
    "trick": false,
-   "short": true,
-   "ans": "D"
+   "short": false,
+   "angle": "BA ลักษณะโรค progressive inflammatory obliterative + พบมากใน East Asia",
+   "tags": [
+    "Pediatric surgery"
+   ]
   },
   "56": {
    "pt": [
     "P28"
    ],
    "pages": [
-    23
+    26
    ],
-   "angle": "AVM 2 cm อยู่ลึกใน thalamus (eloquent) → ทางเลือกที่เหมาะ (radiosurgery) และข้อเสีย (ปิดช้า 2–3 ปี)",
-   "tags": [
-    "Neuro"
-   ],
+   "ans": "E",
    "trick": false,
    "short": false,
-   "ans": "D"
+   "angle": "🔴 ทารก 4 สัปดาห์ เหลือง อุจจาระซีด ปัสสาวะเข้ม — next step เจาะ fractionated bilirubin",
+   "tags": [
+    "Pediatric surgery"
+   ]
   },
   "57": {
    "pt": [
     "P28"
    ],
    "pages": [
-    23
+    26
    ],
-   "angle": "AVM superficial 2.5 cm non-eloquent ที่แตกแล้ว ผู้ป่วยอายุน้อย → การรักษาที่ทำให้หายขาดทันที (microsurgical resection ± pre-op embolization)",
-   "tags": [
-    "Neuro"
-   ],
-   "trick": false,
+   "ans": "E",
+   "trick": true,
    "short": false,
-   "ans": "A"
+   "angle": "🔴 ทารกกินนมแม่ เหลือง 5 สัปดาห์ แพทย์ก่อนหน้าบอก breast milk jaundice — ข้อมูลล่อ ต้องประเมิน BA",
+   "tags": [
+    "Pediatric surgery"
+   ]
   },
   "58": {
    "pt": [
-    "P29"
+    "P28"
    ],
    "pages": [
-    24
+    26
    ],
-   "angle": "เด็ก 9 ปี ปวดหัวเฉียบพลัน CT ICH → สาเหตุที่พบบ่อยที่สุด (AVM)",
-   "tags": [
-    "Neuro",
-    "Pediatric surgery"
-   ],
+   "ans": "A",
    "trick": false,
-   "short": false,
-   "ans": "C"
+   "short": true,
+   "angle": "🔴 prolonged jaundice ในทารกนิยามที่ >กี่สัปดาห์ / hepatomegaly เป็น late sign",
+   "tags": [
+    "Pediatric surgery"
+   ]
   },
   "59": {
    "pt": [
     "P29"
    ],
    "pages": [
-    24
+    26
    ],
-   "angle": "เด็ก 7 ปี ICH → investigation ที่จำเป็น (vascular study) เพราะ 3 สาเหตุแรกเป็นหลอดเลือดทั้งหมด",
-   "tags": [
-    "Neuro",
-    "Pediatric surgery"
-   ],
+   "ans": "E",
    "trick": false,
    "short": false,
-   "ans": "A"
+   "angle": "BA มี PT ยาว — สาเหตุ vit K ดูดซึมไม่ได้ → ให้ vit K",
+   "tags": [
+    "Pediatric surgery"
+   ]
   },
   "60": {
    "pt": [
-    "P30"
+    "P29"
    ],
    "pages": [
-    25
+    26
    ],
-   "angle": "หญิง 82 ปี ความจำเสื่อม ไม่มี HT lobar ICH ครั้งที่ 2 ต่างตำแหน่ง → dx (CAA)",
-   "tags": [
-    "Neuro"
-   ],
+   "ans": "A",
    "trick": false,
-   "short": true,
-   "ans": "D"
+   "short": false,
+   "angle": "ผล lab ชุดใดเข้ากับ BA (DB เด่น ↑GGT) · albumin ต่ำเมื่อ late",
+   "tags": [
+    "Pediatric surgery"
+   ]
   },
   "61": {
    "pt": [
     "P30"
    ],
    "pages": [
-    25
+    26
    ],
-   "angle": "พยาธิสภาพของ CAA (amyloid-β ติด Congo red ในผนัง cortical/leptomeningeal vessels)",
-   "tags": [
-    "Neuro"
-   ],
+   "ans": "B",
    "trick": false,
    "short": true,
-   "ans": "D"
+   "angle": "triangular cord sign บน US คืออะไร",
+   "tags": [
+    "Pediatric surgery"
+   ]
   },
   "62": {
    "pt": [
-    "P31"
+    "P30"
    ],
    "pages": [
-    25,
     26
    ],
-   "angle": "ผู้สูงอายุ lobar ICH สงสัย CAA → วิธีวินิจฉัยในทางปฏิบัติ (MRI SWI/GRE: lobar microbleeds, superficial siderosis ตาม Boston 2.0)",
-   "tags": [
-    "Neuro"
-   ],
+   "ans": "C",
    "trick": false,
    "short": false,
-   "ans": "A"
+   "angle": "US พบ GB ขนาดปกติหดตัวหลังกินนม — BA ไม่น่าใช่ / GB ghost triad",
+   "tags": [
+    "Pediatric surgery"
+   ]
   },
   "63": {
    "pt": [
     "P31"
    ],
    "pages": [
-    25,
     26
    ],
-   "angle": "จากข้อมูล autopsy ความชุก CAA สัมพันธ์กับอายุอย่างไร (เพิ่มตามอายุ ~60% ในอายุ > 90)",
-   "tags": [
-    "Neuro"
-   ],
+   "ans": "D",
    "trick": false,
-   "short": false,
-   "ans": "D"
+   "short": true,
+   "angle": "DISIDA พบ isotope ในลำไส้ — แปลผล exclude BA",
+   "tags": [
+    "Pediatric surgery"
+   ]
   },
   "64": {
    "pt": [
-    "P32"
+    "P31"
    ],
    "pages": [
-    27
+    26
    ],
-   "angle": "หญิง 35 ปี อาการเดี๋ยวดีเดี๋ยวแย่หลายเดือน ภาพมีก้อนเลือดกลมใหญ่แต่อาการน้อย → dx (cavernoma)",
-   "tags": [
-    "Neuro"
-   ],
+   "ans": "E",
    "trick": false,
-   "short": true,
-   "ans": "B"
+   "short": false,
+   "angle": "ทารก 70 วัน US ไม่พบ triangular cord — next step ไป IOC เลย ไม่ทำ DISIDA (flowchart) · liver biopsy ไทยไม่ค่อยทำ",
+   "tags": [
+    "Pediatric surgery"
+   ]
   },
   "65": {
    "pt": [
@@ -1794,43 +1604,44 @@
    "pages": [
     27
    ],
-   "angle": "ผลพยาธิ: โพรงเลือดชิดกันบุ endothelium ชั้นเดียว ไม่มี smooth muscle/elastin ไม่มีเนื้อสมองคั่น → dx",
-   "tags": [
-    "Neuro"
-   ],
+   "ans": "D",
    "trick": false,
    "short": true,
-   "ans": "C"
+   "angle": "gold standard วินิจฉัย BA",
+   "tags": [
+    "Pediatric surgery"
+   ]
   },
   "66": {
    "pt": [
-    "P33"
+    "P32"
    ],
    "pages": [
-    28
+    27
    ],
-   "angle": "ผู้ป่วยชัก สงสัย cavernoma → investigation ที่ไวที่สุด (MRI GRE/SWI)",
-   "tags": [
-    "Neuro"
-   ],
+   "ans": "B",
    "trick": false,
-   "short": true,
-   "ans": "B"
+   "short": false,
+   "angle": "IOC: GB มี white bile contrast ไม่ขึ้น hepatic duct — Dx BA",
+   "tags": [
+    "Pediatric surgery"
+   ]
   },
   "67": {
    "pt": [
     "P33"
    ],
    "pages": [
+    27,
     28
    ],
-   "angle": "brainstem lesion ที่ angiography ปกติ แต่ MRI มีวงดำ blooming → ทำไม angiography ไม่เห็น (slow flow, angiographically occult)",
-   "tags": [
-    "Neuro"
-   ],
+   "ans": "A",
    "trick": false,
-   "short": true,
-   "ans": "D"
+   "short": false,
+   "angle": "Kasai ทำอะไร — ตัด fibrous remnant ที่ porta hepatis + Roux-en-Y jejunal loop",
+   "tags": [
+    "Pediatric surgery"
+   ]
   },
   "68": {
    "pt": [
@@ -1839,1273 +1650,543 @@
    "pages": [
     28
    ],
-   "angle": "ผู้ป่วยมี cavernoma หลายก้อน + ญาติสายตรงเป็นเหมือนกัน → การตรวจ screening ที่เหมาะ (MRI SWI) ไม่ใช่ DSA — ★ หน้า 28",
-   "tags": [
-    "Neuro"
-   ],
-   "trick": false,
+   "ans": "C",
+   "trick": true,
    "short": false,
-   "ans": "B"
+   "angle": "ล่อชื่อ hepaticojejunostomy/cholecystojejunostomy — ชื่อผ่าตัด BA ที่ถูก = portoenterostomy (anastomose ที่ portal plate)",
+   "tags": [
+    "Pediatric surgery"
+   ]
   },
   "69": {
    "pt": [
     "P34"
    ],
    "pages": [
-    29
+    28
    ],
-   "angle": "ชาย 30 ปี ปวดหัวรุนแรงหลังเสพยาบ้า BP 210/120 CT ICH → กลไก (acute HT + vasculopathy)",
-   "tags": [
-    "Neuro"
-   ],
+   "ans": "B",
    "trick": false,
-   "short": false,
-   "ans": "D"
+   "short": true,
+   "angle": "ปัจจัยสำคัญที่สุดต่อผล Kasai — อายุตอนผ่า <60 วัน",
+   "tags": [
+    "Pediatric surgery"
+   ]
   },
   "70": {
    "pt": [
     "P34"
    ],
    "pages": [
-    29
+    28
    ],
-   "angle": "angiogram หลอดเลือดตีบเป็นช่วง ๆ (beading) ในผู้ป่วยอายุน้อยใช้ยาแก้หวัด PPA → การแปลผล (vasculitis-like pattern จาก sympathomimetic)",
-   "tags": [
-    "Neuro"
-   ],
+   "ans": "E",
    "trick": false,
    "short": false,
-   "ans": "C"
+   "angle": "หลัง Kasai ยังเหลือง จนเกิด cirrhosis/failed Kasai — liver transplant (~50% รอดด้วยตับตัวเอง)",
+   "tags": [
+    "Pediatric surgery"
+   ]
   },
   "71": {
    "pt": [
-    "P35"
+    "P34"
    ],
    "pages": [
-    30
+    28,
+    41
    ],
-   "angle": "ผู้ป่วย AF ต้องเลือกยา → regimen ใดเสี่ยง ICH มากที่สุด (warfarin + aspirin)",
-   "tags": [
-    "Neuro"
-   ],
-   "trick": false,
+   "ans": "D",
+   "trick": true,
    "short": false,
-   "ans": "B"
+   "angle": "ทารก BA อายุ 75 วัน ยังไม่ cirrhosis — ล่อ 'เลย 60 วันแล้วไป transplant' · คำตอบ Kasai ASAP",
+   "tags": [
+    "Pediatric surgery"
+   ]
   },
   "72": {
    "pt": [
-    "P35"
+    "P36"
    ],
    "pages": [
-    30
+    29
    ],
-   "angle": "ผู้ป่วยกิน warfarin INR 4.5 มี ICH → ก้อนเลือดมักเป็นอย่างไร/ต้องทำอะไรเร่งด่วน (reverse ทันที)",
-   "tags": [
-    "Neuro"
-   ],
+   "ans": "B",
    "trick": false,
-   "short": false,
-   "ans": "B"
+   "short": true,
+   "angle": "choledochal cyst นิยาม + พบมากใน Asian",
+   "tags": [
+    "Pediatric surgery"
+   ]
   },
   "73": {
    "pt": [
     "P36"
    ],
    "pages": [
-    31,
-    32
+    29
    ],
-   "angle": "ผู้ป่วยเคยผ่าตัด melanoma 2 ปีก่อน มี ICH หลายก้อน + edema มาก → dx (hemorrhagic metastasis) และ next step (MRI/CT contrast)",
-   "tags": [
-    "Neuro",
-    "Onco"
-   ],
+   "ans": "B",
    "trick": false,
    "short": false,
-   "ans": "B"
+   "angle": "etiology หลัก APBDU — long common channel → pancreatic juice reflux",
+   "tags": [
+    "Pediatric surgery"
+   ]
   },
   "74": {
-   "pt": [
-    "P36"
-   ],
-   "pages": [
-    31,
-    32
-   ],
-   "angle": "หญิงหลังคลอด/แท้ง ไม่กี่เดือน ICH หลายจุด β-hCG สูง → มะเร็งที่ทำให้ hemorrhagic metastasis (choriocarcinoma)",
-   "tags": [
-    "Neuro",
-    "Onco"
-   ],
-   "trick": false,
-   "short": true,
-   "ans": "B"
-  },
-  "75": {
-   "pt": [
-    "P36"
-   ],
-   "pages": [
-    31,
-    32
-   ],
-   "angle": "ปวดหัวเฉียบพลัน ตามัว หนังตาตก มีก้อนใน sella เลือดออก → dx (pituitary apoplexy) primary tumor",
-   "tags": [
-    "Neuro",
-    "Onco"
-   ],
-   "trick": true,
-   "short": true,
-   "ans": "E"
-  },
-  "76": {
    "pt": [
     "P37"
    ],
    "pages": [
-    33
+    30
    ],
-   "angle": "ผู้ป่วยมีเสียงฟู่ในหูตามชีพจร แล้วเกิด lobar ICH angiogram พบ vein โป่งรับเลือดจาก meningeal artery → dx (dAVF) + กลไก (venous hypertension)",
-   "tags": [
-    "Neuro"
-   ],
+   "ans": "E",
    "trick": false,
    "short": true,
-   "ans": "C"
+   "angle": "Todani type ที่พบบ่อยที่สุด",
+   "tags": [
+    "Pediatric surgery"
+   ]
+  },
+  "75": {
+   "pt": [
+    "P37"
+   ],
+   "pages": [
+    30
+   ],
+   "ans": "D",
+   "trick": false,
+   "short": false,
+   "angle": "MRCP intrahepatic cystic dilatation ไม่มี extrahepatic — Todani V (Caroli) แยกจาก IVa/III",
+   "tags": [
+    "Pediatric surgery"
+   ]
+  },
+  "76": {
+   "pt": [
+    "P38"
+   ],
+   "pages": [
+    31
+   ],
+   "ans": "B",
+   "trick": false,
+   "short": false,
+   "angle": "classic triad ของ choledochal cyst (ส่วนใหญ่มาไม่ครบ)",
+   "tags": [
+    "Pediatric surgery"
+   ]
   },
   "77": {
    "pt": [
     "P38"
    ],
    "pages": [
-    35,
-    36
+    31
    ],
-   "angle": "ผู้ป่วย ICH CT ครั้งแรก 45 นาทีหลังเริ่มอาการ → ช่วงเวลาที่ก้อนเลือดมีโอกาสโตมากที่สุด (ชั่วโมงแรก)",
-   "tags": [
-    "Neuro"
-   ],
+   "ans": "A",
    "trick": false,
-   "short": true,
-   "ans": "C"
+   "short": false,
+   "angle": "เด็ก 4 ปี recurrent pancreatitis/ cholangitis — ต้องนึกถึง choledochal cyst",
+   "tags": [
+    "Pediatric surgery"
+   ]
   },
   "78": {
    "pt": [
-    "P38"
+    "P39"
    ],
    "pages": [
-    35,
-    36
+    31
    ],
-   "angle": "ผู้ป่วยมาโรงพยาบาล 10 ชม.หลังเริ่มอาการ ก้อนคงที่ → โอกาสก้อนโตต่อ (ต่ำมาก ~1%)",
-   "tags": [
-    "Neuro"
-   ],
+   "ans": "D",
    "trick": false,
-   "short": false,
-   "ans": "C"
+   "short": true,
+   "angle": "investigation แรกของ choledochal cyst ในเด็ก",
+   "tags": [
+    "Pediatric surgery"
+   ]
   },
   "79": {
    "pt": [
-    "P38"
+    "P39"
    ],
    "pages": [
-    35,
-    36
+    31,
+    32
    ],
-   "angle": "ICH 1 ชม. ก้อนเล็กที่ thalamus แล้วซึมลงที่ 5 ชม. → สาเหตุที่น่าจะเป็นที่สุด (hematoma expansion)",
-   "tags": [
-    "Neuro"
-   ],
+   "ans": "E",
    "trick": false,
    "short": false,
-   "ans": "A"
+   "angle": "ต้องการเห็น anatomy biliary tree + pancreatic duct ไม่ใช้รังสี — MRCP",
+   "tags": [
+    "Pediatric surgery"
+   ]
   },
   "80": {
-   "pt": [
-    "P39"
-   ],
-   "pages": [
-    37
-   ],
-   "angle": "CT: A 6 cm B 4 cm ก้อนปรากฏ 10 slice หนา 5 mm → ปริมาตร (60 mL)",
-   "tags": [
-    "Neuro"
-   ],
-   "trick": false,
-   "short": false,
-   "ans": "E"
-  },
-  "81": {
-   "pt": [
-    "P39"
-   ],
-   "pages": [
-    37
-   ],
-   "angle": "CT: A 4 cm B 3 cm ปรากฏ 6 slice ความหนา 5 mm → ปริมาตร (18 mL) และ C คิดอย่างไร",
-   "tags": [
-    "Neuro"
-   ],
-   "trick": false,
-   "short": false,
-   "ans": "B"
-  },
-  "82": {
    "pt": [
     "P40"
    ],
    "pages": [
-    37
+    32,
+    33
    ],
-   "angle": "การรายงาน CT ICH ที่ครบถ้วนต้องมีอะไร (ตำแหน่ง lobe/structure, ข้าง, ขนาด/ปริมาตร, IVH, shift) เลือกคำบรรยายที่ครบที่สุด",
-   "tags": [
-    "Neuro"
-   ],
+   "ans": "A",
    "trick": false,
    "short": false,
-   "ans": "E"
+   "angle": "type I definitive Tx — cyst excision + cholecystectomy + Roux-en-Y HJ",
+   "tags": [
+    "Pediatric surgery"
+   ]
+  },
+  "81": {
+   "pt": [
+    "P40"
+   ],
+   "pages": [
+    33
+   ],
+   "ans": "B",
+   "trick": true,
+   "short": false,
+   "angle": "ล่อ cystoduodenostomy/internal drainage (ง่ายกว่า) และ Kasai · คำตอบ excision เพราะ malignancy",
+   "tags": [
+    "Pediatric surgery"
+   ]
+  },
+  "82": {
+   "pt": [
+    "P41"
+   ],
+   "pages": [
+    33
+   ],
+   "ans": "A",
+   "trick": false,
+   "short": false,
+   "angle": "ผู้ใหญ่เคย cyst excision ตอนเด็ก — ทำไมต้อง long-term F/U (cholangiocarcinoma)",
+   "tags": [
+    "Pediatric surgery",
+    "Onco"
+   ]
   },
   "83": {
    "pt": [
     "P41"
    ],
    "pages": [
-    38
+    33
    ],
-   "angle": "ICH ที่ thalamus ในชาย 38 ปีไม่มี HT → โอกาสพบหลอดเลือดผิดปกติ (~50%) → ส่ง angiography",
-   "tags": [
-    "Neuro"
-   ],
+   "ans": "B",
    "trick": false,
-   "short": false,
-   "ans": "D"
+   "short": true,
+   "angle": "มะเร็งที่สัมพันธ์ choledochal cyst (GB cancer/cholangioCA) — เหตุผลที่ต้องตัด GB ด้วย",
+   "tags": [
+    "Pediatric surgery",
+    "Onco"
+   ]
   },
   "84": {
    "pt": [
-    "P41"
+    "P42"
    ],
    "pages": [
-    38
+    35
    ],
-   "angle": "ICH putamen ชาย 60 ปีมี HT → ผลตรวจ angiography คาดว่าอย่างไร (แทบไม่พบ) → ไม่จำเป็นต้องทำ",
-   "tags": [
-    "Neuro"
-   ],
+   "ans": "D",
    "trick": false,
-   "short": true,
-   "ans": "D"
+   "short": false,
+   "angle": "เด็ก 5 ปี ก้อน midline คอขยับขึ้นเมื่อแลบลิ้น — Dx TGDC",
+   "tags": [
+    "Pediatric surgery",
+    "Head & neck"
+   ]
   },
   "85": {
    "pt": [
     "P42"
    ],
    "pages": [
-    39
+    35
    ],
-   "angle": "ICH ใหญ่ วันที่ 2 รูม่านตาขยายข้างเดียวกับก้อน + ซึม → herniation ชนิด (uncal) และกลไก (กด CN III)",
-   "tags": [
-    "Neuro"
-   ],
+   "ans": "C",
    "trick": false,
    "short": true,
-   "ans": "B"
+   "angle": "thyroid gland descend มาจากจุดใด (foramen cecum)",
+   "tags": [
+    "Pediatric surgery",
+    "Head & neck"
+   ]
   },
   "86": {
    "pt": [
-    "P42"
+    "P43"
    ],
    "pages": [
-    39
+    35
    ],
-   "angle": "ICH frontal ใหญ่มี subfalcine herniation แล้วขาอีกข้างอ่อนแรง → อธิบาย (กด ACA → secondary infarct)",
-   "tags": [
-    "Neuro"
-   ],
+   "ans": "E",
    "trick": false,
    "short": false,
-   "ans": "C"
+   "angle": "ก้อน midline submental ไม่ขยับตามแลบลิ้น เนื้อแน่น — DDx dermoid cyst",
+   "tags": [
+    "Pediatric surgery",
+    "Head & neck"
+   ]
   },
   "87": {
    "pt": [
-    "P42"
+    "P44"
    ],
    "pages": [
-    39
+    36
    ],
-   "angle": "ญาติถามว่า stroke เลือดออกอาการคงที่ 1 วันแล้วกลับบ้านได้ไหม → ไม่ได้ เพราะบวมสูงสุดวันที่ 4–5 แย่สุด 3–4 วันแรก",
+   "ans": "A",
+   "trick": false,
+   "short": true,
+   "angle": "imaging of choice ของ TGDC",
    "tags": [
-    "Neuro"
-   ],
-   "trick": true,
-   "short": false,
-   "ans": "E"
+    "Pediatric surgery",
+    "Head & neck"
+   ]
   },
   "88": {
    "pt": [
-    "P43"
+    "P44"
    ],
    "pages": [
-    40
+    36
    ],
-   "angle": "ICH ก้อนเล็ก GCS 15 → ควรดูแลที่ไหน (stroke unit/ICU) ไม่ใช่ OPD/ward ธรรมดา",
-   "tags": [
-    "Neuro"
-   ],
+   "ans": "A",
    "trick": false,
-   "short": true,
-   "ans": "A"
+   "short": false,
+   "angle": "TGDC + US ไม่เห็น thyroid ปกติ — next step thyroid scan (ectopic thyroid)",
+   "tags": [
+    "Pediatric surgery",
+    "Head & neck"
+   ]
   },
   "89": {
    "pt": [
-    "P43"
+    "P45"
    ],
    "pages": [
-    40
+    36
    ],
-   "angle": "เป้าหมายหลักในช่วงแรกของการรักษา ICH (ป้องกัน herniation/ตายเร็ว)",
-   "tags": [
-    "Neuro"
-   ],
+   "ans": "D",
    "trick": false,
    "short": true,
-   "ans": "C"
+   "angle": "Sistrunk ต้องตัดอะไรนอกจาก cyst (central hyoid + tract)",
+   "tags": [
+    "Pediatric surgery",
+    "Head & neck"
+   ]
   },
   "90": {
    "pt": [
-    "P44"
+    "P45"
    ],
    "pages": [
-    41
+    36
    ],
-   "angle": "ผู้ป่วย ICH NPO → สารน้ำที่เหมาะ (NSS) และทำไมไม่ให้ D5W",
+   "ans": "B",
+   "trick": true,
+   "short": false,
+   "angle": "recurrent หลัง simple cyst excision — ล่อ infection/ectopic · คำตอบ ไม่ตัด hyoid เหลือ tract",
    "tags": [
-    "Neuro"
-   ],
-   "trick": false,
-   "short": true,
-   "ans": "B"
+    "Pediatric surgery",
+    "Head & neck"
+   ]
   },
   "91": {
-   "pt": [
-    "P44"
-   ],
-   "pages": [
-    41
-   ],
-   "angle": "ICH glucose 260 mg/dL → เป้าหมายระดับน้ำตาล (140–180)",
-   "tags": [
-    "Neuro"
-   ],
-   "trick": false,
-   "short": true,
-   "ans": "A"
-  },
-  "92": {
-   "pt": [
-    "P45"
-   ],
-   "pages": [
-    41
-   ],
-   "angle": "ICH มี edema รอบก้อน แพทย์ถามเรื่อง dexamethasone → ไม่แนะนำ (ห้าม)",
-   "tags": [
-    "Neuro"
-   ],
-   "trick": true,
-   "short": false,
-   "ans": "C"
-  },
-  "93": {
-   "pt": [
-    "P45"
-   ],
-   "pages": [
-    41
-   ],
-   "angle": "lobar ICH ไม่เคยชัก → ยากันชักป้องกัน (ไม่ให้ตามแนวทางปัจจุบัน; ให้เมื่อชัก)",
-   "tags": [
-    "Neuro"
-   ],
-   "trick": true,
-   "short": true,
-   "ans": "B"
-  },
-  "94": {
-   "pt": [
-    "P45"
-   ],
-   "pages": [
-    41
-   ],
-   "angle": "ICH ชักเกร็งกระตุกในวันที่ 1 → ทำอย่างไร (ให้ antiseizure medication)",
-   "tags": [
-    "Neuro"
-   ],
-   "trick": false,
-   "short": false,
-   "ans": "E"
-  },
-  "95": {
    "pt": [
     "P46"
    ],
    "pages": [
-    42
+    37
    ],
-   "angle": "ICH วันที่ 2 ไข้ 38.8 → การจัดการ (หาสาเหตุ + ลดไข้ normothermia)",
-   "tags": [
-    "Neuro"
-   ],
+   "ans": "B",
    "trick": false,
    "short": false,
-   "ans": "D"
+   "angle": "ทารกก้อนนิ่มใหญ่ posterior triangle คอถึงรักแร้ ส่องไฟผ่าน — Dx cystic hygroma (MC lymphangioma)",
+   "tags": [
+    "Pediatric surgery",
+    "Head & neck"
+   ]
+  },
+  "92": {
+   "pt": [
+    "P46"
+   ],
+   "pages": [
+    37
+   ],
+   "ans": "D",
+   "trick": false,
+   "short": false,
+   "angle": "cystic hygroma มี stridor — compressive symptom / pathophys venolymphatic communication ล้มเหลว",
+   "tags": [
+    "Pediatric surgery",
+    "Head & neck"
+   ]
+  },
+  "93": {
+   "pt": [
+    "P47"
+   ],
+   "pages": [
+    38
+   ],
+   "ans": "C",
+   "trick": false,
+   "short": false,
+   "angle": "macrocystic lymphatic malformation (>1 cm) — sclerotherapy (OK-432/bleomycin/doxycycline)",
+   "tags": [
+    "Pediatric surgery",
+    "Head & neck"
+   ]
+  },
+  "94": {
+   "pt": [
+    "P47"
+   ],
+   "pages": [
+    38
+   ],
+   "ans": "A",
+   "trick": false,
+   "short": true,
+   "angle": "เกณฑ์ขนาด macrocystic (>1 cm) / ชนิดของ cystic hygroma",
+   "tags": [
+    "Pediatric surgery",
+    "Head & neck"
+   ]
+  },
+  "95": {
+   "pt": [
+    "P48"
+   ],
+   "pages": [
+    39
+   ],
+   "ans": "E",
+   "trick": false,
+   "short": false,
+   "angle": "ทารก 2 สัปดาห์ ดูดนมไม่ติด น้ำหนักไม่ขึ้น frenulum สั้น — Dx ankyloglossia",
+   "tags": [
+    "Pediatric surgery"
+   ]
   },
   "96": {
    "pt": [
-    "P47"
-   ],
-   "pages": [
-    42
-   ],
-   "angle": "ICH ระหว่างกิน warfarin INR 3.8 → การแก้ที่เหมาะที่สุด (vitamin K IV + 4F-PCC)",
-   "tags": [
-    "Neuro"
-   ],
-   "trick": false,
-   "short": false,
-   "ans": "E"
-  },
-  "97": {
-   "pt": [
-    "P47"
-   ],
-   "pages": [
-    42
-   ],
-   "angle": "ICH ระหว่างได้ heparin infusion → ยาแก้ (protamine)",
-   "tags": [
-    "Neuro"
-   ],
-   "trick": false,
-   "short": false,
-   "ans": "D"
-  },
-  "98": {
-   "pt": [
-    "P47"
-   ],
-   "pages": [
-    42
-   ],
-   "angle": "ICH ในผู้กิน aspirin+clopidogrel ไม่ต้องผ่าตัด → platelet transfusion? (ไม่ให้ — PATCH อันตราย)",
-   "tags": [
-    "Neuro"
-   ],
-   "trick": false,
-   "short": false,
-   "ans": "D"
-  },
-  "99": {
-   "pt": [
     "P48"
    ],
    "pages": [
-    43
+    39,
+    40
    ],
-   "angle": "ICH วันที่ 1 ป้องกัน DVT อย่างไร (IPC ตั้งแต่วันแรก ไม่ใช่ stockings อย่างเดียว)",
-   "tags": [
-    "Neuro"
-   ],
+   "ans": "A",
    "trick": false,
    "short": true,
-   "ans": "B"
-  },
-  "100": {
-   "pt": [
-    "P48"
-   ],
-   "pages": [
-    43
-   ],
-   "angle": "ICH ก้อนคงที่วันที่ 3 นอนติดเตียง → เริ่ม LMWH ขนาดป้องกันได้หรือไม่ (ได้หลัง 24–48 ชม.เมื่อ stable)",
+   "angle": "เด็ก 4 ปี พูด ร/ล ไม่ชัด ปลายลิ้นรูปหัวใจ — Dx",
    "tags": [
-    "Neuro"
-   ],
-   "trick": false,
-   "short": false,
-   "ans": "A"
+    "Pediatric surgery"
+   ]
   },
-  "101": {
+  "97": {
    "pt": [
     "P49"
    ],
    "pages": [
-    43
+    40
    ],
-   "angle": "ICH วันที่ 2 ตื่นดีขึ้น → ก่อนเริ่มให้อาหารทางปากต้องทำอะไร (swallowing screen) และฟื้นฟูเมื่อ stable",
-   "tags": [
-    "Neuro"
-   ],
+   "ans": "C",
    "trick": false,
-   "short": false,
-   "ans": "B"
+   "short": true,
+   "angle": "tongue tie มีอาการดูดนม — Tx lingual frenotomy",
+   "tags": [
+    "Pediatric surgery"
+   ]
   },
-  "102": {
+  "98": {
+   "pt": [
+    "P49"
+   ],
+   "pages": [
+    40
+   ],
+   "ans": "A",
+   "trick": true,
+   "short": false,
+   "angle": "tongue tie ไม่มีอาการ ดูดนมดี แม่ขอตัด — ล่อ · ไม่ต้องทำ",
+   "tags": [
+    "Pediatric surgery"
+   ]
+  },
+  "99": {
    "pt": [
     "P50"
    ],
    "pages": [
-    44
+    41
    ],
-   "angle": "ICH ก้อนใหญ่ซึมลงรูม่านตาขยายข้างหนึ่ง รอ NeuroSx → การรักษาเร่งด่วนเพื่อซื้อเวลา (mannitol 0.5–1 g/kg ± hyperventilation)",
-   "tags": [
-    "Neuro"
-   ],
+   "ans": "A",
    "trick": false,
    "short": false,
-   "ans": "C"
+   "angle": "ภาวะใดต้อง refer ด่วน (BA/incarcerated hernia) เทียบกับ hydrocele/umbilical hernia",
+   "tags": [
+    "Pediatric surgery"
+   ]
   },
-  "103": {
+  "100": {
    "pt": [
     "P50"
    ],
    "pages": [
-    44
+    41
    ],
-   "angle": "ICH สงสัย ICP สูง แพทย์จบใหม่จะทำ LP วัดความดัน → ไม่ควร (herniation) CSF drainage ต้องเป็น EVD โดย NeuroSx",
-   "tags": [
-    "Neuro"
-   ],
-   "trick": false,
-   "short": false,
-   "ans": "E"
-  },
-  "104": {
-   "pt": [
-    "P50"
-   ],
-   "pages": [
-    44
-   ],
-   "angle": "เป้าหมาย PaCO₂ เมื่อใช้ hyperventilation ลด ICP (30–35) และข้อเสียถ้าต่ำเกิน (ischemia)",
-   "tags": [
-    "Neuro"
-   ],
-   "trick": false,
-   "short": false,
-   "ans": "E"
-  },
-  "105": {
-   "pt": [
-    "P51"
-   ],
-   "pages": [
-    45
-   ],
-   "angle": "ผู้ป่วย ICH MAP 110 ICP 30 → CPP (80) สูตร",
-   "tags": [
-    "Neuro"
-   ],
-   "trick": false,
-   "short": false,
-   "ans": "B"
-  },
-  "106": {
-   "pt": [
-    "P51"
-   ],
-   "pages": [
-    45
-   ],
-   "angle": "ทำไมไม่ลด BP ต่ำมากใน ICH ที่มี ICP สูง (CPP ลด → ischemia)",
-   "tags": [
-    "Neuro"
-   ],
-   "trick": true,
-   "short": false,
-   "ans": "E"
-  },
-  "107": {
-   "pt": [
-    "P52"
-   ],
-   "pages": [
-    45,
-    47
-   ],
-   "angle": "ICH ขนาดกลาง SBP 200 → เป้าหมาย SBP ตามแนวทางปัจจุบัน (140, คง 130–150)",
-   "tags": [
-    "Neuro"
-   ],
-   "trick": false,
-   "short": false,
-   "ans": "D"
-  },
-  "108": {
-   "pt": [
-    "P52"
-   ],
-   "pages": [
-    45,
-    47
-   ],
-   "angle": "ผลการศึกษา INTERACT: ลด BP เข้มข้น (140) เทียบ 180 ได้อะไร (ก้อนโตน้อยลง)",
-   "tags": [
-    "Neuro"
-   ],
-   "trick": false,
-   "short": false,
-   "ans": "B"
-  },
-  "109": {
-   "pt": [
-    "P52"
-   ],
-   "pages": [
-    45,
-    47
-   ],
-   "angle": "ICH SBP ลดลงถึง 115 หลังให้ยา → ควรทำอย่างไร (ลดยา เพราะ < 130 อาจเป็นอันตราย)",
-   "tags": [
-    "Neuro"
-   ],
-   "trick": false,
-   "short": false,
-   "ans": "B"
-  },
-  "110": {
-   "pt": [
-    "P53"
-   ],
-   "pages": [
-    46
-   ],
-   "angle": "ICH BP 210/115 ไม่มีหอบหืด → ยา IV ที่เหมาะ (nicardipine infusion หรือ labetalol)",
-   "tags": [
-    "Neuro"
-   ],
-   "trick": true,
-   "short": false,
-   "ans": "C"
-  },
-  "111": {
-   "pt": [
-    "P53"
-   ],
-   "pages": [
-    46
-   ],
-   "angle": "ผู้ป่วย ICH มี asthma รุนแรง/HR 48 → เลือกยาลด BP IV ตัวใด (nicardipine แทน labetalol)",
-   "tags": [
-    "Neuro"
-   ],
-   "trick": false,
-   "short": false,
-   "ans": "D"
-  },
-  "112": {
-   "pt": [
-    "P54"
-   ],
-   "pages": [
-    48,
-    49
-   ],
-   "angle": "ICH putamen 40 mL GCS 12 คงที่ → craniotomy เร็วช่วยไหมตามหลักฐาน STICH (ไม่ดีกว่า conservative)",
-   "tags": [
-    "Neuro"
-   ],
-   "trick": true,
-   "short": true,
-   "ans": "C"
-  },
-  "113": {
-   "pt": [
-    "P54"
-   ],
-   "pages": [
-    48,
-    49
-   ],
-   "angle": "ผลหลักของ STICH trial (ไม่มีความแตกต่างอย่างมีนัยสำคัญ)",
-   "tags": [
-    "Neuro"
-   ],
-   "trick": false,
-   "short": false,
-   "ans": "D"
-  },
-  "114": {
-   "pt": [
-    "P55"
-   ],
-   "pages": [
-    50
-   ],
-   "angle": "cerebellar ICH 4 cm ซึมลง + hydrocephalus → การรักษา (suboccipital craniotomy เอาก้อนออก ± EVD) ไม่ใช่ EVD อย่างเดียว",
-   "tags": [
-    "Neuro"
-   ],
+   "ans": "C",
    "trick": false,
    "short": true,
-   "ans": "A"
-  },
-  "115": {
-   "pt": [
-    "P55"
-   ],
-   "pages": [
-    50
-   ],
-   "angle": "ICH ตำแหน่งใดเหมาะ craniotomy มากที่สุด (lobar ห่างผิว < 1 cm)",
+   "angle": "ภาวะใด manage แบบ expectant/advice ได้",
    "tags": [
-    "Neuro"
-   ],
-   "trick": false,
-   "short": true,
-   "ans": "E"
-  },
-  "116": {
-   "pt": [
-    "P55"
-   ],
-   "pages": [
-    50
-   ],
-   "angle": "cerebellar ICH 1.5 cm รู้ตัวดี ไม่มี hydrocephalus → การจัดการ (medical + สังเกตใกล้ชิด)",
-   "tags": [
-    "Neuro"
-   ],
-   "trick": false,
-   "short": false,
-   "ans": "D"
-  },
-  "117": {
-   "pt": [
-    "P56"
-   ],
-   "pages": [
-    51
-   ],
-   "angle": "deep ICH 40 mL GCS 9 ศูนย์มีอุปกรณ์ → ทางเลือกผ่าตัดที่ทำลายเนื้อสมองน้อย (endoscopic/stereotactic aspiration)",
-   "tags": [
-    "Neuro"
-   ],
-   "trick": false,
-   "short": true,
-   "ans": "D"
-  },
-  "118": {
-   "pt": [
-    "P56"
-   ],
-   "pages": [
-    51
-   ],
-   "angle": "หลักการของ stereotactic surgery with thrombolysis ใน ICH",
-   "tags": [
-    "Neuro"
-   ],
-   "trick": false,
-   "short": true,
-   "ans": "D"
-  },
-  "119": {
-   "pt": [
-    "P57"
-   ],
-   "pages": [
-    52
-   ],
-   "angle": "ICH ใหญ่ midline shift มาก ICP ดื้อ mannitol → หัตถการช่วยชีวิต (decompressive craniectomy)",
-   "tags": [
-    "Neuro"
-   ],
-   "trick": false,
-   "short": false,
-   "ans": "D"
-  },
-  "120": {
-   "pt": [
-    "P57"
-   ],
-   "pages": [
-    52
-   ],
-   "angle": "จุดประสงค์ของ decompressive craniectomy (ลด ICP ป้องกัน herniation ไม่ได้ฟื้นเนื้อสมองที่ตายแล้ว)",
-   "tags": [
-    "Neuro"
-   ],
-   "trick": false,
-   "short": true,
-   "ans": "C"
-  },
-  "121": {
-   "pt": [
-    "P58"
-   ],
-   "pages": [
-    53
-   ],
-   "angle": "หลัง ICH กลับบ้าน → มาตรการลด ICH ซ้ำที่สำคัญที่สุด (คุม BP)",
-   "tags": [
-    "Neuro"
-   ],
-   "trick": false,
-   "short": false,
-   "ans": "C"
-  },
-  "122": {
-   "pt": [
-    "P58"
-   ],
-   "pages": [
-    53
-   ],
-   "angle": "ข้อมูล: ลด SBP 10 mmHg ลด stroke ประมาณเท่าใด (~30%)",
-   "tags": [
-    "Neuro"
-   ],
-   "trick": false,
-   "short": false,
-   "ans": "A"
-  },
-  "123": {
-   "pt": [
-    "P59"
-   ],
-   "pages": [
-    54
-   ],
-   "angle": "สาเหตุเลือดออกใดเสี่ยงแตกซ้ำสูงที่สุดถ้าไม่รักษา (ruptured aneurysm 50% ใน 6 เดือน)",
-   "tags": [
-    "Neuro"
-   ],
-   "trick": false,
-   "short": true,
-   "ans": "C"
-  },
-  "124": {
-   "pt": [
-    "P59"
-   ],
-   "pages": [
-    54
-   ],
-   "angle": "hypertensive ICH รอดแล้ว → ความเสี่ยงซ้ำต่อปี (~2%) เทียบ CAA (~10%)",
-   "tags": [
-    "Neuro"
-   ],
-   "trick": false,
-   "short": false,
-   "ans": "E"
-  },
-  "125": {
-   "pt": [
-    "P60"
-   ],
-   "pages": [
-    56
-   ],
-   "angle": "ญาติถามพยากรณ์ aneurysmal SAH → ข้อใดถูก (ตายสูง; ส่วนใหญ่ไม่กลับไปทำงานเดิม)",
-   "tags": [
-    "Neuro"
-   ],
-   "trick": false,
-   "short": false,
-   "ans": "E"
-  },
-  "126": {
-   "pt": [
-    "P60"
-   ],
-   "pages": [
-    56
-   ],
-   "angle": "สัดส่วนผู้ป่วย SAH ที่ตายก่อนถึงโรงพยาบาล (~20%)",
-   "tags": [
-    "Neuro"
-   ],
-   "trick": true,
-   "short": false,
-   "ans": "B"
-  },
-  "127": {
-   "pt": [
-    "P61"
-   ],
-   "pages": [
-    57
-   ],
-   "angle": "หญิง 48 ปี thunderclap headache CT SAH → สาเหตุที่พบบ่อยที่สุด (ruptured saccular aneurysm)",
-   "tags": [
-    "Neuro"
-   ],
-   "trick": false,
-   "short": true,
-   "ans": "B"
-  },
-  "128": {
-   "pt": [
-    "P61"
-   ],
-   "pages": [
-    57
-   ],
-   "angle": "CTA พบ aneurysm 1 ลูกที่แตก → ทำไมต้องดูหลอดเลือดสมองทั้งหมด (multiple aneurysm ~25%)",
-   "tags": [
-    "Neuro"
-   ],
-   "trick": false,
-   "short": false,
-   "ans": "E"
-  },
-  "129": {
-   "pt": [
-    "P62"
-   ],
-   "pages": [
-    58
-   ],
-   "angle": "ปัจจัยเสี่ยง SAH ที่แก้ไขได้ (smoking, HT, alcohol) เลือกข้อที่ถูก",
-   "tags": [
-    "Neuro"
-   ],
-   "trick": false,
-   "short": false,
-   "ans": "C"
-  },
-  "130": {
-   "pt": [
-    "P63"
-   ],
-   "pages": [
-    59
-   ],
-   "angle": "ปวดหัวรุนแรงที่สุดในชีวิตเกิดทันที + คอแข็ง → dx (SAH) และกลไกคอแข็ง (เลือดระคาย meninges)",
-   "tags": [
-    "Neuro"
-   ],
-   "trick": true,
-   "short": true,
-   "ans": "D"
-  },
-  "131": {
-   "pt": [
-    "P63"
-   ],
-   "pages": [
-    59
-   ],
-   "angle": "ตรวจตาพบเลือดก้อนหน้าจอประสาทตาในผู้ป่วยปวดหัวเฉียบพลัน → (subhyaloid hemorrhage พบ ~25% ของ SAH)",
-   "tags": [
-    "Neuro"
-   ],
-   "trick": true,
-   "short": false,
-   "ans": "B"
-  },
-  "132": {
-   "pt": [
-    "P63"
-   ],
-   "pages": [
-    59
-   ],
-   "angle": "หนังตาตก รูม่านตาขยายข้างเดียว + ปวดหัวเฉียบพลัน → CN III palsy จาก aneurysm (PCoA)",
-   "tags": [
-    "Neuro"
-   ],
-   "trick": false,
-   "short": true,
-   "ans": "D"
-  },
-  "133": {
-   "pt": [
-    "P64"
-   ],
-   "pages": [
-    60
-   ],
-   "angle": "CT พบก้อนเลือด temporal + เลือดใน Sylvian cistern → สาเหตุที่ต้องนึกถึง (MCA aneurysm ไม่ใช่ hypertensive ICH)",
-   "tags": [
-    "Neuro"
-   ],
-   "trick": false,
-   "short": false,
-   "ans": "A"
-  },
-  "134": {
-   "pt": [
-    "P64"
-   ],
-   "pages": [
-    60
-   ],
-   "angle": "ปวดหัวเฉียบพลันมา 5 วัน CT ปกติ → ทำไมยังตัด SAH ไม่ได้ (sensitivity ลดตามเวลา)",
-   "tags": [
-    "Neuro"
-   ],
-   "trick": false,
-   "short": false,
-   "ans": "A"
-  },
-  "135": {
-   "pt": [
-    "P64"
-   ],
-   "pages": [
-    60
-   ],
-   "angle": "CT ก้อนเลือด frontal แนวกลาง (gyrus rectus) + IVH → aneurysm ตำแหน่ง (ACoA)",
-   "tags": [
-    "Neuro"
-   ],
-   "trick": true,
-   "short": true,
-   "ans": "A"
-  },
-  "136": {
-   "pt": [
-    "P65"
-   ],
-   "pages": [
-    61
-   ],
-   "angle": "thunderclap headache 14 ชม. CT ปกติ → next step (LP หา xanthochromia)",
-   "tags": [
-    "Neuro"
-   ],
-   "trick": false,
-   "short": false,
-   "ans": "B"
-  },
-  "137": {
-   "pt": [
-    "P65"
-   ],
-   "pages": [
-    61
-   ],
-   "angle": "xanthochromia เกิดจากอะไร (bilirubin จาก Hb) และอยู่ได้นานแค่ไหน (~2 สัปดาห์)",
-   "tags": [
-    "Neuro"
-   ],
-   "trick": false,
-   "short": true,
-   "ans": "D"
-  },
-  "138": {
-   "pt": [
-    "P66"
-   ],
-   "pages": [
-    62
-   ],
-   "angle": "CSF 3 หลอด RBC 12,000 → 600 → 40 ไม่มี xanthochromia → (traumatic tap)",
-   "tags": [
-    "Neuro"
-   ],
-   "trick": false,
-   "short": false,
-   "ans": "B"
-  },
-  "139": {
-   "pt": [
-    "P66"
-   ],
-   "pages": [
-    62
-   ],
-   "angle": "CSF opening pressure สูง RBC คงที่ทุกหลอด มี xanthochromia + erythrophages → (true SAH)",
-   "tags": [
-    "Neuro"
-   ],
-   "trick": false,
-   "short": true,
-   "ans": "D"
-  },
-  "140": {
-   "pt": [
-    "P66"
-   ],
-   "pages": [
-    62
-   ],
-   "angle": "ลักษณะ CSF ข้อใดแยก true SAH จาก traumatic tap ได้ดีที่สุดเมื่อเจาะหลังปวด 12 ชม. (xanthochromia) — ★★ หน้า 62",
-   "tags": [
-    "Neuro"
-   ],
-   "trick": false,
-   "short": true,
-   "ans": "A"
-  },
-  "141": {
-   "pt": [
-    "P67"
-   ],
-   "pages": [
-    63
-   ],
-   "angle": "SAH แบบ perimesencephalic angiography ปกติ → การรักษา (medical, ไม่ต้องผ่าตัด)",
-   "tags": [
-    "Neuro"
-   ],
-   "trick": false,
-   "short": false,
-   "ans": "E"
-  },
-  "142": {
-   "pt": [
-    "P67"
-   ],
-   "pages": [
-    63
-   ],
-   "angle": "SAH กระจายแบบ aneurysmal แต่ DSA ครั้งแรกปกติ → next step (angiography ซ้ำ)",
-   "tags": [
-    "Neuro"
-   ],
-   "trick": true,
-   "short": true,
-   "ans": "A"
-  },
-  "143": {
-   "pt": [
-    "P68"
-   ],
-   "pages": [
-    64
-   ],
-   "angle": "aSAH วันที่ 6 อ่อนแรงใหม่ CT ไม่มีเลือดใหม่ → ภาวะ (vasospasm/DCI) และยาที่ให้ป้องกันตั้งแต่แรก (nimodipine)",
-   "tags": [
-    "Neuro"
-   ],
-   "trick": false,
-   "short": false,
-   "ans": "D"
-  },
-  "144": {
-   "pt": [
-    "P68"
-   ],
-   "pages": [
-    64
-   ],
-   "angle": "หลักการของ endovascular coiling เทียบ clipping (สายสวนใส่ขดลวดในถุง vs เปิดกะโหลกหนีบคอ)",
-   "tags": [
-    "Neuro"
-   ],
-   "trick": true,
-   "short": true,
-   "ans": "A"
-  },
-  "145": {
-   "pt": [
-    "P69"
-   ],
-   "pages": [
-    65
-   ],
-   "angle": "aSAH จาก basilar tip ผู้ป่วย 76 ปี Hunt–Hess IV → วิธีปิด aneurysm (coiling)",
-   "tags": [
-    "Neuro"
-   ],
-   "trick": false,
-   "short": false,
-   "ans": "B"
-  },
-  "146": {
-   "pt": [
-    "P69"
-   ],
-   "pages": [
-    65
-   ],
-   "angle": "aSAH จาก MCA aneurysm คอกว้าง + temporal hematoma 50 mL → (clipping + เอาก้อนออก)",
-   "tags": [
-    "Neuro"
-   ],
-   "trick": false,
-   "short": false,
-   "ans": "D"
-  },
-  "147": {
-   "pt": [
-    "P70"
-   ],
-   "pages": [
-    67
-   ],
-   "angle": "หญิง 25 ปี เลือดใน ventricle อย่างเดียว → next step (vascular imaging: CTA/DSA)",
-   "tags": [
-    "Neuro"
-   ],
-   "trick": false,
-   "short": false,
-   "ans": "A"
-  },
-  "148": {
-   "pt": [
-    "P70"
-   ],
-   "pages": [
-    67
-   ],
-   "angle": "thalamic ICH แตกเข้า ventricle ในผู้ป่วย HT → จัดเป็นอะไร (secondary IVH) และต้อง work up หรือไม่",
-   "tags": [
-    "Neuro"
-   ],
-   "trick": false,
-   "short": true,
-   "ans": "D"
-  },
-  "149": {
-   "pt": [
-    "P71"
-   ],
-   "pages": [
-    68
-   ],
-   "angle": "IVH + acute hydrocephalus ซึมลง → การรักษา (EVD)",
-   "tags": [
-    "Neuro"
-   ],
-   "trick": false,
-   "short": false,
-   "ans": "A"
-  },
-  "150": {
-   "pt": [
-    "P71"
-   ],
-   "pages": [
-    68
-   ],
-   "angle": "หลัง IVH 2 เดือน ยังมี hydrocephalus ต้องพึ่ง EVD → (VP shunt) / บทบาท intraventricular tPA",
-   "tags": [
-    "Neuro"
-   ],
-   "trick": false,
-   "short": false,
-   "ans": "C"
+    "Pediatric surgery"
+   ]
   }
  },
  "excluded_pages": {
-  "1": "ปก",
-  "12": "❌ กากบาทแดง + ลายมือ (ไม่ท่อง) — ตาราง MRI signal",
-  "14": "หน้าคั่น ICH",
-  "55": "หน้าคั่น SAH",
-  "66": "หน้าคั่น IVH"
+  "1": "ปก (ลายมือ 79 'kinda rare disease' ไม่ใช่เนื้อหา)",
+  "2": "learning objectives",
+  "3": "สารบัญ sections",
+  "4": "หัว section 1 (รายชื่อเรื่อง)",
+  "24": "หัว section 3",
+  "34": "หัว section 4 (ลายมือ 79 '(common)' ไม่มีเนื้อหาให้ถาม)",
+  "42": "ขอบคุณ/ติดต่อ"
  },
  "cautions": [
-  "p12 ห้ามใช้ (❌)",
-  "ลายมือ p45 keep 160–180 = เก่า → เฉลยตาม AHA 2022 (140, ≥130) แต่บอกสิ่งที่ลายมือ/สไลด์เขียน",
-  "p42 platelet transfusion/FFP = เก่า → PCC, ไม่ให้ platelet",
-  "p41 AED prophylaxis = เก่า",
-  "p43 compression stockings = เก่า → IPC",
-  "p16 ลายมือ thalamostriate = ชื่อ vein (✏ แก้)",
-  "pie p16 lobar 32% > BG 30% แต่ตำรา putamen พบบ่อยสุด — ถ้าถาม most common site ของ hypertensive ICH ตอบ putamen/basal ganglia"
- ]
+  "สไลด์ 41 ลายมือ 78 'ผ่าใน 60-90 day' ขัดสไลด์ 28 (KPE as early as possible <60 days) → คำตอบยึด <60 วัน/ASAP",
+  "สไลด์ 30 ลายมือ 79 'Tx. Kasai ASAP within 60 d' ใต้ Todani = จดผิดที่ (เรื่อง BA) → choledochal cyst ตอบ cyst excision + cholecystectomy + Roux-en-Y HJ เท่านั้น",
+  "สไลด์ 26 ลายมือ 79 'DISIDA ไม่ควรทำถ้าอายุ <60 วัน' ขัด flowchart ที่แปะในหน้าเดียวกัน (<60 วัน → DISIDA · >60 วัน → IOC) → ยึด flowchart",
+  "สไลด์ 26 ลายมือ 79 ใส่ 'prominent hepatic a.' ในท้าย GB ghost triad — จริง ๆ ghost triad = GB เล็ก/ยาว <1.9 cm + mucosal lining ไม่ครบ + ผนังไม่เรียบ (hepatic artery โต เป็น sign แยก) → อย่าถามว่าเป็นส่วนของ triad",
+  "สไลด์ 22 'spontaneous descent 3–12 months' — AUA/EAU: ลงเองส่วนใหญ่ภายใน 6 เดือน (corrected) หลังนั้นไม่ลง → refer ที่ 6 เดือน ผ่า 6–18 เดือน",
+  "สไลด์ 21 US 'adjunct' / KCMH ทำทุกราย — AUA ไม่แนะนำ imaging ก่อน refer → คำตอบ: ไม่จำเป็น routine · non-palpable → diagnostic laparoscopy",
+  "สไลด์ 20 ลายมือ 78 'geminatorum' = gubernaculum · สไลด์ 33 'Cholangiocarnioma' สะกดผิด",
+  "P51 incarcerated hernia initial management (taxis แล้วผ่า 24–48 ชม.) ไม่มีในสไลด์ตรง ๆ — ความรู้ปี 4 จาก take-home 'knowing the initial management'"
+ ],
+ "report": {
+  "pages_without_question": [],
+  "under": [],
+  "over": [],
+  "dist": {
+   "A": 20,
+   "B": 20,
+   "C": 20,
+   "D": 20,
+   "E": 20
+  },
+  "trick": 14,
+  "short": 33
+ }
 }

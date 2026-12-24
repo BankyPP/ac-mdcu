@@ -145,7 +145,7 @@ function initWard(w){
   /* Round I/O: every code (L / R / T / N) always listed by number ascending within its kind — L02 < L07.1 < L10 < L99.03 · R00 < R00.A < R00.C < R01 (letter sub-codes, 16 Nov 2026) · R01 < R22 · T01 < T03 (also orders "รวมตามเรื่อง" and Specialty-round lists) */
   ioSortW(W);
   W.byLec={};
-  W.UNIT.forEach(Lc=>{W.byLec[Lc.id]=Lc;Lc.QB.forEach((q,i)=>{q.unit=Lc.id;q.n=q.n||i+1;q.id="U"+q.n;q.set=Lc.short||Lc.title;q.ro="Unit";q.uid="U|"+Lc.id+"|"+q.n;W.byU[q.uid]=q;});
+  W.UNIT.forEach(Lc=>{W.byLec[Lc.id]=Lc;Lc.QB.forEach((q,i)=>{q.unit=Lc.id;q.n=q.n||i+1;q.id="U"+q.n;q.set=Lc.short||Lc.title;q.ro="Unit";q.uid="U|"+(Lc.key||Lc.id)+"|"+q.n;/* Lc.key = the chapter code before a renumbering (24 Dec 2026): saved answers stay with their chapter */W.byU[q.uid]=q;});
     /* question numbers follow the slides (user 19 Dec 2026, every chapter): Lc.ord = questions in slide/topic order, shown as U1, U2, … in that order ·
        q.n / q.uid stay the file's own number, so progress, notes and history are untouched (QB order is kept too — the _x answer file matches by position) */
     Lc.ord=uOrdOf(Lc);Lc.ord.forEach((q,k)=>{q.id="U"+(k+1);});});
@@ -156,7 +156,7 @@ function uOrdOf(Lc){const Q=Lc.QB;if(Array.isArray(Lc.slideOrd)&&Lc.slideOrd.len
     Q.forEach((q,i)=>{if(!got.has(q)){const prev=i?o.indexOf(Q[i-1]):-1;o.splice(prev+1,0,q);got.add(q);}});return o;}
   return uSlideOrd(Q).map(i=>Q[i]);}
 /*UORD>*/
-/* slide order of a Unit chapter from each question's q.src ("L28 … · หน้า 4, 5 · …", "ไฟล์ A หน้า 1·3 + ไฟล์ B หน้า 2", "สไลด์หน้า 2 + ชีท อ.พรเทพ หน้า 3") ·
+/* slide order of a Unit chapter from each question's q.src ("L26 … · หน้า 4, 5 · …", "ไฟล์ A หน้า 1·3 + ไฟล์ B หน้า 2", "สไลด์หน้า 2 + ชีท อ.พรเทพ หน้า 3") ·
    reference file = the slides (no label / "สไลด์" / ไฟล์ A), else the most-cited file · pages of other files are placed on the slides' page scale through
    questions that cite both · key = earliest page cited · same key → the file's own order · no page → stays right after the question before it */
 function uPages(src){const s=String(src||"").replace(/\([^()]*\)/g," "),out=[];

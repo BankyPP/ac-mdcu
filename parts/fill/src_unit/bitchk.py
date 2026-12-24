@@ -1,4 +1,4 @@
-# ตรวจความยาวรายบรรทัด (บทเรียน L30): summary 7 bullet ≥ 65 · variants 4 ≥ 75 · interp ≥ 120 · trap ≥ 110 · opinion ≥ 160 · why ≥ 550 → ต้องได้ BITS 0 · python3 parts/fill/src_unit/bitchk.py parts/fill/l31_r01.json
+# ตรวจความยาวรายบรรทัด (บทเรียน L99.05): summary 7 bullet ≥ 65 · variants 4 ≥ 75 · interp ≥ 120 · trap ≥ 110 · opinion ≥ 160 · why ≥ 550 → ต้องได้ BITS 0 · python3 parts/fill/src_unit/bitchk.py parts/fill/l99.06_r01.json
 import json,re,sys
 T=lambda x:len(re.sub(r'<[^>]+>','',x).replace('&lt;','<').replace('&gt;','>').replace('&amp;','&').replace('&#8203;',''))
 bad=0

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""ประกอบ data_subspe/unit_<L>.js สำหรับบทที่เขียนใหม่ทั้งบท (L24, L29 · 28 พ.ย./7 ธ.ค. 2026)
+"""ประกอบ data_subspe/unit_<L>.js สำหรับบทที่เขียนใหม่ทั้งบท (L24, L27 · 28 พ.ย./7 ธ.ค. 2026)
 ข้อ = parts/fill/<l>_r*.json (สร้างด้วย parts/<l>_common.py) · ans/tags กำหนดล่วงหน้าใน parts/<L>_orig.json (จาก parts/PLAN_<L>.json)
 python3 parts/asm_unit.py L24 [--partial]   (รันจาก root ของ repo) · --partial = ใส่เฉพาะข้อที่เขียนแล้ว"""
 import glob,json,re,sys

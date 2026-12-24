@@ -17,7 +17,7 @@ const SPC_KN={R:"Resource (R)",T:"Textbook (T)",N:"โน้ตวอร์ด (
 function spcUnits(wid,ty){wid=wid||ward;const W=WARDS[wid],o=[],ioR=new Set();
   ioD(wid,ty||"MCQ").forEach(d=>{if(!["R","T","N","L"].includes(d.kind))return;if(d.kind==="R"||d.kind==="T")ioR.add(d.code);
     (d.pages||[]).forEach(p=>{const t=ioPlain(p.html);if(!t)return;
-      o.push({key:"p:"+p.id,id:p.id,kind:d.kind,code:d.kind==="N"?"N":d.code,doc:d.kind==="N"?"โน้ตวอร์ด":d.title,title:p.title,topics:(p.topics&&p.topics.length)?p.topics:["อื่น ๆ"],rev:+p.rev||1,text:t.slice(0,9000)});});});
+      o.push({key:"p:"+(p.sk||p.id),id:p.sk||p.id,kind:d.kind,code:d.kind==="N"?"N":d.code,doc:d.kind==="N"?"โน้ตวอร์ด":d.title,title:p.title,topics:(p.topics&&p.topics.length)?p.topics:["อื่น ๆ"],rev:+p.rev||1,text:t.slice(0,9000)});});});
   [["R",resOf(W)],["T",txtOf(W)]].forEach(([K,L_])=>L_.forEach(r=>{if(!resPts(r).length||(r.code&&ioR.has(r.code)))return;
     const tp=[].concat(r.tags||[]);if(r.topic&&!tp.includes(r.topic))tp.push(r.topic);
     o.push({key:(K==="T"?"t:":"r:")+(r.code||"")+"|"+r.title,kind:K,code:r.code||K,doc:r.title,title:r.title,topics:tp.length?tp:["อื่น ๆ"],rev:1,text:"- "+resPts(r).join("\n- ")});}));
@@ -63,7 +63,7 @@ function spcScore(A,q,i){const R_=A.run||(A.run={n:0,r:0,byT:{},t0:now()}),ok=i=
 function spcSharedSel(L_){const A=spcA(),S=A.sel;if(S.all)return L_;const keys=new Set(spcPool().map(u=>u.key));if(!keys.size)return [];
   return L_.filter(x=>keys.has(x.q.srcKey)||(x.q.spcT||[]).some(t=>S.T.includes(t)));}
 /* explanation: the file and the lines that answer this question + a link to that Round I/O page */
-function spcSrcBox(q){return `<div class="spcsrc"><div class="spch">📄 ที่มาในไฟล์ของวอร์ด: <b>${esc(q.srcRes||"ไฟล์ของวอร์ด")}</b></div>${q.quote?`<div class="spcq">${q.quote}</div>`:""}${q.conflict?`<div class="spcwarn">⚠ ${q.conflict}</div>`:""}${q.srcPage&&ioAll().some(x=>x.p.id===q.srcPage)?`<a class="linkbtn" href="${ioHref("p",q.srcPage)}">เปิดหน้านี้ใน Round I/O →</a>`:""}</div>`;}
+function spcSrcBox(q){return `<div class="spcsrc"><div class="spch">📄 ที่มาในไฟล์ของวอร์ด: <b>${esc(q.srcRes||"ไฟล์ของวอร์ด")}</b></div>${q.quote?`<div class="spcq">${q.quote}</div>`:""}${q.conflict?`<div class="spcwarn">⚠ ${q.conflict}</div>`:""}${q.srcPage&&ioAll().some(x=>(x.p.sk||x.p.id)===q.srcPage)?`<a class="linkbtn" href="${ioHref("p",ioAll().find(x=>(x.p.sk||x.p.id)===q.srcPage).p.id)}">เปิดหน้านี้ใน Round I/O →</a>`:""}</div>`;}
 function spcSelTxt(wid){const A=spcA(wid),S=A.sel;if(S.all)return "สุ่มจากทุกเรื่อง"+(S.L?" (รวม L)":"");
   const us=spcAvail(wid).filter(u=>S.U.includes(u.key)),a=S.T.slice(0,3).concat(us.slice(0,3-Math.min(3,S.T.length)).map(u=>u.kind==="N"?u.title:u.code));
   const n=S.T.length+us.length;return n?a.join(", ")+(n>a.length?` และอีก ${n-a.length}`:""):"ยังไม่ได้เลือก";}

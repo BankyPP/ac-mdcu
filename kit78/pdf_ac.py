@@ -4,8 +4,8 @@
 import json,base64,sys,os
 R=os.path.dirname(os.path.dirname(os.path.abspath(__file__)))+'/'
 D=json.load(open(sys.argv[1]));title,out,keys=sys.argv[2],os.path.abspath(sys.argv[3]),sys.argv[4:]
-s=open(R+'parts/pdf_L28.py',encoding='utf-8').read()
-ns={'__name__':'x','__file__':R+'parts/pdf_L28.py'}
+s=open(R+'parts/pdf_L26.py',encoding='utf-8').read()
+ns={'__name__':'x','__file__':R+'parts/pdf_L26.py'}
 F='/tmp/fs/'
 i=s.index('def ff(');j=s.index("h=[f'<html>");ns.update(json=json,base64=base64,os=os,F=F);exec(s[i:j],ns)
 css,sec,L=ns['css'].replace('page-break-inside:auto','page-break-inside:avoid'),ns['sec'],'ABCDEFGH'

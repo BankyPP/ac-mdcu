@@ -15,7 +15,7 @@ function ioTopics(wid){const m=new Map();ioAll(wid).forEach(x=>((x.p.topics&&x.p
   Object.keys(ioMerged(wid)).forEach(t=>{if(!m.has(t))m.set(t,[]);});return m;}
 function ioSeenS(){const P=P_();return P.ioSeen||(P.ioSeen={});}
 const ioRev=p=>+p.rev||1;
-function ioNewP(p){return (ioSeenS()[p.id]||0)<ioRev(p);}
+function ioNewP(p){return (ioSeenS()[p.sk||p.id]||0)<ioRev(p);}
 function ioNewT(t,xs){const M=ioMerged()[t];return M?(ioSeenS()["T:"+t]||0)<(+M.rev||1):xs.some(x=>ioNewP(x.p));}
 function ioNewD(d){return (d.pages||[]).some(ioNewP);}
 function ioNewK(k){if(k==="M"){for(const [t,xs] of ioTopics())if(ioNewT(t,xs))return true;return false;}return ioD().filter(d=>d.kind===k).some(ioNewD);}
@@ -53,7 +53,7 @@ function rIO(){const a=(location.hash||"").replace(/^#\/?/,"").split("/").slice(
   else if(K==="p"){const x=ioAll().find(y=>y.p.id===a[1]);if(!x){go(ward+"/io");return;}const {d,p,i}=x,ps=d.pages||[],one=ps.length===1,KN=IO_K.find(y=>y[0]===d.kind)||["","ไฟล์"];
     h+=back(one?ioHref(d.kind):ioHref("d",d.code),one?KN[1]:`${d.code} ${d.title}`)+`<div class="iohead"><span class="iocode">${esc(d.code)}${one?"":` · ${i+1}/${ps.length}`}</span><h1 class="h2">${esc(p.title)}</h1><p class="sub" style="margin:0">${esc(d.title)}${p.upd?` · อัปเดต ${ioDate(p.upd)}`:""}${(p.topics||[]).length?` · ${p.topics.map(t=>`<a href="${ioHref("t",t)}">${esc(t)}</a>`).join(", ")}`:""}</p></div>${ioLegend(d)}<div class="iobody">${ioRich(p.html,p)}</div>${ioRefs(p)}`;
     h+=`<div class="ionav">${i>0?`<a class="btn ghost" href="${ioHref("p",ps[i-1].id)}">‹ ${esc(ps[i-1].title)}</a>`:"<span></span>"}${i<ps.length-1?`<a class="btn primary" href="${ioHref("p",ps[i+1].id)}">${esc(ps[i+1].title)} ›</a>`:`<a class="btn" href="${one?ioHref(d.kind):ioHref("d",d.code)}">กลับรายการ</a>`}</div>`;
-    ioMark([[p.id,ioRev(p)]]);}
+    ioMark([[p.sk||p.id,ioRev(p)]]);}
   else if(K==="M"){const TP=[...ioTopics()];h+=back(ioHref(),"Round I/O")+`<h1 class="h2">รวมตามเรื่อง</h1><p class="sub" style="margin:0 0 10px">ทุก L / R / T / N ของเรื่องเดียวกันอยู่ในหน้าเดียว</p>`;
     h+=TP.length?`<div class="iolist">`+TP.map(([t,xs])=>ioRow(ioHref("t",t),"",t,`${[...new Set(xs.map(x=>x.d.code))].join(" · ")||"สรุปรวม"} · ${xs.length} หัวข้อย่อย`,ioNewT(t,xs))).join("")+`</div>`:`<div class="empty">ยังไม่มีเนื้อหา</div>`;}
   else if(K==="t"){const t=a[1],xs=ioTopics().get(t);if(!xs){go(ward+"/io/M");return;}const M=ioMerged()[t];
@@ -61,7 +61,7 @@ function rIO(){const a=(location.hash||"").replace(/^#\/?/,"").split("/").slice(
     if(M)h+=`<div class="iobody">${ioRich(M.html)}</div>`;
     if(xs.length){h+=`<div class="iotoc"><b>ในหน้านี้</b>${xs.map((x,j)=>`<button type="button" class="linkbtn" data-iojump="ios${j}">${esc(x.d.code)} · ${esc(x.p.title)}</button>`).join("")}</div>`;
       h+=xs.map((x,j)=>`<section class="iosec" id="ios${j}"><h2 class="iosrc"><span class="iocode">${esc(x.d.code)}</span> ${esc(x.p.title)} <a class="iosrcl" href="${ioHref("p",x.p.id)}">เปิดหน้าเดี่ยว →</a></h2>${ioLegend(x.d)}<div class="iobody">${ioRich(x.p.html,x.p)}</div>${ioRefs(x.p)}</section>`).join("");}
-    ioMark((M?[["T:"+t,+M.rev||1]]:[]).concat(xs.map(x=>[x.p.id,ioRev(x.p)])));}
+    ioMark((M?[["T:"+t,+M.rev||1]]:[]).concat(xs.map(x=>[x.p.sk||x.p.id,ioRev(x.p)])));}
   else{go(ward+"/io");return;}
   h+=`</div>`;$("main").innerHTML=h;ioRefsWire();
   document.querySelectorAll("[data-iojump]").forEach(b=>b.onclick=()=>{const el=$(b.dataset.iojump);if(el)el.scrollIntoView({block:"start"});});}

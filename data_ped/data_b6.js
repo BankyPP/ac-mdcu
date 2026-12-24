@@ -303,7 +303,7 @@ A_({orig:"x6",page:16,page2:"-",tg:["Endocrinology","Neonatology","Emergency & C
  stem:"A 2-week-old infant with known congenital adrenal hyperplasia (salt-wasting type) presents with lethargy, poor feeding, and jitteriness. Capillary blood glucose is 37 mg/dL, serum sodium is 124 mEq/L, and potassium is 6.8 mEq/L. Intravenous access has been obtained. Which of the following is the most appropriate initial management?",
  gray:"(แถวท้ายตาราง ไม่มีเลขข้อ) เด็ก 2 week มีอาการ symptomatic hypoglycemia DTX / 37% CAH Na ต่ำ initial management — F. 25% dextrose G. Hydrocortisone",
  opts:["25% dextrose 2 mL/kg intravenous push","Intravenous stress-dose hydrocortisone","Oral fludrocortisone","Intravenous 3% sodium chloride","Intravenous insulin with dextrose"],
- ans:1,key:NK,
+ ans:0,key:NK,
  interp:"Adrenal crisis ในทารก CAH + <b>symptomatic hypoglycemia</b>",
  why:"Adrenal crisis ต้องได้ <b>stress-dose hydrocortisone IV (50–100 mg/m²)</b> โดยด่วน ร่วมกับ IV NSS bolus และ<b>แก้ hypoglycemia ด้วย D10W 2 mL/kg</b> (ทารกใช้ 10% dextrose เท่านั้น) — cortisol จำเป็นต่อ gluconeogenesis และ hemodynamics, hydrocortisone ขนาดสูงแก้ Na/K ได้ด้วย; 25% dextrose hyperosmolar เกินไปสำหรับทารก",
  wrong:["Dextrose ความเข้มข้น 25% ไม่ใช้ในทารก (ระคายหลอดเลือด, rebound) — ให้ D10W 2 mL/kg แทน","Fludrocortisone oral ใช้ maintenance","3% NaCl ใช้ใน hyponatremia ที่มีชัก/สมองบวม — ที่นี่ใช้ NSS + steroid","Insulin ไม่เหมาะเมื่อมี hypoglycemia"],

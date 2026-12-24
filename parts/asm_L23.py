@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """ประกอบ data_subspe/unit_L23.js (Subspe)
-ข้อที่เขียนใหม่ (แบบ 78/Gen Sx ตามต้นแบบ L28/L05) อยู่ใน parts/fill/l23_r*.json (dict "n" → ข้อเต็ม · สร้างด้วย parts/l23_common.py)
+ข้อที่เขียนใหม่ (แบบ 78/Gen Sx ตามต้นแบบ L26/L05) อยู่ใน parts/fill/l23_r*.json (dict "n" → ข้อเต็ม · สร้างด้วย parts/l23_common.py)
 ข้อที่ยังไม่ทำใหม่ใช้ของเดิมจาก parts/L23_orig.json (สำเนาไฟล์เดิมก่อนทำใหม่ 26 พ.ย. 2026)
 python3 parts/asm_L23.py   (รันจาก root ของ repo)"""
 import glob,json,re
@@ -46,7 +46,7 @@ done=sorted(Q)
 dist={}
 for q in QB: k='ABCDE'[q['ans']]; dist[k]=dist.get(k,0)+1
 head=f'''/* Unit round — L23 Burns · term (ผู้ใช้สั่ง 23 พ.ย. 2026) · 200 ข้อ ตามแผนครอบคลุม parts/PLAN_L23.json (84 ประเด็น: สไลด์ 60 + ชีท 24)
-   ทำใหม่ทั้งเฉลยแบบ 78/Gen Sx ตามต้นแบบ L28/L05 (ผู้ใช้สั่ง 26 พ.ย. 2026 · เริ่ม 27 พ.ย. 2026) · ทำใหม่แล้ว {len(done)}/200 · ประกอบด้วย parts/asm_L23.py จาก parts/fill/l23_r*.json + parts/L23_orig.json
+   ทำใหม่ทั้งเฉลยแบบ 78/Gen Sx ตามต้นแบบ L26/L05 (ผู้ใช้สั่ง 26 พ.ย. 2026 · เริ่ม 27 พ.ย. 2026) · ทำใหม่แล้ว {len(done)}/200 · ประกอบด้วย parts/asm_L23.py จาก parts/fill/l23_r*.json + parts/L23_orig.json
    case-based ทุกข้อ · คำตอบ A–E ละ 40 · kimg = img/l23_p<N>.jpg (สไลด์) + img/l23s_p<N>.jpg (ชีท อ.อภิชัย · N = เลขหน้าที่พิมพ์) · notes = parts/notes_L23_pages.py */
 '''
 U={k:v for k,v in orig.items() if k!='QB'}|{"QB":QB}

@@ -1,33 +1,35 @@
-"""helper สร้างข้อ Unit L27 แบบ 78/Gen Sx (ต้นแบบ L28) — ไฟล์สไลด์เดียว (jodx78 · 68 หน้า)
+"""helper สร้างข้อ Unit L27 แบบ 78/Gen Sx (ต้นแบบ L26)
 from l27_common import mk, save · mk(Q, n, pages, stem=…, opts=[…], interp=…, why=…, wrong={…}, trap=…, summary=[…], opinion=…, mnemonic=…, guide=…, variants=[…])
-pages = เลขหน้าสไลด์ (int) · ans/tags จาก parts/L27_orig.json (PLAN) · notes/kimg/src จาก parts/notes_L27_pages.py · ห้ามใช้หน้า 12 (❌)"""
+pages = เลขสไลด์ (int 1–42) — แต่ละสไลด์ได้รูป 2 ไฟล์ (79: l27h_pN · 78: l27_pN) + notes ตัวพิมพ์ + ลายมือทั้งสองไฟล์ · ans/tags จาก parts/L27_orig.json (PLAN)"""
 import json, os, sys
 R = os.path.dirname(os.path.dirname(os.path.abspath(__file__))) + '/'
 sys.path.insert(0, R + 'parts')
 from notes_L27_pages import PG
 O = {q['n']: q for q in json.load(open(R + 'parts/L27_orig.json', encoding='utf-8'))['QB']}
-STAR = {6, 8, 16, 20, 28, 62}
 def notes(pages):
     out = []
     for p in pages:
-        t, im, hw = PG[p]
+        t, im, h78, h79 = PG[p]
         out.append(f'สไลด์หน้า {p} — ตัวพิมพ์: {t}')
         if im: out.append(f'รูปในสไลด์หน้า {p}: {im}')
-        out.append(f'ลายมือ/ไฮไลต์หน้า {p}: {hw}')
-    st = [p for p in pages if p in STAR]
-    out.append('สัญลักษณ์คณะ: ไม่มีสัญลักษณ์ที่พิมพ์มากับสไลด์ · ' + (f'ดาวแดงวาดมือ (จุดเน้นในไฟล์) ที่หน้า {", ".join(map(str, st))}' if st else 'หน้าที่อ้างไม่มีดาววาดมือ'))
+        out.append(f'ลายมือ/ไฮไลต์ไฟล์ 79 หน้า {p}: {h79}')
+        out.append(f'ลายมือ/ไฮไลต์ไฟล์ 78 หน้า {p}: {h78}')
+    fac = any('สัญลักษณ์คณะ' in (PG[p][2] or '') + (PG[p][3] or '') for p in pages)
+    out.append('สัญลักษณ์คณะ: ตามที่ระบุในลายมือ/ไฮไลต์ของหน้าข้างบน' if fac else 'สัญลักษณ์คณะ: ไม่มีในหน้าที่อ้าง')
     return '<br>'.join(out)
+def kimg(pages):
+    k = []
+    for p in pages: k += [f'l27h_p{p}', f'l27_p{p}']
+    return k
 def src(pages):
-    hw = any(not PG[p][2].startswith('ไม่มีลายมือ') for p in pages)
-    kinds = 'ตัวพิมพ์' + (' + ลายมือ + ไฮไลต์' if hw else '') + (' + รูป' if any(PG[p][1] for p in pages) else '')
-    st = [p for p in pages if p in STAR]
-    return f'L27 Cerebrovascular Disease · สไลด์หน้า {", ".join(map(str, pages))} · ' + (f'ดาวแดงวาดมือหน้า {", ".join(map(str, st))}' if st else 'ไม่มีสัญลักษณ์คณะ') + f' · {kinds}'
+    fac = any('สัญลักษณ์คณะ' in (PG[p][2] or '') + (PG[p][3] or '') for p in pages)
+    kinds = 'ตัวพิมพ์ + ลายมือ/ไฮไลต์ (ไฟล์ 79 + 78)' + (' + รูป' if any(PG[p][1] for p in pages) else '')
+    return f'L27 Common problems in Pediatric Surgery · สไลด์หน้า {", ".join(map(str, pages))} (รูปไฟล์ 79 + ไฟล์ 78) · {"มีสัญลักษณ์คณะ (ดู notes)" if fac else "ไม่มีสัญลักษณ์คณะ"} · {kinds}'
 def mk(Q, n, pages, **f):
     o = O[n]
-    assert 12 not in pages, (n, 'หน้า 12 ❌')
     assert len(f['opts']) == 5
     q = {'stem': f['stem'], 'opts': f['opts'], 'ans': o['ans'], 'notes': notes(pages),
-         'kimg': [f'l27_p{p}' for p in pages], 'src': src(pages), 'tags': o['tags']}
+         'kimg': kimg(pages), 'src': src(pages), 'tags': o['tags']}
     for k in ('interp', 'why', 'wrong', 'trap', 'summary', 'opinion', 'mnemonic', 'guide', 'variants'):
         q[k] = f[k]
     a = o['ans']; L = [len(x) for x in q['opts']]

@@ -1,6 +1,6 @@
 (function(){
 /* Pediatrics MDCU77 RoD — PD77DQ + PD77DK · ไฟล์ recall จัดตามระบบ (ไม่มีเลขข้อรวม) → orig = "บท.ข้อ" (บทอยู่ใน data_ped/chapters.js) · ไฟล์นี้: บท 1–10 */
-const LT="ABCDE",KS=" (คีย์ในไฟล์ Key 77D by Vchakarn RoA)",NK="ไม่มีเฉลยในไฟล์ (เฉลยโดย Claude)";
+const LT="ABCDE",KS=" (คีย์ในไฟล์ Key 77D)",NK="ไม่มีเฉลยในไฟล์ (เฉลยโดย Claude)";
 const KN={"1.1":2,"2.2":2,"2.3":2,"2.4":2,"2.5":2,"4.2":2,"5.2":2,"5.3":2,"6.1":2,"6.2":2,"6.3":3,"7.1":4,"7.5":3,"7.7":2,"8.1":2,"8.4":2,"8.6":2,"10.2":2};
 const KI=n=>Array.from({length:KN[n]||1},(_,j)=>"kp77d_"+n.replace(".","-")+(j?"_"+"bcd"[j-1]:""));
 const D_=o=>{const q=Object.assign({set:"MDCU77",ro:"RoD",file:"PD77DQ",kfile:"PD77DK",opinion:"",mnemonic:"",notes:"",trap:""},o);
@@ -274,7 +274,7 @@ D_({orig:"7.5",page:6,page2:22,k:1,tg:["Neonatology","Emergency & Critical care"
  stem:"A 3-kg term female infant develops tachypnea and cyanosis immediately after birth. She was born by cesarean section because of a prolapsed cord, with Apgar scores of 6 and 4. Polyhydramnios was noted. Examination reveals cyanosis, a barrel-shaped thorax, intercostal and subcostal retractions, grunting, coarse crackles in the right lung, and a grade 2/6 systolic ejection murmur at the mid chest. What is the most likely diagnosis?",
  gray:"Neonatology 5. a 3-kg term female infant develops tachypnea and cyanosis immediately after birth. She is born by cesarean section due to a prolapsed cord with Apgar scores 6,4. Polyhydramnios is noted... — a. Intestinal obstruction b. Tension pneumothorax c. Severe perinatal asphyxia d. CDH e. Complex cyanotic heart disease",
  opts:["Intestinal obstruction","Tension pneumothorax","Severe perinatal asphyxia","Congenital diaphragmatic hernia","Complex cyanotic heart disease"],
- ans:2,key:"C"+KS,
+ ans:3,flag:"⚠ คำตอบเว็บต่างจากคีย์ — คีย์ในไฟล์ตอบ C (severe perinatal asphyxia) เว็บตอบ D (CDH)",key:"C"+KS,
  interp:"Cord prolapse + Apgar ต่ำลง + หลายระบบ (ปอด: crackles/hyperinflation, หัวใจ: murmur จาก transient myocardial ischemia/TR) = <b>severe perinatal asphyxia</b>",
  why:"Asphyxia → aspiration (ขี้เทา/น้ำคร่ำ) ทำให้ crackles, barrel chest (air trapping), PPHN → cyanosis; myocardial dysfunction → TR murmur — CDH มักมี scaphoid abdomen, หัวใจถูกดัน, breath sound ลดข้างเดียว ไม่ใช่ crackles; tension pneumothorax: เสียงหายใจหายข้างเดียว",
  wrong:["Polyhydramnios ชวน แต่ไม่อธิบายอาการหายใจทันที","ไม่มี breath sound หายข้างเดียว/trachea shift","(คำตอบ)","CDH: scaphoid abdomen, หัวใจเลื่อน, bowel sounds ในอก","Murmur 2/6 ไม่จำเพาะ; ปัจจัยเสี่ยง asphyxia ชัดกว่า"],

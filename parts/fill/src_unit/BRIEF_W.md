@@ -1,9 +1,9 @@
-# งานเขียนเฉลย Unit round Subspe (L22 Skin / L23 Burns) ใหม่ทั้งข้อ — มาตรฐาน "แบบ 78 / Gen Sx / L28" ที่ผู้ใช้อนุมัติ "เป๊ะ ๆ 100%"
+# งานเขียนเฉลย Unit round Subspe (L22 Skin / L23 Burns) ใหม่ทั้งข้อ — มาตรฐาน "แบบ 78 / Gen Sx / L26" ที่ผู้ใช้อนุมัติ "เป๊ะ ๆ 100%"
 ห้ามแตะ git · ห้ามแก้ไฟล์อื่นนอกจากไฟล์ของ batch คุณ (สคริปต์ /home/claude/h/u/w/<L>_rNN.py + ผลลัพธ์ parts/fill/<l>_rNN.json + ถ้าต้องถอดหน้าเพิ่ม parts/notes_pg/<L>/w_rNN.json)
 ทำงานใน /home/claude/ac-mdcu · **เขียนไฟล์ด้วย bash heredoc (cat > file <<'PYEOF' … PYEOF) เท่านั้น** — Write tool เคยตัดไฟล์กลางสตริง
 
 ## อ่านก่อนเริ่ม (ครั้งเดียว)
-1. ต้นแบบที่ผู้ใช้อนุมัติ: `parts/fill/l28_q02.json` ข้อ 12 และ 20 · `parts/fill/l22_r01.json` ข้อ 2 — เลียนแบบความลึก น้ำเสียง โครงทุกช่อง
+1. ต้นแบบที่ผู้ใช้อนุมัติ: `parts/fill/l26_q02.json` ข้อ 12 และ 20 · `parts/fill/l22_r01.json` ข้อ 2 — เลียนแบบความลึก น้ำเสียง โครงทุกช่อง
 2. `/home/claude/h/u/FACTS.md` — ข้อเท็จจริงที่ผู้ตรวจยืนยันแล้ว ห้ามเขียนขัด
 3. `parts/l22_common.py` หรือ `parts/l23_common.py` (helper mk/save)
 
