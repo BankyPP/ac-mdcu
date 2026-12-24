@@ -2,7 +2,7 @@ import sys;sys.path.insert(0,'parts/sigyne/y6');from mk6 import *
 S('SI134|Ro404|23','SI133|Ro402|24',
  tail="ไฟล์ Key 404 ไฮไลต์ C พร้อมเหตุผล <b>“non-invasive, ทำง่าย, เร็ว”</b>",
  interp="หลัง total hysterectomy <b>1 สัปดาห์</b> กลับบ้านแล้วมี<b>ปัสสาวะไหลทางช่องคลอดตลอดเวลา</b> = สงสัย genitourinary fistula — ถามการตรวจแรกที่ยืนยันรูรั่วและบอกตำแหน่งได้",
- wrong=dict(E="Urodynamic study วัด<b>แรงดันและการทำงานของ detrusor กับหูรูด</b> ไม่ได้หารูรั่ว — จะถูกถ้าเป็นหญิง 58 ปี เล็ดทั้งตอนไอและปวดเร่ง เคยทำ sling แล้วไม่หาย ต้องแยก<b>ชนิดการเล็ด</b>ก่อนผ่าซ้ำ"),
+ wrong=dict(D="IVP เห็น ureter และไตจึงช่วยหา <b>ureteral injury</b> แต่ต้องฉีดสี ได้รังสี และอาจไม่เห็นรูเล็ก จึงเป็นขั้นที่สอง — จะถูกถ้าเป็นหญิงหลังตัดมดลูกที่ dye test <b>เปื้อนส้มไม่เปื้อนฟ้า</b>",E="Urodynamic study วัด<b>แรงดันและการทำงานของ detrusor กับหูรูด</b> ไม่ได้หารูรั่ว — จะถูกถ้าเป็นหญิง 58 ปี เล็ดทั้งตอนไอและปวดเร่ง เคยทำ sling แล้วไม่หาย ต้องแยก<b>ชนิดการเล็ด</b>ก่อนผ่าซ้ำ"),
  opinion="เห็นด้วยกับคำตอบ C <b>ความมั่นใจสูง</b> — ตรงคีย์ทั้งสองไฟล์ของ Ro404 · สไลด์ 3-swab test ที่แปะไว้แปลผลต่างจากสีส้ม–ฟ้าเล็กน้อย คือดูว่า <b>swab ชั้นไหนเปื้อนหรือเปียก</b> แต่ใช้หลักเดียวกัน")
 R('SI134|Ro404|23',k1="ลายมือ: ไม่มี (คำอธิบายสีเทาเป็นตัวพิมพ์) · ไฮไลต์แดงช้อย C Dye test ช้อยเดียว · รูป/สไลด์ที่แปะ: 1) ภาพวาดเชิงกรานตัดข้าง วงแดงชื่อ Uterovesical fistula, Vesicovaginal fistula, Urethrovaginal fistula · 2) สไลด์ “Methylene blue test — 3 swab test (Vaginal Gauze test)”: Three separate sponge swabs are placed into the vagina one above the another · The bladder is then filled with a coloured agent such as methylene blue through a rubber catheter, and patient asked to do some exertional manuevers and then the swabs are removed after 10 mins. · 3) สไลด์ “Result of 3 swab test”: 1. Discolouration of topmost or middle swab → vesicovaginal fistula 2. Uppermost swab wetting but not discolouration → Ureterovaginal fistula 3. Discolouration of lower most swab but upper two swabs remain dry → Urethrovaginal fistula พร้อมภาพประกอบ 3 แบบ",
  k2="ไฟล์ Sum 404 ไฮไลต์เหลืองช้อย C Dye test ช้อยเดียว · ไม่มีลายมือ ไม่มีรูปแปะ")
@@ -72,7 +72,7 @@ S('SI124|Ro407–408|13',m,
  opinion="เห็นด้วยกับคำตอบ B <b>ความมั่นใจสูง</b> — ใช้ความรู้นี้ต่อได้ในห้องคลอด คือเลือก<b>เครื่องมือช่วยคลอดเมื่อมีข้อบ่งชี้</b> และให้ฝึกขมิบหลังคลอด รอบนี้ไม่มีบันทึกรุ่นพี่ ความมั่นใจมาจากกลไกและตำราโดยตรง")
 
 S('SI134|Ro403|6','SI132|Ro406|26',
- tail="Key 403 ติ๊ก A แต่จดข้าง C ว่า <b>“ข้อสอบเก่า 133 ตอบข้อนี้”</b> ส่วนไฟล์รวมไฮไลต์ C",
+ tail="Key 403 ติ๊ก A แต่จดข้าง C ว่า <b>“ข้อสอบเก่า 133 ตอบข้อนี้”</b> ไฟล์รวมไฮไลต์ C",
  interp="หญิง<b>เล็ดเวลาจาม</b>ร่วมกับ <b>urgency และ frequency</b> → มีทั้งอาการฝั่งหูรูดและฝั่ง detrusor — ถามชื่อโรคที่ครอบคลุมทั้งสองกลุ่ม ไม่ใช่อธิบายเพียงอาการแรกที่เห็น",
  wrong=dict(
   A="Stress incontinence อธิบายการเล็ดตอนจามได้ แต่<b>ไม่อธิบาย urgency และ frequency</b> ซึ่งมาจาก detrusor — จะถูกถ้าเป็นหญิง 42 ปี P2 เล็ดเฉพาะตอน<b>จามหรือยกของ</b> ปัสสาวะวันละ 6 ครั้ง กลั้นได้นาน",

@@ -9,6 +9,7 @@
 const {load,items}=require('./sumlib');
 const [dir,typeA,only]=process.argv.slice(2);const type=String(typeA||'').toUpperCase();
 if(!dir||!['MCQ','MEQ','OSCE'].includes(type)){console.log('usage: node tools/sumcheck.js <ward dir> <MCQ|MEQ|OSCE> [tag]');process.exit(1);}
+const STYS=(require('./sumlib').wardCfg(dir).meqStyles||[['case'],['sa']]).map(x=>x[0]);
 const W=load(dir),its=items(W,type),byKey={};let bad=0;const err=m=>{bad++;console.log('  ✗ '+m);};
 const dupK={};its.forEach(o=>{if(byKey[o.key])dupK[o.key]=1;byKey[o.key]=o;});
 Object.keys(dupK).forEach(k=>err(`duplicate item key in the bank: ${k} (two questions share set|ro|orig — give one a distinct orig)`));
@@ -23,14 +24,14 @@ W.SUMM[type].filter(s=>s.vw&&(!only||s.tag===only)).forEach(s=>{const tg=o=>s.vw
 const S=W.SUMM[type].filter(s=>!s.vw&&(!only||s.tag===only)),seenTag={};
 S.forEach(s=>{console.log(`${s._file}: tag "${s.tag}"`);
   if(!s.tag||!s.title||!Array.isArray(s.groups))return err('needs tag, title and groups[]');
-  const tk=s.tag+'|'+(s.style||'');if(s.style&&!['case','sa'].includes(s.style))err('style must be "case" or "sa"');
+  const tk=s.tag+'|'+(s.style||'');if(s.style&&!STYS.includes(s.style))err('style must be one of '+STYS.join(' / '));
   if(seenTag[tk])err(`tag "${s.tag}"${s.style?' style '+s.style:''} also in ${seenTag[tk]}`);seenTag[tk]=s._file;
   const ids=new Set(),cov=new Set();let nsec=0;
   s.groups.forEach((g,gi)=>{if(!g.title||!Array.isArray(g.sections)||!g.sections.length)err(`group ${gi+1} needs title and sections[]`);
     (g.sections||[]).forEach(x=>{nsec++;const where=`section "${x.title||x.id}"`;
       if(!x.id||!x.title)err(`${where} needs id and title`);if(ids.has(x.id))err(`${where}: id "${x.id}" repeated`);ids.add(x.id);
       if(!Array.isArray(x.members)||!x.members.length)err(`${where} has no members`);
-      (x.members||[]).forEach(m=>{if(!byKey[m])err(`${where}: member "${m}" is not in the Service round`);else if(s.style&&byKey[m].sty!==s.style)err(`${where}: member "${m}" is ${byKey[m].sty==='sa'?'short answer':'case'} but this file is style ${s.style}`);else cov.add(m);});
+      (x.members||[]).forEach(m=>{if(!byKey[m])err(`${where}: member "${m}" is not in the Service round`);else if(s.style&&byKey[m].sty!==s.style)err(`${where}: member "${m}" is ${byKey[m].sty} but this file is style ${s.style}`);else cov.add(m);});
       ['asked','pattern'].forEach(f=>{if(!Array.isArray(x[f])||!x[f].length)err(`${where} needs ${f}[]`);});
       ['flow','kw','ddx','pearls'].forEach(f=>{if(x[f]!==undefined&&!Array.isArray(x[f]))err(`${where}: ${f} must be an array`);});
       if(type==='OSCE'||s.style==='case')['flow','kw'].forEach(f=>{if(!Array.isArray(x[f])||!x[f].length)err(`${where} needs ${f}[] (${type==='OSCE'?'OSCE':'MEQ case'})`);});

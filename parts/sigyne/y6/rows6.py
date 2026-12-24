@@ -16,7 +16,7 @@ def find(f,pages,nums,xmax,end=None,lab=None,sh=None):
         j=next((k for k in range(i,len(L)) if re.match(r'^%d\s*\.?(\s|$|\D)'%n,L[k][2]) and re.match(r'^%d\s*\.'%n,L[k][2]) or (k>=i and L[k][2]==str(n))),None) if True else None
         j=None
         for k in range(i,len(L)):
-            if re.match(r'^%d\s*\.'%n,L[k][2]) or L[k][2]==str(n): j=k;break
+            if 'านวน' not in L[k][2] and (re.match(r'^%d\s*\.'%n,L[k][2]) or L[k][2]==str(n)): j=k;break
         if j is None: st.append(None);print('none',f,n);continue
         st.append(L[j]);i=j+1
     e=end and next((l for l in L if re.search(end,l[2]) and (l[0],l[1])>(st[-1][0],st[-1][1])),None)
