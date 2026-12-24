@@ -1,0 +1,277 @@
+[
+ {
+  "set": "MDCU77",
+  "ro": "RoC",
+  "file": "O77CQ",
+  "kfile": "O77CK",
+  "page": 5,
+  "page2": 5,
+  "orig": "6",
+  "stem": "A 42-year-old premenopausal woman undergoes total abdominal hysterectomy for a presumed uterine myoma. The final pathology report reveals leiomyosarcoma. What is the next appropriate management?",
+  "gray": "มีก้อนในท้อง Dx ว่าเป็น Myoma, ผ่า TAH เสร็จส่งเนื้อ Patho บอกว่าเป็น LMS. Next appropriate management — A. MRI or CT whole abdomen B. BSO C. BSO with LND D. Adjuvant chemo E. Adjuvant radio",
+  "opts": [
+   "MRI or CT of the whole abdomen",
+   "Bilateral salpingo-oophorectomy",
+   "Bilateral salpingo-oophorectomy with lymph node dissection",
+   "Adjuvant chemotherapy",
+   "Adjuvant radiotherapy"
+  ],
+  "ans": 0,
+  "key": "A MRI or CT whole abdomen (คีย์ในไฟล์ Key 77C เขียน \"A?\")",
+  "notes": "คีย์: \"A?\" · แปะตำรานรีเวชวิทยา เล่ม 3 หน้า 944: การรักษาหลักของ LMS คือตัดมดลูกโดยไม่ให้เนื้องอกแตก ตัดปีกมดลูกในวัยหมดระดูหรือเมื่อโรคออกนอกมดลูก การเก็บรังไข่ก่อนหมดระดูไม่เพิ่มการกลับเป็นซ้ำ (โรคไปรังไข่ราวร้อยละ 5) เลาะต่อมน้ำเหลืองไม่เปลี่ยนการรอดชีวิต (ไปต่อมน้ำเหลืองร้อยละ 5–11) · แปะบทความ มช.: ฉายแสงลดกลับเป็นซ้ำเฉพาะที่แต่ไม่เพิ่มการรอดชีวิต และใน LMS ยังไม่ชัด เคมีบำบัด (doxorubicin หรือ docetaxel/gemcitabine) ใช้ในระยะลุกลามหรือกลับเป็นซ้ำ ตอบสนองร้อยละ 27–36 · หมายเหตุในคีย์: ถ้าจะตอบว่ารักษาอย่างไรต่อต้องรู้อายุ วัยหมดระดู และการกระจายของโรค · เว็บเติมอายุ 42 ปีและ premenopausal",
+  "tp": "Uterine & endometrial disease",
+  "tg": [
+   "Uterus & endometrium",
+   "Onco"
+  ],
+  "flag": "⚠ คีย์ใส่เครื่องหมาย ? และไฟล์ไม่บอกอายุ — เว็บเติมว่ายังไม่หมดระดู",
+  "kimg": [
+   "kob77c_6"
+  ]
+ },
+ {
+  "set": "MDCU77",
+  "ro": "RoC",
+  "file": "O77CQ",
+  "kfile": "O77CK",
+  "page": 5,
+  "page2": "-",
+  "orig": "6.1",
+  "stem": "A 42-year-old premenopausal woman undergoes total abdominal hysterectomy for a presumed uterine myoma. The final pathology report reveals low-grade endometrial stromal sarcoma confined to the uterus. What is the next appropriate management?",
+  "gray": "เหมือนข้อบน แต่ dx เป็น ESS — เปลี่ยนช้อย A เป็น reassure (ช้อยอื่นเหมือนข้อบน: BSO / BSO with LND / Adjuvant chemo / Adjuvant radio)",
+  "opts": [
+   "Reassurance",
+   "Bilateral salpingo-oophorectomy",
+   "Bilateral salpingo-oophorectomy with lymph node dissection",
+   "Adjuvant chemotherapy",
+   "Adjuvant radiotherapy"
+  ],
+  "ans": 1,
+  "key": "ไม่มีเฉลยในไฟล์ (เฉลยโดย Claude)",
+  "notes": "แถวนี้ไม่มีเลขข้อและไม่มีในไฟล์คีย์ · ผู้จดบอกแค่ว่าโจทย์เหมือนข้อ LMS และช้อย A เปลี่ยนเป็น reassure · เว็บเติมว่าเป็นชนิด low-grade อยู่แค่มดลูก และอายุ 42 ปียังไม่หมดระดู",
+  "tp": "Uterine & endometrial disease",
+  "tg": [
+   "Uterus & endometrium",
+   "Onco"
+  ],
+  "flag": "⚠ ไฟล์ไม่บอก grade และไม่มีคีย์ — เว็บเติมว่า low-grade ซึ่งเป็นชนิดที่พบบ่อยกว่า"
+ },
+ {
+  "set": "MDCU77",
+  "ro": "RoC",
+  "file": "O77CQ",
+  "kfile": "O77CK",
+  "page": 6,
+  "page2": "-",
+  "orig": "6.2",
+  "stem": "Which regimen is recommended at King Chulalongkorn Memorial Hospital for medical abortion?",
+  "gray": "ยาทำแท้งที่แนะนำในจุฬา — Mifepristone + Misoprostol",
+  "opts": [
+   "Mifepristone + Misoprostol",
+   "Misoprostol",
+   "Methotrexate + Misoprostol",
+   "Mifepristone + Methotrexate",
+   "Oxytocin + Misoprostol"
+  ],
+  "ans": 0,
+  "key": "ไม่มีเฉลยในไฟล์ (เฉลยโดย Claude) — ผู้จดใส่คำตอบไว้: Mifepristone + Misoprostol",
+  "notes": "แถวนี้ไม่มีเลขข้อและไม่มีในไฟล์คีย์ · ผู้จดเขียนคำตอบไว้ในช่องตัวเลือก \"Mifepristone + Misoprostol\" · ช้อย B–D ใช้ตามข้อเดียวกันของปี 76 Rotate B ช้อย E เติมเอง",
+  "tp": "Contraception & abortion",
+  "tg": [
+   "Abortion"
+  ]
+ },
+ {
+  "set": "MDCU77",
+  "ro": "RoC",
+  "file": "O77CQ",
+  "kfile": "O77CK",
+  "page": 6,
+  "page2": "-",
+  "orig": "6.3",
+  "stem": "Which of the following correctly describes the order of development of secondary sexual characteristics in girls?",
+  "gray": "เรียง 2ry sexual characteristic — นม หน่าว/เต่า สูงmax นม",
+  "opts": [
+   "Breast budding, pubic hair, beginning of growth spurt, menarche",
+   "Breast budding, pubic hair, peak height velocity, menarche",
+   "Pubic hair, menarche, breast budding, peak height velocity",
+   "Peak height velocity, breast budding, menarche, pubic hair",
+   "Menarche, breast budding, pubic hair, peak height velocity"
+  ],
+  "ans": 1,
+  "key": "ไม่มีเฉลยในไฟล์ (เฉลยโดย Claude) — ผู้จดใส่คำตอบไว้: นม หน่าว/เต่า สูงmax นม",
+  "notes": "แถวนี้ไม่มีเลขข้อและไม่มีในไฟล์คีย์ · ผู้จดเขียนลำดับ \"นม หน่าว/เต่า สูงmax นม\" คำว่า \"นม\" ตัวสุดท้ายน่าจะพิมพ์ผิดจาก \"เมนส์\" · ช้อย A, B ใช้ตามข้อเดียวกันของปี 76 Rotate B (คีย์ปี 76 ไฮไลต์ breast budding → pubic hair → maximum growth spurt → menarche) ช้อย C–E เติมเอง",
+  "tp": "Puberty, amenorrhea & menopause",
+  "tg": [
+   "Reproductive endocrinology"
+  ],
+  "flag": "⚠ คำสุดท้ายในไฟล์เขียน \"นม\" ซึ่งน่าจะหมายถึงเมนส์ — เว็บตีความตามข้อเดียวกันของปี 76"
+ },
+ {
+  "set": "MDCU77",
+  "ro": "RoC",
+  "file": "O77CQ",
+  "kfile": "O77CK",
+  "page": 6,
+  "page2": 5,
+  "orig": "7",
+  "stem": "A pregnant woman is found to have alpha-0 thalassemia trait. Which of the following results in her husband would be of most concern for severe thalassemia in the fetus?",
+  "gray": "เมียมีผลเลือด thal เป็น Alpha 0 thalassemia trait ถามว่าผัวเป็นเลือดแบบไหนถึงน่ากังวล — A. HbH B. Alpha + thal trait C. Beta thal",
+  "opts": [
+   "HbH disease",
+   "Alpha-plus thalassemia trait",
+   "Beta-thalassemia trait",
+   "HbE trait",
+   "Homozygous HbE"
+  ],
+  "ans": 0,
+  "key": "A HbH (คีย์ในไฟล์ Key 77C)",
+  "notes": "คีย์: A · คำอธิบายในคีย์: ภรรยาเป็น α0 thal trait \"แสดงว่ามีจีโนไทป์เป็น --/-α\" ถ้าจะ concern ต้องเป็นสามีที่มีอัลลีล -- เช่น HbH disease ซึ่งจับคู่กับ -- ของภรรยาแล้วทารกเป็น Hb Bart’s hydrops fetalis ได้ · จีโนไทป์ในคีย์คลาด α0 trait คือ --/αα ส่วน --/-α คือ HbH disease · ช้อย D, E เติมเอง",
+  "tp": "Anemia & thalassemia in pregnancy",
+  "tg": [
+   "Anemia & thalassemia",
+   "Prenatal genetics"
+  ],
+  "kimg": [
+   "kob77c_7"
+  ]
+ },
+ {
+  "set": "MDCU77",
+  "ro": "RoC",
+  "file": "O77CQ",
+  "kfile": "O77CK",
+  "page": 6,
+  "page2": "-",
+  "orig": "7.1",
+  "stem": "A couple attends antenatal care for thalassemia counseling. DNA testing shows that the husband has the 3.7-kb alpha-globin gene deletion on both chromosomes, and the wife has alpha-0 thalassemia trait. Their beta-globin results are normal. What is the most appropriate next step?",
+  "gray": "ผลตรวจเลือด Alpha thal ผัวเป็น -3.7 kB ทั้งสอง chromosome ส่วนผลของเมียมี Alpha 0 thal trait ถามว่าต้องทำไรต่อ — ไม่ต้องทำไร ไม่ได้มี chance เป็น thal major (ผล Beta น่าจะปกติดี)",
+  "opts": [
+   "No prenatal diagnosis, routine antenatal care",
+   "Amniocentesis for fetal DNA analysis",
+   "Cordocentesis for fetal hemoglobin typing",
+   "Serial ultrasonography for hydrops fetalis",
+   "Counseling for termination of pregnancy"
+  ],
+  "ans": 0,
+  "key": "ไม่มีเฉลยในไฟล์ (เฉลยโดย Claude) — ผู้จดใส่คำตอบไว้: ไม่ต้องทำไร ไม่ได้มี chance เป็น thal major",
+  "notes": "แถวนี้ไม่มีเลขข้อและไม่มีในไฟล์คีย์ · ผู้จดเขียนคำตอบ \"ไม่ต้องทำไร ไม่ได้มี chance เป็น thal major (ผล Beta น่าจะปกติดี)\" · ช้อย B–E เติมเอง และเติมว่าผล β-globin ปกติ",
+  "tp": "Anemia & thalassemia in pregnancy",
+  "tg": [
+   "Anemia & thalassemia",
+   "Prenatal genetics"
+  ]
+ },
+ {
+  "set": "MDCU77",
+  "ro": "RoC",
+  "file": "O77CQ",
+  "kfile": "O77CK",
+  "page": 6,
+  "page2": 5,
+  "orig": "8",
+  "stem": "An HIV-positive pregnant woman at 37+3 weeks of gestation presents with labor pain. She has had no antenatal care and has never taken antiretroviral drugs. The cervix has just begun to dilate and the membranes are intact. Her viral load is unknown. What is the most appropriate management?",
+  "gray": "HIV+ preg woman GA 37+3 มาด้วยเจ็บครรภ์คลอด ปากมดลูกเริ่มเปิด (จำไม่ได้ว่าน้ำเดินยัง) ไม่เคยฝากครรภ์มาก่อนเลย ถามว่าทำไงดี — A. IV Zidovudine + c/s B. IV zidovudine + Vg delivery C. Oral AZT + c/s D. Oral AZT + Vg delivery",
+  "opts": [
+   "IV zidovudine and cesarean section",
+   "IV zidovudine and vaginal delivery",
+   "Oral zidovudine and cesarean section",
+   "Oral zidovudine and vaginal delivery",
+   "Tocolysis until the viral load is available"
+  ],
+  "ans": 0,
+  "key": "A IV Zidovudine + c/s (คีย์ในไฟล์ Key 77C ไม่ได้ใส่ตัวอักษร เขียนว่าให้ AZT IV แล้วไป C/S)",
+  "notes": "คีย์: ช่องเฉลยเว้นว่าง · คำอธิบาย: ให้ยาต้านเร็วสุด + AZT 600 mg IV ครั้งเดียว; คนที่ไม่เคย ANC และยังไม่เจ็บครรภ์ควรนัดผ่าคลอดที่ 38 สัปดาห์; \"แต่คนนี้มีเจ็บครรภ์แล้ว แต่ไม่ทราบ viral load เลยคิดว่าไป c/s เถอะ\" · แปะตาราง 4.10 และ 4.11 ของแนวทาง HIV ไทย: นัดผ่าที่ 38 สัปดาห์เมื่อ VL ≥1,000 ที่ 36 สัปดาห์ ได้ยา <4 สัปดาห์หรือไม่เคยได้ยา หรือไม่เคยฝากครรภ์; ถ้าเจ็บครรภ์และน้ำเดินแล้ว ผ่าฉุกเฉินตามข้อบ่งชี้ทางสูติ ประโยชน์กันเชื้อไม่ชัดและเพิ่มภาวะแทรกซ้อนหลังคลอด; เลี่ยงเจาะน้ำคร่ำ · เว็บเติมว่าน้ำยังไม่เดิน ไม่เคยได้ยา ไม่ทราบ VL และเติมช้อย E",
+  "tp": "Infections in pregnancy",
+  "tg": [
+   "Infection in pregnancy",
+   "Operative delivery"
+  ],
+  "flag": "⚠ ผู้จดจำไม่ได้ว่าน้ำเดินหรือยัง — เว็บเติมว่าน้ำยังไม่เดิน (ถ้าน้ำเดินหรือ active labor แล้ว ประโยชน์ของ C/S ไม่ชัด)",
+  "kimg": [
+   "kob77c_8",
+   "kob77c_8b"
+  ]
+ },
+ {
+  "set": "MDCU77",
+  "ro": "RoC",
+  "file": "O77CQ",
+  "kfile": "O77CK",
+  "page": 6,
+  "page2": "-",
+  "orig": "8.1",
+  "stem": "How should the bladder be prepared before transabdominal ultrasonography (TAS) and transvaginal ultrasonography (TVS)?",
+  "gray": "TAS, TVS bladder ควรเตรียมก่อนทำยังไง — TAS - full bladder, TVS - empty bladder",
+  "opts": [
+   "TAS: full bladder, TVS: empty bladder",
+   "TAS: full bladder, TVS: full bladder",
+   "TAS: empty bladder, TVS: empty bladder",
+   "TAS: empty bladder, TVS: full bladder",
+   "TAS: any condition, TVS: any condition"
+  ],
+  "ans": 0,
+  "key": "ไม่มีเฉลยในไฟล์ (เฉลยโดย Claude) — ผู้จดใส่คำตอบไว้: TAS - full bladder, TVS - empty bladder",
+  "notes": "แถวนี้ไม่มีเลขข้อและไม่มีในไฟล์คีย์ · ผู้จดเขียนคำตอบ \"TAS - full bladder, TVS - empty bladder\" · ช้อย B–E ใช้ชุดเดียวกับข้อนี้ของปี 76 Rotate B",
+  "tp": "Gynecologic anatomy",
+  "tg": [
+   "Anatomy"
+  ]
+ },
+ {
+  "set": "MDCU77",
+  "ro": "RoC",
+  "file": "O77CQ",
+  "kfile": "O77CK",
+  "page": 6,
+  "page2": 6,
+  "orig": "9",
+  "stem": "What is the embryonic origin of the external genitalia in both males and females, giving rise to the penis and the clitoris?",
+  "gray": "Embryonic origin of external genitalia of both male and female — A. Genital tubercle B. Genital fold C. Genital ridge D. Genital eminence",
+  "opts": [
+   "Genital tubercle",
+   "Genital fold",
+   "Genital ridge",
+   "Genital eminence",
+   "Müllerian tubercle"
+  ],
+  "ans": 0,
+  "key": "A Genital tubercle (คีย์ในไฟล์ Key 77C)",
+  "notes": "คีย์: A · คำอธิบายในคีย์: A genital tubercle = ต้นกำเนิดของ external genitalia ทั้งสองเพศ (penis / clitoris); B genital fold = ด้านล่างของ penis และ scrotum / labia minora; C genital ridge = gonads; D genital eminence = ไม่ใช่ศัพท์มาตรฐาน บางครั้งใช้แทน genital tubercle · ที่คีย์รวม scrotum ไว้กับ fold คลาด (scrotum มาจาก labioscrotal swelling) · เว็บเติมท้ายโจทย์ว่าให้กำเนิด penis และ clitoris เพื่อให้มีคำตอบเดียว และเติมช้อย E",
+  "tp": "Gynecologic anatomy",
+  "tg": [
+   "Anatomy"
+  ],
+  "kimg": [
+   "kob77c_9"
+  ],
+  "flag": "⚠ external genitalia มาจากหลายโครงสร้าง — เว็บเติมคำว่า penis และ clitoris ให้เหลือคำตอบเดียวตามคีย์"
+ },
+ {
+  "set": "MDCU77",
+  "ro": "RoC",
+  "file": "O77CQ",
+  "kfile": "O77CK",
+  "page": 6,
+  "page2": "-",
+  "orig": "9.1",
+  "stem": "A pregnant woman at 37 weeks of gestation has a blood pressure of 170/110 mmHg and develops a generalized seizure. She is not in labor, and the cervical os is closed. What is the most appropriate management?",
+  "gray": "คนท้องอายุครรภ์เยอะ Os close ความดันสูง แล้วก็มีชัก ทำไงดี — MgSO4 stabilize for 2-4 hr then emer c/s",
+  "opts": [
+   "Magnesium sulfate, stabilize for 2 to 4 hours, then cesarean section",
+   "Immediate cesarean section before maternal stabilization",
+   "Magnesium sulfate, then expectant management until labor begins",
+   "Diazepam, then cesarean section once the seizure stops",
+   "Labetalol alone, then brain CT before any other treatment"
+  ],
+  "ans": 0,
+  "key": "ไม่มีเฉลยในไฟล์ (เฉลยโดย Claude) — ผู้จดใส่คำตอบไว้: MgSO4 stabilize for 2-4 hr then emer c/s",
+  "notes": "แถวนี้ไม่มีเลขข้อและไม่มีในไฟล์คีย์ · ผู้จดเขียนคำตอบ \"MgSO4 stabilize for 2-4 hr then emer c/s\" · เว็บเติมอายุครรภ์ 37 สัปดาห์ ความดัน 170/110 ไม่เจ็บครรภ์ และช้อย B–E",
+  "tp": "Hypertensive disorders in pregnancy",
+  "tg": [
+   "Hypertension in pregnancy",
+   "Operative delivery"
+  ],
+  "flag": "⚠ ไฟล์ไม่บอกอายุครรภ์และช้อยอื่น — ถ้ามีช้อย MgSO4 แล้วชักนำคลอด ACOG และ RTCOG ไม่บังคับว่าต้องผ่าคลอด"
+ }
+]
