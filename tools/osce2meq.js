@@ -8,7 +8,7 @@ function osce2meq(W,cfg,MT){
   L.forEach(q=>{let b=base(q);if(c[b]>1)b+='@p'+q.page;if(seen[b])b+='~'+(++seen[b]);else seen[b]=1;q.hk=b;   /* key เดิมของสรุป High-yield */
     if(!q.ukey){let u='OS|'+q.set+'|'+q.file+'|'+q.page+'|'+q.orig;if(su[u])u+='#'+(++su[u]);else su[u]=1;q.ukey=u;}});
   const split=t=>String(t||'').split('|').filter(Boolean),mv=[],it={};
-  L.filter(q=>!q.ex).forEach(q=>{const e=(MT.T||{})[q.hk]||(MT.T||{})[base(q)];q.mst=1;q.xt=[e?e[0]:q.topic||'spot'];if(!e)q.noTag=1;q.topic=q.xt[0];
+  L.filter(q=>!q.ex).forEach(q=>{const e=(MT.T||{})[q.hk]||(MT.T||{})[base(q)];q.mst=1;q.xt=[e?e[0]:q.topic||'spot'];if(!e)q.noTag=1;q.topic=q.xt[0];const np=(MT.NP||{})[q.hk];if(np)q.np=np;
     let k=0;(Array.isArray(q.parts)&&q.parts.length?q.parts:[{subs:q.subs||[]}]).forEach(p=>(p.subs||[]).forEach(s=>{s.tags=e?split(Array.isArray(e[1])?e[1][k]:e[1]):[];k++;it[q.hk+'#'+k]={x:q.xt[0],t:s.tags,rot:q.set+' '+(q.ro||'')};}));mv.push(q);});
   W.MQ=W.MQ||[];mv.forEach(q=>W.MQ.push(q));W.OS=L.filter(q=>q.ex);
   if(!W.SUMM||!(MT.HY||[]).length)return;

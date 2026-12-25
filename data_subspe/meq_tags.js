@@ -3,6 +3,8 @@
    SEC  เรื่องใน sum_osce_*.js ("<tag เดิม>:<id>") → tag medical (เรื่องนั้นขึ้นใต้ tag เหล่านี้ใน High-yield MEQ แบบแยกตามเรื่อง)
    TWIN เรื่องเดียวกันที่เคยเขียนสรุปแยกไว้ในสองหัวข้อ → รวมเป็นเรื่องเดียวใน High-yield MEQ
    ข้อใหม่ที่ไม่มีอาจารย์ใน osce_b*.js ต้องเพิ่มบรรทัดใน T ด้วย (ไม่มี = node tools/sumcheck.js data_subspe MEQ จะเตือน) */
+/* NP   ข้อที่ต้องใช้รูป/ของจริงแต่ไม่มีทั้งรูปและคำบรรยาย → กล่องเทาใน High-yield MEQ (25 ธ.ค. 2026) · 1 = ทุกข้อย่อย, [k] = ข้อย่อยที่ k */
+MT.NP={"MDCU79|RoC|4":[2],"MDCU75|RoD|8":1,"MDCU74|RoA|11":1,"MDCU74|RoD|1":1,"MDCU71|RoB|6":1};
 MT.T={
 "MDCU67|RoA|4":["img",["Breast","Breast","Breast|Onco","Breast|Onco"]],
 "MDCU67|RoA|5":["img","Uro"],
