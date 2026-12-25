@@ -2717,6 +2717,7 @@ function sheet(){
   const W=W_(),P=P_(),p=ph();statLabels(["ทำแล้ว","ถูก","ความแม่น"]);
   {const cc=$("chChips");if(cc){cc.hidden=true;cc.innerHTML="";}}
   {const tl=$("tgLine");if(tl){tl.hidden=true;tl.innerHTML="";}}
+  {const pc=$("pkChips");if(pc){pc.hidden=true;pc.innerHTML="";}}
   if(view==="exam"||view==="lrev")return legSheet();
   if(isAIV()||view==="admq")return admSheet();
   if(view==="mq")return mqSheet();
@@ -2801,7 +2802,7 @@ function rows(list,empty){
 }
 /* sliding chip rows in the answer sheet (sets / Ro, chapters, MEQ parts): re-rendering after a tap keeps the row exactly where it was —
    never jumps back to the left or to the first selected chip (user 14 Nov 2026, every ward, every site); only a fresh open centres the first selected chip */
-function chipCenter(el){if(!el||el.hidden)return;const on=[...el.querySelectorAll('[aria-pressed="true"]')].find(b=>!["set","ch","sms","smp"].some(k=>b.dataset[k]==="all"));el.scrollLeft=on?on.offsetLeft-el.offsetLeft-el.clientWidth/2+on.offsetWidth/2:0;}
+function chipCenter(el){if(!el||el.hidden)return;const on=[...el.querySelectorAll('[aria-pressed="true"]')].find(b=>!["set","ch","sms","smp","pk"].some(k=>b.dataset[k]==="all"));el.scrollLeft=on?on.offsetLeft-el.offsetLeft-el.clientWidth/2+on.offsetWidth/2:0;}
 function chipRowKeep(el,k){if(!el)return;const S=sheet._sx||(sheet._sx={});if(k in S)el.scrollLeft=S[k];else if($("overlay").classList.contains("open")){chipCenter(el);S[k]=el.scrollLeft;}
   el.onscroll=()=>{S[k]=el.scrollLeft;};el.onwheel=e=>{if(Math.abs(e.deltaY)>Math.abs(e.deltaX)){el.scrollLeft+=e.deltaY;e.preventDefault();}};}
 function openS(){pqSus();sheet._sx={};sheet();$("overlay").classList.add("open");[["setChips","set"],["chChips","ch"]].forEach(([id,k])=>{const el=$(id);if(el&&!el.hidden&&el.children.length){chipCenter(el);sheet._sx[k]=el.scrollLeft;}});const c=document.querySelector(".srow.cur,.crow.cur");if(c)c.scrollIntoView({block:"center"});$("closeSheet").focus();}
