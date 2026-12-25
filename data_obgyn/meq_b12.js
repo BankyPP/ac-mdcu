@@ -513,7 +513,7 @@ C({page:5, page2:5, orig:"4 (วัยรุ่น)", title:"Adolescent with abd
        ["เหตุผล|เพราะ|reason|because|เพื่อ|→|ดู|ประเมิน|r/o|rule out"]]}
    ]},
    {info:`The patient has never had a menstrual period. She has had similar lower abdominal pain for the past 3–4 months, lasting 2–3 days each month.`, igray:"4.2 ไม่เคยมีประจำเดือน ปวดลักษณะแบบนี้มานานแล้ว 3-4 เดือน เดือนละ 2-3 วัน", subs:[
-    {gray:"4.2 (ตาราง: ซักประวัติ / ให้เหตุผล 12 แถว)", tags:["gyn","repro"], q:"4.2 What further history would you take from this patient? Give the reason for each question. (Answer in the table: History | Reason)", marks:6,
+    {gray:"4.2 (ตาราง: ซักประวัติ / ให้เหตุผล 13 แถว)", tags:["gyn","repro"], q:"4.2 What further history would you take from this patient? Give the reason for each question. (Answer in the table: History | Reason)", marks:6,
      ctx:"วัยรุ่นหญิง (ไม่ทราบอายุ) ยังไม่เคยมีประจำเดือน ปวดท้องน้อยแบบเดียวกันมา 3–4 เดือน เป็นรอบเดือนละ 2–3 วัน (cyclic pelvic pain with primary amenorrhea)",
      qx:"ซักประวัติเพิ่มเพื่อหาสาเหตุของ primary amenorrhea ร่วมกับปวดท้องเป็นรอบ — แยก outflow obstruction จาก gonadal/ hypothalamic–pituitary cause พร้อมเหตุผล",
      rubric:"<b>ได้</b>: ซักครบ ≥ 7–8 ข้อพร้อมเหตุผล — อายุ/พัฒนาการทางเพศ (breast, pubic hair, ประจำเดือนแม่/พี่สาว), ลักษณะ cyclic pain, อาการ obstruction (ปัสสาวะไม่ออก/ท้องผูก/ก้อน), ประวัติผ่าตัด/ฉายรังสี/เคมีบำบัด (gonadal damage), การเจริญเติบโต/ความสูง, โรคเรื้อรัง/น้ำหนัก/ออกกำลัง/ความเครียด (functional hypothalamic), อาการ hyperandrogen/galactorrhea/ไทรอยด์, ประวัติเพศสัมพันธ์/ตั้งครรภ์, ประวัติครอบครัว/ความผิดปกติของไต-กระดูก · <b>บางส่วน</b>: ครบ 4–6 ข้อ · <b>ไม่ได้</b>: ≤ 3 ข้อ",

@@ -1603,8 +1603,14 @@ function hsStatus(type,it){const P=P_(),p=ph();
   if(!r||!mqSubDone(it.q,it.s,r))return "todo";const g=r.g?r.g[it.s._i]:undefined;return g===2?"ok":g===1?"half":g===0?"no":"done";}
 function hsProg(type,its){let d=0,w=0;its.forEach(o=>{const t=hsStatus(type,o);if(t!=="todo")d++;if(t==="half"||t==="no")w++;});return {d,w,n:its.length};}
 const hsProgTxt=p=>`<span class="sprog${p.n&&p.d===p.n&&!p.w?" full":""}">ทำแล้ว ${p.d}/${p.n}${p.w?` · <b class="sw">ไม่แม่น ${p.w}</b>`:""}</span>`;
-function hsRef(type,o){const ss=hsStatus(type,o),q=o.q,lab=type==="MCQ"?"ข้อ "+q.id:esc(mqNum(q))+"."+(o.s._i+1);
-  return `<button class="ref s-${ss}" type="button" data-hsu="${esc(q.uid)}" data-hsp="${o.s?o.s._p:""}" title="${esc(hsRot(q))} — ${HS_STN[ss]}"><span class="si">${HS_ICON[ss]}</span>${lab}<small>${esc(hsShortRot(q))}</small></button>`;}
+/* กรอบ/กล่องบอกสถานะรูป — เฉพาะ High-yield MEQ ของวอร์ดที่ตั้ง config "hyPic" (Subspe Sx MDCU, ผู้ใช้สั่ง 25 ธ.ค. 2026)
+   y เหลือง = มีรูปจริง · b น้ำตาลเข้ม = รูปหายแต่มีคำบรรยายแทนรูป (imgAlt) · f ฟ้า = ไม่ต้องใช้รูปก็ตอบได้ · x เทาทั้งกล่อง = ต้องใช้รูป/ของจริงแต่ไม่มีทั้งรูปและคำบรรยาย (รายชื่อ MT.NP ใน meq_tags.js → q.np)
+   ข้อที่ทำแล้วคงสีพื้นและเครื่องหมายสถานะเดิม เปลี่ยนแค่กรอบ */
+const HS_PIC={y:"มีรูป",b:"ไม่มีรูป มีคำบรรยายแทน",f:"ไม่ต้องใช้รูป ตอบได้",x:"ไม่มีทั้งรูปและคำบรรยาย ตอบไม่ได้"};
+const hsPicOn=type=>type==="MEQ"&&!!(W_()&&W_().cfg&&W_().cfg.hyPic);
+function hsPic(o){const q=o.q,n=q.np;if(osHasPic(q))return "y";if(n===1||(Array.isArray(n)&&n.includes(o.s._i+1)))return "x";return q.imgAlt?"b":osNeedsImg(q)?"x":"f";}
+function hsRef(type,o){const pk=hsPicOn(type)?hsPic(o):"";const ss=hsStatus(type,o),q=o.q,lab=type==="MCQ"?"ข้อ "+q.id:esc(mqNum(q))+"."+(o.s._i+1);
+  return `<button class="ref s-${ss}${pk?" pk-"+pk:""}" type="button" data-hsu="${esc(q.uid)}" data-hsp="${o.s?o.s._p:""}" title="${esc(hsRot(q))} — ${HS_STN[ss]}${pk?" · "+HS_PIC[pk]:""}"><span class="si">${HS_ICON[ss]}</span>${lab}<small>${esc(hsShortRot(q))}</small></button>`;}
 function hsOpenRef(type,u,pi){HS_RET={w:ward,t:type};if(type==="MCQ")return openQ(u);
   const P=P_();P.type=type;mqVset({r:"service",set:"all",style:"all",status:"all",tg:Object.assign({},mqS().v.tg,{on:false})});mqOpen(u,pi===""||pi==null?undefined:+pi,"service");}
 /* ▶ ทำโจทย์เซตนี้ (ผู้ใช้สั่ง 10 ธ.ค. 2026, ทวทว): ปุ่มในแต่ละเรื่อง (หัวข้อย่อย) — เอาเฉพาะข้อที่โชว์ในเรื่องนั้นมาทำต่อกันเป็นเซต
@@ -1739,7 +1745,7 @@ function rHySum(type){HS_CUR=type;HS_RET=null;
   let h=`<div class="mqv hysum"><div class="whead"><h1 class="h2">สรุป High-yield · ${TN}</h1><a href="#/${esc(ward)}">กลับหน้าวอร์ด</a></div>`;
   if(!its.length){h+=`<div class="empty">ยังไม่มีข้อสอบ ${type} ในวอร์ดนี้ — สรุปจะขึ้นเองเมื่อเพิ่มข้อสอบเก่าเข้า Service round</div></div>`;$("main").innerHTML=h;return;}
   h+=`<div class="sum-head"><div class="tl-h">สรุปแนวข้อสอบ ${TN} จากคลังทั้งหมด</div><p class="hint">รวบรวมทุกเรื่องที่เคยออกใน ${nQ} ${caseW}${type==="MCQ"?"":` ${its.length} ข้อย่อย`} จาก ${nR} rotation (เฉพาะข้อสอบเก่าใน Service round) แยกตาม ${TOP.length} หัวข้อ → กลุ่ม → เรื่อง${nSec?` (${nSec} เรื่อง)`:""} · rotation = ชุดข้อสอบ (รุ่น + rotation) ที่เรื่องนั้นเคยออก · สถานะข้อเป็นของ Phase ${ph()} · แตะเลขข้อเพื่อไปทำข้อนั้น</p>
-    <p class="hint slegend">สถานะข้อ: <span class="ref s-todo"><span class="si">○</span>ยังไม่ทำ</span> <span class="ref s-ok"><span class="si">✓</span>${type==="MCQ"?"ถูก":"ได้เต็ม"}</span>${type==="MCQ"?"":` <span class="ref s-half"><span class="si">◐</span>บางส่วน</span>`} <span class="ref s-no"><span class="si">✗</span>${type==="MCQ"?"ผิด":"ไม่ได้"}</span>${type==="MCQ"?"":` <span class="ref s-done"><span class="si">●</span>ยังไม่ให้คะแนน</span>`}</p>
+    <p class="hint slegend">สถานะข้อ: <span class="ref s-todo"><span class="si">○</span>ยังไม่ทำ</span> <span class="ref s-ok"><span class="si">✓</span>${type==="MCQ"?"ถูก":"ได้เต็ม"}</span>${type==="MCQ"?"":` <span class="ref s-half"><span class="si">◐</span>บางส่วน</span>`} <span class="ref s-no"><span class="si">✗</span>${type==="MCQ"?"ผิด":"ไม่ได้"}</span>${type==="MCQ"?"":` <span class="ref s-done"><span class="si">●</span>ยังไม่ให้คะแนน</span>`}</p>${hsPicOn(type)?`<p class="hint slegend">กรอบ: ${["y","b","f","x"].map(k=>`<span class="ref s-todo pk-${k}">${HS_PIC[k]}</span>`).join(" ")}</p>`:""}
     ${STY?`<div class="chips hssty">${HSS.map(([k,n])=>`<button class="chip" type="button" data-hssty="${k}" aria-pressed="${sty===k}">${n}${k==="case"&&((W.SUMM||{}).MEQ||[]).some(x=>x.dz)?" · รายโรค":""} <span class="cnt">${ALL.filter(o=>o.sty===k).length} ข้อย่อย</span></button>`).join("")}</div>`:""}
     ${VW?`<div class="tl-h">แยกตาม</div><div class="chips hssty">${HS_VW.map(([k,n])=>`<button class="chip" type="button" data-hsvw="${k}" aria-pressed="${vw===k}">${n}</button>`).join("")}</div>`:""}
     <div class="sum-tools"><button class="chip" type="button" id="hsOpenAll">เปิดทั้งหมด</button><button class="chip" type="button" id="hsCloseAll">ปิดทั้งหมด</button></div></div>`;

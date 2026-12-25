@@ -95,7 +95,7 @@ C(Object.assign({page:3, orig:"7.2", stem:"A 35-year-old woman at 39 weeks of ge
   S({sub:{tags:["labor"], marks:2, ctx:"GA 39 wk: soft, anterior, 2 cm, 80%, station −2", qx:"คำนวณคะแนนรวม (และแปลผล)",
    rubric:"<b>ได้</b>: 9 คะแนน (favorable) · <b>บางส่วน</b>: ผิด 1 ช่อง · <b>ไม่ได้</b>: ผิด ≥ 2 ช่อง",
    auto:{all:["\\b9\\b"],any:["\\b9\\b"],need:1},
-   key:"Dilatation 2 cm ได้ 1 คะแนน, Effacement 80% ได้ 3 คะแนน, Station −2 ได้ 1 คะแนน, Soft consistency ได้ 2 คะแนน, Position anterior ได้ 2 คะแนน รวมได้ 9 คะแนน จัดเป็น Favorable cervix โอกาสคลอดสำเร็จสูง"+KS, kimg:["ksa_3b"],
+   key:"Dilatation 2 cm ได้ 1 คะแนน, Effacement 80% ได้ 3 คะแนน, Station −2 ได้ 1 คะแนน, Soft consistency ได้ 2 คะแนน, Position anterior ได้ 2 คะแนน รวมได้ 9 คะแนน จัดเป็น Favorable cervix โอกาสคลอดสำเร็จมาก"+KS, kimg:["ksa_3b"],
    ans:"Dilatation 1 + effacement 3 + station 1 + soft 2 + anterior 2 = <b>9</b> → <b>favorable cervix</b>",
    exp:`<ul><li>Effacement ≥ 80% ได้ 3 คะแนน (ช่องที่มักคิดผิด)</li><li>Position anterior = 2, mid = 1, posterior = 0</li></ul>`,
    points:["คิดคะแนนรายช่องถูก (1/3/1/2/2)","รวม 9 คะแนน","แปลผล favorable"],
