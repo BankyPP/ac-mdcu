@@ -1075,9 +1075,16 @@ mark{background:#FFF176;color:#1a1a1a;border-radius:2px}mark.pk{background:#F8BB
 .hysum .ref.s-no{border-color:var(--wrong);background:color-mix(in srgb,var(--wrong) 12%,var(--sheet))}.hysum .ref.s-no .si{color:var(--wrong)}
 .hysum .ref.s-done{border-color:var(--graphite)}.hysum .ref.s-done .si{color:var(--graphite)}
 /* สถานะรูปของข้อ MEQ (config hyPic) — กรอบหนา · เทาทั้งกล่องเฉพาะข้อที่ยังไม่ทำ */
-.mqv,#pkChips{--pk-y:#F2B600;--pk-b:#5A3216;--pk-f:#1E88E5;--pk-x:#8E959B;--pk-xbg:#C6CBCF;--pk-xt:#4A5157}
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) :is(.mqv,#pkChips){--pk-y:#FFC928;--pk-b:#9A5B2C;--pk-f:#4DA3F5;--pk-x:#7C848A;--pk-xbg:#545B61;--pk-xt:#D5DADE}}
-:root[data-theme="dark"] :is(.mqv,#pkChips){--pk-y:#FFC928;--pk-b:#9A5B2C;--pk-f:#4DA3F5;--pk-x:#7C848A;--pk-xbg:#545B61;--pk-xt:#D5DADE}
+:root{--pk-y:#F2B600;--pk-b:#5A3216;--pk-f:#1E88E5;--pk-x:#8E959B;--pk-xbg:#C6CBCF;--pk-xt:#4A5157}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--pk-y:#FFC928;--pk-b:#9A5B2C;--pk-f:#4DA3F5;--pk-x:#7C848A;--pk-xbg:#545B61;--pk-xt:#D5DADE}}
+:root[data-theme="dark"]{--pk-y:#FFC928;--pk-b:#9A5B2C;--pk-f:#4DA3F5;--pk-x:#7C848A;--pk-xbg:#545B61;--pk-xt:#D5DADE}
+/* กรอบสีทั้งข้อ (mqPkQ) */
+.pkbx.pkbx{border-width:3px;border-style:solid}.pkbx.pk-y{--pkc:var(--pk-y)}.pkbx.pk-b{--pkc:var(--pk-b)}.pkbx.pk-f{--pkc:var(--pk-f)}.pkbx.pk-x{--pkc:var(--pk-x)}
+.pkbx.pkbx.pkbx.pkbx{border-color:var(--pkc)}
+.qref.pkbx{padding:1px 8px;font-weight:600;border-radius:6px;margin:3px 2px}
+.mqv .qnum.pkbx{border-radius:10px;padding:4px 10px}
+.mqv .crow .cn.pkbx{border-width:3px;border-style:solid;border-radius:8px;padding:4px 3px;text-align:center;align-self:start}
+.mhopen.pkbx{border-radius:8px}
 .hysum .ref[class*=" pk-"]{border-width:3px;border-style:solid}
 .hysum .ref.pk-y{border-color:var(--pk-y)}.hysum .ref.pk-b{border-color:var(--pk-b)}.hysum .ref.pk-f{border-color:var(--pk-f)}.hysum .ref.pk-x{border-color:var(--pk-x)}
 :is(#pkChips,.pkbar) .pkc{border-width:3px;border-style:solid}:is(#pkChips,.pkbar) .pkc.pk-y{border-color:var(--pk-y)}:is(#pkChips,.pkbar) .pkc.pk-b{border-color:var(--pk-b)}:is(#pkChips,.pkbar) .pkc.pk-f{border-color:var(--pk-f)}:is(#pkChips,.pkbar) .pkc.pk-x{border-color:var(--pk-x)}:is(#pkChips,.pkbar) .pkc.pk-x[aria-pressed="false"]{background:var(--pk-xbg);color:var(--pk-xt)}
