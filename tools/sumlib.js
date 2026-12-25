@@ -13,6 +13,7 @@ function load(dir,opt){
   ls.filter(f=>/^meq_b\d+\.js$/.test(f)).sort((a,b)=>num(a)-num(b)).forEach(f=>run(f,{QB:W.MQ}));
   if(fs.existsSync(path.join(dir,'meq_fixes.js')))run('meq_fixes.js',{QB:W.MQ});
   ls.filter(f=>/^osce_b\d+\.js$/.test(f)).sort((a,b)=>num(a)-num(b)).forEach(f=>run(f,{QB:W.OS}));
+  if(ls.includes('notes.js'))run('notes.js',{W});   /* ช่อง notes ของ MEQ/OSCE ถอดครบ (25 ธ.ค. 2026) */
   ls.filter(f=>/^sum_(mcq|meq|osce)_.+\.js$/.test(f)).sort().forEach(f=>{const T=f.split('_')[1].toUpperCase();const before=W.SUMM[T].length;run(f,{SUMM:W.SUMM[T]});W.SUMM[T].slice(before).forEach(s=>{s._file=f;});});
   W.QB=W.QB.filter(q=>!q.notice);
   const wc=wardCfg(dir);if(wc.osceToMEQ&&!(opt&&opt.raw)){const MT={};run('meq_tags.js',{MT});MT.HY=[];ls.filter(f=>/^meq_hy_.+\.js$/.test(f)).sort().forEach(f=>run(f,{MT}));require('./osce2meq.js')(W,wc,MT);}

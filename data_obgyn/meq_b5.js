@@ -22,7 +22,7 @@ C(Object.assign({page:9, orig:"41", stem:"Explain the Spiegelberg criteria for d
    points:["Gestational sac อยู่ในบริเวณ ovary","ยึดติดกับมดลูกด้วย ovarian ligament","Ovarian tissue ในผนัง sac ยืนยันทาง histology","Tube ข้างเดียวกัน intact"],
    kw:[["(sac|ถุง)[^\\n]{0,50}(ovar|รังไข่)","(locat|region|บริเวณ|ตำแหน่ง)[^\\n]{0,30}(ovar|รังไข่)"],["(ovarian|utero-?ovarian)\\s*lig","ligament","เอ็น"],["histolog|patholog|ชิ้นเนื้อ|พยาธิ","(ovarian tissue|เนื้อ(เยื่อ)?รังไข่)[^\\n]{0,40}(wall|ผนัง)"],["(tube|tubal|ท่อนำไข่|ท่อ)[^\\n]{0,40}(intact|normal|ปกติ|ไม่มีความผิดปกติ|ดี)"]]}}))),
 
-C(Object.assign({page:9, orig:"42", stem:"List 5 risk factors for heterotopic pregnancy (written in the question as “= ectopic”).", gray:"42. สาเหตุร่วมให้เกิดของ Heterotopic pregnancy (= ectopic) มา 5 ข้อ",
+C(Object.assign({page:9, orig:"42", stem:"List 5 risk factors for heterotopic pregnancy (written in the question as “= ectopic”).", gray:"42. สาเหตุชวนให้เกิดของ Heterotopic pregnancy (= ectopic) มา 5 ข้อ",
   interp:"โจทย์เขียน heterotopic แต่วงเล็บว่า = ectopic — ไฟล์ตอบเป็น risk factors ของ ectopic pregnancy",
   summary:["ไฟล์: ART, IUD, emergency contraception, PID, previous ectopic, advanced maternal age, endometriosis","Heterotopic pregnancy แท้ (IUP + ectopic พร้อมกัน) — ปัจจัยหลักคือ ART/IVF และ ovulation induction"]},
   S({sub:{tags:["comp"], marks:5, ctx:"ถามความรู้: ปัจจัยเสี่ยง ectopic / heterotopic pregnancy", qx:"บอก 5 อย่าง",

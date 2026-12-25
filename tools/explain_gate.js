@@ -28,6 +28,16 @@ if(fs.existsSync(path.join(R,'parts/explain',slug,'_bold_required.txt'))){const 
     if(f.length)nb.push(k+' → '+f.join(', '));}
   if(nb.length){console.log(`❌ gate ${slug}: ${nb.length} ข้อตัวหนาไม่ครบทุกช่อง`);nb.slice(0,20).forEach(x=>console.log('  '+x));process.exit(1);}
   console.log(`✅ ตัวหนาครบทุกช่องทุกข้อ (${hit.size} ข้อ)`);}
+// ด่านช่อง "สิ่งที่เขียนไว้ในไฟล์" (ผู้ใช้สั่ง 25 ธ.ค. 2026: ต้องครบทุกอย่างที่มีในหน้าไฟล์) — ตรวจทุกข้อของวอร์ด ไม่ใช่แค่ในแพตช์
+//   ห้ามว่าง · ห้าม "ตามข้อความในไฟล์" แทนการคัดโจทย์ · ต้องมีโจทย์ที่พิมพ์ในไฟล์ (q.gray) อยู่ในช่อง ≥ 80%
+//   ด่านนี้จับคำที่อ่านลายมือผิดหรือสไลด์ที่คัดไม่หมดไม่ได้ → ต้องเทียบรูปซ้ำตาม kit78/BRIEF_NOTES.md · วอร์ดเก่าที่ยังไม่ได้ทำ: parts/explain/<slug>/_notes_exempt.txt
+if(!fs.existsSync(path.join(R,'parts/explain',slug,'_notes_exempt.txt'))&&!process.env.NOTES_SKIP){
+  const U=x=>String(x||'').replace(/<[^>]+>/g,'').replace(/&gt;/g,'>').replace(/&lt;/g,'<').replace(/&amp;/g,'&').replace(/&#\d+;/g,'').replace(/[\s·.,:;"“”‘’'()\-–—]+/g,'').toLowerCase();
+  const nb=[];for(const q of QB){const k=q.set+'|'+(q.ro||'')+'|'+q.orig,n=U(q.notes),g=U(q.gray);
+    if(!n)nb.push(k+' → ว่าง');else if(/ตามข้อความ(ในไฟล์|ด้านบน|ในโพสต์)/.test(q.notes))nb.push(k+' → เขียน "ตามข้อความในไฟล์" แทนการคัด');
+    else if(g.length>=8&&q.set!=='YUZU'){let c=0,t=0;for(let i=0;i+8<=g.length;i+=4){t++;if(n.includes(g.slice(i,i+8)))c++;}if(c/t<0.75)nb.push(k+` → ไม่มีโจทย์ที่พิมพ์ในไฟล์ (${Math.round(100*c/t)}%)`);}}
+  if(nb.length){console.log(`❌ gate ${slug}: ช่อง "สิ่งที่เขียนไว้ในไฟล์" ไม่ครบ ${nb.length} ข้อ — แก้ใน parts/notes_full/${slug}/ แล้วรัน tools/notes_build.py ${slug}`);nb.slice(0,25).forEach(x=>console.log('  '+x));process.exit(1);}
+  console.log(`✅ ช่อง "สิ่งที่เขียนไว้ในไฟล์" มีโจทย์จากไฟล์ครบ (${QB.length} ข้อ)`);}
 // รายงานเทียบ Gen Sx (มัธยฐาน ตัวอักษร) — แนบให้ผู้ใช้ทุกครั้งที่ push
 const med=a=>{a=a.slice().sort((x,y)=>x-y);return a.length?a[a.length>>1]:0};
 const M={interp:q=>T(q.interp).length,why:q=>T(q.why).length,'wrong/ช้อย':q=>{const v=Object.values(q.wrong||{}).map(T);return v.length?Math.round(v.join('').length/v.length):0},trap:q=>T(q.trap).length,summary:q=>(q.summary||[]).map(T).join('').length,opinion:q=>T(q.opinion).length,variants:q=>(q.variants||[]).map(x=>T(typeof x==='string'?x:JSON.stringify(x))).join('').length};
