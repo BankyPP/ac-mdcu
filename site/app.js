@@ -28,8 +28,11 @@ function imgHTML(k,alt,lazy){const v=IMGS[k];if(!v)return "";if(PFX.noimg)return
   /* 17 Nov 2026 (รูปแคปเฉลยไม่ขึ้นหลายข้อ เช่น 78D ข้อ 275, 276): loading=lazy removed from sheet slots — before it loads, the <img> had no size
      (height:auto, no width/height) so its 0-height box sat at the slot's top offset, far above the visible crop for slots low in a tall sheet;
      Safari's small lazy-load margin never saw it on screen → never loaded. Sheets now load at once (decoding stays async, off the main thread)
-     and carry width/height so the box has the sheet's shape before the file arrives. */
-  return `<span class="spr" role="img" aria-label="${alt}" style="width:min(100%,${v.w}px);aspect-ratio:${v.w}/${v.h}"><img class="sp" src="${v.p}" alt="" width="${v.W}" height="${v.H}" decoding="async" style="width:${(v.W/v.w*100).toFixed(4)}%;top:${(-v.y/v.h*100).toFixed(5)}%" onerror="acImgErr(this.parentNode)"></span>`;}
+     and carry width/height so the box has the sheet's shape before the file arrives.
+     26 Dec 2026 (รูปแคปเฉลยเลื่อน เห็นข้อก่อนหน้าแต่ท้ายข้อขาด): the offset was top:% = a share of the box HEIGHT, but .kimg/.stem-img boxes have a 1px border
+     inside their aspect-ratio, so the height is ~1–2px short and the error is multiplied by y/h (up to tens of px for a short crop low in a tall sheet).
+     Now margin-top:% = a share of the box WIDTH, the same thing the picture's own scale comes from → exact with any border. Don't go back to top:%. */
+  return `<span class="spr" role="img" aria-label="${alt}" style="width:min(100%,${v.w}px);aspect-ratio:${v.w}/${v.h}"><img class="sp" src="${v.p}" alt="" width="${v.W}" height="${v.H}" decoding="async" style="width:${(v.W/v.w*100).toFixed(4)}%;top:0;margin-top:${(-v.y/v.w*100).toFixed(5)}%!important" onerror="acImgErr(this.parentNode)"></span>`;}
 /* ---- stale page guard (11 Nov 2026) ----
    A phone keeps an open tab (or a home-screen web app) alive for days without reloading, so after a new deploy it still runs the old code,
    which asks for image files / sprite sheets / data hashes that the new deploy removed or replaced → answer-key pictures show "?" and text only.
