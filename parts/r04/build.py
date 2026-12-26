@@ -28,9 +28,9 @@ for tab in ('OSCE','MEQ'):
             if n not in B.Q: continue
             q=B.Q[n]
             for k,t in d.items():
-                if k[0]=='~':   # '~ต้นข้อความของช้อยผิด' (ห้ามใช้ตัวอักษรช้อย เพราะตำแหน่งสุ่ม)
-                    hit=[c for c,w in q['wrong'].items() if T(w).startswith(k[1:])]; assert len(hit)==1,(tab,n,k,hit); k=hit[0]
-                    w=q['wrong'][k];i=w.find(' — ');q['wrong'][k]=w[:i]+' '+t+w[i:] if i>0 else w+' '+t
+                if k[0]=='~':   # '~ต้นข้อความของช้อยผิด' (ห้ามใช้ตัวอักษรช้อย เพราะตำแหน่งสุ่ม) · ปกติแทรกก่อน ' — ' · ลงท้ายคีย์ด้วย > = ต่อท้ายทั้งช้อย
+                    end=k[-1]=='>'; hit=[c for c,w in q['wrong'].items() if T(w).startswith(k[1:].rstrip('>'))]; assert len(hit)==1,(tab,n,k,hit); k=hit[0]
+                    w=q['wrong'][k];i=-1 if end else w.find(' — ');q['wrong'][k]=w[:i]+' '+t+w[i:] if i>0 else w+' '+t
                 elif k in('s+','v+'): q['variants' if k[0]=='v' else 'summary']+=t if isinstance(t,list) else [t]
                 elif k[0] in 'vs' and k[1:].isdigit(): L=q['variants' if k[0]=='v' else 'summary'];L[int(k[1:])]+=' '+t
                 elif k=='why': i=q[k].rfind(' · ในไฟล์');assert i>0,(tab,n);q[k]=q[k][:i]+' '+t+q[k][i:]
