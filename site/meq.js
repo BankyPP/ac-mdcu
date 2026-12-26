@@ -192,7 +192,7 @@ function mqAiPrompt(q,pi,subs,r){const P=q.parts,part=P[pi],W=W_();
 {"results":[{"id": <id>, "level": "ได้", "grade": 2, "assess": "ประเมิน 2–4 ประโยค ว่าถูก/ผิด/ครบตรงไหน", "missing": "สิ่งที่ขาดตามเกณฑ์ (ว่างได้)", "why": "อ้างเกณฑ์ที่ตรงกับคำตอบ 1 ประโยค"}]}
 
 === ${q.sa?"โจทย์":"เคส"} ===
-${plain(q.stem)}
+${plain(q.stem)}${imgAI(q)}
 ${q.sp?"\n=== บทผู้ป่วยจำลอง / ผลตรวจที่ผู้คุมบอก ===\n"+plain(q.sp)+"\n":""}`;
   P.slice(0,pi).forEach(p=>{if(p.info)t+=`\n=== ข้อมูลที่ได้ใน ${mqGL(q,p.i)} ===\n${plain(p.info)}\n`;});
   if(part.info)t+=`\n=== ข้อมูลใหม่ก่อน ${mqGL(q,pi)} ===\n${plain(part.info)}\n`;
@@ -523,7 +523,7 @@ function mqView(){const c=mqCur();if(!c){go(ward);return;}const {q}=c;mqVisTouch
   if(tm){if(TP.length>1)h+=`<div class="psteps">${TP.map(j=>{const d=mqTDone(q,j);return `<button class="pstep ${d?"done":"open"}${j===pi?" on":""}${mqPkQ(q,q.parts[j].subs)}" data-mpart="${j}">${d?"✓ ":""}${mqGL(q,j)}</button>`;}).join("")}</div>`;}
   else if(NP>1)h+=`<div class="psteps">${q.parts.map((p,j)=>{const lock=j>ps;return `<button class="pstep ${j<ps?"done":j===ps?"open":"lock"}${j===pi?" on":""}${mqPkQ(q,p.subs)}" data-mpart="${j}" ${lock?'disabled title="ส่งคำตอบ Part ก่อนหน้าก่อน"':""}>${lock?"🔒 ":j<ps?"✓ ":""}${mqGL(q,j)}</button>`;}).join("")}</div>`;
   if(mqCaseDone(q))h+=myNoteTop(q);   /* 📝 my after-answer note above the question — only once the whole case has been answered (user 28 Oct 2026) */
-  if(!q.sa){h+=`<section class="case${pi>0?" old":""}"><div class="case-lab">${q.mday?"เคสประจำวัน":"ข้อ"} ${esc(mqNum(q))}${pi>0?' <span class="oldtag">ข้อมูลเดิม</span>':""}</div><div class="stem">${q.stem}</div>${mqStn(q)?osPicBlock(q,false):mqImgs(q.img,q.imgNote)}${q.gray?grayBox(q.gray,q.uid+"|c","",mqKind()):""}</section>`;
+  if(!q.sa){h+=`<section class="case${pi>0?" old":""}"><div class="case-lab">${q.mday?"เคสประจำวัน":"ข้อ"} ${esc(mqNum(q))}${pi>0?' <span class="oldtag">ข้อมูลเดิม</span>':""}</div><div class="stem">${q.stem}</div>${mqStn(q)?osPicBlock(q,false,pDone):mqImgs(q.img,imgNt(q,pDone||pi>0))}${q.gray?grayBox(q.gray,q.uid+"|c","",mqKind()):""}</section>`;
     const prev=q.parts.slice(0,pi).filter(p=>p.info||p.img);
     if(prev.length)h+=`<details class="prev old" open><summary>ข้อมูลเพิ่มเติมจาก Part ก่อนหน้า <span class="oldtag">ข้อมูลเดิม</span></summary>${prev.map(p=>`<div class="pinfo"><span class="pn">${esc(mqGL(q,p.i).replace("Part ","P"))}</span><div>${p.info?`<div>${p.info}</div>`:""}${p.info&&(p.igray||p.gray)?grayBox(p.igray||p.gray,q.uid+"|i"+p.i,"",mqKind()):""}${mqImgs(p.img,p.imgNote)}</div></div>`).join("")}</details>`;}
   const pm=SUBS.reduce((a,s)=>a+mqMk(s),0);

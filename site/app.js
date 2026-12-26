@@ -20,6 +20,8 @@ const PFX=(()=>{try{const m=/[?&]perfx=([a-z0-9,]+)/.exec(location.search);if(m)
   if(o.plain)css.push("*,*::before,*::after{transition:none!important;animation:none!important;box-shadow:none!important;text-shadow:none!important;filter:none!important;backdrop-filter:none!important;-webkit-backdrop-filter:none!important;scroll-behavior:auto!important}");
   if(css.length){const st_=document.createElement("style");st_.textContent=css.join("\n");document.head.appendChild(st_);}return o;}catch(e){return {};}})();
 /* an image is either a file path, or (Claude artifact build) a slot in a sprite sheet {p,w,h,W,H,y} drawn with CSS so it scales like an <img> */
+/* คำใต้รูปโจทย์ (26 ธ.ค. 2026): ก่อนตอบ = imgNote (บอกแค่ชนิดภาพ) · หลังเห็นเฉลย = imgFull (คำอ่านรูปเต็ม) ถ้ามี */
+const imgNt=(q,rev)=>rev&&q.imgFull?q.imgFull:q.imgNote,imgAI=q=>q&&q.imgFull?" (รูปในโจทย์: "+plain(q.imgFull)+")":"";
 function imgHTML(k,alt,lazy){const v=IMGS[k];if(!v)return "";if(PFX.noimg)return `<span class="hint">[รูปซ่อนไว้ทดสอบ · ?perfx=0 เพื่อเปิด]</span>`;if(typeof v==="string")return `<img ${lazy?'loading="lazy" ':""}src="${v}" alt="${alt}" onerror="acImgErr(this)">`;
   /* 16 Nov 2026 (iPad ค้าง): the slot is a real <img> of the whole sheet, shifted inside a clipped box — was a CSS background.
      Sheets are up to 1600×8000 px; Safari decodes a CSS background on the main thread when it paints and can't lazy-load it, so every
@@ -1282,7 +1284,7 @@ function rQuiz0(){
   if(locked)h+=myNoteTop(q);   /* my after-answer note, above the question — only once the answer is shown */
   h+=`<p class="stem">${q.stem}</p>`;
   if(!q.img&&q.imgNote)h+=`<div class="img-missing">🖼 ${q.imgNote}</div>`;
-  if(q.img){const IL=Array.isArray(q.img)?q.img:[q.img];h+=`<div class="stem-img">${IL.map(k=>imgHTML(k,"ภาพประกอบโจทย์")).join("")}${q.imgNote?`<div class="img-note">${q.imgNote}</div>`:""}</div>`;}
+  if(q.img){const IL=Array.isArray(q.img)?q.img:[q.img];h+=`<div class="stem-img">${IL.map(k=>imgHTML(k,"ภาพประกอบโจทย์")).join("")}${imgNt(q,locked)?`<div class="img-note">${imgNt(q,locked)}</div>`:""}</div>`;}
   const gi=(q.gray||"").indexOf(" — "),g1=gi>=0?q.gray.slice(0,gi):q.gray;h+=grayBox(g1,q.uid);
   h+=`<ul class="opts" role="radiogroup" aria-label="ตัวเลือก">`;
   const everPick=isAdv()?new Set(hist(P,q.uid,P.sess.hp,true).map(x=>x[0])):null;
@@ -1479,7 +1481,7 @@ function askPrompt(q,done,ask,cut){
   const why=c(cut)(q.why),wr=Object.keys(q.wrong||{}).sort().map(k=>k+": "+c(Math.round(cut/4))(q.wrong[k])).join(" / ");
   return [
     `ช่วยอธิบายข้อสอบ MCQ ข้อนี้ให้ฉันหน่อย (ข้อสอบเก่า ${W.cfg.name}${W.cfg.sub?" "+W.cfg.sub:""} · ${q.set} ${q.ro})`,
-    "",`โจทย์: ${plain(q.stem)}`,
+    "",`โจทย์: ${plain(q.stem)}${imgAI(q)}`,
     `ตัวเลือก: ${q.opts.map((o,i)=>L[i]+". "+plain(o)).join(" | ")}`,
     `เฉลยในคลัง: ${L[q.ans]}`+(done!==undefined&&done>=0?` · ฉันตอบ ${L[done]}${done===q.ans?" (ถูก)":" (ผิด)"}`:""),
     q.guide?`Guideline ที่คลังอ้าง: ${plain(q.guide)}`:"",
@@ -2099,7 +2101,7 @@ function bindAdv(q){
 }
 function advPrompt(q){const W=W_(),P=P_(),h=hist(P,q.uid,P.sess.hp,true),c=n=>t=>{t=plain(t);return t.length>n?t.slice(0,n)+"…":t;};
   return [`คุณเป็นอาจารย์ที่ปรึกษา (advisor) ของ${INST.stu}${yearTxt()} ${INST.th} ในวอร์ด ${W.cfg.name} นิสิตกำลังทบทวน${q.lai?"โจทย์ที่ AI แต่งขึ้นใน Legendary round (ไม่ใช่ข้อสอบเก่า)":q.spc?"โจทย์ Specialty round ที่ AI แต่งจากไฟล์ของวอร์ด (ไม่ใช่ข้อสอบเก่า)":q.adm?"เคส Admission round ที่ AI แต่งขึ้น (ไม่ใช่ข้อสอบเก่า)":q.unit?"โจทย์ Unit round ที่แต่งจาก lecture (ไม่ใช่ข้อสอบเก่า)":"ข้อสอบเก่า"}ข้อนี้`,
-  `โจทย์: ${plain(q.stem)}`,`ตัวเลือก: ${q.opts.map((o,i)=>L[i]+". "+plain(o)).join(" | ")}`,`เฉลยในคลัง: ${L[q.ans]}`,
+  `โจทย์: ${plain(q.stem)}${imgAI(q)}`,`ตัวเลือก: ${q.opts.map((o,i)=>L[i]+". "+plain(o)).join(" | ")}`,`เฉลยในคลัง: ${L[q.ans]}`,
   `ประวัติการตอบของนิสิต (เก่าไปใหม่): ${h.length?h.map(a=>a[0]>=0?L[a[0]]:"หมดเวลา").join(", "):"ยังไม่เคยทำ"}`,
   q.guide?`Guideline ที่คลังอ้าง: ${plain(q.guide)}`:"",`คำอธิบายในคลัง: ${c(1500)(q.why)}`,
   `ทำไมข้ออื่นผิด: ${Object.keys(q.wrong||{}).sort().map(k=>k+": "+c(300)(q.wrong[k])).join(" / ")}`,q.trap?`กับดัก: ${c(400)(q.trap)}`:"",
@@ -2305,7 +2307,7 @@ Reply with only a JSON object {"questions": [ … ]} holding ${specs.length} obj
  "summary": ["4–7 Thai bullet points of high-yield knowledge on this topic, each complete on its own"],
  "guide": "guideline or textbook (with year) the answer is based on, or empty string",
  "mnemonic": "short memory aid, or empty string"}`;}
-const pastBrief=q=>{const t=x=>String(x||"").replace(/<[^>]+>/g,"").replace(/&lt;/g,"<").replace(/&gt;/g,">").replace(/&amp;/g,"&").replace(/\s+/g," ").trim();return `${t(q.stem).slice(0,420)} | Correct answer: ${t(q.opts[q.ans])}${Array.isArray(q.summary)&&q.summary.length?" | Key points: "+q.summary.slice(0,4).map(t).join("; ").slice(0,500):""}`;};
+const pastBrief=q=>{const t=x=>String(x||"").replace(/<[^>]+>/g,"").replace(/&lt;/g,"<").replace(/&gt;/g,">").replace(/&amp;/g,"&").replace(/\s+/g," ").trim();return `${t(q.stem).slice(0,420)}${q.imgFull?" [picture: "+t(q.imgFull).slice(0,200)+"]":""} | Correct answer: ${t(q.opts[q.ans])}${Array.isArray(q.summary)&&q.summary.length?" | Key points: "+q.summary.slice(0,4).map(t).join("; ").slice(0,500):""}`;};
 let LG=null;   /* AI questions being written before a Legendary paper starts: {k,done,wid,stop} */
 function paintLG(){const el=$("lgAIn");if(el&&LG)el.textContent=LG.done+"/"+LG.k;}
 async function legGenAI(kF,kO){
@@ -2799,7 +2801,7 @@ function srchNorm(s){return String(s==null?"":s).replace(/<[^>]+>/g," ").replace
 function srchTerms(q){return srchNorm(q).trim().split(" ").filter(Boolean);}
 function srchHit(text,terms){if(!terms.length)return true;const t=srchNorm(text);return terms.every(w=>t.includes(w));}
 function flatTxt(v){return v==null?"":typeof v==="string"||typeof v==="number"?String(v):Array.isArray(v)?v.map(flatTxt).join(" "):typeof v==="object"?Object.values(v).map(flatTxt).join(" "):"";}
-function qSearchText(q,rev,bare){if(!q)return "";const W=W_();let t=[q.stem,q.opts,bare?"":q.gray,q.imgNote].map(flatTxt).join(" ");   /* bare = Legendary exam in progress: only what the exam page shows (no recall text, tags or explanations) */
+function qSearchText(q,rev,bare){if(!q)return "";const W=W_();let t=[q.stem,q.opts,bare?"":q.gray,q.imgNote,rev&&!bare?q.imgFull:""].map(flatTxt).join(" ");   /* bare = Legendary exam in progress: only what the exam page shows (no recall text, tags or explanations) */
   if(!bare){try{t+=" "+(W&&!q.unit?topicOf(W,q):flatTxt(q.topic))+" "+flatTxt(qTags(q));}catch(e){t+=" "+flatTxt(q.tags)+" "+flatTxt(q.topic);}}
   if(rev)t+=" "+["key","interp","why","wrong","trap","summary","notes","mnemonic","guide","opinion","variants","outside","exp","src","flag"].map(k=>flatTxt(q[k])).join(" ");
   return t;}

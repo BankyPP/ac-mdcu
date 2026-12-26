@@ -72,7 +72,7 @@ const osHasPic=q=>[].concat((q&&q.img)||[]).some(k=>IMGS[k]);
 const osNeedsImg=q=>!!(q&&!osHasPic(q)&&(q.imgNeed||q.imgAlt||q.imgNote));
 function osPicQ(q){const t=x=>plain(String(x||"")).trim(),n=t(q.imgNote);return t(q.imgNeed)||(n&&!/ไม่มีรูป/.test(n)?n:"")||t(q.imgAlt)||t(q.title);}
 /* picture block of a station: the real picture(s) if any · else the picture the user put in · else the written description of the picture (imgAlt — shown whenever there is no picture, also on old stations whose file had none, user 26 Nov 2026) · else the "no picture" note + (outside the timed exam) tools to add one */
-function osPicBlock(q,lock){const real=mqImgs(q.img,q.imgNote);if(!osNeedsImg(q))return real;const d=OSIMG[q.uid];
+function osPicBlock(q,lock,rev){const real=mqImgs(q.img,imgNt(q,rev));if(!osNeedsImg(q))return real;const d=OSIMG[q.uid];
   let h=d?`<div class="stem-img"><img src="${d}" alt="รูปที่ใส่เอง"><div class="img-note">🖼 รูปที่ใส่เอง — เก็บในเครื่องนี้เท่านั้น</div></div>`:(q.imgAlt&&!String(q.stem||"").includes(q.imgAlt)?`<div class="img-missing">🖼 ${/ไม่มีรูปในไฟล์/.test(q.imgNote||"")?"ไม่มีรูปในไฟล์":"ยังไม่มีรูป"} — คำบรรยายแทนรูป: ${q.imgAlt}</div>`:q.imgNote?real:`<div class="img-missing">🖼 ยังไม่มีรูปในข้อนี้</div>`);
   if(!lock)h+=`<details class="ospic"><summary>${d?"🖼 เปลี่ยน / ลบรูปที่ใส่เอง":"🖼 ใส่รูปเอง"}</summary><p class="hint" style="margin:4px 0 6px">กด “ค้นรูป” แล้วบันทึกรูปลงเครื่อง จากนั้นกด “ใส่รูป” · รูปเก็บในเบราว์เซอร์นี้เท่านั้น (ใช้ได้ทุก round ที่สถานีนี้ออก) · คำค้นอาจบอกคำตอบ</p><div class="row2"><a class="btn sm" target="_blank" rel="noopener" href="https://www.google.com/search?tbm=isch&q=${encodeURIComponent(osPicQ(q))}">🔎 ค้นรูป ↗</a><label class="btn sm osup">${d?"เปลี่ยนรูป":"ใส่รูป"}<input type="file" accept="image/*" data-osimg="${esc(q.uid)}" hidden></label>${d?`<button class="link" type="button" data-osimgdel="${esc(q.uid)}">ลบรูป</button>`:""}</div></details>`;
   return h;}
@@ -399,7 +399,7 @@ function osResView(){const P=P_(),rs=osLastRes();if(!rs)return go(ward+"/osl");c
     const q=osSt(rs,sl.u),sc=osStScore(rs,ix),reached=O.indexOf(ix)<(rs.reached||O.length);if(!q)return;
     h+=`<details class="osr"${P.osOpen===ix?" open":""} data-osr="${ix}"><summary><span class="on">${ix+1}</span><span class="oi">${OS_TI[osSlotType(rs,sl)]}</span><span class="ot">${esc(osTN(q.topic))} · ${esc(q.title||"")}${q.ai?' <span class="tag">AI</span>':""}${reached?"":' <span class="tag warn">ไม่ได้ทำ</span>'}</span><b class="osp" style="color:${mqPct(Math.round(sc.pct))}">${sc.pct.toFixed(0)}%</b></summary><div class="osrb">`;
     h+=myNoteTop(q);   /* 📝 my note above the station (result page = answers revealed) */
-    h+=`<div class="stem">${q.stem}</div>${osPicBlock(q,true)}${q.imgNeed&&!osHasPic(q)?`<p class="hint">รูปที่ข้อนี้ต้องใช้: ${q.imgNeed}</p>`:""}`;
+    h+=`<div class="stem">${q.stem}</div>${osPicBlock(q,true,true)}${q.imgNeed&&!osHasPic(q)?`<p class="hint">รูปที่ข้อนี้ต้องใช้: ${q.imgNeed}</p>`:""}`;
     q.subs.forEach(s=>{const i=s._i,t=(((rs.ans||{})[ix]||{})[i]||"").trim(),f=osSubFrac(rs,ix,s),gm=((rs.gm||{})[ix]||{})[i],ai=((rs.ai||{})[ix]||{})[i];
       h+=`<div class="subq"><div class="sh"><div class="sq">${osQ(s,ix)}</div><span class="mk">${f===null?"–":+(mqMk(s)*f).toFixed(1)}/${mqMk(s)}</span></div>`;
       if(rs.mode==="sim")h+=`<div class="mmine-lab">คำตอบของฉัน</div><div class="osmine">${t?mqNl(t):'<span class="muted">— ไม่ได้พิมพ์ —</span>'}</div>`;

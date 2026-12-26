@@ -14,6 +14,9 @@ _r=_sp.run(['node','tools/similar_gate.js'],capture_output=True,text=True); prin
 if _r.returncode: raise SystemExit('หยุด build: ยังไม่ได้เทียบข้อคล้าย')
 _r=_sp.run([sys.executable,'tools/station_explain_build.py','--check'],capture_output=True,text=True); print((_r.stdout or _r.stderr).rstrip())   # MEQ/OSCE ทุกข้อต้องมีเฉลยท้ายข้อครบ (ผู้ใช้สั่ง 26 ธ.ค. 2026)
 if _r.returncode: raise SystemExit('หยุด build: เฉลยท้ายข้อ MEQ/OSCE ไม่ครบ')
+if os.path.exists('tools/imgstem_build.py'):
+    _r=_sp.run([sys.executable,'tools/imgstem_build.py'],capture_output=True,text=True)
+    if _r.returncode: raise SystemExit('หยุด build: imgstem\n'+_r.stderr[-800:])
 AV=sys.argv[1:];INST=''
 for i,a in enumerate(AV):
     if a.startswith('--inst='):INST=a.split('=',1)[1]
@@ -138,6 +141,8 @@ for w in cfg.get('wards',[]):
     if os.path.exists(orf): js.append('(function(OSREF){\n'+open(orf,encoding='utf-8').read()+'\n})(WARDS['+wid+'].OSREF);')
     kx=os.path.join(d,'kimg.js')   # รูปจากไฟล์เฉลยที่ครอปเพิ่มทีหลัง: W.QB/MQ/OS ตาม set|ro|orig (ใส่หน้ารูปเดิม)
     if os.path.exists(kx): js.append('(function(W){\n'+open(kx,encoding='utf-8').read()+'\n})(WARDS['+wid+']);')
+    ix=os.path.join(d,'imgstem.js')   # ข้อที่มีรูป: โจทย์และคำใต้รูปไม่บอกคำอ่านรูปก่อนตอบ (26 ธ.ค. 2026) — tools/imgstem_build.py · ต้องอยู่ท้ายสุดของวอร์ด
+    if os.path.exists(ix): js.append('(function(W){\n'+open(ix,encoding='utf-8').read()+'\n})(WARDS['+wid+']);')
     nx=os.path.join(d,'notes.js')   # ช่อง "สิ่งที่เขียนไว้ในไฟล์" ของ MEQ/OSCE ถอดครบทั้งหน้าไฟล์ (25 ธ.ค. 2026) — สร้างจาก parts/notes_full ด้วย tools/notes_build.py
     if os.path.exists(nx): js.append('(function(W){\n'+open(nx,encoding='utf-8').read()+'\n})(WARDS['+wid+']);')
     js.append(f'WARDS[{wid}].SUMM={{MCQ:[],MEQ:[],OSCE:[]}};')
