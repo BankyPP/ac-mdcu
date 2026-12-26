@@ -15,7 +15,7 @@ const mqIsOS=()=>mqKind()==="OSCE";
 const mqStn=q=>mqIsOS()||!!(q&&q.mst);
 const mqSa=q=>!!(q&&(q.sa||q.mst));
 /* ความคืบหน้าที่เคยทำไว้ตอนข้อยังอยู่แท็บ OSCE → คัดมาไว้ใน MEQ (ที่ใหม่กว่าชนะ; ของเดิมใน P.osce คงไว้ให้ประวัติ Morning / Legendary เก่า) */
-var MQ_MIG={};
+var MQ_MIG={},MQ_SPL={};
 function mqMigr(wid,L){const P=st.w&&st.w[wid];if(!P||MQ_MIG[wid]===P||!P.osce)return;MQ_MIG[wid]=P;if(!L.some(q=>q.mst))return;const o=P.osce,m=mqInitP(P,"MEQ");
   L.forEach(q=>{if(!q.mst)return;const u=q.uid;["a1","a2"].forEach(a=>{const x=o[a]&&o[a][u],y=m[a][u];if(x&&(!y||(x.ts||0)>(y.ts||0)))m[a][u]=JSON.parse(JSON.stringify(x));});
     const s=o.star&&o.star[u],t=m.star[u];if(s&&(!t||(s[1]||0)>(t[1]||0)))m.star[u]=s.slice();});}
@@ -28,6 +28,7 @@ function mqL(wid,kind){wid=wid||ward;const W=WARDS[wid];if(!W)return [];kind=kin
     const rk=r=>{r=String(r||"");return /^RoX/.test(r)?"~"+r:r;};   /* within a year: rotation A → B → C → D → X (like MCQ), then file order */
     L.sort((a,b)=>so.indexOf(a.set)-so.indexOf(b.set)||(rk(a.ro)<rk(b.ro)?-1:rk(a.ro)>rk(b.ro)?1:0)||a.n-b.n);L.forEach((q,i)=>{q.n=i;if(q.mst)q.subs.forEach(s=>{s._st=1;s._xt=q.xt;});});}
   if(!OS&&W.cfg&&W.cfg.osceToMEQ)mqMigr(wid,L);
+  {const P=st.w&&st.w[wid],k=wid+kind;if(P&&MQ_SPL[k]!==P){MQ_SPL[k]=P;const m=P[OS?"osce":"meq"];if(m)L.forEach(q=>{if(q.spx)["a1","a2"].forEach(a=>mqSpl(q,(m[a]||{})[q.uid]));});}}
   return L;}
 function mqInitP(P,kind){const K=(kind||(P&&P.type==="OSCE"?"OSCE":"MEQ"))==="OSCE"?"osce":"meq";const m=P[K]=P[K]||{};m.a1=m.a1||{};m.a2=m.a2||{};m.star=m.star||{};m.v=m.v||{};const v=m.v;
   v.set=v.set||"all";v.sec=v.sec||"all";v.status=v.status||"all";v.style=v.style||"all";v.tags=Array.isArray(v.tags)?v.tags:[];v.gl=Array.isArray(v.gl)?v.gl:[];v.tg=v.tg&&Array.isArray(v.tg.tags)?v.tg:tgNorm(v.tg);
@@ -35,9 +36,18 @@ function mqInitP(P,kind){const K=(kind||(P&&P.type==="OSCE"?"OSCE":"MEQ"))==="OS
   v.tgs=v.tgs&&Array.isArray(v.tgs.tags)?v.tgs:tgNorm(v.tgs);v.tga=v.tga&&Array.isArray(v.tga.tags)?v.tga:tgNorm(v.tga);return m;}
 function mqS(){return mqInitP(P_());}
 function mqA(){return mqS()["a"+ph()];}
-function mqRec(q){return mqA()[q.uid]||(q&&q.ai&&mqIsOS()?(osAIMap()[q.uid]||{}).rec:undefined);}
+/* ข้อที่แยกข้อย่อยเพิ่ม (26 ธ.ค. 2026, tools/station_case.js: q.spx = ข้อย่อยเดิมของแต่ละข้อย่อยใหม่ · q.spt = เวลาขึ้นเว็บ): คำตอบ ติ๊ก และคะแนนที่ทำไว้ก่อนหน้าย้ายตามข้อย่อยเดิม ครั้งเดียวต่อ record (r.spl) */
+function mqSplMap(q,o,one){const n={};q.subs.forEach((s,i)=>{const p=q.spx[i];if(o&&p in o){const v=one(s,o[p],p);if(v!==undefined)n[i]=v;}});return n;}
+function mqSpl(q,r){if(!r||!q||!q.spx||r.spl||(r.ts||0)>=q.spt)return r;const id=(s,v)=>v,old=r.cs||{};
+  const tk=(c,cs)=>(s,v,p)=>{if(!s.fp)return v;if(!Array.isArray(v)||(cs&&cs[p]!==s.fs)||s.fp.some(j=>j<0))return undefined;return s.fp.map(j=>v[j]);};
+  const c=mqSplMap(q,r.c,tk(r.c,old)),cs={};Object.keys(c).forEach(i=>{const s=q.subs[i];cs[i]=s.fp?mqSig(s):old[q.spx[i]];});
+  ["t","g","gm","sd","reo"].forEach(k=>{if(r[k])r[k]=mqSplMap(q,r[k],id);});
+  ["kg","ai"].forEach(k=>{if(r[k])r[k]=mqSplMap(q,r[k],(s,v)=>s.fp?undefined:v);});
+  if(r.cg)r.cg=mqSplMap(q,r.cg,(s,v)=>s.fp?{g:v.g,gm:v.gm}:v);
+  r.c=c;r.cs=cs;r.spl=1;return r;}
+function mqRec(q){if(q&&q.spx){const r=mqA()[q.uid];if(r)return mqSpl(q,r);}return mqA()[q.uid]||(q&&q.ai&&mqIsOS()?(osAIMap()[q.uid]||{}).rec:undefined);}
 /* an AI station of a Legendary OSCE run read in the Advisor round: its answers live in the run — the first change copies them into the progress */
-function mqEns(q){const A=mqA();if(!A[q.uid]&&q.ai&&mqIsOS()){const x=(osAIMap()[q.uid]||{}).rec;if(x)A[q.uid]=JSON.parse(JSON.stringify(x));}return A[q.uid]||(A[q.uid]={t:{},g:{},gm:{},c:{},cs:{},ps:0,sd:{},ts:now()});}
+function mqEns(q){const A=mqA();if(q.spx&&A[q.uid])mqSpl(q,A[q.uid]);if(!A[q.uid]&&q.ai&&mqIsOS()){const x=(osAIMap()[q.uid]||{}).rec;if(x)A[q.uid]=JSON.parse(JSON.stringify(x));}return A[q.uid]||(A[q.uid]={t:{},g:{},gm:{},c:{},cs:{},ps:0,sd:{},ts:now()});}
 /* question by uid: the bank, or (OSCE) an AI station written for a Legendary run */
 function mqFindU(u){return mqL().find(x=>x.uid===u)||(mqIsOS()?(osAIMap()[u]||{}).q:null)||mqXFind(u)||null;}
 /* AI stations of past Legendary / Quality OSCE runs that were reached, with a progress record built from the run (like osToProg) */
@@ -1124,7 +1134,11 @@ function osSubFrac(rs,ix,s){const i=s._i,gm=((rs.gm||{})[ix]||{})[i];if(gm!==und
   const ut=((rs.ut||{})[ix]||{})[i],ai=((rs.ai||{})[ix]||{})[i];if(!ut&&ai&&ai.grade!=null)return ai.grade/2;
   const c=osTicks(rs,ix,s);if(!(s.points||[]).length)return null;if(mqCritMiss(s,c).length)return 0;const sc=mqPtsScore(s,c);return sc.tot?mqPtsFrac(s,c):0;}
 function osStScore(rs,ix){const q=osSt(rs,rs.seq[ix].u);if(!q)return null;let tot=0,got=0;q.subs.forEach(s=>{const m=mqMk(s),f=osSubFrac(rs,ix,s);tot+=m;got+=m*(f||0);});return {tot,got,pct:tot?got/tot*100:0};}
-function osTotal(rs){const S=rs.seq.map((sl,ix)=>sl.k==="st"?{ix,sc:osStScore(rs,ix),q:osSt(rs,sl.u)}:null).filter(x=>x&&x.sc);
+/* รอบ Legendary / Quality ที่สอบไว้ก่อนแยกข้อย่อย: คำตอบและติ๊กย้ายตามข้อย่อยเดิมครั้งเดียว (rs.spl) */
+function osSplRun(rs){if(!rs||rs.spl)return;let hit=0;(rs.seq||[]).forEach((sl,ix)=>{if(sl.k!=="st"||!sl.u||(rs.gen||{})[sl.u])return;const q=osSt(rs,sl.u);if(!q||!q.spx||(rs.ts||0)>=q.spt)return;hit=1;
+    ["ans","gm","ut"].forEach(k=>{if(rs[k]&&rs[k][ix])rs[k][ix]=mqSplMap(q,rs[k][ix],(s,v)=>v);});if(rs.ai&&rs.ai[ix])rs.ai[ix]=mqSplMap(q,rs.ai[ix],(s,v)=>v);
+    if(rs.tick&&rs.tick[ix])rs.tick[ix]=mqSplMap(q,rs.tick[ix],(s,v)=>!s.fp?v:s.fp.map(j=>j<0?false:v[j]));});if(hit)rs.spl=1;}
+function osTotal(rs){osSplRun(rs);const S=rs.seq.map((sl,ix)=>sl.k==="st"?{ix,sc:osStScore(rs,ix),q:osSt(rs,sl.u)}:null).filter(x=>x&&x.sc);
   const pct=S.length?S.reduce((a,x)=>a+x.sc.pct,0)/S.length:0,pass=S.filter(x=>x.sc.pct>=60).length,byT={};
   S.forEach(x=>{const k=(x.q&&x.q.topic)||"";(byT[k]=byT[k]||[]).push(x.sc.pct);});return {S,pct,pass,byT};}
 const osGrade=p=>(GRADES.find(([m])=>p>=m)||[0,"F"])[1];
