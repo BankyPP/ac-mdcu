@@ -7,6 +7,6 @@ bad=0
 for f in sys.argv[1:]:
     for k,q in sorted(json.load(open(f,encoding='utf-8')).items(),key=lambda x:int(x[0])):
         o=[f'{c} {T(q[c])}>{m}' for c,m in CAP.items() if T(q[c])>m]
-        o+=[f'wrong{c} {T(w)}>230' for c,w in q['wrong'].items() if T(w)>230]
+        o+=[f'wrong{c} {T(w)}>240' for c,w in q['wrong'].items() if T(w)>240]
         if o: bad+=1; print(k,' · '.join(o))
 print('OVER',bad)

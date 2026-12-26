@@ -36,6 +36,9 @@ def build(slug):
     r = subprocess.run(["node", os.path.join(ROOT, "tools/explain_gate.js"), slug], env={**os.environ, "DIR": d}, capture_output=True, text=True)
     print(r.stdout.rstrip() or r.stderr.rstrip())
     if r.returncode: sys.exit(f"❌ {slug}: gate ไม่ผ่าน — ห้าม build/push จนกว่าจะแก้แพตช์ zq*")
+    r = subprocess.run(["node", os.path.join(ROOT, "tools/style_gate.js"), d], capture_output=True, text=True)   # ความยาว + ตัวหนาตาม kit78/EXAMPLE_MAIN.json (26 ธ.ค. 2026)
+    print(r.stdout.rstrip() or r.stderr.rstrip())
+    if r.returncode: sys.exit(f"❌ {slug}: ความยาว/ตัวหนายังไม่ตรงตัวอย่างหลัก — ห้าม build/push")
 
 slugs = sys.argv[1:] or sorted(os.path.basename(p) for p in glob.glob(os.path.join(ROOT, "parts/explain/*")) if os.path.isdir(p))
 for s in slugs: build(s)

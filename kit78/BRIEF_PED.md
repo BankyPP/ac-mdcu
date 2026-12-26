@@ -1,6 +1,6 @@
 # BRIEF เพิ่มเติมสำหรับ Ped (อ่านต่อจาก BRIEF_WRITE.md) — ใช้ตั้งแต่ปี 76
 ผู้ใช้สั่ง: "เน้นคุณภาพ คุณภาพดีสุดก่อน แล้วเร็วที่สุดเท่าที่เป็นไปได้" · ผู้สั่งจะตรวจเนื้อหาทุกข้อเองก่อนขึ้นเว็บ
-1. อ่าน kit78/BRIEF_WRITE.md, kit78/EXAMPLES_APPROVED_23DEC.json (อ่านข้อ Ped ให้ครบ) และตัวอย่างที่อนุมัติล่าสุด parts/explain/data_ped/zq77B2_01.json 3 ข้อแรก
+1. อ่าน kit78/BRIEF_WRITE.md, kit78/EXAMPLE_MAIN.json (ตัวอย่างหลัก), kit78/EXAMPLES_APPROVED_23DEC.json (อ่านข้อ Ped ให้ครบ) และตัวอย่างที่อนุมัติล่าสุด parts/explain/data_ped/zq77B2_01.json 3 ข้อแรก
 2. เขียนสคริปต์ kit78/src_ped_ob/ped<batch>_01.py, _02 … (4–6 ข้อต่อไฟล์) ด้วย bash heredoc แบบ quoted ('EOF') โครงเดียวกับ ped77b2_01.py: `from _save import save,mkap` · `P[K('เลข')]=dict(...)` · `save(P,'data_ped','zq<BATCH>_01')` แล้วรัน แก้ที่สคริปต์แล้วรันใหม่ ห้ามแก้ JSON ตรง
 3. เขียนครบทุกช่องในรอบเดียว ตั้งเป้าให้พอตั้งแต่แรก: interp 130–190 · why 450–590 · wrong 130–220/ช้อย · trap 150–220 · summary 7 bullet รวม 620–800 (bullet ละ ~95) · opinion 150–250 · variants 4 ข้อรวม 330–400 (ข้อละ ~85)
 4. ตรวจ: `bash kit78/chk.sh /tmp/all_ped.json parts/explain/data_ped/zq<BATCH>_*.json` จาก root repo → ต้องได้ `OK 0` และ `BOLD OK`

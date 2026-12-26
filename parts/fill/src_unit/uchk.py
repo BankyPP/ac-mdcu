@@ -4,7 +4,7 @@ L=sys.argv[1];l=L.lower();R='/home/claude/ac-mdcu/'
 O={q['n']:q for q in json.load(open(R+f'parts/{L}_orig.json'))['QB']}
 T=lambda x:re.sub(r'<[^>]+>','',x if isinstance(x,str) else ' '.join(x))
 BAD=('นอกสไลด์','ถ้าโจทย์','คนนี้','ผู้ป่วยรายนี้','คนไข้รายนี้','รายเดียวกัน','จะถูกถ้าถาม','จะถูกถ้าคำถาม','ในบทนี้','นักศึกษา')
-G=dict(interp=100,why=500,wrong=110,trap=100,summary=350,opinion=150,variants=240)
+G=dict(interp=100,why=350,wrong=110,trap=100,summary=350,opinion=150,variants=240)
 err=[]
 for f in sys.argv[2:]:
   for k,q in json.load(open(f)).items():
@@ -43,4 +43,8 @@ for f in sys.argv[2:]:
     for fl in ('summary','variants'):
       s=sum(len(T(x)) for x in q[fl])
       if s<G[fl]:e(f'{fl} รวมสั้น {s}<{G[fl]}')
+    # ความยาว + ตัวหนาทุกช่องตาม kit78/EXAMPLE_MAIN.json (26 ธ.ค. 2026) — ด่านเดียวกับ build: tools/style_gate.js
+    import subprocess
+    r=subprocess.run(['node','-e',"const {check}=require('./tools/style_gate.js');console.log(check(JSON.parse(require('fs').readFileSync(0,'utf8')),'unit').map(x=>x.f+': '+x.m).join(' · '))"],input=json.dumps(q),capture_output=True,text=True,cwd=R)
+    if r.returncode or r.stdout.strip():e('style '+(r.stdout.strip() or r.stderr[-300:]))
 print('\n'.join(err) if err else 'OK',len(err))

@@ -7,6 +7,9 @@ Each ward in config.json "wards" has "dir": its data folder holding data_b*.js (
 (sets W.HY = {topics:[{title, points:[…], refs:[rid…], rep}], keywords:[{k, v, refs:[rid…]}]})."""
 import glob, hashlib, json, os, shutil, html, sys, re
 ROOT=os.path.dirname(os.path.abspath(__file__)); os.chdir(ROOT)
+import subprocess as _sp   # ด่านรูปแบบเฉลย (ผู้ใช้สั่ง 26 ธ.ค. 2026): ข้อใหม่ทุกวอร์ดต้องยาวและมีตัวหนาตาม kit78/EXAMPLE_MAIN.json ไม่ผ่าน = ไม่สร้างเว็บ
+_r=_sp.run(['node','tools/style_gate.js','--all'],capture_output=True,text=True); print((_r.stdout or _r.stderr).rstrip())
+if _r.returncode: raise SystemExit('หยุด build: เฉลยยังไม่ตรงตัวอย่างหลัก')
 AV=sys.argv[1:];INST=''
 for i,a in enumerate(AV):
     if a.startswith('--inst='):INST=a.split('=',1)[1]

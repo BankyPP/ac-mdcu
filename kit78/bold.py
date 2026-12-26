@@ -1,4 +1,4 @@
-# python3 kit78/bold.py <แพตช์.json> …  → ตรวจตัวหนา + เพดานความยาว (ผู้ใช้อนุมัติต้นแบบ 23 ธ.ค. 2026: kit78/EXAMPLES_APPROVED_23DEC.json) — ต้องได้ BOLD OK
+# python3 kit78/bold.py <แพตช์.json> …  → ตรวจตัวหนา + เพดานความยาว (ตัวอย่างหลัก: kit78/EXAMPLE_MAIN.json · 26 ธ.ค. 2026) — ต้องได้ BOLD OK
 # ทุกช่องต้องมี <b> (interp why trap opinion · ทุกช้อยผิด · ทุก bullet ของ summary/variants) · หนาเป็นวลีครบความหมาย ไม่หนาทั้งประโยค
 import json,re,sys
 T=lambda s:re.sub('<[^>]+>','',s).replace('&lt;','<').replace('&gt;','>').replace('&amp;','&')
@@ -12,7 +12,7 @@ for p in sys.argv[1:]:
         if len(T(v[f]))>CAP[f]:e.append(f'{f} ยาว {len(T(v[f]))}>{CAP[f]}')
     for c,w in (v.get('wrong') or {}).items():
       if '<b>' not in w:e.append(f'wrong {c} ไม่มีตัวหนา')
-      if len(T(w))>230:e.append(f'wrong {c} ยาว {len(T(w))}>230')
+      if len(T(w))>240:e.append(f'wrong {c} ยาว {len(T(w))}>240')
     for f,m in (('summary',950),('variants',420)):
       if f in v:
         for i,x in enumerate(v[f]):

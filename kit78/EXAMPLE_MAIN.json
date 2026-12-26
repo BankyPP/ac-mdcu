@@ -1,0 +1,40 @@
+{
+ "MDCU78|RoB|2": {
+  "stem": "A 27-year-old man has a V-shaped laceration on the forearm after a glass injury. The wound forms a triangular skin flap with a pointed tip. The surgeon wants to close the wound while preserving blood supply to the tip of the flap and preventing necrosis. Which suturing technique is most appropriate?",
+  "opts": [
+   "Simple interrupted suture",
+   "Vertical mattress suture",
+   "Horizontal mattress suture",
+   "Half-buried mattress suture",
+   "Continuous running suture"
+  ],
+  "ans": 3,
+  "interp": "แผลฉีกรูปตัว V ที่แขนจากกระจก เกิดเป็น <b>flap สามเหลี่ยมปลายแหลม</b> ปลาย flap <b>ได้เลือดจากฐานเท่านั้น</b>จึงขาดเลือดง่าย — ถามเทคนิคเย็บที่ดึงปลาย flap เข้าที่ได้โดย<b>ไม่รัดเลือดเลี้ยงปลาย flap</b>",
+  "why": "<b>Half-buried horizontal mattress suture</b> (corner stitch / tip stitch): เข็มเข้าทางผิวหนังด้านแผลฝั่งตรงข้าม แล้วร้อยผ่าน<b>ชั้น dermis ของปลาย flap ในแนวนอนโดยไม่ทะลุผิวหนัง</b> ก่อนกลับออกทางผิวหนังฝั่งเดิม → ดึงปลาย flap เข้ามุมแผลได้พอดี โดยไม่มีปมหรือเส้นด้ายรัดผ่านผิวหนังของปลาย flap จึงไม่บีบ subdermal plexus ที่เลี้ยงปลาย → ลด tip necrosis · ใช้กับปลาย flap, แผลรูป V, Y, T และมุมแผล · ส่วนขอบแผลที่เหลือเย็บ simple interrupted ตามปกติ · <b>ตรงคีย์ในไฟล์ที่ตอบ D</b>",
+  "wrong": {
+   "A": "Simple interrupted ที่ปลาย flap ต้องร้อยผ่านผิวหนังของปลาย flap และผูกปม → <b>รัดเนื้อเยื่อปลายที่เลือดน้อยอยู่แล้ว</b> เสี่ยงเนื้อตาย; เป็นวิธีมาตรฐานของขอบแผลตรงทั่วไป — จะถูกถ้าเป็น<b>แผลฉีกเส้นตรงที่ขอบเรียบไม่ตึง</b>",
+   "B": "Vertical mattress ช่วย <b>eversion ของขอบแผล</b>และลด dead space แต่ร้อยผ่านผิวหนังลึกสองชั้น <b>รัดเนื้อเยื่อมาก</b> ไม่เหมาะกับปลาย flap — จะถูกถ้าเป็นแผลที่<b>ขอบมีแนวโน้มพับเข้า</b> (ผิวหลวม เช่น หลังมือ ข้อพับ) หรือแผลลึกที่ต้องปิด dead space",
+   "C": "Horizontal mattress กระจายแรงตึงและห้ามเลือดได้ดี แต่ร้อยผ่านผิวหนังทั้งสองฝั่งเป็นห่วงขนาน รัดเนื้อเยื่อเป็นแนวกว้าง จึงเป็นเทคนิคที่<b>เสี่ยงขอบแผลขาดเลือดมากที่สุด</b> — จะถูกถ้าเป็น<b>แผลที่ตึงมากหรือผิวบางเปราะ</b>ในผู้สูงอายุที่ต้องกระจายแรงดึง",
+   "E": "Continuous running เย็บเร็ว กระจายแรงตึงทั้งแนว แต่<b>ปรับแรงตึงทีละจุดไม่ได้</b> ถ้าด้ายขาดแผลแยกทั้งแนว และไม่เหมาะกับมุมแผลหรือ flap — จะถูกถ้าเป็น<b>แผลผ่าตัดยาวตรงที่สะอาด</b>และต้องการปิดเร็ว (เช่นแผลหนังศีรษะที่เลือดซึม)"
+  },
+  "trap": "เห็นคำว่า mattress แล้วเลือก vertical หรือ horizontal ซึ่ง<b>ทั้งคู่ร้อยผ่านผิวหนังของปลาย flap</b> — โจทย์เน้นปกป้องเลือดเลี้ยงปลาย flap ต้องเป็น <b>half-buried (ร้อยใน dermis ของปลาย ไม่ทะลุผิว)</b>",
+  "summary": [
+   "Simple interrupted: <b>มาตรฐานของแผลทั่วไป</b> ปรับแรงตึงได้ทีละจุด ตัดออกบางเข็มได้ถ้าติดเชื้อ",
+   "Vertical mattress: <b>eversion ดีที่สุด</b> ปิด dead space ใช้กับผิวที่ขอบแผลพับเข้า",
+   "Horizontal mattress: กระจายแรงตึง ห้ามเลือด ใช้กับ<b>แผลตึงหรือผิวเปราะ</b> แต่<b>เสี่ยงขอบแผลขาดเลือดมากที่สุด</b>",
+   "Half-buried horizontal mattress (corner stitch): <b>ปลาย flap และแผลรูป V, Y, T</b> — ร้อยผ่าน dermis ของปลายโดยไม่ทะลุผิว",
+   "Flap จากแผลฉีก<b>ได้เลือดจากฐานเท่านั้น</b> ยิ่งปลายแหลมและยาวเทียบกับฐานยิ่งขาดเลือดง่าย — <b>เย็บไม่ตึง ไม่รัดปลาย</b> ถ้าปลายดำคล้ำชัดเจนตัดส่วนที่ตายออก",
+   "Running subcuticular: แผลผ่าตัดสะอาดที่เน้นความสวยงาม <b>ไม่มีรอยเข็มบนผิว</b>",
+   "ตัดไหม: <b>หน้า 3–5 วัน</b> · หนังศีรษะ 7–10 วัน · ลำตัว/แขน 7–10 วัน · <b>ขา ฝ่าเท้า และข้อพับ 10–14 วัน</b>"
+  ],
+  "opinion": "<b>เห็นด้วยกับคีย์ D ความมั่นใจสูง</b> — โจทย์บอกชัดว่าต้องการ<b>รักษาเลือดเลี้ยงปลาย flap</b> ซึ่งเป็นข้อบ่งชี้เฉพาะของ half-buried mattress (corner stitch); ต้นฉบับพิมพ์โจทย์และช้อยครบ ไม่มีการแต่งเพิ่ม",
+  "mnemonic": "<b>\"ปลายแหลม = ฝังครึ่ง\"</b>",
+  "guide": "Grabb and Smith's Plastic Surgery 9th ed. (2024); Roberts and Hedges' Clinical Procedures in Emergency Medicine 7th ed.",
+  "variants": [
+   "แผลที่หลังมือผิวหลวม ขอบแผลพับเข้าด้านใน → <b>vertical mattress</b> เพื่อ eversion",
+   "แผลผ่าตัดไทรอยด์ที่คอ ต้องการแผลสวย → <b>running subcuticular suture</b>",
+   "แผลฉีกที่หน้าแข้งของผู้สูงอายุผิวบางเปราะ แผลตึง → <b>horizontal mattress</b> (หรือ steri-strip) เพื่อกระจายแรงดึง",
+   "แผลรูปตัว Y ที่หนังศีรษะ มุมกลางเป็นปลายแหลมสามมุม → <b>half-buried corner stitch</b> ที่จุดรวมของปลาย flap"
+  ]
+ }
+}
