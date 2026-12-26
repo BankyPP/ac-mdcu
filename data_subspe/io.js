@@ -6,6 +6,7 @@
    R01 First Aid for Sx OSCEs (types:["OSCE"] = เห็นเฉพาะแท็บ OSCE, 22 พ.ย. 2026): แยกหน้าตามหัวข้อ OSCE ของวอร์ด — R01-0 ภาพรวม+สรุปทั้งบท · H1–H3 History taking · I1–I3 Imaging (+Pathology & staging) · P1–P4 Procedure · E1–E3 Physical examination · S1–S3 Spot Diagnosis · T1–T2 Instruments & devices · U1 Suture materials · รูป img/subr01_*
    R02 OSCE-MEQs Synopsis (types:["OSCE"], 22 พ.ย. 2026): ส่วนสรุป p3–21 → R02-0 ภาพรวม+ดัชนีข้อสอบ p22–199 · P1 · U1 · T1–T2 · H1 · E1–E2 · I1–I3 · S1–S7 · รูป img/subr02_* (ภาพหน้าสรุป เบลอใบหน้า)
    R03 Surgical instruments & Suture materials (types:["OSCE"], 22 พ.ย. 2026): รวม 5 ไฟล์ A–E → R03-0 ภาพรวม+สรุปทั้งบท+จุดต่าง · U1–U4 Suture materials · T1–T4 Instruments & devices · P1 Procedure · รูป img/subr03_*
+   R04 OSCE + MEQ (2) (types:["MEQ","OSCE"], 27 ธ.ค. 2026): R04-0 ภาพรวม+จุดต่าง · P1 · U1 · T1 · E1 · H1 · S1–S6 · O1 (order) · I1–I3 · ต้นฉบับ parts/r04/io_*.py → build_io.py
    N โน้ตวอร์ด Subspe Sx (23 พ.ย. 2026): N07 CVT → N-cpb · N-nodule · N-lungdx · N-calung · N-meta · N-onco-thx (topic Cardiothoracic surgery) · N01 CVT (25 พ.ย. 2026) → N-icd · N-icdset */
 W.IO={
 "docs": [
@@ -1248,7 +1249,8 @@ W.IO={
 "legend": "<span><span class=\"imp\">ตัวแดง</span> = ไฮไลต์ชมพู/กรอบเหลืองบนสไลด์</span><span><span class=\"hw\">ตัวเอียงม่วง</span> = ลายมือในไฟล์ (เหลือง/ขาว ไทย+อังกฤษ · น้ำเงินบางหน้า)</span><span>ไม่พบดาว/สามเหลี่ยม/วงกลมเขียวของคณะ และไม่มีกากบาท → ทุกหน้าถือเป็น \"สำคัญ\" · p11 = ภาพถ่ายจอสไลด์ WHO 2021 ที่ฉายในห้อง · p26 = Thank you</span><span><span class=\"chip e\">เสริม</span> = เพิ่มจาก guideline/ตำรา · <span class=\"chip g\">📖 อธิบาย</span> = สไลด์มีแค่หัวข้อ/รูป → อธิบายว่าคืออะไร ต้องรู้อะไรเพิ่ม</span><span><span class=\"chip x\">✏ แก้</span> = แก้ข้อมูลที่ผิด · <span class=\"chip d\">! ต่าง</span> = สไลด์/ลายมือต่างจาก guideline ล่าสุด (เขียนทั้งสองแบบ) · <span class=\"chip s\">ซ้ำ</span> = ตรงกัน · <span class=\"chip gl\">📘 Guideline</span> = เนื้อหา guideline ท้ายกล่อง</span><span><span class=\"cr\">p21</span> = หน้า PDF</span>",
 "pages": [
 {
-"id": "L99.08-1", "sk": "L26-1",
+"id": "L99.08-1",
+"sk": "L26-1",
 "title": "General concept · classification (primary: neuroepithelial · cranial nerve/meninges · germ cell · lymphoma · sellar · cyst/tumor-like · secondary: local extension · metastasis) · benign ก็ตายได้ · location สำคัญเท่า behavior",
 "topics": [
 "Neurosurgery"
@@ -1273,7 +1275,8 @@ W.IO={
 ]
 },
 {
-"id": "L99.08-2", "sk": "L26-2",
+"id": "L99.08-2",
+"sk": "L26-2",
 "title": "Clinical presentation: ICP สูง (morning headache · vomiting · papilledema) · deficit · seizure/neuralgia · hydrocephalus · หัวโต · herniation (uncal · tonsillar) · endocrine · papilledema vs optic atrophy",
 "topics": [
 "Neurosurgery"
@@ -1288,7 +1291,8 @@ W.IO={
 ]
 },
 {
-"id": "L99.08-3", "sk": "L26-3",
+"id": "L99.08-3",
+"sk": "L26-3",
 "title": "Investigation (MRI + Gd = gold standard) · stereotactic biopsy · surgery (curative · maximal safe resection · internal/external decompression · CSF shunt) · radiotherapy (SRS · SRT) · chemotherapy (temozolomide)",
 "topics": [
 "Neurosurgery"
@@ -1313,7 +1317,8 @@ W.IO={
 ]
 },
 {
-"id": "L99.08-4", "sk": "L26-4",
+"id": "L99.08-4",
+"sk": "L26-4",
 "title": "Glioma: astrocytoma · oligodendroglioma · ependymoma · glioblastoma · WHO 2021 (4 กลุ่ม) · pilocytic astrocytoma · malignant glioma (butterfly)",
 "topics": [
 "Neurosurgery"
@@ -1339,7 +1344,8 @@ W.IO={
 ]
 },
 {
-"id": "L99.08-5", "sk": "L26-5",
+"id": "L99.08-5",
+"sk": "L26-5",
 "title": "Ependymoma · Medulloblastoma · Pineal region tumors (germinoma · Parinaud syndrome)",
 "topics": [
 "Neurosurgery"
@@ -1361,7 +1367,8 @@ W.IO={
 ]
 },
 {
-"id": "L99.08-6", "sk": "L26-6",
+"id": "L99.08-6",
+"sk": "L26-6",
 "title": "Meningioma (arachnoid cap cell · convexity · parasagittal · skull base) · Acoustic tumor = vestibular schwannoma",
 "topics": [
 "Neurosurgery"
@@ -1388,7 +1395,8 @@ W.IO={
 ]
 },
 {
-"id": "L99.08-7", "sk": "L26-7",
+"id": "L99.08-7",
+"sk": "L26-7",
 "title": "Pituitary tumors (vision · endocrine · ICP) · Prolactinoma · Cushing disease (IPSS) · Acromegaly · Transsphenoidal surgery",
 "topics": [
 "Neurosurgery"
@@ -1414,7 +1422,8 @@ W.IO={
 ]
 },
 {
-"id": "L99.08-8", "sk": "L26-8",
+"id": "L99.08-8",
+"sk": "L26-8",
 "title": "Craniopharyngioma (Rathke pouch · cystic + calcified) · Metastasis (lung · breast · grey–white junction · edema · Sx vs RT/SRS)",
 "topics": [
 "Neurosurgery"
@@ -1441,7 +1450,8 @@ W.IO={
 ]
 },
 {
-"id": "L99.08-9", "sk": "L26-9",
+"id": "L99.08-9",
+"sk": "L26-9",
 "title": "สรุปรวมบท L99.08 · ก้อนไหนอยู่ไหน · ตัวเลขที่ต้องจำ · จุดต่าง/แก้/เสริม · guideline ล่าสุด",
 "topics": [
 "Neurosurgery"
@@ -1461,7 +1471,8 @@ W.IO={
 "legend": "<span><span class=\"imp\">ตัวแดง</span> = ไฮไลต์/ตัวแดงบนสไลด์ (เหลือง/ม่วง/น้ำตาล)</span><span><span class=\"hw\">ตัวเอียงม่วง</span> = ลายมือในไฟล์ (ปากกาน้ำเงิน ไทย+อังกฤษ)</span><span>★ = ดาวแดงวาดมือในไฟล์ (p6, p8, p16, p20, p28, p62) → ถือเป็นจุดเน้น · ❌ = กากบาทแดงหน้า p12 (ตาราง MRI signal ของ ICH) + ลายมือ \"(ไม่ท่อง)\" → ไม่ออก · ไม่พบดาว/สามเหลี่ยม/วงกลมเขียวที่พิมพ์มากับสไลด์ของคณะ → หน้าอื่นทุกหน้าถือเป็น \"สำคัญ\"</span><span><span class=\"chip e\">เสริม</span> = เพิ่มจาก guideline/ตำรา · <span class=\"chip g\">📖 อธิบาย</span> = สไลด์มีแค่หัวข้อ/รูป → อธิบายว่าคืออะไร ต้องรู้อะไรเพิ่ม</span><span><span class=\"chip x\">✏ แก้</span> = แก้ข้อมูลที่ผิด · <span class=\"chip d\">! ต่าง</span> = สไลด์/ลายมือต่างจาก guideline ล่าสุด (เขียนทั้งสองแบบ) · <span class=\"chip s\">ซ้ำ</span> = ตรงกัน · <span class=\"chip gl\">📘 Guideline</span> = เนื้อหา guideline ท้ายกล่อง</span><span><span class=\"cr\">p21</span> = หน้า PDF</span>",
 "pages": [
 {
-"id": "L99.07-1", "sk": "L27-1",
+"id": "L99.07-1",
+"sk": "L27-1",
 "title": "Hemorrhagic stroke: ICH · SAH · IVH · สัดส่วน · case fatality · สาเหตุ (HYPERTENSION · AVM · aneurysm · tumor · coagulopathy · CAA · cavernoma · dAVF · post-infarct transformation)",
 "topics": [
 "Neurosurgery"
@@ -1476,7 +1487,8 @@ W.IO={
 ]
 },
 {
-"id": "L99.07-2", "sk": "L27-2",
+"id": "L99.07-2",
+"sk": "L27-2",
 "title": "Clinical presentation (sudden deficit · ICP↑ · seizure–AVM · headache–SAH) · อาการตามตำแหน่ง (basal ganglia · thalamus · cerebellum · brainstem) · initial assessment · routine labs",
 "topics": [
 "Neurosurgery"
@@ -1495,7 +1507,8 @@ W.IO={
 ]
 },
 {
-"id": "L99.07-3", "sk": "L27-3",
+"id": "L99.07-3",
+"sk": "L27-3",
 "title": "Imaging: CT ไม่ฉีดสี (gold standard acute) · CT contrast · CTA · MRI/MRA · DSA · วิวัฒนาการเลือดบน CT · ❌ MRI signal · ข้อบ่งชี้ cerebral angiography",
 "topics": [
 "Neurosurgery"
@@ -1521,7 +1534,8 @@ W.IO={
 ]
 },
 {
-"id": "L99.07-4", "sk": "L27-4",
+"id": "L99.07-4",
+"sk": "L27-4",
 "title": "ICH: ตำแหน่ง (lobar · basal ganglia · thalamus · cerebellum · pons) · หลอดเลือด perforating · long-term mortality · risk factors · hypertensive hemorrhage (lipohyalinosis · Charcot–Bouchard)",
 "topics": [
 "Neurosurgery"
@@ -1536,7 +1550,8 @@ W.IO={
 ]
 },
 {
-"id": "L99.07-5", "sk": "L27-5",
+"id": "L99.07-5",
+"sk": "L27-5",
 "title": "AVM (presentation · treatment · ICH ในเด็ก) · Cerebral amyloid angiopathy · Cavernoma",
 "topics": [
 "Neurosurgery"
@@ -1560,7 +1575,8 @@ W.IO={
 ]
 },
 {
-"id": "L99.07-6", "sk": "L27-6",
+"id": "L99.07-6",
+"sk": "L27-6",
 "title": "Sympathomimetics · Medications/coagulopathy · Tumors (primary · metastasis) · Dural AV fistula · Hemorrhagic infarct",
 "topics": [
 "Neurosurgery"
@@ -1579,7 +1595,8 @@ W.IO={
 ]
 },
 {
-"id": "L99.07-7", "sk": "L27-7",
+"id": "L99.07-7",
+"sk": "L27-7",
 "title": "Progression of hematoma (growth ใน 6 ชม.แรก) · ICH volume ABC/2 · ICH score · angiographic yield · secondary injury (herniation · hydrocephalus · edema 4–5 วัน)",
 "topics": [
 "Neurosurgery"
@@ -1598,7 +1615,8 @@ W.IO={
 ]
 },
 {
-"id": "L99.07-8", "sk": "L27-8",
+"id": "L99.07-8",
+"sk": "L27-8",
 "title": "Treatment ICH: stroke unit · general measures (fluid · glucose · AED · steroid · temperature) · reversal of anticoagulant/antiplatelet · DVT prevention · ICP · blood pressure (AHA 2007 vs 2022 · INTERACT)",
 "topics": [
 "Neurosurgery"
@@ -1624,7 +1642,8 @@ W.IO={
 ]
 },
 {
-"id": "L99.07-9", "sk": "L27-9",
+"id": "L99.07-9",
+"sk": "L27-9",
 "title": "Surgical treatment ICH: STICH · craniotomy (cerebellar &gt; 3 cm · lobar ≤ 1 cm) · minimally invasive · decompressive craniectomy · recurrent ICH (annual risk)",
 "topics": [
 "Neurosurgery"
@@ -1647,7 +1666,8 @@ W.IO={
 ]
 },
 {
-"id": "L99.07-10", "sk": "L27-10",
+"id": "L99.07-10",
+"sk": "L27-10",
 "title": "Subarachnoid hemorrhage: outcome · etiology (ruptured aneurysm) · risk factors · presentation · CT · LP/xanthochromia · traumatic tap vs true SAH · flowchart · clipping vs coiling · medical treatment",
 "topics": [
 "Neurosurgery"
@@ -1673,7 +1693,8 @@ W.IO={
 ]
 },
 {
-"id": "L99.07-11", "sk": "L27-11",
+"id": "L99.07-11",
+"sk": "L27-11",
 "title": "Intraventricular hemorrhage: primary vs secondary · treatment (EVD · intraventricular fibrinolytic · shunt)",
 "topics": [
 "Neurosurgery"
@@ -1699,7 +1720,8 @@ W.IO={
 ]
 },
 {
-"id": "L99.07-12", "sk": "L27-12",
+"id": "L99.07-12",
+"sk": "L27-12",
 "title": "สรุปรวมบท L99.07 · ตัวเลขที่ต้องจำ · จุดต่าง/แก้/เสริม · guideline ล่าสุด",
 "topics": [
 "Neurosurgery"
@@ -1743,7 +1765,8 @@ W.IO={
 "legend": "<span>เนื้อหาปกติ / <b>ตัวหนา</b> = จากสไลด์ (ไฟล์ main ปีนี้ ไม่มีลายมือ/ไฮไลต์)</span><span><span class=\"imp\">ตัวแดง</span> = ตัวแดงบนสไลด์ (p29, p31)</span><span>สัญลักษณ์ของคณะ (★ ▲ 🟢 ❌): ไม่พบในบทนี้ → ทุกหน้าถือเป็น \"สำคัญ\" · วงกลมสีที่หัวสไลด์ (แดง = abdominal wall · ฟ้า = acute abdomen · ส้ม = acute scrotum) เป็นสีธีม ไม่ใช่สัญลักษณ์</span><span><span class=\"chip g\">📖 อธิบาย</span> = อธิบายเพิ่มจากตำรา (สไลด์มีแค่หัวข้อ/รูป)</span><span><span class=\"chip e\">เสริม</span> = เพิ่มจาก guideline · <span class=\"chip x\">⚠ ตรวจ</span> = สไลด์ขัดกันเอง/ต้องระวัง · <span class=\"chip d\">! ต่าง</span> = สไลด์ต่างจาก guideline ล่าสุด (เขียนทั้งสองแบบ) · <span class=\"chip s\">ซ้ำ</span> = ตรงกัน · <span class=\"chip gl\">📘 Guideline</span> = เนื้อหา guideline ท้ายกล่อง</span><span><span class=\"cr\">p18</span> = หน้า PDF</span>",
 "pages": [
 {
-"id": "L26-1", "sk": "L28-1",
+"id": "L26-1",
+"sk": "L28-1",
 "title": "Abdominal wall defect: Omphalocele vs Gastroschisis (sac · location · anomalies · delivery · urgency · prognosis) · prenatal Dx · initial management · silo · paint and wait",
 "topics": [
 "Pediatric surgery"
@@ -1762,7 +1785,8 @@ W.IO={
 ]
 },
 {
-"id": "L26-2", "sk": "L28-2",
+"id": "L26-2",
+"sk": "L28-2",
 "title": "Acute abdomen in children: approach (localized · obstruction · peritonitis · mass) · DDx ตามตำแหน่งปวด (RUQ · epigastric · LUQ · periumbilical · RLQ · hypogastric · LLQ)",
 "topics": [
 "Pediatric surgery"
@@ -1777,7 +1801,8 @@ W.IO={
 ]
 },
 {
-"id": "L26-3", "sk": "L28-3",
+"id": "L26-3",
+"sk": "L28-3",
 "title": "Acute appendicitis in children: age 8–15 · < 5 yr rupture · PAS vs Alvarado · US first / CT · algorithm · ruptured appendicitis (phlegmon · abscess · interval appendectomy)",
 "topics": [
 "Pediatric surgery"
@@ -1800,7 +1825,8 @@ W.IO={
 ]
 },
 {
-"id": "L26-4", "sk": "L28-4",
+"id": "L26-4",
+"sk": "L28-4",
 "title": "Meckel's diverticulum: Organ of TWO · diverticulitis · obstruction (intussusception · omphalomesenteric band) · LGIB · Tc-99m pertechnetate scan · diverticulectomy vs segmental resection",
 "topics": [
 "Pediatric surgery"
@@ -1815,7 +1841,8 @@ W.IO={
 ]
 },
 {
-"id": "L26-5", "sk": "L28-5",
+"id": "L26-5",
+"sk": "L28-5",
 "title": "Intussusception: 4–9 months · intussusceptum/intussuscipiens · currant jelly stool · target & pseudokidney sign · air enema (contraindications) · operative indications",
 "topics": [
 "Pediatric surgery"
@@ -1834,7 +1861,8 @@ W.IO={
 ]
 },
 {
-"id": "L26-6", "sk": "L28-6",
+"id": "L26-6",
+"sk": "L28-6",
 "title": "Acute scrotum: testicular torsion (age · cremasteric reflex · Prehn · Doppler · TWIST score · viability vs time · goal ≤ 6 hr · detorsion + orchiopexy / orchiectomy · contralateral fixation) · incarcerated inguinal hernia",
 "topics": [
 "Pediatric surgery",
@@ -1858,7 +1886,8 @@ W.IO={
 ]
 },
 {
-"id": "L26-7", "sk": "L28-7",
+"id": "L26-7",
+"sk": "L28-7",
 "title": "สรุปรวมบท L26 · ตัวเลขที่ต้องจำ · จุดต่าง/เสริม · guideline ล่าสุด",
 "topics": [
 "Pediatric surgery"
@@ -1900,7 +1929,8 @@ W.IO={
 "legend": "<span>ข้อความที่ไม่มีป้าย = จากสไลด์ (<b>ตัวหนา</b> = หัวข้อ/ตัวหนาบนสไลด์) · ใช้ 2 ไฟล์ของสไลด์ชุดเดียวกัน merge เสริมกัน ไม่ยึดไฟล์ใดเป็นหลัก</span><span><span class=\"imp\">ตัวแดง</span> = ไฮไลต์ในไฟล์ใดไฟล์หนึ่ง (78 ม่วง · 79 ชมพู/ฟ้า/ม่วงอ่อน/เขียว)</span><span><span class=\"hw\">✍79 …</span> = ลายมือ 79 (ไฟล์ handout ของรุ่น 79 · หลายสี รวมภาพ/ผังที่ผู้จดแปะ) · <span class=\"hw\">✍78 …</span> = ลายมือ 78 (ปากกาน้ำเงิน) · [อ่านไม่ออก] = ลายมือส่วนที่อ่านไม่ได้</span><span><span class=\"chip x\">🔴 คณะ</span> = สัญลักษณ์คณะ ดาวแดงเล็กในไฟล์ 78 (p26 \"Prolonged jaundice\" ของ biliary atresia) = สำคัญมาก · ไม่พบ ▲ 🟢 ❌ · ★/✱/* = ดาวที่ผู้จดวาดเอง · สติกเกอร์การ์ตูนในไฟล์ 79 เป็นการตกแต่ง ไม่ใช่สัญลักษณ์</span><span><span class=\"chip g\">📖 อธิบาย</span> = อธิบายเพิ่มจากตำรา (สไลด์มีแค่หัวข้อ/รูป หรือปี 4 ควรรู้) · <span class=\"chip e\">เสริม</span> = เพิ่มจาก guideline/งานวิจัย</span><span><span class=\"chip x\">✏ แก้</span> = แก้ข้อมูล/คำที่ผิด · <span class=\"chip x\">⚠ ตรวจ</span> = ไฟล์/ลายมือขัดกันเอง หรือจดผิดที่ · <span class=\"chip d\">! ต่าง</span> = สไลด์/ลายมือต่างจาก guideline ล่าสุด หรือสองไฟล์ไม่ตรงกัน (เขียนทั้งสองแบบ) · <span class=\"chip s\">ซ้ำ</span> = ตรงกัน · <span class=\"chip gl\">📘 Guideline</span> = เนื้อหา guideline ท้ายกล่อง</span><span><span class=\"cr\">p26</span> = เลขสไลด์ (ไฟล์ 78 และ 79 เรียง 1:1)</span>",
 "pages": [
 {
-"id": "L27-1", "sk": "L29-1",
+"id": "L27-1",
+"sk": "L29-1",
 "title": "Inguinal hernia: indirect (m/c ในเด็ก · lateral ต่อ inferior epigastric · PPV · ชาย 5–10 : 1) · embryology processus vaginalis · indirect vs direct · silk glove sign · Dx จาก Hx + PE · incarceration · herniotomy vs LPEC/intracorporeal · preterm",
 "topics": [
 "Pediatric surgery",
@@ -1924,7 +1954,8 @@ W.IO={
 ]
 },
 {
-"id": "L27-2", "sk": "L29-2",
+"id": "L27-2",
+"sk": "L29-2",
 "title": "Hydrocele: fluid ใน tunica vaginalis · vaginal vs of the cord · communicating vs non-communicating · Type 0–7 · transillumination · หายเองขวบปีแรก · F/U q 3–6 mo · ผ่าเมื่อเกิน 1–2 ปี / แยก hernia ไม่ได้",
 "topics": [
 "Pediatric surgery",
@@ -1944,7 +1975,8 @@ W.IO={
 ]
 },
 {
-"id": "L27-3", "sk": "L29-3",
+"id": "L27-3",
+"sk": "L29-3",
 "title": "Umbilical hernia: umbilical ring ไม่ปิด · หายเอง 3–5 ปี · ข้อบ่งชี้ผ่า (> 4–5 ปี · symptomatic · defect > 1.5 cm วัดที่ sheath)",
 "topics": [
 "Pediatric surgery"
@@ -1963,7 +1995,8 @@ W.IO={
 ]
 },
 {
-"id": "L27-4", "sk": "L29-4",
+"id": "L27-4",
+"sk": "L29-4",
 "title": "Undescended testis: true vs ectopic (gubernaculum) · P/E · bilateral non-palpable/ambiguous → karyotype · US adjunct vs guideline · malignancy (seminoma) · infertility · torsion · orchidopexy vs laparoscopy · 6–18 เดือน",
 "topics": [
 "Pediatric surgery",
@@ -1987,7 +2020,8 @@ W.IO={
 ]
 },
 {
-"id": "L27-5", "sk": "L29-5",
+"id": "L27-5",
+"sk": "L29-5",
 "title": "Biliary atresia: m/c obstructive cholestasis ทารก · East Asia 1:5,000–9,000 · 🔴 jaundice > 2 wk + pale stool + dark urine · DB · triangular cord · GB ghost triad · DISIDA r/o · IOC gold standard · Kasai < 60 วัน · liver transplant",
 "topics": [
 "Pediatric surgery"
@@ -2014,7 +2048,8 @@ W.IO={
 ]
 },
 {
-"id": "L27-6", "sk": "L29-6",
+"id": "L27-6",
+"sk": "L29-6",
 "title": "Choledochal cyst: APBJ · Asian 1:13,000 · Todani I–V (I m/c · V Caroli) · triad jaundice/pain/RUQ mass · US → MRCP · cyst excision + cholecystectomy + Roux-en-Y hepaticojejunostomy · malignant potential",
 "topics": [
 "Pediatric surgery"
@@ -2033,7 +2068,8 @@ W.IO={
 ]
 },
 {
-"id": "L27-7", "sk": "L29-7",
+"id": "L27-7",
+"sk": "L29-7",
 "title": "Neck mass: thyroglossal duct cyst (midline · ขยับเมื่อกลืน/แลบลิ้น · US · thyroid scan/TFT · Sistrunk) · cystic hygroma = lymphatic malformation (posterior triangle · micro/macro/combined · sclerotherapy)",
 "topics": [
 "Pediatric surgery"
@@ -2052,7 +2088,8 @@ W.IO={
 ]
 },
 {
-"id": "L27-8", "sk": "L29-8",
+"id": "L27-8",
+"sk": "L29-8",
 "title": "Tongue tie (ankyloglossia): short/thick lingual frenulum · poor latch · breastfeeding difficulty · articulation · symptomatic → lingual frenotomy",
 "topics": [
 "Pediatric surgery"
@@ -2075,7 +2112,8 @@ W.IO={
 ]
 },
 {
-"id": "L27-9", "sk": "L29-9",
+"id": "L27-9",
+"sk": "L29-9",
 "title": "สรุปรวมบท L27 · take-home · ตัวเลขที่ต้องจำ · จุดต่างระหว่างไฟล์/ลายมือ · จุดต่างจาก guideline · ตาราง guideline ล่าสุด",
 "topics": [
 "Pediatric surgery",
@@ -2142,7 +2180,8 @@ W.IO={
 "legend": "<span><span class=\"imp\">ตัวแดง</span> = ไฮไลต์เหลือง/ม่วงบนสไลด์ (ทับกันเป็นสีน้ำตาลทอง)</span><span><span class=\"hw\">ตัวเอียงม่วง</span> = ลายมือในไฟล์ (น้ำเงิน ไทย+อังกฤษ · หน้าพื้นดำเป็นลายมือเหลือง) · ★ = ดาวแดงวาดมือ (p6, p33)</span><span>ไม่พบดาว/สามเหลี่ยม/วงกลมเขียวที่พิมพ์มากับสไลด์ และไม่มีกากบาท → ทุกหน้าถือเป็น \"สำคัญ\" · p36–p43 = ภาพหน้าจอสไลด์ที่ฉาย</span><span><span class=\"chip e\">เสริม</span> = เพิ่มจาก guideline/ตำรา · <span class=\"chip g\">📖 อธิบาย</span> = สไลด์มีแค่หัวข้อ/รูป → อธิบายว่าคืออะไร ต้องรู้อะไรเพิ่ม</span><span><span class=\"chip x\">✏ แก้</span> = แก้ข้อมูลที่ผิด · <span class=\"chip d\">! ต่าง</span> = สไลด์/ลายมือต่างจาก guideline ล่าสุด (เขียนทั้งสองแบบ) · <span class=\"chip s\">ซ้ำ</span> = ตรงกัน · <span class=\"chip gl\">📘 Guideline</span> = เนื้อหาจาก guideline ฉบับล่าสุด (EAU 2026 · AUA 2026)</span><span><span class=\"cr\">p21</span> = หน้า PDF</span>",
 "pages": [
 {
-"id": "L99.05-1", "sk": "L30-1",
+"id": "L99.05-1",
+"sk": "L30-1",
 "title": "Description · Epidemiology (เหนือ–อีสาน · 30–59 ปี) · Genetics (cystinuria · RTA) · Pathophysiology (supersaturation · inhibitor) · ชนิดนิ่ว (CaOx ~90% · uric ~10% · struvite · cystine · CaP)",
 "topics": [
 "Urology"
@@ -2161,7 +2200,8 @@ W.IO={
 ]
 },
 {
-"id": "L99.05-2", "sk": "L30-2",
+"id": "L99.05-2",
+"sk": "L30-2",
 "title": "Causes: calcium (hyperparathyroidism · sarcoidosis · idiopathic) · uric acid (gout · myeloproliferative · dehydration · radiolucent · IVP filling defect) · struvite (urease · Proteus · E. coli ไม่มี) · cystine · lower tract (foreign body · BOO)",
 "topics": [
 "Urology"
@@ -2184,7 +2224,8 @@ W.IO={
 ]
 },
 {
-"id": "L99.05-3", "sk": "L30-3",
+"id": "L99.05-3",
+"sk": "L30-3",
 "title": "Signs & symptoms: renal colic · 3 จุดแคบ ureter + ปวดร้าว · bladder stone (ฉี่สะดุด) · History (นิ่วซ้ำ · UTI) · PE (non-specific) · Lab (UA · CBC · Cr)",
 "topics": [
 "Urology"
@@ -2203,7 +2244,8 @@ W.IO={
 ]
 },
 {
-"id": "L99.05-4", "sk": "L30-4",
+"id": "L99.05-4",
+"sk": "L30-4",
 "title": "Imaging: ① NCCT first line · ② IVP · ③ Ultrasound · ④ Retrograde pyelography · สิ่งแปลกปลอม (นาฬิกา · ปรอท) · Staghorn",
 "topics": [
 "Urology"
@@ -2226,7 +2268,8 @@ W.IO={
 ]
 },
 {
-"id": "L99.05-5", "sk": "L30-5",
+"id": "L99.05-5",
+"sk": "L30-5",
 "title": "Differential diagnosis: flank/abdominal pain (AAA · ischemia · appendicitis · pyelonephritis) · hematuria · filling defect (TCC · RCC · benign) · Complication (sepsis · renal dysfunction)",
 "topics": [
 "Urology"
@@ -2245,7 +2288,8 @@ W.IO={
 ]
 },
 {
-"id": "L99.05-6", "sk": "L30-6",
+"id": "L99.05-6",
+"sk": "L30-6",
 "title": "Treatment: general measures (< 4–5 mm หลุด · > 1 cm ไม่หลุด) · indication for intervention · Medical (NSAIDs · not antispasmodic · fluid ไม่ช่วย · MET · 4–6 wk)",
 "topics": [
 "Urology"
@@ -2271,7 +2315,8 @@ W.IO={
 ]
 },
 {
-"id": "L99.05-7", "sk": "L30-7",
+"id": "L99.05-7",
+"sk": "L30-7",
 "title": "Surgical: drainage (stent/PCN) · นิ่วไต (SWL < 2 cm · PCNL > 2 cm) · นิ่วท่อไต (SWL · URS) · นิ่วกระเพาะปัสสาวะ · ESWL · PCNL · URS",
 "topics": [
 "Urology"
@@ -2294,7 +2339,8 @@ W.IO={
 ]
 },
 {
-"id": "L99.05-8", "sk": "L30-8",
+"id": "L99.05-8",
+"sk": "L30-8",
 "title": "Patient education (urine ใส · 2.5 L) · Follow up (Ca 6–12 เดือน · struvite ทุกเดือน) · สรุปรวมบท · ตัวเลขที่ต้องจำ · จุดต่าง/แก้ · guideline ล่าสุด",
 "topics": [
 "Urology"
@@ -2330,7 +2376,8 @@ W.IO={
 "legend": "<span><span class=\"imp\">ตัวแดง</span> = ไฮไลต์บนสไลด์ (น้ำตาลทอง · ม่วง · ชมพู/เทาบางหน้า)</span><span><span class=\"hw\">ตัวเอียงม่วง</span> = ลายมือในไฟล์ (น้ำเงิน ไทย+อังกฤษ) · ★ = ดาว/ดาวแดงวาดมือ (p26, p30, p43, p45)</span><span>ไม่พบดาว/สามเหลี่ยม/วงกลมเขียวที่พิมพ์มากับสไลด์ และไม่มีกากบาท → ทุกหน้าถือเป็น \"สำคัญ\" · p19, p25, p42 = หน้าคั่นหัวข้อ · p58–p59 = ภาพปิดท้าย (ไม่เกี่ยวเนื้อหา)</span><span><span class=\"chip e\">เสริม</span> = เพิ่มจาก guideline/ตำรา · <span class=\"chip g\">📖 อธิบาย</span> = สไลด์มีแค่หัวข้อ/รูป → อธิบายว่าคืออะไร ต้องรู้อะไรเพิ่ม</span><span><span class=\"chip x\">✏ แก้</span> = แก้ข้อมูลที่ผิด · <span class=\"chip d\">! ต่าง</span> = สไลด์/ลายมือต่างจาก guideline ล่าสุด (เขียนทั้งสองแบบ) · <span class=\"chip s\">ซ้ำ</span> = ตรงกัน · <span class=\"chip gl\">📘 Guideline</span> = เนื้อหาจาก guideline ฉบับล่าสุด (EAU 2026 · IDSA 2025 · CDC 2021)</span><span><span class=\"cr\">p21</span> = หน้า PDF</span>",
 "pages": [
 {
-"id": "L99.06-1", "sk": "L31-1",
+"id": "L99.06-1",
+"sk": "L31-1",
 "title": "Definition (UTI · bacteriuria · pyuria) · Complicated vs uncomplicated + factors · Route of infection (ascending) · Urinary pathogen (E. coli · CAUTI) · Evaluation",
 "topics": [
 "Urology"
@@ -2356,7 +2403,8 @@ W.IO={
 ]
 },
 {
-"id": "L99.06-2", "sk": "L31-2",
+"id": "L99.06-2",
+"sk": "L31-2",
 "title": "Investigation: urine collection (midstream · cath · SPA) · dipstick (LE · nitrite · rule out) · UA (pyuria > 50) · Urine culture (10² · 10⁵) · Imaging (US · CT/MRI · VCUG)",
 "topics": [
 "Urology"
@@ -2378,7 +2426,8 @@ W.IO={
 ]
 },
 {
-"id": "L99.06-3", "sk": "L31-3",
+"id": "L99.06-3",
+"sk": "L31-3",
 "title": "Bladder infection: uncomplicated cystitis (risk · clinical · nitrofurantoin · TMP-SMX · fosfomycin) · Emphysematous cystitis (gas in wall · beaded necklace · Foley)",
 "topics": [
 "Urology"
@@ -2404,7 +2453,8 @@ W.IO={
 ]
 },
 {
-"id": "L99.06-4", "sk": "L31-4",
+"id": "L99.06-4",
+"sk": "L31-4",
 "title": "Kidney infection: APN (triad · lab · OPD vs admit · 72 ชม.) · Emphysematous pyelonephritis (DM · mottled/crescent gas · PCD) · Infected hydronephrosis vs pyonephrosis · DJ stent / PCN",
 "topics": [
 "Urology"
@@ -2427,7 +2477,8 @@ W.IO={
 ]
 },
 {
-"id": "L99.06-5", "sk": "L31-5",
+"id": "L99.06-5",
+"sk": "L31-5",
 "title": "Renal abscess (CT · < 5 cm ATB · > 5 cm PCD) · Perinephric abscess (Gerota · ไข้ > 4 วัน) · XGP (triad · nephrectomy) · Fournier gangrene (debridement) · Bacteriuria in pregnancy",
 "topics": [
 "Urology"
@@ -2449,7 +2500,8 @@ W.IO={
 ]
 },
 {
-"id": "L99.06-6", "sk": "L31-6",
+"id": "L99.06-6",
+"sk": "L31-6",
 "title": "STD: Gonococcal urethritis (GN diplococci · NAAT · ceftriaxone · partner 60 วัน) · NGU (Chlamydia · M. genitalium) · Epididymitis (อายุ 35 · torsion · ยา 10 วัน)",
 "topics": [
 "Urology"
@@ -2471,7 +2523,8 @@ W.IO={
 ]
 },
 {
-"id": "L99.06-7", "sk": "L31-7",
+"id": "L99.06-7",
+"sk": "L31-7",
 "title": "Genital HSV (sacral ganglion · acyclovir · suppressive) · Syphilis (stages · darkfield · VDRL/TT · reverse algorithm · BPG · neurosyphilis · F/U) · สรุปรวมบท · ตัวเลข · จุดต่าง · guideline ล่าสุด",
 "topics": [
 "Urology"
@@ -2514,7 +2567,8 @@ W.IO={
 "legend": "<span><span class=\"imp\">ตัวแดง</span> = ไฮไลต์ม่วงบนสไลด์</span><span><span class=\"hw\">ตัวเอียงม่วง</span> = ลายมือในไฟล์ (น้ำเงิน ไทย+อังกฤษ) · ★ = ดาววาดมือ (★ น้ำเงิน p21 · ★ แดง p42) · วงรีแดงวาดมือ p26</span><span>ไม่พบดาว/สามเหลี่ยม/วงกลมเขียวที่พิมพ์มากับสไลด์ และไม่มีกากบาท → ทุกหน้าถือเป็น \"สำคัญ\" · p3, p15, p20, p28, p38, p54 = หน้าคั่นหัวข้อ · p43 = p42 และ p63 = p58 (เผยทีละส่วน)</span><span><span class=\"chip e\">เสริม</span> = เพิ่มจาก guideline/ตำรา · <span class=\"chip g\">📖 อธิบาย</span> = สไลด์มีแค่หัวข้อ/รูป → อธิบายว่าคืออะไร ต้องรู้อะไรเพิ่ม</span><span><span class=\"chip x\">✏ แก้</span> = แก้ข้อมูลที่ผิด · <span class=\"chip d\">! ต่าง</span> = สไลด์/ลายมือต่างจาก guideline ล่าสุด (เขียนทั้งสองแบบ) · <span class=\"chip s\">ซ้ำ</span> = ตรงกัน · <span class=\"chip gl\">📘 Guideline</span> = เนื้อหาจาก guideline ฉบับล่าสุด (EAU Paediatric Urology 2026 · AAP UTI 2026 · AUA VUR 2017)</span><span><span class=\"cr\">p21</span> = หน้า PDF</span>",
 "pages": [
 {
-"id": "L28-1", "sk": "L32-1",
+"id": "L28-1",
+"sk": "L32-1",
 "title": "Phimosis (นิยาม · physiologic vs pathologic · 4 ขวบ 90% · hygiene/รอ · steroid 4–8 wk · ballooning · circumcision · neonatal circumcision ข้อดี/ภาวะแทรกซ้อน) · Paraphimosis (emergency · manual reduction · dorsal slit)",
 "topics": [
 "Urology"
@@ -2537,7 +2591,8 @@ W.IO={
 ]
 },
 {
-"id": "L28-2", "sk": "L32-2",
+"id": "L28-2",
+"sk": "L32-2",
 "title": "Hypospadias (3 findings · anterior/middle/posterior 50/30/20 · ผลกระทบ · repair 6–12 เดือน · inner prepuce flap · ห้าม neonatal circumcision)",
 "topics": [
 "Urology"
@@ -2556,7 +2611,8 @@ W.IO={
 ]
 },
 {
-"id": "L28-3", "sk": "L32-3",
+"id": "L28-3",
+"sk": "L32-3",
 "title": "Disorder of sex development (presentation · micropenis · classification 46XX/46XY/sex chromosome/ovotesticular · evaluation · salt-wasting CAH · MDT gender assignment)",
 "topics": [
 "Urology"
@@ -2577,7 +2633,8 @@ W.IO={
 ]
 },
 {
-"id": "L28-4", "sk": "L32-4",
+"id": "L28-4",
+"sk": "L32-4",
 "title": "Vesicoureteral reflux (antireflux mechanism · primary vs secondary · US/VCUG/DMSA · grading I–V · renal scar · prophylaxis · spontaneous resolution · reimplantation)",
 "topics": [
 "Urology"
@@ -2607,7 +2664,8 @@ W.IO={
 ]
 },
 {
-"id": "L28-5", "sk": "L32-5",
+"id": "L28-5",
+"sk": "L32-5",
 "title": "Ureteropelvic junction obstruction (antenatal HN · presentation · US + diuretic renogram · intrinsic/crossing vessel/secondary VUR · conservative DRF > 40% · pyeloplasty) · สรุปรวมบท · ตัวเลข · จุดต่าง · guideline ล่าสุด",
 "topics": [
 "Urology"
@@ -2657,7 +2715,8 @@ W.IO={
 "legend": "<span><span class=\"imp\">ตัวแดง</span> = ไฮไลต์ชมพู/ม่วงบนสไลด์</span><span><span class=\"hw\">ตัวเอียงม่วง</span> = ลายมือในไฟล์ (ครีม/ขาว เป็นหลัก · น้ำเงินเข้มบางหน้า) · กรอบ/วงกลม/ขีดเส้นใต้สีครีม = เน้นด้วยมือ</span><span>ไม่พบดาว/สามเหลี่ยม/วงกลมเขียวที่พิมพ์มากับสไลด์ และไม่มีกากบาทคณะ → ทุกหน้าถือเป็น \"สำคัญ\" · p56 มีลายมือ × และ ↓ มุมซ้ายบน (ไม่มีคำอธิบาย) · สไลด์มุก/คั่น p2 p21 p27 p31 p34 p40 p43 · p63 = p13 · p67 = p14 · p75 = p58</span><span><span class=\"chip e\">เสริม</span> = เพิ่มจาก guideline/ตำรา · <span class=\"chip g\">📖 อธิบาย</span> = สไลด์มีแค่หัวข้อ/รูป/เคสไม่เฉลย → อธิบายว่าคืออะไร ต้องรู้อะไรเพิ่ม</span><span><span class=\"chip x\">✏ แก้</span> = แก้ข้อมูลที่ผิด · <span class=\"chip d\">! ต่าง</span> = สไลด์/ลายมือต่างจาก guideline ล่าสุด (เขียนทั้งสองแบบ) · <span class=\"chip s\">ซ้ำ</span> = ตรงกัน · <span class=\"chip gl\">📘 Guideline</span> = EAU Non-neurogenic Male LUTS 2026 · AUA LUTS/BPH 2026</span><span><span class=\"cr\">p21</span> = หน้า PDF</span>",
 "pages": [
 {
-"id": "L29.1-1", "sk": "L33.1-1",
+"id": "L29.1-1",
+"sk": "L33.1-1",
 "title": "Prostate gland (ตำแหน่ง · zones · หน้าที่) · BPH อุบัติการณ์ · DHT/5α-reductase type 1–2 · อุดกั้นแบบคงที่ (static) vs เคลื่อนที่ (dynamic)",
 "topics": [
 "Urology"
@@ -2680,7 +2739,8 @@ W.IO={
 ]
 },
 {
-"id": "L29.1-2", "sk": "L33.1-2",
+"id": "L29.1-2",
+"sk": "L33.1-2",
 "title": "LUTS (storage vs voiding) · IPSS 7 ข้อ + QoL · frequency vs polyuria (frequency-volume chart) · intermittency · urgency ≠ incontinence · nocturia · Case 1",
 "topics": [
 "Urology"
@@ -2706,7 +2766,8 @@ W.IO={
 ]
 },
 {
-"id": "L29.1-3", "sk": "L33.1-3",
+"id": "L29.1-3",
+"sk": "L33.1-3",
 "title": "ภาวะแทรกซ้อนของ BPH (residual urine → UTI · นิ่ว · ไตวาย · hematuria) · การวินิจฉัย (ประวัติ · DRE · uroflowmetry · TRUS)",
 "topics": [
 "Urology"
@@ -2729,7 +2790,8 @@ W.IO={
 ]
 },
 {
-"id": "L29.1-4", "sk": "L33.1-4",
+"id": "L29.1-4",
+"sk": "L33.1-4",
 "title": "การรักษา: watchful waiting · α-blocker · 5-ARI · combination · phytotherapy · TURP",
 "topics": [
 "Urology"
@@ -2755,7 +2817,8 @@ W.IO={
 ]
 },
 {
-"id": "L29.1-5", "sk": "L33.1-5",
+"id": "L29.1-5",
+"sk": "L33.1-5",
 "title": "Case 2–4 (อาการ × ขนาดต่อม) · MTOPS · dutasteride vs finasteride · CombAT",
 "topics": [
 "Urology"
@@ -2784,7 +2847,8 @@ W.IO={
 ]
 },
 {
-"id": "L29.1-6", "sk": "L33.1-6",
+"id": "L29.1-6",
+"sk": "L33.1-6",
 "title": "Prevention (สิ่งแวดล้อม · อาหาร phytoestrogen/antioxidant · metabolic · lifestyle) · สรุปรวมบท",
 "topics": [
 "Urology"
@@ -2826,7 +2890,8 @@ W.IO={
 "legend": "<span><span class=\"imp\">ตัวแดง</span> = ไฮไลต์ม่วง (ตัวกลายเป็นชมพู) / ชมพูบนสไลด์</span><span><span class=\"hw\">ตัวเอียงม่วง</span> = ลายมือในไฟล์ (ครีม/ขาว เป็นหลัก · น้ำเงินเข้ม p7 p12 p40) · กรอบ/วงกลม/ขีดเส้นใต้สีครีม = เน้นด้วยมือ</span><span><b>p2–p3 = สไลด์มุก</b> (แบบทดสอบจิตวิทยา + เฉลย) ไม่ใช่เนื้อหา ไม่ต้องเน้น · p44 การ์ตูนให้กำลังใจ · p19 หน้าคั่น · ไม่พบดาว/สามเหลี่ยม/วงกลมเขียวหรือกากบาทคณะ → ทุกหน้าที่เป็นเนื้อหาถือเป็น \"สำคัญ\"</span><span><span class=\"chip e\">เสริม</span> = เพิ่มจาก guideline/ตำรา · <span class=\"chip g\">📖 อธิบาย</span> = สไลด์มีแค่หัวข้อ/รูป → อธิบายว่าคืออะไร ต้องรู้อะไรเพิ่ม</span><span><span class=\"chip x\">✏ แก้</span> = แก้ข้อมูลที่ผิด · <span class=\"chip d\">! ต่าง</span> = สไลด์/ลายมือต่างจาก guideline ล่าสุด (สไลด์ชุดนี้ใช้ข้อมูลปี 2000–2005 จึงต่างหลายจุด) · <span class=\"chip s\">ซ้ำ</span> = ตรงกัน · <span class=\"chip gl\">📘 Guideline</span> = EAU Prostate Cancer 2026 · NCCN v5.2026 · AUA/ASTRO 2026 · AUA/SUO Early Detection 2026 · ACS Screening 2026</span><span><span class=\"cr\">p21</span> = หน้า PDF</span>",
 "pages": [
 {
-"id": "L29.2-1", "sk": "L33.2-1",
+"id": "L29.2-1",
+"sk": "L33.2-1",
 "title": "สไลด์มุกเปิดคาบ (p2–3) · สถิติ · อุบัติการณ์ตามเชื้อชาติ/ภูมิภาค · ไทย/รพ.จุฬาฯ · risk factors (อายุ · ครอบครัว · เชื้อชาติ · อาหาร)",
 "topics": [
 "Urology"
@@ -2857,7 +2922,8 @@ W.IO={
 ]
 },
 {
-"id": "L29.2-2", "sk": "L33.2-2",
+"id": "L29.2-2",
+"sk": "L33.2-2",
 "title": "การคัดกรอง: ACS · ESMO · ACP · shared decision · Thailand Urological Association · general practice (DRE · PSA · TRUS-biopsy)",
 "topics": [
 "Urology"
@@ -2888,7 +2954,8 @@ W.IO={
 ]
 },
 {
-"id": "L29.2-3", "sk": "L33.2-3",
+"id": "L29.2-3",
+"sk": "L33.2-3",
 "title": "การวินิจฉัย: presentation · DRE · serum PSA · TRUS · histology (Gleason/ISUP) · zones · biopsy scheme · repeat/stop biopsy · PI-RADS",
 "topics": [
 "Urology"
@@ -2928,7 +2995,8 @@ W.IO={
 ]
 },
 {
-"id": "L29.2-4", "sk": "L33.2-4",
+"id": "L29.2-4",
+"sk": "L33.2-4",
 "title": "การรักษาตามระยะ (localized · locally advanced · metastatic) · lead-time bias · RP/RT/brachytherapy · hormonal therapy · palliative/CRPC · สรุปรวมบท",
 "topics": [
 "Urology"
@@ -2987,7 +3055,8 @@ W.IO={
 "legend": "<span><span class=\"imp\">ตัวแดง</span> = ขีดเส้นแดงทับ / ไฮไลต์ชมพูบนสไลด์</span><span><span class=\"hw\">ตัวเอียงม่วง</span> = ลายมือในไฟล์ (น้ำเงินเข้ม + ขาว) · วงรี/ลูกศร/ขีดเส้นใต้ = เน้นด้วยมือ</span><span><b>ไม่มีสัญลักษณ์คณะ</b> (ดาว/สามเหลี่ยม) → ทุกหน้าที่เป็นเนื้อหาถือเป็น \"สำคัญ\" · หน้ารูปล้วน/หน้าคั่น: p4 p12 p13 p18 p26 p56 p78 p90 · p2 = เคสนำ · p64–68 = เคส MRI → CCRT → TME</span><span><span class=\"chip e\">เสริม</span> = เพิ่มจาก guideline/ตำรา · <span class=\"chip g\">📖 อธิบาย</span> = สไลด์มีแค่หัวข้อ/รูป → อธิบายว่าคืออะไร ต้องรู้อะไรเพิ่ม</span><span><span class=\"chip x\">✏ แก้</span> = แก้ข้อมูลที่ผิด · <span class=\"chip d\">! ต่าง</span> = สไลด์/ลายมือต่างจาก guideline ล่าสุด · <span class=\"chip s\">ซ้ำ</span> = ตรงกัน · <span class=\"chip gl\">📘 Guideline</span> = NCCN Colon v3.2026 · NCCN Rectal v2.2026 · NCCN Genetic/Familial v1.2026 · ESMO Rectal 2025 · ESMO Colon 2020 + Express Update 2026 · ASCRS Colon 2022 / Rectal 2020 + 2023 · AJCC 8th (V9 colon/rectum ปี 2027) · USPSTF 2021 · ACS 2026</span><span><span class=\"cr\">p21</span> = หน้า PDF</span>",
 "pages": [
 {
-"id": "L30-1", "sk": "L34-1",
+"id": "L30-1",
+"sk": "L34-1",
 "title": "เคสนำ (ชาย 60 ปี ถ่ายเป็นเลือด + mass 7 cm fixed) · อุบัติการณ์ · risk factors (FAP · Lynch/HNPCC · epigenetic · lifestyle) · carcinogenesis 3 pathways",
 "topics": [
 "Colorectal & Anorectal"
@@ -3024,7 +3093,8 @@ W.IO={
 ]
 },
 {
-"id": "L30-2", "sk": "L34-2",
+"id": "L30-2",
+"sk": "L34-2",
 "title": "อาการ · DRE · colonoscopy · pedunculated/sessile polyp · ESD · investigation (CEA · CT · MRI) · AJCC 8th TNM + stage + prognosis",
 "topics": [
 "Colorectal & Anorectal"
@@ -3062,7 +3132,8 @@ W.IO={
 ]
 },
 {
-"id": "L30-3", "sk": "L34-3",
+"id": "L30-3",
+"sk": "L34-3",
 "title": "การรักษามะเร็งลำไส้ใหญ่ (colon): หลักผ่าตัด · CME + central ligation · embryological plane · extended right colectomy/sigmoidectomy · en bloc · open vs laparoscopic",
 "topics": [
 "Colorectal & Anorectal"
@@ -3095,7 +3166,8 @@ W.IO={
 ]
 },
 {
-"id": "L30-4", "sk": "L34-4",
+"id": "L30-4",
+"sk": "L34-4",
 "title": "มะเร็งไส้ตรง (rectum): LAR · coloanal (ISR) · APR · TME (Heald) · surgical options ตามตำแหน่ง · proximal/distal/lateral (CRM) margin",
 "topics": [
 "Colorectal & Anorectal"
@@ -3125,7 +3197,8 @@ W.IO={
 ]
 },
 {
-"id": "L30-5", "sk": "L34-5",
+"id": "L30-5",
+"sk": "L34-5",
 "title": "Multimodality: ESMO algorithm · dMMR + PD-1 blockade (NEJM 2022) · TNT · เคส EMVI+/threatened CRM → CCRT → TME · robotic LAR (ROLARR · COLRAR · REAL) · ต้นทุน",
 "topics": [
 "Colorectal & Anorectal"
@@ -3169,7 +3242,8 @@ W.IO={
 ]
 },
 {
-"id": "L30-6", "sk": "L34-6",
+"id": "L30-6",
+"sk": "L34-6",
 "title": "Follow-up · mode of recurrence · treatment of metastasis (hepatectomy · RFA · ovarian/peritoneal) · awareness/screening · สรุปรวมบท",
 "topics": [
 "Colorectal & Anorectal"
@@ -3240,7 +3314,8 @@ W.IO={
 "legend": "<span><span class=\"imp\">ตัวแดง</span> = ไฮไลต์แดงบนสไลด์ (ป้ายส้ม/เหลืองในภาพ = ป้ายเดิมของสไลด์)</span><span><span class=\"hw\">ตัวเอียงม่วง</span> = ลายมือในไฟล์ (ขาวเป็นหลัก · น้ำเงินที่ p41) · เส้นแดงแนวตั้ง p6 = ลากด้วยมือ</span><span><b>ไม่มีสัญลักษณ์คณะ</b> → ทุกหน้าที่เป็นเนื้อหาถือเป็น \"สำคัญ\" · p2 = เคสนำ · p28–p34 = ภาพผ่าตัด/flap ไม่มีตัวพิมพ์ · p43 Thank You</span><span><span class=\"chip e\">เสริม</span> = เพิ่มจาก guideline/ตำรา · <span class=\"chip g\">📖 อธิบาย</span> = สไลด์มีแค่หัวข้อ/รูป → อธิบายว่าคืออะไร ต้องรู้อะไรเพิ่ม</span><span><span class=\"chip x\">✏ แก้</span> = แก้ข้อมูลที่ผิด · <span class=\"chip d\">! ต่าง</span> = สไลด์/ลายมือต่างจาก guideline ล่าสุด · <span class=\"chip s\">ซ้ำ</span> = ตรงกัน · <span class=\"chip gl\">📘 Guideline</span> = NCCN Head and Neck Cancers v3.2026 · AJCC 8th oral cavity (ยังไม่มี V9) · EHNS–ESMO–ESTRO SCCHN 2020 · WHO OPMD 2020/2021 · ADA Oral Cancer 2026</span><span><span class=\"cr\">p21</span> = หน้า PDF (part1 = p1–22 · part2 = p23–43 ใช้เลขต่อเนื่อง)</span>",
 "pages": [
 {
-"id": "L33-1", "sk": "L37-1",
+"id": "L33-1",
+"sk": "L37-1",
 "title": "เคสนำ (ชาย 63 ปี painless ulcerative mass ลิ้นซ้าย) · ขอบเขต oral cavity · risk factors · field cancerization/second primary · potentially malignant disorders (leukoplakia · erythroplakia · oral submucous fibrosis)",
 "topics": [
 "Plastic & Reconstructive surgery"
@@ -3277,7 +3352,8 @@ W.IO={
 ]
 },
 {
-"id": "L33-2", "sk": "L37-2",
+"id": "L33-2",
+"sk": "L37-2",
 "title": "อาการ · การตรวจช่องปาก · bimanual palpation · clinical evaluation · tissue biopsy · imaging · AJCC 8th staging (DOI · ENE)",
 "topics": [
 "Plastic & Reconstructive surgery"
@@ -3311,7 +3387,8 @@ W.IO={
 ]
 },
 {
-"id": "L33-3", "sk": "L37-3",
+"id": "L33-3",
+"sk": "L37-3",
 "title": "Tumor behavior · treatment · หลักผ่าตัด (R0 · margin) · wide excision + neck dissection (RND/MRND · therapeutic/elective) · radiotherapy · chemotherapy · marginal mandibulectomy · free flap reconstruction",
 "topics": [
 "Plastic & Reconstructive surgery"
@@ -3340,7 +3417,8 @@ W.IO={
 ]
 },
 {
-"id": "L33-4", "sk": "L37-4",
+"id": "L33-4",
+"sk": "L37-4",
 "title": "มะเร็งตามตำแหน่ง: lip · alveolar ridge · tongue · floor of mouth · buccal mucosa · retromolar trigone · hard palate (vs torus palatinus) · take home message · สรุปรวมบท",
 "topics": [
 "Plastic & Reconstructive surgery"
@@ -3393,7 +3471,8 @@ W.IO={
 "legend": "<span>สไลด์ชุดนี้ <b>ไม่มีไฮไลต์และไม่มีลายมือ</b> (สไลด์ทำใหม่) · ไม่พบดาว/สามเหลี่ยม/วงกลมเขียวหรือกากบาท → ทุกหน้าถือเป็น \"สำคัญ\" · ตัวหนา = คำสำคัญบนสไลด์</span><span><span class=\"chip e\">เสริม</span> = เพิ่มจาก guideline/ตำรา · <span class=\"chip g\">📖 อธิบาย</span> = สไลด์มีแค่หัวข้อ/รูป/คำถาม → อธิบายว่าคืออะไร ต้องรู้อะไรเพิ่ม</span><span><span class=\"chip x\">✏ แก้</span> = แก้ข้อมูลที่ผิด · <span class=\"chip d\">! ต่าง</span> = สไลด์ต่างจาก guideline ล่าสุด · <span class=\"chip s\">ซ้ำ</span> = ตรงกัน · <span class=\"chip gl\">📘 Guideline</span> = ACPA Parameters of Care 2024 · Craniosynostosis guideline 2020 (ERN CRANIO) · Robin sequence consensus 2016 · CNS positional plagiocephaly 2016 · GeneReviews TCS</span><span><span class=\"cr\">p21</span> = หน้า PDF · เบลอตาเด็กในรูปหน้า 6 และ 13</span>",
 "pages": [
 {
-"id": "L34-1", "sk": "L38-1",
+"id": "L34-1",
+"sk": "L38-1",
 "title": "Cleft lip and palate (primary vs secondary palate · 1 ใน 700 · CL±P vs isolated CP · lip anatomy · describe side/extent · spectrum · functional problems · intact lip hides cleft palate · feeding · treatment timeline · follow-up · team care)",
 "topics": [
 "Plastic & Reconstructive surgery"
@@ -3415,7 +3494,8 @@ W.IO={
 ]
 },
 {
-"id": "L34-2", "sk": "L38-2",
+"id": "L34-2",
+"sk": "L38-2",
 "title": "Craniosynostosis (Virchow · sagittal/metopic/unicoronal · positional vs lambdoid · refer now · syndromic 15–20% · big five Apert/Crouzon/Pfeiffer/Saethre–Chotzen/Muenke · functional problems · staged care)",
 "topics": [
 "Plastic & Reconstructive surgery"
@@ -3440,7 +3520,8 @@ W.IO={
 ]
 },
 {
-"id": "L34-3", "sk": "L38-3",
+"id": "L34-3",
+"sk": "L38-3",
 "title": "Pierre Robin sequence (triad · airway step 1–3 · cleft palate after airway safe) · Treacher Collins (TCOF1 · neural crest · features · staged care) · referral · three decisions · สรุปรวมบท",
 "topics": [
 "Plastic & Reconstructive surgery"
@@ -4715,6 +4796,505 @@ W.IO={
 {
 "t": "Gould CV, et al. Guideline for Prevention of Catheter-Associated Urinary Tract Infections 2009. CDC/HICPAC (updated 2019)",
 "u": "https://www.cdc.gov/infection-control/hcp/cauti/"
+}
+]
+}
+]
+},
+{
+"code": "R04",
+"kind": "R",
+"title": "OSCE + MEQ (2)",
+"types": [
+"MEQ",
+"OSCE"
+],
+"src": "ไฟล์ OSCE + MEQ (2) 79 หน้า (ตัวพิมพ์ + ภาพ + ลายมือ) · p5–30 หัตถการ ไหม เครื่องมือ ตรวจร่างกาย ซักประวัติ · p31–62 spot diagnosis + order · p63–79 film · รูป img/r04_*",
+"upd": "2026-12-27",
+"legend": "<span>เนื้อหาปกติ = จากไฟล์ (ตัวพิมพ์)</span><span><span class=\"hw\">ตัวเอียง</span> = ลายมือในไฟล์</span><span><span class=\"chip g\">📖 อธิบาย</span> = อธิบายเพิ่มนอกไฟล์</span><span><span class=\"chip gl\">📘 Guideline</span> = guideline ฉบับล่าสุด</span><span><span class=\"warn\">! ต่าง</span> = ไฟล์ขัดกันเองหรือขัด guideline</span><span><span class=\"chip o\">📝 recall</span> = ข้อสอบจริงที่จดไว้ในไฟล์</span><span>pN = หน้า PDF</span>",
+"pages": [
+{
+"id": "R04-0",
+"title": "ภาพรวม R04 + ดัชนีหัวข้อ + จุดที่ไฟล์ต่างจาก guideline",
+"topics": [
+"History taking",
+"Physical examination",
+"Procedure",
+"Imaging",
+"Spot Diagnosis",
+"Pathology & staging",
+"Instruments & devices",
+"Suture materials"
+],
+"rev": 1,
+"upd": "2026-12-27",
+"html": "<div class=\"iointro\">R04 คือไฟล์สรุป <b>OSCE + MEQ (2)</b> 79 หน้า ครอบคลุมตั้งแต่หัตถการ ไหม เครื่องมือ ตรวจร่างกาย ซักประวัติ spot diagnosis ใบ order จนถึง film หน้านี้คือสารบัญและ<b>รายการจุดที่ไฟล์เขียนไม่ตรงกับ guideline</b> ควรอ่านก่อนสอบ {{R:1}}</div><div class=\"box\"><h3>หน้าในบทนี้</h3><table class=\"fx\"><tr><th>หน้า</th><th>เรื่อง</th></tr><tr><td>P1</td><td>ล้างมือ ถุงมือ ยาชา เย็บแผล ทำแผล NG Foley</td></tr><tr><td>U1</td><td>ไหม 6 ชนิด + scenario + operative note</td></tr><tr><td>T1</td><td>เครื่องมือ tubes drains ostomy</td></tr><tr><td>E1</td><td>motor/myotome · PR · เต้านม + stage · appendicitis · GO · Courvoisier</td></tr><tr><td>H1</td><td>ซักประวัติ PAD LUTS UGIB ปวดท้อง เต้านม discharge</td></tr><tr><td>S1</td><td>ก้นและทวารหนัก</td></tr><tr><td>S2</td><td>ผิวหนังติดเชื้อ + หลอดเลือด + ABI</td></tr><tr><td>S3</td><td>อวัยวะเพศชาย + ไส้เลื่อน</td></tr><tr><td>S4</td><td>ศัลย์เด็ก</td></tr><tr><td>S5</td><td>มะเร็งผิวหนัง bedsore facial nerve burn</td></tr><tr><td>S6</td><td>คอ ไทรอยด์ H. pylori GCS/ICP EGD corrosive</td></tr><tr><td>O1</td><td>เขียน order</td></tr><tr><td>I1–I3</td><td>film GI · film เด็ก + นิ่ว · mammogram กระดูกหน้า CT brain</td></tr></table></div><div class=\"box\"><h3>! ต่าง: ไฟล์กับ guideline / ตำรา (รวมทุกหน้า)</h3><table class=\"fx\"><tr><th>เรื่อง (หน้า)</th><th>ไฟล์เขียน</th><th>ที่ถูก / ปัจจุบัน</th></tr><tr><td>Rovsing (28)</td><td>กด LUQ เจ็บ RUQ</td><td><b>กด LLQ เจ็บ RLQ</b></td></tr><tr><td>PDS (14)</td><td>multifilament</td><td><b>monofilament</b></td></tr><tr><td>Lidocaine ไม่มี adrenaline (6)</td><td>5 mg/kg</td><td>4.5 mg/kg ไม่เกิน 300 mg</td></tr><tr><td>Biceps (22–23)</td><td>C6</td><td>ISNCSCI ใช้ C5</td></tr><tr><td>Tibialis anterior (23)</td><td>กระดกลง</td><td><b>กระดกขึ้น</b></td></tr><tr><td>LAR (21)</td><td>with colostomy</td><td>ต่อลำไส้ ± diverting ileostomy</td></tr><tr><td>Nec fasc (36)</td><td>vacuum dressing</td><td><b>debridement ด่วน</b> + ATB ก่อน</td></tr><tr><td>Penile CA (31, 40)</td><td>margin 2 cm</td><td>ขอบลบ ≥ 1 mm organ-sparing + DSNB</td></tr><tr><td>H. pylori (48)</td><td>clarithromycin triple</td><td>bismuth quadruple 14 วัน</td></tr><tr><td>Achalasia (64)</td><td>แบ่งที่อายุ 40</td><td>HRM ก่อน · PD/Heller/POEM ใกล้กัน</td></tr><tr><td>Barium enema (66)</td><td>diverticulitis</td><td>ภาพคือ diverticulosis · -itis ใช้ CT</td></tr><tr><td>Hirschsprung (70)</td><td>barium enema</td><td>ยืนยันด้วย rectal biopsy</td></tr><tr><td>Asymptomatic gallstone (73)</td><td>ผ่าถ้า &gt; 2 cm, DM</td><td>&gt; 3 cm, polyp, porcelain · DM ไม่ใช่</td></tr><tr><td>ERCP ใน pancreatitis (73)</td><td>ใช้ตรวจ</td><td>เฉพาะ cholangitis/อุดตันค้าง</td></tr><tr><td>LN breast (75)</td><td>ALND</td><td>cN0 → SLNB</td></tr><tr><td>IVP (72)</td><td>ตัวหลัก</td><td>non-contrast CT</td></tr><tr><td>Corrosive (30)</td><td>esophagoscopy</td><td>CT with contrast ก่อน</td></tr><tr><td>ABI 0.9–1.0 (49)</td><td>acceptable</td><td>≤ 0.90 = PAD · 0.91–0.99 borderline</td></tr><tr><td>SSD ใน burn (59)</td><td>ยาหลัก</td><td>ทำให้หายช้ากว่า modern dressing</td></tr><tr><td>SDH (78)</td><td>ระหว่างกะโหลกกับ dura</td><td><b>ใต้ dura</b></td></tr></table><p><b>วิธีใช้</b>: ข้อเขียนที่ถามตามไฟล์ให้ตอบตามไฟล์แล้ว<b>เติมวงเล็บว่าปัจจุบันเป็นอย่างไร</b> ยกเว้นข้อที่ไฟล์พิมพ์ผิด (Rovsing, PDS, tibialis anterior, SDH) ให้ตอบตามที่ถูก</p></div><div class=\"box\"><h3>โครงคำตอบ 4 แบบที่ใช้ได้ทั้งไฟล์</h3><ul><li><b>Film</b>: ชื่อ + ท่า → describe → Dx → DDx → Mx</li><li><b>Spot</b>: Dx → ตรวจต่อ → Tx → complication</li><li><b>ไหม/เครื่องมือ</b>: ชื่อ → คุณสมบัติ → ใช้กับอะไร</li><li><b>Order</b>: One day | Continue | Med</li></ul></div><div class=\"box\"><h3>🎯 ตอบสอบ</h3><ul><li>อ่าน S1–S5 + I1–I3 ก่อนสำหรับ <b>MEQ</b></li><li>อ่าน P1, E1, H1 ก่อนสำหรับ <b>OSCE</b></li><li>U1 + T1 + O1 ออกได้ทั้งสองแบบ</li><li>ทุกข้อที่มีคำว่า manage ให้เริ่มด้วย <b>NPO–IV–NG–Foley–ATB</b> ถ้าเป็นช่องท้องเฉียบพลัน</li><li>จำ 4 จุดที่ไฟล์พิมพ์ผิดด้านบน</li></ul><div class=\"mn\">ช่องท้องเฉียบพลัน = \"<b>N</b>PO <b>I</b>V <b>N</b>G <b>F</b>oley <b>A</b>TB\" (นิ–ฟา)</div></div>",
+"refs": [
+{
+"t": "R04 — OSCE + MEQ (2): ไฟล์สรุป 79 หน้า (ตัวพิมพ์ + ภาพ + ลายมือ) — p5–30 หัตถการ ไหม เครื่องมือ ตรวจร่างกาย ซักประวัติ · p31–62 spot diagnosis · p61–62 ใบสั่งแพทย์ · p63–79 film"
+}
+]
+},
+{
+"id": "R04-P1",
+"title": "ล้างมือ · ถุงมือ sterile · ฉีดยาชา · เย็บแผลและผูกไหม · ทำแผล · NG tube · Foley (p5–10)",
+"topics": [
+"Procedure"
+],
+"rev": 1,
+"upd": "2026-12-27",
+"html": "<div class=\"iointro\">หัตถการเบื้องต้นที่ออก OSCE ตรง ๆ คะแนนอยู่ที่ <b>ลำดับขั้นตอนและการบอกคนไข้</b> ทุกครั้งเริ่มเหมือนกันคือ <b>สวัสดี แนะนำตัว บอกว่าจะทำอะไร ถามชื่อ–นามสกุล ถามแพ้ยา</b> แล้วล้างมือ {{R:1}}</div><div class=\"box\"><h3>ล้างมือ 6 ขั้นตอน ด้วย alcohol 70% <span class=\"ref\">p5, p7</span></h3><ol><li>ถู<b>ฝ่ามือ</b>ทั้งสองข้างและซอกนิ้ว</li><li>ถู<b>หลังมือ</b>ทั้งสองข้างและซอกนิ้ว</li><li>ถู<b>ข้อนิ้ว</b>ทั้งสองข้าง</li><li>ถู<b>นิ้วหัวแม่มือ</b>ทั้งสองข้าง</li><li>ถู<b>ปลายนิ้วและร่องลายมือ</b></li><li>ถู<b>ข้อมือ</b>ทั้งสองข้าง</li></ol><p>จำสั้น: <b>ฝ่า – หลัง – ข้อ – โป้ง – ปลาย – ข้อมือ</b></p><div class=\"glsec\"><div class=\"glh\">📘 Guideline <span class=\"glsrc\">WHO Hand Hygiene</span></div><ul><li><span class=\"chip gl\">📘 Guideline</span> ถูด้วย alcohol-based handrub จนแห้ง <b>20–30 วินาที</b> · ล้างด้วยสบู่และน้ำ <b>40–60 วินาที</b> เมื่อมือเปื้อนที่มองเห็นได้ หรือสัมผัส <i>C. difficile</i> {{R:2}}</li><li><span class=\"chip gl\">📘 Guideline</span> <b>5 moments</b>: ก่อนสัมผัสผู้ป่วย · ก่อนทำหัตถการสะอาด/ปลอดเชื้อ · หลังเสี่ยงสัมผัสสารคัดหลั่ง · หลังสัมผัสผู้ป่วย · หลังสัมผัสสิ่งรอบตัวผู้ป่วย {{R:2}}</li></ul></div></div><div class=\"box\"><h3>ใส่และถอดถุงมือ sterile <span class=\"ref\">p9</span></h3><ul><li><b>ข้างแรก</b>: จับ<b>ขอบพับด้านใน</b> (ด้านที่จะแตะผิวเรา) ด้วยมือเปล่า แล้วสอดมือเข้า</li><li><b>ข้างที่สอง</b>: ใช้นิ้วที่ใส่ถุงมือแล้ว<b>สอดใต้ขอบพับด้านนอก</b> ยกขึ้นสวม นิ้วโป้งกางออกไม่ให้แตะผิว</li><li>หลักเดียวที่ต้องจำ: <b>ผิวแตะผิว ถุงมือแตะถุงมือ</b> · เสร็จแล้วยกมือไว้ระดับอก ห้ามต่ำกว่าเอว</li><li><b>ถอด</b>: จับด้านนอกข้างแรกดึงกลับด้านออก กำไว้ในมืออีกข้าง แล้วใช้นิ้วเปล่าสอด<b>ใต้ขอบด้านใน</b>ของข้างที่เหลือ ดึงกลับด้านห่อกัน ทิ้งขยะติดเชื้อ แล้ว<b>ล้างมือ</b></li></ul></div><div class=\"box\"><h3>ฉีดยาชาเฉพาะที่ <span class=\"ref\">p6</span></h3><p><b>ขนาดสูงสุด (ในไฟล์)</b></p><table class=\"fx\"><tr><th>ยา</th><th>mg/kg</th><th>คิดเป็น 1% (10 mg/mL)</th><th>คนหนัก 50 kg</th></tr><tr><td>ไม่มี adrenaline</td><td>5 mg/kg</td><td>0.5 mL/kg</td><td>25 mL</td></tr><tr><td>มี adrenaline</td><td>7 mg/kg</td><td>0.7 mL/kg</td><td>35 mL</td></tr></table><ol><li>แนะนำตัว บอกหัตถการ ถามชื่อ และ<b>ถามแพ้ยา แพ้อาหาร แพ้ยาชา</b></li><li>ล้างมือ เปิดชุด sterile ใส่ถุงมือ</li><li>เช็ดปากขวดด้วย alcohol ดูดยาด้วย<b>เข็มใหญ่เบอร์ 18 (ชมพู) หรือ 21 (เขียว)</b></li><li><b>เปลี่ยนเป็นเข็มเล็กเบอร์ 24 (ม่วง)</b> ก่อนฉีด</li><li><b>บอกคนไข้ก่อนจิ้ม</b> แล้วฉีดเป็นจังหวะ ถอยเข็มเข้า–ออก</li><li>ทดสอบด้วย <b>tooth forceps หนีบ/จิ้ม</b> แล้วถามว่ายังเจ็บไหม</li></ol><p><span class=\"chip g\">📖 อธิบาย</span> ต้อง <b>aspirate ก่อนฉีดทุกจุด</b> เพื่อไม่ให้เข้าหลอดเลือด · 1% = 1 g ใน 100 mL = <b>10 mg/mL</b> (2% = 20 mg/mL ใช้ปริมาตรครึ่งเดียว) · พิษจากยาชา (LAST): ชารอบปาก หูอื้อ → ชัก → หัวใจเต้นผิดจังหวะ รักษาด้วย ABC และ <b>20% lipid emulsion</b></p><p><span class=\"warn\">! ต่าง</span> ขนาดไม่มี adrenaline: ไฟล์ <b>5 mg/kg</b> · ฉลากยา <b>4.5 mg/kg ไม่เกิน 300 mg</b> และมี adrenaline 7 mg/kg ไม่เกิน 500 mg {{R:3}} → ตอบสอบตามไฟล์ได้ แต่คนตัวใหญ่ต้องดู<b>เพดาน 300/500 mg</b></p></div><div class=\"box\"><h3>เย็บแผล: simple interrupted · vertical mattress · ผูกไหม <span class=\"ref\">p6</span></h3><p class=\"hw\">จับเข็มด้วยปลาย needle holder ที่ 2/3 ของเข็มนับจากปลาย · แทงปลายเข็มตั้งฉากกับผิวหนัง ห่างขอบ 8–10 mm · ใช้ forceps ช่วยหยิบเข็ม แล้วใช้ needle holder ดึงด้าย · ผูกรอบแรกพัน 2 รอบ รอบ 2 และ 3 พัน 1 รอบ (ไขว้มือ) · vertical mattress: แทง backhand ห่าง 1–2 mm</p><ul><li>ผูกได้ 3 แบบ: <b>single hand · double hand · ผูกด้วยเครื่องมือ (instrument tie)</b></li><li><b>Vertical mattress = far–far, near–near</b> ใช้เมื่อ<b>ขอบแผลม้วนเข้า</b>หรือมีแรงดึง เพราะช่วยพลิกขอบออก (eversion) และปิดช่องว่างใต้แผล</li><li><b>Horizontal mattress</b> กระจายแรงดึงและห้ามเลือดได้ดี แต่รัดขอบแผลจนขาดเลือดได้</li></ul><p><span class=\"chip g\">📖 อธิบาย</span> ระยะแทง 8–10 mm ในไฟล์คือก้าวไกลของ mattress บนแผ่นฝึก · แผลจริงแบบ simple ทั่วไปห่างขอบ <b>ราว 5 mm</b> และห่างกันแต่ละเข็มเท่ากับความลึกของแผล ที่หน้าใช้ 1–3 mm · ปมแรกพัน 2 รอบเรียก <b>surgeon's knot</b> กันปมคลายก่อนผูกรอบสอง</p></div><div class=\"box\"><h3>ทำแผล: dry กับ wet dressing <span class=\"ref\">p7</span></h3><table class=\"fx\"><tr><th></th><th>Dry dressing</th><th>Wet dressing</th></tr><tr><td>ใช้กับ</td><td>แผลเย็บสด แผลสะอาดปิดแล้ว</td><td>แผลเปิด: ฝีที่ drain แล้ว แผลฉีกขาด</td></tr><tr><td>เช็ดรอบแผล</td><td>antiseptic + สำลีกลม + forceps เช็ด<b>ใน → นอก</b> ไม่โดนในแผล เปลี่ยนสำลี ซ้ำ 2–3 ครั้ง</td><td>เหมือนกัน 2–3 ครั้ง หลังเอา dressing เก่าออกและ<b>ดูว่าติดเชื้อไหม</b></td></tr><tr><td>ตัวแผล</td><td>ซับด้วย NSS เบา ๆ</td><td>gauze ชุบ NSS ถูก้นแผลเบา ๆ 1–2 ครั้ง</td></tr><tr><td>ปิด</td><td>gauze แห้ง + เทปตามแนวรอยย่นผิวหนัง</td><td><b>moist gauze ใส่ในแผล</b> แล้วปิดทับด้วย dry gauze</td></tr></table><p><span class=\"chip g\">📖 อธิบาย</span> ใส่ gauze แบบ<b>หลวม ๆ ให้เต็มโพรง</b> ไม่อัดแน่น (กดหลอดเลือด ระบายไม่ออก) · ห้ามราด antiseptic แรง ๆ ลงเนื้อแผลเปิด เพราะทำลาย fibroblast</p></div><div class=\"box\"><h3>NG tube <span class=\"ref\">p9, p18, p20</span></h3><table class=\"fx\"><tr><th>Diagnostic</th><th>Therapeutic</th></tr><tr><td>ประเมิน UGIB (มีเลือดไหม เท่าไร) · ดูด gastric content ไปตรวจ/เพาะเชื้อ · เห็นตำแหน่ง esophagus–stomach ใน CXR · ให้ contrast</td><td><b>Decompression</b> รวมหลังใส่ท่อช่วยหายใจ · พักลำไส้ใน SBO · ดูดสารพิษที่เพิ่งกิน · ให้ยา · ให้อาหาร (หมดสติ กลืนไม่ได้)</td></tr></table><p><b>Absolute contraindication</b>: severe midface trauma · recent nasal surgery</p><p><b>Relative</b>: coagulopathy · esophageal varices/stricture · เพิ่ง banding/cautery varices · กลืนกรดหรือด่าง</p><p><b>วัดความยาว: จมูก → ติ่งหู → ลิ้นปี่ (xiphoid)</b> แล้วทำเครื่องหมายไว้</p><p><span class=\"chip g\">📖 อธิบาย</span> ขั้นตอน: นั่งศีรษะสูง 45–90° · เลือกรูจมูกที่โล่ง · หล่อลื่น · สอดขนานพื้นจมูก (ไม่เฉียงขึ้น) · ถึงคอหอยให้<b>ก้มหน้าและกลืนน้ำ</b> พร้อมดันสาย · ไอ เขียว พูดไม่ได้ = เข้าหลอดลม <b>ดึงออกทันที</b> · base of skull fracture (raccoon eyes, CSF rhinorrhea) ใส่ทาง<b>ปาก (OG)</b> แทน</p><div class=\"glsec\"><div class=\"glh\">📘 Guideline <span class=\"glsrc\">ASPEN 2017</span></div><ul><li><span class=\"chip gl\">📘 Guideline</span> ก่อนให้อาหารหรือยาครั้งแรกต้อง<b>ยืนยันตำแหน่งด้วย X-ray</b> · การฟังเสียงลมอย่างเดียวเชื่อถือไม่ได้ · ใช้ pH ของน้ำที่ดูดได้ช่วยคัดกรองข้างเตียง (≤ 5.5 เข้ากับกระเพาะ) {{R:4}}</li></ul></div></div><div class=\"box\"><h3>Foley catheter <span class=\"ref\">p9–10, p16, p19</span></h3><table class=\"fx\"><tr><th>Diagnostic</th><th>Therapeutic</th></tr><tr><td>เก็บ urine ที่ไม่ปนเปื้อน · ดู anatomy ทางเดินปัสสาวะ · <b>monitor urine output</b></td><td><b>Acute urinary retention</b> · chronic obstruction จน hydronephrosis · ผ่าตัด uro/pelvis หรือผ่าตัดนาน · neurogenic bladder (intermittent) · ผู้ป่วยติดเตียงเพื่อความสะอาด</td></tr></table><ul><li><b>2-way</b>: ระบายปัสสาวะ วัด I/O เก็บตัวอย่าง</li><li><b>3-way</b>: มีช่องน้ำเข้าเพิ่ม ใช้ <b>continuous bladder irrigation</b> หลังล้างลิ่มเลือดออก หรือหลัง TURP</li></ul><p><span class=\"chip g\">📖 อธิบาย</span> ผู้ชาย: จับ penis ตั้งฉากกับลำตัว ใส่ lidocaine jelly 10–15 mL สอด<b>จนสุดถึงง่าม (hub)</b> และเห็นปัสสาวะก่อน จึงเป่า balloon ด้วย<b>น้ำกลั่น</b> 10 mL (NSS ตกผลึกอุดช่องได้) แล้วดึงเบา ๆ ติดสายที่หน้าท้องหรือต้นขา และ<b>รูด foreskin กลับ</b>เสมอ ไม่งั้นเกิด paraphimosis · <b>เลือดที่ meatus, high-riding prostate, perineal hematoma</b> → สงสัย urethral injury ห้ามใส่ ให้ทำ retrograde urethrogram ก่อน</p><div class=\"glsec\"><div class=\"glh\">📘 Guideline <span class=\"glsrc\">CDC/HICPAC CAUTI</span></div><ul><li><span class=\"chip gl\">📘 Guideline</span> <span class=\"warn\">! ต่าง</span> ไฟล์ให้ติดเตียงเป็นข้อบ่งชี้เพื่อความสะอาด · CDC <b>ไม่แนะนำใส่เพียงเพื่อความสะดวกของการดูแล หรือกลั้นปัสสาวะไม่ได้</b> ยกเว้นช่วยแผล sacrum/perineum ให้หาย หรือ end-of-life care {{R:5}}</li><li><span class=\"chip gl\">📘 Guideline</span> เอาสายออกให้เร็วที่สุด หลังผ่าตัดควรภายใน <b>24 ชม.</b> ถ้าไม่มีข้อบ่งชี้ · ระบบปิด ถุงต่ำกว่า bladder {{R:5}}</li></ul></div></div><div class=\"box\"><h3>🎯 ตอบสอบ</h3><ul><li>ทุกฐานเริ่มด้วย <b>แนะนำตัว–ชื่อ–แพ้ยา–ล้างมือ</b></li><li>ยาชา 1%: ไม่มี adrenaline 0.5 mL/kg · มี 0.7 mL/kg</li><li>เข็มใหญ่ดูด เข็มเล็กฉีด · <b>aspirate ก่อนฉีด</b></li><li>จับเข็ม 2/3 จากปลาย · ปมแรก 2 รอบ</li><li>ขอบแผลม้วนเข้า → <b>vertical mattress</b></li><li>NG วัด จมูก–หู–ลิ้นปี่ · midface trauma → OG</li><li>Foley: ถึง hub เห็นปัสสาวะ จึงเป่า balloon แล้วรูด foreskin กลับ</li></ul><div class=\"mn\">ล้างมือ \"ฝ่า–หลัง–ข้อ–โป้ง–ปลาย–ข้อมือ\" · mattress \"ไกลไกล ใกล้ใกล้\"</div></div>",
+"refs": [
+{
+"t": "R04 — OSCE + MEQ (2): ไฟล์สรุป 79 หน้า (ตัวพิมพ์ + ภาพ + ลายมือ) — p5–30 หัตถการ ไหม เครื่องมือ ตรวจร่างกาย ซักประวัติ · p31–62 spot diagnosis · p61–62 ใบสั่งแพทย์ · p63–79 film"
+},
+{
+"t": "World Health Organization. WHO Guidelines on Hand Hygiene in Health Care (2009)",
+"u": "https://www.who.int/publications/i/item/9789241597906"
+},
+{
+"t": "Xylocaine® (lidocaine HCl) และ Xylocaine® with epinephrine — US prescribing information (FDA label): ไม่มี epinephrine ≤ 4.5 mg/kg (ไม่เกิน 300 mg) · มี epinephrine ≤ 7 mg/kg (ไม่เกิน 500 mg)"
+},
+{
+"t": "Boullata JI, et al. ASPEN Safe Practices for Enteral Nutrition Therapy. JPEN J Parenter Enteral Nutr 2017;41:15–103",
+"u": "https://doi.org/10.1177/0148607116673053"
+},
+{
+"t": "Gould CV, et al. Guideline for Prevention of Catheter-Associated Urinary Tract Infections 2009. CDC/HICPAC (updated 2019)",
+"u": "https://www.cdc.gov/infection-control/hcp/cauti/"
+}
+]
+},
+{
+"id": "R04-U1",
+"title": "ไหม 6 ชนิด: ชื่อสามัญ สี คุณสมบัติ โครงสร้างที่ใช้ + วิธีตอบโจทย์ scenario + operative note (p10–16)",
+"topics": [
+"Suture materials"
+],
+"rev": 1,
+"upd": "2026-12-27",
+"html": "<div class=\"iointro\">ข้อสอบให้<b>ภาพซองไหมหลายชนิด + scenario</b> แล้วให้จับคู่กับชั้นที่เย็บ ต้องตอบ <b>ชื่อสามัญ – ชื่อการค้า – คุณสมบัติ 3 แกน – โครงสร้างที่ใช้</b> ให้ครบ {{R:1}}</div><div class=\"box\"><h3>ตารางหลัก (ท่องอันนี้อันเดียวพอ) <span class=\"ref\">p10–14</span></h3><table class=\"fx\"><tr><th>ชื่อการค้า</th><th>ชื่อสามัญ</th><th>สีซอง / เส้น</th><th>ที่มา · ละลาย · เส้น</th><th>ใช้เย็บ</th></tr><tr><td><b>Catgut (progut)</b></td><td>chromic catgut</td><td>เหลือง</td><td>natural · <b>absorb</b> · multi</td><td>perineum · peritoneum · bowel anastomosis · hepatorrhaphy/splenorrhaphy</td></tr><tr><td><b>PDS</b></td><td>polydioxanone</td><td>เทา / เส้นม่วง</td><td>synthetic · <b>absorb</b> · <b>mono</b></td><td>bowel · sheath / abdominal wall closure</td></tr><tr><td><b>Vicryl</b></td><td>polyglactin 910</td><td>ม่วง / เส้นถักม่วง</td><td>synthetic · <b>absorb</b> · multi</td><td>subcutaneous · muscle · sheath / aponeurosis · bowel</td></tr><tr><td><b>Prolene</b></td><td>polypropylene</td><td>ฟ้า</td><td>synthetic · <b>non-absorb</b> · mono</td><td><b>vessel ที่ใช้ต่อ</b> (anastomosis) · sheath · hernia mesh</td></tr><tr><td><b>Nylon (Ethilon)</b></td><td>polyamide</td><td>เขียว / เส้นน้ำเงินเข้ม</td><td>synthetic · <b>non-absorb</b> · mono</td><td><b>skin</b> · hernia darning</td></tr><tr><td><b>Silk</b></td><td>silk</td><td>ฟ้า / เส้นถักดำ</td><td>natural · <b>non-absorb</b> · multi</td><td><b>ผูก vessel ที่ตัดทิ้ง</b> · เย็บ drain · skin</td></tr></table><div class=\"fig\">{{IMG:r04_p10}}<div class=\"cap\">แผนผังลายมือ: Non-absorb/Absorb → natural/synthetic → mono/multi</div></div><p><span class=\"chip g\">📖 อธิบาย</span> <b>ทำไม Prolene กับหลอดเลือดที่ใช้ต่อ</b>: ผนังหลอดเลือดไม่สมานแข็งแรงเท่าเดิม ต้องมีไหมค้ำถาวร และเส้นเดี่ยวเรียบไม่กระตุ้นลิ่มเลือด · <b>ทำไม silk กับ vessel ที่ตัดทิ้ง</b>: เส้นถักปมแน่นไม่หลุด</p><p><span class=\"warn\">! ต่าง</span> หน้า 14 เขียน PDS เป็น <b>multifilament</b> แต่หน้า 11, 13, 15 เขียน monofilament · ผู้ผลิตยืนยันว่า <b>PDS เป็น monofilament</b> {{R:2}} → ตอบ mono</p><p><span class=\"warn\">! ต่าง</span> catgut จริงเป็นเส้นบิดจาก collagen (ถือเป็น multifilament ในการสอบ) · ปัจจุบัน<b>ไม่ใช้ต่อลำไส้</b> เพราะหมดแรงใน 2–3 สัปดาห์ ใช้ PDS หรือ Vicryl แทน · ไฟล์สะกด polygractin ให้เขียน <b>polyglactin</b></p><div class=\"glsec\"><div class=\"glh\">📘 Guideline <span class=\"glsrc\">EHS/AHS 2022 (ปิดหน้าท้อง)</span></div><ul><li><span class=\"chip gl\">📘 Guideline</span> ปิด midline laparotomy แบบ elective ใช้<b>ไหมละลายช้าเส้นเดี่ยว (เช่น PDS) แบบ continuous, small bites</b> (ห่างขอบ 5–9 mm ห่างกัน 5 mm) suture:wound length ≥ 4:1 {{R:3}}</li></ul></div></div><div class=\"box\"><h3>แยกตาม \"จะเย็บอะไร\" <span class=\"ref\">p13–14</span></h3><table class=\"fx\"><tr><th>โครงสร้าง</th><th>ไหม</th></tr><tr><td>Bowel anastomosis</td><td><b>PDS</b> · Vicryl (ไฟล์เก่ามี catgut)</td></tr><tr><td>Vessel anastomosis</td><td><b>Prolene</b></td></tr><tr><td>Vessel ligation (ตัดทิ้ง)</td><td><b>silk</b> · Prolene</td></tr><tr><td>Sheath / abdominal wall</td><td><b>Vicryl · PDS · Prolene</b></td></tr><tr><td>Subcutaneous</td><td><b>Vicryl</b></td></tr><tr><td>Skin</td><td><b>nylon</b> · silk</td></tr><tr><td>Drain</td><td><b>silk</b></td></tr><tr><td>Hernia darning</td><td><b>nylon</b> (mesh ตรึงด้วย Prolene)</td></tr><tr><td>Perineum · peritoneum</td><td><b>chromic catgut</b></td></tr></table></div><div class=\"box\"><h3>📝 ข้อสอบแบบ scenario ที่จดไว้ + คำตอบ <span class=\"ref\">p15–16</span></h3><p><span class=\"chip o\">📝 recall</span> <b>เย็บปิดหน้าท้อง</b>: ลำไส้/peritoneum → กล้ามเนื้อ → เนื้อเยื่อสองข้าง → ผิวหนัง</p><p class=\"hw\">(1) PDS – bowel · (2) chromic catgut – perineum/peritoneum · (3) Vicryl/Prolene – sheath, vessel · (4) nylon – skin</p><p><span class=\"chip o\">📝 recall</span> <b>ผ่าตัดไส้เลื่อน herniorrhaphy</b>: เย็บซ่อม hernia → <b>nylon/Prolene</b> · ปิด external oblique aponeurosis → <b>Vicryl</b> · ผูก artery ที่เลือดออกในชั้นไขมัน → <b>silk</b> · ปิด skin → <b>nylon แบบ simple interrupted/vertical mattress</b></p><p><b>Template ตอบ</b>: \"จะเย็บ (โครงสร้าง) ด้วยไหม (ชื่อสามัญ/การค้า) ซึ่งในรูปคือ (เบอร์) ที่มีคุณสมบัติ (natural/synthetic, absorbable/non-absorbable, mono/multifilament)\"</p></div><div class=\"box\"><h3>Operative note: open appendectomy <span class=\"ref\">p15</span></h3><ol><li><b>Lanz incision</b> · aseptic technique</li><li>เปิดหน้าท้องทีละชั้น เปิด peritoneum ใส่ Alexis (wound protector)</li><li>หาไส้ติ่ง ผูก <b>mesoappendix ด้วย silk 3-0</b></li><li><b>Double ligation ฐานไส้ติ่งด้วย silk 2-0</b> ตัด ทา povidone/alcohol จี้ mucosa</li><li>ตรวจเลือดออก</li><li>Peritoneum: <b>chromic catgut 3-0 continuous</b></li><li>Internal oblique + transversus: <b>chromic catgut 3-0</b></li><li>Sheath: <b>Vicryl 2-0 continuous</b></li><li>ล้าง subcutaneous ด้วย NSS</li><li>Skin: <b>nylon 3-0 interrupted vertical mattress</b></li></ol><p><span class=\"chip g\">📖 อธิบาย</span> Lanz = แผลแนวขวางตามรอยพับผิวหนังที่ McBurney point สวยกว่า McBurney (เฉียง) · McBurney point = <b>1/3 ด้านนอก</b>ของเส้น ASIS–สะดือ</p></div><div class=\"box\"><h3>🎯 ตอบสอบ</h3><ul><li>Absorb = <b>V-C-P</b> (Vicryl, Catgut, PDS) ที่เหลือไม่ละลาย</li><li>Mono = <b>PDS, Prolene, Nylon</b> · Multi = Vicryl, Silk, Catgut</li><li>Natural = <b>Catgut, Silk</b> เท่านั้น</li><li>ม่วงถัก = Vicryl · ม่วงเรียบซองเทา = PDS</li><li>หลอดเลือดใช้ต่อ Prolene · ตัดทิ้ง silk</li><li>ตอบให้ครบ 4 ส่วน: สามัญ การค้า คุณสมบัติ ที่ใช้</li></ul><div class=\"mn\">\"PPN = เส้นเดี่ยว\" (PDS, Prolene, Nylon) · \"ของธรรมชาติมีแค่ แมว (cat-gut) กับ ไหม (silk)\"</div></div>",
+"refs": [
+{
+"t": "R04 — OSCE + MEQ (2): ไฟล์สรุป 79 หน้า (ตัวพิมพ์ + ภาพ + ลายมือ) — p5–30 หัตถการ ไหม เครื่องมือ ตรวจร่างกาย ซักประวัติ · p31–62 spot diagnosis · p61–62 ใบสั่งแพทย์ · p63–79 film"
+},
+{
+"t": "Ethicon (Johnson & Johnson MedTech). Wound Closure Manual และเอกสารกำกับ (IFU) ของ Surgical Gut, VICRYL, PDS II, PROLENE, ETHILON, PERMA-HAND silk"
+},
+{
+"t": "Deerenberg EB, et al. Updated guideline for closure of abdominal wall incisions from the European and American Hernia Societies. Br J Surg 2022;109:1239–1250",
+"u": "https://doi.org/10.1093/bjs/znac302"
+}
+]
+},
+{
+"id": "R04-T1",
+"title": "เครื่องมือผ่าตัด · tubes/drains/lines · ostomy: ดูรูปบอกชื่อ + ข้อบ่งใช้ (p16–22)",
+"topics": [
+"Instruments & devices"
+],
+"rev": 1,
+"upd": "2026-12-27",
+"html": "<div class=\"iointro\">ออกแบบ<b>ให้รูป → บอกชื่อ + ใช้ทำอะไร 1 อย่าง</b> จุดหลอกคือเครื่องมือหน้าตาใกล้กัน ให้ดูที่<b>ปลาย</b>: มีฟันไหม มีรูไหม โค้งไหม {{R:1}}</div><div class=\"box\"><h3>Clamps / forceps <span class=\"ref\">p17–18, p21–22</span></h3><table class=\"fx\"><tr><th>เครื่องมือ</th><th>จุดสังเกต</th><th>ใช้ทำอะไร</th></tr><tr><td><b>Allis</b></td><td>ปลายมี<b>ฟันเล็กเรียงกัน</b></td><td>จับ breast tissue / fascia (traumatic)</td></tr><tr><td><b>Babcock</b></td><td>ปลายโค้งมน<b>มีรู ไม่มีฟัน</b></td><td>จับ bowel, gallbladder, appendix, fallopian tube แบบ <b>atraumatic</b></td></tr><tr><td><b>Kocher</b></td><td>ยาว มี<b>เขี้ยวที่ปลายสุด</b></td><td>จับ bone / fascia / เนื้อเหนียว (traumatic)</td></tr><tr><td><b>Arterial (Kelly)</b></td><td>ขบขวาง ไม่มีฟัน</td><td>หนีบหลอดเลือด</td></tr><tr><td><b>Mosquito</b></td><td>เล็ก ปลายเรียว</td><td>หนีบหลอดเลือดเล็ก</td></tr><tr><td><b>Sponge holder</b></td><td>ปลายห่วงกลมมีร่อง</td><td>จับ gauze <b>ทาน้ำยาผู้ป่วย</b></td></tr><tr><td><b>Needle holder</b></td><td>ปากสั้น หนา มีลาย</td><td>จับเข็มเย็บ</td></tr><tr><td><b>Tooth / Adson / non-tooth</b></td><td>มีเขี้ยว / ปลายเรียวเล็ก / ไม่มีเขี้ยว</td><td>ผิวหนัง–fascia / งานละเอียด / เนื้อบอบบาง ลำไส้</td></tr></table><div class=\"fig\">{{IMG:r04_qallis}}<div class=\"cap\">Allis</div></div><div class=\"fig\">{{IMG:r04_qbabcock}}<div class=\"cap\">Babcock</div></div><div class=\"fig\">{{IMG:r04_qkocher}}<div class=\"cap\">Kocher</div></div></div><div class=\"box\"><h3>Scissors · retractors · อื่น ๆ <span class=\"ref\">p17–18, p21–22</span></h3><table class=\"fx\"><tr><th>เครื่องมือ</th><th>จุดสังเกต</th><th>ใช้ทำอะไร</th></tr><tr><td><b>Metzenbaum (โค้ง)</b></td><td><b>ปากสั้น ด้ามยาว</b> บาง</td><td>ตัด delicate tissue</td></tr><tr><td><b>Mayo ตรง</b></td><td>ปากกับด้ามยาวพอ ๆ กัน หนา</td><td><b>ตัดไหม</b></td></tr><tr><td><b>Mayo โค้ง</b></td><td>หนา โค้ง</td><td>ตัด dense tissue เช่น fascia</td></tr><tr><td><b>Senn</b></td><td>สองปลาย: ซี่ + ตะขอแบน</td><td>ดึงแผลเล็ก</td></tr><tr><td><b>Army-Navy</b></td><td>แบน สองปลาย</td><td>minor procedure แผลตื้น</td></tr><tr><td><b>Richardson</b></td><td>ใบฉาก มีด้ามจับ</td><td>ดึงผนังหน้าท้อง</td></tr><tr><td><b>Deaver</b></td><td>ใบโค้งใหญ่รูปเครื่องหมายคำถาม</td><td>ดึง<b>อวัยวะลึก</b> (ตับ)</td></tr><tr><td><b>Malleable</b></td><td>แผ่นดัดได้</td><td>รองกันลำไส้ตอนเย็บปิดท้อง</td></tr><tr><td><b>Volkmann curette</b></td><td>ช้อนปลายคม</td><td>ขูด fibrous tissue / debris จากกระดูก</td></tr></table><div class=\"fig\">{{IMG:r04_qdeaver}}<div class=\"cap\">Deaver</div></div><div class=\"fig\">{{IMG:r04_qmetz}}<div class=\"cap\">Metzenbaum</div></div><p><span class=\"warn\">! ต่าง</span> ไฟล์เขียน Richardson ใช้ใน hepatectomy / chest surgery · โดยทั่วไป Richardson ดึง<b>ขอบแผลผนังหน้าท้องหรืออก</b> ส่วน<b>ตับหรืออวัยวะลึกใช้ Deaver</b> → ตอบสอบตามนี้</p></div><div class=\"box\"><h3>Tubes · drains · lines <span class=\"ref\">p16, p18–20</span></h3><table class=\"fx\"><tr><th>อุปกรณ์</th><th>ข้อบ่งใช้ / จุดจำ</th></tr><tr><td><b>Chest tube</b></td><td>tension pneumothorax · hemothorax · pleural effusion</td></tr><tr><td><b>NG tube</b></td><td>UGIB · decompression · lavage สารพิษ · feeding</td></tr><tr><td><b>3-way Foley</b></td><td><b>CBI</b> หลังล้างลิ่มเลือด</td></tr><tr><td><b>PICC line</b></td><td><b>TPN · chemotherapy</b> · วัด CVP · แทรกซ้อน: ติดเชื้อ <b>Staph. aureus</b></td></tr><tr><td><b>Trocar</b></td><td>working port ของ laparoscopic surgery</td></tr><tr><td><b>Prolene mesh</b></td><td>hernio<b>plasty</b> (ไม่ใช่ herniorrhaphy)</td></tr><tr><td><b>Redivac</b></td><td><b>closed suction</b> หลัง MRM / thyroidectomy / amputation</td></tr><tr><td><b>Jackson-Pratt</b></td><td><b>closed suction</b> เฝ้า anastomosis leak</td></tr><tr><td><b>Penrose</b></td><td><b>open</b> ระบายหนองข้น เช่น anorectal abscess</td></tr><tr><td><b>Anoscope / proctoscope</b></td><td>ดู fissure, hemorrhoid · หา fistula tract · biopsy</td></tr><tr><td><b>Rigid sigmoidoscope</b></td><td>ดู sigmoid · <b>detorsion ของ sigmoid volvulus</b> · มีลูกยางเป่าลม 2 ลูก</td></tr></table><div class=\"fig\">{{IMG:r04_qpicc}}<div class=\"cap\">PICC line 2 หาง</div></div><div class=\"fig\">{{IMG:r04_qsigscope}}<div class=\"cap\">Rigid sigmoidoscope + double blower</div></div><p><span class=\"chip g\">📖 อธิบาย</span> <b>Tension pneumothorax ต้อง decompress ด้วยเข็ม/นิ้วก่อน</b> แล้วจึงใส่ chest tube · เชื้อใน line โดยรวมพบ <b>coagulase-negative staphylococci</b> บ่อยที่สุด รองลงมา S. aureus · <span class=\"warn\">! ต่าง</span> ไฟล์ให้ตอบ <b>S. aureus</b></p></div><div class=\"box\"><h3>Ostomy + การผ่าตัด CA rectum ที่คู่กัน <span class=\"ref\">p18, p20–21</span></h3><ul><li><b>Baseplate</b> ติดผิวรอบ stoma · <b>pouch</b> เก็บอุจจาระ</li><li><b>APR + end colostomy ถาวร</b>: tumor <b>ติด/กินหูรูด (fixed to sphincter)</b></li><li><b>LAR</b>: tumor คลำได้แต่ไม่ติดหูรูด หรือคลำไม่ถึง เหลือ sphincter</li><li><b>Hartmann</b>: ตัด sigmoid ทำ end colostomy ปิด rectal stump มักทำ<b>ฉุกเฉิน</b> (อุดตัน ทะลุ)</li></ul><div class=\"fig\">{{IMG:r04_qostbag}}<div class=\"cap\">Colostomy bag / pouch</div></div><p><span class=\"warn\">! ต่าง</span> ไฟล์เขียน \"LAR with colostomy\" · จริง ๆ LAR คือ<b>ตัดแล้วต่อลำไส้ (coloanal/colorectal anastomosis)</b> อาจมี <b>diverting loop ileostomy ชั่วคราว</b> ไม่ใช่ colostomy ถาวร</p></div><div class=\"box\"><h3>🎯 ตอบสอบ</h3><ul><li>ฟัน = Allis, Kocher (traumatic) · มนมีรู = <b>Babcock</b> (atraumatic)</li><li>Metzenbaum ปากสั้นด้ามยาว · Mayo ปากเท่าด้าม</li><li>Mayo ตรงตัดไหม · โค้งตัด fascia</li><li>ตื้น Senn/Army-Navy · กลาง Richardson · ลึก <b>Deaver</b></li><li>Closed = Redivac, JP · Open = <b>Penrose</b></li><li>Mesh = hernio<b>plasty</b></li><li>ติดหูรูด → APR</li></ul><div class=\"mn\">\"Allis ฟันเหมือนจระเข้ – Babcock ปากปลาทองไม่กัดลำไส้\"</div></div>",
+"refs": [
+{
+"t": "R04 — OSCE + MEQ (2): ไฟล์สรุป 79 หน้า (ตัวพิมพ์ + ภาพ + ลายมือ) — p5–30 หัตถการ ไหม เครื่องมือ ตรวจร่างกาย ซักประวัติ · p31–62 spot diagnosis · p61–62 ใบสั่งแพทย์ · p63–79 film"
+}
+]
+},
+{
+"id": "R04-E1",
+"title": "ตรวจร่างกาย: motor/myotome/reflex · PR + ต่อมลูกหมาก · เต้านม · appendicitis · gut obstruction · Courvoisier (p22–25, 28–30)",
+"topics": [
+"Physical examination"
+],
+"rev": 1,
+"upd": "2026-12-27",
+"html": "<div class=\"iointro\">สถานีตรวจร่างกายให้คะแนนทั้ง<b>ขั้นตอน</b>และ<b>การรายงานผล</b> จึงต้องมีประโยครายงานสำเร็จรูปของแต่ละอวัยวะ {{R:1}}</div><div class=\"box\"><h3>Motor power + pronator drift <span class=\"ref\">p22</span></h3><table class=\"fx\"><tr><th>Grade</th><th>ความหมาย</th></tr><tr><td>0</td><td>ไม่มี muscle contraction</td></tr><tr><td>1</td><td>เห็น/คลำได้ว่าหดตัว แต่ไม่ขยับ</td></tr><tr><td>2</td><td>ขยับได้ในแนวราบ <b>ต้านแรงโน้มถ่วงไม่ได้</b></td></tr><tr><td>3</td><td><b>ต้านแรงโน้มถ่วงได้</b> แต่ต้านมือไม่ได้</td></tr><tr><td>4</td><td>ต้านแรงผู้ตรวจได้บ้าง</td></tr><tr><td>5</td><td>ต้านได้เต็มที่</td></tr></table><p><b>Pronator drift</b>: ยื่นแขนหงายมือ หลับตา 10–20 วินาที แขนข้างอ่อนจะ<b>ตกและคว่ำมือ</b> → จับ weakness น้อย ๆ จาก UMN</p></div><div class=\"box\"><h3>Key muscle แยกระดับไขสันหลัง <span class=\"ref\">p22–23</span></h3><table class=\"fx\"><tr><th>Root</th><th>กล้ามเนื้อ</th><th>ท่า</th></tr><tr><td><b>C5</b></td><td>deltoid</td><td>กางไหล่</td></tr><tr><td><b>C6</b></td><td>biceps · wrist extensor</td><td>งอศอก · กระดกข้อมือ</td></tr><tr><td><b>C7</b></td><td>triceps · wrist flexor</td><td>เหยียดศอก · งอข้อมือ</td></tr><tr><td><b>C8</b></td><td>finger flexor</td><td>กำมือ</td></tr><tr><td><b>T1</b></td><td>abductor digiti minimi</td><td>กางนิ้วก้อย</td></tr><tr><td><b>L2</b> (L1–2)</td><td>iliopsoas</td><td>งอสะโพก</td></tr><tr><td><b>L3</b></td><td>quadriceps</td><td>เหยียดเข่า</td></tr><tr><td><b>L4</b></td><td>tibialis anterior</td><td>กระดกข้อเท้า<b>ขึ้น</b></td></tr><tr><td><b>L5</b></td><td>extensor hallucis longus</td><td>กระดกหัวแม่เท้า</td></tr><tr><td><b>S1</b></td><td>gastrocnemius</td><td>จิกเท้า เหยียบเบรก</td></tr><tr><td><b>S2–4</b></td><td>anal sphincter</td><td>PR ดู tone</td></tr></table><ul><li><b>Babinski</b>: ปกติ plantar flexion · ผิดปกติ <b>หัวแม่เท้ากระดกขึ้น นิ้วกาง</b> = upper motor neuron lesion</li><li><b>Brachioradialis reflex = C6</b></li></ul><p><span class=\"warn\">! ต่าง</span> ISNCSCI ใช้ <b>biceps (elbow flexor) = C5</b> และ wrist extensor = C6 {{R:2}} ส่วนไฟล์ให้ deltoid C5, biceps C6 → สอบตามไฟล์ แต่ถ้าถาม ISNCSCI ให้ elbow flexor = C5</p><p><span class=\"warn\">! ต่าง</span> หน้า 23 เขียน tibialis anterior \"กระดกข้อเท้าลง\" → ที่ถูกคือ <b>กระดกขึ้น (dorsiflexion)</b> และ L3 คือ<b>เหยียดเข่า</b> · reflex: biceps C5–6 · triceps C7 · knee L3–4 · ankle S1</p></div><div class=\"box\"><h3>PR (per rectal examination) <span class=\"ref\">p24</span></h3><ol><li>แนะนำตัว ขออนุญาตตรวจก้น <b>เรียกผู้ช่วย (chaperone)</b></li><li>จัดท่า<b>นอนตะแคง (left lateral) งอสะโพกและเข่า ก้นชิดขอบเตียง</b> ห่มผ้าส่วนที่ไม่ตรวจ</li><li>ใส่ถุงมือ 2 ชั้น ป้ายเจล xylocaine · ดูรอบทวารก่อน</li><li>สอดนิ้ว ให้<b>ขมิบก้น</b>ดู sphincter tone</li><li>หมุนข้อมือให้<b>ปลายนิ้วหันไปด้านหน้า</b>: ชายคลำ prostate หญิงคลำ cervix</li><li>ดึงนิ้วออกดูสีอุจจาระ เลือด เช็ดให้คนไข้ แล้วรายงานผล</li></ol><table class=\"fx\"><tr><th></th><th>รายงานว่า</th></tr><tr><td><b>BPH</b></td><td>diffuse <b>symmetrical</b> enlargement, <b>firm, smooth</b> surface, no nodule</td></tr><tr><td><b>CA prostate</b></td><td><b>asymmetrical</b>, <b>hard (wood/stony-like)</b>, irregular surface, multiple nodules</td></tr><tr><td><b>Prostatic mass</b></td><td>mild enlargement, smooth, asymmetrical, hard nodular mass 2×1 cm at right upper part, fixed, well-defined</td></tr></table><p><span class=\"chip g\">📖 อธิบาย</span> เจอก้อนแข็ง → <b>PSA → mpMRI → biopsy</b> · เจ็บจัดร่วมกับไข้ = acute prostatitis ห้ามนวด prostate</p></div><div class=\"box\"><h3>Breast examination + TNM <span class=\"ref\">p24–25, p29</span></h3><ul><li>แนะนำตัว ขออนุญาต เรียกพยาบาล · ดูท่านั่ง (มือข้างตัว ยกแขน เท้าเอว) → คลำท่านอน แขนหนุนศีรษะ → <b>คลำรักแร้และ supraclavicular</b> → บีบหัวนมดู discharge · ตรวจข้างปกติก่อน</li><li>รายงานตาม <b>SSSSBCMT</b>: site · size · shape · surface · border · consistency · movable · tenderness</li></ul><p><b>ตัวอย่าง</b>: \"normal skin color, no nipple retraction, no peau d'orange; mass at right breast 2×1 cm, oval, smooth surface, well-circumscribed, firm, movable, no tenderness\" → <b>fibroadenoma</b></p><p><b>ผิวแดงขอบไม่ชัด</b> DDx: mastitis · breast abscess · <b>inflammatory breast cancer</b></p><table class=\"fx\"><tr><th>T</th><th>N</th><th>M</th></tr><tr><td>T1 ≤ 2 · T2 &gt; 2–5 · T3 &gt; 5 cm · <b>T4 ลามผิวหนัง/ผนังอก</b></td><td>N1 axillary เคลื่อนได้ · N2 <b>fixed</b> axillary หรือ internal mammary · N3 infra/supraclavicular หรือ axillary + IM</td><td>M1 กระจายไกล</td></tr></table><table class=\"fx\"><tr><th>Stage</th><th>เกณฑ์ (จำผลรวม T+N)</th></tr><tr><td>I</td><td>T1N0</td></tr><tr><td>IIA</td><td>T2N0, T1N1 (รวม 2)</td></tr><tr><td>IIB</td><td>T3N0, T2N1 (รวม 3)</td></tr><tr><td>IIIA</td><td>T3N1 หรือ T1–3<b>N2</b></td></tr><tr><td><b>IIIB</b></td><td><b>T4</b> N0–2</td></tr><tr><td>IIIC</td><td>ทุก T + <b>N3</b></td></tr></table><p><span class=\"chip o\">📝 recall</span> nipple retraction + peau d'orange + แผล + axillary node เคลื่อนได้ → <b>T4N1M0 = IIIB</b> → <b>neoadjuvant chemotherapy + MRM</b> (ตามด้วย radiation)</p><div class=\"glsec\"><div class=\"glh\">📘 Guideline <span class=\"glsrc\">AJCC 8 · NCCN Breast</span></div><ul><li><span class=\"chip gl\">📘 Guideline</span> T4 เพราะผิวหนังต้องมี <b>ulceration, satellite nodule หรือ edema/peau d'orange</b> · nipple retraction หรือ dimpling อย่างเดียวไม่ใช่ T4 {{R:3}}</li><li><span class=\"chip gl\">📘 Guideline</span> Stage III ก่อนรักษาต้องรู้ ER/PR/HER2 เพื่อเลือก neoadjuvant และทำ systemic staging (CT + bone scan หรือ PET/CT) {{R:4}}</li></ul></div></div><div class=\"box\"><h3>Appendicitis: sign + Alvarado <span class=\"ref\">p28</span></h3><table class=\"fx\"><tr><th>Sign</th><th>ทำอย่างไร</th><th>แปลว่า</th></tr><tr><td><b>Psoas</b></td><td>นอนตะแคงซ้าย เหยียดต้นขาขวาไปหลัง</td><td><b>retrocecal</b> appendix</td></tr><tr><td><b>Obturator</b></td><td>งอเข่างอสะโพก หมุนสะโพกเข้าใน</td><td><b>pelvic</b> appendix</td></tr><tr><td><b>Rovsing</b></td><td>กด<b>ท้องน้อยซ้าย</b> เจ็บที่<b>ท้องน้อยขวา</b></td><td>peritoneal irritation ที่ RLQ</td></tr></table><div class=\"fig\">{{IMG:r04_p28}}<div class=\"cap\">ตำแหน่งไส้ติ่ง 5 แบบ + ภาพ psoas/obturator + Alvarado</div></div><p><span class=\"warn\">! ต่าง</span> ไฟล์เขียน Rovsing กด <b>LUQ เจ็บ RUQ</b> → ที่ถูกคือ <b>LLQ → RLQ</b></p><p><b>ตำแหน่ง</b>: retrocecal (พบบ่อยสุด) · subcecal · pelvic · pre-ileal · post-ileal</p><p><b>Alvarado (MANTRELS) เต็ม 10</b>: Migration 1 · Anorexia 1 · Nausea 1 · <b>Tenderness RLQ 2</b> · Rebound 1 · Elevated temp 1 · <b>Leukocytosis 2</b> · Shift to left 1</p><div class=\"glsec\"><div class=\"glh\">📘 Guideline <span class=\"glsrc\">WSES Jerusalem 2020</span></div><ul><li><span class=\"chip gl\">📘 Guideline</span> คะแนนใช้<b>คัดกรอง</b>: ≤ 4 โอกาสต่ำ (ตัดออกได้ดี) · 5–6 สังเกตอาการ/ทำภาพ · ≥ 7 โอกาสสูง · แนะนำ AIR และ AAS score ในผู้ใหญ่มากกว่า Alvarado {{R:5}}</li><li><span class=\"chip gl\">📘 Guideline</span> US ก่อนในเด็กและหญิงตั้งครรภ์ · CT ขนาดรังสีต่ำเมื่อยังไม่ชัด {{R:5}}</li></ul></div></div><div class=\"box\"><h3>Gut obstruction · flank pain · Courvoisier <span class=\"ref\">p29–30</span></h3><p><b>4 cardinal signs</b>: colicky pain · nausea/vomiting · abdominal distension · <b>obstipation</b> (ไม่ถ่ายไม่ผายลม) → ตรวจท้องแล้วต้อง<b>ดูแผลผ่าตัด คลำ hernia orifice และ PR</b> ทุกครั้ง</p><p><b>RLQ/flank pain ร้าว groin</b> → สงสัย ureteric stone หรือ hernia: เคาะ <b>CVA tenderness</b> ส่ง UA, UC, CBC, BUN/Cr, electrolyte, KUB/US/<b>CT</b></p><p><b>Courvoisier</b>: ตัวเหลืองไม่ปวด + <b>คลำถุงน้ำดีได้</b> → ไม่น่าเกิดจากนิ่ว นึกถึง <b>periampullary cancer</b> → Whipple</p><p><span class=\"chip o\">📝 recall</span> ชาย 35 ปี เหลือง 1 เดือน ไม่ปวดไม่มีไข้ TB 21 DB 17 ALP 240 → <b>direct (conjugated) hyperbilirubinemia</b> · DDx 3 โรค: <b>cholangiocarcinoma (Klatskin) · periampullary tumor · choledochal cyst</b></p><p><span class=\"chip g\">📖 อธิบาย</span> ทำไมนิ่วคลำไม่ได้: ถุงน้ำดีที่อักเสบเรื้อรังจะแข็งหดตัว ขยายไม่ออก · Klatskin อุดเหนือ cystic duct จึง<b>คลำถุงน้ำดีไม่ได้</b> · ตรวจต่อ: US → CT pancreatic protocol/MRCP</p></div><div class=\"box\"><h3>🎯 ตอบสอบ</h3><ul><li>Power 3 = ชนะแรงโน้มถ่วง</li><li>L4 กระดกข้อเท้า L5 กระดกหัวแม่เท้า S1 จิกเท้า</li><li>PR: chaperone → ตะแคงซ้าย → ขมิบ → หมุนนิ้วไปด้านหน้า</li><li>Prostate นิ่มเรียบสมมาตร = BPH · แข็งขรุขระไม่สมมาตร = CA</li><li>เต้านมรายงาน SSSSBCMT + LN</li><li>T4 = ผิวหนัง/ผนังอก → IIIB · N3 → IIIC</li><li>Psoas = retrocecal · Obturator = pelvic · Rovsing กดซ้ายเจ็บขวา</li></ul><div class=\"mn\">\"C5 กาง C6 งอ C7 เหยียด C8 กำ T1 กางนิ้ว\" · Alvarado = MANTRELS (T กับ L ได้ 2)</div></div>",
+"refs": [
+{
+"t": "R04 — OSCE + MEQ (2): ไฟล์สรุป 79 หน้า (ตัวพิมพ์ + ภาพ + ลายมือ) — p5–30 หัตถการ ไหม เครื่องมือ ตรวจร่างกาย ซักประวัติ · p31–62 spot diagnosis · p61–62 ใบสั่งแพทย์ · p63–79 film"
+},
+{
+"t": "ASIA/ISCoS. International Standards for Neurological Classification of Spinal Cord Injury (ISNCSCI), revised 2019"
+},
+{
+"t": "AJCC Cancer Staging Manual, 8th edition (2017) — Breast"
+},
+{
+"t": "NCCN Clinical Practice Guidelines in Oncology: Breast Cancer (2026)"
+},
+{
+"t": "Di Saverio S, et al. Diagnosis and treatment of acute appendicitis: 2020 update of the WSES Jerusalem guidelines. World J Emerg Surg 2020;15:27",
+"u": "https://doi.org/10.1186/s13017-020-00306-3"
+}
+]
+},
+{
+"id": "R04-H1",
+"title": "ซักประวัติ: โครงทั่วไป · PAD · LUTS/IPSS · UGIB · ปวดท้อง · ก้อนเต้านม · nipple discharge (p25–28)",
+"topics": [
+"History taking"
+],
+"rev": 1,
+"upd": "2026-12-27",
+"html": "<div class=\"iointro\">ทุกฐานใช้โครงเดียวกัน แล้วเติม<b>คำถามเฉพาะโรค</b> 5–8 ข้อ คะแนนที่หลุดบ่อยคือประวัติอื่น (ยา แพ้ยา ผ่าตัด ประจำเดือน) และ constitutional symptoms {{R:1}}</div><div class=\"box\"><h3>โครงทั่วไป <span class=\"ref\">p25</span></h3><ol><li>แนะนำตัว ถามชื่อ อายุ อาชีพ</li><li>Chief complaint → PI ตาม <b>LODCRAFT</b> (Location, Onset, Duration, Character, Radiation, Associated, Factors, Timing)</li><li><b>โรคประจำตัว · ยาที่กิน · ผ่าตัด · อุบัติเหตุ · แพ้ยาแพ้อาหาร</b></li><li><b>ผู้หญิง</b>: ประจำเดือนครั้งล่าสุด สม่ำเสมอไหม · เพศสัมพันธ์/ป้องกัน · ตกขาว · ตั้งครรภ์ไหม · ยาคุม</li><li>ครอบครัว: โรคเดียวกัน DM HT DLP มะเร็ง</li><li>สังคม: เหล้า บุหรี่ <b>ยาต้ม ยาหม้อ ยาชุด ยาลูกกลอน</b></li><li><b>Constitutional</b>: ไข้ น้ำหนักลด เบื่ออาหาร</li><li>สรุป ถามว่ามีอะไรเพิ่ม ขอบคุณ</li></ol><p><span class=\"chip g\">📖 อธิบาย</span> ยาลูกกลอน/ยาชุดมัก<b>ปนสเตียรอยด์และ NSAIDs</b> → แผลในกระเพาะ เลือดออก แผลหายช้า adrenal crisis ตอนผ่าตัด</p></div><div class=\"box\"><h3>ปวดขา: vascular หรือ neurogenic <span class=\"ref\">p26, p35</span></h3><p><b>Acute limb ischemia = 6 P</b>: Pain (ทันที ไม่มีช่วงหาย) · Pallor · Pulselessness · Paresthesia · Paralysis · Poikilothermia</p><p><b>Risk</b>: HT DM DLP บุหรี่ (และ AF ถ้าสงสัย embolus)</p><table class=\"fx\"><tr><th></th><th>Vascular (PAD)</th><th>Neurogenic (spinal stenosis)</th><th>Venous (CVI)</th></tr><tr><td>เดิน</td><td>ปวดที่<b>ระยะเดิม</b></td><td>ปวดร้าวจากหลังลงขา ชา</td><td><b>เดินแล้วดีขึ้น</b></td></tr><tr><td>แย่ลง</td><td><b>ขึ้นเขา ปั่นจักรยาน</b></td><td><b>ลงเขา</b> แอ่นหลัง ยืน</td><td>ยืน/นั่งนาน</td></tr><tr><td>ดีขึ้น</td><td><b>พักยืนเฉย ๆ</b> ไม่กี่นาที</td><td><b>ก้มไปข้างหน้า นั่ง</b></td><td>ยกขาสูง</td></tr><tr><td>ตรวจ</td><td>ขนน้อย ซีด เย็น เล็บหนา pulse เบา</td><td>pulse ปกติ ชา reflex ลด</td><td>บวม สีน้ำตาล varicose</td></tr></table><div class=\"glsec\"><div class=\"glh\">📘 Guideline <span class=\"glsrc\">ESVS 2020 (ALI)</span></div><ul><li><span class=\"chip gl\">📘 Guideline</span> สงสัย ALI: <b>heparin IV ทันที</b> ปรึกษา vascular · ชาเกินปลายเท้า/อ่อนแรง (Rutherford IIb) ต้อง<b>เปิดหลอดเลือดภายในไม่กี่ชั่วโมง</b> · กล้ามเนื้อแข็ง ไม่มีสัญญาณ venous Doppler (III) = amputation {{R:2}}</li></ul></div></div><div class=\"box\"><h3>LUTS — ไล่ตาม IPSS <span class=\"ref\">p26–27</span></h3><p>คำสำคัญคือ \"<b>บ่อยแค่ไหน</b>\" (0–5 คะแนน × 7 ข้อ = 35)</p><table class=\"fx\"><tr><th>Voiding / post-void</th><th>Storage</th></tr><tr><td><b>Incomplete emptying</b> ฉี่ไม่สุด · <b>Intermittency</b> ฉี่ ๆ หยุด ๆ · <b>Weak stream</b> ไม่พุ่ง · <b>Straining</b> ต้องเบ่ง</td><td><b>Frequency</b> ฉี่บ่อย (&lt; 2 ชม.) · <b>Urgency</b> อั้นไม่ได้ · <b>Nocturia</b> ตื่นมาฉี่</td></tr></table><p>ปิดท้ายด้วย <b>quality of life</b> (0–6) · 0–7 mild · 8–19 moderate · 20–35 severe</p><div class=\"glsec\"><div class=\"glh\">📘 Guideline <span class=\"glsrc\">EAU Male LUTS</span></div><ul><li><span class=\"chip gl\">📘 Guideline</span> ซักเพิ่ม: hematuria ไข้ ยา (anticholinergic, antihistamine) โรคระบบประสาท · ตรวจ PR + UA ทุกราย ± PSA · กลางคืนให้จด <b>bladder diary</b> {{R:3}}</li><li><span class=\"chip gl\">📘 Guideline</span> Moderate–severe → α-blocker ± 5-ARI (prostate &gt; 40 mL) · ผ่าตัดเมื่อ retention ซ้ำ, UTI ซ้ำ, นิ่ว, hematuria, ไตเสื่อมจาก BPH {{R:3}}</li></ul></div></div><div class=\"box\"><h3>UGIB <span class=\"ref\">p27</span></h3><ul><li>สี ปริมาณ กี่ครั้ง · <b>มีฟอง (hemoptysis) หรือมีอาหารปน (hematemesis)</b> · อุจจาระดำ/สด · ปวดท้อง · เคยเป็นไหม</li><li>ซีด หน้ามืด ใจสั่น เป็นลม (เสียเลือดมาก) · โรคเลือดออกง่าย</li><li><b>Variceal</b>: เหล้า ตับแข็ง ไวรัสตับอักเสบ ท้องมาน</li><li><b>Non-variceal</b>: PU (<b>NSAIDs/aspirin</b>, H. pylori) · <b>Mallory–Weiss</b> (อาเจียนแรง ๆ มาก่อน แล้วค่อยมีเลือด) · มะเร็ง (<b>น้ำหนักลดไม่ตั้งใจ</b> อิ่มเร็ว)</li></ul><div class=\"glsec\"><div class=\"glh\">📘 Guideline <span class=\"glsrc\">Baveno VII</span></div><ul><li><span class=\"chip gl\">📘 Guideline</span> สงสัย variceal: <b>vasoactive drug (octreotide/terlipressin) + ceftriaxone 1 g/วัน ก่อนส่องกล้อง</b> · ส่องภายใน 12 ชม. ทำ EVL · ให้เลือดเป้า Hb 7–8 g/dL {{R:4}}</li></ul></div></div><div class=\"box\"><h3>ปวดท้อง: cholecystitis กับ cholangitis <span class=\"ref\">p27</span></h3><table class=\"fx\"><tr><th></th><th>Cholecystitis</th><th>Cholangitis</th></tr><tr><td>ตัวเหลือง</td><td><b>ไม่มี</b> (ยกเว้น Mirizzi/CBD stone)</td><td><b>มี</b></td></tr><tr><td>อาการ</td><td>RUQ pain &gt; 6 ชม. ไข้ <b>Murphy +</b></td><td><b>Charcot triad</b>: ไข้ ปวด RUQ เหลือง · + ช็อก + สับสน = Reynolds</td></tr><tr><td>รักษาหลัก</td><td>ATB + early LC</td><td>ATB + <b>biliary drainage (ERCP)</b></td></tr></table><div class=\"glsec\"><div class=\"glh\">📘 Guideline <span class=\"glsrc\">TG18</span></div><ul><li><span class=\"chip gl\">📘 Guideline</span> Cholangitis แยก <b>grade III</b> (อวัยวะล้มเหลว) ต้องระบายน้ำดีด่วน · grade II ระบายเร็ว · grade I ให้ ATB ก่อน ไม่ดีขึ้นใน 24 ชม. จึงระบาย {{R:5}}</li></ul></div></div><div class=\"box\"><h3>ก้อนเต้านม + BI-RADS <span class=\"ref\">p27</span></h3><ul><li>ตำแหน่ง ขนาด <b>โตเร็วไหม</b> แข็งไหม เจ็บตามรอบเดือนไหม · หัวนมบุ๋ม ผิวเปลี่ยน คลำรักแร้ · ข้างเดียว/สองข้าง · ของเหลวจากหัวนม · เคยเป็น · <b>ครอบครัวเป็นมะเร็งเต้านม/รังไข่</b></li><li><span class=\"chip g\">📖 อธิบาย</span> Risk: ประจำเดือนมาเร็ว &lt; 12 หมดช้า &gt; 55 · ไม่มีลูกหรือมีคนแรก &gt; 30 · ไม่ให้นม · ฮอร์โมน · เคยฉายแสงที่อก · BRCA</li></ul><table class=\"fx\"><tr><th>BI-RADS</th><th>ทำอะไร (ในไฟล์)</th></tr><tr><td>1–2</td><td>F/U ทุก 1 ปี</td></tr><tr><td>3</td><td>F/U ทุก <b>6 เดือน</b> จนครบ 2 ปี</td></tr><tr><td>4–5</td><td><b>core needle biopsy</b></td></tr><tr><td>6</td><td>พิสูจน์แล้วว่าเป็นมะเร็ง → รักษา</td></tr></table><p><span class=\"chip g\">📖 อธิบาย</span> <b>BI-RADS 0</b> = ภาพยังไม่พอ ต้องทำเพิ่ม (spot compression, US)</p><div class=\"glsec\"><div class=\"glh\">📘 Guideline <span class=\"glsrc\">ACR BI-RADS</span></div><ul><li><span class=\"chip gl\">📘 Guideline</span> โอกาสมะเร็ง: 3 ≤ 2% · 4a &gt; 2–10% · 4b &gt; 10–50% · 4c &gt; 50–&lt; 95% · 5 ≥ 95% {{R:6}}</li></ul></div></div><div class=\"box\"><h3>Nipple discharge <span class=\"ref\">p27–28</span></h3><p><b>ขั้นแรกหาก้อนก่อน</b> ถ้ามีก้อน → เดินตาม breast mass</p><table class=\"fx\"><tr><th></th><th>Pathologic (นึกถึงเนื้องอก)</th><th>Physiologic / systemic</th></tr><tr><td>ข้าง</td><td><b>ข้างเดียว รูเดียว</b></td><td><b>สองข้าง หลายรู</b></td></tr><tr><td>ไหล</td><td><b>ไหลเอง</b></td><td>ต้องบีบ</td></tr><tr><td>สี</td><td><b>เลือด ใส น้ำใส</b></td><td>น้ำนม เขียว เหลือง</td></tr><tr><td>นึกถึง</td><td>intraductal papilloma (บ่อยสุด) · DCIS</td><td>prolactinoma · hypothyroid · ยา (metoclopramide, antipsychotic) · ตั้งครรภ์</td></tr></table><ul><li>ถาม: ก้อน เจ็บ ผิวหนัง · <b>มีลูกกี่คน ให้นมถึงเมื่อไร</b> · ลักษณะน้ำ เลือดปน · <b>ยาที่กิน</b> · ขี้ร้อนขี้หนาว ปวดหัว ตามัว ประจำเดือนขาด</li></ul><p><span class=\"chip g\">📖 อธิบาย</span> Galactorrhea → <b>pregnancy test, prolactin, TSH</b> · pathologic → mammogram + US แล้วตัดท่อนม (duct excision) ถ้าจำเป็น</p></div><div class=\"box\"><h3>🎯 ตอบสอบ</h3><ul><li>ผู้หญิงปวดท้องทุกคน → <b>LMP / ตั้งครรภ์</b></li><li>PAD พักหาย · neurogenic ก้มหาย · venous เดินดีขึ้น</li><li>IPSS = FUNWISE <b>7 ข้อ</b> + QoL (ไม่มีปัสสาวะเล็ด)</li><li>UGIB แยก variceal (ตับแข็ง) กับ non-variceal (NSAIDs, อาเจียนแรง, น้ำหนักลด)</li><li>เหลือง + ไข้ + ปวด = cholangitis</li><li>Discharge ข้างเดียว รูเดียว เลือด = <b>pathologic</b></li></ul><div class=\"mn\">IPSS \"FUNWISE\": Frequency Urgency Nocturia Weak stream Intermittency Straining Emptying</div></div>",
+"refs": [
+{
+"t": "R04 — OSCE + MEQ (2): ไฟล์สรุป 79 หน้า (ตัวพิมพ์ + ภาพ + ลายมือ) — p5–30 หัตถการ ไหม เครื่องมือ ตรวจร่างกาย ซักประวัติ · p31–62 spot diagnosis · p61–62 ใบสั่งแพทย์ · p63–79 film"
+},
+{
+"t": "Björck M, et al. ESVS 2020 Clinical Practice Guidelines on the Management of Acute Limb Ischaemia. Eur J Vasc Endovasc Surg 2020;59:173–218",
+"u": "https://doi.org/10.1016/j.ejvs.2019.09.006"
+},
+{
+"t": "European Association of Urology. EAU Guidelines on Management of Non-neurogenic Male LUTS (2026)"
+},
+{
+"t": "de Franchis R, et al. Baveno VII – Renewing consensus in portal hypertension. J Hepatol 2022;76:959–974",
+"u": "https://doi.org/10.1016/j.jhep.2021.12.022"
+},
+{
+"t": "Tokyo Guidelines 2018 (TG18): acute cholangitis and cholecystitis. J Hepatobiliary Pancreat Sci 2018;25"
+},
+{
+"t": "American College of Radiology. ACR BI-RADS® Atlas"
+}
+]
+},
+{
+"id": "R04-S1",
+"title": "Spot Dx ก้นและทวารหนัก: perianal abscess · fissure · hemorrhoid I–IV · condyloma (p31, 42, 54–59, 62–63)",
+"topics": [
+"Spot Diagnosis"
+],
+"rev": 1,
+"upd": "2026-12-27",
+"html": "<div class=\"iointro\">รูปก้นออกบ่อยมาก แยกด้วย <b>เจ็บไหม · เลือดแบบไหน · ก้อนสีอะไร</b>: แดงร้อนข้างทวาร = ฝี · แผลฉีกเจ็บตอนถ่าย = fissure · ก้อนย้อยไม่เจ็บเลือดหยด = internal hemorrhoid · ม่วงดำปวดจัด = strangulated · ตุ่มดอกกะหล่ำ = condyloma {{R:1}}</div><div class=\"box\"><h3>Perianal abscess with cellulitis <span class=\"ref\">p31</span></h3><div class=\"fig\">{{IMG:r04_qperianal}}</div><p><b>Tx: incision and drainage</b> เสมอ · <b>ให้ antibiotic เฉพาะ</b>: complex abscess · immunocompromised · <b>cellulitis</b> · sepsis</p><p><b>แทรกซ้อน</b>: Fournier's gangrene · fistula-in-ano</p><p><span class=\"chip g\">📖 อธิบาย</span> กรีดใกล้ anal verge ที่สุด (ถ้าเกิด fistula ทางจะสั้น) ตัดขอบให้เปิดไว้ · ฝีลึก (ischiorectal, supralevator) ไข้แต่มองไม่เห็นก้อน → CT/MRI</p><div class=\"glsec\"><div class=\"glh\">📘 Guideline <span class=\"glsrc\">ASCRS 2022</span></div><ul><li><span class=\"chip gl\">📘 Guideline</span> ฝีต้องระบาย<b>ทันที ไม่รอให้นิ่ม</b> · ATB เสริมเมื่อ cellulitis กว้าง มี systemic sign หรือภูมิคุ้มกันต่ำ · หลังระบายราว <b>30–50%</b> เกิด fistula ต้องนัดตาม {{R:2}}</li></ul></div></div><div class=\"box\"><h3>Anal fissure: acute กับ chronic <span class=\"ref\">p42, p54–56</span></h3><div class=\"fig\">{{IMG:r04_qfissure}}</div><table class=\"fx\"><tr><th></th><th>Acute</th><th>Chronic</th></tr><tr><td>เวลา</td><td>&lt; 6 สัปดาห์</td><td><b>&gt; 6–8 สัปดาห์</b> เลือดสดเป็น ๆ หาย ๆ</td></tr><tr><td>ลักษณะ</td><td>แผลฉีกตื้น ขอบคม</td><td><b>sentinel pile · hypertrophic anal papilla · ขอบ fibrotic · เห็น internal sphincter</b></td></tr><tr><td>รักษา</td><td>ใยอาหารสูง · bulk-forming (psyllium) · stool softener · <b>warm sitz bath</b> · ยาแก้ปวด หายเองใน 2–3 สัปดาห์</td><td><b>Lateral internal sphincterotomy (LIS) ดีที่สุด</b> · stool softener (docusate) · NTG/botox ได้ผลน้อยกว่าและเป็นซ้ำมากกว่า</td></tr></table><p><span class=\"chip g\">📖 อธิบาย</span> ตำแหน่ง 90% อยู่ <b>posterior midline</b> · อยู่ด้านข้างหรือหลายแผล → นึกถึง <b>Crohn, TB, HIV, syphilis, CA</b> · กลไก: หูรูดเกร็ง → เลือดเลี้ยงน้อย → แผลไม่หาย LIS จึงตัดวงจรนี้</p><div class=\"glsec\"><div class=\"glh\">📘 Guideline <span class=\"glsrc\">ASCRS 2023</span></div><ul><li><span class=\"chip gl\">📘 Guideline</span> Chronic: เริ่มด้วยยาทา <b>calcium channel blocker หรือ nitrate</b> ได้ (CCB ปวดหัวน้อยกว่า) · botox เป็นขั้นต่อไป · <b>LIS หายมากกว่า 90%</b> เสนอได้เลยในคนที่ไม่มีความเสี่ยงกลั้นอุจจาระไม่อยู่ {{R:3}}</li></ul></div></div><div class=\"box\"><h3>Internal hemorrhoid <span class=\"ref\">p56–58</span></h3><div class=\"fig\">{{IMG:r04_qhem3}}<div class=\"cap\">ในไฟล์บรรยายว่า multiple red-purplish well-defined, highly vascularized mass protruding from anus with radial folds</div></div><table class=\"fx\"><tr><th>Grade</th><th>นิยาม</th><th>รักษา (ในไฟล์)</th></tr><tr><td>I</td><td>เลือดออก ไม่ย้อย</td><td>อาหาร + นิสัยการขับถ่าย</td></tr><tr><td>II</td><td>ย้อยแล้ว<b>กลับเอง</b></td><td><b>rubber band ligation</b></td></tr><tr><td>III</td><td>ย้อยต้อง<b>ใช้นิ้วดัน</b></td><td><b>hemorrhoidectomy / stapler (PPH)</b> · RBL ได้บางราย</td></tr><tr><td>IV</td><td><b>ดันไม่กลับ</b> อาจ strangulated</td><td><b>hemorrhoidectomy</b> · strangulated → <b>urgent</b></td></tr></table><ul><li>เลือดออกเพราะอุจจาระครูด จึงเป็น<b>เลือดสดหยด ไม่เจ็บ</b></li><li>หลังผ่าตัดเฝ้า <b>urinary retention</b> ให้ยาแก้ปวด ใยอาหาร เลี่ยงเบ่งนาน</li><li><b>Thrombosed</b> internal: เริ่มม่วง ปวดมาก · <b>Strangulated</b>: ม่วงดำทั้งก้อน เนื้อตาย → <b>urgent/emergency hemorrhoidectomy</b></li><li><b>Combined</b>: internal ที่ย้อยต่อเนื่องกับ external หรือ skin tag → hemorrhoidectomy</li><li><b>External</b>: ใต้ pectinate line คลุมด้วย anoderm มีเส้นประสาท จึง<b>เจ็บเมื่อเกิด thrombosis</b></li></ul><div class=\"glsec\"><div class=\"glh\">📘 Guideline <span class=\"glsrc\">ASCRS 2024</span></div><ul><li><span class=\"chip gl\">📘 Guideline</span> Grade I–II (และ III บางราย) ที่ยาไม่ได้ผล → office procedure โดย <b>RBL ได้ผลดีที่สุด</b> · grade III–IV หรือมี external ร่วม → excisional hemorrhoidectomy · stapled เจ็บน้อยกว่าแต่<b>กลับเป็นซ้ำมากกว่า</b> {{R:4}}</li><li><span class=\"chip gl\">📘 Guideline</span> <b>Thrombosed external</b> มาภายใน ~72 ชม. → ตัดออกหายเร็วกว่า · เกินนั้นรักษาประคับประคอง {{R:4}}</li><li><span class=\"chip gl\">📘 Guideline</span> เลือดออกทางทวารในอายุ ≥ 45 ปีหรือมี alarm feature ต้องส่อง colon ก่อนสรุปว่าเป็นริดสีดวง {{R:4}}</li></ul></div></div><div class=\"box\"><h3>Condyloma acuminata <span class=\"ref\">p62–63</span></h3><p><b>ตรวจ</b>: PR + proctoscope · ผู้หญิง<b>PV</b> ด้วย · <b>ส่ง HIV test</b></p><table class=\"fx\"><tr><th>รอยโรคน้อย</th><th>รอยโรคหลายตำแหน่ง</th></tr><tr><td><b>TCA</b> · podophyllin · <b>imiquimod</b> (ห้ามในคนท้อง)</td><td><b>excision and coagulation</b> · electrocauterization</td></tr></table><p><span class=\"chip g\">📖 อธิบาย</span> HPV 6, 11 ก้อนนุ่มสีเนื้อคล้ายดอกกะหล่ำ · แยกจาก <b>condyloma lata</b> (syphilis แบน ชื้น)</p><div class=\"glsec\"><div class=\"glh\">📘 Guideline <span class=\"glsrc\">CDC STI 2021</span></div><ul><li><span class=\"chip gl\">📘 Guideline</span> <b>TCA/BCA 80–90%</b> (ไฟล์เขียน &gt; 70%) ใช้ในคนท้องได้ · <b>podophyllin/podofilox, sinecatechins, imiquimod เลี่ยงในคนท้อง</b> · cryotherapy ใช้ได้ทุกกลุ่ม {{R:5}}</li><li><span class=\"chip gl\">📘 Guideline</span> ตรวจ STI อื่นด้วย (syphilis, HIV, gonorrhea, chlamydia) · ฉีด HPV vaccine ตามอายุ {{R:5}}</li></ul></div></div><div class=\"box\"><h3>🎯 ตอบสอบ</h3><ul><li>ฝีก้น = <b>I&amp;D</b> · ATB เมื่อ cellulitis / complex / ภูมิต่ำ / sepsis</li><li>Chronic fissure = sentinel pile + papilla + เห็นหูรูด → <b>LIS</b></li><li>Grade II RBL · III–IV hemorrhoidectomy · ม่วงดำ = ด่วน</li><li>ริดสีดวงภายใน<b>ไม่เจ็บ</b> ถ้าเจ็บมาก = thrombosis/strangulation</li><li>Condyloma ต้องตรวจ <b>PR/PV + HIV</b></li><li>คนท้องใช้ <b>TCA</b> ไม่ใช้ imiquimod/podophyllin</li></ul><div class=\"mn\">Hemorrhoid: \"I เลือด · II กลับเอง · III ดันกลับ · IV ไม่กลับ\"</div></div>",
+"refs": [
+{
+"t": "R04 — OSCE + MEQ (2): ไฟล์สรุป 79 หน้า (ตัวพิมพ์ + ภาพ + ลายมือ) — p5–30 หัตถการ ไหม เครื่องมือ ตรวจร่างกาย ซักประวัติ · p31–62 spot diagnosis · p61–62 ใบสั่งแพทย์ · p63–79 film"
+},
+{
+"t": "Gaertner WB, et al. The ASCRS Clinical Practice Guidelines for the Management of Anorectal Abscess, Fistula-in-Ano, and Rectovaginal Fistula. Dis Colon Rectum 2022;65:964–985"
+},
+{
+"t": "Davids JS, et al. The ASCRS Clinical Practice Guidelines for the Management of Anal Fissures. Dis Colon Rectum 2023;66:190–199"
+},
+{
+"t": "ASCRS Clinical Practice Guidelines for the Management of Hemorrhoids. Dis Colon Rectum 2024"
+},
+{
+"t": "Workowski KA, et al. Sexually Transmitted Infections Treatment Guidelines, 2021. MMWR Recomm Rep 2021;70(4)",
+"u": "https://www.cdc.gov/std/treatment-guidelines/anogenital-warts.htm"
+}
+]
+},
+{
+"id": "R04-S2",
+"title": "Spot Dx ผิวหนังติดเชื้อ + หลอดเลือด: paronychia · furuncle · nec fasc · Buerger/ALI · CVI vs PAD · ABI · lymphedema (p31–38, 49)",
+"topics": [
+"Spot Diagnosis"
+],
+"rev": 1,
+"upd": "2026-12-27",
+"html": "<div class=\"iointro\">แกนของหน้านี้คือ <b>ระบายหนองเมื่อเป็นฝี</b> และ <b>แยกแผลขาจาก artery กับ vein</b> ให้ได้จากรูป + ประวัติสั้น ๆ {{R:1}}</div><div class=\"box\"><h3>Paronychia <span class=\"ref\">p31–32</span></h3><div class=\"fig\">{{IMG:r04_qparonychia}}</div><p>ติดเชื้อที่ <b>proximal/lateral nail fold</b> จากตัดเล็บผิดวิธี รองเท้าบีบ</p><p><b>ยังไม่เป็นฝี</b>: แช่น้ำอุ่น <b>3–4 ครั้ง/วัน</b> + oral ATB คลุม <b>S. aureus</b> เช่น amoxicillin-clavulanate</p><p><b>เป็นฝี</b>: <b>I&amp;D</b> · <b>chronic</b>: ถอดเล็บ</p><p><span class=\"chip g\">📖 อธิบาย</span> chronic (&gt; 6 สัปดาห์) มักเป็นผิวหนังอักเสบจากมือเปียกน้ำบ่อย → เลี่ยงน้ำ + topical steroid ก่อน · แยก <b>herpetic whitlow</b> (ตุ่มน้ำใสเป็นกลุ่ม) <b>ห้ามกรีด</b> · felon = ฝีในเนื้อปลายนิ้ว</p></div><div class=\"box\"><h3>Folliculitis · furuncle · carbuncle <span class=\"ref\">p37–38</span></h3><table class=\"fx\"><tr><th></th><th>คือ</th><th>รักษา (ในไฟล์)</th></tr><tr><td><b>Folliculitis</b></td><td>ติดเชื้อตื้นที่รูขุมขน</td><td>ATB</td></tr><tr><td><b>Furuncle</b></td><td>ลึกถึงเนื้อรอบรูขุมขน 1 หัว</td><td>ประคบอุ่น · <b>I&amp;D + ATB</b> (amoxi-clav)</td></tr><tr><td><b>Carbuncle</b></td><td>furuncle ≥ 2 หัวเชื่อมกัน (ท้ายทอย DM)</td><td>ATB + <b>debridement</b></td></tr></table><p>หลังระบายทำความสะอาดปิด dry dressing จนหาย · เชื้อ Staph และ Strep</p><div class=\"glsec\"><div class=\"glh\">📘 Guideline <span class=\"glsrc\">IDSA 2014</span></div><ul><li><span class=\"chip gl\">📘 Guideline</span> <b>I&amp;D คือการรักษาหลัก</b>ของ furuncle ใหญ่ carbuncle และ abscess · เพิ่ม ATB คลุม <b>S. aureus</b> เมื่อมี SIRS ภูมิคุ้มกันต่ำ หลายตำแหน่ง หรือระบายแล้วไม่ดีขึ้น · folliculitis เล็กน้อยใช้ยาทาหรือประคบพอ {{R:2}}</li></ul></div></div><div class=\"box\"><h3>Necrotizing fasciitis <span class=\"ref\">p36–37</span></h3><p><b>รูป/PE</b>: ผิวคล้ำ bullae จ้ำเขียว <b>crepitation</b> · <b>ปวดเกินกว่าที่เห็น (pain out of proportion)</b> · พื้นเดิม DM foot</p><p><b>Tx</b>: <b>surgical debridement</b> + broad-spectrum ATB (piperacillin-tazobactam) + resuscitation · ต่อมา vacuum dressing</p><p><span class=\"warn\">! ต่าง</span> ไฟล์ขึ้นต้นด้วย <b>vacuum dressing</b> · ลำดับจริงคือ <b>resuscitate + ATB + debridement ฉุกเฉินทันที</b> ดูซ้ำทุก 24–48 ชม. แล้วจึงใช้ vacuum กับแผลที่สะอาดแล้ว</p><p><span class=\"warn\">! ต่าง</span> ไฟล์บรรยาย \"dry brown-black gangrene of toe\" ซึ่งตรงกับ <b>dry gangrene จาก ischemia</b> มากกว่า · dry gangrene ขอบชัด ไม่มีไข้ ไม่ต้องรีบตัด แต่ต้องประเมินหลอดเลือด</p><div class=\"glsec\"><div class=\"glh\">📘 Guideline <span class=\"glsrc\">WSES/SIS-E 2018 · IDSA</span></div><ul><li><span class=\"chip gl\">📘 Guideline</span> ผ่าตัดเร็วที่สุด อย่ารอภาพถ้าอาการชัด · ยา: <b>vancomycin/linezolid + pip-tazo หรือ carbapenem ± clindamycin</b> (หยุดสร้าง toxin) {{R:3}} {{R:2}}</li><li><span class=\"chip gl\">📘 Guideline</span> LRINEC ≥ 6 ช่วยสงสัย แต่<b>คะแนนต่ำตัดโรคไม่ได้</b> {{R:3}}</li></ul></div></div><div class=\"box\"><h3>Buerger's disease / acute arterial occlusion <span class=\"ref\">p32–33</span></h3><div class=\"fig\">{{IMG:r04_qbuerger}}</div><p><b>Thromboangiitis obliterans</b>: ชายอายุน้อย <b>สูบบุหรี่จัด</b> หลอดเลือดขนาดเล็ก–กลางของมือเท้าอักเสบและอุดตัน ปลายนิ้วเขียวดำ → <b>หยุดบุหรี่เด็ดขาด</b> คือการรักษาเดียวที่หยุดโรค</p><table class=\"fx\"><tr><th>Embolic occlusion</th><th>Thrombotic occlusion</th></tr><tr><td>fluid · <b>IV heparin 5,000 U</b> · <b>embolectomy ด้วย Fogarty catheter</b></td><td>angiography · <b>thrombolysis + balloon angioplasty</b> · bypass ถ้าอุดตันยาว · ลด risk factor</td></tr><tr><td>irreversible ischemia → <b>amputation</b></td><td>irreversible ischemia → <b>amputation</b></td></tr></table><p><span class=\"warn\">! ต่าง</span> ไฟล์ติดป้าย Buerger ว่า \"acute arterial occlusion\" · จริงเป็น<b>โรคอักเสบเรื้อรังที่ค่อย ๆ อุด</b> ส่วนตาราง embolic/thrombotic คือ <b>acute limb ischemia</b> · แยก embolus: เกิดทันที มี <b>AF</b> ขาอีกข้าง pulse ดี</p><div class=\"glsec\"><div class=\"glh\">📘 Guideline <span class=\"glsrc\">ESVS 2020</span></div><ul><li><span class=\"chip gl\">📘 Guideline</span> Heparin ทันทีเมื่อวินิจฉัย ALI · เลือกวิธีตาม Rutherford และสาเหตุ · หลังเปิดหลอดเลือดเฝ้า <b>compartment syndrome</b> (4-compartment fasciotomy) {{R:4}}</li></ul></div></div><div class=\"box\"><h3>CVI เทียบ PAD: ตารางที่ออกสอบ ★ <span class=\"ref\">p33–36</span></h3><div class=\"fig\">{{IMG:r04_qartulc}}<div class=\"cap\">ขาดเลือดแดง</div></div><div class=\"fig\">{{IMG:r04_qvenulc}}<div class=\"cap\">หลอดเลือดดำบกพร่อง</div></div><table class=\"fx\"><tr><th></th><th>Arterial (PAD)</th><th>Venous (CVI)</th></tr><tr><td>ปวด</td><td><b>ยิ่งเดินยิ่งปวด พักหาย</b> → rest pain</td><td><b>เดินแล้วดีขึ้น นั่ง/ยืนนานปวด</b></td></tr><tr><td>Pulse</td><td>ลด/ไม่มี</td><td>ปกติ (คลำยากถ้าบวม)</td></tr><tr><td>สี</td><td>ซีดเมื่อยกขา <b>แดงคล้ำเมื่อห้อย</b> (dependent rubor)</td><td><b>น้ำตาลรอบข้อเท้า</b> (hemosiderin)</td></tr><tr><td>อุณหภูมิ / บวม</td><td>เย็น / ไม่บวม</td><td>ปกติ–อุ่น / <b>บวมมาก</b></td></tr><tr><td>ผิว</td><td>บาง เงา ขนร่วง เล็บหนา</td><td>stasis dermatitis · lipodermatosclerosis · varicose vein</td></tr><tr><td>แผล</td><td><b>ปลายนิ้ว จุดกดทับ</b> เจ็บมาก</td><td><b>เหนือตาตุ่มใน</b> (medial)</td></tr><tr><td>Gangrene</td><td>เกิดได้</td><td>ไม่เกิด</td></tr></table><p><b>Neuropathic ulcer (DM)</b>: ฝ่าเท้าใต้หัวกระดูก <b>ไม่เจ็บ</b> ผิวแห้ง callus Charcot foot</p><p><b>CVI</b> — ตรวจ: <b>Brodie–Trendelenburg test</b> (ลิ้นหลอดเลือดดำ) · Ix: <b>duplex US</b> · Tx: elastic compression · venous stripping</p><p><b>PAD</b> — ตรวจ: pulse, <b>ABI</b>, trophic change · Tx: <b>walking exercise</b> · คุม DM HT DLP บุหรี่ · <b>antiplatelet</b> · risk ที่แก้ไม่ได้: อายุ เพศชาย</p><div class=\"glsec\"><div class=\"glh\">📘 Guideline <span class=\"glsrc\">ACC/AHA 2024 PAD · ESVS 2022 CVD</span></div><ul><li><span class=\"chip gl\">📘 Guideline</span> PAD: <b>supervised exercise + statin เข้มข้น + antiplatelet</b> · claudication เพิ่ม <b>cilostazol</b> (ห้ามใน HF) · CLTI (rest pain, แผล, gangrene) → revascularization เร็ว {{R:5}}</li><li><span class=\"chip gl\">📘 Guideline</span> Varicose ที่มีอาการ: ปัจจุบัน<b>endovenous thermal ablation เป็นอันดับแรก</b>แทน stripping · <b>ก่อนพันผ้ายืดต้องวัด ABI</b> ถ้า &lt; 0.6 ห้ามรัดแน่น {{R:6}}</li></ul></div></div><div class=\"box\"><h3>ABI: วิธีวัด + แปลผล <span class=\"ref\">p33, p49</span></h3><p><b>ABI = SBP ข้อเท้าที่สูงกว่า (DP หรือ PT) ÷ SBP แขนที่สูงกว่าของสองข้าง</b> ใช้ Doppler</p><table class=\"fx\"><tr><th>ABI</th><th>ในไฟล์</th></tr><tr><td>&gt; 1.4</td><td><b>หลอดเลือดแข็ง/calcified</b> → ส่ง vascular</td></tr><tr><td>1.0–1.4</td><td>ปกติ</td></tr><tr><td>0.9–1.0</td><td>ยอมรับได้</td></tr><tr><td>0.8–0.9</td><td>some arterial disease</td></tr><tr><td>0.5–0.8</td><td>moderate → vascular</td></tr><tr><td>&lt; 0.5</td><td><b>severe</b> → vascular</td></tr></table><p>ตัวอย่าง: ข้อเท้าขวา DP 130 PT 110 · แขน 125/120 → 130 ÷ 125 = <b>1.04</b></p><p><span class=\"chip g\">📖 อธิบาย</span> DM และ ESRD หลอดเลือดแข็งบีบไม่ลง ค่าจึง<b>สูงหลอก</b> → ใช้ <b>toe–brachial index (TBI ≤ 0.70 ผิดปกติ)</b></p><div class=\"glsec\"><div class=\"glh\">📘 Guideline <span class=\"glsrc\">ACC/AHA 2024</span></div><ul><li><span class=\"chip gl\">📘 Guideline</span> <b>≤ 0.90 = PAD</b> · 0.91–0.99 borderline · 1.00–1.40 ปกติ · &gt; 1.40 noncompressible · อาการชัดแต่ ABI ปกติ → ทำ<b>exercise ABI</b> {{R:5}} <span class=\"chip s\">ต่างที่ไฟล์นับ 0.9–1.0 เป็นปกติ</span></li></ul></div></div><div class=\"box\"><h3>Lymphedema <span class=\"ref\">p37</span></h3><div class=\"fig\">{{IMG:r04_qlymph}}</div><ul><li><b>Primary</b>: congenital hypoplasia ของ lymphatic</li><li><b>Secondary</b>: <b>หลัง lymph node dissection</b> · radiation · tumor · <b>filariasis</b> (สาเหตุมากสุดของโลก)</li><li>รักษา: <b>elastic bandage · ยกแขน/ขาสูง · ป้องกันและรักษาการติดเชื้อ</b></li></ul><p><span class=\"chip g\">📖 อธิบาย</span> กดไม่บุ๋มเมื่อเป็นนาน · <b>Stemmer sign +</b> (หยิบผิวโคนนิ้วเท้าไม่ขึ้น) · บวมข้างเดียวใหม่ ๆ ต้องแยก <b>DVT</b> และมะเร็งกลับเป็นซ้ำ</p><div class=\"glsec\"><div class=\"glh\">📘 Guideline <span class=\"glsrc\">ISL 2020</span></div><ul><li><span class=\"chip gl\">📘 Guideline</span> <b>Complete decongestive therapy</b>: skin care + manual lymph drainage + compression + exercise · <b>diuretic ไม่ใช่การรักษาหลัก</b> · cellulitis ซ้ำบ่อยให้ prophylaxis {{R:7}}</li></ul></div></div><div class=\"box\"><h3>🎯 ตอบสอบ</h3><ul><li>มีหนอง → <b>I&amp;D</b> · ยังไม่มีหนอง → แช่น้ำอุ่น + ATB</li><li>Nec fasc: ปวดเกินรูป + crepitus → <b>debridement ด่วน</b></li><li>Buerger → <b>หยุดบุหรี่</b> · embolus → heparin + Fogarty</li><li>ข้อเท้าในสีน้ำตาล = venous · ปลายนิ้วซีดเย็นเจ็บ = arterial</li><li>ABI ใช้<b>ค่าสูง</b>ทั้งข้อเท้าและแขน · &gt; 1.4 = calcified</li><li>แขนบวมหลัง ALND = lymphedema</li></ul><div class=\"mn\">\"แดง (artery) เดินปวด พักหาย · ดำ (vein) นั่งปวด เดินหาย\"</div></div>",
+"refs": [
+{
+"t": "R04 — OSCE + MEQ (2): ไฟล์สรุป 79 หน้า (ตัวพิมพ์ + ภาพ + ลายมือ) — p5–30 หัตถการ ไหม เครื่องมือ ตรวจร่างกาย ซักประวัติ · p31–62 spot diagnosis · p61–62 ใบสั่งแพทย์ · p63–79 film"
+},
+{
+"t": "Stevens DL, et al. IDSA Practice Guidelines for the Diagnosis and Management of Skin and Soft Tissue Infections: 2014 update. Clin Infect Dis 2014;59:e10–52",
+"u": "https://doi.org/10.1093/cid/ciu296"
+},
+{
+"t": "Sartelli M, et al. 2018 WSES/SIS-E consensus conference: management of skin and soft-tissue infections. World J Emerg Surg 2018;13:58",
+"u": "https://doi.org/10.1186/s13017-018-0219-9"
+},
+{
+"t": "Björck M, et al. ESVS 2020 Clinical Practice Guidelines on the Management of Acute Limb Ischaemia. Eur J Vasc Endovasc Surg 2020;59:173–218",
+"u": "https://doi.org/10.1016/j.ejvs.2019.09.006"
+},
+{
+"t": "Gornik HL, et al. 2024 ACC/AHA/multisociety Guideline for the Management of Lower Extremity Peripheral Artery Disease. Circulation 2024;149:e1313–e1410",
+"u": "https://doi.org/10.1161/CIR.0000000000001251"
+},
+{
+"t": "De Maeseneer MG, et al. ESVS 2022 Clinical Practice Guidelines on the Management of Chronic Venous Disease of the Lower Limbs. Eur J Vasc Endovasc Surg 2022;63:184–267",
+"u": "https://doi.org/10.1016/j.ejvs.2021.12.024"
+},
+{
+"t": "International Society of Lymphology. The diagnosis and treatment of peripheral lymphedema: 2020 consensus document. Lymphology 2020;53:3–19"
+}
+]
+},
+{
+"id": "R04-S3",
+"title": "Spot Dx อวัยวะเพศชาย + ไส้เลื่อน: penile CA · phimosis/paraphimosis · hydrocele · inguinal & umbilical hernia (p31, 38–40, 50)",
+"topics": [
+"Spot Diagnosis"
+],
+"rev": 1,
+"upd": "2026-12-27",
+"html": "<div class=\"iointro\">ดูรูปแล้วต้องตอบได้ 3 อย่าง: <b>ชื่อโรค – ตรวจอะไรต่อ – ผ่าเมื่อไร</b> {{R:1}}</div><div class=\"box\"><h3>Penile cancer <span class=\"ref\">p31, p39–40</span></h3><div class=\"fig\">{{IMG:r04_qpenile}}</div><p><b>Exophytic cauliflower lesion หรือ painless penile ulcer → rule out CA ด้วย incisional biopsy</b> · ส่วนใหญ่ SCC</p><p><b>Tx (ในไฟล์)</b>: ตัดให้ margin <b>&gt; 2 cm</b> — circumcision / <b>partial หรือ total penectomy</b> (ลาม glans ทำ circumcision อย่างเดียวไม่ได้) + <b>inguinal LN dissection</b> · extracapsular extension → adjuvant chemotherapy</p><p><span class=\"chip g\">📖 อธิบาย</span> Risk: phimosis สุขอนามัยไม่ดี <b>HPV 16</b> สูบบุหรี่ · การขลิบตั้งแต่เด็กลดความเสี่ยง · คลำ inguinal node ทั้งสองข้างเสมอ</p><div class=\"glsec\"><div class=\"glh\">📘 Guideline <span class=\"glsrc\">EAU–ASCO 2023</span></div><ul><li><span class=\"chip gl\">📘 Guideline</span> <span class=\"warn\">! ต่าง</span> ไม่ต้องใช้ margin 2 cm แล้ว · <b>ขอบชิ้นเนื้อลบไม่กี่มิลลิเมตร (≥ 1 mm) เพียงพอ</b> และเน้น organ-sparing ใน Ta–T1 (ไม่กี่กรณี T2) {{R:2}}</li><li><span class=\"chip gl\">📘 Guideline</span> cN0 ที่เสี่ยงปานกลาง–สูง (≥ pT1b) → <b>dynamic sentinel node biopsy</b> · คลำโต → พิสูจน์ชิ้นเนื้อแล้ว radical ILND · pN2–3 ให้ chemotherapy/multimodal {{R:2}} → ตอบสอบ \"margin 2 cm + ILND\" ได้ตามไฟล์ แล้วเติมว่าปัจจุบันแคบกว่านี้</li></ul></div></div><div class=\"box\"><h3>Phimosis กับ paraphimosis <span class=\"ref\">p39</span></h3><table class=\"fx\"><tr><th></th><th>Phimosis</th><th>Paraphimosis</th></tr><tr><td>คือ</td><td>รูดหนังหุ้มปลาย<b>ลงไม่ได้</b></td><td>รูดลงแล้ว<b>ดึงกลับขึ้นไม่ได้</b> รัดหลัง corona</td></tr><tr><td>ฉุกเฉิน</td><td>ไม่</td><td><b>ใช่</b> (บวม → ขาดเลือด)</td></tr><tr><td>รักษา</td><td>steroid ทา / circumcision</td><td><b>manual reduction → ไม่ได้ dorsal slit → elective circumcision</b></td></tr></table><p><span class=\"chip g\">📖 อธิบาย</span> ก่อน reduction: ยาแก้ปวด/penile block บีบไล่บวม 5–10 นาที (น้ำแข็ง น้ำตาลโรย) ใช้นิ้วโป้งดัน glans สวนกับนิ้วชี้กลางดึงหนัง · <b>ป้องกัน: รูด foreskin กลับทุกครั้งหลังใส่ Foley</b></p><div class=\"glsec\"><div class=\"glh\">📘 Guideline <span class=\"glsrc\">EAU/ESPU Paediatric Urology</span></div><ul><li><span class=\"chip gl\">📘 Guideline</span> Phimosis ในเด็กเล็กเป็น physiologic · มีอาการให้ <b>topical corticosteroid 4–8 สัปดาห์</b> ก่อน · ผ่าตัดเมื่อเป็นแผลเป็น/ติดเชื้อซ้ำ · paraphimosis รักษา<b>ฉุกเฉิน</b> {{R:3}}</li></ul></div></div><div class=\"box\"><h3>Hydrocele <span class=\"ref\">p40</span></h3><p><b>PE</b>: <b>คลำขอบบนได้ (get above mass) · transillumination +</b></p><p><b>เด็ก</b>: observe ถึง <b>1–2 ปี</b> ไม่หายจึงทำ <b>hydrocelectomy</b> (ในเด็กคือ high ligation ของ patent processus vaginalis ทาง inguinal)</p><p><span class=\"chip g\">📖 อธิบาย</span> get above ไม่ได้ = <b>inguinoscrotal hernia</b> · ส่องไฟไม่ผ่าน + ก้อนแข็งที่อัณฑะ = tumor → US ห้ามเจาะ · hydrocele ในชายอายุน้อยที่เกิดใหม่ต้อง US หา <b>testicular tumor</b></p><div class=\"glsec\"><div class=\"glh\">📘 Guideline <span class=\"glsrc\">EAU/ESPU</span></div><ul><li><span class=\"chip gl\">📘 Guideline</span> รอถึง <b>12–24 เดือน</b> · ผ่าเร็วขึ้นเมื่อสงสัยมี inguinal hernia ร่วมหรือมีพยาธิสภาพที่อัณฑะ {{R:3}}</li></ul></div></div><div class=\"box\"><h3>Indirect inguinal hernia <span class=\"ref\">p38–39</span></h3><ul><li><b>Congenital</b>: persistent <b>processus vaginalis</b></li><li><b>Acquired</b>: แรงดันในท้องสูง (ไอเรื้อรังจาก TB ท้องผูกเบ่ง <b>BPH</b> ต้องเบ่ง) หรือผนังหน้าท้องอ่อน</li><li><b>แก้สาเหตุเบ่งด้วยเสมอ</b> ไม่งั้นเป็นซ้ำ</li></ul><table class=\"fx\"><tr><th>ภาวะ</th><th>ลักษณะ</th><th>ทำอะไร</th></tr><tr><td>Reducible</td><td>ดันกลับได้</td><td>elective repair</td></tr><tr><td><b>Incarcerated</b></td><td>ดันไม่กลับ ยังไม่ขาดเลือด</td><td><b>ลอง manual reduction</b> แล้วผ่าตัด (ไม่เข้าต้องผ่าด่วน)</td></tr><tr><td><b>Strangulated</b></td><td><b>ปวดมาก แดง ไข้ อุดตัน</b></td><td><b>emergency herniotomy + herniorrhaphy</b> <b>ห้ามดันกลับ</b></td></tr></table><p><span class=\"chip g\">📖 อธิบาย</span> <b>Herniotomy</b> = ตัดผูกถุง (เด็กทำแค่นี้) · <b>herniorrhaphy</b> = เย็บซ่อมด้วยเนื้อเยื่อ · <b>hernioplasty</b> = ใส่ mesh · indirect ออก<b>ด้านนอก</b>ต่อ inferior epigastric vessels ลง scrotum · direct ออกด้านใน (Hesselbach triangle)</p><div class=\"glsec\"><div class=\"glh\">📘 Guideline <span class=\"glsrc\">HerniaSurge</span></div><ul><li><span class=\"chip gl\">📘 Guideline</span> ผู้ใหญ่ที่มีอาการ: <b>ซ่อมด้วย mesh</b> (Lichtenstein หรือ laparo-endoscopic) · ชายที่ไม่มีอาการเลือก watchful waiting ได้ · <b>femoral hernia ผ่าทุกราย</b>เพราะ strangulate ง่าย {{R:4}}</li><li><span class=\"chip gl\">📘 Guideline</span> แผลปนเปื้อน/ตัดลำไส้: เลี่ยง synthetic mesh ใช้ tissue repair (Shouldice) {{R:4}}</li></ul></div></div><div class=\"box\"><h3>Umbilical hernia <span class=\"ref\">p50</span></h3><p><b>เด็ก</b>: ปิดเองได้ภายใน 3 ขวบ · ผ่าเมื่อ <b>อายุ &gt; 3 ปียังไม่ปิด</b> หรือ <b>รูกว้าง &gt; 2 cm</b></p><p><b>Risk เด็ก</b>: คลอดก่อนกำหนด น้ำหนักน้อย · trisomy 13/18/21 · อ้วน (และ hypothyroid, Beckwith–Wiedemann)</p><p><b>Risk ผู้ใหญ่</b>: แรงดันในท้องสูง — อ้วน ตั้งครรภ์หลายครั้ง <b>ascites</b> peritoneal dialysis</p><p><span class=\"warn\">! ต่าง</span> หลายตำรารอถึง <b>4–5 ปี</b> เพราะยังปิดเองได้ {{R:5}} · ผ่าก่อนเมื่อ incarcerated หรือรูใหญ่มาก → ตอบสอบตามไฟล์ 3 ปี / 2 cm</p><p><span class=\"chip g\">📖 อธิบาย</span> ผู้ใหญ่<b>ไม่ปิดเอง</b>ผ่าเมื่อมีอาการ · cirrhosis + ascites ต้องคุม ascites ก่อน</p></div><div class=\"box\"><h3>🎯 ตอบสอบ</h3><ul><li>ก้อนดอกกะหล่ำที่ penis → <b>incisional biopsy</b> → penectomy + ILND</li><li>Paraphimosis: ลดเอง → <b>dorsal slit</b> → circumcision</li><li>Hydrocele: get above + ส่องไฟผ่าน → รอ 1–2 ปี</li><li>Strangulated → <b>ผ่าฉุกเฉิน ห้ามดัน</b></li><li>Umbilical เด็กรอ 3 ปี · &gt; 2 cm ผ่า</li><li>Mesh = hernioplasty</li></ul><div class=\"mn\">\"phimosis = ปิด รูดไม่ลง · <b>para</b>phimosis = รูดลงแล้ว<b>พารา</b> กลับไม่ได้\"</div></div>",
+"refs": [
+{
+"t": "R04 — OSCE + MEQ (2): ไฟล์สรุป 79 หน้า (ตัวพิมพ์ + ภาพ + ลายมือ) — p5–30 หัตถการ ไหม เครื่องมือ ตรวจร่างกาย ซักประวัติ · p31–62 spot diagnosis · p61–62 ใบสั่งแพทย์ · p63–79 film"
+},
+{
+"t": "Brouwer OR, et al. EAU–ASCO Collaborative Guidelines on Penile Cancer. Eur Urol 2023;83:548–560",
+"u": "https://doi.org/10.1016/j.eururo.2023.02.027"
+},
+{
+"t": "EAU/ESPU Guidelines on Paediatric Urology (2026) — phimosis/paraphimosis, hydrocele"
+},
+{
+"t": "HerniaSurge Group. International guidelines for groin hernia management. Hernia 2018;22:1–165 (update 2023)",
+"u": "https://doi.org/10.1007/s10029-017-1668-x"
+},
+{
+"t": "Holcomb and Ashcraft's Pediatric Surgery, 7th ed. (2020)"
+}
+]
+},
+{
+"id": "R04-S4",
+"title": "Spot Dx เด็ก: gastroschisis · omphalocele · cleft lip/palate · ARM + VACTERL · pale stool (p40–43, 53–54, 62)",
+"topics": [
+"Spot Diagnosis"
+],
+"rev": 1,
+"upd": "2026-12-27",
+"html": "<div class=\"iointro\">ศัลย์เด็กถามเหมือนกันทุกโรค: <b>ชื่อโรค – associated anomaly – ดูแลก่อนส่งต่อ (initial management) – ผ่าเมื่อไร</b> {{R:1}}</div><div class=\"box\"><h3>Gastroschisis กับ omphalocele <span class=\"ref\">p40–41</span></h3><div class=\"fig\">{{IMG:r04_qgastros}}</div><div class=\"fig\">{{IMG:r04_qomphalo}}</div><table class=\"fx\"><tr><th></th><th>Gastroschisis</th><th>Omphalocele</th></tr><tr><td>ตำแหน่ง</td><td><b>ขวาต่อสะดือ</b></td><td><b>ที่สะดือ</b> สายสะดืออยู่บนถุง</td></tr><tr><td>ถุงหุ้ม</td><td><b>ไม่มี</b> ลำไส้โผล่ บวม</td><td><b>มี</b></td></tr><tr><td>ร่วมกับ (ไฟล์)</td><td>duodenal atresia · undescended testis · <b>SGA</b></td><td><b>Beckwith–Wiedemann</b> · trisomy · neural tube · malrotation</td></tr><tr><td>ความเสี่ยงหลัก</td><td>เสียน้ำ เสียความร้อน ลำไส้ขาดเลือด</td><td>anomaly อื่นโดยเฉพาะ<b>หัวใจ</b></td></tr></table><p><b>Gastroschisis initial</b>: ทางเดินหายใจ · <b>peripheral IV</b> + น้ำ · <b>ใส่ครึ่งล่างของตัวเด็กใน bowel bag</b> · <b>OG decompression</b> → refer</p><p><b>Omphalocele initial</b>: กันเสียความร้อน ปิด <b>vaseline gauze</b> แล้วคลุมถุงพลาสติก sterile · IV fluid · <b>gentamicin + ampicillin</b></p><p><b>Definitive</b>: abdominal wall closure · ก้อนใหญ่ผ่าไม่ได้ → <b>paint and wait</b> ทา silver sulfadiazine ให้เกิด epithelialization (cicatrization)</p><p><span class=\"warn\">! ต่าง</span> anomaly ที่พบคู่ gastroschisis มากที่สุดคือ <b>intestinal atresia (jejunoileal)</b> {{R:2}} ไฟล์เขียน duodenal atresia · จัดนอน<b>ตะแคงขวา</b>กันขั้วลำไส้หัก · ใช้ silo ถ้าใส่กลับครั้งเดียวไม่ได้ · omphalocele ต้องทำ <b>echo + ตรวจน้ำตาล</b> (Beckwith–Wiedemann ทำให้ hypoglycemia)</p></div><div class=\"box\"><h3>Cleft lip / cleft palate <span class=\"ref\">p42–43</span></h3><div class=\"fig\">{{IMG:r04_qpalate}}<div class=\"cap\">incomplete cleft palate = uvula + soft palate เท่านั้น · complete = ถึง hard palate</div></div><table class=\"fx\"><tr><th></th><th>Cheiloplasty (ปาก)</th><th>Palatoplasty (เพดาน)</th></tr><tr><td>เวลา</td><td><b>Rule of 10</b>: &gt; 10 สัปดาห์ · &gt; 10 ปอนด์ · Hb &gt; 10 · WBC &lt; 10,000</td><td><b>9–12 เดือน</b></td></tr><tr><td>เหตุผล</td><td>ดมยาปลอดภัย · ดูดนมดีขึ้น · ลดความกังวลพ่อแม่</td><td><b>ช้าไป → พูดไม่ชัด</b> · <b>เร็วไป → เสียเลือดมาก maxillary hypoplasia</b></td></tr></table><p><b>คำแนะนำ</b>: ตรวจ<b>การได้ยิน</b> การเจริญเติบโต ความผิดปกติร่วม · genetic counseling · กินได้แต่<b>ระวังสำลัก</b> (จุกนมพิเศษ อุ้มตั้ง เรอบ่อย) · ดูแลช่องปาก · นัดต่อเนื่อง · ให้ความรักเหมือนเด็กทั่วไป</p><p><span class=\"chip g\">📖 อธิบาย</span> ดูว่าได้นมพอไหมจากน้ำหนักที่ขึ้น · otitis media with effusion บ่อยเพราะ tensor veli palatini ทำงานไม่ดี → มักใส่ท่อที่แก้วหู</p><div class=\"glsec\"><div class=\"glh\">📘 Guideline <span class=\"glsrc\">ACPA</span></div><ul><li><span class=\"chip gl\">📘 Guideline</span> ดูแลเป็น<b>ทีมสหสาขา</b> (ศัลย์ตกแต่ง ทันตกรรม ENT speech พันธุกรรม) · ปากภายใน 12 เดือนแรก เพดานภายใน <b>18 เดือน</b> หรือเร็วกว่าถ้าพร้อม · ฟันกราม/alveolar bone graft ช่วงฟันผสม {{R:3}}</li></ul></div></div><div class=\"box\"><h3>Anorectal malformation + VACTERL <span class=\"ref\">p53–54</span></h3><div class=\"fig\">{{IMG:r04_qarmxr}}<div class=\"cap\">Cross-table lateral film: วัดระยะ distal rectal pouch ถึงผิวหนังที่ติด marker</div></div><p><b>VACTERL</b>: Vertebral · Anal · Cardiac · Tracheo-Esophageal fistula · Renal · Limb → ตรวจ <b>echo · US ไต · X-ray กระดูกสันหลัง · ใส่ NG</b></p><p><b>Rectourethral fistula</b>: ไม่มีรูทวาร มี <b>meconium ปนในปัสสาวะ/ออกทางปลาย penis</b></p><table class=\"fx\"><tr><th>Pouch–skin</th><th>ทำอะไร</th></tr><tr><td><b>&lt; 1 cm</b></td><td><b>PSARP</b> ครั้งเดียวได้ (หรือ anoplasty)</td></tr><tr><td><b>&gt; 1 cm</b> หรือ<b>มี rectourethral fistula</b></td><td><b>3 ขั้น</b>: colostomy หลังเกิด → PSARP 3–4 สัปดาห์ → dilatation แล้วปิด colostomy</td></tr></table><p><span class=\"chip g\">📖 อธิบาย</span> ถ่ายฟิล์มหลังเกิด <b>≥ 16–24 ชม.</b> ให้ลมลงถึง pouch · เห็น <b>perineal fistula</b> = low ทำ anoplasty ได้เลย · หลายศูนย์ทำ PSARP ที่ <b>1–3 เดือน</b> หลัง distal colostogram {{R:2}} · ก่อนผ่าตัด: NPO, NG, IV, ATB</p></div><div class=\"box\"><h3>Pale stool ในทารก <span class=\"ref\">p62</span></h3><div class=\"fig\">{{IMG:r04_qstool}}</div><p><b>DDx</b>: <b>biliary atresia</b> · Alagille · choledochal cyst · (ไฟล์ใส่ trisomy 21)</p><p><b>ที่ รพช.</b>: ultrasound แล้ว<b>refer</b> ทำ <b>intraoperative cholangiography / DISIDA scan / ผ่าตัด</b></p><p><span class=\"chip g\">📖 อธิบาย</span> แยก direct bilirubin ก่อนเสมอ · US หา <b>triangular cord sign ถุงน้ำดีเล็ก/ไม่มี</b> · ให้ vitamin K · รักษา <b>Kasai portoenterostomy</b> ผลดีสุดเมื่ออายุ <b>&lt; 60 วัน</b></p><div class=\"glsec\"><div class=\"glh\">📘 Guideline <span class=\"glsrc\">NASPGHAN/ESPGHAN 2017</span></div><ul><li><span class=\"chip gl\">📘 Guideline</span> ทารกเหลืองเกิน <b>2 สัปดาห์</b>ต้องตรวจ direct bilirubin · &gt; 1 mg/dL ผิดปกติ ส่งต่อเร็ว · <b>IOC เป็น gold standard</b> {{R:4}}</li></ul></div></div><div class=\"box\"><h3>🎯 ตอบสอบ</h3><ul><li>ไม่มีถุง ขวาสะดือ = <b>gastroschisis</b> → bowel bag + OG + IV</li><li>มีถุง = <b>omphalocele</b> → echo + น้ำตาล</li><li>Rule of 10 = ปาก · 9–12 เดือน = เพดาน</li><li>เพดานช้า → speech · เร็ว → เลือดออก + maxilla เล็ก</li><li>ARM + ฉี่มี meconium → <b>colostomy ก่อน</b></li><li>อุจจาระซีด → US → refer <b>IOC</b> ก่อน 60 วัน</li></ul><div class=\"mn\">\"<b>O</b>mphalocele มีถุง<b>โอบ</b> · Gastro<b>schisis</b> แยก (schisis) ไม่มีถุง\"</div></div>",
+"refs": [
+{
+"t": "R04 — OSCE + MEQ (2): ไฟล์สรุป 79 หน้า (ตัวพิมพ์ + ภาพ + ลายมือ) — p5–30 หัตถการ ไหม เครื่องมือ ตรวจร่างกาย ซักประวัติ · p31–62 spot diagnosis · p61–62 ใบสั่งแพทย์ · p63–79 film"
+},
+{
+"t": "Holcomb and Ashcraft's Pediatric Surgery, 7th ed. (2020)"
+},
+{
+"t": "American Cleft Palate-Craniofacial Association. Parameters for Evaluation and Treatment of Patients with Cleft Lip/Palate or Other Craniofacial Differences (2018)"
+},
+{
+"t": "Fawaz R, et al. Guideline for the Evaluation of Cholestatic Jaundice in Infants: NASPGHAN/ESPGHAN. J Pediatr Gastroenterol Nutr 2017;64:154–168",
+"u": "https://doi.org/10.1097/MPG.0000000000001334"
+}
+]
+},
+{
+"id": "R04-S5",
+"title": "Spot Dx Plastic: BCC · SCC · melanoma · bedsore · facial nerve & Stensen duct · reconstructive ladder · burn (p43–47, 49, 51, 59–61)",
+"topics": [
+"Spot Diagnosis",
+"Pathology & staging"
+],
+"rev": 1,
+"upd": "2026-12-27",
+"html": "<div class=\"iointro\">มะเร็งผิวหนัง 3 ชนิดถามซ้ำที่สุด: <b>ตำแหน่ง – ลักษณะขอบ – margin – ต้องยุ่งกับ LN ไหม</b> ส่วน burn ถาม<b>ความลึก + การรักษา</b> {{R:1}}</div><div class=\"box\"><h3>BCC · SCC · melanoma <span class=\"ref\">p44–46</span></h3><div class=\"fig\">{{IMG:r04_qbcc}}<div class=\"cap\">BCC: ลูกศรแดง = telangiectasia · น้ำเงิน = pearly rolled edge</div></div><div class=\"fig\">{{IMG:r04_qscc}}<div class=\"cap\">SCC</div></div><table class=\"fx\"><tr><th></th><th>BCC</th><th>SCC</th><th>Melanoma</th></tr><tr><td>พบ</td><td>บ่อยที่สุด โดนแดด <b>upper lip ขึ้นไป</b></td><td>อันดับ 2 <b>lower lip</b> หู มือ (แดด บุหรี่ หมาก แผลเรื้อรัง)</td><td>มี congenital nevus นำได้</td></tr><tr><td>ลักษณะ</td><td><b>ขอบมุกม้วน (pearly rolled)</b> telangiectasia ตรงกลางบุ๋ม = rodent ulcer</td><td>แผลแดงมีสะเก็ด hyperkeratotic</td><td><b>ABCDE</b>: Asymmetry Border Color Diameter &gt; 6 mm Evolution</td></tr><tr><td>Patho</td><td><b>palisading nuclei</b></td><td><b>keratin pearl</b></td><td>S-100 · BRAF V600E</td></tr><tr><td>แพร่</td><td>แทบไม่ไป</td><td>ไป LN ได้ → <b>คลำ LN</b></td><td><b>เสี่ยงสูง ขึ้นกับความลึก</b></td></tr><tr><td>ตัด (ไฟล์)</td><td><b>margin 0.5 cm</b> ไม่เลาะ LN · ใกล้ตา → <b>Mohs</b></td><td><b>margin 1 cm</b> + ดู LN</td><td>ลำตัว/แขนขา wide excision ตามความลึก + <b>SLNB</b> · หน้า → Mohs</td></tr></table><p><b>Precursor</b> ของ SCC: actinic keratosis · keratoacanthoma โตเร็ว 4–6 สัปดาห์ อาจหายเอง · แผลเป็นไฟไหม้กลายเป็น SCC = <b>Marjolin ulcer</b></p><p><b>Mohs</b>: ตัดทีละชั้นบางแล้วส่องทันทีจนขอบสะอาด · ข้อดี cure สูง เสียเนื้อน้อย · ข้อเสีย นาน ต้องมีผู้เชี่ยวชาญ</p><p class=\"hw\">basal cell เจอ upper · squamous cell เจอ lower lip เพราะ irritation เช่น บุหรี่ หมาก</p><div class=\"glsec\"><div class=\"glh\">📘 Guideline <span class=\"glsrc\">NCCN Skin 2026</span></div><ul><li><span class=\"chip gl\">📘 Guideline</span> BCC low-risk margin <b>4 mm</b> · SCC low-risk <b>4–6 mm</b> · high-risk ทั้งคู่ → Mohs/PDEMA {{R:2}}</li><li><span class=\"chip gl\">📘 Guideline</span> Melanoma ตาม Breslow: in situ 0.5–1 cm · <b>≤ 1 mm → 1 cm</b> · &gt; 1–2 mm → 1–2 cm · <b>&gt; 2 mm → 2 cm</b> · <b>SLNB</b> เมื่อ &gt; 0.8 mm หรือมี ulceration · <b>biopsy แบบ excisional ขอบแคบ 1–3 mm</b> ห้าม shave ตื้น {{R:3}}</li><li><span class=\"chip gl\">📘 Guideline</span> <span class=\"warn\">! ต่าง</span> invasive melanoma ที่หน้า มาตรฐานยังเป็น wide excision · Mohs ใช้ในบางราย (lentigo maligna/ตำแหน่งจำกัด) {{R:3}}</li></ul></div></div><div class=\"box\"><h3>Bedsore (pressure injury) <span class=\"ref\">p43, p51</span></h3><div class=\"fig\">{{IMG:r04_qsacral}}</div><table class=\"fx\"><tr><th>ท่า</th><th>กระดูกที่กดทับ</th></tr><tr><td><b>Supine</b></td><td><b>sacrum</b> (และส้นเท้า ท้ายทอย)</td></tr><tr><td><b>นั่ง</b></td><td><b>ischial tuberosity</b></td></tr><tr><td>ตะแคง</td><td>greater trochanter</td></tr></table><p><b>ป้องกัน/รักษา</b>: <b>พลิกตัวทุก 2 ชม.</b> · ที่นอนลดแรงกด · โภชนาการ โปรตีน · debridement · flap เมื่อแผลสะอาด — <b>ห้ามวาง flap บนแผลติดเชื้อ</b></p><p><span class=\"chip g\">📖 อธิบาย</span> Stage: 1 แดงกดไม่จาง · 2 เสีย dermis บางส่วน · 3 เห็นไขมัน · 4 เห็นกล้ามเนื้อ/กระดูก · <b>unstageable</b> มี slough/eschar บัง</p><div class=\"glsec\"><div class=\"glh\">📘 Guideline <span class=\"glsrc\">EPUAP/NPIAP</span></div><ul><li><span class=\"chip gl\">📘 Guideline</span> ความถี่การพลิก<b>ปรับตามแต่ละคน</b>และชนิดที่นอน (ใช้ high-specification foam) ไม่ตายตัวที่ 2 ชม. · นอนตะแคง 30° · ยกส้นลอย {{R:4}}</li></ul></div></div><div class=\"box\"><h3>Facial nerve + Stensen duct (แผลฟันที่แก้ม) <span class=\"ref\">p46–47</span></h3><div class=\"fig\">{{IMG:r04_qcheek}}</div><table class=\"fx\"><tr><th>แขนง</th><th>ให้คนไข้ทำ</th></tr><tr><td>Temporal</td><td><b>ยักคิ้ว</b> ย่นหน้าผาก</td></tr><tr><td>Zygomatic</td><td><b>หลับตาปี๋</b></td></tr><tr><td><b>Buccal</b></td><td><b>ยิ้ม ทำปากจู๋ พองแก้ม</b> · ใกล้ <b>Stensen duct</b></td></tr><tr><td>Marginal mandibular</td><td><b>ดึงมุมปากลง</b></td></tr><tr><td>Cervical</td><td>เกร็ง platysma</td></tr></table><p><b>แนวท่อ parotid</b>: เส้นจาก <b>tragus → กึ่งกลางริมฝีปากบน</b></p><p><span class=\"chip o\">📝 recall</span> ถูกมีดฟันแก้ม → เสี่ยง <b>buccal branch + Stensen duct</b> · ตรวจโดยให้ยิ้ม/ทำปากจู๋ และดูน้ำลายไหลจากแผล</p><p><span class=\"chip g\">📖 อธิบาย</span> ท่อเปิดตรง<b>ฟันกรามบนซี่ที่ 2</b> → ใส่ probe/ฉีดสีเข้าท่อดูว่ารั่วในแผล · ขาด → ซ่อมบน stent ในไม่กี่วัน · เส้นประสาทที่ขาด<b>ด้านในต่อ lateral canthus</b> ไม่ต้องหาซ่อม เพราะแขนงประสานกัน</p></div><div class=\"box\"><h3>Reconstructive ladder <span class=\"ref\">p49</span></h3><ol><li>Secondary intention</li><li><b>Primary closure</b> (ไม่ดึงรั้งจนเสียหน้าที่/รูปทรง)</li><li><b>Skin graft</b> — ต้องมีเนื้อที่มีเลือดเลี้ยง ใช้บน <b>bare bone / bare tendon ไม่ได้</b></li><li><b>Local flap</b> → regional flap</li><li>Distant flap</li><li><b>Free tissue transfer</b></li></ol><p><span class=\"chip g\">📖 อธิบาย</span> <b>Graft ไม่มีเส้นเลือดมาเอง</b> อยู่ได้ด้วย imbibition 24–48 ชม. → inosculation → revascularization (วันที่ 4–7) · graft หลุดเพราะ<b>hematoma/seroma, ขยับ, ติดเชื้อ</b> · <b>Flap มีเส้นเลือดของตัวเอง</b></p></div><div class=\"box\"><h3>Burn: ความลึก + การรักษา <span class=\"ref\">p59–61</span></h3><div class=\"fig\">{{IMG:r04_qburn2}}</div><div class=\"fig\">{{IMG:r04_qburn3}}</div><table class=\"fx\"><tr><th>ระดับ</th><th>ลักษณะ</th><th>หาย</th><th>Tx (ในไฟล์)</th></tr><tr><td><b>1°</b></td><td>แดงเหมือนแดดเผา เฉพาะ epidermis</td><td>ไม่กี่วัน</td><td><b>ไม่นับ %TBSA</b></td></tr><tr><td><b>Superficial 2°</b></td><td><b>ตุ่มน้ำใส ชมพูชื้น เจ็บมาก</b></td><td>≤ 2–3 สัปดาห์ ไม่เป็นแผลเป็น</td><td><b>1% SSD</b> กันติดเชื้อ · exposure หรือ moist dressing · เจาะ bleb <b>ยกเว้นที่ penis</b></td></tr><tr><td><b>Deep 2°</b></td><td><b>ขาวซีดแต่ยังนิ่ม</b> เจ็บน้อย</td><td>3–4 สัปดาห์ เป็นแผลเป็น</td><td>เหมือนกัน + <b>pressure garment</b> กัน contracture</td></tr><tr><td><b>3°</b></td><td>ขาว/น้ำตาล แห้งแข็ง <b>เห็น thrombosed vein ใต้ผิว</b> ไม่เจ็บ</td><td>ไม่หายเอง (หดรั้ง)</td><td><b>early debridement + skin graft</b></td></tr><tr><td><b>4°</b></td><td>ถึงกล้ามเนื้อ/กระดูก</td><td>—</td><td>debridement · flap/amputation</td></tr></table><p><b>Exposure treatment</b>: ให้แห้ง เย็น โดนแสง เกิด eschar เป็นผ้าปิดธรรมชาติใน <b>18–36 ชม.</b> ต้องอยู่นิ่งไม่ให้แตก</p><p><b>Moist dressing</b>: ผ้า sterile ชุบน้ำ/NSS · เป็นกำแพงกันเชื้อ ดูดซับ exudate และพายา</p><p><span class=\"chip g\">📖 อธิบาย</span> ก่อนเรื่องแผลให้ทำ <b>ABC + ล้างด้วยน้ำไหล 20 นาที</b> · <b>Parkland 4 mL × kg × %TBSA</b> (ครึ่งแรกใน 8 ชม. นับจากเวลาไหม้) · eschar รอบแขนขา/อก → <b>escharotomy</b></p><div class=\"glsec\"><div class=\"glh\">📘 Guideline <span class=\"glsrc\">ISBI · Cochrane</span></div><ul><li><span class=\"chip gl\">📘 Guideline</span> <span class=\"warn\">! ต่าง</span> SSD <b>ทำให้แผล superficial หายช้ากว่า</b> dressing สมัยใหม่ (silicone, hydrocolloid, silver foam) → ใช้ dressing แทนถ้ามี {{R:5}}</li><li><span class=\"chip gl\">📘 Guideline</span> เริ่ม fluid 2–4 mL/kg/%TBSA แล้วปรับตาม <b>urine output 0.5 mL/kg/h</b> · ไม่ให้ prophylactic systemic ATB {{R:6}}</li></ul></div></div><div class=\"box\"><h3>🎯 ตอบสอบ</h3><ul><li>ขอบมุก + เส้นเลือดฝอย = <b>BCC</b> margin 0.5 cm</li><li>ริมฝีปากล่าง + สะเก็ด = <b>SCC</b> 1 cm + คลำ LN</li><li>Melanoma: ความลึก (<b>Breslow</b>) กำหนด margin และ SLNB</li><li>Sacrum = นอนหงาย · ischium = นั่ง</li><li>แผลแก้มแนว tragus–upper lip → <b>buccal n. + Stensen duct</b></li><li>Bare bone/tendon → <b>flap</b> ไม่ใช่ graft</li><li>ขาวซีดนิ่ม = deep 2° · เห็น vein อุดตัน = 3° → graft</li></ul><div class=\"mn\">\"<b>B</b>CC = <b>B</b>on (ปากบน) · <b>S</b>CC = <b>S</b>outh (ปากล่าง)\"</div></div>",
+"refs": [
+{
+"t": "R04 — OSCE + MEQ (2): ไฟล์สรุป 79 หน้า (ตัวพิมพ์ + ภาพ + ลายมือ) — p5–30 หัตถการ ไหม เครื่องมือ ตรวจร่างกาย ซักประวัติ · p31–62 spot diagnosis · p61–62 ใบสั่งแพทย์ · p63–79 film"
+},
+{
+"t": "NCCN Clinical Practice Guidelines in Oncology: Basal Cell / Squamous Cell Skin Cancer (2026)"
+},
+{
+"t": "NCCN Clinical Practice Guidelines in Oncology: Melanoma, Cutaneous (2026)"
+},
+{
+"t": "EPUAP/NPIAP/PPPIA. Prevention and Treatment of Pressure Ulcers/Injuries: Clinical Practice Guideline (2019; ฉบับปรับปรุง 2025)",
+"u": "https://internationalguideline.com/"
+},
+{
+"t": "Wasiak J, et al. Dressings for superficial and partial thickness burns. Cochrane Database Syst Rev 2013;(3):CD002106",
+"u": "https://doi.org/10.1002/14651858.CD002106.pub4"
+},
+{
+"t": "ISBI Practice Guidelines for Burn Care, Part 1–2. Burns 2016;42:953–1021 และ 2018;44:1617–1706"
+}
+]
+},
+{
+"id": "R04-S6",
+"title": "Head-neck · ต่อมไทรอยด์ · H. pylori · GCS/ICP/Parinaud · EGD & colonoscopy · corrosive (p30, 47–48, 50–53)",
+"topics": [
+"Spot Diagnosis",
+"Physical examination",
+"Procedure"
+],
+"rev": 1,
+"upd": "2026-12-27",
+"html": "<div class=\"iointro\">รวมหัวข้อสั้นที่ออกเป็นข้อย่อย ตอบเป็นรายการได้เลย {{R:1}}</div><div class=\"box\"><h3>Infected preauricular sinus <span class=\"ref\">p47</span></h3><div class=\"fig\">{{IMG:r04_qpreaur}}</div><p>รูเปิด<b>หน้าหู</b> บวมแดงมีหนอง → <b>I&amp;D + ATB (cephalexin)</b> → หายอักเสบแล้วนัด <b>ตัด tract ทั้งเส้น</b></p><p><span class=\"chip g\">📖 อธิบาย</span> เกิดจาก auricular hillock เชื่อมไม่สมบูรณ์ · ไม่มีอาการ<b>ไม่ต้องผ่า</b> · ถ้ามีหูผิดรูปหรือครอบครัวหูตึง/ไตผิดปกติ (branchio-oto-renal) → ตรวจการได้ยิน + US ไต</p></div><div class=\"box\"><h3>Thyroglossal duct cyst <span class=\"ref\">p47–48</span></h3><div class=\"fig\">{{IMG:r04_qtgdc}}</div><p>ก้อน<b>กลางคอ</b> <b>ขยับขึ้นเมื่อแลบลิ้น/กลืน</b> · Ix: <b>US</b> · thyroid scan · TFT (ต้องรู้ว่ามี thyroid ปกติอยู่จริง ก่อนตัด)</p><p><span class=\"chip g\">📖 อธิบาย</span> Tx <b>Sistrunk operation</b>: ตัด cyst + <b>กลาง hyoid bone</b> + tract ถึง foramen cecum · ติดเชื้ออยู่ให้ ATB ก่อน เลี่ยง I&amp;D · ก้อน<b>ด้านข้าง</b>คอหน้า SCM = branchial cleft cyst</p></div><div class=\"box\"><h3>Indication for thyroidectomy <span class=\"ref\">p48</span></h3><ul><li><b>Compressive symptom</b>: stridor, dysphagia</li><li><b>มะเร็ง</b>ไทรอยด์ หรือสงสัย</li><li><b>Graves</b> ที่มี <b>ophthalmopathy</b> หรือดื้อต่อยา</li><li><b>คนท้อง</b> (2nd trimester – ต้น 3rd) ที่ใช้ PTU ไม่ได้ผล/แพ้</li><li>อายุ &lt; 20 ปี · ไม่ตอบสนองต่อ radioiodine · แพ้ยา</li></ul><div class=\"glsec\"><div class=\"glh\">📘 Guideline <span class=\"glsrc\">ATA 2016</span></div><ul><li><span class=\"chip gl\">📘 Guideline</span> ก่อนผ่าตัด Graves ให้ <b>euthyroid ด้วย methimazole</b> + β-blocker + <b>KI 7–10 วัน</b> · ผ่าในคนท้องดีสุดคือ <b>2nd trimester</b> {{R:2}}</li><li><span class=\"chip gl\">📘 Guideline</span> active moderate–severe orbitopathy: <b>เลี่ยง RAI</b> เลือกยาหรือผ่าตัด · PTU ใช้ใน<b>1st trimester</b> {{R:2}}</li></ul></div></div><div class=\"box\"><h3>Urease test + H. pylori <span class=\"ref\">p48</span></h3><p><b>เหลือง = negative · ม่วงแดง/ชมพู = positive</b> (urease สร้าง ammonia ทำให้ด่าง)</p><p><b>Triple therapy (ไฟล์)</b>: omeprazole + clarithromycin + amoxicillin (หรือ metronidazole)</p><p><span class=\"chip g\">📖 อธิบาย</span> ผลลบลวง: กิน PPI ใน 2 สัปดาห์, ATB/bismuth ใน 4 สัปดาห์, เลือดออก · ยืนยันหายด้วย <b>UBT หรือ stool antigen ≥ 4 สัปดาห์</b>หลังจบยา</p><div class=\"glsec\"><div class=\"glh\">📘 Guideline <span class=\"glsrc\">ACG 2024</span></div><ul><li><span class=\"chip gl\">📘 Guideline</span> <span class=\"warn\">! ต่าง</span> แนะนำ <b>optimized bismuth quadruple 14 วัน</b> (PPI + bismuth + tetracycline + metronidazole) เป็นอันดับแรก · clarithromycin triple ใช้เมื่อพิสูจน์ว่าไม่ดื้อเท่านั้น {{R:3}}</li></ul></div></div><div class=\"box\"><h3>GCS · ICP สูง · herniation · Parinaud <span class=\"ref\">p50–52</span></h3><table class=\"fx\"><tr><th></th><th>Eye (4)</th><th>Verbal (5)</th><th>Motor (6)</th></tr><tr><td>6</td><td></td><td></td><td>ทำตามสั่ง</td></tr><tr><td>5</td><td></td><td>พูดรู้เรื่อง (person, place, time)</td><td><b>localize</b> pain</td></tr><tr><td>4</td><td>ลืมเอง</td><td>สับสน</td><td>withdraw</td></tr><tr><td>3</td><td>เรียก</td><td><b>เป็นคำ ๆ</b></td><td><b>decorticate</b> (งอ)</td></tr><tr><td>2</td><td>เจ็บ</td><td>ส่งเสียง</td><td><b>decerebrate</b> (เหยียด)</td></tr><tr><td>1</td><td>ไม่ลืม</td><td>ไม่มี</td><td>ไม่ขยับ</td></tr></table><p><b>CPP = MAP − ICP</b> ต้องรักษาให้พอ</p><p><b>ICP สูง</b>: <b>Cushing reflex</b> (SBP สูง pulse pressure กว้าง <b>HR ช้า</b> หายใจผิดจังหวะ) · papilledema · <b>CN VI palsy</b> = false localizing sign</p><p><b>Uncal herniation</b>: <b>pupil ขยายข้างเดียวกัน + อ่อนแรงซีกตรงข้าม</b></p><p><b>Parinaud (dorsal midbrain)</b>: <b>มองขึ้นไม่ได้ · light–near dissociation · lid retraction (Collier)</b> จาก pineal tumor กด tectum/aqueduct → hydrocephalus</p><p><span class=\"chip g\">📖 อธิบาย</span> GCS ≤ 8 = <b>ใส่ท่อช่วยหายใจ</b> · รายงานแยก E V M เสมอ (ใส่ท่อเขียน V1T) · Kernohan notch ทำให้อ่อนแรง<b>ข้างเดียวกัน</b>ได้</p><div class=\"glsec\"><div class=\"glh\">📘 Guideline <span class=\"glsrc\">BTF 4th ed.</span></div><ul><li><span class=\"chip gl\">📘 Guideline</span> ICP รักษาเมื่อ <b>&gt; 22 mmHg</b> · เป้า CPP <b>60–70 mmHg</b> · ห้ามใช้ high-dose steroid ใน TBI {{R:4}}</li></ul></div></div><div class=\"box\"><h3>EGD · colonoscopy <span class=\"ref\">p52–53</span></h3><table class=\"fx\"><tr><th>EGD</th><th>Colonoscopy</th></tr><tr><td>วินิจฉัย esophageal cancer · surveillance กลุ่มเสี่ยง (<b>Barrett</b>) · หาสาเหตุ UGIB</td><td><b>คัดกรอง CRC</b> · ติดตาม CA colon · biopsy/ตัด polyp · หาสาเหตุและห้ามเลือด LGIB</td></tr></table><div class=\"glsec\"><div class=\"glh\">📘 Guideline <span class=\"glsrc\">USPSTF 2021</span></div><ul><li><span class=\"chip gl\">📘 Guideline</span> คัดกรอง CRC <b>45–75 ปี</b> · colonoscopy ทุก 10 ปี หรือ FIT ทุกปี {{R:5}} · ไทยใช้ FIT 50–70 ปีทุก 2 ปีตามสิทธิ</li></ul></div></div><div class=\"box\"><h3>กลืนน้ำยาล้างห้องน้ำ (corrosive) <span class=\"ref\">p30</span></h3><ol><li><b>Resuscitation</b> (airway ก่อน: เสียงแหบ stridor → ท่อ) + หาว่ากลืนอะไร</li><li><b>Acute abdomen series</b> หา free air</li><li>มาใน <b>12–24 ชม.</b> → <b>esophagoscopy</b> ดูระดับแผล</li><li><b>ไม่ทะลุ (level 1–2)</b>: admit · NPO · IV fluid · ATB</li><li><b>ทะลุ/level 3</b> (necrosis, eschar): NPO IV ATB → <b>emergency esophagogastrectomy + delayed reconstruction</b></li></ol><p><b>ห้าม</b>: ทำให้อาเจียน · ล้างท้อง · ใส่ NG แบบมองไม่เห็น · ให้กรดด่างแก้กัน</p><p><span class=\"chip g\">📖 อธิบาย</span> กรด (น้ำยาล้างห้องน้ำ HCl) → <b>coagulation necrosis</b> มักหนักที่กระเพาะ · ด่าง → <b>liquefactive</b> ลึก หนักที่หลอดอาหาร · ระยะยาว: stricture (3–8 สัปดาห์) และเสี่ยง SCC</p><div class=\"glsec\"><div class=\"glh\">📘 Guideline <span class=\"glsrc\">WSES 2019</span></div><ul><li><span class=\"chip gl\">📘 Guideline</span> <span class=\"warn\">! ต่าง</span> <b>CT with contrast 3–6 ชม.</b> เป็นตัวหลักเลือกคนไปผ่าตัด (transmural necrosis = ผนังไม่ enhance) · endoscopy ใช้เมื่อ CT ทำไม่ได้/ไม่ชัด หรือใน pediatric · ไม่แนะนำ prophylactic ATB {{R:6}}</li></ul></div></div><div class=\"box\"><h3>🎯 ตอบสอบ</h3><ul><li>หน้าหูมีรูหนอง → I&amp;D + ATB → ตัด tract ทีหลัง</li><li>กลางคอขยับตามลิ้น → US → <b>Sistrunk</b></li><li>Urease ม่วง/ชมพู = บวก</li><li>Decorticate 3 งอ · decerebrate 2 เหยียด</li><li>Uncal: ม่านตาข้างเดียวกัน อ่อนแรงข้างตรงข้าม</li><li>CN VI = false localizing · Parinaud = pineal</li><li>Corrosive: ห้ามล้างท้อง ห้ามอาเจียน</li></ul><div class=\"mn\">\"de<b>cor</b>ticate งอเข้าหา <b>core</b>\" · Cushing = \"ดันขึ้น หัวใจช้า หายใจเพี้ยน\"</div></div>",
+"refs": [
+{
+"t": "R04 — OSCE + MEQ (2): ไฟล์สรุป 79 หน้า (ตัวพิมพ์ + ภาพ + ลายมือ) — p5–30 หัตถการ ไหม เครื่องมือ ตรวจร่างกาย ซักประวัติ · p31–62 spot diagnosis · p61–62 ใบสั่งแพทย์ · p63–79 film"
+},
+{
+"t": "Ross DS, et al. 2016 American Thyroid Association Guidelines for Hyperthyroidism and Other Causes of Thyrotoxicosis. Thyroid 2016;26:1343–1421",
+"u": "https://doi.org/10.1089/thy.2016.0229"
+},
+{
+"t": "Chey WD, et al. ACG Clinical Guideline: Treatment of Helicobacter pylori Infection. Am J Gastroenterol 2024;119:1730–1753",
+"u": "https://doi.org/10.14309/ajg.0000000000002968"
+},
+{
+"t": "Brain Trauma Foundation. Guidelines for the Management of Severe Traumatic Brain Injury, 4th ed. (2016)",
+"u": "https://braintrauma.org/coma/guidelines"
+},
+{
+"t": "US Preventive Services Task Force. Screening for Colorectal Cancer. JAMA 2021;325:1965–1977",
+"u": "https://doi.org/10.1001/jama.2021.6238"
+},
+{
+"t": "Chirica M, et al. Esophageal emergencies: WSES guidelines. World J Emerg Surg 2019;14:26",
+"u": "https://doi.org/10.1186/s13017-019-0245-2"
+}
+]
+},
+{
+"id": "R04-O1",
+"title": "เขียน order: pre-op appendicitis · post-op appendectomy (dirty) · post-op hernia (clean) (p61–62)",
+"topics": [
+"Procedure"
+],
+"rev": 1,
+"upd": "2026-12-27",
+"html": "<div class=\"iointro\">โจทย์ \"จงเขียน postoperative order\" ให้คะแนนเป็นรายการ เขียน 2 คอลัมน์เสมอ: <b>One day</b> กับ <b>Continue + Medication</b> และแยกให้ได้ว่าแผล <b>clean</b> หรือ <b>contaminated/dirty</b> เพราะต่างกันที่<b>อาหารกับยาปฏิชีวนะ</b> {{R:1}}</div><div class=\"box\"><h3>Post-op appendectomy (dirty: gangrenous / perforated) <span class=\"ref\">p61</span></h3><table class=\"fx\"><tr><th>One day</th><th>Continue</th></tr><tr><td><ul><li>Routine post-op care</li><li>V/S <b>q 15 min × 4 → q 30 min × 2 → q 1 hr until stable</b></li><li><b>Morphine 3 mg IV prn</b> pain q 4 hr</li><li><b>Metoclopramide (Plasil) 10 mg IV prn</b> N/V q 6 hr</li><li><b>5% D/N/2 1,000 mL IV 80 mL/hr</b></li><li><b>Observe void</b> ถ้าไม่ปัสสาวะใน 6 ชม. ให้แจ้ง</li><li>Observe wound, bleeding</li></ul></td><td><ul><li><b>NPO</b> แล้ว step diet</li><li>Record V/S, I/O · keep urine ≥ <b>0.5–1 mL/kg/hr</b></li><li>Retain Foley (ถ้าใส่) · early ambulation · wound dressing</li><li><b>Ceftriaxone 2 g IV OD</b> (gram negative)</li><li><b>Metronidazole 500 mg IV q 8 hr</b> (anaerobe)</li><li>Omeprazole 40 mg IV OD</li><li>หลังเริ่มกิน: <b>paracetamol 500 mg 2 tab prn</b> q 4–6 hr</li></ul></td></tr></table><div class=\"fig\">{{IMG:r04_p61}}<div class=\"cap\">ใบ order ลายมือในไฟล์</div></div><div class=\"glsec\"><div class=\"glh\">📘 Guideline <span class=\"glsrc\">WSES 2020</span></div><ul><li><span class=\"chip gl\">📘 Guideline</span> <b>Uncomplicated</b> → ให้ prophylaxis ครั้งเดียวก่อนผ่า <b>ไม่ต้องให้ ATB ต่อ</b> · <b>complicated</b> ที่ source control ดี → <b>3–5 วัน</b>พอ {{R:2}}</li><li><span class=\"chip gl\">📘 Guideline</span> <span class=\"warn\">! ต่าง</span> 5% D/N/2 เป็น hypotonic หลังผ่าตัดมี ADH สูง เสี่ยง <b>hyponatremia</b> → แนวทางใหม่เลือก <b>isotonic/balanced crystalloid</b> {{R:3}} · ตอบสอบตามไฟล์ได้</li></ul></div></div><div class=\"box\"><h3>Post-op hernia (clean: hernia, MRM, thyroid) <span class=\"ref\">p61–62</span></h3><table class=\"fx\"><tr><th>One day</th><th>Continue</th></tr><tr><td><ul><li>Routine post-op care · V/S ชุดเดียวกัน</li><li>Morphine 3 mg IV prn q 4 hr · metoclopramide 10 mg IV prn q 6 hr</li><li>5% D/N/2 80 mL/hr</li><li><b>Observe void</b> 6 ชม.</li><li><b>Observe scrotal hematoma, wound hematoma</b></li></ul></td><td><ul><li><b>Regular diet</b></li><li>Record V/S, I/O OD</li><li><b>Paracetamol</b> 500 mg 2 tab prn q 4–6 hr</li><li><b>ไม่ต้องให้ ATB ต่อ</b> (prophylaxis = cefazolin ก่อนผ่า)</li></ul></td></tr></table></div><div class=\"box\"><h3>Pre-op appendicitis (uncomplicated) <span class=\"ref\">p61</span></h3><table class=\"fx\"><tr><th>One day</th><th>Continue</th></tr><tr><td><ul><li><b>CBC, UA, CXR</b></li><li>NSS 1,000 mL IV 80 mL/hr</li><li>Set OR for appendectomy</li><li>Skin prep หน้าท้องและ perineum</li><li>Void ก่อนไป OR</li><li>เตรียมไป OR: <b>cefazolin 1 g + metronidazole 500 mg</b> ภายใน <b>1 ชม.ก่อนลงมีด</b></li></ul></td><td><ul><li><b>NPO</b></li><li>Record V/S, I/O</li></ul></td></tr></table><p><b>ทำไมไม่ใช้ ceftriaxone</b> (ลายมือในไฟล์): prophylaxis ใช้ <b>1st gen</b> ส่วน 3rd gen เก็บไว้<b>รักษา</b></p><p><b>NPO ทำไม</b>: ยาสลบกด gag reflex และหูรูด เสี่ยงสำลัก</p><div class=\"glsec\"><div class=\"glh\">📘 Guideline <span class=\"glsrc\">ASHP 2013 · ASA</span></div><ul><li><span class=\"chip gl\">📘 Guideline</span> <span class=\"warn\">! ต่าง</span> cefazolin ผู้ใหญ่ปัจจุบัน <b>2 g</b> (≥ 120 kg 3 g) ให้จบ<b>ภายใน 60 นาทีก่อนลงมีด</b> · ซ้ำทุก 4 ชม.ถ้าผ่านาน/เสียเลือดมาก · หยุดภายใน 24 ชม. {{R:4}}</li><li><span class=\"chip gl\">📘 Guideline</span> อดอาหาร: <b>น้ำใส 2 ชม. · นมแม่ 4 · มื้อเบา/นมอื่น 6 · มื้อหนักมัน 8 ชม.</b> {{R:5}}</li></ul></div></div><div class=\"box\"><h3>🎯 ตอบสอบ</h3><ul><li>One day / Continue / Med แยกให้ชัด</li><li>V/S 15×4 – 30×2 – 1 hr</li><li>ยาครบ 3: <b>แก้ปวด · แก้อาเจียน · (ATB ถ้า dirty)</b></li><li>Hernia: regular diet + ดู <b>scrotal hematoma</b> + <b>void</b></li><li>Appendix dirty: NPO + ceftriaxone + metronidazole</li><li>Prophylaxis = cefazolin ± metronidazole ภายใน 1 ชม.</li></ul><div class=\"mn\">Order ครบ = \"V-P-N-F-U-W\": Vital, Pain, Nausea, Fluid/Food, Urine, Wound (+ATB)</div></div>",
+"refs": [
+{
+"t": "R04 — OSCE + MEQ (2): ไฟล์สรุป 79 หน้า (ตัวพิมพ์ + ภาพ + ลายมือ) — p5–30 หัตถการ ไหม เครื่องมือ ตรวจร่างกาย ซักประวัติ · p31–62 spot diagnosis · p61–62 ใบสั่งแพทย์ · p63–79 film"
+},
+{
+"t": "Di Saverio S, et al. Diagnosis and treatment of acute appendicitis: 2020 update of the WSES Jerusalem guidelines. World J Emerg Surg 2020;15:27",
+"u": "https://doi.org/10.1186/s13017-020-00306-3"
+},
+{
+"t": "NICE CG174. Intravenous fluid therapy in adults in hospital (2013, updated 2017)",
+"u": "https://www.nice.org.uk/guidance/cg174"
+},
+{
+"t": "Bratzler DW, et al. Clinical practice guidelines for antimicrobial prophylaxis in surgery. Am J Health Syst Pharm 2013;70:195–283",
+"u": "https://doi.org/10.2146/ajhp120568"
+},
+{
+"t": "American Society of Anesthesiologists. Practice Guidelines for Preoperative Fasting. Anesthesiology 2017;126:376–393 (update 2023)",
+"u": "https://doi.org/10.1097/ALN.0000000000001452"
+}
+]
+},
+{
+"id": "R04-I1",
+"title": "Film ทางเดินอาหารผู้ใหญ่: esophageal CA · achalasia · SBO · LBO/diverticula · volvulus · CA colon · free air (p63–69)",
+"topics": [
+"Imaging"
+],
+"rev": 1,
+"upd": "2026-12-27",
+"html": "<div class=\"iointro\">ตอบ film ทุกข้อด้วยโครง <b>ชื่อ film + ท่า → สิ่งที่เห็น → Dx → ตรวจ/รักษาต่อ</b> ห้ามข้ามไปตอบ Dx เลย {{R:1}}</div><div class=\"box\"><h3>Esophageal cancer <span class=\"ref\">p63–64</span></h3><div class=\"fig\">{{IMG:r04_qesoca}}</div><p><b>Describe</b>: barium swallow · proximal dilatation · <b>irregular mucosa + filling defect = apple core</b></p><p><b>ต่อ</b>: <b>EGD + biopsy</b> → CT · <b>Tx</b> esophagectomy</p><p><span class=\"chip g\">📖 อธิบาย</span> ไทยพบ <b>SCC</b> (กลาง–บน) มาก สัมพันธ์เหล้า บุหรี่ · adenocarcinoma ล่าง จาก Barrett · กลืนลำบาก<b>ของแข็งก่อน</b>แล้วลามไปน้ำ + น้ำหนักลด</p><div class=\"glsec\"><div class=\"glh\">📘 Guideline <span class=\"glsrc\">NCCN</span></div><ul><li><span class=\"chip gl\">📘 Guideline</span> Staging: CT chest/abdomen + <b>PET/CT + EUS</b> · locally advanced SCC → neoadjuvant chemoradiation แล้ว esophagectomy หรือ definitive CRT · adenocarcinoma → perioperative chemotherapy (FLOT) {{R:2}}</li></ul></div></div><div class=\"box\"><h3>Achalasia <span class=\"ref\">p64</span></h3><div class=\"fig\">{{IMG:r04_qachal}}</div><p><b>Cause</b>: เสีย ganglion cell ใน <b>myenteric plexus</b> ของ LES</p><p><b>Describe</b>: หลอดอาหารโป่ง ปลายเรียว <b>bird-beak ผิวเรียบ</b></p><p><b>EGD ทุกราย</b> เพื่อแยก <b>pseudoachalasia</b> (มะเร็งที่ cardia)</p><p><b>Tx</b>: &lt; 40 ปี → <b>Heller myotomy</b> · &gt; 40 ปี → <b>pneumatic dilatation</b></p><p><span class=\"chip g\">📖 อธิบาย</span> กลืนลำบาก<b>ทั้งของแข็งและน้ำตั้งแต่แรก</b> + อาหารย้อน</p><div class=\"glsec\"><div class=\"glh\">📘 Guideline <span class=\"glsrc\">ACG 2020</span></div><ul><li><span class=\"chip gl\">📘 Guideline</span> ยืนยันด้วย <b>high-resolution manometry</b> (IRP สูง ไม่มี peristalsis) · type I/II: <b>PD, laparoscopic Heller + partial fundoplication, POEM ได้ผลใกล้กัน</b> · type III เหมาะกับ POEM · botox เฉพาะคนที่ผ่าไม่ไหว {{R:3}}</li></ul></div></div><div class=\"box\"><h3>Small bowel obstruction <span class=\"ref\">p64–65</span></h3><div class=\"fig\">{{IMG:r04_qsbo}}</div><table class=\"fx\"><tr><th>Supine</th><th>Upright</th></tr><tr><td>small bowel โป่ง <b>&gt; 3 cm</b> มากกว่า colon · เห็น <b>valvulae conniventes</b> พาดเต็มความกว้าง · stretch sign · ไม่มีลมใน rectum</td><td><b>multiple air–fluid level ต่างระดับใน loop เดียวกัน</b> · step ladder · <b>string of beads</b> · ระดับน้ำยาว &gt; 2.5 cm</td></tr></table><p><b>Cause</b>: ไม่เคยผ่าตัด → <b>incarcerated hernia</b> · เคยผ่าตัด → <b>adhesion</b></p><p><b>Tx</b>: <b>NPO · IV fluid · NG decompression · Foley ดูปัสสาวะ · film ซ้ำ</b> (± TPN)</p><p><span class=\"chip g\">📖 อธิบาย</span> ผ่าทันทีเมื่อ: peritonitis · strangulation (ปวดตลอด ไข้ HR เร็ว lactate สูง) · closed loop · hernia ติดคา</p><div class=\"glsec\"><div class=\"glh\">📘 Guideline <span class=\"glsrc\">Bologna 2017</span></div><ul><li><span class=\"chip gl\">📘 Guideline</span> ASBO ไม่มี strangulation → non-operative ได้ถึง <b>72 ชม.</b> · <b>water-soluble contrast</b> ถึง colon ใน 4–24 ชม. ทำนายว่าหายเอง · CT เมื่อสงสัย ischemia {{R:4}}</li></ul></div></div><div class=\"box\"><h3>Diverticula + LBO <span class=\"ref\">p65–66</span></h3><div class=\"fig\">{{IMG:r04_qdivert}}</div><p><b>Describe</b>: double-contrast barium enema · <b>multiple outpouching ที่ descending–sigmoid colon</b></p><p><span class=\"chip o\">📝 recall</span> หญิงปวดท้อง อืด อาเจียนคล้ายอุจจาระ · DDx: <b>CA · volvulus · diverticulitis</b> · counseling: <b>เลือดออกอีกให้รีบมา</b> · กินใยอาหาร</p><p><span class=\"warn\">! ต่าง</span> ภาพนี้คือ <b>diverticulosis</b> · diverticulitis เฉียบพลัน<b>ห้ามสวนแป้ง</b> (เสี่ยงทะลุ) ใช้ <b>CT</b> · technetium scan ใช้กับ <b>Meckel</b> ไม่ใช่ colonic diverticulum</p><div class=\"glsec\"><div class=\"glh\">📘 Guideline <span class=\"glsrc\">ASCRS 2020</span></div><ul><li><span class=\"chip gl\">📘 Guideline</span> Uncomplicated diverticulitis ในคนแข็งแรง: ATB ไม่จำเป็นทุกราย · abscess &gt; 3 cm → percutaneous drainage · หาย 6 สัปดาห์แล้วส่อง colonoscopy ถ้าไม่ได้ส่องเร็ว ๆ นี้ {{R:5}}</li></ul></div></div><div class=\"box\"><h3>Volvulus: sigmoid (ผู้ใหญ่) · midgut (ทารก) <span class=\"ref\">p66–68</span></h3><div class=\"fig\">{{IMG:r04_qsigvol}}</div><div class=\"fig\">{{IMG:r04_qmidgut}}</div><table class=\"fx\"><tr><th></th><th>Sigmoid volvulus</th><th>Midgut volvulus</th></tr><tr><td>ใคร</td><td>สูงอายุ ท้องผูกเรื้อรัง ติดเตียง</td><td>ทารก <b>bilious vomiting เฉียบพลัน</b></td></tr><tr><td>Film</td><td><b>coffee bean sign</b> · ไม่มีลมใน rectum · ดูว่าไม่มี free air</td><td>UGI: <b>corkscrew</b> ของ duodenum–jejunum</td></tr><tr><td>Tx</td><td>NPO NG IV Foley → <b>sigmoidoscopic detorsion</b> (ถ้าไม่มี alarm sign) → <b>sigmoidectomy</b> · peritonitis/ทะลุ → ผ่าทันที</td><td><b>Ladd's procedure ฉุกเฉิน</b></td></tr></table><p><span class=\"chip g\">📖 อธิบาย</span> ทารกอาเจียนเป็นสีเขียว = <b>midgut volvulus จนกว่าจะพิสูจน์ว่าไม่ใช่</b> · Ladd: คลายเกลียว<b>ทวนเข็มนาฬิกา</b> ตัด Ladd band ขยาย mesentery เอา small bowel ไว้ขวา colon ซ้าย + appendectomy</p><div class=\"glsec\"><div class=\"glh\">📘 Guideline <span class=\"glsrc\">ASCRS 2021</span></div><ul><li><span class=\"chip gl\">📘 Guideline</span> Sigmoid: ส่องคลายสำเร็จ 60–95% แต่<b>กลับเป็นซ้ำบ่อย</b> → ใส่ rectal tube แล้วทำ <b>sigmoid colectomy ใน admission เดียวกัน</b> · cecal volvulus ผ่าเลย {{R:6}}</li></ul></div></div><div class=\"box\"><h3>CA colon <span class=\"ref\">p68</span></h3><div class=\"fig\">{{IMG:r04_qapplec}}</div><p>Barium enema: <b>apple core</b> (annular constricting) → <b>colonoscopy + biopsy</b> · CEA · CT chest/abdomen/pelvis</p><p><span class=\"chip g\">📖 อธิบาย</span> <b>ขวา</b>: ซีด ก้อน · <b>ซ้าย</b>: ลำอุจจาระเล็ก อุดตัน</p></div><div class=\"box\"><h3>Perforation: free air <span class=\"ref\">p68–69</span></h3><div class=\"fig\">{{IMG:r04_qfreeair}}</div><p><b>Describe</b>: CXR PA upright · <b>free air under diaphragm</b> · อื่น ๆ: <b>football sign · falciform ligament · continuous diaphragm · double wall (Rigler)</b></p><p><b>Tx</b>: admit · NPO · IV fluid · ATB · NG · Foley → <b>explore (laparoscopic/open)</b></p><p><span class=\"chip g\">📖 อธิบาย</span> PU ทะลุเล็ก → <b>simple closure + omental (Graham) patch</b> + ล้างท้อง + กำจัด H. pylori · แผลที่กระเพาะต้อง<b>biopsy</b> · นั่งไม่ได้ถ่าย left lateral decubitus</p><div class=\"glsec\"><div class=\"glh\">📘 Guideline <span class=\"glsrc\">WSES 2020</span></div><ul><li><span class=\"chip gl\">📘 Guideline</span> ผ่าให้เร็ว <b>ทุกชั่วโมงที่ช้าเพิ่มการตาย</b> · รูเล็ก (&lt; 2 cm) primary repair ± omental patch · non-operative เฉพาะรายที่พิสูจน์ด้วย contrast ว่าปิดแล้วและไม่มี peritonitis {{R:7}}</li></ul></div></div><div class=\"box\"><h3>🎯 ตอบสอบ</h3><ul><li>ขรุขระ = <b>CA (apple core)</b> · เรียบเรียว = <b>achalasia (bird-beak)</b></li><li>Bird-beak ต้อง <b>EGD</b> แยก pseudoachalasia</li><li>เส้นพาดเต็มลำไส้ = small bowel · ไม่เต็ม (haustra) = colon</li><li>ไม่เคยผ่า = hernia · เคยผ่า = adhesion</li><li>Coffee bean → sigmoidoscope ก่อน ถ้าไม่มี alarm</li><li>Corkscrew → <b>Ladd</b></li><li>Free air → ผ่า</li></ul><div class=\"mn\">\"เคยผ่า–พังผืด · ไม่เคยผ่า–ไส้เลื่อน\" · \"นกจะงอยเรียบ แอปเปิลขรุขระ\"</div></div>",
+"refs": [
+{
+"t": "R04 — OSCE + MEQ (2): ไฟล์สรุป 79 หน้า (ตัวพิมพ์ + ภาพ + ลายมือ) — p5–30 หัตถการ ไหม เครื่องมือ ตรวจร่างกาย ซักประวัติ · p31–62 spot diagnosis · p61–62 ใบสั่งแพทย์ · p63–79 film"
+},
+{
+"t": "NCCN Clinical Practice Guidelines in Oncology: Esophageal and Esophagogastric Junction Cancers (2026)"
+},
+{
+"t": "Vaezi MF, et al. ACG Clinical Guidelines: Diagnosis and Management of Achalasia. Am J Gastroenterol 2020;115:1393–1411",
+"u": "https://doi.org/10.14309/ajg.0000000000000731"
+},
+{
+"t": "Ten Broek RPG, et al. Bologna guidelines for diagnosis and management of adhesive small bowel obstruction (ASBO): 2017 update. World J Emerg Surg 2018;13:24",
+"u": "https://doi.org/10.1186/s13017-018-0185-2"
+},
+{
+"t": "Hall J, et al. The ASCRS Clinical Practice Guidelines for the Treatment of Left-Sided Colonic Diverticulitis. Dis Colon Rectum 2020;63:728–747"
+},
+{
+"t": "Alavi K, et al. The ASCRS Clinical Practice Guidelines for the Management of Colonic Volvulus and Acute Colonic Pseudo-Obstruction. Dis Colon Rectum 2021;64:1046–1057"
+},
+{
+"t": "Tarasconi A, et al. Perforated and bleeding peptic ulcer: WSES guidelines. World J Emerg Surg 2020;15:3",
+"u": "https://doi.org/10.1186/s13017-019-0283-9"
+}
+]
+},
+{
+"id": "R04-I2",
+"title": "Film เด็ก + นิ่ว: duodenal atresia · Hirschsprung · CDH · IVP/นิ่วไต · gallstone US · ERCP (p69–73)",
+"topics": [
+"Imaging"
+],
+"rev": 1,
+"upd": "2026-12-27",
+"html": "<div class=\"iointro\">ทารกอาเจียนให้ดูว่า <b>มีลมในลำไส้ส่วนปลายไหม</b> · นิ่วไตจำตาม<b>ขนาด</b> · นิ่วถุงน้ำดีจำว่า<b>ผ่าเฉพาะคนมีอาการ</b> {{R:1}}</div><div class=\"box\"><h3>Duodenal atresia <span class=\"ref\">p69</span></h3><div class=\"fig\">{{IMG:r04_qdbub}}</div><p><b>Double bubble</b> (กระเพาะ + duodenum) <b>ไม่มีลมส่วนปลาย</b> · เกิดจาก <b>failure of recanalization</b> · สัมพันธ์ <b>trisomy 21</b></p><p><span class=\"chip g\">📖 อธิบาย</span> OG, IV, แก้ electrolyte, echo → <b>duodenoduodenostomy</b> · ถ้า<b>มีลมส่วนปลาย</b>ร่วมกับอาเจียนเขียว ให้นึกถึง <b>malrotation/volvulus</b> ทำ UGI ด่วน · jejunal atresia เกิดจาก vascular accident = triple bubble</p></div><div class=\"box\"><h3>Hirschsprung disease <span class=\"ref\">p69–70</span></h3><div class=\"fig\">{{IMG:r04_qhdbe}}</div><div class=\"fig\">{{IMG:r04_qhdab}}</div><p>ไม่มี ganglion cell ใน <b>myenteric (Auerbach) + submucosal (Meissner)</b> plexus</p><p><b>Ix</b>: barium enema เห็น <b>transition zone</b> (ปลายแคบ–ต้นโป่ง)</p><p><b>DDx ทารก</b>: meconium plug · meconium ileus · ileal atresia · ผู้ใหญ่: volvulus, LBO</p><p><b>Tx</b>: NPO · OG/NG · IV fluid · ATB ถ้า enterocolitis · Foley → <b>rectal irrigation</b> → <b>transanal endorectal pull-through</b></p><p><span class=\"chip g\">📖 อธิบาย</span> ประวัติ<b>ถ่ายขี้เทาช้า &gt; 48 ชม.</b> · PR แล้วอุจจาระพุ่ง · ไฟล์เขียน \"myenteric and Auerbach\" ซึ่งเป็นอันเดียวกัน ที่ขาดคือ <b>Meissner</b></p><div class=\"glsec\"><div class=\"glh\">📘 Guideline <span class=\"glsrc\">ERNICA 2020</span></div><ul><li><span class=\"chip gl\">📘 Guideline</span> ยืนยันด้วย <b>rectal suction biopsy</b> (ไม่มี ganglion cell, nerve hypertrophy, calretinin ลบ) · contrast enema ใช้วางแผน ไม่ใช้ยืนยัน {{R:2}}</li><li><span class=\"chip gl\">📘 Guideline</span> <b>Hirschsprung-associated enterocolitis</b>: ไข้ ท้องอืด ถ่ายเหลวเหม็น → irrigation + IV metronidazole + fluid ด่วน {{R:2}}</li></ul></div></div><div class=\"box\"><h3>Congenital diaphragmatic hernia <span class=\"ref\">p70–71</span></h3><div class=\"fig\">{{IMG:r04_qcdh}}</div><p><b>Describe</b>: <b>cystic/ลำไส้ในทรวงอกซ้าย · mediastinal shift ไปขวา</b> · ไม่เห็นกะบังลมซ้าย · ลมในท้องน้อย (<b>scaphoid abdomen</b>) · DDx: <b>CPAM</b></p><p><b>Initial</b>: NPO · <b>OG + suction</b> · O<sub>2</sub> + <b>intubation</b> · IV fluid · แก้ acidosis–hypoxia–hypercarbia</p><p><b>Definitive</b>: ผ่าตัดเมื่อ<b>คงที่แล้ว</b></p><p><span class=\"chip g\">📖 อธิบาย</span> <b>ห้าม bag-mask</b> (ลมเข้าลำไส้กดปอด) · ปัญหาหลักคือ <b>pulmonary hypoplasia + pulmonary hypertension</b> ไม่ใช่ตัวไส้เลื่อน · posterolateral ซ้าย = <b>Bochdalek</b></p><div class=\"glsec\"><div class=\"glh\">📘 Guideline <span class=\"glsrc\">CDH EURO 2015</span></div><ul><li><span class=\"chip gl\">📘 Guideline</span> Gentle ventilation, permissive hypercapnia, preductal SpO<sub>2</sub> 80–95% · ผ่าเมื่อ MAP ปกติ FiO<sub>2</sub> &lt; 0.5 urine &gt; 1 mL/kg/h · ECMO เมื่อดื้อ {{R:3}}</li></ul></div></div><div class=\"box\"><h3>Renal stone + IVP <span class=\"ref\">p71–72</span></h3><p><b>อาการ</b>: ปวดเอวเฉียบพลันรุนแรงร้าว groin/scrotum/labia คลื่นไส้ <b>หาท่าสบายไม่ได้</b></p><p><b>KUB ที่ใช้ได้</b>: ตั้งแต่ T11 ถึงต่ำกว่า pelvis 2 cm · บอกตำแหน่ง ขนาด รูปร่าง · kidney/psoas shadow · กระดูก</p><table class=\"fx\"><tr><th>เวลา IVP</th><th>ดูอะไร</th></tr><tr><td>Scout</td><td>นิ่ว เงาไต psoas กระดูก</td></tr><tr><td>1 นาที</td><td><b>ไต</b>: enhance เท่ากัน ขนาด ขอบ</td></tr><tr><td>3 นาที</td><td><b>calyx</b>: ถ้วย = ปกติ · <b>club = hydronephrosis</b></td></tr><tr><td>5–10 นาที</td><td>ureter</td></tr><tr><td>25 นาที</td><td>bladder + ureter</td></tr></table><table class=\"fx\"><tr><th>ขนาด</th><th>Tx (ในไฟล์)</th></tr><tr><td>&lt; 4–5 mm</td><td>conservative: น้ำ ยาแก้ปวด (ATB ถ้าติดเชื้อ)</td></tr><tr><td>&lt; 2 cm</td><td><b>ESWL</b></td></tr><tr><td>&gt; 2 cm / <b>staghorn</b></td><td><b>PCNL</b> ± DJ stent</td></tr><tr><td>ไตเสียมาก</td><td>ระบายก่อน 2–3 เดือน ถ้า CC ข้างนั้น <b>&lt; 6–10 mL/min</b> หรือ renal scan <b>&lt; 10%</b> → <b>nephrectomy</b></td></tr></table><p><span class=\"warn\">! ต่าง</span> ไฟล์เขียน DJ \"urethral\" stent → ที่ถูกคือ <b>ureteral</b> stent · <b>ไข้ + อุดตัน = ฉุกเฉิน</b> ระบายด้วย PCN หรือ DJ ทันที ห้ามทำลายนิ่วก่อน</p><div class=\"glsec\"><div class=\"glh\">📘 Guideline <span class=\"glsrc\">EAU Urolithiasis</span></div><ul><li><span class=\"chip gl\">📘 Guideline</span> <b>Non-contrast low-dose CT</b> แทน IVP แล้ว · NSAID เป็นยาแก้ปวดตัวแรก · distal ureter &gt; 5 mm → <b>α-blocker (MET)</b> · 10–20 mm SWL หรือ RIRS · <b>&gt; 20 mm PCNL</b> {{R:4}}</li></ul></div></div><div class=\"box\"><h3>Gallstone + acute cholecystitis <span class=\"ref\">p72–73</span></h3><p><b>US</b>: <b>hyperechoic + posterior acoustic shadow</b> · acute: <b>ผนังหนา ถุงน้ำดีโป่ง pericholecystic fluid</b> + sonographic Murphy · ตรวจร่างกาย <b>Murphy +</b> · เหลือง → นึกถึง cholangitis</p><p><b>Tx (ไฟล์)</b>: early <b>LC ใน 24–48 ชม.</b> + ceftriaxone ± metronidazole · มาช้า: ATB แล้ว LC ที่ <b>6 สัปดาห์</b></p><p><b>ไม่มีอาการ → ไม่ผ่า</b> (มีอาการปีละ ~2%) <b>ยกเว้น</b>: นิ่ว &gt; 2 cm · cirrhosis/DM · <b>porcelain gallbladder</b> · เสี่ยงมะเร็ง · ผ่าอย่างอื่นอยู่แล้ว</p><div class=\"glsec\"><div class=\"glh\">📘 Guideline <span class=\"glsrc\">TG18 · EASL 2016</span></div><ul><li><span class=\"chip gl\">📘 Guideline</span> Early LC ทำได้ถึง <b>72 ชม.–7 วัน</b>ตั้งแต่เริ่มปวดในคนที่แข็งแรงพอ · ผ่าไม่ไหว → percutaneous GB drainage {{R:5}}</li><li><span class=\"chip gl\">📘 Guideline</span> <span class=\"warn\">! ต่าง</span> ปัจจุบัน<b>ไม่ผ่า</b>เพียงเพราะเป็น DM · ข้อบ่งชี้ป้องกัน: <b>นิ่ว &gt; 3 cm</b>, polyp ≥ 1 cm, porcelain GB, ผู้ป่วย hemolytic บางราย {{R:6}}</li></ul></div></div><div class=\"box\"><h3>CBD stone + pancreatitis: ERCP เมื่อไร <span class=\"ref\">p73</span></h3><p>ไฟล์: ERCP ใช้กับ <b>CBD stone · acute pancreatitis · acute cholangitis</b></p><p><span class=\"warn\">! ต่าง</span> ERCP เป็นการ<b>รักษา</b> (ตัด sphincter ดึงนิ่ว) ไม่ใช่ตรวจวินิจฉัย เพราะแทรกซ้อน <b>post-ERCP pancreatitis 5–10%</b> → วินิจฉัยใช้ <b>MRCP/EUS</b></p><div class=\"glsec\"><div class=\"glh\">📘 Guideline <span class=\"glsrc\">ASGE 2019 · ACG 2024</span></div><ul><li><span class=\"chip gl\">📘 Guideline</span> High risk (เห็นนิ่ว CBD ใน US/CT, <b>cholangitis</b>, หรือ bilirubin &gt; 4 + CBD โต) → ERCP · intermediate → EUS/MRCP {{R:7}}</li><li><span class=\"chip gl\">📘 Guideline</span> Gallstone pancreatitis: ERCP ด่วน (≤ 24 ชม.) <b>เฉพาะมี cholangitis</b> · mild → <b>LC ใน admission เดียวกัน</b> {{R:8}}</li></ul></div></div><div class=\"box\"><h3>🎯 ตอบสอบ</h3><ul><li>Double bubble ไม่มีลมปลาย = duodenal atresia (Down)</li><li>Transition zone → ยืนยันด้วย <b>rectal biopsy</b> → pull-through</li><li>ลำไส้ในอกซ้าย: <b>intubate ห้าม bag-mask</b> ใส่ OG</li><li>นิ่วไต: 5 mm รอ · 2 cm ESWL · เกิน PCNL</li><li>ไข้ + นิ่วอุด = ระบายด่วน</li><li>นิ่วถุงน้ำดีไม่มีอาการ = ไม่ผ่า</li></ul><div class=\"mn\">\"&lt; 5 หลุดเอง · &lt; 2 ยิง · &gt; 2 เจาะ\"</div></div>",
+"refs": [
+{
+"t": "R04 — OSCE + MEQ (2): ไฟล์สรุป 79 หน้า (ตัวพิมพ์ + ภาพ + ลายมือ) — p5–30 หัตถการ ไหม เครื่องมือ ตรวจร่างกาย ซักประวัติ · p31–62 spot diagnosis · p61–62 ใบสั่งแพทย์ · p63–79 film"
+},
+{
+"t": "Kyrklund K, et al. ERNICA guidelines for the management of rectosigmoid Hirschsprung's disease. Orphanet J Rare Dis 2020;15:164",
+"u": "https://doi.org/10.1186/s13023-020-01362-3"
+},
+{
+"t": "Snoek KG, et al. Standardized Postnatal Management of Infants with Congenital Diaphragmatic Hernia in Europe: The CDH EURO Consortium Consensus – 2015 Update. Neonatology 2016;110:66–74",
+"u": "https://doi.org/10.1159/000444210"
+},
+{
+"t": "European Association of Urology. EAU Guidelines on Urolithiasis (2026)"
+},
+{
+"t": "Tokyo Guidelines 2018 (TG18): acute cholangitis and cholecystitis. J Hepatobiliary Pancreat Sci 2018;25"
+},
+{
+"t": "EASL Clinical Practice Guidelines on the prevention, diagnosis and treatment of gallstones. J Hepatol 2016;65:146–181",
+"u": "https://doi.org/10.1016/j.jhep.2016.03.005"
+},
+{
+"t": "Buxbaum JL, et al. ASGE guideline on the role of endoscopy in the evaluation and management of choledocholithiasis. Gastrointest Endosc 2019;89:1075–1105",
+"u": "https://doi.org/10.1016/j.gie.2018.10.001"
+},
+{
+"t": "Tenner S, et al. American College of Gastroenterology Guidelines: Management of Acute Pancreatitis. Am J Gastroenterol 2024;119:419–437",
+"u": "https://doi.org/10.14309/ajg.0000000000002645"
+}
+]
+},
+{
+"id": "R04-I3",
+"title": "Mammogram · กระดูกหน้าหัก · CT brain (tumor/abscess/parasite/hemorrhage/edema) (p74–79)",
+"topics": [
+"Imaging"
+],
+"rev": 1,
+"upd": "2026-12-27",
+"html": "<div class=\"iointro\">สามกลุ่มนี้จับคู่ภาพกับชื่อได้ตรงตัว ถ้าจำ <b>รูปร่างกับตำแหน่ง</b> ได้ก็ได้คะแนน {{R:1}}</div><div class=\"box\"><h3>Mammogram <span class=\"ref\">p73–75</span></h3><div class=\"fig\">{{IMG:r04_qmammo}}</div><div class=\"fig\">{{IMG:r04_qbrus}}<div class=\"cap\">US: hypoechoic ขอบไม่เรียบ</div></div><table class=\"fx\"><tr><th>ท่า</th><th>บน</th><th>ล่าง</th></tr><tr><td><b>CC</b> (craniocaudal)</td><td><b>outer</b></td><td>inner</td></tr><tr><td><b>MLO</b> (mediolateral oblique)</td><td><b>upper</b></td><td>lower</td></tr></table><p><b>ตัวอย่างบรรยาย</b>: \"mammogram CC and MLO, <b>heterogeneously dense</b> breast, <b>spiculated hyperdense mass at left upper outer quadrant</b>, size ?×? cm, with <b>linear microcalcification</b>, no skin thickening, no nipple retraction, abnormal axillary node\"</p><p><b>Density</b>: A fatty · B scattered · C heterogeneously dense · D extremely dense</p><p><b>LN</b>: ปกติ bean shape cortex บาง มี fatty hilum · <b>ผิดปกติ กลม cortex หนา ไม่มี hilum</b></p><p><b>ต่อ</b>: <b>core needle biopsy</b> · CXR/bone scan/US ถ้าสงสัยแพร่ · LN บวก → <b>ALND</b></p><p><span class=\"warn\">! ต่าง</span> ไฟล์เขียน \"well-defined, spiculated\" ขัดกันเอง → มะเร็งคือ <b>ill-defined/spiculated</b></p><div class=\"glsec\"><div class=\"glh\">📘 Guideline <span class=\"glsrc\">NCCN Breast</span></div><ul><li><span class=\"chip gl\">📘 Guideline</span> cN0 → <b>SLNB</b> ไม่ใช่ ALND · SLN บวก 1–2 ต่อมในคนที่ทำ BCS + RT เว้น ALND ได้ · cN+ → พิสูจน์ด้วย biopsy ± neoadjuvant แล้ว targeted axillary dissection {{R:2}}</li><li><span class=\"chip gl\">📘 Guideline</span> CT/bone scan ทำเมื่อ <b>stage III หรือมีอาการ</b> {{R:2}}</li></ul></div></div><div class=\"box\"><h3>CXR: พูดคุณภาพฟิล์มก่อน <span class=\"ref\">p75</span></h3><p>\"<b>PA, upright, good exposure, adequate inspiration, no rotation</b>\" แล้วจึงบรรยายความผิดปกติ</p></div><div class=\"box\"><h3>Facial fracture 4 แบบ <span class=\"ref\">p75–77</span></h3><div class=\"fig\">{{IMG:r04_qwaters}}<div class=\"cap\">Waters view: ดู maxilla, zygoma, orbital floor</div></div><div class=\"fig\">{{IMG:r04_qpano}}<div class=\"cap\">Panoramic: ดู mandible ทั้งชิ้น (ภาพนี้หลังยึด plate)</div></div><table class=\"fx\"><tr><th>กระดูก</th><th>จุดจำ</th><th>ตรวจ</th><th>Tx</th></tr><tr><td><b>Zygoma</b></td><td>periorbital ecchymosis · <b>trismus</b> · <b>ชา infraorbital</b> · โหนกแก้มยุบ · anti-mongoloid slant · <b>สบฟันปกติ</b></td><td>Waters / CT</td><td><b>ORIF</b> เมื่อเห็นภาพซ้อน enophthalmos</td></tr><tr><td><b>Nasal</b></td><td>จมูกเบี้ยว</td><td>clinical</td><td><b>closed reduction</b></td></tr><tr><td><b>Maxilla</b></td><td><b>anterior open bite</b> · malocclusion</td><td><b>Waters</b> · <b>CT facial bone</b> (มาตรฐาน)</td><td><b>ORIF + MMF</b></td></tr><tr><td><b>Mandible</b></td><td><b>malocclusion</b> · lingual crossbite</td><td><b>Panoramic</b> ดีสุด (ต้องยืนได้) · ไม่ได้ → PA / lateral / <b>lateral oblique</b></td><td>ORIF + intermaxillary fixation</td></tr></table><p><span class=\"chip g\">📖 อธิบาย</span> ทุกรายเริ่มที่ <b>airway + C-spine</b> · จมูก: ดู <b>septal hematoma ต้องระบายทันที</b> (ไม่งั้น saddle nose) · CSF rhinorrhea → ห้าม NG ทางจมูก · Le Fort I ฟันลอย II กลางหน้า III หน้าหลุดจากกะโหลก</p><div class=\"glsec\"><div class=\"glh\">📘 Guideline <span class=\"glsrc\">AO CMF</span></div><ul><li><span class=\"chip gl\">📘 Guideline</span> CT เป็นมาตรฐานใน midface ทุกชนิด · nasal ลดเข้าที่ใน <b>5–10 วัน</b>หลังบวมยุบ (เด็กเร็วกว่า) · mandible ที่มีฟันในแนวหัก = open fracture ให้ ATB {{R:3}}</li></ul></div></div><div class=\"box\"><h3>CT brain: ก้อน ฝี พยาธิ <span class=\"ref\">p77–78</span></h3><table class=\"fx\"><tr><th>โรค</th><th>ภาพ</th><th>จุดจำ</th></tr><tr><td><b>Metastasis</b></td><td><b>irregular ring</b> enhancement + edema มาก หลายก้อน รอยต่อ gray–white</td><td>มาจาก<b>ปอด</b>บ่อย</td></tr><tr><td><b>Brain abscess</b></td><td><b>smooth ring</b> enhancement · DWI สว่าง</td><td>ไข้ ฟัน/หู/ไซนัส โรคหัวใจ</td></tr><tr><td><b>Cysticercosis</b></td><td><b>cyst เล็กหลายใบ + ring/focal enhancement</b></td><td><i>Taenia solium</i> → <b>ชัก</b></td></tr><tr><td><b>Toxoplasmosis</b></td><td>หลาย ring ที่ basal ganglia</td><td>HIV/ภูมิต่ำ · <b>sulfadiazine + pyrimethamine</b></td></tr><tr><td><b>Subdural empyema</b></td><td>รูปเสี้ยว <b>hypodense</b> ขอบ enhance</td><td><b>ไข้ + ชัก + neuro deficit</b></td></tr></table><div class=\"fig\">{{IMG:r04_qcysti}}</div><div class=\"fig\">{{IMG:r04_qtoxo}}</div><p><span class=\"warn\">! ต่าง</span> ไฟล์พิมพ์ \"<b>lung</b> abscess\" → หมายถึง <b>brain abscess</b> · cysticercosis ติดจาก<b>กินไข่พยาธิ</b> (ผักไม่ล้าง มือเปื้อนอุจจาระ) ส่วนกินหมูดิบได้ตัวตืดในลำไส้ · ring lesion DDx: \"MAGIC DR\"</p><div class=\"glsec\"><div class=\"glh\">📘 Guideline <span class=\"glsrc\">OI guideline · IDSA/ASTMH 2018</span></div><ul><li><span class=\"chip gl\">📘 Guideline</span> Toxoplasmosis: ให้ <b>leucovorin</b> คู่ pyrimethamine · CD4 &lt; 100 · ไม่ดีขึ้นใน 2 สัปดาห์ → biopsy แยก <b>CNS lymphoma</b> {{R:4}}</li><li><span class=\"chip gl\">📘 Guideline</span> Neurocysticercosis: <b>คุมชักและ hydrocephalus/ICP ก่อน</b> · viable cyst → albendazole ± praziquantel <b>คู่ steroid</b> · ตรวจตาก่อน {{R:5}}</li></ul></div></div><div class=\"box\"><h3>CT brain: เลือดออก 4 ชนิด <span class=\"ref\">p77–78</span></h3><div class=\"fig\">{{IMG:r04_qedh}}<div class=\"cap\">EDH</div></div><div class=\"fig\">{{IMG:r04_qsdh}}<div class=\"cap\">SDH</div></div><div class=\"fig\">{{IMG:r04_qsah}}<div class=\"cap\">SAH</div></div><div class=\"fig\">{{IMG:r04_qich}}<div class=\"cap\">ICH</div></div><table class=\"fx\"><tr><th></th><th>รูป</th><th>จากอะไร</th></tr><tr><td><b>EDH</b></td><td><b>เลนส์นูน (lentiform)</b> ไม่ข้าม suture</td><td><b>middle meningeal artery</b> · lucid interval</td></tr><tr><td><b>SDH</b></td><td><b>เสี้ยวพระจันทร์</b> ข้าม suture</td><td><b>bridging vein</b> · สูงอายุ เหล้า ยาละลายลิ่มเลือด</td></tr><tr><td><b>SAH</b></td><td>ขาวใน<b>basal cistern รูปดาว</b></td><td>aneurysm · thunderclap headache</td></tr><tr><td><b>ICH</b></td><td>ขาวในเนื้อสมอง</td><td>HT: <b>basal ganglia/internal capsule</b> &gt; lobar &gt; thalamus &gt; cerebellum &gt; brainstem</td></tr></table><p><span class=\"warn\">! ต่าง</span> ไฟล์เขียนว่าทั้ง EDH และ SDH อยู่ \"between skull and dura\" · ที่ถูก: <b>EDH = ระหว่างกะโหลกกับ dura · SDH = ใต้ dura</b> (ระหว่าง dura กับ arachnoid)</p><div class=\"glsec\"><div class=\"glh\">📘 Guideline <span class=\"glsrc\">AHA/ASA 2022–2023</span></div><ul><li><span class=\"chip gl\">📘 Guideline</span> ICH: ลด SBP ลงเป้า <b>130–150</b> อย่างนุ่มนวล แก้ anticoagulant · cerebellar &gt; 15 mL หรือกด brainstem/hydrocephalus → <b>ผ่าตัด</b> {{R:6}}</li><li><span class=\"chip gl\">📘 Guideline</span> SAH: CT ลบแต่สงสัย → <b>LP หรือ CTA</b> · ปิด aneurysm ภายใน 24 ชม. · <b>nimodipine 60 mg q4h 21 วัน</b> {{R:7}}</li></ul></div></div><div class=\"box\"><h3>Brain edema <span class=\"ref\">p79</span></h3><table class=\"fx\"><tr><th></th><th>Vasogenic</th><th>Cytotoxic</th></tr><tr><td>BBB</td><td><b>เสีย</b></td><td>ไม่เสีย</td></tr><tr><td>น้ำอยู่</td><td>นอกเซลล์</td><td><b>ในเซลล์</b></td></tr><tr><td>ตำแหน่ง</td><td><b>white matter</b> (gray spared)</td><td><b>gray + white</b> เส้นแบ่งหาย</td></tr><tr><td>DWI</td><td>ไม่ restrict</td><td><b>restrict</b></td></tr><tr><td>พบใน</td><td><b>tumor abscess</b></td><td><b>infarction</b></td></tr><tr><td>Tx</td><td><b>dexamethasone</b> · หนักใช้ <b>mannitol</b></td><td>แก้ ischemia · osmotic (<b>steroid ไม่ช่วย</b>)</td></tr></table></div><div class=\"box\"><h3>🎯 ตอบสอบ</h3><ul><li>CC: บน = outer · MLO: บน = upper</li><li>Spiculated + microcalcification → <b>CNB</b></li><li>สบฟันผิด = maxilla/mandible · <b>สบฟันปกติ + ชาแก้ม = zygoma</b></li><li>Panoramic = mandible · Waters = maxilla</li><li>Ring เรียบ = abscess · ขรุขระ = metastasis</li><li>เลนส์ = EDH · เสี้ยว = SDH · ดาว = SAH</li><li>Vasogenic (tumor) ให้ dexamethasone</li></ul><div class=\"mn\">\"<b>E</b>pidural = <b>E</b>gg (นูน) · <b>S</b>ubdural = <b>S</b>ickle (เสี้ยว) · SAH = <b>S</b>t<b>A</b>r\"</div></div>",
+"refs": [
+{
+"t": "R04 — OSCE + MEQ (2): ไฟล์สรุป 79 หน้า (ตัวพิมพ์ + ภาพ + ลายมือ) — p5–30 หัตถการ ไหม เครื่องมือ ตรวจร่างกาย ซักประวัติ · p31–62 spot diagnosis · p61–62 ใบสั่งแพทย์ · p63–79 film"
+},
+{
+"t": "NCCN Clinical Practice Guidelines in Oncology: Breast Cancer (2026)"
+},
+{
+"t": "AO Surgery Reference — Craniomaxillofacial trauma: midface และ mandible",
+"u": "https://surgeryreference.aofoundation.org/cmf"
+},
+{
+"t": "NIH/CDC/IDSA Guidelines for the Prevention and Treatment of Opportunistic Infections in Adults and Adolescents with HIV — Toxoplasma gondii encephalitis",
+"u": "https://clinicalinfo.hiv.gov/en/guidelines"
+},
+{
+"t": "White AC Jr, et al. IDSA/ASTMH Guidelines: Diagnosis and Treatment of Neurocysticercosis. Clin Infect Dis 2018;66:e49–e75",
+"u": "https://doi.org/10.1093/cid/cix1084"
+},
+{
+"t": "Greenberg SM, et al. 2022 AHA/ASA Guideline for the Management of Patients With Spontaneous Intracerebral Hemorrhage. Stroke 2022;53:e282–e361",
+"u": "https://doi.org/10.1161/STR.0000000000000407"
+},
+{
+"t": "Hoh BL, et al. 2023 AHA/ASA Guideline for the Management of Patients With Aneurysmal Subarachnoid Hemorrhage. Stroke 2023;54:e314–e370",
+"u": "https://doi.org/10.1161/STR.0000000000000436"
 }
 ]
 }

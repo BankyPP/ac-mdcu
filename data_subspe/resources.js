@@ -1,5 +1,5 @@
 /* resource นอก lecture (code R) — Subspecialty Surgery Y4 (Subspe Sx, MDCU) · W.RES=[{code,title,kw,topic,tags,type,url,note,points}]
-   R01 = First Aid for Sx OSCEs (แท็บ MEQ + OSCEใน Round I/O) · kw จับเฉพาะโจทย์ที่พูดถึงสถานี/หัตถการ/เครื่องมือ/ไหม OSCE (กติกา R/T 14 พ.ย. 2026) · R02 = OSCE-MEQs Synopsis (แท็บ MEQ + OSCE) · R02 = OSCE-MEQs Synopsis (แท็บ MEQ + OSCE) · R03 = Surgical instruments & Suture materials (5 ไฟล์, แท็บ MEQ + OSCE) · 22 พ.ย. 2026 */
+   R01 = First Aid for Sx OSCEs (แท็บ MEQ + OSCEใน Round I/O) · kw จับเฉพาะโจทย์ที่พูดถึงสถานี/หัตถการ/เครื่องมือ/ไหม OSCE (กติกา R/T 14 พ.ย. 2026) · R02 = OSCE-MEQs Synopsis (แท็บ MEQ + OSCE) · R02 = OSCE-MEQs Synopsis (แท็บ MEQ + OSCE) · R03 = Surgical instruments & Suture materials (5 ไฟล์, แท็บ MEQ + OSCE) · 22 พ.ย. 2026 · R04 = OSCE + MEQ (2) (แท็บ MEQ + OSCE) · 27 ธ.ค. 2026 */
 W.RES=[
 {
 "code": "R01",
@@ -105,6 +105,35 @@ W.RES=[
 "ยาชา: lidocaine 7 mg/kg with adrenaline, ไม่มี 5 mg/kg ในไฟล์ (ฉลาก 4.5, ≤300 mg) · ไฟล์ห้าม adrenaline ปลายนิ้ว/เท้า/penis/จมูก · ดูดยาเข็ม 18 ฉีดเข็ม 24 · ทดสอบด้วย tooth forceps",
 "NG: วัด ท้องซ้ายบน → หู → จมูก · CI base of skull fracture, midface trauma · ยืนยัน X-ray/pH ≤ 5.5 (ไม่ใช้ฟังเสียง) · Foley: CI urethral injury (high-riding prostate, blood at meatus) · รูด prepuce กลับ",
 "Op note open appendectomy: McBurney · ligate mesoappendix · stump double ligation silk 2-0 · peritoneum chromic 2-0 · EO fascia Vicryl · skin nylon 4-0"
+]
+},
+{
+"code": "R04",
+"title": "OSCE + MEQ (2)",
+"kw": "\\bosce\\b|catgut|polydioxanone|polypropylene|\\ballis\\b|babcock|deaver|\\bsenn\\b|volkmann|redivac|penrose|jackson.?pratt|\\bpicc\\b|3.?way foley|alvarado|obturator sign|psoas sign|rovsing|courvoisier|\\bipss\\b|claudication|paronychia|furuncle|carbuncle|buerger|thromboangiitis|ankle.?brachial|\\babi\\b|brodie|lymphedema|paraphimosis|penile (cancer|carcinoma)|hydrocele|gastroschisis|omphalocele|rule of 10|palatoplasty|\\bpsarp\\b|vacterl|rectourethral|pale stool|bedsore|pressure (ulcer|sore|injury)|rodent ulcer|pearly|stensen|parotid duct|reconstructive ladder|preauricular sinus|thyroglossal|urease test|parinaud|uncal herniation|decorticate|decerebrate|corrosive|sentinel pile|condyloma|bird.?s?.?beak|achalasia|apple.?core|coffee.?bean|corkscrew|\\bladd|double bubble|transition(al)? zone|staghorn|open bite|lingual crossbite|panoramic|water'?s view|subdural empyema|cysticercosis|toxoplasmosis|vasogenic|cytotoxic edema",
+"topic": "OSCE",
+"tags": [
+"OSCE"
+],
+"type": "ไฟล์สรุป (ตัวพิมพ์ + ภาพ + ลายมือ)",
+"url": "",
+"note": "79 หน้า · p5–9 ล้างมือ เย็บแผล ฉีดยาชา ทำแผล ถุงมือ NG · p10 Foley · p10–16 ไหม 6 ชนิด + ข้อสอบ scenario + operative note · p16–22 tubes, drains, เครื่องมือ · p22–24 motor/myotome, PR · p24–25, 29 เต้านม + TNM · p25–28 ซักประวัติ (PAD, LUTS, UGIB, ปวดท้อง, breast mass, nipple discharge) · p28–30 appendicitis, gut obstruction, Courvoisier, corrosive · p31–60 spot diagnosis (ก้น, ผิวหนังติดเชื้อ, หลอดเลือด, penis, hernia, ศัลย์เด็ก, มะเร็งผิวหนัง, facial nerve, คอ, GCS/ICP, burn) · p61–62 order · p63–79 film (GI, เด็ก, IVP, US GB, mammogram, กระดูกหน้า, CT brain) · Round I/O R04-0, P1, U1, T1, E1, H1, S1–S6, O1, I1–I3 (แท็บ MEQ + OSCE) · Unit round แบบเลือกตอบแยกแท็บ MEQ / OSCE",
+"points": [
+"ไหม: absorb = Vicryl, catgut, PDS · mono = PDS, Prolene, nylon · vessel ใช้ต่อ Prolene, ตัดทิ้ง silk · skin nylon",
+"เครื่องมือ: Allis/Kocher traumatic · Babcock atraumatic · Deaver ลึก · Mayo ตรงตัดไหม · Penrose open, Redivac/JP closed",
+"ABI = SBP ข้อเท้าสูงสุด ÷ SBP แขนสูงสุด · ≤ 0.90 PAD · > 1.4 calcified (DM/ESRD ใช้ TBI)",
+"ปวดขา: PAD ยิ่งเดินยิ่งปวดพักหาย · CVI เดินแล้วดีขึ้น นั่งนานปวด · แผล venous เหนือตาตุ่มใน",
+"ก้น: perianal abscess I&D ± ATB · chronic fissure LIS · hemorrhoid II RBL, III–IV hemorrhoidectomy, strangulated ผ่าด่วน",
+"ศัลย์เด็ก: gastroschisis ไม่มีถุง (bowel bag, OG, IV) · omphalocele มีถุง (echo, น้ำตาล) · ปากแหว่ง rule of 10 · เพดาน 9–12 เดือน · ARM > 1 cm/rectourethral fistula colostomy → PSARP",
+"ผิวหนัง: BCC pearly ปากบน margin 0.5 cm · SCC ปากล่าง 1 cm + LN · melanoma ตาม Breslow + SLNB",
+"แผลแก้มแนว tragus–กลางปากบน → buccal branch + Stensen duct",
+"Burn: 1° ไม่นับ TBSA · deep 2° ขาวซีดนิ่ม · 3° เห็น thrombosed vein → graft",
+"Order: V/S 15×4, 30×2, 1 hr · appendectomy dirty NPO + ceftriaxone + metronidazole · hernia regular diet + ดู scrotal hematoma, void",
+"Film: apple core CA · bird-beak achalasia (EGD แยก pseudo) · coffee bean → sigmoidoscope · corkscrew → Ladd · double bubble → duodenal atresia",
+"นิ่วไต < 5 mm รอ · < 2 cm ESWL · > 2 cm PCNL · นิ่วถุงน้ำดีไม่มีอาการไม่ผ่า",
+"กระดูกหน้า: zygoma ชา infraorbital สบฟันปกติ · maxilla open bite (Waters/CT) · mandible malocclusion (panoramic)",
+"CT: เลนส์ EDH · เสี้ยว SDH · ดาว SAH · ring เรียบ abscess ขรุขระ metastasis · vasogenic ให้ dexamethasone",
+"จุดไฟล์พิมพ์ผิด: Rovsing (กด LLQ), PDS เป็น monofilament, tibialis anterior กระดกขึ้น, SDH ใต้ dura"
 ]
 }
 ];
