@@ -194,7 +194,7 @@ function mqAiPrompt(q,pi,subs,r){const P=q.parts,part=P[pi],W=W_();
 {"results":[{"id": <id>, "level": "ได้", "grade": 2, "assess": "ประเมิน 2–4 ประโยค ว่าถูก/ผิด/ครบตรงไหน", "missing": "สิ่งที่ขาดตามเกณฑ์ (ว่างได้)", "why": "อ้างเกณฑ์ที่ตรงกับคำตอบ 1 ประโยค"}]}
 
 === ${q.sa?"โจทย์":"เคส"} ===
-${plain(q.stem)}
+${plain(q.stem)}${imgAI(q)}
 ${q.sp?"\n=== บทผู้ป่วยจำลอง / ผลตรวจที่ผู้คุมบอก ===\n"+plain(q.sp)+"\n":""}`;
   P.slice(0,pi).forEach(p=>{if(p.info)t+=`\n=== ข้อมูลที่ได้ใน ${mqGL(q,p.i)} ===\n${plain(p.info)}\n`;});
   if(part.info)t+=`\n=== ข้อมูลใหม่ก่อน ${mqGL(q,pi)} ===\n${plain(part.info)}\n`;
@@ -525,7 +525,7 @@ function mqView(){const c=mqCur();if(!c){go(ward);return;}const {q}=c;mqVisTouch
   if(tm){if(TP.length>1)h+=`<div class="psteps">${TP.map(j=>{const d=mqTDone(q,j);return `<button class="pstep ${d?"done":"open"}${j===pi?" on":""}${mqPkQ(q,q.parts[j].subs)}" data-mpart="${j}">${d?"✓ ":""}${mqGL(q,j)}</button>`;}).join("")}</div>`;}
   else if(NP>1)h+=`<div class="psteps">${q.parts.map((p,j)=>{const lock=j>ps;return `<button class="pstep ${j<ps?"done":j===ps?"open":"lock"}${j===pi?" on":""}${mqPkQ(q,p.subs)}" data-mpart="${j}" ${lock?'disabled title="ส่งคำตอบ Part ก่อนหน้าก่อน"':""}>${lock?"🔒 ":j<ps?"✓ ":""}${mqGL(q,j)}</button>`;}).join("")}</div>`;
   if(mqCaseDone(q))h+=myNoteTop(q);   /* 📝 my after-answer note above the question — only once the whole case has been answered (user 28 Oct 2026) */
-  if(!q.sa){h+=`<section class="case${pi>0?" old":""}"><div class="case-lab">${q.mday?"เคสประจำวัน":"ข้อ"} ${esc(mqNum(q))}${pi>0?' <span class="oldtag">ข้อมูลเดิม</span>':""}</div><div class="stem">${q.stem}</div>${mqStn(q)?osPicBlock(q,false):mqImgs(q.img,q.imgNote)}${q.gray?grayBox(q.gray,q.uid+"|c","",mqKind()):""}</section>`;
+  if(!q.sa){h+=`<section class="case${pi>0?" old":""}"><div class="case-lab">${q.mday?"เคสประจำวัน":"ข้อ"} ${esc(mqNum(q))}${pi>0?' <span class="oldtag">ข้อมูลเดิม</span>':""}</div><div class="stem">${q.stem}</div>${mqStn(q)?osPicBlock(q,false,pDone):mqImgs(q.img,imgNt(q,pDone||pi>0))}${q.gray?grayBox(q.gray,q.uid+"|c","",mqKind()):""}</section>`;
     const prev=q.parts.slice(0,pi).filter(p=>p.info||p.img);
     if(prev.length)h+=`<details class="prev old" open><summary>ข้อมูลเพิ่มเติมจาก Part ก่อนหน้า <span class="oldtag">ข้อมูลเดิม</span></summary>${prev.map(p=>`<div class="pinfo"><span class="pn">${esc(mqGL(q,p.i).replace("Part ","P"))}</span><div>${p.info?`<div>${p.info}</div>`:""}${p.info&&(p.igray||p.gray)?grayBox(p.igray||p.gray,q.uid+"|i"+p.i,"",mqKind()):""}${mqImgs(p.img,p.imgNote)}</div></div>`).join("")}</details>`;}
   const pm=SUBS.reduce((a,s)=>a+mqMk(s),0);
@@ -816,7 +816,7 @@ const osHasPic=q=>[].concat((q&&q.img)||[]).some(k=>IMGS[k]);
 const osNeedsImg=q=>!!(q&&!osHasPic(q)&&(q.imgNeed||q.imgAlt||q.imgNote));
 function osPicQ(q){const t=x=>plain(String(x||"")).trim(),n=t(q.imgNote);return t(q.imgNeed)||(n&&!/ไม่มีรูป/.test(n)?n:"")||t(q.imgAlt)||t(q.title);}
 /* picture block of a station: the real picture(s) if any · else the picture the user put in · else the written description of the picture (imgAlt — shown whenever there is no picture, also on old stations whose file had none, user 26 Nov 2026) · else the "no picture" note + (outside the timed exam) tools to add one */
-function osPicBlock(q,lock){const real=mqImgs(q.img,q.imgNote);if(!osNeedsImg(q))return real;const d=OSIMG[q.uid];
+function osPicBlock(q,lock,rev){const real=mqImgs(q.img,imgNt(q,rev));if(!osNeedsImg(q))return real;const d=OSIMG[q.uid];
   let h=d?`<div class="stem-img"><img src="${d}" alt="รูปที่ใส่เอง"><div class="img-note">🖼 รูปที่ใส่เอง — เก็บในเครื่องนี้เท่านั้น</div></div>`:(q.imgAlt&&!String(q.stem||"").includes(q.imgAlt)?`<div class="img-missing">🖼 ${/ไม่มีรูปในไฟล์/.test(q.imgNote||"")?"ไม่มีรูปในไฟล์":"ยังไม่มีรูป"} — คำบรรยายแทนรูป: ${q.imgAlt}</div>`:q.imgNote?real:`<div class="img-missing">🖼 ยังไม่มีรูปในข้อนี้</div>`);
   if(!lock)h+=`<details class="ospic"><summary>${d?"🖼 เปลี่ยน / ลบรูปที่ใส่เอง":"🖼 ใส่รูปเอง"}</summary><p class="hint" style="margin:4px 0 6px">กด “ค้นรูป” แล้วบันทึกรูปลงเครื่อง จากนั้นกด “ใส่รูป” · รูปเก็บในเบราว์เซอร์นี้เท่านั้น (ใช้ได้ทุก round ที่สถานีนี้ออก) · คำค้นอาจบอกคำตอบ</p><div class="row2"><a class="btn sm" target="_blank" rel="noopener" href="https://www.google.com/search?tbm=isch&q=${encodeURIComponent(osPicQ(q))}">🔎 ค้นรูป ↗</a><label class="btn sm osup">${d?"เปลี่ยนรูป":"ใส่รูป"}<input type="file" accept="image/*" data-osimg="${esc(q.uid)}" hidden></label>${d?`<button class="link" type="button" data-osimgdel="${esc(q.uid)}">ลบรูป</button>`:""}</div></details>`;
   return h;}
@@ -1143,7 +1143,7 @@ function osResView(){const P=P_(),rs=osLastRes();if(!rs)return go(ward+"/osl");c
     const q=osSt(rs,sl.u),sc=osStScore(rs,ix),reached=O.indexOf(ix)<(rs.reached||O.length);if(!q)return;
     h+=`<details class="osr"${P.osOpen===ix?" open":""} data-osr="${ix}"><summary><span class="on">${ix+1}</span><span class="oi">${OS_TI[osSlotType(rs,sl)]}</span><span class="ot">${esc(osTN(q.topic))} · ${esc(q.title||"")}${q.ai?' <span class="tag">AI</span>':""}${reached?"":' <span class="tag warn">ไม่ได้ทำ</span>'}</span><b class="osp" style="color:${mqPct(Math.round(sc.pct))}">${sc.pct.toFixed(0)}%</b></summary><div class="osrb">`;
     h+=myNoteTop(q);   /* 📝 my note above the station (result page = answers revealed) */
-    h+=`<div class="stem">${q.stem}</div>${osPicBlock(q,true)}${q.imgNeed&&!osHasPic(q)?`<p class="hint">รูปที่ข้อนี้ต้องใช้: ${q.imgNeed}</p>`:""}`;
+    h+=`<div class="stem">${q.stem}</div>${osPicBlock(q,true,true)}${q.imgNeed&&!osHasPic(q)?`<p class="hint">รูปที่ข้อนี้ต้องใช้: ${q.imgNeed}</p>`:""}`;
     q.subs.forEach(s=>{const i=s._i,t=(((rs.ans||{})[ix]||{})[i]||"").trim(),f=osSubFrac(rs,ix,s),gm=((rs.gm||{})[ix]||{})[i],ai=((rs.ai||{})[ix]||{})[i];
       h+=`<div class="subq"><div class="sh"><div class="sq">${osQ(s,ix)}</div><span class="mk">${f===null?"–":+(mqMk(s)*f).toFixed(1)}/${mqMk(s)}</span></div>`;
       if(rs.mode==="sim")h+=`<div class="mmine-lab">คำตอบของฉัน</div><div class="osmine">${t?mqNl(t):'<span class="muted">— ไม่ได้พิมพ์ —</span>'}</div>`;
@@ -3158,6 +3158,8 @@ const PFX=(()=>{try{const m=/[?&]perfx=([a-z0-9,]+)/.exec(location.search);if(m)
   if(o.plain)css.push("*,*::before,*::after{transition:none!important;animation:none!important;box-shadow:none!important;text-shadow:none!important;filter:none!important;backdrop-filter:none!important;-webkit-backdrop-filter:none!important;scroll-behavior:auto!important}");
   if(css.length){const st_=document.createElement("style");st_.textContent=css.join("\n");document.head.appendChild(st_);}return o;}catch(e){return {};}})();
 /* an image is either a file path, or (Claude artifact build) a slot in a sprite sheet {p,w,h,W,H,y} drawn with CSS so it scales like an <img> */
+/* คำใต้รูปโจทย์ (26 ธ.ค. 2026): ก่อนตอบ = imgNote (บอกแค่ชนิดภาพ) · หลังเห็นเฉลย = imgFull (คำอ่านรูปเต็ม) ถ้ามี */
+const imgNt=(q,rev)=>rev&&q.imgFull?q.imgFull:q.imgNote,imgAI=q=>q&&q.imgFull?" (รูปในโจทย์: "+plain(q.imgFull)+")":"";
 function imgHTML(k,alt,lazy){const v=IMGS[k];if(!v)return "";if(PFX.noimg)return `<span class="hint">[รูปซ่อนไว้ทดสอบ · ?perfx=0 เพื่อเปิด]</span>`;if(typeof v==="string")return `<img ${lazy?'loading="lazy" ':""}src="${v}" alt="${alt}" onerror="acImgErr(this)">`;
   /* 16 Nov 2026 (iPad ค้าง): the slot is a real <img> of the whole sheet, shifted inside a clipped box — was a CSS background.
      Sheets are up to 1600×8000 px; Safari decodes a CSS background on the main thread when it paints and can't lazy-load it, so every
@@ -4420,7 +4422,7 @@ function rQuiz0(){
   if(locked)h+=myNoteTop(q);   /* my after-answer note, above the question — only once the answer is shown */
   h+=`<p class="stem">${q.stem}</p>`;
   if(!q.img&&q.imgNote)h+=`<div class="img-missing">🖼 ${q.imgNote}</div>`;
-  if(q.img){const IL=Array.isArray(q.img)?q.img:[q.img];h+=`<div class="stem-img">${IL.map(k=>imgHTML(k,"ภาพประกอบโจทย์")).join("")}${q.imgNote?`<div class="img-note">${q.imgNote}</div>`:""}</div>`;}
+  if(q.img){const IL=Array.isArray(q.img)?q.img:[q.img];h+=`<div class="stem-img">${IL.map(k=>imgHTML(k,"ภาพประกอบโจทย์")).join("")}${imgNt(q,locked)?`<div class="img-note">${imgNt(q,locked)}</div>`:""}</div>`;}
   const gi=(q.gray||"").indexOf(" — "),g1=gi>=0?q.gray.slice(0,gi):q.gray;h+=grayBox(g1,q.uid);
   h+=`<ul class="opts" role="radiogroup" aria-label="ตัวเลือก">`;
   const everPick=isAdv()?new Set(hist(P,q.uid,P.sess.hp,true).map(x=>x[0])):null;
@@ -4617,7 +4619,7 @@ function askPrompt(q,done,ask,cut){
   const why=c(cut)(q.why),wr=Object.keys(q.wrong||{}).sort().map(k=>k+": "+c(Math.round(cut/4))(q.wrong[k])).join(" / ");
   return [
     `ช่วยอธิบายข้อสอบ MCQ ข้อนี้ให้ฉันหน่อย (ข้อสอบเก่า ${W.cfg.name}${W.cfg.sub?" "+W.cfg.sub:""} · ${q.set} ${q.ro})`,
-    "",`โจทย์: ${plain(q.stem)}`,
+    "",`โจทย์: ${plain(q.stem)}${imgAI(q)}`,
     `ตัวเลือก: ${q.opts.map((o,i)=>L[i]+". "+plain(o)).join(" | ")}`,
     `เฉลยในคลัง: ${L[q.ans]}`+(done!==undefined&&done>=0?` · ฉันตอบ ${L[done]}${done===q.ans?" (ถูก)":" (ผิด)"}`:""),
     q.guide?`Guideline ที่คลังอ้าง: ${plain(q.guide)}`:"",
@@ -5237,7 +5239,7 @@ function bindAdv(q){
 }
 function advPrompt(q){const W=W_(),P=P_(),h=hist(P,q.uid,P.sess.hp,true),c=n=>t=>{t=plain(t);return t.length>n?t.slice(0,n)+"…":t;};
   return [`คุณเป็นอาจารย์ที่ปรึกษา (advisor) ของ${INST.stu}${yearTxt()} ${INST.th} ในวอร์ด ${W.cfg.name} นิสิตกำลังทบทวน${q.lai?"โจทย์ที่ AI แต่งขึ้นใน Legendary round (ไม่ใช่ข้อสอบเก่า)":q.spc?"โจทย์ Specialty round ที่ AI แต่งจากไฟล์ของวอร์ด (ไม่ใช่ข้อสอบเก่า)":q.adm?"เคส Admission round ที่ AI แต่งขึ้น (ไม่ใช่ข้อสอบเก่า)":q.unit?"โจทย์ Unit round ที่แต่งจาก lecture (ไม่ใช่ข้อสอบเก่า)":"ข้อสอบเก่า"}ข้อนี้`,
-  `โจทย์: ${plain(q.stem)}`,`ตัวเลือก: ${q.opts.map((o,i)=>L[i]+". "+plain(o)).join(" | ")}`,`เฉลยในคลัง: ${L[q.ans]}`,
+  `โจทย์: ${plain(q.stem)}${imgAI(q)}`,`ตัวเลือก: ${q.opts.map((o,i)=>L[i]+". "+plain(o)).join(" | ")}`,`เฉลยในคลัง: ${L[q.ans]}`,
   `ประวัติการตอบของนิสิต (เก่าไปใหม่): ${h.length?h.map(a=>a[0]>=0?L[a[0]]:"หมดเวลา").join(", "):"ยังไม่เคยทำ"}`,
   q.guide?`Guideline ที่คลังอ้าง: ${plain(q.guide)}`:"",`คำอธิบายในคลัง: ${c(1500)(q.why)}`,
   `ทำไมข้ออื่นผิด: ${Object.keys(q.wrong||{}).sort().map(k=>k+": "+c(300)(q.wrong[k])).join(" / ")}`,q.trap?`กับดัก: ${c(400)(q.trap)}`:"",
@@ -5443,7 +5445,7 @@ Reply with only a JSON object {"questions": [ … ]} holding ${specs.length} obj
  "summary": ["4–7 Thai bullet points of high-yield knowledge on this topic, each complete on its own"],
  "guide": "guideline or textbook (with year) the answer is based on, or empty string",
  "mnemonic": "short memory aid, or empty string"}`;}
-const pastBrief=q=>{const t=x=>String(x||"").replace(/<[^>]+>/g,"").replace(/&lt;/g,"<").replace(/&gt;/g,">").replace(/&amp;/g,"&").replace(/\s+/g," ").trim();return `${t(q.stem).slice(0,420)} | Correct answer: ${t(q.opts[q.ans])}${Array.isArray(q.summary)&&q.summary.length?" | Key points: "+q.summary.slice(0,4).map(t).join("; ").slice(0,500):""}`;};
+const pastBrief=q=>{const t=x=>String(x||"").replace(/<[^>]+>/g,"").replace(/&lt;/g,"<").replace(/&gt;/g,">").replace(/&amp;/g,"&").replace(/\s+/g," ").trim();return `${t(q.stem).slice(0,420)}${q.imgFull?" [picture: "+t(q.imgFull).slice(0,200)+"]":""} | Correct answer: ${t(q.opts[q.ans])}${Array.isArray(q.summary)&&q.summary.length?" | Key points: "+q.summary.slice(0,4).map(t).join("; ").slice(0,500):""}`;};
 let LG=null;   /* AI questions being written before a Legendary paper starts: {k,done,wid,stop} */
 function paintLG(){const el=$("lgAIn");if(el&&LG)el.textContent=LG.done+"/"+LG.k;}
 async function legGenAI(kF,kO){
@@ -5937,7 +5939,7 @@ function srchNorm(s){return String(s==null?"":s).replace(/<[^>]+>/g," ").replace
 function srchTerms(q){return srchNorm(q).trim().split(" ").filter(Boolean);}
 function srchHit(text,terms){if(!terms.length)return true;const t=srchNorm(text);return terms.every(w=>t.includes(w));}
 function flatTxt(v){return v==null?"":typeof v==="string"||typeof v==="number"?String(v):Array.isArray(v)?v.map(flatTxt).join(" "):typeof v==="object"?Object.values(v).map(flatTxt).join(" "):"";}
-function qSearchText(q,rev,bare){if(!q)return "";const W=W_();let t=[q.stem,q.opts,bare?"":q.gray,q.imgNote].map(flatTxt).join(" ");   /* bare = Legendary exam in progress: only what the exam page shows (no recall text, tags or explanations) */
+function qSearchText(q,rev,bare){if(!q)return "";const W=W_();let t=[q.stem,q.opts,bare?"":q.gray,q.imgNote,rev&&!bare?q.imgFull:""].map(flatTxt).join(" ");   /* bare = Legendary exam in progress: only what the exam page shows (no recall text, tags or explanations) */
   if(!bare){try{t+=" "+(W&&!q.unit?topicOf(W,q):flatTxt(q.topic))+" "+flatTxt(qTags(q));}catch(e){t+=" "+flatTxt(q.tags)+" "+flatTxt(q.topic);}}
   if(rev)t+=" "+["key","interp","why","wrong","trap","summary","notes","mnemonic","guide","opinion","variants","outside","exp","src","flag"].map(k=>flatTxt(q[k])).join(" ");
   return t;}
