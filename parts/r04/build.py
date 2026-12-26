@@ -8,6 +8,12 @@ for m in ('notes_osce','notes_meq'):
     if os.path.exists(f'{D}/{m}.py'): PG.update(__import__(m).PG)
 T=lambda x:re.sub(r'<[^>]+>','',x)
 BAD=('นอกสไลด์','ถ้าโจทย์','คนนี้','ผู้ป่วยรายนี้','คนไข้รายนี้','รายเดียวกัน','จะถูกถ้าถาม','จะถูกถ้าคำถาม','ในบทนี้','นักศึกษา','ผู้ป่วยนี้')
+KEEP=re.compile('และ|หรือ|เพราะ|ซึ่ง|จึง|ไม่|แต่|พร้อม|ร่วม|โดย|ถ้า|เพื่อ|จน|รวมถึง|ส่วน|แม้|ต้อง|ให้|ใช้|มัก|เสี่ยง|ผิว|เห็น|แก้|ทำ|ยา|เป็น|มี|กัน|ปิด|แล้ว|หาย|สาย|คะแนน|เลือด|เรื่อย|จัด|อาจ|อ่าน|ใบ|บอก|ข้อสอบ|กว่าจะ')
+JL=[]
+def J(a,t):   # ต่อข้อความเติม: คำไทยสั้นที่ขยายคำหน้า = ติดกัน (ไม่มีช่องว่าง) · ขึ้นต้นด้วยคำเชื่อม/ประโยคใหม่ = เว้นวรรค
+    if len(T(t))<=26 and re.search('[ก-๙]$',T(a)) and re.match('[ก-๙]',t) and not KEEP.match(t): JL.append((T(a)[-28:],t)); return a+t
+    return a+' '+t
+SP=lambda x:re.sub('([ก-๙])(<b>)([A-Za-z])',r'\1 \2\3',re.sub('([A-Za-z])(</b>)([ก-๙])',r'\1\2 \3',x)) if isinstance(x,str) else [SP(y) for y in x] if isinstance(x,list) else {k:SP(v) for k,v in x.items()} if isinstance(x,dict) else x
 esc=lambda o:re.sub(r'<(?![a-zA-Z/])','&lt;',o) if isinstance(o,str) else [esc(x) for x in o] if isinstance(o,list) else {k:esc(v) for k,v in o.items()} if isinstance(o,dict) else o
 FN='R04 OSCE + MEQ (2)'
 def notes(ps):
@@ -30,14 +36,14 @@ for tab in ('OSCE','MEQ'):
             for k,t in d.items():
                 if k[0]=='~':   # '~ต้นข้อความของช้อยผิด' (ห้ามใช้ตัวอักษรช้อย เพราะตำแหน่งสุ่ม) · ปกติแทรกก่อน ' — ' · ลงท้ายคีย์ด้วย > = ต่อท้ายทั้งช้อย
                     end=k[-1]=='>'; hit=[c for c,w in q['wrong'].items() if T(w).startswith(k[1:].rstrip('>'))]; assert len(hit)==1,(tab,n,k,hit); k=hit[0]
-                    w=q['wrong'][k];i=-1 if end else w.find(' — ');q['wrong'][k]=w[:i]+' '+t+w[i:] if i>0 else w+' '+t
+                    w=q['wrong'][k];i=-1 if end else w.find(' — ');q['wrong'][k]=J(w[:i],t)+w[i:] if i>0 else J(w,t)
                 elif k in('s+','v+'): q['variants' if k[0]=='v' else 'summary']+=t if isinstance(t,list) else [t]
                 elif k[0] in 'vs' and k[1:].isdigit(): L=q['variants' if k[0]=='v' else 'summary'];L[int(k[1:])]+=' '+t
                 elif k=='why': i=q[k].rfind(' · ในไฟล์');assert i>0,(tab,n);q[k]=q[k][:i]+' '+t+q[k][i:]
-                else: q[k]+=' '+t
+                else: q[k]=J(q[k],t)
     QB=[]
     for n in sorted(B.Q):
-        q=esc(B.Q[n]);e=[]
+        q=SP(esc(B.Q[n]));e=[]
         a=q['ans'];Lx=[len(x) for x in q['opts']]
         if len(set(q['opts']))!=5:e.append('opts')
         if Lx[a]>=max(Lx[i] for i in range(5) if i!=a):e.append(f'ช้อยถูกยาวสุด/เท่า {Lx}')
@@ -67,4 +73,6 @@ for tab in ('OSCE','MEQ'):
     if not bad:
         open(f'data_subspe/unit_R04-{tab}.js','w',encoding='utf-8').write(f'/* Unit round แบบเลือกตอบของแท็บ {tab} (tab:"{tab}" = เห็นเฉพาะแท็บนั้น ไม่ขึ้นใน Unit round MCQ) · ผู้ใช้สั่ง 27 ธ.ค. 2026 · แหล่งจริง parts/r04/{tab.lower()}_q*.py → python3 parts/r04/build.py */\nW.UNIT.push('+json.dumps(U,ensure_ascii=False)+');\n')
     d={};[d.__setitem__('ABCDE'[q['ans']],d.get('ABCDE'[q['ans']],0)+1) for q in QB];tot[tab]=(len(QB),d)
+
+if '-j' in sys.argv:[print(a+'|'+t) for a,t in JL]
 print(tot,'ผิด',bad);sys.exit(1 if bad else 0)

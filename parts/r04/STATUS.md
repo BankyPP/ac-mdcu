@@ -1,4 +1,7 @@
-# R04 OSCE + MEQ (2) — สถานะ (ผู้ใช้สั่ง 27 ธ.ค. 2026, code term, ให้จบในแชทเดียว)
-แผน: Round I/O R04 (types MEQ+OSCE) · Unit OSCE 100 (ชุดแรก 1–50 = ครบทุกหัวข้อรอบแรก) · Unit MEQ 150 · push ทุก 50 ข้อด้วย `bash parts/r04/ship.sh "ข้อความ"`
-ไฟล์ต้นฉบับ PDF ไม่อยู่ใน repo — รูปทุกหน้าอยู่ที่ img/r04_p<N>.jpg · ข้อความถอดครบใน notes_osce.py / notes_meq.py
-เขียนข้อ: ดู osce_q01.py เป็นแบบ (ช้อยถูกตัวแรกเสมอ) · เติมช่องสั้นใน *_fx.py ด้วยคีย์ '~ต้นข้อความ' ห้ามใช้ตัวอักษรช้อย
+# R04 OSCE + MEQ (2) — ครบแล้ว 27 ธ.ค. 2026
+- Resource R04 (แท็บ MEQ + OSCE) · Round I/O 16 หน้า: `io_1–io_5.py` → `python3 parts/r04/build_io.py` → `data_subspe/io.js`
+- Unit OSCE 100 ข้อ (`osce_q01–q09.py`) · Unit MEQ 150 ข้อ (`meq_q01–q12.py`) → `python3 parts/r04/build.py` → `data_subspe/unit_R04-{OSCE,MEQ}.js`
+- เติมช่องที่สั้น: `osce_fx.py`, `meq_fx.py` (คีย์อธิบายใน build.py) → ตรวจทุกครั้งด้วย `python3 parts/r04/fxview.py MEQ|OSCE [จากข้อ]`
+- `-j` ใน build.py = พิมพ์จุดที่ต่อข้อความติดกัน · `-v` = ความยาวรวมต่อข้อ
+- ส่งขึ้นเว็บ: `bash parts/r04/ship.sh "ข้อความ"` (ตรวจ → commit → rebase → build → push ราว 4 นาที)
+- เพิ่มข้อ: ต่อเลขข้อเดิมในไฟล์ใหม่ `<tab>_qNN.py` ห้ามแทรกหรือสลับเลข เพราะคะแนนผูกกับเลขข้อ · จำนวนรวมต่อแท็บลงท้าย -50 หรือ -00
