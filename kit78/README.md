@@ -5,6 +5,10 @@
 - `kit78/EXAMPLE_MAIN.json` = Subspe 78 RoB ข้อ 2 ใส่ตัวหนาครบทุกช่องแล้ว · ใช้กับทุกข้อใหม่ ทุกวอร์ด ทุกเว็บ ทั้งข้อสอบเก่าและ Unit
 - ด่าน `tools/style_gate.js` (ความยาว + ตัวหนาทุกช่อง) รันเองใน `explain_build.py` และ `build_site.py` → ข้อใหม่ที่ไม่ตรงขึ้นเว็บไม่ได้ · ข้อเก่าก่อน 26 ธ.ค. จำไว้ใน `tools/style_old.bin` ไม่บล็อก · ห้ามเติมไฟล์นี้หรือปิดด่านเพื่อให้ข้อใหม่ผ่าน
 
+## 🔗 ข้อคล้าย + Parallel Quiz ทุกข้อ ตั้งแต่แรก (ผู้ใช้สั่ง 26 ธ.ค. 2026 · ทวทว)
+- ลงข้อสอบเก่าชุดใหม่ (MCQ/MEQ/OSCE) เมื่อไร ต้องเทียบหาข้อคล้ายกับทุกปีในวอร์ดในรอบเดียวกัน แล้วใส่กลุ่มใน `<DIR>/dups.js` (MCQ) หรือ `<DIR>/mdups.js` (MEQ/OSCE) · Parallel Quiz ใช้ได้เองเมื่อมีลิงก์
+- ด่าน `tools/similar_gate.js` รันเองใน build_site.py: ข้อใหม่ที่ยังไม่เทียบ = build หยุด · ดูรายการ `--list <DIR>` · เทียบแล้วไม่มีจริง `--none <DIR> "<key>"` (ห้ามใช้ข้ามการเทียบ)
+
 ## แหล่งอ้างอิงตามวอร์ด
 - **OB-GYN MDCU → `kit78/REFS_OBGYN.md` (บังคับอ่าน)** · วอร์ดอื่น: guideline/textbook ล่าสุด (T) > สไลด์ (L) > resource (R) > โน้ต (N)
 
@@ -31,3 +35,6 @@
 ## Short answer (MEQ)
 MCQ ใช้ zq* + gate78 · short answer ใช้ `kit78/BRIEF_SA.md` + `dump_sa.js` + `gate_sa.py` → `parts/meqaudit/patch_sa_*.json` → `node parts/meqaudit/build_fixes.js` แล้ว commit `parts/meqaudit` กับ `data_<ward>/meq_fixes.js` เองก่อนรัน ship.sh (ship.sh ไม่ได้ add ให้)
 - MEQ แบบเคส: `kit78/BRIEF_CASE.md` + `dump_case.js` + `gate_case.py` (แพตช์ patch_sa_c*)
+
+## 🩹 แก้คำตอบ MEQ/OSCE ข้อเดิม (26 ธ.ค. 2026)
+ห้ามแก้ใน data ตรง ๆ → ใส่ `parts/station_fix/<DIR>/fix_NN.json` รูป `{"SET|Ro|ข้อ":{"title","stem","notes","imgAlt","subs":{"1":{"ans","exp","points","kw","crit"}}}}` แล้วรัน `python3 tools/station_explain_build.py <DIR>` · แก้ interp/why/opinion ในแพตช์ `parts/station_explain/` ให้ตรงกัน และย้ายข้อในกลุ่มข้อคล้าย (`mdups.js`) กับ `meq_hy_*.js` ถ้าโรคเปลี่ยน

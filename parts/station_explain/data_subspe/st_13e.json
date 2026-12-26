@@ -1,0 +1,176 @@
+{
+ "MDCU76|RoC|8": {
+  "interp": "ภาพอุปกรณ์ 5 ชิ้น คือ <b>Army-Navy retractor, curved Mayo scissors, trocar, Babcock clamp และ chest tube</b> ให้บอกชื่อและหน้าที่ทุกชิ้น คะแนนแบ่งเท่ากัน จึงต้องเขียน<b>ทั้งชื่อและการใช้ให้ครบ 10 ช่อง</b>",
+  "why": "แต่ละชิ้นมีจุดสังเกตเดียวที่พอ ใบแบนงอสองปลายและ<b>ช่องยาวกลางด้าม</b> = Army-Navy กรรไกรใบหนาปลายโค้งมน = <b>curved Mayo</b> ตัดเนื้อหนาเช่น fascia ท่อพลาสติกมีวาล์วที่หัว = trocar กันแก๊ส CO2 รั่วขณะสอดเครื่องมือ clamp ปลายมนเป็นวงมีช่อง = <b>Babcock</b> ซึ่งแรงกดกระจายจึงไม่ทำให้ลำไส้ฉีก สายใสยาวมีรูข้างและเส้นทึบรังสี = chest tube เส้นนี้ช่วยเช็กบน CXR ว่ารูสุดท้ายอยู่ในอก · ไฟล์จด Babcock ว่า <b>\"hold tubular structure of viscera atraumatically e.g. appendix\"</b> และ trocar เป็น working port",
+  "wrong": [
+   "<b>Senn retractor</b> แทน Army-Navy เพราะแหวกแผลเล็กเหมือนกัน แต่ Senn มีปลายหนึ่งเป็นสามง่ามและตัวเล็กกว่ามาก — จะถูกถ้าเป็นภาพ<b>ปลายเหมือนส้อมงอ</b> ใช้ในผ่าตัดมือหรือ excision ก้อนใต้ผิว",
+   "<b>Metzenbaum scissors</b> แทน Mayo เพราะปลายโค้งเหมือนกัน — จะถูกถ้าเป็นภาพ<b>ด้ามยาวกว่าใบมาก และใบเรียวบาง</b> ใช้เลาะเนื้อเยื่ออ่อนรอบหลอดเลือด ถ้าเอาไปตัด fascia หรือไหมจะทื่อ",
+   "<b>Allis clamp</b> แทน Babcock แต่ปลาย Allis มีฟันเล็กเรียงกัน กดเนื้อจนช้ำ — จะถูกถ้าเป็นการจับ<b>ขอบ fascia หรือเนื้อที่จะตัดออก</b> เช่น ขอบ hernia sac หรือผิวก้อน ไม่ใช่ลำไส้",
+   "<b>NG tube หรือสาย Foley</b> แทน chest tube เพราะเป็นท่อยาวเหมือนกัน — จะถูกถ้าเป็นภาพ<b>สายเล็กนิ่มมีขีดบอกความยาวหลายขีดและท้ายสองช่อง</b> (NG) หรือมีลูกโป่งที่ปลาย (Foley)"
+  ],
+  "trap": "บอกชื่อถูกแต่เขียนหน้าที่กว้าง เช่น \"ใช้ผ่าตัด\" หรือ \"ใช้จับ\" — ใส่<b>กริยา + เนื้อเยื่อ + ตัวอย่าง</b> เช่น <b>จับ appendix แบบไม่ช้ำใน appendectomy</b> และเติมคำว่า curved หน้า Mayo เพราะ straight ใช้ตัดไหม",
+  "summary": [
+   "แกน: <b>Army-Navy แหวก · Mayo ตัดหนา · trocar เปิดช่อง · Babcock จับนุ่ม · chest tube ระบายอก</b>",
+   "Mayo <b>โค้ง = เนื้อหนา/fascia · ตรง = ตัดไหม</b> · Metzenbaum = เลาะเนื้ออ่อน",
+   "Clamp: <b>Babcock ไม่มีเขี้ยว · Allis ฟันถี่ · Kocher เขี้ยวใหญ่</b> · Kelly/mosquito จับเส้นเลือด",
+   "Trocar: กล้อง 10–12 mm ที่สะดือ เครื่องมือ 5 mm · ใส่ port แรกด้วย <b>Hasson (open) หรือ Veress</b>",
+   "แรงดัน CO2 ในท้องราว <b>12–15 mmHg</b> · สูงเกินทำให้ venous return ลดและ hypercarbia",
+   "Chest tube: ลม 14–24 Fr · <b>เลือดหรือหนองข้น 28–32 Fr</b> · ต่อ water seal",
+   "สายทำงาน: น้ำใน water seal <b>ขยับตามหายใจ</b> · ปุดตลอด = ลมรั่ว · ไม่ขยับ = ตันหรือปอดขยายเต็ม"
+  ],
+  "mnemonic": "<b>\"ทหารแหวก–เมโยตัด–โทรคาร์เจาะ–บาบค็อกอุ้ม–เชสต์ระบาย\"</b>",
+  "guide": "Sabiston Textbook of Surgery 21st ed. (2022) บท Minimally Invasive Surgery; ATLS Student Course Manual 10th ed. (2018)",
+  "opinion": "<b>เห็นด้วยกับเฉลยในไฟล์ครบทั้ง 5 ชิ้น ความมั่นใจสูง</b> — รูปในไฟล์ชัดและตรงชื่อ ตอนสอบเขียน <b>curved Mayo</b> ให้เต็ม และถ้าไม่แน่ใจยี่ห้อ port ให้ตอบ laparoscopic trocar/port",
+  "variants": [
+   "จะตัดไหมที่ผูกแล้วในแผลลึก → <b>straight Mayo (suture) scissors</b>",
+   "เคยผ่าท้องกลางหลายครั้ง ต้องใส่ port แรก → <b>open Hasson technique</b> หรือเข้าที่ Palmer point",
+   "Hemothorax หลังรถชน ต้องเลือกขนาดสาย → <b>28–32 Fr ที่ 5th ICS</b> หน้าต่อ mid-axillary line",
+   "ใส่ trocar แล้ว BP ตก ท้องโป่ง มีเลือดออก → สงสัย <b>major vascular injury</b> เปลี่ยนเป็น laparotomy"
+  ]
+ },
+ "MDCU76|RoC|9": {
+  "interp": "เติมไหม A–E ลงในขั้นตอน <b>ซ่อมไส้เลื่อนขาหนีบ</b> 4 ชั้น พร้อมบอกเทคนิคเย็บผิว ชื่อ วัสดุ และคุณสมบัติครบ 5 เส้น คะแนนเยอะที่<b>ตารางคุณสมบัติ</b> แต่จุดคิดจริงคือการจับคู่กับแต่ละชั้น",
+  "why": "ผนังที่ซ่อมไส้เลื่อนต้องรับแรงดันท้องไปตลอด ไหมจึงต้อง<b>ไม่ละลายและเชื้อเกาะยาก = Prolene</b> ซึ่งเป็นวัสดุเดียวกับ mesh ส่วน external oblique aponeurosis เป็นชั้นปิดทับ รับแรงไม่มาก ใช้ <b>Vicryl</b> ได้ หลอดเลือดเล็กในไขมันต้องการปมแน่น จึงผูกด้วย <b>silk</b> และผิวหนังใช้ nylon เส้นเดี่ยวแบบ simple interrupted คุณสมบัติจำด้วยสามแกน คือ ละลายไหม ธรรมชาติหรือสังเคราะห์ และเส้นเดี่ยวหรือถัก ไหมธรรมชาติสลายด้วย proteolysis จึงอักเสบมากกว่า · ไฟล์ให้ชื่อและคุณสมบัติ A–E ครบ แต่<b>ไม่ได้เติมช่องว่าง</b> ส่วนนั้น Claude เติมเอง",
+  "wrong": [
+   "ซ่อม hernia ด้วย <b>Vicryl (A)</b> ซึ่งหมดแรงใน 3–4 สัปดาห์ก่อนแผลแข็งแรงเต็มที่ เสี่ยงกลับเป็น — จะถูกถ้าเป็น<b>ชั้น external oblique หรือ Scarpa fascia</b> ที่แค่ปิดคลุม ไม่ได้รับแรงหลัก",
+   "ผูก artery ด้วย <b>Prolene (D)</b> ซึ่งลื่นและคลายปมง่ายถ้าผูกไม่กี่ทบ — จะถูกถ้าเป็นการ<b>เย็บซ่อมผนังหลอดเลือด</b>แบบ continuous เช่น เย็บรอยฉีก femoral artery ด้วยเส้น 5-0",
+   "ปิดผิวหนังด้วย <b>catgut (B)</b> ซึ่งอักเสบมากและแรงหมดภายในไม่ถึงสัปดาห์ — จะถูกถ้าเป็น<b>เยื่อบุช่องปากหรือแผลฝีเย็บ</b> ที่หายไว รับแรงน้อย และตัดไหมลำบาก",
+   "จัด <b>silk เป็น absorbable</b> เพราะเป็นเส้นธรรมชาติเหมือน catgut ทั้งที่จัดเป็น non-absorbable แม้เสื่อมแรงในราว 1 ปี — จะถูกถ้าเป็น <b>catgut</b> ซึ่งทำจาก collagen ลำไส้แกะหรือวัว"
+  ],
+  "trap": "เขียนว่า <b>catgut เป็น multifilament</b> หรือ Prolene ทำจาก polyamide — จำคู่ที่สลับบ่อยสองคู่ คือ <b>nylon = polyamide, Prolene = polypropylene</b> และ catgut บิดเกลียวแต่ผิวเรียบจึงนับเป็น monofilament",
+  "summary": [
+   "แกน: <b>hernia = Prolene · external oblique = Vicryl · ผูกเส้นเลือด = silk · ผิว = nylon</b>",
+   "ละลาย: <b>catgut (ธรรมชาติ), Vicryl, Monocryl, PDS</b> · ไม่ละลาย: silk (ธรรมชาติ), nylon, Prolene",
+   "เส้นถัก: <b>Vicryl, silk</b> จับปมดีแต่เชื้อเกาะ · เส้นเดี่ยว: nylon, Prolene, PDS ลื่น ต้องผูกหลายทบ",
+   "สลาย: ธรรมชาติด้วย <b>proteolysis</b> (อักเสบมาก) · สังเคราะห์ด้วย <b>hydrolysis</b>",
+   "แรงเหลือ: plain catgut 7–10 วัน · chromic 2–3 สัปดาห์ · Vicryl 3–4 สัปดาห์ · <b>PDS 6 สัปดาห์</b>",
+   "Lichtenstein: mesh เย็บกับ <b>inguinal ligament ด้วย Prolene 2-0</b> แบบไม่ตึง กลับเป็นต่ำกว่าเย็บชนกล้ามเนื้อ",
+   "ระวังเส้นประสาท: <b>ilioinguinal, iliohypogastric, genital branch</b> ถูกเย็บติดแล้วปวดเรื้อรัง"
+  ],
+  "mnemonic": "<b>\"โปรซ่อม วิปิด ซิลค์ผูก ไนหนัง แคทละลาย\"</b> (D–A–E–C, เหลือ B)",
+  "guide": "HerniaSurge International Guidelines for Groin Hernia Management 2018; Sabiston Textbook of Surgery 21st ed. (2022)",
+  "opinion": "<b>เห็นด้วยกับชื่อและคุณสมบัติในไฟล์ ความมั่นใจสูง</b> · ส่วนการเติมช่องว่าง<b>ไฟล์ไม่มีเฉลย Claude เติมเอง ความมั่นใจปานกลาง</b> เพราะการผูก artery ใช้ <b>Vicryl หรือ catgut</b> ก็ได้ ตอนสอบเลือก silk จะไม่ซ้ำชั้นอื่น",
+  "variants": [
+   "ไส้เลื่อนขาดเลือดและต้องตัดลำไส้ แผลปนเปื้อนมาก → <b>ซ่อมด้วยไหม (Shouldice/Bassini)</b> เลี่ยง mesh สังเคราะห์",
+   "หญิงก้อนใต้ inguinal ligament → <b>femoral hernia</b> ซ่อมแบบ preperitoneal",
+   "ปวดแสบขาหนีบหลังผ่า 4 เดือน เคาะแล้วแปลบ → <b>ilioinguinal nerve entrapment</b>",
+   "ปิดผิวขาหนีบไม่อยากให้กลับมาตัดไหม → <b>Monocryl 4-0 subcuticular</b>"
+  ]
+ },
+ "MDCU76|RoC|10": {
+  "interp": "ชาย 20 ปี นิ้วหัวแม่เท้าบวมแดงเจ็บรอบเล็บ = <b>ingrown toenail ร่วมกับ acute paronychia</b> ถามโรค สาเหตุสำคัญ 2 ข้อ และการรักษา คะแนนอยู่ที่สาเหตุสองข้อที่แก้ได้ คือ <b>ตัดเล็บผิดและรองเท้าคับ</b>",
+  "why": "เมื่อตัดมุมเล็บโค้งหรือสั้น เนื้อข้างเล็บจะปูดขึ้นมาแทน พอเล็บงอกขอบคมจึง<b>แทงเข้า lateral nail fold</b> รองเท้าหัวแคบบีบเนื้อเข้าหาเล็บซ้ำทุกก้าว ผิวเปิดแล้วเชื้อเข้า มักเป็น <i>S. aureus</i> จึงบวมแดงและเป็นหนอง การแช่น้ำอุ่นและยกขอบเล็บช่วยเมื่อเพิ่งเริ่ม ถ้ามีหนองต้องระบาย ถ้าเป็นซ้ำต้อง<b>ตัดเล็บบางส่วนและทำลาย matrix ด้วย phenol</b> ไม่ให้ขอบนั้นงอกอีก · ไฟล์จด <b>Paronychia</b> สาเหตุ \"ตัดเล็บผิด, ใส่รองเท้าผิด\" และรักษาด้วย <b>warm soak 3–4 ครั้งต่อวัน, oral ATB, I&amp;D, remove nail</b>",
+  "wrong": [
+   "<b>Subungual hematoma</b> ปวดตุบใต้เล็บเพราะเลือดขัง เล็บเป็นสีม่วงดำ ขอบเล็บไม่บวมเป็นหนอง — จะถูกถ้าเป็นคน<b>ของหล่นใส่นิ้วเท้า 2 ชั่วโมงก่อน</b> ซึ่งเจาะเล็บระบายเลือด (trephination)",
+   "<b>Felon</b> คือหนองในเนื้อปลายนิ้วด้านที่จับของ ไม่ใช่ข้างเล็บ พบที่นิ้วมือมากกว่า — จะถูกถ้าเป็นคนถูกหนามตำ<b>ปลายนิ้วชี้ด้าน pulp ตึงแข็งปวดมาก</b> ซึ่งต้องกรีดระบาย",
+   "<b>Acute gout</b> บวมแดงเจ็บที่หัวแม่เท้าเหมือนกัน แต่เป็นที่ข้อ MTP ไม่ใช่ขอบเล็บ — จะถูกถ้าเป็นชาย 50 ปี ดื่มเบียร์แล้ว<b>ปวดโคนนิ้วทันทีกลางคืน</b> เจาะข้อพบ urate crystal",
+   "<b>ถอดเล็บทั้งแผ่นอย่างเดียว</b> หายเร็วแต่เล็บงอกกลับมาแทงที่เดิมบ่อย — จะถูกถ้าเป็น<b>หนองเซาะใต้เล็บเต็มแผ่น</b> จนเล็บลอย หรือเล็บหนาผิดรูปจากเชื้อราที่เจ็บทั้งเล็บ"
+  ],
+  "trap": "ตอบสาเหตุเป็น \"ติดเชื้อแบคทีเรีย\" ซึ่งเป็นผลตามมา ไม่ใช่ต้นเหตุ — ตอบ<b>พฤติกรรมสองอย่าง</b> และปิดท้ายการรักษาด้วยคำแนะนำ <b>ตัดเล็บตรงขวาง ใส่รองเท้าหัวกว้าง</b> ซึ่งมักเป็นคะแนนแถม",
+  "summary": [
+   "แกน: <b>ingrown toenail (onychocryptosis) + paronychia</b> ที่ lateral nail fold นิ้วหัวแม่เท้า",
+   "สาเหตุหลัก: <b>ตัดมุมเล็บโค้งสั้น · รองเท้าคับหัวแคบ</b> · เสริม: เหงื่อมาก กีฬา เล็บโค้งผิดรูป",
+   "Stage I บวมแดง → <b>แช่น้ำอุ่น ยกขอบเล็บด้วยสำลี</b> · II หนอง · III granulation และ nail fold หนา",
+   "ฝี → <b>ระบายหนองที่ nail fold ใต้ digital block</b> · ให้ cloxacillin/cephalexin เมื่อมี cellulitis",
+   "Stage II–III หรือเป็นซ้ำ → <b>partial nail avulsion + phenol matricectomy</b>",
+   "Digital block: <b>lidocaine 1–2% สองข้างโคนนิ้ว 2–4 mL</b> แล้วรัดโคนนิ้วสั้น ๆ ห้ามเลือด",
+   "เบาหวานหรือชีพจรเท้าหาย: <b>ตรวจ ABI ก่อนตัดเล็บ</b> เพราะแผลอาจไม่หาย"
+  ],
+  "mnemonic": "<b>\"ตัดตรง ใส่กว้าง แช่อุ่น ถ้าซ้ำตัดข้างจี้โคน\"</b>",
+  "guide": "American Family Physician: Ingrown Toenail Management 2019; Sabiston Textbook of Surgery 21st ed. (2022)",
+  "opinion": "<b>เห็นด้วยกับเฉลยในไฟล์ ความมั่นใจสูง</b> — ไฟล์ตอบ Paronychia ซึ่งถูกในแง่การติดเชื้อ แต่ลักษณะในรูปเข้ากับ<b>ingrown toenail ที่มี paronychia</b> ให้เขียนทั้งสองคำ (ภาพบวมเด่นที่โคนเล็บด้วย) และระบุ<b>partial nail avulsion</b>แทนคำว่า remove nail",
+  "variants": [
+   "แม่บ้านล้างจาน ขอบเล็บมือบวมเรื้อรัง 3 เดือน ไม่มีหนอง → <b>chronic paronychia</b> เลี่ยงน้ำ + topical steroid",
+   "เด็กดูดนิ้ว ตุ่มน้ำใสเจ็บข้างเล็บ → <b>herpetic whitlow</b> ห้ามกรีด",
+   "เบาหวาน แผลข้างเล็บเรื้อรัง แหย่ถึงกระดูก → <b>osteomyelitis</b> ส่งฟิล์ม/MRI",
+   "ก้อนแดงเลือดออกง่ายข้างเล็บ โตใน 2 สัปดาห์ → <b>pyogenic granuloma</b> ตัดออกแล้วจี้ฐาน"
+  ]
+ },
+ "MDCU76|RoC|11": {
+  "interp": "ชาย 30 กว่าปี ไข้และ<b>แผลดำที่ถุงอัณฑะ</b> = <b>Fournier gangrene</b> ถามโรคกับการรักษา คะแนนอยู่ที่บอกว่าเป็น necrotizing fasciitis และสั่ง<b>ผ่าตัด debridement ฉุกเฉิน</b>คู่กับยาคลุมกว้าง",
+  "why": "เชื้อผสมจากทวารหนัก ทางเดินปัสสาวะ หรือผิวหนังลามตาม <b>dartos → Colles → Scarpa fascia</b> ซึ่งต่อเนื่องกัน จึงขึ้นหน้าท้องได้ในไม่กี่ชั่วโมง หลอดเลือดเล็กอุดตันทำให้ผิวดำและยาเข้าไม่ถึง ต้องตัดเนื้อตายออกจนถึงขอบที่เลือดออก อัณฑะมักรอดเพราะเลือดมาจาก <b>testicular artery จาก aorta</b> ไม่ใช่ผิวถุง จึงเก็บไว้ในถุงใต้ผิวต้นขาได้ · ไฟล์จดว่า necrotizing fasciitis of external genitalia ลามไป <b>anterior abdominal wall และ gluteal muscles</b> รักษาด้วย <b>\"emergency radical debridement + ATB\"</b> พร้อม preservation of testes",
+  "wrong": [
+   "<b>Testicular torsion</b> เจ็บอัณฑะทันที อัณฑะยกสูง ผิวถุงไม่ดำและไม่มีไข้ — จะถูกถ้าเป็นเด็กชาย 14 ปี <b>cremasteric reflex หาย</b> อาเจียน ซึ่งต้อง explore ภายใน 6 ชั่วโมง",
+   "<b>Epididymo-orchitis</b> บวมแดง ไข้ แต่เจ็บที่ epididymis ยกอัณฑะแล้วดีขึ้น และผิวไม่ตาย — จะถูกถ้าเป็นชาย 24 ปี <b>มีหนองจาก urethra</b> ให้ ceftriaxone + doxycycline",
+   "<b>Scrotal abscess</b> เป็นก้อนนุ่มขอบเขตชัด รักษาด้วย I&amp;D พอ — จะถูกถ้าเป็นก้อน fluctuation <b>เล็กกว่า 3 cm ไม่มี crepitus</b> ผิวรอบไม่ม่วง และ vital signs คงที่",
+   "<b>ให้ยาแล้วรอ CT</b> เมื่อผิวดำและไข้ชัดแล้ว ทุกชั่วโมงที่ช้าทำให้ตายเพิ่ม — จะถูกถ้าเป็นผู้ป่วยอาการคงที่ที่<b>การตรวจยังไม่ชัด</b> และ CT ทำได้ทันทีเพื่อหาลมหรือฝีในอุ้งเชิงกราน"
+  ],
+  "trap": "เขียน \"debridement + ATB\" แต่<b>ลืมหาต้นตอ</b>และลืมบอกว่าทำซ้ำ — เติม <b>ตรวจ anorectum/urethra, second look 24–48 ชั่วโมง</b> และ diverting colostomy หรือ suprapubic cystostomy เมื่ออุจจาระหรือปัสสาวะปนแผล",
+  "summary": [
+   "แกน: <b>Fournier = necrotizing fasciitis ของ perineum/scrotum</b> ผ่าตัดฉุกเฉินทุกราย ไม่รอผลเพาะเชื้อ",
+   "เสี่ยง: <b>เบาหวาน สุรา ภูมิต่ำ อ้วน</b> · ต้นตอ: perianal abscess, urethral stricture, แผลผิวหนัง",
+   "สัญญาณ: <b>ปวดเกินตา crepitus ผิวม่วงดำ กลิ่นเหม็น sepsis</b> · CT/ฟิล์มเห็นลมใต้ผิว",
+   "ยา: <b>piperacillin-tazobactam หรือ carbapenem + vancomycin + clindamycin</b>",
+   "ร่วมกัน: น้ำเกลือ 30 mL/kg, เพาะเชื้อ, <b>คุมน้ำตาล, tetanus</b>, Foley, ICU",
+   "ผ่า: ตัดจนถึงเนื้อที่เลือดออก · <b>second look 24–48 ชั่วโมง</b> · อัณฑะไว้ใน thigh pouch",
+   "หลังแผลสะอาด: NPWT → <b>skin graft หรือ flap</b> · อัตราตายราว 20–40% ประเมินด้วย FGSI"
+  ],
+  "mnemonic": "<b>\"ถุงดำ = มีด น้ำ ยา หาต้นตอ ดูซ้ำ\"</b>",
+  "guide": "WSES-AAST Guidelines on Anorectal Emergencies 2021; Campbell-Walsh-Wein Urology 12th ed. (2020); IDSA SSTI Guidelines 2014",
+  "opinion": "<b>เห็นด้วยกับเฉลยในไฟล์ ความมั่นใจสูง</b> — ชุดยา cipro + clinda + metro ในไฟล์เป็นสูตรเก่า ปัจจุบันใช้ <b>piperacillin-tazobactam หรือ carbapenem</b> เป็นแกน ส่วน hyperbaric oxygen กับ IVIG เป็นตัวเสริม ห้ามทำให้ผ่าช้า",
+  "variants": [
+   "เบาหวานกิน empagliflozin ปวดบวม perineum ไข้ → <b>หยุด SGLT2 inhibitor</b> และผ่าตัดด่วน",
+   "แผลลามรอบทวาร sphincter เสีย อุจจาระปนแผล → <b>diverting colostomy</b>",
+   "ต้นตอเป็น urethral stricture ปัสสาวะรั่วใต้ผิว → <b>suprapubic cystostomy</b>",
+   "สัปดาห์ที่ 3 แผลแดงสะอาด เสียผิวถุงอัณฑะครึ่งหนึ่ง → <b>split-thickness skin graft แบบ mesh</b>"
+  ]
+ },
+ "MDCU76|RoC|12": {
+  "interp": "ภาพ<b>แผลขอบนูนแดงมีฝ้าขาวขรุขระที่ glans ใกล้ corona</b> = สงสัย <b>penile squamous cell carcinoma</b> ถามโรคและ surgical management ซึ่งต้องตอบสองจังหวะ คือ ตัดชิ้นเนื้อยืนยัน แล้วผ่าตามระยะ",
+  "why": "มะเร็งองคชาตเกือบทั้งหมดเป็น SCC เกิดจากการอักเสบเรื้อรังใต้หนังหุ้มที่ปิดไม่ได้ (<b>phimosis</b>) smegma, <b>HPV 16</b>, lichen sclerosus และบุหรี่ แผลเรื้อรังที่ glans แยกจากการติดเชื้อด้วยตาไม่ได้ จึงต้อง<b>biopsy ให้ลึกพอดูการลุกลาม</b>ก่อนตัดอวัยวะ แล้วเลือกผ่าให้เหลืออวัยวะมากที่สุดที่ขอบปลอดมะเร็ง ก้อนกระจายไปต่อมขาหนีบก่อนเสมอ <b>สถานะ inguinal node เป็นตัวพยากรณ์สำคัญที่สุด</b> · ไฟล์จดแค่ <b>\"Dx Penile tumor · Tx Incisional Bx\"</b> จึงได้ขั้นแรก ยังไม่ถึงการผ่ารักษา",
+  "wrong": [
+   "<b>Chancre (primary syphilis)</b> เป็นแผลเดี่ยวขอบแข็ง พื้นสะอาด ไม่เจ็บ หายเองใน 3–6 สัปดาห์ — จะถูกถ้าเป็นชาย 25 ปี <b>มีเพศสัมพันธ์เสี่ยง 3 สัปดาห์ก่อน</b> dark-field พบเชื้อ ให้ benzathine penicillin",
+   "<b>Condyloma acuminata</b> เป็นติ่งนุ่มหลายตุ่มแบบดอกกะหล่ำ ไม่เป็นแผลกัดลึก — จะถูกถ้าเป็นชายหนุ่ม<b>หูดเล็กหลายตุ่มที่ corona และ shaft</b> ผิวไม่แตก ใช้ยาทาหรือ cryotherapy",
+   "<b>Balanitis จาก Candida</b> แดงทั่ว มีฝ้าขาวเช็ดออกและคัน ไม่มีขอบแผลนูน — จะถูกถ้าเป็นคนเบาหวานคุมไม่ดี <b>หายด้วย topical clotrimazole ใน 1–2 สัปดาห์</b>",
+   "<b>Total penectomy ทันที</b>โดยไม่มีผลชิ้นเนื้อ เสียอวัยวะโดยอาจไม่จำเป็น — จะถูกถ้าเป็นก้อนที่<b>ยืนยัน SCC แล้วและลามถึงโคน</b> จนเหลือตอไม่พอยืนปัสสาวะ ต้องทำ perineal urethrostomy"
+  ],
+  "trap": "เขียนแค่ \"biopsy\" ทั้งที่ข้อถาม <b>surgical management</b> หรือเขียน partial penectomy โดยไม่มีผลชิ้นเนื้อ — ตอบสามบรรทัด คือ <b>biopsy → ผ่าก้อนตามระยะ → จัดการ inguinal lymph node</b>",
+  "summary": [
+   "แกน: <b>แผล/ก้อนเรื้อรังที่ glans ในคนไม่ขลิบ = SCC จนกว่า biopsy จะบอกอย่างอื่น</b>",
+   "เสี่ยง: <b>phimosis, HPV 16/18, lichen sclerosus, บุหรี่</b> · ขลิบตั้งแต่เด็กลดความเสี่ยง",
+   "Tis/Ta: <b>topical 5-FU/imiquimod, laser, glans resurfacing</b>",
+   "T1–T2 ที่ glans: <b>wide local excision หรือ glansectomy</b> · margin ไม่กี่ mm พอถ้าปลอดเนื้องอก",
+   "ลาม corpora หรือ shaft: <b>partial penectomy</b> เหลือตอราว 2–3 cm · ไม่พอ → total + perineal urethrostomy",
+   "ต่อมคลำไม่ได้แต่เสี่ยง (T1b ขึ้นไป): <b>dynamic sentinel node biopsy</b> หรือ modified dissection",
+   "ต่อมคลำได้: FNA/biopsy → <b>inguinal lymphadenectomy</b> · ก้อนใหญ่ติดแน่นให้ chemo ก่อน"
+  ],
+  "mnemonic": "<b>\"เจาะก่อน ตัดพอดี ตามต่อมขาหนีบ\"</b>",
+  "guide": "EAU-ASCO Collaborative Guidelines on Penile Cancer 2023; Campbell-Walsh-Wein Urology 12th ed. (2020)",
+  "opinion": "เห็นด้วยกับ penile tumor และ biopsy เป็นขั้นแรก แต่<b>ไม่เห็นด้วยบางส่วนกับคีย์ที่หยุดแค่ incisional biopsy</b> เพราะนั่นเป็นการวินิจฉัย การผ่ารักษาคือ glansectomy หรือ partial penectomy ตามขนาดและระยะ พร้อมประเมินต่อมขาหนีบ · <b>ความมั่นใจปานกลาง</b> เพราะวินิจฉัยจากภาพเดียว ตอนสอบเขียน biopsy ก่อนแล้วต่อด้วยการผ่าตามระยะ",
+  "variants": [
+   "ปื้นแดงกำมะหยี่ขอบชัดที่ glans biopsy เป็น CIS → <b>erythroplasia of Queyrat</b> ใช้ topical 5-FU",
+   "SCC T2 คลำต่อมขาหนีบซ้ายโต 2 cm → <b>FNA แล้ว inguinal lymphadenectomy</b>",
+   "ชาย 60 ปี หนังหุ้มเปิดไม่ได้ มีหนองกลิ่นเหม็นและก้อนข้างใน → <b>dorsal slit/ขลิบ + biopsy</b>",
+   "แผลซีดขาวตีบที่หนังหุ้มและ meatus → <b>lichen sclerosus (BXO)</b> ให้ clobetasol"
+  ]
+ },
+ "MDCU76|RoC|MEQ 1": {
+  "interp": "ปวดท้องหลังมื้อมัน 1 สัปดาห์ เคยเป็นเมื่อเดือนก่อน ภาพ ultrasound ถุงน้ำดีผนังหนามีตะกอนในโพรง = <b>acute calculous cholecystitis</b> ถามบรรยายภาพ โรค และการรักษา จุดคะแนนคือ <b>ตัวเลขความหนาผนัง</b>",
+  "why": "นิ่วติดที่ cystic duct ครั้งแรกหลุดเองเป็น biliary colic ครั้งนี้ติดนานจนถุงน้ำดีบวม ผนังหนา และมีน้ำรอบถุง จึงปวดต่อเนื่องหลายวัน ภาพที่ต้องเขียนคือ <b>ผนังตั้งแต่ 4 mm</b> ตาม TG18, pericholecystic fluid และนิ่วซึ่งเป็นจุดสว่างมีเงาดำ ส่วน sludge สว่างแต่ไม่มีเงา การรักษาที่ตัดต้นเหตุคือ <b>laparoscopic cholecystectomy ในการนอนครั้งนี้</b> เพราะรอไว้แล้วกลับมาเป็นซ้ำหรือเกิด gangrene ได้ · ไฟล์จด <b>\"pericholecystic fluid, thickened wall (&gt;3 mm), bile sludge, gallbladder stone\"</b> แล้วลง acute cholecystitis และ LC",
+  "wrong": [
+   "<b>Biliary colic</b> ปวดหลังอาหารมันเหมือนกัน แต่หายใน 6 ชั่วโมงและผนังถุงน้ำดีปกติ — จะถูกถ้าเป็นหญิง 40 ปี <b>ปวด 2 ชั่วโมงแล้วหายสนิท</b> ไม่มีไข้ ultrasound เห็นแค่นิ่ว ซึ่งนัดผ่าตัดได้",
+   "<b>Acute cholangitis</b> มีไข้ เหลือง หนาวสั่น ท่อน้ำดีโป่ง — จะถูกถ้าเป็นคน<b>ตาเหลือง bilirubin 6 mg/dL CBD 12 mm</b> ซึ่งต้องให้ยาและระบายทาง ERCP ก่อนคิดเรื่องถุงน้ำดี",
+   "<b>Acute pancreatitis</b> ปวดลิ้นปี่ทะลุหลังหลังมื้อมัน — จะถูกถ้าเป็นคนที่ <b>lipase เกิน 3 เท่า</b> ปวดน้อยลงเมื่อนั่งโน้มตัว และภาพถุงน้ำดีผนังไม่หนา",
+   "<b>ให้ยาแล้วนัดผ่าอีก 6 สัปดาห์</b>เป็นแผนหลัก ทั้งที่การผ่าเร็วลดวันนอนและการกลับมาซ้ำ — จะถูกถ้าเป็นผู้ป่วย<b>เสี่ยงสูงมากที่ใส่ cholecystostomy ระบายแล้ว</b> และรออาการนิ่ง"
+  ],
+  "trap": "บรรยายภาพว่า \"เห็นนิ่ว\" อย่างเดียวจะแยกจาก biliary colic ไม่ได้ — ต้องมี<b>สัญญาณอักเสบอย่างน้อยหนึ่งอย่าง</b> คือ ผนังหนา น้ำรอบถุง หรือ <b>sonographic Murphy</b> และแยกเงาดำของนิ่วจาก sludge",
+  "summary": [
+   "แกน: <b>ปวด RUQ ต่อเนื่องเกิน 6 ชั่วโมง + ผนังหนา + นิ่ว = acute cholecystitis</b>",
+   "US: <b>ผนัง ≥4 mm (TG18; TG13 ใช้ ≥5 mm)</b>, น้ำรอบถุง, ถุงโป่ง 8×4 cm, sonographic Murphy",
+   "TG18 วินิจฉัยแน่: <b>A อาการเฉพาะที่ + B อักเสบทั่วตัว + C ภาพเข้าได้</b>",
+   "Grade: I เล็กน้อย · <b>II WBC เกิน 18,000, คลำก้อน, เกิน 72 ชั่วโมง</b> · III อวัยวะล้มเหลว",
+   "เริ่ม: NPO, IV fluid, ยาแก้ปวด, <b>ceftriaxone + metronidazole</b> และขอ LFT, WBC, lipase",
+   "ผ่า: <b>early LC</b> ยิ่งเร็วยิ่งดี · เสี่ยงผ่าไม่ไหว → percutaneous cholecystostomy",
+   "ในห้องผ่า: ต้องเห็น <b>critical view of safety</b> ก่อน clip · ไม่เห็นให้ subtotal cholecystectomy"
+  ],
+  "mnemonic": "<b>\"หนา–น้ำ–นิ่ว–เจ็บใต้หัว\"</b> = 4 อย่างที่ต้องหาใน US ถุงน้ำดี",
+  "guide": "Tokyo Guidelines 2018 (TG18) for Acute Cholecystitis; WSES Guidelines for Acute Calculus Cholecystitis 2020",
+  "opinion": "<b>เห็นด้วยกับเฉลยในไฟล์ ความมั่นใจสูง</b> · ตรวจคีย์ 22 พ.ย. 2026: ไฟล์เขียนผนังเกิน 3 mm แต่ <b>TG18 ใช้ ≥4 mm</b> (TG13 ใช้ ≥5 mm) ถ้าเขียนตัวเลขให้<b>ระบุชื่อแนวทาง</b>กำกับ · ผู้จดเองไม่แน่ใจว่าก้อนในภาพเป็นนิ่ว",
+  "variants": [
+   "ผู้ป่วย ICU แผลไหม้ ไข้ ถุงน้ำดีโป่งผนังหนา ไม่มีนิ่ว → <b>acalculous cholecystitis</b>",
+   "เบาหวาน 65 ปี เห็นลมในผนังถุงน้ำดี → <b>emphysematous cholecystitis</b> ผ่าด่วน",
+   "หลังปวดเป็นสัปดาห์ เหลืองเล็กน้อย นิ่วใหญ่กดท่อตับร่วม → <b>Mirizzi syndrome</b>",
+   "ชาย 82 ปี grade III บน vasopressor → <b>percutaneous cholecystostomy</b> และยาฆ่าเชื้อ"
+  ]
+ }
+}

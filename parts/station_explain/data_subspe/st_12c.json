@@ -1,0 +1,234 @@
+{
+ "MDCU77|RoC|8": {
+  "interp": "ภาพส่องกล้องทางปากกับชุดทดสอบที่เปลี่ยนเป็นสีชมพูแดง = <b>EGD ตามด้วย rapid urease test ผลบวก</b> ถามสี่อย่างคือ <b>หัตถการและอวัยวะ ข้อบ่งชี้ 2 ข้อ สารที่ตรวจ และการแปลผลพร้อมการรักษา</b>",
+  "why": "EGD สอดกล้องผ่านปากไปดู <b>esophagus, stomach และ duodenum ถึงส่วนที่ 2</b> และตัดชิ้นเนื้อได้ในคราวเดียว ชิ้นเนื้อจาก antrum ใส่ในวุ้นที่มี urea ถ้ามี H. pylori เอนไซม์ <b>urease</b> จะย่อย urea เป็น ammonia ทำให้ pH สูงขึ้น สีเปลี่ยนจากเหลืองเป็นชมพูแดง = <b>ผลบวก</b> ต้องกำจัดเชื้อเพราะเป็นสาเหตุของแผลซ้ำและ gastric cancer ปัจจุบันเชื้อดื้อ clarithromycin มากขึ้น จึงเลือก <b>bismuth quadruple 14 วัน</b> เป็นตัวแรก · Key 77C เขียน <b>\"triple therapy (amoxicillin, clarithromycin, PPI)\"</b> และข้อบ่งชี้ Upper GI bleeding, dysphagia",
+  "wrong": [
+   "ตอบสารที่ตรวจว่า <b>\"H. pylori\"</b> หรือ \"ammonia\" — ชุดนี้ตรวจกิจกรรมของเอนไซม์ <b>urease</b> จะถูกถ้าเป็น <b>stool antigen test</b> ซึ่งจับโปรตีนของเชื้อโดยตรงจากอุจจาระ",
+   "แปลผลว่า <b>ผลลบ ไม่มีเชื้อ</b> เพราะเห็นสีเหลืองบางส่วน — จะถูกถ้าวุ้น<b>คงสีเหลืองทั้งช่องครบ 24 ชั่วโมง</b> แต่ในคนที่กิน PPI หรือเพิ่งมีเลือดออกอาจเป็นลบลวง ต้องตรวจซ้ำด้วยวิธีอื่น",
+   "รักษาด้วย <b>PPI อย่างเดียว</b> แผลหายแต่เชื้อยังอยู่จึงเป็นซ้ำ — จะถูกถ้าเป็นแผลจาก <b>NSAID ที่ตรวจไม่พบเชื้อ</b>ด้วยสองวิธี ให้หยุดยาแก้ปวดและให้ PPI 8 สัปดาห์",
+   "ตอบหัตถการเป็น <b>colonoscopy</b> หรือ ERCP — จะถูกถ้าเป็นภาพกล้องเข้าทางทวารไปถึง <b>cecum</b> ในคนถ่ายเป็นเลือดสด หรือกล้องมองข้างที่ฉีดสีเข้า <b>ampulla of Vater</b>"
+  ],
+  "trap": "เขียนอวัยวะแค่ \"กระเพาะ\" ทั้งที่ชื่อหัตถการบอกสามอวัยวะ — เขียนครบ <b>esophagus, stomach, duodenum (D2)</b> และข้อรักษาให้มี<b>ชื่อยาครบ ระยะเวลา 14 วัน และการตรวจยืนยันหลังรักษา</b>",
+  "summary": [
+   "แกน: <b>เหลือง → ชมพูแดง = urease บวก = มี H. pylori → กำจัดเชื้อ 14 วัน</b>",
+   "ข้อบ่งชี้ EGD: <b>upper GI bleeding, dysphagia, dyspepsia ที่มี alarm features</b>, ติดตาม varices/Barrett",
+   "Alarm features: <b>อายุเกิน 50–60 ปี น้ำหนักลด ซีด กลืนลำบาก อาเจียนต่อเนื่อง คลำก้อน</b>",
+   "Bismuth quadruple: <b>PPI + bismuth + tetracycline + metronidazole</b> 14 วัน ใช้ได้แม้ไม่รู้ผลดื้อยา",
+   "Clarithromycin triple ใช้เมื่อ<b>รู้ว่าเชื้อไวต่อ clarithromycin</b>เท่านั้น · แพ้ penicillin ใช้ quadruple ได้",
+   "Test of cure: <b>urea breath test หรือ stool antigen อย่างน้อย 4 สัปดาห์</b>หลังจบยา หยุด PPI 2 สัปดาห์",
+   "ผลลบลวง: <b>PPI, antibiotic, bismuth, เลือดออกเฉียบพลัน</b> และ serology ใช้ยืนยันว่าหายไม่ได้"
+  ],
+  "mnemonic": "<b>\"ชมพู = พบเชื้อ\"</b> · quadruple = <b>\"P-B-T-M\"</b>: PPI, Bismuth, Tetracycline, Metronidazole",
+  "guide": "Maastricht VI/Florence Consensus Report 2022; ACG Clinical Guideline: Treatment of Helicobacter pylori Infection 2024",
+  "opinion": "เห็นด้วยกับคีย์เรื่อง EGD, urease และผลบวก <b>ความมั่นใจสูง</b> แต่<b>ไม่เห็นด้วยกับสูตรยาในคีย์</b>ที่ให้ triple therapy เป็นหลัก เพราะ Maastricht VI 2022 และ ACG 2024 ให้ <b>bismuth quadruple 14 วัน</b>เป็นตัวแรกเมื่อไม่รู้ความไวต่อ clarithromycin · ตอนสอบเขียน quadruple ก่อน แล้ววงเล็บ triple เป็นทางเลือกเมื่อเชื้อไวต่อยา",
+  "variants": [
+   "รักษาครบ 14 วันแล้ว breath test ยังบวก เดิมใช้ clarithromycin → <b>bismuth quadruple</b>",
+   "เลือดออกจากแผล rapid urease ลบ → <b>ตรวจซ้ำด้วยวิธีอื่น</b>ภายหลัง เพราะลบลวงสูง",
+   "แผลกระเพาะหลังรักษา 8 สัปดาห์ → <b>ส่องกล้องซ้ำ + biopsy</b> ตัด gastric cancer",
+   "ชิ้นเนื้อเป็น gastric MALT lymphoma ระยะต้น เชื้อบวก → <b>กำจัด H. pylori ก่อน</b>"
+  ]
+ },
+ "MDCU77|RoD|MEQ 5": {
+  "interp": "ทารกชายอายุ 6 เดือนถุงอัณฑะซ้ายโต ถามสามอย่างคือ<b>การตรวจร่างกายที่ช่วยวินิจฉัย การรักษาที่หายขาด และอายุที่ผ่า</b> แกนคือแยก <b>hydrocele กับ inguinal hernia</b> ให้ได้ที่ข้างเตียง",
+  "why": "Processus vaginalis ที่ปิดไม่สนิททำให้น้ำในช่องท้องไหลลงมาขังรอบอัณฑะ ก้อนจึงเป็นน้ำล้วนอยู่ใต้ขาหนีบ ตรวจได้ว่า <b>get above the mass ได้</b>เพราะไม่ต่อขึ้นไปในขาหนีบ และ <b>transillumination ผ่าน</b>เพราะไม่มีลำไส้ ทารกส่วนใหญ่ปิดเองภายใน 1–2 ปีจึงรอได้ ถ้าไม่หาย ปัญหาคือช่องที่ยังเปิด ไม่ใช่ถุงน้ำ จึงต้อง<b>เข้าทางขาหนีบแล้วผูก processus vaginalis สูงถึง internal ring</b> · Key 77D เขียน <b>\"Get above mass test, transillumination test\"</b> การรักษา hydrocelectomy และอายุ <b>1–2 yrs</b>",
+  "wrong": [
+   "<b>Indirect inguinal hernia</b> ก้อนต่อขึ้นไปถึงขาหนีบ get above ไม่ได้ และดันกลับแล้วมีเสียงครืด — จะถูกถ้าเป็นทารกที่ก้อน<b>โผล่ตอนร้อง หายตอนหลับ</b> ซึ่งต้องผ่าโดยเร็วไม่รอ 1 ปี",
+   "<b>Testicular tumor</b> ก้อนแข็ง ไม่เจ็บ ส่องไฟไม่ผ่าน คลำแยกจากอัณฑะไม่ได้ — จะถูกถ้าเป็นเด็กอายุ 1 ปี <b>AFP สูง</b> ultrasound เห็นก้อนตันในอัณฑะ นึกถึง yolk sac tumor",
+   "<b>Testicular torsion</b> อัณฑะบวมแดง แข็ง เจ็บ ยกสูง ไม่มี cremasteric reflex — จะถูกถ้าเป็นเด็กร้องงอแงทันที ถุงอัณฑะคล้ำ และ <b>Doppler ไม่มีเลือดไหล</b>",
+   "เขียนการผ่าแบบ <b>scrotal hydrocelectomy (Jaboulay/Lord)</b> ในทารก — จะถูกถ้าเป็น<b>ชายผู้ใหญ่อายุ 55 ปี</b>ที่ processus vaginalis ปิดแล้วและก้อนใหญ่จนเดินลำบาก"
+  ],
+  "trap": "เขียน transillumination อย่างเดียว — ในทารก<b>ลำไส้ผนังบางก็ส่องไฟผ่านได้</b> จึงต้องคู่กับ <b>get above the mass</b> เสมอ และเขียนวิธีผ่าให้ระบุว่าเข้าทางขาหนีบ ไม่ใช่แค่ \"hydrocelectomy\"",
+  "summary": [
+   "แกน: <b>get above ได้ + ส่องไฟผ่าน = hydrocele</b> · get above ไม่ได้ + ดันกลับได้ = hernia",
+   "ตรวจครบ: ดูตอนร้องและตอนหลับ คลำอัณฑะแยกจากก้อน <b>คลำขาหนีบ silk glove sign</b>",
+   "ชนิด: <b>communicating</b> ขนาดเปลี่ยนตามวัน · non-communicating คงที่ · hydrocele of cord อยู่เหนืออัณฑะ",
+   "รอดูถึงอายุ <b>1–2 ปี</b> นัดดูขนาดเป็นระยะ เพราะ processus vaginalis ปิดเองได้ในส่วนใหญ่",
+   "ผ่าเร็วขึ้นเมื่อ<b>มี hernia ร่วม ขนาดใหญ่ตึงมาก หรือคลำอัณฑะไม่ได้</b>",
+   "เด็ก = <b>inguinal approach, high ligation</b> · ผู้ใหญ่ = scrotal approach เปิดหรือพลิกถุง",
+   "สงสัยก้อนตันหรือคลำอัณฑะไม่ชัด → <b>scrotal ultrasound</b> และ AFP, β-hCG"
+  ],
+  "mnemonic": "<b>\"เหนือได้ ไฟผ่าน รอสองปี\"</b> — hydrocele ในทารก",
+  "guide": "EAU/ESPU Guidelines on Paediatric Urology 2024; Holcomb and Ashcraft's Pediatric Surgery 7th ed. (2020)",
+  "opinion": "<b>เห็นด้วยกับเฉลยในไฟล์ ความมั่นใจสูง</b> ทั้งการตรวจและช่วงอายุ — แต่คำว่า hydrocelectomy ในคีย์กว้างไป ในเด็กควรขยายเป็น <b>inguinal approach + high ligation of processus vaginalis</b> จะได้คะแนนชัดกว่า",
+  "variants": [
+   "ทารก 2 เดือน ก้อนขาหนีบแข็ง ดันไม่กลับ อาเจียนเขียว → <b>incarcerated hernia</b> กู้ชีพและผ่าฉุกเฉิน",
+   "ชายอายุ 30 ปี ถุงอัณฑะเหมือนถุงพยาธิ ชัดตอนยืน → <b>varicocele</b> ตรวจ Valsalva",
+   "ก้อนน้ำเหนืออัณฑะ ดึงอัณฑะแล้วขยับตาม → <b>hydrocele of the cord</b>",
+   "ชายสูงอายุ hydrocele เพิ่งโตเร็ว คลำอัณฑะไม่ได้ → <b>ultrasound</b> หา testicular tumor"
+  ]
+ },
+ "MDCU77|RoD|MEQ 6": {
+  "interp": "ก้อนแดงม่วงมีหลายรูหนองที่ท้ายทอยของผู้สูงอายุเบาหวานที่มีไข้ คือ <b>carbuncle</b> ถามสามอย่าง: <b>ชื่อโรค เชื้อที่พบบ่อยสุด และการรักษา</b> คะแนนหนักที่การรักษาต้องมีทั้งมีด ยา และน้ำตาล",
+  "why": "ผิวหนังท้ายทอยหนาและมีแผ่นพังผืดแบ่งไขมันเป็นช่อง หนองจากรูขุมขนจึงดันขึ้นตรง ๆ ไม่ได้ แต่<b>ลามด้านข้างใต้ผิวแล้วโผล่หลายรู</b> ต่างจาก furuncle ที่มีหัวเดียว เบาหวานทำให้เม็ดเลือดขาวกินเชื้อได้ไม่ดี เนื้อจึงตายเป็นวงกว้าง เชื้อหลักคือ <b>Staphylococcus aureus</b> ที่อยู่ในรูขุมขน ยาเข้าโพรงหนองที่แบ่งช่องไม่ได้ จึงต้อง<b>เปิดแผลกากบาทและตัดเนื้อตายออก</b>พร้อม IV antibiotic และคุมน้ำตาล · Key 77D เขียน <b>\"Carbuncle at posterior neck, Staphylococcus aureus, Excision, IV ATB\"</b>",
+  "wrong": [
+   "<b>Furuncle</b> เป็นฝีของรูขุมขนเดียว มีหัวหนองเดียว ขนาดเล็ก ไม่มีไข้ — จะถูกถ้าเป็นชายหนุ่มมีตุ่มเจ็บ 1 cm ที่ต้นขา หัวเดียว รักษาด้วย<b>ประคบอุ่นและเจาะระบาย</b>",
+   "<b>Infected epidermal cyst</b> มีก้อนเดิมมานาน มี punctum กลางก้อน บีบได้สารเหมือนเนยแข็ง — จะถูกถ้าเป็นชายที่คลำก้อนนี้มา 5 ปี แล้วเพิ่ง<b>แดงเจ็บจุดเดียว</b>ใน 3 วัน",
+   "<b>Erysipelas</b> แดงสด ขอบนูนชัด ไม่มีรูหนองหรือก้อน จาก <b>Streptococcus pyogenes</b> — จะถูกถ้าเป็นหญิงขาแดงแสบร้อน ขอบคมเหมือนแผนที่ ไข้หนาวสั่น ให้ penicillin ได้",
+   "ให้<b>ยาฆ่าเชื้อกินแล้วนัดดู</b> พลาดเพราะมีเนื้อตายและไข้แล้ว — จะถูกถ้าเป็น<b>folliculitis หรือฝีเล็กกว่า 2 cm</b> ในคนแข็งแรงที่ไม่มีไข้และเปิดระบายได้ครบ"
+  ],
+  "trap": "ตอบว่า \"abscess, I&D\" ซึ่งไม่พอสำหรับโพรงหลายช่อง — ต้องเขียน <b>excision/cruciate incision ตัดเนื้อตายและทำลาย septa</b> และเติม <b>คุมน้ำตาลกับหา DKA/HHS</b> ซึ่งเป็นสิ่งที่คนไข้เบาหวานเสียชีวิตได้",
+  "summary": [
+   "แกน: <b>หลายรูหนองบนก้อนเดียวที่ท้ายทอยหรือหลัง + เบาหวาน = carbuncle จาก S. aureus</b>",
+   "ไล่ความลึก: folliculitis → <b>furuncle (1 รูขุมขน) → carbuncle (หลายรูเชื่อมกัน)</b>",
+   "ตรวจเพิ่ม: <b>น้ำตาล ketone CBC creatinine</b> hemoculture เมื่อมีไข้ และเพาะเชื้อจากหนอง",
+   "ผ่าตัด: <b>cruciate incision ยกแผ่นผิว ตัดเนื้อตาย ทะลาย septa</b> เปิดแผลไว้ pack ทุกวัน",
+   "ยา: <b>cloxacillin หรือ cefazolin IV</b> · เสี่ยง MRSA หรือ sepsis ใช้ vancomycin แล้วปรับตามผลเพาะ",
+   "น้ำตาล: หยุดยากินบางตัวช่วงป่วยหนัก ใช้ <b>insulin เป้าหมาย 140–180 mg/dL</b>",
+   "ปิดแผล: รอ granulation แล้วปล่อยหดเอง หรือ <b>skin graft</b> เมื่อแผลกว้าง"
+  ],
+  "mnemonic": "<b>\"คาร์บังเคิล = คาร์บ (น้ำตาล) + หลายรู\"</b> → ตัด ยา คุมน้ำตาล",
+  "guide": "IDSA Practice Guidelines for Skin and Soft Tissue Infections 2014; Schwartz's Principles of Surgery 11th ed. (2019) บท The Skin and Subcutaneous Tissue",
+  "opinion": "<b>เห็นด้วยกับเฉลยในไฟล์ ความมั่นใจสูง</b> ทั้งชื่อโรค เชื้อ และ excision ร่วม IV antibiotic — คีย์ไม่ได้เขียนเรื่อง<b>คุมน้ำตาล</b> ซึ่งควรเติมทุกครั้งในผู้ป่วยเบาหวาน เพราะแผลจะไม่หายถ้าน้ำตาลสูง",
+  "variants": [
+   "หลังเปิด carbuncle ผิวรอบแผลดำลามเร็ว มี crepitus → <b>necrotizing fasciitis</b> debridement ด่วน",
+   "เบาหวาน น้ำตาล 520 หายใจหอบลึก ketone บวก → <b>DKA</b> ให้น้ำและ insulin ก่อนดมยา",
+   "ฝีเป็นซ้ำหลายที่ เพาะได้ MRSA → <b>decolonization ด้วย mupirocin + chlorhexidine</b>",
+   "ฝีเหนือริมฝีปากบน ไข้ ตาบวม กลอกตาไม่ได้ → <b>cavernous sinus thrombosis</b>"
+  ]
+ },
+ "MDCU77|RoD|MEQ 7": {
+  "interp": "ฟิล์มปอดเห็น air-fluid level เหนือกะบังลมหลังเงาหัวใจ ถาม<b>วินิจฉัยแยกโรค 3 อย่าง</b>กับ<b>การตรวจ 2 อย่าง</b> แกนคือ <b>hiatal hernia</b> แล้วเลือกโรคอื่นที่ทำให้มีทั้งลมและน้ำในช่องอกได้จริง",
+  "why": "ระดับน้ำแนวราบเกิดได้เมื่อมี<b>ลมและน้ำอยู่ในโพรงเดียวกัน</b> โพรงหลังหัวใจที่พบบ่อยสุดคือกระเพาะที่เลื่อนผ่าน esophageal hiatus ขึ้นมา ฟิล์มปอดใสรอบโพรงจึงหนุน <b>hiatal hernia</b> มากกว่าโรคปอด โรคอื่นที่มีโพรงแบบเดียวกันคือ <b>lung abscess</b> และหลอดอาหารโป่งจาก achalasia การตรวจต้องตอบว่าโพรงต่อกับทางเดินอาหารไหม จึงใช้ <b>barium swallow</b> ดูชนิดและตำแหน่ง GE junction คู่กับ <b>CT chest หรือ EGD</b> · Key 77D เขียน <b>\"hiatal hernia, lung abscess, pneumonia\"</b> และ CT chest อย่างเดียว",
+  "wrong": [
+   "<b>Pneumonia</b> ที่คีย์ใส่ไว้ เป็นเงาทึบมี air bronchogram ไม่มีโพรงจึงไม่มีระดับน้ำ — จะถูกถ้าเป็นคนไข้ไอเสมหะ แล้วเนื้อปอดตายกลายเป็น <b>necrotizing pneumonia หรือ abscess</b>",
+   "<b>Simple pleural effusion</b> เห็นเงาทึบขอบบนโค้งขึ้นข้างอก (meniscus) ไม่ใช่เส้นราบ — จะถูกถ้าฟิล์มมี<b>มุม costophrenic ทู่</b>และขอบโค้งในคนหัวใจล้มเหลว",
+   "<b>Hydropneumothorax</b> มีระดับน้ำราบยาวถึงผนังอกและไม่เห็นลายปอดเหนือเส้น — จะถูกถ้าเป็นผู้ป่วยหลัง<b>อาเจียนรุนแรงแล้วเจ็บอก</b> (Boerhaave) หรือ empyema ที่มี bronchopleural fistula",
+   "ส่ง <b>CXR ซ้ำหรือ ECG</b> เป็นการตรวจเพิ่ม ซึ่งไม่แยกโพรงทางเดินอาหารจากปอด — จะถูกถ้าเป็นคนไข้<b>เจ็บอกเฉียบพลัน</b>ที่ต้องตัดโรคหัวใจก่อนในห้องฉุกเฉิน"
+  ],
+  "trap": "เขียนโรคปอดทั้งสามข้อ — ให้เลือกหนึ่งจาก<b>กระเพาะ หนึ่งจากหลอดอาหาร หนึ่งจากปอด</b> และข้อตรวจต้องมีอย่างน้อยหนึ่งอย่างที่ดูทางเดินอาหาร เช่น <b>barium swallow หรือ EGD</b> ไม่ใช่ CT อย่างเดียว",
+  "summary": [
+   "แกน: <b>air-fluid level หลังเงาหัวใจ = hiatal hernia จนกว่าจะพิสูจน์ว่าไม่ใช่</b>",
+   "ชนิด: <b>I sliding (ราว 95%) · II paraesophageal · III ผสม · IV มีอวัยวะอื่นขึ้นมา</b>",
+   "DDx ที่มีโพรงจริง: <b>lung abscess, achalasia, epiphrenic diverticulum, Bochdalek hernia</b>",
+   "ตรวจ: <b>barium swallow</b> บอกชนิด · <b>EGD</b> ดู esophagitis, Barrett, Cameron ulcer · CT ดูอวัยวะที่ขึ้นมา",
+   "Type I ไม่มีอาการ: ไม่ต้องผ่า รักษา GERD ด้วย<b>ลดน้ำหนัก ยกหัวเตียง PPI</b>",
+   "Type II–IV ที่มีอาการ: <b>laparoscopic repair + fundoplication</b> กันกระเพาะบิดและขาดเลือด",
+   "<b>Borchardt triad</b> ของ gastric volvulus: ปวดลิ้นปี่ ขย้อนแต่ไม่ออก ใส่ NG ไม่ลง = ฉุกเฉิน"
+  ],
+  "mnemonic": "<b>\"หลังหัวใจมีน้ำกับลม = กระเพาะขึ้นมา\"</b> → กลืนแป้ง + ส่องกล้อง",
+  "guide": "SAGES Guidelines for the Surgical Treatment of Hiatal Hernias 2024; Sabiston Textbook of Surgery 21st ed. (2022) บท Esophagus",
+  "opinion": "เห็นด้วยกับ hiatal hernia แต่<b>ไม่เห็นด้วยกับ pneumonia ในคีย์</b> เพราะ pneumonia ธรรมดาไม่ให้ air-fluid level ควรใช้ <b>achalasia, epiphrenic diverticulum หรือ Bochdalek hernia</b> แทน และคีย์ให้การตรวจข้อเดียว จึงเติม barium swallow · ความมั่นใจปานกลางถึงสูง เพราะ<b>ไม่มีรูปในไฟล์</b> ตำแหน่งหลังหัวใจ Claude เติมตามคำตอบผู้จด",
+  "variants": [
+   "หญิง 74 ปี ปวดลิ้นปี่ทันที ขย้อนไม่ออก ใส่ NG ไม่ลง → <b>gastric volvulus</b> ผ่าฉุกเฉิน",
+   "กลืนลำบากทั้งน้ำและของแข็ง barium เห็น bird beak → <b>achalasia</b> ยืนยันด้วย manometry",
+   "ติดสุรา ไอเสมหะเหม็น โพรงผนังหนาที่ RLL → <b>lung abscess</b> ยาคลุม anaerobe",
+   "ซีดเรื้อรัง EGD เห็นแผลเป็นแนวที่คอถุง hernia → <b>Cameron lesion</b> ให้ PPI และธาตุเหล็ก"
+  ]
+ },
+ "MDCU77|RoD|MEQ 8": {
+  "interp": "ชายอายุ 50 ปีอาชีพกู้ภัยปวดท้อง มี guarding ทั่วท้อง ฟิล์มเห็นลมใต้กะบังลม ถามสี่ช่องต่อเนื่อง: <b>ท่าถ่าย สิ่งที่เห็น โรค และสาเหตุ 2 ข้อ</b> คำตอบคือ <b>perforated peptic ulcer</b>",
+  "why": "ลมในช่องท้องลอยขึ้นที่สูงสุด จึงต้องถ่าย<b>ท่ายืน (upright)</b> ให้ลมไปแทรกระหว่างตับกับกะบังลม เห็นเป็นเงาดำรูปจันทร์เสี้ยว เรียก <b>pneumoperitoneum</b> เมื่อร่วมกับ guarding ทั่วท้องแปลว่ามีรูทะลุและเยื่อบุช่องท้องอักเสบ ในคนที่ไม่มีการบาดเจ็บชัด สาเหตุอันดับแรกคือ <b>peptic ulcer</b> ซึ่งเกิดจากเยื่อบุเสียการป้องกันโดย <b>H. pylori</b> และ <b>NSAID</b> อาชีพใช้แรงทำให้นึกถึงการกินยาแก้ปวดเป็นประจำ · Key 77D เขียน <b>\"Free air under dome of right diaphragm\"</b> และสาเหตุ <b>\"NSAIDs used, excessive acid production?\"</b>",
+  "wrong": [
+   "ตอบชื่อฟิล์มว่า <b>\"plain KUB\"</b> ซึ่งถ่ายท่านอนหงาย ลมจะกระจายหน้าท้องจนไม่เห็นจันทร์เสี้ยว — จะถูกถ้าเป็นฟิล์ม<b>ท่านอน</b>ที่เห็นผนังลำไส้ทั้งสองด้าน (Rigler sign) หรือใช้ดูนิ่ว",
+   "<b>Chilaiditi sign</b> มีลมใต้กะบังลมขวาเหมือนกันแต่<b>เห็น haustra</b> เพราะเป็นลำไส้ใหญ่แทรก — จะถูกถ้าเป็นผู้สูงอายุที่ฟิล์มบังเอิญพบ ท้องนุ่ม ไม่ปวด",
+   "<b>Blunt trauma ลำไส้ทะลุ</b> เพราะเห็นอาชีพกู้ภัย — จะถูกถ้าเล่าว่า<b>ถูกพวงมาลัยกระแทกหรือตกจากที่สูง</b> มี seat belt sign แล้วปวดท้องมากขึ้นภายใน 24 ชั่วโมง",
+   "ตอบสาเหตุว่า <b>\"เครียดกับกินเผ็ด\"</b> ซึ่งไม่ใช่สาเหตุหลักของแผล — ที่ถูกคือ <b>H. pylori และ NSAID/aspirin</b> ส่วนกรดมากเกินจะถูกถ้าเป็น <b>Zollinger-Ellison</b> แผลหลายจุด ท้องเสีย gastrin สูง"
+  ],
+  "trap": "บรรยายแค่ \"มีลมใต้กะบังลม\" โดยไม่บอกข้าง และเขียนสาเหตุว่ากรดมากตามคีย์ — เขียน <b>\"crescent free air under right hemidiaphragm\"</b> และให้สองสาเหตุที่หลักฐานแน่นที่สุดคือ <b>H. pylori กับ NSAID</b>",
+  "summary": [
+   "แกน: <b>upright film → free air ขวา → perforated peptic ulcer → H. pylori + NSAID</b>",
+   "ท่าถ่าย: <b>upright CXR ไวที่สุด</b> ให้นั่งหรือยืนอย่างน้อย 5–10 นาที · ลุกไม่ได้ใช้ left lateral decubitus",
+   "ข้างขวาเชื่อถือกว่าเพราะ<b>ข้างซ้ายมี gastric bubble</b> และ splenic flexure รบกวน",
+   "ลมใต้กะบังลมไม่ใช่โรค: หลัง<b>ผ่าส่องกล้องไม่กี่วัน</b> หลังใส่ PEG หรือ Chilaiditi",
+   "ปัจจัยเสี่ยงแผล: <b>สูบบุหรี่ steroid ร่วม NSAID ประวัติแผลเดิม</b> อายุมาก และ Zollinger-Ellison",
+   "รักษา: <b>IV fluid, NG, PPI, ยาฆ่าเชื้อ แล้ว Graham omental patch</b> และล้างช่องท้อง",
+   "หลังผ่า: ตรวจและกำจัด H. pylori · จำเป็นต้องใช้ NSAID ให้ <b>PPI คู่ หรือเปลี่ยนเป็น COX-2</b>"
+  ],
+  "mnemonic": "<b>\"ยืน–จันทร์เสี้ยว–แผลทะลุ–เชื้อกับยา\"</b> คือคำตอบสี่ช่องเรียงกัน",
+  "guide": "WSES guidelines on perforated and bleeding peptic ulcer 2020; Sabiston Textbook of Surgery 21st ed. (2022) บท Stomach",
+  "opinion": "<b>เห็นด้วยกับเฉลยในไฟล์เป็นหลัก ความมั่นใจสูง</b> แต่สาเหตุข้อที่สองในคีย์ (กรดมาก มีเครื่องหมายคำถาม) อ่อนกว่า <b>H. pylori</b> ซึ่งควรเขียนก่อน · ไม่มีรูปในไฟล์ จึงบรรยายตามที่คีย์เขียน",
+  "variants": [
+   "หลัง laparoscopic cholecystectomy 1 วัน ไม่ปวด ท้องนุ่ม เห็นลมใต้กะบังลม → <b>CO₂ ค้าง</b> เฝ้าดู",
+   "หลัง colonoscopy + polypectomy ปวดท้องทั่ว ลมใต้กะบังลม → <b>colonic perforation</b>",
+   "ชาย 38 ปี แผลหลายจุดเลย D2 ท้องเสียเรื้อรัง → <b>fasting gastrin</b> หา gastrinoma",
+   "นอนติดเตียง ยืนไม่ได้ สงสัยทะลุ → <b>left lateral decubitus</b> ดูลมเหนือตับ"
+  ]
+ },
+ "MDCU77|RoD|MEQ 9": {
+  "interp": "Mammogram เต้านมซ้ายสองมุมมีก้อนที่ upper outer quadrant ถามสี่ช่อง: <b>ชื่อการตรวจและมุม สิ่งที่ต้องรายงาน การวินิจฉัย และการตรวจต่อ</b> คะแนนมากสุดอยู่ที่<b>บรรยายก้อนให้ครบแบบ BI-RADS</b>",
+  "why": "มุม <b>MLO</b> ถ่ายเฉียงตาม pectoralis จึงเห็นเนื้อเต้านมมากที่สุดถึง axillary tail ส่วน <b>CC</b> ถ่ายบนลงล่างบอกว่าก้อนอยู่ด้านในหรือนอก ใช้สองมุมร่วมกันจึงระบุ quadrant ได้ ความเสี่ยงมะเร็งอ่านจาก<b>รูปร่างและขอบ</b>: irregular กับ spiculated เกิดจากเนื้อมะเร็งดึงรั้งเนื้อรอบข้าง จัดเป็น BI-RADS 5 การวินิจฉัยจากภาพจึงเป็นแค่ \"สงสัย\" ต้องยืนยันด้วย <b>core needle biopsy</b> ซึ่งได้ทั้ง histology และ receptor · Key 77D เขียน <b>\"Breast cancer ???\"</b> และ \"Breast U/S, core needle biopsy\" ช่องบรรยายว่าง",
+  "wrong": [
+   "<b>Fibroadenoma</b> ก้อนกลมหรือรี ขอบเรียบชัด อาจมี popcorn calcification — จะถูกถ้าเป็นหญิงอายุ 24 ปี ก้อนกลิ้งได้ และภาพเป็นก้อน <b>circumscribed</b> ขอบชัดรอบด้าน",
+   "<b>Simple cyst</b> ใน mammogram เป็นก้อนขอบเรียบเหมือนกัน แยกได้ด้วย ultrasound — จะถูกถ้า ultrasound เห็น<b>ก้อนดำสนิท ผนังบาง มี posterior enhancement</b> ในหญิงวัยใกล้หมดประจำเดือน",
+   "<b>Fat necrosis</b> มีขอบ spiculated เลียนแบบมะเร็งได้ และอาจมี oil cyst — จะถูกถ้าเป็นหญิงที่เคย<b>ถูกเข็มขัดนิรภัยกระแทกหรือผ่าเต้านม</b> และชิ้นเนื้อพบไขมันตาย",
+   "ส่ง <b>FNA หรือ excisional biopsy</b> เป็นอย่างแรก — จะถูกถ้าใช้ FNA กับ<b>ต่อมน้ำเหลืองรักแร้</b>หรือ cyst ส่วนก้อนน่าสงสัยควรได้ core needle เพื่อวางแผนก่อนผ่า"
+  ],
+  "trap": "เขียนวินิจฉัยว่า \"breast cancer\" เด็ดขาดจากภาพ — เขียนให้ถูกว่า <b>\"suspicious for malignancy, BI-RADS 4–5\"</b> และตอนบรรยายอย่าลืมบอก<b>ข้าง ตำแหน่ง และ axillary node</b> ซึ่งเป็นข้อให้คะแนน",
+  "summary": [
+   "แกน: <b>MLO + CC → บรรยายก้อนด้วย shape–margin–density → BI-RADS → ultrasound + core biopsy</b>",
+   "รายงานครบ: ความหนาแน่นเต้านม ก้อน <b>calcification, architectural distortion</b>, ผิวหนัง หัวนม ต่อมรักแร้",
+   "ก้อนร้าย: <b>irregular, spiculated, high density</b> · ก้อนดี: oval, circumscribed",
+   "Calcification ร้าย: <b>fine pleomorphic หรือ fine linear branching</b> เรียงเป็นแนวท่อ นึกถึง DCIS",
+   "BI-RADS: 0 ตรวจเพิ่ม · 1–2 ปกติ/ดี · <b>3 ติดตาม 6 เดือน · 4–5 biopsy</b> · 6 พิสูจน์แล้ว",
+   "<b>Triple assessment</b> = ตรวจร่างกาย + ภาพ + ชิ้นเนื้อ ถ้าสามอย่างขัดกันต้อง biopsy ซ้ำ",
+   "ชิ้นเนื้อเป็นมะเร็ง: ย้อม <b>ER, PR, HER2, Ki-67</b> แล้ว staging ตามระยะก่อนเลือกผ่าหรือ neoadjuvant"
+  ],
+  "mnemonic": "<b>\"เฉียงเห็นมาก ตรงบอกใน–นอก\"</b> (MLO, CC) · ขอบหนาม = 5",
+  "guide": "ACR BI-RADS Atlas 5th ed. (2013); NCCN Guidelines Breast Cancer Screening and Diagnosis 2025",
+  "opinion": "<b>เห็นด้วยกับแนวในไฟล์ ความมั่นใจปานกลาง</b> เพราะ<b>ไม่มีรูปในไฟล์</b> และคีย์เองเขียน \"Breast cancer ???\" — ก้อนขอบหนามให้คิด carcinoma ขอบเรียบให้คิด fibroadenoma ช่องบรรยายคีย์ว่าง จึงใช้หัวข้อ BI-RADS",
+  "variants": [
+   "BI-RADS 0 จากเต้านมหนาแน่นมาก → <b>ultrasound และ mammogram มุมเพิ่ม</b>",
+   "Calcification เป็นแนวกิ่ง ไม่มีก้อน → <b>stereotactic vacuum-assisted biopsy</b>",
+   "Core biopsy เป็น benign แต่ภาพ BI-RADS 5 → <b>biopsy ซ้ำหรือ excision</b> เพราะผลขัดกัน",
+   "หญิง 26 ปี ตั้งครรภ์ คลำก้อนแข็ง 2 cm → <b>ultrasound ก่อน</b> แล้ว core needle ได้ปลอดภัย"
+  ]
+ },
+ "MDCU77|RoD|MEQ 10": {
+  "interp": "ฟิล์มทารกแรกเกิดเห็นฟองลมสองฟองบนท้องส่วนบน ไม่มีลมส่วนปลาย = <b>double bubble sign</b> ของ <b>duodenal atresia</b> ถามสามอย่างคือ โรคกับ sign <b>ความผิดปกติร่วม 2 อย่าง</b> และการรักษาที่หายขาด",
+  "why": "Duodenum ในตัวอ่อนตันชั่วคราวแล้วต้องเปิดช่องใหม่ (recanalization) ช่วงสัปดาห์ที่ 8–10 ถ้าไม่เปิดจะตันถาวร ลมจึงค้างในกระเพาะและ duodenum ส่วนต้นเป็นสองฟอง และ<b>ไม่มีลมต่อไป</b>แปลว่าอุดสมบูรณ์ ความผิดปกติเกิดช่วงสร้างอวัยวะ จึงพบ <b>Down syndrome ราว 30%</b> และ <b>congenital heart disease</b> ร่วมบ่อย ต้องทำ echocardiogram ก่อนผ่า รักษาโดยต่อ duodenum ข้ามจุดตันแบบ <b>diamond-shaped (Kimura)</b> ให้รอยต่อเปิดกว้าง · Key 77D เขียน <b>\"Duodenal atresia, double bubble sign; Down syndrome; Diamond shape duodenoduodenostomy\"</b>",
+  "wrong": [
+   "<b>Malrotation with midgut volvulus</b> อาเจียนเขียวเหมือนกัน อาจเห็นสองฟองแต่<b>มักมีลมส่วนปลาย</b> — จะถูกถ้าเป็นทารกปกติมาก่อน แล้วอาเจียนเขียวทันทีวันที่ 5 ต้องทำ UGI ด่วนและ Ladd procedure",
+   "<b>Hypertrophic pyloric stenosis</b> อาเจียน<b>ไม่มีน้ำดี</b>พุ่ง อายุ 3–6 สัปดาห์ เห็นฟองเดียว — จะถูกถ้าเป็นทารกหิวหลังอาเจียน คลำได้ olive และ ultrasound pylorus หนาเกิน 3 mm",
+   "<b>Jejunal atresia</b> เห็นฟองลม<b>สามฟองขึ้นไป</b> (triple bubble) มักไม่สัมพันธ์กับ Down syndrome — จะถูกถ้าเป็นทารกท้องอืดมากกว่า อาเจียนเขียว และ contrast enema พบ microcolon",
+   "ตอบรักษาว่า <b>gastrojejunostomy</b> ซึ่งทิ้งถุง duodenum ตันไว้และเสี่ยงแผลที่รอยต่อ — จะถูกถ้าเป็น<b>ผู้ใหญ่มะเร็งหัวตับอ่อน</b>ที่กด duodenum และตัดออกไม่ได้"
+  ],
+  "trap": "ถามความผิดปกติร่วม<b>สองอย่าง</b> แต่คนเขียน Down syndrome อย่างเดียวเหมือนคีย์ — เติม <b>congenital heart disease (AVSD)</b> เสมอ และตัด midgut volvulus ก่อน เพราะถ้ามี<b>ลมส่วนปลาย</b>ยังรอไม่ได้",
+  "summary": [
+   "แกน: <b>double bubble + ไม่มีลมปลาย = duodenal atresia</b> มักอาเจียนเขียววันแรก ท้องไม่อืดมาก",
+   "ก่อนคลอด: <b>polyhydramnios</b> และเห็น double bubble ใน ultrasound ไตรมาสสอง",
+   "ร่วม: <b>trisomy 21 ราว 30% · หัวใจ (AVSD, VSD)</b> · annular pancreas · malrotation · VACTERL",
+   "เตรียม: <b>NPO, OG tube, IV fluid, แก้ metabolic alkalosis, echocardiogram, chromosome</b> ไม่ใช่ฉุกเฉินทันที",
+   "ผ่า: <b>diamond-shaped duodenoduodenostomy</b> เปิดแนวขวางฝั่งบน แนวยาวฝั่งล่าง",
+   "ระหว่างผ่าต้องหา <b>web ชนิด windsock และ atresia จุดที่สอง</b>ด้วยการสวนสายผ่านลงไป",
+   "อุดเหนือ ampulla (ราว 15%) อาเจียน<b>ไม่มีน้ำดี</b> · ใต้ ampulla อาเจียนเขียว"
+  ],
+  "mnemonic": "<b>\"สองฟอง–ดาวน์–ดวงใจ–ไดมอนด์\"</b>: double bubble, Down, heart, diamond anastomosis",
+  "guide": "Holcomb and Ashcraft's Pediatric Surgery 7th ed. (2020); Sabiston Textbook of Surgery 21st ed. (2022) บท Pediatric Surgery",
+  "opinion": "<b>เห็นด้วยกับเฉลยในไฟล์ ความมั่นใจสูง</b> แต่คีย์ให้ความผิดปกติร่วมมาอย่างเดียว ควรเติม <b>congenital heart disease</b> ให้ครบสอง · ไม่มีรูปในไฟล์ จึงยึดลักษณะ double bubble ตามที่ผู้จดเขียน",
+  "variants": [
+   "ทารกอาเจียนเขียว ฟิล์มสองฟองแต่มีลมปลาย → <b>upper GI series ด่วน</b> ตัด volvulus",
+   "ฟองลมหลายฟอง ท้องอืด วันที่ 2 ไม่ถ่าย meconium → <b>jejunoileal atresia</b>",
+   "ทารกน้ำลายฟูมปาก ใส่ OG ไม่ลง สำลักตอนให้นม → <b>esophageal atresia</b> ถ่าย CXR ดูสายขด",
+   "หลังต่อ duodenum 5 วัน ทารกสบายดี แต่ยังมีน้ำดีออก OG มาก → <b>รอการบีบตัวกลับมา</b> ให้ TPN"
+  ]
+ },
+ "MDCU77|RoD|MEQ 11": {
+  "interp": "ทารกชายไม่ถ่าย meconium ไม่มีรูทวารปกติ ปัสสาวะใส ฟิล์มเห็นลม rectum ชิดผิวหนัง ถามสามอย่างคือ <b>ชื่อฟิล์ม การวินิจฉัย และการรักษา</b> แกนคือแยก <b>low type จาก high type</b>",
+  "why": "ฟิล์ม <b>prone cross-table lateral</b> จัดทารกคว่ำยกก้น ลมจึงลอยไปอยู่ปลายสุดของ rectum แล้ววัดระยะถึงเครื่องหมายที่ผิว ต้องรอ<b>อย่างน้อย 24 ชั่วโมง</b>ให้ลมเดินถึงและ meconium ดันให้ fistula โผล่ ระยะ<b>น้อยกว่า 1 cm</b> แปลว่า rectum ผ่านกล้ามเนื้อหูรูดลงมาเกือบถึงผิว จึงเปิดรูที่ถูกตำแหน่งได้ในคราวเดียวไม่ต้อง colostomy ปัสสาวะสีเหลืองใสไม่มี meconium จึงไม่น่ามี <b>rectourinary fistula</b> · Key 77D เขียน <b>\"Prone lateral cross table film; Anorectal malformation (anal stenosis?); Primary PSARP\"</b>",
+  "wrong": [
+   "<b>Hirschsprung disease</b> ไม่ถ่าย meconium ใน 48 ชั่วโมงเหมือนกัน แต่<b>มีรูทวารปกติ</b> — จะถูกถ้าสวนนิ้วแล้วอุจจาระพุ่ง และ contrast enema เห็น transition zone ยืนยันด้วย rectal suction biopsy",
+   "<b>High type ARM with rectourethral fistula</b> จะมี meconium ในปัสสาวะและก้นแบน — จะถูกถ้าฟิล์มห่าง<b>เกิน 1 cm</b> ซึ่งต้องทำ divided sigmoid colostomy ก่อน แล้ว PSARP ภายหลัง",
+   "<b>Meconium ileus</b> อุดด้วย meconium เหนียวที่ ileum ปลาย แต่รูทวารปกติ — จะถูกถ้าเป็นทารกมีประวัติ <b>cystic fibrosis</b> ในครอบครัว ฟิล์มเห็น soap bubble ที่ RLQ",
+   "ตอบชื่อฟิล์มว่า <b>invertogram</b> ซึ่งจับทารกห้อยหัว เลิกใช้แล้วเพราะรบกวนการหายใจ — จะถูกถ้าเป็นภาพรุ่นเก่าที่<b>ทารกถูกจับคว่ำหัวลง</b>จริง"
+  ],
+  "trap": "ถ่ายฟิล์มหรือสรุปเร็วกว่า 24 ชั่วโมง ลมยังไม่ถึงปลายจึงดู<b>สูงเกินจริง</b> แล้วไปทำ colostomy โดยไม่จำเป็น — ก่อนตอบให้ตรวจ<b>ฝีเย็บและปัสสาวะ</b> ก่อนเสมอ เพราะบอกชนิดได้มากกว่าฟิล์ม",
+  "summary": [
+   "แกน: <b>ห่างผิวน้อยกว่า 1 cm และไม่มี meconium ในปัสสาวะ = low → ซ่อมครั้งเดียว</b>",
+   "รอ<b>อย่างน้อย 24 ชั่วโมง</b> ใส่ OG ให้สารน้ำ ยาฆ่าเชื้อ แล้วตรวจฝีเย็บซ้ำก่อนตัดสินใจ",
+   "ทารกชายที่พบบ่อยสุดคือ <b>rectourethral fistula</b> · ทารกหญิงคือ <b>rectovestibular fistula</b>",
+   "ปัสสาวะมี meconium ก้นแบน หรือห่างเกิน 1 cm → <b>divided sigmoid colostomy ก่อน</b>",
+   "หา <b>VACTERL</b>: กระดูกสันหลัง ทวาร หัวใจ หลอดอาหาร ไต แขนขา → echo, renal US, spinal US",
+   "Low type: <b>anoplasty หรือ minimal PSARP</b> · ชนิดอื่น PSARP อายุ 1–3 เดือนหลัง colostomy",
+   "หลังผ่า: <b>ถ่างทวารเป็นโปรแกรมเริ่มราว 2 สัปดาห์</b> และติดตามท้องผูกกับการกลั้น"
+  ],
+  "mnemonic": "<b>\"24 ชั่วโมง – 1 เซนติเมตร – ดูฉี่\"</b> คือสามเกณฑ์ของ ARM",
+  "guide": "Krickenbeck classification 2005; Holcomb and Ashcraft's Pediatric Surgery 7th ed. (2020) บท Imperforate Anus and Cloacal Malformations",
+  "opinion": "<b>เห็นด้วยกับเฉลยในไฟล์ ความมั่นใจปานกลางถึงสูง</b> · ผู้จดเขียน <b>\"ภาพก้นเด็กมี 1 รู\"</b> ไม่ชัดว่าคือรูใดและไม่มีรูปฝีเย็บ จึงใช้ว่าไม่มีรูทวารปกติ ส่วน \"anal stenosis?\" ในคีย์ไม่จำเป็นต้องเขียน",
+  "variants": [
+   "ทารกหญิง มีรูเดียวที่ฝีเย็บ ท้องน้อยโป่ง → <b>persistent cloaca</b> ทำ colostomy และระบาย hydrocolpos",
+   "ทารกชาย meconium ออกเป็นเส้นตามแนวกลาง scrotum → <b>perineal fistula</b> ทำ anoplasty",
+   "ARM ร่วมกับน้ำลายฟูมปาก ใส่ OG ไม่ลง → <b>esophageal atresia</b> ใน VACTERL",
+   "หลัง PSARP รูทวารแคบลง ถ่ายลำบาก → <b>anal stricture</b> ถ่างต่อหรือแก้ไข"
+  ]
+ }
+}

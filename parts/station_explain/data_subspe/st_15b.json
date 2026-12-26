@@ -1,0 +1,205 @@
+{
+ "MDCU75|RoC|MEQ 3": {
+  "interp": "Mammogram เห็นก้อนที่ <b>right upper outer quadrant</b> พร้อมต่อมน้ำเหลืองรักแร้โตหลายต่อม ถามสี่ขั้นคือ ชื่อการตรวจกับ view สิ่งที่เห็น โรค และ<b>การตรวจต่อสองอย่าง</b> ที่ต้องพาไปถึงชิ้นเนื้อ",
+  "why": "Mammogram มาตรฐานมีสองท่า <b>CC กดจากบนลงล่าง บอกในหรือนอก</b> ส่วน MLO กดเฉียง บอกบนหรือล่าง และเห็นรักแร้กับ pectoralis จึงเห็นต่อมที่โตได้ เนื้อเต้านมอยู่มากที่ upper outer quadrant มะเร็งจึงพบที่นี่บ่อยสุด ก้อนขอบแฉกเกิดจาก<b>พังผืดที่ดึงเนื้อรอบก้อน</b> และต่อมรักแร้ที่โตหลายต่อมทำให้คิดถึงการกระจายแล้ว ภาพให้แค่ BI-RADS ไม่ได้ให้ชนิดเซลล์ จึงต้อง <b>core needle biopsy</b> เพื่อรู้ชนิด grade และ ER/PR/HER2 ซึ่งกำหนดการรักษา ส่วนรักแร้เจาะผ่าน ultrasound · ไฟล์เขียน <b>\"CC, MLO\"</b> และ core needle biopsy + axillary lymph node dissection",
+  "wrong": [
+   "<b>Fibroadenoma</b> เป็นก้อนในเต้านมเหมือนกัน แต่ขอบเรียบ กลมรี ไม่มีต่อมรักแร้โต — จะถูกถ้าเป็นหญิง 24 ปี ก้อน<b>เรียบเหมือนยางลบ กลิ้งได้</b> ultrasound เป็นรูปรีขนานผิวหนัง",
+   "<b>Fat necrosis</b> ทำให้เห็นก้อนขอบแฉกและ calcification เลียนแบบมะเร็งได้ — จะถูกถ้าเป็นหญิงที่<b>เคยถูกกระแทกหรือผ่าตัดเต้านม</b> ภาพเห็น oil cyst และชิ้นเนื้อไม่พบเซลล์มะเร็ง",
+   "<b>Fine needle aspiration ของก้อนหลัก</b> ได้แค่เซลล์ แยก in situ กับ invasive ไม่ได้ — จะถูกถ้าเป็นการเจาะ<b>ต่อมน้ำเหลืองรักแร้</b>ที่สงสัย หรือดูดถุงน้ำที่เจ็บ",
+   "<b>Axillary lymph node dissection เป็นการตรวจขั้นต่อไป</b> ผิดขั้น เพราะเป็นการรักษา — จะถูกถ้าเป็นคนที่<b>พิสูจน์ชิ้นเนื้อแล้วว่าต่อมบวก</b>หลายต่อม และกำลังผ่าตัดเต้านม"
+  ],
+  "trap": "บอก view แค่ AP/lateral แบบฟิล์มทั่วไป และบอกตำแหน่งก้อนโดยไม่ระบุข้าง — ตอบ <b>CC + MLO</b> แล้วบรรยายให้ครบ <b>ข้าง quadrant ขอบ calcification ผิวหนัง หัวนม และต่อมรักแร้</b>",
+  "summary": [
+   "แกน: ก้อนขอบแฉก + ต่อมรักแร้โต = <b>carcinoma of breast with axillary metastasis</b> จนกว่าจะพิสูจน์",
+   "<b>CC</b> บอก medial/lateral · <b>MLO</b> บอก superior/inferior และเห็นรักแร้กับ axillary tail ได้ดีที่สุด",
+   "สงสัยมะเร็ง: <b>spiculated, irregular, high density</b>, fine pleomorphic calcification, skin thickening",
+   "BI-RADS: 0 ข้อมูลไม่พอ · 1–2 ปกติ/benign · 3 ติดตาม 6 เดือน · <b>4–5 ต้อง biopsy</b> · 6 รู้ผลแล้ว",
+   "ต่อมผิดปกติใน US: <b>cortex หนา &gt;3 mm, กลม, fatty hilum หาย</b>",
+   "ชิ้นเนื้อต้องส่ง <b>ER, PR, HER2 และ Ki-67</b> ทุกราย ก่อนเลือกผ่าหรือให้ยาก่อน",
+   "อายุ &lt;30–35 ปีเริ่มด้วย <b>ultrasound</b> · อายุมากกว่านั้น mammogram + US"
+  ],
+  "mnemonic": "<b>\"CC = ใน/นอก · MLO = บน/ล่าง + รักแร้\"</b> แล้วจบที่ core biopsy",
+  "guide": "ACR BI-RADS Atlas 5th ed. (2013); NCCN Guidelines Breast Cancer 2025; Schwartz's 11th ed. (2019)",
+  "opinion": "เห็นด้วยกับ CC, MLO และ core biopsy ในไฟล์ <b>ความมั่นใจสูง</b> · ส่วน ALND ที่ไฟล์เขียนเป็นการรักษา ช่องตรวจเพิ่มควรเขียน <b>US axilla + FNA/core ของต่อม</b> · <b>ไม่มีรูปในไฟล์</b> จึงบรรยายตามคำจดของโจทย์",
+  "variants": [
+   "หญิง 45 ปี คัดกรองพบ pleomorphic calcification เป็นกลุ่ม ไม่มีก้อน → <b>stereotactic biopsy</b> สงสัย DCIS",
+   "หญิง 62 ปี ต่อมรักแร้เป็น adenocarcinoma แต่ mammogram ปกติ → <b>breast MRI</b> หาก้อนซ่อน",
+   "ก้อน 4 cm ต่อมบวก HER2 บวก → <b>neoadjuvant chemotherapy + anti-HER2</b> ก่อนผ่าตัด",
+   "Mammogram BI-RADS 3 ในหญิง 42 ปี → <b>ถ่ายซ้ำ 6 เดือน</b> ยังไม่ต้องเจาะ"
+  ]
+ },
+ "MDCU75|RoC|MEQ 4": {
+  "interp": "ผู้ป่วยเคยตัดถุงน้ำดี ฟิล์มท้องเห็นลำไส้เล็กโป่งเรียงแบบ <b>step ladder</b> = small bowel obstruction ถามชื่อฟิล์ม บรรยาย สาเหตุ และรักษา ซึ่งตัดสินด้วย<b>มีลำไส้ขาดเลือดหรือไม่</b>",
+  "why": "หลังผ่าตัดช่องท้อง peritoneum ที่ถลอกจะสร้างพังผืดมารัดหรือดึงลำไส้ <b>adhesion จึงเป็นสาเหตุอันดับหนึ่งของ SBO</b> ลมและน้ำค้างเหนือจุดอุดทำให้ลำไส้โป่งเกิน 3 cm พอถ่ายท่ายืนน้ำตกลงล่างจึงเห็น air-fluid level ต่างระดับในห่วงเดียวกัน ลำไส้บวมทำให้น้ำรั่วเข้า lumen เป็น third space จึงต้องให้ crystalloid ส่วนใหญ่เป็น partial และหายเมื่อลดแรงดันด้วย NG จึง<b>เริ่มแบบ conservative ถ้าไม่มี strangulation</b> และผ่าเมื่อไม่ดีขึ้นใน 48–72 ชั่วโมง · ไฟล์เขียน <b>\"adhesion band\"</b> ลอง conservative ก่อนด้วย NPO, decompression และ crystalloid",
+  "wrong": [
+   "<b>Paralytic ileus</b> ลำไส้โป่งเหมือนกัน แต่โป่งทั้งเล็กและใหญ่ มีลมถึง rectum และ bowel sounds หาย — จะถูกถ้าเป็น<b>วันที่ 3 หลังผ่าตัด</b> ท้องอืดไม่ปวดบิด K 2.8 ยังไม่ผายลม",
+   "<b>Large bowel obstruction</b> ห่วงโป่งอยู่รอบขอบท้อง เห็น haustra ไม่พาดเต็มความกว้าง — จะถูกถ้าเป็นชาย 70 ปี ถ่ายลำเล็กลงเรื่อย ๆ น้ำหนักลด <b>cecum โป่ง 10 cm</b> จากมะเร็ง",
+   "<b>Gallstone ileus</b> อุดตันลำไส้เล็กและเกี่ยวกับถุงน้ำดี แต่ต้องยังมีถุงน้ำดีที่ทะลุเข้า duodenum — จะถูกถ้าเป็นหญิง 75 ปี<b>ไม่เคยตัดถุงน้ำดี</b> ฟิล์มเห็นลมในท่อน้ำดีและนิ่วที่ RLQ",
+   "<b>ผ่าตัดทันทีทุกราย</b> ทำให้เกิดพังผืดใหม่โดยไม่จำเป็น — จะถูกถ้ามี<b>ไข้ ชีพจรเร็ว peritonitis lactate สูง</b> หรือ CT เห็น closed loop และผนังลำไส้ไม่ติดสี"
+  ],
+  "trap": "เรียกฟิล์มว่า KUB หรือตอบสาเหตุเป็นนิ่วเพราะเห็นคำว่า cholecystectomy — คำนี้ใส่มาเพื่อบอกว่า<b>เคยผ่าท้อง</b> และแผนรักษาต้องมีทั้ง<b>ทางเฝ้าและเงื่อนไขที่จะผ่า</b> ไม่ใช่เขียนทางเดียว",
+  "summary": [
+   "แกน: เคยผ่าท้อง + SBO = <b>adhesion</b> · รองลงมาคือ hernia และเนื้องอก จึงต้องคลำ groin ทุกราย",
+   "ชื่อฟิล์ม: <b>supine + upright abdomen</b> รวม upright CXR เรียก acute abdomen series",
+   "อ่าน: ลำไส้อยู่กลางท้อง <b>&gt;3 cm</b> เห็น valvulae conniventes พาดเต็มกว้าง air-fluid ต่างระดับ",
+   "เกณฑ์ 3-6-9: <b>small 3, colon 6, cecum 9 cm</b> เกินนี้ถือว่าโป่ง",
+   "เริ่ม: <b>NPO, NG, crystalloid, แก้ K, Foley</b> และตรวจท้องซ้ำโดยคนเดิม",
+   "CT เมื่อไม่แน่ใจหรือสงสัย <b>closed loop/ischemia</b> · Gastrografin ถึง colon ใน 24 ชั่วโมงทำนายว่าหายเอง",
+   "ผ่า: strangulation, closed loop หรือ<b>ไม่ดีขึ้นใน 48–72 ชั่วโมง</b> → adhesiolysis ± resection"
+  ],
+  "mnemonic": "<b>\"ABC ของ SBO\"</b>: Adhesion, Bulge (hernia), Cancer · น้ำ–สาย–งด–เฝ้า",
+  "guide": "WSES Bologna Guidelines for Adhesive Small Bowel Obstruction 2017; Sabiston Textbook of Surgery 21st ed. (2022)",
+  "opinion": "เห็นด้วยกับเฉลยในไฟล์ <b>ความมั่นใจสูง</b> · TPN ที่ไฟล์เขียนไม่ต้องเริ่มทันที ใช้เมื่อคาดว่า<b>งดอาหารนานราวหนึ่งสัปดาห์</b> · <b>ไม่มีรูปในไฟล์</b> การอ่านฟิล์มอิงคำบรรยายของโจทย์",
+  "variants": [
+   "ชาย 60 ปี ไม่เคยผ่าท้อง มี SBO คลำ groin พบก้อนแข็งเจ็บ → <b>incarcerated hernia</b> ผ่าฉุกเฉิน",
+   "SBO วันแรก ปวดตลอด ชีพจร 120 lactate 5 → <b>strangulation</b> ให้น้ำ ยาฆ่าเชื้อ แล้วผ่าทันที",
+   "Gastrografin เห็นใน colon ที่ 8 ชั่วโมง → <b>เริ่มจิบน้ำและถอด NG ได้</b> ไม่ต้องผ่า",
+   "หญิง 70 ปี ขัดท้อง ปวดร้าวด้านในต้นขา SBO → <b>obturator hernia</b> ส่ง CT"
+  ]
+ },
+ "MDCU75|RoC|MEQ 5": {
+  "interp": "ผู้ป่วยติดเตียงหลังอุบัติเหตุมีแผลลึกถึงไขมันที่ก้น = <b>pressure injury stage 3</b> ถามโรค ท่านอน และปุ่มกระดูก คำตอบต้องจับคู่ <b>supine กับ sacrum</b> และบอกระดับของแผลด้วย",
+  "why": "แรงกดที่สูงกว่าความดันในหลอดเลือดฝอย ซึ่งอยู่ราว 32 mmHg นานเกินสองชั่วโมงทำให้เนื้อขาดเลือด เนื้อที่ติดกระดูกรับแรงมากสุด <b>กล้ามเนื้อและไขมันจึงตายก่อนผิวหนัง</b> แผลจริงมักกว้างกว่าที่เห็น ตำแหน่งบอกท่าได้ นอนหงายน้ำหนักลงที่ sacrum และส้นเท้า <b>นั่งนานลงที่ ischial tuberosity</b> นอนตะแคงลงที่ greater trochanter ผู้ป่วยหลังอุบัติเหตุที่ขยับไม่ได้หรือไม่รู้สึกเจ็บจึงไม่เปลี่ยนท่าเอง แผลที่เห็นไขมันแต่ไม่เห็นกระดูกหรือกล้ามเนื้อคือ stage 3 · ไฟล์เขียน <b>\"supine เกิดจาก sacrum · นั่งนาน ๆ = ischial tuberosity\"</b>",
+  "wrong": [
+   "<b>Pressure injury stage 4</b> ลึกเต็มชั้นผิวหนังเหมือนกัน แต่เห็นหรือคลำได้กระดูก เอ็น กล้ามเนื้อ — จะถูกถ้าเป็นแผลที่<b>ใช้ก้านสำลีหยั่งแล้วแตะกระดูก sacrum</b> ซึ่งต้องคิดถึง osteomyelitis",
+   "<b>Ischial tuberosity จากท่านั่ง</b> เป็นปุ่มกระดูกก้นเหมือนกัน แต่อยู่ต่ำและค่อนไปข้าง ๆ — จะถูกถ้าเป็น paraplegia ที่<b>นั่ง wheelchair ทั้งวัน</b> แผลอยู่ตรงรอยก้นย้อย",
+   "<b>Incontinence-associated dermatitis</b> ผิวแดงถลอกที่ก้นเหมือนกัน แต่ตื้น กระจายตามรอยพับ ไม่ตรงปุ่มกระดูก — จะถูกถ้าเป็นคนที่<b>ถ่ายเหลวรดผิวบ่อย</b> ผิวแฉะ ขอบไม่ชัด",
+   "<b>Unstageable pressure injury</b> คลุมด้วย slough หรือ eschar จนไม่รู้ความลึก — จะถูกถ้าเป็นแผลที่<b>ก้นแผลมีสะเก็ดดำปิดทั้งหมด</b> ต้องตัดเนื้อตายก่อนจึงบอก stage ได้"
+  ],
+  "trap": "ตอบว่าแผลที่ก้นมาจากการนั่งเสมอ หรือเขียนแค่ bedsore โดยไม่บอกระดับ — ดูว่าแผลอยู่<b>กลางแนวเหนือร่องก้น (sacrum)</b> หรือค่อนข้างลงมา (ischium) แล้วเขียน <b>stage ตามชั้นที่เห็น</b>",
+  "summary": [
+   "แกน: ติดเตียง + แผลกลางก้นเห็นไขมัน = <b>stage 3 sacral pressure injury</b> จากท่านอนหงาย",
+   "ท่ากับกระดูก: หงาย = <b>sacrum, ส้นเท้า, occiput</b> · นั่ง = ischium · ตะแคง = trochanter, malleolus",
+   "Stage 1 แดงกดไม่จาง · 2 ถึง dermis · <b>3 ถึงไขมัน</b> · 4 ถึงกล้ามเนื้อ/กระดูก",
+   "อีกสองกลุ่ม: <b>unstageable</b> และ deep tissue injury ผิวม่วงคล้ำที่ยังไม่แตก",
+   "กลไก: <b>แรงกด แรงเฉือน แรงเสียดทาน ความชื้น</b> ร่วมกับขาดอาหาร albumin ต่ำ และเบาหวาน",
+   "รักษา: <b>พลิกตัวทุก 2 ชั่วโมง</b> ที่นอนลดแรงกด ตัดเนื้อตาย โภชนาการ คุมการขับถ่าย ± NPWT",
+   "Flap ปิดแผลทำเมื่อ<b>แผลสะอาด โภชนาการดี และแก้สาเหตุแรงกดแล้ว</b> มิฉะนั้นเป็นซ้ำ"
+  ],
+  "mnemonic": "<b>\"หงาย–กระเบนเหน็บ · นั่ง–ก้นย้อย · ตะแคง–ข้างสะโพก\"</b>",
+  "guide": "EPUAP/NPIAP/PPPIA International Guideline on Pressure Ulcers/Injuries 2019; Grabb and Smith's Plastic Surgery 9th ed. (2024)",
+  "opinion": "เห็นด้วยกับเฉลยในไฟล์ <b>ความมั่นใจสูง</b> · โจทย์เดิมเขียน bedsore grade III ปัจจุบันใช้คำว่า <b>pressure injury stage 3</b> เขียนคู่กันได้ · <b>ไม่มีรูปในไฟล์</b> จึงถือความลึกตามที่โจทย์บอก",
+  "variants": [
+   "ส้นเท้าผู้ป่วย ICU ม่วงคล้ำ ผิวยังไม่แตก → <b>deep tissue pressure injury</b> ลอยส้นเท้าทันที",
+   "แผล sacrum แตะกระดูก ไข้ ESR สูง → <b>MRI pelvis และ bone biopsy</b> หา osteomyelitis",
+   "แผล ischium สะอาดใน paraplegia พร้อมผ่าตัด → <b>posterior thigh หรือ gluteal flap</b>",
+   "ผิวแดงเหนือ sacrum กดแล้วไม่จาง → <b>stage 1</b> พลิกตัวและลดแรงกด ไม่ต้องทำแผล"
+  ]
+ },
+ "MDCU75|RoC|MEQ 6": {
+  "interp": "ภาพตุ่มสีน้ำเงินดำมีจุดแตกที่ปลายจมูกชายสูงอายุ โจทย์เดิมระบุว่าเป็น <b>malignant melanoma</b> ถามโรคกับการรักษา คะแนนอยู่ที่<b>ขอบตัดตามความหนาของก้อน</b> ไม่ใช่แค่เขียนว่าผ่าตัด",
+  "why": "Melanoma มาจาก melanocyte จึงมีสีเข้มไม่สม่ำเสมอ และกระจายทางน้ำเหลืองกับเลือดได้ตั้งแต่ก้อนยังบาง สิ่งที่ทำนายผลดีที่สุดคือ <b>Breslow thickness วัดเป็น mm</b> จาก granular layer ถึงจุดลึกสุด ขั้นแรกจึงต้อง<b>ตัดทั้งก้อนขอบ 1–3 mm</b> เพื่อวัดความหนาให้ครบ ไม่ใช่ shave ความหนานี้กำหนดทั้งขอบตัดกว้างและ sentinel node ที่ปลายจมูกเนื้อน้อยและตึง การเก็บขอบให้ครบโดยไม่ทำให้รูปผิดจึงอาจใช้ staged excision หรือ Mohs แล้วซ่อมด้วย flap · ไฟล์เขียน <b>\"primary wide excision (… MM ตาม depth) หรือ Mohs micrographic surgery\"</b>",
+  "wrong": [
+   "<b>Pigmented basal cell carcinoma</b> สีน้ำเงินดำที่จมูกคนสูงอายุเหมือนกันมากและพบบ่อยกว่า — จะถูกถ้าเป็นตุ่ม<b>ขอบมันวาวมีเส้นเลือดฝอย</b> โตช้าหลายปี และชิ้นเนื้อเป็น basaloid nest ใช้ขอบ 4–5 mm",
+   "<b>Seborrheic keratosis</b> สีน้ำตาลดำในคนสูงอายุเช่นกัน แต่ผิวด้านเหมือนแปะไว้ มีจุด keratin — จะถูกถ้าเป็น<b>แผ่นนูนผิวขรุขระคล้ายขี้ผึ้ง</b> หลายเม็ดที่หน้าและหลัง ขูดออกได้",
+   "<b>Squamous cell carcinoma</b> เป็นก้อนมีแผลที่หน้าเหมือนกัน แต่มักสีเนื้อหรือแดง มี keratin ไม่ดำ — จะถูกถ้าเป็น<b>ก้อนแข็งเป็นแผลมีสะเก็ด</b> โตเร็วบนผิวที่เป็น actinic keratosis",
+   "<b>Shave biopsy แล้วจี้</b> ทำให้ฐานหายและวัด Breslow ไม่ได้ — จะถูกถ้าเป็นรอยโรคตื้นที่<b>ไม่สงสัย melanoma</b> เช่น seborrheic keratosis ที่ผู้ป่วยรำคาญ"
+  ],
+  "trap": "เขียน wide excision 2 cm ทันทีโดยไม่มีผลความหนา — เขียนเป็นสองขั้น <b>excisional biopsy วัด Breslow ก่อน แล้วจึงตัดกว้าง</b> และเติม <b>sentinel node</b> เมื่อหนาตั้งแต่ T1b ขึ้นไป",
+  "summary": [
+   "แกน: ก้อนดำเข้มสีไม่สม่ำเสมอ มีแผล = <b>สงสัย melanoma</b> ตัดทั้งก้อนส่งพยาธิก่อน",
+   "ABCDE: Asymmetry, Border, Color, <b>Diameter &gt;6 mm</b>, Evolving · Evolving สำคัญสุดใน nodular type",
+   "ขอบตัด: in situ 0.5–1 cm · <b>≤1 mm ใช้ 1 cm</b> · 1–2 mm ใช้ 1–2 cm · &gt;2 mm ใช้ 2 cm",
+   "SLNB: <b>หนา ≥0.8 mm หรือมี ulceration</b> พูดคุยเป็นทางเลือก · &gt;1 mm แนะนำให้ทำ",
+   "T stage: T1 ≤1 · T2 1–2 · T3 2–4 · T4 &gt;4 mm · <b>b = มี ulceration</b> (T1b รวม 0.8–1.0 mm)",
+   "ที่หน้า lentigo maligna ขอบไม่ชัด ใช้ <b>staged excision หรือ Mohs</b> ด้วย immunostain",
+   "คนเอเชียพบ <b>acral lentiginous</b> มากสุด · ระยะ III/IV ตรวจ BRAF และให้ immunotherapy"
+  ],
+  "mnemonic": "<b>\"ตัดเล็กวัดหนา ตัดกว้างตามหนา\"</b>: 1 mm → 1 cm, เกิน 2 mm → 2 cm",
+  "guide": "NCCN Guidelines Melanoma: Cutaneous 2025; AJCC Cancer Staging Manual 8th ed. (2017); Grabb and Smith 9th ed. (2024)",
+  "opinion": "เห็นด้วยกับแนวรักษาในไฟล์ <b>ความมั่นใจปานกลาง</b> เพราะวินิจฉัยจากภาพ ตุ่มน้ำเงินดำที่ปลายจมูกแยกจาก <b>pigmented BCC</b> ด้วยตาไม่ได้ แต่ผู้จดเขียนชัดว่าเป็น melanoma ตอนสอบตอบตามนั้นและเริ่มด้วยชิ้นเนื้อ",
+  "variants": [
+   "ปื้นดำใต้เล็บหัวแม่เท้า ลามถึงผิวโคนเล็บ → <b>acral lentiginous melanoma</b> ทำ nail matrix biopsy",
+   "Melanoma หลัง หนา 0.4 mm ไม่มีแผล → <b>ตัดขอบ 1 cm</b> ไม่ต้องทำ SLNB",
+   "SLNB พบเซลล์มะเร็ง 1 ต่อม → <b>ติดตาม nodal ultrasound + adjuvant therapy</b> ไม่ต้องเลาะทั้งหมด",
+   "Melanoma กระจายปอด BRAF V600E บวก → <b>immunotherapy</b> ก่อน หรือ BRAF/MEK inhibitor"
+  ]
+ },
+ "MDCU75|RoC|MEQ 7": {
+  "interp": "ภาพ ultrasound ถุงน้ำดีมีนิ่วเม็ดเดียว ถามบรรยาย โรค และการรักษา คะแนนแรกอยู่ที่ <b>hyperechoic + posterior acoustic shadow</b> ส่วนการรักษาแยกทางด้วย<b>มีอาการหรือไม่มี</b>",
+  "why": "นิ่วสะท้อนคลื่นเสียงเกือบทั้งหมด จึงเห็นเป็นจุดสว่างและไม่มีคลื่นผ่านไปข้างหลัง เกิดเป็น<b>เงาดำใต้นิ่ว</b> และเพราะลอยอยู่ในน้ำดีจึงกลิ้งตามท่าผู้ป่วย ต่างจาก polyp คนที่ไม่มีอาการเกิดอาการแค่ราว 1–2% ต่อปี ความเสี่ยงจากผ่าตัดจึงไม่คุ้ม ให้ <b>expectant management</b> แต่เมื่อเคยมี biliary colic แล้วจะเป็นซ้ำและเสี่ยง cholecystitis, CBD stone, pancreatitis จึงควร <b>laparoscopic cholecystectomy</b> ถ้าเห็นผนังหนาและน้ำรอบถุง ให้คิดถึง acute cholecystitis · ไฟล์เขียน <b>\"hyperechoic mass with posterior acoustic shadow\"</b> และ asymptomatic ไม่ผ่า",
+  "wrong": [
+   "<b>Gallbladder polyp</b> สว่างติดผนังถุงน้ำดีเหมือนกัน แต่ไม่มีเงาและไม่ขยับ — จะถูกถ้าเป็นจุดสว่าง<b>ติดผนัง พลิกตัวแล้วอยู่ที่เดิม</b> ขนาด ≥10 mm ซึ่งควรตัดเพราะเสี่ยงมะเร็ง",
+   "<b>Biliary sludge</b> อยู่ในถุงน้ำดีและไหลตามท่าเหมือนกัน แต่เป็นชั้น echo ต่ำ ไม่มีเงา — จะถูกถ้าเป็นผู้ป่วย ICU ที่<b>งดอาหารและได้ TPN นาน</b> เห็นตะกอนนอนก้น",
+   "<b>Acute calculous cholecystitis</b> มีนิ่วเหมือนกัน แต่ต้องมีการอักเสบ — จะถูกถ้าเป็นคนมีไข้ เจ็บใต้ชายโครงขวาเกิน 6 ชั่วโมง ภาพเห็น<b>ผนัง &gt;4 mm, น้ำรอบถุง และ sonographic Murphy บวก</b>",
+   "<b>ตัดถุงน้ำดีทุกรายที่พบนิ่ว</b> เกินจำเป็นในคนไม่มีอาการ — จะถูกถ้ามี<b>porcelain gallbladder, นิ่วใหญ่ราว 3 cm, polyp ร่วม</b> หรือ hemolytic disease เช่น sickle cell"
+  ],
+  "trap": "เห็นผนังหนาหรือคำว่า stone แล้วตอบผ่าตัดทันทีโดยไม่ถามอาการ — เขียนรักษาเป็นสองบรรทัด <b>symptomatic = LC, asymptomatic = observe</b> แล้วตามด้วย<b>ข้อยกเว้นที่ผ่าได้แม้ไม่มีอาการ</b>",
+  "summary": [
+   "แกน: จุดสว่าง + เงาดำข้างหลัง + กลิ้งตามท่า = <b>gallstone</b> · ultrasound ไวกว่า 95% แต่ต้องงดอาหาร 6 ชั่วโมง",
+   "บรรยายให้ครบ: <b>ตำแหน่ง ขนาด จำนวน เงา การขยับ ผนัง น้ำรอบถุง และ CBD</b>",
+   "Biliary colic: ปวด RUQ หลังอาหารมัน <b>30 นาทีถึงไม่เกิน 6 ชั่วโมง</b> แล้วหาย ไม่มีไข้",
+   "มีอาการ → <b>elective laparoscopic cholecystectomy</b> · cholecystitis → ผ่าเร็วใน admission นั้น",
+   "ไม่มีอาการ → เฝ้าดู ยกเว้น <b>นิ่ว &gt;2–3 cm, porcelain GB, polyp ≥1 cm</b>, sickle cell",
+   "ผนัง &gt;4 mm ไม่ได้แปลว่าอักเสบเสมอ พบใน<b>ตับแข็ง ท้องมาน albumin ต่ำ</b> ได้",
+   "CBD &gt;6 mm หรือ bilirubin สูง → สงสัย <b>choledocholithiasis</b> ทำ MRCP/EUS หรือ ERCP"
+  ],
+  "mnemonic": "<b>\"สว่าง–เงา–กลิ้ง = นิ่ว\"</b> · สว่าง–ไม่เงา–ไม่กลิ้ง = polyp",
+  "guide": "EASL Clinical Practice Guidelines on Gallstones 2016; Tokyo Guidelines 2018; Sabiston Textbook of Surgery 21st ed. (2022)",
+  "opinion": "เห็นด้วยกับเฉลยในไฟล์ <b>ความมั่นใจสูง</b> · ข้อยกเว้นที่ไฟล์ใส่ <b>DM และ cirrhosis</b> ปัจจุบันไม่ใช่ข้อบ่งชี้ให้ผ่าป้องกันแล้ว ควรเขียน porcelain GB กับนิ่วใหญ่แทน · <b>ไม่มีรูปในไฟล์</b>",
+  "variants": [
+   "นิ่วถุงน้ำดี ปวดท้องร้าวหลัง lipase สูง → <b>gallstone pancreatitis</b> ตัดถุงน้ำดีใน admission นี้",
+   "หญิงตั้งครรภ์ 20 สัปดาห์ biliary colic ซ้ำ ๆ → <b>LC ในไตรมาสสอง</b> ทำได้ปลอดภัย",
+   "ไข้ เหลือง ปวด RUQ ความดันต่ำ → <b>acute cholangitis</b> ให้ยาฆ่าเชื้อและ ERCP ด่วน",
+   "ผู้ป่วยหนักใน ICU ไข้ ถุงน้ำดีโป่ง ไม่มีนิ่ว → <b>acalculous cholecystitis</b> เจาะระบายถุงน้ำดี"
+  ]
+ },
+ "MDCU75|RoC|MEQ 8": {
+  "interp": "นิ้วก้อยและด้านในเท้าขวาดำแห้งขอบชัด พร้อมตาราง Doppler = <b>dry gangrene จาก chronic limb-threatening ischemia</b> ถามบรรยาย โรค และ<b>ระดับหลอดเลือดที่ตีบ</b> ซึ่งต้องอ่านจากตาราง",
+  "why": "Atherosclerosis ค่อย ๆ ลดเลือดจนเนื้อปลายสุดไม่พอเลี้ยงแม้ขณะพัก เนื้อจึงตายแบบ<b>แห้ง หดตัว ดำ มี line of demarcation</b> และไม่มีหนอง เพราะไม่มีการติดเชื้อร่วม เมื่อมีเนื้อตายจาก PAD ถือเป็น CLTI ทันที เนื้อตายเฉพาะนิ้วและบางส่วนของเท้าคือ Rutherford 5 ระดับที่ตีบดูจาก<b>จุดที่ waveform เปลี่ยนจาก triphasic เป็น monophasic</b> หรือ pressure ตกเกิน 20–30 mmHg ระหว่างสองระดับ คนเบาหวานมักตีบที่หลอดเลือดใต้เข่า การรักษาคือ revascularization ก่อน แล้วค่อยตัดเฉพาะส่วนที่ตาย · โจทย์ให้ตารางมาแต่ผู้จดจำค่าไม่ได้ <b>ไฟล์ไม่มีเฉลย</b>",
+  "wrong": [
+   "<b>Wet gangrene</b> ดำเหมือนกันแต่บวม แฉะ มีกลิ่น ขอบไม่ชัด และติดเชื้อ — จะถูกถ้าเป็นชายเบาหวาน เท้าบวมแดงมีหนอง ไข้ ซึ่งต้อง<b>ระบายหนองหรือตัดฉุกเฉินก่อน</b> แล้วค่อยแก้เลือด",
+   "<b>Acute limb ischemia</b> ขาดเลือดเหมือนกันแต่เกิดในไม่ถึง 2 สัปดาห์ ยังไม่ทันมีขอบตายชัด — จะถูกถ้าเป็นคนไข้ AF <b>ขาปวดซีดเย็นทันที 4 ชั่วโมง</b> ชาและขยับนิ้วไม่ได้",
+   "<b>Buerger disease</b> นิ้วดำแห้งเหมือนกัน แต่เป็นหลอดเลือดขนาดเล็กถึงกลางในคนอายุน้อย — จะถูกถ้าเป็นชาย 35 ปี <b>สูบบุหรี่จัด</b> ไม่มีไขมันหรือเบาหวาน เป็นที่นิ้วมือด้วย",
+   "<b>Venous gangrene (phlegmasia cerulea dolens)</b> ขาบวมม่วงจาก DVT ใหญ่ — จะถูกถ้าเป็นผู้ป่วยมะเร็ง <b>ขาบวมตึงทั้งขา สีม่วง</b> ปวดมาก Doppler เห็นลิ่มใน iliofemoral vein"
+  ],
+  "trap": "ตอบแค่ gangrene ไม่บอกชนิด และเดาชื่อหลอดเลือดโดยไม่อ้างตาราง — เขียน <b>\"dry gangrene, CLTI, Rutherford 5\"</b> แล้วระบุว่าตีบที่<b>ระดับซึ่งสัญญาณเริ่มเปลี่ยน</b> พร้อมค่าที่เห็น",
+  "summary": [
+   "แกน: เนื้อดำแห้งขอบชัด + Doppler ผิดปกติ = <b>dry gangrene จาก CLTI</b> ต้องหาทางเพิ่มเลือดก่อนตัด",
+   "CLTI = <b>rest pain เกิน 2 สัปดาห์ แผลไม่หาย หรือ gangrene</b> ร่วมกับหลักฐาน PAD",
+   "Rutherford: 4 rest pain · <b>5 เนื้อตายส่วนน้อย</b> · 6 เนื้อตายเกิน transmetatarsal",
+   "ABI: ปกติ 1.0–1.4 · ≤0.9 = PAD · <b>&lt;0.4 รุนแรง</b> · &gt;1.4 หลอดเลือดแข็ง ใช้ toe pressure แทน",
+   "<b>Toe pressure &lt;30 mmHg</b> หรือ TcPO₂ &lt;30 แผลมักไม่หาย · ให้คะแนน WIfI",
+   "ชีพจร: femoral หาย = aortoiliac · มี femoral ไม่มี popliteal = <b>femoropopliteal</b> · เท้าหาย = tibial",
+   "รักษา: antiplatelet, high-intensity statin, เลิกบุหรี่ → CTA → <b>endovascular หรือ bypass</b> → ตัดนิ้ว"
+  ],
+  "mnemonic": "<b>\"แห้ง–เปิดเลือดก่อนตัด · เปียก–ตัดก่อนเปิดเลือด\"</b>",
+  "guide": "Global Vascular Guidelines on CLTI 2019; ACC/AHA Peripheral Artery Disease Guideline 2024",
+  "opinion": "<b>ไฟล์ไม่มีเฉลย ไม่มีรูป และไม่มีตาราง Doppler</b> · <b>ความมั่นใจปานกลาง</b>เรื่องวินิจฉัย และ<b>ความมั่นใจต่ำ</b>เรื่องระดับหลอดเลือด · ใช้ Rutherford 5 ตาม Global Vascular Guidelines 2019 เพราะเนื้อตายเฉพาะส่วน วันสอบให้อ่านระดับจากตารางจริง",
+  "variants": [
+   "Femoral คลำได้ popliteal คลำไม่ได้ เดินแล้วปวดน่อง → <b>superficial femoral artery</b> ตีบ",
+   "เบาหวาน แผลเท้าไม่หาย ABI 1.5 → ตรวจ <b>toe pressure/TBI</b> เพราะ ABI สูงหลอก",
+   "ชายปวดสะโพก หย่อนสมรรถภาพ femoral pulse หาย → <b>Leriche syndrome</b> (aortoiliac)",
+   "หลังสวนหัวใจ นิ้วเท้าม่วงเป็นจุด แต่ pedal pulse ดี → <b>cholesterol embolism</b>"
+  ]
+ },
+ "MDCU75|RoC|MEQ 9": {
+  "interp": "ฟิล์มสามท่า <b>PA, Waters และ panoramic</b> เห็น ramus ของ mandible หัก ถามชื่อแต่ละท่า โรค และรักษา คะแนนกระจายเท่ากัน จึงต้อง<b>จำหน้าที่ของแต่ละท่า</b>ให้ได้",
+  "why": "Mandible เป็นวงคล้ายห่วง แรงที่จุดหนึ่งมักส่งไป<b>หักอีกจุดด้านตรงข้าม</b> จึงต้องเห็นทั้งกระดูกในภาพเดียว ซึ่ง panoramic ทำได้ดีที่สุด แต่เห็นการเคลื่อนเข้าในหรือออกนอกไม่ชัด จึงคู่กับ PA mandible ส่วน Waters เงยหน้าให้ petrous หลบลงไป ใช้ดู maxilla, orbit และ sinus มากกว่า ramus มีกล้ามเนื้อ masseter กับ medial pterygoid หุ้มเหมือนเฝือก จึงมักเคลื่อนน้อย หลักรักษาคือ<b>คืน occlusion ให้ฟันสบเหมือนเดิม</b> ด้วย MMF แล้วยึด plate ถ้าเคลื่อน · ไฟล์เขียน <b>\"PA mandible, Water's view, Panoramic · Tx ORIF (plate and screws) + MMF\"</b>",
+  "wrong": [
+   "<b>Condylar fracture</b> หักที่ mandible เหมือนกัน แต่อยู่เหนือ ramus ที่คอ condyle — จะถูกถ้าเป็นคนคางกระแทกพื้น <b>อ้าปากแล้วคางเบี้ยวไปข้างที่หัก</b> เจ็บหน้าหู ซึ่งมักรักษาแบบ closed",
+   "<b>TMJ dislocation</b> สบฟันไม่ได้เหมือนกัน แต่ไม่มีรอยหัก condyle ออกมาหน้า articular eminence — จะถูกถ้าเป็นคน<b>หาวแล้วอ้าปากค้าง</b> หุบไม่ลง ซึ่งกดฟันกรามลงแล้วดันไปหลัง",
+   "<b>Zygomaticomaxillary complex fracture</b> เห็นชัดใน Waters — จะถูกถ้าเป็นคนถูกต่อยโหนกแก้ม <b>แก้มแบน ชาใต้ตา เลือดใน maxillary sinus</b> และขอบเบ้าตาไม่ต่อเนื่อง",
+   "<b>Soft diet อย่างเดียว</b> เบาเกินไปถ้าฟันสบผิดหรือกระดูกเคลื่อน — จะถูกถ้าเป็น<b>รอยร้าวไม่เคลื่อน ฟันสบปกติ</b> อ้าปากได้ และผู้ป่วยร่วมมือมาติดตามได้"
+  ],
+  "trap": "สลับชื่อ Waters กับ panoramic หรือเขียนแค่ fracture mandible โดยไม่บอก<b>ส่วนที่หัก</b> — ภาพโค้งเห็นฟันครบทุกซี่คือ panoramic ภาพเห็น maxillary sinus ชัดคือ Waters แล้วมองหา<b>จุดหักที่สอง</b>ทุกครั้ง",
+  "summary": [
+   "แกน: รักษา mandible fracture เพื่อ<b>คืน occlusion</b> ไม่ใช่แค่ให้กระดูกชนกัน",
+   "<b>Panoramic (OPG)</b> ดีที่สุดในฟิล์มธรรมดา · PA ดูการเคลื่อนในแนวซ้ายขวา · CT maxillofacial ละเอียดสุด",
+   "<b>Waters (occipitomental)</b>: maxilla, orbital rim, zygoma, maxillary sinus",
+   "ตรวจ: <b>malocclusion, trismus, ชาริมฝีปากล่าง</b> (inferior alveolar nerve), เลือดใต้ลิ้น",
+   "ตำแหน่งที่หักบ่อย: <b>condyle, body, angle, symphysis</b> · ramus พบน้อยเพราะมีกล้ามเนื้อหุ้ม",
+   "หักผ่านฟันหรือเหงือกฉีก = <b>open fracture</b> ให้ยาฆ่าเชื้อและดูแลช่องปาก",
+   "รักษา: ไม่เคลื่อน MMF ราว 4–6 สัปดาห์ · เคลื่อนหรือฟันสบผิด <b>ORIF ± MMF</b> · ดู airway และ C-spine ก่อน"
+  ],
+  "mnemonic": "<b>\"Pano = ทั้งขากรรไกร · Waters = โพรงแก้ม · PA = ซ้าย–ขวา\"</b>",
+  "guide": "Grabb and Smith's Plastic Surgery 9th ed. (2024) บท facial fractures; Schwartz's Principles of Surgery 11th ed. (2019)",
+  "opinion": "เห็นด้วยกับเฉลยในไฟล์ <b>ความมั่นใจสูง</b> · ถ้า ramus ไม่เคลื่อนและฟันสบดี <b>MMF อย่างเดียวก็พอ</b> จึงควรเขียนเงื่อนไขกำกับ · <b>ไม่มีรูปในไฟล์</b> ชื่อท่าถือตามที่โจทย์บอก",
+  "variants": [
+   "หัก symphysis สองข้าง นอนหงายแล้วหายใจครืด → <b>ดึงลิ้นหรือคางไปหน้า</b> แล้วใส่ท่อ",
+   "เด็ก 4 ปี condyle หัก ฟันสบดี → <b>closed treatment</b> และบริหารอ้าปากเร็ว",
+   "หลังอุบัติเหตุ ขยับ maxilla ทั้งแผงได้ → <b>Le Fort fracture</b> ส่ง CT maxillofacial",
+   "หลัง ORIF 1 สัปดาห์ บวมแดงมีหนองที่แนวหัก → <b>ระบายหนอง ให้ยาฆ่าเชื้อ</b> ตรวจความมั่นคงของ plate"
+  ]
+ }
+}

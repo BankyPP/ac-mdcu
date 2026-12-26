@@ -1,0 +1,205 @@
+{
+ "MDCU76|RoA|9": {
+  "interp": "เครื่องมือสี่ชิ้น A–D คือ clamp มีเขี้ยว กรรไกรโค้ง retractor เล็กสองปลาย และสายระบายต่อขวดสุญญากาศ ให้<b>เรียกชื่อและบอกการใช้ชิ้นละหนึ่งอย่าง</b> ชิ้น B ผู้จดเองไม่แน่ใจว่าเป็น <b>Metzenbaum หรือ Mayo</b>",
+  "why": "ชื่อเครื่องมืออ่านได้จากปลายของมัน A มีเขี้ยวขวางที่สุดปลายและล็อกได้ = <b>Kocher clamp</b> เขี้ยวกันลื่นจึงเหมาะกับเนื้อเหนียวหรือเนื้อที่จะตัดทิ้ง ไม่ใช่ลำไส้ที่จะเก็บ B ดูสัดส่วนด้ามต่อใบ <b>Metzenbaum ด้ามยาวใบสั้นบาง</b> ใช้เลาะเนื้อเยื่ออ่อน ส่วน Mayo ใบหนาใช้ตัด fascia C ปลายหนึ่งเป็นสามง่าม อีกปลายเป็นใบงอ = <b>Senn retractor</b> ใช้แหวกแผลตื้น D เป็นสายมีรูข้างต่อขวดสุญญากาศ = <b>Radivac drain</b> ดูดเลือดใต้ flap ให้ผิวแนบพื้นแผล · ไฟล์จด Radivac ว่า <b>\"active + vacuum\"</b> ใช้หลัง mastectomy และ thyroidectomy",
+  "wrong": [
+   "<b>Allis clamp</b> แทน Kocher เพราะจับแน่นเหมือนกัน แต่ปลาย Allis กว้างและมีฟันเล็กหลายซี่เรียงกัน ไม่ใช่เขี้ยวเดี่ยว — จะถูกถ้าเป็นภาพ<b>ปลายกางออกคล้ายหวีฟันถี่</b> ใช้จับขอบ fascia หรือผิวที่จะตัดออก",
+   "<b>Army-Navy retractor</b> แทน Senn เพราะมีสองปลายเหมือนกัน แต่ Army-Navy เป็นใบแบนงอทั้งสองข้าง — จะถูกถ้าเป็นภาพ<b>ไม่มีง่ามเลย และมีช่องยาวกลางด้าม</b> ใช้แหวกแผลที่ลึกกว่าเล็กน้อย",
+   "<b>Penrose drain</b> แทน Radivac ทั้งที่ Penrose เป็นท่อยางแบนนิ่ม ไม่ต่อขวด น้ำไหลออกตามแรงโน้มถ่วง — จะถูกถ้าเป็น<b>ฝีที่ I&amp;D แล้ว</b>ต้องการเปิดทางระบายแบบ passive open drain",
+   "<b>Jackson-Pratt drain</b> เป็น closed suction เหมือน Radivac แต่ต่อกับกระเปาะยางรูปลูกระเบิดที่บีบเอง — จะถูกถ้าเป็นภาพ<b>กระเปาะใสบีบได้ขนาด 100 mL</b> ไม่ใช่ขวดแข็งที่ดูดสุญญากาศมาแล้ว"
+  ],
+  "trap": "ชิ้น B ห้ามเว้นว่างเพราะไม่แน่ใจ — ดูใบก่อน <b>ใบบางสั้นด้ามยาวตอบ Metzenbaum, ใบหนากว้างตอบ Mayo</b> ส่วนชิ้น D ต้องมีคำว่า <b>closed active suction</b> เพราะคำว่า \"สายระบาย\" เฉย ๆ ได้ไม่เต็ม",
+  "summary": [
+   "แกน: <b>เขี้ยว ง่าม ใบ ขวด</b> สี่จุดนี้บอกชื่อเครื่องมือได้ก่อนนึกถึงการใช้",
+   "<b>Kocher</b> เขี้ยวสุดปลาย 1×2 จับ fascia หรือเนื้อที่จะตัดทิ้ง · Kelly/Mosquito ไม่มีเขี้ยว จับจุดเลือดออก",
+   "<b>Allis</b> ฟันถี่ จับขอบเนื้อ · <b>Babcock</b> ปลายมนมีรู ไม่มีเขี้ยว จับ appendix และลำไส้",
+   "<b>Metzenbaum</b> เลาะเนื้ออ่อน ห้ามใช้ตัดไหม · Mayo โค้งตัด fascia · Mayo ตรงตัดไหม",
+   "Retractor มือ: Senn (ตื้นมาก) → Army-Navy → Richardson → <b>Deaver (ช่องท้องลึก)</b>",
+   "Drain: <b>active closed = Radivac, Jackson-Pratt</b> · passive open = Penrose, corrugated",
+   "ถอด Radivac เมื่อออกน้อยกว่า <b>30 mL/วัน</b> · ขวดไม่ดูดให้หารอยรั่วหรือลิ่มเลือดอุด"
+  ],
+  "mnemonic": "<b>\"Kocher มีเขี้ยว, Senn มีง่าม, Metz ใบบาง, Radivac มีขวด\"</b>",
+  "guide": "Sabiston Textbook of Surgery 21st ed. (2022); Schwartz's Principles of Surgery 11th ed. (2019)",
+  "opinion": "<b>เห็นด้วยกับคีย์และคำตอบผู้จด ความมั่นใจปานกลาง</b> — ตรวจคีย์ 21 พ.ย. 2026 แล้วชื่อตรงกับตำรา แต่<b>ไม่มีรูปในไฟล์</b>และผู้จดเขียน ??? ไว้ที่กรรไกร จึงรับทั้ง <b>Metzenbaum และ Mayo</b> ตอนสอบตัดสินจากความหนาของใบ",
+  "variants": [
+   "จับ appendix ยกขึ้นโดยไม่ให้ฉีกระหว่าง appendectomy → <b>Babcock clamp</b>",
+   "หลัง total thyroidectomy คอบวมตึง หายใจเสียงดัง Radivac อุดตัน → <b>เปิดแผลระบาย hematoma ทันที</b>",
+   "ต้องแหวกตับให้เห็นถุงน้ำดีขณะผ่าตัดเปิดช่องท้อง → <b>Deaver retractor</b>",
+   "หลัง mastectomy ถอดสายแล้วมีน้ำใสขังใต้ผิว → <b>seroma</b> ดูดออกด้วยเข็มแบบ sterile"
+  ]
+ },
+ "MDCU76|RoA|10": {
+  "interp": "ตาเหลืองพร้อมก้อนนูนใต้ชายโครงขวา (A) และแลป direct bilirubin กับ ALP/GGT สูงเด่น = <b>Courvoisier sign จากท่อน้ำดีส่วนปลายอุดตัน</b> ถาม 5 ข้อ ตั้งแต่ <b>กายวิภาค แปลแลป DDx 4 โรค</b> จนถึงการส่งตรวจ",
+  "why": "ก้อนมะเร็งที่ปลายท่อน้ำดีค่อย ๆ อุด แรงดันย้อนขึ้นไปทำให้ถุงน้ำดีผนังปกติ<b>โป่งช้า ๆ จนคลำได้และไม่เจ็บ</b> ส่วนนิ่วทำให้ถุงน้ำดีอักเสบซ้ำจนผนังเป็นพังผืด จึงโป่งไม่ได้ A จึงเป็นถุงน้ำดีที่ <b>จุดตัดของชายโครงขวากับขอบนอก rectus</b> ระดับกระดูกอ่อนซี่ที่ 9 bilirubin ที่ผ่านตับแล้วไหลย้อนเข้าเลือด จึงเป็น direct และเยื่อบุท่อน้ำดีปล่อย ALP/GGT ขณะที่ AST/ALT ขึ้นเล็กน้อย การตรวจเริ่มที่ ultrasound แล้ว <b>CT pancreatic protocol</b> · ไฟล์จด <b>\"obstructive (direct hyperbilirubinemia)\"</b> และ DDx สี่ตัวในกลุ่ม periampullary",
+  "wrong": [
+   "<b>Choledocholithiasis</b> ทำให้ตัวเหลืองแบบ obstructive ได้ แต่ปวดบิดเป็นพัก ๆ และถุงน้ำดีมักหดคลำไม่ได้ — จะถูกถ้าเป็นหญิง 45 ปี <b>ปวด RUQ หลังอาหารมัน</b> เหลืองขึ้นลง ultrasound พบ CBD 10 mm มีนิ่ว",
+   "<b>Acute cholecystitis</b> คลำก้อนที่ RUQ ได้ แต่เจ็บมาก มีไข้ Murphy บวก และไม่ค่อยเหลืองมาก — จะถูกถ้าเป็นผู้ป่วยไข้ 38.5 ปวดต่อเนื่อง 2 วัน <b>ก้อนกดเจ็บและผนังถุงน้ำดีหนา</b>",
+   "<b>Hilar cholangiocarcinoma (Klatskin)</b> อุดเหนือ cystic duct ถุงน้ำดีจึงแฟบ — จะถูกถ้าเป็นผู้ป่วยเหลืองไม่เจ็บ <b>คลำถุงน้ำดีไม่ได้</b> และ CT เห็นท่อน้ำดีในตับโป่งสองข้างแต่ CBD ปกติ",
+   "แปลแลปเป็น <b>hepatocellular jaundice</b> ทั้งที่ ALP เด่น — จะถูกถ้าเป็นคนกินยาสมุนไพรแล้วเหลือง <b>AST/ALT เกิน 1,000 U/L</b> โดย ALP ขึ้นไม่ถึงสองเท่าและท่อน้ำดีไม่โป่งใน ultrasound"
+  ],
+  "trap": "ตอบ surface anatomy แค่ \"ใต้ชายโครงขวา\" และเขียน DDx เป็นนิ่วกับ hepatitis — ระบุให้ครบว่า <b>ขอบนอก rectus ตัดชายโครงที่กระดูกอ่อนซี่ 9</b> และให้ DDx <b>ทั้งสี่ตัวเป็นมะเร็งกลุ่ม periampullary</b>",
+  "summary": [
+   "แกน: <b>เหลือง + คลำถุงน้ำดีโตไม่เจ็บ = Courvoisier</b> → มะเร็งอุดท่อน้ำดีส่วนปลายจนกว่าจะพิสูจน์",
+   "Periampullary 4 ตัว: <b>head of pancreas (มากสุด), ampulla, distal CBD, duodenum</b>",
+   "ข้อยกเว้น: นิ่วที่ cystic duct พร้อม CBD, Mirizzi, <b>recurrent pyogenic cholangitis, choledochal cyst</b>",
+   "แลป cholestatic: <b>direct bilirubin เกินครึ่งของ total + ALP/GGT เด่น</b> · อุจจาระซีด ปัสสาวะเข้ม คัน",
+   "ระดับอุดตัน: ถุงน้ำดีโป่ง = <b>ใต้ cystic duct</b> · ถุงน้ำดีแฟบ = hilum",
+   "ลำดับ: US → <b>CT pancreatic protocol</b> → EUS-FNA เมื่อสงสัยหรือก่อน neoadjuvant · CA 19-9 ไว้ติดตาม",
+   "ตัดได้ → <b>Whipple</b> · ERCP stent เมื่อ cholangitis, bilirubin สูงมาก หรือตัดไม่ได้"
+  ],
+  "mnemonic": "<b>\"Courvoisier: เหลือง–โต–ไม่เจ็บ–ไม่ใช่นิ่ว\"</b> · DDx \"<b>หัว–แอม–ท่อ–ดูโอ</b>\"",
+  "guide": "NCCN Guidelines: Pancreatic Adenocarcinoma 2024; Sabiston Textbook of Surgery 21st ed. (2022) บท Biliary System",
+  "opinion": "<b>เห็นด้วยกับแนวในไฟล์ ความมั่นใจสูง</b> — ควรขยาย \"right costal margin\" ให้ชัด และเริ่มที่ <b>ultrasound ก่อน CT/MRI</b> · <b>ไม่มีรูปในไฟล์</b> และค่าแลปเป็นคำบรรยายที่ Claude เขียน เพราะผู้จดไม่ได้จดตัวเลข",
+  "variants": [
+   "เหลืองขึ้นลง ถ่ายดำเป็นพัก ๆ คลำถุงน้ำดีได้ → <b>ampullary carcinoma</b> ส่อง duodenoscopy + biopsy",
+   "เหลือง ไข้หนาวสั่น ปวด RUQ BP 80/50 → <b>acute cholangitis</b> ERCP ระบายด่วน",
+   "ก้อนหัวตับอ่อนหุ้ม SMA เกิน 180 องศา → <b>locally advanced</b> ให้ systemic therapy ก่อน",
+   "ชาย 55 ปี เบาหวานเพิ่งเป็น น้ำหนักลด 8 kg → <b>CT ตับอ่อน</b> หามะเร็ง"
+  ]
+ },
+ "MDCU76|RoA|11": {
+  "interp": "สถานีลงมือสองส่วนต่อหน้าอาจารย์ คือ <b>ล้างมือตามท่า WHO</b> และ<b>ทำแผลแห้งบนแผลเย็บสะอาด</b> คะแนนอยู่ที่ครบทุกท่า เวลา และการไม่ปนเปื้อน ไม่มีคำถามความรู้",
+  "why": "มือเป็นตัวพาเชื้อหลักในโรงพยาบาล และจุดที่คนถูไม่ทั่วคือ<b>หัวแม่มือ ปลายนิ้ว และซอกนิ้ว</b> ท่าของ WHO จึงออกแบบให้ครอบบริเวณเหล่านี้ แอลกอฮอล์ฆ่าเชื้อได้เมื่อ<b>ถูจนแห้งเองใน 20–30 วินาที</b> ส่วนล้างน้ำกับสบู่ใช้ 40–60 วินาที แผลเย็บสะอาดถือว่าสะอาดกว่าผิวรอบ จึงเช็ด<b>แนวแผลก่อนแล้วออกนอก</b> สำลีก้อนละครั้ง เพื่อไม่ลากเชื้อจากผิวเข้าหาแผล และแยก forceps หยิบของออกจาก forceps ที่แตะแผล · ไฟล์แปะขั้นตอน <b>NHS alcohol handrub</b> ส่วน dry dressing ไฟล์ไม่มีเฉลย",
+  "wrong": [
+   "<b>สะบัดมือหรือเช็ดเจลออก</b>ก่อนแห้ง ทำให้แอลกอฮอล์สัมผัสเชื้อไม่นานพอ — ที่ถูกคือกดเจลเต็มอุ้งมือแล้ว<b>ถูต่อจนแห้งเอง 20–30 วินาที</b> จึงใส่ถุงมือหรือแตะผู้ป่วย",
+   "<b>ใช้ forceps อันเดียว</b>ทั้งหยิบสำลีสะอาดและเช็ดแผล เชื้อจากแผลจึงกลับเข้าชุด — ที่ถูกคือ<b>อันหนึ่งหยิบส่ง อีกอันรับไปเช็ด</b> ปลายไม่แตะกัน และอันที่แตะแผลไม่กลับลงถาด",
+   "<b>เช็ดจากผิวรอบเข้าหาแผล</b> หรือใช้สำลีก้อนเดิมถูไปมา — ที่ถูกคือเช็ด<b>แนวแผลจากบนลงล่างหนึ่งครั้งแล้วทิ้ง</b> จากนั้นเช็ดออกทีละวงจนห่างแผลราว 5 cm",
+   "<b>ลืมล้างมือหลังถอดถุงมือ</b> เพราะคิดว่ามือไม่ได้แตะแผล ทั้งที่ถุงมือมีรูเล็กและปนเปื้อนตอนถอด — ที่ถูกคือทิ้งของลงถังขยะติดเชื้อ ถอดถุงมือ แล้ว<b>ทำ hand hygiene ซ้ำ</b>เป็นขั้นสุดท้าย"
+  ],
+  "trap": "ทำเร็วจนข้าม<b>หัวแม่มือกับปลายนิ้ว</b> ซึ่งเป็นสองท่าที่หักคะแนนง่ายที่สุด และปิดแผลโดยไม่<b>พูดประเมินแผล</b> — ให้บอกว่าไม่มีบวม แดง หนอง หรือแผลแยก ก่อนเริ่มเช็ดทุกครั้ง",
+  "summary": [
+   "ท่าถูมือ: <b>ฝ่ามือ → หลังมือ → ซอกนิ้ว → หลังนิ้ว → หัวแม่มือ → ปลายนิ้ว</b> (± ข้อมือ) สลับสองข้าง",
+   "เวลา: <b>เจล 20–30 วินาที · น้ำกับสบู่ 40–60 วินาที</b>",
+   "ใช้น้ำกับสบู่เมื่อ<b>มือเปื้อนเห็นชัด หรือดูแลผู้ป่วย C. difficile</b> เพราะแอลกอฮอล์ไม่ฆ่า spore",
+   "5 moments: <b>ก่อนแตะผู้ป่วย ก่อน aseptic หลังเจอสารคัดหลั่ง หลังแตะผู้ป่วย หลังแตะสิ่งรอบตัว</b>",
+   "ทำแผล: อธิบาย → ล้างมือ → เปิดชุด → ดูแผล → <b>เช็ดในออกนอก</b> → gauze → พลาสเตอร์ → ทิ้ง → ล้างมือ",
+   "แผลเย็บสะอาดปิดไว้ <b>24–48 ชั่วโมง</b> เมื่อเยื่อบุปิดแล้วเปิดและโดนน้ำได้",
+   "แดงลาม ปวดเพิ่ม หนอง = <b>surgical site infection</b> มักเกิดวันที่ 5–7 → เปิดแผลระบาย ส่งเพาะเชื้อ"
+  ],
+  "mnemonic": "<b>\"ฝ่า–หลัง–ซอก–ล็อก–โป้ง–ปลาย\"</b> แล้วแผล <b>\"ในออกนอก ก้อนละครั้ง\"</b>",
+  "guide": "WHO Guidelines on Hand Hygiene in Health Care 2009; CDC Guideline for the Prevention of Surgical Site Infection 2017",
+  "opinion": "<b>เห็นด้วยกับขั้นตอนล้างมือในไฟล์ ความมั่นใจสูง</b> ส่วน dry dressing <b>ไฟล์ไม่มีเฉลย</b> จึงเขียนตามหลัก aseptic technique ทั่วไป ตอนสอบควรพูดแต่ละขั้นออกเสียงไปพร้อมกับทำ",
+  "variants": [
+   "ออกจากห้องผู้ป่วยท้องเสีย C. difficile → <b>ล้างน้ำกับสบู่ 40–60 วินาที</b> ไม่ใช้เจล",
+   "แผล pressure injury มีโพรงและน้ำออกมาก → <b>wet dressing หรือ alginate/foam</b> แทน dry dressing",
+   "หยิบ gauze แล้วปลาย forceps แตะผ้าปูเตียง → <b>เปลี่ยน forceps และทิ้ง gauze</b>",
+   "วันที่ 6 หลังผ่า แผลแดงมีหนองซึม ไม่มีไข้ → <b>ตัดไหมเปิดแผลระบาย</b> และเพาะเชื้อ"
+  ]
+ },
+ "MDCU76|RoA|12": {
+  "interp": "ภาพ fluoroscopy ที่มีกล้องอยู่ใน duodenum และสารทึบรังสีเต็มท่อน้ำดีกับท่อตับอ่อน = <b>ERCP</b> ถามชื่อเต็ม โครงสร้าง A B C และข้อบ่งชี้ 2 ข้อ คะแนนอยู่ที่<b>สะกดชื่อเต็มครบทุกส่วน</b>",
+  "why": "กล้องมองข้างเข้าไปถึง duodenum ส่วนที่สอง แล้วสอดสายเข้า <b>ampulla of Vater</b> ฉีดสีย้อนขึ้น (retrograde) จึงเห็นทั้งท่อน้ำดีและท่อตับอ่อนในภาพเดียว A เป็นถุงที่แขนงออกด้านข้าง = gallbladder, B ทอดลงมาหากล้อง = <b>common bile duct</b>, C ทอดข้ามกลางตัวไปทางซ้าย = <b>main pancreatic duct</b> การฉีดสีเข้าท่อตับอ่อนเสี่ยง pancreatitis ปัจจุบันจึงใช้ MRCP หรือ EUS วินิจฉัย และเก็บ ERCP ไว้<b>รักษา</b> เช่น คีบนิ่ว ระบายหนอง ใส่ stent · ไฟล์ให้ข้อบ่งชี้ <b>\"choledocholithiasis, bile duct malignancy, pancreatic tumor, chronic pancreatitis\"</b>",
+  "wrong": [
+   "<b>MRCP</b> ให้ภาพท่อน้ำดีเหมือนกัน แต่ไม่มีกล้อง ไม่ฉีดสี และทำการรักษาไม่ได้ — จะถูกถ้าเป็นภาพ<b>MRI T2 ที่ท่อน้ำดีสว่างบนพื้นดำ</b> ใช้หานิ่วในคนที่เสี่ยงปานกลาง",
+   "<b>PTC/PTBD</b> ฉีดสีผ่านผิวหนังและเนื้อตับลงมา ภาพจึงเห็นเข็มเข้าจากชายโครงขวาและไม่มีกล้อง — จะถูกถ้าเป็นผู้ป่วย <b>hilar cholangiocarcinoma</b> ที่ท่อในตับโป่งและ ERCP เข้าไม่ถึง",
+   "<b>T-tube cholangiogram</b> ฉีดสีผ่านสายตัว T ที่คาไว้หลังเปิด CBD — จะถูกถ้าเป็นผู้ป่วย<b>หลัง CBD exploration วันที่ 7–10</b> ตรวจนิ่วค้างก่อนถอดสาย โดยภาพจะเห็นสาย T ไม่เห็นกล้อง",
+   "เขียนข้อบ่งชี้ว่า <b>gallstone ในถุงน้ำดีที่ไม่มีอาการ</b> ซึ่งไม่ต้องทำอะไร และ ERCP เอานิ่วในถุงน้ำดีไม่ได้ — จะถูกถ้าเป็นนิ่วที่<b>หลุดลง CBD จนมีเหลืองหรือ cholangitis</b>"
+  ],
+  "trap": "เขียนว่า \"endoscopic retrograde cholangiography\" ขาดส่วนตับอ่อน หรือสลับ B กับ C — ชื่อเต็มต้องมี <b>cholangio + pancreato + graphy</b> และท่อที่<b>ข้ามกระดูกสันหลังไปทางซ้าย</b>คือท่อตับอ่อนเสมอ",
+  "summary": [
+   "แกน: ERCP = <b>Endoscopic Retrograde Cholangiopancreatography</b> เน้นรักษา ไม่ใช่วินิจฉัย",
+   "A gallbladder · <b>B common bile duct</b> · <b>C main pancreatic duct (Wirsung)</b> เปิดร่วมที่ major papilla",
+   "ข้อบ่งชี้หลัก: <b>CBD stone, acute cholangitis, malignant obstruction, bile leak/stricture</b>",
+   "Cholangitis: <b>ระบายด่วนใน grade III</b> และภายใน 24–48 ชั่วโมงใน grade II",
+   "แทรกซ้อน: <b>pancreatitis 3–10%</b> มากสุด · เลือดออกหลัง sphincterotomy · perforation · cholangitis",
+   "ลด pancreatitis ด้วย <b>rectal indomethacin/diclofenac</b> ± pancreatic stent ในคนเสี่ยงสูง",
+   "วินิจฉัยนิ่ว CBD เสี่ยงปานกลางใช้ <b>MRCP หรือ EUS</b> · เสี่ยงสูงไป ERCP ได้เลย"
+  ],
+  "mnemonic": "<b>\"E-กล้อง R-ย้อน C-น้ำดี P-ตับอ่อน\"</b> · ข้อบ่งชี้ \"<b>นิ่ว–หนอง–มะเร็ง–รั่ว</b>\"",
+  "guide": "ASGE Guideline on the Role of Endoscopy in Choledocholithiasis 2019; Tokyo Guidelines 2018 (TG18) for Acute Cholangitis",
+  "opinion": "<b>เห็นด้วยกับเฉลยในไฟล์ ความมั่นใจสูง</b> — ข้อบ่งชี้ที่ปลอดภัยที่สุดคือ <b>choledocholithiasis และ malignant obstruction ที่ต้องใส่ stent</b> เพราะเป็นการรักษา · <b>ไม่มีรูปในไฟล์</b> ใช้ตำแหน่ง A B C ตามที่ผู้จดบอก",
+  "variants": [
+   "หลัง ERCP 6 ชั่วโมง ปวดทะลุหลัง lipase สูง 5 เท่า → <b>post-ERCP pancreatitis</b> ให้น้ำและยาแก้ปวด",
+   "หลัง LC วันที่ 3 น้ำดีออกทาง drain → <b>ERCP + stent</b> รักษา cystic stump leak",
+   "หญิงนิ่วถุงน้ำดี bilirubin 2.5 CBD 7 mm ไม่มีไข้ → <b>MRCP หรือ EUS</b> ก่อน",
+   "หลัง ERCP ปวดท้อง มีลมใน retroperitoneum → <b>duodenal perforation</b> ทำ CT"
+  ]
+ },
+ "MDCU76|RoA|MEQ 1": {
+  "interp": "ทารก 6 สัปดาห์ ตัวเหลืองและ<b>อุจจาระซีดเหมือนดินเหนียว</b> = น้ำดีลงลำไส้ไม่ได้ ถาม DDx 2 โรค และการจัดการเมื่ออยู่ รพช. ซึ่งคำตอบสำคัญคือ<b>ส่งต่อให้ทันเวลา</b> ไม่ใช่รักษาเอง",
+  "why": "สีอุจจาระมาจากน้ำดี ถ้าซีดแปลว่าทางเดินน้ำดีอุดหรือตับหลั่งไม่ได้ ในวัยนี้ <b>biliary atresia</b> มาก่อน เพราะท่อน้ำดีนอกตับอักเสบและตันเป็นพังผืดในไม่กี่สัปดาห์หลังเกิด น้ำดีคั่งทำลายตับจนเป็น cirrhosis จึงต้องทำ <b>Kasai portoenterostomy ก่อนอายุ 60 วัน</b> ทารกคนนี้ราว 42 วัน จึงเหลือเวลาไม่ถึง 3 สัปดาห์ โรคที่สองคือ choledochal cyst ซึ่ง ultrasound แยกได้ ที่ รพช. ทำเท่าที่เร็ว คือ direct bilirubin, ultrasound และ <b>vitamin K</b> แล้วส่งต่อ · ไฟล์จด <b>\"Biliary atresia, choledochal cyst\"</b> และ รพช. ให้ U/S แล้ว refer รพ.ใหญ่",
+  "wrong": [
+   "<b>Breast milk jaundice</b> เหลืองนานในทารกที่โตดี แต่เป็น indirect และอุจจาระยังเหลืองทอง — จะถูกถ้าเป็นทารก 3 สัปดาห์ กินนมแม่ น้ำหนักขึ้นดี <b>direct bilirubin ต่ำกว่า 1 mg/dL</b>",
+   "<b>Neonatal hepatitis</b> เป็น cholestasis เหมือนกัน แต่ทางเดินน้ำดีเปิดอยู่ อุจจาระมักซีดไม่ตลอด — จะถูกถ้าเป็นทารกน้ำหนักแรกเกิดน้อย <b>HIDA scan เห็นสารลงลำไส้</b> และถุงน้ำดีปกติ",
+   "<b>นัดดูอาการซ้ำอีก 2–4 สัปดาห์</b> เพราะเห็นว่ากินได้และร่าเริง ทำให้เลย 60 วันแล้วผล Kasai แย่ลง — จะถูกถ้าเป็นทารกที่<b>อุจจาระสีปกติและเหลืองแบบ indirect</b> ซึ่งต่ำลงเรื่อย ๆ",
+   "<b>เปิดไฟ phototherapy</b> ซึ่งลดได้เฉพาะ indirect bilirubin และทำให้ผิวเป็นสีบรอนซ์เมื่อ direct สูง — จะถูกถ้าเป็นทารก 3 วัน <b>ABO incompatibility</b> bilirubin รวม 19 mg/dL แบบ indirect"
+  ],
+  "trap": "ตอบที่ รพช. ว่า \"ส่ง HIDA, liver biopsy, Kasai\" ซึ่งทำที่นั่นไม่ได้และเสียเวลา — เขียนเป็น <b>ตรวจเร็ว, ให้ vitamin K, refer ภายในไม่กี่วัน</b> พร้อมระบุ<b>เส้นตาย Kasai ก่อน 60 วัน</b>เป็นเหตุผล",
+  "summary": [
+   "แกน: <b>เหลืองเกิน 2 สัปดาห์ + อุจจาระซีด = cholestasis</b> คิด biliary atresia ก่อนเสมอ",
+   "ทารกเหลืองเกิน 14 วันต้องตรวจ <b>direct bilirubin</b> · มากกว่า 1 mg/dL ถือว่าผิดปกติ",
+   "Ultrasound: <b>ถุงน้ำดีเล็กหรือไม่เห็น, triangular cord sign</b> → atresia · ถุงน้ำที่ CBD → choledochal cyst",
+   "ยืนยันที่ศูนย์ใหญ่: HIDA, <b>liver biopsy (bile duct proliferation)</b>, intraoperative cholangiogram",
+   "รักษา: <b>Kasai ก่อน 60 วัน</b> · ล้มเหลวหรือมาช้า → liver transplantation",
+   "Choledochal cyst: <b>cyst excision + Roux-en-Y hepaticojejunostomy</b> เพราะเสี่ยง cholangiocarcinoma",
+   "รพช.: LFT, PT/INR, <b>vitamin K</b>, US, นม MCT, stool color card แล้ว<b>ส่งต่อด่วน</b>"
+  ],
+  "mnemonic": "<b>\"ซีดให้รีบ: เจาะ–K–ส่ง ก่อน 60 วัน\"</b>",
+  "guide": "NASPGHAN/ESPGHAN Guideline for Evaluation of Cholestatic Jaundice in Infants 2017; Holcomb and Ashcraft's Pediatric Surgery 7th ed. (2020)",
+  "opinion": "<b>เห็นด้วยกับเฉลยในไฟล์ ความมั่นใจสูง</b> — สองโรคและแผน U/S แล้ว refer ถูก ควรเติม <b>direct bilirubin กับ vitamin K</b> และบอกว่าต้องส่งให้ทัน Kasai · <b>ไม่มีรูปในไฟล์</b> บรรยายตามที่ผู้จดเขียนว่าขี้สีซีด",
+  "variants": [
+   "หลัง Kasai 1 เดือน ไข้ เหลืองกลับมา อุจจาระซีด → <b>ascending cholangitis</b> IV antibiotic",
+   "เด็ก 3 ปี ปวดท้อง เหลือง คลำก้อน RUQ → <b>choledochal cyst</b> ทำ US แล้ว MRCP",
+   "ทารก cholestasis หน้าเฉพาะ peripheral pulmonary stenosis → <b>Alagille syndrome</b>",
+   "ทารก 100 วัน biliary atresia ตับแข็งท้องมาน → ประเมิน <b>liver transplantation</b>"
+  ]
+ },
+ "MDCU76|RoA|MEQ 2": {
+  "interp": "เคยผ่าตัดท้อง ปวดบิด อาเจียน ท้องอืด ฟิล์มเห็นลำไส้เล็กโป่งและระดับน้ำเป็นขั้นบันได = <b>adhesive small bowel obstruction</b> ถาม 4 ขั้น คือ <b>ชื่อชุดฟิล์ม สิ่งที่เห็น สาเหตุ และการรักษา</b>",
+  "why": "พังผืดหลังผ่าตัดรั้งลำไส้เล็กให้พับ เป็น<b>สาเหตุอันดับหนึ่งของ SBO</b> ลมและน้ำค้างเหนือจุดอุด ท่านอนจึงเห็นห่วงโป่งเกิน 3 cm กลางท้องพร้อม <b>valvulae conniventes</b> ท่ายืนเห็นระดับน้ำหลายระดับ ห่วงเดียวกันระดับสองข้างต่างกันเพราะลำไส้ยังบีบสู้ ส่วน CXR ยืนมีไว้หา free air ราว <b>70–80% หายโดยไม่ผ่า</b> เมื่อพักลำไส้ ใส่ NG และแก้น้ำเกลือแร่ แต่ถ้าลำไส้ขาดเลือดต้องผ่าทันที · ไฟล์จด <b>\"step ladder pattern, different height in the same loop\"</b> จาก adhesion และรักษา conservative 80%",
+  "wrong": [
+   "<b>Paralytic ileus</b> ลมกระจายทั้งลำไส้เล็กและใหญ่จนถึง rectum ปวดตื้อ ไม่มีเสียงลำไส้ — จะถูกถ้าเป็นผู้ป่วย<b>หลังผ่าตัดเปิดท้องวันที่ 2</b> K 2.8 ท้องอืดทั่วแต่ไม่ปวดบิด",
+   "<b>Large bowel obstruction</b> ห่วงโป่งอยู่ขอบนอกของท้องและเห็น haustra ไม่พาดเต็มความกว้าง — จะถูกถ้าเป็นชาย 70 ปี <b>ท้องผูกสลับท้องเสีย น้ำหนักลด</b> ไม่เคยผ่าตัด สงสัยมะเร็ง sigmoid",
+   "สั่ง <b>ผ่า adhesiolysis ทันที</b>ทุกราย ทั้งที่ส่วนใหญ่หายเองและการผ่าสร้างพังผืดใหม่ — จะถูกถ้ามี<b>ปวดต่อเนื่อง ไข้ ท้องแข็ง lactate สูง</b> หรือ CT เห็น closed loop",
+   "ตอบสาเหตุว่า <b>gallstone ileus</b> ซึ่งต้องเห็นลมในท่อน้ำดีและนิ่วใน RLQ — จะถูกถ้าเป็นหญิงสูงอายุ<b>ไม่เคยผ่าตัด</b> มีนิ่วถุงน้ำดี และฟิล์มเห็น pneumobilia"
+  ],
+  "trap": "เขียน conservative แล้วไม่บอก<b>เกณฑ์หยุดรอ</b> — ใส่บรรทัดปิดว่าผ่าเมื่อมี strangulation, complete obstruction หรือ<b>ไม่ดีขึ้นใน 48–72 ชั่วโมง</b> และอย่าลืมนับ CXR ยืนเป็นฟิล์มที่สามของชุด",
+  "summary": [
+   "แกน: <b>เคยผ่า + ปวดบิด + อาเจียน + ไม่ผายลม = adhesive SBO</b> จนกว่า CT จะบอกอย่างอื่น",
+   "Acute abdomen series: <b>supine abdomen, upright abdomen, upright PA chest</b>",
+   "กฎ 3-6-9: ลำไส้เล็กเกิน <b>3 cm</b> · ลำไส้ใหญ่ 6 cm · cecum 9 cm ถือว่าโป่ง",
+   "สาเหตุ SBO: <b>adhesion → hernia → tumor</b> · ไม่เคยผ่าให้คลำขาหนีบและ femoral hernia ทุกครั้ง",
+   "Conservative: <b>NPO, NG, IV isotonic fluid, แก้ K, Foley</b> ตรวจท้องซ้ำทุก 4–6 ชั่วโมง",
+   "<b>Gastrografin 100 mL</b>: สีถึง colon ใน 24 ชั่วโมง ทำนายว่าหายโดยไม่ต้องผ่า ถ้าไม่ถึงให้เตรียมผ่า",
+   "Strangulation: <b>ปวดไม่พัก ชีพจรเร็ว ไข้ WBC และ lactate สูง</b> CT ผนังไม่ติดสี → ผ่าทันที"
+  ],
+  "mnemonic": "<b>\"พัก–ท่อ–น้ำ–สี ถ้าไม่ดี 3 วันจึงมีด\"</b> (NPO, NG, IV, Gastrografin, ผ่า)",
+  "guide": "WSES Bologna Guidelines for Adhesive Small Bowel Obstruction 2017 (published 2018); Sabiston Textbook of Surgery 21st ed. (2022)",
+  "opinion": "<b>เห็นด้วยกับเฉลยในไฟล์ ความมั่นใจสูง</b> — ฟิล์ม สิ่งที่เห็น และ conservative ถูก ควรเติม<b>ข้อบ่งชี้ผ่าตัด</b>ให้ครบ · <b>ไม่มีรูปในไฟล์</b> และประวัติเคยผ่าตัดเป็นส่วนที่เติมในเนื้อเรื่องให้เข้ากับคำตอบ adhesion",
+  "variants": [
+   "หญิง 78 ปี ไม่เคยผ่าตัด SBO ก้อนใต้ inguinal ligament กดเจ็บ → <b>strangulated femoral hernia</b> ผ่าด่วน",
+   "SBO วันที่ 2 ให้ Gastrografin สีถึง cecum ใน 8 ชั่วโมง → <b>ถอด NG เริ่มจิบน้ำ</b>",
+   "CT เห็น mesentery บิดเป็นเกลียวและผนังไม่ติดสี → <b>emergency laparotomy</b>",
+   "มะเร็งรังไข่กระจายทั่วท้อง SBO หลายจุด → <b>palliative</b> octreotide และ venting gastrostomy"
+  ]
+ },
+ "MDCU76|RoA|MEQ 3": {
+  "interp": "กลืนลำบากทั้งของแข็งและของเหลวพร้อมอาหารไม่ย่อยไหลย้อน ภาพกลืนสีเห็นหลอดอาหารโป่งปลายแหลม = <b>achalasia</b> ถาม 3 ข้อสั้น คือ <b>ชื่อการตรวจ สิ่งที่เห็น และโรค</b> คะแนนอยู่ที่คำว่า bird's beak",
+  "why": "เซลล์ประสาทใน myenteric plexus ของหลอดอาหารส่วนล่างหายไป <b>LES จึงไม่คลายและ body ไม่บีบไล่</b> อาหารค้างเหนือรอยต่อจนหลอดอาหารขยาย ปลายเรียวเรียบเพราะเป็นกล้ามเนื้อหดเกร็ง ไม่ใช่ก้อน จึงเห็นเป็น <b>bird's beak ที่ GEJ</b> การเสียที่การบีบตัวทำให้<b>กลืนน้ำและของแข็งลำบากพร้อมกัน</b>ตั้งแต่ต้น ต่างจากมะเร็งที่เริ่มจากของแข็ง ต้องยืนยันด้วย <b>high-resolution manometry</b> และทำ EGD ตัดมะเร็งที่ GEJ ออก · ไฟล์จด <b>\"bird beak sign, esophageal dilatation &amp; tapering\"</b> ที่ GEJ แล้วสรุป achalasia",
+  "wrong": [
+   "<b>Esophageal cancer</b> ตีบเหมือนกัน แต่ขอบขรุขระ มี shouldering และกลืนของแข็งไม่ได้ก่อน — จะถูกถ้าเป็นชาย 62 ปี ดื่มสุรา สูบบุหรี่ <b>น้ำหนักลด 10 kg ใน 3 เดือน</b> ภาพเป็น apple-core",
+   "<b>Peptic stricture</b> เรียบได้ แต่ตีบสั้นเหนือ GEJ มักมี hiatal hernia และหลอดอาหารไม่โป่งมาก — จะถูกถ้าเป็นคนมี<b>แสบอกเรื้อรังหลายปี</b> แล้วค่อยกลืนของแข็งลำบาก ซึ่งรักษาด้วย dilatation และ PPI",
+   "<b>Diffuse esophageal spasm</b> ภาพเป็นเกลียว corkscrew ไม่ใช่ปลายแหลม และเจ็บอกเด่น — จะถูกถ้าเป็นหญิง 50 ปี เจ็บอกบีบขณะดื่มน้ำเย็น EKG ปกติ <b>manometry พบ premature contraction</b>",
+   "<b>Scleroderma esophagus</b> บีบตัวไม่ได้เหมือนกัน แต่ LES หลวม สีจึงไหลผ่านและมี reflux มาก — จะถูกถ้าเป็นหญิงผิวนิ้วตึง <b>Raynaud phenomenon</b> และ manometry พบความดัน LES ต่ำ"
+  ],
+  "trap": "ตอบโรคถูกแต่บรรยายแค่ \"ตีบ\" — ต้องครบ <b>โป่ง + ปลายเรียวเรียบที่ GEJ + ไม่มีลมในกระเพาะ</b> และในคนอายุเกิน 60 ปีที่น้ำหนักลดเร็ว ให้เขียนระวัง <b>pseudoachalasia</b> จากมะเร็ง cardia",
+  "summary": [
+   "แกน: <b>กลืนน้ำและของแข็งลำบากพร้อมกัน + สำรอกอาหารค้าง + bird's beak = achalasia</b>",
+   "ลำดับตรวจ: barium swallow → <b>EGD ตัดมะเร็ง</b> → high-resolution manometry ยืนยัน",
+   "Manometry: <b>IRP สูง (LES ไม่คลาย) + ไม่มี peristalsis ปกติ</b> ครบทั้งสองข้อ",
+   "Chicago: type I ไม่มีแรงดัน · <b>type II panesophageal ตอบสนองดีที่สุด</b> · type III spastic เหมาะ POEM",
+   "รักษาหลัก: <b>pneumatic dilatation, Heller myotomy + Dor/Toupet, POEM</b> · ระวัง perforation และ reflux",
+   "ผ่าตัดไม่ไหว: <b>botulinum toxin</b> หรือ nitrate/CCB ซึ่งได้ผลชั่วคราว",
+   "ระยะยาวเสี่ยง <b>aspiration pneumonia, megaesophagus และ squamous cell carcinoma</b>"
+  ],
+  "mnemonic": "<b>\"นกจิบน้ำไม่ลง\"</b>: ปากนก = LES ไม่คลาย น้ำก็ลงไม่ได้ จึงคิด achalasia",
+  "guide": "ACG Clinical Guidelines: Diagnosis and Management of Achalasia 2020; Chicago Classification version 4.0 (2021)",
+  "opinion": "<b>เห็นด้วยกับเฉลยในไฟล์ ความมั่นใจสูง</b> — ชื่อการตรวจ คำบรรยาย และโรคตรงกันหมด ควรเติมว่า<b>ยืนยันด้วย manometry และส่อง EGD</b> · <b>ไม่มีรูปในไฟล์</b> แต่ผู้จดบอกชื่อโรคมาโดยตรง",
+  "variants": [
+   "หลัง pneumatic dilatation 2 ชั่วโมง เจ็บอก มีลมใต้ผิวคอ → <b>esophageal perforation</b> ทำ CT/กลืนสีละลายน้ำ",
+   "Manometry พบ type III หดเกร็งแรง → <b>POEM</b> ตัดกล้ามเนื้อได้ยาวกว่า",
+   "ชายจากอเมริกาใต้ หลอดอาหารโป่ง หัวใจโต ลำไส้ใหญ่โป่ง → <b>Chagas disease</b>",
+   "ชาย 85 ปี หัวใจวายรุนแรง achalasia ผอมมาก → <b>botulinum toxin ที่ LES</b>"
+  ]
+ }
+}

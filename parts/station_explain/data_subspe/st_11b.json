@@ -1,0 +1,234 @@
+{
+ "MDCU77|RoB|11": {
+  "interp": "ตารางเติมคำจากรูป 2 รูป คือ<b>ถุงน้ำใต้ผิวหนังที่ติดเชื้อ</b> กับการผ่าถุงน้ำดีแบบเปิด แต่ละรูปต้องตอบ<b>ชื่อหัตถการ</b> และเลือก<b>ชนิด drain</b> จากของที่วาง คะแนนจึงอยู่ที่จับคู่แผลกับสายระบายให้ถูก",
+  "why": "หลักเลือกคือ<b>แผลเปิดหรือโพรงปิด</b> · ถุงน้ำติดเชื้อต้องกรีดระบายหนอง (I&D) ก่อน เพราะตอนอักเสบผนังถุงเปื่อย เลาะไม่หมดและแผลปนเปื้อน จึงนัดตัดทั้งถุงภายหลัง ระหว่างนั้นใส่ <b>Penrose ซึ่งเป็นยางแบนแบบ passive</b> กันปากแผลปิดก่อนก้นแผล · ใต้ตับเป็นโพรงปิดสะอาด ของที่ออกเป็นเลือดหรือน้ำดี จึงใช้ <b>Jackson-Pratt ซึ่งเป็น closed suction</b> วัดปริมาณและดูสีได้ เชื้อย้อนเข้าน้อยกว่า · ไฟล์เขียน <b>\"Incision and drainage แล้ว excision, penrose drain\"</b> และ \"Open cholecystectomy, Jackson-Pratt drain\"",
+  "wrong": [
+   "<b>Excision ทั้งถุงทันที</b>ในรูปแรก ทำได้ยากเพราะผนังถุงเปื่อยและเนื้อรอบบวม จึงเป็นซ้ำและแผลแยก — จะถูกถ้าเป็น<b>epidermal cyst ที่ไม่แดง ไม่เจ็บ ไม่มีหนอง</b> ตัดเป็นรูปรีรวมรูเปิดออกทั้งถุง",
+   "เลือก <b>Jackson-Pratt ให้แผลฝี</b> ใช้ไม่ได้ผล เพราะแผลเปิดรั่วอากาศจึงไม่เกิดแรงดูด และหนองข้นอุดรู — จะถูกถ้าเป็น<b>แผลปิดสนิทที่มีโพรงใต้ flap</b> เช่น หลัง mastectomy",
+   "เลือก <b>Penrose ให้ใต้ตับหลังผ่าถุงน้ำดี</b> ระบายได้แต่เป็นทางเปิดให้เชื้อเข้าและวัดปริมาณน้ำดีไม่ได้ — จะถูกถ้าเป็น<b>แผลตื้นที่มีหนอง</b> ซึ่งให้ซึมลง gauze ได้",
+   "เลือก <b>T-tube</b> ให้รูปที่สอง ซึ่งวางในท่อน้ำดี ไม่ใช่ในโพรงใต้ตับ — จะถูกถ้าเป็นการผ่าที่<b>เปิด CBD เอานิ่วออก (choledochotomy)</b> แล้วต้องระบายน้ำดีและถ่าย cholangiogram"
+  ],
+  "trap": "เขียนแค่ I&D แล้วหยุด — ต้องต่อด้วย <b>นัด excision เมื่อหายอักเสบ</b> เพราะผนังถุงที่เหลือทำให้เป็นซ้ำ และอย่าเขียนว่า drain จำเป็นทุกรายหลังผ่าถุงน้ำดี ให้เขียนว่า<b>ใส่เมื่อสงสัยน้ำดีรั่วหรือเลือดออก</b>",
+  "summary": [
+   "แกน: แผลเปิดมีหนอง = <b>passive (Penrose)</b> · โพรงปิดสะอาด = <b>closed suction (JP)</b>",
+   "Passive อาศัยแรงโน้มถ่วงและ capillary: <b>Penrose, corrugated</b> ไหลลง gauze วัดปริมาณไม่ได้",
+   "Active closed suction: <b>Jackson-Pratt, Redivac, Blake</b> มีลูกบีบหรือขวดสุญญากาศ",
+   "Infected cyst: I&D ขูด keratin ล้าง ใส่ Penrose หรือ packing → <b>ตัดถุงเมื่อสงบราว 4–6 สัปดาห์</b>",
+   "Open cholecystectomy: <b>Kocher (right subcostal) incision</b> เลาะจาก fundus ลงมาหา cystic duct ได้",
+   "สีใน drain บอกปัญหา: <b>เขียว/เหลือง = bile leak</b> · แดงสดต่อเนื่อง = เลือดออก · ขุ่น = ติดเชื้อ",
+   "ถอด closed suction เมื่อ<b>น้อยกว่าราว 30 mL ต่อวัน</b>และใส ปล่อยไว้นานเพิ่มการติดเชื้อ"
+  ],
+  "mnemonic": "<b>\"หนองเปิด Penrose · โพรงปิด JP\"</b> · ท่อน้ำดีเปิด = T-tube",
+  "guide": "Sabiston Textbook of Surgery 21st ed. (2022); Schwartz's Principles of Surgery 11th ed. (2019) บท Gallbladder and the Extrahepatic Biliary System",
+  "opinion": "<b>เห็นด้วยกับเฉลยในไฟล์ ความมั่นใจปานกลาง-สูง</b> · open cholecystectomy ส่วนใหญ่ไม่จำเป็นต้องใส่ drain แต่ถ้าใส่ให้ใช้ <b>closed suction</b> ตามคีย์ · <b>ไม่มีรูปในไฟล์</b> และข้อย่อย 11.3 ผู้จดจำไม่ได้",
+  "variants": [
+   "หลัง modified radical mastectomy มีโพรงใต้ skin flap → <b>closed suction drain</b> กัน seroma",
+   "JP หลังผ่าถุงน้ำดีวันที่ 2 ออกน้ำสีเขียว 300 mL → <b>bile leak</b> ทำ ERCP ใส่ stent",
+   "หนองคั่งในเยื่อหุ้มปอด pH 7.0 → <b>chest tube ต่อ underwater seal</b>",
+   "ฝีในช่องท้อง 6 cm หลังไส้ติ่งแตก อาการคงที่ → <b>percutaneous pigtail drain</b> นำด้วย CT"
+  ]
+ },
+ "MDCU77|RoB|12": {
+  "interp": "ปวดท้อง 4 ชั่วโมงกับฟิล์มทรวงอกที่มี<b>ลมใต้กะบังลม</b> = <b>pneumoperitoneum</b> จากอวัยวะกลวงทะลุ ถาม 3 ขั้น คือสิ่งที่เห็น สาเหตุ 2 อย่าง และประวัติที่ใช้แยก ซึ่งต้อง<b>ถามให้ตรงกับสาเหตุที่ตอบไว้</b>",
+  "why": "ลมลอยขึ้นที่สูงสุด ท่ายืนจึงเห็นเป็น<b>แถบดำรูปเคียวระหว่างกะบังลมกับตับ</b> และเห็นได้แม้มีลมเพียงไม่กี่ mL · แผลที่ผนังหน้าของ duodenum หรือกระเพาะทะลุพบบ่อยที่สุด กรดรั่วทำให้<b>ปวดทันทีทั่วท้องและท้องแข็ง</b> ผู้ป่วยจึงมาเร็วในไม่กี่ชั่วโมง ส่วนลำไส้ใหญ่ทะลุมักมีโรคนำมาก่อนและติดเชื้อรุนแรงกว่า · ประวัติที่แยกได้คือ <b>NSAID ยาหม้อ ยาลูกกลอน ปวดแสบลิ้นปี่เดิม</b> เทียบกับการขับถ่ายเปลี่ยนและน้ำหนักลด · ไฟล์เขียน \"Pneumoperitoneum\" จาก <b>\"Gastric perforation, bowel perforation\"</b> และให้ถามยาแก้ปวด ยาหม้อ ยาต้ม กับปวดแสบหลังอาหาร",
+  "wrong": [
+   "<b>Chilaiditi sign</b> ลำไส้ใหญ่แทรกระหว่างตับกับกะบังลม เห็นลมเหมือนกันแต่มี haustra — จะถูกถ้าเป็นคนไม่ปวดท้อง หน้าท้องนุ่ม และเห็น<b>รอยพับลำไส้อยู่ในแถบดำ</b>",
+   "ตอบสาเหตุเป็น <b>acute pancreatitis</b> ซึ่งปวดลิ้นปี่เฉียบพลันเหมือนกันแต่ไม่ทำให้มีลมอิสระ — จะถูกถ้าเป็นคนดื่มสุราหนัก ปวดร้าวหลัง <b>lipase สูงกว่า 3 เท่า</b> และฟิล์มไม่มีลม",
+   "ตอบสาเหตุเป็น <b>perforated appendicitis</b> เป็นตัวหลัก ทั้งที่รูมักถูก omentum ปิดและลมน้อยมาก — จะถูกถ้าเป็นเด็ก 8 ปี ปวดย้ายไป RLQ 3 วัน <b>US เห็นฝีข้างไส้ติ่ง</b>",
+   "ถามประวัติกว้าง ๆ แค่ <b>ปวดตรงไหน กี่คะแนน</b> ซึ่งทั้งสองสาเหตุตอบเหมือนกันจึงแยกไม่ได้ — ที่ถูกคือถาม<b>ยาแก้ปวด ยาชุด ยาหม้อ</b> เทียบกับถ่ายเป็นเลือด ท้องผูกใหม่ และน้ำหนักลด"
+  ],
+  "trap": "ตอบโรคทันทีว่า \"peptic perforation\" ในข้อแรก ทั้งที่<b>ฟิล์มบอกได้แค่ pneumoperitoneum</b> สาเหตุเป็นข้อถัดไป — และอย่าลืมถาม<b>ผ่าตัดหรือส่องกล้องท้องในสัปดาห์ก่อน</b> เพราะลมค้างได้โดยไม่ทะลุ",
+  "summary": [
+   "แกน: ลมใต้กะบังลม + ท้องแข็ง = <b>hollow viscus perforation ต้องผ่า</b>",
+   "ฟิล์ม: <b>upright CXR</b> ดีที่สุด ให้นั่งหรือยืน 5–10 นาทีก่อนถ่าย · ลุกไม่ได้ใช้ left lateral decubitus",
+   "ท่านอนเห็นได้จาก <b>Rigler sign</b> (เห็นผนังลำไส้สองด้าน) และ falciform ligament sign",
+   "ไม่เห็นลม<b>ตัดการทะลุไม่ได้</b> (ราว 1 ใน 5 ไม่เห็น) สงสัยอยู่ให้ทำ CT",
+   "PPU: NSAID, H. pylori, บุหรี่, steroid, ยาลูกกลอน · ปวดทันที <b>board-like rigidity</b>",
+   "Colon: <b>diverticulitis, มะเร็ง, stercoral ulcer, หลังส่องกล้อง</b> · อุจจาระรั่ว sepsis เร็ว",
+   "เริ่ม: NPO, IV fluid, NG, <b>IV PPI + antibiotics</b> → PPU เย็บแบบ Graham patch · colon มักตัดแบบ Hartmann"
+  ],
+  "mnemonic": "<b>\"ยาแก้ปวด = กระเพาะ · อุจจาระเปลี่ยน = ลำไส้\"</b>",
+  "guide": "WSES guidelines on perforated and bleeding peptic ulcer 2020; Sabiston Textbook of Surgery 21st ed. (2022)",
+  "opinion": "<b>เห็นด้วยกับเฉลยในไฟล์ ความมั่นใจสูง</b> · คีย์ข้อประวัติถามเฉพาะฝั่งแผลกระเพาะ จึงควรเติม<b>ประวัติฝั่งลำไส้ใหญ่</b>ให้แยกได้จริง · รูปในไฟล์ผู้จดบอกว่าเป็นคนละรูปกับที่สอบ",
+  "variants": [
+   "หลังส่อง colonoscopy ตัด polyp 6 ชั่วโมง ปวดท้อง ท้องแข็ง → <b>iatrogenic colonic perforation</b>",
+   "ผ่า laparoscopic cholecystectomy เมื่อวาน ท้องนุ่ม CXR มีลมบาง ๆ → <b>ลมค้างหลังผ่าตัด</b> เฝ้าดู",
+   "PPU ทะลุ 3 mm อยู่ที่ duodenum ผู้ป่วยคงที่ → <b>omental (Graham) patch</b> + กำจัด H. pylori",
+   "แผลทะลุที่กระเพาะในชาย 65 ปี → <b>ตัดขอบแผลส่งชิ้นเนื้อ</b> หามะเร็ง"
+  ]
+ },
+ "MDCU77|RoB|MEQ 1": {
+  "interp": "ปวดรอบสะดือแล้ว<b>ย้ายมา McBurney point</b> ไข้ 38 °C และ WBC 15,000 = <b>acute appendicitis</b> ถาม 3 ขั้น คือวินิจฉัย เหตุผลสนับสนุน<b>ทั้งหมด</b> และการรักษา ข้อ 1.2 จึงให้คะแนนตามจำนวนเหตุผลที่เขียน",
+  "why": "ไส้ติ่งอุดตันแล้วโป่ง เส้นประสาท visceral ระดับ <b>T10 ส่งปวดไปรอบสะดือ</b> เมื่ออักเสบถึง parietal peritoneum จึงปวดชัดที่ RLQ นี่คือความหมายของ migration · รวม Alvarado จากข้อมูลที่ให้ได้ <b>7 คะแนน</b> คือ migration 1, กดเจ็บ RLQ 2, ไข้ 1, WBC &gt; 10,000 ได้ 2 และ neutrophil 80% ได้ 1 โดยยังไม่นับเบื่ออาหาร คลื่นไส้ rebound ที่ไม่ได้ให้มา จึงมากพอให้ผ่า · ไข้ไม่สูงและชีพจร 80 ชี้ว่ายังไม่แตก ให้ยาครั้งเดียวก่อนลงมีดก็พอ · ไฟล์เขียน \"ปวดท้องย้ายที่…เข้ากับ alvarado score\" และสั่ง <b>\"NPO, 5% DN/2, set OR open appendectomy, ceftriaxone 2 g, metronidazole 500 mg\"</b>",
+  "wrong": [
+   "<b>Mesenteric lymphadenitis</b> ปวด RLQ ไข้ในเด็กหลังเป็นหวัด จุดกดเจ็บย้ายเมื่อพลิกตัว — จะถูกถ้าเป็นเด็ก 7 ปี เจ็บคอนำมา 3 วัน <b>US เห็นต่อมน้ำเหลืองโตหลายต่อมแต่ไส้ติ่งปกติ</b>",
+   "<b>Right ureteric stone</b> ปวดบิดเป็นพัก ๆ ร้าวไปขาหนีบ ดิ้นหาท่าสบาย ไม่มีไข้ — จะถูกถ้าเป็นชาย 35 ปี <b>เคาะเจ็บ CVA ปัสสาวะมี RBC</b> และหน้าท้องนุ่ม",
+   "<b>Cecal diverticulitis</b> ปวด RLQ มีไข้เหมือนกันและพบบ่อยในเอเชีย แต่มักปวด RLQ ตั้งแต่แรก — จะถูกถ้าเป็นชาย 45 ปี ปวด RLQ มา 4 วันไม่ย้ายที่ <b>CT เห็นถุงอักเสบที่ cecum</b> ซึ่งให้ยาได้",
+   "<b>ให้ยาแก้ปวดกลับบ้านแล้วนัดดู</b> เสี่ยงไส้ติ่งแตกเพราะคะแนนถึงเกณฑ์แล้ว — จะถูกถ้าเป็นคนที่ <b>Alvarado ≤ 4</b> กดเจ็บไม่ชัด WBC ปกติ และกลับมาตรวจซ้ำได้"
+  ],
+  "trap": "ข้อเหตุผลเขียนแค่ \"กดเจ็บ RLQ\" ได้คะแนนเดียว — ให้ไล่ครบ 4 หมวด คือ<b>ปวดย้าย กดเจ็บ McBurney ไข้ และ WBC พร้อม neutrophil</b> แล้วปิดด้วยคะแนน Alvarado ส่วนใบสั่งอย่าลืม <b>NPO</b>",
+  "summary": [
+   "แกน: <b>ปวดย้าย + กดเจ็บ RLQ + ไข้ + WBC สูง shift left</b> = acute appendicitis",
+   "MANTRELS: Migration 1 Anorexia 1 Nausea 1 <b>Tenderness 2</b> Rebound 1 Temp 1 <b>Leukocytosis 2</b> Shift 1",
+   "แปลผล: ≤ 4 โอกาสน้อย · 5–6 ส่งภาพ · <b>≥ 7 น่าจะใช่</b> ปรึกษาศัลยแพทย์",
+   "Sign: <b>Rovsing</b> กดซ้ายเจ็บขวา · psoas = retrocecal · obturator = pelvic appendix",
+   "ภาพ: เด็กและหญิงตั้งครรภ์เริ่ม <b>US</b> · ผู้ใหญ่ไม่ชัดทำ CT · ไส้ติ่งหนา &gt; 6 mm กดไม่แฟบ",
+   "Order: NPO, IV fluid, ยาแก้ปวด, <b>ceftriaxone + metronidazole</b> ก่อนลงมีดภายใน 60 นาที, consent",
+   "ผ่า <b>laparoscopic หรือ open appendectomy</b> · ไม่แตกหยุดยาหลังผ่า · แตกให้ต่อราว 3–5 วัน"
+  ],
+  "mnemonic": "<b>MANTRELS</b> — ตัวที่ได้ 2 คะแนนคือ <b>T (กดเจ็บ) กับ L (WBC)</b>",
+  "guide": "WSES Jerusalem guidelines on acute appendicitis 2020; Schwartz's Principles of Surgery 11th ed. (2019) บท The Appendix",
+  "opinion": "<b>เห็นด้วยกับเฉลยในไฟล์ ความมั่นใจสูง</b> ทั้งโรคและใบสั่ง คีย์เลือก open appendectomy ซึ่งถูก แต่ปัจจุบัน<b>laparoscopic เป็นตัวเลือกแรก</b>เมื่อมีเครื่องมือ ตอนสอบเขียน \"laparoscopic หรือ open\" ได้",
+  "variants": [
+   "หญิง 24 ปี ปวด RLQ ประจำเดือนขาด 6 สัปดาห์ → <b>ตรวจ urine hCG ก่อน</b> นึกถึง ectopic pregnancy",
+   "ปวดมา 7 วัน คลำได้ก้อน RLQ ไข้ต่ำ อาการคงที่ → <b>appendiceal phlegmon</b> ให้ยาก่อน",
+   "CT พบฝีข้างไส้ติ่ง 5 cm ผู้ป่วยคงที่ ไม่มีท้องแข็ง → <b>percutaneous drainage + antibiotics</b>",
+   "ชิ้นเนื้อหลังผ่าพบ neuroendocrine tumor 2.5 cm → <b>right hemicolectomy</b>"
+  ]
+ },
+ "MDCU77|RoB|MEQ 2": {
+  "interp": "กลืนลำบากกับภาพกลืนแป้งที่หลอดอาหาร<b>โป่งแล้วเรียวแหลมที่ปลาย</b> = <b>achalasia</b> ถาม 3 ขั้น คือโรค ชื่อการตรวจพร้อมบรรยายภาพ และพยาธิกำเนิด ซึ่งต้องพูดถึง<b>เซลล์ประสาทยับยั้งที่หายไป</b>",
+  "why": "ปกติ LES คลายได้เพราะเซลล์ประสาทใน <b>myenteric (Auerbach) plexus</b> ปล่อย NO และ VIP เมื่อเซลล์กลุ่มนี้ตาย เหลือแต่ฝั่ง cholinergic ที่สั่งหด <b>LES จึงไม่คลาย</b>และตัวหลอดอาหารไม่บีบเป็นจังหวะ อาหารค้างจนโป่ง แป้งไหลผ่านรูแคบจึงเห็นเป็น <b>bird's beak</b> ที่เรียบและสมมาตร · เพราะเป็นปัญหาการเคลื่อนไหวจึงกลืนติดทั้งน้ำและของแข็งตั้งแต่แรก · ต้องส่อง EGD ทุกรายเพื่อตัดมะเร็งที่ cardia · ไฟล์เขียน \"distal esophagus dilatation with bird beak appearance\" และ <b>\"Loss of inhibitor neuron in myenteric plexus, failure of LES to relax, impaired peristalsis\"</b>",
+  "wrong": [
+   "<b>Esophageal cancer</b> ตีบแบบขอบขรุขระไม่สมมาตร มี shouldering และกลืนของแข็งติดก่อน — จะถูกถ้าเป็นชาย 62 ปี ดื่มสุราสูบบุหรี่ กลืนลำบากแย่ลงใน 3 เดือน น้ำหนักลด 8 kg เห็น <b>apple-core/irregular stricture</b>",
+   "<b>Peptic stricture</b> เรียวเรียบเหมือนกันแต่หลอดอาหารไม่โป่งมาก และมักมี hiatal hernia — จะถูกถ้าเป็นคน<b>แสบร้อนกลางอกมาหลายปี</b> แล้วเริ่มกลืนข้าวติด แต่น้ำยังผ่าน",
+   "<b>Diffuse esophageal spasm</b> เจ็บอกเป็นพัก ๆ ภาพเป็น corkscrew ไม่ใช่โป่งปลายเรียว — จะถูกถ้าเป็นหญิง 50 ปี เจ็บอกเวลากลืนน้ำเย็น ECG ปกติ และ<b>LES คลายได้ปกติ</b>",
+   "<b>Scleroderma esophagus</b> ไม่บีบเหมือนกันแต่ LES หลวม จึงกรดไหลย้อนมาก — จะถูกถ้าเป็นหญิงนิ้วซีดเขียวเมื่อเย็น ผิวตึง และภาพเห็น<b>GE junction เปิดกว้าง</b>"
+  ],
+  "trap": "ข้อพยาธิกำเนิดเขียนแค่ \"LES ไม่คลาย\" ได้ไม่เต็ม เพราะนั่นคือผล — ต้องเริ่มที่<b>สูญเสีย inhibitory neuron</b> แล้วไล่ไปสองผล คือ<b>LES ไม่คลาย และ aperistalsis</b> ส่วนภาพชื่อ barium swallow",
+  "summary": [
+   "แกน: กลืนติด<b>ทั้งน้ำและของแข็งตั้งแต่แรก</b> + bird's beak + aperistalsis = achalasia",
+   "อาการร่วม: <b>สำลักอาหารเก่าไม่เปรี้ยว</b> ไอกลางคืน น้ำหนักลดช้า ๆ เป็นปี",
+   "Barium: โป่ง ระดับน้ำ-ลม <b>ปลายเรียวเรียบ</b> ไม่มี gastric bubble · โป่งมากเป็น sigmoid esophagus",
+   "<b>High-resolution manometry = gold standard</b> · IRP สูง + ไม่มี peristalsis ปกติ",
+   "Chicago: type I ไม่มีแรงบีบ · <b>type II ตอบสนองดีที่สุด</b> · type III spastic เหมาะกับ POEM",
+   "รักษา: <b>Heller myotomy + Dor/Toupet, POEM, pneumatic dilation</b> · Botox สำหรับคนเสี่ยงสูง",
+   "Pseudoachalasia: อายุมาก อาการ &lt; 6 เดือน น้ำหนักลดเร็ว → <b>EGD + CT/EUS หามะเร็ง cardia</b>"
+  ],
+  "mnemonic": "<b>\"A-chalasia = ไม่ (a) คลาย (chalasis)\"</b> — เสีย NO จึงได้ \"NO คลาย\"",
+  "guide": "ACG Clinical Guidelines: Diagnosis and Management of Achalasia 2020; Sabiston Textbook of Surgery 21st ed. (2022)",
+  "opinion": "<b>เห็นด้วยกับเฉลยในไฟล์ ความมั่นใจสูง</b> คีย์ไล่กลไกครบสามท่อน ตอนสอบควรเติมว่า neuron ที่หายคือ<b>กลุ่มที่ใช้ NO/VIP</b> และเขียนว่าต้องทำ EGD กับ manometry เพื่อยืนยัน",
+  "variants": [
+   "กลืนติดเฉพาะเนื้อชิ้นใหญ่เป็นครั้งคราว ภาพเห็นวงบางที่ GE junction → <b>Schatzki ring</b>",
+   "ชายสูงอายุ สำรอกอาหารเก่า มีก้อนที่คอด้านซ้าย → <b>Zenker diverticulum</b> ทำ barium swallow",
+   "หลัง pneumatic dilation 2 ชั่วโมง เจ็บอก มีลมใต้ผิวหนังคอ → <b>esophageal perforation</b>",
+   "หญิง 84 ปี achalasia มีหัวใจวาย ดมยาไม่ได้ → <b>ฉีด botulinum toxin ที่ LES</b>"
+  ]
+ },
+ "MDCU77|RoB|MEQ 3": {
+  "interp": "ขาซ้ายปวดซีดหลายชั่วโมง ตารางชีพจรบอกว่า <b>femoral คลำได้แต่ popliteal ลงไปหาย</b> ขณะที่ขาขวาปกติทุกจุด = <b>acute limb ischemia</b> ถามวินิจฉัย ตรวจเพิ่ม และการรักษา โดยต้องบอก<b>ระดับที่อุด</b>ด้วย",
+  "why": "ชีพจรสุดท้ายที่คลำได้บอกตำแหน่ง · femoral 2+ แต่ popliteal 0 แปลว่าอุดที่ <b>femoral bifurcation/superficial femoral artery</b> ซึ่งก้อนเลือดชอบค้างที่ทางแยก · ขาอีกข้างปกติทั้งหมดบ่งว่าไม่มี PAD เดิม จึงชี้ไปทาง <b>embolus จากหัวใจ</b> · เส้นประสาทและกล้ามเนื้อทนขาดเลือดได้ราว <b>6 ชั่วโมง</b> จึงต้องตรวจความรู้สึกและแรงเพื่อแบ่ง Rutherford ให้ heparin ทันทีกันลิ่มเลือดลามแล้วเปิดเส้นเลือด · ไฟล์เขียน \"arterial occlusion at left superficial femoral artery\" ตรวจ Doppler, ABI, CT angiogram และ <b>\"Embolectomy with Fogarty catheter\"</b>",
+  "wrong": [
+   "<b>Deep vein thrombosis</b> ปวดขาข้างเดียวเหมือนกัน แต่ขาบวม อุ่น แดงคล้ำ และชีพจรยังคลำได้ — จะถูกถ้าเป็นหญิงหลังผ่าสะโพก 5 วัน <b>น่องบวมกว่าอีกข้าง &gt; 3 cm</b> กดเจ็บ",
+   "อุดที่ <b>common iliac artery หรือ aortic bifurcation</b> ซึ่งทำให้ femoral หายไปด้วย — จะถูกถ้าเป็นคนที่ <b>femoral ซ้าย 0</b> ซีดถึงต้นขา หรือชีพจรหายทั้งสองขา (saddle embolus)",
+   "<b>Acute-on-chronic thrombosis</b> จาก PAD เดิม อาการค่อยเป็นมากกว่าเพราะมี collateral — จะถูกถ้าเป็นชายสูบบุหรี่ เดินแล้วปวดน่องมา 2 ปี <b>อีกข้างชีพจรเบา</b> ซึ่งมักต้อง bypass หรือ endovascular",
+   "รอ <b>CT angiography ก่อนให้ heparin</b> ทำให้ลิ่มเลือดลามลงหลอดเลือดเล็ก — จะถูกถ้าเป็นคนที่<b>มีข้อห้าม heparin</b> เช่น เลือดออกในสมองหรือสงสัย aortic dissection"
+  ],
+  "trap": "ตอบแค่ \"acute limb ischemia\" แล้วไม่บอกตำแหน่ง ทั้งที่<b>ตารางชีพจรให้มาเพื่อหาระดับ</b> — และในข้อตรวจร่างกายอย่าลืม <b>sensation กับ motor</b> เพราะสองอย่างนี้เป็นตัวบอกว่าต้องเปิดเส้นเลือดเร็วแค่ไหน",
+  "summary": [
+   "แกน: <b>6P + ชีพจรหายเป็นระดับ</b> → heparin ทันที → เปิดเส้นเลือดก่อนราว 6 ชั่วโมง",
+   "ระดับอุด: femoral หาย = iliac · <b>popliteal หาย = femoral bifurcation/SFA</b> · ข้อเท้าหาย = popliteal/tibial",
+   "Embolus: <b>AF, ปวดทันที อีกข้างปกติ</b> · Thrombosis: claudication เดิม ชีพจรเบาสองข้าง",
+   "Rutherford: I ปกติ · IIa ชาที่นิ้วเท้า · <b>IIb ชามากกว่านิ้ว + อ่อนแรง = ด่วนที่สุด</b> · III ตายแล้ว",
+   "ตรวจ: <b>handheld Doppler, ABI, ECG, CTA</b> (ไม่ทำให้ IIb ช้า), CK, K, Cr, echo ภายหลัง",
+   "รักษา: UFH 80 U/kg IV bolus → <b>Fogarty embolectomy</b> · thrombosis พิจารณา thrombolysis/bypass · III ตัดขา",
+   "หลังเปิด: เฝ้า <b>compartment syndrome, K สูง, myoglobinuria</b> → fasciotomy เมื่อขาดเลือดนาน"
+  ],
+  "mnemonic": "<b>\"ชีพจรสุดท้ายที่เจอ = จุดอุดอยู่ถัดลงไป\"</b> · 6P: pain pallor pulseless paresthesia paralysis poikilothermia",
+  "guide": "ESVS Clinical Practice Guidelines on Acute Limb Ischaemia 2020; ACC/AHA Lower Extremity Peripheral Artery Disease Guideline 2024",
+  "opinion": "<b>เห็นด้วยกับเฉลยในไฟล์ ความมั่นใจปานกลาง-สูง</b> ตำแหน่งน่าจะอยู่ที่ femoral bifurcation/SFA · ควรเติม <b>heparin</b> ที่คีย์ไม่ได้เขียน · <b>ไม่มีรูปในไฟล์</b> อาการปวดซีดเฉียบพลัน Claude เติมตามแนวคีย์",
+  "variants": [
+   "ขาเย็นแข็ง ผิวลายกดไม่จาง ไม่มีสัญญาณ Doppler ทั้ง artery และ vein → <b>primary amputation</b>",
+   "หลัง embolectomy 4 ชั่วโมง น่องตึง ปวดเมื่อเหยียดนิ้วเท้า → <b>four-compartment fasciotomy</b>",
+   "เดิน 200 เมตรปวดน่อง พักแล้วหาย ABI 0.7 → <b>claudication</b> ให้ฝึกเดิน เลิกบุหรี่ statin",
+   "ปวดท้องรุนแรงแต่ท้องนุ่ม มี AF → <b>acute mesenteric ischemia</b> ทำ CTA"
+  ]
+ },
+ "MDCU77|RoB|MEQ 4": {
+  "interp": "ทารกแม่ polyhydramnios อาเจียน<b>เป็นน้ำดีหลังนมมื้อแรก</b> ภาพเห็นฟองลม 2 ฟองไม่มีลมส่วนปลาย = <b>duodenal atresia</b> ถาม 4 ขั้น คือโรค เหตุผล การผ่าตัดเฉพาะ และทฤษฎีการเกิดที่ยอมรับมากที่สุด",
+  "why": "ช่วงสัปดาห์ที่ 5–6 เซลล์บุเต็มโพรง duodenum จนตัน แล้วต้อง<b>กลับมาเป็นรูใหม่ราวสัปดาห์ที่ 8–10</b> ถ้าไม่เปิดก็เกิด atresia (<b>failure of recanalization</b>) · ทารกในครรภ์กลืนน้ำคร่ำแล้วดูดซึมไม่ได้จึงเกิด polyhydramnios · ลมค้างในกระเพาะและ duodenum ส่วนต้นเห็นเป็น <b>double bubble</b> · อุดใต้ ampulla ราว 85% จึงอาเจียนเป็นน้ำดี · ผ่าโดยต่อ duodenum ข้ามจุดตันแบบ <b>diamond (Kimura)</b> ให้รูกว้างและเลี่ยง ampulla · ไฟล์เขียน <b>\"Double bubble sign, Diamond shape duodeno-duodenostomy, Failure to recanalization\"</b>",
+  "wrong": [
+   "<b>Malrotation with midgut volvulus</b> อาเจียนเป็นน้ำดีเหมือนกันแต่มักเคยกินได้ก่อน และมีลมส่วนปลายบ้าง — จะถูกถ้าเป็นทารก 10 วัน กินนมดีมาตลอดแล้ว<b>อาเจียนเขียวทันที ท้องกดเจ็บ</b> ต้องผ่า Ladd ฉุกเฉิน",
+   "<b>Jejunal atresia</b> เกิดจากหลอดเลือดของลำไส้ขาดเลือดในครรภ์ ไม่ใช่ recanalization — จะถูกถ้าเป็นภาพที่เห็น<b>ฟองลม 3 ฟองหรือลำไส้โป่งหลายห่วง</b> ท้องอืดชัด และไม่มี Down syndrome",
+   "<b>Infantile hypertrophic pyloric stenosis</b> อาเจียนพุ่งแต่<b>ไม่มีน้ำดี</b> เพราะอุดเหนือ ampulla — จะถูกถ้าเป็นทารกชายอายุ 4 สัปดาห์ หิวตลอด คลำได้ olive Cl และ K ต่ำ",
+   "ตอบ definitive treatment เป็น <b>gastrojejunostomy</b> ซึ่งข้ามจุดตันได้แต่ทิ้ง blind duodenum และเกิด marginal ulcer — ไม่มีสถานการณ์ใดที่ใช้เป็นมาตรฐานในทารก เพราะ <b>duodenoduodenostomy ต่อใกล้ปกติกว่า</b>"
+  ],
+  "trap": "ข้อพยาธิกำเนิดสลับกับ jejunoileal atresia บ่อยที่สุด — <b>duodenum = recanalization, jejunum/ileum = vascular accident</b> และข้อ definitive ต้องเขียน<b>ชื่อผ่าตัด</b> ไม่ใช่ NG decompression",
+  "summary": [
+   "แกน: <b>polyhydramnios + อาเจียนเขียวมื้อแรก + double bubble ไม่มีลมปลาย</b>",
+   "โรคร่วม: <b>Down syndrome ราว 1 ใน 3</b>, หัวใจพิการ, annular pancreas, malrotation",
+   "Double bubble มีลมส่วนปลาย = <b>อุดไม่หมด</b> นึกถึง web, stenosis, annular pancreas หรือ volvulus",
+   "เตรียม: NPO, <b>OG/NG decompression</b>, IV fluid, แก้เกลือแร่, echo, ส่ง karyotype",
+   "ไม่แน่ใจว่าเป็น volvulus → <b>upper GI contrast ด่วน</b> หรือเปิดท้องเลยเมื่อท้องเจ็บ/ช็อก",
+   "ผ่า: <b>Kimura diamond duodenoduodenostomy</b> ตัดขวางส่วนต้น ตามยาวส่วนปลาย แล้วหา atresia จุดอื่นด้วย",
+   "ผลการรักษาดี รอดกว่า 90% · ตัวกำหนดหลักคือ<b>โรคหัวใจและโครโมโซมที่พบร่วม</b>"
+  ],
+  "mnemonic": "<b>\"Duo = 2 ฟอง, Down, Diamond\"</b> · เกิดจากท่อที่ตันแล้วไม่กลับมาเปิด",
+  "guide": "Holcomb and Ashcraft's Pediatric Surgery 7th ed. (2020); Schwartz's Principles of Surgery 11th ed. (2019) บท Pediatric Surgery",
+  "opinion": "<b>เห็นด้วยกับเฉลยในไฟล์ ความมั่นใจสูง</b>ทั้ง 4 ข้อย่อย · ข้อเหตุผลคีย์เขียนเฉพาะ double bubble ควรเติม <b>polyhydramnios และ bilious vomiting</b> ที่โจทย์ให้มา เพราะเป็นเหตุผลที่ได้คะแนนเพิ่ม",
+  "variants": [
+   "ทารกน้ำลายฟูมปาก ใส่ NG ไม่ลง ขดที่อก → <b>esophageal atresia with TEF</b>",
+   "ทารก 48 ชั่วโมงไม่ถ่าย meconium ท้องอืด สวนแล้วพุ่ง → <b>Hirschsprung disease</b> ทำ rectal biopsy",
+   "ลำไส้เล็กโป่งหลายห่วง เห็น soap bubble ที่ RLQ แม่มียีน CFTR → <b>meconium ileus</b>",
+   "ผ่า duodenal atresia แล้วเห็นตับอ่อนโอบรอบ duodenum → <b>ไม่ตัดตับอ่อน</b> ทำ bypass เหมือนเดิม"
+  ]
+ },
+ "MDCU77|RoB|MEQ 5": {
+  "interp": "ถาม 2 ส่วน คือ<b>ไล่ขั้นของ reconstructive ladder</b> ให้ครบ และเลือกขั้นให้แผลที่ขาและฝ่าเท้าหลังตัดเนื้อตาย ซึ่ง<b>กว้าง ฐานแดงเป็น granulation</b> คำตอบคือ <b>split-thickness skin graft</b>",
+  "why": "บันไดเรียงจากง่ายไปซับซ้อน เลือกขั้นต่ำสุดที่ปิดแผลได้และทำงานได้ดี · แผลนี้กว้างเกินเย็บชิดและรอหายเองนานจนหดรั้ง แต่ฐาน<b>มีเลือดเลี้ยง ไม่เห็นกระดูกหรือเอ็นเปลือย</b> จึงใช้ graft ได้ graft ไม่มีเส้นเลือดของตัวเอง อยู่รอดด้วย <b>imbibition ใน 48 ชั่วโมงแรก แล้ว inosculation</b> จากฐาน · เลือก split แทน full thickness เพราะพื้นที่กว้าง ติดง่ายกว่า ทำ mesh ให้น้ำเหลืองออกได้ และที่ตัดหายเอง · ไฟล์เขียน \"Healing by secondary intention, primary closure, skin graft, local flap, regional flap, free flap\" และ <b>\"Split thickness skin graft\"</b>",
+  "wrong": [
+   "<b>Full-thickness skin graft</b> หดน้อยและสีสวย แต่ที่ให้ผิวมีจำกัดและต้องเย็บปิด — จะถูกถ้าเป็น<b>แผลเล็กบนใบหน้าหรือฝ่ามือ</b> เช่น หลังตัด BCC ที่ปีกจมูก 1.5 cm",
+   "<b>Free flap</b> ปิดได้ทุกอย่างแต่ผ่านาน ต้องต่อหลอดเลือด เกินจำเป็นเมื่อฐานดี — จะถูกถ้าเป็นแผลที่ <b>1/3 ล่างของขาเห็น tibia ไม่มี periosteum</b> หรือส้นเท้าที่ลงน้ำหนักเห็นกระดูก",
+   "<b>Delayed primary closure</b> ใช้เมื่อขอบแผลดึงมาชิดกันได้โดยไม่ตึง — จะถูกถ้าเป็นแผลผ่าตัดช่องท้องปนเปื้อนที่เปิดไว้ <b>วันที่ 4–5 สะอาดดี ขอบชิดได้</b>",
+   "<b>Secondary intention</b> คือทำแผลรอหด เหมาะแผลเล็กหรือเว้า แผลกว้างจะหดรั้งข้อเท้า — จะถูกถ้าเป็น<b>แผล I&D ฝีขนาด 2 cm</b> หรือแผลก้นหลังเปิด pilonidal"
+  ],
+  "trap": "เห็นแผลใหญ่แล้วกระโดดไปตอบ flap — ตัวตัดสินคือ<b>ก้นแผล ไม่ใช่ขนาด</b> มองหากระดูกไร้ periosteum เอ็นไร้ paratenon หรือข้อเปิดก่อน ไม่มีสามอย่างนี้ <b>graft ชนะ</b> และข้อแรกต้องเขียนเรียงลำดับ",
+  "summary": [
+   "บันได: <b>secondary intention → primary/delayed closure → skin graft → local flap → regional flap → free flap</b>",
+   "Tissue expansion และ <b>NPWT</b> แทรกเป็นตัวช่วย ไม่ใช่ขั้นปิดแผลสุดท้าย",
+   "Graft ติดได้บน: granulation, กล้ามเนื้อ, fascia, <b>periosteum, paratenon</b>",
+   "Graft ไม่ติดบน: <b>กระดูกเปลือย เอ็นเปลือย เนื้อที่ฉายรังสี แผลติดเชื้อ (&gt; 10⁵ CFU/g)</b>",
+   "STSG หนาราว 0.25–0.4 mm เอาจากต้นขา ที่ตัดหายใน 10–14 วัน · <b>หดภายหลังมากกว่า FTSG</b>",
+   "Graft ล้มเหลวเพราะ <b>hematoma/seroma, การเลื่อน (shear), ติดเชื้อ</b> → mesh, bolster หรือ NPWT 5 วัน",
+   "ฝ่าเท้าจุดรับน้ำหนักเป็นข้อยกเว้น: ระยะยาวอาจต้อง <b>flap เช่น medial plantar</b>"
+  ],
+  "mnemonic": "<b>\"ก้นแดง = graft · กระดูกขาว = flap\"</b>",
+  "guide": "Grabb and Smith's Plastic Surgery 9th ed. (2024); Schwartz's Principles of Surgery 11th ed. (2019) บท Plastic and Reconstructive Surgery",
+  "opinion": "<b>เห็นด้วยกับเฉลยในไฟล์ ความมั่นใจสูง</b> เพราะฐาน granulation ดีไม่เห็นกระดูก · <b>รูปในไฟล์เป็นคนละรูปกับข้อสอบ</b> ถ้ารูปจริงเห็นกระดูกส้นเท้าหรือเอ็นเปลือยต้องเปลี่ยนเป็น flap",
+  "variants": [
+   "วันที่ 3 หลังทำ STSG ใต้ graft มีน้ำเลือดคั่งเป็นถุงนูนหลายจุด → <b>เจาะรูระบายแล้วพันกดใหม่</b>",
+   "อุบัติเหตุรถล้ม แผล 1/3 กลางขาเห็น tibia เปลือย → <b>soleus muscle flap + STSG</b>",
+   "แผล 1/3 บนของขาเห็นกระดูกใต้เข่าไม่มี periosteum → <b>gastrocnemius flap</b>",
+   "แผลเปลือกตาบนหลังตัดเนื้องอกขนาด 1 cm → <b>FTSG จากเปลือกตาอีกข้างหรือหลังหู</b>"
+  ]
+ },
+ "MDCU77|RoB|MEQ 6": {
+  "interp": "ภาพรังสีที่เห็น<b>กล้อง duodenoscope</b> พร้อมสารทึบรังสีในท่อน้ำดีและท่อตับอ่อน = <b>ERCP</b> ถามชื่อเต็ม ชี้โครงสร้าง 4 อย่าง และข้อบ่งชี้ 2 ข้อ คะแนนอยู่ที่<b>สะกดชื่อเต็มและแยก CHD กับ CBD</b>",
+  "why": "ชื่อบอกวิธีทำ คือส่องกล้องแล้วฉีดสี<b>ย้อนทาง (retrograde)</b> จาก ampulla ขึ้นท่อน้ำดีและท่อตับอ่อน ต่างจาก PTC ที่แทงผ่านตับลงมา · แยกท่อด้วย<b>จุดที่ cystic duct มารวม</b> เหนือจุดนั้นคือ common hepatic duct ใต้จุดนั้นคือ common bile duct ส่วน cystic duct เล็กคดไปหาถุงน้ำดี และท่อที่วิ่งขวางไปทางซ้ายคือ pancreatic duct · เพราะเสี่ยงตับอ่อนอักเสบราว 3–10% จึงใช้เมื่อ<b>จะรักษา</b> ไม่ใช่แค่วินิจฉัย · ผู้จดให้ A cystic duct B common hepatic duct C pancreatic duct D common bile duct และไฟล์เขียนข้อบ่งชี้ <b>\"Diagnosis and treatment of cholangitis, stent placement\"</b>",
+  "wrong": [
+   "ตอบ <b>MRCP</b> ซึ่งเป็น MRI เห็นน้ำในท่อขาวโดยไม่มีกล้องและไม่ฉีดสี — จะถูกถ้าเป็นภาพที่<b>ไม่มีเงากล้องพาดในภาพ</b> สั่งในคนที่โอกาสมีนิ่ว CBD ปานกลาง ต้องการแค่วินิจฉัย",
+   "ตอบ <b>PTC (percutaneous transhepatic cholangiography)</b> ซึ่งแทงเข็มผ่านผิวหนังเข้าท่อในตับ — จะถูกถ้าเป็นคนที่<b>อุดสูงที่ hilum หรือเคยผ่า Roux-en-Y</b> จนกล้องไปไม่ถึง ampulla",
+   "ตอบ <b>intraoperative cholangiogram</b> ซึ่งใส่สายที่ cystic duct ระหว่างผ่า — จะถูกถ้าเป็นภาพที่มี<b>clip กับ trocar ไม่มี duodenoscope</b> ใช้ยืนยันกายวิภาคและหานิ่วขณะทำ LC",
+   "สลับ <b>common hepatic duct กับ common bile duct</b> เพราะดูแค่ว่าเป็นท่อใหญ่ — ที่ถูกคือหา <b>จุดรวมกับ cystic duct</b> ก่อน แล้วเรียกส่วนบนว่า CHD ส่วนล่างว่า CBD"
+  ],
+  "trap": "เขียนตัวย่อ ERCP อย่างเดียวในข้อที่ถาม<b>ชื่อเต็ม</b> และเขียนข้อบ่งชี้ว่า \"ดูนิ่ว\" ซึ่งปัจจุบันใช้ MRCP — ให้เขียนเป็นงานรักษา เช่น <b>เอานิ่ว CBD ออก หรือใส่ stent ระบายน้ำดี</b>",
+  "summary": [
+   "ERCP = <b>Endoscopic Retrograde Cholangiopancreatography</b> ใช้กล้องมองข้าง (side-viewing)",
+   "กายวิภาค: R + L hepatic duct → <b>CHD + cystic duct → CBD</b> + pancreatic duct → ampulla of Vater",
+   "งานรักษา: <b>sphincterotomy, เอานิ่วออก, ใส่ stent, ระบาย cholangitis, แก้ bile leak</b>",
+   "นิ่ว CBD โอกาสสูง (เห็นนิ่วใน US, cholangitis, <b>bilirubin &gt; 4 + CBD โต</b>) → ERCP เลย · ปานกลาง → MRCP/EUS",
+   "Cholangitis: grade III ระบายด่วน · grade II ระบายเร็ว · เริ่ม<b>ยาและน้ำก่อนทุกราย</b>",
+   "แทรกซ้อน: <b>pancreatitis</b> บ่อยสุด, เลือดออก, duodenal perforation, cholangitis",
+   "ป้องกัน pancreatitis: <b>rectal NSAID (indomethacin 100 mg)</b> ± pancreatic stent · ให้ LR"
+  ],
+  "mnemonic": "<b>\"CHD อยู่สูง · CBD อยู่ล่าง · cystic มาแบ่งกลาง\"</b>",
+  "guide": "ASGE guideline on endoscopy in choledocholithiasis 2019; ESGE Guideline: ERCP-related adverse events 2020; Tokyo Guidelines 2018",
+  "opinion": "<b>เห็นด้วยกับเฉลยในไฟล์ ความมั่นใจสูง</b> แต่ข้อบ่งชี้ \"diagnosis\" ล้าสมัย ควรเขียนฝั่งรักษา · <b>รูปในไฟล์ไม่มีลูกศร A–D</b> จึงฝึกชี้โครงสร้างทั้ง 4 ตามคำตอบที่ผู้จดให้มา",
+  "variants": [
+   "หลัง ERCP 6 ชั่วโมง ปวดลิ้นปี่ร้าวหลัง lipase สูง 8 เท่า → <b>post-ERCP pancreatitis</b>",
+   "หลัง sphincterotomy ปวดท้อง CT เห็นลมหลังช่องท้อง → <b>duodenal perforation</b>",
+   "ชาย 66 ปี ตาเหลืองไม่ปวด คลำได้ถุงน้ำดีโต → <b>CT pancreas protocol ก่อน</b> นึกถึงมะเร็งหัวตับอ่อน",
+   "นิ่วถุงน้ำดี LFT ปกติ CBD 4 mm → <b>LC ได้เลย</b> ไม่ต้อง ERCP"
+  ]
+ }
+}

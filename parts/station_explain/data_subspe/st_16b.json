@@ -1,0 +1,205 @@
+{
+ "MDCU74|RoA|SEQ 4": {
+  "interp": "Mammogram สองท่า ภาพ A = <b>MLO</b> ภาพ B = <b>CC</b> ลูกศรชี้<b>ก้อนกลมทึบสูงค่อนไปด้านหลังของเต้านมข้างเดียว</b> ถามไล่สี่ขั้นคือชื่อการตรวจ ลักษณะ โรค และสิ่งที่จะส่งต่อ ซึ่งต้องต่อเนื่องกัน",
+  "why": "แยกท่าจาก <b>pectoralis major</b> ที่เห็นเป็นแถบเฉียงใน MLO ส่วน CC บอกด้านในกับด้านนอก สองท่ารวมกันจึงบอกตำแหน่ง upper outer quadrant ได้ ก้อนที่เห็นชัดทั้งสองท่าเรียกว่า <b>mass</b> ไม่ใช่ asymmetry แล้วใช้รูปร่าง ขอบ และความทึบตัดสินความเสี่ยง ขอบ spiculated คือตัวที่น่ากลัวที่สุด ส่วน<b>ขอบเรียบไม่ได้แปลว่าไม่ใช่มะเร็ง</b> เพราะ mucinous, medullary และ triple-negative มาเป็นก้อนกลมได้ ภาพเพียงอย่างเดียวให้ได้แค่ BI-RADS คำตอบสุดท้ายต้องมาจาก <b>ultrasound-guided core needle biopsy</b> · ไฟล์ไม่มีเฉลย บอกเพียงว่ามี 2 view และลูกศรชี้ก้อนส่วนบน",
+  "wrong": [
+   "<b>Fibroadenoma</b> เป็นก้อนรีขอบเรียบ อาจมี popcorn calcification — จะถูกถ้าเป็นหญิง 25 ปี ก้อนกลิ้งได้ ultrasound เห็น<b>ก้อนรีแนวนอน ขอบเรียบ ไม่มี posterior shadow</b>",
+   "<b>Simple cyst</b> เห็นเป็นก้อนกลมขอบเรียบใน mammogram ได้เหมือนกัน จึงแยกด้วยภาพนี้ไม่ได้ — จะถูกถ้าเป็นก้อนที่ ultrasound เห็น<b>ดำสนิท ผนังบาง และเสียงหลังก้อนสว่างขึ้น</b>",
+   "<b>Phyllodes tumor</b> ก้อนกลมใหญ่ขอบเรียบ โตเร็ว เห็นภาพคล้าย fibroadenoma — จะถูกถ้าเป็นหญิง 45 ปี ก้อน<b>โตจาก 3 เป็น 8 cm ใน 4 เดือน</b> และรักษาด้วย wide excision margin อย่างน้อย 1 cm",
+   "ตอบข้อสุดท้ายว่า <b>ติดตาม mammogram 6 เดือน</b> ใช้กับ BI-RADS 3 เท่านั้น — จะถูกถ้าเป็นก้อนขอบเรียบใน<b>การคัดกรองครั้งแรก</b> ที่ ultrasound ยืนยันว่าน่าจะไม่ใช่มะเร็ง (เสี่ยง ≤2%)"
+  ],
+  "trap": "ท่องคำว่า spiculated แล้วเขียนทันทีโดยไม่มองขอบจริง — ให้ไล่ <b>ตำแหน่ง ขนาด shape margin density calcification</b> ตามที่เห็น และข้อ 4 ต้องมีคำว่า <b>core needle biopsy</b> ไม่ใช่ FNA",
+  "summary": [
+   "แกน: <b>ภาพบอกความเสี่ยง ชิ้นเนื้อบอกโรค</b> ก้อน BI-RADS 4–5 ต้อง core needle biopsy ทุกราย",
+   "MLO เห็น <b>pectoralis และรักแร้</b> บอกบน–ล่าง · CC เห็นเต้านมจากบน บอกด้านใน–ด้านนอก",
+   "น่าสงสัย: <b>spiculated, irregular, high density</b>, fine pleomorphic หรือ linear branching calcification",
+   "BI-RADS: 0 ตรวจเพิ่ม · 1–2 คัดกรองปกติ · 3 ติดตาม 6 เดือน · <b>4–5 biopsy</b> · 6 พิสูจน์แล้ว",
+   "Ultrasound ใช้<b>แยกน้ำกับเนื้อ</b> นำเข็ม และดูต่อมน้ำเหลืองรักแร้",
+   "ได้มะเร็งแล้วส่ง <b>ER, PR, HER2, Ki-67</b> และจัด stage ก่อนเลือกผ่าตัดหรือ neoadjuvant",
+   "อายุ &lt;30 ปีเริ่มด้วย <b>ultrasound</b> เพราะเนื้อเต้านมหนาแน่นทำให้ mammogram อ่านยาก"
+  ],
+  "mnemonic": "<b>\"ท่า–ที่–ทรง–ขอบ–ทึบ–หินปูน\"</b> แล้วปิดด้วย core biopsy",
+  "guide": "ACR BI-RADS Atlas 5th ed. (2013); NCCN Guidelines Breast Cancer Screening and Diagnosis 2024",
+  "opinion": "ไฟล์ไม่มีเฉลย <b>ความมั่นใจปานกลางเรื่องโรค แต่สูงเรื่องการส่งตรวจ</b> · รูปเป็น<b>ก้อนกลมขอบค่อนข้างเรียบ</b> ไม่เห็นแฉก จึงแก้คำบรรยายเดิมบนเว็บที่เขียน spiculated แล้ว ขั้นต่อไปคือ ultrasound + core needle biopsy",
+  "variants": [
+   "หญิง 48 ปี calcification เล็กเรียงเป็นเส้นแตกแขนง ไม่มีก้อน → <b>stereotactic biopsy</b> สงสัย DCIS",
+   "ผล core biopsy ได้ fibroadenoma แต่ภาพเป็น BI-RADS 5 → <b>ผลไม่สอดคล้อง ต้อง biopsy ซ้ำหรือตัดออก</b>",
+   "หญิงผ่าเต้านมมา 1 ปี ก้อนขอบบางเห็นไขมันข้างใน → <b>fat necrosis (oil cyst)</b> BI-RADS 2",
+   "มะเร็ง 3 cm, HER2 บวก, ต่อมรักแร้โต → <b>neoadjuvant chemotherapy + anti-HER2</b>"
+  ]
+ },
+ "MDCU74|RoA|SEQ 5": {
+  "interp": "คลิปการกลอกตา: <b>มองขึ้นไม่ได้ และตาสั่นแบบ convergence-retraction</b> เมื่อพยายามมองขึ้น = <b>dorsal midbrain (Parinaud) syndrome</b> ถามให้บรรยายแล้ววินิจฉัย คะแนนเพิ่มอยู่ที่สาเหตุ",
+  "why": "ศูนย์สั่งมองขึ้นอยู่ที่ <b>rostral midbrain (riMLF) และใยไขว้ผ่าน posterior commissure</b> ซึ่งอยู่ใต้ pineal gland พอดี ก้อนหรือน้ำในโพรงสมองที่ดันจากด้านหลังจึงทำให้มองขึ้นไม่ได้ก่อนอย่างอื่น เมื่อฝืนมองขึ้น กล้ามเนื้อตาหดพร้อมกันจนลูกตาหดเข้าเบ้าและวิ่งเข้าหากัน รูม่านตา<b>ไม่หดต่อแสงแต่หดเมื่อมองใกล้</b> เพราะใยรับแสงที่ pretectum เสีย ขณะที่ทางของ near reflex อยู่ลึกกว่า สาเหตุในวัยรุ่นคือ <b>pineal germinoma</b> และทุกวัยคือ hydrocephalus · ไฟล์ไม่มีเฉลย ชื่อคลิปบน YouTube คือ Ophthalmology - Dorsal midbrain syndrome",
+  "wrong": [
+   "<b>CN III palsy</b> มองขึ้นไม่ได้เหมือนกันแต่เป็นข้างเดียว มี ptosis และตาชี้ลงออกนอก — จะถูกถ้าเป็นหญิง 50 ปี ปวดหัวรุนแรง หนังตาตก <b>รูม่านตาขยายข้างเดียว</b> จาก PCom aneurysm",
+   "<b>Progressive supranuclear palsy</b> มักเสียการมอง<b>ลง</b>ก่อน ร่วมกับคอแข็งและล้มบ่อย — จะถูกถ้าเป็นชาย 70 ปี ล้มหงายหลังซ้ำ เดินช้า MRI เห็น midbrain ฝ่อรูปนกฮัมมิงเบิร์ด",
+   "<b>Internuclear ophthalmoplegia</b> เสียการหุบตาเข้าในขณะมองข้าง ไม่ใช่การมองขึ้นบน — จะถูกถ้าเป็นหญิง 28 ปี MS มองขวาแล้ว<b>ตาซ้ายไม่หุบเข้า ตาขวาสั่น</b>",
+   "<b>Argyll Robertson pupil</b> มี light-near dissociation เหมือนกัน แต่รูม่านตาเล็กขอบไม่เรียบและกลอกตาปกติ — จะถูกถ้าเป็นผู้ป่วย<b>neurosyphilis</b> ที่ VDRL ใน CSF บวก"
+  ],
+  "trap": "บรรยายแค่ \"nystagmus\" แล้วหยุด — ต้องบอก<b>ทิศที่เสีย (มองขึ้น)</b> และชนิดของการสั่น อีกจุดที่คนลืมคือเขียนสาเหตุ เพราะเป็นข้อสอบศัลยกรรม ให้จบด้วย <b>MRI brain + contrast</b>",
+  "summary": [
+   "แกน: <b>upgaze palsy + convergence-retraction nystagmus + light-near dissociation</b> = Parinaud",
+   "อาการร่วม: <b>Collier sign</b> (หนังตาบนรั้งขึ้น) · ทารก hydrocephalus เห็น setting-sun sign",
+   "ตำแหน่งรอยโรค: <b>pretectum/posterior commissure</b> ใต้ pineal gland และเหนือ aqueduct",
+   "สาเหตุตามวัย: เด็กและวัยรุ่น = <b>pineal tumor</b> · วัยทำงาน = MS · สูงอายุ = stroke ที่ midbrain",
+   "Pineal mass กด aqueduct ทำให้เกิด <b>obstructive hydrocephalus</b> ปวดหัว อาเจียนตอนเช้า papilledema",
+   "ตรวจต่อ: MRI + <b>AFP, beta-hCG ทั้งเลือดและ CSF</b> หา germ cell tumor",
+   "รักษา: <b>ETV</b> ระบายน้ำและ biopsy ได้ในครั้งเดียว · germinoma ไวต่อรังสีมาก ไม่ต้องตัดหมด"
+  ],
+  "mnemonic": "<b>\"Pineal กด มองฟ้าไม่ได้\"</b>: ขึ้นไม่ได้ ตาหดเข้า แสงไม่หดแต่ใกล้หด",
+  "guide": "Greenberg's Handbook of Neurosurgery 10th ed. (2023); Youmans and Winn Neurological Surgery 8th ed. (2022)",
+  "opinion": "ไฟล์ไม่มีเฉลย <b>ความมั่นใจปานกลาง</b> เพราะ<b>เฉลยจากชื่อคลิป ยังไม่ได้ดูภาพเคลื่อนไหวจริง</b> ข้อความในไฟล์มีแค่ลิงก์ แต่ชื่อคลิประบุโรคตรงตัว ตอนสอบให้เขียนสิ่งที่เห็นในคลิปก่อนลงชื่อโรค",
+  "variants": [
+   "เด็ก VP shunt ปวดหัว ซึม มองขึ้นไม่ได้ → <b>shunt malfunction</b> ส่ง CT brain และ shunt series",
+   "ชาย 15 ปี pineal mass, beta-hCG สูงเล็กน้อย, AFP ปกติ → <b>germinoma</b> ให้เคมีและรังสี",
+   "ชาย 14 ปี pineal mass, AFP 900 ng/mL → <b>non-germinomatous germ cell tumor (yolk sac)</b>",
+   "ทารก หัวโตเร็ว กระหม่อมโป่ง ตาชี้ลง → <b>hydrocephalus</b> ทำ ultrasound ผ่านกระหม่อม"
+  ]
+ },
+ "MDCU74|RoA|SEQ 6": {
+  "interp": "ผู้ป่วย pneumonia ใส่ ET tube แล้วเหนื่อยขึ้น ดูฟิล์มซ้ำพบ<b>ชายปอดขวาเป็นเส้น ด้านนอกดำสนิทไม่มีลายปอด</b>และหัวใจถูกดันไปซ้าย = <b>pneumothorax ขวาที่มีแรงดัน</b> ถามการบรรยาย โรค และการรักษา",
+  "why": "แรงดันบวกจากเครื่องช่วยหายใจทำให้ถุงลมที่อักเสบแตก ลมรั่วเข้าช่องเยื่อหุ้มปอดทุกครั้งที่เครื่องอัดลมและออกไม่ได้ จึงสะสมเร็วเป็น <b>tension pneumothorax</b> สิ่งที่ยืนยันในฟิล์มคือ <b>visceral pleural line ข้างขวา ไม่มีลายหลอดเลือดนอกเส้น mediastinum เลื่อนไปซ้าย และมุมซี่โครงขวาลึกลง</b> ส่วนปอดซ้ายที่ทึบคือ pneumonia และปอดที่ถูกเบียด ความดันตกเพราะเลือดดำไหลกลับหัวใจไม่ได้ จึงต้อง<b>ระบายลมทันทีแล้วใส่ ICD</b> ทุกราย · ไฟล์ไม่มีเฉลย หมายเหตุในคลังเขียนว่าทึบทั้งปอดซ้ายและ mediastinum ถูกดึงมาซ้าย",
+  "wrong": [
+   "<b>Left lung collapse จาก mucus plug</b> mediastinum ไปทางซ้ายเหมือนกัน แต่ปอดขวาต้องมีลายปอดเต็มถึงผนังอก — จะถูกถ้าเป็นฟิล์มที่<b>ซ้ายขาวทั้งข้าง และขวาไม่มีเส้นชายปอด</b>",
+   "<b>Right main bronchus intubation</b> ทำให้ปอดซ้ายแฟบหลังใส่ท่อ — จะถูกถ้าเป็นฟิล์มที่<b>ปลายท่ออยู่ต่ำกว่า carina ไปทางขวา</b> เสียงปอดซ้ายเบาทันทีหลังใส่ท่อ แก้โดยถอยท่อ",
+   "<b>ARDS หรือ pneumonia แย่ลง</b> เหนื่อยขึ้นและ O₂ ตกได้ แต่เป็นฝ้าขาวสองข้าง — จะถูกถ้าเป็นฟิล์ม<b>bilateral opacities</b> ค่อยเป็นใน 1–2 วัน และ mediastinum อยู่กลาง",
+   "<b>Massive left pleural effusion</b> ทึบข้างซ้ายได้ แต่ดัน mediastinum ไป<b>ขวา</b> — จะถูกถ้าเป็นเสียงเคาะทึบข้างซ้าย trachea เบี้ยวไปขวา และ ultrasound เห็นน้ำ"
+  ],
+  "trap": "ตาไปจับที่สีขาวข้างซ้ายจนไม่มองความดำข้างขวา — ไล่<b>เส้นขอบปอดจากยอดลงล่างทั้งสองข้าง</b>ทุกฟิล์ม และผู้ป่วยใส่เครื่องช่วยหายใจที่ทรุดเร็วให้คิด <b>DOPE</b> ก่อนเสมอ",
+  "summary": [
+   "แกน: ใส่เครื่องแล้วทรุด + <b>เส้นชายปอด + ดำไม่มีลายปอด</b> = pneumothorax จนกว่าจะตัดออก",
+   "DOPE: <b>Displacement, Obstruction, Pneumothorax, Equipment</b> ปลดเครื่องแล้วบีบ ambu bag ก่อน",
+   "ทิศ mediastinum: <b>ถูกดัน</b> = tension pneumothorax, effusion มาก · <b>ถูกดึง</b> = collapse, fibrosis",
+   "BP ตก เสียงปอดหาย เคาะโปร่ง → <b>วินิจฉัยจากอาการ ไม่รอฟิล์ม</b> ระบายลมก่อน",
+   "Needle decompression ในผู้ใหญ่: <b>4th–5th ICS หน้าต่อ mid-axillary line</b> แล้วใส่ ICD ตามทันที",
+   "ใส่ ICD ใน <b>safe triangle</b> ต่อ underwater seal และตรวจฟิล์มซ้ำ",
+   "ใช้เครื่องช่วยหายใจอยู่ → <b>ใส่ ICD แม้ลมน้อย</b> ลด PEEP และ plateau pressure &lt;30 cmH₂O"
+  ],
+  "mnemonic": "<b>\"ดำไม่มีลาย หัวใจย้ายข้าง = เจาะก่อน\"</b> · ทรุดคาเครื่องจำ DOPE",
+  "guide": "ATLS 10th ed. (2018); British Thoracic Society Guideline for Pleural Disease 2023",
+  "opinion": "<b>ตอบ right (tension) pneumothorax ความมั่นใจสูง</b> จากภาพ: เห็นชายปอดขวาชัด ด้านนอกดำไม่มีลายปอด และหัวใจถูกดันไปซ้าย · คำตอบเดิมบนเว็บเคยเป็น left lung collapse <b>แก้แล้วหลังเปิดรูปซ้ำ</b> · ไฟล์ไม่มีเฉลย ตอนสอบเขียนตำแหน่ง ET tube ปิดท้าย",
+  "variants": [
+   "หลังใส่ท่อทันที เสียงปอดซ้ายหาย ท่อลึก 27 cm BP ปกติ → <b>ถอยท่อแล้วฟังซ้ำ</b>",
+   "ใส่ central line ที่ subclavian แล้วเหนื่อย ปอดขวาแฟบ 40% → <b>iatrogenic pneumothorax ใส่ ICD</b>",
+   "ชายผอมสูง 20 ปี เจ็บอกทันที ลมกว้าง 1 cm ไม่เหนื่อย → <b>conservative ให้ O₂ และติดตาม</b>",
+   "ใส่ ICD แล้วลมรั่วต่อเนื่อง ปอดไม่ขยายใน 5–7 วัน → <b>VATS</b> ปรึกษา thoracic surgeon"
+  ]
+ },
+ "MDCU74|RoA|SEQ 7": {
+  "interp": "ก้อนนูนที่ปลายจมูก ขอบยกแดง ตรงกลางเป็น<b>หลุม keratin และสะเก็ดดำเหลือง</b> ให้คิด <b>squamous cell carcinoma</b> ก่อน ถามโรคและการรักษา คะแนนอยู่ที่ biopsy, margin และการซ่อมจมูก",
+  "why": "จมูกโดนแดดตลอดชีวิต UV ทำให้ <b>p53 กลายพันธุ์</b> เซลล์ที่โตผิดปกติเป็น keratinocyte จึงสร้าง keratin กองอยู่กลางก้อน ต่างจาก BCC ที่มันวาวและมีเส้นเลือดฝอย Keratoacanthoma หน้าตาเหมือนกันมากและแยกด้วยตาไม่ได้ จึงต้อง <b>biopsy ให้ลึกถึง dermis</b> จมูกอยู่ใน H-zone ถือว่า<b>เสี่ยงสูงต่อการเป็นซ้ำ</b> จึงเหมาะกับ <b>Mohs surgery</b> ที่ตรวจขอบได้ครบและเสียเนื้อน้อย ถ้าไม่มีให้ตัดกว้างอย่างน้อย 4–6 mm พร้อมยืนยันขอบก่อนปิดด้วย flap และคลำต่อมน้ำเหลือง parotid กับคอ · ไฟล์ไม่มีเฉลย บอกเพียงว่ารูปเป็นก้อนที่ปลายจมูก ขอบยก กลางเป็นสะเก็ด",
+  "wrong": [
+   "<b>Basal cell carcinoma</b> พบบ่อยที่จมูกมากกว่า แต่เป็นก้อน<b>มันวาวเหมือนไข่มุก มี telangiectasia</b> โตช้า — จะถูกถ้าเป็นแผลขอบม้วนใส เลือดออกง่าย โตช้า 2 ปี ไม่มีกอง keratin",
+   "<b>Keratoacanthoma</b> เป็นรูปภูเขาไฟมี keratin plug กลางเหมือนรูปนี้มาก — จะถูกถ้าเป็นก้อนที่<b>โตเต็มที่ใน 4–8 สัปดาห์แล้วเริ่มยุบเอง</b> แต่ยังรักษาด้วยการตัดออกเหมือน SCC",
+   "<b>Rhinophyma</b> ทำให้ปลายจมูกโตขรุขระจากต่อมไขมันหนาตัว ไม่มีแผลหรือ keratin — จะถูกถ้าเป็นชาย 60 ปีมี <b>rosacea</b> จมูกบวมแดงเป็นพูมาหลายปี ผิวไม่แตก",
+   "<b>Cryotherapy หรือจี้ทิ้งโดยไม่ตัดชิ้นเนื้อ</b> ไม่รู้ชนิดและขอบ จึงเสี่ยงเหลือมะเร็ง — จะถูกถ้าเป็น<b>actinic keratosis</b> ผื่นแบนสากเล็ก ๆ ที่ไม่มีก้อนนูนหรือแผล"
+  ],
+  "trap": "เขียน \"wide excision\" อย่างเดียวเสียคะแนนสองจุด — ต้องมี <b>biopsy นำหน้า</b> และบอกว่าจะซ่อมด้วยอะไร อีกอย่างคือลืม<b>คลำ parotid และต่อมน้ำเหลืองคอ</b>ก่อนวางแผนผ่า",
+  "summary": [
+   "แกน: ก้อนกลางเป็น keratin บนผิวโดนแดด = <b>SCC จนกว่าจะพิสูจน์ได้</b> → biopsy → Mohs หรือตัดกว้าง",
+   "SCC สร้าง <b>keratin</b> และแพร่ไปต่อมน้ำเหลืองได้ · BCC มันวาว แทบไม่แพร่แต่กินลึก",
+   "เสี่ยงสูง: <b>จมูก หู ริมฝีปาก</b>, &gt;2 cm, ลึก &gt;6 mm, perineural invasion, ภูมิต่ำ, เป็นซ้ำ",
+   "Margin: SCC เสี่ยงต่ำ <b>4–6 mm</b> · เสี่ยงสูงกว้างกว่านี้หรือ Mohs · BCC เสี่ยงต่ำ 4 mm",
+   "รอยโรคนำ: <b>actinic keratosis</b>, Bowen disease (SCC in situ), แผลไฟไหม้เก่า (Marjolin ulcer)",
+   "ซ่อมปลายจมูก: เล็ก = <b>bilobed flap</b> หรือ FTSG · ใหญ่หรือเห็น cartilage = paramedian forehead flap",
+   "ผ่าไม่ได้หรือขอบไม่หมด → <b>radiotherapy</b> · ลุกลามมาก → cemiplimab"
+  ],
+  "mnemonic": "<b>\"SCC มีสะเก็ด BCC มันวาว\"</b> · ลำดับ = ตัดชิ้นเนื้อ – ตัดกว้าง – ปิดแผล – คลำต่อม",
+  "guide": "NCCN Guidelines Squamous Cell Skin Cancer 2024; Grabb and Smith's Plastic Surgery 9th ed. (2024)",
+  "opinion": "ไฟล์ไม่มีเฉลย <b>ความมั่นใจปานกลาง</b> เพราะ <b>keratoacanthoma</b> เข้าได้กับรูปมาก แต่การจัดการเหมือนกันคือ biopsy และตัดออก ตอนสอบให้เขียน SCC เป็นคำตอบหลัก แล้ววงเล็บ DDx keratoacanthoma และ BCC",
+  "variants": [
+   "แผลเป็นไฟไหม้ 20 ปีที่ขา กลายเป็นแผลขอบนูนไม่หาย → <b>Marjolin ulcer</b> biopsy ขอบแผล",
+   "SCC ที่หู คลำต่อม parotid ได้ 2 cm → <b>FNA แล้ว parotidectomy + neck dissection</b>",
+   "ผู้ป่วยปลูกไต ผื่นแดงขอบชัดมีสะเก็ด ไม่นูน โตช้า → <b>Bowen disease (SCC in situ)</b>",
+   "BCC ปลายจมูก 1.5 cm ตัดหมดแล้วเห็น cartilage → <b>paramedian forehead flap</b>"
+  ]
+ },
+ "MDCU74|RoA|SEQ 8": {
+  "interp": "รูปเล็กไม่ชัด แต่ขยายดูแล้ว<b>แท่งที่จ่อคือไฟฉาย และถุงอัณฑะข้างนั้นสว่างแดง</b> = transillumination บวก เข้ากับ <b>hydrocele ในเด็ก</b> ถามโรคและ<b>คำแนะนำ</b> ซึ่งคะแนนอยู่ที่บอกว่ารอได้ถึงอายุเท่าไร",
+  "why": "ถุงน้ำรอบอัณฑะเกิดจาก <b>processus vaginalis ปิดไม่สนิท</b> น้ำจากช่องท้องจึงไหลลงมาได้ น้ำใสยอมให้แสงผ่าน ถุงจึงเรืองแดงเมื่อส่องไฟ ส่วนใหญ่ช่องนี้ปิดเองในขวบปีแรก จึงแนะนำ<b>ติดตามถึงอายุราว 1–2 ปี</b> ถ้ายังอยู่ให้ผ่า <b>high ligation ของ patent processus vaginalis ทางขาหนีบ</b> ไม่ใช่ตัดถุงทางถุงอัณฑะแบบผู้ใหญ่ และต้องผ่าเร็วเมื่อมี hernia ร่วม ส่วนถ้าภาพจริงเป็น hypospadias คำแนะนำคือ<b>ห้ามขลิบและซ่อมที่ 6–18 เดือน</b> · ไฟล์ไม่มีเฉลย บันทึกเพียงว่ารูปเล็กไม่ชัด เห็นองคชาตเด็กและปากกาชี้ด้านใต้",
+  "wrong": [
+   "<b>Hypospadias</b> รูปัสสาวะเปิดด้านล่าง หนังหุ้มเป็นผ้าคลุมด้านบน ± chordee — จะถูกถ้าเป็นรูปที่เห็น<b>รูเปิดใต้องคชาต</b>ชัด ซึ่งแนะนำห้ามขลิบและนัดซ่อมอายุ 6–18 เดือน",
+   "<b>Inguinal hernia</b> ก้อนลงถุงอัณฑะได้เหมือนกัน แต่ดันกลับได้และโตตอนร้อง — จะถูกถ้าเป็นก้อนที่<b>คลำเหนือก้อนไม่ได้</b> ซึ่งต้องนัด herniotomy เร็ว ไม่รอถึง 1–2 ปี",
+   "<b>Testicular torsion</b> ถุงอัณฑะแดงบวมเหมือนกันแต่เจ็บมาก cremasteric reflex หาย — จะถูกถ้าเป็นเด็ก<b>ร้องกวนเฉียบพลัน อัณฑะแข็งและไม่โปร่งแสง</b> ต้องผ่าภายใน 6 ชั่วโมง",
+   "<b>เจาะดูดน้ำออก</b> ดูง่ายแต่ช่องที่เปิดอยู่ยังไม่ปิด น้ำจึงกลับมา และเสี่ยงติดเชื้อหรือโดนลำไส้ — ไม่มีสถานการณ์ใดที่ใช้เป็นการรักษาหลักในทารก เพราะ<b>ต้นเหตุคือ patent processus</b>"
+  ],
+  "trap": "เห็นสีแดงแล้วรีบตอบว่าอักเสบ ทั้งที่เป็น<b>แสงไฟลอดผ่านน้ำ</b> — มองหาแหล่งแสงในรูปก่อนเสมอ และเขียนคำแนะนำให้มี<b>อายุที่รอได้กับเหตุที่ต้องผ่าก่อน</b> จึงจะได้คะแนนครบ",
+  "summary": [
+   "แกน: ถุงอัณฑะโต ไม่เจ็บ <b>ส่องไฟผ่าน</b> = hydrocele → เฝ้าดูถึงอายุราว 1–2 ปี",
+   "<b>Communicating</b> ขนาดเปลี่ยนระหว่างวัน เล็กตอนเช้า · non-communicating ขนาดคงที่",
+   "แยก hernia: hydrocele <b>คลำเหนือก้อนได้ ดันไม่กลับ โปร่งแสง</b> (ลำไส้ทารกบางครั้งโปร่งแสงได้)",
+   "ผ่าเมื่อ: <b>ไม่หายหลังอายุ 1–2 ปี</b>, โตขึ้น, มี hernia หรือสงสัยพยาธิที่อัณฑะ → high ligation ทางขาหนีบ",
+   "เด็กโตหรือผู้ใหญ่ที่เพิ่งมี hydrocele → <b>ultrasound หา testicular tumor</b>",
+   "Hypospadias: meatus ด้านล่าง + dorsal hood ± chordee → <b>ห้ามขลิบ ซ่อม 6–18 เดือน</b>",
+   "Hypospadias + คลำอัณฑะไม่ได้ → <b>สงสัย DSD</b> ตรวจ karyotype และ electrolyte (CAH)"
+  ],
+  "mnemonic": "<b>\"แดงเพราะไฟ = น้ำ รอได้ถึงสองขวบ\"</b> · รูอยู่ใต้ = ห้ามขลิบ",
+  "guide": "EAU/ESPU Guidelines on Paediatric Urology 2025; Campbell-Walsh-Wein Urology 12th ed. (2020)",
+  "opinion": "<b>ตอบ hydrocele ความมั่นใจปานกลางถึงสูง</b> เพราะขยายรูปแล้วเป็นไฟฉายส่องถุงอัณฑะที่เรืองแดง และคำถามขอ \"คำแนะนำ\" ก็เข้ากับการเฝ้าดู · คำตอบเดิมบนเว็บเคยเป็น hypospadias <b>แก้แล้วหลังเปิดรูปซ้ำ</b> · ไฟล์ไม่มีเฉลย",
+  "variants": [
+   "เด็ก 3 ปี ถุงอัณฑะโตตอนเย็น ยุบตอนเช้า ไม่เจ็บ → <b>high ligation ของ processus vaginalis</b>",
+   "ชาย 28 ปี hydrocele เกิดใหม่ คลำอัณฑะไม่ชัด → <b>scrotal ultrasound</b> หา germ cell tumor",
+   "ทารกชาย distal hypospadias พ่อแม่ขอขลิบ → <b>เลื่อนไว้ก่อน</b> ใช้ prepuce ตอนซ่อม",
+   "ทารก รูปัสสาวะที่ perineum และคลำอัณฑะไม่ได้ → <b>ตรวจ DSD และเฝ้าระวัง CAH</b>"
+  ]
+ },
+ "MDCU74|RoA|SEQ 10": {
+  "interp": "ทารก<b>อาเจียนสีเขียวเฉียบพลัน ท้องอืด</b> ถามโรคที่เป็นไปได้กับการส่งตรวจ คะแนนอยู่ที่ <b>malrotation with midgut volvulus</b> ต้องมาอันดับแรก แล้วเลือกการตรวจที่ตัดโรคนี้ได้เร็ว",
+  "why": "น้ำดีเข้าลำไส้ที่ ampulla อาเจียนเขียวจึงแปลว่า<b>อุดตันใต้ ampulla ลงมา</b> ในทารกต้องคิด midgut volvulus ก่อน เพราะ mesentery ที่ฐานแคบบิดรอบ SMA ทำให้<b>ลำไส้เล็กเกือบทั้งหมดขาดเลือดได้ในไม่กี่ชั่วโมง</b> ท้องอืดมากชี้ว่าอุดตันส่วนปลาย จึงต้องมี Hirschsprung, ileal atresia และ meconium ileus อยู่ในรายการด้วย การตรวจเริ่มด้วย plain film แล้วเลือกตามที่สงสัย <b>upper GI study</b> ดูตำแหน่ง DJ flexure เพื่อหา malrotation ส่วน contrast enema ใช้เมื่อฟิล์มเหมือนอุดตันส่วนปลาย ถ้าช็อกหรือท้องแข็งให้ผ่าเลย · ไฟล์ไม่มีเฉลย และเลขข้อย่อยในไฟล์เขียนเป็น 9.x",
+  "wrong": [
+   "<b>Hypertrophic pyloric stenosis</b> อุดตันเหนือ ampulla อาเจียนจึงเป็นนมไม่ปนน้ำดี — จะถูกถ้าเป็นทารก 4 สัปดาห์ <b>อาเจียนพุ่งไม่มีสีเขียว</b> หิวหลังอาเจียน และคลำก้อนรูปมะกอกได้",
+   "<b>Intussusception</b> เป็นอันดับแรก ช่วงอายุและอาการมักต่างไป — จะถูกถ้าเป็นเด็ก <b>6–24 เดือน</b> ร้องเป็นพัก งอเข่า ถ่ายเป็นมูกเลือด และ ultrasound เห็น target sign",
+   "<b>Gastroenteritis</b> อาเจียนได้แต่ไม่ควรเขียวและท้องไม่อืดแน่น — จะถูกถ้าเป็นเด็ก 1 ปี <b>ถ่ายเหลวเด่น มีคนในบ้านป่วย</b> และอาเจียนเป็นอาหาร ไม่ใช่น้ำดี",
+   "ส่ง <b>upper GI study ทั้งที่ช็อกและท้องแข็ง</b> ทำให้เสียเวลาขณะลำไส้กำลังตาย — จะถูกถ้าเป็นทารกที่<b>สัญญาณชีพคงที่</b> ไม่มี peritonitis และต้องยืนยันก่อนผ่า"
+  ],
+  "trap": "เขียนโรคมาหลายข้อแต่ไม่จัดอันดับ — ใส่ <b>malrotation with midgut volvulus เป็นข้อแรก</b>และวงเล็บว่าฉุกเฉิน ส่วน plain film ที่<b>ดูปกติไม่ได้ตัด volvulus ออก</b>",
+  "summary": [
+   "แกน: ทารกอาเจียนเขียว = <b>malrotation with midgut volvulus จนกว่าจะพิสูจน์ว่าไม่ใช่</b>",
+   "อุดตันส่วนต้น (ท้องไม่อืด): duodenal atresia, malrotation · ส่วนปลาย (ท้องอืด): <b>Hirschsprung, ileal atresia, meconium ileus</b>",
+   "Double bubble <b>ไม่มีลมปลาย</b> = duodenal atresia · มีลมปลายเล็กน้อย = คิด malrotation",
+   "Upper GI: <b>DJ flexure ไม่ข้ามไปซ้าย</b>, corkscrew · ultrasound: whirlpool sign, SMV อยู่ซ้ายของ SMA",
+   "Contrast enema: <b>transition zone</b> = Hirschsprung · microcolon = ileal atresia หรือ meconium ileus",
+   "ถามเสมอ: <b>ถ่ายขี้เทาภายใน 48 ชั่วโมงไหม</b>, Down syndrome, ประวัติ cystic fibrosis",
+   "ดูแลเบื้องต้น: <b>NPO, OG decompression, IV fluid, antibiotics</b> พร้อมตามศัลยกรรมเด็ก"
+  ],
+  "mnemonic": "<b>\"เขียวในทารก = บิดจนกว่าจะพิสูจน์\"</b> · ท้องแฟบอุดตันต้น ท้องอืดอุดตันปลาย",
+  "guide": "Holcomb and Ashcraft's Pediatric Surgery 7th ed. (2020); ACR Appropriateness Criteria Vomiting in Infants 2020",
+  "opinion": "ไฟล์ไม่มีเฉลย <b>ความมั่นใจสูง</b>เรื่องลำดับโรค · ข้อถัดไปในชุดเดียวกันให้ภาพ <b>barium enema ที่เห็น transition zone</b> จึงควรยก Hirschsprung เป็นอันดับสอง และเขียนทั้ง upper GI กับ contrast enema พร้อมเหตุผล",
+  "variants": [
+   "ทารก 5 วัน อาเจียนเขียว ช็อก ท้องแข็ง ถ่ายเป็นเลือด → <b>emergency laparotomy (Ladd)</b> ไม่รอภาพ",
+   "ทารก Down ฟิล์มเห็น double bubble ไม่มีลมปลาย → <b>duodenal atresia</b>",
+   "ทารก 3 วัน ไม่ถ่ายขี้เทา enema เห็น microcolon และเม็ดขี้เทาใน ileum → <b>meconium ileus</b>",
+   "Preterm กินนมแล้วท้องอืด ถ่ายเป็นเลือด pneumatosis → <b>necrotizing enterocolitis</b>"
+  ]
+ },
+ "MDCU74|RoA|SEQ 11": {
+  "interp": "Barium enema ท่าข้างต่อจากข้อก่อน เห็น<b>rectosigmoid แคบขอบหยัก แล้วลำไส้เหนือขึ้นไปโป่งทันที</b> = transition zone ของ <b>Hirschsprung disease</b> ถามการรักษาสองขั้นคือเบื้องต้นและจำเพาะ",
+  "why": "<b>Ganglion cell หายไป</b>เพราะ neural crest cell เดินทางลงไม่ถึงปลายลำไส้ ส่วนนั้นจึงหดเกร็งคลายไม่ได้และเห็นแคบ ส่วนที่ปกติเหนือขึ้นไปโป่งจากการดันของค้าง การรักษาเบื้องต้นคือ <b>NPO, OG tube, IV fluid และ rectal irrigation ด้วย NSS อุ่น</b> เพื่อลดแรงดันและกัน enterocolitis ให้ antibiotic เมื่อมีไข้ ท้องอืด ถ่ายเหลวเหม็น การรักษาจำเพาะคือยืนยันด้วย <b>rectal suction biopsy</b> แล้วตัดส่วนที่ไม่มี ganglion และทำ <b>pull-through</b> ถ้าป่วยหนักหรือโป่งมากให้ colostomy ก่อน · ไฟล์ไม่มีเฉลย หมายเหตุในคลังอ่านว่า cecum อยู่สูงเข้าได้กับ malrotation",
+  "wrong": [
+   "<b>Ladd procedure</b> แก้ midgut volvulus โดยคลายบิดและตัด Ladd bands ไม่ช่วยส่วนที่ไม่มี ganglion — จะถูกถ้าเป็นภาพ <b>DJ flexure อยู่ขวา</b> มี corkscrew หรือ cecum อยู่ใต้ตับ",
+   "<b>Meconium plug / small left colon syndrome</b> ลำไส้ซ้ายแคบเหมือนกันแต่ชั่วคราว — จะถูกถ้าเป็นทารกของ<b>แม่เบาหวาน</b> ที่ถ่ายก้อนขี้เทาออกหลังสวน contrast แล้วหายเอง",
+   "<b>Ileal atresia</b> enema เห็น microcolon ตลอดเส้นไม่มีช่วงโป่ง — จะถูกถ้าเป็นภาพ<b>ลำไส้ใหญ่เล็กทั้งเส้น</b> contrast ไม่ผ่านเข้า ileum ส่วนที่โป่ง และรักษาด้วย resection + anastomosis",
+   "<b>สวนอุจจาระด้วยน้ำเปล่าหรือให้ยาระบายไปเรื่อย ๆ</b> เสี่ยง water intoxication และไม่แก้ต้นเหตุ — จะถูกถ้าเป็น<b>functional constipation</b> ในเด็กโตที่ rectum โป่งและเต็มไปด้วยอุจจาระ"
+  ],
+  "trap": "ยึดกับโรคที่ตอบไว้ในข้อก่อนจนอ่านภาพผิด — ดูว่า<b>จุดเปลี่ยนขนาดอยู่ตรงไหน</b> ถ้า rectum แคบกว่า sigmoid คือ Hirschsprung และข้อรักษาต้องมี <b>rectal biopsy ก่อน pull-through</b>",
+  "summary": [
+   "แกน: transition zone ที่ rectosigmoid = <b>Hirschsprung disease</b> → irrigation → biopsy → pull-through",
+   "ประวัติ: <b>ไม่ถ่ายขี้เทาใน 48 ชั่วโมง</b> อาเจียนเขียว ท้องอืด สวนทวารแล้วพุ่ง · สัมพันธ์ Down syndrome",
+   "ท่าข้างสำคัญที่สุด: <b>rectosigmoid index &lt;1</b> คือ rectum แคบกว่า sigmoid · ห้ามสวนล้างก่อนถ่าย",
+   "ยืนยัน: <b>rectal suction biopsy</b> เหนือ dentate line 1–2 cm ไม่พบ ganglion cell, calretinin ลบ",
+   "Pull-through: <b>Swenson, Duhamel, Soave</b> หรือ transanal endorectal ในช่วงสั้น",
+   "<b>HAEC</b>: ไข้ ท้องอืด ถ่ายเหลวพุ่ง → NPO, IV fluid, metronidazole + broad-spectrum, irrigation",
+   "Malrotation: cecum สูง, DJ ผิดที่ → <b>Ladd procedure ฉุกเฉิน</b> เป็นคนละภาพกับข้อนี้"
+  ],
+  "mnemonic": "<b>\"ล่างแคบ บนโป่ง = ล้าง–ตัดชิ้นเนื้อ–ดึงลง\"</b>",
+  "guide": "ERNICA Guidelines for Rectosigmoid Hirschsprung's Disease 2020; Holcomb and Ashcraft's Pediatric Surgery 7th ed. (2020)",
+  "opinion": "<b>ตอบ Hirschsprung disease ความมั่นใจสูง</b> จากภาพท่าข้าง: ช่วงแคบขอบหยักที่ rectosigmoid ต่อกับ sigmoid ที่โป่ง · คำตอบเดิมบนเว็บเคยเป็น malrotation และ Ladd procedure <b>แก้แล้วหลังเปิดรูปซ้ำ</b> · ไฟล์ไม่มีเฉลย",
+  "variants": [
+   "หลัง pull-through 3 เดือน ไข้ ท้องอืด ถ่ายเหลวเหม็น → <b>HAEC</b> ให้ irrigation + metronidazole",
+   "เด็กป่วยหนัก ลำไส้โป่งมาก ยังผ่าใหญ่ไม่ได้ → <b>leveling colostomy</b> ในส่วนที่มี ganglion",
+   "Aganglionosis ทั้งลำไส้ใหญ่ → <b>ileostomy ก่อน</b> แล้วทำ pull-through ภายหลัง",
+   "พี่ชายเป็น Hirschsprung + medullary thyroid cancer ในครอบครัว → <b>ตรวจ RET mutation</b>"
+  ]
+ }
+}

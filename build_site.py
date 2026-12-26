@@ -10,6 +10,8 @@ ROOT=os.path.dirname(os.path.abspath(__file__)); os.chdir(ROOT)
 import subprocess as _sp   # ด่านรูปแบบเฉลย (ผู้ใช้สั่ง 26 ธ.ค. 2026): ข้อใหม่ทุกวอร์ดต้องยาวและมีตัวหนาตาม kit78/EXAMPLE_MAIN.json ไม่ผ่าน = ไม่สร้างเว็บ
 _r=_sp.run(['node','tools/style_gate.js','--all'],capture_output=True,text=True); print((_r.stdout or _r.stderr).rstrip())
 if _r.returncode: raise SystemExit('หยุด build: เฉลยยังไม่ตรงตัวอย่างหลัก')
+_r=_sp.run(['node','tools/similar_gate.js'],capture_output=True,text=True); print((_r.stdout or _r.stderr).rstrip())   # ข้อใหม่ทุกข้อต้องเทียบหาข้อคล้าย (Parallel Quiz) ก่อนขึ้นเว็บ (26 ธ.ค. 2026)
+if _r.returncode: raise SystemExit('หยุด build: ยังไม่ได้เทียบข้อคล้าย')
 AV=sys.argv[1:];INST=''
 for i,a in enumerate(AV):
     if a.startswith('--inst='):INST=a.split('=',1)[1]

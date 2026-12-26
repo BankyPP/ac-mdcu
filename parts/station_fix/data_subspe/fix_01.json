@@ -1,0 +1,424 @@
+{
+ "MDCU74|RoA|SEQ 6": {
+  "notes": "ไม่มีไฟล์เฉลย · รูป: ชายปอดขวาเห็นเป็นเส้นแยกจากผนังอก ด้านนอกดำไม่มีลายปอด mediastinum ถูกดันไปซ้าย · แก้คำตอบ 26 ธ.ค. 2026 หลังเปิดรูปโจทย์เทียบซ้ำ (เดิม: left lung collapse)",
+  "subs": {
+   "1": {
+    "ans": "<b>ข้างขวาเห็นเส้น visceral pleura แยกจากผนังอก ด้านนอกดำสนิทไม่มี lung markings</b> · ปอดขวาแฟบบางส่วน · <b>trachea/mediastinum ถูกดันไปทางซ้าย</b> · ปอดซ้ายทึบขึ้นจากถูกกดเบียดร่วมกับ pneumonia เดิม · ตรวจตำแหน่งปลาย ET tube และรอยหักซี่โครงด้วย",
+    "points": [
+     "Right visceral pleural line, no lung markings beyond it",
+     "Mediastinal shift to the left",
+     "Partial collapse of the right lung"
+    ],
+    "kw": [
+     [
+      "pleural line",
+      "visceral",
+      "ชายปอด",
+      "lung marking",
+      "ลายปอด",
+      "radiolucen"
+     ],
+     [
+      "shift",
+      "mediast",
+      "ดัน",
+      "trachea"
+     ],
+     [
+      "collapse",
+      "แฟบ"
+     ]
+    ],
+    "crit": [
+     0
+    ]
+   },
+   "2": {
+    "ans": "<b>Right pneumothorax</b> ในผู้ป่วยใส่เครื่องช่วยหายใจ และมี mediastinal shift จึงต้องคิดถึง <b>tension pneumothorax</b> (barotrauma จาก positive pressure ร่วมกับ pneumonia)",
+    "points": [
+     "Right pneumothorax",
+     "Tension / barotrauma from mechanical ventilation"
+    ],
+    "kw": [
+     [
+      "pneumothorax",
+      "ptx"
+     ],
+     [
+      "tension",
+      "barotrauma",
+      "ventilat",
+      "positive pressure"
+     ]
+    ],
+    "crit": [
+     0
+    ]
+   },
+   "3": {
+    "ans": "ถ้า BP ตกหรือ SpO<sub>2</sub> ตก → <b>needle/finger decompression ทันที</b> (4th–5th ICS anterior ถึง mid-axillary line) ไม่รอฟิล์ม · ทุกรายที่ใส่เครื่องช่วยหายใจ → <b>intercostal chest drain (ICD) ต่อ underwater seal</b> · ให้ O<sub>2</sub> ลด PEEP/tidal volume · ฟิล์มซ้ำหลังใส่ · รักษา pneumonia ต่อ",
+    "points": [
+     "Needle/finger decompression if tension",
+     "Intercostal chest drain with underwater seal",
+     "Lower airway pressure / repeat film / treat pneumonia"
+    ],
+    "kw": [
+     [
+      "decompress",
+      "needle",
+      "finger"
+     ],
+     [
+      "icd",
+      "chest drain",
+      "chest tube",
+      "intercostal",
+      "tube thoracostomy"
+     ],
+     [
+      "peep",
+      "tidal",
+      "repeat",
+      "pneumonia",
+      "antibio"
+     ]
+    ],
+    "crit": [
+     1
+    ]
+   }
+  }
+ },
+ "MDCU74|RoA|SEQ 11": {
+  "notes": "ไม่มีไฟล์เฉลย · รูป: barium enema ท่าข้าง rectosigmoid แคบขอบหยัก ต่อกับ sigmoid ที่โป่งมาก = transition zone · แก้คำตอบ 26 ธ.ค. 2026 หลังเปิดรูปโจทย์เทียบซ้ำ (เดิม: malrotation / Ladd procedure)",
+  "subs": {
+   "1": {
+    "ans": "ภาพเข้ากับ <b>Hirschsprung disease</b> (transition zone ที่ rectosigmoid) · <b>NPO, OG decompression, IV fluid</b> แก้ electrolyte · <b>rectal irrigation ด้วย NSS อุ่น</b> 10–20 mL/kg วันละหลายครั้ง · มีไข้ ท้องอืดมาก ถ่ายเหม็น = enterocolitis → <b>broad-spectrum IV antibiotics รวม metronidazole</b> · ยืนยันด้วย <b>rectal suction biopsy</b>",
+    "points": [
+     "NPO, OG decompression, IV fluid",
+     "Rectal irrigation",
+     "Antibiotics if enterocolitis",
+     "Rectal biopsy to confirm"
+    ],
+    "kw": [
+     [
+      "npo",
+      "og",
+      "ng",
+      "fluid"
+     ],
+     [
+      "irrigat",
+      "washout",
+      "สวนล้าง"
+     ],
+     [
+      "antibio",
+      "metronidazole",
+      "enterocolitis"
+     ],
+     [
+      "biops"
+     ]
+    ],
+    "crit": [
+     0,
+     1
+    ]
+   },
+   "2": {
+    "ans": "<b>Pull-through operation</b> ตัดส่วน aganglionic แล้วดึงลำไส้ที่มี ganglion ลงมาต่อที่ทวาร (Soave, Swenson, Duhamel หรือ transanal endorectal) พร้อม frozen section ยืนยันระดับ · <b>primary</b> ถ้าสวนล้างแล้วลำไส้ยุบดี · <b>leveling colostomy ก่อน</b>ถ้า enterocolitis รุนแรง ลำไส้โป่งมาก หรือทะลุ",
+    "points": [
+     "Pull-through operation (Soave/Swenson/Duhamel)",
+     "Staged with leveling colostomy if severe enterocolitis / very dilated"
+    ],
+    "kw": [
+     [
+      "pull.?through",
+      "soave",
+      "swenson",
+      "duhamel"
+     ],
+     [
+      "colostomy",
+      "stage",
+      "level"
+     ]
+    ],
+    "crit": [
+     0
+    ]
+   }
+  }
+ },
+ "MDCU74|RoA|SEQ 8": {
+  "title": "Short answer — infant genital anomaly",
+  "stem": "A photograph of an infant's genital examination is shown.<br>1. What is the diagnosis?<br>2. What treatment advice would you give?",
+  "notes": "ไม่มีไฟล์เฉลย · รูปเล็ก: ไฟฉายจ่อถุงอัณฑะแล้วเรืองแดง (transillumination บวก) · แก้คำตอบ 26 ธ.ค. 2026 หลังเปิดรูปโจทย์เทียบซ้ำ (เดิม: hypospadias)",
+  "subs": {
+   "1": {
+    "ans": "<b>Hydrocele</b> — ถุงอัณฑะโต ส่องไฟแล้ว<b>โปร่งแสง (transillumination positive)</b> · ต้องคลำเหนือก้อนได้ (get above the mass) และดันไม่ยุบทันที จึงแยกจาก inguinal hernia",
+    "points": [
+     "Hydrocele",
+     "Transillumination positive"
+    ],
+    "kw": [
+     [
+      "hydrocele",
+      "ถุงน้ำ"
+     ],
+     [
+      "transillum",
+      "ส่องไฟ",
+      "โปร่งแสง"
+     ]
+    ],
+    "crit": [
+     0
+    ]
+   },
+   "2": {
+    "ans": "<b>เฝ้าดูได้</b> ส่วนใหญ่ยุบเองภายในอายุ <b>1–2 ปี</b> เพราะ processus vaginalis ปิดเอง · ไม่ดูดน้ำออก · <b>ผ่าตัด (herniotomy / high ligation ของ patent processus vaginalis)</b> ถ้าไม่ยุบหลัง 1–2 ปี ขนาดขึ้นลงชัด ตึงมาก หรือมี hernia ร่วม · พามาทันทีถ้าก้อนแดง ปวด หรืออาเจียน",
+    "points": [
+     "Observe — most resolve by 1–2 years",
+     "High ligation/herniotomy if persistent or hernia",
+     "Return if red, painful or vomiting"
+    ],
+    "kw": [
+     [
+      "observe",
+      "เฝ้า",
+      "รอ",
+      "1",
+      "2 ปี",
+      "year"
+     ],
+     [
+      "ligation",
+      "herniotomy",
+      "ผ่าตัด",
+      "surgery"
+     ],
+     [
+      "red",
+      "แดง",
+      "pain",
+      "ปวด",
+      "vomit",
+      "อาเจียน"
+     ]
+    ],
+    "crit": [
+     0
+    ]
+   }
+  }
+ },
+ "MDCU74|RoA|2": {
+  "notes": "ไม่มีไฟล์เฉลย · ชื่อตามรูปในไฟล์ (Claude ระบุ): A curved scissors, B NG tube, C Army-Navy retractor, D chest drain, E Babcock clamp · แก้คำตอบ 26 ธ.ค. 2026 หลังเปิดรูปโจทย์เทียบซ้ำ (เดิม: ชิ้น E = sponge-holding forceps)",
+  "subs": {
+   "1": {
+    "ans": "A <b>curved Mayo (Metzenbaum) scissors</b> · B <b>nasogastric tube</b> · C <b>Army-Navy (Parker) retractor</b> · D <b>chest drain (intercostal tube)</b> มีแถบทึบรังสีและขีดบอกระยะ · E <b>Babcock clamp</b> ปลายเป็นห่วงบางโค้งโอบ ไม่มีฟัน",
+    "points": [
+     "Curved scissors",
+     "NG tube",
+     "Army-Navy retractor",
+     "Chest drain",
+     "Babcock clamp"
+    ],
+    "kw": [
+     [
+      "scissor",
+      "mayo",
+      "metzenbaum"
+     ],
+     [
+      "ng",
+      "nasogastric"
+     ],
+     [
+      "army",
+      "navy",
+      "parker",
+      "retractor"
+     ],
+     [
+      "chest",
+      "icd",
+      "drain"
+     ],
+     [
+      "babcock"
+     ]
+    ]
+   },
+   "2": {
+    "ans": "A ตัด/เลาะเนื้อเยื่อ · B decompression, feeding, lavage · C รั้งขอบแผลตื้น (ผิวหนัง/ใต้ผิวหนัง) · D ระบายลม/เลือด/หนองในช่องเยื่อหุ้มปอด · E <b>จับอวัยวะรูปท่อแบบไม่บาดเจ็บ</b> เช่น ลำไส้ ไส้ติ่ง ท่อนำไข่",
+    "points": [
+     "Scissors cut tissue",
+     "NG decompression/feeding",
+     "Retract superficial wound",
+     "Chest drain for pneumothorax/hemothorax",
+     "Babcock: atraumatic grasp of bowel/appendix/tube"
+    ],
+    "kw": [
+     [
+      "cut",
+      "dissect",
+      "ตัด"
+     ],
+     [
+      "decompress",
+      "feed"
+     ],
+     [
+      "retract",
+      "รั้ง"
+     ],
+     [
+      "pneumothorax",
+      "hemothorax",
+      "pleural"
+     ],
+     [
+      "bowel",
+      "ลำไส้",
+      "append",
+      "ไส้ติ่ง",
+      "tube",
+      "atraum"
+     ]
+    ],
+    "crit": [
+     3
+    ]
+   }
+  }
+ },
+ "MDCU74|RoA|SEQ 4": {
+  "subs": {
+   "2": {
+    "ans": "<b>ก้อนกลม ความทึบสูง ขอบค่อนข้างเรียบ (round, mostly circumscribed high-density mass)</b> เต้านมข้างเดียว อยู่ค่อนไปด้านหลังตามลูกศร เห็นทั้งสองท่า · ไม่เห็น spiculation หรือ microcalcification ชัด · ระบุขนาดและตำแหน่งตาม quadrant",
+    "points": [
+     "Round high-density mass with location (seen on both views)"
+    ],
+    "kw": [
+     [
+      "mass",
+      "ก้อน",
+      "round",
+      "circumscrib",
+      "density"
+     ]
+    ],
+    "crit": [
+     0
+    ]
+   },
+   "3": {
+    "ans": "<b>Breast mass ที่ต้องตรวจต่อ</b> — DDx <b>fibroadenoma</b>, cyst, phyllodes tumor และต้องแยก <b>circumscribed carcinoma</b> (เช่น mucinous, medullary) โดยเฉพาะผู้ป่วยอายุมาก · mammogram อย่างเดียวจัดเป็น BI-RADS 0 จนกว่าจะได้ ultrasound",
+    "points": [
+     "Fibroadenoma / cyst / phyllodes",
+     "Must exclude carcinoma"
+    ],
+    "kw": [
+     [
+      "fibroadenoma",
+      "cyst",
+      "phyllodes"
+     ],
+     [
+      "cancer",
+      "carcinoma",
+      "malignan",
+      "มะเร็ง",
+      "bi-?rads"
+     ]
+    ],
+    "crit": []
+   },
+   "4": {
+    "ans": "<b>Breast ultrasound</b> แยกก้อนตันกับถุงน้ำ แล้ว <b>ultrasound-guided core needle biopsy</b> ถ้าเป็นก้อนตันหรือน่าสงสัย · เป็นมะเร็งจึงส่ง ER/PR/HER2, Ki-67 และดู axilla",
+    "points": [
+     "Breast ultrasound",
+     "Core needle biopsy"
+    ],
+    "kw": [
+     [
+      "ultrasound",
+      "u/?s",
+      "อัลตร้า"
+     ],
+     [
+      "core",
+      "biopsy"
+     ]
+    ],
+    "crit": [
+     1
+    ]
+   }
+  }
+ },
+ "MDCU74|RoA|10": {
+  "subs": {
+   "1": {
+    "ans": "<b>Three-way Foley catheter</b> — ช่องระบาย, ช่อง balloon, ช่อง <b>irrigation</b> · ใส่เหมือน Foley ปกติ (sterile, gel, รอ urine แล้วเป่า balloon <b>ตามขนาดที่พิมพ์บนสาย</b> เส้นในรูป 16 Fr เป่า 5–15 mL · เส้นที่ใช้ล้างลิ่มเลือดมัก 20–24 Fr) ต่อ <b>continuous bladder irrigation (NSS)</b> เข้าทางช่อง irrigation ปรับอัตราให้ปัสสาวะสีชมพูอ่อน"
+   }
+  }
+ },
+ "MDCU74|RoD|MEQ 6": {
+  "title": "Short answer — foot ulcer",
+  "notes": "ไม่มีไฟล์เฉลย · รูป: แผลกลมขอบหนาที่ด้านในของโคนนิ้วโป้งเท้า (medial 1st MTP) · แก้คำตอบ 26 ธ.ค. 2026 หลังเปิดรูปโจทย์เทียบซ้ำ (เดิม: บรรยายว่าอยู่ฝ่าเท้า)",
+  "subs": {
+   "1": {
+    "ans": "แผลกลม <b>punched-out ขอบเป็น callus หนา</b> ที่<b>ด้านในของโคนนิ้วโป้งเท้า (medial first MTP joint)</b> ซึ่งเป็นปุ่มกระดูกที่รองเท้าเสียดสี พื้นแผลแดง ผิวรอบแห้ง เล็บหนา · บอกขนาด ความลึก และหนอง/กระดูกโผล่หรือไม่",
+    "points": [
+     "Punched-out ulcer with callus at a pressure point (medial 1st MTP)"
+    ],
+    "kw": [
+     [
+      "callus",
+      "punched",
+      "pressure",
+      "mtp",
+      "โคนนิ้ว",
+      "metatarsal",
+      "plantar"
+     ]
+    ],
+    "crit": [
+     0
+    ]
+   }
+  }
+ },
+ "MDCU77|RoA|MEQ 9": {
+  "subs": {
+   "1": {
+    "ans": "<b>เนื้อตายสีดำแห้ง (dry gangrene) ที่นิ้วเท้าที่สอง</b> ลามถึงฐานนิ้วและฝ่าเท้าส่วนหน้า มีแผลที่ฝ่าเท้าใต้ฐานนิ้ว ขอบเขตเนื้อตายค่อนข้างชัด ผิวรอบลอก",
+    "points": [
+     "Second toe / plantar forefoot location",
+     "Black necrotic (dry gangrene) tissue"
+    ]
+   }
+  }
+ },
+ "MDCU76|RoC|4": {
+  "subs": {
+   "2": {
+    "ans": "ตรวจปกติ · แนะนำ <b>screening mammogram</b> (อายุ ≥40 ปี ทุก 1–2 ปี — USPSTF 2024 ให้ทุก 2 ปีตั้งแต่ 40) · <b>breast self-awareness/self-examination</b> เดือนละครั้ง ช่วง <b>วันที่ 7–10 นับจากวันแรกของประจำเดือน</b> (เต้านมคัดน้อยสุด) · มาพบแพทย์ทันทีถ้าคลำได้ก้อน มีน้ำ/เลือดจากหัวนม ผิวเปลี่ยน · คุมน้ำหนัก ออกกำลังกาย ลดสุรา"
+   }
+  }
+ },
+ "MDCU77|RoB|MEQ 7": {
+  "subs": {
+   "1": {
+    "exp": "Primary spontaneous PTX พบในชายผอมสูงที่ไม่มีโรคปอด (สูบบุหรี่เพิ่มความเสี่ยง) · <b>secondary</b> = มีโรคปอดเดิม เช่น COPD, TB หรืออายุ &gt;50 ปีที่สูบบุหรี่มาก · สูบบุหรี่อย่างเดียวยังไม่นับเป็น secondary"
+   }
+  }
+ },
+ "MDCU66|RoD|9": {
+  "imgAlt": "ฟิล์ม KUB: เงาทึบรังสีก้อนใหญ่แตกกิ่งหลายแฉกเต็ม renal pelvis และ calyces ของไตขวา · IVP: ไตขวาขับสารช้าและน้อย calyces ที่เห็นป้านโป่ง · ไตซ้ายปกติ"
+ }
+}
