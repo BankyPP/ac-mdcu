@@ -467,7 +467,7 @@ function show(v){
   if((view==="hy"||view==="mqhy")&&typeof hsSaveY==="function")hsSaveY();   /* High-yield: จำตำแหน่งเลื่อนหน้าก่อนออก (site/hysum.js) */
   mqTStop();view=v;if(v==="adm")AM="adm";else if(v==="spc")AM="spc";else if(v==="admq")AM=String(st.admSel||"").startsWith("spc|")?"spc":"adm";
   const quiz=["svc","sess","adm","spc","exam","lrev","admq"].includes(v);
-  if(!quiz)visLeave();if(v!=="mq"&&typeof mqVisLeave==="function")mqVisLeave();   /* one visit of a question ends when the quiz pages are left (user 16 Nov 2026) */
+  if(!quiz){visLeave();oxLeave();}if(v!=="mq"&&typeof mqVisLeave==="function")mqVisLeave();   /* one visit of a question ends when the quiz pages are left (user 16 Nov 2026) */
   if(!quiz&&!["mq","osx"].includes(v))for(const k in grayU)delete grayU[k];   /* recall boxes: leaving the question pages → back to the default next time; moving between questions keeps each box as last left (user 14 Nov 2026) */
   clearInterval(show._t);
   const mqP=v==="mq";   /* MEQ question page: answer sheet button on top + prev/next bar at the bottom, like the MCQ pages */
@@ -1310,11 +1310,11 @@ function rQuiz0(){
   const p=view==="pq"?pqAs(()=>isSess()?P.sess.ph:ph()):isSess()?P.sess.ph:ph();
   if(!locked){
     h+=`<div class="actions"><button class="btn primary" id="confirm" ${pick===null?"disabled":""}>ยืนยันคำตอบ</button>${view==="pq"?`<button class="btn ghost" id="pqKey" type="button">ดูเฉลยเลย</button>`:""}<span class="hint">กด A–E แล้ว Enter ได้</span></div>`;
-    const has=noteHas("pre",p,q.uid);
+    const has=noteHas("pre",p,q.uid)||oxOpen(q);
     h+=`<details class="pre" id="preBox" ${has?"open":""}><summary>✎ ทด / จดก่อนตอบ</summary>${noteHTML("pre",p,q)}</details>`;
   }else h+=explain(q,done,R,p);
   $("main").innerHTML=h;
-  bindQuiz(q,locked);bindRefs();
+  bindQuiz(q,locked);bindRefs();oxMount(q);
   if(view!=="lrev"&&view!=="admq")markSeen(q,curRK());
   paintNav();
 }
@@ -1359,14 +1359,14 @@ function bindQuiz(q,locked){
   bindAsk(q);
 }
 /* "ทำข้อนี้ใหม่" */
-function redoQ(q){const P=P_();if(view==="pq"){delete PQ.key[q.uid];pqAs(()=>redoQ(q));pick=null;rQuiz();window.scrollTo(0,0);return;}visTouch(q);VIS.rd++;const rk=redoKey(q);if(rk){REDO[rk]=null;redoKeep(rk,1);pick=null;rQuiz();window.scrollTo(0,0);return;}if(isSess()){delete P.sess.ans[q.uid];if(P.sess.kind==="morning"&&P.morn[1]&&P.morn[1].day===P.sess.day)delete P.morn[1].ans[q.uid];}else P.open[ph()][q.uid]=now();if(P.sess)P.sess.ts=now();pick=null;save();rQuiz();window.scrollTo(0,0);}
-/* ตอบแล้วเลื่อนให้ขอบบนของกล่องเฉลยอยู่ใต้แถบบนพอดี ทุกข้อสอบ ทุก round (ผู้ใช้สั่ง 26 ธ.ค. 2026) — เผื่อความสูงแถบที่ติดบนจอ แล้วเช็คซ้ำหลังเลื่อนเสร็จเผื่อรูป/กล่องด้านบนขยับ · แตะจอ เลื่อนเอง หรือกดปุ่มใด = หยุดเช็คทันที
+function redoQ(q){oxWipe(q);const P=P_();if(view==="pq"){delete PQ.key[q.uid];pqAs(()=>redoQ(q));pick=null;rQuiz();window.scrollTo(0,0);return;}visTouch(q);VIS.rd++;const rk=redoKey(q);if(rk){REDO[rk]=null;redoKeep(rk,1);pick=null;rQuiz();window.scrollTo(0,0);return;}if(isSess()){delete P.sess.ans[q.uid];if(P.sess.kind==="morning"&&P.morn[1]&&P.morn[1].day===P.sess.day)delete P.morn[1].ans[q.uid];}else P.open[ph()][q.uid]=now();if(P.sess)P.sess.ts=now();pick=null;save();rQuiz();window.scrollTo(0,0);}
+/* ตอบแล้วเลื่อนให้ขอบบนของกล่องเฉลยอยู่ใต้แถบบนพอดี ทุกข้อสอบ ทุก round (ผู้ใช้สั่ง 26 ธ.ค. 2026 · เว้นด้านบน 25px ตามรูปที่ผู้ใช้ส่ง 27 ธ.ค.) — เผื่อความสูงแถบที่ติดบนจอ แล้วเช็คซ้ำหลังเลื่อนเสร็จเผื่อรูป/กล่องด้านบนขยับ · แตะจอ เลื่อนเอง หรือกดปุ่มใด = หยุดเช็คทันที
    ใช้ toExp(selector หรือฟังก์ชันที่คืน element) เสมอ ห้ามใช้ scrollIntoView ตรง ๆ หลังส่งคำตอบ */
 let EXPN=0;
 function toExp(sel){const n=++EXPN,find=()=>typeof sel==="string"?document.querySelector(sel):sel(),ev=["pointerdown","touchstart","wheel","keydown"],off=()=>{if(n===EXPN)EXPN++;ev.forEach(k=>removeEventListener(k,off,true));};
   const y=()=>{let e=find(),t=0,b=0;if(!e)return null;for(;e;e=e.offsetParent)t+=e.offsetTop;
     document.querySelectorAll(".bar,.legban,.osbar").forEach(x=>{const c=getComputedStyle(x);if(x.offsetHeight&&c.position==="sticky")b=Math.max(b,(parseFloat(c.top)||0)+x.offsetHeight);});
-    return Math.max(0,Math.min(Math.round(t-b-14),document.documentElement.scrollHeight-innerHeight));};
+    return Math.max(0,Math.min(Math.round(t-b-25),document.documentElement.scrollHeight-innerHeight));};
   const run=smooth=>{if(n!==EXPN)return;const t=y();if(t!==null&&Math.abs(scrollY-t)>2)scrollTo({top:t,behavior:smooth?"smooth":"auto"});};
   const calm=PFX.noscroll||matchMedia("(prefers-reduced-motion: reduce)").matches;
   ev.forEach(k=>addEventListener(k,off,{capture:true,passive:true}));
@@ -1485,7 +1485,7 @@ function explain(q,done,R,p){
     <textarea class="ntext" id="askTxt" placeholder="พิมพ์สิ่งที่อยากถามเกี่ยวกับข้อนี้ เช่น ทำไม C ถึงไม่ใช่คำตอบ"></textarea>
     <div class="row"><button class="btn primary" id="askGo" type="button">เปิดใน Claude ↗</button><span class="hint">เปิดในบัญชี Claude ของคุณเอง พร้อมโจทย์ เฉลย และคำถามนี้</span></div>
     <p class="hint" style="margin-top:6px">AI อาจผิดพลาดได้ ควรเทียบกับ guideline · ถ้า Claude ไม่ขึ้นข้อความ ให้กดวาง (คัดลอกไว้ให้แล้ว)</p></div>`;
-  {const has=noteHas("pre",p,q.uid);h+=`<details class="pre" id="preBox" ${has?"open":""}><summary>${has?"✎ ที่ทดไว้ (ทดต่อได้)":"✎ ทด / จดเพิ่ม"}</summary>${noteHTML("pre",p,q)}</details>`;}   /* scratch notes stay open for writing after answering too */
+  {const has=noteHas("pre",p,q.uid)||oxHas(q);h+=`<details class="pre" id="preBox" ${has||oxOpen(q)?"open":""}><summary>${has?"✎ ที่ทดไว้ (ทดต่อได้)":"✎ ทด / จดเพิ่ม"}</summary>${noteHTML("pre",p,q)}</details>`;}   /* scratch notes stay open for writing after answering too */
   h+=`</section>`;
   return h;
 }
@@ -1544,11 +1544,11 @@ const noteStore=(kind,p)=>kind==="pre"?P_().pre[p]:P_().post;
 function noteHas(kind,p,u){const t=(noteStore(kind,p)[u]||{}).t,k=ink[inkK(kind,p,u)];return !!((t&&t.trim())||(k&&k.s&&k.s.length));}
 function noteHTML(kind,p,q){
   const t=(noteStore(kind,p)[q.uid]||{}).t||"",ik=inkK(kind,p,q.uid),hasInk=!!(ink[ik]&&ink[ik].s&&ink[ik].s.length);
-  const m=(hasInk&&!t)?"draw":(t?"type":(st.noteMode||"type"));
+  const pre=kind==="pre",m=pre&&OX.on?OX.mode:(hasInk&&!t)?"draw":(t?"type":(st.noteMode||"type"));
   return `<div class="note" data-kind="${kind}" data-ph="${p}" data-u="${esc(q.uid)}" data-m="${m}">
-  <div class="ntabs"><button type="button" data-nm="type" aria-pressed="${m==="type"}" class="${t?"has":""}">⌨ พิมพ์</button><button type="button" data-nm="draw" aria-pressed="${m==="draw"}" class="${hasInk?"has":""}">✍ เขียน</button><span class="nsaved"></span></div>
+  <div class="ntabs"><button type="button" data-nm="type" aria-pressed="${m==="type"}" class="${t?"has":""}">⌨ พิมพ์</button><button type="button" data-nm="draw" aria-pressed="${m==="draw"}" class="${hasInk?"has":""}">✍ เขียน</button>${pre?`<button type="button" data-ox aria-pressed="${OX.on}">✎ ทดนอกกล่อง</button>`:""}<span class="nsaved"></span></div>${pre?`<p class="hint oxhint" hidden></p>`:""}
   <textarea class="ntext" ${m==="draw"?"hidden":""} placeholder="${kind==="pre"?"ทดตรงนี้ เช่น ตัดช้อย คิด DDx คำนวณ":"ข้อนี้ได้เรียนรู้อะไร จะจำยังไง เชื่อมกับเคสบนวอร์ดยังไง"}">${esc(t)}</textarea>
-  <div class="inkbox" ${m==="type"?"hidden":""}></div></div>`;
+  <div class="inkbox" ${m==="type"?"hidden":""}></div>${pre?`<div class="nclr"><button type="button" class="link" data-oxin>ล้างในกล่อง</button><button type="button" class="link" data-oxout>ล้างนอกกล่อง</button></div>`:""}</div>`;
 }
 function mountNotes(root){
   root.querySelectorAll(".note").forEach(n=>{
@@ -1561,8 +1561,15 @@ function mountNotes(root){
     if(!ta.hidden)fit();
     let pad=null;const ensure=()=>{if(!pad)pad=inkPad(box,inkK(kind,p,u),()=>{saved.textContent="บันทึกแล้ว";const k=ink[inkK(kind,p,u)];n.querySelector('[data-nm="draw"]').classList.toggle("has",!!(k&&k.s.length));if(kind==="post")myNoteRefresh(u);});};
     if(!box.hidden)ensure();
-    n.querySelectorAll("[data-nm]").forEach(b=>b.onclick=()=>{const m=b.dataset.nm;st.noteMode=m;persist();n.dataset.m=m;n.querySelectorAll("[data-nm]").forEach(x=>x.setAttribute("aria-pressed",x===b));ta.hidden=m!=="type";box.hidden=m!=="draw";if(m==="draw")ensure();else fit();});
+    n.querySelectorAll("[data-nm]").forEach(b=>b.onclick=()=>{const m=b.dataset.nm;st.noteMode=m;persist();n.dataset.m=m;n.querySelectorAll("[data-nm]").forEach(x=>x.setAttribute("aria-pressed",x===b));ta.hidden=m!=="type";box.hidden=m!=="draw";if(m==="draw")ensure();else fit();if(OX.on&&kind==="pre"&&OX.mode!==m){OX.mode=m;oxUI();}});
+    /* ทดนอกกล่อง + ล้างในกล่อง / ล้างนอกกล่อง (user 27 Dec 2026, site/scratch.js) */
+    const xb=n.querySelector("[data-ox]");if(!xb)return;
+    xb.onclick=()=>oxToggle(!OX.on,n.dataset.m);n.querySelector("[data-oxout]").onclick=oxClear;
+    n.querySelector("[data-oxin]").onclick=async()=>{if(!ta.value.trim()&&!noteHas(kind,p,u)){toast("ในกล่องยังไม่มีอะไร");return;}if(!await uiAsk("ล้างทุกอย่างในกล่องทดของข้อนี้ ทั้งที่พิมพ์และเขียน?\n(ที่ทดไว้นอกกล่องไม่หาย)",{ok:"ล้างในกล่อง"}))return;
+      clearTimeout(t0);ta.value="";noteStore(kind,p)[u]={t:"",ts:now()};save();if(!ta.hidden)fit();n.querySelector('[data-nm="type"]').classList.remove("has");
+      const k=inkK(kind,p,u);if(pad)pad.clear();else if(ink[k]&&ink[k].s&&ink[k].s.length){ink[k]={s:[],h:330,ts:now()};saveInk(k);}n.querySelector('[data-nm="draw"]').classList.remove("has");saved.textContent="ล้างในกล่องแล้ว";};
   });
+  oxUI();
 }
 function cssVar(n){return getComputedStyle(document.documentElement).getPropertyValue(n).trim()||"#222";}
 function inkPad(box,key,onSave){
@@ -1597,7 +1604,7 @@ function inkPad(box,key,onSave){
   box.querySelector('[data-a="clear"]').onclick=async()=>{if(!d.s.length||!await uiAsk("ล้างที่เขียนไว้ทั้งหมดในช่องนี้?"))return;snap();d.s=[];d.h=330;size();commit();};
   if(window.ResizeObserver){let lw=0;new ResizeObserver(()=>{if(cv.clientWidth&&cv.clientWidth!==lw){lw=cv.clientWidth;size();}}).observe(cv);}
   size();
-  return {size};
+  return {size,clear:()=>{if(!d.s.length)return;snap();d.s=[];d.h=330;size();commit();}};
 }
 
 /* ---------------- Unit round ---------------- */
@@ -2530,9 +2537,10 @@ function rExam(){
   /* the original recall text (gray) is left out during the exam — it often carries the note-taker's hints; it shows again in the explanations */
   h+=`<ul class="opts" role="radiogroup" aria-label="ตัวเลือก">${q.opts.map((o,j)=>`<li class="opt${a===j?" sel":""}" role="radio" tabindex="0" aria-checked="${a===j}" data-i="${j}"><span class="bub">${L[j]}</span><span class="txt">${esc(o)}</span></li>`).join("")}</ul>`;
   /* Legendary question page: number, question and choices only — no tags, sources or hints, whatever other rounds show (rule set by the user) */
-  {const has=noteHas("pre",X.ph,q.uid);h+=`<details class="pre" id="preBox" ${has?"open":""}><summary>✎ ทด / จด</summary>${noteHTML("pre",X.ph,q)}</details>`;}
+  {const has=noteHas("pre",X.ph,q.uid)||oxOpen(q);h+=`<details class="pre" id="preBox" ${has?"open":""}><summary>✎ ทด / จด</summary>${noteHTML("pre",X.ph,q)}</details>`;}
   $("main").innerHTML=h;markSeen(q,"legend");
   {const pb=$("preBox");if(pb)pb.addEventListener("toggle",()=>{if(pb.open)mountNotes(pb);});mountNotes(document);}
+  oxMount(q);
   document.querySelectorAll(".opt").forEach(el=>{const f=()=>legPick(+el.dataset.i);el.onclick=f;el.onkeydown=e=>{if(e.key===" "||e.key==="Enter"){e.preventDefault();f();}};});
   $("starBtn").onclick=()=>{if(X.star[q.uid])delete X.star[q.uid];else X.star[q.uid]=1;save();rExam();};
   paintNav();
