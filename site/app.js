@@ -1342,6 +1342,17 @@ function bindQuiz(q,locked){
 }
 /* "ทำข้อนี้ใหม่" */
 function redoQ(q){const P=P_();if(view==="pq"){delete PQ.key[q.uid];pqAs(()=>redoQ(q));pick=null;rQuiz();window.scrollTo(0,0);return;}visTouch(q);VIS.rd++;const rk=redoKey(q);if(rk){REDO[rk]=null;redoKeep(rk,1);pick=null;rQuiz();window.scrollTo(0,0);return;}if(isSess()){delete P.sess.ans[q.uid];if(P.sess.kind==="morning"&&P.morn[1]&&P.morn[1].day===P.sess.day)delete P.morn[1].ans[q.uid];}else P.open[ph()][q.uid]=now();if(P.sess)P.sess.ts=now();pick=null;save();rQuiz();window.scrollTo(0,0);}
+/* ตอบแล้วเลื่อนให้ขอบบนของกล่องเฉลยอยู่ใต้แถบบนพอดี ทุกข้อสอบ ทุก round (ผู้ใช้สั่ง 26 ธ.ค. 2026) — เผื่อความสูงแถบที่ติดบนจอ แล้วเช็คซ้ำหลังเลื่อนเสร็จเผื่อรูป/กล่องด้านบนขยับ · แตะจอ เลื่อนเอง หรือกดปุ่มใด = หยุดเช็คทันที
+   ใช้ toExp(selector หรือฟังก์ชันที่คืน element) เสมอ ห้ามใช้ scrollIntoView ตรง ๆ หลังส่งคำตอบ */
+let EXPN=0;
+function toExp(sel){const n=++EXPN,find=()=>typeof sel==="string"?document.querySelector(sel):sel(),ev=["pointerdown","touchstart","wheel","keydown"],off=()=>{if(n===EXPN)EXPN++;ev.forEach(k=>removeEventListener(k,off,true));};
+  const y=()=>{let e=find(),t=0,b=0;if(!e)return null;for(;e;e=e.offsetParent)t+=e.offsetTop;
+    document.querySelectorAll(".bar,.legban,.osbar").forEach(x=>{const c=getComputedStyle(x);if(x.offsetHeight&&c.position==="sticky")b=Math.max(b,(parseFloat(c.top)||0)+x.offsetHeight);});
+    return Math.max(0,Math.min(Math.round(t-b-14),document.documentElement.scrollHeight-innerHeight));};
+  const run=smooth=>{if(n!==EXPN)return;const t=y();if(t!==null&&Math.abs(scrollY-t)>2)scrollTo({top:t,behavior:smooth?"smooth":"auto"});};
+  const calm=PFX.noscroll||matchMedia("(prefers-reduced-motion: reduce)").matches;
+  ev.forEach(k=>addEventListener(k,off,{capture:true,passive:true}));
+  setTimeout(()=>run(!calm),60);[900,1600].forEach(t=>setTimeout(()=>run(false),t));setTimeout(off,1700);}
 function confirmAns(){return pfT("กดยืนยันคำตอบ",confirmAns0);}
 function confirmAns0(){
   if(pick===null)return;if(view==="pq"){pqAnswer(pick);return;}const P=P_(),q=curQ(),p=isSess()?P.sess.ph:ph();
@@ -1354,11 +1365,11 @@ function confirmAns0(){
     else if(q.unit)(P.unit.att[q.uid]=P.unit.att[q.uid]||[]).push([pick,t,curRK()]);
     else if(q.adm){if(bank[extKey(q)])extPush(q,[pick,t,curRK()]);else if(q.lai)bankPut(extKey(q),{q,h:[[pick,t,curRK()]]});else admBank(ward,q,pick);}
     else (P.att[ph()][q.uid]=P.att[ph()][q.uid]||[]).push([pick,t,curRK()]);
-    REDO[rdk]=pick;redoKeep(rdk,0);VIS.done++;save();rQuiz();const e=document.querySelector(".exp");if(e)setTimeout(()=>e.scrollIntoView({behavior:"smooth",block:"start"}),60);return;}
+    REDO[rdk]=pick;redoKeep(rdk,0);VIS.done++;save();rQuiz();toExp(".exp");return;}
   if(rdk&&rdk.startsWith("adv|")){delete REDO[rdk];redoKeep(rdk,0);}
   VIS.done++;
   if(isAIV()){admAnswer(pick);return;}
-  if(view==="admq"){const it=bank[st.admSel];if(it){admBank(ward,it.q,pick);}rQuiz();return;}
+  if(view==="admq"){const it=bank[st.admSel];if(it){admBank(ward,it.q,pick);}rQuiz();toExp(".exp");return;}
   const rk=curRK();
   if(nc)dispSet(P,p,q,pick);
   else if(q.unit)(P.unit.att[q.uid]=P.unit.att[q.uid]||[]).push([pick,now(),rk]);
@@ -1372,7 +1383,7 @@ function confirmAns0(){
     if(s.kind==="mday"){const m1=P.morn[1],mp=s.mp||1,x=m1&&m1.day===s.day&&mp===1?m1:P.mornH[s.day+"|"+mp];if(x){x.ans=x.ans||{};x.ans[q.uid]=pick;cnt(x);x.ts=now();}}}
   else if(!PQX)svcS().cur=q.uid;
   save();rQuiz();
-  const e=!PFX.noscroll&&document.querySelector(".exp");if(e)setTimeout(()=>e.scrollIntoView({behavior:matchMedia("(prefers-reduced-motion: reduce)").matches?"auto":"smooth",block:"start"}),60);
+  toExp(".exp");
 }
 function step(d){
   if(view==="pq")return;
@@ -1916,7 +1927,7 @@ function aiCount(){const B=bankItems(AM,ward),c=$("count");if(c)c.textContent=`$
 function admBank(wid,q,a){const k=(q.spc?"spc|":"adm|")+wid+"|"+q.uid,o=bank[k],v={q,a,c:o&&o.c};if(o&&o.h)v.h=o.h;if(o&&o.sent)v.sent=o.sent;bankPut(k,v);}
 function admAnswer(i){const A=AS();if(!A.cur||A.ans!=null)return;A.ans=i;A.n=(A.n||0)+1;if(i===A.cur.ans)A.right=(A.right||0)+1;admBank(ward,A.cur,i);if(A.cur.spc)spcScore(A,A.cur,i);
   A.recent=(A.recent||[]).concat(A.cur.topic||[]).slice(-25);A.ts=now();save();rQuiz();
-  const e=document.querySelector(".exp");if(e)setTimeout(()=>e.scrollIntoView({behavior:"smooth",block:"start"}),60);
+  toExp(".exp");
   if(!A.next)admRun("next");}
 function admNext(){const A=AS();if(A.ans==null)return;
   if(A.next){A.cur=A.next;A.next=null;A.ans=null;A.ts=now();admBank(ward,A.cur,null);save();pick=null;rAdm();window.scrollTo(0,0);}
@@ -2620,7 +2631,7 @@ function rLCase(){
   h+=`<div class="stack" style="margin-top:12px">${done>=8?`<button class="btn primary" id="lcNext" type="button">เคสใหม่ / ดูเคสอื่น</button>`:`<button class="btn ghost" id="lcList" type="button">ดูเคสอื่น (เคสนี้เก็บไว้ทำต่อได้)</button>`}</div>`;
   $("main").innerHTML=h;
   const ta=$("lcTxt");if(ta){ta.oninput=()=>{clearTimeout(rLCase._t);rLCase._t=setTimeout(()=>{const y=bank[x.key];y.my=Object.assign({},y.my||{},{[LCS[done][0]]:ta.value});bankPut(x.key,y);},800);};}
-  const rv=$("lcReveal");if(rv)rv.onclick=()=>{clearTimeout(rLCase._t);const y=bank[x.key];y.my=Object.assign({},y.my||{});if(ta)y.my[LCS[done][0]]=ta.value;y.step=done+1;bankPut(x.key,y);rLCase();const c=document.querySelectorAll(".lcstep")[done];if(c)setTimeout(()=>c.scrollIntoView({block:"start"}),50);};
+  const rv=$("lcReveal");if(rv)rv.onclick=()=>{clearTimeout(rLCase._t);const y=bank[x.key];y.my=Object.assign({},y.my||{});if(ta)y.my[LCS[done][0]]=ta.value;y.step=done+1;bankPut(x.key,y);rLCase();toExp(()=>document.querySelectorAll(".lcstep")[done]);};
   const nx=$("lcNext");if(nx)nx.onclick=()=>{if(P.lcCur===x.key)P.lcCur="";st.lcView="";save();rLCase();window.scrollTo(0,0);};
   const ls=$("lcList");if(ls)ls.onclick=()=>{P.lcCur="";st.lcView="";save();rLCase();window.scrollTo(0,0);};
   const fbb=$("lcFb");if(fbb)fbb.onclick=async()=>{if(lcFbBusy)return;lcFbBusy=true;fbb.disabled=true;$("lcFbOut").innerHTML=`<p class="hint">กำลังประเมิน… (ประมาณ 10–60 วินาที)</p>`;const k=x.key;
@@ -2694,7 +2705,7 @@ window.addEventListener("popstate",()=>{if(PQ_SK&&now()-PQ_SK<1500){PQ_SK=0;retu
 function pqSus(){if(PQ&&view==="pq"){PQ.sus=pick===null?-1:pick;view=PQ.v;pick=null;}}
 function pqResume(){if(!PQ||PQ.sus===undefined)return;pick=PQ.sus<0?null:PQ.sus;delete PQ.sus;view="pq";if(!document.querySelector(".pqbar.on"))rQuiz();}
 function pqDrop(){if(!PQ)return;const s=PQ.sus!==undefined;pqEnd();if(s)rQuiz();}
-function pqAnswer(a){const u=PQ.cur;if(a===-2)PQ.key[u]=1;else{delete PQ.key[u];pqAs(()=>{confirmAns0();markSeen(curQ(),curRK());});}rQuiz();const e=document.querySelector(".exp");if(e)setTimeout(()=>e.scrollIntoView({behavior:matchMedia("(prefers-reduced-motion: reduce)").matches?"auto":"smooth",block:"start"}),60);}
+function pqAnswer(a){const u=PQ.cur;if(a===-2)PQ.key[u]=1;else{delete PQ.key[u];pqAs(()=>{confirmAns0();markSeen(curQ(),curRK());});}rQuiz();toExp(".exp");}
 const pqName=q=>q?`ข้อ ${q.id||""} · ${q.set||""} ${q.ro||""}`.trim():"ข้อก่อนหน้า";
 function pqBar(){if(!PQ||view!=="pq")return "";
   const b=PQ.back[PQ.back.length-1];if(!b)return "";
