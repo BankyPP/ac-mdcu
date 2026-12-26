@@ -328,7 +328,7 @@ let mqQ="";
 function mqSearchText(q){const r=mqRec(q),ps=mqPs(q,r);let t=[q.title,q.stem,q.gray,q.set,q.ro,q.orig].map(flatTxt).join(" ");
   q.parts.forEach((p,pi)=>{if(pi>ps&&!q.sa)return;t+=" "+[p.info,p.igray,p.gray].map(flatTxt).join(" ");
     p.subs.forEach(sb=>{t+=" "+[sb.q,sb.gray,sb.tags].map(flatTxt).join(" ");if(mqSubDone(q,sb,r))t+=" "+["key","ans","exp","rubric","points","flag"].map(k=>flatTxt(sb[k])).join(" ");});});
-  if(mqCaseDone(q))t+=" "+["interp","summary","approach","trap","mnemonic","notes"].map(k=>flatTxt(q[k])).join(" ");
+  if(mqCaseDone(q))t+=" "+["interp","summary","approach","why","wrong","trap","mnemonic","guide","notes"].map(k=>flatTxt(q[k])).join(" ");
   return t;}
 /* one row of the MEQ answer list: case number + a chip per Part with a bubble per sub (shared by the list page and the answer-sheet overlay; cur = {u,pi} highlights where you are) */
 /* กรอบบอกสถานะรูปในกระดาษคำตอบ MEQ (config hyPic, ผู้ใช้สั่ง 25 ธ.ค. 2026) — กติกาเดียวกับหน้า High-yield (hsPic ใน hysum.js) · เทาเมื่อทุกข้อย่อยในกล่องตอบไม่ได้ · CSS ใช้เฉพาะ #rows */
@@ -605,11 +605,14 @@ function mqExplain(q,r){const tm=mqTM(),S=tm?q.subs.filter(s=>mqTmatch(s)&&mqSub
   h+=sec("แนวคิด / ลำดับการคิดทั้งเคส",q.approach?`<div>${mqRich(q.approach)}</div>`:"");
   h+=sec("ข้อความในไฟล์ (recall)",mqStn(q)&&q.gray?`<div class="box">${esc(q.gray)}</div>`:"","notes");
   h+=sec("บทผู้ป่วยจำลอง / ผลตรวจที่ผู้คุมบอก",q.sp?`<div class="box">${q.sp}</div>`:"","notes");
+  h+=sec("ทำไมคำตอบเป็นแบบนี้",q.why?`<p>${q.why}</p>`:"");   /* why · wrong · guide: เฉลยท้ายข้อลึกเท่า MCQ (ผู้ใช้สั่ง 26 ธ.ค. 2026) — ข้อมูลจาก <dir>/osce_explain.js, meq_explain.js */
+  h+=sec(q.ex?"จุดที่ทำผิดบ่อยในสถานี":"คำตอบอื่นที่มักเขียน ทำไมผิด",Array.isArray(q.wrong)&&q.wrong.length?`<ul>${q.wrong.map(s=>`<li>${s}</li>`).join("")}</ul>`:"");
   h+=sec("ระวังกับดัก",q.trap?`<div class="box">${q.trap}</div>`:"","trap");
   h+=sec("สรุปความรู้จากข้อนี้",(q.summary||[]).length?`<ul>${q.summary.map(s=>`<li>${s}</li>`).join("")}</ul>`:"");
   h+=sec("สิ่งที่เขียนไว้ในไฟล์",q.notes?`<div class="box">${mqRich(q.notes)}</div>`:"","notes");
   {const KL=[].concat(q.kimg||[]).filter(x=>IMGS[x]);if(KL.length)h+=sec("หน้า/รูปอ้างอิงจากไฟล์เฉลย",`<div class="kimg">${KL.map(x=>imgHTML(x,"หน้าเฉลยจากไฟล์",1)).join("")}</div>`);}
   h+=sec("ช่วยจำ",q.mnemonic?`<p>${q.mnemonic}</p>`:"");
+  h+=sec("อ้างอิง",q.guide?`<p>📘 ${q.guide}</p>`:"");
   {const op=opinionOf(q);h+=sec("ความเห็นของผม",op?`<div class="box">${op}</div>`:"","opinion");}
   h+=sec("คำถามต่อยอดที่อาจออก",(q.variants||[]).length?`<ul>${q.variants.map(s=>`<li>${s}</li>`).join("")}</ul>`:"");
   h+=myNoteSec(q);   /* same note store as MCQ (P.post, shared by both Phases) */

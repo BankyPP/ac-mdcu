@@ -120,6 +120,9 @@ for w in cfg.get('wards',[]):
         js.append('(function(QB){\n'+open(f,encoding='utf-8').read()+'\n})(WARDS['+wid+'].OS);')
     op=os.path.join(d,'osce_opinions.js')
     if os.path.exists(op): js.append('(function(QB){\n'+open(op,encoding='utf-8').read()+'\n})(WARDS['+wid+'].OS);')
+    for _k,_a in (('osce','OS'),('meq','MQ')):   # เฉลยท้ายข้อ MEQ/OSCE (26 ธ.ค. 2026) — tools/station_explain_build.py
+        op=os.path.join(d,_k+'_explain.js')
+        if os.path.exists(op): js.append('(function(QB){\n'+open(op,encoding='utf-8').read()+'\n})(WARDS['+wid+'].'+_a+');')
     js.append(f'WARDS[{wid}].OSU=[];')   # Unit round OSCE (14 Nov 2026): osu_<topic>.js → QB.push(station with topic) — by big OSCE topic
     for f in sorted(glob.glob(os.path.join(d,'osu_*.js'))):
         js.append('(function(QB){\n'+open(f,encoding='utf-8').read()+'\n})(WARDS['+wid+'].OSU);')
