@@ -14,3 +14,27 @@
 - **76 RoB23 o: "เห็นด้วยกับคีย์ A" แต่คำตอบเว็บคือ B (CPPD)**
 - 76 RoB44 o: "ดูตารางในคำอธิบาย" แต่ไม่มีตาราง
 - 76 RoB35, 76 RoB50 o: ตัวอักษรช้อยอ้างตามไฟล์เดิม ไม่ตรงกับช้อยบนเว็บ
+- 75 RoC17 y/D/s4 vs o: ไม่เริ่ม allopurinol ใน flare vs อ้าง ACR 2020 (ซึ่งเริ่มระหว่าง flare ได้แบบ conditional)
+- 75 RoD41 y: จัด fibrate เป็น CYP3A4 inhibitor (gemfibrozil ผ่าน glucuronidation/OATP1B1)
+- 75 RoD44 o: "ไม่มีช้อยที่ recall ถูกทั้งหมด" แต่คีย์ D (DKA) ไม่ได้บอกว่าเติมช้อยเอง
+- 75 RoD53 t: อ้าง "หน้าอ่อนแรง" ที่ตัดออกจากโจทย์แล้ว
+- 74 RoC25, 31, 84 o vs y: เล่าสิ่งที่สมุด/คีย์เลือกไม่ตรงกัน
+- 74 RoC69 y: "dexamethasone ไม่ suppress ผิดปกติ" กำกวม
+- 73 RoA15 t: "เห็น SVT" แต่โจทย์ไม่มีคำว่า SVT
+- 73 RoD3 s6: สรุป septic/cardiogenic shock ไม่เกี่ยวกับโจทย์ anaphylaxis
+- **72 RoA8 y: AF acute "defibrillation" ควรเป็น synchronized cardioversion (s3 เขียนถูก)**
+- 72 RoA25 y vs C: 5% DNSS hypotonic กว่า vs Na เท่า NSS
+- 72 RoB4, 72 RoB22 o: ตัวอักษรช้อยอ้างตามสมุด ไม่ตรงกับช้อยบนเว็บ
+- 72 RoB9 y: มี ** ค้างหน้า Steatorrhea
+- 72 RoD34 y vs โจทย์/i/s2: RA collapse ช่วง systole vs "RA/RV diastolic collapse"
+- 72 RoD50 C: cavity ของ TB "ผนังบาง" (มักหนา)
+- 70 RoA7 โจทย์ vs y: pustule เจ็บ vs ไม่ค่อยเจ็บ
+- 70 RoDx1 vs 69 RoD2: melioidosis eradication TMP/SMX 3 เดือน vs 3–6 เดือน
+- 69 RoD1 y: CSF protein ใน bacterial meningitis 100–500 vs >1,000 ในช่องเดียวกัน
+- 69 RoD9 D vs y: ช้อย serum sickness-like แต่อธิบายเป็น serum sickness แท้
+- 68 RoBx3 vs 79 RoB19: MRI pituitary vs HDDST (โจทย์ใกล้เคียงกัน)
+- 68 RoBx6 A: อธิบายที่มา 57% ผิด (คิดแบบนั้นได้ ~89%)
+- **68 RoBx13 y: severe MS + "warfarin หรือ NOAC" ขัดกับ 68 RoC3 (DOAC ห้ามใน moderate–severe rheumatic MS)**
+- 68 RoBx8, 68 RoC52 o: คำตอบเว็บไม่ตรงสมุด (เฉลยระบุไว้แล้ว)
+- 68 RoD37 y/s4 vs o: เริ่ม ULT เมื่อ CKD ≥2 vs ACR 2020 (CKD ≥3)
+- 68 RoD74: อ้าง consensus 2024 แต่ใช้เกณฑ์ DKA เก่า (glucose >250, K <3.3, pH <6.9)

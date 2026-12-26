@@ -90,7 +90,7 @@ def judge(code,s,sp):
       if cuts and (re.match('[ก-๙]',p[-1:] or ' ') or re.match('[ก-๙]',p[:1] or ' ')):
         c=cuts(s)
         if re.match('[ก-๙]',p[0]) and a not in c or re.match('[ก-๙]',p[-1]) and z not in c:w.append(f'อาจตัดกลางคำไทย "{s[max(0,a-6):a]}[{p}]{s[z:z+6]}"')
-    if tot>(.8 if L<110 else .6)*L and not (f in'sv' and L<=30):   # bullet สั้นมาก ("5H5T", "ห้ามให้ thrombolytic") หนาทั้งบรรทัดได้
+    if tot>(.88 if L<=40 else .8 if L<110 else .6)*L and not (f in'sv' and L<=30):   # bullet สั้นมาก ("5H5T", "ห้ามให้ thrombolytic") หนาทั้งบรรทัดได้
       e.append(f'หนา {round(100*tot/L)}% ของช่อง')
     if 0:e.append(f'หนา {round(100*tot/L)}% ของช่อง')
     need=1 if L<=140 or f in'vo' else 2
