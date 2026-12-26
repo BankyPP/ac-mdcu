@@ -90,7 +90,9 @@ def judge(code,s,sp):
       if cuts and (re.match('[ก-๙]',p[-1:] or ' ') or re.match('[ก-๙]',p[:1] or ' ')):
         c=cuts(s)
         if re.match('[ก-๙]',p[0]) and a not in c or re.match('[ก-๙]',p[-1]) and z not in c:w.append(f'อาจตัดกลางคำไทย "{s[max(0,a-6):a]}[{p}]{s[z:z+6]}"')
-    if tot>(.8 if L<110 else .6)*L:e.append(f'หนา {round(100*tot/L)}% ของช่อง')
+    if tot>(.8 if L<110 else .6)*L and not (f in'sv' and L<=30):   # bullet สั้นมาก ("5H5T", "ห้ามให้ thrombolytic") หนาทั้งบรรทัดได้
+      e.append(f'หนา {round(100*tot/L)}% ของช่อง')
+    if 0:e.append(f'หนา {round(100*tot/L)}% ของช่อง')
     need=1 if L<=140 or f in'vo' else 2
     if f=='y':need=max(2,min(6,L//130))
     if len(sp)<need and tot<.25*L:e.append(f'มี {len(sp)} จุด น้อยไป (ช่องยาว {L} ควร ≥{need})')
@@ -231,7 +233,7 @@ def apply(D,slug,ps):
   if new:
     g=f'{pd}/zy_bold.json';old=json.load(open(g)) if os.path.exists(g) else {}
     for k,v in new.items():old.setdefault(k,{}).update(v)
-    open(g,'w').write(json.dumps(old,ensure_ascii=False,indent=0))
+    os.makedirs(pd,exist_ok=True);    open(g,'w').write(json.dumps(old,ensure_ascii=False,indent=0))
   print(f'แก้ในแพตช์เดิม {n1} ช่อง ({len(dirty)} ไฟล์) · ลง zy_bold.json {n2} ช่อง')
 def scan(D,pre):
   n=b=0;kb=set()
