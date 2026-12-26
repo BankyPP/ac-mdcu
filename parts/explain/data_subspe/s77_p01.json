@@ -1,12 +1,12 @@
 {
 "MDCU77|RoA|Uro 4": {
 "wrong": {
-"B": "RNU with bladder cuff excision เป็นการรักษาหลักของ high-risk UTUC (hydronephrosis เป็น high-risk feature) — เป็นคำตอบของคีย์ไฟล์ 77A แต่ควรมีผลชิ้นเนื้อ/cytology ยืนยันก่อนตัดไตทั้งข้าง เพราะก้อนอาจไม่ใช่มะเร็ง หรือเป็น low-risk ที่เก็บไตได้ · จะถูกถ้าโจทย์บอกว่า biopsy เป็น high-grade UTUC แล้ว หรือ cytology บวก + CT ชัดเจนว่าเป็นก้อน invasive",
-"C": "Double-J stent แค่ระบายปัสสาวะ ใช้เมื่อไตทำงานลดลง/ติดเชื้อจากการอุดตัน ไม่ได้วินิจฉัยหรือรักษาก้อน · จะถูกถ้าผู้ป่วยมี infected hydronephrosis หรือ AKI จากการอุดตันที่ต้องระบายก่อน",
-"D": "Intravesical BCG ใช้กับ NMIBC ในกระเพาะปัสสาวะ ส่วน upper tract ใช้ BCG/mitomycin ผ่าน nephrostomy/ureteral catheter เฉพาะบางราย (CIS หรือ low-grade หลัง ablation) · จะถูกถ้าเป็น high-grade NMIBC ของกระเพาะปัสสาวะหลัง TURBT",
-"E": "การรอดู CT ซ้ำ 3 เดือนไม่เหมาะกับก้อนที่สงสัยมะเร็งร่วมกับ hydronephrosis · จะถูกถ้าเป็นรอยโรคที่ไม่ชัด (เช่น filling defect ที่น่าจะเป็นลิ่มเลือด/นิ่ว) และ cytology/ureteroscopy ลบ"
+"B": "RNU with bladder cuff excision เป็นการรักษาหลักของ high-risk UTUC (hydronephrosis เป็น high-risk feature) — เป็นคำตอบของคีย์ไฟล์ 77A แต่<b>ควรมีผลชิ้นเนื้อ/cytology ยืนยันก่อนตัดไตทั้งข้าง</b> เพราะก้อนอาจไม่ใช่มะเร็ง หรือเป็น low-risk ที่เก็บไตได้ · จะถูกถ้าโจทย์บอกว่า <b>biopsy เป็น high-grade UTUC แล้ว</b> หรือ cytology บวก + CT ชัดเจนว่าเป็นก้อน invasive",
+"C": "Double-J stent แค่ระบายปัสสาวะ ใช้เมื่อไตทำงานลดลง/ติดเชื้อจากการอุดตัน <b>ไม่ได้วินิจฉัยหรือรักษาก้อน</b> · จะถูกถ้าผู้ป่วยมี <b>infected hydronephrosis หรือ AKI จากการอุดตัน</b>ที่ต้องระบายก่อน",
+"D": "Intravesical BCG <b>ใช้กับ NMIBC ในกระเพาะปัสสาวะ</b> ส่วน upper tract ใช้ BCG/mitomycin ผ่าน nephrostomy/ureteral catheter เฉพาะบางราย (CIS หรือ low-grade หลัง ablation) · จะถูกถ้าเป็น <b>high-grade NMIBC ของกระเพาะปัสสาวะหลัง TURBT</b>",
+"E": "การรอดู CT ซ้ำ 3 เดือน<b>ไม่เหมาะกับก้อนที่สงสัยมะเร็งร่วมกับ hydronephrosis</b> · จะถูกถ้าเป็นรอยโรคที่ไม่ชัด (เช่น filling defect ที่น่าจะเป็นลิ่มเลือด/นิ่ว) และ <b>cytology/ureteroscopy ลบ</b>"
 },
-"trap": "ans ปัจจุบัน = A (ureteroscopy + biopsy) ต่างจากคีย์ไฟล์ 77A ที่ตอบ B (RNU) — เหตุผล: EAU แนะนำ diagnostic URS + biopsy เมื่อผลจะเปลี่ยนการรักษา (ตัดสิน kidney-sparing vs RNU) และไม่ควรตัดไตทั้งข้างโดยยังไม่มีหลักฐานทางพยาธิ · แต่ hydronephrosis เป็น high-risk feature ถ้ายืนยันมะเร็งแล้วการรักษาคือ RNU with bladder cuff"
+"trap": "ans ปัจจุบัน = A (ureteroscopy + biopsy) ต่างจาก<b>คีย์ไฟล์ 77A ที่ตอบ B (RNU)</b> — เหตุผล: EAU แนะนำ diagnostic URS + biopsy เมื่อผลจะเปลี่ยนการรักษา (ตัดสิน kidney-sparing vs RNU) และ<b>ไม่ควรตัดไตทั้งข้างโดยยังไม่มีหลักฐานทางพยาธิ</b> · แต่ <b>hydronephrosis เป็น high-risk feature</b> ถ้ายืนยันมะเร็งแล้วการรักษาคือ RNU with bladder cuff"
 },
 "MDCU77|RoA|Uro 10": {
 "wrong": {
@@ -84,7 +84,7 @@
 }
 },
 "MDCU77|RoA|Colo 9": {
-"interp": "ถามกลไกการเกิด perianal abscess — ที่สำคัญคือฝีรอบทวารส่วนใหญ่ไม่ได้มาจากผิวหนัง แต่มาจากต่อม anal gland ที่ dentate line อุดตันแล้วติดเชื้อ (cryptoglandular theory)"
+"interp": "ถามกลไกการเกิด perianal abscess — ที่สำคัญคือฝีรอบทวารส่วนใหญ่<b>ไม่ได้มาจากผิวหนัง</b> แต่มาจาก<b>ต่อม anal gland ที่ dentate line อุดตันแล้วติดเชื้อ</b> (cryptoglandular theory)"
 },
 "MDCU77|RoA|Colo 13": {
 "wrong": {
