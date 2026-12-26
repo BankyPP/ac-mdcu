@@ -120,7 +120,7 @@ MT.HY.push({tag:"suture", title:"Suture materials",
         "ชื่อผ่าตัดต้องมีครบ laparotomy + resection + anastomosis (ไม่ใช่แค่ \"exploratory laparotomy\")",
         "ไม่ใช้ silk / nylon ในท่อน้ำดีหรือทางเดินปัสสาวะ (nidus นิ่ว)",
         "STITCH trial ใช้ PDS 2-0 กับเข็มเล็กในเทคนิค small bites — loop PDS 1 เป็นวิธีดั้งเดิมที่ยังตอบได้ในข้อสอบ"],
-       members:["MDCU78|RoB|22#1","MDCU78|RoB|22#2","MDCU78|RoC|6#1","MDCU78|RoC|6#2","MDCU77|RoA|3#1","MDCU77|RoA|3#2","MDCU77|RoC|ไหม#2","MDCU74|RoD|7#2","MDCU73|RoB|12#1","MDCU72|RoC|6#1","MDCU67|RoA|12#4","MDCU79|RoC|10#2","MDCU79|RoC|10#3"]},
+       members:["MDCU78|RoB|22#1","MDCU78|RoB|22#2","MDCU78|RoC|6#1","MDCU78|RoC|6#2","MDCU77|RoA|3#1","MDCU77|RoA|3#2","MDCU77|RoC|ไหม#2","MDCU74|RoD|7#2","MDCU73|RoB|12#1","MDCU72|RoC|6#1","MDCU72|RoC|6#3","MDCU72|RoA|9#1","MDCU67|RoA|12#4","MDCU79|RoC|10#2","MDCU79|RoC|10#3"]},
       {id:"hernia-repair",
        title:"Inguinal hernioplasty: mesh · external oblique aponeurosis · ligate vessel / sac · skin",
        trend:"ให้ operative note แบบเติมคำ — mesh, aponeurosis, เส้นเลือด, ผิวหนัง, เทคนิค",
@@ -176,7 +176,7 @@ MT.HY.push({tag:"suture", title:"Suture materials",
        pearls:[
         "คำตอบเดิมในคลัง (MDCU72 RoA 9) เขียน vaginal mucosa แบบ continuous <b>locking</b> — แก้แล้ว (21 พ.ย. 2026) เป็น <b>continuous non-locked</b> ตาม NICE NG235 (2023) 1.12.20 ซึ่งใช้กับทั้งผนังช่องคลอดและชั้นกล้ามเนื้อ",
         "ตอบ nylon / silk ที่ผิวหนังฝีเย็บ = ผิด (ต้องตัดไหมในที่เจ็บ, reaction)"],
-       members:["MDCU72|RoA|9#1","MDCU72|RoC|6#2","MDCU72|RoC|6#3","MDCU72|RoC|6#4"]}
+       members:["MDCU72|RoA|9#1","MDCU72|RoC|6#2"]}
     ]},
     {title:"ระบุชื่อ generic + จำแนกไหม (identification)", sections:[
       {id:"classify-framework",

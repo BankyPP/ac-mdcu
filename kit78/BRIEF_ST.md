@@ -24,3 +24,10 @@
 ตรวจทุกไฟล์: `python3 kit78/gate_st.py /tmp/st.json <ไฟล์>` → **OK 0** · สั้นไป = เพิ่มความรู้จริง ไม่ใช่เติมคำ
 ห้ามแตะ git, build, ไฟล์อื่น, project docs, memory · ห้าม spawn agent · ห้ามใช้โค้ดสร้างข้อความอัตโนมัติ/แม่แบบ ต้องเขียนเองทีละข้อ
 รายงาน ≤ 8 บรรทัด: จำนวนข้อ · gate · key ที่ ans ผิด/ล้าสมัย (1 บรรทัดต่อข้อ) · ข้อที่ไม่มั่นใจ
+
+## วอร์ดอื่น (แหล่งใน guide · ตัวเลขยึดสิ่งที่ไฟล์/ชีทไทยเขียนก่อน แล้วบอกความต่างของ guideline ใหม่ใน opinion)
+- **Ped**: Nelson Textbook of Pediatrics 22nd ed. 2024 · AAP guideline ของโรคนั้น (มีปี) · WHO/IMCI · แนวทางกุมารเวชฯ ไทย (มีปี) · วัคซีนและพัฒนาการตาม EPI ไทย/DSPM · ขนาดยาเขียนต่อ kg พร้อมเพดาน
+- **Med (MDCU/SI)**: Harrison 21st ed. 2022 · guideline ของโรคนั้น (ADA, ESC, AHA/ACC, KDIGO, GOLD, GINA, IDSA, EASL …) เฉพาะปีที่แน่ใจ · แนวทางไทย · สถานีตรวจร่างกาย: Bates 13th ed. 2021
+- **OB-GYN MDCU / Gyne SI**: ทำตาม `kit78/REFS_OBGYN.md`
+- อาจมีช่องเดิมบางช่อง (interp, trap, summary, opinion, guide): ของเดิมที่ถูกให้เก็บใจความไว้แล้วขยาย · การประเมินเดิมใน opinion/flag (ตรวจคีย์ เกรด ข้อสงสัย) ห้ามหาย
+- ข้อซักประวัติ/ตรวจร่างกาย/counseling ที่มี checklist ยาว: why = ทำไมคำถาม/ท่าตรวจหลักเปลี่ยนการวินิจฉัย ไม่ใช่ลอก checklist · wrong = จุดที่ลืมหรือทำผิดจนเสียคะแนน

@@ -133,7 +133,7 @@ MT.HY.push({tag:"spot", title:"Spot Diagnosis",
         "คีย์เดียวกันเขียน ‘fistulectomy’ — ใน PSARP คือแยกและปิด fistula ที่ urethra ไม่ใช่ตัด fistula ออกเป็นท่อน",
         "ตัดสินใจก่อน 16–24 ชม. หรือใช้ invertogram = แนวคิดเก่า",
         "ต้องบอกตัวเลข 1 cm เมื่อถามจากฟิล์ม cross-table lateral"],
-       members:["MDCU67|RoC|MEQ 11#1","MDCU67|RoC|MEQ 11#2","MDCU67|RoC|MEQ 11#3","MDCU66|RoB|PPT 2#1","MDCU66|RoB|PPT 2#2","MDCU66|RoB|PPT 2#3","MDCU77|RoB|MEQ 8#1","MDCU77|RoB|MEQ 8#2","MDCU77|RoB|MEQ 8#3","MDCU77|RoD|MEQ 11#1","MDCU77|RoD|MEQ 11#2","MDCU77|RoD|MEQ 11#3","MDCU76|RoC|MEQ 14#1","MDCU76|RoC|MEQ 14#2","MDCU76|RoC|MEQ 14#3","MDCU72|RoA|MEQ 11#1","MDCU72|RoA|MEQ 11#2","MDCU72|RoA|MEQ 11#3","MDCU72|RoD|MEQ 4#1","MDCU70|RoB|MEQ 14#1","MDCU69|RoA|MEQ 9#1","MDCU68|RoC|MEQ 10#1"]},
+       members:["MDCU67|RoC|MEQ 11#1","MDCU67|RoC|MEQ 11#2","MDCU67|RoC|MEQ 11#3","MDCU66|RoB|PPT 2#1","MDCU66|RoB|PPT 2#2","MDCU66|RoB|PPT 2#3","MDCU77|RoB|MEQ 8#1","MDCU77|RoB|MEQ 8#2","MDCU77|RoB|MEQ 8#3","MDCU77|RoD|MEQ 11#1","MDCU77|RoD|MEQ 11#2","MDCU77|RoD|MEQ 11#3","MDCU76|RoC|MEQ 14#1","MDCU76|RoC|MEQ 14#2","MDCU76|RoC|MEQ 14#3","MDCU72|RoA|MEQ 11#1","MDCU72|RoA|MEQ 11#2","MDCU72|RoA|MEQ 11#3","MDCU72|RoD|MEQ 4#1","MDCU70|RoB|MEQ 14#1","MDCU69|RoA|MEQ 9#1","MDCU68|RoC|MEQ 10#1","MDCU72|RoB|MEQ 5#1","MDCU72|RoB|MEQ 5#2"]},
       {id:"malrotation-volvulus",
        title:"Malrotation with midgut volvulus (bilious vomiting ในทารก)",
        trend:"ทารกที่เคยดีแล้วอาเจียนเป็นน้ำดีทันที + ฟิล์มธรรมดาหรือ UGI study ออกแทบทุกรุ่น ถาม Dx → การรักษา (Ladd)",
@@ -1779,7 +1779,7 @@ MT.HY.push({tag:"spot", title:"Spot Diagnosis",
         "ลืมตรวจ hernia ทุกช่องในผู้ป่วย SBO",
         "ตอบผ่าตัดทันทีในทุกราย adhesive SBO = ผิด",
         "MDCU76 RoD / MDCU78 RoB ไฟล์ไม่มีเฉลย (ผู้จดไม่แน่ใจ SBO / LBO) — คลังใช้ภาพ SBO เป็นตัวอย่าง"],
-       members:["MDCU65|RoB|PPT 1#1","MDCU78|RoB|MEQ 8#1","MDCU78|RoB|MEQ 8#2","MDCU78|RoB|MEQ 8#3","MDCU78|RoC|MEQ 4#1","MDCU78|RoC|MEQ 4#2","MDCU78|RoC|MEQ 4#3","MDCU77|RoA|MEQ 14#1","MDCU77|RoA|MEQ 14#2","MDCU77|RoA|MEQ 14#3","MDCU77|RoD|MEQ 12#1","MDCU77|RoD|MEQ 12#2","MDCU77|RoD|MEQ 12#3","MDCU76|RoA|MEQ 2#1","MDCU76|RoA|MEQ 2#2","MDCU76|RoA|MEQ 2#3","MDCU76|RoA|MEQ 2#4","MDCU76|RoD|MEQ 6#1","MDCU76|RoD|MEQ 6#2","MDCU76|RoD|MEQ 6#3","MDCU75|RoC|MEQ 4#1","MDCU75|RoC|MEQ 4#2","MDCU75|RoC|MEQ 4#3","MDCU75|RoC|MEQ 4#4","MDCU74|RoD|MEQ 3#1","MDCU74|RoD|MEQ 3#2","MDCU74|RoD|MEQ 3#3","MDCU74|RoD|MEQ 3#4"]},
+       members:["MDCU65|RoB|PPT 1#1","MDCU78|RoB|MEQ 8#1","MDCU78|RoB|MEQ 8#2","MDCU78|RoB|MEQ 8#3","MDCU78|RoC|MEQ 4#1","MDCU78|RoC|MEQ 4#2","MDCU78|RoC|MEQ 4#3","MDCU77|RoA|MEQ 14#1","MDCU77|RoA|MEQ 14#2","MDCU77|RoA|MEQ 14#3","MDCU77|RoD|MEQ 12#1","MDCU77|RoD|MEQ 12#2","MDCU77|RoD|MEQ 12#3","MDCU76|RoA|MEQ 2#1","MDCU76|RoA|MEQ 2#2","MDCU76|RoA|MEQ 2#3","MDCU76|RoA|MEQ 2#4","MDCU76|RoD|MEQ 6#1","MDCU76|RoD|MEQ 6#2","MDCU76|RoD|MEQ 6#3","MDCU75|RoC|MEQ 4#1","MDCU75|RoC|MEQ 4#2","MDCU75|RoC|MEQ 4#3","MDCU75|RoC|MEQ 4#4","MDCU74|RoD|MEQ 3#1","MDCU74|RoD|MEQ 3#2","MDCU74|RoD|MEQ 3#3","MDCU74|RoD|MEQ 3#4","MDCU72|RoB|MEQ 12#1","MDCU72|RoB|MEQ 12#2"]},
       {id:"colonoscopy-polyp",
        title:"Colonoscopy — indications, bowel preparation, sessile polyp pathology",
        trend:"ภาพส่องลำไส้ใหญ่ถามข้อบ่งชี้ซ้ำมาก (MDCU68–77) บางปีเพิ่ม bowel prep (ชื่อยา 2 ตัว) / พยาธิของ sessile polyp",
@@ -1961,27 +1961,7 @@ MT.HY.push({tag:"spot", title:"Spot Diagnosis",
         "infectious colitis",
         "colonic polyp",
         "radiation proctitis"],
-       members:["MDCU77|RoC|MEQ 1#1","MDCU77|RoC|MEQ 1#2","MDCU77|RoC|MEQ 1#3"]},
-      {id:"gallstone-ileus",
-       title:"Gallstone ileus — Rigler triad บนฟิล์ม",
-       trend:"ถามครั้งเดียว (MDCU72 RoB)",
-       asked:[
-        "Plain abdominal film (arrows) → study + describe → Dx → most common site"],
-       flow:[
-        "อ่านฟิล์ม: SBO + pneumobilia + ectopic gallstone (Rigler triad)",
-        "Dx gallstone ileus",
-        "ตำแหน่งที่นิ่วติด + การรักษา"],
-       pattern:[
-        "<b>Rigler triad:</b> (1) small bowel obstruction (2) <b>pneumobilia</b> (air in biliary tree) (3) ectopic calcified gallstone (RLQ / pelvis)",
-        "กลไก: นิ่วใหญ่ผ่าน cholecystoduodenal (cholecystoenteric) fistula ไปติดที่ <b>terminal ileum</b> (ตำแหน่งแคบสุด — บ่อยที่สุด) · หญิงสูงอายุ",
-        "<b>Rx:</b> resuscitation → laparotomy + <b>enterolithotomy</b> (เอานิ่วออกจาก enterotomy เหนือจุดติด) ตรวจหานิ่วก้อนอื่น · fistula / cholecystectomy ทำภายหลังหรือไม่ทำในผู้สูงอายุเสี่ยงสูง",
-        "สาเหตุ SBO ที่พบบ่อยที่สุดโดยรวมยังเป็น adhesion"],
-       kw:[
-        "Rigler triad: SBO, pneumobilia, ectopic gallstone",
-        "cholecystoduodenal fistula",
-        "impaction at the terminal ileum",
-        "enterolithotomy"],
-       members:["MDCU72|RoB|MEQ 12#1","MDCU72|RoB|MEQ 12#2"]}
+       members:["MDCU77|RoC|MEQ 1#1","MDCU77|RoC|MEQ 1#2","MDCU77|RoC|MEQ 1#3"]}
     ]},
     {title:"Hepatobiliary & pancreas", sections:[
       {id:"acute-cholecystitis",
@@ -2839,35 +2819,7 @@ MT.HY.push({tag:"spot", title:"Spot Diagnosis",
         "ตอบ ‘รอให้หายเอง’ สำหรับ inguinal hernia = สับสนกับ umbilical hernia / hydrocele",
         "ตอบ mesh repair / Lichtenstein ในเด็ก = ผิด",
         "ลืมเรื่อง preterm เสี่ยง incarceration สูง"],
-       members:["MDCU66|RoD|PPT 2#1","MDCU72|RoB|MEQ 2#1","MDCU72|RoB|MEQ 2#2","MDCU72|RoD|MEQ 3#1","MDCU71|RoA|MEQ 12#1","MDCU70|RoB|MEQ xx4#1","MDCU70|RoC|MEQ 13#1","MDCU70|RoC|MEQ 13#2","MDCU68|RoC|MEQ 2#1"]},
-      {id:"ureterocele",
-       title:"ก้อนที่รูเปิดท่อปัสสาวะในเด็กหญิง — prolapsed ectopic ureterocele vs urethral prolapse",
-       trend:"ถามครั้งเดียว: ภาพก้อนกลมสีม่วงที่ introitus แยกจาก urethral meatus (ใส่สายสวน) → Dx → management",
-       asked:[
-        "Mass at the urethral meatus in a girl → diagnosis and management"],
-       flow:[
-        "ดูว่าก้อนแยกจากรูท่อปัสสาวะ (มี catheter) หรือเป็นวงรอบรู",
-        "Dx + DDx",
-        "Investigation",
-        "Rx"],
-       pattern:[
-        "<b>Prolapsed ectopic ureterocele:</b> ก้อนกลมตึงสีม่วงคล้ำยื่นที่ introitus แยกจาก urethral meatus · มักสัมพันธ์ upper pole ของ duplex kidney → US KUB, VCUG, renal scan → obstructing ureterocele: early endoscopic decompression (incision / puncture) → reconstruction ภายหลัง (upper-pole heminephrectomy / ureteral reimplant) ตามการทำงานของไต",
-        "<b>Urethral prolapse:</b> ก้อนรูปโดนัทล้อมรอบรู urethra (เด็กหญิงผิวสีก่อนวัยรุ่น) → sitz bath + topical estrogen · necrosis / ไม่ดีขึ้น → excision",
-        "<b>Imperforate hymen + hydrocolpos:</b> เยื่อโป่งตึงสีน้ำเงินที่ introitus หลังรู urethra · <b>sarcoma botryoides:</b> ก้อนคล้ายพวงองุ่นจากช่องคลอด → biopsy"],
-       kw:[
-        "prolapsed ectopic ureterocele",
-        "separate from the catheterized urethral meatus",
-        "duplex kidney (upper pole)",
-        "US, VCUG, renal scan",
-        "endoscopic incision / puncture"],
-       ddx:[
-        "urethral prolapse",
-        "imperforate hymen with hydrocolpos",
-        "sarcoma botryoides (embryonal rhabdomyosarcoma)",
-        "paraurethral cyst"],
-       pearls:[
-        "ไม่มีเฉลยในไฟล์ — คลังอ่านรูปเป็น ureterocele ความมั่นใจปานกลาง; ต้องบอก DDx ให้ครบ"],
-       members:["MDCU72|RoB|MEQ 5#1","MDCU72|RoB|MEQ 5#2"]}
+       members:["MDCU66|RoD|PPT 2#1","MDCU72|RoB|MEQ 2#1","MDCU72|RoB|MEQ 2#2","MDCU72|RoD|MEQ 3#1","MDCU71|RoA|MEQ 12#1","MDCU70|RoB|MEQ xx4#1","MDCU70|RoC|MEQ 13#1","MDCU70|RoC|MEQ 13#2","MDCU68|RoC|MEQ 2#1"]}
     ]},
     {title:"Burn", sections:[
       {id:"burn-photo-care",
