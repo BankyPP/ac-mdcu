@@ -1,7 +1,7 @@
 {
  "MDCU76|RoC|Neuro 3": {
   "interp": "นับ GCS จากคำบรรยาย 3 ส่วน: ลืมตาเมื่อถูกทำให้เจ็บ + พูดเป็นคำแต่ไม่เข้าเรื่อง + ชักแขนหนีความเจ็บ → รวมคะแนน",
-  "trap": "สับสน V3 (inappropriate words — เป็นคำแต่ไม่เข้าเรื่อง) กับ V2 (incomprehensible sounds — เสียงไม่เป็นคำ) และ M4 (withdraw หนี) กับ M5 (localize ปัดมาที่จุดเจ็บ)/M3 (งอแขนเกร็งผิดปกติ) — ต่างกัน 1 แต้มเปลี่ยนระดับความรุนแรงได้ (8 vs 9)",
+  "trap": "สับสน <b>V3 (inappropriate words — เป็นคำแต่ไม่เข้าเรื่อง)</b> กับ <b>V2 (incomprehensible sounds — เสียงไม่เป็นคำ)</b> และ M4 (withdraw หนี) กับ <b>M5 (localize ปัดมาที่จุดเจ็บ)</b>/M3 (งอแขนเกร็งผิดปกติ) — ต่างกัน 1 แต้มเปลี่ยนระดับความรุนแรงได้ (8 vs 9)",
   "summary": [
    "Eye: 4 spontaneous, 3 to sound, 2 to pressure, 1 none",
    "Verbal: 5 oriented, 4 confused, 3 words, 2 sounds, 1 none",
@@ -16,7 +16,7 @@
   ]
  },
  "MDCU76|RoC|Neuro 4": {
-  "why": "เมื่อ RBC ใน CSF แตก hemoglobin ถูกเปลี่ยนเป็น oxyhemoglobin (สีชมพู–ส้ม) และ bilirubin (สีเหลือง ต้องใช้เอนไซม์ heme oxygenase ในเยื่อหุ้มสมอง จึงใช้เวลาหลายชั่วโมง) → xanthochromia เชื่อถือได้เมื่อ ≥ 12 ชม. หลังเริ่มปวด และพบทุกรายถึงราว 2 สัปดาห์ แล้วค่อย ๆ ลดลง (ราว 70% ที่ 3 สัปดาห์ ราว 40% ที่ 4 สัปดาห์) · ใช้แยก SAH จริงจาก traumatic tap ซึ่ง RBC ยังไม่ทันแตกจึงไม่มีสีเหลือง · จึงทำ LP หลังเริ่มปวดอย่างน้อย 12 ชม. เมื่อ CT ปกติแต่ยังสงสัย SAH",
+  "why": "เมื่อ RBC ใน CSF แตก hemoglobin ถูกเปลี่ยนเป็น <b>oxyhemoglobin (สีชมพู–ส้ม)</b> และ bilirubin (สีเหลือง ต้องใช้เอนไซม์ <b>heme oxygenase ในเยื่อหุ้มสมอง</b> จึงใช้เวลาหลายชั่วโมง) → xanthochromia <b>เชื่อถือได้เมื่อ ≥ 12 ชม. หลังเริ่มปวด</b> และ<b>พบทุกรายถึงราว 2 สัปดาห์</b> แล้วค่อย ๆ ลดลง (ราว 70% ที่ 3 สัปดาห์ ราว 40% ที่ 4 สัปดาห์) · ใช้<b>แยก SAH จริงจาก traumatic tap</b> ซึ่ง RBC ยังไม่ทันแตกจึงไม่มีสีเหลือง · จึงทำ LP หลังเริ่มปวดอย่างน้อย 12 ชม. เมื่อ <b>CT ปกติแต่ยังสงสัย SAH</b>",
   "wrong": {
    "A": "3 วันสั้นเกินไป — ช่วงนี้ xanthochromia ยังเข้มชัด; จะถูกถ้าเป็นช่วงที่เสี่ยงเลือดออกซ้ำ (rebleeding) สูงสุดก่อนรักษา aneurysm คือภายใน 72 ชม.แรก (มากที่สุดใน 24 ชม.)",
    "B": "7 วันยังพบแน่นอนแต่ไม่ใช่ระยะที่หายไป; จะถูกถ้าถามช่วงที่ cerebral vasospasm พบมากที่สุด (peak วันที่ 7–10)",
@@ -34,19 +34,19 @@
    "ผู้ป่วยปวดศีรษะรุนแรงทันทีเมื่อ 5 วันก่อน CT ปกติ → LP พบ xanthochromia → CTA หา aneurysm",
    "ปวดศีรษะเฉียบพลันเมื่อ 3 สัปดาห์ก่อน CT ปกติ LP ไม่พบ xanthochromia แต่ยังสงสัยมาก → CTA (LP ลบช่วงนี้ตัด SAH ไม่ได้)"
   ],
-  "interp": "ถามระยะเวลาที่ xanthochromia (CSF สีเหลืองจาก oxyhemoglobin/bilirubin ที่เกิดจาก RBC แตกหลัง SAH) ยังตรวจพบได้ — ไม่ใช่เวลาที่เริ่มเชื่อถือได้ (≥ 12 ชม.)",
+  "interp": "ถามระยะเวลาที่ xanthochromia (<b>CSF สีเหลืองจาก oxyhemoglobin/bilirubin</b> ที่เกิดจาก RBC แตกหลัง SAH) ยังตรวจพบได้ — <b>ไม่ใช่เวลาที่เริ่มเชื่อถือได้ (≥ 12 ชม.)</b>",
   "opinion": "เห็นด้วยกับคีย์ C (ไฟล์ Key 76C) มั่นใจสูง — 14 วันคือระยะที่ยังพบได้ทุกราย หลังจากนั้นค่อย ๆ หายไป"
  },
  "MDCU76|RoC|Neuro 5": {
-  "interp": "ถามค่า CSF ที่เข้ากับ bacterial meningitis มากที่สุด — ช้อยเป็นตัวเลขเดี่ยว ต้องรู้ค่าปกติและทิศทางที่เปลี่ยนในแบคทีเรีย: glucose ↓↓ protein ↑↑ WBC ↑↑ (neutrophil) opening pressure ↑",
-  "why": "แบคทีเรียและเม็ดเลือดขาวใช้ glucose ร่วมกับการขนส่ง glucose ข้าม BBB เสีย → CSF glucose ต่ำมาก (< 40 mg/dL หรือ CSF/serum < 0.4) ซึ่งจำเพาะต่อแบคทีเรีย (TB/เชื้อราก็ต่ำได้แต่ไม่ใช่ภาพเฉียบพลันแบบนี้) · glucose 3 mg/dL จึงเข้ากับ bacterial meningitis ชัดที่สุด · ช้อยอื่นเป็นค่าปกติหรือต่ำกว่าปกติ: protein 4 ต่ำกว่าปกติ, WBC 5 ปกติ, opening pressure 10 ปกติ, neutrophil 50% ไม่เด่นพอและไม่ได้บอกจำนวนเซลล์",
+  "interp": "ถาม<b>ค่า CSF ที่เข้ากับ bacterial meningitis</b> มากที่สุด — ช้อยเป็นตัวเลขเดี่ยว ต้องรู้ค่าปกติและทิศทางที่เปลี่ยนในแบคทีเรีย: <b>glucose ↓↓ protein ↑↑ WBC ↑↑ (neutrophil)</b> opening pressure ↑",
+  "why": "แบคทีเรียและเม็ดเลือดขาวใช้ glucose ร่วมกับการขนส่ง glucose ข้าม BBB เสีย → <b>CSF glucose ต่ำมาก (&lt; 40 mg/dL หรือ CSF/serum &lt; 0.4)</b> ซึ่งจำเพาะต่อแบคทีเรีย (TB/เชื้อราก็ต่ำได้แต่ไม่ใช่ภาพเฉียบพลันแบบนี้) · <b>glucose 3 mg/dL</b> จึงเข้ากับ bacterial meningitis ชัดที่สุด · ช้อยอื่นเป็นค่าปกติหรือต่ำกว่าปกติ: <b>protein 4 ต่ำกว่าปกติ, WBC 5 ปกติ</b>, opening pressure 10 ปกติ, <b>neutrophil 50% ไม่เด่นพอ</b>และไม่ได้บอกจำนวนเซลล์",
   "wrong": {
-   "B": "Protein 4 mg/dL ต่ำกว่าปกติ (ปกติ 15–45) ส่วน bacterial meningitis protein สูงมาก; ไม่มีสถานการณ์ใดที่ protein ต่ำขนาดนี้บ่ง bacterial meningitis เพราะการอักเสบทำให้ BBB รั่วและ protein สูงเสมอ",
-   "C": "Neutrophil 50% ไม่เด่นพอ (bacterial มัก > 80%) และไม่ได้บอกจำนวนเซลล์; จะถูกถ้าเป็นระยะแรก (< 24–48 ชม.) ของ viral meningitis หรือ bacterial meningitis ที่ได้ยามาก่อน ซึ่ง neutrophil อาจไม่เด่น",
-   "D": "WBC 5 cells/mm³ = ค่าปกติ; จะถูกถ้าเป็น cryptococcal meningitis ในผู้ป่วย HIV CD4 ต่ำมาก ที่เซลล์อักเสบน้อยแต่ opening pressure สูง",
-   "E": "Opening pressure 10 cmH₂O ปกติ (10–20) ส่วน bacterial มักสูง; จะถูกถ้าเป็น viral meningitis ซึ่งความดันมักปกติหรือสูงเล็กน้อย"
+   "B": "Protein 4 mg/dL <b>ต่ำกว่าปกติ (ปกติ 15–45)</b> ส่วน bacterial meningitis protein สูงมาก; ไม่มีสถานการณ์ใดที่ protein ต่ำขนาดนี้บ่ง bacterial meningitis เพราะการอักเสบทำให้ <b>BBB รั่วและ protein สูงเสมอ</b>",
+   "C": "Neutrophil 50% ไม่เด่นพอ (<b>bacterial มัก > 80%</b>) และ<b>ไม่ได้บอกจำนวนเซลล์</b>; จะถูกถ้าเป็น<b>ระยะแรก (&lt; 24–48 ชม.) ของ viral meningitis</b> หรือ bacterial meningitis ที่ได้ยามาก่อน ซึ่ง neutrophil อาจไม่เด่น",
+   "D": "WBC 5 cells/mm³ = <b>ค่าปกติ</b>; จะถูกถ้าเป็น <b>cryptococcal meningitis ในผู้ป่วย HIV CD4 ต่ำมาก</b> ที่เซลล์อักเสบน้อยแต่ opening pressure สูง",
+   "E": "Opening pressure 10 cmH₂O <b>ปกติ (10–20)</b> ส่วน bacterial มักสูง; จะถูกถ้าเป็น <b>viral meningitis</b> ซึ่งความดันมักปกติหรือสูงเล็กน้อย"
   },
-  "trap": "อ่านตัวเลขโดยไม่เทียบค่าปกติ — protein 4 และ WBC 5 ดูเหมือนผิดปกติแต่จริง ๆ ต่ำหรือปกติ · neutrophil เด่นได้ในระยะแรกของ viral จึงไม่จำเพาะเท่า glucose ต่ำมาก",
+  "trap": "<b>อ่านตัวเลขโดยไม่เทียบค่าปกติ</b> — protein 4 และ WBC 5 ดูเหมือนผิดปกติแต่จริง ๆ ต่ำหรือปกติ · <b>neutrophil เด่นได้ในระยะแรกของ viral</b> จึงไม่จำเพาะเท่า <b>glucose ต่ำมาก</b>",
   "summary": [
    "ปกติ: WBC <5 (lymphocyte), protein 15–45 mg/dL, glucose 50–80 (≈⅔ serum), OP 10–20 cmH₂O",
    "Bacterial: WBC 1,000–5,000 PMN, protein ↑↑, glucose ↓↓",
@@ -62,14 +62,14 @@
   ]
  },
  "MDCU76|RoC|Neuro 6": {
-  "interp": "ผู้ป่วยมี light–near dissociation (รูม่านตาไม่หดต่อแสงแต่หดเมื่อมองใกล้) + ปวดศีรษะตอนเช้า + เดินเซ → กลุ่มอาการ dorsal midbrain (Parinaud) ร่วม ICP สูงจาก hydrocephalus → ก้อนบริเวณ pineal",
+  "interp": "ผู้ป่วยมี <b>light–near dissociation</b> (รูม่านตาไม่หดต่อแสงแต่หดเมื่อมองใกล้) + ปวดศีรษะตอนเช้า + เดินเซ → กลุ่มอาการ <b>dorsal midbrain (Parinaud) ร่วม ICP สูงจาก hydrocephalus</b> → <b>ก้อนบริเวณ pineal</b>",
   "wrong": {
-   "B": "Ependymoma ของ 4th ventricle (มักในเด็ก) ทำให้ hydrocephalus + ataxia + อาเจียนได้ แต่ไม่กด pretectum จึงไม่มี light–near dissociation; จะถูกถ้าเด็กอาเจียนตอนเช้า เดินเซ ตาปกติ MRI พบก้อนใน 4th ventricle",
-   "C": "Vestibular schwannoma อยู่ที่ cerebellopontine angle: หูตึงข้างเดียว tinnitus เสียการทรงตัว ก้อนใหญ่กด CN V/VII; จะถูกถ้าผู้ใหญ่หูตึงข้างเดียวค่อยเป็นค่อยไป หน้าชาข้างเดียวกัน MRI พบก้อนที่ internal acoustic canal",
-   "D": "Pituitary macroadenoma กด optic chiasm → bitemporal hemianopia + ฮอร์โมนผิดปกติ ไม่ทำ Parinaud; จะถูกถ้าผู้ใหญ่ตามัวด้านข้างสองข้าง ร่วมประจำเดือนขาดหรือน้ำนมไหล",
-   "E": "Brainstem glioma (DIPG) ในเด็ก: เส้นประสาทสมองหลายเส้น (VI, VII) + long tract signs + ataxia อาการเร็วในไม่กี่สัปดาห์; จะถูกถ้าเด็ก 6 ขวบตาเหล่เข้าใน หน้าเบี้ยว เดินเซ อ่อนแรงครึ่งซีก MRI พบ pons โตทั่วไป"
+   "B": "Ependymoma ของ 4th ventricle (มักในเด็ก) ทำให้ hydrocephalus + ataxia + อาเจียนได้ แต่<b>ไม่กด pretectum จึงไม่มี light–near dissociation</b>; จะถูกถ้า<b>เด็กอาเจียนตอนเช้า เดินเซ ตาปกติ</b> MRI พบก้อนใน 4th ventricle",
+   "C": "Vestibular schwannoma อยู่ที่ <b>cerebellopontine angle</b>: หูตึงข้างเดียว tinnitus เสียการทรงตัว ก้อนใหญ่กด CN V/VII; จะถูกถ้าผู้ใหญ่<b>หูตึงข้างเดียวค่อยเป็นค่อยไป หน้าชาข้างเดียวกัน</b> MRI พบก้อนที่ internal acoustic canal",
+   "D": "Pituitary macroadenoma <b>กด optic chiasm → bitemporal hemianopia</b> + ฮอร์โมนผิดปกติ <b>ไม่ทำ Parinaud</b>; จะถูกถ้าผู้ใหญ่ตามัวด้านข้างสองข้าง ร่วม<b>ประจำเดือนขาดหรือน้ำนมไหล</b>",
+   "E": "Brainstem glioma (DIPG) ในเด็ก: <b>เส้นประสาทสมองหลายเส้น (VI, VII) + long tract signs</b> + ataxia อาการเร็วในไม่กี่สัปดาห์; จะถูกถ้าเด็ก 6 ขวบตาเหล่เข้าใน หน้าเบี้ยว เดินเซ อ่อนแรงครึ่งซีก <b>MRI พบ pons โตทั่วไป</b>"
   },
-  "trap": "เห็น ataxia + ICP สูงแล้วตอบ posterior fossa tumor โดยไม่ดูอาการตา — light–near dissociation ชี้ dorsal midbrain (pretectum) ซึ่งก้อนที่กดบริเวณนี้บ่อยคือ pineal region tumor · light–near dissociation อีกสาเหตุคือ Argyll Robertson pupil (neurosyphilis) ซึ่งรูม่านตาเล็กไม่เท่ากัน",
+  "trap": "<b>เห็น ataxia + ICP สูงแล้วตอบ posterior fossa tumor</b> โดยไม่ดูอาการตา — <b>light–near dissociation ชี้ dorsal midbrain (pretectum)</b> ซึ่งก้อนที่กดบริเวณนี้บ่อยคือ pineal region tumor · light–near dissociation อีกสาเหตุคือ <b>Argyll Robertson pupil (neurosyphilis)</b> ซึ่งรูม่านตาเล็กไม่เท่ากัน",
   "summary": [
    "Parinaud: upgaze palsy, light–near dissociation, convergence-retraction nystagmus, eyelid retraction (Collier sign)",
    "Pineal tumors: germinoma (มากสุด, ไวต่อรังสี), teratoma, pineoblastoma, pineocytoma",
@@ -85,13 +85,13 @@
   ]
  },
  "MDCU76|RoC|Neuro 7": {
-  "interp": "ผู้ใหญ่อายุน้อยชัก CT ไม่ฉีดสีพบรอยโรคมีหินปูนที่ frontal lobe ร่วมเงาเส้นคดเคี้ยวสงสัยหลอดเลือดผิดปกติ → ถามการตรวจขั้นต่อไปที่ให้ข้อมูลทั้งเนื้อสมองและหลอดเลือด",
-  "why": "CT ไม่ฉีดสีบอกได้แค่ว่ามีหินปูน/เลือด แต่แยกชนิดรอยโรคไม่ได้ · รอยโรคมีหินปูนที่ frontal lobe ในคนชักมีได้หลายอย่าง: AVM (หินปูนที่ผนังหลอดเลือด เส้นคดเคี้ยว), cavernous malformation (popcorn + hemosiderin), oligodendroglioma (หินปูนหยาบ) · MRI ร่วม MRA ให้ข้อมูลครบในครั้งเดียวโดยไม่มีรังสี: เห็นเนื้อสมองรอบ ๆ, flow void/nidus, feeding artery และ draining vein, SWI/GRE เห็น hemosiderin ของ cavernoma · ถ้าเป็น AVM ค่อยยืนยันและวางแผนด้วย DSA (gold standard)",
+  "interp": "ผู้ใหญ่อายุน้อยชัก CT ไม่ฉีดสีพบรอยโรคมี<b>หินปูนที่ frontal lobe</b> ร่วม<b>เงาเส้นคดเคี้ยวสงสัยหลอดเลือดผิดปกติ</b> → ถามการตรวจขั้นต่อไปที่ให้<b>ข้อมูลทั้งเนื้อสมองและหลอดเลือด</b>",
+  "why": "CT ไม่ฉีดสีบอกได้แค่ว่ามีหินปูน/เลือด แต่<b>แยกชนิดรอยโรคไม่ได้</b> · รอยโรคมีหินปูนที่ frontal lobe ในคนชักมีได้หลายอย่าง: <b>AVM (หินปูนที่ผนังหลอดเลือด เส้นคดเคี้ยว)</b>, cavernous malformation (popcorn + hemosiderin), <b>oligodendroglioma (หินปูนหยาบ)</b> · <b>MRI ร่วม MRA ให้ข้อมูลครบในครั้งเดียวโดยไม่มีรังสี</b>: เห็นเนื้อสมองรอบ ๆ, flow void/nidus, feeding artery และ draining vein, <b>SWI/GRE เห็น hemosiderin</b> ของ cavernoma · ถ้าเป็น AVM ค่อยยืนยันและวางแผนด้วย <b>DSA (gold standard)</b>",
   "wrong": {
-   "B": "CT with contrast เห็นหลอดเลือด enhance ได้ แต่ด้อยกว่า MRI ในการดูเนื้อสมอง/cavernoma (hemosiderin) และ MRA ดู nidus/feeders โดยไม่ต้องใช้ iodine · จะถูกถ้าไม่มี MRI หรือผู้ป่วยมีข้อห้าม MRI (pacemaker บางรุ่น)",
-   "C": "Skull radiograph ไม่มีประโยชน์ในการประเมินรอยโรคในเนื้อสมอง; จะถูกถ้าเป็นส่วนหนึ่งของ skeletal survey ในทารกที่สงสัยถูกทำร้าย (ดูกะโหลกร้าวร่วมกระดูกส่วนอื่น)",
-   "D": "EEG ช่วยจำแนกชนิดชักแต่ไม่บอกชนิดรอยโรค; จะถูกถ้าผู้ป่วยชักครั้งแรกแบบ unprovoked ที่ภาพสมองปกติ → EEG เพื่อจำแนกชนิดชักและประเมินโอกาสชักซ้ำ",
-   "E": "Biopsy ไม่ทำในรอยโรคหลอดเลือด เสี่ยงเลือดออกรุนแรง · จะถูกถ้าภาพเป็นก้อนเนื้อตันสงสัยเนื้องอกที่ต้องการวินิจฉัยทางพยาธิ"
+   "B": "CT with contrast เห็นหลอดเลือด enhance ได้ แต่<b>ด้อยกว่า MRI ในการดูเนื้อสมอง/cavernoma (hemosiderin)</b> และ MRA ดู nidus/feeders โดยไม่ต้องใช้ iodine · จะถูกถ้า<b>ไม่มี MRI หรือผู้ป่วยมีข้อห้าม MRI</b> (pacemaker บางรุ่น)",
+   "C": "Skull radiograph <b>ไม่มีประโยชน์ในการประเมินรอยโรคในเนื้อสมอง</b>; จะถูกถ้าเป็นส่วนหนึ่งของ <b>skeletal survey ในทารกที่สงสัยถูกทำร้าย</b> (ดูกะโหลกร้าวร่วมกระดูกส่วนอื่น)",
+   "D": "EEG ช่วยจำแนกชนิดชักแต่<b>ไม่บอกชนิดรอยโรค</b>; จะถูกถ้าผู้ป่วย<b>ชักครั้งแรกแบบ unprovoked ที่ภาพสมองปกติ</b> → EEG เพื่อจำแนกชนิดชักและประเมินโอกาสชักซ้ำ",
+   "E": "Biopsy ไม่ทำในรอยโรคหลอดเลือด <b>เสี่ยงเลือดออกรุนแรง</b> · จะถูกถ้าภาพเป็น<b>ก้อนเนื้อตันสงสัยเนื้องอก</b>ที่ต้องการวินิจฉัยทางพยาธิ"
   },
   "trap": "ตอบ CT with contrast หรือ biopsy — รอยโรคที่สงสัยหลอดเลือดต้องดูทั้งเนื้อสมองและหลอดเลือดด้วย MRI/MRA ก่อน",
   "summary": [
@@ -105,18 +105,18 @@
    "ผู้ใหญ่ชักเรื้อรัง MRI พบก้อนที่ frontal มีหินปูนหยาบ enhance เล็กน้อย → oligodendroglioma → ผ่าตัด + ตรวจ IDH และ 1p/19q codeletion",
    "MRA พบ nidus 2.5 cm ที่ non-eloquent cortex ระบายสู่ superficial vein → Spetzler–Martin I → ผ่าตัด (หลังทำ DSA)"
   ],
-  "opinion": "ตามคีย์ A (ไฟล์ Key 76C · ตรวจคีย์ 21 พ.ย. 2026) — มั่นใจสูงว่า MRI + MRA เป็นคำตอบที่ถูกสำหรับ stem ที่แต่งให้เข้ากับคีย์ (MRI + SWI/GRE + MRA แยก cavernoma, AVM, oligodendroglioma ได้ดีกว่า CT) · มั่นใจต่ำว่าโจทย์จริงถามอะไร เพราะต้นฉบับจดแค่ \"calcification frontal lobe\""
+  "opinion": "ตามคีย์ A (ไฟล์ Key 76C · ตรวจคีย์ 21 พ.ย. 2026) — <b>มั่นใจสูงว่า MRI + MRA</b> เป็นคำตอบที่ถูกสำหรับ stem ที่แต่งให้เข้ากับคีย์ (MRI + SWI/GRE + MRA <b>แยก cavernoma, AVM, oligodendroglioma ได้ดีกว่า CT</b>) · <b>มั่นใจต่ำว่าโจทย์จริงถามอะไร</b> เพราะต้นฉบับจดแค่ \"calcification frontal lobe\""
  },
  "MDCU76|RoC|Neuro 8": {
-  "interp": "ภาพในข้อ (ตามที่บันทึกไว้) เป็น CTA และ cerebral angiography หลังรักษา มีลูกศรชี้ตำแหน่ง clip/coil ที่หลอดเลือดแถว circle of Willis → ผู้ป่วยรักษา berry aneurysm มาแล้ว · ถามว่าก่อนรักษามาด้วยภาวะอะไร",
-  "why": "Berry (saccular) aneurysm อยู่ที่จุดแยกของหลอดเลือดใน circle of Willis ซึ่งลอยอยู่ใน subarachnoid space · เมื่อแตก เลือดจึงออกใน subarachnoid space → aneurysmal SAH (ปวดศีรษะรุนแรงทันทีที่สุดในชีวิต คอแข็ง อาจหมดสติ) · non-traumatic SAH ราว 85% มาจาก aneurysm แตก และการทำ clip หรือ coil เป็นการรักษาเพื่อกันเลือดออกซ้ำหลัง SAH · ภาพหลังรักษา aneurysm จึงบ่งว่าก่อนรักษาผู้ป่วยมาด้วย SAH (เลือดอาจลามเข้า ventricle ได้ แต่ภาวะหลักคือ SAH)",
+  "interp": "ภาพในข้อ (ตามที่บันทึกไว้) เป็น CTA และ cerebral angiography หลังรักษา มีลูกศรชี้ตำแหน่ง <b>clip/coil ที่หลอดเลือดแถว circle of Willis</b> → ผู้ป่วยรักษา <b>berry aneurysm</b> มาแล้ว · ถามว่า<b>ก่อนรักษามาด้วยภาวะอะไร</b>",
+  "why": "Berry (saccular) aneurysm อยู่ที่<b>จุดแยกของหลอดเลือดใน circle of Willis</b> ซึ่งลอยอยู่ใน subarachnoid space · เมื่อแตก เลือดจึงออกใน subarachnoid space → <b>aneurysmal SAH (ปวดศีรษะรุนแรงทันทีที่สุดในชีวิต คอแข็ง อาจหมดสติ)</b> · non-traumatic SAH <b>ราว 85% มาจาก aneurysm แตก</b> และการทำ clip หรือ coil เป็นการรักษาเพื่อ<b>กันเลือดออกซ้ำหลัง SAH</b> · ภาพหลังรักษา aneurysm จึงบ่งว่าก่อนรักษาผู้ป่วยมาด้วย SAH (เลือดอาจลามเข้า ventricle ได้ แต่<b>ภาวะหลักคือ SAH</b>)",
   "wrong": {
-   "A": "Primary IVH = เลือดออกในโพรงสมองโดยตรงโดยไม่มีเลือดในเนื้อสมอง พบน้อย (เช่น จาก moyamoya หรือ AVM ของ choroid plexus); จะถูกถ้าผู้ป่วยหนุ่มปวดศีรษะทันที CT พบเลือดในโพรงสมองล้วน angiogram พบ moyamoya",
-   "B": "Secondary IVH = เลือดจากเนื้อสมองหรือ SAH ลามเข้า ventricle — เกิดร่วมกับ aneurysm ได้ แต่ภาวะหลักของ aneurysm แตกคือ SAH; จะถูกถ้าผู้ป่วยความดันสูงมี thalamic hemorrhage ที่แตกเข้า 3rd ventricle",
-   "D": "EDH เกิดจากการบาดเจ็บศีรษะ มักฉีก middle meningeal artery ร่วมกะโหลก temporal ร้าว ไม่เกี่ยวกับ aneurysm; จะถูกถ้าวัยรุ่นถูกตีศีรษะ หมดสติชั่วครู่แล้วตื่นดี (lucid interval) ต่อมาซึมลง CT พบเลือดรูปเลนส์นูน",
-   "E": "Hypertensive putaminal hemorrhage มาจาก lenticulostriate arteries (Charcot–Bouchard microaneurysm) ไม่ใช่ berry aneurysm และไม่ได้รักษาด้วย clip/coil; จะถูกถ้าผู้สูงอายุความดันสูงอ่อนแรงครึ่งซีกทันที CT พบเลือดที่ putamen"
+   "A": "Primary IVH = เลือดออกในโพรงสมองโดยตรงโดย<b>ไม่มีเลือดในเนื้อสมอง พบน้อย</b> (เช่น จาก moyamoya หรือ AVM ของ choroid plexus); จะถูกถ้าผู้ป่วยหนุ่มปวดศีรษะทันที CT พบ<b>เลือดในโพรงสมองล้วน angiogram พบ moyamoya</b>",
+   "B": "Secondary IVH = เลือดจากเนื้อสมองหรือ SAH ลามเข้า ventricle — เกิดร่วมกับ aneurysm ได้ แต่<b>ภาวะหลักของ aneurysm แตกคือ SAH</b>; จะถูกถ้าผู้ป่วยความดันสูงมี <b>thalamic hemorrhage ที่แตกเข้า 3rd ventricle</b>",
+   "D": "EDH เกิดจากการบาดเจ็บศีรษะ <b>มักฉีก middle meningeal artery</b> ร่วมกะโหลก temporal ร้าว <b>ไม่เกี่ยวกับ aneurysm</b>; จะถูกถ้าวัยรุ่นถูกตีศีรษะ <b>หมดสติชั่วครู่แล้วตื่นดี (lucid interval)</b> ต่อมาซึมลง CT พบเลือดรูปเลนส์นูน",
+   "E": "Hypertensive putaminal hemorrhage มาจาก <b>lenticulostriate arteries</b> (Charcot–Bouchard microaneurysm) ไม่ใช่ berry aneurysm และ<b>ไม่ได้รักษาด้วย clip/coil</b>; จะถูกถ้าผู้สูงอายุความดันสูง<b>อ่อนแรงครึ่งซีกทันที CT พบเลือดที่ putamen</b>"
   },
-  "trap": "เห็นเลือดในโพรงสมองในบางรายแล้วตอบ IVH — aneurysm แตกเข้า ventricle ได้ (เช่น AComm) แต่ภาวะหลักยังเป็น SAH · ภาพหลังรักษาที่เห็น clip/coil ที่ circle of Willis ให้นึกถึง aneurysm ก่อนเสมอ",
+  "trap": "<b>เห็นเลือดในโพรงสมองในบางรายแล้วตอบ IVH</b> — aneurysm แตกเข้า ventricle ได้ (เช่น AComm) แต่<b>ภาวะหลักยังเป็น SAH</b> · ภาพหลังรักษาที่เห็น <b>clip/coil ที่ circle of Willis</b> ให้นึกถึง aneurysm ก่อนเสมอ",
   "summary": [
    "Saccular aneurysm: ที่แยกของหลอดเลือดใน circle of Willis · พบบ่อย AComm, PComm, MCA bifurcation",
    "Risk: HT, smoking, ADPKD, Ehlers-Danlos, Marfan, ประวัติครอบครัว",
@@ -124,7 +124,7 @@
    "รักษา: endovascular coiling หรือ microsurgical clipping ภายใน 24–72 ชม.",
    "หลัง SAH: nimodipine 21 วัน, เฝ้าระวัง vasospasm, hydrocephalus, hyponatremia"
   ],
-  "opinion": "เห็นด้วยกับคีย์ C (ไฟล์ Key 76C ลายมือ Berry aneurysm) มั่นใจปานกลาง — อ้างภาพตามคำบรรยายที่บันทึกไว้ว่าเป็นภาพหลังทำ clip/coil",
+  "opinion": "เห็นด้วยกับคีย์ C (ไฟล์ Key 76C ลายมือ Berry aneurysm) <b>มั่นใจปานกลาง</b> — อ้างภาพตามคำบรรยายที่บันทึกไว้ว่าเป็น<b>ภาพหลังทำ clip/coil</b>",
   "variants": [
    "หญิงปวดศีรษะรุนแรงที่สุดในชีวิตทันทีขณะยกของ คอแข็ง CT พบเลือดใน basal cisterns → aneurysmal SAH → CTA หา aneurysm แล้ว coil/clip เร็ว",
    "ผู้ป่วย ADPKD มีพี่น้อง 2 คนเคยเป็น SAH → คัดกรอง aneurysm ด้วย MRA",
@@ -132,22 +132,22 @@
   ]
  },
  "MDCU76|RoC|Uro 1": {
-  "interp": "ชายมี LUTS รุนแรง (IPSS 22) DRE ต่อมโตเล็กน้อย เรียบ ยืดหยุ่น PSA 1 (ต่อมไม่ใหญ่ ไม่สงสัยมะเร็ง) → BPH ที่ยังไม่มีภาวะแทรกซ้อน · ถามการรักษาเริ่มต้น",
-  "why": "IPSS 22 = อาการรุนแรงและผู้ป่วยรำคาญ จึงควรรักษาด้วยยา ไม่ใช่เฝ้าดู · ยังไม่มีข้อบ่งชี้ผ่าตัด (retention, ติดเชื้อซ้ำ, นิ่ว, hematuria ซ้ำ, ไตเสื่อมจากการอุดกั้น) · alpha-1 blocker (tamsulosin, alfuzosin, doxazosin) คลายกล้ามเนื้อเรียบที่ bladder neck และต่อมลูกหมาก ได้ผลเร็วในไม่กี่วันถึง 1–2 สัปดาห์ และได้ผลทุกขนาดต่อม จึงเป็นยาแรก · ต่อมโตเล็กน้อยร่วม PSA 1 (< 1.5) บ่งว่าต่อมเล็ก (< 40 mL) ซึ่ง 5-ARI ได้ผลน้อย",
+  "interp": "ชายมี <b>LUTS รุนแรง (IPSS 22)</b> DRE <b>ต่อมโตเล็กน้อย เรียบ ยืดหยุ่น PSA 1</b> (ต่อมไม่ใหญ่ ไม่สงสัยมะเร็ง) → <b>BPH ที่ยังไม่มีภาวะแทรกซ้อน</b> · ถามการรักษาเริ่มต้น",
+  "why": "IPSS 22 = อาการรุนแรงและผู้ป่วยรำคาญ จึง<b>ควรรักษาด้วยยา ไม่ใช่เฝ้าดู</b> · <b>ยังไม่มีข้อบ่งชี้ผ่าตัด</b> (retention, ติดเชื้อซ้ำ, นิ่ว, hematuria ซ้ำ, ไตเสื่อมจากการอุดกั้น) · alpha-1 blocker (tamsulosin, alfuzosin, doxazosin) <b>คลายกล้ามเนื้อเรียบที่ bladder neck และต่อมลูกหมาก</b> <b>ได้ผลเร็วในไม่กี่วันถึง 1–2 สัปดาห์</b> และ<b>ได้ผลทุกขนาดต่อม</b> จึงเป็นยาแรก · ต่อมโตเล็กน้อยร่วม PSA 1 (&lt; 1.5) บ่งว่า<b>ต่อมเล็ก (&lt; 40 mL) ซึ่ง 5-ARI ได้ผลน้อย</b>",
   "wrong": {
-   "B": "5-ARI (finasteride/dutasteride) ลดขนาดต่อมโดยยับยั้ง DHT ได้ผลช้า (3–6 เดือน) และได้ผลเฉพาะต่อมใหญ่; จะถูก (มักร่วมกับ alpha-blocker) ถ้าต่อม > 40 mL หรือ PSA > 1.5 ที่มีอาการปานกลาง–มาก เพื่อลดความเสี่ยง retention และการผ่าตัด",
-   "C": "TURP ใช้เมื่อยาไม่ได้ผลหรือมีภาวะแทรกซ้อน ไม่ใช่ขั้นแรก; จะถูกถ้าผู้ป่วย BPH ปัสสาวะไม่ออกซ้ำหลังถอดสายแม้ได้ alpha-blocker หรือมีนิ่วในกระเพาะปัสสาวะ",
-   "D": "Watchful waiting ใช้กับอาการน้อย (IPSS ≤ 7) หรืออาการปานกลางที่ไม่รบกวน; จะถูกถ้าชาย IPSS 6 ไม่รำคาญ ไม่มีภาวะแทรกซ้อน — ให้คำแนะนำลดน้ำก่อนนอน ลดกาแฟ/แอลกอฮอล์",
-   "E": "Anticholinergic เดี่ยวใช้ใน storage symptom เด่น (overactive bladder) ไม่ใช่ขั้นแรกของการอุดกั้น และเสี่ยง retention ถ้า PVR สูง; จะถูก (เป็นยาเสริมหลัง alpha-blocker) ถ้ายังปัสสาวะบ่อย กลั้นไม่ได้ ตื่นกลางคืน ทั้งที่ PVR ต่ำ"
+   "B": "5-ARI (finasteride/dutasteride) ลดขนาดต่อมโดยยับยั้ง DHT <b>ได้ผลช้า (3–6 เดือน) และได้ผลเฉพาะต่อมใหญ่</b>; จะถูก (มักร่วมกับ alpha-blocker) ถ้า<b>ต่อม > 40 mL หรือ PSA > 1.5</b> ที่มีอาการปานกลาง–มาก เพื่อลดความเสี่ยง retention และการผ่าตัด",
+   "C": "TURP ใช้เมื่อ<b>ยาไม่ได้ผลหรือมีภาวะแทรกซ้อน</b> ไม่ใช่ขั้นแรก; จะถูกถ้าผู้ป่วย BPH <b>ปัสสาวะไม่ออกซ้ำหลังถอดสาย</b>แม้ได้ alpha-blocker หรือมี<b>นิ่วในกระเพาะปัสสาวะ</b>",
+   "D": "Watchful waiting ใช้กับ<b>อาการน้อย (IPSS ≤ 7)</b> หรืออาการปานกลางที่ไม่รบกวน; จะถูกถ้า<b>ชาย IPSS 6 ไม่รำคาญ ไม่มีภาวะแทรกซ้อน</b> — ให้คำแนะนำลดน้ำก่อนนอน ลดกาแฟ/แอลกอฮอล์",
+   "E": "Anticholinergic เดี่ยวใช้ใน <b>storage symptom เด่น (overactive bladder)</b> ไม่ใช่ขั้นแรกของการอุดกั้น และ<b>เสี่ยง retention ถ้า PVR สูง</b>; จะถูก (เป็นยาเสริมหลัง alpha-blocker) ถ้ายังปัสสาวะบ่อย <b>กลั้นไม่ได้ ตื่นกลางคืน ทั้งที่ PVR ต่ำ</b>"
   },
   "trap": "ให้ 5-ARI ทั้งที่ต่อมเล็ก หรือคิดว่าอาการรุนแรงต้องผ่าตัดเลย — คะแนนอาการไม่ใช่ข้อบ่งชี้ผ่าตัด ต้องลองยาก่อน ยกเว้นมีภาวะแทรกซ้อน",
   "summary": [
-   "IPSS: 0–7 mild, 8–19 moderate, 20–35 severe",
-   "ประเมินเริ่มต้น: IPSS, DRE, urinalysis, PSA (เมื่อผลจะเปลี่ยนการจัดการ), PVR/uroflow ตามความจำเป็น · แยก urethral stricture, neurogenic bladder, nocturnal polyuria",
-   "Alpha-blocker: first-line ทุกขนาดต่อม ได้ผลเร็ว · SE: orthostatic hypotension, floppy iris syndrome",
-   "5-ARI (finasteride/dutasteride): ต่อม >40 mL ลดขนาด ~25% ลด PSA ครึ่งหนึ่ง ลดความเสี่ยง retention/surgery",
-   "Combination: ต่อมใหญ่ + อาการปานกลาง–มาก",
-   "ข้อบ่งชี้ผ่าตัด: refractory retention, recurrent UTI/hematuria, bladder stone, renal insufficiency จาก BPO"
+   "IPSS: 0–7 mild, 8–19 moderate, <b>20–35 severe</b>",
+   "ประเมินเริ่มต้น: <b>IPSS, DRE, urinalysis, PSA</b> (เมื่อผลจะเปลี่ยนการจัดการ), PVR/uroflow ตามความจำเป็น · แยก <b>urethral stricture, neurogenic bladder</b>, nocturnal polyuria",
+   "Alpha-blocker: <b>first-line ทุกขนาดต่อม ได้ผลเร็ว</b> · SE: <b>orthostatic hypotension</b>, floppy iris syndrome",
+   "5-ARI (finasteride/dutasteride): <b>ต่อม >40 mL</b> ลดขนาด ~25% <b>ลด PSA ครึ่งหนึ่ง</b> <b>ลดความเสี่ยง retention/surgery</b>",
+   "Combination: <b>ต่อมใหญ่ + อาการปานกลาง–มาก</b>",
+   "ข้อบ่งชี้ผ่าตัด: <b>refractory retention</b>, recurrent UTI/hematuria, <b>bladder stone</b>, <b>renal insufficiency จาก BPO</b>"
   ],
   "opinion": "เห็นด้วยกับคีย์ A (ไฟล์ Key 76C) มั่นใจสูง",
   "variants": [
@@ -158,22 +158,22 @@
  },
  "MDCU76|RoC|Uro 2": {
   "interp": "ชาย LUTS (IPSS 22) PSA 8 ng/mL → PSA ผิดปกติต้องหามะเร็ง · โจทย์ระบุ \"ตามแนวทางปัจจุบัน\" ถามขั้นต่อไปก่อนเจาะชิ้นเนื้อ",
-  "why": "PSA 8 ng/mL ผิดปกติ ต้องหามะเร็งต่อมลูกหมาก · ก่อนอื่นตรวจ PSA ซ้ำ ตรวจ DRE และแยก UTI/prostatitis/retention ที่ทำให้ PSA สูงชั่วคราว (ถ้ากิน 5-ARI ให้คูณ PSA × 2) · แนวทางปัจจุบันให้ทำ multiparametric MRI ก่อนตัดสินใจ biopsy (EAU strong recommendation · AUA/SUO 2023 conditional): MRI ชี้ตำแหน่งรอยโรคเพื่อทำ targeted biopsy และช่วยให้บางรายที่ MRI ปกติเลี่ยง biopsy ได้ → พบมะเร็งที่มีนัยสำคัญมากขึ้นและลด overdiagnosis · IPSS 22 บอกว่ามี LUTS ซึ่งรักษาร่วมได้ แต่ไม่เปลี่ยนว่าต้องหามะเร็งก่อน",
+  "why": "PSA 8 ng/mL ผิดปกติ ต้องหามะเร็งต่อมลูกหมาก · ก่อนอื่น<b>ตรวจ PSA ซ้ำ ตรวจ DRE</b> และ<b>แยก UTI/prostatitis/retention</b> ที่ทำให้ PSA สูงชั่วคราว (ถ้ากิน 5-ARI ให้คูณ PSA × 2) · แนวทางปัจจุบันให้ทำ <b>multiparametric MRI ก่อนตัดสินใจ biopsy</b> (EAU strong recommendation · AUA/SUO 2023 conditional): MRI ชี้ตำแหน่งรอยโรคเพื่อทำ <b>targeted biopsy</b> และช่วยให้บางรายที่ <b>MRI ปกติเลี่ยง biopsy ได้</b> → พบมะเร็งที่มีนัยสำคัญมากขึ้นและลด overdiagnosis · IPSS 22 บอกว่ามี LUTS ซึ่งรักษาร่วมได้ แต่<b>ไม่เปลี่ยนว่าต้องหามะเร็งก่อน</b>",
   "wrong": {
-   "B": "Biopsy ทันทีโดยไม่ทำ MRI เป็นแนวทางเดิม — pre-biopsy MRI ลด biopsy ที่ไม่จำเป็นและเพิ่มการพบมะเร็งที่มีนัยสำคัญด้วย targeted biopsy; จะถูกถ้าผู้ป่วยมีข้อห้าม MRI หรือพื้นที่นั้นทำ MRI ไม่ได้",
-   "C": "ให้ α-blocker แล้วรอ PSA ซ้ำ 1 ปีทำให้วินิจฉัยมะเร็งช้า (IPSS 22 = อาการรุนแรง ควรรักษา LUTS ร่วมด้วย แต่ไม่ใช่แทนการตรวจ PSA ที่สูง) · จะถูกถ้า PSA ปกติและผู้ป่วยมีแค่ LUTS จาก BPH",
-   "D": "Bone scan ทำหลังยืนยันมะเร็งในกลุ่ม unfavorable intermediate/high risk หรือมีปวดกระดูก ไม่ใช่ก่อนมีชิ้นเนื้อ; จะถูกถ้า biopsy ยืนยัน high-risk prostate cancer",
-   "E": "Radical prostatectomy โดยยังไม่มีชิ้นเนื้อยืนยันไม่ได้ · จะถูกถ้า biopsy ยืนยัน localized intermediate/high-risk cancer ในผู้ที่คาดว่ามีชีวิต > 10 ปี"
+   "B": "Biopsy ทันทีโดยไม่ทำ MRI เป็น<b>แนวทางเดิม</b> — pre-biopsy MRI <b>ลด biopsy ที่ไม่จำเป็น</b>และเพิ่มการพบมะเร็งที่มีนัยสำคัญด้วย targeted biopsy; จะถูกถ้าผู้ป่วย<b>มีข้อห้าม MRI หรือพื้นที่นั้นทำ MRI ไม่ได้</b>",
+   "C": "ให้ α-blocker แล้วรอ PSA ซ้ำ 1 ปีทำให้<b>วินิจฉัยมะเร็งช้า</b> (IPSS 22 = อาการรุนแรง ควรรักษา LUTS ร่วมด้วย แต่ไม่ใช่แทนการตรวจ PSA ที่สูง) · จะถูกถ้า <b>PSA ปกติและผู้ป่วยมีแค่ LUTS จาก BPH</b>",
+   "D": "Bone scan ทำ<b>หลังยืนยันมะเร็ง</b>ในกลุ่ม unfavorable intermediate/high risk หรือมีปวดกระดูก ไม่ใช่ก่อนมีชิ้นเนื้อ; จะถูกถ้า <b>biopsy ยืนยัน high-risk prostate cancer</b>",
+   "E": "Radical prostatectomy โดย<b>ยังไม่มีชิ้นเนื้อยืนยัน</b>ไม่ได้ · จะถูกถ้า biopsy ยืนยัน <b>localized intermediate/high-risk cancer</b> ในผู้ที่คาดว่า<b>มีชีวิต > 10 ปี</b>"
   },
   "trap": "ตอบ biopsy ทันทีตามแนวทางเดิม หรือรักษาแค่ LUTS แล้วนัดดู PSA ทีหลัง",
   "summary": [
-   "เหตุผลของ MRI ก่อน biopsy (PRECISION 2018): targeted biopsy พบมะเร็งที่มีนัยสำคัญ (ISUP ≥ 2) มากกว่า พบมะเร็งไม่สำคัญ (ISUP 1) น้อยกว่า systematic TRUS biopsy และเลี่ยง biopsy ได้ราว 1/4",
-   "PI-RADS: 1–2 โอกาสมะเร็งสำคัญต่ำ · 3 ก้ำกึ่ง (ใช้ PSA density ช่วยตัดสิน) · 4–5 สูง → targeted ± systematic biopsy",
-   "PSA density = PSA ÷ ปริมาตรต่อม (จาก MRI) · ≥ 0.15–0.20 ng/mL/cc เพิ่มโอกาสมะเร็งสำคัญ",
-   "ISUP grade group: 1 = Gleason 3+3 · 2 = 3+4 · 3 = 4+3 · 4 = 8 · 5 = 9–10 · ISUP 1 ส่วนใหญ่ low risk → active surveillance",
-   "Staging (bone scan/CT หรือ PSMA PET) เฉพาะหลังยืนยันมะเร็งในกลุ่ม unfavorable intermediate/high risk"
+   "เหตุผลของ MRI ก่อน biopsy (PRECISION 2018): targeted biopsy <b>พบมะเร็งที่มีนัยสำคัญ (ISUP ≥ 2) มากกว่า</b> พบมะเร็งไม่สำคัญ (ISUP 1) น้อยกว่า systematic TRUS biopsy และ<b>เลี่ยง biopsy ได้ราว 1/4</b>",
+   "PI-RADS: <b>1–2 โอกาสมะเร็งสำคัญต่ำ</b> · 3 ก้ำกึ่ง (ใช้ PSA density ช่วยตัดสิน) · <b>4–5 สูง → targeted ± systematic biopsy</b>",
+   "PSA density = <b>PSA ÷ ปริมาตรต่อม (จาก MRI)</b> · <b>≥ 0.15–0.20 ng/mL/cc</b> เพิ่มโอกาสมะเร็งสำคัญ",
+   "ISUP grade group: <b>1 = Gleason 3+3</b> · 2 = 3+4 · 3 = 4+3 · 4 = 8 · 5 = 9–10 · <b>ISUP 1 ส่วนใหญ่ low risk → active surveillance</b>",
+   "Staging (<b>bone scan/CT หรือ PSMA PET</b>) <b>เฉพาะหลังยืนยันมะเร็ง</b>ในกลุ่ม unfavorable intermediate/high risk"
   ],
-  "opinion": "เห็นด้วยกับคีย์ A (ไฟล์ Key 76C) มั่นใจสูง — ตรงกับ EAU และ AUA/SUO 2023 · โจทย์เดียวกันใน RoA 8 คีย์ 76A ตอบ TRUS biopsy (แนวทางเดิม)",
+  "opinion": "เห็นด้วยกับคีย์ A (ไฟล์ Key 76C) <b>มั่นใจสูง</b> — <b>ตรงกับ EAU และ AUA/SUO 2023</b> · โจทย์เดียวกันใน RoA 8 คีย์ 76A ตอบ <b>TRUS biopsy (แนวทางเดิม)</b>",
   "variants": [
    "MRI ได้ PI-RADS 2, PSA density 0.08 → ไม่ biopsy, ติดตาม PSA",
    "Biopsy พบ ISUP 4, PSA 25 → staging ด้วย PSMA PET (หรือ CT + bone scan)",
@@ -182,12 +182,12 @@
  },
  "MDCU76|RoC|Uro 3": {
   "wrong": {
-   "B": "Pyelonephritis: ไข้สูง ปวดสีข้าง กดเจ็บ CVA ไม่มีลมในผนังกระเพาะปัสสาวะ; จะถูกถ้าหญิงไข้สูงหนาวสั่น ปวดเอว CVA tenderness CT ไตบวม enhance ไม่สม่ำเสมอ ไม่มีลม",
-   "C": "Interstitial cystitis/bladder pain syndrome: ปวดกระเพาะปัสสาวะเรื้อรังเมื่อปัสสาวะเต็ม ปัสสาวะบ่อย เพาะเชื้อลบ ไม่มีลม; จะถูกถ้าหญิงวัยกลางคนปวดท้องน้อยเรื้อรังเกิน 6 สัปดาห์ ดีขึ้นหลังปัสสาวะ เพาะเชื้อลบซ้ำ ๆ cystoscopy พบ Hunner lesion",
-   "D": "TB cystitis: sterile pyuria กระเพาะปัสสาวะหดเล็ก (thimble bladder) เรื้อรัง มักร่วม TB ไต/ท่อไตตีบ; จะถูกถ้าผู้ป่วยปัสสาวะบ่อยมาก มีหนองในปัสสาวะแต่เพาะเชื้อธรรมดาไม่ขึ้น CT พบท่อไตตีบเป็นช่วงและกระเพาะปัสสาวะเล็ก",
-   "E": "Bladder diverticulum = ถุงยื่นจากผนัง (มักจากการอุดกั้นทางออก) มีปัสสาวะค้าง ติดเชื้อ/นิ่วได้ แต่ไม่ใช่ลมในผนัง; จะถูกถ้าชายสูงอายุ BPH ปัสสาวะสองจังหวะ CT พบถุงยื่นจากผนังกระเพาะปัสสาวะด้านข้าง"
+   "B": "Pyelonephritis: ไข้สูง ปวดสีข้าง กดเจ็บ CVA <b>ไม่มีลมในผนังกระเพาะปัสสาวะ</b>; จะถูกถ้าหญิง<b>ไข้สูงหนาวสั่น ปวดเอว CVA tenderness</b> CT ไตบวม enhance ไม่สม่ำเสมอ ไม่มีลม",
+   "C": "Interstitial cystitis/bladder pain syndrome: <b>ปวดกระเพาะปัสสาวะเรื้อรังเมื่อปัสสาวะเต็ม</b> ปัสสาวะบ่อย <b>เพาะเชื้อลบ ไม่มีลม</b>; จะถูกถ้าหญิงวัยกลางคนปวดท้องน้อยเรื้อรังเกิน 6 สัปดาห์ <b>ดีขึ้นหลังปัสสาวะ</b> เพาะเชื้อลบซ้ำ ๆ cystoscopy พบ <b>Hunner lesion</b>",
+   "D": "TB cystitis: <b>sterile pyuria</b> กระเพาะปัสสาวะหดเล็ก (thimble bladder) เรื้อรัง มักร่วม TB ไต/ท่อไตตีบ; จะถูกถ้าผู้ป่วยปัสสาวะบ่อยมาก <b>มีหนองในปัสสาวะแต่เพาะเชื้อธรรมดาไม่ขึ้น</b> CT พบ<b>ท่อไตตีบเป็นช่วงและกระเพาะปัสสาวะเล็ก</b>",
+   "E": "Bladder diverticulum = <b>ถุงยื่นจากผนัง</b> (มักจากการอุดกั้นทางออก) มีปัสสาวะค้าง ติดเชื้อ/นิ่วได้ แต่<b>ไม่ใช่ลมในผนัง</b>; จะถูกถ้าชายสูงอายุ <b>BPH ปัสสาวะสองจังหวะ</b> CT พบถุงยื่นจากผนังกระเพาะปัสสาวะด้านข้าง"
   },
-  "trap": "สับสนลมในโพรงกระเพาะปัสสาวะ (จากใส่สายสวน/cystoscopy หรือ colovesical fistula) กับลมในผนัง — แนวลมเป็นลูกปัดโค้งตามผนังคือ emphysematous cystitis · และต้องดูไตเสมอว่าไม่มี emphysematous pyelonephritis ร่วม ซึ่งรุนแรงกว่ามาก",
+  "trap": "สับสน<b>ลมในโพรงกระเพาะปัสสาวะ</b> (จากใส่สายสวน/cystoscopy หรือ colovesical fistula) กับลมในผนัง — <b>แนวลมเป็นลูกปัดโค้งตามผนัง</b>คือ emphysematous cystitis · และ<b>ต้องดูไตเสมอว่าไม่มี emphysematous pyelonephritis ร่วม</b> ซึ่งรุนแรงกว่ามาก",
   "opinion": "เห็นด้วยกับคีย์ A (ไฟล์ Key 76C เขียน air around bladder) มั่นใจสูง",
   "variants": [
    "หญิงเบาหวานไข้สูง ช็อก CT พบลมในเนื้อไตและรอบไต → emphysematous pyelonephritis → resuscitate + ยาปฏิชีวนะ + ระบาย (PCD/stent) → nephrectomy ถ้าไม่ดีขึ้น",
@@ -196,21 +196,21 @@
   ]
  },
  "MDCU76|RoC|Uro 4": {
-  "interp": "ชายอายุ 35 ปี ปัสสาวะลำเล็กและสะดุด (voiding/obstructive LUTS) ที่ค่อย ๆ แย่ลง ไม่มีอาการเฉียบพลัน ไม่มีประวัติโรคระบบประสาท · ถามสาเหตุที่น่าจะเป็นที่สุดตามอายุและลักษณะการดำเนินโรค",
-  "why": "การอุดกั้นทางออกที่ค่อย ๆ แย่ลงในชายอายุน้อยกว่า 50 ปีที่ไม่มีโรคระบบประสาท สาเหตุที่พบบ่อยที่สุดคือ urethral stricture (ลายมือในคีย์: LUTS ใน young men ให้นึกถึง stricture) เพราะ BPH ยังไม่ค่อยเกิดในวัยนี้ · ท่อปัสสาวะที่ตีบเป็นแผลเป็นแข็ง ขยายไม่ได้ ลำปัสสาวะจึงเล็กคงที่ตลอดการปัสสาวะ (uroflow แบนเป็นที่ราบ) และตีบมากขึ้นเรื่อย ๆ · ต้นเหตุ: ไม่ทราบสาเหตุ (พบบ่อย), หลังใส่สายสวน/ส่องกล้อง/TURP, อุบัติเหตุคร่อม (bulbar) หรือกระดูกเชิงกรานหัก (posterior), ท่อปัสสาวะอักเสบจากหนองใน, lichen sclerosus · ซักประวัติเหล่านี้ช่วยยืนยัน",
+  "interp": "<b>ชายอายุ 35 ปี</b> <b>ปัสสาวะลำเล็กและสะดุด</b> (voiding/obstructive LUTS) ที่<b>ค่อย ๆ แย่ลง</b> ไม่มีอาการเฉียบพลัน <b>ไม่มีประวัติโรคระบบประสาท</b> · ถามสาเหตุที่น่าจะเป็นที่สุดตามอายุและลักษณะการดำเนินโรค",
+  "why": "การอุดกั้นทางออกที่ค่อย ๆ แย่ลงใน<b>ชายอายุน้อยกว่า 50 ปีที่ไม่มีโรคระบบประสาท</b> สาเหตุที่พบบ่อยที่สุดคือ <b>urethral stricture</b> (ลายมือในคีย์: LUTS ใน young men ให้นึกถึง stricture) เพราะ <b>BPH ยังไม่ค่อยเกิดในวัยนี้</b> · ท่อปัสสาวะที่ตีบเป็นแผลเป็นแข็ง ขยายไม่ได้ <b>ลำปัสสาวะจึงเล็กคงที่ตลอดการปัสสาวะ</b> (<b>uroflow แบนเป็นที่ราบ</b>) และตีบมากขึ้นเรื่อย ๆ · ต้นเหตุ: ไม่ทราบสาเหตุ (พบบ่อย), <b>หลังใส่สายสวน/ส่องกล้อง/TURP</b>, <b>อุบัติเหตุคร่อม (bulbar)</b> หรือกระดูกเชิงกรานหัก (posterior), ท่อปัสสาวะอักเสบจากหนองใน, lichen sclerosus · ซักประวัติเหล่านี้ช่วยยืนยัน",
   "wrong": {
-   "A": "นิ่วกระเพาะปัสสาวะในผู้ใหญ่มักเกิดตามหลังการอุดกั้นทางออก (BPH หรือ stricture เอง) อาการเด่นคือลำปัสสาวะหยุดกลางคันทันทีแล้วไหลต่อเมื่อเปลี่ยนท่า ปวดร้าวปลายองคชาต เลือดปลายสาย ไม่ใช่ลำเล็กที่ค่อย ๆ แย่ลง; จะถูกถ้าชายสูงอายุที่เป็น BPH มีปัสสาวะหยุดกลางคันเป็นพัก ๆ ปวดปลายองคชาตตอนท้ายการปัสสาวะ และ KUB เห็นเงาทึบกลางเชิงกราน",
-   "B": "นิ่วท่อปัสสาวะทำให้ปัสสาวะไม่ออกทันทีขณะปัสสาวะ ปวดมาก คลำได้ก้อนแข็งตามแนวท่อ เป็นเหตุการณ์เฉียบพลัน ไม่ค่อย ๆ เป็นมากขึ้น; จะถูกถ้าชายเพิ่งมี renal colic แล้วปัสสาวะไม่ออกทันทีกลางคัน คลำได้ก้อนแข็งที่ bulbar urethra",
-   "D": "BPH เป็นโรคของชายสูงอายุ (อาการเริ่มพบหลัง 50 ปี) ไม่ใช่สาเหตุแรกในชาย 35 ปี; จะถูกถ้าชาย 68 ปี LUTS ค่อยเป็นค่อยไป DRE ต่อมโตเรียบ ยืดหยุ่น",
-   "E": "Neurogenic bladder ต้องมีโรคระบบประสาทนำ และมักมีอาการ storage (กลั้นไม่ได้ ปัสสาวะราด) หรือ retention ร่วมกับอาการทางประสาทอื่น; จะถูกถ้าชายอายุน้อยหลังบาดเจ็บไขสันหลังหรือเป็น multiple sclerosis มีปัสสาวะราดร่วมกับขาอ่อนแรง/ชา"
+   "A": "นิ่วกระเพาะปัสสาวะในผู้ใหญ่มักเกิดตามหลังการอุดกั้นทางออก (BPH หรือ stricture เอง) อาการเด่นคือ<b>ลำปัสสาวะหยุดกลางคันทันทีแล้วไหลต่อเมื่อเปลี่ยนท่า</b> ปวดร้าวปลายองคชาต เลือดปลายสาย <b>ไม่ใช่ลำเล็กที่ค่อย ๆ แย่ลง</b>; จะถูกถ้าชายสูงอายุที่เป็น BPH มีปัสสาวะหยุดกลางคันเป็นพัก ๆ <b>ปวดปลายองคชาตตอนท้ายการปัสสาวะ</b> และ KUB เห็นเงาทึบกลางเชิงกราน",
+   "B": "นิ่วท่อปัสสาวะทำให้ปัสสาวะไม่ออกทันทีขณะปัสสาวะ ปวดมาก คลำได้ก้อนแข็งตามแนวท่อ เป็น<b>เหตุการณ์เฉียบพลัน ไม่ค่อย ๆ เป็นมากขึ้น</b>; จะถูกถ้าชาย<b>เพิ่งมี renal colic แล้วปัสสาวะไม่ออกทันที</b>กลางคัน คลำได้ก้อนแข็งที่ bulbar urethra",
+   "D": "BPH เป็นโรคของชายสูงอายุ (<b>อาการเริ่มพบหลัง 50 ปี</b>) ไม่ใช่สาเหตุแรกในชาย 35 ปี; จะถูกถ้า<b>ชาย 68 ปี</b> LUTS ค่อยเป็นค่อยไป DRE <b>ต่อมโตเรียบ ยืดหยุ่น</b>",
+   "E": "Neurogenic bladder <b>ต้องมีโรคระบบประสาทนำ</b> และมักมีอาการ storage (กลั้นไม่ได้ ปัสสาวะราด) หรือ retention ร่วมกับอาการทางประสาทอื่น; จะถูกถ้าชายอายุน้อย<b>หลังบาดเจ็บไขสันหลังหรือเป็น multiple sclerosis</b> มีปัสสาวะราดร่วมกับขาอ่อนแรง/ชา"
   },
-  "trap": "เห็น LUTS แล้วตอบ BPH อัตโนมัติ — อายุเป็นตัวแยกหลัก ชายอายุน้อยที่มี voiding LUTS ต้องนึกถึง stricture ก่อน · ห้ามรักษา LUTS ในชายหนุ่มด้วย alpha-blocker โดยไม่หาสาเหตุ",
+  "trap": "<b>เห็น LUTS แล้วตอบ BPH</b> อัตโนมัติ — <b>อายุเป็นตัวแยกหลัก</b> <b>ชายอายุน้อยที่มี voiding LUTS ต้องนึกถึง stricture ก่อน</b> · ห้ามรักษา LUTS ในชายหนุ่มด้วย alpha-blocker โดยไม่หาสาเหตุ",
   "summary": [
-   "ตำแหน่ง: anterior urethra (bulbar พบบ่อยสุด จากอุบัติเหตุคร่อมหรือไม่ทราบสาเหตุ; penile จาก lichen sclerosus/สายสวน) · posterior (membranous) จากกระดูกเชิงกรานหัก = pelvic fracture urethral injury",
-   "อาการ: ลำเล็ก เบ่ง สะดุด ปัสสาวะไม่สุด ลำแตก/พุ่งผิดทาง หยดหลังปัสสาวะ · ภาวะแทรกซ้อน: UTI ซ้ำ ต่อมลูกหมาก/อัณฑะอักเสบ นิ่วกระเพาะปัสสาวะ retention",
-   "ตรวจ: uroflowmetry (Qmax ต่ำ กราฟแบนเป็นที่ราบ) + PVR · ยืนยันตำแหน่งและความยาว: retrograde urethrography (+ VCUG ถ้าตีบมาก) หรือ cystoscopy",
-   "รักษา (AUA): ตีบสั้นของ bulbar (< 2 cm) ครั้งแรก → dilatation หรือ DVIU ได้ · ตีบยาว ตีบที่ penile/จาก lichen sclerosus หรือกลับเป็นซ้ำหลังส่องกล้อง → urethroplasty (ตัดต่อปลาย-ปลายถ้าสั้น, buccal mucosa graft ถ้ายาว) · ไม่ทำ DVIU ซ้ำหลายครั้งเพราะโอกาสหายลดลงเรื่อย ๆ",
-   "Retention จาก stricture แล้วใส่ Foley ไม่ผ่าน → อย่าฝืน ทำ suprapubic cystostomy"
+   "ตำแหน่ง: anterior urethra (<b>bulbar พบบ่อยสุด</b> จากอุบัติเหตุคร่อมหรือไม่ทราบสาเหตุ; penile จาก <b>lichen sclerosus/สายสวน</b>) · posterior (membranous) จาก<b>กระดูกเชิงกรานหัก</b> = pelvic fracture urethral injury",
+   "อาการ: <b>ลำเล็ก เบ่ง สะดุด ปัสสาวะไม่สุด</b> ลำแตก/พุ่งผิดทาง หยดหลังปัสสาวะ · ภาวะแทรกซ้อน: <b>UTI ซ้ำ</b> ต่อมลูกหมาก/อัณฑะอักเสบ นิ่วกระเพาะปัสสาวะ retention",
+   "ตรวจ: uroflowmetry (<b>Qmax ต่ำ กราฟแบนเป็นที่ราบ</b>) + PVR · ยืนยันตำแหน่งและความยาว: <b>retrograde urethrography</b> (+ VCUG ถ้าตีบมาก) หรือ cystoscopy",
+   "รักษา (AUA): <b>ตีบสั้นของ bulbar (&lt; 2 cm) ครั้งแรก</b> → <b>dilatation หรือ DVIU</b> ได้ · ตีบยาว ตีบที่ penile/จาก lichen sclerosus หรือ<b>กลับเป็นซ้ำหลังส่องกล้อง → urethroplasty</b> (ตัดต่อปลาย-ปลายถ้าสั้น, buccal mucosa graft ถ้ายาว) · <b>ไม่ทำ DVIU ซ้ำหลายครั้ง</b>เพราะโอกาสหายลดลงเรื่อย ๆ",
+   "Retention จาก stricture แล้ว<b>ใส่ Foley ไม่ผ่าน</b> → อย่าฝืน ทำ <b>suprapubic cystostomy</b>"
   ],
   "opinion": "เห็นด้วยกับคีย์ C (ไฟล์ Key 76C) มั่นใจสูง",
   "variants": [
@@ -220,15 +220,15 @@
   ]
  },
  "MDCU76|RoC|Uro 5": {
-  "interp": "ข้อ NOT: ถามว่าภาวะใด \"ไม่ใช่\" ข้อห้ามของ shock wave lithotripsy (SWL) · ต้องรู้ว่าข้อห้ามแต่ละข้อมาจากเหตุผลอะไร: อันตรายต่อทารก, เลือดออก, ติดเชื้อกระจาย, เศษนิ่วออกไม่ได้, หลอดเลือดแตก",
-  "why": "Gross hematuria ไม่ใช่ข้อห้าม — นิ่วเองทำให้มีเลือดในปัสสาวะได้อยู่แล้ว และหลัง SWL ก็มี hematuria ชั่วคราวเกือบทุกราย · สิ่งที่เป็นข้อห้ามคือภาวะเลือดออกง่ายที่ยังไม่แก้ (coagulopathy, ยาต้านการแข็งตัวของเลือด/ยาต้านเกล็ดเลือดที่หยุดไม่ได้) เพราะคลื่นกระแทกทำให้เกิด renal/perirenal hematoma ได้ (ลายมือในคีย์: ต้องเป็น bleeding tendency) · ส่วนช้อยอื่นเป็นข้อห้ามตาม EAU ทั้งหมด",
+  "interp": "ข้อ NOT: ถามว่า<b>ภาวะใด \"ไม่ใช่\" ข้อห้าม</b>ของ <b>shock wave lithotripsy (SWL)</b> · ต้องรู้ว่าข้อห้ามแต่ละข้อมาจากเหตุผลอะไร: อันตรายต่อทารก, เลือดออก, ติดเชื้อกระจาย, <b>เศษนิ่วออกไม่ได้</b>, หลอดเลือดแตก",
+  "why": "<b>Gross hematuria ไม่ใช่ข้อห้าม</b> — นิ่วเองทำให้มีเลือดในปัสสาวะได้อยู่แล้ว และ<b>หลัง SWL ก็มี hematuria ชั่วคราวเกือบทุกราย</b> · สิ่งที่เป็นข้อห้ามคือ<b>ภาวะเลือดออกง่ายที่ยังไม่แก้</b> (coagulopathy, ยาต้านการแข็งตัวของเลือด/ยาต้านเกล็ดเลือดที่หยุดไม่ได้) เพราะคลื่นกระแทกทำให้เกิด <b>renal/perirenal hematoma</b> ได้ (ลายมือในคีย์: <b>ต้องเป็น bleeding tendency</b>) · ส่วนช้อยอื่นเป็นข้อห้ามตาม EAU ทั้งหมด",
   "wrong": {
-   "A": "ตั้งครรภ์เป็นข้อห้าม เพราะคลื่นกระแทกและรังสีจาก fluoroscopy อันตรายต่อทารก; จะถูก (เป็นคำตอบของข้อ NOT) ถ้าเป็นหญิงวัยเจริญพันธุ์ที่ตรวจการตั้งครรภ์ก่อนทำแล้วผลลบ — ทำ SWL ได้",
-   "B": "UTI ที่ยังไม่รักษาเป็นข้อห้าม เพราะนิ่วที่แตกปล่อยเชื้อและ endotoxin เข้ากระแสเลือด → urosepsis; จะถูก (เป็นคำตอบของข้อ NOT) ถ้าผู้ป่วยได้ยาปฏิชีวนะตามผลเพาะเชื้อจนปัสสาวะปลอดเชื้อแล้ว — ทำได้",
-   "C": "การอุดกั้นส่วนปลายต่อนิ่ว (เช่น UPJ obstruction, ท่อไตตีบ) เป็นข้อห้าม เพราะเศษนิ่วออกไม่ได้; จะถูก (เป็นคำตอบของข้อ NOT) ถ้าผู้ป่วยได้รับการแก้ท่อไตตีบส่วนปลายแล้วและเหลือนิ่วในไตขนาด 1 cm",
-   "E": "Aneurysm ของหลอดเลือดแดงที่อยู่ในแนวคลื่น (renal artery, abdominal aorta) เป็นข้อห้ามเพราะเสี่ยงแตก; จะถูก (เป็นคำตอบของข้อ NOT) ถ้า aneurysm ได้รับการซ่อมด้วย stent graft แล้ว หรืออยู่ห่างจากแนวคลื่น เช่น popliteal aneurysm"
+   "A": "ตั้งครรภ์เป็นข้อห้าม เพราะ<b>คลื่นกระแทกและรังสีจาก fluoroscopy อันตรายต่อทารก</b>; จะถูก (เป็นคำตอบของข้อ NOT) ถ้าเป็นหญิงวัยเจริญพันธุ์ที่<b>ตรวจการตั้งครรภ์ก่อนทำแล้วผลลบ</b> — ทำ SWL ได้",
+   "B": "UTI ที่ยังไม่รักษาเป็นข้อห้าม เพราะ<b>นิ่วที่แตกปล่อยเชื้อและ endotoxin เข้ากระแสเลือด</b> → urosepsis; จะถูก (เป็นคำตอบของข้อ NOT) ถ้าผู้ป่วยได้ยาปฏิชีวนะตามผลเพาะเชื้อจน<b>ปัสสาวะปลอดเชื้อแล้ว</b> — ทำได้",
+   "C": "การอุดกั้นส่วนปลายต่อนิ่ว (เช่น UPJ obstruction, ท่อไตตีบ) เป็นข้อห้าม เพราะ<b>เศษนิ่วออกไม่ได้</b>; จะถูก (เป็นคำตอบของข้อ NOT) ถ้าผู้ป่วย<b>ได้รับการแก้ท่อไตตีบส่วนปลายแล้ว</b>และเหลือนิ่วในไตขนาด 1 cm",
+   "E": "Aneurysm ของหลอดเลือดแดงที่<b>อยู่ในแนวคลื่น</b> (renal artery, abdominal aorta) เป็นข้อห้ามเพราะ<b>เสี่ยงแตก</b>; จะถูก (เป็นคำตอบของข้อ NOT) ถ้า aneurysm ได้รับการ<b>ซ่อมด้วย stent graft แล้ว</b> หรืออยู่ห่างจากแนวคลื่น เช่น popliteal aneurysm"
   },
-  "trap": "คิดว่าเลือดในปัสสาวะ = เสี่ยงเลือดออก จึงห้ามทำ — ข้อห้ามคือ \"ภาวะเลือดออกง่าย\" ไม่ใช่ \"มีเลือดในปัสสาวะ\" · อย่างไรก็ตาม gross hematuria ที่อธิบายด้วยนิ่วไม่ได้ (โดยเฉพาะอายุมาก สูบบุหรี่) ยังต้องหามะเร็งทางเดินปัสสาวะแยกต่างหาก",
+  "trap": "คิดว่า<b>เลือดในปัสสาวะ = เสี่ยงเลือดออก</b> จึงห้ามทำ — <b>ข้อห้ามคือ \"ภาวะเลือดออกง่าย\" ไม่ใช่ \"มีเลือดในปัสสาวะ\"</b> · อย่างไรก็ตาม gross hematuria ที่อธิบายด้วยนิ่วไม่ได้ (โดยเฉพาะอายุมาก สูบบุหรี่) ยัง<b>ต้องหามะเร็งทางเดินปัสสาวะแยกต่างหาก</b>",
   "summary": [
    "ข้อห้าม SWL (EAU): ตั้งครรภ์ · ภาวะเลือดออกง่าย/ยาต้านลิ่มเลือดที่หยุดไม่ได้ · UTI ที่ยังไม่รักษา · อุดกั้นส่วนปลายต่อนิ่ว · aneurysm ใกล้นิ่ว · โครงกระดูกผิดรูปมากหรืออ้วนมากจนเล็งเป้าไม่ได้",
    "ผู้ป่วยที่ต้องกินยาต้านลิ่มเลือดต่อ → ureteroscopy ปลอดภัยกว่า SWL",
@@ -243,22 +243,22 @@
   ]
  },
  "MDCU76|RoC|Colo 1": {
-  "interp": "มะเร็ง cecum ที่ลุกเข้า omentum ข้างเคียง (ลุกโดยตรง = T4b ไม่ใช่การกระจายในช่องท้อง) ร่วมกับ liver metastasis 2 ก้อนเล็กที่ตัดได้ · ผ่าตัดหวังหายขาด · ข้อ NOT: ถามขั้นตอนที่ \"ไม่ใช่\" ส่วนของแผนมาตรฐาน",
-  "why": "การผ่าตัดหวังหายขาดต้องได้ R0 ทุกจุด: right hemicolectomy ผูกหลอดเลือดที่ต้นกำเนิด (ileocolic, right colic, right branch ของ middle colic) เพื่อเก็บต่อมน้ำเหลืองตามแนวเส้นเลือด ≥ 12 ต่อม · เนื้อเยื่อที่ก้อนลุกติด (omentum) ตัดออกติดกันเป็นชิ้นเดียว (en bloc) · liver metastasis ที่ตัดได้ตัดออกให้ขอบปลอดมะเร็ง ซึ่ง wedge/parenchymal-sparing ก็เพียงพอ · HIPEC เป็นการให้ยาเคมีร้อนในช่องท้องร่วมกับ cytoreductive surgery สำหรับ peritoneal metastasis ซึ่งรายนี้ไม่มี และแม้ในผู้ที่มี peritoneal metastasis ประโยชน์ของ HIPEC (oxaliplatin) ก็ยังไม่ชัดหลัง PRODIGE 7",
+  "interp": "มะเร็ง cecum ที่ลุกเข้า omentum ข้างเคียง (<b>ลุกโดยตรง = T4b ไม่ใช่การกระจายในช่องท้อง</b>) ร่วมกับ <b>liver metastasis 2 ก้อนเล็กที่ตัดได้</b> · <b>ผ่าตัดหวังหายขาด</b> · ข้อ NOT: ถามขั้นตอนที่ \"ไม่ใช่\" ส่วนของแผนมาตรฐาน",
+  "why": "การผ่าตัดหวังหายขาด<b>ต้องได้ R0 ทุกจุด</b>: right hemicolectomy ผูกหลอดเลือดที่ต้นกำเนิด (ileocolic, right colic, right branch ของ middle colic) เพื่อเก็บ<b>ต่อมน้ำเหลืองตามแนวเส้นเลือด ≥ 12 ต่อม</b> · เนื้อเยื่อที่ก้อนลุกติด (omentum) <b>ตัดออกติดกันเป็นชิ้นเดียว (en bloc)</b> · liver metastasis ที่ตัดได้ตัดออกให้ขอบปลอดมะเร็ง ซึ่ง <b>wedge/parenchymal-sparing ก็เพียงพอ</b> · <b>HIPEC เป็นการให้ยาเคมีร้อนในช่องท้อง</b>ร่วมกับ cytoreductive surgery <b>สำหรับ peritoneal metastasis ซึ่งรายนี้ไม่มี</b> และแม้ในผู้ที่มี peritoneal metastasis ประโยชน์ของ HIPEC (oxaliplatin) ก็<b>ยังไม่ชัดหลัง PRODIGE 7</b>",
   "wrong": {
-   "A": "การตัด liver metastasis แบบ wedge ให้ขอบปลอดมะเร็งเป็นมาตรฐานสำหรับก้อนเล็กที่อยู่ตื้น ทำพร้อมกับตัดลำไส้ได้ถ้าการผ่าตัดไม่ใหญ่เกิน; จะถูก (เป็นคำตอบของข้อ NOT) ถ้า liver metastasis มีหลายก้อนทั้งสองกลีบจนตับที่เหลือไม่พอ — เริ่มด้วย systemic therapy แล้วประเมินใหม่",
-   "C": "Right hemicolectomy + ผูกหลอดเลือดที่ต้นกำเนิดคือการผ่าตัดมาตรฐานของมะเร็ง cecum; จะถูก (เป็นคำตอบของข้อ NOT) ถ้าผู้ป่วยมีมะเร็งกระจายที่ตัดไม่ได้และก้อน cecum อุดตัน — ทำ ileotransverse bypass หรือตัดลำไส้แบบ palliative ไม่ต้องเลาะต่อมน้ำเหลือง",
-   "D": "ต้องได้ต่อมน้ำเหลืองอย่างน้อย 12 ต่อมเพื่อ staging ที่เชื่อถือได้; จะถูก (เป็นคำตอบของข้อ NOT) ถ้าเป็น malignant polyp ที่ตัดผ่านกล้องได้ครบ ไม่มีลักษณะเสี่ยง (T1, ขอบ > 1 mm, well differentiated, ไม่มี lymphovascular invasion) — เฝ้าติดตามได้ไม่ต้องผ่าตัดเลาะต่อม",
-   "E": "Omentum ที่ก้อนลุกติดต้องตัด en bloc เพราะแยกการติดจากการอักเสบกับมะเร็งลุกจริงด้วยตาเปล่าไม่ได้ การเลาะแยกทำให้เซลล์มะเร็งหกและเหลือขอบบวก; จะถูก (เป็นคำตอบของข้อ NOT) ถ้าก้อน cecum ไม่ได้ติด omentum — ไม่ต้องตัด omentum ทั้งผืน"
+   "A": "การตัด liver metastasis แบบ wedge ให้<b>ขอบปลอดมะเร็งเป็นมาตรฐานสำหรับก้อนเล็กที่อยู่ตื้น</b> ทำพร้อมกับตัดลำไส้ได้ถ้าการผ่าตัดไม่ใหญ่เกิน; จะถูก (เป็นคำตอบของข้อ NOT) ถ้า liver metastasis มี<b>หลายก้อนทั้งสองกลีบจนตับที่เหลือไม่พอ</b> — เริ่มด้วย systemic therapy แล้วประเมินใหม่",
+   "C": "Right hemicolectomy + ผูกหลอดเลือดที่ต้นกำเนิดคือ<b>การผ่าตัดมาตรฐานของมะเร็ง cecum</b>; จะถูก (เป็นคำตอบของข้อ NOT) ถ้าผู้ป่วยมี<b>มะเร็งกระจายที่ตัดไม่ได้และก้อน cecum อุดตัน</b> — ทำ ileotransverse bypass หรือตัดลำไส้แบบ palliative ไม่ต้องเลาะต่อมน้ำเหลือง",
+   "D": "ต้องได้ต่อมน้ำเหลือง<b>อย่างน้อย 12 ต่อมเพื่อ staging ที่เชื่อถือได้</b>; จะถูก (เป็นคำตอบของข้อ NOT) ถ้าเป็น <b>malignant polyp ที่ตัดผ่านกล้องได้ครบ ไม่มีลักษณะเสี่ยง</b> (T1, ขอบ > 1 mm, well differentiated, ไม่มี lymphovascular invasion) — เฝ้าติดตามได้ไม่ต้องผ่าตัดเลาะต่อม",
+   "E": "Omentum ที่ก้อนลุกติดต้องตัด en bloc เพราะ<b>แยกการติดจากการอักเสบกับมะเร็งลุกจริงด้วยตาเปล่าไม่ได้</b> การเลาะแยกทำให้เซลล์มะเร็งหกและเหลือขอบบวก; จะถูก (เป็นคำตอบของข้อ NOT) ถ้า<b>ก้อน cecum ไม่ได้ติด omentum</b> — ไม่ต้องตัด omentum ทั้งผืน"
   },
-  "trap": "เห็น \"omentum involvement\" แล้วแปลเป็น peritoneal carcinomatosis — การลุกโดยตรงของก้อนเข้าเนื้อเยื่อข้างเคียง (T4b) รักษาด้วย en bloc resection ส่วน peritoneal metastasis คือก้อนกระจายบนเยื่อบุช่องท้องห่างจากก้อนหลัก · อีกกับดัก: คิดว่าต้องตัดตับแบบ anatomical lobectomy — ขอบปลอดมะเร็งสำคัญกว่าชนิดการตัด",
+  "trap": "เห็น \"omentum involvement\" แล้ว<b>แปลเป็น peritoneal carcinomatosis</b> — การลุกโดยตรงของก้อนเข้าเนื้อเยื่อข้างเคียง (T4b) <b>รักษาด้วย en bloc resection</b> ส่วน peritoneal metastasis คือ<b>ก้อนกระจายบนเยื่อบุช่องท้องห่างจากก้อนหลัก</b> · อีกกับดัก: คิดว่าต้องตัดตับแบบ anatomical lobectomy — <b>ขอบปลอดมะเร็งสำคัญกว่าชนิดการตัด</b>",
   "summary": [
    "หลักผ่าตัด colon cancer: ตัดลำไส้พร้อม mesentery ตามแนวหลอดเลือด (CME/central vascular ligation) ได้ต่อมน้ำเหลือง ≥ 12 ต่อม · < 12 ต่อมใน stage II ถือเป็นลักษณะเสี่ยงสูง",
    "T4b (ลุกอวัยวะข้างเคียง) → en bloc multivisceral resection เพื่อ R0",
    "Synchronous CRLM ที่ตัดได้: ตัดลำไส้และตับพร้อมกันหรือแยกครั้ง ± perioperative chemotherapy",
    "Peritoneal metastasis ที่จำกัด (PCI ต่ำ) → cytoreductive surgery ให้หมดในศูนย์เฉพาะทาง · HIPEC เป็นทางเลือก ไม่ใช่มาตรฐาน"
   ],
-  "opinion": "เห็นด้วยกับคีย์ B (ไฟล์ Key 76C เขียน HIPEC done in distant metastasis และแปะว่า peritoneal metastasis → CRS + HIPEC) มั่นใจปานกลาง–สูง",
+  "opinion": "เห็นด้วยกับคีย์ B (ไฟล์ Key 76C เขียน HIPEC done in distant metastasis และแปะว่า <b>peritoneal metastasis → CRS + HIPEC</b>) <b>มั่นใจปานกลาง–สูง</b>",
   "variants": [
    "มะเร็ง sigmoid ลุกติดผนังกระเพาะปัสสาวะ ไม่มีการกระจาย → sigmoidectomy + en bloc partial cystectomy",
    "ผ่าตัดมะเร็ง ascending colon พบก้อนเล็กกระจายบนเยื่อบุช่องท้องหลายตำแหน่งห่างจากก้อนหลัก → peritoneal metastasis (stage IVc) — ส่งต่อศูนย์ประเมิน cytoreductive surgery",

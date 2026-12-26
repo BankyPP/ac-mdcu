@@ -1329,5 +1329,133 @@
 },
 "MDCU77|RoB|Ped 8": {
 "mnemonic": "<b>Gastroschisis = Gut only, right-sided, no sac</b>"
+},
+"MDCU77|RoB|Neuro 5": {
+"mnemonic": "<b>SNOOP4</b>"
+},
+"MDCU77|RoB|Plastic 2": {
+"mnemonic": "<b>C = Collagen</b>"
+},
+"MDCU77|RoB|Plastic 10": {
+"mnemonic": "<b>1% lidocaine: plain 0.5 mL/kg · with adrenaline 0.7 mL/kg</b>"
+},
+"MDCU77|RoB|Plastic 15": {
+"mnemonic": "<b>Rule of 10s</b>"
+},
+"MDCU77|RoB|CVT 4": {
+"mnemonic": "<b>B = Beta-blocker</b>"
+},
+"MDCU77|RoB|CVT 8": {
+"mnemonic": "<b>SCC = Sentral (central), Smoking, Cavitation, Calcium</b>"
+},
+"MDCU77|RoC|Colo 1": {
+"mnemonic": "<b>Right = Red cells low (anemia) · Left = Lumen blocked</b>"
+},
+"MDCU77|RoC|Colo 10": {
+"mnemonic": "<b>Amsterdam 3-2-1</b>"
+},
+"MDCU77|RoC|Neuro 5": {
+"mnemonic": "<b>Popcorn + black rim = Cavernoma</b>"
+},
+"MDCU77|RoC|Neuro 6": {
+"interp": "ก้อนเลือดในเนื้อสมอง + <b>เลือดใน basal cisterns รูปดาว/ห้าเหลี่ยม</b> = SAH จาก <b>aneurysm แตกที่มี ICH ร่วม</b> (เช่น MCA aneurysm → temporal hematoma)"
+},
+"MDCU77|RoC|Neuro 10": {
+"mnemonic": "<b>ABC/2</b>"
+},
+"MDCU77|RoC|Plastic 8": {
+"mnemonic": "<b>4.5 / 7 rule</b>"
+},
+"MDCU77|RoC|Plastic 10": {
+"mnemonic": "<b>Vertical = eVert</b>"
+},
+"MDCU77|RoC|Ped 8": {
+"mnemonic": "<b>VACTERL</b>"
+},
+"MDCU77|RoC|CVT 4": {
+"mnemonic": "<b>4T</b>"
+},
+"MDCU76|RoA|41": {
+"interp": "รูปเป็น<b>ก้อนแดงบวมข้างปากทวาร + ปวด + ไข้</b> → <b>perianal abscess</b> (cryptoglandular infection); ถามกลุ่มเชื้อที่เพาะได้ → <b>polymicrobial จาก gut flora และ skin flora</b>",
+"why": "<b>Anal gland ที่ dentate line อุดตันและติดเชื้อ</b> → หนองลามใน intersphincteric plane ออกมาเป็น perianal abscess; ผลเพาะเชื้อเป็น <b>mixed flora</b>: aerobes ราว 3/4 — <b>E. coli (มากที่สุด ราว 27%, gram-negative rod)</b>, coagulase-negative Staphylococcus, Enterococcus, <b>S. aureus (gram-positive cocci)</b>, Klebsiella, Pseudomonas, Enterobacter, Proteus (gram-negative rods) และ <b>anaerobes ราว 1/4</b> — Bacteroides (gram-negative rod), Peptostreptococcus (gram-positive coccus), Fusobacterium ตามตารางที่รุ่นพี่แปะ → <b>ทั้ง GPC และ GNR เป็นกลุ่มที่พบบ่อย</b> จึงตอบมากกว่าหนึ่งข้อ",
+"trap": "เลือก gram-negative rods เพราะ<b>จำว่า E. coli พบบ่อยที่สุด</b> — โจทย์ถาม<b>กลุ่มเชื้อที่พบบ่อยซึ่งเป็น polymicrobial</b>; และจำผิดว่า Bacteroides เป็น gram-positive (จริง ๆ เป็น <b>anaerobic gram-negative rod</b>)",
+"opinion": "เห็นด้วยกับคีย์ E (<b>มั่นใจสูง</b>) — ตารางที่รุ่นพี่แปะแสดงชัดว่าผลเพาะเชื้อ<b>มีทั้ง GPC และ GNR ทั้ง aerobe และ anaerobe</b>. ต้นฉบับไม่มีตัวโจทย์ จึงแต่ง stem ให้ตรงกับรูปโดยไม่บอกชื่อโรค",
+"mnemonic": "<b>ฝีรอบก้น = เชื้อลำไส้ + เชื้อผิวหนัง → ผสมหลายกลุ่มเสมอ</b>"
+},
+"MDCU76|RoA|47": {
+"mnemonic": "<b>FAP = 'Family APC Polyps' — เจอคนเดียว ตรวจทั้งบ้าน</b>"
+},
+"MDCU76|RoA|71": {
+"why": "Diverticular abscess: ขนาด <b>เล็ก (&lt; 3 cm)</b> มักหายด้วย <b>IV antibiotics อย่างเดียว</b> · ขนาด <b>≥ 3 cm</b> ที่เข้าถึงได้ → <b>CT/US-guided percutaneous drainage + IV antibiotics</b> (ASCRS 2020) เพื่อควบคุม sepsis โดยไม่ต้องผ่าตัดฉุกเฉิน แล้วพิจารณา <b>elective sigmoidectomy ภายหลัง (ประมาณ 6–8 สัปดาห์)</b> เพราะหลัง abscess มีโอกาสกลับเป็นซ้ำ/เกิด complication สูง · ผ่าตัดฉุกเฉินเก็บไว้สำหรับ <b>generalized peritonitis (Hinchey III–IV)</b> หรือ drainage/antibiotic ล้มเหลว",
+"trap": "เห็น 4 cm แล้วคิดว่า<b>เล็กพอจะให้ยาอย่างเดียว</b> — ASCRS ใช้ <b>≥ 3 cm</b> เป็นเกณฑ์ drain; หรือรีบไปผ่าตัดใหญ่ทั้งที่<b>ยังไม่มี generalized peritonitis</b>",
+"opinion": "ตรวจคีย์ (21 พ.ย. 2026): <b>ไม่เห็นด้วยกับคีย์ C</b> (IV antibiotics alone) — คงคำตอบ <b>D percutaneous drainage + IV antibiotics</b> ตาม ASCRS Clinical Practice Guideline for Left-sided Colonic Diverticulitis (2020; สรุปใน AFP 2022): image-guided percutaneous drainage สำหรับผู้ป่วย stable ที่มี abscess <b>≥ 3 cm</b>, &lt; 3 cm ให้ IV antibiotics · <b>WSES 2020 ใช้จุดตัด 4–5 cm</b> (4 cm อยู่บนเส้นแบ่ง) — ผู้เฉลยเองเขียน \"&gt; 4 cm อาจส่ง PCD\" · ถ้าข้อสอบจริงมีแค่ 3 ช้อยต้นฉบับ (2 ผ่าตัด + antibiotics) C เป็นช้อยที่ดีที่สุดในชุดนั้น · <b>ความมั่นใจปานกลาง-สูง</b>"
+},
+"MDCU76|RoD|15 (Gen Sx)": {
+"why": "หลักการของ T4b rectal cancer คือต้องตัดให้ได้ <b>R0 (ขอบปลอดมะเร็ง)</b> ซึ่งเป็นปัจจัยสำคัญที่สุดต่อ local recurrence และ survival → ต้องทำ <b>en bloc multivisceral resection</b> <b>ตัด rectum ร่วมกับอวัยวะที่ถูกลุกลามออกเป็นชิ้นเดียว</b> (เช่น abdominoperineal resection ร่วมกับ prostatectomy หรือ cystoprostatectomy หรือ total pelvic exenteration ตามขอบเขตการลุกลามเข้ากระเพาะปัสสาวะ) โดย<b>ไม่ผ่าแยกระหว่างก้อนกับอวัยวะ</b> เพราะการยึดติดที่ดูเหมือน inflammatory adhesion <b>มักมีมะเร็งอยู่ราว 40%</b> — NCCN Rectal 2025: T4 → <b>total neoadjuvant therapy ก่อน แล้วผ่าตัด en bloc</b> ในศูนย์ที่มีความเชี่ยวชาญ",
+"wrong": {
+"B": "LAR แล้ว<b>เลาะก้อนออกจาก prostate (shaving)</b> ทำให้ตัดผ่านเนื้องอก → <b>R1 resection</b> และ tumor spillage → local recurrence สูงมากและ survival แย่; จะถูกถ้า MRI หลัง neoadjuvant therapy เห็นว่า<b>ก้อนยุบออกจาก prostate แล้ว และ CRM ปลอดภัย</b> (TME มาตรฐาน)",
+"C": "Diverting colostomy alone เป็นการ<b>ผ่าตัดประคับประคอง</b> ใช้แก้ลำไส้อุดตันก่อนเริ่ม neoadjuvant therapy หรือในผู้ป่วยที่โรคผ่าตัดไม่ได้หรือมี metastasis มาก — ผู้ป่วยรายนี้<b>ไม่มี distant metastasis จึงควรได้การผ่าตัดเพื่อหายขาด</b>; จะถูกถ้าโจทย์บอก<b>ก้อนอุดตันลำไส้ก่อนเริ่ม TNT</b> หรือผู้ป่วยสภาพไม่พร้อมผ่าตัดใหญ่",
+"D": "Transanal local excision ใช้เฉพาะ <b>T1 N0 ความเสี่ยงต่ำ</b> (ก้อน &lt;3 ซม. ไม่เกิน 30% ของเส้นรอบวง well-differentiated ไม่มี LVI) — <b>ไม่เหมาะกับ T4b</b> โดยสิ้นเชิง; จะถูกถ้าเป็น <b>cT1N0 ขนาด 2 ซม.</b> อยู่ห่าง anal verge 5 ซม.",
+"E": "Systemic chemotherapy alone ใช้กับ <b>metastatic disease ที่ผ่าตัดไม่ได้</b> — โรคที่ยังจำกัดในอุ้งเชิงกรานและ<b>ผ่าตัด R0 ได้ควรผ่าตัดเพื่อหายขาด</b>; จะถูกถ้ามี <b>unresectable liver และ lung metastases</b>"
+},
+"trap": "เชื่อคำว่า <b>prostate metastasis</b> ในต้นฉบับแล้วตอบ systemic chemotherapy — rectal cancer <b>ไม่แพร่กระจายทางเลือดไปที่ prostate</b>; ก้อนที่ติดอวัยวะข้างเคียงคือ <b>direct invasion (T4b)</b> ต้องตัด en bloc; อีกกับดักคือ<b>คิดว่าเลาะก้อนออกจากอวัยวะได้</b>โดยไม่เสียผล",
+"summary": [
+"Rectal cancer staging: <b>MRI pelvis (T, N, CRM, EMVI, lateral nodes)</b>, CT chest และ abdomen (M), CEA, <b>colonoscopy ทั้งลำไส้</b>",
+"<b>T4a = ทะลุ visceral peritoneum</b>; <b>T4b = ลุกลามเข้าอวัยวะข้างเคียงโดยตรง</b> (prostate, seminal vesicle, bladder, uterus, vagina, sacrum, pelvic sidewall)",
+"Locally advanced (<b>T3–T4 หรือ N+</b>): <b>total neoadjuvant therapy</b> (chemoradiation หรือ short-course RT + chemotherapy) → ประเมินใหม่ด้วย MRI → <b>ผ่าตัด TME</b>; บางรายที่ตอบสนองสมบูรณ์ทำ <b>watch-and-wait</b> ได้",
+"T4b ที่ยังลุกลามหลังให้ยา → <b>en bloc multivisceral resection ให้ได้ R0</b> (APR ร่วมกับ prostatectomy, cystoprostatectomy หรือ pelvic exenteration ตามขอบเขต)",
+"<b>ห้ามเลาะแยกก้อนออกจากอวัยวะที่ยึดติด</b> เพราะการยึดติดมีมะเร็งอยู่ได้บ่อย การตัดผ่านก้อนทำให้ <b>R1 และ local recurrence สูง</b>",
+"Local excision: <b>เฉพาะ T1N0 low-risk</b>; metastatic ที่ผ่าตัดไม่ได้: <b>systemic therapy เป็นหลัก</b> ± palliative stoma หรือ stent"
+],
+"opinion": "<b>เห็นด้วยกับคีย์ A</b> — แต่คำว่า prostate metastasis ในต้นฉบับน่าจะ<b>จำมาผิดหรือใช้คำไม่ตรง</b> เพราะคำตอบตัดทั้งสองอวัยวะในครั้งเดียวจะสมเหตุสมผล<b>เฉพาะ direct invasion</b> จึงเติมใน stem ให้ชัดว่าเป็นการลุกลามโดยตรงหลังให้ neoadjuvant therapy แล้ว"
+},
+"MDCU76|RoD|45 (Gen Sx)": {
+"wrong": {
+"B": "Appendicitis <b>ปวด periumbilical แล้วย้ายไป RLQ</b> — ไม่ใช่ LLQ; จะถูกถ้าปวดย้ายไป RLQ หรือ (พบน้อย) มี <b>situs inversus/ไส้ติ่งยาวไปฝั่งซ้าย</b>",
+"C": "Ovarian torsion พบใน<b>วัยเจริญพันธุ์ที่มีก้อนรังไข่</b> ปวดทันทีรุนแรงร่วมคลื่นไส้อาเจียน <b>ไม่มีไข้ในระยะแรก</b> — ในผู้สูงอายุพบน้อยกว่า; จะถูกถ้าเป็นหญิงสาวมีก้อนรังไข่ <b>ปวดทันที US พบ ovary โตไม่มี flow</b>",
+"D": "Ureteric colic <b>ปวดบิดเป็นพัก ๆ ร้าวจากเอวไปขาหนีบ</b> กระสับกระส่ายหาท่าไม่ได้ hematuria <b>ไม่มีไข้</b>หรือกดเจ็บเฉพาะที่ (ถ้ามีไข้ = obstructed infected kidney ต้อง drain ด่วน); จะถูกถ้ามี <b>loin-to-groin pain + microscopic hematuria</b>",
+"E": "Acute cholecystitis <b>ปวด RUQ/ใต้ชายโครงขวา Murphy sign</b> — ไม่ใช่ LIF; จะถูกถ้า<b>ปวดใต้ชายโครงขวาหลังอาหารมัน</b> ไข้ US พบ<b>ผนัง GB หนา มีนิ่ว</b>"
+},
+"trap": "ในคนไทย/เอเชีย <b>diverticulosis ด้านขวา</b> (cecum, ascending colon) พบบ่อยกว่าตะวันตก → right-sided diverticulitis <b>เลียนแบบ appendicitis</b> ได้; แต่<b>ปวด LLQ ในผู้สูงอายุยังคิดถึง sigmoid diverticulitis ก่อน</b> และต้อง<b>แยก colon cancer ด้วย colonoscopy หลังหาย</b>"
+},
+"MDCU76|RoD|54 (Gen Sx)": {
+"why": "ASCRS 2022: anorectal abscess ต้องได้ <b>incision and drainage ทันทีเมื่อวินิจฉัย</b> (<b>ไม่รอให้ fluctuant หรือรอยา</b>) — perianal abscess ทำ I&D ใต้ local anesthesia ได้ <b>ผ่าใกล้ขอบทวารให้มากที่สุด</b> (ถ้าเกิด fistula ทางเดินจะสั้น) เปิดแผลกว้างพอให้ระบายดี; antibiotics ให้เพิ่มเฉพาะเมื่อมี <b>cellulitis ลุกลาม, systemic signs of infection, immunocompromised, DM</b>, valvular heart disease/prosthesis; หลังระบาย<b>ราว 1/3 เกิด fistula-in-ano</b>"
+},
+"MDCU76|RoA|8": {
+"opinion": "ตรวจคีย์ (21 พ.ย. 2026): <b>ไม่เห็นด้วยกับคีย์ C (TRUS biopsy)</b> — แก้เป็น <b>A multiparametric MRI</b> ตาม EAU-EANM-ESTRO-ESUR-ISUP-SIOG Prostate Cancer Guidelines 2025 (strong: ใช้ MRI ตัดสินข้อบ่งชี้ biopsy ใน<b>ชาย PSA 3–20 และทำ MRI ก่อน biopsy</b>) และ AUA/SUO Early Detection 2023 (ใช้ MRI ก่อน initial biopsy ได้) · คีย์/สไลด์ (ระดับ lecture) ตอบ TRUS biopsy ตามแนวทางเดิม — guideline อยู่ลำดับสูงกว่า · ถ้าที่ไหน<b>ทำ MRI ไม่ได้ systematic biopsy ยังเป็นทางเลือก</b> · <b>ความมั่นใจปานกลาง</b>"
+},
+"MDCU76|RoA|11": {
+"opinion": "ตรวจคีย์ (21 พ.ย. 2026): <b>ไม่เห็นด้วยกับคีย์ A (pelvic diaphragm hypermobile)</b> — <b>ตอบ B vesicovaginal fistula</b> ตาม Campbell-Walsh-Wein Urology 13th ed. (2025) และ EAU Non-neurogenic Female LUTS 2025: ปัสสาวะรั่วตลอดเวลาหลัง hysterectomy = urogenital fistula; <b>hypermobility ทำให้ stress incontinence เท่านั้น</b> · คีย์ขีดเส้นใต้คำว่า fistula ไว้ อาจวงผิด · <b>ความมั่นใจสูง</b>"
+},
+"MDCU76|RoC|Neuro 3": {
+"opinion": "ตรวจคีย์ (22 พ.ย. 2026): <b>คงคำตอบ D (9) แต่แก้ stem</b>: เดิมเขียน \"incomprehensible sounds\" (= <b>V2 → รวม 8 ซึ่งไม่มีในช้อย</b>) → แก้เป็น \"inappropriate words\" (V3) ตามที่ผู้จดเขียน \"incomprehensible word\" และคีย์ลายมือ <b>E2 V3 M4 = 9</b> (Teasdale 2014 / ATLS 10th) · ต้นฉบับยังอยู่ใน gray · ⚠ ในห้องสอบ: ถ้าโจทย์เขียน incomprehensible sounds จริง = V2 → 8; <b>ถ้าเป็น words = V3 → 9</b> · <b>ความมั่นใจสูง</b> (หลังแก้ stem)"
+},
+"MDCU76|RoD|5": {
+"trap": "<b>จำว่า Crouzon สติปัญญาปกติ</b>แล้วคิดว่าข้อ C ถูก — ภาพศีรษะสูงหน้าผากแบนแบบ turribrachycephaly ชวนนึกถึง <b>Apert ที่มี intellectual disability ได้บ่อย</b>"
+},
+"MDCU76|RoD|9": {
+"opinion": "ตรวจคีย์ (21 พ.ย. 2026): ตามคีย์ B (bronchopleural fistula) <b>ความมั่นใจต่ำ-ปานกลาง</b> — ช้อย A, C, D, E <b>ตรงกับสไลด์ Indication for Surgery</b> ของอาจารย์ทุกคำ (lecture) จึงเป็นคำตอบที่ข้อสอบตั้งใจ · แต่ตำรา (Shields' General Thoracic Surgery 8th ed.; Surgical management of lung abscess, J Vis Surg 2018) <b>นับ BPF/empyema เป็นข้อบ่งชี้ด้วย</b> และใช้เกณฑ์ medical failure &gt;6 สัปดาห์ (ไม่ใช่ 2 สัปดาห์) — ตำราจึงไม่ได้ชี้ช้อยอื่นชัดเจน · คงคำตอบ B"
+},
+"MDCU76|RoD|11": {
+"opinion": "ตรวจคีย์ (21 พ.ย. 2026): ตามคีย์ A (angiography + embolization) — ผู้เฉลยตีความรอยโรคเป็นเนื้องอก (\"น่าจะ CA\"); ตาม NCCN CNS Cancers 2025 และ Greenberg 10th ed. การจัดการเนื้องอกคือ biopsy/resection/RT-SRS/chemo ส่วน <b>embolization ใช้กับ AVM หรือ preop เนื้องอกเลือดมาก</b> · ภาพในโจทย์เป็นภาพอ้างอิงที่ผู้จดหามา <b>ถ้าของจริงเป็น AVM คำตอบจะเป็น chemotherapy</b> · <b>ความมั่นใจต่ำ-ปานกลาง</b>"
+},
+"MDCU76|RoD|16": {
+"why": "Hinchey (original/modified) <b>แบ่งตามตำแหน่งของหนอง</b>: <b>I = pericolic/mesenteric abscess</b> (modified: Ib confined pericolic abscess) · <b>II = pelvic, intra-abdominal หรือ retroperitoneal (distant) abscess</b> · III = purulent peritonitis · IV = fecal peritonitis → หนองที่ pericolic จึงเป็น <b>Hinchey I แม้ขนาด 5 cm</b> · ขนาด (≥3–4 cm) ใช้ตัดสินว่าต้อง <b>percutaneous drainage ไม่ได้เปลี่ยน stage</b>",
+"opinion": "ตรวจคีย์ (21 พ.ย. 2026): <b>ไม่เห็นด้วยกับคำตอบสุดท้ายของคีย์ (วง II)</b> แต่ตรงกับที่คีย์ไฮไลต์ไว้ (I) — <b>ตอบ A Hinchey I</b> ตาม Hinchey 1978/modified Hinchey (Wasvary 1999; Ib = confined pericolic abscess, II = distant pelvic/retroperitoneal abscess) ซึ่ง<b>แบ่งตามตำแหน่ง</b> · ขนาด (≥3 cm ตาม ASCRS Left-Sided Diverticulitis 2020) ใช้ตัดสิน percutaneous drainage ไม่ได้เปลี่ยน stage · ตารางขนาด &lt;4/&gt;4 cm ที่แปะในคีย์เป็นแหล่งลำดับต่ำกว่า · <b>ความมั่นใจปานกลาง-สูง</b>"
+},
+"MDCU76|RoD|18": {
+"opinion": "เห็นด้วยกับคีย์ 4 <b>ความมั่นใจปานกลาง</b> — ถ้ายังไม่เคยรักษาด้วยยาเลย ASCRS ให้เริ่ม topical nitrate/CCB ได้ (ช้อย 3) แต่ <b>LIS เป็นการรักษาที่ได้ผลที่สุดของ chronic fissure</b>"
+},
+"MDCU76|RoD|33": {
+"opinion": "เห็นด้วยกับคีย์ 2 <b>ความมั่นใจปานกลาง</b> — ข้อมูลรุ่นหลังพบ adenocarcinoma ใน Pancoast tumor บ่อยขึ้นหรือมากที่สุด แต่<b>ตำรา/สไลด์ยังสอนว่า squamous cell</b>"
+},
+"MDCU76|RoD|37": {
+"opinion": "ตรวจคีย์ (21 พ.ย. 2026): <b>ไม่เห็นด้วยกับคีย์ B (RNU)</b> — ตอบ A ureteroscopy + biopsy ตาม EAU UTUC Guidelines 2025: ใช้ diagnostic ureteroscopy เมื่อ <b>imaging + cytology ไม่พอวินิจฉัย/แบ่ง risk</b> (strong) · <b>grade เป็นปัจจัยสำคัญที่สุด</b> ส่วน hydronephrosis เป็น marker ที่อ่อนกว่าและต้องพิจารณาร่วมกับปัจจัยอื่น → ก้อน 5 mm ยังอาจเป็น low risk (kidney-sparing) · ถ้าโจทย์จริงมี high-grade cytology/biopsy RNU จะเป็นคำตอบ · <b>ความมั่นใจปานกลาง</b>"
+},
+"MDCU76|RoD|48": {
+"opinion": "เห็นด้วยกับคีย์ B <b>ความมั่นใจปานกลาง</b> — <b>ถ้าช้อย A เป็น radial artery อย่างเดียว</b> ตาม patency และ guideline (ESC/EACTS) radial จะเป็นคำตอบที่ดีกว่าในบางคน"
+},
+"MDCU76|RoD|54": {
+"opinion": "ตามคีย์ (Foley + alpha-blocker) <b>ความมั่นใจปานกลาง</b> · ต้นฉบับเขียนว่า stress incontinence แต่<b>ภาพรวมคือ overflow incontinence จาก retention</b>"
 }
 }

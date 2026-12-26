@@ -1,323 +1,323 @@
 {
  "MDCU76|RoC|Neuro 3": {
-  "interp": "โจทย์บรรยายการตอบสนอง 3 ด้าน: ลืมตาเมื่อถูกกระตุ้นด้วยความเจ็บ, พูดเป็นคำแต่ไม่เข้ากับบริบท (inappropriate words), ชักแขนหนีเมื่อถูกกด (withdrawal) → ต้องแปลงแต่ละด้านเป็นคะแนน E-V-M ตาม Glasgow Coma Scale แล้วรวม เพื่อบอกระดับความรุนแรงของสมองบาดเจ็บ",
-  "why": "GCS ให้คะแนนการตอบสนองที่ดีที่สุดของแต่ละด้านแยกกันแล้วรวม (3–15): <b>Eye</b> 4 ลืมเอง · 3 ลืมเมื่อเรียก · 2 ลืมเมื่อถูกกด · 1 ไม่ลืม · <b>Verbal</b> 5 oriented · 4 confused · 3 words (เป็นคำแต่ไม่เข้าเรื่อง) · 2 sounds (เสียงไม่เป็นคำ) · 1 ไม่มีเสียง · <b>Motor</b> 6 obeys · 5 localizes · 4 normal flexion/withdrawal · 3 abnormal flexion (decorticate) · 2 extension (decerebrate) · 1 ไม่ขยับ · ลืมตาเมื่อเจ็บ = <b>E2</b> · inappropriate words = <b>V3</b> · withdraws from pain = <b>M4</b> → <b>E2V3M4 = 9</b> = moderate TBI (9–12) · การแยก withdrawal กับ abnormal flexion ใช้แรงกดที่ปลายเล็บ ส่วน localization ดูจากการกด trapezius/supraorbital · ถ้าส่งเพียงเสียงอืออา (incomprehensible sounds) จะเป็น V2 → รวม 8 = severe ที่ต้องพิจารณาใส่ท่อช่วยหายใจ · ตรงคีย์ Key 76C กากบาท d พร้อมลายมือแดง <b>\"E2 V3 M4\"</b>",
+  "interp": "โจทย์บรรยายการตอบสนอง 3 ด้าน: <b>ลืมตาเมื่อถูกกระตุ้นด้วยความเจ็บ</b>, พูดเป็นคำแต่ไม่เข้ากับบริบท (<b>inappropriate words</b>), <b>ชักแขนหนีเมื่อถูกกด (withdrawal)</b> → ต้องแปลงแต่ละด้านเป็นคะแนน E-V-M ตาม Glasgow Coma Scale แล้วรวม เพื่อบอกระดับความรุนแรงของสมองบาดเจ็บ",
+  "why": "GCS ให้คะแนน<b>การตอบสนองที่ดีที่สุดของแต่ละด้าน</b>แยกกันแล้วรวม (3–15): Eye 4 ลืมเอง · 3 ลืมเมื่อเรียก · 2 ลืมเมื่อถูกกด · 1 ไม่ลืม · Verbal 5 oriented · 4 confused · <b>3 words (เป็นคำแต่ไม่เข้าเรื่อง)</b> · 2 sounds (เสียงไม่เป็นคำ) · 1 ไม่มีเสียง · Motor 6 obeys · 5 localizes · <b>4 normal flexion/withdrawal</b> · 3 abnormal flexion (decorticate) · 2 extension (decerebrate) · 1 ไม่ขยับ · <b>ลืมตาเมื่อเจ็บ = E2</b> · <b>inappropriate words = V3</b> · <b>withdraws from pain = M4</b> → <b>E2V3M4 = 9</b> = <b>moderate TBI (9–12)</b> · การแยก withdrawal กับ abnormal flexion ใช้แรงกดที่ปลายเล็บ ส่วน localization ดูจากการกด trapezius/supraorbital · ถ้าส่งเพียงเสียงอืออา (incomprehensible sounds) จะเป็น <b>V2 → รวม 8 = severe</b> ที่ต้องพิจารณาใส่ท่อช่วยหายใจ · ตรงคีย์ Key 76C กากบาท d พร้อมลายมือแดง \"E2 V3 M4\"",
   "wrong": {
-   "A": "GCS 3 = คะแนนต่ำสุดที่เป็นไปได้ (E1 V1 M1) ไม่ลืมตา ไม่ออกเสียง ไม่ขยับต่อแรงกดใด ๆ ไม่มีคะแนนศูนย์ — แต่ในโจทย์ยังลืมตา พูด และหนีเจ็บได้ · จะถูกถ้าเป็นชายหลังรถชนที่ไม่ลืมตา ไม่มีเสียง แขนขาอ่อนปวกเมื่อกด supraorbital (ต้องแยกจากผลยาระงับประสาท/ยาหย่อนกล้ามเนื้อก่อนแปลผล)",
-   "B": "GCS 5 ต่ำเกินไป (เช่น E1 V1 M3 หรือ E2 V1 M2) · จะถูกถ้าผู้ป่วยไม่ลืมตา ไม่ออกเสียง และงอแขนผิดปกติ (decorticate)",
-   "C": "GCS 7 ต่ำเกินไป (เช่น E2 V2 M3) — โจทย์ V3 (inappropriate words) และ M4 (withdraws) · จะถูกถ้าผู้ป่วยส่งเสียงไม่เป็นคำและงอแขนเกร็งผิดปกติ",
-   "E": "GCS 12 (เช่น E3 V4 M5) สูงกว่าความจริง 3 แต้ม — ต้องลืมตาเมื่อเรียก พูดเป็นประโยคแต่สับสน และยกมือมาที่จุดถูกกด ซึ่งดีกว่าที่บรรยายไว้ทุกด้าน · จะถูกถ้าเป็นผู้ป่วยตกบันไดที่ลืมตาเมื่อเรียกชื่อ ตอบผิดวันเวลาสถานที่ และยกมือมาปัดมือผู้ตรวจที่กด trapezius"
+   "A": "GCS 3 = <b>คะแนนต่ำสุดที่เป็นไปได้ (E1 V1 M1)</b> ไม่ลืมตา ไม่ออกเสียง ไม่ขยับต่อแรงกดใด ๆ ไม่มีคะแนนศูนย์ — แต่ในโจทย์<b>ยังลืมตา พูด และหนีเจ็บได้</b> · จะถูกถ้าเป็นชายหลังรถชนที่<b>ไม่ลืมตา ไม่มีเสียง แขนขาอ่อนปวก</b>เมื่อกด supraorbital (ต้องแยกจากผลยาระงับประสาท/ยาหย่อนกล้ามเนื้อก่อนแปลผล)",
+   "B": "GCS 5 ต่ำเกินไป (เช่น <b>E1 V1 M3 หรือ E2 V1 M2</b>) · จะถูกถ้าผู้ป่วยไม่ลืมตา ไม่ออกเสียง และ<b>งอแขนผิดปกติ (decorticate)</b>",
+   "C": "GCS 7 ต่ำเกินไป (เช่น <b>E2 V2 M3</b>) — โจทย์ V3 (inappropriate words) และ M4 (withdraws) · จะถูกถ้าผู้ป่วย<b>ส่งเสียงไม่เป็นคำและงอแขนเกร็งผิดปกติ</b>",
+   "E": "GCS 12 (เช่น E3 V4 M5) <b>สูงกว่าความจริง 3 แต้ม</b> — ต้องลืมตาเมื่อเรียก พูดเป็นประโยคแต่สับสน และยกมือมาที่จุดถูกกด ซึ่งดีกว่าที่บรรยายไว้ทุกด้าน · จะถูกถ้าเป็นผู้ป่วยตกบันไดที่<b>ลืมตาเมื่อเรียกชื่อ ตอบผิดวันเวลาสถานที่</b> และยกมือมาปัดมือผู้ตรวจที่กด trapezius"
   },
   "summary": [
-   "แกน: GCS รวมคะแนนการตอบสนองที่ดีที่สุดของ Eye (1–4), Verbal (1–5), Motor (1–6) = 3–15 · รายงานแยกส่วนเสมอ เช่น E2V3M4 เพราะบอกข้อมูลมากกว่าผลรวม",
-   "Eye: 4 spontaneous · 3 to sound (เรียก) · 2 to pressure (กดเจ็บ) · 1 none · ตาบวมปิดจนลืมไม่ได้ให้บันทึก NT (not testable) ไม่ใช่ E1",
-   "Verbal: 5 oriented · 4 confused (เป็นประโยคแต่สับสน) · 3 words (เป็นคำแต่ไม่เข้าเรื่อง) · 2 sounds (อืออา ไม่เป็นคำ) · 1 none · ใส่ท่อช่วยหายใจบันทึก VT",
-   "Motor: 6 obeys · 5 localizes (ยกมือข้ามแนวกลางหรือเหนือไหปลาร้ามาที่จุดกด) · 4 normal flexion/withdrawal · 3 abnormal flexion (decorticate) · 2 extension (decerebrate) · 1 none — motor ทำนายผลได้ดีที่สุด",
-   "ความรุนแรงของ TBI: mild 13–15 · moderate 9–12 · severe 3–8 · GCS ≤ 8 → ใส่ท่อช่วยหายใจปกป้องทางเดินหายใจ และพิจารณาวัด ICP (Brain Trauma Foundation)",
-   "วิธีกระตุ้น: peripheral (กดเล็บ) ใช้ดูการงอแขน · central (trapezius pinch, supraorbital notch) ใช้ดู localization · ซ้ายขวาไม่เท่ากันใช้ข้างที่ดีกว่า · คะแนนลดลง ≥ 2 แต้มเป็นสัญญาณแย่ลงที่ต้องทำ CT ซ้ำ"
+   "แกน: GCS รวมคะแนนการตอบสนองที่ดีที่สุดของ <b>Eye (1–4), Verbal (1–5), Motor (1–6) = 3–15</b> · <b>รายงานแยกส่วนเสมอ เช่น E2V3M4</b> เพราะบอกข้อมูลมากกว่าผลรวม",
+   "Eye: 4 spontaneous · <b>3 to sound (เรียก)</b> · <b>2 to pressure (กดเจ็บ)</b> · 1 none · ตาบวมปิดจนลืมไม่ได้ให้บันทึก <b>NT (not testable) ไม่ใช่ E1</b>",
+   "Verbal: 5 oriented · <b>4 confused (เป็นประโยคแต่สับสน)</b> · <b>3 words (เป็นคำแต่ไม่เข้าเรื่อง)</b> · 2 sounds (อืออา ไม่เป็นคำ) · 1 none · ใส่ท่อช่วยหายใจ<b>บันทึก VT</b>",
+   "Motor: 6 obeys · 5 localizes (ยกมือข้ามแนวกลางหรือเหนือไหปลาร้ามาที่จุดกด) · <b>4 normal flexion/withdrawal</b> · <b>3 abnormal flexion (decorticate)</b> · 2 extension (decerebrate) · 1 none — <b>motor ทำนายผลได้ดีที่สุด</b>",
+   "ความรุนแรงของ TBI: mild 13–15 · <b>moderate 9–12</b> · severe 3–8 · <b>GCS ≤ 8 → ใส่ท่อช่วยหายใจ</b>ปกป้องทางเดินหายใจ และพิจารณาวัด ICP (Brain Trauma Foundation)",
+   "วิธีกระตุ้น: peripheral (กดเล็บ) ใช้ดูการงอแขน · central (<b>trapezius pinch, supraorbital notch</b>) ใช้ดู localization · ซ้ายขวาไม่เท่ากัน<b>ใช้ข้างที่ดีกว่า</b> · <b>คะแนนลดลง ≥ 2 แต้ม</b>เป็นสัญญาณแย่ลงที่ต้องทำ CT ซ้ำ"
   ],
   "variants": [
-   "ผู้ป่วยไม่ลืมตาแม้ถูกกด ส่งเสียงอืออา แขนงอเกร็งเข้าหาตัวเมื่อกด → E1 V2 M3 = 6 (severe)",
-   "ผู้ป่วยลืมตาเมื่อเรียก พูดได้แต่สับสนวันเวลา ทำตามสั่งได้ → E3 V4 M6 = 13 (mild)",
-   "ผู้ป่วยใส่ท่อช่วยหายใจ ลืมตาเมื่อกด ปัดมือมาที่จุดกด → E2 VT M5 (รายงานเป็น 7T)",
-   "ผู้ป่วยหลังอุบัติเหตุ GCS ลดจาก 13 เป็น 9 ภายใน 1 ชม. รูม่านตาขวาโตไม่ตอบสนองต่อแสง → สงสัย uncal herniation จาก hematoma ที่ขยาย → ใส่ท่อ ให้ hyperosmolar therapy และ CT ด่วนเพื่อผ่าตัด"
+   "ผู้ป่วยไม่ลืมตาแม้ถูกกด ส่งเสียงอืออา แขนงอเกร็งเข้าหาตัวเมื่อกด → <b>E1 V2 M3 = 6</b> (severe)",
+   "ผู้ป่วยลืมตาเมื่อเรียก พูดได้แต่สับสนวันเวลา ทำตามสั่งได้ → <b>E3 V4 M6 = 13</b> (mild)",
+   "ผู้ป่วยใส่ท่อช่วยหายใจ ลืมตาเมื่อกด ปัดมือมาที่จุดกด → <b>E2 VT M5</b> (รายงานเป็น 7T)",
+   "ผู้ป่วยหลังอุบัติเหตุ GCS ลดจาก 13 เป็น 9 ภายใน 1 ชม. รูม่านตาขวาโตไม่ตอบสนองต่อแสง → <b>สงสัย uncal herniation จาก hematoma ที่ขยาย</b> → <b>ใส่ท่อ ให้ hyperosmolar therapy และ CT ด่วนเพื่อผ่าตัด</b>"
   ]
  },
  "MDCU76|RoC|Neuro 4": {
-  "trap": "สับสนช่วงเวลาที่ต่างกันใน SAH: xanthochromia เริ่มตรวจพบได้แน่นอนเมื่อ ≥ 12 ชม. หลังเริ่มปวด (จึงห้าม LP เร็วเกินไป), คงอยู่ครบทุกรายราว 2 สัปดาห์ (คำตอบ), ส่วน 72 ชม.แรกเป็นช่วง rebleeding และวันที่ 4–14 เป็นช่วง vasospasm — ตัวเลขเหล่านี้มักจำปนกัน · จำว่า \"เริ่ม 12 ชั่วโมง อยู่ 2 สัปดาห์\"",
+  "trap": "สับสนช่วงเวลาที่ต่างกันใน SAH: xanthochromia เริ่มตรวจพบได้แน่นอนเมื่อ <b>≥ 12 ชม. หลังเริ่มปวด</b> (จึงห้าม LP เร็วเกินไป), <b>คงอยู่ครบทุกรายราว 2 สัปดาห์</b> (คำตอบ), ส่วน <b>72 ชม.แรกเป็นช่วง rebleeding</b> และ<b>วันที่ 4–14 เป็นช่วง vasospasm</b> — ตัวเลขเหล่านี้มักจำปนกัน · จำว่า \"เริ่ม 12 ชั่วโมง อยู่ 2 สัปดาห์\"",
   "wrong": {
-   "A": "3 วันสั้นเกินไป — ช่วงนี้ xanthochromia ยังเข้มชัด; จะถูกถ้าเป็นช่วงที่เสี่ยงเลือดออกซ้ำ (rebleeding) สูงสุดก่อนรักษา aneurysm คือภายใน 72 ชม.แรก (มากที่สุดใน 24 ชม.)",
-   "B": "7 วัน xanthochromia ยังพบได้ทุกรายและยังเข้มอยู่ จึงไม่ใช่ระยะที่คงอยู่ทั้งหมด (อยู่ต่อถึงราว 2 สัปดาห์) · จะถูกถ้าเป็นผู้ป่วย aneurysmal SAH วันที่ 7 ที่ซึมลงและแขนอ่อนแรงใหม่ — ตรงช่วง peak ของ cerebral vasospasm/delayed cerebral ischemia (วันที่ 7–10)",
-   "D": "30 วันยังพบได้ราวครึ่งหนึ่งแต่ไม่ใช่ทุกราย — 14 วันคือช่วงที่ยังพบได้ทุกราย; ไม่มีสถานการณ์ใดที่ใช้ 30 วันเป็นระยะคงอยู่มาตรฐาน เพราะผล LP ลบในช่วงนี้ตัด SAH ไม่ได้แล้ว",
-   "E": "60 วันเป็นช่วงที่ bilirubin ใน CSF ถูกกำจัดหมดไปนานแล้ว (ส่วนใหญ่หายภายใน 4–6 สัปดาห์) · ไม่มีสถานการณ์ใดที่ SAH ครั้งเดียวยังให้ xanthochromia ได้ถึง 2 เดือน — ถ้าพบ CSF สีเหลืองช่วงนั้นต้องนึกถึงสาเหตุอื่น เช่น CSF protein สูงมาก (&gt; 150 mg/dL) หรือ jaundice รุนแรง"
+   "A": "3 วันสั้นเกินไป — ช่วงนี้ <b>xanthochromia ยังเข้มชัด</b>; จะถูกถ้าเป็นช่วงที่เสี่ยงเลือดออกซ้ำ (<b>rebleeding</b>) สูงสุดก่อนรักษา aneurysm คือ<b>ภายใน 72 ชม.แรก (มากที่สุดใน 24 ชม.)</b>",
+   "B": "7 วัน xanthochromia <b>ยังพบได้ทุกรายและยังเข้มอยู่</b> จึงไม่ใช่ระยะที่คงอยู่ทั้งหมด (อยู่ต่อถึงราว 2 สัปดาห์) · จะถูกถ้าเป็นผู้ป่วย aneurysmal SAH วันที่ 7 ที่ซึมลงและแขนอ่อนแรงใหม่ — ตรงช่วง peak ของ <b>cerebral vasospasm/delayed cerebral ischemia (วันที่ 7–10)</b>",
+   "D": "30 วันยังพบได้ราวครึ่งหนึ่งแต่ไม่ใช่ทุกราย — <b>14 วันคือช่วงที่ยังพบได้ทุกราย</b>; ไม่มีสถานการณ์ใดที่ใช้ 30 วันเป็นระยะคงอยู่มาตรฐาน เพราะ<b>ผล LP ลบในช่วงนี้ตัด SAH ไม่ได้แล้ว</b>",
+   "E": "60 วันเป็นช่วงที่ bilirubin ใน CSF <b>ถูกกำจัดหมดไปนานแล้ว (ส่วนใหญ่หายภายใน 4–6 สัปดาห์)</b> · ไม่มีสถานการณ์ใดที่ SAH ครั้งเดียวยังให้ xanthochromia ได้ถึง 2 เดือน — ถ้าพบ CSF สีเหลืองช่วงนั้นต้องนึกถึงสาเหตุอื่น เช่น <b>CSF protein สูงมาก (&gt; 150 mg/dL) หรือ jaundice รุนแรง</b>"
   },
   "summary": [
-   "แกน: xanthochromia = CSF สีเหลืองจาก oxyhemoglobin และ bilirubin ที่ได้จาก RBC แตกใน subarachnoid space · พบแน่นอนตั้งแต่ ≥ 12 ชม. ถึงราว 2 สัปดาห์ แล้วลดลง (ราว 70% ที่ 3 สัปดาห์ ราว 40% ที่ 4 สัปดาห์)",
-   "Bilirubin ต้องอาศัยเอนไซม์ heme oxygenase ในเซลล์เยื่อหุ้มสมองจึงใช้เวลาหลายชั่วโมง — bilirubin บ่ง SAH จริง ส่วน oxyhemoglobin อาจเกิดในหลอดทดลองจาก traumatic tap ที่ตั้งทิ้งไว้นาน",
-   "Traumatic tap vs SAH: traumatic tap RBC ลดลงจาก tube 1 → 4 และน้ำใสหลังปั่น · SAH RBC สูงคงที่ทุกหลอด น้ำส่วนบนหลังปั่นเหลือง · ต้องปั่นแยกทันทีและส่ง spectrophotometry ซึ่งไวกว่าดูด้วยตา",
-   "CT non-contrast ภายใน 6 ชม. หลังเริ่มปวดด้วยเครื่องรุ่นใหม่ อ่านโดยรังสีแพทย์ sensitivity เกือบ 100% · หลังจากนั้น sensitivity ลดลงเรื่อย ๆ ตามวันที่ผ่านไป จึงต้องอาศัย LP หรือ CTA",
-   "หลังยืนยัน SAH: CTA (หรือ DSA) หา aneurysm → secure ด้วย coil/clip โดยเร็ว (ภายใน 24 ชม. ถ้าทำได้) + nimodipine 60 mg ทุก 4 ชม. 21 วัน · คุมความดันก่อนรักษา aneurysm เพื่อลด rebleeding",
-   "ภาวะแทรกซ้อน: rebleeding (สูงสุดใน 24–72 ชม.แรก), vasospasm/DCI (วันที่ 4–14 peak 7–10), hydrocephalus, hyponatremia (SIADH/cerebral salt wasting), seizure, neurogenic stress cardiomyopathy"
+   "แกน: xanthochromia = CSF สีเหลืองจาก oxyhemoglobin และ bilirubin ที่ได้จาก RBC แตกใน subarachnoid space · พบแน่นอนตั้งแต่ <b>≥ 12 ชม. ถึงราว 2 สัปดาห์</b> แล้วลดลง (<b>ราว 70% ที่ 3 สัปดาห์</b> ราว 40% ที่ 4 สัปดาห์)",
+   "Bilirubin ต้องอาศัยเอนไซม์ heme oxygenase ในเซลล์เยื่อหุ้มสมองจึงใช้เวลาหลายชั่วโมง — <b>bilirubin บ่ง SAH จริง</b> ส่วน oxyhemoglobin อาจเกิดในหลอดทดลองจาก <b>traumatic tap ที่ตั้งทิ้งไว้นาน</b>",
+   "Traumatic tap vs SAH: traumatic tap <b>RBC ลดลงจาก tube 1 → 4 และน้ำใสหลังปั่น</b> · SAH <b>RBC สูงคงที่ทุกหลอด น้ำส่วนบนหลังปั่นเหลือง</b> · ต้องปั่นแยกทันทีและส่ง <b>spectrophotometry</b> ซึ่งไวกว่าดูด้วยตา",
+   "CT non-contrast <b>ภายใน 6 ชม. หลังเริ่มปวด</b>ด้วยเครื่องรุ่นใหม่ อ่านโดยรังสีแพทย์ <b>sensitivity เกือบ 100%</b> · หลังจากนั้น sensitivity ลดลงเรื่อย ๆ ตามวันที่ผ่านไป จึง<b>ต้องอาศัย LP หรือ CTA</b>",
+   "หลังยืนยัน SAH: CTA (หรือ DSA) หา aneurysm → <b>secure ด้วย coil/clip โดยเร็ว (ภายใน 24 ชม. ถ้าทำได้)</b> + <b>nimodipine 60 mg ทุก 4 ชม. 21 วัน</b> · คุมความดันก่อนรักษา aneurysm เพื่อลด rebleeding",
+   "ภาวะแทรกซ้อน: <b>rebleeding (สูงสุดใน 24–72 ชม.แรก)</b>, <b>vasospasm/DCI (วันที่ 4–14 peak 7–10)</b>, hydrocephalus, hyponatremia (SIADH/cerebral salt wasting), seizure, neurogenic stress cardiomyopathy"
   ],
-  "opinion": "เห็นด้วยกับคีย์ C (ไฟล์ Key 76C กากบาท c) ความมั่นใจสูง — ข้อมูลคลาสสิก (Vermeulen 1989) พบ xanthochromia ทุกรายจนถึง 2 สัปดาห์ จึงเป็นระยะคงอยู่ที่ตำราใช้ · AHA/ASA 2023 ยังใช้ LP หา xanthochromia เมื่อ CT ไม่ชัดและเลยช่วง 6 ชม. ไปแล้ว ไม่ต่างจากคีย์",
+  "opinion": "เห็นด้วยกับคีย์ C (ไฟล์ Key 76C กากบาท c) <b>ความมั่นใจสูง</b> — ข้อมูลคลาสสิก (Vermeulen 1989) พบ <b>xanthochromia ทุกรายจนถึง 2 สัปดาห์</b> จึงเป็นระยะคงอยู่ที่ตำราใช้ · AHA/ASA 2023 ยังใช้ LP หา xanthochromia เมื่อ <b>CT ไม่ชัดและเลยช่วง 6 ชม.</b> ไปแล้ว ไม่ต่างจากคีย์",
   "variants": [
-   "ผู้ป่วย thunderclap headache 2 ชม. CT ทำภายใน 6 ชม.ด้วยเครื่องรุ่นใหม่ อ่านโดยรังสีแพทย์ผลปกติ → ตัด SAH ได้ ไม่ต้อง LP",
-   "ผู้ป่วยปวดศีรษะรุนแรงทันทีเมื่อ 5 วันก่อน CT ปกติ → LP พบ xanthochromia → CTA หา aneurysm",
-   "ปวดศีรษะเฉียบพลันเมื่อ 3 สัปดาห์ก่อน CT ปกติ LP ไม่พบ xanthochromia แต่ยังสงสัยมาก → CTA (LP ลบช่วงนี้ตัด SAH ไม่ได้)",
-   "ผู้ป่วยปวดศีรษะทันทีรุนแรงเมื่อ 3 ชม.ก่อน CT ปกติ แพทย์อยากเจาะ LP ทันที → ควรรอให้ครบ ≥ 12 ชม.หลังเริ่มปวด (หรือทำ CTA แทน) เพราะเจาะเร็วอาจยังไม่เกิด bilirubin และแยกจาก traumatic tap ไม่ได้"
+   "ผู้ป่วย thunderclap headache 2 ชม. CT ทำภายใน 6 ชม.ด้วยเครื่องรุ่นใหม่ อ่านโดยรังสีแพทย์ผลปกติ → <b>ตัด SAH ได้ ไม่ต้อง LP</b>",
+   "ผู้ป่วยปวดศีรษะรุนแรงทันทีเมื่อ 5 วันก่อน CT ปกติ → <b>LP พบ xanthochromia</b> → <b>CTA หา aneurysm</b>",
+   "ปวดศีรษะเฉียบพลันเมื่อ 3 สัปดาห์ก่อน CT ปกติ LP ไม่พบ xanthochromia แต่ยังสงสัยมาก → <b>CTA</b> (LP ลบช่วงนี้ตัด SAH ไม่ได้)",
+   "ผู้ป่วยปวดศีรษะทันทีรุนแรงเมื่อ 3 ชม.ก่อน CT ปกติ แพทย์อยากเจาะ LP ทันที → <b>ควรรอให้ครบ ≥ 12 ชม.หลังเริ่มปวด</b> (หรือทำ CTA แทน) เพราะเจาะเร็วอาจยังไม่เกิด bilirubin และแยกจาก traumatic tap ไม่ได้"
   ]
  },
  "MDCU76|RoC|Neuro 5": {
   "summary": [
-   "แกน: ค่า CSF ที่จำเพาะต่อ bacterial meningitis ที่สุดคือ glucose ต่ำมาก (&lt; 40 mg/dL หรือ CSF/serum ratio ≤ 0.4) ร่วม WBC สูงหลักพัน neutrophil เด่น และ protein สูงหลายร้อย",
-   "ค่าปกติ: opening pressure 10–20 cmH₂O (ท่านอนตะแคง) · WBC 0–5 cells/mm³ ไม่มี neutrophil · protein 15–45 mg/dL · glucose 50–80 mg/dL หรือราว 60% ของ serum (ต้องเจาะ serum glucose พร้อมกัน)",
-   "Bacterial: OP สูง · WBC 1,000–5,000 (&gt; 80% PMN) · protein 100–500 · glucose &lt; 40 · Gram stain พบเชื้อราว 60–90% · culture ลดลงมากถ้าได้ยาก่อนเจาะ",
-   "Viral: OP ปกติ/สูงเล็กน้อย · WBC 10–500 lymphocyte (ระยะแรกอาจ PMN เด่น) · protein ปกติ/สูงเล็กน้อย · glucose ปกติ · ยืนยันด้วย PCR (enterovirus, HSV)",
-   "TB/fungal: lymphocyte เด่น · protein สูงมาก · glucose ต่ำ · Cryptococcus ในผู้ป่วย HIV: OP สูงมาก ทำ CrAg/India ink · TB: basal meningeal enhancement และ hydrocephalus",
-   "สงสัย bacterial meningitis → hemoculture → dexamethasone + empirical antibiotics (ceftriaxone ± vancomycin, + ampicillin ถ้าอายุ &gt; 50 หรือภูมิต่ำ) ทันที · CT ก่อน LP เมื่อ focal deficit, papilledema, seizure ใหม่, ภูมิต่ำ หรือซึมมาก — ห้ามรอ CT จนเลื่อนยา"
+   "แกน: ค่า CSF ที่จำเพาะต่อ bacterial meningitis ที่สุดคือ glucose ต่ำมาก (<b>&lt; 40 mg/dL หรือ CSF/serum ratio ≤ 0.4</b>) ร่วม <b>WBC สูงหลักพัน neutrophil เด่น</b> และ protein สูงหลายร้อย",
+   "ค่าปกติ: <b>opening pressure 10–20 cmH₂O</b> (ท่านอนตะแคง) · <b>WBC 0–5 cells/mm³</b> ไม่มี neutrophil · <b>protein 15–45 mg/dL</b> · glucose 50–80 mg/dL หรือ<b>ราว 60% ของ serum</b> (ต้องเจาะ serum glucose พร้อมกัน)",
+   "Bacterial: OP สูง · <b>WBC 1,000–5,000 (&gt; 80% PMN)</b> · protein 100–500 · <b>glucose &lt; 40</b> · <b>Gram stain พบเชื้อราว 60–90%</b> · culture ลดลงมากถ้าได้ยาก่อนเจาะ",
+   "Viral: OP ปกติ/สูงเล็กน้อย · <b>WBC 10–500 lymphocyte</b> (ระยะแรกอาจ PMN เด่น) · protein ปกติ/สูงเล็กน้อย · <b>glucose ปกติ</b> · ยืนยันด้วย <b>PCR (enterovirus, HSV)</b>",
+   "TB/fungal: <b>lymphocyte เด่น</b> · protein สูงมาก · glucose ต่ำ · Cryptococcus ในผู้ป่วย HIV: <b>OP สูงมาก ทำ CrAg/India ink</b> · TB: <b>basal meningeal enhancement และ hydrocephalus</b>",
+   "สงสัย bacterial meningitis → hemoculture → <b>dexamethasone + empirical antibiotics</b> (ceftriaxone ± vancomycin, + ampicillin ถ้าอายุ &gt; 50 หรือภูมิต่ำ) ทันที · CT ก่อน LP เมื่อ <b>focal deficit, papilledema, seizure ใหม่</b>, ภูมิต่ำ หรือซึมมาก — <b>ห้ามรอ CT จนเลื่อนยา</b>"
   ],
-  "opinion": "เห็นด้วยกับคีย์ A (ไฟล์ Key 76C ติ๊ก a เขียน &lt;40 ที่ glucose, &gt;200 ที่ protein, &gt;1000–2000 ที่ WBC) ความมั่นใจสูง — เป็นช้อยเดียวที่ผิดปกติไปในทิศของแบคทีเรีย ช้อยอื่นปกติหรือต่ำกว่าปกติ · ESCMID 2016 และ IDSA ยังใช้เกณฑ์ CSF ชุดเดียวกัน ไม่ต่างจากคีย์",
+  "opinion": "เห็นด้วยกับคีย์ A (ไฟล์ Key 76C ติ๊ก a เขียน &lt;40 ที่ glucose, &gt;200 ที่ protein, &gt;1000–2000 ที่ WBC) <b>ความมั่นใจสูง</b> — เป็น<b>ช้อยเดียวที่ผิดปกติไปในทิศของแบคทีเรีย</b> ช้อยอื่นปกติหรือต่ำกว่าปกติ · ESCMID 2016 และ IDSA ยังใช้เกณฑ์ CSF ชุดเดียวกัน ไม่ต่างจากคีย์",
   "variants": [
-   "CSF: WBC 150 lymphocyte เด่น protein 60 glucose ปกติ → viral meningitis",
-   "CSF: lymphocyte เด่น protein 250 glucose 25 opening pressure สูง ร่วม basal enhancement ใน CT → TB meningitis",
-   "ผู้ป่วยสงสัย meningitis มี papilledema และอ่อนแรงครึ่งซีก → เจาะเลือดเพาะเชื้อ ให้ยาปฏิชีวนะ + dexamethasone ทันที แล้วค่อย CT ก่อน LP",
-   "CSF หลังได้ ceftriaxone มาแล้ว 2 วันจากคลินิก: WBC 800 neutrophil 60% glucose 45 Gram stain ลบ → partially treated bacterial meningitis → ให้ยาต่อครบคอร์สและส่ง PCR/antigen ของเชื้อ"
+   "CSF: WBC 150 lymphocyte เด่น protein 60 glucose ปกติ → <b>viral meningitis</b>",
+   "CSF: lymphocyte เด่น protein 250 glucose 25 opening pressure สูง ร่วม basal enhancement ใน CT → <b>TB meningitis</b>",
+   "ผู้ป่วยสงสัย meningitis มี papilledema และอ่อนแรงครึ่งซีก → เจาะเลือดเพาะเชื้อ <b>ให้ยาปฏิชีวนะ + dexamethasone ทันที</b> แล้วค่อย <b>CT ก่อน LP</b>",
+   "CSF หลังได้ ceftriaxone มาแล้ว 2 วันจากคลินิก: WBC 800 neutrophil 60% glucose 45 Gram stain ลบ → <b>partially treated bacterial meningitis</b> → <b>ให้ยาต่อครบคอร์สและส่ง PCR/antigen ของเชื้อ</b>"
   ]
  },
  "MDCU76|RoC|Neuro 6": {
   "why": "Light–near dissociation คือรูม่านตาไม่หดต่อแสงแต่หดเมื่อมองใกล้ เพราะเส้นทาง pupillary light reflex ผ่าน <b>pretectal nucleus</b> ที่ <b>dorsal midbrain</b> ซึ่งถูกกดได้ง่าย ส่วนเส้นทาง near response มาจาก cortex ลงทางด้านล่างกว่าจึงรอด · ก้อนที่กด dorsal midbrain บ่อยที่สุดคือ <b>pineal region tumor</b> → <b>Parinaud syndrome</b> (upgaze palsy, light–near dissociation, convergence-retraction nystagmus, eyelid retraction) · ก้อนเดียวกันอุด <b>cerebral aqueduct</b> → obstructive hydrocephalus → <b>ปวดศีรษะตอนเช้า</b> อาเจียน papilledema เพราะ ICP สูงขึ้นขณะนอน (CO₂ คั่ง หลอดเลือดสมองขยาย) · กด <b>superior cerebellar peduncle</b>/cerebellum ส่วนบน → ataxia · อาการทั้งสามจึงชี้ตำแหน่งเดียวคือ pineal region · ตรงคีย์ Key 76C กากบาท a ลายมือ <b>\"ICP↑ · ทำให้เกิด Parinaud syndrome และกด Sup. cerebellar peduncle ได้\"</b>",
   "summary": [
-   "แกน: light–near dissociation + upgaze palsy = dorsal midbrain (Parinaud) syndrome → นึกถึงก้อนบริเวณ pineal ก่อน โดยเฉพาะเด็กโตถึงผู้ใหญ่ตอนต้นเพศชาย ร่วม hydrocephalus จาก aqueduct ถูกกด",
-   "Parinaud: upgaze palsy, light–near dissociation, convergence-retraction nystagmus เมื่อพยายามมองขึ้น, eyelid retraction (Collier sign) · ในเด็กที่ hydrocephalus เห็นเป็น setting-sun sign",
-   "สาเหตุอื่นของ dorsal midbrain syndrome: hydrocephalus/shunt ทำงานผิดปกติ, stroke ของ midbrain, MS · light–near dissociation อื่น: Argyll Robertson pupil (neurosyphilis), Adie tonic pupil, diabetic autonomic neuropathy",
-   "Pineal region tumor: germ cell tumor (germinoma พบมากสุด, nongerminomatous GCT), pineal parenchymal tumor (pineocytoma, pineoblastoma), glioma, meningioma · germinoma ไวต่อรังสีมาก",
-   "ตรวจ: MRI brain + whole spine (ดู CSF seeding) · tumor marker AFP และ β-hCG ใน serum และ CSF · CSF cytology — marker สูงชัดวินิจฉัย NGGCT ได้โดยไม่ต้อง biopsy",
-   "Hydrocephalus จากก้อน → endoscopic third ventriculostomy (ETV) พร้อมเก็บ CSF และ biopsy ในครั้งเดียว · germinoma → radiotherapy ± chemotherapy · NGGCT → chemotherapy + radiotherapy ± ผ่าตัดส่วนที่เหลือ · pineocytoma → ผ่าตัด"
+   "แกน: <b>light–near dissociation + upgaze palsy</b> = dorsal midbrain (Parinaud) syndrome → นึกถึง<b>ก้อนบริเวณ pineal</b> ก่อน โดยเฉพาะ<b>เด็กโตถึงผู้ใหญ่ตอนต้นเพศชาย</b> ร่วม hydrocephalus จาก aqueduct ถูกกด",
+   "Parinaud: <b>upgaze palsy, light–near dissociation, convergence-retraction nystagmus</b> เมื่อพยายามมองขึ้น, eyelid retraction (Collier sign) · ในเด็กที่ hydrocephalus เห็นเป็น <b>setting-sun sign</b>",
+   "สาเหตุอื่นของ dorsal midbrain syndrome: <b>hydrocephalus/shunt ทำงานผิดปกติ</b>, stroke ของ midbrain, MS · light–near dissociation อื่น: <b>Argyll Robertson pupil (neurosyphilis), Adie tonic pupil</b>, diabetic autonomic neuropathy",
+   "Pineal region tumor: germ cell tumor (<b>germinoma พบมากสุด</b>, nongerminomatous GCT), pineal parenchymal tumor (pineocytoma, pineoblastoma), glioma, meningioma · <b>germinoma ไวต่อรังสีมาก</b>",
+   "ตรวจ: <b>MRI brain + whole spine</b> (ดู CSF seeding) · tumor marker <b>AFP และ β-hCG ใน serum และ CSF</b> · CSF cytology — marker สูงชัดวินิจฉัย NGGCT ได้<b>โดยไม่ต้อง biopsy</b>",
+   "Hydrocephalus จากก้อน → <b>endoscopic third ventriculostomy (ETV)</b> พร้อมเก็บ CSF และ biopsy ในครั้งเดียว · <b>germinoma → radiotherapy ± chemotherapy</b> · NGGCT → chemotherapy + radiotherapy ± ผ่าตัดส่วนที่เหลือ · <b>pineocytoma → ผ่าตัด</b>"
   ],
-  "opinion": "เห็นด้วยกับคีย์ A (ไฟล์ Key 76C ลายมือ ICP↑, Parinaud syndrome และกด superior cerebellar peduncle) ความมั่นใจสูง — light–near dissociation เป็นตัวชี้ตำแหน่ง dorsal midbrain ซึ่งช้อยอื่นไม่ทำ · คำว่า \"pinealoma\" เป็นชื่อเดิม WHO CNS5 (2021) แยกเป็น germ cell tumor และ pineal parenchymal tumor แต่ไม่เปลี่ยนคำตอบ",
+  "opinion": "เห็นด้วยกับคีย์ A (ไฟล์ Key 76C ลายมือ ICP↑, Parinaud syndrome และกด superior cerebellar peduncle) <b>ความมั่นใจสูง</b> — light–near dissociation เป็น<b>ตัวชี้ตำแหน่ง dorsal midbrain</b> ซึ่งช้อยอื่นไม่ทำ · คำว่า <b>\"pinealoma\" เป็นชื่อเดิม</b> WHO CNS5 (2021) แยกเป็น germ cell tumor และ pineal parenchymal tumor แต่ไม่เปลี่ยนคำตอบ",
   "variants": [
-   "วัยรุ่นชายมองขึ้นไม่ได้ ปัสสาวะมาก (diabetes insipidus) MRI พบก้อนที่ pineal และ suprasellar พร้อมกัน β-hCG สูงเล็กน้อย AFP ปกติ → germinoma → radiotherapy ± chemo ไม่ต้องผ่าตัดเอาออก",
-   "ผู้ป่วยก้อน pineal มี hydrocephalus ซึมลง → endoscopic third ventriculostomy พร้อมเก็บ CSF ส่ง marker/cytology และ biopsy",
-   "ก้อน pineal AFP สูงมาก → nongerminomatous germ cell tumor (เช่น yolk sac tumor) → chemotherapy ก่อนแล้วผ่าตัดส่วนที่เหลือ",
-   "เด็กที่ใส่ VP shunt มาด้วยปวดศีรษะ อาเจียน ตามองลงต่ำแบบ setting-sun มองขึ้นไม่ได้ → shunt malfunction ทำ dorsal midbrain syndrome → CT/shunt series และแก้ shunt ด่วน"
+   "วัยรุ่นชายมองขึ้นไม่ได้ ปัสสาวะมาก (diabetes insipidus) MRI พบก้อนที่ pineal และ suprasellar พร้อมกัน β-hCG สูงเล็กน้อย AFP ปกติ → <b>germinoma</b> → <b>radiotherapy ± chemo ไม่ต้องผ่าตัดเอาออก</b>",
+   "ผู้ป่วยก้อน pineal มี hydrocephalus ซึมลง → <b>endoscopic third ventriculostomy</b> พร้อมเก็บ CSF <b>ส่ง marker/cytology และ biopsy</b>",
+   "ก้อน pineal AFP สูงมาก → <b>nongerminomatous germ cell tumor</b> (เช่น yolk sac tumor) → <b>chemotherapy ก่อนแล้วผ่าตัดส่วนที่เหลือ</b>",
+   "เด็กที่ใส่ VP shunt มาด้วยปวดศีรษะ อาเจียน ตามองลงต่ำแบบ setting-sun มองขึ้นไม่ได้ → <b>shunt malfunction ทำ dorsal midbrain syndrome</b> → <b>CT/shunt series และแก้ shunt ด่วน</b>"
   ]
  },
  "MDCU76|RoC|Neuro 7": {
-  "trap": "ตอบ CT with contrast เพราะคิดว่าฉีดสีแล้วจะเห็นหลอดเลือดพอ หรือตอบ biopsy เพราะเห็นก้อนมีหินปูน — รอยโรคที่สงสัยหลอดเลือดผิดปกติ การเจาะชิ้นเนื้อเสี่ยงเลือดออกรุนแรง ต้องดูทั้งเนื้อสมองและหลอดเลือดด้วย MRI + MRA ก่อน แล้วยืนยันด้วย DSA · EEG ช่วยเรื่องชนิดชักแต่ไม่บอกว่ารอยโรคคืออะไร",
+  "trap": "<b>ตอบ CT with contrast</b> เพราะคิดว่าฉีดสีแล้วจะเห็นหลอดเลือดพอ หรือตอบ biopsy เพราะเห็นก้อนมีหินปูน — รอยโรคที่สงสัยหลอดเลือดผิดปกติ <b>การเจาะชิ้นเนื้อเสี่ยงเลือดออกรุนแรง</b> ต้องดูทั้งเนื้อสมองและหลอดเลือดด้วย <b>MRI + MRA ก่อน แล้วยืนยันด้วย DSA</b> · EEG ช่วยเรื่องชนิดชักแต่<b>ไม่บอกว่ารอยโรคคืออะไร</b>",
   "summary": [
-   "แกน: ชักครั้งใหม่ในผู้ใหญ่ที่ CT พบรอยโรคมีหินปูนและสงสัยหลอดเลือดผิดปกติ → ต้องการภาพที่แยกชนิดรอยโรคได้ = MRI (+ SWI/GRE) ร่วม MRA ในครั้งเดียว ไม่มีรังสี ไม่ต้องใช้ iodine",
-   "DDx หินปูนในเนื้อสมองของผู้ใหญ่ที่ชัก: AVM, cavernous malformation, oligodendroglioma (frontal lobe, หินปูนหยาบ), meningioma, ganglioglioma, การติดเชื้อเก่า (neurocysticercosis, TB granuloma, toxoplasma)",
-   "AVM บน MRI: flow void คดเคี้ยวเป็นกลุ่ม (nidus) มี feeding artery และ draining vein โต ไม่มีเนื้อสมองปกติในก้อน · อาการนำ: เลือดออก (มากสุด) &gt; ชัก &gt; ปวดศีรษะ &gt; focal deficit",
-   "Cavernous malformation: angiographically occult (DSA ปกติ) · MRI popcorn ไส้หลายสี วงดำ hemosiderin ชัดใน SWI/GRE · อาจมีหลายก้อน (familial CCM)",
-   "DSA ยังเป็น gold standard ของ AVM: เห็นการไหลแบบ dynamic, aneurysm ที่ feeder/intranidal, venous drainage — ใช้วางแผนรักษาและทำ embolization ในครั้งเดียวได้",
-   "Spetzler–Martin: ขนาด (&lt; 3 cm = 1, 3–6 = 2, &gt; 6 = 3) + eloquent cortex (1) + deep venous drainage (1) · เกรด I–II มักผ่าตัด · III พิจารณารายบุคคล · IV–V ที่ยังไม่แตกมักไม่ผ่าตัด (หลัง ARUBA)"
+   "แกน: ชักครั้งใหม่ในผู้ใหญ่ที่ CT พบรอยโรคมีหินปูนและ<b>สงสัยหลอดเลือดผิดปกติ</b> → ต้องการภาพที่แยกชนิดรอยโรคได้ = <b>MRI (+ SWI/GRE) ร่วม MRA</b> ในครั้งเดียว <b>ไม่มีรังสี ไม่ต้องใช้ iodine</b>",
+   "DDx หินปูนในเนื้อสมองของผู้ใหญ่ที่ชัก: <b>AVM, cavernous malformation, oligodendroglioma</b> (frontal lobe, หินปูนหยาบ), meningioma, ganglioglioma, <b>การติดเชื้อเก่า (neurocysticercosis, TB granuloma, toxoplasma)</b>",
+   "AVM บน MRI: <b>flow void คดเคี้ยวเป็นกลุ่ม (nidus)</b> มี <b>feeding artery และ draining vein โต</b> ไม่มีเนื้อสมองปกติในก้อน · อาการนำ: <b>เลือดออก (มากสุด)</b> &gt; ชัก &gt; ปวดศีรษะ &gt; focal deficit",
+   "Cavernous malformation: <b>angiographically occult (DSA ปกติ)</b> · MRI <b>popcorn ไส้หลายสี วงดำ hemosiderin</b> ชัดใน SWI/GRE · อาจมีหลายก้อน (familial CCM)",
+   "<b>DSA ยังเป็น gold standard ของ AVM</b>: เห็นการไหลแบบ dynamic, aneurysm ที่ feeder/intranidal, venous drainage — ใช้วางแผนรักษาและ<b>ทำ embolization ในครั้งเดียวได้</b>",
+   "Spetzler–Martin: ขนาด (<b>&lt; 3 cm = 1, 3–6 = 2, &gt; 6 = 3</b>) + eloquent cortex (1) + deep venous drainage (1) · <b>เกรด I–II มักผ่าตัด</b> · III พิจารณารายบุคคล · <b>IV–V ที่ยังไม่แตกมักไม่ผ่าตัด</b> (หลัง ARUBA)"
   ],
   "variants": [
-   "MRI พบรอยโรคกลมขอบเป็นวงดำ (hemosiderin rim) ไส้เป็นจุดหลายสีแบบ popcorn angiogram ปกติ → cavernous malformation → ผ่าตัดเมื่อชักคุมยากหรือเลือดออกซ้ำในตำแหน่งที่เข้าถึงได้",
-   "ผู้ใหญ่ชักเรื้อรัง MRI พบก้อนที่ frontal มีหินปูนหยาบ enhance เล็กน้อย → oligodendroglioma → ผ่าตัด + ตรวจ IDH และ 1p/19q codeletion",
-   "MRA พบ nidus 2.5 cm ที่ non-eloquent cortex ระบายสู่ superficial vein → Spetzler–Martin I → ผ่าตัด (หลังทำ DSA)",
-   "ผู้ใหญ่ชักครั้งแรก CT พบหินปูนเป็นจุดเล็กหลายจุดกระจายทั้งสองซีก MRI บางจุดเป็น cyst มี scolex → neurocysticercosis → ยากันชัก ± albendazole ร่วม steroid ตามระยะของ cyst"
+   "MRI พบรอยโรคกลมขอบเป็นวงดำ (hemosiderin rim) ไส้เป็นจุดหลายสีแบบ popcorn angiogram ปกติ → <b>cavernous malformation</b> → <b>ผ่าตัดเมื่อชักคุมยากหรือเลือดออกซ้ำในตำแหน่งที่เข้าถึงได้</b>",
+   "ผู้ใหญ่ชักเรื้อรัง MRI พบก้อนที่ frontal มีหินปูนหยาบ enhance เล็กน้อย → <b>oligodendroglioma</b> → <b>ผ่าตัด + ตรวจ IDH และ 1p/19q codeletion</b>",
+   "MRA พบ nidus 2.5 cm ที่ non-eloquent cortex ระบายสู่ superficial vein → <b>Spetzler–Martin I</b> → <b>ผ่าตัด</b> (หลังทำ DSA)",
+   "ผู้ใหญ่ชักครั้งแรก CT พบหินปูนเป็นจุดเล็กหลายจุดกระจายทั้งสองซีก MRI บางจุดเป็น cyst มี scolex → <b>neurocysticercosis</b> → <b>ยากันชัก ± albendazole ร่วม steroid ตามระยะของ cyst</b>"
   ]
  },
  "MDCU76|RoC|Neuro 8": {
   "summary": [
-   "แกน: ภาพหลังทำ clip/coil ที่ circle of Willis = ผู้ป่วยมี saccular (berry) aneurysm ซึ่งอาการนำที่พบบ่อยที่สุดคือแตกเป็น aneurysmal SAH (non-traumatic SAH ราว 85% มาจาก aneurysm)",
-   "ตำแหน่ง: anterior circulation ราว 85–90% — AComm (บ่อยสุด), PComm, MCA bifurcation · posterior circulation (basilar tip) ราว 10% · มีหลายก้อนพบราว 15–20%",
-   "ปัจจัยเสี่ยง: สูบบุหรี่ ความดันสูง ดื่มสุราหนัก เพศหญิง ประวัติครอบครัว (ญาติสายตรง ≥ 2 คน), ADPKD, Ehlers–Danlos type IV, coarctation of aorta",
-   "อาการ: thunderclap headache (worst headache of life) คอแข็ง อาเจียน หมดสติชั่วขณะ ± sentinel headache ก่อนหน้า · PComm aneurysm กด CN III → ptosis รูม่านตาโต · ประเมินด้วย Hunt–Hess/WFNS และ modified Fisher",
-   "รักษา: secure aneurysm เร็ว (ภายใน 24–72 ชม.) ด้วย endovascular coiling หรือ microsurgical clipping (ISAT: coil ผลดีกว่าในรายที่ทำได้ทั้งสองวิธี) · ก่อนรักษาคุมความดันเพื่อลด rebleeding",
-   "หลัง SAH: nimodipine 21 วัน · รักษา euvolemia · เฝ้าระวัง DCI วันที่ 4–14 ด้วย neuro exam/TCD · hydrocephalus → EVD · hyponatremia ห้าม fluid restriction เพราะเพิ่ม DCI"
+   "แกน: ภาพหลังทำ clip/coil ที่ circle of Willis = ผู้ป่วยมี <b>saccular (berry) aneurysm</b> ซึ่งอาการนำที่พบบ่อยที่สุดคือแตกเป็น aneurysmal SAH (<b>non-traumatic SAH ราว 85% มาจาก aneurysm</b>)",
+   "ตำแหน่ง: <b>anterior circulation ราว 85–90%</b> — <b>AComm (บ่อยสุด)</b>, PComm, MCA bifurcation · posterior circulation (basilar tip) ราว 10% · <b>มีหลายก้อนพบราว 15–20%</b>",
+   "ปัจจัยเสี่ยง: <b>สูบบุหรี่ ความดันสูง</b> ดื่มสุราหนัก เพศหญิง ประวัติครอบครัว (<b>ญาติสายตรง ≥ 2 คน</b>), <b>ADPKD, Ehlers–Danlos type IV</b>, coarctation of aorta",
+   "อาการ: <b>thunderclap headache (worst headache of life)</b> คอแข็ง อาเจียน หมดสติชั่วขณะ ± sentinel headache ก่อนหน้า · PComm aneurysm <b>กด CN III → ptosis รูม่านตาโต</b> · ประเมินด้วย <b>Hunt–Hess/WFNS</b> และ modified Fisher",
+   "รักษา: secure aneurysm เร็ว (<b>ภายใน 24–72 ชม.</b>) ด้วย <b>endovascular coiling หรือ microsurgical clipping</b> (ISAT: coil ผลดีกว่าในรายที่ทำได้ทั้งสองวิธี) · ก่อนรักษา<b>คุมความดันเพื่อลด rebleeding</b>",
+   "หลัง SAH: <b>nimodipine 21 วัน</b> · รักษา euvolemia · เฝ้าระวัง <b>DCI วันที่ 4–14</b> ด้วย neuro exam/TCD · hydrocephalus → EVD · hyponatremia <b>ห้าม fluid restriction เพราะเพิ่ม DCI</b>"
   ],
   "variants": [
-   "หญิงปวดศีรษะรุนแรงที่สุดในชีวิตทันทีขณะยกของ คอแข็ง CT พบเลือดใน basal cisterns → aneurysmal SAH → CTA หา aneurysm แล้ว coil/clip เร็ว",
-   "ผู้ป่วย ADPKD มีพี่น้อง 2 คนเคยเป็น SAH → คัดกรอง aneurysm ด้วย MRA",
-   "หลัง SAH วันที่ 3 ซึมลง CT พบ ventricle โต → acute hydrocephalus → EVD",
-   "ผู้ป่วยปวดศีรษะทันทีแล้วหนังตาซ้ายตก รูม่านตาซ้ายโต ตาซ้ายมองออกด้านนอกล่าง → CN III palsy จาก PComm aneurysm ที่ขยายหรือแตก → CTA ด่วนและรักษา aneurysm"
+   "หญิงปวดศีรษะรุนแรงที่สุดในชีวิตทันทีขณะยกของ คอแข็ง CT พบเลือดใน basal cisterns → <b>aneurysmal SAH</b> → <b>CTA หา aneurysm แล้ว coil/clip เร็ว</b>",
+   "ผู้ป่วย ADPKD มีพี่น้อง 2 คนเคยเป็น SAH → <b>คัดกรอง aneurysm ด้วย MRA</b>",
+   "หลัง SAH วันที่ 3 ซึมลง CT พบ ventricle โต → <b>acute hydrocephalus</b> → <b>EVD</b>",
+   "ผู้ป่วยปวดศีรษะทันทีแล้วหนังตาซ้ายตก รูม่านตาซ้ายโต ตาซ้ายมองออกด้านนอกล่าง → <b>CN III palsy จาก PComm aneurysm ที่ขยายหรือแตก</b> → <b>CTA ด่วนและรักษา aneurysm</b>"
   ]
  },
  "MDCU76|RoC|Uro 1": {
-  "trap": "เห็น IPSS 22 (อาการรุนแรง) แล้วคิดว่าต้อง TURP ทันที หรือให้ 5-ARI เพราะเป็นยา BPH เหมือนกัน — คะแนนอาการบอกความรำคาญ ไม่ใช่ข้อบ่งชี้ผ่าตัด ผ่าตัดเมื่อยาไม่ได้ผลหรือมีภาวะแทรกซ้อน · 5-ARI ได้ผลเฉพาะต่อม &gt; 30–40 mL และใช้เวลา 3–6 เดือน ต่อมโตเล็กน้อย PSA 1 จึงควรเริ่ม alpha-blocker",
-  "opinion": "เห็นด้วยกับคีย์ A (ไฟล์ Key 76C กากบาท a) ความมั่นใจสูง — AUA BPH Guideline 2021 (แก้ไข 2023) และ EAU Non-neurogenic Male LUTS 2024 ให้ alpha-blocker เป็นยาแรกในชายที่ LUTS ปานกลาง–รุนแรงและรำคาญ · 5-ARI สงวนไว้สำหรับต่อม &gt; 30–40 mL หรือ PSA &gt; 1.5 ไม่ต่างจากคีย์",
+  "trap": "เห็น IPSS 22 (อาการรุนแรง) แล้ว<b>คิดว่าต้อง TURP ทันที</b> หรือให้ 5-ARI เพราะเป็นยา BPH เหมือนกัน — <b>คะแนนอาการบอกความรำคาญ ไม่ใช่ข้อบ่งชี้ผ่าตัด</b> ผ่าตัดเมื่อยาไม่ได้ผลหรือมีภาวะแทรกซ้อน · <b>5-ARI ได้ผลเฉพาะต่อม &gt; 30–40 mL</b> และใช้เวลา 3–6 เดือน ต่อมโตเล็กน้อย PSA 1 จึงควร<b>เริ่ม alpha-blocker</b>",
+  "opinion": "เห็นด้วยกับคีย์ A (ไฟล์ Key 76C กากบาท a) <b>ความมั่นใจสูง</b> — AUA BPH Guideline 2021 (แก้ไข 2023) และ EAU Non-neurogenic Male LUTS 2024 ให้ <b>alpha-blocker เป็นยาแรก</b>ในชายที่ LUTS ปานกลาง–รุนแรงและรำคาญ · 5-ARI สงวนไว้สำหรับ<b>ต่อม &gt; 30–40 mL หรือ PSA &gt; 1.5</b> ไม่ต่างจากคีย์",
   "variants": [
-   "ชาย 70 ปี IPSS 20 ต่อม 70 mL PSA 4 (ประเมินแล้วไม่พบมะเร็ง) → alpha-blocker + 5-ARI",
-   "ชายกิน tamsulosin มีนัดผ่าตัดต้อกระจก → แจ้งจักษุแพทย์ล่วงหน้า (intraoperative floppy iris syndrome)",
-   "ชาย BPH กินยาแก้หวัดที่มี pseudoephedrine แล้วปัสสาวะไม่ออก → ใส่สายสวน + alpha-blocker แล้ว trial without catheter",
-   "ชาย 65 ปี กินยา BPH ครบแต่ปัสสาวะไม่ออกซ้ำ 2 ครั้ง ถอดสายสวนไม่สำเร็จ ต่อม 50 mL → refractory retention = ข้อบ่งชี้ผ่าตัด → TURP หรือ HoLEP"
+   "ชาย 70 ปี IPSS 20 ต่อม 70 mL PSA 4 (ประเมินแล้วไม่พบมะเร็ง) → <b>alpha-blocker + 5-ARI</b>",
+   "ชายกิน tamsulosin มีนัดผ่าตัดต้อกระจก → <b>แจ้งจักษุแพทย์ล่วงหน้า</b> (intraoperative floppy iris syndrome)",
+   "ชาย BPH กินยาแก้หวัดที่มี pseudoephedrine แล้วปัสสาวะไม่ออก → <b>ใส่สายสวน + alpha-blocker แล้ว trial without catheter</b>",
+   "ชาย 65 ปี กินยา BPH ครบแต่ปัสสาวะไม่ออกซ้ำ 2 ครั้ง ถอดสายสวนไม่สำเร็จ ต่อม 50 mL → <b>refractory retention = ข้อบ่งชี้ผ่าตัด</b> → <b>TURP หรือ HoLEP</b>"
   ]
  },
  "MDCU76|RoC|Uro 2": {
-  "interp": "ชายมี LUTS (IPSS 22) และ PSA 8 ng/mL ซึ่งสูงกว่าเกณฑ์ (ราว 4 ng/mL) → ต้องประเมินมะเร็งต่อมลูกหมากเพิ่ม ไม่ใช่แค่รักษา BPH · คำถามระบุ \"ตามแนวทางปัจจุบัน\" จึงถามขั้นตอนก่อนตัดสินใจเจาะชิ้นเนื้อ ซึ่งเปลี่ยนจาก TRUS biopsy ทันทีมาเป็น MRI ก่อน",
-  "trap": "ตอบ biopsy ทันทีเพราะตำราเก่าและคีย์ชุด 76A ใช้ TRUS biopsy เป็นขั้นต่อไป หรือตอบ alpha-blocker แล้วตรวจ PSA ปีหน้าเพราะเห็น IPSS สูงจนคิดว่า PSA สูงจาก BPH — PSA 8 ต้องประเมินมะเร็งเสมอ และแนวทางปัจจุบันให้ mpMRI ก่อน biopsy เพื่อทำ targeted biopsy และเลี่ยง biopsy ที่ไม่จำเป็น",
+  "interp": "ชายมี LUTS (IPSS 22) และ <b>PSA 8 ng/mL ซึ่งสูงกว่าเกณฑ์ (ราว 4 ng/mL)</b> → ต้องประเมินมะเร็งต่อมลูกหมากเพิ่ม ไม่ใช่แค่รักษา BPH · คำถามระบุ <b>\"ตามแนวทางปัจจุบัน\"</b> จึงถามขั้นตอนก่อนตัดสินใจเจาะชิ้นเนื้อ ซึ่ง<b>เปลี่ยนจาก TRUS biopsy ทันทีมาเป็น MRI ก่อน</b>",
+  "trap": "<b>ตอบ biopsy ทันทีเพราะตำราเก่า</b>และคีย์ชุด 76A ใช้ TRUS biopsy เป็นขั้นต่อไป หรือตอบ alpha-blocker แล้วตรวจ PSA ปีหน้าเพราะเห็น IPSS สูงจน<b>คิดว่า PSA สูงจาก BPH</b> — PSA 8 ต้องประเมินมะเร็งเสมอ และแนวทางปัจจุบันให้ <b>mpMRI ก่อน biopsy</b> เพื่อทำ targeted biopsy และเลี่ยง biopsy ที่ไม่จำเป็น",
   "variants": [
-   "MRI ได้ PI-RADS 2, PSA density 0.08 → ไม่ biopsy, ติดตาม PSA",
-   "Biopsy พบ ISUP 4, PSA 25 → staging ด้วย PSMA PET (หรือ CT + bone scan)",
-   "ชายกิน finasteride มา 1 ปี PSA 3 → เทียบเท่า PSA 6 ต้องประเมินต่อ",
-   "MRI ได้ PI-RADS 5 รอยโรค 1.5 cm ที่ peripheral zone ซ้าย → MRI-targeted biopsy (นิยมทาง transperineal เพราะลดการติดเชื้อหลังเจาะ) ร่วม systematic biopsy เพื่อไม่พลาดมะเร็งนอกรอยโรค"
+   "MRI ได้ PI-RADS 2, PSA density 0.08 → <b>ไม่ biopsy, ติดตาม PSA</b>",
+   "Biopsy พบ ISUP 4, PSA 25 → <b>staging ด้วย PSMA PET</b> (หรือ CT + bone scan)",
+   "ชายกิน finasteride มา 1 ปี PSA 3 → <b>เทียบเท่า PSA 6 ต้องประเมินต่อ</b>",
+   "MRI ได้ PI-RADS 5 รอยโรค 1.5 cm ที่ peripheral zone ซ้าย → <b>MRI-targeted biopsy</b> (นิยมทาง transperineal เพราะลดการติดเชื้อหลังเจาะ) ร่วม systematic biopsy เพื่อไม่พลาดมะเร็งนอกรอยโรค"
   ]
  },
  "MDCU76|RoC|Uro 3": {
-  "why": "<b>Emphysematous cystitis</b> คือการติดเชื้อของผนังกระเพาะปัสสาวะที่เชื้อ facultative anaerobe (<i>E. coli</i> มากสุด, <i>Klebsiella pneumoniae</i>, Enterobacter) หมัก glucose ในเนื้อเยื่อได้ CO₂ และ hydrogen สะสมเป็นฟองในผนัง · ปัจจัยหลักคือ <b>เบาหวาน</b> (ราว 2/3 ของผู้ป่วย) ร่วม glucose ในเนื้อเยื่อสูง เลือดเลี้ยงไม่ดี และภูมิคุ้มกันบกพร่อง พบบ่อยในหญิงสูงอายุ ผู้ใส่สายสวน หรือมี bladder outlet obstruction · อาการไม่จำเพาะ ตั้งแต่ไม่มีอาการถึงปวดท้องน้อย ปัสสาวะแสบ และ pneumaturia · <b>CT</b> ไวที่สุด เห็นลมเป็นวงหรือลูกปัดในผนัง (beaded/cobblestone) และบอกว่าลามถึงไตหรือไม่ · รักษาส่วนใหญ่ด้วยยาปฏิชีวนะ + ระบายกระเพาะปัสสาวะด้วย Foley + คุมน้ำตาล ผ่าตัดน้อยมาก · ตรงคีย์ Key 76C กากบาท a ลายมือ <b>\"air around bladder\"</b>",
+  "why": "Emphysematous cystitis คือ<b>การติดเชื้อของผนังกระเพาะปัสสาวะ</b>ที่เชื้อ facultative anaerobe (<i>E. coli</i> มากสุด, <i>Klebsiella pneumoniae</i>, Enterobacter) <b>หมัก glucose ในเนื้อเยื่อได้ CO₂ และ hydrogen</b> สะสมเป็นฟองในผนัง · ปัจจัยหลักคือ <b>เบาหวาน (ราว 2/3 ของผู้ป่วย)</b> ร่วม glucose ในเนื้อเยื่อสูง เลือดเลี้ยงไม่ดี และภูมิคุ้มกันบกพร่อง พบบ่อยในหญิงสูงอายุ ผู้ใส่สายสวน หรือมี bladder outlet obstruction · อาการไม่จำเพาะ ตั้งแต่ไม่มีอาการถึงปวดท้องน้อย ปัสสาวะแสบ และ pneumaturia · CT ไวที่สุด <b>เห็นลมเป็นวงหรือลูกปัดในผนัง</b> (beaded/cobblestone) และบอกว่าลามถึงไตหรือไม่ · รักษาส่วนใหญ่ด้วย<b>ยาปฏิชีวนะ + ระบายกระเพาะปัสสาวะด้วย Foley + คุมน้ำตาล</b> ผ่าตัดน้อยมาก · ตรงคีย์ Key 76C กากบาท a ลายมือ <b>\"air around bladder\"</b>",
   "summary": [
-   "แกน: ลมในผนังกระเพาะปัสสาวะ (ไม่ใช่แค่ในโพรง) ในผู้ป่วยเบาหวาน = emphysematous cystitis — เชื้อหมัก glucose สร้างก๊าซในเนื้อเยื่อ เห็นเป็นลูกปัดโค้งตามผนังบน CT",
-   "เชื้อ: E. coli (มากสุด) &gt; Klebsiella &gt; Enterobacter, Proteus · ปัจจัยเสี่ยง: เบาหวานคุมไม่ดี (ราว 2/3), หญิงสูงอายุ, bladder outlet obstruction, neurogenic bladder, สายสวนค้าง, ภูมิต่ำ",
-   "ภาพ: KUB อาจเห็นวงลมรอบกระเพาะปัสสาวะ · CT ไวและจำเพาะที่สุด แยกลมในผนังกับในโพรง และดูการลามขึ้นไป emphysematous pyelonephritis",
-   "รักษา emphysematous cystitis: ยาปฏิชีวนะตามผลเพาะเชื้อ + Foley ระบาย + คุมน้ำตาล · ผ่าตัด (debridement, cystectomy) เฉพาะผนังเนื้อตายหรือไม่ตอบสนอง · อัตราตายรวมราว 7%",
-   "Emphysematous pyelonephritis (Huang–Tseng class 1–4): ลมใน collecting system/parenchyma/perirenal · class 1–2 → ยา + PCD/stent · class 3–4 ที่มีปัจจัยเสี่ยงหลายข้อ (ช็อก ไตวาย เกล็ดเลือดต่ำ ซึม) หรือไม่ดีขึ้น → nephrectomy",
-   "ลมในโพรงกระเพาะปัสสาวะอย่างเดียว ผนังปกติ: หลังใส่สายสวน/cystoscopy (พบบ่อย ไม่ต้องรักษา) หรือ colovesical fistula จาก diverticulitis/มะเร็ง/Crohn (pneumaturia, fecaluria, UTI ซ้ำหลายเชื้อ)"
+   "แกน: <b>ลมในผนังกระเพาะปัสสาวะ (ไม่ใช่แค่ในโพรง)</b> ในผู้ป่วยเบาหวาน = emphysematous cystitis — <b>เชื้อหมัก glucose สร้างก๊าซในเนื้อเยื่อ</b> เห็นเป็นลูกปัดโค้งตามผนังบน CT",
+   "เชื้อ: <b>E. coli (มากสุด)</b> &gt; Klebsiella &gt; Enterobacter, Proteus · ปัจจัยเสี่ยง: <b>เบาหวานคุมไม่ดี (ราว 2/3)</b>, หญิงสูงอายุ, <b>bladder outlet obstruction</b>, neurogenic bladder, สายสวนค้าง, ภูมิต่ำ",
+   "ภาพ: KUB อาจเห็นวงลมรอบกระเพาะปัสสาวะ · <b>CT ไวและจำเพาะที่สุด</b> <b>แยกลมในผนังกับในโพรง</b> และดูการลามขึ้นไป emphysematous pyelonephritis",
+   "รักษา emphysematous cystitis: <b>ยาปฏิชีวนะตามผลเพาะเชื้อ + Foley ระบาย + คุมน้ำตาล</b> · ผ่าตัด (debridement, cystectomy) <b>เฉพาะผนังเนื้อตายหรือไม่ตอบสนอง</b> · อัตราตายรวมราว 7%",
+   "Emphysematous pyelonephritis (Huang–Tseng class 1–4): ลมใน collecting system/parenchyma/perirenal · <b>class 1–2 → ยา + PCD/stent</b> · <b>class 3–4 ที่มีปัจจัยเสี่ยงหลายข้อ</b> (ช็อก ไตวาย เกล็ดเลือดต่ำ ซึม) หรือไม่ดีขึ้น → <b>nephrectomy</b>",
+   "ลมในโพรงกระเพาะปัสสาวะอย่างเดียว ผนังปกติ: <b>หลังใส่สายสวน/cystoscopy (พบบ่อย ไม่ต้องรักษา)</b> หรือ <b>colovesical fistula</b> จาก diverticulitis/มะเร็ง/Crohn (<b>pneumaturia, fecaluria, UTI ซ้ำหลายเชื้อ</b>)"
   ],
-  "opinion": "เห็นด้วยกับคีย์ A (ไฟล์ Key 76C ลายมือ air around bladder) ความมั่นใจสูง — ลมเป็นลูกปัดตามผนังในหญิงเบาหวานเป็นภาพเฉพาะ ช้อยอื่นไม่ทำให้เกิดลมในผนัง · Campbell-Walsh-Wein 12th ed. (2020) ยังใช้ยาปฏิชีวนะร่วมระบายเป็นหลัก ไม่ต่างจากคีย์",
+  "opinion": "เห็นด้วยกับคีย์ A (ไฟล์ Key 76C ลายมือ air around bladder) <b>ความมั่นใจสูง</b> — <b>ลมเป็นลูกปัดตามผนังในหญิงเบาหวานเป็นภาพเฉพาะ</b> ช้อยอื่นไม่ทำให้เกิดลมในผนัง · Campbell-Walsh-Wein 12th ed. (2020) ยังใช้ยาปฏิชีวนะร่วมระบายเป็นหลัก ไม่ต่างจากคีย์",
   "variants": [
-   "หญิงเบาหวานไข้สูง ช็อก CT พบลมในเนื้อไตและรอบไต → emphysematous pyelonephritis → resuscitate + ยาปฏิชีวนะ + ระบาย (PCD/stent) → nephrectomy ถ้าไม่ดีขึ้น",
-   "ผู้ป่วยเพิ่งใส่สายสวนปัสสาวะ CT พบลมเล็กน้อยในโพรงกระเพาะปัสสาวะ ผนังปกติ ไม่มีอาการ → ลมจากการใส่เครื่องมือ ไม่ต้องรักษา",
-   "หญิงเบาหวาน emphysematous cystitis รักษาด้วยยาและสายสวนแล้วยังแย่ลง ผนังกระเพาะปัสสาวะเนื้อตาย → ผ่าตัด debridement/cystectomy (พบน้อย)",
-   "ชายมีประวัติ diverticulitis ปัสสาวะมีลมและเศษอุจจาระปน UTI ซ้ำหลายเชื้อ CT พบลมในโพรงกระเพาะปัสสาวะ ผนัง sigmoid หนาติดกระเพาะปัสสาวะ → colovesical fistula → ผ่าตัด sigmoid ร่วมซ่อมกระเพาะปัสสาวะ"
+   "หญิงเบาหวานไข้สูง ช็อก CT พบลมในเนื้อไตและรอบไต → emphysematous pyelonephritis → <b>resuscitate + ยาปฏิชีวนะ + ระบาย</b> (PCD/stent) → <b>nephrectomy ถ้าไม่ดีขึ้น</b>",
+   "ผู้ป่วยเพิ่งใส่สายสวนปัสสาวะ CT พบลมเล็กน้อยในโพรงกระเพาะปัสสาวะ ผนังปกติ ไม่มีอาการ → <b>ลมจากการใส่เครื่องมือ ไม่ต้องรักษา</b>",
+   "หญิงเบาหวาน emphysematous cystitis รักษาด้วยยาและสายสวนแล้วยังแย่ลง ผนังกระเพาะปัสสาวะเนื้อตาย → <b>ผ่าตัด debridement/cystectomy</b> (พบน้อย)",
+   "ชายมีประวัติ diverticulitis ปัสสาวะมีลมและเศษอุจจาระปน UTI ซ้ำหลายเชื้อ CT พบลมในโพรงกระเพาะปัสสาวะ ผนัง sigmoid หนาติดกระเพาะปัสสาวะ → <b>colovesical fistula</b> → <b>ผ่าตัด sigmoid ร่วมซ่อมกระเพาะปัสสาวะ</b>"
   ]
  },
  "MDCU76|RoC|Uro 4": {
-  "opinion": "เห็นด้วยกับคีย์ C (ไฟล์ Key 76C ลายมือ \"LUTS ใน young men อาจนึกถึง urethral stricture\") ความมั่นใจสูง — ชายอายุ 35 ปีที่ลำปัสสาวะเล็กลงเรื่อย ๆ BPH ยังไม่น่าเป็น · AUA Urethral Stricture Disease Guideline 2023 ให้ยืนยันด้วย uroflow/RUG/cystoscopy ก่อนรักษา ไม่ต่างจากคีย์",
+  "opinion": "เห็นด้วยกับคีย์ C (ไฟล์ Key 76C ลายมือ \"LUTS ใน young men อาจนึกถึง urethral stricture\") <b>ความมั่นใจสูง</b> — <b>ชายอายุ 35 ปีที่ลำปัสสาวะเล็กลงเรื่อย ๆ</b> BPH ยังไม่น่าเป็น · AUA Urethral Stricture Disease Guideline 2023 ให้ยืนยันด้วย uroflow/RUG/cystoscopy ก่อนรักษา ไม่ต่างจากคีย์",
   "variants": [
-   "ชายเคยทำ DVIU 2 ครั้ง ตีบซ้ำที่ bulbar urethra ยาว 4 cm → urethroplasty ด้วย buccal mucosa graft",
-   "ชาย 45 ปี ผิวหนังขาวแข็งที่ปลายองคชาต รูเปิดท่อปัสสาวะตีบ ลำปัสสาวะเล็ก → lichen sclerosus (balanitis xerotica obliterans) — ทำ biopsy และหลีกเลี่ยงการใช้ผิวหนังอวัยวะเพศเป็น graft",
-   "ชายอายุน้อยปัสสาวะไม่ออก ใส่ Foley ติดที่ bulbar ไม่ผ่าน → suprapubic cystostomy แล้วตรวจ RUG ภายหลัง",
-   "ชาย 28 ปี ตกคร่อมราวเหล็กเมื่อ 1 ปีก่อนมีเลือดออกปลายท่อปัสสาวะ ตอนนี้ลำปัสสาวะเล็ก RUG พบตีบสั้น 1 cm ที่ bulbar urethra → stricture จากอุบัติเหตุ → excision and primary anastomosis urethroplasty (โอกาสหายสูงกว่า DVIU)"
+   "ชายเคยทำ DVIU 2 ครั้ง ตีบซ้ำที่ bulbar urethra ยาว 4 cm → <b>urethroplasty ด้วย buccal mucosa graft</b>",
+   "ชาย 45 ปี ผิวหนังขาวแข็งที่ปลายองคชาต รูเปิดท่อปัสสาวะตีบ ลำปัสสาวะเล็ก → <b>lichen sclerosus</b> (balanitis xerotica obliterans) — ทำ biopsy และหลีกเลี่ยงการใช้ผิวหนังอวัยวะเพศเป็น graft",
+   "ชายอายุน้อยปัสสาวะไม่ออก ใส่ Foley ติดที่ bulbar ไม่ผ่าน → <b>suprapubic cystostomy แล้วตรวจ RUG ภายหลัง</b>",
+   "ชาย 28 ปี ตกคร่อมราวเหล็กเมื่อ 1 ปีก่อนมีเลือดออกปลายท่อปัสสาวะ ตอนนี้ลำปัสสาวะเล็ก RUG พบตีบสั้น 1 cm ที่ bulbar urethra → <b>stricture จากอุบัติเหตุ</b> → <b>excision and primary anastomosis urethroplasty</b> (โอกาสหายสูงกว่า DVIU)"
   ]
  },
  "MDCU76|RoC|Uro 5": {
   "summary": [
-   "แกน: ข้อห้าม SWL มาจากเหตุผล 4 กลุ่ม — อันตรายต่อทารก (pregnancy), เลือดออก (bleeding diathesis ที่ยังไม่แก้, aneurysm ใกล้นิ่ว), ติดเชื้อกระจาย (UTI ที่ยังไม่รักษา), เศษนิ่วออกไม่ได้ (obstruction ปลายต่อนิ่ว) · gross hematuria เป็นอาการ ไม่ใช่ข้อห้าม",
-   "ข้อห้าม SWL (EAU): ตั้งครรภ์ · ภาวะเลือดออกง่าย/ยาต้านลิ่มเลือดที่หยุดไม่ได้ · UTI ที่ยังไม่รักษา · อุดกั้นส่วนปลายต่อนิ่ว · aneurysm ใกล้นิ่ว · โครงกระดูกผิดรูปมากหรืออ้วนมากจนเล็งเป้าไม่ได้",
-   "ภาวะเลือดออก: หยุด aspirin/clopidogrel/anticoagulant ตามระยะก่อนทำ และตรวจ coagulation · ผู้ที่ต้องกินยาต้านลิ่มเลือดต่อ → ureteroscopy ปลอดภัยกว่า SWL และ PCNL",
-   "SWL เหมาะกับนิ่วไต &lt; 2 cm (lower pole &lt; 1 cm) และนิ่วท่อไตส่วนบน · ได้ผลไม่ดีถ้า HU > 1,000, ระยะผิวถึงนิ่ว > 10 cm, นิ่วแข็ง (calcium oxalate monohydrate, brushite, cystine)",
-   "ภาวะแทรกซ้อน: hematuria ชั่วคราว (พบเกือบทุกราย), renal colic จากเศษนิ่ว, steinstrasse (เศษนิ่วเรียงอุดท่อไต), renal hematoma, urosepsis",
-   "UTI ก่อน SWL: ตรวจ urine culture ทุกราย ให้ยาตามเชื้อก่อนทำ · นิ่วอุดกั้นร่วมไข้ (obstructed infected kidney) → ระบายด้วย PCN/stent ก่อน ไม่ทำ SWL หรือ URS ในตอนนั้น"
+   "แกน: ข้อห้าม SWL มาจากเหตุผล 4 กลุ่ม — <b>อันตรายต่อทารก (pregnancy)</b>, เลือดออก (bleeding diathesis ที่ยังไม่แก้, aneurysm ใกล้นิ่ว), ติดเชื้อกระจาย (<b>UTI ที่ยังไม่รักษา</b>), <b>เศษนิ่วออกไม่ได้</b> (obstruction ปลายต่อนิ่ว) · <b>gross hematuria เป็นอาการ ไม่ใช่ข้อห้าม</b>",
+   "ข้อห้าม SWL (EAU): ตั้งครรภ์ · <b>ภาวะเลือดออกง่าย/ยาต้านลิ่มเลือดที่หยุดไม่ได้</b> · UTI ที่ยังไม่รักษา · <b>อุดกั้นส่วนปลายต่อนิ่ว</b> · <b>aneurysm ใกล้นิ่ว</b> · โครงกระดูกผิดรูปมากหรืออ้วนมากจนเล็งเป้าไม่ได้",
+   "ภาวะเลือดออก: หยุด aspirin/clopidogrel/anticoagulant ตามระยะก่อนทำ และตรวจ coagulation · ผู้ที่<b>ต้องกินยาต้านลิ่มเลือดต่อ → ureteroscopy</b> ปลอดภัยกว่า SWL และ PCNL",
+   "SWL เหมาะกับ<b>นิ่วไต &lt; 2 cm (lower pole &lt; 1 cm)</b> และนิ่วท่อไตส่วนบน · ได้ผลไม่ดีถ้า <b>HU > 1,000</b>, <b>ระยะผิวถึงนิ่ว > 10 cm</b>, นิ่วแข็ง (calcium oxalate monohydrate, brushite, cystine)",
+   "ภาวะแทรกซ้อน: <b>hematuria ชั่วคราว (พบเกือบทุกราย)</b>, renal colic จากเศษนิ่ว, <b>steinstrasse (เศษนิ่วเรียงอุดท่อไต)</b>, renal hematoma, urosepsis",
+   "UTI ก่อน SWL: <b>ตรวจ urine culture ทุกราย</b> ให้ยาตามเชื้อก่อนทำ · <b>นิ่วอุดกั้นร่วมไข้</b> (obstructed infected kidney) → <b>ระบายด้วย PCN/stent ก่อน</b> ไม่ทำ SWL หรือ URS ในตอนนั้น"
   ],
-  "opinion": "เห็นด้วยกับคีย์ D (ไฟล์ Key 76C กากบาท d ติ๊ก a, b, c ลายมือ \"ต้องเป็น bleeding tendency\" และเติมช้อย e Near arterial aneurysm) ความมั่นใจสูง — ตรงกับข้อห้าม SWL ใน EAU Urolithiasis Guidelines 2024 ที่ระบุ bleeding diathesis ไม่ใช่ hematuria",
+  "opinion": "เห็นด้วยกับคีย์ D (ไฟล์ Key 76C กากบาท d ติ๊ก a, b, c ลายมือ \"ต้องเป็น bleeding tendency\" และเติมช้อย e Near arterial aneurysm) <b>ความมั่นใจสูง</b> — ตรงกับข้อห้าม SWL ใน EAU Urolithiasis Guidelines 2024 ที่<b>ระบุ bleeding diathesis ไม่ใช่ hematuria</b>",
   "variants": [
-   "ผู้ป่วยใส่ coronary stent 2 เดือน ต้องกิน dual antiplatelet มีนิ่วไต 1.2 cm → flexible ureteroscopy แทน SWL",
-   "หลัง SWL นิ่วไต 1.8 cm มีปวดเอวและไข้ ภาพถ่ายรังสีเห็นเศษนิ่วเรียงเป็นแถวในท่อไตส่วนล่าง → steinstrasse ติดเชื้อ → ระบายด้วย PCN หรือ ureteral stent ก่อน",
-   "นิ่วไต lower pole 1.5 cm ค่า 1,300 HU → เลือก URS หรือ PCNL แทน SWL",
-   "หญิงตั้งครรภ์ 20 สัปดาห์ นิ่วท่อไตส่วนบน 8 mm ปวดไม่หายด้วยยา ไม่มีไข้ → ห้าม SWL → ใส่ ureteral stent หรือ PCN ชั่วคราว หรือทำ ureteroscopy โดยผู้ชำนาญ"
+   "ผู้ป่วยใส่ coronary stent 2 เดือน ต้องกิน dual antiplatelet มีนิ่วไต 1.2 cm → <b>flexible ureteroscopy แทน SWL</b>",
+   "หลัง SWL นิ่วไต 1.8 cm มีปวดเอวและไข้ ภาพถ่ายรังสีเห็นเศษนิ่วเรียงเป็นแถวในท่อไตส่วนล่าง → <b>steinstrasse ติดเชื้อ</b> → <b>ระบายด้วย PCN หรือ ureteral stent ก่อน</b>",
+   "นิ่วไต lower pole 1.5 cm ค่า 1,300 HU → <b>เลือก URS หรือ PCNL แทน SWL</b>",
+   "หญิงตั้งครรภ์ 20 สัปดาห์ นิ่วท่อไตส่วนบน 8 mm ปวดไม่หายด้วยยา ไม่มีไข้ → <b>ห้าม SWL</b> → ใส่ <b>ureteral stent หรือ PCN ชั่วคราว</b> หรือทำ ureteroscopy โดยผู้ชำนาญ"
   ]
  },
  "MDCU76|RoC|Colo 1": {
   "summary": [
-   "แกน: ผ่าตัดหวังหายขาดใน colon cancer = ตัด R0 ทุกจุดที่มีโรค (ลำไส้พร้อม mesentery, เนื้อเยื่อที่ลุกติดแบบ en bloc, liver metastasis ที่ตัดได้) · HIPEC ใช้เฉพาะ peritoneal metastasis ร่วม cytoreductive surgery จึงไม่ใช่ส่วนของแผนนี้",
-   "หลักผ่าตัด colon cancer: ตัดลำไส้พร้อม mesentery ตามแนวหลอดเลือด (CME/central vascular ligation) ได้ต่อมน้ำเหลือง ≥ 12 ต่อม · &lt; 12 ต่อมใน stage II ถือเป็นลักษณะเสี่ยงสูง",
-   "T4b (ลุกอวัยวะข้างเคียง) → en bloc multivisceral resection เพื่อ R0",
-   "Synchronous CRLM ที่ตัดได้: ตัดลำไส้และตับพร้อมกันหรือแยกครั้ง ± perioperative chemotherapy",
-   "Peritoneal metastasis ที่จำกัด (PCI ต่ำ) → cytoreductive surgery ให้หมดในศูนย์เฉพาะทาง · HIPEC เป็นทางเลือก ไม่ใช่มาตรฐาน",
-   "CRLM ตัดได้เมื่อได้ขอบ R0 และเนื้อตับที่เหลือ (FLR) พอ — ราว ≥ 20% ในตับปกติ ≥ 30% หลังเคมีบำบัดมาก · parenchymal-sparing/wedge ได้ผลทางมะเร็งเท่า anatomical resection และเก็บตับไว้ผ่าซ้ำได้",
-   "PRODIGE 7 (2021): CRS + HIPEC oxaliplatin ไม่เพิ่ม overall survival เทียบกับ CRS อย่างเดียว และเพิ่มภาวะแทรกซ้อนระยะหลัง · ประโยชน์หลักมาจากการตัดก้อนในช่องท้องให้หมด (CC-0)"
+   "แกน: ผ่าตัดหวังหายขาดใน colon cancer = <b>ตัด R0 ทุกจุดที่มีโรค</b> (ลำไส้พร้อม mesentery, เนื้อเยื่อที่ลุกติดแบบ en bloc, liver metastasis ที่ตัดได้) · <b>HIPEC ใช้เฉพาะ peritoneal metastasis</b> ร่วม cytoreductive surgery จึงไม่ใช่ส่วนของแผนนี้",
+   "หลักผ่าตัด colon cancer: ตัดลำไส้พร้อม mesentery ตามแนวหลอดเลือด (CME/central vascular ligation) ได้<b>ต่อมน้ำเหลือง ≥ 12 ต่อม</b> · <b>&lt; 12 ต่อมใน stage II ถือเป็นลักษณะเสี่ยงสูง</b>",
+   "T4b (ลุกอวัยวะข้างเคียง) → <b>en bloc multivisceral resection</b> เพื่อ R0",
+   "Synchronous CRLM ที่ตัดได้: <b>ตัดลำไส้และตับพร้อมกันหรือแยกครั้ง</b> ± perioperative chemotherapy",
+   "Peritoneal metastasis ที่จำกัด (<b>PCI ต่ำ</b>) → cytoreductive surgery ให้หมดในศูนย์เฉพาะทาง · <b>HIPEC เป็นทางเลือก ไม่ใช่มาตรฐาน</b>",
+   "CRLM ตัดได้เมื่อได้ขอบ R0 และเนื้อตับที่เหลือ (FLR) พอ — ราว <b>≥ 20% ในตับปกติ</b> <b>≥ 30% หลังเคมีบำบัดมาก</b> · parenchymal-sparing/wedge <b>ได้ผลทางมะเร็งเท่า anatomical resection</b> และเก็บตับไว้ผ่าซ้ำได้",
+   "PRODIGE 7 (2021): CRS + HIPEC oxaliplatin <b>ไม่เพิ่ม overall survival</b> เทียบกับ CRS อย่างเดียว และเพิ่มภาวะแทรกซ้อนระยะหลัง · ประโยชน์หลักมาจากการ<b>ตัดก้อนในช่องท้องให้หมด (CC-0)</b>"
   ],
   "variants": [
-   "มะเร็ง sigmoid ลุกติดผนังกระเพาะปัสสาวะ ไม่มีการกระจาย → sigmoidectomy + en bloc partial cystectomy",
-   "ผ่าตัดมะเร็ง ascending colon พบก้อนเล็กกระจายบนเยื่อบุช่องท้องหลายตำแหน่งห่างจากก้อนหลัก → peritoneal metastasis (stage IVc) — ส่งต่อศูนย์ประเมิน cytoreductive surgery",
-   "มะเร็ง colon stage II ผ่าตัดได้ต่อมน้ำเหลือง 8 ต่อม ทั้งหมดลบ → ถือเป็น high-risk stage II พิจารณา adjuvant chemotherapy",
-   "มะเร็ง sigmoid มี liver metastasis 6 ก้อนกระจายทั้งสองกลีบ เนื้อตับที่จะเหลือไม่พอ → systemic chemotherapy (± biologic) ก่อน แล้วประเมินซ้ำว่าเปลี่ยนเป็นตัดได้หรือไม่ (conversion therapy)"
+   "มะเร็ง sigmoid ลุกติดผนังกระเพาะปัสสาวะ ไม่มีการกระจาย → <b>sigmoidectomy + en bloc partial cystectomy</b>",
+   "ผ่าตัดมะเร็ง ascending colon พบก้อนเล็กกระจายบนเยื่อบุช่องท้องหลายตำแหน่งห่างจากก้อนหลัก → <b>peritoneal metastasis</b> (stage IVc) — ส่งต่อศูนย์ประเมิน cytoreductive surgery",
+   "มะเร็ง colon stage II ผ่าตัดได้ต่อมน้ำเหลือง 8 ต่อม ทั้งหมดลบ → <b>ถือเป็น high-risk stage II พิจารณา adjuvant chemotherapy</b>",
+   "มะเร็ง sigmoid มี liver metastasis 6 ก้อนกระจายทั้งสองกลีบ เนื้อตับที่จะเหลือไม่พอ → <b>systemic chemotherapy</b> (± biologic) ก่อน แล้วประเมินซ้ำว่าเปลี่ยนเป็นตัดได้หรือไม่ (conversion therapy)"
   ]
  },
  "MDCU76|RoC|Colo 2": {
   "summary": [
-   "แกน: gastroschisis ในห้องคลอดเน้นปกป้องลำไส้ — คลุม ตะแคง ระบายลม ให้สารน้ำ ให้ยาปฏิชีวนะ รักษาความอบอุ่น · การดันลำไส้กลับเป็นงานของศัลยแพทย์เด็กหลังทารกคงที่ ไม่ใช่การดูแลแรกคลอด",
-   "Gastroschisis: รูทางขวาของสายสะดือ ไม่มีถุงคลุม ลำไส้บวมแข็งจากสัมผัสน้ำคร่ำ · มักเป็นแม่อายุน้อย · ความผิดปกติร่วมพบน้อย ยกเว้น intestinal atresia ราว 10% (ต่างจาก omphalocele ที่มีถุงและพบ chromosomal/cardiac anomaly บ่อย)",
-   "Complex gastroschisis = มี atresia, perforation, necrosis หรือ volvulus ร่วม → พยากรณ์แย่กว่า ลำไส้สั้น",
-   "ห้องคลอด: คลุมลำไส้ (bowel bag) · นอนตะแคงประคองลำไส้ไม่ให้บิด · OG tube · สารน้ำ + ยาปฏิชีวนะ · รักษาอุณหภูมิ · ดูสีลำไส้ซ้ำ ถ้าคล้ำให้ขยายรูหรือคลายการบิดทันที",
-   "ปิดผนังหน้าท้อง: primary closure ถ้าดันได้โดยไม่ตึง หรือ silo แล้วลดทุกวันจนปิดได้ใน ~1 สัปดาห์ · ลำไส้ทำงานช้า ต้องใช้ TPN หลายสัปดาห์",
-   "สารน้ำ: ทารกเสียน้ำและความร้อนทางลำไส้ที่เปิดมาก ต้องการสารน้ำมากกว่า maintenance ปกติชัดเจนในวันแรก ติดตาม urine output และ perfusion · ยาปฏิชีวนะ broad-spectrum (เช่น ampicillin + gentamicin)",
-   "เทียบ omphalocele: มีถุงคลุม (amnion + peritoneum) สายสะดือออกจากถุง · ความผิดปกติร่วมสูง (หัวใจ, trisomy 13/18/21, Beckwith–Wiedemann) · ถุงไม่แตกไม่ต้องรีบผ่าตัด"
+   "แกน: gastroschisis ในห้องคลอดเน้นปกป้องลำไส้ — <b>คลุม ตะแคง ระบายลม ให้สารน้ำ ให้ยาปฏิชีวนะ รักษาความอบอุ่น</b> · การดันลำไส้กลับเป็น<b>งานของศัลยแพทย์เด็กหลังทารกคงที่</b> ไม่ใช่การดูแลแรกคลอด",
+   "Gastroschisis: <b>รูทางขวาของสายสะดือ ไม่มีถุงคลุม</b> ลำไส้บวมแข็งจากสัมผัสน้ำคร่ำ · มักเป็นแม่อายุน้อย · ความผิดปกติร่วมพบน้อย ยกเว้น <b>intestinal atresia ราว 10%</b> (ต่างจาก omphalocele ที่มีถุงและพบ chromosomal/cardiac anomaly บ่อย)",
+   "Complex gastroschisis = มี <b>atresia, perforation, necrosis หรือ volvulus</b> ร่วม → พยากรณ์แย่กว่า ลำไส้สั้น",
+   "ห้องคลอด: <b>คลุมลำไส้ (bowel bag)</b> · <b>นอนตะแคงประคองลำไส้ไม่ให้บิด</b> · OG tube · สารน้ำ + ยาปฏิชีวนะ · รักษาอุณหภูมิ · ดูสีลำไส้ซ้ำ <b>ถ้าคล้ำให้ขยายรูหรือคลายการบิดทันที</b>",
+   "ปิดผนังหน้าท้อง: <b>primary closure ถ้าดันได้โดยไม่ตึง</b> หรือ <b>silo แล้วลดทุกวัน</b>จนปิดได้ใน ~1 สัปดาห์ · ลำไส้ทำงานช้า ต้องใช้ <b>TPN หลายสัปดาห์</b>",
+   "สารน้ำ: ทารกเสียน้ำและความร้อนทางลำไส้ที่เปิดมาก ต้องการสารน้ำ<b>มากกว่า maintenance ปกติชัดเจนในวันแรก</b> ติดตาม urine output และ perfusion · ยาปฏิชีวนะ broad-spectrum (เช่น <b>ampicillin + gentamicin</b>)",
+   "เทียบ omphalocele: <b>มีถุงคลุม (amnion + peritoneum)</b> สายสะดือออกจากถุง · <b>ความผิดปกติร่วมสูง</b> (หัวใจ, trisomy 13/18/21, Beckwith–Wiedemann) · <b>ถุงไม่แตกไม่ต้องรีบผ่าตัด</b>"
   ],
   "variants": [
-   "ทารก gastroschisis ระหว่างรอย้าย ลำไส้ที่ออกมาเริ่มสีคล้ำ → ตรวจว่าลำไส้บิดหรือรูบีบ ปรับท่าให้ลำไส้ตั้งตรง และแจ้งศัลยแพทย์ขยายรูด่วน",
-   "ทารก gastroschisis หลังปิดท้อง ปัสสาวะออกน้อย ท้องตึง ต้องเพิ่มแรงดันเครื่องช่วยหายใจ → abdominal compartment syndrome → เปิดแผลออกแล้วใส่ silo",
-   "ทารก gastroschisis ผ่าตัดปิดแล้ว 4 สัปดาห์ยังกินไม่ได้ อาเจียนน้ำดี → นึกถึง intestinal atresia ที่ซ่อนอยู่",
-   "ทารก omphalocele ยักษ์ ถุงไม่แตก ลิ้นโต น้ำตาลในเลือดต่ำ → Beckwith–Wiedemann syndrome → ทา antiseptic ให้ถุงตกสะเก็ด (paint and wait) ปิดผนังหน้าท้องภายหลัง และคุมน้ำตาลใกล้ชิด"
+   "ทารก gastroschisis ระหว่างรอย้าย ลำไส้ที่ออกมาเริ่มสีคล้ำ → ตรวจว่าลำไส้บิดหรือรูบีบ <b>ปรับท่าให้ลำไส้ตั้งตรง</b> และ<b>แจ้งศัลยแพทย์ขยายรูด่วน</b>",
+   "ทารก gastroschisis หลังปิดท้อง ปัสสาวะออกน้อย ท้องตึง ต้องเพิ่มแรงดันเครื่องช่วยหายใจ → <b>abdominal compartment syndrome</b> → <b>เปิดแผลออกแล้วใส่ silo</b>",
+   "ทารก gastroschisis ผ่าตัดปิดแล้ว 4 สัปดาห์ยังกินไม่ได้ อาเจียนน้ำดี → <b>นึกถึง intestinal atresia ที่ซ่อนอยู่</b>",
+   "ทารก omphalocele ยักษ์ ถุงไม่แตก ลิ้นโต น้ำตาลในเลือดต่ำ → <b>Beckwith–Wiedemann syndrome</b> → <b>ทา antiseptic ให้ถุงตกสะเก็ด</b> (paint and wait) ปิดผนังหน้าท้องภายหลัง และคุมน้ำตาลใกล้ชิด"
   ]
  },
  "MDCU76|RoC|Colo 3": {
-  "interp": "มะเร็งที่ cecum ขนาด 2 cm ยังไม่มีการกระจายไกล (ผ่าตัดหวังหายขาดได้) · ถามขอบเขตการตัดลำไส้มาตรฐาน — คำตอบขึ้นกับตำแหน่งก้อนและหลอดเลือด/ต่อมน้ำเหลืองที่ระบายบริเวณนั้น ไม่ใช่ขนาดก้อน",
-  "trap": "เห็นก้อนเล็ก 2 cm แล้วตอบ cecectomy (ตัดเฉพาะส่วน) หรือตอบ extended right/subtotal เพราะคิดว่าตัดมากปลอดภัยกว่า — ขอบเขตกำหนดตามหลอดเลือดเลี้ยงและแนวต่อมน้ำเหลือง cecum ใช้ ileocolic → right hemicolectomy พอ · ตัดมากกว่านั้นไม่เพิ่มอัตรารอดแต่เพิ่มถ่ายบ่อยและภาวะแทรกซ้อน ยกเว้นมีเหตุอื่น (Lynch, synchronous tumor)",
+  "interp": "<b>มะเร็งที่ cecum ขนาด 2 cm</b> <b>ยังไม่มีการกระจายไกล</b> (ผ่าตัดหวังหายขาดได้) · ถามขอบเขตการตัดลำไส้มาตรฐาน — คำตอบขึ้นกับ<b>ตำแหน่งก้อนและหลอดเลือด/ต่อมน้ำเหลือง</b>ที่ระบายบริเวณนั้น ไม่ใช่ขนาดก้อน",
+  "trap": "<b>เห็นก้อนเล็ก 2 cm แล้วตอบ cecectomy</b> (ตัดเฉพาะส่วน) หรือตอบ extended right/subtotal เพราะคิดว่าตัดมากปลอดภัยกว่า — <b>ขอบเขตกำหนดตามหลอดเลือดเลี้ยงและแนวต่อมน้ำเหลือง</b> cecum ใช้ ileocolic → right hemicolectomy พอ · <b>ตัดมากกว่านั้นไม่เพิ่มอัตรารอด</b>แต่เพิ่มถ่ายบ่อยและภาวะแทรกซ้อน ยกเว้นมีเหตุอื่น (Lynch, synchronous tumor)",
   "summary": [
-   "แกน: ขอบเขตผ่าตัดมะเร็งลำไส้ใหญ่กำหนดด้วยหลอดเลือดเลี้ยงและต่อมน้ำเหลืองตามแนวหลอดเลือด ไม่ใช่ขนาดก้อน · cecum/ascending → right hemicolectomy ผูก ileocolic ที่ต้นกำเนิดจาก SMA",
-   "Right hemicolectomy: terminal ileum, cecum, ascending colon, hepatic flexure, proximal ⅓ transverse colon · ผูก ileocolic, right colic (ถ้ามี) และ right branch ของ middle colic",
-   "ตำแหน่ง → การผ่าตัด: cecum/ascending → right hemicolectomy · hepatic flexure/transverse ส่วนต้น–กลาง → extended right · splenic flexure/descending → left hemicolectomy · sigmoid → sigmoidectomy/high anterior resection (ผูก IMA)",
-   "ต่อมน้ำเหลือง ≥ 12 ต่อม · laparoscopic ได้ผลทางมะเร็งเท่า open ในมือผู้ชำนาญ",
-   "Lynch syndrome อายุน้อย → พิจารณา subtotal colectomy แทน segmental",
-   "หลังผ่าตัด: stage III (ต่อมบวก) → adjuvant FOLFOX/CAPOX 3–6 เดือนตามความเสี่ยง (IDEA) · stage II ที่มีลักษณะเสี่ยงสูง (T4, ต่อม &lt; 12, LVI, obstruction/perforation) → พิจารณา · ตรวจ MMR/MSI ทุกราย"
+   "แกน: ขอบเขตผ่าตัดมะเร็งลำไส้ใหญ่กำหนดด้วย<b>หลอดเลือดเลี้ยงและต่อมน้ำเหลืองตามแนวหลอดเลือด ไม่ใช่ขนาดก้อน</b> · cecum/ascending → <b>right hemicolectomy ผูก ileocolic</b> ที่ต้นกำเนิดจาก SMA",
+   "Right hemicolectomy: terminal ileum, cecum, ascending colon, hepatic flexure, <b>proximal ⅓ transverse colon</b> · ผูก <b>ileocolic, right colic (ถ้ามี) และ right branch ของ middle colic</b>",
+   "ตำแหน่ง → การผ่าตัด: <b>cecum/ascending → right hemicolectomy</b> · hepatic flexure/<b>transverse ส่วนต้น–กลาง → extended right</b> · splenic flexure/<b>descending → left hemicolectomy</b> · sigmoid → sigmoidectomy/high anterior resection (ผูก IMA)",
+   "ต่อมน้ำเหลือง <b>≥ 12 ต่อม</b> · <b>laparoscopic ได้ผลทางมะเร็งเท่า open</b> ในมือผู้ชำนาญ",
+   "Lynch syndrome อายุน้อย → พิจารณา <b>subtotal colectomy แทน segmental</b>",
+   "หลังผ่าตัด: <b>stage III (ต่อมบวก) → adjuvant FOLFOX/CAPOX 3–6 เดือน</b>ตามความเสี่ยง (IDEA) · stage II ที่มีลักษณะเสี่ยงสูง (T4, ต่อม &lt; 12, LVI, obstruction/perforation) → พิจารณา · <b>ตรวจ MMR/MSI ทุกราย</b>"
   ],
-  "opinion": "เห็นด้วยกับคีย์ A (ไฟล์ Key 76C แปะตาราง right hemicolectomy: distal ileum ถึง proximal third of transverse colon) ความมั่นใจสูง — NCCN Colon Cancer 2024 ยังกำหนดขอบเขตผ่าตัดตามหลอดเลือดและต่อมน้ำเหลือง ≥ 12 ต่อม ไม่ต่างจากคีย์",
+  "opinion": "เห็นด้วยกับคีย์ A (ไฟล์ Key 76C แปะตาราง right hemicolectomy: distal ileum ถึง proximal third of transverse colon) <b>ความมั่นใจสูง</b> — NCCN Colon Cancer 2024 ยังกำหนด<b>ขอบเขตผ่าตัดตามหลอดเลือดและต่อมน้ำเหลือง ≥ 12 ต่อม</b> ไม่ต่างจากคีย์",
   "variants": [
-   "มะเร็ง cecum ทำให้ลำไส้อุดตัน ผู้ป่วยคงที่ → right hemicolectomy + ต่อ ileum กับ transverse colon ได้ในครั้งเดียว",
-   "มะเร็ง sigmoid ไม่มีการกระจาย → sigmoidectomy ผูก inferior mesenteric artery เก็บต่อมน้ำเหลืองตามแนว IMA",
-   "มะเร็งที่ hepatic flexure ไม่มีการกระจาย → extended right hemicolectomy ผูก middle colic artery ทั้งเส้นร่วม ileocolic/right colic",
-   "ชาย 35 ปี มะเร็ง cecum ตรวจพบ germline MLH1 mutation (Lynch syndrome) → พิจารณา subtotal/total colectomy + ileorectal anastomosis เพื่อลดมะเร็งใหม่ในลำไส้ส่วนที่เหลือ"
+   "มะเร็ง cecum ทำให้ลำไส้อุดตัน ผู้ป่วยคงที่ → <b>right hemicolectomy + ต่อ ileum กับ transverse colon</b> ได้ในครั้งเดียว",
+   "มะเร็ง sigmoid ไม่มีการกระจาย → <b>sigmoidectomy ผูก inferior mesenteric artery</b> เก็บต่อมน้ำเหลืองตามแนว IMA",
+   "มะเร็งที่ hepatic flexure ไม่มีการกระจาย → <b>extended right hemicolectomy</b> ผูก middle colic artery ทั้งเส้นร่วม ileocolic/right colic",
+   "ชาย 35 ปี มะเร็ง cecum ตรวจพบ germline MLH1 mutation (Lynch syndrome) → พิจารณา <b>subtotal/total colectomy + ileorectal anastomosis</b> เพื่อลดมะเร็งใหม่ในลำไส้ส่วนที่เหลือ"
   ]
  },
  "MDCU76|RoC|Colo 4": {
-  "why": "MRI pelvis เป็นตัวกำหนดแผนรักษามะเร็ง rectum: ก้อนที่ลุกทะลุ mesorectal fascia เข้า prostate และ seminal vesicle = <b>cT4b</b> ซึ่งถ้าผ่าตัดทันที circumferential resection margin (CRM) มักชิดหรือผ่านมะเร็ง (R1) → local recurrence สูงและพยากรณ์แย่ · มาตรฐานจึงให้ <b>neoadjuvant therapy</b> ก่อน: long-course <b>chemoradiotherapy</b> (ราว 50 Gy ร่วม capecitabine/5-FU) หรือ <b>total neoadjuvant therapy (TNT)</b> ที่เพิ่มเคมีบำบัดครบก่อนผ่าตัด → ก้อนยุบ (downstaging) เพิ่มโอกาส R0 และลด local recurrence · จากนั้น restage ด้วย MRI ราว 8–12 สัปดาห์หลังรังสี แล้วผ่าตัด TME ร่วม en bloc multivisceral resection (เช่น ร่วมตัด prostate/seminal vesicle หรือ pelvic exenteration) ตามขอบเขตที่เหลือ · ตรงคีย์ Key 76C กากบาท b ลายมือ <b>\"CCR ก่อนค่อยผ่าเพราะเป็น T4\"</b>",
+  "why": "MRI pelvis เป็นตัวกำหนดแผนรักษามะเร็ง rectum: <b>ก้อนที่ลุกทะลุ mesorectal fascia</b> เข้า prostate และ seminal vesicle = cT4b ซึ่ง<b>ถ้าผ่าตัดทันที circumferential resection margin (CRM) มักชิดหรือผ่านมะเร็ง (R1)</b> → local recurrence สูงและพยากรณ์แย่ · มาตรฐานจึงให้ <b>neoadjuvant therapy</b> ก่อน: <b>long-course chemoradiotherapy (ราว 50 Gy ร่วม capecitabine/5-FU)</b> หรือ total neoadjuvant therapy (TNT) ที่เพิ่มเคมีบำบัดครบก่อนผ่าตัด → ก้อนยุบ (downstaging) <b>เพิ่มโอกาส R0 และลด local recurrence</b> · จากนั้น <b>restage ด้วย MRI ราว 8–12 สัปดาห์หลังรังสี</b> แล้วผ่าตัด TME ร่วม <b>en bloc multivisceral resection</b> (เช่น ร่วมตัด prostate/seminal vesicle หรือ pelvic exenteration) ตามขอบเขตที่เหลือ · ตรงคีย์ Key 76C กากบาท b ลายมือ <b>\"CCR ก่อนค่อยผ่าเพราะเป็น T4\"</b>",
   "summary": [
-   "แกน: มะเร็ง rectum cT4b (ลุกอวัยวะข้างเคียง) ที่ไม่มี metastasis → neoadjuvant CRT/TNT ก่อน แล้วผ่าตัด en bloc เพื่อ R0 — ไม่ผ่าตัดทันทีและไม่ถือว่าเป็นระยะ palliative",
-   "MRI pelvis ใน rectal cancer ดู: T stage, ระยะก้อนถึง mesorectal fascia (CRM ≤ 1 mm = threatened), EMVI, ต่อมน้ำเหลือง mesorectal และ lateral pelvic, ความสูงจาก anal verge",
-   "ข้อบ่งชี้ neoadjuvant: cT4, CRM threatened, N+, EMVI+, lateral node, ก้อนต่ำที่ต้องการเก็บหูรูด · cT1–2N0 และ cT3 ส่วนบนที่ CRM ปลอดภัย → ผ่าตัด TME ได้เลย",
-   "TNT = long-course CRT หรือ short-course RT ร่วมเคมีบำบัดครบก่อนผ่าตัด → pCR สูงขึ้น ได้รับเคมีครบกว่าให้หลังผ่าตัด",
-   "หลัง neoadjuvant: MRI + ส่องกล้องประเมินซ้ำ → ผ่าตัด TME หรือ en bloc multivisceral ตามขอบเขตที่เหลือ",
-   "Watch-and-wait: หลัง neoadjuvant ถ้า clinical complete response (ส่องกล้อง + MRI ไม่เหลือก้อน) เฝ้าติดตามใกล้ชิดแทนผ่าตัดได้ในศูนย์ที่พร้อม (OPRA) · ก้อนโตกลับราว 1/4–1/3 ส่วนใหญ่กู้ด้วยผ่าตัดได้"
+   "แกน: มะเร็ง rectum cT4b (ลุกอวัยวะข้างเคียง) ที่ไม่มี metastasis → <b>neoadjuvant CRT/TNT ก่อน แล้วผ่าตัด en bloc เพื่อ R0</b> — ไม่ผ่าตัดทันทีและ<b>ไม่ถือว่าเป็นระยะ palliative</b>",
+   "MRI pelvis ใน rectal cancer ดู: T stage, ระยะก้อนถึง mesorectal fascia (<b>CRM ≤ 1 mm = threatened</b>), <b>EMVI</b>, ต่อมน้ำเหลือง mesorectal และ lateral pelvic, <b>ความสูงจาก anal verge</b>",
+   "ข้อบ่งชี้ neoadjuvant: <b>cT4, CRM threatened, N+, EMVI+</b>, lateral node, ก้อนต่ำที่ต้องการเก็บหูรูด · <b>cT1–2N0 และ cT3 ส่วนบนที่ CRM ปลอดภัย → ผ่าตัด TME ได้เลย</b>",
+   "TNT = long-course CRT หรือ short-course RT <b>ร่วมเคมีบำบัดครบก่อนผ่าตัด</b> → <b>pCR สูงขึ้น</b> ได้รับเคมีครบกว่าให้หลังผ่าตัด",
+   "หลัง neoadjuvant: <b>MRI + ส่องกล้องประเมินซ้ำ</b> → ผ่าตัด <b>TME หรือ en bloc multivisceral</b> ตามขอบเขตที่เหลือ",
+   "Watch-and-wait: หลัง neoadjuvant ถ้า <b>clinical complete response</b> (ส่องกล้อง + MRI ไม่เหลือก้อน) <b>เฝ้าติดตามใกล้ชิดแทนผ่าตัดได้</b>ในศูนย์ที่พร้อม (OPRA) · <b>ก้อนโตกลับราว 1/4–1/3</b> ส่วนใหญ่กู้ด้วยผ่าตัดได้"
   ],
-  "opinion": "เห็นด้วยกับคีย์ B (ไฟล์ Key 76C ลายมือ \"CCR ก่อนค่อยผ่าเพราะเป็น T4\") ความมั่นใจสูง — NCCN Rectal Cancer 2024 ให้ neoadjuvant ก่อนใน cT4b · ปัจจุบันนิยม TNT (RAPIDO 2021, PRODIGE 23 2021) มากกว่า CRT อย่างเดียว ซึ่งต่อยอดจากคีย์โดยไม่ขัดกัน",
+  "opinion": "เห็นด้วยกับคีย์ B (ไฟล์ Key 76C ลายมือ \"CCR ก่อนค่อยผ่าเพราะเป็น T4\") <b>ความมั่นใจสูง</b> — NCCN Rectal Cancer 2024 <b>ให้ neoadjuvant ก่อนใน cT4b</b> · <b>ปัจจุบันนิยม TNT</b> (RAPIDO 2021, PRODIGE 23 2021) มากกว่า CRT อย่างเดียว ซึ่งต่อยอดจากคีย์โดยไม่ขัดกัน",
   "variants": [
-   "MRI พบก้อน rectum ห่าง mesorectal fascia 0.5 mm ไม่มีลุกอวัยวะ → CRM threatened → neoadjuvant ก่อนผ่าตัด",
-   "มะเร็ง rectum cT3 มี EMVI บวกและต่อม lateral pelvic โต 9 mm → neoadjuvant (TNT) แล้วประเมินต่อม lateral ซ้ำก่อนผ่าตัด",
-   "มะเร็ง rectum cT2N0 อยู่สูง 8 cm จาก anal verge CRM ปลอดภัย → low anterior resection ร่วม TME ได้เลยโดยไม่ต้อง neoadjuvant",
-   "มะเร็ง rectum cT3 ที่ 3 cm จาก anal verge ลุกหูรูดชั้นใน ผู้ป่วยอยากเก็บหูรูด → neoadjuvant ก่อนเพื่อหวังก้อนยุบพอทำ intersphincteric resection ร่วม coloanal anastomosis"
+   "MRI พบก้อน rectum ห่าง mesorectal fascia 0.5 mm ไม่มีลุกอวัยวะ → <b>CRM threatened</b> → <b>neoadjuvant ก่อนผ่าตัด</b>",
+   "มะเร็ง rectum cT3 มี EMVI บวกและต่อม lateral pelvic โต 9 mm → <b>neoadjuvant</b> (TNT) แล้วประเมินต่อม lateral ซ้ำก่อนผ่าตัด",
+   "มะเร็ง rectum cT2N0 อยู่สูง 8 cm จาก anal verge CRM ปลอดภัย → <b>low anterior resection ร่วม TME ได้เลยโดยไม่ต้อง neoadjuvant</b>",
+   "มะเร็ง rectum cT3 ที่ 3 cm จาก anal verge ลุกหูรูดชั้นใน ผู้ป่วยอยากเก็บหูรูด → <b>neoadjuvant ก่อน</b>เพื่อหวังก้อนยุบพอทำ <b>intersphincteric resection ร่วม coloanal anastomosis</b>"
   ]
  },
  "MDCU76|RoC|Colo 5": {
   "summary": [
-   "แกน: ผู้สูงอายุถ่ายเลือดแดงสดปริมาณมากทันทีโดยไม่ปวดท้อง = diverticular bleeding จนกว่าจะพิสูจน์ได้อื่น — เกิดใน diverticulosis (ไม่มีการอักเสบ) จาก vasa recta แตกที่คอ diverticulum",
-   "สาเหตุ acute LGIB: diverticular (มากสุด) > angiodysplasia, colitis (ischemic, infectious, IBD, radiation), neoplasia/หลังตัด polyp, anorectal",
-   "Diverticular bleeding: ไม่ปวด ปริมาณมาก หยุดเองราว 75–80% เป็นซ้ำราว 20–25% · ในเอเชีย diverticula ด้านขวาพบบ่อย",
-   "แนวทาง: resuscitate → ถ้าเลือดแดงออกมากร่วม hemodynamic ไม่คงที่ ตัด UGIB ด้วย EGD · คงที่ → colonoscopy หลังเตรียมลำไส้ระหว่างนอนโรงพยาบาล (ACG 2023) หยุดเลือดด้วย clip/band · ไม่คงที่หรือเลือดออกต่อ → CTA → angioembolization",
-   "ผ่าตัดเมื่อหยุดเลือดด้วยวิธีอื่นไม่ได้หรือเป็นซ้ำ: segmental colectomy ถ้าระบุตำแหน่งได้ · subtotal colectomy ถ้าระบุไม่ได้",
-   "แยกจากลักษณะ: ischemic colitis ปวดท้องเฉียบพลันแล้วถ่ายเลือดปนปริมาณน้อย · มะเร็ง เลือดออกน้อยเรื้อรัง ซีด เปลี่ยนนิสัยการขับถ่าย · angiodysplasia เลือดออกน้อยเป็นพัก ๆ ซีดจากขาดเหล็ก · ริดสีดวงเลือดหยดหลังถ่ายไม่มาก"
+   "แกน: ผู้สูงอายุ<b>ถ่ายเลือดแดงสดปริมาณมากทันทีโดยไม่ปวดท้อง</b> = diverticular bleeding จนกว่าจะพิสูจน์ได้อื่น — เกิดใน diverticulosis (ไม่มีการอักเสบ) จาก <b>vasa recta แตกที่คอ diverticulum</b>",
+   "สาเหตุ acute LGIB: <b>diverticular (มากสุด)</b> > <b>angiodysplasia</b>, colitis (ischemic, infectious, IBD, radiation), neoplasia/หลังตัด polyp, anorectal",
+   "Diverticular bleeding: ไม่ปวด ปริมาณมาก <b>หยุดเองราว 75–80%</b> <b>เป็นซ้ำราว 20–25%</b> · ในเอเชีย diverticula ด้านขวาพบบ่อย",
+   "แนวทาง: resuscitate → ถ้าเลือดแดงออกมากร่วม hemodynamic ไม่คงที่ <b>ตัด UGIB ด้วย EGD</b> · <b>คงที่ → colonoscopy หลังเตรียมลำไส้</b>ระหว่างนอนโรงพยาบาล (ACG 2023) หยุดเลือดด้วย clip/band · <b>ไม่คงที่หรือเลือดออกต่อ → CTA → angioembolization</b>",
+   "ผ่าตัดเมื่อหยุดเลือดด้วยวิธีอื่นไม่ได้หรือเป็นซ้ำ: <b>segmental colectomy ถ้าระบุตำแหน่งได้</b> · <b>subtotal colectomy ถ้าระบุไม่ได้</b>",
+   "แยกจากลักษณะ: <b>ischemic colitis ปวดท้องเฉียบพลัน</b>แล้วถ่ายเลือดปนปริมาณน้อย · <b>มะเร็ง เลือดออกน้อยเรื้อรัง</b> ซีด เปลี่ยนนิสัยการขับถ่าย · angiodysplasia เลือดออกน้อยเป็นพัก ๆ <b>ซีดจากขาดเหล็ก</b> · <b>ริดสีดวงเลือดหยดหลังถ่ายไม่มาก</b>"
   ],
-  "opinion": "เห็นด้วยกับคีย์ A (ไฟล์ Key 76C กากบาท a Diverticulosis) ความมั่นใจสูง — diverticular bleeding เป็นสาเหตุอันดับหนึ่งของ acute LGIB ในผู้ใหญ่ตาม ACG Guideline 2023 · ช้อยเขียน diverticulosis ถูกต้องกว่า diverticulitis เพราะเลือดออกเกิดโดยไม่มีการอักเสบ",
+  "opinion": "เห็นด้วยกับคีย์ A (ไฟล์ Key 76C กากบาท a Diverticulosis) <b>ความมั่นใจสูง</b> — diverticular bleeding เป็น<b>สาเหตุอันดับหนึ่งของ acute LGIB ในผู้ใหญ่</b>ตาม ACG Guideline 2023 · ช้อยเขียน diverticulosis ถูกต้องกว่า diverticulitis เพราะ<b>เลือดออกเกิดโดยไม่มีการอักเสบ</b>",
   "variants": [
-   "ผู้ป่วยถ่ายเป็นเลือดแดงมาก HR 120 BP 85/50 หลังให้สารน้ำยังไม่คงที่ → CTA หาจุดเลือดออก → angioembolization",
-   "ผู้ป่วยถ่ายเป็นเลือดแดงคล้ำปริมาณมาก ช็อก BUN สูงกว่า creatinine มาก → EGD ก่อนเพื่อตัด upper GI bleeding",
-   "Diverticular bleeding ครั้งที่ 3 ระบุได้ว่ามาจาก sigmoid → segmental sigmoidectomy",
-   "หญิง 75 ปี ซีดจากขาดเหล็ก ถ่ายดำหรือมีเลือดปนเล็กน้อยเป็นพัก ๆ ส่องกล้องบนปกติ ส่องกล้องล่างพบรอยแดงแผ่เป็นแฉกที่ cecum → angiodysplasia → argon plasma coagulation"
+   "ผู้ป่วยถ่ายเป็นเลือดแดงมาก HR 120 BP 85/50 หลังให้สารน้ำยังไม่คงที่ → <b>CTA หาจุดเลือดออก</b> → <b>angioembolization</b>",
+   "ผู้ป่วยถ่ายเป็นเลือดแดงคล้ำปริมาณมาก ช็อก BUN สูงกว่า creatinine มาก → <b>EGD ก่อนเพื่อตัด upper GI bleeding</b>",
+   "Diverticular bleeding ครั้งที่ 3 ระบุได้ว่ามาจาก sigmoid → <b>segmental sigmoidectomy</b>",
+   "หญิง 75 ปี ซีดจากขาดเหล็ก ถ่ายดำหรือมีเลือดปนเล็กน้อยเป็นพัก ๆ ส่องกล้องบนปกติ ส่องกล้องล่างพบรอยแดงแผ่เป็นแฉกที่ cecum → <b>angiodysplasia</b> → <b>argon plasma coagulation</b>"
   ]
  },
  "MDCU76|RoC|Colo 6": {
-  "interp": "ถามว่า polyp ของลำไส้ใหญ่ชนิดใดมีโอกาสกลายเป็นมะเร็งสูงที่สุดเมื่อเทียบตามชนิดเนื้อเยื่อ (histology) — ต้องแยก neoplastic (adenoma 3 ชนิด) ออกจาก non-neoplastic (hyperplastic, inflammatory) แล้วเรียงความเสี่ยงตามสัดส่วน villous",
+  "interp": "ถามว่า polyp ของลำไส้ใหญ่ชนิดใดมี<b>โอกาสกลายเป็นมะเร็งสูงที่สุด</b>เมื่อเทียบตามชนิดเนื้อเยื่อ (histology) — ต้อง<b>แยก neoplastic (adenoma 3 ชนิด) ออกจาก non-neoplastic</b> (hyperplastic, inflammatory) แล้วเรียงความเสี่ยงตาม<b>สัดส่วน villous</b>",
   "summary": [
-   "แกน: ความเสี่ยงมะเร็งของ adenoma ตามชนิดเนื้อเยื่อ villous &gt; tubulovillous &gt; tubular · ยิ่งสัดส่วน villous มากยิ่งเสี่ยง · hyperplastic และ inflammatory polyp ไม่ใช่ neoplasm",
-   "Neoplastic: adenoma (tubular 65–80%, tubulovillous 10–25%, villous 5–15%) และ serrated lesion (sessile serrated lesion, traditional serrated adenoma) · Non-neoplastic: hyperplastic, inflammatory, hamartomatous (juvenile, Peutz–Jeghers)",
-   "ปัจจัยเสี่ยงมะเร็งของ polyp: ขนาด ≥ 1 cm, villous, high-grade dysplasia, จำนวนมาก · advanced adenoma = ≥ 1 cm หรือมี villous หรือ HGD",
-   "Sessile serrated lesion: แบน สีจาง มักอยู่ right colon เห็นยาก เป็นต้นทางของมะเร็งทาง serrated pathway (BRAF, CIMP)",
-   "ติดตามหลังตัด (USMSTF 2020): tubular 1–2 ตัว &lt; 10 mm → 7–10 ปี · advanced adenoma → 3 ปี · ตัดแบบ piecemeal ≥ 20 mm → 6 เดือน",
-   "Adenoma–carcinoma sequence: APC (gatekeeper) → KRAS → TP53/SMAD4 ใช้เวลาราว 10 ปี — เหตุผลที่การส่องกล้องตัด polyp ป้องกันมะเร็งได้ · ขนาดยิ่งใหญ่ยิ่งเสี่ยง (&lt; 1 cm เสี่ยงต่ำมาก ≥ 2 cm เสี่ยงสูงชัดเจน)"
+   "แกน: ความเสี่ยงมะเร็งของ adenoma ตามชนิดเนื้อเยื่อ <b>villous &gt; tubulovillous &gt; tubular</b> · ยิ่งสัดส่วน villous มากยิ่งเสี่ยง · <b>hyperplastic และ inflammatory polyp ไม่ใช่ neoplasm</b>",
+   "Neoplastic: adenoma (<b>tubular 65–80%, tubulovillous 10–25%, villous 5–15%</b>) และ serrated lesion (<b>sessile serrated lesion</b>, traditional serrated adenoma) · Non-neoplastic: <b>hyperplastic, inflammatory, hamartomatous</b> (juvenile, Peutz–Jeghers)",
+   "ปัจจัยเสี่ยงมะเร็งของ polyp: ขนาด ≥ 1 cm, <b>villous, high-grade dysplasia</b>, จำนวนมาก · advanced adenoma = <b>≥ 1 cm หรือมี villous หรือ HGD</b>",
+   "Sessile serrated lesion: <b>แบน สีจาง มักอยู่ right colon</b> เห็นยาก เป็นต้นทางของมะเร็งทาง <b>serrated pathway (BRAF, CIMP)</b>",
+   "ติดตามหลังตัด (USMSTF 2020): tubular 1–2 ตัว <b>&lt; 10 mm → 7–10 ปี</b> · <b>advanced adenoma → 3 ปี</b> · ตัดแบบ piecemeal <b>≥ 20 mm → 6 เดือน</b>",
+   "Adenoma–carcinoma sequence: <b>APC (gatekeeper) → KRAS → TP53/SMAD4</b> ใช้เวลา<b>ราว 10 ปี</b> — เหตุผลที่การส่องกล้องตัด polyp ป้องกันมะเร็งได้ · ขนาดยิ่งใหญ่ยิ่งเสี่ยง (&lt; 1 cm เสี่ยงต่ำมาก <b>≥ 2 cm เสี่ยงสูงชัดเจน</b>)"
   ],
-  "opinion": "เห็นด้วยกับคีย์ A (ไฟล์ Key 76C แปะตาราง colonic polyps และ \"Villous adenomas are villains\") ความมั่นใจสูง — WHO Classification of Digestive System Tumours 2019 ยังใช้หลักเดียวกัน · การติดตามหลังตัดตาม USMSTF 2020 ใช้ขนาด จำนวน villous และ HGD ร่วมกัน ไม่ต่างจากคีย์",
+  "opinion": "เห็นด้วยกับคีย์ A (ไฟล์ Key 76C แปะตาราง colonic polyps และ <b>\"Villous adenomas are villains\"</b>) <b>ความมั่นใจสูง</b> — WHO Classification of Digestive System Tumours 2019 ยังใช้หลักเดียวกัน · การติดตามหลังตัดตาม USMSTF 2020 ใช้ขนาด จำนวน villous และ HGD ร่วมกัน ไม่ต่างจากคีย์",
   "variants": [
-   "Villous adenoma 5 cm ที่ rectum ถ่ายมูกใสจำนวนมาก อ่อนเพลีย K 2.8 → McKittrick–Wheelock syndrome → แก้น้ำและเกลือแร่ แล้วตัดก้อน",
-   "ส่องกล้องพบ sessile serrated lesion 15 mm ที่ ascending colon ตัดหมด → ส่องกล้องซ้ำ 3 ปี",
-   "Polyp มีก้านตัดออกพบมะเร็งลุกถึง submucosa ขอบตัด > 1 mm well differentiated ไม่มี lymphovascular invasion → เฝ้าติดตามได้ ไม่ต้องผ่าตัดลำไส้",
-   "ผู้ป่วยอายุ 45 ปี ส่องกล้องคัดกรองครั้งแรกพบ hyperplastic polyp 3 mm ที่ rectum 2 ก้อน ตัดออกแล้ว → ไม่ใช่ neoplasm ติดตามเหมือนส่องกล้องปกติ คือ 10 ปี"
+   "Villous adenoma 5 cm ที่ rectum ถ่ายมูกใสจำนวนมาก อ่อนเพลีย K 2.8 → <b>McKittrick–Wheelock syndrome</b> → <b>แก้น้ำและเกลือแร่ แล้วตัดก้อน</b>",
+   "ส่องกล้องพบ sessile serrated lesion 15 mm ที่ ascending colon ตัดหมด → <b>ส่องกล้องซ้ำ 3 ปี</b>",
+   "Polyp มีก้านตัดออกพบมะเร็งลุกถึง submucosa ขอบตัด > 1 mm well differentiated ไม่มี lymphovascular invasion → <b>เฝ้าติดตามได้ ไม่ต้องผ่าตัดลำไส้</b>",
+   "ผู้ป่วยอายุ 45 ปี ส่องกล้องคัดกรองครั้งแรกพบ hyperplastic polyp 3 mm ที่ rectum 2 ก้อน ตัดออกแล้ว → <b>ไม่ใช่ neoplasm ติดตามเหมือนส่องกล้องปกติ คือ 10 ปี</b>"
   ]
  },
  "MDCU76|RoC|Ped 1": {
-  "why": "Neural tube ปิดภายใน <b>วันที่ 28 หลังปฏิสนธิ</b> (ราว 6 สัปดาห์หลัง LMP) — anterior neuropore ปิดราววันที่ 25 และ posterior neuropore ราววันที่ 27–28 · ช่วงนี้ผู้หญิงจำนวนมากยังไม่รู้ว่าตั้งครรภ์ และราวครึ่งหนึ่งของการตั้งครรภ์ไม่ได้วางแผน · folate จำเป็นต่อการสร้าง DNA และ methylation ของเซลล์ที่แบ่งตัวเร็ว และระดับ folate ในเนื้อเยื่อต้องใช้เวลาหลายสัปดาห์จึงขึ้นถึงระดับป้องกัน จึงต้องเริ่ม <b>folic acid 400 µg (0.4 mg)/วัน อย่างน้อย 1 เดือนก่อนตั้งครรภ์</b> และกินต่อถึง <b>12 สัปดาห์</b> ของครรภ์ · ลดความเสี่ยง NTD ได้ราว 50–70% (MRC Vitamin Study 1991 ลดการเกิดซ้ำราว 72%) · กลุ่มเสี่ยงสูงใช้ 4 mg/วัน · ตรงคีย์ Key 76C กากบาท b พร้อมแปะ <b>\"Start taking 400 mcg of folic acid each day at least 1 month before pregnancy through the first 12 weeks of pregnancy\"</b>",
+  "why": "Neural tube ปิดภายใน <b>วันที่ 28 หลังปฏิสนธิ</b> (ราว 6 สัปดาห์หลัง LMP) — anterior neuropore ปิดราววันที่ 25 และ posterior neuropore ราววันที่ 27–28 · ช่วงนี้<b>ผู้หญิงจำนวนมากยังไม่รู้ว่าตั้งครรภ์</b> และราวครึ่งหนึ่งของการตั้งครรภ์ไม่ได้วางแผน · folate จำเป็นต่อการสร้าง DNA และ methylation ของเซลล์ที่แบ่งตัวเร็ว และระดับ folate ในเนื้อเยื่อ<b>ต้องใช้เวลาหลายสัปดาห์จึงขึ้นถึงระดับป้องกัน</b> จึงต้องเริ่ม <b>folic acid 400 µg (0.4 mg)/วัน อย่างน้อย 1 เดือนก่อนตั้งครรภ์</b> และ<b>กินต่อถึง 12 สัปดาห์</b> ของครรภ์ · <b>ลดความเสี่ยง NTD ได้ราว 50–70%</b> (MRC Vitamin Study 1991 ลดการเกิดซ้ำราว 72%) · <b>กลุ่มเสี่ยงสูงใช้ 4 mg/วัน</b> · ตรงคีย์ Key 76C กากบาท b พร้อมแปะ \"Start taking 400 mcg of folic acid each day <b>at least 1 month before pregnancy through the first 12 weeks</b> of pregnancy\"",
   "wrong": {
-   "A": "เริ่มหลังยืนยันการตั้งครรภ์มักช้าไป เพราะกว่าจะตรวจพบ ท่อประสาทกำลังปิดหรือปิดแล้ว; จะถูกถ้าเป็นหญิงที่ตั้งครรภ์โดยไม่ได้วางแผนและเพิ่งทราบ — ให้เริ่มทันทีที่ทราบ (ดีกว่าไม่กิน แม้ไม่ใช่เวลาที่ดีที่สุด)",
-   "C": "1 เดือนหลัง LMP (ราว 2 สัปดาห์หลังปฏิสนธิ) ท่อประสาทกำลังจะปิด เริ่มช่วงนี้ป้องกันได้ไม่เต็มที่; ไม่มีสถานการณ์ใดที่แนะนำให้รอเริ่มที่เวลานี้ เพราะผู้ที่วางแผนตั้งครรภ์ควรเริ่มก่อนปฏิสนธิ",
-   "D": "เริ่ม 2 เดือนหลัง LMP (ราว 6 สัปดาห์หลังปฏิสนธิ) ท่อประสาทปิดไปแล้วตั้งแต่วันที่ 28 หลังปฏิสนธิ การกินช่วงนี้จึงไม่ป้องกัน NTD · ไม่มีสถานการณ์ใดที่การเริ่มช่วงนี้ป้องกัน NTD ได้ ประโยชน์ที่เหลือคือป้องกันโลหิตจางจากขาด folate ของแม่เท่านั้น",
-   "E": "ไตรมาส 2–3 ไม่เกี่ยวกับการป้องกัน NTD; จะถูกถ้าเป็นการเสริมโฟเลต (ร่วมกับธาตุเหล็ก) เพื่อป้องกันโลหิตจางในหญิงตั้งครรภ์ไตรมาส 2–3"
+   "A": "เริ่มหลังยืนยันการตั้งครรภ์มักช้าไป เพราะ<b>กว่าจะตรวจพบ ท่อประสาทกำลังปิดหรือปิดแล้ว</b>; จะถูกถ้าเป็นหญิงที่<b>ตั้งครรภ์โดยไม่ได้วางแผนและเพิ่งทราบ</b> — ให้เริ่มทันทีที่ทราบ (ดีกว่าไม่กิน แม้ไม่ใช่เวลาที่ดีที่สุด)",
+   "C": "1 เดือนหลัง LMP (ราว 2 สัปดาห์หลังปฏิสนธิ) <b>ท่อประสาทกำลังจะปิด</b> เริ่มช่วงนี้ป้องกันได้ไม่เต็มที่; ไม่มีสถานการณ์ใดที่แนะนำให้รอเริ่มที่เวลานี้ เพราะ<b>ผู้ที่วางแผนตั้งครรภ์ควรเริ่มก่อนปฏิสนธิ</b>",
+   "D": "เริ่ม 2 เดือนหลัง LMP (ราว 6 สัปดาห์หลังปฏิสนธิ) <b>ท่อประสาทปิดไปแล้วตั้งแต่วันที่ 28 หลังปฏิสนธิ</b> การกินช่วงนี้จึงไม่ป้องกัน NTD · ไม่มีสถานการณ์ใดที่การเริ่มช่วงนี้ป้องกัน NTD ได้ ประโยชน์ที่เหลือคือ<b>ป้องกันโลหิตจางจากขาด folate ของแม่เท่านั้น</b>",
+   "E": "ไตรมาส 2–3 <b>ไม่เกี่ยวกับการป้องกัน NTD</b>; จะถูกถ้าเป็นการเสริมโฟเลต (ร่วมกับธาตุเหล็ก) เพื่อ<b>ป้องกันโลหิตจางในหญิงตั้งครรภ์ไตรมาส 2–3</b>"
   },
-  "trap": "เลือก A เพราะฟังดูสมเหตุสมผลว่ารู้ว่าท้องแล้วค่อยกินและกินยาว 6 เดือน — แต่กว่าจะตรวจพบการตั้งครรภ์ (ประจำเดือนขาด ราว 2 สัปดาห์หลังปฏิสนธิ) ท่อประสาทเหลือเวลาปิดไม่ถึง 2 สัปดาห์ และระดับ folate ยังขึ้นไม่ทัน · จำว่านับเวลาจาก \"ก่อนปฏิสนธิ\" ไม่ใช่จาก LMP หรือวันที่รู้ว่าท้อง",
+  "trap": "เลือก A เพราะฟังดูสมเหตุสมผลว่า<b>รู้ว่าท้องแล้วค่อยกิน</b>และกินยาว 6 เดือน — แต่กว่าจะตรวจพบการตั้งครรภ์ (ประจำเดือนขาด ราว 2 สัปดาห์หลังปฏิสนธิ) <b>ท่อประสาทเหลือเวลาปิดไม่ถึง 2 สัปดาห์</b> และระดับ folate ยังขึ้นไม่ทัน · จำว่า<b>นับเวลาจาก \"ก่อนปฏิสนธิ\" ไม่ใช่จาก LMP</b> หรือวันที่รู้ว่าท้อง",
   "summary": [
-   "แกน: neural tube ปิดภายในวันที่ 28 หลังปฏิสนธิ ก่อนที่ผู้หญิงส่วนใหญ่จะรู้ว่าตั้งครรภ์ → folic acid ต้องเริ่มก่อนตั้งครรภ์ ≥ 1 เดือน และให้ต่อถึง 12 สัปดาห์",
-   "ขนาด: ความเสี่ยงทั่วไป 0.4 mg (400 µg)/วัน (USPSTF 2023: 0.4–0.8 mg สำหรับผู้หญิงที่วางแผนหรืออาจตั้งครรภ์) · ความเสี่ยงสูง (เคยมีลูก NTD, ตนเองหรือคู่เป็น NTD) 4 mg/วัน ช่วงเวลาเดียวกัน",
-   "กลุ่มเสี่ยงสูง (เคยมีลูก NTD, ตัวเองหรือคู่เป็น NTD): 4 mg/วัน ช่วงเวลาเดียวกัน · บางแนวทาง (UK) ใช้ขนาดสูงในผู้กินยากันชัก เบาหวาน หรืออ้วน",
-   "NTD: anencephaly (ไม่รอด), spina bifida (myelomeningocele, meningocele, spina bifida occulta), encephalocele · ปัจจัยเสี่ยง: ขาด folate, valproate/carbamazepine, เบาหวานก่อนตั้งครรภ์, อ้วน, ไข้สูงช่วงต้นครรภ์",
-   "คัดกรองก่อนคลอด: maternal serum AFP ไตรมาส 2 (15–20 สัปดาห์) สูงใน open NTD · ultrasound เห็น lemon sign และ banana sign (Chiari II) · amniotic AFP + acetylcholinesterase ช่วยยืนยัน",
-   "Myelomeningocele แรกคลอด: คลุมด้วยผ้าชุบน้ำเกลือ นอนคว่ำ ปิดภายใน 48 ชม. · ส่วนใหญ่มี hydrocephalus และ Chiari II ร่วม"
+   "แกน: neural tube <b>ปิดภายในวันที่ 28 หลังปฏิสนธิ</b> ก่อนที่ผู้หญิงส่วนใหญ่จะรู้ว่าตั้งครรภ์ → folic acid ต้อง<b>เริ่มก่อนตั้งครรภ์ ≥ 1 เดือน และให้ต่อถึง 12 สัปดาห์</b>",
+   "ขนาด: <b>ความเสี่ยงทั่วไป 0.4 mg (400 µg)/วัน</b> (USPSTF 2023: 0.4–0.8 mg สำหรับผู้หญิงที่วางแผนหรืออาจตั้งครรภ์) · <b>ความเสี่ยงสูง</b> (เคยมีลูก NTD, ตนเองหรือคู่เป็น NTD) <b>4 mg/วัน</b> ช่วงเวลาเดียวกัน",
+   "กลุ่มเสี่ยงสูง (<b>เคยมีลูก NTD, ตัวเองหรือคู่เป็น NTD</b>): <b>4 mg/วัน</b> ช่วงเวลาเดียวกัน · บางแนวทาง (UK) ใช้ขนาดสูงในผู้กินยากันชัก เบาหวาน หรืออ้วน",
+   "NTD: <b>anencephaly (ไม่รอด)</b>, <b>spina bifida</b> (myelomeningocele, meningocele, spina bifida occulta), encephalocele · ปัจจัยเสี่ยง: ขาด folate, <b>valproate/carbamazepine</b>, <b>เบาหวานก่อนตั้งครรภ์</b>, อ้วน, ไข้สูงช่วงต้นครรภ์",
+   "คัดกรองก่อนคลอด: <b>maternal serum AFP ไตรมาส 2 (15–20 สัปดาห์) สูง</b>ใน open NTD · ultrasound เห็น <b>lemon sign และ banana sign (Chiari II)</b> · amniotic AFP + acetylcholinesterase ช่วยยืนยัน",
+   "Myelomeningocele แรกคลอด: <b>คลุมด้วยผ้าชุบน้ำเกลือ นอนคว่ำ</b> <b>ปิดภายใน 48 ชม.</b> · ส่วนใหญ่มี <b>hydrocephalus</b> และ Chiari II ร่วม"
   ],
-  "opinion": "เห็นด้วยกับคีย์ B (ไฟล์ Key 76C แปะคำแนะนำ 400 mcg อย่างน้อย 1 เดือนก่อนตั้งครรภ์ถึง 12 สัปดาห์) ความมั่นใจสูง — ตรงกับ CDC และ USPSTF 2023 (0.4–0.8 mg/วัน เริ่มอย่างน้อย 1 เดือนก่อนตั้งครรภ์ ต่อถึง 2–3 เดือนแรก) · ACOG ใช้ขนาดเดียวกัน คีย์จึงยังทันสมัย",
+  "opinion": "เห็นด้วยกับคีย์ B (ไฟล์ Key 76C แปะคำแนะนำ 400 mcg อย่างน้อย 1 เดือนก่อนตั้งครรภ์ถึง 12 สัปดาห์) <b>ความมั่นใจสูง</b> — ตรงกับ CDC และ USPSTF 2023 (0.4–0.8 mg/วัน <b>เริ่มอย่างน้อย 1 เดือนก่อนตั้งครรภ์</b> ต่อถึง 2–3 เดือนแรก) · ACOG ใช้ขนาดเดียวกัน คีย์จึงยังทันสมัย",
   "variants": [
-   "หญิงเคยมีลูกเป็น anencephaly วางแผนตั้งครรภ์ → folic acid 4 mg/วัน เริ่มอย่างน้อย 1 เดือนก่อนตั้งครรภ์",
-   "หญิงโรคลมชักกิน valproate วางแผนตั้งครรภ์ → ปรึกษาเปลี่ยนยากันชักก่อนตั้งครรภ์ร่วมกับเริ่ม folic acid",
-   "ทารกแรกเกิดมีถุงที่หลังส่วนล่าง ขาไม่ขยับ → myelomeningocele → คลุมด้วยผ้าชุบน้ำเกลือ นอนคว่ำ ผ่าตัดปิดภายใน 48 ชม. และเฝ้าระวัง hydrocephalus",
-   "หญิงกิน methotrexate รักษา rheumatoid arthritis อยากตั้งครรภ์ → หยุด methotrexate 1–3 เดือนก่อนตั้งครรภ์ (ยาต้าน folate ทำให้ทารกพิการ) และเริ่ม folic acid ก่อนปฏิสนธิ"
+   "หญิงเคยมีลูกเป็น anencephaly วางแผนตั้งครรภ์ → <b>folic acid 4 mg/วัน เริ่มอย่างน้อย 1 เดือนก่อนตั้งครรภ์</b>",
+   "หญิงโรคลมชักกิน valproate วางแผนตั้งครรภ์ → <b>ปรึกษาเปลี่ยนยากันชักก่อนตั้งครรภ์ร่วมกับเริ่ม folic acid</b>",
+   "ทารกแรกเกิดมีถุงที่หลังส่วนล่าง ขาไม่ขยับ → <b>myelomeningocele</b> → <b>คลุมด้วยผ้าชุบน้ำเกลือ นอนคว่ำ ผ่าตัดปิดภายใน 48 ชม.</b> และเฝ้าระวัง hydrocephalus",
+   "หญิงกิน methotrexate รักษา rheumatoid arthritis อยากตั้งครรภ์ → <b>หยุด methotrexate 1–3 เดือนก่อนตั้งครรภ์</b> (ยาต้าน folate ทำให้ทารกพิการ) และเริ่ม folic acid ก่อนปฏิสนธิ"
   ]
  },
  "MDCU76|RoC|Ped 2": {
-  "why": "<b>Pneumatosis intestinalis</b> = ก๊าซในผนังลำไส้ เกิดเมื่อเยื่อบุลำไส้ของทารกก่อนกำหนดที่ยังไม่สมบูรณ์ (กำแพงเยื่อบุอ่อนแอ ภูมิคุ้มกันเฉพาะที่และการไหลเวียนยังไม่ดี TLR4 ตอบสนองมากเกิน) ถูกกระตุ้นด้วยนม (โดยเฉพาะนมผสม) และแบคทีเรียผิดปกติ → แบคทีเรียบุกผนังลำไส้ หมักสารอาหารสร้างไฮโดรเจนในผนัง เห็นเป็นฟองจุด (bubbly) หรือแนวเส้นโค้งตามผนัง (linear) — เป็น <b>hallmark ของ NEC</b> และจัดเป็นอย่างน้อย <b>modified Bell stage IIA</b> · ภาพเข้ากับคลินิกครบ: <b>คลอดก่อนกำหนด</b> (ปัจจัยเสี่ยงสำคัญที่สุด มักเกิดสัปดาห์ที่ 2–3 หลังคลอด) + เริ่มให้นม + นมค้าง ท้องอืด ถ่ายเป็นเลือด · ตำแหน่งที่พบบ่อยคือ terminal ileum และ ascending colon · ก๊าซลามไปตาม portal vein เป็น portal venous gas (IIB) และถ้าทะลุเป็น pneumoperitoneum (IIIB) · ตรงคีย์ Key 76C กากบาท A แปะรูปเดียวกันพร้อมคำว่า <b>\"Pneumatosis intestinalis (necrotizing enterocolitis)\"</b>",
-  "opinion": "เห็นด้วยกับคีย์ A (ไฟล์ Key 76C แปะรูปเดียวกันพร้อมคำว่า Pneumatosis intestinalis) ความมั่นใจสูง — ทารกก่อนกำหนดที่กินนมแล้วท้องอืด ถ่ายเป็นเลือด ร่วม pneumatosis เป็นภาพ NEC แบบฉบับ · AAP Clinical Report 2021 (นมแม่ในทารก VLBW) เน้นป้องกันด้วยนมแม่/นมบริจาค ไม่ต่างจากคีย์",
+  "why": "<b>Pneumatosis intestinalis = ก๊าซในผนังลำไส้</b> เกิดเมื่อ<b>เยื่อบุลำไส้ของทารกก่อนกำหนดที่ยังไม่สมบูรณ์</b> (กำแพงเยื่อบุอ่อนแอ ภูมิคุ้มกันเฉพาะที่และการไหลเวียนยังไม่ดี TLR4 ตอบสนองมากเกิน) ถูกกระตุ้นด้วยนม (โดยเฉพาะนมผสม) และแบคทีเรียผิดปกติ → <b>แบคทีเรียบุกผนังลำไส้ หมักสารอาหารสร้างไฮโดรเจน</b>ในผนัง เห็นเป็นฟองจุด (bubbly) หรือแนวเส้นโค้งตามผนัง (linear) — เป็น <b>hallmark ของ NEC</b> และจัดเป็นอย่างน้อย <b>modified Bell stage IIA</b> · ภาพเข้ากับคลินิกครบ: <b>คลอดก่อนกำหนด</b> (ปัจจัยเสี่ยงสำคัญที่สุด มักเกิดสัปดาห์ที่ 2–3 หลังคลอด) + เริ่มให้นม + นมค้าง ท้องอืด ถ่ายเป็นเลือด · ตำแหน่งที่พบบ่อยคือ <b>terminal ileum และ ascending colon</b> · ก๊าซลามไปตาม portal vein เป็น <b>portal venous gas (IIB)</b> และถ้าทะลุเป็น <b>pneumoperitoneum (IIIB)</b> · ตรงคีย์ Key 76C กากบาท A แปะรูปเดียวกันพร้อมคำว่า <b>\"Pneumatosis intestinalis (necrotizing enterocolitis)\"</b>",
+  "opinion": "เห็นด้วยกับคีย์ A (ไฟล์ Key 76C แปะรูปเดียวกันพร้อมคำว่า Pneumatosis intestinalis) <b>ความมั่นใจสูง</b> — <b>ทารกก่อนกำหนดที่กินนมแล้วท้องอืด ถ่ายเป็นเลือด ร่วม pneumatosis</b> เป็นภาพ NEC แบบฉบับ · AAP Clinical Report 2021 (นมแม่ในทารก VLBW) เน้นป้องกันด้วยนมแม่/นมบริจาค ไม่ต่างจากคีย์",
   "variants": [
-   "ทารก NEC ได้ยาอยู่ AXR ท่า left lateral decubitus พบ free air (หรือท่านอนหงายเห็นผนังลำไส้ทั้งสองด้าน/football sign) → ลำไส้ทะลุ → ผ่าตัด (หรือ peritoneal drain ในทารกตัวเล็กมาก)",
-   "ทารกหลังหาย NEC ด้วยยา 5 สัปดาห์ เริ่มนมแล้วท้องอืด อาเจียน → สงสัย stricture → contrast enema",
-   "ทารกก่อนกำหนดท้องอืด AXR มีเส้นลมแตกแขนงบริเวณตับ ร่วม pneumatosis → portal venous gas → NEC Bell IIB",
-   "ทารกครบกำหนดอายุ 5 วัน มี hypoplastic left heart syndrome ท้องอืด ถ่ายเป็นเลือด AXR พบ pneumatosis → NEC ในทารกครบกำหนดที่มีเลือดไปลำไส้ลดจากโรคหัวใจ → งดนม ยาปฏิชีวนะ และดูแลภาวะหัวใจร่วม"
+   "ทารก NEC ได้ยาอยู่ AXR ท่า left lateral decubitus พบ free air (หรือท่านอนหงายเห็นผนังลำไส้ทั้งสองด้าน/football sign) → <b>ลำไส้ทะลุ</b> → <b>ผ่าตัด</b> (หรือ peritoneal drain ในทารกตัวเล็กมาก)",
+   "ทารกหลังหาย NEC ด้วยยา 5 สัปดาห์ เริ่มนมแล้วท้องอืด อาเจียน → <b>สงสัย stricture</b> → <b>contrast enema</b>",
+   "ทารกก่อนกำหนดท้องอืด AXR มีเส้นลมแตกแขนงบริเวณตับ ร่วม pneumatosis → <b>portal venous gas</b> → <b>NEC Bell IIB</b>",
+   "ทารกครบกำหนดอายุ 5 วัน มี hypoplastic left heart syndrome ท้องอืด ถ่ายเป็นเลือด AXR พบ pneumatosis → <b>NEC ในทารกครบกำหนดที่มีเลือดไปลำไส้ลดจากโรคหัวใจ</b> → <b>งดนม ยาปฏิชีวนะ และดูแลภาวะหัวใจร่วม</b>"
   ]
  }
 }
