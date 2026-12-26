@@ -1,0 +1,205 @@
+{
+ "MDCU79|RoC|27": {
+  "interp": "แผนภาพผนังหน้าท้องมีไส้เลื่อน 6 ตำแหน่งเป็นเลข 1–6 ให้<b>เรียกชื่อตามตำแหน่ง</b> แล้วบอก<b>ปัจจัยเสี่ยง 2 ข้อ</b> คะแนนเกือบทั้งหมดมาจากการจำเส้นอ้างอิง คือ linea alba, semilunar line และ inguinal ligament",
+  "why": "ไส้เลื่อนออกตรงจุดที่ผนังบางโดยธรรมชาติหรือเคยถูกตัด <b>linea alba</b> เหนือสะดือเป็นรอยต่อ aponeurosis จึงเป็น epigastric ช่องสายสะดือเดิมเป็น umbilical แผลผ่าตัดเดิมเป็น incisional ขอบนอก rectus ใต้ <b>arcuate line</b> ที่ไม่มี posterior sheath เป็น Spigelian ส่วนขาหนีบใช้ <b>inguinal ligament</b> แบ่ง เหนือคือ inguinal ใต้คือ femoral ปัจจัยเสี่ยงมีสองกลุ่มคือความดันในท้องสูงและผนังอ่อนแอ ตอบกลุ่มละหนึ่งข้อจะปลอดภัยสุด · ป้ายในรูปของไฟล์คือ <b>Epigastric, Umbilical, Incisional, Spigelian, Inguinal, Femoral</b> ส่วนปัจจัยเสี่ยงไฟล์ไม่มีเฉลย",
+  "wrong": [
+   "<b>Diastasis recti</b> นูนกลางท้องเหนือสะดือเหมือน epigastric hernia แต่เป็นแนวยาว ไม่มีรูที่ fascia จึงไม่ติดคา — จะถูกถ้าเป็นหญิงหลังคลอด <b>ลุกนั่งแล้วท้องนูนเป็นสันยาว</b> คลำขอบรูไม่ได้",
+   "<b>Umbilical แทน paraumbilical</b> อยู่ใกล้กันแต่ในผู้ใหญ่รูมักอยู่เหนือหรือใต้สะดือ ไม่ใช่กลางวง — จะถูกถ้าเป็นทารกที่<b>วงสะดือยังไม่ปิด</b> จุ่นตรงกลางพอดี และหายเองได้ตามวัย",
+   "<b>Femoral hernia เรียกเป็น inguinal</b> ก้อนอยู่ขาหนีบเหมือนกัน แต่ออกใต้ ligament ชิดหลอดเลือดดำ — จะถูกถ้าเป็นก้อนที่<b>เหนือเส้น ASIS–pubic tubercle</b> และลงถุงอัณฑะได้ตอนไอ",
+   "<b>Rectus sheath hematoma</b> อยู่แนวเดียวกับ Spigelian และเจ็บเหมือนกัน แต่ก้อนยังคลำได้เมื่อเกร็งท้อง — จะถูกถ้าเป็นคนกิน <b>warfarin ไอแรงแล้วปวดเป็นก้อนทันที</b> Hct ลดลง"
+  ],
+  "trap": "จุดที่สลับบ่อยสุดคือ incisional กับ Spigelian เพราะอยู่ข้างแนวกลางทั้งคู่ — หา<b>รอยแผลผ่าตัด</b>ก่อน ไม่มีแผลและอยู่ขอบนอก rectus ใต้สะดือ = <b>Spigelian</b> และปัจจัยเสี่ยงต้องเขียนเป็นตัวอย่างจริง",
+  "summary": [
+   "แกน: ชื่อไส้เลื่อนตามเส้นอ้างอิง <b>linea alba · semilunar line · inguinal ligament · แผลเดิม</b>",
+   "Epigastric: มักเป็น <b>preperitoneal fat</b> ก้อนเล็กเจ็บ เหนือสะดือ · อาจมีหลายรู",
+   "Spigelian: ซ่อนใต้ <b>external oblique</b> คลำยาก ต้องใช้ ultrasound/CT · คอแคบ ควรผ่าทุกราย",
+   "Femoral: หญิงสูงอายุ <b>ใต้ ligament, lateral ต่อ pubic tubercle</b> เสี่ยง strangulation สูงสุด",
+   "ปัจจัยเพิ่มแรงดัน: <b>ไอเรื้อรัง ท้องผูก เบ่งปัสสาวะ ยกของหนัก</b> ascites อ้วน ตั้งครรภ์",
+   "ปัจจัยผนังอ่อน: อายุมาก สูบบุหรี่ collagen ผิดปกติ <b>แผลผ่าตัดติดเชื้อ</b> steroid",
+   "รักษา: มีอาการหรือรูใหญ่ใช้ <b>mesh repair</b> · ติดคาและลำไส้ขาดเลือดผ่าตัดฉุกเฉิน"
+  ],
+  "mnemonic": "<b>\"ไอ–เบ่ง–ยก–อ้วน\"</b> ดันจากใน · <b>\"แก่–แผล–บุหรี่\"</b> ผนังพังจากนอก",
+  "guide": "HerniaSurge International Guidelines for Groin Hernia Management 2018; Sabiston Textbook of Surgery 21st ed. (2022)",
+  "opinion": "<b>เห็นด้วยกับชื่อทั้ง 6 ตามป้ายในรูปของไฟล์ ความมั่นใจสูง</b> ปัจจัยเสี่ยงไฟล์เว้นว่างจึงตอบตามตำรา รูปในห้องสอบอาจไม่มีป้าย ตอนสอบให้หาสะดือและ inguinal ligament ก่อนเขียนชื่อ",
+  "variants": [
+   "ก้อนขาหนีบเจ็บมาก แดง ดันไม่กลับ อาเจียน → <b>strangulated hernia</b> ผ่าฉุกเฉิน ห้ามดันกลับ",
+   "ก้อนที่เอวหลัง เหนือ iliac crest ดันกลับได้ → <b>lumbar (Petit) hernia</b>",
+   "หญิงแก่ผอม ปวดต้นขาด้านในเมื่อเหยียดสะโพก ลำไส้อุดตัน → <b>obturator hernia</b> (Howship-Romberg)",
+   "ตับแข็ง ascites มาก สะดือจุ่น ผิวบางใกล้แตก → <b>คุม ascites ก่อน</b> แล้วซ่อมแบบนัด"
+  ]
+ },
+ "MDCU79|RoC|28": {
+  "interp": "ภาพรูเล็กหน้าต่อ crus of helix ที่บวมแดงรอบ ๆ = <b>infected preauricular sinus</b> ถาม 2 ช่องคือโรคและ<b>การรักษาให้หายขาด</b> คำว่าหายขาดชี้ไปที่การตัดทั้งทางเดิน ไม่ใช่การให้ยาหรือระบายหนอง",
+  "why": "ใบหูเกิดจาก <b>hillocks of His 6 ปุ่ม</b>ของ branchial arch ที่ 1 และ 2 ถ้าเชื่อมไม่สนิทจะเหลือท่อบุ squamous epithelium ซึ่งยังลอกเซลล์เรื่อย ๆ keratin จึงอุดและติดเชื้อ <b>S. aureus</b> ซ้ำ ตราบใดที่เยื่อบุยังอยู่ โรคกลับมาได้เสมอ การหายขาดจึงเท่ากับ <b>complete excision ของทั้งท่อ กิ่ง และ cartilage ที่ติด</b> แต่ต้องรอให้หายอักเสบก่อน เพราะเนื้อบวมทำให้มองขอบท่อไม่เห็นและเหลือค้าง · ตรงกับไฟล์ที่ตอบ <b>\"Preauricular pit · Sinus tract excision?\"</b> ซึ่งเครื่องหมายคำถามตัดทิ้งได้",
+  "wrong": [
+   "<b>First branchial cleft anomaly</b> เป็นรูใกล้หูเหมือนกัน แต่เปิดใต้ติ่งหูหรือมุมกราม ทางเดินผ่าน parotid ใกล้ facial nerve — จะถูกถ้าเป็นเด็กที่มี<b>หนองไหลจากช่องหูทั้งที่แก้วหูปกติ</b>",
+   "<b>Infected epidermoid cyst</b> บวมแดงหน้าหูได้ แต่เป็นก้อนกลมใต้ผิวที่มี punctum และเพิ่งเกิดภายหลัง — จะถูกถ้าเป็นผู้ใหญ่ที่<b>ไม่เคยมีรูตั้งแต่เกิด</b> บีบได้สารขาวเหมือนเนย",
+   "<b>I&D อย่างเดียว</b> ช่วยให้หนองออกและหายปวด แต่เยื่อบุท่อยังอยู่จึงเป็นซ้ำ — จะถูกถ้าเป็น<b>ระยะที่มีฝีชัด fluctuation</b> ซึ่งใช้เป็นขั้นแรกก่อนนัดตัดทั้งท่อ",
+   "<b>Parotid abscess</b> บวมแดงหน้าหูเหมือนกัน แต่บวมทั้งแก้มจนติ่งหูยก และมีหนองที่ Stensen duct — จะถูกถ้าเป็นผู้สูงอายุ<b>ขาดน้ำหลังผ่าตัด</b> ไข้สูง กดมุมกรามเจ็บ"
+  ],
+  "trap": "โจทย์ถาม \"ให้หายขาด\" แต่มักตอบ antibiotic เพราะเห็นบวมแดง — เขียนสองจังหวะ <b>คุมการติดเชื้อก่อน แล้ว complete sinus tract excision</b> และขีดเส้นใต้คำว่า <b>complete</b> ให้เห็นว่าตัดทั้งท่อ",
+  "summary": [
+   "แกน: รูหน้า helix แต่กำเนิด = <b>preauricular sinus</b> · หายขาดด้วย <b>complete excision</b>",
+   "ตำแหน่งที่จำ: <b>หน้าต่อ crus of helix</b> ท่อแยกหลายกิ่งและมักติด perichondrium",
+   "ไม่มีอาการ → <b>ไม่ต้องผ่า</b> แนะนำไม่บีบไม่แกะ และบอกอาการติดเชื้อที่ต้องกลับมา",
+   "ติดเชื้อ: ยาคลุม <b>S. aureus</b> เช่น cloxacillin, cephalexin · เป็นฝีให้เจาะดูดหรือ I&D เล็กสุด",
+   "ผ่าเมื่อ<b>อักเสบสงบราว 6 สัปดาห์</b> · ฉีด methylene blue หรือใช้ probe หาแนวท่อ",
+   "<b>Supra-auricular approach</b> ตัดเนื้อจาก temporalis fascia ถึง cartilage เป็นซ้ำน้อยกว่า simple sinectomy",
+   "มีหูผิดปกติหรือประวัติครอบครัว: ตรวจการได้ยินและ <b>renal ultrasound</b> หา BOR syndrome"
+  ],
+  "mnemonic": "<b>\"สงบก่อน แล้วตัดทั้งท่อ\"</b> — ยาให้หายอักเสบ มีดให้หายขาด",
+  "guide": "Cummings Otolaryngology: Head and Neck Surgery 7th ed. (2021) บท congenital ear anomalies",
+  "opinion": "<b>เห็นด้วยกับคีย์ ความมั่นใจสูง</b> Preauricular pit และ sinus tract excision ถูกแล้ว ไม่ต้องใส่ \"?\" ตาม Cummings 7th ed. ในรูปบวมแดงคือระยะติดเชื้อ จึงควรเติมว่า<b>ผ่าหลังการอักเสบสงบ</b>",
+  "variants": [
+   "เด็กมีรูหน้าหูสองข้าง หูตึง มีรูที่คอ → <b>BOR syndrome</b> ทำ renal ultrasound",
+   "ผ่าแล้ว 3 เดือน มีหนองซึมที่แผลเดิม → <b>residual tract</b> ผ่าซ้ำแบบ supra-auricular",
+   "ทารกมีติ่งเนื้อหน้าหู ไม่มีรู → <b>preauricular tag</b> ตัดเพื่อความสวยงาม ตรวจการได้ยิน",
+   "รูที่คอหน้า SCM ส่วนล่าง มีน้ำเมือกซึม → <b>second branchial cleft fistula</b>"
+  ]
+ },
+ "MDCU79|RoC|29": {
+  "interp": "ฟิล์มท้องสองท่า ลำไส้เล็กและใหญ่โป่ง คีย์อ่านว่าไม่มีลมใน colon ส่วนปลาย = <b>large bowel obstruction</b> ถาม 3 ขั้น คือ<b>ชื่อท่าพร้อมสิ่งที่เห็น</b> โรค และการรักษา ช่องบรรยายมีรายละเอียดมากที่สุด",
+  "why": "ท่านอนลมกระจายเต็มลำไส้ จึงใช้ดู<b>ขนาดและการกระจายของลม</b> ส่วนท่ายืนของเหลวตกลงล่างจึงเห็น air-fluid level ลำไส้ใหญ่โป่งแล้วลมหยุดก่อน descending colon แปลว่าอุดตันตรงนั้น และที่ลำไส้เล็กโป่งด้วยเพราะ <b>ileocecal valve ไม่กั้น</b> ลมย้อนได้ ถ้าลิ้นกั้นแน่นจะเป็น closed loop ซึ่ง cecum แตกง่าย ลำไส้บวมดูดน้ำไว้มาก จึงต้อง <b>resuscitate</b> ก่อนเสมอ แล้ว CT หาสาเหตุ ซึ่งผู้ใหญ่มักเป็นมะเร็ง · คีย์ในไฟล์คือ <b>\"Colonic obstruction\"</b> และ \"NG, NPO, correct e'lyte · Fluid resuscitation with LR\"",
+  "wrong": [
+   "<b>Small bowel obstruction</b> ลำไส้เล็กโป่งและมี air-fluid level เหมือนกัน แต่ลำไส้ใหญ่ต้องแฟบ — จะถูกถ้าเป็นคนเคยผ่าไส้ติ่ง ปวดบิด อาเจียนเขียว <b>ฟิล์มไม่มีลมใน colon เลย</b>",
+   "<b>Paralytic ileus</b> โป่งทั้งเล็กและใหญ่เหมือนกัน แต่ลมลงถึง rectum และเสียงลำไส้เงียบ — จะถูกถ้าเป็นผู้ป่วย<b>หลังผ่าตัดช่องท้องวันที่ 3 K ต่ำ</b> ท้องอืดแต่ไม่ปวดบิด",
+   "<b>Ogilvie syndrome</b> ลำไส้ใหญ่โป่งชัดเหมือนกัน แต่ไม่มีสิ่งอุดตันจริง — จะถูกถ้าเป็นผู้สูงอายุนอนโรงพยาบาล <b>cecum 13 cm CT ไม่พบก้อน</b> ซึ่งรักษาด้วย neostigmine",
+   "<b>สลับชื่อท่า</b> เรียกฟิล์มที่ไม่มี air-fluid level ว่า upright — ไม่มีสถานการณ์ใดที่ถูก เพราะ<b>ระดับน้ำแนวราบ</b>เห็นได้ก็ต่อเมื่อยิงรังสีขนานพื้นเท่านั้น"
+  ],
+  "trap": "เห็นลำไส้เล็กโป่งแล้วรีบตอบ SBO โดยไม่มองกรอบนอกของฟิล์ม — ไล่ดู <b>cecum → transverse → descending → rectum</b> หาจุดที่ลมหายไป และช่องรักษาต้องเติม <b>CT กับการแก้สาเหตุ</b> หลัง resuscitation",
+  "summary": [
+   "แกน: <b>colon โป่ง + ไม่มีลมใน rectum = LBO</b> · ลำไส้เล็กโป่งร่วม = ileocecal valve ไม่กั้น",
+   "แยกท่า: supine ดูการกระจายลม · upright ดู <b>air-fluid level และ free air</b>",
+   "ลำไส้เล็ก: กลางท้อง <b>valvulae พาดเต็มความกว้าง</b> · ลำไส้ใหญ่: รอบนอก haustra ไม่เต็ม",
+   "เกณฑ์โป่ง <b>3–6–9</b>: small bowel &gt; 3 cm, colon &gt; 6 cm, cecum &gt; 9 cm · cecum &gt; 12 cm เสี่ยงแตก",
+   "สาเหตุในผู้ใหญ่: <b>colorectal cancer &gt; volvulus &gt; diverticular stricture</b>",
+   "แรกรับ: <b>NPO, NG, LR, แก้ K, Foley, I/O</b> ส่ง CBC, electrolytes, lactate แล้ว CT",
+   "แก้สาเหตุ: <b>resection ± stoma, stent เป็น bridge</b> หรือส่องคลาย volvulus · peritonitis ผ่าทันที"
+  ],
+  "mnemonic": "<b>\"3–6–9\"</b> เล็ก–ใหญ่–cecum · <b>\"นอนดูลม ยืนดูน้ำ\"</b>",
+  "guide": "WSES Guidelines on Colon and Rectal Cancer Emergencies 2018; Schwartz's Principles of Surgery 11th ed. (2019)",
+  "opinion": "<b>เห็นด้วยกับคีย์เรื่อง colonic obstruction ความมั่นใจปานกลางถึงสูง</b> แต่<b>ไม่เห็นด้วยบางส่วนกับคำว่าไม่มีลมใน rectum</b> เพราะฟิล์มนอนในไฟล์ยังเห็นเงาลมปนอุจจาระในเชิงกราน จึงต้อง CT แยก partial obstruction กับ pseudo-obstruction · การรักษาในไฟล์หยุดที่ initial resuscitation ตอนสอบควรเติม <b>CT หาสาเหตุ</b>และ definitive treatment",
+  "variants": [
+   "LBO จากมะเร็ง sigmoid ไม่มี peritonitis ผู้ป่วยเสี่ยงผ่าสูง → <b>self-expanding metal stent</b> เป็น bridge",
+   "LBO ปวดเพิ่ม กดเจ็บ RLQ ฟิล์มเห็น cecum 14 cm → <b>impending cecal perforation</b> ผ่าด่วน",
+   "ฟิล์มยืนเห็น string of pearls ก้อนขาหนีบดันไม่กลับ → <b>SBO จาก incarcerated hernia</b>",
+   "หลังให้ neostigmine ชีพจรเหลือ 38 → ให้ <b>atropine</b> และเฝ้า ECG ต่อเนื่อง"
+  ]
+ },
+ "MDCU79|RoC|30": {
+  "interp": "ทารกแรกเกิดหายใจลำบาก ฟิล์มเห็นห่วงลำไส้มีลมในอกซ้ายและหัวใจถูกดันไปขวา = <b>left congenital diaphragmatic hernia</b> ถามโรคและการรักษา จุดคะแนนคือ <b>ห้าม bag-mask</b> และผ่าหลังอาการคงที่",
+  "why": "รู posterolateral ข้างซ้าย (<b>Bochdalek</b>) ไม่ปิดราวสัปดาห์ที่ 8 ลำไส้จึงขึ้นไปอยู่ในอกตลอดช่วงปอดพัฒนา ปอดเล็กและหลอดเลือดปอดหนา ปัญหาจริงจึงเป็น <b>pulmonary hypoplasia กับ pulmonary hypertension</b> ไม่ใช่ตัวรู การผ่าทันทีไม่แก้ปอดและทำให้ทรุด การบีบ bag-mask ดันลมเข้ากระเพาะที่อยู่ในอก กดปอดเพิ่ม จึงต้อง <b>ใส่ ETT ทันที + OG ดูดลม</b> ช่วยหายใจแรงดันต่ำ แล้วซ่อมกะบังลมเมื่อคงที่ · ตรงกับคีย์ <b>\"ETT (don't use bag mask ventilation) + OG decompression\"</b> และ \"diaphragmatic repair once stable\"",
+  "wrong": [
+   "<b>CPAM</b> เห็นช่องลมหลายช่องในอกเหมือนกัน แต่กะบังลมครบและในท้องมีลมลำไส้ปกติ — จะถูกถ้าเป็นทารกที่ ultrasound ก่อนคลอดพบ<b>ถุงน้ำในปอดกลีบเดียว</b> และ OG อยู่ในท้องตามปกติ",
+   "<b>Tension pneumothorax</b> ดันหัวใจไปอีกข้างเหมือนกัน แต่อกข้างนั้นดำโล่งไม่มีผนังห่วงลำไส้ — จะถูกถ้าเป็นทารกใช้เครื่องช่วยหายใจแล้ว<b>ทรุดทันที ส่องไฟอกสว่าง</b> ต้องเจาะระบาย",
+   "<b>Bag-mask ventilation ก่อนใส่ท่อ</b> เป็นขั้นปกติของ NRP แต่ที่นี่ลมเข้าลำไส้แล้วกดปอด — จะถูกถ้าเป็นทารกคลอดครบกำหนด <b>ไม่หายใจ ท้องไม่แฟบ</b> และไม่มีโรคกะบังลม",
+   "<b>ผ่าซ่อมกะบังลมทันทีหลังคลอด</b> ไม่ทำให้ปอดโตขึ้น และเพิ่มความเสี่ยงระหว่างที่ความดันปอดสูง — จะถูกถ้าเป็นผู้ใหญ่ <b>traumatic diaphragmatic rupture</b> ที่ลำไส้ขาดเลือด"
+  ],
+  "trap": "ช่องรักษามักขึ้นต้นด้วย \"ผ่าตัด\" — เขียนเรียง <b>intubate → OG → ช่วยหายใจนุ่มนวล → รักษา PPHN → ซ่อมเมื่อคงที่</b> และต้องเขียนข้อห้าม <b>no bag-mask</b> ออกมาเป็นคำ เพราะเป็นจุดให้คะแนนเฉพาะ",
+  "summary": [
+   "แกน: ลำไส้ในอก + หายใจลำบากแรกเกิด = <b>CDH · ปัญหาหลักคือปอดเล็กและ PPHN</b>",
+   "ชนิด: <b>Bochdalek</b> posterolateral ซ้ายราว 85% · Morgagni อยู่หลัง sternum มักพบเมื่อโตแล้ว",
+   "ตรวจร่างกาย: <b>ท้องแฟบ (scaphoid)</b> อกโป่ง เสียงหัวใจย้ายไปขวา อาจได้ยินเสียงลำไส้ในอกข้างซ้าย",
+   "ฟิล์ม: ช่องลมในอกซ้าย ไม่เห็นกะบังลม หัวใจเบน · <b>ปลาย OG ขดอยู่ในอก</b>ช่วยยืนยัน",
+   "แรกคลอด: <b>ETT ทันที + OG ดูดต่อเนื่อง</b> PIP &lt; 25 cmH2O preductal SpO2 ≥ 85%",
+   "ตรวจ <b>echocardiogram</b> ดู PPHN และหัวใจพิการร่วม · ไม่ดีขึ้นให้ iNO แล้วจึง ECMO",
+   "ซ่อมแบบ <b>delayed repair</b> primary หรือ patch · ก่อนคลอดใช้ LHR และ liver-up บอกพยากรณ์"
+  ],
+  "mnemonic": "<b>\"ท่อก่อน ถุงห้าม ผ่าทีหลัง\"</b>: ETT, no bag-mask, delayed repair",
+  "guide": "CDH EURO Consortium Consensus 2015 Update (Neonatology 2016); Holcomb and Ashcraft's Pediatric Surgery 7th ed. (2020)",
+  "opinion": "<b>เห็นด้วยกับคีย์ในไฟล์ทุกบรรทัด ความมั่นใจสูง</b> ทั้งการห้าม bag-mask และการผ่าเมื่อคงที่ ตอนสอบเติมคำว่า <b>Bochdalek</b> และ gentle ventilation เพื่อแสดงว่ารู้เรื่องปอดเล็กและ pulmonary hypertension",
+  "variants": [
+   "CDH ใส่ท่อแล้ว SpO2 มือขวา 92% เท้า 74% → <b>PPHN right-to-left shunt</b> ให้ iNO",
+   "เด็ก 3 ปี ไอเรื้อรัง ฟิล์มเห็นลมลำไส้หลังกระดูกอก → <b>Morgagni hernia</b> ผ่าแบบนัด",
+   "ใส่ท่อแล้วทรุดทันที อกขวาโป่ง ไม่มีเสียงหายใจ → <b>pneumothorax ข้างตรงข้าม</b> ระบายด่วน",
+   "ทารกน้ำลายฟูมปาก ใส่ OG ลงไปขดที่ 10 cm → <b>esophageal atresia</b> ดูด upper pouch"
+  ]
+ },
+ "MDCU78|RoA|MEQ 1": {
+  "interp": "Spot แผนภาพไส้เลื่อน 6 จุดติดตัวอักษร A–F ให้<b>เขียนชื่อรอยโรคทีละตัว</b> และบอก <b>precipitating factors 2 ข้อ</b> เป็นข้อจำตำแหน่งล้วน คะแนนกระจายเท่ากันทุกตัวอักษร จึงห้ามเว้นช่อง",
+  "why": "อ่านจากบนลงล่างจะไม่สลับ <b>A เหนือสะดือบน linea alba</b> = epigastric, B ที่สะดือ = umbilical, C ทับแนวแผลเดิม = incisional, D ขอบนอก rectus ระดับ arcuate line = Spigelian ส่วน E กับ F ตัดสินด้วย <b>pubic tubercle</b> ไส้เลื่อน inguinal ออกทาง external ring ซึ่งอยู่เหนือและ medial ส่วน femoral ลอดช่องใต้ ligament จึงอยู่ใต้และ lateral คำว่า precipitating หมายถึงสิ่งที่<b>กระตุ้นให้ออก</b> จึงควรตอบกลุ่มที่เพิ่มแรงดัน เช่น ไอเรื้อรังและเบ่งถ่าย · <b>ไฟล์ไม่มีเฉลยเขียนไว้</b> แต่รูปต้นฉบับมีป้ายชื่อทั้ง 6 ซึ่งใช้เป็นคำตอบ",
+  "wrong": [
+   "<b>E ตอบ direct inguinal hernia</b> แคบเกินไป เพราะแผนภาพไม่ได้แสดง inferior epigastric vessels จึงแยกชนิดไม่ได้ — จะถูกถ้าเป็นชายสูงอายุที่ก้อนออก<b>ตรง Hesselbach triangle</b> และกด deep ring แล้วยังออก",
+   "<b>F ตอบ saphena varix</b> เพราะเป็นก้อนใต้ขาหนีบเหมือนกัน แต่เป็นหลอดเลือดดำโป่ง ยุบทันทีเมื่อนอน — จะถูกถ้าเป็นคนมี<b>เส้นเลือดขอดทั้งขา</b> และคลำได้ thrill ตอนไอ",
+   "<b>B ตอบ omphalocele</b> อยู่ที่สะดือเหมือนกัน แต่เป็นทารกแรกเกิดและไม่มีผิวหนังคลุม — จะถูกถ้าเป็นทารกที่<b>อวัยวะอยู่ในถุงเยื่อใส</b> มีสายสะดือเกาะที่ถุง",
+   "<b>D ตอบ incisional hernia</b> เพราะเห็นนูนข้างลำตัว แต่ไม่มีแนวแผลผ่าตัดพาดผ่าน — จะถูกถ้าเป็นคนเคย<b>ผ่าไส้ติ่งแบบเปิด</b> แล้วมีก้อนนูนใต้แผล RLQ เมื่อไอ"
+  ],
+  "trap": "คำถามข้อสองใช้คำว่า precipitating ไม่ใช่ risk factor — ตอบ<b>สิ่งที่เพิ่มแรงดันในท้อง</b> เช่น chronic cough, constipation, BPH ปลอดภัยกว่าตอบ \"อายุมาก\" และเขียน <b>D Spigelian</b> ให้สะกดถูก",
+  "summary": [
+   "แกน: ไล่บนลงล่าง <b>A Epigastric · B Umbilical · C Incisional · D Spigelian · E Inguinal · F Femoral</b>",
+   "แยก E/F: <b>เหนือและ medial = inguinal · ใต้และ lateral ต่อ pubic tubercle = femoral</b>",
+   "Indirect ออก lateral ต่อ inferior epigastric vessels · <b>direct ออก medial</b> ใน Hesselbach triangle",
+   "แรงดันในท้อง: <b>COPD ไอเรื้อรัง ท้องผูก BPH ยกของหนัก</b> ascites, PD, ตั้งครรภ์",
+   "ก่อนผ่านัดหมาย: <b>หยุดบุหรี่ รักษาไอและ BPH</b> ลดน้ำหนัก เพื่อลดการเป็นซ้ำ",
+   "Femoral hernia: <b>ผ่าทุกรายแม้ไม่มีอาการ</b> เพราะคอแคบและแข็ง",
+   "Inguinal ในชายที่ไม่มีอาการ: <b>watchful waiting</b> ได้ · มีอาการใช้ mesh (Lichtenstein/laparoscopic)"
+  ],
+  "mnemonic": "<b>\"E-U-I-S-I-F\"</b> จากบนลงล่าง: Epigastric, Umbilical, Incisional, Spigelian, Inguinal, Femoral",
+  "guide": "HerniaSurge International Guidelines for Groin Hernia Management 2018; Schwartz's Principles of Surgery 11th ed. (2019)",
+  "opinion": "<b>ไฟล์ไม่มีเฉลย</b> แต่ชื่อทั้ง 6 มาจากป้ายในรูปต้นฉบับ <b>ความมั่นใจสูง</b> ตัวอักษร A–F เราใส่แทนป้ายเอง ลำดับในห้องสอบอาจต่างไป ให้ตอบตามตำแหน่งที่ลูกศรชี้ ไม่ใช่ท่องลำดับ",
+  "variants": [
+   "ชาย 25 ปี ก้อนลงถุงอัณฑะ กด deep ring แล้วไอก้อนไม่ออก → <b>indirect inguinal hernia</b>",
+   "ผ่าไส้เลื่อนขาหนีบขวา เปิดถุงแล้วพบไส้ติ่งอยู่ข้างใน → <b>Amyand hernia</b>",
+   "ผนังลำไส้ด้านเดียวติดในรู ปวดมากแต่ยังถ่ายได้ → <b>Richter hernia</b> เสี่ยงลำไส้ทะลุ",
+   "หลัง Lichtenstein 3 เดือน ปวดแสบร้าวลงถุงอัณฑะและต้นขาด้านใน → <b>ilioinguinal neuralgia</b>"
+  ]
+ },
+ "MDCU78|RoA|MEQ 2": {
+  "interp": "ปวดลิ้นปี่ทะลุหลัง อาเจียน ultrasound เห็นนิ่วถุงน้ำดี = <b>acute gallstone pancreatitis</b> ถามโรค <b>lab ยืนยัน 2 อย่าง lab บอกความรุนแรง 4 อย่าง</b> และภาพรังสี 1 อย่าง ต้องแยกสองกลุ่ม lab ให้ถูกช่อง",
+  "why": "นิ่วเล็กหลุดไปอุดที่ ampulla ชั่วคราว ทำให้เอนไซม์ตับอ่อนทำงานในต่อมและย่อยตัวเอง ปวดจึงทะลุหลังเพราะตับอ่อนอยู่ <b>retroperitoneum</b> การวินิจฉัยใช้ 2 ใน 3 คือ อาการ, <b>lipase/amylase เกิน 3 เท่า</b> และภาพ ค่าเอนไซม์สูงแค่ไหนไม่บอกความรุนแรง ความรุนแรงต้องดูการขาดน้ำและอวัยวะล้มเหลว จึงใช้ <b>BUN, Hct, creatinine, Ca, CRP, ABG</b> CECT ยืนยันโรคได้ แต่ถ้าหา necrosis ควรทำหลัง 72 ชั่วโมงเพราะก่อนนั้นยังเห็นไม่ชัด · <b>ไฟล์ไม่มีเฉลย</b> จดแค่ \"ปวดร้าวไปหลัง ให้ผล u/s gb มาด้วย\"",
+  "wrong": [
+   "<b>Acute cholecystitis</b> มีนิ่วเหมือนกัน แต่ปวดชายโครงขวา ร้าวสะบัก Murphy บวก และผนังถุงน้ำดีหนา — จะถูกถ้าเป็นหญิงไข้ 38.5 °C <b>ultrasound เห็นผนังหนา 6 mm และน้ำรอบถุง</b>",
+   "<b>Perforated peptic ulcer</b> ปวดลิ้นปี่ทันทีและ amylase ขึ้นได้เล็กน้อย แต่ท้องแข็งทั้งท้อง — จะถูกถ้าเป็นคนกิน NSAID ประจำ <b>CXR ยืนเห็น free air</b> และนอนนิ่งไม่กล้าขยับ",
+   "<b>เอา lipase ใส่ช่องความรุนแรง</b> ผิดเพราะระดับไม่สัมพันธ์กับ necrosis หรืออวัยวะล้มเหลว — จะถูกถ้าใช้<b>ยืนยันการวินิจฉัย</b> โดยเฉพาะผู้ป่วยมาช้าหลายวันที่ amylase ลงแล้ว",
+   "<b>Ultrasound เป็นภาพยืนยัน pancreatitis</b> มักถูกลมลำไส้บังตับอ่อน เห็นได้ดีเฉพาะนิ่วและท่อน้ำดี — จะถูกถ้าใช้<b>หาสาเหตุ</b> ซึ่งควรทำทุกรายตั้งแต่วันแรก"
+  ],
+  "trap": "เสียคะแนนเพราะเขียน lab ความรุนแรงไม่ครบ 4 หรือปน amylase เข้าไป — จำชุด <b>BUN, Hct, Ca, CRP</b> แล้วเติม creatinine หรือ ABG และภาพยืนยันเขียนเต็มว่า <b>contrast-enhanced CT</b> ไม่ใช่แค่ CT",
+  "summary": [
+   "แกน: ปวดทะลุหลัง + นิ่วถุงน้ำดี = <b>gallstone pancreatitis</b> · เกณฑ์ 2 ใน 3 ของ Atlanta 2012",
+   "ยืนยัน: <b>lipase และ amylase &gt; 3 × ULN</b> · lipase จำเพาะกว่าและสูงนานกว่า",
+   "ความรุนแรง: <b>BUN, creatinine, Hct, Ca, CRP &gt; 150 mg/L</b>, WBC, LDH, glucose, ABG",
+   "<b>BISAP</b>: BUN &gt; 25, mental status, SIRS, age &gt; 60, pleural effusion · ≥ 3 เสี่ยงตายสูงขึ้น",
+   "ระดับ: mild ไม่มี OF · <b>moderate OF &lt; 48 ชั่วโมง · severe OF &gt; 48 ชั่วโมง</b>",
+   "รักษา: <b>LR แบบพอดี แก้ปวด กินเร็ว</b> · ERCP ภายใน 24 ชั่วโมงเฉพาะเมื่อมี cholangitis",
+   "Mild: <b>cholecystectomy ใน admission เดียวกัน</b> · ไม่ให้ antibiotic ป้องกันใน sterile necrosis"
+  ],
+  "mnemonic": "<b>\"L-A ยืนยัน · B-H-C-C วัดแรง\"</b>: Lipase, Amylase · BUN, Hct, Calcium, CRP",
+  "guide": "ACG Guideline: Management of Acute Pancreatitis 2024; Revised Atlanta Classification 2012 (Gut 2013)",
+  "opinion": "<b>ไฟล์ไม่มีเฉลยและไม่มีรูป</b> อายุ เพศ และผลนิ่วใน ultrasound Claude แต่ง ตีความเป็น gallstone pancreatitis <b>ความมั่นใจปานกลางถึงสูง</b> ตอนสอบถ้า ultrasound ปกติให้ตอบ acute pancreatitis เฉย ๆ",
+  "variants": [
+   "Pancreatitis วันที่ 1 ไข้ 39 °C เหลือง ท่อน้ำดี 12 mm → <b>ERCP ภายใน 24 ชั่วโมง</b>",
+   "สัปดาห์ที่ 5 อิ่มเร็ว ถุงน้ำ 9 cm ผนังชัด ไม่มีเนื้อตาย → <b>pseudocyst</b> ระบายผ่าน EUS",
+   "สัปดาห์ที่ 3 ไข้สูง CT เห็นแก๊สในเนื้อตาย → <b>infected necrosis</b> carbapenem + step-up approach",
+   "Triglyceride 2,800 mg/dL ปวดทะลุหลัง → <b>hypertriglyceridemic pancreatitis</b> ให้ insulin drip"
+  ]
+ },
+ "MDCU78|RoA|MEQ 3": {
+  "interp": "ก้อนกลางใต้คางของชาย 20 ปี นิ่ม โตช้า 2 ปี <b>ไม่ขยับเมื่อกลืนหรือแลบลิ้น</b> ถาม <b>DDx 3 โรค</b> แล้วเลือกโรคที่น่าจะเป็นที่สุดพร้อมการรักษา คำสำคัญคือกลางลำตัวและไม่ขยับ ชี้ไปที่ dermoid cyst",
+  "why": "ก้อนกลางคอคิดจากสิ่งที่ค้างตามแนวกลางตอนตัวอ่อน <b>dermoid</b> เกิดจาก ectoderm ติดค้างตามรอยเชื่อมของ arch ที่ 1 และ 2 ไม่เกี่ยวกับลิ้นหรือ thyroid จึง<b>ไม่ขยับตาม</b> ส่วน thyroglossal duct cyst ยึดกับ hyoid และโคนลิ้น แลบลิ้นแล้วถูกดึงขึ้น ก้อนนิ่ม 2 ปีไม่เจ็บทำให้ lymph node จากมะเร็งหรือ TB น่าคิดน้อยลง รักษาด้วยการ<b>ตัดทั้งถุง</b>เพราะแตกค้างแล้วเป็นซ้ำ ทางเข้าขึ้นกับ<b>อยู่เหนือหรือใต้ mylohyoid</b> · <b>ไฟล์ไม่มีเฉลย</b> จดเพียง \"ก้อนที่คางละซักประ ยากชิบ\" เคสและคำถามจึงแต่งขึ้น",
+  "wrong": [
+   "<b>Thyroglossal duct cyst</b> กลางคอเหมือนกันและพบบ่อยกว่าในเด็ก แต่อยู่แถว hyoid และเลื่อนขึ้นเมื่อแลบลิ้น — จะถูกถ้าเป็นเด็ก 7 ปี <b>ก้อนระดับ hyoid ขยับตามลิ้น</b> รักษาด้วย Sistrunk operation",
+   "<b>Submental lymphadenopathy</b> อยู่ใต้คางเหมือนกัน แต่มักหลายเม็ด แข็งกว่า และมีต้นทางที่ริมฝีปากล่างหรือพื้นปาก — จะถูกถ้าเป็นคน<b>ฟันหน้าล่างผุ เจ็บก้อนมา 1 สัปดาห์</b>",
+   "<b>Plunging ranula</b> นิ่มใต้คางเหมือนกัน แต่ค่อนไปข้างใดข้างหนึ่ง และมักมีถุงใสสีฟ้าใต้ลิ้น — จะถูกถ้าเป็นวัยรุ่นที่<b>พื้นปากบวมใส</b> เจาะได้น้ำลายเหนียว amylase สูง",
+   "<b>I&D หรือเจาะดูดเป็นการรักษา</b> ถุงมีเยื่อบุสร้าง keratin ต่อ จึงกลับมาและติดเชื้อง่าย — จะถูกถ้าเป็น<b>ฝีใต้คางจากฟัน</b> ที่แดงร้อน fluctuation และกลืนเจ็บ"
+  ],
+  "trap": "มักตอบ TGDC ทันทีที่เห็นคำว่า midline — ต้องอ่าน <b>ผลการแลบลิ้น</b>ในโจทย์ก่อน และการรักษา dermoid คือ <b>simple complete excision</b> ไม่ใช่ Sistrunk ที่ต้องตัดกลางกระดูก hyoid",
+  "summary": [
+   "แกน: ก้อนกลางใต้คาง <b>ไม่ขยับกับลิ้น = dermoid</b> · ขยับกับลิ้น = TGDC",
+   "DDx กลางคอ: <b>dermoid · TGDC · submental node</b> · plunging ranula · lipoma · thyroid nodule",
+   "ซักให้ครบ: ระยะเวลา ความเจ็บ ฟัน แผลในปาก ไข้ น้ำหนักลด บุหรี่ <b>กลืนหรือหายใจลำบาก</b>",
+   "ตรวจ: กลืน แลบลิ้น <b>คลำสองมือผ่านพื้นปาก</b> และดู drainage area ของ submental node",
+   "ภาพ: <b>ultrasound ก่อน</b> แล้วทำ CT/MRI ดูตำแหน่งเทียบ mylohyoid และยืนยันว่ามี thyroid ปกติ",
+   "ผ่า dermoid: <b>เหนือ mylohyoid → ทางปาก · ใต้ mylohyoid → แผลใต้คาง</b>",
+   "ผู้ใหญ่มีก้อนคอเกิน <b>2–3 สัปดาห์</b> ไม่มีการติดเชื้อ คิดถึงมะเร็งก่อน ทำ FNA และส่องดูช่องปาก คอหอย"
+  ],
+  "mnemonic": "<b>\"ลิ้นดึง = Thyroglossal · ลิ้นนิ่ง = Dermoid\"</b>",
+  "guide": "Cummings Otolaryngology: Head and Neck Surgery 7th ed. (2021); AAO-HNSF Clinical Practice Guideline: Evaluation of the Neck Mass in Adults 2017",
+  "opinion": "<b>ไฟล์ไม่มีคีย์และไม่บอกคำถาม</b> เคสทั้งหมด Claude แต่งจากคำว่า \"ก้อนที่คาง\" เนื้อหามั่นใจสูงตาม Cummings และ Sabiston 21st ed. แต่<b>โจทย์จริงถามอะไรมั่นใจต่ำ</b> ควรเตรียมซักประวัติก้อนคอไว้ด้วย",
+  "variants": [
+   "ก้อนกลางคอขยับกับลิ้น scan พบ thyroid อยู่ในก้อนที่เดียว → <b>ectopic thyroid</b> ห้ามรีบตัด",
+   "ชาย 60 ปี สูบบุหรี่ ก้อนใต้คางแข็ง แผลพื้นปาก → <b>SCC metastasis</b> biopsy แผล + FNA ก้อน",
+   "พื้นปากบวมแข็งสองข้าง ลิ้นยก น้ำลายไหล → <b>Ludwig angina</b> ป้องกัน airway ก่อน",
+   "ก้อนข้างคอหน้า SCM ชาย 22 ปี โตหลังเป็นหวัด → <b>second branchial cleft cyst</b>"
+  ]
+ }
+}

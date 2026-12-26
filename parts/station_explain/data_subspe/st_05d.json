@@ -1,0 +1,205 @@
+{
+ "MDCU66|RoD|PPT 8": {
+  "interp": "หญิง 30 ปี คอโตเรียบสองข้าง <b>ตาโปน</b> ใจสั่น ขี้ร้อน น้ำหนักลด = <b>Graves disease</b> ถามชื่อโรคและทางเลือกการรักษา คะแนนหลักคือบอกครบ<b>สามทาง</b> พร้อมข้อบ่งชี้ผ่าตัดและการเตรียม",
+  "why": "<b>TRAb</b> กระตุ้น TSH receptor ทั้งต่อม จึงโตเรียบเท่ากันและสร้างฮอร์โมนเกิน แอนติบอดีเดียวกันไปที่เนื้อเยื่อหลังลูกตาจึงตาโปน ซึ่งแยกจาก toxic nodule ได้ ยืนยันด้วย <b>TSH ต่ำ free T4 สูง TRAb บวก</b> รักษาด้วย β-blocker คุมอาการ แล้วเลือก <b>methimazole 12–18 เดือน, radioactive iodine หรือ total thyroidectomy</b> ผ่าตัดขณะยังเป็นพิษเสี่ยง thyroid storm จึงต้องทำให้ <b>euthyroid</b> และให้ Lugol 7–10 วันเพื่อลดเลือดในต่อม · ไฟล์จดว่า <b>\"รูปก้อนที่คอโต เป็น grave disease มั้งครับ ถามว่าเป็นอะไร รักษายังไง\"</b> และไม่มีเฉลยการรักษา",
+  "wrong": [
+   "<b>Toxic multinodular goiter</b> เป็นพิษเหมือนกัน แต่ต่อมเป็นปุ่มหลายก้อน ไม่มีตาโปน TRAb ลบ — จะถูกถ้าเป็นหญิง 65 ปี คอโตมานาน <b>ใจเต้นพลิ้ว</b> สแกนเห็นจุดร้อนหลายจุด",
+   "<b>Hashimoto thyroiditis</b> ต่อมโตทั่วเหมือนกัน แต่แข็งหยุ่น และมักเป็น hypothyroid — จะถูกถ้าเป็นหญิงที่<b>อ้วนขึ้น ขี้หนาว TSH สูง</b> และ anti-TPO บวกสูง",
+   "<b>Subacute thyroiditis</b> มีอาการเป็นพิษได้ แต่ต่อมเจ็บมากหลังไข้หวัด และ uptake ต่ำ — จะถูกถ้าเป็นคนที่<b>เจ็บคอร้าวไปหู ESR สูง</b> รักษาด้วย NSAIDs กับ β-blocker",
+   "<b>Subtotal thyroidectomy</b> เหลือเนื้อไว้กัน hypothyroid แต่เป็นซ้ำได้ราว 1 ใน 10 — จะถูกถ้าเป็น<b>ก้อนเดี่ยว toxic adenoma</b> ซึ่งตัดแค่ข้างเดียว (lobectomy) ก็พอ"
+  ],
+  "trap": "เขียน \"ผ่าตัด\" โดยไม่บอก<b>การเตรียมให้ euthyroid</b> หรือให้ Lugol ก่อน methimazole ซึ่งเติมวัตถุดิบให้ต่อม — เรียงให้ถูกคือ <b>ATD + β-blocker หลายสัปดาห์ แล้วจึง Lugol 7–10 วัน</b>ก่อนผ่า",
+  "summary": [
+   "แกน: <b>คอโตเรียบ + ตาโปน + อาการเป็นพิษ = Graves</b> ยืนยันด้วย TSH, free T4 และ TRAb",
+   "<b>Methimazole</b> เป็นยาแรก · <b>PTU</b> ใช้ในไตรมาสแรกและ thyroid storm · ไข้เจ็บคอให้หยุดยาตรวจ CBC",
+   "<b>Radioactive iodine</b>: ห้ามตั้งครรภ์และให้นม · ทำตาโปนแย่ลงได้ ให้ steroid กันในรายเสี่ยง",
+   "<b>Total thyroidectomy</b>: ต่อมใหญ่กดเบียด สงสัยมะเร็ง ตาโปนรุนแรง หรืออยากตั้งครรภ์เร็ว",
+   "ก่อนผ่า: <b>euthyroid + β-blocker + Lugol 7–10 วัน</b> และตรวจ Ca กับ vitamin D",
+   "หลังผ่า: คอบวมหายใจลำบาก = <b>hematoma เปิดแผลข้างเตียง</b> · ชารอบปาก = hypocalcemia · เสียงแหบ = RLN",
+   "หลังผ่าหรือหลังไอโอดีน: กิน <b>levothyroxine ตลอดชีวิต</b> และเลิกบุหรี่เพื่อลดตาโปน"
+  ],
+  "mnemonic": "<b>\"ยา–แร่–มีด\"</b>: methimazole · I-131 · total thyroidectomy (ก่อนมีดต้อง euthyroid)",
+  "guide": "ATA Guidelines for Hyperthyroidism (2016); ETA Guideline for the Management of Graves Hyperthyroidism (2018)",
+  "opinion": "<b>เห็นด้วยกับ Graves ที่จดในไฟล์</b> แม้ผู้จดเขียนว่ามั้ง · การรักษาไฟล์ไม่มีเฉลย เนื้อหา<b>ความมั่นใจสูง</b>ตาม ATA 2016 และ ETA 2018 ส่วนภาพจริงมั่นใจปานกลาง เพราะไม่มีรูปในไฟล์ และอาการกับตาโปน Claude เติม",
+  "variants": [
+   "กิน methimazole 1 เดือน ไข้ เจ็บคอมาก → หยุดยา ตรวจ <b>CBC หา agranulocytosis</b>",
+   "คืนแรกหลังผ่า thyroid คอบวมตึง หายใจเสียงดัง → <b>เปิดแผลระบาย hematoma ทันที</b>",
+   "Graves ไข้ 40 °C ชีพจร 160 สับสนหลังติดเชื้อ → <b>thyroid storm</b> PTU, propranolol, iodine, steroid",
+   "วันที่ 2 หลังผ่า มือจีบ Chvostek บวก → <b>hypocalcemia</b> ให้ IV calcium gluconate"
+  ]
+ },
+ "MDCU66|RoD|PPT 9": {
+  "interp": "ทารก 3 สัปดาห์ <b>อาเจียนสีน้ำดีทันที</b> UGI เห็น duodenum ไม่ข้ามแนวกลางและบิดเป็นเกลียว = <b>malrotation with midgut volvulus</b> ถามชื่อโรค แล้วให้แยกจาก <b>pyloric stenosis</b>",
+  "why": "ลำไส้หมุนไม่ครบทำให้ <b>DJ junction</b> อยู่ขวาหรือต่ำ และฐาน mesentery แคบ จึงบิดรอบ SMA ได้ทั้งพวง เห็น <b>corkscrew หรือ beak</b> จุดอุดอยู่ใต้ ampulla of Vater น้ำดีจึงย้อนขึ้นมา ส่วน pyloric stenosis อุดเหนือ ampulla อาเจียนจึง<b>ไม่มีน้ำดี</b> สีของอาเจียนจึงตัดสินได้ก่อนเห็นฟิล์ม Volvulus ทำลำไส้ตายได้ในไม่กี่ชั่วโมง ต้องผ่า <b>Ladd procedure</b> ทันที แต่ pyloric stenosis แก้เกลือแร่ก่อนแล้วค่อยผ่า · ไฟล์จดว่า <b>\"ฟิล์มเหมือนเป็น pyloric stenosis แต่อาการเหมือน midgut volvulus\"</b> และไม่มีคำตอบสุดท้าย",
+  "wrong": [
+   "<b>Hypertrophic pyloric stenosis</b> อายุใกล้กัน แต่อาเจียนพุ่งเป็นนม หิวทันที คลำได้ olive — จะถูกถ้าเป็นทารก 5 สัปดาห์ <b>อาเจียนไม่มีน้ำดี</b> Cl ต่ำ และกล้ามเนื้อ pylorus หนาตั้งแต่ 3 mm",
+   "<b>Duodenal atresia</b> อาเจียนน้ำดีเช่นกัน แต่เริ่มตั้งแต่วันแรก ฟิล์มเห็น double bubble ไม่มีลมต่อ — จะถูกถ้าเป็นทารก<b>อายุ 1 วัน มี Down syndrome</b> และแม่มี polyhydramnios",
+   "<b>Hirschsprung disease</b> อาเจียนน้ำดีได้ แต่ท้องอืดมากและไม่ถ่ายขี้เทาใน 48 ชั่วโมง — จะถูกถ้าเป็นทารกที่ contrast enema เห็น <b>transition zone</b> ต้อง rectal biopsy",
+   "<b>Gastroesophageal reflux</b> แหวะนมบ่อย แต่ไม่มีน้ำดี น้ำหนักขึ้นดี ท้องนิ่ม — จะถูกถ้าเป็นทารก<b>ร่าเริง แหวะหลังกินนม</b> ซึ่งแนะนำจัดท่าและให้ทีละน้อย"
+  ],
+  "trap": "ยึดฟิล์มที่ดูคล้ายกระเพาะอุดตันแล้วตอบ pyloric stenosis — ให้<b>สีอาเจียนชนะฟิล์ม</b> เขียนว่า bilious = ใต้ ampulla และถ้าทารก<b>ช็อกหรือท้องแข็ง ไปผ่าเลยไม่ต้องรอ UGI</b>",
+  "summary": [
+   "แกน: <b>อาเจียนน้ำดีในทารก = midgut volvulus จนกว่าจะพิสูจน์ได้ว่าไม่ใช่</b>",
+   "UGI: <b>DJ junction ไม่ข้ามซ้าย</b> ต่ำกว่า pylorus มี corkscrew หรือ beak · US เห็น whirlpool sign",
+   "<b>Ladd procedure</b>: คลายทวนเข็มนาฬิกา ตัด bands ขยายฐาน mesentery ตัดไส้ติ่ง วางเล็กขวาใหญ่ซ้าย",
+   "<b>Pyloric stenosis</b>: 2–8 สัปดาห์ ชายมากกว่า อาเจียนพุ่งไม่มีน้ำดี คลำ olive เห็นคลื่นกระเพาะ",
+   "US pyloric stenosis: <b>หนา ≥3 mm ยาว ≥15 mm</b> · UGI เห็น string sign และ shoulder sign",
+   "เลือด: pyloric stenosis = <b>hypochloremic hypokalemic alkalosis</b> · volvulus = lactate สูง acidosis",
+   "เวลา: volvulus <b>ผ่าทันที</b> · pyloric stenosis ให้น้ำจน Cl และ HCO₃ ใกล้ปกติก่อน <b>pyloromyotomy</b>"
+  ],
+  "mnemonic": "<b>\"เขียว = บิด รีบผ่า · ขาวพุ่ง = pylorus แก้เกลือก่อน\"</b>",
+  "guide": "Holcomb and Ashcraft's Pediatric Surgery 7th ed. (2020); Sabiston Textbook of Surgery 21st ed. (2022)",
+  "opinion": "⚠ <b>ไฟล์ไม่มีคำตอบสุดท้าย</b> ผู้จดลังเลระหว่างสองโรค และไม่มีรูปในไฟล์ · เรายึดอาการอาเจียนน้ำดี จึงตอบ volvulus <b>ความมั่นใจปานกลาง</b> อายุและอาการ Claude เติม ถ้าข้อสอบให้อาเจียนไม่มีน้ำดี คำตอบจะกลับเป็น pyloric stenosis",
+  "variants": [
+   "ทารก 4 สัปดาห์ อาเจียนพุ่ง pH 7.52 Cl 86 ก้าวแรกคืออะไร → <b>ให้ NSS + K แก้ alkalosis</b> ก่อนผ่า",
+   "ทารก 6 วัน อาเจียนเขียว ท้องแข็ง ถ่ายเป็นเลือด ช็อก → <b>laparotomy ทันที</b> ไม่ทำ UGI",
+   "เด็ก 8 เดือน ร้องเป็นพัก อุจจาระ currant jelly → <b>intussusception</b> ทำ US แล้ว enema reduction",
+   "เปิดท้องพบลำไส้คล้ำก้ำกึ่งทั้งแถบหลังคลายบิด → <b>second look ใน 24–48 ชั่วโมง</b>"
+  ]
+ },
+ "MDCU66|RoD|PPT 10": {
+  "interp": "ขอบเล็บนิ้วชี้แดงบวมเจ็บ มี<b>หนองสะสมข้างเล็บ</b> หลังเล็มหนังขอบเล็บ 3 วัน = <b>acute paronychia</b> ถามชื่อโรคกับการรักษา ตัวตัดสินคือมีหนองแล้ว จึงต้อง<b>ระบาย</b> ไม่ใช่แค่กินยา",
+  "why": "การเล็มหนังทำให้ผนึกระหว่างเล็บกับ nail fold ขาด เชื้อ <b>S. aureus และ Streptococcus</b> จึงเข้าไปใต้ขอบเล็บ ระยะแรกเป็นแค่เซลล์อักเสบ แช่น้ำอุ่นกับยาก็พอ เมื่อมีหนองแรงดันในช่องแคบทำให้ปวดและยาเข้าไม่ถึง ต้องระบายใต้ <b>digital block</b> โดยสอดปลายมีดหรือเข็มแบนใต้ nail fold ขนานเล็บ ยกขึ้นให้หนองไหล ไม่กรีดลึกถึง <b>nail matrix</b> มิฉะนั้นเล็บงอกผิดรูป ถ้าหนองลามใต้เล็บจึงถอดเล็บบางส่วน · ไฟล์จดว่า <b>\"รูป paronychia ถามว่าเป็นอะไร รักษายังไง\"</b> และไม่มีเฉลยการรักษา",
+  "wrong": [
+   "<b>Felon</b> ปวดตุบที่<b>เนื้อปลายนิ้วด้านฝ่ามือ</b> ตึงแข็ง ไม่ใช่ขอบเล็บ — จะถูกถ้าเป็นคนถูกเข็มตำปลายนิ้วแล้ว pulp บวมตึง ต้องกรีดระบายด้านข้างนิ้วและตัดผนังกั้น",
+   "<b>Herpetic whitlow</b> แดงเจ็บเหมือนกัน แต่เป็นตุ่มน้ำใสเป็นกลุ่ม ไม่มีหนองข้น — จะถูกถ้าเป็นทันตแพทย์หรือเด็กเป็นเริมที่ปาก <b>ห้ามกรีด</b> ให้ acyclovir",
+   "<b>Chronic paronychia</b> บวมหลายนิ้ว ไม่ค่อยปวด เล็บเป็นคลื่น ไม่มีหนองชัด — จะถูกถ้าเป็นแม่บ้าน<b>มือเปียกทุกวันเกิน 6 สัปดาห์</b> ให้เลี่ยงน้ำและทา steroid",
+   "<b>ให้ยาฆ่าเชื้ออย่างเดียว</b> ทั้งที่มีหนองแล้ว ทำให้ปวดต่อและลามใต้เล็บ — จะถูกถ้าเป็น<b>วันแรกที่ขอบเล็บแดงแต่ยังไม่มีหนอง</b> ร่วมกับแช่น้ำอุ่นวันละ 3–4 ครั้ง"
+  ],
+  "trap": "กรีดตั้งฉากผ่านผิวเหนือโคนเล็บ เสี่ยงทำลาย<b>nail matrix</b> — ให้เขียนว่ายก nail fold <b>ขนานแผ่นเล็บใต้ digital block</b> และแยกตุ่มน้ำใสของเริมก่อนลงมีดเสมอ",
+  "summary": [
+   "แกน: <b>ไม่มีหนอง = แช่น้ำอุ่น ± ยา · มีหนอง = ยก nail fold ระบายใต้ digital block</b>",
+   "เชื้อ: <b>S. aureus, Streptococcus</b> · คนกัดเล็บหรือดูดนิ้วมี anaerobe จากปากร่วมด้วย",
+   "ยา: <b>dicloxacillin หรือ cephalexin 5–7 วัน</b> · กัดเล็บใช้ amoxicillin-clavulanate คลุมเชื้อในปาก",
+   "หนองใต้เล็บ → <b>ถอดเล็บบางส่วน</b> ด้านที่มีหนอง วาง gauze กันแผลปิดเร็วเกิน",
+   "Digital block: lidocaine 1% ข้างละ <b>1–2 mL</b> ที่โคนนิ้ว ให้ชาทั้งเส้นประสาทด้านฝ่ามือและหลังมือ",
+   "หลังระบาย: แช่น้ำอุ่นต่อ นัดดู <b>48 ชั่วโมง</b> ส่วนใหญ่ไม่ต้องกินยาต่อถ้าหนองออกหมด",
+   "เรื้อรังไม่หายหรือเป็นนิ้วเดียวนาน → X-ray หา <b>osteomyelitis</b> และตัดชิ้นเนื้อหามะเร็ง"
+  ],
+  "mnemonic": "<b>\"แดงแช่ · หนองยก · ใสห้ามกรีด\"</b>",
+  "guide": "AAFP: Acute and Chronic Paronychia, Am Fam Physician 2017;96:44; Grabb and Smith's Plastic Surgery 9th ed. (2024)",
+  "opinion": "<b>เห็นด้วยกับ paronychia ในไฟล์ ความมั่นใจสูง</b> การรักษาไฟล์ไม่มีเฉลย เราเฉลยเอง · ไม่มีรูปในไฟล์ ประวัติและหนอง Claude เติม ถ้ารูปจริงไม่มีหนอง ให้ตอบ<b>แช่น้ำอุ่นและยา</b>แทนการระบาย",
+  "variants": [
+   "นิ้วบวมทั้งนิ้ว งอค้าง เหยียดแล้วปวดมาก กดเจ็บตามเส้นเอ็น → <b>flexor tenosynovitis</b> ผ่าล้าง",
+   "ถูกคนกัดที่ข้อนิ้ว แผลแดงมีหนอง → <b>amoxicillin-clavulanate และผ่าล้างข้อ</b>",
+   "เบาหวาน ขอบเล็บอักเสบ 6 สัปดาห์ X-ray กระดูกกร่อน → <b>osteomyelitis ของ distal phalanx</b>",
+   "ปื้นดำใต้เล็บลามถึงผิวโคนเล็บ ไม่เจ็บ → <b>subungual melanoma</b> ตัดชิ้นเนื้อ"
+  ]
+ },
+ "MDCU66|RoD|PPT 11": {
+  "interp": "เท้าขวาซีดเย็น ปลายนิ้วคล้ำ ชาและขยับได้น้อย มา 6 ชั่วโมงในคน <b>atrial fibrillation</b> = <b>acute limb ischemia</b> ถามให้บรรยายภาพ และบอกการตรวจที่สำคัญเพื่อ<b>จัดความรุนแรง</b>",
+  "why": "ลิ่มเลือดจากหัวใจหลุดมาอุดที่ทางแยกหลอดเลือด ขาที่ไม่เคยตีบจึงไม่มีเส้นเลือดสำรอง อาการเลยเกิดทันที สีซีดคือไม่มีเลือดเข้า ต่อมากลายเป็น<b>จ้ำม่วงที่กดแล้วจาง</b> ถ้ากดไม่จางคือเสียแล้ว เส้นประสาททนขาดเลือดน้อยสุดจึง<b>ชาก่อนอ่อนแรง</b> การตรวจจึงต้องคลำชีพจรทุกระดับ ฟัง Doppler และทดสอบความรู้สึกกับกำลัง เพื่อจัด <b>Rutherford I, IIa, IIb, III</b> ซึ่งบอกว่ามีเวลาแค่ไหน ชาเกินนิ้วและเริ่มอ่อนแรงคือ IIb ต้องเปิดหลอดเลือดทันที · ไฟล์จดว่า <b>\"รูปเหมือนเป็น arterial occlusion ให้บรรยายสิ่งที่พบแล้วก็การตรวจร่างกายที่สำคัญ\"</b> และไม่มีเฉลย",
+  "wrong": [
+   "<b>Chronic limb-threatening ischemia</b> เท้าคล้ำได้ แต่ผิวมันบาง ขนร่วง เล็บหนา มีแผลปลายนิ้ว — จะถูกถ้าเป็นคนสูบบุหรี่ <b>ปวดขณะพักเกิน 2 สัปดาห์</b> เดินแล้วปวดน่องมาก่อนหลายเดือน",
+   "<b>Acute DVT / phlegmasia</b> ขาบวมมาก สีม่วง อุ่น ชีพจรมักยังคลำได้ช่วงแรก — จะถูกถ้าเป็นคนหลังผ่าสะโพก <b>ขาบวมตึงทั้งข้าง</b> duplex เห็นลิ่มใน iliofemoral vein",
+   "<b>Blue toe syndrome</b> นิ้วม่วงเป็นจุดแต่ชีพจรเท้ายังดี เพราะอุดหลอดเลือดเล็ก — จะถูกถ้าเป็นชาย<b>หลังสวนหลอดเลือดหัวใจ 2 วัน</b> creatinine ขึ้น นึกถึง cholesterol emboli",
+   "<b>Raynaud phenomenon</b> นิ้วซีดแล้วม่วงแล้วแดงเป็นพัก ๆ ทั้งสองข้าง และหายเอง — จะถูกถ้าเป็นหญิงอายุน้อย <b>นิ้วเปลี่ยนสีเมื่อโดนเย็น</b> คลำชีพจรได้ปกติทุกตำแหน่ง"
+  ],
+  "trap": "ท่อง 6P ครบแต่ไม่ได้<b>ตรวจ sensory กับ motor จริง</b> จึงจัด Rutherford ไม่ได้ — ให้บอกผลเป็นคำว่า \"ชาถึงไหน กระดกนิ้วได้ไหม <b>Doppler artery และ vein ได้ยินไหม</b>\" ครบสามคำถาม",
+  "summary": [
+   "แกน: <b>ซีด เย็น คลำชีพจรไม่ได้ ทันที + AF = arterial embolism</b> → ให้ heparin แล้วเปิดหลอดเลือด",
+   "<b>6P</b>: pain, pallor, pulselessness, poikilothermia, paresthesia, paralysis (สองตัวท้ายบอกความรุนแรง)",
+   "<b>Rutherford I</b> ปกติทุกอย่าง · <b>IIa</b> ชาแค่นิ้ว · <b>IIb</b> ชาเกินนิ้ว + อ่อนแรง · <b>III</b> อัมพาต ไม่มีเสียง vein",
+   "คลำ <b>femoral, popliteal, DP, PT</b> สองข้าง · อีกข้างปกติชี้ embolus อีกข้างเบาชี้ thrombosis",
+   "อุณหภูมิเปลี่ยนที่ระดับ<b>ต่ำกว่าจุดอุดหนึ่งข้อ</b> · อุด femoral จะเย็นตั้งแต่กลางต้นขาหรือเข่า",
+   "น่องตึง กดเจ็บ เหยียดนิ้วแล้วปวด → <b>compartment syndrome</b> มักเกิดหลังเลือดกลับไปเลี้ยง",
+   "รักษา: heparin bolus · IIa ตรวจภาพก่อนได้ · <b>IIb embolectomy ด่วน</b> · III amputation"
+  ],
+  "mnemonic": "<b>\"ชานิ้ว = IIa · ชาขา + อ่อนแรง = IIb รีบ · นิ่งสนิท = III ตัด\"</b>",
+  "guide": "ESVS 2020 Clinical Practice Guidelines on Acute Limb Ischaemia; Sabiston Textbook of Surgery 21st ed. (2022)",
+  "opinion": "<b>เห็นด้วยกับ arterial occlusion ที่จดในไฟล์</b> แต่ไฟล์ไม่มีเฉลย ไม่มีรูปในไฟล์ และไม่บอกว่า acute หรือ chronic Claude เลือก acute (AF, 6 ชั่วโมง) · เนื้อหา<b>ความมั่นใจสูง</b>ตาม ESVS 2020 และ Sabiston 21e ส่วนภาพจริงมั่นใจต่ำถึงปานกลาง",
+  "variants": [
+   "ขาซีด 4 ชั่วโมง ชาถึงข้อเท้า กระดกเท้าอ่อนแรง Doppler ไม่ได้ยิน artery → <b>Rutherford IIb</b>",
+   "หลัง embolectomy 3 ชั่วโมง น่องแข็ง ปวดเกินเหตุ → <b>four-compartment fasciotomy</b>",
+   "ขาแข็ง อัมพาต จ้ำกดไม่จาง ไม่มีเสียง vein → <b>primary amputation</b>",
+   "ลิ่มอุดใน bypass graft เก่า ขายังขยับได้ Rutherford IIa → <b>catheter-directed thrombolysis</b>"
+  ]
+ },
+ "MDCU65|RoA|PPT 1": {
+  "interp": "ชาย 65 ปี เหลืองไม่ปวดมากขึ้น 6 สัปดาห์ direct bilirubin 11.8 จาก 14.2 และ ALP กับ GGT สูงเด่น ถาม<b>ชื่อภาวะ</b> ซึ่งคือ <b>direct hyperbilirubinemia</b> และ<b>โรคแยก</b>ของ painless jaundice",
+  "why": "Direct เป็นราว <b>83% ของ total</b> เกินครึ่งจึงเป็น conjugated แปลว่าตับจับและ conjugate ได้ แต่น้ำดีออกไม่ได้ <b>ALP สูง 620 และ GGT 540</b> เทียบกับ AST/ALT ที่สูงแค่ราว 2 เท่า คือ <b>cholestatic pattern</b> และ GGT ที่สูงยืนยันว่า ALP มาจากท่อน้ำดีไม่ใช่กระดูก การไม่ปวดและมากขึ้นเรื่อย ๆ ชี้ก้อนที่ค่อย ๆ บีบท่อ จึงคิดถึง <b>CA head of pancreas และ cholangiocarcinoma</b> ก่อนนิ่วซึ่งมักปวดเป็นพัก · ไฟล์เฉลยชื่อภาวะว่า <b>\"direct hyperbilirubinemia\"</b> ส่วน DDx ไม่มีเฉลย",
+  "wrong": [
+   "<b>Indirect hyperbilirubinemia</b> เหลืองเหมือนกันแต่ปัสสาวะไม่เข้ม direct ไม่เกิน 15–20% — จะถูกถ้าเป็นคน<b>ซีด reticulocyte สูง LDH สูง</b> (hemolysis) หรือเหลืองเวลาอดอาหาร (Gilbert)",
+   "<b>Hepatocellular pattern</b> direct สูงได้ แต่ AST/ALT นำหลายร้อยถึงพัน ALP สูงเล็กน้อย — จะถูกถ้าเป็นผู้ป่วย <b>acute viral hepatitis หรือ paracetamol</b> ที่ ALT 2,400",
+   "<b>Choledocholithiasis</b> เป็น cholestatic เหมือนกัน แต่ปวดบิดชายโครงขวาและค่าขึ้นลง — จะถูกถ้าเป็นหญิง 45 ปี มีนิ่วถุงน้ำดี <b>เหลืองเป็น ๆ หาย ๆ ร่วมกับไข้</b>",
+   "<b>Primary biliary cholangitis</b> ALP สูงเด่นเหมือนกัน แต่ท่อน้ำดีใหญ่ไม่ขยาย — จะถูกถ้าเป็นหญิงวัยกลางคน <b>คันนานเป็นปี AMA บวก</b> และ ultrasound เห็นท่อน้ำดีปกติ"
+  ],
+  "trap": "ตอบแค่ \"obstructive jaundice\" ทั้งที่ข้อถามชื่อภาวะจากแลป — ให้เขียน <b>direct (conjugated) hyperbilirubinemia, cholestatic pattern</b> ก่อน แล้วค่อยบอกว่าต้อง <b>ultrasound ดูท่อน้ำดี</b>เพื่อยืนยันการอุดตัน",
+  "summary": [
+   "แกน: <b>direct เกินครึ่งของ total + ALP/GGT เด่น = cholestatic</b> → ถามต่อว่าท่อขยายไหม",
+   "Painless progressive: <b>CA head of pancreas, distal cholangiocarcinoma, ampullary, duodenal CA</b>",
+   "Hilar cholangiocarcinoma: ท่อในตับขยาย แต่<b>ถุงน้ำดีแฟบ</b> · ก้อนล่างทำให้ถุงน้ำดีโต (Courvoisier)",
+   "ไม่ใช่มะเร็ง: CBD stone, stricture หลังผ่าตัด, chronic pancreatitis, <b>IgG4 disease</b>, PSC",
+   "ไม่อุดตัน: ยา (<b>amoxicillin-clavulanate</b>, steroid), PBC, sepsis, TPN",
+   "ลำดับตรวจ: <b>ultrasound → CT pancreas protocol หรือ MRCP</b> → EUS ตัดชิ้นเนื้อเมื่อจำเป็น",
+   "แก้ก่อนผ่า: <b>vitamin K</b> เมื่อ INR ยาว · ระบายก่อนผ่าเมื่อ cholangitis หรือ bilirubin สูงมาก"
+  ],
+  "mnemonic": "<b>\"D เกินครึ่ง + ALP นำ = ท่อ · ALT นำ = ตับ · I นำ = เม็ดเลือด\"</b>",
+  "guide": "ACG Clinical Guideline: Evaluation of Abnormal Liver Chemistries (2017); Schwartz's Principles of Surgery 11th ed. (2019)",
+  "opinion": "<b>เห็นด้วยกับคีย์ direct hyperbilirubinemia ความมั่นใจสูง</b> ส่วน DDx ไฟล์ไม่มีเฉลย เราเฉลยเอง · ค่าแลปและอายุทั้งหมด Claude แต่ง · ตอนสอบใส่ <b>cholangiocarcinoma จากพยาธิใบไม้ตับ</b>ไว้ด้วยเพราะพบมากในไทย",
+  "variants": [
+   "Total bilirubin 4.0 direct 0.4 Hb 7.8 reticulocyte 12% → <b>hemolysis (indirect)</b>",
+   "ชาย 24 ปี เหลืองเล็กน้อยหลังอดอาหาร ALT ปกติ → <b>Gilbert syndrome</b> ไม่ต้องรักษา",
+   "ALP 400 GGT ปกติ bilirubin ปกติ ปวดกระดูก → <b>ALP จากกระดูก</b> เช่น metastasis",
+   "ชาย 68 ปี เหลือง CT เห็นก้อนหัวตับอ่อน 2.5 cm ไม่ติดหลอดเลือด → <b>Whipple operation</b>"
+  ]
+ },
+ "MDCU65|RoA|PPT 2": {
+  "interp": "Ultrasound ชายโครงขวาของหญิง 45 ปี ไข้ ปวด 2 วัน เห็นนิ่วติดคอถุงน้ำดี ผนังหนา 6 mm มีน้ำรอบถุง = <b>acute calculous cholecystitis</b> ถามโรค และ<b>โรคศัลย์อื่นที่ US ช่วยวินิจฉัย</b>",
+  "why": "นิ่วอุด <b>cystic duct</b> ทำให้น้ำดีคั่ง ถุงตึง ผนังบวมขาดเลือด จึงเห็นเป็น<b>ผนังหนาเกิน 4 mm และน้ำรอบถุง</b> นิ่วสะท้อนเสียงหมดจึงมีเงาดำด้านหลัง กดหัวตรวจตรงถุงแล้วเจ็บสุดคือ <b>sonographic Murphy sign</b> ท่อใหญ่ไม่ขยายจึงไม่ใช่ cholangitis US เห็นของเหลว นิ่ว และท่อที่โป่งได้ดี ไม่มีรังสี ทำข้างเตียงได้ จึงใช้ต่อใน <b>FAST, appendicitis, AAA, hydronephrosis</b> และ intussusception · ไฟล์เฉลยว่า <b>\"Acute cholecystitis\"</b> ส่วนคำถามใช้กับโรคอื่นไม่มีเฉลย",
+  "wrong": [
+   "<b>Biliary colic</b> มีนิ่วเหมือนกัน แต่ผนังบาง ไม่มีไข้ ปวดหายใน 6 ชั่วโมง — จะถูกถ้าเป็นหญิงปวดหลังกินของมัน <b>หายเองใน 2 ชั่วโมง</b> US เห็นแค่นิ่วที่กลิ้งตามท่า",
+   "<b>Acute cholangitis</b> มีไข้และปวดชายโครงขวาเหมือนกัน แต่เหลืองและท่อน้ำดีร่วมขยาย — จะถูกถ้าเป็นผู้ป่วย <b>ไข้หนาวสั่น เหลือง CBD 12 mm</b> ต้องระบายด้วย ERCP",
+   "<b>Gallbladder wall edema จากตับแข็ง</b> ผนังหนาได้โดยไม่อักเสบ กดไม่เจ็บ — จะถูกถ้าเป็นคนมี <b>ascites albumin ต่ำ</b> หรือไข้เลือดออก ที่ไม่มีนิ่วและไม่มี Murphy sign",
+   "ตอบว่า US ใช้ดู <b>ลมรั่วในช่องท้องหรือลำไส้อุดตันเป็นหลัก</b> ลมกลับบังเสียงทำให้เห็นยาก — จะถูกถ้าเป็นโรคที่<b>มีของเหลวหรือก้อนตัน</b> เช่น abscess, pseudocyst หรือเลือดในท้อง"
+  ],
+  "trap": "บอกแค่ \"ผนังหนา\" ไม่ให้ตัวเลขและลืม <b>sonographic Murphy</b> ซึ่งได้คะแนนแยก — ข้อหลังให้จัดกลุ่มเป็น<b>ท่อน้ำดีและตับ, ไส้ติ่ง, trauma, หลอดเลือด, ไต</b> จะได้ไม่ซ้ำอวัยวะเดิม",
+  "summary": [
+   "แกน: <b>นิ่ว + ผนัง &gt;4 mm + น้ำรอบถุง + sonographic Murphy = acute cholecystitis</b>",
+   "<b>TG18</b>: อาการเฉพาะที่ + ผลอักเสบทั้งตัว (ไข้ WBC CRP) + ภาพ = definite",
+   "ความรุนแรง: Grade I เบา · <b>II WBC &gt;18,000 หรือเกิน 72 ชั่วโมง</b> · III อวัยวะล้มเหลว",
+   "รักษา: NPO, IV fluid, ยาคลุม gram-negative → <b>early laparoscopic cholecystectomy</b> ใน 72 ชั่วโมงถึง 7 วัน",
+   "ผ่าไม่ไหว: <b>percutaneous cholecystostomy</b> หรือระบายด้วยกล้อง แล้วประเมินผ่าภายหลัง",
+   "US ใช้อื่น: ท่อน้ำดีขยาย, liver abscess, <b>FAST</b>, appendicitis, AAA, hydronephrosis, intussusception",
+   "จุดอ่อน: นิ่วใน <b>distal CBD</b> มักถูกลมใน duodenum บัง → ต่อ MRCP หรือ EUS"
+  ],
+  "mnemonic": "<b>\"นิ่ว–หนา–น้ำ–เจ็บ\"</b> สี่คำของถุงน้ำดีอักเสบบน US",
+  "guide": "Tokyo Guidelines 2018 (TG18); WSES Guidelines on Acute Calculus Cholecystitis (2020)",
+  "opinion": "<b>เห็นด้วยกับคีย์ acute cholecystitis ความมั่นใจสูง</b> ส่วนประโยชน์อื่นของ US ไฟล์ไม่มีเฉลย เราเฉลยเอง · ไม่มีรูปในไฟล์ อายุและอาการ Claude เติม · ตอนสอบยกโรคอื่นอย่างน้อย<b>สี่โรคต่างอวัยวะ</b>",
+  "variants": [
+   "ผู้ป่วย ICU ให้ TPN 3 สัปดาห์ ไข้ US ถุงน้ำดีหนาแต่ไม่มีนิ่ว → <b>acalculous cholecystitis</b>",
+   "เบาหวาน 70 ปี US เห็นลมในผนังถุงน้ำดี → <b>emphysematous cholecystitis</b> ผ่าด่วน",
+   "รถชน BP 80/50 FAST เห็นของเหลวดำที่ Morison pouch → <b>emergency laparotomy</b>",
+   "หญิงตั้งครรภ์ 20 สัปดาห์ ปวด RLQ US มองไม่เห็นไส้ติ่ง → <b>MRI</b> หา appendicitis"
+  ]
+ },
+ "MDCU65|RoA|PPT 3": {
+  "interp": "IVP ของชาย 40 ปี ปวดบิดเอวซ้ายร้าวลงขาหนีบ เห็นเงาทึบเล็กแนวท่อไตซ้ายและทุกอย่างเหนือเงาโป่ง = <b>obstructing left ureteric stone</b> ถามให้<b>บรรยายเป็นลำดับ</b>แล้วให้ชื่อโรค",
+  "why": "นิ่วอุดทำให้แรงดันในท่อไตย้อนไปถึงไต การกรองลดและน้ำปัสสาวะไหลช้า สารทึบแสงจึงค้างในเนื้อไตนาน เห็นเป็น <b>delayed, dense nephrogram</b> ต่อมาสารลงช้าและทำให้ pelvis กับท่อไตโป่ง ปลาย calyces ที่เคยเว้าแหลมกลายเป็นป้าน เรียกว่า <b>hydroureteronephrosis</b> สารหยุดตรงเงาทึบคือจุดอุดตัน ฟิล์มหลังปัสสาวะที่ยังค้างสารยืนยันว่าตันจริง ต้องดู <b>KUB ก่อนฉีดสี</b> เสมอ เพราะสีจะบังนิ่ว · ไฟล์จดเพียง <b>\"IVP อ่านถามความผิดปกติ\"</b> ไม่บอกว่าเห็นอะไรและไม่มีเฉลย",
+  "wrong": [
+   "<b>Staghorn calculus</b> ทึบแสงเหมือนกันแต่เป็นก้อนใหญ่แตกกิ่งใน pelvis และ calyces — จะถูกถ้าเป็นหญิง<b>ติดเชื้อซ้ำ ไม่ปวดบิด</b> KUB เห็นรูปเขากวาง รักษาด้วย PCNL",
+   "<b>Phlebolith</b> เงากลมเล็กในเชิงกรานคล้ายนิ่ว แต่มีจุดใสตรงกลางและอยู่นอกแนวท่อไต — จะถูกถ้าเป็นเงาที่<b>ท่อไตผ่านไปได้ปกติ</b> และไม่มีส่วนเหนือเงาโป่ง",
+   "<b>UPJ obstruction</b> pelvis โป่งมาก แต่ท่อไตไม่โป่งและไม่มีเงาทึบ — จะถูกถ้าเป็นคนหนุ่มสาว<b>ปวดเอวหลังดื่มน้ำมาก</b> สารหยุดที่รอยต่อ pelvis กับท่อไต",
+   "<b>Urothelial carcinoma ของท่อไต</b> เป็น filling defect ขอบไม่เรียบ ไม่ทึบแสง — จะถูกถ้าเป็นชายสูบบุหรี่ 68 ปี <b>ปัสสาวะเป็นเลือดไม่ปวด</b> ต้องส่องท่อไตตัดชิ้นเนื้อ"
+  ],
+  "trap": "กระโดดไปบอก \"นิ่ว\" โดยไม่อ่านเป็นขั้น — พูดให้ครบ <b>KUB → nephrogram → pelvis/calyces → ureter → bladder → post-void</b> เทียบสองข้าง แล้วบอก<b>ข้าง ระดับ และขนาดเงา</b>",
+  "summary": [
+   "แกน: <b>nephrogram ช้าและเข้ม + โป่งเหนือเงาทึบ + ใต้เงาไม่มีสี = นิ่วอุดท่อไต</b>",
+   "จุดแคบที่นิ่วชอบติด: <b>UPJ · จุดข้าม iliac vessels · UVJ</b> ซึ่งแคบที่สุดและพบบ่อยสุด",
+   "ปัจจุบันใช้ <b>non-contrast CT KUB</b> เป็นหลัก · หญิงตั้งครรภ์และเด็กเริ่มด้วย ultrasound",
+   "ไม่เกิน 5 mm หลุดเองได้มาก · 5–10 mm ท่อไตล่างให้ <b>tamsulosin</b> · เกิน 10 mm ใช้ URS หรือ ESWL",
+   "ปวด: <b>NSAIDs ก่อน</b>ถ้าการทำงานไตดี · opioid เป็นตัวสำรอง · ไม่ต้องเร่งให้น้ำเกลือมาก",
+   "ด่วน: <b>ไข้ + ตัน, ไตข้างเดียว, AKI, ปวดคุมไม่ได้</b> → DJ stent หรือ PCN ก่อนเอานิ่วออก",
+   "ก่อนฉีดสี: ถามแพ้ เช็ก <b>creatinine</b> · ไตเสื่อมหรือตั้งครรภ์ไม่ทำ IVP"
+  ],
+  "mnemonic": "<b>\"K–N–P–U–B–P\"</b>: KUB, Nephrogram, Pyelogram, Ureter, Bladder, Post-void",
+  "guide": "EAU Guidelines on Urolithiasis (2024); Campbell-Walsh-Wein Urology 12th ed. (2020)",
+  "opinion": "⚠ <b>ไฟล์ไม่มีเฉลย</b> และไม่มีรูปในไฟล์ ภาพนิ่วท่อไต อายุ และอาการ Claude แต่ง จึง<b>มั่นใจต่ำว่าตรงข้อสอบจริง</b> ปีอื่นออก staghorn และ CA bladder ด้วย · ระดับเงาในคำบรรยายรูป (เชิงกราน) กับเฉลย (L3–4) ไม่ตรงกัน ให้ยึดฟิล์มจริง",
+  "variants": [
+   "IVP เห็น filling defect ขอบขรุขระใน bladder ปัสสาวะเป็นเลือดไม่ปวด → <b>bladder carcinoma</b>",
+   "IVP ปลายท่อไตโป่งคล้ายหัวงูเห่าอยู่ใน bladder มีขอบใสรอบ → <b>ureterocele</b>",
+   "IVP ท่อไตขวาวกเข้าหาแนวกลางเป็นรูปตัว J กลับด้าน ปวดเอวเรื้อรัง → <b>retrocaval ureter</b>",
+   "ปวดเอว ไข้ 39 °C นิ่ว 7 mm ไตบวม BP 90/60 → <b>ระบายด้วย PCN หรือ DJ stent ด่วน</b>"
+  ]
+ }
+}
