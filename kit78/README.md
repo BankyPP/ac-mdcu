@@ -36,5 +36,11 @@
 MCQ ใช้ zq* + gate78 · short answer ใช้ `kit78/BRIEF_SA.md` + `dump_sa.js` + `gate_sa.py` → `parts/meqaudit/patch_sa_*.json` → `node parts/meqaudit/build_fixes.js` แล้ว commit `parts/meqaudit` กับ `data_<ward>/meq_fixes.js` เองก่อนรัน ship.sh (ship.sh ไม่ได้ add ให้)
 - MEQ แบบเคส: `kit78/BRIEF_CASE.md` + `dump_case.js` + `gate_case.py` (แพตช์ patch_sa_c*)
 
+## 🧾 เฉลยท้ายข้อ MEQ/OSCE ครบทุกวอร์ดแล้ว (26 ธ.ค. 2026)
+Subspe 964 · Ped 195 · OB-GYN MDCU 205 · Med MDCU 296 · Med SI 482 · Gyne SI 225 = 2,367 ข้อ · ข้อใหม่ต้องมีครบตั้งแต่แรก: `tools/station_explain_build.py --check` หยุด build ถ้าขาด
+
+## ⤵ ตอบแล้วเลื่อนมาที่ขอบบนกล่องเฉลย (26 ธ.ค. 2026)
+ทุก round ใช้ `toExp(selector)` ใน `site/app.js` เท่านั้น ห้ามใช้ scrollIntoView หลังส่งคำตอบ
+
 ## 🩹 แก้คำตอบ MEQ/OSCE ข้อเดิม (26 ธ.ค. 2026)
 ห้ามแก้ใน data ตรง ๆ → ใส่ `parts/station_fix/<DIR>/fix_NN.json` รูป `{"SET|Ro|ข้อ":{"title","stem","notes","imgAlt","subs":{"1":{"ans","exp","points","kw","crit"}}}}` แล้วรัน `python3 tools/station_explain_build.py <DIR>` · แก้ interp/why/opinion ในแพตช์ `parts/station_explain/` ให้ตรงกัน และย้ายข้อในกลุ่มข้อคล้าย (`mdups.js`) กับ `meq_hy_*.js` ถ้าโรคเปลี่ยน

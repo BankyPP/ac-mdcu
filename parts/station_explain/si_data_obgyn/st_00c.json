@@ -1,0 +1,205 @@
+{
+ "MEQ:SI133|Ro406|MEQ": {
+  "interp": "เคสวัดการดู <b>AUB วัยใกล้หมดระดูที่มีความเสี่ยงเยื่อบุโพรงมดลูก</b> ทีละขั้น: ตั้ง problem list → DDx 3 โรคพร้อมเหตุผล → เลือกการตรวจที่ได้ชิ้นเนื้อ → รักษาครบทั้งเยื่อบุและเบาหวาน",
+  "why": "ระดูที่ห่างออกในวัยใกล้หมดระดูแปลว่า<b>ไข่ไม่ตก</b> จึงมี estrogen โดยไม่มี progesterone ต้าน เยื่อบุหนาแล้วหลุดเป็นหย่อมจนเลือดออกกะปริบกะปรอย เบาหวานเสริมความเสี่ยงผ่าน insulin resistance อายุ 51 ปีเกินเกณฑ์ 45 ปี การตรวจยืนยันจึงต้องเป็น<b>ชิ้นเนื้อ</b> และ fractional curettage แยก endocervix กับ endometrium ให้รู้ตำแหน่งโรค ผล hyperplasia ยังตอบไม่จบจนกว่าจะรู้ว่า<b>มี atypia ไหม</b> ไม่มีใช้ progestin เพราะเป็นมะเร็ง &lt; 5% ใน 20 ปี มีให้ตัดมดลูก · ไฟล์เขียน progestin 3–6 เดือนแล้ว <b>\"follow-up endometrial biopsy\"</b> พร้อมคุม DM",
+  "wrong": [
+   "<b>เรียกว่า postmenopausal bleeding</b> ยังไม่ได้ เพราะระดูขาดเพียง 4 เดือน — จะถูกถ้าเป็นหญิง 56 ปีที่<b>ขาดระดูครบ 12 เดือนแล้ว</b>จึงมีเลือดออก ซึ่งต้องทำ TVS คู่กับชิ้นเนื้อ",
+   "<b>TVS เป็นการตรวจยืนยัน</b> บอกแค่ความหนา ซึ่งเปลี่ยนตามรอบในคนที่ยังมีระดู ไม่บอก atypia — จะถูกถ้าถูกขอ<b>ภาพถ่ายแรก</b>เพื่อหา polyp หรือ submucous myoma ก่อนเลือกวิธีเก็บชิ้นเนื้อ",
+   "<b>Pap smear NILM แปลว่าไม่มีมะเร็งมดลูก</b> ผิดตำแหน่ง เพราะเก็บเซลล์ปากมดลูก — จะถูกถ้าใช้ตัด<b>รอยโรคปากมดลูก</b>ในหญิงที่มาตรวจคัดกรองตามรอบและไม่มีเลือดออก",
+   "<b>ตัดมดลูกทันทีเพราะมีลูกพอแล้ว</b> เกินจำเป็นเมื่อไม่มี atypia — จะถูกถ้าผลเป็น <b>atypical hyperplasia/EIN</b> หรือใช้ progestin ครบ 12 เดือนแล้วโรคไม่ถอย"
+  ],
+  "trap": "ส่วนการรักษาถามว่าดูแล<b>ทั้งหมด</b> แต่คนเขียนแค่ชื่อ progestin — ต้องครบสี่บรรทัด: <b>ทบทวน atypia → ยาพร้อมขนาดและเวลา → biopsy ซ้ำทุก 6 เดือน → คุมเบาหวานและน้ำหนัก</b> แล้วบอกว่าเมื่อไรเปลี่ยนไปผ่าตัด",
+  "summary": [
+   "แกนของเคส: <b>อายุ &gt;45 ปี + AUB = ต้องได้ชิ้นเนื้อเยื่อบุโพรงมดลูก</b> ตาม RTCOG GY 65-025 (2565)",
+   "ระดูห่างหรือขาดในวัยใกล้หมดระดู = <b>anovulation</b> มี estrogen โดยไม่มี progesterone ต้าน เยื่อบุจึงหนาและหลุดไม่เป็นรอบ",
+   "DM และความอ้วนเพิ่มความเสี่ยงผ่าน <b>insulin resistance และ aromatization</b> ในไขมัน",
+   "<b>Fractional curettage</b> ขูด endocervix ก่อนแล้วจึงขูดโพรงมดลูก แยกส่ง 2 ขวด บอกตำแหน่งโรคได้",
+   "<b>ไม่มี atypia</b>: LNG-IUS เป็นทางเลือกแรก หรือ progestin กินต่อเนื่อง ≥6 เดือน เสี่ยงเป็นมะเร็ง &lt;5% ใน 20 ปี (RCOG 2016)",
+   "<b>มี atypia/EIN</b>: total hysterectomy เพราะพบมะเร็งร่วมได้ถึง 43% ในรายที่ตัดมดลูก",
+   "ติดตาม <b>biopsy ทุก 6 เดือน</b> จนลบ 2 ครั้งติดกันเมื่อไม่มี atypia และคุมน้ำตาลกับน้ำหนักควบคู่กันเสมอ"
+  ],
+  "mnemonic": "<b>“A แยกทาง”</b> — No Atypia = ยา (Progestin + biopsy ซ้ำ) · Atypia = ตัด (Hysterectomy)",
+  "guide": "<b>แหล่งอ้างอิง:</b> RTCOG GY 65-025 Approach to AUB (2565) · FIGO PALM-COEIN (2018) · RCOG/BSGE Green-top Guideline No. 67 Management of Endometrial Hyperplasia (2016) · ACOG Clinical Consensus No. 5 Management of EIN–AEH (2023) · ACOG Clinical Practice Update: postmenopausal bleeding (2026) · Berek & Novak's Gynecology 17th ed. (2025)",
+  "opinion": "เห็นด้วยกับคีย์เรื่อง fractional curettage, progestin, biopsy ซ้ำ และคุม DM <b>ความมั่นใจสูง</b> · คีย์ยก CA endometrium อันดับแรก เฉลยนี้ให้ hyperplasia เพราะเข้ากับ anovulation เขียนได้ทั้งคู่ · <b>ไม่เห็นด้วยกับการตัดมดลูกเพราะทำหมันหรือมีลูกพอแล้ว</b> เพราะ RCOG 2016 ไม่ใช้เป็น first line เมื่อไม่มี atypia และให้ยา ≥ 6 เดือน ไม่ใช่ 3–6 เดือน",
+  "variants": [
+   "ผล curettage ได้ชิ้นเนื้อไม่พอวินิจฉัย เลือดยังออก → <b>hysteroscopy with directed biopsy</b>",
+   "อายุ 32 ปี PCOS ผล atypical hyperplasia ยังอยากมีลูก → <b>ตัดมะเร็งออกก่อน แล้วให้ LNG-IUS หรือ progestin พร้อม biopsy ทุก 3 เดือน</b>",
+   "ใส่ LNG-IUS มา 6 เดือน biopsy ปกติครั้งแรก → <b>biopsy ซ้ำอีก 6 เดือน</b> จนลบ 2 ครั้งติดกัน",
+   "Biopsy เป็น endometrioid carcinoma grade 1 → <b>TH + BSO + ประเมิน node</b> ส่ง gyn-oncologist"
+  ]
+ },
+ "MEQ:SI133|Ro406|SEQ 1": {
+  "interp": "ถามการจัดกลุ่ม secondary amenorrhea ตาม <b>4 compartments</b> — ต้องเขียน 3 ชั้น คือ physiologic 1 สาเหตุ อวัยวะครบ 4 ระดับ และสาเหตุ pathologic ระดับละ 2 รวมอย่างน้อย 13 รายการ",
+  "why": "การมีระดูต้องอาศัยสายงาน 4 ชั้น <b>hypothalamus หลั่ง GnRH → pituitary หลั่ง FSH/LH → ovary สร้าง estrogen → uterus มีเยื่อบุและทางออก</b> ชั้นไหนเสียระดูก็หาย การแบ่ง compartment จึงบอกจุดเสียและการตรวจต่อ เช่น ให้ฮอร์โมนแล้วยังไม่มีเลือด = ชั้น I, FSH สูง = ชั้น II, prolactin สูง = ชั้น III, FSH ต่ำในคนผอมหรือเครียด = ชั้น IV ส่วน <b>pregnancy</b> เป็นเหตุ physiologic ที่พบบ่อยสุด จึงต้องตัดก่อนเสมอ · ไฟล์ให้ outflow tract = Asherman, cervical stenosis · ovary = autoimmune, chemo/radiation · anterior pituitary = prolactinoma, Sheehan · hypothalamus = FHA, tumor",
+  "wrong": [
+   "<b>Imperforate hymen, MRKH หรือ Turner แบบคลาสสิก</b> อยู่ในกลุ่มที่ไม่เคยมีระดูเลย — จะถูกถ้าเป็นเด็กหญิง 16 ปี <b>primary amenorrhea</b> มีเต้านมแล้ว ปวดท้องเป็นรอบ และเห็นเยื่อพรหมจารีโป่ง",
+   "<b>วาง Sheehan syndrome ไว้ที่ hypothalamus</b> ผิดชั้น เพราะต่อมใต้สมองส่วนหน้าขาดเลือดหลังตกเลือดคลอด — จะถูกถ้าเหตุคือ <b>craniopharyngioma หรือวัณโรคเยื่อหุ้มสมอง</b> ที่ทำลาย hypothalamus",
+   "<b>ใส่ PCOS เป็นสาเหตุของรังไข่เสื่อม</b> ไม่ตรง เพราะไข่ยังมีมากและ estrogen ไม่ต่ำ — จะถูกถ้าเขียนในกลุ่ม <b>chronic anovulation</b> ของหญิง 24 ปี ระดูห่าง ขนดก PCT มีเลือด",
+   "<b>Menopause เป็นเหตุ pathologic ของรังไข่</b> ไม่ได้ เพราะเป็นไปตามวัย — จะถูกถ้ารังไข่หยุดทำงาน<b>ก่อนอายุ 40 ปี</b> ซึ่งเรียกว่า primary ovarian insufficiency"
+  ],
+  "trap": "เขียนชื่อโรคครบแต่<b>ลืมชื่ออวัยวะของแต่ละชั้น</b> หรือให้โรคไม่ครบ 2 ต่อชั้น — ทำเป็นตาราง 4 แถว 3 ช่อง <b>เลขชั้น | อวัยวะ | 2 โรค</b> แล้วเขียน pregnancy แยกไว้บนสุด จะเช็คได้เองว่าครบ 13 รายการ",
+  "summary": [
+   "<b>4 compartments</b> ไล่จากล่างขึ้นบน: uterus/outflow → ovary → anterior pituitary → hypothalamus",
+   "<b>Physiologic</b>: pregnancy, lactation, menopause จึงต้องส่ง <b>UPT เป็นอย่างแรก</b> แม้ปฏิเสธเพศสัมพันธ์",
+   "นิยามที่ใช้ทั่วไป: เคยมีระดูแล้วขาด <b>≥ 3 เดือน</b> ในคนรอบสม่ำเสมอ หรือ ≥ 6 เดือนในคนรอบไม่สม่ำเสมอ",
+   "<b>FSH สูง</b> = รังไข่เสื่อม · FSH ต่ำหรือปกติร่วมกับ E2 ต่ำ = ต่อมใต้สมองหรือไฮโปทาลามัส",
+   "<b>E+P challenge ไม่มีเลือด</b> = compartment I เช่น Asherman ยืนยันด้วย hysteroscopy หรือ SIS",
+   "<b>TSH และ prolactin</b> ตรวจตั้งแต่ต้น เพราะ hypothyroidism ทำให้ prolactin สูงและแก้ได้ง่าย",
+   "<b>PCOS</b> เป็น chronic anovulation ที่ E2 ไม่ต่ำ progesterone challenge จึงมักมีเลือดออก"
+  ],
+  "mnemonic": "<b>“U-O-P-H” ไล่จากล่างขึ้นบน</b> — Uterus (Asherman) · Ovary (POI) · Pituitary (Prolactinoma, Sheehan) · Hypothalamus (FHA)",
+  "guide": "ESHRE Guideline: Premature Ovarian Insufficiency (2024); Berek & Novak's Gynecology 17th ed. (2025) — Amenorrhea; Williams Gynecology 4th ed. (2020) — Amenorrhea",
+  "opinion": "เห็นด้วยกับคีย์เรื่องอวัยวะและโรคหลัก <b>ความมั่นใจสูง</b> · คีย์ใส่ Cushing syndrome ทั้งใน pituitary และ endocrine จึงควรเลี่ยง และ SLE/APS ไม่ชัดเท่า Addison หรือ autoimmune thyroid · ตอนสอบเลือก<b>ตัวที่ไม่กำกวม</b> คือ Asherman, POI, prolactinoma, Sheehan, FHA",
+  "variants": [
+   "ขาดระดู 6 เดือนหลังตกเลือดคลอดรุนแรง ไม่มีน้ำนม compartment ใด → <b>III, Sheehan syndrome</b>",
+   "นักวิ่งมาราธอน BMI 17 FSH และ E2 ต่ำ prolactin ปกติ → <b>IV, functional hypothalamic amenorrhea</b>",
+   "อายุ 34 ปี ขาดระดู 5 เดือน FSH 62 IU/L → <b>II, primary ovarian insufficiency</b> และส่ง karyotype, FMR1",
+   "ขาดระดูหลังขูดมดลูก E+P challenge ไม่มีเลือด FSH ปกติ → <b>I, Asherman syndrome</b> ยืนยันด้วย hysteroscopy"
+  ]
+ },
+ "MEQ:SI133|Ro406|SEQ 2": {
+  "interp": "ถาม DDx ของ <b>acute pelvic pain ร่วมกับ adnexal mass 6 cm</b> ในหญิงอายุน้อย — ต้องได้ 4 โรคที่ต่างกันจริง แต่ละโรคอธิบายได้ทั้งก้อนและอาการเฉียบพลัน พร้อมระบุข้างซ้าย",
+  "why": "ก้อนที่ปีกมดลูกซ้ายกดเจ็บมากหลังปวดเพียง 6 ชั่วโมง แปลว่าก้อนที่มีอยู่เกิด<b>ภาวะแทรกซ้อนฉับพลัน</b> คือบิดขั้วหรือแตก อายุต่ำกว่า 30 ปีเนื้องอกรังไข่ที่พบบ่อยสุดคือ dermoid ซึ่งมีขั้วยาวและหนักจึงบิดง่าย ก้อนเกิน 5 cm ยิ่งเสี่ยง ส่วน corpus luteum มีหลอดเลือดมาก แตกแล้วเลือดออกในช่องท้องได้ และ <b>ectopic pregnancy</b> ต้องอยู่ในรายการจนกว่า UPT จะลบ เพราะคำว่าโสดไม่ได้บอกว่าไม่มีเพศสัมพันธ์ · ไฟล์ให้ torsion of dermoid, ruptured dermoid, ruptured corpus luteal cyst, ovarian torsion และเตือนว่า <b>\"ใส่ข้างด้วย!!!!\"</b>",
+  "wrong": [
+   "<b>เขียนแค่ dermoid cyst หรือ functional cyst</b> ก้อนที่ไม่แทรกซ้อนมักไม่ปวด จึงอธิบาย 6 ชั่วโมงนี้ไม่ได้ — จะถูกถ้าเป็นหญิง 20 ปี<b>คลำพบก้อนโดยบังเอิญ</b> ไม่ปวด และถามชนิดก้อน",
+   "<b>Acute appendicitis</b> ปวดเฉียบพลันเหมือนกัน แต่อยู่ขวาและไม่มีก้อนที่ปีกมดลูกซ้าย — จะถูกถ้าเป็นหญิง 20 ปี ปวดย้ายจากรอบสะดือมา <b>RLQ มีไข้ เบื่ออาหาร</b>",
+   "<b>เขียน torsion of dermoid และ ovarian torsion เป็นสองโรค</b> เป็นกลไกเดียวกัน อาจได้คะแนนเดียว — จะถูกถ้าระบุต่างกันชัด เช่น <b>paratubal cyst บิด</b> กับรังไข่ปกติที่บิดเอง",
+   "<b>Ovarian cancer เป็นอันดับต้น</b> ในอายุ 20 ปีพบน้อยและมักไม่ปวดฉับพลัน — จะถูกถ้าเป็นหญิงอายุน้อย<b>ก้อนตันโตเร็ว LDH หรือ AFP สูง</b> ซึ่งนึกถึง germ cell tumor"
+  ],
+  "trap": "สองจุดที่เสียง่าย: <b>ไม่ระบุข้างซ้าย</b> กับ <b>ตัด ectopic ทิ้งเพราะโสด</b> — เขียนทุกโรคด้วยรูปแบบเดียว คือภาวะแทรกซ้อน + left + ชนิดก้อน แล้วเติมท้ายว่าต้องส่ง UPT ก่อนตัดการตั้งครรภ์",
+  "summary": [
+   "<b>Acute pelvic pain + adnexal mass</b>: นึกถึง torsion, rupture, ectopic pregnancy และ TOA ก่อน",
+   "อายุ &lt; 30 ปี เนื้องอกรังไข่ที่พบบ่อยคือ <b>mature cystic teratoma (dermoid)</b> และ complication ที่พบบ่อยสุดคือ torsion",
+   "<b>Torsion</b>: ปวดทันที คลื่นไส้อาเจียน ก้อนมัก &gt; 5 cm · Doppler ปกติไม่ตัดออก",
+   "<b>Ruptured corpus luteum</b>: ช่วง luteal phase หลังเพศสัมพันธ์หรือออกแรง เสี่ยงเลือดออกในช่องท้อง",
+   "ส่ง <b>UPT ทุกราย</b> ในวัยเจริญพันธุ์ ตามด้วย ultrasound และ CBC",
+   "Torsion รักษาด้วย <b>laparoscopic detorsion</b> เก็บรังไข่ไว้ แม้สีคล้ำ ร่วมกับ cystectomy เมื่อพบซีสต์ที่ไม่ใช่ functional cyst",
+   "เขียน<b>ข้างของโรคทุกครั้ง</b> ตามที่ตรวจพบ เช่น torsion of left ovarian cyst ไม่ใช่แค่ ovarian torsion"
+  ],
+  "mnemonic": "<b>“T-R-E-A”</b> — Torsion · Rupture (corpus luteum, dermoid) · Ectopic · Abscess (TOA) แล้วเติม “ข้างไหน” ทุกโรค",
+  "guide": "ACOG Practice Bulletin No. 174: Evaluation and Management of Adnexal Masses (2016); ACOG Practice Bulletin No. 193: Tubal Ectopic Pregnancy (2018); Berek & Novak's Gynecology 17th ed. (2025) — Pelvic pain; Williams Gynecology 4th ed. (2020) — Pelvic mass",
+  "opinion": "เห็นด้วยกับคีย์เรื่อง torsion และ ruptured cyst <b>ความมั่นใจสูง</b> · <b>ไม่เห็นด้วยที่คีย์ขีดฆ่า pregnancy เพราะโสด</b> ทางเวชปฏิบัติยังต้องคิดถึง ectopic จนกว่า UPT ลบ · คีย์นับ torsion of dermoid กับ ovarian torsion แยกกันซึ่งซ้ำกลุ่ม จึงควรใช้ 4 โรคที่ไม่ซ้ำ โรคสุดท้ายใช้ ruptured endometrioma แทนได้",
+  "variants": [
+   "อาการเดียวกันแต่ UPT บวก ultrasound ไม่พบถุงในมดลูก → <b>ectopic pregnancy</b>",
+   "ไข้ 39 °C ตกขาวเป็นหนอง ก้อนข้างซ้ายกดเจ็บ CMT บวก → <b>tubo-ovarian abscess</b>",
+   "สงสัย torsion แต่ Doppler ยังเห็น flow ทำอย่างไร → <b>ยังตัดไม่ได้ ทำ diagnostic laparoscopy</b>",
+   "ผ่าตัดพบรังไข่บิดสีม่วงคล้ำในอายุ 20 ปี → <b>detorsion และเก็บรังไข่</b> ไม่ตัดทิ้งจากสีอย่างเดียว"
+  ]
+ },
+ "MEQ:SI133|Ro406|SEQ 3": {
+  "interp": "ถาม<b>ลักษณะตกขาวคลาสสิกของ 4 โรค</b> — แต่ละโรคมีคำสำคัญ 1–2 คำที่ให้คะแนน คือ homogeneous gray, frothy, curd-like และ mucopurulent เขียนสีร่วมกับเนื้อของตกขาวเสมอ",
+  "why": "ลักษณะตกขาวสะท้อนสิ่งที่เกิดขึ้น <b>BV</b> เชื้อ anaerobe แทน lactobacilli จึงบาง เนื้อเดียว และมี amine กลิ่นคาวปลา <b>Trichomonas</b> ทำให้อักเสบแรงและเกิดแก๊ส จึงเหลืองเขียวเป็นฟอง <b>Candida</b> เป็นก้อนเส้นใยเชื้อปนเซลล์เยื่อบุ จึงขาวข้นคล้ายนมบูดและคันมาก ส่วน <b>gonorrhea</b> ติดที่ endocervix หนองจึงไหลออกจากปากมดลูก ไม่ได้สร้างจากผนังช่องคลอด · ไฟล์ให้ homogenously whitish to grayish, yellowish to greenish <b>frothy</b>, <b>curd-like</b> และ yellowish to greenish vaginal discharge",
+  "wrong": [
+   "<b>ตกขาวปกติ (physiologic leukorrhea)</b> ใสหรือขาวขุ่นเล็กน้อยเหมือนกัน แต่ไม่มีกลิ่น ไม่คัน — จะถูกถ้าเป็นหญิง 22 ปี ตกขาวใสยืดได้<b>กลางรอบเดือน</b> pH 4.0 และ wet smear ปกติ",
+   "<b>Chlamydia</b> ให้ mucopurulent จากปากมดลูกคล้าย gonorrhea แต่มักน้อยกว่าหรือไม่มีอาการ — จะถูกถ้า <b>NAAT พบ C. trachomatis</b> และ Gram stain ไม่เห็น intracellular diplococci",
+   "<b>Atrophic vaginitis</b> ตกขาวเหลืองบางได้ แต่เกิดจากขาด estrogen — จะถูกถ้าเป็นหญิง 63 ปี <b>ช่องคลอดซีดบาง แห้ง เจ็บเวลามีเพศสัมพันธ์</b> pH สูง ไม่พบเชื้อ",
+   "<b>สลับ frothy ไปไว้ที่ BV</b> ทำให้ผิดสองโรคพร้อมกัน — จะถูกถ้าคำบรรยายคือ<b>เหลืองเขียว มีฟอง ปากมดลูกมีจุดแดง</b> ซึ่งเป็น trichomoniasis ส่วน BV เรียบบางไม่มีฟอง"
+  ],
+  "trap": "เขียนแค่สี ทำให้ <b>trichomoniasis กับ gonorrhea ได้คำตอบเดียวกัน</b> — ใช้สูตรสี + เนื้อ + กลิ่นหรือแหล่งที่มา แล้ววงคำตัดสิน <b>frothy</b> ให้ตัวแรก และ <b>mucopurulent from endocervix</b> ให้ตัวหลัง · candidiasis ไม่มีกลิ่นคาว",
+  "summary": [
+   "<b>BV</b>: บาง เนื้อเดียว ขาวเทา กลิ่นคาว · Amsel ≥ 3 ใน 4: ตกขาวลักษณะนี้, pH &gt; 4.5, whiff test บวก, clue cells",
+   "<b>Trichomoniasis</b>: เหลืองเขียวเป็นฟอง อาจมี strawberry cervix ยืนยันด้วย wet mount หรือ NAAT ที่ไวกว่า",
+   "<b>VVC</b>: ขาวข้นเป็นก้อน คัน pH ปกติ ดู pseudohyphae ด้วย 10% KOH",
+   "<b>Gonorrhea</b>: mucopurulent จาก endocervix ยืนยันด้วย <b>NAAT</b>",
+   "รักษา (CDC 2021): BV <b>metronidazole 500 mg bid 7 วัน</b> · trichomoniasis หญิงใช้ขนาดเดียวกันและรักษาคู่นอน",
+   "VVC: <b>fluconazole 150 mg ครั้งเดียว</b> หรือ topical azole · ตั้งครรภ์ใช้ topical azole 7 วัน",
+   "Gonorrhea: <b>ceftriaxone 500 mg IM ครั้งเดียว</b> เพิ่ม doxycycline 7 วันเมื่อยังตัด chlamydia ไม่ได้"
+  ],
+  "mnemonic": "<b>“คาว–ฟอง–ก้อน–หนอง”</b> = BV – Trichomonas – Candida – Gonorrhea",
+  "guide": "CDC Sexually Transmitted Infections Treatment Guidelines (2021); Berek & Novak's Gynecology 17th ed. (2025) — Genitourinary infections; Williams Gynecology 4th ed. (2020) — Gynecologic infection",
+  "opinion": "เห็นด้วยกับคีย์ทั้ง 4 โรค <b>ความมั่นใจสูง</b> · gonorrhea คีย์เขียน vaginal discharge แต่จุดติดเชื้อจริงคือ endocervix ให้เขียน <b>mucopurulent cervical discharge</b> จะแยกจาก trichomoniasis ได้ · ลักษณะอย่างเดียวไม่พอวินิจฉัย ต้องตรวจยืนยัน",
+  "variants": [
+   "ตกขาวบางสีเทา pH 5.0 whiff test บวก clue cells 30% → <b>bacterial vaginosis ให้ metronidazole</b>",
+   "หญิงตั้งครรภ์ 20 สัปดาห์ คันมาก ตกขาวเป็นก้อนขาว → <b>topical azole 7 วัน</b> เลี่ยง fluconazole ชนิดกิน",
+   "ตกขาวเหลืองเขียวเป็นฟอง ต้องรักษาใครเพิ่ม → <b>คู่นอน</b> และงดเพศสัมพันธ์จนหาย",
+   "หนองจากปากมดลูก Gram stain พบ intracellular diplococci → <b>ceftriaxone 500 mg IM</b>"
+  ]
+ },
+ "MEQ:SI133|Ro407|MEQ": {
+  "interp": "เคสเดินจาก<b>ซักประวัติ AUB</b> → ส่งตรวจเมื่อรู้ปัจจัยเสี่ยง → รับมือ<b>ภาวะแทรกซ้อนระหว่างทำหัตถการ</b> → ดูแลเมื่อเลือดออกซ้ำใน 2 เดือน คะแนนอยู่ที่ความครบและลำดับความปลอดภัย",
+  "why": "Tamoxifen ต้าน estrogen ที่เต้านม แต่<b>กระตุ้นเยื่อบุมดลูก</b> จึงเกิด polyp, hyperplasia และ carcinoma ได้ เลือดออกครั้งนี้จึงต้องได้ภาพและชิ้นเนื้อแม้อายุ 40 ปี หลัง UPT และ CBC ระหว่างขูด sound วัดได้ 6 cm แต่เครื่องมือเข้าไปลึกเรื่อย ๆ โดยไม่มีแรงต้าน แปลว่า<b>ทะลุผนังมดลูก</b> การหยั่งซ้ำยิ่งทำให้รูกว้าง จึงหยุดแล้วแยกตามสัญญาณชีพ เลือดออกซ้ำใน 2 เดือนนึกถึง polyp ที่เหลือก่อน เพราะเดิมได้มาแค่ชิ้นเล็ก · ไฟล์ให้ <b>หยุดหัตถการ monitor V/S</b>, U/S หา hemoperitoneum และ hysteroscopic polypectomy",
+  "wrong": [
+   "<b>ผ่าเปิดท้องทันทีทุกราย</b> ส่วนใหญ่ทะลุที่ fundus ด้วยของทื่อและหายเอง — จะถูกถ้า<b>ความดันตก ท้องแข็ง หรือเห็นไขมัน/ลำไส้</b>ติดเครื่องมือออกมา",
+   "<b>ให้กลับบ้านทันทีเพราะไม่ปวดท้อง</b> เสี่ยงพลาดเลือดออกช้าหรือลำไส้บาดเจ็บ — จะถูกหลัง<b>เฝ้าดูหลายชั่วโมงแล้วคงที่</b> ultrasound ไม่มีน้ำเพิ่ม และเข้าใจอาการที่ต้องกลับมา",
+   "<b>ให้ COC หรือ progestin คุมเลือดครั้งที่สอง</b> ไม่ได้ เพราะเคยเป็นมะเร็งเต้านม — จะถูกถ้าเป็นหญิง 40 ปีที่เป็น <b>AUB-O ไม่มีข้อห้ามฮอร์โมน</b> และชิ้นเนื้อปกติ",
+   "<b>สรุปว่าเลือดออกเพราะรอยทะลุเดิม</b> แล้วไม่ตรวจโพรงมดลูก รอยเล็กหายไปนานแล้ว — จะถูกถ้าเลือดออกหรือปวดท้อง<b>ภายใน 1–2 วันหลังหัตถการ</b> ซึ่งนึกถึงเลือดในช่องท้องหรือบาดเจ็บข้างเคียง"
+  ],
+  "trap": "พอเห็นคำว่ามะเร็งเต้านม คนมัก<b>ลืม UPT</b> และส่งแค่ TVS กับ Pap ซึ่งไม่ได้ชิ้นเนื้อเยื่อบุ — ใช้กฎว่า <b>tamoxifen + เลือดออก = ต้องได้ชิ้นเนื้อ</b> และตอนเลือดออกซ้ำให้เขียนเรื่องคุยกับทีมเต้านมด้วย",
+  "summary": [
+   "แกนของเคส: <b>ใช้ tamoxifen + AUB = ต้องประเมินโพรงมดลูกและเก็บชิ้นเนื้อ</b> แม้อายุ &lt;45 ปี (RTCOG GY 65-025)",
+   "Tamoxifen ต้าน estrogen ที่เต้านมแต่<b>กระตุ้นเยื่อบุมดลูก</b> → polyp, hyperplasia, carcinoma, sarcoma",
+   "หญิงวัยเจริญพันธุ์ที่มี AUB ต้องได้ <b>UPT และ CBC</b> ก่อนเสมอ",
+   "สัญญาณมดลูกทะลุ: <b>loss of resistance</b> และเครื่องมือลึกเกินค่าที่ sound ได้",
+   "ทะลุด้วยของทื่อตรง fundus และ stable → <b>หยุดทำ เฝ้า V/S กับหน้าท้อง</b>",
+   "<b>Suction, ของมีคม, ด้านข้าง หรือเห็นไขมัน/ลำไส้</b> → laparoscopy ส่วน unstable → resuscitate แล้วผ่าฉุกเฉิน",
+   "เลือดออกซ้ำ → <b>TVS ± SIS และ hysteroscopic polypectomy</b> ส่งชิ้นเนื้อ พร้อมทบทวน tamoxifen กับทีมเต้านม และเลี่ยงฮอร์โมน"
+  ],
+  "mnemonic": "<b>“STOP”</b> — Stop procedure · Take vitals · Observe abdomen/US · Prepare laparoscopy",
+  "guide": "<b>แหล่งอ้างอิง:</b> RTCOG GY 65-025 Approach to AUB (2565) · FIGO PALM-COEIN (2018) · ACOG Committee Opinion No. 601 Tamoxifen and Uterine Cancer (2014) · US MEC (2024) · SASGOG Pearls of Exxcellence: Perforation During a D&C · Williams Gynecology 4th ed. (2020) · Berek & Novak's Gynecology 17th ed. (2025)",
+  "opinion": "เห็นด้วยกับ uterine perforation และแนว stable/unstable <b>ความมั่นใจสูง</b> · คีย์ขาด UPT และ endometrial sampling ที่ RTCOG GY 65-025 แนะนำในผู้ใช้ tamoxifen · ATB หลังทะลุหลักฐานจำกัด · ครั้งที่สองน่าจะเป็น polyp มากกว่า hematoma <b>มั่นใจปานกลาง</b>",
+  "variants": [
+   "หลังทะลุเฝ้าดู 6 ชั่วโมง ชีพจร 120 ท้องตึงขึ้น free fluid เพิ่ม → <b>resuscitate และผ่าตัดด่วน</b>",
+   "ใช้ tamoxifen ไม่มีเลือดออก ขอตรวจ TVS ทุกปี → <b>ไม่แนะนำ routine ให้มาทันทีเมื่อเลือดออก</b>",
+   "หลังทะลุ 2 วัน มีไข้ ปวดท้อง guarding → <b>สงสัยลำไส้ทะลุ รับไว้ ให้ ATB และผ่าตัดสำรวจ</b>",
+   "ใช้ tamoxifen แล้วพบ atypical hyperplasia → <b>hysterectomy และทบทวนการใช้ tamoxifen กับ oncologist</b>"
+  ]
+ },
+ "MEQ:SI133|Ro407|SEQ 1": {
+  "interp": "ถามวิธีคุมกำเนิด <b>4 วิธีที่ใช้ได้ใน 6 สัปดาห์แรกหลังคลอดขณะให้นม</b> — แกนคือเลือกวิธีที่ไม่มี estrogen และรู้ว่า IUD มีช่วงเวลาที่ควรใส่ ไม่ใช่ใส่วันไหนก็ได้",
+  "why": "หลังคลอดเลือดแข็งตัวง่ายอยู่แล้ว <b>estrogen ยิ่งเพิ่มความเสี่ยง VTE</b> และอาจลดน้ำนม จึงตัดยาคุมฮอร์โมนรวมทุกชนิดออก ที่เหลือคือวิธีที่มีแต่ progestin หรือไม่มีฮอร์โมน POP กับยาฝังไม่รบกวนน้ำนมอย่างมีนัยสำคัญ ถุงยางใช้ได้ทันทีที่เริ่มมีเพศสัมพันธ์ ส่วน <b>IUD ต้องใส่ถูกเวลา</b> ภายใน 48 ชั่วโมงหรือรอ ≥ 4 สัปดาห์ เพราะช่วงกลางมดลูกกำลังหดตัว ห่วงจึงหลุดและเสี่ยงทะลุมากขึ้น · ไฟล์ให้ <b>ถุงยาง, POP, ยาฝัง 5 ปี/3 ปี และ IUD</b> ทั้ง copper กับ hormone ส่วน DMPA ถูกขีดฆ่าว่า MEC 3",
+  "wrong": [
+   "<b>COC, แผ่นแปะ หรือวงแหวน</b> มี estrogen ก่อน 6 สัปดาห์ขณะให้นมเป็น WHO category 4 — จะถูกถ้าเป็นหญิงหลังคลอด <b>เกิน 6 เดือน</b> ไม่มีความเสี่ยงลิ่มเลือดและความดันปกติ",
+   "<b>LAM เป็นวิธีเดียวโดยไม่บอกเงื่อนไข</b> ป้องกันไม่ได้ถ้าให้นมผสมหรือระดูมาแล้ว — จะถูกถ้าให้<b>นมแม่ล้วนทั้งกลางวันกลางคืน ยังไม่มีระดู</b> และทารกอายุต่ำกว่า 6 เดือน",
+   "<b>นับวันหรือดูมูกปากมดลูก</b> ใช้ไม่ได้ เพราะรอบเดือนยังไม่กลับมาและมูกแปลยาก — จะถูกถ้าเป็นหญิงที่<b>ระดูกลับมาสม่ำเสมอหลายรอบ</b>แล้วและยอมรับโอกาสพลาดสูงกว่า",
+   "<b>Diaphragm หรือ cervical cap ทันทีหลังคลอด</b> ปากมดลูกและช่องคลอดยังเปลี่ยนขนาด — จะถูกถ้า<b>พ้น 6 สัปดาห์</b> มดลูกเข้าอู่แล้ว และวัดขนาดใหม่"
+  ],
+  "trap": "เขียน \"IUD\" เฉย ๆ โดย<b>ไม่ระบุเวลาที่ใส่ได้</b> หรือใช้ DMPA เป็นหนึ่งในสี่วิธีหลักทั้งที่บางแหล่งยังให้ category 3 — เลือก <b>POP, implant, IUD (≤ 48 ชั่วโมงหรือ ≥ 4 สัปดาห์), ถุงยาง</b> แล้วปิดด้วย \"เลี่ยง estrogen\"",
+  "summary": [
+   "หลังคลอดและให้นม: เลือกวิธี <b>ไม่มี estrogen</b> คือ POP, implant, IUD, ถุงยาง หรือทำหมันเมื่อมีบุตรพอแล้ว",
+   "<b>COC</b> ก่อน 6 สัปดาห์ขณะให้นม = WHO category 4 และ 6 สัปดาห์ถึง 6 เดือน = category 3",
+   "<b>IUD</b>: ภายใน 48 ชั่วโมง หรือ ≥ 4 สัปดาห์ · ช่วงระหว่างนั้นเสี่ยงหลุด และห้ามใส่เมื่อมี puerperal sepsis",
+   "<b>Implant</b>: levonorgestrel 75 mg × 2 แท่ง 5 ปี · etonogestrel 68 mg 1 แท่ง 3 ปี",
+   "<b>LAM</b>: ให้นมเต็มที่ + ยังไม่มีระดู + ทารก &lt; 6 เดือน ป้องกันได้ราว 98% ขาดเงื่อนไขใดต้องเริ่มวิธีอื่นทันที",
+   "<b>DMPA</b>: WHO MEC เดิม category 3 → <b>ฉบับ 2025 เป็น 2</b> และเป็น 1 หลัง 6 สัปดาห์",
+   "ถ้าไม่ให้นม ไข่อาจตกได้ตั้งแต่ราว <b>4 สัปดาห์</b> หลังคลอด จึงควรวางแผนก่อนกลับบ้าน"
+  ],
+  "mnemonic": "<b>“P-I-I-C” ไม่มี E</b> — POP · Implant · IUD · Condom (E = Estrogen เลี่ยง)",
+  "guide": "WHO Medical Eligibility Criteria for Contraceptive Use, 6th ed. (2025); US Medical Eligibility Criteria for Contraceptive Use (CDC, 2024); Berek & Novak's Gynecology 17th ed. (2025) — Contraception",
+  "opinion": "เห็นด้วยกับคีย์เรื่องถุงยาง POP ยาฝัง และ IUD <b>ความมั่นใจสูง</b> · <b>DMPA \"MEC 3\" เป็น WHO ฉบับก่อน</b> ฉบับ 2025 ปรับเป็น category 2 แล้ว · ลายมือ \"fertilization\" น่าจะหมายถึง sterilization · ใช้ 4 วิธีแรกที่ทุกแหล่งตรงกันก่อน",
+  "variants": [
+   "หลังคลอด 3 สัปดาห์ ให้นม ขอยาเม็ดรวม → <b>ยังไม่ให้ เปลี่ยนเป็น POP หรือ implant</b>",
+   "หลังคลอด 2 สัปดาห์ ต้องการ copper IUD → <b>นัดใส่เมื่อครบ 4 สัปดาห์ ใช้ถุงยางหรือ POP ไปก่อน</b>",
+   "หลังคลอด 8 สัปดาห์ ให้นม ต้องการยาฉีด → <b>DMPA ได้ เป็น category 1 ทั้ง WHO และ US MEC</b>",
+   "หลังคลอด 5 เดือน ให้นมล้วน แต่ระดูมาแล้ว → <b>LAM ใช้ไม่ได้แล้ว เริ่มวิธีอื่นทันที</b>"
+  ]
+ },
+ "MEQ:SI133|Ro407|SEQ 2": {
+  "interp": "ถาม 2 ส่วนต่อเนื่องกัน คือ<b>วินิจฉัยจาก dysmenorrhea + CDS nodularity</b> แล้วบอกยา 5 ตัว — ultrasound ปกติเป็นตัวหลอก และคะแนนส่วนใหญ่อยู่ที่ชื่อยาซึ่งควรอยู่คนละกลุ่ม",
+  "why": "คลำพบ<b>ตุ่มที่ cul-de-sac</b> แปลว่ามีรอยโรคฝังอยู่ที่ uterosacral ligament หรือช่องหลังมดลูก จึงเป็น secondary dysmenorrhea จาก endometriosis ส่วน ultrasound ปกติไม่ตัดโรค เพราะรอยโรคผิวเยื่อบุช่องท้องมองไม่เห็นด้วยภาพ ยาทุกตัวมุ่งไปที่<b>ลด prostaglandin หรือลด estrogen/ทำให้เยื่อบุฝ่อ</b> จึงเลือกให้ต่างกลไกได้ คือ NSAIDs, COC, progestin, LNG-IUS และ GnRH analog ซึ่งต้องให้ add-back กันกระดูกบาง · ไฟล์วินิจฉัย <b>\"Pelvic endometriosis\"</b> และให้ GnRH agonist/antagonist, progestin, COC, IUD, ยาฝัง, aromatase inhibitor",
+  "wrong": [
+   "<b>Primary dysmenorrhea</b> ปวดระดูแรงเหมือนกัน แต่ตรวจภายในต้องปกติ — จะถูกถ้าเป็นหญิง 17 ปี ปวดบีบวันแรกของระดู เริ่มราว 1 ปีหลัง menarche <b>ไม่มีตุ่มหรือก้อน</b> และดีขึ้นด้วย NSAIDs",
+   "<b>Adenomyosis</b> ปวดระดูมากเหมือนกัน แต่ระดูมากและมดลูกโตนุ่ม — จะถูกถ้าเป็นหญิง 42 ปี มีลูก 2 คน <b>มดลูกโตสม่ำเสมอ</b> และ TVS เห็น myometrial cysts",
+   "<b>Copper IUD</b> เป็นห่วงเหมือนกัน แต่เพิ่มปวดและเพิ่มเลือดระดู — จะถูกถ้าเป็นหญิงที่ต้องการ<b>คุมกำเนิดแบบไม่มีฮอร์โมน</b> และไม่ปวดระดู ส่วนโรคนี้ต้องเป็น LNG-IUS",
+   "<b>Aromatase inhibitor เดี่ยว ๆ</b> ในวัยเจริญพันธุ์ทำให้ FSH ขึ้นจนเกิดถุงน้ำรังไข่ — จะถูกถ้าใช้<b>คู่กับ progestin หรือ GnRH analog</b> ในคนที่ดื้อยาอื่น หรือเป็นหญิงหมดระดูแล้ว"
+  ],
+  "trap": "ให้ยา 5 ชื่อที่<b>อยู่กลุ่มเดียวกันหมด</b> เช่น progestin 4 ตัว ดูเหมือนรู้ไม่ครบ — เขียนชื่อยาพร้อมกลุ่ม <b>คนละกลไกให้มากที่สุด</b> และมียาฮอร์โมนอย่างน้อย 4 ตัว อย่าใส่ SPRMs ที่ยังไม่มีใช้จริง",
+  "summary": [
+   "<b>Dysmenorrhea + CDS nodularity</b> = endometriosis จนกว่าจะพิสูจน์เป็นอื่น แม้ ultrasound ปกติ เพราะ peritoneal implant มองไม่เห็นด้วยภาพ",
+   "วินิจฉัย<b>ทางคลินิกแล้วเริ่มยาได้</b> ไม่ต้อง laparoscopy ก่อน (ACOG CPG 11 ปี 2026, ESHRE 2022)",
+   "ไม่ใช้ <b>CA-125</b> วินิจฉัย เพราะไม่ไวและไม่จำเพาะพอ ค่าปกติไม่ตัดโรค",
+   "ขั้นแรก: <b>NSAIDs + COC หรือ progestin</b> เช่น dienogest 2 mg/วัน แล้วประเมินผลราว 3 เดือน",
+   "ขั้นที่สอง: <b>GnRH agonist + add-back</b> หรือ GnRH antagonist · aromatase inhibitor ในรายดื้อยาและต้องคู่กับยากดรังไข่",
+   "<b>LNG-IUS</b> ใช้ได้ copper IUD ใช้ไม่ได้เพราะเพิ่ม dysmenorrhea",
+   "ถ้า<b>อยากมีบุตร</b> ฮอร์โมนกดโรคไม่ช่วย ให้ประเมินภาวะมีบุตรยาก ผ่าตัด หรือ ART"
+  ],
+  "mnemonic": "<b>“N-C-P-L-G”</b> — NSAIDs · COC · Progestin (dienogest/DMPA) · LNG-IUS · GnRH analog",
+  "guide": "ACOG Clinical Practice Guideline No. 11: Diagnosis of Endometriosis (2026); ESHRE Guideline: Endometriosis (2022); Berek & Novak's Gynecology 17th ed. (2025) — Endometriosis",
+  "opinion": "เห็นด้วยกับคีย์ทั้งการวินิจฉัยและกลุ่มยา <b>ความมั่นใจสูง</b> · คีย์เขียน \"IUD\" เฉย ๆ ต้องระบุ <b>LNG-IUS</b> และคีย์ไม่มี NSAIDs ซึ่งเป็นยาแรกที่ใช้จริง · อาจารย์อาจยึดสไลด์ hormonal pathways จึงควรมียาฮอร์โมนอย่างน้อย 4 ตัว",
+  "variants": [
+   "หญิงรับยาครบแล้วปวดลดลง ถามว่าใช้ dienogest คุมกำเนิดได้ไหม → <b>ใช้ถุงยางร่วม</b> เพราะไม่ได้ขึ้นทะเบียนคุมกำเนิด",
+   "ใช้ COC และ dienogest ครบ 6 เดือนยังปวดมาก → <b>GnRH analog + add-back หรือ laparoscopic surgery</b>",
+   "เป็น migraine with aura ต้องการยาฮอร์โมน → <b>progestin-only เช่น dienogest ไม่ใช้ COC</b>",
+   "แต่งงานแล้วอยากมีบุตรเร็ว ปวดพอทนได้ → <b>หยุดยาฮอร์โมน ประเมิน infertility และคุมปวดด้วยยาแก้ปวด</b>"
+  ]
+ }
+}

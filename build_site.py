@@ -12,6 +12,8 @@ _r=_sp.run(['node','tools/style_gate.js','--all'],capture_output=True,text=True)
 if _r.returncode: raise SystemExit('หยุด build: เฉลยยังไม่ตรงตัวอย่างหลัก')
 _r=_sp.run(['node','tools/similar_gate.js'],capture_output=True,text=True); print((_r.stdout or _r.stderr).rstrip())   # ข้อใหม่ทุกข้อต้องเทียบหาข้อคล้าย (Parallel Quiz) ก่อนขึ้นเว็บ (26 ธ.ค. 2026)
 if _r.returncode: raise SystemExit('หยุด build: ยังไม่ได้เทียบข้อคล้าย')
+_r=_sp.run([sys.executable,'tools/station_explain_build.py','--check'],capture_output=True,text=True); print((_r.stdout or _r.stderr).rstrip())   # MEQ/OSCE ทุกข้อต้องมีเฉลยท้ายข้อครบ (ผู้ใช้สั่ง 26 ธ.ค. 2026)
+if _r.returncode: raise SystemExit('หยุด build: เฉลยท้ายข้อ MEQ/OSCE ไม่ครบ')
 AV=sys.argv[1:];INST=''
 for i,a in enumerate(AV):
     if a.startswith('--inst='):INST=a.split('=',1)[1]

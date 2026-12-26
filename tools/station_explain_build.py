@@ -2,11 +2,19 @@
 """เฉลยท้ายข้อ (กล่อง "สรุปข้อ") ของ MEQ/OSCE ให้ลึกเท่า MCQ (ผู้ใช้สั่ง 26 ธ.ค. 2026 · ทวทว)
 แพตช์ parts/station_explain/<slug>/*.json {key: {interp, why, wrong[], trap, summary[], mnemonic, guide, opinion, variants[]}}
   key ตาม kit78/dump_st.js (MEQ จากไฟล์ meq_b ขึ้นต้น "MEQ:") → <dir>/osce_explain.js, <dir>/meq_explain.js (build_site.py โหลดหลัง opinions)
+python3 tools/station_explain_build.py --check   ทุกข้อ MEQ/OSCE ทุกวอร์ดต้องมีเฉลยท้ายข้อครบ (build_site.py เรียกเอง · ขาด = หยุด build)
 python3 tools/station_explain_build.py [slug]   ไม่ผ่าน kit78/gate_st.py = หยุด"""
 import glob, json, os, re, subprocess, sys
 R=os.path.dirname(os.path.dirname(os.path.abspath(__file__)));os.chdir(R)
 LT=re.compile(r"<(?!/?(?:b|i|u|br|sup|sub)\b)")
 esc=lambda v:LT.sub("&lt;",v) if isinstance(v,str) else [esc(x) for x in v]
+if '--check' in sys.argv:
+    bad=[];n=0
+    for d in sorted(x for x in glob.glob('data*')+glob.glob('*/data*') if glob.glob(x+'/osce_b*.js') or glob.glob(x+'/meq_b*.js')):
+        t='/tmp/_stc.json';subprocess.run(['node','kit78/dump_st.js',d,t],check=True,stdout=subprocess.DEVNULL)
+        A=json.load(open(t,encoding='utf-8'));n+=len(A);bad+=[f'{d} {k}' for k,q in A.items() if not (q.get('why') and q.get('wrong') and q.get('variants'))]
+    if bad:sys.exit(f'❌ ด่านเฉลยท้ายข้อ MEQ/OSCE: ขาด {len(bad)} ข้อ — เขียนตาม kit78/BRIEF_ST.md ก่อน\n'+'\n'.join(bad[:15]))
+    print(f'✅ ด่านเฉลยท้ายข้อ MEQ/OSCE: ครบ {n} ข้อ');sys.exit()
 for s in sys.argv[1:] or sorted(os.path.basename(p) for p in glob.glob('parts/station_explain/*') if os.path.isdir(p)):
     d=s.replace('si_','si/',1) if s.startswith('si_') else s;F=sorted(glob.glob(f'parts/station_explain/{s}/*.json'))
     if not F:continue
