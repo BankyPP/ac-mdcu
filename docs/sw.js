@@ -18,6 +18,7 @@ self.addEventListener("fetch",e=>{
   if(u.origin!==location.origin||!u.href.startsWith(self.registration.scope))return;
   const rest=u.pathname.slice(new URL(self.registration.scope).pathname.length);
   if(rest.includes("/"))return;   /* img/ → network + browser cache; a deeper site (e.g. si/) has its own worker */
+  if(u.searchParams.has("r"))return;   /* 26 Dec 2026: a retry of a silent request (wFetch in app.js) → straight to the network */
   if(u.searchParams.has("v")){
     e.respondWith(caches.open(CN).then(async c=>{const hit=await c.match(r);if(hit)return hit;
       const res=await fetch(r);if(res.ok)e.waitUntil(putV(c,r,res.clone()));return res;}));

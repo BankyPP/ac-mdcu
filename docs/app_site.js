@@ -3257,7 +3257,7 @@ const setKey=q=>q.set+" "+q.ro;
    a = data_<ward>.json: what the ward home needs (questions without explanations, Unit/MEQ/OSCE banks, tags…) → the ward home shows
    x = data_<ward>_x.json: explanations (aligned to the questions by position), Round I/O, textbooks, High-yield summaries, OSCE refs — starts loading right after a;
        every page of the ward other than its home waits for it (tools/ward_split.js) · artifact/inline builds have everything already loaded */
-const WLOAD=typeof WSRC!=="undefined"&&WSRC?WSRC:null,WGOT={},WPEND={};
+const WLOAD=typeof WSRC!=="undefined"&&WSRC?WSRC:null,WGOT={},WPEND={},WBAD={};
 const wFiles=(id,k)=>(WLOAD&&WLOAD[id]&&WLOAD[id][k])||[];
 const wLoaded=id=>!wFiles(id,"a").length||!!WGOT["a:"+id];
 const wxLoaded=id=>!wFiles(id,"x").length||!!WGOT["x:"+id];
@@ -3328,10 +3328,14 @@ WL.forEach(w=>{if(wLoaded(w.id))initWard(w);else WARDS[w.id]={QB:[],cfg:w};});
 function wFetch(key,files,cb){
   if(WGOT[key])return Promise.resolve();if(WPEND[key]){if(cb)WPEND[key].cb=cb;return WPEND[key].p;}
   const tot=files.reduce((a,f)=>a+(f.s||0),0)||1,ctl={cb,got:0};const tick=()=>{if(ctl.cb)ctl.cb(Math.min(1,ctl.got/tot));};
-  const one=async f=>{const r=await fetch(f.u);if(!r.ok)throw new Error("HTTP "+r.status);
-    if(!r.body||!r.body.getReader){const t=await r.text();ctl.got+=f.s||0;tick();return t;}
-    const rd=r.body.getReader(),ch=[];let n=0;for(;;){const x=await rd.read();if(x.done)break;ch.push(x.value);n+=x.value.length;ctl.got+=x.value.length;tick();}
-    const u=new Uint8Array(n);let o=0;ch.forEach(c=>{u.set(c,o);o+=c.length;});return new TextDecoder().decode(u);};
+  /* 26 Dec 2026 (ค้างหน้า "กำลังโหลดข้อสอบ"): a request that goes silent for 12 s is dropped and asked again (&r=n = past the service worker); after 3 tries → the "ลองใหม่" page */
+  const try1=async(f,k)=>{const ac=typeof AbortController!=="undefined"?new AbortController():null;let tm=0,no,n=0;const quiet=new Promise((_,j)=>{no=j;}),beat=()=>{clearTimeout(tm);tm=setTimeout(()=>{no(new Error("stalled"));try{if(ac)ac.abort();}catch(e){}},12000);};
+    const get=async()=>{const r=await fetch(k?f.u+(f.u.includes("?")?"&":"?")+"r="+k+now().toString(36):f.u,ac?{signal:ac.signal}:undefined);if(!r.ok)throw new Error("HTTP "+r.status);beat();
+      if(!r.body||!r.body.getReader){clearTimeout(tm);const t=await r.text();ctl.got+=f.s||0;tick();return t;}
+      const rd=r.body.getReader(),ch=[];for(;;){const x=await rd.read();if(x.done)break;beat();ch.push(x.value);n+=x.value.length;ctl.got+=x.value.length;tick();}
+      const u=new Uint8Array(n);let o=0;ch.forEach(c=>{u.set(c,o);o+=c.length;});return new TextDecoder().decode(u);};
+    beat();const g=get();g.catch(()=>{});try{return await Promise.race([g,quiet]);}catch(e){ctl.got-=n;n=0;throw e;}finally{clearTimeout(tm);}};
+  const one=async f=>{for(let k=WBAD[f.u]?1:0,t=0;;k++,t++){try{const x=await try1(f,k);delete WBAD[f.u];return x;}catch(e){WBAD[f.u]=1;if(t>=2)throw e;}}};
   ctl.p=Promise.all(files.map(one)).finally(()=>{delete WPEND[key];});WPEND[key]=ctl;return ctl.p;}
 const runJS=t=>new Promise((ok,no)=>{const sc=document.createElement("script"),url=URL.createObjectURL(new Blob([t],{type:"text/javascript"}));
   sc.src=url;sc.onload=()=>{URL.revokeObjectURL(url);sc.remove();ok();};sc.onerror=()=>{URL.revokeObjectURL(url);no(new Error("script"));};document.head.appendChild(sc);});
