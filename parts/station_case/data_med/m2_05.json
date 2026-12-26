@@ -1,0 +1,137 @@
+{
+ "MDCU74|RoX|4": {
+  "c": "A 25-year-old man, an office worker, is brought to the hospital by a friend after a loss of consciousness 1 hour ago while he was at a restaurant. He is now awake and can answer questions, and the friend saw the whole event. Temperature is 36.9°C, blood pressure 124/76 mmHg, pulse rate 92/min and capillary blood glucose 104 mg/dL. Both are simulated and will answer your questions. The examiner is observing.",
+  "s": [
+   "Take a history about this episode from the patient and the friend who saw it.",
+   "What is the most likely diagnosis, based on the history you obtained?"
+  ]
+ },
+ "MDCU74|RoX|5": {
+  "c": "A 35-year-old woman, a flight attendant, has had palpitations, heat intolerance and weight loss for 3 months. She has never had neck surgery and takes no medication. Thyroid function tests show TSH &lt;0.01 mIU/L (normal 0.4–4.0) and free T4 3.8 ng/dL (normal 0.9–1.7). She is a simulated patient and has given consent to be examined. The examiner is observing and will tell you the findings when you perform each step correctly.",
+  "s": [
+   "Examine this patient’s thyroid gland and skin, and report your findings.",
+   "Give two differential diagnoses for this patient’s condition."
+  ]
+ },
+ "MDCU74|RoX|6": {
+  "c": "A 50-year-old man, a motorcycle taxi driver, comes to the clinic because of swelling of both legs for 1 month. He has drunk alcohol every day for 10 years. Temperature is 36.8°C, blood pressure 110/66 mmHg, pulse rate 88/min and respiratory rate 18/min. He is a simulated patient and will answer your questions. The examiner is observing and will give you the findings when you examine him.",
+  "s": [
+   "Take an organ-specific history from this patient for the one organ system that you suspect most.",
+   "Examine the organ system that you suspect on this patient, and report your findings.",
+   "State your provisional diagnosis."
+  ]
+ },
+ "MDCU74|RoX|7": {
+  "c": "A 72-year-old woman with hypertension comes to the clinic for a routine visit. She has had palpitations on and off for 3 months, but she has no chest pain, syncope or breathlessness. Blood pressure is 136/82 mmHg, and oxygen saturation is 98% on room air. There are no signs of heart failure. Her 12-lead EKG is shown.",
+  "s": [
+   "Describe this EKG, including both the positive and the negative findings.",
+   "What is the EKG diagnosis?"
+  ]
+ },
+ "MDCU74|RoX|8": {
+  "c": "A 38-year-old woman comes to the clinic because of tingling around her mouth and painful cramps in both hands on and off for 2 weeks. She is alert, with a blood pressure of 118/74 mmHg and a pulse rate of 78/min. Her muscle power is normal. A bedside test is performed on her arm, and it is positive. A drawing of the test is shown.",
+  "s": [
+   "What is the name of the sign shown in the drawing?",
+   "Give two causes of a positive result.",
+   [
+    "How is this bedside test performed?",
+    3,
+    2,
+    [
+     0
+    ],
+    "<b>วิธีทำ</b>: พันผ้าวัดความดันที่ต้นแขน บีบลมให้ <b>สูงกว่า systolic BP ~20 mmHg ค้างไว้ 3 นาที</b> (ทำให้ ischemia ของเส้นประสาท)"
+   ],
+   [
+    "What is a positive result, and what does it mean?",
+    3,
+    2,
+    [
+     1,
+     2
+    ],
+    "<b>Positive</b> = <b>carpal spasm (main d'accoucheur)</b>: <b>wrist flexion + MCP flexion + IP extension + thumb/fingers adduction</b> · <b>แปลผล</b>: positive = latent tetany จาก hypocalcemia (ไวกว่า Chvostek sign — ~94% ของ hypocalcemia; พบ positive ใน ~1–4% ของคนปกติ) → ตรวจ <b>ionized/albumin-corrected Ca, Mg, phosphate, PTH, 25-OH vitamin D, Cr</b>, EKG (QT ยาว) · Chvostek sign = เคาะ facial nerve หน้าหู → มุมปากกระตุก (ไม่จำเพาะ)"
+   ]
+  ]
+ },
+ "MDCU74|RoX|9": {
+  "c": "A 69-year-old woman with diabetes is brought to the hospital because of weakness of the left side of her face and her left arm and leg since she woke up yesterday morning. She does not seem to notice the problem and keeps bumping into things on her left. She has had no headache or vomiting. Blood pressure is 162/88 mmHg and pulse rate 90/min, irregular. Capillary blood glucose is 156 mg/dL. A non-contrast CT scan of the brain is shown.",
+  "s": [
+   "Describe the findings on this CT scan, including the side, the area involved and any mass effect.",
+   "What is the most likely diagnosis, including the vascular territory?"
+  ],
+  "alt": "CT สมองไม่ฉีดสี ภาพตัดขวาง: ปื้นดำรูปลิ่มกว้างทางด้านซ้ายของภาพ ฐานชิดผิวสมอง ยอดชี้เข้าหา ventricle กินพื้นที่ด้านข้างตั้งแต่ส่วนหน้าถึงเหนือใบหู · ในปื้นมองไม่เห็นขอบระหว่างเนื้อเทากับเนื้อขาว แถบเนื้อเทาที่ก้น Sylvian fissure หายไป · ร่องสมองข้างเดียวกันตื้นกว่าอีกข้าง ventricle ข้างเดียวกันแคบกว่าเล็กน้อย · ไม่มีเงาขาวในเนื้อสมอง"
+ },
+ "MDCU74|RoX|10": {
+  "c": "A 63-year-old man who has never been vaccinated against respiratory infections is admitted with fever, chills and cough with rust-colored sputum for 2 days. Temperature is 39.3°C, blood pressure 118/70 mmHg, pulse rate 110/min, respiratory rate 24/min and SpO<sub>2</sub> 93% on room air. The chest radiograph confirms pneumonia of the right lung. A Gram-stained smear of his sputum is shown.",
+  "s": [
+   "Read the Gram stain of this patient’s sputum.",
+   "What is the most likely pathogen?",
+   "What antibiotics would you choose for this patient, according to the drug susceptibility of the organism?"
+  ]
+ },
+ "MDCU74|RoX|11": {
+  "c": "A 70-year-old man comes to the emergency department because he has been unable to pass urine for 10 hours and has lower abdominal pain. For the past year his urinary stream has been weak. Blood pressure is 150/86 mmHg and pulse rate 98/min. The bladder is palpable. There is no blood at the urethral meatus and no history of injury. He is not allergic to latex or lidocaine. A male manikin and a catheterization set are provided. The examiner is observing.",
+  "s": [
+   "State the indications for urinary catheterization, including the indication in this patient, and the main contraindication.",
+   "Insert a Foley catheter for this patient on the manikin, and describe each step as you perform it."
+  ]
+ },
+ "MDCU74|RoX|12": {
+  "c": "A 36-year-old man comes to the hospital because of yellow eyes and dark urine for 4 days. He has also had nausea, poor appetite and tiredness for 1 week. He has never had liver disease. Temperature is 37.4°C, blood pressure 116/72 mmHg and pulse rate 84/min. He is alert and jaundiced, and the liver edge is slightly tender. There are no signs of chronic liver disease.<br>Liver function tests: total bilirubin 6.5 mg/dL, direct bilirubin 5.0 mg/dL, AST 2,350 U/L, ALT 2,100 U/L, ALP 210 U/L (normal 40–120), albumin 3.9 g/dL.",
+  "s": [
+   "Interpret this patient’s liver function tests, including the pattern of liver injury.",
+   "Give the differential diagnoses for the cause of these abnormal liver function tests."
+  ]
+ },
+ "MDCU74|RoX|13": {
+  "c": "A 68-year-old man comes to the clinic because he has lost several kilograms of weight over 3 months. He has smoked one to two packs of cigarettes a day for more than 40 years and has been breathless on walking uphill for several years. Recently his cough has become more frequent. Temperature is 36.8°C, respiratory rate 20/min and SpO<sub>2</sub> 94% on room air. His chest radiograph is shown.",
+  "s": [
+   "Describe the abnormalities on this chest radiograph.",
+   "What is the most likely diagnosis, including any underlying lung disease?"
+  ],
+  "alt": "ภาพรังสีทรวงอกท่ายืน ถ่ายจากหลังไปหน้า: เนื้อปอดสองข้างดำมากและเห็นลายเส้นเลือดน้อย · กะบังลมสองข้างเป็นแนวเกือบตรง นับซี่โครงด้านหน้าเหนือกะบังลมได้เกิน 7 ซี่ เงาหัวใจแคบยาว · ปอดขวาส่วนบนมีเงาขาวทึบรูปกลมขนาดราว 4 cm ขอบไม่เรียบ มีเส้นแหลมแผ่ออกรอบ ๆ · เงาขั้วปอดขวาใหญ่กว่าซ้ายและขอบนูนออก"
+ },
+ "MDCU74|RoX|14": {
+  "c": "A 26-year-old woman comes to the hospital because of dark brown urine for 4 days. She has also noticed puffiness around her eyes in the morning and swelling of both legs. She has no pain on urination, flank pain or history of kidney stones. Blood pressure is 152/96 mmHg and pulse rate 82/min. Urinalysis confirms hematuria. Her urine sediment under the microscope is shown.",
+  "s": [
+   "Interpret this urinalysis: what is shown in the picture, and what does it mean?",
+   "Give the differential diagnoses for the cause of this finding."
+  ]
+ },
+ "MDCU71|RoX|Skin1": {
+  "c": "A 28-year-old man comes to the sexually transmitted infection clinic because of painless growths on his penis for 2 months. They are slowly increasing in number. He has had several sexual partners and seldom uses condoms. He smokes 10 cigarettes a day. He has no urethral discharge, no ulcer and no enlarged groin lymph nodes. A photograph of the lesions is shown.",
+  "s": [
+   "Describe the skin lesions on this patient’s penis.",
+   "What is the most likely diagnosis?",
+   [
+    "What is the causative agent of this disease?",
+    3,
+    1,
+    [
+     0
+    ],
+    "สาเหตุ: <b>HPV type 6, 11</b> (low-risk — ทำให้เกิดหูด ~90%)"
+   ],
+   [
+    "What are the risk factors for malignant transformation?",
+    3,
+    2,
+    [
+     1,
+     2
+    ],
+    "ความเสี่ยงมะเร็ง (ไฟล์): <b>HPV 16, 18</b> (high-risk), <b>smoking</b> · Claude เติม: immunosuppression (HIV)"
+   ]
+  ],
+  "alt": "องคชาตของชายหนุ่ม: ตุ่มเนื้อนูนสีเดียวกับผิวหลายตุ่มที่ร่องใต้ glans และลำองคชาต ขนาด 2–6 mm ผิวขรุขระ เป็นติ่งเล็ก ๆ อัดแน่นหลายแฉก บางตุ่มรวมกันเป็นก้อน ไม่มีแผล",
+  "rx": {
+   "imgNote": [
+    [
+     " · skin-colored cauliflower-like (verrucous) papules/mass ที่ penis",
+     ""
+    ]
+   ]
+  }
+ }
+}

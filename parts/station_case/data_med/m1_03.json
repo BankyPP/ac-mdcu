@@ -1,0 +1,110 @@
+{
+ "MDCU78|RoC|1": {
+  "c": "A 30-year-old man and his 27-year-old wife come for preconception counseling. Neither of them has ever received a blood transfusion, and neither has an enlarged liver or spleen. The father’s results are Hb 9 g/dL, Hct 27%, MCV 62 fL and RDW 28%; Hb typing shows A2A with HbA<sub>2</sub> 5.6%. The mother’s results are Hb 11 g/dL, MCV 65 fL and RDW 14%; Hb typing shows EE (HbE 90%).",
+  "s": [
+   "What is the chance that their child will have thalassemia disease? Show how you worked it out.",
+   [
+    "Explain the cause of the anemia in the father.",
+    2,
+    2,
+    [
+     0,
+     1
+    ],
+    "<b>พ่อ</b>: β-thalassemia trait ปกติซีดเล็กน้อย (Hb มัก ≥ 10–11) และ <b>RDW ปกติ</b> (เซลล์เล็กสม่ำเสมอ) — แต่พ่อ Hb 9 + <b>RDW 28% สูงมาก</b> → มี <b>iron deficiency ร่วมด้วย</b> (เซลล์ขนาดไม่เท่ากัน) → ส่ง serum ferritin หาแหล่งเสียเลือด และให้ธาตุเหล็กเมื่อยืนยันขาด (ห้ามให้เหล็กโดยไม่ตรวจในผู้ป่วยธาลัสซีเมีย) · ข้อควรรู้: iron deficiency ทำให้ HbA2 ต่ำลง อาจบัง β-thal trait"
+   ],
+   [
+    "Explain the cause of the anemia in the mother.",
+    2,
+    1,
+    [
+     2
+    ],
+    "<b>แม่</b>: <b>HbE homozygous</b> — HbE เกิดจาก mutation ที่ codon 26 สร้าง cryptic splice site → <b>สร้าง βE-globin ได้ลดลง</b> (thalassemic phenotype) → microcytosis ซีดเล็กน้อย RDW ปกติ, target cells; ไม่ต้องรักษา"
+   ]
+  ]
+ },
+ "MDCU78|RoC|2": {
+  "c": "A 35-year-old woman with hyperthyroidism has had palpitations, heat intolerance and weight loss of 6 kg over 4 months. She comes to the endocrine clinic for a full examination before treatment is chosen. She is a simulated patient. Several pieces of equipment, including a stethoscope, are on the table, and not all of them are needed. An alcohol hand rub is available. The examiner is observing and will give you the findings.",
+  "s": [
+   "Demonstrate the examination of this patient’s (a) eyes, (b) thyroid gland, (c) skin and joints, and (d) pulse.",
+   "Based on the findings, state the possible conditions or diseases in this patient."
+  ]
+ },
+ "MDCU78|RoC|3": {
+  "c": "A 68-year-old man is brought to the emergency department because of syncope this morning. He is now fully conscious. Blood pressure is 132/74 mmHg, respiratory rate 16/min and SpO<sub>2</sub> 97% on room air. His wife, who saw the event, is with him. He is a simulated patient and will answer your questions. The examiner is observing.",
+  "s": [
+   "Take an additional history from this patient.",
+   "State the possible causes of syncope in this patient.",
+   "A 12-lead EKG is then recorded. Which abnormalities would you look for on it to identify the cause of the syncope?"
+  ]
+ },
+ "MDCU78|RoC|4": {
+  "c": "A 48-year-old woman had a hemorrhoidectomy under spinal anesthesia this morning. She has not been able to pass urine for 9 hours and now has painful lower abdominal fullness. A tense, tender bladder is palpable up to the umbilicus. Blood pressure is 138/84 mmHg and pulse rate 96/min. A female catheterization manikin, a sterile catheterization set, sterile gloves and a urine bag are provided, and an assistant is available. The examiner is observing.",
+  "s": [
+   "Give this patient advice about Foley catheter insertion.",
+   "Demonstrate Foley catheter insertion on the manikin, from preparation until the urine bag is in place."
+  ]
+ },
+ "MDCU78|RoC|5": {
+  "c": "A 46-year-old man was told that his blood could not be used when he tried to donate blood last month. He feels well. He got two tattoos and shared needles with friends in his twenties, and he has never been vaccinated against hepatitis. Vital signs are normal, and there is no jaundice, ascites or enlarged liver. Viral hepatitis serology shows HBsAg negative, anti-HBc positive, anti-HBs negative and anti-HCV positive.",
+  "s": [
+   "Interpret these serology results for each virus.",
+   [
+    "What further laboratory tests and investigations would you request for this patient?",
+    2,
+    2,
+    [
+     0,
+     1,
+     2,
+     3
+    ],
+    "<b>Lab เพิ่ม</b>: <b>HCV RNA (viral load)</b> ± genotype · <b>HBV DNA</b> (หา occult HBV) · <b>anti-HBc IgM</b> ถ้าสงสัย acute · <b>LFT</b>, albumin, PT/INR, CBC (platelet), Cr · ประเมิน fibrosis: <b>APRI/FIB-4, transient elastography (FibroScan)</b> · US abdomen ± AFP · anti-HIV, anti-HAV IgG"
+   ],
+   [
+    "Outline the management of this patient according to the results of those tests.",
+    2,
+    2,
+    [
+     4,
+     5,
+     6,
+     7
+    ],
+    "<b>Management</b>: ถ้า HCV RNA + → รักษา <b>DAA</b> (เช่น <b>sofosbuvir/velpatasvir 12 สัปดาห์</b> pan-genotypic; ไทยมีในสิทธิ์) → SVR12 · <b>ระวัง HBV reactivation ระหว่าง/หลัง DAA</b> ในคน anti-HBc + → ติดตาม ALT (± HBV DNA) · ให้ <b>HBV vaccine</b> (anti-HBs −) และ HAV vaccine ถ้ายังไม่มีภูมิ · งดเหล้า เลี่ยงยาที่เป็นพิษต่อตับ · ให้ความรู้ป้องกันการแพร่ (ไม่ใช้ของมีคมร่วม) · ถ้า cirrhosis → HCC surveillance ทุก 6 เดือนแม้หาย HCV"
+   ]
+  ]
+ },
+ "MDCU78|RoC|6": {
+  "c": "A 63-year-old woman with a 15-year history of diabetes mellitus has had fever and right upper quadrant pain for 9 days, together with poor appetite. She works in a rice field in Buriram. Temperature is 38.9°C, pulse rate 104/min and blood pressure 122/74 mmHg. HbA<sub>1c</sub> is 10.8%. Ultrasound shows a liver abscess 5 cm across, which is aspirated under local anesthesia. The Gram stain of the pus is shown.",
+  "s": [
+   "Interpret the Gram stain of this pus.",
+   "Name two organisms that are likely to have caused this infection.",
+   "How would you treat this patient? Drug doses are not required."
+  ]
+ },
+ "MDCU78|RoC|7": {
+  "c": "A 79-year-old man has become increasingly forgetful and slow over 4 weeks, and since yesterday he has been drowsy. His family remembers that he fell in the bathroom about 6 weeks ago but did not see a doctor. He takes aspirin. Blood pressure is 148/82 mmHg and pulse rate 68/min. He opens his eyes to voice, and his right arm drifts downward. A non-contrast CT scan of the brain is shown (two slices).",
+  "s": [
+   "Read this CT scan of the brain and describe the abnormal findings.",
+   "What is the diagnosis, including the side and the stage of the lesion?"
+  ]
+ },
+ "MDCU78|RoC|8": {
+  "c": "A 39-year-old woman has had tingling around her mouth and painful cramps in both hands since yesterday. She is alert and breathing normally. Blood pressure is 118/72 mmHg, pulse rate 84/min and respiratory rate 16/min. While she is being examined in the clinic, the doctor carries out a simple bedside test on her arm. The result is shown.",
+  "s": [
+   "What is the name of the sign shown in the picture?",
+   "How is this test performed?",
+   "Name two conditions that can cause this sign."
+  ]
+ },
+ "MDCU78|RoC|9": {
+  "c": "A 19-year-old man has had fever, cough, sore throat and red, watery eyes. A rash then appeared on his head and spread down to his trunk over 3 days. He does not know whether he received his childhood vaccines, and his roommate was ill in the same way 2 weeks ago. Temperature is 39.1°C and pulse rate 104/min. The skin of his trunk (picture 1) and the inside of his cheek (picture 2) are shown.",
+  "s": [
+   "Describe the skin findings in picture 1.",
+   "Describe the abnormality in picture 2, using the specific term for it.",
+   "What is the most common complication of this disease?"
+  ]
+ }
+}

@@ -1,0 +1,363 @@
+{
+ "MDCU76|RoC|3": {
+  "c": "A 27-year-old woman, G1P0 at 39 weeks of gestation, is in active labor with a cephalic presentation. Her membranes ruptured spontaneously 1 hour ago with clear fluid, and she is lying supine. The last cervical examination, 2 hours ago, was 5 cm. No oxytocin is being given. Her blood pressure is 130/70 mmHg, pulse rate 88/min and temperature 97.8°F (36.6°C). The strip shown is representative of the last 20 minutes (one dark vertical line = 1 minute).",
+  "s": [
+   "Interpret this electronic fetal monitoring tracing, including its category.",
+   "What is the appropriate management of this patient at this time?"
+  ]
+ },
+ "MDCU76|RoC|4": {
+  "c": "A 25-year-old woman, G1P0 at 39 weeks of gestation, is in spontaneous labor with a singleton fetus in cephalic presentation. Her height is 160 cm and the estimated fetal weight is 3,200 g. She has no epidural and has received no oxytocin. At 02:00 her vital signs are normal, but she can no longer push effectively. Her labor record is shown below.<br><table><tr><th>Time</th><th>Cervix (cm)</th><th>Station</th><th>Contractions</th><th>FHR</th><th>Note</th></tr><tr><td>10:00</td><td>4</td><td>-2</td><td>every 4 min, 40 s</td><td>140</td><td>membranes intact</td></tr><tr><td>14:00</td><td>6</td><td>-1</td><td>every 4-5 min, 35 s</td><td>145</td><td>membranes ruptured, clear</td></tr><tr><td>17:00</td><td>7</td><td>-1</td><td>every 5 min, 30 s</td><td>140</td><td></td></tr><tr><td>20:00</td><td>8</td><td>0</td><td>every 5 min, 30 s</td><td>145</td><td></td></tr><tr><td>22:30</td><td>10</td><td>0</td><td>every 5 min, 30 s</td><td>140</td><td>starts pushing</td></tr><tr><td>00:30</td><td>10</td><td>+1</td><td>every 5 min, 30 s</td><td>145</td><td></td></tr><tr><td>02:00</td><td>10</td><td>+2</td><td>every 5 min, 30 s</td><td>145, category I</td><td>exhausted; LOA, molding 1+, no caput; adequate pelvis</td></tr></table>",
+  "s": [
+   "Identify all of the complications of labor in this record.",
+   "What are the probable causes of these complications in this patient?",
+   "Outline your management plan for this patient at 02:00."
+  ],
+  "alt": "ไม่มีรูปในไฟล์ ใช้ตาราง labor record ในโจทย์แทน (แกนเวลา 10:00–02:00 มีช่องปากมดลูก station การหดรัดตัว และหัวใจทารก)"
+ },
+ "MDCU76|RoC|5": {
+  "c": "A 32-year-old woman, G2P2, comes to the family planning clinic to ask about long-term contraception. She often forgets to take her pills. A friend has told her about the Multiload copper IUD (Multiload Cu375), and she wants to know whether it suits her. She is a simulated client and will answer your questions. The examiner is observing and will give you examination findings if you ask for them.",
+  "s": [
+   [
+    "Take a focused history from this client to look for contraindications to contraceptive methods.",
+    1,
+    2,
+    [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "<b>เปิดการคุย</b>: “สวัสดีครับ ผมเป็นแพทย์ที่คลินิกวางแผนครอบครัว ขอทราบชื่อและอายุครับ วันนี้สนใจห่วงอนามัยใช่ไหมครับ เรื่องที่คุยเป็นความลับนะครับ”<br><b>1. ถามคัดกรอง</b><br>• <b>ความต้องการ</b>: “อยากคุมนานแค่ไหน วางแผนมีลูกอีกไหมครับ” เคยใช้วิธีอะไร<br>• <b>ท้องหรือไม่</b>: LMP, เพศสัมพันธ์ครั้งสุดท้าย, UPT<br>• <b>ประจำเดือน</b>: มามาก ปวดมาก <b>เลือดออกผิดปกติไม่ทราบสาเหตุ</b><br>• <b>การติดเชื้อ</b>: ตกขาว ปวดท้องน้อย PID/STI คู่นอนหลายคน<br>• <b>มดลูกและมะเร็ง</b>: myoma มดลูกผิดรูป มะเร็งปากมดลูก/เยื่อบุ GTD<br>• <b>หลังคลอด/แท้ง</b>เมื่อไร มีติดเชื้อไหม<br>• <b>แพ้ทองแดง Wilson disease</b> ซีด ยาที่ใช้<br>• <b>ข้อห้ามฮอร์โมน</b>: ไมเกรนมี aura, VTE, ความดันสูง, สูบบุหรี่, มะเร็งเต้านม"
+   ],
+   [
+    "Tell the client about any contraindication you have found and whether the Multiload IUD suits her.",
+    1,
+    1,
+    [
+     6
+    ],
+    "<b>2. สรุปให้ฟัง</b>: “คุณมี<b>ไมเกรนแบบมีแสงวาบนำ จึงห้ามใช้ยาคุมฮอร์โมนรวม</b> เพราะเสี่ยงเส้นเลือดสมองตีบ แต่<b>ไม่มีข้อห้ามของห่วงทองแดง</b>ครับ”"
+   ],
+   [
+    "State your contraceptive plan for this client today.",
+    1,
+    1,
+    [
+     7
+    ],
+    "<b>3. แผน</b>: ตรวจ BP และ PV + speculum · UPT negative → <b>ใส่ Multiload Cu375 ได้วันนี้</b> (วันที่ 5 ของรอบ) · บอกทางเลือกอื่น: ยาฝัง LNG-IUS ยาฉีด DMPA ถุงยาง"
+   ],
+   [
+    "Explain to the client what the Multiload IUD is and how it prevents pregnancy.",
+    2,
+    1,
+    [
+     0,
+     1
+    ],
+    "<b>คืออะไร</b>: “ห่วงนี้เป็นพลาสติกชิ้นเล็กพันลวด<b>ทองแดง ไม่มีฮอร์โมน</b> ใส่ในโพรงมดลูก มีสายเส้นเล็กอยู่ที่ปากมดลูก” (โชว์ตัวอย่าง)<br><b>ออกฤทธิ์</b>: “ทองแดงทำให้<b>อสุจิอ่อนแรงและเข้าไปผสมไข่ไม่ได้</b> และเปลี่ยนสภาพเยื่อบุไม่ให้ตัวอ่อนฝัง ไข่ยังตกและประจำเดือนยังมาตามปกติ”"
+   ],
+   [
+    "Explain to the client how effective it is, how long it lasts and how it is inserted.",
+    2,
+    1,
+    [
+     2,
+     3
+    ],
+    "<b>ได้ผลและอยู่นาน</b>: ท้องไม่ถึง 1 ใน 100 คนต่อปี ป้องกัน<b>ทันทีหลังใส่ อยู่ได้ 5 ปี</b> ถอดเมื่อไรก็มีลูกได้เลย<br><b>ใส่อย่างไร</b>: ตรวจภายใน ทำความสะอาดปากมดลูก วัดความลึกโพรงมดลูก ใส่แล้วตัดสาย ใช้ราว 5–10 นาที ปวดบีบช่วงสั้น ๆ"
+   ],
+   [
+    "Explain to the client the side effects and limitations of this device.",
+    2,
+    2,
+    [
+     4,
+     5,
+     6
+    ],
+    "<b>ผลข้างเคียงที่พบบ่อย</b>: <b>ประจำเดือนมามากและนานขึ้น ปวดมากขึ้น</b> โดยเฉพาะ 3–6 เดือนแรก เลือดกะปริบกะปรอย<br><b>ที่พบน้อยแต่ต้องรู้</b><br>• <b>ห่วงหลุด</b> ราว 1 ใน 20 คน มักปีแรก<br>• <b>ติดเชื้ออุ้งเชิงกราน</b> เสี่ยงเพิ่มช่วง 3 สัปดาห์แรก<br>• <b>มดลูกทะลุ</b> ราว 1–2 ใน 1,000 ครั้ง<br>• ท้องได้น้อยมาก แต่ถ้าท้องต้องรีบมาตรวจ<b>ท้องนอกมดลูก</b><br><b>ไม่ป้องกันโรคติดต่อทางเพศสัมพันธ์</b> ยังต้องใช้ถุงยางเมื่อเสี่ยง"
+   ],
+   "Check the client’s understanding, ask for her decision, and arrange aftercare and follow-up."
+  ]
+ },
+ "MDCU76|RoC|6": {
+  "c": "A 15-year-old girl is brought to the clinic by her mother because she has never had a menstrual period. She has had lower abdominal pain every month, and she now feels a lump in her lower abdomen. She looks well and her vital signs are normal. The girl and her mother are simulated and will answer your questions. The examiner is observing and will give you examination findings if you ask for them.",
+  "s": [
+   "Take a relevant history from the girl and her mother.",
+   [
+    "Tell the examiner which physical examinations you would perform on this girl and what you would look for.",
+    2,
+    1,
+    [
+     2,
+     3
+    ],
+    "<b>ตรวจร่างกาย</b><br>1. V/S ส่วนสูง น้ำหนัก, <b>Tanner stage เต้านมและขนหัวหน่าว</b><br>2. ท้อง: <b>ก้อนเหนือหัวหน่าว</b> และดูว่าเป็นกระเพาะปัสสาวะโป่งหรือไม่<br>3. <b>ดูอวัยวะเพศภายนอก</b> (ขออนุญาต มีผู้ช่วยหญิงอยู่ด้วย): แยก labia เบา ๆ ให้เบ่ง เห็น<b>เยื่อโป่งสีน้ำเงินคล้ำปิด introitus</b><br>4. <b>ไม่ใช้ speculum และไม่ทำ PV</b> · PR เมื่อจำเป็น คลำก้อนตึงหน้า rectum"
+   ],
+   [
+    "Which investigations would you request for this girl?",
+    2,
+    1,
+    [
+     4
+    ],
+    "<b>ส่งตรวจ</b><br>• <b>Transabdominal ultrasound</b>: ช่องคลอดโป่งมีเลือดค้าง (hematocolpos) ± hematometra, hematosalpinx, ไต<br>• UPT, CBC, UA · <b>MRI pelvis</b> เมื่อไม่เห็นเยื่อโป่งหรือสงสัย transverse vaginal septum<br>• ไม่ต้องส่ง karyotype หรือฮอร์โมนเมื่อภาพชัด"
+   ],
+   [
+    "What is the most likely diagnosis?",
+    2,
+    1,
+    [
+     0,
+     1
+    ],
+    "<b>วินิจฉัย: Imperforate hymen with hematocolpos (± hematometra)</b>"
+   ],
+   "Explain the diagnosis and the treatment to the girl and her mother."
+  ]
+ },
+ "MDCU76|RoC|7": {
+  "c": "A 34-year-old woman, G2P1 at 39 weeks of gestation with gestational diabetes, has been pushing well in the second stage of labor. The fetal head delivers and then retracts tightly against the perineum. Gentle downward traction does not deliver the anterior shoulder. The fetal heart rate was normal before delivery of the head. A birth simulator (pelvis with a fetal doll) is provided. Assistants are available and will follow your orders. The examiner is observing.",
+  "s": [
+   "Demonstrate your management step by step on the simulator, speaking your orders aloud.",
+   [
+    "Describe your assessment and care of the newborn after this delivery.",
+    2,
+    1,
+    [
+     0,
+     1
+    ],
+    "<b>ทารก</b>: กุมารแพทย์ประเมินและกู้ชีพ, Apgar score, <b>cord blood gas</b>, ตรวจ <b>Moro reflex และการขยับแขนสองข้าง (brachial plexus injury)</b>, คลำ<b>ไหปลาร้าและ humerus</b>, DTX (แม่เป็น GDM)"
+   ],
+   [
+    "Describe your care of the mother after this delivery, and what you would record and tell the parents.",
+    2,
+    1,
+    [
+     2,
+     3
+    ],
+    "<b>มารดา</b>: <b>active management ระยะที่สาม</b>: oxytocin 10 U IM, คลึงมดลูก, เฝ้า <b>PPH</b> · ตรวจแผลปากมดลูก ช่องคลอด และ <b>PR หา 3rd–4th degree tear</b> · V/S ทุก 15 นาที 1 ชั่วโมง<br><b>สื่อสารและบันทึก</b>: อธิบายพ่อแม่ว่าเกิดอะไรและทำอะไรไป · บันทึก<b>เวลาศีรษะและตัวคลอด ลำดับท่าและเวลาแต่ละท่า ไหล่ข้างที่ติด คนที่อยู่ในห้อง น้ำหนัก Apgar</b> · แนะนำว่าครรภ์หน้าเสี่ยงซ้ำ ต้องแจ้งแพทย์"
+   ]
+  ]
+ },
+ "MDCU76|RoC|8": {
+  "c": "A 52-year-old woman with known cervical cancer, who is awaiting radiotherapy, has had heavy vaginal bleeding for 3 hours. She is alert. Her blood pressure is 104/66 mmHg and pulse rate 108/min. On speculum examination, blood is oozing from a friable cervical mass, and no single vessel can be ligated. You decide to perform vaginal packing. A pelvic model and equipment on a table are provided. The examiner is observing.",
+  "s": [
+   "Demonstrate vaginal packing on the model, explaining each step as you go.",
+   "Write your orders and further plan for this patient after the packing."
+  ]
+ },
+ "MDCU76|RoC|9": {
+  "c": "A 28-year-old woman has had foul-smelling, blood-stained vaginal discharge for 5 days. She thinks a tampon was left inside after her last period, 1 week ago. She has no fever, abdominal pain or drug allergy, and her urine pregnancy test is negative. Her vital signs are normal. A pelvic model and equipment on a table are provided. White material on the model simulates the discharge. The examiner is observing.",
+  "s": [
+   "Demonstrate removal of the retained object from the model, explaining each step as you go.",
+   [
+    "Write your orders for this patient after the removal, including any investigation or medication.",
+    2,
+    1,
+    [
+     0,
+     1
+    ],
+    "<b>Orders</b><br>1. ส่ง <b>wet smear/pH</b> จากตกขาวที่เก็บไว้ · NAAT for GC/chlamydia, anti-HIV, syphilis เมื่อมีความเสี่ยง<br>2. <b>ไม่ต้องให้ยาปฏิชีวนะทุกราย</b> ไม่มีไข้และไม่ปวดท้อง อาการมักหายเองใน 2–3 วันหลังเอาออก<br>3. พบ <b>bacterial vaginosis</b> หรือยังเหม็นมาก: <b>Metronidazole 400 mg 1 tab PO bid pc × 7 วัน (#14)</b> งดเหล้าระหว่างกินยา<br>4. Paracetamol 500 mg 1 tab PO q 6 h prn ปวด (#10)"
+   ],
+   [
+    "What advice would you give this patient before she goes home?",
+    2,
+    2,
+    [
+     2,
+     3,
+     4,
+     5
+    ],
+    "<b>คำแนะนำ</b><br>• ตกขาวจะลดลงใน 2–3 วัน · <b>ห้ามสวนล้างช่องคลอด</b> งดเพศสัมพันธ์และงดสอดสิ่งใด ๆ จนหาย (ราว 1 สัปดาห์)<br>• ใช้ <b>tampon ไม่เกิน 8 ชม.</b> ต่อชิ้น ใส่ทีละชิ้น เปลี่ยนเป็นแผ่นตอนกลางคืน จดชิ้นสุดท้ายว่าเอาออกแล้ว<br>• <b>มาทันทีเมื่อ</b> ไข้ ≥ 38 °C หน้ามืด อาเจียน ท้องเสีย <b>ผื่นแดงทั้งตัว</b> ปวดท้องน้อย หรือเลือดออกมาก<br><b>นัด 1 สัปดาห์</b>ถ้ายังมีตกขาวเหม็น หรือผลตรวจผิดปกติ"
+   ]
+  ]
+ },
+ "MDCU76|RoD|1a": {
+  "c": "A 29-year-old woman, G2P2, delivered a term infant vaginally 40 minutes ago. She received oxytocin 10 U intramuscularly. The placenta has not delivered despite controlled cord traction, and the blood loss is now 600 mL. Her blood pressure is 108/70 mmHg and pulse rate 104/min. She has never had uterine surgery. Consent and anesthesia are available. A postpartum manikin with the equipment you need is provided. The examiner is observing.",
+  "s": [
+   "Demonstrate the appropriate procedure for this patient on the manikin, explaining each step.",
+   "Write your orders for this patient after the procedure."
+  ]
+ },
+ "MDCU76|RoD|1b": {
+  "c": "A 27-year-old woman, para 1, comes to the family planning clinic 8 weeks after an uncomplicated vaginal delivery. She wants long-acting contraception without hormones and requests a copper T 380A IUD. She has been counseled and has no contraindication. Her blood pressure is 110/70 mmHg. A pelvic manikin and an IUD insertion set are provided. The examiner is observing.",
+  "s": [
+   "Demonstrate insertion of the IUD on the manikin, explaining each step.",
+   "Give this patient post-insertion advice, speaking to her in plain language."
+  ]
+ },
+ "MDCU76|RoD|1c": {
+  "c": "A 24-year-old sexually active woman has had foul-smelling brown vaginal discharge for 3 days. She used a tampon 5 days ago and cannot remember removing it. Her temperature is 37.0°C, blood pressure 116/72 mmHg and pulse rate 80/min. She has no rash, and her urine pregnancy test is negative. A pelvic manikin and equipment on a table are provided. The examiner is observing.",
+  "s": [
+   "Demonstrate removal of the foreign body on the manikin, explaining each step.",
+   "Give your further management and advice for this patient after the removal."
+  ],
+  "rx": {
+   "trap": [
+    [
+     "ฐานนี้ไม่บอกอายุและชนิดวัตถุ จึงต้อง",
+     "ฐานจริงอาจไม่บอกอายุหรือชนิดวัตถุ ถ้าไม่บอกให้"
+    ]
+   ]
+  }
+ },
+ "MDCU76|RoD|2": {
+  "c": "A 52-year-old woman, a schoolteacher, comes to the gynecology clinic to consult you about menopause. This is her first visit to the clinic. She is a simulated patient and will answer your questions. The examiner is observing.",
+  "s": [
+   "Take a complete history from this patient.",
+   "Based on the history you obtained, state the problem list of this patient."
+  ]
+ },
+ "MDCU76|RoD|3": {
+  "c": "A 23-year-old woman, G1P0 at 32 weeks of gestation, has felt no fetal movement for 2 days. Ultrasound by two physicians confirms no fetal cardiac activity. Her first antenatal blood tests, taken last week, show VDRL reactive 1:64 and TPHA reactive. She has no symptoms, has never been treated and has no penicillin allergy. Her HIV test is negative. Vital signs, complete blood count and coagulation tests are normal. She does not know any of these results yet. She is a simulated patient, and the examiner is observing.",
+  "s": [
+   "Tell this patient about the fetal death and counsel her on the care she will need.",
+   "Counsel this patient about her blood test result, its treatment and her next pregnancy."
+  ]
+ },
+ "MDCU76|RoD|4": {
+  "c": "A 26-year-old woman, G1P0 at 39 weeks of gestation, is in labor and is receiving an oxytocin infusion at 12 mU/min. The cervix is 5 cm dilated and 80% effaced, and the fetal head is at station −1. The membranes ruptured 4 hours ago with meconium-stained fluid. Her blood pressure is 118/74 mmHg and temperature 37.0°C. The electronic fetal monitoring tracing for the last 20 minutes is summarized below.<br><table><tr><th>Feature</th><th>Finding</th></tr><tr><td>Baseline</td><td>150 bpm</td></tr><tr><td>Amplitude range</td><td>undetectable (flat line)</td></tr><tr><td>Accelerations</td><td>none, including after fetal scalp stimulation</td></tr><tr><td>Decelerations</td><td>gradual fall to 125–130 bpm; onset to nadir 40 seconds; nadir after the peak of the contraction; seen with 11 of 12 contractions</td></tr><tr><td>Contractions</td><td>12 in 20 minutes, each 60 seconds; the same rate in the preceding 10 minutes</td></tr></table>",
+  "s": [
+   [
+    "Interpret each component of this tracing systematically.",
+    1,
+    3,
+    [
+     0,
+     1,
+     2,
+     3,
+     4
+    ],
+    "• <b>Baseline 150 bpm</b> = ปกติ (110–160)<br>• <b>Absent variability</b> (amplitude undetectable)<br>• <b>No acceleration</b> แม้กระตุ้นหนังศีรษะแล้ว<br>• <b>Recurrent late decelerations</b>: ลงช้า onset–nadir ≥ 30 วินาที จุดต่ำสุดอยู่หลังยอดการหดรัดตัว และเกิด ≥ 50% ของการหดรัดตัว (11/12)<br>• <b>Uterine tachysystole</b>: 6 ครั้ง/10 นาที เฉลี่ยใน 30 นาที"
+   ],
+   [
+    "What is the category of this tracing?",
+    1,
+    1,
+    [
+     5
+    ],
+    "<b>สรุป: Category III (abnormal) FHR tracing</b> คือ absent variability + recurrent late decelerations"
+   ],
+   [
+    "What is the clinical significance of this tracing for the fetus?",
+    2,
+    1,
+    [
+     0
+    ],
+    "<b>ความหมาย</b>: สัมพันธ์กับ<b>ภาวะ fetal acidemia/hypoxia ขณะนั้น</b> ต้องแก้ไขทันที"
+   ],
+   [
+    "What are the likely causes of this tracing in this patient?",
+    2,
+    1,
+    [
+     1,
+     2
+    ],
+    "<b>สาเหตุในหญิงคนนี้</b>: <b>uteroplacental insufficiency จาก tachysystole ที่เกิดจาก oxytocin</b><br><b>ต้องตรวจหาร่วม</b>: maternal hypotension/ท่านอนหงาย, <b>placental abruption</b>, uterine rupture, umbilical cord prolapse, intraamniotic infection และภาวะรกเสื่อม"
+   ],
+   "Write your immediate management for this patient."
+  ]
+ },
+ "MDCU76|RoD|5": {
+  "c": "A 36-year-old woman, G3P2 at 40+5 weeks of gestation, is in labor. Height 150 cm, weight 84 kg (pre-pregnancy 70 kg). She has GDM on diet control. Previous birth weights were 3,900 g and 4,150 g, with a postpartum hemorrhage of 1,200 mL after the last delivery. Hb is 9.8 g/dL. Vaginal–rectal GBS culture at 36 weeks was positive, and no antibiotic has been given. The fetus is in vertex presentation, estimated weight 4,000 g. The membranes ruptured spontaneously at 22:00 the previous night, and oxytocin was started at 10:00. Urine output is 60 mL in the last 4 hours and dark. The last pelvic examination shows occiput posterior. Her labor record is shown.<br><table><tr><th>Time</th><th>Cervix (cm)</th><th>Station</th><th>Contractions /10 min</th><th>FHR</th><th>Liquor</th><th>BP</th><th>PR</th><th>BT (°C)</th></tr><tr><td>08:00</td><td>4</td><td>−2</td><td>2</td><td>146</td><td>clear</td><td>128/78</td><td>86</td><td>37.0</td></tr><tr><td>10:00</td><td>5</td><td>−2</td><td>2</td><td>148</td><td>clear</td><td>126/80</td><td>88</td><td>37.1</td></tr><tr><td>12:00</td><td>6</td><td>−1</td><td>3</td><td>150</td><td>clear</td><td>130/80</td><td>90</td><td>37.3</td></tr><tr><td>14:00</td><td>6</td><td>−1</td><td>4–5, strong</td><td>156</td><td>thin meconium</td><td>132/84</td><td>98</td><td>37.6</td></tr><tr><td>16:00</td><td>6</td><td>−1</td><td>5, strong</td><td>168</td><td>thin meconium</td><td>136/88</td><td>106</td><td>38.1</td></tr><tr><td>18:00</td><td>6</td><td>−1, caput 2+, molding 2+</td><td>6–7, strong</td><td>178</td><td>thick meconium</td><td>144/92</td><td>116</td><td>38.4</td></tr></table>",
+  "s": [
+   "Read the record carefully and list all of the maternal and fetal risks and abnormal findings.",
+   "What are the diagnoses in this patient at 18:00?",
+   "Write your management for this patient at 18:00."
+  ],
+  "alt": "ใบบันทึกการคลอด 1 แผ่น: ส่วนบนเป็นประวัติและผลเลือดของมารดา ส่วนกลางเป็นช่องปากมดลูกและ station ตามเวลา ส่วนล่างเป็นช่องจำนวนการหดรัดตัว หัวใจทารก สีน้ำคร่ำ ความดัน ชีพจร และอุณหภูมิ ค่าทั้งหมดอยู่ในตารางของโจทย์"
+ },
+ "MDCU76|RoD|6": {
+  "c": "A 39-year-old woman, G4P3 at 35 weeks of gestation, comes for her antenatal visit with a severe headache. There is no vaginal bleeding or contraction. Her antenatal record is shown below.<br><table><tr><th>Item</th><th>Record</th></tr><tr><td>Patient</td><td>age 39, G4P3, living children 2; height 142 cm; pre-pregnancy weight 64 kg</td></tr><tr><td>Underlying disease</td><td>asthma, on budesonide–formoterol inhaler</td></tr><tr><td>Family history</td><td>mother has type 2 diabetes</td></tr><tr><td>Past pregnancies</td><td>1st: vaginal delivery, 3,100 g, healthy; 2nd: vaginal delivery, 4,200 g, healthy; 3rd: fetal death at 36 weeks, cause unknown</td></tr><tr><td>First visit</td><td>GA 24 weeks</td></tr><tr><td>Laboratory</td><td>Hb 11.8 g/dL, blood group O Rh positive, HIV negative, VDRL non-reactive, HBsAg positive; glucose screening not done</td></tr><tr><td>Ultrasound at 34 weeks</td><td>single fetus, vertex; placenta completely covers the internal os; estimated fetal weight below the 10th percentile</td></tr></table><table><tr><th>GA (weeks)</th><th>Weight (kg)</th><th>BP</th><th>Urine protein</th><th>Fundal height (cm)</th><th>FHR</th></tr><tr><td>24</td><td>74</td><td>124/78</td><td>negative</td><td>24</td><td>148</td></tr><tr><td>30</td><td>79</td><td>134/86</td><td>trace</td><td>28</td><td>144</td></tr><tr><td>35 (today)</td><td>85</td><td>166/112, repeated 168/112 after 15 minutes</td><td>3+</td><td>30</td><td>140</td></tr></table>",
+  "s": [
+   "Review this record and list all risk factors and abnormal findings.",
+   [
+    "Which problem is the most urgent in this patient today?",
+    2,
+    1,
+    [
+     0
+    ],
+    "<b>เร่งด่วนที่สุด: preeclampsia with severe features ร่วมกับ placenta previa totalis ที่ 35 สัปดาห์</b>"
+   ],
+   [
+    "Write the initial management for this patient.",
+    2,
+    3,
+    [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7
+    ],
+    "1. <b>Admit ห้องคลอด</b>, NPO, IV line เบอร์ใหญ่, Foley, continuous EFM, <b>ห้าม PV</b><br>2. <b>MgSO<sub>4</sub> 4 g IV ช้า ๆ ใน 15–20 นาที แล้ว 1 g/hr IV drip</b> จนถึง 24 ชม.หลังคลอด เฝ้า DTR, RR, urine output และเตรียม 10% calcium gluconate 10 mL<br>3. ลดความดันภายใน 30–60 นาที: <b>hydralazine 5 mg IV ช้าใน 2 นาที</b> วัดซ้ำทุก 20 นาที หรือ <b>nifedipine 10 mg oral</b> · <b>ห้าม labetalol เพราะเป็น asthma</b> · เป้า 140–150/90–100 mmHg<br>4. CBC, platelet, Cr, AST/ALT, LDH, coagulation, UPCR, DTX, <b>cross-match PRC 4 units</b><br>5. <b>Cesarean section หลัง stabilize</b> ไม่รอถึง 37 สัปดาห์ (≥ 34 สัปดาห์ + severe features และ previa totalis) แจ้งวิสัญญีและกุมาร<br>6. เตรียม PPH: oxytocin, TXA, balloon · <b>เลี่ยง methylergometrine (HT) และ carboprost (asthma)</b><br>7. ทารก: <b>HBIG 0.5 mL IM + HBV vaccine 0.5 mL IM คนละข้าง ภายใน 12 ชั่วโมง</b>, ติดตาม glucose"
+   ]
+  ]
+ },
+ "MDCU76|RoD|7a": {
+  "c": "A 28-year-old woman has had itching, dysuria and foul-smelling yellow-green vaginal discharge for 5 days. She has one male partner. Her urine pregnancy test is negative and she has no drug allergy. Her vital signs are normal. Speculum examination shows frothy yellow-green discharge and a red cervix with punctate hemorrhages. Vaginal pH is 6.0. The wet mount in normal saline shows motile pear-shaped flagellated organisms slightly larger than white blood cells, with many white blood cells. There is no cervical motion tenderness. The pictures from the speculum examination and the wet mount are shown.",
+  "s": [
+   [
+    "What is the most likely diagnosis?",
+    1,
+    2,
+    [
+     0
+    ],
+    "<b>Vaginal trichomoniasis (<i>Trichomonas vaginalis</i>)</b>"
+   ],
+   [
+    "Which findings in this patient support your diagnosis?",
+    1,
+    2,
+    [
+     1
+    ],
+    "• <b>ตกขาวเหลืองเขียวเป็นฟอง มีกลิ่น</b> คันและแสบขัด<br>• <b>Strawberry cervix (colpitis macularis)</b>: จุดเลือดออกบนปากมดลูก<br>• <b>pH 6.0 (&gt; 4.5)</b><br>• <b>Wet mount: motile flagellated trophozoite รูปลูกแพร์</b> และ WBC มาก<br>• ไม่มี cervical motion tenderness จึงไม่เข้ากับ PID"
+   ],
+   "Write the complete management for this patient."
+  ]
+ },
+ "MDCU76|RoD|7b": {
+  "c": "A 30-year-old woman, G1P1, had a vacuum-assisted delivery with a right mediolateral episiotomy 2 hours ago. The placenta was complete. She now has severe perineal pain, rectal pressure and faintness. Blood pressure is 78/46 mmHg, pulse rate 134/min, respiratory rate 26/min and SpO<sub>2</sub> 96%. She is pale and sweating. The uterus is firm at the level of the umbilicus. There is a tense, purple, tender 10-cm swelling of the right vulva that extends into the vagina and is enlarging. Visible vaginal bleeding is slight. Her body weight is 60 kg. The picture of the perineum is shown.",
+  "s": [
+   [
+    "What is the most likely diagnosis?",
+    1,
+    1,
+    [
+     0
+    ],
+    "<b>Puerperal vulvovaginal hematoma (ข้างขวา กำลังขยาย) with hypovolemic (hemorrhagic) shock</b> = concealed primary postpartum hemorrhage<br>• <b>ปวดฝีเย็บมาก ถ่วงทวาร และก้อนม่วงตึง 10 cm</b> หลัง vacuum + episiotomy"
+   ],
+   [
+    "Explain why this patient is in shock, giving the supporting findings.",
+    1,
+    2,
+    [
+     1,
+     2,
+     3
+    ],
+    "• <b>Shock index = 134/78 = 1.7</b> (≥ 0.9 ผิดปกติ) เสียเลือดมากทั้งที่<b>เห็นเลือดออกเพียงเล็กน้อย เพราะเลือดขังในเนื้อเยื่อ</b><br>• <b>มดลูกแข็งและรกครบ</b> จึงไม่ใช่ uterine atony หรือ retained placenta (สาเหตุกลุ่ม <b>Trauma</b>)"
+   ],
+   "Write the management for this patient."
+  ]
+ }
+}

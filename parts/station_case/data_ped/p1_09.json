@@ -1,0 +1,115 @@
+{
+ "MDCU72|RoA|1": {
+  "c": "A 5-year-old boy is brought to the hospital because of fever, pallor and bruises for 3 weeks. He was healthy before this illness. His blood test today shows Hb 6.5 g/dL, WBC 45,000/µL with 60% blast cells, and platelets 18,000/µL. Acute leukemia is suspected, and he is being admitted. His mother has come alone and is waiting to hear the result. She is a simulated mother, and the examiner is observing.",
+  "s": [
+   [
+    "Tell the mother the bad news about her son’s blood test result.",
+    1,
+    3,
+    [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "<b>ก่อน (Setting – Perception – Invitation)</b>: จัดห้องเงียบเป็นส่วนตัว นั่งระดับเดียวกัน เตรียมทิชชู · “สวัสดีค่ะ หมอเป็นนิสิตแพทย์ที่ดูแลน้อง คุณแม่เป็นคุณแม่ของน้องใช่ไหมคะ อยากให้มีคุณพ่อหรือญาติมาฟังด้วยไหมคะ” · “<b>คุณแม่ทราบอะไรเกี่ยวกับอาการของน้องบ้างคะ</b>” · “ผลเลือดออกแล้ว ให้หมอเล่ารายละเอียดเลยไหมคะ”<br><b>ระหว่าง (Knowledge – Emotion)</b>: เตือนก่อน “<b>หมอมีข่าวที่ไม่ค่อยดีต้องแจ้งค่ะ</b>” → หยุด → “ผลเลือดพบเม็ดเลือดขาวตัวอ่อนที่ผิดปกติจำนวนมาก เม็ดเลือดแดงและเกล็ดเลือดต่ำ <b>ทำให้หมอสงสัยมากว่าน้องเป็นมะเร็งเม็ดเลือดขาว</b>” → <b>เงียบ ให้เวลา ยื่นทิชชู</b> → “หมอเข้าใจว่าเรื่องนี้หนักมากสำหรับคุณแม่ และ<b>ไม่ได้เกิดจากการเลี้ยงดูของคุณแม่ค่ะ</b>”"
+   ],
+   [
+    "Explain the bone marrow aspiration to the mother and ask for her permission to perform it.",
+    1,
+    3,
+    [
+     6,
+     7,
+     8,
+     9
+    ],
+    "<b>ขอเจาะไขกระดูก</b>: “เพื่อยืนยันและแยกชนิดของโรคสำหรับเลือกยา หมอขออนุญาต<b>เจาะไขกระดูก</b>ค่ะ” · <b>วิธี</b>: นอนตะแคงหรือคว่ำ ให้ยาแก้ปวด/ยาให้หลับและยาชา ใช้เข็มดูดไขกระดูกจาก<b>กระดูกสะโพกด้านหลัง</b> ใช้เวลาราว 15–30 นาที · “<b>ไม่ใช่การเจาะไขสันหลัง ไม่ทำให้เป็นอัมพาต</b>” · <b>ความเสี่ยง</b>: เจ็บระบม เลือดออก/ช้ำ (เกล็ดเลือดต่ำ จะกดแผลนานและให้เกล็ดเลือดหากจำเป็น) ติดเชื้อพบน้อย ความเสี่ยงจากยาให้หลับ · <b>ถ้าไม่เจาะ</b> จะเลือกการรักษาที่ถูกไม่ได้ · “คุณแม่มีข้อสงสัยไหมคะ <b>ยินยอมให้หมอเจาะไหมคะ</b>” → เซ็นใบยินยอม<br><b>หลัง (Strategy – Summary)</b>: ให้แม่ทวนความเข้าใจ บอกว่าระหว่างรอผลจะนอนโรงพยาบาล ให้เลือด เฝ้าระวังติดเชื้อ และนัดเวลามาคุยผล"
+   ],
+   [
+    "The mother asks how her son will be treated. Answer her question.",
+    2,
+    1,
+    [
+     0,
+     1
+    ],
+    "<b>รักษายังไง</b>: “การรักษาหลักคือ<b>ยาเคมีบำบัด</b> ให้เป็นช่วง ๆ ชนิดที่พบบ่อยในเด็ก (ALL) ใช้เวลารวมราว <b>2–3 ปี</b> ช่วงแรกต้องนอนโรงพยาบาล มีการให้เลือด เกล็ดเลือด และยาฆ่าเชื้อประคองไปด้วย บางรายที่เสี่ยงสูงหรือโรคกลับอาจต้องปลูกถ่ายไขกระดูก”"
+   ],
+   [
+    "The mother asks how he should be looked after at home. Answer her question.",
+    2,
+    2,
+    [
+     2,
+     3,
+     4
+    ],
+    "<b>ดูแลตัวยังไง</b>: (1) <b>กันติดเชื้อ</b>: ล้างมือ ใส่หน้ากาก เลี่ยงที่แออัดและคนป่วย กินอาหาร<b>ปรุงสุก สะอาด</b> ดูแลช่องปากด้วยแปรงขนนุ่ม (2) <b>ไข้ ≥ 38 °C มาโรงพยาบาลทันที ไม่รอดูที่บ้าน</b> (3) <b>กันเลือดออก</b>: เลี่ยงกระแทก ไม่ฉีดยาเข้ากล้าม ไม่สวนทวารหรือวัดไข้ทางทวาร <b>ห้าม aspirin/ibuprofen</b> (4) งดวัคซีนเชื้อเป็นระหว่างให้เคมีบำบัด (5) มาตามนัด ไม่หยุดยาเอง ไม่ใช้สมุนไพรโดยไม่บอกแพทย์"
+   ],
+   [
+    "The mother asks whether her son will die. Answer her question.",
+    2,
+    1,
+    [
+     5,
+     6
+    ],
+    "<b>จะตายไหม</b>: “หมอเข้าใจว่าคุณแม่กลัวเรื่องนี้ที่สุด <b>โรคนี้รุนแรงและอันตรายถึงชีวิตได้ถ้าไม่รักษา แต่เด็กส่วนใหญ่รักษาหายได้</b> โอกาสของน้องขึ้นกับชนิดของโรคและการตอบสนองต่อยา หมอจะบอกได้ชัดขึ้นเมื่อผลไขกระดูกออก ทีมจะดูแลน้องและคุณแม่ไปตลอดค่ะ”"
+   ]
+  ]
+ },
+ "MDCU72|RoA|2": {
+  "c": "A 2-week-old newborn with ambiguous genitalia is brought back to the hospital because of drowsiness, poor feeding and frequent vomiting for 3 days. The baby was born at term after an uncomplicated delivery. Birth weight was 3,000 g, and today’s weight is 2,900 g. Examination shows a sunken anterior fontanelle and hyperpigmentation of the nipples and umbilicus. No gonads are palpable. Laboratory results: Na 130, K 5.3, Cl 100 and HCO<sub>3</sub> 17 mmol/L.",
+  "s": [
+   "List four abnormalities in this child other than ambiguous genitalia.",
+   "What is the most likely diagnosis?",
+   "What investigations would you send for this child?"
+  ]
+ },
+ "MDCU72|RoA|3": {
+  "c": "A previously healthy 6-year-old boy has had high fever and cough for 2 days. He vomited once this morning and does not want to eat. Temperature is 39.6°C, pulse rate 122/min, respiratory rate 34/min and SpO<sub>2</sub> 95% on room air. He is alert, and there is no nasal discharge or rash. The chest film (AP erect) is shown.",
+  "s": [
+   "Describe only the abnormal findings on this chest film.",
+   "If you think this is pneumonia, is it more likely to be of bacterial or viral origin? If you do not think it is pneumonia, what do you think it is? Give your reasons."
+  ]
+ },
+ "MDCU72|RoA|4": {
+  "c": "A 2-month-old girl is brought to the pediatric clinic by her mother because of jaundice. The mother thought that it would go away by itself, but a relative advised her to see a doctor. The infant is being weighed in the next room. The mother is a simulated mother and will answer your questions. The examiner is observing.",
+  "s": [
+   "Take a focused history from the mother about this infant’s jaundice.",
+   "What is the most likely diagnosis? Give the reasons from the history that support it."
+  ]
+ },
+ "MDCU72|RoA|5": {
+  "c": "An 8-year-old boy is brought to the hospital by his mother because of an unsteady gait. He has fallen several times at school during the past month. He is alert, can follow all commands, and is not in pain. He is a simulated patient, and his mother has given consent for the examination. The examiner is observing and will tell you the result of each test only after you have performed it.",
+  "s": [
+   "Demonstrate the examination for cerebellar signs in this child, explaining each step as you go.",
+   "Interpret the findings given by the examiner, including the site and side of the lesion, the possible causes and the next step."
+  ]
+ },
+ "MDCU72|RoA|6": {
+  "c": "A 6-month-old boy is brought to the emergency department by his mother because he had a seizure at home 1 hour before arriving at the hospital. This is their first visit to this hospital. A nurse is taking his vital signs in the treatment room. The mother is a simulated mother and will answer your questions. The examiner is observing.",
+  "s": [
+   "Take a focused history from the mother about this infant’s seizure.",
+   "What is the most likely diagnosis? Give the reasons from the history that support it."
+  ]
+ },
+ "MDCU72|RoA|7": {
+  "c": "A 6-year-old boy had a low-grade fever and sore throat 1 week ago. He now has pain in both ankles and colicky abdominal pain for 2 days. He looks well. Temperature is 37.2°C, pulse rate 92/min and blood pressure 98/60 mmHg, which is normal for his age. Examination shows raised, non-blanching purplish-red spots on the buttocks and both legs. Both ankles are mildly swollen, and the abdomen is soft with no guarding.",
+  "s": [
+   "What is the most likely diagnosis? Give the clinical features that support it.",
+   "What investigations would you send to support the diagnosis?",
+   "How would you treat and follow up this child?"
+  ]
+ },
+ "MDCU72|RoA|8": {
+  "c": "A 6-year-old boy has had fever, pallor and bruises for 10 days. He bleeds from the gums when he brushes his teeth. Temperature is 38.7°C, pulse rate 126/min and blood pressure 96/58 mmHg. He is markedly pale, with bruises on the arms and legs and several enlarged cervical lymph nodes. The spleen is palpable 3 cm below the left costal margin. The peripheral blood smear (Wright stain) is shown.",
+  "s": [
+   "Describe this peripheral blood smear in all three cell lines.",
+   "What is the diagnosis, and how would you confirm it and identify the subtype?"
+  ]
+ }
+}

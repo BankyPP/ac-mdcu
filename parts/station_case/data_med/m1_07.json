@@ -1,0 +1,93 @@
+{
+ "MDCU77|RoC|1": {
+  "c": "A 65-year-old man has had fever and a cough productive of rusty sputum for 3 days. He also has sharp pain on the right side of his chest when he breathes in. Temperature is 39°C, pulse rate 110/min, respiratory rate 26/min, blood pressure 122/70 mmHg and SpO<sub>2</sub> 92% on room air. Crackles and bronchial breath sounds are heard over the right upper chest. His chest radiograph (PA view) is shown.",
+  "s": [
+   "Read this chest radiograph in a systematic manner.",
+   "What is the diagnosis, including the lobe involved?"
+  ]
+ },
+ "MDCU77|RoC|2": {
+  "c": "A 72-year-old woman with hypertension has had palpitations for 1 day. She has no chest pain, syncope or dyspnea at rest. Blood pressure is 130/80 mmHg, and her pulse is irregular. SpO<sub>2</sub> is 97% on room air. The lungs are clear, there is no heart murmur, and the thyroid gland is not enlarged. A 12-lead EKG is obtained and is shown.",
+  "s": [
+   "Read this EKG in a systematic manner.",
+   "What is the diagnosis from this EKG?",
+   "Outline the management of this patient."
+  ]
+ },
+ "MDCU77|RoC|3": {
+  "c": "A 75-year-old man who takes warfarin for a mechanical heart valve fell in his garden and hit his head 1 day ago. He did not lose consciousness at that time. He now has a headache and has become drowsy. Blood pressure is 158/88 mmHg and pulse rate 62/min. He opens his eyes to voice and obeys commands slowly. A non-contrast CT scan of the brain is shown.",
+  "s": [
+   "Describe the abnormal findings on this CT scan.",
+   "What is the diagnosis, including the side and the stage of the lesion?"
+  ]
+ },
+ "MDCU77|RoC|4": {
+  "c": "A 55-year-old man has had progressive abdominal distension for 3 weeks and has noticed many bruises that appear without injury. He has eaten poorly for the past month. Blood pressure is 118/70 mmHg and pulse rate 86/min. Examination shows multiple ecchymoses over his body, and shifting dullness is positive. Blood tests: Hb 11 g/dL, WBC 7,000/µL, platelets 160,000/µL, PT 38 s (control 12 s), INR 3.4, aPTT 40 s (control 30 s) and fibrinogen 220 mg/dL.",
+  "s": [
+   [
+    "Interpret this coagulation profile.",
+    1,
+    2,
+    [
+     0
+    ],
+    "<b>แปลผล</b>: PT ยาวมาก + aPTT ยาวเล็กน้อย, platelet และ fibrinogen ปกติ → ความผิดปกติเด่นที่ <b>extrinsic pathway (factor VII)</b> ± common pathway = pattern ของ <b>vitamin K–dependent factors ลดลง (II, VII, IX, X)</b> (factor VII half-life สั้นสุด ~6 ชม. จึงลดก่อน → PT ยาวก่อน aPTT)"
+   ],
+   [
+    "Give three differential diagnoses for this coagulation profile.",
+    1,
+    3,
+    [
+     1
+    ],
+    "<b>DDx 3 โรค</b>: (1) <b>Liver disease / cirrhosis</b> — การสร้าง coagulation factors ลดลง (เข้ากับ ascites) (2) <b>Vitamin K deficiency</b> — กินไม่ได้/ขาดอาหาร, malabsorption, cholestasis/biliary obstruction, ได้ broad-spectrum antibiotic นาน (3) <b>Warfarin (coumarin) overdose หรือได้รับ superwarfarin</b> (ยาเบื่อหนู brodifacoum) · อื่น ๆ: <b>DIC</b> (แต่ platelet/fibrinogen ปกติ ไม่เข้า), congenital factor VII deficiency"
+   ],
+   "Outline your management of this patient."
+  ]
+ },
+ "MDCU77|RoC|5": {
+  "c": "A 30-year-old man has had fever, cough, runny nose and red eyes for 4 days, followed by a rash that began yesterday. Two people in his workers’ dormitory have the same symptoms. Temperature is 39.2°C, pulse rate 106/min and SpO<sub>2</sub> 97% on room air. He is not taking any medicine and has no known drug allergy. Pictures of the rash on his trunk and of his oral mucosa are shown.",
+  "s": [
+   "Describe the rash on the trunk.",
+   "What is the lesion in the mouth called?",
+   "Name the common complications of this disease."
+  ]
+ },
+ "MDCU77|RoC|6": {
+  "c": "A 50-year-old man has had abdominal swelling for 2–3 days with mild abdominal discomfort. During the same period his eyes have turned yellow and his urine has become darker. He has no known liver disease and takes no regular medicine. Temperature is 37.7°C, pulse rate 96/min and blood pressure 116/72 mmHg. Examination shows icteric sclerae and hepatomegaly. Laboratory results: total bilirubin 7 mg/dL, direct bilirubin 5 mg/dL, AST 230 U/L, ALT 90 U/L and ALP 130 U/L.",
+  "s": [
+   "Interpret and explain these laboratory results.",
+   "What is your provisional diagnosis?"
+  ]
+ },
+ "MDCU77|RoC|7": {
+  "c": "A 25-year-old woman has had generalized swelling for 4 weeks. During the last week her urine has become bloody, and she passes less of it than usual. She has no dysuria, fever or flank pain. Blood pressure is 152/96 mmHg and pulse rate 84/min. Both legs show pitting edema up to the knees. Urinalysis shows protein 3+ and many red blood cells. An image of the urine sediment is shown.",
+  "s": [
+   "Describe and interpret the findings in this urine sediment.",
+   "Give two differential diagnoses for this patient."
+  ]
+ },
+ "MDCU77|RoC|8": {
+  "c": "A 76-year-old woman with a 20-year history of diabetes mellitus has not passed urine for many hours and has discomfort in her lower abdomen. For several months she has gone to the toilet only twice a day. Temperature is 36.8°C and blood pressure 142/80 mmHg. A cystic suprapubic mass, dull to percussion, is palpable. A female catheterization manikin and a sterile catheterization set are provided. The examiner is observing.",
+  "s": [
+   "Demonstrate Foley catheter insertion on the manikin for this patient.",
+   "The urine obtained is grossly bloody with a sand-like appearance. Urinalysis shows many red blood cells and calcium oxalate crystals, with no increase in white blood cells; the other dipstick results are unremarkable. Interpret this urinalysis.",
+   "What are the possible causes of these urinalysis findings in this patient?"
+  ]
+ },
+ "MDCU77|RoC|9": {
+  "c": "A 35-year-old woman has had cough and dyspnea for 3 days. She is alert and can speak in sentences. Temperature is 37.2°C, pulse rate 100/min, respiratory rate 24/min and SpO<sub>2</sub> 95% on room air. She will answer your questions, and a Harvey manikin that represents her chest findings is provided. The examiner is observing.",
+  "s": [
+   "Take a history from this patient.",
+   "Demonstrate auscultation of the lungs on the Harvey manikin and report your findings.",
+   "What is your diagnosis for this patient?"
+  ]
+ },
+ "MDCU77|RoC|10": {
+  "c": "A 57-year-old man with known chronic hepatitis B infection has had increasing abdominal distension for 6 weeks and says that his trousers no longer fit. He feels that there is fluid in his abdomen. He stopped attending the liver clinic 4 years ago. Temperature is 36.7°C, pulse rate 82/min and blood pressure 112/68 mmHg. He is a simulated patient, and he has agreed to be examined. The examiner is observing.",
+  "s": [
+   "Demonstrate a complete examination of the abdomen, including the examination for ascites.",
+   "Advise this patient about the further investigations he needs, in language he can understand."
+  ]
+ }
+}

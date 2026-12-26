@@ -1,0 +1,112 @@
+{
+ "MDCU78|RoA|1": {
+  "c": "A 58-year-old woman with type 2 diabetes mellitus has had high fever with shaking chills for 1 day. She is drowsy but can answer questions. Temperature is 39.4°C, pulse rate 118/min, respiratory rate 24/min and blood pressure 96/58 mmHg. Sepsis is suspected, and no antibiotic has been given yet. A venipuncture arm model and the equipment for blood collection are provided. The examiner is observing.",
+  "s": [
+   "Demonstrate how to collect blood cultures from this patient, showing every step, including obtaining the patient’s permission."
+  ]
+ },
+ "MDCU78|RoA|2": {
+  "c": "A 47-year-old woman comes to the emergency department with dyspnea that has become steadily worse over the past day. She is alert and speaks in short phrases. Respiratory rate is 26/min, pulse rate 108/min and SpO<sub>2</sub> 94% on room air. She will answer your questions, and a manikin is provided for auscultation of her chest. The examiner is observing.",
+  "s": [
+   "Take a focused history from this patient.",
+   "Auscultate the chest on the manikin and report the findings to the examiner.",
+   "What is the single most likely diagnosis?"
+  ]
+ },
+ "MDCU78|RoA|3": {
+  "c": "A 64-year-old woman comes for the results of her annual health check-up. She says that she has been feeling tired. Vital signs are normal. The complete blood count shows Hb 8.4 g/dL, MCV 68 fL, white blood cells 6,800/µL and platelets 450,000/µL. She will answer your questions. The examiner is observing.",
+  "s": [
+   "Take the additional history you need from this patient to find the cause of her abnormal blood count.",
+   [
+    "What is your provisional diagnosis?",
+    2,
+    2,
+    [
+     0
+    ],
+    "<b>Iron deficiency anemia with reactive thrombocytosis</b>, suspected <b>chronic occult GI blood loss — rule out colorectal cancer</b> (อายุ 60+, ประวัติครอบครัว)"
+   ],
+   [
+    "Outline your plan of further management for this patient.",
+    2,
+    2,
+    [
+     1,
+     2
+    ],
+    "<b>แผน</b>: ยืนยัน — serum ferritin (± serum iron, TIBC, transferrin saturation), PBS, reticulocyte · <b>หาแหล่งเสียเลือด: colonoscopy (± EGD = bidirectional endoscopy)</b> · <b>รักษา</b>: <b>oral iron</b> (ferrous sulfate 1 เม็ด/วัน หรือวันเว้นวัน กินตอนท้องว่าง กับวิตามินซี) ต่อจนค่าปกติ + เติม store อีก ~3 เดือน · ติดตาม Hb ขึ้น ~1–2 g/dL ใน 2–4 สัปดาห์ · IV iron ถ้าทนไม่ได้/ดูดซึมไม่ได้ · ให้เลือดถ้ามีอาการรุนแรง · รักษาสาเหตุที่พบ"
+   ]
+  ]
+ },
+ "MDCU78|RoA|4": {
+  "c": "A 72-year-old man has had dyspnea on exertion for 4 years, and it has slowly become worse. He also has an intermittent dry cough, and there has been no period in which he felt well. He has no fever. He smoked heavily for 45 years. Temperature is 36.8°C, respiratory rate 22/min and SpO<sub>2</sub> 92% on room air. Physical examination shows a barrel chest. His chest radiograph is shown.",
+  "s": [
+   "Read this chest radiograph in a systematic manner.",
+   "What is the most likely diagnosis?"
+  ]
+ },
+ "MDCU78|RoA|5": {
+  "c": "A 66-year-old man with hypertension and dyslipidemia has had crushing central chest pain for 2 hours. He is sweating and feels faint. Blood pressure is 86/54 mmHg, pulse rate 40/min and SpO<sub>2</sub> 95% on room air. The lungs are clear. He arrives at a hospital with a cardiac catheterization laboratory. A 12-lead EKG is obtained and is shown.",
+  "s": [
+   "Read this EKG in a systematic manner.",
+   "What is your complete diagnosis from this EKG? State every abnormality present.",
+   "Outline the standard treatment for this patient."
+  ],
+  "alt": "EKG 12 lead: P–P สม่ำเสมอ อัตรา ~90/min · R–R สม่ำเสมอ อัตรา ~40/min · ระยะ PR เปลี่ยนไปทุกจังหวะ บาง P ตกลงใน QRS หรือ T · QRS กว้าง ~140 ms · V1 เป็นรูป rSR' · lead I และ V6 มี S wave กว้าง · ST ยกขึ้นโค้งนูน 3–4 mm ที่ V1–V4"
+ },
+ "MDCU78|RoA|6": {
+  "c": "A 54-year-old rice farmer from northeastern Thailand with poorly controlled diabetes mellitus has had high fever with chills and right upper quadrant pain for 6 days. Temperature is 39.6°C, pulse rate 112/min and blood pressure 118/70 mmHg. The liver is enlarged and tender. Ultrasound shows a 6-cm abscess in the right lobe of the liver, which is aspirated. The Gram stain of the pus is shown.",
+  "s": [
+   "Interpret this Gram stain.",
+   "Name the two most likely causative organisms in this patient.",
+   "Outline the treatment of this patient. Drug doses are not required."
+  ]
+ },
+ "MDCU78|RoA|7": {
+  "c": "An 18-year-old woman has had a skin rash and joint pain for 2 weeks. Her urine has been darker than usual for 3 days, and her ankles are slightly swollen. Blood pressure is 146/92 mmHg and temperature 37.4°C. Urinalysis is abnormal, with protein 2+ and blood 3+. An image of her urine sediment is shown.",
+  "s": [
+   "Interpret the urine sediment shown in this image.",
+   "Give two differential diagnoses that explain both the skin rash and the urine findings in this patient."
+  ]
+ },
+ "MDCU78|RoA|8": {
+  "c": "A 45-year-old woman comes to the emergency department with very severe epigastric pain (pain score 10/10) that began suddenly 2 hours ago and goes through to her back. She has vomited twice. Temperature is 37.3°C, pulse rate 106/min and blood pressure 124/76 mmHg. The epigastrium is tender without guarding. Laboratory results: AST 85 U/L, ALT 72 U/L, ALP 112 U/L, total bilirubin 1.5 mg/dL, direct bilirubin 0.8 mg/dL, amylase 450 U/L and lipase 680 U/L.",
+  "s": [
+   "Interpret these laboratory results.",
+   "What is the most likely diagnosis?",
+   "Which one further investigation would you request to look for the cause of this condition?"
+  ]
+ },
+ "MDCU78|RoB|1": {
+  "c": "A 40-year-old woman comes to the emergency department with abdominal pain that started 30 minutes before arrival. She is fully conscious but uncomfortable. Temperature is 36.9°C, pulse rate 88/min and blood pressure 128/78 mmHg. She is a simulated patient and will answer your questions. The examiner is observing.",
+  "s": [
+   "Take an additional history from this patient.",
+   [
+    "What is your provisional diagnosis?",
+    2,
+    1,
+    [
+     0
+    ],
+    "<b>Symptomatic gallstone disease (biliary colic)</b>"
+   ],
+   [
+    "Give one differential diagnosis.",
+    2,
+    1,
+    [
+     1
+    ],
+    "DDx: <b>acute cholecystitis</b> (ปวด &gt; 6 ชม. + ไข้ + Murphy +), peptic ulcer disease, acute pancreatitis, inferior wall MI"
+   ],
+   "Give this patient appropriate advice about her condition and what she should do next."
+  ]
+ },
+ "MDCU78|RoB|2": {
+  "c": "A 62-year-old woman has had cramping abdominal pain, repeated bilious vomiting and abdominal distension for 2 days. She has not passed stool or flatus since yesterday. She is alert, with blood pressure 114/70 mmHg and pulse rate 98/min. The abdomen is distended and tympanic but not tender. The surgeon asks you to insert a nasogastric tube. A manikin and the equipment for insertion are provided. The examiner is observing.",
+  "s": [
+   "Give this patient advice about nasogastric tube insertion and obtain his consent.",
+   "Demonstrate nasogastric tube insertion on the manikin."
+  ]
+ }
+}

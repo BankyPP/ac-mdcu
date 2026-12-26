@@ -1,0 +1,306 @@
+{
+ "MEQ:MDCU76|RoB|1": {
+  "c": "A 40-year-old married Thai man, a motorcycle mechanic, is seen at the medical clinic because of abdominal distension for 1 month. He first thought that he was simply gaining weight, but his abdomen keeps getting bigger and he can no longer button his work shirt. He is conscious, talks normally and does not need any help to walk. His wife has come with him.",
+  "s": [
+   "List 15 items of additional history you would ask this patient.",
+   "List 10 items of physical examination you would perform on this patient.",
+   "List 10 laboratory and imaging investigations you would order for this patient.",
+   "Give the complete diagnosis of this patient.",
+   [
+    "Describe the treatment of this patient in the hospital.",
+    5,
+    10,
+    [
+     0,
+     1,
+     2,
+     3,
+     4
+    ],
+    "<b>ในโรงพยาบาล</b><br>1) <b>รักษา SBP</b>: <b>cefotaxime 2 g IV q8h</b> หรือ <b>ceftriaxone 1–2 g IV OD</b> 5–7 วัน ปรับตาม culture (ถ้าติดเชื้อใน รพ./เคยได้ quinolone/อาการรุนแรง → piperacillin-tazobactam หรือ carbapenem) · paracentesis ซ้ำที่ 48 ชม. ถ้าไม่ดีขึ้น (PMN ควรลด ≥25%)<br>2) <b>IV albumin 1.5 g/kg วันที่ 1 และ 1 g/kg วันที่ 3</b> → ลด HRS-AKI และการตาย<br>3) <b>ป้องกันไตวาย</b>: หยุด NSAID/aminoglycoside/contrast, <b>งด diuretic ชั่วคราว</b>ระหว่าง SBP, ติดตาม Cr, urine output, electrolytes<br>4) <b>Alcohol withdrawal</b>: thiamine 100–300 mg/day (ก่อนให้ glucose), folate, multivitamin, benzodiazepine ตาม CIWA-Ar (lorazepam ในโรคตับ)<br>5) <b>Ascites</b>: Na 2 g/day · therapeutic paracentesis ถ้าตึงอึดอัด (เอาออก &gt;5 L → albumin 6–8 g/L ที่เอาออก)<br>6) หาสาเหตุซีด (iron studies, folate, B12) และ <b>EGD</b> เมื่อพร้อม · โภชนาการ (protein 1.2–1.5 g/kg/day, late-evening snack)"
+   ],
+   [
+    "Describe the treatment of this patient after he is discharged from the hospital.",
+    5,
+    10,
+    [
+     5,
+     6,
+     7,
+     8,
+     9,
+     10
+    ],
+    "<b>หลังกลับบ้าน</b><br>7) <b>Secondary SBP prophylaxis ระยะยาว</b>: norfloxacin 400 mg OD หรือ ciprofloxacin 500 mg OD หรือ TMP-SMX 1 DS OD<br>8) <b>Ascites</b>: Na 2 g/day + <b>spironolactone 100 mg + furosemide 40 mg</b> ตอนเช้า ปรับสัดส่วน 100:40 (max 400:160) ชั่งน้ำหนักทุกวัน (เป้าลด ≤0.5 kg/วัน ถ้าไม่มีขาบวม) · ไม่ต้องจำกัดน้ำถ้า Na ≥125 · เลี่ยง NSAID, ACEI/ARB<br>9) <b>งดสุราเด็ดขาด</b> — brief intervention/counselling, ยาช่วย (baclofen หรือ acamprosate ในโรคตับ), ส่งคลินิกเลิกสุรา<br>10) <b>Varices</b>: EGD → large varices ให้ NSBB (carvedilol/propranolol) หรือ EVL (ระวัง NSBB ถ้า BP ต่ำ/refractory ascites/AKI)<br>11) <b>HCC surveillance</b>: US ± AFP ทุก 6 เดือน<br>12) <b>วัคซีน</b> HAV, HBV (ถ้า anti-HBs ลบ), influenza, pneumococcus · หลีกเลี่ยงยา/สมุนไพร hepatotoxic · paracetamol ≤2 g/day<br>13) <b>ส่งประเมิน liver transplant</b> (decompensation หรือ MELD ≥15) — ต้องงดสุราได้จริง"
+   ]
+  ]
+ },
+ "MEQ:MDCU76|RoB|2": {
+  "c": "A 34-year-old Thai woman comes to the hospital with high fever for 1 day. Three months before admission she began to have a low-grade fever. One week before admission her functional class worsened from NYHA class I to class II, with orthopnea but no trepopnea. She took amoxicillin three times a day after meals for 7 days; the fever decreased but did not resolve completely. One day before admission her functional class worsened from NYHA class II to class III. On examination, she is febrile, with a pulse rate of 110/min and a totally irregular pulse. Fine crepitations are heard in the chest. The PMI is at the 5th intercostal space in the midclavicular line, and the neck veins are engorged 4 cm above the sternal angle with giant v waves. P2 is loud. There are a pansystolic murmur and a diastolic rumbling murmur at the apex, and a systolic ejection murmur at the left upper parasternal border. CBC shows anemia and a white blood cell count of about 13,000/mm³.",
+  "s": [
+   "List three items of additional history you would ask this patient, and give the reason for each.",
+   "List two additional physical examinations you would perform on this patient.",
+   "List five problems in this patient’s problem list.",
+   "List five additional laboratory investigations you would order for this patient.",
+   "The EKG of this patient is not reproduced here. Describe the EKG abnormalities you would expect to see.",
+   "The chest X-ray of this patient is not reproduced here. Describe the abnormalities you would expect to see.",
+   "Describe the treatment of this patient, both in the hospital and after discharge."
+  ]
+ },
+ "MEQ:MDCU76|RoC|1": {
+  "c": "A 31-year-old Thai woman, a factory worker, is admitted because of high fever for 1 day. She has felt a low-grade fever for the past 3 months. One week ago she became breathless on ordinary activity (NYHA class I to class II) and had orthopnea without trepopnea. She was given amoxicillin three times a day after meals for 7 days, and the fever came down but never disappeared. Since yesterday she has been breathless on minimal activity (NYHA class II to class III). On examination, she is febrile, with a pulse rate of 110/min and a totally irregular pulse. Fine crepitations are heard in the chest. The PMI is at the 5th intercostal space in the midclavicular line, and the neck veins are engorged 4 cm above the sternal angle with giant v waves. P2 is loud. There are a pansystolic murmur and a diastolic rumbling murmur at the apex, and a systolic ejection murmur at the left upper parasternal border. CBC shows anemia with a white blood cell count of about 13,000/mm³.",
+  "s": [
+   "What three additional questions would you ask when taking this patient’s history, and why?",
+   "Which two additional physical examinations would you perform to help make the diagnosis?",
+   "From all the information available so far, write a problem list of five items for this patient.",
+   "Which five additional laboratory investigations would you request for this patient?",
+   "An EKG is recorded, but the tracing is not reproduced here. What EKG abnormalities would you expect in this patient?",
+   "A chest X-ray is taken, but the film is not reproduced here. What abnormalities would you expect in this patient?",
+   "Outline the complete treatment plan for this patient, including the long-term plan."
+  ]
+ },
+ "MEQ:MDCU78|RoC|1": {
+  "c": "A 37-year-old Thai woman, a primary school teacher, presents with high fever for 1 day. The illness began 3 months before admission with a low-grade fever. One week before admission her NYHA functional class changed from I to II; she had orthopnea but no trepopnea. A 7-day course of amoxicillin, taken three times a day after meals, reduced the fever but did not clear it completely. One day before admission her functional class changed again, from II to III. On examination, she is febrile, with a pulse rate of 110/min and a totally irregular pulse. Fine crepitations are heard in the chest. The PMI is at the 5th intercostal space in the midclavicular line, and the neck veins are engorged 4 cm above the sternal angle with giant v waves. P2 is loud. There are a pansystolic murmur and a diastolic rumbling murmur at the apex, and a systolic ejection murmur at the left upper parasternal border. CBC shows anemia, and the white blood cell count is about 13,000/mm³.",
+  "s": [
+   "Give three additional history items that are important in this patient, with the reason for each.",
+   "Name two additional physical examinations that you would perform on this patient.",
+   "Write five problems in the problem list of this patient.",
+   "Give five additional laboratory investigations that should be sent for this patient.",
+   "The EKG tracing is not available for this question. Describe the EKG abnormalities that you would expect from this patient’s clinical findings.",
+   "The chest X-ray film is not available for this question. Describe the radiographic abnormalities that you would expect from this patient’s clinical findings.",
+   "How would you treat this patient during admission and after discharge?"
+  ]
+ },
+ "MEQ:MDCU78|RoD|1": {
+  "c": "A 29-year-old Thai woman, a hairdresser, is brought to the hospital by her sister because of high fever for 1 day. She has had a low-grade fever for 3 months. One week before admission she went from NYHA functional class I to II and needed to sleep propped up, but turning to either side made no difference. She took amoxicillin three times a day after meals for 7 days; her fever decreased without resolving completely. One day before admission she went from NYHA class II to III. On examination, she is febrile, with a pulse rate of 110/min and a totally irregular pulse. Fine crepitations are heard in the chest. The PMI is at the 5th intercostal space in the midclavicular line, and the neck veins are engorged 4 cm above the sternal angle with giant v waves. P2 is loud. There are a pansystolic murmur and a diastolic rumbling murmur at the apex, and a systolic ejection murmur at the left upper parasternal border. CBC shows anemia and a white blood cell count of about 13,000/mm³.",
+  "s": [
+   "State three additional history items you want from this patient, and explain why you need each one.",
+   "State two further physical examinations you would carry out on this patient.",
+   "What are the five main problems in this patient?",
+   "What five further laboratory investigations would you send for this patient?",
+   "Describe the EKG abnormalities you would expect in this patient (the tracing is not reproduced here).",
+   "Describe the chest X-ray abnormalities you would expect in this patient (the film is not reproduced here).",
+   "Describe how you would treat this patient, from admission to long-term follow-up."
+  ]
+ },
+ "MEQ:MDCU76|RoC|2": {
+  "c": "A 72-year-old Thai woman is brought to the hospital by her son because of fever and drowsiness for 5 days before admission. She lives with his family and was able to dress and feed herself before this illness. This morning she could not be woken for breakfast in the usual way and gave only short, unclear answers. Her airway is patent, and she is breathing spontaneously.",
+  "s": [
+   [
+    "What important history would you take from this patient’s son?",
+    1,
+    5,
+    [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "<b>ประวัติ</b>: (1) <b>ลักษณะซึม</b>: ค่อยเป็นหรือเฉียบพลัน, fluctuate, <b>ชัก</b>, อ่อนแรงครึ่งซีก, ปวดศีรษะ คอแข็ง อาเจียน (CNS infection, stroke) · (2) <b>แหล่งติดเชื้อ</b>: ปัสสาวะแสบขัด บ่อย ปวดเอว (UTI/pyelonephritis), ไอ เหนื่อย เสมหะ (pneumonia), ปวดท้อง ท้องเสีย ตัวเหลือง (intra-abdominal, cholangitis), แผล/ผิวหนัง, หนาวสั่น · (3) <b>การกินอาหารและน้ำ</b> ช่วง 5 วัน, อาเจียน, ปัสสาวะออก · (4) <b>โรคประจำตัว</b>: <b>เบาหวานและยา (sulfonylurea, insulin)</b>, โรคตับ ไต หัวใจ, ต่อมหมวกไต/ต่อมใต้สมอง · (5) <b>ยาอื่น</b>: ยานอนหลับ/sedative, opioid, <b>steroid หรือยาสมุนไพร/ยาลูกกลอน</b> (adrenal insufficiency เมื่อหยุด), quinolone, β-blocker · (6) <b>สุรา</b> · (7) น้ำหนักลด ก้อน มะเร็ง · (8) ล้ม/ศีรษะกระแทก (SDH) · (9) baseline cognitive function, ADL"
+   ],
+   [
+    "What important physical examination findings would you look for in this patient?",
+    1,
+    5,
+    [
+     6,
+     7,
+     8,
+     9,
+     10
+    ],
+    "<b>ตรวจร่างกาย</b>: (1) <b>V/S</b> (ไข้, BP ต่ำ, HR/RR เร็ว — sepsis/qSOFA, SpO₂) · (2) <b>GCS</b> · (3) <b>DTX ทันที</b> · (4) hydration (mucosa, skin turgor, JVP) · (5) <b>neurological exam</b>: pupils, brainstem reflexes, <b>focal deficit</b>, reflex/Babinski, asterixis · (6) <b>meningeal signs</b> (stiff neck, Kernig, Brudzinski) · (7) หา source: <b>CVA tenderness</b>, suprapubic tenderness, ฟังปอด, ท้อง (Murphy, guarding), ผิวหนัง/แผลกดทับ · (8) jaundice/stigmata of CLD, hyperpigmentation (Addison), ต่อมไทรอยด์"
+   ],
+   "What investigations would you send for this patient?",
+   "What is the complete diagnosis of this patient?",
+   "Explain all the possible pathophysiologic mechanisms of the low blood glucose in this patient.",
+   "Describe the management of this patient."
+  ]
+ },
+ "MEQ:MDCU75|RoA|1": {
+  "c": "A 28-year-old Thai man, an office worker, comes to the emergency department with chest pain for 2 days. He has never had chest pain before. He took two tablets of paracetamol last night and was able to sleep for only a few hours. He is alert, can speak in full sentences and walked into the department by himself.",
+  "s": [
+   "What additional history would you take from this patient?",
+   "Which investigations would you order for this patient? Give the reason for each.",
+   [
+    "The EKG of this patient is not reproduced here. Describe systematically the EKG findings you would expect.",
+    3,
+    12,
+    [
+     0,
+     1,
+     2,
+     3
+    ],
+    "<b>EKG ที่คาดว่าเห็น</b>: <b>Rate ~100/min sinus tachycardia</b>, regular, normal axis · <b>diffuse concave-upward (saddle-shaped) ST elevation</b> ใน I, II, aVF, aVL และ V2–V6 (ไม่ตาม coronary territory เดียว) · <b>PR depression</b> ในลีดเดียวกัน (<b>PR elevation + ST depression ใน aVR</b> และอาจเห็นแบบเดียวกันใน V1) · ไม่มี pathological Q wave, ไม่มี reciprocal ST depression (ยกเว้น aVR/V1) · QRS voltage ปกติ (ถ้า effusion มากอาจ low voltage/electrical alternans) · = <b>Stage 1 acute pericarditis</b> (ต่อมา ST กลับเส้นฐาน → T inversion → ปกติ)"
+   ],
+   [
+    "Give two differential diagnoses for these EKG findings.",
+    3,
+    6,
+    [
+     4
+    ],
+    "<b>DDx</b>: (1) <b>Acute STEMI</b> — ST convex/ตาม territory + reciprocal change + Q wave เกิดใน evolution; (2) <b>Early repolarization</b> — ไม่มี PR depression, ST/T ratio ใน V6 &lt;0.25, EKG คงที่ ไม่เปลี่ยนตามเวลา; (3) <b>Myocarditis/myopericarditis</b> (troponin สูง, regional wall motion); (4) Takotsubo, LV aneurysm (persistent ST↑ หลัง MI)"
+   ],
+   "What is the diagnosis of this patient? Give the evidence that supports it.",
+   "Outline your management and follow-up of this patient."
+  ]
+ },
+ "MEQ:MDCU75|RoA|2": {
+  "c": "A 20-year-old Thai man, an army conscript, is brought to the hospital because his dyspnea has become worse over 1 day before admission. He has no fever, no cough and no chest pain. He has had no serious illness in the past. On physical examination, his lips are dry and his neck veins are flat.",
+  "s": [
+   "What additional history would you take from this patient?",
+   "Give one provisional diagnosis for this patient.",
+   "With the additional history, what is the single most likely diagnosis?",
+   "Name one investigation that would help confirm your diagnosis.",
+   "Describe the initial management of this patient.",
+   "List the other complications found in this patient.",
+   "What should be done to monitor, treat and further evaluate this patient?",
+   "What advice would you give this patient about self-care at home?"
+  ]
+ },
+ "MEQ:MDCU75|RoA|3": {
+  "c": "A 17-year-old Thai girl with type 1 diabetes mellitus is brought to the emergency department by her mother because of vomiting and abdominal pain for 1 day. The diabetes was diagnosed when she was 11 years old, and she looks after her own treatment at school. She has vomited several times since last night and could not go to school today. She is awake and can answer questions.",
+  "s": [
+   "What additional history would you take from this patient?",
+   "Which investigations would you order immediately for this patient? Give the reason for each.",
+   "What is the diagnosis of this patient, including its severity and the likely precipitant?",
+   "Describe the emergency treatment of this patient.",
+   "What advice would you give this patient before she is discharged from the hospital?"
+  ]
+ },
+ "MEQ:MDCU75|RoB|1": {
+  "c": "A 38-year-old Thai woman, an office cleaner, comes to the outpatient clinic because she has had a cough for 1 month. She bought cough medicine twice, but the cough has not gone away, and her supervisor has asked her to see a doctor. She is alert, walks normally and can talk without becoming breathless.",
+  "s": [
+   "What additional history would you take from this patient?",
+   "Which laboratory investigations would you order for this patient? Give the reason for each.",
+   "The chest X-ray film is not reproduced here. Describe the findings you would expect on the chest X-ray of this patient, including the pattern and location of the abnormality.",
+   "What is the complete diagnosis of this patient?",
+   [
+    "State the drug regimen for this patient, including the drug names, the doses and the duration of treatment.",
+    5,
+    16,
+    [
+     0,
+     1,
+     2
+    ],
+    "<b>สูตรยา (2HRZE/4HR)</b> — น้ำหนัก 60 kg กินวันละครั้งตอนท้องว่าง<br>• <b>Intensive phase 2 เดือน</b>: Isoniazid (H) <b>300 mg</b> (5 mg/kg) + Rifampicin (R) <b>600 mg</b> (10 mg/kg; ช่วง 8–12 → 450–600 mg) + Pyrazinamide (Z) <b>1,500 mg</b> (25 mg/kg; ช่วง 20–30) + Ethambutol (E) <b>1,000 mg</b> (15–20 mg/kg; 800–1,000 mg)<br>• <b>Continuation phase 4 เดือน</b>: H 300 mg + R 600 mg<br>• รวม <b>6 เดือน</b>"
+   ],
+   [
+    "Describe the supportive care and the monitoring of this patient during treatment.",
+    5,
+    12,
+    [
+     3,
+     4,
+     5,
+     6,
+     7
+    ],
+    "ตรวจเสมหะ AFB เมื่อสิ้นเดือนที่ 2 (ถ้ายังบวก → ส่ง culture/Xpert ซ้ำ), เดือนที่ 5 และ 6 · ให้แบบ <b>DOT</b><br><b>Supportive</b>: <b>Pyridoxine (vitamin B6) 10–50 mg/วัน</b> ป้องกัน INH neuropathy · ไอเป็นเลือดเล็กน้อย: นอนพัก ให้ไอเอาเลือดออก ยาแก้ไอเมื่อจำเป็น ± tranexamic acid, เตรียมรับมือถ้าเลือดออกมาก (นอนตะแคงข้างที่มีโรคลง, จองเลือดถ้ามาก) · ยาลดไข้ paracetamol · <b>โภชนาการ</b> · <b>Baseline</b>: CBC, <b>LFT</b>, BUN/Cr, uric acid, FBS/HbA1c, <b>anti-HIV</b>, HBsAg/anti-HCV, <b>visual acuity + color vision</b> (ethambutol) · <b>แยกห้องผู้ป่วย</b>/airborne precaution ~2 สัปดาห์แรกของการรักษา · รายงานโรค (รง.506) · ตรวจผู้สัมผัสร่วมบ้าน"
+   ],
+   "What advice would you give this patient about her disease and its treatment before she goes home?"
+  ]
+ },
+ "MEQ:MDCU75|RoB|2": {
+  "c": "A 42-year-old Thai man, a construction foreman, is brought to the emergency department by his coworkers because of epigastric pain for 1 day. The pain has become so severe that he cannot work or eat. He is conscious, looks distressed and lies curled up on his side. He asks for a strong painkiller before you begin to take the history.",
+  "s": [
+   "What additional history would you take from this patient? Include the questions that would help you exclude the important differential diagnoses.",
+   "Which laboratory and imaging investigations would you order for this patient? Give the reason for each.",
+   [
+    "What is the diagnosis of this patient, including the most likely cause? Give the diagnostic criteria that support it.",
+    3,
+    14,
+    [
+     0,
+     1,
+     2,
+     3
+    ],
+    "<b>Diagnosis</b>: <b>Acute pancreatitis, alcohol-associated, predicted to be at high risk of severe course</b> (ปัจจุบันยังไม่มี organ failure)<br><b>เกณฑ์ (revised Atlanta 2012, 2 ใน 3)</b>: ① ปวดลิ้นปี่ร้าวหลังเฉียบพลัน ② <b>lipase 1,980 U/L ≈ 33× ULN (≥3×)</b> ③ imaging (ยังไม่จำเป็น)<br><b>สาเหตุ alcohol</b>: ดื่มสุราหนักเรื้อรัง 10 ปี + binge นำมาก่อนปวด · AST:ALT ≈2:1 (210:95) และ GGT สูง, MCV 102 (macrocytosis) · <b>ไม่ใช่ gallstone</b>: ALT &lt;150, US ไม่มีนิ่ว/CBD ปกติ (แต่ยังต้องตามด้วย EUS/MRCP ถ้าไม่ชัด) · ไม่ใช่ hypertriglyceridemia (TG 240 &lt;1,000) · ไม่ใช่ hypercalcemia (Ca 7.9 ต่ำจากโรค)"
+   ],
+   [
+    "Assess the severity of this patient’s disease at this time.",
+    3,
+    10,
+    [
+     4,
+     5
+    ],
+    "<b>ความรุนแรง</b>: <b>SIRS 3/4</b> (HR 112, RR 24, WBC 15,800) · <b>BISAP = 3</b> (BUN 28 &gt;25 +1, SIRS +1, pleural effusion +1; ไม่ซึม, อายุ &lt;60) → ความเสี่ยงเสียชีวิต/organ failure สูงขึ้น · <b>Hct 50% (&gt;44%) + BUN สูง</b> = hemoconcentration/volume depletion → เสี่ยง necrosis · Cr 1.3 (ยังไม่ถึงเกณฑ์ organ failure: modified Marshall renal ≥1.9 mg/dL), SpO₂ 96%, SBP 108 → <b>ยังไม่มี organ failure ขณะนี้</b> = mild ตาม revised Atlanta แต่ <b>ต้องประเมินซ้ำที่ 24–48 ชม.</b> (transient OF &lt;48 ชม./local complication = moderately severe; persistent OF &gt;48 ชม. = severe) · ปัญหาร่วม: <b>hypokalemia, hypocalcemia (ปรับตาม albumin), alcohol use disorder (เสี่ยง withdrawal)</b>"
+   ],
+   "Describe your management of this patient."
+  ]
+ },
+ "MEQ:MDCU75|RoD|1": {
+  "c": "A 30-year-old Thai woman, a garment factory worker, comes to the hospital because she has had a cough and fatigue for 3 months. She has changed to lighter work at the factory, but she still feels exhausted by midday. She is alert and is not breathless at rest. This is the first time that she has seen a doctor about these symptoms.",
+  "s": [
+   "List 10 additional history items you would ask this patient.",
+   "The chest X-ray film is not reproduced here. Describe the findings you would expect on the chest X-ray of this patient.",
+   "Give three differential diagnoses for this patient.",
+   "Give one definitive diagnosis for this patient.",
+   [
+    "State the drug regimen for this patient, including the drugs, the doses and the duration of treatment.",
+    5,
+    13,
+    [
+     0,
+     1,
+     2
+    ],
+    "<b>สูตรยา (2HRZE/4HR)</b> — น้ำหนัก 55 kg กินวันละครั้งตอนท้องว่าง<br>• <b>Intensive phase 2 เดือน</b>: Isoniazid (H) <b>300 mg</b> (5 mg/kg) + Rifampicin (R) <b>600 mg</b> (10 mg/kg; ช่วง 8–12 → 450–600 mg) + Pyrazinamide (Z) <b>1,500 mg</b> (25 mg/kg; ช่วง 20–30) + Ethambutol (E) <b>1,000 mg</b> (15–20 mg/kg; 800–1,000 mg)<br>• <b>Continuation phase 4 เดือน</b>: H 300 mg + R 600 mg<br>• รวม <b>6 เดือน</b>"
+   ],
+   [
+    "What supportive care and follow-up would you arrange for this patient during treatment?",
+    5,
+    9,
+    [
+     3,
+     4,
+     5,
+     6,
+     7
+    ],
+    "ตรวจเสมหะ AFB เมื่อสิ้นเดือนที่ 2 (ถ้ายังบวก → ส่ง culture/Xpert ซ้ำ), เดือนที่ 5 และ 6 · ให้แบบ <b>DOT</b><br><b>Supportive</b>: <b>Pyridoxine (vitamin B6) 10–50 mg/วัน</b> ป้องกัน INH neuropathy · ไอเป็นเลือดเล็กน้อย: นอนพัก ให้ไอเอาเลือดออก ยาแก้ไอเมื่อจำเป็น ± tranexamic acid, เตรียมรับมือถ้าเลือดออกมาก (นอนตะแคงข้างที่มีโรคลง, จองเลือดถ้ามาก) · ยาลดไข้ paracetamol · <b>โภชนาการ</b> · <b>Baseline</b>: CBC, <b>LFT</b>, BUN/Cr, uric acid, FBS/HbA1c, <b>anti-HIV</b>, HBsAg/anti-HCV, <b>visual acuity + color vision</b> (ethambutol) · <b>แยกห้องผู้ป่วย</b>/airborne precaution ~2 สัปดาห์แรกของการรักษา · รายงานโรค (รง.506) · ตรวจผู้สัมผัสร่วมบ้าน"
+   ],
+   "What advice would you give this patient about her disease and treatment?"
+  ]
+ },
+ "MEQ:MDCU75|RoD|2": {
+  "c": "A 22-year-old married Thai woman has had fever without chills for 3 weeks. A doctor gave her amoxicillin for 7 days with only slight improvement, and her functional class changed from NYHA I to II. One week before admission the fever persisted and she became more dyspneic, with swelling of both legs and orthopnea; her functional class changed from II to III. She has no underlying disease or drug allergy. She is moderately pale and anicteric. There are fine crepitations at both lower lungs. JVP is 4 cm. There are a right ventricular heave, a systolic ejection murmur at the left upper sternal border radiating to the neck, an opening snap at the left upper parasternal border, and pansystolic and diastolic rumbling murmurs at the apex. Hepatojugular reflux is 3+, the liver is not palpable (span about 10 cm), and there is no splenomegaly or lymphadenopathy. Pitting edema is 3+. Neurological examination is grossly intact. Hb is 9 g/dL and WBC 10,000/µL with neutrophil predominance; platelets and urinalysis are normal.",
+  "s": [
+   "List three items of additional history you would ask this patient, and give the reason for each.",
+   "List two items of additional physical examination you would perform on this patient.",
+   "List five problems in this patient’s problem list.",
+   "What is your diagnosis? Give the reasons that support it.",
+   "List five laboratory investigations you would order for this patient.",
+   [
+    "The chest X-ray film is not reproduced here. Interpret this patient’s chest X-ray and describe the abnormalities you would expect to see.",
+    6,
+    7,
+    [
+     0,
+     1,
+     2
+    ],
+    "<b>CXR</b>: <b>Cardiomegaly</b> (CTR &gt;0.5) — ± LA enlargement (straight left heart border, double density, splayed carina), prominent main pulmonary artery/RV (pulmonary HT) · <b>hazy (fluffy) opacities ที่ปอดล่างสองข้าง</b> = <b>alveolar/interstitial pulmonary edema</b> (ร่วมกับ pulmonary venous congestion: cephalization, Kerley B lines) ± small bilateral pleural effusions · DDx ของ opacities: pneumonia, <b>septic pulmonary emboli</b> (ถ้า right-sided IE — รายนี้ murmur ด้านซ้ายเด่น)"
+   ],
+   [
+    "The EKG tracing is not reproduced here. Describe the EKG abnormalities you would expect to see in this patient.",
+    6,
+    7,
+    [
+     3,
+     4,
+     5
+    ],
+    "<b>EKG ที่คาดว่าเห็น</b> (ผู้จดจำไม่ได้): sinus tachycardia หรือ <b>AF</b> · <b>P mitrale</b> (P กว้าง ≥0.12 s มี notch ใน II, biphasic P ใน V1 = LAE) · <b>right axis deviation + RVH</b> (R สูงใน V1, RV strain) จาก pulmonary HT · <b>ดู PR interval/AV block ใหม่</b> (PR prolong บ่ง perivalvular abscess, aortic valve) · <b>สรุป</b>: เข้ากับ <b>rheumatic MS/MR with pulmonary hypertension and pulmonary edema</b> — รอ echo ยืนยัน"
+   ],
+   "What is your treatment plan for this patient?"
+  ]
+ }
+}

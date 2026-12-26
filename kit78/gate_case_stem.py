@@ -1,6 +1,8 @@
 #!/usr/bin/env python3
 """python3 kit78/gate_case_stem.py <dump> <แพตช์.json …> [--range a-b]  → ตรวจ parts/station_case (kit78/BRIEF_STEM.md) · ❌ = ต้องแก้ · ⚠ = อ่านแล้วตัดสินเอง"""
-import json,re,sys
+import json,os,re,sys
+sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)))
+from case_keep import keep
 A=json.load(open(sys.argv[1]));F=[x for x in sys.argv[2:] if x.endswith('.json')];K=list(A)
 P={};bad=[];warn=[]
 for f in F:
@@ -19,13 +21,20 @@ AGE=re.compile(r'\d+[- ](?:year|month|week|day|hour|minute)s?[- ]old|newborn|neo
 tok=lambda s:{t for t in re.split(r'[^0-9A-Za-z\u0e00-\u0e7f%.≥≤]+',st(s).lower()) if len(t)>=3}
 for k,v in P.items():
     if k not in A:bad.append(f'{k}: ไม่มี key นี้');continue
-    q=A[k];S=[s for p in q['parts'] for s in p['subs']];c=st(v.get('c'));E=lambda m:bad.append(f'{k}: {m}');W=lambda m:warn.append(f'{k}: {m}')
+    q=A[k];v=keep(q,v);S=[s for p in q['parts'] for s in p['subs']];c=st(v.get('c'));E=lambda m:bad.append(f'{k}: {m}');W=lambda m:warn.append(f'{k}: {m}')
     if TH.search(c):E('เคสมีภาษาไทย')
     if not 60<=len(c)<=1100:E(f'เคสยาว {len(c)} (60–1100)')
     if '?' in c:E('เคสมีเครื่องหมายคำถาม — คำถามต้องอยู่ใน s')
     if re.search(r'<br>\s*\d+(\.\d+)?[.)]\s',v.get('c','')):E('เคสยังมีรายการคำถามเป็นข้อ ๆ')
     if not AGE.search(c) and not v.get('nc'):E('เคสไม่มีอายุผู้ป่วย (ข้อที่ไม่ใช่เคสจริง ๆ ใส่ "nc":"เหตุผล")')
+    if len(q['parts'])>1:   # เคสทีละ Part: เคสข้างบนห้ามบอกข้อมูลใหม่ (info) ของ Part ถัดไป
+        inf=' '.join(st(p.get('info')) for p in q['parts'][1:]);o0=st(q['stem'])
+        w=[t for t in tok(inf) if (re.search(r'\d',t) or len(t)>=6) and t in tok(c) and t not in tok(o0)]
+        if len(w)>=2:W('เคสอาจบอกข้อมูลของ Part ถัดไปล่วงหน้า: '+' '.join(w[:10]))
     if v.get('img',q.get('img')) and not re.search(r'shown|picture|image|photograph|radiograph|film|below|provided|displayed',c+' '.join(st(x if isinstance(x,str) else x[0]) for x in v['s']),re.I):E('ข้อมีรูป แต่โจทย์ไม่บอกว่ามีรูป')
+    for i,t in (v.get('info') or {}).items():
+        if not i.isdigit() or not 2<=int(i)<=len(q['parts']) or not q['parts'][int(i)-1].get('info'):E(f'info: ไม่มีข้อมูลใหม่ใน Part {i}')
+        elif TH.search(st(t)):E(f'info {i} มีภาษาไทย')
     used=[];nx=0;ch={}
     for x in v['s']:
         t=x if isinstance(x,str) else x[0];p=st(t)

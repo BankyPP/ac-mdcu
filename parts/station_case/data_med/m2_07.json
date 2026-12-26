@@ -1,0 +1,160 @@
+{
+ "XX|RoX|2": {
+  "c": "A 23-year-old man, a carpentry student, comes to the emergency department because of breathlessness and chest tightness for 3 hours. He has had similar attacks several times since he was a child, and they usually follow exposure to dust or a cold. He does not smoke. Temperature is 36.8°C, pulse rate 112/min, respiratory rate 26/min and SpO<sub>2</sub> 94% on room air. A manikin that reproduces his breath sounds is provided. The examiner is observing.",
+  "s": [
+   "Auscultate the chest of the manikin and describe the abnormal breath sound.",
+   "Give three differential diagnoses for this abnormal breath sound.",
+   "What is the most likely diagnosis in this patient?"
+  ]
+ },
+ "XX|RoX|3": {
+  "c": "A 65-year-old man with a long history of hypertension comes to the emergency department because of palpitations and mild breathlessness since this morning. He has no chest pain and has not fainted. He is alert. Blood pressure is 124/78 mmHg, respiratory rate 20/min and SpO<sub>2</sub> 96% on room air. The lungs are clear. His 12-lead EKG, recorded at the standard speed of 25 mm/s, is shown.",
+  "s": [
+   [
+    "Read this EKG systematically, covering every component.",
+    1,
+    4,
+    [
+     0,
+     1,
+     2
+    ],
+    "อ่านเป็นระบบ: <b>Rate</b> ventricular ~150/min (ถ้า 2:1) · <b>Rhythm</b> regular · <b>P wave</b>: ไม่มี P ปกติ แต่มี <b>flutter (F) waves รูปฟันเลื่อย (sawtooth) ~300/min</b> เห็นชัดใน <b>II, III, aVF</b> (และ V1) · <b>AV conduction 2:1</b> (หรือ variable) · QRS แคบ · axis, interval, ST-T ตามรูป"
+   ],
+   [
+    "What is your interpretation of this EKG?",
+    1,
+    2,
+    [
+     3
+    ],
+    "<b>Interpretation: Atrial flutter with 2:1 AV block</b> (typical counterclockwise: F wave ลบใน inferior leads)"
+   ]
+  ],
+  "alt": "EKG 12 lead: ระยะ R–R เท่ากันทุกจังหวะ ห่างกัน 2 ช่องใหญ่ QRS กว้างราว 2 ช่องเล็ก · เส้นฐานระหว่าง QRS ไม่ราบ เป็นคลื่นหยักปลายแหลมต่อเนื่องกันไม่มีช่วงพัก ชัดใน II, III, aVF ยอดห่างกัน 1 ช่องใหญ่ · นับคลื่นหยักได้ 2 คลื่นต่อ QRS 1 ตัว",
+  "rx": {
+   "imgNote": [
+    [
+     " · คาดว่าเป็น atrial flutter with 2:1 AV block (flutter wave รูปฟันเลื่อยใน II, III, aVF)",
+     ""
+    ]
+   ]
+  }
+ },
+ "XX|RoX|4": {
+  "c": "A 35-year-old woman has blood tests before elective surgery for a benign thyroid nodule. Her menstrual periods last 8 days, and she had one miscarriage 3 years ago. She has never had surgery before. She takes no medication, and the blood was drawn from a peripheral vein. Physical examination shows no bruises or petechiae. The CBC is normal. Her coagulation tests show a prolonged aPTT and a normal PT.",
+  "s": [
+   "Give the differential diagnoses for this patient’s abnormal coagulation tests.",
+   "Name three further investigations that you would order to find the cause."
+  ]
+ },
+ "XX|RoX|5": {
+  "c": "A 64-year-old man, a retired printer, comes to the clinic because of a dry cough and dull left-sided chest pain for 2 months. He has lost his appetite, and his clothes have become loose. He has smoked a pack of cigarettes a day since the age of 20. He has no fever. Respiratory rate is 18/min and SpO<sub>2</sub> 96% on room air. His chest radiograph is shown.",
+  "s": [
+   "Read this chest radiograph systematically, reporting both the normal and the abnormal findings.",
+   "What is the most likely diagnosis?"
+  ],
+  "alt": "ภาพรังสีทรวงอกท่ายืน ถ่ายจากหลังไปหน้า: เห็นเงากระดูกสันหลังจาง ๆ ผ่านเงาหัวใจ ปลายกระดูกไหปลาร้าสองข้างห่างจากแนวกลางเท่ากัน นับซี่โครงเหนือกะบังลมได้ด้านหน้า 6 ซี่ ด้านหลัง 10 ซี่ · แถบอากาศของหลอดลมอยู่กึ่งกลาง · ปอดซ้ายส่วนบนมีเงาขาวทึบรูปกลมขนาด ~4 cm ขอบไม่เรียบเป็นแฉก ภายในขาวสม่ำเสมอ · เงาขั้วปอดซ้ายใหญ่กว่าขวาเล็กน้อย · เงาหัวใจกว้างไม่ถึงครึ่งทรวงอก · กะบังลมขวาสูงกว่าซ้ายเล็กน้อย มุมล่างด้านข้างแหลมทั้งสองข้าง มีฟองอากาศใต้กะบังลมซ้าย · ซี่โครงทุกซี่ขอบต่อเนื่อง",
+  "rx": {
+   "imgNote": [
+    [
+     " · คาดว่าเป็นก้อนเดี่ยวที่ปอดซ้ายส่วนบน (left upper zone mass)",
+     ""
+    ]
+   ]
+  }
+ },
+ "XX|RoX|6": {
+  "c": "A 47-year-old man with poorly controlled diabetes is admitted because of fever and constant left-sided abdominal pain for 10 days. He had a large boil on his back that was squeezed at home 3 weeks ago. Temperature is 38.8°C, blood pressure 122/74 mmHg and pulse rate 104/min. The left upper abdomen is tender without generalized guarding. CT shows an intra-abdominal abscess, and pus is aspirated under ultrasound guidance. The Gram stain of the pus is shown.",
+  "s": [
+   "Describe what you see on the Gram stain of the pus.",
+   "What is the most likely causative organism?",
+   "Outline the treatment of this patient, including an appropriate antibiotic."
+  ],
+  "rx": {
+   "imgNote": [
+    [
+     " · คาดว่าเป็น Gram-positive cocci in clusters + PMN จำนวนมาก",
+     ""
+    ]
+   ]
+  }
+ },
+ "XX|RoX|7": {
+  "c": "A 40-year-old man, an accountant, comes to consult you about losing weight. His BMI is 31 kg/m<sup>2</sup>, and his waist circumference is 104 cm. Blood pressure is 130/84 mmHg. A recent health check showed normal blood glucose and lipid levels, and he takes no medication. He is a simulated patient. The examiner is observing.",
+  "s": [
+   "Give this patient appropriate advice about losing weight."
+  ]
+ },
+ "XX|RoX|8": {
+  "c": "A 68-year-old woman comes to the clinic because of a rash on her left leg with a burning sensation for 3 days. The pain keeps her awake at night. She has well-controlled hypertension and normal kidney function, and she has no drug allergy. Temperature is 37.0°C and blood pressure 142/80 mmHg. She has never had a similar rash. A photograph of the rash is shown.",
+  "s": [
+   "Name one bedside investigation that would help you to confirm the diagnosis.",
+   "What do you expect to see from that investigation?",
+   "What is the most likely diagnosis?",
+   "Name three complications of this disease.",
+   "Describe the treatment of this patient in detail, including the drug, dose, frequency and duration."
+  ],
+  "rx": {
+   "imgNote": [
+    [
+     " · ผื่นแห้ง ๆ (น่าจะระยะ crust) เรียงตาม dermatome ข้างเดียวที่ขา",
+     ""
+    ]
+   ]
+  }
+ },
+ "XX|RoX|9": {
+  "c": "A 19-year-old man presents with edema and decreased urine output for 4 days and a rash on both legs for 1 week. He also has pain in both ankles. Blood pressure is 154/98 mmHg, pulse rate 88/min and temperature 37.1°C. There is pitting edema of both legs. Serum creatinine is 1.9 mg/dL. His urine sediment under high magnification is shown.",
+  "s": [
+   "What do you see in this urine sediment, and what does it indicate?",
+   "Give two differential diagnoses that could explain both the kidney problem and the rash in this patient."
+  ],
+  "alt": "ภาพตะกอนปัสสาวะกำลังขยายสูง: โครงทรงกระบอกยาวขอบขนาน สีส้มน้ำตาล ภายในอัดแน่นด้วยเซลล์กลมเล็กไม่มีนิวเคลียส · พื้นหลังมีเซลล์กลมเล็กไม่มีนิวเคลียสแบบเดียวกันลอยอยู่ ขนาดไม่เท่ากัน รูปร่างบิดเบี้ยว บางเซลล์มีตุ่มยื่นออกจากผิว",
+  "rx": {
+   "imgNote": [
+    [
+     " · คาดว่าเป็น RBC cast",
+     ""
+    ]
+   ]
+  }
+ },
+ "XX|RoX|10": {
+  "c": "A 27-year-old woman, 9 weeks pregnant with her first child, comes to the antenatal clinic with her 29-year-old husband. Both are healthy and have no symptoms, but their screening tests for thalassemia are abnormal. Hemoglobin typing of the couple shows the following results.<br>Father: HbA 96%, HbA2 4%<br>Mother: HbA 75%, HbE 25%",
+  "s": [
+   "Interpret the hemoglobin typing of the father and of the mother.",
+   "What is the chance that their child will have thalassemia disease, and which type would it be?"
+  ]
+ },
+ "XX|RoX|11": {
+  "c": "A 62-year-old man comes to the clinic because of increased thirst and frequent urination for 5 months. He broke his wrist in a minor fall last year, and his bone density was low. He takes no diuretic or calcium supplement. Physical examination is normal. Serum calcium is 12.2 mg/dL (normal 8.5–10.5), serum phosphate is 1.9 mg/dL (normal 2.5–4.5), and serum creatinine is 0.9 mg/dL. A parathyroid subtraction scan is shown.",
+  "s": [
+   "Describe the findings on this scan, including the location of the abnormality.",
+   "What is the most likely diagnosis?",
+   "How would you treat this patient?"
+  ],
+  "rx": {
+   "imgNote": [
+    [
+     " · focal uptake ค้างอยู่ที่ตำแหน่ง left inferior parathyroid",
+     ""
+    ]
+   ]
+  }
+ },
+ "XX|RoX|XX-CT": {
+  "c": "A 58-year-old woman, a rubber farmer, is brought to the hospital because of sudden numbness and weakness of the right side of her body while she was cooking 3 hours ago. She also has a headache and has vomited once. She has had no head injury and takes no anticoagulant. She is drowsy but can follow simple commands. Blood pressure is 212/118 mmHg and pulse rate 78/min. A non-contrast CT scan of the brain is shown.",
+  "s": [
+   "Describe the findings on this non-contrast CT scan, including the location of the lesion.",
+   "What is the most likely etiology of this lesion?"
+  ]
+ },
+ "XX|RoX|XX-BP": {
+  "c": "A 54-year-old woman comes for a yearly check-up. A home device showed a high reading last month, and she is worried about it. She has no symptoms and takes no medication. She is sitting with her legs crossed. A sphygmomanometer, a stethoscope, a measuring tape and cuffs of different sizes are on the table. She is a simulated patient. The examiner is observing.",
+  "s": [
+   "Prepare this patient correctly before you measure her blood pressure.",
+   "Measure this patient’s blood pressure, explaining each step as you go."
+  ]
+ }
+}

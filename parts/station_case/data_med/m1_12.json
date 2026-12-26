@@ -1,0 +1,106 @@
+{
+ "MDCU76|RoC|1": {
+  "c": "A 47-year-old woman has come for a blood pressure check because her last reading, at a health fair, was high. She has no symptoms and takes no medicine. She is a simulated patient and is waiting for you, sitting on a chair with her legs crossed. A sphygmomanometer, a stethoscope and cuffs of several sizes are provided. The examiner is observing.",
+  "s": [
+   "What is wrong with this patient’s position, and how does it affect the blood pressure reading?",
+   "Measure this patient’s blood pressure correctly and report the result."
+  ]
+ },
+ "MDCU76|RoC|2": {
+  "c": "A 20-year-old woman, a university student, comes to the clinic because she has been urinating frequently and drinking much more water than usual. She is alert. Temperature is 36.8°C, pulse rate 92/min, respiratory rate 18/min and blood pressure 108/68 mmHg. She is a simulated patient and will answer your questions. The examiner is observing.",
+  "s": [
+   "Take a history from this patient.",
+   "Give two differential diagnoses for this patient’s symptoms."
+  ]
+ },
+ "MDCU76|RoC|3": {
+  "c": "A 72-year-old man is brought to the emergency department by his daughter after a transient loss of consciousness at home this morning. He is now fully alert and has a small wound on his forehead. Blood pressure is 134/76 mmHg and capillary glucose 138 mg/dL. He is a simulated patient, and his daughter, who saw the event, can also answer your questions. The examiner is observing.",
+  "s": [
+   "Take a history from this patient and his daughter.",
+   "At the next station you are asked to interpret this patient’s EKG. Describe at least two EKG abnormalities that would explain his loss of consciousness."
+  ]
+ },
+ "MDCU76|RoC|4": {
+  "c": "A 74-year-old man tripped on a step and hit the side of his head 6 hours ago. He takes clopidogrel after a coronary stent. He has had a worsening headache and has vomited once, but he can still talk and answers questions correctly. Blood pressure is 150/84 mmHg and pulse rate 74/min. Both pupils are 3 mm and react to light. A non-contrast CT scan of the brain is shown.",
+  "s": [
+   "Describe the abnormal findings on this CT scan.",
+   "What is the diagnosis, including the side and the stage of the lesion?"
+  ]
+ },
+ "MDCU76|RoC|5": {
+  "c": "A 21-year-old man had a sudden sharp pain in his chest while he was sitting in class 4 hours ago. The pain is now mild, and he has only slight dyspnea when he walks quickly. He has had no injury, fever or cough. Blood pressure is 122/74 mmHg, pulse rate 86/min, respiratory rate 18/min and SpO<sub>2</sub> 98% on room air. His chest radiograph (PA upright) is shown.",
+  "s": [
+   "Read this chest radiograph in a systematic manner.",
+   "What is the diagnosis, including the side and the size of the lesion?"
+  ]
+ },
+ "MDCU76|RoC|6": {
+  "c": "A 78-year-old woman has felt faint several times over the past 3 days and almost fell this morning. She has hypertension and takes losartan. She has had no chest pain. On arrival she is awake, with blood pressure 118/62 mmHg, pulse rate 40/min and SpO<sub>2</sub> 96% on room air. She is placed on a cardiac monitor. The rhythm strip is shown.",
+  "s": [
+   "Read this EKG rhythm strip in a systematic manner.",
+   "What is the diagnosis from this rhythm strip?",
+   "If this patient becomes hypotensive and dizzy, what is the initial management?"
+  ],
+  "img": [
+   "mo76c_6q"
+  ],
+  "kimg": [
+   "mo76c_6"
+  ],
+  "rx": {
+   "imgNote": [
+    [
+     "(เป็นภาพแผนผัง ลูกศร R/P มาจากไฟล์เฉลย)",
+     "(เป็นภาพแผนผัง)"
+    ]
+   ]
+  }
+ },
+ "MDCU76|RoC|7": {
+  "c": "A 65-year-old man with a history of smoking comes to the hospital with dyspnea and cough. Respiratory rate is 24/min, pulse rate 98/min and SpO<sub>2</sub> 91% on room air. He can speak in short sentences and will answer your questions. A manikin that reproduces his breath sounds is provided for auscultation. The examiner is observing.",
+  "s": [
+   "Take a history from this patient.",
+   "Auscultate the lungs on the manikin and report your findings to the examiner.",
+   [
+    "What is the most likely diagnosis?",
+    3,
+    1,
+    [
+     0
+    ],
+    "<b>Most likely: COPD with acute exacerbation</b> (ผู้สูบบุหรี่ 40 pack-years, เหนื่อยค่อย ๆ มากขึ้น + ไอเสมหะเรื้อรัง, wheeze + prolonged expiration; 3 วันนี้เหนื่อยมากขึ้น เสมหะเหลืองมากขึ้น = Anthonisen type 1–2 จากการติดเชื้อ)"
+   ],
+   [
+    "Give your differential diagnoses for this patient.",
+    3,
+    2,
+    [
+     1
+    ],
+    "<b>DDx</b>: <b>asthma</b> (เริ่มอายุน้อย, เป็นพัก, ภูมิแพ้), <b>heart failure</b> ('cardiac asthma'), <b>lung cancer</b> (ผู้สูบบุหรี่ — ไอเป็นเลือด น้ำหนักลด, wheeze ข้างเดียว), <b>bronchiectasis</b>, <b>pulmonary TB</b>/post-TB, pneumonia · <b>ส่งต่อ</b>: CXR, CBC, ABG ถ้าเหนื่อยมาก, sputum G/S-AFB, EKG/BNP ถ้าสงสัย HF, <b>spirometry เมื่อพ้นระยะกำเริบ</b>"
+   ]
+  ]
+ },
+ "MDCU76|RoC|8": {
+  "c": "A 62-year-old woman has had pain in both knees for 2 years and has been told by an orthopedic surgeon that she has knee osteoarthritis. She would like to avoid an operation and wants to know what she can do for herself at home. She walks into the room without help. She is a simulated patient and will answer your questions. A bed, a chair and a towel are provided. The examiner is observing.",
+  "s": [
+   "Counsel this patient on the non-pharmacological management of knee osteoarthritis.",
+   "Demonstrate a quadriceps-strengthening exercise for this patient."
+  ]
+ },
+ "MDCU76|RoC|9": {
+  "c": "A 35-year-old man comes for a pre-employment check-up. He feels well and has never had jaundice. His mother died of liver cancer. His vital signs and physical examination are normal. His viral hepatitis serology is as follows.<br>Anti-HAV IgM: negative; anti-HAV IgG: positive<br>HBsAg: positive; anti-HBs: negative; anti-HBc (total): positive; anti-HBc IgM: negative<br>Anti-HCV: negative",
+  "s": [
+   "Interpret the serology results for each virus.",
+   "What further investigations would you send for this patient?"
+  ]
+ },
+ "MDCU76|RoC|10": {
+  "c": "A 30-year-old woman has had palpitations, heat intolerance and weight loss for 3 months. She is not pregnant or breastfeeding. Pulse rate is 116/min and blood pressure 132/64 mmHg. The thyroid gland is diffusely enlarged, with an estimated volume of 60 mL, and no thyroid nodule is palpable. Thyroid function tests: TSH &lt;0.01 mIU/L (0.4–4.0), free T4 3.8 ng/dL (0.9–1.7) and free T3 12.5 pg/mL (2.0–4.4).",
+  "s": [
+   "Interpret these thyroid function tests.",
+   "What is the most likely diagnosis?",
+   "Outline the treatment of this patient."
+  ]
+ }
+}

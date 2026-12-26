@@ -1,0 +1,123 @@
+{
+ "MEQ:MDCU76|RoC|MEQ 1": {
+  "c": "A 29-year-old pregnant woman at 36 weeks of gestation is brought to the emergency room by her sister because of bleeding per vagina. She is awake and able to talk. She has brought her antenatal record book.",
+  "s": [
+   "List about 10 questions that you would like to ask this patient, and give the reason behind every question.",
+   "What is your diagnosis, including the gestational age and the probable cause?",
+   "Give five risk factors for this condition.",
+   "What is the proper management of this patient at this moment?"
+  ]
+ },
+ "MEQ:MDCU76|RoC|MEQ 2": {
+  "c": "A 38-year-old woman, para 2-0-0-2, comes to the gynecology clinic to ask about cervical cancer screening. Her last delivery was 10 years ago. Her husband has multiple sexual partners. She feels well and has no underlying disease.",
+  "s": [
+   "According to the 2021 (B.E. 2564) Royal Thai College of Obstetricians and Gynaecologists (RTCOG) criteria, which methods can be used for cervical cancer screening?",
+   [
+    "According to the same criteria, at what age should cervical cancer screening start?",
+    2,
+    1,
+    [
+     0
+    ],
+    "<b>อายุ 25–65 ปี</b>: เริ่ม <b>25 ปี</b>เมื่อเคยมีเพศสัมพันธ์ · ไม่เคยมีเพศสัมพันธ์พิจารณาเริ่ม <b>30 ปี</b> · อายุ &lt; 25 ปีไม่แนะนำ ยกเว้นเสี่ยงสูง เช่น HIV หรือคู่นอนหลายคน"
+   ],
+   [
+    "How often should screening be done with each method?",
+    2,
+    3,
+    [
+     1,
+     2,
+     3
+    ],
+    "<b>ความถี่</b>: <b>HPV testing ทุก 5 ปี · Co-testing ทุก 5 ปี · Cytology อย่างเดียวทุก 2 ปี</b> · VIA (อายุ 30–45 ปี) ทุก 5 ปี<br>ตรวจภายในหาโรคนรีเวชอื่นทุก 1 ปี"
+   ],
+   "When can cervical cancer screening be stopped?",
+   "Give at least two differential diagnoses for this patient.",
+   "What further investigations would you perform for this patient?",
+   "Outline the management of this patient, including the stage of the disease."
+  ],
+  "rx": {
+   "opinion": [
+    [
+     "เพราะไม่บอกอายุ",
+     "เพราะไฟล์ไม่ได้จดอายุ (อายุ 38 ปีในเคสเป็นส่วนที่แต่งเพิ่ม)"
+    ]
+   ]
+  }
+ },
+ "MEQ:MDCU76|RoC|Long case 4": {
+  "c": "A 24-year-old pregnant woman at 8 weeks of gestation comes to the hospital with hyperemesis gravidarum and bleeding per vagina. She has not been able to keep food down for several days, and the bleeding began yesterday. She has no fever. The ultrasound image is shown.",
+  "s": [
+   "What is the diagnosis of this patient? Give your reasons.",
+   "Outline the management of this patient."
+  ]
+ },
+ "MEQ:MDCU76|RoC|Long case 5": {
+  "c": "=",
+  "s": [
+   "What is the complete diagnosis of this patient?",
+   "Outline the management of this patient."
+  ]
+ },
+ "MEQ:MDCU76|RoC|Recall 3a": {
+  "c": "A 41-year-old woman is referred to the gynecology clinic because a check-up blood test at her workplace showed a serum CA-125 of 52 U/mL (normal &lt; 35 U/mL). She has no family history of cancer. Her general condition is good, and no abdominal mass is palpable. Before ordering more tests, you consider causes other than cancer.",
+  "s": [
+   "In which benign conditions may serum CA-125 be raised?"
+  ]
+ },
+ "MEQ:MDCU76|RoC|Recall 3b": {
+  "c": "A 21-year-old university student wants reliable contraception. She is a non-smoker, takes no regular medication and has no contraindication to estrogen. Her blood pressure is 108/66 mmHg. She chooses a combined oral contraceptive pill and asks whether it has any other health benefits.",
+  "s": [
+   "List five non-contraceptive benefits of the oral contraceptive pill (OCP)."
+  ]
+ },
+ "MEQ:MDCU76|RoC|Recall 3c": {
+  "c": "A 31-year-old woman, gravida 3 para 2, at 30 weeks of gestation is sent to the maternal–fetal medicine unit. Ultrasonography shows fetal skin edema, ascites and a thick placenta, and the diagnosis is hydrops fetalis. The team begins to look for the underlying condition.",
+  "s": [
+   "What conditions lead to hydrops fetalis?"
+  ]
+ },
+ "MEQ:MDCU76|RoC|Recall 3d": {
+  "c": "A 35-year-old woman has been trying to conceive for 18 months. She has had chronic pelvic pain for 4 years, and endometriosis was confirmed by laparoscopic biopsy last year. She ovulates regularly, and her partner’s semen analysis is normal. She wants to understand how the disease affects her fertility.",
+  "s": [
+   "What are the mechanisms or theories behind infertility caused by endometriosis?"
+  ]
+ },
+ "MEQ:MDCU76|RoC|Recall 3e": {
+  "c": "A 27-year-old primigravid woman at 40 weeks of gestation is admitted because of mild irregular contractions. Her membranes are intact, and her vital signs are normal. The fetal heart rate is 138 beats/min. You perform a pelvic examination, and the senior resident asks you for the Bishop score.",
+  "s": [
+   "What are the components of the Bishop score?"
+  ]
+ },
+ "MEQ:MDCU76|RoC|Recall 3f": {
+  "c": "A 32-year-old woman, gravida 3 para 1, with chronic hypertension treated with methyldopa is at 33 weeks of gestation. Her blood pressure is 132/84 mmHg. The fundal height is 31 cm. The obstetrician orders a biophysical profile as part of her antepartum surveillance.",
+  "s": [
+   "What are the components of the biophysical profile (BPP)?"
+  ]
+ },
+ "MEQ:MDCU76|RoC|Recall 3g": {
+  "c": "A 74-year-old woman is brought to the clinic by her daughter because she has been leaking urine for 3 weeks. She was continent before that. Her vital signs are normal. Before considering surgery or long-term treatment, you look for causes that can be corrected.",
+  "s": [
+   "What are the reversible causes of urinary incontinence?"
+  ]
+ },
+ "MEQ:MDCU76|RoC|Recall 3h": {
+  "c": "A 39-year-old woman, gravida 2 para 1, at 36 weeks of gestation is admitted with newly diagnosed preeclampsia. Her blood pressure is 142/90 mmHg, and 24-hour urine protein is 600 mg. The results of her other blood tests are pending. Your team must decide whether to continue the pregnancy until 37 weeks.",
+  "s": [
+   "What are the diagnostic criteria for preeclampsia with severe features?"
+  ]
+ },
+ "MEQ:MDCU76|RoC|Recall 3i": {
+  "c": "A 30-year-old woman, para 1, has had vaginal discharge for 3 weeks. She was treated for bacterial vaginosis last year and thinks that it has come back. She has no abdominal pain, itching or fever. Her last menstrual period was 2 weeks ago. You plan to confirm the diagnosis at the bedside.",
+  "s": [
+   "What are the Amsel criteria for bacterial vaginosis, and how many of them are required for the diagnosis?"
+  ]
+ },
+ "MEQ:MDCU76|RoC|Recall 3j": {
+  "c": "A 33-year-old woman, gravida 2 para 1, at 37 weeks of gestation has a fundal height of 41 cm. Ultrasonography shows a single fetus in cephalic presentation with an estimated weight of 4,000 g, which is above the 90th percentile for gestational age. You review her history to look for the reason.",
+  "s": [
+   "What conditions may lead to a large-for-gestational-age (LGA) fetus?"
+  ]
+ }
+}

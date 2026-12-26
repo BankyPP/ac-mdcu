@@ -1,0 +1,574 @@
+{
+ "MEQ:MDCU68|RoC|1": {
+  "c": "A 34-year-old forest ranger is admitted to a district hospital near the western border of Thailand. A malaria blood film taken at a local malaria clinic this morning was positive for <i>Plasmodium falciparum</i>, and he has not yet received any treatment. Before starting treatment, the medical team needs to decide whether he has severe falciparum malaria. You are asked to assess him and to review his laboratory results.",
+  "s": [
+   [
+    "What symptoms and physical signs would you look for in this patient to recognize severe falciparum malaria?",
+    1,
+    50,
+    [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "<b>อาการทั่วไป (uncomplicated)</b>: ไข้สูงหนาวสั่น (paroxysm; falciparum มักไข้ไม่เป็นรอบชัด), ปวดศีรษะ ปวดเมื่อยกล้ามเนื้อ อ่อนเพลีย คลื่นไส้อาเจียน ปวดท้อง ท้องเสีย · ประวัติเข้าป่า/ชายแดน (ตาก แม่ฮ่องสอน กาญจนบุรี ยะลา ฯลฯ) 1–4 สัปดาห์ก่อน, เคยเป็นมาลาเรีย, ไม่ได้กินยาป้องกัน · ตรวจร่างกาย: ซีด ตัวเหลือง ตับม้ามโต<br><b>อาการ/อาการแสดงของ severe (WHO)</b>: <b>impaired consciousness</b> (ผู้ใหญ่ GCS <11 = cerebral malaria) · <b>prostration</b> (อ่อนแรงมากจนนั่ง/ยืน/เดินเองไม่ได้) · <b>ชักซ้ำ</b> >2 ครั้งใน 24 ชม. · <b>shock</b> (SBP <80 mmHg ในผู้ใหญ่ ร่วมกับ poor perfusion — มักมี bacteremia ร่วม 'algid malaria') · <b>pulmonary edema/ARDS</b> (หายใจเร็ว >30/นาที, SpO₂ <92% room air, ภาพรังสี) · <b>acidotic breathing</b> (Kussmaul) · <b>เลือดออกผิดปกติ</b> (เลือดกำเดา เหงือก ทางเดินอาหาร, DIC) · <b>jaundice</b> · <b>ปัสสาวะออกน้อย/ปัสสาวะดำ (blackwater fever, hemoglobinuria)</b> · ในหญิงตั้งครรภ์เสี่ยง hypoglycemia และแท้ง"
+   ],
+   [
+    "What laboratory findings would indicate severe falciparum malaria in this patient?",
+    1,
+    50,
+    [
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15
+    ],
+    "<b>ผลทางห้องปฏิบัติการ</b>: <b>thick/thin blood film</b> พบ P. falciparum (ring form เล็ก หลายตัวในเม็ดเดียว, appliqué, gametocyte รูปกล้วย) · <b>hyperparasitemia >10%</b> (WHO; >5% ใน low transmission เป็นเกณฑ์เดิม) หรือพบ schizont/pigment ใน neutrophil >5% บ่งพยากรณ์ไม่ดี · <b>severe anemia</b> Hb ≤7 g/dL (Hct ≤20%) ในผู้ใหญ่ (≤5 ในเด็ก) ร่วมกับ parasite count >10,000/µL · <b>hypoglycemia</b> <40 mg/dL (2.2 mmol/L) — จากการใช้ glucose ของเชื้อ, quinine กระตุ้น insulin, ตั้งครรภ์ · <b>metabolic acidosis</b> base deficit >8 mEq/L, HCO₃ <15 mmol/L หรือ <b>lactate ≥5 mmol/L</b> · <b>AKI</b> Cr >3 mg/dL (265 µmol/L) หรือ BUN >20 mmol/L · <b>jaundice</b> bilirubin >3 mg/dL (50 µmol/L) ร่วมกับ parasite >100,000/µL · thrombocytopenia (พบบ่อยมาก แต่ไม่ใช่เกณฑ์ severe เอง), DIC (PT/aPTT ยาว) · hemoglobinuria, hyponatremia · ตรวจเพิ่ม: rapid diagnostic test (HRP2), PCR, G6PD (ก่อนให้ primaquine), blood culture (bacteremia ร่วม), CXR, LP ถ้าแยก meningitis"
+   ]
+  ],
+  "rx": {
+   "interp": [
+    [
+     "ข้อความรู้ตรง ๆ ไม่มีเคส ให้เขียน",
+     "ถามความรู้ผ่านผู้ป่วยที่ film พบ <i>P. falciparum</i> ให้เขียน"
+    ]
+   ],
+   "flag": [
+    [
+     "ไม่มีเคส — Claude ไม่แต่งเคสเพิ่ม (ถามความรู้ตรง ๆ)",
+     "ไม่มีเคส — Claude แต่งเคสผู้ป่วยประกอบคำถามให้ (คำถามยังเป็นความรู้ตรง ๆ)"
+    ]
+   ]
+  }
+ },
+ "MEQ:MDCU68|RoC|3": {
+  "c": "A 51-year-old man has just been diagnosed with type 2 diabetes mellitus after a health check-up at work. His fasting plasma glucose was 188 mg/dL and then 192 mg/dL on a repeat test, and his HbA1c is 9.1%. He feels well and has no symptoms. He asks you why he needs treatment when nothing is wrong with him, and what could happen if his diabetes is not controlled.",
+  "s": [
+   [
+    "Describe the acute complications of diabetes mellitus that this patient could develop.",
+    1,
+    35,
+    [
+     0,
+     1,
+     2,
+     3
+    ],
+    "<b>A. Acute complications</b><br>① <b>Diabetic ketoacidosis (DKA)</b>: ขาด insulin → lipolysis → ketone · glucose ≥200 (หรือ DM เดิม), pH <7.3/HCO₃ <18, β-hydroxybutyrate ≥3 mmol/L · อาการ: polyuria/polydipsia, คลื่นไส้อาเจียน ปวดท้อง, Kussmaul breathing, กลิ่นผลไม้, ขาดน้ำ · ตัวกระตุ้น: ติดเชื้อ, ขาดยา insulin, MI, SGLT2i (euglycemic DKA) · รักษา: IV fluid → K → IV insulin, หาสาเหตุ<br>② <b>Hyperosmolar hyperglycemic state (HHS)</b>: ผู้สูงอายุ T2DM, glucose ≥600, effective osmolality >300–320, ไม่มี ketoacidosis มาก, ขาดน้ำรุนแรง ซึม/ชัก/อาการทางระบบประสาทเฉพาะที่ · รักษาเน้นสารน้ำ, insulin ขนาดต่ำ, ระวัง thrombosis<br>③ <b>Hypoglycemia</b>: glucose <70 (level 1), <54 (level 2), ต้องมีคนช่วย (level 3) · อาการ autonomic (ใจสั่น เหงื่อ มือสั่น หิว) และ neuroglycopenic (สับสน ชัก หมดสติ) · สาเหตุ: insulin/sulfonylurea, อดอาหาร, CKD, ออกกำลังกาย, alcohol · รักษา: กลูโคส 15–20 g กิน (กฎ 15-15) หรือ 50% glucose IV/glucagon; hypoglycemia unawareness<br>④ อื่น ๆ: lactic acidosis (metformin ใน CKD/shock), ติดเชื้อรุนแรง (emphysematous pyelonephritis, malignant otitis externa, mucormycosis, melioidosis ในไทย)"
+   ],
+   [
+    "Describe the chronic complications of diabetes mellitus that this patient could develop, and how they are screened for.",
+    1,
+    65,
+    [
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11
+    ],
+    "<b>B. Chronic complications</b><br><b>Microvascular</b>: ⑤ <b>Diabetic retinopathy</b> — non-proliferative (microaneurysm, dot-blot hemorrhage, hard exudate, cotton wool) → proliferative (neovascularization, vitreous hemorrhage, tractional RD), diabetic macular edema; ต้อกระจก ต้อหิน · คัดกรองตรวจตา/ถ่ายภาพจอตาเมื่อวินิจฉัย T2DM และทุก 1–2 ปี ⑥ <b>Diabetic kidney disease</b> — albuminuria (UACR ≥30 mg/g) → eGFR ลด → ESKD · คัดกรอง UACR + eGFR ปีละครั้ง · รักษา ACEI/ARB, SGLT2i, finerenone, คุม BP/glucose ⑦ <b>Diabetic neuropathy</b> — distal symmetric polyneuropathy (stocking-glove ชา ปวดแสบ เสีย vibration/monofilament → แผลเท้า), autonomic (orthostatic hypotension, resting tachycardia, gastroparesis, ท้องเสีย/ท้องผูก, neurogenic bladder, erectile dysfunction, sudomotor), mononeuropathy (CN III palsy ที่ pupil sparing), radiculoplexus (diabetic amyotrophy) · คัดกรอง monofilament 10 g + vibration (128 Hz) ปีละครั้ง<br><b>Macrovascular</b>: ⑧ <b>coronary artery disease</b> (silent ischemia พบบ่อย), ⑨ <b>stroke</b>, ⑩ <b>peripheral arterial disease</b> (claudication, ABI <0.9) · ป้องกัน: statin, คุม BP <130/80, เลิกบุหรี่, SGLT2i/GLP-1 RA ที่มี CV benefit, aspirin ใน secondary prevention<br><b>อื่น ๆ</b>: ⑪ <b>diabetic foot</b> (neuropathy + ischemia + infection → ulcer, Charcot arthropathy, amputation) — ตรวจเท้าทุกครั้ง/ปีละครั้งอย่างละเอียด ⑫ ติดเชื้อง่าย, periodontitis, ผิวหนัง (acanthosis nigricans, necrobiosis lipoidica, diabetic dermopathy), frozen shoulder/cheiroarthropathy, MASLD, ภาวะซึมเศร้า, cognitive impairment, hearing loss"
+   ]
+  ],
+  "rx": {
+   "interp": [
+    [
+     "</b> ไม่มีเคส คะแนนมาจากโครง",
+     "</b> เคสเป็นแค่ผู้ป่วยเบาหวานรายใหม่ คะแนนมาจากโครง"
+    ]
+   ]
+  }
+ },
+ "MEQ:MDCU68|RoC|4": {
+  "c": "A 58-year-old woman is admitted because of increasing weakness and has been diagnosed with cancer with multiple metastases. She does not yet know her diagnosis. Her children ask the doctor not to tell her because they are afraid she will lose hope. The patient is fully conscious and keeps asking why she is getting weaker.",
+  "s": [
+   "Will you tell this patient her diagnosis or not? Explain your reasons.",
+   "If you decide to tell this patient, how will you break the bad news to her?"
+  ]
+ },
+ "MEQ:MDCU68|RoD|1": {
+  "c": "A previously healthy 30-year-old woman comes to the hospital because of gum bleeding for 2 weeks. She first noticed blood on her toothbrush, and the bleeding now also occurs when she eats. On physical examination, there are multiple petechiae and purpura on both legs. She has no pallor, no jaundice and no fever. CBC shows a platelet count of 20,000/µL; the other parameters are normal.",
+  "s": [
+   "Does this patient have a bleeding tendency? Give your reasons.",
+   "Is the bleeding disorder in this patient congenital or acquired? Give your reasons.",
+   "Is this a primary or a secondary hemostatic disorder? Give your reasons.",
+   "What is the most likely cause of the bleeding in this patient?",
+   "What additional history would you take from this patient?",
+   "What additional physical examination would you perform on this patient?"
+  ]
+ },
+ "MEQ:MDCU67|RoA|1": {
+  "c": "A 52-year-old Thai woman comes to the hospital with progressive fatigue and exertional dyspnea for 3 months. For the past month she has had numbness and tingling of both feet and unsteadiness when walking in the dark. She has hypothyroidism treated with levothyroxine; she takes no other regular medications and drinks no alcohol. On examination, she is pale with mildly icteric sclerae and a smooth beefy-red tongue. Vibration and position sense are decreased in both feet, and Romberg sign is positive. CBC shows Hb 7.8 g/dL, MCV 120 fL, WBC 3,600/µL and platelets 110,000/µL.",
+  "s": [
+   [
+    "Interpret the CBC of this patient.",
+    1,
+    10,
+    [
+     0,
+     1
+    ],
+    "<b>แปลผล CBC</b>: <b>macrocytic anemia</b> (MCV 120 fL) ร่วมกับ leukopenia และ thrombocytopenia เล็กน้อย (<b>pancytopenia</b>) · MCV > 115 มักเป็น <b>megaloblastic anemia</b> (ภาวะ DNA synthesis ผิดปกติ — ทุก cell line ได้รับผล) · ตาเหลือง = ineffective erythropoiesis (intramedullary hemolysis)"
+   ],
+   [
+    "What are the differential diagnoses of anemia with this MCV?",
+    1,
+    15,
+    [
+     2,
+     3,
+     4,
+     5
+    ],
+    "<b>DDx</b><br>(1) <b>Megaloblastic</b>: <b>vitamin B12 deficiency</b> (pernicious anemia, gastrectomy, ileal resection/Crohn, blind loop/bacterial overgrowth, fish tapeworm, มังสวิรัติเคร่ง, metformin, PPI ระยะยาว) · <b>folate deficiency</b> (อาหาร, alcohol, ตั้งครรภ์, hemolysis เรื้อรัง, celiac) · <b>ยา</b>: methotrexate, trimethoprim, hydroxyurea, zidovudine, azathioprine, 5-FU, phenytoin<br>(2) <b>Non-megaloblastic</b> (MCV มัก 100–110): alcohol, <b>liver disease</b>, <b>hypothyroidism</b>, reticulocytosis (hemolysis/bleeding — 'macrocytosis' จาก reticulocyte), <b>myelodysplastic syndrome</b>, aplastic anemia, multiple myeloma"
+   ],
+   [
+    "Which features in this patient’s history and examination help you distinguish between these diagnoses?",
+    1,
+    10,
+    [
+     6,
+     7,
+     8
+    ],
+    "<b>จุดแยกจากประวัติ/ตรวจร่างกายในรายนี้</b>: <b>ชาเท้า เดินเซในที่มืด vibration/position sense ลด Romberg +</b> = posterior column (<b>subacute combined degeneration</b>) → <b>B12</b> (folate ไม่ทำ neuropathy เด่น) · glossitis (ทั้ง B12/folate) · <b>hypothyroidism (autoimmune)</b> สัมพันธ์ <b>pernicious anemia</b> (autoimmune gastritis) · ไม่ดื่มสุรา ไม่มียา · ถามเพิ่ม: อาหาร (มังสวิรัติ), ผ่าตัดกระเพาะ/ลำไส้, ท้องเสีย, vitiligo/T1DM, อาการ cognitive/depression, ประวัติครอบครัว"
+   ],
+   [
+    "What is your provisional diagnosis for this patient now?",
+    2,
+    10,
+    [
+     0,
+     1
+    ],
+    "<b>Provisional diagnosis</b>: <b>Megaloblastic anemia from vitamin B12 deficiency</b>, most likely <b>pernicious anemia</b> (autoimmune atrophic gastritis) with <b>subacute combined degeneration of the spinal cord</b> · smear: macro-ovalocytes + <b>hypersegmented neutrophils</b> (≥ 6 lobes หรือ > 5% มี 5 lobes) = megaloblastic · retic ต่ำ + LDH สูงมาก + indirect bilirubin สูง + haptoglobin ต่ำ = <b>ineffective erythropoiesis</b> (intramedullary hemolysis)"
+   ],
+   [
+    "List the investigations you would send to confirm the diagnosis and its cause, with the expected results.",
+    2,
+    20,
+    [
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "<b>Investigations</b><br>1. <b>Serum vitamin B12</b> — คาดต่ำ (< 200 pg/mL); ถ้าก้ำกึ่ง (200–300) → <b>methylmalonic acid (MMA)</b> สูง + <b>homocysteine</b> สูง (folate deficiency: homocysteine สูง แต่ MMA ปกติ)<br>2. <b>Serum folate</b> (± RBC folate) — แยก/หาภาวะร่วม<br>3. หาสาเหตุ B12 deficiency: <b>anti-intrinsic factor antibody</b> (specificity สูง ~ 95–100% แต่ sensitivity ~ 50–70%), anti-parietal cell antibody (sensitive แต่ไม่ specific), <b>serum gastrin สูง</b>/pepsinogen I ต่ำ<br>4. <b>EGD + gastric biopsy</b> (corpus atrophy) — ยืนยัน autoimmune gastritis และคัดกรอง gastric adenocarcinoma/neuroendocrine tumor (เสี่ยงเพิ่ม) · ตรวจ H. pylori<br>5. TFT (ทำแล้ว) · anti-TPO, glucose (autoimmune อื่น)<br>6. Bone marrow — <b>ไม่จำเป็น</b> ถ้า B12 ต่ำชัดและตอบสนองการรักษา; ทำเมื่อสงสัย MDS/marrow infiltration (ถ้าทำจะเห็น hypercellular megaloblastic marrow)"
+   ],
+   [
+    "How would you treat this patient?",
+    3,
+    20,
+    [
+     0,
+     1,
+     2
+    ],
+    "<b>1. Vitamin B12 replacement</b> (BSH): <b>hydroxocobalamin 1 mg IM</b> (หรือ cyanocobalamin 1,000 µg IM/deep SC) · <b>มี neurologic involvement</b> → 1 mg วันเว้นวันจนไม่ดีขึ้นต่อ (แนวทาง BSH) แล้วทุก 2 เดือน · ไม่มี neuro → 3 ครั้ง/สัปดาห์ × 2 สัปดาห์ แล้วทุก 3 เดือน · <b>ตลอดชีวิต</b> (pernicious anemia ไม่หาย) · ทางเลือก: <b>oral high-dose B12 1–2 mg/วัน</b> (passive diffusion ~1%) ในรายที่ไม่มี neuro รุนแรงและ adherence ดี<br><b>2. ห้ามให้ folic acid เดี่ยว ๆ หรือก่อน B12</b> — แก้ anemia ได้บางส่วนแต่ <b>neuro แย่ลง</b><br><b>3. Supportive</b>: ส่วนใหญ่ไม่ต้องให้เลือด (anemia เรื้อรังปรับตัวได้) — ให้ PRC ช้า ๆ เฉพาะมี HF/angina/hemodynamic instability (ระวัง volume overload) · physical therapy/fall prevention"
+   ],
+   [
+    "How would you monitor this patient’s response to treatment and follow her up?",
+    3,
+    15,
+    [
+     3,
+     4,
+     5,
+     6
+    ],
+    "<b>4. Monitoring</b>: <b>serum K</b> 2–3 วันแรก (hypokalemia จาก K เข้าเซลล์ใหม่) · <b>reticulocyte สูงสุดวันที่ 5–7</b> · Hb ขึ้น ~ 1 g/dL/สัปดาห์ ปกติใน 6–8 สัปดาห์ · MCV ลด, hypersegmented neutrophil หายใน ~ 2 สัปดาห์ · อาจเกิด iron deficiency ตามมาจากการสร้างเม็ดเลือดเร็ว (ตรวจ ferritin) · <b>neuro</b> ดีขึ้นช้า 3–12 เดือน บางส่วนถาวร (ระยะเวลาที่เป็นมาก่อนรักษาสำคัญ)<br><b>5. Pernicious anemia follow-up</b>: endoscopic surveillance (AGA 2021: พิจารณาทุก ~3 ปีใน autoimmune atrophic gastritis) — เสี่ยง gastric adenocarcinoma และ type 1 gastric NET · คัด autoimmune ร่วม (thyroid, T1DM, vitiligo, Addison) · iron deficiency (achlorhydria) · ให้ความรู้ผู้ป่วยว่าต้องฉีดยาตลอดชีวิต"
+   ]
+  ]
+ },
+ "MEQ:MDCU67|RoA|2": {
+  "c": "A 62-year-old man comes to the emergency department because he has vomited coffee-ground material twice and passed black, tarry stools for 1 day. He has taken ibuprofen for knee osteoarthritis for 2 months. He is conscious and lying on a stretcher. His blood pressure is 100/60 mmHg in the supine position, heart rate 110/min and respiratory rate 20/min.",
+  "s": [
+   "What additional history would you take from this patient? Explain the purpose of each item.",
+   "What physical examination would you perform on this patient?",
+   [
+    "What investigations would you send for this patient?",
+    3,
+    20,
+    [
+     0,
+     1,
+     2,
+     3,
+     7,
+     8
+    ],
+    "<b>1. Laboratory</b>: <b>CBC</b> (Hb เริ่มต้นอาจยังไม่ลดเต็มที่ — ตรวจซ้ำ; MCV/plt), <b>BUN/Cr</b> (BUN/Cr ratio > 30 สนับสนุน UGIB จากการดูดซึมโปรตีนเลือด), electrolytes, <b>PT/INR, aPTT</b>, LFT + albumin, <b>blood group & crossmatch</b> (PRC สำรอง), ECG ± troponin (อายุ 62, ซีด tachycardia — demand ischemia) · lactate ถ้ามี shock<br><b>4. หาสาเหตุ</b>: <b>H. pylori</b> (biopsy rapid urease/histology; ถ้าลบระหว่างมีเลือดออกต้องตรวจซ้ำภายหลังเพราะ false negative), biopsy ถ้าแผลในกระเพาะดูเหมือนมะเร็ง<br><b>5. ถ้าส่องกล้องไม่พบ/เลือดออกต่อเนื่อง</b>: CT angiography → transcatheter arterial embolization หรือผ่าตัด"
+   ],
+   [
+    "How would you assess the severity of the bleeding in this patient?",
+    3,
+    8,
+    [
+     4
+    ],
+    "<b>2. Risk stratification</b>: <b>Glasgow–Blatchford score</b> (ก่อนส่องกล้อง: BUN, Hb, SBP, HR, melena, syncope, liver disease, HF) — ≤ 1 = เสี่ยงต่ำมาก ดูแลแบบผู้ป่วยนอกได้; รายนี้ score สูง → admit · <b>Rockall score</b> (หลังส่องกล้อง — rebleeding/mortality) · AIMS65"
+   ],
+   [
+    "When should endoscopy be performed in this patient, and how would you classify the endoscopic findings?",
+    3,
+    12,
+    [
+     5,
+     6
+    ],
+    "<b>3. Upper endoscopy (EGD)</b> = investigation หลักทั้งวินิจฉัยและรักษา: ทำ <b>ภายใน 24 ชม.</b> หลัง resuscitation (ACG 2021, ESGE 2021) — ไม่ทำเร่งด่วน < 6 ชม. ก่อน resuscitate เสร็จ · สงสัย variceal bleeding → ภายใน 12 ชม. · จำแนก <b>Forrest classification</b>: Ia spurting, Ib oozing, IIa visible vessel, IIb adherent clot (high-risk → endoscopic therapy), IIc flat pigmented spot, III clean base (low risk) · ก่อน EGD: IV PPI (ลด high-risk stigmata), erythromycin IV 30–120 นาทีก่อน (ช่วยให้กระเพาะว่าง)"
+   ]
+  ]
+ },
+ "MEQ:MDCU67|RoA|3": {
+  "c": "A 65-year-old man who has smoked 50 pack-years is brought to the hospital with progressive drowsiness for 5 days. His family reports that he has had polyuria, polydipsia, nausea, constipation and weight loss of 6 kg over 2 months. His blood pressure is 100/60 mmHg and heart rate is 104/min. He is drowsy but arousable, with dry mucous membranes and no focal neurological deficit. The chest radiograph is reported as a 5-cm cavitating mass in the right hilar region. Laboratory tests show serum calcium 15.2 mg/dL, albumin 3.0 g/dL, phosphate 2.2 mg/dL, BUN 40 mg/dL, creatinine 1.8 mg/dL, Na 145 mEq/L and glucose 110 mg/dL.",
+  "s": [
+   [
+    "What is the cause of the alteration of consciousness in this patient? Give your reasons.",
+    1,
+    15,
+    [
+     0,
+     1,
+     2
+    ],
+    "<b>สาเหตุ</b>: <b>Severe hypercalcemia (hypercalcemic crisis)</b> — <b>corrected Ca = 15.2 + 0.8 × (4.0 − 3.0) = 16.0 mg/dL</b> (> 14 = severe) ทำให้ <b>encephalopathy</b> (ซึม สับสน coma) ร่วมกับ <b>dehydration + prerenal AKI</b> (BUN 40 Cr 1.8) จาก <b>nephrogenic DI</b> (Ca สูงทำให้ไตไม่ตอบสนอง ADH → polyuria polydipsia) + คลื่นไส้อาเจียนกินไม่ได้ → ยิ่งขาดน้ำ → ไตขับ Ca ได้น้อยลง (vicious cycle) · อาการอื่นของ hypercalcemia: 'stones, bones, groans (ท้องผูก คลื่นไส้ pancreatitis PUD), psychiatric overtones', short QT, arrhythmia"
+   ],
+   [
+    "What other causes of alteration of consciousness should be excluded in this patient?",
+    1,
+    10,
+    [
+     3,
+     4,
+     5
+    ],
+    "<b>DDx ที่ต้องแยกในผู้ป่วยมะเร็งปอดที่ซึม</b>: <b>brain metastasis</b> (focal deficit, ICP สูง → CT/MRI brain), <b>hyponatremia/SIADH</b> (SCLC — Na รายนี้ 145), hypoglycemia (glucose 110), <b>uremia</b> (Cr 1.8 ไม่ถึง), <b>sepsis/post-obstructive pneumonia</b>, hypoxemia/hypercapnia, ยา (opioid, sedative), paraneoplastic limbic encephalitis, carcinomatous meningitis"
+   ],
+   [
+    "Outline your approach to and investigations for the abnormal serum calcium in this patient.",
+    2,
+    25,
+    [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "<b>Approach</b><br>1. <b>ยืนยัน true hypercalcemia</b>: corrected Ca หรือ <b>ionized Ca</b> (แยก pseudohypercalcemia จาก albumin/paraprotein สูง)<br>2. <b>Intact PTH</b> = ขั้นตอนสำคัญที่สุด · <b>PTH สูง/ปกติไม่เหมาะสม</b> → PTH-mediated: primary hyperparathyroidism (สาเหตุอันดับ 1 ในผู้ป่วยนอก), tertiary HPT, FHH (urine Ca/Cr clearance ratio < 0.01), lithium · <b>PTH ต่ำ (< 20)</b> → PTH-independent: <b>malignancy</b> (สาเหตุอันดับ 1 ในผู้ป่วยใน)<br>3. ในกลุ่ม PTH ต่ำ ส่ง: <b>PTHrP</b> (humoral hypercalcemia of malignancy ~80% ของ hypercalcemia จากมะเร็ง — squamous cell carcinoma ปอด/head & neck/esophagus/cervix, renal cell, bladder, breast, ovarian, HTLV-1 ATLL) · <b>1,25-(OH)₂ vitamin D</b> (lymphoma, granulomatous disease — sarcoidosis, TB) · <b>25-OH vitamin D</b> (vitamin D intoxication) · <b>SPEP/UPEP/serum free light chains</b> (multiple myeloma) · <b>bone imaging</b> (bone scan/PET-CT/skeletal survey — local osteolytic hypercalcemia จาก breast cancer, myeloma) · TSH (thyrotoxicosis), vitamin A, ยา (thiazide, calcium/vit D supplement, lithium, teriparatide), adrenal insufficiency, immobilization, milk-alkali<br>4. ตรวจผลกระทบ: BUN/Cr, electrolytes (K, Mg, PO₄), <b>ECG</b> (short QT)<br><b>ในรายนี้</b>: PTH ต่ำ (ถูกกด), <b>PTHrP สูง</b>, 1,25-D ไม่สูง, SPEP ปกติ, ไม่มี bone lesion, PO₄ ต่ำ (PTHrP มีฤทธิ์ phosphaturic เหมือน PTH)"
+   ],
+   [
+    "What is the complete diagnosis of this patient, including the underlying cause?",
+    2,
+    15,
+    [
+     6,
+     7,
+     8
+    ],
+    "<b>Diagnosis</b>: <b>Humoral hypercalcemia of malignancy from a PTHrP-secreting tumor — most likely squamous cell carcinoma of the right lung</b> (สูบบุหรี่ หนัก, central/hilar, cavitating) with mediastinal lymph node metastasis · ต้องยืนยัน <b>tissue diagnosis</b> (bronchoscopy + biopsy/EBUS-TBNA, sputum cytology) + staging (CT chest/abdomen, PET-CT, MRI brain) · พยากรณ์โรค: hypercalcemia of malignancy มักบ่งชี้โรคระยะท้าย (median survival เป็นเดือน)"
+   ],
+   "How would you treat this patient?"
+  ]
+ },
+ "MEQ:MDCU67|RoA|4": {
+  "c": "A 58-year-old man from Khon Kaen, who regularly ate raw fish (koi pla) when he was younger, was admitted with painless progressive jaundice and weight loss. CT and MRCP show a perihilar mass with encasement of the main portal vein and multiple liver metastases. Biopsy confirms adenocarcinoma consistent with cholangiocarcinoma, which is unresectable. He has had biliary drainage, and his ECOG performance status is 1. He is alert and has asked to know his results.",
+  "s": [
+   "Describe, step by step, how you would deliver the bad news to this patient.",
+   [
+    "How would you respond to the daughter’s request?",
+    2,
+    15,
+    [
+     0,
+     1,
+     2
+    ],
+    "<b>ลูกสาวขอไม่ให้บอก (collusion)</b>: (1) รับฟัง ไม่ตัดสิน สำรวจเหตุผล 'คุณกังวลว่าพ่อจะรับไม่ได้ใช่ไหมครับ' และชื่นชมความตั้งใจปกป้องพ่อ (2) อธิบายว่าผู้ป่วยรู้ตัวดี มี decision-making capacity และ<b>ขอรู้ผลเอง</b> → มี<b>สิทธิที่จะรู้ข้อมูลความเจ็บป่วยของตน</b> (autonomy; คำประกาศสิทธิผู้ป่วย) แพทย์โกหกผู้ป่วยไม่ได้ · การปิดบังมักไม่สำเร็จ (ผู้ป่วยรับรู้จากอาการ/การรักษา) ทำลายความไว้ใจ ทำให้ผู้ป่วยตัดสินใจเรื่องการรักษา ทรัพย์สิน การลาครอบครัวไม่ได้ และโดดเดี่ยว (3) เสนอทางออก: ให้ลูกสาวอยู่ด้วยตอนคุย, บอกตามจังหวะและความต้องการของผู้ป่วย (ถามผู้ป่วยก่อนว่าอยากรู้แค่ไหน — ถ้าผู้ป่วย<b>เลือกเอง</b>ว่าไม่อยากรู้และให้ลูกตัดสินใจแทน จึงเคารพ) และให้ครอบครัวช่วยประคับประคองอารมณ์"
+   ],
+   [
+    "How would you answer the patient’s question about how much time he has left?",
+    2,
+    15,
+    [
+     3,
+     4,
+     5
+    ],
+    "<b>ผู้ป่วยถาม 'เหลือเวลาเท่าไร'</b>: (1) explore ก่อน 'คุณลุงอยากรู้เพราะมีเรื่องอะไรที่อยากวางแผนไว้ไหมครับ' และถามว่าต้องการข้อมูลละเอียดแค่ไหน (2) ให้ข้อมูลเป็น<b>ช่วงเวลา</b>ที่ซื่อสัตย์พร้อมความไม่แน่นอน — unresectable/metastatic cholangiocarcinoma: ถ้าไม่ได้ยาเคมีมักเป็นเดือน, ด้วย gemcitabine-cisplatin + immunotherapy median ~ 1 ปี ('เป็นเดือนถึงประมาณหนึ่งปี บางคนอยู่ได้นานกว่านั้น บางคนสั้นกว่านั้น') ไม่ให้ตัวเลขตายตัว (3) 'Hope for the best, prepare for the worst' — ชวนคุยเป้าหมาย สิ่งที่สำคัญ (advance care planning, การดูแลที่บ้าน, ความต้องการช่วงท้าย, หนังสือแสดงเจตนาตาม พ.ร.บ.สุขภาพแห่งชาติ ม.12) (4) ย้ำการดูแลอาการและไม่ทอดทิ้ง ส่งต่อ palliative care"
+   ]
+  ]
+ },
+ "MEQ:MDCU67|RoB|1": {
+  "c": "A 25-year-old man comes to the hospital with low-grade fever for 2 days. He has also become tired very easily since yesterday. On physical examination, he has markedly pale conjunctivae and mild jaundice. There is no hepatosplenomegaly. A grade II systolic ejection murmur is heard at the left parasternal border. Laboratory tests show an MCV of 68 fL; the other results are pending.",
+  "s": [
+   "Describe your diagnostic approach to the anemia in this patient, and give the reason for each step and investigation."
+  ],
+  "rx": {
+   "opinion": [
+    [
+     "เพราะโจทย์<b>ไม่บอกเพศ อายุ และ Hb</b>",
+     "เพราะไฟล์เดิม<b>ไม่บอกเพศ อายุ และ Hb</b> (เพศ-อายุในเคสแต่งเติม)"
+    ]
+   ]
+  }
+ },
+ "MEQ:MDCU67|RoB|2": {
+  "c": "A 47-year-old man, an electrician, comes to the emergency department with fever and cough with purulent sputum for 4 days. He has chest pain on deep breathing or coughing. He is fully conscious. His temperature is 38.9°C, blood pressure 122/74 mmHg, pulse rate 104/min and respiratory rate 28/min. Breath sounds are decreased at the right lower lung, and crepitations (rales) are heard at the lower part of the lung.",
+  "s": [
+   [
+    "What is your provisional diagnosis for this patient? Give the supporting reasons.",
+    1,
+    15,
+    [
+     0,
+     1
+    ],
+    "<b>Provisional Dx</b>: <b>Community-acquired pneumonia (CAP) of the right lower lobe with parapneumonic pleural effusion</b> — เหตุผล: ไข้ ไอเสมหะเป็นหนอง, <b>pleuritic chest pain</b> (เยื่อหุ้มปอดอักเสบ), หายใจเร็ว RR 28, <b>crepitation</b> (consolidation) และ <b>decreased breath sounds</b> ที่ RLL (consolidation และ/หรือ effusion) · DDx: lung abscess, empyema, TB, melioidosis (DM/เกษตรกร), pulmonary infarction"
+   ],
+   [
+    "How would you assess the severity of this patient’s illness?",
+    1,
+    10,
+    [
+     2
+    ],
+    "<b>ประเมินความรุนแรง</b>: <b>CURB-65</b> (Confusion, Urea &gt;7 mmol/L [BUN &gt;19 mg/dL], RR ≥30, SBP &lt;90 หรือ DBP ≤60, อายุ ≥65) — 0–1 OPD, 2 admit ward, ≥3 severe (พิจารณา ICU) · หรือ PSI · ATS/IDSA severe CAP criteria (major: septic shock ต้องใช้ vasopressor, ต้องใช้ ventilator) · <b>SpO₂/ABG</b>"
+   ],
+   [
+    "Outline the investigations you would send for this patient, with the purpose of each.",
+    1,
+    25,
+    [
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "<b>Investigations</b>: ① <b>CXR PA + lateral</b> — ยืนยัน consolidation (air bronchogram), ขนาด effusion, cavity · <b>lateral decubitus หรือ ultrasound chest</b> — วัดความหนาของ effusion (≥10 mm = เจาะได้), loculation, septation · ② <b>CBC</b> (leukocytosis, left shift), <b>BUN/Cr, electrolytes</b> (CURB-65, dehydration, SIADH), glucose (DM), LFT · ③ <b>Sputum Gram stain + culture</b> (คุณภาพดี: PMN &gt;25, epithelial &lt;10/LPF) · <b>Hemoculture 2 ขวด</b> (ผู้ป่วยในที่รุนแรง/ก่อนให้ ATB) · ± <b>urinary antigen</b> (pneumococcus, Legionella) ใน severe, respiratory viral PCR (influenza/COVID-19), procalcitonin, lactate · ④ <b>Diagnostic thoracentesis</b> (effusion ≥10 mm/ปานกลางขึ้นไป): appearance (pus = empyema), <b>pH</b>, <b>glucose</b>, <b>LDH</b>, protein (Light's criteria), cell count/differential, <b>Gram stain + culture</b> (ขวด blood culture), ± ADA/AFB/cytology ถ้าสงสัย TB/มะเร็ง — เพื่อแยก <b>uncomplicated vs complicated parapneumonic effusion/empyema</b> · ⑤ <b>AFB sputum/GeneXpert</b> ถ้ามีอาการเรื้อรัง น้ำหนักลด cavity · ⑥ ใน DM/เกษตรกร: culture หา Burkholderia pseudomallei, melioid serology ไม่ใช้ยืนยัน · CT chest ถ้าสงสัย loculated empyema/abscess/ก้อน"
+   ],
+   "Outline the treatment of this patient."
+  ]
+ },
+ "MEQ:MDCU67|RoB|3": {
+  "c": "A 44-year-old woman with type 2 diabetes mellitus for 6 years returns to the diabetes clinic after missing her appointments for 2 years. She stopped her tablets because she felt well. Today her HbA1c is 11.2% and her blood pressure is 148/92 mmHg. You are asked to explain to her and to the medical students in the clinic what diabetes can lead to if it is not treated.",
+  "s": [
+   [
+    "Describe the acute complications of diabetes mellitus.",
+    1,
+    35,
+    [
+     0,
+     1,
+     2,
+     3
+    ],
+    "<b>A. Acute complications</b><br>① <b>Diabetic ketoacidosis (DKA)</b>: ขาด insulin สัมบูรณ์/สัมพัทธ์ + counter-regulatory hormone สูง → lipolysis → ketone · เกณฑ์ (2024): glucose ≥200 mg/dL (หรือมีประวัติ DM), <b>ketonemia</b> (β-hydroxybutyrate ≥3.0 mmol/L) หรือ ketonuria ≥2+, <b>pH &lt;7.3 และ/หรือ HCO₃ &lt;18 mmol/L</b> · อาการ: polyuria, polydipsia, คลื่นไส้อาเจียน ปวดท้อง, <b>Kussmaul breathing</b>, กลิ่นผลไม้, ขาดน้ำ, ซึม · ตัวกระตุ้น: ติดเชื้อ, ขาดยา insulin, new-onset T1DM, MI/stroke, pancreatitis, ยา (steroid, SGLT2i → euglycemic DKA) · รักษา: <b>IV fluid</b> (0.9% NaCl/balanced crystalloid) → <b>K⁺</b> (ต้อง ≥3.5 ก่อนให้ insulin) → <b>IV regular insulin</b> 0.1 U/kg/h → เติม dextrose เมื่อ glucose &lt;250 → แก้ตัวกระตุ้น<br>② <b>Hyperosmolar hyperglycemic state (HHS)</b>: ผู้สูงอายุ T2DM, glucose ≥600 mg/dL, effective osmolality &gt;300 (มัก &gt;320) mOsm/kg, ไม่มี ketoacidosis เด่น, ขาดน้ำรุนแรง (~8–12 L), ซึม/โคม่า/ชัก/อาการเฉพาะที่ · รักษา: สารน้ำเป็นหลัก ลด osmolality ช้า ๆ, insulin ขนาดต่ำเมื่อ glucose ไม่ลดด้วยน้ำ, ระวัง thrombosis/cerebral edema<br>③ <b>Hypoglycemia</b> (ภาวะแทรกซ้อนจากการรักษา): level 1 &lt;70 mg/dL, level 2 &lt;54, level 3 = ต้องมีคนช่วย · อาการ autonomic (ใจสั่น เหงื่อ มือสั่น หิว) และ neuroglycopenic (สับสน พฤติกรรมเปลี่ยน ชัก หมดสติ) · สาเหตุ: insulin, sulfonylurea (glibenclamide ใน CKD/ผู้สูงอายุ), อดอาหาร, ออกกำลังกาย, alcohol, CKD · รักษา: <b>กลูโคส 15–20 g กิน (กฎ 15-15)</b> หรือ <b>50% glucose IV</b>/glucagon ถ้าหมดสติ; sulfonylurea-induced ต้อง admit ติดตามนาน · hypoglycemia unawareness<br>④ อื่น ๆ: <b>lactic acidosis</b> (metformin ใน eGFR &lt;30/shock/hypoxia), <b>การติดเชื้อรุนแรง</b> (emphysematous pyelonephritis/cholecystitis, malignant otitis externa, rhinocerebral mucormycosis, necrotizing fasciitis, Klebsiella liver abscess, <b>melioidosis</b> ในไทย, TB)"
+   ],
+   [
+    "Describe the chronic complications of diabetes mellitus, including the annual screening that this patient needs.",
+    1,
+    65,
+    [
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11
+    ],
+    "<b>B. Chronic complications</b><br><b>Microvascular</b> (สัมพันธ์กับระดับน้ำตาล — ลดได้ด้วยการคุม HbA1c): ⑤ <b>Diabetic retinopathy</b>: non-proliferative (microaneurysm, dot-blot hemorrhage, hard exudate, cotton wool spot, venous beading) → <b>proliferative</b> (neovascularization → vitreous hemorrhage, tractional retinal detachment), <b>diabetic macular edema</b> (สาเหตุตามัวหลัก); ต้อกระจก ต้อหิน · คัดกรองจอตาเมื่อวินิจฉัย T2DM (T1DM ภายใน 5 ปี) และทุก 1–2 ปี · รักษา: คุมน้ำตาล/BP, anti-VEGF, laser photocoagulation ⑥ <b>Diabetic kidney disease</b>: <b>albuminuria</b> (UACR ≥30 mg/g) และ/หรือ eGFR &lt;60 → ESKD (สาเหตุอันดับหนึ่งของการฟอกไต) · คัดกรอง <b>UACR + eGFR ปีละครั้ง</b> · รักษา: <b>ACEI/ARB</b> (เมื่อมี albuminuria/HT), <b>SGLT2 inhibitor</b> (eGFR ≥20), finerenone, GLP-1 RA, BP &lt;130/80 ⑦ <b>Diabetic neuropathy</b>: <b>distal symmetric polyneuropathy</b> (stocking-glove ชา ปวดแสบร้อน สูญเสีย protective sensation → แผลเท้า) · <b>autonomic</b>: orthostatic hypotension, resting tachycardia, gastroparesis, diarrhea/constipation, neurogenic bladder, erectile dysfunction, hypoglycemia unawareness · mononeuropathy (CN III palsy แบบ pupil-sparing, carpal tunnel), diabetic amyotrophy (radiculoplexus) · คัดกรอง: 10-g monofilament + vibration (128 Hz)/pinprick/ankle reflex ปีละครั้ง · ปวด: pregabalin/gabapentin, duloxetine, TCA<br><b>Macrovascular</b> (atherosclerosis — ต้องคุมหลายปัจจัย): ⑧ <b>Coronary artery disease</b> (silent ischemia พบบ่อย, MI, heart failure/diabetic cardiomyopathy) ⑨ <b>Cerebrovascular disease</b> (ischemic stroke, lacunar infarct) ⑩ <b>Peripheral arterial disease</b> (claudication, critical limb ischemia; ABI) · ป้องกัน: <b>statin</b>, BP &lt;130/80, เลิกบุหรี่, aspirin ใน secondary prevention, <b>SGLT2i/GLP-1 RA</b> ที่มี CV benefit ในผู้มี ASCVD/HF/CKD<br><b>C. อื่น ๆ</b>: ⑪ <b>Diabetic foot</b> = neuropathy + ischemia + infection (+ deformity, Charcot foot) → ulcer, osteomyelitis, amputation — ตรวจเท้าทุกครั้งที่มาตรวจ/ปีละครั้งละเอียด, รองเท้าที่เหมาะสม ⑫ ผิวหนัง: acanthosis nigricans, necrobiosis lipoidica, diabetic dermopathy, fungal infection ⑬ โรคเหงือก/ฟัน ⑭ cognitive impairment, depression, NAFLD/MASLD, hearing loss<br><b>D. การคัดกรองประจำปี</b>: HbA1c (ทุก 3–6 เดือน), ตรวจตา, UACR + eGFR, ตรวจเท้า/monofilament, lipid profile, BP ทุกครั้ง, ฟัน · เป้าหมายทั่วไป HbA1c &lt;7%, BP &lt;130/80, LDL &lt;100 (&lt;70 หรือ &lt;55 ถ้ามี ASCVD)"
+   ]
+  ],
+  "rx": {
+   "interp": [
+    [
+     "</b> ไม่มีผู้ป่วย กรรมการนับหัวข้อ",
+     "</b> เคสเป็นแค่ผู้ป่วยเบาหวานที่ขาดนัด กรรมการนับหัวข้อ"
+    ]
+   ]
+  }
+ },
+ "MEQ:MDCU67|RoB|4": {
+  "c": "An 80-year-old woman lives in a nursing home because her son has to care for his younger brother, who has an intellectual disability. She is admitted with increasing dyspnea and is found to have an <i>Acinetobacter baumannii</i> infection. She is treated with ceftazidime but does not improve. After discussion, her son requests \"full medication, no resuscitation, no tube\". Later the patient becomes more dyspneic, and the doctor gives morphine to relieve her breathlessness. The relatives believe that the doctor gave morphine because he wanted the patient to die sooner.",
+  "s": [
+   [
+    "Explain the ethical issues in this case according to beneficence, non-maleficence, justice and autonomy.",
+    1,
+    65,
+    [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "<b>สมมติฐาน</b>: ผู้ป่วยหอบมาก ขาด decision-making capacity ขณะนี้ · ลูกชายเป็นผู้แทนโดยชอบ (surrogate) · แผนการรักษา = <b>ให้การรักษาด้วยยาเต็มที่ แต่ไม่ CPR และไม่ใส่ท่อช่วยหายใจ</b> (limitation of life-sustaining treatment ไม่ใช่การหยุดดูแล)<br><b>1) Beneficence (ทำสิ่งที่เป็นประโยชน์ต่อผู้ป่วย)</b>: ① ภายใต้ 'full medication' ต้องให้ <b>ยาปฏิชีวนะที่ได้ผลจริง</b> — A. baumannii ในโรงพยาบาล/บ้านพักผู้สูงอายุมักเป็น <b>MDR/carbapenem-resistant (CRAB)</b> และมักดื้อ ceftazidime → ดูผลความไว ปรับเป็นยาที่ไวต่อเชื้อ (เช่น <b>high-dose ampicillin–sulbactam</b>, carbapenem ถ้ายังไว, colistin/polymyxin B ร่วมกับยาอื่น, tigecycline/minocycline หรือ cefiderocol ตามความไวและแนวทาง), หาแหล่งติดเชื้อ/ระบายหนอง, ดูแลสารน้ำ O₂ · ② <b>บรรเทาความทุกข์ทรมาน</b> — หอบเหนื่อยเป็นอาการทรมานที่สุดอย่างหนึ่ง; <b>opioid (morphine) ขนาดต่ำ titrate เป็นยามาตรฐานในการบรรเทา dyspnea</b> ในผู้ป่วยระยะท้ายที่ไม่ใส่ท่อ ร่วมกับ O₂, พัดลมเป่าหน้า, จัดท่า, ยาลดเสมหะ, ลดความกังวล = beneficence โดยตรง<br><b>2) Non-maleficence (ไม่ก่ออันตราย)</b>: ① <b>Morphine ขนาดที่เหมาะสมและค่อย ๆ ปรับ ไม่ทำให้ตายเร็วขึ้น</b> — หลักฐานไม่พบ respiratory depression ที่มีนัยสำคัญหรือการลดชีวิตเมื่อใช้ตามข้อบ่งชี้และติดตามอาการ (RR, ความรู้สึกตัว) · ② <b>หลัก double effect</b>: การกระทำมีเจตนาดี (บรรเทาหอบ) ผลเสียที่อาจเกิด (กดการหายใจ) ไม่ได้ตั้งใจและไม่ใช่วิธีไปสู่ผลดี และผลดีได้สัดส่วนกับความเสี่ยง → ชอบธรรม · ต่างจาก <b>euthanasia</b> (เจตนาให้ตาย — ผิดกฎหมายในไทย) · ③ <b>ไม่ทำหัตถการที่เป็นภาระเกินประโยชน์</b> (CPR/intubation ในผู้สูงอายุติดเชื้อดื้อยาที่ไม่ตอบสนอง — ตามที่ตกลง no resus no tube) และ ④ การ<b>ไม่</b>ให้ยาบรรเทาอาการปล่อยให้ทรมานก็เป็นอันตรายเช่นกัน · ใช้ยาด้วยความระมัดระวัง (ขนาดต่ำ ระวังไตเสื่อม — พิจารณา fentanyl ถ้า eGFR ต่ำ), บันทึกเหตุผลและขนาดยา<br><b>3) Autonomy (เคารพการตัดสินใจ)</b>: ① ถามว่า <b>ผู้ป่วยเคยแสดงความประสงค์</b> ไว้หรือไม่ (advance directive/<b>หนังสือแสดงเจตนาตามมาตรา 12 พ.ร.บ.สุขภาพแห่งชาติ 2550</b>, เคยพูดกับครอบครัว/บ้านพัก) — ถ้าผู้ป่วยมี capacity ต้องถามผู้ป่วยเองก่อน · ② ถ้าไม่มี capacity: ลูกชายตัดสินใจแทนด้วยหลัก <b>substituted judgment</b> (สิ่งที่ผู้ป่วยจะเลือกถ้าตัดสินใจได้) แล้วจึง <b>best interest</b> · ③ ญาติมีสิทธิได้ข้อมูลที่เพียงพอเพื่อประกอบการตัดสินใจ (<b>มาตรา 8</b>) — ต้องอธิบายการรักษาทุกอย่างรวมถึงการให้ morphine ก่อนหรือขณะให้ (ความเข้าใจผิดเกิดจากการสื่อสารไม่พอ) · ④ การตัดสินใจ no resus no tube ต้องได้มาจากการให้ข้อมูลพยากรณ์โรคที่ตรงไปตรงมา และทบทวนได้เสมอ<br><b>4) Justice (ความยุติธรรม/เท่าเทียม)</b>: ① ผู้ป่วยต้องได้รับการดูแลมาตรฐานเท่าคนอื่น <b>ไม่ถูกลดการรักษาเพราะอายุ 80 ปี อยู่บ้านพักผู้สูงอายุ หรือครอบครัวมีภาระ</b> — การไม่ใส่ท่อต้องมาจากความประสงค์/ประโยชน์ของผู้ป่วย ไม่ใช่เพื่อประหยัดทรัพยากร · ② การใช้ทรัพยากรที่จำกัด (ICU, ยาราคาแพง) อย่างสมเหตุผลและโปร่งใส · ③ <b>infection control</b> (contact precaution สำหรับเชื้อดื้อยา) เพื่อความปลอดภัยของผู้ป่วยอื่น · ④ ความยุติธรรมต่อครอบครัว: ลูกชายแบกภาระดูแลน้องชายที่มีความบกพร่องทางสติปัญญา — เข้าใจความรู้สึกผิด/กังวล ไม่ตัดสิน และช่วยประสานความช่วยเหลือทางสังคม"
+   ],
+   [
+    "Describe how you would talk with the relatives of this patient.",
+    1,
+    35,
+    [
+     7,
+     8,
+     9,
+     10
+    ],
+    "<b>5) แนวทางคุยกับญาติ (family meeting)</b>: ① <b>เตรียม</b>: ทบทวนข้อมูล ผล culture/ความไว อาการ ขนาด morphine · ห้องส่วนตัว เชิญผู้ตัดสินใจหลัก (ลูกชาย) และญาติที่เกี่ยวข้อง พยาบาล/ทีม palliative care · ปิดโทรศัพท์ นั่งลงคุย ② <b>ถามความเข้าใจและความกังวล</b>: 'ตอนนี้ญาติเข้าใจอาการของคุณแม่ว่าอย่างไรบ้าง' · 'อะไรทำให้รู้สึกว่าหมอต้องการให้ท่านเสียชีวิตเร็วขึ้น' — รับฟังโดยไม่โต้แย้ง ③ <b>Empathy</b>: ยอมรับอารมณ์ (โกรธ เสียใจ รู้สึกผิดที่ไม่ได้ดูแลเอง) — 'เข้าใจว่าเป็นห่วงคุณแม่มาก' (NURSE: Name, Understand, Respect, Support, Explore) · ขอโทษที่อธิบายไม่ชัดตั้งแต่แรก (ไม่ใช่ยอมรับผิดทางการแพทย์) ④ <b>อธิบายด้วยภาษาง่าย</b>: อาการหนักขึ้นเพราะการติดเชื้อดื้อยา · <b>เป้าหมายของ morphine = ให้ท่านหายใจสบายขึ้น ไม่ทรมาน</b> ใช้ขนาดต่ำที่สุดที่ได้ผล ปรับตามอาการ มีพยาบาลติดตามการหายใจและความรู้สึกตัว และเป็นยามาตรฐานที่ใช้ทั่วโลก <b>ไม่ใช่การเร่งการเสียชีวิต</b> · ยืนยันว่ายังคงให้ยาปฏิชีวนะและการรักษาเต็มที่ตามที่ตกลง (และปรับยาให้ตรงกับเชื้อ) — 'no resus no tube' ไม่ได้แปลว่าหยุดดูแล ⑤ <b>บอกพยากรณ์โรคตรงไปตรงมา</b> และความไม่แน่นอน ⑥ <b>วางแผนร่วมกัน (shared decision-making)</b>: ทบทวน goals of care, ถามความประสงค์เดิมของผู้ป่วย, ให้ญาติมีส่วนร่วมในการตัดสินใจเรื่องยาบรรเทาอาการ (เสนอทางเลือก เช่น O₂, พัดลม, จัดท่า, ปรับขนาดยา), เปิดโอกาสให้ญาติอยู่กับผู้ป่วย/ทำตามความเชื่อทางศาสนา ⑦ <b>สรุปและนัดคุยอีก</b>, ให้ช่องทางติดต่อ, เสนอ second opinion/ทีม palliative care หรือคณะกรรมการจริยธรรมถ้ายังขัดแย้ง ⑧ <b>บันทึกเวชระเบียน</b> (ผู้เข้าร่วม ข้อมูลที่ให้ การตัดสินใจ เหตุผลและขนาดยา morphine, DNR order)"
+   ]
+  ]
+ },
+ "MEQ:MDCU66|RoA|1": {
+  "c": "A 58-year-old man with hypertension developed weakness of his right arm and leg and could not speak while jogging in a public park 4 hours ago. Other joggers called an ambulance, and he is now in the emergency department. Physical examination shows right facial weakness, right hemiparesis (arm grade 3/5, leg grade 4/5) and right hemianesthesia. He has difficulty speaking, especially in selecting words, but his comprehension is normal.",
+  "s": [
+   "What is the diagnosis of this patient? Be as specific as the clinical findings allow.",
+   "Explain the location of the lesion in this patient based on the neurological findings.",
+   "Explain the pathophysiology of this patient’s condition."
+  ]
+ },
+ "MEQ:MDCU66|RoA|2": {
+  "c": "A 22-year-old woman, a university student, comes to the hospital because both of her legs have been swollen for 1 month. She later noticed frothy urine, and her urine output has decreased for 1 week. On examination, she has puffy eyelids, generalized edema and pitting edema 3+ of both legs. Her blood pressure is 120/70 mmHg. The results of her initial laboratory tests are available.",
+  "s": [
+   [
+    "Interpret each of the laboratory results of this patient.",
+    1,
+    28,
+    [
+     0,
+     1,
+     2,
+     3,
+     4
+    ],
+    "<b>แปลผล</b>: ① <b>UA protein 4+, sp.gr. 1.020</b> (ปัสสาวะไม่เจือจาง — protein 4+ จริง) + <b>UPCR 6.2 g/g</b> = <b>nephrotic-range proteinuria</b> (&gt;3.5 g/วัน) ② <b>ไม่มี hematuria, pyuria, cast</b> = bland sediment (ไม่ใช่ nephritic) ③ <b>serum albumin 2.1 g/dL</b> = hypoalbuminemia (&lt;3.0) · globulin 2.8 ④ <b>cholesterol 380</b> = hyperlipidemia (ตับสร้าง lipoprotein เพิ่ม + lipoprotein lipase ลด) ⑤ BUN 12, Cr 0.7 = ไตทำงานปกติ · BP ปกติ ⑥ <b>Na 130</b> = hyponatremia — จาก effective arterial volume ลด → ADH สูง (dilutional) หรือ pseudohyponatremia จากไขมันสูง (ตรวจ serum osmolality) ⑦ CBC ปกติ (Hb ไม่ต่ำ — ตัดภาวะซีดจาก SLE/CKD)"
+   ],
+   [
+    "What is your diagnosis for this patient, and what are its possible causes?",
+    1,
+    17,
+    [
+     5,
+     6
+    ],
+    "<b>Diagnosis</b>: <b>Nephrotic syndrome</b> (pure nephrotic — proteinuria &gt;3.5 g/วัน + albumin &lt;3.0 + edema + hyperlipidemia) — primary (idiopathic) มากที่สุด: <b>minimal change disease</b>, <b>FSGS</b>, membranous nephropathy · ต้องแยก <b>secondary</b>: <b>lupus nephritis (หญิงอายุน้อย — สำคัญที่สุด)</b>, HBV/HCV/HIV, diabetes, ยา (NSAIDs), amyloidosis, malignancy"
+   ],
+   "What further investigations would you send for this patient?",
+   [
+    "List the complications that can occur in this patient as a result of this condition.",
+    3,
+    12,
+    [
+     0,
+     1,
+     2
+    ],
+    "<b>ภาวะแทรกซ้อน</b>: ① <b>Thromboembolism</b> — renal vein thrombosis (ปวดสีข้าง hematuria โดยเฉพาะ membranous), DVT/PE — จากเสีย antithrombin III, protein S ทางปัสสาวะ + ตับสร้าง fibrinogen/factor เพิ่ม + hemoconcentration ② <b>Infection</b> — เสีย IgG และ complement → cellulitis, spontaneous bacterial peritonitis (pneumococcus) ③ <b>Hyperlipidemia</b> → atherosclerosis ④ <b>AKI</b> (prerenal จาก diuretic, NSAIDs, interstitial edema) ⑤ เสีย binding protein: thyroxine-binding globulin, vitamin D–binding protein (hypocalcemia), transferrin ⑥ malnutrition, edema รุนแรง (anasarca, pleural effusion, ascites)"
+   ],
+   [
+    "Outline the initial management of this patient.",
+    3,
+    13,
+    [
+     3,
+     4,
+     5,
+     6
+    ],
+    "<b>Supportive management</b>: จำกัดเกลือ (Na &lt;2 g/วัน), จำกัดน้ำถ้า Na ต่ำ · <b>loop diuretic</b> (furosemide) ลดบวมช้า ๆ (น้ำหนักลด 0.5–1 kg/วัน) · <b>ACEI/ARB</b> ลด proteinuria (เมื่อ BP รับได้) · <b>statin</b> · อาหารโปรตีนปกติ 0.8–1 g/kg/วัน (ไม่สูง) · พิจารณา <b>prophylactic anticoagulation</b> เมื่อ albumin ต่ำมาก (&lt;2.0–2.5 g/dL) และความเสี่ยงเลือดออกต่ำ (โดยเฉพาะ membranous) · วัคซีน pneumococcus/influenza · <b>Specific</b> ตามผล biopsy: MCD → prednisolone 1 mg/kg/วัน (ตอบสนองดี), FSGS → steroid/CNI, membranous → rituximab/CNI ตามความเสี่ยง, lupus nephritis → ตาม class"
+   ]
+  ]
+ },
+ "MEQ:MDCU66|RoB|1": {
+  "c": "A 55-year-old man, a taxi driver, comes to the emergency department because he vomited blood twice and passed black stools this morning. He became frightened and asked a colleague to drive him to the hospital. He is fully conscious and can answer questions. An intravenous line has been placed, and he is being monitored while you take the history.",
+  "s": [
+   "What history would you take from this patient? Give the reason for each item."
+  ]
+ },
+ "MEQ:MDCU66|RoB|2": {
+  "c": "A 28-year-old woman, a bank clerk, comes to the outpatient clinic with petechiae on both legs and gum bleeding for 1 week. She is worried because the spots on her legs are increasing. She is alert, and her vital signs are normal. CBC shows Hb 12.5 g/dL, WBC 7,200/µL with a normal differential count, and platelets 15,000/µL.",
+  "s": [
+   "Describe your approach to the thrombocytopenia in this patient, including the history, physical examination and investigations.",
+   [
+    "What is the most likely diagnosis in this patient? Give the supporting evidence.",
+    2,
+    12,
+    [
+     0
+    ],
+    "<b>Diagnosis</b>: <b>Primary immune thrombocytopenia (ITP)</b> — isolated thrombocytopenia (&lt;100,000) ไม่มีสาเหตุอื่น, PBS มี large platelets (marrow สร้างเพิ่ม), ไม่มีตับม้ามโต (diagnosis of exclusion)"
+   ],
+   [
+    "Outline the management of this patient, starting with the initial treatment.",
+    2,
+    28,
+    [
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "<b>Initial management (ASH 2019)</b>: ① ประเมินความรุนแรงเลือดออก — plt &lt;30,000 + มีเลือดออก (เหงือก) → <b>รักษา</b> ② <b>Corticosteroid</b>: <b>prednisolone 1 mg/kg/วัน</b> (≤6 สัปดาห์ แล้วลดและหยุด) หรือ <b>dexamethasone 40 mg/วัน × 4 วัน</b> ③ <b>IVIG</b> 1 g/kg × 1–2 วัน เมื่อเลือดออกมาก/ต้องการเพิ่ม plt เร็ว (ก่อนผ่าตัด) ④ <b>Platelet transfusion</b> เฉพาะเลือดออกรุนแรง/คุกคามชีวิต (เช่น ICH) ร่วมกับ IVIG + IV methylprednisolone ± tranexamic acid ⑤ หลีกเลี่ยง <b>NSAIDs, aspirin</b>, IM injection, กิจกรรมเสี่ยงกระแทก · ยาคุม/hormonal therapy ลดประจำเดือนมาก ⑥ ตรวจ H. pylori และ eradicate ถ้าบวก ⑦ <b>Second-line</b> (persistent/chronic หรือพึ่ง steroid): <b>TPO receptor agonist</b> (eltrombopag, romiplostim), <b>rituximab</b>, <b>splenectomy</b> (หลัง ≥12 เดือน — ให้วัคซีน pneumococcus, meningococcus, Hib ก่อน 2 สัปดาห์), fostamatinib · เป้าหมายคือ plt ที่ปลอดภัย (&gt;30,000) ไม่ใช่ค่าปกติ"
+   ]
+  ]
+ },
+ "MEQ:MDCU66|RoB|3": {
+  "c": "A 60-year-old man with heart failure with reduced ejection fraction (LVEF 30%) from ischemic cardiomyopathy was admitted with acute decompensated heart failure after eating salty food and missing his medications. He is now euvolemic and ready for discharge on furosemide, enalapril (to be switched to sacubitril/valsartan), bisoprolol, spironolactone and dapagliflozin. His wife, who cooks for him, has come to take him home.",
+  "s": [
+   "What advice would you give this patient and his wife before he is discharged from the hospital?"
+  ]
+ },
+ "MEQ:MDCU66|RoB|4": {
+  "c": "A 68-year-old widow with type 2 diabetes and hypertension for 10 years attends the clinic. Her HbA1c has risen from 7.2% to 10.5% over 1 year, and her blood pressure is 160/95 mmHg. She lives alone since her husband died 1 year ago; her children work in Bangkok. She often forgets to take her medications, eats instant noodles, and says that she feels lonely and has lost interest in things.",
+  "s": [
+   [
+    "Write a holistic problem list for this patient.",
+    1,
+    45,
+    [
+     0,
+     2,
+     3,
+     4,
+     5
+    ],
+    "<b>Problem list (biopsychosocial)</b><br><b>Biological</b>: ① <b>T2DM คุมไม่ได้</b> (A1C 10.5%) ② <b>HT คุมไม่ได้</b> (160/95) ③ <b>non-adherence</b> (ลืมกินยา — คิดถึง depression, cognitive impairment, regimen ซับซ้อน, ปัญหาสายตา/การได้ยิน) ④ ภาวะโภชนาการไม่เหมาะ (บะหมี่กึ่งสำเร็จรูป — เค็ม แป้ง) ⑤ คัดกรองภาวะแทรกซ้อน: ตา (fundus), ไต (UACR, eGFR), เท้า (monofilament), CVD, lipid · ⑥ ความเสี่ยง hypoglycemia/หกล้มในผู้สูงอายุอยู่คนเดียว<br><b>Psychological</b>: ① <b>grief/bereavement</b> หลังสามีเสีย ② <b>สงสัย depression</b> (เหงา เบื่อหน่าย) → คัดกรอง <b>2Q → 9Q (PHQ-9)</b>, ถาม<b>ความคิดฆ่าตัวตาย (8Q)</b> ③ คัดกรอง <b>cognitive impairment</b> (Mini-Cog, TMSE/MoCA) ④ <b>FIFE</b>: Feeling (กลัว เหงา), Idea (เข้าใจโรคอย่างไร), Function (กระทบชีวิตประจำวันอย่างไร — ADL/IADL), Expectation (คาดหวังอะไร)<br><b>Social</b>: ① <b>อยู่คนเดียว ขาดผู้ดูแล</b> (ลูกอยู่ไกล) ② เศรษฐกิจ สิทธิการรักษา การเดินทางมาโรงพยาบาล ③ แหล่งอาหาร ④ แหล่งสนับสนุนในชุมชน (อสม., ชมรมผู้สูงอายุ, วัด) · <b>Spiritual</b>: ความเชื่อ ศาสนา ที่ยึดเหนี่ยวจิตใจ"
+   ],
+   [
+    "Describe the holistic management of this patient.",
+    1,
+    55,
+    [
+     1,
+     6,
+     7,
+     8,
+     9
+    ],
+    "<b>Management</b><br>① <b>Patient-centered</b>: ตั้งเป้าหมายร่วมกัน · ผู้สูงอายุ healthy/complex ตั้ง A1C &lt;7.5–8.0% (ADA) ระวัง hypoglycemia · BP &lt;130–140/80 ② <b>ปรับยา</b>: ลดความซับซ้อน (วันละครั้ง, fixed-dose combination), เลี่ยง sulfonylurea ที่ออกฤทธิ์ยาว, กล่องยาแบ่งวัน, ปฏิทิน/โทรเตือน, ให้ยาตามเวลา ③ <b>Education</b>: อาหาร (ลดเค็ม ลดแป้ง ผัก โปรตีน), อาการ hypoglycemia, การดูแลเท้า, ออกกำลังกาย ④ <b>จิตใจ</b>: รับฟัง empathy, grief counseling, รักษา depression (CBT/SSRI เช่น sertraline) หรือส่งต่อจิตแพทย์ถ้ามี suicidal idea ⑤ <b>ครอบครัว</b>: <b>family meeting</b> (โทร/วิดีโอกับลูก) — หาผู้ดูแลหลัก, ให้ลูกช่วยติดตามยา/โทรหาสม่ำเสมอ · family life cycle: ระยะครอบครัวสูงวัย สูญเสียคู่ชีวิต ⑥ <b>ชุมชน</b>: <b>home visit (INHOMESSS</b>: Immobility, Nutrition, Housing, Other people, Medication, Examination, Safety, Spiritual, Services), อสม./รพ.สต. ติดตาม, ชมรมผู้สูงอายุ ลดความเหงา ⑦ <b>ทีมสหสาขา</b>: พยาบาล educator, เภสัชกร, นักโภชนาการ, นักสังคมสงเคราะห์ ⑧ <b>Continuity of care</b>: นัดถี่ขึ้น ติดตาม A1C 3 เดือน, คัดกรองภาวะแทรกซ้อนประจำปี, advance care planning เมื่อเหมาะสม"
+   ]
+  ]
+ }
+}

@@ -1,0 +1,96 @@
+{
+ "MDCU78|RoD|1": {
+  "c": "A 53-year-old man has had abdominal distension for 1 month. He was told several years ago that he had chronic hepatitis B, but he was lost to follow-up. Temperature is 36°C, pulse rate 80/min and blood pressure 120/80 mmHg. His sclerae are icteric. He is a simulated patient, and he has agreed to be examined. The examiner is observing your technique.",
+  "s": [
+   "Demonstrate the physical examination of this patient’s abdomen.",
+   "Advise this patient about the further investigations he needs and the reason for each of them."
+  ]
+ },
+ "MDCU78|RoD|2": {
+  "c": "A 30-year-old woman comes to the hospital with high fever and cough for 2 days. Temperature is 38.2°C, and she is not in respiratory distress. There is clear discharge from the left nasal turbinate. Breath sounds are clear and equal in both lungs, and S1 and S2 are normal without a murmur. She is a simulated patient and will answer your questions. The examiner is observing and will give you the result of the investigation you request.",
+  "s": [
+   "Take a history from this patient.",
+   [
+    "What is your provisional diagnosis?",
+    2,
+    1,
+    [
+     0
+    ],
+    "<b>Influenza-like illness — suspected influenza</b> (sick contact ในบ้านยืนยันเป็นไข้หวัดใหญ่)"
+   ],
+   [
+    "Which one investigation would you send to confirm your provisional diagnosis?",
+    2,
+    1,
+    [
+     1
+    ],
+    "ส่ง <b>rapid influenza antigen test</b> (nasopharyngeal swab)"
+   ],
+   [
+    "How would you read and interpret the result of this investigation when the examiner hands it to you?",
+    2,
+    1,
+    [
+     2
+    ],
+    "แปลผล: <b>ขีดที่ C (control) และ A ขึ้น = influenza A positive</b> → <b>influenza A infection</b> (uncomplicated)"
+   ],
+   "Give this patient advice about her illness and how to look after herself."
+  ],
+  "img": [],
+  "kimg": [
+   "mo78d_2"
+  ]
+ },
+ "MDCU78|RoD|3": {
+  "c": "A 70-year-old man with long-standing prostate disease has had fever and dysuria for 2 days, and since last night he has not been able to pass urine at all. Temperature is 38.4°C, pulse rate 98/min and blood pressure 134/80 mmHg. The bladder is distended and tender, and there is no blood at the urethral meatus. A male catheterization manikin and a catheterization set are provided. Only non-sterile gloves are available. The examiner is observing.",
+  "s": [
+   "Demonstrate Foley catheter insertion on the manikin, talking to it throughout as you would to a real patient."
+  ]
+ },
+ "MDCU78|RoD|4": {
+  "c": "A 55-year-old woman comes to the hospital with palpitations and worsening dyspnea on exertion for 2 weeks. She has felt tired easily for several years and has never had a heart check-up. Blood pressure is 112/70 mmHg, respiratory rate 22/min and SpO<sub>2</sub> 91% on room air. The jugular venous pressure is raised, and both ankles are swollen. A 12-lead EKG is recorded and is shown.",
+  "s": [
+   "Read this EKG in a systematic manner, and finish with a summary of all the abnormalities you find."
+  ]
+ },
+ "MDCU78|RoD|5": {
+  "c": "A 30-year-old man has had progressive dyspnea for 5 weeks, and it is worse when he lies flat. He also has a vague heaviness in his chest and has lost 3 kg. He does not smoke. Temperature is 37°C, pulse rate 92/min and SpO<sub>2</sub> 95% on room air. No lymph nodes are enlarged, and physical examination reveals no testicular mass. His chest radiograph is shown.",
+  "s": [
+   "Read this chest radiograph in a systematic manner.",
+   "Give three differential diagnoses for the abnormality on this radiograph."
+  ],
+  "alt": "CXR PA ท่ายืน: แนวกลางทรวงอกส่วนบนกว้างขึ้น ขอบเรียบเป็นพู ยื่นออกไปทั้งสองข้าง ซ้อนทับเงาขั้วปอด แต่ยังเห็นขอบหลอดเลือดขั้วปอดชัด · หลอดลมไม่ถูกเบียดมาก · ปอดทั้งสองข้างไม่มีเงากลมกระจาย มุมชายโครงกับกะบังลมแหลมทั้งสองข้าง"
+ },
+ "MDCU78|RoD|6": {
+  "c": "A 70-year-old man had a sudden, severe headache 2.5 hours before arrival. He vomited several times and could not stand up without help. He is now becoming drowsy. He has hypertension but does not take his medicine regularly. Blood pressure is 198/106 mmHg, pulse rate 64/min and capillary glucose 132 mg/dL. He opens his eyes to voice and moves all four limbs. A CT scan of the brain is shown.",
+  "s": [
+   "Read this CT scan of the brain in a systematic manner.",
+   "What is the complete diagnosis, including the site and side of each lesion?"
+  ]
+ },
+ "MDCU78|RoD|7": {
+  "c": "A 50-year-old man has had dyspnea, abdominal discomfort and fullness for 3 weeks, and his eyes have been yellow for 1 week. He eats very little and takes no regular medicine. Temperature is 37.6°C, pulse rate 98/min and blood pressure 118/70 mmHg. Examination shows icteric sclerae and tender hepatomegaly. Laboratory results: globulin 3.5 g/dL, albumin 3 g/dL, total bilirubin 6 mg/dL, direct bilirubin 4 mg/dL, AST 234 U/L, ALT 90 U/L and ALP 130 U/L.",
+  "s": [
+   "Interpret these laboratory results.",
+   "What is the most likely diagnosis?"
+  ]
+ },
+ "MDCU78|RoD|8": {
+  "c": "A 30-year-old man from Myanmar, who works on a rubber plantation near the border, has had fever and chills for 3 days before coming to the hospital. He sweats heavily after each attack of fever and feels better in between. Temperature is 39.3°C, pulse rate 110/min and blood pressure 116/68 mmHg. He is fully conscious, slightly pale and not jaundiced, and the tip of the spleen is palpable. His peripheral blood smear is shown.",
+  "s": [
+   "Read this peripheral blood smear in a systematic manner, covering the red blood cells, white blood cells and platelets.",
+   "What is the diagnosis? Name the species of the causative organism."
+  ],
+  "alt": "Peripheral blood smear: เม็ดเลือดแดงส่วนใหญ่ขนาดและสีปกติ · เม็ดเลือดแดงบางเซลล์ใหญ่กว่าเซลล์รอบข้าง สีซีด มีจุดชมพูละเอียดทั่วเซลล์ ภายในมีโครงสร้างสีน้ำเงินรูปร่างไม่แน่นอนแผ่เป็นเส้นสาย มีจุดสีแดง 1 จุด บางเซลล์มีก้อนเล็กสีน้ำเงินปนแดง 12–16 ก้อนอยู่ภายใน · เม็ดเลือดขาวจำนวนและรูปร่างปกติ · เกล็ดเลือดลดลง"
+ },
+ "MDCU78|RoD|9": {
+  "c": "A 37-year-old woman has had palpitations, hand tremor and weight loss of 5 kg over 3 months, and her eyes have become prominent. Pulse rate is 114/min and blood pressure 138/70 mmHg. The thyroid gland is enlarged on both sides, and a firm 2-cm nodule is palpable in the left lobe. Free T4 is 4.6 ng/dL (0.9–1.7) and TSH &lt;0.01 mIU/L (0.35–4.94). She is not pregnant. Her thyroid scan is shown.",
+  "s": [
+   "What is the complete diagnosis, taking the scan findings into account?",
+   "Outline the complete treatment plan for this patient."
+  ]
+ }
+}

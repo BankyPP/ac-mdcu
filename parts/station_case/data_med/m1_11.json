@@ -1,0 +1,86 @@
+{
+ "MDCU76|RoA|1": {
+  "c": "A 61-year-old man has had a persistent cough and increasing dyspnea for 3 weeks. He is a retired carpenter who smoked for 30 years. Temperature is 37°C, respiratory rate 24/min, blood pressure 128/78 mmHg and SpO<sub>2</sub> 92% on room air. Breath sounds are reduced over the lower part of the right chest. His chest radiograph is shown.",
+  "s": [
+   "Describe this chest radiograph in a systematic manner.",
+   "What is the most likely diagnosis, including the part of the lung involved?"
+  ]
+ },
+ "MDCU76|RoA|2": {
+  "c": "A 40-year-old woman is seen at the pre-anesthesia clinic before an elective operation for gallstones. She has no chest pain, palpitations or syncope, exercises regularly and takes no medicine. Blood pressure is 118/72 mmHg, and the heart sounds are normal without a murmur. A 12-lead EKG with a lead II rhythm strip is recorded and is shown.",
+  "s": [
+   "Describe this EKG in a systematic manner. A diagnosis is not required."
+  ]
+ },
+ "MDCU76|RoA|3": {
+  "c": "A 26-year-old woman has had a mildly itchy rash on her trunk for 2 weeks. She had a mild cold about 3 weeks ago and has otherwise been well. She has not changed her soap and has taken no new medicine. She is not pregnant. Temperature is 36.7°C. Her palms, soles and mouth are normal, and no lymph nodes are enlarged. Pictures of the rash are shown (left: her back; right: a close-up of the lesions).",
+  "s": [
+   "Describe the rash shown in these pictures.",
+   "What is the most likely diagnosis?"
+  ]
+ },
+ "MDCU76|RoA|4": {
+  "c": "A 67-year-old woman with hypertension, who stopped her medicine 6 months ago, suddenly developed occipital headache, repeated vomiting and unsteadiness 3 hours ago. She cannot sit up without falling to one side. Blood pressure is 204/112 mmHg and pulse rate 70/min. She is awake and has no weakness of her limbs. A non-contrast CT scan of the brain is performed. In the examination room all cuts are provided; one cut is shown here.",
+  "s": [
+   "Describe the findings on this CT scan.",
+   "What is the diagnosis, including the site and the side of the lesion?"
+  ]
+ },
+ "MDCU76|RoA|5": {
+  "c": "A 45-year-old man was diagnosed with obstructive sleep apnea by a sleep study 6 months ago. He still feels sleepy in the afternoon. His doctor told him that he should lose weight, and he has come today to ask how to do it. He is a simulated patient and will answer your questions. The examiner is observing.",
+  "s": [
+   "Counsel this patient on weight loss, taking his illness and his daily life into account."
+  ]
+ },
+ "MDCU76|RoA|6": {
+  "c": "A 50-year-old man, who drives a taxi, has had a cough for 2 weeks. Temperature is 37.7°C, respiratory rate 18/min and SpO<sub>2</sub> 97% on room air. He is a simulated patient and will answer your questions. The examiner is observing and will question you after you have finished the history.",
+  "s": [
+   "Take the history of this patient.",
+   [
+    "The examiner asks for your diagnosis. What is the most likely diagnosis?",
+    2,
+    1,
+    [
+     0
+    ],
+    "ตามบทผู้ป่วยที่แต่ง (ไอมีเสมหะ 2 สัปดาห์ + ไข้ต่ำ ๆ ตอนเย็น เหงื่อออกกลางคืน น้ำหนักลด + สัมผัสวัณโรค + เบาหวาน + สูบบุหรี่) → <b>Provisional diagnosis: pulmonary tuberculosis</b> (presumptive TB)"
+   ],
+   [
+    "What are your differential diagnoses for this patient?",
+    2,
+    2,
+    [
+     1
+    ],
+    "<b>DDx</b>: (1) <b>Pneumonia</b> (bacterial/atypical; ในเบาหวานภาคอีสานคิด melioidosis) / lung abscess (2) <b>Lung cancer</b> (สูบบุหรี่ น้ำหนักลด) (3) <b>Post-infectious cough</b> (หลังหวัด ไม่มีอาการทั่วกาย) (4) Infected bronchiectasis / AECOPD (5) อื่น ๆ: upper airway cough syndrome, asthma, GERD, HF, <b>ACEI-induced cough</b> · <b>ขั้นต่อไป</b>: CXR, <b>เสมหะ Xpert MTB/RIF + AFB smear/culture</b>, CBC, anti-HIV, FBS/HbA1c"
+   ]
+  ]
+ },
+ "MDCU76|RoA|7": {
+  "c": "A 60-year-old woman with type 2 diabetes mellitus and hypertension has felt tired for 2 weeks and comes for a scheduled follow-up visit. She needs blood tests today: CBC, BUN, creatinine and electrolytes. She is alert and sitting in a chair. An arm manikin, gloves, a tourniquet, alcohol swabs, needles, syringes, blood tubes and labels are on the table. The examiner is observing and will not give you any further instructions.",
+  "s": [
+   "Demonstrate venipuncture on this patient (arm manikin) to obtain blood for all the tests listed."
+  ]
+ },
+ "MDCU76|RoA|8": {
+  "c": "A 49-year-old man has had an unsteady gait for 1 week and staggers when he walks. He is fully conscious and can follow commands. Blood pressure is 128/80 mmHg and pulse rate 76/min. He is a simulated patient and is now sitting on the bed. History taking is not required. The examiner is observing.",
+  "s": [
+   "Demonstrate a complete cerebellar examination of this patient."
+  ]
+ },
+ "MDCU76|RoA|9": {
+  "c": "A 43-year-old man has had severe epigastric pain radiating through to his back for 8 hours, with nausea and vomiting. Temperature is 37.6°C, pulse rate 104/min and blood pressure 122/78 mmHg. The epigastrium is tender without guarding. Laboratory results (reference range): total bilirubin 0.8 mg/dL (0.2–1.2), direct bilirubin 0.2 mg/dL (0–0.5), AST 28 U/L (5–35), ALT 30 U/L (0–40), ALP 85 U/L (40–120), lipase 1,450 U/L (25–125) and amylase 560 U/L (8–78).",
+  "s": [
+   "Interpret these laboratory results.",
+   "What is your provisional diagnosis?",
+   "What further investigations will you send for this patient?"
+  ]
+ },
+ "MDCU76|RoA|10": {
+  "c": "A 48-year-old man with diabetes mellitus, a construction worker, has had dull pain in the right upper abdomen for 1 week, with fever and loss of appetite. Temperature is 38.8°C, pulse rate 102/min and blood pressure 120/76 mmHg. The fist test over the liver is positive. Imaging shows a liver abscess, and pus is drained from it. The Gram stain of the pus is shown.",
+  "s": [
+   "Describe the findings on this Gram stain.",
+   "Name the two organisms that are most likely to be the cause."
+  ]
+ }
+}

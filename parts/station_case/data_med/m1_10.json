@@ -1,0 +1,92 @@
+{
+ "MDCU79|RoB|11": {
+  "c": "A 66-year-old man had an open appendectomy for a ruptured appendix 4 days ago and has developed paralytic ileus. He has vomited repeatedly since yesterday, and his abdomen is distended with absent bowel sounds. Blood pressure is 122/74 mmHg, pulse rate 94/min and serum potassium 3.1 mEq/L, which is being corrected. He is alert. Gastric decompression with a nasogastric tube is planned. A manikin, a simulated patient and the equipment are provided. The examiner is observing.",
+  "s": [
+   "Give this patient advice before the procedure, explaining its indications, contraindications and complications, and obtain his consent.",
+   "Demonstrate nasogastric tube insertion on the manikin."
+  ]
+ },
+ "MDCU79|RoB|12": {
+  "c": "A 72-year-old man with benign prostatic hyperplasia has had fever and dysuria for 3 days, and since this morning he has not been able to pass urine. Temperature is 38.3°C, pulse rate 96/min and blood pressure 132/78 mmHg. His bladder is distended and tender. An indwelling (retained) Foley catheter is planned, and he will go home with it. A male catheterization manikin, a simulated patient and a sterile catheterization set are provided. The examiner is observing.",
+  "s": [
+   "Give advice to this patient about the procedure and obtain his consent.",
+   "Demonstrate the insertion of the catheter on the manikin.",
+   "Advise this patient on how to care for the indwelling catheter at home."
+  ]
+ },
+ "MDCU79|RoB|13": {
+  "c": "A 65-year-old man comes to the emergency department because he has passed blood per rectum today. He is alert and sitting up on the bed. He is a simulated patient and will answer your questions. The examiner is observing and will give you the vital signs if you ask for them.",
+  "s": [
+   "Take a history from this patient.",
+   "What is your provisional diagnosis, including the most likely cause?",
+   [
+    "Which investigations would you send next for this patient?",
+    3,
+    2,
+    [
+     0,
+     1,
+     2,
+     3
+    ],
+    "<b>Lab</b>: <b>CBC</b> (Hb, platelet), <b>BUN/Cr</b> (BUN:Cr สูงชี้ UGIB), <b>PT/INR, aPTT</b>, <b>G/M (type and screen)</b>, electrolytes · ตรวจ <b>PR (digital rectal exam) + anoscopy</b> · ประเมินความเสี่ยงด้วย <b>Oakland score</b> (≤8 → ทำ colonoscopy แบบ OPD ได้) · <b>Colonoscopy หลังเตรียมลำไส้ (bowel preparation)</b> = การตรวจหลัก ทั้งหาสาเหตุ หยุดเลือด และตัดมะเร็ง (ผู้ป่วย stable → ทำแบบ non-urgent ใน admission เดียวกันหรือ OPD) · ถ้ามีเลือดออกต่อเนื่อง/hemodynamic unstable → <b>CT angiography</b> → angioembolization · ถ้าสงสัย UGIB → EGD"
+   ],
+   [
+    "Advise this patient about the planned investigations and how to look after himself.",
+    3,
+    1,
+    [
+     4,
+     5,
+     6
+    ],
+    "<b>คำแนะนำผู้ป่วย</b>: อธิบายเหตุผลของ colonoscopy (หาตำแหน่งเลือดออก หาเนื้องอก/มะเร็ง ตัด polyp ได้) วิธีเตรียมลำไส้ (ดื่มยาระบาย PEG 4 L, งดอาหารกากใย, กินอาหารเหลวใส) การให้ยาระงับความรู้สึก ความเสี่ยงที่พบน้อย (เลือดออก ลำไส้ทะลุ) · <b>หยุด NSAID</b> → paracetamol แทน · เลิกบุหรี่ · อาการที่ต้องรีบมา: ถ่ายเลือดซ้ำปริมาณมาก หน้ามืด ใจสั่น · <b>ญาติสายตรง</b> ควรคัดกรองมะเร็งลำไส้ใหญ่ (พ่อเป็นตอน ≥60 ปี → เริ่มคัดกรองเหมือนคนทั่วไปที่อายุ 40–45 ปี)"
+   ]
+  ]
+ },
+ "MDCU79|RoB|14": {
+  "c": "A 59-year-old man with hypertension has bought an automated upper-arm blood pressure monitor and has brought it to the clinic. He takes his medicine every day, but his readings at home vary widely, and he is not sure that he is using the monitor correctly. He asks the doctor to teach him. A chair with a backrest, a table and cuffs of several sizes are provided. The examiner is observing.",
+  "s": [
+   "Advise this patient on correct home blood pressure measurement and demonstrate it, explaining each step in detail and the reason for it.",
+   "Explain to this patient how the home readings should be recorded and interpreted."
+  ]
+ },
+ "MDCU79|RoB|15": {
+  "c": "A 70-year-old man has had acute, severe chest pain for 2 hours, with sweating and dyspnea. He has long-standing hypertension and smokes one pack of cigarettes a day. Blood pressure is 102/64 mmHg, respiratory rate 24/min and SpO<sub>2</sub> 93% on room air. Fine crackles are heard at both lung bases, and there is no murmur. A 12-lead EKG is obtained and is shown.",
+  "s": [
+   "Read this EKG in a systematic manner.",
+   "What is your complete diagnosis from this EKG? State every abnormality present."
+  ]
+ },
+ "MDCU79|RoB|16": {
+  "c": "A 71-year-old woman with a history of atrial fibrillation collapsed while cooking dinner 5 hours ago and was brought in by ambulance. She is drowsy, with slurred speech and a left facial droop, and her left arm falls immediately when it is lifted. Blood pressure is 176/98 mmHg, pulse rate 92/min and irregular, and capillary glucose 128 mg/dL. A non-contrast CT scan of the brain is shown.",
+  "s": [
+   "Read this CT scan of the brain in a systematic manner.",
+   "What is the diagnosis, including the side and the vascular territory involved?"
+  ],
+  "alt": "CT สมองไม่ฉีดสี: ที่ฐานสมองข้างขวามีเส้นขาวสว่างทอดออกด้านข้าง ชัดกว่าอีกข้าง · เนื้อสมองบริเวณ frontal–temporal–parietal ซีกขวาเป็นปื้นดำกว้าง มองไม่เห็นเส้นแบ่งระหว่างเนื้อเทากับเนื้อขาว insula และ lentiform nucleus ขวามองไม่ชัด · ร่องสมองซีกขวาตื้น ventricle ขวาแคบกว่าข้างซ้ายเล็กน้อย เส้นกลางเลื่อนไปซ้าย ~3 mm · ไม่มีเงาขาวในเนื้อสมองหรือในร่องสมอง"
+ },
+ "MDCU79|RoB|17": {
+  "c": "A 55-year-old man has had high fever and dyspnea for 5 days, and he now has chest pain that is worse when he lies down. He had a productive cough the week before. Temperature is 39.4°C, pulse rate 124/min, respiratory rate 28/min and blood pressure 98/70 mmHg. His heart sounds are distant, and echocardiography shows a large pericardial effusion. Pericardiocentesis yields turbid fluid. The Gram stain of the pericardial fluid is shown.",
+  "s": [
+   "Interpret this Gram stain.",
+   "Name the two most likely causative organisms.",
+   "Which antibiotics are appropriate for this patient?"
+  ]
+ },
+ "MDCU79|RoB|18": {
+  "c": "A 50-year-old man has had dyspnea, abdominal discomfort and fullness for 1 month, and his wife noticed 10 days ago that his eyes were yellow. He has lost muscle from his arms and legs. Temperature is 37.4°C, pulse rate 94/min and blood pressure 110/68 mmHg. Examination shows icteric sclerae and hepatomegaly. Laboratory results: total bilirubin 4.1 mg/dL, direct bilirubin 3.4 mg/dL, albumin 3.0 g/dL, globulin 4.3 g/dL, AST 243 U/L, ALT 96 U/L and ALP 130 U/L.",
+  "s": [
+   "Interpret these laboratory results.",
+   "What is the most likely diagnosis?"
+  ]
+ },
+ "MDCU79|RoB|19": {
+  "c": "A 34-year-old woman has had weakness of both legs and muscle cramps for 4 days. She takes no regular medicine and has no known kidney disease. Blood pressure is 102/64 mmHg, pulse rate 98/min and respiratory rate 22/min. Her mouth is dry, and her deep tendon reflexes are reduced. Laboratory results are as follows.<table><tr><th></th><th>Serum</th><th>Urine</th></tr><tr><td>Na (mEq/L)</td><td>135</td><td>30</td></tr><tr><td>K (mEq/L)</td><td>3.0</td><td>6.0</td></tr><tr><td>Cl (mEq/L)</td><td>106</td><td>–</td></tr><tr><td>HCO₃ (mEq/L)</td><td>18</td><td>–</td></tr><tr><td>Osmolality (mOsm/kg)</td><td>280</td><td>400</td></tr><tr><td>Albumin (g/dL)</td><td>4</td><td>0</td></tr></table>",
+  "s": [
+   "Calculate the corrected anion gap and interpret the result.",
+   "Calculate the transtubular potassium gradient (TTKG) and interpret the result.",
+   "Give the one diagnosis that best explains all of these laboratory results."
+  ]
+ }
+}

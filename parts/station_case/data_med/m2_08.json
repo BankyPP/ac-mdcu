@@ -1,0 +1,116 @@
+{
+ "XX|RoX|XX-Fever": {
+  "c": "A 26-year-old woman, a kindergarten teacher, comes to the emergency department because of fever for 3 days. Temperature is 39.2°C, blood pressure 110/72 mmHg, pulse rate 96/min and respiratory rate 18/min. She is alert and not pregnant. She is a simulated patient and will answer your questions. The examiner is observing.",
+  "s": [
+   "Take a history from this patient to find the cause of her fever.",
+   "Give three differential diagnoses, starting with the most likely one."
+  ]
+ },
+ "XX|RoX|XX-Stool": {
+  "c": "A 59-year-old man, a tailor, comes to the clinic because he has been passing bloody stools for 3 weeks. Blood pressure is 122/76 mmHg, pulse rate 86/min and temperature 36.7°C. He is a simulated patient and will answer your questions. The examiner is observing.",
+  "s": [
+   "Take a history from this patient about the bloody stools.",
+   "Give three differential diagnoses, based on the history you obtained."
+  ]
+ },
+ "XX|RoX|XX-Edema": {
+  "c": "A 38-year-old woman, a factory worker, comes to the clinic because of leg swelling for 2 weeks. Temperature is 36.6°C, blood pressure 128/80 mmHg, pulse rate 78/min and respiratory rate 16/min. She is a simulated patient and will answer your questions. The examiner is observing.",
+  "s": [
+   "Take a history from this patient to find the cause of her leg swelling.",
+   "Which organ system do you think is most likely involved? Give your reasons."
+  ]
+ },
+ "XX|RoX|XX-Hemoptysis": {
+  "c": "A 55-year-old man, a truck driver, comes to the clinic because of hemoptysis. He is alert and speaks in full sentences. Temperature is 36.8°C, blood pressure 130/82 mmHg, pulse rate 82/min, respiratory rate 18/min and SpO<sub>2</sub> 96% on room air. He is a simulated patient and will answer your questions. The examiner is observing.",
+  "s": [
+   "Take a history from this patient about his hemoptysis.",
+   "Give two differential diagnoses, based on the history you obtained."
+  ]
+ },
+ "XX|RoX|XX-Thyro": {
+  "c": "A 29-year-old woman, a hairdresser, has had thyrotoxicosis for 2 months, with palpitations, sweating and weight loss of 4 kg. She has had no fever, and her neck is not painful. Blood pressure is 128/66 mmHg and pulse rate 108/min. Physical examination shows a diffusely enlarged thyroid gland that is not tender. Laboratory tests show a low TSH and a high FT3.",
+  "s": [
+   "Give three differential diagnoses for this patient’s thyrotoxicosis.",
+   "Which investigation(s) would best distinguish between these diagnoses?"
+  ]
+ },
+ "XX|RoX|XX-Penis": {
+  "c": "A 34-year-old man comes to the clinic because of several small growths on his penis for 4 months. They are not painful and do not itch. His wife was recently told that her cervical screening test was abnormal. He has no urethral discharge, no ulcer and no enlarged groin lymph nodes, and his HIV test is negative. A photograph of the lesions is shown.",
+  "s": [
+   "Describe the skin lesions on this patient’s penis.",
+   "What is the most likely diagnosis?",
+   "What are two factors that increase the risk of malignancy in this area?"
+  ],
+  "alt": "องคชาต: ตุ่มนูนเล็ก 2–5 mm หลายตุ่มที่ลำองคชาต แต่ละตุ่มแยกกันและมีขอบเขตชัด สีน้ำตาลเข้มกว่าผิวรอบ ๆ ผิวบนขรุขระหนาแข็ง บางตุ่มขรุขระน้อย ไม่มีแผล",
+  "rx": {
+   "imgNote": [
+    [
+     " · ลายมือในสมุด: multiple discrete well-circumscribed hyperpigmented papules ที่ penis (ผู้จดไม่แน่ใจว่าเป็น penile wart หรือ bowenoid papulosis)",
+     ""
+    ]
+   ]
+  }
+ },
+ "XX|RoX|XX-ThyScan": {
+  "c": "A 36-year-old woman comes to the clinic because of palpitations, heat intolerance and weight loss of 6 kg over 4 months. Her eyes have looked more prominent than before. She is not pregnant or breastfeeding. Blood pressure is 136/68 mmHg and pulse rate 112/min, regular. FT4 is high and TSH is &lt;0.01 mIU/L. She has an imaging test of the neck 20 minutes after an intravenous injection of a tracer. The image is shown.",
+  "s": [
+   "What is the name of this test?",
+   "Describe the findings on this image.",
+   "What is the most likely diagnosis?",
+   "How would you treat this patient, and what else must be evaluated before you choose the definitive treatment?"
+  ],
+  "alt": "ภาพถ่ายด้านหน้าของคอ เห็นการกระจายของสารที่ฉีดเป็นเงาดำ: ต่อมรูปผีเสื้อกลางคอขนาดใหญ่กว่าปกติ เงาดำเข้มเท่ากันทั้งสองกลีบ · เงาของต่อมน้ำลายและพื้นหลังจางมากเมื่อเทียบกับต่อมกลางคอ · ในกลีบขวามีบริเวณกลมขนาด ~1.5 cm ที่ไม่มีเงาดำ",
+  "rx": {
+   "imgNote": [
+    [
+     " · ลายมือข้างโจทย์ในสมุด: diffuse homogeneous increased uptake at both lobes with focal decreased uptake at the right lobe (Graves w/ cold) — ข้อนี้ฝึกบรรยายภาพแบบนั้น",
+     ""
+    ]
+   ]
+  }
+ },
+ "XX|RoX|XX-Thyro2": {
+  "c": "A 30-year-old woman presents with palpitations and excessive sweating for 6 weeks. She has also become irritable and sleeps poorly. Blood pressure is 124/64 mmHg and pulse rate 110/min, and she has a fine tremor of both hands. On palpation of the neck, the thyroid gland is diffusely enlarged, with an estimated weight of about 30 g. Laboratory results show a high FT3 and a low TSH.",
+  "s": [
+   "Give three diseases that can cause this patient’s condition."
+  ]
+ },
+ "XX|RoX|XX-Sputum": {
+  "c": "A 54-year-old woman with diabetes was admitted for cellulitis of the right leg. On the sixth day of admission she became increasingly dyspneic, and her sputum changed from white to green. She required endotracheal intubation 2 hours ago. Temperature is 38.9°C, blood pressure 108/64 mmHg and pulse rate 122/min. The chest radiograph shows a new infiltrate in the left lower lung. A Gram-stained sputum specimen taken through the tube is shown.",
+  "s": [
+   "Describe this specimen, including its quality and what you see on the Gram stain.",
+   "What is the most likely diagnosis?"
+  ],
+  "rx": {
+   "imgNote": [
+    [
+     " · คาดว่าเป็น Gram stain ของเสมหะคุณภาพดี: PMN > 25/LPF, squamous epithelial cells < 10/LPF ± แบคทีเรีย",
+     ""
+    ]
+   ]
+  }
+ },
+ "XX|RoX|XX-Malaria": {
+  "c": "A 31-year-old man, a soldier who returned from a 3-week patrol in the forest on the Thai–Myanmar border 12 days ago, has had high fever with chills and headache for 6 days. Temperature is 39.6°C, blood pressure 106/64 mmHg and pulse rate 112/min. He is alert, with mildly yellow eyes, and the spleen is just palpable. His blood smear is shown.",
+  "s": [
+   "Explain all the findings on this blood smear, covering the red cells, the white cells and the platelets.",
+   "What is the most likely diagnosis, including the species of the organism?"
+  ]
+ },
+ "XX|RoX|XX-IDA": {
+  "c": "A 43-year-old woman comes to the clinic because of tiredness and dizziness on standing for 4 months. Her menstrual periods have been heavy for more than a year. No one in her family has anemia. Blood pressure is 112/68 mmHg and pulse rate 94/min. She has pale conjunctivae, and the liver and spleen are not palpable. Her hemoglobin is 7.6 g/dL. Her peripheral blood smear is shown.",
+  "s": [
+   "Describe the findings on this peripheral blood smear, covering the red cells, the white cells and the platelets.",
+   "What is the most likely diagnosis?"
+  ]
+ },
+ "MDCU69|RoD|1": {
+  "c": "A 30-year-old woman presents with palpitations, heat intolerance and weight loss for 2 months. Blood pressure is 132/68 mmHg. Thyroid function tests show high FT3, high FT4 and low TSH. She is a simulated patient. She will answer your questions and has given consent to be examined. The examiner is observing and will tell you the findings when you perform each step correctly.",
+  "s": [
+   "Take a focused history from this patient.",
+   "Examine this patient’s thyroid gland, eyes and hands, and report your findings.",
+   "How would you differentiate between the possible causes of hyperthyroidism in this patient?",
+   "What further investigations are appropriate to find the cause in this patient?"
+  ]
+ }
+}

@@ -1,0 +1,116 @@
+{
+ "MDCU72|RoB|4": {
+  "c": "A 4-year-old boy is brought to the outpatient clinic by his mother because of constipation for 3 months. This is their first visit to this hospital. He is drawing pictures at the nurses’ desk and looks well. The mother is a simulated mother and will answer your questions. The examiner is observing.",
+  "s": [
+   "Take a focused history from the mother about this child’s constipation.",
+   "Tell the examiner the most likely diagnosis, with the supporting reasons from the history."
+  ]
+ },
+ "MDCU72|RoB|5": {
+  "c": "A 5-year-old boy is referred to the pediatric clinic because a school health check found a heart murmur. He has no complaints, plays normally with his friends and is comfortable at rest. He is a simulated patient, and his mother is with him and has given consent for the examination. A stethoscope and blood pressure cuffs of different sizes are provided. The examiner is observing and will tell you the result of each step only after you have performed it.",
+  "s": [
+   "Perform a complete cardiovascular examination on this child, and tell the examiner what you are looking for at each step.",
+   [
+    "Summarize the findings of your cardiovascular examination.",
+    2,
+    1,
+    [
+     0,
+     1
+    ],
+    "เด็กชาย 5 ปี ไม่เขียว ชีพจรแขนขาเท่ากัน BP ปกติ <b>คลำ thrill และได้ยิน pansystolic murmur grade 4/6 ที่ LLSB</b> S2 ปกติ apex ไม่เลื่อน ไม่มี heave ไม่มีหัวใจวาย"
+   ],
+   [
+    "What is the most likely diagnosis, and what is the next step?",
+    2,
+    1,
+    [
+     2,
+     3
+    ],
+    "<b>small (restrictive) VSD</b> · ขั้นต่อไป <b>echocardiogram</b> ร่วมกับ EKG และ CXR แนะนำสุขภาพช่องปาก และส่งพบกุมารแพทย์โรคหัวใจ"
+   ]
+  ]
+ },
+ "MDCU72|RoB|6": {
+  "c": "A 4-year-old girl has had high fever, vomiting and right flank pain for 2 days. Temperature is 39.4°C, pulse rate 134/min and blood pressure 98/60 mmHg. There is marked tenderness at the right costovertebral angle. Urinalysis from a catheterized specimen shows leukocyte esterase 3+, nitrite positive and WBC 50–100/HPF. A photograph of her urine sediment is shown.",
+  "s": [
+   "Describe and name the finding in this urine sediment.",
+   "What is the most likely diagnosis?",
+   "List the laboratory and other investigations that you would send for this child."
+  ]
+ },
+ "MDCU72|RoB|7": {
+  "c": "A 3-year-old boy, previously healthy, has had high fever and cough for 3 days with rapid breathing since this morning. Temperature is 39.7°C, pulse rate 140/min, respiratory rate 48/min and SpO<sub>2</sub> 93% on room air. He looks tired, with mild subcostal retraction. Nobody else in the family is ill. The chest radiograph is shown.",
+  "s": [
+   "Describe the abnormal lesion on this chest radiograph, including its side and lobe.",
+   "Do you think this is pneumonia? If so, is it more likely to be bacterial or viral? Give your reasons."
+  ]
+ },
+ "MDCU72|RoB|8": {
+  "c": "A 3-month-old girl is brought to the hospital because she becomes blue when crying. She was born at term, and a murmur was heard at her 1-month visit, but she missed the appointment for further tests. SpO<sub>2</sub> is 82% on room air and does not improve with oxygen. Pulse rate is 146/min and respiratory rate 44/min. A harsh ejection systolic murmur is heard at the left upper sternal border with a single second heart sound. The chest radiograph is shown.",
+  "s": [
+   "Describe the abnormal findings on this chest radiograph.",
+   "What is the most likely diagnosis?",
+   "Name the dangerous complication that can occur suddenly in this condition, and state how you would manage it immediately."
+  ]
+ },
+ "MDCU72|RoB|9": {
+  "c": "A 7-year-old boy, weight 22 kg, had abrupt high fever and sore throat followed by a fine, rough red rash 7 days ago. There was no conjunctivitis, cough or runny nose. The fever and rash have now resolved. He has no drug allergy and has not been treated. The three pictures, showing his tongue and palate during the illness and his hands now, are shown.",
+  "s": [
+   "Describe the abnormal findings in each of the three pictures.",
+   "What is the most likely diagnosis?",
+   "What is the causative organism of this condition?",
+   "Which drug would you give to this child, and for how many days?"
+  ]
+ },
+ "MDCU72|RoB|10": {
+  "c": "A 7-year-old boy is brought to the pediatric clinic because he has had urine the color of meat washings for 2 days. His mother has noticed puffy eyelids in the morning. He has no underlying disease and has not taken any medication. He is alert and afebrile.",
+  "s": [
+   [
+    "What additional history would you obtain from this child and his mother?",
+    1,
+    2,
+    [
+     0,
+     1,
+     2,
+     3,
+     4
+    ],
+    "<b>ประวัติ</b>: (1) ลักษณะปัสสาวะ: สีแดงตลอดสาย มีลิ่มเลือดไหม แสบขัดหรือปวดบั้นเอวไหม (2) <b>เจ็บคอ 1–2 สัปดาห์ก่อน หรือแผลผิวหนังพุพอง 3–6 สัปดาห์ก่อน</b> (3) <b>บวม ปัสสาวะออกน้อย</b> (4) ปวดหัว ตามัว ชัก ซึม = ความดันสูง (5) เหนื่อย นอนราบไม่ได้ = น้ำเกิน (6) ผื่น ปวดข้อ ปวดท้อง ไข้เรื้อรัง ไอเป็นเลือด = IgA vasculitis, SLE, vasculitis (7) อาหารหรือยาที่ทำให้สีแดง อุบัติเหตุ ออกกำลังหนัก (8) <b>ครอบครัว</b>: โรคไต ปัสสาวะเป็นเลือด หูหนวก นิ่ว"
+   ],
+   [
+    "What additional physical examination would you perform on this child?",
+    1,
+    2,
+    [
+     5,
+     6,
+     7,
+     8
+    ],
+    "<b>ตรวจร่างกาย</b>: <b>BP เทียบตามอายุและความสูง</b>, น้ำหนัก, หนังตาและขาบวม, JVP, <b>crepitation ที่ปอด</b>, gallop, ตับโต, ascites, <b>แผลเป็น impetigo และคอ/ทอนซิล</b>, purpura malar rash ข้ออักเสบ, เคาะ CVA คลำก้อนที่ท้อง, ระดับความรู้สึกตัว"
+   ],
+   "Further assessment shows that he had impetigo on both legs 3 weeks ago. Blood pressure is 136/88 mmHg, and urinalysis shows protein 1+, RBC 50–100/HPF and RBC casts. What is the most likely diagnosis?",
+   "List the additional laboratory investigations you would send, with the expected results."
+  ]
+ },
+ "MDCU72|RoB|11": {
+  "c": "An 18-month-old girl, born at term, is brought by her mother for developmental screening. She has been healthy, and both parents work full-time while a nanny looks after her. The Denver II form has already been completed, and the age line has been drawn; you do not have to plot anything. One personal–social item is scored “F” and one language item is scored “F”; for both items, the age line crosses the shaded part of the bar (between the 75th and 90th percentiles). All other items crossed by or to the left of the age line are scored “P”. There is no “R”.",
+  "s": [
+   "How would you label each of the two failed items, and why?",
+   "What is the overall interpretation of this Denver II test, and what should be done next?",
+   "Give the mother four pieces of advice."
+  ]
+ },
+ "MDCU72|RoB|12": {
+  "c": "A newborn weighing 2,200 g was delivered at term 6 hours ago by a 41-year-old woman who had no prenatal screening. The newborn has microphthalmia, a scalp skin defect at the vertex and a heart murmur. Respiratory rate is 56/min and SpO<sub>2</sub> 92% on room air. Two pictures of this newborn are provided: the first picture (the face) is described below, and the second picture (the foot) is shown.",
+  "s": [
+   "Describe the abnormal findings in this newborn, using the appropriate medical terms.",
+   "What is the most likely diagnosis?",
+   "Which laboratory investigation confirms the diagnosis?"
+  ],
+  "alt": "รูปที่ 1 (ใบหน้าทารก ไม่ลงเว็บ): ภาพหน้าตรง ริมฝีปากบนขาดเป็นร่องจากขอบปากขึ้นไปถึงฐานรูจมูก สันจมูกเตี้ยและปีกจมูกกว้าง · รูปที่ 2: เท้าของทารกคนเดียวกัน ดูจากรูปที่ให้"
+ }
+}

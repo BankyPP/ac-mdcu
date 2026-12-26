@@ -1,0 +1,85 @@
+{
+ "MDCU72|RoD|4": {
+  "c": "A 27-year-old woman brings her 3-week-old infant, her first child, to the breastfeeding clinic. The infant was born at term and is exclusively breastfed. The mother is worried that the baby is not getting enough milk, and the grandmother wants to add formula. She looks tired and anxious. She is a simulated mother and will answer your questions. The examiner is observing.",
+  "s": [
+   "Take a focused history from the mother to assess whether her breast milk is adequate for this infant.",
+   "Counsel the mother about feeding her infant and about the grandmother’s wish, and answer her questions."
+  ]
+ },
+ "MDCU72|RoD|5": {
+  "c": "An 8-year-old boy was admitted after 2 days of high fever and was diagnosed with dengue hemorrhagic fever. Today he has gastrointestinal bleeding and low blood pressure. The team is resuscitating him, and he must be transferred to the intensive care unit (ICU) for close monitoring. His mother, who has stayed with him alone since admission, is waiting in the family room and does not know about the transfer. She is a simulated mother, and the examiner is observing.",
+  "s": [
+   "Break the news of her son’s condition and the need for ICU transfer to this mother, and answer her questions."
+  ]
+ },
+ "MDCU72|RoD|6": {
+  "c": "A 6-week-old girl is brought to the clinic by her parents because of a rash on the face, scalp and neck for 2 weeks. She was born at term and is breastfed. She feeds and sleeps well and does not seem itchy. She is afebrile, and there is no family history of allergy. Two photographs were taken: the one of the area behind the ear and the neck is shown, and the one of the face is described below.",
+  "s": [
+   "Describe the skin lesions found in this infant, including their distribution.",
+   "What is the most likely diagnosis? Give the reasons that support it."
+  ],
+  "alt": "ภาพที่แสดง: บริเวณหลังหูขวาและต้นคอของทารก ให้อ่านผื่นจากรูป · ภาพใบหน้าในข้อสอบเดิมไม่ลงเว็บ (บรรยายแทนรูป): ผิวแก้ม คาง และรอบปากสีแดง ขอบค่อย ๆ จางไปกับผิวปกติ มีแผ่นขุยและคราบแห้งสีเหลืองเป็นมันเกาะอยู่ · หนังศีรษะมีแผ่นขุยสีเหลืองแบบเดียวกัน"
+ },
+ "MDCU72|RoD|7": {
+  "c": "A 2-month-old boy is brought to the hospital because of jaundice and pale stools. His birth weight was 4,000 g. He is breastfed, active and afebrile. The liver is palpable 1.5 cm below the right costal margin (liver span 8 cm), and the spleen is not palpable. Laboratory results: total bilirubin 15 mg/dL, direct bilirubin 10 mg/dL, AST 260 U/L, ALT 200 U/L and ALP 450 U/L. On ultrasound, the gallbladder is not seen.",
+  "s": [
+   "List the important problems of this infant.",
+   "What is the most likely diagnosis?",
+   "What further investigations would you order for this infant?",
+   "Name two long-term problems that may occur in this infant."
+  ]
+ },
+ "MDCU72|RoD|8": {
+  "c": "A 6-year-old girl is brought to the clinic by her mother because she has scratched her bottom at night and slept poorly for 3 weeks. She is otherwise healthy and is growing normally. She shares a bed with her younger brother, and several of her classmates have the same symptom. A specimen is collected from her, and the eggs found under the microscope are shown.",
+  "s": [
+   "Which parasite do these eggs belong to? Give the features that identify them.",
+   "Describe how the specimen is collected and examined to detect this parasite.",
+   [
+    "What treatment would you give for this infection?",
+    3,
+    2,
+    [
+     0,
+     1,
+     2
+    ],
+    "<b>ยา</b>: <b>albendazole 400 mg กินครั้งเดียว ซ้ำอีกครั้งใน 2 สัปดาห์</b> (อายุ &lt; 2 ปี 200 mg) · ทางเลือก: mebendazole 100 mg ครั้งเดียวซ้ำ 2 สัปดาห์ หรือ pyrantel pamoate 11 mg/kg (สูงสุด 1 g) ซ้ำ 2 สัปดาห์ · <b>รักษาทุกคนในบ้านพร้อมกัน</b>แม้ไม่มีอาการ"
+   ],
+   [
+    "What advice would you give to this child and her family to prevent reinfection?",
+    3,
+    2,
+    [
+     3
+    ],
+    "<b>คำแนะนำ</b>: <b>ล้างมือ</b>ด้วยสบู่หลังเข้าห้องน้ำและก่อนกิน · <b>ตัดเล็บสั้น</b> ไม่อมนิ้ว ไม่กัดเล็บ ไม่เกาก้น · <b>อาบน้ำล้างก้นตอนเช้า</b> เปลี่ยนกางเกงในทุกวัน · <b>ซักผ้าปูที่นอน ชุดนอน ของเล่นด้วยน้ำร้อนหรือตากแดด</b> ไม่สะบัดผ้า · ไปโรงเรียนได้ · “น้องไม่ได้สกปรกนะคะ/ครับ โรคนี้พบบ่อยในเด็กวัยเรียนและรักษาหาย” · กลับมาเมื่อยังคันหลังยาครั้งที่สอง ปวดท้องน้อย ตกขาว หรือปัสสาวะแสบ"
+   ]
+  ],
+  "alt": "ภาพกล้องจุลทรรศน์ของไข่พยาธิหลายฟอง ให้ดูรูปร่าง เปลือก และสิ่งที่อยู่ภายในไข่จากรูป",
+  "rx": {
+   "notes": [
+    [
+     "เว็บไม่ได้เติมข้อมูลในโจทย์",
+     "เว็บเติมประวัติผู้ป่วยให้เป็นเคส"
+    ]
+   ]
+  }
+ },
+ "MDCU72|RoD|9": {
+  "c": "An 8-month-old boy is brought to the emergency department because of high fever since yesterday, drowsiness and one generalized seizure 2 hours ago. He has been refusing feeds. Temperature is 39.8°C, pulse rate 164/min, respiratory rate 42/min and capillary refill less than 2 seconds. The anterior fontanelle is 1 × 2 cm and bulging, and Brudzinski sign is positive. He moves all four limbs equally, and no rash is seen.",
+  "s": [
+   "What is the most likely diagnosis?",
+   "Give the reasons that support your diagnosis.",
+   "What are the important laboratory investigations for this infant?"
+  ]
+ },
+ "MDCU72|RoD|10": {
+  "c": "A 6-year-old girl has had fever, sore throat and a rash for 2 days. The rash feels rough when touched. Temperature is 39.1°C, pulse rate 122/min and respiratory rate 24/min. Her eyes are not red, and she has no cough or runny nose. She has no history of drug allergy and has not taken any medication except paracetamol. Photographs of her tongue, throat, arms and back are shown.",
+  "s": [
+   "Describe the abnormal findings in each of these photographs, together with the texture of the rash.",
+   "What is the most likely diagnosis?",
+   "Which drug would you use to treat this child, and for how many days?"
+  ],
+  "alt": "4 ภาพ เรียงตามลำดับ: (1) ลิ้น (2) เพดานปากและคอหอย (3) แขนทั้งสองข้าง (4) หลัง ให้อ่านความผิดปกติจากรูป"
+ }
+}

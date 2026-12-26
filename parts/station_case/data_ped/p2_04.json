@@ -1,0 +1,232 @@
+{
+ "MDCU74|RoB|6": {
+  "c": "A 2-year-old boy is brought to the emergency department by his mother because he had a seizure 1 hour ago. The seizure lasted 3 and a half minutes. He is now awake in his mother’s arms. The nurse has recorded an oxygen saturation of 98% on room air. His mother (a simulated parent) is in the room and will answer your questions. The examiner is observing.",
+  "s": [
+   "Take a focused history from the mother about this child’s seizure.",
+   "In the last 30 seconds, tell the examiner your diagnosis, including the type, with the supporting reasons."
+  ]
+ },
+ "MDCU74|RoB|7": {
+  "c": "A 6-year-old boy needs a tuberculin skin test (TST, Mantoux method) because his grandfather, who lives in the same house, has just been diagnosed with smear-positive pulmonary tuberculosis. The boy is well, with no cough, fever or weight loss. He received BCG at birth, and he has no drug allergy. An arm model representing this patient and a tray with the equipment for the test are provided. His mother is with him. A picture of the reaction on his forearm at the return visit is shown for the later questions. The examiner is observing.",
+  "s": [
+   "Perform the tuberculin skin test for this patient on the arm model.",
+   [
+    "At how many hours after the injection is this test read?",
+    2,
+    1,
+    [
+     0
+    ],
+    "อ่านที่ <b>48–72 ชั่วโมง</b> หลังฉีด"
+   ],
+   [
+    "Which part of the reaction is measured, and in which direction?",
+    2,
+    1,
+    [
+     1,
+     2
+    ],
+    "วัดเฉพาะ<b>รอยนูนแข็ง (induration) ไม่วัดรอยแดง (erythema)</b> · วัดเส้นผ่านศูนย์กลาง<b>ตามขวาง ตั้งฉากกับแนวยาวของแขน</b> หน่วยเป็น mm · คลำหาขอบนูนด้วยปลายนิ้วหรือลากปากกาเข้าหาจนสะดุดขอบ (ballpoint method) · ไม่นูนให้บันทึก <b>0 mm</b> ไม่ใช่ “negative”"
+   ],
+   [
+    "Interpret the result of this child’s test.",
+    3,
+    1,
+    [
+     0
+    ],
+    "Induration <b>15 mm = positive</b> → มี <b>การติดเชื้อวัณโรค (TB infection)</b> ยังไม่แปลว่าป่วยเป็นวัณโรค"
+   ],
+   [
+    "What are the next steps in the management of this child and his household?",
+    3,
+    1,
+    [
+     1,
+     2
+    ],
+    "<b>ขั้นต่อไป</b>: ซักอาการ (ไอเรื้อรัง ไข้ น้ำหนักลด) ตรวจร่างกาย ต่อมน้ำเหลือง และ <b>chest X-ray</b> (PA + lateral)<br>• ผิดปกติหรือมีอาการ → เก็บ sputum/gastric aspirate ส่ง AFB, Xpert, culture และรักษา <b>active TB</b><br>• ปกติทั้งหมด → <b>TB preventive treatment (TPT)</b> เช่น 3HR หรือ 3HP · ตรวจ HIV · ตรวจคนในบ้านทุกคน"
+   ]
+  ],
+  "alt": "ภาพแขนท่อนล่างด้านในของเด็ก: มีตุ่มนูนสีแดงรูปไข่ กว้าง 15 mm เมื่อวางไม้บรรทัดใสขวางแขน รอบตุ่มมีผิวแดงเรียบแผ่ออกไป กว้างรวมราว 25 mm · ไม่มีตุ่มน้ำ แผล หรือเนื้อตาย"
+ },
+ "MDCU74|RoB|8": {
+  "c": "A 22-month-old girl, born at term, is brought for developmental screening at the well-child clinic. She has a Denver II form. The personal-social and language sectors are already marked: every item to the left of the age line is passed, and “brush teeth with help” is marked NO. You must mark the fine motor and gross motor sectors from the observations given below.<table><tr><th>Item</th><th>Position of the age line</th><th>Observation</th></tr><tr><td>A. Tower of 2 cubes</td><td>right of the whole bar</td><td>does it</td></tr><tr><td>B. Tower of 4 cubes</td><td>in the 75–90% part</td><td>does it</td></tr><tr><td>C. Tower of 6 cubes</td><td>in the 25–75% part</td><td>cannot do it after 3 trials</td></tr><tr><td>D. Runs</td><td>right of the whole bar</td><td>does it</td></tr><tr><td>E. Kicks ball forward</td><td>in the 75–90% part</td><td>cannot do it after 3 trials</td></tr><tr><td>F. Throws ball overhand</td><td>in the 25–75% part</td><td>does it</td></tr><tr><td>G. Broad jump</td><td>left of the whole bar</td><td>refuses</td></tr></table>",
+  "s": [
+   "Mark each item A–G (P, F, NO or R), and write “caution” or “delay” where it applies.",
+   "What is the interpretation of this Denver II test?",
+   "Give the reasons for your interpretation."
+  ]
+ },
+ "MDCU74|RoB|9": {
+  "c": "A 7-year-old boy is brought to the clinic with fever and sore throat for 2 days, followed by a rash that feels rough to touch since this morning. He has no cough, runny nose or red eyes. Two classmates have had a sore throat this week. He weighs 23 kg and has no drug allergy. Temperature is 38.9°C and pulse rate is 118/min. The anterior cervical nodes are tender. Four photographs are shown: his tongue, throat, arms and back.",
+  "s": [
+   [
+    "Describe the abnormal findings in each of the four photographs.",
+    1,
+    4,
+    [
+     0,
+     1,
+     2
+    ],
+    "<b>ลิ้น</b>: แดงสด ปุ่ม papillae นูนเด่น = <b>strawberry tongue</b><br>• <b>คอ</b>: คอหอยและ tonsil แดงบวม มี<b>จุดเลือดออกที่เพดานอ่อน (palatal petechiae)</b><br>• <b>แขน</b>: <b>diffuse erythema</b> ทั้งสองข้าง<br>• <b>หลัง</b>: <b>fine erythematous papules</b> จำนวนมาก บางส่วนรวมกัน คลำสาก = <b>sandpaper rash</b>"
+   ],
+   [
+    "What is the most likely diagnosis, including the causative organism?",
+    1,
+    2,
+    [
+     3,
+     4
+    ],
+    "<b>Dx: Scarlet fever</b> จาก group A β-hemolytic <i>Streptococcus</i> (<i>S. pyogenes</i>)"
+   ],
+   "How would you treat this patient? Give the name of the drug and the duration of treatment."
+  ]
+ },
+ "MDCU74|RoB|10": {
+  "c": "A 1-month-old girl is brought for her first well-baby visit. She was born at 38 weeks of gestation, weighing 2,650 g, and passed meconium on the first day. She sucks weakly and sleeps through feeding times. Her heart rate is 142/min, and she is not cyanotic. Her 32-year-old mother says this is her first child, and she plans to have another baby soon. Photographs of the infant are shown.",
+  "s": [
+   "Describe the abnormal features seen in this infant.",
+   "What further investigations would you send for this infant?",
+   "Advise the mother about the risk of recurrence in her next pregnancy."
+  ]
+ },
+ "MDCU74|RoB|11": {
+  "c": "A 3-year-old boy, body weight 14 kg, has had fever and vomiting for 2 days and neck stiffness since this morning. He is alert. Temperature is 39.1°C, pulse rate 126/min, respiratory rate 28/min and blood pressure 94/58 mmHg. There are no focal neurological signs, and his skin over the back is normal. His platelet count is 280,000/mm<sup>3</sup>. His mother has given consent for cerebrospinal fluid collection. A child model for lumbar puncture, a sterile set and an assistant are provided. The examiner is observing.",
+  "s": [
+   "Demonstrate a lumbar puncture for this patient on the model, speaking each step aloud.",
+   [
+    "Which contraindications must be checked before this procedure?",
+    2,
+    1.5,
+    [
+     0,
+     1
+    ],
+    "<b>ข้อห้าม</b>: <b>signs of increased ICP</b> (ซึมมาก GCS ต่ำ, pupil ผิดปกติ, papilledema, Cushing triad, focal deficit) · <b>hemodynamic/respiratory instability</b> · <b>เลือดออกง่าย</b> (platelet &lt; 50,000 หรือ INR สูง) · <b>ติดเชื้อที่ผิวหนังตรงจุดเจาะ</b> · spinal anomaly → <b>เลื่อน LP แต่ห้ามเลื่อน antibiotic</b>"
+   ],
+   [
+    "Which tests would you send on the cerebrospinal fluid (CSF)?",
+    2,
+    1.5,
+    [
+     2,
+     3
+    ],
+    "<b>ส่งตรวจ</b>: ขวด 1 <b>Gram stain + culture</b> · ขวด 2 <b>protein, glucose</b> คู่กับ blood glucose · ขวด 3 <b>cell count + differential</b> · ขวด 4 เก็บสำรอง: PCR (HSV, enterovirus), latex/multiplex, AFB/Xpert, India ink ตามอาการ"
+   ]
+  ]
+ },
+ "MDCU74|RoB|12": {
+  "c": "A 7-year-old boy is brought to the outpatient clinic because his urine has looked like water used to wash meat for 2 days. He has no fever today. Urinalysis shows protein 2+, RBC &gt; 100/HPF, WBC 5–10/HPF and RBC casts. The nurse is about to take his vital signs, and his father is with him.",
+  "s": [
+   [
+    "What additional history would you take from this patient and his father?",
+    1,
+    2,
+    [
+     0,
+     1,
+     2,
+     3
+    ],
+    "<b>ประวัติ</b><br>• <b>เจ็บคอ/ไข้ 1–2 สัปดาห์ก่อน หรือแผลผิวหนัง (impetigo) 3–6 สัปดาห์ก่อน</b><br>• <b>บวม</b>รอบตาตอนเช้า ขาบวม น้ำหนักขึ้น · <b>ปัสสาวะน้อยลง</b> ฟองมาก สีแดงตลอดสายหรือไม่ มีลิ่มเลือดไหม<br>• <b>ปวดหัว ตามัว ชัก ซึม</b> (hypertensive encephalopathy) · <b>เหนื่อย นอนราบไม่ได้</b> (volume overload)<br>• แยกโรค: ผื่นที่ขา ปวดข้อ ปวดท้อง (HSP/IgA vasculitis), ผื่นหน้า ผมร่วง (SLE), ปัสสาวะแดงพร้อมเป็นหวัด (IgA nephropathy), ปัสสาวะแสบ ปวดเอว (UTI/stone), อุบัติเหตุ ยา อาหารสีแดง<br>• ครอบครัวเป็นโรคไต หูหนวก (Alport) เลือดออกง่าย"
+   ],
+   [
+    "What physical examination would you perform on this patient?",
+    1,
+    2,
+    [
+     4,
+     5,
+     6,
+     7
+    ],
+    "<b>ตรวจร่างกาย</b><br>• <b>BP เทียบอายุ เพศ ส่วนสูง</b>, HR, RR, SpO<sub>2</sub>, <b>น้ำหนัก</b><br>• <b>บวม</b>ที่ตา ขา ท้อง · neck vein engorgement, <b>lung crackles</b>, gallop, ตับโต<br>• <b>คอ tonsil และรอยแผลผิวหนัง</b> · ผื่น purpura ข้อบวม malar rash<br>• คลำไต เคาะ CVA · ความรู้สึกตัว fundi"
+   ],
+   "What further investigations would you send for this patient?",
+   "What is the most likely diagnosis?"
+  ]
+ },
+ "MDCU74|RoB|13": {
+  "c": "A 2-year-old boy is brought by his grandmother because he looks pale. He is otherwise well. He drinks a lot of cow’s milk and eats little meat. He has no jaundice, and the liver and spleen are not palpable. CBC shows Hb 7.4 g/dL, RBC 3.8 × 10<sup>6</sup>/mm<sup>3</sup>, MCV 62 fL, RDW 21%, WBC 8,000/mm<sup>3</sup> and platelets 480,000/mm<sup>3</sup>. His peripheral blood smear is shown.",
+  "s": [
+   "Describe the findings on this peripheral blood smear.",
+   "Two diagnoses are being considered: thalassemia and iron deficiency anemia. Which is more likely in this patient, and why?",
+   "Which test would you send to confirm the diagnosis?"
+  ]
+ },
+ "MDCU74|RoB|14": {
+  "c": "A 7-week-old boy, born at term, is brought by his mother because he has been jaundiced since the third week of life. His stools are pale and his urine is dark. He feeds well and has no fever. The liver is firm and palpable 4 cm below the right costal margin. Total bilirubin is 9.8 mg/dL and direct bilirubin is 6.9 mg/dL. On abdominal ultrasound after a 4-hour fast, the gallbladder is not seen.",
+  "s": [
+   "List the abnormal findings in this infant from the history, physical examination and investigations.",
+   "What is the most likely diagnosis?",
+   "Which investigation would you send to establish the definitive diagnosis?",
+   "Give 2 complications of this disease."
+  ]
+ },
+ "MDCU74|RoB|15": {
+  "c": "A healthy 14-year-old boy is brought by his parents because he is shorter than his classmates. His height is 144 cm (below the 3rd percentile), and he has grown 5 cm every year since the age of 9 years. His father’s height is 170 cm, and his mother’s height is 157 cm. His mother had her first menstruation at 15 years. Testicular volume is 3 mL on both sides, and he has no pubic hair. His body proportions are normal. His bone age is 11.5 years. His growth chart is provided.",
+  "s": [
+   [
+    "Calculate the midparental height of this boy.",
+    1,
+    1,
+    [
+     0
+    ],
+    "<b>Midparental height (MPH) ชาย = (170 + 157 + 13)/2 = 170 cm</b> (ช่วงเป้าหมาย ± 8.5 cm ≈ 161.5–178.5 cm)"
+   ],
+   [
+    "Interpret this boy’s growth chart, including the height velocity and the height for bone age.",
+    1,
+    3,
+    [
+     1,
+     2,
+     3
+    ],
+    "<b>Growth chart</b>: ส่วนสูง <b>ต่ำกว่า P3</b> แต่ <b>height velocity 5 cm/ปี ปกติและคงที่</b> สำหรับเด็กก่อนวัยหนุ่มสาว · ลงส่วนสูงที่<b>อายุกระดูก 11.5 ปี</b> แล้วกลับเข้าช่วงปกติ · ศักยภาพจากพ่อแม่ปกติ"
+   ],
+   "What is the most likely diagnosis? Give the supporting reasons.",
+   "How would you advise this boy and his family?"
+  ],
+  "alt": "กราฟส่วนสูงตามอายุของเด็กชาย: จุดกลมที่ 9 ปี 119 cm, 10 ปี 124 cm, 11 ปี 129 cm, 12 ปี 134 cm, 13 ปี 139 cm และ 14 ปี 144 cm · จุดกลมทุกจุดอยู่ใต้เส้น P3 · จุดรูปสามเหลี่ยมลงส่วนสูง 144 cm ไว้ที่อายุกระดูก 11.5 ปี อยู่เหนือเส้น P3 และใต้เส้น P97"
+ },
+ "MDCU74|RoB|16": {
+  "c": "An 8-month-old boy, body weight 8 kg, has been irritable and feeding poorly for 3 hours. He was well yesterday and takes no medicine. He is alert. Capillary refill is less than 2 seconds, blood pressure is 88/54 mmHg, and oxygen saturation is 98% on room air. There is no fever, and the lungs are clear. His rhythm strip, recorded at 25 mm/s, is shown.",
+  "s": [
+   [
+    "Read this EKG, including the rate, rhythm, P waves and QRS complexes.",
+    1,
+    2,
+    [
+     1,
+     2,
+     3
+    ],
+    "<b>Rate</b>: R–R ราว 5.4 ช่องเล็ก = 1,500/5.4 ≈ <b>280/min</b><br>• <b>Rhythm</b>: <b>regular</b> R–R เท่ากันทุก beat<br>• <b>QRS แคบ (narrow)</b><br>• <b>ไม่เห็น P wave ชัดก่อน QRS</b> คลื่นนูนก่อน QRS คือ T wave ของ beat ก่อนหน้า"
+   ],
+   [
+    "What is the diagnosis, including the hemodynamic status of this patient?",
+    1,
+    2,
+    [
+     0
+    ],
+    "<b>Dx: Supraventricular tachycardia (SVT)</b> ขณะนี้ <b>hemodynamically stable</b>"
+   ],
+   "How would you treat this patient, in the correct sequence? Give the name of the drug, the dose and the method of administration."
+  ]
+ },
+ "MDCU67|RoA|Kan 1": {
+  "c": "A preterm boy born at 29 weeks of gestation develops grunting, chest wall retraction and cyanosis within the first hour of life. His birth weight is 1,200 g. His mother went into labor suddenly and received no corticosteroid before delivery. Her membranes ruptured at delivery, and she had no fever. The baby’s respiratory rate is 78/min, and his oxygen saturation is 82% on room air. His chest radiograph is shown.",
+  "s": [
+   "What is the most likely diagnosis?",
+   "Give the radiographic reasons for your diagnosis."
+  ]
+ }
+}

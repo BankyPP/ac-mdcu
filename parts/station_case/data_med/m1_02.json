@@ -1,0 +1,85 @@
+{
+ "MDCU78|RoB|3": {
+  "c": "A 56-year-old woman has had repeated short episodes of spinning vertigo for 3 days. Each episode comes on when she turns over in bed or looks up, and it stops within 1 minute. She has no hearing loss, tinnitus or headache. Brief examination shows no nystagmus at rest, full extraocular movements, motor power grade V in all limbs and intact sensation. She has agreed to further examination. The examiner is observing.",
+  "s": [
+   "Demonstrate the examination of the important cerebellar signs in this patient.",
+   "What is your provisional diagnosis, assuming that the examination you have just performed is normal?"
+  ]
+ },
+ "MDCU78|RoB|4": {
+  "c": "A 23-year-old man has passed red-brown urine since this morning. Two days ago he took tablets from a friend for a sore throat, and he now feels weak. He has no flank pain, dysuria or muscle pain. Temperature is 37.2°C, pulse rate 104/min and blood pressure 116/70 mmHg. He looks pale. Microscopic urinalysis shows no red blood cells. The appearance of his urine, before and after centrifugation, and of his serum is shown.",
+  "s": [
+   "Describe and interpret the findings in this picture.",
+   "Name one condition or disease suggested by these findings."
+  ]
+ },
+ "MDCU78|RoB|5": {
+  "c": "A 61-year-old man has had burning pain and redness around his left ear for 6 days. He had no injury or insect bite. He has type 2 diabetes mellitus and has been sleeping poorly because of the pain. Temperature is 37.3°C, and his other vital signs are normal. The lesion is shown.",
+  "s": [
+   "Describe the skin lesion shown in this photograph.",
+   "What is the most likely diagnosis?",
+   "What else would you examine in this patient apart from the skin?"
+  ],
+  "img": [
+   "mo78b_5q"
+  ],
+  "kimg": [
+   "mo78b_5"
+  ]
+ },
+ "MDCU78|RoB|6": {
+  "c": "A 20-year-old man with underlying HIV infection has had fever and generalized headache for 10 days. The headache is worst just after waking up, and he has now become drowsy. He is not taking any antiretroviral drug. Temperature is 38.3°C and blood pressure 126/78 mmHg. There is no focal weakness. Lumbar puncture is performed, and the cerebrospinal fluid findings are shown (picture 1 on the left, picture 2 on the right).",
+  "s": [
+   "Name the stains used in pictures 1 and 2, respectively.",
+   "Name the one species of organism that is most likely to be the cause.",
+   "What antimicrobial treatment would you give this patient?"
+  ]
+ },
+ "MDCU78|RoB|7": {
+  "c": "A 68-year-old man with atrial fibrillation who stopped taking his anticoagulant is found on the floor of his bedroom. He was last seen well 18 hours ago. He is drowsy, looks constantly to the right, and cannot move his left arm or leg. Blood pressure is 172/96 mmHg and capillary glucose 118 mg/dL. A non-contrast CT scan of the brain is shown.",
+  "s": [
+   "Describe the abnormal findings on this CT scan.",
+   "What is the diagnosis, including the side and the vascular territory?"
+  ],
+  "rx": {
+   "interp": [
+    [
+     "มีแต่ภาพ non-contrast CT ไม่มีประวัติ เห็น",
+     "ชาย 68 ปี ซึม แขนขาซ้ายไม่ขยับ ภาพ non-contrast CT เห็น"
+    ]
+   ]
+  }
+ },
+ "MDCU78|RoB|8": {
+  "c": "A 25-year-old woman, tall and thin, felt a sudden sharp pain in her chest while working at her desk 3 hours ago. She now feels slightly breathless when she climbs stairs. She has no fever, cough or previous lung disease. Blood pressure is 114/72 mmHg, pulse rate 92/min, respiratory rate 20/min and SpO<sub>2</sub> 96% on room air. Her chest radiograph is shown.",
+  "s": [
+   "Describe this chest radiograph in a systematic manner.",
+   "What is the diagnosis, including the side involved?"
+  ]
+ },
+ "MDCU78|RoB|9": {
+  "c": "A 59-year-old man who smokes has had severe pressure-like chest pain for 90 minutes, spreading to his left arm. He is pale and sweating. Blood pressure is 104/68 mmHg, pulse rate 90/min, respiratory rate 22/min and SpO<sub>2</sub> 95% on room air. There is no murmur, and the lungs are clear. A 12-lead EKG is obtained and is shown.",
+  "s": [
+   "Describe this EKG in a systematic manner.",
+   [
+    "What is your complete EKG diagnosis? State every abnormality present.",
+    2,
+    1,
+    [
+     0
+    ],
+    "<b>Acute (anterior) STEMI with RBBB and right axis deviation</b>"
+   ],
+   [
+    "What is the clinical significance of this combination of EKG findings?",
+    2,
+    1,
+    [
+     1
+    ],
+    "RBBB + RAD (ไม่มีสาเหตุ RAD อื่น เช่น RVH) = <b>bifascicular block (RBBB + left posterior fascicular block)</b> → บ่งชี้ infarct ของ conduction system กว้าง (มักจาก <b>proximal LAD</b>) <b>เสี่ยงเกิด complete heart block</b> และพยากรณ์แย่ → รีบ reperfusion (primary PCI) + เตรียม pacing"
+   ]
+  ],
+  "alt": "EKG 12 lead: P wave หน้า QRS ทุกตัว อัตรา ~90/min สม่ำเสมอ · lead I เป็นลบเด่น (S ลึก) aVF บวก · QRS กว้าง ~130 ms: V1 เป็น rsR' และ V6/lead I มี S wave กว้างหนา · ST ยกขึ้น 2–4 mm ที่ V1–V4"
+ }
+}

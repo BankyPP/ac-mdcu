@@ -1,0 +1,174 @@
+{
+ "MEQ:short ans รวม||16": {
+  "c": "A 23-year-old woman, G1P0, had suction curettage today for a molar pregnancy. Before the procedure, her uterus was larger than expected for dates and her serum β-hCG was 186,000 mIU/mL. The procedure was uncomplicated. She now has minimal vaginal bleeding, and her vital signs are normal. She wants to become pregnant again soon and asks what she needs to do after leaving the hospital.",
+  "s": [
+   "How should this patient be followed up after suction curettage for a molar pregnancy?"
+  ]
+ },
+ "MEQ:short ans รวม||17": {
+  "c": "A male newborn weighing 3,150 g has just been delivered vaginally at 39 weeks of gestation. His mother is a healthy 28-year-old woman whose pregnancy and labor were uncomplicated. He has been dried and placed under a radiant warmer, and the nurse has started the timer. She asks you to give him an Apgar score.",
+  "s": [
+   "What is the Apgar score? Explain what it assesses, when it is given and how it is scored."
+  ]
+ },
+ "MEQ:short ans รวม||18": {
+  "c": "A female newborn is delivered by cesarean section at 39 weeks of gestation because labor did not progress. Her birth weight is 4,350 g, which is above the 90th percentile for her gestational age. She is active and pink. You are asked to review her mother’s antenatal record to find out why the baby is so large.",
+  "s": [
+   "List 5 causes of or risk factors for a large-for-gestational-age fetus or newborn."
+  ]
+ },
+ "MEQ:short ans รวม||19": {
+  "c": "A 22-year-old woman, G1P0 at 9 weeks of gestation by ultrasound, comes to the clinic and requests termination of her pregnancy. She has received counseling, and she meets the legal requirements for termination in Thailand. She has no underlying disease, and her vital signs are normal. She asks which methods doctors can use.",
+  "s": [
+   "List 5 methods for termination of pregnancy."
+  ]
+ },
+ "MEQ:short ans รวม||20": {
+  "c": "A 32-year-old woman comes to the clinic to discuss contraception, and you are recording her obstetric history. She is not pregnant now. In her first pregnancy, she delivered twins by cesarean section at 32 weeks of gestation. Her second pregnancy ended in abortion at 8 weeks. Her third pregnancy was an ectopic pregnancy. Her fourth pregnancy was delivered at term, with a birth weight of 3,200 g. All of the children she delivered are alive and healthy.",
+  "s": [
+   "Write the parity (Para) of this patient using the four-digit system."
+  ],
+  "rx": {
+   "opinion": [
+    [
+     "เงื่อนไขเดียวคือไม่ได้บอกว่าลูกทุกคนยังมีชีวิต จึงถือว่ามีชีวิต",
+     "ไฟล์เดิมไม่ได้บอกว่าลูกทุกคนยังมีชีวิต เคสจึงระบุไว้ให้ชัด"
+    ]
+   ]
+  }
+ },
+ "MEQ:short ans รวม||21": {
+  "c": "A 27-year-old woman, G2P1 at 38 weeks of gestation, comes to the labor room because clear fluid has been leaking from her vagina for 3 hours. She has no contractions. Sterile speculum examination confirms premature rupture of membranes. The fetal heart rate is 148/min. She asks whether anything in her history could have caused this.",
+  "s": [
+   "List 5 risk factors for premature rupture of membranes (PROM)."
+  ]
+ },
+ "MEQ:short ans รวม||22": {
+  "c": "A 21-year-old woman at 30 weeks of gestation is admitted with regular uterine contractions every 5 minutes for 3 hours. Her membranes are intact, and there is no bleeding. The cervix is 2 cm dilated and 80% effaced. Preterm labor is diagnosed. While the nurse prepares her medication, you take a history to identify her risk factors.",
+  "s": [
+   "List at least 5 risk factors for preterm labor."
+  ],
+  "rx": {
+   "interp": [
+    [
+     "โจทย์ไม่ได้กำหนดจำนวน",
+     "ไฟล์ไม่ได้กำหนดจำนวน"
+    ]
+   ]
+  }
+ },
+ "MEQ:short ans รวม||23": {
+  "c": "A 30-year-old woman, G1P0 at 18 weeks of gestation, has a routine urine culture that grows group B streptococcus at more than 100,000 CFU/mL. She has no urinary symptoms, fever or drug allergy. You plan to treat her with oral amoxicillin. She is worried that the drug may harm her baby and asks how it is classified for use in pregnancy.",
+  "s": [
+   [
+    "In which US FDA pregnancy category is amoxicillin?",
+    1,
+    1,
+    [
+     0
+    ],
+    "Amoxicillin = <b>Category B</b>"
+   ],
+   [
+    "What does this US FDA pregnancy category mean?",
+    1,
+    1,
+    [
+     1
+    ],
+    "Category B — animal reproduction studies <b>ไม่พบ</b>ความเสี่ยงต่อทารก แต่<b>ไม่มี adequate, well-controlled study ในหญิงตั้งครรภ์</b> หรือ animal studies พบ adverse effect แต่ study ที่ดีในคน<b>ไม่พบ</b>ความเสี่ยง"
+   ]
+  ]
+ },
+ "MEQ:short ans รวม||24": {
+  "c": "A 26-year-old woman, G1P0 at 20 weeks of gestation, has a routine ultrasound examination. It shows a single live fetus with normal anatomy and a normal amount of amniotic fluid. She looks at the black area around the baby on the screen and asks you where this fluid comes from.",
+  "s": [
+   "Where does amniotic fluid come from? Describe its sources during pregnancy."
+  ]
+ },
+ "MEQ:short ans รวม||25": {
+  "c": "A 34-year-old woman, G2P1 at 14 weeks of gestation, brings a medicine that another clinic prescribed for her. She has not taken it yet, because the leaflet states that it is “US FDA pregnancy category C.” She asks you what this means before she decides whether to use it.",
+  "s": [
+   [
+    "What is the definition of a Category C drug according to the US FDA (1979)?",
+    1,
+    2,
+    [
+     0,
+     1,
+     2
+    ],
+    "<b>Category C</b>: animal reproduction studies <b>พบ adverse effect ต่อทารก</b> (หรือไม่มี animal study) และ<b>ไม่มี adequate, well-controlled study ในคน</b> แต่ <b>potential benefit อาจคุ้มค่า</b>ที่จะใช้ในหญิงตั้งครรภ์แม้มีความเสี่ยง"
+   ],
+   [
+    "Give 2 examples of drugs in US FDA pregnancy category C.",
+    1,
+    1,
+    [
+     3
+    ],
+    "ตัวอย่าง 2 ตัว: <b>vancomycin (IV)</b>, <b>albuterol (salbutamol)</b> (อื่น ๆ: zidovudine, lamivudine, β-blockers, calcium-channel blockers, fluconazole)"
+   ]
+  ]
+ },
+ "MEQ:short ans รวม||26": {
+  "c": "A 28-year-old woman, G1P0 at 40 weeks of gestation, is receiving an oxytocin infusion to augment labor. She now has 7 strong contractions in 10 minutes, and the fetal heart rate has fallen to 100/min. The oxytocin infusion is stopped, but the contractions remain frequent. You consider giving a drug to relax the uterus.",
+  "s": [
+   "List the drugs that act to reduce the effect of oxytocin on the uterus."
+  ]
+ },
+ "MEQ:short ans รวม||25#2": {
+  "c": "A 31-year-old woman comes for an antenatal visit at 36 weeks of gestation. On abdominal examination, a hard, round, ballotable part is felt at the uterine fundus, and the fetal heart sound is heard above the umbilicus. Ultrasound confirms a single fetus in breech presentation. You look for factors that could explain this presentation.",
+  "s": [
+   "List at least 5 risk factors for breech presentation."
+  ]
+ },
+ "MEQ:short ans รวม||26#2": {
+  "c": "A 33-year-old woman comes to the gynecology clinic with her husband because she has never been able to carry a pregnancy past the first trimester. Her last loss was 2 months ago. Her general and pelvic examinations are normal. A relative told her that she has “habitual abortion,” and she asks whether this is correct.",
+  "s": [
+   "What is the definition of habitual abortion?"
+  ]
+ },
+ "MEQ:short ans รวม||27": {
+  "c": "A 29-year-old woman, G3P1 at 13 weeks of gestation, comes for antenatal care. Ultrasound shows a single live fetus. Her sister had a stitch placed in the cervix during pregnancy to prevent early delivery, and the patient asks whether she needs the same operation. You review her history to see if cervical cerclage is indicated.",
+  "s": [
+   "List 4 indications for cervical cerclage."
+  ]
+ },
+ "MEQ:short ans รวม||28": {
+  "c": "A 27-year-old woman at 20 weeks of gestation comes to the hospital with a feeling of pressure in her vagina for 1 day. She has no abdominal pain, contractions, bleeding or fluid leakage. Speculum examination shows a cervix dilated 3 cm with bulging membranes. Cervical insufficiency is diagnosed. You review her past history for factors that may have weakened the cervix.",
+  "s": [
+   "List 4 risk factors for an incompetent cervix (cervical insufficiency)."
+  ]
+ },
+ "MEQ:short ans รวม||29": {
+  "c": "A 30-year-old woman, G1P0, has just delivered twins at 36 weeks of gestation. The babies are a boy and a girl, and each has a separate placenta. Both are healthy, with birth weights of 2,350 g and 2,480 g. You explain that the twins are dizygotic, and she asks why she had this type of twins.",
+  "s": [
+   "List 5 risk factors for dizygotic twins."
+  ]
+ },
+ "MEQ:short ans รวม||30": {
+  "c": "A 24-year-old woman, G1P0 at 35 weeks of gestation, suddenly cannot see with either eye. She has had a severe headache since this morning. Her blood pressure is 184/118 mmHg, and urine protein is 3+. Both pupils react normally to light, and the fundi are normal. After treatment for preeclampsia with severe features, her vision returns completely within 24 hours.",
+  "s": [
+   "Explain the pathophysiology of transient blindness in preeclampsia."
+  ]
+ },
+ "MEQ:short ans รวม||31": {
+  "c": "A 32-year-old woman, G2P1 at 35 weeks of gestation, comes for assessment because her baby has moved less since last night. Her vital signs are normal. The nonstress test shows no accelerations in the first 20 minutes, with a normal baseline and no decelerations. You think that the fetus may be asleep and decide to stimulate it with sound.",
+  "s": [
+   "In how many ways can sound be used to stimulate the fetus in utero? Name each method and describe how it is performed."
+  ]
+ },
+ "MEQ:short ans รวม||32": {
+  "c": "A 25-year-old woman, G1P0, comes for an antenatal visit at 34 weeks of gestation, confirmed by a first-trimester ultrasound. Her fundal height is 29 cm. Ultrasound shows a single fetus that is smaller than expected, and you suspect intrauterine growth restriction. She asks you what this term means.",
+  "s": [
+   "What is the definition of intrauterine growth restriction (IUGR)?"
+  ]
+ },
+ "MEQ:short ans รวม||33": {
+  "c": "A 28-year-old woman with pregestational diabetes, treated with insulin, comes for her first antenatal visit at 9 weeks of gestation. Her blood pressure is 118/76 mmHg and HbA<sub>1c</sub> is 7.4%. Her referral letter from the diabetes clinic states “diabetes mellitus, White’s classification Class D.”",
+  "s": [
+   "What is the definition of Class D diabetes mellitus in White’s classification?"
+  ]
+ }
+}

@@ -1,0 +1,154 @@
+{
+ "MDCU76|RoC|11": {
+  "c": "A 32-year-old woman comes to the emergency department because of generalized muscle weakness for 1 week. She can no longer climb stairs without holding the rail. She has had no vomiting or diarrhea. Blood pressure is 110/70 mmHg and pulse rate 84/min. Proximal muscle power is grade 3/5 in all four limbs, and sensation is normal.<br>Serum: Na 138, K 2.5, Cl 115, HCO<sub>3</sub> 12 mEq/L; osmolality 290 mOsm/kg.<br>Urine (spot): Na 50, K 40, Cl 71 mEq/L; osmolality 387 mOsm/kg; urine pH 6.8.",
+  "s": [
+   "Calculate the transtubular potassium gradient (TTKG) in this patient, showing the formula you use.",
+   "Calculate the urine anion gap in this patient and explain what the result means.",
+   "Using the two values you have calculated, give the differential diagnosis of this patient’s hypokalemia, starting with the most likely cause."
+  ]
+ },
+ "MDCU76|RoC|12": {
+  "c": "A 55-year-old man with poorly controlled type 2 diabetes comes to the hospital with fever and right flank and hip pain for 2 weeks. He keeps his right hip slightly flexed, and passive extension of the hip is painful. Temperature is 38.7°C, blood pressure 124/76 mmHg and pulse rate 106/min. CT of the abdomen shows a right psoas abscess, which is drained percutaneously. The Gram stain of the pus is shown.",
+  "s": [
+   "Interpret the Gram stain of the pus.",
+   "What is the most likely causative organism?",
+   "Outline the treatment of this patient, including the appropriate antibiotic(s)."
+  ]
+ },
+ "MDCU76|RoC|13": {
+  "c": "A 52-year-old man comes to the clinic because of easy bruising and gum bleeding when he brushes his teeth for 2 months. He has never had a bleeding problem before. Blood pressure is 118/70 mmHg and pulse rate 80/min. Physical examination shows multiple spider nevi on the upper chest and several bruises on both forearms.<br>CBC: Hb 11.5 g/dL, WBC 5,200/µL, platelets 110,000/µL.<br>PT 21 s (control 12 s), INR 1.9; aPTT 44 s (control 30 s); thrombin time 16 s (control 15 s).",
+  "s": [
+   "Interpret this patient’s coagulation profile.",
+   "What is the most likely cause of the abnormal coagulation tests in this patient?",
+   [
+    "What other conditions can prolong both the PT and the aPTT?",
+    3,
+    2,
+    [
+     0,
+     1
+    ],
+    "<b>DDx (PT + aPTT ยาว, TT ปกติ)</b>: (1) <b>Vitamin K deficiency</b> (กินไม่ได้, malabsorption, cholestasis, antibiotic นาน) หรือ <b>vitamin K antagonist</b> (<b>warfarin overdose</b>, superwarfarin/ยาเบื่อหนู) — factor II, VII, IX, X ลด; <b>ไม่มีอาการแสดงของโรคตับ</b> (2) <b>Massive transfusion</b> (dilutional coagulopathy) (3) <b>Common pathway factor deficiency</b> (X, V, II) — congenital หรือ acquired inhibitor (4) <b>DIC</b> (แต่มัก TT ยาว fibrinogen ต่ำ D-dimer สูง platelet ต่ำมาก)"
+   ],
+   [
+    "How would you distinguish these conditions from one another by history and further laboratory tests?",
+    3,
+    2,
+    [
+     2,
+     3,
+     4,
+     5
+    ],
+    "<b>แยกด้วย</b>: ประวัติยา (warfarin) อาหาร สุรา · <b>LFT/albumin</b> · <b>mixing study</b> (แก้ได้ = factor deficiency; ไม่แก้ = inhibitor) · <b>factor V</b> (ไม่ขึ้นกับ vitamin K: ลดใน liver disease, ปกติใน vitamin K deficiency/warfarin) · <b>factor VIII</b> (ปกติ/สูงใน liver disease, ต่ำใน DIC) · <b>vitamin K challenge</b> (vitamin K₁ 10 mg IV → PT ดีขึ้นใน 12–24 ชม. = vitamin K deficiency/VKA; ไม่ดีขึ้น = liver disease) · fibrinogen, D-dimer, PBS (schistocytes) สำหรับ DIC"
+   ]
+  ]
+ },
+ "MDCU76|RoC|14": {
+  "c": "A 42-year-old woman comes to the dermatology clinic because of a skin eruption on her hands and right forearm that has come and gone for 6 years. It gets worse when she is stressed at work, and new spots appear where she scratches herself. She has also noticed changes in her nails over the past year. Her father has a similar skin problem. She is otherwise well and takes no medication. Photographs of her skin (first image) and nails (second image) are shown.",
+  "s": [
+   [
+    "Describe the skin lesions shown in the first image.",
+    1,
+    3,
+    [
+     0,
+     1,
+     2
+    ],
+    "<b>Multiple well-defined (sharply demarcated) erythematous plaques covered with thick silvery-white scales</b> ที่หลังมือและนิ้ว (ภาพ H), plaque กลมขอบชัดที่แขน/ขา มี scale หนาและ<b>จุดเลือดออกเล็ก ๆ หลังลอก scale (Auspitz sign)</b> (ภาพ I)"
+   ],
+   [
+    "What is the most likely diagnosis?",
+    1,
+    1,
+    [
+     3
+    ],
+    "<b>Psoriasis vulgaris (chronic plaque psoriasis)</b> · ตำแหน่งที่พบบ่อย: extensor (ศอก เข่า), scalp, lumbosacral, gluteal cleft, umbilicus · Koebner phenomenon (ผื่นขึ้นตามรอยเกา/บาดแผล)"
+   ],
+   "Describe the nail abnormalities shown in the second image.",
+   "Name one condition that is associated with this skin disease.",
+   "Name two topical treatments that can be used for this patient’s skin lesions."
+  ]
+ },
+ "MDCU75|RoA|1": {
+  "c": "A 28-year-old woman, gravida 1, at 38 weeks of gestation comes to the antenatal clinic because she has felt fewer fetal movements since yesterday. Her pregnancy has been uneventful. She is not in labor and has no vaginal bleeding. Blood pressure is 118/72 mmHg. An ultrasound biophysical profile (BPP) shows no fetal breathing movements during 30 minutes of observation, 2 gross body movements, no fetal extension, no fetal tone, and a deep vertical pocket (DVP) of 0.5 cm.",
+  "s": [
+   "Interpret the biophysical profile, including the score of each component and the total score.",
+   "What is the most appropriate management of this patient?"
+  ]
+ },
+ "MDCU75|RoA|2": {
+  "c": "A 20-year-old Thai woman, a university student, comes to the outpatient clinic because of fatigue and exertional dyspnea that have been getting worse for 2 months. Temperature is 36.8°C, blood pressure 108/66 mmHg, pulse rate 104/min and respiratory rate 18/min. She is a simulated patient and will answer your questions. The examiner is seated beside you.",
+  "s": [
+   "Take a further history from this patient to find the cause of her symptoms.",
+   "What is the most likely diagnosis, based on the history you obtained?"
+  ]
+ },
+ "MDCU75|RoA|3": {
+  "c": "A 34-year-old man has a chest radiograph taken as part of a health check before he starts a new job at a food factory. He has no symptoms and has never smoked. His vital signs and physical examination are normal. His chest radiograph is shown.",
+  "s": [
+   "Read this chest radiograph aloud in a systematic fashion, reporting both the normal and any abnormal findings."
+  ],
+  "alt": "ภาพรังสีทรวงอกหนึ่งแผ่น มีป้าย L ที่มุมบนด้านซ้ายของผู้ป่วย · เงาสะบักอยู่นอกเนื้อปอดทั้งสองข้าง มีระดับอากาศกับของเหลวในกระเพาะใต้กะบังลมซ้าย · แถบอากาศของหลอดลมอยู่กึ่งกลาง ปลายกระดูกไหปลาร้าสองข้างห่างจากแนวกลางเท่ากัน นับซี่โครงด้านหลังเหนือกะบังลมได้ 10 ซี่ · เงาหัวใจกว้างไม่เกินครึ่งหนึ่งของความกว้างทรวงอก · เนื้อปอดสองข้างดำเท่ากัน มีลายเส้นเลือดถึงด้านนอก · มุมล่างด้านข้างแหลมทั้งสองข้าง · กะบังลมขวาสูงกว่าซ้ายเล็กน้อย ไม่มีแถบดำใต้กะบังลมขวา · เงากระดูกต่อเนื่องทุกชิ้น"
+ },
+ "MDCU75|RoA|4": {
+  "c": "A 30-year-old man, an office worker, comes to the clinic because his wife complains that he snores loudly every night. He weighs 78 kg and is 170 cm tall, with a BMI of 27 kg/m<sup>2</sup>. Blood pressure is 128/82 mmHg. He has no known disease and wants to lose weight without medication. He is a simulated patient. The examiner is observing.",
+  "s": [
+   "Advise this patient on how to reduce his weight by behavior modification."
+  ]
+ },
+ "MDCU75|RoA|5": {
+  "c": "A 45-year-old woman comes to the emergency department with severe epigastric pain radiating to the back and vomiting for 1 day. The pain started suddenly 2 hours after a large meal. She does not drink alcohol. Temperature is 37.6°C, blood pressure 118/74 mmHg and pulse rate 104/min. The epigastrium is markedly tender without generalized guarding. Her laboratory results are as follows.<br><table><tr><th>Test</th><th>Result</th><th>Normal range</th></tr><tr><td>SGOT (AST)</td><td>220 U/L</td><td>10–40</td></tr><tr><td>SGPT (ALT)</td><td>310 U/L</td><td>7–56</td></tr><tr><td>ALP</td><td>280 U/L</td><td>35–105</td></tr><tr><td>Amylase</td><td>900 U/L</td><td>30–110</td></tr><tr><td>Lipase</td><td>1,800 U/L</td><td>13–60</td></tr></table>",
+  "s": [
+   "Interpret this patient’s laboratory results.",
+   "What is the diagnosis, including the most likely cause?",
+   "Select one investigation that you would order next, and give your reason."
+  ]
+ },
+ "MDCU75|RoA|6": {
+  "c": "A 22-year-old man, a delivery rider, has had a skin rash on his chest, back and upper arms for 2 months. It itches slightly when he sweats. He is otherwise healthy and takes no medication. Nobody at home has a similar rash. A photograph of the rash and a fresh smear prepared from a scraping of the lesions are shown.",
+  "s": [
+   "Describe the skin lesions.",
+   "Describe the findings on the fresh smear.",
+   "What is the most likely diagnosis?",
+   [
+    "What specific treatment would you give this patient?",
+    4,
+    3,
+    [
+     0,
+     1,
+     2
+    ],
+    "<b>Specific treatment</b> — โรคเล็กน้อย–ปานกลาง: ยาทาต้านเชื้อรา · <b>selenium sulfide 2.5% lotion/shampoo</b> ทาทั่วบริเวณผื่นทิ้งไว้ 10–15 นาทีแล้วล้างออก วันละครั้ง 7–14 วัน · หรือ <b>ketoconazole 2% shampoo/cream</b> หรือ clotrimazole/miconazole cream วันละ 2 ครั้ง 2–4 สัปดาห์ · ผื่นกว้าง/กลับเป็นซ้ำ/ทายาก: <b>itraconazole 200 mg วันละครั้ง 5–7 วัน</b> หรือ fluconazole 300 mg สัปดาห์ละครั้ง 2 สัปดาห์ (terbinafine ได้ผลน้อย) · ป้องกันกลับซ้ำ: selenium sulfide หรือ ketoconazole shampoo ทาเดือนละ 1–2 ครั้ง ช่วงอากาศร้อน"
+   ],
+   [
+    "What lifestyle and self-care advice would you give this patient?",
+    4,
+    2,
+    [
+     3,
+     4
+    ],
+    "<b>Self-care</b> — ไม่ใช่โรคติดต่อรุนแรง และ<b>ไม่ใช่โรคสกปรก</b> · ชุดสีขาวจะหายช้า <b>สีผิวกลับปกติใน 1–3 เดือน หลังเชื้อหายแล้ว</b> (ไม่ใช่ยาไม่ได้ผล) · อาบน้ำหลังเหงื่อออก เช็ดตัวให้แห้ง ใส่เสื้อผ้าฝ้ายระบายอากาศ ซักเสื้อผ้า/ผ้าเช็ดตัว ไม่แช่กับผู้อื่น · เลี่ยงครีมบำรุง/น้ำมันที่เหนียวเหนอะ · เลี่ยงตากแดดจัด (ทำให้ผิวปกติเข้มจนเห็นรอยชัดขึ้น) · โรคกลับเป็นซ้ำได้ง่าย"
+   ]
+  ],
+  "alt": "ภาพผิวหนัง: ผื่นกลมถึงรีสีขาวซีดกว่าผิวรอบ ๆ บางจุดสีน้ำตาลอ่อน ขนาด 0.5–2 cm หลายวงที่หน้าอก หลังส่วนบน และต้นแขน บางวงรวมกันเป็นปื้น ขูดแล้วมีขุยละเอียด · ภาพกล้องจุลทรรศน์จากขุยที่ขูด: เส้นสั้นหักงอปนกับเซลล์กลมเกาะเป็นกลุ่ม"
+ },
+ "MDCU75|RoA|7": {
+  "c": "A 48-year-old man comes to the hypertension clinic for his first follow-up visit. His blood pressure was high at a village health screening 2 weeks ago, and he has not yet started any medication. He is waiting for you, sitting on a chair with his legs crossed. A sphygmomanometer, cuffs of several sizes and a stethoscope are provided. He is a simulated patient. The examiner is observing.",
+  "s": [
+   "Prepare this patient correctly before you measure his blood pressure, explaining what you do and why.",
+   "Demonstrate how to measure this patient’s blood pressure, and report the result."
+  ]
+ },
+ "MDCU75|RoA|8": {
+  "c": "A 25-year-old woman has had recurrent episodes of breathlessness and cough for 1 year. The episodes are worse at night and in the early morning, and she feels well between them. She has never smoked. Temperature is 36.7°C, respiratory rate 22/min and SpO<sub>2</sub> 97% on room air. A recording of her lung sounds is played. It contains continuous, high-pitched, musical sounds that are heard over both lungs, mainly during expiration.",
+  "s": [
+   "Give three differential diagnoses for the abnormal lung sound you hear.",
+   "What is the most likely diagnosis in this patient? Give your reasons."
+  ]
+ }
+}

@@ -1,0 +1,291 @@
+{
+ "MEQ:MDCU74|RoC|1": {
+  "c": "A 58-year-old Thai man from Khon Kaen, a retired farmer, comes to the hospital because of yellow discoloration of his eyes for 3 weeks. His wife noticed it first, and he can now see it himself in the mirror. He is alert and oriented and can still walk around his house and garden. This is his first visit for this problem.",
+  "s": [
+   "What additional history would you take from this patient? Explain why each item matters.",
+   [
+    "Interpret the clinical findings and laboratory results of this patient. What type of jaundice does he have?",
+    2,
+    10,
+    [
+     0,
+     1,
+     2,
+     3
+    ],
+    "<b>แปลผล</b>: (1) <b>Conjugated (direct) hyperbilirubinemia</b> (DB 10.8 = 76% ของ TB) → ไม่ใช่ pre-hepatic/hemolysis (ซึ่งเด่น indirect, ปัสสาวะไม่มี bilirubin) (2) <b>Cholestatic pattern</b>: ALP 780 (6.5× ULN) + GGT สูงมาก, ALT/AST เพิ่มเล็กน้อย → <b>R ratio = (ALT/ULN ALT) ÷ (ALP/ULN ALP) = (74/40) ÷ (780/120) ≈ 1.85 ÷ 6.5 ≈ 0.28 (&lt;2)</b> = cholestatic (≥5 hepatocellular, 2–5 mixed) (3) ปัสสาวะเข้ม + <b>อุจจาระซีด + คัน</b> = bile ไม่ลงลำไส้ (4) ตับโตเรียบ ไม่มี stigmata ของ chronic liver disease, albumin/INR ปกติ → synthetic function ยังดี (5) น้ำหนักลด + <b>painless</b> + กินปลาดิบในอีสาน → ชวนมะเร็ง<br><b>สรุป</b>: <b>Obstructive (post-hepatic/extrahepatic cholestatic) jaundice</b>, ต้องพิสูจน์ระดับและสาเหตุของการอุดตัน"
+   ],
+   [
+    "What are your differential diagnoses for the cause of the jaundice in this patient?",
+    2,
+    8,
+    [
+     4
+    ],
+    "<b>DDx</b>: (1) <b>Cholangiocarcinoma</b> (ผู้ป่วยอีสาน กินปลาดิบ — <i>O. viverrini</i>) (2) <b>Carcinoma ของ head of pancreas/ampulla of Vater</b> (painless jaundice, น้ำหนักลด) (3) <b>Choledocholithiasis / benign biliary stricture</b> (มักปวดและมีไข้ ผันแปรตามระดับ) (4) <b>Gallbladder cancer ที่ลามเข้า hilum / Mirizzi / ต่อมน้ำเหลือง hilum กด</b> (5) intrahepatic cholestasis: <b>PSC, PBC, drug-induced</b>, infiltrative liver disease (ปกติ ALP สูงโดยไม่มี dilated duct)"
+   ],
+   "What further investigations would you order for this patient, in what sequence, and what would you expect to see on each?",
+   [
+    "What is the diagnosis of this patient, based on the CT, MRCP and CA 19-9 results?",
+    4,
+    7,
+    [
+     0,
+     2
+    ],
+    "<b>Diagnosis</b>: <b>Perihilar cholangiocarcinoma (Klatskin tumor), Bismuth–Corlette type IIIb (ลามเข้า left second-order ducts; เป็น IV ถ้าขวาลามถึง second-order ด้วย), probably related to chronic <i>O. viverrini</i> infection, with right portal vein encasement (likely unresectable)</b> — เหตุผล: painless obstructive jaundice + น้ำหนักลด + กินปลาดิบในอีสาน + CT/MRCP พบก้อนที่ hilum, CA 19-9 สูง (ยืนยันด้วย tissue ภายหลัง)"
+   ],
+   [
+    "What is the immediate problem in this patient at this time?",
+    4,
+    5,
+    [
+     1
+    ],
+    "<b>ปัญหาเร่งด่วน: acute cholangitis (Tokyo Guidelines 2018 อย่างน้อย grade I)</b> — ไข้หนาวสั่น + เหลือง (ไม่ปวด จึงไม่ครบ Charcot's triad) + ภาพท่อน้ำดีอุดตัน · grade II ต้องมี ≥2 ใน 5 (WBC &gt;12,000 หรือ &lt;4,000, ไข้ ≥39 °C, อายุ ≥75, bilirubin ≥5, albumin &lt;0.7× LLN) ขณะนี้มี bilirubin ≥5 ข้อเดียว → ส่ง CBC ซ้ำเพื่อจัด grade → ต้องเริ่ม antibiotic และพิจารณาระบายน้ำดีเร็ว"
+   ],
+   "Describe the management of this patient."
+  ]
+ },
+ "MEQ:MDCU74|RoC|2": {
+  "c": "A 24-year-old Thai woman, a pharmacy assistant, comes to the medical outpatient clinic with easy bruising, gum bleeding and heavy menstrual bleeding for 2 weeks. She became worried when her coworkers asked about the bruises on her arms. She is alert and walks in by herself, and she has not seen a doctor for this problem before.",
+  "s": [
+   "What additional history would you take from this patient? Explain why each item matters.",
+   [
+    "Interpret the findings in this patient. What type of bleeding disorder does she have?",
+    2,
+    8,
+    [
+     0,
+     1,
+     2
+    ],
+    "<b>สรุป</b>: (1) <b>Primary hemostasis (platelet) disorder</b> — petechiae/ecchymoses/mucosal bleeding/menorrhagia + <b>Plt 14,000 (&lt;20,000 = เสี่ยงเลือดออกเอง)</b> (2) <b>PT/aPTT ปกติ</b> → ไม่มี coagulation factor deficiency/DIC เด่น (3) <b>Isolated thrombocytopenia</b> (WBC และ Hb อื่นยังปกติ/เกือบปกติ — Hb ต่ำเล็กน้อยจากเสียเลือดประจำเดือน MCV 82) (4) ไม่มีม้ามโต/ต่อมน้ำเหลืองโต/ไข้ → ลดโอกาส hypersplenism, lymphoproliferative disorder, ติดเชื้อรุนแรง"
+   ],
+   [
+    "What are the possible causes of the thrombocytopenia in this patient?",
+    2,
+    10,
+    [
+     3,
+     4,
+     5,
+     6,
+     7
+    ],
+    "<b>สาเหตุ thrombocytopenia (ตามกลไก)</b>: <b>① Destruction (immune)</b>: <b>ITP</b> (พบมากที่สุดในหญิงวัยเจริญพันธุ์, หลังไวรัส), SLE/APS, drug-induced (heparin, quinine, linezolid, vancomycin, valproate), HIV/HCV/H. pylori-associated, CVID, lymphoproliferative · <b>② Consumption/microangiopathy</b>: <b>TTP/HUS</b> (ต้องดู smear หา schistocytes — ฉุกเฉิน), <b>DIC</b>, HELLP, dengue (ไข้ + leukopenia + hemoconcentration) · <b>③ Decreased production</b>: aplastic anemia, leukemia/MDS, megaloblastic (B12/folate), alcohol, chemotherapy, viral (parvovirus), marrow infiltration · <b>④ Sequestration</b>: hypersplenism (cirrhosis, portal HT) · <b>⑤ Dilution/อื่น</b>: massive transfusion, <b>pseudothrombocytopenia (EDTA clumping — ตรวจ smear/ใช้ citrate tube)</b>, gestational thrombocytopenia (ถ้าตั้งครรภ์)"
+   ],
+   "What further investigations would you order for this patient, and what would you look for in each?",
+   "What is the diagnosis of this patient, including the phase and severity? Give the evidence that supports it.",
+   [
+    "Describe the treatment and follow-up of this patient.",
+    5,
+    24,
+    [
+     0,
+     1,
+     2,
+     3,
+     5,
+     6
+    ],
+    "<b>1) ข้อบ่งชี้รักษา</b>: Plt &lt;30,000 <b>หรือ</b> มี clinically significant bleeding (ในรายนี้มีเลือดออกเยื่อบุ + menorrhagia + Plt 14,000 → รักษา) · <b>ก่อนให้ steroid</b>: ตรวจ HBV/HCV/HIV (ทำแล้ว), glucose, BP, ประเมินติดเชื้อแฝง (TB/strongyloides ถ้ามีปัจจัยเสี่ยง), กระเพาะ (PPI)<br><b>2) First-line</b>: <b>Dexamethasone 40 mg/day PO × 4 วัน</b> (ได้ response เร็วกว่า, ใช้ ≤2 รอบ) <b>หรือ prednisolone 1 mg/kg/day (สูงสุด 80 mg) PO</b> นาน ~2–4 สัปดาห์ แล้ว <b>taper ภายใน 6 สัปดาห์</b> (ASH 2019: ไม่ใช้เกิน 6 สัปดาห์ รวม taper) · เสริม <b>PPI, calcium + vitamin D</b>, monitor glucose/BP/อารมณ์<br><b>3) IVIG 1 g/kg × 1–2 วัน (หรือ anti-D ในผู้ที่ Rh+ และไม่ผ่าตัดม้าม ไม่มี hemolysis)</b> ร่วมกับ steroid เมื่อ <b>เลือดออกรุนแรง</b> หรือต้องการเพิ่ม Plt เร็ว (ก่อนผ่าตัด/คลอด, intracranial hemorrhage)<br><b>4) Platelet transfusion</b>: ไม่ให้ประจำ — <b>เฉพาะ life-threatening bleeding</b> (intracranial, GI รุนแรง) พร้อม IVIG + steroid + พิจารณา tranexamic acid<br><b>5) Menorrhagia</b>: <b>tranexamic acid</b> 1 g PO q8h × 3–5 วันระหว่างประจำเดือน และ/หรือ <b>hormonal (combined OCP หรือ progestin เช่น norethisterone 5 mg tid)</b> เพื่อระงับประจำเดือนจน Plt ขึ้น · ปรึกษาสูตินรีแพทย์ · ธาตุเหล็ก (ferrous) ถ้ามีภาวะขาดเหล็กหลัง<br><b>7) ติดตาม</b>: CBC ทุก 2–3 วัน → สัปดาห์ละครั้ง จน Plt &gt;30,000–50,000 + ไม่มีเลือดออก (เป้า: Plt พอ ไม่ใช่ ‘ปกติ’) · response = Plt ≥30,000 และเพิ่ม ≥2 เท่า ไม่มีเลือดออก · ถ้า <b>relapse/ไม่ตอบสนอง/ต้องใช้ steroid นาน</b>: <b>second-line = TPO receptor agonist (eltrombopag, romiplostim)</b>, <b>rituximab</b>, <b>splenectomy</b> (หลัง ≥12 เดือน; ฉีดวัคซีน pneumococcal/meningococcal/Hib ก่อน ≥2 สัปดาห์), fostamatinib · <b>กำจัด H. pylori</b> ถ้าตรวจพบ · ติดตามผล HIV/HCV ถ้าเปลี่ยนแปลง"
+   ],
+   [
+    "What advice would you give this patient?",
+    5,
+    6,
+    [
+     4
+    ],
+    "<b>6) คำแนะนำผู้ป่วย</b>: <b>เลี่ยง NSAID/aspirin/สมุนไพรที่กระทบเกล็ดเลือด</b>, เลี่ยง IM injection (ใช้ SC/IV), กิจกรรม contact sport/หกล้ม, แปรงฟันนุ่ม, ห้ามดื่มสุราหนัก, <b>อาการที่ต้องมา รพ.ทันที</b> (ปวดศีรษะรุนแรง ซึม ตามัว อาเจียน ถ่ายดำ/เลือด ปัสสาวะเลือด เลือดกำเดาไม่หยุด ประจำเดือนมามากจนหน้ามืด) · เลี่ยงตั้งครรภ์ระหว่างที่ Plt ต่ำ/ปรึกษาก่อนวางแผน · ถือบัตรผู้ป่วย"
+   ]
+  ]
+ },
+ "MEQ:MDCU74|RoC|3": {
+  "c": "A 58-year-old Thai man with type 2 diabetes mellitus and hypertension is brought to the emergency department of a provincial hospital by his son because of chest pain for 2 hours. He has never had this kind of pain before. He is conscious and able to answer questions, but he looks pale and anxious. The nurse is attaching the monitor and preparing to record an EKG.",
+  "s": [
+   "What focused history would you take from this patient?",
+   [
+    "The EKG tracing is not reproduced here. Describe systematically the EKG abnormalities you would expect in this patient.",
+    2,
+    9,
+    [
+     0,
+     1,
+     2
+    ],
+    "<b>EKG ที่คาดว่าเห็น</b>: Rate ~48/min (sinus bradycardia หรือ 2nd–3rd degree AV block — Bezold–Jarisch/AV nodal ischemia จาก RCA) · <b>ST elevation (convex/tombstone) ใน II, III, aVF โดย ST↑ ใน III &gt; II</b> (บ่ง RCA), <b>reciprocal ST depression ใน I, aVL</b> (± V1–V3 = posterior involvement) · ± Q wave เริ่มเกิด, hyperacute T · ไม่มี low voltage"
+   ],
+   [
+    "What is the diagnosis of this patient, including the artery that is likely to be involved?",
+    2,
+    9,
+    [
+     3,
+     4
+    ],
+    "<b>Diagnosis</b>: <b>Acute inferior STEMI with right ventricular infarction (cardiogenic hypotension) — culprit = proximal right coronary artery</b> · เหตุผล: ST↑ ≥1 mm ใน ≥2 contiguous inferior leads + อาการ + hypotension + <b>JVP สูง + ปอดโล่ง</b> (RV failure, Kussmaul) = RV infarct (ไม่ใช่ LV failure) · ST III &gt; II = RCA (ถ้า II &gt; III = LCx)<br><b>DDx</b>: pericarditis (diffuse concave ST↑ + PR↓), early repolarization, aortic dissection involving RCA ostium (ต้องแยกก่อนให้ anticoagulant/fibrinolytic), PE (RV strain), Takotsubo"
+   ],
+   [
+    "What additional EKG leads would you record in this patient, and why?",
+    2,
+    4,
+    [
+     5
+    ],
+    "<b>ตรวจ EKG เพิ่ม</b>: <b>right-sided leads (V3R–V4R)</b> — <b>ST↑ ≥1 mm ใน V4R = RV infarction</b> · <b>posterior leads (V7–V9)</b> ถ้า ST↓ ใน V1–V3 · EKG ซ้ำทุก 15–30 นาทีถ้าอาการไม่ชัด · ดู AV block"
+   ],
+   "Describe the immediate management of this patient in the emergency department.",
+   [
+    "Which reperfusion strategy would you choose for this patient, and why?",
+    4,
+    6,
+    [
+     0
+    ],
+    "<b>เลือก: Fibrinolysis → pharmaco-invasive strategy</b> เพราะ <b>FMC-to-PCI ~200 นาที &gt; 120 นาที</b> (ESC/ACC–AHA), onset 2 ชม. (&lt;12 ชม.), ไม่มีข้อห้าม<br><b>ข้อห้ามสัมพัทธ์/สมบูรณ์</b> ที่ต้องเช็ค: ICH ใดก็ได้, ischemic stroke 3 เดือน, aortic dissection, active bleeding, major head/face trauma 3 เดือน (absolute)<br><b>BP 88/54 + ตัวเย็นชื้น = เข้าเกณฑ์ช็อกจาก RV infarct</b> → โดยหลัก cardiogenic shock ควรได้ PCI ทันทีไม่ว่าเจ็บมานานเท่าไร แต่เมื่อไปถึง PCI เกิน 120 นาที ESC 2023 ให้พิจารณา fibrinolysis ได้ (หลังตัด mechanical complication) แล้ว<b>ส่งต่อศูนย์ PCI ทันที ไม่รอดูผล 60–90 นาทีที่เดิม</b> พร้อมให้ NSS bolus/inotrope และแก้ bradycardia"
+   ],
+   [
+    "Which drug would you use for this strategy? State the dose and the timing.",
+    4,
+    8,
+    [
+     1,
+     2
+    ],
+    "<b>ยา</b>: <b>tenecteplase</b> (ตามน้ำหนัก 70 kg ≈ 40 mg IV bolus ใน 5–10 วินาที; ครึ่งขนาดถ้าอายุ ≥75) หรือ <b>streptokinase 1.5 MU IV ใน 30–60 นาที</b> (ทางเลือกที่มีใช้ในไทย; อย่าให้ซ้ำถ้าเคยได้ภายใน 6 เดือน/แพ้) ร่วมกับ aspirin + clopidogrel 300 mg + enoxaparin/UFH · <b>Door-to-needle ≤30 นาที</b> (ให้ pre-hospital ถ้าทำได้)"
+   ],
+   [
+    "What would you do after giving this treatment, and how would you assess whether it has been successful?",
+    4,
+    8,
+    [
+     3,
+     4,
+     5
+    ],
+    "<b>หลังให้</b>: ส่งต่อ <b>PCI-capable center ทันทีทุกราย</b> — <b>coronary angiography ภายใน 2–24 ชม.</b> (pharmaco-invasive) · <b>ประเมิน success ที่ 60–90 นาที</b>: อาการเจ็บอกลดลง + <b>ST resolution ≥50%</b> ใน lead ที่ ST↑ มากสุด + reperfusion arrhythmia (AIVR) → สำเร็จ; <b>ไม่ลด &lt;50% หรืออาการ/hemodynamics แย่ลง → rescue PCI ทันที</b> (ห้ามให้ fibrinolytic ซ้ำ) · <b>เฝ้าระวัง</b>: bleeding (เฉพาะ ICH — ซึม ปวดศีรษะ อัมพาต → หยุดยา/CT), hypotension (SK), arrhythmia, reinfarction"
+   ],
+   "What medications and advice would you give this patient for secondary prevention before discharge?"
+  ]
+ },
+ "MEQ:MDCU74|RoC|4": {
+  "c": "A 72-year-old Thai woman with type 2 diabetes mellitus and hypertension is admitted to the medical ward with an infected foot ulcer, sepsis and wet gangrene of the right 2nd and 3rd toes. After the sepsis is controlled, the surgeon recommends debridement with amputation of the toes because the infection is spreading. The patient is alert and says: \"No. I do not want any operation. I want to go home and die there.\" Her eldest daughter pulls you aside and says: \"Please do not let her refuse. Operate anyway, and please do not tell her it is gangrene — it will break her heart.\"",
+  "s": [
+   "Identify the ethical issues in this case and the ethical principles that each of them involves.",
+   "How would you assess the decision-making capacity of this patient? Describe the elements you would test, with an example question for each.",
+   "What would you do next for this patient, and how would you respond to her daughter?"
+  ]
+ },
+ "MEQ:MDCU74|RoA|1": {
+  "c": "A 54-year-old man with known alcoholic cirrhosis (Child-Pugh class B) and ascites is admitted because of fever and generalized abdominal pain for 2 days. His temperature is 39°C and he has tachycardia. There is generalized abdominal tenderness. His white blood cell count is more than 10,000/µL with neutrophil predominance. Abdominal paracentesis has been performed. The ascitic fluid albumin is 1.0 g/dL and the serum albumin is 2.6 g/dL, giving a SAAG of more than 1.1. The remaining ascitic fluid results are pending.",
+  "s": [
+   [
+    "What is your provisional diagnosis for this patient? Give the reasons.",
+    1,
+    15,
+    [
+     0,
+     1,
+     2
+    ],
+    "<b>Provisional diagnosis</b>: <b>Spontaneous bacterial peritonitis (SBP)</b> ใน alcoholic cirrhosis Child-Pugh B with portal hypertensive ascites (<b>SAAG ≥1.1 g/dL</b> = portal hypertension) ± <b>sepsis</b> (ไข้ 39, HR เร็ว, WBC สูง = SIRS ≥2) · เหตุผล: SBP เกิดจาก <b>bacterial translocation</b> จากลำไส้ (gram-negative enteric — E. coli, Klebsiella; streptococci) เข้าน้ำในท้องที่ opsonic activity ต่ำ (protein ต่ำ) · อาการ: ไข้ ปวดท้อง กดเจ็บ ท้องอืด ลำไส้ไม่ทำงาน แต่ <b>~1/3 ไม่มีอาการ</b> หรือมาเป็น encephalopathy/AKI/ตับแย่ลง"
+   ],
+   [
+    "Give the differential diagnoses for this patient, with the reason for each.",
+    1,
+    10,
+    [
+     3,
+     4,
+     5,
+     6
+    ],
+    "<b>Differential diagnosis</b>: (1) <b>Secondary bacterial peritonitis</b> (ลำไส้ทะลุ ฝี) — ปวดเฉพาะที่ peritoneal sign ชัด ไม่ดีขึ้นด้วยยา; น้ำในท้อง polymicrobial + ≥2 ใน Runyon criteria (protein >1 g/dL, glucose <50 mg/dL, LDH > ULN serum) ± CEA >5/ALP >240 → CT ด่วน (โน้ตสมุด: 'ระวัง 2ry peritonitis e.g. bowel perforate → ดูสี + imaging') (2) <b>Decompensated cirrhosis/acute-on-chronic liver failure</b> หรือ alcoholic hepatitis (ไข้ต่ำ ดีซ่าน ตับโตกดเจ็บ AST:ALT >2) — โน้ตสมุด: ส่ง cholesterol, INR, LFT, U/S–CT (3) <b>Ruptured hepatoma (HCC)</b> — ปวดท้องเฉียบพลัน ช็อก น้ำในท้องเป็นเลือด มักไข้ไม่ถึง 39 °C → AFP + imaging (4) แหล่งติดเชื้ออื่นในผู้ป่วยตับแข็ง: pneumonia, UTI, cellulitis, cholangitis, <b>TB peritonitis</b> (SAAG <1.1, lymphocyte เด่น)"
+   ],
+   [
+    "Interpret the ascitic fluid and blood results of this patient.",
+    2,
+    10,
+    [
+     0,
+     1,
+     2
+    ],
+    "<b>แปลผล</b>: ascitic <b>PMN 825/mm³ ≥250 = SBP</b> (วินิจฉัยได้แม้ Gram stain/culture ลบ — culture-negative neutrocytic ascites รักษาเหมือน SBP) · protein 0.8 g/dL (<1.5 = เสี่ยง SBP สูง) · <b>Runyon criteria ไม่เข้า secondary peritonitis</b> (protein <1 g/dL, glucose ≥50, LDH < ULN serum) · Blood: leukocytosis, thrombocytopenia (hypersplenism), <b>AKI</b> (Cr 0.9 → 1.4 ≥0.3 = ICA-AKI stage 1 — เสี่ยง HRS), hyponatremia, INR/bilirubin สูง (Child B–C)"
+   ],
+   [
+    "What further investigations would you send for this patient, and why?",
+    2,
+    20,
+    [
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "<b>ส่งตรวจเพิ่มเติม</b>: (1) <b>Ascitic fluid culture — ฉีดใส่ขวด blood culture ข้างเตียง ≥10 mL ต่อขวด</b> (เพิ่ม yield จาก ~50% เป็น ~80%) ก่อนให้ยา (2) <b>Hemoculture 2 ขวด</b> (3) หาแหล่งติดเชื้ออื่น: UA + urine culture, CXR (4) LFT, albumin, INR, CBC, BUN/Cr, electrolytes ติดตาม (AKI/HRS) (5) <b>Ultrasound ตับ ± AFP</b> หา HCC/portal vein thrombosis (โน้ตสมุด: ruptured hepatoma → AFP; decompensated → U/S–CT) (6) <b>CT abdomen</b> ถ้าสงสัย secondary peritonitis (Runyon ≥2, polymicrobial, ไม่ดีขึ้น) (7) <b>Repeat paracentesis ที่ 48 ชม.</b> — PMN ควรลด ≥25% ถ้าไม่ลด → คิดดื้อยา/secondary peritonitis (โน้ตสมุด: 'F/U ascitic profile 3 วัน + observe abdominal signs')"
+   ],
+   "Describe your management of this patient, with the reason for each step."
+  ]
+ },
+ "MEQ:MDCU74|RoA|2": {
+  "c": "A 48-year-old businessman comes to the clinic to hear his blood glucose and lipid results. He has had high blood glucose and high blood lipids for many years, and they have been poorly controlled. He smokes and drinks 5–6 glasses of wine a day. He does not sleep soundly and often wakes up at night to urinate. On examination, blood pressure is 154/96 mmHg, BMI 31.5 kg/m² and waist circumference 104 cm, and there is dark discoloration of the skin at the back of his neck. Fasting plasma glucose is 124 mg/dL, total cholesterol 262 mg/dL, triglyceride 318 mg/dL, HDL 33 mg/dL and calculated LDL 165 mg/dL.",
+  "s": [
+   "What is your provisional diagnosis for this patient, including all associated conditions? Give the supporting evidence.",
+   "What further investigations would you send for this patient? Give the reason for each.",
+   "Describe your management of this patient, with the reason for each step."
+  ]
+ },
+ "MEQ:MDCU74|RoA|3": {
+  "c": "A 72-year-old man with hypertension, diabetes mellitus and dyslipidemia comes to the medical outpatient clinic because of palpitations that come and go. During an episode he feels his heart beating fast and has to sit down until it settles. He is alert and talks normally. On physical examination, his pulse is totally irregular.",
+  "s": [
+   "What additional history would you take from this patient? Explain why each item is important.",
+   "What is the complete diagnosis of this patient?",
+   "Outline the principles of treatment for this patient."
+  ]
+ },
+ "MEQ:MDCU74|RoA|4": {
+  "c": "An 82-year-old man is brought to the hospital because of drowsiness, loss of appetite and vomiting for 1 week. He has CKD stage 4 (eGFR 18 mL/min/1.73 m² 6 months ago), heart failure with reduced ejection fraction (LVEF 25%, NYHA class III), diabetes mellitus for 25 years and an old stroke, and he is partly dependent in daily activities. He is drowsy and gives confused answers. Laboratory tests show BUN 156 mg/dL, creatinine 9.4 mg/dL, potassium 6.6 mmol/L and HCO<sub>3</sub> 12 mmol/L, and there is an indication for dialysis. He has not made a written advance directive. His wife and two children have come with him.",
+  "s": [
+   "According to the standard of care, should this patient receive dialysis? Discuss using the principles of beneficence, non-maleficence, autonomy and social justice.",
+   [
+    "What factors would you weigh when deciding between dialysis and conservative kidney management for this patient?",
+    2,
+    25,
+    [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "<b>ปัจจัยที่ชั่งน้ำหนัก (risk vs benefit)</b>: (1) <b>Reversibility</b>: AKI/acute-on-chronic จาก toxin/ยา/ภาวะที่แก้ได้ → ฟอกชั่วคราวแล้วอาจหาย (benefit สูง) vs ESKD จาก CKD ก้าวหน้า → ฟอกตลอดชีวิต (2) <b>อายุ</b>: 70–80 ปี risk ≈ benefit; >80 ปี risk มักมากกว่า benefit (โน้ตสมุด) (3) <b>โรคร่วม</b>: heart disease (HFrEF), liver disease, DM, PVD, malignancy → คำนวณ <b>Charlson Comorbidity Index</b> (ยิ่งสูง survival บน dialysis ยิ่งต่ำ) (4) <b>Functional status</b> (พึ่งพา/ติดเตียง, frailty), <b>malnutrition</b> (albumin ต่ำ), dementia (5) <b>Vegetative state</b>/สมองเสียหายถาวร → dialysis ไม่มีประโยชน์ (6) <b>Terminal state</b>: HF ระยะสุดท้าย (NYHA IV), cancer, fibrosis, <b>life expectancy <1 ปี</b> ('surprise question') (7) <b>Consent/ความประสงค์ของผู้ป่วย</b> (คำพูดเดิมต่อภรรยา) — สำคัญที่สุดเมื่อประโยชน์ทางการแพทย์ไม่ชัดเจน"
+   ],
+   [
+    "How would you conduct the family meeting for this patient?",
+    2,
+    15,
+    [
+     6,
+     7,
+     8
+    ],
+    "<b>การประชุมครอบครัว</b>: เตรียมข้อมูล/ทีม (nephrologist, palliative care), สถานที่ส่วนตัว · ถามความเข้าใจของครอบครัว (SPIKES) → ให้ข้อมูลตรงไปตรงมา: ภาวะตอนนี้ ทางเลือก (1) <b>dialysis ระยะยาว</b> (2) <b>time-limited trial</b> พร้อมกำหนดเป้าหมาย/ระยะเวลาประเมิน (3) <b>CKM</b> = รักษาอาการ (diuretic, คุม K/acidosis, anemia, คุมอาการคัน คลื่นไส้ เหนื่อย) + palliative care ที่บ้าน — ไม่ใช่ 'ไม่รักษา' · เน้นคำถาม 'ถ้าคุณพ่อพูดได้ ท่านจะเลือกอะไร' (substituted judgment) — คำของภรรยาเป็นหลักฐานสำคัญของความประสงค์ · รับฟังและเห็นใจลูกชาย (ความกลัวสูญเสีย/รู้สึกผิด) ให้เวลา ไม่ให้ภาระการตัดสินใจตกอยู่กับคนเดียว · ถ้ายังขัดแย้ง: time-limited trial เป็นทางกลาง, ขอ second opinion/คณะกรรมการจริยธรรม · <b>บันทึก</b> goals of care, DNR/ระดับการรักษา · ทบทวนเมื่อผู้ป่วยตื่นและถามผู้ป่วยเอง"
+   ]
+  ]
+ },
+ "MEQ:MDCU74|RoX|1": {
+  "c": "A 55-year-old man comes to the emergency department with hematemesis and black stools for 1 day. He has drunk alcohol daily for 20 years and has taken analgesics for knee pain for a long time. He is conscious and can give a history. Blood pressure is 98/60 mmHg, heart rate 112/min and respiratory rate 20/min. The abdomen is soft and not tender, with normoactive bowel sounds.",
+  "s": [
+   "What additional history would you take from this patient?",
+   "What additional physical examination would you perform on this patient?",
+   "How would you assess the severity of the bleeding in this patient?",
+   "Describe the initial management of this patient, including which drugs you would give and why."
+  ]
+ }
+}

@@ -1,0 +1,314 @@
+{
+ "MEQ:MDCU74|RoX|2": {
+  "c": "A 62-year-old man is brought to the emergency department by his daughter because of fever and cough for 3 days and progressively increasing shortness of breath. Yesterday he could still walk around the house, but this morning he became breathless while sitting in a chair. He is awake and has been placed on a stretcher in the acute care area. You are the first doctor to see him.",
+  "s": [
+   [
+    "What additional history would you take from this patient and his daughter?",
+    1,
+    25,
+    [
+     0,
+     1,
+     2,
+     3
+    ],
+    "<b>ประวัติ</b>: (1) <b>Fever/cough</b>: เริ่มเมื่อไร เป็นมานานแค่ไหน (acute vs subacute/chronic — TB, มะเร็ง), ไข้สูง/หนาวสั่น, ไอมีเสมหะ <b>สี/ปริมาณ/เลือด</b> (สนิม = pneumococcus; currant jelly = Klebsiella; มีกลิ่นเหม็น = anaerobe/aspiration), <b>pleuritic chest pain</b> (2) <b>Dyspnea</b> (mind map ในสมุด): rule out fatigue ก่อน — เหนื่อยหอบจริงไหม, onset (ฉับพลัน = pneumothorax/PE), ขณะพัก/ออกแรง · <b>Heart</b>: เหนื่อยเวลาออกแรง orthopnea PND ขาบวม เจ็บอกแบบ angina · <b>Lung</b>: airway (wheeze, สูบบุหรี่ COPD/asthma, เสมหะเรื้อรัง), parenchyma (ไข้ ไอ เสมหะ), pleura (pneumothorax/effusion), neuromuscular, chest wall, vascular (มะเร็ง ขาบวม นอนนาน — PE) · <b>Metabolic</b>: anemia (ซีด เสียเลือด), thyrotoxicosis, acidosis (DKA, ไต) · <b>Psychogenic</b>: วิตกกังวล (วินิจฉัยเมื่อตัดสาเหตุอื่น) (3) <b>Constitutional</b>: เบื่ออาหาร น้ำหนักลด เหงื่อกลางคืน (TB/มะเร็ง) (4) <b>ปัจจัยเสี่ยง/epidemiology</b>: สูบบุหรี่, สุรา (aspiration, Klebsiella), DM (melioidosis), ชาวนา/ดินน้ำ (melioidosis, leptospirosis), สัตว์ปีก (influenza), ผู้สัมผัสไข้หวัด/COVID/TB, travel, HIV risk, admit/ได้ ATB ภายใน 90 วัน (MRSA/Pseudomonas risk), aspiration (สำลัก ชัก ดื่มหนัก) (5) โรคร่วม (COPD, HF, CKD, ตับ, ภูมิคุ้มกันต่ำ/steroid), วัคซีน influenza/pneumococcal, แพ้ยา"
+   ],
+   [
+    "What physical examination would you perform on this patient?",
+    1,
+    25,
+    [
+     4,
+     5,
+     6
+    ],
+    "<b>ตรวจร่างกาย</b>: <b>V/S ครบ: T, BP, HR, RR, SpO₂</b> + mental status (เพื่อ CURB-65/qSOFA/SIRS) · ลักษณะ distress, accessory muscle, cyanosis · <b>ปอด</b>: chest expansion, trachea, <b>percussion (dull = consolidation/effusion)</b>, <b>breath sound</b> (bronchial breath sound, crackles, wheeze; ลดลงใน effusion), vocal resonance/egophony/tactile fremitus · <b>หัวใจ</b>: JVP, S3, murmur (IE), pericardial rub · ขาบวม/calf tenderness (DVT → PE), ซีด เหลือง (Mycoplasma hemolysis, lepto), ต่อมน้ำเหลือง, ผื่น, หูชั้นกลาง (bullous myringitis), ฟันผุ (aspiration), clubbing (chronic suppurative/มะเร็ง)"
+   ],
+   [
+    "What investigations would you send for this patient? State the purpose of each.",
+    2,
+    35,
+    [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "<b>วินิจฉัย/ตำแหน่ง</b>: <b>CXR PA ± lateral</b> — consolidation (lobar/air bronchogram), multilobar, effusion, cavity, abscess<br><b>หาเชื้อ (ก่อนให้ ATB แต่ไม่ให้ล่าช้า)</b>: <b>sputum Gram stain + culture</b> (คุณภาพดี: PMN >25, epithelial <10/LPF) · <b>hemoculture 2 ชุด</b> (severe CAP) · urinary antigen pneumococcus/Legionella (severe) · influenza/SARS-CoV-2 PCR (ฤดูระบาด) · ใน DM/ชาวนา: เพาะเชื้อ <i>B. pseudomallei</i> (melioidosis) · ± HIV test<br><b>ประเมินอวัยวะ/severity</b>: <b>CBC</b> (WBC, plt), <b>BUN/Cr</b> (CURB-65, AKI), <b>electrolytes</b> (Na — Legionella/SIADH), <b>LFT</b>, blood glucose, <b>ABG + lactate</b> (hypoxemia, PaO₂/FiO₂, acidosis, lactate ≥2 = hypoperfusion) · ± procalcitonin (ช่วยตัดสินหยุด ATB), troponin/EKG ถ้ามีเจ็บอก · <b>pleural tap</b> ถ้ามี effusion ปริมาณมาก"
+   ],
+   [
+    "Assess the severity of this patient’s illness and state where he should be treated.",
+    2,
+    15,
+    [
+     6
+    ],
+    "<b>Severity</b>: <b>CURB-65</b> = Confusion 1 + RR ≥30 1 + BP (DBP ≤60) 1 + BUN >19 (ถ้าสูง) + age <65 0 → ≥3 = severe · <b>qSOFA</b> (RR ≥22, SBP ≤100, altered mentation) = 3/3 → เสี่ยงตายสูง (Sepsis-3 — ตารางในสมุด: qSOFA ≥2, SBP <100, RR >20, GCS ≤14) · <b>SIRS</b> (T >38 หรือ <36, HR >90, RR >20 หรือ PaCO₂ <32, WBC >12,000 หรือ <4,000) ≥2 · ATS/IDSA severe CAP: minor criteria (RR ≥30, confusion, BUN ≥20, PaO₂/FiO₂ ≤250, multilobar, WBC <4,000, plt <100,000, T <36, hypotension ต้องให้ fluid) ≥3 → <b>ICU</b><br><b>สรุป</b>: severe CAP + sepsis (hypotension + hypoxemia + confusion) → O₂ target SpO₂ ≥92%, fluid 30 mL/kg ถ้า hypotension/lactate ≥4, <b>ATB ภายใน 1 ชม.</b>: beta-lactam (ceftriaxone) + macrolide (azithromycin) หรือ + respiratory FQ; ถ้าเป็น DM ชาวนาอีสาน สงสัย melioidosis → ceftazidime/meropenem"
+   ]
+  ]
+ },
+ "MEQ:MDCU74|RoX|3": {
+  "c": "A 45-year-old woman with no underlying disease comes to the hospital because her left leg has been swollen for 3 days. The swelling came on over one day, and her left shoe has become too tight. She has no swelling elsewhere. On examination, the heart and lungs are normal, there is no hepatosplenomegaly, and there is pitting edema of the left leg.",
+  "s": [
+   "What is the most likely diagnosis in this patient?",
+   [
+    "What additional history would you take from this patient?",
+    2,
+    24,
+    [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "<b>ประวัติ</b>: (1) <b>ลักษณะอาการ</b>: บวมทั้งขาหรือน่อง ปวด/เจ็บเวลาเดิน, <b>แดง ร้อน ไข้</b> (cellulitis), แผล/รอยแมลงกัด, เคยบวมแบบนี้ไหม (2) <b>Virchow triad</b> — <b>venous stasis</b>: นอนนาน/นอน รพ., <b>เดินทางไกล/นั่งเครื่องบิน >4 ชม.</b>, ใส่เฝือก, อัมพาต · <b>endothelial injury</b>: <b>trauma, ผ่าตัด</b> (โดยเฉพาะ orthopedic/pelvic ใน 3 เดือน), สายสวนหลอดเลือด · <b>hypercoagulability</b>: <b>ยาคุมกำเนิด/estrogen/HRT</b>, ตั้งครรภ์/หลังคลอด, <b>มะเร็ง</b> (น้ำหนักลด ก้อน เลือดออกทางช่องคลอดผิดปกติ ถ่ายเปลี่ยนนิสัย ไอเรื้อรัง — คัดกรองตามอายุ: mammogram, Pap/HPV), thrombophilia ในครอบครัว, เคยมี VTE, <b>แท้งบ่อย/ลิ่มเลือดแดง (APS)</b>, SLE, nephrotic syndrome, IBD, polycythemia, สูบบุหรี่, อ้วน (3) <b>ภาวะแทรกซ้อน — PE</b>: เหนื่อยเวลาออกแรง/พัก, <b>pleuritic chest pain</b>, ไอเป็นเลือด, ใจสั่น, เป็นลม (4) <b>ข้อมูลก่อนรักษา</b>: ประวัติเลือดออก แผลในกระเพาะ stroke ผ่าตัดเร็วๆ นี้ ตั้งครรภ์/ให้นม โรคไต/ตับ ยาที่ใช้ (drug interaction กับ DOAC/warfarin)"
+   ],
+   [
+    "What additional physical examination would you perform on this patient?",
+    2,
+    16,
+    [
+     6,
+     7,
+     8
+    ],
+    "<b>ตรวจร่างกาย</b>: V/S + <b>SpO₂, RR, HR</b> (PE) · ขา: <b>วัดเส้นรอบวงน่องสองข้าง</b> (10 cm ใต้ tibial tuberosity; ต่าง >3 cm มีนัย), pitting edema, <b>tenderness ตามแนว deep vein</b>, superficial collateral veins, สีผิว/อุณหภูมิ (แดงร้อน = cellulitis; phlegmasia cerulea dolens = ขาเขียวคล้ำ ischemia), ชีพจรปลายเท้า, Baker cyst ที่ข้อพับเข่า, ต่อมน้ำเหลืองขาหนีบ · ปอด/หัวใจ: tachypnea, loud P2, RV heave (PE) · <b>ตรวจหามะเร็ง</b>: เต้านม ท้อง (ก้อน ตับโต) ตรวจภายใน/อุ้งเชิงกราน ต่อมน้ำเหลือง · ผิวหนัง: livedo reticularis (APS)"
+   ],
+   "Before starting treatment, what else should you consider in this patient?"
+  ]
+ },
+ "MEQ:MDCU74|RoX|4": {
+  "c": "An 80-year-old woman with hypertension, type 2 diabetes mellitus, coronary artery disease and CKD stage 4 is admitted because of drowsiness. Her BUN is 132 mg/dL and her creatinine is 8.2 mg/dL. After initial treatment she is fully awake and can understand what the doctor tells her. She cannot speak because of expressive aphasia from a stroke 1 year ago, but she can answer with gestures. The doctor recommends hemodialysis.",
+  "s": [
+   "How would you obtain informed consent from this patient, who understands but cannot speak?",
+   "Explain the management of this patient according to the principles of beneficence, non-maleficence, social justice and autonomy."
+  ]
+ },
+ "MEQ:MDCU72|RoD|1": {
+  "c": "A 55-year-old Thai man with known chronic hepatitis B infection, who has been healthy and strong all along, comes to the hospital with progressive abdominal distension for 1 week. On physical examination, he has mildly icteric sclerae, positive shifting dullness and mild splenomegaly. CBC shows Hb 12 g/dL and platelets 90,000/µL. INR is 1.3.",
+  "s": [
+   [
+    "What is your provisional diagnosis for this patient? Give the supporting evidence.",
+    1,
+    15,
+    [
+     0,
+     1
+    ],
+    "<b>Provisional Dx</b>: <b>Chronic hepatitis B with liver cirrhosis and portal hypertension, newly decompensated (ascites + jaundice)</b> — สนับสนุน: ascites (shifting dullness), splenomegaly + <b>thrombocytopenia</b> (hypersplenism จาก portal HT; สมุดเขียน Plt↓), <b>INR 1.3</b> (ปกติ <1.1 = synthetic function ลด), jaundice · Hb 12 = mild anemia"
+   ],
+   [
+    "Outline the investigations you would send for this patient, with the purpose of each.",
+    1,
+    35,
+    [
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "<b>สาเหตุ/ตัวกระตุ้นของ decompensation ที่ต้องหา</b>: (1) <b>HBV reactivation/flare</b> (HBV DNA สูง, ALT สูง) (2) <b>superinfection</b>: <b>HDV</b> (anti-HDV), <b>HAV</b> (IgM anti-HAV), <b>HEV</b> (anti-HEV IgM/HEV RNA) — ตามโน้ตสมุด 'ส่ง serology ⇒ HAV, HEV, HDV' (± anti-HCV, anti-HIV ปัจจัยเสี่ยงร่วม) (3) <b>HCC</b> (AFP, imaging) (4) <b>portal/hepatic vein thrombosis</b> (Doppler) (5) <b>SBP</b>/infection (6) alcohol, ยา (NSAIDs, herbal) (7) GI bleeding<br><b>Investigations</b>: <b>① Diagnostic paracentesis</b> (ทุกรายที่ ascites ใหม่/admit): appearance, <b>SAAG</b> (≥1.1 g/dL = portal HT), <b>total protein</b> (<1.5 g/dL เสี่ยง SBP; ≥2.5 + SAAG ≥1.1 = cardiac/Budd–Chiari), <b>cell count + differential — PMN ≥250/mm³ = SBP</b> (สมุด: WBC 500, PMN 250), <b>culture ในขวด blood culture ข้างเตียง</b> ≥10 mL, ± glucose/LDH (secondary peritonitis), cytology/ADA ถ้าสงสัย · <b>② Liver</b>: total/direct bilirubin, AST/ALT, ALP, GGT, <b>albumin (total protein)</b>, <b>PT/INR</b> → Child–Pugh, MELD-Na · <b>③ Renal/electrolyte</b>: <b>BUN, Cr</b>, Na, K (baseline ก่อนให้ diuretic, หา AKI/HRS, hyponatremia) · <b>④ CBC</b> (plt, anemia — GI blood loss?) · <b>⑤ HBV status</b>: HBeAg, anti-HBe, <b>HBV DNA (quantitative)</b>, ALT · <b>⑥ HCC</b>: <b>AFP + ultrasound</b> (สมุด) → ถ้ามีก้อน multiphasic CT/MRI · <b>⑦ Imaging</b>: <b>US abdomen with Doppler</b> — liver nodularity, splenomegaly, ascites, mass, portal vein patency · <b>⑧ EGD</b> หา varices (plt <150k) · ⑨ glucose, lipid, urinalysis (± urine Na สำหรับ diuretic response)"
+   ],
+   [
+    "Interpret the investigation results of this patient.",
+    2,
+    10,
+    [
+     0
+    ],
+    "<b>แปลผล</b>: SAAG 1.7 (≥1.1) + protein 1.1 (<2.5) = <b>portal hypertensive (cirrhotic) ascites</b> · PMN 40 (<250) = <b>ไม่มี SBP</b> (protein <1.5 = เสี่ยง SBP) · <b>Child–Pugh</b>: bilirubin 2.6 (2) + albumin 2.8 (2) + INR 1.3 (1) + moderate ascites (2–3) + no encephalopathy (1) = <b>8–9 = class B</b> · HBeAg-negative chronic hepatitis B, HBV DNA 5.2×10⁴ (ไม่ต้องรอ DNA สูงกว่านี้) · ไม่มี HCC/PVT/superinfection · small varices ไม่มี red sign"
+   ],
+   [
+    "Outline the complete management of this patient.",
+    2,
+    40,
+    [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9
+    ],
+    "<b>1) Antiviral therapy (สำคัญที่สุด)</b>: decompensated cirrhosis + HBV DNA ตรวจพบ (ระดับใดก็ได้) → <b>nucleos(t)ide analogue ทันที ตลอดชีวิต</b>: <b>entecavir</b> (decompensated: 1 mg/day ตามฉลาก, ปรับตาม CrCl) หรือ <b>tenofovir</b> (TDF 300 mg/day หรือ TAF 25 mg/day) · <b>ห้าม PEG-IFN</b> ใน decompensated cirrhosis (โน้ตสมุดเขียน PEG-IFN — ใช้ได้เฉพาะ compensated/non-cirrhotic ที่เลือกราย) · ติดตาม HBV DNA q3 เดือนช่วงแรก, Cr/phosphate (TDF), lactic acidosis (entecavir ใน MELD สูง)<br><b>2) Ascites (grade 2)</b>: <b>จำกัดเกลือ Na 2 g/day (≈5 g NaCl/88 mmol)</b> ไม่ต้องจำกัดน้ำถ้า Na >125 · <b>spironolactone 100 mg ± furosemide 40 mg</b> (อัตรา 100:40 ปรับขึ้นทุก 3–5 วัน สูงสุด 400:160) · เป้าลดน้ำหนัก <b>0.5 kg/day</b> (ไม่มี edema) หรือ 1 kg/day (มี edema) · ติดตาม Na, K, Cr, น้ำหนัก · ถ้า <b>tense ascites → large-volume paracentesis + albumin 6–8 g/L ที่เอาออก</b> (ถ้า >5 L) · <b>หลีกเลี่ยง NSAIDs</b>, ACEI/ARB, aminoglycoside, contrast ไม่จำเป็น · ห้ามดื่มเหล้า · โภชนาการ: protein 1.2–1.5 g/kg/day, late-evening snack ไม่จำกัด protein<br><b>3) ป้องกันภาวะแทรกซ้อน</b>: <b>SBP prophylaxis</b> (norfloxacin/ciprofloxacin/TMP-SMX) ถ้า ascitic protein <1.5 ร่วมกับ Cr ≥1.2, BUN ≥25, Na ≤130 หรือ Child ≥9 + bilirubin ≥3 — รายนี้ยังไม่ครบเกณฑ์ ติดตาม · <b>Varices</b>: small ไม่มี red sign ใน Child B → พิจารณา NSBB (<b>carvedilol</b> ตาม Baveno VII ถ้ามี CSPH ซึ่งรายนี้มี ascites แล้ว) · <b>HCC surveillance</b>: <b>US ± AFP ทุก 6 เดือน</b> (ยังเสี่ยงแม้กดไวรัสได้) · Hepatic encephalopathy: แนะนำอาการ, หลีกเลี่ยงท้องผูก/sedative<br><b>4) Vaccination</b>: hepatitis A (anti-HAV IgG ลบ), influenza, pneumococcal, COVID-19<br><b>5) ส่งประเมิน liver transplantation</b>: decompensated cirrhosis (ascites) / MELD ≥15 — ติดตาม recompensation หลังกดไวรัส<br><b>6) Family/public health</b>: ตรวจ HBsAg/anti-HBs/anti-HBc คู่นอนและสมาชิกในบ้าน + ฉีดวัคซีน HBV ผู้ที่ยังไม่มีภูมิ · ไม่บริจาคเลือด · ไม่ใช้มีดโกน/แปรงฟันร่วม<br><b>7) ติดตาม</b>: นัด 1–2 สัปดาห์ (น้ำหนัก, Na/K/Cr), HBV DNA, Child–Pugh/MELD, ascitic fluid ซ้ำถ้าไข้/ปวดท้อง/แย่ลง"
+   ]
+  ]
+ },
+ "MEQ:MDCU72|RoD|2": {
+  "c": "A 56-year-old man with dilated cardiomyopathy has been admitted with congestive heart failure 2–3 times per year. He was admitted again 6 days ago with dyspnea and leg swelling. He has now recovered, can walk along the ward without breathlessness and will go home tomorrow. He says that he does not know what he should do to stay out of the hospital.",
+  "s": [
+   "What self-care advice would you give this patient to prevent further admissions?"
+  ]
+ },
+ "MEQ:MDCU72|RoD|3": {
+  "c": "A 66-year-old woman with advanced-stage colon cancer and lung metastases is bedridden and is cared for at home by her relatives with an oxygen cannula. The family had previously discussed her care with the doctor and agreed on no tube and no CPR. Today she is brought back to the hospital with severe dyspnea. Her oxygen saturation is 88% on a mask with bag at 12 L/min.",
+  "s": [
+   "Should this patient be intubated? Discuss according to the principles of autonomy, beneficence, non-maleficence and justice.",
+   "How would you assess the prognosis of this patient? Name the tools you would use.",
+   "Outline the palliative management of this patient’s dyspnea and her end-of-life care."
+  ]
+ },
+ "MEQ:MDCU69|RoD|1": {
+  "c": "A 72-year-old woman with hypertension and type 2 diabetes mellitus comes to the hospital with palpitations and mild exertional dyspnea for 4 days. Her blood pressure is 132/80 mmHg, pulse irregularly irregular at 136/min, respiratory rate 20/min and SpO<sub>2</sub> 97%. There are no signs of heart failure. The EKG shows atrial fibrillation with narrow QRS complexes and a ventricular rate of about 140/min. TSH is normal, creatinine is 1.0 mg/dL and Hb is 13 g/dL. Echocardiogram shows LVEF 58%, mild left atrial enlargement and no significant valvular disease.",
+  "s": [
+   "Outline five principles for the treatment and care of this patient, using a holistic approach."
+  ]
+ },
+ "MEQ:MDCU69|RoD|2": {
+  "c": "A 50-year-old man, a night-shift security guard, comes to the hospital with progressive abdominal distension for 10 days. He has drunk alcohol regularly for many years. He now has to leave his belt undone, and lying flat makes his abdomen feel tight. He is conscious and oriented, and he has never had an abdominal operation.",
+  "s": [
+   [
+    "List the general causes of abdominal distension that you would consider in your approach.",
+    1,
+    15,
+    [
+     0,
+     1,
+     2
+    ],
+    "<b>สาเหตุท้องโต (6 F)</b>: <b>Fluid</b> (ascites) · <b>Fat</b> (obesity — ค่อยเป็นค่อยไป) · <b>Flatus</b> (bowel obstruction/ileus, aerophagia — ท้องอืด ปวดบิด อาเจียน ไม่ผายลม, เคาะ tympany) · <b>Feces</b> (ท้องผูกรุนแรง/fecal impaction) · <b>Fetus</b> (หญิงวัยเจริญพันธุ์) · <b>Fatal growth / Fibroid</b> (ก้อนในท้อง, organomegaly — hepatosplenomegaly, ovarian/renal mass) + full bladder (urinary retention)"
+   ],
+   [
+    "Describe how the history and physical examination would help you differentiate between these causes.",
+    1,
+    25,
+    [
+     3,
+     4,
+     5,
+     6,
+     7
+    ],
+    "<b>ประวัติ</b>: ระยะเวลาและความเร็ว (วัน = fluid/flatus; เดือน–ปี = fat/mass) · ปวดท้อง/ไข้ (SBP, TB peritonitis, pancreatitis) · ขาบวม ดีซ่าน ปัสสาวะเข้ม อาเจียนเป็นเลือด/ถ่ายดำ สับสน (cirrhosis + complications) · <b>สุรา</b> (ปริมาณ ระยะเวลา), HBV/HCV risk, ยา/สมุนไพร · เหนื่อย นอนราบไม่ได้ (HF, constrictive pericarditis) · ปัสสาวะเป็นฟอง/บวมหน้า (nephrotic) · ถ่าย/ผายลม อาเจียน (obstruction) · น้ำหนักลด เบื่ออาหาร (malignancy, TB) · ประจำเดือน (ตั้งครรภ์, ovarian tumor)<br><b>ตรวจร่างกาย</b>: ท้อง — bulging flanks, <b>shifting dullness</b> (sensitive), <b>fluid thrill</b> (ascites มาก), tympany (gas), ก้อน/ตับม้ามโต, caput medusae · <b>stigmata of chronic liver disease</b>: jaundice, spider nevi, palmar erythema, gynecomastia, parotid enlargement, asterixis · <b>JVP</b> (สูง = cardiac/constrictive) · edema, pleural effusion · LN (Virchow), PR/PV (peritoneal carcinomatosis — Blumer's shelf)"
+   ],
+   "What further investigations would you send for this patient? Give the purpose and the expected findings of each."
+  ]
+ },
+ "MEQ:MDCU69|RoD|3": {
+  "c": "A 45-year-old farmer is brought to the emergency department 1 hour after drinking an insecticide in a suicide attempt. He is drowsy, with profuse sweating, salivation and lacrimation. His pupils are pinpoint. Blood pressure is 100/60 mmHg, pulse rate 48/min and respiratory rate 28/min. Diffuse wheezing and crepitations are heard in both lungs, and muscle fasciculations are present.",
+  "s": [
+   [
+    "What is your provisional diagnosis for this patient? Explain it from the clinical findings.",
+    1,
+    15,
+    [
+     0,
+     1
+    ],
+    "<b>Provisional Dx</b>: <b>Organophosphate (or carbamate) insecticide poisoning → cholinergic crisis</b> · <b>Muscarinic</b> (DUMBBELSS/SLUDGE): diarrhea, urination, <b>miosis</b>, <b>bradycardia</b>, <b>bronchorrhea + bronchospasm</b>, emesis, lacrimation, <b>salivation, sweating</b> · <b>Nicotinic</b>: <b>fasciculation</b>, weakness → paralysis (หายใจล้มเหลว), อาจ tachycardia/HT · <b>CNS</b>: ซึม สับสน ชัก โคม่า"
+   ],
+   [
+    "Name the specific test that confirms the diagnosis and state its expected result.",
+    1,
+    15,
+    [
+     2,
+     3
+    ],
+    "<b>Specific test</b>: <b>serum (plasma) butyrylcholinesterase (pseudocholinesterase)</b> — sensitive, ตรวจง่าย ไวต่อการสัมผัส แต่ไม่สัมพันธ์กับความรุนแรง · <b>RBC acetylcholinesterase activity</b> — สะท้อน AChE ที่ synapse ได้ดีกว่า ใช้ประเมินความรุนแรง/ติดตาม (ลด &gt;50% มักมีอาการ) · ผลที่คาด: <b>ลดลงอย่างมาก</b> · การวินิจฉัยหลักใช้ clinical toxidrome — <b>ไม่ต้องรอผลก่อนให้ antidote</b> · อื่น: ABG, electrolyte, glucose, EKG (QTc ยาว, bradycardia), CXR, amylase/lipase"
+   ],
+   [
+    "Which antidotes and adjunctive drug would you give this patient? State the dose of each antidote.",
+    2,
+    20,
+    [
+     0,
+     3,
+     4,
+     6
+    ],
+    "<b>1. Atropine</b> (antidote หลัก ให้ทันที): IV <b>1–3 mg</b> แล้ว<b>เพิ่มเป็นเท่าตัวทุก 3–5 นาที</b>จนได้ <b>atropinization</b> → ต่อ infusion 10–20% ของขนาดที่ใช้ทั้งหมดต่อชั่วโมง<br><b>2. Pralidoxime (2-PAM, oxime)</b>: ขนาด (WHO) loading 30 mg/kg IV แล้ว 8 mg/kg/h · ไม่ช่วยใน carbamate (reversible อยู่แล้ว)<br><b>3. Benzodiazepine (diazepam)</b>: หยุดชัก ลด fasciculation/agitation"
+   ],
+   [
+    "Explain the mechanism of action of each of these drugs.",
+    2,
+    20,
+    [
+     1,
+     5
+    ],
+    "<b>Atropine</b>: <b>competitive antagonist ที่ muscarinic receptor</b> → ลด bronchorrhea, bronchospasm, bradycardia, salivation/sweating · <b>ไม่แก้ nicotinic effect</b> (กล้ามเนื้ออ่อนแรง/อัมพาต)<br><b>Pralidoxime</b>: OP จับ (phosphorylate) serine ที่ active site ของ AChE → oxime มี nucleophilic oxime group ดึง phosphoryl group ออก → <b>reactivate acetylcholinesterase</b> · ต้องให้<b>ก่อน 'aging'</b> (การสูญเสีย alkyl group ทำให้ OP–AChE จับถาวร — เร็วใน dimethyl OP) · แก้ทั้ง <b>nicotinic</b> (กล้ามเนื้ออ่อนแรง/หายใจ) และ muscarinic บางส่วน<br><b>Benzodiazepine (diazepam)</b>: <b>GABA-A agonist</b> → หยุดชัก"
+   ],
+   [
+    "What is the end point of antidote therapy in this patient?",
+    2,
+    10,
+    [
+     2
+    ],
+    "<b>End point ของ atropinization</b>: <b>chest clear (ไม่มี crepitation/wheeze, เสมหะแห้ง)</b> — สำคัญที่สุด, HR &gt;80/min, SBP &gt;80 mmHg, รูม่านตาไม่ pinpoint, ผิว/รักแร้แห้ง · ระวัง atropine toxicity (สับสน ไข้ ท้องอืด ปัสสาวะคั่ง) → ลดขนาด"
+   ],
+   "Outline the other key steps in the management of this patient."
+  ]
+ },
+ "MEQ:MDCU69|RoD|4": {
+  "c": "A 68-year-old retired teacher, who is fully conscious and has decision-making capacity, was admitted for chronic cough and weight loss. Investigations confirm stage IV non-small cell lung cancer with bone metastases. Before you meet him, his two children ask you not to tell him the diagnosis because \"he will lose hope\", and ask you to tell him it is only a lung infection. The patient keeps asking what is wrong with him.",
+  "s": [
+   "Identify the ethical issues in this case and analyze them using the four principles of medical ethics.",
+   [
+    "How would you manage this situation with the patient’s children?",
+    2,
+    20,
+    [
+     0,
+     1
+    ],
+    "<b>1. คุยกับครอบครัวก่อน</b> (family meeting): รับฟังและยอมรับความกังวล ('อยากปกป้องพ่อ') · ถามว่ากลัวอะไร · อธิบายว่าผู้ป่วยมีสิทธิตามกฎหมายและจริยธรรมที่จะรู้ ผู้ป่วยกำลังถามเอง และการปกปิดมักทำให้กังวลมากขึ้น/เสียโอกาสวางแผน · <b>ไม่รับปากว่าจะโกหก</b> แต่สัญญาว่าจะบอกอย่างนุ่มนวล ค่อยเป็นค่อยไป ตามที่ผู้ป่วยต้องการ และให้ครอบครัวอยู่ด้วยถ้าผู้ป่วยอนุญาต"
+   ],
+   [
+    "How would you break the bad news to this patient, and what would you plan for him afterwards?",
+    2,
+    40,
+    [
+     2,
+     3,
+     4,
+     5
+    ],
+    "<b>2. ถามผู้ป่วยว่าต้องการรู้แค่ไหน</b>: บางคนอยากรู้ทั้งหมด บางคนอยากให้ลูกตัดสินใจแทน (เคารพการเลือกนั้น = autonomy) · ผู้ป่วยรายนี้ถามตรง → ต้องตอบตามความจริง<br><b>3. แจ้งข่าวร้ายแบบ SPIKES</b>: <b>S</b>etting — ห้องเป็นส่วนตัว นั่งลง ปิดโทรศัพท์ มีเวลา ให้คนที่ผู้ป่วยต้องการอยู่ด้วย · <b>P</b>erception — ถามว่าผู้ป่วยเข้าใจอาการตนเองอย่างไร · <b>I</b>nvitation — ถามว่าอยากรู้รายละเอียดแค่ไหน · <b>K</b>nowledge — warning shot ('ผลตรวจไม่ค่อยดีนัก') แล้วบอกตรงด้วยภาษาง่าย ทีละน้อย หยุดให้ซักถาม · <b>E</b>motions — รับรู้และตอบสนองต่ออารมณ์ (empathic response, ความเงียบ) · <b>S</b>trategy &amp; Summary — สรุป วางแผนต่อ ให้ความหวังที่เป็นจริง (การคุมอาการ คุณภาพชีวิต การรักษาที่มี) ยืนยันว่าจะไม่ทอดทิ้ง<br><b>4. แผนต่อเนื่อง</b>: ส่งปรึกษา oncologist (molecular testing, systemic therapy), <b>palliative care</b> (ปวดกระดูก — analgesic, radiotherapy), <b>advance care planning</b>/หนังสือแสดงเจตนา (ม.12), ประเมินภาวะซึมเศร้า/ความเสี่ยงทำร้ายตนเอง, สนับสนุนครอบครัว · <b>บันทึก</b>การสนทนาในเวชระเบียน · ถ้ายังขัดแย้ง → ปรึกษา ethics committee/ทีม"
+   ]
+  ]
+ },
+ "MEQ:MDCU68|RoC|2": {
+  "c": "A 62-year-old man has passed black, sticky, tarry stools for 2 days and felt dizzy on standing this morning. He has knee osteoarthritis and has been taking diclofenac for 1 month. He has no history of liver disease or alcohol use. On physical examination, his blood pressure is 96/60 mmHg while lying down and his heart rate is 112/min. His conjunctivae are pale, and there are no stigmata of chronic liver disease. Rectal examination shows black tarry stool.",
+  "s": [
+   [
+    "What is your provisional diagnosis for this patient?",
+    1,
+    15,
+    [
+     0,
+     1
+    ],
+    "<b>Provisional Dx</b>: <b>Upper GI bleeding (melena) — most likely NSAID-induced peptic ulcer bleeding</b> with hypovolemia (HR 112, BP 96/60, orthostatic dizziness = เสียเลือดราว 20–30%) · DDx: gastric/duodenal ulcer, erosive gastritis, varices (ไม่มีโรคตับ), Mallory-Weiss tear, gastric cancer, Dieulafoy"
+   ],
+   [
+    "What investigations would you send for this patient?",
+    1,
+    30,
+    [
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "<b>Investigations</b>: ① <b>CBC</b> (Hb ช่วงแรกอาจยังไม่ลด; plt) ② <b>BUN/Cr</b> — BUN:Cr >30 สนับสนุน UGIB (ดูดซึมเลือดในลำไส้) ③ <b>PT/INR, aPTT</b> ④ <b>blood group & crossmatch</b> (G/M PRC) ⑤ electrolytes, glucose, LFT ⑥ EKG ± troponin (ผู้สูงอายุ ซีด เสี่ยง demand ischemia) ⑦ <b>risk stratification: Glasgow-Blatchford score</b> (BUN, Hb, SBP, HR, melena, syncope, liver disease, heart failure — score 0–1 = low risk OPD ได้) ⑧ <b>EGD ภายใน 24 ชม.</b> หลัง resuscitation (วินิจฉัย + รักษา + Forrest classification) ⑨ <b>H. pylori</b> (biopsy rapid urease/histology ระหว่าง EGD — ผลลบช่วงเลือดออกให้ตรวจซ้ำ)"
+   ],
+   "Outline the treatment of this patient."
+  ]
+ }
+}

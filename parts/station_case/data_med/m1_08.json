@@ -1,0 +1,114 @@
+{
+ "MDCU77|RoD|1": {
+  "c": "A 62-year-old man comes to the hospital because he has been passing fresh blood per rectum. The most recent episode was this morning. He is alert and walks into the room without help. Blood pressure is 126/76 mmHg and pulse rate 84/min. He is a simulated patient and will answer your questions. The examiner is observing.",
+  "s": [
+   "Take a history from this patient.",
+   "Give two differential diagnoses for this patient’s bleeding.",
+   "Explain to the patient which examinations and investigations will be done next."
+  ]
+ },
+ "MDCU77|RoD|2": {
+  "c": "A 56-year-old man was found to have hypertension 2 months ago and has started taking medicine. His blood pressure at the clinic varies from visit to visit, and he wants to monitor it at home. He has never used a blood pressure monitor before. A sphygmomanometer, a stethoscope, cuffs of several sizes and an automatic upper-arm monitor are on the table. The examiner is observing.",
+  "s": [
+   "Explain to this patient the correct method of measuring blood pressure at home.",
+   "Measure the blood pressure of the examiner or the simulated patient, and report the result."
+  ]
+ },
+ "MDCU77|RoD|3": {
+  "c": "A 52-year-old man with lymphoma received chemotherapy 9 days ago. He has had fever with shaking chills since last night. He is tired but fully conscious. Temperature is 40°C, blood pressure 80/40 mmHg, pulse rate 128/min and respiratory rate 26/min. He weighs 60 kg and has no heart or kidney disease. A venipuncture arm model, blood collection tubes and blood culture bottles are provided. The examiner is observing.",
+  "s": [
+   "Ask for this patient’s permission and demonstrate venipuncture from the cubital fossa.",
+   "Describe how you will give intravenous fluid to this patient."
+  ]
+ },
+ "MDCU77|RoD|4": {
+  "c": "A 16-year-old boy tells his mother that his urine has been red since this morning. He has no dysuria, flank pain or injury, and he has not eaten any colored food or taken any medicine. Blood pressure is 118/74 mmHg, and there is no edema or rash. The dipstick test is positive for blood, and urinalysis shows hematuria. A picture of his urine before and after centrifugation is shown.",
+  "s": [
+   "Describe and interpret what is seen in this picture.",
+   "Give one differential diagnosis for the cause of this patient’s red urine."
+  ]
+ },
+ "MDCU77|RoD|5": {
+  "c": "A 33-year-old man and his 29-year-old wife come for preconception counseling because they are both pale. The man is known to have HbH disease. His wife’s hemoglobin and DNA studies show HbE trait together with α-thalassemia-1 trait. She has no abnormal bleeding, and neither of them takes any regular medicine. They want to know the risk for their future child.",
+  "s": [
+   "What are the chances that their child will have thalassemia disease? State the chance of each type.",
+   [
+    "Explain why the father is pale.",
+    2,
+    2,
+    [
+     0,
+     1
+    ],
+    "<b>พ่อ (HbH disease, เหลือ α-gene 1 ใน 4)</b>: สร้าง α-globin ได้น้อยมาก → β-globin ส่วนเกินรวมเป็น <b>β₄ tetramer = HbH</b> ซึ่งไม่เสถียร ตกตะกอนเป็น <b>inclusion bodies</b> ใน RBC แก่ (oxidative stress) → RBC ถูกทำลายที่ม้าม = <b>chronic hemolytic anemia</b> (+ HbH มี O₂ affinity สูง ปล่อย O₂ ได้ไม่ดี) ร่วมกับสร้าง Hb ได้น้อย → microcytic hypochromic anemia (Hb ~7–10), ซีดเหลือง ม้ามโต · ซีดมากขึ้นเมื่อติดเชื้อ/ไข้/ได้ยา oxidant (hemolytic crisis)"
+   ],
+   [
+    "Explain why the mother is pale.",
+    2,
+    2,
+    [
+     2,
+     3
+    ],
+    "<b>แม่ (α-thal-1 trait + HbE trait)</b>: α-globin ลดลงครึ่งหนึ่ง + <b>HbE (β26 Glu→Lys) สร้าง cryptic splice site → mRNA ปกติน้อยลง = βE สร้างได้น้อย (mild β⁺-thalassemia phenotype)</b> → การสร้าง Hb รวมลดลงเล็กน้อย → microcytosis, hypochromia, anemia เล็กน้อยหรือไม่ซีดเลย (ระดับ globin สองสายลดลงทั้งคู่จึงไม่ค่อยมี chain imbalance/hemolysis) · <b>ถ้าแม่ซีดชัด ต้องหาสาเหตุอื่นร่วม</b> โดยเฉพาะ <b>iron deficiency</b> (ตรวจ ferritin) — ไม่ควรให้เหล็กโดยไม่ตรวจ"
+   ]
+  ]
+ },
+ "MDCU77|RoD|6": {
+  "c": "A 68-year-old man who has smoked 50 pack-years has had progressive exertional dyspnea for several years. He has lost 6 kg over the past 3 months and now coughs more than before. Temperature is 36.8°C, respiratory rate 22/min and SpO<sub>2</sub> 90% on room air. Breath sounds are decreased over both lungs. He has no enlarged lymph nodes. His chest radiograph is shown.",
+  "s": [
+   "Describe this chest radiograph in a systematic manner.",
+   "What is the diagnosis? State every abnormality that needs attention in this patient."
+  ]
+ },
+ "MDCU77|RoD|7": {
+  "c": "A 65-year-old man with poorly controlled hypertension suddenly developed severe headache, vertigo and vomiting while watching television 1 hour ago, and he is unable to walk. Blood pressure is 210/110 mmHg, pulse rate 72/min and capillary glucose 141 mg/dL. He is sleepy but obeys commands, and he misses the target on finger-to-nose testing. A non-contrast CT scan of the brain is shown.",
+  "s": [
+   "Describe the findings on this CT scan.",
+   "What is the diagnosis, including the most likely cause?"
+  ]
+ },
+ "MDCU77|RoD|8": {
+  "c": "A 56-year-old woman with diabetes mellitus, who grows vegetables for a living, has had acute pain and swelling of her right knee for 2 days and cannot bear weight. Temperature is 39.1°C, pulse rate 108/min and blood pressure 124/72 mmHg. The knee is red, hot and tense, and every movement is painful. The other joints are normal. Joint aspiration yields turbid fluid. The Gram stain of the synovial fluid is shown.",
+  "s": [
+   "Describe the findings on this Gram stain.",
+   "Name two organisms that are likely to be the cause.",
+   "Choose an appropriate empirical antibiotic for this patient."
+  ]
+ },
+ "MDCU77|RoD|9": {
+  "c": "A healthy 45-year-old man comes for a check-up before starting a new job. He has no symptoms, does not drink alcohol, and takes no medicine or supplements. His vital signs and physical examination are normal. Laboratory results: HBsAg negative, anti-HBs negative, anti-HBc positive, anti-HCV positive, AST 45 U/L and ALT 60 U/L.",
+  "s": [
+   "Interpret these laboratory results.",
+   [
+    "What further investigations would you request for this patient?",
+    2,
+    2,
+    [
+     0,
+     1,
+     2
+    ],
+    "<b>ตรวจเพิ่ม</b>: <b>HCV RNA (viral load)</b> ± genotype · <b>HBV DNA</b> (หา occult HBV — สำคัญก่อนให้ DAA) · anti-HBc IgM ถ้าสงสัย acute · LFT, albumin, PT/INR, CBC/platelet, Cr · ประเมิน fibrosis: <b>APRI/FIB-4, transient elastography (FibroScan)</b> · ultrasound ตับ · anti-HIV"
+   ],
+   [
+    "What management would you give this patient after you have those results?",
+    2,
+    2,
+    [
+     3,
+     4,
+     5
+    ],
+    "<b>รักษา</b>: ถ้า HCV RNA + → <b>DAA pan-genotypic: sofosbuvir/velpatasvir 12 สัปดาห์</b> (บัญชียาหลักไทย) → ตรวจ <b>SVR12</b> · <b>ระวัง HBV reactivation ระหว่าง/หลัง DAA</b> ในผู้มี anti-HBc + → ติดตาม ALT (± HBV DNA) ถ้า HBsAg + ต้องให้ prophylaxis · <b>HBV vaccine</b>: ให้ 1 เข็มแล้วตรวจ anti-HBs (ถ้า ≥ 10 = มีภูมิแล้ว; ถ้าไม่ขึ้นให้ครบชุด) · ถ้ามี cirrhosis: เฝ้าระวัง HCC (U/S ± AFP ทุก 6 เดือน) แม้หาย HCV · คำแนะนำ: งดสุรา ไม่ใช้เข็ม/มีดโกน/แปรงฟันร่วม ตรวจคู่นอน/ครอบครัว · ถ้า HCV RNA − = หายแล้ว ไม่ต้องรักษา (ไม่ใช่ภูมิคุ้มกัน ติดซ้ำได้)"
+   ]
+  ]
+ },
+ "MDCU77|RoD|10": {
+  "c": "A 40-year-old woman has had palpitations, weight loss of 6 kg and heat intolerance for 4 months. Pulse rate is 112/min and blood pressure 134/66 mmHg. The thyroid gland is diffusely enlarged, and a nodule is palpable in the right lobe. No cervical lymph node is enlarged. TSH is suppressed, and free T4 is elevated. She has two children and does not plan another pregnancy. Her thyroid scan is shown.",
+  "s": [
+   "Read this thyroid scan and give your conclusion.",
+   "Outline the further management of this patient."
+  ]
+ }
+}

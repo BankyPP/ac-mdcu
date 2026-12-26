@@ -1,0 +1,441 @@
+{
+ "MEQ:MDCU78|RoB|1": {
+  "c": "=",
+  "s": [
+   "Take a focused history from this patient, and state the rationale for each item you ask.",
+   "What is the complete diagnosis of this patient, including her gravidity, parity and gestational age?",
+   "List five risk factors for this condition.",
+   "Outline your immediate management of this patient."
+  ]
+ },
+ "MEQ:MDCU78|RoB|2": {
+  "c": "A 28-year-old married Thai woman comes to the emergency department because of lower abdominal pain for 2 hours. She came straight from work because the pain did not go away. She is fully conscious and able to answer your questions.",
+  "s": [
+   [
+    "What history would you take from this patient?",
+    1,
+    4,
+    [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "<b>ประวัติ</b>: อาการปวด (ตำแหน่ง เริ่มเมื่อไร ลักษณะ ความรุนแรง การร้าวไปไหล่/ทวารหนัก ปัจจัยกระตุ้น/บรรเทา) · <b>เลือดออกทางช่องคลอด</b> (ปริมาณ สี ก้อนเนื้อ) · <b>LMP</b>, ประจำเดือนสม่ำเสมอไหม, การคุมกำเนิด (IUD, ยาคุม, ยาคุมฉุกเฉิน), อาการแพ้ท้อง/ตรวจครรภ์เอง · ประวัติ <b>เสี่ยง ectopic</b>: PID/STI, ตกขาวผิดปกติ, ectopic ครั้งก่อน, ผ่าตัดท่อรังไข่/ผ่าตัดช่องท้อง-อุ้งเชิงกราน, ใส่ IUD, ใช้ ART/รักษาภาวะมีบุตรยาก, สูบบุหรี่, คู่นอนหลายคน · ไข้ ตกขาว คลื่นไส้อาเจียน ท้องเสีย ปัสสาวะแสบขัด (แยก PID, appendicitis, UTI/นิ่ว) · <b>อาการเสียเลือด</b> หน้ามืด เป็นลม ใจสั่น · โรคประจำตัว ยา แพ้ยา ผ่าตัดเดิม ประวัติ Pap"
+   ],
+   [
+    "What physical examination would you perform on this patient?",
+    1,
+    2,
+    [
+     6,
+     7,
+     8
+    ],
+    "<b>PE</b>: V/S (BP, PR, RR, BT ± orthostatic), ซีด เหงื่อออก ตัวเย็น, <b>ท้อง</b>: กดเจ็บ (ตำแหน่ง), guarding, rebound tenderness, distension, bowel sound · <b>ตรวจภายใน</b> (ทำเมื่อ stable): sterile speculum ดูแหล่งเลือด/cervical os เปิดหรือปิด/เนื้อเยื่อ/ตกขาว, bimanual — cervical motion tenderness, adnexal mass/tenderness, ขนาดมดลูก, cul-de-sac bulging/tenderness"
+   ],
+   "Give three possible diagnoses for this patient, with your reasons.",
+   "What investigations would you order for this patient?",
+   [
+    "What is your diagnosis now?",
+    4,
+    1,
+    [
+     0
+    ],
+    "<b>Dx: ruptured left tubal ectopic pregnancy with hypovolemic shock (hemoperitoneum)</b>"
+   ],
+   [
+    "Describe how you would manage this patient.",
+    4,
+    9,
+    [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "<b>Management</b>: (1) เรียก senior OB + วิสัญญี, admit/ห้องผ่าตัดฉุกเฉิน, NPO · (2) <b>Resuscitation</b>: O<sub>2</sub> 10–15 L/min, เปิด IV 2 เส้นขนาดใหญ่ (16–18 G) ให้ crystalloid (RL/NSS) 1–2 L bolus (ปรับตามการตอบสนอง), Foley monitor UO, monitor V/S ต่อเนื่อง · ส่ง CBC, group + Rh, <b>crossmatch PRC 2–4 U</b> (ให้เลือดถ้า Hb ต่ำ/ไม่ตอบสนอง crystalloid; O-neg ถ้าฉุกเฉินมาก) · (3) <b>ผ่าตัดฉุกเฉิน</b> (ไม่ควรรอให้ stable ก่อน — ผ่าตัดเพื่อควบคุมเลือดไปพร้อมการ resuscitate): <b>laparotomy</b> (เร็วที่สุดเมื่อ unstable; laparoscopy ได้ถ้า surgeon ชำนาญและ stable พอ) → <b>left salpingectomy</b> เป็นการรักษามาตรฐาน (tubal rupture/ bleeding); ตรวจ tube ข้างขวา — ถ้า tube ขวาผิดปกติและต้องการมีบุตร อาจพิจารณา salpingostomy ข้างซ้าย (ถ้าทำได้ ปลอดภัย) แต่ในผู้ป่วย shock → salpingectomy · ดูดเลือดออกให้หมด ส่ง tissue พยาธิ · (4) <b>Methotrexate ห้ามใช้</b> (hemodynamically unstable, rupture) · (5) หลังผ่าตัด: monitor Hb/V/S, หากเป็น Rh negative ให้ <b>anti-D 300 µg IM</b>, ถ้าทำ salpingostomy ติดตาม β-hCG weekly จน negative · (6) <b>Counseling</b>: ท้องนอกมดลูกซ้ำ ~ 10–15%, ท้องครั้งต่อไปควรฝากครรภ์ตั้งแต่เนิ่น ๆ + US ยืนยัน IUP ภายใน 6–7 wk, ความสามารถมีบุตร (tube ขวาปกติ → โอกาส IUP ~ 60–70%; ผิดปกติอาจต้อง IVF), คุมกำเนิด, ตรวจ/รักษา <b>PID/STI</b> (CT/NG, HIV, syphilis) ทั้งผู้ป่วยและคู่นอน, งดสูบบุหรี่/ลดเสี่ยง, safe sex"
+   ]
+  ]
+ },
+ "MEQ:MDCU78|RoB|3": {
+  "c": "A 16-year-old girl comes to the gynecology clinic with her mother because she can feel a mass in her abdomen. She is a high-school student. She looks well and walks into the room normally.",
+  "s": [
+   "Take a focused history from this patient, and give the reason for asking each item. Answer in a table with two columns (history item and reason).",
+   [
+    "What is your provisional diagnosis?",
+    2,
+    2,
+    [
+     0
+    ],
+    "<b>Provisional diagnosis: mature cystic teratoma (dermoid cyst) of the ovary</b> (unilocular cyst 7×8 cm with dot-dash echoes = hair/sebaceous floating)"
+   ],
+   [
+    "What is your initial management plan for this patient?",
+    2,
+    3,
+    [
+     1,
+     2,
+     3,
+     4
+    ],
+    "<b>แนวทางเบื้องต้น</b>: อธิบายผู้ป่วย/ผู้ปกครอง (benign tumor ส่วนใหญ่, แต่ขนาด 7–8 cm เสี่ยง torsion, rupture, infection, malignant transformation ~ 1–2%) · วางแผน<b>ผ่าตัดแบบ elective: ovarian cystectomy</b> (laparoscopy ถ้าทำได้, ถ้าก้อนใหญ่/สงสัยร้ายใช้ laparotomy) <b>เก็บรังไข่ข้างนั้นและเนื้อรังไข่ปกติ</b> เพราะอายุ 16 ปี (fertility preservation), ใช้ retrieval bag + ล้างช่องท้องกัน chemical peritonitis, ตรวจ contralateral ovary (dermoid สองข้างได้ ~ 10–15%), ส่งชิ้นเนื้อพยาธิ · ก่อนผ่าตัด: UPT, tumor markers (AFP, β-hCG, LDH, CA-125) เพื่อตัด germ cell tumor/malignancy, CBC · แนะนำหลีกเลี่ยงกิจกรรมที่รุนแรงมากและกลับมาทันทีหากปวดท้องรุนแรง (torsion)"
+   ],
+   "What investigations would you order for this patient?",
+   "What is your diagnosis now?",
+   "Outline the management of this patient."
+  ]
+ },
+ "MEQ:MDCU78|RoB|4": {
+  "c": "A 26-year-old woman comes to the gynecology clinic because she has noticed ulcers on her labia majora for 4 days. She has never had this problem before. She has no underlying disease and no drug allergy.",
+  "s": [
+   "List five differential diagnoses for this patient, with the reason for each.",
+   [
+    "Based on the photograph, what is your diagnosis?",
+    2,
+    10,
+    [
+     0
+    ],
+    "<b>Dx: Primary genital herpes (HSV infection, first episode — มักเป็น HSV-2)</b> — แผลตื้นหลายแผลเป็นกลุ่มบน vulva ฐานแดง เชื่อมกัน มี exudate (หลังจาก vesicle แตก)"
+   ],
+   [
+    "What further assessment and investigations would you perform for this patient?",
+    2,
+    20,
+    [
+     1,
+     2,
+     3,
+     4
+    ],
+    "<b>Investigation</b>: ก) ซักประวัติ/ตรวจ: prodrome (แสบ คัน ปวดเสียวก่อนมีตุ่ม), ไข้ ปวดเมื่อย, ปวดแสบเวลาปัสสาวะ/ปัสสาวะไม่ออก, ต่อมน้ำเหลืองขาหนีบโต, ประวัติเพศสัมพันธ์/คู่นอน/คุมกำเนิด, UPT · ข) <b>ยืนยัน HSV</b>: <b>HSV PCR</b> (swab ฐานแผล/น้ำจากตุ่ม — sensitivity สูงสุด) หรือ <b>viral culture</b>; Tzanck smear (multinucleated giant cells with intranuclear inclusions; sensitivity ต่ำ, ไม่แยก HSV/VZV); DFA; type-specific serology (HSV-1/2 IgG, gG-based) ใช้เมื่อประวัติเข้าข่ายแต่ผลแผลลบ/ติดตามคู่ — ผล IgM ไม่เหมาะ · ค) <b>ตรวจ STI อื่น</b>: VDRL/RPR + TPHA (± dark-field microscopy), anti-HIV (ให้ pre/post-test counseling), GC/CT NAAT (cervical/vaginal swab/urine), HBsAg, anti-HCV, Gram stain (แยก chancroid), Pap/HPV ตามเกณฑ์, UPT, UA/urine retention ถ้าปัสสาวะไม่ออก"
+   ],
+   [
+    "Describe the treatment of this patient, including the drugs and their doses.",
+    3,
+    20,
+    [
+     0,
+     1,
+     2,
+     3,
+     4
+    ],
+    "<b>1) ยาต้านไวรัส (first episode — เริ่มเร็วที่สุด ภายใน 72 ชม. ดีที่สุด แต่ให้แม้เลยไปแล้วถ้ายังมีแผลใหม่)</b>: <b>Acyclovir 400 mg PO tid × 7–10 วัน</b> (หรือ 200 mg PO 5 ครั้ง/วัน) · หรือ <b>Valacyclovir 1 g PO bid × 7–10 วัน</b> · หรือ <b>Famciclovir 250 mg PO tid × 7–10 วัน</b> (ขยายเวลาถ้ายังไม่หายหลัง 10 วัน) · <b>รุนแรง/แทรกซ้อน</b> (ปัสสาวะไม่ออก, กินไม่ได้/อาเจียน, meningitis, ตั้งครรภ์ติดเชื้อรุนแรง, immunocompromised, ปวดมาก): <b>รับไว้ รพ. ให้ acyclovir IV 5–10 mg/kg q 8 h</b> 2–7 วันจนดีขึ้น แล้วเปลี่ยนเป็นยากินให้ครบ ≥ 10 วัน; ปรับขนาดตามไต · <b>2) Supportive</b>: paracetamol 500–1,000 mg PO q 6 h (NSAIDs ถ้าไม่มีข้อห้าม), sitz bath/แช่น้ำอุ่น หรือประคบน้ำเกลือ, 2–5% lidocaine gel/ointment (บรรเทาปวดเฉพาะที่ ใช้ได้ไม่เกิน 3–4 ครั้ง/วัน), ใส่ชุดชั้นในหลวมโปร่ง ผ้าฝ้าย, รักษาความสะอาดและแห้ง, ปัสสาวะในน้ำ/ใช้ lidocaine gel ก่อนปัสสาวะ, ใส่สายสวนปัสสาวะถ้า retention · <b>3) ยาเมื่อกลับเป็นซ้ำ (episodic, เริ่มภายใน 1 วันหรือขณะ prodrome)</b>: acyclovir 800 mg PO bid × 5 วัน ( หรือ 800 mg tid × 2 วัน) · valacyclovir 500 mg PO bid × 3 วัน (หรือ 1 g OD × 5 วัน) · famciclovir 125 mg PO bid × 5 วัน · <b>4) Suppressive therapy</b> (กลับเป็นซ้ำ ≥ 6 ครั้ง/ปี หรือรบกวนชีวิต/ลดการแพร่ให้คู่): acyclovir 400 mg PO bid · valacyclovir 500 mg–1 g PO OD · famciclovir 250 mg PO bid · ประเมินต่อทุก 1 ปี"
+   ],
+   [
+    "What counseling and follow-up would you give this patient?",
+    3,
+    20,
+    [
+     5,
+     6,
+     7,
+     8,
+     9
+    ],
+    "<b>5) Counseling</b>: โรคติดเชื้อไวรัสซ่อนใน sacral ganglion (<b>latent</b>) ไม่หายขาด แต่ยาลดความรุนแรง/ระยะเวลา/การกลับเป็นซ้ำ; ครั้งแรกรุนแรงสุด ต่อ ๆ ไปเบาลง และความถี่ลดลงตามเวลา; มี <b>asymptomatic viral shedding</b> แพร่เชื้อได้แม้ไม่มีแผล · <b>งดเพศสัมพันธ์</b> (ทุกแบบ รวม oral) ตั้งแต่ prodrome จนแผลหายสนิท; ใช้ถุงยางอนามัยสม่ำเสมอ (ลดแต่ไม่หมด); suppressive therapy ลดการแพร่เชื้อ ~ 50% · <b>ตรวจ/แจ้งคู่นอน</b> (ตรวจ STI, ประเมินอาการ); ตรวจ HIV/syphilis/CT/NG/HBV · <b>ตั้งครรภ์</b>: แจ้งสูติแพทย์เมื่อตั้งครรภ์ — ถ้ามีประวัติ HSV ให้ acyclovir 400 mg tid หรือ valacyclovir 500 mg bid ตั้งแต่ 36 wk; ถ้ามีแผล/prodrome ขณะเจ็บครรภ์ → ผ่าตัดคลอด; primary infection ใกล้คลอดเสี่ยง neonatal herpes สูง · ด้านจิตใจ: โรคไม่ได้บอกถึงความไม่ซื่อสัตย์ของคู่/ผู้ป่วย อาจติดมานานโดยไม่มีอาการ ให้การสนับสนุน, กระตุ้น stress/ภูมิคุ้มกันตก/ประจำเดือนอาจกระตุ้นกลับเป็นซ้ำ · <b>6) Follow-up</b>: นัดดูแผล 1 สัปดาห์/เมื่อยาหมด, ถ้าไม่ตอบสนอง → ตรวจ resistance (acyclovir-resistant: foscarnet), HIV; บันทึกและรายงานตามระบบ"
+   ]
+  ]
+ },
+ "MEQ:MDCU78|RoC|1": {
+  "c": "A 33-year-old woman, gravida 2 para 1, at 32 weeks of gestation comes to the labor room because of vaginal bleeding since this morning. She has no abdominal pain. She is alert and brings her antenatal record book with her.",
+  "s": [
+   "What history would you obtain from this patient? Give the reason for each item.",
+   [
+    "What is the most likely diagnosis?",
+    2,
+    2,
+    [
+     0,
+     1
+    ],
+    "<b>G_P_ GA 32 wk with antepartum hemorrhage from placenta previa (marginal / low-lying placenta, stable, fetus well)</b>"
+   ],
+   [
+    "List the differential diagnoses of bleeding at this stage of pregnancy.",
+    2,
+    1,
+    [
+     2
+    ],
+    "<b>DDx</b> ของ APH ใน 3rd trimester: (1) placental abruption (2) vasa previa (3) preterm labor with bloody show (4) สาเหตุจากปากมดลูก/ช่องคลอด: cervicitis, cervical polyp/ectropion, CA cervix, vaginal laceration (5) uterine rupture (ผ่าตัดคลอดเดิม — พบน้อย)"
+   ],
+   "Outline your management of this patient at this gestational age.",
+   [
+    "Interpret the result of this nonstress test.",
+    4,
+    2,
+    [
+     0,
+     1
+    ],
+    "<b>การอ่าน</b>: baseline FHR 140 bpm (ปกติ 110–160) · variability 8–10 bpm = moderate (ปกติ 6–25 bpm) · <b>ไม่มี acceleration</b> (ต้องมี ≥ 2 ครั้ง ขึ้น ≥ 15 bpm นาน ≥ 15 วินาที ภายใน 20 นาที) ตลอด 40 นาที · ไม่มี deceleration · ไม่มี uterine contraction<br><b>สรุป: Non-reactive NST</b> (ไม่มี deceleration จึงไม่ใช่ category III)"
+   ],
+   [
+    "What further assessment would you perform for this patient?",
+    4,
+    2,
+    [
+     2,
+     3
+    ],
+    "<b>ขั้นต่อไป</b>: ยืนยันว่า NST ผ่านไป 40 นาทีแล้ว (ช่วงลูกหลับ) → <b>vibroacoustic stimulation</b>/ให้แม่ลุกเปลี่ยนท่า ถ้ายังไม่ reactive → <b>ทำ BPP (หรือ modified BPP = NST + AFI) ในวันเดียวกัน</b> ± CST, Doppler (UA) ตามแนวทาง; ซักประวัติยา (sedative, β-blocker), สูบบุหรี่; ไม่ปล่อยกลับบ้านจนกว่าจะประเมินสถานะลูกสำเร็จ"
+   ],
+   [
+    "Calculate and interpret the biophysical profile score.",
+    5,
+    2,
+    [
+     0,
+     1
+    ],
+    "<b>คำนวณ BPP</b>: NST non-reactive = 0 · fetal breathing ไม่มี = 0 · gross body movement ≥ 3 ครั้ง = 2 · tone ไม่กลับ flexion เต็มที่ = 0 · AFI 3 cm (&lt; 5, oligohydramnios) = 0 → <b>รวม 2/10 = abnormal</b> (≤ 4/10) แสดงถึงภาวะ fetal hypoxia/placental insufficiency (chronic) และ oligohydramnios"
+   ],
+   [
+    "Outline your management of this patient, including the route of delivery.",
+    5,
+    3,
+    [
+     2,
+     3,
+     4,
+     5
+    ],
+    "<b>Management</b>: <b>ยุติการตั้งครรภ์ทันที (GA 38 wk term)</b> ด้วย <b>cesarean section</b> เพราะเป็น placenta previa (ห้าม induction/คลอดทางช่องคลอด) และสถานะลูกไม่ดี<br>• แรกรับ: admit, NPO, intrauterine resuscitation (left lateral, O<sub>2</sub> 10 L/min mask, IV fluid), continuous EFM · consent (รวมความเสี่ยง PPH/hysterectomy, accreta), ส่ง CBC, Group/Rh, crossmatch PRC 2–4 unit · แจ้งวิสัญญี + กุมารแพทย์/NICU + ทีมผู้ชำนาญ · Cefazolin 2 g IV ภายใน 60 นาทีก่อนลงมีด<br>• ผ่าตัด: C/S (เลือกตำแหน่ง uterine incision ให้เลี่ยงรก), <b>oxytocin</b> หลังคลอดลูก, เตรียม PPH (carboprost, TXA 1 g IV, balloon/B-Lynch ถ้า atony ที่ lower segment, ตรวจ accreta)<br>• หลังคลอด: monitor เลือดออก/Hct, anti-D ใน 72 ชม. ถ้าลูก Rh positive และแม่ Rh negative, ดูแลทารก (oligohydramnios → ภาวะปอดแย่/เสี่ยง asphyxia), วางแผนคุมกำเนิด"
+   ]
+  ]
+ },
+ "MEQ:MDCU78|RoC|2": {
+  "c": "A 22-year-old woman comes to the hospital for a physical examination and reports that she was sexually assaulted. She complains of a small amount of vaginal bleeding and a burning pain on urination. She is fully conscious but frightened, and she has come alone. The examining physician notices wounds on the front of her body.",
+  "s": [
+   [
+    "What principles would you follow before starting the assessment of this patient?",
+    1,
+    1,
+    [
+     0
+    ],
+    "<b>หลักการ</b>: ห้องส่วนตัว ผู้ตรวจที่ผู้ป่วยไว้ใจ มี chaperone (ผู้หญิง) อธิบายทุกขั้นตอน <b>ขอ informed consent</b> แยกสำหรับ (1) ตรวจ/รักษา (2) เก็บหลักฐาน (3) แจ้งตำรวจ; ผู้ป่วยหยุดได้ทุกเมื่อ; ไม่ตัดสิน ไม่ซักซ้ำหลายรอบ"
+   ],
+   [
+    "What additional history would you obtain from this patient?",
+    1,
+    2,
+    [
+     1,
+     2,
+     3,
+     4
+    ],
+    "<b>ประวัติ</b>: ① เวลา/สถานที่ ② ลักษณะ: ช่องคลอด/ทวาร/ปาก, สอดใส่แล้วหรือไม่, <b>หลั่งในหรือไม่/ใช้ถุงยางไหม</b>, ผู้กระทำกี่คน รู้จักหรือไม่ ③ อาวุธ ความรุนแรง ถูกรัดคอ หมดสติ ถูกมอมยา/แอลกอฮอล์ (drug-facilitated) ④ <b>หลังเหตุการณ์</b>: อาบน้ำ ล้างช่องคลอด ปัสสาวะ ถ่าย อาเจียน เปลี่ยนเสื้อผ้า แปรงฟัน (หลักฐานหาย) ⑤ อาการตอนนี้: เลือดออก ปวด ปัสสาวะแสบ ⑥ LMP/การคุมกำเนิด/ร่วมเพศโดยสมัครใจใน 5 วันก่อน (แปลผล DNA)/ประวัติ STI ⑦ โรคประจำตัว แพ้ยา วัคซีน (บาดทะยัก, HBV) ⑧ สภาพจิตใจ ความคิดทำร้ายตัวเอง ความปลอดภัยเมื่อกลับบ้าน"
+   ],
+   [
+    "How would you perform the physical examination of this patient?",
+    1,
+    1,
+    [
+     5
+    ],
+    "<b>ตรวจร่างกาย</b>: V/S, สภาพจิตใจ; <b>ตรวจทั้งตัว</b> หารอยช้ำ รอยกัด รอยข่วน บาดแผลป้องกันตัว รอยรัดคอ (petechiae, hoarseness) บันทึกด้วย body diagram + ถ่ายภาพ (เมื่อยินยอม); <b>อวัยวะเพศ/ทวาร</b>: ดู external genitalia, hymen, posterior fourchette, perianal, speculum (ใช้น้ำเท่านั้น ไม่ใช้ lubricant) หาแผลฉีก/เลือดออก ดู cervix, bimanual exam, anal exam ถ้ามีข้อบ่งชี้"
+   ],
+   [
+    "How would you collect the evidence from this patient?",
+    1,
+    1,
+    [
+     6
+    ],
+    "<b>เก็บหลักฐาน</b> (ตามชุด sexual assault kit): swab ช่องคลอด (posterior fornix)/ปากมดลูก/ภายนอก/ทวาร/ช่องปาก/รอยกัด, ตัดเล็บ/ขูดใต้เล็บ, หวีผมและขนหัวหน่วย, เสื้อผ้า (ใส่ถุงกระดาษ), ปัสสาวะ/เลือดตรวจสารพิษ (ภายใน 120 ชม.), ตัวอย่างอ้างอิง; ติดฉลาก ลงชื่อ และรักษา <b>chain of custody</b>"
+   ],
+   [
+    "What investigations would you request for this patient?",
+    2,
+    2,
+    [
+     0,
+     1,
+     2
+    ],
+    "<b>Investigation</b>: <b>UPT</b> · <b>anti-HIV</b>, <b>HBsAg/anti-HBs/anti-HBc</b>, anti-HCV, <b>VDRL/RPR</b> (baseline) · <b>NAAT/culture Chlamydia + Gonorrhea</b> (จากช่องคลอด/ปัสสาวะ/ทวาร/คอตามการสัมผัส), wet mount (trichomonas, BV) · <b>UA ± urine culture</b> (แสบขัด) · CBC (เลือดออก) · Cr/LFT (baseline ก่อน PEP) · toxicology ถ้าสงสัยถูกมอมยา"
+   ],
+   [
+    "What treatment and prophylaxis would you provide for this patient?",
+    2,
+    4,
+    [
+     3,
+     4,
+     5,
+     6,
+     7
+    ],
+    "<b>บาดแผล</b>: ล้างทำความสะอาด เย็บถ้าจำเป็น (ถ้ารอยแยกลึกที่ช่องคลอด/ฝีเย็บ ตรวจ rectal injury), ยาแก้ปวด · <b>บาดทะยัก</b>: Td ถ้าไม่ได้ booster ใน 5 ปี (แผลสกปรก) ± TIG ถ้าไม่เคยได้วัคซีนครบ<br><b>ป้องกันการตั้งครรภ์ (UPT negative)</b>: <b>levonorgestrel 1.5 mg PO ครั้งเดียว</b> ภายใน 72 ชม. (ใช้ได้ถึง 120 ชม. ประสิทธิผลลดลง) หรือ ulipristal 30 mg ภายใน 120 ชม. หรือ <b>Cu-IUD ใน 5 วัน</b><br><b>ป้องกัน STI</b>: <b>ceftriaxone 500 mg IM ครั้งเดียว</b> + <b>doxycycline 100 mg PO bid × 7 วัน</b> (หรือ azithromycin 1 g PO ครั้งเดียวถ้ากิน doxy ไม่ได้/ตั้งครรภ์) + <b>metronidazole 500 mg PO bid × 7 วัน</b> (หรือ 2 g ครั้งเดียว)<br><b>HIV PEP</b> (มีการสอดใส่/สัมผัสสารคัดหลั่ง และผู้กระทำ HIV ไม่ทราบ/เสี่ยง): เริ่มโดยเร็วที่สุด <b>ภายใน 72 ชม.</b> — <b>TDF 300 mg + 3TC 300 mg (หรือ FTC 200 mg) + DTG 50 mg วันละครั้ง × 28 วัน</b> (ยาอันดับ 1 ตามแนวทางไทย), อธิบายผลข้างเคียงและความสำคัญของการกินครบ<br><b>HBV</b>: ถ้ายังไม่มีภูมิ/ไม่เคยฉีด → HBV vaccine 0, 1, 6 เดือน ± HBIG (ถ้าผู้กระทำ HBsAg positive) · (ฉีด HPV vaccine ตามอายุ ถ้ายังไม่เคย)"
+   ],
+   [
+    "What psychological care and counseling would you give this patient before she goes home?",
+    3,
+    1,
+    [
+     0,
+     1
+    ],
+    "<b>ให้คำปรึกษา/ดูแลจิตใจ</b>: สนับสนุนว่า \"ไม่ใช่ความผิดของผู้ป่วย\", ประเมิน acute stress/PTSD/ซึมเศร้า/ความคิดทำร้ายตัวเอง ส่งจิตแพทย์/นักจิตวิทยาตามความเหมาะสม, วางแผนความปลอดภัยก่อนกลับบ้าน (ผู้กระทำเป็นคนรู้จัก/คนในบ้านหรือไม่)"
+   ],
+   [
+    "What referral and medicolegal arrangements should be made for this patient?",
+    3,
+    2,
+    [
+     2,
+     3,
+     4
+    ],
+    "<b>ส่งต่อ</b> <b>One Stop Crisis Center (OSCC / ศูนย์พึ่งได้)</b> ทีมสหวิชาชีพ: แพทย์ พยาบาล สังคมสงเคราะห์ จิตแพทย์ ตำรวจ · <b>กฎหมาย</b>: บันทึกเวชระเบียนละเอียด + ใบรับรองแพทย์/รายงานทางการแพทย์; เสนอการแจ้งความ (ผู้ป่วยผู้ใหญ่ตัดสินใจเอง; <b>ถ้า &lt; 18 ปี ต้องแจ้งตามกฎหมายคุ้มครองเด็ก</b>); รักษา chain of custody ของหลักฐาน; รักษาความลับ · <b>ถ้าตั้งครรภ์จากเหตุการณ์</b>: ให้ทางเลือกรวมถึงการยุติการตั้งครรภ์ตามกฎหมาย (กรณีข่มขืน)"
+   ],
+   [
+    "What follow-up schedule would you arrange for this patient?",
+    3,
+    1,
+    [
+     5
+    ],
+    "<b>นัดติดตาม</b>: 1–2 สัปดาห์ (แผล ผล lab การกินยา PEP/ATB ผลข้างเคียง จิตใจ), 4–6 สัปดาห์ (UPT/ประจำเดือน, HIV, syphilis, HBV vaccine เข็มที่ 2), 3 เดือน (HIV, syphilis, HBsAg/anti-HBs, HBV เข็ม 3 ที่ 6 เดือน), 6 เดือน (HIV, PTSD ซ้ำ)"
+   ]
+  ]
+ },
+ "MEQ:MDCU78|RoC|3": {
+  "c": "A 28-year-old woman, gravida 1, comes to the gynecology clinic. She has had no menstruation for 10 weeks and has had vaginal bleeding for 1 week. She has not yet started antenatal care. She is alert and able to walk by herself.",
+  "s": [
+   "What history would you obtain from this patient? Give the reason for each item.",
+   [
+    "What is the diagnosis of this patient?",
+    2,
+    1,
+    [
+     0
+    ],
+    "<b>Dx: G1P0 GA 10 wk (by LMP) with complete hydatidiform mole</b> (ปัจจัยที่บอกว่าเป็น complete: มดลูกโตกว่า GA, hCG สูงมาก, US snowstorm ไม่มีตัวอ่อน)"
+   ],
+   [
+    "What complications of this condition does the patient have?",
+    2,
+    1,
+    [
+     1
+    ],
+    "complicated by <b>early-onset (pre-20-week) preeclampsia, anemia and bilateral theca lutein cysts</b>"
+   ],
+   [
+    "What investigations would you arrange before treatment?",
+    2,
+    3,
+    [
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "<b>Investigations ก่อนรักษา</b>: quantitative serum <b>β-hCG</b> (baseline) · <b>CBC</b> (Hb/Hct, platelet) · <b>blood group + Rh + antibody screen + crossmatch PRC</b> · <b>TFT (TSH, FT4)</b> (hyperthyroid) · BUN/Cr, <b>electrolyte</b>, <b>LFT</b>, urine protein · coagulogram (ถ้าเลือดออกมาก/ preeclampsia รุนแรง) · <b>chest X-ray (PA)</b> (baseline ปอด/ mets) · ECG (ถ้า hyperthyroid/ tachycardia) · pelvic US ซ้ำ (ยืนยัน + ดูรังไข่ myometrial invasion)"
+   ],
+   [
+    "Outline your management of this patient.",
+    3,
+    3,
+    [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "<b>ก่อนกำจัด mole</b>: admit, เปิด IV 2 เส้น, เตรียมเลือด (PRC), แก้ซีด, คุมความดัน (labetalol/nifedipine) และป้องกันชัก (MgSO<sub>4</sub> ถ้า severe features), แก้ electrolyte จาก hyperemesis, ถ้า hyperthyroid → <b>β-blocker (propranolol)</b> ก่อนดมยาป้องกัน thyroid storm, ปรึกษาวิสัญญี<br><b>กำจัด mole</b>: <b>suction curettage (ภายใต้ US guidance)</b> เป็นวิธีเลือกแม้มดลูกใหญ่ (ยังต้องการมีบุตรต่อ) — ขยายปากมดลูก (ไม่ใช้ prostaglandin/ oxytocin induction เพื่อลดเลือดออก/ embolization) ใช้ <b>oxytocin infusion</b> (เริ่มเมื่อเริ่มกำจัด/ หลังปากมดลูกเปิด) เพื่อลดเลือดออก; มีเลือดพร้อม; ส่งเนื้อเยื่อ <b>histopathology</b> (± p57, karyotype ถ้าจำเป็น) · <b>Hysterectomy</b> เป็นทางเลือกในผู้ที่ไม่ต้องการบุตรอีก/อายุ &gt; 40 (ลดความเสี่ยง GTN แต่ยังต้องติดตาม hCG) · <b>Rh immunoglobulin</b> ถ้า Rh negative · ไม่ให้ prophylactic chemotherapy เป็นประจำ · theca lutein cysts ไม่ต้องผ่า"
+   ],
+   [
+    "What is your follow-up plan for this patient after treatment?",
+    3,
+    3,
+    [
+     6,
+     7,
+     8
+    ],
+    "<b>หลังกำจัด</b>: ติดตาม <b>serum β-hCG ทุก 1 สัปดาห์ (หรือ 1–2 สัปดาห์)</b> จนปกติ (ไม่พบ) ติดต่อกัน 3 ครั้ง แล้วทุกเดือนอีก 6 เดือน (ACOG PB 53, 2004; FIGO 2021 = 3 เดือนสำหรับ complete mole, tier 3) · <b>คุมกำเนิดที่เชื่อถือได้</b> ตลอดการติดตาม (ยาเม็ดคุมฮอร์โมน/ฝังยา/ถุงยาง; หลีกเลี่ยงห่วงจนกว่า hCG ปกติ) และเว้นการตั้งครรภ์จนติดตามครบ · <b>สงสัย GTN</b> เมื่อ: hCG <b>plateau</b> (เปลี่ยนแปลง ±10% ใน 4 ค่า ตลอด ≥ 3 สัปดาห์), <b>rising</b> (เพิ่ม &gt; 10% ใน 3 ค่า ตลอด ≥ 2 สัปดาห์), หรือยังตรวจพบ &gt; 6 เดือน → ตรวจ metastasis (CXR/CT, pelvic US, ± MRI) แล้วให้ chemotherapy (methotrexate หรือ actinomycin-D ตาม WHO/FIGO score) · ครรภ์ต่อไป: US ตั้งแต่ไตรมาสแรก และตรวจ hCG 6 สัปดาห์หลังคลอด/สิ้นสุดครรภ์"
+   ]
+  ]
+ },
+ "MEQ:MDCU78|RoC|4": {
+  "c": "A 14-year-old girl is brought to the hospital by her mother because of abdominal pain for 2 days. She has been unable to go to school since the pain began. She is fully conscious and can answer questions by herself.",
+  "s": [
+   "What history would you obtain from this patient? Give the reason for each item.",
+   "What further history would you obtain from this patient? Give the reason for each item.",
+   [
+    "Based on all the information so far, what is your differential diagnosis?",
+    3,
+    3,
+    [
+     0,
+     1,
+     2
+    ],
+    "<b>Differential diagnosis</b> (primary amenorrhea + cyclic lower abdominal pain):<br>• <b>Outflow tract obstruction ที่มี functioning endometrium</b> (ที่เป็นไปได้มากที่สุด): <b>imperforate hymen</b>, <b>transverse vaginal septum</b>, vaginal/cervical atresia หรือ agenesis ที่มี functioning uterus (รวมมดลูกเล็ก rudimentary horn ที่มี endometrium)<br>• สาเหตุอื่นของ primary amenorrhea ที่ <b>ไม่ปวดเป็นรอบ</b>: MRKH syndrome (ไม่มีมดลูก/ช่องคลอด ส่วนบน), complete androgen insensitivity (AIS), Turner/gonadal dysgenesis/POI, Constitutional delay, hypothalamic-pituitary cause (functional hypothalamic amenorrhea, hyperprolactinemia, Kallmann, hypothyroid)<br><b>ข้อมูล 4.3 ทำให้ลดลง</b>: แม่/พี่สาว menarche ปกติ → constitutional delay ในครอบครัว/ภาวะรังไข่ล้มเหลวทางพันธุกรรมน้อยลง; ไม่เคยผ่าตัดรังไข่/รังสี/เคมี → ภาวะรังไข่ล้มเหลวจากการรักษา (iatrogenic) น้อยลง; ยังต้องยืนยันด้วยพัฒนาการทางเพศและ US"
+   ],
+   [
+    "Which physical examinations would you perform, and what would you look for?",
+    3,
+    3,
+    [
+     3,
+     4,
+     5,
+     6
+    ],
+    "<b>การตรวจร่างกาย</b>: (1) สัญญาณชีพ ไข้ ความดัน ชีพจร (ปวดมาก/ติดเชื้อ/ช็อก) (2) ส่วนสูง น้ำหนัก BMI arm span, <b>Tanner staging</b> (เต้านม ขนหัวหน่าว), ขนรักแร้, ขนดก, ลักษณะ Turner (คอ webbed, cubitus valgus, ส่วนสูงเตี้ย, หน้าอกกว้าง), galactorrhea (3) <b>ท้อง</b>: ดู/คลำก้อนเหนือหัวหน่าว (hematocolpos/hematometra หรือ กระเพาะปัสสาวะโป่งจากปัสสาวะคั่ง) กดเจ็บ rebound/guarding (4) <b>อวัยวะเพศภายนอก</b>: ดู labia, clitoris (ขนาด), urethral meatus, <b>hymen — มีรูเปิดหรือไม่ เยื่อโป่งสีน้ำเงินคล้ำเมื่อเบ่ง</b>, เปิดช่องคลอดได้ลึกเท่าไร (5) <b>Rectal / rectoabdominal examination</b> คลำก้อนโป่งตึงหน้าไส้ตรง (hematocolpos) · <b>ไม่ใช้ speculum/bimanual</b> ในเด็กที่ยังไม่เคยมีเพศสัมพันธ์"
+   ],
+   [
+    "What is the diagnosis of this patient?",
+    4,
+    1,
+    [
+     0
+    ],
+    "<b>Diagnosis</b>: <b>Imperforate hymen with hematocolpos (± early hematometra)</b> presenting as primary amenorrhea with cyclic lower abdominal pain (cryptomenorrhea)"
+   ],
+   [
+    "What further investigations would you arrange for this patient?",
+    4,
+    2,
+    [
+     1,
+     2
+    ],
+    "<b>Investigation</b>: การวินิจฉัยหลักจากตรวจร่างกาย + US pelvis (ยืนยันเลือดคั่งในช่องคลอด/มดลูก ดูรังไข่) · <b>MRI pelvis</b> ถ้าตรวจไม่ชัดหรือสงสัย transverse vaginal septum/vaginal agenesis (บอกความหนาและตำแหน่ง septum, ความผิดปกติของ Müllerian) · <b>US ไต</b> (ตรวจ urinary tract anomaly ที่พบร่วมกับความผิดปกติของ Müllerian; ใน imperforate hymen มักปกติ) · UA (หา UTI/ปัสสาวะคั่ง), CBC, UPT ก่อนผ่าตัด · ไม่จำเป็นต้องส่ง karyotype/ฮอร์โมนเพราะ Tanner 4 และรังไข่ปกติ"
+   ],
+   [
+    "How would you manage and counsel this patient?",
+    4,
+    3,
+    [
+     3,
+     4,
+     5,
+     6,
+     7
+    ],
+    "<b>Management</b>: <b>Hymenotomy</b> — ผ่าตัดเปิด hymen แบบ <b>cruciate (X) incision</b> ใต้การดมยา/ gas sedation ในห้องผ่าตัด, ระบายเลือดออกช้า ๆ ด้วยแรงโน้มถ่วง, <b>ตัดเนื้อ hymen ส่วนเกิน</b>ให้เป็นรูเปิดกว้างพอ แล้วเย็บขอบเยื่อด้วย absorbable suture; <b>ไม่ใช้เข็มเจาะดูด</b> (เสี่ยง pyocolpos/ติดเชื้อ) · ไม่ล้าง/ขยายโพรงมดลูกโดยไม่จำเป็น · แก้ปัสสาวะคั่ง (ใส่สายสวนถ้าจำเป็น) + <b>ยาแก้ปวด</b> · ให้ยาปฏิชีวนะถ้ามีหลักฐานติดเชื้อ (pyocolpos) หรือตามที่แพทย์ผู้ผ่าตัดเห็นสมควร<br><b>Counseling/follow-up</b>: ภาวะนี้เกิดแต่กำเนิด ไม่ใช่ความผิดของผู้ป่วย · หลังผ่าตัดประจำเดือนจะมาตามปกติและ fertility ปกติ · ดูแลความสะอาด sitz bath · ช่องคลอดที่ขยายจากเลือดจะกลับเป็นปกติเอง; <b>นัดติดตาม</b> 4–6 สัปดาห์ ตรวจรูเปิดและการหายของเลือดคั่ง ซ้ำ US ถ้ายังปวด · แจ้งความเสี่ยงต่อ <b>endometriosis</b> จาก retrograde menstruation และปวดประจำเดือนต่อเนื่อง ควรติดตามระยะยาว · หากพบเป็น transverse septum/vaginal agenesis ต้องส่ง pediatric-adolescent gynecologist (ผ่าตัดซับซ้อนกว่า) และตรวจ renal/skeletal anomalies"
+   ]
+  ]
+ }
+}

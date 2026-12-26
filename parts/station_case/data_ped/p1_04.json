@@ -1,0 +1,137 @@
+{
+ "MDCU73|RoB|12": {
+  "c": "A 10-year-old girl is brought to the pediatric outpatient clinic because of an unsteady gait for 2 weeks. Her teacher has noticed that she often bumps into the desks at school. She is fully conscious and cooperative, and she can follow all your instructions. She is a simulated patient and has given consent to be examined. The examiner is observing and will tell you the result of each test only after you have performed it.",
+  "s": [
+   "Perform the relevant physical examination on this child, explaining what you are doing.",
+   "Interpret the findings given by the examiner, including the site and side of the lesion and the next step."
+  ]
+ },
+ "MDCU73|RoC|1": {
+  "c": "A 1-year-old boy, weight 9.5 kg, is admitted with high fever for 2 days and a seizure this morning. He is irritable, and the team has decided to perform a lumbar puncture. He is hemodynamically stable, and his mother has given consent. An infant spine mannequin, a procedure table with spinal needles of different sizes, and a sterile set are provided. An assistant is ready to follow your instructions. The examiner is observing.",
+  "s": [
+   "Demonstrate the steps of a lumbar puncture on the mannequin and explain each step aloud, from preparation to care after the procedure. You do not need to state the indications or contraindications."
+  ]
+ },
+ "MDCU73|RoC|2": {
+  "c": "A 2-year-old Thai boy is brought to the hospital by his mother because of a seizure at home 1 hour ago. The seizure has stopped, and he is now in the resuscitation room with a nurse. The mother is very frightened and speaks quickly. She is a simulated mother and will answer your questions. The examiner is observing.",
+  "s": [
+   "Take a further history from the mother of this child.",
+   "What is the provisional diagnosis? Give the reasons from the history that support it."
+  ]
+ },
+ "MDCU73|RoC|3": {
+  "c": "A 5-year-old boy is brought to the outpatient clinic by his father because of cough and a runny nose for 3 days. He has been able to go to kindergarten, but his father is worried that the infection has reached his lungs. He is a simulated patient, and his father has given consent for the examination. You have brought your own stethoscope. The examiner is observing and will tell you the result of each step only after you have performed it.",
+  "s": [
+   "Demonstrate a complete physical examination of the respiratory system on this child, speaking your steps and findings aloud."
+  ]
+ },
+ "MDCU73|RoC|4": {
+  "c": "A 4-month-old infant is brought to the pediatric clinic by the mother because of jaundice. A neighbor remarked last week that the infant looked yellow. A nurse is weighing the infant in the next room. The mother is 28 years old. She is a simulated mother and will answer your questions. The examiner is observing.",
+  "s": [
+   [
+    "Take a complete history from the mother about this infant’s jaundice.",
+    1,
+    9,
+    [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11
+    ],
+    "<b>เปิด</b>: แนะนำตัว ยืนยันชื่ออายุ “วันนี้คุณแม่กังวลเรื่องตัวเหลืองของน้อง ช่วยเล่าให้ฟังหน่อยครับ/ค่ะ”<br><b>CC/PI</b>: <b>เริ่มเหลืองเมื่อไร</b> เป็นตลอดหรือหายแล้วกลับมา เข้มขึ้นไหม ตาเหลืองไหม เคยตรวจเลือดหรือส่องไฟหรือไม่<br><b>แยก cholestasis</b>: <b>“อุจจาระสีอะไรครับ/คะ เหลืองทอง เขียว หรือซีดเหมือนดินเหนียว ขอดูรูปหรือผ้าอ้อมได้ไหม”</b> · <b>“ปัสสาวะใสหรือเหลืองเข้มติดผ้าอ้อม”</b> · คัน เกา<br><b>แยก hemolysis</b>: <b>ซีด</b> ปัสสาวะสีน้ำปลา/โคล่า ได้ลูกเหม็น ยาซัลฟา ถั่วปากอ้า กรุ๊ปเลือดแม่–ลูก<br><b>ภาวะแทรกซ้อนของโรคตับ</b>: ท้องโต <b>จ้ำเลือด เลือดออกง่าย</b> ถ่ายดำ ซึม นอนมากผิดปกติ<br><b>ติดเชื้อ/metabolic</b>: ไข้ อาเจียน ไม่ดูดนม ชัก ปัสสาวะผิดปกติ (UTI) อาการหลังได้นมหรือผลไม้<br><b>Hypothyroid</b>: ท้องผูก ร้องเสียงแหบ หลับมาก ซึม ผล newborn screening<br><b>ครรภ์และคลอด</b>: ไข้ออกผื่นขณะตั้งครรภ์ ผล HBsAg, VDRL, HIV กรุ๊ปเลือด อายุครรภ์ น้ำหนัก เหลืองใน 24 ชั่วโมงแรกไหม ได้ vitamin K, NICU หรือ TPN ไหม<br><b>นมและการเติบโต</b>: นมแม่หรือนมผสม กี่ครั้ง น้ำหนักขึ้นเท่าไร<br><b>ยา/สมุนไพร</b> แพ้ยา<br><b>พัฒนาการ วัคซีน</b> (HBV ครบไหม)<br><b>ครอบครัว</b>: ธาลัสซีเมีย G6PD โรคตับ พี่น้องเหลืองหรือเสียชีวิตตอนทารก พ่อแม่เป็นญาติกันไหม<br><b>ปิด</b>: สรุปทวนกับแม่"
+   ],
+   [
+    "Summarize your findings to the examiner, with your provisional diagnosis and the investigations that are needed.",
+    1,
+    1,
+    [
+     12
+    ],
+    "รายงาน “ทารก 4 เดือน เหลืองตั้งแต่ 3 สัปดาห์ อุจจาระซีด ปัสสาวะเข้ม ท้องโต มีจ้ำง่าย น้ำหนักขึ้นช้า → <b>cholestatic jaundice สงสัย biliary atresia</b> ต้องส่ง <b>total/direct bilirubin, LFT, coagulogram และ ultrasound วันนี้</b>”"
+   ]
+  ]
+ },
+ "MDCU73|RoC|5": {
+  "c": "A 5-year-old boy developed a low-grade fever and cough 2 days after returning to Thailand from a trip to the United States with his mother. He has no underlying disease. He is alert, eating well and not breathless, and his SpO<sub>2</sub> is 98% on room air. His RT-PCR test for SARS-CoV-2 is positive. His mother, who has no symptoms, is waiting for the result. She is a simulated mother, and the examiner is observing.",
+  "s": [
+   "Inform the mother of the test result and counsel her on the treatment of her son and the precautions to be taken at home."
+  ]
+ },
+ "MDCU73|RoC|6": {
+  "c": "A 7-year-old boy is brought to the hospital because of generalized swelling and reddish urine that looks like water used to wash meat for 2 days. The swelling was first noticed around his eyes in the morning. He has no dysuria and no fever, and he has never had this problem before. Urinalysis shows RBC 30–50/HPF, protein 1+ and albumin 1+.",
+  "s": [
+   "Give the differential diagnosis of this child’s condition, starting with the most likely cause.",
+   [
+    "What further history would you obtain from this child and his parents?",
+    2,
+    2,
+    [
+     0,
+     1,
+     2,
+     3,
+     4
+    ],
+    "<b>ประวัติ</b><br>• <b>เจ็บคอ/ไข้ 1–2 สัปดาห์ก่อน หรือแผลตุ่มหนองที่ผิวหนัง 3–6 สัปดาห์ก่อน</b> ได้ยาครบไหม<br>• <b>ปริมาณปัสสาวะ</b> สี แดงตลอดสาย มีลิ่มเลือดไหม เคยเป็นมาก่อนหรือไม่<br>• บวมที่หน้าตอนเช้า น้ำหนักขึ้น<br>• <b>อาการแทรกซ้อน</b>: ปวดหัว ตาพร่า ชัก (hypertensive encephalopathy) เหนื่อย นอนราบไม่ได้ (volume overload)<br>• <b>โรคทั้งระบบ</b>: ผื่นขา ปวดข้อ ปวดท้อง ผื่นแพ้แสง ผมร่วง แผลในปาก<br>• <b>ครอบครัว</b>: โรคไต หูหนวก ปัสสาวะเป็นเลือด · ยาและอาหารที่ทำให้ปัสสาวะแดง"
+   ],
+   [
+    "What further physical examination would you perform on this child?",
+    2,
+    2,
+    [
+     5,
+     6,
+     7,
+     8
+    ],
+    "<b>ตรวจร่างกาย</b><br>• <b>วัด BP</b> ด้วย cuff พอดี, HR, RR, SpO2, <b>น้ำหนัก</b><br>• <b>บวม</b>: รอบตา ขา กดบุ๋มไหม ascites<br>• <b>Volume overload</b>: JVP, gallop, crepitation, ตับโต<br>• <b>ผิวหนัง/คอ</b>: รอยแผล impetigo, tonsils, palpable purpura, malar rash<br>• ข้อ ท้อง CVA tenderness, ระดับความรู้ตัวและ fundus เมื่อ BP สูง"
+   ],
+   "What investigations would you order for this child?"
+  ]
+ },
+ "MDCU73|RoC|7": {
+  "c": "A boy, born on 15 December 2018 at a gestational age of 32 weeks, is brought to the high-risk infant clinic by his mother for developmental screening. He has been healthy since discharge from the neonatal unit. He is tested with the Denver II on 15 August 2020. The ages at which 25%, 75% and 90% of children pass each item are given below (months, approximate, for this exercise), together with what happened during the test.<br><table><tr><th>Item</th><th>25%</th><th>75%</th><th>90%</th><th>What happened</th></tr><tr><td>1. Drink from cup</td><td>9</td><td>14</td><td>17</td><td>Mother says he drinks from a cup by himself.</td></tr><tr><td>2. Use spoon/fork</td><td>13</td><td>17</td><td>20</td><td>Mother says he cannot use a spoon yet.</td></tr><tr><td>3. Scribbles</td><td>12</td><td>15</td><td>16</td><td>He scribbles on the paper.</td></tr><tr><td>4. Tower of 2 cubes</td><td>13</td><td>17</td><td>21</td><td>He stacks two cubes.</td></tr><tr><td>5. Two words (other than mama/dada)</td><td>12</td><td>15</td><td>16.5</td><td>Mother says he has only one word.</td></tr><tr><td>6. Six words</td><td>15</td><td>19</td><td>21.5</td><td>Mother says he cannot do this.</td></tr><tr><td>7. Walk well</td><td>11</td><td>13.5</td><td>15</td><td>He walks steadily across the room.</td></tr><tr><td>8. Runs</td><td>14</td><td>17</td><td>20</td><td>He clings to his mother and will not run when asked.</td></tr><tr><td>9. Walk up steps</td><td>14</td><td>19</td><td>21.5</td><td>Their home has one floor and he has never been given the chance to climb stairs.</td></tr></table>",
+  "s": [
+   "At what age should the age line be drawn? Show your calculation.",
+   "Complete the form by scoring each of the nine items as P (pass), F (fail), N.O. (no opportunity) or R (refusal).",
+   [
+    "What is the overall interpretation of this Denver II test? Give your reasons.",
+    3,
+    2,
+    [
+     0,
+     1,
+     2,
+     3
+    ],
+    "<b>Suspect (สงสัยพัฒนาการล่าช้า)</b><br><b>เหตุผล</b><br>• <b>Delay 1 ข้อ</b>: Two words = F โดยเส้น 18 เดือนอยู่ขวาแถบทั้งแถบ (90% = 16.5)<br>• <b>Caution 2 ข้อ</b>: Use spoon/fork = F และ Runs = R โดยเส้นอายุอยู่ระหว่าง 75% กับ 90% (17–20)<br>• Six words = F แต่เส้นอยู่ระหว่าง 25% กับ 75% (15–19) → <b>ปกติ</b><br>• Walk up steps = N.O. → <b>ไม่นำมาแปลผล</b><br>เกณฑ์ suspect = delay ≥ 1 หรือ caution ≥ 2 รายนี้เข้าทั้งสองทาง"
+   ],
+   [
+    "What is the next step for this child and his mother?",
+    3,
+    2,
+    [
+     4,
+     5
+    ],
+    "<b>ต่อไป</b>: <b>ตรวจซ้ำใน 1–2 สัปดาห์</b> เพื่อตัดปัจจัยชั่วคราว (ง่วง หิว กลัว ป่วย) ถ้ายัง suspect ให้ส่งประเมินพัฒนาการเต็มรูปแบบและ<b>ตรวจการได้ยิน</b> · แนะนำแม่: พูดคุย อ่านนิทาน ถามชื่อสิ่งของ งดจอ ให้ฝึกใช้ช้อนและขึ้นบันไดโดยจับมือ"
+   ]
+  ]
+ },
+ "MDCU73|RoC|8": {
+  "c": "A 14-year-old boy is brought to the endocrine clinic because he is the shortest in his class. Weight is 34 kg and height 142 cm (below the 3rd percentile). His height was 122 cm at 10 years, 127 cm at 11, 132 cm at 12 and 137 cm at 13 years. He was born at term weighing 3,100 g and has always been healthy. His father is 172 cm tall and had his growth spurt at 16 years; his mother is 158 cm tall and had menarche at 15 years. On examination, he is proportionate with no dysmorphic features. Testicular volume is 3 mL on both sides, and there is no pubic hair. Bone age is 11.5 years. His growth chart is provided below.",
+  "s": [
+   "What is the most likely diagnosis of this boy’s short stature?",
+   "Give four reasons that support your diagnosis."
+  ],
+  "alt": "กราฟส่วนสูงตามอายุของเด็กชาย (ไม่มีรูปในไฟล์): แกนนอนเป็นอายุ แกนตั้งเป็นส่วนสูง · จุดที่ลงไว้ อายุ 10 ปี 122 cm, 11 ปี 127 cm, 12 ปี 132 cm, 13 ปี 137 cm, 14 ปี 142 cm · ทุกจุดอยู่ใต้เส้น P3 ช่วงอายุ 10–12 ปีแนวจุดเกือบขนานเส้น P3 หลังอายุ 12 ปีระยะห่างจากเส้นเพิ่มขึ้นเล็กน้อย โดยเส้น P3 ชันขึ้นในช่วงนี้ · เมื่ออ่านกราฟที่อายุ 11.5 ปี ส่วนสูง 142 cm อยู่ระหว่างเส้น P25 กับ P50 · ส่วนสูงของพ่อและแม่ยังไม่ได้ลงไว้บนกราฟ"
+ }
+}

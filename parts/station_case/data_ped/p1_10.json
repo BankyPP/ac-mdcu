@@ -1,0 +1,82 @@
+{
+ "MDCU72|RoA|9": {
+  "c": "A 5-year-old boy suddenly develops a generalized itchy rash and noisy breathing 10 minutes after being stung by a bee in the school garden. A teacher brings him to the emergency department at once. Examination shows skin wheals and wheezing in both lungs. Pulse rate is 150/min and blood pressure 70/50 mmHg. A manikin represents this patient. Several drugs, syringes and needles, alcohol swabs and a sharps container are on the table. The examiner is observing.",
+  "s": [
+   [
+    "What is the most likely diagnosis?",
+    1,
+    2,
+    [
+     0
+    ],
+    "<b>วินิจฉัย</b>: <b>Anaphylaxis (anaphylactic shock)</b> เพราะมีผื่นลมพิษเฉียบพลัน ร่วมกับ wheeze และ BP 70/50 (ต่ำกว่า 80 สำหรับอายุ 5 ปี)"
+   ],
+   [
+    "Which drug would you give first, and by which route?",
+    1,
+    2,
+    [
+     1,
+     2
+    ],
+    "<b>ยา</b>: <b>Epinephrine (adrenaline) 1:1,000 ทาง intramuscular (IM)</b> ที่กลางต้นขาด้านนอก"
+   ],
+   [
+    "Demonstrate how to give this drug on the manikin and explain each step. You do not need to state the dose.",
+    1,
+    6,
+    [
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12
+    ],
+    "<b>วิธีให้</b><br><b>ก่อน</b>: เรียกคนช่วย หยุดสิ่งที่แพ้ <b>นอนราบยกขา</b> ให้ออกซิเจน · “คุณแม่คะ น้องแพ้รุนแรง หมอต้องฉีดยาที่ต้นขาเดี๋ยวนี้ ฉีดแล้วใจอาจเต้นเร็วหรือมือสั่นชั่วคราวค่ะ” · ถามชื่อ–สกุลยืนยันตัว · ล้างมือ ใส่ถุงมือ · <b>เช็คหลอดยา: ชื่อ ความเข้มข้น 1:1,000 วันหมดอายุ ความใส</b> · เช็ดคอหลอด หักหลอด ใช้ syringe 1 mL ดูดยา <b>ไล่ฟองอากาศ</b> แล้วเปลี่ยนเป็นเข็มฉีด 23–25G ยาว 1 นิ้ว<br><b>ระหว่าง</b>: เปิดต้นขา ให้ผู้ช่วยจับเข่าและสะโพกให้นิ่ง · หาตำแหน่ง <b>vastus lateralis: กึ่งกลางต้นขาด้านหน้าเยื้องนอก</b> (ช่วงกลางระหว่าง greater trochanter กับเข่า) · เช็ดแอลกอฮอล์วนออก รอแห้ง · มือซ้ายตรึงผิวหรือรวบกล้ามเนื้อ · “เจ็บนิดเดียวนะครับ” แทง<b>ตั้งฉาก 90 องศา</b>เร็วจนถึงกล้ามเนื้อ · ดูดกลับสั้น ๆ ตามที่ฝึกมา ไม่มีเลือดจึงดันยาจนหมด · ถอนเข็มตามแนวเดิม<br><b>หลัง</b>: กดด้วยสำลีแห้ง · <b>ไม่สวมปลอกเข็มคืน ทิ้งกล่องของมีคม</b> · <b>จดเวลา</b>ที่ฉีด · วัด BP, HR, RR, SpO₂ และฟังปอดซ้ำ · <b>ไม่ดีขึ้นฉีดซ้ำได้ทุก 5–15 นาที</b> · เปิด IV ให้ NSS, พ่น salbutamol ถ้ายัง wheeze · รับไว้สังเกตอาการ"
+   ]
+  ]
+ },
+ "MDCU72|RoA|10": {
+  "c": "A 5-year-old boy, weight 18 kg, has had sudden palpitations for 1 hour, which began while he was having breakfast. He has never had this problem before and takes no medication. He is alert. Heart rate is 240/min, respiratory rate 26/min and blood pressure 95/60 mmHg, and capillary refill is less than 2 seconds. His EKG is provided below.",
+  "s": [
+   "What is the diagnosis? Give the EKG features that support it.",
+   "Outline the emergency management of this child. State which drug you would give, by which route and how, and what you would do if he became unstable."
+  ],
+  "alt": "ไม่มีรูปในไฟล์ — คำบรรยาย EKG (Claude แต่ง): 12-lead ความเร็ว 25 mm/s · ระยะ R–R เท่ากันทุกจังหวะ ราว 6 ช่องเล็ก · QRS กว้าง 0.06 วินาที รูปร่างเหมือนกันทุกตัว · ช่วงก่อน QRS แต่ละตัวเป็นเส้นราบ ไม่มีคลื่นโค้งเล็กนำหน้า · บาง lead เห็นรอยหยักเล็ก ๆ ที่ท้าย QRS · เส้นฐานระหว่าง QRS ไม่เป็นหยักซ้ำ ๆ"
+ },
+ "MDCU72|RoA|11": {
+  "c": "A 5-year-old girl has had high fever and headache for 2 days, followed by drowsiness and one generalized seizure this morning. She has vomited three times and has no underlying disease. Temperature is 39.5°C, pulse rate 128/min, respiratory rate 28/min and blood pressure 100/62 mmHg. Brudzinski sign is positive. There is no focal neurological deficit or papilledema.",
+  "s": [
+   "What is the most likely diagnosis, and what are your reasons?",
+   "What further investigations would you send for this child?"
+  ]
+ },
+ "MDCU72|RoA|12": {
+  "c": "A 30-month-old boy (2 years 6 months) is brought to the well-child clinic by his mother for a developmental check-up. He was born at term, has been healthy, and is a little shy with strangers. A completed Denver II form, on which the age line and all item scores are already marked, is given. He did not pass items in the language sector. The details of his form are provided below.",
+  "s": [
+   "How do you interpret this Denver II test? Give your reasons.",
+   "Give the mother two pieces of advice."
+  ]
+ },
+ "MDCU72|RoA|13": {
+  "c": "A 7-year-old girl has had fever for 7 days with a sore throat and fatigue. Temperature is 38.8°C, pulse rate 108/min, respiratory rate 22/min and SpO<sub>2</sub> 99% on room air. The cervical lymph nodes are enlarged on both sides, and the eyelids are puffy. The spleen is palpable 2 cm below the left costal margin. There is no rash, and she is breathing comfortably. A picture of her throat is provided below.",
+  "s": [
+   "What is the most likely diagnosis? Give the features that support it.",
+   "Name one causative organism of this condition.",
+   "What investigations would you send to support the diagnosis?",
+   "What treatment, other than supportive treatment, can be given for this condition, and when is it indicated?"
+  ]
+ },
+ "MDCU72|RoA|14": {
+  "c": "A female newborn, gestational age 30 weeks and birth weight 1,350 g, develops grunting, tachypnea and chest retraction within the first hour of life. The mother had no fever, and her membranes ruptured at delivery. Respiratory rate is 72/min, pulse rate 158/min and SpO<sub>2</sub> 86% on room air. The chest film is shown.",
+  "s": [
+   "Describe the abnormal findings in the lungs on this film.",
+   "What is the most likely diagnosis? Give the reasons that support it."
+  ]
+ }
+}

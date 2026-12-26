@@ -1,0 +1,522 @@
+{
+ "MEQ:MDCU77|RoC|1": {
+  "c": "A 52-year-old woman comes to the emergency department because of dyspnea for 2 days. Before this she could do her housework normally, but now she becomes breathless after walking across a room. She is alert, sits up on the stretcher and speaks in short sentences. Oxygen is being prepared by the nurse while you begin your assessment.",
+  "s": [
+   "List 10 additional history items you would ask this patient, and give the reason for each.",
+   "What is your provisional diagnosis? Give the evidence that supports it.",
+   "List five investigations that would help confirm your diagnosis.",
+   "A chest X-ray is performed, but the film is not reproduced here. Describe the abnormalities you would expect to see and interpret them.",
+   "Describe the management of this patient."
+  ]
+ },
+ "MEQ:MDCU77|RoC|2": {
+  "c": "A previously healthy 20-year-old man, a university student, comes to the emergency department with dyspnea for 1 day. He has no chest pain, no fever and no cough. On physical examination, he has hyperpnea, dry oral mucosa and flat neck veins. The rest of the cardiovascular and respiratory examination is normal.",
+  "s": [
+   [
+    "What additional history would you take from this patient?",
+    1,
+    6,
+    [
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "<b>ซักประวัติเพิ่ม</b>: (1) <b>ปัสสาวะบ่อย กระหายน้ำ ดื่มน้ำมาก</b> (osmotic diuresis) · (2) <b>น้ำหนักลด</b> กินเก่งขึ้น · (3) <b>คลื่นไส้ อาเจียน ปวดท้อง</b> (DKA, pancreatitis) · (4) ท้องเสีย (normal-AG acidosis) · (5) <b>ดื่มแอลกอฮอล์/เหล้าเถื่อน</b> (methanol), สารพิษ ยา (aspirin/salicylate, metformin, SGLT2i), ยาเสพติด · (6) ไข้/อาการติดเชื้อนำ (precipitant) · (7) <b>ประวัติ DM ในครอบครัว</b>, โรค autoimmune · (8) ซึม สับสน ตามัว (ปลายประสาทตา — methanol) · (9) ปัสสาวะออกน้อย บวม (AKI/uremia) · (10) เครื่องดื่มหวาน/น้ำอัดลมมาก (ketosis-prone T2DM)"
+   ],
+   [
+    "What is your provisional diagnosis for this patient?",
+    1,
+    4,
+    [
+     0,
+     6,
+     7
+    ],
+    "<b>Provisional diagnosis</b>: <b>metabolic acidosis with respiratory compensation and hypovolemia — suspected diabetic ketoacidosis (new-onset diabetes, likely type 1)</b> · DDx: toxic alcohol (methanol), salicylate poisoning, alcoholic/starvation ketoacidosis, uremic acidosis, lactic acidosis, (psychogenic hyperventilation — ไม่มีขาดน้ำ)<br><b>คิดก่อน</b>: หอบ แต่ปอด/หัวใจปกติ + <b>hyperpnea</b> (หายใจเร็วและลึก = <b>Kussmaul breathing</b>) + <b>dry mucosa, flat JVP</b> (volume depletion) → <b>metabolic acidosis ที่หายใจชดเชย</b>"
+   ],
+   "If you could send only one initial investigation to help make the diagnosis and guide treatment, which test would you choose, and why?",
+   "Describe the initial management of this patient.",
+   "What advice would you give this patient before he is discharged from the hospital?"
+  ]
+ },
+ "MEQ:MDCU77|RoD|1": {
+  "c": "A 49-year-old man, a market vendor, comes to the medical outpatient clinic because his abdomen has become progressively distended over 1 month. He now feels full after eating only a small meal. He is conscious and walks slowly with his son beside him. His blood pressure is 112/70 mmHg and his pulse rate is 88/min.",
+  "s": [
+   "What additional history would you take from this patient?",
+   "What would you look for on physical examination of this patient?",
+   "What laboratory and imaging investigations would you send for this patient?",
+   [
+    "List all the diagnoses in this patient.",
+    4,
+    5,
+    [
+     0,
+     1,
+     2
+    ],
+    "<b>Diagnoses</b>: (1) <b>Spontaneous bacterial peritonitis</b> (ascitic PMN 900×70% = 630 ≥250/mm³, ไม่มีหลักฐาน secondary peritonitis) · (2) <b>Decompensated cirrhosis (ascites) จาก chronic hepatitis B</b>, <b>Child-Pugh C (10 คะแนน)</b>: bilirubin 2.8 (2) + albumin 2.6 (3) + INR 1.6 (1) + ascites ปานกลาง (3) + ไม่มี HE (1) · (3) <b>Portal hypertension</b>: SAAG 2.0, ascites, splenomegaly, thrombocytopenia (hypersplenism) — สงสัย esophageal varices · (4) Hypervolemic hyponatremia (mild) · (5) Anemia (หาสาเหตุ: GI blood loss, hypersplenism, nutrition) · (6) Coagulopathy จาก synthetic dysfunction"
+   ],
+   [
+    "Describe the treatment for each of the diagnoses in this patient.",
+    4,
+    7,
+    [
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "<b>Treatment</b>: <b>SBP</b> — <b>cefotaxime 2 g IV q8h หรือ ceftriaxone 2 g IV OD × 5–7 วัน</b> (nosocomial/เคยได้ prophylaxis → carbapenem) + <b>IV 20% albumin 1.5 g/kg วันที่ 1 และ 1 g/kg วันที่ 3</b> (ลด AKI/HRS และ mortality) · หยุด/ชะลอ diuretic, NSAID, nephrotoxin ระหว่างติดเชื้อ, ระวัง NSBB ถ้า BP ต่ำ/AKI · ถ้าไม่ดีขึ้นใน 48 ชม. → เจาะซ้ำ (PMN ควรลด ≥25%) · หลังหาย → <b>secondary prophylaxis ตลอดชีวิต</b>: norfloxacin 400 mg/d หรือ ciprofloxacin 500 mg/d หรือ TMP-SMX 1 DS/d · <b>HBV</b>: ใน decompensated cirrhosis รักษา<b>ทุกรายที่ HBsAg+ ไม่ว่า HBV DNA/ALT เท่าไร</b> → <b>tenofovir (TDF/TAF) หรือ entecavir 1 mg/day</b> ตลอดชีวิต (ส่ง HBV DNA, HBeAg ก่อนเริ่ม, ปรับขนาดตาม CrCl) · <b>Ascites</b> (หลัง SBP/AKI ดีขึ้น): Na restriction 2 g/day (~88 mmol), <b>spironolactone 100 mg + furosemide 40 mg</b> (อัตรา 100:40) ปรับตามน้ำหนัก, ไม่จำกัดน้ำเว้น Na &lt;125 · <b>Varices</b>: EGD screening → NSBB (carvedilol/propranolol) หรือ EVL · <b>HCC surveillance</b>: US ± AFP ทุก 6 เดือน · <b>อื่น ๆ</b>: งดสุรา/สมุนไพร ยาเลี่ยง NSAID, โภชนาการ (protein 1.2–1.5 g/kg/d, late-evening snack), วัคซีน HAV/pneumococcal/influenza, ตรวจคัดกรอง HBV ในครอบครัว · <b>Liver transplant evaluation</b> (decompensation, MELD ≥15)"
+   ]
+  ]
+ },
+ "MEQ:MDCU77|RoD|2": {
+  "c": "A 68-year-old woman is brought to the emergency department by her grandson because of fever for 1 day. She lives in a suburban house with her family and is usually able to look after herself. She is conscious but looks tired, and she has been moved to an examination bed. You are the first doctor to see her.",
+  "s": [
+   [
+    "What additional history would you take from this patient?",
+    1,
+    5,
+    [
+     0,
+     1,
+     2,
+     3
+    ],
+    "<b>ประวัติ</b>: (1) ไข้: สูง/ต่ำ, หนาวสั่น (bacteremia), pattern · (2) <b>localizing symptoms</b>: ไอ เสมหะ <b>เหนื่อย นอนราบไม่ได้</b> (pneumonia/HF), เจ็บคอ · ปัสสาวะแสบขัด ปวดหลัง (UTI/pyelonephritis) · ปวดท้อง ท้องเสีย ตัวเหลือง (GI/biliary) · ปวดศีรษะ คอแข็ง ซึม (CNS) · ผื่น แผล บวมแดง (skin/soft tissue) · ปวดข้อ · (3) <b>ใจสั่น เจ็บหน้าอก ขาบวม</b> (หัวใจ — endocarditis, myocarditis, HF decompensation) · (4) <b>โรคประจำตัว</b>: HT, DM, โรคหัวใจ/ลิ้นหัวใจ (rheumatic), โรคไต, ภูมิคุ้มกันต่ำ, ยาที่ใช้ (ขาดยา), ทำฟัน/หัตถการ/IVDU (IE) · (5) <b>Epidemiology</b>: คนรอบข้างป่วย (influenza/COVID), เดินทาง ป่า (malaria, scrub typhus), ลุยน้ำ (leptospirosis), ยุง (dengue) · (6) แพ้ยา, วัคซีน"
+   ],
+   [
+    "What would you look for on physical examination of this patient?",
+    1,
+    5,
+    [
+     4,
+     5,
+     6,
+     7
+    ],
+    "<b>ตรวจร่างกาย</b>: <b>V/S</b> — T, <b>BP, PR (สม่ำเสมอหรือไม่)</b>, RR, <b>SpO₂</b>, consciousness → sepsis (qSOFA/SOFA) · <b>General</b>: ซีด เหลือง ขาดน้ำ, <b>stigmata of IE</b> (splinter hemorrhage, Janeway, Osler, conjunctival petechiae) · <b>HEENT</b>: คอหอย, ต่อมน้ำเหลือง, <b>JVP</b> · <b>Heart</b>: <b>apex (displaced, heaving)</b>, <b>murmur</b>, S3, rhythm · <b>Lung</b>: crepitation, consolidation, effusion · <b>Abdomen</b>: กดเจ็บ, Murphy, ตับม้าม, CVA tenderness · <b>Extremities/skin</b>: <b>pitting edema</b>, ผื่น, eschar, cellulitis · <b>Neuro</b>: คอแข็ง, focal deficit"
+   ],
+   "List the problems in this patient’s problem list.",
+   "What is your diagnosis? Give the rationale that supports it.",
+   "What investigations would you send for this patient?",
+   [
+    "What is the clinical significance of the EKG and chest X-ray findings in this patient?",
+    5,
+    4,
+    [
+     0,
+     1,
+     2
+    ],
+    "<b>EKG</b>: <b>AF</b> (irregularly irregular, ไม่มี P wave) — <b>ventricular rate 80/min = rate controlled</b> แล้ว (ไม่ต้องรีบ rate control) · <b>LVH with strain pattern</b> (voltage สูง + asymmetric ST depression/T inversion ใน lateral leads V5–6) = <b>chronic pressure overload</b> → hypertensive heart disease (หรือ AS) · <b>LAD</b>: เข้ากับ LVH ± left anterior fascicular block · <b>CXR</b>: <b>cardiomegaly</b> (CTR &gt;0.5), <b>pulmonary venous hypertension</b> (upper lobe diversion/cephalization), <b>pulmonary (interstitial–alveolar) edema</b>, <b>small bilateral pleural effusions</b> = <b>left-sided heart failure with pulmonary congestion</b>"
+   ],
+   [
+    "What is the final diagnosis of this patient?",
+    5,
+    2,
+    [
+     3
+    ],
+    "<b>Final diagnosis</b>: <b>acute decompensated heart failure (warm–wet) due to hypertensive heart disease with atrial fibrillation, precipitated by acute lower respiratory tract infection (community-acquired pneumonia) and uncontrolled hypertension</b> — รอ echo ยืนยัน LVEF/valve และ H/C แยก IE"
+   ],
+   "Describe the treatment of this patient."
+  ]
+ },
+ "MEQ:MDCU79|RoA|1": {
+  "c": "A 64-year-old Thai man, a retired bus driver, comes to the medical outpatient clinic with progressive dyspnea for 3 weeks. For the past week he has needed three pillows to sleep. He can lie comfortably only on his right side; when he turns onto his left side he becomes much more breathless. He is fully conscious and can give his own history.",
+  "s": [
+   [
+    "Name the positional symptoms in this patient and explain the mechanism of each.",
+    1,
+    4,
+    [
+     0,
+     1
+    ],
+    "<b>อาการตามท่า</b><br>• <b>Orthopnea</b> (three-pillow orthopnea) = เหนื่อยเมื่อนอนราบ ต้องหนุนหมอนสูง — กลไก: นอนราบ → venous return เพิ่ม → pulmonary congestion (heart failure) และ/หรือ อวัยวะในช่องท้องดันกระบังลม + น้ำในช่องอกกระจายคลุมปอด → lung volume ลด (large pleural effusion, ascites, diaphragm weakness, COPD)<br>• <b>Trepopnea</b> = เหนื่อยเมื่อนอนตะแคงข้างหนึ่ง สบายเมื่อตะแคงอีกข้าง — พบใน<b>โรคปอด/เยื่อหุ้มปอดข้างเดียว</b> เช่น <b>large unilateral pleural effusion</b> (ผู้ป่วยมักสบายเมื่อนอนทับข้างที่มีน้ำ เพราะปอดข้างดีอยู่ด้านบนขยายได้เต็มที่ ไม่ถูกน้ำและ mediastinum กดทับ) · ใน HF (โดยเฉพาะ dilated cardiomyopathy) มักสบายเมื่อนอนตะแคงขวา · ผู้ป่วยนี้สบายเมื่อนอนตะแคงขวา → นึกถึง <b>right pleural effusion</b> (≠ platypnea = เหนื่อยเมื่อลุกนั่ง ดีขึ้นเมื่อนอน: hepatopulmonary syndrome, intracardiac shunt)"
+   ],
+   [
+    "List at least eight additional history items you would ask this patient, and give the reason for each.",
+    1,
+    6,
+    [
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9
+    ],
+    "<b>ประวัติเพิ่ม</b>: (1) ลักษณะเหนื่อย onset ความรุนแรง functional class · (2) <b>PND ขาบวม</b> ใจสั่น → HF · (3) <b>ไอ เสมหะ ไอเป็นเลือด</b> → lung cancer, TB · (4) <b>เจ็บหน้าอกแบบ pleuritic</b> / ปวดตื้อ ๆ ต่อเนื่อง (chest wall invasion, mesothelioma) · (5) <b>ไข้ เหงื่อออกกลางคืน</b> → TB, empyema · (6) <b>เบื่ออาหาร น้ำหนักลด</b> → malignancy, TB · (7) <b>สูบบุหรี่ (pack-years)</b>, อาชีพ/สัมผัส asbestos, ฝุ่น · (8) <b>ประวัติ/สัมผัสวัณโรค</b> · (9) อาการแพร่กระจาย: เสียงแหบ (recurrent laryngeal n.), กลืนลำบาก, หน้า/แขนบวม (SVC syndrome), ปวดกระดูก, ปวดศีรษะ/ชัก/อ่อนแรง (brain mets) · (10) โรคที่ทำ transudate: โรคไต (บวม ปัสสาวะเป็นฟอง), ตับแข็ง, hypothyroid · (11) มะเร็งเดิม การรักษาเดิม · (12) ยาที่ใช้ (amiodarone, methotrexate, nitrofurantoin, dasatinib) · (13) ประวัติครอบครัวมะเร็ง"
+   ],
+   "What physical examination would you perform, and what findings would you expect if your leading diagnosis is correct?",
+   "The chest X-ray film is not reproduced here. Describe systematically the findings you would expect on the chest X-ray of this patient.",
+   [
+    "Interpret the pleural fluid analysis of this patient.",
+    4,
+    4,
+    [
+     0,
+     1,
+     2
+    ],
+    "<b>แปลผล</b>: <b>Exudate</b> ตาม Light criteria — pleural/serum protein = 4.6/6.8 = <b>0.68 (&gt;0.5)</b>, pleural/serum LDH = 540/210 = <b>2.6 (&gt;0.6)</b>, pleural LDH 540 &gt; 2/3 × 250 (=167) → เข้าทั้ง 3 ข้อ · <b>Lymphocyte-predominant</b> (85%) blood-tinged exudate → นึกถึง <b>malignancy</b> และ TB · <b>ADA 22 U/L (&lt;40)</b> ไม่สนับสนุน TB pleuritis · glucose และ pH ปกติ → ไม่ใช่ empyema/complicated parapneumonic (glucose &lt;60 / pH &lt;7.2), ไม่ใช่ rheumatoid"
+   ],
+   [
+    "What further investigations would you send for this patient?",
+    4,
+    4,
+    [
+     3,
+     4,
+     5,
+     6
+    ],
+    "<b>ส่งตรวจต่อ</b>: (1) <b>Pleural fluid cytology</b> (ส่ง ≥50 mL, ซ้ำได้ 1 ครั้ง) + <b>cell block → immunohistochemistry (TTF-1, napsin A)</b> · (2) <b>CT chest (± upper abdomen) with contrast</b> หลังระบายน้ำ — หาก้อนปฐมภูมิ LN pleural nodularity · (3) <b>Tissue biopsy</b>: <b>excisional/core biopsy ของ supraclavicular lymph node</b> (เข้าถึงง่ายที่สุด และได้ stage พร้อมกัน) หรือ bronchoscopy/EBUS, CT-guided biopsy, <b>medical thoracoscopy</b> (ถ้า cytology ลบ) · (4) <b>Molecular testing</b> ถ้าเป็น non-squamous NSCLC: <b>EGFR, ALK, ROS1, KRAS G12C, BRAF, MET, RET, NTRK, HER2</b> (NGS) + <b>PD-L1</b> · (5) <b>Staging</b>: PET-CT, <b>MRI brain</b> · (6) พื้นฐาน: CBC, LFT, Cr, Ca, albumin · ± AFB/Xpert MTB ของน้ำ ถ้ายังสงสัย TB"
+   ],
+   [
+    "What is the complete diagnosis of this patient, including the stage?",
+    5,
+    4,
+    [
+     0,
+     1
+    ],
+    "<b>Diagnosis</b>: <b>Right malignant pleural effusion from primary lung adenocarcinoma (right lower lobe), stage IV (M1a — malignant pleural effusion/pleural nodules)</b>, with hilar and supraclavicular nodal metastasis (N3)"
+   ],
+   [
+    "Describe the management of this patient.",
+    5,
+    8,
+    [
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "<b>Management</b><br><b>1) บรรเทาอาการ</b>: O₂ ให้ SpO₂ ≥ 92% · <b>therapeutic thoracentesis</b> (US-guided) ครั้งละ <b>≤1–1.5 L</b> หยุดเมื่อแน่นหน้าอก/ไอ (ป้องกัน re-expansion pulmonary edema) แล้วประเมินว่าเหนื่อยดีขึ้นและ<b>ปอดขยายได้หรือไม่ (trapped lung)</b><br><b>2) ป้องกันน้ำกลับมา</b> (เกือบทุกรายกลับมา): ปอดขยายได้ → <b>talc pleurodesis</b> (slurry ผ่าน chest drain หรือ thoracoscopic poudrage) หรือ <b>indwelling pleural catheter (IPC)</b> ตามความต้องการผู้ป่วย · ปอดไม่ขยาย → <b>IPC</b> · ไม่แนะนำเจาะซ้ำ ๆ ถ้าคาดว่ามีชีวิต &gt;1 เดือน<br><b>3) Systemic therapy</b> (ส่ง oncology) ตามผล <b>molecular</b>: <b>EGFR mutation</b> (พบบ่อยในคนเอเชีย ~40–50% ของ adenocarcinoma) → <b>osimertinib</b> (± chemotherapy) · <b>ALK</b> → alectinib/lorlatinib/brigatinib · ROS1, RET, MET, BRAF, KRAS G12C → targeted therapy ตามชนิด · ไม่มี driver → <b>platinum-pemetrexed + pembrolizumab</b> (หรือ pembrolizumab เดี่ยวถ้า PD-L1 ≥50%) · effusion อาจลดลงเมื่อมะเร็งตอบสนอง<br><b>4) Supportive/palliative</b>: แจ้งข่าวร้าย (SPIKES), ควบคุมอาการเหนื่อย (opioid ขนาดต่ำ, พัดลมเป่าหน้า), ปวด, โภชนาการ, <b>เลิกบุหรี่</b>, advance care planning, ประเมิน performance status (ECOG) ก่อนเลือกการรักษา"
+   ]
+  ]
+ },
+ "MEQ:MDCU79|RoA|2": {
+  "c": "A 46-year-old Thai woman, a school cook, is brought to the emergency department with severe epigastric pain for 10 hours. The pain kept her awake all night and has not gone away. She is conscious, sweating slightly and unable to find a comfortable position. She can answer questions, and intravenous access has been obtained.",
+  "s": [
+   "What additional history would you take from this patient? Include the questions that would help you exclude the important differential diagnoses.",
+   [
+    "What is your provisional diagnosis for this patient?",
+    2,
+    2,
+    [
+     0
+    ],
+    "<b>Provisional diagnosis</b>: <b>acute pancreatitis, probably gallstone (biliary) origin</b> · DDx: acute cholecystitis/choledocholithiasis, perforated PU, inferior MI"
+   ],
+   [
+    "List the investigations you would order for this patient, and give the reason for each.",
+    2,
+    6,
+    [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7
+    ],
+    "<b>Investigations</b>: (1) <b>Serum lipase</b> (ไวและจำเพาะกว่า amylase; ≥3× ULN สนับสนุน) ± amylase — <b>ยืนยัน</b> · (2) <b>LFT</b> (ALT, AST, ALP, GGT, bilirubin) — <b>ALT &gt;150 U/L (≥3× ULN) ชี้ gallstone</b>, cholestasis · (3) <b>US upper abdomen (RUQ)</b> — หานิ่วในถุงน้ำดี, CBD ขยาย/นิ่วใน CBD (ทำทุกรายที่ admit) · (4) <b>Triglyceride</b> และ <b>calcium</b> — สาเหตุ (TG &gt;1,000; hypercalcemia) และ hypocalcemia บอกความรุนแรง · (5) <b>CBC + Hct</b> (hemoconcentration), <b>BUN/Cr, electrolytes, glucose</b> — severity (BUN &gt;20 หรือเพิ่มขึ้น, Hct &gt;44%) · (6) <b>ECG ± troponin</b> — ตัด inferior MI · (7) <b>ABG/lactate, SpO₂, CXR</b> — organ failure, pleural effusion, free air (upright CXR ตัด perforation) · (8) β-hCG ถ้ายังมีประจำเดือน · <b>ยังไม่ต้องทำ CT</b> ถ้าอาการ + lipase ชัด"
+   ],
+   [
+    "What is the diagnosis of this patient, including the most likely cause? Justify it with the diagnostic criteria.",
+    3,
+    4,
+    [
+     0,
+     1
+    ],
+    "<b>Diagnosis</b>: <b>Acute biliary (gallstone) pancreatitis, currently mild (no organ failure, no local complication) with SIRS</b><br><b>เกณฑ์ (revised Atlanta 2012, 2 ใน 3)</b>: ① ปวดลิ้นปี่ต่อเนื่องร้าวไปหลัง ② <b>lipase 2,850 = ~47× ULN (≥3×)</b> ③ imaging (ยังไม่จำเป็น — เข้า 2 ข้อแล้ว)<br><b>สาเหตุ gallstone</b>: <b>นิ่วในถุงน้ำดีจาก US</b>, <b>ALT 318 (&gt;150 U/L หรือ ≥3× ULN ภายใน 48 ชม. — PPV ~85%)</b>, เคยปวดแบบ biliary colic, หญิงอ้วน, ไม่ดื่มเหล้า, TG 180 และ Ca ปกติ (ตัดสาเหตุอื่น)"
+   ],
+   [
+    "Assess the severity of this patient’s disease at this time.",
+    3,
+    4,
+    [
+     2,
+     3,
+     4,
+     5
+    ],
+    "<b>ความรุนแรง</b>: <b>SIRS +</b> (HR 112 &gt;90, RR 22 &gt;20, WBC 13,600 &gt;12,000) — SIRS ต่อเนื่อง &gt;48 ชม. เสี่ยง organ failure · <b>BISAP = 1</b> (BUN 24 ไม่เกิน 25, ไม่ซึม, SIRS +1, อายุ &lt;60, ไม่มี pleural effusion) → ความเสี่ยงเสียชีวิตต่ำ · Hct 44% (ขอบบน — ติดตาม), BUN ต้องดูแนวโน้ม · <b>ไม่มี organ failure</b> (modified Marshall: BP ปกติ, SpO₂ 97%, Cr 1.0) → ขณะนี้ <b>mild</b> · ประเมินซ้ำที่ 24–48 ชม.: transient OF &lt;48 ชม. หรือ local complication = moderately severe; persistent OF &gt;48 ชม. = severe<br><b>Cholangitis?</b> ไม่มีไข้สูง/หนาวสั่น, bilirubin 1.6, CBD ไม่ขยาย → ไม่มีหลักฐาน cholangitis ขณะนี้ แต่ LFT ผิดปกติ → ความเสี่ยงนิ่วใน CBD ระดับปานกลาง (ASGE 2019)"
+   ],
+   [
+    "Describe the management of this patient during admission.",
+    4,
+    9,
+    [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     7
+    ],
+    "<b>1) Fluid resuscitation</b>: <b>Lactated Ringer's</b> (ดีกว่า NSS) แบบ <b>goal-directed, moderate</b> — ถ้ามี hypovolemia bolus 10 mL/kg แล้ว ~1.5 mL/kg/h (ไม่ aggressive 20 mL/kg + 3 mL/kg/h: WATERFALL 2022 พบ fluid overload มากขึ้นโดยไม่ได้ประโยชน์) · ประเมินซ้ำทุก 6–12 ชม.: HR, BP, <b>urine output ≥0.5 mL/kg/h</b>, BUN, Hct · ระวัง fluid overload<br><b>2) Analgesia</b>: ปวดรุนแรง → <b>opioid</b> (morphine/fentanyl/hydromorphone) ได้ ± paracetamol · antiemetic<br><b>3) Nutrition</b>: <b>early oral feeding</b> (low-fat soft/solid diet) ภายใน 24–72 ชม. เมื่อปวดลดลงและไม่อาเจียน — ไม่ต้องรอ lipase ปกติ ไม่ต้อง NPO นาน · ถ้ากินไม่ได้ → enteral (NG/NJ) ดีกว่า TPN<br><b>4) ไม่ให้ prophylactic antibiotic</b> (ให้เฉพาะเมื่อมี infection เช่น cholangitis, infected necrosis)<br><b>5) Biliary</b>: <b>urgent ERCP (&lt;24 ชม.) เฉพาะเมื่อมี cholangitis</b> · ไม่มี cholangitis แต่ยังสงสัยนิ่วค้างใน CBD (LFT ไม่ลด/bilirubin เพิ่ม) → <b>MRCP หรือ EUS</b> ก่อน แล้วค่อย ERCP ถ้าพบนิ่ว · ไม่ทำ ERCP ประจำใน gallstone pancreatitis ที่ไม่มี cholangitis<br><b>7) Monitoring</b>: V/S, SpO₂, I/O, glucose, Ca, Cr ทุกวัน · ถ้า OF หรือไม่ดีขึ้นใน 48–72 ชม. → <b>CECT</b> หา necrosis/complication · ส่ง ICU/HDU ถ้า persistent SIRS หรือ OF"
+   ],
+   [
+    "What should be done for this patient before she is discharged from the hospital?",
+    4,
+    3,
+    [
+     6
+    ],
+    "<b>6) Definitive</b>: <b>laparoscopic cholecystectomy ใน admission เดียวกัน</b> (ก่อนกลับบ้าน) สำหรับ mild gallstone pancreatitis (PONCHO trial: ลดการกลับเป็นซ้ำ/complication) · ถ้าเป็น necrotizing pancreatitis → เลื่อนไปหลัง collection ยุบ/≥6 สัปดาห์ · ไม่ fit ผ่าตัด → ERCP + sphincterotomy<br><b>8) ก่อนกลับบ้าน</b>: ลดน้ำหนัก ลดอาหารไขมันสูง, นัดติดตาม, อธิบายอาการที่ต้องกลับมา (ปวดซ้ำ ไข้ ตัวเหลือง)"
+   ]
+  ]
+ },
+ "MEQ:MDCU79|RoB|1": {
+  "c": "A 40-year-old Thai woman, a hired laborer on a building site, comes to the emergency department in the evening because of hemoptysis for 2 weeks. She was not able to come earlier because she could not take leave from work. She is alert, sits comfortably and speaks in full sentences. There is no active bleeding at the time you see her.",
+  "s": [
+   "Give 10 additional questions you would ask when taking the history of this patient.",
+   [
+    "Interpret this patient’s chest X-ray in a systematic order.",
+    2,
+    7,
+    [
+     0,
+     1,
+     2,
+     3
+    ],
+    "<b>Technical</b>: CXR PA upright, ผู้หญิง (เงาเต้านม), marker L ถูกด้าน, inspiration พอ (posterior ribs 9–11 เหนือ diaphragm), ไม่ rotate, exposure พอ (ในไฟล์บอกว่าภาพจริงขาวมาก = over/under-penetrated ต้องระวังการแปลผล) · <b>Bone & soft tissue</b>: ปกติ · <b>Trachea/mediastinum</b>: trachea อยู่กลาง ไม่มี mediastinal shift, hilum ไม่โต · <b>Heart</b>: ขนาดปกติ CTR &lt;0.5 · <b>Lung</b>: <b>patchy heterogeneous (fibronodular/reticulonodular) opacity ที่ right upper zone (RUL)</b> ขอบไม่ชัด ± อาจเห็น lucency/cavity ขนาดเล็ก ปอดซ้ายค่อนข้างปกติ (ดู nodule ที่ apex/upper zone ซ้ายด้วย) · <b>Pleura/diaphragm</b>: CP angles คม ไม่มี effusion/pneumothorax, diaphragm ปกติ · <b>Impression</b>: RUL patchy fibronodular infiltration — <b>suggestive of pulmonary tuberculosis</b>"
+   ],
+   [
+    "List three differential diagnoses that fit this patient’s clinical and radiographic findings.",
+    2,
+    5,
+    [
+     4,
+     5
+    ],
+    "<b>DDx 3 โรค</b>: (1) <b>Pulmonary tuberculosis</b> (upper lobe, ไข้ต่ำ ๆ น้ำหนักลด ไอเป็นเลือด — อันดับแรกในไทย) · (2) <b>Bacterial pneumonia/lung abscess</b> (เสมหะเขียวเหลือง เช่น Klebsiella, S. aureus, anaerobe) หรือ <b>melioidosis</b> (upper lobe, ไทย) · (3) <b>Lung cancer</b> (bronchogenic carcinoma — ไอเป็นเลือด น้ำหนักลด แม้ไม่สูบบุหรี่ adenocarcinoma ในหญิงเอเชียพบได้) · อื่น ๆ: NTM, fungal (histoplasmosis, cryptococcosis, aspergillosis), paragonimiasis"
+   ],
+   [
+    "What is the provisional diagnosis of this patient?",
+    3,
+    3,
+    [
+     0,
+     1
+    ],
+    "<b>Provisional diagnosis</b>: <b>New case, bacteriologically confirmed (smear-positive) pulmonary tuberculosis of the right upper lobe</b> — ควรส่ง <b>Xpert MTB/RIF</b> (ตรวจ rifampicin resistance) + sputum culture/DST, และ <b>anti-HIV</b>"
+   ],
+   [
+    "Write the drug regimen for this patient, with the dose of each drug and the total duration of treatment.",
+    3,
+    7,
+    [
+     2,
+     3,
+     4,
+     5
+    ],
+    "<b>สูตรยา (2HRZE/4HR)</b> — น้ำหนัก 52 kg กินวันละครั้งตอนท้องว่าง<br>• <b>Intensive phase 2 เดือน</b>: Isoniazid (H) <b>300 mg</b> (5 mg/kg) + Rifampicin (R) <b>600 mg</b> (10 mg/kg; ช่วง 8–12 → 450–600 mg) + Pyrazinamide (Z) <b>1,500 mg</b> (25 mg/kg; ช่วง 20–30) + Ethambutol (E) <b>1,000 mg</b> (15–20 mg/kg; 800–1,000 mg)<br>• <b>Continuation phase 4 เดือน</b>: H 300 mg + R 600 mg<br>• รวม <b>6 เดือน</b> · ตรวจเสมหะ AFB เมื่อสิ้นเดือนที่ 2 (ถ้ายังบวก → ส่ง culture/Xpert ซ้ำ), เดือนที่ 5 และ 6 · ให้แบบ <b>DOT</b>"
+   ],
+   [
+    "What supportive care should this patient receive?",
+    3,
+    4,
+    [
+     6,
+     7,
+     8,
+     9
+    ],
+    "<b>Supportive</b>: <b>Pyridoxine (vitamin B6) 10–50 mg/วัน</b> ป้องกัน INH neuropathy · ไอเป็นเลือดเล็กน้อย: นอนพัก ให้ไอเอาเลือดออก ยาแก้ไอเมื่อจำเป็น ± tranexamic acid, เตรียมรับมือถ้าเลือดออกมาก (นอนตะแคงข้างขวา = ข้างที่มีโรคลง, จองเลือด) · ยาลดไข้ paracetamol · <b>โภชนาการ</b> (BMI ~19) · <b>Baseline</b>: CBC, <b>LFT</b>, BUN/Cr, uric acid, FBS/HbA1c, <b>anti-HIV</b>, HBsAg/anti-HCV, <b>visual acuity + color vision</b> (ethambutol) · <b>แยกห้องผู้ป่วย</b>/airborne precaution ~2 สัปดาห์แรกของการรักษา · รายงานโรค (รง.506) · ตรวจผู้สัมผัสร่วมบ้าน"
+   ],
+   [
+    "Give this patient advice about her treatment.",
+    4,
+    5,
+    [
+     0,
+     1,
+     2,
+     3,
+     4
+    ],
+    "<b>การรักษา</b><br>• วัณโรค<b>รักษาหายได้</b> ถ้ากินยาครบ <b>6 เดือน</b> ทุกวัน ตอนท้องว่าง (ก่อนนอนหรือเช้า) — <b>ห้ามหยุดยาเอง</b>แม้อาการดีขึ้น (เสี่ยงกลับเป็นซ้ำและเชื้อดื้อยา) · มีพี่เลี้ยงกำกับการกินยา (DOT) · ลืมกินให้กินทันทีที่นึกได้ในวันนั้น อย่ากินเบิ้ล<br>• <b>ผลข้างเคียง</b>: ปัสสาวะ/น้ำตา/เหงื่อเป็น<b>สีส้มแดง</b> (rifampicin — ปกติ ไม่อันตราย) · ถ้า<b>ตัวตาเหลือง คลื่นไส้อาเจียน เบื่ออาหารมาก</b> (ตับอักเสบ), <b>ผื่น</b> คัน, <b>ตามัว/มองสีเขียวแดงผิด</b> (ethambutol), ชาปลายมือเท้า (INH), ปวดข้อ → <b>หยุดยาและมาพบแพทย์ทันที</b><br>• <b>Rifampicin ลดประสิทธิภาพยาเม็ดคุมกำเนิด</b>/ยาฝังคุม → ใช้ถุงยาง/ห่วงอนามัย หรือ DMPA (ฉีด) ระหว่างรักษา · แจ้งแพทย์ทุกครั้งที่ได้ยาอื่น · งดเหล้า<br>• มาตามนัด ตรวจเสมหะเดือนที่ 2, 5, 6 · กินอาหารให้พอ"
+   ],
+   [
+    "Give this patient advice on how to prevent the infection from spreading to others.",
+    4,
+    5,
+    [
+     5,
+     6,
+     7,
+     8
+    ],
+    "<b>ป้องกันการแพร่เชื้อ</b><br>• แพร่ทาง<b>ละอองอากาศ (airborne)</b> — ช่วง ~2 สัปดาห์แรกที่รักษาให้<b>สวมหน้ากากอนามัย</b>ตลอดเมื่ออยู่กับผู้อื่น, ปิดปากเวลาไอ/จาม, <b>แยกห้องนอน</b> ห้องเปิดให้อากาศถ่ายเท/แดดส่อง, หลีกเลี่ยงที่แออัดและรถโดยสาร, งดไปทำงาน/เลี่ยงใกล้ชิด<b>เด็กเล็ก ผู้สูงอายุ คนภูมิต่ำ</b>ช่วงแรก · <b>บ้วนเสมหะ</b>ในภาชนะมีฝาปิด ทิ้งให้ถูกวิธี (ฝัง/เผา/ราดน้ำยา)<br>• <b>นำคนในบ้านและผู้ใกล้ชิดมาตรวจคัดกรอง</b> (ซักอาการ + CXR) — เด็ก &lt;5 ปี / HIV ที่ไม่มี active TB ให้ยาป้องกัน (TPT)<br>• ภาชนะ ผ้า เครื่องนอน ไม่ใช่ทางแพร่หลัก — ไม่ต้องแยกจานข้าว (ลดการตีตรา)"
+   ]
+  ]
+ },
+ "MEQ:MDCU79|RoB|2": {
+  "c": "A 50-year-old Thai woman, an accountant, is referred from a private clinic because of chest pain and dyspnea for 3 days. She has no underlying disease. The clinic did not perform any tests and advised her to go to the hospital the same day. On arrival she is awake and oriented, and she prefers to stay in a wheelchair because walking makes her tired.",
+  "s": [
+   "What additional history would you take from this patient to narrow the differential diagnosis?",
+   [
+    "From the history and physical examination, give two differential diagnoses.",
+    2,
+    4,
+    [
+     0,
+     1
+    ],
+    "<b>DDx 2 โรค</b>: (1) <b>Acute pericarditis with pericardial effusion ± cardiac tamponade</b> (เจ็บอก เหนื่อย เสียงหัวใจเบา) — สาเหตุ: idiopathic/viral, <b>TB</b>, malignancy, uremia, autoimmune, hypothyroidism · (2) <b>Acute coronary syndrome / acute MI</b> (อายุ 50 เจ็บอก เหนื่อย — ต้อง rule out เสมอ; MI อาจมี pericardial effusion/free wall rupture) · อื่น ๆ: <b>acute myocarditis/myopericarditis</b>, <b>acute aortic dissection</b> (type A → hemopericardium), PE, pneumothorax/severe COPD (เสียงหัวใจเบาจากลม), heart failure"
+   ],
+   [
+    "List the further examinations and investigations you would order for this patient.",
+    2,
+    6,
+    [
+     2,
+     3,
+     4,
+     5,
+     6,
+     7
+    ],
+    "<b>Investigations</b><br>• <b>Bedside</b>: V/S ครบ (BP, HR, RR, SpO₂, pulse pressure), <b>pulsus paradoxus</b> (SBP ลด &gt;10 mmHg ตอนหายใจเข้า), <b>JVP</b> (Kussmaul sign), pericardial friction rub, BP สองแขน<br>• <b>EKG 12 lead</b>: diffuse ST elevation + PR depression (pericarditis), low voltage, electrical alternans (effusion/tamponade), ST elevation ตาม territory (MI)<br>• <b>Echocardiogram / POCUS</b> (สำคัญที่สุด): ขนาด effusion, RA/RV diastolic collapse, IVC plethora, respiratory variation ของ mitral/tricuspid inflow, wall motion<br>• <b>CXR</b>: water-bottle heart, ปอด, pleural effusion, mediastinum กว้าง<br>• <b>Lab</b>: <b>troponin</b>, CBC, <b>ESR/CRP</b>, BUN/Cr (uremia), electrolytes, LFT, TSH, ANA (ถ้าสงสัย), coagulogram, anti-HIV ± NT-proBNP, ABG"
+   ],
+   [
+    "Read this patient’s EKG in a systematic order and give your interpretation.",
+    3,
+    9,
+    [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "<b>Standard</b>: 12-lead + rhythm strip (V1, II), paper speed 25 mm/s, calibration 10 mm/mV · <b>Rhythm</b>: <b>sinus tachycardia</b> (P นำทุก QRS, P upright ใน II) · <b>Rate</b>: ~<b>110–120/min</b> (RR ≈ 2.5–3 ช่องใหญ่) · <b>Axis</b>: ปกติ · <b>P wave/PR</b>: ปกติ PR ~0.16 s (ไม่เห็น PR depression ชัด) · <b>QRS</b>: แคบ (~80 ms); <b>low voltage</b> — QRS ใน precordial leads &lt;10 mm ทุก lead และเตี้ยใน limb leads ส่วนใหญ่ (lead II จังหวะที่สูงเกิน 5 mm เล็กน้อย); <b>electrical alternans</b> — ความสูงของ QRS สลับสูง–ต่ำทีละตัว (เห็นใน rhythm strip lead II และ precordial leads); poor R wave progression · <b>ST/T</b>: ไม่มี ST elevation/depression ที่ชัด, T wave flat ในหลาย lead · <b>QT/QTc</b>: ไม่ยาว · <b>Interpretation</b>: <b>sinus tachycardia with low QRS voltage and electrical alternans → large pericardial effusion with cardiac tamponade</b>"
+   ],
+   [
+    "Give two differential diagnoses for the abnormalities on this EKG.",
+    3,
+    3,
+    [
+     6,
+     7
+    ],
+    "<b>DDx 2 โรค</b>: (1) <b>Massive pericardial effusion with cardiac tamponade</b> (จาก pericarditis — idiopathic/viral, TB, malignancy) · (2) โรคอื่นที่ทำ low voltage: <b>severe COPD/emphysema</b>, pneumothorax/large pleural effusion, obesity, <b>hypothyroidism (myxedema)</b> — มักมี pericardial effusion ด้วย, infiltrative cardiomyopathy (amyloidosis) · alternans อื่น: AVRT/SVT (rate-related), severe LV dysfunction"
+   ],
+   "The patient’s condition has now changed. What is your diagnosis?",
+   "Describe the management of this patient at this stage and afterwards."
+  ]
+ },
+ "MEQ:MDCU79|RoX|1": {
+  "c": "A 55-year-old married Thai man is brought to the emergency department by his wife because of fever, drowsiness and confusion for 2 hours before arrival. He opens his eyes when spoken to but does not follow the conversation, so his wife will give the history. His airway is patent, and he has been moved to the resuscitation area.",
+  "s": [
+   "What additional history would you take from this patient’s wife?",
+   "List the important physical examinations for this patient. State what you would examine and why.",
+   "List the five most important laboratory investigations for this patient, in order of importance.",
+   "What is your diagnosis? Be as specific as the available results allow.",
+   "Write the treatment orders for this patient."
+  ]
+ },
+ "MEQ:MDCU76|RoA|1": {
+  "c": "A 52-year-old Thai man, a rice farmer, comes to the medical outpatient clinic with progressive abdominal distension for 3 months. He can no longer bend down easily to work in the field, and his neighbors have told him that his abdomen looks larger. He is alert, walks without help and has come with his wife.",
+  "s": [
+   "What additional history would you take to find the cause of this patient’s abdominal distension?",
+   "What physical examination would you perform? State the findings that would support your leading diagnosis and those that would suggest another cause of edema.",
+   "What investigations would you send for this patient?",
+   "Give the complete diagnosis of this patient, including the cause and the severity class.",
+   "Describe the management of this patient."
+  ]
+ },
+ "MEQ:MDCU76|RoA|2": {
+  "c": "A 55-year-old Thai man, a truck driver, comes to the outpatient clinic with cough and fatigue for 3 weeks. He tried cough syrup from a pharmacy without improvement, and he now needs to stop and rest several times during a working day. He is alert and not in respiratory distress. He asks whether he can continue to drive.",
+  "s": [
+   "What additional history would you take from this patient? Give the reason for each item.",
+   [
+    "What is your provisional diagnosis for this patient? Give the supporting reasons.",
+    2,
+    5,
+    [
+     0,
+     1
+    ],
+    "<b>Provisional diagnosis</b>: <b>Pulmonary tuberculosis (right upper lobe), likely new case</b>, with <b>uncontrolled type 2 diabetes mellitus</b><br>เหตุผล: ไอมีเสมหะ <b>&gt;2 สัปดาห์ ปนเลือด</b> + <b>ไข้ต่ำ ๆ ตอนเย็น เหงื่อออกกลางคืน น้ำหนักลด</b> (constitutional) + ตำแหน่ง<b>ปอดกลีบบน</b> (reactivation TB ชอบ apical/posterior segment) + <b>DM คุมไม่ดี</b> (เสี่ยง TB ~3 เท่า) + บุหรี่ · อ่อนเพลียจาก TB + hyperglycemia (polyuria/polydipsia)"
+   ],
+   [
+    "Give three differential diagnoses for this patient, with the supporting reasons.",
+    2,
+    3,
+    [
+     2
+    ],
+    "<b>DDx</b>: (1) <b>Lung cancer</b> (ชาย 55 ปี บุหรี่ 20 pack-yr, น้ำหนักลด, ไอเป็นเลือด — post-obstructive pneumonia/cavitating squamous cell carcinoma) · (2) <b>Melioidosis</b> (<i>Burkholderia pseudomallei</i>) — DM, คนไทย, อาจเป็น subacute/chronic upper-lobe cavitary pneumonia เลียนแบบ TB โดยเฉพาะภาคอีสานและผู้สัมผัสดิน/น้ำ · (3) <b>Lung abscess / necrotizing bacterial pneumonia</b> (<i>Klebsiella</i> ใน DM/สุรา) · อื่น ๆ: NTM, fungal (histoplasmosis, cryptococcosis), GPA"
+   ],
+   "List the investigations you would send to confirm the diagnosis and to prepare this patient for treatment.",
+   [
+    "What is the complete diagnosis of this patient?",
+    4,
+    2,
+    [
+     0
+    ],
+    "<b>Diagnosis</b>: <b>New case of bacteriologically confirmed, rifampicin-susceptible pulmonary tuberculosis</b> (right upper lobe cavity, smear 1+, HIV-negative) <b>with uncontrolled type 2 diabetes mellitus</b> (HbA1c 10.8%) and mild anemia"
+   ],
+   [
+    "State the drug regimen for the infection in this 52-kg patient, including the doses and duration.",
+    4,
+    5,
+    [
+     1,
+     2,
+     3
+    ],
+    "<b>Regimen 2HRZE/4HR</b> (ทุกวัน ท้องว่าง) — น้ำหนัก 52 kg (กลุ่ม ≥50 kg ตามแนวทางไทย): <b>isoniazid 300 mg, rifampicin 600 mg, pyrazinamide 1,500 mg, ethambutol 1,000 mg</b> × 2 เดือน → H 300 + R 600 × 4 เดือน · <b>pyridoxine (vitamin B6) 25–50 mg/day</b> (DM = เสี่ยง peripheral neuropathy) · <b>DOT</b> โดยเจ้าหน้าที่/ญาติ/VOT · ถ้า cavity + sputum culture ยังบวกปลายเดือนที่ 2 → พิจารณา<b>ยืด continuation phase เป็น 7 เดือน</b> (รวม 9 เดือน) และตรวจหา resistance"
+   ],
+   [
+    "How would you manage the diabetes of this patient during this treatment?",
+    4,
+    2,
+    [
+     4
+    ],
+    "<b>Diabetes</b>: <b>rifampicin เหนี่ยวนำ CYP</b> → ลดระดับ sulfonylurea (glipizide) และยาอื่น → <b>เริ่ม insulin (basal ± prandial)</b> ระหว่าง intensive phase (HbA1c &gt;10%, มีการติดเชื้อ) ต่อ metformin ได้ (ระวัง GI/lactic acidosis), เป้า HbA1c &lt;7% · DTX/SMBG สม่ำเสมอ · คุมน้ำตาลดีช่วยให้ sputum conversion เร็วขึ้น"
+   ],
+   [
+    "How would you monitor this patient during treatment?",
+    4,
+    2,
+    [
+     5
+    ],
+    "<b>Monitoring</b>: อาการ hepatitis (คลื่นไส้ ตัวเหลือง) + <b>LFT</b> (DM/สุรา/HBV เสี่ยง) · visual acuity/color vision ทุกเดือนขณะได้ ethambutol (retinopathy เดิม) · uric acid/ปวดข้อ (Z) · ผื่น, neuropathy · <b>sputum AFB ปลายเดือนที่ 2, 5, 6</b> · น้ำหนักตัว (ปรับขนาดยา)"
+   ],
+   [
+    "What public-health measures are needed for this patient?",
+    4,
+    3,
+    [
+     6,
+     7
+    ],
+    "<b>Public health</b>: <b>แจ้งโรค</b> (รายงานวัณโรค) · <b>contact investigation</b> ผู้สัมผัสร่วมบ้าน/ใกล้ชิด — คัดกรองอาการ + CXR; เด็ก &lt;5 ปี/HIV/ไม่มี active TB → <b>TB preventive treatment</b> (3HP, 4R, 6H) · <b>airborne precautions</b> ช่วง 2 สัปดาห์แรก (สวมหน้ากาก แยกห้อง ระบายอากาศ ไอปิดปาก) · <b>เลิกบุหรี่</b> · โภชนาการ · ให้ความรู้ว่าต้องกินยาครบ 6 เดือน ห้ามหยุดเอง"
+   ]
+  ]
+ }
+}
