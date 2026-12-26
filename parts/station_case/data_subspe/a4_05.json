@@ -1,0 +1,99 @@
+{
+ "MDCU78|RoC|4": {
+  "c": "A 35-year-old woman is brought to the emergency department 30 minutes after drinking a toilet cleaner containing hydrochloric acid (Vixol) during an argument at home. She complains of epigastric pain and a burning sensation in her mouth. She is alert, with a normal voice and no stridor. Temperature 36.9°C, pulse rate 92/min, respiratory rate 18/min, blood pressure 122/76 mmHg, SpO<sub>2</sub> 99% on room air. The abdomen is soft, with mild epigastric tenderness and no guarding. A photograph of her mouth is shown.",
+  "s": [
+   "You are the emergency physician. Write your orders for this patient."
+  ]
+ },
+ "MDCU78|RoC|5": {
+  "c": "A 48-year-old woman presents to the breast clinic with a lump in her breast for 3 months. Temperature 36.6°C, pulse rate 76/min, blood pressure 124/80 mmHg. She has not yet had any investigation. The patient is seated in the consultation room. The examiner is observing.",
+  "s": [
+   [
+    "Take a focused history from this patient.",
+    1,
+    9,
+    [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "<b>เริ่ม</b>: แนะนำตัว ยืนยันตัวตน ขออนุญาต · <b>ก้อน</b>: ระยะเวลา ตำแหน่ง ขนาด/การเปลี่ยนแปลง เจ็บ สัมพันธ์กับรอบเดือน · <b>อาการเฉพาะที่</b>: nipple discharge/retraction, ผิวเปลี่ยน, ก้อนรักแร้ · <b>Metastasis/constitutional</b>: น้ำหนักลด ปวดกระดูก ไอ เหนื่อย ปวดท้อง/ตัวเหลือง ปวดหัว · <b>Risk factors</b>: menarche, menopause, parity/อายุมีบุตรคนแรก, ให้นมบุตร, ยาคุม/HRT, ประวัติครอบครัว (breast/ovary/BRCA), radiation, ก้อนเต้านมเดิม, alcohol · <b>PMH, ยา, แพ้ยา</b>"
+   ],
+   [
+    "Summarize the history and give your provisional diagnosis.",
+    1,
+    1,
+    [
+     7
+    ],
+    "<b>สรุป + DDx</b>: provisional diagnosis คือ <b>carcinoma of breast</b> (± axillary node) vs fibroadenoma, fibrocystic, cyst"
+   ]
+  ]
+ },
+ "MDCU78|RoC|6": {
+  "c": "A 51-year-old man, a carpenter, presents with severe abdominal pain for 10 hours. He recalls swallowing something sharp while eating grilled meat from a bamboo skewer the day before. Temperature 38.4°C, pulse rate 116/min, blood pressure 108/70 mmHg, and there is generalized guarding and rebound tenderness. An upright chest radiograph shows free air under the diaphragm. In the operating room, a small-bowel perforation caused by a sharp wooden splinter is found. Vicryl, silk, PDS and nylon are provided. A picture of the operation is shown.",
+  "s": [
+   "What is the name of the operation performed on this patient?",
+   "Which of the sutures provided would you choose for the bowel anastomosis?"
+  ]
+ },
+ "MDCU78|RoC|7": {
+  "c": "A 58-year-old man has had a reducible swelling in his right groin for 2 years. It now aches when he lifts heavy boxes at work, and he is having an elective open repair under spinal anesthesia. Five items are laid out for his operation: (1) a small locking clamp with sharp, curved points, (2) a pair of long, slender scissors with curved tips, (3) a double-ended hand-held instrument with shallow right-angled blades, (4) a ratcheted clamp with fine interlocking teeth at the tips and (5) a flat sheet of knitted synthetic material.",
+  "s": [
+   "What is the name of each item (1–5)?",
+   "What is each item (1–5) used for during an operation?"
+  ]
+ },
+ "MDCU78|RoC|8": {
+  "c": "A 29-year-old man is brought to the emergency department 30 minutes after a car crash. He was the driver and hit the steering wheel, with injuries to the chest and abdomen only. He is agitated and in respiratory distress. Blood pressure 80/50 mmHg, pulse rate 128/min, respiratory rate 38/min, SpO<sub>2</sub> 84% on room air. The abdomen has bruising across the epigastrium and is mildly tender. A chest radiograph taken on arrival is shown.",
+  "s": [
+   "What is the most likely diagnosis?",
+   "How would you manage this patient?"
+  ],
+  "alt": "ภาพรังสีทรวงอก: ช่องอกซ้ายดำมากเกือบทั้งข้าง ไม่เห็นลายหลอดเลือดปอดด้านนอก เห็นเส้นขอบบางแยกจากผนังอก และเนื้อปอดซ้ายหดเล็กอยู่ใกล้ขั้วปอด"
+ },
+ "MDCU78|RoC|9": {
+  "c": "A 55-year-old man with poorly controlled type 2 diabetes presents with fever and rapidly worsening leg pain for 2 days, which began after a small scratch while gardening. The pain is severe and out of proportion to the findings. He is confused. Temperature 39.3°C, pulse rate 126/min, respiratory rate 28/min, blood pressure 88/52 mmHg. Crepitus is felt beneath the skin of the leg. A photograph of the leg is shown.",
+  "s": [
+   "What is the most likely diagnosis?",
+   "How would you manage this patient?"
+  ]
+ },
+ "MDCU78|RoC|10": {
+  "c": "A 46-year-old woman has a slowly growing, 1.5-cm, mobile subcutaneous lump on the volar side of her right forearm that catches on her sleeve. It is not inflamed, and she has decided to have it excised in the minor operating room today. She weighs 55 kg and has no underlying disease, no drug allergy and no bleeding tendency. A simulated arm, sterile gloves, antiseptic, sterile drapes, a syringe, needles and 1% lidocaine are provided. The examiner is observing.",
+  "s": [
+   "Put on sterile gloves for this procedure.",
+   "Prepare the skin with antiseptic and drape the area.",
+   "Draw up the local anesthetic, expel the air, and infiltrate the simulated arm."
+  ]
+ },
+ "MDCU78|RoC|11": {
+  "c": "A 19-year-old woman fell from a motorcycle 2 hours ago and cut the front of her right knee on a piece of broken plastic. She has a clean, 4-cm laceration through the skin and subcutaneous tissue. The knee joint is not involved, she can extend the knee fully, and the radiograph is normal. The wound edges are healthy but turn inward and are under mild tension when the knee bends. The wound has been irrigated, and local anesthesia is effective. A skin-suturing pad, nylon 3-0, a needle holder, toothed forceps and scissors are provided. The examiner is observing.",
+  "s": [
+   [
+    "Place one simple interrupted suture on this wound.",
+    1,
+    5,
+    [
+     0,
+     1
+    ],
+    "<b>Simple interrupted</b>: จับเข็ม 2/3 จากปลาย แทงตั้งฉาก ระยะ = ความลึก สองฝั่งเท่ากัน ขอบ evert · instrument tie square knot · ตัดไหม ~5 mm"
+   ],
+   [
+    "Place one vertical mattress suture on this wound.",
+    1,
+    5,
+    [
+     2,
+     3
+    ],
+    "<b>Vertical mattress</b>: <b>far–far</b> (ห่างขอบ 5–8 mm ลึก) แล้ว <b>near–near</b> (1–2 mm ตื้น) ย้อนกลับในระนาบเดียวกัน · ผูกปมด้านเดียว · eversion ดี"
+   ]
+  ]
+ }
+}

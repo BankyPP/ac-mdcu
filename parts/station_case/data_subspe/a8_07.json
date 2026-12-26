@@ -1,0 +1,427 @@
+{
+ "MDCU69|RoC|MEQ 9": {
+  "c": "A 61-year-old woman comes to the hospital this morning for a scheduled procedure. She has had nothing to eat since last night, she has signed the consent form, and she receives light intravenous sedation. Pulse rate 74/min, blood pressure 126/72 mmHg, SpO<sub>2</sub> 99%. The procedure she is having is shown.",
+  "s": [
+   [
+    "What is the name of this procedure?",
+    1,
+    1,
+    [
+     0
+    ],
+    "<b>Flexible colonoscopy</b>"
+   ],
+   [
+    "Give four indications for this procedure.",
+    1,
+    4,
+    [
+     1,
+     2,
+     3,
+     4
+    ],
+    "<b>screening/surveillance CA colon</b>, <b>stool occult blood/FIT positive</b>, <b>hematochezia</b>, <b>colonic polyp</b> (polypectomy), <b>iron deficiency anemia</b>, follow up หลังรักษา CRC"
+   ]
+  ]
+ },
+ "MDCU69|RoC|MEQ 10": {
+  "c": "A 3-day-old term male newborn, birth weight 3,200 g, has had progressive abdominal distension since the first day of life and has not passed meconium. He vomited twice today, and the vomit was green. Temperature 36.9°C, pulse rate 148/min, respiratory rate 46/min. The abdomen is distended but soft, and the anus is patent and in its normal position. The abdominal radiograph is shown on slide 1. Slide 2 shows the result of a further investigation.",
+  "s": [
+   "Give two differential diagnoses for this newborn based on the history and slide 1.",
+   [
+    "What further investigation would you request to establish the diagnosis?",
+    2,
+    2,
+    [
+     0,
+     2
+    ],
+    "<b>Contrast (barium) enema</b> · ยืนยันด้วย <b>rectal suction biopsy</b> (ไม่มี ganglion cells, AChE เพิ่ม)"
+   ],
+   [
+    "Slide 2 shows the result of the investigation. What is the diagnosis?",
+    2,
+    1,
+    [
+     1
+    ],
+    "<b>transition zone</b> → <b>Hirschsprung disease</b>"
+   ],
+   [
+    "What is the initial treatment of this newborn?",
+    3,
+    2,
+    [
+     0,
+     1
+    ],
+    "Initial: <b>NPO, IV fluid, electrolyte correction</b>, NG, <b>rectal irrigation/washout</b>, antibiotics ถ้า enterocolitis"
+   ],
+   [
+    "What is the definitive treatment of this condition?",
+    3,
+    1,
+    [
+     2
+    ],
+    "Definitive: <b>transanal endorectal pull-through</b> (Soave/Swenson/Duhamel)"
+   ]
+  ],
+  "alt": "สไลด์ 1: ภาพรังสีช่องท้องทารก ลำไส้ขยายหลายห่วง ไม่มีลมในเชิงกราน · สไลด์ 2: ภาพหลังสวนสารทึบรังสีทางทวารหนัก rectum แคบ แล้วค่อย ๆ บานเป็นรูปกรวยไปต่อกับลำไส้ใหญ่ส่วนบนที่ขยายกว้าง"
+ },
+ "MDCU69|RoC|MEQ 11": {
+  "c": "A 14-month-old boy is brought by his parents because his scrotum has been swollen since he was a few months old. The swelling is smaller in the morning and larger in the evening. He does not cry when it is touched, and he has never vomited or had a fever because of it. His weight is 10 kg and his vital signs are normal. The appearance of the scrotum is shown.",
+  "s": [
+   [
+    "What further physical examination is important for reaching the diagnosis?",
+    1,
+    1,
+    [
+     0
+    ],
+    "<b>Transillumination test</b> positive + get above swelling"
+   ],
+   [
+    "What is the most likely diagnosis?",
+    1,
+    1,
+    [
+     1
+    ],
+    "<b>hydrocele</b>"
+   ],
+   [
+    "What is the treatment of this condition, and at what age is it appropriate?",
+    1,
+    2,
+    [
+     2,
+     3
+    ],
+    "รักษา: observe; ไม่หายเมื่อ <b>~2 ปี</b> (หรือ communicating) → ผ่าตัด (<b>inguinal herniotomy/high ligation of processus vaginalis</b>; คีย์ไฟล์เรียก hydrocelectomy)"
+   ]
+  ]
+ },
+ "MDCU68|RoB|1": {
+  "c": "A 65-year-old man comes to the emergency department because of abdominal pain since yesterday. Temperature 37.3°C, pulse rate 90/min, respiratory rate 18/min, blood pressure 136/82 mmHg. He is alert and able to give a history. The simulated patient playing this role may be a woman, but you should take the history as that of a male patient. The examiner is observing.",
+  "s": [
+   "Take a history from this patient with abdominal pain."
+  ]
+ },
+ "MDCU68|RoB|2": {
+  "c": "A 59-year-old woman comes to the emergency department because of cramping abdominal pain, repeated vomiting and no passage of gas or stool for 2 days. Gut obstruction is suspected. She is alert and looks tired. A simulated patient is lying on the bed, and a rectal examination does not have to be performed on the simulated patient. The examiner is observing.",
+  "s": [
+   "Demonstrate the physical examination of this patient with suspected gut obstruction, saying what you are doing, why you are doing it and what you expect to find. Include what you would look for on per rectal (PR) examination."
+  ]
+ },
+ "MDCU68|RoB|3": {
+  "c": "A 55-year-old woman has felt a hard, painless lump in the upper outer part of her breast for 2 months. She has no nipple discharge or fever. She reached menopause at the age of 53 years and has never had breast imaging. On examination, the lump is about 2 cm in diameter with an ill-defined border. A mammogram, followed by an ultrasound of the same lump, is shown.",
+  "s": [
+   [
+    "Describe the lesion seen on the mammogram and on the ultrasound.",
+    1,
+    3,
+    [
+     0,
+     1,
+     2
+    ],
+    "Mammogram: view (<b>CC/MLO</b>), ตำแหน่ง, <b>mass margin (spiculated/irregular), density, microcalcification</b> · US: <b>hypoechoic, irregular, taller-than-wide, posterior shadowing</b>"
+   ],
+   [
+    "What is the most likely diagnosis?",
+    1,
+    1,
+    [
+     3
+    ],
+    "Dx: <b>suspicious breast carcinoma (BI-RADS 4–5)</b>"
+   ],
+   [
+    "What is the next investigation to confirm the diagnosis?",
+    1,
+    1,
+    [
+     4
+    ],
+    "<b>core needle biopsy</b>"
+   ]
+  ]
+ },
+ "MDCU68|RoB|4": {
+  "c": "A 47-year-old man is recovering on the surgical ward 2 days after an emergency operation for multiple injuries from a truck crash. Temperature 37.4°C, pulse rate 86/min, blood pressure 120/74 mmHg, SpO<sub>2</sub> 97% on room air. During the ward round, you are asked about three items that are commonly used on this ward. The three items are shown.",
+  "s": [
+   [
+    "What is the name of each of the three items?",
+    1,
+    1,
+    [
+     [
+      "Redivac drain",
+      [
+       "redivac"
+      ]
+     ],
+     [
+      "Colostomy bag",
+      [
+       "colostomy"
+      ]
+     ],
+     [
+      "ICD (intercostal drain)",
+      [
+       "icd",
+       "intercostal",
+       "chest tube"
+      ]
+     ]
+    ],
+    "<b>Redivac</b> drain · <b>Colostomy bag</b> · <b>ICD</b> (intercostal drain)"
+   ],
+   [
+    "What is the function of each item?",
+    1,
+    3,
+    [
+     0,
+     2,
+     4
+    ],
+    "Redivac — <b>closed high-vacuum drain</b> ระบายเลือด/น้ำเหลือง · Colostomy bag — <b>รองรับอุจจาระจาก stoma</b> · ICD — <b>ระบาย pleural space</b> ใน pneumothorax/hemothorax/empyema, ต่อ underwater seal"
+   ],
+   [
+    "Give an example of a procedure in which each item is used.",
+    1,
+    2,
+    [
+     1,
+     3,
+     5
+    ],
+    "Redivac — หลัง <b>thyroidectomy, mastectomy</b> · Colostomy bag — หลัง <b>Hartmann's procedure, APR</b> · ICD — หลัง <b>thoracotomy</b>, ต่อ underwater seal"
+   ]
+  ],
+  "alt": "สิ่งของ 3 ชิ้น: (1) สายพลาสติกเล็กมีรูข้างหลายรู ต่อกับขวดพลาสติกแข็งที่เป็นสุญญากาศ (2) ถุงพลาสติกติดกับแป้นกาวมีรูตรงกลาง (3) ท่อพลาสติกใสหนา มีรูข้างใกล้ปลาย มีแถบทึบรังสีและขีดบอกระยะ"
+ },
+ "MDCU68|RoB|5": {
+  "c": "A 63-year-old man has passed red urine without pain on and off for 3 months, with a mild ache in one flank. He has smoked for 30 years and has no fever. Temperature 36.8°C, pulse rate 80/min, blood pressure 138/84 mmHg. No mass is palpable. Urinalysis shows numerous red blood cells. The intravenous pyelography (IVP) films are shown. The examiner confirms that the bladder on these films is normal.",
+  "s": [
+   [
+    "Describe the abnormality on the IVP, and state which other film you would compare it with.",
+    1,
+    2,
+    [
+     0,
+     1
+    ],
+    "<b>Filling defect ที่ renal pelvis</b> · ดู <b>scout</b>: ถ้าทึบ = radio-opaque stone; ถ้าไม่ทึบ → คิด ddx อื่นในข้อถัดไป"
+   ],
+   [
+    "What is the differential diagnosis of this abnormality?",
+    1,
+    1,
+    [
+     2
+    ],
+    "ddx <b>radiolucent (uric acid) stone</b>, <b>urothelial carcinoma of renal pelvis</b>, blood clot, sloughed papilla"
+   ],
+   [
+    "What is your plan of further investigation and treatment, according to the cause found?",
+    1,
+    2,
+    [
+     3,
+     4
+    ],
+    "Ix: <b>CT urography/non-contrast CT</b>, urine cytology, ureteroscopy + biopsy · Rx ตามสาเหตุ: นิ่ว → ESWL/RIRS/PCNL (uric acid → alkalinization); UTUC → <b>radical nephroureterectomy with bladder cuff</b>"
+   ]
+  ]
+ },
+ "MDCU68|RoB|6": {
+  "c": "A 38-year-old man has had colicky abdominal pain, abdominal distension and vomiting for 1 day. He had an open operation for a perforated appendix 6 years ago. He has not passed gas since this morning. Temperature 37.0°C, pulse rate 102/min, blood pressure 118/76 mmHg. The abdomen is distended and soft, with no guarding, and no groin mass is palpable. Three films taken in the emergency department are shown.",
+  "s": [
+   [
+    "What is this film series called, and in which position was each film taken?",
+    1,
+    2,
+    [
+     0
+    ],
+    "<b>Acute abdomen series</b>: CXR upright, abdomen upright, abdomen supine"
+   ],
+   [
+    "Describe the abnormal findings on these films.",
+    1,
+    2,
+    [
+     1
+    ],
+    "<b>dilated small bowel</b>, valvulae, <b>air-fluid levels ต่างระดับใน loop เดียวกัน</b>"
+   ],
+   [
+    "What is the diagnosis, including the most likely cause in this patient?",
+    1,
+    1,
+    [
+     2
+    ],
+    "Dx: <b>small bowel obstruction</b> (adhesion)"
+   ],
+   [
+    "Outline the treatment of this patient, including when to operate.",
+    1,
+    2,
+    [
+     3,
+     4
+    ],
+    "Rx: <b>NPO, NG decompression, IV fluid/electrolyte</b>, monitor → strangulation/ไม่ดีขึ้น → <b>laparotomy (adhesiolysis)</b>"
+   ]
+  ]
+ },
+ "MDCU68|RoB|7": {
+  "c": "A 57-year-old woman comes for her pathology result 10 days after a wide excision of a left breast mass and a sentinel lymph node biopsy. The wounds have healed well. She has no bone pain, cough or jaundice, and no supraclavicular lymph node is palpable. The two-page pathology report, written in English, is shown.",
+  "s": [
+   "From this pathology report, give the pathological TNM classification and stage of this patient, stating the information in the report that you used."
+  ]
+ },
+ "MDCU68|RoB|8": {
+  "c": "A 31-year-old woman is in the operating room for repair of several wounds at different sites after a road traffic crash. Her vital signs are stable. The scrub nurse has laid out three sutures: (A) a brown twisted suture packed in preservative fluid, (B) a stiff, smooth black single-strand suture on a cutting needle, and (C) a smooth blue single-strand suture on a fine round needle. The three sutures are shown.",
+  "s": [
+   [
+    "What is the name of each suture (A–C)?",
+    1,
+    2,
+    [
+     [
+      "A Chromic catgut",
+      [
+       "catgut"
+      ]
+     ],
+     [
+      "B Nylon",
+      [
+       "nylon"
+      ]
+     ],
+     [
+      "C Prolene",
+      [
+       "prolene",
+       "polypropylene"
+      ]
+     ]
+    ],
+    "A <b>Chromic catgut</b> · B <b>Nylon (polyamide)</b> · C <b>Prolene (polypropylene)</b>"
+   ],
+   [
+    "What type is each suture? State its source, filament type and absorbability.",
+    1,
+    2,
+    [
+     0,
+     2,
+     4
+    ],
+    "A Chromic catgut: <b>natural, multifilament (twisted), absorbable</b> · B Nylon: <b>synthetic, monofilament, non-absorbable</b> · C Prolene: <b>synthetic, monofilament, non-absorbable</b>"
+   ],
+   [
+    "Give an example of the clinical use of each suture.",
+    1,
+    2,
+    [
+     1,
+     3,
+     5
+    ],
+    "A → <b>เย็บ perineum</b>/mucosa · B → <b>เย็บ skin</b> · C → <b>เย็บ vessel</b>, hernia"
+   ]
+  ]
+ },
+ "MDCU68|RoB|9": {
+  "c": "A 28-year-old man is having a 3-cm subcutaneous mass on his back excised under local anesthesia in the minor operating room. He is comfortable, and his vital signs are normal. The nurse has laid out three instruments on the tray for this procedure. The three instruments are shown.",
+  "s": [
+   [
+    "What is the name of each instrument?",
+    1,
+    1,
+    [
+     [
+      "Senn retractor",
+      [
+       "senn"
+      ]
+     ],
+     [
+      "Allis forceps",
+      [
+       "allis"
+      ]
+     ],
+     [
+      "Arterial clamp",
+      [
+       "arterial",
+       "artery",
+       "hemostat"
+      ]
+     ]
+    ],
+    "<b>Senn retractor</b> · <b>Allis forceps</b> · <b>Arterial clamp (hemostat)</b>"
+   ],
+   [
+    "What is the function of each instrument?",
+    1,
+    2,
+    [
+     0,
+     1,
+     2
+    ],
+    "<b>Senn retractor</b> — ดึงผิวหนัง/ชั้นตื้นในแผลเล็ก · <b>Allis forceps</b> — จับเนื้อเยื่อ/fascia (มีฟัน) · <b>Arterial clamp</b> — หนีบหลอดเลือดห้ามเลือด"
+   ]
+  ],
+  "alt": "เครื่องมือ 3 ชิ้น: (1) เครื่องมือมือถือเล็กสองปลาย ปลายหนึ่งเป็นขอ 3 ง่ามโค้ง อีกปลายเป็นใบแบนงอ (2) ด้ามห่วงมีล็อก ปลายบานเล็กน้อย มีฟันสั้นหลายซี่ขบกัน (3) ด้ามห่วงมีล็อก ปากเรียวโค้ง มีร่องขวาง"
+ },
+ "MDCU68|RoB|10": {
+  "c": "A 67-year-old man has had to strain to start passing urine for 8 months, and he wakes up three times a night to urinate. He feels that his bladder is not empty afterward. He has no weight loss or bone pain, and his urinalysis is normal. A rectal examination model representing this patient, gloves and lubricant jelly are provided. The examiner is observing.",
+  "s": [
+   [
+    "Examine the prostate on the model and describe your findings.",
+    1,
+    4,
+    [
+     0,
+     1,
+     2,
+     3
+    ],
+    "<b>ขนาดโต, ผิวเรียบ, rubbery, median sulcus ยังคลำได้</b>, ไม่เจ็บ"
+   ],
+   [
+    "What is the diagnosis based on your findings?",
+    1,
+    1,
+    [
+     4
+    ],
+    "<b>BPH</b> (แข็ง/nodular → CA prostate)"
+   ]
+  ]
+ },
+ "MDCU68|RoB|11": {
+  "c": "A 20-year-old college student fell onto a concrete step 2 hours ago and has a clean 4-cm laceration over the back of her right elbow. The wound extends into the subcutaneous fat, and the skin edges turn inward when they are brought together. The joint moves normally, and distal sensation and pulses are intact. The wound has been irrigated with normal saline. A skin model, antiseptic solution, a sterile drape, local anesthetic and a suture set are provided. The examiner is observing.",
+  "s": [
+   "Demonstrate how to close this wound with two vertical mattress sutures."
+  ]
+ },
+ "MDCU68|RoB|12": {
+  "c": "A 43-year-old factory worker had a 5-cm laceration on his left forearm sutured 12 hours ago. He comes to the outpatient clinic this morning for wound care as advised. He has mild pain but no fever, and the dressing is dry except for a small blood stain. A model with a sutured wound, a dressing set, normal saline, antiseptic solution, cotton, gauze and tape are provided. The examiner is observing.",
+  "s": [
+   "Demonstrate how to clean and dress this wound that was sutured 12 hours ago, and advise the patient at the end."
+  ]
+ }
+}

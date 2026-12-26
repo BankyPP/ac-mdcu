@@ -1,0 +1,381 @@
+{
+ "MDCU70|RoB|3": {
+  "c": "A 54-year-old man comes to the surgical clinic because he has passed fresh blood per rectum with his stools for 2 weeks. He takes no anticoagulants. His blood pressure is 124/78 mmHg and his pulse rate is 80/min. The abdomen is soft and non-tender. A rectal examination model, gloves, lubricant jelly and tissue paper are provided. The examiner is observing.",
+  "s": [
+   "Demonstrate a complete per rectal (PR) examination for this patient presenting with bleeding per rectum, explaining each step as you go."
+  ]
+ },
+ "MDCU70|RoB|4": {
+  "c": "A 34-year-old man has had intermittent crampy abdominal pain, loose stools and a weight loss of 6 kg over the past 8 months. The pain is worse after meals and is relieved after passing stool. He has never had abdominal surgery. Temperature 37.4°C, pulse rate 84/min, blood pressure 116/72 mmHg. The abdomen is mildly distended without guarding. A barium enema film is shown.",
+  "s": [
+   [
+    "Read this barium enema film and describe the abnormality in detail.",
+    1,
+    2,
+    [
+     0,
+     1
+    ],
+    "<b>Barium study</b> (แป้งทึบเต็มห่วง) · มี <b>segment ตีบยาวเป็นเส้น (string-like) เยื่อบุขรุขระ ปลายเรียวทั้งสองด้าน ไม่มี shouldering</b> อยู่ระหว่างห่วงลำไส้ที่แป้งเต็ม"
+   ],
+   [
+    "What are the most likely diagnosis and the important differential diagnoses based on these radiographic findings?",
+    1,
+    1,
+    [
+     2
+    ],
+    "นึกถึง <b>Crohn disease (string sign)</b> หรือ <b>ischemic stricture</b> ก่อน · ddx diverticular stricture, spasm และต้องตัด <b>colorectal carcinoma</b> (มักตีบสั้นแบบ apple-core)"
+   ],
+   [
+    "What further investigation would you request to establish the diagnosis?",
+    1,
+    1,
+    [
+     3
+    ],
+    "<b>Colonoscopy with biopsy</b> ± CT/MR enterography"
+   ]
+  ]
+ },
+ "MDCU70|RoB|5": {
+  "c": "A 66-year-old man is having an elective open repair of a thoracoabdominal aortic aneurysm through a left thoracoabdominal incision. The scrub nurse has laid out five items labeled A–E on the table for use at different stages of this operation. The five items are shown.",
+  "s": [
+   [
+    "What is the name of each item (A–E)?",
+    1,
+    2,
+    [
+     [
+      "A Vascular graft",
+      [
+       "vascular graft",
+       "dacron",
+       "ptfe"
+      ]
+     ],
+     [
+      "B Chest tube",
+      [
+       "chest tube",
+       "intercostal"
+      ]
+     ],
+     [
+      "C Redivac drain",
+      [
+       "redivac"
+      ]
+     ],
+     [
+      "D Curved Metzenbaum scissors",
+      [
+       "metzenbaum"
+      ]
+     ],
+     [
+      "E Babcock forceps",
+      [
+       "babcock"
+      ]
+     ]
+    ],
+    "A <b>Vascular graft</b> (Dacron/PTFE) · B <b>Chest tube</b> · C <b>Redivac</b> drain · D <b>Curved Metzenbaum</b> scissors · E <b>Babcock</b> forceps"
+   ],
+   [
+    "What is the main clinical use of each item (A–E)?",
+    1,
+    3,
+    [
+     0,
+     1,
+     2,
+     3,
+     4
+    ],
+    "A <b>Vascular graft</b> — bypass/แทนหลอดเลือด เช่น AAA repair, fem-pop bypass · B <b>Chest tube</b> — ระบายเลือด หนอง น้ำ chyle หรือลม ให้ parietal และ visceral pleura แนบกัน · C <b>Redivac</b> — closed high-vacuum drain หลังผ่าตัด · D <b>Curved Metzenbaum</b> — ตัด/เลาะเนื้อเยื่อบอบบาง · E <b>Babcock</b> — จับเนื้อเยื่อบอบบางแบบ atraumatic (ลำไส้ ไส้ติ่ง)"
+   ]
+  ],
+  "alt": "สิ่งของ 5 ชิ้น: (A) ท่อผ้าสังเคราะห์สีขาวลอนพับเป็นจีบ ปลายเปิดสองด้าน (B) ท่อพลาสติกใสหนา มีรูข้างใกล้ปลาย มีแถบทึบรังสีและขีดบอกระยะ (C) สายพลาสติกเล็กมีรูข้างหลายรู ต่อกับขวดพลาสติกแข็งที่เป็นสุญญากาศ (D) กรรไกรด้ามยาวเรียว ใบมีดบาง ปลายมนโค้ง (E) ด้ามห่วงมีล็อก ปลายเป็นห่วงสามเหลี่ยมกว้างมีช่องตรงกลาง ไม่มีฟัน"
+ },
+ "MDCU70|RoB|6": {
+  "c": "A 27-year-old man is taken to the operating room 1 hour after his left wrist was cut by a broken window pane. Exploration shows a clean laceration with a partially divided radial artery and a completely divided superficial vein that is still bleeding. The tendons and nerves are intact. The artery is to be repaired, the vein ligated, and the subcutaneous tissue and skin closed in that order. Suture packets A–E, with their names hidden, are shown.",
+  "s": [
+   [
+    "Which suture would you choose to repair the radial artery? State its trade name, filament type and absorbability.",
+    1,
+    1,
+    [
+     0
+    ],
+    "Radial artery → <b>Prolene (polypropylene)</b> synthetic monofilament non-absorbable"
+   ],
+   [
+    "Which suture would you choose to ligate the vein? State its name, filament type and absorbability.",
+    1,
+    1,
+    [
+     1
+    ],
+    "ผูก vein → <b>silk</b> natural multifilament non-absorbable"
+   ],
+   [
+    "Which suture would you choose to close the subcutaneous tissue? State its trade name, filament type and absorbability.",
+    1,
+    1,
+    [
+     2
+    ],
+    "Subcutaneous → <b>Vicryl (polyglactin 910)</b> synthetic multifilament absorbable"
+   ],
+   [
+    "Which suture would you choose to close the skin? State its trade name, filament type and absorbability.",
+    1,
+    1,
+    [
+     3
+    ],
+    "Skin → <b>nylon (Ethilon/Dafilon)</b> synthetic monofilament non-absorbable"
+   ]
+  ]
+ },
+ "MDCU70|RoB|9": {
+  "c": "A 71-year-old retired bus driver has had a weak urinary stream, hesitancy and nocturia three to four times a night for 1 year. He has no fever or dysuria. His vital signs are normal and the bladder is not palpable. A rectal examination model representing this patient, gloves and lubricant jelly are provided. The examiner is observing.",
+  "s": [
+   [
+    "Perform a per rectal examination on the model and describe the findings.",
+    1,
+    4,
+    [
+     0,
+     1,
+     2,
+     3
+    ],
+    "บอก <b>ขนาด, ผิว (smooth/nodular), consistency (rubbery/hard), median sulcus</b>, tenderness"
+   ],
+   [
+    "What is the diagnosis based on your findings, and what would you do next if the findings suggest malignancy?",
+    1,
+    1,
+    [
+     4
+    ],
+    "โตเรียบ rubbery sulcus มี → <b>BPH</b> · แข็งเป็นปุ่ม sulcus หาย → <b>CA prostate</b> → PSA + biopsy"
+   ]
+  ]
+ },
+ "MDCU70|RoB|10": {
+  "c": "A 58-year-old man has had a lesion on his penis for 3 months. It has slowly enlarged but is not painful. He has never been able to retract his foreskin fully since childhood. He has no fever or urethral discharge, and he passes urine normally. His vital signs are normal. The appearance of the penis is shown.",
+  "s": [
+   [
+    "What is the most likely diagnosis?",
+    1,
+    2,
+    [
+     0
+    ],
+    "<b>Squamous cell carcinoma of the penis</b> (exophytic fungating mass, uncircumcised, HPV, phimosis)"
+   ],
+   [
+    "Outline the management of this patient in sequence, according to the extent of the lesion.",
+    1,
+    3,
+    [
+     1,
+     2,
+     3
+    ],
+    "<b>incisional biopsy</b> · ตามขนาด/ตำแหน่ง: <b>circumcision/wide excision (prepuce) → partial penectomy (margin) → total penectomy + perineal urethrostomy</b> · <b>inguinal (groin) lymph node dissection</b> ตาม risk"
+   ]
+  ]
+ },
+ "MDCU70|RoB|12": {
+  "c": "A 31-year-old carpenter has a clean 4-cm laceration on the dorsal side of his right forearm from a chisel 1 hour ago. Bleeding has stopped with direct pressure, and distal sensation, movement and pulses are normal. The wound has been irrigated and is to be sutured in the minor operating room. An artificial arm, sterile gloves, an instrument set, antiseptic solution, cotton/gauze and sterile drapes are provided. The examiner is observing.",
+  "s": [
+   "Demonstrate how to put on sterile gloves, clean the wound area and drape the operative field for this patient, explaining each step."
+  ]
+ },
+ "MDCU70|RoB|MEQ 1": {
+  "c": "A 67-year-old man who has stood all day selling noodles for more than 30 years comes because of a dull ache and heaviness in his right leg for 2 years. The symptoms are worse in the evening and improve overnight. He has no diabetes mellitus and does not smoke. His vital signs are normal. The appearance of his right lower leg is shown.",
+  "s": [
+   "Describe the lesion on this patient’s right lower leg, including its location.",
+   "What is the most likely diagnosis?",
+   "Outline the management of this patient, including further investigation."
+  ]
+ },
+ "MDCU70|RoB|MEQ 9": {
+  "c": "A 16-year-old boy has had headaches on waking and occasional vomiting for 6 weeks, and difficulty looking up at the classroom board for 2 weeks. His visual acuity is normal. In the examination video, he is asked to look right, left, up and down, and a light is then shone into each eye. He cannot look up, and neither pupil constricts to the light. The other eye movements are full.",
+  "s": [
+   [
+    "Describe the abnormalities demonstrated in this eye examination, using the correct clinical terms.",
+    1,
+    2,
+    [
+     0,
+     1
+    ],
+    "<b>Upward gaze palsy</b> + <b>pupils ไม่หดต่อแสง แต่หดเมื่อมองใกล้ (light-near dissociation)</b> ± convergence-retraction nystagmus"
+   ],
+   [
+    "What is the diagnosis, and what are the likely underlying causes?",
+    1,
+    2,
+    [
+     2,
+     3
+    ],
+    "Dx: <b>Parinaud (dorsal midbrain) syndrome</b> — <b>pineal tumor</b>, hydrocephalus"
+   ]
+  ]
+ },
+ "MDCU70|RoB|MEQ 10": {
+  "c": "A 73-year-old farmer has had a slowly enlarging mass on his scalp for 10 months, with occasional bleeding when he combs his hair. No cervical lymph node is palpable. Biopsy shows squamous cell carcinoma involving the epidermis and dermis but not reaching the galea. He is fit for surgery, and the lesion should be removed in one piece. The scalp lesion is shown.",
+  "s": [
+   "What surgical margin is needed when this lesion is excised in one piece?",
+   "How will you close the scalp wound after the excision?"
+  ]
+ },
+ "MDCU70|RoB|MEQ 11": {
+  "c": "A 10-day-old term male newborn, birth weight 3,100 g, is brought by his mother because milk comes out of his nose during feeding and he takes a long time to finish each feed. He is active, and his breathing and heart sounds are normal. No other family member has a similar problem. The appearance of his lip and mouth is shown.",
+  "s": [
+   [
+    "What is the complete diagnosis, including the side and extent of the defect?",
+    1,
+    1,
+    [
+     0
+    ],
+    "<b>Left unilateral complete cleft lip and palate</b>"
+   ],
+   [
+    "What is the appropriate age for surgical repair of each defect?",
+    1,
+    2,
+    [
+     1,
+     2
+    ],
+    "Lip: <b>~3 เดือน (rule of 10s)</b> · Palate: <b>9–12 เดือน</b>"
+   ],
+   [
+    "What advice would you give to the mother?",
+    1,
+    3,
+    [
+     3,
+     4
+    ],
+    "Advice: <b>feeding ท่าตั้ง ขวด/จุกพิเศษ เรอบ่อย</b>, ติดตามน้ำหนัก, <b>ตรวจหู/การได้ยิน</b>, <b>cleft team</b> (speech, orthodontic, alveolar bone graft), genetic counseling"
+   ]
+  ]
+ },
+ "MDCU70|RoB|MEQ 12": {
+  "c": "A 6-hour-old female newborn, birth weight 2,400 g, has had excessive drooling and choking since birth. Polyhydramnios was found during the pregnancy. A feeding tube could not be passed beyond 10 cm from the mouth, and esophageal atresia is diagnosed. Her respiratory rate is 52/min and SpO<sub>2</sub> is 96% on room air. The radiograph of the chest and abdomen is shown.",
+  "s": [
+   [
+    "Which type of esophageal atresia does this newborn have? Give your reason from the radiograph.",
+    1,
+    2,
+    [
+     0
+    ],
+    "<b>Isolated EA without TEF (Gross A)</b> หรือ EA with proximal TEF (Gross B) — ทั้งสองไม่มีลมในท้อง"
+   ],
+   [
+    "What other associated anomalies should you look for in this newborn?",
+    1,
+    2,
+    [
+     1
+    ],
+    "<b>VACTERL</b> (echo, renal U/S, spine, limb, anorectal)"
+   ]
+  ]
+ },
+ "MDCU70|RoB|MEQ 14": {
+  "c": "An 8-hour-old term male newborn, birth weight 2,900 g, is referred because the nurse could not insert a rectal thermometer. No anal opening is found. He is active, with a pulse rate of 140/min and a respiratory rate of 44/min. The abdomen is soft and only mildly distended. The appearance of the perineum is shown.",
+  "s": [
+   [
+    "What is the diagnosis of this newborn?",
+    1,
+    1,
+    [
+     0
+    ],
+    "<b>Anorectal malformation</b>"
+   ],
+   [
+    "Outline the initial management of this newborn.",
+    1,
+    1,
+    [
+     1
+    ],
+    "Initial: <b>NPO, NG decompression, IV fluid</b>, antibiotics, ตรวจ VACTERL"
+   ],
+   [
+    "Describe your approach, in sequence, to choosing the appropriate operation for this newborn.",
+    1,
+    4,
+    [
+     2,
+     3,
+     4
+    ],
+    "<b>รอ 24 ชม.</b> ดู perineal fistula/meconium ในปัสสาวะ → <b>cross-table lateral (prone) film</b> · perineal fistula/&lt;1 ซม. → <b>anoplasty</b> · ไม่มี fistula/&gt;1 ซม./rectourinary → <b>colostomy → PSARP → closure</b>"
+   ]
+  ]
+ },
+ "MDCU70|RoB|MEQ xx": {
+  "c": "A 36-year-old woman is brought to the emergency department 1 hour after a pot of boiling soup spilled over her. The upper half of the front of her trunk and her entire right arm are burned, and the areas are very painful. She is alert and speaks normally. Pulse rate 104/min, respiratory rate 20/min, blood pressure 122/74 mmHg, SpO<sub>2</sub> 99% on room air. The appearance of the burn wounds is shown.",
+  "s": [
+   [
+    "What is the degree (depth) of this burn?",
+    1,
+    1,
+    [
+     0
+    ],
+    "<b>Superficial second-degree (partial thickness) burn</b>"
+   ],
+   [
+    "Estimate the percentage of total body surface area burned and outline the management of this patient.",
+    1,
+    4,
+    [
+     1,
+     2,
+     3,
+     4
+    ],
+    "%TBSA: ลำตัวหน้า 18% (ครึ่งบน ~9%) + แขนขวา 9% · ABC, inhalation · รายนี้: ลำตัวหน้าครึ่งบน 9% + แขนขวา 9% ≈ <b>18% (&lt;20%)</b> → ยังไม่ต้องใช้สูตร ให้ดื่ม/IV ตาม UO (ถ้ารวมหลังครึ่งบน ≈27%) · ผู้ใหญ่ ≥20% TBSA (ไม่นับ superficial/1st degree) → <b>RL เริ่ม 2 mL/kg/%TBSA</b> (ATLS 10th/ABLS; Parkland 4 mL/kg/%TBSA = สูตรดั้งเดิม) ครึ่งแรกใน 8 ชม. · UO 0.5 ml/kg/h · <b>analgesia, tetanus</b> · ทำแผลด้วย <b>silver/moist dressing</b> หรือ biologic dressing (silver sulfadiazine ใช้ได้แต่แผลตื้นหายช้ากว่า) · หายใน 2–3 สัปดาห์"
+   ]
+  ]
+ },
+ "MDCU70|RoB|MEQ xx2": {
+  "c": "A 29-year-old woman has had severe tearing pain on passing stool for 5 days, with a small amount of bright red blood on the toilet paper. The pain lasts about an hour after each bowel movement. She had been constipated for 2 weeks before the symptoms began. She has no fever or previous anal disease. The appearance of the anal verge is shown.",
+  "s": [
+   [
+    "What is the most likely diagnosis, including whether it is acute or chronic?",
+    1,
+    1,
+    [
+     0
+    ],
+    "<b>Acute anal fissure</b>"
+   ],
+   [
+    "Outline the management of this condition, both at this stage and if it becomes chronic.",
+    1,
+    3,
+    [
+     1,
+     2,
+     3
+    ],
+    "fiber + น้ำ, stool softener, <b>sitz bath</b>, topical anesthetic, <b>GTN/diltiazem ointment</b> · chronic → botox/<b>lateral internal sphincterotomy</b>"
+   ]
+  ]
+ }
+}

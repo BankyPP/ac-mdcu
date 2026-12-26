@@ -1,0 +1,174 @@
+{
+ "MDCU67|RoB|MEQ 1": {
+  "c": "A 36-year-old woman has had difficulty swallowing both rice and water for 3 years. The symptom fluctuates, but it has not become clearly worse. She often feels food stuck behind the breastbone and wakes up at night coughing up undigested food. She has lost 3 kg, has no heartburn, and has never ingested a corrosive substance. Her physical examination is normal. A contrast study is shown.",
+  "s": [
+   "What is the investigation in the image called?",
+   "What is the most likely diagnosis, and which other conditions must be excluded?",
+   "State the management of this patient."
+  ],
+  "rx": {
+   "interp": [
+    [
+     "ไม่มีประวัติให้",
+     "ประวัติกลืนติดทั้งข้าวและน้ำแบบไม่แย่ลงชัดเจน"
+    ]
+   ],
+   "trap": [
+    [
+     "ไม่มีประวัติมาช่วย จึงมักตอบโรคเดียวห้วน ๆ",
+     "เห็นประวัติเข้าทางแล้วมักตอบโรคเดียวห้วน ๆ"
+    ]
+   ]
+  }
+ },
+ "MDCU67|RoB|MEQ 2": {
+  "c": "A 32-year-old man has just returned to the surgical ward after an open appendicectomy under general anesthesia. The operative note records acute gangrenous appendicitis without perforation, and the skin was closed without a drain. He has no underlying disease or drug allergy. He is drowsy but easily awakened, and he complains of wound pain. Temperature is 37.9°C, pulse rate 92/min, respiratory rate 18/min and blood pressure 122/74 mmHg. You are the doctor writing his postoperative orders.",
+  "s": [
+   [
+    "Write the one-day postoperative orders for this patient.",
+    1,
+    5,
+    [
+     0,
+     1,
+     2
+    ],
+    "<b>One day</b>: Post-op appendicectomy (gangrenous appendicitis) · Record V/S ทุก 15 นาที × 4 → 30 นาที × 2 → 1 ชม. จนคงที่ · Record I/O · <b>NPO</b> (หรือจิบน้ำเมื่อรู้สึกตัวดี/ไม่คลื่นไส้) · <b>IV fluid</b>: เช่น 5% D/N/2 1,000 mL IV rate ~80–100 mL/hr (maintenance ตามน้ำหนัก) · <b>Morphine 3 mg IV prn ทุก 4 ชม.</b> for severe pain · <b>Metoclopramide (Plasil) 10 mg IV prn ทุก 8 ชม.</b> for nausea/vomiting · O₂ cannula prn"
+   ],
+   [
+    "Write the continuing postoperative orders for this patient.",
+    1,
+    5,
+    [
+     3,
+     4,
+     5
+    ],
+    "<b>Continue</b>: <b>Diet</b>: ให้น้ำ → อาหารเหลว → อาหารอ่อนเร็ว (early feeding) เมื่อไม่คลื่นไส้/bowel sound กลับมา · <b>Early ambulation</b> · Record urine output (&gt;0.5 mL/kg/hr) · <b>Antibiotics</b> (contaminated/complicated): <b>ceftriaxone 2 g IV OD + metronidazole 500 mg IV ทุก 8 ชม.</b> (หรือ amoxicillin-clavulanate) ต่อ ~3–5 วัน แล้วพิจารณาเปลี่ยนเป็นรับประทาน · <b>Paracetamol 500 mg 1–2 tab po ทุก 6 ชม. prn</b> (เมื่อกินได้) ± tramadol 50 mg po ทุก 8 ชม. prn · Incentive spirometry/ฝึกหายใจลึก · Wound care (dressing วันเว้นวัน หรือเมื่อเปียก) · ตัดไหม 7–10 วัน"
+   ]
+  ]
+ },
+ "MDCU67|RoB|MEQ 3": {
+  "c": "A 66-year-old man comes to the gastroenterology unit for an elective procedure that his surgeon has arranged. He has fasted for 8 hours and has signed the consent form. His blood pressure is 136/80 mmHg, pulse rate 80/min and SpO<sub>2</sub> 98% on room air. The nurse sprays a topical anesthetic into his throat and turns him onto his left side. An illustration of the procedure is shown.",
+  "s": [
+   "What is this procedure called?",
+   "Give at least two indications for performing this procedure."
+  ]
+ },
+ "MDCU67|RoB|MEQ 4": {
+  "c": "A 3-day-old baby boy has bilious vomiting and has not passed meconium. He was born at term with a birth weight of 3,100 g and fed normally on the first day. Temperature is 36.9°C, heart rate 146/min and respiratory rate 50/min. The abdomen is markedly distended but soft, and the anus is in the normal position. A plain X-ray is shown.",
+  "s": [
+   "Give the differential diagnosis for this patient.",
+   "What investigation would you request to make the diagnosis?"
+  ]
+ },
+ "MDCU67|RoB|MEQ 5": {
+  "c": "A 3-day-old baby boy has bilious vomiting and has not passed meconium. He was born at term with a birth weight of 3,200 g, and his older brother needed bowel surgery soon after birth. He is active, with a temperature of 36.8°C and a heart rate of 142/min. The abdomen is distended but not tender, and gas and liquid stool gush out when the finger is withdrawn after rectal examination. A barium enema is shown.",
+  "s": [
+   "What is the most likely diagnosis?",
+   [
+    "What is the initial treatment for this patient?",
+    2,
+    4,
+    [
+     0,
+     1,
+     2
+    ],
+    "<b>Initial</b>: NPO, <b>OG/NG decompression</b>, IV fluid/electrolyte, <b>rectal irrigation (rectal washout)</b> ด้วย NSS อุ่นวันละ 1–2 ครั้งเพื่อ decompress colon · IV antibiotics ถ้ามี <b>Hirschsprung-associated enterocolitis</b> (ไข้ ท้องอืด ถ่ายเหลวมีกลิ่นเหม็น) · ยืนยันด้วย rectal suction biopsy · ถ้า decompress ไม่ได้/enterocolitis รุนแรง/long-segment → <b>leveling colostomy</b> (ที่ตำแหน่งที่มี ganglion cell ยืนยันด้วย frozen section)"
+   ],
+   [
+    "What is the definitive treatment for this patient?",
+    2,
+    2,
+    [
+     3
+    ],
+    "<b>Definitive</b>: <b>pull-through procedure</b> — ตัดส่วน aganglionic ออกแล้วดึงลำไส้ที่มี ganglion ลงมาต่อเหนือ anal canal: <b>transanal endorectal pull-through (Soave/De la Torre)</b>, Swenson, Duhamel (one-stage หรือหลัง colostomy)"
+   ]
+  ]
+ },
+ "MDCU67|RoB|MEQ 6": {
+  "c": "A term newborn boy with a birth weight of 3,000 g develops severe respiratory distress within minutes of birth. He is cyanotic, with a respiratory rate of 78/min, a heart rate of 168/min and SpO<sub>2</sub> of 74% on room air. Breath sounds are markedly decreased on the left side, the heart sounds are heard best on the right, and the abdomen looks flat. The X-ray is shown.",
+  "s": [
+   "What is the most likely diagnosis?",
+   [
+    "What is the initial treatment for this patient?",
+    2,
+    4,
+    [
+     0,
+     1,
+     2
+    ],
+    "<b>Initial</b>: <b>Endotracheal intubation ทันที — หลีกเลี่ยง bag-mask ventilation</b> · gentle ventilation (PIP ต่ำ, permissive hypercapnia, preductal SpO₂ ≥85%) · <b>OG/NG tube + continuous suction</b> decompress ลำไส้ · NPO, IV fluid, glucose · arterial line, ประเมิน/รักษา <b>pulmonary hypertension</b> (iNO, inotrope), HFOV/<b>ECMO</b> ถ้าไม่ตอบสนอง · echocardiogram หา cardiac anomalies"
+   ],
+   [
+    "What is the definitive treatment for this patient, and when should it be performed?",
+    2,
+    2,
+    [
+     3
+    ],
+    "<b>Definitive</b>: <b>surgical repair</b> (ดึงอวัยวะกลับช่องท้อง + เย็บปิด/ใช้ patch ที่ diaphragm) <b>หลังจาก stabilize</b> สรีรวิทยา (ไม่ใช่ emergency)"
+   ]
+  ]
+ },
+ "MDCU67|RoB|MEQ 7": {
+  "c": "A 39-year-old man has a 10 × 6 cm soft-tissue defect with exposed bone over the front of his right leg after a road traffic accident 4 days ago. The fracture has been stabilized with an external fixator. The orthopedic team consults the plastic surgeon about covering the defect with a flap. The plastic surgeon asks you to review the wound first, because some wounds must not be covered in this way.",
+  "s": [
+   "Which types of wounds cannot be covered with a flap?"
+  ]
+ },
+ "MDCU67|RoB|MEQ 8": {
+  "c": "A 74-year-old retired sailor has had a slowly growing lesion on the side of his nose for 2 years. It is painless but has bled several times when he washed his face. He has worked outdoors for most of his life and has never used sunscreen. He has no other skin lesion, and the cervical lymph nodes are not palpable. A photograph of the facial lesion is shown.",
+  "s": [
+   "What is the most likely diagnosis? Give the reasons that support your answer.",
+   "State the management of this patient."
+  ]
+ },
+ "MDCU67|RoB|MEQ 9": {
+  "c": "A 68-year-old man on the medical ward complains of increasing pain at the end of his penis since last night. A urinary catheter was changed yesterday afternoon and was removed this morning. He has passed urine since then. He has no fever, and his vital signs are normal. The area is swollen and tender. A photograph of the penis is shown.",
+  "s": [
+   "What is the diagnosis? Give the reasons that support your answer.",
+   "State the management of this patient, in the correct sequence."
+  ]
+ },
+ "MDCU67|RoB|MEQ 10": {
+  "c": "A 61-year-old man, a farmer, has had a lesion on his foot for 3 weeks, and it has become much worse over the past 5 days with foul-smelling discharge. He noticed it only when his daughter saw a stain on his sock. He has smoked for 40 years and has not had a health check for more than 10 years. Temperature is 38.6°C, pulse rate 108/min and blood pressure 128/76 mmHg. A photograph of the foot is shown.",
+  "s": [
+   "Describe the lesion seen in this photograph.",
+   "What are the possible causes of this lesion?",
+   "What are the important physical examinations to perform in this patient?",
+   "State the management of this patient."
+  ]
+ },
+ "MDCU67|RoB|MEQ 11": {
+  "c": "A 29-year-old Thai man has had a lump on the leg for 3 months. It was initially small, firm and painless. For the last 3 days it has become painful, swollen, red and warm. He has no underlying disease and no history of injury to the leg. Temperature is 37.8°C, pulse rate 90/min and blood pressure 122/76 mmHg. The lump is tender and fluctuant. A photograph of the leg is shown.",
+  "s": [
+   "What is the most likely diagnosis?",
+   "State the management of this patient.",
+   "Name the common causative organisms of this condition."
+  ]
+ },
+ "MDCU67|RoB|MEQ 12": {
+  "c": "A 16-year-old boy has had progressive headache with morning vomiting for 2 months, and he has recently had trouble seeing things above eye level. You watch a video of his eye examination, which is played four times. He cannot look upward but can move his eyes in all other directions, and his pupillary light reflex is lost. Limb strength and sensation are normal. Still images from the video are shown.",
+  "s": [
+   "What is the diagnosis (name of the syndrome)?",
+   "What is the most likely cause of this syndrome in this patient?"
+  ]
+ },
+ "MDCU67|RoB|MEQ 13": {
+  "c": "A 43-year-old Thai man has passed fresh blood with his stools on and off for 4 months. He feels a lump protruding from the anus during defecation that returns by itself without manual reduction. He strains because of hard stools, and he has no severe pain, weight loss or family history of colorectal cancer. His vital signs are normal, and he is not pale. The examination finding is shown.",
+  "s": [
+   "What is the diagnosis of this condition, including its type and grade?",
+   "State the appropriate management for this patient."
+  ]
+ },
+ "MDCU67|RoB|MEQ 14": {
+  "c": "A 37-year-old man, a factory worker, is brought to the emergency department 1 hour after a flame burn. His airway is clear and his vital signs are stable. Before calculating his fluid requirement, you must estimate the burned area. You are given an adult body diagram (anterior and posterior views) on which the regions are labelled a to h. The diagram is described below.",
+  "s": [
+   "State the percentage of total body surface area for each region (a to h) according to the rule of nines."
+  ]
+ }
+}

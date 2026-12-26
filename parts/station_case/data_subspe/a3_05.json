@@ -1,0 +1,182 @@
+{
+ "MDCU79|RoC|3": {
+  "c": "A 45-year-old woman comes to the surgical clinic with right upper abdominal pain, which has come and gone for 3 months and lasted 2 hours last night. Temperature 36.8°C, pulse rate 80/min, blood pressure 122/76 mmHg. A simulated patient is lying on the couch. The examiner is observing and will give you her ultrasound result after you finish the physical examination.",
+  "s": [
+   "Perform an abdominal examination relevant to this patient’s complaint, and report your findings to the examiner.",
+   [
+    "The ultrasound image of the gallbladder is now given to you. What is your diagnosis? Give the ultrasound findings that support it.",
+    2,
+    1,
+    [
+     0,
+     1
+    ],
+    "<b>Symptomatic gallstones (biliary colic)</b> — US: echogenic foci ในถุงน้ำดีพร้อม <b>posterior acoustic shadow</b> เคลื่อนตามท่า (gravity-dependent) · ไม่มีผนังหนา ≥4 mm (TG18; TG13 ≥5 mm), pericholecystic fluid หรือ sonographic Murphy (ซึ่งบ่งชี้ acute cholecystitis)"
+   ],
+   [
+    "What is the definitive treatment for this patient?",
+    2,
+    1,
+    [
+     2
+    ],
+    "การรักษา: <b>elective laparoscopic cholecystectomy</b>"
+   ]
+  ]
+ },
+ "MDCU79|RoC|4": {
+  "c": "A 69-year-old man comes to the urology clinic with a weak urinary stream, hesitancy and nocturia three times a night for 1 year. He has no fever, dysuria, hematuria or weight loss. The abdomen is soft, and the bladder is not palpable. He gives permission for a rectal examination. A prostate examination model representing this patient is provided. There is no examiner at this station; write your answers on the answer sheet.",
+  "s": [
+   "Perform a digital rectal examination on the model, and describe its steps in the correct sequence.",
+   [
+    "Describe the characteristics of the prostate that you palpated. Give at least five.",
+    2,
+    4,
+    [
+     0
+    ],
+    "บรรยายต่อม: <b>size</b> (ปกติขนาดลูกเกาลัด ~20 g, ~2.5–3 cm กว้าง; โต = ประมาณขนาด/นิ้วที่เกิน), <b>surface</b> (เรียบ/ขรุขระ), <b>consistency</b> (ยาง rubbery = ปกติ/BPH · แข็งเหมือนหิน stony hard = CA · นุ่มบวม boggy = prostatitis), <b>median sulcus</b> (คลำได้/หาย), <b>lateral lobes</b> สมมาตรไหม, <b>nodule</b>, <b>mobility</b> ของ rectal mucosa เหนือต่อม, <b>tenderness</b> · ตัวอย่างหุ่นนี้: ต่อมโตประมาณ 40 g สมมาตร ผิวเรียบ ยาง median sulcus ตื้นลง ไม่มี nodule ไม่กดเจ็บ mucosa เลื่อนได้"
+   ],
+   [
+    "Based on your findings, what is the most likely diagnosis?",
+    2,
+    2,
+    [
+     1
+    ],
+    "ตามที่คลำได้ในหุ่นนี้ → <b>Benign prostatic hyperplasia</b> · ถ้าแข็งขรุขระ มี nodule, sulcus หาย, ติดแน่น → <b>carcinoma of prostate</b> · บวมนุ่มกดเจ็บมาก + ไข้ → <b>acute prostatitis</b> (ห้ามนวด)"
+   ]
+  ]
+ },
+ "MDCU79|RoC|5": {
+  "c": "A 66-year-old man comes to the endoscopy unit for a scheduled colonoscopy. He has completed the bowel preparation. He has no abdominal pain, fever or weight loss, and the abdomen is soft without tenderness. Before the procedure, he asks you why doctors recommend this examination. A colonoscopic image obtained during his examination is shown.",
+  "s": [
+   "What are the indications for colonoscopy? Give at least three.",
+   "What is the abnormal finding in this colonoscopic image?",
+   "Give two complications of this condition."
+  ]
+ },
+ "MDCU79|RoC|6": {
+  "c": "A thin, tall 27-year-old man comes to the emergency department with sudden dyspnea and chest pain that began 3 hours ago while he was sitting at his desk. He has no history of trauma or lung disease. Pulse rate 108/min, respiratory rate 26/min, blood pressure 122/78 mmHg, SpO<sub>2</sub> 92% on room air. The trachea is in the midline. His chest radiograph is shown. Several devices labelled with letters are placed on the table.",
+  "s": [
+   "What is the diagnosis based on the history and the chest radiograph?",
+   "Which device on the table is used to treat this patient? Write its letter and its name.",
+   "What is the procedure for inserting this device called, and at which site is it performed?"
+  ]
+ },
+ "MDCU79|RoC|7": {
+  "c": "A 20-year-old university student comes to the breast clinic because she has noticed a lump in her breast. Her vital signs are normal. She looks worried. A simulated patient, playing the role of this woman, is seated in front of you. The examiner is observing.",
+  "s": [
+   "Take a relevant history from this patient about her breast lump.",
+   "Advise this patient on what should be done next, and answer her concerns."
+  ]
+ },
+ "MDCU79|RoC|8": {
+  "c": "A 74-year-old man is transferred from the operating room to the urology ward. His blood pressure is 126/74 mmHg and his pulse rate is 84/min. The ward nurse is not familiar with the catheter that the urologist has inserted into his bladder, and she asks you to explain it. The catheter, which has three ports, is shown. On the answer sheet, question 1 carries 20 points, and questions 2 and 3 carry 40 points each.",
+  "s": [
+   "What is this catheter with three ports called?",
+   "Explain how this catheter is used in a patient.",
+   "What are the indications for using this catheter? Give at least two."
+  ]
+ },
+ "MDCU79|RoC|9": {
+  "c": "A 33-year-old man, a truck driver, comes to the outpatient clinic with a painful perianal lump that appeared suddenly yesterday after he strained to pass hard stool. The pain is constant and severe, and he cannot sit comfortably. He has no fever or rectal bleeding. Temperature 36.9°C, pulse rate 88/min. The lump is tender and lies at the anal verge at the 6 o’clock position, with no surrounding cellulitis. A photograph is shown.",
+  "s": [
+   "What is the diagnosis of this perianal lump?",
+   "How would you manage this condition according to the duration of symptoms?"
+  ]
+ },
+ "MDCU79|RoC|10": {
+  "c": "A 48-year-old woman with symptomatic gallstones is having a laparoscopic cholecystectomy. Because of dense adhesions around the gallbladder, the surgeon converts to an open operation through a right subcostal incision. The abdominal wall is retracted, the adhesions are dissected, the liver is retracted upward and the cystic duct is clamped and ligated. A drain is placed, and the wound is closed. The instruments and sutures used, labelled with letters, are placed beside the station; the suture names are covered with black tape. The equipment is shown.",
+  "s": [
+   [
+    "Which retractor is used to retract the abdominal wall? Write its letter and name.",
+    1,
+    1,
+    [
+     0
+    ],
+    "1. <b>Richardson retractor</b> (ดึงผนังหน้าท้อง)"
+   ],
+   [
+    "Which curved scissors are used for fine dissection? Write the letter and name.",
+    1,
+    1,
+    [
+     1
+    ],
+    "2. <b>Curved Metzenbaum scissors</b> (ตัด/เลาะเนื้อเยื่อบาง ไม่ใช้ตัดไหม — ตัดไหมใช้ Mayo)"
+   ],
+   [
+    "Which retractor is used to retract the liver? Write its letter and name.",
+    1,
+    1,
+    [
+     2
+    ],
+    "3. <b>Deaver retractor</b> (รูปตัว C โค้ง ดึงตับ/อวัยวะในช่องท้อง)"
+   ],
+   [
+    "Which curved clamp is applied to the cystic duct? Write its letter and name.",
+    1,
+    1,
+    [
+     3
+    ],
+    "4. <b>Right-angle clamp (Mixter)</b> หรือ curved hemostat (Kelly/Péan) ใช้หนีบ/ลอดใต้ cystic duct เพื่อผูก"
+   ],
+   [
+    "Which drain is placed at the end of the operation? Write its letter and name.",
+    1,
+    1,
+    [
+     4
+    ],
+    "5. <b>Jackson-Pratt (JP) drain</b> — closed suction drain มีกระเปาะ (bulb) ใช้ดูด"
+   ],
+   "Which suture is used to ligate the bile duct? Write its letter, brand name and generic name, and state whether it is multifilament or monofilament and absorbable or non-absorbable.",
+   "Which suture is used to close the wound? Write its letter, brand name and generic name, and state whether it is multifilament or monofilament and absorbable or non-absorbable."
+  ]
+ },
+ "MDCU79|RoC|11": {
+  "c": "A 62-year-old man is admitted with abdominal distension and repeated vomiting for 2 days. He had a laparotomy 10 years ago. Pulse rate is 104/min and blood pressure is 116/70 mmHg. The abdomen is distended but soft. You perform a bedside procedure as part of the initial treatment and then request a radiograph, which shows the tube that you inserted. The radiograph is shown. Devices labelled with letters are placed beside the table; answer with the letter and the name.",
+  "s": [
+   "What is the name of the tube seen on this film?",
+   "Which device is used to collect the drainage from this procedure?",
+   "What is the procedure shown on this film called?",
+   "What is used to measure the volume of the drainage?"
+  ]
+ },
+ "MDCU79|RoC|12": {
+  "c": "A 71-year-old man comes to the emergency department with severe generalized abdominal pain and fever for 1 day. Temperature 38.9°C, pulse rate 124/min, blood pressure 88/54 mmHg. The abdomen is rigid, and CT shows a perforated sigmoid colon with feculent fluid in the peritoneal cavity. After resuscitation, he has an emergency operation. A diagram of his colon after the operation is shown. Real devices labelled with letters (an NG tube, an intercostal drain and an ostomy bag) are placed on the table.",
+  "s": [
+   [
+    "Fill in the blank: “A ______ (name of the operation or approach) is performed to do a Hartmann’s procedure”.",
+    1,
+    2,
+    [
+     0
+    ],
+    "1. <b>Exploratory laparotomy</b> (midline laparotomy) เพื่อทำ <b>Hartmann's procedure</b> = resection ของ sigmoid/rectosigmoid + <b>end colostomy</b> + ปิดตอ rectum (rectal stump) — ใช้ใน perforated diverticulitis (Hinchey III–IV), obstructing/perforated sigmoid cancer, sigmoid volvulus with gangrene, ผู้ป่วย unstable ที่ไม่ควรต่อลำไส้"
+   ],
+   [
+    "Fill in the blank with the letter of the correct device: “______ is used to decompress the stomach”.",
+    1,
+    2,
+    [
+     1
+    ],
+    "2. <b>NG tube</b> (ใส่ตัวอักษรของ NG) — decompress กระเพาะ"
+   ],
+   [
+    "Fill in the blank with the letter of the correct device: “______ is used to collect stool from the colostomy”.",
+    1,
+    2,
+    [
+     2
+    ],
+    "3. <b>Ostomy (colostomy) bag</b> — เก็บอุจจาระจาก colostomy · (ICD ไม่เกี่ยว — ใช้ระบาย pleural space)"
+   ]
+  ]
+ }
+}

@@ -1,0 +1,213 @@
+{
+ "MDCU76|RoA|3": {
+  "c": "A 40-year-old woman comes to the surgical clinic because she found a lump in her breast 1 month ago. She is worried and has never had a breast check-up. Her vital signs are normal. A simulated patient is provided. The examiner is present.",
+  "s": [
+   "Take a focused history from this patient about her breast lump."
+  ]
+ },
+ "MDCU76|RoA|4": {
+  "c": "A 27-year-old man has had slowly increasing lumps around the anus for 4 months. They itch and sometimes bleed slightly after he wipes. He has no fever, anal discharge or change in bowel habit. He has had several sexual partners and does not use condoms regularly. His vital signs are normal. The photograph of the perianal area is shown.",
+  "s": [
+   "What is the most likely diagnosis?",
+   "What further examinations and investigations would you perform for this patient?",
+   "How would you manage this patient?"
+  ]
+ },
+ "MDCU76|RoA|5": {
+  "c": "A 67-year-old man comes for a health check-up. He has no urinary symptoms, but his older brother recently had surgery for a prostate disease and he wants his own prostate to be examined. His vital signs and abdominal examination are normal. A prostate examination model, gloves, lubricant and tissue paper are provided. The examiner is observing.",
+  "s": [
+   "Perform a digital rectal examination on the model, explaining each step, and describe the prostate.",
+   [
+    "Based on your findings, what is the most likely diagnosis?",
+    2,
+    1,
+    [
+     0
+    ],
+    "Hard single nodule → สงสัย <b>prostate cancer</b>"
+   ],
+   [
+    "What further investigations would you request next?",
+    2,
+    2,
+    [
+     1,
+     2
+    ],
+    "ส่ง <b>PSA</b> และ <b>mpMRI prostate</b> → <b>prostate biopsy</b> (TRUS/transperineal)"
+   ]
+  ]
+ },
+ "MDCU76|RoA|6": {
+  "c": "A 70-year-old man is on the male surgical ward and needs a bedside procedure this morning. The nurse has opened the procedure set and hands you the device that you will insert. He is alert, has no drug allergy and has given his consent. The device is shown.",
+  "s": [
+   [
+    "What is the name of this device?",
+    1,
+    1,
+    [
+     0
+    ],
+    "<b>Two-way Foley (indwelling urethral) catheter</b> — ช่องหนึ่งระบายปัสสาวะ อีกช่องเติมน้ำเข้า balloon"
+   ],
+   [
+    "How is the size of this device expressed, and which size is used in adults?",
+    1,
+    1,
+    [
+     1
+    ],
+    "ขนาด <b>French (Fr/Ch)</b> = เส้นรอบวงเป็น mm (1 Fr = ⅓ mm เส้นผ่าศูนย์กลาง) ผู้ใหญ่ใช้ <b>14–16 Fr</b> · balloon 10 mL"
+   ],
+   [
+    "Describe step by step how to insert this device in this patient.",
+    1,
+    3,
+    [
+     2,
+     3,
+     4,
+     5
+    ],
+    "อธิบาย, sterile technique, ทำความสะอาด, <b>lidocaine jelly</b>, ชาย: ยก penis ตั้งฉาก สอดจน<b>สุดสาย</b>/มีปัสสาวะไหล แล้วจึงเติม <b>sterile water</b> 10 mL ใน balloon, ดึงกลับเบา ๆ, ต่อถุงระบบปิด, ติดสายที่ต้นขา/หน้าท้อง, ชายที่ขลิบหนังหุ้มไม่ได้ต้องดึงหนังกลับคืน (กัน paraphimosis)"
+   ],
+   "In which situations is this device indicated?"
+  ]
+ },
+ "MDCU76|RoA|7": {
+  "c": "A 33-year-old man has a deep, clean laceration on the inner side of his right upper arm from a broken window. In the operating room, the biceps muscle is found to be partly cut, a small vein is bleeding, and the brachial artery has a short, clean tear. The distal nerves are intact. The surgeon will repair each layer and then close the skin. Several suture packets are displayed, as shown.",
+  "s": [
+   "Which suture would you use to repair the muscle? Give its generic name, trade name and characteristics.",
+   "Which suture would you use to ligate the bleeding vein? Give its generic name, trade name and characteristics.",
+   "Which suture would you use to repair the brachial artery? Give its generic name, trade name and characteristics.",
+   [
+    "Which suture would you use to close the skin? Give its generic name, trade name and characteristics.",
+    4,
+    2,
+    [
+     0
+    ],
+    "<b>Nylon</b> (Dafilon/Ethilon) — synthetic <b>monofilament non-absorbable</b>"
+   ],
+   [
+    "Which suturing technique would you use to close the skin?",
+    4,
+    1,
+    [
+     1
+    ],
+    "เย็บ <b>simple interrupted</b> แล้วตัดไหมตามตำแหน่ง"
+   ]
+  ],
+  "alt": "ซองไหมหลายชนิดวางบนโต๊ะ ปิดชื่อไว้: ซองสีม่วง (ไหมถักเกลียวสีม่วง) · ซองสีดำ (ไหมถักเกลียวสีดำ) · ซองสีน้ำเงิน (ไหมเส้นเดี่ยวสีน้ำเงิน) · ซองสีเขียว (ไหมเส้นเดี่ยวสีดำผิวเรียบ)"
+ },
+ "MDCU76|RoA|8": {
+  "c": "A 29-year-old man has returned to the intensive care unit after emergency surgery for stab wounds to the chest and abdomen. He has three devices in place: a nasogastric tube, a chest drain, and a colostomy bag with its pouch. Devices of the same types are displayed at the station, as shown.",
+  "s": [
+   "Give two indications for using a nasogastric tube.",
+   "Give two indications for using a chest drain.",
+   "Give two conditions or operations for which a patient needs a colostomy bag."
+  ]
+ },
+ "MDCU76|RoA|9": {
+  "c": "A 49-year-old woman is undergoing an operation for a large breast tumor under general anesthesia. The scrub nurse asks you to identify four items on the sterile tray before the operation continues. The four items (A, B, C and D) are shown.",
+  "s": [
+   [
+    "What is the name of each item (A–D)?",
+    1,
+    4,
+    [
+     0,
+     1,
+     2,
+     3
+    ],
+    "A. <b>Kocher (Ochsner) clamp</b> · B. <b>Metzenbaum scissors</b> (หรือ <b>Mayo scissors</b> ถ้าใบหนา) · C. <b>Senn retractor</b> · D. <b>Radivac drain</b>"
+   ],
+   [
+    "Give one use of each item (A–D).",
+    1,
+    4,
+    [
+     [
+      "Kocher: grasp tough tissue / fascia",
+      [
+       "fascia",
+       "tough",
+       "เนื้อเยื่อแข็ง"
+      ]
+     ],
+     [
+      "Metzenbaum: dissect delicate tissue (Mayo: cut fascia / suture)",
+      [
+       "dissect",
+       "delicate",
+       "cut",
+       "ตัด",
+       "เลาะ"
+      ]
+     ],
+     [
+      "Senn: retract skin / superficial layer",
+      [
+       "retract",
+       "superficial",
+       "แหวก"
+      ]
+     ],
+     [
+      "Radivac: closed suction drainage under flap",
+      [
+       "suction",
+       "drain",
+       "ระบาย"
+      ]
+     ]
+    ],
+    "A — มีเขี้ยว ใช้<b>จับเนื้อเยื่อแข็ง/fascia</b>/ทับ bowel ที่จะตัดทิ้ง · B — Metzenbaum ด้ามยาว ใบบาง <b>ตัด/เลาะเนื้อเยื่ออ่อน (dissection)</b> · (Mayo ใบหนา ตัด fascia/ไหม) · C — retractor มือเล็ก สองปลาย ใช้<b>แหวกผิวหนัง/ชั้นตื้น</b>ในแผลเล็ก · D — <b>closed active suction (vacuum) drain</b> ระบายเลือด/น้ำเหลืองใต้ flap เช่น หลัง mastectomy, thyroidectomy, neck dissection"
+   ]
+  ]
+ },
+ "MDCU76|RoA|10": {
+  "c": "A 68-year-old man has had progressive jaundice, dark urine and itching for 5 weeks, with a weight loss of 6 kg. He has no abdominal pain or fever. His vital signs are normal. A palpable, non-tender abdominal mass, labelled A, is seen in the photograph shown. Laboratory results: total bilirubin 15.2 mg/dL, direct bilirubin 12.4 mg/dL, ALP 640 U/L, GGT 580 U/L, AST 86 U/L, ALT 94 U/L.",
+  "s": [
+   [
+    "What anatomical structure is labelled A?",
+    1,
+    1,
+    [
+     0
+    ],
+    "A = <b>palpable, non-tender gallbladder</b>"
+   ],
+   [
+    "What is the name of this physical sign?",
+    1,
+    1,
+    [
+     1
+    ],
+    "<b>Courvoisier sign (law)</b>: ตัวเหลือง + คลำได้ถุงน้ำดีโตไม่เจ็บ → ไม่น่าเป็นนิ่ว (ถุงน้ำดีจากนิ่วมัก fibrosis หดตัว) → นึกถึง<b>มะเร็งอุดท่อน้ำดีส่วนปลาย</b>"
+   ],
+   "What is the surface anatomy of this structure?",
+   "Interpret this patient’s laboratory results.",
+   "Give four differential diagnoses for this patient.",
+   "What further investigations would you request for this patient?"
+  ]
+ },
+ "MDCU76|RoA|11": {
+  "c": "A 41-year-old woman is on the second day after open excision of a large lipoma of the back. The wound was closed with interrupted nylon sutures, and it is clean and dry. The dressing became wet while she was washing and now needs to be changed. A model with the sutured wound, alcohol gel, sterile gloves, a dressing set with two forceps, normal saline, povidone-iodine, gauze and adhesive tape are provided. The examiner is observing.",
+  "s": [
+   "Perform hand hygiene according to the WHO technique.",
+   "Perform a dry dressing of this patient’s clean sutured wound on the model."
+  ]
+ },
+ "MDCU76|RoA|12": {
+  "c": "A 57-year-old woman has had jaundice and dark urine for 5 days. Ultrasonography shows a dilated biliary tree, but the cause is not clearly seen. She is taken for an endoscopic procedure in the fluoroscopy room, where contrast is injected through the endoscope. The image obtained is shown, with three structures labelled A, B and C.",
+  "s": [
+   "Give the full name of this procedure.",
+   "Identify the structures labelled A, B and C.",
+   "Give two indications for this procedure."
+  ]
+ }
+}

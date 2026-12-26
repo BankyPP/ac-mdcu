@@ -1,3 +1,5 @@
+> **26 ธ.ค. 2026 (ทวทว):** โจทย์ต้องเป็นเคสจริง และทุกข้อย่อยเขียนคำถามเต็มประโยค แยกทุกคำถาม — ทำตาม `kit78/BRIEF_STEM.md`
+
 # เขียนเฉลย short answer (MEQ OB-GYN) ให้ลึกเท่า Subspe 78 — รูปแบบกล่องเดิมในเว็บ ไม่เพิ่มช่องใหม่
 อ่านก่อน: `kit78/REFS_OBGYN.md` (ลำดับแหล่ง RTCOG/ACOG/Williams + สรุป RTCOG) · ต้นแบบ `kit78/src_sa/sa_00.py` (2 ข้อ ลอกโครงและน้ำเสียงนี้) · หมวด guideline ใน `kit78/STATUS_OBGYN.md`
 ข้อมูล: ไฟล์ชุดของคุณ `/tmp/saN.json` (key → stem, gray, interp, trap, summary, opinion, mnemonic, subs[key, rubric, filekey, ans, exp, flag, points])

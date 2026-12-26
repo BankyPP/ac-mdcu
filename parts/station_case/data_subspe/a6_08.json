@@ -1,0 +1,258 @@
+{
+ "MDCU72|RoA|7": {
+  "c": "A 35-year-old woman is having an open bowel resection. Before the surgeon starts to join the bowel and close the abdomen, the scrub nurse puts a set of suture packets on the table. The names on the packets are covered, so you have to recognize them by their colors. The suture packets are shown.",
+  "s": [
+   [
+    "What is the name of the suture in each packet, based on the color of the packet?",
+    1,
+    3,
+    [
+     [
+      "Vicryl",
+      [
+       "vicryl",
+       "polyglactin"
+      ]
+     ],
+     [
+      "Prolene",
+      [
+       "prolene",
+       "polypropylene"
+      ]
+     ],
+     [
+      "Nylon",
+      [
+       "nylon",
+       "ethilon"
+      ]
+     ],
+     [
+      "Silk",
+      [
+       "silk"
+      ]
+     ],
+     [
+      "Chromic catgut",
+      [
+       "catgut",
+       "chromic"
+      ]
+     ],
+     [
+      "PDS or Monocryl",
+      [
+       "pds",
+       "polydioxanone",
+       "monocryl"
+      ]
+     ]
+    ],
+    "<b>ม่วง</b> = Vicryl (polyglactin 910) · <b>ม่วงแดง</b> = Vicryl Rapide · <b>ส้มอมชมพู (coral)</b> = Monocryl (poliglecaprone 25) · <b>เงิน</b> = PDS (polydioxanone) · <b>เหลือง</b> = plain catgut · <b>น้ำตาล/เบจ</b> = chromic catgut · <b>น้ำเงิน</b> = Prolene (polypropylene) · <b>เขียว</b> = Ethilon (nylon) · <b>ฟ้าอ่อน</b> = silk · Ethibond (polyester) <b>เส้นสีเขียว</b> · ⚠ สีซองต่างกันตามผู้ผลิตและรุ่น ให้ดูเส้นไหมประกอบเสมอ (braided/monofilament, ซองมีน้ำยา = catgut)"
+   ],
+   [
+    "What is the type of each suture (absorbable or non-absorbable, and monofilament or braided)?",
+    1,
+    3,
+    [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "Vicryl — <b>absorbable, braided</b> · Vicryl Rapide — absorbable เร็ว, braided · Monocryl — <b>absorbable, monofilament</b> · PDS — absorbable ช้า, monofilament · chromic catgut — <b>absorbable, natural</b> · Prolene — <b>non-absorbable, monofilament</b> · Ethilon (nylon) — non-absorbable, monofilament · silk — <b>non-absorbable, braided, natural</b> · Ethibond — non-absorbable, braided"
+   ]
+  ]
+ },
+ "MDCU72|RoA|8": {
+  "c": "A 64-year-old woman found a lump in her breast 6 weeks ago while dressing. It is firm and painless. She has never had a breast injury, a breast operation or hormone treatment. Her general condition is good, and she has no bone pain or cough. The mammogram of the affected breast is shown.",
+  "s": [
+   "What are the names of the views shown in this mammogram?",
+   "Describe the findings on this mammogram.",
+   "Give the differential diagnoses for this finding."
+  ]
+ },
+ "MDCU72|RoA|9": {
+  "c": "A 31-year-old woman was thrown from a pickup truck and has a torn loop of small bowel and a perineal laceration. The pictures show bowel suturing and closure of the wound, with suture materials A–E. Suture (6.1) is used for the bowel anastomosis and (6.2) for the perineum. The muscle layer is then closed, (6.3) (the red suture) joins both sides, and the skin is closed with (6.4).",
+  "s": [
+   [
+    "Which suture is used for the bowel anastomosis in (6.1)? Give the letter, generic name, trade name, type (mono- or multifilament, absorbable or non-absorbable) and the structure it is used for.",
+    1,
+    2,
+    [
+     0,
+     [
+      "6.1: silk = multifilament non-absorbable; PDS/Vicryl = absorbable",
+      [
+       "multifilament",
+       "monofilament",
+       "braided",
+       "absorb"
+      ]
+     ]
+    ],
+    "<b>6.1 ต่อลำไส้</b>: <b>silk 3-0</b> ชั้น seromuscular (ซอง C — multifilament, non-absorbable) · ชั้นในหรือชั้นเดียวใช้ absorbable 3-0 เช่น <b>PDS</b> (monofilament) หรือ <b>Vicryl</b> (multifilament)"
+   ],
+   [
+    "Which suture is used for the perineum in (6.2)? Give the letter, generic name, trade name, type (mono- or multifilament, absorbable or non-absorbable) and the structure it is used for.",
+    1,
+    1,
+    [
+     1
+    ],
+    "<b>6.2 ฝีเย็บ (perineum)</b>: <b>chromic catgut</b> (ซอง A — ธรรมชาติ, absorbable) ตามผู้จด; ปัจจุบันใช้ synthetic absorbable เช่น Vicryl Rapide 2-0 แบบ <b>continuous non-locked</b> (NICE NG235)"
+   ],
+   [
+    "Which suture joins both sides in (6.3)? Give the letter, generic name, trade name, type (mono- or multifilament, absorbable or non-absorbable) and the structure it is used for.",
+    1,
+    2,
+    [
+     2,
+     [
+      "6.3: monofilament; PDS slowly absorbable, Prolene non-absorbable",
+      [
+       "monofilament",
+       "absorb"
+      ]
+     ]
+    ],
+    "<b>6.3 ไหมสีแดงเย็บเชื่อม fascia (linea alba) สองข้าง</b>: <b>PDS (polydioxanone)</b> slowly absorbable monofilament น่าจะเป็นซอง D หรือ <b>Prolene (polypropylene)</b> non-absorbable monofilament ซอง E"
+   ],
+   [
+    "Which suture is used to close the skin in (6.4)? Give the letter, generic name, trade name, type (mono- or multifilament, absorbable or non-absorbable) and the structure it is used for.",
+    1,
+    1,
+    [
+     3
+    ],
+    "<b>6.4 ผิวหนัง</b>: <b>nylon (Dafilon/Ethilon)</b> monofilament, non-absorbable น่าจะเป็นซอง B"
+   ]
+  ],
+  "dp": 1
+ },
+ "MDCU72|RoA|MEQ 1": {
+  "c": "A 24-year-old woman has had a midline neck mass for many years, and it has enlarged over the last year. It is not painful, and she can eat and breathe normally. She has had no fever, weight loss or palpitations. No cervical lymph node is palpable. The photograph of the neck is shown.",
+  "s": [
+   "What is the provisional diagnosis of this patient?",
+   "Give one investigation you would request, and explain why it is needed."
+  ]
+ },
+ "MDCU72|RoA|MEQ 2": {
+  "c": "A 45-year-old man, who drives a truck for 10 hours a day, has heavy bleeding per rectum. For 3 years a mass has come out of his anus when he passes stool, and he must push it back manually. Since this morning it has been swollen and very painful. His pulse rate is 104/min and blood pressure is 118/70 mmHg. The photograph of the anal area is shown.",
+  "s": [
+   "Describe the mass shown in the photograph.",
+   "What is the cause of this mass, including its grade?",
+   "What is the treatment for this patient?"
+  ]
+ },
+ "MDCU72|RoA|MEQ 3": {
+  "c": "A 41-year-old man was burned by hot oil at work 1 hour ago. He has a superficial second-degree burn on his left forearm and a deep second-degree burn on his left thigh. Together they cover about 6% of his body surface area. His airway is clear, and his vital signs are stable. He asks why the two wounds look and feel different and will not be treated in the same way.",
+  "s": [
+   [
+    "Compare the clinical features of a superficial second-degree burn and a deep second-degree burn in every aspect.",
+    1,
+    4,
+    [
+     0,
+     1,
+     2,
+     3,
+     4
+    ],
+    "<b>Superficial partial thickness</b>: ถึง papillary dermis · แดง ชื้น <b>มี blister</b> · <b>blanch</b> กดแล้วซีด capillary refill ดี · <b>เจ็บมาก</b> · หายเอง <b>ภายใน 2–3 สัปดาห์ ไม่มีแผลเป็น</b><br><b>Deep partial thickness</b>: ถึง reticular dermis · ซีด/ด่าง แดงคล้ำ ชื้นน้อยกว่า · <b>blanch ช้า/ไม่ blanch</b> · ความรู้สึกลดลง (รู้สึกกดได้) · หาย <b>&gt;3 สัปดาห์ เกิด hypertrophic scar/contracture</b>"
+   ],
+   [
+    "Compare the management of a superficial second-degree burn with that of a deep second-degree burn.",
+    1,
+    2,
+    [
+     5,
+     6
+    ],
+    "<b>Superficial</b>: ทำแผล, topical (silver sulfadiazine)/biologic dressing<br><b>Deep</b>: <b>early tangential excision + split-thickness skin graft</b>, ป้องกันแผลเป็นด้วย <b>pressure garment</b>, splint, physiotherapy"
+   ]
+  ]
+ },
+ "MDCU72|RoA|MEQ 4": {
+  "c": "A 5-week-old male infant is brought to the clinic by his mother because of the condition shown in the picture, which has been present since birth. He was born at term with a birth weight of 2,900 g and now weighs 3,500 g. Feeding takes a long time, and he often swallows air. He is active and has no fever or breathing difficulty.",
+  "s": [
+   "What advice on caring for this infant would you give to his mother?",
+   [
+    "What is the recommended age to repair the problem seen in the picture?",
+    2,
+    1,
+    [
+     0
+    ],
+    "<b>ประมาณ 3 เดือน (10 สัปดาห์)</b>"
+   ],
+   [
+    "Why is this age recommended for the repair?",
+    2,
+    2,
+    [
+     1
+    ],
+    "<b>Rule of 10s</b>: อายุ ≥10 สัปดาห์, น้ำหนัก ≥10 ปอนด์, Hb ≥10 g/dL → ปลอดภัยต่อการดมยา ทันเวลาก่อนพัฒนาการ (palate ~9–12 เดือน ก่อนพูด)"
+   ]
+  ]
+ },
+ "MDCU72|RoA|MEQ 5": {
+  "c": "A 23-year-old man was slashed across the face with a knife during a fight 2 hours ago. He is fully conscious, and his airway is clear. Bleeding has stopped with direct pressure. His pulse rate is 88/min and blood pressure is 126/78 mmHg. He has no other injury, and his eyes and teeth are normal. The photograph of the wound is shown.",
+  "s": [
+   [
+    "Which nerve may be injured by this wound?",
+    1,
+    2,
+    [
+     0
+    ],
+    "<b>Buccal branch of facial nerve</b> (± zygomatic)"
+   ],
+   [
+    "How would you examine this nerve in this patient?",
+    1,
+    2,
+    [
+     1,
+     2
+    ],
+    "ตรวจโดยให้ <b>ยิ้ม/ยิงฟัน, ป่องแก้ม, เป่าลม</b> ดูมุมปากขยับสมมาตร · ถ้าบาดแผลอยู่ <b>proximal ต่อ lateral canthus line</b> → ควร explore และต่อเส้นประสาทภายใน 72 ชม."
+   ],
+   "Which other structure is at risk from this wound?"
+  ]
+ },
+ "MDCU72|RoA|MEQ 6": {
+  "c": "A 5-day-old male newborn, previously healthy, develops sudden bilious vomiting that began 4 hours ago. He was born at term, passed meconium on the first day and had been feeding well. He is now irritable, with a heart rate of 176/min, a respiratory rate of 56/min and a capillary refill time of 3 seconds. The abdominal X-ray is shown.",
+  "s": [
+   "What is the provisional diagnosis of this newborn?",
+   "What is the treatment for this newborn?"
+  ]
+ },
+ "MDCU72|RoA|MEQ 7": {
+  "c": "A 3-hour-old male newborn has an abdominal wall defect that was found at delivery. He was born at 39 weeks of gestation with a birth weight of 3,900 g to a 38-year-old mother who had no antenatal care. He is breathing comfortably in room air, with a heart rate of 140/min and a temperature of 36.4°C. The photograph of the abdomen is shown.",
+  "s": [
+   "What is the diagnosis of this newborn?",
+   "What anomalies do you have to look for in this newborn?",
+   "What is your initial management of this newborn?"
+  ]
+ },
+ "MDCU72|RoA|MEQ 8": {
+  "c": "A 56-year-old man weighing 65 kg has just had an elective inguinal hernia repair under general anesthesia, as shown in the picture. The operation was uneventful, with minimal blood loss. He has no underlying disease and no drug allergy. He is waking up in the recovery room, with a blood pressure of 128/76 mmHg and a pulse rate of 80/min, and will go back to the ward tonight.",
+  "s": [
+   "Write the post-operative orders for this patient, for both one-day orders and continuous orders."
+  ]
+ },
+ "MDCU72|RoA|MEQ 9": {
+  "c": "A 69-year-old man comes to the hospital because of the lesion on his right foot, which has been changing for 3 weeks. Before that, he had pain in his right calf when he walked, and for the past 2 months the foot has hurt at night. He has no fever, and there is no pus or bad smell. The photograph of the foot is shown.",
+  "s": [
+   "Describe the lesion, including its exact site.",
+   "Give three causes of this condition.",
+   "Give three physical examinations you would perform in this patient."
+  ]
+ }
+}

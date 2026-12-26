@@ -1,0 +1,343 @@
+{
+ "MDCU68|RoB|MEQ 1": {
+  "c": "A 76-year-old retired sailor has had a dark spot on his nose for 3 years. It was flat at first, but it has grown a lot in the past 4 months and now bleeds easily. He has no pain and can breathe normally through both nostrils. His vital signs are normal, and no lymph node is palpable in the neck. Pictures of the lesion and of the area after the operation are shown.",
+  "s": [
+   [
+    "What is the most likely diagnosis?",
+    1,
+    1,
+    [
+     0
+    ],
+    "<b>Malignant melanoma</b> ของจมูก (ddx pigmented/nodular BCC)"
+   ],
+   [
+    "Outline the management of this patient in sequence.",
+    1,
+    4,
+    [
+     1,
+     2,
+     3,
+     4
+    ],
+    "<b>full-thickness biopsy</b> ดู Breslow → <b>wide excision ตาม Breslow (หรือ Mohs ตามคีย์ในไฟล์ เพื่อเก็บเนื้อบนใบหน้า)</b> + <b>sentinel lymph node biopsy</b> → reconstruction (skin graft/flap) · ถ้าผลเป็น BCC: <b>Mohs micrographic surgery</b> หรือ excision margin 4 มม."
+   ]
+  ]
+ },
+ "MDCU68|RoB|MEQ 2": {
+  "c": "A 33-year-old man has a soft tissue defect on the front of his lower leg after debridement of a wound from a motorcycle crash 1 week ago. The wound is now clean, and he has no fever. Distal pulses and sensation are normal, and there is no fracture. The plastic surgeon asks you to present all the options for closing a defect like this, from the simplest to the most advanced.",
+  "s": [
+   "Write the steps of reconstruction (the reconstructive ladder) in order from the simplest to the most complex."
+  ]
+ },
+ "MDCU68|RoB|MEQ 3": {
+  "c": "A 72-year-old woman comes because of a black lesion on her big toe that has slowly enlarged for 1 year. For the past month, it has oozed blood and stained her sock. She does not remember any injury to the toe. She has no diabetes mellitus, and the pedal pulses are normal. Her vital signs are normal. The appearance of the toe is shown.",
+  "s": [
+   [
+    "What is the most likely diagnosis?",
+    1,
+    1,
+    [
+     0
+    ],
+    "<b>Acral lentiginous / subungual melanoma</b>"
+   ],
+   [
+    "Outline the treatment of this patient, starting from how you would confirm the diagnosis.",
+    1,
+    3,
+    [
+     1,
+     2,
+     3
+    ],
+    "<b>excisional biopsy</b> (หรือ nail matrix biopsy) → <b>amputation ของนิ้ว (ระดับ IP/MTP)</b> หรือ wide excision ตาม Breslow + <b>sentinel LN biopsy</b> (inguinal)"
+   ]
+  ]
+ },
+ "MDCU68|RoB|MEQ 4": {
+  "c": "A 66-year-old man with type 2 diabetes mellitus and a 35-year smoking history has had cramping pain in his right calf when walking for 1 year. The pain is relieved by a few minutes of rest. There is no ulcer on his feet. Systolic blood pressures were measured in both arms and at both ankles after he had rested in the supine position. The table of the measured pressures is shown.",
+  "s": [
+   [
+    "Calculate the ankle-brachial index (ABI) of each leg from the table, showing the formula you use.",
+    1,
+    3,
+    [
+     0,
+     1
+    ],
+    "<b>ABI ของขาแต่ละข้าง = ความดัน systolic สูงสุดระหว่าง DP กับ PT ของขาข้างนั้น ÷ systolic สูงสุดของแขนสองข้าง</b> · จากตาราง: ขวา 84/140 = <b>0.60</b> · ซ้าย 126/140 = <b>0.90</b>"
+   ],
+   [
+    "How do you interpret the ABI of each leg in this patient?",
+    1,
+    1,
+    [
+     2
+    ],
+    "แปลผล: 1.00–1.40 ปกติ, 0.91–0.99 ก้ำกึ่ง, ≤0.90 PAD, &lt;0.40 critical, &gt;1.40 non-compressible · ขวา 0.60 = <b>PAD</b> · ซ้าย 0.90 = <b>≤0.90 = PAD</b>"
+   ]
+  ]
+ },
+ "MDCU68|RoB|MEQ 5": {
+  "c": "A 6-week-old boy has had abdominal distension and difficulty passing stool since birth. He passed his first meconium on the third day of life and now passes stool only after rectal stimulation. He takes milk poorly, and his weight gain is slow. Temperature 37.0°C, pulse rate 144/min, respiratory rate 40/min. The abdomen is distended but soft. Two contrast enema films, anteroposterior (AP) and lateral, were taken. The contrast enema is shown.",
+  "s": [
+   [
+    "What is the diagnosis? Give the radiographic findings that support it.",
+    1,
+    2,
+    [
+     0,
+     1
+    ],
+    "<b>Hirschsprung disease</b> — contrast enema: <b>rectum และ sigmoid แคบกว่า ขอบหยัก → transition zone ราวรอยต่อ sigmoid–descending → descending colon โป่ง</b> · สิ่งที่ช่วยสนับสนุน: rectosigmoid index &lt;1, contrast ค้างที่ 24 ชม."
+   ],
+   [
+    "What investigation would you request to confirm the diagnosis?",
+    1,
+    1,
+    [
+     2
+    ],
+    "ยืนยันด้วย <b>rectal suction biopsy</b> (ไม่พบ ganglion cell)"
+   ]
+  ]
+ },
+ "MDCU68|RoB|MEQ 6": {
+  "c": "A 35-year-old man is told that he has a 5-mm stone in his left ureter on a computed tomography scan. His pain has now improved after an injection given 1 hour ago. Temperature 36.8°C, pulse rate 78/min, blood pressure 126/78 mmHg. Serum creatinine is normal. Before he goes home, he asks what kind of attack he had and why it happened, and the attending doctor asks you to explain it.",
+  "s": [
+   "Explain ureteric colic: describe its typical clinical features and the mechanism of the pain."
+  ],
+  "rx": {
+   "interp": [
+    [
+     "คำเดียว ไม่มีภาพหรือเคส คะแนนจึงอยู่ที่",
+     "ไฟล์ให้มาแค่คำนี้ เคสแต่งเพิ่มเป็นผู้ป่วยนิ่วท่อไต คะแนนอยู่ที่"
+    ]
+   ]
+  }
+ },
+ "MDCU68|RoB|MEQ 7": {
+  "c": "A 42-year-old woman has had an enlarged thyroid gland for 3 years and is referred to the surgical clinic to discuss whether she needs an operation. Temperature 36.7°C, pulse rate 80/min, blood pressure 122/76 mmHg. The gland is diffusely nodular and moves with swallowing, and no cervical lymph node is palpable. The results of her thyroid function test and fine-needle aspiration are pending.",
+  "s": [
+   "What are the indications for thyroidectomy? List all that you know."
+  ]
+ },
+ "MDCU68|RoB|MEQ 8": {
+  "c": "A 24-year-old dishwasher has had increasing throbbing pain in one fingertip for 4 days. She often bites her nails and pulls the skin around them. She has no diabetes mellitus. Temperature 37.2°C, pulse rate 82/min. She can bend and straighten the finger fully, and the pulp is soft and not tender. The appearance of the finger is shown.",
+  "s": [
+   [
+    "What is the most likely diagnosis?",
+    1,
+    1,
+    [
+     0
+    ],
+    "<b>Acute paronychia ที่มีหนองแล้ว</b>"
+   ],
+   [
+    "What is the cause of this condition?",
+    1,
+    1,
+    [
+     1
+    ],
+    "<b>S. aureus</b> (บาดเจ็บรอบเล็บ, ingrown nail, กัดเล็บ)"
+   ],
+   [
+    "Outline the management of this patient.",
+    1,
+    2,
+    [
+     2,
+     3
+    ],
+    "<b>ระบายหนอง (digital block แล้วยก nail fold / I&amp;D)</b> + แช่น้ำอุ่น ± <b>dicloxacillin</b> เมื่อมี cellulitis · ยังไม่มีหนอง → แช่น้ำอุ่น + ยา"
+   ]
+  ]
+ },
+ "MDCU68|RoB|MEQ 9": {
+  "c": "A 46-year-old man has had neck pain and weakness of his arms since he dived into shallow water 2 hours ago. He is alert and breathes normally with a cervical collar in place. Pulse rate 72/min, blood pressure 118/70 mmHg, SpO<sub>2</sub> 98% on room air. You are asked to examine the motor function of the upper limbs to find the level of the injury.",
+  "s": [
+   "Which muscle and movement would you test for each of the nerve roots C5, C6, C7, C8 and T1?"
+  ]
+ },
+ "MDCU68|RoB|MEQ 10": {
+  "c": "A 4-year-old boy who was previously well has had sudden abdominal pain and repeated green vomiting for 8 hours. He has passed only a small amount of stool since the pain began. Temperature 37.3°C, pulse rate 132/min, respiratory rate 28/min, blood pressure 92/58 mmHg. The upper abdomen is mildly distended and tender, without guarding. The abdominal radiograph is shown.",
+  "s": [
+   [
+    "What is the most likely diagnosis in this child, and what diagnosis would you consider if the same radiograph were found in a newborn?",
+    1,
+    2,
+    [
+     0,
+     1
+    ],
+    "Double bubble = ลมในกระเพาะ + duodenum ส่วนต้น (duodenal obstruction) · เด็กเคยปกติ อาการเฉียบพลัน → นึกถึง <b>malrotation with midgut volvulus</b> ก่อน · ถ้าเป็นทารกแรกเกิดและไม่มีลมส่วนปลาย → <b>duodenal atresia</b> (Down syndrome)"
+   ],
+   [
+    "Outline the treatment of this child, and name the operation for each of the two diagnoses.",
+    1,
+    3,
+    [
+     2,
+     3
+    ],
+    "<b>NPO, NG, IV fluid</b> → UGI ถ้าอาการคงที่ → <b>emergency Ladd's procedure</b> (มี peritonitis/ช็อก ผ่าเลย) · duodenal atresia → <b>duodenoduodenostomy</b>"
+   ]
+  ]
+ },
+ "MDCU68|RoC|1": {
+  "c": "A 58-year-old woman cut her right forearm on a sheet of corrugated iron 2 hours ago and has a clean 3-cm laceration that needs suturing. Distal sensation, finger movement and pulses are normal. The wound has already been cleaned and draped. The simulated patient is sitting beside an arm model. Sterile gloves in several sizes, 1% lidocaine, syringes, needles and gauze are provided. The examiner is observing.",
+  "s": [
+   "Demonstrate how to put on sterile gloves and inject the local anesthetic into this wound, treating the simulated patient as a real patient throughout."
+  ]
+ },
+ "MDCU68|RoC|2": {
+  "c": "A 22-year-old woman comes to the emergency department because of abdominal pain for 6 hours before arrival. Temperature 37.6°C, pulse rate 94/min, respiratory rate 18/min, blood pressure 112/70 mmHg. She is alert and able to give a history. The simulated patient is ready to answer your questions. The examiner is observing.",
+  "s": [
+   "Take a history from this patient with abdominal pain."
+  ]
+ },
+ "MDCU68|RoC|3": {
+  "c": "A 45-year-old woman comes to the breast clinic for a breast examination. Her vital signs are normal, and she has never had her breasts examined by a doctor before. A breast model represents this patient, and a simulated patient or nurse is available when you ask for one. The examiner is observing.",
+  "s": [
+   "Demonstrate a complete breast examination on the model as if it were a real patient, and describe any lump that you find."
+  ]
+ },
+ "MDCU68|RoC|4": {
+  "c": "A 60-year-old woman has had a painless lump in her left breast for 4 months. She has never had children, and she reached menopause at the age of 54 years. She has no nipple discharge. A firm 2-cm lump with poor mobility is palpable in the left breast, and no axillary lymph node is palpable. The breast imaging of both sides is shown.",
+  "s": [
+   [
+    "What is the name of this investigation, and which films (views) are included?",
+    1,
+    1,
+    [
+     0
+    ],
+    "<b>Mammography — CC และ MLO ทั้งสองข้าง</b>"
+   ],
+   [
+    "Describe the lesion seen on these films.",
+    1,
+    2,
+    [
+     1
+    ],
+    "lesion: ตำแหน่ง ขนาด shape <b>margin</b> density <b>calcification</b>, skin/nipple, axillary node"
+   ],
+   [
+    "What is the most likely diagnosis?",
+    1,
+    1,
+    [
+     2
+    ],
+    "Dx ตาม <b>BI-RADS</b> (spiculated = <b>carcinoma</b>)"
+   ],
+   [
+    "What further investigation would you request?",
+    1,
+    2,
+    [
+     3
+    ],
+    "<b>US + core needle biopsy</b>"
+   ]
+  ]
+ },
+ "MDCU68|RoC|5": {
+  "c": "A 71-year-old man is admitted to the surgical ward for an elective operation tomorrow. Temperature 36.6°C, pulse rate 70/min, blood pressure 136/80 mmHg. During the preoperative round, the staff surgeon shows the students three items that are kept in the operating room for different operations and asks about each of them. The three items are shown.",
+  "s": [
+   [
+    "What is the name of each of the three items?",
+    1,
+    2,
+    [
+     0,
+     2,
+     4
+    ],
+    "<b>Vascular graft (Dacron/PTFE)</b> · <b>Polypropylene mesh</b> · <b>Penrose drain</b>"
+   ],
+   [
+    "What is the use of each item?",
+    1,
+    2,
+    [
+     [
+      "Vascular graft: replace or bypass a vessel",
+      [
+       "bypass",
+       "แทน",
+       "replace"
+      ]
+     ],
+     [
+      "Mesh: reinforce the abdominal wall",
+      [
+       "reinforce",
+       "เสริม"
+      ]
+     ],
+     [
+      "Penrose drain: passive drainage",
+      [
+       "passive",
+       "ระบาย"
+      ]
+     ]
+    ],
+    "Vascular graft — <b>แทน/bypass หลอดเลือด</b> · Polypropylene mesh — <b>เสริมผนังหน้าท้อง</b> · Penrose drain — <b>passive drain</b>"
+   ],
+   [
+    "Give the name of a procedure in which each item is used.",
+    1,
+    2,
+    [
+     1,
+     3,
+     5
+    ],
+    "Vascular graft: <b>AAA repair, aortobifemoral, femoropopliteal bypass</b>, AV graft · Mesh: <b>Lichtenstein hernioplasty</b>, ventral/incisional hernia repair · Penrose drain: <b>I&amp;D abscess</b>, appendiceal abscess"
+   ]
+  ],
+  "alt": "สิ่งของ 3 ชิ้น: (1) ท่อผ้าสังเคราะห์สีขาวลอนพับเป็นจีบ ยืดหยุ่นได้ ปลายเปิดสองด้าน (2) แผ่นตาข่ายสังเคราะห์สีขาวบาง ตัดขอบได้ (3) ท่อยางบางนิ่มแบน ไม่มีขวดหรือกระเปาะต่อปลาย"
+ },
+ "MDCU68|RoC|6": {
+  "c": "A 37-year-old motorcycle taxi driver has had severe cramping right flank pain radiating to his groin on and off for 2 days, with nausea. He passes urine normally and has no fever. Temperature 36.9°C, pulse rate 88/min, blood pressure 134/82 mmHg. There is right costovertebral angle tenderness. Urinalysis shows 30–50 red blood cells/HPF, and serum creatinine is 1.0 mg/dL. Eight intravenous pyelography (IVP) films are shown.",
+  "s": [
+   [
+    "Read the IVP and describe the abnormal findings.",
+    1,
+    2,
+    [
+     0,
+     1
+    ],
+    "Scout: <b>radio-opacity ใน pelvis ด้านขวา</b> · delayed nephrogram ขวา · <b>right hydronephrosis + hydroureter ถึงระดับ UVJ</b>"
+   ],
+   [
+    "What is the diagnosis, including the side and level?",
+    1,
+    1,
+    [
+     2
+    ],
+    "Dx: <b>right UVJ (distal ureteric) stone with obstruction</b>"
+   ],
+   [
+    "Outline the management of this condition, according to its size and complications.",
+    1,
+    3,
+    [
+     3,
+     4,
+     5
+    ],
+    "Mx: analgesia (NSAIDs) · ≤5–10 มม. → <b>medical expulsive therapy (tamsulosin)</b> · ใหญ่/ไม่หลุด/ติดเชื้อ → <b>ureteroscopic lithotripsy (URS)</b> หรือ ESWL; infected → <b>DJ/PCN ก่อน</b>"
+   ]
+  ]
+ }
+}

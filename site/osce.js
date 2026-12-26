@@ -380,7 +380,11 @@ function osSubFrac(rs,ix,s){const i=s._i,gm=((rs.gm||{})[ix]||{})[i];if(gm!==und
   const ut=((rs.ut||{})[ix]||{})[i],ai=((rs.ai||{})[ix]||{})[i];if(!ut&&ai&&ai.grade!=null)return ai.grade/2;
   const c=osTicks(rs,ix,s);if(!(s.points||[]).length)return null;if(mqCritMiss(s,c).length)return 0;const sc=mqPtsScore(s,c);return sc.tot?mqPtsFrac(s,c):0;}
 function osStScore(rs,ix){const q=osSt(rs,rs.seq[ix].u);if(!q)return null;let tot=0,got=0;q.subs.forEach(s=>{const m=mqMk(s),f=osSubFrac(rs,ix,s);tot+=m;got+=m*(f||0);});return {tot,got,pct:tot?got/tot*100:0};}
-function osTotal(rs){const S=rs.seq.map((sl,ix)=>sl.k==="st"?{ix,sc:osStScore(rs,ix),q:osSt(rs,sl.u)}:null).filter(x=>x&&x.sc);
+/* รอบ Legendary / Quality ที่สอบไว้ก่อนแยกข้อย่อย: คำตอบและติ๊กย้ายตามข้อย่อยเดิมครั้งเดียว (rs.spl) */
+function osSplRun(rs){if(!rs||rs.spl)return;let hit=0;(rs.seq||[]).forEach((sl,ix)=>{if(sl.k!=="st"||!sl.u||(rs.gen||{})[sl.u])return;const q=osSt(rs,sl.u);if(!q||!q.spx||(rs.ts||0)>=q.spt)return;hit=1;
+    ["ans","gm","ut"].forEach(k=>{if(rs[k]&&rs[k][ix])rs[k][ix]=mqSplMap(q,rs[k][ix],(s,v)=>v);});if(rs.ai&&rs.ai[ix])rs.ai[ix]=mqSplMap(q,rs.ai[ix],(s,v)=>v);
+    if(rs.tick&&rs.tick[ix])rs.tick[ix]=mqSplMap(q,rs.tick[ix],(s,v)=>!s.fp?v:s.fp.map(j=>j<0?false:v[j]));});if(hit)rs.spl=1;}
+function osTotal(rs){osSplRun(rs);const S=rs.seq.map((sl,ix)=>sl.k==="st"?{ix,sc:osStScore(rs,ix),q:osSt(rs,sl.u)}:null).filter(x=>x&&x.sc);
   const pct=S.length?S.reduce((a,x)=>a+x.sc.pct,0)/S.length:0,pass=S.filter(x=>x.sc.pct>=60).length,byT={};
   S.forEach(x=>{const k=(x.q&&x.q.topic)||"";(byT[k]=byT[k]||[]).push(x.sc.pct);});return {S,pct,pass,byT};}
 const osGrade=p=>(GRADES.find(([m])=>p>=m)||[0,"F"])[1];

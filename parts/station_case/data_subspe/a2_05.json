@@ -1,0 +1,238 @@
+{
+ "MDCU66|RoD|5": {
+  "c": "A 36-year-old man has a clean, straight 3-cm laceration on the outer side of his right upper arm from a broken glass shelf 2 hours ago. The wound extends into the subcutaneous fat, and its edges tend to turn inward. Distal sensation, muscle power and pulses are normal, and no foreign body is found. He weighs 65 kg. The laceration is represented by a skin pad. Sterile gloves, a suture set, antiseptic solution, 1% lidocaine, syringe and needles, 4-0 nylon and gauze are provided. The examiner is observing and will act as the patient.",
+  "s": [
+   [
+    "Infiltrate local anesthesia for the closure of this wound.",
+    1,
+    4,
+    [
+     0,
+     1,
+     2,
+     3,
+     4
+    ],
+    "<b>เตรียม</b>: แนะนำตัว ยืนยันผู้ป่วย อธิบาย ขออนุญาต · ถาม<b>ประวัติแพ้ยาชา</b> · ล้างมือ สวมถุงมือ sterile · ทำความสะอาดแผล/ปูผ้า · <b>ฉีดยาชา</b>: 1% lidocaine (ขนาดสูงสุด ~4.5 mg/kg; ผสม adrenaline ~7 mg/kg) ใช้เข็มเล็ก แทงผ่าน<b>ขอบแผลด้านใน (wound edge)</b> เจ็บน้อยกว่าผิวที่ไม่มีแผล · <b>aspirate ก่อนฉีดทุกครั้ง</b> · ฉีดช้า ๆ รอ 2–5 นาที ทดสอบชาก่อนเย็บ"
+   ],
+   [
+    "Close the wound with vertical mattress sutures.",
+    1,
+    3,
+    [
+     5,
+     6,
+     7,
+     8
+    ],
+    "<b>Vertical mattress</b>: <b>far–far, near–near</b> — แทงเข็มห่างขอบแผล ~5–8 mm ลึก ข้ามไปออกฝั่งตรงข้ามระยะเท่ากัน แล้วย้อนกลับแทงใกล้ขอบ ~1–2 mm ตื้น ๆ ออกฝั่งเดิม → ผูก instrument tie (square knot 3 throws) ปมอยู่ข้างแผล · ได้ขอบแผล<b>ปลิ้นออก (eversion)</b> · ตัดไหมเหลือ ~5 mm · <b>หลังทำ</b>: ทิ้งเข็มในภาชนะมีคม ปิดแผล"
+   ],
+   "Give the patient advice on wound care before he goes home."
+  ]
+ },
+ "MDCU66|RoD|6": {
+  "c": "A 62-year-old man comes to the surgical clinic because of yellow discoloration of the skin and eyes for 1 month. Temperature 36.9°C, pulse rate 76/min, blood pressure 124/74 mmHg. He is alert. A simulated patient is provided. The examiner is observing.",
+  "s": [
+   "Take a focused history from this patient.",
+   [
+    "What is your provisional diagnosis for this patient?",
+    2,
+    1,
+    [
+     0
+    ],
+    "<b>Painless progressive obstructive (post-hepatic) jaundice</b> + น้ำหนักลด + ถุงน้ำดีโตคลำได้ (Courvoisier's law) → <b>malignant obstruction ต่ำกว่าระดับ cystic duct</b> · <b>Provisional dx</b>: <b>distal cholangiocarcinoma</b> (ปัจจัยเสี่ยงพยาธิใบไม้ตับ) หรือ <b>periampullary tumor</b>"
+   ],
+   [
+    "What are the differential diagnoses in this patient?",
+    2,
+    2,
+    [
+     1
+    ],
+    "<b>DDx</b>: <b>carcinoma of head of pancreas</b>, <b>ampullary carcinoma</b>, duodenal carcinoma, (hilar cholangiocarcinoma — ถุงน้ำดีจะไม่โต), CBD stone (มักปวด/มีไข้), benign stricture · investigation ต่อ: LFT (direct bilirubin, ALP, GGT), CA 19-9, US → CT/MRCP"
+   ]
+  ]
+ },
+ "MDCU66|RoD|7": {
+  "c": "A 55-year-old woman comes to the breast clinic because she has noticed a breast lump for 2 months. It is not painful. She reached menopause at the age of 50 and has no family history of breast cancer. Her vital signs are normal. A breast examination manikin representing this patient is provided. The examiner is observing and will give you a pathology report after you have finished the examination.",
+  "s": [
+   "Perform a breast examination on this patient.",
+   "The patient later undergoes surgery, and the pathology report is given: modified radical mastectomy, left breast — invasive carcinoma of no special type (invasive ductal carcinoma), tumor size 2.5 cm, margins free, metastatic carcinoma in 3 of 15 axillary lymph nodes. What are the TNM classification and the stage of the disease?",
+   "What further investigations are needed for this patient?"
+  ]
+ },
+ "MDCU66|RoD|8": {
+  "c": "A 60-year-old man had a change in bowel habit and blood-streaked stool for 3 months. Colonoscopy showed a sigmoid mass with no other lesion. Preoperative CT showed no distant metastasis, and he underwent an elective sigmoid colectomy 2 weeks ago. He has recovered well, eats normally and has no underlying disease.<br><b>Pathology report:</b> adenocarcinoma, moderately differentiated, invading through the muscularis propria into the pericolorectal tissue, not involving the visceral peritoneum. Metastatic carcinoma in 2 of 14 regional lymph nodes. Proximal, distal and radial margins free.",
+  "s": [
+   "What are the TNM classification and the stage of this patient’s disease?",
+   [
+    "What further treatment should this patient receive?",
+    2,
+    2,
+    [
+     0,
+     1
+    ],
+    "ผ่าตัด curative แล้ว → <b>Adjuvant chemotherapy</b> เพราะ node positive (stage III): <b>CAPOX</b> (capecitabine + oxaliplatin) <b>3 เดือน</b> สำหรับ low-risk (T1–3 N1) หรือ <b>FOLFOX 6 เดือน</b> (IDEA trial) · ผู้สูงอายุ/ไม่เหมาะ oxaliplatin → capecitabine หรือ 5-FU/LV เดี่ยว · เริ่มภายใน 6–8 สัปดาห์หลังผ่าตัด"
+   ],
+   [
+    "Outline the follow-up plan for this patient.",
+    2,
+    2,
+    [
+     2,
+     3,
+     4
+    ],
+    "<b>Surveillance</b>: ประวัติ/ตรวจร่างกาย + <b>CEA</b> ทุก 3–6 เดือน 2 ปี แล้วทุก 6 เดือนจนครบ 5 ปี · <b>CT chest/abdomen/pelvis</b> ทุก 6–12 เดือน 5 ปี · <b>Colonoscopy</b> ที่ 1 ปีหลังผ่าตัด (ถ้าก่อนผ่าตัดส่องไม่ครบ ทำภายใน 3–6 เดือน) แล้วทุก 3–5 ปี"
+   ]
+  ]
+ },
+ "MDCU66|RoD|9": {
+  "c": "A 52-year-old woman has had recurrent urinary tract infections and right flank discomfort for 1 year. The last infection was treated 3 weeks ago, and she has no fever today. Pulse rate 76/min, blood pressure 128/78 mmHg. The abdomen is soft, with mild right costovertebral angle tenderness. Urinalysis shows 20–30 white blood cells per high-power field and a urine pH of 8. A plain KUB film and an intravenous pyelogram (IVP) series are shown.",
+  "s": [
+   [
+    "Describe the findings on the plain film and on the pyelogram.",
+    1,
+    2,
+    [
+     0,
+     1
+    ],
+    "<b>KUB</b>: ก้อน <b>radiopaque ขนาดใหญ่ แตกแขนง</b> อยู่ในตำแหน่งไตขวา รูปร่างตาม <b>renal pelvis และ calyces หลายกลีบ</b> (กิ่งเขากวาง) · <b>IVP</b>: nephrogram ฝั่งขวาช้า/จาง, contrast ล้อมรอบก้อนเป็น filling defect, calyces ขยาย (hydrocalycosis) ± renal parenchyma บางลง · ไตซ้ายทำงานปกติ"
+   ],
+   [
+    "What is the diagnosis, including the side?",
+    1,
+    2,
+    [
+     2,
+     3
+    ],
+    "<b>Dx: Right staghorn calculus</b> (complete/partial) — มักเป็น <b>struvite (magnesium ammonium phosphate)</b> จากเชื้อที่สร้าง urease (Proteus, Klebsiella)"
+   ],
+   "Outline the management of this patient."
+  ]
+ },
+ "MDCU66|RoD|10": {
+  "c": "A 65-year-old man has had colicky abdominal pain, vomiting and abdominal distension for 2 days. He has not passed flatus or stool since yesterday. Temperature 37.1°C, pulse rate 102/min, blood pressure 118/70 mmHg. The abdomen is distended and tympanic, with high-pitched bowel sounds and mild diffuse tenderness but no guarding. No mass is felt on rectal examination, and the rectum is empty. A series of radiographs is shown.",
+  "s": [
+   "Name the radiographic views in this series.",
+   [
+    "Describe the findings on these radiographs.",
+    2,
+    2,
+    [
+     0,
+     1,
+     2,
+     3
+    ],
+    "<b>Findings</b>: <b>dilated small bowel loops (&gt;3 cm)</b> อยู่กลางท้อง เห็น <b>valvulae conniventes</b> พาดเต็มความกว้างลำไส้ (stack of coins) · ท่ายืน: <b>multiple air-fluid levels แบบขั้นบันได (step-ladder)</b> ระดับต่างกันในลูปเดียวกัน · <b>ลมในลำไส้ใหญ่/rectum น้อยหรือไม่มี</b> · ไม่มี free air ใต้กระบังลม"
+   ],
+   [
+    "What is your diagnosis in this patient?",
+    2,
+    1,
+    [
+     4
+    ],
+    "<b>Dx: Mechanical small bowel obstruction</b>"
+   ],
+   [
+    "List the possible causes of this condition.",
+    2,
+    2,
+    [
+     5
+    ],
+    "<b>Causes</b>: (ภายนอกผนัง) <b>adhesion</b> (สาเหตุอันดับ 1 ในคนที่เคยผ่าตัดท้อง), <b>hernia</b> (อันดับ 1 ถ้าไม่เคยผ่าตัด — ต้องตรวจขาหนีบ), volvulus · (ที่ผนัง) tumor, Crohn's stricture, intussusception, radiation · (ในลำไส้) gallstone ileus, bezoar, foreign body, พยาธิ (Ascaris)"
+   ]
+  ]
+ },
+ "MDCU66|RoD|11": {
+  "c": "A 58-year-old man has had sudden severe epigastric pain for 6 hours, which has now spread to the whole abdomen. He takes NSAIDs regularly for knee pain. Temperature 37.8°C, pulse rate 114/min, respiratory rate 24/min, blood pressure 104/66 mmHg. The abdomen is rigid, with generalized tenderness and absent bowel sounds. An upright radiograph is shown.",
+  "s": [
+   [
+    "Describe the findings on this radiograph.",
+    1,
+    2,
+    [
+     0
+    ],
+    "<b>Free subdiaphragmatic air (pneumoperitoneum)</b>: แถบลมรูปจันทร์เสี้ยว (crescent) ใต้กระบังลม (ขวาเห็นชัดเพราะตับรองด้านล่าง) · อาจเห็น Rigler's sign (เห็นผนังลำไส้ทั้งสองด้าน), football sign ในฟิล์มท่านอน"
+   ],
+   [
+    "List the possible causes of this radiographic finding.",
+    1,
+    2,
+    [
+     1,
+     2
+    ],
+    "<b>Causes</b>: <b>perforated peptic ulcer</b> (พบบ่อยที่สุด; NSAIDs, H. pylori), perforated colonic diverticulitis/colon cancer, perforated small bowel (trauma, typhoid, ischemia), ruptured appendix (มีลมน้อย), <b>iatrogenic: หลังผ่าตัดช่องท้อง/laparoscopy</b> (ปกติได้ถึง ~1 สัปดาห์), peritoneal dialysis, endoscopic perforation · (non-surgical: pneumatosis, ลมจากทรวงอก/ช่องคลอด)"
+   ],
+   "Outline the management of this patient."
+  ]
+ },
+ "MDCU66|RoD|12": {
+  "c": "A 74-year-old woman has been admitted to the surgical ward. During the evening round, the nurse asks you to insert a device that has been ordered for her at the bedside. Before starting, you check the patient’s history for any reason why it should not be inserted. Her vital signs are stable and she is cooperative. The device is shown.",
+  "s": [
+   [
+    "What is this device called?",
+    1,
+    1,
+    [
+     0
+    ],
+    "<b>Nasogastric (NG) tube</b> — ชนิด Levin (lumen เดียว) หรือ <b>Salem sump</b> (2 lumen มี vent กันดูดติดผนัง)"
+   ],
+   [
+    "What is this device used for?",
+    1,
+    2,
+    [
+     1
+    ],
+    "<b>ข้อบ่งชี้</b>: <b>decompression</b> (bowel obstruction, ileus, gastric outlet obstruction, หลังผ่าตัด) · <b>feeding/ให้ยา</b> ในผู้ที่กลืนไม่ได้ · <b>gastric lavage</b> (สารพิษบางชนิด) · <b>วินิจฉัย</b>: ดูเลือดใน UGIB, เก็บ gastric content · ลดการสำลักในผู้ป่วยท้องอืดมาก/ก่อนดมยา"
+   ],
+   [
+    "What are the contraindications to the insertion of this device?",
+    1,
+    3,
+    [
+     2,
+     3
+    ],
+    "<b>ข้อห้าม</b>: <b>Absolute</b>: <b>basal skull fracture / severe midface trauma</b> (เสี่ยงสายเข้า cranial cavity → ใช้ orogastric tube แทน), esophageal obstruction/atresia, esophageal/gastric perforation · <b>Relative</b>: esophageal varices (โดยเฉพาะเพิ่งทำ banding), recent upper GI/nasal surgery (esophagectomy, gastric bypass), caustic ingestion, coagulopathy รุนแรง, esophageal stricture/diverticulum (Zenker), ผู้ป่วยไม่รู้สึกตัวที่ยังไม่ protect airway"
+   ]
+  ]
+ },
+ "MDCU66|RoD|PPT 1": {
+  "c": "A 27-year-old woman who is breastfeeding her 4-week-old baby has had fever and breast pain for 2 days. She delivered vaginally at term without complications, and this is her first child. She has no known drug allergy. Temperature 38.5°C, pulse rate 100/min, blood pressure 116/72 mmHg. A photograph of her breast is shown.",
+  "s": [
+   [
+    "What is the diagnosis in this patient?",
+    1,
+    1,
+    [
+     0
+    ],
+    "<b>Lactational (puerperal) mastitis</b> — บริเวณเต้านมแดง บวม ร้อน กดเจ็บเป็นรูปลิ่ม (wedge) ร่วมกับไข้ · เชื้อหลัก <b>Staphylococcus aureus</b>"
+   ],
+   [
+    "How would you treat this patient?",
+    1,
+    3,
+    [
+     1,
+     2,
+     3,
+     4
+    ],
+    "<b>รักษา</b>: <b>ให้นมต่อ/ปั๊มนมออกสม่ำเสมอ</b> (ไม่ต้องหยุดให้นม) · ประคบเย็น/อุ่น พักผ่อน ดื่มน้ำ · ยาแก้ปวดลดไข้ (paracetamol, ibuprofen) · <b>ยาปฏิชีวนะ</b> ครอบคลุม S. aureus 10–14 วัน: <b>dicloxacillin/cloxacillin</b> หรือ <b>cephalexin</b> (แพ้ penicillin/MRSA: clindamycin) · ถ้าไม่ดีขึ้นใน 48–72 ชม. หรือคลำได้ก้อน fluctuant → <b>ultrasound</b> หา <b>breast abscess</b> → needle aspiration ซ้ำ หรือ incision & drainage · ไม่ให้นมหรืออาการไม่ตอบสนอง → คิด inflammatory breast cancer (biopsy)"
+   ]
+  ]
+ }
+}

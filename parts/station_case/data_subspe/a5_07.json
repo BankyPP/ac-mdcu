@@ -1,0 +1,209 @@
+{
+ "MDCU76|RoC|MEQ 2": {
+  "c": "A 59-year-old man is brought to the emergency department because of sudden, severe abdominal pain that began 8 hours ago. He lies very still on the stretcher because any movement makes the pain worse. Temperature 38.0°C, pulse rate 116/min, respiratory rate 24/min, blood pressure 108/68 mmHg. His abdomen has not been examined yet. An upright PA chest radiograph is shown.",
+  "s": [
+   "What physical findings would you expect when you examine this patient’s abdomen?",
+   "Describe the abnormal findings on this radiograph.",
+   "What is the cause of this condition?",
+   "How would you treat this patient?"
+  ]
+ },
+ "MDCU76|RoC|MEQ 3": {
+  "c": "A 46-year-old man had sudden chest pain and shortness of breath while climbing stairs 3 hours ago. He has smoked for 20 years. He had no fever, cough or injury before this. Pulse rate 104/min, respiratory rate 26/min, blood pressure 128/80 mmHg, oxygen saturation 92% on room air. The chest radiograph is shown.",
+  "s": [
+   "Describe the abnormal findings on this chest radiograph.",
+   "What is the most likely diagnosis, including the side?",
+   "How would you treat this patient?"
+  ]
+ },
+ "MDCU76|RoC|MEQ 4": {
+  "c": "A 53-year-old woman has had a progressive change in her left breast for 2 months. She took oral antibiotics for 2 weeks without improvement. She is afebrile and is not breastfeeding. There is mild tenderness of the breast, and a fixed left axillary lymph node is palpable. The appearance of her breasts is shown in the first picture. Another investigation is performed later, and its result is shown in the second picture.",
+  "s": [
+   "Describe the lesion seen in the first picture.",
+   "What diagnoses do you suspect in this patient?",
+   "What further investigations would you request to establish the diagnosis?",
+   [
+    "What is the investigation shown in the second picture, and how do you interpret the result?",
+    4,
+    1,
+    [
+     0
+    ],
+    "รูปที่สอง = <b>whole-body bone scan (bone scintigraphy)</b> เห็นจุด uptake หลายตำแหน่ง → <b>bone metastases</b>"
+   ],
+   [
+    "What else would you do to complete the staging, and what is this patient’s stage?",
+    4,
+    2,
+    [
+     1,
+     2
+    ],
+    "staging เพิ่ม: <b>CT chest/abdomen</b> (หรือ PET-CT), LFT, ALP, calcium · = T4 N2 M1 → <b>stage IV</b>"
+   ]
+  ]
+ },
+ "MDCU76|RoC|MEQ 5": {
+  "c": "A 66-year-old man has had progressive jaundice, pale stools and generalized itching for 1 month. He has lost 7 kg and has a poor appetite, but he has no abdominal pain or fever. He has never had abdominal surgery. His vital signs are normal. The photograph of his abdomen shows a palpable, non-tender mass labelled A, as shown.",
+  "s": [
+   [
+    "What structure is labelled A?",
+    1,
+    1,
+    [
+     0
+    ],
+    "A = <b>palpable (non-tender) gallbladder</b>"
+   ],
+   [
+    "What is the name of this physical sign?",
+    1,
+    1,
+    [
+     1
+    ],
+    "<b>Courvoisier sign</b> — ตัวเหลืองร่วมกับคลำได้ถุงน้ำดีโตไม่เจ็บ"
+   ],
+   "What is the most likely underlying disease in this patient?",
+   "How would you treat this disease?"
+  ]
+ },
+ "MDCU76|RoC|MEQ 6": {
+  "c": "A 64-year-old man has had progressive difficulty swallowing for 3 months, first with rice and meat and now with soft food. He has lost 9 kg. He has drunk alcohol and smoked daily for more than 30 years. His conjunctivae are mildly pale, and no cervical lymph node is palpable. The fluoroscopic image obtained is shown.",
+  "s": [
+   "What is this investigation?",
+   "Describe the abnormal findings on this film.",
+   "What is the most likely diagnosis?",
+   "Give two steps in the management of this patient."
+  ]
+ },
+ "MDCU76|RoC|MEQ 7": {
+  "c": "A 38-year-old male construction worker has had severe, colicky left-sided back pain radiating to the scrotum for 4 hours, with nausea and vomiting. He cannot find a comfortable position. Temperature 36.9°C, pulse rate 98/min, blood pressure 138/84 mmHg. The abdomen is soft, and both testes are normal and non-tender. A KUB plain film is shown (arrow).",
+  "s": [
+   "Describe the KUB film, including the level and side of the abnormality.",
+   "What is the most likely diagnosis?"
+  ]
+ },
+ "MDCU76|RoC|MEQ 8": {
+  "c": "A 48-year-old man has had weakness of his arms and an unsteady gait since a diving accident 1 week ago. He is alert, and his cranial nerves are normal. Video clips of his neurological examination are shown: stroking of the lateral sole, elbow flexion against resistance, and wrist extension against resistance.",
+  "s": [
+   "If the plantar response shows dorsiflexion of the big toe, what does this indicate?",
+   "Which nerve root level is tested by elbow flexion?",
+   "Which nerve root level is tested by wrist extension?"
+  ]
+ },
+ "MDCU76|RoC|MEQ 9": {
+  "c": "A 34-year-old man was burned on the chest and right arm when fuel vapor ignited in his garage 1 hour ago. Before he was intubated for airway protection, he reported that the burned areas were very painful. Pulse rate 118/min, blood pressure 126/80 mmHg. The distal pulses of the right arm are palpable. The burn is shown.",
+  "s": [
+   "Assess the depth of this burn.",
+   "Describe the wound management for this patient."
+  ]
+ },
+ "MDCU76|RoC|MEQ 10": {
+  "c": "A 61-year-old man has had a painless ulcer on his left foot that has gradually enlarged over 3 months. He has had type 2 diabetes for 15 years and often walks barefoot at home. He has no fever. The foot is warm, and the dorsalis pedis and posterior tibial pulses are palpable. His HbA1c is 9.6%. The photograph of the ulcer is shown.",
+  "s": [
+   "What is the most likely diagnosis?",
+   "How would you treat this patient?"
+  ]
+ },
+ "MDCU76|RoC|MEQ 11": {
+  "c": "A newborn weighing 2,800 g is delivered at 38 weeks’ gestation to a 36-year-old mother who had no antenatal care. An abnormality of the abdomen is noticed immediately after birth. The newborn cries well. Heart rate 146/min, respiratory rate 48/min, oxygen saturation 96% on room air. The photograph of the abdomen is shown.",
+  "s": [
+   "What is the most likely diagnosis?",
+   "What other abnormalities associated with this condition should you look for?",
+   "What is the initial management of this newborn?"
+  ]
+ },
+ "MDCU76|RoC|MEQ 12": {
+  "c": "A 5-week-old girl is brought to the well-baby clinic. Her mother says that she takes a long time to feed, swallows a lot of air, and has milk coming from her nose. Her lips look normal, she breathes comfortably, and her heart sounds are normal. The photograph of her open mouth is shown.",
+  "s": [
+   "What is the most likely diagnosis?",
+   "At what age should this condition be surgically treated?",
+   "Why should the operation be performed at that age?"
+  ]
+ },
+ "MDCU76|RoC|MEQ 13": {
+  "c": "A 5-week-old girl is brought to a community hospital because of persistent jaundice since she was 2 weeks old. She was born at term and is breast-fed. She is gaining weight and has no fever or vomiting. Her sclerae are yellow, and the liver edge is firm. The stool in her diaper is shown.",
+  "s": [
+   "Give the differential diagnoses for this infant.",
+   "If you work at this community hospital, what would you do for this infant?"
+  ]
+ },
+ "MDCU76|RoC|MEQ 14": {
+  "c": "A 28-hour-old term newborn boy has not passed meconium since birth. He vomited once after feeding, and his abdomen is mildly distended but soft. His vital signs are normal. No anal opening is seen in the perineum, only a shallow dimple. A radiograph is shown (arrow = gas in the distal rectal pouch; dot = marker on the anal dimple).",
+  "s": [
+   "What radiographic view is this?",
+   "What is the most likely diagnosis?",
+   "How would you treat this condition, according to the distance between the rectal pouch and the skin?"
+  ]
+ },
+ "MDCU76|RoD|MEQ 1": {
+  "c": "A 29-year-old man has had weakness of his limbs since a motorcycle crash 3 days ago. He is alert and can follow commands. As part of the assessment of his spinal cord, the motor examination is recorded in short video clips (each 4–6 seconds), which are shown: (1) plantar flexion of the ankle, (2) abduction of the little finger, and (3) shoulder abduction.",
+  "s": [
+   "In clip 1 (plantar flexion of the ankle), which muscle is being tested, and what is its nerve root?",
+   "In clip 2 (abduction of the little finger), which muscle is being tested, and what is its nerve root?",
+   "In clip 3 (shoulder abduction), which muscle is being tested, and what is its nerve root?"
+  ]
+ },
+ "MDCU76|RoD|MEQ 2": {
+  "c": "A 57-year-old woman comes to the breast clinic because she felt a hard, painless lump in one breast 6 weeks ago. She has had no nipple discharge. Her menopause was at the age of 54, and an aunt had breast cancer. Her general physical examination is normal. Breast images labelled A and B are shown.",
+  "s": [
+   [
+    "What is this investigation?",
+    1,
+    1,
+    [
+     0
+    ],
+    "<b>Mammography</b> (mammogram)"
+   ],
+   [
+    "What are the names of views A and B?",
+    1,
+    2,
+    [
+     1,
+     2
+    ],
+    "A = <b>craniocaudal (CC)</b> view (แบ่ง outer/inner) · B = <b>mediolateral oblique (MLO)</b> view (แบ่ง upper/lower, เห็น pectoralis + axillary tail)"
+   ],
+   [
+    "Describe the abnormality seen on these images.",
+    2,
+    2,
+    [
+     0,
+     1
+    ],
+    "บรรยาย: ตำแหน่ง (ข้าง, quadrant, ระยะจาก nipple), <b>mass</b> (รูปร่าง irregular, ขอบ <b>spiculated</b>, density สูง), <b>microcalcification</b> (fine pleomorphic/linear branching), architectural distortion, skin thickening, axillary node · ให้ <b>BI-RADS</b> (เช่น 5)"
+   ],
+   [
+    "What is your provisional diagnosis?",
+    2,
+    1,
+    [
+     2
+    ],
+    "Provisional dx: <b>breast carcinoma</b>"
+   ],
+   "What further investigations would you send for this patient?"
+  ],
+  "alt": "ภาพถ่ายรังสีของเต้านมทั้งสองข้าง 2 ท่า: ภาพ A ถ่ายจากบนลงล่าง หัวนมชี้ตรงกลาง · ภาพ B ถ่ายเฉียง เห็นกล้ามเนื้อหน้าอกเป็นแถบทึบสามเหลี่ยมที่มุมบน · เต้านมข้างหนึ่งมีก้อนทึบขอบเป็นแฉกแหลม ภายในมีจุดขาวเล็กละเอียด"
+ },
+ "MDCU76|RoD|MEQ 3": {
+  "c": "A 69-year-old man comes to the outpatient clinic because of bothersome lower urinary tract symptoms for 6 months. He has read about prostate disease on the internet and asks how serious his condition is. His temperature is 36.6°C, pulse rate 72/min and blood pressure 130/78 mmHg.",
+  "s": [
+   "What history would you take from this patient?",
+   "How would you assess the severity of his symptoms?",
+   "How would you perform the physical examination of this patient?"
+  ]
+ },
+ "MDCU76|RoD|MEQ 4": {
+  "c": "A 23-year-old man was punched in the face during a fight 5 hours ago. He has pain and swelling on the left side of the lower face, cannot open his mouth fully and feels that his teeth do not meet normally. There is a small amount of blood around the left lower molars. He is alert with a patent airway, and his vital signs and cervical spine are normal. The radiograph is shown.",
+  "s": [
+   "What is the diagnosis, including the site and side of the injury?",
+   "What is the definitive management of this patient?"
+  ],
+  "alt": "ภาพรังสีกะโหลกและใบหน้าส่วนล่าง: เห็นเส้นดำพาดผ่านกระดูก 2 ตำแหน่ง ตำแหน่งแรกอยู่ที่กระดูกแนวนอนส่วนที่มีฟันเรียงอยู่ อีกตำแหน่งอยู่ตรงมุมหักด้านหลังก่อนกระดูกทอดขึ้นไปหาหู ขอบกระดูกสองฝั่งเคลื่อนจากกันเล็กน้อย"
+ }
+}

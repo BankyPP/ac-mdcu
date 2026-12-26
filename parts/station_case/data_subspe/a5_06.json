@@ -1,0 +1,281 @@
+{
+ "MDCU76|RoC|4": {
+  "c": "A 44-year-old woman comes for a routine breast check-up organized by her workplace. She has no breast symptoms and still has regular menstrual periods. She has never had breast surgery and takes no hormones. Her vital signs are normal. A breast model that includes the axillae and clavicular regions is provided. The examiner is observing.",
+  "s": [
+   "Examine the breasts and regional lymph nodes on the model, explaining each step as you go.",
+   "The examination is normal. Give this patient appropriate advice."
+  ]
+ },
+ "MDCU76|RoC|5": {
+  "c": "A 60-year-old man comes to the surgical clinic because he has had leg pain on walking for the past 3 days. He walks into the room by himself and is not in distress. Temperature 36.8°C, pulse rate 78/min and regular, blood pressure 148/86 mmHg. A simulated patient is provided. The examiner is present.",
+  "s": [
+   "Take a focused history from this patient.",
+   "What further physical examination and investigations would you do for this patient?"
+  ]
+ },
+ "MDCU76|RoC|6": {
+  "c": "A 24-year-old cyclist fell on the road 3 hours ago and has a clean, 3-cm full-thickness laceration over the back of his right elbow. The joint is not entered, elbow movement is full, and distal sensation and pulses are normal. The wound has been irrigated and anesthetized, but its edges turn inward when the elbow is slightly bent. A skin model, gloves, a needle holder, forceps, scissors and a nylon suture are provided. The examiner is observing.",
+  "s": [
+   "Put on the gloves correctly without contaminating them.",
+   "Close this patient’s wound on the model with two vertical mattress stitches."
+  ]
+ },
+ "MDCU76|RoC|7": {
+  "c": "A 72-year-old man has had a weak urinary stream and a feeling of incomplete emptying for 1 year. He has no fever and no pain on urination. His vital signs are normal. A prostate examination model representing this patient is provided with gloves, lubricant and tissue paper. The examiner is observing.",
+  "s": [
+   "Perform a digital rectal examination on the model, explaining each step as you go.",
+   [
+    "Describe the lesion that you found in the prostate.",
+    2,
+    2,
+    [
+     0
+    ],
+    "บรรยายตามที่คลำได้: <b>ต่อมโตเรียบ rubbery</b> สมมาตร median sulcus ชัดหรือตื้น ไม่เจ็บ · หรือ <b>แข็งเป็นหิน ขรุขระ/nodule</b> ลบ median sulcus ไม่สมมาตร ± ติดแน่น · หรือ นุ่ม boggy กดเจ็บ"
+   ],
+   [
+    "Based on your findings, what is the diagnosis?",
+    2,
+    2,
+    [
+     1
+    ],
+    "โตเรียบ rubbery → <b>BPH</b> · แข็งขรุขระ/nodule (CA) → <b>prostate cancer</b> → PSA + MRI + biopsy · นุ่ม boggy กดเจ็บ → prostatitis"
+   ]
+  ]
+ },
+ "MDCU76|RoC|8": {
+  "c": "A 27-year-old man with a stab wound to the lower chest and upper abdomen is brought to the operating room. The surgical team prepares equipment for diagnostic laparoscopy, for conversion to open surgery and for the care of his chest injury. Five of the items on the equipment table are shown.",
+  "s": [
+   [
+    "What is the name of each of the five items?",
+    1,
+    5,
+    [
+     0,
+     1,
+     2,
+     3,
+     4
+    ],
+    "1. <b>Army-Navy retractor</b> · 2. <b>Curved Mayo scissors</b> · 3. <b>Laparoscopic trocar (port)</b> · 4. <b>Babcock clamp</b> · 5. <b>Intercostal chest drain (chest tube)</b>"
+   ],
+   [
+    "What is each of the five items used for?",
+    1,
+    5,
+    [
+     [
+      "Army-Navy: retract skin / superficial layer",
+      [
+       "retract",
+       "superficial",
+       "แหวก"
+      ]
+     ],
+     [
+      "Curved Mayo: cut thick tissue / fascia",
+      [
+       "thick",
+       "fascia",
+       "ตัด"
+      ]
+     ],
+     [
+      "Trocar: port for camera and instruments",
+      [
+       "camera",
+       "laparoscop",
+       "ใส่กล้อง",
+       "port"
+      ]
+     ],
+     [
+      "Babcock: grasp bowel / tubular organ atraumatically",
+      [
+       "atraumatic",
+       "bowel",
+       "appendix",
+       "ลำไส้"
+      ]
+     ],
+     [
+      "Chest drain: drain air / fluid from pleural space",
+      [
+       "pleural",
+       "pneumothorax",
+       "hemothorax",
+       "ระบาย"
+      ]
+     ]
+    ],
+    "1 — <b>แหวกผิวหนัง/ชั้นตื้น</b>ในแผลขนาดเล็ก-กลาง · 2 — <b>ตัดเนื้อเยื่อหนา fascia</b> (straight Mayo ตัดไหม) · 3 — <b>ช่องให้ใส่กล้องและเครื่องมือ</b>ผ่าตัดส่องกล้อง · 4 — <b>จับอวัยวะท่อ/ลำไส้ appendix แบบไม่บาดเจ็บ (atraumatic)</b> · 5 — <b>ระบายลม/เลือด/น้ำ/หนองจาก pleural space</b>"
+   ]
+  ]
+ },
+ "MDCU76|RoC|9": {
+  "c": "A 55-year-old man is undergoing elective inguinal herniorrhaphy. During the operation, the hernia is repaired with (1) ___, and the external oblique aponeurosis is closed with (2) ___. A small artery in the fat layer then starts to bleed and is ligated with (3) ___. Finally, the skin is closed with (4) ___, using the (5) ___ technique. Five suture packets (A–E) are shown.",
+  "dp": 1,
+  "s": [
+   "Fill in blanks (1)–(4) with the letter of the most suitable suture (A–E), and blank (5) with the name of the suturing technique.",
+   [
+    "What are the names of the five sutures (A–E)?",
+    2,
+    2,
+    [
+     [
+      "A Vicryl",
+      [
+       "vicryl"
+      ]
+     ],
+     [
+      "B Catgut",
+      [
+       "catgut",
+       "cat gut"
+      ]
+     ],
+     [
+      "C Nylon (Ethilon)",
+      [
+       "nylon",
+       "ethilon"
+      ]
+     ],
+     [
+      "D Prolene",
+      [
+       "prolene"
+      ]
+     ],
+     [
+      "E Silk",
+      [
+       "silk"
+      ]
+     ]
+    ],
+    "A <b>Vicryl</b> · B <b>Catgut</b> (plain/chromic) · C <b>Ethilon (nylon)</b> · D <b>Prolene</b> · E <b>Silk</b>"
+   ],
+   [
+    "What material is each suture (A–E) made of?",
+    2,
+    1,
+    [
+     [
+      "A polyglactin 910",
+      [
+       "polyglactin"
+      ]
+     ],
+     [
+      "B collagen from sheep / cow intestine",
+      [
+       "collagen",
+       "intestine",
+       "submucosa",
+       "ลำไส้"
+      ]
+     ],
+     [
+      "C polyamide",
+      [
+       "polyamide"
+      ]
+     ],
+     [
+      "D polypropylene",
+      [
+       "polypropylene"
+      ]
+     ],
+     [
+      "E silk fibroin",
+      [
+       "fibroin",
+       "silkworm",
+       "รังไหม"
+      ]
+     ]
+    ],
+    "A = <b>polyglactin 910</b> · B = <b>ลำไส้แกะ/วัว (collagen)</b> · C = <b>polyamide</b> · D = <b>polypropylene</b> · E = <b>รังไหม (fibroin)</b>"
+   ],
+   [
+    "What are the properties of each suture (A–E)?",
+    2,
+    2,
+    [
+     [
+      "A synthetic absorbable multifilament",
+      [
+       "absorbable",
+       "multifilament",
+       "braided"
+      ]
+     ],
+     [
+      "B natural absorbable",
+      [
+       "natural",
+       "absorbable"
+      ]
+     ],
+     [
+      "C synthetic non-absorbable monofilament",
+      [
+       "non-absorbable",
+       "monofilament"
+      ]
+     ],
+     [
+      "D synthetic non-absorbable monofilament",
+      [
+       "non-absorbable",
+       "monofilament"
+      ]
+     ],
+     [
+      "E natural non-absorbable multifilament",
+      [
+       "natural",
+       "multifilament",
+       "braided"
+      ]
+     ]
+    ],
+    "A <b>absorbable</b> · synthetic · <b>braided multifilament</b><br>B <b>absorbable</b> · natural · monofilament (twisted) · สลายด้วย proteolysis (inflammatory reaction มาก)<br>C <b>non-absorbable</b> · synthetic · <b>monofilament</b><br>D <b>non-absorbable</b> · synthetic · <b>monofilament</b><br>E <b>non-absorbable</b> · natural · <b>braided multifilament</b>"
+   ]
+  ]
+ },
+ "MDCU76|RoC|10": {
+  "c": "A 20-year-old male army recruit has had increasing pain in his big toe and swelling around the nail for 5 days. The pain is worse when he walks. He has no underlying disease, no fever and no history of gout. The foot is warm, and its pulses are normal. The photograph of the toe is shown.",
+  "s": [
+   "What is the most likely diagnosis?",
+   "Give two important causes of this condition.",
+   "How would you treat this patient?"
+  ]
+ },
+ "MDCU76|RoC|11": {
+  "c": "A 36-year-old man with poorly controlled diabetes has had fever and a rapidly enlarging, very painful wound on the scrotum for 3 days. Temperature 39.2°C, pulse rate 124/min, respiratory rate 26/min, blood pressure 92/56 mmHg. He looks ill and confused. The photograph of the wound is shown.",
+  "s": [
+   "What is the most likely diagnosis?",
+   "How would you treat this patient?"
+  ]
+ },
+ "MDCU76|RoC|12": {
+  "c": "A 58-year-old uncircumcised man has had a painless lesion on the penis for 7 months. It was treated with antibiotic and antifungal creams, but it has not healed and has slowly become larger. He has no fever or urethral discharge, and he has had no recent sexual contact. He passes urine normally. The photograph of the lesion is shown.",
+  "s": [
+   "What is the most likely diagnosis?",
+   "What is the surgical management of this patient?"
+  ]
+ },
+ "MDCU76|RoC|MEQ 1": {
+  "c": "A 45-year-old woman has had right upper abdominal pain for 1 week, which began after she ate at a grilled-pork buffet. A similar episode occurred 1 month ago and resolved by itself. She now has nausea and fever. Temperature 38.3°C, pulse rate 98/min, blood pressure 126/78 mmHg. She has no jaundice, and the right upper quadrant is tender. White blood cell count is 14,800/mm<sup>3</sup>. The gallbladder ultrasound is shown.",
+  "s": [
+   "Describe the abnormal findings on this ultrasound image.",
+   "What is the most likely diagnosis?",
+   "How would you treat this patient?"
+  ]
+ }
+}

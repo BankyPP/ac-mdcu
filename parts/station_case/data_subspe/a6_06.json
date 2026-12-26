@@ -1,0 +1,134 @@
+{
+ "MDCU74|RoD|MEQ 6": {
+  "c": "A 64-year-old man with type 2 diabetes for 18 years noticed blood on his sock 3 weeks ago and then found a wound on his foot. He has almost no pain there, although he walks on it every day in tight leather shoes. He often misses his clinic visits. His temperature is 36.9°C, and his random blood glucose is 286 mg/dL. The photograph of the foot is shown.",
+  "s": [
+   "Describe the lesion shown in the photograph, including its site.",
+   "What is the most likely diagnosis?",
+   "What additional physical examinations would you perform in this patient?"
+  ]
+ },
+ "MDCU73|RoB|6": {
+  "c": "A 38-year-old man is in the resuscitation room after falling from a third-floor balcony. He has pain over his left chest and upper abdomen, and he has vomited twice. The team is preparing a nasogastric tube and an intercostal chest drain for him. The two devices are shown.",
+  "s": [
+   "What are the uses of the nasogastric tube?",
+   "What are the uses of the intercostal chest drain?"
+  ]
+ },
+ "MDCU73|RoB|7": {
+  "c": "A 75-year-old man with a bladder tumor has just come back to the ward from the operating room. He is awake, with a pulse rate of 84/min and a blood pressure of 136/80 mmHg. The nurse sees that his catheter looks different from the ones she usually uses and asks you about it. The catheter, a three-way urinary catheter, is shown.",
+  "s": [
+   "What is a three-way urinary catheter used for?"
+  ]
+ },
+ "MDCU73|RoB|8": {
+  "c": "A 51-year-old man comes to the clinic because of a soft mass on his arm that has grown slowly for 5 years. It does not hurt, and his arm and hand work normally. He has had no injury, fever or weight loss, and there are no enlarged axillary lymph nodes. He says that his shirt sleeve now feels tight over the mass. The photograph of the arm is shown.",
+  "s": [
+   "What is the most likely diagnosis?",
+   "How would you manage this patient?"
+  ]
+ },
+ "MDCU73|RoB|9": {
+  "c": "A 59-year-old woman has felt a hard lump in one breast for 2 months. The lump is not painful and does not move freely. She has never had a breast operation, and no one in her family has had breast disease. Examination shows a 2-cm firm mass, and no axillary lymph node is palpable. An imaging study of the breast is shown.",
+  "s": [
+   [
+    "What is this investigation?",
+    1,
+    1,
+    [
+     0
+    ],
+    "<b>Mammography</b>"
+   ],
+   [
+    "Which view or views are shown in this image?",
+    1,
+    2,
+    [
+     1,
+     2
+    ],
+    "2 มุมมาตรฐาน: <b>craniocaudal (CC)</b> และ <b>mediolateral oblique (MLO)</b> — MLO เห็น pectoralis major และ axillary tail"
+   ],
+   "What is the most likely diagnosis?",
+   "What is the next step in the management of this patient?"
+  ],
+  "alt": "ภาพถ่ายรังสีของเต้านม ถ่ายเฉียงและถ่ายจากบนลงล่าง มีก้อนทึบขอบเป็นแฉกแหลม ร่วมกับจุดขาวเล็กละเอียด"
+ },
+ "MDCU73|RoB|10": {
+  "c": "A 65-year-old man comes to the urology clinic because he has seen blood in his urine this week. His temperature is 36.7°C, pulse rate 80/min and blood pressure 138/84 mmHg. He is a simulated patient. The examiner is observing.",
+  "s": [
+   "Take a history from this patient about his hematuria.",
+   "What investigations would you send for this patient?"
+  ]
+ },
+ "MDCU73|RoB|11": {
+  "c": "A 36-year-old man has had severe colicky pain in his left flank that spreads to the groin for 2 days. He has vomited once and has no fever. His blood pressure is 134/82 mmHg, and there is left costovertebral angle tenderness. Urinalysis shows many red blood cells and no white blood cells. His serum creatinine is 0.9 mg/dL. The intravenous pyelogram is shown.",
+  "s": [
+   "Describe your findings on this intravenous pyelogram in a systematic way.",
+   "What is the diagnosis, including the side and site?"
+  ]
+ },
+ "MDCU73|RoB|12": {
+  "c": "A 48-year-old man has an emergency laparotomy through a midline incision for a perforated terminal ileum. The surgeon resects the damaged bowel and joins the two ends, and then also removes the inflamed appendix. The abdomen is closed in layers, and the wound is clean enough for primary skin closure. The scrub nurse asks which suture material to open for each step.",
+  "s": [
+   [
+    "Which suture material would you choose for ligation of the appendiceal base?",
+    1,
+    2,
+    [
+     0
+    ],
+    "<b>Appendix base</b>: absorbable — <b>chromic catgut 2-0</b> หรือ <b>Vicryl 2-0</b>"
+   ],
+   [
+    "Which suture material would you choose for the bowel anastomosis?",
+    1,
+    2,
+    [
+     1
+    ],
+    "<b>Bowel anastomosis</b>: absorbable — <b>Vicryl/PDS 3-0</b> (± silk 3-0 seromuscular layer)"
+   ],
+   [
+    "Which suture material would you choose for fascial closure?",
+    1,
+    2,
+    [
+     2
+    ],
+    "<b>Fascia</b>: slowly absorbable หรือ non-absorbable monofilament แข็งแรง — <b>PDS loop 1/0</b> หรือ nylon/prolene 1"
+   ],
+   [
+    "Which suture material would you choose for skin closure?",
+    1,
+    2,
+    [
+     3
+    ],
+    "<b>Skin</b>: <b>nylon 3-0/4-0</b> (หรือ absorbable subcuticular Monocryl 4-0)"
+   ]
+  ]
+ },
+ "MDCU73|RoB|MEQ 1": {
+  "c": "A 7-year-old boy is brought to the emergency department because his penis has been painful and swollen for 6 hours. The night before, his grandmother pulled his foreskin back to clean him, and it has stayed retracted since then. He cries when he is touched but can still pass urine in small amounts. He is afebrile. The photograph of the penis is shown.",
+  "s": [
+   "What is the diagnosis of this boy?",
+   "How do you manage this patient?"
+  ]
+ },
+ "MDCU73|RoB|MEQ 2": {
+  "c": "A 2-hour-old female newborn is transferred from a community hospital because of an abdominal wall defect found at birth. She was born at 37 weeks of gestation to an 18-year-old mother who smoked during pregnancy. Her birth weight is 2,250 g, heart rate 158/min, respiratory rate 52/min and temperature 35.9°C. The photograph of the abdomen is shown.",
+  "s": [
+   "What is the diagnosis of this newborn?",
+   "What anomaly is commonly associated with this condition?",
+   "How do you manage this newborn?"
+  ]
+ },
+ "MDCU73|RoB|MEQ 3": {
+  "c": "A 56-year-old woman with poorly controlled diabetes scratched her leg on a wooden fence 3 days ago. Since yesterday she has had painful swelling of the leg that spreads rapidly, and the pain is out of proportion to what can be seen. Her temperature is 39.1°C, pulse rate 124/min and blood pressure 88/54 mmHg. The skin of the leg is dusky with bullae, and crepitus is felt. The photograph of the leg is shown.",
+  "s": [
+   "What is the most likely diagnosis?",
+   "How do you manage this patient?"
+  ]
+ }
+}

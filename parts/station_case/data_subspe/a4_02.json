@@ -1,0 +1,254 @@
+{
+ "MDCU78|RoB|18": {
+  "c": "A 42-year-old woman presents to the surgical outpatient clinic because she has felt a lump in her breast for 2 months. She is worried and has not seen a doctor about it before. Temperature 36.7°C, pulse rate 80/min, blood pressure 118/74 mmHg. The patient is sitting in front of you. The examiner is observing.",
+  "s": [
+   [
+    "Take a focused history from this patient.",
+    1,
+    9,
+    [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "<b>เริ่ม</b>: แนะนำตัว ยืนยันตัวตน ขออนุญาต · <b>CC/PI</b>: ระยะเวลา ข้างไหน ตำแหน่ง ขนาด/การเปลี่ยนแปลง เจ็บไหม สัมพันธ์กับรอบเดือน · <b>อาการเฉพาะที่</b>: nipple discharge (สี เลือด), nipple retraction, ผิวเปลี่ยน (บุ๋ม peau d'orange แผล), ก้อนรักแร้, ต่อมน้ำเหลือง · <b>อาการแพร่กระจาย/constitutional</b>: น้ำหนักลด เบื่ออาหาร ปวดกระดูก ไอ/เหนื่อย ปวดท้อง/ตัวเหลือง ปวดศีรษะ · <b>ปัจจัยเสี่ยง</b>: อายุ menarche/menopause, parity อายุมีบุตรคนแรก ให้นมบุตร, ยาคุม/HRT, ประวัติครอบครัว (breast/ovary, BRCA), เคยฉายรังสีที่อก, ก้อนเต้านม/biopsy เดิม, alcohol · <b>PMH/ยา/แพ้ยา</b>"
+   ],
+   [
+    "Summarize the history and give your provisional diagnosis with the differential diagnosis.",
+    1,
+    1,
+    [
+     9
+    ],
+    "<b>สรุป + DDx</b>: provisional diagnosis คือ <b>carcinoma of breast</b> vs fibroadenoma/fibrocystic change/cyst"
+   ]
+  ]
+ },
+ "MDCU78|RoB|20": {
+  "c": "A 22-year-old man, a university student, presents to the emergency department with abdominal pain for 12 hours. The pain began around the umbilicus and has moved to the right lower abdomen. He has anorexia and low-grade fever, with a temperature of 37.9°C, pulse rate 92/min and blood pressure 122/74 mmHg. He has had no previous abdominal surgery. The patient is lying on the examination bed. The examiner is observing.",
+  "s": [
+   "Perform an abdominal examination on this patient, explaining each sign that you look for and what it means."
+  ]
+ },
+ "MDCU78|RoB|21": {
+  "c": "A 45-year-old woman presents with constant right upper quadrant pain and fever for 1 day, starting a few hours after a fatty meal. Temperature 38.4°C, pulse rate 98/min, blood pressure 126/78 mmHg. She is not jaundiced, and Murphy sign is positive. Ultrasound shows gallstones with a thickened gallbladder wall and a common bile duct of normal caliber. She is fit for surgery and is taken to the operating room. Five instruments, labelled A–E, are laid out for her operation: (A) a hollow tube with a valve and a sharp inner obturator, (B) a long rigid rod with a lens and a light-cable connection, (C) a long-shafted instrument with ratcheted jaws, (D) a long-shafted instrument with V-shaped jaws and (E) a long insulated rod with a bent metal tip.",
+  "s": [
+   "What is the most likely diagnosis?",
+   "What is the name of the operation for which these instruments are prepared?",
+   [
+    "What is the name of each instrument (A–E)?",
+    3,
+    2,
+    [
+     0,
+     1,
+     2,
+     3,
+     4
+    ],
+    "<b>A Trocar (port)</b> · <b>B Laparoscope</b> (กล้อง 0°/30°) · <b>C Laparoscopic grasper</b> · <b>D Clip applier</b> · <b>E L-hook electrocautery</b>"
+   ],
+   [
+    "What is each instrument (A–E) used for during this operation?",
+    3,
+    3,
+    [
+     [
+      "A: access through abdominal wall",
+      [
+       "port",
+       "access",
+       "ช่องทาง",
+       "ผนังหน้าท้อง"
+      ]
+     ],
+     [
+      "B: view inside abdomen",
+      [
+       "ดูภาพ",
+       "view",
+       "vision",
+       "camera",
+       "กล้อง"
+      ]
+     ],
+     [
+      "C: grasp and retract gallbladder",
+      [
+       "จับ",
+       "ดึง",
+       "retract",
+       "grasp"
+      ]
+     ],
+     [
+      "D: clip cystic duct and artery",
+      [
+       "cystic duct",
+       "cystic artery",
+       "หนีบ"
+      ]
+     ],
+     [
+      "E: dissect gallbladder off liver bed",
+      [
+       "เลาะ",
+       "dissect",
+       "liver bed",
+       "calot"
+      ]
+     ]
+    ],
+    "<b>A</b> — <b>ช่องทางใส่เครื่องมือ</b>ผ่านผนังหน้าท้อง · <b>B</b> — <b>ดูภาพในช่องท้อง</b> · <b>C</b> — <b>จับดึง gallbladder</b> (fundus ขึ้นเหนือตับ, Hartmann pouch ไปด้านข้าง) · <b>D</b> — <b>หนีบ cystic duct และ cystic artery</b> ก่อนตัด · <b>E</b> — <b>เลาะ (dissect) gallbladder</b> ออกจาก liver bed และ Calot triangle"
+   ]
+  ]
+ },
+ "MDCU78|RoB|22": {
+  "c": "A 63-year-old woman presents with severe constant abdominal pain and vomiting for 18 hours. She had a cesarean delivery 30 years ago. Temperature 38.3°C, pulse rate 118/min, blood pressure 104/66 mmHg, and there is generalized guarding. She receives fluid resuscitation and intravenous antibiotics and is taken to the operating room, where the abdomen is opened through a midline incision. A 25-cm segment of small bowel is black, and the color does not return after the constricting band is released. The remaining bowel is healthy, and she is hemodynamically stable. A picture of what the surgeon then does is shown.",
+  "s": [
+   "What is the name of the operation performed on this patient?",
+   [
+    "Which suture would you use to anastomose the bowel?",
+    2,
+    2,
+    [
+     0
+    ],
+    "(a) <b>Bowel anastomosis</b>: absorbable — <b>Vicryl (polyglactin) 3-0</b> หรือ PDS 3-0/4-0 (two-layer: inner absorbable full thickness + outer seromuscular silk/Vicryl; หรือ single-layer continuous PDS)"
+   ],
+   [
+    "Which suture would you use to ligate the mesenteric vessels?",
+    2,
+    2,
+    [
+     1
+    ],
+    "(b) <b>Ligate mesenteric vessels</b>: <b>silk 2-0/3-0</b> หรือ Vicryl"
+   ],
+   [
+    "Which suture would you use to close the rectus sheath?",
+    2,
+    2,
+    [
+     2
+    ],
+    "(c) <b>Rectus sheath (fascia) closure</b>: slowly absorbable monofilament <b>loop PDS 1</b> (หรือ nylon/Prolene 1) แบบ continuous ให้ suture length:wound length ≥4:1 · ถ้าเย็บแบบ small bites (ห่างขอบ 5 mm ทุก 5 mm) ใช้ <b>PDS 2-0</b>"
+   ],
+   [
+    "Which suture would you use to close the skin?",
+    2,
+    2,
+    [
+     3
+    ],
+    "(d) <b>Skin</b>: <b>nylon 3-0</b> interrupted หรือ skin staples"
+   ]
+  ]
+ },
+ "MDCU78|RoB|23": {
+  "c": "A 52-year-old woman presents with left flank pain, high fever and chills for 2 days. Temperature 39.4°C, pulse rate 122/min, blood pressure 86/50 mmHg. CT shows a 9-mm stone in the left proximal ureter with marked hydronephrosis. She receives intravenous fluid and antibiotics and is taken urgently to the operating room by the urology team. Two devices are opened for use during her care. The two devices are shown.",
+  "s": [
+   "What is the name of each device?",
+   "Give one indication for each device."
+  ],
+  "alt": "อุปกรณ์ 2 ชิ้น: (1) สายเล็กยาวราว 24–26 cm ปลายม้วนเป็นวงทั้งสองด้าน (2) สายยางปลายมน มีบอลลูนใกล้ปลาย ท้ายสายแยกเป็น 2 ช่อง"
+ },
+ "MDCU78|RoB|24": {
+  "c": "A 65-year-old uncircumcised man presents with a lesion on his penis that has grown slowly over 8 months. It now has a foul-smelling discharge and bleeds on contact. He has smoked one pack of cigarettes a day for 40 years. He has no urinary retention or weight loss, and he had delayed seeking help because of embarrassment. Bilateral inguinal lymph nodes are not palpable. A photograph of the lesion is shown.",
+  "s": [
+   "What is the most likely diagnosis?",
+   "Outline the management of this patient."
+  ]
+ },
+ "MDCU78|RoB|25": {
+  "c": "A 27-year-old man cut the front of his left lower leg on a sheet of metal at a construction site 3 hours ago. He has a clean, straight, 5-cm laceration down to the subcutaneous fat. Distal sensation, movement and pulses are normal, and the radiograph shows no fracture or foreign body. The wound edges come together under slight tension, but the skin in the middle of the wound tends to roll inward. The wound has been irrigated and anesthetized, and you decide to close it primarily. A skin-suturing pad with a laceration, nylon 3-0, a needle holder, toothed forceps and scissors are provided. The examiner is observing.",
+  "s": [
+   [
+    "Place one simple interrupted suture on this wound.",
+    1,
+    5,
+    [
+     0,
+     1
+    ],
+    "<b>Simple interrupted</b>: จับเข็ม 2/3 จากปลาย แทงตั้งฉาก ห่างขอบ ~3–5 mm ออกฝั่งตรงข้ามระยะ/ความลึกเท่ากัน · instrument tie square knot · ตัดไหม ~5 mm"
+   ],
+   [
+    "Place one vertical mattress suture on this wound.",
+    1,
+    5,
+    [
+     2,
+     3
+    ],
+    "<b>Vertical mattress</b>: <b>far–far</b> (ห่างขอบ ~5–8 mm ลึก) จากฝั่ง A ไป B แล้วกลับ <b>near–near</b> (ห่างขอบ ~1–2 mm ตื้น) จาก B กลับ A · ผูกปมฝั่ง A · ได้ <b>eversion</b> ดีมาก ลด dead space · ปมไม่ตึงเกิน"
+   ]
+  ]
+ },
+ "MDCU78|RoB|26": {
+  "c": "A 33-year-old woman returns to the clinic 10 days after a clean laceration on her right forearm was sutured. She has kept the wound dry and has no fever, pain or discharge. The wound edges are well healed, with no redness or gaping. One simple interrupted suture and one vertical mattress suture remain in place and are due for removal today. A model of the healed wound with both sutures, non-toothed forceps, suture-removal scissors, antiseptic solution and gauze are provided. The examiner is observing.",
+  "s": [
+   "Demonstrate hand hygiene before the procedure.",
+   "Remove both the simple interrupted suture and the vertical mattress suture from this wound."
+  ]
+ },
+ "MDCU78|RoB|27": {
+  "c": "A 68-year-old man had an abdominoperineal resection for low rectal cancer 3 years ago and has a permanent stoma in the left lower abdomen. For the past year he has had an enlarging, reducible bulge beside the stoma that aches when he stands. There is no obstruction or cancer recurrence, and he is having an elective open repair under general anesthesia. Four items are placed on the table for his operation and postoperative care: (1) a pair of heavy, curved, blunt-tipped scissors, (2) a plastic pouch with an adhesive ring, (3) a hand-held instrument with a broad right-angled blade and (4) a flat sheet of knitted synthetic material.",
+  "s": [
+   [
+    "What is the name of each item (1–4)?",
+    1,
+    4,
+    [
+     [
+      "Curved Mayo scissors",
+      [
+       "mayo"
+      ]
+     ],
+     [
+      "Colostomy bag",
+      [
+       "colostomy",
+       "ostomy",
+       "stoma bag"
+      ]
+     ],
+     [
+      "Richardson retractor",
+      [
+       "richardson"
+      ]
+     ],
+     [
+      "Prolene mesh",
+      [
+       "mesh",
+       "prolene",
+       "polypropylene"
+      ]
+     ]
+    ],
+    "1) <b>Curved Mayo scissors</b> · 2) <b>Colostomy bag (ostomy pouch)</b> · 3) <b>Richardson retractor</b> · 4) <b>Prolene (polypropylene) mesh</b>"
+   ],
+   [
+    "What is each item (1–4) used for?",
+    1,
+    4,
+    [
+     0,
+     1,
+     2,
+     3
+    ],
+    "1) <b>Curved Mayo scissors</b> — ตัดเนื้อเยื่อหนา (fascia, กล้ามเนื้อ) · 2) <b>Colostomy bag</b> — รองรับอุจจาระจาก colostomy (ถุงปิดปลาย) · 3) <b>Richardson retractor</b> — retractor มือถือใบใหญ่ แหวกผนังหน้าท้อง/แผลลึก (laparotomy) · 4) <b>Prolene mesh</b> — เสริมผนังหน้าท้องใน hernia repair (Lichtenstein, ventral)"
+   ]
+  ]
+ }
+}

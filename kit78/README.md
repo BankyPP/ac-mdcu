@@ -51,3 +51,10 @@ Subspe 964 · Ped 195 · OB-GYN MDCU 205 · Med MDCU 296 · Med SI 482 · Gyne S
 
 ## 🩹 แก้คำตอบ MEQ/OSCE ข้อเดิม (26 ธ.ค. 2026)
 ห้ามแก้ใน data ตรง ๆ → ใส่ `parts/station_fix/<DIR>/fix_NN.json` รูป `{"SET|Ro|ข้อ":{"title","stem","notes","imgAlt","subs":{"1":{"ans","exp","points","kw","crit"}}}}` แล้วรัน `python3 tools/station_explain_build.py <DIR>` · แก้ interp/why/opinion ในแพตช์ `parts/station_explain/` ให้ตรงกัน และย้ายข้อในกลุ่มข้อคล้าย (`mdups.js`) กับ `meq_hy_*.js` ถ้าโรคเปลี่ยน
+
+## 🧑‍⚕️ โจทย์ MEQ/OSCE = เคสจริง + คำถามข้อย่อยเต็ม (26 ธ.ค. 2026 · ทวทว)
+- ผู้ใช้สั่ง: ทุกข้อย่อยต้องแยกและเขียนคำถามเต็มแบบข้อสอบจริง (ห้าม "Answer." "Diagnosis." "Report.") · ข้อที่เกี่ยวกับโรคหรือหัตถการต้องเป็นเคสผู้ป่วยเหมือน MCQ (หัตถการเลือก 1–2 indication จริง) · ข้างบนมีเคส + รายการคำถามครบ ข้างล่างประโยคเดียวกัน
+- brief `kit78/BRIEF_STEM.md` · ตัวอย่าง `kit78/EXAMPLE_STEM.json` · ดึงข้อ `node tools/station_case_dump.js <DIR> /tmp/sc.json` · ดูข้อ `kit78/pk_case.py` · ด่าน `kit78/gate_case_stem.py`
+- แพตช์ `parts/station_case/<slug>/*.json` → `tools/station_case_build.py` (build_site.py เรียกเอง) → `<dir>/station_case.js` · ใส่จริงหลัง osce2meq ด้วย `tools/station_case.js` → **โจทย์และคำถามบนเว็บ = แพตช์นี้ ไม่ใช่ใน data**
+- วอร์ดที่มีโฟลเดอร์แล้ว: ข้อ MEQ/OSCE ใหม่ที่ไม่มีแพตช์ = build หยุด (Subspe Sx ครบ 964 ข้อ)
+- คำตอบเก่าของข้อที่แยกข้อย่อยเพิ่มย้ายให้เอง (`q.spx`, `mqSpl` ใน site/meq.js) · `_t0.txt` ห้ามเปลี่ยน

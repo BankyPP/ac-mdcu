@@ -1,0 +1,182 @@
+{
+ "MDCU77|RoB|8": {
+  "c": "A 28-year-old man was slashed on the left arm with a knife during a fight 1 hour ago and is taken to the operating room. The wound on the anteromedial aspect of the arm is 10 cm long and extends through the skin and into the muscle. Blood pressure 112/70 mmHg, pulse rate 104/min. During exploration, the brachial artery is found to be cut, and a small branch vessel is still bleeding. Suture packs labelled a–f are placed at the station.",
+  "s": [
+   [
+    "Which suture would you use to repair the muscle? Give the letter, trade name, generic name, filament type and absorbability.",
+    1,
+    2,
+    [
+     0
+    ],
+    "(1) Muscle: <b>Vicryl — polyglactin 910</b>, multifilament (braided), absorbable"
+   ],
+   [
+    "Which suture would you use to repair the cut brachial artery? Give the letter, trade name, generic name, filament type and absorbability.",
+    1,
+    2,
+    [
+     1
+    ],
+    "(2) Brachial artery: <b>Prolene — polypropylene</b>, monofilament, non-absorbable (6-0/7-0)"
+   ],
+   [
+    "Which suture would you use to ligate the bleeding vessel? Give the letter, trade name, generic name, filament type and absorbability.",
+    1,
+    2,
+    [
+     2
+    ],
+    "(3) Vessel ligation: <b>Silk</b>, multifilament, non-absorbable (หรือ Vicryl)"
+   ],
+   [
+    "Which suture would you use to close the skin? Give the letter, trade name, generic name, filament type and absorbability.",
+    1,
+    2,
+    [
+     3
+    ],
+    "(4) Skin: <b>Nylon — polyamide</b>, monofilament, non-absorbable"
+   ]
+  ]
+ },
+ "MDCU77|RoB|9": {
+  "c": "A 42-year-old woman had a clean laceration on her right forearm closed with nylon sutures 2 days ago. She returns for wound care because the outer gauze became wet while she was washing dishes. She has no fever, and the pain is decreasing. The wound is closed and not discharging, so it needs only cleaning and a new dry dressing. A simulated arm with a picture of this wound attached, an already opened dressing set and alcohol-based hand rub are provided. The examiner is observing.",
+  "s": [
+   "Demonstrate hand hygiene with alcohol-based hand rub according to the WHO technique.",
+   "Perform a dry dressing of the wound on the simulated arm."
+  ]
+ },
+ "MDCU77|RoB|10": {
+  "c": "A 58-year-old man with alcoholic cirrhosis presents with severe leg pain and fever for 1 day. He waded barefoot in brackish water two days earlier. The pain is much greater than the skin changes suggested when it began, and the discoloration has spread upward within hours. Temperature 39.0°C, pulse rate 122/min, respiratory rate 26/min, blood pressure 90/56 mmHg. A photograph of the affected limb is shown.",
+  "s": [
+   "What is the provisional diagnosis?",
+   "Outline the management of this patient."
+  ]
+ },
+ "MDCU77|RoB|11": {
+  "c": "Two patients are treated in the surgical department today. Patient 1 is a 30-year-old man with a lump on his upper back for 2 years, which has become red, swollen and very painful over the past 3 days. A photograph of the lump (picture 1) is shown. Patient 2 is a 62-year-old woman who has had fever and right upper quadrant pain for 4 days. A photograph of her operation (picture 2) is shown. The surgeon notes oozing from the operative bed and is concerned about a possible bile leak. Several types of drain are placed at the station.",
+  "s": [
+   [
+    "What is the name of the treatment that patient 1 (picture 1) should receive?",
+    1,
+    2,
+    [
+     0
+    ],
+    "<b>Incision and drainage</b> (แล้วนัด excision เมื่อสงบ)"
+   ],
+   [
+    "Which drain at the station would you choose for patient 1 after this treatment?",
+    1,
+    1,
+    [
+     1
+    ],
+    "drain: <b>Penrose drain</b> (passive) หรือ packing ด้วย gauze"
+   ],
+   [
+    "What is the name of the operation being performed on patient 2 (picture 2)?",
+    2,
+    2,
+    [
+     0
+    ],
+    "<b>Open cholecystectomy</b>"
+   ],
+   [
+    "Which drain at the station would you choose for patient 2 after this operation?",
+    2,
+    1,
+    [
+     1
+    ],
+    "drain (ถ้าใส่): <b>closed suction drain — Jackson-Pratt</b> ที่ subhepatic space"
+   ]
+  ]
+ },
+ "MDCU77|RoB|12": {
+  "c": "A 55-year-old man is brought to the emergency department with sudden, severe abdominal pain for 4 hours. The pain quickly spread to the whole abdomen, and he lies still because any movement makes it worse. Temperature 37.9°C, pulse rate 112/min, respiratory rate 24/min, blood pressure 118/72 mmHg. The abdomen is rigid, with generalized rebound tenderness. The radiograph is shown.",
+  "s": [
+   "What is the diagnosis based on this radiograph?",
+   "Give two common causes of this condition.",
+   "What important history would you take to distinguish between these two causes?"
+  ]
+ },
+ "MDCU77|RoB|MEQ 1": {
+  "c": "A 21-year-old woman presents with periumbilical pain for 10 hours that has now moved to the point marked on the diagram, where she is tender on palpation. She has a poor appetite. Her last menstrual period was 1 week ago, and the urine pregnancy test is negative. Body temperature 38°C, heart rate 80/min, blood pressure 114/70 mmHg. White blood cell count is 15,000/mm<sup>3</sup> (N 80%, L 16%). The diagram of the examination finding is shown.",
+  "s": [
+   "What is the most likely diagnosis?",
+   "Give all the reasons that support your diagnosis.",
+   "Outline the management of this patient."
+  ]
+ },
+ "MDCU77|RoB|MEQ 2": {
+  "c": "A 37-year-old man presents with dysphagia to both solids and liquids that has slowly worsened over 1 year. He sometimes regurgitates undigested food at night and wakes up coughing. He has lost 4 kg. He does not smoke or drink alcohol and has never swallowed any corrosive substance. His vital signs and physical examination are normal. The radiological study is shown.",
+  "s": [
+   "What is the provisional diagnosis?",
+   [
+    "What is the name of this investigation?",
+    2,
+    1,
+    [
+     0
+    ],
+    "<b>Barium swallow (esophagogram)</b>"
+   ],
+   [
+    "Describe the findings on this investigation.",
+    2,
+    1,
+    [
+     1
+    ],
+    "dilated esophagus with smooth tapering at the GE junction — <b>bird's beak appearance</b>, air-fluid level, delayed emptying"
+   ],
+   "Explain the pathogenesis of this condition."
+  ]
+ },
+ "MDCU77|RoB|MEQ 3": {
+  "c": "A 69-year-old man presents with sudden, severe pain in his left leg for 5 hours. The leg feels cold and numb. He has never had leg pain on walking before. Temperature 36.8°C, blood pressure 142/84 mmHg, respiratory rate 20/min. Pulse examination of the left leg: femoral 2+, popliteal 0, posterior tibial 0, dorsalis pedis 0. Pulse examination of the right leg: all pulses 2+. A photograph of his legs is shown.",
+  "s": [
+   "What is the provisional diagnosis, including the side and the level of the lesion?",
+   [
+    "What additional physical examinations would you perform?",
+    2,
+    2,
+    [
+     0,
+     1,
+     2
+    ],
+    "PE: <b>handheld Doppler</b> (arterial/venous signal), <b>sensation & motor</b> (Rutherford classification), capillary refill, ABI · หา<b>แหล่ง emboli</b>: ชีพจรไม่สม่ำเสมอ (AF), murmur, AAA"
+   ],
+   [
+    "What investigations would you request?",
+    2,
+    1,
+    [
+     3
+    ],
+    "Ix: <b>CT angiography</b> (ถ้าไม่เสียเวลา), ECG (AF), echocardiogram, CBC, coagulation, CK, creatinine"
+   ],
+   "Outline the management of this patient."
+  ]
+ },
+ "MDCU77|RoB|MEQ 4": {
+  "c": "A 1-day-old male newborn has bilious vomiting after his first feed. He was born at 37 weeks’ gestation with a birth weight of 2,500 g. Antenatal ultrasound showed that his mother had polyhydramnios. Temperature 36.8°C, heart rate 148/min, respiratory rate 44/min. The upper abdomen is slightly full, the lower abdomen is flat, and the anus is patent. The radiograph is shown.",
+  "s": [
+   "What is the most likely diagnosis?",
+   "Give the reasons that support your diagnosis.",
+   "What is the definitive treatment for this condition?",
+   "What is the most widely accepted pathogenesis of this condition?"
+  ]
+ },
+ "MDCU77|RoB|MEQ 5": {
+  "c": "A 61-year-old woman with type 2 diabetes was admitted with necrotizing fasciitis of the leg and sole. She has had three operations for debridement and has completed intravenous antibiotics. She is now afebrile, her blood glucose is controlled, and she is eating well. The latest wound culture shows no growth. The surgical team is planning reconstruction of the wound. A photograph of the wound after debridement is shown.",
+  "s": [
+   "List the steps of the reconstructive ladder in order.",
+   "According to the reconstructive ladder, how should this patient’s wound be reconstructed?"
+  ]
+ }
+}

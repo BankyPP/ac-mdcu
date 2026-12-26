@@ -1,0 +1,271 @@
+{
+ "MDCU74|RoD|8": {
+  "c": "A 58-year-old man, who works in a textile dyeing factory, visits the urology clinic because he has passed red urine several times during the past month. A urinalysis today confirms hematuria. His temperature is 36.6°C and pulse rate is 74/min. This is a written station, and no simulated patient is provided.",
+  "s": [
+   "Write the history you would take from this patient.",
+   "What physical examination would you perform in this patient?"
+  ]
+ },
+ "MDCU74|RoD|9": {
+  "c": "A 41-year-old woman has had severe anal pain for 2 days and cannot sit down. For several years, something has come out of her anus when she passes stool, and she used to push it back with her finger. Since the pain began she has not been able to push it back. Her temperature is 37.4°C, pulse rate 98/min and blood pressure 128/80 mmHg. The photograph of the anal area is shown.",
+  "s": [
+   "What is the diagnosis, including the grade?",
+   "What is the treatment for this patient?"
+  ]
+ },
+ "MDCU74|RoD|10": {
+  "c": "A 57-year-old man with rectal cancer will have a 5-hour operation this morning, and his urine output must be recorded throughout the operation and for the first days afterwards. He is under general anesthesia. He has no urethral stricture, and there is no blood at the urethral meatus. You are asked to insert a Foley urinary catheter. This is a written station.",
+  "s": [
+   "Write, in order, the steps for inserting a Foley urinary catheter in this patient."
+  ]
+ },
+ "MDCU74|RoD|11": {
+  "c": "A 39-year-old woman has had a soft, mobile lump under the skin of her upper back for 3 years. A doctor has told her that it is a subcutaneous lipoma. She has never had an operation and has no other disease. She asks you whether it can be left alone or must be removed.",
+  "s": [
+   "List the indications for excision of a subcutaneous lipoma."
+  ]
+ },
+ "MDCU74|RoD|12": {
+  "c": "A 63-year-old woman is on the surgical ward 5 days after a bowel operation. She is eating soft food and has no fever, and her abdomen is soft. You are asked to teach her how to look after herself at home. A picture of part of her abdominal wall is shown, and a bag that she will use every day is on the table.",
+  "s": [
+   "What is shown in the picture?",
+   [
+    "What is the bag on the table called?",
+    2,
+    1,
+    [
+     [
+      "Ostomy appliance (pouch + baseplate)",
+      [
+       "ostomy",
+       "stoma bag",
+       "colostomy bag",
+       "pouch"
+      ]
+     ]
+    ],
+    "<b>Ostomy appliance (pouch + baseplate)</b>"
+   ],
+   [
+    "What is this bag used for?",
+    2,
+    2,
+    [
+     0,
+     1
+    ],
+    "<b>เก็บอุจจาระ/ของเสียจาก stoma</b> ป้องกันผิวหนังรอบ stoma ตัดรูให้ใหญ่กว่า stoma ~2–3 mm"
+   ]
+  ]
+ },
+ "MDCU74|RoD|MEQ 1": {
+  "c": "A 1-day-old male newborn has vomited bile-stained fluid four times since his first feed. He was born at 36 weeks of gestation with a birth weight of 2,400 g, and his mother had polyhydramnios. His heart rate is 152/min and temperature is 36.8°C. The upper abdomen is slightly full, and the lower abdomen is flat and soft. The plain abdominal radiograph is shown.",
+  "s": [
+   "What is the diagnosis of this newborn?",
+   [
+    "What is the most common cause of this condition?",
+    2,
+    1,
+    [
+     0
+    ],
+    "สาเหตุ: <b>failure of recanalization</b> ของ duodenum (สัปดาห์ที่ 8–10)"
+   ],
+   [
+    "What condition is most commonly associated with this diagnosis?",
+    2,
+    1,
+    [
+     1
+    ],
+    "associated: <b>Down syndrome (~30%)</b>, annular pancreas, malrotation, cardiac anomaly"
+   ]
+  ],
+  "alt": "ภาพรังสีช่องท้อง: เห็นถุงลมขนาดใหญ่ 2 ถุงที่ท้องส่วนบน ถุงใหญ่อยู่ซ้าย ถุงเล็กกว่าอยู่ขวา · ไม่มีลมในลำไส้ส่วนที่เหลือเลย"
+ },
+ "MDCU74|RoD|MEQ 2": {
+  "c": "A 53-year-old man comes to the hernia clinic with a lump on his abdominal wall that appears when he stands. He had an open appendectomy many years ago. To explain the possible diagnoses, the surgeon shows a diagram of six sites on the abdominal wall and groin where a hernia can occur. The diagram is shown, with the six sites labelled A–F.",
+  "s": [
+   [
+    "What is the type of hernia at each of the six labelled sites (A–F) in the diagram?",
+    1,
+    6,
+    [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "<b>A Epigastric</b> (linea alba เหนือสะดือ) · <b>B Umbilical</b> · <b>C Incisional</b> (แผลผ่าตัด) · <b>D Spigelian</b> (lateral ต่อ rectus ตาม semilunar line) · <b>E Inguinal</b> (เหนือ inguinal ligament) · <b>F Femoral</b> (ใต้ inguinal ligament, medial ต่อ femoral vein)"
+   ]
+  ],
+  "img": [
+   "os74d_m2q"
+  ],
+  "kimg": [
+   "os74d_m2"
+  ]
+ },
+ "MDCU74|RoD|MEQ 3": {
+  "c": "A 26-year-old woman had an open appendectomy for a ruptured appendix 6 months ago. She now has cramping abdominal pain, distension and repeated vomiting, and has passed no flatus since last night. Her temperature is 37.0°C, pulse rate 90/min and blood pressure 114/70 mmHg. The abdomen is distended with high-pitched bowel sounds and no guarding. There is no groin mass, and her pregnancy test is negative. The films are shown.",
+  "s": [
+   "What is this series of films called?",
+   "Interpret the findings on these films.",
+   [
+    "What is the diagnosis of this patient?",
+    3,
+    1,
+    [
+     [
+      "Small bowel obstruction",
+      [
+       "small bowel obstruction",
+       "sbo",
+       "ลำไส้เล็กอุดตัน",
+       "gut obstruction"
+      ]
+     ]
+    ],
+    "<b>Small bowel obstruction</b>"
+   ],
+   [
+    "What is the most common cause of this condition?",
+    3,
+    1,
+    [
+     [
+      "Postoperative adhesion",
+      [
+       "adhesion",
+       "พังผืด"
+      ]
+     ]
+    ],
+    "จาก <b>postoperative adhesion</b>"
+   ],
+   "How would you manage this patient?"
+  ],
+  "dp": 1
+ },
+ "MDCU74|RoD|MEQ 4": {
+  "c": "A 46-year-old man has had low back pain radiating to his left leg for 2 months. He has started to trip over the front of his left foot when he walks. He has no bladder or bowel symptoms. The clip of his examination shows him dorsiflexing the ankle against the examiner’s resistance.",
+  "s": [
+   "Which muscle is being tested in this clip?",
+   "Which nerve root does this muscle represent?"
+  ]
+ },
+ "MDCU74|RoD|MEQ 5": {
+  "c": "A 55-year-old woman comes to the clinic because a dark lesion on her left calf has changed over the past 6 months. It has become larger, and last week it bled without injury. She sunbathed often when she was young. No lymph node is palpable in the left groin. The photograph of the lesion is shown.",
+  "s": [
+   "Describe the lesion shown in the photograph.",
+   "What is the most likely diagnosis?",
+   "What is the management of this patient?"
+  ]
+ },
+ "MDCU74|RoD|MEQ 7": {
+  "c": "A 61-year-old woman has felt a hard lump in the upper part of her breast for 3 months. It has slowly increased in size and is not painful. She has no nipple discharge, and she has never had a breast operation. An imaging study of the breast is shown.",
+  "s": [
+   "What is the name of the view shown in this breast image?",
+   "Describe the lesion seen in this breast image."
+  ]
+ },
+ "MDCU74|RoD|MEQ 8": {
+  "c": "A 6-year-old girl is brought to the clinic by her parents because of a small opening in front of her right ear, which has been present since birth. A doctor has told them that it is a preauricular sinus. Today she has no fever or pain. The picture of the opening is shown.",
+  "s": [
+   "Outline the management of this child’s preauricular sinus."
+  ]
+ },
+ "MDCU74|RoD|MEQ 9": {
+  "c": "A 30-year-old woman spilled hot soup on her left forearm 1 hour ago. The area is very painful, especially when air blows over it. The burn covers about 2% of her body surface area and does not go around the arm. Her fingers are warm and move normally. She has no other injury, and her last tetanus booster was 11 years ago. The photograph of the wound is shown.",
+  "s": [
+   "What degree of burn is this, including its depth?",
+   "How would you care for this patient’s wound?"
+  ]
+ },
+ "MDCU74|RoD|MEQ 10": {
+  "c": "A 43-year-old man has had difficulty swallowing both rice and water for 2 years. He brings up undigested food at night and has lost 4 kg. He does not smoke or drink alcohol. His vital signs and physical examination are normal. The barium swallow is shown.",
+  "s": [
+   "Describe the abnormal finding on this barium swallow.",
+   "What is the most likely diagnosis?"
+  ]
+ },
+ "MDCU73|RoB|1": {
+  "c": "A 65-year-old man on the medical ward has a large left pleural effusion and is short of breath. A chest drain will be inserted at the bedside, and you are asked to assist the doctor. Your hands are not visibly soiled. Alcohol-based hand rub and a packet of sterile gloves in your size are provided. The examiner is observing.",
+  "s": [
+   "Perform hand hygiene with the alcohol-based hand rub using the WHO 7 steps.",
+   "Put on the sterile gloves by the closed or open technique."
+  ]
+ },
+ "MDCU73|RoB|2": {
+  "c": "A 25-year-old woman comes to the emergency department with abdominal pain for 6 hours. Her temperature is 37.8°C, pulse rate 92/min, respiratory rate 18/min and blood pressure 116/74 mmHg. She is a simulated patient. The examiner is observing.",
+  "s": [
+   "Take a focused history of this patient’s abdominal pain.",
+   "What gynecologic history would you take from this patient?",
+   "Give your differential diagnosis for this patient."
+  ]
+ },
+ "MDCU73|RoB|3": {
+  "c": "A 45-year-old woman comes to the emergency department with right upper quadrant pain for 12 hours. The pain started after a heavy dinner and has not gone away. Her temperature is 38.3°C, pulse rate 102/min and blood pressure 124/76 mmHg. A simulated patient is lying on the examination bed. The examiner is observing.",
+  "s": [
+   "Perform an abdominal examination focused on this patient’s complaint, reporting your findings as you go.",
+   "Based on the history and examination, what is the most likely diagnosis?"
+  ]
+ },
+ "MDCU73|RoB|4": {
+  "c": "A 34-year-old man fell on a sharp stone and cut the front of his right knee 2 hours ago. He has a clean, straight 3-cm laceration through the skin and subcutaneous tissue, and the skin edges tend to turn inward. The knee joint is not involved. The wound has been irrigated and anesthetized. A skin pad represents the wound, and a needle holder, tissue forceps, scissors and a non-absorbable suture are provided. The examiner is observing.",
+  "s": [
+   "Place two vertical mattress sutures on the skin pad, tying each knot with the instrument tie technique."
+  ]
+ },
+ "MDCU73|RoB|5": {
+  "c": "A 50-year-old woman with a tumor of the cecum has started a laparoscopic operation. Because of dense adhesions, the surgeon changes to an open right hemicolectomy. The four surgical instruments used during this operation (1–4) are shown.",
+  "s": [
+   [
+    "What is the name of each surgical instrument (1–4)?",
+    1,
+    4,
+    [
+     [
+      "Mayo scissors",
+      [
+       "mayo"
+      ]
+     ],
+     [
+      "Deaver retractor",
+      [
+       "deaver"
+      ]
+     ],
+     [
+      "Trocar",
+      [
+       "trocar"
+      ]
+     ],
+     [
+      "Babcock forceps",
+      [
+       "babcock"
+      ]
+     ]
+    ],
+    "(1) <b>Mayo scissors</b> · (2) <b>Deaver retractor</b> (ใหญ่โค้งรูปตัว C) · (3) <b>Trocar</b> · (4) <b>Babcock forceps</b> (ปลายกลมมีช่อง)"
+   ],
+   [
+    "What is the use of each surgical instrument (1–4)?",
+    1,
+    4,
+    [
+     0,
+     1,
+     2,
+     3
+    ],
+    "<b>Mayo scissors</b>: กรรไกรหนัก ตัดเนื้อเยื่อหนา (fascia) ตรงใช้ตัดไหม · <b>Deaver retractor</b>: ดึงผนังหน้าท้อง/อวัยวะในช่องท้องลึก · <b>Trocar</b>: ท่อเจาะผนังหน้าท้องให้เครื่องมือ laparoscopic และกล้องผ่าน มี valve กันลมรั่ว · <b>Babcock forceps</b>: atraumatic forceps จับลำไส้ ไส้ติ่ง ท่อนำไข่"
+   ]
+  ]
+ }
+}

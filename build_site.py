@@ -17,6 +17,8 @@ if _r.returncode: raise SystemExit('หยุด build: เฉลยท้าย
 if os.path.exists('tools/imgstem_build.py'):
     _r=_sp.run([sys.executable,'tools/imgstem_build.py'],capture_output=True,text=True)
     if _r.returncode: raise SystemExit('หยุด build: imgstem\n'+_r.stderr[-800:])
+_r=_sp.run([sys.executable,'tools/station_case_build.py'],capture_output=True,text=True); print((_r.stdout or _r.stderr).rstrip())   # โจทย์ MEQ/OSCE เป็นเคส + คำถามข้อย่อยเต็มทุกข้อ (ผู้ใช้สั่ง 26 ธ.ค. 2026)
+if _r.returncode: raise SystemExit('หยุด build: เคส/คำถามข้อย่อย MEQ/OSCE\n'+_r.stderr[-3000:])
 AV=sys.argv[1:];INST=''
 for i,a in enumerate(AV):
     if a.startswith('--inst='):INST=a.split('=',1)[1]
@@ -145,6 +147,8 @@ for w in cfg.get('wards',[]):
     if os.path.exists(ix): js.append('(function(W){\n'+open(ix,encoding='utf-8').read()+'\n})(WARDS['+wid+']);')
     nx=os.path.join(d,'notes.js')   # ช่อง "สิ่งที่เขียนไว้ในไฟล์" ของ MEQ/OSCE ถอดครบทั้งหน้าไฟล์ (25 ธ.ค. 2026) — สร้างจาก parts/notes_full ด้วย tools/notes_build.py
     if os.path.exists(nx): js.append('(function(W){\n'+open(nx,encoding='utf-8').read()+'\n})(WARDS['+wid+']);')
+    cx=os.path.join(d,'station_case.js')   # เคส + คำถามข้อย่อยเต็มของ MEQ/OSCE (26 ธ.ค. 2026): ติดป้ายไว้ก่อน แล้ว tools/station_case.js ใส่จริงหลัง osce2meq
+    if os.path.exists(cx): js.append('(function(W){\n'+open(cx,encoding='utf-8').read()+'\n})(WARDS['+wid+']);')
     js.append(f'WARDS[{wid}].SUMM={{MCQ:[],MEQ:[],OSCE:[]}};')
     for f in sorted(glob.glob(os.path.join(d,'sum_*.js'))):     # สรุป High-yield Phase 2: sum_<mcq|meq|osce>_<slug>.js → SUMM.push({tag,title,intro,groups})
         T=os.path.basename(f).split('_')[1].upper()
@@ -152,6 +156,7 @@ for w in cfg.get('wards',[]):
     if w.get('osceToMEQ'):   # ข้อ OSCE ที่ไม่มีอาจารย์ → แท็บ MEQ + สรุป High-yield MEQ 2 มุมมอง (17 ธ.ค. 2026) — tools/osce2meq.js + <dir>/meq_tags.js
         mt=os.path.join(d,'meq_tags.js')
         js.append('(function(W){const MT={};\n'+(open(mt,encoding='utf-8').read() if os.path.exists(mt) else '')+'\nMT.HY=[];\n'+'\n'.join(open(f,encoding='utf-8').read() for f in sorted(glob.glob(os.path.join(d,'meq_hy_*.js'))))+'\n'+open('tools/osce2meq.js',encoding='utf-8').read()+'\nosce2meq(W,'+json.dumps({'meqTypes':w.get('meqTypes',[])},ensure_ascii=False)+',MT);\n})(WARDS['+wid+']);')
+    if os.path.exists(cx): js.append('(function(W){\n'+open('tools/station_case.js',encoding='utf-8').read()+'\nstationCase(W);\n})(WARDS['+wid+']);')
     hy=os.path.join(d,'highyield.js')
     if os.path.exists(hy): js.append('(function(W){\n'+open(hy,encoding='utf-8').read()+'\n})(WARDS['+wid+']);')
     if SPLIT and not PACK and NODE:
