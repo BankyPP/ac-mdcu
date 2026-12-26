@@ -1,0 +1,176 @@
+{
+ "MDCU73|RoA|1": {
+  "interp": "เด็กชาย 4 ปี ไข้ ไอ หอบ 3 วัน เป็นสถานีลงมือ <b>ตรวจระบบหายใจ</b>ต่อหน้าอาจารย์ ให้ทำสองอย่างคือตรวจให้ครบ และ<b>รายงานผลบอกข้างกับตำแหน่ง</b> คะแนนอยู่ที่ขั้นตอน ไม่ใช่การทายชื่อโรค",
+  "why": "การตรวจแต่ละขั้นตอบคำถามคนละข้อ <b>RR นับเต็ม 1 นาทีขณะสงบ</b>กับ retraction บอกว่าเหนื่อยแค่ไหน อายุ 4 ปีใช้เกณฑ์ ≥ 40 ครั้ง/นาที ค่า 44 จึงเร็ว ส่วน trachea, expansion, fremitus และการเคาะบอกว่าในอกมีอะไร ถุงลมที่เต็มด้วย exudate นำเสียงดีขึ้น จึงได้ <b>fremitus เพิ่ม เคาะทึบ และ bronchial breath sound</b> ถ้าเป็นน้ำหรือลมในช่องเยื่อหุ้มปอด fremitus จะลด ผนังอกเด็กบาง เสียงจากจมูกส่งผ่านง่าย จึงต้อง<b>เทียบซ้าย–ขวาที่จุดเดียวกัน</b>ทุกครั้งรวมรักแร้ · ไฟล์เขียนแค่โจทย์ \"ให้แสดงการตรวจร่างกายทางระบบหายใจ และรายงานผล\" ไม่มีเฉลย",
+  "wrong": [
+   "<b>หยิบหูฟังทันที</b>โดยไม่ดูและไม่นับ RR ทำให้เสียคะแนนส่วนประเมินความรุนแรงทั้งหมด — ที่ถูกคือยืนดูเด็กบนตักแม่ก่อน <b>นับ RR ครบ 1 นาที</b> ดู flaring, retraction และฟัง stridor ด้วยหูเปล่า",
+   "<b>ฟังผ่านเสื้อและฟังเฉพาะด้านหน้า</b> พลาด lower lobe ซึ่งอยู่ด้านหลังเป็นส่วนใหญ่ และพลาด right middle lobe ที่รักแร้ — ที่ถูกคือเปิดเสื้อ แล้วฟัง<b>หน้า รักแร้ และหลัง</b>สลับซ้าย–ขวา",
+   "<b>ข้าม trachea, chest expansion และ tactile fremitus</b> พอเคาะได้ทึบก็แยก consolidation กับ effusion ไม่ออก — ที่ถูกคือคลำครบสามอย่างก่อนเคาะ เด็กเล็กที่ไม่พูดใช้<b>จังหวะร้องไห้แทน</b> \"เก้าสิบเก้า\"",
+   "<b>แต่งเสียงผิดปกติ</b>ให้เข้ากับประวัติไข้ไอ ทั้งที่เด็กหรือหุ่นตรวจได้ปกติ — ที่ถูกคือรายงานตามที่ได้ยินจริง เช่น <b>normal vesicular breath sounds, no adventitious sounds</b> เท่ากันสองข้าง"
+  ],
+  "trap": "ตรวจได้ถูกแต่รายงานว่า \"ปอดมี crackles\" เฉย ๆ ก็เสียคะแนน ต้องพูดเรียง <b>ดู–คลำ–เคาะ–ฟัง พร้อมบอกข้าง</b> แล้วปิดด้วยข้อสรุป 1 ประโยค และเก็บ <b>ENT ไว้ท้ายสุด</b> เพราะเด็กร้องแล้วฟังปอดต่อไม่ได้",
+  "summary": [
+   "แกน: <b>ดู → คลำ → เคาะ → ฟัง</b> เทียบซ้าย–ขวา ทั้งหน้า รักแร้ และหลัง แล้วรายงานตามลำดับเดียวกัน",
+   "หายใจเร็วตาม WHO: &lt; 2 เดือน <b>≥ 60</b>, 2–11 เดือน <b>≥ 50</b>, 1–5 ปี <b>≥ 40</b> ครั้ง/นาที",
+   "ดู: ความรู้สึกตัว, flaring, <b>suprasternal/intercostal/subcostal retraction</b>, cyanosis, clubbing, grunting",
+   "Consolidation: expansion ลด <b>fremitus เพิ่ม</b> เคาะทึบ bronchial breath sound, crackles",
+   "Effusion: <b>fremitus ลด</b> stony dull เสียงหายใจลด trachea ถูกดันไปฝั่งตรงข้ามเมื่อน้ำมาก",
+   "Pneumothorax: <b>hyperresonance</b> ข้างเดียว เสียงหายใจลด · asthma/bronchiolitis: hyperresonance สองข้าง expiration ยาว wheeze",
+   "เด็กเล็กที่กำลังสงบให้<b>นับ RR และฟังปอดก่อน</b> ทำสิ่งที่ทำให้ร้องทีหลัง"
+  ],
+  "mnemonic": "<b>\"ดู–คลำ–เคาะ–ฟัง\"</b> แล้วรายงาน \"ข้างไหน ตรงไหน เสียงอะไร สรุปว่าอะไร\"",
+  "guide": "Bates' Guide to Physical Examination 13th ed. (2021) บท Children: Infancy through Adolescence; WHO IMCI chart booklet 2014 (เกณฑ์หายใจเร็ว)",
+  "opinion": "<b>ไฟล์ไม่มีคีย์</b> เฉลยจึงเรียงตามการตรวจมาตรฐาน <b>ความมั่นใจสูงในขั้นตอน</b> ส่วนผลตรวจ right lower lobe เป็นเรื่องที่ Claude แต่งไว้ฝึกรายงาน · ตอนสอบให้พูดไปทำไป และรายงานเฉพาะสิ่งที่ตรวจพบจริง",
+  "variants": [
+   "เด็ก 10 เดือน RR 54 ไม่มี retraction ไข้ ไอ → <b>หายใจเร็วตามอายุ (≥ 50)</b> จัดเป็น pneumonia ตาม IMCI",
+   "เคาะ stony dull ข้างซ้าย fremitus ลด trachea ไปทางขวา → <b>left pleural effusion</b> ส่ง ultrasound ทรวงอก",
+   "เด็กไอเสียงก้อง มีเสียงดังตอนหายใจเข้า ปอดปกติ → <b>upper airway obstruction</b> คิดถึง croup",
+   "วัยรุ่นผอม เจ็บอกทันที ข้างขวาเคาะโปร่งมาก เสียงหายใจเบา → <b>right pneumothorax</b>"
+  ]
+ },
+ "MDCU73|RoA|2": {
+  "interp": "เด็กซีดเรื้อรัง เหลือง อ่อนเพลีย ตับม้ามโต คือภาพ <b>chronic hemolytic anemia</b> ที่ในไทยนึกถึง thalassemia ก่อน ถามสองส่วนคือ<b>ประวัติ–ตรวจร่างกายเพิ่ม</b> และ<b>การส่งตรวจ</b> คะแนนอยู่ที่ Hb typing",
+  "why": "สาย globin ที่เหลือเกินตกตะกอนใน RBC ทำให้เซลล์แตกตั้งแต่ในไขกระดูกและต่อในม้าม จึง<b>ซีดพร้อมเหลืองและม้ามโต</b> ไขกระดูกขยายชดเชยจนได้ <b>thalassemic facies</b> และสร้างเลือดนอกไขกระดูกจนตับโต ประวัติที่ชี้ชนิดคือ<b>อายุเริ่มซีด</b> β-thalassemia เริ่มหลัง 6 เดือนเมื่อ HbF ลด ส่วน HbH ซีดน้อยแต่ทรุดเร็วเมื่อมีไข้ ตัวยืนยันคือ <b>Hb typing ที่เก็บก่อนให้เลือด</b> เพราะ HbA ของผู้บริจาคกลบผลได้ราว 3 เดือน · ไฟล์เขียนแค่หัวเรื่องว่า \"Thalassemia\" ไม่มีเฉลยรายข้อ",
+  "wrong": [
+   "<b>Iron deficiency anemia</b> เป็น hypochromic microcytic เหมือนกัน แต่ไม่ทำให้เหลืองหรือม้ามโตชัด — จะถูกถ้าเป็นเด็ก 18 เดือน กินนมวัววันละลิตร ซีดอย่างเดียว <b>ferritin ต่ำ</b> และ RBC count ต่ำ",
+   "<b>G6PD deficiency</b> ซีดเหลืองเฉียบพลัน ระหว่างครั้งเด็กปกติดีและม้ามไม่โต — จะถูกถ้าเป็นเด็กชายที่ซีดใน 2–3 วันหลังกินถั่วปากอ้า พร้อม<b>ปัสสาวะสีโคล่า</b>",
+   "<b>Autoimmune hemolytic anemia</b> ซีดเหลืองเร็ว ม้ามโตได้ แต่ไม่มีหน้าแบบ thalassemia — จะถูกถ้าเป็นเด็กที่เคยแข็งแรง ซีดหลังติดเชื้อ สเมียร์มี spherocyte และ <b>direct antiglobulin test เป็นบวก</b>",
+   "<b>Acute leukemia</b> มีตับม้ามโตและซีด แต่ม้ามโตมาพร้อมไข้ ปวดกระดูก และต่อมน้ำเหลืองโต — จะถูกถ้ามี<b>petechiae และ blast ในสเมียร์</b> โดย bilirubin ไม่สูง"
+  ],
+  "trap": "เขียน \"Hb typing\" แต่ไม่บอกเวลาเก็บเสียประเด็นสำคัญ ให้เขียนเต็มว่า <b>Hb typing ก่อนให้เลือด</b> และอย่าตัดโรคเพราะพ่อแม่แข็งแรงดี เนื่องจากเป็น <b>autosomal recessive</b> พ่อแม่เป็นแค่ trait",
+  "summary": [
+   "แกน: ซีด + เหลือง + ตับม้ามโตเรื้อรังในเด็กไทย = <b>thalassemia จนกว่าจะพิสูจน์เป็นอื่น</b>",
+   "ประวัติ: <b>อายุเริ่มซีด รับเลือดกี่ครั้ง ซีดลงเมื่อมีไข้</b> ครอบครัว ผลคัดกรองคู่เสี่ยง ยาและถั่วปากอ้า",
+   "ตรวจ: <b>frontal bossing, maxillary hyperplasia</b>, growth, ผิวคล้ำ, ขนาดตับม้ามเป็น cm, heart failure",
+   "Lab ชุดแรก: <b>CBC + indices, PBS, reticulocyte</b>, indirect bilirubin, LDH",
+   "ยืนยัน: <b>Hb typing ± DNA analysis</b> และตรวจพ่อแม่พี่น้อง · แยกโรคด้วย Coombs, G6PD, ferritin",
+   "ผล Hb typing: β-thal major = F เด่น · β-thal/HbE = <b>E + F</b> · HbH disease = <b>A2A + H</b>",
+   "ก่อนให้เลือดประจำ: blood group, <b>extended RBC phenotype</b>, HIV/HBV/HCV · พ่อแม่เป็น trait ชนิดเดียวกัน ลูกเป็นโรค 25% ทุกครรภ์"
+  ],
+  "mnemonic": "<b>THAL</b>: Transfusion · Heredity · Appearance (หน้า/การเติบโต) · Liver–spleen แล้วปิดด้วย Hb typing",
+  "guide": "Nelson Textbook of Pediatrics 22nd ed. (2024) บท Hemoglobinopathies; Thalassaemia International Federation Guidelines for Transfusion-Dependent Thalassaemia 4th ed. (2021)",
+  "opinion": "<b>เห็นด้วยกับหัวเรื่อง thalassemia ในไฟล์ ความมั่นใจสูง</b> เพราะซีด เหลือง ตับม้ามโตในเด็กไทยเข้าที่สุด แต่ไฟล์ไม่มีรายการคำตอบ · ตอนสอบแยกหัวข้อ Hx / PE / Lab และเขียน <b>Hb typing ก่อนให้เลือด</b>ไว้บนสุดของ lab",
+  "variants": [
+   "เด็ก 5 ปี HbH disease ไข้ 39 °C Hb ลดจาก 9 เหลือ 5 → <b>acute hemolysis จากไข้</b> ลดไข้ รักษาเชื้อ และให้ PRC",
+   "ทารกบวมน้ำ ซีดมาก เสียชีวิตแรกคลอด Hb Bart's เด่น → <b>homozygous α-thalassemia 1</b>",
+   "รับเลือดมาแล้ว 15 ครั้ง ferritin 1,800 ng/mL → เริ่ม <b>iron chelation</b>",
+   "ม้ามโตถึงสะดือ ต้องให้เลือดถี่ขึ้นมาก → คิดถึง <b>hypersplenism</b> พิจารณาตัดม้าม"
+  ]
+ },
+ "MDCU73|RoA|3": {
+  "interp": "ไข้ 6 วัน ต่อมน้ำเหลืองคอ 2 cm ผื่น ผิวลอกที่ก้น รูปเห็น<b>ลิ้นแดง ปากแตก ตาแดง ฝ่ามือลอก</b> = Kawasaki disease ถามสามอย่างคือ บรรยาย ชื่อโรค และ<b>ภาวะแทรกซ้อนกับยาป้องกัน</b>",
+  "why": "โรคนี้เป็น vasculitis ของหลอดเลือดขนาดกลาง วินิจฉัยทางคลินิกจาก<b>ไข้ ≥ 5 วันร่วมกับเกณฑ์หลัก ≥ 4 ใน 5</b> คือตา ปาก ผื่น มือเท้า และต่อมน้ำเหลือง ≥ 1.5 cm การบรรยายจึงต้องไล่ครบทุกตำแหน่ง หลอดเลือดที่อันตรายที่สุดคือ coronary เพราะผนังที่อักเสบโป่งเป็น <b>coronary artery aneurysm</b> แล้วเกิดลิ่มเลือดและ MI ยาที่ลดความเสี่ยงจากราว 25% เหลือ 4% คือ <b>IVIG 2 g/kg ครั้งเดียวภายใน 10 วันแรก</b> ส่วน aspirin ใช้คู่กันแต่ลด aneurysm เองไม่ได้ · ไฟล์เขียน \"Kawasaki disease\" \"coronary artery aneurysm\" และ \"IVIG 2g/kg\"",
+  "wrong": [
+   "<b>Scarlet fever</b> มี strawberry tongue และผิวลอกเหมือนกัน แต่ตาไม่แดงและปากไม่แตก — จะถูกถ้าเป็นเด็ก 7 ปี เจ็บคอ ทอนซิลเป็นหนอง ผื่นสากแบบ <b>sandpaper</b> และไข้ลงใน 1–2 วันหลังได้ amoxicillin",
+   "<b>Adenovirus infection</b> ไข้สูงหลายวัน ตาแดง ต่อมน้ำเหลืองโตได้ แต่ตามีขี้ตาและคอมีหนอง — จะถูกถ้าเด็กมี<b>exudative conjunctivitis กับ pharyngitis</b> โดยปากไม่แตกและมือเท้าไม่บวม",
+   "<b>Measles</b> ไข้และตาแดงเหมือนกัน แต่มาพร้อมไอ น้ำมูก และผื่นไล่จากหลังหูลงล่าง — จะถูกถ้าเด็กไม่ได้วัคซีน พบ <b>Koplik spot</b> และผื่นขึ้นวันที่ 4 ของไข้",
+   "ตอบ <b>aspirin เป็นยาป้องกัน aneurysm</b> ผิดเพราะเป็นแค่ยาลดอักเสบและต้านเกล็ดเลือดที่ใช้คู่ — จะถูกถ้าเป็นการรักษาต่อหลังไข้ลง ใช้ <b>3–5 mg/kg/วัน</b> จน echo ปกติที่ 6–8 สัปดาห์"
+  ],
+  "trap": "ภาพตาในไฟล์มี<b>สะเก็ดเหลืองที่ขนตา</b> ชวนให้ตอบ bacterial conjunctivitis แต่ตาของโรคนี้ต้อง<b>แดงสองข้างไม่มีขี้ตา</b> ให้บรรยายตามที่เห็น แล้วใช้ปาก ลิ้น มือ ผื่น และไข้นานตัดสินโรคแทน",
+  "summary": [
+   "แกน: <b>ไข้ ≥ 5 วัน + ≥ 4/5</b> (ตา ปาก ผื่น มือเท้า ต่อมน้ำเหลือง ≥ 1.5 cm) = Kawasaki disease",
+   "มือเท้า: ระยะแรก<b>แดงบวม</b> แล้วลอกรอบเล็บสัปดาห์ที่ 2–3 · ผิวลอกที่ก้นมาเร็วกว่า",
+   "<b>Incomplete Kawasaki</b> คือไข้นานแต่เกณฑ์ไม่ครบ (2–3 ข้อ): ดู <b>CRP ≥ 3 mg/dL หรือ ESR ≥ 40</b> แล้วทำ lab เสริมกับ echo",
+   "IVIG <b>2 g/kg หยด 10–12 ชั่วโมง</b> ใน 10 วันแรก ลด aneurysm 25% → 4%",
+   "Aspirin ขนาดต้านอักเสบจนไข้ลง 48–72 ชั่วโมง แล้ว <b>3–5 mg/kg/วัน 6–8 สัปดาห์</b>",
+   "Echo ตอนวินิจฉัย <b>1–2 สัปดาห์ และ 4–6 สัปดาห์</b> · z-score ≥ 2.5 = aneurysm",
+   "ไข้อยู่ ≥ 36 ชั่วโมงหลัง IVIG = <b>IVIG resistance</b> · เลื่อน MMR และ varicella 11 เดือน"
+  ],
+  "mnemonic": "<b>CRASH and Burn</b>: Conjunctivitis, Rash, Adenopathy, Strawberry tongue, Hands–feet + ไข้ ≥ 5 วัน",
+  "guide": "AHA Scientific Statement: Diagnosis, Treatment, and Long-Term Management of Kawasaki Disease 2017 และ Update 2024; Nelson Textbook of Pediatrics 22nd ed. (2024)",
+  "opinion": "<b>เห็นด้วยกับคีย์ทั้งสามข้อ ความมั่นใจสูง</b> เว็บเติมแค่ aspirin และ echo · รูปเป็นภาพประกอบที่หามาเทียบ ไม่ใช่ภาพสอบจริง · ตอนสอบเขียนบรรทัดเดียวว่า <b>IVIG 2 g/kg single dose within 10 days + aspirin</b>",
+  "variants": [
+   "ทารก 5 เดือน ไข้ 8 วัน มีแค่ตาแดงกับปากแดง CRP 9 mg/dL → <b>incomplete Kawasaki</b> ทำ echo",
+   "ให้ IVIG ครบ 2 วันแล้วยังไข้ 39 °C → <b>IVIG ซ้ำ</b>หรือเพิ่ม steroid/infliximab",
+   "กำลังกิน aspirin แล้วสัมผัสอีสุกอีใส → เสี่ยง <b>Reye syndrome</b> หยุด aspirin และปรึกษา",
+   "หลัง COVID-19 4 สัปดาห์ ไข้ ปวดท้อง ช็อก ตาแดง troponin สูง → <b>MIS-C</b>"
+  ]
+ },
+ "MDCU73|RoA|4": {
+  "interp": "เด็กชายซีดเฉียบพลัน 3 วันพร้อมไข้และปัสสาวะสีโคล่า = <b>acute intravascular hemolysis</b> ให้อ่านสเมียร์ คะแนนส่วนใหญ่อยู่ที่<b>รายงานครบ RBC, WBC, platelet</b> แล้วจึงบอกชื่อโรค G6PD deficiency",
+  "why": "G6PD สร้าง NADPH ไว้คง glutathione เมื่อขาดแล้วเจอ oxidant เช่นการติดเชื้อหรือยา hemoglobin จะตกตะกอนเป็น Heinz body ม้ามกัดก้อนนี้ออกจึงเหลือ <b>bite cell</b> ส่วน <b>blister cell</b> คือ Hb ถูกดันไปข้างเดียว เม็ดเลือดที่เหลือมีขนาดและสีปกติจึงเป็น <b>normochromic normocytic</b> และมี polychromasia จากไขกระดูกเร่งสร้าง การที่ WBC ไม่มี blast และ platelet พอ ช่วยตัด leukemia, aplastic anemia และ HUS · ไฟล์เขียนคีย์ \"G6PD deficiency\" โดยคนจดเห็นแค่ normochromic normocytic และ \"ไม่เห็น bite cells เลย\"",
+  "wrong": [
+   "<b>Thalassemia</b> ซีดและเหลืองได้ แต่สเมียร์เป็น hypochromic microcytic มี target cell และซีดมานาน — จะถูกถ้าเป็นเด็กตัวเล็ก ม้ามโต <b>MCV 60 fL</b> และ Hb typing พบ E + F",
+   "<b>Autoimmune hemolytic anemia</b> ซีดเฉียบพลันและมี polychromasia เหมือนกัน แต่เซลล์เด่นคือ spherocyte — จะถูกถ้าสเมียร์มี<b>spherocyte เต็มสไลด์กับ RBC เกาะกลุ่ม</b> และ Coombs เป็นบวก",
+   "<b>Hemolytic uremic syndrome</b> ซีดเร็ว ปัสสาวะเข้มเหมือนกัน แต่ต้องมี schistocyte และเกล็ดเลือดต่ำ — จะถูกถ้าเป็นเด็กถ่ายเป็นเลือดนำมา 1 สัปดาห์ <b>platelet 40,000 และ creatinine สูง</b>",
+   "<b>Malaria</b> ไข้ ซีด ปัสสาวะดำได้ แต่ต้องเห็นเชื้อใน RBC — จะถูกถ้าเด็กเพิ่งกลับจากชายแดน ไข้หนาวสั่น และสเมียร์พบ <b>ring form หรือ gametocyte</b> ใน thick/thin film"
+  ],
+  "trap": "หา bite cell ไม่เจอแล้วเปลี่ยนโรค หรือเขียนว่าเห็น <b>Heinz body ใน Wright stain</b> ทั้งที่ต้องย้อม supravital — ให้ยึด<b>ซีดเร็ว สีและขนาดปกติ polychromasia เกล็ดเลือดพอ</b> แล้วตอบ acute hemolysis",
+  "summary": [
+   "แกน: รายงานสเมียร์ตามลำดับ <b>RBC → WBC → platelet</b> บอกจำนวน รูปร่าง เซลล์ผิดปกติ แล้วสรุป 1 ประโยค",
+   "ขนาด RBC เทียบ <b>nucleus ของ small lymphocyte</b> · วงซีดกลาง ≤ 1/3 = normochromic",
+   "G6PD: normochromic normocytic + polychromasia + <b>bite/blister cell</b> ± spherocyte",
+   "Platelet 1 ตัว/oil field ≈ 15,000–20,000/µL ดังนั้น <b>≥ 8–10 ตัว = เพียงพอ</b>",
+   "คลินิก: X-linked เด็กชาย ซีดเหลืองใน 1–3 วัน ปัสสาวะสีโคล่า หลัง<b>ติดเชื้อ ถั่วปากอ้า dapsone, primaquine</b>",
+   "G6PD assay ช่วงเฉียบพลัน<b>ปกติลวงได้</b>เพราะเหลือแต่ RBC อายุน้อยที่ enzyme สูง ตรวจซ้ำหลังหาย 2–3 เดือน",
+   "รักษา: หยุดสิ่งกระตุ้น ให้น้ำพอ ระวัง <b>AKI และ hyperkalemia</b> ให้ PRC เมื่อซีดมาก แล้วให้รายการสิ่งที่ต้องเลี่ยง"
+  ],
+  "mnemonic": "<b>\"กัดแล้วพอง\"</b> Bite + Blister = G6PD · อ่านสเมียร์ท่อง \"แดง–ขาว–เกล็ด\"",
+  "guide": "Nelson Textbook of Pediatrics 22nd ed. (2024) บท Glucose-6-Phosphate Dehydrogenase Deficiency; WHO G6PD deficiency classification 2022",
+  "opinion": "<b>เห็นด้วยกับคีย์ G6PD deficiency</b> ความมั่นใจสูงในตัวโรค ปานกลางในภาพ เพราะ<b>ไม่มีรูปสเมียร์ในไฟล์</b> คำบรรยาย เพศชาย และปัสสาวะสีโคล่าเป็นส่วนที่เว็บเติม · ตอนสอบรายงานครบ 3 series แม้หา bite cell ไม่เจอ",
+  "variants": [
+   "ทารกชาย 4 วัน TB 20 mg/dL แม่กับลูกเลือดกลุ่มเดียวกัน → ตรวจ <b>G6PD</b> และส่องไฟ พร้อมบอกแม่เรื่องยาและลูกเหม็นที่ต้องเลี่ยง",
+   "สเมียร์มี blast 70% เกล็ดเลือด 1 ตัว/oil field → <b>acute leukemia</b> ส่ง bone marrow",
+   "RBC, WBC และ platelet น้อยทั้งสาม ไม่มี blast → <b>aplastic anemia</b>",
+   "ก่อนให้ primaquine รักษา P. vivax → ตรวจ <b>G6PD ก่อนเริ่มยา</b>ทุกครั้ง"
+  ]
+ },
+ "MDCU73|RoA|5": {
+  "interp": "ทารกชาย 5 สัปดาห์ อาเจียนพุ่งไม่มีน้ำดีหลังนมทุกมื้อ เป็นมากขึ้น 1 สัปดาห์ เข้ากับ <b>infantile hypertrophic pyloric stenosis</b> ถาม DDx 3 โรค กับ<b>ประวัติและตรวจร่างกายที่ใช้แยก</b>",
+  "why": "กล้ามเนื้อ pylorus หนาตัวหลังเกิด ทางออกกระเพาะจึงค่อย ๆ ตีบ อาการเริ่ม <b>สัปดาห์ที่ 3–6</b> และพุ่งแรงขึ้นเรื่อย ๆ จุดอุดตันอยู่เหนือ ampulla of Vater จึง<b>ไม่มีน้ำดี</b> และเด็กไม่ได้ป่วยจากเชื้อจึง<b>หิวทันทีหลังอาเจียน</b> อีกสองโรคควรมาจากกลไกอื่น คือ reflux/overfeeding ที่น้ำหนักยังขึ้น และ <b>increased ICP</b> ที่ซึม กระหม่อมโป่ง สองคำถามที่แยกได้มากที่สุดจึงเป็นสีของอาเจียนกับความหิว ส่วนการตรวจคือภาวะขาดน้ำ peristalsis และ olive mass · ไฟล์มีแค่หัวเรื่อง \"Projectile vomiting\" กับคำถาม ไม่มีเฉลย",
+  "wrong": [
+   "<b>Malrotation with midgut volvulus</b> อาเจียนในทารกเหมือนกัน แต่มักมีน้ำดีและทรุดเร็ว — จะถูกเป็นอันดับหนึ่งถ้าเป็นทารก 2 สัปดาห์ <b>อาเจียนสีเขียว</b> ท้องอืด ถ่ายเป็นเลือด ต้องผ่าตัดด่วน",
+   "<b>Duodenal atresia</b> อุดตันส่วนต้นเหมือนกัน แต่เริ่มตั้งแต่วันแรกและส่วนใหญ่มีน้ำดี — จะถูกถ้าเป็นทารกแรกเกิดที่แม่มี polyhydramnios ฟิล์มเห็น <b>double bubble</b>",
+   "เขียน <b>GER กับ GERD เป็นสองโรค</b> ได้คะแนนข้อเดียวเพราะกลไกเดียวกัน — จะถูกถ้าใช้เป็นข้อเดียวในทารกที่<b>แหวะไม่พุ่ง อารมณ์ดี น้ำหนักขึ้นตามเกณฑ์</b>",
+   "<b>Congenital adrenal hyperplasia แบบ salt-wasting</b> อาเจียนและน้ำหนักลดคล้ายกัน แต่เกลือแร่ตรงข้าม — จะถูกถ้าทารก 2 สัปดาห์ช็อก <b>Na ต่ำ K สูง acidosis</b> และผิวอวัยวะเพศคล้ำ"
+  ],
+  "trap": "สองจุดที่หลุดบ่อยคือไม่ใส่ <b>increased ICP</b> ใน DDx และเขียนตรวจท้องโดยไม่วัด<b>รอบศีรษะกับกระหม่อม</b> อีกจุดคือคิดว่าคลำ olive ไม่ได้แปลว่าไม่ใช่ HPS ทั้งที่ปัจจุบันคลำได้น้อยลงมาก",
+  "summary": [
+   "แกน: ทารกชาย 3–6 สัปดาห์ <b>อาเจียนพุ่ง ไม่มีน้ำดี แล้วยังหิว</b> = HPS จนกว่าจะพิสูจน์เป็นอื่น",
+   "DDx 3 กลไก: อุดตัน (<b>HPS</b>) · reflux/overfeeding · <b>increased ICP</b> (hydrocephalus, meningitis, เลือดออกในสมอง)",
+   "ถาม: สี ความหิว ปริมาณนมและวิธีชง <b>จำนวนปัสสาวะ น้ำหนักแรกเกิด</b> ไข้ ซึม ชัก ได้ macrolide ครอบครัว",
+   "ตรวจ: hydration, <b>gastric peristalsis ซ้ายไปขวา</b>, olive mass ตอนท้องว่าง, รอบศีรษะ, genitalia",
+   "Lab: <b>hypochloremic hypokalemic metabolic alkalosis</b> + paradoxical aciduria",
+   "Ultrasound: กล้ามเนื้อหนา <b>≥ 3 mm</b> ยาว <b>≥ 15 mm</b>",
+   "รักษา: แก้น้ำและเกลือแร่ให้เข้าที่<b>ก่อน</b> แล้วจึงทำ <b>Ramstedt pyloromyotomy</b>"
+  ],
+  "mnemonic": "<b>\"พุ่ง–หิว–ลูกมะกอก\"</b> = HPS · \"พุ่ง–เขียว\" = volvulus · \"พุ่ง–โป่ง\" = ICP",
+  "guide": "Nelson Textbook of Pediatrics 22nd ed. (2024) บท Pyloric Stenosis and Other Congenital Anomalies of the Stomach; Schwartz's Principles of Surgery 11th ed. (2019) บท Pediatric Surgery",
+  "opinion": "<b>ไฟล์ไม่มีคีย์</b>และไม่ได้จดอายุ เว็บเติมทารกชาย 5 สัปดาห์ให้เข้ากับคำว่า projectile · <b>ความมั่นใจสูงสำหรับ HPS</b> ปานกลางสำหรับอีกสองโรคเพราะเลือกได้หลายแบบ · ตอนสอบเลือก 3 โรคจากคนละกลไก",
+  "variants": [
+   "HPS, Cl 85, HCO3 36 mEq/L ศัลยแพทย์ถามเวลาผ่า → <b>แก้ alkalosis ก่อน</b> เพราะเสี่ยงหยุดหายใจหลังดมยา",
+   "ทารก 2 เดือน อาเจียนพุ่ง ซึม retinal hemorrhage → <b>abusive head trauma</b> ทำ CT brain",
+   "ทารกกินนม 220 mL/kg/วัน แหวะ น้ำหนักขึ้นวันละ 45 g → <b>overfeeding</b> ลดปริมาณนม",
+   "ทารก 10 วัน ได้ erythromycin รักษา pertussis → เฝ้าระวัง <b>HPS</b>"
+  ]
+ },
+ "MDCU73|RoA|6": {
+  "interp": "เด็ก 7 ปีใจสั่นทันที 1 ชั่วโมง PR 190 strip เป็น <b>regular narrow QRS ไม่เห็น P นำ</b> รู้ตัวดี BP ปกติ = stable SVT ถามชื่อโรคกับการรักษา คะแนนมากสุดอยู่ที่<b>วิธีฉีด adenosine</b>",
+  "why": "SVT ในเด็กส่วนใหญ่เป็นวงจร re-entry ที่ใช้ AV node จึง<b>เริ่มและหยุดทันที R–R คงที่</b> และไม่มี P หัวตั้งนำ QRS ต่างจาก sinus tachycardia ที่ค่อย ๆ เร็วและอัตราแกว่ง คลื่นนูนก่อน QRS ใน strip คือ T wave ของ beat ก่อนหน้า ไม่ใช่ P เมื่อระบบไหลเวียนคงที่เริ่มที่ <b>vagal maneuver</b> แล้วให้ adenosine ซึ่งปิด AV node ชั่วคราวเพื่อตัดวงจร ยามี half-life ไม่ถึง 10 วินาที จึงต้องใช้<b>เส้นใหญ่ใกล้หัวใจ push ใน 1–2 วินาที แล้ว NSS flush ทันที</b> · ไฟล์เขียน \"Supraventricular tachycardia\" และ \"Adenosine IV\"",
+  "wrong": [
+   "<b>Sinus tachycardia</b> narrow และเร็วเหมือนกัน แต่มี P นำทุก QRS และอัตราแกว่งตามกิจกรรม — จะถูกถ้าเป็นเด็ก 7 ปีไข้ 40 °C ขาดน้ำ HR 160 <b>ลดลงเมื่อไข้ลงและได้สารน้ำ</b>",
+   "<b>Ventricular tachycardia</b> เร็วและสม่ำเสมอเหมือนกัน แต่ QRS กว้าง — จะถูกถ้าเป็นเด็กหลังผ่าตัด tetralogy of Fallot ที่ <b>QRS &gt; 0.09 วินาที มี AV dissociation</b>",
+   "<b>Defibrillation</b> ไม่ใช้กับจังหวะที่มีชีพจรเพราะช็อกตรง T wave แล้วเกิด VF ได้ — จะถูกถ้าเป็น <b>VF หรือ pulseless VT</b> ใช้ 2 J/kg แล้วกดหน้าอกต่อทันที",
+   "<b>Verapamil IV</b> กด AV node ได้แต่เสี่ยงความดันตกและหัวใจหยุดในทารก — จะถูกถ้าเป็นการใช้โดย<b>หมอหัวใจเด็กในเด็กโต</b> หัวใจบีบตัวดี ไม่มี WPW และดื้อ adenosine"
+  ],
+  "trap": "เขียนแค่ \"adenosine IV\" ไม่ได้คะแนนส่วนวิธีให้ ต้องมี <b>0.1 mg/kg (สูงสุด 6 mg) rapid push + flush</b> และต้องประเมินก่อนว่า unstable ไหม เพราะถ้าช็อกหรือซึมต้องไป <b>synchronized cardioversion</b> ไม่รอยา",
+  "summary": [
+   "แกน: <b>narrow regular tachycardia ไม่มี P นำ เริ่มทันที</b> = SVT",
+   "เกณฑ์อัตรา: <b>ทารก ≥ 220 เด็ก ≥ 180/min</b> · QRS แคบ ≤ 0.09 วินาที",
+   "Stable ขั้น 1: <b>vagal maneuver</b> เด็กโตเป่า syringe ทารกประคบน้ำแข็งที่หน้า ห้ามกดลูกตา",
+   "Stable ขั้น 2: <b>adenosine 0.1 mg/kg (สูงสุด 6 mg)</b> ไม่หายให้ 0.2 mg/kg (สูงสุด 12 mg)",
+   "วิธีให้: เส้นที่ข้อพับแขน, 3-way stopcock, push 1–2 วินาที, <b>NSS flush 5–10 mL ทันที</b>, บันทึก EKG ตลอด",
+   "Unstable: <b>synchronized cardioversion 0.5–1 J/kg</b> เพิ่มเป็น 2 J/kg",
+   "หลังกลับเป็น sinus: 12-lead หา <b>delta wave (WPW)</b>, echo, ส่งหมอหัวใจเด็ก และสอน vagal maneuver ที่บ้าน"
+  ],
+  "mnemonic": "<b>\"แคบ–เรียบ–ไร้ P\"</b> = SVT แล้ว \"เบ่ง–ดัน–ล้าง\" (Valsalva, push, flush)",
+  "guide": "AHA Pediatric Advanced Life Support (PALS) Guidelines 2020 และ 2025; Nelson Textbook of Pediatrics 22nd ed. (2024) บท Disturbances of Rate and Rhythm of the Heart",
+  "opinion": "<b>เห็นด้วยกับคีย์ทั้งสองข้อ ความมั่นใจสูง</b> เว็บเติม vagal maneuver ขนาดยา และวิธีฉีด · รูปเป็นภาพประกอบ วัดได้ราว 280/min เร็วกว่าโจทย์ ให้<b>ยึดชีพจร 190/min</b> · ตอนสอบเขียนขนาดและคำว่า rapid push + flush ให้ครบ",
+  "variants": [
+   "ทารก 3 สัปดาห์ HR 270 ซึม มือเท้าเย็น BP ต่ำ → <b>synchronized cardioversion</b> ทันที",
+   "หลังหายจาก SVT พบ PR สั้นและ delta wave → <b>WPW syndrome</b> เลี่ยง digoxin และ verapamil",
+   "ฉีด adenosine แล้วเห็น flutter wave รูปฟันเลื่อย → <b>atrial flutter</b> ปรึกษาหมอหัวใจ",
+   "เด็กเป็น asthma ที่กำลังหอบ มี SVT → ระวัง <b>bronchospasm จาก adenosine</b>"
+  ]
+ }
+}

@@ -1,0 +1,147 @@
+{
+ "MDCU67|RoB|Kan 4": {
+  "interp": "เด็ก 3 ปี <b>ไข้สูง ซึม ชัก Brudzinski บวก</b> ไม่มี focal deficit = acute meningitis สงสัย bacterial ถามโรค เหตุผล และการตรวจ คะแนนก้อนใหญ่อยู่ที่ <b>LP พร้อมแจกรายการ CSF</b> และเลือดที่เจาะคู่กัน",
+  "why": "เหตุผลต้องมีสามกลุ่ม คือไข้บอกการติดเชื้อ <b>ซึมกับชัก</b>บอกว่าสมองถูกรบกวน และ <b>Brudzinski</b> บอกว่าเยื่อหุ้มอักเสบ เพราะการก้มคอดึงรากประสาทที่อักเสบ เด็กจึงงอเข่าหนี อาการแยก bacterial จาก viral ไม่ได้ จึงต้องใช้ CSF โดยเฉพาะ <b>glucose เทียบเลือด</b> ซึ่งต้องเจาะน้ำตาลพร้อมกัน เด็กไม่มี focal sign หรือ papilledema จึงทำ LP ได้โดยไม่ต้อง CT และให้ยา<b>ไม่รอผล</b> เพราะช้าแล้วตายและหูหนวกมากขึ้น · ไฟล์เขียน Meningitis เหตุผล <b>\"neurological signs + sign of meningeal irritation\"</b> และส่ง LP, CBC, H/C ×2, PT, PTT, e'lyte, BUN, Cr, blood glucose",
+  "wrong": [
+   "<b>Febrile seizure</b> ไข้กับชักในวัยเดียวกัน แต่ต้องกลับมารู้ตัวดีและไม่มี meningeal sign — จะถูกถ้าเด็ก<b>ตื่นเล่นได้ภายใน 1 ชั่วโมงหลังชัก</b> คอไม่แข็ง เห็นแหล่งไข้ชัด",
+   "<b>Viral encephalitis</b> ซึมและชักเด่นกว่าคอแข็ง — จะถูกถ้าเด็ก<b>พฤติกรรมเปลี่ยน ชักเฉพาะที่</b> CSF lymphocyte เด่น glucose ปกติ PCR HSV หรือ JE IgM บวก",
+   "<b>Tuberculous meningitis</b> มาช้าเป็นสัปดาห์และมักมี cranial nerve palsy — จะถูกถ้าเด็กไข้ 3 สัปดาห์ น้ำหนักลด <b>CN VI palsy, hydrocephalus</b> CSF lymphocyte เด่น glucose ต่ำ",
+   "ส่ง <b>CT brain ก่อน LP ทุกราย</b> ทำให้ยาช้าไปหลายชั่วโมง — จะถูกถ้ามี<b>focal deficit, papilledema, GCS ต่ำมาก</b> ภูมิบกพร่อง หรือใส่ VP shunt และให้ยาก่อนส่ง CT"
+  ],
+  "trap": "เขียนคำว่า LP คำเดียว หรือแจกแล้วลืม <b>protein กับ glucose</b> ซึ่งในคีย์ก็ไม่ได้เขียน — เขียนเป็นชุด <b>\"cell count/diff, protein, glucose, Gram stain, culture + blood glucose\"</b> และบอกว่าให้ยาทันทีหลังเจาะเลือด",
+  "summary": [
+   "แกน: ไข้สูง + ซึม/ชัก + <b>Brudzinski หรือ neck stiffness</b> = meningitis คิด bacterial ก่อน",
+   "เชื้อหลังอายุ 1 เดือน: <b>S. pneumoniae, N. meningitidis, Hib</b> · แรกเกิด: GBS, E. coli, Listeria",
+   "Bacterial CSF: <b>WBC &gt; 1,000 PMN เด่น, protein &gt; 100, glucose &lt; 40 หรือ ratio &lt; 0.4</b>",
+   "Viral CSF: WBC &lt; 500 <b>lymphocyte เด่น glucose ปกติ</b>",
+   "ยา: <b>ceftriaxone 100 mg/kg/วัน + vancomycin 60 mg/kg/วัน</b> · dexamethasone 0.15 mg/kg ก่อนหรือพร้อมโดสแรก",
+   "ระยะเวลา: meningococcus 7 วัน · Hib 7–10 วัน · <b>pneumococcus 10–14 วัน</b>",
+   "เฝ้าภาวะแทรกซ้อน: <b>SIADH, ชัก, subdural effusion</b> · ตรวจการได้ยินก่อนกลับบ้าน"
+  ],
+  "mnemonic": "<b>\"ไข้ – สมอง – คอ\"</b> แล้ว \"หลัง – เลือด – น้ำตาล – ยา\"",
+  "guide": "IDSA Practice Guidelines for the Management of Bacterial Meningitis 2004; Nelson Textbook of Pediatrics 22nd ed. (2024) บท Central Nervous System Infections",
+  "opinion": "<b>เห็นด้วยกับคีย์ทั้งสามข้อ ความมั่นใจสูง</b> · คีย์เขียนแค่ meningitis เว็บเติม suspected bacterial เพราะไข้สูงและเร็ว และเติม <b>protein กับ glucose ใน CSF</b> ซึ่งคีย์ไม่มีแต่เป็นตัวแยก viral",
+  "variants": [
+   "เด็ก meningitis วันที่ 3 Na 122 ปัสสาวะเข้ม ไม่บวม → <b>SIADH</b> จำกัดน้ำ ชักให้ 3% NaCl",
+   "ให้ยาครบ 5 วัน ไข้กลับมา รอบศีรษะโตขึ้น → <b>subdural effusion/empyema</b> ทำ ultrasound หรือ CT",
+   "เพื่อนร่วมห้องของผู้ป่วย N. meningitidis ไม่มีอาการ → <b>rifampin หรือ ceftriaxone</b> ป้องกัน",
+   "ทารก 10 วัน ไข้ ซึม กระหม่อมโป่ง → <b>ampicillin + cefotaxime</b> หลังเก็บเลือดและ CSF"
+  ]
+ },
+ "MDCU67|RoB|Kan 5": {
+  "interp": "เด็กหญิง 7 ปี <b>gross hematuria กับบวม</b> 3 วัน ไม่แสบขัด = acute nephritic syndrome ถามโรค สิ่งที่ต้องหาในประวัติและตรวจร่างกาย แล้วแล็บ<b>พร้อมทิศทางผล</b> ซึ่งต้องใส่ลูกศรขึ้นลงทุกตัว",
+  "why": "เลือดกับบวมพร้อมกันบอกว่าโรคอยู่ที่ glomerulus เพราะผนังรั่วและ GFR ลดจนเกลือน้ำคั่ง ในเด็กวัยเรียนสาเหตุอันดับหนึ่งคือ <b>APSGN</b> การซักจึงตามหา strep คือเจ็บคอ 1–2 สัปดาห์หรือแผลผิวหนัง 3–6 สัปดาห์ก่อน และตรวจคอ ทอนซิล รอยแผล แต่สิ่งแรกที่ต้องทำคือ<b>วัด BP</b> ซึ่งคีย์ไม่ได้เขียน แล็บต้องบอกทิศ <b>ASO และ anti-DNase B สูง C3 ต่ำ</b>โดย C4 ปกติ เพราะ complement ถูกใช้ทาง alternative pathway · ไฟล์เขียน <b>\"PSGN, AGN?\"</b> ให้หา skin lesion, injected pharynx, enlarged tonsils และ \"ASO titer (↑), Anti-DNase B titer (↑), C3 level (↓)\"",
+  "wrong": [
+   "เขียนแค่ <b>AGN</b> ซึ่งเป็นชื่อกลุ่มอาการ ไม่ใช่สาเหตุ — จะถูกถ้าข้อมูลมีแค่<b>RBC cast กับ BP สูงโดยยังไม่มีเบาะแส</b> แล้วเขียนต่อว่ากำลังหาสาเหตุด้วย C3 และ ANA",
+   "<b>Hemorrhagic cystitis</b> ปัสสาวะแดงสดได้ แต่แสบขัด บ่อย และไม่บวม — จะถูกถ้าเด็ก<b>ปวดหน่วงท้องน้อย ปัสสาวะมีลิ่มเลือด</b> หลังติด adenovirus หรือได้ cyclophosphamide",
+   "<b>Wilms tumor</b> ปัสสาวะเป็นเลือดและ BP สูงได้ แต่คลำก้อนได้และไม่บวม — จะถูกถ้าเป็นเด็ก 3 ปี แม่<b>คลำก้อนเรียบข้างเดียวไม่ข้ามกลางตัว</b>ตอนอาบน้ำ",
+   "<b>IgA vasculitis nephritis</b> ให้ hematuria กับบวมได้ และ C3 ปกติ — จะถูกถ้ามี<b>ผื่น purpura ที่ก้นและขา ปวดท้อง ปวดข้อเท้า</b>มาก่อน 2 สัปดาห์"
+  ],
+  "trap": "บอกชื่อแล็บแต่<b>ไม่บอกทิศทาง</b> หรือเขียน C3 สูง — ใส่ลูกศรทุกตัว · ตรวจร่างกายตามคีย์อย่างเดียวจะได้แค่คอกับผิวหนัง ให้ขึ้นต้นด้วย <b>BP, น้ำหนัก, บวม, ปอด</b> แล้วจึงหาหลักฐาน strep",
+  "summary": [
+   "แกน: gross hematuria + edema ในเด็กวัยเรียน = <b>acute nephritic syndrome → APSGN</b>",
+   "เขียนว่า <b>\"acute glomerulonephritis, most likely post-streptococcal\"</b> ครอบทั้งสองคำในคีย์",
+   "Nephritic เทียบ nephrotic: <b>เลือด/BP สูง/ปัสสาวะน้อย</b> เทียบ protein 3–4+/albumin ต่ำ/ไขมันสูง",
+   "ทิศทางแล็บ: <b>ASO ↑ · anti-DNase B ↑ · C3 ↓ · C4 ปกติ</b> · Cr และ K อาจ ↑ · HCO<sub>3</sub> ↓",
+   "C3 ต่ำพบใน: <b>APSGN, C3 glomerulopathy, lupus, shunt nephritis, endocarditis</b>",
+   "รับไว้เมื่อ: <b>BP สูง ปัสสาวะน้อย น้ำเกิน Cr สูง</b> · ชั่งน้ำหนักและวัด I/O ทุกวัน",
+   "รักษา: จำกัดเกลือและน้ำ, furosemide 1 mg/kg, ยาลด BP, <b>penicillin V 10 วัน</b> · ไม่ให้ steroid ประจำ"
+  ],
+  "mnemonic": "<b>\"A–D ขึ้น C ลง\"</b> (ASO, anti-DNase B สูง · C3 ต่ำ)",
+  "guide": "KDIGO 2021 Clinical Practice Guideline for the Management of Glomerular Diseases; Nelson Textbook of Pediatrics 22nd ed. (2024) บท Glomerulonephritis Associated With Infections",
+  "opinion": "<b>เห็นด้วยกับคีย์ PSGN ความมั่นใจสูง</b> ส่วน \"AGN?\" เป็นชื่อกลุ่มอาการ ไม่ผิดแต่ไม่พอ · เว็บเติม <b>BP, UA และ BUN/Cr</b> ซึ่งคีย์ไม่ได้เขียน อายุ เพศ และระยะเวลาเว็บก็เติม",
+  "variants": [
+   "พี่น้องของผู้ป่วย APSGN มีแผลตุ่มหนองที่ขา → รักษา <b>impetigo</b> และตรวจ UA",
+   "เด็กใส่ VP shunt ไข้ต่ำนาน hematuria C3 ต่ำ → <b>shunt nephritis</b> เพาะเชื้อแล้วเอา shunt ออก",
+   "เด็กปัสสาวะแดง dipstick blood ลบ ไม่มี RBC กินแก้วมังกรแดง → <b>สีจากอาหาร</b> ไม่ต้องตรวจต่อ",
+   "เด็ก 9 ปี ปวดเอวร้าวลงขาหนีบ hematuria → <b>urolithiasis</b> ทำ ultrasound และตรวจ urine calcium"
+  ]
+ },
+ "MDCU67|RoC|Kan 1": {
+  "interp": "ทารกครบกำหนดผ่าคลอดก่อนเจ็บครรภ์ RR 75 หอบไม่หนัก ฟิล์ม<b>ปอดโป่งและเส้นแผ่จากขั้วปอด</b> = TTNB ถามอ่านฟิล์มกับโรค คะแนนอยู่ที่บรรยาย <b>hyperaeration, perihilar streakiness, น้ำใน fissure</b>",
+  "why": "การเจ็บครรภ์และ catecholamine เปิดช่อง <b>ENaC</b> ให้ดูดน้ำออกจากถุงลม ผ่าคลอดก่อนเจ็บครรภ์จึงมีน้ำค้างในปอด น้ำคั่งใน<b>น้ำเหลืองและหลอดเลือดดำรอบขั้วปอด</b>เห็นเป็นเส้นแผ่ออก ค้างใน fissure และช่องเยื่อหุ้มปอด ลมที่ถูกกักในหลอดลมเล็กทำให้<b>ปอดโป่ง</b> หัวใจดูโตเล็กน้อยชั่วคราว ทั้งหมดหายใน 24–72 ชั่วโมงเมื่อน้ำถูกดูดหมด แต่ระยะแรกแยกจาก sepsis ไม่ได้ จึงต้องเฝ้าดู · ไฟล์เขียน <b>\"hyperaeration, bilateral perihilar streakiness, small amount of pleural effusion, mild cardiomegaly\"</b> และ TTNB",
+  "wrong": [
+   "<b>RDS</b> หายใจลำบากแรกคลอดเหมือนกัน แต่ปอดเล็กและขุ่นทั่ว — จะถูกถ้าเป็นทารก <b>30 สัปดาห์ grunting</b> ฟิล์ม ground-glass มี air bronchogram ใช้ออกซิเจนเพิ่มขึ้นเรื่อย ๆ",
+   "<b>Neonatal pneumonia/sepsis</b> ฟิล์มมีเส้นและน้ำได้เหมือนกัน — จะถูกถ้าแม่มีไข้หรือน้ำเดินนาน ทารก<b>ซึม อุณหภูมิไม่คงที่ CRP สูง</b> และไม่ดีขึ้นใน 48 ชั่วโมง",
+   "<b>Meconium aspiration syndrome</b> ปอดโป่งเหมือนกัน แต่เป็นปื้นหยาบ — จะถูกถ้าทารก<b>เกินกำหนด น้ำคร่ำเขียวข้น</b> หอบหนัก และเสี่ยง PPHN กับ pneumothorax",
+   "<b>TAPVR แบบอุดกั้น</b> เห็นหลอดเลือดดำคั่งแต่หัวใจไม่โต — จะถูกถ้าทารก<b>เขียวมาก SpO<sub>2</sub> 70% ให้ออกซิเจนแล้วไม่ขึ้น</b> ปอดขุ่นไม่หาย ต้อง echo ด่วน"
+  ],
+  "trap": "บรรยายว่า \"infiltration ทั้งสองข้าง\" แล้วพลาดคำเฉพาะสองคำ คือ<b>แผ่จาก hilum</b> และ<b>น้ำใน fissure</b> · เขียนว่าหายเองแล้วจบ โดยไม่บอกว่าต้องแยก sepsis และ<b>กลับมาประเมินถ้าเกิน 72 ชั่วโมง</b>",
+  "summary": [
+   "แกน: ครบหรือใกล้ครบกำหนด + ผ่าคลอดก่อนเจ็บครรภ์ + <b>หายใจเร็วแต่ใช้ออกซิเจนน้อย</b> = TTNB",
+   "Film: <b>hyperaeration · perihilar streakiness · น้ำใน fissure</b> · หัวใจโตเล็กน้อย",
+   "RDS เทียบ TTNB: <b>ปอดเล็ก</b> เทียบ<b>ปอดโป่ง</b> · preterm เทียบ term · แย่ลงเทียบดีขึ้นใน 1–3 วัน",
+   "เสี่ยง: late preterm, แม่เบาหวานหรือหอบหืด, ตัวโต, เพศชาย, <b>elective C-section ก่อน 39 สัปดาห์</b>",
+   "ดูแล: ออกซิเจนหรือ <b>nasal CPAP</b> คุมอุณหภูมิ RR เกิน 60–80 ให้นมทาง OG tube หรือ IV fluid",
+   "<b>ไม่ให้ furosemide</b> · ให้ ampicillin + gentamicin เมื่อมีความเสี่ยงติดเชื้อหรือไม่ดีขึ้น",
+   "ป้องกัน: เลื่อนผ่าคลอดที่ไม่เร่งด่วนไปที่ <b>≥ 39 สัปดาห์</b>"
+  ],
+  "mnemonic": "TTNB = <b>\"ท้องแก่ ผ่าคลอด ปอดเปียก หายใน 3 วัน\"</b>",
+  "guide": "Cloherty and Stark's Manual of Neonatal Care 9th ed. (2023) บท Transient Tachypnea of the Newborn; Nelson Textbook of Pediatrics 22nd ed. (2024)",
+  "opinion": "<b>เห็นด้วยกับคีย์ ความมั่นใจสูงเรื่องโรค</b> แต่ปานกลางว่าเห็น pleural effusion กับหัวใจโตในภาพนี้ · <b>ภาพมาจากสไลด์เรียน ไม่ใช่ film ข้อสอบ</b> · ยังควรเขียนครบสี่คำตามคีย์",
+  "variants": [
+   "TTNB ชั่วโมงที่ 20 RR 52 ไม่มี retraction SpO<sub>2</sub> 97% room air → <b>เริ่มกินนมทางปาก</b>",
+   "ทารกหอบ SpO<sub>2</sub> มือขวา 96% เท้า 82% → <b>PPHN หรือ critical coarctation</b> ทำ echo",
+   "หายใจเร็ว 75 เกิน 5 วัน ฟังปอดปกติ ตับโต murmur → <b>congenital heart disease</b>",
+   "ทารกครบกำหนด หอบเฉียบพลันหลังร้องแรง อกขวาโป่ง เสียงเบา → <b>spontaneous pneumothorax</b>"
+  ]
+ },
+ "MDCU67|RoC|Kan 2": {
+  "interp": "เด็ก 6 ปีวัคซีนไม่ครบ มี<b>แผ่นเยื่อเทาติดแน่นลามถึง soft palate</b> และ Gram stain เป็นแท่งม่วงทำมุมกัน = diphtheria คะแนนก้อนใหญ่อยู่ที่ภาษาอ่าน <b>gram-positive rod, club shape, Chinese letter</b>",
+  "why": "Corynebacterium แบ่งตัวแบบหักพับ เซลล์ลูกยังติดกันจึงเรียงเป็นมุม V และ L แบบ <b>Chinese letter</b> ปลายป่องมาจาก metachromatic granules จึงเป็น <b>club shape</b> toxin หยุดการสร้างโปรตีนทำให้เยื่อบุตายรวมกับ fibrin เป็นแผ่นติดแน่น เขี่ยแล้วเลือดออก Gram stain แยกจาก diphtheroid ประจำถิ่นไม่ได้ ต้องอาศัยภาพในคอและเพาะเชื้อกับ <b>Elek test</b> แต่การรักษาไม่รอผล เพราะ <b>antitoxin จับได้เฉพาะ toxin ที่ยังไม่เข้าเซลล์</b> · ไฟล์ลายมือเขียน <b>\"pleomorphic gram +ve rod with club shape, Chinese letter\"</b> และ Diphtheria",
+  "wrong": [
+   "<b>GAS tonsillopharyngitis</b> exudate อยู่บนทอนซิลและเช็ดออกง่าย — จะถูกถ้าเด็กไข้สูง ต่อมน้ำเหลืองหน้าคอเจ็บ และ Gram stain เป็น<b>gram-positive cocci in chains</b>",
+   "<b>Infectious mononucleosis</b> มีแผ่นขาวบนทอนซิลเหมือนกัน แต่ไม่ลามเพดานและไม่ติดแน่น — จะถูกถ้าเป็นวัยรุ่น <b>ม้ามโต ต่อมหลังคอโต atypical lymphocyte</b> วัคซีนครบ",
+   "<b>Oral candidiasis</b> ปื้นขาวขูดแล้วแดงได้ แต่เชื้อเป็นยีสต์ — จะถูกถ้าเป็นทารกหรือเด็กพ่น steroid Gram stain เห็น<b>budding yeast กับ pseudohyphae</b> ตัวใหญ่ติดสีม่วง",
+   "อ่านว่า <b>Bacillus หรือ Clostridium</b> เพราะเป็นแท่งม่วงเหมือนกัน — จะถูกถ้าแท่ง<b>ใหญ่ ปลายตัดตรง เรียงเป็นสายหรือเห็นช่องสปอร์ใส</b> ไม่ทำมุมกัน"
+  ],
+  "trap": "อ่านแค่ <b>gram-positive rod</b> แล้วหยุด เสียครึ่งคะแนน · ถ้าถูกถามรักษาต่อ ตอบ penicillin อย่างเดียวก็พลาด เพราะยาฆ่าเชื้อ<b>ไม่ได้ลบ toxin ที่ปล่อยแล้ว</b> ให้เขียน <b>antitoxin นำหน้า</b>เสมอ",
+  "summary": [
+   "แกน: แผ่นเยื่อเทาติดแน่น + วัคซีนไม่ครบ + <b>gram-positive rod ปลายป่องทำมุมกัน</b> = diphtheria",
+   "ลำดับอ่าน Gram: <b>สี → รูปร่าง → ลักษณะพิเศษ → การเรียงตัว → สปอร์</b>",
+   "ยืนยัน: Löffler หรือ <b>tellurite medium</b> แล้วตรวจ toxin ด้วย Elek test หรือ tox PCR",
+   "รักษา: <b>diphtheria antitoxin</b> พร้อมเตรียม epinephrine + azithromycin/erythromycin หรือ penicillin <b>14 วัน</b>",
+   "แทรกซ้อน: อุดกั้นทางเดินหายใจ (bull neck), <b>myocarditis สัปดาห์ที่ 1–2</b>, palatal palsy แล้ว polyneuropathy",
+   "แยกผู้ป่วยแบบ <b>droplet</b> จนเพาะเชื้อลบ 2 ครั้งห่างกัน ≥ 24 ชั่วโมงหลังหยุดยา · รายงานโรคทันที",
+   "ผู้สัมผัส: เพาะเชื้อ <b>ให้ macrolide หรือ benzathine penicillin</b> กระตุ้นวัคซีน และเฝ้าดู 7 วัน"
+  ],
+  "mnemonic": "<b>\"กระบองจีนสีม่วง เกาะคอสีเทา เอา antitoxin ก่อน\"</b>",
+  "guide": "AAP Red Book 2024–2027 บท Diphtheria; WHO Clinical Management of Diphtheria Guideline 2024; Nelson Textbook of Pediatrics 22nd ed. (2024)",
+  "opinion": "<b>เห็นด้วยกับคีย์ทั้งสองข้อ ความมั่นใจสูง</b> ภาพ Gram stain เห็นแท่งม่วงทำมุมและปลายป่องชัด · <b>รูปในคอไม่ได้ลงเว็บ</b> จึงบรรยายแทน การรักษาเว็บเติม · WHO 2024 <b>ไม่ให้ทดสอบการแพ้เป็นประจำ</b>และเลือก macrolide ก่อน ตอนสอบเขียนว่าเตรียมรับ anaphylaxis",
+  "variants": [
+   "Diphtheria วันที่ 8 เหนื่อย HR 40 EKG complete heart block → <b>diphtheritic myocarditis</b> ใส่ pacing และเข้า ICU",
+   "หายแล้ว 4 สัปดาห์ เสียงขึ้นจมูก สำลักน้ำออกจมูก → <b>palatal palsy จาก toxin</b>",
+   "คอบวมใหญ่ stridor หายใจเสียงดัง → <b>เปิดทางเดินหายใจก่อน</b> แล้วให้ antitoxin",
+   "เด็ก 5 ปี วัคซีนไม่เคยได้เลย อยู่บ้านเดียวกับผู้ป่วย → ให้ยาป้องกันและ<b>เริ่ม DTwP/Td ตามวัย</b>"
+  ]
+ },
+ "MDCU66|RoA|Kan 1": {
+  "interp": "ถามวิธีดูว่าฟิล์มอก<b>ถ่ายเอียงหรือไม่</b> แล้วให้บอกจากภาพว่า<b>ข้างไหนลง</b> คะแนนก้อนใหญ่อยู่ที่จุดเทียบหัว clavicle กับ spinous process และแปลทิศจากซีกอกที่กว้างกว่าได้ถูก",
+  "why": "Clavicle กับ sternum อยู่ด้านหน้า ส่วน <b>spinous process</b> อยู่ด้านหลัง ตัวหมุนเมื่อไร สองกลุ่มนี้จะเคลื่อนจากกันในภาพ จึงใช้ระยะห่างเป็นตัวบอก ถ่ายตรงต้องห่างเท่ากันสองข้าง ในทารก clavicle มักเห็นไม่ชัด จึงใช้<b>ความกว้างซีกอกและความยาว anterior rib</b> แทน ท่านอนหงายข้างที่หมุนไปจะแผ่กว้างและอยู่ติดเตียง ภาพนี้ซีกขวากว้างกว่าและหัวใจค่อนไปขวา จึง<b>ขวาลง ซ้ายยกขึ้น</b> · ไฟล์จดเพียง <b>\"มีวิธีการดูอย่างไรว่าถ่ายเอียงหรือไม่\"</b> และ \"ในรูปเอียงข้างไหนลง\" ไม่มีเฉลยในไฟล์",
+  "wrong": [
+   "อ่านว่า <b>mediastinal shift ไปขวา</b> จากฟิล์มที่เอียง — จะถูกถ้า<b>หัว clavicle ห่างจาก spinous process เท่ากัน</b> แต่ trachea กับหัวใจยังเลื่อน เช่น ปอดขวาแฟบ",
+   "ตอบว่า<b>ข้างซ้ายลง</b> เพราะสลับซ้ายขวาของภาพกับผู้ป่วย — จะถูกถ้า<b>ซีกอกซ้ายกว้างกว่า หัวใจเลื่อนซ้าย</b> และหัว clavicle ซ้ายห่าง spinous process มากกว่า",
+   "ใช้ <b>ระดับกะบังลมสองข้าง</b>ตัดสินว่าเอียง ซึ่งข้างขวาสูงกว่าอยู่แล้วเพราะตับ — จะถูกถ้าเป็นทารกคลอดติดไหล่ที่<b>กะบังลมขวายกสูงเกินปกติ</b> ซึ่งบอก phrenic nerve palsy ไม่ใช่ rotation",
+   "นับ<b>จำนวนซี่โครงเหนือกะบังลม</b>เพื่อบอกว่าเอียง — จะถูกถ้าเป็นฟิล์มที่<b>ปอดขุ่นเพราะหายใจเข้าไม่พอ</b> ทารกควรเห็นซี่โครงหลังราว 8 ซี่ เด็กโต 9–10 ซี่"
+  ],
+  "trap": "รู้หลัก clavicle แต่ไปต่อไม่ได้เมื่อ<b>ภาพทารกไม่เห็นหัว clavicle</b> — เตรียมจุดเทียบสำรองคือความกว้างซีกอก · โจทย์ถามข้าง<b>ลง</b> จึงตอบข้างเดียวกับที่หมุนไป และเขียนอีกข้างว่ายกขึ้นกำกับไว้",
+  "summary": [
+   "แกน: ถ่ายตรง = <b>หัว clavicle สองข้างห่าง spinous process เท่ากัน</b> และซีกอกกว้างเท่ากัน",
+   "จุดเทียบ 4 จุด: <b>clavicle–spinous process · ความกว้างซีกอก · anterior rib · sternum/หัวใจกับ spine</b>",
+   "ท่านอนหงาย: <b>ซีกอกกว้างกว่า = หมุนไปข้างนั้น = ข้างนั้นลง</b> อีกข้างยกขึ้น",
+   "คุณภาพฟิล์มดูครบ: <b>ท่าถ่าย · rotation · inspiration · penetration</b> แล้วจึงแปลรอยโรค",
+   "AP เทียบ PA: <b>AP ทำให้หัวใจดูโตกว่า</b> · ทารก cardiothoracic ratio ถึงราว 0.60 ยังปกติได้",
+   "ถ่ายตอนหายใจออกทำให้ปอดดูขุ่นและ<b>หัวใจดูโต</b>เหมือนเป็นโรค",
+   "เอียงมากจนแปลไม่ได้ให้<b>ถ่ายใหม่</b> โดยให้ผู้ช่วยจับศีรษะ ไหล่ และสะโพกตรงแนวเดียวกัน"
+  ],
+  "mnemonic": "<b>\"กว้างข้างไหน ลงข้างนั้น\"</b>",
+  "guide": "Caffey's Pediatric Diagnostic Imaging 13th ed. (2019); Merrill's Atlas of Radiographic Positioning and Procedures 15th ed. (2022) บท Pediatric Imaging",
+  "opinion": "<b>ไฟล์ไม่มีคีย์และไม่มี film จริง</b> รูปนี้เป็นรูปเทียบจาก MDCU67 RoA · ข้อ 1 <b>ความมั่นใจสูง</b> ข้อ 2 สูงสำหรับรูปเทียบ แต่ต่ำว่าข้อสอบจริงเป็นข้างนี้ · เขียนหลักก่อน แล้วระบุทั้งข้างลงและข้างขึ้น",
+  "variants": [
+   "หัว clavicle ซ้ายห่าง spinous process 2 cm ขวา 0.5 cm ท่านอนหงาย → <b>หมุนไปทางซ้าย ซ้ายลง</b>",
+   "ฟิล์มตรงดี แต่ปอดขวาดำกว่าทั้งข้างหลังสำลักถั่ว → <b>air trapping ข้างขวา</b> ถ่ายช่วงหายใจออก",
+   "เห็นซี่โครงหลังแค่ 6 ซี่ ปอดขุ่นสองข้าง เด็กสบายดี → <b>หายใจเข้าไม่พอ</b> ถ่ายซ้ำ",
+   "ฟิล์ม AP นอน หัวใจดูโต เด็กไม่มีอาการ → <b>ถ่าย PA ท่ายืน</b> หรือ echo ก่อนบอก cardiomegaly"
+  ]
+ }
+}

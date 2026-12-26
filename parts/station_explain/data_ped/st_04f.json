@@ -1,0 +1,205 @@
+{
+ "MDCU64|RoB|Kan 5": {
+  "interp": "ทารก 2 สัปดาห์กินไม่ดี ร้องกวน ผิวลาย capillary refill 3 วินาที BP 70/50 = <b>compensated shock</b> ถาม DDx 2 โรคและการส่งตรวจ คะแนนอยู่ที่ <b>septic กับ hypovolemic shock</b> และ hemoculture, LP, glucose",
+  "why": "ช็อกคือเนื้อเยื่อได้เลือดไม่พอ ไม่ใช่ความดันต่ำ ทารกหดหลอดเลือดรักษา BP ไว้ได้นาน จึงเห็นผิวลายกับ <b>capillary refill เกิน 2 วินาที</b>ก่อน ขณะที่ SBP 70 ยังเกินเกณฑ์ hypotension ของอายุ 0–28 วันคือ <b>&lt; 60 mmHg</b> อุณหภูมิ 36.5 °C ไม่ตัดติดเชื้อเพราะทารกอาจไม่มีไข้ จึงยก late-onset sepsis นำ ส่วน bowel sound เบาเข้ากับลำไส้ได้เลือดน้อยหรือ NEC เลือดเพาะเชื้อเก็บก่อนยา แต่ LP ทำเมื่อคงที่ เพราะการงอตัวทำให้หยุดหายใจได้ · ไฟล์เขียน <b>\"septic shock, hypovolemic shock (severe dehydration จาก diarrhea)\"</b> และ CBC, electrolyte, H/C โดยลายมือเติม LP",
+  "wrong": [
+   "<b>Cardiogenic shock จาก duct-dependent lesion</b> มาสัปดาห์แรก ๆ ภาพเหมือน sepsis — จะถูกถ้าเป็นทารกที่<b>ชีพจรขาคลำไม่ได้ BP แขนสูงกว่าขา</b> ตับโต และแย่ลงหลังให้น้ำ ซึ่งต้องให้ prostaglandin E1",
+   "<b>Salt-wasting CAH</b> ช็อกที่อายุ 1–3 สัปดาห์ได้ — จะถูกถ้าเป็นทารกที่ <b>Na 118 K 7.8 น้ำตาลต่ำ</b> อวัยวะเพศกำกวมหรือผิวคล้ำ ซึ่งต้องให้ hydrocortisone พร้อมน้ำเกลือ",
+   "เขียนว่า<b>ไม่ช็อกเพราะ BP ปกติ</b> ทำให้รักษาช้า — จะถูกถ้าเป็นทารกที่ผิวอุ่นชมพู <b>capillary refill ไม่เกิน 2 วินาที</b> ตื่นดี ปัสสาวะปกติ แม้ร้องกวนจากหิว",
+   "<b>ทำ LP ก่อนให้ยาและน้ำ</b>ในทารกที่ยังช็อก เสี่ยงหยุดหายใจและยาช้า — จะถูกถ้าเป็นทารกไข้ที่<b>สัญญาณชีพคงที่</b> ซึ่งเจาะเลือด ปัสสาวะ และ LP ครบก่อนให้ยาได้"
+  ],
+  "trap": "ส่งเลือดครบแต่ลืม <b>POCT glucose</b> และ urine culture และลืมบอกจังหวะ LP — ขึ้นต้นรายการด้วย<b>ตรวจข้างเตียง</b> (glucose, gas, lactate, Ca) แล้ววงเล็บหลัง LP ว่า “เมื่อคงที่”",
+  "summary": [
+   "แกน: ทารกกินไม่ดี ร้องกวน ผิวลาย <b>capillary refill &gt; 2 วินาที</b> = shock คิดถึง sepsis ก่อน",
+   "<b>Compensated = BP ยังปกติ</b> · hypotension อายุ 0–28 วันคือ SBP &lt; 60 mmHg",
+   "DDx ช่วง 1–3 สัปดาห์: sepsis, hypovolemia, <b>duct-dependent heart, CAH, metabolic, volvulus/NEC</b>",
+   "ส่ง: glucose, gas/lactate, CBC, <b>hemoculture, urine culture</b>, electrolyte, BUN/Cr · LP เมื่อคงที่",
+   "น้ำ: crystalloid <b>10 mL/kg แล้วประเมินซ้ำ</b> ตับโตหรือแย่ลงให้หยุดคิดถึงหัวใจ",
+   "ยาภายใน 1 ชั่วโมง: <b>ampicillin + cefotaxime หรือ gentamicin</b> ± acyclovir เมื่อสงสัย HSV",
+   "เลี่ยง <b>ceftriaxone ในทารกแรกเกิด</b> เพราะแย่ง bilirubin จับ albumin และตกตะกอนกับ calcium"
+  ],
+  "mnemonic": "<b>“เชื้อ–น้ำ–ใจ–หมวกไต–เมตา”</b> = 5 กลุ่มช็อกในทารก",
+  "guide": "Surviving Sepsis Campaign International Guidelines for Children 2020; AHA Pediatric Advanced Life Support Guidelines 2020",
+  "opinion": "เห็นด้วยกับ septic และ hypovolemic shock <b>ความมั่นใจสูง</b> · เคสไม่มีประวัติท้องเสีย จึงให้ sepsis เป็นข้อแรก · LP ในลายมือถูกแต่ต้องเขียนว่า<b>เมื่อคงที่</b> · คีย์ขาด glucose และ urine culture ควรเติมทั้งสองตัว",
+  "variants": [
+   "ทารก 5 วัน POCT glucose 28 mg/dL ซึม → <b>D10W 2 mL/kg IV</b> แล้วตรวจซ้ำใน 15 นาที",
+   "ให้น้ำ 40 mL/kg แล้ว BP ยังต่ำ → <b>epinephrine infusion</b> และหา cardiogenic cause",
+   "ทารก 12 วัน ชัก มีตุ่มน้ำที่หนังศีรษะ → <b>acyclovir IV</b> และส่ง HSV PCR",
+   "ทารก 10 วัน ซึม หอบลึก anion gap acidosis ammonia สูง → <b>organic acidemia</b> งดนม ให้ glucose"
+  ]
+ },
+ "MDCU64|RoC|Kan 1": {
+  "interp": "แผ่นแรกทารกแรกเกิดหอบรุนแรง มีวงลมหลายวงในอกซ้าย = <b>left CDH</b> แผ่นสองเด็กไข้ไอ 3 วัน ทึบเต็ม right upper lobe = <b>lobar pneumonia</b> ให้บรรยายแล้ววินิจฉัย คะแนนครึ่งหนึ่งอยู่ที่<b>คำบรรยายและตำแหน่ง</b>",
+  "why": "แผ่นแรกวงลมมีผนังในอกซ้าย<b>ต่อเนื่องกับลมในท้อง</b> ไม่เห็นกะบังลมซ้าย และหัวใจถูกดันไปขวา สามอย่างนี้รวมกันคือลำไส้ที่ขึ้นมาทางรู Bochdalek ปอดเล็กและ PPHN เป็นตัวกำหนดการรอด จึงใส่ท่อเลยไม่ใช้ bag–mask ซึ่งดันลมเข้าลำไส้ แผ่นสองทึบเนื้อเดียวหยุดที่ <b>minor fissure ระดับเดิม</b> trachea อยู่กลาง จึงเป็นถุงลมเต็มหนองไม่ใช่ปอดแฟบ · ไฟล์เขียน <b>\"Multiple air-filled cystic structure\"</b> Diaphragmatic hernia และ <b>\"Patchy infiltration at right upper lung\"</b> Lobar pneumonia",
+  "wrong": [
+   "แผ่นแรกตอบ <b>pneumatocele</b> เพราะเห็นเป็นถุง แต่โรคนี้ตามหลังปอดบวมและกะบังลมอยู่ครบ — จะถูกถ้าเป็นเด็กที่รักษา <b>S. aureus pneumonia</b> มา 1 สัปดาห์ แล้วเกิดถุงลมผนังบาง",
+   "แผ่นแรกตอบ <b>CPAM</b> — จะถูกถ้าเป็นทารกที่ตรวจครรภ์พบก้อนถุงในปอด ฟิล์มเห็น<b>กะบังลมซ้ายชัดและลมในท้องปกติ</b> โดย OG tube อยู่ในกระเพาะใต้กะบังลม",
+   "แผ่นสองตอบ <b>bronchopneumonia</b> ตามคำว่า patchy ในไฟล์ แต่ภาพทึบเนื้อเดียวกลีบเดียว — จะถูกถ้าเป็นฟิล์มที่มี<b>หย่อมทึบหลายจุดสองข้าง</b>ตามแนวหลอดลม",
+   "แผ่นสองตอบ <b>RUL collapse</b> — จะถูกถ้าเป็นเด็กที่ <b>minor fissure ถูกดึงขึ้น</b> trachea เอียงขวา กะบังลมขวายก เช่น asthma ที่เสมหะอุดหลอดลม"
+  ],
+  "trap": "แผ่นแรกบรรยายแค่ “cyst” ไม่บอกกะบังลมและ mediastinum แผ่นสองลืมบอกข้างและกลีบ — ใช้ลำดับเดียวกันทั้งคู่ <b>ตำแหน่ง → ลักษณะ → ขอบ → shift/volume → effusion</b> แล้วจึงวินิจฉัย",
+  "summary": [
+   "แกน: <b>วงลมในอก + ไม่เห็นกะบังลม + หัวใจหนี = CDH</b> · ทึบเต็มกลีบ volume เดิม = lobar pneumonia",
+   "CDH อาการ: หอบเขียวตั้งแต่เกิด <b>ท้องแฟบ (scaphoid)</b> เสียงหายใจซ้ายหาย หัวใจดังทางขวา",
+   "CDH ดูแล: intubate, OG tube ต่อ suction <b>ห้าม bag–mask</b> แรงดันต่ำ รักษา PPHN แล้วจึงผ่าตัด",
+   "แยก CPAM: กะบังลมยังเห็น ลมในท้องปกติ <b>ปลาย OG tube อยู่ในท้อง</b>",
+   "คำว่า <b>patchy = หย่อมหลายจุด (bronchopneumonia)</b> · consolidation กลีบเดียว = lobar",
+   "Atelectasis: ทึบ + <b>fissure/trachea ถูกดึงเข้าหา</b> · effusion: ดันออกและมี meniscus",
+   "S. pneumoniae พบบ่อยสุด → <b>amoxicillin 80–90 mg/kg/วัน</b> หรือ ampicillin IV"
+  ],
+  "mnemonic": "<b>“ไส้ในอก หัวใจหนี” = CDH</b> · “ทึบเต็มกลีบ ฟิชเชอร์อยู่ที่เดิม” = lobar pneumonia",
+  "guide": "CDH EURO Consortium Consensus 2015 Update; PIDS/IDSA Pediatric Community-Acquired Pneumonia Guidelines 2011",
+  "opinion": "เห็นด้วยกับการวินิจฉัยทั้งสองภาพ <b>ความมั่นใจสูง</b> · คำว่า patchy infiltration ในไฟล์ไม่เข้ากับ lobar pneumonia นัก แนะนำเขียน <b>consolidation at right upper lobe</b> แต่ถ้าภาพจริงเป็นหย่อมให้เขียนตามที่เห็น · ใช้รูปเทียบ",
+  "variants": [
+   "Ultrasound ครรภ์ 22 สัปดาห์เห็นกระเพาะอยู่ข้างหัวใจ → <b>CDH ก่อนคลอด</b> วางแผนคลอดในศูนย์ที่มี ECMO",
+   "ทารกหลังคลอดท่าก้น กะบังลมขวายกสูง แขนขวาไม่ขยับ → <b>phrenic nerve palsy</b>",
+   "เด็ก 7 ปี ฟิล์มมีลำไส้หลังหัวใจทางขวาโดยบังเอิญ → <b>Morgagni hernia</b> นัดผ่าตัด",
+   "เด็ก 4 ปีไข้สูง คอแข็ง LP ปกติ ฟิล์มขาวกลีบขวาบน → <b>RUL pneumonia with meningism</b>"
+  ]
+ },
+ "MDCU64|RoC|Kan 2": {
+  "interp": "ทารก 7 วัน ถ่ายขี้เทาน้อย อาเจียนน้ำดี ฟิล์มมีลมสามขดใหญ่และไม่มีลมด้านล่าง = <b>jejunal atresia</b> ถามบรรยายกับวินิจฉัยโรคเดียว คะแนนอยู่ที่ <b>triple bubbles</b> และการแปลเป็นระดับจุดตัน",
+  "why": "ขดที่<b>ใหญ่และน้อย</b>แปลว่าตันสูง สามฟองคือกระเพาะ duodenum และ proximal jejunum ส่วนล่างไม่มีลมแม้อายุ 7 วันจึงตันสมบูรณ์ ประวัติถ่ายขี้เทาได้เล็กน้อยไม่ค้าน เพราะ atresia เกิดจาก <b>mesentery ขาดเลือดในครรภ์</b>หลังลำไส้สร้างเสร็จ ขี้เทาที่ผลิตไว้ก่อนจึงออกได้บ้าง ต่างจาก duodenal atresia ที่ลำไส้ไม่กลวงตั้งแต่ต้น อายุ 7 วันค่อนข้างช้าสำหรับการตันสมบูรณ์ จึงต้องเขียน <b>malrotation with volvulus</b> ที่ต้องตัดออกด้วย · ไฟล์เขียน <b>\"triple bubbles of dilated bowel loops\"</b> และ <b>\"jejunal atresia\"</b>",
+  "wrong": [
+   "<b>Hirschsprung disease</b> เพราะประวัติถ่ายขี้เทาน้อย แต่โรคนี้ลำไส้โป่งหลายขดถึงส่วนปลาย — จะถูกถ้าเป็นทารกที่<b>ลำไส้โป่งทั่วท้อง</b> ตรวจทวารแล้วลมและอุจจาระพุ่งออกมา",
+   "<b>Meconium ileus</b> ถ่ายขี้เทาน้อยเหมือนกัน แต่ตันที่ปลาย ileum — จะถูกถ้าเป็นทารกที่ฟิล์มเห็น<b>เงาคล้ายฟองสบู่ที่ท้องขวาล่าง</b> enema เป็น microcolon และตรวจพบ cystic fibrosis",
+   "<b>Duodenal atresia</b> อาเจียนน้ำดีได้ แต่ขดที่สามจะไม่มี — จะถูกถ้าเป็นทารกที่เห็น<b>สองฟองเท่านั้น</b> ซึ่งราว 1 ใน 3 เป็น Down syndrome",
+   "<b>ตัด atresia ทิ้งเพราะถ่ายขี้เทาได้</b> ตรรกะผิด — จะถูกถ้าเป็นการตัด <b>ไม่มีรูทวาร (imperforate anus)</b> ซึ่งขี้เทาออกทางปกติไม่ได้ตั้งแต่ต้น"
+  ],
+  "trap": "บรรยายเฉพาะส่วนที่โป่งแล้วลืมส่วนที่<b>ไม่มีลม</b> — ปิดบรรยายด้วยประโยคแปลผล <b>“complete proximal small bowel obstruction”</b> และเติม DDx volvulus ในบรรทัดวินิจฉัย แม้ขอโรคเดียว",
+  "summary": [
+   "แกน: <b>อาเจียนน้ำดี + triple bubble + ไม่มีลมส่วนปลาย</b> = jejunal atresia",
+   "ถ่ายขี้เทาน้อย<b>ไม่ตัด atresia</b> เพราะการตันเกิดหลังลำไส้สร้างขี้เทาแล้ว",
+   "สาเหตุ: <b>ขาดเลือดในครรภ์</b> ไม่สัมพันธ์ trisomy 21 · duodenal atresia สัมพันธ์ราว 1 ใน 3",
+   "หลายขด = ileal atresia, meconium ileus, Hirschsprung → <b>contrast enema</b> แยกด้วย microcolon กับ transition zone",
+   "Volvulus ต้องตัดออก: <b>upper GI ด่วน</b> หรือผ่าตัดเลยเมื่อช็อก/ท้องแข็ง",
+   "เริ่มรักษา: <b>NPO, OG tube, IV fluid</b> แก้ electrolyte ให้ความอบอุ่น ปรึกษากุมารศัลยแพทย์",
+   "ผ่าตัด: <b>resection + anastomosis</b> หา atresia หลายจุด เก็บความยาวลำไส้ ตามด้วย TPN"
+  ],
+  "mnemonic": "<b>“S–D–J สามฟอง ข้างล่างโล่ง”</b> = jejunal atresia",
+  "guide": "Sabiston Textbook of Surgery 21st ed. (2022); Caffey's Pediatric Diagnostic Imaging 13th ed. (2019)",
+  "opinion": "เห็นด้วยกับ jejunal atresia <b>ความมั่นใจสูง</b>เมื่อเห็น triple bubble และไม่มีลมส่วนปลาย · อายุ 7 วันค่อนข้างช้าสำหรับการตันสมบูรณ์ จึงควรเขียน <b>malrotation with volvulus</b> เป็น DDx บรรทัดเดียวกัน · รูปเป็นรูปเทียบ",
+  "variants": [
+   "Ultrasound ครรภ์ 30 สัปดาห์ น้ำคร่ำมาก ลำไส้โป่งหลายขด → <b>small bowel atresia</b> วางแผนคลอด",
+   "หลังตัดต่อ jejunum ได้ TPN 6 สัปดาห์ direct bilirubin สูง → <b>TPN-associated cholestasis</b>",
+   "ทารก 7 วันอาเจียนเขียว ท้องแข็ง ถ่ายเลือด ช็อก → <b>ผ่าตัดฉุกเฉิน</b> ไม่ส่ง contrast",
+   "ทารกมีลำไส้โผล่ข้างสะดือไม่มีถุงหุ้ม → <b>gastroschisis</b> ซึ่งพบ jejunal atresia ร่วมได้"
+  ]
+ },
+ "MDCU64|RoC|Kan 3": {
+  "interp": "ทารก 3 เดือนไข้นำ หอบ เสียงหัวใจเบา <b>S3/S4 gallop</b> ตับม้ามโต ไม่มี murmur = <b>heart failure จาก myocarditis</b> ใกล้ช็อก ถามวินิจฉัยและการรักษา 4 อย่าง คะแนนอยู่ที่เลือกการรักษา<b>คนละหลักการ</b>",
+  "why": "ไวรัสทำให้กล้ามเนื้อหัวใจอักเสบ บีบตัวลดจนเสียงหัวใจเบาและเกิด <b>gallop</b> เลือดคั่งย้อนเข้าปอดเป็น fine crepitation และเข้าตับ ไม่มี murmur จึงไม่ชี้ shunt SBP 70 อยู่ที่เกณฑ์ล่างของอายุ 1–12 เดือน และ pulse pressure 20 แคบ แปลว่า cardiac output ต่ำ การรักษาจึงมีสี่แกน ช่วยหายใจ เพิ่มแรงบีบ ลดน้ำคั่ง และ<b>จำกัดน้ำ</b> ส่วนน้ำก้อนใหญ่หรือยาขยายหลอดเลือดตอนนี้ทำให้แย่ลง · ไฟล์เขียน heart failure ลายมือเติม <b>\"congestive, cardiogenic shock, myocarditis\"</b> และรักษาด้วย <b>\"Inotropic support, Diuretics (Furosemide), Respiratory support\"</b>",
+  "wrong": [
+   "<b>Pneumonia/bronchiolitis</b> ไข้หอบ crepitation เหมือนกัน แต่ไม่มี gallop — จะถูกถ้าเป็นทารกน้ำมูกนำ <b>wheeze สองข้าง</b> เสียงหัวใจชัด ตับแค่ถูกดันลงจากปอดโป่ง",
+   "<b>Heart failure จาก VSD ใหญ่</b> พบอายุ 2–3 เดือนพอดี แต่ต้องได้ยิน murmur — จะถูกถ้าเป็นทารกที่<b>โตช้า เหงื่อออกตอนดูดนมมาหลายสัปดาห์</b> มี holosystolic murmur และ thrill",
+   "<b>IV fluid resuscitation 20 mL/kg เร็ว ๆ</b> ตามลายมือในไฟล์ ทำให้น้ำท่วมปอด — จะถูกถ้าเป็นทารก<b>ช็อกจากท้องเสีย</b> ตับไม่โต ปอดใส ปากแห้ง กระหม่อมบุ๋ม",
+   "นับ <b>ACE inhibitor เป็น inotrope</b> ตามไฟล์ ทั้งที่เป็นยาลด afterload และทำให้ BP ตก — จะถูกถ้าเป็นทารกที่<b>พ้นช่วงเฉียบพลัน BP คงที่</b> และ LVEF ยังต่ำ จึงเริ่มยากิน"
+  ],
+  "trap": "เขียน furosemide, dopamine, dobutamine แล้วนับเป็นสาม ทั้งที่สองตัวหลังเป็นข้อเดียว — เขียนหัวข้อหลักการก่อน <b>respiratory · inotrope · diuretic · fluid restriction + I/O</b> แล้ววงเล็บชื่อยา",
+  "summary": [
+   "แกน: <b>ไข้นำ + หอบ + gallop + heart sound เบา + ตับโต</b> ไม่มี murmur = myocarditis with heart failure",
+   "ใกล้ช็อก: อายุ 1–12 เดือน <b>SBP &lt; 70 mmHg</b> = hypotension · pulse pressure แคบ = output ต่ำ",
+   "4 แกน: <b>respiratory support, inotrope, furosemide, จำกัดน้ำ + I/O</b>",
+   "Inotrope: <b>dobutamine, milrinone หรือ epinephrine ขนาดต่ำ</b> · BP ต่ำเลี่ยง milrinone เดี่ยว",
+   "น้ำ: ไม่ bolus ก้อนใหญ่ ขาดน้ำชัดให้ <b>5–10 mL/kg ช้า ๆ</b> แล้วประเมินตับและปอดซ้ำ",
+   "ส่ง: <b>echocardiogram</b> EKG, CXR, troponin, BNP, lactate, hemoculture แล้วให้ antibiotic ก่อนรู้ผล",
+   "ไม่ตอบสนองหรือ arrhythmia รุนแรง → <b>ECMO</b> · ชีพจรไม่เร็วให้หา heart block"
+  ],
+  "mnemonic": "<b>“ลม–บีบ–ฉี่–จำกัด”</b> = O₂/PPV, inotrope, furosemide, fluid restriction",
+  "guide": "AHA Scientific Statement: Diagnosis and Management of Myocarditis in Children 2021; Nelson Textbook of Pediatrics 22nd ed. (2024)",
+  "opinion": "เห็นด้วยกับ heart failure และควรต่อว่าจาก myocarditis <b>ความมั่นใจสูง</b> · <b>ไม่เห็นด้วย</b>ที่ไฟล์จัด ACEI ในกลุ่ม inotrope และใส่ IV fluid resuscitation เป็นการรักษาหลัก เพราะลดความดันและเพิ่มน้ำคั่งในปอด · PR 120 ต่ำกว่าที่คาดในหัวใจวาย คงตามต้นฉบับ · ตอนสอบตอบ respiratory support, inotrope, furosemide, fluid restriction",
+  "variants": [
+   "ทารก HR 260 คงที่ QRS แคบ หอบ ตับโต → <b>SVT</b> ให้ adenosine หรือ cardioversion เมื่อช็อก",
+   "เสียงหัวใจเบา คอโป่ง ชีพจรเบาตอนหายใจเข้า → <b>cardiac tamponade</b> ทำ pericardiocentesis",
+   "ทารก 3 เดือน ร้องตอนดูดนม EKG Q ลึกใน I, aVL → <b>ALCAPA</b> ส่ง echo และผ่าตัด",
+   "หายจาก myocarditis แล้ววัยรุ่นอยากกลับไปแข่งบอล → <b>งดกีฬา 3–6 เดือน</b> แล้วประเมินซ้ำ"
+  ]
+ },
+ "MDCU64|RoC|Kan 4": {
+  "interp": "เด็กชาย 6 สัปดาห์อาเจียนพุ่ง 2 ครั้งใน 1 วัน กินได้ น้ำหนักจาก 2,600 เป็น 5,200 g ท้องนิ่ม ถาม DDx 3 โรค และ<b>ประวัติพร้อมส่งตรวจ 4 อย่าง</b> คะแนนอยู่ที่ overfeeding, HPS และ <b>ultrasound</b>",
+  "why": "น้ำหนักขึ้นราว <b>58 g/วัน</b> ชี้ว่าได้นมเกิน และแย้งโรคที่ตันมานาน แต่เพศชายอายุ 6 สัปดาห์คือช่วงพบ <b>HPS</b> บ่อยที่สุด (ชายมากกว่าหญิงราว 4–5 เท่า) และอาการเพิ่งวันเดียวน้ำหนักยังไม่ทันลด จึงตัดไม่ได้ ท้องไม่อืดก็ไม่ตัด volvulus เพราะจุดบิดอยู่ที่ duodenum แล็บสี่อย่างต้องตอบ DDx แต่ละข้อ <b>ultrasound</b> ยืนยัน pylorus และดูแนว SMA/SMV, electrolyte หา alkalosis หรือ CAH, plain film ดูระดับตัน และ UA หา UTI · ไฟล์เขียน <b>\"Overfeeding, Increased intracranial pressure, Midgut volvulus, Hypertrophic pyloric stenosis\"</b> และ CBC, E'lyte, UA, X-ray ลายมือเติม Abd. U/S",
+  "wrong": [
+   "<b>Acute gastroenteritis</b> วันแรกอาเจียนนำได้ แต่ควรมีถ่ายเหลวหรือไข้ตามมา — จะถูกถ้าเป็นทารกที่<b>พี่ในบ้านท้องเสีย</b> แล้วเริ่มถ่ายเป็นน้ำ ปัสสาวะลดลงในวันถัดมา",
+   "เลือก <b>barium swallow</b> เป็นหนึ่งในสี่ ให้รังสีและเสี่ยงสำลัก ทั้งที่ ultrasound แม่นกว่า — จะถูกถ้าเป็นทารก<b>อาเจียนเขียว</b>ที่ต้องดู duodenojejunal junction หา malrotation",
+   "ส่งแค่ <b>CBC, UA, plain film, stool</b> ไม่มีตัวใดยืนยัน HPS — จะถูกถ้าเป็นทารก<b>ไข้ ถ่ายมูกเลือด</b> ซึ่งต้องหา bacterial enteritis และติดเชื้อทางเดินปัสสาวะ",
+   "เขียน <b>olive mass เป็นประวัติ</b> เสียคะแนนเพราะเป็นผลตรวจร่างกาย — จะถูกถ้าเป็นข้อ<b>ตรวจร่างกาย</b> ส่วนในประวัติให้ถามแม่ว่าเคยคลำได้ก้อนที่ท้องไหม"
+  ],
+  "trap": "ใส่ midgut volvulus ใน DDx แต่ไม่ถาม<b>สีอาเจียน</b> และตอบรวมประวัติกับแล็บเป็นก้อนเดียว — แยกสองหัวข้อให้ชัด แล้วเขียน <b>ultrasound pylorus เป็นแล็บข้อที่ 1</b>",
+  "summary": [
+   "แกน: ชาย 6 สัปดาห์อาเจียนพุ่ง → <b>HPS ต้องตัดออก</b> · ขึ้น 58 g/วัน → overfeeding น่าจะเป็นที่สุด",
+   "ถามเสมอ: <b>สีอาเจียน ปริมาณนม หิวต่อไหม</b> ซึม ชัก ไข้ ท้องเสีย หอบ macrolide ประวัติครอบครัว",
+   "Ultrasound: กล้ามเนื้อ ≥ 3 mm <b>ช่องยาวราว 15 mm ขึ้นไป</b> = HPS · SMV อยู่ผิดข้าง = malrotation",
+   "Electrolyte: Cl ต่ำ K ต่ำ HCO₃ สูง = HPS · <b>Na ต่ำ K สูง = CAH</b>",
+   "HPS แก้ด้วยน้ำเกลือและ KCl ก่อนผ่า เพราะ alkalosis เสี่ยง<b>หยุดหายใจหลังดมยาสลบ</b>",
+   "UA/urine culture: <b>UTI ในทารกแสดงแค่อาเจียนได้</b> · CBC เมื่อสงสัยติดเชื้อ",
+   "Overfeeding: ลดนมเหลือราว <b>150 mL/kg/วัน</b> ไล่ลม อุ้มตั้งหลังนม นัดชั่งซ้ำ"
+  ],
+  "mnemonic": "<b>“มาก–หนา–บิด–บวม”</b> = overfeeding, pylorus หนา, volvulus, สมองบวม (ICP)",
+  "guide": "Sabiston Textbook of Surgery 21st ed. (2022); Nelson Textbook of Pediatrics 22nd ed. (2024)",
+  "opinion": "เห็นด้วยกับรายการโรคและแล็บในคีย์ <b>ความมั่นใจสูง</b>เรื่อง HPS กับ overfeeding · abdominal ultrasound ที่เป็นลายมือสำคัญกว่า CBC · ตอนสอบตอบ <b>ultrasound, electrolyte, plain film, UA</b> แล้วเติม CBC ถ้ามีที่ว่าง",
+  "variants": [
+   "Ultrasound กล้ามเนื้อ 2.6 mm ยังพุ่งทุกมื้อ → <b>ทำซ้ำใน 1–2 วัน</b> ยังไม่ตัด HPS",
+   "ฝาแฝดชายคนพี่เพิ่งผ่า HPS คนน้องเริ่มอาเจียนพุ่ง → <b>ultrasound ให้น้องทันที</b>",
+   "ทารกอาเจียนพุ่ง เหลืองตา indirect bilirubin สูง คลำ olive ได้ → <b>icteropyloric syndrome</b>",
+   "ทารก 6 สัปดาห์อาเจียน ไข้ UA WBC เต็ม nitrite บวก → <b>ยา IV และ ultrasound ไต</b>"
+  ]
+ },
+ "MDCU71|RoX|Kan 1": {
+  "interp": "สถานีซักประวัติแม่ของเด็ก 10 เดือนที่เคย birth asphyxia แล้วสรุปพัฒนาการ = <b>delayed development สงสัย cerebral palsy</b> คะแนนส่วนใหญ่อยู่ที่ถาม <b>milestone ครบ 4 ด้าน</b> มากกว่ารายละเอียดการคลอดที่บอกมาแล้ว",
+  "why": "เทียบกับวัย 10 เดือนซึ่งควร<b>นั่งมั่นคง เกาะยืน เปลี่ยนมือ เคาะของสองชิ้น เข้าใจคำว่าไม่ บ๊ายบาย</b> เด็กทำไม่ได้ตั้งแต่สองด้านขึ้นไปจึงเป็น global delay คำถามว่าเคยทำได้แล้วหายไหมแยกโรคลุกลามออกจาก CP ซึ่งรอยโรคในสมอง<b>ไม่ลุกลาม</b> อายุครรภ์ต้องถามเพราะถ้าก่อนกำหนดใช้ corrected age ถึง 2 ปี ส่วนชักและซึมในวันแรกบอกว่าเคยมี HIE จริง ตัวเกร็ง ขาไขว้ ใช้มือข้างเดียวหนุน spastic CP · ไฟล์เขียน <b>\"Delayed development ∵ CP due to birth asphyxia\"</b> และให้ถาม prenatal/perinatal/postnatal, bang 2 cubes, mama dada, bye bye",
+  "wrong": [
+   "<b>ถามรวมว่า “พัฒนาการปกติไหม”</b> แม่ตอบว่าปกติแล้วจบ เสียทั้งหมวด — ที่ถูกคือถาม<b>ทีละทักษะพร้อมอายุที่เริ่มทำได้</b> เช่น นั่งเองได้เมื่อไร หยิบเม็ดข้าวด้วยสองนิ้วได้ไหม",
+   "<b>ใช้เวลาครึ่งสถานีกับเรื่องคลอด</b>ทั้งที่รู้แล้วว่ามี asphyxia — ที่ถูกคือเริ่มจาก 4 ด้าน แล้วถามคลอดเฉพาะที่เปลี่ยนการแปลผล คือ <b>GA, BW, ร้องไหม, ชัก, NICU</b>",
+   "<b>ไม่ถาม regression</b> จึงแยก neurodegenerative/metabolic disease ไม่ได้ — ที่ถูกคือถามว่า<b>มีอะไรเคยทำได้แล้วทำไม่ได้ไหม</b> ถ้ามีต้องทบทวนการวินิจฉัย CP ทันที",
+   "<b>บอกแม่ว่าเป็น CP แน่นอน</b>จากประวัติอย่างเดียว — ที่ถูกคือใช้คำว่า<b>สงสัยหรือเสี่ยงสูง</b> ขอตรวจ tone, reflex, รอบศีรษะ และบอกว่าเริ่มฝึกได้เลยโดยไม่ต้องรอผล"
+  ],
+  "trap": "ลืมถาม<b>การได้ยิน การมองเห็น และการดูดกลืน</b> ซึ่งเป็นภาวะร่วมที่แก้ได้ และลืมปิดด้วยข้อสรุปข้อสอง — เผื่อนาทีท้ายพูด <b>ช้ากี่ด้าน มี regression ไหม สงสัยอะไร ทำอะไรต่อ</b>",
+  "summary": [
+   "แกน: birth asphyxia + ช้าหลายด้านเด่น motor + เกร็ง + <b>ไม่มี regression</b> = สงสัย CP จาก HIE",
+   "Gross/fine 9–10 เดือน: <b>นั่งมั่นคง เกาะยืน</b> · เปลี่ยนมือ เคาะของสองชิ้น หยิบสองนิ้ว",
+   "ภาษา/สังคม: ปาปา มามา <b>เข้าใจ “ไม่”</b> · จ๊ะเอ๋ บ๊ายบาย กลัวคนแปลกหน้า",
+   "Red flags: นั่งไม่ได้ที่ 9 เดือน <b>ถนัดมือก่อน 12–18 เดือน</b> ขาไขว้ เขย่ง กำมือตลอด",
+   "ประวัติ: prenatal แม่ป่วย/ยา · <b>perinatal GA BW Apgar</b> · postnatal ชัก เหลือง ติดเชื้อในสมอง",
+   "Preterm ใช้ <b>corrected age ถึง 2 ปี</b> · term HIE มัก spastic quadriplegia/dyskinetic",
+   "ทำต่อ: Denver II, MRI, ตาและการได้ยิน โภชนาการ <b>เริ่มกายภาพและกระตุ้นพัฒนาการทันที</b>"
+  ],
+  "mnemonic": "<b>“ใหญ่–เล็ก–พูด–เล่น”</b> 4 ด้าน แล้ว “ท้อง–คลอด–หลังคลอด” และ “เคยได้แล้วหายไหม”",
+  "guide": "คู่มือเฝ้าระวังและส่งเสริมพัฒนาการเด็กปฐมวัย (DSPM) กระทรวงสาธารณสุข 2558; Novak et al. Early Diagnosis of Cerebral Palsy, JAMA Pediatrics 2017",
+  "opinion": "เห็นด้วยกับคีย์ delayed development <b>ความมั่นใจสูง</b>ในหัวข้อที่ต้องซัก · สรุปเป็น CP มั่นใจปานกลาง เพราะไฟล์ไม่ให้ผลตรวจ · บทแม่และความสามารถของเด็ก <b>Claude แต่ง</b> · ตอนสอบถาม milestone ก่อนการคลอด",
+  "variants": [
+   "เด็ก 18 เดือนเคยพูด 5 คำ ตอนนี้เงียบ ไม่สบตา → <b>คัดกรอง autism (M-CHAT-R)</b> และตรวจการได้ยิน",
+   "เด็กเกิด 30 สัปดาห์ อายุจริง 10 เดือน นั่งได้เพิ่งเริ่ม → <b>corrected age ราว 7–8 เดือน</b> ยังตามเกณฑ์",
+   "ทารก 8 เดือนตัวอ่อน ลิ้นสั่น DTR หาย แต่ฉลาด → <b>spinal muscular atrophy</b> ตรวจ SMN1",
+   "เด็กชาย 4 ปีเดินช้า น่องโต ลุกแบบยันเข่า → <b>ตรวจ CK หา Duchenne</b>"
+  ]
+ },
+ "MDCU71|RoX|Kan 2": {
+  "interp": "เด็ก 2 ปีสำลักถั่ว เสียงปอดซ้ายเบา ฟิล์มหายใจออกปอดซ้ายยังดำไม่ยุบ หัวใจเลื่อนไปขวา = <b>foreign body ที่ left main bronchus</b> ถามบรรยายและสาเหตุ คะแนนครึ่งแรกอยู่ที่ <b>air trapping และทิศของ mediastinum</b>",
+  "why": "สิ่งแปลกปลอมอุดบางส่วนทำตัวเป็น <b>ball-valve</b> หายใจเข้าหลอดลมขยายลมผ่านได้ หายใจออกหลอดลมรัดลมจึงค้าง ปอดข้างดีคือข้างที่<b>เปลี่ยนขนาด</b> ข้างซ้ายที่ดำเท่าเดิมจึงผิดปกติ และแรงดันที่ค้างดันหัวใจหนีไปทางขวาชัดตอนหายใจออก ตรงข้ามกับปอดแฟบที่ดึงเข้าหา สาเหตุอื่นแจกได้ตามตำแหน่ง ในหลอดลม ผนังหลอดลม และกดจากนอก แต่การเริ่มทันทีขณะกินถั่วชี้ foreign body · ไฟล์เขียน <b>\"air trapping in Lt. lung (obstructive hyperinflation), mediastinal shift to the Rt.\"</b> และแจก endobronchial TB, secretion, mediastinal mass, vascular ring, bronchomalacia",
+  "wrong": [
+   "<b>Left pneumothorax</b> ดำข้างเดียวและดันหัวใจได้ แต่ภาพนี้ยังเห็นลายปอดถึงขอบ — จะถูกถ้าเป็นเด็กที่เห็น<b>ขอบปอดแยกจากผนังอก</b> ไม่มีลายปอดด้านนอก และเจ็บอกทันที",
+   "อ่านว่า<b>ปอดขวาผิดปกติเพราะขาวขึ้นตอนหายใจออก</b> กลับข้าง การยุบแล้วขาวขึ้นคือปกติ — จะถูกถ้าเป็นฟิล์มที่ปอดขวา<b>ขาวทั้งตอนหายใจเข้าและออก</b> พร้อมหัวใจถูกดึงไปขวา คือ atelectasis",
+   "<b>Asthma</b> ไอและ wheeze ได้ แต่ wheeze ทั่วสองข้างและปอดโป่งเท่ากัน — จะถูกถ้าเป็นเด็กที่<b>เป็นซ้ำหลายครั้งตอนกลางคืน</b> มีภูมิแพ้ และดีขึ้นหลังพ่น salbutamol",
+   "<b>ให้กลับบ้านเพราะฟิล์มไม่เห็นวัตถุ</b> อันตราย ถั่วไม่ทึบรังสีและฟิล์มปกติได้ราวหนึ่งในสาม — จะถูกถ้าเป็นเด็กที่ <b>bronchoscopy ดูแล้วไม่พบ</b> และหายใจปกติ"
+  ],
+  "trap": "ตอบสาเหตุข้อเดียวทั้งที่ขอรายการ และบอกทิศ shift ผิด — จำว่า <b>ลมค้างดันหนี แฟบดึงเข้า</b> แล้วเขียนสาเหตุเป็นสามแถว <b>ใน · ผนัง · นอก</b> แถวละอย่างน้อยหนึ่งโรค",
+  "summary": [
+   "แกน: สำลักเฉียบพลัน + ปอดข้างหนึ่ง<b>ไม่ยุบตอนหายใจออก</b> = foreign body แบบ ball-valve",
+   "อ่านคู่: ข้างที่เปลี่ยนขนาด = ปกติ · <b>ข้างที่ดำเท่าเดิม = อุด</b> · กะบังลมข้างนั้นต่ำ ซี่โครงกาง",
+   "Air trapping ดัน mediastinum หนี · <b>อุดสนิท = atelectasis ดึงเข้าหา</b>",
+   "กลั้นหายใจตามสั่งไม่ได้ → <b>bilateral decubitus film</b> ข้างที่นอนทับแล้วไม่ยุบคือข้างที่อุด",
+   "สาเหตุ: ใน (<b>FB, secretion, endobronchial TB</b>) · ผนัง (bronchomalacia) · นอก (mass, node, vascular ring)",
+   "อาหารไม่ทึบรังสี ฟิล์มปกติได้ → <b>เชื่อประวัติสำลัก</b> · เข้าซ้ายหรือขวาได้ใกล้เคียงกันในเด็กเล็ก",
+   "รักษา: NPO ออกซิเจน <b>rigid bronchoscopy</b> · อุดสนิทอายุ &gt; 1 ปี ตบหลัง 5 สลับกดท้อง 5"
+  ],
+  "mnemonic": "<b>“ข้างไหนไม่ยุบ ข้างนั้นอุด หัวใจหนีไปอีกฝั่ง”</b>",
+  "guide": "Caffey's Pediatric Diagnostic Imaging 13th ed. (2019); Nelson Textbook of Pediatrics 22nd ed. (2024); AHA Pediatric Basic Life Support 2020",
+  "opinion": "เห็นด้วยกับคีย์ทั้งบรรยายและสาเหตุ <b>ความมั่นใจสูง</b> เพราะปอดซ้ายไม่ยุบและ mediastinum เลื่อนขวาชัด · ไฟล์มีแค่หัวข้อ เคสและคำถาม <b>Claude แต่ง</b> จึงไม่แน่ใจรูปแบบ · รูปต้นฉบับมีคำตอบทับ ดูในเฉลย",
+  "variants": [
+   "ทารก 8 เดือนสำลัก ไม่มีเสียง หน้าเขียว ยังรู้ตัว → <b>ตบหลัง 5 สลับกดหน้าอก 5</b> ห้ามกดท้อง",
+   "ฟิล์มเห็นเหรียญกลมมีขอบสองชั้นที่หลอดอาหาร → <b>button battery</b> ส่องเอาออกฉุกเฉิน",
+   "ปอดบวมกลีบล่างขวาซ้ำ ไอเรื้อรัง 2 เดือนหลังสำลัก → <b>bronchoscopy หา FB ค้าง</b>",
+   "ทารก stridor ตั้งแต่เกิด กลืนลำบาก barium เห็นรอยบุ๋มหลังหลอดอาหาร → <b>vascular ring</b> ทำ CTA"
+  ]
+ }
+}

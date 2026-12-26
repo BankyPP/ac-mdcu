@@ -1,0 +1,205 @@
+{
+ "MDCU74|RoB|10": {
+  "interp": "ภาพทารก 1 เดือนที่เข้าได้กับ <b>Down syndrome</b> แม่อายุ 32 ปี ลูกคนแรก อยากมีลูกอีก ถามลักษณะ การส่งตรวจ และ<b>คำแนะนำเรื่องเกิดซ้ำ</b> ซึ่งต้องตอบว่าขึ้นกับผล karyotype ก่อนให้ตัวเลข",
+  "why": "แม่ต้องการคำตอบเดียวว่าครรภ์หน้าจะเป็นอีกไหม แต่ตัวเลขต่างกันตั้งแต่ต่ำกว่า 1% ถึง 100% ตามชนิดโครโมโซม จึงต้องส่ง <b>karyotype ของลูกก่อนพูดตัวเลข</b> ถ้าเป็น free trisomy 21 ใช้ราว 1% เพราะแม่อายุ 32 ปีมีความเสี่ยงตามอายุต่ำกว่านั้น ถ้าเป็น translocation ต้อง<b>ตรวจพ่อแม่ต่อ</b> พร้อมกันนั้นลูกคนนี้ต้องได้ <b>echo, TSH/FT4 และ CBC</b> เพราะ AVSD อาจไม่มี murmur ช่วงแรก และ hypothyroid รักษาได้ถ้ารู้เร็ว · ไฟล์จดเพียง <b>\"บรรยายรูป Down syndrome, ส่งตรวจอะไรเพิ่ม, ให้คำแนะนำในการเกิดซ้ำกับแม่\"</b> ไม่มีเฉลยข้อย่อยในไฟล์",
+  "wrong": [
+   "บอกแม่ว่า<b>แม่ยังไม่ถึง 35 ปี ครรภ์หน้าเสี่ยงเท่าคนทั่วไป</b> ผิดเพราะเคยมีลูกเป็นแล้ว — จะถูกถ้าลูกคนก่อน<b>โครโมโซมปกติ</b> และไม่มีประวัติ translocation ในครอบครัว",
+   "ส่ง <b>karyotype พ่อแม่พร้อมลูกทันที</b> สิ้นเปลืองในรายส่วนใหญ่ — จะถูกถ้าผลลูกออกมาเป็น <b>46,XX,rob(14;21)</b> หรือมีญาติหลายคนเป็น Down syndrome",
+   "เสนอ <b>NIPT เป็นการวินิจฉัย</b> ในครรภ์หน้า — จะถูกถ้าใช้เป็น<b>การคัดกรองหลัง 10 สัปดาห์</b> แล้วยืนยันผลบวกด้วย CVS หรือ amniocentesis",
+   "<b>Zellweger syndrome</b> ตัวอ่อนและหน้าแบนเหมือนกัน แต่ป่วยหนักกว่ามาก — จะถูกถ้าทารก<b>ชักตั้งแต่สัปดาห์แรก ตับโต กระหม่อมกว้างมาก</b> และ very long chain fatty acid สูง"
+  ],
+  "trap": "อธิบายโรคหัวใจ ลูคีเมีย และพัฒนาการยาวจนไม่ได้ตอบเรื่อง<b>เกิดซ้ำ</b>ที่ถามตรง ๆ — เริ่มด้วย <b>\"ไม่ได้เกิดจากสิ่งที่คุณแม่ทำ โอกาสซ้ำขึ้นกับผลโครโมโซม\"</b> แล้วค่อยไล่ตัวเลขทีละชนิด",
+  "summary": [
+   "แกน: บรรยายจากศีรษะลงเท้า → <b>karyotype</b> → ความเสี่ยงเกิดซ้ำตามชนิด",
+   "ตรวจลูกคนนี้: <b>echo ทุกราย, TSH/FT4, CBC with smear</b>, การได้ยิน, ตา (cataract)",
+   "พูดกับแม่: <b>free trisomy ราว 1 ใน 100</b> · แม่พาหะ 10–15 ใน 100 · พ่อพาหะ 1–2 ใน 100 · 21;21 ทุกครรภ์ที่รอด",
+   "อายุแม่ราว <b>38–40 ปี</b> ความเสี่ยงตามอายุจึงเริ่มสูงกว่า 1% แล้วใช้ค่าตามอายุแทน",
+   "ครรภ์หน้า: NIPT ตั้งแต่ 10 สัปดาห์ · <b>CVS 11–13 สัปดาห์ · amniocentesis ตั้งแต่ 15 สัปดาห์</b>",
+   "ให้คำปรึกษาแบบ<b>ไม่ชี้นำ</b> นัดฟังผลพร้อมสามี และส่งพันธุศาสตร์เมื่อเป็น translocation",
+   "ดูแลต่อ: <b>early stimulation</b>, กราฟการเติบโตของ Down syndrome, วัคซีนตามวัย"
+  ],
+  "mnemonic": "<b>\"หนึ่ง – สิบ – ร้อย\"</b> = free trisomy 1%, แม่พาหะ 10–15%, 21;21 100%",
+  "guide": "AAP Clinical Report: Health Supervision for Children and Adolescents With Down Syndrome 2022; ACOG Practice Bulletin 226: Screening for Fetal Chromosomal Abnormalities 2020",
+  "opinion": "<b>เห็นด้วยกับคีย์ Down syndrome ความมั่นใจสูง</b> · ไฟล์ไม่มีรูปและไม่ได้ให้คำตอบเรื่องเกิดซ้ำ เว็บใช้ตัวเลขจากสไลด์ปี 75 · ตอนสอบขึ้นต้นว่า <b>\"ขึ้นกับผล karyotype\"</b> แล้วแยก free trisomy กับ translocation",
+  "variants": [
+   "แม่อายุ 42 ปี ลูกคนแรกเป็น free trisomy 21 ถามครรภ์หน้า → ใช้<b>ความเสี่ยงตามอายุแม่</b> ซึ่งเกิน 1%",
+   "NIPT ครรภ์นี้ให้ผล high risk trisomy 21 แม่ขอยุติครรภ์ทันที → <b>ยืนยันด้วย amniocentesis ก่อน</b>",
+   "ทารก Down 2 เดือน หอบ ดูดนมเหนื่อย ตับโต → <b>AVSD กับ heart failure</b> ให้ furosemide และส่ง echo",
+   "ทารก Down ตัวแดงคล้ำ Hct 70% ซึม ดูดนมน้อย → <b>polycythemia</b> พิจารณา partial exchange"
+  ]
+ },
+ "MDCU74|RoB|11": {
+  "interp": "หัตถการ <b>lumbar puncture</b> กับหุ่นในเด็ก 3 ปีสงสัย meningitis อาจารย์ให้พูดทุกขั้น แล้วถามข้อห้ามกับการส่งตรวจ CSF คะแนนอยู่ที่<b>ท่า ระดับ sterile technique และ stylet</b>",
+  "why": "ปลายไขสันหลังอยู่ราว L3 ในแรกเกิดและขึ้นไป L1–L2 เมื่อโต จึงเจาะที่ <b>L3–L4 หรือ L4–L5</b> โดยใช้เส้นลากระหว่าง iliac crest เป็นหลัก การงอเข่าชิดอกเปิดช่องระหว่างกระดูก แต่งอคอแรงกดทางหายใจโดยไม่ช่วยอะไร <b>Stylet</b> กันชิ้นผิวหนังติดเข้าไปและใส่กลับก่อนถอนเพื่อไม่ดึงรากประสาทออกมา CSF ต้อง<b>ปล่อยหยดเอง</b> เพราะการดูดทำให้ความดันลดเร็วและเลือดออก ส่วนการตรวจข้อห้ามก่อนเจาะมีไว้กัน herniation และเลือดออกในช่องไขสันหลัง · ไฟล์มีบรรทัดเดียวว่า <b>\"แสดงวิธี LP\"</b> ไม่มีเฉลยในไฟล์",
+  "wrong": [
+   "<b>เริ่มแทงโดยไม่ถามข้อห้าม</b> เสียคะแนนความปลอดภัย — ที่ถูกคือพูดว่าได้ดู <b>ICP, focal sign, shock, platelet และผิวหนังตรงจุดเจาะ</b>แล้ว พร้อมใบยินยอม",
+   "<b>ใช้ syringe ดูด CSF</b> เพราะไหลช้า เสี่ยงเลือดออกและรากประสาทถูกดูดติดเข็ม — ที่ถูกคือ<b>ใส่ stylet กลับ หมุนเข็ม 90°</b> หรือขยับลึกตื้นเล็กน้อย แล้วรอหยดเอง",
+   "<b>จับ iliac crest ด้วยถุงมือ sterile นอกผ้าปู</b> ทำให้ปนเปื้อนทั้งชุด — ที่ถูกคือคลำและทำรอยก่อนล้างมือ แล้วหลังปูผ้าให้<b>คลำผ่านบริเวณ sterile เท่านั้น</b>",
+   "<b>เลื่อน antibiotic เพื่อรอ LP</b> ในเด็กที่ยังทำไม่ได้ — ที่ถูกคือเจาะ hemoculture แล้ว<b>ให้ ceftriaxone ทันที</b> ค่อยทำ LP เมื่อปลอดภัย"
+  ],
+  "trap": "ถอนเข็มโดย<b>ไม่ใส่ stylet กลับ</b>และทำเงียบ ๆ เป็นสองจุดที่หักคะแนนบ่อย · เลือกเข็ม 2.5 นิ้วซึ่งเป็นตัวหลอก เด็ก 3 ปีใช้ <b>22G ยาว 1.5 นิ้ว</b> · อย่าลืมเจาะ<b>น้ำตาลในเลือดก่อน LP</b>",
+  "summary": [
+   "แกน: <b>ตะแคงงอเข่าชิดอก → iliac crest = L4 → L3–4 หรือ L4–5 → sterile → stylet → หยดเอง</b>",
+   "เข็มแทงแนวกลาง <b>ชี้ไปทางสะดือ</b> bevel ขนานแนวยาวลำตัว รู้สึก pop แล้วถอด stylet",
+   "ยาชา <b>1% lidocaine ไม่เกิน 4–5 mg/kg</b> ดูดก่อนฉีดทุกครั้ง · เจอกระดูกให้ถอยถึงใต้ผิวหนังแล้วปรับแนว",
+   "ขวด: <b>1 Gram/culture · 2 protein/glucose · 3 cell count · 4 PCR/สำรอง</b> ขวดละราว 1 mL",
+   "ข้อห้าม: <b>ICP สูง, focal deficit, shock, platelet &lt; 50,000</b>, ผิวหนังติดเชื้อตรงจุดเจาะ",
+   "Bacterial: <b>PMN &gt; 1,000, protein &gt; 100, CSF/serum glucose &lt; 0.4</b> · viral: lymphocyte เด่น glucose ปกติ",
+   "หลังทำ: กดแผล ปิด นอนพัก ดู vital signs และ<b>การขยับขา</b> บันทึกสีและความดันเปิด"
+  ],
+  "mnemonic": "<b>\"ท่า – ที่ – ทา – ชา – แทง – หยด – ใส่กลับ – ปิด\"</b>",
+  "guide": "Nelson Textbook of Pediatrics 22nd ed. (2024) บท Central Nervous System Infections; IDSA Practice Guidelines for Bacterial Meningitis 2004; Fleisher & Ludwig's Textbook of Pediatric Emergency Medicine 8th ed. (2021)",
+  "opinion": "<b>ไฟล์ไม่มีคีย์</b> แต่หัตถการนี้ออกซ้ำหลาย rotation และขั้นตอนเป็นมาตรฐาน <b>ความมั่นใจสูง</b> · ข้อ 11.2 กับอุปกรณ์บนโต๊ะ Claude แต่ง · พูดออกเสียงทุกขั้น เน้น sterile technique กับ stylet",
+  "variants": [
+   "น้ำที่ได้แดงในขวด 1 แล้วใสขึ้นในขวด 3 → <b>traumatic tap</b> ใช้ขวดสุดท้ายนับเซลล์",
+   "ทารก 3 สัปดาห์ จับงอแล้วเขียว SpO<sub>2</sub> ตก → หยุด คลายท่า แล้วใช้<b>ท่านั่งก้มตัว</b>",
+   "วันรุ่งขึ้นปวดหัวเมื่อลุกนั่ง นอนแล้วหาย → <b>post-LP headache</b> นอนพัก ให้น้ำ ยาแก้ปวด",
+   "เด็กซึมมาก pupil โตข้างเดียว สงสัย meningitis → <b>ไม่ LP</b> ให้ยา ลด ICP แล้วทำ CT"
+  ]
+ },
+ "MDCU74|RoB|12": {
+  "interp": "เด็กชาย 7 ปี ปัสสาวะสีน้ำล้างเนื้อ UA มี <b>RBC cast และ protein 2+</b> = acute glomerulonephritis ถามประวัติกับตรวจร่างกาย การส่งตรวจเพิ่ม และโรค คะแนนอยู่ที่ <b>BP, C3 และหลักฐาน strep</b>",
+  "why": "RBC cast แปลว่าเลือดรั่วจาก glomerulus แล้ว การซักจึงมุ่งไปที่<b>สาเหตุและภาวะแทรกซ้อน</b> ไม่ใช่ทางเดินปัสสาวะส่วนล่าง ช่วงห่างจากการติดเชื้อแยกโรคได้มากที่สุด หลังเจ็บคอ 1–2 สัปดาห์หรือแผลผิวหนัง 3–6 สัปดาห์คือ APSGN ส่วน 1–3 วันพร้อมหวัดคือ IgA nephropathy GFR ที่ลดทำให้น้ำเกลือคั่ง จึงต้องวัด <b>BP</b> ดูบวมและฟังปอด <b>C3 ต่ำโดย C4 ปกติ</b>ยืนยันทาง alternative pathway และ BUN/Cr กับ K บอกความเร่งด่วน · ไฟล์ให้ UA มี RBC เยอะ ลายมือเขียน <b>\"AGN\"</b> และถามซักประวัติ ตรวจร่างกาย กับ investigation เพิ่มเติม",
+  "wrong": [
+   "<b>Nephrotic syndrome</b> บวมและมี protein เหมือนกัน แต่ปัสสาวะเป็นฟอง ไม่แดง และ BP มักปกติ — จะถูกถ้าเป็นเด็ก 4 ปีบวมทั้งตัว <b>protein 4+ albumin 1.8 cholesterol 400</b>",
+   "<b>Urinary tract infection</b> ปัสสาวะแดงได้ แต่มีแสบขัดหรือไข้ และไม่มี RBC cast — จะถูกถ้าเป็นเด็กหญิงปัสสาวะบ่อย <b>nitrite บวก WBC เต็ม field</b> culture ขึ้น E. coli",
+   "<b>IgA nephropathy</b> ให้ RBC cast ได้เหมือนกัน — จะถูกถ้าเป็นเด็ก 12 ปี<b>ปัสสาวะแดงภายใน 2 วันของการเป็นหวัด</b> เคยเป็นแบบนี้มาก่อน และ C3 ปกติ",
+   "<b>Rhabdomyolysis</b> ปัสสาวะสีเข้มและ dipstick blood บวก แต่ไม่เห็น RBC — จะถูกถ้าเป็นเด็กหลังวิ่งหนักปวดกล้ามเนื้อ <b>CK 40,000 RBC 0–2/HPF</b>"
+  ],
+  "trap": "เขียนตรวจร่างกายยาวแต่<b>ไม่มีคำว่า BP</b> ซึ่งเป็นสิ่งเดียวที่ทำให้ชักได้ในสัปดาห์แรก · ส่ง ASO แล้วลืม <b>C3</b> · ถ้าประวัติเป็นแผลผิวหนังต้องมี anti-DNase B เพราะ ASO อาจไม่ขึ้น",
+  "summary": [
+   "แกน: ปัสสาวะสีน้ำล้างเนื้อ + <b>RBC cast + บวม + BP สูง</b> = AGN นึกถึง APSGN ก่อนในอายุ 5–12 ปี",
+   "ซัก 4 กลุ่ม: <b>ติดเชื้อนำ · น้ำเกิน/ปัสสาวะน้อย · สมอง (ปวดหัว ชัก) · โรคอื่น</b> (ผื่น ข้อ หูหนวก)",
+   "ตรวจ: <b>BP เทียบอายุและส่วนสูง</b>, น้ำหนัก, บวม, JVP, crackles, ตับ, คอ, ผิวหนัง",
+   "Lab: <b>BUN/Cr, K, C3/C4, ASO, anti-DNase B, UPCR</b>, CBC · CXR ถ้าหอบ",
+   "C3 ต่ำแล้วกลับปกติใน <b>6–8 สัปดาห์</b> · ต่ำเกิน 8–12 สัปดาห์คิดถึง C3 glomerulopathy หรือ lupus",
+   "รักษา: จำกัดน้ำเกลือ, <b>furosemide 1 mg/kg</b>, amlodipine/nifedipine, penicillin 10 วันเพื่อกำจัดเชื้อ",
+   "พยากรณ์: <b>หายสนิทเกิน 95%</b> · gross hematuria หายใน 2–4 สัปดาห์ microscopic อยู่ได้ 1–2 ปี"
+  ],
+  "mnemonic": "<b>\"PHAROH\"</b> = Proteinuria, Hematuria, Azotemia, RBC cast, Oliguria, Hypertension",
+  "guide": "KDIGO 2021 Clinical Practice Guideline for the Management of Glomerular Diseases; Nelson Textbook of Pediatrics 22nd ed. (2024) บท Glomerulonephritis Associated With Infections",
+  "opinion": "<b>เห็นด้วยกับคีย์ AGN ความมั่นใจสูง</b> · RBC cast, protein และอายุเว็บเติมเพื่อให้ชัด ไฟล์บอกเพียง RBC เยอะ · ตอนสอบเขียนประวัติเป็นหมวด และใส่ <b>BP, C3, BUN/Cr</b> ให้ครบ",
+  "variants": [
+   "AGN วันที่ 3 BP 160/110 ปวดหัวแล้วชัก → <b>hypertensive encephalopathy</b> ให้ nicardipine IV ลดทีละน้อย",
+   "Creatinine ขึ้นจาก 1 เป็น 4 mg/dL ใน 5 วัน → <b>RPGN</b> ทำ renal biopsy และให้ pulse methylprednisolone",
+   "Hematuria ปวดท้อง ผื่น purpura ที่ขา → <b>IgA vasculitis nephritis</b>",
+   "เด็กชายปัสสาวะแดงเป็นพัก ๆ พี่ชายไตวาย หูตึง → <b>Alport syndrome</b> ตรวจการได้ยินและตา"
+  ]
+ },
+ "MDCU74|RoB|13": {
+  "interp": "สเมียร์เด็ก 2 ปีซีด ดื่มนมวัวมาก มี <b>MCV 62, RDW 21%, RBC 3.8</b> และเซลล์รูปไข่กับหยดน้ำ ต้องเลือกระหว่าง IDA กับ thalassemia คะแนนอยู่ที่บรรยายสิ่งที่เห็นจริงและ<b>ให้เหตุผลจาก CBC</b>",
+  "why": "ภาพมีเซลล์ขนาดต่างกันมาก รูปไข่ แท่งยาว และหยดน้ำหลายตัว แต่<b>ไม่เห็น target cell เด่นและไม่เห็น NRBC</b> teardrop ไม่จำเพาะต่อโรคใด ภาพอย่างเดียวจึงตัดสินไม่ได้ ต้องใช้ CBC ช่วย ขาดเหล็กทำให้ผลิตเม็ดเลือดได้น้อย RBC count จึงต่ำ <b>Mentzer index 62/3.8 = 16.3</b> เกิน 13 และ RDW กว้างเพราะเซลล์รุ่นหลังเล็กลงเรื่อย ๆ ประกอบกับนมวัวมาก ตับม้ามไม่โต และ platelet สูง จึงเป็น <b>IDA</b> ยืนยันด้วย ferritin · ไฟล์จดว่า <b>\"ไม่แน่ใจระหว่าง thal กับ ida\"</b> ไม่มีเฉลยในไฟล์",
+  "wrong": [
+   "<b>Beta-thalassemia/Hb E disease</b> ที่ Hb 7 ควรเหลือง ม้ามโต และเห็น NRBC — จะถูกถ้าสไลด์มี <b>target cell ทุก field และ NRBC</b> เด็กหน้าผากโหนก MCV 58",
+   "<b>Thalassemia trait</b> RBC count จะสูงไม่ใช่ต่ำ และ Hb เกือบปกติ — จะถูกถ้า CBC เป็น <b>Hb 11.2, RBC 5.6, MCV 63</b> Mentzer 11 RDW ปกติ",
+   "<b>Megaloblastic anemia</b> มีเซลล์รูปไข่ได้ แต่ใหญ่ MCV เกิน 100 และ neutrophil หลาย lobe — จะถูกถ้าเป็นทารก<b>กินนมแพะล้วน</b> MCV 108 จากขาด folate",
+   "<b>Hereditary elliptocytosis</b> เซลล์รูปไข่เต็มภาพสม่ำเสมอ MCV ปกติ — จะถูกถ้าพ่อเป็นด้วย เด็ก<b>ไม่ซีดหรือซีดเล็กน้อย ferritin ปกติ</b> และ elliptocyte เกิน 25%"
+  ],
+  "trap": "ลอกคำบรรยายจากตำราใส่คำตอบ เช่นเขียนว่ามี target cell ทั้งที่<b>ภาพไม่มี</b> — เขียนสิ่งที่เห็นและสิ่งที่<b>ไม่เห็น</b> แล้วคำนวณ Mentzer index ให้ดู เพราะโจทย์ให้ทั้ง MCV และ RBC count มาเพื่อเรื่องนี้",
+  "summary": [
+   "แกน: microcytic + <b>pencil/elliptical cell + RDW สูง + RBC count ต่ำ</b> + ไม่มี target/NRBC = IDA",
+   "<b>Mentzer = MCV ÷ RBC</b>: &gt; 13 เอียง IDA · &lt; 13 เอียง thal trait ใช้คัดกรอง ไม่ใช้ยืนยัน",
+   "ยืนยัน: <b>ferritin ต่ำ</b> ดูคู่ CRP · TIBC สูง · transferrin saturation ต่ำ",
+   "รักษา: elemental iron <b>3–6 mg/kg/วัน</b> ก่อนอาหารหรือกับน้ำผลไม้ ไม่กินพร้อมนม",
+   "ติดตาม: retic ขึ้นใน 5–10 วัน <b>Hb ขึ้น ≥ 1 g/dL ใน 4 สัปดาห์</b> แล้วกินต่ออีก 2–3 เดือน",
+   "ไม่ตอบสนอง: <b>ไม่ได้กินจริง · วินิจฉัยผิด (thalassemia) · เสียเลือดต่อเนื่อง · ดูดซึมไม่ดี</b>",
+   "ป้องกัน: นมวัว <b>ไม่เกินราว 500 mL/วัน</b> เนื้อ ตับ ไข่ และเสริมเหล็กตามวัยในไทย"
+  ],
+  "mnemonic": "<b>\"ดินสอขาดเหล็ก เป้าธาลัส\"</b> (pencil = IDA, target = thalassemia)",
+  "guide": "Nelson Textbook of Pediatrics 22nd ed. (2024) บท Iron-Deficiency Anemia; AAP Clinical Report: Iron Deficiency and Iron-Deficiency Anemia 0–3 Years 2010",
+  "opinion": "<b>ไฟล์ไม่มีคีย์</b> และ<b>รูปยืมจากปี 72</b> เว็บเติมประวัติกับ CBC ให้ตัดสินเป็น IDA · <b>ความมั่นใจปานกลาง</b> และต่ำว่าห้องสอบเป็นแบบนี้ ถ้าเห็น target cell มากให้ตอบ thalassemia แล้วใส่ IDA เป็น DDx",
+  "variants": [
+   "ให้เหล็กครบ 4 สัปดาห์ กินจริง Hb ไม่ขึ้นเลย ferritin 60 → ส่ง <b>Hb typing</b>",
+   "เด็ก 3 ปี ซีด ชอบกินดินและเคี้ยวน้ำแข็ง → <b>pica จากขาดเหล็ก</b> ตรวจ blood lead ร่วมด้วย",
+   "เด็ก 8 ปีในชนบท Hb 6 eosinophil 15% → <b>hookworm</b> ให้ albendazole คู่กับเหล็ก",
+   "เด็กกลืนเม็ดเหล็กของแม่ 20 เม็ด อาเจียนเป็นเลือด → <b>iron poisoning</b> ให้ deferoxamine"
+  ]
+ },
+ "MDCU74|RoB|14": {
+  "interp": "ทารก 7 สัปดาห์ เหลือง <b>อุจจาระซีด ตับแข็ง direct bilirubin สูง ultrasound ไม่เห็น gallbladder</b> = biliary atresia ถามสิ่งผิดปกติ โรค การตรวจที่ใช้วินิจฉัย และ<b>ภาวะแทรกซ้อน 2 อย่าง</b>",
+  "why": "ข้อผิดปกติทั้งห้าเรียงเป็นเรื่องเดียว น้ำดีไม่ลงลำไส้ทำให้อุจจาระซีด bilirubin ชนิดละลายน้ำจึงออกทางปัสสาวะ ตับที่แข็งบอกว่า<b>เริ่มมีพังผืดแล้ว</b> และ gallbladder ที่หายไปทั้งที่งดนม 4 ชั่วโมงชี้ว่าท่อน้ำดีนอกตับตัน การตรวจที่ตอบว่าท่อเปิดหรือไม่โดยตรงคือ <b>intraoperative cholangiogram</b> จึงเป็น gold standard ส่วน biopsy ช่วยตัดสินใจก่อนผ่า อายุ 7 สัปดาห์เหลือเวลาไม่ถึง 2 สัปดาห์ก่อนครบ <b>60 วัน</b> · ไฟล์ลายมือเขียน <b>\"BA?\"</b> และ complication ว่า <b>\"cirrhosis, ?\"</b> โดยข้อที่สองเว้นไว้",
+  "wrong": [
+   "ตอบว่าส่ง <b>ultrasound</b> เพื่อวินิจฉัย ทั้งที่ทำมาแล้วและยืนยันไม่ได้ — จะถูกถ้าเป็นทารกเหลืองที่<b>เพิ่งพบ direct bilirubin สูงวันแรก</b> ยังไม่ได้ตรวจภาพใดเลย",
+   "เขียน complication เป็น <b>cirrhosis กับ liver failure</b> ซึ่งเป็นเส้นทางเดียวกัน — ที่ถูกคือเลือกคนละกลไก เช่น <b>cirrhosis กับ variceal bleeding</b> หรือกับขาด vitamin K",
+   "<b>Idiopathic neonatal hepatitis</b> ทำให้ gallbladder เล็กได้ แต่อุจจาระยังมีสีสลับซีด — จะถูกถ้าทารกน้ำหนักแรกเกิดน้อย ม้ามโต และ <b>HIDA เห็นสารลงลำไส้</b>",
+   "<b>Citrin deficiency (NICCD)</b> พบในเอเชีย เหลืองพร้อมแก้มยุ้ยและ albumin ต่ำ — จะถูกถ้าทารก 3 เดือนมี <b>citrulline สูง galactose สูง</b> และดีขึ้นเมื่อเปลี่ยนเป็นนม lactose-free + MCT"
+  ],
+  "trap": "นัดดูอีก 1 เดือนเพราะทารกน้ำหนักขึ้นดี ทำให้<b>พ้นช่วง Kasai</b> · อีกจุดคือข้อ 3 เขียน liver biopsy อย่างเดียว ให้เขียน <b>\"intraoperative cholangiogram (± liver biopsy ก่อนผ่าตัด)\"</b> และสั่ง vitamin K ควบคู่",
+  "summary": [
+   "แกน: เหลืองนาน + อุจจาระซีด + <b>direct bilirubin สูง + ไม่เห็น gallbladder</b> = biliary atresia",
+   "Direct bilirubin ผิดปกติเมื่อ <b>&gt; 1 mg/dL</b> หรือเกิน 20% ของ total · ทารกเหลือง ≥ 2 สัปดาห์ต้องเจาะแยกทุกราย",
+   "ลำดับตรวจ: ultrasound → LFT, GGT, INR → <b>liver biopsy → intraoperative cholangiogram</b>",
+   "IOC ปกติ = สีลง duodenum และเข้าท่อในตับ · ตัน → ทำ <b>Kasai portoenterostomy ทันที</b>",
+   "Complication กลุ่มตับ: <b>cirrhosis, portal hypertension (varices, ascites, ม้ามโต)</b>, liver failure",
+   "กลุ่มดูดซึม: ขาด <b>vitamin K (เลือดออกในสมอง), D (rickets), A, E</b> และโตช้า",
+   "กลุ่มหลังผ่าตัด: <b>ascending cholangitis</b> บ่อยในปีแรก · เปลี่ยนตับเมื่อ Kasai ไม่ได้ผล"
+  ],
+  "mnemonic": "<b>\"ซีด – เข้ม – แข็ง – หาย\"</b> = อุจจาระซีด ปัสสาวะเข้ม ตับแข็ง ถุงน้ำดีหาย → Kasai ก่อน 60 วัน",
+  "guide": "NASPGHAN/ESPGHAN Guideline for the Evaluation of Cholestatic Jaundice in Infants 2017; Holcomb and Ashcraft's Pediatric Surgery 7th ed. (2020) บท Biliary Atresia",
+  "opinion": "<b>เห็นด้วยกับลายมือ BA</b> และตัดเครื่องหมายคำถามได้ <b>ความมั่นใจสูง</b> · complication ข้อที่สองที่ไฟล์เว้นไว้ เว็บเสนอ <b>portal hypertension</b> · ข้อ 3 ตอบ intraoperative cholangiogram แล้ววงเล็บ biopsy",
+  "variants": [
+   "BA อายุ 18 เดือน อาเจียนเป็นเลือดสด ม้ามโต → <b>esophageal varices</b> ให้ octreotide + antibiotic แล้วส่องกล้อง",
+   "BA อายุ 120 วัน ascites INR 2.5 ไม่เคยผ่า → <b>ส่งประเมิน liver transplantation</b> แทน Kasai",
+   "BA ข้อมือบวม ขาโก่ง ALP สูงมาก → <b>rickets จากขาด vitamin D</b>",
+   "ทารกเหลือง direct สูง หัวใจอยู่ขวา ม้ามหลายอัน → <b>BA with splenic malformation</b>"
+  ]
+ },
+ "MDCU74|RoB|15": {
+  "interp": "เด็กชาย 14 ปี สูง 144 cm ต่ำกว่า P3 แต่<b>โตปีละ 5 cm สม่ำเสมอ</b> bone age 11.5 ปี อัณฑะ 3 mL แม่มีประจำเดือนช้า = <b>constitutional delay</b> ถามคำนวณ MPH อ่านกราฟ เหตุผล และคำแนะนำ",
+  "why": "เด็กเตี้ยต้องแยกว่าโตช้าหรือแค่เริ่มช้า <b>height velocity 5 cm/ปี</b> อยู่ในเกณฑ์ 4–6 จึงไม่ใช่โรคฮอร์โมน จุดบนกราฟดูตกหลัง 12 ปีเพราะเพื่อนเริ่ม growth spurt ก่อน กระดูกช้า 2.5 ปีแปลว่า growth plate ยังเปิดและมีเวลาโตเหลือ เมื่อลงส่วนสูงที่<b>อายุกระดูก</b>ก็กลับเข้าช่วงปกติ <b>MPH = (170 + 157 + 13)/2 = 170 cm</b> จึงคาดว่าสูงใกล้พ่อแม่ ประจำเดือนแรกของแม่ที่ 15 ปีเป็นหลักฐานว่าครอบครัวเข้าวัยหนุ่มสาวช้า · ไฟล์เขียน <b>\"Constitutional delayed growth and development\"</b> และให้ประวัติแม่มีประจำเดือนตอน 15 ปี",
+  "wrong": [
+   "<b>Familial short stature</b> velocity ปกติเหมือนกัน แต่กระดูกเท่าอายุจริงและพ่อแม่เตี้ย — จะถูกถ้าพ่อ 158 แม่ 146 cm เด็ก<b>bone age 14 ปี</b> และเข้าวัยหนุ่มแล้วตามเวลา",
+   "<b>Growth hormone deficiency</b> กระดูกช้าเหมือนกัน แต่โตน้อยกว่า 4 cm/ปี หน้าเด็ก อ้วนกลางตัว — จะถูกถ้าเด็ก<b>โตแค่ 2.5 cm ในปีที่ผ่านมา</b> IGF-1 ต่ำ เคยน้ำตาลต่ำแรกเกิด",
+   "<b>Acquired hypothyroidism</b> ทำให้หยุดสูงและกระดูกช้ามาก แต่น้ำหนักมักขึ้น — จะถูกถ้าเด็ก<b>เคยอยู่ P50 แล้วตกข้ามเส้น</b> ท้องผูก ขี้หนาว goiter TSH สูง",
+   "<b>Kallmann syndrome</b> อัณฑะเล็กในวัยนี้เหมือนกัน — จะถูกถ้าเด็ก<b>ดมกลิ่นไม่ได้</b> เคยผ่าตัดอัณฑะไม่ลงถุง และถึง 16–18 ปีแล้วยังไม่เข้าวัยหนุ่ม"
+  ],
+  "trap": "คิด MPH ลืมบวก 13 หรือลบแทน จะได้ 157 แล้วสรุปผิดเป็น familial short stature — ลูกชาย<b>+13</b> ลูกสาว<b>−13</b> ก่อนหารสอง · อย่าเขียนว่ากราฟตกคือผิดปกติ ให้คำนวณ<b>cm ต่อปี</b>ให้อาจารย์เห็น",
+  "summary": [
+   "แกน: เตี้ย + <b>velocity ปกติ + bone age ช้า + ครอบครัวเป็นหนุ่มสาวช้า</b> = CDGP",
+   "<b>MPH</b> ชาย (พ่อ + แม่ + 13)/2 · หญิง (พ่อ + แม่ − 13)/2 · ช่วง ± 8.5 cm",
+   "Velocity ก่อนวัยหนุ่มสาว <b>4–6 cm/ปี</b> · ต่ำกว่า 4 ต้องหาโรค · ช่วง spurt ชายราว 9–10 cm/ปี",
+   "Delayed puberty: <b>ชายอัณฑะ &lt; 4 mL ที่ 14 ปี · หญิงไม่มีเต้านมที่ 13 ปี</b>",
+   "Bone age: <b>ช้า</b> = CDGP, GHD, hypothyroid · <b>เท่าอายุ</b> = familial, Turner syndrome",
+   "ดูแล: ให้ความมั่นใจ วัดซ้ำ<b>ทุก 6 เดือน</b> · เครียดมากใช้ testosterone ขนาดต่ำ 3–6 เดือนโดยผู้เชี่ยวชาญ",
+   "Red flags: velocity ต่ำ <b>ปวดหัว ตามัว ดมกลิ่นไม่ได้</b> สัดส่วนตัวผิด น้ำหนักลด ท้องเสียเรื้อรัง"
+  ],
+  "mnemonic": "<b>\"กระดูกช้า แม่มาช้า โตปีละห้า สูงทันพ่อ\"</b>",
+  "guide": "Nelson Textbook of Pediatrics 22nd ed. (2024) บท Short Stature และ Delayed Puberty; Palmert & Dunkel, Delayed Puberty, N Engl J Med 2012",
+  "opinion": "<b>เห็นด้วยกับคีย์ constitutional delay ความมั่นใจสูง</b> เพราะไฟล์ให้ประวัติประจำเดือนแม่และชื่อโรค แต่<b>ตัวเลขบนกราฟกับ bone age เว็บแต่ง</b>เพราะไฟล์ไม่มี growth chart · เขียนวิธีคิด MPH ให้เห็น",
+  "variants": [
+   "เด็กหญิง 13 ปี สูง 128 cm คอมีพังผืด ไม่มีเต้านม → <b>Turner syndrome</b> ส่ง karyotype",
+   "พ่อ 175 แม่ 160 ลูกสาวควรสูงราวเท่าไร → <b>MPH 161 cm</b> (ช่วง 152.5–169.5)",
+   "เด็กชาย 10 ปี เตี้ยลง ปวดหัว ตามองด้านข้างไม่เห็น → <b>craniopharyngioma</b> ทำ MRI",
+   "เด็กหญิง 7 ปี มีเต้านม โต 9 cm/ปี bone age 10 ปี → <b>precocious puberty</b> ตรวจ LH/FSH"
+  ]
+ },
+ "MDCU74|RoB|16": {
+  "interp": "EKG ทารก 8 เดือน <b>narrow QRS สม่ำเสมอราว 280/min ไม่เห็น P wave</b> ยังไม่ช็อก = stable SVT ถามอ่าน EKG และการรักษาโดยระบุชื่อยา ขนาด และ<b>วิธีให้</b> ซึ่งเป็นใจความของคะแนน",
+  "why": "ช่อง R–R ราว 5.4 ช่องเล็ก คือ 1,500/5.4 ได้ราว <b>280/min</b> เกิน 220 ในทารก เท่ากันทุก beat และ QRS แคบ จึงเป็น SVT ไม่ใช่ sinus tachycardia วงจรส่วนใหญ่วิ่งผ่าน AV node จึงตัดได้ด้วยการบล็อก node ชั่วครู่ ทารกความดันดีเริ่มด้วย<b>น้ำแข็งที่ครึ่งบนของหน้า</b> แล้ว <b>adenosine 0.1 mg/kg = 0.8 mg</b> ยานี้หมดฤทธิ์ใน 10 วินาที จึงต้องดันเร็วใน 1–2 วินาทีทางเส้นใหญ่ใกล้หัวใจและ <b>flush NSS 5 mL ทันที</b> ไม่อย่างนั้นยาหมดก่อนถึงหัวใจ · ไฟล์จดว่า <b>\"ข้อ SVT ให้รูป วิธีการรักษาบอกชื่อยาและรูปแบบการให้\"</b> ไม่ได้จดชื่อยา",
+  "wrong": [
+   "<b>Sinus tachycardia</b> เร็วและ QRS แคบเหมือนกัน แต่มี P wave นำและอัตราแกว่ง — จะถูกถ้าทารกไข้ 39.5 °C ขาดน้ำ <b>HR 190 ลดลงเมื่อหลับ</b> และรักษาที่สาเหตุ",
+   "<b>Synchronized cardioversion ทันที</b> เจ็บและต้องให้ยาสงบ ยังไม่จำเป็นเมื่อความดันดี — จะถูกถ้าทารก<b>ซึม ความดันต่ำ capillary refill 5 วินาที</b> ให้ 0.5–1 J/kg",
+   "<b>Verapamil IV</b> หยุด SVT ในผู้ใหญ่ได้ แต่ทารกความดันตกและหัวใจหยุดได้ — จะถูกถ้าเป็น<b>เด็กโตหรือผู้ใหญ่</b>ความดันปกติ ไม่มี WPW ที่ adenosine ไม่ได้ผล",
+   "<b>Ventricular tachycardia</b> เร็วสม่ำเสมอได้ แต่ QRS กว้าง — จะถูกถ้า <b>QRS เกิน 0.09 วินาที</b> และมี AV dissociation ใช้ amiodarone 5 mg/kg หรือ cardioversion"
+  ],
+  "trap": "เขียนแค่ \"adenosine IV\" เสียคะแนนส่วนรูปแบบการให้ — ต้องมีคำว่า <b>rapid push + immediate NSS flush</b> และคิดขนาดเป็น mg ให้ดู · อย่าใช้ 6 mg แบบผู้ใหญ่กับทารก 8 kg และอย่าสั่ง <b>Valsalva หรือกดลูกตา</b>",
+  "summary": [
+   "แกน: narrow QRS, regular, <b>≥ 220 ในทารก หรือ ≥ 180 ในเด็ก</b>, ไม่เห็น P wave = SVT",
+   "<b>Stable</b>: vagal (น้ำแข็งหน้า 15–20 วินาที เด็กโตเป่าหลอด) → adenosine",
+   "<b>Adenosine 0.1 mg/kg (สูงสุด 6 mg) → 0.2 mg/kg (สูงสุด 12 mg)</b>",
+   "วิธีให้: IV เส้นใหญ่ที่ข้อพับแขน, <b>3-way สอง syringe, push 1–2 วินาที, NSS 5 mL ทันที</b>, บันทึก EKG ต่อเนื่อง",
+   "<b>Unstable</b>: synchronized cardioversion 0.5–1 J/kg แล้ว 2 J/kg ไม่รอยา",
+   "หลังหาย: 12-lead EKG หา <b>delta wave (WPW)</b>, echo, ให้ยาป้องกันซ้ำ เช่น propranolol โดยกุมารแพทย์โรคหัวใจ",
+   "ทารกมาด้วย<b>งอแง ดูดนมน้อย ซีด</b> นานเกิน 24–48 ชั่วโมงเกิด heart failure ได้"
+  ],
+  "mnemonic": "<b>\"น้ำแข็ง – ศูนย์จุดหนึ่ง – ดันแล้วล้าง\"</b> (ice, 0.1 mg/kg, push–flush)",
+  "guide": "AHA Pediatric Advanced Life Support Guidelines 2020 (Tachyarrhythmia With a Pulse); Nelson Textbook of Pediatrics 22nd ed. (2024) บท Disturbances of Rate and Rhythm",
+  "opinion": "<b>เห็นด้วยกับหัวข้อ SVT ในไฟล์ ความมั่นใจสูง</b> ยาที่ต้องการคือ adenosine ตรงกับไฟล์ปี 73 · <b>รูปยืมจากปี 73</b> อายุและน้ำหนักเว็บเลือกให้เข้ากับอัตราในรูป · เขียนชื่อยา ขนาด วิธีให้ในบรรทัดเดียว",
+  "variants": [
+   "ให้ adenosine แล้วเห็นคลื่นฟันเลื่อย 300/min → <b>atrial flutter</b> ทำ synchronized cardioversion",
+   "หลังหยุด SVT พบ PR สั้นและ delta wave → <b>WPW syndrome</b> เลี่ยง digoxin และ verapamil",
+   "ทารกมี SVT หาเส้นเลือดไม่ได้ ซีดเย็น → <b>cardioversion ก่อน</b> หรือให้ adenosine ทาง IO",
+   "เด็ก 10 ปี HR 45 หลังให้ adenosine 3 วินาทีแล้วกลับมาเอง → <b>เฝ้าดู</b> เป็น AV block ชั่วคราว"
+  ]
+ }
+}

@@ -1,0 +1,205 @@
+{
+ "MDCU66|RoB|8": {
+  "interp": "เด็กซีดตั้งแต่ทารก เหลือง หน้าผากโหนก ตับม้ามโต กับสเมียร์ตัวเล็กซีดที่มี target cell และ NRC = <b>thalassemia disease</b> คะแนนแบ่งเป็นบรรยายสเมียร์ ชื่อโรค และ<b>วิธีแยกจาก IDA พร้อมการตรวจยืนยัน</b>",
+  "why": "สายโกลบินที่ไม่สมดุลตกตะกอนในเม็ดเลือดแดงตัวอ่อน เซลล์จึงแตกทั้งในไขกระดูกและในม้าม ร่างกายตอบด้วยการเร่งสร้างเลือดนอกไขกระดูก จึงเห็น <b>NRC, polychromasia</b> และได้ตับม้ามโตกับ frontal bossing ซึ่ง<b>การขาดเหล็กอธิบายไม่ได้</b> ส่วน target cell เกิดเพราะผิวเซลล์มากเกินฮีโมโกลบินข้างใน การยืนยันใช้ <b>Hb typing ที่เจาะก่อนให้เลือด</b> เพราะ Hb A ของผู้บริจาคจะบังผล ฝั่ง IDA ยืนยันด้วย <b>ferritin ต่ำ</b> · ในไทยรูปแบบที่พบมากคือ β-thalassemia/Hb E · ไฟล์จดคำตอบไว้สองโรคว่า <b>\"Thalassemia/Iron deficiency anemia\"</b> โดยไม่มีรูปและไม่มีคีย์ลายมือ",
+  "wrong": [
+   "<b>Iron deficiency anemia</b> ตัวเล็กซีดเหมือนกัน แต่ไม่เหลือง ตับม้ามไม่โต และไม่มี NRC — จะถูกถ้าเป็นเด็ก 18 เดือนดื่มนมวัววันละ 1 ลิตร สเมียร์มี <b>pencil cell และ RDW สูง</b> ferritin 5 ng/mL",
+   "<b>Thalassemia trait</b> มี MCV ต่ำและ target cell ได้ แต่ Hb เกือบปกติและโตสมวัย — จะถูกถ้าเป็นเด็กแข็งแรง ตรวจคัดกรองพบ <b>Hb 11, MCV 65</b> ตับม้ามคลำไม่ได้ Hb A<sub>2</sub> 5%",
+   "<b>Hereditary spherocytosis</b> ซีด เหลือง ม้ามโตเช่นกัน แต่เซลล์กลมทึบไม่มีวงซีด และ MCHC สูง — จะถูกถ้าเป็นเด็กที่พ่อเคยตัดม้าม สเมียร์เต็มไปด้วย <b>spherocyte และ DAT negative</b>",
+   "<b>G6PD deficiency</b> เป็น hemolysis เฉียบพลัน เม็ดเลือดขนาดปกติ มี bite cell — จะถูกถ้าเป็นเด็กชายที่เคยแข็งแรงดี ซีดเหลืองและ<b>ปัสสาวะสีโคล่าหลังกินถั่วปากอ้า</b> 2 วัน"
+  ],
+  "trap": "เห็น hypochromic microcytic แล้วเขียน IDA และสั่งเหล็กทันที — ก่อนลงชื่อโรคให้หา<b>สามอย่างคือ NRC, target cell จำนวนมาก และตับม้ามโต</b> เจอแล้วให้ไปทาง thalassemia · อีกจุดที่เสียคือส่ง <b>Hb typing หลังให้เลือด</b>",
+  "summary": [
+   "แกน: <b>hypochromic microcytic + target cell + poikilocytosis + NRC</b> ร่วมกับตับม้ามโต = thalassemia disease",
+   "ลำดับอ่านสเมียร์: ขนาดเทียบนิวเคลียส small lymphocyte → <b>central pallor ปกติไม่เกิน 1/3</b> → รูปร่าง → inclusion → NRC → WBC → platelet",
+   "IDA: <b>pencil cell, RBC count ต่ำ, RDW สูง, ferritin ต่ำ</b>, TIBC สูง ตับม้ามไม่โต",
+   "แปล Hb typing: Hb E + F เด่น = <b>β-thal/Hb E</b> · Hb A<sub>2</sub> &gt; 3.5% = β-thal trait · α-thal trait ผลปกติ ต้องใช้ DNA",
+   "Mentzer index (MCV/RBC) <b>&lt; 13 เอียงไป thal trait, &gt; 13 เอียงไป IDA</b> ใช้คัดกรองเท่านั้น",
+   "รักษา IDA: elemental iron <b>3–6 mg/kg/วัน</b> จน Hb ปกติแล้วต่ออีก 2–3 เดือน Hb ควรขึ้น ≥ 1 g/dL ใน 4 สัปดาห์",
+   "รักษา thalassemia disease: folic acid, <b>ให้เลือดตามความรุนแรง, ขับเหล็ก</b>, ตรวจพ่อแม่ และ genetic counseling"
+  ],
+  "mnemonic": "<b>\"เป้า + นิวเคลียส + ม้ามโต = Thal\"</b> · \"ดินสอ + นมวัว + ferritin ต่ำ = IDA\"",
+  "guide": "Nelson Textbook of Pediatrics 22nd ed. (2024) บท Thalassemia Syndromes และ Iron-Deficiency Anemia; TIF Guidelines for the Management of Transfusion-Dependent Thalassaemia 4th ed. (2021)",
+  "opinion": "ไฟล์จดทั้ง thalassemia และ IDA และ<b>ไม่มีรูป</b> เคสกับสเมียร์นี้ Claude แต่งให้เหลือคำตอบเดียว · <b>ความมั่นใจปานกลาง</b>ว่าตรงรูปจริง แต่สูงเรื่องหลักแยกโรค ตอนสอบถ้าไม่เห็น NRC และเห็น pencil cell ให้ตอบ IDA",
+  "variants": [
+   "β-thal/Hb E มีไข้ Hb ลดจาก 7 เป็น 4 g/dL retic ต่ำ → <b>aplastic crisis จาก parvovirus B19</b> ให้ PRC",
+   "เด็ก Hb H disease ซีดลงเร็วหลังไข้สูง ปัสสาวะเข้ม → <b>acute hemolysis</b> ให้เลือดและรักษาการติดเชื้อ",
+   "ให้เลือดมาแล้วราว 20 ครั้ง ferritin 1,800 ng/mL → เริ่ม <b>iron chelation</b>",
+   "พ่อเป็น β-thal trait แม่เป็น Hb E trait ถามครรภ์หน้า → เสี่ยง <b>β-thal/Hb E 25%</b> เสนอ prenatal diagnosis"
+  ]
+ },
+ "MDCU66|RoB|9": {
+  "interp": "ทารก 6 สัปดาห์ เหลืองนาน <b>อุจจาระซีด ปัสสาวะเข้ม ตับแข็ง</b> direct bilirubin 6.9 จาก 9.8 mg/dL = biliary atresia ถามสามขั้นคือโรค แนวทางตรวจที่<b>แยก choledochal cyst</b> และการรักษาที่ต้องแข่งกับเวลา",
+  "why": "Direct bilirubin เกิน 1 mg/dL ผิดปกติทุกวัย แปลว่าน้ำดีคั่งไม่ใช่เหลืองจากนมแม่ อุจจาระที่<b>ซีดต่อเนื่อง</b>บอกว่าน้ำดีไม่ลงลำไส้เลย และ GGT 720 เข้ากับท่อน้ำดีอุดตัน พังผืดลามเข้าตับทุกสัปดาห์ ผลของ Kasai จึงขึ้นกับอายุ จึงต้องตรวจให้จบใน<b>ไม่กี่วันเพื่อผ่าก่อน 60 วัน</b> Ultrasound มาก่อนเพราะเห็นถุงน้ำของ choledochal cyst ได้ทันที แต่ผลปกติไม่ตัด BA การยืนยันคือ <b>intraoperative cholangiogram</b> ซึ่งถ้าตันก็ทำ Kasai ต่อในคราวเดียว · ไฟล์เขียน Biliary atresia และจดให้แยก <b>\"choledochal cyst & BA → ประวัติ, การวินิจฉัย, Tx ; U/S\"</b>",
+  "wrong": [
+   "<b>Choledochal cyst</b> ให้ direct jaundice เหมือนกัน แต่ ultrasound เห็นถุงน้ำที่ CBD และท่อในตับขยาย — จะถูกถ้าเป็นเด็กหญิง 3 ปี <b>เหลืองเป็น ๆ หาย ๆ ปวดท้อง คลำก้อนใต้ชายโครงขวา</b>",
+   "<b>Breast milk jaundice</b> ทารกโตดีเหมือนกัน แต่ bilirubin เป็น indirect และอุจจาระเหลืองปกติ — จะถูกถ้าเป็นทารก 3 สัปดาห์กินนมแม่ล้วน <b>direct bilirubin 0.4 mg/dL</b> ตับไม่โต",
+   "<b>Neonatal hepatitis</b> อุจจาระมักยังมีสีบ้าง transaminase สูงเด่นกว่า GGT และถุงน้ำดีปกติ — จะถูกถ้าเป็นทารกน้ำหนักน้อย ALT 600 และ biopsy พบ <b>giant cell transformation</b> ไม่มี bile plug",
+   "ใช้ <b>HIDA scan เป็นตัวยืนยัน</b> พลาดเพราะ cholestasis รุนแรงจากเหตุอื่นก็ไม่ขับสาร และเสียเวลารอ phenobarbital — จะถูกถ้าใช้<b>ตัด BA ออก</b>เมื่อเห็นสารลงลำไส้ชัด"
+  ],
+  "trap": "ทารกดูแข็งแรงและน้ำหนักขึ้น จึงมักนัดดูอาการต่ออีกเดือน — ให้<b>ขอดูสีอุจจาระเองและแยก direct bilirubin</b> ทุกรายที่เหลืองเกิน 2 สัปดาห์ · ultrasound ปกติห้ามหยุดหา · อย่าลืมเขียน <b>vitamin K ก่อนผ่าตัด</b>",
+  "summary": [
+   "แกน: เหลืองเกิน 2 สัปดาห์ + <b>direct bilirubin &gt; 1 mg/dL + อุจจาระซีด</b> = สงสัย BA จนกว่าจะพิสูจน์ได้",
+   "สาเหตุที่ต้องหาคู่กันเพราะรักษาได้ทันที: <b>sepsis/UTI, hypothyroidism, galactosemia</b> และดู INR กับ glucose",
+   "Ultrasound หลังงดนมราว 4 ชั่วโมง: BA = <b>ถุงน้ำดีเล็ก/ไม่เห็น + triangular cord sign</b> ท่อไม่ขยาย",
+   "Liver biopsy: <b>bile ductular proliferation, bile plugs, portal fibrosis</b> แม่นราว 90%",
+   "<b>Kasai ก่อน 60 วัน</b> น้ำดีไหลได้ราวสองในสาม หลัง 90 วันเหลือราวหนึ่งในห้า",
+   "หลังผ่า: เฝ้า <b>ascending cholangitis</b>, vitamin A D E K, นม MCT, ursodeoxycholic acid และ portal hypertension",
+   "Bilirubin ไม่ลงใน 3 เดือน หรือตับวาย → <b>liver transplantation</b> · choledochal cyst → ตัดถุงน้ำ + Roux-en-Y hepaticojejunostomy"
+  ],
+  "mnemonic": "<b>\"อึซีด – direct สูง – ถุงน้ำดีฝ่อ – Kasai ก่อน 60 วัน\"</b>",
+  "guide": "NASPGHAN/ESPGHAN Guideline for the Evaluation of Cholestatic Jaundice in Infants 2017; Nelson Textbook of Pediatrics 22nd ed. (2024) บท Cholestasis",
+  "opinion": "<b>เห็นด้วยกับไฟล์ ความมั่นใจสูง</b> ว่าเป็น biliary atresia และใช้ U/S แยก choledochal cyst แต่คีย์ลายมือไม่ได้เขียนขั้นยืนยันและการรักษา ตอนสอบต้องเติม <b>intraoperative cholangiogram และ Kasai ก่อน 60 วัน</b>",
+  "variants": [
+   "หลัง Kasai 2 เดือน ไข้ เหลืองขึ้น อุจจาระกลับมาซีด → <b>ascending cholangitis</b> ให้ IV antibiotic คลุม gram-negative",
+   "ทารก cholestasis ซึม มีจ้ำเลือดและกระหม่อมโป่ง → <b>เลือดออกในสมองจากขาด vitamin K</b> ให้ vitamin K IV",
+   "Cholestasis + หน้าผากกว้าง คางแหลม peripheral PS และ butterfly vertebra → <b>Alagille syndrome</b>",
+   "ทารกเหลือง ซึม อาเจียน ต้อกระจก reducing substance บวก → <b>galactosemia</b> งดนมที่มี lactose ทันที"
+  ]
+ },
+ "MDCU75|RoD|1": {
+  "interp": "ทารก 6 สัปดาห์ <b>อาเจียนพุ่งไม่มีน้ำดี</b>หลังนม 10 นาที เพิ่งเกิด 2 ครั้ง ถามสองอย่างคือ DDx 3 โรค กับประวัติและตรวจร่างกายเพิ่ม คะแนนอยู่ที่มี <b>HPS ในรายการ</b>และถาม red flags ครบ",
+  "why": "อายุกับสีอาเจียนคัดโรคได้มากที่สุด กล้ามเนื้อ pylorus หนาขึ้นหลังเกิดจนตันช่วง <b>3–6 สัปดาห์</b> กระเพาะจึงบีบแรงให้นมพุ่ง และไม่มีน้ำดีเพราะอุดเหนือ ampulla แต่เพิ่งอาเจียน 2 ครั้ง จึงต้องเก็บโรคที่พบบ่อยกว่าอย่าง <b>GER และ overfeeding</b> ไว้ด้วย คำถามที่แยกได้จริงคือ สีอาเจียน หิวต่อหรือซึม ปริมาณนมต่อวัน และน้ำหนักที่ขึ้น ส่วนตรวจร่างกายต้องประเมินการขาดน้ำ <b>คลำ olive mass</b> และดูกระหม่อมกับเส้นรอบศีรษะ · ไฟล์จด <b>\"GER, GERD, Overfeeding, Gut obstruct/stenosis (เช่น pyloric stenosis), ICP\"</b> และให้แยก vomiting กับ regurgitation",
+  "wrong": [
+   "เขียน <b>GER กับ GERD เป็นสองโรค</b>แล้วไม่มี HPS เสียโอกาสแสดงกลไกอื่น — จะถูกถ้าเป็นทารก 3 เดือน<b>แหวะไหลออกเองหลังทุกมื้อ</b> น้ำหนักขึ้นดี อารมณ์ดี ซึ่งเป็น GER ชัด",
+   "<b>Malrotation with midgut volvulus</b> อาเจียนพุ่งได้ แต่มีน้ำดีสีเขียวและทารกทรุดเร็ว — จะถูกถ้าเป็นทารก 5 วัน <b>อาเจียนเขียว ร้องไม่หยุด ถ่ายเป็นเลือด</b> ต้องผ่าตัดด่วน",
+   "<b>Gastroenteritis</b> มักมีไข้หรือถ่ายเหลวและมีคนรอบตัวป่วย — จะถูกถ้าเป็นเด็ก 10 เดือน อาเจียนวันแรกแล้ว<b>ถ่ายเหลวเป็นน้ำ 8 ครั้ง</b> มีพี่ป่วยอาการเดียวกัน",
+   "<b>Congenital adrenal hyperplasia</b> อาเจียนและขาดน้ำได้ แต่เกลือแร่กลับทิศกับ HPS คือ K สูงและ metabolic acidosis — จะถูกถ้าเป็นทารก 2 สัปดาห์ช็อก <b>Na 118, K 7.2</b> อวัยวะเพศคล้ำ"
+  ],
+  "trap": "เขียนประวัติเป็นรายการยาวแต่<b>ไม่ถามสีอาเจียน</b> ซึ่งเปลี่ยนจากรอดูได้เป็นผ่าตัดด่วน · ลืมสาเหตุนอกท้อง เช่น <b>ICP สูง, UTI, meningitis</b> ให้เขียนหมวดไข้ กระหม่อม และเส้นรอบศีรษะแยกเป็นบรรทัดของตัวเอง",
+  "summary": [
+   "แกน: อายุ 3–6 สัปดาห์ + อาเจียนพุ่งไม่มีน้ำดี + <b>หิวทันทีหลังอาเจียน</b> = HPS จนกว่าจะพิสูจน์ได้",
+   "<b>GER</b>: แหวะ น้ำหนักขึ้นดี หายเองใน 12–18 เดือน · <b>GERD</b>: มีน้ำหนักไม่ขึ้น ไอสำลัก หรือ esophagitis",
+   "<b>Overfeeding</b>: นมเกินราว 150–180 mL/kg/วัน แก้ด้วยลดปริมาณ ไล่ลม จับตัวตั้งหลังนม",
+   "Ultrasound HPS: <b>muscle thickness ≥ 3 mm, channel length ≥ 15 mm</b>",
+   "Lab HPS: <b>hypochloremic hypokalemic metabolic alkalosis</b> ปัสสาวะเป็นกรดได้เมื่อขาดน้ำมาก",
+   "รักษา HPS: <b>แก้น้ำและเกลือแร่ก่อน</b> จน HCO<sub>3</sub> และ Cl ใกล้ปกติ แล้วจึง pyloromyotomy",
+   "Red flags: น้ำดี เลือด ไข้ ซึม ท้องอืด <b>น้ำหนักไม่ขึ้น กระหม่อมโป่ง</b>"
+  ],
+  "mnemonic": "<b>\"สี – แรง – หิว – หนัก – หัว\"</b> = สีอาเจียน พุ่งแรงไหม หิวต่อไหม น้ำหนัก กระหม่อม/รอบศีรษะ",
+  "guide": "Nelson Textbook of Pediatrics 22nd ed. (2024) บท Pyloric Stenosis and Other Congenital Anomalies of the Stomach; NASPGHAN/ESPGHAN Pediatric GER Guidelines 2018",
+  "opinion": "<b>เห็นด้วยกับคีย์ ความมั่นใจสูง</b> แต่ควรเขียนชื่อ <b>hypertrophic pyloric stenosis</b> แทน gut obstruction และเลือก 3 โรคที่กลไกต่างกัน · คำว่า non-bilious เว็บเติมเอง ต้นฉบับไม่ได้บอกสีอาเจียน",
+  "variants": [
+   "HPS ขาดน้ำ Cl 82, HCO<sub>3</sub> 36 ผ่าตัดเลยไหม → <b>ยังไม่ผ่า</b> ให้ NSS bolus แล้ว D5 ใน saline + KCl เมื่อปัสสาวะออก",
+   "ทารก 4 วัน อาเจียนเขียว ท้องไม่อืด → NPO, OG tube, <b>upper GI series ด่วน</b> และตามศัลยแพทย์",
+   "ทารกแรกเกิด Down syndrome อาเจียนมีน้ำดี ฟิล์ม double bubble → <b>duodenal atresia</b>",
+   "ทารก 2 เดือน อาเจียน ซึม retinal hemorrhage → <b>abusive head trauma</b> ทำ CT brain และ admit"
+  ]
+ },
+ "MDCU75|RoD|2": {
+  "interp": "สไลด์เลือดเด็กซีดเรื้อรัง ให้เลื่อนดูเองได้ ถามคำบรรยาย โรค และ DDx พร้อมการตรวจแยก คะแนนมากสุดอยู่ที่ <b>hypochromic microcytic + anisopoikilocytosis</b> และเขียน <b>WBC กับ platelet ปกติ</b>ให้ครบ",
+  "why": "ตัวเล็กและซีดหมายถึงสร้างฮีโมโกลบินได้น้อย ซึ่งมาจาก<b>ขาดเหล็กหรือขาดสายโกลบิน</b> สิ่งที่ผลักไป thalassemia คือ target cell หลายตัว teardrop และรูปร่างหลากหลายมากโดย platelet ไม่สูง ส่วน pencil cell ที่เจอนาน ๆ ตัวไม่พอเป็น IDA และ eosinophil 2 ตัวใน field เดียวก็<b>ไม่พอเรียก eosinophilia</b> จึงไม่ใช่ APDE ที่ RBC ปกติ การแยกจริงต้องใช้ <b>ferritin คู่ CRP แล้ว Hb typing</b> เพราะสเมียร์อย่างเดียวซ้อนทับกันได้ · ไฟล์จด <b>\"hypochromic microcytic RBC, anisopoikilocytosis WBC: normal, Plt: normal\"</b> วินิจฉัย Thalassemia และบอกว่าหลายคนตอบ APDE",
+  "wrong": [
+   "<b>APDE</b> ถูกล่อด้วย eosinophil สองตัว แต่โรคนี้ RBC ปกติ เกล็ดเลือดซีดเพราะ granule น้อย — จะถูกถ้าเป็นเด็ก 6 ปี <b>จ้ำเขียวขึ้นเองตามแขนขา</b> platelet count ปกติ eosinophil 25%",
+   "<b>Iron deficiency anemia</b> เซลล์เด่นคือ pencil cell และ platelet มักสูง — จะถูกถ้าเป็นเด็กหญิง 13 ปีประจำเดือนมามาก สไลด์มี <b>pencil cell ทุก field</b> ferritin 4 ng/mL",
+   "<b>Anemia of chronic disease</b> ส่วนใหญ่เม็ดเลือดขนาดปกติหรือเล็กเพียงเล็กน้อย รูปร่างไม่แปลกมาก — จะถูกถ้าเป็นเด็ก JIA ที่ CRP สูง <b>ferritin สูงแต่ TIBC ต่ำ</b>",
+   "<b>Lead poisoning</b> ตัวเล็กซีดพร้อม basophilic stippling หยาบ — จะถูกถ้าเป็นเด็ก 3 ปี บ้านใกล้โรงงานหลอมแบตเตอรี่ ปวดท้อง พฤติกรรมเปลี่ยน <b>blood lead สูง</b>"
+  ],
+  "trap": "ดูเฉพาะ field ที่คนก่อนหน้าทิ้งไว้ ซึ่งอาจเป็นขอบสไลด์ที่เซลล์แบนไม่มีวงซีด — ให้เลื่อนไป<b>บริเวณที่เซลล์เรียงชิดแต่ไม่ซ้อน</b> ดูอย่างน้อย 5 field แล้วตอบตาม<b>เซลล์ส่วนใหญ่</b> ไม่ใช่เซลล์แปลกตัวเดียว",
+  "summary": [
+   "แกน: hypochromic microcytic + <b>target cell + anisopoikilocytosis</b> โดย WBC และ platelet ปกติ = thalassemia",
+   "เขียนคำตอบเป็น 3 บรรทัด: <b>RBC (size, color, shape, inclusion) / WBC / platelet</b> แล้วจึงลงชื่อโรค",
+   "DDx ตัวเล็กซีด: <b>thalassemia, IDA, chronic disease, sideroblastic, lead</b>",
+   "Target cell พบได้ใน <b>thalassemia, HbE, โรคตับ, หลังตัดม้าม</b> · teardrop บอกการสร้างเลือดนอกไขกระดูก",
+   "<b>Ferritin</b> ต่ำ = IDA · ปกติหรือสูง + TIBC ต่ำ = chronic disease · ดูคู่ CRP เสมอ",
+   "<b>Hb typing</b> ปกติไม่ตัด α-thal trait ต้องส่ง DNA · ขาดเหล็กทำให้ HbA<sub>2</sub> ต่ำลวง จึงแก้เหล็กก่อนแปลผล",
+   "Sideroblastic anemia ยืนยันด้วย <b>ring sideroblast</b> จาก Prussian blue ของไขกระดูก"
+  ],
+  "mnemonic": "<b>\"TAILS\"</b> = Thalassemia, Anemia of chronic disease, Iron deficiency, Lead, Sideroblastic",
+  "guide": "Nelson Textbook of Pediatrics 22nd ed. (2024) บท Evaluation of Anemia และ Thalassemia Syndromes; Dacie and Lewis Practical Haematology 12th ed. (2017)",
+  "opinion": "<b>เห็นด้วยกับคีย์ thalassemia ความมั่นใจปานกลาง</b> เพราะไม่มีสไลด์ในไฟล์และผู้สอบเห็นต่างกัน (pencil กับ target) ลักษณะเซลล์เรียบเรียงจากที่จำได้ · ตอนสอบบรรยายให้ครบก่อน แล้ววาง <b>IDA เป็น DDx แรก</b>",
+  "variants": [
+   "สไลด์มีเซลล์กลมทึบไม่มีวงซีด DAT บวก หลังไข้หวัด → <b>autoimmune hemolytic anemia</b> ให้ steroid",
+   "สไลด์มี schistocyte มาก platelet น้อย เด็กถ่ายเป็นเลือดมา 5 วัน → <b>hemolytic uremic syndrome</b>",
+   "สไลด์มี blast 60% Auer rod ชัด เกล็ดเลือดต่ำ → <b>acute myeloid leukemia</b> ส่งตรวจไขกระดูก",
+   "เม็ดเลือดแดงใหญ่ oval และ neutrophil 6 lobe ในเด็กกินมังสวิรัติเคร่ง → <b>ขาด vitamin B<sub>12</sub></b>"
+  ]
+ },
+ "MDCU75|RoD|3": {
+  "interp": "VCUG ของเด็กชาย 6 เดือนหลัง pyelonephritis เห็น contrast ย้อนถึงไตสองข้าง ureter คดโป่งและ calyx มน = <b>bilateral VUR grade V</b> ถามการอ่านพร้อม grade การรักษา และ<b>คำแนะนำแม่ 4 ข้อ</b>",
+  "why": "Contrast ใส่ทางสายสวนปัสสาวะ การเห็น ureter และ calyx จึงแปลว่า<b>ไหลย้อน</b> ไม่ใช่การขับออกจากไต ureter คดงอมากกับ papillary impression ที่หายทำให้เป็น grade V ระดับนี้และเป็นสองข้างหายเองน้อย จึงต้อง<b>ส่งต่อ urologist</b> ให้ยาป้องกันต่อเนื่อง และตัด <b>posterior urethral valves</b> เพราะเป็นเด็กชายและภาพนี้ไม่เห็น urethra สิ่งที่ทำลายไตคือ febrile UTI ซ้ำจนเป็นแผลเป็น คำแนะนำแม่ข้อแรกจึงเป็น<b>มีไข้ให้มาตรวจปัสสาวะทันที</b> · ไฟล์เขียน Vesicoureteral reflux และ <b>\"High grade VUR – consider referral\"</b> พร้อมแนะนำเรื่องความสะอาด ท้องผูก และ RNC",
+  "wrong": [
+   "<b>Hydronephrosis จาก UPJ obstruction</b> pelvis โป่งแต่ ureter ไม่โป่ง และ VCUG ไม่มีสีย้อนขึ้น — จะถูกถ้าเป็นทารกที่ ultrasound เห็น<b>กรวยไตโป่งข้างเดียว ureter ปกติ</b> และ diuretic renogram ระบายช้า",
+   "<b>Posterior urethral valves</b> ทำให้ VUR สองข้างได้ แต่ต้องเห็น posterior urethra โป่ง — จะถูกถ้าเป็นทารกชาย<b>ปัสสาวะไหลเป็นหยด</b> กระเพาะปัสสาวะผนังหนา VCUG เห็น keyhole sign",
+   "ให้ <b>antibiotic prophylaxis อย่างเดียวแล้วนัดดู</b> ไม่พอสำหรับสองข้างที่ระดับสูง — จะถูกถ้าเป็นเด็กหญิง 2 ปี <b>VUR grade II ข้างเดียว</b> ไม่มีไข้ซ้ำ ไตปกติ",
+   "แนะนำแม่ว่า<b>อย่าให้ลูกกลั้นปัสสาวะ</b> ใช้กับทารก 6 เดือนไม่ได้เพราะยังควบคุมไม่ได้ — จะถูกถ้าเป็น<b>เด็ก 5 ปีที่กลั้นปัสสาวะตอนอยู่โรงเรียน</b>และท้องผูก"
+  ],
+  "trap": "เขียนแค่ VUR โดย<b>ไม่บอก grade และไม่บอกสองข้าง</b> จึงต่อไปรักษาแบบระดับต่ำ — ให้นับจาก calyx: ทู่แต่ยังเห็น papilla = IV, <b>papillary impression หาย + ureter คดงอมาก = V</b> แล้วเขียนการหา PUV ตามทุกครั้งในเด็กชาย",
+  "summary": [
+   "แกน: VCUG มีสีถึงไต + ureter คดโป่ง + calyx มน = <b>VUR grade V</b> ส่งต่อผู้เชี่ยวชาญ",
+   "Grade: I ureter · II ถึง calyx ไม่โป่ง · III โป่งน้อย · <b>IV โป่งปานกลาง fornix หาย · V คดงอมาก papilla หาย</b>",
+   "CAP วันละครั้ง: <b>trimethoprim 2 mg/kg/วัน</b> (ในรูป TMP-SMX) หรือ nitrofurantoin 1–2 mg/kg/วัน ตรวจ G6PD ก่อน",
+   "ประเมินไต: creatinine, UA, <b>BP, ultrasound และ DMSA</b> หา scar ราว 4–6 เดือนหลังติดเชื้อ",
+   "ผ่าตัดเมื่อมี <b>breakthrough febrile UTI, scar ใหม่</b>, ไตโตช้า หรือไม่หายเมื่อโต",
+   "แม่ 4 ข้อ: <b>ไข้มาทันที · กินยาทุกวัน · สะอาดไม่แฉะและไม่ท้องผูก · มาตามนัด</b>",
+   "ติดตามด้วย <b>RNC</b> เพราะรังสีน้อยกว่า แต่ครั้งแรกในเด็กชายใช้ VCUG เพื่อเห็น urethra"
+  ],
+  "mnemonic": "<b>\"ไข้ – ยา – แห้ง – ถ่าย – นัด\"</b> = ไข้มาตรวจ กินยาทุกวัน ผ้าอ้อมแห้ง ถ่ายไม่แข็ง มาตามนัด",
+  "guide": "AUA Guideline on Management and Screening of Primary Vesicoureteral Reflux in Children 2010 (ทบทวน 2017); RIVUR Trial, N Engl J Med 2014; Nelson Textbook of Pediatrics 22nd ed. (2024)",
+  "opinion": "<b>เห็นด้วยกับคีย์ VUR</b> มั่นใจสูงว่า high grade สองข้าง ปานกลางว่าถึง V ทั้งคู่ · คำแนะนำเรื่องกลั้นปัสสาวะในไฟล์ควรปรับเป็น<b>เปลี่ยนผ้าอ้อมบ่อยและไข้ให้รีบมา</b> เขียน \"bilateral high-grade VUR (grade V)\"",
+  "variants": [
+   "เด็ก VUR grade IV กิน TMP-SMX อยู่ มีไข้ urine culture ขึ้น E. coli ดื้อยา → <b>breakthrough UTI</b> รักษาแล้วปรึกษาผ่าตัด",
+   "Febrile UTI ครั้งแรก อายุ 8 เดือน ultrasound ปกติ ตอบสนองดี → <b>ยังไม่ต้องทำ VCUG</b> ตามแนวทาง AAP",
+   "น้องแรกเกิดของเด็ก VUR ถามเรื่องตรวจ → เสี่ยงราว 1 ใน 4 เสนอ <b>renal ultrasound</b>",
+   "วัยรุ่นเคยเป็น VUR ความดัน 150/95 ไตเล็กข้างเดียว → <b>reflux nephropathy</b> ให้ ACE inhibitor"
+  ]
+ },
+ "MDCU75|RoD|4": {
+  "interp": "ภาพลิ้นแดงปุ่มเด่น ฝ่ามือแดง รอบปากแดงแห้ง รวมกับไข้ 6 วัน ผื่นลำตัว และตาแดงเว้นรอบม่านตา = <b>Kawasaki disease</b> ถามคำบรรยาย โรค ภาวะแทรกซ้อน และ<b>ชื่อยาเต็ม</b>ที่ใช้ป้องกัน",
+  "why": "ไม่มี test ใดยืนยันโรคนี้ จึงต้องนับอาการ: ไข้ ≥ 5 วัน กับ <b>4 ใน 5 ข้อ</b> คือ ตา ปาก ผื่น มือเท้า และต่อมน้ำเหลือง โดยลิ้นกับริมฝีปากนับเป็นข้อเดียว เคสนี้จึงครบ 4 ข้อพอดี โรคเป็น vasculitis ของหลอดเลือดขนาดกลาง ผนัง <b>coronary artery โป่งเป็น aneurysm</b> ได้ราว 25% ถ้าไม่รักษา <b>IVIG 2 g/kg ภายใน 10 วัน</b>ลดเหลือราว 4% ส่วน aspirin ลดการอักเสบและกันเกล็ดเลือดเกาะ แต่ไม่ได้ลด aneurysm เอง · ไฟล์เขียน Kawasaki's disease, <b>\"coronary aneurysm\"</b> และ IVIG, ASA และจดว่าไม่แน่ใจว่ามือลอกหรือไม่",
+  "wrong": [
+   "<b>Scarlet fever</b> มี strawberry tongue เหมือนกัน แต่ตาไม่แดง คอเป็นหนอง ผื่นสากเหมือนกระดาษทราย — จะถูกถ้าเป็นเด็ก 7 ปี ไข้ 2 วัน <b>rapid strep test บวก</b> รักษาด้วย penicillin/amoxicillin",
+   "<b>Measles</b> ไข้ ตาแดง ผื่น แต่มี Koplik spot ไอน้ำมูกเด่น และผื่นลามจากหน้าลงล่าง — จะถูกถ้าเป็นเด็ก<b>ไม่ได้วัคซีน MMR</b> ไข้ 4 วันแล้วผื่นขึ้นหลังหู",
+   "<b>Adenovirus infection</b> ไข้นาน ตาแดง CRP สูงได้ แต่มีขี้ตาและคอแดงเป็นหนอง — จะถูกถ้าเป็นเด็กที่ปากและมือปกติ <b>PCR adenovirus บวก</b> มีเพื่อนในสระว่ายน้ำป่วย",
+   "<b>Stevens–Johnson syndrome</b> ปากแดงเจ็บได้ แต่เป็นแผลลอกมีสะเก็ดเลือดและผื่น target หรือตุ่มน้ำ — จะถูกถ้าเป็นเด็กที่<b>เริ่ม carbamazepine มา 2 สัปดาห์</b>แล้วปากลอก"
+  ],
+  "trap": "เขียนว่ามือลอกทั้งที่ภาพเห็นแค่แดง — ลอกปลายนิ้วมา<b>สัปดาห์ที่ 2–3</b> วันที่ 6 ให้เขียน <b>erythema of palms</b> · ข้อยาถ้าตอบ aspirin ตัวเดียวหรือเขียนแค่ตัวย่อจะเสียคะแนน เพราะตัวที่กัน aneurysm คือ IVIG",
+  "summary": [
+   "แกน: ไข้ ≥ 5 วัน + <b>4 ใน 5 ข้อ</b> = classic Kawasaki disease ไม่ต้องรอผลเลือด",
+   "5 ข้อ: <b>ตาแดงไม่มีขี้ตาเว้น limbus, ปาก/ลิ้น, ผื่น polymorphous, มือเท้าแดงบวม, cervical LN ≥ 1.5 cm</b>",
+   "ได้ 2–3 ข้อ: คิด <b>incomplete KD</b> ดู CRP ≥ 3 mg/dL, ESR ≥ 40 mm/hr แล้วใช้ lab เสริมกับ echo",
+   "<b>IVIG 2 g/kg ครั้งเดียว ใน 10–12 ชั่วโมง</b> ภายใน 10 วันแรกของไข้",
+   "Aspirin 30–50 หรือ 80–100 mg/kg/วัน จนไข้ลง 48–72 ชม. แล้ว <b>3–5 mg/kg/วัน 6–8 สัปดาห์</b>",
+   "Echo <b>ตอนวินิจฉัย, 1–2 สัปดาห์ และ 4–6 สัปดาห์</b> · platelet สูงมากช่วงสัปดาห์ที่ 2–3",
+   "หลัง IVIG เลื่อน <b>MMR/varicella 11 เดือน</b> · ระหว่างกิน aspirin ระวังไข้หวัดใหญ่และ varicella (Reye syndrome)"
+  ],
+  "mnemonic": "<b>\"CRASH and Burn\"</b> = Conjunctivitis, Rash, Adenopathy, Strawberry tongue, Hand/foot + ไข้ ≥ 5 วัน",
+  "guide": "AHA Scientific Statement: Diagnosis, Treatment and Long-Term Management of Kawasaki Disease 2017 และ Update 2024; Nelson Textbook of Pediatrics 22nd ed. (2024)",
+  "opinion": "<b>เห็นด้วยกับคีย์ทุกข้อ ความมั่นใจสูง</b> · เรื่องมือลอกผู้จดเองไม่แน่ใจ และภาพเห็นเพียงความแดง · ตอนสอบเขียนชื่อยาเต็ม <b>intravenous immunoglobulin และ aspirin</b> พร้อมขนาด",
+  "variants": [
+   "ไข้ยังสูงหลังให้ IVIG จบ 40 ชั่วโมง → <b>IVIG resistance</b> ให้ IVIG ครั้งที่สองหรือ infliximab",
+   "ทารก 4 เดือน ไข้ 8 วันไม่ทราบสาเหตุ CRP 12 อาการแค่ 1 ข้อ → ทำ <b>echocardiogram</b> หา incomplete KD",
+   "KD มี giant aneurysm ขนาด 9 mm → aspirin ขนาดต่ำร่วมกับ <b>anticoagulant</b>",
+   "เด็กไข้สูง ช็อก ปวดท้อง 4 สัปดาห์หลังติด COVID-19 → <b>MIS-C</b> ให้ IVIG + steroid"
+  ]
+ },
+ "MDCU75|RoD|5": {
+  "interp": "ภาพหน้า มือ เท้า ของทารก <b>Down syndrome</b> ถามสามขั้นคือ บรรยายลักษณะ ส่งตรวจ และแปลผลเป็น<b>ความเสี่ยงครรภ์หน้า</b> ข้อที่แยกคนคือจำตัวเลข translocation ของพ่อ แม่ และ 21;21 ได้",
+  "why": "ลักษณะแต่ละอย่างพบในคนปกติได้ น้ำหนักจึงอยู่ที่<b>รวมกลุ่ม</b> ทั้งหน้าแบน ตาเฉียงขึ้น epicanthal fold หนังคอเกิน และ sandal gap การส่ง <b>karyotype</b> ไม่ได้มีไว้แค่ยืนยัน แต่เพื่อรู้ชนิด เพราะ free trisomy เกิดจาก nondisjunction โดยบังเอิญ เสี่ยงซ้ำราว 1% ส่วน Robertsonian translocation อาจมาจากพ่อแม่ที่เป็น carrier จึงต้องตรวจต่อ <b>แม่ 10–15% พ่อ 1–2% และ 21;21 เท่ากับ 100%</b> เพราะเซลล์สืบพันธุ์มีโครโมโซม 21 สองชุดหรือไม่มีเลย · ไฟล์เขียน <b>\"Chromosome study for trisomy 21\"</b> พร้อมตัวเลขชุดนี้ และให้ mosaicism 2%",
+  "wrong": [
+   "ส่ง <b>FISH หรือ QF-PCR อย่างเดียว</b> บอกได้ว่ามี 21 เกินแต่ไม่บอกว่าเป็น translocation — จะถูกถ้าเป็นการขอ<b>ผลเร็วใน 1–2 วันก่อนผ่าตัดหัวใจ</b>แล้วส่ง karyotype คู่กัน",
+   "ตอบ<b>เกิดซ้ำ 1% ทุกราย</b>โดยไม่ดูผลโครโมโซม — จะถูกถ้าเป็นลูกที่ผล <b>47,XX,+21</b> ของแม่อายุ 28 ปี ซึ่งเป็น free trisomy 21",
+   "<b>Trisomy 18</b> มีหูต่ำเหมือนกันแต่ตัวเล็กมากและกำมือนิ้วซ้อน — จะถูกถ้าเป็นทารก SGA <b>clenched hand, rocker-bottom feet</b> ท้ายทอยยื่น และ VSD",
+   "<b>Congenital hypothyroidism</b> ลิ้นโต กล้ามเนื้ออ่อน แต่ไม่มี palmar crease เดียวและ epicanthal fold เด่น — จะถูกถ้าเป็นทารก<b>ท้องผูก เหลืองนาน สะดือจุ่น</b> TSH 80 mU/L"
+  ],
+  "trap": "สลับพ่อกับแม่ หรือส่ง karyotype พ่อแม่ทุกราย — พ่อแม่ตรวจ<b>เฉพาะเมื่อลูกเป็น translocation</b> · ข้อแรกให้คะแนนจากคำบรรยาย เขียนแค่ Down facies ไม่พอ ให้ไล่<b>หน้า → หู → คอ → มือ → เท้า</b> และอย่าลืม echo แม้ไม่มี murmur",
+  "summary": [
+   "แกน: <b>หน้าแบน ตาเฉียงขึ้น epicanthal fold หนังคอเกิน single palmar crease sandal gap</b> → karyotype ทุกราย",
+   "ชนิดที่พบ: <b>free trisomy 21 ราว 95%</b> · Robertsonian translocation 3–4% · mosaicism 1–2%",
+   "เสี่ยงซ้ำ: free trisomy <b>ราว 1%</b> หรือเท่าความเสี่ยงตามอายุแม่ถ้าสูงกว่า · de novo translocation &lt; 1%",
+   "Carrier: <b>แม่ 10–15%, พ่อ 1–2%, 21;21 = 100%</b>",
+   "หัวใจผิดปกติ 40–50% (<b>AVSD, VSD</b>) → echo ทุกราย · GI: duodenal atresia, Hirschsprung disease",
+   "ติดตาม: <b>TSH แรกเกิด 6, 12 เดือน แล้วทุกปี</b>, CBC, การได้ยิน, ตา, sleep apnea",
+   "ครรภ์หน้า: <b>NIPT เป็นการคัดกรอง</b> ยืนยันด้วย CVS หรือ amniocentesis"
+  ],
+  "mnemonic": "<b>\"พ่อ 1–2, แม่ 10–15, ยี่สิบเอ็ดคู่ 100\"</b>",
+  "guide": "AAP Clinical Report: Health Supervision for Children and Adolescents With Down Syndrome 2022; Nelson Textbook of Pediatrics 22nd ed. (2024) บท Cytogenetics",
+  "opinion": "<b>เห็นด้วยกับคีย์ ความมั่นใจสูง</b>เรื่อง translocation ยกเว้น mosaicism ที่ไฟล์ให้ 2% เว็บใช้ราว 1% ใกล้ free trisomy · รูปหน้าเด็กไม่ลงเว็บ จึงบรรยายแทน ตอนสอบเขียนเป็น<b>ตารางสั้นแยกชนิด</b>",
+  "variants": [
+   "ผลลูก 46,XY,rob(14;21) ทำอะไรต่อ → <b>karyotype ของพ่อและแม่</b> ก่อนบอกความเสี่ยง",
+   "ทารก Down อายุ 3 วัน WBC 60,000 มี blast ตับโต → <b>transient abnormal myelopoiesis</b> ส่วนใหญ่หายเอง ต้องติดตาม",
+   "เด็ก Down 6 ปี เดินเซ คอเอียง ปัสสาวะราด → <b>atlantoaxial instability</b> ตรึงคอและทำภาพ cervical spine",
+   "ทารก Down ไม่ถ่ายขี้เทาใน 48 ชั่วโมง ท้องอืด → <b>Hirschsprung disease</b> ทำ rectal biopsy"
+  ]
+ }
+}

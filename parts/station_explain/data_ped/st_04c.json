@@ -1,0 +1,205 @@
+{
+ "MDCU65|RoB|Kan 2": {
+  "interp": "ฟิล์มท้องทารกคลอดก่อนกำหนดที่ท้องอืดและถ่ายเป็นเลือด เห็นฟองลมในผนังลำไส้และลมในเงาตับ = <b>necrotizing enterocolitis</b> ถามบรรยาย วินิจฉัย และรักษาเบื้องต้น คะแนนหลักอยู่ที่<b>ชื่อ sign สองตัว</b>",
+  "why": "ลำไส้ที่ยังไม่เจริญเต็มที่มีเยื่อบุบาง เมื่อเริ่มนมแล้วเชื้อบุกรุกเยื่อบุที่ขาดเลือด จะสร้างก๊าซแทรกในผนังเห็นเป็น <b>pneumatosis intestinalis</b> แบบฟองสบู่ชัดด้านขวา ก๊าซไหลตาม mesenteric vein เข้าตับเป็นเส้นแตกแขนง คือ <b>portal venous gas</b> สองสัญญาณนี้จึงยืนยันระดับ Bell stage II ขณะที่ stage I ฟิล์มไม่จำเพาะ การรักษาคือพักลำไส้ ระบายลม ให้ยาคลุม gram-negative และ anaerobe แล้วเฝ้าฟิล์มทุก 6–8 ชั่วโมง เพราะช่วง 48 ชั่วโมงแรกเสี่ยงทะลุสูง · ไฟล์เขียน <b>\"NEC เพราะเห็น pneumatosis intestinalis + air in portal vein\"</b> ส่วนข้อรักษาไฟล์ไม่มีเฉลย",
+  "wrong": [
+   "<b>Spontaneous intestinal perforation</b> พบใน preterm เหมือนกัน แต่เกิดสัปดาห์แรกและไม่มีลมในผนังลำไส้ — จะถูกถ้าเป็นทารก 25 สัปดาห์ อายุ 5 วัน เคยได้ indomethacin <b>free air โดยไม่มี pneumatosis</b>",
+   "<b>Hirschsprung disease</b> ท้องอืดอาเจียนเขียวได้ แต่ฟิล์มเป็นลำไส้โป่งไม่มีลมใน rectum — จะถูกถ้าเป็นทารก<b>ครบกำหนด</b>ที่ไม่ถ่ายขี้เทาใน 48 ชั่วโมง และไม่มีถ่ายเป็นเลือด",
+   "<b>ผ่าตัดทันทีเพราะเห็น portal venous gas</b> เร็วเกินไป สัญญาณนี้บอกความรุนแรงแต่ไม่ใช่ข้อบ่งชี้เด็ดขาด — จะถูกถ้าเป็นทารกที่มี <b>pneumoperitoneum</b> หรือแย่ลงแม้รักษาเต็มที่",
+   "<b>ให้นมแม่ต่อทีละน้อย</b>เพราะนมแม่ป้องกัน NEC ผิดเวลา เมื่อเป็นแล้วต้อง NPO — จะถูกถ้าเป็นทารก preterm ที่<b>ยังไม่มีอาการ</b> ซึ่งเริ่มนมแม่เร็วและเพิ่มตามแบบแผนช่วยลดโรค"
+  ],
+  "trap": "มองเฉพาะลำไส้จนพลาดเงาตับ และเรียกฟองลมว่าอุจจาระ — ไล่ดู <b>ผนังลำไส้ → ตับ → ใต้กะบังลม</b> ตามลำดับ แล้วปิดด้วยประโยค <b>“ไม่เห็น free air ขอ left lateral decubitus”</b>",
+  "summary": [
+   "แกน: <b>preterm + ท้องอืด + ถ่ายเลือด + pneumatosis</b> = NEC",
+   "ลมสามที่: ผนังลำไส้ → portal vein (แตกแขนงถึงขอบตับ) → <b>ช่องท้อง = ทะลุ</b>",
+   "Modified Bell: I สงสัย · <b>IIA pneumatosis · IIB portal gas</b> · IIIA ช็อก/peritonitis · IIIB ทะลุ",
+   "ทำทันที: <b>NPO, OG decompression, IV fluid/TPN, hemoculture, ยา IV</b> 7–14 วัน",
+   "ยา: <b>ampicillin + gentamicin (หรือ cefotaxime) ± metronidazole</b> เพิ่มคลุม anaerobe เมื่อสงสัยทะลุ",
+   "เฝ้า: ฟิล์ม AP + left lateral decubitus ทุก 6–8 ชั่วโมง · <b>platelet ลด กรดในเลือด</b> = เตือนลำไส้ตาย",
+   "ผ่าตัด: <b>pneumoperitoneum</b> ชัดที่สุด · ระยะยาวระวัง stricture และ short bowel syndrome"
+  ],
+  "mnemonic": "<b>“ลมในผนัง ลมในตับ = NEC งดนม · ลมนอกลำไส้ = เรียกหมอผ่าตัด”</b>",
+  "guide": "Walsh and Kliegman Modified Bell Staging of Necrotizing Enterocolitis 1986; Nelson Textbook of Pediatrics 22nd ed. (2024)",
+  "opinion": "เห็นด้วยกับคีย์ NEC <b>ความมั่นใจสูง</b> ฟองลมในผนังลำไส้เห็นชัด ส่วน portal venous gas ในรูปจางกว่า มั่นใจปานกลาง · ประวัติทารกและข้อรักษาเป็นส่วนที่เว็บเติม · ตอนสอบเขียน <b>สอง sign ก่อนชื่อโรค</b>",
+  "variants": [
+   "หลังรักษา NEC 5 สัปดาห์ ท้องอืดทุกครั้งที่เพิ่มนม → <b>contrast enema หา intestinal stricture</b>",
+   "ทารก 700 g ลำไส้ทะลุ ความดันไม่คงที่ → <b>peritoneal drain ข้างเตียง</b> ก่อนผ่าตัด",
+   "ฟิล์มนอนหงายเห็นวงดำกลางท้องและเส้น falciform → <b>football sign</b> = free air",
+   "ฟิล์มซ้ำ 24 ชั่วโมงขดลำไส้รูปเดิมไม่ขยับ → <b>fixed loop</b> สงสัยลำไส้ตาย ปรึกษาศัลยกรรม"
+  ]
+ },
+ "MDCU65|RoC|Kan 1": {
+  "interp": "ฟิล์มสองแผ่นถามแบบเดียวกันคือ <b>เจออะไร</b> และ<b>ปกติหรือผิดปกติ</b> แผ่นแรก sail sign ของ <b>thymus ปกติ</b> แผ่นสอง consolidation กลีบขวาบน = lobar pneumonia คะแนนอยู่ที่คำว่า normal/abnormal",
+  "why": "กลีบขวาของ thymus ถูก <b>minor fissure ตัดขอบล่างให้ตรง</b> จึงเป็นสามเหลี่ยมคล้ายใบเรือติด mediastinum ความทึบจางและมองเห็นเส้นเลือดปอดผ่านได้ จัดเป็นปกติตั้งแต่แรกเกิดถึงราว 2–4 ปี แผ่นที่สองความทึบกินถึง<b>ผนังอกด้านนอก</b> หยุดที่ minor fissure ซึ่งไม่ถูกดึง และเด็กไข้สูงหอบ จึงเป็นหนองเต็มถุงลมของ right upper lobe มากกว่า thymus หรือปอดแฟบ · ไฟล์เขียน <b>\"Sail sign, normal, thymus gland\"</b> และ <b>\"Patchy consolidation, abnormal, lobar pneumonia\"</b> พร้อมโน้ตว่า notch, sail และ wave sign ปกติถึง 2–4 ปี",
+  "wrong": [
+   "แผ่นแรกตอบ <b>abnormal, RUL pneumonia</b> เสียทั้งสองข้อย่อย เพราะเงานั้นติด mediastinum และไม่ถึงผนังอก — จะถูกถ้าเป็นเด็กไข้ที่เงาทึบ<b>เต็มกลีบจรดซี่โครงด้านนอก</b>",
+   "แผ่นแรกตอบ <b>pneumomediastinum</b> เพราะจำคำว่า sail สลับกับ spinnaker sail — จะถูกถ้าเป็นทารกใส่เครื่องช่วยหายใจที่มี<b>แถบดำใต้ thymus</b> ยกสองกลีบลอยขึ้นจากหัวใจ",
+   "แผ่นสองตอบ <b>right middle lobe pneumonia</b> สลับกลีบ — จะถูกถ้าเป็นเงาทึบใต้ minor fissure ที่<b>ลบขอบหัวใจขวา</b> โดยกะบังลมขวายังคมชัด",
+   "แผ่นสองตอบ <b>primary TB</b> — จะถูกถ้าเป็นเด็กไอเกิน 2 สัปดาห์ น้ำหนักลด <b>ต่อมน้ำเหลือง hilar โต</b> และ TST/IGRA บวก ไม่ใช่ไข้สูงหอบเฉียบพลัน"
+  ],
+  "trap": "เขียนชื่อ sign แล้วลืมตัดสินว่า <b>normal</b> ซึ่งเป็นคำถามโดยตรง — ขึ้นต้นข้อ (b) ด้วยคำเดียวคือ <b>normal หรือ abnormal</b> แล้วจึงให้เหตุผล และเช็กอายุก่อนใช้ sail sign กับเด็กโต",
+  "summary": [
+   "แกน: <b>สามเหลี่ยมติด mediastinum + สบายดี = thymus ปกติ</b> · ทึบเต็มกลีบ + ไข้ = lobar pneumonia",
+   "Thymus 3 signs: <b>sail (ขวา) · wave (ลอนตามซี่โครง) · notch (รอยต่อหัวใจ)</b> แรกเกิดถึง 2–4 ปี",
+   "คำคล้ายคนละเรื่อง: <b>spinnaker sail</b> = ลมใน mediastinum ยก thymus สองข้าง",
+   "Silhouette: RUL ลบขอบ mediastinum ขวาบน · <b>RML ลบขอบหัวใจขวา</b> · RLL ลบกะบังลมขวา",
+   "Sail sign พบราว 5% ของทารก เปลี่ยนรูปตามการหายใจ ไม่แน่ใจใช้ <b>ultrasound</b> ไม่ต้อง CT",
+   "รักษา: <b>amoxicillin 90 mg/kg/วัน</b> · ampicillin IV เมื่อหอบมาก SpO₂ &lt; 92% ซึม กินไม่ได้",
+   "ไข้ไม่ลงใน 48–72 ชั่วโมง → <b>ultrasound หา parapneumonic effusion/empyema</b>"
+  ],
+  "mnemonic": "<b>“ใบเรือติดฝั่ง (mediastinum) = ปกติ</b> · ฝ้าเต็มห้อง (lobe) = ปอดบวม”",
+  "guide": "Caffey's Pediatric Diagnostic Imaging 13th ed. (2019); Nelson Textbook of Pediatrics 22nd ed. (2024)",
+  "opinion": "เห็นด้วยกับคีย์ทั้งสองแผ่น <b>ความมั่นใจสูง</b> เพราะไฟล์จดชื่อ sign และคำว่า normal/abnormal ชัด · ตำแหน่ง right upper lobe มาจาก<b>รูปเทียบ</b> ไม่ใช่ฟิล์มข้อสอบ มั่นใจปานกลาง · ตอนสอบตอบ normal หรือ abnormal เป็นคำแรก",
+  "variants": [
+   "เด็ก 6 ปี ปวดท้องขวาล่าง ไข้ ไอ ท้องนิ่ม → <b>ถ่าย CXR หา right lower lobe pneumonia</b>",
+   "เด็กปอดบวมมีโพรงผนังบางหลายโพรงหลังเป็นฝี → <b>S. aureus pneumatocele</b> ให้ cloxacillin",
+   "ปอดบวมกลีบเดิมซ้ำ 3 ครั้งใน 1 ปี → <b>bronchoscopy/CT</b> หาสิ่งแปลกปลอมหรือ sequestration",
+   "ทารกฟิล์มหายใจออก หัวใจดูโต ฐานปอดขาว → <b>ถ่ายซ้ำตอนหายใจเข้า</b> ก่อนวินิจฉัย"
+  ]
+ },
+ "MDCU65|RoC|Kan 2": {
+  "interp": "ทารกครบกำหนดท้องอืด อาเจียนเขียว ถ่ายขี้เทาช้า ฟิล์มลำไส้โป่งหลายขดไม่มีลมใน rectum = <b>low intestinal obstruction</b> ถามบรรยาย DDx อย่างน้อย 4 โรค และการตรวจรังสี คะแนนมากสุดอยู่ที่ <b>DDx</b>",
+  "why": "จำนวนขดที่โป่งบอกระดับ หนึ่งถึงสามวงคือส่วนต้น หลายขดทั่วท้องคือ <b>distal ileum หรือ colon</b> DDx จึงต้องเลือกโรคส่วนปลาย และเรียงได้ด้วยผลของ contrast enema ตัวเดียว <b>transition zone</b> = Hirschsprung, microcolon = ileal atresia หรือ meconium ileus, ก้อนขี้เทายาว = meconium plug ส่วน volvulus ต้องอยู่ในรายการเพราะอาเจียนเขียวและลำไส้ตายได้ในไม่กี่ชั่วโมง ใน Hirschsprung <b>ส่วนที่เป็นโรคคือปลายที่แคบ</b> ไม่ใช่ส่วนที่โป่ง · ไฟล์เขียน <b>\"Absent air in rectum, colon above rectum is distended\"</b> ขีดฆ่า duodenal atresia แก้เป็น ileal atresia และส่ง Barium enema",
+  "wrong": [
+   "ใส่ <b>duodenal atresia</b> ใน DDx ซึ่งไฟล์เองขีดฆ่า เพราะโรคนั้นมีลมแค่สองวง — จะถูกถ้าเป็นทารกที่ฟิล์มเห็น <b>double bubble</b> ไม่มีลมส่วนปลาย และท้องแฟบส่วนล่าง",
+   "<b>Necrotizing enterocolitis</b> ท้องอืดอาเจียนเขียวเหมือนกัน แต่ทารกครบกำหนดพบน้อย — จะถูกถ้าเป็นทารก 30 สัปดาห์ที่เริ่มนมแล้วถ่ายเป็นเลือด ฟิล์มมี <b>pneumatosis intestinalis</b>",
+   "ข้อรังสีตอบ <b>CT abdomen</b> ให้รังสีมากและไม่เห็น transition zone ดีเท่า — จะถูกถ้าเป็นเด็กโตที่ท้องอืดหลัง<b>อุบัติเหตุท้องกระแทก</b> หรือสงสัยก้อนในช่องท้อง",
+   "สั่ง <b>สวนล้างลำไส้ก่อนทำ enema</b> เพื่อให้เห็นชัด กลับทำให้ส่วนแคบขยายจนอ่านไม่ได้ — จะถูกถ้าเป็น rectal irrigation เพื่อ<b>รักษา enterocolitis</b> หรือเตรียมก่อนผ่าตัด"
+  ],
+  "trap": "DDx ปนโรคอุดกั้นส่วนต้นกับส่วนปลาย — กรองทุกโรคด้วยคำถาม <b>“ทำให้โป่งหลายขดได้ไหม”</b> ก่อนเขียน และเติม <b>midgut volvulus</b> พร้อมหมายเหตุว่าใส่เพราะอันตราย ไม่ใช่เพราะภาพเข้า",
+  "summary": [
+   "แกน: <b>โป่งหลายขด + ไม่มีลมใน rectum = low obstruction</b> → Hirschsprung นำหน้า",
+   "นับวงลม: 2 = duodenal · 3 = jejunal · <b>หลายขด = ileum/colon</b>",
+   "DDx ส่วนปลาย: Hirschsprung, ileal atresia, <b>meconium plug, meconium ileus</b>, colonic atresia, anorectal malformation",
+   "อ่าน enema: <b>transition zone</b> = Hirschsprung · <b>microcolon</b> = ileal atresia/meconium ileus",
+   "Meconium plug/small left colon: แม่เบาหวาน ถ่ายออกหลังสวน contrast แล้ว<b>ดีขึ้น</b>",
+   "ในทารกใช้ <b>water-soluble contrast</b> ไม่เป่า balloon ถ่าย lateral ช่วงแรก และซ้ำ 24 ชั่วโมง",
+   "ขั้นแรกทุกราย: <b>NPO, OG tube, IV fluid</b> แก้เกลือแร่ ปรึกษาศัลยกรรม → rectal suction biopsy"
+  ],
+  "mnemonic": "<b>“สอง–สาม–มาก”</b>: 2 วง duodenum, 3 วง jejunum, มากขด ileum–colon",
+  "guide": "ERNICA Guidelines for the Management of Rectosigmoid Hirschsprung's Disease 2020; Sabiston Textbook of Surgery 21st ed. (2022)",
+  "opinion": "เห็นด้วยกับคีย์ Hirschsprung และ barium enema <b>ความมั่นใจสูง</b> และเห็นด้วยที่ไฟล์ตัด duodenal atresia ออก · เว็บเพิ่ม meconium ileus กับ anorectal malformation · ใช้<b>รูปเทียบ</b> รายละเอียดภาพจึงมั่นใจปานกลาง",
+  "variants": [
+   "อาเจียนเขียว ท้องยังแฟบ ฟิล์มลมน้อย เด็กคงที่ → <b>upper GI study</b> ดู corkscrew",
+   "ถ่ายขี้เทาก้อนยาวหลังสวน contrast แต่ท้องผูกซ้ำ → ยังต้องทำ <b>rectal suction biopsy</b>",
+   "แม่ hypothyroid ทารกลิ้นโต ท้องผูก เหลืองนาน → <b>ตรวจ TSH/free T4</b>",
+   "ทารกแรกเกิดฟิล์มมีหินปูนกระจายในช่องท้องตั้งแต่เกิด → <b>meconium peritonitis</b> ปรึกษาผ่าตัด"
+  ]
+ },
+ "MDCU65|RoC|Kan 3": {
+  "interp": "เด็กไข้ 6 วัน ก้อนที่คอสองข้าง <b>เปลือกตาบวม</b> และทอนซิลมีแผ่นขาวสองข้าง = <b>infectious mononucleosis</b> ถามวินิจฉัยพร้อม DDx 2 โรค เชื้อ แล็บเบื้องต้น และแล็บยืนยัน คะแนนข้อแรกมากสุด",
+  "why": "EBV เข้าทางน้ำลายไปติด B lymphocyte แล้ว <b>CD8 T cell</b> แบ่งตัวตอบสนอง จึงเห็น atypical lymphocyte ต่อมน้ำเหลืองและม้ามโต ทอนซิลมี exudate เปลือกตาบวมสองข้าง (<b>Hoagland sign</b>) ไม่พบใน strep หรือคอตีบ จึงเป็นตัวชี้โรค แล็บขั้นแรกคือ smear หา lymphocyte ≥ 50% และ atypical ≥ 10% ขั้นยืนยันคือ heterophile antibody ซึ่งลบลวงบ่อยในเด็กเล็ก จึงต้องใช้ <b>VCA IgM บวกกับ EBNA IgG ลบ</b> · ไฟล์เขียน <b>\"Infectious mononucleosis (IM) DDx: Diphtheria, Streptococcal pharyngitis\"</b> เชื้อ EBV, CMV และ Heterophile Ab, EBV serology",
+  "wrong": [
+   "<b>Group A streptococcal pharyngitis</b> มี exudate เหมือนกันจึงเป็น DDx แต่ไม่ทำให้ตาบวมหรือม้ามโต — จะถูกถ้าเป็นเด็กเจ็บคอเฉียบพลัน 1 วัน ไม่ไอ ต่อมน้ำเหลืองคอด้านหน้ากดเจ็บ <b>rapid strep test บวก</b>",
+   "<b>Diphtheria</b> ให้แผ่นที่คอได้ แต่เป็นเยื่อเทาติดแน่นลอกแล้วเลือดออก — จะถูกถ้าเป็นเด็ก<b>ไม่ได้วัคซีน</b> คอบวมแบบ bull neck เยื่อลามถึงลิ้นไก่ ซึ่งต้องให้ antitoxin ทันที",
+   "<b>Acute leukemia</b> มีไข้ ต่อมน้ำเหลืองและม้ามโต แต่จะซีดและมีจ้ำเลือด — จะถูกถ้าเป็นเด็กที่ smear พบ <b>blast</b> ร่วมกับ Hb และ platelet ต่ำชัด",
+   "<b>Kawasaki disease</b> ไข้เกิน 5 วันและต่อมน้ำเหลืองคอโต แต่คอไม่มี exudate และมักโตข้างเดียว — จะถูกถ้าเป็นเด็ก 2 ปี <b>ตาแดงไม่มีขี้ตา ปากแดงแตก ผื่น มือเท้าบวม</b>"
+  ],
+  "trap": "เห็นฝ้าขาวแล้วจ่าย amoxicillin จนผื่นขึ้นทั้งตัว และเขียนแล็บข้อ 3 กับ 4 ซ้ำกัน — ข้อ 3 ใส่ <b>CBC with smear + LFT</b> ข้อ 4 ใส่ <b>EBV serology</b> และข้อเชื้อเขียน EBV ตัวเดียว",
+  "summary": [
+   "แกน: ไข้ + exudative tonsillitis + ต่อมน้ำเหลืองคอสองข้าง + <b>เปลือกตาบวม</b> = IM",
+   "เชื้อ: <b>EBV ราว 90%</b> ติดทางน้ำลาย ฟักตัว 4–6 สัปดาห์ · CMV คล้ายกันแต่ heterophile ลบ",
+   "เบื้องต้น: lymphocyte ≥ 50% <b>atypical ≥ 10%</b> · AST/ALT ขึ้นเล็กน้อย · throat swab หา GAS",
+   "ยืนยัน: <b>VCA IgM บวก EBNA IgG ลบ = เฉียบพลัน</b> · EBNA บวก VCA IgM ลบ = เคยติด",
+   "Monospot ลบลวงในอายุ<b>ต่ำกว่า 4 ปีและสัปดาห์แรก</b> ลบแล้วอย่าเพิ่งตัดโรค ให้ส่ง serology",
+   "รักษา: ประคับประคอง · <b>steroid เมื่อทางเดินหายใจจะอุด</b> AIHA หรือ platelet ต่ำรุนแรง",
+   "ห้าม: <b>ampicillin/amoxicillin</b> · กีฬาปะทะอย่างน้อย 3–4 สัปดาห์เพราะม้ามแตก"
+  ],
+  "mnemonic": "<b>“ตาบวม–คอมีฝ้า–ม้ามโต = Mono”</b> · “VCA มาก่อน EBNA มาทีหลัง”",
+  "guide": "AAP Red Book: Report of the Committee on Infectious Diseases 33rd ed. (2024); Nelson Textbook of Pediatrics 22nd ed. (2024)",
+  "opinion": "เห็นด้วยกับคีย์ทุกข้อ <b>ความมั่นใจสูง</b>ว่าเป็น IM จาก EBV · ข้อเชื้อไฟล์จดสองตัว ให้ตอบ <b>EBV</b> · แล็บสองข้อในไฟล์ซ้อนกัน เว็บแยกเบื้องต้นกับยืนยัน มั่นใจปานกลาง · รูปทอนซิลมาจากสรุปผู้จด",
+  "variants": [
+   "IM วันที่ 10 ปวดท้องซ้ายบนทันที ซีด BP ตก → <b>splenic rupture</b> กู้ชีพและ ultrasound",
+   "IM ทอนซิลโตชิดกัน หายใจเสียงดัง นอนราบไม่ได้ → <b>IV dexamethasone</b> และเตรียมทางเดินหายใจ",
+   "วัยรุ่นคล้าย IM แต่ EBV และ CMV ลบ มีเพศสัมพันธ์เสี่ยง → <b>HIV Ag/Ab และ HIV RNA</b>",
+   "กิน amoxicillin วันที่ 5 ผื่นแดงทั้งตัว ไม่มีลมพิษ → <b>ผื่นจาก EBV ร่วมกับยา</b> ไม่ใช่แพ้ penicillin แท้"
+  ]
+ },
+ "MDCU65|RoC|Kan 4": {
+  "interp": "เด็กวัยเรียนเหม่อบ่อยและเรียนไม่ทัน ตรวจร่างกายปกติ = ต้องมี <b>absence seizure</b> อยู่ใน DDx เสมอ ถาม DDx 3 โรคและ investigation 2 อย่าง คะแนนอยู่ที่เลือกโรค<b>คนละกลุ่ม</b>และยก EEG เป็นการตรวจแรก",
+  "why": "เด็กเหม่อแล้วเรียนตกมาได้จากสามทาง สมองหยุดรับรู้เป็นช่วง (<b>absence seizure</b>) สมาธิคุมไม่ได้ (ADHD) หรือทักษะเฉพาะบกพร่อง (LD) คำถามที่แยกได้ทันทีคือแตะแล้วหยุดไหม และเรียนตก<b>จากเดิม</b>หรือมีปัญหาตั้งแต่เริ่มเรียน EEG พร้อม hyperventilation 3 นาทีจึงเป็นการตรวจแรก เพราะเห็น <b>generalized 3-Hz spike-and-wave</b> คู่กับอาการ ส่วน ADHD และ LD วินิจฉัยด้วยเกณฑ์กับแบบทดสอบ ไม่มีเลือดหรือภาพสมองยืนยัน MRI ใช้เมื่อ focal หรือไม่ตรงแบบ · ไฟล์เขียน DDx <b>\"Absence seizure, depression, ADHD, Learning disability\"</b> และ <b>\"EEG, imaging, molecular genetics\"</b>",
+  "wrong": [
+   "DDx เป็น<b>โรคชักทั้งสามข้อ</b> เช่น absence, focal, juvenile absence ทำให้ขาดกลุ่มพฤติกรรม — จะถูกถ้าเป็นเด็กที่ EEG ผิดปกติแล้ว และต้องแยก<b>ชนิดของ epilepsy syndrome</b>",
+   "<b>Autism spectrum disorder</b> ไม่สบตาและดูเหม่อได้ แต่มีปัญหาสังคมกับพฤติกรรมซ้ำตั้งแต่เล็ก — จะถูกถ้าเป็นเด็กที่<b>ไม่ชี้ชวนดู พูดช้า</b> และหมุนของเล่นซ้ำตั้งแต่อายุ 2 ปี",
+   "เลือก <b>CT brain</b> เป็นการตรวจแรก ให้รังสีและมักปกติใน absence — จะถูกถ้าเป็นเด็กที่เพิ่ง<b>ล้มศีรษะกระแทก ซึมลง</b> หรือมี focal deficit เฉียบพลัน",
+   "เลือก <b>molecular genetics</b> เป็นหนึ่งในสองข้อแรก แม้อยู่ในคีย์แต่ไม่ใช่การตรวจเริ่มต้น — จะถูกถ้าเป็นเด็กที่ชักเหม่อ<b>ก่อนอายุ 4 ปี</b> พัฒนาการช้า หรือดื้อยา"
+  ],
+  "trap": "สั่ง EEG เฉย ๆ โดยไม่สั่ง <b>hyperventilation</b> ผลจึงปกติลวง และใช้ EEG วินิจฉัย ADHD — เขียนวิธีกระตุ้นต่อท้ายทุกครั้ง แล้วให้ <b>MRI พร้อมข้อบ่งชี้</b>เป็นข้อสอง",
+  "summary": [
+   "แกน: <b>เหม่อ + เรียนตก → absence, ADHD, LD</b> (และ depression) ตรวจ EEG ก่อน",
+   "Absence: กะทันหัน 5–15 วินาที วันละหลายครั้ง <b>แตะแล้วไม่หยุด</b> ไม่สับสนตามหลัง",
+   "ADHD: <b>อย่างน้อย 2 สถานที่ เกิน 6 เดือน เริ่มก่อน 12 ปี</b> เรียกแล้วรู้ตัว",
+   "LD: สติปัญญาปกติแต่ <b>achievement test ต่ำเฉพาะด้าน</b> เป็นมาตั้งแต่เริ่มเรียน เช่น อ่านหรือคำนวณ",
+   "Depression: ผลการเรียน<b>ตกลงจากเดิม</b> หงุดหงิด เลิกสนใจสิ่งที่ชอบ นอนและกินเปลี่ยน",
+   "EEG + hyperventilation 3 นาที → <b>3-Hz spike-and-wave</b> · MRI เมื่อ focal อาการไม่ตรงแบบ ตรวจผิดปกติ หรือดื้อยา",
+   "รักษา absence: <b>ethosuximide → valproate</b> · ห้าม carbamazepine/phenytoin"
+  ],
+  "mnemonic": "<b>“แตะแล้วหาย = ใจลอย · แตะแล้วเฉย = absence”</b> และ “A-A-L-D”: Absence, ADHD, LD, Depression",
+  "guide": "AAP Clinical Practice Guideline for ADHD in Children and Adolescents 2019; ILAE Epilepsy Syndromes with Onset in Childhood 2022",
+  "opinion": "เห็นด้วยกับ DDx ในไฟล์ <b>ความมั่นใจสูง</b> · ข้อสองเห็นด้วยกับ EEG แต่ imaging และ genetics ใช้เมื่อมีข้อบ่งชี้ จึงมั่นใจปานกลางว่าคำตอบที่สองคืออะไร · ตอนสอบเขียน <b>EEG with hyperventilation</b> แล้วตามด้วย MRI brain",
+  "variants": [
+   "เด็ก 8 ปี ADHD ปรับพฤติกรรมแล้วยังเรียนไม่ได้ → <b>methylphenidate</b> ติดตามน้ำหนักและ BP",
+   "เด็กอ่านสลับตัวอักษร สอบเลขได้ดี IQ ปกติ → <b>dyslexia</b> ส่งครูการศึกษาพิเศษ",
+   "เด็กเริ่ม ethosuximide แล้วเกิดชักเกร็งกระตุกทั้งตัว → <b>เปลี่ยนเป็น valproate</b> หรือ lamotrigine",
+   "เด็กดูไม่ตั้งใจฟัง เปิดทีวีดัง เคยเป็นหูน้ำหนวก → <b>audiometry</b>"
+  ]
+ },
+ "MDCU65|RoC|Kan 5": {
+  "interp": "ทารก 5 เดือน ไข้ ไอ แล้วชัก กระหม่อมโป่ง 2 × 3 cm Brudzinski บวก = <b>acute bacterial meningitis</b> จนกว่าจะพิสูจน์ได้ ถามโรคเดียวและแล็บที่สำคัญ คะแนนมากสุดอยู่ที่<b>แจกแจงรายการ CSF</b>",
+  "why": "สี่เบาะแสต่างบอกคนละเรื่อง ไข้คือติดเชื้อ ชักคือสมองถูกรบกวน <b>กระหม่อมโป่ง</b>คือความดันในกะโหลกสูง และ <b>Brudzinski บวก</b>คือเยื่อหุ้มสมองระคายเคือง ไวรัสให้ภาพเดียวกันได้ แต่รักษาแบบ bacterial ก่อนเพราะช้าแล้วตายหรือหูหนวก LP แยกได้ด้วย PMN เด่น protein เกิน 100 mg/dL และ glucose ratio ≤ 0.4 จึงต้องเจาะ <b>blood glucose พร้อมกัน</b> ซึ่งยังหา hypoglycemia ที่ทำให้ชักได้ด้วย ถ้าเด็กไม่คงที่ให้เพาะเลือดแล้วให้ยาก่อน · ไฟล์เขียน <b>\"meningitis (bacterial / viral)\"</b> และ <b>\"CBC, LP for CSF profile, blood sugar\"</b>",
+  "wrong": [
+   "<b>Viral meningitis</b> เป็นคำตอบก้ำกึ่งในคีย์ แต่ยกเป็นโรคแรกไม่ได้เพราะพลาดแล้วอันตราย — จะถูกถ้าเป็นเด็กที่ยังสดชื่น ระบาด enterovirus CSF มี <b>lymphocyte หลักสิบถึงร้อย glucose ปกติ</b> Gram stain ลบ",
+   "<b>Simple febrile seizure</b> ใช้ไม่ได้เมื่อมี meningeal sign และอายุยังไม่ถึง 6 เดือน — จะถูกถ้าเป็นเด็ก 2 ปี ชักทั้งตัวไม่ถึง 15 นาที <b>ครั้งเดียวใน 24 ชั่วโมง</b> แล้วกลับมาเล่นปกติ",
+   "<b>Subdural hematoma จากการบาดเจ็บ</b>ทำให้ชักและกระหม่อมโป่งได้ — จะถูกถ้าเป็นทารก<b>ไม่มีไข้ มีรอยช้ำ</b> หรือเลือดออกที่จอตา ประวัติไม่เข้ากับการบาดเจ็บ ซึ่งต้อง CT brain และปรึกษาทีมคุ้มครองเด็ก",
+   "ส่งแค่ <b>CBC, CRP แล้วรอดู</b> ค่าปกติตัด meningitis ไม่ได้ — จะถูกถ้าเป็นการส่ง<b>ร่วมกับ LP และ hemoculture</b> เพื่อดูแนวโน้มและ platelet ก่อนเจาะหลัง"
+  ],
+  "trap": "เขียน “LP” คำเดียวและลืม <b>blood glucose</b> จนแปล CSF ไม่ได้ — แจกเป็น cell/diff, protein, glucose, Gram, culture และเขียน <b>hemoculture</b> ที่ไฟล์ไม่มี แล้วระบุว่ายาไม่รอผล",
+  "summary": [
+   "แกน: <b>ไข้ + ชัก + กระหม่อมโป่ง + Brudzinski</b> = bacterial meningitis จนกว่าจะพิสูจน์ได้",
+   "เชื้อหลังอายุ 1–3 เดือน: <b>S. pneumoniae, Hib, N. meningitidis</b> · ทารกไทยพบ Salmonella ได้",
+   "CSF bacterial: WBC มัก &gt; 1,000 PMN เด่น · <b>ratio ≤ 0.4</b> · protein &gt; 100",
+   "CSF อื่น: viral = lymphocyte glucose ปกติ · <b>TB = lymphocyte glucose ต่ำ protein สูงมาก</b>",
+   "เลื่อน LP: ช็อก หายใจไม่ดี focal sign, papilledema, platelet ต่ำมาก → <b>เพาะเลือดแล้วให้ยาก่อน</b>",
+   "ยา: <b>ceftriaxone 100 + vancomycin 60 mg/kg/วัน</b> · dexamethasone ก่อนหรือพร้อมโดสแรกช่วยใน Hib",
+   "แทรกซ้อน: หูหนวก SIADH, subdural effusion → <b>ตรวจการได้ยินก่อนกลับบ้าน</b>"
+  ],
+  "mnemonic": "<b>“ไข้–ชัก–โป่ง–คอ → เจาะหลังคู่เจาะน้ำตาล”</b>",
+  "guide": "IDSA Practice Guidelines for the Management of Bacterial Meningitis 2004; AAP Red Book 33rd ed. (2024)",
+  "opinion": "เห็นด้วยกับคีย์ meningitis แต่ยก bacterial ขึ้นก่อน <b>ความมั่นใจสูง</b> เพราะเป็นโรคที่พลาดไม่ได้ · รายการตรวจในไฟล์ถูกแต่ขาด hemoculture · ตอนสอบเขียน <b>“acute bacterial meningitis, DDx viral”</b> แล้วแจก CSF",
+  "variants": [
+   "เจาะหลังได้เลือดปน WBC 40 RBC 20,000 → <b>traumatic tap</b> ให้ยารอผลเพาะเชื้อ",
+   "ได้ยาปฏิชีวนะมาก่อน 2 วัน CSF culture ลบ PMN สูง → <b>partially treated meningitis</b> ส่ง PCR",
+   "ไข้ ซึม จ้ำม่วงลามเร็ว BP ตก → <b>meningococcemia</b> ให้ ceftriaxone ทันที เลื่อน LP",
+   "ชักไม่หยุด 5 นาที ยังไม่มีเส้น → <b>midazolam IM/buccal หรือ diazepam ทางทวาร</b>"
+  ]
+ },
+ "MDCU65|RoC|Kan 6": {
+  "interp": "เด็กชาย 6 ปี บวมกับปัสสาวะสีน้ำล้างเนื้อ 1 วัน ไม่แสบขัด RBC 40–50/HPF = <b>APSGN</b> ถามโรค ประวัติ ตรวจร่างกาย และแล็บ 3 ตัว คะแนนกระจายสี่ข้อย่อย จุดห้ามพลาดคือ <b>BP และ C3</b>",
+  "why": "เม็ดเลือดแดงรั่วผ่าน glomerulus ที่อักเสบแล้วถูกกรดในปัสสาวะเปลี่ยนสี จึงเป็นสีน้ำล้างเนื้อโดย<b>ไม่แสบขัด</b> WBC แค่ 3–5 จึงไม่ใช่ UTI GFR ที่ลดทำให้เกลือน้ำคั่ง เกิดบวมรอบตา ความดันสูง crepitation และตับโต ซึ่งเป็นสิ่งที่ต้องตรวจ ประวัติต้องย้อน<b>คอ 1–2 สัปดาห์ ผิวหนัง 3–6 สัปดาห์</b> เพราะต้องมีเวลาสร้าง immune complex แล็บเลือก C3 (ต่ำ C4 ปกติ), ASO และ anti-DNase B โดยตัวหลังสำคัญเมื่อต้นเหตุเป็น impetigo · ไฟล์เขียน <b>\"C3 level ↓ (C4 ปกติ), ASO titer, Anti-DNase B titer\"</b> และตรวจ periorbital swelling, hypertension, lungs, ตับ",
+  "wrong": [
+   "<b>IgA vasculitis nephritis (HSP)</b> ปัสสาวะแดงได้ในวัยเดียวกัน แต่ต้องมีผื่น — จะถูกถ้าเป็นเด็กที่มี <b>palpable purpura ที่ขาและก้น</b> ปวดข้อ ปวดท้อง และ C3 ปกติ",
+   "<b>Alport syndrome</b> ปัสสาวะเป็นเลือดซ้ำ ๆ แต่ไม่ใช่บวมเฉียบพลันวันเดียว — จะถูกถ้าเป็นเด็กชายที่มี<b>ลุงฝั่งแม่ไตวายและหูหนวก</b> ตรวจพบ hematuria ตลอดแม้ไม่ป่วย",
+   "ข้อตรวจร่างกายเขียน <b>hematuria หรือ oliguria</b> ตามไฟล์ ทั้งที่เป็นประวัติและผลปัสสาวะ — จะถูกถ้าเป็นข้อ<b>ซักประวัติ</b> ส่วนข้อตรวจร่างกายให้ใช้ BP น้ำหนัก บวม ปอด ตับ",
+   "ส่ง <b>ASO ตัวเดียว</b>เป็นหลักฐานเชื้อ พลาดในเด็กที่เป็นแผลผิวหนังเพราะขึ้นน้อย — จะถูกถ้าเป็นเด็กที่<b>เจ็บคอชัด 2 สัปดาห์ก่อน</b> และส่งคู่กับ C3 เพื่อยืนยันกลไก"
+  ],
+  "trap": "ถามติดเชื้อแค่สองสามวันก่อน และลืมนัดซ้ำ — ถามย้อน <b>1–6 สัปดาห์ทั้งคอและผิวหนัง</b> ขึ้นต้นข้อตรวจร่างกายด้วย <b>BP</b> แล้วปิดด้วยแผนตรวจ C3 ซ้ำที่ 6–8 สัปดาห์",
+  "summary": [
+   "แกน: <b>บวม + น้ำล้างเนื้อ + ไม่แสบขัด</b> ในเด็กอายุ 5–12 ปี = APSGN",
+   "Latent period: คอ 1–2 สัปดาห์ · <b>ผิวหนัง 3–6 สัปดาห์</b> · IgA nephropathy 1–3 วัน",
+   "ตรวจก่อน: <b>BP เทียบ percentile</b> น้ำหนัก บวมรอบตา crepitation ตับโต ความรู้สึกตัว และรอยแผลที่ขา",
+   "แล็บ: <b>C3 ต่ำ C4 ปกติ</b> ASO + anti-DNase B · เสริม BUN/Cr/K และ RBC cast",
+   "รักษา: จำกัดเกลือน้ำ <b>furosemide 1 mg/kg</b> คุมความดัน · penicillin กำจัดเชื้อ ไม่ทำให้ไตหายเร็ว",
+   "ติดตาม: C3 ปกติใน 6–8 สัปดาห์ · <b>microscopic hematuria อยู่ได้ 1–2 ปี</b>",
+   "Biopsy: C3 ต่ำนานเกิน 8–12 สัปดาห์ <b>creatinine ขึ้นเร็ว</b> หรือมี nephrotic-range proteinuria"
+  ],
+  "mnemonic": "<b>“คอ 1–2 ผิว 3–6 · C3 ต่ำแล้วกลับใน 6–8”</b>",
+  "guide": "KDIGO Clinical Practice Guideline for Glomerular Diseases 2021; Nelson Textbook of Pediatrics 22nd ed. (2024)",
+  "opinion": "เห็นด้วยกับคีย์ PSGN และแล็บสามตัว <b>ความมั่นใจสูง</b> · ไฟล์เขียนช่วงหลังติดเชื้อผิวหนัง 2–3 สัปดาห์ สั้นกว่าตำรา เว็บใช้ <b>3–6 สัปดาห์</b> · ตอนสอบเขียน C3, ASO, anti-DNase B แล้ววงเล็บ BUN/Cr ถ้ายังมีที่",
+  "variants": [
+   "หอบ นอนราบไม่ได้ crepitation สองข้าง → <b>furosemide IV + ออกซิเจน</b> จำกัดน้ำ",
+   "Cr จาก 1 เป็น 4 mg/dL ใน 1 สัปดาห์ → <b>renal biopsy หา crescent</b> และ methylprednisolone",
+   "สัปดาห์ที่ 10 C3 ยังต่ำ ปัสสาวะยังมีโปรตีน → <b>C3 glomerulopathy/SLE</b> ทำ biopsy",
+   "น้องในบ้านมีแผลพุพองพร้อมกัน → <b>รักษา impetigo</b> และแยกของใช้ป้องกันการแพร่"
+  ]
+ }
+}
