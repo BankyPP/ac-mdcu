@@ -31,7 +31,9 @@ for tab in ('OSCE','MEQ'):
                 if k[0]=='~':   # '~ต้นข้อความของช้อยผิด' (ห้ามใช้ตัวอักษรช้อย เพราะตำแหน่งสุ่ม)
                     hit=[c for c,w in q['wrong'].items() if T(w).startswith(k[1:])]; assert len(hit)==1,(tab,n,k,hit); k=hit[0]
                     w=q['wrong'][k];i=w.find(' — ');q['wrong'][k]=w[:i]+' '+t+w[i:] if i>0 else w+' '+t
+                elif k in('s+','v+'): q['variants' if k[0]=='v' else 'summary']+=t if isinstance(t,list) else [t]
                 elif k[0] in 'vs' and k[1:].isdigit(): L=q['variants' if k[0]=='v' else 'summary'];L[int(k[1:])]+=' '+t
+                elif k=='why': i=q[k].rfind(' · ในไฟล์');assert i>0,(tab,n);q[k]=q[k][:i]+' '+t+q[k][i:]
                 else: q[k]+=' '+t
     QB=[]
     for n in sorted(B.Q):
@@ -55,8 +57,9 @@ for tab in ('OSCE','MEQ'):
         ps=q.pop('pages'); q['notes']=notes(ps); q['kimg']=[f'r04_p{p}' for p in ps]; q['src']=f'{FN} · หน้า {", ".join(map(str,ps))}'; q['_p']=ps
         r=subprocess.run(['node','-e',"const {check}=require('./tools/style_gate.js');console.log(check(JSON.parse(require('fs').readFileSync(0,'utf8')),'unit').map(x=>x.f+': '+x.m).join(' · '))"],input=json.dumps(q),capture_output=True,text=True)
         if r.stdout.strip() or r.returncode:e.append(r.stdout.strip() or r.stderr[-200:])
+        e+=[f'   ↳ {c} {len(T(w))}: {T(w)[:22]}' for c,w in q['wrong'].items() if not 110<=len(T(w).replace('&lt;','<').replace('&gt;','>'))<=240]
         if '-v' in sys.argv:print(tab,n,'ABCDE'[a],sum(len(T(x)) for x in [q['interp'],q['why'],q['trap'],q['opinion'],*q['wrong'].values(),*q['summary'],*q['variants']]))
-        if e:bad+=1;print(f'✗ {tab} {n}: '+' | '.join(e))
+        if e:bad+=1;print(f'✗ {tab} {n}: '+' | '.join(e),flush=True)
         QB.append(q)
     order=[q['n'] for q in sorted(QB,key=lambda q:(q['_p'][0],q.get('_k',0),q['n']))]
     for q in QB:q.pop('_p')
