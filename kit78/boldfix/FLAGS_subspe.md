@@ -1,0 +1,71 @@
+# จุดเนื้อหาที่ควรแก้ (เจอระหว่างแก้ตัวหนา 26 ธ.ค. 2026 · ยังไม่ได้แก้ รอผู้ใช้สั่ง · ยังไม่ได้เปิดตำรายืนยัน)
+Subspe MDCU · ปี Ro ข้อ ช่อง: ปัญหา
+- 78 RoB29 B: ช้อย hypochloremic แต่ "จะถูกถ้า" ยก hyperchloremic (ตรง D)
+- 78 RoB7: B 10–14 วัน vs why/s2 2–3 สัปดาห์
+- 78 RoB14: โจทย์ type B แต่รูปไฟล์เห็น flap ascending (type A)
+- 77 RoB Colo4 v4: ชาย/หญิงขัดกัน
+- 77 RoB Colo1 v3: 6 cm เรียก rectum ส่วนล่าง
+- 77 RoA Plastic4 A: 36% คำอธิบายเลขผิด
+- 77 RoA Colo8 m vs why/o ลำดับความเสี่ยง
+- 78 RoA Anorectal4 D: ตกคำว่า ถ้า
+- 78 RoD Colorectal tumor1 C: "จะถูกไม่ได้ในบริบทนี้"
+- 78 RoA(b01#10) s4 vs RoD(b02#3) PJS ตัวเลขไม่ตรง
+- 78 RoB53 D: "จะถูกถ้าไม่มีสถานการณ์ใด"
+- 78 RoB50 y vs s4 ตรวจการได้ยิน
+- 78 RoD22, 79 RoD Neuro5: subacute SDH 1–3 สัปดาห์ vs 3 วัน–3 สัปดาห์
+- 78 RoD81: ห้าม vs ไม่แนะนำ
+- 79 Plastic10 v3: "ทาง imiquimod"→ทา
+- 79 Plastic3 t: (C) สับสน
+- 79 Uro11 D: ไม่มีสถานการณ์/จะถูกถ้า ขัดกัน
+- 79 RoD Ped10 E: เด็ก 2 ปี ไม่เข้าเกณฑ์ <3 เดือน/ภูมิต่ำ
+- 79 RoD Ped5 t/B: 6+2 สัปดาห์ = 56 วัน ยังไม่เลย 60
+- 75 RoC Colo6 t vs s3/s4 seton เก็บหูรูด
+- 75 RoC Plastic2 D: จะถูกถ้า อธิบายเป็นช้อย C
+- 75 RoD CVT3 y: "ไม่มีรูทะลุ (fenestration) น้อย"
+- 75 RoD Ped1 C: ไม่มีสถานการณ์ใด + จะถูกถ้า คนละการรักษา
+- 76 RoA13 ช้อย A ขาด "embol"
+- 76 RoA47 vs RoA29 v4: FAP ส่องกล้องทุกปี vs 1–2 ปี
+- 76 RoC Neuro4 s5 vs Neuro8 s5: secure aneurysm 24 vs 24–72 ชม. ; Neuro4 D xanthochromia ครึ่งหนึ่ง vs 40%
+- 76 RoD14 PC line: coccyx vs sacrococcygeal
+- 76 RoD37 s4 vs y/o hydronephrosis
+- 77 RoB Neuro4 m: Putamen ติด lateral ventricle (ผิด ควรเป็น caudate)
+- 77 RoB CVT2 m vs y/t/o right bronchus
+- 77 RoC Plastic8 lidocaine A/E 5 mg/kg vs 4.5 ; v4 กำกวม
+- 77 RoC Uro2 y: คำภายในหลุด "ans ปัจจุบัน E ต่างจากคีย์"
+- 77 RoC Uro5 s5 vs v1 4–7/5–7 วัน
+- 74 RoA55 y: neurocysticercosis เรียกเนื้องอก
+- 74 RoA ไม่มีเลข5 y: citrate ต่ำ ความหมายกลับ
+- 74 RoA89 m 1 cm vs 1–1.5
+- 74 RoD34 y/o: เด็ก 1 ปี แต่อ้างเกณฑ์ CAP <1 ปี
+- 73 RoB Plastic4 A: 400 mL/h คำอธิบายได้ ~420
+- 71 RoB30 A: "ใย pupillary ที่ข้ามยังทำงาน" → ควรเป็นไม่ข้าม
+- 71 RoB84 E: ความหมายไม่ชัด
+- 70 RoB ไม่มีเลข7 m "เกือบทุกราย" vs y สามในสี่
+- 70 RoC23 m "ปวดหัวเสมอ" vs 70%
+- 70 RoC28 y: ลายมือ conductive ขัดคำอธิบาย
+- 70 RoB ไม่มีเลข5 v4 vs s7: RHD prophylaxis 22 ปี/10 ปี vs 40 ปี
+- 70 RoA51 y: เร็ว/ช้า กลับด้านกับลายมือ
+- 70 RoA77 y vs s5: heparin bridging 12–24 vs 24–72 ชม. ; v3 INR 8 vit K
+- 69 RoC11 s1: พิมพ์ผิด "ทางยาว"→ทางยา
+- 69 RoC7 vs RoC8 lucid interval
+- 69 RoC31 B: "RUQ ใต้กระบังลมซ้าย"
+- 69 RoC X14 y vs s7 2.5 vs 3.5 cm
+- 69 RoC X11 v4: รั่วผ่านหลอดเลือดใหญ่ → capillary
+- 69 RoC R77 1/3 vs 30–50%
+- 68 RoB75 v3: IIE น่าจะ IE
+- 68 RoC6 vs RoD1: AVM rebleed 18% vs 6–15%
+- 67 RoA28 B: T1N2aM0 เขียน IIIB → AJCC8 = IIIA (ขัด s4)
+- 67 RoA16 why/E vs s5/v4: UC surveillance 1–2 vs 1–3 ปี ; PJS why vs s6
+- 67 RoA53 why/A: โจทย์ mild MR แต่เฉลยเขียน severe MR Class I / LV เสื่อม
+- 67 RoB47 E: จะถูกถ้า คำนวณได้ 1,800 ไม่ใช่ 1,200 mL/hr
+- 67 RoB67, RoC6: ลำดับตำแหน่ง ICH why vs s2
+- 67 RoC68 s3: เศษโค้ดหลุด "gt; 70%" ข้อความซ้ำ (SpO2)
+- 67 RoD2 s4: ACT II ความหมายสลับ (cisplatin ไม่ได้ดีกว่า mitomycin)
+- 67 RoD32 s7: ตกคำว่า "สมอง"
+- 67 RoD31 t: อ้างข้อก่อนหน้าผิดข้อ
+- 66 RoA43: E1M4V3 แต่ decerebrate (ควร M2)
+- 66 RoA X15 D: 9,600/24 = 400 ไม่ใช่ 450
+- 66 RoA70 y vs s6: DOI >4 vs >3–4 mm
+- 66 RoA30, RoA21 i: มีคำที่โจทย์ไม่ได้บอก
+- 66 RoC19 B: จะถูกถ้า คำนวณได้ 2,000 ไม่ใช่ 1,000 mL/hr
+- 66 RoD8 y: อ้าง NYHA III ที่โจทย์ไม่ได้บอก (ติดมาจาก RoB70)

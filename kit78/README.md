@@ -58,3 +58,8 @@ Subspe 964 · Ped 195 · OB-GYN MDCU 205 · Med MDCU 296 · Med SI 482 · Gyne S
 - แพตช์ `parts/station_case/<slug>/*.json` → `tools/station_case_build.py` (build_site.py เรียกเอง) → `<dir>/station_case.js` · ใส่จริงหลัง osce2meq ด้วย `tools/station_case.js` → **โจทย์และคำถามบนเว็บ = แพตช์นี้ ไม่ใช่ใน data**
 - วอร์ดที่มีโฟลเดอร์แล้ว: ข้อ MEQ/OSCE ใหม่ที่ไม่มีแพตช์ = build หยุด (Subspe Sx ครบ 964 ข้อ)
 - คำตอบเก่าของข้อที่แยกข้อย่อยเพิ่มย้ายให้เอง (`q.spx`, `mqSpl` ใน site/meq.js) · `_t0.txt` ห้ามเปลี่ยน
+
+## 🅱 แก้ตัวหนาเฉลยเก่าโดยไม่แตะเนื้อหา (ผู้ใช้สั่ง 26 ธ.ค. 2026 · ทวทว เริ่ม Subspe)
+- ✅ Subspe MCQ 1,634 ข้อ (66–79) ครบ 26 ธ.ค. · เหลือ Med MDCU 1,193 · Med SI 1,441 · Gen Sx 1,628 (ต้องถามผู้ใช้ก่อนแตะ Gen Sx) · Ped/OB-GYN/Gyne SI มีตัวหนาครบอยู่แล้ว · Unit Subspe ผู้ใช้สั่งไม่ต้องทำ
+- วิธี: `node kit78/dump.js <DIR> /tmp/all.json` → `python3 kit78/boldfix/bf.py split /tmp/all.json /tmp/w/<ชุด> 23 <SET>` → subagent ตัวละ 2 ชุด อ่าน `kit78/boldfix/BRIEF_BOLD.md` เขียน spec จน `SPEC OK` → `bash kit78/boldfix/ship.sh <DIR> /tmp/all.json "ข้อความ" <spec …>` (เทียบเนื้อหาก่อน/หลังให้เอง ต่างแม้ตัวเดียว = หยุด)
+- เนื้อหาที่เจอว่าขัดกัน: `kit78/boldfix/FLAGS_subspe.md` (รอผู้ใช้สั่ง)
