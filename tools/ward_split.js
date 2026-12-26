@@ -11,7 +11,7 @@ vm.runInContext(fs.readFileSync(src,"utf8"),c,{filename:src});
 const ids=Object.keys(c.WARDS);if(ids.length!==1)throw new Error("expected one ward in "+src+", got "+ids);
 const id=ids[0],W=c.WARDS[id];
 const cnt={MCQ:(W.QB||[]).filter(q=>!q.notice).length,MEQ:(W.MQ||[]).length,OSCE:(W.OS||[]).length,
-  unit:(W.UNIT||[]).filter(x=>x&&x.id&&Array.isArray(x.QB)).reduce((a,L)=>a+L.QB.length,0)};
+  unit:(W.UNIT||[]).filter(x=>x&&x.id&&Array.isArray(x.QB)&&!x.tab).reduce((a,L)=>a+L.QB.length,0)};
 /* shown only after a question is answered (explanation / key panel) */
 const HQ=["summary","wrong","why","notes","variants","opinion","interp","trap","gray","guide","mnemonic"];
 const XK=["HYP","IO","TXT","SUMM","HY","OSREF"];
