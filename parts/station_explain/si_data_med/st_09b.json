@@ -1,0 +1,205 @@
+{
+ "SI128|Ro405–408|22": {
+  "interp": "EKG 12 lead จังหวะไม่สม่ำเสมอ rate 130–140 และ ST กดลงด้านข้าง ถามให้<b>บรรยาย EKG</b> แล้ววินิจฉัย คำตอบเต็มคือ <b>AF with RVR with lateral wall ischemia</b> ต้องมีทั้งจังหวะและ ST",
+  "why": "ใน AF ห้องบนมีคลื่นไฟฟ้าย่อยหลายวงวิ่งพร้อมกัน จึง<b>ไม่มี P wave</b> และ AV node ปล่อยสัญญาณลงมาแบบสุ่ม ช่วง R-R จึง <b>irregularly irregular</b> เมื่อห้องล่างเต้นเกิน 100 เรียกว่า rapid ventricular response ช่วง diastole สั้นลงทำให้เลือดเข้า coronary น้อย แต่หัวใจใช้ oxygen มากขึ้น จึงเห็น <b>ST กดลงใน I, aVL, V5–V6</b> ได้แม้ไม่มีหลอดเลือดอุดตันเฉียบพลัน ต้องคุม rate แล้วทำ EKG ซ้ำ ร่วมกับอาการและ troponin · ไฟล์เขียน \"Atrial fibrillation, irregular rate 130–140 bpm, no enlargement\" และ <b>\"AF with RVR with lateral wall ischemia\"</b>",
+  "wrong": [
+   "<b>Multifocal atrial tachycardia</b> ไม่สม่ำเสมอเหมือนกัน แต่เห็น P ชัดอย่างน้อย 3 รูปร่างใน lead เดียว — จะถูกถ้าเป็นผู้ป่วย <b>COPD กำเริบ</b> ชีพจร 120 มี P หน้า QRS ทุกตัวแต่หน้าตาต่างกัน",
+   "<b>Atrial flutter with 2:1 block</b> เร็วประมาณ 150 และสม่ำเสมอ เห็นคลื่นฟันเลื่อย — จะถูกถ้าชีพจร<b>คงที่ 150 ครั้ง/นาที</b> และเห็น sawtooth ใน II, III, aVF เมื่อให้ adenosine",
+   "<b>AVNRT (SVT)</b> QRS แคบเร็วเหมือนกัน แต่ R-R เท่ากันทุกช่วง — จะถูกถ้าเป็นหญิง 25 ปี ใจสั่นทันทีแล้วหยุดทันที <b>rate 180 สม่ำเสมอ</b> และหายเมื่อทำ Valsalva",
+   "<b>Lateral NSTEMI</b> เป็นโรคหลัก แล้วส่งสวนหัวใจทันทีเพราะเห็น ST กดลง — จะถูกถ้าคุม rate ได้แล้ว <b>ST ยังกดอยู่</b> เจ็บอกแบบกดทับ และ troponin ขึ้นแล้วลงชัดเจน"
+  ],
+  "trap": "มักตอบแค่ AF ขาด <b>rate และคำว่า RVR</b> หรือมองข้าม ST ด้านข้าง — วัด R-R ด้วยขอบกระดาษก่อน แล้วนับ <b>QRS ใน 10 วินาที × 6</b> เพราะวิธี 300 หารช่องใช้ไม่ได้ในจังหวะไม่สม่ำเสมอ",
+  "summary": [
+   "แกน: <b>irregularly irregular + ไม่มี P wave</b> = AF · ventricular rate &gt; 100 = RVR",
+   "Rate ใน AF: <b>จำนวน QRS ใน rhythm strip 10 วินาที × 6</b>",
+   "ST กดลงขณะ RVR อาจเป็น <b>rate-related</b> → คุม rate แล้วทำ EKG ซ้ำ พร้อมดูอาการและ troponin",
+   "Unstable (ช็อก เจ็บอก pulmonary edema ซึม) → <b>synchronized cardioversion</b> 120–200 J biphasic",
+   "Stable: <b>beta-blocker หรือ diltiazem/verapamil</b> · HFrEF เลี่ยง non-DHP CCB ใช้ digoxin หรือ amiodarone",
+   "เกิน 24–48 ชั่วโมงหรือไม่รู้เวลา: <b>anticoagulant 3 สัปดาห์หรือ TEE</b> ก่อน cardioversion และต่ออีก 4 สัปดาห์",
+   "ป้องกัน stroke ตาม <b>CHA₂DS₂-VA ≥ 2 ให้ DOAC</b> · mitral stenosis ปานกลางขึ้นไปหรือลิ้นโลหะใช้ warfarin"
+  ],
+  "mnemonic": "<b>\"ไม่มี P ไม่มีจังหวะ = AF\"</b> · เกิน 100 <b>เติม RVR</b>",
+  "guide": "ESC Guidelines for the Management of Atrial Fibrillation 2024; ACC/AHA/ACCP/HRS Atrial Fibrillation Guideline 2023",
+  "opinion": "เห็นด้วยเรื่อง AF with RVR <b>ความมั่นใจสูง</b> ส่วน lateral wall ischemia <b>มั่นใจปานกลาง</b> เพราะ ST กดลงตอนเร็วไม่จำเพาะ และไฟล์ไม่มีรูปหรือประวัติ ตอนสอบเขียนตามคีย์แล้ววงเล็บว่าอาจเป็น rate-related",
+  "variants": [
+   "AF กับ QRS กว้างไม่สม่ำเสมอ rate 220 → <b>AF with WPW</b> ห้ามใช้ยากด AV node ให้ procainamide หรือ cardioversion",
+   "AF เร็ว น้ำหนักลด มือสั่น คอโต → <b>thyrotoxicosis</b> ให้ propranolol และส่ง TSH, FT4",
+   "AF เร็วจากไข้ 39.5 และ sepsis → <b>รักษาต้นเหตุและให้น้ำก่อน</b>",
+   "AF แล้วปวดท้องรุนแรงแต่กดไม่ค่อยเจ็บ → <b>acute mesenteric ischemia</b> ทำ CTA"
+  ]
+ },
+ "SI128|Ro405–408|23": {
+  "interp": "CXR ของคนเหนื่อยรุนแรงทันที เป็น <b>tension pneumothorax</b> ถามสามข้อคือบรรยายฟิล์ม วินิจฉัย และการรักษาทันที คะแนนสำคัญคือเขียนว่า<b>ระบายลมก่อน ไม่รอฟิล์ม</b>",
+  "why": "รอยรั่วที่ปอดทำหน้าที่เป็น <b>one-way valve</b> ลมเข้าช่องเยื่อหุ้มปอดทุกครั้งที่หายใจเข้าแต่ออกไม่ได้ แรงดันจึงสูงขึ้นจนปอดยุบสนิท ดัน mediastinum ไปฝั่งตรงข้าม และกด vena cava ทำให้<b>เลือดกลับหัวใจลดลง</b> เกิดช็อกแบบ obstructive ฟิล์มจึงเห็นข้างนั้นดำไม่มี lung marking มี pleural line trachea เบี้ยวหนี และกะบังลมแบน การใส่เข็มเปลี่ยน tension เป็น pneumothorax ธรรมดาได้ในไม่กี่วินาที แล้วจึงใส่ <b>chest drain</b> · ไฟล์มีแค่ <b>\"CXR / Tension pneumothorax\"</b> ไม่มีคำบรรยายและการรักษา",
+  "wrong": [
+   "<b>Simple pneumothorax</b> เห็น pleural line เหมือนกัน แต่ mediastinum อยู่กลางและความดันปกติ — จะถูกถ้าเป็นชายสูงผอม 20 ปี เจ็บอก หายใจเหนื่อยเล็กน้อย <b>BP 120/70</b> SpO₂ 96%",
+   "<b>Giant bulla</b> เป็นถุงดำไม่มี lung marking แต่ขอบเว้าเข้าหาผนังอก และเป็นมานาน — จะถูกถ้าเป็นผู้ป่วยถุงลมโป่งพอง ฟิล์มเก่า<b>เหมือนเดิมทุกครั้ง</b> CT เห็นผนังบางล้อมรอบ",
+   "<b>Massive atelectasis</b> trachea เบี้ยวเหมือนกัน แต่ข้างที่ยุบทึบขาวและดึงเข้าหาตัว — จะถูกถ้าเป็นผู้ป่วยใส่ท่อช่วยหายใจ <b>ปอดซ้ายขาวทั้งข้าง</b> จากเสมหะอุดหรือท่อลึกเข้าขวา",
+   "<b>Cardiac tamponade</b> ช็อกและ JVP สูงเหมือนกัน แต่เสียงหายใจเท่ากันสองข้าง — จะถูกถ้าเป็นผู้ป่วยถูกแทงข้าง sternum <b>เสียงหัวใจเบา</b> และ FAST พบน้ำรอบหัวใจ"
+  ],
+  "trap": "เขียนรักษาว่า \"ใส่ ICD\" ข้ามขั้นลดแรงดัน หรือสั่ง CXR ก่อน — ให้ขึ้นต้นว่า <b>clinical diagnosis</b> แล้วเรียง <b>needle/finger decompression → chest drain → CXR</b> พร้อมบอกตำแหน่งเจาะ",
+  "summary": [
+   "แกน: เหนื่อยเฉียบพลัน + ช็อก + เสียงหายใจหายข้างเดียว + เคาะโปร่ง → <b>เจาะระบายทันที</b>",
+   "ฟิล์ม: hyperlucent ไม่มี lung marking, visceral pleural line, <b>mediastinum เบี้ยวไปฝั่งตรงข้าม</b>, กะบังลมแบน",
+   "ท่านอนลมลอยไปข้างหน้า ให้ดู <b>deep sulcus sign</b> · ultrasound ไม่เห็น lung sliding และเห็น lung point",
+   "ผู้ใหญ่เจาะ <b>4th–5th ICS หน้าต่อ mid-axillary line</b> · เด็กใช้ 2nd ICS mid-clavicular line",
+   "แทงเหนือขอบบนของซี่โครงล่าง เลี่ยง <b>neurovascular bundle</b> ใต้ขอบซี่โครงบน",
+   "จากนั้นใส่ chest drain ที่ <b>safe triangle</b> ต่อ underwater seal แล้วค่อยถ่าย CXR ยืนยัน",
+   "ลมรั่วไม่หยุดหรือปอดไม่ขยาย → คิดถึง <b>bronchial injury</b> และปรึกษาศัลยกรรมทรวงอก"
+  ],
+  "mnemonic": "<b>\"เข็มก่อน ฟิล์มทีหลัง\"</b> — ดำ ดัน แบน ช็อก",
+  "guide": "ATLS Student Course Manual 10th ed. (2018); BTS Guideline for Pleural Disease 2023",
+  "opinion": "เห็นด้วยกับชื่อโรคในไฟล์ <b>ความมั่นใจสูง</b> แต่<b>ไฟล์ไม่มีรูป</b> มีแค่ชื่อโรค อาการนำ คำบรรยาย และการรักษา Claude เติมเอง ตอนสอบเขียนให้ชัดว่าชีวิตจริงไม่ควรได้ฟิล์มนี้ก่อนเจาะ",
+  "variants": [
+   "ใส่เครื่องช่วยหายใจอยู่ peak และ plateau pressure พุ่ง BP ตก → <b>tension pneumothorax</b> เจาะก่อน",
+   "Primary spontaneous pneumothorax อาการน้อย ความดันดี → <b>สังเกตอาการแบบผู้ป่วยนอก</b>",
+   "ใส่ ICD ระบายปอดที่ยุบมา 5 วัน แล้วไอหอบ → <b>re-expansion pulmonary edema</b>",
+   "แผลเปิดที่อก ลมเข้าออกมีเสียง → <b>three-sided dressing</b> แล้วใส่ chest drain"
+  ]
+ },
+ "SI128|Ro405–408|24": {
+  "interp": "ชายสูงอายุตัวเหลืองคันมากขึ้น 1 เดือน LFT มี direct bilirubin และ ALP สูงเด่น = <b>obstructive jaundice</b> ถามสามข้อคือชนิด สาเหตุ 3 โรค และการตรวจต่อ คะแนนต่างกันที่<b>เลือก imaging</b>",
+  "why": "ท่อน้ำดีอุดตันทำให้ bilirubin ที่ conjugate แล้วไหลย้อนเข้าเลือด direct จึงเป็น <b>10.2 จาก 12.5 (มากกว่า 50%)</b> เกลือน้ำดีที่คั่งกระตุ้นการสร้าง ALP และ GGT จนสูงกว่า 5 เท่า แต่เซลล์ตับเสียหายน้อย AST/ALT จึงสูงเล็กน้อย ค่า <b>R ratio &lt; 2</b> ยืนยัน cholestatic pattern เกลือน้ำดีที่สะสมในผิวหนังทำให้คัน การเหลืองขึ้นเรื่อย ๆ โดยไม่ปวดชี้ไปที่<b>ก้อนรอบ ampulla</b> มากกว่านิ่วซึ่งมักปวดและขึ้น ๆ ลง ๆ · ไฟล์ให้ CBD stone, CA ampulla, CA head of pancreas, CA duodenum และ <b>\"CT scan, MRI, U/S upper abdomen (ได้คะแนนบ้าง)\"</b>",
+  "wrong": [
+   "<b>Hepatocellular jaundice</b> จากไวรัสหรือยา AST/ALT สูงเป็นพันและ ALP ขึ้นน้อย — จะถูกถ้าเป็นชาย 25 ปี ไข้ คลื่นไส้ 1 สัปดาห์ <b>ALT 2,400 ALP 150</b> และ anti-HAV IgM บวก",
+   "<b>Hemolytic jaundice</b> เหลืองจาก indirect bilirubin ซึ่งไม่ละลายน้ำ ปัสสาวะจึงไม่เข้ม — จะถูกถ้าเป็นหญิงซีด ม้ามโต <b>indirect bilirubin เด่น</b> LDH สูง haptoglobin ต่ำ reticulocyte สูง",
+   "<b>Primary biliary cholangitis</b> คันและ ALP สูงเหมือนกัน แต่ท่อน้ำดีใหญ่ไม่ขยาย — จะถูกถ้าเป็นหญิง 50 ปี เพลีย คัน <b>AMA บวก</b> และ ultrasound ไม่พบท่อขยาย",
+   "<b>ส่ง ERCP เป็นอย่างแรก</b> เพื่อวินิจฉัย ทำให้เสี่ยง pancreatitis โดยไม่จำเป็น — จะถูกถ้าเป็นผู้ป่วย<b>cholangitis จาก CBD stone</b> ที่ต้องระบายน้ำดีภายใน 24–48 ชั่วโมง"
+  ],
+  "trap": "โจทย์ถามสาเหตุ <b>3 โรค</b> เขียนเกินไม่ได้แต้มเพิ่ม และเขียนแค่ U/S ได้คะแนนบางส่วน — ให้เรียงว่า <b>U/S ก่อน แล้ว CT pancreas protocol หรือ MRCP</b> เพื่อหาตำแหน่งอุดตันและประเมินระยะ",
+  "summary": [
+   "แกน: <b>direct bilirubin &gt; 50% + ALP/GGT สูงเด่น</b> = cholestatic pattern",
+   "R = (ALT/ULN) ÷ (ALP/ULN): <b>&lt; 2 cholestatic · 2–5 ผสม · &gt; 5 hepatocellular</b>",
+   "ไม่ปวด เหลืองขึ้นเรื่อย น้ำหนักลด คลำถุงน้ำดีได้ (<b>Courvoisier</b>) = periampullary cancer",
+   "ปวดบิดใต้ชายโครงขวา เหลืองขึ้นลง ± ไข้ = <b>CBD stone</b> · CA ampulla เหลืองขึ้นลงได้เช่นกัน",
+   "U/S: ดูท่อน้ำดีขยาย (<b>CBD เกิน 6–7 mm</b>) และนิ่ว แต่เห็นปลายท่อไม่ดีเพราะลมลำไส้บัง",
+   "<b>CT pancreas protocol</b> สำหรับก้อนและ stage · MRCP/EUS สำหรับนิ่วและท่อ · ERCP เพื่อรักษา",
+   "CA 19-9 <b>สูงปลอมเมื่อท่อน้ำดีอุดตัน</b> แปลผลหลังระบายแล้ว · ตรวจ PT ก่อนทำหัตถการเพราะขาด vitamin K"
+  ],
+  "mnemonic": "<b>\"D-ALP-คัน = ท่อตัน\"</b> · U/S หาท่อ <b>CT/MRCP หาเหตุ</b>",
+  "guide": "ACG Clinical Guideline: Evaluation of Abnormal Liver Chemistries 2017; Harrison's Principles of Internal Medicine 21st ed. (2022)",
+  "opinion": "เห็นด้วยกับชนิดและสาเหตุ <b>ความมั่นใจสูง</b> · U/S เป็น first-line จริง แต่ไฟล์ให้แค่บางส่วน จึงควรเขียน <b>CT/MRCP ร่วมด้วย</b> · ไฟล์ไม่ให้ประวัติและค่า LFT ตัวเลขทั้งหมด Claude แต่ง",
+  "variants": [
+   "เหลือง ไข้หนาวสั่น ปวด RUQ BP 85/50 ซึม → <b>acute cholangitis (Reynolds pentad)</b> ยาและ ERCP ด่วน",
+   "ชาวขอนแก่นกินปลาร้าดิบ เหลือง ท่อในตับขยายสองข้าง → <b>hilar cholangiocarcinoma</b>",
+   "นิ่วติดใน cystic duct กด common hepatic duct → <b>Mirizzi syndrome</b>",
+   "ชายอดอาหาร indirect bilirubin 2.5 LFT อื่นปกติ → <b>Gilbert syndrome</b> ไม่ต้องรักษา"
+  ]
+ },
+ "SI128|Ro405–408|26": {
+  "interp": "ชาย 20 ปีบวมทั้งตัว ส่องปัสสาวะพบ <b>oval fat body และ fatty cast</b> แต่แทบไม่มีเม็ดเลือด = nephrotic syndrome ถามให้บรรยายภาพและเลือก<b>โรคไตที่น่าจะเป็นที่สุด</b> คำตอบคือ MCD",
+  "why": "Podocyte เสียหายทำให้ albumin รั่วเกิน 3.5 g/วัน ตับจึงเร่งสร้าง lipoprotein และไขมันหลุดผ่านไตออกมา เซลล์ท่อไตดูดไขมันเข้าไปแล้วหลุดเป็น <b>oval fat body</b> ถ้าไปเกาะใน Tamm-Horsfall protein จะเป็น <b>fatty cast</b> ซึ่งเห็นเป็น Maltese cross ใต้แสง polarized การที่ RBC มีแค่ 0–1 และไม่มี RBC cast บอกว่าเป็น <b>bland sediment</b> ไม่ใช่ nephritic คนอายุน้อยที่ sediment สะอาดจึงนึกถึง MCD ก่อน · ไฟล์เขียน \"Oval fat body, oval fat cast, wbc 1-2, rbc 0-1\" แล้วตอบ <b>\"Minimal change disease · FSGS, MN ได้คะแนนบ้าง\"</b>",
+  "wrong": [
+   "<b>FSGS</b> บวมและมี oval fat body เหมือนกัน มักมี hematuria ความดันสูง หรือ Cr ขึ้น — จะถูกถ้าเป็นชาย 30 ปี <b>BP 160/100 Cr 1.8 RBC 10–20</b> และไม่ตอบสนอง steroid 16 สัปดาห์",
+   "<b>Membranous nephropathy</b> เป็น nephrotic ที่พบบ่อยในผู้ใหญ่วัยกลางคนขึ้นไป และเกิดลิ่มเลือดง่าย — จะถูกถ้าเป็นชาย 55 ปี <b>anti-PLA2R บวก</b> หรือมี renal vein thrombosis",
+   "<b>Post-streptococcal GN</b> บวมเหมือนกันแต่ปัสสาวะสีน้ำล้างเนื้อและมี RBC cast — จะถูกถ้าเป็นเด็ก 8 ปี เจ็บคอ 2 สัปดาห์ก่อน ความดันสูง <b>C3 ต่ำ</b> และ ASO ขึ้น",
+   "<b>Acute tubular necrosis</b> cast เป็น muddy brown granular ไม่ใช่ไขมัน — จะถูกถ้าเป็นผู้ป่วยหลังช็อก Cr ขึ้น 3 เท่า <b>FENa &gt; 2%</b> ปัสสาวะไม่มี protein มาก"
+  ],
+  "trap": "บรรยายว่าเป็นหยดไขมันแล้วหยุด หรือตอบแค่ nephrotic syndrome — ข้อ 2 ต้องการ<b>ชื่อโรคที่ไต</b> จึงเขียนสองชั้นว่า <b>nephrotic syndrome จาก MCD</b> และอย่าลืมบอกว่าไม่มี RBC cast",
+  "summary": [
+   "แกน: <b>oval fat body + fatty cast + ไม่มี RBC cast</b> = nephrotic sediment",
+   "เกณฑ์ nephrotic: <b>proteinuria ≥ 3.5 g/วัน · albumin ต่ำ · บวม · ไขมันสูง</b>",
+   "MCD: เกิดเร็ว บวมมาก Cr มักปกติ <b>light microscopy ปกติ EM เห็น foot process effacement</b>",
+   "หาเหตุทุติยภูมิ: <b>NSAIDs, Hodgkin lymphoma (MCD) · HIV, อ้วน, heroin (FSGS) · HBV, SLE, มะเร็ง (MN)</b>",
+   "ผู้ใหญ่ต้อง <b>renal biopsy ก่อนเริ่มยา</b> ต่างจากเด็กที่ลอง steroid ได้เลย",
+   "รักษา MCD: <b>prednisolone 1 mg/kg/วัน (ไม่เกิน 80 mg)</b> ผู้ใหญ่อาจใช้เวลาถึง 16 สัปดาห์",
+   "ประคับประคอง: จำกัดเกลือ loop diuretic, <b>ACEI/ARB</b>, statin และระวังลิ่มเลือดกับติดเชื้อ"
+  ],
+  "mnemonic": "<b>\"ไขมันในฉี่ = โปรตีนรั่ว\"</b> · หนุ่ม-สะอาด = <b>MCD</b>",
+  "guide": "KDIGO Clinical Practice Guideline for the Management of Glomerular Diseases 2021; Harrison's Principles of Internal Medicine 21st ed. (2022)",
+  "opinion": "เห็นด้วยกับไฟล์ <b>ความมั่นใจสูงเรื่อง nephrotic</b> และปานกลางเรื่อง MCD เพราะอายุ 20 ปี FSGS ใกล้เคียงกันมาก ไฟล์ไม่มีรูปและคำถามย่อย Claude เรียบเรียง ตอนสอบเขียน MCD อันดับหนึ่งแล้วต่อด้วย FSGS",
+  "variants": [
+   "Nephrotic ปวดเอวทันที ปัสสาวะมีเลือด → <b>renal vein thrombosis</b> ทำ Doppler/CT และให้ anticoagulant",
+   "Nephrotic ปวดท้อง ไข้ ascitic PMN 900 → <b>SBP จาก pneumococcus</b>",
+   "เบาหวาน 15 ปี บวม มี retinopathy → <b>diabetic nephropathy</b> มักไม่ต้อง biopsy",
+   "MCD กำเริบทุกครั้งที่ลด steroid → <b>steroid-dependent</b> เพิ่ม rituximab หรือ CNI"
+  ]
+ },
+ "SI128|Ro405–408|27": {
+  "interp": "หญิงเบาหวานชนิดที่ 1 อาเจียนและหายใจลึกเร็ว ให้ ABG กับ electrolyte มาคำนวณ คะแนนอยู่ที่<b>แสดงวิธีคิด AG, Winter's และ delta ratio</b> ทีละบรรทัด แล้วจึงสรุปว่าเป็น <b>DKA</b>",
+  "why": "ขาด insulin ทำให้ไขมันสลายเป็น ketoacid กรดนี้ใช้ HCO₃⁻ จนเหลือ 8 และทิ้ง anion ที่ไม่ได้วัดไว้ จึงได้ <b>AG = 135 − (100 + 8) = 27</b> pH 7.18 บอก acidemia ร่างกายชดเชยด้วยการหายใจลึก (Kussmaul) Winter's คาด PaCO₂ = 1.5 × 8 + 8 ± 2 = <b>18–22</b> ค่าจริง 22 จึงชดเชยเหมาะสม ไม่มีโรคทางเดินหายใจซ้อน delta ratio = 15/16 ≈ 0.94 เข้ากับ <b>HAGMA เดี่ยว</b> ซึ่ง DKA อาจต่ำกว่า 1 เล็กน้อยเพราะ ketone ออกทางปัสสาวะ · <b>ไฟล์ไม่มีเฉลย</b> จดไว้แค่คำว่า \"ABG\"",
+  "wrong": [
+   "<b>Lactic acidosis</b> AG สูงเหมือนกัน แต่ lactate สูงและ ketone ไม่เด่น — จะถูกถ้าเป็นผู้ป่วยติดเชื้อช็อก หรือไตวายกิน metformin ที่ <b>lactate 12 mmol/L</b> glucose ไม่สูง และ ketone ลบ",
+   "<b>Normal anion gap acidosis</b> HCO₃⁻ ต่ำเพราะเสียทางอุจจาระหรือไต โดย Cl สูงขึ้นแทน — จะถูกถ้าเป็นผู้ป่วยท้องเสีย 4 วัน Na 138 <b>Cl 115 HCO₃⁻ 12 (AG 11)</b>",
+   "<b>Hyperosmolar hyperglycemic state</b> น้ำตาลสูงกว่ามากและซึม แต่กรดน้อย — จะถูกถ้าเป็นชาย 75 ปี ขาดน้ำมาก glucose 950 <b>osmolality 340 pH 7.36</b> ketone น้อย",
+   "<b>Respiratory alkalosis</b> เพราะเห็น PaCO₂ 22 ต่ำแล้วรีบตอบ ทั้งที่ pH เป็นกรด การหายใจเร็วจึงเป็นแค่การชดเชย — จะถูกถ้าเป็นคนวิตกกังวล หายใจเร็ว ชารอบปาก <b>pH 7.52 PaCO₂ 25 HCO₃⁻ 22</b>"
+  ],
+  "trap": "ลัดไปตอบ DKA โดยไม่แสดงคำนวณ หรือลืมแก้ AG ตาม albumin — เขียนห้าบรรทัดเรียง <b>pH → primary → AG → Winter's → delta</b> และบวก <b>2.5 ต่อ albumin ที่ลดทุก 1 g/dL</b>",
+  "summary": [
+   "แกน: pH ต่ำ + HCO₃⁻ ต่ำ = metabolic acidosis → <b>คิด AG ทุกครั้ง</b>",
+   "<b>AG = Na − (Cl + HCO₃⁻)</b> ปกติประมาณ 12 · แก้ albumin: บวก 2.5 × (4 − albumin)",
+   "<b>Winter's: 1.5 × HCO₃⁻ + 8 ± 2</b> · PaCO₂ จริงสูงกว่า = มี respiratory acidosis ซ้อน ต่ำกว่า = alkalosis ซ้อน",
+   "Delta ratio: &lt; 0.4 NAGMA · 0.4–0.8 ผสม · <b>0.8–2 HAGMA เดี่ยว</b> · &gt; 2 มี metabolic alkalosis ร่วม",
+   "DKA: เบาหวานหรือ glucose ≥ 200 + <b>ketone ≥ 3 mmol/L + pH &lt; 7.3 หรือ HCO₃⁻ &lt; 18</b>",
+   "รักษาเรียง: <b>NSS → เช็ก K ≥ 3.5 → insulin 0.1 U/kg/h</b> → เติม dextrose เมื่อ glucose &lt; 250",
+   "หยุด insulin หยดเมื่อ <b>pH ≥ 7.3 และ HCO₃⁻ ≥ 18</b> โดยฉีด basal insulin ก่อนหยุด 1–2 ชั่วโมง"
+  ],
+  "mnemonic": "HAGMA = <b>GOLD MARK</b> · DKA ทำตาม <b>\"น้ำ–K–อิน\"</b>",
+  "guide": "ADA/EASD/JBDS/AACE/DTS Consensus Report: Hyperglycemic Crises in Adults 2024; Harrison's Principles of Internal Medicine 21st ed. (2022)",
+  "opinion": "<b>ไฟล์ไม่มีเฉลย</b> มีแค่คำว่า ABG ประวัติ ตัวเลข และคำถามทั้งหมด Claude แต่งเป็น DKA <b>มั่นใจต่ำว่าข้อจริงคือโรคนี้</b> แต่มั่นใจสูงในวิธีแปลผล ตอนสอบใช้ห้าบรรทัดนี้ได้กับ ABG ทุกชุด",
+  "variants": [
+   "DKA แรกรับ K 3.1 ชีพจรปกติ → <b>ให้ K ก่อน ชะลอ insulin</b> จนกว่า K ≥ 3.5",
+   "กิน SGLT2 inhibitor อาเจียน HCO₃⁻ 9 glucose 180 → <b>euglycemic DKA</b> ตรวจ ketone",
+   "ดื่มเหล้าเถื่อน ตามัว AG 30 osmolar gap 45 → <b>methanol</b> ให้ fomepizole/ethanol และฟอกไต",
+   "เด็ก DKA รักษาไป 8 ชั่วโมง ปวดศีรษะ ซึมลง ชีพจรช้า → <b>cerebral edema</b> ให้ mannitol ทันที"
+  ]
+ },
+ "SI128|Ro405–408|28": {
+  "interp": "สถานีซักประวัติชายสูงอายุเหนื่อยมากขึ้นเรื่อย ๆ แล้ววินิจฉัย คะแนนอยู่ที่ถาม <b>orthopnea, PND, ขาบวม</b> พร้อมหาสาเหตุและ<b>ตัวกระตุ้น</b> จนสรุปได้ว่าเป็น congestive heart failure",
+  "why": "อาการเหนื่อยอย่างเดียวแยกโรคไม่ได้ คำถามที่เปลี่ยนการวินิจฉัยคือท่าทางและเวลา เมื่อนอนราบ เลือดจากขากลับเข้าปอดเพิ่มขึ้น หัวใจซ้ายที่อ่อนแรงรับไม่ไหวจึงเกิด <b>orthopnea</b> และน้ำที่ซึมกลับตอนหลับทำให้ตื่นหอบเป็น <b>PND</b> ซึ่งจำเพาะต่อหัวใจมากกว่าโรคปอด ขาบวมกับน้ำหนักขึ้น 4 kg บอกว่ามีน้ำเกิน ส่วนความดันสูง เบาหวาน และแน่นอกเวลาออกแรงบอก<b>สาเหตุ</b> ขาดยา กินเค็ม และ NSAIDs คือ<b>ตัวกระตุ้น</b>ที่แก้ได้ทันที · ไฟล์ให้คำตอบ <b>\"Congestive heart failure\"</b> ไม่มีรายการคำถาม",
+  "wrong": [
+   "<b>ถามแค่ว่าเหนื่อยไหม</b> แต่ไม่วัดเป็นระยะทางหรือกิจกรรม จึงบอกความรุนแรงไม่ได้ — ที่ถูกคือถามว่าเดินได้กี่ป้ายรถเมล์หรือขึ้นบันไดกี่ชั้น แล้วแปลเป็น <b>NYHA class</b>",
+   "<b>ไม่ถามจำนวนหมอนและการตื่นกลางดึก</b> เสียหัวใจของสถานี — ที่ถูกคือถามว่านอนหนุนกี่ใบ เปลี่ยนจากเดิมไหม และ<b>ต้องลุกมานั่งหอบกลางคืนหรือไม่</b> นานเท่าไรจึงดีขึ้น",
+   "<b>ได้ชื่อ heart failure แล้วหยุดถาม</b> ทำให้ไม่รู้ว่าทำไมกำเริบตอนนี้ — ที่ถูกคือไล่ตัวกระตุ้นให้ครบ ได้แก่ ขาดยา อาหารเค็ม <b>ยาแก้ปวด NSAIDs</b> ติดเชื้อ และใจสั่น",
+   "<b>ไม่ซักแยกปอด เลือด และไต</b> ผู้คุมจึงไม่เห็น differential — ที่ถูกคือถามเสียงหวีด เสมหะเรื้อรัง ถ่ายดำหรือซีด และ<b>ปัสสาวะเป็นฟองหรือออกน้อย</b> อย่างละหนึ่งคำถาม"
+  ],
+  "trap": "เวลาหมดกับประวัติบุหรี่และโรคประจำตัวจนลืมสรุป — กันเวลา 1 นาทีท้ายพูดว่า <b>CHF, NYHA class III เกิดจากอะไร กระตุ้นด้วยอะไร</b> และถามเจ็บอกเฉียบพลันเพื่อ<b>ไม่พลาด ACS</b>",
+  "summary": [
+   "แกน: <b>orthopnea + PND + ขาบวมสองข้าง</b> = volume overload จากหัวใจ",
+   "NYHA: I ไม่มีอาการ · II เหนื่อยเมื่อออกแรงปกติ · <b>III ออกแรงน้อยก็เหนื่อย</b> · IV เหนื่อยขณะพัก",
+   "สาเหตุที่ต้องถาม: <b>CAD, HT, DM, ลิ้นหัวใจ/ไข้รูมาติก, AF, alcohol, thyroid</b> และเคมีบำบัด",
+   "ตัวกระตุ้น: <b>ขาดยา เค็ม NSAIDs ติดเชื้อ arrhythmia ischemia</b> ซีด และ thyroid ผิดปกติ ถามให้ครบก่อนสรุป",
+   "แยกโรค: COPD (หวีด เสมหะเช้า) · ซีด · ไต · <b>PE (เฉียบพลัน ขาบวมข้างเดียว)</b>",
+   "ตรวจต่อ: EKG, CXR, <b>NT-proBNP</b>, CBC, Cr, electrolyte, TSH และ echo ดู LVEF",
+   "HFrEF (LVEF ≤ 40%): <b>ARNI/ACEI/ARB + beta-blocker + MRA + SGLT2i</b> · น้ำเกินให้ furosemide"
+  ],
+  "mnemonic": "<b>\"หมอน–ตื่น–ขา–ยา–เค็ม\"</b> ห้าคำถามที่ชี้ CHF",
+  "guide": "AHA/ACC/HFSA Guideline for the Management of Heart Failure 2022; ESC Heart Failure Guidelines 2021 with 2023 Focused Update",
+  "opinion": "เห็นด้วยกับคำตอบ CHF <b>ความมั่นใจปานกลางถึงสูง</b> ไฟล์ให้แค่ชื่อโรค ส่วน<b>บทผู้ป่วยและรายการคำถาม Claude แต่ง</b> ตอนสอบถามสามกลุ่มคือ อาการ สาเหตุ ตัวกระตุ้น แล้วสรุปพร้อม NYHA",
+  "variants": [
+   "หอบเฉียบพลัน BP 220/120 ฟองสีชมพู → <b>IV nitroglycerin + furosemide + NIV</b>",
+   "HFrEF จะเปลี่ยนมาใช้ ARNI ขณะยังกิน enalapril → <b>หยุด ACEI ก่อน 36 ชั่วโมง</b> กัน angioedema",
+   "หญิงหลังคลอด 1 เดือน เหนื่อย นอนราบไม่ได้ LVEF 30% → <b>peripartum cardiomyopathy</b>",
+   "เหนื่อย ขาบวม EKG voltage ต่ำ แต่ผนังหัวใจหนา → <b>cardiac amyloidosis</b>"
+  ]
+ },
+ "SI128|Ro405–408|29": {
+  "interp": "สถานีซักประวัติ<b>ปวดข้อเดียวเฉียบพลัน 1 วัน</b> ต้องได้คำวินิจฉัย septic arthritis และชื่อเชื้อ 2 ชนิด คะแนนอยู่ที่ถาม<b>ไข้ แหล่งติดเชื้อ ภูมิคุ้มกัน</b> และแยก gout กับ reactive arthritis",
+  "why": "เชื้อส่วนใหญ่เข้าข้อทางเลือด เยื่อหุ้มข้อไม่มี basement membrane กั้น แบคทีเรียจึงผ่านได้ง่าย เอนไซม์จากเชื้อและ neutrophil <b>ทำลาย cartilage ในไม่กี่วัน</b> ประวัติจึงต้องตอบให้ได้ว่าเชื้อเข้าทางไหน เช่น<b>แผลหนองที่หน้าแข้ง</b> และใครเสี่ยง เช่น เบาหวาน ข้อเทียม steroid แผลผิวหนังชี้ไปที่เชื้อ gram-positive คือ <b><i>S. aureus</i></b> ซึ่งพบบ่อยสุด ตามด้วย Streptococcus โดย group B พบมากในเบาหวาน การไม่เคยปวดมาก่อนทำให้ gout ถอยไป · ไฟล์เขียน \"Septic arthritis\" กับเชื้อ <b>\"Streptococcus sp. Staphylococcus sp.\"</b>",
+  "wrong": [
+   "<b>ไม่ถามไข้หนาวสั่นและแผลผิวหนัง</b> ทำให้พลาดทั้งโรคและทางเข้าเชื้อ — ที่ถูกคือถามไข้ แผล ฝี ฟันผุ การฉีดยาเข้าข้อ และ<b>การติดเชื้อที่อื่นใน 2 สัปดาห์</b>",
+   "<b>ข้ามประวัติทางเพศ</b>เพราะอายุ 58 ปี ทั้งที่เชื้อเปลี่ยนตามคำตอบ — ที่ถูกคือขออนุญาตถามคู่นอนใหม่ หนองจากท่อปัสสาวะ และ<b>ปวดย้ายข้อร่วมกับตุ่มหนองผิวหนัง</b> ซึ่งชี้ gonococcal",
+   "<b>ไม่ถามอาการแบบเดียวกันในอดีต</b> จึงแยก gout ไม่ได้ — ที่ถูกคือถามเคยปวดโคนนิ้วโป้งเท้า หายสนิทระหว่างครั้ง เหล้า เครื่องใน นิ่วในไต และ<b>ยาขับปัสสาวะ</b>",
+   "<b>สรุปว่าให้ยาฆ่าเชื้อเลย</b>โดยไม่พูดถึงเจาะข้อ ทำให้ผลเพาะเชื้อเสีย — ที่ถูกคือบอกว่าจะ<b>เจาะน้ำข้อและ hemoculture ก่อน</b> แล้วจึงให้ยาทันที พร้อมปรึกษาออร์โธปิดิกส์"
+  ],
+  "trap": "ถามเชื้อ 2 ชนิด หลายคนเขียน S. aureus กับ S. epidermidis ซึ่งเป็น <b>Staphylococcus สกุลเดียวกัน</b> — ให้ตอบ<b>คนละสกุล</b> คือ Staphylococcus aureus กับ Streptococcus spp. ตามไฟล์",
+  "summary": [
+   "แกน: ข้อเดียว บวมแดงร้อนเฉียบพลัน + ไข้ = <b>septic arthritis จนกว่าจะเจาะข้อ</b>",
+   "ถามตามลำดับ: <b>จำนวนข้อ → ไข้ → แผล/แหล่งเชื้อ → ภูมิคุ้มกัน → ประวัติเพศ → เคยเป็นไหม</b>",
+   "เชื้อ: <b>S. aureus อันดับหนึ่ง</b> · Streptococcus · gram-negative ในผู้สูงอายุหรือ UTI",
+   "หนุ่มสาวมีเพศสัมพันธ์ → <b>N. gonorrhoeae</b> · เบาหวาน ทำนา ภาคอีสาน → B. pseudomallei",
+   "น้ำข้อ: WBC มัก <b>&gt; 50,000 PMN &gt; 90%</b> ส่ง Gram stain, culture, crystal พร้อมกัน",
+   "พบ crystal <b>ไม่ได้ตัดการติดเชื้อออก</b> เพราะเกิดร่วมกันได้ ต้องรอผล culture ก่อนฉีด steroid เข้าข้อ",
+   "รักษา: <b>ระบายข้อ + IV cefazolin/cloxacillin</b> เสี่ยง MRSA ใช้ vancomycin รวม 3–4 สัปดาห์"
+  ],
+  "mnemonic": "<b>\"ข้อเดียว ไข้ แผล = เจาะก่อนยา\"</b> · เชื้อ <b>Staph กับ Strep</b>",
+  "guide": "SANJO Guideline: Management of Septic Arthritis in Native Joints 2023; Harrison's Principles of Internal Medicine 21st ed. (2022)",
+  "opinion": "เห็นด้วยกับไฟล์ทั้งโรคและเชื้อ <b>ความมั่นใจสูง</b> แต่<b>อายุ เพศ และบทผู้ป่วย Claude แต่ง</b> ถ้าผู้ป่วยจำลองจริงเป็นหนุ่มสาวมีคู่นอนใหม่ ให้เปลี่ยนเชื้ออันดับแรกเป็น N. gonorrhoeae",
+  "variants": [
+   "หญิง 22 ปี ปวดข้อมือย้ายที่ tenosynovitis ตุ่มหนอง 5 จุด → <b>disseminated gonococcal infection</b> ให้ ceftriaxone",
+   "ใส่ข้อเข่าเทียม 2 สัปดาห์ แผลซึม → <b>prosthetic joint infection</b> เจาะน้ำข้อและปรึกษาออร์โธฯ ก่อนให้ยา",
+   "ชาวนาเบาหวาน ข้ออักเสบ ฝีในม้าม → <b>melioidosis</b> ให้ ceftazidime",
+   "เด็ก 4 ปี ไข้ ไม่ยอมเดิน ขยับสะโพกเจ็บ → <b>septic hip</b> ผ่าระบายด่วน"
+  ]
+ }
+}

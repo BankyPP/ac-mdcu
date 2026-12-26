@@ -1,0 +1,134 @@
+{
+ "MEQ:MDCU74|RoC|1": {
+  "subs": {
+   "4": {
+    "ans": "<b>Diagnosis</b>: <b>Perihilar cholangiocarcinoma (Klatskin tumor), Bismuth–Corlette type IIIb (ลามเข้า left second-order ducts; เป็น IV ถ้าขวาลามถึง second-order ด้วย), probably related to chronic <i>O. viverrini</i> infection, with right portal vein encasement (likely unresectable)</b> — เหตุผล: painless obstructive jaundice + น้ำหนักลด + กินปลาดิบในอีสาน + CT/MRCP พบก้อนที่ hilum, CA 19-9 สูง (ยืนยันด้วย tissue ภายหลัง) · <b>ปัญหาเร่งด่วน: acute cholangitis (Tokyo Guidelines 2018 อย่างน้อย grade I)</b> — ไข้หนาวสั่น + เหลือง (ไม่ปวด จึงไม่ครบ Charcot's triad) + ภาพท่อน้ำดีอุดตัน · grade II ต้องมี ≥2 ใน 5 (WBC &gt;12,000 หรือ &lt;4,000, ไข้ ≥39 °C, อายุ ≥75, bilirubin ≥5, albumin &lt;0.7× LLN) ขณะนี้มี bilirubin ≥5 ข้อเดียว → ส่ง CBC ซ้ำเพื่อจัด grade → ต้องเริ่ม antibiotic และพิจารณาระบายน้ำดีเร็ว",
+    "qx": "Dx: perihilar cholangiocarcinoma (Bismuth–Corlette IIIb/IV, unresectable?) + complicated by ascending cholangitis ในท่อที่ยังไม่ระบาย",
+    "rubric": "<b>ได้</b>: perihilar cholangiocarcinoma (Klatskin) + acute cholangitis + ระบุว่าฉุกเฉิน · <b>บางส่วน</b>: บอก cholangiocarcinoma ไม่บอก cholangitis · <b>ไม่ได้</b>: Dx อื่น"
+   },
+   "5": {
+    "ans": "<b>1) Emergency (cholangitis)</b>: ABC, <b>IV fluid</b>, <b>hemoculture ก่อน antibiotic</b>, <b>antibiotic ครอบคลุม gram-negative + anaerobe</b> ภายใน 1 ชม. (เช่น <b>piperacillin–tazobactam 4.5 g IV q6–8h</b> หรือ ceftriaxone 2 g OD + metronidazole 500 mg q8h; carbapenem ถ้า severe/ESBL) · NPO, analgesia, ตรวจ <b>vitamin K 10 mg IV</b> + แก้ coagulopathy ก่อนทำหัตถการ · monitor Cr, UOP, lactate<br><b>2) Biliary drainage</b> (ทำเร็วเพราะท่ออุดจากก้อนยาอย่างเดียวไม่พอ — ภายใน 24 ชม. ถ้าเข้า grade II หรือไม่ตอบสนอง, ไม่รอผล biopsy): <b>ERCP + stent (endoscopic nasobiliary drainage/ plastic–metal stent)</b> หรือ <b>PTBD</b> (percutaneous transhepatic biliary drainage) — ใน hilar tumor ให้วางแผนจาก MRCP: ระบายเฉพาะ <b>segment/lobe ที่มีท่อขยายและมี liver volume ≥ 30–50%</b>, หลีกเลี่ยงการฉีด contrast เข้าท่อที่จะไม่ระบาย (cholangitis) · ส่ง bile culture + brush cytology/biopsy ระหว่างทำ<br><b>3) Staging/MDT</b>: ประเมิน resectability — ลามเข้า left second-order ducts ร่วมกับหุ้ม right portal vein (เสียท่อน้ำดีซีกหนึ่งและหลอดเลือดอีกซีก) → <b>unresectable</b> ในรายนี้ (curative = R0 resection ± hepatectomy + hilar lymphadenectomy ± liver transplant ในศูนย์เฉพาะที่เข้าเกณฑ์) · ยืนยัน tissue (cytology/biopsy) ก่อนเริ่ม chemotherapy<br><b>4) Palliative treatment</b>: <b>gemcitabine + cisplatin (± durvalumab ตาม TOPAZ-1)</b> เมื่อ bilirubin ลดลง &lt;3 mg/dL, performance status ดี · ทางเลือก: radiotherapy, photodynamic therapy ใน hilar CCA · ปัญหาอื่น: <b>คัน</b> (cholestyramine, rifampicin, sertraline), <b>โภชนาการ</b>, ปวด, ป้องกัน re-obstruction/cholangitis ซ้ำ · <b>5) ตรวจ/รักษาพยาธิ</b>: stool exam ผู้ป่วยและครอบครัว, <b>praziquantel 40 mg/kg single dose</b> ถ้าพบ <i>O. viverrini</i> · <b>6) สื่อสาร</b>: แจ้งโรค พยากรณ์ (median survival ของ unresectable ~ 8–15 เดือน) แผนการดูแลแบบประคับประคอง (palliative care) ตั้งแต่เนิ่น ๆ · <b>7) ป้องกันในชุมชน</b>: งดกินปลาดิบ/สุก ๆ ดิบ ๆ, ตรวจคัดกรอง US/stool ผู้เสี่ยงสูง",
+    "ctx": "Perihilar cholangiocarcinoma unresectable + acute cholangitis (อย่างน้อย grade I) · BP 108/68 PR 104 T 38.6 · bilirubin 14 · INR 1.2",
+    "exp": "Tokyo Guidelines 2018: grade II (moderate) ต้องครบ ≥2 ใน 5 เกณฑ์ — antibiotic + drainage ภายใน 24 ชม. · ESGE/ASGE: ใน hilar obstruction หลีกเลี่ยง contrast เข้าท่อที่ไม่ได้ระบาย; ถ้า unresectable ใช้ metal stent · TOPAZ-1 (NEJM Evid 2022): gemcitabine/cisplatin + durvalumab ดีกว่า chemo อย่างเดียว · Praziquantel 40 mg/kg เดียวสำหรับ opisthorchiasis"
+   }
+  }
+ },
+ "MEQ:MDCU74|RoC|3": {
+  "subs": {
+   "4": {
+    "ans": "<b>เลือก: Fibrinolysis → pharmaco-invasive strategy</b> เพราะ <b>FMC-to-PCI ~200 นาที &gt; 120 นาที</b> (ESC/ACC–AHA), onset 2 ชม. (&lt;12 ชม.), ไม่มีข้อห้าม · <b>ยา</b>: <b>tenecteplase</b> (ตามน้ำหนัก 70 kg ≈ 40 mg IV bolus ใน 5–10 วินาที; ครึ่งขนาดถ้าอายุ ≥75) หรือ <b>streptokinase 1.5 MU IV ใน 30–60 นาที</b> (ทางเลือกที่มีใช้ในไทย; อย่าให้ซ้ำถ้าเคยได้ภายใน 6 เดือน/แพ้) ร่วมกับ aspirin + clopidogrel 300 mg + enoxaparin/UFH · <b>Door-to-needle ≤30 นาที</b> (ให้ pre-hospital ถ้าทำได้) · <b>หลังให้</b>: ส่งต่อ <b>PCI-capable center ทันทีทุกราย</b> — <b>coronary angiography ภายใน 2–24 ชม.</b> (pharmaco-invasive) · <b>ประเมิน success ที่ 60–90 นาที</b>: อาการเจ็บอกลดลง + <b>ST resolution ≥50%</b> ใน lead ที่ ST↑ มากสุด + reperfusion arrhythmia (AIVR) → สำเร็จ; <b>ไม่ลด &lt;50% หรืออาการ/hemodynamics แย่ลง → rescue PCI ทันที</b> (ห้ามให้ fibrinolytic ซ้ำ) · <b>เฝ้าระวัง</b>: bleeding (เฉพาะ ICH — ซึม ปวดศีรษะ อัมพาต → หยุดยา/CT), hypotension (SK), arrhythmia, reinfarction · <b>ข้อห้ามสัมพัทธ์/สมบูรณ์</b> ที่ต้องเช็ค: ICH ใดก็ได้, ischemic stroke 3 เดือน, aortic dissection, active bleeding, major head/face trauma 3 เดือน (absolute) · <b>BP 88/54 + ตัวเย็นชื้น = เข้าเกณฑ์ช็อกจาก RV infarct</b> → โดยหลัก cardiogenic shock ควรได้ PCI ทันทีไม่ว่าเจ็บมานานเท่าไร แต่เมื่อไปถึง PCI เกิน 120 นาที ESC 2023 ให้พิจารณา fibrinolysis ได้ (หลังตัด mechanical complication) แล้ว<b>ส่งต่อศูนย์ PCI ทันที ไม่รอดูผล 60–90 นาทีที่เดิม</b> พร้อมให้ NSS bolus/inotrope และแก้ bradycardia",
+    "exp": "ESC 2023 ACS: primary PCI ถ้า FMC→wire crossing ≤120 นาที; ไม่ได้ → fibrinolysis ภายใน 10 นาทีหลังวินิจฉัย STEMI (ESC) / ≤30 นาที door-to-needle (ACC/AHA) แล้ว transfer ไป angiography 2–24 ชม. (STREAM, STREAM-2) · cardiogenic shock ควรได้ PCI ทันที แต่ถ้าไปถึงเกิน 120 นาที ให้พิจารณา fibrinolysis แล้วส่งต่อทันที (ESC 2023) · tenecteplase ขนาด: &lt;60 kg 30 mg, 60–&lt;70 35 mg, 70–&lt;80 40 mg, 80–&lt;90 45 mg, ≥90 50 mg (ครึ่งขนาดถ้า ≥75 ปี ใน STREAM)"
+   }
+  }
+ },
+ "MEQ:MDCU74|RoX|1": {
+  "subs": {
+   "3": {
+    "ans": "<b>1. Clinical/hemodynamic</b>: HR 112, SBP 98 (shock index >1) = เสียเลือดประมาณ class II–III (15–40%) → <b>high risk</b> · Hb 8.6, BUN 52 (BUN สูงจากการดูดซึมเลือด)<br><b>2. Glasgow-Blatchford score (GBS) — ก่อนส่องกล้อง</b>: BUN mg/dL (18.2–22.3 = 2, 22.4–27.9 = 3, 28–69.9 = 4, ≥70 = 6), Hb ชาย (<10 = 6), SBP 90–99 = 2, HR ≥100 = 1, melena = 1, syncope = 2, hepatic disease = 2, cardiac failure = 2 → ผู้ป่วยนี้ BUN 52 (4) + Hb 8.6 (6) + SBP 98 (2) + HR 112 (1) + melena (1) + โรคตับ (2) = <b>16</b> = <b>high risk</b> (ต้องการ intervention/ให้เลือด) · <b>GBS 0–1 = very low risk</b> → OPD endoscopy ได้<br><b>3. Rockall score</b> (pre-endoscopy: อายุ, shock, comorbidity; full: + endoscopic diagnosis และ stigmata) → ทำนาย rebleeding/ตาย · <b>AIMS65</b> (Albumin <3, INR >1.5, Mental status, SBP ≤90, age ≥65) ทำนายตายใน รพ.<br><b>4. สงสัย variceal bleeding</b>: ดื่มสุรา + stigmata + splenomegaly + plt ต่ำ → ประเมิน <b>Child-Pugh</b> (bilirubin 2.4 = 2, albumin 2.9 = 2, INR 1.5 = 1, no ascites 1, no HE 1 = 7 → Child B) / MELD · Child C หรือ B + active bleeding → พิจารณา pre-emptive TIPS<br><b>5. Forrest classification</b> (หลังส่องกล้อง): Ia spurting, Ib oozing, IIa visible vessel, IIb adherent clot, IIc flat spot, III clean base — Ia–IIa ต้อง endoscopic therapy"
+   }
+  }
+ },
+ "MEQ:MDCU67|RoA|3": {
+  "subs": {
+   "3": {
+    "ans": "<b>1. IV isotonic saline</b> (ขั้นแรก สำคัญที่สุด): NSS 1–2 L bolus แล้ว <b>200–300 mL/ชม.</b> ปรับให้ urine output 100–150 mL/ชม. — แก้ dehydration เพิ่ม GFR และการขับ Ca · ติดตาม volume status (HF, edema)<br><b>2. Calcitonin</b> 4 IU/kg SC/IM ทุก 12 ชม. — ลด Ca เร็วใน 4–6 ชม. (ลดได้ ~1–2 mg/dL) ใช้แค่ 24–48 ชม. เพราะเกิด <b>tachyphylaxis</b> · ใช้เป็นสะพานระหว่างรอ antiresorptive (ข้อ 3) ออกฤทธิ์<br><b>3. Antiresorptive</b> — Endocrine Society 2023 ให้ใช้ denosumab หรือ IV bisphosphonate และเอนไปทาง <b>denosumab</b> (conditional, หลักฐานต่ำมาก) · <b>IV bisphosphonate</b>: <b>zoledronic acid 4 mg IV</b> drip ≥ 15 นาที (ออกฤทธิ์ 2–4 วัน อยู่นาน 2–4 สัปดาห์) หรือ pamidronate 60–90 mg IV · ระวัง/ปรับใน AKI (ให้หลัง rehydration, drip ช้าลง; Cr > 4.5 พิจารณาเลี่ยง) · ผลข้างเคียง: flu-like, hypocalcemia, osteonecrosis of jaw, nephrotoxicity<br><b>4. Denosumab</b> 120 mg SC — ใช้เป็นตัวแรกได้ โดยเฉพาะเมื่อไตเสื่อม (รายนี้ Cr 1.8) หรือดื้อ bisphosphonate · ไม่ต้องปรับตามไต แต่เสี่ยง hypocalcemia (แก้ vitamin D ต่ำและติดตาม Ca)<br><b>5. Supportive</b>: หยุด thiazide, Ca/vitamin D supplement, lithium · ให้เคลื่อนไหว · แก้ hypokalemia/hypomagnesemia/hypophosphatemia · <b>loop diuretic</b> เฉพาะเมื่อมี volume overload หลังให้น้ำพอแล้ว (ไม่ใช้เป็น routine) · <b>Hemodialysis</b> (dialysate Ca ต่ำ) เมื่อ Ca > 18 mg/dL + อาการทางสมอง หรือไตวาย/HF ที่ให้น้ำไม่ได้ · glucocorticoid ไม่ได้ผลใน PTHrP-mediated (ได้ผลใน lymphoma/granuloma ที่ 1,25-D สูง)<br><b>6. รักษาต้นเหตุ</b>: tissue diagnosis + staging → รักษามะเร็งตาม stage/performance status (chemo-immunotherapy, RT) — คุม hypercalcemia ระยะยาวได้ดีที่สุดเมื่อคุมมะเร็งได้ · ติดตาม Ca ซ้ำ (มักกลับเป็นซ้ำ ให้ bisphosphonate/denosumab ซ้ำ)<br><b>7. Goals of care/palliative</b>: hypercalcemia of malignancy บ่งชี้พยากรณ์โรคไม่ดี → คุยกับผู้ป่วยและครอบครัว (breaking bad news, advance care planning)",
+    "qx": "IV NSS aggressive 200–300 mL/hr ปรับตาม urine output 100–150 mL/hr (ระวัง volume overload) · calcitonin 4 IU/kg SC/IM q12h 24–48 ชม. (ออกฤทธิ์เร็ว tachyphylaxis) · bisphosphonate IV zoledronic acid 4 mg (ปรับ/ระวังใน AKI) หรือ pamidronate; หรือ denosumab (ใช้เป็นตัวแรกได้ โดยเฉพาะไตเสื่อม) · หยุดยาที่เพิ่ม Ca (thiazide, Ca, vit D), ขยับตัว · furosemide เฉพาะ volume overload หลังให้น้ำพอ · hemodialysis ถ้า Ca สูงมาก + ไตวาย/HF · รักษามะเร็งต้นเหตุ + palliative/goals of care",
+    "rubric": "<b>ได้</b>: IV NSS ปริมาณมาก (must) + calcitonin (เร็ว) + antiresorptive คือ IV bisphosphonate (ปรับใน AKI) หรือ denosumab + ไม่ให้ furosemide ก่อนให้น้ำพอ + dialysis ข้อบ่งชี้ + รักษามะเร็ง/palliative · <b>บางส่วน</b>: ไม่มี calcitonin หรือ antiresorptive · <b>ไม่ได้</b>: ให้ furosemide เป็นหลัก/ไม่ให้น้ำ",
+    "exp": "ลำดับ: saline → calcitonin (เร็ว ชั่วคราว) → bisphosphonate หรือ denosumab (ช้า ยาว) · furosemide ก่อนให้น้ำพอทำให้ขาดน้ำมากขึ้น",
+    "points": [
+     "IV NSS ปริมาณมาก (urine output 100–150 mL/hr)",
+     "Calcitonin (เร็ว, tachyphylaxis)",
+     "Antiresorptive: IV bisphosphonate (zoledronic acid/pamidronate) ระวัง AKI หรือ denosumab",
+     "Denosumab เป็นตัวแรกได้ โดยเฉพาะไตเสื่อม/ดื้อ bisphosphonate",
+     "Loop diuretic เฉพาะ volume overload / dialysis ถ้าจำเป็น",
+     "หยุดยาเพิ่ม Ca + แก้ electrolyte",
+     "รักษามะเร็ง + palliative/goals of care"
+    ],
+    "kw": [
+     [
+      "nss",
+      "normal saline",
+      "saline",
+      "isotonic",
+      "iv fluid",
+      "สารน้ำ",
+      "hydrat"
+     ],
+     [
+      "calcitonin"
+     ],
+     [
+      "bisphosph",
+      "zoledron",
+      "pamidron",
+      "denosumab"
+     ],
+     [
+      "denosumab"
+     ],
+     [
+      "furosemide",
+      "loop",
+      "dialys",
+      "hd\\b"
+     ],
+     [
+      "thiazide",
+      "หยุด",
+      "vitamin d",
+      "mobil",
+      "electrolyte",
+      "potassium",
+      "magnes"
+     ],
+     [
+      "chemo",
+      "radiat",
+      "treat the cancer",
+      "มะเร็ง",
+      "palliat",
+      "goal",
+      "prognos"
+     ]
+    ],
+    "crit": [
+     0,
+     2
+    ],
+    "secs": [
+     [
+      "Acute lowering",
+      0,
+      75
+     ],
+     [
+      "ต้นเหตุ/อื่น",
+      5,
+      25
+     ]
+    ]
+   }
+  }
+ },
+ "MEQ:MDCU68|RoC|2": {
+  "parts": {
+   "2": {
+    "info": "<b>Results</b>: Hb 8.2 g/dL, platelets 260,000/µL, BUN 48 mg/dL, Cr 1.0 mg/dL, INR 1.0. Glasgow-Blatchford score 14.<br>After resuscitation, <b>EGD</b> within 12 hours shows a 1.5-cm ulcer in the duodenal bulb with a <b>non-bleeding visible vessel (Forrest IIa)</b>. Rapid urease test is positive."
+   }
+  }
+ },
+ "MEQ:MDCU75|RoD|2": {
+  "subs": {
+   "3": {
+    "ans": "(1) <b>Subacute infective endocarditis (native valve)</b> — ไข้ 3 สัปดาห์หลังทำฟัน, partially treated ด้วย amoxicillin, Roth spots + Osler nodes + Janeway lesions, ซีด · (2) <b>Chronic rheumatic heart disease: mitral stenosis + mitral regurgitation</b> (± ร่วมกับ aortic/pulmonic valve — SEM ที่ LUSB radiate คอ ต้องแยกด้วย echo) — diastolic rumble + opening snap + pansystolic murmur ที่ apex, ไข้ + ปวดข้อเข่า/ศอก 5 ปีก่อน (สงสัย ARF) ไม่ได้ติดตาม/ไม่ได้ secondary prophylaxis · (3) <b>Acute decompensated heart failure, NYHA class III</b> (biventricular: orthopnea, crepitation + JVP/HJR สูง, pitting edema 3+) — แย่ลงจากไข้/ลิ้นหัวใจถูกทำลาย · (4) <b>Pulmonary hypertension with RV overload</b> (RV heave ± functional TR) · (5) <b>Anemia</b> (Hb 9, moderate pallor — anemia of chronic inflammation จาก IE) · WBC 10,000 ยังอยู่ในเกณฑ์ปกติ (PMN เด่น)"
+   }
+  }
+ },
+ "MEQ:MDCU74|RoC|2": {
+  "subs": {
+   "5": {
+    "ans": "<b>1) ข้อบ่งชี้รักษา</b>: Plt &lt;30,000 <b>หรือ</b> มี clinically significant bleeding (ในรายนี้มีเลือดออกเยื่อบุ + menorrhagia + Plt 14,000 → รักษา) · <b>ก่อนให้ steroid</b>: ตรวจ HBV/HCV/HIV (ทำแล้ว), glucose, BP, ประเมินติดเชื้อแฝง (TB/strongyloides ถ้ามีปัจจัยเสี่ยง), กระเพาะ (PPI)<br><b>2) First-line</b>: <b>Dexamethasone 40 mg/day PO × 4 วัน</b> (ได้ response เร็วกว่า, ใช้ ≤2 รอบ) <b>หรือ prednisolone 1 mg/kg/day (สูงสุด 80 mg) PO</b> นาน ~2–4 สัปดาห์ แล้ว <b>taper ภายใน 6 สัปดาห์</b> (ASH 2019: ไม่ใช้เกิน 6 สัปดาห์ รวม taper) · เสริม <b>PPI, calcium + vitamin D</b>, monitor glucose/BP/อารมณ์<br><b>3) IVIG 1 g/kg × 1–2 วัน (หรือ anti-D ในผู้ที่ Rh+ และไม่ผ่าตัดม้าม ไม่มี hemolysis)</b> ร่วมกับ steroid เมื่อ <b>เลือดออกรุนแรง</b> หรือต้องการเพิ่ม Plt เร็ว (ก่อนผ่าตัด/คลอด, intracranial hemorrhage)<br><b>4) Platelet transfusion</b>: ไม่ให้ประจำ — <b>เฉพาะ life-threatening bleeding</b> (intracranial, GI รุนแรง) พร้อม IVIG + steroid + พิจารณา tranexamic acid<br><b>5) Menorrhagia</b>: <b>tranexamic acid</b> 1 g PO q8h × 3–5 วันระหว่างประจำเดือน และ/หรือ <b>hormonal (combined OCP หรือ progestin เช่น norethisterone 5 mg tid)</b> เพื่อระงับประจำเดือนจน Plt ขึ้น · ปรึกษาสูตินรีแพทย์ · ธาตุเหล็ก (ferrous) ถ้ามีภาวะขาดเหล็กหลัง<br><b>6) คำแนะนำผู้ป่วย</b>: <b>เลี่ยง NSAID/aspirin/สมุนไพรที่กระทบเกล็ดเลือด</b>, เลี่ยง IM injection (ใช้ SC/IV), กิจกรรม contact sport/หกล้ม, แปรงฟันนุ่ม, ห้ามดื่มสุราหนัก, <b>อาการที่ต้องมา รพ.ทันที</b> (ปวดศีรษะรุนแรง ซึม ตามัว อาเจียน ถ่ายดำ/เลือด ปัสสาวะเลือด เลือดกำเดาไม่หยุด ประจำเดือนมามากจนหน้ามืด) · เลี่ยงตั้งครรภ์ระหว่างที่ Plt ต่ำ/ปรึกษาก่อนวางแผน · ถือบัตรผู้ป่วย<br><b>7) ติดตาม</b>: CBC ทุก 2–3 วัน → สัปดาห์ละครั้ง จน Plt &gt;30,000–50,000 + ไม่มีเลือดออก (เป้า: Plt พอ ไม่ใช่ ‘ปกติ’) · response = Plt ≥30,000 และเพิ่ม ≥2 เท่า ไม่มีเลือดออก · ถ้า <b>relapse/ไม่ตอบสนอง/ต้องใช้ steroid นาน</b>: <b>second-line = TPO receptor agonist (eltrombopag, romiplostim)</b>, <b>rituximab</b>, <b>splenectomy</b> (หลัง ≥12 เดือน; ฉีดวัคซีน pneumococcal/meningococcal/Hib ก่อน ≥2 สัปดาห์), fostamatinib · <b>กำจัด H. pylori</b> ถ้าตรวจพบ · ติดตามผล HIV/HCV ถ้าเปลี่ยนแปลง"
+   }
+  }
+ }
+}

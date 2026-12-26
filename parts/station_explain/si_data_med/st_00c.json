@@ -1,0 +1,205 @@
+{
+ "SI130|Ro409–412|15": {
+  "interp": "ชาย 70 ปี ไข้ ปวดหัว ซึม สงสัยเยื่อหุ้มสมองอักเสบ ให้อ่าน Gram stain แล้วบอกเชื้อ คำที่ให้คะแนนคือ <b>lancet-shaped gram-positive diplococci</b> ร่วมกับ PMN จำนวนมาก ซึ่งชี้ไปที่ <b>S. pneumoniae</b>",
+  "why": "Pneumococcus เกาะที่ nasopharynx แล้วเข้าเลือดหรือลามจากหูและไซนัส <b>capsule</b> ช่วยหลบ phagocytosis จนข้ามเข้า CSF ซึ่งแทบไม่มี complement เชื้อจึงเพิ่มเร็วและดึง PMN เข้ามามาก รูปร่างกลมรีปลายแหลมหันฐานชนกันเป็นคู่คือเอกลักษณ์ ต่างจาก meningococcus ที่ติดสีแดงและเป็นรูปเมล็ดกาแฟ ในผู้ใหญ่และผู้สูงอายุเชื้อนี้<b>พบบ่อยที่สุด</b> สิ่งที่ทำลายสมองคือการอักเสบหลังเชื้อแตก จึงให้ <b>dexamethasone ก่อนหรือพร้อมยาโดสแรก</b> · ไฟล์เขียน <b>\"numerous PMNs, gram positive diplococci, lancet-shaped\"</b> และ Streptococcus pneumoniae",
+  "wrong": [
+   "<b>Neisseria meningitidis</b> เป็น diplococci เหมือนกัน แต่ติดสีแดงและแบนด้านชนกัน — จะถูกถ้าเป็นทหารเกณฑ์ 20 ปี ไข้ 1 วัน <b>มีจ้ำเลือด petechiae ลามเร็วและช็อก</b> สเมียร์เห็น gram-negative diplococci",
+   "<b>Listeria monocytogenes</b> ต้องคิดในวัยนี้ แต่รูปร่างเป็นแท่งสั้น gram-positive — จะถูกถ้าเป็นคนอายุ 75 ปีกิน prednisolone ประจำ CSF เห็น <b>gram-positive rods</b> และไม่ตอบสนองต่อ ceftriaxone",
+   "<b>Streptococcus suis</b> เป็น GPC คู่หรือสายสั้น คล้ายกันมากในไทย — จะถูกถ้าเป็นชายที่<b>กินลาบหมูดิบหรือชำแหละหมู</b> แล้วมีหูดับเฉียบพลันร่วมด้วย ต้องยืนยันจากผลเพาะเชื้อ",
+   "<b>Cryptococcus</b> ให้ไข้ ปวดหัว ซึมได้ แต่ค่อยเป็นค่อยไปและเซลล์เป็น lymphocyte — จะถูกถ้าเป็นผู้ป่วย HIV CD4 40 ปวดหัว 3 สัปดาห์ <b>India ink เห็นยีสต์มีวงใส</b>"
+  ],
+  "trap": "เขียนแค่ “gram-positive cocci” ทำให้แยกจาก Staph ไม่ได้ — คำว่า <b>diplococci และ lancet-shaped</b> คือคะแนน · และอย่ารอ CT หรือ LP จน<b>ยาฆ่าเชื้อช้าเกิน 1 ชั่วโมง</b> เจาะ hemoculture แล้วให้ยาก่อนได้",
+  "summary": [
+   "แกน: <b>PMN + GP diplococci ปลายแหลม</b> = S. pneumoniae · เชื้ออันดับหนึ่งของ meningitis ผู้ใหญ่",
+   "CSF แบคทีเรีย: <b>WBC &gt; 1,000 PMN เด่น · โปรตีนสูง · glucose ratio &lt; 0.4</b> · แรงดันสูง",
+   "ยาเริ่ม: <b>ceftriaxone 2 g ทุก 12 ชั่วโมง + vancomycin</b> · อายุ &gt; 50 หรือภูมิต่ำเติม ampicillin",
+   "<b>Dexamethasone 10 mg IV ทุก 6 ชั่วโมง 4 วัน</b> ลดหูดับและการตายใน pneumococcus",
+   "CT ก่อน LP เมื่อ: <b>ซึมมาก ชักใหม่ papilledema อ่อนแรงเฉพาะที่ ภูมิต่ำ</b>",
+   "ระยะเวลายา: pneumococcus <b>10–14 วัน</b> · meningococcus 7 วัน · Listeria ≥ 21 วัน",
+   "หาต้นทาง: <b>หูชั้นกลาง ไซนัส ปอดอักเสบ CSF rhinorrhea</b> และภาวะไม่มีม้ามหรือกินเหล้ามาก"
+  ],
+  "mnemonic": "<b>“หอกคู่ม่วง = pneumo · เมล็ดกาแฟแดง = meningo · แท่งม่วง = Listeria”</b>",
+  "guide": "IDSA Practice Guidelines for Bacterial Meningitis 2004; ESCMID guideline for acute bacterial meningitis 2016; Harrison's 21st ed. (2022)",
+  "opinion": "<b>เห็นด้วยกับคีย์ ความมั่นใจสูง</b> · <b>ไม่มีรูปและไฟล์ไม่ระบุสิ่งส่งตรวจ</b> จึงตีความเป็น CSF · แม้เห็น lancet-shaped แล้วก็ยังควรคง <b>ampicillin คลุม Listeria</b> ในคนอายุ &gt; 50 จนผลเพาะเชื้อออก ตอนสอบเขียนชื่อเชื้อเต็ม",
+  "variants": [
+   "ให้ยาตรงเชื้อครบ 48 ชั่วโมงแล้วยังไข้และซึมไม่ดีขึ้น → <b>ทำ LP ซ้ำ</b> และหาเชื้อดื้อยา",
+   "น้ำมูกใสไหลหลังศีรษะกระแทก เป็น meningitis ซ้ำ → <b>CSF leak</b> ตรวจ beta-2 transferrin",
+   "หลังผ่าตัดใส่ VP shunt 2 สัปดาห์ ไข้ ซึม CSF GPC clusters → <b>CoNS/S. aureus</b> ถอด shunt",
+   "คนใกล้ชิดผู้ป่วย meningococcus → <b>ciprofloxacin 500 mg ครั้งเดียว</b> หรือ rifampicin 2 วัน"
+  ]
+ },
+ "SI130|Ro409–412|16": {
+  "interp": "CXR ของหญิงที่เคยเป็นมะเร็งเต้านม ให้ทำ 3 งานคือ<b>วิจารณ์เทคนิคฟิล์ม</b> บรรยายเงาทึบครึ่งปอดซ้าย และให้ ddx คะแนนกระจายเท่ากัน คนที่ข้ามคุณภาพฟิล์มจะเสียหมวดแรกทั้งที่คีย์คือ <b>PA upright</b>",
+  "why": "น้ำสะสมในที่ต่ำสุดก่อนและถูกแรงตึงผิวดึงขึ้นตามผนังอก จึงเห็น<b>ทึบเนื้อเดียว ขอบบนเว้า</b> และเสียงหายใจลดเพราะน้ำกั้นปอดออกจากผนัง ต้องดู mediastinum ด้วย ถ้าถูกดันไปฝั่งตรงข้ามคือน้ำมากจริง ถ้า<b>ถูกดึงเข้าหาหรืออยู่กับที่</b>ทั้งที่ทึบมาก ให้คิดว่าหลอดลมอุดจนปอดแฟบร่วมด้วย มะเร็งเต้านมกระจายมาเยื่อหุ้มปอดทางน้ำเหลืองได้แม้ผ่านไป 5 ปี ส่วนไทยมีวัณโรคชุก จึงต้องคู่กัน · ไฟล์ตอบ <b>\"CXR PA upright, good exposure, no rotation, adequate inspiration\"</b> และ \"malignant pleural effusion, TB pleuritis\"",
+  "wrong": [
+   "<b>Lung collapse ทั้งข้าง</b> ทึบขาวได้เหมือนกัน แต่ปริมาตรลด trachea ถูกดึงเข้าหาข้างที่ทึบ — จะถูกถ้าเป็นคนสูบบุหรี่ ไอเป็นเลือด ฟิล์มเห็น<b>หัวใจและ trachea เลื่อนเข้าหาข้างทึบ</b> กะบังลมยก",
+   "<b>Lobar pneumonia</b> ทึบเช่นกันแต่เห็น air bronchogram ไม่มีขอบเว้า — จะถูกถ้าเป็นหญิง 45 ปี ไข้สูง ไอเสมหะสีสนิม 3 วัน ฟังได้ <b>bronchial breath sound และ fremitus เพิ่ม</b>",
+   "<b>Heart failure effusion</b> มักสองข้างหรือขวามากกว่า พร้อมหัวใจโต — จะถูกถ้าเป็นหญิงที่เคยได้ <b>doxorubicin</b> เหนื่อยนอนราบไม่ได้ JVP สูง และน้ำเป็น transudate",
+   "<b>Pneumothorax</b> เสียงหายใจลดเหมือนกัน แต่ฟิล์มดำไม่มีลายปอด เคาะโปร่ง — จะถูกถ้าเป็นคนเจ็บอกฉับพลันหลังทำ thoracentesis และเห็น <b>visceral pleural line</b>"
+  ],
+  "trap": "บรรยายว่า “infiltration ที่ LLL” ทั้งที่เป็นน้ำ — ใช้ <b>homogeneous opacity, meniscus, blunt costophrenic angle</b> บอก mediastinum ทุกครั้ง แล้วมองหา<b>เงาเต้านมที่หายไปกับซี่โครงที่ถูกทำลาย</b>",
+  "summary": [
+   "เทคนิค 4 อย่าง: <b>view, exposure, rotation, inspiration</b> (posterior rib ≥ 9–10 ซี่)",
+   "Rotation: <b>spinous process อยู่กลางระหว่างหัวไหปลาร้าสองข้าง</b> · AP ทำให้หัวใจดูโต",
+   "น้ำเห็นใน PA ตั้งแต่ราว <b>200 mL</b> · lateral ราว 50–75 mL · ultrasound ไวกว่ามากและช่วยเลือกจุดเจาะ",
+   "Light's: <b>โปรตีน &gt; 0.5 · LDH &gt; 0.6 · LDH &gt; 2/3 ของ ULN</b> ข้อใดข้อหนึ่ง = exudate",
+   "Lymphocyte เด่น: <b>TB (ADA &gt; 40) หรือมะเร็ง</b> · ส่ง cytology ครั้งแรกเจอราว 60%",
+   "มะเร็งกลับเป็นซ้ำ: น้ำหนักลด ปวดกระดูก → <b>pleural biopsy + ตรวจ ER/PR/HER2 ใหม่</b>",
+   "ระบายเมื่อเหนื่อย ครั้งละ<b>ไม่เกินราว 1.5 ลิตร</b> ป้องกัน re-expansion pulmonary edema"
+  ],
+  "mnemonic": "<b>“ดันหนี = น้ำมาก · ดึงเข้า = ปอดแฟบ”</b> และเริ่มทุกฟิล์มด้วย V-E-R-I",
+  "guide": "BTS Guideline for Pleural Disease 2023; Harrison's Principles of Internal Medicine 21st ed. (2022) บท Disorders of the Pleura",
+  "opinion": "เห็นด้วยกับ ddx <b>ความมั่นใจสูง</b> ส่วนการบรรยายฟิล์มปานกลาง เพราะ<b>ไม่มีรูปในไฟล์</b> · ข้างซ้ายในโจทย์ใส่ตามคำตอบ ไฟล์ไม่ได้ระบุข้างของเสียงหายใจที่ลด · meniscus และ mediastinal shift เป็นสิ่งที่คาด ไม่ใช่สิ่งที่ไฟล์จด",
+  "variants": [
+   "Malignant effusion กลับมาซ้ำ ปอดขยายดีหลังระบาย → <b>talc pleurodesis</b> หรือ indwelling catheter",
+   "น้ำเป็น lymphocyte 90% ADA 62 → <b>tuberculous pleuritis</b> ให้ 2HRZE/4HR",
+   "เคยเป็นมะเร็งเต้านม ขาอ่อนแรงสองข้าง ปัสสาวะไม่ออก → <b>cord compression</b> MRI + dexamethasone",
+   "หน้าบวม เส้นเลือดคอโป่ง นอนราบไม่ได้ → <b>SVC syndrome</b> ทำ CT chest"
+  ]
+ },
+ "SI130|Ro409–412|17": {
+  "interp": "สถานีให้เลือด ผู้คุมเล่นเป็นพยาบาลและซ่อนกับดักคือ<b>เลขบนใบคล้องไม่ตรงกับถุง</b> คะแนนอยู่ที่ตรวจพบแล้วขอถุงใหม่ เรียกคนมา <b>double check</b> เช็คป้ายข้อมือ และบอกอาการที่ต้องรีบแจ้ง",
+  "why": "การให้เลือดผิดหมู่ทำให้ anti-A/anti-B ที่มีอยู่แล้วจับเม็ดเลือดแดงและกระตุ้น complement แตกใน<b>หลอดเลือดทันที</b> ปริมาณเพียง 10–30 mL ก็ทำให้ช็อก DIC และไตวายได้ สาเหตุหลักไม่ใช่ห้องแล็บแต่เป็น<b>การระบุตัวผิด</b> จึงต้องมีสองคนตรวจ และให้ผู้ป่วยบอกชื่อเองเทียบป้ายข้อมือ อาการแพ้รุนแรงมักโผล่ช่วงแรก จึงเริ่มช้าและวัด vital sign ซ้ำใน 15 นาที · ไฟล์จด <b>\"ถ้าเลขบนใบคล้องไม่ตรงกับถุงเลือด ให้ขอถุงเลือดใหม่\"</b> และให้บอกว่าถ้ามี <b>\"ไข้ ลมพิษ หน้ามืด\"</b> ให้รีบแจ้ง",
+  "wrong": [
+   "เห็นเลขไม่ตรงแล้ว<b>แก้เลขบนใบหรือโทรถามแล้วให้ต่อ</b> เพราะหมู่เลือดตรงกัน — ที่ถูกคือ<b>ห้ามให้ถุงนั้น</b> ส่งคืนธนาคารเลือดและขอถุงใหม่ แม้กรุ๊ปบนถุงจะตรงกับผู้ป่วย",
+   "ถามว่า <b>“คุณชื่อนี้ใช่ไหม”</b> ผู้ป่วยที่งงมักตอบว่าใช่ — ที่ถูกคือให้<b>ผู้ป่วยบอกชื่อ-นามสกุลเอง</b> แล้วเทียบ HN บนป้ายข้อมือกับถุงและใบคล้องที่ข้างเตียง",
+   "<b>ตรวจคนเดียว</b> หรือตรวจที่เคาน์เตอร์แล้วเดินมาแขวนเลย — ที่ถูกคือ<b>สองคนตรวจแยกกันข้างเตียง</b> ทั้ง unit number หมู่เลือด Rh วันหมดอายุ สี ลิ่มเลือด และรอยรั่ว",
+   "ใช้สาย<b>ร่วมกับ D5W, Ringer lactate หรือฉีดยาในสายเลือด</b> — ที่ถูกคือใช้ <b>NSS เท่านั้น</b> เพราะ dextrose ทำให้เม็ดเลือดแตก แคลเซียมใน RLS ทำให้เลือดแข็งตัว และใช้ชุดที่มี filter"
+  ],
+  "trap": "ทำเอกสารครบแต่ลืม<b>คุยกับผู้ป่วย</b> — บอกเหตุผล ความเสี่ยง และอาการเตือน แล้ววัด <b>baseline vital sign ก่อนต่อสาย</b> ซึ่งแบบประเมินต้นฉบับไม่ได้เขียน แต่ถ้าไม่มีจะบอกไม่ได้ว่าไข้เพิ่งขึ้น",
+  "summary": [
+   "ก่อนให้: <b>consent → order → คุณภาพถุง → สองคนตรวจ → ป้ายข้อมือ → baseline vital sign</b>",
+   "ตรงกันทุกตัว: <b>ชื่อ HN · unit no. · ABO/Rh · วันหมดอายุ</b> · ใบคล้องหลุดถือว่าใช้ไม่ได้",
+   "เริ่มภายใน 30 นาทีหลังนำออกจากตู้ <b>ให้หมดใน 4 ชั่วโมง</b> · 15 นาทีแรกให้ช้าและเฝ้า",
+   "PRC 1 unit เพิ่ม <b>Hb ราว 1 g/dL</b> · คนคงที่เริ่มให้เมื่อ Hb &lt; 7 · โรคหัวใจ &lt; 8",
+   "มีอาการ: <b>หยุด → เปลี่ยนสายคง NSS → ABC → ตรวจชื่อซ้ำ → ส่งถุงและเลือดคืน</b>",
+   "ลมพิษอย่างเดียว = antihistamine แล้วให้ต่อช้า ๆ ได้ · <b>ไข้ + ปวดหลัง + ปัสสาวะแดง = AHTR</b>",
+   "หอบใน 6 ชั่วโมง: <b>TACO ความดันสูง ให้ diuretic · TRALI ความดันต่ำ ให้ออกซิเจน/ช่วยหายใจ</b>"
+  ],
+  "mnemonic": "<b>“ใบ–ถุง–คน–ข้อมือ”</b> ไม่ตรงข้อเดียว = คืนถุง",
+  "guide": "AABB Red Blood Cell Transfusion Guidelines 2023; BSH guideline: administration of blood components 2017; แบบประเมินการให้เลือดของศิริราชในไฟล์ OSCE_REF",
+  "opinion": "<b>เห็นด้วยกับคีย์ ความมั่นใจสูง</b> · แบบประเมินในไฟล์วัด vital sign หลังให้ 5–10 นาที แต่<b>ไม่มี baseline</b> ขณะที่ BSH/AABB วัดก่อนเริ่มและราว 15 นาทีหลังเริ่ม จึงทำทั้งสองครั้งปลอดภัยสุด · ไฟล์จด 4 ข้อ ขั้นอื่นเติมจาก OSCE_REF",
+  "variants": [
+   "ให้เลือด 10 นาที หนาวสั่น ปวดหลัง BP ตก → <b>acute hemolytic reaction</b> หยุดทันที ให้ NSS",
+   "ให้เลือดแล้วหน้าบวม wheeze ช็อก → <b>anaphylaxis</b> epinephrine IM สงสัย IgA deficiency",
+   "หลังได้เลือด 7 วัน ซีดลง เหลือง DAT บวก → <b>delayed hemolytic reaction</b>",
+   "ผู้ป่วยหลังปลูกถ่ายไขกระดูกต้องได้ PRC → ใช้เลือด<b>ฉายรังสี</b> ป้องกัน TA-GVHD"
+  ]
+ },
+ "SI130|Ro409–412|18": {
+  "interp": "สถานีตรวจทรวงอกบนอาสาสมัคร ให้ทำครบ <b>ดู คลำ เคาะ ฟัง</b> พร้อมบอกว่ากำลังหาอะไร ไฟล์ย้ำให้<b>ผู้ป่วยถอดเสื้อ</b>ก่อนดู contour และให้คลำสามอย่างคือ trachea, chest expansion, tactile fremitus",
+  "why": "แต่ละขั้นตอบคนละคำถาม การดูบอกว่า<b>ข้างไหนขยับน้อย</b> ซึ่งคือข้างที่เป็นโรคเสมอ trachea บอกว่ามีแรงดันหรือแรงดึง fremitus กับเสียงหายใจขึ้นกับว่ามีอะไรคั่นอยู่ เนื้อปอดที่แข็งจาก consolidation <b>นำเสียงดีขึ้น</b> ส่วนน้ำหรือลมในเยื่อหุ้มปอด<b>กั้นเสียง</b> การเคาะจึงเป็นตัวแยกน้ำ (ทึบ) กับลม (โปร่งเกิน) ค่าปกติของแต่ละคนต่างกัน หลักฐานเดียวที่เชื่อได้คือเทียบซ้ายขวาในระดับเดียวกัน · ไฟล์จด <b>\"คลำ trachea, chest expansion, tactile fremitus\"</b> แล้วเคาะ และฟัง breath sound",
+  "wrong": [
+   "<b>ฟังผ่านเสื้อ</b> หรือตรวจทั้งที่ยังไม่เปิดอก ทำให้ได้เสียงเสียดสีคล้าย crepitation — ที่ถูกคือขออนุญาต <b>ให้ถอดเสื้อ</b> ปิดบังเท่าที่ทำได้ แล้วดูจากปลายเตียงก่อนแตะตัว",
+   "เคาะหรือฟัง<b>ข้างซ้ายจนครบแล้วค่อยย้ายไปขวา</b> จึงเทียบไม่ได้ — ที่ถูกคือไล่แบบ<b>ขั้นบันไดซ้าย-ขวาในระดับเดียวกัน</b> จากยอดปอดลงฐาน รวมรักแร้ และให้หายใจทางปาก",
+   "ตรวจ<b>ด้านหน้าอย่างเดียว</b> พลาด lower lobe ซึ่งอยู่ด้านหลังเกือบหมด — ที่ถูกคือให้นั่ง<b>กอดอกเพื่อเปิดสะบัก</b> แล้วตรวจ expansion, fremitus, เคาะ และฟังด้านหลังซ้ำทุกขั้น",
+   "วัด chest expansion โดย<b>วางมือเฉย ๆ</b> ไม่ได้ดึงผิวหนัง — ที่ถูกคือโอบระดับซี่โครงที่ 10 ดึงผิวให้<b>นิ้วโป้งชิดกลางหลัง</b> ให้หายใจเข้าลึกแล้วดูว่านิ้วแยกเท่ากันไหม ปกติราว 5 cm"
+  ],
+  "trap": "ทำท่าครบแต่ไม่พูดผล — จบด้วยประโยคสรุปว่า <b>trachea อยู่กลาง ขยายเท่ากัน เคาะ resonant เสียง vesicular ไม่มีเสียงแทรก</b> และอย่าลืม<b>นับอัตราหายใจกับกล้ามเนื้อช่วยหายใจ</b>ตอนดู",
+  "summary": [
+   "ลำดับ: แนะนำตัว ถอดเสื้อ → <b>ดู → คลำ → เคาะ → ฟัง</b> ทำทั้งหน้าและหลัง",
+   "ดู: <b>RR, accessory muscle, barrel chest</b> การขยับสองข้าง แผลเป็น clubbing, cyanosis",
+   "<b>Effusion</b>: ขยับลด fremitus ลด เคาะทึบ เสียงลด · trachea ถูกดันเมื่อน้ำมาก",
+   "<b>Consolidation</b>: fremitus เพิ่ม เคาะทึบ bronchial breath sound · trachea อยู่กลาง",
+   "<b>Pneumothorax</b>: fremitus ลด เคาะ hyperresonant เสียงหาย · tension แล้ว trachea ถูกดัน",
+   "<b>Collapse</b>: ขยับลด เคาะทึบ เสียงลด และ <b>trachea ถูกดึงเข้าหา</b>ข้างที่เป็นโรค ซึ่งเป็นตัวแยกจาก effusion",
+   "เสียงแทรก: crackle ปลายหายใจเข้า = ILD/น้ำท่วมปอด · <b>wheeze = หลอดลมเล็ก · stridor = ทางเดินหายใจบน</b>"
+  ],
+  "mnemonic": "<b>“แข็งนำเสียง น้ำ-ลมกั้นเสียง”</b> แล้วใช้การเคาะแยก ทึบ = น้ำ โปร่ง = ลม",
+  "guide": "Bates' Guide to Physical Examination and History Taking 13th ed. (2021) บท Thorax and Lungs",
+  "opinion": "<b>เห็นด้วยกับคีย์ ความมั่นใจสูง</b> ลำดับตรงกับตำรา · ไฟล์ไม่บอกโจทย์ผู้ป่วยหรือผลตรวจ บท SP ที่ผลปกติ รายละเอียดการเทียบสองข้าง และ vocal resonance <b>Claude เติมเอง</b> · ถ้าเวลาน้อยให้ตรวจด้านหลังก่อน เพราะได้ข้อมูลมากกว่า",
+  "variants": [
+   "ขวาล่างเคาะทึบ fremitus เพิ่ม เสียง bronchial → <b>RLL pneumonia</b> ส่ง CXR",
+   "ชายผอมสูง เจ็บอกทันที ซ้ายเคาะโปร่ง เสียงหาย ชีพจรคงที่ → <b>spontaneous pneumothorax</b> ส่ง CXR",
+   "หลังใส่ ETT ลึก 27 cm trachea เบี้ยวซ้าย ปอดซ้ายทึบและเสียงหาย → <b>ETT ลง right main bronchus</b> ถอยท่อ",
+   "Fine crackle ปลายหายใจเข้าสองฐาน + clubbing ไม่มีไข้ → <b>idiopathic pulmonary fibrosis</b> ส่ง HRCT"
+  ]
+ },
+ "SI130|Ro409–412|19": {
+  "interp": "EKG ชาย 70 ปี ใจสั่นเหนื่อย 4 ชั่วโมง ให้อ่าน<b>เป็นระบบ</b> 4 หัวข้อคือ rate, rhythm, axis, chamber แล้ววินิจฉัย ตัวชี้ขาดคือ <b>irregularly irregular และไม่มี P wave</b> จึงเป็น atrial fibrillation",
+  "why": "ใน AF มีวงจรย่อยจำนวนมากใน atrium ปล่อยคลื่นราว 350–600 ครั้ง/นาที จึงเห็นเส้นฐานสั่นแทน P wave AV node ปล่อยผ่านแบบสุ่ม <b>R–R จึงไม่ซ้ำแบบ</b> แต่ลงไป ventricle ทางปกติ QRS จึงแคบ อัตรา 70–80/นาทีแปลว่า AV node ชะลอได้ดี อาจจากยาหรืออายุ จังหวะไม่สม่ำเสมอต้อง<b>นับ QRS ใน 10 วินาทีแล้วคูณ 6</b> atrium ที่ไม่บีบทำให้เลือดคั่งใน left atrial appendage เกิดลิ่มเลือด การตัดสินใจเรื่อง anticoagulant จึงสำคัญกว่าตัวเลขหัวใจ · ไฟล์ตอบ <b>\"ventricular rate 70-80/min · rhythm: irregular · normal axis · no chamber enlargement\"</b>",
+  "wrong": [
+   "<b>Atrial flutter with variable block</b> R–R ไม่เท่ากันได้ แต่เห็น flutter wave ฟันเลื่อยชัดใน II, III, aVF — จะถูกถ้าเป็น EKG ที่เส้นฐาน<b>เป็นฟันเลื่อย 300 ครั้ง/นาที</b> และช่วง R–R เป็นจำนวนเท่าของกัน",
+   "<b>Multifocal atrial tachycardia</b> ไม่สม่ำเสมอเช่นกัน แต่มี P wave อย่างน้อย 3 รูปแบบ — จะถูกถ้าเป็นผู้ป่วย <b>COPD กำเริบ หัวใจ 130/นาที</b> ที่เห็น P หลายรูปก่อนทุก QRS",
+   "<b>Sinus rhythm ที่มี PAC บ่อย</b> ชีพจรสะดุดเหมือนกัน แต่จังหวะพื้นฐานเท่ากันและมี P — จะถูกถ้าเป็นคนดื่มกาแฟมาก EKG เห็น <b>P มาก่อนเวลาเป็นครั้งคราว</b>แล้วเว้นช่วง",
+   "เขียนแค่ <b>“irregular rhythm”</b> ตามไฟล์โดยไม่บอกเรื่อง P — จะถูกถ้าเป็นการบรรยายขั้นแรก แต่การวินิจฉัย AF ต้องมี<b>ทั้งไม่เห็น P และ R–R ไม่มีรูปแบบ</b> อย่างน้อย 30 วินาทีหรือทั้งแผ่น 12 lead"
+  ],
+  "trap": "เห็นอัตรา 70–80 แล้วคิดว่าไม่ใช่ AF เพราะไม่เร็ว — ใช้ <b>R–R กับ P wave ตัดสิน ไม่ใช่อัตรา</b> · อย่ารีบ cardioversion เพียงเพราะมา 4 ชั่วโมง ต้องแน่ใจ<b>เวลาเริ่มและเรื่องลิ่มเลือดก่อน</b>",
+  "summary": [
+   "อ่าน EKG: <b>rate → rhythm → axis → interval → chamber → ST-T</b> เขียนให้ครบแม้ปกติ",
+   "AF = <b>ไม่มี P + R–R ไร้แบบแผน + QRS แคบ</b> · rate = จำนวน QRS ใน 10 วินาที × 6",
+   "หาเหตุ: <b>ความดันสูง ลิ้น mitral หัวใจล้มเหลว thyrotoxicosis แอลกอฮอล์ ติดเชื้อ</b> → TSH, echo",
+   "กันลิ่มเลือด: คะแนน <b>CHA2DS2-VA ≥ 2 ให้ anticoagulant</b> · 1 ให้พิจารณา · DOAC ก่อน warfarin",
+   "ใช้ <b>warfarin</b> เมื่อมี mechanical valve หรือ moderate–severe mitral stenosis",
+   "คุมอัตรา: <b>beta-blocker, diltiazem</b> · HFrEF เลี่ยง diltiazem ใช้ beta-blocker/digoxin/amiodarone",
+   "<b>ความดันตก น้ำท่วมปอด เจ็บอก → synchronized cardioversion</b> ทันที"
+  ],
+  "mnemonic": "<b>“ไม่มี P ไม่มีแบบแผน = AF”</b> แล้วถามสามข้อ: คงที่ไหม กี่ชั่วโมง คะแนนเท่าไร",
+  "guide": "ESC Guidelines for the management of atrial fibrillation 2024; ACC/AHA/ACCP/HRS Guideline for atrial fibrillation 2023",
+  "opinion": "<b>เห็นด้วยกับคีย์ ความมั่นใจสูง</b> · ไฟล์เขียนเพียง “irregular” ควรระบุ <b>irregularly irregular + ไม่มี P</b> · <b>ไม่มีรูปในไฟล์</b> rate 70–80 ใส่ตามคำตอบ · อาการ 4 ชั่วโมงยังต้องประเมิน stroke risk อายุ 70 ได้ 1 คะแนนแล้ว",
+  "variants": [
+   "AF เร็ว 170 BP 75/40 ซึม → <b>synchronized cardioversion</b> ทันที ไม่รอ echo",
+   "AF มา 5 วัน อาการคงที่ อยากกลับ sinus → <b>anticoagulant 3 สัปดาห์หรือทำ TEE ก่อน</b> แล้วต่ออีก 4 สัปดาห์",
+   "AF QRS กว้าง ไม่สม่ำเสมอ 220/นาที → <b>WPW with AF</b> ห้าม diltiazem/digoxin ให้ช็อกหรือ procainamide",
+   "AF เก่า ขาซ้ายเย็น ซีด ชา คลำชีพจรไม่ได้ → <b>acute arterial embolism</b> heparin + embolectomy"
+  ]
+ },
+ "SI130|Ro409–412|20": {
+  "interp": "สเมียร์พร้อม CBC ของหญิง 40 ปี มี <b>blast จำนวนมาก ซีด และเกล็ดเลือดต่ำ</b> = acute leukemia ถามบรรยายสามสาย ddx และการตรวจ คะแนนสำคัญคือ<b>บอกว่าเป็น blast</b> ไม่ใช่แค่เม็ดเลือดขาวสูง",
+  "why": "เซลล์ต้นกำเนิดกลายพันธุ์จนหยุดโตที่ระยะ blast แล้วแบ่งตัวเต็มไขกระดูก เบียดสายอื่นจน<b>ซีดแบบ NCNC และเกล็ดเลือดต่ำ</b> blast ล้นออกมาในเลือดจึงเห็นเซลล์ใหญ่ นิวเคลียสละเอียด nucleoli ชัด <b>Auer rod</b> คือ granule ที่ตกผลึก ถ้าเจอเป็น myeloid แน่ แต่ไม่เจอก็แยก AML กับ ALL จากรูปร่างไม่ได้ จึงต้องทำ <b>flow cytometry</b> ดู marker และนับ blast ในไขกระดูก ≥ 20% ส่วนโครโมโซมบอกพยากรณ์และแยก APL ซึ่งใช้ยาคนละแบบ · ไฟล์ตอบ <b>\"leukocytosis, blast เด่น · plt: decreased\"</b> และ \"BM study, Immunophenotyping, flow cytometry\"",
+  "wrong": [
+   "<b>ALL</b> มี blast เหมือนกัน แต่เซลล์เล็กกว่า cytoplasm น้อย ไม่มี Auer rod และพบบ่อยในเด็ก — จะถูกถ้าเป็นเด็ก 5 ปี ปวดกระดูก ต่อมน้ำเหลืองโต <b>flow บวก CD10, CD19, TdT</b>",
+   "<b>CML chronic phase</b> เม็ดเลือดขาวสูงมากแต่มีทุกระยะ และเกล็ดเลือดปกติหรือสูง — จะถูกถ้าเป็นชาย 45 ปี ม้ามโตมาก WBC 180,000 <b>basophil เพิ่ม และ BCR::ABL1 บวก</b>",
+   "<b>Leukemoid reaction</b> เม็ดเลือดขาวสูงจากติดเชื้อ เห็น band กับ toxic granulation ไม่ใช่ blast — จะถูกถ้าเป็นผู้ป่วย sepsis <b>WBC 55,000 ส่วนใหญ่เป็น neutrophil</b> และเกล็ดเลือดปกติ",
+   "<b>Aplastic anemia</b> ซีดและเกล็ดเลือดต่ำเหมือนกัน แต่ WBC ต่ำและไม่มี blast — จะถูกถ้าเป็นคนมี <b>pancytopenia ไม่มีม้ามโต</b> ไขกระดูกมีแต่ไขมัน cellularity &lt; 25%"
+  ],
+  "trap": "ลืม<b>คัด APL และ DIC</b> ซึ่งทำให้ตายจากเลือดออกในไม่กี่วัน — เห็น blast ที่มี granule หนาหรือ Auer rod หลายแท่ง ให้ส่ง <b>PT, fibrinogen, D-dimer</b> และเริ่ม ATRA ทันทีที่สงสัย ไม่ต้องรอผลยีน",
+  "summary": [
+   "แกน: <b>blast ในเลือด + ซีด + เกล็ดเลือดต่ำ</b> = acute leukemia เป็นภาวะเร่งด่วน",
+   "Myeloblast: ใหญ่ โครมาตินละเอียด nucleoli ชัด ± <b>Auer rod</b> · lymphoblast: เล็กกว่า cytoplasm น้อย",
+   "Marker: AML = <b>MPO, CD13, CD33, CD117</b> · B-ALL = CD19, CD10, TdT · T-ALL = CD3, CD7",
+   "วินิจฉัย: <b>blast ≥ 20%</b> ยกเว้นมี PML::RARA, t(8;21), inv(16) นับน้อยกว่านี้ได้",
+   "ต้องส่ง: <b>BM + flow + cytogenetics + FLT3/NPM1 + coagulation</b> และ uric acid, K, PO4, Cr",
+   "ภาวะด่วน: <b>leukostasis, tumor lysis, febrile neutropenia, DIC</b> · ให้น้ำและ allopurinol",
+   "รักษา: AML = <b>7+3 (cytarabine + anthracycline)</b> · APL = ATRA + arsenic trioxide"
+  ],
+  "mnemonic": "<b>“Blast + Auer = Myeloid”</b> ไม่มี Auer ให้ flow ตัดสิน และถาม DIC ทุกครั้ง",
+  "guide": "ELN recommendations for AML 2022; WHO Classification of Haematolymphoid Tumours 5th ed.; Harrison's 21st ed. (2022)",
+  "opinion": "เห็นด้วยกับ AML <b>ความมั่นใจสูง</b> แต่สเมียร์อย่างเดียวตัด <b>ALL</b> ไม่ได้ถ้าไม่เห็น Auer rod จึงควรเขียนเป็น ddx · <b>ไม่มีรูป และค่า CBC Claude แต่ง</b> · ตอนสอบเติม coagulation และ PML::RARA ซึ่งไฟล์ไม่ได้จด",
+  "variants": [
+   "AML WBC 160,000 หอบ สับสน → <b>leukostasis</b> ให้ hydroxyurea ± leukapheresis เลี่ยงให้เลือดแดงเร็ว",
+   "หลังเคมีบำบัด 10 วัน ไข้ 38.8 ANC 100 → <b>piperacillin-tazobactam หรือ cefepime</b> ใน 1 ชั่วโมง",
+   "เริ่มเคมีแล้ว K 6.4 uric acid 14 Ca ต่ำ → <b>tumor lysis syndrome</b> ให้น้ำ + rasburicase",
+   "APL ได้ ATRA 5 วัน ไข้ หอบ น้ำหนักขึ้น → <b>differentiation syndrome</b> ให้ dexamethasone"
+  ]
+ },
+ "SI130|Ro409–412|21": {
+  "interp": "สถานีตรวจตาคนตามัว ไฟล์จดไว้ประโยคเดียวว่า<b>ต้องต่อ ophthalmoscope ให้เป็น</b> จึงมีคะแนนเครื่องมือแน่ ๆ แต่คำว่า visual function หมายถึงต้องวัด <b>VA, visual field และ pupil</b> ก่อนส่องด้วย",
+  "why": "ตามัวเกิดได้ตั้งแต่กระจกตาจนถึงสมอง การตรวจแต่ละอย่างจึงตัดทีละชั้น <b>pinhole ดีขึ้นแปลว่าเป็นสายตาผิดปกติ</b> ไม่ดีขึ้นคือสื่อใสหรือจอตา field บอกตำแหน่งในเส้นทางประสาทตา <b>RAPD</b> บอกว่า optic nerve หรือจอตาข้างนั้นเสียมาก red reflex หายคือมีสิ่งบังเช่นต้อกระจก ใช้ตาข้างเดียวกันกับผู้ป่วยเพื่อไม่ให้จมูกชนและเข้าใกล้ได้พอ การประกอบคือสวมหัวเข้าด้าม <b>กดแล้วหมุนจนล็อก</b> เปิดไฟ ตั้งเลนส์ 0 เลือกวงแสง · ไฟล์จด <b>\"ต้องต่อ ophthalmoscope ให้เป็น\"</b> ส่วนลำดับการตรวจไฟล์ไม่มีเฉลย",
+  "wrong": [
+   "<b>ประกอบเครื่องไม่ติดแล้วข้ามไป</b> ทั้งที่เป็นคะแนนเดียวที่ไฟล์ยืนยัน — ที่ถูกคือเช็คแบตเตอรี่ สวมหัวให้<b>ร่องตรงกัน กดหมุนให้ล็อก</b> เปิดสวิตช์ แล้วทดสอบแสงบนฝ่ามือก่อนเข้าหาผู้ป่วย",
+   "ใช้<b>ตาขวาส่องตาซ้าย</b> ทำให้หน้าชนกันและเข้าใกล้ไม่ได้ — ที่ถูกคือ <b>ขวา-ขวา-ขวา</b>: ตาขวา มือขวา ตาขวาผู้ป่วย เข้าจากด้านข้างราว 15 องศา แล้วสลับเป็นซ้ายทั้งชุด",
+   "<b>วัด VA สองตาพร้อมกัน</b> หรือให้ถอดแว่น จึงพลาดตาที่มัวข้างเดียว — ที่ถูกคือปิดทีละข้าง <b>ใส่แว่นเดิม ยืน 6 เมตร</b> แล้วทำ pinhole ซ้ำถ้าอ่านได้แย่กว่า 20/40",
+   "<b>ส่องไฟดู macula ทันที</b> ผู้ป่วยแสบตาและ pupil หดจนดูต่อไม่ได้ — ที่ถูกคือ red reflex ที่ 30 cm → <b>ตามหลอดเลือดหา disc → vessel สี่ทิศ → macula ท้ายสุด</b>"
+  ],
+  "trap": "ตรวจแต่ fundus แล้วลืมวัด <b>VA ซึ่งเป็น vital sign ของตา</b> หรือลืม swinging flashlight — คนที่ VA แย่แต่ตาดูปกติ <b>RAPD เป็นเบาะแสเดียว</b>ของ optic neuritis และ CRAO",
+  "summary": [
+   "ลำดับ: <b>VA ± pinhole → visual field → pupil + RAPD → EOM → red reflex → fundus</b>",
+   "VA อ่านแถวใหญ่สุดไม่ได้: <b>นับนิ้ว → เห็นมือไหว → เห็นแสง → ไม่เห็นแสง</b>",
+   "Pinhole ดีขึ้น = <b>refractive error</b> · ไม่ดีขึ้น = ต้อกระจก จอตา หรือประสาทตา",
+   "Field: ข้างเดียว = ก่อน chiasm · <b>bitemporal = chiasm</b> · homonymous = หลัง chiasm",
+   "Disc: ขอบชัด สีชมพู <b>C/D ≤ 0.5</b> · C/D กว้างหรือสองตาต่างกันนึกถึงต้อหิน · ขอบเบลอสองข้างนึกถึง papilledema",
+   "เบาหวาน: microaneurysm, hard exudate · <b>neovascularization = proliferative</b> ส่ง laser",
+   "ตามัวฉับพลันไม่ปวด: <b>CRAO, CRVO, retinal detachment, vitreous hemorrhage</b> ส่งจักษุด่วน"
+  ],
+  "mnemonic": "<b>“ขวา-ขวา-ขวา”</b> และ V-F-P-E-F: VA, Field, Pupil, EOM, Fundus",
+  "guide": "Bates' Guide to Physical Examination 13th ed. (2021) บท Eyes; Vaughan & Asbury's General Ophthalmology 19th ed. (2018)",
+  "opinion": "<b>ความมั่นใจปานกลาง</b> เพราะไฟล์มีเพียงประโยคเรื่องต่อ ophthalmoscope ซึ่งเห็นด้วยว่าต้องทำได้ · ลำดับ VA, field, pupil, EOM และบท SP <b>Claude เติมเอง</b> ไม่รู้ว่าห้องจริงให้ตรวจครบหรือเน้นส่องอย่างเดียว ให้ถามผู้คุมก่อนเริ่ม",
+  "variants": [
+   "หญิง 28 ปี ตามัวข้างเดียว ปวดเมื่อกลอกตา RAPD บวก → <b>optic neuritis</b> ส่ง MRI",
+   "ชาย 70 ปี AF ตามัวทันทีไม่ปวด จอตาซีด เห็น cherry-red spot → <b>CRAO</b> ส่ง stroke workup ด่วน",
+   "ปวดตา เห็นรุ้งรอบไฟ ตาแดง pupil 5 mm ไม่ตอบสนอง → <b>acute angle-closure glaucoma</b>",
+   "สายตาสั้นมาก เห็นแสงวาบ จุดลอย แล้วมีม่านบัง → <b>retinal detachment</b> ผ่าตัดด่วน"
+  ]
+ }
+}

@@ -1,0 +1,205 @@
+{
+ "MEQ:MDCU75|RoB|1": {
+  "interp": "หญิง 38 ปี ไอ 1 เดือน ไข้เย็น น้ำหนักลด + โพรงที่ RUL + AFB 2+ และ Xpert ไม่ดื้อ rifampicin = <b>new smear-positive pulmonary TB</b> ถาม 4 ตอน คะแนนหนักที่ <b>บรรยาย CXR และขนาดยา</b>",
+  "why": "เชื้อ TB ชอบที่ออกซิเจนสูง โรคแบบ reactivation จึงอยู่ที่ <b>apical–posterior segment ของ RUL</b> เนื้อตายแบบ caseous หลุดทางหลอดลมกลายเป็นโพรงที่มีเชื้อมาก จึงไอเป็นเลือดและ smear บวกถึง 2+ การส่ง <b>Xpert MTB/RIF</b> ทำให้รู้ทั้งว่าเป็น MTB จริงและดื้อยาไหมก่อนเลือกสูตร เมื่อไม่ดื้อและไม่เคยรักษาจึงใช้ <b>2HRZE/4HR</b> โดย Z ฆ่าเชื้อที่หลบในที่เป็นกรด และ E กันเชื้อดื้อ INH หนัก 60 kg คิดเป็น H 300, R 600, Z 1,500, E 1,000 mg แยกจากคนอื่นราว 2 สัปดาห์แรก · ไฟล์เขียนเพียง <b>\"เฉลย: Pulmonary TB\"</b> และเตือนว่าต้องบอก \"ชนิดยา สูตรยา dose\"",
+  "wrong": [
+   "<b>Lung abscess</b> มีโพรงและไอเรื้อรังเหมือนกัน แต่เสมหะเหม็นและมักอยู่ส่วนที่สำลักลงไป — จะถูกถ้าเป็นชายติดสุรา ฟันผุ เสมหะเหม็นมาก CXR เห็น<b>โพรงมี air–fluid level ที่ superior segment ของ RLL</b>",
+   "<b>Pulmonary melioidosis</b> เกิดโพรงที่ปอดกลีบบนเลียนแบบ TB ได้ในไทย — จะถูกถ้าเป็นชาวนาเบาหวานจากอีสาน ไข้สูง AFB ลบ และ<b>เพาะเชื้อขึ้น B. pseudomallei</b> ซึ่งให้ ceftazidime",
+   "<b>Lung cancer ที่มีโพรง</b> ผนังหนาขรุขระ ไอเป็นเลือดและผอมลงคล้ายกัน แต่มักไม่มีไข้เย็น — จะถูกถ้าเป็นชาย 65 ปี สูบบุหรี่ 40 pack-years AFB ลบ 3 ครั้ง และ<b>biopsy พบ squamous cell</b>",
+   "สั่ง <b>HRZE ครบ 6 เดือน</b> หรือไม่ลด Z กับ E หลังเดือนที่ 2 เพิ่มพิษต่อตับและตาโดยไม่จำเป็น — จะถูกถ้าเป็นเชื้อ<b>ดื้อ INH แต่ไวต่อ rifampicin</b> ซึ่งใช้ RZE + levofloxacin 6 เดือน"
+  ],
+  "trap": "เขียนแค่ \"ให้ HRZE\" ได้คะแนนไม่ครบ — ต้องมี<b>ชื่อยา ขนาดต่อ kg จำนวนเดือน และวันตรวจเสมหะซ้ำ</b> ส่วน CXR ให้ไล่ technique → กระดูก → mediastinum → ปอด → pleura ก่อนสรุปโรค",
+  "summary": [
+   "แกน: ไอ ≥2 สัปดาห์ในไทย → <b>CXR + Xpert MTB/RIF</b> แล้วเก็บเสมหะเพาะเชื้อและทดสอบความไวยา ไม่รอผลเพาะเชื้อก่อนเริ่มรักษา",
+   "CXR TB หลังวัยเด็ก: <b>fibronodular + cavity + volume loss ที่ปอดกลีบบน</b> hilum ถูกดึงขึ้น",
+   "ขนาดต่อ kg: <b>H 5, R 10, Z 25, E 15 mg</b> (สูงสุด H 300, R 600) + pyridoxine",
+   "ก่อนเริ่มยา: <b>LFT, Cr, anti-HIV, HBV/HCV, น้ำตาล, การมองเห็นและตาบอดสี</b>, ตั้งครรภ์",
+   "พิษประจำตัว: H ชา/ตับ · R ปัสสาวะส้ม · Z ตับ/uric สูง · <b>E ตามัว</b>",
+   "ตรวจเสมหะสิ้นเดือน <b>2, 5, 6</b> · ยังบวกเดือน 2 → ส่ง Xpert/culture/DST ซ้ำ",
+   "สาธารณสุข: <b>แจ้งโรค ตรวจผู้สัมผัสร่วมบ้าน</b> ให้ยาป้องกันในเด็กเล็กและ HIV ที่ไม่ป่วย"
+  ],
+  "mnemonic": "<b>\"สอง-สี่-หก: 2 เดือนสี่ตัว 4 เดือนสองตัว\"</b> · ตรวจเสมหะ 2–5–6",
+  "guide": "แนวทางการควบคุมวัณโรคประเทศไทย พ.ศ. 2564; WHO Consolidated Guidelines on Tuberculosis Module 4: Treatment 2022; Harrison 21st ed. (2022)",
+  "opinion": "เห็นด้วยกับไฟล์ว่าเป็น <b>pulmonary TB ความมั่นใจสูง</b> แต่ไฟล์ให้แค่ชื่อโรคกับรูปแบบคำถาม <b>ตัวผู้ป่วย ผล lab และ CXR แต่งขึ้น ไม่มีรูปจริง</b> · R ที่น้ำหนัก 50–54 kg บางตารางใช้ 450 mg ให้ยึด mg/kg",
+  "variants": [
+   "กินยา 3 สัปดาห์ คลื่นไส้ AST 260 (6.5 เท่า) → <b>หยุด H R Z ทั้งหมด</b> แล้วเริ่มทีละตัวเมื่อตับดีขึ้น",
+   "Xpert พบ rifampicin resistance → <b>ไม่ใช้ 2HRZE/4HR</b> ส่ง DST เต็มชุดและพิจารณา BPaLM",
+   "TB ปอด + HIV, CD4 30 → เริ่มยา TB ก่อน แล้ว <b>ART ภายใน 2 สัปดาห์</b> หากไม่มี TB meningitis",
+   "ลูก 3 ปีของผู้ป่วย ไม่มีอาการ CXR ปกติ → <b>TB preventive treatment</b> เช่น 3HR"
+  ]
+ },
+ "MEQ:MDCU75|RoB|2": {
+  "interp": "ชาย 42 ปี ดื่มหนัก ปวดลิ้นปี่ร้าวหลัง + lipase 1,980 + ไม่มีนิ่วใน US = <b>acute alcohol-associated pancreatitis</b> ถามประวัติ lab วินิจฉัย และรักษา คะแนนอยู่ที่<b>เกณฑ์ สาเหตุ และความรุนแรง</b>",
+  "why": "การวินิจฉัยใช้ <b>2 ใน 3</b> คือปวดแบบเฉพาะ, lipase ≥3 เท่า และภาพรังสี ที่นี่ครบจากปวดกับ lipase 33 เท่าจึงไม่ต้องรีบทำ CT สุราทำให้เอนไซม์ถูกกระตุ้นใน acinar cell และชี้ด้วย <b>AST:ALT ราว 2:1, GGT และ MCV สูง</b> ส่วน TG 240 ยังไม่ถึง 1,000 จึงไม่ใช่สาเหตุ น้ำรั่วออกนอกหลอดเลือดทำให้ Hct 50% และ BUN 28 รวม SIRS กับ pleural effusion ได้ <b>BISAP 3</b> แต่ยังไม่มี organ failure จึงให้ LR แบบมีเป้าหมาย เพราะ WATERFALL พบว่าให้เร็วเกินเกิด fluid overload มากกว่า · ไฟล์จดแค่ <b>\"เฉลย: Acute pancreatitis\"</b>",
+  "wrong": [
+   "<b>Gallstone pancreatitis</b> เป็นสาเหตุอันดับหนึ่งและต้องตัดด้วย US ทุกรายแม้ดื่มสุรา — จะถูกถ้าเป็นหญิง 45 ปี ปวดหลังมื้อมัน <b>ALT 320 และ US เห็นนิ่ว</b> ซึ่งต้องตัดถุงน้ำดีก่อนกลับบ้าน",
+   "<b>Perforated peptic ulcer</b> ปวดลิ้นปี่รุนแรงและ amylase ขึ้นเล็กน้อยได้ — จะถูกถ้าเป็นผู้ที่กิน NSAID ปวดทันทีแบบมีดแทง <b>ท้องแข็งเป็นกระดาน และ CXR ยืนเห็น free air</b>",
+   "<b>Inferior MI</b> ปวดลิ้นปี่ อาเจียน เหงื่อแตกได้ จึงต้องทำ EKG ทุกราย — จะถูกถ้าเป็นชาย 60 ปี เบาหวาน กดท้องไม่เจ็บ และ<b>ST ยกใน II, III, aVF</b>",
+   "ให้ <b>antibiotic ป้องกันตั้งแต่วันแรก</b> ไม่ลดการติดเชื้อของเนื้อตายและไม่ลดตาย — จะถูกถ้าเป็นวันที่ 14 ไข้กลับมา CT เห็น<b>ฟองแก๊สใน necrosis</b> หรือมี cholangitis ร่วม"
+  ],
+  "trap": "เขียนสาเหตุแต่ไม่เขียน<b>ความรุนแรง</b> หรือลืมเรื่องสุราในแผนรักษา — ให้มีบรรทัด <b>thiamine ก่อน glucose, เฝ้า withdrawal และช่วยเลิกสุรา</b> และเขียนว่าประเมิน organ failure ซ้ำที่ 48 ชั่วโมง",
+  "summary": [
+   "วินิจฉัย <b>2 ใน 3</b>: ปวดลิ้นปี่ร้าวหลัง · lipase/amylase ≥3 เท่า · ภาพรังสี",
+   "หาสาเหตุ: <b>US ทุกราย</b>, ALT &gt;150 นึกถึงนิ่ว, TG &gt;1,000, Ca สูง, ยา, ERCP",
+   "Revised Atlanta: ไม่มี organ failure = mild · หายใน 48 ชั่วโมง = moderately severe · <b>เกิน 48 ชั่วโมง = severe</b>",
+   "BISAP: <b>BUN &gt;25, ซึม, SIRS, อายุ &gt;60, pleural effusion</b> ได้ ≥3 = เสี่ยงสูง",
+   "น้ำ: <b>LR ราว 1.5 mL/kg/h</b> ให้ bolus 10 mL/kg เฉพาะ hypovolemia ประเมินซ้ำทุก 6–12 ชั่วโมง",
+   "อาหาร: <b>เริ่มกินทางปากใน 24–72 ชั่วโมง</b> กินไม่ได้ใช้ NG/NJ ดีกว่า TPN",
+   "CECT เมื่อวินิจฉัยไม่ชัดหรือ<b>ไม่ดีขึ้นหลัง 72 ชั่วโมง</b> · ERCP เฉพาะ cholangitis"
+  ],
+  "mnemonic": "<b>\"สองในสาม–หาเหตุ–ให้เกรด–น้ำพอดี–กินเร็ว\"</b> · BISAP = BUN, Impaired mental, SIRS, Age, Pleural effusion",
+  "guide": "ACG Guideline: Management of Acute Pancreatitis 2024; Revised Atlanta Classification 2012; Harrison 21st ed. (2022)",
+  "opinion": "เห็นด้วยกับไฟล์ว่าเป็น <b>acute pancreatitis ความมั่นใจสูง</b> แต่<b>สาเหตุจากสุราและผล lab แต่งขึ้น</b> เพราะไฟล์ไม่ระบุ ตอนสอบอาจเป็นนิ่วหรือ TG สูง จึงควรเขียนวิธีแยกสาเหตุให้ครบก่อนสรุป",
+  "variants": [
+   "TG 3,200 เบาหวานคุมไม่ได้ ปวดลิ้นปี่ lipase สูง → <b>hypertriglyceridemic pancreatitis</b> ให้ insulin IV",
+   "นิ่วในท่อน้ำดี ไข้ 39 ตัวเหลือง ความดันตก → <b>ERCP ภายใน 24 ชั่วโมง</b> พร้อมยาฆ่าเชื้อ",
+   "สัปดาห์ที่ 5 คลำก้อนลิ้นปี่ CT เห็นถุงน้ำผนังชัดไม่มีเนื้อตาย → <b>pancreatic pseudocyst</b>",
+   "วันที่ 2 หลังหยุดเหล้า มือสั่น เหงื่อแตก เห็นภาพหลอน → <b>alcohol withdrawal</b> ให้ benzodiazepine"
+  ]
+ },
+ "MEQ:MDCU75|RoD|1": {
+  "interp": "หญิง 30 ปี ไอและเพลีย 3 เดือน ไข้เย็น เลือดปน น้ำหนักลด 7 kg ปื้นที่ RUL และ AFB 1+ = <b>smear-positive pulmonary TB</b> ข้อสอบจับเวลาตอนละ 6 นาที ต้อง<b>เขียนให้ครบจำนวน</b>",
+  "why": "ไอ 3 เดือนเข้ากลุ่ม chronic cough ตัวที่ดัน TB ขึ้นอันดับหนึ่งคือ<b>ไข้ต่ำตอนเย็น น้ำหนักลด และรอยโรคกลีบบน</b> การไม่มีคนในบ้านเป็น TB ตัดโรคไม่ได้ เพราะส่วนใหญ่เป็นเชื้อแฝงกำเริบหรือรับเชื้อนอกบ้าน ตอน DDx ต้องเลือกโรคที่อธิบายปื้น RUL ได้ คือ TB, ปอดอักเสบ/ฝี/melioidosis และมะเร็งปอด เมื่อ AFB บวกในบริบทนี้จึงเริ่ม <b>2HRZE/4HR</b> ได้ แต่ smear แยก NTM และดื้อยาไม่ได้ จึงต้อง<b>ส่ง Xpert และ culture คู่กัน</b> หนัก 55 kg ใช้ H 300, R 600, Z 1,500, E 1,000 mg · <b>ไฟล์ไม่มีเฉลย</b> จดแต่คำถามและ \"sputum AFB positive 1+\"",
+  "wrong": [
+   "<b>Community-acquired pneumonia</b> เสมหะเขียวทำให้คิดถึง แต่ต้องเป็นไข้สูงเฉียบพลันไม่กี่วัน — จะถูกถ้าเป็นหญิง 30 ปี ไข้ 39.5 หนาวสั่น 3 วัน <b>lobar consolidation และดีขึ้นใน 72 ชั่วโมง</b>หลังได้ ceftriaxone",
+   "<b>Adenocarcinoma ของปอด</b> พบในหญิงเอเชียที่ไม่สูบบุหรี่ได้ — จะถูกถ้าเป็นหญิง 52 ปี ก้อนขอบหยัก 3 cm ที่ RUL <b>AFB และ Xpert ลบ</b> ต่อมน้ำเหลืองเหนือไหปลาร้าโต",
+   "<b>Nontuberculous mycobacteria</b> ให้ AFB บวกเหมือนกัน — จะถูกถ้าเป็นหญิงผอมวัยหมดประจำเดือน มี bronchiectasis ที่ middle lobe/lingula <b>AFB บวกแต่ Xpert ไม่พบ MTB</b>",
+   "<b>รอผลเพาะเชื้อก่อนจึงเริ่มยา</b> ช้าไป 4–8 สัปดาห์ระหว่างนั้นแพร่เชื้อต่อ — จะถูกถ้าเป็นรายที่<b>AFB และ Xpert ลบ อาการคงที่</b> และยังมีโรคอื่นที่น่าจะเป็นกว่า"
+  ],
+  "trap": "เวลา 6 นาทีและพลิกกลับไม่ได้ คนมักเขียนประวัติยาวหัวข้อเดียว — ให้<b>เลขข้อ 1–10 ก่อน</b> แล้วกระจายหัวข้อเป็น ไอ เสมหะ เลือด ไข้ น้ำหนัก contact เคยรักษา HIV เบาหวาน บุหรี่",
+  "summary": [
+   "ไอตามเวลา: &lt;3 สัปดาห์ acute · 3–8 subacute · <b>&gt;8 สัปดาห์ chronic</b> แต่ไทยคัดกรอง TB ตั้งแต่ 2 สัปดาห์",
+   "ประวัติ 10 ข้อใช้ชุด <b>ไอ–เสมหะ–เลือด–ไข้เย็น–เหงื่อ–น้ำหนัก–สัมผัส–เคยรักษา–HIV/DM–ยา/บุหรี่</b>",
+   "DDx ปื้นที่ RUL: <b>TB · melioidosis/ฝี/Klebsiella · มะเร็งปอด</b> แล้วเสริม NTM เชื้อรา",
+   "AFB บวก = มี mycobacteria · <b>Xpert บอกว่าเป็น MTB และดื้อ rifampicin ไหม</b>",
+   "สูตรผู้ป่วยใหม่: <b>2HRZE/4HR</b> กินครั้งเดียวต่อวันตอนท้องว่าง + B6 10–50 mg",
+   "หญิงวัยเจริญพันธุ์: rifampicin ทำให้<b>ยาคุมเม็ดและยาฝังไม่ได้ผล</b> ใช้ห่วงหรือ DMPA",
+   "แนะนำกลับบ้าน: กินครบ 6 เดือน หน้ากาก 2 สัปดาห์แรก <b>ตาเหลือง/ตามัวให้หยุดยาแล้วมาทันที</b>"
+  ],
+  "mnemonic": "<b>\"ไอ–เลือด–เย็น–ผอม\"</b> คิด TB · แนะนำ 4 ค: กินครบ, คุมกำเนิด, คัดกรองคนในบ้าน, ค้นผลข้างเคียง",
+  "guide": "แนวทางการควบคุมวัณโรคประเทศไทย พ.ศ. 2564; WHO Consolidated Guidelines on Tuberculosis Module 3 (2024) และ Module 4 (2022)",
+  "opinion": "<b>ความมั่นใจสูง</b>ว่าเป็น TB แม้ไฟล์ไม่มีเฉลย เพราะผู้จดให้ AFB บวกมาแล้ว · PE ผู้จดจำไม่ได้ <b>น้ำหนัก 55 kg เติมเองและไม่มีรูป CXR</b> · ตอนสอบเขียน DDx ให้ครบ 3 แล้วจึงชี้ TB",
+  "variants": [
+   "หญิงท้อง 20 สัปดาห์ AFB 2+ ไม่ดื้อยา → <b>ให้ HRZE ได้</b> พร้อม B6 แต่งด streptomycin",
+   "กินยา 6 สัปดาห์ มองสีเขียวแดงเพี้ยน → <b>หยุด ethambutol ทันที</b> ส่งจักษุ",
+   "เคยรักษา TB ไม่ครบเมื่อ 2 ปีก่อน AFB 3+ → <b>Xpert และ DST ก่อนเลือกสูตร</b>",
+   "ไอเป็นเลือด 300 mL หอบ SpO₂ 86% → <b>นอนตะแคงเอาข้างที่มีโรคลง ใส่ท่อ</b> แล้วทำ bronchial artery embolization"
+  ]
+ },
+ "MEQ:MDCU75|RoD|2": {
+  "interp": "หญิง 22 ปี ไข้ 3 สัปดาห์หลังทำฟัน + murmur ลิ้น mitral + HF + Janeway, Osler, Roth = <b>subacute infective endocarditis บน rheumatic heart</b> คะแนนอยู่ที่ problem list เหตุผล และ<b>ยาพร้อมผ่าตัด</b>",
+  "why": "ลิ้นที่เสียจากไข้รูมาติกมีเลือดไหลปั่นป่วนจนเกิด <b>platelet–fibrin thrombus</b> เมื่อทำฟัน viridans streptococci เข้าเลือดแล้วมาเกาะเป็น vegetation ชิ้นที่หลุดทำให้เกิด Janeway ส่วน immune complex ทำให้เกิด Osler กับ Roth ตาม <b>Duke-ISCVID 2023</b> ตอนแรกมีแต่ minor จึงเป็น possible พอ hemoculture 2 ชุดและ echo เห็น vegetation จึงครบ 2 major = definite เชื้ออยู่ใน vegetation ที่ไม่มีเลือดเลี้ยง ยาต้องสูงและนาน <b>4 สัปดาห์</b> และ heart failure จากลิ้นเป็นข้อบ่งชี้ผ่าตัด · <b>ไฟล์ไม่มีเฉลย</b> มีเพียงข้อความเทา \"ชงมาว่าเป็น IE\"",
+  "wrong": [
+   "<b>Acute rheumatic fever กำเริบ</b> มีไข้และ carditis บนลิ้นเดิมเหมือนกัน แต่ไม่ให้ septic emboli — จะถูกถ้าเป็นเด็ก 12 ปี เจ็บคอ 3 สัปดาห์ก่อน <b>ปวดข้อย้ายที่ ASO สูง hemoculture ลบ</b>",
+   "<b>ปอดอักเสบ</b> เห็นฝ้าปอดล่างสองข้างแล้วรักษาแค่ปอด พลาดลิ้นหัวใจ — จะถูกถ้าเป็นหญิงไม่มี murmur ไข้เฉียบพลัน 3 วัน เสมหะหนอง <b>consolidation ข้างเดียวและ JVP ปกติ</b>",
+   "<b>Libman–Sacks endocarditis</b> จาก SLE มีไข้ ซีด และ vegetation ได้ — จะถูกถ้าเป็นหญิงที่มีผื่นแก้ม ปวดข้อ proteinuria <b>ANA และ antiphospholipid บวก เพาะเชื้อลบ</b>",
+   "สูตร <b>2 สัปดาห์ (penicillin + gentamicin)</b> สั้นกว่าแต่ใช้เฉพาะโรคไม่ซับซ้อน — จะถูกถ้าเป็น native valve เชื้อไวต่อ penicillin <b>ไม่มี HF ไม่มี abscess และไตปกติ</b>"
+  ],
+  "trap": "เริ่มยาก่อนเก็บเลือด หรือเขียนยาครบแต่<b>ไม่ปรึกษาผ่าตัดทั้งที่มี heart failure</b> — บรรทัดแรกของแผนให้เขียน hemoculture 3 ชุดแล้วจึงให้ยา และบรรทัดถัดไปคือ <b>Endocarditis Team</b>",
+  "summary": [
+   "Definite IE = <b>2 major, 1 major + 3 minor หรือ 5 minor</b> · possible = 1 major + 1 minor หรือ 3 minor",
+   "Janeway ไม่เจ็บ (ฝ่ามือฝ่าเท้า) · <b>Osler เจ็บปลายนิ้ว</b> · Roth จุดเลือดออกในตากลางขาว",
+   "Hemoculture <b>3 ชุดคนละตำแหน่งก่อนยา</b> · TTE ก่อน แล้ว TEE เมื่อยังสงสัยหรือหา abscess",
+   "Viridans ไวต่อ penicillin: <b>penicillin G 12–18 MU/วัน หรือ ceftriaxone 2 g OD × 4 สัปดาห์</b>",
+   "ผ่าตัดเมื่อ: <b>HF จากลิ้น · คุมเชื้อไม่ได้/abscess · vegetation ≥10 mm ที่เกิด emboli</b>",
+   "EKG ดู <b>PR ยาวขึ้นใหม่</b> = perivalvular abscess · MS ให้ P mitrale และ RVH",
+   "หลังหาย: <b>benzathine penicillin 1.2 MU ทุก 3–4 สัปดาห์</b> และ amoxicillin 2 g ก่อนทำฟัน"
+  ],
+  "mnemonic": "<b>\"FROM JANE\"</b>: Fever, Roth, Osler, Murmur, Janeway, Anemia, Nail hemorrhage, Emboli",
+  "guide": "2023 ESC Guidelines for the Management of Endocarditis; 2023 Duke-ISCVID Criteria; AHA Prevention of Viridans Group Streptococcal IE 2021",
+  "opinion": "<b>ความมั่นใจสูง</b>เรื่อง IE เพราะไฟล์มี hint และ stigmata ครบ · <b>ชื่อเชื้อ ลิ้นที่มี vegetation และ EKG เติมเอง</b> เพราะผู้จดจำไม่ได้และไม่มีรูป · WBC 10,000 กับตับ span 10 cm ยังปกติ อย่านับเป็นปัญหาหลัก",
+  "variants": [
+   "คนฉีดยาเข้าเส้น ไข้ ฝ้าหลายจุดในปอด TR murmur → <b>tricuspid IE จาก S. aureus</b> ให้ cloxacillin",
+   "IE ลิ้น aortic กำลังรักษา PR ยาวจาก 160 เป็น 280 ms → <b>TEE หา root abscess</b> และผ่าตัด",
+   "ชาย 68 ปี IE จาก Streptococcus gallolyticus → <b>colonoscopy</b> หามะเร็งลำไส้ใหญ่",
+   "ลิ้นเทียมจะถอนฟัน แพ้ penicillin แบบ anaphylaxis → <b>azithromycin 500 mg</b> ก่อนทำ 30–60 นาที"
+  ]
+ },
+ "MEQ:MDCU74|RoC|1": {
+  "interp": "ชายขอนแก่น 58 ปี กินปลาดิบ เหลืองไม่ปวด น้ำหนักลด ALP เด่น ท่อในตับขยายแต่ CBD แฟบ = <b>perihilar cholangiocarcinoma</b> แล้วตามด้วยไข้หนาวสั่น คะแนนอยู่ที่<b>ลำดับการแยกเหลือง</b>และ cholangitis",
+  "why": "แยกเหลืองเป็นขั้น เริ่มจาก direct 76% แปลว่า conjugated ต่อด้วย <b>R ratio ราว 0.3</b> คือ cholestatic แล้ว US บอกระดับ ท่อในตับขยายสองข้างแต่ CBD กับถุงน้ำดีแฟบ จึง<b>อุดที่ hilum</b> ไม่ใช่หัวตับอ่อน พยาธิ O. viverrini ทำให้เยื่อบุท่อน้ำดีอักเสบเรื้อรังจนกลายเป็นมะเร็ง ไข้ที่ตามมาคือ <b>acute cholangitis</b> ต้องให้ยาฆ่าเชื้อและระบายก่อนเรื่องมะเร็ง ก้อนลาม second-order ducts ซ้ายพร้อมหุ้ม portal vein ขวา คือเสียทั้งสองข้าง จึงผ่าไม่ได้ · ไฟล์จดเพียงหัวข้อ <b>\"Approach to jaundice\"</b> ไม่มีเฉลย",
+  "wrong": [
+   "<b>มะเร็งหัวตับอ่อน</b> เหลืองไม่ปวดและผอมลงเหมือนกัน แต่อุดส่วนล่าง ท่อขยายตลอดแนว — จะถูกถ้าเป็นชาย 65 ปี <b>คลำถุงน้ำดีโตไม่เจ็บ (Courvoisier)</b> US เห็น CBD 15 mm และเบาหวานเพิ่งเป็น",
+   "<b>Choledocholithiasis</b> เหลืองขึ้นลงและมักปวดบิด — จะถูกถ้าเป็นหญิง 45 ปี ปวดใต้ชายโครงขวาหลังมื้อมัน <b>US เห็นนิ่วในถุงน้ำดีและ CBD 10 mm</b> ซึ่งแก้ด้วย ERCP",
+   "<b>Viral hepatitis</b> เหลืองพร้อมเพลียคลื่นไส้ แต่ ALT ต้องเด่นหลักร้อยถึงพัน — จะถูกถ้าเป็นชาย 25 ปี ไข้ต่ำนำ 5 วัน <b>ALT 1,800 ALP 150</b> และท่อน้ำดีไม่ขยาย",
+   "ส่ง <b>ERCP เป็นการตรวจแรก</b> ฉีด contrast เข้าท่อที่ระบายไม่ได้ทำให้ติดเชื้อ — จะถูกถ้าเป็น<b>cholangitis จากนิ่ว CBD ที่เห็นชัดแล้ว</b>และต้องระบายในวันนั้น"
+  ],
+  "trap": "อ่าน US ข้ามคำว่า <b>CBD ไม่ขยาย</b> แล้วตอบมะเร็งตับอ่อน — ให้เขียนระดับอุดตันก่อนชื่อโรคเสมอ และ CA 19-9 สูงจาก<b>น้ำดีคั่งหรือ cholangitis</b> ได้ ใช้เดี่ยว ๆ วินิจฉัยไม่ได้",
+  "summary": [
+   "ขั้น 1: direct &gt;50% = conjugated · ขั้น 2: <b>R ≥5 hepatocellular, 2–5 mixed, &lt;2 cholestatic</b>",
+   "ขั้น 3: US ท่อไม่ขยาย = intrahepatic (ยา PBC PSC) · <b>ท่อขยาย = อุดตัน หาระดับ</b>",
+   "ท่อในตับขยาย + CBD แฟบ = <b>hilum</b> · ขยายทั้งหมด + ถุงน้ำดีโต = distal",
+   "ภาพต่อไป: <b>CT 3 phase + MRCP ก่อนใส่ stent</b> เพื่อดู Bismuth–Corlette และหลอดเลือด",
+   "Bismuth: I ใต้ confluence · II ถึง confluence · <b>IIIa ขวา IIIb ซ้าย</b> · IV ทั้งสองข้าง",
+   "Cholangitis: hemoculture → <b>ceftriaxone + metronidazole หรือ pip-tazo → ระบาย</b> ตาม Tokyo grade",
+   "ผ่าไม่ได้: stent/PTBD แล้ว <b>gemcitabine + cisplatin + durvalumab</b> คู่กับ palliative care"
+  ],
+  "mnemonic": "<b>\"ชนิด–แบบ–ระดับ–เหตุ\"</b>: conjugated → cholestatic → hilum → มะเร็งท่อน้ำดี",
+  "guide": "ESMO Clinical Practice Guideline: Biliary Tract Cancer 2023; Tokyo Guidelines 2018 (acute cholangitis); Harrison 21st ed. (2022)",
+  "opinion": "<b>ความมั่นใจสูงเรื่องโรค</b> · ก้อนลาม second-order ducts ซ้ายจึงเป็น <b>Bismuth IIIb</b> (หรือ IV หากขวาลามด้วย) · Tokyo grade II ต้องครบ 2 เกณฑ์ ที่นี่มีแค่ bilirubin ≥5 จึงรอ WBC ก่อน · ไฟล์จดแค่หัวข้อ เคสแต่งทั้งหมด",
+  "variants": [
+   "หญิง 50 ปี คัน ALP 600 ท่อน้ำดีไม่ขยาย AMA บวก → <b>primary biliary cholangitis</b> ให้ UDCA",
+   "ชาย 20 ปี อดอาหารแล้วตาเหลือง indirect 2.8 CBC และ ALT ปกติ → <b>Gilbert syndrome</b> ไม่ต้องรักษา",
+   "Cholangitis ซึม ความดัน 80/50 lactate 5 → <b>Tokyo grade III</b> ระบายน้ำดีฉุกเฉินหลังกู้ชีพ",
+   "ตรวจอุจจาระพบไข่ O. viverrini ไม่มีอาการ → <b>praziquantel 40 mg/kg</b> ครั้งเดียว และเลิกปลาดิบ"
+  ]
+ },
+ "MEQ:MDCU74|RoC|2": {
+  "interp": "หญิง 24 ปี จ้ำเลือด เลือดออกตามไรฟัน ประจำเดือนมากหลังหวัด + Plt 14,000 โดย PT/aPTT ปกติ = <b>primary ITP</b> ถามประวัติ แปลผล ตรวจเพิ่ม วินิจฉัย รักษา คะแนนอยู่ที่<b>การตัดโรคอื่น</b>",
+  "why": "จุดเลือดออกและเลือดออกเยื่อบุบอกว่าเสียที่ <b>primary hemostasis</b> ส่วน PT/aPTT ปกติตัดกลุ่ม factor ออก เหลือเกล็ดเลือดต่ำสายเดียว ใน ITP autoantibody ต่อ <b>GPIIb/IIIa</b> ทำให้ม้ามกำจัดเกล็ดเลือดเร็วและไขกระดูกสร้างไม่ทัน เกล็ดที่เหลือจึงตัวใหญ่ การวินิจฉัยเป็น diagnosis of exclusion จึงต้องดู <b>smear เอง</b> หา clump, schistocyte และ blast แล้วตรวจ HIV, HCV รักษาเพราะ Plt &lt;30,000 และมีเลือดออก ใช้ steroid ระยะสั้น · ไฟล์จดเพียงหัวข้อ <b>\"Approach to abnormal bleeding\"</b> ไม่มีเฉลย",
+  "wrong": [
+   "<b>TTP</b> เกล็ดต่ำเหมือนกันแต่มีเม็ดเลือดแดงแตก และห้ามพลาดเพราะตายเร็ว — จะถูกถ้าเป็นหญิงสับสน ไข้ LDH 1,200 <b>smear เห็น schistocytes</b> ซึ่งต้อง plasma exchange ทันที",
+   "<b>Von Willebrand disease</b> เลือดออกเยื่อบุและประจำเดือนมากเหมือนกัน แต่จำนวนเกล็ดมักปกติ — จะถูกถ้าเป็นหญิงที่เป็นมาตั้งแต่เริ่มมีประจำเดือน แม่ก็เป็น <b>Plt 250,000 และ vWF ต่ำ</b>",
+   "<b>Acute leukemia</b> มาด้วยเลือดออกและซีดได้ — จะถูกถ้าเป็นหญิงที่มีไข้ เหงือกบวม WBC 48,000 <b>smear เห็น blast</b> หรือ Plt ต่ำพร้อม PT ยาวจาก APL",
+   "สั่ง <b>platelet transfusion ทันทีเพราะเลข 14,000</b> เกล็ดที่ให้ถูกทำลายเร็วเท่าเดิม — จะถูกถ้าเป็น ITP ที่<b>เลือดออกในสมองหรือ GI รุนแรง</b> โดยให้พร้อม IVIG และ steroid"
+  ],
+  "trap": "ข้ามไปสั่ง bone marrow ก่อนดู smear — คนอายุน้อยที่ภาพเข้ากับ ITP และ smear ปกติ<b>ไม่ต้องเจาะ</b> ให้เขียน <b>ตัด pseudothrombocytopenia</b> เป็นบรรทัดแรก และตรวจ HBV ก่อน steroid",
+  "summary": [
+   "เลือดออกแบบเกล็ด: <b>petechiae เยื่อบุ ประจำเดือนมาก ออกทันที</b> · แบบ factor: ข้อ กล้ามเนื้อ ออกช้า",
+   "คัดกรอง: <b>CBC + smear + PT + aPTT</b> แยก 4 กลุ่มได้ก่อนสั่งตรวจพิเศษ",
+   "เกล็ดต่ำ 4 กลไก: <b>สร้างน้อย · ถูกทำลาย · ใช้หมด · ค้างในม้าม</b> + เกล็ดเกาะกลุ่มในหลอด EDTA",
+   "ITP ต้องตัด: <b>ยา HIV HCV H. pylori SLE dengue ตั้งครรภ์</b> และ Evans (Coombs)",
+   "รักษาเมื่อ <b>Plt &lt;30,000 หรือเลือดออก</b>: dexamethasone 40 mg × 4 วัน หรือ prednisolone 1 mg/kg ≤6 สัปดาห์",
+   "เลือดออกรุนแรง: <b>IVIG 1 g/kg + steroid + เกล็ดเลือด + tranexamic acid</b>",
+   "ไม่ตอบสนอง: <b>TPO-RA, rituximab</b> หรือ splenectomy หลัง 12 เดือน ฉีดวัคซีนก่อน"
+  ],
+  "mnemonic": "<b>\"Isolated–Thrombo–Peripheral smear\"</b> = ITP · 30 คือเลขเริ่มรักษา",
+  "guide": "ASH Guidelines for Immune Thrombocytopenia 2019; International Consensus Report on Primary ITP (Provan) 2019",
+  "opinion": "<b>ความมั่นใจสูง</b>ในแนว ITP ของเคสนี้ แต่ไฟล์จดแค่หัวข้อและ<b>เคสแต่งขึ้นทั้งหมด</b> ข้อสอบจริงอาจเป็น warfarin เกิน, DIC, hemophilia, vWD หรือ dengue จึงควรเขียนผังจาก PT/aPTT ไว้ก่อนเสมอ",
+  "variants": [
+   "Plt 22,000 จากเครื่อง ไม่มีเลือดออก smear เห็นเกล็ดเกาะกลุ่ม → <b>ตรวจซ้ำด้วย citrate tube</b>",
+   "ชาย 18 ปี ข้อเข่าบวมเลือด aPTT ยาว PT ปกติ mixing แก้ได้ → <b>hemophilia</b> ตรวจ factor VIII/IX",
+   "ITP Plt 45,000 ไม่มีเลือดออกเลย → <b>เฝ้าดู ไม่ต้องให้ steroid</b>",
+   "ได้ heparin 7 วัน Plt ลดจาก 240,000 เหลือ 90,000 → <b>HIT</b> หยุด heparin เปลี่ยนยากันเลือดชนิดอื่น"
+  ]
+ },
+ "MEQ:MDCU74|RoC|3": {
+  "interp": "ชายเบาหวาน 58 ปี เจ็บอก 2 ชั่วโมง BP 88/54 PR 48 JVP สูงแต่ปอดโล่ง = <b>inferior STEMI + RV infarction</b> ห่างศูนย์ PCI 3 ชั่วโมง คะแนนอยู่ที่<b>เลือก reperfusion</b> และยาที่ห้ามให้",
+  "why": "RCA ส่วนต้นเลี้ยงทั้งผนังล่าง RV และ AV node จึงได้ ST ยกใน II, III, aVF พร้อมชีพจรช้า <b>ความดันต่ำ + JVP สูง + ปอดโล่ง</b> แปลว่า RV บีบไม่ไหว LV จึงได้เลือดน้อย ต้องรักษา preload ด้วย NSS และ<b>ห้าม nitrate กับ diuretic</b> ยืนยันด้วย V4R การเปิดเส้นเลือดยึดเวลา ถ้าถึง PCI เกิน 120 นาทีให้ <b>fibrinolysis ภายใน 10–30 นาที</b> ที่นี่ราว 200 นาทีและเจ็บเพียง 2 ชั่วโมง จึงให้ tenecteplase 40 mg แล้วส่งต่อทันที · ไฟล์จดแค่หัวข้อ <b>\"EKG STEMI\"</b> ไม่มีรูปและไม่มีเฉลย",
+  "wrong": [
+   "<b>รอผล troponin ก่อนตัดสินใจ</b> ทำให้กล้ามเนื้อตายเพิ่มทุกนาที — จะถูกถ้าเป็นเจ็บอกที่<b>EKG ไม่มี ST ยก</b> ซึ่งต้องใช้ hs-troponin 0 กับ 1–3 ชั่วโมงแยก NSTEMI กับ unstable angina",
+   "<b>Primary PCI โดยรอส่งต่อ 200 นาที</b> ช้ากว่าเกณฑ์ — จะถูกถ้าเป็นโรงพยาบาลที่<b>เปิดเส้นเลือดได้ใน 120 นาที</b> หรือมีข้อห้าม fibrinolysis เช่นเคยเลือดออกในสมอง",
+   "ให้ <b>sublingual nitroglycerin</b> ตามสูตร MONA ทำให้ preload ตกและช็อก — จะถูกถ้าเป็น anterior STEMI <b>BP 170/100 ปอดมีน้ำ</b> ไม่ได้กิน sildenafil และ V4R ปกติ",
+   "<b>Acute pericarditis</b> ST ยกเหมือนกันแต่ยกหลายผนังแบบเว้า พร้อม PR กด — จะถูกถ้าเป็นชาย 25 ปี เจ็บแปลบเวลานอนหงาย <b>ก้มตัวแล้วดีขึ้น</b> มี friction rub"
+  ],
+  "trap": "เห็นความดันต่ำแล้วไม่ขอ <b>V4R</b> หรือให้ furosemide เพราะ JVP สูง — ให้ฟังปอดก่อน ปอดโล่งแปลว่าต้องการน้ำ และหลัง fibrinolysis ต้องเขียน<b>เวลาประเมิน 60–90 นาที</b>",
+  "summary": [
+   "ตำแหน่ง: II III aVF = inferior (RCA) · V1–V4 = anterior (LAD) · <b>I aVL V5–V6 = lateral (LCx)</b>",
+   "ST III &gt; II + ST กดใน I/aVL ชี้ <b>RCA</b> · ST กด V1–V3 ให้ทำ V7–V9 หา posterior MI",
+   "RV infarct: <b>ความดันต่ำ JVP สูง ปอดโล่ง V4R ยก</b> → NSS 250–500 mL, atropine, pacing",
+   "EKG ใน 10 นาที · <b>PCI ใน 120 นาที มิฉะนั้น fibrinolysis</b> แล้วสวนหัวใจใน 2–24 ชั่วโมง",
+   "สำเร็จ = <b>ST ลดลง ≥50% ที่ 60–90 นาที</b> เจ็บหาย หรือ AIVR · ไม่สำเร็จ = rescue PCI",
+   "ยาคู่ fibrinolysis: <b>aspirin 160–325 + clopidogrel 300 + enoxaparin</b>",
+   "กลับบ้าน: DAPT 12 เดือน, statin ให้ <b>LDL &lt;55</b>, ACEI, β-blocker, เลิกบุหรี่, rehab"
+  ],
+  "mnemonic": "<b>\"ล่าง–ต่ำ–โล่ง = RV: ให้น้ำ ห้าม nitrate\"</b> · 10–120–90 นาที",
+  "guide": "2023 ESC Guidelines for Acute Coronary Syndromes; 2025 ACC/AHA Guideline for Acute Coronary Syndromes; Harrison 21st ed. (2022)",
+  "opinion": "เห็นด้วยกับ fibrinolysis <b>ความมั่นใจสูง</b> · BP 88/54 กับมือเย็นเข้าเกณฑ์ช็อก ESC 2023 ให้ใช้ fibrinolysis ได้เมื่อ PCI เกิน 120 นาที พร้อมส่งต่อทันที · ไฟล์จดแค่หัวข้อ เคสแต่งทั้งหมด <b>ไม่มีรูป EKG</b> ข้อสอบจริงอาจเป็น anterior MI",
+  "variants": [
+   "หลัง tenecteplase 90 นาที ยังเจ็บ ST ลดแค่ 20% → <b>rescue PCI ทันที</b> ไม่ให้ยาซ้ำ",
+   "วันที่ 4 หลัง MI หอบเฉียบพลัน pansystolic murmur ที่ apex → <b>papillary muscle rupture</b> ผ่าตัดด่วน",
+   "เจ็บอกร้าวหลังแบบฉีก แขนสองข้างความดันต่าง 30 → <b>aortic dissection</b> งด fibrinolytic ทำ CTA",
+   "หลังให้ยาละลายลิ่มเลือดปวดหัว ซึม → <b>หยุดยาและ CT brain</b> หาเลือดออกในสมอง"
+  ]
+ }
+}

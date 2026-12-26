@@ -1,0 +1,1161 @@
+{
+ "SI132|Ro403–404|15": {
+  "subs": {
+   "2": {
+    "ans": "<b>Acute stroke</b> (น่าจะ ischemic — ต้องทำ CT brain non-contrast แยก hemorrhage ก่อน) — right cerebral hemisphere (right MCA territory / internal capsule)"
+   }
+  }
+ },
+ "SI133|Ro403–404|LAB 10": {
+  "subs": {
+   "1": {
+    "ans": "<b>กลุ่มของ vesicle หลายกลุ่ม บนฐานแดง (grouped vesicles on erythematous base)</b> กระจายตาม <b>dermatome ข้างเดียว (ซ้าย) ประมาณ T1–T4</b> (ลายมือ T1–T2) ทั้งหน้าอก หลังบน และแขนด้านใน · ผิวบางส่วนมีสะเก็ดเลือด/สีคล้ำ · มีตุ่มเดี่ยวกระจายนอก dermatome ทั่วลำตัว"
+   },
+   "3": {
+    "ans": "<b>Herpes zoster</b> (shingles) ที่ left T1–T4 dermatome <b>with cutaneous dissemination</b> (disseminated zoster — มีตุ่มกระจายนอก dermatome จำนวนมาก) → IV acyclovir + airborne/contact precaution และหาภาวะภูมิคุ้มกันต่ำ",
+    "points": [
+     "Herpes zoster",
+     "Disseminated (lesions outside the dermatome)"
+    ],
+    "kw": [
+     [
+      "zoster",
+      "shingles",
+      "งูสวัด",
+      "vzv",
+      "varicella"
+     ],
+     [
+      "disseminat",
+      "กระจาย",
+      "นอก dermatome"
+     ]
+    ],
+    "crit": [
+     0
+    ]
+   }
+  }
+ },
+ "SI132|Ro405–406|B7": {
+  "subs": {
+   "1": {
+    "ans": "<b>Regular tachycardia, rate ≈ 185/min จากภาพนี้</b> (ไฟล์เขียน 200–230) · <b>wide QRS complexes</b> (≥ 0.12 s) · <b>RBBB-like morphology (positive QRS / rsR' in V1–V2)</b> · axis = <b>'no man's land'</b> (extreme axis deviation, −90° to ±180°)",
+    "points": [
+     "Regular rate ≈ 185/min (ไฟล์: 200–230) (tachycardia)",
+     "Wide QRS (wide-complex tachycardia)",
+     "Axis: no man's land / extreme axis deviation",
+     "rsR' in V1, V2 (RBBB morphology)"
+    ],
+    "kw": [
+     [
+      "200",
+      "230",
+      "regular",
+      "tachycard",
+      "เร็ว",
+      "18\\d",
+      "19\\d"
+     ],
+     [
+      "wide.{0,10}(qrs|complex)",
+      "qrs.{0,10}(wide|กว้าง)",
+      "กว้าง"
+     ],
+     [
+      "no man",
+      "extreme",
+      "northwest",
+      "axis",
+      "แกน"
+     ],
+     [
+      "rsr",
+      "rbbb",
+      "bundle"
+     ]
+    ],
+    "crit": [
+     1
+    ]
+   }
+  }
+ },
+ "SI132|Ro405–406|B3+": {
+  "subs": {
+   "1": {
+    "ans": "<b>Atrial rate ≈ 100/min regular, ventricular rate ≈ 70–80/min irregular</b> · sinus rhythm with <b>2nd-degree AV block, Mobitz type I (Wenckebach)</b>, A:V = 3:2 · no axis deviation · no chamber enlargement / hypertrophy · <b>ST elevation in II, III, aVF</b> with <b>reciprocal ST depression in I, aVL</b> · ระบุ EKG speed 25 mm/s, standard calibration 10 mm/mV",
+    "points": [
+     "Atrial and ventricular rates (A ≈ 100 regular, V ≈ 70–80 irregular)",
+     "Second-degree AV block Mobitz type I (Wenckebach)",
+     "No axis deviation / no chamber enlargement",
+     "ST elevation in II, III, aVF",
+     "Reciprocal ST depression in I, aVL",
+     "EKG speed 25 mm/s and standard calibration (10 mm/mV)"
+    ],
+    "kw": [
+     [
+      "atrial.{0,25}\\d",
+      "ventricular.{0,25}\\d",
+      "100.{0,30}80",
+      "a.{0,3}rate"
+     ],
+     [
+      "mobitz.{0,5}(1|i)\\b",
+      "wenckebach",
+      "2(nd)? ?degree",
+      "second.{0,3}degree",
+      "type ?(1|i)\\b"
+     ],
+     [
+      "axis",
+      "hypertroph",
+      "enlargem"
+     ],
+     [
+      "st.{0,15}elevat.{0,25}(ii|inferior|avf)",
+      "(ii|iii|avf).{0,30}st.{0,10}elevat",
+      "inferior"
+     ],
+     [
+      "reciprocal",
+      "st.{0,10}depress",
+      "(i|avl).{0,20}depress"
+     ],
+     [
+      "25 ?mm",
+      "standard calibr",
+      "10 ?mm",
+      "calibrat",
+      "speed"
+     ]
+    ],
+    "crit": [
+     1,
+     3
+    ],
+    "secs": [
+     [
+      "Rate, rhythm, axis, chambers",
+      0,
+      45
+     ],
+     [
+      "ST-T changes",
+      3,
+      45
+     ],
+     [
+      "Technical remark",
+      5,
+      10
+     ]
+    ]
+   }
+  }
+ },
+ "SI132|Ro405–406|B5": {
+  "subs": {
+   "3": {
+    "exp": "DKA criteria (ADA/EASD 2024): hyperglycemia/DM + ketosis + acidosis (pH &lt; 7.3 หรือ HCO3 &lt; 18) · ไข้ + CVA tenderness = pyelonephritis เป็นตัวกระตุ้น · Rx: IV fluid, insulin (หลังตรวจ K ≥ 3.5), ติดตาม K, antibiotic (ceftriaxone), ส่ง urine/blood culture · ดู kimg"
+   }
+  }
+ },
+ "SI133|Ro405–406|16": {
+  "flag": "⚠ ไฟล์อ่านว่า wide QRS + ventricular escape แต่ท้ายข้อเดาว่า junctional escape — วัดจากภาพได้ QRS ≈ 0.15 s rate ≈ 28–30/min จึงเป็น ventricular escape",
+  "subs": {
+   "1": {
+    "ans": "<b>Atrial rate ≈ 60/min</b> (P wave สม่ำเสมอ = sinus) · <b>ventricular rate ≈ 28–30/min regular</b> · <b>AV dissociation</b> (P กับ QRS เป็นอิสระต่อกัน, PR interval เปลี่ยนไปเรื่อย ๆ, P บางตัวซ่อนใน QRS/T) · <b>wide QRS ≈ 0.15 s (&gt; 3 ช่องเล็ก)</b> V1 ตั้งขึ้นคล้าย RBBB · axis เอียงขวา (lead I ลบ, aVF บวก; ไฟล์เขียน no axis deviation)",
+    "points": [
+     "Atrial rate about 50–60/min with regular P waves (sinus)",
+     "Ventricular rate about 25–40/min, regular",
+     "AV dissociation: P waves independent of QRS, variable PR interval",
+     "Wide QRS (> 3 small boxes), RBBB-like in V1; right axis deviation (file: no axis deviation)"
+    ],
+    "kw": [
+     [
+      "atrial",
+      "a[- ]?rate",
+      "p wave",
+      "50",
+      "60",
+      "sinus"
+     ],
+     [
+      "ventricular rate",
+      "v[- ]?rate",
+      "25",
+      "30",
+      "40",
+      "regular",
+      "ช้า",
+      "brady"
+     ],
+     [
+      "dissociat",
+      "pr ?interval",
+      "independent",
+      "ไม่สัมพันธ์",
+      "แยกกัน",
+      "variable",
+      "complete",
+      "no relation"
+     ],
+     [
+      "qrs",
+      "wide",
+      "narrow",
+      "กว้าง",
+      "แคบ",
+      "axis",
+      "แกนไฟฟ้า"
+     ]
+    ],
+    "crit": [
+     2
+    ],
+    "secs": [
+     [
+      "Rates and rhythm",
+      0,
+      50
+     ],
+     [
+      "AV relationship",
+      2,
+      35
+     ],
+     [
+      "QRS and axis",
+      3,
+      15
+     ]
+    ]
+   },
+   "3": {
+    "ans": "<b>Ventricular escape rhythm</b> — QRS กว้าง (≈ 0.15 s, &gt; 3 ช่องเล็ก) และอัตรา ≈ 28–30/min (ventricular escape 20–40, QRS กว้าง) · ถ้าเป็น <b>junctional escape</b> ต้อง QRS แคบ อัตรา 40–60 (คนจดเดาไว้ท้ายข้อจากอัตราที่จำได้ แต่ไม่ตรงกับรูปนี้)",
+    "points": [
+     {
+      "label": "Escape rhythm origin with reason",
+      "any": [
+       "Ventricular escape rhythm (wide QRS, rate 20–40)"
+      ],
+      "need": 1
+     }
+    ],
+    "kw": [
+     [
+      [
+       "ventricular escape",
+       "wide",
+       "กว้าง",
+       "ventricular"
+      ]
+     ]
+    ]
+   }
+  }
+ },
+ "SI133|Ro405–406|14": {
+  "flag": "ขยายภาพแล้วเห็น Auer rod ใน cytoplasm ของ blast ตรงกับคีย์ · ไฟล์ใช้หน่วยเกล็ดเลือด /HPF ส่วน OSCE_REF ใช้ /OF — ใช้ความหมายเดียวกัน (ต่ำ &lt; 5 ต่อ field)",
+  "subs": {
+   "1": {
+    "ans": "<b>RBC:</b> normochromic normocytic, no anisocytosis / poikilocytosis, no polychromasia, no microspherocyte · <b>WBC:</b> <b>markedly increased</b> in number, <b>myeloblasts predominate (กะ &gt; 80–90%)</b> with <b>Auer rods</b> (แท่งสีแดงใน cytoplasm) · <b>Platelet:</b> <b>decreased</b> (3–4/HPF, ≈ &lt; 5/field), no clumping, no giant platelet",
+    "points": [
+     "Normochromic normocytic RBC; no anisocytosis / poikilocytosis / polychromasia",
+     "Markedly increased WBC with myeloblasts predominating, with Auer rods",
+     "Estimate the percentage of blasts (e.g. > 80–90%)",
+     "Markedly increased number of WBC",
+     "Platelets decreased (3–4/HPF); no clumping, no giant platelet"
+    ],
+    "kw": [
+     [
+      "normochrom",
+      "normocyt",
+      "\\bncnc",
+      "no (anisocyt|poikilocyt|polychrom)"
+     ],
+     [
+      "myeloblast",
+      "blast",
+      "บลาสต์",
+      "เม็ดเลือดขาวอ่อน",
+      "auer"
+     ],
+     [
+      "\\d{2} ?%",
+      "> ?[0-9]{2}",
+      "เปอร์เซ็นต์",
+      "percent",
+      "ร้อยละ",
+      "\\d ?%",
+      "majority",
+      "เกือบทั้งหมด"
+     ],
+     [
+      "increase",
+      "เพิ่ม",
+      "สูง",
+      "marked",
+      "leukocytosis",
+      "จำนวนมาก"
+     ],
+     [
+      "platelet.{0,30}(decreas|low|reduc|ลด|ต่ำ)",
+      "(decreas|low|reduc|ลด|ต่ำ).{0,25}platelet",
+      "เกล็ดเลือด.{0,15}(ลด|ต่ำ)",
+      "thrombocytopen"
+     ]
+    ],
+    "crit": [
+     1
+    ],
+    "secs": [
+     [
+      "RBC",
+      0,
+      25
+     ],
+     [
+      "WBC",
+      1,
+      50
+     ],
+     [
+      "Platelet",
+      4,
+      25
+     ]
+    ]
+   }
+  }
+ },
+ "SI133|Ro405–406|22": {
+  "subs": {
+   "1": {
+    "ans": "<b>Coffee bean sign</b>: ห่วง sigmoid ขยายใหญ่มากเป็นรูปตัว U คว่ำ/เมล็ดกาแฟ มีเส้นกลางจากผนังสองข้างที่ชนกัน ฐานอยู่ที่ pelvis ยอดชี้ขึ้นไปทาง RUQ เหนือแนว transverse colon · <b>acute abdomen series (CXR upright + abdomen upright + supine)</b> · <b>A (air extraluminal):</b> ไม่เห็น free air ใต้กะบังลม ไม่มี double wall (Rigler) sign ไม่เห็น aerobilia · <b>B (bowel gas):</b> dilatation of sigmoid colon, air-fluid levels ที่ระดับต่างกันใน loop เดียวกัน, ไม่เห็น valvulae conniventes (เป็นลำไส้ใหญ่), rectal gas น้อย/ไม่เห็น · <b>C:</b> no abnormal calcification",
+    "points": [
+     "Coffee bean sign (massively dilated sigmoid loop)",
+     "Air-fluid levels at different heights in the same loop",
+     "Film type: acute abdomen series (supine and upright)",
+     "A: no free air under the diaphragm, no double wall (Rigler) sign; no aerobilia",
+     "B: large-bowel pattern (no valvulae conniventes), absent/little rectal gas",
+     "C: no abnormal calcification"
+    ],
+    "kw": [
+     [
+      "coffee",
+      "bean",
+      "sigmoid",
+      "เมล็ดกาแฟ",
+      "dilat"
+     ],
+     [
+      "air[- ]?fluid",
+      "different height",
+      "คนละระดับ",
+      "ระดับต่างกัน"
+     ],
+     [
+      "acute abdomen",
+      "supine",
+      "upright",
+      "pa upright",
+      "ท่านอน",
+      "ท่ายืน",
+      "ฟิล์ม"
+     ],
+     [
+      "free air",
+      "air under",
+      "aerobilia",
+      "extraluminal",
+      "ใต้กะบังลม",
+      "ลมอิสระ",
+      "double wall",
+      "rigler"
+     ],
+     [
+      "valvulae",
+      "rectal gas",
+      "haustra",
+      "ลำไส้ใหญ่",
+      "large bowel"
+     ],
+     [
+      "calcif",
+      "แคลเซียม",
+      "นิ่ว"
+     ]
+    ],
+    "crit": [
+     0
+    ],
+    "secs": [
+     [
+      "Main abnormality",
+      0,
+      40
+     ],
+     [
+      "Systematic description (A-B-C)",
+      2,
+      60
+     ]
+    ]
+   }
+  }
+ },
+ "SI133|Ro403–404|13": {
+  "subs": {
+   "3": {
+    "ans": "<b>RBC</b>: hypochromic microcytic, <b>anisocytosis และ poikilocytosis มาก (3–4+)</b> เห็น ovalocyte, teardrop, fragment, เซลล์ที่ Hb หดตัว, <b>polychromasia และ basophilic stippling</b> · <b>target cell</b> พบได้ใน HbH (ลายมือจดไว้ แต่ในรูปนี้ไม่เด่น) · <b>WBC</b>: ไม่เห็นในรูป (CBC 12,500/µL) · <b>Platelet</b>: พอเพียง/เพิ่ม (480,000/µL)",
+    "points": [
+     "Hypochromic microcytic RBC",
+     "Marked anisocytosis and poikilocytosis",
+     "Polychromasia / basophilic stippling (± target cells, NRC)"
+    ],
+    "kw": [
+     [
+      "hypochrom",
+      "microcyt",
+      "จาง",
+      "เล็ก"
+     ],
+     [
+      "aniso",
+      "poikilo",
+      "รูปร่างต่าง",
+      "หลายขนาด"
+     ],
+     [
+      "target",
+      "codocyt",
+      "polychrom",
+      "nrc",
+      "nucleated",
+      "stippling"
+     ]
+    ],
+    "crit": [
+     1
+    ]
+   }
+  }
+ },
+ "SI133|Ro405–406|23": {
+  "subs": {
+   "1": {
+    "ans": "<b>Disseminated fungal infection ในผู้ป่วยภูมิคุ้มกันบกพร่อง (นึก advanced HIV)</b>: <b>disseminated cryptococcosis</b> (คีย์ไฟล์) หรือ <b>disseminated talaromycosis (<i>Talaromyces marneffei</i>, เดิมชื่อ penicilliosis)</b> (ผู้จดเห็นว่าเข้ากับเคสมากกว่า — ผื่น central umbilicated papule + ไข้ + HSM + oral thrush ในไทย/เหนือ) · Ddx: histoplasmosis, molluscum contagiosum (ไม่มีไข้/ตับโต)"
+   }
+  }
+ },
+ "SI127|Ro401–404|1": {
+  "subs": {
+   "1": {
+    "ans": "<b>RBC:</b> normochromic normocytic RBC, mild anisocytosis/poikilocytosis (1+)<br><b>WBC:</b> increased in number, <b>predominantly blast cells (myeloblasts)</b> — ขนาดใหญ่ 15–20 µm, high N:C ratio, fine (open) chromatin, prominent nucleoli, basophilic cytoplasm · พบ <b>Auer rod</b> (แท่งสีม่วงแดงใน cytoplasm ของ blast ตัวกลางบนของภาพ) = myeloid lineage<br><b>Platelet:</b> decreased (&lt;5/OF)",
+    "key": "ผู้จดเขียนคำตอบไว้ในไฟล์ (ดูข้อความในไฟล์) · เรียบเรียงและขยายโดย Claude"
+   },
+   "2": {
+    "key": "ผู้จดเขียนคำตอบไว้ในไฟล์ (ดูข้อความในไฟล์) · เรียบเรียงและขยายโดย Claude"
+   },
+   "3": {
+    "key": "ผู้จดเขียนคำตอบไว้ในไฟล์ (ดูข้อความในไฟล์) · เรียบเรียงและขยายโดย Claude"
+   }
+  }
+ },
+ "SI127|Ro401–404|15": {
+  "subs": {
+   "1": {
+    "ans": "<b>ลักษณะอาการ:</b> บวมตรงไหน (ตา ปาก ลิ้น คอ = angioedema), <b>ผื่น/ลมพิษ</b>, คัน · <b>อาการ anaphylaxis</b>: แน่นหน้าอก หายใจลำบาก เสียงแหบ/กลืนลำบาก หน้ามืด ปวดท้อง คลื่นไส้ อาเจียน · เวลาเริ่มหลังกินยา, ระยะเวลา, ตอนนี้เป็นอย่างไร<br><b>ยา:</b> ชื่อยา <b>ขอดูแผง/ซองยา</b> (ibuprofen), ขนาด, ยาอื่น/อาหารที่กินพร้อมกัน<br><b>ประวัติแพ้ยา:</b> เคยแพ้ยาอะไร อาการอย่างไร (naproxen → อาการคล้ายกัน = NSAID hypersensitivity; ทั้งสองตัวเป็น propionic acid เหมือนกัน จึงยังแยกแบบ cross-reactive จากแบบแพ้เฉพาะกลุ่มโครงสร้างไม่ได้ ให้เลี่ยง NSAIDs ทั้งกลุ่มไว้ก่อน) · ยาแก้ปวดที่เคยกินแล้วไม่แพ้ (paracetamol)<br><b>โรคประจำตัว:</b> asthma, chronic rhinosinusitis/nasal polyp (NSAID-exacerbated respiratory disease), chronic urticaria, โรคไต/ตับ/แผลในกระเพาะ (เลือกยาแทน)",
+    "exp": "การวินิจฉัย: <b>NSAID hypersensitivity (urticaria/angioedema)</b> — แพ้ทั้ง ibuprofen และ naproxen ซึ่งเป็น propionic acid ทั้งคู่ จึงเป็นได้ทั้ง cross-reactive (COX-1 inhibition) และแพ้เฉพาะกลุ่มโครงสร้าง ให้เลี่ยงทั้งกลุ่มไว้ก่อน · การบวมหลังยา NSAID อีกแบบคือ fluid retention/AKI (บวมเท้า ไม่คัน เกิดช้ากว่า) — ซักแยก",
+    "key": "ผู้จดเขียนคำตอบไว้ในไฟล์ (ดูข้อความในไฟล์) · เรียบเรียงและขยายโดย Claude"
+   },
+   "2": {
+    "key": "ผู้จดเขียนคำตอบไว้ในไฟล์ (ดูข้อความในไฟล์) · เรียบเรียงและขยายโดย Claude"
+   },
+   "3": {
+    "key": "ผู้จดเขียนคำตอบไว้ในไฟล์ (ดูข้อความในไฟล์) · เรียบเรียงและขยายโดย Claude"
+   }
+  }
+ },
+ "SI127|Ro401–404|5": {
+  "subs": {
+   "1": {
+    "ans": "<b>CXR PA upright</b>, adequate inspiration, trachea midline · <b>Patchy ill-defined alveolar opacity (airspace infiltration) at the right lower lung zone</b>, right heart border และ right hemidiaphragm ยังเห็นชัด (ตำแหน่งเข้าได้กับ right lower lobe ตามผลตรวจร่างกาย ยืนยันกลีบด้วย lateral film) · ไม่มี pleural effusion, CPA ทั้งสองข้าง sharp · heart size normal · left lung clear"
+   },
+   "2": {
+    "key": "ผู้จดเขียนคำตอบไว้ในไฟล์ (ดูข้อความในไฟล์) · เรียบเรียงและขยายโดย Claude"
+   }
+  }
+ },
+ "SI131|Ro409–412|11": {
+  "subs": {
+   "1": {
+    "ans": "CXR PA upright · <b>Right upper zone ดู hyperlucent ลายปอดน้อย</b> (ไม่เห็น visceral pleural line ชัดในรูปนี้) · <b>เงาทึบ right mid–lower zone ขอบบนคมระดับ minor fissure</b> ต่อกับ hilum ขวา เข้าได้กับ RML atelectasis/consolidation หรือปอดที่ยุบ · right heart border ยังเห็น · <b>trachea อยู่กลาง ไม่มี mediastinal shift</b> diaphragm ไม่ถูกกดต่ำ · costophrenic angle ไม่ทู่ · ปอดซ้ายไม่มีรอยโรคชัด · หัวใจขนาดปกติ",
+    "points": [
+     "Film technique (PA upright, adequacy)",
+     "Right upper zone hyperlucency with decreased lung markings",
+     "Right mid–lower zone opacity (RML atelectasis / collapsed lung)",
+     "No mediastinal shift, trachea midline"
+    ],
+    "kw": [
+     [
+      "\\bpa\\b",
+      "upright",
+      "inspiration",
+      "penetrat",
+      "exposure"
+     ],
+     [
+      "lucen",
+      "absent lung marking",
+      "no lung marking",
+      "ไม่มี lung marking",
+      "ดำ",
+      "pleural line"
+     ],
+     [
+      "collapse",
+      "atelecta",
+      "ยุบ",
+      "lung edge",
+      "ขอบปอด"
+     ],
+     [
+      "mediastin",
+      "trachea",
+      "shift",
+      "midline"
+     ]
+    ],
+    "crit": [
+     1
+    ]
+   },
+   "2": {
+    "ans": "ตามไฟล์: <b>Right pneumothorax with RML atelectasis</b> ไม่มี tension (loculated ยืนยันจากฟิล์มไม่ได้) · รูปนี้ไม่เห็น pleural line ชัด → <b>ยืนยันด้วย ultrasound หรือ CT ก่อนใส่ท่อ</b> และแยก giant bulla, RML consolidation · ถ้ายืนยัน pneumothorax ที่มีอาการ → <b>O<sub>2</sub></b> + <b>needle aspiration</b> หรือ <b>intercostal chest drain</b> · tension → needle decompression ทันทีแล้วใส่ ICD"
+   }
+  }
+ },
+ "SI131|Ro409–412|18": {
+  "subs": {
+   "1": {
+    "ans": "Plain film knees AP view, both knees · <b>Joint space narrowing</b> เล็กน้อย เด่น medial compartment · <b>subchondral sclerosis</b> · <b>osteophyte</b>/tibial spine แหลมเล็กน้อย · <b>Chondrocalcinosis</b>: แคลเซียมรูปลิ่ม (<b>wedge-shaped</b>) ในช่องข้อตำแหน่ง meniscus ทั้งสองเข่า ตามที่ไฟล์ระบุ (ในรูปนี้เห็นไม่ชัด) · ไม่มี erosion ไม่มี fracture"
+   }
+  }
+ },
+ "SI131|Ro413–416|22": {
+  "subs": {
+   "1": {
+    "ans": "Plain film knees AP view, both knees · <b>Joint space narrowing</b> เล็กน้อย เด่น medial compartment · <b>subchondral sclerosis</b> · <b>osteophyte</b>/tibial spine แหลมเล็กน้อย · <b>Chondrocalcinosis</b>: แคลเซียมรูปลิ่ม (<b>wedge-shaped</b>) ในช่องข้อตำแหน่ง meniscus ทั้งสองเข่า ตามที่ไฟล์ระบุ (ในรูปนี้เห็นไม่ชัด) · ไม่มี erosion ไม่มี fracture"
+   }
+  }
+ },
+ "SI131|Ro413–416|16": {
+  "subs": {
+   "1": {
+    "ans": "<b>Enlarged infected RBCs</b> ตามที่ไฟล์จด (ในภาพตัวแทนนี้โตกว่าเซลล์ข้างเคียงไม่ชัด) มี <b>ring form/trophozoite ขนาดใหญ่ ~1/3 ของ RBC</b> ส่วนใหญ่หนึ่งตัวต่อเซลล์ · ลักษณะที่ช่วยยืนยัน P. vivax: amoeboid trophozoite และ Schüffner's dots (ไม่เห็นชัดในภาพนี้)"
+   }
+  }
+ },
+ "SI131|Ro413–416|1": {
+  "subs": {
+   "1": {
+    "ans": "<b>คุณภาพสิ่งส่งตรวจ</b>: บอกก่อนว่า adequate หรือไม่ (เสมหะที่ดี = PMN &gt; 25/LPF และ squamous epithelial cell &lt; 10/LPF; รูปนี้ไม่เห็นเซลล์ชัด ประเมินได้จำกัด) · <b>เชื้อ</b>: <b>gram-negative coccobacilli</b> สีแดงเข้มอมม่วง (คายสี crystal violet ไม่หมด) ส่วนใหญ่อยู่เป็นคู่ (diplococcobacilli) และกลุ่มเล็ก ๆ บนพื้นเมือก"
+   }
+  }
+ },
+ "SI133|Ro407–408|LAB 7": {
+  "subs": {
+   "1": {
+    "ans": "<b>Rate ~160/min</b> (วัดจากรูป; เฉลยไฟล์ 130–150) · <b>Rhythm regular</b> · <b>narrow QRS complex</b> (&lt;120 ms) · P wave มองไม่เห็นชัด/ซ่อนใน QRS หรือ retrograde · <b>Axis</b> ประเมินได้คร่าว ๆ จาก aVL/aVF ว่าปกติ (รูปไม่มี lead I, II, III) · <b>ST depression ใน V3–V6 และ ST elevation ใน aVR</b> (rate-related)",
+    "points": [
+     "Rate about 130–160/min",
+     "Regular rhythm",
+     "Narrow QRS complex",
+     "P wave not visible / retrograde",
+     "Axis (normal)"
+    ],
+    "kw": [
+     [
+      "1[3-6]\\d",
+      "rate",
+      "อัตรา",
+      "bpm",
+      "tachycardi"
+     ],
+     [
+      "regular",
+      "สม่ำเสมอ",
+      "ไม่เป็นจังหวะ"
+     ],
+     [
+      "narrow",
+      "แคบ",
+      "qrs.{0,15}(<|น้อยกว่า).{0,5}(0\\.12|120)"
+     ],
+     [
+      "p wave",
+      "p.?wave",
+      "retrograde",
+      "ไม่เห็น"
+     ],
+     [
+      "axis",
+      "แกน"
+     ]
+    ],
+    "crit": [
+     0,
+     1,
+     2
+    ]
+   }
+  }
+ },
+ "SI133|Ro407–408|LAB 4": {
+  "subs": {
+   "2": {
+    "ans": "<b>Anti-staphylococcal β-lactam ทางหลอดเลือดดำ:</b> <b>cloxacillin 2 g IV q4–6h</b> หรือ <b>cefazolin 2 g IV q8h</b> (ไฟล์เขียน dicloxacillin ซึ่งเป็นยากินกลุ่มเดียวกัน ใช้ต่อเมื่อติดเชื้อไม่รุนแรง) · ถ้าเป็น MRSA/แพ้ β-lactam รุนแรง → vancomycin"
+   }
+  }
+ },
+ "SI133|Ro407–408|LAB 10": {
+  "subs": {
+   "1": {
+    "ans": "CXR PA — <b>diffuse bilateral reticulonodular infiltrates</b> ทั้งสองปอดทุก zone จุดค่อนข้างหยาบ ขนาดไม่เท่ากัน และมีฝ้ารวมเป็นหย่อมที่ปอดกลางสองข้าง · ไม่เห็น lobar consolidation, mass หรือ pleural effusion ชัดเจน · หัวใจขนาดปกติ · trachea อยู่กลาง · กระดูก/เนื้อเยื่ออ่อนปกติ"
+   }
+  }
+ },
+ "SI133|Ro407–408|OSCE 5": {
+  "subs": {
+   "2": {
+    "ans": "<b>Nephritic-nephrotic syndrome</b> (glomerulonephritis ที่มีทั้ง nephrotic-range proteinuria และ hematuria) — สาเหตุที่ต้องหาต่อ: MPGN (HBV/HCV), C3 glomerulopathy, lupus nephritis, IgA nephropathy · post-infectious GN น้อยลงเพราะไม่มีหวัด/ผิวหนังติดเชื้อนำ"
+   }
+  }
+ },
+ "SIXX|RoX|2": {
+  "imgAlt": "EKG 12 lead: P wave ปกติสม่ำเสมอ ~70/min แต่ไม่สัมพันธ์กับ QRS · ventricular rate ~30/min · axis ปกติ · ST ยกใน II, III, aVF · T หัวกลับใน V1–V4 และ aVL"
+ },
+ "SI133|Ro407–408|OSCE 10": {
+  "sp": "หญิงอายุ 40 ปี น้ำหนักขึ้น 8 กก. ใน 3 เดือน (ไม่ได้ตั้งใจ ไม่ได้เปลี่ยนอาหาร) หน้ากลมขึ้น หลังคอ/ไหล่อวบ ท้องมีรอยแตกลายสีม่วง ช้ำง่าย แขนขาเรียวลีบ ลุกจากเก้าอี้ลำบาก เมนส์ไม่ปกติ อารมณ์แปรปรวน นอนไม่หลับ · <b>ยา:</b> ปวดเข่า/หลังมานาน ซื้อ \"ยาแก้ปวดเม็ดกลม/ยาชุด\" จากแอปช้อปปิ้งออนไลน์ มากินเองเมื่อ 3 เดือนก่อน วันละ 2–3 เม็ด กินต่อเนื่อง จำชื่อไม่ได้ <u>ถ้าผู้สอบถามกว้าง ๆ ว่ากินยาอะไรอยู่ไหม ให้ตอบว่า \"ไม่ได้กินยาอะไร\"</u> ต้องถามเจาะจง (ยาแก้ปวด ยาชุด ยาสมุนไพร ยาลูกกลอน ยาสเตียรอยด์ ยาที่ซื้อทางออนไลน์) จึงบอกว่ากิน และให้ดูเม็ดยา (เม็ดกลมสีส้ม บรรจุถุงไม่มีฉลาก) · กินแล้วปวดหายดี จึงกินต่อทุกวัน · <b>ปฏิเสธ</b>: ตัวเย็น ท้องผูก ผิวแห้ง ผมร่วง (ไม่ใช่ hypothyroid) · ไม่มีประวัติจิตเวช ไม่ได้กินยาจิตเวช · ไม่บวม ไม่เหนื่อย ปัสสาวะปกติ · มีหิวน้ำ ปัสสาวะบ่อยขึ้น 1 เดือน"
+ },
+ "SI127|Ro401–404|23": {
+  "subs": {
+   "1": {
+    "ans": "<b>Numerous Gram-negative rods (bacilli)</b> — แท่งอ้วนสั้น (plump, short) ติดสีชมพูแดง อยู่เดี่ยว/เป็นคู่/กลุ่ม · <b>แทบไม่เห็น PMN ในภาพนี้</b> (สไลด์จากเชื้อที่เลี้ยงเอง — ผู้จดบันทึก few PMN) · ไม่เห็น Gram-positive organism",
+    "points": [
+     "Numerous Gram-negative rods/bacilli",
+     "Plump short rods",
+     "Few/no PMN"
+    ],
+    "kw": [
+     [
+      "gram.?neg",
+      "\\bgnb\\b",
+      "gram-?negative (rod|bacill)",
+      "แกรมลบ"
+     ],
+     [
+      "plump",
+      "อ้วน",
+      "short",
+      "สั้น",
+      "rod",
+      "bacill"
+     ],
+     [
+      "pmn",
+      "neutrophil",
+      "polymorph"
+     ]
+    ],
+    "crit": [
+     0
+    ]
+   }
+  }
+ },
+ "SI127|Ro401–404|20 (ชุดที่ 2)": {
+  "subs": {
+   "1": {
+    "ans": "<b>Plain radiograph of both knees, AP view</b> (ควรเป็น standing/weight-bearing) · <b>Asymmetric joint space narrowing</b> เด่นที่ <b>medial compartment</b> ทั้งสองข้าง · <b>Subchondral sclerosis</b> · <b>Marginal osteophytes</b> ขนาดเล็ก · <b>Genu varum</b> ไม่เด่นชัดในภาพนี้ (ผู้จดบันทึกว่ามี) · ไม่เห็น erosion, periarticular osteopenia หรือ fracture"
+   }
+  }
+ },
+ "SI127|Ro417–420|23": {
+  "subs": {
+   "1": {
+    "ans": "<b>RBC</b>: normochromic normocytic RBC, no anisocytosis, no poikilocytosis · <b>ไม่พบ malarial parasite ใน RBC</b> (ไม่มี ring form, trophozoite, schizont, gametocyte) — จุดดำทึบที่ทับ RBC บางตัวและกองอยู่นอกเซลล์ เข้ากับ<b>ตะกอนสีย้อม (stain precipitate)</b> ไม่ใช่เชื้อ · <b>WBC</b>: เห็น mononuclear cell ขนาดใหญ่ 1 ตัว นิวเคลียสใหญ่ cytoplasm สีน้ำเงินเข้ม เข้าได้กับ <b>reactive (atypical) lymphocyte</b> · <b>Platelet</b>: adequate (เห็นหลายตัว บางส่วนจับกลุ่ม)"
+   }
+  }
+ },
+ "SI128|Ro401–404|CRQ 6": {
+  "subs": {
+   "2": {
+    "ans": "Autosomal recessive — แต่ละครรภ์: <b>25% ปกติ</b> · <b>50% β-thal trait</b> · <b>25% homozygous β-thalassemia</b> (β-thal major/intermedia ขึ้นกับ β<sup>0</sup>/β<sup>+</sup>) → รับยีนธาลัสซีเมียอย่างน้อย 1 ข้าง = <b>75%</b> (พาหะ 50% + เป็นโรค 25%) → <b>คู่เสี่ยง</b> → genetic counseling + prenatal diagnosis"
+   }
+  }
+ },
+ "SI127|Ro417–420|16": {
+  "notes": "คำตอบของผู้จด: 16.1 Strongyloides stercoralis rhabditiform larva (ไฟล์สะกด stercolaris) · 16.2 Ivermectin · รูปต้นฉบับมีลูกศรแดงชี้ที่ตัวอ่อน (ชี้ spicule ที่หางของ free-living adult male ตามคำบรรยายภาพ CDC DPDx)",
+  "subs": {
+   "1": {
+    "ans": "<b><i>Strongyloides stercoralis</i></b> — เห็นสองระยะในภาพเดียว: (1) ตัวเล็กใส หางแหลม = <b>rhabditiform larva</b> (จุดจำ: buccal canal สั้น, genital primordium เด่นที่กลางตัว) · (2) ตัวใหญ่หางงอ มี <b>spicule</b> ใกล้ปลายหาง (ลูกศร) = <b>free-living adult male</b> · ตอบสั้นตามไฟล์: <i>S. stercoralis</i> rhabditiform larva"
+   }
+  }
+ },
+ "SI127|Ro417–420|14": {
+  "subs": {
+   "1": {
+    "ans": "Plain CXR PA upright · adequate inspiration/penetration · <b>well-defined round homogeneous opacity (~3 cm) ที่ right lower zone ด้านใน เหนือ right hemidiaphragm ใกล้ cardiophrenic angle</b> (ลูกศรชี้) · <b>ขอบหัวใจขวายังเห็นชัด</b> → น่าจะอยู่ right lower lobe มากกว่า middle lobe · ไม่เห็น cavity หรือ calcification ชัด · ปอดส่วนอื่นใส · ไม่มี pleural effusion · heart size และ mediastinum ปกติ · กระดูกปกติ",
+    "points": [
+     "ชนิดฟิล์ม/คุณภาพ (PA upright)",
+     "Well-defined round (solitary) opacity/mass",
+     "ตำแหน่ง right lower zone / เหนือกะบังลมขวา / paracardiac",
+     "ไม่มี cavity / calcification / effusion"
+    ],
+    "kw": [
+     [
+      "\\bpa\\b",
+      "upright",
+      "inspirat",
+      "penetrat",
+      "rotation"
+     ],
+     [
+      "round",
+      "mass",
+      "nodule",
+      "opacity",
+      "ก้อน",
+      "coin",
+      "well.?defin"
+     ],
+     [
+      "right lower",
+      "rll",
+      "paracardi",
+      "hil",
+      "heart border",
+      "ขวา"
+     ],
+     [
+      "cavit",
+      "calcif",
+      "effusion"
+     ]
+    ],
+    "crit": [
+     1,
+     2
+    ]
+   }
+  }
+ },
+ "SI130|Ro409–412|6": {
+  "subs": {
+   "2": {
+    "exp": "K สูงตอนแรกใน DKA แต่ total body K ต่ำ → ให้ insulin เมื่อ K ≥ 3.5 และเติม K เมื่อ K < 5.0–5.3 ตาม protocol (K 5.6 ตอนนี้ยังไม่ต้องเติม ติดตามทุก 2–4 ชม.) · BUN:Cr > 20 = prerenal"
+   },
+   "3": {
+    "exp": "DKA = glucose ≥ 200 หรือเคยเป็นเบาหวาน + ketonemia/ketonuria + pH < 7.3 และ/หรือ HCO3 < 18 + AG สูง · pH 7.20 = moderate แต่ HCO3 8 (&lt; 10) เข้าเกณฑ์ severe (consensus 2024) · สาเหตุกระตุ้น: infection (UTI/pneumonia), ขาดยา insulin, MI, stroke, ยา · Tx: IV fluid (NSS) → insulin infusion → K monitoring/replacement → รักษา UTI (ceftriaxone) + หา precipitant อื่น"
+   }
+  }
+ },
+ "SI133|Ro405–406|7": {
+  "subs": {
+   "1": {
+    "exp": "ซีด + เหลือง → นึก <b>hemolysis</b> · สเมียร์ AIHA: <b>warm-type</b> เห็น spherocyte/microspherocyte + polychromasia (เซลล์ใหม่) ส่วน <b>cold-type</b> เห็น <b>autoagglutination</b> เป็นกลุ่มก้อน (ไฟล์ OSCE_REF: anisocytosis 3–4+, poikilocytosis 1–2+) · polychromasia = reticulocyte ที่ไขกระดูกชดเชย · agglutination ต่างจาก rouleaux: agglutination เป็นกลุ่มไม่เป็นระเบียบ (grape-like) ไม่หายเมื่อเติม saline แต่ cold agglutinin คลายเมื่ออุ่นที่ 37 °C ส่วน rouleaux เรียงเหรียญและหายเมื่อเติม saline"
+   }
+  }
+ },
+ "SI128|Ro401–404|14": {
+  "subs": {
+   "2": {
+    "exp": "ยืนยัน ketone (serum β-hydroxybutyrate ≥ 3 mmol/L หรือ urine ketone) · รักษา (ADA consensus 2024): IV isotonic saline 500–1,000 mL/ชม. ใน 2–4 ชม.แรก · <b>regular insulin IV 0.1 U/kg/h หลังยืนยัน K ≥ 3.5</b> · เติม K เมื่อ K &lt; 5.0–5.5 · เติม dextrose เมื่อ glucose &lt; 250 · รักษา pyelonephritis (urine culture + ceftriaxone) · ไม่ต้องให้ bicarbonate เว้น pH &lt; 7.0"
+   }
+  }
+ },
+ "SI128|Ro401–404|CRQ 1": {
+  "subs": {
+   "2": {
+    "exp": "Isolated thrombocytopenia + PBS ปกติ = ITP เป็น diagnosis of exclusion · ASH 2011 และ International Consensus 2019 แนะนำตรวจ HIV, HCV ทุกราย · ITP: platelet &lt; 30,000 หรือมีเลือดออก → prednisolone 1 mg/kg หรือ dexamethasone 40 mg × 4 วัน"
+   }
+  }
+ },
+ "SI127|Ro413–416|19": {
+  "subs": {
+   "2": {
+    "exp": "Tx ตามแนวทางไทย (vivax): <b>chloroquine</b> 3 วัน (รวม 25 mg base/kg) + <b>primaquine</b> 0.25 mg base/kg/วัน × 14 วัน (radical cure กำจัด hypnozoite) — <b>ตรวจ G6PD ก่อนให้ primaquine</b> · ยืนยันชนิดด้วย thick/thin film โดยผู้เชี่ยวชาญหรือ PCR · ประเมิน severe malaria (ซึม ชัก, Hb &lt; 7, Cr &gt; 3, jaundice, hypoglycemia, shock, ARDS, parasitemia สูง)"
+   }
+  }
+ },
+ "SI127|Ro413–416|9": {
+  "subs": {
+   "1": {
+    "ans": "<b>Rate</b> ≈ 60–70/min · <b>Rhythm: normal sinus rhythm</b> · PR ปกติ · <b>QRS</b> แคบ/กว้างเล็กน้อย (&lt; 120 ms) · <b>Axis: left axis deviation (~ −45° ถึง −60°)</b> — I บวก, II/III/aVF เป็น rS ลบ, qR ใน aVL → <b>left anterior fascicular block (LAFB)</b> · <b>Voltage สูง</b>: S ลึกมากใน V1–V3, R สูงใน aVL (&gt; 11 mm) → เข้า <b>LVH voltage criteria</b> (Cornell: R aVL + S V3 &gt; 20 mm ในผู้หญิง) · <b>Repolarization abnormality</b>: ST depression + asymmetric T inversion ใน I, aVL, V5–V6 (<b>strain pattern</b>) · ST elevation ใน V1–V3 เป็น <b>discordant/secondary</b> ตาม S wave ลึก (ไม่ใช่ STEMI)"
+   }
+  }
+ },
+ "SI127|Ro413–416|20": {
+  "subs": {
+   "1": {
+    "ans": "Dorsoplantar view เท้าทั้งสองข้าง: <b>bilateral, asymmetric</b> · <b>well-defined punched-out juxta-articular/marginal erosions with sclerotic margins and overhanging edges</b> ('rat-bite') เด่นที่ <b>1st MTP joint ทั้งสองข้าง</b> และพบที่ IP/MTP อื่นบางข้อ · <b>soft tissue swelling/masses (tophi)</b> โดยเฉพาะด้าน medial ของ 1st MTP ขวา · <b>ข้ออื่น joint space ยังคงอยู่</b> แต่ 1st MTP ที่ถูกทำลายมากแคบลงแล้ว · <b>ไม่มี periarticular osteopenia</b> · มีการผิดรูปของนิ้ว (hallux valgus)"
+   }
+  }
+ },
+ "SI128|Ro409–412|2": {
+  "subs": {
+   "2": {
+    "ans": "<b>Acute coronary syndrome</b> (typical chest pain เริ่มขณะออกแรง พักแล้วไม่หาย นาน &gt; 20 นาที ร้าวแขนซ้าย/กราม + เหงื่อออก + risk factors หลายข้อ) — แยก STEMI/NSTEMI/unstable angina ด้วย 12-lead EKG ภายใน 10 นาที และ high-sensitivity troponin · Ddx: aortic dissection, pulmonary embolism, pericarditis",
+    "key": "ผู้จดเขียนคำตอบไว้ในไฟล์ (ดูข้อความในไฟล์) · เรียบเรียงและขยายโดย Claude"
+   },
+   "1": {
+    "key": "ผู้จดเขียนคำตอบไว้ในไฟล์ (ดูข้อความในไฟล์) · เรียบเรียงและขยายโดย Claude"
+   }
+  }
+ },
+ "SI128|Ro409–412|16": {
+  "subs": {
+   "2": {
+    "ans": "<b>Falciparum malaria (<i>Plasmodium falciparum</i>)</b> · ประเมิน severe malaria (ซึม/ชัก, parasitemia &gt; 10% ตาม WHO (บางแนวทางใช้ ≥ 5%), Hb &lt; 7, bilirubin สูง, AKI, hypoglycemia, acidosis, shock, pulmonary edema)",
+    "key": "ผู้จดเขียนคำตอบไว้ในไฟล์ (ดูข้อความในไฟล์) · เรียบเรียงและขยายโดย Claude"
+   },
+   "1": {
+    "key": "ผู้จดเขียนคำตอบไว้ในไฟล์ (ดูข้อความในไฟล์) · เรียบเรียงและขยายโดย Claude"
+   }
+  }
+ },
+ "SI129|Ro405–408|SEQ 9": {
+  "subs": {
+   "1": {
+    "ans": "<b>Bright red (beefy-red), moist, macerated erythematous patches/plaques</b> ในบริเวณ<b>ข้อพับ (intertriginous)</b> — ในรูปคือรอยพับคอเด็กเล็กและรอยพับผิวหนังลำตัว (ข้อสอบจริงตาม recall อยู่ที่รักแร้) ขอบไม่เรียบ มีขุยเล็กน้อย + <b>satellite papules/pustules</b> กระจายรอบขอบ",
+    "points": [
+     "Erythematous macerated patches / plaques",
+     "Satellite papules / pustules",
+     "Intertriginous distribution (skin folds: neck, axilla, trunk fold)"
+    ],
+    "kw": [
+     [
+      "erythemat",
+      "แดง",
+      "patch",
+      "plaque",
+      "ปื้น",
+      "macerat"
+     ],
+     [
+      "satellite",
+      "ดาวกระจาย",
+      "บริวาร"
+     ],
+     [
+      "intertrig",
+      "axilla",
+      "รักแร้",
+      "จั๊กแร้",
+      "ข้อพับ",
+      "skin fold",
+      "ซอก"
+     ]
+    ],
+    "crit": [
+     0,
+     1
+    ]
+   }
+  }
+ },
+ "SI129|Ro417–420|3": {
+  "subs": {
+   "1": {
+    "ans": "PA upright chest radiograph, adequate inspiration:<ul><li><b>Thick-walled cavity with an air-fluid level at the right upper lung zone</b> (right upper lobe) ขอบชัดรอบด้าน รูปกลม</li><li>Surrounding <b>alveolar infiltration (consolidation)</b> (ผู้จดจำว่าฟิล์มจริงมี <b>air bronchogram</b> และ silhouette sign ด้วย แต่ในภาพตัวอย่างนี้เห็นไม่ชัด)</li><li>Trachea อยู่กลาง ไม่มี pleural effusion ชัดเจน · หัวใจขนาดปกติ · ปอดซ้ายปกติ</li></ul>"
+   }
+  }
+ },
+ "SI127|Ro401–404|2": {
+  "subs": {
+   "1": {
+    "key": "ผู้จดเขียนคำตอบไว้ในไฟล์ (ดูข้อความในไฟล์) · เรียบเรียงและขยายโดย Claude"
+   },
+   "2": {
+    "key": "ผู้จดเขียนคำตอบไว้ในไฟล์ (ดูข้อความในไฟล์) · เรียบเรียงและขยายโดย Claude"
+   },
+   "3": {
+    "key": "ผู้จดเขียนคำตอบไว้ในไฟล์ (ดูข้อความในไฟล์) · เรียบเรียงและขยายโดย Claude"
+   }
+  }
+ },
+ "SI127|Ro401–404|3": {
+  "subs": {
+   "1": {
+    "key": "ผู้จดเขียนคำตอบไว้ในไฟล์ (ดูข้อความในไฟล์) · เรียบเรียงและขยายโดย Claude"
+   },
+   "2": {
+    "key": "ผู้จดเขียนคำตอบไว้ในไฟล์ (ดูข้อความในไฟล์) · เรียบเรียงและขยายโดย Claude"
+   },
+   "3": {
+    "key": "ผู้จดเขียนคำตอบไว้ในไฟล์ (ดูข้อความในไฟล์) · เรียบเรียงและขยายโดย Claude"
+   }
+  }
+ },
+ "SI127|Ro401–404|4": {
+  "subs": {
+   "1": {
+    "key": "ผู้จดเขียนคำตอบไว้ในไฟล์ (ดูข้อความในไฟล์) · เรียบเรียงและขยายโดย Claude"
+   },
+   "2": {
+    "key": "ผู้จดเขียนคำตอบไว้ในไฟล์ (ดูข้อความในไฟล์) · เรียบเรียงและขยายโดย Claude"
+   }
+  }
+ },
+ "SI127|Ro401–404|6": {
+  "subs": {
+   "2": {
+    "key": "ผู้จดเขียนคำตอบไว้ในไฟล์ (ดูข้อความในไฟล์) · เรียบเรียงและขยายโดย Claude"
+   }
+  }
+ },
+ "SI127|Ro401–404|11": {
+  "subs": {
+   "1": {
+    "key": "ผู้จดเขียนคำตอบไว้ในไฟล์ (ดูข้อความในไฟล์) · เรียบเรียงและขยายโดย Claude"
+   }
+  }
+ },
+ "SI127|Ro401–404|13": {
+  "subs": {
+   "1": {
+    "key": "ผู้จดเขียนคำตอบไว้ในไฟล์ (ดูข้อความในไฟล์) · เรียบเรียงและขยายโดย Claude"
+   },
+   "2": {
+    "key": "ผู้จดเขียนคำตอบไว้ในไฟล์ (ดูข้อความในไฟล์) · เรียบเรียงและขยายโดย Claude"
+   }
+  }
+ },
+ "SI127|Ro401–404|14": {
+  "subs": {
+   "1": {
+    "key": "ผู้จดเขียนคำตอบไว้ในไฟล์ (ดูข้อความในไฟล์) · เรียบเรียงและขยายโดย Claude"
+   },
+   "2": {
+    "key": "ผู้จดเขียนคำตอบไว้ในไฟล์ (ดูข้อความในไฟล์) · เรียบเรียงและขยายโดย Claude"
+   },
+   "3": {
+    "key": "ผู้จดเขียนคำตอบไว้ในไฟล์ (ดูข้อความในไฟล์) · เรียบเรียงและขยายโดย Claude"
+   }
+  }
+ },
+ "SI127|Ro401–404|16": {
+  "subs": {
+   "1": {
+    "key": "ผู้จดเขียนคำตอบไว้ในไฟล์ (ดูข้อความในไฟล์) · เรียบเรียงและขยายโดย Claude"
+   },
+   "2": {
+    "key": "ผู้จดเขียนคำตอบไว้ในไฟล์ (ดูข้อความในไฟล์) · เรียบเรียงและขยายโดย Claude"
+   }
+  }
+ },
+ "SI127|Ro401–404|17": {
+  "subs": {
+   "1": {
+    "key": "ผู้จดเขียนคำตอบไว้ในไฟล์ (ดูข้อความในไฟล์) · เรียบเรียงและขยายโดย Claude"
+   },
+   "2": {
+    "key": "ผู้จดเขียนคำตอบไว้ในไฟล์ (ดูข้อความในไฟล์) · เรียบเรียงและขยายโดย Claude"
+   }
+  }
+ },
+ "SI128|Ro409–412|1": {
+  "subs": {
+   "1": {
+    "key": "ผู้จดเขียนคำตอบไว้ในไฟล์ (ดูข้อความในไฟล์) · เรียบเรียงและขยายโดย Claude"
+   }
+  }
+ },
+ "SI128|Ro409–412|3": {
+  "subs": {
+   "1": {
+    "key": "ผู้จดเขียนคำตอบไว้ในไฟล์ (ดูข้อความในไฟล์) · เรียบเรียงและขยายโดย Claude"
+   },
+   "2": {
+    "key": "ผู้จดเขียนคำตอบไว้ในไฟล์ (ดูข้อความในไฟล์) · เรียบเรียงและขยายโดย Claude"
+   }
+  }
+ },
+ "SI128|Ro409–412|4": {
+  "subs": {
+   "1": {
+    "key": "ผู้จดเขียนคำตอบไว้ในไฟล์ (ดูข้อความในไฟล์) · เรียบเรียงและขยายโดย Claude"
+   }
+  }
+ },
+ "SI128|Ro409–412|4+": {
+  "subs": {
+   "1": {
+    "key": "ผู้จดเขียนคำตอบไว้ในไฟล์ (ดูข้อความในไฟล์) · เรียบเรียงและขยายโดย Claude"
+   },
+   "2": {
+    "key": "ผู้จดเขียนคำตอบไว้ในไฟล์ (ดูข้อความในไฟล์) · เรียบเรียงและขยายโดย Claude"
+   }
+  }
+ },
+ "SI128|Ro409–412|5": {
+  "subs": {
+   "1": {
+    "key": "ผู้จดเขียนคำตอบไว้ในไฟล์ (ดูข้อความในไฟล์) · เรียบเรียงและขยายโดย Claude"
+   },
+   "2": {
+    "key": "ผู้จดเขียนคำตอบไว้ในไฟล์ (ดูข้อความในไฟล์) · เรียบเรียงและขยายโดย Claude"
+   }
+  }
+ },
+ "SI128|Ro409–412|6": {
+  "subs": {
+   "1": {
+    "key": "ผู้จดเขียนคำตอบไว้ในไฟล์ (ดูข้อความในไฟล์) · เรียบเรียงและขยายโดย Claude"
+   },
+   "2": {
+    "key": "ผู้จดเขียนคำตอบไว้ในไฟล์ (ดูข้อความในไฟล์) · เรียบเรียงและขยายโดย Claude"
+   }
+  }
+ },
+ "SI128|Ro409–412|7": {
+  "subs": {
+   "1": {
+    "key": "ผู้จดเขียนคำตอบไว้ในไฟล์ (ดูข้อความในไฟล์) · เรียบเรียงและขยายโดย Claude"
+   },
+   "2": {
+    "key": "ผู้จดเขียนคำตอบไว้ในไฟล์ (ดูข้อความในไฟล์) · เรียบเรียงและขยายโดย Claude"
+   }
+  }
+ },
+ "SI128|Ro409–412|8": {
+  "subs": {
+   "1": {
+    "key": "ผู้จดเขียนคำตอบไว้ในไฟล์ (ดูข้อความในไฟล์) · เรียบเรียงและขยายโดย Claude"
+   },
+   "2": {
+    "key": "ผู้จดเขียนคำตอบไว้ในไฟล์ (ดูข้อความในไฟล์) · เรียบเรียงและขยายโดย Claude"
+   }
+  }
+ },
+ "SI128|Ro409–412|9": {
+  "subs": {
+   "1": {
+    "key": "ผู้จดเขียนคำตอบไว้ในไฟล์ (ดูข้อความในไฟล์) · เรียบเรียงและขยายโดย Claude"
+   },
+   "2": {
+    "key": "ผู้จดเขียนคำตอบไว้ในไฟล์ (ดูข้อความในไฟล์) · เรียบเรียงและขยายโดย Claude"
+   }
+  }
+ },
+ "SI128|Ro409–412|10": {
+  "subs": {
+   "1": {
+    "key": "ผู้จดเขียนคำตอบไว้ในไฟล์ (ดูข้อความในไฟล์) · เรียบเรียงและขยายโดย Claude"
+   },
+   "2": {
+    "key": "ผู้จดเขียนคำตอบไว้ในไฟล์ (ดูข้อความในไฟล์) · เรียบเรียงและขยายโดย Claude"
+   },
+   "3": {
+    "key": "ผู้จดเขียนคำตอบไว้ในไฟล์ (ดูข้อความในไฟล์) · เรียบเรียงและขยายโดย Claude"
+   }
+  }
+ },
+ "SI128|Ro409–412|11": {
+  "subs": {
+   "1": {
+    "key": "ผู้จดเขียนคำตอบไว้ในไฟล์ (ดูข้อความในไฟล์) · เรียบเรียงและขยายโดย Claude"
+   },
+   "2": {
+    "key": "ผู้จดเขียนคำตอบไว้ในไฟล์ (ดูข้อความในไฟล์) · เรียบเรียงและขยายโดย Claude"
+   }
+  }
+ },
+ "SI128|Ro409–412|12": {
+  "subs": {
+   "1": {
+    "key": "ผู้จดเขียนคำตอบไว้ในไฟล์ (ดูข้อความในไฟล์) · เรียบเรียงและขยายโดย Claude"
+   },
+   "2": {
+    "key": "ผู้จดเขียนคำตอบไว้ในไฟล์ (ดูข้อความในไฟล์) · เรียบเรียงและขยายโดย Claude"
+   },
+   "3": {
+    "key": "ผู้จดเขียนคำตอบไว้ในไฟล์ (ดูข้อความในไฟล์) · เรียบเรียงและขยายโดย Claude"
+   }
+  }
+ },
+ "SI128|Ro409–412|13": {
+  "subs": {
+   "1": {
+    "key": "ผู้จดเขียนคำตอบไว้ในไฟล์ (ดูข้อความในไฟล์) · เรียบเรียงและขยายโดย Claude"
+   },
+   "2": {
+    "key": "ผู้จดเขียนคำตอบไว้ในไฟล์ (ดูข้อความในไฟล์) · เรียบเรียงและขยายโดย Claude"
+   },
+   "3": {
+    "key": "ผู้จดเขียนคำตอบไว้ในไฟล์ (ดูข้อความในไฟล์) · เรียบเรียงและขยายโดย Claude"
+   }
+  }
+ },
+ "SI128|Ro409–412|14": {
+  "subs": {
+   "1": {
+    "key": "ผู้จดเขียนคำตอบไว้ในไฟล์ (ดูข้อความในไฟล์) · เรียบเรียงและขยายโดย Claude"
+   },
+   "2": {
+    "key": "ผู้จดเขียนคำตอบไว้ในไฟล์ (ดูข้อความในไฟล์) · เรียบเรียงและขยายโดย Claude"
+   }
+  }
+ },
+ "SI128|Ro409–412|15": {
+  "subs": {
+   "1": {
+    "key": "ผู้จดเขียนคำตอบไว้ในไฟล์ (ดูข้อความในไฟล์) · เรียบเรียงและขยายโดย Claude"
+   },
+   "2": {
+    "key": "ผู้จดเขียนคำตอบไว้ในไฟล์ (ดูข้อความในไฟล์) · เรียบเรียงและขยายโดย Claude"
+   },
+   "3": {
+    "key": "ผู้จดเขียนคำตอบไว้ในไฟล์ (ดูข้อความในไฟล์) · เรียบเรียงและขยายโดย Claude"
+   }
+  }
+ },
+ "SI128|Ro409–412|17": {
+  "subs": {
+   "1": {
+    "key": "ผู้จดเขียนคำตอบไว้ในไฟล์ (ดูข้อความในไฟล์) · เรียบเรียงและขยายโดย Claude"
+   },
+   "2": {
+    "key": "ผู้จดเขียนคำตอบไว้ในไฟล์ (ดูข้อความในไฟล์) · เรียบเรียงและขยายโดย Claude"
+   }
+  }
+ },
+ "SI128|Ro409–412|18": {
+  "subs": {
+   "1": {
+    "key": "ผู้จดเขียนคำตอบไว้ในไฟล์ (ดูข้อความในไฟล์) · เรียบเรียงและขยายโดย Claude"
+   },
+   "2": {
+    "key": "ผู้จดเขียนคำตอบไว้ในไฟล์ (ดูข้อความในไฟล์) · เรียบเรียงและขยายโดย Claude"
+   }
+  }
+ },
+ "SI129|Ro417–420|4": {
+  "subs": {
+   "2": {
+    "exp": "NSAIDs ยับยั้ง prostaglandin ที่ขยาย afferent arteriole (afferent ตีบ) + ACEI ลดผลของ angiotensin II ทำให้ efferent arteriole ขยาย → แรงดันกรองและ GFR ตก (ถ้ามียาขับปัสสาวะร่วม = \"triple whammy\") · NSAIDs ยังทำให้เกิด AIN และ hyperkalemia · KDIGO 2012: AKI = Cr เพิ่ม ≥ 0.3 mg/dL ใน 48 ชม. หรือ ≥ 1.5 เท่าใน 7 วัน หรือปัสสาวะ &lt; 0.5 mL/kg/h นาน 6 ชม."
+   }
+  }
+ },
+ "SI129|Ro405–408|SEQ 7": {
+  "subs": {
+   "3": {
+    "exp": "GOLD 2026 จัดกลุ่ม A (อาการน้อย ไม่มี exacerbation → bronchodilator ตัวเดียว), B (อาการมาก ไม่มี exacerbation → LABA+LAMA), E (exacerbation ปานกลางหรือรุนแรง ≥ 1 ครั้งใน 1 ปี → LABA+LAMA ± ICS ถ้า eos ≥ 300; ฉบับ 2025 ใช้ ≥ 2 ครั้ง หรือนอน รพ. ≥ 1 ครั้ง) · ห้ามใช้ ICS เดี่ยวใน COPD · ห้ามใช้ LABA เดี่ยวใน asthma"
+   }
+  }
+ }
+}

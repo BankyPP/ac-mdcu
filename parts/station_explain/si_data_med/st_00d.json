@@ -1,0 +1,205 @@
+{
+ "SI130|Ro409–412|22": {
+  "interp": "เสมหะของผู้ป่วยใส่เครื่องช่วยหายใจที่มี RLL pneumonia ถามเรียง 3 ขั้นคือ <b>ตัวอย่างใช้ได้ไหม</b> เชื้อหน้าตาอย่างไร และน่าจะเป็นอะไร คะแนนแรกมาจากตัวเลข <b>PMN &gt; 25 และ epithelial &lt; 10 ต่อ LPF</b>",
+  "why": "Squamous epithelial cell มาจากช่องปาก ถ้ามีมากแปลว่าได้น้ำลาย เชื้อที่เห็นจึงไม่ใช่ตัวก่อโรค ต้องผ่านเกณฑ์นี้ก่อนแปลผล ท่อช่วยหายใจทำให้เสมหะรอบ cuff รั่วลงปอดและเกิด <b>biofilm</b> ผู้ป่วยหนักยังถูกเชื้อแกรมลบครองช่องปากแทนเชื้อปกติภายในไม่กี่วัน จึงเจอ <b>gram-negative bacilli</b> บ่อย แต่กล้องบอกได้แค่สีกับรูปร่าง แยก Klebsiella กับ Pseudomonas ไม่ได้แน่ จึงต้องรอเพาะเชื้อและให้ยาคลุมตามเชื้อดื้อยาใน ward · ไฟล์ตอบ <b>\"adequate sputum, PMN&gt;25/LPF, epithelial cell&lt;10/LPF\"</b> และ \"เชื้ออะไรก็ได้ใน Enterobacteriaceae\"",
+  "wrong": [
+   "<b>S. pneumoniae</b> เป็นเชื้ออันดับหนึ่งของปอดอักเสบในชุมชน แต่เป็น gram-positive diplococci — จะถูกถ้าเป็นคนแข็งแรงมาจากบ้าน ไข้ 2 วัน ไอเสมหะสนิม และสเมียร์เห็น <b>GP lancet-shaped diplococci</b>",
+   "<b>S. aureus</b> ก่อ VAP ได้บ่อย โดยเฉพาะหลังไข้หวัดใหญ่หรือบาดเจ็บศีรษะ แต่เห็นเป็นกลุ่ม — จะถูกถ้าเสมหะจากท่อเป็น <b>GPC in clusters</b> ซึ่งต้องเติม vancomycin หรือ linezolid",
+   "<b>Haemophilus influenzae</b> ติดสีแดงเหมือนกัน แต่เป็น coccobacilli ตัวเล็กมาก — จะถูกถ้าเป็นคนไข้ <b>COPD กำเริบ</b> เพิ่งเข้าโรงพยาบาล เห็นแท่งสั้นจิ๋วกระจายท่ามกลาง PMN",
+   "ตอบว่า <b>colonization ไม่ต้องรักษา</b> เพราะเชื้อมาจากท่อ — จะถูกถ้าเป็นผู้ป่วยใส่ท่อที่เพาะเชื้อขึ้นแต่ <b>ไม่มีไข้ เสมหะไม่ข้น และ CXR ไม่มีเงาใหม่</b>"
+  ],
+  "trap": "ข้ามการประเมินคุณภาพแล้วตอบเชื้อเลย เสียทั้งข้อแรก · อีกจุดคือเหมา Pseudomonas เป็น Enterobacteriaceae — มันเป็น <b>non-fermenter</b> ให้เขียนแยกว่า <b>Enterobacteriaceae + Pseudomonas/Acinetobacter</b>",
+  "summary": [
+   "ลำดับ: <b>คุณภาพ → เซลล์ → สีและรูปร่างเชื้อ → ชื่อเชื้อที่เป็นไปได้ → รอ culture</b>",
+   "ใช้ได้เมื่อ <b>PMN &gt; 25 และ squamous &lt; 10 ต่อ LPF</b> · squamous &gt; 10 ให้เก็บใหม่",
+   "VAP = ปอดอักเสบหลังใส่ท่อ <b>≥ 48 ชั่วโมง</b> · HAP = หลังนอนโรงพยาบาล ≥ 48 ชั่วโมง",
+   "GNB อ้วนมีวงใส = <b>Klebsiella</b> · ผอมเรียว = Pseudomonas · แท่งสั้นคู่ = <b>Acinetobacter</b>",
+   "ยาเริ่ม: <b>antipseudomonal beta-lactam</b> ± กลุ่มที่สองถ้าเสี่ยงดื้อยา ± vancomycin คลุม MRSA",
+   "ไทยพบ <b>Acinetobacter ดื้อ carbapenem</b> บ่อย ต้องดู antibiogram อาจต้องใช้ colistin",
+   "ให้ยา <b>7 วัน</b> · ป้องกันด้วยหัวสูง 30–45° ปลุกประเมินถอดท่อทุกวัน และดูแลช่องปาก · ไม่ดีขึ้นใน 3 วันให้เพาะซ้ำ"
+  ],
+  "mnemonic": "<b>“25-10 ผ่านก่อน ค่อยอ่านเชื้อ”</b> แกรมลบแท่งใน ICU = K-E-P-A",
+  "guide": "IDSA/ATS Guidelines for HAP and VAP 2016; Harrison's 21st ed. (2022) บท Pneumonia (ventilator-associated)",
+  "opinion": "เห็นด้วยเรื่องคุณภาพและ GNB <b>ความมั่นใจสูง</b> · “เชื้ออะไรก็ได้ใน Enterobacteriaceae” แคบไป ควรเติม <b>Pseudomonas และ Acinetobacter</b> ที่พบมากใน VAP · <b>ไม่มีรูป</b> และชนิดสิ่งส่งตรวจ Claude เลือกเป็น endotracheal aspirate",
+  "variants": [
+   "VAP อาการคงที่ ผลเพาะเป็น ESBL-producing K. pneumoniae → <b>meropenem</b>",
+   "คนดื่มเหล้า เสมหะ currant jelly RUL ทึบ fissure โค้งลง → <b>Klebsiella pneumonia</b>",
+   "ใส่ท่อ 5 วัน อาการดีขึ้นหลังให้ยา 7 วัน เสมหะยังเพาะขึ้น → <b>หยุดยาได้</b> เป็น colonization",
+   "เก็บเสมหะได้ squamous 30/LPF PMN 5/LPF → <b>ปฏิเสธตัวอย่าง</b> เก็บซ้ำทาง ET suction"
+  ]
+ },
+ "SI130|Ro409–412|23": {
+  "interp": "หญิง 29 ปี ปัสสาวะเป็นเลือด ไฟล์ให้รายการซักยาวและเฉลย ddx เป็น <b>IgA nephropathy กับ post-infectious GN</b> คะแนนจึงอยู่ที่ถามจนแยก<b>ไตออกจากทางเดินปัสสาวะ</b> แล้วถามหาการติดเชื้อที่นำมาก่อน",
+  "why": "สีโคล่า ตลอดสาย ไม่มีลิ่ม บวกหนังตาบวมและปัสสาวะน้อย บอกว่าโกลเมอรูลัสอักเสบ เพราะ hemoglobin ถูกกรดในท่อไตเปลี่ยนเป็นสีน้ำตาล และ urokinase ใน tubule ทำให้<b>ไม่เกิดลิ่มเลือด</b> คำถามตัดสินคือ<b>เจ็บคอห่างกี่วัน</b> IgA nephropathy แสดงพร้อมการติดเชื้อภายใน 1–3 วัน เพราะ IgA ที่ผิดปกติเพิ่มทันที ส่วน post-streptococcal ต้องรอสร้าง immune complex <b>1–3 สัปดาห์</b> ถามผื่นและผมร่วงเพื่อหา lupus ในวัยเจริญพันธุ์ · ไฟล์จด <b>\"ถามต่อว่า glomerular/non-glomerular บวม ปัสสาวะเป็นฟอง ปัสสาวะออกลดลงมั้ย\"</b>",
+  "wrong": [
+   "ถาม<b>เรื่องแสบขัดกับนิ่วเท่านั้น</b> เพราะเป็นหญิงอายุน้อย — ที่ถูกคือถามต่อเสมอว่า <b>บวมตอนเช้า ปัสสาวะเป็นฟอง ออกน้อยลง ปวดหัวจากความดัน</b> เพราะหมวดนี้เป็นตัวพลิกคำตอบ",
+   "ถามว่า <b>“ช่วงนี้ไม่สบายไหม”</b> แล้วหยุดเมื่อตอบว่าไม่ — ที่ถูกคือถามย้อน <b>4–6 สัปดาห์ เจ็บคอหรือแผลที่ผิวหนัง</b> และนับว่าห่างกี่วันจึงมีปัสสาวะแดง",
+   "<b>ไม่ถามรอบเดือนและการตั้งครรภ์</b> ทั้งที่เป็นหญิงวัยเจริญพันธุ์ — ที่ถูกคือถามว่าเลือดมา<b>จากช่องคลอดหรือปัสสาวะ</b> ประจำเดือนครั้งสุดท้าย และยาคุม ก่อนสรุปว่าเป็น hematuria",
+   "ให้ ddx เป็น <b>UTI หรือนิ่ว</b> นำ ทั้งที่ไม่เจ็บและบวม — จะถูกถ้าเป็นหญิง 29 ปี <b>ปัสสาวะแสบบ่อย ปวดหัวหน่าว เลือดแดงสดปลายสาย</b> ไม่บวม และความดันปกติ"
+  ],
+  "trap": "ตอบ IgA nephropathy โดยไม่ดู<b>ระยะห่างจากเจ็บคอ</b> ถ้าห่าง 2 สัปดาห์ต้องยก <b>post-infectious GN ขึ้นก่อน</b> แล้วใช้ <b>C3 ต่ำ</b> ยืนยัน · อย่าลืมขอวัดความดันเป็นอย่างแรก",
+  "summary": [
+   "แกน: <b>สีโคล่า + ตลอดสาย + บวม/ความดันสูง/ปัสสาวะน้อย</b> = nephritic syndrome",
+   "IgA nephropathy: <b>1–3 วันหลังเจ็บคอ</b> เป็นซ้ำได้หลายครั้ง <b>C3 ปกติ</b> ยืนยันด้วย biopsy เห็น IgA ใน mesangium",
+   "PSGN: <b>1–3 สัปดาห์หลังคอ, 3–6 สัปดาห์หลังผิวหนัง</b> C3 ต่ำ กลับปกติใน 6–8 สัปดาห์",
+   "Lupus nephritis: <b>ผื่น ผมร่วง ปวดข้อ แผลในปาก</b> · C3 และ C4 ต่ำทั้งคู่ ส่ง ANA, anti-dsDNA",
+   "ตรวจ: <b>UA หา dysmorphic RBC/RBC cast</b> · UPCR, Cr, C3/C4, ASO, ultrasound ไต",
+   "Cr ขึ้นเร็วในไม่กี่วัน = <b>RPGN</b> ส่ง ANCA, anti-GBM และ biopsy ด่วน เริ่ม steroid ได้ก่อนผลออก",
+   "รักษาแรก: <b>จำกัดเกลือและน้ำ loop diuretic คุมความดัน</b> · IgAN โปรตีนรั่วให้ ACEI/ARB"
+  ],
+  "mnemonic": "<b>“IgA ทันที · Strep รอสัปดาห์”</b> แล้วดู C3 ว่าปกติหรือต่ำ",
+  "guide": "KDIGO Guideline for the Management of Glomerular Diseases 2021 และ IgAN/IgAV 2025; Harrison's 21st ed. (2022) บท Glomerular Diseases",
+  "opinion": "<b>เห็นด้วยกับคีย์ ความมั่นใจสูง</b> · ไฟล์ให้ถามผื่นและผมร่วงอยู่แล้วแต่ไม่ได้ใส่ <b>lupus nephritis</b> ใน ddx ควรเติม · บท SP รวมถึงเจ็บคอ 2 สัปดาห์ก่อน <b>Claude แต่ง</b> ห้องจริงอาจให้ 1–3 วันซึ่งจะเอนไป IgAN",
+  "variants": [
+   "ชาย 24 ปี ปัสสาวะโคล่าพร้อมเจ็บคอเป็นครั้งที่สาม C3 ปกติ → <b>IgA nephropathy</b> พิจารณา biopsy",
+   "หญิง 26 ปี ผื่นแก้ม C3/C4 ต่ำ UPCR 2.4 → <b>kidney biopsy</b> แบ่ง class ของ lupus nephritis",
+   "ไอเป็นเลือด Cr 1 → 6 ใน 10 วัน anti-GBM บวก → <b>plasmapheresis + steroid + cyclophosphamide</b>",
+   "พี่น้องหูหนวก ไตวาย เลือดในปัสสาวะแต่เด็ก → <b>Alport syndrome</b>"
+  ]
+ },
+ "SI130|Ro409–412|24": {
+  "interp": "สเมียร์ของหญิง 30 ปี อ่อนเพลียและท้องผูก จุดเด่นคือ RBC เรียงเป็น<b>เหรียญซ้อน (rouleaux)</b> ถามบรรยายสามสาย ddx และการตรวจ คีย์ขอมากกว่า MM คือรวม<b>อักเสบ ติดเชื้อเรื้อรัง lymphoma และมะเร็ง</b>",
+  "why": "ผิวเม็ดเลือดแดงมีประจุลบจึงผลักกัน โปรตีนก้อนใหญ่อย่าง immunoglobulin หรือ fibrinogen มาบังประจุ เซลล์จึงซ้อนกันด้านแบน ดังนั้น rouleaux บอกแค่ว่า<b>โปรตีนในเลือดสูง</b> ไม่ได้บอกว่ามาจากโคลนเดียว ESR จึงสูงด้วย ท้องผูกกับเพลียชวนนึก <b>hypercalcemia และซีดจาก myeloma</b> แต่อายุ 30 พบ MM น้อยมาก จึงต้องคิดโรคอักเสบหรือติดเชื้อเรื้อรังเคียงกัน ตัวแยกคือ <b>SPEP</b> ยอดแหลมคือ monoclonal ฐานกว้างคือ polyclonal แล้ว immunofixation บอกชนิด · ไฟล์ตอบ <b>\"NCNC, rouleaux formation\"</b> และ \"BM study, SPEP, immunofixation\"",
+  "wrong": [
+   "<b>RBC agglutination</b> จับกันเป็นก้อนไม่เป็นระเบียบ เกิดจาก cold antibody ไม่ใช่โปรตีนสูง — จะถูกถ้าเป็นคนที่<b>ปลายนิ้วเขียวเมื่อเย็น MCV สูงหลอก</b> และก้อนหายเมื่ออุ่นเลือด",
+   "<b>Artifact ที่บริเวณหนาของสเมียร์</b> ทุกคนมี RBC ซ้อนได้ — จะถูกถ้าเป็นภาพจากโคนสเมียร์ แล้วเลื่อนไป<b>บริเวณที่เซลล์เรียงชั้นเดียว</b>แล้วแยกกันดีทุกเซลล์",
+   "ตอบ <b>MM โรคเดียว</b> ทั้งที่อายุ 30 และคีย์ให้หลายโรค — จะถูกถ้าเป็นชาย 68 ปี <b>ปวดหลัง 3 เดือน Hb 8 Cr 3 Ca 12.5</b> และ SPEP มียอดแหลม 4 g/dL",
+   "<b>Hypothyroidism</b> อธิบายเพลียกับท้องผูกได้ดีในหญิงวัยนี้ แต่ไม่ทำให้เกิด rouleaux — จะถูกถ้าเป็นหญิงที่<b>ขี้หนาว น้ำหนักขึ้น TSH 60</b> และสเมียร์ไม่มีเซลล์ซ้อน"
+  ],
+  "trap": "ลืมบรรยาย <b>WBC และเกล็ดเลือด</b> เพราะตื่นเต้นกับ rouleaux ทั้งที่คีย์มีหมวดนี้ · ส่ง SPEP อย่างเดียวพลาด <b>light-chain myeloma</b> ได้ ต้องคู่กับ immunofixation และ serum free light chain",
+  "summary": [
+   "แกน: <b>rouleaux = globulin/fibrinogen สูง</b> ต้องอ่านในบริเวณบางของสเมียร์ ซ้อน ≥ 4 เซลล์",
+   "Monoclonal: <b>MM, Waldenström, MGUS</b> · polyclonal: ติดเชื้อเรื้อรัง SLE ตับแข็ง HIV",
+   "SPEP: <b>M-spike แหลม = โคลนเดียว</b> · ฐานกว้าง = polyclonal · immunofixation บอก IgG/IgA/kappa/lambda",
+   "MM วินิจฉัย: <b>clonal plasma cell ≥ 10% + CRAB หรือ SLiM</b> (≥ 60%, FLC ≥ 100, MRI &gt; 1 จุด)",
+   "CRAB: <b>Ca &gt; 11 mg/dL · Cr &gt; 2 mg/dL · Hb &lt; 10 g/dL · รอยโรคกระดูก ≥ 1 จุด</b>",
+   "ตรวจเสริม: <b>Ca, albumin, Cr, FLC, UPEP</b> · low-dose whole-body CT แทน skeletal survey",
+   "Hyperviscosity (ตามัว เลือดออก สับสน) พบบ่อยใน IgM → <b>plasmapheresis</b>"
+  ],
+  "mnemonic": "<b>“เหรียญซ้อน = โปรตีนล้น → SPEP ตัดสินว่าโคลนเดียวไหม”</b>",
+  "guide": "IMWG updated criteria for the diagnosis of multiple myeloma 2014; Harrison's 21st ed. (2022) บท Plasma Cell Disorders",
+  "opinion": "เห็นด้วยกับ ddx หลายโรค <b>ความมั่นใจสูง</b> · ไฟล์เขียน “-WBC” แล้วเว้นว่าง จึงใช้ <b>WBC ปกติ</b> ตาม Key PBS ใน OSCE_REF · <b>ไม่มีรูปในไฟล์</b> · ควรเติม FLC และ Ca และบอกว่า MM พบน้อยมากในวัย 30 จึงต้องหาโรคอักเสบด้วย",
+  "variants": [
+   "M-protein 1.2 g/dL plasma cell 4% ไม่มี CRAB → <b>MGUS</b> ติดตาม 6 เดือนแล้วปีละครั้ง",
+   "ตามัว เลือดกำเดา ต่อมน้ำเหลืองโต IgM 6 g/dL → <b>Waldenström</b> ทำ plasmapheresis",
+   "โปรตีนปัสสาวะ 5 g/วัน ลิ้นโต หัวใจหนา M-protein → <b>AL amyloidosis</b> ตรวจ Congo red",
+   "ไข้ 2 เดือน globulin 6 ฐานกว้าง anti-HIV บวก → <b>polyclonal gammopathy จาก HIV</b>"
+  ]
+ },
+ "SI130|Ro409–412|25": {
+  "interp": "ฟิล์มมือสองข้างของหญิง 50 ปี ให้บรรยายตามระบบแล้ววินิจฉัย สิ่งที่ไฟล์เห็นคือ<b>ช่องข้อ DIP แคบและ osteophyte</b> จึงเป็น OA hand แต่อาการปวดข้อมือสองข้างทำให้ต้อง<b>มองหา RA</b> ด้วย",
+  "why": "กระดูกอ่อนใน OA สึกจากแรงกดซ้ำ ช่องข้อจึงแคบ<b>เฉพาะจุดรับแรง</b> กระดูกตอบสนองด้วยการสร้างเพิ่ม เกิด osteophyte และ subchondral sclerosis ตำแหน่งในมือคือ <b>DIP, PIP และ 1st CMC</b> ส่วน RA เริ่มที่ synovium จึงกินขอบกระดูกที่ไม่มีกระดูกอ่อนคลุม เห็น <b>erosion และกระดูกบางรอบข้อ</b> ที่ MCP, PIP, ข้อมือ และมักเว้น DIP หลักจำคือ OA สร้างกระดูก RA ทำลายกระดูก osteopenia ทั่วไปในวัยนี้อธิบายได้จากหมดประจำเดือน · ไฟล์เขียน <b>\"narrowing joint space at both DIP · osteophyte at distal phalanges · generalized osteopenia\"</b> และ OA hand",
+  "wrong": [
+   "<b>Rheumatoid arthritis</b> ปวดข้อมือสองข้างพอดี แต่ฟิล์มไม่มี erosion ที่ MCP หรือข้อมือ — จะถูกถ้าเป็นหญิง 45 ปี <b>ฝืดเช้า 2 ชั่วโมง MCP บวมนุ่ม anti-CCP สูง</b> และเห็น marginal erosion",
+   "<b>Psoriatic arthritis</b> เป็นที่ DIP เหมือนกัน แต่มีทั้งกร่อนและสร้างกระดูก — จะถูกถ้าเป็นคนมี<b>เล็บเป็นหลุม นิ้วบวมทั้งนิ้ว</b> และฟิล์มเห็น pencil-in-cup",
+   "<b>CPPD arthropathy</b> ข้อแคบมี osteophyte แต่อยู่ที่ MCP 2–3 และข้อมือ — จะถูกถ้าเป็นหญิง 72 ปี เห็น<b>เส้นหินปูนใน TFCC</b> และ osteophyte รูปตะขอที่หัว metacarpal",
+   "<b>Gouty arthritis</b> กร่อนแบบขอบยื่นและช่องข้อยังดีจนระยะท้าย — จะถูกถ้าเป็นชาย 55 ปี ปวดเฉียบพลันเป็น ๆ หาย ๆ มี tophi และฟิล์มเห็น <b>erosion ขอบ overhanging edge</b>"
+  ],
+  "trap": "ตอบ RA ตามอาการปวดข้อมือโดยไม่ดูฟิล์ม หรือตอบ OA โดยไม่พูดถึง osteopenia — ให้เขียนสิ่งที่<b>ไม่มี</b>ด้วย คือ <b>ไม่มี erosion ไม่มี periarticular osteopenia ที่ MCP/ข้อมือ</b> เพื่อรับรองว่าไม่ใช่ RA",
+  "summary": [
+   "อ่านฟิล์มข้อแบบ ABCDS: <b>Alignment, Bone, Cartilage, Distribution, Soft tissue</b>",
+   "OA: <b>ช่องแคบไม่เท่ากัน osteophyte subchondral sclerosis/cyst</b> ไม่มี erosion ที่ขอบ",
+   "RA: <b>periarticular osteopenia, marginal erosion, ช่องแคบเท่ากัน</b> ulnar deviation",
+   "ตำแหน่ง: <b>DIP = OA, psoriatic · MCP/ข้อมือ = RA · MCP 2–3 = CPPD, hemochromatosis</b>",
+   "ปุ่มกระดูก: <b>Heberden = DIP · Bouchard = PIP</b> · 1st CMC ทำให้โคนนิ้วโป้งเหลี่ยม",
+   "แยกทางคลินิก: OA <b>ฝืดเช้า &lt; 30 นาที ปวดเมื่อใช้</b> · RA ฝืด &gt; 1 ชั่วโมง ดีขึ้นเมื่อขยับ",
+   "รักษา OA มือ: <b>สอนใช้มือ splint 1st CMC topical NSAID</b> ก่อนยากิน · ยากลุ่ม DMARD ไม่ช่วย"
+  ],
+  "mnemonic": "<b>“OA งอก · RA กร่อน”</b> ปลายนิ้ว (DIP) เป็นของ OA ข้อมือเป็นของ RA",
+  "guide": "EULAR recommendations for the management of hand osteoarthritis 2018; Harrison's 21st ed. (2022) บท Osteoarthritis และ Rheumatoid Arthritis",
+  "opinion": "รับ OA hand ตามไฟล์ <b>ความมั่นใจปานกลาง</b> · <b>ปวดข้อมือสองข้างและ osteopenia ไม่ใช่ภาพปกติของ OA มือ</b> จึงควรดู erosion ที่ข้อมือ/MCP และ chondrocalcinosis ก่อนสรุป · <b>ไม่มีรูปในไฟล์</b> ถ้าฟิล์มเด่นที่ DIP และไม่กร่อนให้ตอบ OA",
+  "variants": [
+   "หญิง 58 ปี ปวดโคนนิ้วโป้ง หมุนฝาขวดเจ็บ grind test บวก → <b>1st CMC OA</b> ให้ thumb splint",
+   "หญิง 40 ปี MCP/PIP บวม 8 ข้อ 3 เดือน anti-CCP สูง → เริ่ม <b>methotrexate</b> + folic acid",
+   "ปวดข้อโคนนิ้วโป้งด้านรัศมี Finkelstein บวก ฟิล์มปกติ → <b>de Quervain tenosynovitis</b>",
+   "ชาย 48 ปี MCP 2–3 เสื่อม ผิวคล้ำ เบาหวาน → <b>hemochromatosis</b> ส่ง ferritin, TSAT"
+  ]
+ },
+ "SI132|Ro403–404|1": {
+  "interp": "ภาพช่องปากเห็น tonsil โตแดงทั้งสองข้างมี <b>exudate สีขาวเหลืองเป็นหย่อม</b> ในหญิง 20 ปี ไข้ เจ็บคอ ไม่มีต่อมน้ำเหลืองโต ถามโรคและยา คำตอบคือ <b>bacterial (GAS) tonsillopharyngitis กับ amoxicillin</b>",
+  "why": "ในภาพ exudate อยู่ในร่องและผิว tonsil สองข้าง ลิ้นไก่อยู่กลาง จึงไม่ใช่ฝีรอบ tonsil GAS เกาะเยื่อบุด้วย M protein ดึง PMN มาเป็นหนองขาว โอกาสเป็น GAS ประเมินด้วย <b>Centor</b> ในข้อนี้ได้ไข้กับ exudate คือ 2 คะแนน ถ้าไม่ไอเป็น 3 ซึ่งควรทำ rapid test หรือเพาะเชื้อ เป้าหมายของยาไม่ใช่แค่หายเจ็บ แต่<b>กำจัดเชื้อเพื่อกัน rheumatic fever</b> จึงต้องครบ <b>10 วัน</b> และ GAS ยังไวต่อ penicillin ทุกสายพันธุ์ ไม่สร้าง beta-lactamase · ไฟล์ตอบ <b>\"Bacterial pharyngitis\"</b> และ \"Amoxicillin +- clavulinic acid\"",
+  "wrong": [
+   "<b>Infectious mononucleosis (EBV)</b> exudate หนาคล้ายกันมากและอายุนี้พบบ่อย — จะถูกถ้าเป็นนักศึกษาที่เพลียมาก 2 สัปดาห์ <b>ต่อมน้ำเหลืองหลังคอโต ม้ามโต</b> และ atypical lymphocyte &gt; 10%",
+   "<b>Viral pharyngitis</b> เป็นสาเหตุส่วนใหญ่ของเจ็บคอ แต่มักมีน้ำมูก ไอ เสียงแหบ — จะถูกถ้าเป็นคน<b>ไอ น้ำมูกใส ตาแดง คอแดงเล็กน้อย</b>ไม่มีหนอง ให้รักษาตามอาการ",
+   "<b>Diphtheria</b> เป็นแผ่นเทาติดแน่น ลามพ้น tonsil ลอกแล้วเลือดออก — จะถูกถ้าเป็นคนไม่ได้วัคซีน ไข้ต่ำแต่ดูป่วยหนัก <b>คอบวมแบบ bull neck</b> ต้องให้ antitoxin ทันที",
+   "<b>Peritonsillar abscess</b> เจ็บคอและมีหนองได้ แต่บวมข้างเดียว — จะถูกถ้าเป็นคน<b>อ้าปากไม่ขึ้น เสียงอู้อี้ ลิ้นไก่เบี้ยว</b>ไปฝั่งตรงข้าม ต้องเจาะหรือกรีดระบาย"
+  ],
+  "trap": "เขียน amoxicillin โดยไม่บอก<b>ระยะเวลา 10 วัน</b> หรือให้ยาทั้งที่สงสัย EBV จนเกิดผื่น · ภาพนี้ไม่มีต่อมน้ำเหลืองโต คะแนน Centor จึงไม่เต็ม ให้เขียนว่า <b>ยืนยันด้วย rapid antigen test</b>",
+  "summary": [
+   "แกน: <b>ไข้ + tonsillar exudate</b> ไม่มีไอ = สงสัย GAS · ยืนยันด้วย RADT หรือ throat culture",
+   "Centor: <b>ไข้, exudate, ต่อมหน้าคอเจ็บ, ไม่ไอ</b> ข้อละ 1 · อายุ 3–14 +1, ≥ 45 −1",
+   "0–1 ไม่ตรวจไม่ให้ยา · <b>2–3 ตรวจก่อน</b> · ≥ 4 ตรวจหรือเริ่มยาตามแนวทางในพื้นที่",
+   "ยา: <b>amoxicillin 500 mg วันละ 2 ครั้ง 10 วัน</b> หรือ penicillin V · หรือ benzathine 1.2 MU IM ครั้งเดียว",
+   "แพ้แบบไม่รุนแรงใช้ cephalexin · แพ้รุนแรงใช้ <b>azithromycin 5 วัน หรือ clindamycin 10 วัน</b>",
+   "แทรกซ้อนเป็นหนอง: <b>peritonsillar/retropharyngeal abscess</b> หูอักเสบ ไซนัส",
+   "แทรกซ้อนภายหลัง: <b>rheumatic fever (ยาป้องกันได้)</b> · PSGN (ยาป้องกันได้ไม่แน่ชัด)"
+  ],
+  "mnemonic": "<b>“ไข้ ขาว ไม่ไอ ต่อมหน้า”</b> = Centor 4 ข้อ แล้วยา 10 วัน",
+  "guide": "IDSA Guideline for Group A Streptococcal Pharyngitis 2012; Harrison's 21st ed. (2022) บท Streptococcal Infections",
+  "opinion": "เห็นด้วยว่าเป็นแบคทีเรีย <b>ความมั่นใจปานกลางถึงสูง</b> เพราะภาพ exudate แยก EBV ไม่ได้ขาด · ยาในไฟล์ใช้ได้ แต่ <b>clavulanic acid ไม่จำเป็น</b> GAS ไม่สร้าง beta-lactamase ตอบ amoxicillin หรือ penicillin V เดี่ยว 10 วันปลอดภัยที่สุด",
+  "variants": [
+   "ได้ amoxicillin 3 วัน ผื่นแดงทั้งตัว ม้ามโต → <b>EBV</b> หยุดยา งดกีฬาปะทะ 3–4 สัปดาห์",
+   "เด็ก 8 ปี ไข้ เจ็บคอ ผื่นสากทั่วตัว ลิ้นสตรอว์เบอร์รี → <b>scarlet fever</b> ให้ penicillin 10 วัน",
+   "เจ็บคอนำมา 3 สัปดาห์ ข้อบวมย้ายที่ murmur ใหม่ → <b>acute rheumatic fever</b>",
+   "หญิง 19 ปี เจ็บคอ 1 สัปดาห์ ไข้สูง ปวดข้างคอ ฝีในปอด → <b>Lemierre syndrome</b>"
+  ]
+ },
+ "SI132|Ro403–404|2": {
+  "interp": "EKG 12 lead เห็น <b>QRS แคบ สม่ำเสมอ เร็วราว 220 ครั้ง/นาที</b> ไม่เห็น P นำหน้า ในคนใจสั่น = PSVT ถามโรคกับการรักษา คะแนนรักษาอยู่ที่ <b>vagal maneuver แล้ว adenosine</b> และรู้ว่าเมื่อไรต้องช็อก",
+  "why": "ระยะ R–R ในภาพห่างเพียงกว่าหนึ่งช่องใหญ่เล็กน้อยและเท่ากันทุกจังหวะ จึงเร็วเกิน sinus ของคนพัก QRS แคบแปลว่าลง His–Purkinje ปกติ กลไกที่พบมากที่สุดคือ <b>AVNRT</b> ไฟฟ้าวนใน AV node สองทาง atrium กับ ventricle จึงถูกกระตุ้นเกือบพร้อมกัน P ซ่อนอยู่ใน QRS วงจร<b>ต้องผ่าน AV node</b> ทุกอย่างที่หน่วง node ชั่วครู่จึงหยุดมันได้ ทั้ง vagal และ <b>adenosine</b> ซึ่งหมดฤทธิ์ใน 10 วินาที จึงต้องฉีดเร็วแล้ว flush · ไฟล์ตอบ <b>\"PSVT\"</b> และ \"Adenosine, +- carotid massage\"",
+  "wrong": [
+   "<b>Sinus tachycardia</b> สม่ำเสมอและ QRS แคบเหมือนกัน แต่เห็น P ปกติและค่อย ๆ เร็วช้า — จะถูกถ้าเป็นคนไข้สูงหรือเสียเลือด <b>HR 130 มี P บวกใน II ทุกจังหวะ</b> ต้องแก้ที่ต้นเหตุ",
+   "<b>Atrial flutter 2:1</b> สม่ำเสมอเช่นกัน แต่มักคงที่ราว 150/นาที — จะถูกถ้าเป็นชาย 68 ปี HR 150 พอดี ให้ adenosine แล้ว<b>เห็นฟันเลื่อยโผล่ชัด</b>โดยจังหวะไม่หยุด",
+   "<b>Atrial fibrillation</b> ใจสั่นและ QRS แคบได้ แต่ R–R ต้องไม่เท่ากัน — จะถูกถ้าเป็นผู้ป่วย mitral stenosis ที่ชีพจร<b>ไม่สม่ำเสมอไร้แบบแผน</b> และเส้นฐานสั่น",
+   "<b>Ventricular tachycardia</b> เร็วและสม่ำเสมอ แต่ QRS กว้าง ≥ 0.12 วินาที — จะถูกถ้าเป็นคนเคยเป็น MI ที่ EKG เห็น <b>QRS กว้างกับ AV dissociation</b> ให้รักษาเป็น VT ไว้ก่อน"
+  ],
+  "trap": "เขียน adenosine ทันทีโดยไม่ประเมิน <b>stable หรือ unstable</b> และไม่เขียนวิธีฉีด — ให้ระบุ <b>6 mg IV push ที่ข้อพับแขน ตามด้วย NSS 20 mL ยกแขนสูง</b> · ฟัง carotid bruit ก่อนนวดคอเสมอ",
+  "summary": [
+   "แกน: <b>regular + narrow + ไม่เห็น P + 150–250/นาที</b> = PSVT · เริ่มและหยุดทันทีทันใด",
+   "กลไก: <b>AVNRT พบบ่อยสุด</b> pseudo-R′ ใน V1 · AVRT เห็น retrograde P หลัง QRS",
+   "Stable ขั้น 1: <b>modified Valsalva</b> เป่า 15 วินาทีแล้วนอนราบยกขา 45° ได้ผลราว 40%",
+   "Stable ขั้น 2: <b>adenosine 6 mg → 12 mg</b> ห่าง 1–2 นาที · ตำราเดิมให้ 12 mg ซ้ำได้อีกครั้ง",
+   "ไม่หายหรือใช้ไม่ได้: <b>verapamil/diltiazem หรือ beta-blocker IV</b> · เลี่ยงใน HFrEF",
+   "Unstable (ความดันตก ซึม เจ็บอก น้ำท่วมปอด): <b>synchronized cardioversion 50–100 J</b>",
+   "ระยะยาว: เป็นบ่อยส่ง <b>catheter ablation</b> หายขาดเกิน 95% · ลดคาเฟอีนและแอลกอฮอล์ สอน Valsalva ทำเองที่บ้าน"
+  ],
+  "mnemonic": "<b>“เป่า–ยกขา–หก–สิบสอง”</b> ถ้าความดันตกข้ามไปช็อกแบบ sync",
+  "guide": "AHA ACLS Adult Tachycardia With a Pulse Algorithm 2020; ACC/AHA/HRS Guideline for Supraventricular Tachycardia 2015; ESC SVT 2019",
+  "opinion": "<b>เห็นด้วยกับคีย์ ความมั่นใจสูง</b> ภาพตรงกับ PSVT · ปรับลำดับเป็น <b>vagal ก่อน adenosine</b> และ modified Valsalva ได้ผลดีกว่าแบบเดิม · นวด carotid ห้ามทำเมื่อมี bruit หรือเคย stroke · เตือนผู้ป่วยว่าจะแน่นหน้าอกชั่วครู่หลังฉีด",
+  "variants": [
+   "หลังหาย EKG มี PR สั้นกับ delta wave → <b>WPW</b> ส่ง electrophysiology ทำ ablation",
+   "หอบหืดกำลังกำเริบ wheeze ทั่วปอด เป็น PSVT → เลี่ยง adenosine ใช้ <b>diltiazem IV</b>",
+   "หญิงตั้งครรภ์ 24 สัปดาห์ PSVT ความดันดี → <b>vagal แล้ว adenosine</b> ใช้ได้ปลอดภัย",
+   "ทารก 2 เดือน ไม่ดูดนม HR 260 QRS แคบ → <b>ประคบน้ำแข็งที่หน้า</b> แล้ว adenosine 0.1 mg/kg"
+  ]
+ },
+ "SI132|Ro403–404|3": {
+  "interp": "ฟิล์มท้องของคนที่เคยผ่าไส้ติ่งและทำ TACE มาด้วยท้องอืด เสียงลำไส้แหลม ต้องเห็นสองอย่างคือ <b>small bowel dilatation</b> กับ<b>เงาทึบที่ RUQ</b> แล้วโยงแต่ละอย่างเข้ากับประวัติของมัน",
+  "why": "ผ่าตัดช่องท้องแม้แค่ไส้ติ่งก็เกิด<b>พังผืดรัดลำไส้เล็ก</b> ลมและน้ำค้างเหนือจุดตัน ลำไส้โป่งเกิน 3 cm บีบแรงเพื่อเอาชนะจึงได้เสียงแหลม ท่ายืนเห็นระดับน้ำไม่เท่ากันเป็นขั้นบันได รอยพับที่<b>พาดเต็มความกว้าง</b>คือ valvulae conniventes ของลำไส้เล็ก ส่วนเงาทึบที่ RUQ ไม่ใช่นิ่วเสมอไป TACE ฉีดยาเคมีผสม <b>lipiodol ซึ่งเป็นน้ำมันไอโอดีน</b> ค้างในก้อน HCC ได้หลายเดือน จึงเป็นร่องรอยการรักษา · ไฟล์ตอบ <b>\"Small bowel dilatation & Calcification at RUQ\"</b> ส่วนโรคไฟล์ไม่มีเฉลย",
+  "wrong": [
+   "<b>Gallstone ileus</b> ลำไส้เล็กอุดตันและมีเงาทึบเหมือนกัน แต่ต้องมีลมในท่อน้ำดี — จะถูกถ้าเป็นหญิง 78 ปี เคยปวดถุงน้ำดี ฟิล์มเห็น <b>pneumobilia + นิ่วที่ RLQ + ลำไส้โป่ง</b>",
+   "<b>Paralytic ileus</b> โป่งทั้งลำไส้เล็กและใหญ่ เสียงลำไส้เงียบ — จะถูกถ้าเป็นคนหลังผ่าตัดใหญ่ 2 วัน <b>K 2.8 ท้องอืดไม่ปวดบิด</b> และเห็นลมตลอดจนถึง rectum",
+   "<b>Large bowel obstruction</b> ลมอยู่รอบนอก รอยพับ haustra ไม่พาดเต็ม — จะถูกถ้าเป็นชาย 70 ปี <b>ท้องผูกสลับถ่ายเหลว ผอมลง</b> ฟิล์มเห็นลำไส้ใหญ่โป่งเกิน 6 cm",
+   "<b>Calcified gallstone/นิ่วไต</b> เป็นเงาทึบ RUQ ได้ แต่ไม่เชื่อมกับประวัติ TACE — จะถูกถ้าเป็นหญิง 45 ปี ปวดจุกหลังมื้อมันและ ultrasound พบ<b>นิ่วมี acoustic shadow</b>"
+  ],
+  "trap": "บอกแต่ “ลำไส้อุดตัน” แล้วไม่พูดถึง RUQ ทั้งที่<b>ประวัติ TACE คือคำใบ้</b> · อีกจุดคือไม่ประเมิน <b>strangulation</b>: ปวดตลอด ไข้ หัวใจเต้นเร็ว ท้องแข็ง lactate สูง ซึ่งเปลี่ยนเป็นผ่าตัดด่วน",
+  "summary": [
+   "SBO บนฟิล์ม: <b>ลำไส้กลางท้อง &gt; 3 cm, air-fluid หลายระดับ, ลมใน colon น้อย</b>",
+   "กฎ 3-6-9: <b>ลำไส้เล็ก 3 · ลำไส้ใหญ่ 6 · cecum 9 cm</b> เกินนี้ถือว่าโป่ง",
+   "สาเหตุ: <b>พังผืด (อันดับ 1) → hernia → มะเร็ง</b> ในคนเป็น HCC ให้นึกถึงก้อนที่เยื่อบุช่องท้องด้วย",
+   "RUQ ทึบหลัง TACE = <b>lipiodol</b> · อื่น ๆ: นิ่วถุงน้ำดี นิ่วไต porcelain gallbladder",
+   "รักษาแรก: <b>NPO, NG, IV fluid, แก้ K, Foley</b> · CT ให้ contrast ดูจุดตันและการขาดเลือด",
+   "พังผืดไม่มีสัญญาณอันตราย: <b>water-soluble contrast</b> ถึง colon ใน 24 ชั่วโมงแปลว่ามักหายเอง",
+   "ผ่าตัดเมื่อ <b>strangulation, closed loop หรือไม่ดีขึ้นใน 72 ชั่วโมง</b> · ระวังตับแข็งร่วม"
+  ],
+  "mnemonic": "<b>“เล็กพาดเต็ม ใหญ่พาดครึ่ง”</b> · TACE ทิ้งเงาขาวไว้ที่ตับ",
+  "guide": "WSES Bologna guidelines for adhesive small bowel obstruction 2017 (ปรับปรุง); Sabiston Textbook of Surgery 21st ed. (2022)",
+  "opinion": "เห็นด้วยกับสิ่งที่ไฟล์เห็น <b>ความมั่นใจปานกลางถึงสูง</b> · ไฟล์เรียก calcification แต่เงานั้นน่าจะเป็น <b>lipiodol จาก TACE</b> · <b>ไม่มีรูปในไฟล์</b> (คนจดหาไม่ได้) และโรค adhesive SBO <b>Claude เติมเอง</b> จึงควรเขียนว่า most likely",
+  "variants": [
+   "หญิง 70 ปี SBO ไม่เคยผ่าตัด มีก้อนใต้ขาหนีบเจ็บ → <b>strangulated femoral hernia</b> ผ่าด่วน",
+   "หลัง TACE 2 วัน ไข้ต่ำ ปวด RUQ AST สูง → <b>post-embolization syndrome</b> ประคับประคอง",
+   "หลัง TACE 2 สัปดาห์ ไข้สูงหนาวสั่น CT เห็นแก๊สในก้อน → <b>liver abscess</b> ระบาย + ยา",
+   "SBO กลืน contrast 24 ชั่วโมงไม่ถึง colon ปวดเพิ่ม → <b>exploratory surgery</b>"
+  ]
+ }
+}

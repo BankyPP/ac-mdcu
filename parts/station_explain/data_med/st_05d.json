@@ -1,0 +1,205 @@
+{
+ "MEQ:MDCU78|RoC|2": {
+  "interp": "ไฟล์ 78C บอกว่าซ้ำ 77A ข้อ 1: หญิงแม่บ้าน 55 ปี ปวดลิ้นปี่ amylase 695, lipase 954 US พบ <b>นิ่วหลายเม็ด CBD ไม่ขยาย</b> ส่วนที่แยกคนเก่งคือ <b>คิดคะแนนความรุนแรงจากค่าที่ให้</b> และวางแผนป้องกันเป็นซ้ำ",
+  "why": "ค่าแล็บถูกให้มาเพื่อให้คำนวณ ไม่ใช่ลอก BUN 30 เกิน 25 ได้หนึ่งแต้ม ส่วนสติดี อายุ 55 CXR ปกติ และ SIRS 0 ข้อ (PR 80, RR 16, WBC 5,500) ได้ศูนย์ รวม <b>BISAP 1</b> เสี่ยงตายต่ำกว่า 1% ไม่มีอวัยวะล้มเหลวจึงเป็น <b>mild ตาม Revised Atlanta</b> แต่ BUN สูงขณะ Cr 0.4 คือขาดน้ำ แก้ด้วย LR แล้วเจาะซ้ำ SGPT 20 ปกติไม่ได้ลบล้างนิ่ว เพราะ ALT สูงจำเพาะแต่ไม่ไว ถุงน้ำดีที่ยังอยู่จะปล่อยนิ่วเม็ดใหม่ จึงต้อง<b>ตัดในรอบนอนนี้</b> · ลายมือที่ติดมากับไฟล์ 77A คิดว่า <b>\"SIRS ✗ · Age&gt;60 ✗ · Pleural eff. ✗\"</b>",
+  "wrong": [
+   "<b>Biliary colic</b> มีนิ่วและปวดหลังอาหารมันเหมือนกัน แต่หายเองใน 1–6 ชั่วโมงและเอนไซม์ปกติ — จะถูกถ้าปวด 2 ชั่วโมงแล้วหาย <b>lipase 40</b> นัดผ่าแบบไม่ฉุกเฉิน",
+   "<b>Alcoholic pancreatitis</b> อาการเหมือนกันทุกอย่าง ต่างที่ประวัติ — จะถูกถ้าเป็นชาย 38 ปี <b>ดื่มวันละขวด</b> US ไม่มีนิ่ว ซึ่งต้องกัน withdrawal และเลิกดื่ม ไม่ใช่ตัดถุงน้ำดี",
+   "<b>จัดเป็น severe เพราะ lipase สูงมาก</b> ผิดหลัก ระดับเอนไซม์ไม่สะท้อนความรุนแรง — จะถูกถ้ามี <b>Cr 2.4 หรือ PaO₂/FiO₂ &lt;300 นานเกิน 48 ชั่วโมง</b>",
+   "<b>ทำ ERCP เพราะเห็นนิ่วในถุงน้ำดี</b> นิ่วในถุงไม่ใช่ข้อบ่งชี้ — จะถูกถ้า<b>มี cholangitis</b> หรือ MRCP พบนิ่วค้างใน CBD และ bilirubin เพิ่มขึ้น"
+  ],
+  "trap": "วางแผนตรวจแล้วลืม <b>EKG</b> กับ <b>TG/calcium</b> — ปวดลิ้นปี่ในหญิง 55 ปีต้องตัด inferior MI ก่อน และแม้เจอนิ่วแล้วก็ยังต้องเช็กสาเหตุร่วม ส่วน <b>CT ไม่ใช่บรรทัดแรก</b>",
+  "summary": [
+   "ชุดตรวจแรกรับ: <b>lipase, LFT, US, BUN/Cr, Hct, TG, Ca, SpO₂, CXR, EKG</b>",
+   "SIRS ≥2 ข้อ: <b>T &gt;38/&lt;36, HR &gt;90, RR &gt;20, WBC &gt;12,000/&lt;4,000</b> · อยู่นานกว่า 48 ชั่วโมงเสี่ยง OF",
+   "Organ failure ตาม modified Marshall ≥2 ใน <b>ปอด ไต หรือไหลเวียน</b> ประเมินแรกรับและที่ 48 ชั่วโมง",
+   "BUN หรือ Hct <b>เพิ่มขึ้นใน 24 ชั่วโมง</b> = สารน้ำไม่พอหรือโรคกำลังแรงขึ้น ให้ตรวจซ้ำเสมอ",
+   "WATERFALL 2022: น้ำแบบ aggressive ทำให้ <b>fluid overload</b> มากขึ้นโดยไม่ลดความรุนแรง",
+   "ปวดมากให้ <b>opioid ได้</b> · เริ่มอาหารไขมันต่ำเมื่อหิวและไม่อาเจียน ไม่รอ lipase ปกติ",
+   "PONCHO 2015: ผ่าก่อนกลับบ้าน<b>ลดเหตุซ้ำจากนิ่ว</b>ได้ชัด · ผ่าไม่ไหวใช้ <b>ERCP + sphincterotomy</b>"
+  ],
+  "mnemonic": "<b>BISAP</b> = <b>B</b>UN 25 · <b>I</b>mpaired สติ · <b>S</b>IRS · <b>A</b>ge 60 · <b>P</b>leural effusion",
+  "guide": "ACG Guideline: Management of Acute Pancreatitis 2024; AGA Guideline on Initial Management of Acute Pancreatitis 2018",
+  "opinion": "<b>เห็นด้วยกับ BISAP 1 ความมั่นใจสูง</b> คำนวณซ้ำได้ตรงกัน · ไฟล์ 78C เขียนแค่ \"ซ้ำ AC 77A ข้อ 1\" ไม่ได้ยืนยันว่าเหมือนทั้งหมด และไม่มีเฉลย จึง<b>ใช้โจทย์ปี 77 ทั้งข้อ</b> ตอนสอบให้เช็กตัวเลขใหม่",
+  "variants": [
+   "ตับอ่อนอักเสบจากนิ่ว วันที่ 2 bilirubin เพิ่มจาก 1.5 เป็น 4.8 ไม่มีไข้ → <b>MRCP/EUS</b> ก่อน ERCP",
+   "Necrotizing pancreatitis จากนิ่ว มี collection → <b>เลื่อนตัดถุงน้ำดี ≥6 สัปดาห์</b>",
+   "หลัง ERCP 6 ชั่วโมง ปวดลิ้นปี่ lipase 1,800 → <b>post-ERCP pancreatitis</b> ให้ LR",
+   "RR 32 PaO₂/FiO₂ 180 นาน 3 วัน → <b>severe pancreatitis</b> ย้าย ICU"
+  ]
+ },
+ "MEQ:MDCU77|RoC|1": {
+  "interp": "หญิงเหนื่อยเฉียบพลัน มี orthopnea และ PND คล้ายหัวใจวาย แต่<b>นอนตะแคงขวาแล้วแย่ลง</b> เคยผ่า CA เต้านมซ้าย ปอดซ้ายเสียงลด = <b>left MPE + lung metastases</b> ถามประวัติ โรค 5 การตรวจ อ่าน CXR และรักษา",
+  "why": "คำใบ้คือ <b>trepopnea</b> เมื่อตะแคงขวา ปอดขวาที่ดีอยู่ล่างและถูกน้ำกับ mediastinum กดทับ จึงเหนื่อย พอตะแคงซ้ายเอาข้างที่มีน้ำลงล่าง ปอดดีขยายได้เต็มที่ แปลว่า<b>โรคอยู่ข้างซ้าย</b> หัวใจล้มเหลวมักกลับกันคือชอบตะแคงขวา น้ำปริมาณมากก็ทำ orthopnea ได้เอง ฟิล์มที่หัวใจขนาดปกติ ทึบครึ่งล่างข้างเดียว และก้อนหลายขนาดสองปอด คือเยื่อหุ้มปอดกับ<b>แพร่ทางเลือด</b> จึงต้องได้ชิ้นเนื้อใหม่ตรวจ ER/PR/HER2 เพราะเปลี่ยนจากก้อนแรกได้ · ผู้จดเขียน <b>\"คล้าย HF เยอะเลย แต่มี Trepopnea\"</b> ไม่มีเฉลย",
+  "wrong": [
+   "<b>Acute decompensated heart failure</b> orthopnea/PND ชวนให้คิด — จะถูกถ้าหัวใจโต JVP สูง ขาบวม <b>น้ำสองข้าง</b> และ<b>ชอบนอนตะแคงขวา</b> ดีขึ้นหลัง furosemide",
+   "<b>Malignant pericardial effusion</b> มะเร็งเต้านมทำได้และนอนราบไม่ได้เหมือนกัน — จะถูกถ้า <b>เสียงหัวใจเบา pulsus paradoxus</b> ฟิล์มหัวใจโตเป็นขวดน้ำ จึงต้องทำ echo ทุกราย",
+   "<b>Septic pulmonary emboli</b> ก้อนหลายเม็ดสองปอดเหมือนกัน แต่ต้องมีไข้และโพรง — จะถูกถ้าเป็นผู้ฉีดยาเสพติด <b>hemoculture ขึ้น S. aureus</b> และมี tricuspid vegetation",
+   "<b>Lung collapse จากก้อนอุดหลอดลม</b> เสียงหายใจลดข้างเดียวเหมือนกัน — จะถูกถ้า <b>trachea ถูกดึงเข้าหา</b>ข้างที่ทึบ ช่องซี่โครงแคบ และ US ไม่เห็นน้ำ"
+  ],
+  "trap": "เห็น orthopnea + PND แล้วสั่ง diuretic — หยุดถามก่อนว่า<b>ตะแคงข้างไหนสบาย</b> และดูว่าน้ำข้างเดียวหรือสองข้าง แล้วเขียนหลักฐานครบ 3 ชิ้น คือ <b>มะเร็งเดิม + trepopnea + เสียงลดข้างซ้าย</b>",
+  "summary": [
+   "<b>Trepopnea</b>: น้ำมากข้างเดียว → สบายเมื่อนอนทับข้างที่มีน้ำ · DCM/HF → สบายเมื่อตะแคงขวา",
+   "Platypnea = เหนื่อยเมื่อลุกนั่ง คิดถึง <b>hepatopulmonary syndrome, PFO</b> ที่มี shunt",
+   "ก้อนกลมหลายขนาดสองปอด = <b>hematogenous metastasis</b> · cannonball: RCC, choriocarcinoma, sarcoma, เต้านม",
+   "ตรวจ 5 อย่าง: <b>CXR, US chest, thoracentesis + Light, cytology, echo</b> แล้ว CT staging",
+   "ชิ้นเนื้อรอยโรคที่กลับมาเปลี่ยน receptor ได้ <b>10–30%</b> จึงตรวจซ้ำก่อนเลือกยา",
+   "ระบายครั้งละ ≤1–1.5 L → ปอดขยาย <b>talc หรือ IPC</b> · trapped lung ใช้ IPC",
+   "HR+ กลับเป็นซ้ำได้หลัง 5 ปี · <b>visceral crisis</b> จึงเริ่ม chemotherapy แทน endocrine"
+  ],
+  "mnemonic": "<b>\"นอนทับน้ำแล้วสบาย\"</b> = น้ำอยู่ข้างที่ชอบนอนทับ",
+  "guide": "British Thoracic Society Guideline for Pleural Disease 2023; ESMO Clinical Practice Guideline: Metastatic Breast Cancer 2021",
+  "opinion": "<b>ความมั่นใจสูง</b>เรื่อง MPE จากมะเร็งเต้านม เพราะประวัติและฟิล์มชี้ทางเดียวกัน · ไฟล์ไม่มีเฉลยและไม่มีรูป อ่านตามคำผู้จด จำนวนวันผู้จดไม่แน่ใจ (2 วัน??) · ท่าที่สบายเป็น<b>แนวโน้ม ไม่ใช่กฎ</b>",
+  "variants": [
+   "ชาย dilated cardiomyopathy ตะแคงซ้ายแล้วเหนื่อย → <b>trepopnea จาก HF</b> ปรับ diuretic",
+   "หญิงมะเร็งปอด JVP สูง BP 84/60 เสียงหัวใจเบา → <b>echo แล้ว pericardiocentesis</b>",
+   "หญิงมะเร็งเต้านม HER2 บวกที่ก้อนใหม่ แต่ก้อนเดิมลบ → เลือก <b>trastuzumab-based therapy</b> ตามผลใหม่",
+   "MPE คาดอยู่ได้ไม่ถึงเดือน นอนติดเตียง → <b>เจาะระบายซ้ำตามอาการ + opioid</b>"
+  ]
+ },
+ "MEQ:MDCU77|RoC|2": {
+  "interp": "ชาย 20 ปีแข็งแรง หอบ 1 วัน แต่ปอดและหัวใจปกติ มี<b>หายใจลึกเร็ว ปากแห้ง JVP แบน</b> ต่อมาดื่มน้ำมากและ DTX High = <b>DKA รายใหม่</b> ถามประวัติ + Dx การตรวจอย่างเดียว การรักษา และคำแนะนำกลับบ้าน",
+  "why": "ปอดปกติแต่หายใจลึกหมายถึงร่างกายกำลัง<b>ไล่ CO₂ ชดเชยกรด</b> (Kussmaul) ส่วนปากแห้งและ JVP แบนคือน้ำหายไปกับ osmotic diuresis ขาด insulin ทำให้ไขมันสลายเป็น ketone ลำดับการรักษาจึงมีเหตุผล น้ำมาก่อนเพราะช่วยไตขับน้ำตาล <b>รู้ค่า K ก่อน insulin</b> เพราะ insulin ดัน K เข้าเซลล์จนหัวใจหยุดได้ และเมื่อน้ำตาลต่ำกว่า 250 ต้อง<b>เติม dextrose แทนการหยุด insulin</b> เพราะ ketone ยังไม่หมด เหตุที่เป็นซ้ำคือหยุด insulin ตอนป่วย จึงต้องสอน sick day · ไฟล์ไม่มีเฉลย โจทย์ให้เลือกตรวจ <b>\"ได้แค่ 1 อย่างเพื่อวินิจฉัยและรักษา\"</b>",
+  "wrong": [
+   "<b>Methanol/salicylate poisoning</b> หอบลึกและกรด AG สูงเหมือนกัน — จะถูกถ้า <b>DTX ปกติ</b> ดื่มเหล้าเถื่อนแล้วตามัว osmolar gap สูง หรือหูอื้อหลังกิน aspirin",
+   "<b>Hyperventilation syndrome</b> หายใจเร็วในคนหนุ่มเหมือนกัน แต่ไม่ขาดน้ำและเลือดเป็นด่าง — จะถูกถ้าชามือจีบ <b>pH 7.52 HCO₃ ปกติ</b> หลังทะเลาะกัน",
+   "<b>Pulmonary embolism</b> ปอดฟังปกติแต่หอบเหมือนกัน และออกซิเจนต้องต่ำ — จะถูกถ้าเจ็บอกทันที <b>SpO₂ 88%</b> JVP สูง ขาบวมข้างเดียว ไม่ใช่ JVP แบน",
+   "<b>HHS</b> น้ำตาลสูงและขาดน้ำเหมือนกัน แต่ไม่หอบเพราะไม่มี ketone — จะถูกถ้าเป็นผู้สูงอายุเบาหวาน <b>glucose &gt;600 osmolality &gt;320</b> ซึมมาหลายวัน"
+  ],
+  "trap": "ให้ตรวจได้อย่างเดียวแล้วตอบ ABG หรือ CXR — ตอบสิ่งที่<b>รู้ผลในหนึ่งนาทีและเริ่มรักษาได้เลย</b> คือ DTX แล้วเติมเหตุผลว่า ถ้าเพิ่มได้จะตรวจ <b>blood ketone, VBG, K</b>",
+  "summary": [
+   "เกณฑ์ 2024: <b>glucose ≥200 หรือมี DM + BHB ≥3.0 + pH &lt;7.3 หรือ HCO₃ &lt;18</b>",
+   "น้ำ: 0.9% NaCl หรือ balanced <b>500–1,000 mL/ชั่วโมง 2–4 ชั่วโมงแรก</b> แล้วปรับตามปริมาณน้ำ",
+   "K &lt;3.5 <b>งด insulin</b> ให้ K ก่อน · 3.5–5.0 เติม 20–30 mEq/L · &gt;5.0 ตรวจซ้ำทุก 2 ชั่วโมง",
+   "Insulin <b>0.1 U/kg/h</b> · glucose &lt;250 → เติม 5–10% dextrose ลดเหลือ 0.05 U/kg/h",
+   "Bicarbonate เฉพาะ <b>pH &lt;7.0</b> · phosphate เฉพาะต่ำมากหรือกล้ามเนื้อหายใจอ่อนแรง",
+   "หายแล้วเมื่อ <b>ketone &lt;0.6 + pH ≥7.3 หรือ HCO₃ ≥18</b> → SC basal ก่อนหยุด IV 1–2 ชั่วโมง",
+   "กลับบ้าน: <b>ห้ามหยุด basal</b> ตรวจ ketone เมื่อป่วย รู้ rule of 15 และตรวจ GAD/C-peptide แยกชนิด"
+  ],
+  "mnemonic": "<b>\"น้ำ → K → insulin → น้ำตาล\"</b> ห้ามสลับ K กับ insulin",
+  "guide": "Hyperglycemic Crises in Adults With Diabetes: A Consensus Report (ADA/EASD/JBDS/AACE/DTS) 2024",
+  "opinion": "<b>ความมั่นใจสูง</b>เรื่อง DKA และลำดับรักษา · ไฟล์ไม่มีเฉลย ประวัติบางส่วนและค่า FPG (\"400 กว่ามั้ง\") ผู้จดจำไม่แน่ · ข้อตรวจอย่างเดียวเลือก <b>DTX เพราะตอนถัดไปให้ค่า DTX</b> ถ้าตอบ ketone/VBG ได้บางส่วน",
+  "variants": [
+   "DKA กำลังได้ insulin K ลดเหลือ 3.1 → <b>หยุด insulin ชั่วคราว ให้ K</b> จนเกิน 3.5",
+   "รักษา DKA 6 ชั่วโมง ปวดศีรษะ ซึมลง HR 48 → <b>cerebral edema</b> ให้ mannitol หรือ 3% saline",
+   "กิน empagliflozin อาเจียน glucose 180 BHB 5 pH 7.2 → <b>euglycemic DKA</b> หยุด SGLT2i",
+   "น้ำตาลลงเหลือ 230 แต่ BHB ยัง 3.5 → <b>เติม dextrose ให้ insulin ต่อ</b>"
+  ]
+ },
+ "MEQ:MDCU77|RoD|1": {
+  "interp": "ท้องโต 1 เดือน ผลตรวจมี HBsAg บวก ตับ nodular น้ำในท้อง WBC 900 <b>PMN 70% = 630</b> SAAG 2.0 = <b>SBP ใน HBV cirrhosis</b> ถามประวัติ ตรวจร่างกาย lab แล้วให้<b>เขียนทุกคำวินิจฉัยพร้อมรักษา</b>",
+  "why": "คำว่า dx ทั้งหมดแปลว่าต้องแตกเป็นชั้น คือ<b>สาเหตุ ระยะ ภาวะแทรกซ้อน</b> ไม่ใช่ตอบโรคเดียว คูณ WBC ด้วย %PMN ได้ 630 เกิน 250 จึงเป็น SBP แม้ Gram stain ไม่เห็นเชื้อ SAAG 2.6 ลบ 0.6 ได้ 2.0 ยืนยัน portal hypertension การรักษาก็ต้องครบชั้น คือ cefotaxime + albumin สำหรับการติดเชื้อ <b>tenofovir หรือ entecavir 1 mg โดยไม่รอ HBV DNA</b> สำหรับต้นเหตุ เพราะกดไวรัสแล้วตับฟื้นได้ และ US ตับสำหรับ HCC กับ portal vein thrombosis ที่ทำให้น้ำมากเร็ว · ไฟล์จดแค่ <b>\"ท้องโตมา 1 เดือน SBP\"</b> และบอกว่าเฉลยจริงมี U/S ตับ",
+  "wrong": [
+   "<b>Culture-positive monomicrobial bacterascites</b> เชื้อขึ้นแต่ PMN ต่ำ — จะถูกถ้า <b>PMN 90 culture ขึ้น E. coli</b> ไม่มีอาการให้เจาะซ้ำ มีไข้จึงให้ยา",
+   "<b>Peritoneal carcinomatosis</b> ท้องโตเร็วและน้ำขุ่นได้ — จะถูกถ้า <b>SAAG 0.6 cytology บวก</b> น้ำหนักลด คลำก้อนได้ และตับไม่เป็น nodular",
+   "<b>รอผล HBV DNA และ ALT สูงก่อนให้ยา</b> ใช้ไม่ได้ใน decompensated — จะถูกถ้าเป็น <b>immune-tolerant อายุ 22 ปี ALT ปกติ</b> ตับไม่มี fibrosis",
+   "<b>Cardiac ascites</b> SAAG สูงเหมือนกัน — จะถูกถ้า <b>JVP สูง protein ในน้ำ 3.5 g/dL</b> ตับโตกดเจ็บ และ echo เห็นถุงหุ้มหัวใจหนาหรือห้องขวาล้มเหลว"
+  ],
+  "trap": "เขียน SBP แล้วจบ — ตรวจว่ามีครบ <b>ต้นเหตุ (HBV) + decompensated + Child-Pugh + portal HT + SBP</b> และรักษาครบห้าหัวเช่นกัน ที่ลืมบ่อยคือ <b>antiviral และ secondary prophylaxis</b>",
+  "summary": [
+   "PMN = <b>WBC × %PMN</b> · น้ำปนเลือดให้หัก 1 PMN ต่อ RBC 250",
+   "SBP ไม่มีอาการได้ราว <b>1 ใน 3</b> จึงเจาะทุกครั้งที่ admit, ซึมลง, Cr ขึ้น หรือเลือดออก",
+   "Culture: ใส่ขวด hemoculture <b>≥10 mL ข้างเตียง</b> เพิ่มโอกาสขึ้นเชื้อจาก ~50% เป็น ~80%",
+   "<b>Albumin 1.5 g/kg วันที่ 1, 1 g/kg วันที่ 3</b> ชัดที่สุดเมื่อ Cr &gt;1, BUN &gt;30 หรือ bilirubin &gt;4",
+   "HBV decompensated: <b>TDF/TAF หรือ entecavir 1 mg</b> ตลอดชีวิต ห้าม interferon",
+   "Child-Pugh ข้อละ 1–3: <b>bilirubin 2/3, albumin 3.5/2.8, INR 1.7/2.3, ascites, HE</b> · A 5–6 B 7–9 C 10–15",
+   "ต่อเนื่อง: diuretic หลังไตนิ่ง, EGD/NSBB, <b>US ± AFP ทุก 6 เดือน</b>, ตรวจครอบครัว, ปลูกถ่ายตับ"
+  ],
+  "mnemonic": "<b>\"ต้นเหตุ–ระยะ–แทรกซ้อน\"</b> เขียน dx สามชั้น แล้วรักษาให้ครบสามชั้น",
+  "guide": "AASLD Practice Guidance: Ascites, SBP and HRS 2021; EASL Clinical Practice Guidelines on Hepatitis B 2025",
+  "opinion": "<b>ความมั่นใจสูง</b>เรื่อง SBP แต่ผลตรวจตอนที่ 4 Claude สมมติเอง ไฟล์ไม่มีเฉลย · Child-Pugh: bilirubin 2 + albumin 3 + INR 1 + ascites 3 + HE 1 = <b>10 คือ class C</b>",
+  "variants": [
+   "ตับแข็ง protein ในน้ำ 0.9 Cr 1.6 bilirubin 4 ยังไม่เคยเป็น SBP → <b>primary prophylaxis</b>",
+   "HBsAg บวก จะได้ rituximab HBV DNA ต่ำ → <b>entecavir/tenofovir ป้องกัน</b> ก่อนเริ่มยา",
+   "US เห็นก้อน 2.5 cm ในตับแข็ง → <b>multiphase CT/MRI</b> ดู arterial enhancement กับ washout",
+   "ให้ entecavir 0.5 mg ในคน decompensated → ปรับเป็น <b>1 mg/วัน</b>"
+  ]
+ },
+ "MEQ:MDCU77|RoD|2": {
+  "interp": "มาด้วยไข้ 1 วัน แต่ EKG เป็น <b>AF rate 80 + LVH strain</b> และ CXR หัวใจโต ปอดบวมน้ำ = <b>ADHF จาก hypertensive heart disease ที่ติดเชื้อกระตุ้น</b> ถาม problem list วินิจฉัยพร้อมเหตุผล ส่งตรวจ และรักษา",
+  "why": "ไข้เป็นเพียงตัวจุดชนวน ภาพรวมคือน้ำเกิน จึงต้องแยกเป็นสามชั้น <b>โรคพื้น</b>อ่านจาก LVH with strain และ apex ที่ heaving คือความดันสูงนาน ไม่ใช่ mitral stenosis ซึ่งจะเห็น RVH <b>ตัวเสริม</b>คือ AF ที่ทำให้เสีย atrial kick ซึ่งหัวใจหนาพึ่งพามาก <b>ตัวกระตุ้น</b>คือปอดติดเชื้อและขาดยา เมื่ออุ่นและเปียกพร้อม BP สูงจึงให้ IV furosemide กับ nitroglycerin ไม่ให้ fluid bolus แม้มีไข้ rate 80 ไม่ต้องกดเพิ่ม แต่ต้องกัน stroke และ<b>เก็บ hemoculture ก่อนยา</b>เผื่อ IE · ไฟล์ไม่มีเฉลย ผู้จดบันทึก <b>\"AF rate 80 left deviate LVH STD V 5-6 strain pattern\"</b>",
+  "wrong": [
+   "<b>Infective endocarditis</b> ไข้กับหัวใจล้มเหลวต้องคิดเสมอ — จะถูกถ้าไข้นานหลายสัปดาห์ มี <b>murmur ใหม่ Janeway/Osler</b> และ hemoculture ขึ้นเชื้อสองชุด",
+   "<b>Rheumatic mitral stenosis</b> ทำ AF และปอดบวมน้ำได้ — จะถูกถ้าได้ยิน <b>diastolic rumble</b> EKG แกนขวา RVH และ CXR มี double density โดย LV ไม่โต",
+   "<b>Septic shock ให้ crystalloid 30 mL/kg</b> ใช้กับไข้ + BP ต่ำ ไม่ใช่ BP 170/100 ที่ปอดบวมน้ำ — จะถูกถ้า <b>BP 82/48 lactate 5</b> ปอดใส JVP แบน",
+   "<b>NSTEMI/STEMI</b> เพราะเห็น ST กดที่ V5–V6 — จะถูกถ้าเจ็บอก troponin ขึ้นลง และ <b>ST เปลี่ยนตามเวลา</b> strain จะคงที่ คู่กับ voltage สูง"
+  ],
+  "trap": "เขียน problem list เป็นชื่อโรคเดียว หรือลืม <b>anticoagulant</b> — แตกปัญหาให้มีหลักฐานทุกบรรทัด แล้วคิด <b>CHA₂DS₂-VASc</b> ให้เห็น (HF 1, HT 1, อายุ 65–74 1, หญิง 1 = 4)",
+  "summary": [
+   "ตัวกระตุ้น ADHF จำ <b>FAILURE</b>: Forgot ยา, Arrhythmia, Ischemia/Infection, Lifestyle, Upregulation, Renal, Embolism",
+   "Profile: <b>warm-wet</b> = diuretic ± vasodilator · cold-wet = inotrope · cold-dry = ลอง fluid",
+   "Furosemide IV 20–40 mg หรือ <b>1–2.5 เท่าของขนาดเดิม</b> ปัสสาวะ &lt;100 mL/ชั่วโมงที่ 6 ชั่วโมงให้เพิ่มเท่าตัว",
+   "NTG IV เมื่อ <b>SBP &gt;110</b> · NIV เมื่อ RR &gt;25 หรือ SpO₂ &lt;90%",
+   "CXR ตามความดัน: <b>cephalization → Kerley B → alveolar edema → effusion</b>",
+   "AF: <b>DOAC</b> ยกเว้น MS ปานกลางขึ้นไปหรือลิ้นโลหะ (warfarin) · β-blocker เพิ่มเมื่อแห้งแล้ว",
+   "หลัง echo: HFrEF ให้ <b>ARNI/ACEI + BB + MRA + SGLT2i</b> · HFpEF ให้ SGLT2i และคุม BP &lt;130/80"
+  ],
+  "mnemonic": "<b>\"โรคพื้น–ตัวเสริม–ตัวกระตุ้น\"</b> ตอบ HF ให้ครบสามชั้น",
+  "guide": "ESC Guidelines for Heart Failure 2021 (focused update 2023); ESC Guidelines for Atrial Fibrillation 2024",
+  "opinion": "<b>ความมั่นใจปานกลาง</b>: การรักษา ADHF + AF มั่นใจสูง แต่ประวัติและตรวจร่างกาย Claude ประกอบเอง ไม่มีเฉลยและไม่มีรูป · โครงคำถามเหมือนเคส IE ปี 76B จึงอาจเป็นข้อเดียวกัน ตอนสอบต้อง<b>ใส่ IE ใน DDx เสมอ</b>",
+  "variants": [
+   "AF ใหม่ rate 160 BP 78/40 ปอดบวมน้ำ → <b>synchronized cardioversion ทันที</b>",
+   "ADHF มือเท้าเย็น BP 84/60 ปัสสาวะน้อย → <b>cold-wet ให้ dobutamine/norepinephrine</b> งด nitrate",
+   "หญิง 72 ปี เป็นลม systolic murmur ร้าวไปคอ LVH strain → <b>severe aortic stenosis</b> ทำ echo",
+   "AF ร่วมกับ moderate rheumatic MS → <b>warfarin INR 2–3</b> ไม่ใช้ DOAC"
+  ]
+ },
+ "MEQ:MDCU79|RoA|1": {
+  "interp": "ชาย 64 ปี หนุนหมอน 3 ใบ <b>นอนได้เฉพาะตะแคงขวา</b> มีนิ้วปุ้มและต่อมเหนือไหปลาร้าแข็ง น้ำเป็น lymphocytic exudate cytology เป็น adenocarcinoma = <b>right MPE จากมะเร็งปอด stage IV</b> ถาม 5 ข้อ",
+  "why": "ข้อแรกให้คะแนนชื่ออาการและกลไก <b>orthopnea</b> เกิดจากนอนราบแล้วกระบังลมถูกดันและน้ำกระจายทั่วปอด ไม่ได้แปลว่าหัวใจวายเสมอ ส่วน <b>trepopnea</b> บอกว่าโรคไม่สมมาตร เขานอนทับขวาได้จึงมีน้ำอยู่ขวา ปอดซ้ายอยู่บนขยายได้เต็ม น้ำเข้า Light ทั้งสามข้อ (0.68, 2.6, 540) lymphocyte 85% เหลือ TB กับมะเร็ง และ <b>ADA 22 ไม่หนุน TB</b> เซลล์ TTF-1 บวกชี้ปอด น้ำที่มีมะเร็งเท่ากับ M1a จึงต้องส่ง <b>EGFR/ALK และ PD-L1</b> ก่อนเลือกยา · ไฟล์จดบรรทัดเดียว <b>\"Trepopnea+หนุนหมอน —&gt; Malignant pleural effusion\"</b>",
+  "wrong": [
+   "<b>Tuberculous pleurisy</b> lymphocytic exudate เหมือนกันและพบบ่อยในไทย — จะถูกถ้าเป็นชาย 30 ปี ไข้ต่ำ <b>ADA 72 U/L</b> pleural biopsy พบ caseating granuloma",
+   "<b>Heart failure</b> หนุนหมอนหลายใบเหมือนกัน — จะถูกถ้า <b>JVP สูง S3</b> น้ำเป็น transudate สองข้าง และไม่มีนิ้วปุ้มหรือต่อมน้ำเหลืองแข็ง",
+   "<b>Malignant mesothelioma</b> น้ำข้างเดียวเป็นเลือดได้ — จะถูกถ้าเคยทำงาน<b>แร่ใยหิน</b> ปวดอกตื้อ เยื่อหุ้มปอดหนารอบข้าง calretinin บวก TTF-1 ลบ",
+   "<b>ผ่าตัด lobectomy เพราะก้อนมีขนาดแค่ 4 cm</b> ใช้ไม่ได้เมื่อมี M1a — จะถูกถ้า<b>ไม่มีน้ำหรือ cytology ลบซ้ำ</b> ต่อมน้ำเหลืองไม่โต และ PET ไม่พบการแพร่"
+  ],
+  "trap": "แปลผลน้ำแค่ \"exudate\" โดยไม่โชว์เลขหาร — เขียน <b>4.6/6.8 = 0.68</b> และ <b>540/210 = 2.6</b> ให้กรรมการเห็น แล้วสรุปว่าทำไมไม่ใช่ TB (ADA ต่ำ) และไม่ใช่หนอง (pH 7.38 glucose 82)",
+  "summary": [
+   "Orthopnea: <b>HF, น้ำในอกมาก, ascites, กระบังลมอัมพาต</b> · Trepopnea: โรคข้างเดียว",
+   "ตรวจร่างกาย: <b>stony dull, fremitus ลด, เสียงหาย, trachea ถูกดันไปข้างตรงข้าม</b>",
+   "น้ำมากแต่ trachea <b>ไม่ถูกดัน</b> → คิดหลอดลมถูกอุด หรือ mediastinum ถูกมะเร็งตรึง",
+   "เลือกชิ้นเนื้อจุดที่ให้ <b>stage สูงสุดและเจาะง่ายสุด</b> เช่น ต่อม supraclavicular หรือ cytology + cell block",
+   "MPE = <b>M1a</b> · ต่อม supraclavicular = N3 · ตรวจ MRI brain ทุกรายที่ลุกลาม",
+   "EGFR → <b>osimertinib</b> · ALK → alectinib/lorlatinib · ไม่มี driver → platinum-pemetrexed + pembrolizumab",
+   "มีอาการ: <b>talc หรือ IPC</b> · ปอดไม่ขยาย IPC · ไม่มีอาการไม่ต้องระบาย"
+  ],
+  "mnemonic": "<b>\"หมอนสูง = น้ำหรือหัวใจ, ตะแคงได้ข้างเดียว = โรคข้างเดียว\"</b>",
+  "guide": "British Thoracic Society Guideline for Pleural Disease 2023; NCCN Clinical Practice Guidelines: Non-Small Cell Lung Cancer 2025",
+  "opinion": "<b>เห็นด้วยกับหัวข้อในไฟล์ ความมั่นใจสูง</b>ว่า trepopnea + orthopnea ชี้ MPE · โจทย์ ผลตรวจ และเฉลย Claude แต่งทั้งหมดจากหัวข้อ สาเหตุจริงอาจเป็นมะเร็งอื่น · หลักฐานเรื่องท่าที่สบายมีน้อย ถือเป็น<b>แนวโน้ม</b>",
+  "variants": [
+   "หญิงไม่สูบบุหรี่ adenocarcinoma มี EGFR exon 19 deletion → <b>osimertinib เป็นยาแรก</b>",
+   "ตับแข็ง น้ำในอกขวา transudate ท้องโตเล็กน้อย → <b>hepatic hydrothorax</b> ให้ diuretic ไม่ใส่ ICD",
+   "ตับแข็ง ลุกนั่งแล้วเหนื่อย SpO₂ ลดเมื่อยืน → <b>hepatopulmonary syndrome</b> ทำ bubble echo",
+   "น้ำสีน้ำนม TG 240 mg/dL ในคนเป็น lymphoma → <b>chylothorax</b>"
+  ]
+ },
+ "MEQ:MDCU79|RoA|2": {
+  "interp": "หญิง 46 ปี BMI 31 ปวดลิ้นปี่ร้าวหลังหลังมื้อมัน lipase 2,850 <b>ALT 318</b> และนิ่วในถุงน้ำดี = <b>acute gallstone pancreatitis</b> ถามประวัติ ตรวจ เกณฑ์-สาเหตุ-ความรุนแรง และรักษาจนก่อนกลับบ้าน",
+  "why": "คำตอบข้อ 2.3 ต้องพิสูจน์สามชั้น วินิจฉัยด้วย Atlanta <b>2 ใน 3</b> คือปวดร้าวหลังกับ lipase ราว 47 เท่า สาเหตุด้วย <b>ALT เกิน 150 ใน 48 ชั่วโมงแรก</b>ซึ่งบอกว่านิ่วเคยอุดท่อร่วม ทำนายนิ่วได้ราว 85% ส่วน TG 180 และ calcium ปกติตัดสาเหตุอื่น ความรุนแรงมี SIRS 3 ข้อ (HR 112, RR 22, WBC 13,600) แต่<b>ยังไม่มีอวัยวะล้มเหลวจึงเป็น mild</b> ต้องประเมินซ้ำเพราะ SIRS ที่อยู่เกิน 48 ชั่วโมงนำไปสู่ OF bilirubin 1.6 โดยไม่มีไข้ไม่ใช่ cholangitis จึงตาม LFT ก่อนคิด MRCP · ไฟล์จดแค่ <b>\"2. Acute pancreatitis\"</b>",
+  "wrong": [
+   "<b>Choledocholithiasis with cholangitis</b> LFT ผิดปกติและปวดเหมือนกัน — จะถูกถ้า<b>ไข้ 39 หนาวสั่น bilirubin 6 CBD 11 mm</b> ให้ antibiotic + ERCP ใน 24 ชั่วโมง",
+   "<b>Hypertriglyceridemic pancreatitis</b> พบในคนอ้วนเบาหวาน — จะถูกถ้า <b>TG 2,900 เลือดขุ่นขาว</b> US ไม่มีนิ่ว ให้ insulin infusion แล้วลดไขมันระยะยาว",
+   "<b>Mesenteric ischemia</b> ปวดรุนแรง amylase สูงได้ แต่ท้องนุ่มเกินอาการ — จะถูกถ้าเป็น <b>AF ไม่ได้กินยา</b> lactate 6 ปวดทันที ต้อง CT angiography",
+   "<b>Ruptured AAA</b> ปวดลิ้นปี่ร้าวหลังเหมือนกัน — จะถูกถ้าเป็นชาย 72 ปีสูบบุหรี่ <b>BP 80/50 คลำก้อนเต้นได้</b> ทำ bedside US แล้วเข้าห้องผ่าตัด"
+  ],
+  "trap": "เห็น SIRS บวกแล้วเขียนว่า severe — <b>SIRS เป็นตัวทำนาย ไม่ใช่เกณฑ์</b> ต้องมี organ failure ก่อน และ BUN 24 ไม่ได้แต้ม BISAP เพราะตัดที่<b>มากกว่า 25</b> จึงเหลือ 1",
+  "summary": [
+   "ประวัติต้องตัด: <b>MI, perforation, AAA, mesenteric ischemia, ectopic</b> แล้วค่อยหาสาเหตุ",
+   "สาเหตุที่ต้องถามทุกคน: <b>นิ่ว สุรา TG ยา ERCP</b> hypercalcemia บาดเจ็บ มะเร็งตับอ่อน (&gt;40 ปี)",
+   "ทำนายรุนแรง: <b>SIRS คงอยู่, BUN ขึ้น, Hct &gt;44%, Cr ขึ้น, อ้วน, อายุมาก</b>",
+   "LR <b>bolus 10 mL/kg ถ้าขาดน้ำ แล้ว 1.5 mL/kg/h</b> ประเมิน urine และ BUN ทุก 6–12 ชั่วโมง",
+   "Local complication: &lt;4 สัปดาห์ = APFC/ANC · <b>&gt;4 สัปดาห์ = pseudocyst/WON</b>",
+   "นิ่วใน CBD สงสัยปานกลาง → <b>MRCP หรือ EUS</b> · สูง (เห็นนิ่ว, cholangitis, bilirubin &gt;4 + CBD โต) → ERCP",
+   "ก่อนกลับบ้าน: <b>laparoscopic cholecystectomy</b> ลดน้ำหนัก และบอกอาการที่ต้องกลับมา"
+  ],
+  "mnemonic": "<b>\"วินิจฉัย 2/3 – สาเหตุ ALT 150 – รุนแรงดู OF\"</b>",
+  "guide": "ACG Guideline: Management of Acute Pancreatitis 2024; ASGE Guideline on Choledocholithiasis 2019",
+  "opinion": "<b>ความมั่นใจสูง</b>ว่าเกณฑ์และการรักษาถูกตาม ACG 2024 แต่ไฟล์ AC79 จดแค่หัวข้อ โจทย์ ค่าแล็บ และเฉลย Claude แต่งทั้งหมด สาเหตุจริงอาจเป็นสุราหรือ TG · ตอนสอบ<b>เขียนเกณฑ์กำกับตัวเลข</b>ทุกครั้ง",
+  "variants": [
+   "48 ชั่วโมงต่อมา Cr 1.0 เป็น 2.3 แล้วกลับปกติใน 24 ชั่วโมง → <b>moderately severe</b>",
+   "หญิงตั้งครรภ์ 20 สัปดาห์ ตับอ่อนอักเสบจากนิ่ว → <b>laparoscopic cholecystectomy ในรอบนอนนี้</b>ทำได้",
+   "กินไม่ได้ 5 วัน อาเจียนทุกครั้ง → <b>NG/NJ feeding</b> ก่อนคิดถึง TPN",
+   "Ca 13.2 PTH สูง ตับอ่อนอักเสบซ้ำสามครั้ง → รักษา <b>primary hyperparathyroidism</b>"
+  ]
+ }
+}

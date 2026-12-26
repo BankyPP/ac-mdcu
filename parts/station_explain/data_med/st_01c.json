@@ -1,0 +1,205 @@
+{
+ "MDCU77|RoC|3": {
+  "interp": "ชาย 75 ปีกิน warfarin ล้มหัวกระแทกแล้วซึม CT เห็น<b>เงาขาวรูปจันทร์เสี้ยวนอกเนื้อสมองซ้าย กดสมองจนเส้นกลางเลื่อน</b> ถามบรรยายและวินิจฉัย คะแนนอยู่ที่รูปร่าง ความทึบ และ<b>mass effect</b>",
+  "why": "ในผู้สูงอายุสมองฝ่อทำให้ <b>bridging vein</b> ถูกยืดระหว่างผิวสมองกับ venous sinus ล้มเบา ๆ ก็ฉีกได้ และ warfarin ทำให้เลือดไม่หยุด เลือดไหลอยู่ใต้ dura ซึ่งไม่ถูกยึดที่ suture จึง<b>แผ่เป็นรูปจันทร์เสี้ยวข้าม suture</b> แต่หยุดที่ falx สีขาวแปลว่าเลือดใหม่ไม่กี่วัน ความหนา 1.2 cm และ midline shift 7 mm เกินเกณฑ์ผ่าตัดทั้งคู่ (<b>หนาเกิน 10 mm หรือ shift เกิน 5 mm</b>) การรักษาจึงต้องแก้ฤทธิ์ warfarin พร้อมตามประสาทศัลยแพทย์ · ไฟล์ให้แค่คำว่า <b>\"แปลผล CT brain (subdural hemorrhage)\"</b> ไฟล์ไม่มีรูป",
+  "wrong": [
+   "<b>Epidural hematoma</b> สีขาวนอกเนื้อสมองเหมือนกัน แต่เป็นรูปเลนส์นูนสองด้านและไม่ข้าม suture — จะถูกถ้าเป็นชาย 20 ปี กระดูกขมับร้าว มี <b>lucid interval</b> แล้วซึมเร็ว",
+   "<b>Subarachnoid hemorrhage</b> ขาวตามร่องสมองและ basal cistern ไม่ใช่แผ่นหนาบนผิวสมอง — จะถูกถ้าปวดหัวรุนแรงสุดในชีวิตทันที คอแข็ง และเห็นสีขาวรูป<b>ดาวที่ suprasellar cistern</b>",
+   "<b>Chronic subdural hematoma</b> รูปจันทร์เสี้ยวเหมือนกันแต่ดำใกล้เคียง CSF — จะถูกถ้าล้มมา 6 สัปดาห์ ค่อย ๆ สับสน เดินเซ และเงาเป็น<b>hypodense</b> ซึ่งรักษาด้วย burr hole",
+   "<b>Hypertensive intracerebral hemorrhage</b> สีขาวอยู่ในเนื้อสมอง มักที่ putamen — จะถูกถ้า<b>อ่อนแรงซีกหนึ่งทันที</b> BP 220/120 ไม่มีประวัติล้ม และก้อนเลือดมีเนื้อสมองล้อมรอบ"
+  ],
+  "trap": "เขียนแค่ \"hyperdense lesion\" โดยไม่บอกว่า<b>อยู่นอกเนื้อสมอง</b> หรือลืมวัด midline shift — ใช้สูตร <b>crescent + ข้าม suture + ไม่ข้าม falx</b> แล้วตามด้วย sulci, ventricle และ shift เป็นมิลลิเมตร",
+  "summary": [
+   "แกน: crescent hyperdense ข้าม suture ไม่ข้าม midline = <b>acute SDH จาก bridging vein</b>",
+   "EDH: <b>biconvex, ไม่ข้าม suture, middle meningeal artery</b>, มักมีกระดูกหักและ lucid interval",
+   "ความทึบตามเวลา: acute <b>ขาว</b> → 1–3 สัปดาห์ <b>เท่าสมอง</b> → เกิน 3 สัปดาห์ <b>ดำ</b>",
+   "Mass effect: <b>sulci หาย ventricle ถูกกด midline shift</b> และ cistern ตีบ",
+   "Reverse warfarin: <b>vitamin K 10 mg IV + 4-factor PCC</b> (ไม่มีใช้ FFP) แล้วตรวจ INR ซ้ำ",
+   "ผ่าตัด acute SDH: <b>หนา &gt; 10 mm หรือ shift &gt; 5 mm</b> ไม่ว่า GCS เท่าไร หรือ GCS ลดลง ≥ 2",
+   "ดูแลร่วม: <b>ABC, ยกหัวเตียง 30°</b>, SBP และออกซิเจนพอ, ตรวจ GCS และ pupil ซ้ำเป็นระยะ"
+  ],
+  "mnemonic": "<b>\"S = Sickle (เสี้ยว) = Subdural · E = Egg (ไข่) = Epidural\"</b>",
+  "guide": "Brain Trauma Foundation Guidelines for the Surgical Management of Traumatic Brain Injury (2006); ATLS 10th ed. (2018)",
+  "opinion": "<b>เห็นด้วยกับ subdural hemorrhage ความมั่นใจปานกลางถึงสูง</b> · <b>ไม่มีรูปในไฟล์</b> ประวัติ warfarin และความเป็น acute Claude แต่ง ของจริงอาจเป็น subacute หรือ chronic ให้บอกอายุเลือดตามสีที่เห็น",
+  "variants": [
+   "ล้มเล็กน้อยกิน apixaban ไม่มีอาการ CT ปกติ → <b>observe</b> และพิจารณา CT ซ้ำ",
+   "SDH เก่าสีดำ มีชั้นสีขาวนอนก้นเป็นระดับ อาการแย่ลงเฉียบพลัน → <b>acute-on-chronic SDH</b>",
+   "ทารก 4 เดือน SDH สองข้าง retinal hemorrhage → <b>abusive head trauma</b> admit และรายงาน",
+   "หลังเจาะหลัง ปวดหัวเรื้อรัง SDH บางสองข้าง → <b>intracranial hypotension</b>"
+  ]
+ },
+ "MDCU77|RoC|4": {
+  "interp": "ท้องมีน้ำ จ้ำเลือดทั่วตัว <b>PT 38 วินาที แต่ aPTT ยาวแค่เล็กน้อย เกล็ดเลือดและ fibrinogen ปกติ</b> ถามโรคที่เป็นไปได้สามโรคและการจัดการ คะแนนอยู่ที่แปล pattern เป็น <b>vitamin K-dependent factor ต่ำ</b>",
+  "why": "PT วัด factor VII ซึ่งมี <b>half-life สั้นที่สุดราว 6 ชั่วโมง</b> เมื่อการสร้างหรือการ carboxylate ผิดปกติ factor VII จึงหมดก่อน PT ยาวเด่น ส่วน II, IX, X ลดตามมาทำให้ aPTT ยาวเพียงเล็กน้อย สาเหตุหลักมีสามทาง คือ<b>ตับสร้างไม่ได้ ขาด vitamin K และยาต้าน vitamin K</b> การมี ascites เอนไปทางตับ เกล็ดเลือดและ fibrinogen ปกติทำให้ DIC เป็นไปได้น้อย การให้ vitamin K จึงเป็นทั้งการรักษาและการทดสอบ เพราะตับที่ยังดีจะทำ PT สั้นลงภายใน 12–24 ชั่วโมง · ไฟล์จดว่า <b>\"PT prolong มาก, PTT prolong นิดๆ\"</b> ไฟล์ไม่มีเฉลย",
+  "wrong": [
+   "<b>DIC</b> ทำให้ PT และ aPTT ยาวได้ แต่ต้องใช้เกล็ดเลือดและ fibrinogen จนหมด — จะถูกถ้าเป็น sepsis เลือดซึมจากทุกแผล <b>platelet 35,000 fibrinogen 80 D-dimer สูงมาก</b> และมี schistocyte",
+   "<b>Hemophilia A</b> เป็นปัญหา intrinsic pathway จึง aPTT ยาวอย่างเดียว PT ปกติ — จะถูกถ้าเป็นชายอายุน้อย <b>เลือดออกในข้อ</b>ซ้ำ ๆ และ factor VIII ต่ำ",
+   "<b>ITP</b> ให้จุดเลือดออกและจ้ำได้ แต่ PT, aPTT ต้องปกติ — จะถูกถ้าเป็นหญิงสาวมี<b>petechiae ที่ขา platelet 8,000</b> และไม่มีตับม้ามโต",
+   "<b>ให้ FFP เพื่อทำ INR ให้ปกติก่อนเจาะท้อง</b> ในคนที่ไม่มีเลือดออก — จะถูกถ้ามี<b>เลือดออกรุนแรง</b>หรือต้องผ่าตัดใหญ่ ส่วน paracentesis ในตับแข็งทำได้เลย"
+  ],
+  "trap": "ตอบ DIC เป็นตัวแรกเพราะเห็นจ้ำเลือดกับ coagulogram ผิดปกติ — ดู <b>platelet กับ fibrinogen</b> ก่อนเสมอ และในข้อจัดการอย่าลืม <b>ตรวจ PT ซ้ำหลังให้ vitamin K</b> ซึ่งเป็นตัวแยกโรค",
+  "summary": [
+   "แกน: PT ยาวมาก aPTT ยาวน้อย = <b>factor VII นำ</b> → ตับ, ขาด vitamin K, warfarin/ยาเบื่อหนู",
+   "PT = <b>VII + common</b> · aPTT = VIII, IX, XI, XII + common",
+   "Factor V ต่ำ = <b>โรคตับ</b> · factor V ปกติ = ขาด vitamin K หรือ warfarin · factor VIII ต่ำ = DIC",
+   "ขาด vitamin K: <b>กินไม่ได้ + ได้ antibiotic นาน</b>, cholestasis, malabsorption",
+   "ทดสอบ: <b>vitamin K₁ 10 mg IV ช้า ๆ</b> ตรวจ PT ซ้ำ 12–24 ชั่วโมง ดีขึ้นชัด = ขาด vitamin K",
+   "เลือดออกมาก: <b>PCC หรือ FFP 10–15 mL/kg</b> · fibrinogen &lt; 100–150 ให้ cryoprecipitate",
+   "ส่งต่อ: <b>LFT, albumin, HBsAg, anti-HCV, US ตับ, mixing study</b> และซักสุรา ยา ยาเบื่อหนู"
+  ],
+  "mnemonic": "<b>\"1972\"</b> = factor X (10), IX, VII, II ที่ต้องใช้ vitamin K · 7 หมดก่อน PT จึงยาวก่อน",
+  "guide": "Williams Hematology 10th ed. (2021); ACG Clinical Guideline: Disorders of the Hepatic and Mesenteric Circulation (2020)",
+  "opinion": "<b>ไฟล์ไม่มีเฉลย ตัวเลขและอายุ Claude แต่ง</b>ตาม pattern ที่จด และผู้จดไม่แน่ใจเรื่อง ascites · มั่นใจปานกลางถึงสูงว่าสามโรคคือ <b>liver disease, vitamin K deficiency, warfarin/superwarfarin</b>",
+  "variants": [
+   "กิน warfarin INR 7 ไม่มีเลือดออก → <b>หยุดยาชั่วคราว</b> ติดตาม INR ไม่ต้องให้ PCC",
+   "กินยาเบื่อหนู 3 วัน INR 9 → <b>vitamin K₁ ขนาดสูงนานเป็นเดือน</b> เพราะ brodifacoum อยู่นาน",
+   "PT ยาว mixing study แก้ได้ เลือดออกตั้งแต่เด็ก → <b>congenital factor VII deficiency</b>",
+   "aPTT ยาว mixing ไม่แก้ เป็น DVT ซ้ำ แท้งบ่อย → <b>antiphospholipid syndrome</b>"
+  ]
+ },
+ "MDCU77|RoC|5": {
+  "interp": "ชาย 30 ปี ไข้ ไอ น้ำมูก ตาแดง แล้วผื่นขึ้น ภาพลำตัวเป็น <b>maculopapular ที่รวมเป็นปื้น</b> และจุดขาวที่กระพุ้งแก้ม = หัด ถามบรรยายผื่น <b>ชื่อรอยในปาก</b> และภาวะแทรกซ้อน",
+  "why": "ไวรัสหัดติดทางเดินหายใจแล้วเข้ากระแสเลือด จึงมี <b>3C (cough, coryza, conjunctivitis)</b> นำก่อน ผื่นเกิดเมื่อ T cell โจมตีเซลล์หลอดเลือดที่ติดเชื้อ จึงขึ้นวันที่ 3–4 ของไข้ เริ่มหลังหูและหน้าแล้ว<b>ลามลงล่าง</b> Koplik spots คือจุดเนื้อตายเล็ก ๆ ที่กระพุ้งแก้มตรงฟันกราม ขึ้นก่อนผื่น 1–2 วันและจำเพาะต่อหัดมาก ไวรัสกดภูมิคุ้มกันนานหลายสัปดาห์ จึงเกิด<b>ปอดอักเสบ</b>ซึ่งเป็นสาเหตุตายอันดับแรก และในผู้ใหญ่พบตับอักเสบบ่อย · ไฟล์จดว่า <b>\"ผื่นบนลำตัว + Koplik's spot\"</b> และถาม complication ไฟล์ไม่มีเฉลย",
+  "wrong": [
+   "<b>Rubella</b> ผื่นแดงลามจากหน้าเหมือนกัน แต่สีชมพูจาง ไม่รวมเป็นปื้น หายใน 3 วัน — จะถูกถ้าไข้ต่ำ <b>ต่อมน้ำเหลืองหลังหูโตเจ็บ</b> ปวดข้อ และไม่มี Koplik spots",
+   "<b>Dengue</b> ไข้สูงและหน้าแดงได้ แต่ไม่ค่อยมีน้ำมูกหรือตาแดงแฉะ — จะถูกถ้าไข้ 5 วัน ปวดกระดูก platelet ต่ำ Hct ขึ้น และผื่นเป็น<b>วงขาวบนพื้นแดง</b>ช่วงฟื้น",
+   "<b>Drug eruption (morbilliform)</b> หน้าตาแทบเหมือนหัด แต่ไม่มี 3C นำ — จะถูกถ้าเพิ่งเริ่ม amoxicillin 7–10 วัน <b>คัน มี eosinophilia</b> และเริ่มจากลำตัว",
+   "เรียกรอยในปากว่า <b>Fordyce spots หรือ oral thrush</b> เพราะเป็นจุดขาวเหมือนกัน — จะถูกถ้าเป็น<b>เม็ดเหลืองเล็กไม่มีพื้นแดง</b>ในคนแข็งแรง หรือแผ่นขาวขูดออกใน HIV"
+  ],
+  "trap": "สะกดชื่อผิดหรือเขียนแค่ \"white spots\" และตอบ complication ตัวเดียว — เขียน <b>Koplik spots</b> แล้วเรียงภาวะแทรกซ้อนโดยขีดเส้นว่า <b>pneumonia อันตรายที่สุด</b> และเพิ่ม hepatitis สำหรับผู้ใหญ่",
+  "summary": [
+   "แกน: ไข้ + 3C + <b>Koplik spots</b> + ผื่นลามจากหน้าลงล่าง = <b>measles (rubeola)</b>",
+   "บรรยายผื่น: <b>generalized erythematous maculopapular, confluent, blanchable</b> ไม่มีตุ่มน้ำ จางเหลือสีน้ำตาลและขุย",
+   "พบบ่อย: <b>otitis media, pneumonia, diarrhea</b>, croup · ผู้ใหญ่เพิ่ม hepatitis",
+   "ร้ายแรง: <b>encephalitis ราว 1 ใน 1,000</b> และ SSPE ที่เกิดหลังหลายปี",
+   "แพร่ทางอากาศ <b>4 วันก่อนถึง 4 วันหลังผื่นขึ้น</b> ต้องแยกห้อง airborne และรายงานโรค",
+   "รักษา: ประคับประคอง + <b>vitamin A 200,000 IU วันละครั้ง 2 วัน</b> · ยืนยันด้วย measles IgM หรือ PCR",
+   "ผู้สัมผัสไม่มีภูมิ: <b>MMR ใน 72 ชั่วโมง</b> หรือ immunoglobulin ใน 6 วัน"
+  ],
+  "mnemonic": "<b>3C + K</b>: Cough, Coryza, Conjunctivitis + Koplik · แพร่ <b>\"4 ก่อน 4 หลัง\"</b>",
+  "guide": "CDC Epidemiology and Prevention of Vaccine-Preventable Diseases (Pink Book) 14th ed. (2021); Harrison's Principles of Internal Medicine 21st ed. (2022) บท Measles",
+  "opinion": "<b>มั่นใจสูงว่าเป็น measles</b> เพราะไฟล์บอกว่ามี Koplik spot แต่<b>ไม่มีรูปและไม่มีเฉลยในไฟล์</b> อาการนำ Claude เติม ตอนสอบเขียน complication หลายตัวและระบุ pneumonia เป็นตัวสำคัญที่สุด",
+  "variants": [
+   "หญิงตั้งครรภ์ไม่มีภูมิ นั่งห้องเดียวกับผู้ป่วยหัดเมื่อวาน → <b>IVIG</b> ห้ามให้ MMR",
+   "เด็ก 9 ขวบ เคยหัดตอน 1 ขวบ เรียนแย่ลง กล้ามเนื้อกระตุกเป็นจังหวะ → <b>SSPE</b> ตรวจ EEG และ CSF",
+   "ผื่นหัดวันที่ 5 ไข้กลับสูง หอบ เสมหะเขียว → <b>secondary bacterial pneumonia</b>",
+   "ผู้ใหญ่ไข้ ตุ่มน้ำหลายระยะพร้อมกันทั้งลำตัวและหนังศีรษะ → <b>varicella</b> ให้ acyclovir"
+  ]
+ },
+ "MDCU77|RoC|6": {
+  "interp": "ชาย 50 ปี ตัวเหลือง ปัสสาวะเข้ม ตับโต ท้องบวม <b>TB 7 โดย DB 5, AST 230 ALT 90, ALP 130</b> ถามแปลผลแล้วให้ provisional diagnosis คะแนนอยู่ที่ <b>สัดส่วน AST ต่อ ALT เกิน 2</b>",
+  "why": "DB เป็นราว 70% ของ TB จึงเป็น <b>conjugated hyperbilirubinemia</b> ซึ่งละลายน้ำและทำให้ปัสสาวะเข้ม ตัดเม็ดเลือดแดงแตกออก AST สูงกว่า ALT ราว 2.6 เท่าเพราะแอลกอฮอล์ทำลาย mitochondria ซึ่งมี AST มาก และขาด <b>pyridoxal phosphate</b> ที่ ALT ต้องใช้มากกว่า ค่ายังไม่ถึง 400 ต่างจาก viral หรือ ischemic hepatitis ที่ขึ้นเป็นพัน ALP ปกติจึงไม่ใช่ท่อน้ำดีอุดตัน รวมกับตับโตและท้องบวมจึงให้ <b>alcohol-associated hepatitis</b> บนตับแข็ง · ไฟล์จดตัวเลขว่า <b>\"จำเลขเป๊ะๆไม่ได้แต่ประมาณนี้\"</b> ไฟล์ไม่มีเฉลย",
+  "wrong": [
+   "<b>Acute viral hepatitis</b> ตัวเหลืองและตับโตได้ แต่ ALT สูงกว่า AST และมักเกิน 1,000 — จะถูกถ้าเป็นชาย 25 ปี คลื่นไส้มา 1 สัปดาห์ <b>ALT 2,100</b> และ IgM anti-HBc บวก",
+   "<b>Obstructive jaundice</b> DB สูงเหมือนกัน แต่ ALP และ GGT ต้องขึ้นเด่น — จะถูกถ้า<b>คัน อุจจาระซีด ALP 600</b> และ US เห็น CBD โต",
+   "<b>Budd–Chiari syndrome</b> ท้องบวมเร็วและตับโตเจ็บเหมือนกันมาก — จะถูกถ้าเป็นหญิงกินยาคุม หรือมี polycythemia vera และ Doppler เห็น <b>hepatic vein ไม่มีเลือดไหล</b>",
+   "<b>Hepatocellular carcinoma</b> ตับโตและ AST นำ ALT ได้ — จะถูกถ้าเป็น HBV cirrhosis น้ำหนักลด ก้อนแข็งมี bruit และ CT เห็น <b>arterial enhancement กับ washout</b>"
+  ],
+  "trap": "บอกแค่ \"LFT ผิดปกติ\" หรือเขียน DDx รวมโดยไม่ใช้ <b>AST:ALT &gt; 2</b> และลืมว่าโจทย์ไม่ได้ให้ประวัติสุรา — ต้องเขียนว่าจะ<b>ยืนยันด้วยประวัติการดื่ม</b>และตัดไวรัสตับอักเสบก่อน",
+  "summary": [
+   "แกน: DB เด่น + <b>AST:ALT &gt; 2 และ AST &lt; 400</b> + ตับโต = <b>alcohol-associated hepatitis</b>",
+   "Pattern: <b>hepatocellular</b> = AST/ALT เด่น · <b>cholestatic</b> = ALP/GGT เด่น · R ratio &gt; 5 เทียบกับ &lt; 2",
+   "AST/ALT เกิน 1,000 ให้คิด <b>viral, ischemic, paracetamol</b>, autoimmune",
+   "ความรุนแรง: <b>Maddrey DF = 4.6 × (PT − control) + TB</b> · ≥ 32 หรือ MELD &gt; 20 = severe",
+   "Severe ไม่มีข้อห้าม: <b>prednisolone 40 mg/วัน 28 วัน</b> ประเมิน Lille วันที่ 7 ถ้า ≥ 0.45 หยุด",
+   "ก่อนให้ steroid: หา <b>infection, GI bleeding, HBV</b> และเจาะ ascites หา SBP",
+   "ทุกคน: <b>หยุดสุราถาวร โภชนาการ thiamine</b> เฝ้า alcohol withdrawal ใน 2–4 วันแรก"
+  ],
+  "mnemonic": "<b>\"AST = A Scotch Tonight\"</b> → AST นำ ALT เกิน 2 เท่า = แอลกอฮอล์",
+  "guide": "ACG Clinical Guideline: Alcohol-Associated Liver Disease (2024); AASLD Practice Guidance: Alcohol-Associated Liver Disease (2019)",
+  "opinion": "<b>ไฟล์ไม่มีเฉลย</b> และผู้จดจำเลขไม่แม่น · <b>ความมั่นใจปานกลาง</b>กับ alcohol-associated hepatitis เพราะโจทย์ไม่มีประวัติสุรา ถ้าประวัติจริงต่างไปให้คิด HBV flare, HCC, Budd–Chiari และ congestive hepatopathy",
+  "variants": [
+   "ซีดเหลือง ม้ามโต TB 5 DB 0.4 Hb 7 LDH สูง retic สูง → <b>hemolysis</b> ตรวจ haptoglobin, Coombs",
+   "นักศึกษาตาเหลืองตอนอดอาหารสอบ TB 2.5 DB 0.3 LFT อื่นปกติ → <b>Gilbert syndrome</b>",
+   "หญิง 20 ปี กินพาราเซตามอล 15 g เมื่อวาน AST 8,000 INR 4 → <b>N-acetylcysteine</b> ทันที",
+   "หลังช็อก 1 วัน AST 5,000 แล้วลดเร็วใน 3 วัน → <b>ischemic hepatitis</b>"
+  ]
+ },
+ "MDCU77|RoC|7": {
+  "interp": "หญิง 25 ปี บวม 4 สัปดาห์แล้วปัสสาวะเป็นเลือด ตะกอนเห็น <b>dysmorphic RBC และ cast ที่มี RBC อยู่ข้างใน</b> ถามบรรยายตะกอนและ DDx สองโรค คะแนนอยู่ที่บอกว่าเป็น<b>เลือดจาก glomerulus</b>",
+  "why": "RBC ที่ลอดผ่าน GBM ซึ่งเสียหายจะถูกบีบและโดน osmotic stress ใน tubule จึงบิดเบี้ยวมีตุ่มยื่นเรียก <b>acanthocyte</b> ส่วน cast เกิดจาก Tamm–Horsfall protein จับตัวใน distal tubule พร้อม RBC จึงพิสูจน์ว่าเลือดมาจากไต ไม่ใช่กระเพาะปัสสาวะ บวมนำมาก่อน 4 สัปดาห์แปลว่าเสีย protein มากอยู่แล้ว แล้วจึงมีเลือดตาม เป็นภาพผสม <b>nephrotic–nephritic</b> ในหญิงอายุน้อยต้องคิด <b>lupus nephritis</b> ก่อน และอีกตัวที่ปลอดภัยคือ IgA nephropathy หรือ MPGN · ไฟล์จดว่า <b>\"มี dysmorphic RBC มี RBC cast (มั้ง)\"</b> ไฟล์ไม่มีเฉลย",
+  "wrong": [
+   "<b>Urinary tract infection</b> ปัสสาวะเป็นเลือดได้ แต่ RBC กลมปกติและมี WBC กับเชื้อมาก — จะถูกถ้า<b>แสบขัด ปวดหัวหน่าว nitrite บวก</b> ไม่มีบวม และ protein น้อย",
+   "<b>นิ่วหรือมะเร็งทางเดินปัสสาวะ</b> ให้ isomorphic RBC ไม่มี cast — จะถูกถ้า<b>ปวดบิดเอวร้าวขาหนีบ</b> หรือเป็นชายสูบบุหรี่ 65 ปี ปัสสาวะเป็นลิ่มเลือดโดยไม่เจ็บ",
+   "<b>Minimal change disease</b> บวมมากและเสีย protein แต่ตะกอนแทบไม่มี RBC — จะถูกถ้าบวมเร็ว protein 8 g/วัน <b>ตะกอนสะอาด</b> และตอบสนอง steroid ดี",
+   "<b>Acute tubular necrosis</b> มี cast เหมือนกัน แต่เป็น muddy brown granular cast ไม่มี RBC — จะถูกถ้าเป็นคนหลังช็อก <b>FENa เกิน 2%</b> และ Cr ขึ้นเร็ว"
+  ],
+  "trap": "บรรยายแค่ \"RBC เยอะ\" หรือตอบ DDx เป็นนิ่วกับ UTI ซึ่งผิดทิศ — พูดคำว่า <b>glomerular hematuria</b> ให้ได้ แม้ไม่แน่ใจว่ามี cast เพราะ <b>dysmorphic RBC อย่างเดียวก็ชี้ glomerulus</b>",
+  "summary": [
+   "แกน: <b>dysmorphic RBC + RBC cast + proteinuria = glomerulonephritis</b> ส่วน RBC กลมไม่มี cast มาจากทางเดินปัสสาวะ",
+   "บรรยาย: กำลังขยาย → จำนวน RBC/HPF → <b>รูปร่าง (acanthocyte)</b> → cast → WBC, crystal, เชื้อ",
+   "C3 ต่ำ: <b>PSGN, lupus nephritis, MPGN, cryoglobulinemia, endocarditis</b>",
+   "C3 ปกติ: <b>IgA nephropathy, ANCA vasculitis, anti-GBM</b> · C3 และ C4 ต่ำคู่กันชวนคิด lupus",
+   "PSGN หลังเจ็บคอ <b>1–3 สัปดาห์</b> · IgA เกิดภายใน<b>ไม่กี่วัน</b>หลังติดเชื้อทางเดินหายใจ",
+   "ส่งตรวจ: <b>Cr, UPCR, albumin, C3/C4, ANA, anti-dsDNA</b>, ASO, HBV/HCV/HIV, ANCA, anti-GBM",
+   "<b>Kidney biopsy</b> เพื่อแยกชนิดและเลือกยา · Cr ขึ้นเร็วให้คิด <b>RPGN</b> ทำด่วน"
+  ],
+  "mnemonic": "<b>\"เบี้ยว + แท่งแดง = ไต · กลม + ไม่มีแท่ง = ท่อ\"</b>",
+  "guide": "KDIGO Clinical Practice Guideline for the Management of Glomerular Diseases (2021); KDIGO Lupus Nephritis Guideline (2024)",
+  "opinion": "<b>ไฟล์ไม่มีรูปและไม่มีเฉลย</b> ผู้จดไม่แน่ใจว่ามี RBC cast · <b>มั่นใจสูงว่าเป็น glomerular</b> แต่ปานกลางว่าอาจารย์อยากได้สองโรคใด ตอบ lupus nephritis + IgA nephropathy แล้วเสนอ C3/C4 กับ ANA",
+  "variants": [
+   "เด็ก 7 ขวบ แผลพุพอง 3 สัปดาห์ก่อน บวม ความดันสูง C3 ต่ำ → <b>post-streptococcal GN</b>",
+   "ชายไอเป็นเลือด + Cr ขึ้นเป็น 6 ใน 2 สัปดาห์ linear IgG → <b>anti-GBM disease</b> ทำ plasmapheresis",
+   "เด็กผื่น purpura นูนที่ขา ปวดท้อง ปวดข้อ มี RBC cast → <b>IgA vasculitis</b>",
+   "ชายวัยรุ่นหูตึงตั้งแต่เด็ก พี่ชายไตวาย มี hematuria → <b>Alport syndrome</b>"
+  ]
+ },
+ "MDCU77|RoC|8": {
+  "interp": "หญิงสูงอายุเบาหวาน<b>ปัสสาวะไม่ออก คลำได้ก้อนน้ำเหนือหัวหน่าว</b> ให้ใส่ Foley กับหุ่นหญิง แล้วแปล UA ที่มีเลือดมาก ผลึก oxalate คล้ายทราย ไม่มี WBC และบอก<b>สาเหตุที่เป็นไปได้</b>",
+  "why": "ก้อนน้ำเหนือหัวหน่าวคือกระเพาะปัสสาวะที่โป่งจากค้าง ในเบาหวานมาจาก <b>diabetic cystopathy</b> ที่เส้นประสาทเสียจนไม่รู้สึกปวดและบีบตัวไม่ได้ ปัสสาวะที่ค้างนานตกผลึกเป็นตะกอนและนิ่ว ซึ่งครูดผนังจนมีเลือด จึงเห็น <b>RBC + calcium oxalate + ลักษณะเหมือนทราย</b> โดย WBC ไม่ขึ้นทำให้ UTI เป็นไปได้น้อย และไม่มี protein จึงไม่ใช่ glomerular แต่ gross hematuria ในผู้สูงอายุต้องตัด<b>มะเร็งกระเพาะปัสสาวะ</b>เสมอ · ไฟล์จด <b>\"oxalate crystal กับ RBC เยอะมาก … sand-like appearance … WBC ไม่ขึ้น\"</b> ไฟล์ไม่มีเฉลย",
+  "wrong": [
+   "<b>ใส่สายเข้าช่องคลอด</b>แล้วดึงมาใส่ใหม่ด้วยสายเดิม เสียความ sterile — ที่ถูกคือ<b>ทิ้งสายเดิมไว้เป็นจุดสังเกต</b> แล้วใช้สายใหม่ใส่ที่รูเหนือขึ้นไป",
+   "<b>ปล่อยมือที่แหวก labia</b> หลังเช็ดแล้ว labia ปิดกลับมาปนเปื้อน — ที่ถูกคือมือนั้นแหวกค้าง<b>จนใส่สายเสร็จ</b> เช็ดจากหน้าไปหลัง ใช้สำลีครั้งละก้อน",
+   "แปลผลว่า <b>UTI</b> เพราะปัสสาวะขุ่นแดง — จะถูกถ้ามี<b>ไข้ แสบขัด WBC มาก nitrite บวก</b> และเพาะเชื้อขึ้น ซึ่งผลชุดนี้ไม่มีเลย",
+   "ตอบสาเหตุแค่ <b>นิ่ว</b> แล้วจบ พลาดมะเร็งและการระบายเร็ว — ที่ถูกคือเขียนอย่างน้อยสามอย่าง <b>stone, bladder cancer, hemorrhage หลัง decompression</b>"
+  ],
+  "trap": "เห็น calcium oxalate แล้วสรุปว่าเป็นนิ่วแน่นอน ทั้งที่<b>พบในคนปกติได้</b> — ต้องอาศัย <b>เลือดมากและตะกอนทราย</b>ร่วมด้วย แล้วเสนอ US, CT และ cystoscopy เพื่อยืนยัน",
+  "summary": [
+   "แกน: เบาหวาน + ปัสสาวะค้าง + เลือด + ผลึก = <b>bladder stone จาก stasis</b> และต้องตัดมะเร็ง",
+   "ใส่ Foley หญิง: ขออนุญาต <b>chaperone</b> ท่า frog-leg เช็ดหน้าไปหลัง หา meatus <b>ใต้ clitoris เหนือช่องคลอด</b>",
+   "ใส่จนปัสสาวะไหล แล้ว<b>ดันต่อ 2–3 cm</b> ก่อนเป่า sterile water 10 mL",
+   "Calcium oxalate: รูป<b>ซองจดหมาย</b> (dihydrate) หรือดัมเบล (monohydrate) เกิดได้ใน pH กรดถึงกลาง",
+   "สาเหตุของ oxalate สูง: <b>อาหาร vitamin C ขนาดสูง malabsorption, ethylene glycol</b>",
+   "หลังระบาย: เฝ้า <b>hematuria, ความดันตก, post-obstructive diuresis</b> และ creatinine",
+   "ตรวจต่อ: <b>US KUB → CT urography + cystoscopy</b> ในผู้สูงอายุที่มี gross hematuria"
+  ],
+  "mnemonic": "<b>\"ค้าง → ตกผลึก → ครูด → เลือด\"</b> · ผลึกซองจดหมาย = oxalate",
+  "guide": "AUA/SUFU Guideline on Microhematuria (2020, amended 2025); Campbell-Walsh-Wein Urology 12th ed. (2020)",
+  "opinion": "<b>ไฟล์ไม่มีเฉลย</b> — ส่วนใส่ Foley มั่นใจสูง ส่วนสาเหตุของ UA <b>มั่นใจปานกลาง</b>เพราะไม่รู้ว่าอาจารย์ต้องการคำตอบใด จึงควรตอบ stone เป็นหลัก แล้วต่อด้วย bladder cancer และเลือดจากการระบายเร็ว",
+  "variants": [
+   "ซึม หายใจเร็ว AG สูง osmolar gap สูง ผลึก oxalate → <b>ethylene glycol</b> ให้ fomepizole",
+   "หญิงติดเชื้อซ้ำ ปัสสาวะ pH 8 ผลึกรูปฝาโลงศพ → <b>struvite stone จาก Proteus</b>",
+   "เบาหวาน ปัสสาวะค้างหลังระบาย 400 mL เรื้อรัง → <b>clean intermittent catheterization</b>",
+   "ผลึกหกเหลี่ยมใส นิ่วซ้ำตั้งแต่วัยรุ่น พี่น้องเป็นด้วย → <b>cystinuria</b>"
+  ]
+ },
+ "MDCU77|RoC|9": {
+  "interp": "ไอเหนื่อย 3 วันหลังเป็นหวัด มีหอบหืดเดิม หุ่น Harvey ให้ <b>expiratory wheeze สองข้างและหายใจออกยาว</b> คะแนนแบ่งเป็นซักประวัติ เทคนิคฟังปอด และคำว่า <b>asthmatic attack</b>",
+  "why": "ไวรัสหวัดกระตุ้นการอักเสบในหลอดลมที่ไวอยู่แล้ว ทำให้กล้ามเนื้อหดเกร็ง เยื่อบุบวม และเสมหะอุด ทางเดินหายใจตีบมากตอนหายใจออกเพราะความดันในอกบีบหลอดลมเล็ก จึงได้ <b>polyphonic expiratory wheeze</b> ทั้งสองข้าง ประวัติที่เปลี่ยนการวินิจฉัยคืออาการแย่ลงกลางคืนและภูมิแพ้ ส่วนประวัติที่บอกความเสี่ยงตายคือ<b>เคยใส่ท่อช่วยหายใจ ใช้ SABA บ่อย และไม่ใช้ ICS</b> การพ่น salbutamol 5–6 ครั้งต่อวันแปลว่าโรคหลุดการควบคุมแล้ว · ไฟล์ให้คำตอบเพียง <b>\"Dx (Asthmatic attack)\"</b> ส่วนประวัติและการฟังไม่มีเฉลย",
+  "wrong": [
+   "ตอบ <b>\"asthma\" เฉย ๆ</b> เสียคะแนนเพราะเป็นชื่อโรคเรื้อรัง — ที่ถูกคือ <b>acute asthma exacerbation (asthmatic attack)</b> พร้อมบอกตัวกระตุ้นและความรุนแรง",
+   "<b>ฟังปอดเฉพาะด้านหน้าหรือฟังผ่านเสื้อ</b> ทำให้พลาดเสียงที่ฐานปอด — ที่ถูกคือใช้ diaphragm แนบผิว <b>เทียบซ้ายขวาทีละระดับ</b> ทั้งหน้าและหลัง ให้หายใจทางปาก",
+   "ตอบ <b>acute heart failure</b> ที่อาจมี wheeze เหมือนกัน — จะถูกถ้าเป็นชาย 70 ปี MI เดิม <b>นอนราบไม่ได้ ขาบวม JVP สูง</b> และมี crepitation ที่ฐานปอด",
+   "ตอบ <b>COPD exacerbation</b> — จะถูกถ้าเป็นชายสูบบุหรี่ 40 pack-years เหนื่อยเรื้อรังมาหลายปี <b>เสมหะมากขึ้นและเปลี่ยนสี</b> และอาการไม่เคยกลับเป็นปกติ"
+  ],
+  "trap": "ซักแค่ลักษณะไอแล้วข้ามคำถามที่บอกความรุนแรง — ต้องถาม <b>พูดได้เป็นประโยคไหม เคยเข้า ICU หรือใส่ท่อไหม พ่นยาฉุกเฉินวันละกี่ครั้ง</b> และรายงานเสียงเป็นศัพท์ ไม่ใช่แค่ \"มีเสียงวี้ด\"",
+  "summary": [
+   "แกน: ไอเหนื่อย + wheeze สองข้าง + ประวัติหอบหืด + trigger = <b>acute asthma exacerbation</b>",
+   "ซัก: อาการกลางคืน → <b>trigger (หวัด ฝุ่น แมว NSAID, β-blocker)</b> → ยาและเทคนิคพ่น → ประวัติรุนแรง",
+   "ฟัง: apex ถึง base หน้าและหลัง เทียบซ้ายขวา · <b>silent chest = วิกฤต</b> ไม่ใช่ดีขึ้น",
+   "เกณฑ์รุนแรง: <b>พูดได้เป็นคำ ๆ นั่งโน้มตัว RR &gt; 30 HR &gt; 120 SpO₂ &lt; 90% PEF ≤ 50%</b>",
+   "รักษา: <b>SABA ทุก 20 นาทีใน 1 ชั่วโมงแรก + O₂ เป้า 93–95% + prednisolone 40–50 mg</b> 5–7 วัน",
+   "รุนแรงเติม <b>ipratropium</b> และไม่ตอบสนองให้ <b>MgSO₄ 2 g IV ใน 20 นาที</b>",
+   "ก่อนกลับ: <b>ให้ ICS-formoterol หรือ ICS</b> สอนพ่น ให้ action plan นัด 2–7 วัน"
+  ],
+  "mnemonic": "<b>\"วี้ดสองข้าง = attack · เงียบสองข้าง = จะตาย\"</b>",
+  "guide": "GINA Global Strategy for Asthma Management and Prevention (2024); Bates' Guide to Physical Examination 13th ed. (2021)",
+  "opinion": "<b>เห็นด้วยกับ asthmatic attack ในไฟล์ ความมั่นใจสูง</b> · รายละเอียดประวัติและเสียงปอด Claude เติมให้สอดคล้อง ตอนสอบให้ใช้คำว่า <b>attack หรือ exacerbation</b> เสมอ ถามการคุมโรคเดิม และบอก trigger",
+  "variants": [
+   "หอบหืดกำเริบ PaCO₂ 45 จากเดิม 30 ซึมลง → <b>impending respiratory failure</b> เตรียมใส่ท่อ",
+   "เสียงหวีดข้างเดียวเฉียบพลันหลังกินถั่ว → <b>foreign body aspiration</b> ทำ bronchoscopy",
+   "Inspiratory stridor ที่คอ ลมพิษหลังผึ้งต่อย → <b>epinephrine 0.5 mg IM</b>",
+   "ริดสีดวงจมูก หอบหลังกิน aspirin → <b>aspirin-exacerbated respiratory disease</b>"
+  ]
+ }
+}

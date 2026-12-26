@@ -1,0 +1,205 @@
+{
+ "SI132|Ro405–406|B2": {
+  "interp": "ข้อแปลผล LFT ชาย 45 ปีไม่มีอาการ AST 62 ALT 95 ส่วน ALP และ bilirubin ปกติ ถามสองอย่างคือ <b>ชื่อรูปแบบ (hepatocellular)</b> กับ <b>การตรวจหาสาเหตุ</b> ซึ่งไฟล์ให้ ultrasound ตับ, HBsAg, anti-HCV",
+  "why": "AST กับ ALT อยู่ในเซลล์ตับ เมื่อเซลล์เสียก็รั่วเข้าเลือด ส่วน ALP อยู่ที่เยื่อบุท่อน้ำดีจึงขึ้นเมื่อท่ออุดตัน ค่าชุดนี้ ALT สูงราว 2.3 เท่าของค่าสูงสุดปกติ ขณะที่ <b>ALP กับ bilirubin ปกติ</b> จึงเป็น hepatocellular pattern และตัดภาวะน้ำดีคั่งออกได้ ALT อยู่ในตับเป็นหลัก <b>ALT &gt; AST</b> จึงบอกว่ามาจากตับ ไม่ใช่กล้ามเนื้อ และไม่เหมือนแอลกอฮอล์ที่ AST นำเกิน 2 เท่า ระดับขึ้นไม่ถึง 5 เท่าในคนไม่มีอาการเข้ากับโรคเรื้อรัง ในไทยสาเหตุหลักคือ <b>HBV, HCV และไขมันพอกตับ</b> · ไฟล์จด <b>\"Chronic Hepatocellular injury / Chronic hepatitis\"</b>",
+  "wrong": [
+   "<b>Cholestatic pattern</b> เป็นค่าตับผิดปกติเหมือนกันแต่ ALP กับ GGT นำ — จะถูกถ้าเป็นหญิง 50 ปี คันทั้งตัว <b>ALP 480 ALT 60</b> direct bilirubin สูง ต้องทำ ultrasound ดูท่อน้ำดีและส่ง AMA",
+   "<b>Acute hepatitis</b> ALT ขึ้นหลักร้อยปลายถึงพันและมักมีอาการ — จะถูกถ้าเป็นชาย 22 ปี เพลีย คลื่นไส้ ตาเหลือง 5 วัน <b>ALT 1,850</b> แล้วส่ง anti-HAV IgM และ anti-HBc IgM",
+   "<b>Alcohol-associated hepatitis</b> รูปแบบกลับด้าน — จะถูกถ้าเป็นชายดื่มหนักทุกวัน ตาเหลือง ไข้ต่ำ <b>AST 180 ALT 70 (เกิน 2:1)</b> GGT และ MCV สูง",
+   "<b>Muscle injury</b> ทำให้ AST ขึ้นได้โดยตับปกติ — จะถูกถ้าเป็นชายเพิ่งวิ่งมาราธอนหรือกิน statin แล้วปวดกล้ามเนื้อ <b>AST &gt; ALT และ CK สูงมาก</b>"
+  ],
+  "trap": "เห็นคำว่า hepatitis แล้วสั่งแต่ไวรัส ลืม <b>ultrasound หาไขมันพอกตับ</b> หรือเรียกว่า chronic จากเลือดครั้งเดียว — ให้เขียนว่า <b>ตรวจซ้ำและดูว่าสูงนานเกิน 6 เดือน</b> พร้อมถามเหล้า ยา และสมุนไพร",
+  "summary": [
+   "แกน: ดู <b>รูปแบบก่อน แล้วระดับ แล้วสาเหตุ</b> — hepatocellular / cholestatic / mixed",
+   "R factor = (ALT/ULN) ÷ (ALP/ULN): <b>&gt; 5 hepatocellular</b> · 2–5 mixed · &lt; 2 cholestatic (ใช้เมื่อ ALP สูงด้วย)",
+   "ALT &gt; 1,000: <b>ไวรัสเฉียบพลัน · ยา (paracetamol) · ischemic hepatitis</b>",
+   "Synthetic function ดูที่ <b>albumin และ INR</b> ไม่ใช่ AST/ALT",
+   "ชุดตรวจแรก: <b>HBsAg, anti-HCV, ultrasound ตับ</b>, น้ำตาล ไขมัน แล้วต่อ ANA/ASMA, ferritin, ceruloplasmin",
+   "MASLD: ไขมันพอกตับ + <b>cardiometabolic risk ≥ 1</b> ประเมิน fibrosis ด้วย FIB-4 ก่อน elastography",
+   "FIB-4 <b>&lt; 1.3 เสี่ยงต่ำ</b> · &gt; 2.67 เสี่ยงสูงส่งต่อผู้เชี่ยวชาญ (อายุ ≥ 65 ใช้ &lt; 2.0)"
+  ],
+  "mnemonic": "<b>\"ALT นำ = ตับ · AST นำสองเท่า = เหล้า · ALP นำ = ท่อ\"</b>",
+  "guide": "ACG Clinical Guideline: Evaluation of Abnormal Liver Chemistries (2017); EASL–EASD–EASO MASLD guideline (2024); Harrison 21st ed. 2022",
+  "opinion": "เห็นด้วยกับคีย์ chronic hepatocellular injury และการตรวจทั้งสาม <b>ความมั่นใจสูง</b> แต่ตัวเลข อายุ และเพศ <b>Claude แต่ง</b> ไฟล์บอกแค่รูปแบบ · ข้อแม้คือเลือดครั้งเดียวยังเรียก <b>chronic</b> ไม่ได้ ต้องสูงเกิน 6 เดือน",
+  "variants": [
+   "HBsAg บวกเกิน 6 เดือน ALT 95 → ตรวจ <b>HBeAg, HBV DNA</b> และคัดกรอง HCC ก่อนเริ่มยาต้านไวรัส",
+   "Anti-HCV บวก → <b>HCV RNA</b> แล้วให้ sofosbuvir/velpatasvir 12 สัปดาห์",
+   "หญิง 35 ปี ALT 300 globulin สูง ANA 1:320 → <b>autoimmune hepatitis</b> ทำ liver biopsy",
+   "ชาย 25 ปี ALT สูง มือสั่น ceruloplasmin ต่ำ → <b>Wilson disease</b> ตรวจตาหา KF ring"
+  ]
+ },
+ "SI132|Ro405–406|B3": {
+  "interp": "EKG หัวใจช้า ต้องอ่าน <b>atrial rate แยกจาก ventricular rate</b> แล้วบอกว่า P กับ QRS ไม่สัมพันธ์กัน คำตอบคือ <b>complete AV block</b> ไฟล์เตือนชัดว่าห้ามเขียน normal sinus rhythm",
+  "why": "กระแสจาก SA node ลงห้องล่างไม่ได้เลย ห้องบนจึงเต้นตาม sinus ส่วนห้องล่างต้องพึ่ง <b>escape rhythm</b> ของตัวเอง ในภาพ P ห่างกันราว 3 ช่องใหญ่ได้ <b>atrial 100/min</b> ส่วน R ห่างกันราว 7.5 ช่องใหญ่ได้ <b>ventricular 40/min</b> ทั้งคู่สม่ำเสมอแต่ PR เปลี่ยนไปทุกจังหวะ นี่คือ <b>AV dissociation</b> QRS ในภาพแคบ แปลว่าจุดกำเนิดอยู่ที่ junction เหนือ bundle branch ซึ่งเร็วและเสถียรกว่า escape จาก ventricle ที่ QRS กว้าง 20–40/min คำว่า sinus rhythm ใช้ได้เฉพาะห้องบน · ไฟล์จด <b>\"Sinus rhythm with 3rd degree AV block (AV dissociation)\"</b> พร้อม \"ห้ามอ่าน normal sinus rhythm\"",
+  "wrong": [
+   "<b>Sinus bradycardia</b> ช้าเหมือนกันแต่ P นำ QRS ทุกตัวด้วย PR คงที่ — จะถูกถ้าเป็นนักวิ่ง ชีพจร 45 ไม่มีอาการ <b>P ต่อ QRS 1:1 PR 0.16 s</b> ตลอดแถบ",
+   "<b>Mobitz II</b> มี P เกินมาเหมือนกัน แต่ตัวที่ผ่านมี PR เท่าเดิม และ R-R ช่วงที่หลุดเป็นสองเท่าของ P-P — จะถูกถ้า <b>PR คงที่แล้ว QRS หายไปทันที</b> โดยไม่ยาวขึ้นก่อน",
+   "<b>Mobitz I (Wenckebach)</b> PR เปลี่ยนเหมือนกัน แต่ยาวขึ้นเป็นลำดับแล้วหลุด ทำให้ R-R ไม่สม่ำเสมอ — จะถูกถ้าเห็น <b>QRS เป็นกลุ่ม ๆ</b> ต่างจากภาพนี้ที่ R-R เท่ากันทุกช่อง",
+   "<b>AF with slow ventricular response</b> หัวใจช้าแต่ไม่มี P และ R-R ไม่สม่ำเสมอ — จะถูกถ้าเป็นหญิง 80 ปี กิน digoxin <b>เส้นฐานพลิ้ว ไม่มี P</b> ถ้า R-R กลับมาสม่ำเสมอให้สงสัย AF + complete block"
+  ],
+  "trap": "เขียน rate เดียวว่า 40/min หรือเขียน <b>normal sinus rhythm</b> เพราะเห็น P ปกติ — ให้เขียนสองบรรทัด <b>Atrial rate … / Ventricular rate …</b> แล้วระบุว่า <b>P march through QRS</b> ก่อนให้ชื่อโรค",
+  "summary": [
+   "แกน: P-P เท่ากัน R-R เท่ากัน แต่ <b>PR ไม่คงที่</b> = complete AV block",
+   "1st degree: <b>PR &gt; 0.20 s</b> ทุกตัวผ่าน · Mobitz I: PR ยาวขึ้นแล้วหลุด · Mobitz II: PR คงที่แล้วหลุด",
+   "Junctional escape: <b>QRS แคบ 40–60/min</b> · ventricular escape: QRS กว้าง 20–40/min เสี่ยงหยุดเต้น",
+   "P จาก sinus: <b>บวกใน I, II, aVF ลบใน aVR</b> ใช้คำว่า sinus ได้แม้มี block",
+   "เหตุแก้ได้: <b>beta-blocker, non-DHP CCB, digoxin</b>, K สูง, inferior MI, Lyme, myocarditis",
+   "ไม่เสถียร: <b>atropine 1 mg</b> ทุก 3–5 นาที (รวม 3 mg) → transcutaneous pacing หรือ dopamine/epinephrine",
+   "ไม่มีเหตุแก้ได้ → <b>permanent pacemaker</b> แม้ไม่มีอาการในรายที่เป็น acquired complete block"
+  ],
+  "mnemonic": "<b>\"บนเดินของบน ล่างเดินของล่าง\"</b> = 3rd degree",
+  "guide": "ACC/AHA/HRS Guideline on Bradycardia and Cardiac Conduction Delay (2018); AHA ACLS Guidelines (2020); Harrison 21st ed. 2022",
+  "opinion": "เห็นด้วยกับคีย์ complete AV block <b>ความมั่นใจสูงมาก</b> นับจากภาพได้ atrial 100 ventricular 40 ตรงไฟล์ แต่ <b>รูปเป็นภาพแทนจากเว็บ</b> recall เดิมบอก atrial 70–90 ventricular 25–40 และ left axis deviation จึงต้องอ่านจากฟิล์มจริงในวันสอบ",
+  "variants": [
+   "Complete AV block BP 70/40 ซึม atropine ไม่ตอบสนอง → <b>transcutaneous pacing</b> ทันที",
+   "หญิง 30 ปี SLE ลูกในครรภ์ชีพจร 60/min → <b>anti-Ro/SSA</b> ทำให้ congenital heart block",
+   "กิน digoxin คลื่นไส้ เห็นแสงเหลือง AV block K 6.2 → <b>digoxin-specific antibody</b>",
+   "Anterior MI แล้วเกิด complete block QRS กว้าง → <b>temporary transvenous pacing</b>"
+  ]
+ },
+ "SI132|Ro405–406|B3+": {
+  "interp": "EKG แผ่นที่สองเป็นข้อเสริมของรุ่นพี่ ต้องเห็นสองเรื่องพร้อมกันคือ <b>ST elevation ใน II, III, aVF</b> กับ <b>QRS หายเป็นจังหวะแบบ Mobitz I</b> แล้วตอบรวมเป็น inferior wall MI with 2nd degree AV block",
+  "why": "ผนังล่างของหัวใจและ <b>AV node มักได้เลือดจาก right coronary artery เส้นเดียวกัน</b> เมื่ออุดจึงเกิดทั้ง STEMI ผนังล่างและการนำไฟฟ้าช้าที่ AV node พร้อมแรงกระตุ้น vagus PR จึง <b>ยาวขึ้นทีละจังหวะจน P หนึ่งตัวไม่ผ่าน</b> แล้วเริ่มใหม่ เห็น QRS เป็นกลุ่ม 2–3 ตัว ST ที่ยกใน II, III, aVF มีเงาตรงข้ามเป็น <b>ST depression ใน I, aVL</b> ซึ่งช่วยยืนยันว่าไม่ใช่ pericarditis จังหวะไม่สม่ำเสมอจึงนับ R ใน 30 ช่องใหญ่ (6 วินาที) ได้ 8 ตัว × 10 = 80/min · ไฟล์จด <b>\"Inferior wall MI with 2nd degree AV block (Mobitz type I)\"</b>",
+  "wrong": [
+   "<b>Acute pericarditis</b> ST ยกได้ แต่ยกเว้าทั่วทุกผนังและไม่มี reciprocal change — จะถูกถ้าเป็นชาย 25 ปี เจ็บแปลบเวลานอนราบ <b>PR depression</b> และ ST ยกทั้ง I, II, V2–V6",
+   "<b>Mobitz II</b> QRS หลุดเหมือนกันแต่ PR คงที่ รอยโรคต่ำกว่า AV node — จะถูกถ้าเป็นผู้ป่วย <b>anterior MI QRS กว้าง</b> PR 0.18 s เท่ากันทุกตัวแล้วหลุดทันที ซึ่งต้องเตรียม pacing",
+   "<b>Atrial fibrillation</b> จังหวะไม่สม่ำเสมอเหมือนกัน แต่ไม่มี P — จะถูกถ้า R-R ไม่มีแบบแผนเลยและ <b>เส้นฐานสั่นพลิ้ว</b> ต่างจากภาพนี้ที่เห็น P ชัดและ QRS จับกลุ่มซ้ำ",
+   "ตอบแค่ <b>\"2nd degree AV block\"</b> แล้วมองข้าม ST segment ทำให้พลาดภาวะที่ต้องเปิดหลอดเลือดด่วน — ที่ถูกคือเขียน <b>STEMI เป็นโรคหลัก</b> แล้วต่อท้ายด้วย Mobitz I"
+  ],
+  "trap": "เห็นจังหวะผิดปกติแล้วหยุดอ่าน หรือเห็น inferior STEMI แล้วให้ nitrate ทันที — ให้ทำ <b>right-sided lead (V4R)</b> ก่อน เพราะ RV infarction พึ่ง preload <b>nitrate และ diuretic ทำให้ความดันตก</b>",
+  "summary": [
+   "แกน: II, III, aVF ยก + I, aVL กด = <b>inferior STEMI</b> แล้วดู AV block และ RV ทุกครั้ง ไม่หยุดแค่ชื่อจังหวะ",
+   "เส้นเลือด: <b>ST ใน III &gt; II และ aVL กด → RCA</b> · II ≥ III และ V5–V6 ยก → LCx",
+   "Mobitz I: PR ยาวขึ้น R-R สั้นลง แล้วหลุด <b>QRS จับกลุ่ม</b> มักหายเองใน 24–72 ชั่วโมง",
+   "Rate จังหวะไม่สม่ำเสมอ: <b>R ใน 30 ช่องใหญ่ × 10</b> (กระดาษเดิน 25 mm/s)",
+   "Reperfusion: <b>primary PCI ภายใน 120 นาที</b> หลังวินิจฉัย ไม่ทันให้ fibrinolysis ภายใน 30 นาที",
+   "ยาเริ่ม: <b>aspirin 160–325 mg เคี้ยว + P2Y12 inhibitor + anticoagulant</b> และ statin",
+   "RV infarct: ความดันต่ำ JVP สูง ปอดใส → <b>ให้ IV fluid</b> ระวัง nitrate"
+  ],
+  "mnemonic": "<b>\"ล่างยก ข้างกด จังหวะยืดแล้วหลุด\"</b> = inferior MI + Wenckebach (RCA)",
+  "guide": "ACC/AHA Guideline for Acute Coronary Syndromes (2025); ESC ACS Guidelines (2023); Harrison 21st ed. 2022",
+  "opinion": "เห็นด้วยกับคีย์ inferior MI + Mobitz I <b>ความมั่นใจสูง</b> ข้อนี้เป็น <b>ข้อเสริมของรุ่นพี่</b> ตัวเลข 80/min มาจากนับ 6 วินาที แต่ atrial 100 กับ 3:2 ควรได้ราว 67 และนับทั้งแถบได้ราว 70 จึงเขียน <b>ประมาณ 70–80 irregular</b> ปลอดภัยกว่า",
+  "variants": [
+   "Inferior STEMI BP 80/50 ปอดใส V4R ยก → <b>normal saline bolus</b> แล้ว PCI",
+   "Inferior STEMI + Mobitz I ชีพจร 38 ซึม → <b>atropine 1 mg IV</b> ซ้ำได้ถึง 3 mg ไม่ดีขึ้นให้ pacing",
+   "ST กดใน V1–V3 R สูงใน V1 → <b>posterior MI</b> ทำ lead V7–V9 และเตรียม PCI",
+   "โรงพยาบาลชุมชน ส่ง PCI ใช้เวลา 3 ชั่วโมง ไม่มีข้อห้าม → <b>fibrinolysis แล้วส่งต่อ</b>"
+  ]
+ },
+ "SI132|Ro405–406|B4": {
+  "interp": "ข้อสเมียร์มาลาเรียของชายไข้จากสระแก้ว ถามบรรยาย โรคพร้อมชื่อเชื้อ และยา สิ่งชี้คือ <b>เม็ดเลือดแดงโต + amoeboid trophozoite + Schüffner's dots</b> = <b>Plasmodium vivax</b> รักษาด้วย chloroquine + primaquine",
+  "why": "P. vivax เข้าเฉพาะ <b>reticulocyte</b> ซึ่งตัวใหญ่กว่าปกติอยู่แล้วและยืดออกอีกเมื่อเชื้อโต เยื่อหุ้มเซลล์เกิดรอยบุ๋มย้อมติดเป็นจุดชมพูคือ Schüffner's dots เชื้อขยับแผ่เป็นรูปไม่แน่นอนจึงเรียก amoeboid และเม็ดเลือดที่ติดเชื้อ <b>ไม่เกาะผนังหลอดเลือดแบบ falciparum</b> จึงเห็นครบทุกระยะในเลือดส่วนปลาย เชื้อยังทิ้ง <b>hypnozoite ในตับ</b> chloroquine 3 วันฆ่าได้แค่ในเลือด จึงต้องมี <b>primaquine 14 วัน</b> กันกลับเป็นซ้ำ และต้องตรวจ G6PD ก่อนเพราะยานี้ทำให้เม็ดเลือดแตก · ไฟล์จด <b>\"Malaria from Plasmodium vivax infection\"</b> และ \"Chloroquine + Primaquine\"",
+  "wrong": [
+   "<b>Plasmodium falciparum</b> เม็ดเลือดไม่โต ring เล็กหลายตัว และ gametocyte รูปกล้วย — จะถูกถ้าเป็นชายไข้ ซึม ตัวเหลือง สเมียร์เห็น <b>double-chromatin ring หลายตัวในเซลล์เดียว</b> ต้องใช้ ACT หรือ artesunate",
+   "<b>Plasmodium ovale</b> เม็ดเลือดโตและมีจุดเหมือนกัน แต่เซลล์รูปไข่ขอบรุ่ย — จะถูกถ้าเป็นคนกลับจาก <b>แอฟริกาตะวันตก</b> ซึ่งรักษาเหมือน vivax และพบน้อยมากในไทย",
+   "<b>Plasmodium knowlesi</b> จากลิงในป่าใต้ ดูคล้าย malariae แต่เพิ่มจำนวนทุก 24 ชั่วโมง — จะถูกถ้าเป็นคนกรีดยางใกล้ป่า <b>ไข้ทุกวัน เห็น band form</b> และเชื้อสูงขึ้นเร็ว",
+   "<b>ให้ chloroquine อย่างเดียว</b> ไข้ลงแต่กลับเป็นซ้ำในหลายสัปดาห์ถึงเดือน — จะถูกถ้าเป็น <b>หญิงตั้งครรภ์</b> ซึ่งห้าม primaquine จึงเลื่อนไปให้หลังคลอดเมื่อเหมาะสม"
+  ],
+  "trap": "เขียนโรคว่า \"P.v.\" หรือ \"malaria\" อย่างเดียว ไฟล์ย้ำว่าโรคติดเชื้อต้องมี <b>ชื่อเชื้อเต็ม + โรค</b> อีกจุดคือสั่ง primaquine โดยไม่เขียน <b>ตรวจ G6PD ก่อน</b> ซึ่งเป็นความปลอดภัยที่กรรมการมองหา",
+  "summary": [
+   "แกน: RBC โต + Schüffner + amoeboid + ทุกระยะ = <b>P. vivax → chloroquine + primaquine</b>",
+   "Falciparum: RBC ปกติ <b>ring หลายตัว, appliqué form, กล้วย</b> ไม่ค่อยเห็น schizont",
+   "Malariae: <b>band form</b> RBC ไม่โต · knowlesi: เหมือน malariae แต่ทรุดเร็ว",
+   "Thick smear <b>หาเชื้อ</b> · thin smear <b>แยก species และนับร้อยละ</b> ตรวจซ้ำทุก 12–24 ชั่วโมง ถ้าลบ",
+   "Chloroquine <b>25 mg base/kg แบ่ง 3 วัน</b> + primaquine 0.25–0.5 mg/kg/วัน 14 วัน",
+   "G6PD พร่อง: พิจารณา <b>primaquine 0.75 mg/kg สัปดาห์ละครั้ง 8 สัปดาห์</b> โดยเฝ้าระวังเม็ดเลือดแตก",
+   "Severe malaria ทุก species: <b>IV artesunate 2.4 mg/kg ที่ 0, 12, 24 ชั่วโมง</b> แล้ววันละครั้ง"
+  ],
+  "mnemonic": "<b>\"ไวแวกซ์: ใหญ่ จุด ดิ้น แล้วหลับในตับ\"</b> → chloroquine ปลุกไม่ได้ ต้อง primaquine",
+  "guide": "WHO Guidelines for malaria (2023); แนวทางเวชปฏิบัติรักษาผู้ป่วยโรคไข้มาลาเรีย ประเทศไทย พ.ศ. 2564; Harrison 21st ed. 2022",
+  "opinion": "เห็นด้วยกับคีย์ P. vivax และ chloroquine + primaquine <b>ความมั่นใจสูง</b> ไฟล์ <b>ไม่มีรูปสเมียร์ของโจทย์</b> มีแค่แผงเทียบ 4 species ควรเติมการตรวจ G6PD และจำว่าชายแดนไทย-กัมพูชามี <b>falciparum ดื้อ artemisinin</b> จึงต้องแยกเชื้อให้ชัด",
+  "variants": [
+   "ได้ primaquine 3 วัน ปัสสาวะดำ ซีดลง → <b>หยุดยา</b> สงสัย G6PD deficiency",
+   "รักษา vivax ครบ อีก 3 เดือนไข้กลับมา ไม่ได้เข้าป่า → <b>relapse จาก hypnozoite</b>",
+   "Falciparum ไม่ซับซ้อนในไทย → <b>DHA-piperaquine 3 วัน + primaquine ครั้งเดียว</b>",
+   "ไข้จากชายแดน eschar ที่รักแร้ สเมียร์ลบ → <b>scrub typhus</b> ให้ doxycycline หรือ azithromycin"
+  ]
+ },
+ "SI132|Ro405–406|B5": {
+  "interp": "ข้อแล็บหญิง 40 ปีหอบลึก ไข้ และเคาะเอวขวาเจ็บ ถามการแปล acid-base พร้อมคำนวณ ความผิดปกติอีกสองอย่าง และโรค คำตอบคือ <b>wide AG metabolic acidosis จาก DKA ที่มี acute pyelonephritis เป็นตัวกระตุ้น</b>",
+  "why": "ขาด insulin ทำให้ไขมันสลายเป็น <b>ketoacid</b> กรดนี้ใช้ HCO3 จนเหลือ 7 และเหลือประจุลบที่วัดไม่ได้ <b>AG = 134 − 98 − 7 = 29</b> ร่างกายชดเชยด้วยการหายใจลึก (Kussmaul) ตาม Winter ได้ 1.5 × 7 + 8 = 18.5 ± 2 ค่าจริง 20 จึงชดเชยพอดี และ <b>ΔAG/ΔHCO3 = 17/17 = 1</b> แปลว่าไม่มีความผิดปกติอื่นซ้อน น้ำตาล 520 ดึงน้ำออกทางปัสสาวะจนขาดน้ำ BUN จึงถูกดูดกลับมากกว่า Cr ได้ <b>BUN:Cr ≈ 25</b> ส่วนการติดเชื้อเพิ่ม cortisol และ catecholamine ที่ต้าน insulin · ไฟล์จด <b>\"DKA with Acute pyelonephritis\"</b>",
+  "wrong": [
+   "<b>HHS</b> น้ำตาลสูงและขาดน้ำเหมือนกัน แต่ไม่เป็นกรดมาก — จะถูกถ้าเป็นชาย 75 ปี ซึม 1 สัปดาห์ <b>glucose 980 osmolality 345 pH 7.36</b> ketone ต่ำ",
+   "<b>Lactic acidosis จาก sepsis</b> ให้ wide AG เหมือนกันและมีไข้ — จะถูกถ้าเป็นผู้ป่วยความดันต่ำ มือเท้าเย็น <b>lactate 9</b> น้ำตาล 140 และ urine ketone ลบ",
+   "<b>Normal AG acidosis</b> HCO3 ต่ำเหมือนกันแต่ Cl ขึ้นแทน — จะถูกถ้าเป็นหญิงท้องเสียรุนแรง 3 วัน <b>Na 138 Cl 118 HCO3 10 (AG 10)</b> หรือเป็น RTA",
+   "<b>Uremic acidosis</b> จากไตวายทำให้ AG กว้างได้ แต่ต้องไตเสียมาก — จะถูกถ้าเป็น CKD ที่ <b>BUN 140 Cr 12</b> มี asterixis ซึ่ง Cr 1.9 ในข้อนี้ไม่พออธิบาย"
+  ],
+  "trap": "ตอบ DKA ถูกแต่ <b>ไม่แสดงการคำนวณ</b> หรือหยุดที่ AG โดยไม่ทำ Winter และ delta ratio ซึ่งไฟล์เตือนให้ดูต่อ — เขียนครบห้าบรรทัด <b>pH → HCO3 → Winter → AG → delta</b> แล้วจึงให้ชื่อโรคพร้อมตัวกระตุ้น",
+  "summary": [
+   "แกน: หอบลึก + น้ำตาลสูง + ketone + AG กว้าง = <b>DKA แล้วหาตัวกระตุ้นเสมอ</b>",
+   "<b>AG = Na − Cl − HCO3</b> (ปกติราว 10 ± 2) แก้ albumin: + 2.5 ต่อทุก 1 g/dL ที่ต่ำกว่า 4",
+   "Winter: <b>PaCO2 = 1.5 × HCO3 + 8 ± 2</b> สูงกว่า = มี respiratory acidosis ซ้อน",
+   "Delta ratio: &lt; 0.8 มี normal AG ร่วม · <b>1–2 AG กว้างล้วน</b> · &gt; 2 มี metabolic alkalosis ร่วม",
+   "เกณฑ์ DKA 2024: glucose ≥ 200 หรือมีเบาหวาน + <b>BHB ≥ 3 หรือ urine ketone ≥ 2+</b> + pH &lt; 7.3 และ/หรือ HCO3 &lt; 18",
+   "รักษา: <b>0.9% NaCl → ดู K → insulin 0.1 U/kg/h</b> · K &lt; 3.5 ให้ K ก่อน insulin",
+   "Glucose &lt; 250 เติม dextrose <b>หยุด insulin เมื่อกรดหาย</b> ไม่ใช่เมื่อน้ำตาลปกติ"
+  ],
+  "mnemonic": "<b>\"น้ำ–โพแทส–อินซูลิน–หาเหตุ\"</b> · สาเหตุ AG กว้าง: <b>GOLDMARK</b>",
+  "guide": "ADA/EASD/JBDS/AACE/DTS Consensus Report: Hyperglycemic Crises in Adults With Diabetes (2024); Harrison 21st ed. 2022",
+  "opinion": "เห็นด้วยกับคีย์ DKA with acute pyelonephritis <b>ความมั่นใจสูง</b> แต่ <b>ค่า ABG และแล็บทั้งหมด รวมอายุและเพศ Claude แต่ง</b> ให้ตรงคำแปลผลในไฟล์ ข้อจริงอาจเป็น mixed disorder จึงต้องคำนวณเองทุกครั้ง · consensus 2024 ใช้ <b>K 3.5</b> เป็นเส้นก่อนให้ insulin",
+  "variants": [
+   "กิน SGLT2 inhibitor อาเจียน glucose 180 pH 7.18 ketone สูง → <b>euglycemic DKA</b> รักษาแบบ DKA และหยุดยา",
+   "DKA K 2.9 → <b>ให้ KCl ก่อน</b> ยังไม่เริ่ม insulin จน K ถึง 3.5",
+   "เบาหวาน ไข้ ปวดเอว CT มีแก๊สในเนื้อไต → <b>emphysematous pyelonephritis</b> ให้ยาและระบาย",
+   "กรด AG กว้าง osmolar gap 30 ตามัว → <b>methanol</b> ให้ fomepizole หรือ ethanol"
+  ]
+ },
+ "SI132|Ro405–406|B6": {
+  "interp": "ภาพหลังส่วนบนมีปื้นสีน้ำตาลหลายวงขอบชัด คู่กับ KOH ที่เห็นทั้งเส้นสายและยีสต์เป็นกลุ่ม ถามบรรยายผื่น บรรยาย KOH และโรค คำตอบคือ <b>pityriasis versicolor จาก Malassezia</b>",
+  "why": "Malassezia เป็นยีสต์ประจำผิวที่ <b>ต้องใช้ไขมันจากต่อมไขมัน</b> จึงอยู่ที่หลัง อก และต้นแขน เมื่อร้อน ชื้น เหงื่อออกแบบไปค่าย มันเปลี่ยนเป็น <b>รูปเส้นสาย (hyphae)</b> แล้วรุกชั้น stratum corneum ทำให้ลอกเป็นขุยละเอียด กรด azelaic ที่เชื้อสร้างยับยั้ง tyrosinase ผิวจึงซีด ขณะที่การอักเสบทำให้บางคนคล้ำ จึงเรียก versicolor KOH ละลาย keratin เหลือให้เห็น <b>เส้นสั้น (spaghetti) กับยีสต์กลม (meatballs)</b> พร้อมกัน ซึ่งกลากไม่มียีสต์แบบนี้ · ไฟล์จด <b>\"resembling spaghetti and meatball pattern\"</b> และบอกว่าอยู่บริเวณ lipophilic area",
+  "wrong": [
+   "<b>Tinea corporis</b> เป็นเชื้อราและมีขุยเหมือนกัน แต่เป็นวงขอบนูนแดง ตรงกลางจาง — จะถูกถ้าเป็นชายคันที่ขาหนีบ <b>ขอบ active เป็นวงแหวน</b> KOH เห็น septate branching hyphae โดยไม่มียีสต์",
+   "<b>Vitiligo</b> เป็นปื้นขาวเหมือนกันแต่ขาวสนิทและไม่มีขุย — จะถูกถ้าเป็นหญิง 20 ปี ปื้น <b>depigmented สมมาตรรอบปากและหลังมือ</b> Wood's lamp ขาวสว่าง KOH ลบ",
+   "<b>Pityriasis rosea</b> อยู่ที่ลำตัวและมีขุย แต่เริ่มด้วยปื้นใหญ่หนึ่งปื้น — จะถูกถ้าเป็นชาย 22 ปี มี <b>herald patch</b> แล้ว 1 สัปดาห์ต่อมาผื่นกระจายเป็นรูปต้นคริสต์มาส",
+   "<b>Seborrheic dermatitis</b> เกิดบริเวณมันและสัมพันธ์กับ Malassezia แต่เป็นขุยมันเหลืองบนผื่นแดง — จะถูกถ้าเป็นผื่นที่ <b>ร่องจมูก คิ้ว และหนังศีรษะ</b> คันเป็น ๆ หาย ๆ"
+  ],
+  "trap": "เขียนแค่ \"hypopigmented macule\" ทั้งที่ภาพเด่นเป็น <b>ปื้นสีน้ำตาลคล้ำ</b> และลืมบอกขุย — ให้เขียนสีตามที่เห็น ใส่คำว่า <b>multiple, discrete, well-defined, fine scale, upper back</b> ให้ครบทุกองค์ประกอบ",
+  "summary": [
+   "แกน: ปื้นหลายสี ขุยละเอียด ที่หลังและอก + KOH เส้นสั้นปนยีสต์ = <b>pityriasis versicolor</b>",
+   "Macule <b>&lt; 1 cm</b> · patch ≥ 1 cm · papule นูน &lt; 1 cm · plaque นูนแบน ≥ 1 cm",
+   "KOH: Malassezia <b>เส้นสั้น + ยีสต์กลม</b> · dermatophyte เส้นยาวมีผนังกั้น · Candida pseudohyphae + budding",
+   "Wood's lamp: <b>เหลืองถึงส้มทอง</b> · erythrasma แดงปะการัง · vitiligo ขาวสว่าง",
+   "ขูดเบา ๆ แล้วขุยชัดขึ้น (<b>Besnier sign</b>) ช่วยเมื่อมองไม่เห็นขุย",
+   "รักษา: <b>ketoconazole 2% shampoo หรือ selenium sulfide 2.5%</b> ทาทิ้งไว้แล้วล้าง หรือ azole cream",
+   "เป็นกว้างหรือซ้ำ: <b>itraconazole 200 mg/วัน 5–7 วัน</b> สีผิวใช้เวลาหลายเดือนจึงกลับ"
+  ],
+  "mnemonic": "<b>\"สปาเกตตี้กับลูกชิ้น บนหลังที่มัน\"</b> = Malassezia",
+  "guide": "Fitzpatrick's Dermatology 9th ed. (2019) บท Yeast Infections; Harrison 21st ed. 2022",
+  "opinion": "เห็นด้วยกับคีย์บรรยายผื่นและ KOH <b>ความมั่นใจสูง</b> ภาพหลังและ KOH ตรงกับเกลื้อน ส่วน <b>ข้อ 6.3 ชื่อโรคและเชื้อ Claude เติม</b> เพราะไฟล์เขียนไว้ในโจทย์ว่า \"ได้เกลื้อนมา\" ควรเขียนชื่อ <b>pityriasis versicolor</b> คู่ชื่อเชื้อเสมอ",
+  "variants": [
+   "รักษาครบแล้ว ปื้นยังขาว แต่ขูดไม่มีขุย KOH ลบ → <b>สีผิวรอฟื้น</b> ไม่ต้องให้ยาซ้ำ",
+   "เกลื้อนกลับทุกหน้าร้อน → <b>ketoconazole shampoo ป้องกันเดือนละครั้ง</b> หรือก่อนช่วงเสี่ยง",
+   "ปื้นขาวชา ขนร่วง เส้นประสาทโต → <b>leprosy</b> ทำ slit-skin smear",
+   "วงแดงขอบนูนคัน ทา steroid แล้วลาม → <b>tinea incognito</b> ทำ KOH แล้วให้ antifungal ชนิดทาหรือกิน"
+  ]
+ },
+ "SI132|Ro405–406|B7": {
+  "interp": "EKG หัวใจเต้นเร็วสม่ำเสมอ QRS กว้าง ถามบรรยาย rate, axis, wave แล้วแปลผล ลักษณะ <b>wide QRS + แกนไฟฟ้าใน no man's land + รูปแบบคล้าย RBBB</b> ทำให้ตอบ <b>ventricular tachycardia</b>",
+  "why": "จุดกำเนิดอยู่ในกล้ามเนื้อ ventricle ไฟฟ้าจึงวิ่งผ่านกล้ามเนื้อทีละเซลล์ ไม่ผ่าน His-Purkinje <b>QRS จึงกว้างเกิน 0.12 s</b> จุดเริ่มที่ห้องซ้ายทำให้ห้องขวาถูกกระตุ้นทีหลัง V1 จึงเป็นบวกคล้าย <b>RBBB</b> และเมื่อไฟฟ้าย้อนจากล่างขึ้นบน lead I และ II เป็นลบ แกนจึงไปอยู่ <b>no man's land (−90° ถึง ±180°)</b> ซึ่ง SVT with aberrancy ทำได้ยาก เพราะยังลงตามทางนำปกติ V4–V6 ที่เป็นลบช่วยหนุน VT อีกข้อ ผู้ป่วยโรคหัวใจขาดเลือดที่มี wide-complex tachycardia มากกว่า 80% เป็น VT · ไฟล์จด <b>\"Regular 200-230 … No man's land … VT with RBBB\"</b>",
+  "wrong": [
+   "<b>SVT with aberrancy (RBBB)</b> กว้างและเร็วเหมือนกัน แต่แกนมักปกติหรือเอนเล็กน้อย และ V1 เป็น rSR' ที่หูหลังสูงกว่า — จะถูกถ้าเป็นหญิง 25 ปี หัวใจปกติ <b>EKG เดิมเป็น RBBB รูปเดียวกัน</b> และหายด้วย adenosine",
+   "<b>Hyperkalemia</b> ให้ QRS กว้างและแกนแปลกได้ แต่มักไม่เร็วขนาดนี้ — จะถูกถ้าเป็นผู้ป่วยไตวายขาดฟอกเลือด K 8.4 rate 70 <b>P หาย QRS กลืนกับ T เป็น sine wave</b> ให้ calcium ทันที",
+   "<b>Torsades de pointes</b> เป็น VT แต่ยอด QRS หมุนรอบเส้นฐานและไม่สม่ำเสมอ — จะถูกถ้าเป็นหญิงกินยา QT ยาว K 2.6 <b>ยอดคลื่นใหญ่สลับเล็ก</b> รักษาด้วย MgSO4",
+   "<b>AF with WPW</b> กว้างและเร็วมากเหมือนกัน แต่ R-R ไม่เท่ากันและรูป QRS เปลี่ยนไปเรื่อย — จะถูกถ้าเป็นชาย 20 ปี <b>irregular wide-complex เกิน 200/min</b> ห้ามให้ verapamil หรือ digoxin"
+  ],
+  "trap": "เห็น QRS กว้างรูป RBBB แล้วตอบ <b>SVT with RBBB</b> ให้ verapamil ซึ่งทำให้ความดันตกจนหัวใจหยุดได้ — กฎคือ <b>wide-complex tachycardia = VT ไว้ก่อน</b> และต้องเขียนตัวเลข rate จากแผ่นจริง",
+  "summary": [
+   "แกน: กว้าง เร็ว สม่ำเสมอ = <b>VT จนกว่าจะพิสูจน์ได้ว่าไม่ใช่</b> โดยเฉพาะในคนมีโรคหัวใจเดิม",
+   "หนุน VT: <b>AV dissociation, fusion/capture beat</b>, แกน no man's land, QRS &gt; 0.16 s, concordance",
+   "แกน: I และ aVF ลบทั้งคู่ = <b>extreme axis</b> · ลองตรวจว่าสลับสายแขนหรือไม่ด้วย",
+   "ไม่มีชีพจร → <b>defibrillation + CPR</b> · มีชีพจรแต่ช็อก ซึม เจ็บอก → <b>synchronized cardioversion 100 J</b>",
+   "คงที่: <b>amiodarone 150 mg IV ใน 10 นาที</b> หรือ procainamide แล้วเตรียม cardioversion",
+   "แก้เหตุ: ischemia, <b>K &gt; 4 และ Mg &gt; 2</b>, ยา, แผลเป็นจาก MI เก่า, cardiomyopathy",
+   "ระยะยาว: EF ≤ 35% หรือรอดจาก VT ที่ทำให้ทรุด → <b>ICD</b>"
+  ],
+  "mnemonic": "<b>\"กว้างคือ VT ไม่คงที่คือช็อก ไม่มีชีพจรคือ defib\"</b>",
+  "guide": "AHA Guidelines for CPR and ECC: Adult Tachycardia with a Pulse (2020); ESC Guidelines on Ventricular Arrhythmias (2022); Harrison 21st ed. 2022",
+  "opinion": "เห็นด้วยกับคีย์ VT รูปแบบ RBBB <b>ความมั่นใจสูง</b> แต่ <b>ไม่เห็นด้วยกับตัวเลข rate 200–230</b> เพราะวัดจากแผ่นนี้ R ห่างกันราว 1.6 ช่องใหญ่ ได้ <b>ประมาณ 185/min</b> (รูปเป็นสแกนเส้นกริดเบี้ยว จึงคลาดได้เล็กน้อย) และ V1 ดูเป็นยอดสูงกว้างมากกว่า rsR' ชัด ๆ ตอนสอบให้นับช่องจากแผ่นจริง แล้วเน้นว่ากว้าง สม่ำเสมอ และแกน no man's land",
+  "variants": [
+   "VT มีชีพจร BP 74/40 → <b>synchronized cardioversion</b> ทันที ไม่รอยา และให้ยานอนหลับสั้น ๆ ถ้ารู้ตัว",
+   "หลัง MI 2 ปี VT ซ้ำ EF 28% → <b>ICD</b> ร่วมกับ beta-blocker และยา HF ครบชุด",
+   "VT ในคนหนุ่มหัวใจปกติ LBBB แกนลง → <b>RVOT VT</b> ตอบสนองต่อ beta-blocker หรือ ablation",
+   "VT แล้วคลำชีพจรไม่ได้ → <b>unsynchronized shock 200 J</b> และเริ่ม CPR"
+  ]
+ }
+}

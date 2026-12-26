@@ -1,0 +1,205 @@
+{
+ "SI128|Ro401–404|16": {
+  "interp": "ตับแข็งมีท้องมาน น้ำขุ่น <b>PMN 7,200</b> และเชื้อปนกันหลายชนิด ถามวิธีแปลผลเป็นขั้น ชื่อภาวะ และสาเหตุ ผู้จดตอบ <b>secondary bacterial peritonitis</b> ไม่ใช่ SBP",
+  "why": "ขั้นแรกหา <b>SAAG = 2.6 − 0.8 = 1.8</b> เกิน 1.1 แปลว่าน้ำมาจาก portal hypertension ขั้นสองดู <b>PMN = 8,000 × 0.9 = 7,200</b> เกิน 250 จึงมี peritonitis แน่ ขั้นสามถามว่าเชื้อมาจากไหน SBP เกิดจากเชื้อตัวเดียวเล็ดผ่านผนังลำไส้ จำนวนน้อยจน Gram stain มักลบ ถ้าลำไส้ทะลุ เชื้อจำนวนมากหลายชนิดจะ<b>กินน้ำตาล ทำให้ glucose เหลือ 20</b> เซลล์แตกจน LDH 650 สูงกว่า ULN ของ serum และโปรตีนรั่วเป็น 2.4 จึงเข้า <b>Runyon ครบ 3 ข้อ</b> · ผู้จดในไฟล์เขียน <b>\"SEcondary bacterial peritonitis\"</b> และโจทย์เดิมบอก \"mixed infection\"",
+  "wrong": [
+   "<b>Spontaneous bacterial peritonitis</b> PMN ≥250 เหมือนกัน แต่<b>เชื้อเดียว glucose และ LDH ใกล้ปกติ</b> — จะถูกถ้า protein 0.8, glucose 90 เพาะขึ้น E. coli ตัวเดียว ซึ่งใช้ ceftriaxone กับ albumin ไม่ผ่าตัด",
+   "<b>TB peritonitis</b> ไข้และท้องมานเหมือนกัน แต่ <b>lymphocyte เด่นและ SAAG &lt;1.1</b> — จะถูกถ้าไข้เรื้อรัง น้ำหนักลด ADA &gt;39 U/L และ laparoscopy เห็นตุ่มขาวกระจาย",
+   "<b>Pancreatic ascites</b> น้ำขุ่นโปรตีนสูงได้ แต่คำตอบอยู่ที่ <b>amylase เกิน 1,000 U/L</b> — จะถูกถ้าเป็นคนดื่มหนัก ปวดท้องร้าวหลัง และ CT เห็น pseudocyst หรือท่อตับอ่อนรั่ว",
+   "<b>Polymicrobial bacterascites</b> เห็นเชื้อหลายชนิดเหมือนกัน แต่ <b>PMN &lt;250</b> — จะถูกถ้าเพิ่งเจาะโดนลำไส้ น้ำใส ผู้ป่วยไม่มีอาการ ให้เจาะซ้ำและติดตาม"
+  ],
+  "trap": "เห็นตับแข็งกับ PMN สูงแล้วตอบ <b>SBP</b> และให้แค่ ceftriaxone — ตัวหักคือ <b>เชื้อหลายชนิด + Runyon ≥2 ข้อ</b> ต้องเขียน <b>CT abdomen และปรึกษาศัลยแพทย์</b> ต่อทันที",
+  "summary": [
+   "ลำดับ: <b>ลักษณะน้ำ → SAAG → protein → cell count → Gram/culture → ตรวจเฉพาะโรค</b>",
+   "SAAG <b>≥1.1</b>: cirrhosis, heart failure, Budd–Chiari · <b>&lt;1.1</b>: TB, มะเร็ง, ตับอ่อน, nephrotic",
+   "SAAG สูง + protein <b>≥2.5</b> = คิดถึง cardiac ascites หรือ Budd–Chiari · &lt;2.5 = cirrhosis",
+   "Runyon (≥2 ใน 3): <b>protein &gt;1 g/dL, glucose &lt;50 mg/dL, LDH &gt;ULN ของ serum</b>",
+   "หลักฐานเสริมว่าลำไส้ทะลุ: ascitic <b>CEA &gt;5 ng/mL หรือ ALP &gt;240 U/L</b>",
+   "สาเหตุที่พบมากสุด: <b>hollow viscus perforation</b> รองลงมาคือฝีในช่องท้องหรือถุงน้ำดีอักเสบที่ยังไม่แตก",
+   "รักษา: ยาคลุม gram-negative กับ <b>anaerobe</b> เช่น pip-tazo + CT ด่วน + <b>source control</b>"
+  ],
+  "mnemonic": "<b>\"หลายเชื้อ น้ำตาลหาย LDH พุ่ง = ลำไส้รั่ว\"</b> · เชื้อเดียว = SBP",
+  "guide": "AASLD Practice Guidance: Ascites, SBP and Hepatorenal Syndrome 2021; EASL Decompensated Cirrhosis 2018; Harrison 21st ed. (2022)",
+  "opinion": "<b>เห็นด้วยกับผู้จด ความมั่นใจสูง</b> แต่<b>ค่าแลปทั้งหมด Claude แต่งเอง</b>ให้เข้า Runyon เพราะไฟล์บอกแค่ \"มีค่า lab ให้ + mixed infection\" ตัวเลขในข้อสอบจริงอาจต่าง ให้คำนวณ SAAG และ PMN ใหม่ทุกครั้ง",
+  "variants": [
+   "ตับแข็ง PMN 600 เชื้อ E. coli ตัวเดียว creatinine 1.8 → ceftriaxone + <b>albumin 1.5 g/kg วันแรก</b>",
+   "หาย SBP แล้วจะกลับบ้าน → <b>norfloxacin หรือ ciprofloxacin ป้องกันระยะยาว</b>",
+   "เจาะระบายน้ำ 8 ลิตรในครั้งเดียว → ให้ <b>albumin 6–8 g ต่อลิตร</b> ที่ระบาย",
+   "SAAG 1.6, protein 3.4, JVP สูง ตับโต → <b>cardiac ascites</b> ทำ echocardiogram"
+  ]
+ },
+ "SI128|Ro401–404|17": {
+  "interp": "ไข้ คอแข็ง ให้ดูเซลล์ใน CSF ซึ่งผู้จดบอกว่า <b>\"เจอแต่ neutrophils\"</b> ถามสามชั้นคือชื่อเซลล์ <b>ค่าปกติ 4 ตัว</b> และทิศทางที่เปลี่ยน จึงเป็นข้อที่ต้องจำตัวเลข",
+  "why": "ปกติ blood–brain barrier กันทั้งเซลล์และโปรตีน CSF จึงมีแค่ mononuclear 0–5 ตัว แบคทีเรียกระตุ้น cytokine เรียก <b>neutrophil</b> เข้ามาและทำให้ barrier รั่ว โปรตีนจึงขึ้นเกิน 100 mg/dL หนองและการบวมขวางการดูดกลับ CSF ทำให้ <b>opening pressure สูง</b> ส่วน glucose ลดเพราะตัวขนส่งเข้าสมองเสียและทั้งเชื้อกับเม็ดขาวใช้น้ำตาลเอง ต้องเทียบกับ serum ที่เจาะพร้อมกัน โดย <b>ratio ≤0.4</b> สนับสนุนแบคทีเรีย รวมแล้วขึ้นสามอย่าง ลงหนึ่งอย่าง · ผู้จดในไฟล์ตอบแค่เรื่องเซลล์ ค่าปกติและทิศทาง<b>ไฟล์ไม่มีเฉลย</b>",
+  "wrong": [
+   "<b>Viral meningitis</b> ไข้คอแข็งเหมือนกัน แต่ <b>lymphocyte เด่น glucose ปกติ</b> — จะถูกถ้าผู้ป่วยรู้ตัวดี WBC ราว 100 โปรตีนต่ำกว่า 100 และหายเองใน 7–10 วัน",
+   "<b>TB meningitis</b> glucose ต่ำโปรตีนสูงเหมือนกัน แต่ <b>lymphocyte เด่นและเป็นมาหลายสัปดาห์</b> — จะถูกถ้ามี cranial nerve 6 palsy, hydrocephalus, ADA สูง และ Xpert Ultra บวก",
+   "<b>Cryptococcal meningitis</b> opening pressure สูงมากเหมือนกัน แต่เซลล์น้อยและเป็น lymphocyte — จะถูกถ้าเป็นผู้ป่วย HIV ที่ CD4 &lt;100 และ <b>cryptococcal antigen หรือ India ink บวก</b>",
+   "<b>Subarachnoid hemorrhage</b> คอแข็งเหมือนกัน แต่ CSF เต็มไปด้วย <b>RBC และ xanthochromia</b> — จะถูกถ้าปวดหัวรุนแรงที่สุดในชีวิตทันทีทันใด ไข้ไม่เด่น และ CT เห็นเลือด"
+  ],
+  "trap": "ตอบค่าปกติโดย<b>ไม่ใส่หน่วย</b> ลืมว่า normal ต้องไม่มี PMN เลย หรืออ่าน glucose โดยไม่เทียบ serum — เขียนเป็นตาราง <b>ปกติ | ในรายนี้</b> จะไม่ตกตัวใดตัวหนึ่ง",
+  "summary": [
+   "ปกติ: <b>OP 10–20 cmH<sub>2</sub>O · WBC 0–5 ไม่มี PMN · protein 15–45 · glucose 45–80 mg/dL หรือ ≥0.6 ของ serum</b>",
+   "แบคทีเรีย: <b>OP ↑ WBC ↑ (PMN) protein ↑ glucose ↓</b> มัก WBC 100–10,000",
+   "ไวรัส: lymphocyte, <b>glucose ปกติ</b> · TB/รา: lymphocyte, <b>glucose ต่ำ</b> protein สูง",
+   "Traumatic tap: หัก WBC 1 ตัวต่อ <b>RBC 500–1,000 ตัว</b> และเลือดจางลงในหลอดท้าย ๆ",
+   "CT ก่อน LP เมื่อ<b>ซึมมาก focal deficit papilledema ชักใหม่ หรือภูมิคุ้มกันต่ำ</b>",
+   "ถ้าต้องรอ CT: <b>hemoculture → dexamethasone + ceftriaxone + vancomycin</b> ก่อน แล้วค่อย LP",
+   "อายุ &gt;50 ปี ตั้งครรภ์ หรือภูมิคุ้มกันต่ำ เติม <b>ampicillin</b> 2 g ทุก 4 ชั่วโมง คลุม Listeria"
+  ],
+  "mnemonic": "<b>\"สามขึ้น หนึ่งลง\"</b>: ความดัน เซลล์ โปรตีน ขึ้น · น้ำตาลลง = แบคทีเรีย",
+  "guide": "IDSA Practice Guidelines for Bacterial Meningitis 2004; ESCMID Guideline: Acute Bacterial Meningitis 2016; Harrison 21st ed. (2022)",
+  "opinion": "<b>เห็นด้วยกับผู้จดว่าเป็น neutrophil ความมั่นใจสูง</b> ทั้งที่<b>ไม่มีรูปในไฟล์</b> ค่าปกติมาจากตำรา ต่างกันเล็กน้อยได้ ในไทยควรเอ่ยถึง <b>Streptococcus suis</b> ถ้ามีประวัติกินหมูดิบหรือหูดับ",
+  "variants": [
+   "กินลาบหมูดิบ 2 วันก่อน ไข้ คอแข็ง หูดับ → <b>Streptococcus suis</b> ให้ ceftriaxone หรือ penicillin",
+   "ทหารเกณฑ์ ไข้ คอแข็ง จ้ำม่วงลามเร็ว ช็อก → <b>meningococcemia</b> แยก droplet และให้ยาผู้สัมผัส",
+   "กินหอยดิบ ปวดหัว CSF eosinophil 30% → <b>Angiostrongylus</b> ให้ steroid และ LP ลดความดัน",
+   "HIV ปวดหัว OP 38 cmH<sub>2</sub>O antigen บวก → <b>LP ระบายซ้ำทุกวัน</b> ร่วมกับ amphotericin B"
+  ]
+ },
+ "SI128|Ro401–404|CRQ 1": {
+  "interp": "หญิง 30 ปี ประจำเดือนนานครั้งละ 10 วัน 2 เดือน และมี <b>petechiae ขาสองข้าง</b> ถามซักประวัติและส่งแลป ต้องเดินสองทางพร้อมกันคือ <b>heavy menstrual bleeding</b> กับ bleeding disorder",
+  "why": "เกล็ดเลือดอุดรอยรั่วของหลอดเลือดเล็กเป็นด่านแรก เมื่อขาดหรือทำงานไม่ได้ เลือดจะซึมที่<b>ผิวหนังและเยื่อบุ</b> จึงเห็น petechiae ในที่ที่แรงดันสูงคือขา และเลือดประจำเดือนไหลไม่หยุด ส่วน coagulation factor ทำ clot ให้แข็งแรง ถ้าขาดจะออกในข้อหรือกล้ามเนื้อแทน การถามรูปแบบเลือดจึง<b>ชี้ไปที่เกล็ดเลือดก่อนเห็นแลป</b> เพิ่งเป็น 2 เดือนและเคยถอนฟันได้ปกติบอกว่าเป็นโรคที่เกิดภายหลัง เช่น ITP, SLE, HIV หรือ marrow failure จึงเริ่มด้วย <b>CBC + PBS + PT/aPTT + pregnancy test</b> · ผู้จดในไฟล์เขียน <b>\"approach of hypermenorrhea, approach of bleeding disorder\"</b>",
+  "wrong": [
+   "ซักแต่<b>เรื่องนรีเวช</b> แล้วส่ง ultrasound อย่างเดียว ไม่อธิบาย petechiae — จะถูกถ้าไม่มีจ้ำเลือดที่อื่น เกล็ดเลือดปกติ และคลำได้<b>มดลูกโตจาก myoma</b>",
+   "สรุปว่าเป็น <b>ITP จากเกล็ดเลือดต่ำทันที</b> โดยไม่ดูสเมียร์ พลาด TTP และ leukemia — ที่ถูกคือดู PBS หา <b>schistocyte, blast และ platelet clumping</b> ก่อนเรียก ITP",
+   "<b>von Willebrand disease</b> ให้ประจำเดือนมากและเลือดออกเยื่อบุเหมือนกัน แต่มักเป็น<b>ตั้งแต่มีประจำเดือนครั้งแรก</b> — จะถูกถ้าแม่เป็นด้วย เลือดออกนานหลังถอนฟัน และเกล็ดเลือดปกติ",
+   "<b>Dengue</b> petechiae และเกล็ดเลือดต่ำเหมือนกัน แต่เป็นเฉียบพลันไม่กี่วัน — จะถูกถ้ามี<b>ไข้สูง 5 วัน</b> ปวดเมื่อย WBC ต่ำ Hct เพิ่ม และประจำเดือนมากแค่รอบนี้"
+  ],
+  "trap": "ลืมถาม <b>โอกาสตั้งครรภ์และยา</b> (aspirin, NSAIDs, anticoagulant, valproate, สมุนไพร) — สองเรื่องนี้เปลี่ยนการรักษาทันที และต้องส่ง <b>urine pregnancy test</b> ในหญิงวัยเจริญพันธุ์ทุกคน",
+  "summary": [
+   "แกน: <b>petechiae/เยื่อบุ = เกล็ดเลือด</b> · ข้อ/กล้ามเนื้อ = coagulation factor",
+   "ซักประจำเดือน: รอบ จำนวนวัน แผ่น/วัน ลิ่มเลือด LMP · <b>&gt;8 วันหรือ &gt;80 mL</b> ถือว่ามาก",
+   "ซักหาสาเหตุ: ยา SLE ไข้ น้ำหนักลด ปวดกระดูก ตับ <b>เสี่ยง HIV/HCV</b> และครอบครัว",
+   "แลปรอบแรก: <b>CBC, PBS, PT, aPTT, pregnancy test, ferritin</b> แล้วส่งต่อตามผล",
+   "เกล็ดเลือดต่ำเดี่ยว ๆ: <b>HIV, HCV, HBsAg, ANA</b> · ไขกระดูกเมื่อหลายสายผิดปกติหรือสเมียร์แปลก",
+   "ทุกค่าปกติแต่เลือดออก: <b>VWF antigen, VWF activity, factor VIII</b> และ platelet function",
+   "ITP รักษาเมื่อ <b>&lt;30,000 หรือมีเลือดออก</b>: prednisolone 1 mg/kg หรือ dexamethasone 40 mg 4 วัน"
+  ],
+  "mnemonic": "<b>\"จุดแดง = เกล็ด, ข้อบวม = factor\"</b> และอย่าลืม \"ท้อง–ยา–SLE–HIV\"",
+  "guide": "FIGO PALM-COEIN 2018; ASH Guidelines for Immune Thrombocytopenia 2019; International Consensus Report on ITP (Provan et al.) 2019",
+  "opinion": "เห็นด้วยกับแนวของผู้จดสองทาง <b>ความมั่นใจปานกลางถึงสูง</b> แต่ไฟล์ให้แค่หัวข้อ บทผู้ป่วย<b>Claude แต่ง</b> ตอนสอบให้ตั้ง <b>ITP เป็นอันดับแรก</b> แล้วบอกว่าต้องตัด secondary cause ก่อน",
+  "variants": [
+   "Hb 7, platelet 9,000, schistocyte, ซึม creatinine ขึ้น → <b>TTP</b> ทำ plasma exchange ห้ามรอ ADAMTS13",
+   "ITP platelet 5,000 เลือดออกในสมอง → <b>IVIG + steroid + platelet transfusion</b>",
+   "aPTT ยาว VWF activity ต่ำ ประจำเดือนมากแต่สาว → <b>desmopressin หรือ tranexamic acid</b>",
+   "เกล็ดเลือด 40,000 แต่สเมียร์จับกลุ่ม → <b>pseudothrombocytopenia</b> เจาะใหม่ด้วย citrate"
+  ]
+ },
+ "SI128|Ro401–404|CRQ 2": {
+  "interp": "ได้ ciprofloxacin IV 10 นาทีแล้ว<b>wheeze, SpO<sub>2</sub> 90% และ BP ตก</b> = anaphylaxis ถามสามส่วนคือวินิจฉัยพร้อมเหตุผล <b>การรักษา</b> และการป้องกันซ้ำระหว่างนอนโรงพยาบาล",
+  "why": "ยาไปกระตุ้น mast cell ทั้งผ่าน IgE และผ่าน receptor MRGPRX2 โดยตรง จึงเกิดได้แม้<b>ได้ยาเป็นครั้งแรก</b> histamine กับ leukotriene ทำให้หลอดลมหดและหลอดเลือดขยายรั่วพร้อมกัน เวลา 10 นาทีหลังยาจึงเข้าเกณฑ์ WAO 2020 แม้ไม่เห็นผื่น <b>Epinephrine</b> แก้ได้ทุกกลไกในตัวเดียว α1 บีบหลอดเลือด β1 เพิ่มแรงบีบหัวใจ β2 ขยายหลอดลมและหยุด mast cell ฉีด <b>IM ที่ต้นขาด้านข้าง</b>เพราะดูดซึมเร็วกว่าใต้ผิวหนังหรือต้นแขน ส่วน antihistamine แก้แค่ผื่นคัน · ผู้จดในไฟล์เขียน <b>\"anaphylaxis - epinephrine - drug allergy precaution\"</b>",
+  "wrong": [
+   "ให้ <b>chlorpheniramine กับ dexamethasone ก่อน</b> แล้วรอดูอาการ ทำให้ epinephrine ช้าและเสี่ยงตาย — ที่ถูกคือ <b>epinephrine 0.5 mg IM ทันที</b> แล้วค่อยให้ยาสองตัวนี้เป็นตัวเสริม",
+   "ฉีด <b>epinephrine 1 mg IV push</b> ซึ่งเป็นขนาดของ cardiac arrest ทำให้หัวใจเต้นผิดจังหวะหรือ MI — จะถูกถ้าผู้ป่วย<b>คลำชีพจรไม่ได้</b>แล้ว ตาม ACLS",
+   "<b>Acute asthma</b> wheeze และ SpO<sub>2</sub> ต่ำเหมือนกัน แต่ความดันมักปกติหรือสูง — จะถูกถ้าเป็นคนหอบหืดเดิมหลังเป็นหวัด <b>ไม่เกี่ยวกับเวลาให้ยา</b> และดีขึ้นหลังพ่น salbutamol",
+   "<b>Septic shock จาก UTI</b> BP ตกได้จริง แต่ไม่เกิดทันทีใน 10 นาทีและ<b>ไม่ทำให้ wheeze</b> — จะถูกถ้าไข้หนาวสั่น ชีพจรเร็วมาหลายชั่วโมง lactate สูง และปอดฟังโล่ง"
+  ],
+  "trap": "ลืม<b>หยุดยาและเปลี่ยนสาย IV</b> เป็นข้อแรก หรือให้ผู้ป่วยลุกนั่งทั้งที่ BP ตก ซึ่งทำให้หัวใจไม่มีเลือดกลับ — ให้<b>นอนราบยกขา</b> เว้นแต่หอบมากจึงกึ่งนั่งได้",
+  "summary": [
+   "เกณฑ์: ผิวหนัง/เยื่อบุ + ระบบอื่น หรือ<b>สัมผัสสิ่งแพ้แล้ว BP ตก/bronchospasm/laryngeal edema</b>",
+   "<b>Epinephrine 1:1,000 0.01 mg/kg สูงสุด 0.5 mg IM</b> ต้นขาด้านข้าง ซ้ำทุก 5–15 นาที",
+   "พร้อมกัน: O<sub>2</sub> high flow, <b>NSS 1–2 L เร็ว</b>, เตรียมใส่ท่อเมื่อเสียงแหบหรือมี stridor",
+   "ไม่ตอบสนองหลัง IM 2 ครั้ง = <b>epinephrine IV infusion</b> · ใช้ β-blocker ให้ <b>glucagon</b>",
+   "เฝ้าดู <b>6–12 ชั่วโมงขึ้นไป</b>เพราะ biphasic · เจาะ <b>tryptase</b> ภายใน 1–4 ชั่วโมง",
+   "ป้องกัน: บันทึกแพ้ยา สายรัดข้อมือ บัตรแพ้ยา แจ้งเภสัชกร <b>เลี่ยง fluoroquinolone ทั้งกลุ่ม</b>",
+   "เปลี่ยนยา UTI ตาม culture เช่น <b>ceftriaxone</b> รายงาน ADR และให้ข้อมูลญาติด้วย"
+  ],
+  "mnemonic": "<b>\"หยุด–ขา–ท่า–น้ำ–ออกซิเจน\"</b>: หยุดยา ฉีดต้นขา นอนยกขา ให้น้ำ ให้ O<sub>2</sub>",
+  "guide": "World Allergy Organization Anaphylaxis Guidance 2020; Resuscitation Council UK Anaphylaxis Guideline 2021",
+  "opinion": "<b>เห็นด้วยกับผู้จดครบทั้งสามส่วน ความมั่นใจสูง</b> ส่วน vital signs และผื่นในบทเป็นสิ่งที่ <b>Claude แต่ง</b> ตอนสอบให้เขียน<b>ขนาด ทาง และตำแหน่งฉีด epinephrine</b> ครบ ไม่ใช่แค่ชื่อยา",
+  "variants": [
+   "หน้าคอแดงคันระหว่างหยด vancomycin เร็ว BP ปกติ → <b>vancomycin infusion reaction</b> หยดช้าลง",
+   "กิน propranolol ฉีด epinephrine 2 ครั้ง BP ยัง 70/40 → <b>glucagon 1–5 mg IV</b>",
+   "ปากบวมซ้ำ ๆ ไม่มีลมพิษ กิน enalapril → <b>ACEI angioedema</b> หยุดยาและดูทางเดินหายใจ",
+   "แพ้ penicillin รุนแรงแต่เป็น syphilis ขณะตั้งครรภ์ → <b>penicillin desensitization</b>"
+  ]
+ },
+ "SI128|Ro401–404|CRQ 3": {
+  "interp": "ชาย 65 ปี ischemic cardiomyopathy ใส่ stent <b>เหนื่อยและบวมแย่ลงใน 1 สัปดาห์</b> มี crepitation กับ pitting edema 3+ ถาม<b>ชื่อภาวะ</b> และซักประวัติ<b>หาตัวกระตุ้น</b>",
+  "why": "หัวใจซ้ายบีบไม่พอ แรงดันย้อนเข้าปอดจึงมี fine crepitation เมื่อหัวใจขวารับไม่ไหวจึงบวมที่ขา รวมเป็น <b>acute decompensated biventricular heart failure</b> ผู้ป่วยที่เคยคงที่จะทรุดเมื่อมีสิ่งเพิ่มเกลือน้ำหรือลดแรงบีบ การซักจึงไล่หา <b>ischemia, arrhythmia, ขาดยา, เกลือ, ติดเชื้อ, ยา</b> โดย NSAIDs ยับยั้ง prostaglandin ทำให้ไตเก็บโซเดียม ส่วน <b>pioglitazone</b> กระตุ้น PPAR-γ ที่ collecting duct ให้คั่งน้ำ ทุกข้อแก้ได้จึงต้องถามครบ · ผู้จดในไฟล์เขียน <b>\"acute decompensated biventricular HF - approach cause of HF\"</b>",
+  "wrong": [
+   "<b>Nephrotic syndrome</b> บวมกดบุ๋มในคนเบาหวานเหมือนกัน แต่<b>นอนราบได้และหน้าบวมตอนเช้า</b> — จะถูกถ้าปัสสาวะเป็นฟอง UPCR เกิน 3.5 albumin ต่ำ และปอดฟังโล่ง",
+   "<b>COPD exacerbation</b> เหนื่อยมากขึ้นเหมือนกัน แต่เป็น <b>wheeze กับเสมหะเปลี่ยนสี</b> — จะถูกถ้าสูบบุหรี่มานาน อกถัง ขาไม่บวม และ NT-proBNP ปกติ",
+   "ซักแค่<b>ความรุนแรงของเหนื่อย</b> (NYHA, orthopnea, PND) แล้วจบ ไม่ได้คำตอบเรื่องสาเหตุ — ที่ถูกคือใช้เวลาส่วนใหญ่ถาม<b>ตัวกระตุ้นทีละหมวด</b> แล้วสรุปให้ผู้คุมฟัง",
+   "ไม่ถามเรื่อง<b>เจ็บอกและการหยุด antiplatelet</b> พลาด stent thrombosis ซึ่งอันตรายที่สุด — ที่ถูกคือถามเป็นข้อแรก และบอกว่าจะทำ <b>EKG กับ troponin ทุกราย</b> แม้ไม่เจ็บอกเพราะเป็นเบาหวาน"
+  ],
+  "trap": "ลืมถาม <b>ยาที่ซื้อเองและยาที่เพิ่งเปลี่ยน</b> ทั้ง diclofenac, steroid, pioglitazone, ยาชุด — ให้ถามว่า<b>\"นอกจากยาโรงพยาบาล กินอะไรอีกไหม\"</b> และ \"ยาหมดหรือขาดช่วงไหม\"",
+  "summary": [
+   "ชื่อเต็ม: <b>acute decompensated HF, biventricular</b> จาก ischemic cardiomyopathy",
+   "ซ้าย: dyspnea, orthopnea, PND, crepitation · ขวา: <b>edema, JVP สูง, ตับโต, ascites</b>",
+   "ตัวกระตุ้น CHAMPIT: <b>aCS, Hypertension, Arrhythmia, Mechanical, PE, Infection, Tamponade</b>",
+   "ฝั่งผู้ป่วยและยา: ขาดยา อาหารเค็ม น้ำมาก <b>NSAIDs, TZD, verapamil/diltiazem</b>, ซีด, ไทรอยด์",
+   "Profile: wet/dry × warm/cold · <b>warm–wet</b> พบมากสุด → IV loop diuretic · cold = inotrope",
+   "Furosemide IV = <b>1–2.5 เท่าของขนาดกินต่อวัน</b> ดูปัสสาวะและ urine Na ที่ 2–6 ชั่วโมง",
+   "ก่อนกลับบ้าน: เริ่ม <b>ARNI/ACEI, β-blocker, MRA, SGLT2i</b> และสอนชั่งน้ำหนักทุกเช้า"
+  ],
+  "mnemonic": "<b>\"หัวใจ–จังหวะ–ยา–เกลือ–เชื้อ–ดัน\"</b> 6 หมวดที่ต้องถามใน ADHF",
+  "guide": "ESC Guidelines for Heart Failure 2021 + 2023 Focused Update; AHA/ACC/HFSA Heart Failure Guideline 2022",
+  "opinion": "<b>เห็นด้วยกับผู้จดเรื่องชื่อภาวะ ความมั่นใจสูง</b> ส่วนรายการตัวกระตุ้นมั่นใจปานกลาง เพราะไฟล์เขียนแค่ approach และ<b>บทผู้ป่วย Claude แต่ง</b> ให้ถาม ischemia ก่อน แล้วยาที่ทำให้บวม",
+  "variants": [
+   "ADHF BP 80/50 มือเท้าเย็น ซึม → <b>cardiogenic shock</b> ให้ norepinephrine/inotrope หาสาเหตุ",
+   "BP 210/120 หอบทันที ปอดเต็มไปด้วยน้ำ → <b>IV nitroglycerin + NIV + furosemide</b>",
+   "HFrEF กับเบาหวาน ต้องเลือกยาเบาหวานเพิ่ม → <b>SGLT2 inhibitor</b> เลี่ยง pioglitazone",
+   "หลังได้ diuretic แล้ว K 2.8 ใจสั่น → <b>เติม K และตรวจ Mg</b> ให้ K อย่างน้อย 4.0"
+  ]
+ },
+ "SI128|Ro401–404|CRQ 4": {
+  "interp": "ชาย 60 ปี ไม่สูบบุหรี่ <b>ไอแห้ง 2 เดือน CXR ปกติ AFB ลบ</b> = chronic cough ถามซักประวัติต่อและแยกโรค 4 ชื่อ คะแนนอยู่ที่<b>ถามยาและอาการของแต่ละสาเหตุ</b>",
+  "why": "ไอเกิน 8 สัปดาห์นับเป็นเรื้อรัง เมื่อไม่สูบบุหรี่และฟิล์มปกติ โอกาสเป็นมะเร็งหรือ TB ลดลงมาก เหลือสาเหตุที่<b>กระตุ้น cough receptor โดยไม่ทิ้งรอยบนฟิล์ม</b> น้ำมูกไหลลงคอกระตุ้นที่ pharynx, asthma ทำให้หลอดลมไว, กรดไหลย้อนกระตุ้นผ่าน vagus และ <b>ACE inhibitor</b> ทำให้ bradykinin กับ substance P ไม่ถูกทำลายจึงสะสมในหลอดลม ยานี้เริ่มมานานหลายเดือนก็ทำให้ไอได้ จึงต้องถามทุกคน และเป็นสาเหตุที่<b>พิสูจน์ง่ายที่สุดด้วยการหยุดยา</b> · ผู้จดในไฟล์เขียนแค่ <b>\"approach of chronic cough\"</b> ไม่ได้ให้ชื่อโรค",
+  "wrong": [
+   "<b>Pulmonary TB</b> เป็นโรคแรกที่คนไทยนึกถึง แต่ฟิล์มปกติทำให้โอกาสต่ำ — จะถูกถ้ามี<b>ไข้ต่ำ เหงื่อออกกลางคืน น้ำหนักลด</b> หรือ wheeze เฉพาะที่ ซึ่งชวนคิด endobronchial TB",
+   "<b>Lung cancer</b> อายุ 60 ปีต้องคิดถึง แต่ไม่สูบบุหรี่และฟิล์มปกติจึงไม่ใช่สี่อันดับแรก — จะถูกถ้ามี<b>ไอเป็นเลือด เสียงแหบ น้ำหนักลด</b> แล้วต้อง CT chest แม้ฟิล์มปกติ",
+   "<b>COPD</b> ไอเรื้อรังในคนอายุมากเหมือนกัน แต่ต้องมีเสมหะ เหนื่อย และประวัติสัมผัส — จะถูกถ้า<b>สูบบุหรี่ &gt;10 pack-year หรือเผาถ่าน</b> และ FEV1/FVC &lt;0.7 หลังพ่นยา",
+   "<b>Post-infectious cough</b> ไอแห้งหลังหวัดเหมือนกัน แต่มัก<b>3–8 สัปดาห์แล้วหายเอง</b> — จะถูกถ้าเริ่มไอตามหลังไข้หวัด 4 สัปดาห์ก่อน หรือไอเป็นชุดจนอาเจียนแบบ pertussis"
+  ],
+  "trap": "ถามว่า \"กินยาอะไรไหม\" แล้วผู้ป่วยตอบแค่ \"ยาความดัน\" ก็ผ่านไป — ต้องถาม<b>ชื่อยาและวันที่เริ่มหรือเปลี่ยน</b> เพราะ <b>enalapril</b> ทำให้ไอได้แม้ผ่านไปหลายเดือน",
+  "summary": [
+   "เกณฑ์เวลา: &lt;3 สัปดาห์ เฉียบพลัน · 3–8 กึ่งเฉียบพลัน · <b>&gt;8 สัปดาห์ เรื้อรัง</b>",
+   "ชื่อที่ตอบ: <b>ACEI cough, UACS, asthma (cough-variant), GERD</b> ± NAEB",
+   "UACS: กระแอม คัดจมูก น้ำมูกลงคอ · Asthma: <b>ไอกลางคืน อากาศเย็น ออกแรง</b> · GERD: หลังอิ่ม นอนราบ",
+   "ACEI: หยุดแล้วดีขึ้นใน <b>1–4 สัปดาห์</b> บางรายถึง 3 เดือน เปลี่ยนเป็น <b>ARB</b>",
+   "Red flag: <b>เลือด เสียงแหบ น้ำหนักลด กลืนลำบาก ปอดอักเสบซ้ำ</b> → CT chest/bronchoscopy",
+   "ตรวจต่อ: <b>spirometry ± methacholine, FeNO หรือ sputum eosinophil</b> ถ้าไม่มีให้ลองรักษาทีละโรค",
+   "NAEB: ไอแห้ง spirometry ปกติ methacholine ลบ แต่ <b>eosinophil ในเสมหะสูง</b> ตอบสนองต่อ ICS"
+  ],
+  "mnemonic": "<b>\"ยา–จมูก–หอบ–กรด\"</b> = ACEI, UACS, asthma, GERD",
+  "guide": "CHEST Expert Panel Report: Classification of Cough and Management of Chronic Cough 2018; ERS Guidelines on Chronic Cough 2020",
+  "opinion": "ไฟล์ให้แค่หัวข้อ approach of chronic cough ชื่อ 4 โรคและ<b>บทผู้ป่วย Claude แต่ง</b> แต่ตรงแนวทาง <b>ความมั่นใจสูง</b> ในไทยควรพูดเสริมว่า AFB ลบครั้งเดียว<b>ยังไม่ตัด endobronchial TB</b>",
+  "variants": [
+   "ไอกลางคืน wheeze เวลาวิ่ง FEV1 เพิ่ม 15% และ 300 mL หลังพ่นยา → <b>asthma</b> เริ่ม ICS–formoterol",
+   "ไอเรื้อรัง อ้วน แสบอกหลังอาหารและเวลานอนราบ → <b>ลดน้ำหนัก ยกหัวเตียง + PPI</b>",
+   "หยุด enalapril 3 เดือนแล้วยังไอ → <b>หาสาเหตุอื่น</b> เริ่มจาก UACS และ spirometry",
+   "ไอแห้ง เหนื่อย นิ้วปุ้ม velcro crackles สองฐานปอด → <b>IPF</b> ทำ HRCT"
+  ]
+ },
+ "SI128|Ro401–404|CRQ 5": {
+  "interp": "หญิง 35 ปี <b>malar + discoid rash</b> ปัสสาวะเป็นเลือดและฟอง 2 สัปดาห์ ถามวินิจฉัยและ<b>สิ่งที่คาดว่าจะเห็นในปัสสาวะ</b> ต้องแปลอาการเป็นตะกอนของ <b>proliferative lupus nephritis</b>",
+  "why": "Anti-dsDNA จับ antigen เป็น <b>immune complex</b> ไปติดที่ glomerulus กระตุ้น complement จน C3 และ C4 ต่ำ ถ้าติดฝั่ง subendothelial จะอักเสบรุนแรง ผนัง capillary แตก RBC จึงเล็ดออกมาเบี้ยวเป็น <b>dysmorphic RBC</b> และหล่อเป็น <b>RBC cast</b> ใน tubule ส่วน podocyte ที่เสียทำให้โปรตีนรั่วจนเป็นฟอง ปัสสาวะที่มีทั้งเลือดและฟองจึงบอกว่าเป็น class III/IV มากกว่า class V ล้วน การรักษาต่างกันตาม class จึงต้องทำ <b>kidney biopsy</b> · ผู้จดในไฟล์เขียน <b>\"lupus nephritis\"</b> แต่ไม่ได้เขียนผลปัสสาวะ",
+  "wrong": [
+   "<b>IgA nephropathy</b> ปัสสาวะเลือดและโปรตีนเหมือนกัน แต่<b>ไม่มีผื่นหน้าและ complement ปกติ</b> — จะถูกถ้าปัสสาวะสีโค้กพร้อมเจ็บคอ 1–2 วันซ้ำหลายครั้งในคนแข็งแรง",
+   "<b>Diabetic nephropathy</b> ปัสสาวะเป็นฟองเหมือนกัน แต่<b>ตะกอนเงียบ</b>ไม่มี RBC cast — จะถูกถ้าเป็นเบาหวานนานเกิน 10 ปี มี retinopathy และโปรตีนเพิ่มช้า ๆ เป็นปี",
+   "<b>Rosacea</b> แก้มแดงสองข้างคล้าย malar rash แต่มี<b>ตุ่มหนองและลามเข้าร่องแก้ม</b> — จะถูกถ้าหน้าแดงเวลาร้อนหรือกินเผ็ด ไม่มีปวดข้อ และปัสสาวะปกติ",
+   "เขียนผลปัสสาวะแค่ <b>\"RBC และ protein\"</b> ซึ่งแยกจากนิ่วหรือ UTI ไม่ได้ — ที่ถูกคือระบุ <b>dysmorphic RBC, RBC cast</b> ± WBC cast และค่าโปรตีน UPCR &gt;0.5 g/g"
+  ],
+  "trap": "ตอบแค่ \"SLE\" หรือแค่ \"glomerulonephritis\" ได้คะแนนไม่เต็ม — ให้เขียน <b>SLE with lupus nephritis</b> และเอ่ยคำว่า <b>RBC cast</b> เสมอ เพราะเป็นคำที่ชี้ glomerulus แน่ที่สุด",
+  "summary": [
+   "แกน: <b>malar/discoid rash + ตะกอน active = lupus nephritis</b> จนกว่าจะพิสูจน์เป็นอื่น",
+   "UA: <b>proteinuria, dysmorphic RBC, RBC cast</b>, WBC cast, granular cast · nephrotic มี oval fat body",
+   "Malar rash <b>เว้นร่องแก้ม</b> ไวแดด ไม่เป็นแผลเป็น · discoid เป็นแผ่นหนามี<b>แผลเป็นและ plug</b>",
+   "EULAR/ACR 2019: <b>ANA ≥1:80 เป็นประตูแรก</b> แล้วรวมคะแนนให้ได้ ≥10 (class III/IV ได้ 10 เลย)",
+   "ส่ง: anti-dsDNA, <b>C3/C4</b>, UPCR, creatinine, CBC, antiphospholipid antibody",
+   "Biopsy เมื่อ<b>โปรตีน ≥0.5 g/วัน</b> ตะกอน active หรือ creatinine ขึ้นโดยไม่มีเหตุอื่น",
+   "Class III/IV: <b>steroid + mycophenolate หรือ low-dose cyclophosphamide</b> · ทุกราย hydroxychloroquine"
+  ],
+  "mnemonic": "<b>\"เลือด + ฟอง + ผื่นปีกผีเสื้อ = ไตลูปัส\"</b> · ในกล้องหา cast แดง",
+  "guide": "KDIGO Lupus Nephritis Guideline 2024; EULAR/ACR SLE Classification Criteria 2019; Harrison 21st ed. (2022)",
+  "opinion": "<b>เห็นด้วยกับผู้จดว่า lupus nephritis ความมั่นใจสูง</b> ผลปัสสาวะเป็นส่วนที่ Claude เติม เพราะไฟล์ไม่ได้เขียน ตอนสอบให้เรียง <b>proteinuria, dysmorphic RBC, RBC cast</b> แล้วปิดด้วย kidney biopsy",
+  "variants": [
+   "SLE โปรตีน 5 g/วัน ไม่มี RBC, C3 ปกติ → น่าจะเป็น <b>class V (membranous)</b>",
+   "SLE อยากตั้งครรภ์ กำลังกิน mycophenolate → เปลี่ยนเป็น <b>azathioprine</b> และรอโรคสงบ 6 เดือน",
+   "กิน hydroxychloroquine มา 5 ปี → <b>ตรวจจอตาทุกปี</b> และขนาดไม่เกิน 5 mg/kg/วัน",
+   "SLE ขาบวมข้างเดียว แท้ง 3 ครั้ง → <b>antiphospholipid syndrome</b> ให้ warfarin"
+  ]
+ }
+}

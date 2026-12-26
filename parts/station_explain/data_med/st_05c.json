@@ -1,0 +1,205 @@
+{
+ "MEQ:MDCU78|RoD|2": {
+  "interp": "ชาย 40 ปี ดื่มวันละขวด 10 ปี ท้องโต 1 เดือน มี stigmata ม้ามโต และน้ำในท้อง <b>PMN &gt;250</b> = <b>alcoholic cirrhosis + SBP</b> ถามประวัติ ตรวจร่างกาย ส่งตรวจ วินิจฉัยครบ และรักษาทั้งใน-นอก รพ.",
+  "why": "คะแนนตอนท้ายตัดสินที่การอ่านน้ำในท้อง serum albumin 3.x ลบ ascitic 0.x ได้ <b>SAAG มากกว่า 1.1</b> คือ portal hypertension และ protein ในน้ำต่ำแปลว่า opsonin น้อย เชื้อจากลำไส้จึงข้ามมาโตได้เอง PMN เกิน 250 จึงวินิจฉัย <b>SBP ได้ทันทีไม่ต้องรอ culture</b> แม้ไม่มีไข้ การติดเชื้อทำให้หลอดเลือดขยายและไตขาดเลือด จึงต้องให้ <b>albumin 1.5 g/kg วันแรก และ 1 g/kg วันที่ 3</b> คู่กับ cefotaxime และหยุด diuretic ก่อน HBsAg และ HCV RNA ลบเหลือสุราเป็นสาเหตุ การเลิกดื่มจึงเปลี่ยนพยากรณ์มากที่สุด · ไฟล์มีหัว <b>\"เฉลย:\"</b> แต่ว่างทุกช่อง",
+  "wrong": [
+   "<b>Secondary bacterial peritonitis</b> PMN สูงเหมือนกัน แต่มาจากลำไส้ทะลุ — จะถูกถ้าน้ำมี<b>หลายเชื้อ protein &gt;1 glucose &lt;50 LDH สูง</b> และท้องแข็ง ต้อง CT แล้วผ่าตัด",
+   "<b>Tuberculous peritonitis</b> ท้องโตช้าและน้ำหนักลด แต่น้ำเด่น lymphocyte และ SAAG ต่ำ — จะถูกถ้าไข้ต่ำเรื้อรัง <b>SAAG 0.7 ADA 60 U/L</b> และตับปกติใน US",
+   "<b>Alcoholic hepatitis</b> ดื่มหนัก ตัวเหลือง ตับโตเหมือนกัน แต่เด่นที่ไข้และเหลืองเร็ว — จะถูกถ้า <b>bilirubin 14 AST:ALT &gt;2</b> INR ยาว แล้วคิด Maddrey เพื่อให้ prednisolone",
+   "<b>Uncomplicated ascites แล้วเริ่ม spironolactone กลับบ้าน</b> — จะถูกถ้า <b>PMN ต่ำกว่า 250</b> ไตปกติ ไม่มีไข้หรือซึม จึงจำกัดเกลือและให้ diuretic แบบผู้ป่วยนอก"
+  ],
+  "trap": "เขียนว่า cirrhosis with ascites แล้วลืม <b>SBP</b> หรือให้ยาฆ่าเชื้อแต่ลืม <b>albumin</b> — ทุกครั้งที่เห็นคำว่า neutrophil ในน้ำท้อง ให้เขียนสามบรรทัดคือ <b>ยา + albumin + prophylaxis หลังหาย</b>",
+  "summary": [
+   "แกน: <b>เจาะท้องทุกราย</b>ที่ ascites ใหม่หรือ admit ไม่ต้องแก้ INR/เกล็ดเลือดก่อน",
+   "SAAG <b>≥1.1 = portal HT</b> · protein &lt;2.5 ตับแข็ง · ≥2.5 หัวใจหรือ Budd-Chiari",
+   "SBP: <b>cefotaxime 2 g q8h หรือ ceftriaxone 1–2 g/วัน 5–7 วัน</b> เจาะซ้ำ 48 ชั่วโมง PMN ควรลด ≥25%",
+   "สุรา: เฝ้า <b>withdrawal 6–72 ชั่วโมง</b> ให้ lorazepam/oxazepam และ thiamine ก่อน glucose",
+   "หลังกลับ: <b>norfloxacin 400 หรือ ciprofloxacin 500 mg/วัน</b> กัน SBP ซ้ำ (ราว 70% ใน 1 ปี)",
+   "Ascites: Na 2 g/วัน + <b>spironolactone 100 : furosemide 40</b> ลดน้ำหนัก ≤0.5 kg/วัน (มีบวม ≤1)",
+   "ระยะยาว: เลิกสุรา, EGD/NSBB, US ± AFP ทุก 6 เดือน, วัคซีน, <b>ส่งประเมินปลูกถ่ายตับ</b>"
+  ],
+  "mnemonic": "<b>\"250 = ยา + albumin 1.5/1 + กันซ้ำ\"</b>",
+  "guide": "AASLD Practice Guidance: Ascites, SBP and Hepatorenal Syndrome 2021; EASL Guidelines on Decompensated Cirrhosis 2018",
+  "opinion": "<b>ความมั่นใจสูง</b>เรื่อง cirrhosis + SBP เพราะ PMN และ nodular liver ชัด · ไฟล์ไม่มีเฉลย · Child-Pugh ตอบได้แค่ช่วง <b>B–C</b> เพราะไม่มี bilirubin และ INR ในไฟล์ · ตอนสอบเขียนตัวแปรที่ขาดกำกับไว้",
+  "variants": [
+   "ผู้ป่วย SBP ให้ ceftriaxone 48 ชั่วโมง PMN เพิ่มจาก 600 เป็น 2,400 → <b>CT abdomen หา secondary peritonitis</b> และเปลี่ยนยา",
+   "ตับแข็ง อาเจียนเป็นเลือด ยังไม่มีไข้ → <b>octreotide + ceftriaxone 7 วัน + EGD ใน 12 ชั่วโมง</b>",
+   "หลัง SBP Cr เพิ่มจาก 0.9 เป็น 2.4 ไม่ตอบสนอง albumin → <b>HRS-AKI</b> ให้ terlipressin + albumin",
+   "เลิกดื่ม 2 วัน มือสั่น เห็นภาพหลอน HR 130 → <b>delirium tremens</b> ให้ benzodiazepine IV"
+  ]
+ },
+ "MEQ:MDCU77|RoA|1": {
+  "interp": "หญิง 55 ปี BMI 29 ปวดลิ้นปี่ 3 วัน โน้มตัวแล้วดีขึ้น lipase 954 และนิ่วในถุงน้ำดี = <b>mild acute gallstone pancreatitis</b> ถามประวัติ วางแผนตรวจ <b>ประเมินความรุนแรง</b> และรักษาทั้งรอบนี้กับระยะยาว",
+  "why": "นิ่วเล็กหลุดไปอุดที่ ampulla ทำให้ trypsin ทำงานในตับอ่อนเอง ปวดจึงคงที่และดีขึ้นเมื่อโน้มตัวเพราะตับอ่อนอยู่หลังเยื่อบุช่องท้อง เข้าเกณฑ์ Atlanta แล้ว<b>สองในสามคือปวดกับ lipase เกิน 3 เท่า</b> จึงไม่ต้อง CT ความรุนแรงดูที่อวัยวะล้มเหลว ไม่ใช่ระดับ lipase เคสนี้ BP, Cr, หายใจปกติจึงเป็น mild แต่ <b>BUN 30 ขณะ Cr 0.4</b> บอกว่าขาดน้ำ ต้องให้ LR พอดีและเจาะซ้ำใน 24 ชั่วโมง CBD ไม่ขยายและไม่เหลืองจึงไม่ทำ ERCP แต่ต้องตัดถุงน้ำดีก่อนกลับ · ลายมือในไฟล์คิด <b>BUN&gt;25 ✓ ข้อเดียว = BISAP 1</b>",
+  "wrong": [
+   "<b>Acute cholecystitis</b> นิ่วเหมือนกัน แต่ปวด RUQ มีไข้และ Murphy บวก — จะถูกถ้า US เห็น<b>ผนังถุงน้ำดีหนา มีน้ำรอบถุง</b> และ lipase ปกติ ให้ยาฆ่าเชื้อแล้วผ่าใน 72 ชั่วโมง",
+   "<b>Acute cholangitis</b> มีนิ่วและ LFT ผิดปกติได้ — จะถูกถ้ามี<b>ไข้หนาวสั่น ตัวเหลือง CBD 12 mm</b> ซึ่งต้องให้ antibiotic และ ERCP ภายใน 24 ชั่วโมง",
+   "<b>Perforated peptic ulcer</b> ปวดลิ้นปี่และ amylase สูงเล็กน้อยได้ — จะถูกถ้าปวดทันทีทั่วท้อง ท้องแข็ง และ <b>CXR ยืนเห็นลมใต้กะบังลม</b> ในคนกิน NSAID",
+   "<b>Inferior wall MI</b> หลอกเป็นปวดลิ้นปี่ในหญิงวัยนี้ — จะถูกถ้าเหงื่อแตก ปวดไม่สัมพันธ์กับอาหารหรือท่า และ <b>EKG มี ST ยก II, III, aVF</b>"
+  ],
+  "trap": "สั่ง <b>NPO ยาว ยาฆ่าเชื้อ CT และ ERCP</b> ให้ครบทุกคนคือสี่อย่างที่ไม่ควรทำใน mild — เขียนตรงข้ามคือ LR พอดี กินเร็ว ไม่ให้ยาฆ่าเชื้อ แล้วปิดด้วย <b>cholecystectomy ใน admission นี้</b>",
+  "summary": [
+   "เกณฑ์ Atlanta 2 ใน 3: <b>ปวดแบบตับอ่อน, lipase/amylase &gt;3 เท่า, ภาพรังสีเข้าได้</b>",
+   "สาเหตุ: <b>นิ่ว ~40% สุรา ~30%</b> TG &gt;1,000 ยา Ca สูง หลัง ERCP · ALT &gt;150 หนุนนิ่ว แต่ปกติไม่ตัดออก",
+   "ความรุนแรง: mild ไม่มี OF · moderately severe = <b>OF &lt;48 ชั่วโมงหรือ local complication</b> · severe = OF &gt;48",
+   "BISAP: <b>BUN &gt;25, Impaired mental, SIRS, Age &gt;60, Pleural effusion</b> · ≥3 เสี่ยงตายสูง",
+   "สารน้ำ: <b>LR 1.5 mL/kg/h</b> ± bolus 10 mL/kg เป้า urine ≥0.5 mL/kg/h ติดตาม BUN/Hct",
+   "อาหาร: low-fat ทางปากใน <b>24–48 ชั่วโมง</b> · กินไม่ได้ใช้ enteral ไม่ใช่ TPN",
+   "CT เมื่อไม่ดีขึ้น 48–72 ชั่วโมง · รอผ่าถุงน้ำดีหลังกลับบ้าน <b>กลับเป็นซ้ำราว 30%</b>"
+  ],
+  "mnemonic": "<b>\"น้ำพอดี กินเร็ว ไม่ยา ไม่ส่อง ตัดถุงก่อนกลับ\"</b>",
+  "guide": "ACG Guideline: Management of Acute Pancreatitis 2024; Revised Atlanta Classification 2012",
+  "opinion": "<b>เห็นด้วยกับลายมือ BISAP 1 ความมั่นใจสูง</b> และกับเฉลย 1.1 ในไฟล์ Key 77A (LODCRAFT + R/O) · ข้อ 1.2–1.4 ไฟล์ไม่มีเฉลย Claude เขียนตาม ACG 2024 · ไฟล์เขียน \"BT 140/85\" จึงตีความเป็น BP และ<b>ไม่มีอุณหภูมิให้</b>",
+  "variants": [
+   "หญิงนิ่ว ปวดท้อง ไข้ 39 เหลือง BP 88/50 ซึม → <b>ERCP ฉุกเฉิน + piperacillin-tazobactam</b>",
+   "ชายตับอ่อนอักเสบ TG 3,400 mg/dL → <b>insulin infusion</b> และหา DM/ยา แล้วให้ fibrate ระยะยาว",
+   "สัปดาห์ที่ 3 ไข้กลับ CT เห็นลมใน necrosis → <b>infected necrosis</b> ให้ meropenem แล้วระบายแบบ step-up",
+   "หลังหาย 6 สัปดาห์ แน่นท้อง US เห็นถุงน้ำ 8 cm ผนังชัด → <b>pseudocyst</b> ระบายทาง EUS เมื่อมีอาการ"
+  ]
+ },
+ "MEQ:MDCU77|RoA|2": {
+  "interp": "หญิง 40 ปี ไอเป็นเลือด 2 สัปดาห์ ไข้ต่ำ น้ำหนักลด 5 kg ฟิล์มเห็น<b>ฝ้าปนโปร่งที่ปอดขวาบน</b>และ AFB 1+ = <b>smear-positive pulmonary TB</b> ถามประวัติ 10 ข้อ อ่าน CXR + DDx 3 สูตรยา และคำแนะนำ",
+  "why": "เชื้อ TB ที่ปลุกกลับชอบ apical และ posterior segment ของกลีบบนเพราะ<b>ออกซิเจนสูง</b> ฟิล์มจึงเป็น opacity ไม่สม่ำเสมอแบบ fibronodular ที่ RUL มีจุดโปร่งแทรก trachea ยังอยู่กลางและ CP angle คม ไอเป็นเลือดเกิดจากหลอดเลือดใกล้รอยโรคถูกกัดกร่อน จึงต้องถาม<b>ปริมาณต่อวัน</b>ก่อนข้ออื่น AFB 1+ ยืนยันว่ามีเชื้อและแพร่ได้ แต่แยกดื้อยาไม่ได้ จึงส่ง <b>Xpert MTB/RIF และ anti-HIV</b> พร้อมเริ่ม 2HRZE/4HR น้ำหนัก 52 kg ได้ H 300, R 600, Z 1,500, E 1,000 mg · ไฟล์ไม่มีเฉลย มีลายมือวินิจฉัยว่า <b>\"Pulmonary TB\"</b>",
+  "wrong": [
+   "<b>Bacterial pneumonia/lung abscess</b> เสมหะเขียวเหลืองเหมือนกัน แต่ไข้สูงและมาในไม่กี่วัน — จะถูกถ้า<b>เสมหะเหม็น ฟันผุ</b> ฟิล์มเห็นโพรงมี air-fluid level และ AFB ลบ",
+   "<b>Melioidosis</b> ทำรอยโรคกลีบบนเลียนแบบ TB ได้ — จะถูกถ้าเป็นชาวนาอีสาน เบาหวาน ไข้สูงหน้าฝน มีฝีในตับ/ม้าม และ <b>culture ขึ้น B. pseudomallei</b> ให้ ceftazidime",
+   "<b>Lung cancer</b> ไอเป็นเลือดและผอมลง แต่มักเป็นก้อนขอบแฉกหรือกลีบแฟบ — จะถูกถ้าเป็นชาย 65 ปี สูบบุหรี่ <b>AFB และ Xpert ลบซ้ำ</b> แล้วชิ้นเนื้อเป็นมะเร็ง",
+   "<b>Bronchiectasis/aspergilloma หลังหายจาก TB</b> ไอเป็นเลือดซ้ำได้โดยไม่มีเชื้อ — จะถูกถ้าเคยรักษาครบแล้ว <b>AFB ลบ</b> และ CT เห็นก้อนกลิ้งในโพรงเก่า"
+  ],
+  "trap": "ได้คำว่า TB แล้วเขียนแค่ 2HRZE/4HR ไม่ใส่ขนาด — คูณจากน้ำหนักให้เห็น <b>(H 5, R 10, Z 25, E 15 mg/kg)</b> และเขียนส่วนที่คนลืม คือ <b>anti-HIV, vitamin B6, ตรวจตา, ผู้สัมผัสในบ้าน</b>",
+  "summary": [
+   "แกน: ไอ ≥2 สัปดาห์ + ไข้/ผอมลง + กลีบบน → <b>AFB, Xpert, culture</b> และแยกห้องตั้งแต่สงสัย",
+   "ไอเป็นเลือด: ถามปริมาณ แยก<b>เลือดกำเดาและอาเจียนเป็นเลือด</b> · มาก = เฝ้าทางเดินหายใจก่อน",
+   "อ่านฟิล์ม: เทคนิค → กระดูก → trachea → หัวใจ → ปอด → pleura → <b>สรุปหนึ่งประโยค</b>",
+   "สูตรใหม่ไม่ดื้อยา <b>2HRZE/4HR</b> สูงสุด H 300, R 600 · ติดตาม AFB เดือน 2, 5, 6",
+   "พิษยา: ตับ (<b>Z, H, R</b>) · ชาปลายมือ (H) · ปวดข้อ (Z) · ตามัวสีเพี้ยน (<b>E</b>) · ปัสสาวะส้ม (R)",
+   "Rifampicin ลดฤทธิ์<b>ยาคุมเม็ด/ยาฝัง</b> warfarin และ ARV → ใช้ DMPA หรือห่วงแทนระหว่างรักษา",
+   "ผู้สัมผัส: คัดกรองอาการ + CXR · เด็ก &lt;5 ปีหรือ HIV ที่ไม่ป่วยให้ <b>TPT</b> (3HP, 4R หรือ 6H)"
+  ],
+  "mnemonic": "<b>\"5-10-25-15\"</b> = H-R-Z-E ต่อ kg แล้วจำ 300-600-1500-1000",
+  "guide": "แนวทางการควบคุมวัณโรคประเทศไทย พ.ศ. 2564; WHO Consolidated Guidelines on Tuberculosis Module 4 (2022)",
+  "opinion": "<b>เห็นด้วยกับลายมือ Pulmonary TB ความมั่นใจสูง</b> เปิดฟิล์มจริงแล้วรอยโรคอยู่ RUL ตรงกับเฉลย · ช่องเฉลยว่าง Claude เขียนเอง · ผู้จดบอกว่าภาพในห้องสอบขาวมาก · ตารางไทยบางฉบับให้ <b>R 450 mg ที่ 50–54 kg</b> จึงยึด mg/kg",
+  "variants": [
+   "ไอเป็นเลือด 400 mL ใน 6 ชั่วโมง รอยโรคปอดขวา → <b>นอนตะแคงขวา ใส่ท่อเมื่อจำเป็น แล้ว bronchial artery embolization</b>",
+   "กิน HRZE 3 สัปดาห์ ตาเหลือง ALT 380 → <b>หยุดยาที่พิษตับ (H, R, Z)</b> แล้วใส่กลับทีละตัว",
+   "Xpert พบ rifampicin resistance → ส่งต่อรักษา <b>MDR-TB (BPaLM)</b> ไม่เริ่ม HRZE",
+   "HIV CD4 40 เพิ่งพบ TB ปอด → เริ่มยา TB ก่อน แล้ว <b>ART ภายใน 2 สัปดาห์</b>"
+  ]
+ },
+ "MEQ:MDCU77|RoB|1": {
+  "interp": "หญิง 50 ปี เจ็บอกและเหนื่อย 3 วัน เสียงหัวใจเบา troponin ปกติ EKG มี <b>QRS เตี้ยสลับสูงต่ำ</b> แล้วทรุดลง = <b>cardiac tamponade จาก pericarditis</b> ถามประวัติ DDx การตรวจ อ่าน EKG วินิจฉัย และรักษา",
+  "why": "น้ำในถุงหุ้มหัวใจเพิ่มเร็วจนความดันสูงกว่าห้องขวา หัวใจจึง<b>คลายรับเลือดไม่ได้</b> cardiac output ตก ร่างกายชดเชยด้วยหัวใจเต้นเร็ว น้ำที่คั่นทำให้เสียงเบาและ QRS เตี้ย ส่วนหัวใจที่แกว่งในน้ำทำให้แกนไฟฟ้าสลับทุกจังหวะ คือ <b>electrical alternans</b> ในภาพจริงนับ RR ได้ราว 0.5 วินาที อัตราจึงประมาณ 120/min ไม่ใช่ 180 เมื่ออาการทรุด การวินิจฉัยใช้คลินิกกับ echo ข้างเตียง และการรักษาที่ช่วยชีวิตมีอย่างเดียวคือ<b>เอาน้ำออก</b> · Key ในไฟล์เขียน <b>\"Electrical alternan + Low Voltage … Emergency Pericardiocentesis\"</b>",
+  "wrong": [
+   "<b>Acute coronary syndrome</b> อายุ 50 เจ็บอกต้องคิดเสมอ แต่ troponin ปกติหลังเจ็บ 3 วันและไม่มี ST ตามพื้นที่ — จะถูกถ้า <b>troponin ขึ้นลง</b> และ ST ยกเฉพาะ II, III, aVF",
+   "<b>Acute decompensated heart failure</b> เหนื่อยและ JVP สูงได้ แต่ปอดมี crepitation — จะถูกถ้ามี <b>S3 ปอดชื้น</b> CXR เห็น Kerley B ซึ่งให้ furosemide ได้ ต่างจาก tamponade ที่ห้ามให้",
+   "<b>Acute pericarditis ที่ไม่มี tamponade</b> เจ็บอกเหมือนกันแต่เลือดไหลเวียนปกติ — จะถูกถ้า <b>BP 120/76 JVP ปกติ</b> echo ไม่มี chamber collapse ให้ NSAID + colchicine",
+   "<b>Pulmonary embolism</b> เจ็บอก เหนื่อย หัวใจเร็ว JVP สูงได้ แต่เสียงหัวใจไม่เบา — จะถูกถ้าเพิ่งผ่าสะโพก ขาบวมข้างเดียว และ <b>echo เห็น RV โตไม่มีน้ำ</b>"
+  ],
+  "trap": "เห็น distant heart sound แล้วยังเขียนแค่ pericarditis — คำว่า<b>แย่ลง + เสียงเบาลง</b>คือสัญญาณให้เปลี่ยนคำวินิจฉัยเป็น tamponade และเขียน <b>emergency pericardiocentesis</b> เป็นบรรทัดแรก ไม่ใช่ admit observe",
+  "summary": [
+   "แกน: <b>Beck's triad</b> = BP ต่ำ + JVP สูง + เสียงหัวใจเบา พบครบไม่บ่อย ห้ามรอให้ครบ",
+   "<b>Pulsus paradoxus</b> = SBP ลด &gt;10 mmHg ตอนหายใจเข้า วัดด้วย cuff ปล่อยลมช้า",
+   "EKG: <b>sinus tachycardia + low voltage + electrical alternans</b> (limb &lt;5, precordial &lt;10 mm)",
+   "Echo: <b>RV diastolic collapse, RA systolic collapse, IVC โตไม่ยุบ</b> · CXR water-bottle",
+   "ระหว่างรอ: <b>IV fluid 250–500 mL</b> · ห้าม diuretic, nitrate และเลี่ยง positive pressure ventilation",
+   "ส่งน้ำ: cell, protein, LDH, <b>AFB/Xpert, ADA, cytology</b>, culture · ไทยคิด TB และมะเร็งก่อน",
+   "หลังระบาย: คา pigtail จนออก <b>&lt;25–50 mL/วัน</b> · viral ให้ NSAID + colchicine 3 เดือน"
+  ],
+  "mnemonic": "<b>\"เตี้ย–สลับ–เร็ว = น้ำท่วมหัวใจ → เจาะ\"</b>",
+  "guide": "ESC Guidelines for the Diagnosis and Management of Pericardial Diseases 2015 และ ESC Guidelines for Myocarditis and Pericarditis 2025",
+  "opinion": "<b>เห็นด้วยกับคีย์ในไฟล์โจทย์ ความมั่นใจสูง</b> · <b>ไม่เห็นด้วยกับไฟล์เฉลย by 78</b> สองจุด คือ rate 180 bpm (วัดจากภาพได้ราว 120/min) และการใส่ positive pressure ventilation ซึ่งลด venous return · low voltage ในภาพเข้าเกณฑ์ที่ precordial ส่วน lead II จังหวะสูงเกิน 5 mm เล็กน้อย และไม่เห็น diffuse ST ยกแบบที่ผู้จดคุ้น ๆ",
+  "variants": [
+   "ชายฟอกไตขาดนัด เจ็บอก rub ชัด BUN 160 → <b>uremic pericarditis</b> ฟอกไตถี่ขึ้น งด anticoagulant",
+   "ถูกแทงที่ precordium BP 70/50 FAST เห็นน้ำรอบหัวใจ → <b>emergency thoracotomy/ผ่าตัด</b>",
+   "น้ำรอบหัวใจ lymphocyte เด่น ADA 68 U/L → <b>TB pericarditis</b> ให้ 2HRZE/4HR",
+   "หญิงมะเร็งเต้านม น้ำรอบหัวใจกลับมาครั้งที่สาม → <b>pericardial window</b>"
+  ]
+ },
+ "MEQ:MDCU77|RoB|2": {
+  "interp": "ชาย 65 ปี เบาหวาน-ความดัน กินยาครบแต่กินข้าวน้อย 3 วัน ซึม ไม่มี brainstem sign <b>DTX 40</b> ตื่นหลังได้ dextrose = <b>hypoglycemia จาก sulfonylurea + starvation</b> ถามตรวจเพิ่ม สาเหตุ 6 แล็บ รักษา และกลไก",
+  "why": "โจทย์พาแยก coma เป็นสองกลุ่ม pupil และ brainstem reflex ปกติร่วมกับไม่มีซีกอ่อนแรงบอกว่าเป็น <b>metabolic/toxic</b> มากกว่า structural แล้วรายการยาก็เฉลยเอง <b>glipizide</b> ปิด K-ATP channel ให้ insulin หลั่งโดยไม่ดูระดับน้ำตาล ส่วนการอด 3 วันทำให้ glycogen หมดและ insulin ที่สูงยังกดการสร้าง ketone สมองจึงไม่มีพลังงานสำรอง ตื่นทันทีหลังได้น้ำตาลคือครบ <b>Whipple's triad</b> เพราะ glycogen หมด glucagon จึงได้ผลน้อย ต้องให้ dextrose IV แล้วหยดต่อ · Key หน้า 17 เขียน <b>\"Hypoglycemia from starvation and sulfonylurea\"</b>",
+  "wrong": [
+   "<b>ส่ง CT brain ก่อนเจาะ DTX</b> เพราะคิดว่าเป็น stroke — จะถูกถ้า<b>น้ำตาลปกติแล้ว</b>ยังมีปากเบี้ยว ตาเหล่มองข้างเดียว หรือ pupil ไม่เท่ากัน",
+   "<b>Hypertensive encephalopathy</b> มีโรคความดันสูงก็จริง แต่ V/S ปกติจึงตัดได้ — จะถูกถ้า <b>BP 230/130</b> ปวดศีรษะ ตามัว papilledema ไม่มีน้ำตาลต่ำ",
+   "<b>Meningitis/encephalitis</b> ไข้กับซึมเข้าได้ แต่ต้องตรวจคอและน้ำตาลก่อน — จะถูกถ้า<b>คอแข็ง CSF PMN สูง</b> และยังซึมหลังแก้น้ำตาล",
+   "<b>ให้ glucagon IM เป็นยาหลัก</b> ในคนที่อดมา 3 วันได้ผลน้อย — จะถูกถ้าเป็นคนฉีด insulin เกินขนาด <b>กินอาหารปกติมาก่อน</b> และยังเปิดเส้นไม่ได้"
+  ],
+  "trap": "แก้น้ำตาลแล้วลืมถามว่า<b>ไข้มาจากไหน</b> และลืมหยุดยาสองตัว — เขียนต่อท้ายเสมอว่า หยุด <b>glipizide กับ diazepam</b> หา source (UA, CXR, hemoculture) และเฝ้า DTX อย่างน้อย 24 ชั่วโมง",
+  "summary": [
+   "ตรวจ coma: <b>GCS, pupil, doll's eye, corneal, gag, motor สองข้าง, Babinski, คอแข็ง</b>, breathing pattern",
+   "Metabolic = <b>pupil ปกติ ไม่มี focal sign</b> · structural = ไม่สมมาตร brainstem เสีย",
+   "สาเหตุซึมจำ <b>AEIOU TIPS</b> · ในเคสนี้เรียง hypoglycemia, HHS, sepsis, CNS infection, benzodiazepine, Na ผิดปกติ",
+   "ให้ <b>50% dextrose 50 mL (25 g)</b> เจาะซ้ำ 15 นาที ต่ำกว่า 70 ให้ซ้ำ แล้ว D10W 50–100 mL/h",
+   "ต่ำซ้ำจาก SU → <b>octreotide 50–100 µg SC ทุก 6–8 ชั่วโมง</b> เพราะ glucose มากไปยิ่งกระตุ้น insulin",
+   "แยกสาเหตุ: SU = <b>insulin และ C-peptide สูง + ตรวจพบยา</b> · ฉีด insulin = C-peptide ต่ำ",
+   "ป้องกัน: sick-day rule, เลี่ยง <b>glibenclamide</b> ในผู้สูงอายุ/ไตเสื่อม, เป้า HbA1c &lt;7.5–8%"
+  ],
+  "mnemonic": "<b>\"ซึม = DTX ก่อน CT เสมอ\"</b> แล้วจำ SU = ปิด K เปิด Ca หลั่ง insulin",
+  "guide": "American Diabetes Association Standards of Care in Diabetes 2025 (Section 6); Harrison's Principles of Internal Medicine 21st ed. (2022)",
+  "opinion": "<b>เห็นด้วยกับ Key ในไฟล์ ความมั่นใจสูง</b>เรื่องโรคและกลไก · ไม่เห็นด้วยบางส่วนกับขนาดใน Key by 78 ที่ให้ 50% dextrose 25 mL แล้ว D5W เพราะขนาดผู้ใหญ่มาตรฐานคือ <b>50 mL (25 g)</b> และ SU ควรหยด D10W นานกว่า · บางแนวเริ่ม 25 mL ในผู้สูงอายุได้ถ้าเจาะซ้ำใน 15 นาที",
+  "variants": [
+   "ซึม DTX 34 แขนขาขวาอ่อนแรง หายสนิทหลังได้ glucose → <b>hypoglycemic hemiplegia</b> ไม่ใช่ stroke",
+   "ชายแข็งแรง น้ำตาล 42 ตอนอด insulin และ C-peptide สูง ไม่พบ SU → หา <b>insulinoma</b>",
+   "หญิงฉีด insulin ผอมลง คลื่นไส้ ผิวคล้ำ น้ำตาลต่ำบ่อย → ตรวจ <b>morning cortisol/ACTH test</b>",
+   "ได้ glucose แล้ว DTX 160 แต่ยังไม่ตื่นใน 30 นาที → <b>CT brain, LP, EEG</b> หาสาเหตุอื่น"
+  ]
+ },
+ "MEQ:MDCU78|RoA|1": {
+  "interp": "ไฟล์ 78A บอกว่าซ้ำ 77A ทั้งข้อ: หญิง 40 ปี 52 kg ไอเป็นเลือด <b>CXR ผิดปกติที่ RUL และ AFB 1+</b> คะแนนก้อนใหญ่อยู่ที่<b>สูตรยาพร้อมขนาด ระยะเวลา supportive</b> และคำแนะนำกันแพร่เชื้อ",
+  "why": "ยาสี่ตัวมีหน้าที่ต่างกัน <b>isoniazid</b> ฆ่าเชื้อที่แบ่งตัวเร็วจึงลดการแพร่ในสองสัปดาห์แรก <b>rifampicin และ pyrazinamide</b> จัดการเชื้อที่หลับอยู่ทำให้รักษาสั้นเหลือ 6 เดือน ส่วน ethambutol กันดื้อยาระหว่างรอผลความไว ให้ยาน้อยตัวหรือหยุดเองจึงคัดเลือกเชื้อดื้อยา ขนาดคิดจาก 52 kg ได้ <b>300/600/1,500/1,000 mg</b> B6 กันปลายประสาทเสื่อมจาก isoniazid ก่อนเริ่มยาต้องรู้ LFT, HIV และสายตา ส่วนฟิล์มที่เห็นฝ้าปนโปร่งเฉพาะกลีบบนขวาหนุน reactivation · ช่องเฉลยว่าง มีลายมือหัวข้อถาม เช่น <b>\"weight loss, night sweat, history TB\"</b>",
+  "wrong": [
+   "<b>ให้ isoniazid ตัวเดียว</b> เป็นสูตรของการติดเชื้อแฝงเท่านั้น — จะถูกถ้าเป็นผู้สัมผัสร่วมบ้าน <b>ไม่มีอาการ CXR ปกติ</b> IGRA บวก (หรือใช้ 3HP)",
+   "<b>ให้ amoxicillin-clavulanate หรือ levofloxacin ลองดูก่อน</b> quinolone ทำให้ TB ดีขึ้นชั่วคราวและตรวจเชื้อยากขึ้น — จะถูกถ้าไข้สูง 3 วัน <b>AFB และ Xpert ลบ</b> เป็นปอดอักเสบแบคทีเรีย",
+   "<b>ให้สูตรนาน 9–12 เดือนตั้งแต่แรก</b> เกินจำเป็น — จะถูกถ้าเป็น <b>TB meningitis หรือกระดูกสันหลัง</b> หรือมีโพรงร่วมกับ culture เดือนที่ 2 ยังบวก",
+   "<b>เริ่มยาแล้วให้กลับไปทำงานตามปกติ</b> ทั้งที่เสมหะยังบวกและแพร่ทางอากาศได้ — จะถูกถ้ารักษามา<b>เกิน 2 สัปดาห์ อาการดีขึ้น</b> และไม่สงสัยดื้อยา"
+  ],
+  "trap": "ตอบคำแนะนำเป็นคำกว้าง ๆ ว่า \"กินยาให้ครบ\" — แยกเป็นสองหัวตามคำถาม คือ<b>การรักษา</b> (6 เดือน DOT อาการแพ้ยาที่ต้องหยุด) และ<b>การกันแพร่</b> (หน้ากาก แยกห้อง 2 สัปดาห์ พาคนในบ้านตรวจ)",
+  "summary": [
+   "คำวินิจฉัยเต็ม: <b>new, bacteriologically confirmed pulmonary TB, RUL</b> + สถานะ HIV และผลดื้อยา rifampicin",
+   "H 5 (max 300) · R 10 (max 600) · <b>Z 25 · E 15 mg/kg</b> กินรวมครั้งเดียวต่อวันตอนท้องว่าง",
+   "<b>Pyridoxine 10–50 mg/วัน</b> โดยเฉพาะเบาหวาน ตั้งครรภ์ ไตวาย ดื่มสุรา และ HIV",
+   "หยุดยาแล้วมาทันที: <b>ตาเหลือง อาเจียน ผื่นมีไข้ ตามัว</b> · ปัสสาวะส้มไม่ต้องหยุด",
+   "AFB ปลายเดือน 2 ยังบวก → <b>Xpert/culture/DST ซ้ำ</b> · บวกเดือน 5 = treatment failure",
+   "แพร่ทางอากาศ: <b>แยกห้อง เปิดหน้าต่าง สวมหน้ากาก</b> ไม่ต้องแยกจานชามเพราะไม่ใช่ทางติดต่อ",
+   "รายงานโรค ตรวจผู้สัมผัสร่วมบ้านด้วย CXR และ<b>คุมกำเนิดด้วยวิธีที่ rifampicin ไม่รบกวน</b>"
+  ],
+  "mnemonic": "<b>\"2 เดือน 4 ตัว + 4 เดือน 2 ตัว + B6 + ตา + ตับ + HIV\"</b>",
+  "guide": "แนวทางการควบคุมวัณโรคประเทศไทย พ.ศ. 2564; ATS/CDC/IDSA Guidelines for Drug-Susceptible Tuberculosis 2016",
+  "opinion": "<b>ความมั่นใจสูง</b>เรื่องสูตรและระยะเวลา · ไฟล์ 78A เขียนเพียง \"ซ้ำ AC 77A ข้อ 2 เหมือนเดิมหมด\" และไม่มีเฉลย เนื้อหาดึงจากปี 77 · จุดที่ต่างระหว่างตารางคือ <b>R 450 หรือ 600 mg</b> จึงเขียน 10 mg/kg กำกับ",
+  "variants": [
+   "ผู้ป่วยกิน HRZE แล้วเห็นสีแดง-เขียวเพี้ยน → <b>หยุด ethambutol</b> ตรวจ VA และส่งจักษุแพทย์",
+   "Cr 4.2 เป็น TB ปอด → ปรับ <b>pyrazinamide และ ethambutol เป็น 3 ครั้ง/สัปดาห์</b>",
+   "ขาดยา 3 เดือนในเดือนที่ 4 กลับมาไอ AFB 2+ → <b>Xpert + DST ก่อน</b>เลือกสูตรใหม่",
+   "แม่เสมหะบวก ลูก 2 ปีไม่มีอาการ CXR ปกติ → ให้ <b>TB preventive treatment</b> ไม่ใช่ HRZE"
+  ]
+ },
+ "MEQ:MDCU78|RoA|2": {
+  "interp": "ไฟล์ 78A บอกว่าซ้ำ 77B ข้อ 1: หญิง 50 ปี เจ็บอก-เหนื่อย 3 วัน เสียงหัวใจเบา troponin ปกติ มี<b>แผ่น EKG ให้อ่านเป็นระบบ</b> จุดตัดสินคือเห็น <b>electrical alternans + low voltage</b> แล้วต่อไปถึง tamponade",
+  "why": "อ่าน EKG ตามลำดับจะไม่หลง คลื่น P นำทุก QRS จึงเป็น sinus RR ราว 12 ช่องเล็กเท่ากับ <b>ประมาณ 120/min</b> QRS แคบแต่เตี้ยใน precordial ทุกตัวไม่ถึง 10 mm เพราะ<b>น้ำเป็นฉนวน</b> จากนั้นดูความสูงใน lead II และ V4 จะเห็นสูง-เตี้ยสลับกันทีละจังหวะ ซึ่งเกิดจากหัวใจแกว่งในถุงน้ำ ไม่มี ST ยกตามพื้นที่และ troponin ปกติจึงตัด MI เมื่อเสียงหัวใจ<b>ห่างลงพร้อมอาการทรุด</b> ความดันในถุงสูงจนเติมเลือดไม่ได้แล้ว ต้องเจาะระบายทันที · Key ปี 77 เขียน <b>\"Pericarditis &gt;&gt; Cardiac tamponade\"</b> และ Admit CCU",
+  "wrong": [
+   "<b>Severe COPD/emphysema</b> ทำให้ low voltage และเสียงหัวใจเบาได้จากลมที่คั่น — จะถูกถ้าสูบบุหรี่จัด อกถัง <b>แกนไฟฟ้าเบนขวา P pulmonale</b> และไม่มี alternans",
+   "<b>Supraventricular tachycardia</b> มี QRS alternans ได้เหมือนกัน แต่ rate 180–220 และหา P ไม่เจอ — จะถูกถ้า<b>ใจสั่นเริ่มและหยุดทันที</b> แล้วหายด้วย adenosine",
+   "<b>Myxedema</b> ทำ low voltage และมีน้ำรอบหัวใจได้ แต่หัวใจควรเต้นช้า ไม่ใช่ 120/min — จะถูกถ้า <b>HR 48</b> ขี้หนาว บวมกดไม่บุ๋ม TSH สูงมาก",
+   "<b>Cardiac amyloidosis</b> QRS เตี้ยเช่นกัน แต่สวนทางกับผนังหัวใจที่หนาใน echo — จะถูกถ้าเหนื่อยเรื้อรังหลายเดือน <b>LV หนา ไม่มีน้ำรอบหัวใจ</b> และ proteinuria"
+  ],
+  "trap": "บอกแค่ \"sinus tachycardia\" แล้วข้ามความสูงของ QRS — ลากสายตาตาม rhythm strip lead II ดู<b>ยอดสูงสลับเตี้ย</b> และเทียบกับแท่ง calibration <b>10 mm</b> ก่อนพูดว่า voltage ปกติ",
+  "summary": [
+   "ลำดับอ่าน: <b>calibration → rate → rhythm → axis → P/PR → QRS → ST-T → QT → สรุป</b>",
+   "Rate = <b>1,500 ÷ ช่องเล็ก</b> หรือ 300 ÷ ช่องใหญ่ · RR 2.5 ช่องใหญ่ = 120/min",
+   "Low voltage: <b>limb &lt;5 mm หรือ precordial &lt;10 mm</b> ต้องครบทุกลีดในกลุ่มนั้น",
+   "Alternans จำเพาะต่อน้ำปริมาณมาก แต่<b>ไม่เห็นก็ตัด tamponade ไม่ได้</b> ต้องทำ echo ข้างเตียง",
+   "Pericarditis: ST ยกเว้าทั่ว + PR กด · <b>aVR กลับทิศ</b> ใช้แยกจาก STEMI",
+   "รักษา: CCU, <b>echo-guided pericardiocentesis</b> คาสายระบาย, ให้ IV fluid ประคอง, ส่งน้ำหา TB และมะเร็ง",
+   "ผ่าตัดระบายแทนเมื่อ <b>dissection, บาดเจ็บ, หนอง, น้ำเป็นช่อง</b> · ระหว่างรอเลี่ยง diuretic และ PPV"
+  ],
+  "mnemonic": "<b>\"สูง-เตี้ย-สูง-เตี้ย = หัวใจลอยน้ำ\"</b>",
+  "guide": "ESC Guidelines for the Diagnosis and Management of Pericardial Diseases 2015; Harrison's Principles of Internal Medicine 21st ed. (2022)",
+  "opinion": "<b>เห็นด้วยกับ Key ปี 77 ความมั่นใจสูง</b> ไฟล์ 78A เขียนแค่ว่าซ้ำและไม่มีเฉลยเอง · <b>ไม่เห็นด้วยกับเฉลย by 78</b> ที่เขียน rate 180 และให้ positive pressure ventilation ภาพจริงได้ราว 120/min และ PPV ทำให้หัวใจหยุดได้ · lead II จังหวะสูงเกิน 5 mm เล็กน้อย จึงควรอ้าง<b>เกณฑ์ precordial</b>",
+  "variants": [
+   "EKG ST ยกเว้าทุกลีด PR กด ไม่มี alternans BP ปกติ → <b>acute pericarditis</b> ทำ echo ดูน้ำ",
+   "หลังผ่าตัดหัวใจ 2 วัน BP ตก drain หยุดไหลทันที → <b>postoperative tamponade</b> เปิดแผลฉุกเฉิน",
+   "JVP สูงเมื่อหายใจเข้า ตับโต CT เห็นถุงหุ้มหัวใจหนามีหินปูน → <b>constrictive pericarditis</b>",
+   "หลังเจาะน้ำ 800 mL BP ดีขึ้นแล้วเกิด pulmonary edema → <b>pericardial decompression syndrome</b>"
+  ]
+ }
+}

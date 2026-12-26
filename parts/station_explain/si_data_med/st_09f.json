@@ -1,0 +1,147 @@
+{
+ "SI128|Ro409–412|14": {
+  "interp": "ชาย 60 ปีเจ็บอก 1 ชั่วโมง EKG มี <b>ST ยกใน V2–V4 และ ST กดลง</b>ใน lead อื่น ถามให้อ่านเป็นระบบและแปลผล คำตอบคือ <b>acute anterior wall STEMI</b> คะแนนส่วนอ่านมาจากการไล่ครบทุกหัวข้อ",
+  "why": "<b>LAD</b> เลี้ยงผนังหน้าและ septum ส่วนหน้า เมื่ออุดสนิท กล้ามเนื้อขาดเลือดตลอดความหนา กระแส injury จึงชี้เข้าหา V2–V4 เห็น <b>ST ยก</b> ส่วน lead ที่มองจากฝั่งตรงข้าม (II, III, aVF) เห็นภาพกลับเป็น <b>ST กดลง</b> การมี reciprocal change ทำให้มั่นใจว่าเป็น STEMI ไม่ใช่ pericarditis หรือ early repolarization เกณฑ์ที่ V2–V3 สูงกว่า lead อื่น คือ <b>≥ 2 mm ในชายอายุ ≥ 40 ปี</b> เพราะคนปกติ ST ยกเล็กน้อยได้ กล้ามเนื้อตายเพิ่มทุกนาที จึงไม่รอ troponin · ไฟล์เฉลย <b>\"acute anterior wall stemi\"</b> แล้วตามด้วย \"บลาๆๆๆ\" ไม่ได้จดรายละเอียด",
+  "wrong": [
+   "<b>Early repolarization</b> ST ยกที่ V2–V4 ได้เหมือนกัน แต่เว้าขึ้น มีรอยหยักที่ J point และคงที่ — จะถูกถ้าเป็นชาย 22 ปี นักกีฬา ไม่เจ็บอก <b>EKG เก่าเหมือนเดิม</b> ไม่มี reciprocal change",
+   "<b>Left ventricular aneurysm</b> ST ยกค้างร่วมกับ Q wave ลึกหลัง MI เก่า — จะถูกถ้าเป็นผู้ป่วยเคย MI 3 เดือนก่อน ไม่เจ็บอก <b>ST ไม่เปลี่ยนใน EKG ติดตาม</b> และ echo เห็นผนังโป่ง",
+   "<b>Brugada pattern</b> ST ยกแบบลาดลงเฉพาะ V1–V2 คล้าย RBBB — จะถูกถ้าเป็นชายอีสาน 35 ปี เป็นลมหรือ<b>ญาติไหลตาย</b> ST ชัดขึ้นตอนมีไข้ และไม่มีอาการเจ็บอก",
+   "<b>Wellens syndrome</b> เป็นโรคของ LAD เหมือนกัน แต่ ST ไม่ยก T หัวกลับลึกหรือ biphasic ที่ V2–V3 — จะถูกถ้าเป็นคนที่<b>หายเจ็บอกแล้ว</b> troponin ปกติหรือขึ้นเล็กน้อย"
+  ],
+  "trap": "ตอบ STEMI ถูกแต่อ่านไม่ครบ จึงเสียคะแนนช่อง systematic reading — เขียนนำด้วย <b>rate, rhythm, axis, PR, QRS, QT</b> สั้น ๆ แล้วระบุ <b>lead ที่ ST ยกและ lead ที่กด</b>แยกกัน",
+  "summary": [
+   "แกน: <b>ST ยก V2–V4 + reciprocal ที่ inferior</b> = anterior STEMI จาก LAD",
+   "เกณฑ์ V2–V3: ชาย ≥ 40 ปี <b>≥ 2 mm</b> · ชาย &lt; 40 ปี ≥ 2.5 mm · หญิง ≥ 1.5 mm · lead อื่น ≥ 1 mm",
+   "แผนที่: V1–V2 septal · <b>V3–V4 anterior</b> · V5–V6, I, aVL lateral · II, III, aVF inferior",
+   "ST ยกถึง aVL และ I = <b>อุดก่อน first diagonal</b> พื้นที่ตายกว้าง พยากรณ์โรคแย่กว่า",
+   "Reperfusion: <b>primary PCI ภายใน 90 นาทีจากพบแพทย์</b> · ส่งต่อไม่เกิน 120 นาที",
+   "PCI ไม่ทันและเจ็บไม่เกิน 12 ชั่วโมง → <b>fibrinolysis ภายใน 30 นาที</b> แล้วส่ง PCI ใน 2–24 ชั่วโมง",
+   "แทรกซ้อน: <b>VF, cardiogenic shock, LV thrombus</b> และ aneurysm · ทำ echo ก่อนกลับบ้าน"
+  ],
+  "mnemonic": "<b>\"V2-3-4 หน้า = LAD\"</b> · ล่างกดยืนยัน <b>อย่ารอ troponin</b>",
+  "guide": "ACC/AHA/ACEP/NAEMSP/SCAI Guideline for Acute Coronary Syndromes 2025; Fourth Universal Definition of Myocardial Infarction 2018",
+  "opinion": "เห็นด้วยกับไฟล์ <b>ความมั่นใจสูง</b> แต่<b>ไฟล์ไม่มีรูป</b>และไม่บอกว่า ST กดที่ lead ใด Claude ใส่เป็น inferior reciprocal อายุและอาการก็แต่ง ตอนสอบให้อ่าน lead จริงแล้วเขียนตามที่เห็น",
+  "variants": [
+   "ST ยก aVR กับ ST กดลง 8 lead ช็อก → <b>left main/3-vessel disease</b> สวนหัวใจด่วน",
+   "T สูงปลายแหลม ST กดลาดขึ้น V2–V5 เจ็บอก → <b>de Winter pattern</b> ถือเป็น LAD อุด",
+   "หลังให้ fibrinolysis 60 นาที ST ลดไม่ถึงครึ่ง → <b>rescue PCI</b> ไม่ให้ยาละลายลิ่มเลือดซ้ำ",
+   "Anterior MI วันที่ 5 หอบ harsh murmur ขอบซ้าย sternum มี thrill → <b>ventricular septal rupture</b>"
+  ]
+ },
+ "SI128|Ro409–412|15": {
+  "interp": "ภาพผิวหนังเห็น<b>ผื่นแดงหลายวงกระจาย บางวงกลางเข้มแบบเป้า</b> ในคนกินยา TB ถามบรรยาย สาเหตุ และการรักษาเบื้องต้น คะแนนอยู่ที่ target lesion และ<b>หยุดยาพร้อมออกบัตรแพ้ยา</b>",
+  "why": "ยาหรือสารที่เกิดจากยาจับกับ HLA บน keratinocyte ทำให้ <b>cytotoxic T cell</b> เข้าทำลายผิวหนัง ตรงกลางวงที่เซลล์ตายจึงคล้ำ รอบนอกแดงจากหลอดเลือดขยาย เห็นเป็น <b>targetoid lesion</b> ในรูปวงหลายวงเริ่มรวมกัน ไม่เห็นตุ่มน้ำหรือผิวลอก แต่ต้องคิดถึงระยะแรกของ <b>SJS/TEN</b> ซึ่งแย่ลงได้ใน 1–3 วัน ยิ่งหยุดยาเร็วยิ่งรอดมาก ผื่นยา TB เกิดได้จากทุกตัวในสูตร จึงหยุดทั้งหมดก่อนแล้วค่อยหาตัวการ · ไฟล์เฉลย \"generalized · purpuric macule · <b>target lesion · แพ้ anti TB drug</b> · แก้โดยหยุดยา แล้วออกบัตรแพ้ยา · consult admit\"",
+  "wrong": [
+   "<b>Urticaria</b> วงแดงซีดกลางคล้ายกัน แต่นูนบวมและย้ายที่ — จะถูกถ้าผื่น<b>แต่ละวงหายใน 24 ชั่วโมง</b>โดยไม่ทิ้งรอย คันมาก และดีขึ้นเมื่อได้ antihistamine",
+   "<b>Erythema multiforme จาก HSV</b> มี target สามชั้นชัด อยู่ที่มือเท้าและปลายแขน — จะถูกถ้าเป็นคนหนุ่มที่<b>มีเริมที่ปาก 1–2 สัปดาห์ก่อน</b> ไม่ได้เริ่มยาใหม่ และหายเองใน 2–4 สัปดาห์",
+   "<b>Maculopapular (morbilliform) drug eruption</b> แดงกระจายเหมือนหัด ไม่มีวงกลางคล้ำ — จะถูกถ้าเป็นผื่นคันเล็กน้อย 7–14 วันหลังเริ่มยา <b>ไม่มี target ไม่มีไข้ เยื่อบุปกติ</b>",
+   "<b>ให้กินยา TB ต่อพร้อม antihistamine</b> เพราะกลัวเชื้อดื้อยา — จะถูกถ้ามีแค่<b>คันหรือผื่นเล็กน้อย</b> ไม่มี target ไม่มีไข้ เยื่อบุและค่าตับปกติ และนัดดูผื่นซ้ำใน 2–3 วัน"
+  ],
+  "trap": "มักลืม <b>ออกบัตรแพ้ยา</b> กับ admit/consult ซึ่งอยู่ในเฉลย หรือให้ยากลับทันทีที่ผื่นยุบ — ก่อน rechallenge ต้องถามว่ามี<b>เยื่อบุอักเสบ ผิวลอก หรือ DRESS</b> ไหม ถ้ามีห้ามให้ยาตัวนั้นอีก",
+  "summary": [
+   "แกน: <b>targetoid lesion กระจาย + ได้ยา TB</b> = drug eruption ต้องคัด SJS/TEN",
+   "บรรยาย: generalized, erythematous to dusky macule/patch, <b>targetoid, บางส่วนรวมกัน</b> ไม่มี vesicle",
+   "ตรวจเพิ่ม: <b>ปาก ตา อวัยวะเพศ, Nikolsky, % BSA ที่ลอก</b> และกดดูว่าจางไหม (purpura ไม่จาง)",
+   "SJS &lt; 10% · overlap 10–30% · <b>TEN &gt; 30%</b> ประเมินด้วย SCORTEN",
+   "DRESS: ไข้ หน้าบวม ต่อมโต <b>eosinophil สูง ตับอักเสบ</b> มัก 2–8 สัปดาห์หลังเริ่มยา",
+   "ทำทันที: <b>หยุดยาทุกตัว → admit → consult → supportive → บัตรแพ้ยา</b> ส่ง CBC, LFT, Cr",
+   "ผื่นไม่รุนแรงหายแล้ว ให้ยากลับ<b>ทีละตัวห่างกัน 2–3 วัน</b> · SCAR ให้สูตรที่ไม่มียาต้นเหตุ"
+  ],
+  "mnemonic": "<b>\"หยุด–นอน–ปรึกษา–บัตร\"</b> · เป้า + เยื่อบุ = <b>SJS</b>",
+  "guide": "BAD Guidelines for the Management of SJS/TEN in Adults 2016; ATS/CDC/IDSA Guidelines: Treatment of Drug-Susceptible Tuberculosis 2016",
+  "opinion": "เห็นด้วยกับสาเหตุและการรักษา <b>ความมั่นใจสูง</b> แต่คำว่า <b>purpuric macule มั่นใจต่ำ</b> เพราะรูปเห็นเป็น erythematous macule/patch แบบ targetoid บอกไม่ได้ว่ากดจางไหม ตอนสอบเขียน targetoid นำ แล้วเสนอตรวจเยื่อบุ",
+  "variants": [
+   "กินยา TB 3 สัปดาห์ เหลือง ALT 420 → <b>หยุด H R Z</b> ใช้ยาที่ไม่เป็นพิษต่อตับไปก่อน",
+   "เริ่ม carbamazepine 2 สัปดาห์ ปากลอก ตาแดง ผิวหลุด 8% → <b>SJS</b> สัมพันธ์ HLA-B*15:02",
+   "กิน co-trimoxazole ผื่นวงเดียวคล้ำที่เดิมทุกครั้ง → <b>fixed drug eruption</b> เลี่ยงยาตลอดไป",
+   "กินยา TB ตามัว แยกสีแดงเขียวไม่ได้ → <b>ethambutol optic neuritis</b> หยุดยา"
+  ]
+ },
+ "SI128|Ro409–412|16": {
+  "interp": "ไข้สูงหลังกลับจากป่า ให้บรรยาย thin film แล้ววินิจฉัย เห็น <b>ring บางใน RBC ขนาดปกติ ติดหลายตัวต่อเซลล์</b> คำตอบคือ <b><i>Plasmodium falciparum</i></b> คะแนนอยู่ที่ลักษณะที่แยกจาก vivax",
+  "why": "<i>P. falciparum</i> เข้าเม็ดเลือดแดงได้<b>ทุกอายุ</b> จึงมี parasitemia สูงและเซลล์เดียวติดหลาย ring ได้ เซลล์ไม่ถูกทำให้ขยาย ขนาดจึงปกติ ต่างจาก <i>P. vivax</i> ที่ชอบ reticulocyte ตัวใหญ่และทำให้เกิด Schüffner's dots เมื่อเชื้อโตขึ้นจะสร้าง <b>PfEMP1</b> บนผิวเซลล์ไปเกาะผนังหลอดเลือดฝอย ในเลือดปลายนิ้วจึงเห็นแต่ ring กับ gametocyte และการเกาะนี้เองทำให้เกิด <b>cerebral malaria</b> ไตวาย และกรดคั่ง · ไฟล์เฉลย \"normal size infected RBC · <b>thin ring form, multiple infection, double chromatin ring</b> · Plasmodium falciparum\"",
+  "wrong": [
+   "<b><i>Plasmodium vivax</i></b> พบบ่อยที่สุดในไทย แต่ RBC โตซีดและเห็นเชื้อทุกระยะ — จะถูกถ้าเห็น <b>Schüffner's dots กับ amoeboid trophozoite</b> ในเซลล์ใหญ่ และต้องให้ primaquine 14 วัน",
+   "<b><i>Plasmodium knowlesi</i></b> ระยะ ring คล้ายกัน แต่ระยะโตเป็นแถบคล้าย malariae — จะถูกถ้าเป็นคนเข้าป่าที่มี<b>ลิงแสม</b>ในภาคใต้ ไข้ทุก 24 ชั่วโมง และ PCR ยืนยัน",
+   "<b><i>Plasmodium malariae</i></b> RBC ปกติหรือเล็ก แต่ ring หนาและมี band form — จะถูกถ้าเป็นไข้ทุก 72 ชั่วโมง parasitemia ต่ำ เห็น <b>band form และ rosette schizont</b>",
+   "<b><i>Babesia</i></b> เป็น ring เล็กหลายตัวต่อเซลล์เหมือนกัน แต่ไม่มี pigment — จะถูกถ้าเป็นคนถูกเห็บกัดในสหรัฐฯ เห็น <b>tetrad แบบ Maltese cross</b> และไม่มี gametocyte"
+  ],
+  "trap": "เขียนแค่ \"พบ ring form\" ซึ่งมีในทุก species จึงไม่ได้แต้ม — ต้องบอก <b>ขนาด RBC</b> ก่อน แล้วตามด้วยสามคำจากเฉลย <b>thin ring, double chromatin, multiple infection</b> และระบุว่าไม่มี Schüffner's dots",
+  "summary": [
+   "แกน: <b>RBC ขนาดปกติ + thin ring + double chromatin + multiple infection</b> = falciparum",
+   "ช่วยยืนยัน: <b>appliqué form และ gametocyte รูปกล้วย</b> · trophozoite แก่ในเลือดปลายนิ้วบอกว่ารุนแรง",
+   "Thick film หาเชื้อ · <b>thin film แยก species</b> และนับ % parasitemia · ลบให้ซ้ำทุก 8–12 ชั่วโมง 3 ครั้ง",
+   "Severe: <b>ซึม ชัก Hb &lt; 7 Cr &gt; 3 glucose &lt; 40 acidosis</b> ช็อก เหลือง หรือ parasitemia &gt; 10% (WHO)",
+   "Uncomplicated: <b>ACT 3 วัน (DHA-piperaquine) + primaquine ครั้งเดียว</b> ฆ่า gametocyte",
+   "Severe: <b>IV artesunate 2.4 mg/kg ที่ 0, 12, 24 ชั่วโมง</b> แล้ววันละครั้ง ต่อด้วย ACT ครบ",
+   "เฝ้า hypoglycemia และ <b>delayed hemolysis 1–4 สัปดาห์</b>หลัง artesunate"
+  ],
+  "mnemonic": "<b>\"บาง–คู่–หลายตัว–กล้วย = F\"</b> · <b>\"โต–จุด–ทุกระยะ = V\"</b>",
+  "guide": "WHO Guidelines for Malaria 2024; Harrison's Principles of Internal Medicine 21st ed. (2022)",
+  "opinion": "เห็นด้วยกับไฟล์ <b>ความมั่นใจสูง</b> แม้<b>ไฟล์ไม่มีรูปและประวัติ Claude แต่ง</b> เพราะสามลักษณะที่จดไว้จำเพาะต่อ falciparum ตอนสอบเขียนเต็มว่า falciparum malaria แล้วต่อว่าจะประเมินความรุนแรง",
+  "variants": [
+   "Vivax ก่อนให้ primaquine → <b>ตรวจ G6PD</b> ถ้าพร่องให้แบบสัปดาห์ละครั้ง 8 สัปดาห์",
+   "ไข้จากป่า แผลไหม้คล้ายบุหรี่จี้ที่ขาหนีบ ฟิล์มลบ → <b>scrub typhus</b> ให้ doxycycline 7 วัน",
+   "หญิงตั้งครรภ์ไตรมาสแรก falciparum ไม่รุนแรง → <b>artemether-lumefantrine</b>",
+   "Falciparum ซึมลงทันทีระหว่างรักษา → <b>เจาะ glucose ทันที</b> ให้ 50% dextrose"
+  ]
+ },
+ "SI128|Ro409–412|17": {
+  "interp": "ฟิล์มอกมี<b>ก้อนขอบชัดไม่มี calcification</b> ถามให้บรรยายและให้ differential diagnosis คะแนนอยู่ที่ไล่ตามลำดับในเฉลยตั้งแต่ <b>PA upright → soft tissue → bone → trachea → mass</b> แล้วให้ DDx 4 โรค",
+  "why": "ก้อนเดี่ยวเกิน <b>3 cm เรียกว่า mass</b> และโอกาสเป็นมะเร็งสูงกว่าครึ่งมาก จึงต้องคิดถึง CA lung ก่อนเสมอ ฟิล์มช่วยปรับโอกาสได้สามทาง คือ<b>ขอบ</b> (แฉกชี้มะเร็ง เรียบชี้ก้อนไม่ร้ายหรือ metastasis) <b>calcification</b> (popcorn คือ hamartoma ตรงกลางหรือเป็นชั้นคือ granuloma) และ<b>โพรง</b> (มีระดับน้ำคือ abscess) การไม่มี calcification จึงทำให้ตัดมะเร็งไม่ได้ ส่วนการไล่ดูกระดูกและ trachea ก่อนช่วยให้ไม่พลาดกระดูกถูกทำลายหรือ mediastinum เบี้ยว · ไฟล์เฉลย DDx ว่า <b>\"CA lung · TB · harmatoma · lung abscess\"</b>",
+  "wrong": [
+   "<b>Round pneumonia</b> เป็นเงากลมคล้ายก้อน แต่มีไข้และหายเมื่อได้ยา — จะถูกถ้าเป็น<b>เด็ก 6 ปี ไข้สูง ไอ 3 วัน</b> เห็น air bronchogram และฟิล์มซ้ำหลังรักษาปกติ",
+   "<b>Loculated effusion ใน fissure</b> (pseudotumor) เป็นรูปกระสวยขอบชัด — จะถูกถ้าเป็นผู้ป่วยหัวใจวาย ก้อนอยู่<b>แนว fissure ใน lateral film</b> และหายไปหลังได้ diuretic",
+   "<b>Mediastinal mass</b> เช่น thymoma หรือ aneurysm ขอบทำมุมป้านกับปอด — จะถูกถ้าก้อน<b>ติดกับ mediastinum ไม่มีขอบด้านใน</b> และกลบขอบหัวใจหรือ aorta ในระดับเดียวกัน",
+   "<b>Nipple shadow หรือก้อนผิวหนัง</b> เห็นเป็นเงากลมในปอดได้ — จะถูกถ้าเป็นเงาเล็ก<b>สองข้างสมมาตรแนวช่องซี่โครงที่ 5</b> และย้ายตำแหน่งเมื่อติด marker ถ่ายซ้ำ"
+  ],
+  "trap": "เห็นก้อนแล้วพุ่งไปที่ก้อนทันที ทิ้งคะแนน technique, soft tissue, bone, trachea — ท่องลำดับเฉลยก่อน และเมื่อถึงก้อนให้ระบุ<b>ตำแหน่ง ขนาด ขอบ calcification โพรง</b>และต่อมที่ hilum",
+  "summary": [
+   "ลำดับอ่าน: <b>technique → soft tissue → bone → trachea/mediastinum → heart → lung → pleura</b>",
+   "ขนาด: nodule ≤ 3 cm · <b>mass &gt; 3 cm = มะเร็งจนกว่าจะพิสูจน์</b>",
+   "ชวนร้าย: spiculated, โตเร็ว, <b>โพรงผนังหนา &gt; 15 mm</b>, hilar node, effusion, กระดูกถูกทำลาย",
+   "ชวนไม่ร้าย: <b>popcorn, central, laminated, diffuse calcification</b> และไม่โตใน 2 ปี",
+   "ตำแหน่งช่วยแยก: กลาง = squamous/small cell · ริม = <b>adenocarcinoma</b> · กลีบบนมี satellite = TB",
+   "ขั้นต่อไป: <b>เทียบฟิล์มเก่า → CT chest + upper abdomen with contrast → ชิ้นเนื้อ</b>",
+   "ในไทยส่ง <b>sputum AFB/Xpert</b> คู่กันเสมอ และแยกผู้ป่วยระหว่างรอผลถ้าไอเรื้อรัง"
+  ],
+  "mnemonic": "<b>\"CTHA\"</b>: CA lung, TB, Hamartoma, Abscess · เกิน 3 cm <b>คิดร้ายก่อน</b>",
+  "guide": "Fleischner Society Guidelines for Incidental Pulmonary Nodules 2017; Harrison's Principles of Internal Medicine 21st ed. (2022)",
+  "opinion": "เห็นด้วยกับไฟล์ <b>ความมั่นใจสูงเรื่องกรอบบรรยาย</b> ปานกลางเรื่องลำดับ DDx เพราะ<b>ไฟล์ไม่มีรูป</b> ไม่บอกตำแหน่งหรือประวัติ ตอนสอบเขียน CA lung ก่อน และสะกด hamartoma ให้ถูก (ไฟล์เขียน harmatoma)",
+  "variants": [
+   "ก้อนยอดปอด ปวดไหล่ร้าวแขน หนังตาตก ม่านตาเล็ก → <b>Pancoast tumor</b> ทำ MRI ดู brachial plexus",
+   "ก้อนกลางปอด สูบบุหรี่ Na 118 ไม่บวม → <b>small cell lung cancer กับ SIADH</b> จำกัดน้ำ",
+   "ก้อนกลมหลายขนาดทั่วปอดสองข้าง → <b>metastasis</b> หาต้นตอไต ลำไส้ เต้านม อัณฑะ",
+   "โพรงเก่าจาก TB มีก้อนกลิ้งได้ ไอเป็นเลือด → <b>aspergilloma</b> ส่ง Aspergillus IgG"
+  ]
+ },
+ "SI128|Ro409–412|18": {
+  "interp": "ปวดศีรษะกับไข้ต่ำ 3 สัปดาห์ CSF เป็น <b>lymphocyte เด่น glucose ต่ำ protein สูง</b> ถามให้แปลผล แล้วบอกสาเหตุพร้อมการส่งตรวจ คำตอบคือ <b>TB และ cryptococcus</b> คะแนนอยู่ที่ตรวจให้ครบทั้งสองเชื้อ",
+  "why": "เวลา 3 สัปดาห์กับ lymphocyte 90% บอกว่าเป็น <b>subacute meningitis</b> ไม่ใช่แบคทีเรียทั่วไป glucose 25 ต่อเลือด 110 = <b>0.23</b> ต่ำเพราะการอักเสบขัดขวางการขนส่งน้ำตาลเข้า CSF และเซลล์กับเชื้อใช้น้ำตาล ลักษณะนี้ตัดไวรัสออกไปมาก protein 160 มาจาก blood-CSF barrier รั่ว ใน TB หนองข้นเกาะที่ฐานสมอง จึงเกิด CN palsy และ hydrocephalus ส่วน cryptococcus แคปซูลอุดการดูดกลับ CSF ทำให้<b>ความดันสูงมาก</b> ทั้งสองเชื้อสัมพันธ์กับ HIV · ไฟล์เฉลยแค่ <b>\"TB cryptococcus\"</b> ไม่มีตัวเลขและรายการตรวจ",
+  "wrong": [
+   "<b>Viral meningitis</b> lymphocyte เด่นเหมือนกัน แต่ glucose ปกติและหายใน 7–10 วัน — จะถูกถ้าเป็นไข้ปวดศีรษะ 2 วัน <b>CSF glucose 65 protein 60</b> ผู้ป่วยรู้ตัวดี",
+   "<b>Acute bacterial meningitis</b> glucose ต่ำเหมือนกัน แต่ PMN เด่นและอาการเป็นชั่วโมงถึงวัน — จะถูกถ้า<b>WBC 4,000 PMN 95%</b> CSF ขุ่น คอแข็ง ช็อก หรือได้ยามาก่อนบางส่วน",
+   "<b>Carcinomatous meningitis</b> ให้ glucose ต่ำ protein สูงแบบเรื้อรังได้ — จะถูกถ้าเป็นผู้ป่วย CA lung มีหลาย cranial nerve palsy และ <b>CSF cytology พบเซลล์มะเร็ง</b>",
+   "<b>Eosinophilic meningitis</b> ปวดศีรษะมากกึ่งเฉียบพลัน แต่เซลล์เด่นคือ eosinophil และ glucose มักปกติ — จะถูกถ้าเคย<b>กินหอยโข่งหรือกุ้งดิบ</b> CSF eosinophil &gt; 10%"
+  ],
+  "trap": "ตอบชื่อเชื้อครบแต่ส่งตรวจแค่ India ink กับ AFB smear ซึ่ง<b>ผลลบไม่ตัดโรคทั้งคู่</b> — ให้เขียน <b>CrAg และ Xpert Ultra</b> เป็นหลัก ส่ง anti-HIV เสมอ และวัด opening pressure",
+  "summary": [
+   "แกน: <b>subacute + lymphocyte + glucose ต่ำ + protein สูง</b> = TB หรือ cryptococcus",
+   "CSF/serum glucose <b>&lt; 0.4–0.5</b> = ต่ำ · ต้องเจาะน้ำตาลในเลือดพร้อมกันเสมอ",
+   "Crypto: HIV <b>CD4 &lt; 100</b> · CrAg ไวกว่า 95% · India ink ไวราว 80% ใน HIV",
+   "TB: <b>basal enhancement, hydrocephalus, infarct, tuberculoma</b> · เก็บ CSF มาก (5–10 mL) เพิ่มโอกาสเจอเชื้อ",
+   "รักษา TB: <b>2HRZE/10HR + dexamethasone</b> เริ่มเลยเมื่อสงสัยสูง ไม่รอเพาะเชื้อ",
+   "รักษา crypto: <b>amphotericin B + flucytosine</b> แล้ว fluconazole 8 สัปดาห์ และขนาดต่ำต่อเนื่อง",
+   "ความดัน <b>≥ 25 cmH₂O</b> ใน crypto ให้เจาะระบายซ้ำทุกวัน · เลื่อน ART ไป 4–6 สัปดาห์"
+  ],
+  "mnemonic": "<b>\"ลิมป์ + หวานต่ำ = TB/ครีปโต\"</b> · ลิมป์ + หวานปกติ = <b>ไวรัส</b>",
+  "guide": "WHO Guidelines for Cryptococcal Disease in HIV 2022; Harrison's Principles of Internal Medicine 21st ed. (2022)",
+  "opinion": "เห็นด้วยกับไฟล์ <b>ความมั่นใจสูง</b> แต่<b>ค่า CSF ประวัติ และรายการส่งตรวจ Claude แต่งหรือเติม</b> ตัวเลขชุดนี้แยกสองเชื้อจากกันไม่ได้ ตอนสอบจึงเขียนทั้งคู่ แล้วระบุการตรวจของแต่ละเชื้อ",
+  "variants": [
+   "HIV CD4 40 แขนขาอ่อนแรง MRI เป็น ring-enhancing หลายก้อน → <b>cerebral toxoplasmosis</b>",
+   "Crypto รักษา 1 สัปดาห์ ปวดหัวมาก ตามัว pressure 42 → <b>therapeutic LP ทุกวัน</b>",
+   "TB meningitis ซึมลง ventricle โต → <b>obstructive hydrocephalus</b> ใส่ VP shunt/EVD",
+   "เริ่ม ART 3 สัปดาห์ ไข้ ปวดหัวกลับมา เพาะเชื้อไม่ขึ้น → <b>IRIS</b> ให้ ART ต่อ"
+  ]
+ }
+}

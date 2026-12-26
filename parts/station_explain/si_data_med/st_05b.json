@@ -1,0 +1,234 @@
+{
+ "SI131|Ro417–420|11": {
+  "interp": "ซักประวัติชายวัย 58 แน่นหน้าอกมา 3 เดือน คำว่าเรื้อรังชี้ไปที่ <b>chronic coronary syndrome (CCS)</b> คะแนนอยู่ที่ซักให้ได้ <b>angina ครบ 3 ข้อ</b> และพิสูจน์ว่า<b>อาการคงที่</b> ไม่ใช่ ACS",
+  "why": "Plaque ที่ตีบคงที่ราว 70% ขึ้นไปให้เลือดพอเวลาพัก แต่ไม่พอเมื่อหัวใจต้องการ oxygen มากขึ้น จึงแน่น<b>เฉพาะตอนออกแรงและหายใน 5 นาทีเมื่อพัก</b>หรืออม nitrate ส่วน ACS เกิดจาก plaque แตกแล้วมีลิ่มเลือด อาการจึงเกิดขณะพัก นานเกิน 20 นาที หรือถี่ขึ้นเรื่อย ๆ คำถามเรื่องตัวกระตุ้น ระยะเวลา และ<b>ความเปลี่ยนแปลงใน 2 เดือนหลัง</b>จึงแยกว่าจะนัดตรวจหรือรับไว้ทันที แล้วถามปัจจัยเสี่ยงเพื่อประเมินความน่าจะเป็นก่อนตรวจ · ตรงกับไฟล์ที่เขียน <b>\"แน่นหน้าอก 3 เดือน → CCS\"</b> ไม่มี checklist คำถามให้",
+  "wrong": [
+   "<b>Unstable angina</b> เจ็บลักษณะเดียวกัน แต่เกิดขณะพัก เพิ่งเป็นใหม่และรุนแรง หรือถี่ขึ้น — จะถูกถ้าเป็นคนที่เคยแน่นเวลาขึ้นบันได แล้ว<b>สัปดาห์นี้แน่นตอนนั่งดูทีวี 25 นาที</b> ต้องรับไว้และตรวจ troponin",
+   "<b>GERD</b> แสบร้อนกลางอก สัมพันธ์กับมื้ออาหารและท่านอน ไม่สัมพันธ์กับการเดิน — จะถูกถ้าเป็นคนแสบหลังกินอิ่มแล้วเอนตัว มี<b>เรอเปรี้ยว</b> และดีขึ้นหลังกิน PPI",
+   "<b>Aortic stenosis</b> ก็ทำให้แน่นเวลาออกแรงได้ จึงต้องถามหน้ามืดและฟังหัวใจ — จะถูกถ้าเป็นชาย 75 ปี <b>เป็นลมขณะเดินขึ้นเขา</b> มี systolic ejection murmur ร้าวไปคอ และ pulse มาช้า",
+   "<b>Musculoskeletal pain</b> เจ็บแปลบเป็นจุด ชี้ด้วยนิ้วเดียวได้ — จะถูกถ้าเป็นคนยกของหนักแล้ว<b>กดเจ็บที่ costochondral junction</b> เจ็บเมื่อบิดตัว เดินเร็วแล้วไม่แน่นขึ้น"
+  ],
+  "trap": "ซักอาการได้ครบแต่ไม่ถามว่า<b>ช่วงนี้ถี่ขึ้น นานขึ้น หรือเจ็บขณะพักไหม</b> จึงแยก CCS จาก ACS ไม่ได้ — และเขียนย่อ CCS เฉย ๆ เสี่ยงกำกวม ให้เขียนเต็มว่า <b>chronic coronary syndrome</b>",
+  "summary": [
+   "Angina 3 ข้อ: <b>แน่นกลางอก/ร้าวแขน คาง · เกิดเมื่อออกแรงหรืออารมณ์ · หายใน 5 นาที</b>เมื่อพักหรืออม nitrate",
+   "ครบ 3 = typical · 2 = atypical · 0–1 = non-anginal · คนเบาหวานและหญิงอาจมาด้วย<b>เหนื่อยแทนแน่น</b>",
+   "CCS คงที่ &gt; 2 เดือน · ACS = <b>ขณะพัก &gt; 20 นาที, เพิ่งเป็นและรุนแรง, ถี่ขึ้น</b>",
+   "ระดับ Canadian class: I ออกแรงหนัก · <b>II ขึ้นบันได &gt; 1 ชั้นหรือเดินเร็ว</b> · III เดินราบ 1 ชั้น · IV ขณะพัก",
+   "ปัจจัยเสี่ยง: HT, DM, LDL สูง บุหรี่ CKD และ<b>ญาติสายตรงเป็นก่อนวัย</b> (ชาย &lt; 55 หญิง &lt; 65 ปี)",
+   "ตรวจ: EKG ขณะพัก (ปกติได้), echo, lipid, HbA1c แล้ว <b>CCTA หรือ stress imaging</b> ตาม pretest probability",
+   "รักษา: <b>aspirin + statin เข้มข้นสูง</b> ลดตาย · beta-blocker/CCB และ nitrate ลดอาการ"
+  ],
+  "mnemonic": "<b>\"ออกแรงแน่น พักหาย เท่าเดิม\"</b> = CCS · <b>\"พักแล้วยังแน่น\"</b> = ACS",
+  "guide": "ESC Guidelines for the Management of Chronic Coronary Syndromes 2024; AHA/ACC Chronic Coronary Disease Guideline 2023",
+  "opinion": "<b>เห็นด้วยกับคีย์ ความมั่นใจปานกลางถึงสูง</b> · CCS ตีความเป็น chronic coronary syndrome แต่ย่อจาก <b>Canadian Cardiovascular Society</b> ได้ด้วย จึงตอบทั้งโรคและ class II · บทผู้ป่วยและ checklist Claude แต่ง",
+  "variants": [
+   "CCS กิน bisoprolol เต็มที่แล้วยังแน่น ชีพจร 55 → เพิ่ม <b>amlodipine</b> หรือ long-acting nitrate",
+   "กิน sildenafil เมื่อคืนแล้วแน่นหน้าอก → <b>ห้ามให้ nitrate</b> ภายใน 24 ชั่วโมง",
+   "แน่นตอนตีสาม สูบบุหรี่จัด ST ยกแล้วหายเอง → <b>vasospastic angina</b> ให้ CCB เลี่ยง beta-blocker",
+   "CCTA พบ left main ตีบ 70% → <b>revascularization</b> ลดอัตราตาย ไม่ใช่แค่ให้ยา"
+  ]
+ },
+ "SI131|Ro417–420|12": {
+  "interp": "หญิงอายุน้อยมีจ้ำเลือดกับ petechiae แต่สบายดี สเมียร์ผิดปกติแค่เกล็ดเลือดต่ำ = <b>immune thrombocytopenia</b> ถามสามอย่างคือบรรยายสเมียร์ให้ครบสามสาย ชื่อโรค และ<b>ตรวจเพิ่ม 2 อย่าง</b>",
+  "why": "IgG จับ GPIIb/IIIa บนเกล็ดเลือด แล้ว macrophage ที่ม้ามเก็บทำลาย ไขกระดูกจึงเร่งปล่อย<b>เกล็ดเลือดใหม่ตัวใหญ่</b> ขณะที่เม็ดเลือดแดงและขาวไม่เกี่ยว สเมียร์จึงมีแค่ <b>isolated thrombocytopenia</b> ไม่มีการตรวจใดยืนยัน ITP ได้โดยตรง การวินิจฉัยจึงอาศัยสิ่งที่ไม่เห็นคือ<b>ไม่มี schistocyte ไม่มี blast ไม่มีเกล็ดเลือดเกาะกลุ่ม</b> แล้วหาเหตุรองที่รักษาต่างกัน HIV กับ HCV จึงตรวจในผู้ใหญ่ทุกราย · ไฟล์เขียน <b>\"ITP + ส่งตรวจเพิ่ม 2 อย่าง\"</b> โดยไม่บอกว่าสองอย่างนั้นคืออะไร",
+  "wrong": [
+   "<b>TTP</b> เกล็ดเลือดต่ำเหมือนกันแต่มี <b>schistocyte</b> และโลหิตจาง — จะถูกถ้าเป็นหญิงสับสน ไข้ ซีด LDH สูงมาก ADAMTS13 &lt; 10% ซึ่งต้อง plasma exchange ทันที",
+   "<b>Acute leukemia</b> มักซีดและมีไข้ร่วม สเมียร์มี blast — จะถูกถ้าเป็นคนเลือดออกตามไรฟัน Hb 6 และ<b>พบ blast มี Auer rod</b> โดยเฉพาะ APL ที่มี DIC",
+   "<b>Pseudothrombocytopenia</b> เครื่องนับได้ต่ำเพราะเกล็ดเลือดเกาะกันใน EDTA คนไม่มีจ้ำเลือด — จะถูกถ้าสเมียร์เห็น <b>platelet clump</b> และเจาะใหม่ในหลอด citrate แล้วค่าปกติ",
+   "<b>ส่ง bone marrow ทันที</b>เป็นการตรวจเพิ่มอันดับแรก เจ็บและไม่เปลี่ยนการรักษาในรายที่ตรงแบบ — จะถูกถ้ามี<b>เม็ดเลือดแดงหรือขาวผิดปกติ ม้ามโต</b> หรือไม่ตอบสนองต่อการรักษา"
+  ],
+  "trap": "เขียนแค่ \"platelet ต่ำ\" แล้วจบ เสียคะแนนบรรยาย — เขียน <b>RBC และ WBC ปกติ</b>พร้อม<b>ไม่มี schistocyte ไม่มี blast</b> เสมอ เพราะผลลบคือสิ่งที่ทำให้วินิจฉัย ITP ได้",
+  "summary": [
+   "แกน: ITP = <b>platelet &lt; 100,000 อย่างเดียว</b> คนสบายดี ไม่มีม้ามหรือต่อมน้ำเหลืองโต และตัดเหตุอื่นแล้ว",
+   "ประมาณจำนวน: เกล็ดเลือดต่อ OF × <b>15,000–20,000</b> · &lt; 5/OF ≈ ต่ำกว่า 100,000",
+   "ตรวจทุกราย: <b>anti-HIV, anti-HCV</b> · เสริม HBsAg, H. pylori, ANA, TSH, ตั้งครรภ์",
+   "<b>DAT</b> ส่งเมื่อซีดหรือ reticulocyte สูง หา Evans syndrome (AIHA + ITP)",
+   "รักษาเมื่อ <b>platelet &lt; 30,000 หรือมีเลือดออก</b>: prednisolone 1 mg/kg หรือ dexamethasone 40 mg × 4 วัน",
+   "เลือดออกรุนแรง: <b>IVIG + steroid + platelet transfusion</b> ให้พร้อมกัน",
+   "ดื้อหรือพึ่ง steroid: <b>TPO-RA (eltrombopag, romiplostim)</b>, rituximab หรือตัดม้ามหลัง 12 เดือน"
+  ],
+  "mnemonic": "ITP = <b>Isolated Thrombocytopenia, Patient ดูดี</b> · ตรวจเพิ่ม <b>HIV + HCV</b> ทุกราย",
+  "guide": "ASH Guidelines for Immune Thrombocytopenia 2019; International Consensus Report on ITP 2019",
+  "opinion": "<b>เห็นด้วยกับไฟล์เรื่อง ITP ความมั่นใจสูง</b> · บรรยายสเมียร์และตรวจเพิ่ม 2 อย่างไฟล์ไม่ได้บอก มั่นใจปานกลาง เลือก <b>anti-HIV กับ anti-HCV</b> ปลอดภัยสุด · <b>ไม่มีรูปในไฟล์</b> ประวัติ Claude แต่ง",
+  "variants": [
+   "Platelet 45,000 ไม่มีเลือดออกเลย → <b>เฝ้าดูอาการ</b> ยังไม่ต้องให้ steroid",
+   "ได้ heparin วันที่ 7 platelet ลดครึ่งหนึ่ง ขาบวม → <b>HIT</b> หยุด heparin ให้ argatroban",
+   "ตั้งครรภ์ 36 สัปดาห์ platelet 110,000 ไม่มีอาการ → <b>gestational thrombocytopenia</b> ติดตาม",
+   "เด็ก 4 ปี จ้ำเลือดหลังหวัด 2 สัปดาห์ ไม่มีเลือดออกเยื่อบุ → <b>observe</b> ส่วนใหญ่หายเอง"
+  ]
+ },
+ "SI131|Ro417–420|13": {
+  "interp": "ไข้ปวดเมื่อยแล้วตัวเหลือง AST/ALT ระดับพันแต่ ALP ขึ้นน้อย = <b>acute hepatocellular injury</b> ถามสามส่วนคือแปลผล ddx 3 โรค และตรวจ 4 อย่าง โดยมี<b>พาราเซตามอล 4 เม็ด</b>เป็นตัวล่อ",
+  "why": "เซลล์ตับที่แตกปล่อย ALT และ AST ออกมามาก ส่วน ALP มาจากท่อน้ำดีจึงขึ้นเล็กน้อย ค่า <b>R ratio ≈ (1,680/40) ÷ (150/120) ≈ 34</b> เกิน 5 จึงเป็นแบบ hepatocellular ชัด bilirubin เป็น direct เด่นเพราะเซลล์บวมขับออกไม่ได้ albumin ปกติบอกว่าเพิ่งเกิด ค่า ALT ระดับพันเหลือสาเหตุไม่กี่กลุ่มคือ<b>ไวรัส ยา/สารพิษ และขาดเลือด</b> พารา 2 g ใน 5 วันต่ำกว่าขนาดพิษที่ราว 150 mg/kg มาก จึงคิดถึง <b>viral hepatitis</b> ก่อน · คีย์เขียน <b>\"acute hepatocellular injury —&gt; DDx 3 โรค, Investigation 4 อย่าง\"</b> ไม่ได้บอกชื่อโรค",
+  "wrong": [
+   "<b>Cholestatic pattern</b> มี ALP สูงนำ และ R ratio &lt; 2 — จะถูกถ้าเป็นคนปวดใต้ชายโครงขวา ไข้หนาวสั่น ALP 480 ALT 120 และ <b>CBD กว้างจากนิ่ว</b> ที่ ultrasound",
+   "<b>Paracetamol overdose</b> เป็นอันดับหนึ่ง ทั้งที่กินแค่ 2 g กระจาย 5 วัน — จะถูกถ้าเป็นคนกิน<b>ครั้งเดียว 20 เม็ด</b> หรือดื่มหนักและอดอาหาร แล้ว ALT พุ่งหลายพันใน 48–72 ชั่วโมง",
+   "<b>Leptospirosis</b> เป็นคำตอบเดียว แม้ไข้ปวดเมื่อยเหลืองจะเข้าได้ — จะถูกถ้าเป็นชาวนาลุยน้ำ <b>ปวดน่อง ตาแดง ไตวาย</b> bilirubin สูงมากแต่ ALT ไม่เกิน 200",
+   "<b>Hemolysis</b> ทำให้เหลืองหลังไข้ได้เช่นกัน แต่เป็น indirect bilirubin และ ALT ไม่ขึ้น — จะถูกถ้าเป็นชาย <b>G6PD deficiency</b> ปัสสาวะสีโคล่า ซีดลงเร็ว พบ bite cell"
+  ],
+  "trap": "ลืมส่ง <b>PT/INR</b> แล้วเขียนแต่ serology — ตัวนี้เป็นค่าเดียวที่บอกความรุนแรง ถ้า <b>INR ≥ 1.5 ร่วมกับซึมสับสน</b>คือ acute liver failure ต้องส่งศูนย์ปลูกถ่ายตับ ไม่ใช่รอผลไวรัส",
+  "summary": [
+   "R ratio = (ALT/ULN) ÷ (ALP/ULN): <b>&gt; 5 hepatocellular · 2–5 mixed · &lt; 2 cholestatic</b>",
+   "ALT &gt; 1,000: <b>viral hepatitis, acetaminophen, ischemic hepatitis</b>, autoimmune, นิ่วใน CBD ระยะแรก",
+   "ALT &gt; AST → ไวรัส · <b>AST &gt; ALT → dengue, ischemia, กล้ามเนื้อสลาย, alcohol (&gt; 2:1)</b>",
+   "HAV: ไข้นำแล้วเหลือง <b>anti-HAV IgM</b> · HEV: anti-HEV IgM ระวังในหญิงตั้งครรภ์",
+   "HBV เฉียบพลัน: <b>HBsAg + anti-HBc IgM</b> · ช่วง window เหลือแค่ anti-HBc IgM",
+   "ไข้เขตร้อนในไทย: <b>dengue NS1/IgM, leptospira, scrub typhus</b> ต้องอยู่ใน ddx เสมอ",
+   "สงสัยพิษพารา: วัดระดับยาและให้ <b>N-acetylcysteine</b> ได้เลย ไม่ต้องรอผล โดยเฉพาะเมื่อไม่รู้เวลากินแน่ชัด"
+  ],
+  "mnemonic": "ALT หลักพัน = <b>\"ไวรัส–ยา–ขาดเลือด\"</b> · ความรุนแรงดูที่ <b>INR + สมอง</b>",
+  "guide": "ACG Clinical Guideline: Evaluation of Abnormal Liver Chemistries 2017; Harrison's Principles of Internal Medicine 21st ed. (2022)",
+  "opinion": "แปลผล<b>ตรงกับคีย์ ความมั่นใจสูง</b> · ddx และตรวจ 4 อย่างไฟล์ไม่ได้ระบุ <b>มั่นใจปานกลาง</b> · ค่า LFT Claude แต่ง · ควรเรียงไวรัสตับอักเสบมาก่อน dengue และ DILI เพราะ ALT &gt; AST ระดับพัน",
+  "variants": [
+   "หลังช็อกจากเลือดออก 1 วัน ALT 4,000 LDH สูงมาก ลดเร็วใน 3 วัน → <b>ischemic hepatitis</b>",
+   "หญิงท้อง 32 สัปดาห์กลับจากต่างประเทศ เหลือง INR 2.5 → <b>hepatitis E</b> รับ ICU",
+   "หญิง 30 ปี ALT 900 IgG สูง ANA/anti-SMA บวก → <b>autoimmune hepatitis</b> ให้ prednisolone",
+   "HBsAg บวกมานาน หยุดยา tenofovir แล้ว ALT 1,500 → <b>HBV flare</b> เริ่มยาต้านกลับทันที"
+  ]
+ },
+ "SI131|Ro417–420|14": {
+  "interp": "ชายวัย 60 เจ็บหน้าอก 1 ชั่วโมง EKG มี ST ยกใน II, III, aVF คู่กับกดลงใน I, aVL = <b>acute inferior wall STEMI</b> คะแนนอยู่ที่<b>ระบุ lead ให้ครบ</b> บอก reciprocal change แล้วจึงให้ชื่อโรค",
+  "why": "Lead II, III, aVF มองผนังล่างของหัวใจ เมื่อหลอดเลือดอุดสนิทเกิด transmural injury เวกเตอร์ ST จึงชี้ลงล่าง กราฟยกในกลุ่มนี้และ<b>กดลงใน aVL</b> ที่อยู่ตรงข้าม ภาพสะท้อนนี้แยก STEMI จาก pericarditis ถ้า <b>III ยกมากกว่า II</b> เวกเตอร์เอียงไปขวา ชี้ <b>RCA</b> ซึ่งเลี้ยง AV node และ RV จึงต้องดู heart block และทำ <b>V4R</b> ก่อนให้ nitrate เพราะ RV ที่ขาดเลือดพึ่ง preload การเปิดหลอดเลือดเร็วคือสิ่งที่ลดเนื้อตาย · คีย์เขียนเพียง <b>\"(EKG) Acute inferior wall MI\"</b>",
+  "wrong": [
+   "<b>Acute pericarditis</b> ST ยกแบบเว้าหงายเกือบทุก lead และ PR กดลง โดยไม่มีภาพสะท้อนใน aVL — จะถูกถ้าเป็นชายหนุ่ม<b>เจ็บแปลบเมื่อนอน ดีขึ้นเมื่อนั่งโน้มหน้า</b> และได้ยิน friction rub",
+   "<b>Lateral wall MI</b> ST ยกใน I, aVL, V5–V6 และกดลงใน inferior lead แทน — จะถูกถ้าภาพกลับด้านกัน คือ <b>aVL ยก III กด</b> จาก LCx หรือ diagonal อุดตัน",
+   "<b>Early repolarization</b> มี J-point ยกและ notch ในคนหนุ่มไม่มีอาการ ค่าคงที่ — จะถูกถ้าเป็นนักกีฬา 22 ปี EKG เหมือนเดิมทุกปี และ<b>ไม่มี reciprocal change</b>",
+   "<b>NSTEMI</b> มี troponin ขึ้นแต่ ST กดหรือ T หัวกลับ ไม่มี ST ยก — จะถูกถ้าเป็นคนเจ็บหน้าอกที่ EKG เห็นเพียง <b>ST กดใน V4–V6</b> ซึ่งไม่ให้ fibrinolysis"
+  ],
+  "trap": "รีบอม nitrate และให้ morphine โดยไม่ทำ right-sided lead แล้วความดันตก — เห็น inferior STEMI ให้เขียน <b>\"ทำ V4R\"</b> ต่อท้ายทุกครั้ง ถ้า<b>ความดันต่ำ JVP สูง ปอดใส</b>คือ RV infarct ให้สารน้ำแทน",
+  "summary": [
+   "แกน: ST ยก ≥ 1 mm ใน <b>II, III, aVF + กดใน I, aVL</b> = inferior STEMI",
+   "III &gt; II และ aVL กดชัด → <b>RCA (ราว 80%)</b> · II ≥ III หรือ V5–V6 ยก → LCx",
+   "<b>V4R ยก ≥ 1 mm</b> = RV infarct · เลี่ยง nitrate และยาขับปัสสาวะ ให้ NSS แล้วดูผล",
+   "V1–V3 กดร่วมกับ R สูง → ทำ <b>V7–V9 หา posterior MI</b>",
+   "หัวใจช้าหรือ AV block: <b>atropine</b> มักเป็นชั่วคราว ใส่ temporary pacing ถ้าไม่ตอบสนองต่อยา",
+   "Reperfusion: <b>primary PCI ภายใน 120 นาที</b>หลังวินิจฉัย ไม่ทันให้ fibrinolysis ใน 10 นาที (อาการ &lt; 12 ชั่วโมง)",
+   "ยา: aspirin 300 mg เคี้ยว + P2Y12 inhibitor + heparin + <b>statin เข้มข้นสูง</b> · ให้ oxygen เมื่อ SpO2 &lt; 90% เท่านั้น"
+  ],
+  "mnemonic": "<b>\"สอง–สาม–F ล่าง\"</b> → นึก RCA → <b>\"ทำขวา ก่อนให้ nitro\"</b>",
+  "guide": "ESC Guidelines for the Management of Acute Coronary Syndromes 2023; ACC/AHA Acute Coronary Syndromes Guideline 2025",
+  "opinion": "<b>เห็นด้วยกับคีย์ ความมั่นใจสูง</b> · <b>ไม่มีรูปในไฟล์</b> การอ่านคลื่นเขียนตามภาพที่คาด และประวัติ Claude แต่ง · ตอนสอบให้เขียนคำว่า ST-elevation พร้อมเสนอ V4R และ primary PCI ต่อท้าย",
+  "variants": [
+   "ชายเจ็บอก 40 นาที ST ยก V1–V4 → <b>anteroseptal STEMI จาก LAD</b>",
+   "Inferior STEMI BP 80/50 JVP สูง ปอดใส → <b>RV infarct</b> ให้ IV fluid งด nitrate",
+   "วันที่ 4 หลัง MI หอบทันที มี systolic murmur ที่ apex → <b>papillary muscle rupture</b> ผ่าตัดด่วน",
+   "โรงพยาบาลชุมชน ส่งต่อใช้ 3 ชั่วโมง เจ็บมา 1 ชั่วโมง ไม่มีข้อห้าม → <b>fibrinolysis</b> แล้วส่งต่อ"
+  ]
+ },
+ "SI131|Ro417–420|15": {
+  "interp": "หญิงวัย 40 ลุกจากเก้าอี้ลำบาก 2 เดือน ให้ตรวจกำลังขาแล้วสรุป คำตอบคือ <b>proximal muscle weakness</b> คะแนนอยู่ที่ตรวจ<b>ทุกข้อเทียบสองข้าง</b> ให้เกรด และบอกแบบแผนของการอ่อนแรง",
+  "why": "การลุกยืนใช้ gluteus maximus และ quadriceps อาการนี้จึงชี้กล้ามเนื้อต้นขาและสะโพก ต้องวัดกำลังทีละข้อเพื่อพิสูจน์ว่า <b>hip อ่อนกว่า ankle</b> และเท่ากันสองข้าง จากนั้น <b>tone, reflex, Babinski และ sensation</b> บอกตำแหน่งรอยโรค ถ้าปกติทั้งหมดแปลว่าทั้งสมอง ไขสันหลัง และเส้นประสาทไม่เสีย เหลือ<b>กล้ามเนื้อหรือ neuromuscular junction</b> การดู atrophy และ fasciculation ช่วยแยก anterior horn cell ออก · ตรงกับไฟล์ที่เขียน <b>\"Motor power lower extremities → Diag: Proximal muscle weakness\"</b> โดยไม่ลงผลตรวจ",
+  "wrong": [
+   "<b>Peripheral neuropathy</b> อ่อนแรงปลายเท้าก่อน เท้าตก ชาแบบถุงเท้า และ ankle reflex หาย — จะถูกถ้าเป็นคนเบาหวาน 15 ปี <b>เดินสะดุดปลายเท้า</b> แต่ยังลุกจากเก้าอี้ได้เอง",
+   "<b>Upper motor neuron lesion</b> มี spasticity, hyperreflexia และ Babinski ขึ้น — จะถูกถ้าเป็นคนขาแข็งเดินลากสองข้าง <b>ชาถึงระดับสะดือ</b> และกลั้นปัสสาวะไม่ได้จาก cord compression",
+   "<b>ให้เกรดผิดระหว่าง 3 กับ 4</b> เพราะไม่ได้ทดสอบต้านแรงโน้มถ่วงก่อน — ที่ถูกคือให้ยกเองให้สุดก่อน (เกรด 3) แล้วจึง<b>เพิ่มแรงต้านทีละน้อย</b>เทียบสองข้างทันที",
+   "<b>ตรวจเฉพาะ hip flexion กับ ankle</b> แล้วสรุป — ที่ถูกคือทำ hip ครบ flexion, extension, abduction, adduction ต่อด้วย knee, ankle และ <b>extensor hallucis longus</b> จึงบอกได้ว่าเป็น proximal"
+  ],
+  "trap": "รายงานแค่ \"ขาอ่อนแรงสองข้าง\" ไม่ได้คะแนนวินิจฉัย — ต้องสรุปเป็นประโยคว่า <b>symmetrical proximal weakness, reflex และ sensation ปกติ</b> และให้<b>ลุกจากเก้าอี้โดยกอดอก</b>เป็นหลักฐาน",
+  "summary": [
+   "ลำดับ: ดู (atrophy, fasciculation) → <b>tone → power ทุกข้อ → reflex → Babinski → clonus</b> → ลุกยืน",
+   "เกรด: 0 ไม่ขยับ · 1 กระตุก · 2 ขยับแนวราบ · <b>3 ต้านแรงโน้มถ่วง · 4 ต้านแรงได้บ้าง</b> · 5 ปกติ",
+   "ราก: hip flexion L2–3 · knee extension L3–4 · <b>dorsiflexion L4–5 · EHL L5</b> · plantarflexion S1",
+   "Proximal สมมาตร sensation ปกติ = <b>myopathy</b> · เมื่อยล้าขึ้นตอนเย็น ตาตก = myasthenia gravis",
+   "สาเหตุ: <b>polymyositis/dermatomyositis, hypothyroid, thyrotoxicosis, Cushing/steroid</b>, hypokalemia, statin",
+   "หาเบาะแสที่ผิว: <b>heliotrope rash, Gottron papules</b>, striae, หน้ากลม, thyroid",
+   "ตรวจต่อ: <b>CK, K, TSH, EMG</b> และ myositis antibody · CK ปกติพบได้ใน steroid myopathy"
+  ],
+  "mnemonic": "<b>\"ลุกยาก = ต้นขา = กล้ามเนื้อ · สะดุด = ปลายเท้า = เส้นประสาท\"</b> จำคู่กัน",
+  "guide": "Bates' Guide to Physical Examination and History Taking 13th ed. (2021); Harrison's Principles of Internal Medicine 21st ed. (2022)",
+  "opinion": "<b>เห็นด้วยกับไฟล์ ความมั่นใจสูง</b>ทั้งชื่อ proximal muscle weakness และขั้นตอนตรวจ · ผลตรวจและประวัติ Claude แต่งให้เข้ากับคีย์ <b>มั่นใจปานกลาง</b> · ถูกถามต่อให้เสนอ CK, K และ TSH เป็นชุดแรก",
+  "variants": [
+   "หญิง 45 ปี ลุกยาก มีผื่นม่วงรอบตา CK 6,000 → <b>dermatomyositis</b> หามะเร็งร่วม",
+   "ชายไทย 28 ปี ขาอ่อนแรงตื่นเช้า ใจสั่น K 1.9 → <b>thyrotoxic periodic paralysis</b>",
+   "อ่อนแรงไล่ขึ้นใน 4 วัน reflex หาย → <b>Guillain-Barré syndrome</b> เฝ้า vital capacity",
+   "สูบบุหรี่ ปากแห้ง ออกแรงซ้ำแล้วกำลังดีขึ้น → <b>Lambert-Eaton syndrome</b> หา SCLC"
+  ]
+ },
+ "SI131|Ro417–420|16": {
+  "interp": "หญิงเคยเป็นมะเร็งเต้านม เหนื่อยมากขึ้น 1 เดือน ฟิล์มเห็นน้ำในช่องเยื่อหุ้มปอดซ้าย ถามบรรยายภาพกับวินิจฉัย ต้องเชื่อมภาพกับประวัติให้ได้ <b>malignant pleural effusion</b> ไม่หยุดแค่ <b>left pleural effusion</b>",
+  "why": "เซลล์มะเร็งฝังที่ pleura และอุดต่อมน้ำเหลืองที่ระบายน้ำ พร้อมทำให้หลอดเลือดรั่ว น้ำจึงสะสมช้าเป็นสัปดาห์ถึงเดือนตรงกับอาการ ฟิล์มยืนเห็น<b>เงาทึบเนื้อเดียว ขอบบนเว้าสูงด้านข้าง (meniscus)</b> และมุมชายโครงหาย ต้องมีน้ำราว 200 mL จึงเห็นใน PA ถ้าน้ำมาก mediastinum ควรถูกดัน<b>ไปขวา</b> หากไม่เลื่อนให้สงสัยปอดแฟบร่วมหรือ mediastinum ติดแน่น เบาะแสเสริมคือ<b>เงาเต้านมหายข้างเดียว</b> · ตรงกับคีย์ <b>\"left pleural effusion → DX : malignant pleural effusion\"</b>",
+  "wrong": [
+   "<b>Lung collapse ทั้งข้าง</b> ทึบทั้งซีกเหมือนกัน แต่ดึง trachea และหัวใจ<b>เข้าหา</b>ข้างที่ทึบ — จะถูกถ้าเป็นคนสูบบุหรี่ ทึบซ้ายทั้งข้าง <b>trachea เบี้ยวซ้าย</b> จากก้อนอุดหลอดลมใหญ่",
+   "<b>Lobar pneumonia</b> ทึบมี air bronchogram และไม่มีขอบเว้า — จะถูกถ้าเป็นคนไข้สูง 3 วัน ไอเสมหะสนิม ทึบตาม lobe โดย<b>มุมชายโครงยังคม</b>",
+   "<b>Heart failure</b> น้ำมักสองข้างหรือขวามากกว่า ร่วมกับหัวใจโต — จะถูกถ้าเป็นคนนอนราบไม่ได้ <b>Kerley B และ vascular redistribution</b> น้ำเป็น transudate",
+   "<b>TB pleuritis</b> น้ำข้างเดียวได้เช่นกันแต่มีไข้และน้ำหนักลด — จะถูกถ้าเป็นคนหนุ่ม ไข้ต่ำ 3 สัปดาห์ น้ำ <b>lymphocyte เด่น ADA &gt; 40 U/L</b> และไม่มีประวัติมะเร็ง"
+  ],
+  "trap": "ตอบแค่ \"pleural effusion\" ในช่องวินิจฉัย หรือไม่ระบุข้าง — เขียน <b>left + malignant</b> ให้ครบ และบรรยาย<b>ทิศของ mediastinum</b> กับเงาเต้านมที่หาย ซึ่งเป็นรายละเอียดที่แยกผู้สอบ",
+  "summary": [
+   "บรรยาย: <b>ชื่อฟิล์ม → ข้าง → homogeneous opacity → meniscus → CP angle</b> → mediastinum → กระดูกและเต้านม",
+   "ปริมาณ: lateral เห็นที่ราว 50–75 mL · PA ราว 200 mL · <b>lung ultrasound ไวที่สุดข้างเตียง</b>",
+   "ทึบทั้งซีก: ดันหนี = <b>effusion</b> · ดึงเข้า = <b>collapse/pneumonectomy</b> · ไม่ขยับ = ทั้งสองร่วมกันหรือ mesothelioma",
+   "สาเหตุมะเร็งที่พบบ่อย: <b>ปอด รองลงมาเต้านม</b> แล้ว lymphoma และรังไข่",
+   "ยืนยัน: เจาะส่ง cell, protein, LDH, glucose, pH และ <b>cytology (ไวราว 60%)</b> ลบสองครั้งให้ pleuroscopy",
+   "Light's criteria exudate: โปรตีน &gt; 0.5 หรือ <b>LDH &gt; 0.6 ของ serum</b> หรือ LDH &gt; 2/3 ULN",
+   "รักษา: ระบายไม่เกิน 1–1.5 L/ครั้ง · กลับซ้ำให้ <b>talc pleurodesis หรือ indwelling pleural catheter</b>"
+  ],
+  "mnemonic": "<b>\"น้ำดัน แฟบดึง\"</b> · มะเร็งเต้านม + น้ำข้างเดียว = <b>MPE จนกว่า cytology จะค้าน</b>",
+  "guide": "BTS Guideline for Pleural Disease 2023; Harrison's Principles of Internal Medicine 21st ed. (2022)",
+  "opinion": "<b>เห็นด้วยกับคีย์ ความมั่นใจสูง</b>ทั้งภาพและโรค · <b>ไม่มีรูปในไฟล์</b> คำบรรยายจึงเขียนตามสิ่งที่คาดว่าจะเห็น อายุกับอาการ Claude แต่ง · ควรต่อท้ายว่ายืนยันด้วย thoracentesis ส่ง cytology",
+  "variants": [
+   "ระบายน้ำออก 1.2 L แล้วปอดไม่ขยาย (trapped lung) → <b>indwelling pleural catheter</b> ไม่ใช่ pleurodesis",
+   "ระหว่างระบายไอมาก แน่นหน้าอก → <b>หยุดระบาย</b> ระวัง re-expansion pulmonary edema",
+   "น้ำขุ่น pH 7.05 glucose 30 → <b>empyema/complicated parapneumonic</b> ใส่ ICD",
+   "น้ำสีขาวขุ่นนม triglyceride 180 mg/dL → <b>chylothorax</b> นึกถึง lymphoma"
+  ]
+ },
+ "SI131|Ro417–420|17": {
+  "interp": "ไข้ ปวดหัว แล้วสับสนและชัก น้ำไขสันหลังใส lymphocyte เด่น glucose ปกติ ไม่พบเชื้อ ถามแปลผลและโรค คำตอบคือ <b>acute viral encephalitis</b> จุดตัดสินคือ<b>อาการของเนื้อสมอง</b> ไม่ใช่แค่ CSF",
+  "why": "ไวรัสกระตุ้น lymphocyte และไม่ใช้น้ำตาล จึงได้ <b>lymphocytic pleocytosis โปรตีนขึ้นเล็กน้อย และ CSF/blood glucose 65/110 ≈ 0.6</b> ต่างจากแบคทีเรียที่ neutrophil เด่นและน้ำตาลต่ำ CSF แบบนี้พบทั้ง meningitis และ encephalitis ตัวแยกคือ<b>สับสนและชัก</b>ซึ่งบอกว่าเนื้อสมองอักเสบ เชื้อที่รักษาได้และพบบ่อยคือ <b>HSV-1</b> ซึ่งทำลาย temporal lobe แบบมีเลือดออก จึงอาจมี RBC ปนและต้องให้ <b>acyclovir</b> ก่อนรู้ผล เพราะช้าแล้วอัตราตายสูง · ตรงกับไฟล์ที่เขียน <b>\"Acute viral encephalitis // not seen organism\"</b>",
+  "wrong": [
+   "<b>Viral meningitis</b> CSF เหมือนกันทุกอย่าง แต่ความรู้สึกตัวปกติ — จะถูกถ้าเป็นคนไข้ ปวดหัว คอแข็ง กลัวแสง โดย<b>พูดคุยรู้เรื่อง ไม่ชัก</b> มักจาก enterovirus และหายเอง",
+   "<b>Bacterial meningitis</b> น้ำขุ่น ความดันสูง neutrophil หลักพัน glucose &lt; 40% ของเลือด — จะถูกถ้า CSF WBC 3,000 N 92% glucose 18 และ<b>พบ gram-positive diplococci</b>",
+   "<b>TB meningitis</b> lymphocyte เด่นเหมือนกันแต่<b>น้ำตาลต่ำ โปรตีนสูงมาก</b> — จะถูกถ้าเป็นคนไข้ปวดหัว 3 สัปดาห์ มี CN VI palsy, glucose 25, protein 300 และ ADA สูง",
+   "<b>Autoimmune encephalitis (anti-NMDAR)</b> CSF คล้ายกันแต่ดำเนินเป็นสัปดาห์ — จะถูกถ้าเป็นหญิงสาวเริ่มจาก<b>พฤติกรรมทางจิต ปากขยับผิดปกติ</b> มี ovarian teratoma และ PCR ลบ"
+  ],
+  "trap": "แปล CSF ถูกแล้วตอบ <b>\"viral meningitis\"</b> เพราะลืมดูประวัติ — กฎคือมี<b>สับสน ชัก หรือ focal deficit</b> ให้เปลี่ยนเป็น encephalitis และเขียน acyclovir ก่อนรอ PCR",
+  "summary": [
+   "แกน: CSF แบบไวรัส + <b>altered consciousness/ชัก</b> = encephalitis ไม่ใช่ meningitis",
+   "ไวรัส: WBC 10–500 L เด่น โปรตีน 50–100 <b>glucose ปกติ</b> · แบคทีเรีย: N เด่น glucose &lt; 0.4",
+   "TB/เชื้อรา: L เด่น <b>glucose ต่ำ โปรตีนสูง</b> · cryptococcus ความดันสูงมาก ส่ง cryptococcal Ag",
+   "ส่ง: <b>CSF HSV-1/2 PCR</b>, VZV, enterovirus, <b>JE IgM</b> ในไทย พร้อม MRI และ EEG",
+   "HSV: MRI เห็น <b>temporal/insular hyperintensity</b> · EEG อาจพบ periodic discharge ที่ temporal",
+   "รักษา: <b>acyclovir 10 mg/kg IV ทุก 8 ชั่วโมง 14–21 วัน</b> ให้น้ำพอกันไตวายจากผลึกยา",
+   "ยังไม่ตัดแบคทีเรีย: ให้ ceftriaxone ± vancomycin ควบ จนเพาะเชื้อ<b>ลบที่ 48 ชั่วโมง</b>"
+  ],
+  "mnemonic": "<b>\"น้ำตาลดี ลิมโฟเด่น = ไวรัส · สมองเบลอ = -itis ของ encephalon\"</b> ให้ <b>acyclovir ก่อน</b>",
+  "guide": "IDSA Clinical Practice Guidelines for Encephalitis 2008; Harrison's Principles of Internal Medicine 21st ed. (2022)",
+  "opinion": "<b>เห็นด้วยกับไฟล์ ความมั่นใจสูง</b> · ค่า CSF และประวัติ Claude แต่งทั้งหมด (ไฟล์บอกแค่โรคกับไม่พบเชื้อ) · ควรเติมว่านึกถึง <b>HSV เป็นอันดับแรก</b> และเริ่ม acyclovir ทันทีเพื่อได้คะแนนการรักษา",
+  "variants": [
+   "HSV PCR ลบที่วันแรก แต่ MRI temporal ชัด → <b>ให้ acyclovir ต่อ เจาะซ้ำใน 3–7 วัน</b>",
+   "เด็กชนบทเลี้ยงหมูใกล้บ้าน ไข้ชัก MRI ผิดที่ thalamus → <b>Japanese encephalitis</b>",
+   "คน HIV CD4 40 ปวดหัว opening pressure 38 cmH2O → <b>cryptococcal meningitis</b>",
+   "ชักเฉพาะที่ papilledema GCS ลด ก่อนเจาะหลัง → <b>CT brain ก่อน</b> แต่ให้ยาฆ่าเชื้อเลย"
+  ]
+ },
+ "SI131|Ro417–420|18": {
+  "interp": "หญิงสาวใจสั่นทันที 30 นาที ความดันดี EKG เร็วสม่ำเสมอ QRS แคบ ไม่เห็น P = <b>supraventricular tachycardia</b> ถามการอ่านกับยาหนึ่งตัว คำตอบปลอดภัยที่สุดคือ <b>adenosine</b> เพราะ hemodynamic คงที่",
+  "why": "AVNRT เกิดจากไฟฟ้าวนใน AV node ผ่านทาง slow และ fast pathway กระตุ้น ventricle กับ atrium แทบพร้อมกัน P จึง<b>ซ่อนใน QRS หรือโผล่เป็น pseudo r′ ใน V1</b> ส่วน QRS แคบเพราะลงทาง His-Purkinje ปกติ วงจรพึ่ง AV node ดังนั้นการบล็อกชั่วครู่จึงหยุดได้ เริ่มที่ <b>modified Valsalva</b> แล้ว <b>adenosine 6 mg IV push เร็ว</b> ตามด้วย saline เพราะครึ่งชีวิตไม่ถึง 10 วินาที ให้ช้าหรือเส้นเล็กยาสลายก่อนถึงหัวใจ · ไฟล์เขียน <b>\"SVT + ยา 1 อย่าง\"</b> โดยไม่ระบุชื่อยา",
+  "wrong": [
+   "<b>Sinus tachycardia</b> เร็วแบบค่อยเป็นค่อยไป เห็น P หัวตั้งใน II นำทุก QRS และไม่ค่อยเกิน 220 ลบอายุ — จะถูกถ้าเป็นคนไข้สูงหรือเสียเลือด อัตรา 125 ที่<b>ลดลงเมื่อแก้สาเหตุ</b>",
+   "<b>Atrial flutter 2:1</b> สม่ำเสมอ QRS แคบ อัตรา<b>ราว 150 เป๊ะ</b> มีคลื่นฟันเลื่อยใน II, III, aVF — จะถูกถ้าให้ adenosine แล้ว ventricle ช้าลงจน<b>เห็น flutter wave</b> แต่ไม่หยุด",
+   "<b>Atrial fibrillation</b> QRS แคบแต่ไม่สม่ำเสมอเลยและไม่มี P — จะถูกถ้าเป็นชาย 70 ปี ชีพจร<b>irregularly irregular</b> ต้องคุมอัตราและประเมิน CHA2DS2-VASc",
+   "<b>Amiodarone</b> เป็นยาตัวแรก ออกฤทธิ์ช้าและพิษมากเกินจำเป็น — จะถูกถ้าเป็น <b>ventricular tachycardia QRS กว้าง</b> ที่ความดันยังดี หรือ AF ในคน heart failure"
+  ],
+  "trap": "เขียน \"adenosine 6 mg IV\" โดยไม่บอกวิธี เสียคะแนนขนาดยา — ต้องมี<b>เส้นใหญ่ที่ข้อพับแขน push เร็ว ตามด้วย saline 20 mL</b> และถามก่อนว่ามี<b>หอบหืด</b>ไหม",
+  "summary": [
+   "อ่านตาม 3 คำถาม: <b>สม่ำเสมอไหม QRS กว้างไหม มี P ไหม</b> → regular narrow ไม่มี P = SVT",
+   "อัตรา SVT มัก <b>150–220/min</b> เริ่มและหยุดทันที · 150 เป๊ะให้คิด flutter 2:1",
+   "AVNRT (พบบ่อยสุด): pseudo r′ ใน V1 · AVRT: <b>retrograde P หลัง QRS</b> RP &gt; 70 ms",
+   "Stable: <b>modified Valsalva → adenosine 6 → 12 mg</b> → verapamil/diltiazem หรือ beta-blocker",
+   "Unstable (BP ตก ซึม เจ็บอก HF): <b>synchronized cardioversion</b> เริ่ม 50–100 J",
+   "Adenosine: เตือนแน่นอก หน้าแดงชั่วครู่ · เลี่ยงใน<b>หอบหืดรุนแรงและหัวใจปลูกถ่าย</b> · theophylline ทำให้ดื้อยา",
+   "หลังหาย: ทำ EKG หา <b>delta wave</b> · เป็นซ้ำบ่อย → catheter ablation"
+  ],
+  "mnemonic": "<b>\"เบ่ง–หก–สิบสอง–ช็อก\"</b>: Valsalva → adenosine 6 → 12 → cardioversion เมื่อทรุด",
+  "guide": "ESC Guidelines for Supraventricular Tachycardia 2019; AHA ACLS Guidelines 2020 (adult tachycardia algorithm)",
+  "opinion": "<b>เห็นด้วยกับคีย์ SVT ความมั่นใจสูง</b> · ยาไฟล์ไม่ระบุ เลือก adenosine มั่นใจสูงเพราะ BP คงที่ · <b>ไม่มีรูปในไฟล์</b> ประวัติและความดัน Claude แต่ง · verapamil/diltiazem เป็นคำตอบรองที่รับได้",
+  "variants": [
+   "SVT อัตรา 210 BP 70/40 ซึม เหงื่อแตก → <b>synchronized cardioversion</b> ทันที",
+   "Irregular wide QRS 230/min ในคน WPW ความดันดี → <b>procainamide</b> ห้าม adenosine และ verapamil",
+   "SVT ในคนหอบหืดที่กำลังกำเริบ → <b>verapamil หรือ diltiazem IV</b> แทน adenosine",
+   "หญิงตั้งครรภ์ 28 สัปดาห์ SVT เบ่งแล้วไม่หาย → <b>adenosine</b> ใช้ได้ปลอดภัย"
+  ]
+ }
+}

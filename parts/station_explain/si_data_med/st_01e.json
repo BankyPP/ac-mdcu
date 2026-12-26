@@ -1,0 +1,176 @@
+{
+ "SI132|Ro405–406|B8": {
+  "interp": "ข้อแปลผลน้ำในช่องท้องที่ต้อง <b>โชว์การคำนวณ SAAG</b> แล้วให้โรคแยกสองอย่าง ค่าที่ได้คือ low SAAG, high protein, lymphocyte เด่น ชี้ไปที่โรคของเยื่อบุช่องท้องคือ <b>carcinomatosis และ TB peritonitis</b>",
+  "why": "SAAG บอกแรงดันใน portal vein ถ้าความดันสูง น้ำใสถูกดันออกมาโดย albumin ค้างในเลือด ส่วนต่างจึงกว้าง แต่เมื่อ <b>เยื่อบุช่องท้องเองอักเสบหรือมีมะเร็งเกาะ</b> หลอดเลือดฝอยรั่ว albumin ออกมาด้วย ส่วนต่างจึงแคบ คำนวณได้ <b>3.2 − 2.4 = 0.8 g/dL ต่ำกว่า 1.1</b> protein 4.2 เกิน 2.5 ยืนยันว่าเป็นน้ำที่รั่วจากการอักเสบ WBC 900 โดย <b>lymphocyte 80%</b> บอกว่าเรื้อรังแบบวัณโรคหรือมะเร็ง ไม่ใช่แบคทีเรียที่ PMN เด่น (PMN ไม่เกิน 180 ต่ำกว่าเส้น 250) · ไฟล์จด <b>\"low SAAG, high protein, lymphocytic ascites\"</b> และ Carcinomatosis peritonei กับ Tuberculous peritonitis",
+  "wrong": [
+   "<b>Cirrhosis with portal hypertension</b> เป็นสาเหตุ ascites ที่พบบ่อยที่สุด แต่ SAAG ต้องสูง — จะถูกถ้าเป็นชายดื่มเหล้านาน ม้ามโต <b>serum albumin 2.4 ascitic 0.6 (SAAG 1.8)</b> protein 1.2",
+   "<b>Cardiac ascites</b> protein สูงเหมือนกันแต่ SAAG สูง เพราะตับยังปกติและแรงดันย้อนมาจากหัวใจ — จะถูกถ้าเป็นผู้ป่วย <b>JVP สูง ขาบวม SAAG 1.6 protein 3.5</b>",
+   "<b>Spontaneous bacterial peritonitis</b> มีเซลล์ในน้ำเหมือนกัน แต่ PMN เด่นและเกิดบนตับแข็ง — จะถูกถ้าเป็นผู้ป่วยตับแข็ง ไข้ ปวดท้อง <b>PMN ≥ 250 cells/mm³</b> protein ต่ำกว่า 1",
+   "<b>Nephrotic syndrome</b> ให้ low SAAG ได้เพราะ albumin ในเลือดต่ำอยู่แล้ว แต่ protein ในน้ำต่ำด้วย — จะถูกถ้าเป็นคนบวมทั้งตัว <b>serum albumin 1.5 ascitic protein 0.8</b> ปัสสาวะโปรตีน 4+"
+  ],
+  "trap": "ใช้ตัวเลข 1.7 จากลายมือในสไลด์เป็นเส้นตัด หรือหาร albumin แทนที่จะ <b>ลบ</b> — เกณฑ์สากลคือ <b>1.1 g/dL</b> และต้องใช้ albumin จากเลือดที่เจาะวันเดียวกัน เขียนสูตรก่อนตัวเลขเสมอเพื่อเก็บคะแนน",
+  "summary": [
+   "แกน: <b>SAAG = serum albumin − ascitic albumin</b> · ≥ 1.1 = portal hypertension · &lt; 1.1 = เยื่อบุช่องท้อง",
+   "SAAG สูง + protein &lt; 2.5: <b>cirrhosis</b> · SAAG สูง + protein ≥ 2.5: <b>cardiac, early Budd-Chiari</b>",
+   "SAAG ต่ำ + protein ≥ 2.5: <b>carcinomatosis, TB, pancreatic ascites</b>",
+   "SAAG ต่ำ + protein &lt; 2.5: <b>nephrotic syndrome</b>",
+   "TB peritonitis: <b>ADA ≥ 39 U/L</b> ช่วยมาก · AFB smear ไวต่ำ · ยืนยันด้วย laparoscopy + biopsy",
+   "Carcinomatosis: <b>cytology ส่ง ≥ 50 mL</b> ซ้ำได้ถึง 3 ครั้ง · หาต้นตอ กระเพาะ ลำไส้ ตับอ่อน รังไข่",
+   "ส่งทุกครั้งที่เจาะครั้งแรก: <b>cell count, albumin, protein, culture ในขวด hemoculture</b>"
+  ],
+  "mnemonic": "<b>\"ห่างมาก = ตับดัน · ห่างน้อย = เยื่อรั่ว\"</b> (เส้น 1.1)",
+  "guide": "AASLD Practice Guidance on Ascites, SBP and HRS (2021); Harrison 21st ed. 2022",
+  "opinion": "เห็นด้วยกับคีย์ทั้งการแปลผลและสองโรคแยก <b>ความมั่นใจสูง</b> แต่ <b>ค่าแล็บ อายุ และเพศ Claude แต่ง</b> ไฟล์บอกแค่ผลสรุป · สไลด์ในไฟล์เขียนเส้นตัด 1.7 ซึ่งไม่ตรงมาตรฐาน ให้ใช้ <b>1.1 ตาม AASLD 2021</b>",
+  "variants": [
+   "ตับแข็งเดิม ไข้เรื้อรัง SAAG 1.4 lymphocyte 85% ADA สูง → <b>TB peritonitis ซ้อนตับแข็ง</b>",
+   "น้ำในท้องขาวขุ่น TG 480 → <b>chylous ascites</b> หา lymphoma หรือการบาดเจ็บท่อน้ำเหลือง",
+   "ปวดท้องหลังตับอ่อนอักเสบ ascitic amylase 9,000 → <b>pancreatic ascites</b>",
+   "น้ำมี PMN 4,000 glucose 20 เชื้อหลายชนิด → <b>secondary peritonitis</b> ทำ CT และผ่าตัด"
+  ]
+ },
+ "SI132|Ro405–406|B9": {
+  "interp": "ภาพ Gram stain จากหนองในข้อเข่า เห็น <b>cocci สีม่วงเรียงเป็นสาย</b> ถามชื่อเชื้อเต็มสองตัวกับการรักษา คำตอบคือ Streptococcus pyogenes, Streptococcus agalactiae และ <b>ยาฉีดร่วมกับระบายข้อ</b>",
+  "why": "Streptococcus แบ่งตัวในระนาบเดียวแล้วไม่หลุดจากกัน จึงต่อเป็น <b>สาย (chains)</b> ต่างจาก Staphylococcus ที่แบ่งหลายระนาบจนเป็นพวง ผนัง peptidoglycan หนาจับ crystal violet จึงม่วง เชื้อมาถึงข้อทางเลือดเพราะ synovium <b>ไม่มี basement membrane</b> กั้น เม็ดเลือดขาวปล่อย protease ทำลายกระดูกอ่อนภายในไม่กี่วัน จึงต้อง <b>เอาหนองออก</b> ควบคู่ยา group A และ B ยังไวต่อ penicillin จึงใช้ <b>penicillin G ทางหลอดเลือด</b> ส่วน Pen V ระดับยาไม่พอสำหรับช่วงแรก group B พบในเบาหวานและผู้สูงอายุ · ไฟล์จด <b>\"Streptococcus agalactiae, Streptococcus pyogenes\"</b> และ Penicillin, Cefazolin, Ceftriaxone",
+  "wrong": [
+   "<b>Staphylococcus aureus</b> เป็นเชื้อ septic arthritis ที่พบบ่อยที่สุดในผู้ใหญ่ แต่เรียงเป็นพวง — จะถูกถ้าภาพเป็น <b>Gram-positive cocci in clusters</b> ในชายฟอกไตที่เข่าบวม ให้ cefazolin หรือ vancomycin ถ้าเสี่ยง MRSA",
+   "<b>Neisseria gonorrhoeae</b> พบในวัยเจริญพันธุ์ แต่เป็นสีชมพูรูปไตคู่ — จะถูกถ้าเป็นหญิง 22 ปี ปวดย้ายข้อ มีตุ่มหนองที่ผิว <b>Gram-negative diplococci</b> ให้ ceftriaxone",
+   "<b>Streptococcus pneumoniae</b> ม่วงเหมือนกันแต่เป็นคู่รูปปลายหอก — จะถูกถ้าภาพเป็น <b>lancet-shaped diplococci</b> ในผู้ป่วยไม่มีม้ามหรือเพิ่งเป็นปอดอักเสบ",
+   "<b>Pen V กินอย่างเดียว</b> ระดับยาในข้อไม่พอและไม่ได้ระบายหนอง — จะถูกถ้าเป็น <b>streptococcal pharyngitis</b> ที่กินได้และไม่มีภาวะแทรก (Pen V 10 วัน)"
+  ],
+  "trap": "เขียนแต่ยาแล้วลืม <b>drainage</b> ซึ่งสำคัญเท่ายา หรือย่อชื่อเป็น GAS/GBS ทั้งที่ไฟล์ขอชื่อเต็ม — เขียน <b>Streptococcus pyogenes</b> เต็มคำ แล้วต่อว่า \"IV antibiotic + joint drainage\" ในบรรทัดเดียว",
+  "summary": [
+   "แกน: ข้อเดียวบวมร้อน + GPC in chains = <b>streptococcal septic arthritis → IV + ระบาย</b>",
+   "รูปร่าง: chains = <b>Streptococcus</b> · clusters = Staphylococcus · GN คู่รูปไต = Neisseria (เขียนสีม่วงหรือชมพูด้วย)",
+   "น้ำข้อ: WBC มัก <b>&gt; 50,000/µL PMN &gt; 90%</b> glucose ต่ำ แต่ค่าต่ำกว่านี้ไม่ตัดโรค",
+   "ก่อนรู้เชื้อ: <b>vancomycin ± ceftriaxone</b> · รู้ว่าเป็น strep → penicillin G หรือ ceftriaxone",
+   "ขนาด penicillin G ราว <b>2–4 ล้านหน่วย IV ทุก 4 ชั่วโมง</b> ปรับตามไต",
+   "ระบาย: เจาะซ้ำทุกวัน หรือ <b>arthroscopic washout</b> · สะโพกมักต้องผ่าเปิด",
+   "ระยะยา strep ราว <b>2–4 สัปดาห์</b> · S. aureus ราว 4 สัปดาห์ · ส่ง hemoculture ทุกราย"
+  ],
+  "mnemonic": "<b>\"สาย = Strep · พวง = Staph · ไตคู่ = GC\"</b> แล้ว \"<b>ยา + ดูดหนอง</b>\"",
+  "guide": "SANJO/EBJIS guideline: Management of Septic Arthritis in Native Joints (2023); Harrison 21st ed. 2022",
+  "opinion": "เห็นด้วยกับชื่อเชื้อ <b>ความมั่นใจสูง</b> แต่ <b>ไม่เห็นด้วยกับ Pen V ในรายการยา</b> สำหรับช่วงแรก ไฟล์เองก็เขียนอย่างไม่มั่นใจ (\"ยาก็ตามนี้แหละมั้ง\") ควรตอบ IV penicillin G หรือ cefazolin พร้อมระบายข้อ ส่วน ceftriaxone ใช้ได้แต่กว้างเกิน <b>ความมั่นใจเรื่องยาปานกลางถึงสูง</b> · ภาพเป็นภาพสต็อกที่แทบไม่เห็น PMN จึงให้บรรยายตามที่เห็นจริง",
+  "variants": [
+   "แพ้ penicillin แบบ anaphylaxis เชื้อ GPC in chains → <b>vancomycin</b> หรือ clindamycin ตามผลไวยา",
+   "ข้อเข่าเทียมใส่มา 2 สัปดาห์ บวมมีหนอง → <b>debridement + เปลี่ยน liner (DAIR)</b>",
+   "หลังคลอด 5 วัน ไข้ ช็อก ปวดแขน GPC in chains → <b>streptococcal toxic shock</b> เติม clindamycin",
+   "เข่าบวม Gram ลบ เจอผลึกแต่ไข้สูง → <b>ให้ยาฆ่าเชื้อรอผล culture</b>"
+  ]
+ },
+ "SI132|Ro405–406|B10": {
+  "interp": "ฟิล์มอกของคนไอ เจ็บแปลบ ไข้กลางคืน 1 เดือน ภาพเห็น <b>ปอดขวาล่างทึบเนื้อเดียว ขอบบนเว้า</b> กลบกะบังลมและขอบหัวใจขวา = <b>right pleural effusion</b> ถามการบรรยายเป็นระบบและโรคสองอย่าง",
+  "why": "น้ำในช่องเยื่อหุ้มปอดไหลลงล่างและไต่ขึ้นตามผนังอกด้วยแรงตึงผิว จึงเห็น <b>meniscus</b> และมุม costophrenic ทู่เมื่อมีน้ำราว 200 mL ขึ้นไป น้ำที่ติดกับกะบังลมและขอบหัวใจขวามีความทึบเท่ากัน เส้นขอบจึงหาย (<b>silhouette sign</b>) ปริมาณมากจะดัน mediastinum ไปซ้าย ในภาพนี้ <b>หลอดลมยังอยู่ใกล้แนวกลาง</b> ไข้กลางคืน 1 เดือนในไทยชี้ <b>TB pleuritis</b> จาก hypersensitivity ต่อเชื้อในเยื่อหุ้มปอด ส่วน parapneumonic/empyema มาจากปอดอักเสบข้างเคียง ต้องเจาะน้ำแยก · ไฟล์ให้ <b>\"parapneumonic effusion / empyema, tuberculous pleuritis, malignant effusion\"</b>",
+  "wrong": [
+   "<b>Lobar consolidation (RLL pneumonia)</b> ทึบด้านล่างเหมือนกัน แต่มี air bronchogram และไม่มีขอบเว้า — จะถูกถ้าเป็นชายไข้สูง 3 วัน เคาะทึบแต่ <b>vocal resonance เพิ่ม</b> และมุม costophrenic ยังคม",
+   "<b>Atelectasis ปอดขวาล่าง</b> ทึบเหมือนกันแต่ปอดหดจึงดึงเข้าหา — จะถูกถ้า <b>trachea และ mediastinum เบี่ยงมาข้างที่ทึบ</b> ซี่โครงแคบ เช่น มะเร็งอุดหลอดลม",
+   "<b>Transudative effusion จาก heart failure</b> มักเป็นสองข้างและหัวใจโต — จะถูกถ้าเป็นหญิง 70 ปี <b>orthopnea ขาบวม</b> effusion สองข้างขวามากกว่าซ้าย และดีขึ้นด้วย furosemide",
+   "<b>Elevated right hemidiaphragm หรือ subphrenic abscess</b> ฐานปอดขวาดูสูง แต่ขอบโค้งเรียบและมุมยังคม — จะถูกถ้าเป็นผู้ป่วยฝีตับ <b>ultrasound ไม่เห็นน้ำเหนือกะบังลม</b>"
+  ],
+  "trap": "กระโดดไปตอบ effusion โดยไม่บอกชนิดฟิล์ม rotation inspiration ซึ่งเป็นคะแนนต้น หรือลอกคำว่า <b>mediastinal shift</b> ทั้งที่ภาพเห็นไม่ชัด — บรรยาย <b>เฉพาะที่เห็น</b> แล้วบอกว่าขนาดหัวใจประเมินไม่ได้เพราะขอบขวาถูกกลบ",
+  "summary": [
+   "แกน: ทึบเนื้อเดียว + meniscus + มุมทู่ = <b>pleural effusion → เจาะน้ำ</b> เว้นแต่ชัดว่าเป็น heart failure",
+   "ลำดับอ่าน: ชื่อฟิล์ม → rotation/inspiration/penetration → <b>A B C D E F</b>",
+   "Light's criteria (exudate): protein &gt; 0.5 หรือ <b>LDH &gt; 0.6 เท่าของเลือด</b> หรือ LDH &gt; 2/3 ของค่าสูงสุดปกติ",
+   "TB: <b>lymphocyte เด่น ADA &gt; 40 U/L</b> glucose ลดได้ · AFB ในน้ำพบน้อย ทำ pleural biopsy ช่วย",
+   "ใส่ chest drain: <b>หนอง · pH &lt; 7.2 · glucose &lt; 60 · Gram/culture บวก</b> หรือแยกเป็นช่อง",
+   "Malignant: มักปริมาณมาก ปนเลือด กลับเร็ว <b>cytology ไวราว 60%</b> ส่งซ้ำได้",
+   "เอาน้ำออกครั้งละ <b>ไม่เกินราว 1.5 L</b> กัน re-expansion pulmonary edema"
+  ],
+  "mnemonic": "<b>\"เว้า ทู่ กลบ ดัน\"</b> = effusion: ขอบเว้า มุมทู่ กลบกะบังลม ดัน mediastinum",
+  "guide": "BTS Guideline for Pleural Disease (2023); Harrison 21st ed. 2022",
+  "opinion": "เห็นด้วยกับคีย์ right pleural effusion และโรคแยก <b>ความมั่นใจสูง</b> จัด TB pleuritis ไว้ต้น ๆ เพราะไข้กลางคืน 1 เดือน แต่ <b>รูปเป็นภาพแทน</b> คำว่า mediastinal shift, interstitial infiltration และ widening of carina มาจากฟิล์มจริง ไม่เห็นชัดในภาพนี้",
+  "variants": [
+   "น้ำเป็นหนอง pH 6.9 → <b>empyema</b> ใส่ chest drain + ceftriaxone + metronidazole",
+   "หญิง 62 ปี effusion ซ้ำ cytology adenocarcinoma → <b>indwelling catheter หรือ pleurodesis</b>",
+   "น้ำขาวขุ่น TG 250 หลังผ่าตัดหลอดอาหาร → <b>chylothorax</b> ให้อาหาร MCT และพิจารณาระบาย",
+   "อาเจียนรุนแรง เจ็บอก effusion ซ้าย amylase สูง → <b>esophageal rupture</b>"
+  ]
+ },
+ "SI133|Ro403–404|LAB 1": {
+  "interp": "ภาพ thin smear ของหญิงพม่าไข้ ตับโต ตัวเหลือง Plt และ WBC ต่ำ ถามโรคและชื่อเชื้อ ภาพเห็น <b>ring เล็กหลายตัวในเม็ดเลือดเดียว</b> และเชื้อเกาะขอบเซลล์ จึงตอบ <b>malaria จาก Plasmodium falciparum</b>",
+  "why": "P. falciparum เข้าเม็ดเลือดแดงได้ <b>ทุกอายุ</b> จำนวนเชื้อจึงสูงและหลายตัวเข้าเซลล์เดียวกัน ในภาพเห็น ring บาง <b>จุด chromatin สองจุด</b> และเชื้อแนบขอบเซลล์ (appliqué) โดยเม็ดเลือดขนาดปกติไม่มีจุดชมพู เมื่อเชื้อโต เม็ดเลือดจะสร้าง <b>PfEMP1 เกาะผนังหลอดเลือดฝอย</b> จึงแทบไม่เห็น trophozoite แก่ในเลือดส่วนปลาย และทำให้อวัยวะขาดเลือด ตัวเหลืองมาจากเม็ดเลือดแตกร่วมกับตับทำงานลด platelet ต่ำจากม้ามและการถูกใช้ <b>bilirubin เกิน 3 mg/dL ร่วมกับเชื้อสูง</b> จัดเป็น severe malaria · ไฟล์จด <b>\"Malaria … P. falciparum\"</b>",
+  "wrong": [
+   "<b>Plasmodium vivax</b> พบบ่อยที่สุดในไทย แต่เม็ดเลือดที่ติดเชื้อโตและมี Schüffner's dots — จะถูกถ้าสเมียร์เห็น <b>amoeboid trophozoite เต็มเซลล์โต</b> และ ring ใหญ่ตัวเดียวต่อเซลล์",
+   "<b>Dengue</b> ไข้ ตับโต platelet และ WBC ต่ำเหมือนกัน แต่ไม่ค่อยเหลืองและไม่มีเชื้อในเม็ดเลือด — จะถูกถ้าเป็นวัยรุ่นไข้สูง 4 วัน <b>NS1 บวก Hct ขึ้น</b> สเมียร์ไม่เห็นเชื้อ",
+   "<b>Leptospirosis (Weil disease)</b> ไข้ ตัวเหลือง platelet ต่ำ แต่ WBC มักสูงและไตวาย — จะถูกถ้าเป็นชาวนาลุยน้ำ <b>ตาแดง ปวดน่อง Cr 5</b> สเมียร์ปกติ",
+   "<b>Babesiosis</b> เห็น ring ในเม็ดเลือดเหมือนกัน แต่มีรูปสี่ตัวเป็นกากบาทและไม่มีเม็ดสี — จะถูกถ้าเป็นผู้ป่วยไม่มีม้ามกลับจากสหรัฐตะวันออกเฉียงเหนือ เห็น <b>Maltese cross</b>"
+  ],
+  "trap": "เห็น ring แล้วตอบแค่ malaria โดยไม่ระบุเชื้อ หรือมองข้ามว่า <b>ตัวเหลืองเป็นสัญญาณรุนแรง</b> — เขียน <b>Plasmodium falciparum</b> เต็มคำ แล้วต่อว่าต้องนับร้อยละเชื้อและประเมินเกณฑ์ severe malaria ทันที",
+  "summary": [
+   "แกน: ring เล็ก double chromatin <b>หลายตัวต่อเซลล์ + appliqué + RBC ไม่โต</b> = falciparum",
+   "Gametocyte <b>รูปกล้วย</b> จำเพาะต่อ falciparum · เห็น schizont ในเลือด = เชื้อหนัก",
+   "Severe: ซึม ชัก หอบ ช็อก Cr &gt; 3 glucose &lt; 40 <b>Hb &lt; 7 bilirubin &gt; 3 (เชื้อ &gt; 100,000/µL)</b> เชื้อ &gt; 10%",
+   "รักษา severe: <b>IV artesunate 2.4 mg/kg ที่ 0, 12, 24 ชั่วโมง</b> แล้วต่อ ACT ครบ 3 วัน",
+   "ไม่ซับซ้อนในไทย: <b>DHA-piperaquine 3 วัน + primaquine ครั้งเดียว 0.25–0.5 mg/kg</b> ลดการแพร่",
+   "เฝ้า: <b>น้ำตาลต่ำ</b> ชัก ปอดบวมน้ำ ไตวาย และซีดช้าหลัง artesunate 1–4 สัปดาห์",
+   "สเมียร์ครั้งแรกลบแต่ยังสงสัย → ตรวจซ้ำทุก 12–24 ชั่วโมงให้ครบ <b>3 ครั้ง</b> หรือ RDT"
+  ],
+  "mnemonic": "<b>\"ฟัลซิ: เล็ก หลาย ขอบ กล้วย\"</b> — ring เล็ก หลายตัว เกาะขอบ gametocyte กล้วย",
+  "guide": "WHO Guidelines for malaria (2023); แนวทางเวชปฏิบัติรักษาผู้ป่วยโรคไข้มาลาเรีย ประเทศไทย พ.ศ. 2564; Harrison 21st ed. 2022",
+  "opinion": "เห็นด้วยกับคีย์ P. falciparum <b>ความมั่นใจสูง</b> ภาพเห็น ring หลายตัวต่อเซลล์และ appliqué form ชัด รูปผ่านการลบลายมือจึงอาจเบลอบ้าง ควรเติมเองว่า <b>ตัวเหลืองอาจเข้าเกณฑ์ severe malaria</b> ต้องประเมินเพื่อให้ IV artesunate",
+  "variants": [
+   "Falciparum ซึม glucose 32 → <b>50% glucose IV + IV artesunate</b> เฝ้าน้ำตาลทุก 4 ชั่วโมง",
+   "หญิงตั้งครรภ์ 10 สัปดาห์ falciparum ไม่ซับซ้อน → <b>artemether-lumefantrine</b> ห้าม primaquine",
+   "2 สัปดาห์หลังหายจาก artesunate Hb ลดจาก 10 เหลือ 6.5 → <b>delayed hemolysis</b>",
+   "กลับจากป่า 3 วันหลังยาครบ ยังเห็นเชื้อ → <b>สงสัยดื้อ artemisinin</b> เปลี่ยนสูตรยา"
+  ]
+ },
+ "SI133|Ro403–404|LAB 2": {
+  "interp": "ข้อบรรยาย EKG ในชายเบาหวาน ความดันสูง CKD stage 4 ที่ผล electrolyte ผิดปกติ ต้องไล่ <b>peaked T, PR ยาว, QRS กว้าง และ LVH</b> แล้วตอบ <b>hyperkalemia</b> ซึ่งไฟล์ให้น้ำหนักส่วนวินิจฉัย 20 คะแนน",
+  "why": "K นอกเซลล์สูงทำให้ resting membrane potential เข้าใกล้ศูนย์ ช่วงแรก K channel ทำงานเร็วขึ้น repolarization จึงสั้นและแรง เห็น <b>T แหลมฐานแคบ</b> เมื่อสูงขึ้นอีก Na channel ค้างอยู่ในสภาพปิด การนำไฟฟ้าช้าลง ห้องบนกระทบก่อนจึง <b>P แบน PR ยาว</b> ตามด้วย <b>QRS กว้าง</b> จนรวมกับ T เป็น sine wave CKD stage 4 ขับ K ได้น้อย และเบาหวานมักมี hyporeninemic hypoaldosteronism (type 4 RTA) ยา ACEI/ARB ซ้ำเติม ส่วน LVH มาจากความดันสูงเรื้อรัง ไม่ได้เกิดจาก K · ไฟล์จด <b>\"diffuse Tall peak T wave, prolonged PR interval, wide QRS complex, LV hypertrophy\"</b>",
+  "wrong": [
+   "<b>Hyperacute T ของ STEMI</b> T สูงเหมือนกันแต่ฐานกว้าง ไม่สมมาตร และอยู่เฉพาะผนังเดียว — จะถูกถ้าเป็นชายเจ็บอก 30 นาที <b>T สูงเฉพาะ V2–V4</b> แล้ว ST ยกตามมา",
+   "<b>Hypokalemia</b> พบใน CKD ที่ได้ยาขับปัสสาวะมาก แต่ภาพตรงข้าม — จะถูกถ้า EKG มี <b>T แบน ST กด U wave เด่น</b> K 2.4 ในคนอาเจียนหรือกิน furosemide",
+   "<b>LVH with strain</b> อย่างเดียว R สูงใน V5–V6 แต่ T กลับหัวไม่ใช่แหลม — จะถูกถ้าเป็นชาย HT นาน 20 ปี K 4.2 <b>ST กดและ T หัวกลับแบบไม่สมมาตรใน I, aVL, V5–V6</b>",
+   "<b>Hypocalcemia</b> พบคู่กับ CKD บ่อย แต่เปลี่ยนที่ช่วง ST — จะถูกถ้า EKG มี <b>QT ยาวจาก ST segment ที่ยืด</b> โดย T รูปร่างปกติ มือจีบเกร็ง"
+  ],
+  "trap": "ตอบ hyperkalemia ถูก แต่บรรยายแค่ peaked T จนตกคะแนน PR, QRS และ <b>LVH</b> ที่อยู่ในคีย์ — วัดและเขียนตัวเลขให้ครบ <b>PR &gt; 5 ช่องเล็ก QRS ≥ 3 ช่องเล็ก</b> แล้วบอกว่า QRS กว้างต้องให้ calcium เลย",
+  "summary": [
+   "แกน: CKD + <b>peaked T → PR ยาว/P หาย → QRS กว้าง → sine wave</b> = hyperkalemia ฉุกเฉิน",
+   "Peaked T: <b>≥ 5 mm ใน limb lead หรือ ≥ 10 mm ใน precordial lead</b> แหลม ฐานแคบ สมมาตร",
+   "LVH: Sokolow-Lyon <b>S V1 + R V5/V6 ≥ 35 mm</b> · Cornell R aVL + S V3 &gt; 28 (ชาย) &gt; 20 (หญิง)",
+   "ขั้น 1 ปกป้องหัวใจ: <b>10% calcium gluconate 10–30 mL IV</b> ออกฤทธิ์ใน 1–3 นาที ซ้ำได้",
+   "ขั้น 2 ดันเข้าเซลล์: <b>insulin 10 U + glucose 25 g</b>, salbutamol 10–20 mg พ่น, NaHCO3 ถ้าเป็นกรด",
+   "ขั้น 3 เอาออก: furosemide, <b>K binder, hemodialysis</b> เมื่อไตวายหรือไม่ตอบสนอง",
+   "หยุดตัวซ้ำเติม: <b>ACEI/ARB, spironolactone, NSAIDs, TMP-SMX</b>, เกลือ KCl และผลไม้ K สูง"
+  ],
+  "mnemonic": "<b>\"แหลม–ยืด–กว้าง–คลื่น\"</b> แล้วรักษา \"<b>กัน–ดัน–ไล่</b>\" (Ca · insulin · dialysis)",
+  "guide": "UK Kidney Association Guideline: Treatment of Acute Hyperkalaemia in Adults (2023); Harrison 21st ed. 2022",
+  "opinion": "เห็นด้วยกับคีย์ hyperkalemia <b>ความมั่นใจสูง</b> ไฟล์ <b>ไม่มีรูป EKG และไม่มีค่า electrolyte</b> จึงเป็นการบรรยายสิ่งที่คาดว่าจะเห็น ลายมือเกณฑ์ QRS อ่านไม่ชัด (2.5 ช่องเล็ก) ให้ใช้ <b>≥ 0.12 s หรือ 3 ช่องเล็ก</b> และต้องรายงาน LVH ด้วย",
+  "variants": [
+   "K 7.4 EKG ปกติ คนแข็งแรง เจาะเลือดยาก → <b>pseudohyperkalemia</b> เจาะซ้ำแบบไม่รัดนาน",
+   "K 7.8 sine wave คลำชีพจรไม่ได้ → <b>CPR + calcium IV</b> ร่วมกับ insulin และ bicarbonate",
+   "เริ่ม enalapril 1 สัปดาห์ K 6.1 Cr 2.8 → <b>หยุดยา</b> หา renal artery stenosis",
+   "ให้ insulin 10 U อีก 1 ชั่วโมงเหงื่อแตก ซึม → <b>hypoglycemia</b> เจาะ DTX ให้ glucose"
+  ]
+ },
+ "SI133|Ro403–404|LAB 3": {
+  "interp": "ข้อแปลผลเลือดในคนน้ำหนักเกิน AST/ALT สูงเล็กน้อย FPG 110 TG 200 cholesterol 250 ถามการแปลผลและตรวจเพิ่ม คำตอบคือ <b>hepatocellular injury จาก MASLD</b> แล้วตรวจแยก <b>ไวรัส autoimmune และ fibrosis</b>",
+  "why": "ภาวะดื้อ insulin ทำให้ไขมันสลายจากพุงไหลเข้าตับและตับสร้างไขมันเพิ่ม TG สะสมในเซลล์ตับเกิน 5% จน mitochondria เครียดและ <b>ALT รั่วออกมาเล็กน้อย</b> albumin และ globulin ปกติบอกว่าตับยังสร้างโปรตีนได้และไม่มี globulin สูงแบบ autoimmune ค่า <b>FPG 110 คือ prediabetes</b> และ TG 200 เกิน 150 จึงมี cardiometabolic risk มากกว่าหนึ่งข้อ ครบเกณฑ์ <b>MASLD</b> เมื่อยืนยันไขมันในตับและตัดสาเหตุอื่น HBsAg, anti-HCV และ ANA จึงใช้ตัดโรค ส่วน FibroScan บอกพังผืดซึ่งทำนายการตาย · ไฟล์เดิมพิมพ์ NAFLD และ Anti-HBV IgM ผู้จดแก้เป็น <b>\"MASLD\" และ \"Anti-HCV\"</b>",
+  "wrong": [
+   "<b>Anti-HBc IgM</b> เป็นการตรวจตับอักเสบบีเฉียบพลัน ไม่ใช่คัดกรองเรื้อรัง ผู้จดจึงขีดทิ้ง — จะถูกถ้าเป็นชาย 25 ปี ตาเหลือง <b>ALT 1,600 ใน 1 สัปดาห์</b> แล้วต้องแยก acute HBV",
+   "<b>Alcohol-associated liver disease</b> ไขมันพอกตับเหมือนกัน แต่ต้องดื่มถึงเกณฑ์ — จะถูกถ้าเป็นชายดื่ม <b>เกิน 60 g/วัน (หญิงเกิน 50)</b> AST นำ ALT และ MCV สูง",
+   "<b>Autoimmune hepatitis</b> ALT สูงเรื้อรังได้ แต่ globulin สูง — จะถูกถ้าเป็นหญิง 40 ปี ปวดข้อ <b>IgG 2,800 ASMA บวก</b> ALT 350 ซึ่งไม่ตรงกับ Alb/Glob ปกติ",
+   "<b>Statin-induced liver injury</b> พบในคนไขมันสูงที่ได้ยา แต่ต้องมีลำดับเวลา — จะถูกถ้า <b>ALT เกิน 3 เท่าหลังเริ่ม statin 6 สัปดาห์</b> และลดลงเมื่อหยุด; ใน MASLD ใช้ statin ได้ปลอดภัย"
+  ],
+  "trap": "แปลผลแค่ค่าตับแล้วไม่พูดถึง <b>FPG 110 และไขมันที่ผิดปกติ</b> ซึ่งเป็นหลักฐานของ MASLD หรือใช้ชื่อเก่า NAFLD — เขียน <b>MASLD (เดิม NAFLD)</b> และบอกปัจจัยเสี่ยงที่พบเป็นข้อ ๆ พร้อมถามปริมาณเหล้า",
+  "summary": [
+   "แกน: อ้วน + ALT สูงเล็กน้อย + น้ำตาล/ไขมันผิดปกติ = <b>MASLD หลังตัดไวรัสและเหล้า</b>",
+   "เกณฑ์: ไขมันในตับ + <b>≥ 1 ข้อ</b> ใน BMI ≥ 23 (เอเชีย)/รอบเอว · น้ำตาล · BP ≥ 130/85 · TG ≥ 150 · HDL ต่ำ",
+   "คำศัพท์ใหม่: <b>MASH</b> = อักเสบ + ballooning · <b>MetALD</b> = MASLD + ดื่มปานกลาง · ALD",
+   "ประเมินพังผืด: <b>FIB-4 → elastography (≥ 8 kPa ส่งต่อ)</b> → biopsy เมื่อไม่ชัด",
+   "รักษา: ลดน้ำหนัก <b>≥ 5% ลดไขมัน · 7–10% ลดการอักเสบ · ≥ 10% ลดพังผืด</b> ออกกำลัง",
+   "ยา: GLP-1 RA, SGLT2i ในคนเบาหวาน/อ้วน · <b>resmetirom ใน MASH F2–F3</b> · statin ใช้ได้",
+   "ผู้ป่วยตายจาก <b>โรคหัวใจและหลอดเลือด</b> มากที่สุด จึงต้องคุมไขมัน ความดัน น้ำตาลด้วย"
+  ],
+  "mnemonic": "<b>\"อ้วน–หวาน–มัน + ALT\"</b> = MASLD · ตรวจ \"<b>บี ซี ANA แล้ววัดความแข็ง</b>\"",
+  "guide": "EASL–EASD–EASO Clinical Practice Guidelines on MASLD (2024); Multisociety Delphi consensus on steatotic liver disease nomenclature (2023)",
+  "opinion": "เห็นด้วยกับคีย์ฉบับที่ผู้จดแก้แล้ว (<b>MASLD, HBsAg, anti-HCV, FibroScan, ANA</b>) <b>ความมั่นใจสูง</b> และเห็นด้วยที่ตัด Anti-HBV IgM ออก เพราะใช้ดู acute hepatitis B · ไฟล์ไม่ให้ตัวเลข AST/ALT ควรเสริม ultrasound, FIB-4 และ HbA1c เอง",
+  "variants": [
+   "MASLD FIB-4 3.1 stiffness 16 kPa → <b>cirrhosis/advanced fibrosis</b> คัดกรอง HCC ทุก 6 เดือน",
+   "MASLD LDL 170 ALT 70 กลัวยาทำลายตับ → <b>เริ่ม statin ได้</b> และติดตามค่าตับ",
+   "คนผอม ALT สูง ไขมันพอกตับ ไม่มี metabolic risk → หา <b>Wilson, HCV, ยา, celiac</b>",
+   "BMI 38 MASH F3 ลดน้ำหนักเองไม่ได้ → <b>semaglutide หรือ bariatric surgery</b>"
+  ]
+ }
+}

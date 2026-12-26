@@ -1,0 +1,205 @@
+{
+ "MDCU77|RoD|7": {
+  "interp": "ความดัน 210/110 ปวดหัวเวียนหมุนอาเจียนและเดินไม่ได้ทันที CT เห็น<b>ก้อนขาวราว 3.5 cm ในสมองน้อยซีกขวา กด 4th ventricle จน ventricle ด้านบนโต</b> ถามบรรยายและวินิจฉัย คะแนนอยู่ที่ <b>hydrocephalus</b>",
+  "why": "ความดันสูงนานทำให้แขนงหลอดเลือดเล็กที่เลี้ยง dentate nucleus เสื่อมแล้วแตก เลือดสดมี hemoglobin เข้มข้นจึง<b>ขาวกว่าเนื้อสมอง</b> posterior fossa เป็นช่องแคบ ก้อนไม่กี่เซนติเมตรก็กด <b>4th ventricle และ brainstem</b> CSF ไหลลงไม่ได้ lateral และ 3rd ventricle จึงโต ผู้ป่วยอาจหยุดหายใจได้ในไม่กี่ชั่วโมง นี่คือเหตุที่ ICH ตำแหน่งนี้<b>ต้องผ่าเอาเลือดออก</b> ต่างจาก putamen ที่มักรักษาแบบประคับประคอง ก้อนเกิน 3 cm ร่วมกับ hydrocephalus จึงเข้าเกณฑ์ · ไฟล์จดว่า <b>\"CT brain cerebellar hemorrhage อธิบาย + dx\"</b> ไฟล์ไม่มีรูป",
+  "wrong": [
+   "<b>Cerebellar infarction</b> อาการแทบเหมือนกัน แต่ภาพเป็นสีดำหรือยังปกติในช่วงแรก — จะถูกถ้าเป็นผู้ป่วย AF ที่ CT เห็น<b>hypodensity ในเขต PICA</b> และ MRI DWI สว่าง",
+   "<b>Subarachnoid hemorrhage</b> ปวดหัวรุนแรงทันทีเหมือนกัน แต่เลือดอยู่ใน cistern และร่องสมอง — จะถูกถ้า<b>คอแข็ง</b> CT เห็นสีขาวใน basal cistern และ CTA พบ aneurysm",
+   "<b>Peripheral vertigo (vestibular neuritis)</b> เวียนและอาเจียนได้ แต่ไม่ปวดหัวและยังเดินได้ — จะถูกถ้า <b>head impulse ผิดปกติข้างเดียว</b> ไม่มี cerebellar sign และ CT ปกติ",
+   "<b>ใส่ EVD อย่างเดียว</b>แล้วไม่เอาก้อนเลือดออก เสี่ยง upward herniation และยังกด brainstem — จะถูกถ้าเป็น <b>intraventricular hemorrhage</b> ที่ทำให้ hydrocephalus โดยไม่มีก้อนใน cerebellum"
+  ],
+  "trap": "บรรยายแค่ก้อนเลือดแล้วหยุด — ภาพ posterior fossa ต้องพูดต่ออีกสามอย่างคือ <b>4th ventricle, basal cistern, temporal horn</b> เพราะสามอย่างนี้ตัดสินว่าต้อง<b>ผ่าตัดด่วน</b>หรือไม่",
+  "summary": [
+   "แกน: hyperdense ใน cerebellum + HT = <b>hypertensive cerebellar hemorrhage</b> → ประสาทศัลย์ด่วน",
+   "อาการ: ปวดหัวทันที อาเจียน เวียน <b>เดินไม่ได้โดยแขนขาไม่อ่อนแรง</b> แล้วซึมลงเร็ว",
+   "ตำแหน่ง ICH จากความดัน: <b>putamen &gt; thalamus &gt; pons &gt; cerebellum</b> · lobar ในคนแก่คิด amyloid angiopathy",
+   "ผ่าตัด: <b>อาการแย่ลง กด brainstem มี hydrocephalus หรือปริมาตร ≥ 15 mL</b> (เกณฑ์เดิม &gt; 3 cm)",
+   "BP: SBP 150–220 ลดสู่เป้า <b>140 (ช่วง 130–150)</b> ด้วย nicardipine หรือ labetalol IV",
+   "แก้การแข็งตัว: <b>warfarin → vitamin K + PCC</b> · dabigatran → idarucizumab",
+   "ABC, ยกหัว 30°, เฝ้า GCS ใกล้ชิด · <b>ห้ามเจาะหลัง</b>เมื่อมีก้อนใน posterior fossa"
+  ],
+  "mnemonic": "<b>\"เดินไม่ได้ + ปวดหัว + อาเจียน = ดู 4th ventricle\"</b> · 3 cm / 15 mL = ผ่า",
+  "guide": "AHA/ASA Guideline for the Management of Spontaneous Intracerebral Hemorrhage (2022); Harrison's Principles of Internal Medicine 21st ed. (2022)",
+  "opinion": "<b>เห็นด้วยกับ cerebellar hemorrhage ความมั่นใจปานกลางถึงสูง</b> · ไม่มีรูปในไฟล์ ประวัติ Claude แต่ง · ตอนสอบเติม hydrocephalus และเกณฑ์ผ่าตาม AHA 2022 (<b>≥ 15 mL</b>) โดยตำราเก่าใช้ &gt; 3 cm",
+  "variants": [
+   "HT ซึมทันที pinpoint pupil แขนขาอ่อนแรงทั้งสี่ → <b>pontine hemorrhage</b>",
+   "หญิง 80 ปี ความจำเสื่อม เลือดออกในสมองซ้ำที่ lobe ตื้น ๆ → <b>cerebral amyloid angiopathy</b>",
+   "ความดันสูง ชาครึ่งซีกทันที ตามองลงล่างเข้าใน → <b>thalamic hemorrhage</b>",
+   "ชาย 25 ปี ชักแล้วพบ lobar hemorrhage มีเส้นเลือดขดบน CTA → <b>arteriovenous malformation</b>"
+  ]
+ },
+ "MDCU77|RoD|8": {
+  "interp": "ข้อเดียวบวมเฉียบพลัน น้ำไขข้อเห็น <b>neutrophil กับแท่งแกรมลบที่มีวงใสรอบตัว</b> ถามสิ่งที่เห็น เชื้อสองตัว และยา จุดตัดคะแนนคือเลือกยาที่<b>คลุม melioidosis</b> ในบริบทไทย",
+  "why": "วงใสรอบเชื้อคือ <b>polysaccharide capsule</b> ที่ไม่ติดสี เชื้อแกรมลบที่มี capsule เด่นและลงข้อผู้ใหญ่ในไทยมีสองตัว คือ <i>Klebsiella pneumoniae</i> สายพันธุ์รุนแรงในเบาหวาน และ <i>Burkholderia pseudomallei</i> จากดินน้ำ ซึ่ง <b>ceftriaxone รักษาไม่ได้ผล</b> ยาตัวแรกจึงต้องเป็น ceftazidime หรือ meropenem ที่ฆ่าได้ทั้งคู่จนกว่าผลเพาะเชื้อจะออก enzyme จาก neutrophil ทำลายกระดูกอ่อนในไม่กี่วัน ยาจึงต้องมาคู่กับ<b>การระบายหนองออกจากข้อ</b> · ไฟล์จดว่า <b>\"GNB c capsule + PMN … ตอบ 2 เชื้อ + Antibiotic\"</b> ไฟล์ไม่มีรูปและไม่มีเฉลย",
+  "wrong": [
+   "<b><i>Staphylococcus aureus</i></b> เป็นเชื้อข้ออักเสบที่พบบ่อยสุดโดยรวม แต่ต้องเห็น cocci สีม่วงเป็นกลุ่ม — จะถูกถ้า Gram stain เป็น <b>gram-positive cocci in clusters</b> แล้วใช้ cefazolin",
+   "<b><i>Neisseria gonorrhoeae</i></b> แกรมลบเหมือนกันแต่เป็น diplococci รูปเมล็ดถั่วใน neutrophil — จะถูกถ้าเป็นหญิงสาว <b>ปวดข้อย้ายที่ ตุ่มหนอง tenosynovitis</b>",
+   "<b>Gout หรือ pseudogout</b> มี neutrophil สูงได้ แต่ Gram stain ต้องไม่มีเชื้อ — จะถูกถ้าเห็น<b>ผลึกรูปเข็ม negative birefringent</b> และเพาะเชื้อไม่ขึ้น",
+   "เลือก <b>ceftriaxone อย่างเดียว</b> ซึ่งไม่คลุม <i>B. pseudomallei</i> — จะถูกถ้าผลเพาะเชื้อเป็น <b>Klebsiella ที่ไวต่อยา</b> และตัด melioidosis ออกแล้ว"
+  ],
+  "trap": "เขียนเชื้อเป็น <b>E. coli หรือ Pseudomonas</b> ซึ่งไม่มีวงใสเด่น และลืมคำว่า drainage — เห็น capsule ให้ตอบ <b>Klebsiella + B. pseudomallei</b> แล้วจับคู่ยา ceftazidime กับการล้างข้อเสมอ",
+  "summary": [
+   "แกน: GNB มี capsule ในข้อ + ไทย = <b><i>Klebsiella</i> หรือ <i>B. pseudomallei</i></b> → ceftazidime + drainage",
+   "น้ำไขข้อติดเชื้อ: <b>WBC มักเกิน 50,000 PMN เกิน 90%</b> glucose ต่ำ แต่ค่าต่ำกว่านี้ก็ตัดไม่ได้",
+   "ส่งทุกราย: <b>Gram, culture, cell count, crystal</b> และ hemoculture ก่อนให้ยา",
+   "Melioidosis: เบาหวาน CKD ชาวนา หน้าฝน GNB <b>ติดสีหัวท้ายแบบ safety pin</b>",
+   "Intensive: <b>ceftazidime 2 g q8h หรือ meropenem 1 g q8h</b> ข้ออักเสบราว 4 สัปดาห์",
+   "Eradication: <b>co-trimoxazole 3–6 เดือน</b> กันกลับเป็นซ้ำ ระหว่างยาติดตาม G6PD, K, Cr และผื่น",
+   "หาฝีที่อื่น: <b>US ตับ ม้าม ต่อมลูกหมาก + CXR</b> เพราะ melioidosis กระจายได้หลายอวัยวะ"
+  ],
+  "mnemonic": "<b>\"แกรมลบมีวงใส → K กับ B → Ceftazidime ไม่ใช่ Ceftriaxone\"</b>",
+  "guide": "Harrison's Principles of Internal Medicine 21st ed. (2022) บท Infectious Arthritis และ Melioidosis; Mandell, Douglas, and Bennett's Infectious Diseases 9th ed. (2020)",
+  "opinion": "<b>ไฟล์ไม่มีรูปและไม่มีเฉลย</b> จดแค่ GNB มี capsule + PMN · <b>ความมั่นใจปานกลางถึงสูง</b>ในบริบทไทย ตอนสอบให้เหตุผลว่าทำไมไม่ใช้ ceftriaxone อย่างเดียว และปิดด้วยการระบายข้อกับ eradication phase",
+  "variants": [
+   "SLE กิน steroid ข้อสะโพกติดเชื้อ GNB ไม่ผลิต lactose → <b>Salmonella</b> ให้ ceftriaxone",
+   "ฉีดยาเสพติด ข้อ sternoclavicular บวม GNB → <b>Pseudomonas aeruginosa</b>",
+   "เด็ก 2 ขวบไม่ได้วัคซีน ข้อเข่าบวม coccobacilli มี capsule → <b>Haemophilus influenzae type b</b>",
+   "เปลี่ยนข้อเข่ามา 1 ปี ปวดเรื้อรัง CRP สูงเล็กน้อย → <b>prosthetic joint infection จาก CoNS</b>"
+  ]
+ },
+ "MDCU77|RoD|9": {
+  "interp": "ชายสุขภาพดีตรวจเช็กร่างกาย พบ <b>anti-HBc บวกตัวเดียว และ anti-HCV บวก</b> ALT สูงเล็กน้อย ถามแปลผลกับแผนตรวจและรักษา คะแนนอยู่ที่บอกว่าต้องส่ง <b>HCV RNA และ HBV DNA</b>",
+  "why": "Anti-HBc เกิดจากการติดเชื้อจริงเท่านั้น วัคซีนไม่ทำให้บวก เมื่อ HBsAg ลบและ anti-HBs ลบ ส่วนใหญ่คือ<b>เคยติดแล้วหายจนระดับ anti-HBs ตก</b> แต่ในคนที่มี HCV ไวรัส C กดการแบ่งตัวของ HBV ได้ จึงมี <b>occult HBV</b> บ่อยขึ้น ต้องดู HBV DNA ส่วน anti-HCV อยู่ตลอดชีวิตแม้หายแล้ว จึงบอกไม่ได้ว่ายังติดอยู่จน<b>เห็น HCV RNA</b> เมื่อให้ DAA จน HCV หายไป HBV ที่ถูกกดอยู่อาจกำเริบ จึงต้องติดตาม ALT ระหว่างรักษา · ไฟล์จดว่า <b>\"hepatitis profile isolate core + anti HCV\"</b> ไฟล์ไม่มีเฉลย",
+  "wrong": [
+   "แปลว่า <b>chronic hepatitis B</b> เพราะเห็น anti-HBc บวก — จะถูกถ้า <b>HBsAg บวกนานเกิน 6 เดือน</b> และมักมี HBV DNA ร่วม ซึ่งในผลชุดนี้ HBsAg ลบ",
+   "แปลว่า <b>มีภูมิจากวัคซีน</b> ซึ่งวัคซีนมีแค่ surface antigen — จะถูกถ้า <b>anti-HBs บวกตัวเดียว</b> โดย anti-HBc และ HBsAg ลบทั้งคู่",
+   "บอกว่า<b>เป็นไวรัสตับอักเสบซีและเริ่ม DAA ทันที</b>จาก anti-HCV — จะถูกถ้า <b>HCV RNA บวก</b>แล้ว ซึ่งราวหนึ่งในสี่หายเองและ RNA ลบ",
+   "คิดว่าเป็น <b>window period</b> อย่างเดียวแล้วรอ — จะถูกถ้าเพิ่งมีตัวเหลือง ALT หลักพัน และ <b>IgM anti-HBc บวก</b> ไม่ใช่คนสบายดีที่มาตรวจเช็ก"
+  ],
+  "trap": "แปลผล HBV กับ HCV แยกกันแล้วลืมเชื่อม — ต้องพูดว่า<b>ตรวจ HBV DNA ก่อนให้ DAA</b> เพราะเสี่ยง reactivation และต้องประเมิน <b>fibrosis</b> แม้ตรวจร่างกายปกติ",
+  "summary": [
+   "แกน: anti-HBc เดี่ยว + anti-HCV บวก → <b>HCV RNA + HBV DNA</b> ก่อนตัดสินใจรักษา",
+   "Isolated anti-HBc: <b>หายแล้ว &gt; occult HBV &gt; window period &gt; ผลบวกลวง</b>",
+   "HCV RNA บวก: <b>sofosbuvir/velpatasvir 12 สัปดาห์</b> ตรวจ HCV RNA ซ้ำที่ 12 สัปดาห์หลังจบยา (SVR12) หายเกิน 95%",
+   "HCV RNA ลบ: <b>เคยติดและหายแล้ว</b> ไม่ต้องรักษา แต่ไม่มีภูมิคุ้มกันจึงติดซ้ำได้",
+   "ประเมินตับ: <b>FIB-4, APRI, FibroScan</b>, LFT, INR, platelet, US เพื่อรู้ว่ามี cirrhosis หรือไม่",
+   "ระหว่าง DAA: anti-HBc บวกตาม <b>ALT ทุกเดือน</b> · HBsAg บวกให้ยาต้าน HBV ป้องกัน",
+   "ให้คำแนะนำ: <b>งดสุรา ไม่ใช้ของมีคมร่วม</b> ตรวจคู่นอน HIV · cirrhosis ต้องคัดกรอง HCC ต่อแม้ HCV หาย"
+  ],
+  "mnemonic": "<b>\"c = Contact (เคยเจอเชื้อจริง) · s-antibody = Shield · RNA = Real infection\"</b>",
+  "guide": "EASL Recommendations on Treatment of Hepatitis C (2020); AASLD/IDSA HCV Guidance (2023); EASL Clinical Practice Guidelines on Hepatitis B (2025)",
+  "opinion": "<b>ไฟล์ไม่มีเฉลย</b> อายุและค่า AST/ALT Claude เติม · <b>ความมั่นใจสูง</b>เพราะเป็นแพทเทิร์นมาตรฐานที่ออกซ้ำ ตอนสอบต้องเอ่ยถึง occult HBV, HCV RNA และความเสี่ยง HBV reactivation จาก DAA ให้ครบ",
+  "variants": [
+   "ผู้ป่วย lymphoma HBsAg ลบ anti-HBc บวก จะเริ่ม rituximab → ให้ <b>entecavir หรือ tenofovir ป้องกัน</b>",
+   "HBsAg บวก HBeAg ลบ HBV DNA 200 ALT ปกติ → <b>inactive carrier</b> ติดตาม",
+   "เข็มตำจากผู้ป่วย HBsAg บวก ไม่เคยฉีดวัคซีน → <b>HBIG + HBV vaccine</b> เร็วที่สุด",
+   "HBsAg บวกเรื้อรัง ALT พุ่งสูง anti-HDV บวก ตับแข็งเร็ว → <b>hepatitis D coinfection</b>"
+  ]
+ },
+ "MDCU77|RoD|10": {
+  "interp": "หญิง 40 ปี thyrotoxicosis คอโตและคลำได้ก้อนข้างขวา scan เห็น<b>จับสารเข้มทั่วต่อม แต่มีวงไม่จับสารตรงก้อน</b> ถามอ่านผลและวิธีรักษา คะแนนอยู่ที่<b>ตรวจก้อนก่อนเลือกการรักษา Graves</b>",
+  "why": "TRAb กระตุ้นทุกเซลล์ไทรอยด์เท่ากัน ต่อมจึงจับสารสูงสม่ำเสมอ ส่วนก้อนที่ไม่จับสารคือเซลล์ที่<b>ไม่สร้างฮอร์โมน</b> จึงไม่ใช่ต้นเหตุ thyrotoxicosis และมีโอกาสเป็นมะเร็ง ต่างจาก hot nodule ที่แทบไม่ใช่มะเร็ง การให้ RAI ทันทีจะไม่เข้าก้อนและทำให้การประเมินช้าลง จึงต้องทำ <b>US และ FNA</b> ก่อน ระหว่างนั้นคุมด้วย β-blocker กับ methimazole ถ้าเซลล์น่าสงสัย <b>total thyroidectomy</b> แก้ได้ทั้งสองโรคในครั้งเดียว · ไฟล์จดว่า <b>\"Thyroid scan Grave c cold nodule อ่านผล + บอกวิธีการรักษา\"</b> ไฟล์ไม่มีเฉลย",
+  "wrong": [
+   "<b>Toxic adenoma</b> เป็นก้อนเดี่ยวและ TSH ต่ำเหมือนกัน แต่ก้อนต้องร้อนและส่วนอื่นจาง — จะถูกถ้า scan เห็น<b>จุดเข้มจุดเดียว</b>โดยเนื้อรอบข้างแทบไม่จับสาร",
+   "<b>Toxic multinodular goiter</b> จับสารเป็นหย่อมไม่สม่ำเสมอ — จะถูกถ้าเป็นหญิง 68 ปี คอโตตะปุ่มตะป่ำมานาน scan <b>เข้มสลับจาง</b> และไม่มีตาโปน",
+   "<b>Subacute thyroiditis</b> ให้ T4 สูง TSH ต่ำได้ แต่เซลล์แตกจึงไม่จับสารเลย — จะถูกถ้า<b>คอเจ็บมาก ESR 90 และ uptake ต่ำกว่า 5%</b>",
+   "ให้ <b>RAI ทันที</b>เพราะเป็น Graves แล้วปล่อยก้อนไว้ — จะถูกถ้า FNA เป็น <b>benign</b> ไม่ตั้งครรภ์ และไม่มี orbitopathy รุนแรง"
+  ],
+  "trap": "อ่าน scan แค่ \"Graves\" แล้วเขียนรักษา methimazole จบ — ต้องพูดถึง <b>photopenic area ตรงกับก้อนที่คลำได้</b> และเขียน <b>FNA</b> เป็นบรรทัดแรกของแผน ก่อนยาและก่อน definitive therapy",
+  "summary": [
+   "แกน: uptake สูงทั่วต่อม + วงเย็น = <b>Graves with cold nodule</b> → US + FNA",
+   "อ่าน scan: ขนาดต่อม → <b>ความสม่ำเสมอ → จุดร้อนหรือเย็น</b> → background → เทียบกับก้อนที่คลำ",
+   "Uptake ต่ำ: <b>thyroiditis, กินฮอร์โมนเอง, iodine เกิน</b> · สูงเป็นหย่อม = TMNG · จุดร้อนเดียว = toxic adenoma",
+   "ก่อนรักษา: <b>β-blocker + methimazole 10–30 mg/วัน</b> จน euthyroid · ไตรมาสแรกใช้ PTU",
+   "เตือนยา: <b>ไข้ เจ็บคอ → หยุดยา ตรวจ CBC</b> · ตัวเหลืองตรวจ LFT",
+   "FNA น่าสงสัยหรือเป็นมะเร็ง: <b>total thyroidectomy</b> หลัง euthyroid ให้ iodine ราว 10 วันก่อนผ่า",
+   "FNA benign: เลือก <b>ATD 12–18 เดือน, RAI หรือผ่าตัด</b> และติดตามก้อนด้วย US"
+  ],
+  "mnemonic": "<b>\"เย็น = เข็ม (FNA) · ร้อน = ไม่ค่อยร้าย\"</b>",
+  "guide": "American Thyroid Association Guidelines for Hyperthyroidism and Other Causes of Thyrotoxicosis (2016); ATA Guidelines for Thyroid Nodules and Differentiated Thyroid Cancer (2015)",
+  "opinion": "<b>เห็นด้วยกับ Graves with cold nodule ที่ไฟล์จดไว้</b> ความมั่นใจปานกลางถึงสูง · ไม่มีรูปและไม่มีเฉลยการรักษา ประวัติกับ TFT Claude เติม · ก้อนน่าสงสัยให้เลือก <b>total thyroidectomy มากกว่า RAI</b>",
+  "variants": [
+   "หญิง 35 ปี คลำได้ก้อน 2 cm TSH ปกติ → <b>US แล้ว FNA</b> ตามขนาดและลักษณะ ไม่ต้องทำ scan",
+   "หลังผ่าไทรอยด์ 6 ชั่วโมง คอบวมตึง หายใจเสียงดัง → <b>เปิดแผลข้างเตียงทันที</b> ระบาย hematoma",
+   "FNA เห็น orphan Annie nuclei, psammoma body → <b>papillary thyroid carcinoma</b>",
+   "ก้อนไทรอยด์ + calcitonin สูง + pheochromocytoma → <b>MEN2</b> ตรวจ RET"
+  ]
+ },
+ "MDCU79|RoA|1": {
+  "interp": "ชาย 65 ปี เจ็บอก 1 ชั่วโมง EKG มีสองความผิดปกติซ้อนกัน คือ<b>จังหวะไม่สม่ำเสมอไม่มี P</b> และ <b>ST ยกโค้งนูนใน V2–V4</b> ถามอ่าน วินิจฉัย และการจัดการแรก คะแนนอยู่ที่พูดครบทั้งสองเรื่อง",
+  "why": "ST ยกใน lead ที่ติดกัน V2–V4 พร้อม reciprocal ที่ inferior แปลว่า <b>LAD อุดตันสนิท</b> กล้ามเนื้อหัวใจผนังหน้าขาดเลือดทั้งความหนา ทุกนาทีที่ช้าคือเนื้อตายเพิ่ม จึงต้องเปิดหลอดเลือดก่อนเรื่องอื่น AF เกิดจาก atrium ยืดเมื่อ LV บีบไม่ดีและ catecholamine สูง หัวใจเต้นเร็วทำให้ใช้ออกซิเจนมากขึ้นอีก ถ้าความดันตกต้อง<b>ช็อกไฟฟ้าแบบ synchronized</b> ถ้าคงที่คุม rate heparin ที่ให้อยู่แล้วกัน stroke ระยะแรกได้ ระยะยาวค่อยคิด OAC กับ clopidogrel · ไฟล์เขียนเพียง <b>\"ecg v2-v4 stemi +afib\"</b> ส่วนการรักษาไฟล์ไม่มีเฉลย",
+  "wrong": [
+   "<b>Acute pericarditis</b> ST ยกได้ แต่เว้าขึ้นและยกเกือบทุก lead ร่วมกับ PR ต่ำ — จะถูกถ้าเจ็บแปลบเวลาหายใจ <b>ดีขึ้นเมื่อโน้มตัว</b> และมี friction rub",
+   "<b>Early repolarization</b> ST ยกใน V2–V4 แบบเว้ามี notch ที่ J point — จะถูกถ้าเป็นชาย 25 ปี <b>ไม่มีอาการ</b> EKG เดิมเหมือนกัน และไม่มี reciprocal change",
+   "<b>LV aneurysm</b> ST ยกค้างใน V1–V4 — จะถูกถ้าเคยเป็น MI หลายเดือนก่อน ไม่เจ็บอกใหม่ มี <b>Q ลึก T ไม่สูง</b> และ troponin ไม่ขึ้น",
+   "ให้ <b>flecainide เพื่อกลับ sinus</b> ในคนหัวใจขาดเลือด เสี่ยงตายจาก arrhythmia — จะถูกถ้าเป็น <b>lone AF หัวใจโครงสร้างปกติ</b> ไม่มี CAD"
+  ],
+  "trap": "ตาไปที่ ST แล้วลืมบอก rhythm หรือกลับกันเห็น AF แล้วไม่ดู ST — อ่าน <b>rhythm ก่อน แล้วไล่ ST ทีละ territory</b> และเขียน diagnosis สองบรรทัด <b>anterior STEMI + AF</b>",
+  "summary": [
+   "แกน: STE V2–V4 = <b>LAD</b> + irregularly irregular ไม่มี P = AF → reperfusion ทันที",
+   "เกณฑ์ STE V2–V3: ชาย ≥ 40 ปี <b>2 mm</b> · ชาย &lt; 40 ปี 2.5 mm · หญิง 1.5 mm · lead อื่น 1 mm",
+   "Territory: <b>II, III, aVF = RCA · I, aVL, V5–V6 = LCx · V1–V4 = LAD</b>",
+   "ยาแรก: <b>aspirin 150–300 mg เคี้ยว + P2Y12 + heparin</b> · O₂ เมื่อ SpO₂ &lt; 90%",
+   "PCI ถ้าทำได้ภายใน <b>120 นาที</b> ไม่ได้ให้ lysis โดย ESC ตั้งเป้า 10 นาทีหลังวินิจฉัย",
+   "AF: <b>unstable → cardioversion</b> · คงที่ → β-blocker IV · มี HF หรือความดันต่ำ → amiodarone · ห้าม class IC",
+   "หลัง PCI + AF: <b>OAC + clopidogrel ถึง 12 เดือน</b> aspirin แค่ราว 1 สัปดาห์"
+  ],
+  "mnemonic": "<b>\"จังหวะก่อน แล้ว ST\"</b> · V1–V4 = <b>LAD</b> (Left Anterior = Lead ด้านหน้า)",
+  "guide": "ESC Guidelines for the Management of Acute Coronary Syndromes (2023); ESC Guidelines for the Management of Atrial Fibrillation (2024)",
+  "opinion": "<b>เห็นด้วยกับ STEMI V2–V4 + AF ในไฟล์</b> ความมั่นใจปานกลางถึงสูงเพราะ<b>ไม่มีรูป</b> · อีกรอบจดว่ามี RBBB และ STE V1–V4 อาจเป็นใบเดียวกัน เห็น rsR' ใน V1 ให้อ่านเพิ่ม · การรักษา Claude เติม",
+  "variants": [
+   "เจ็บอก ST depression V1–V3 R สูงใน V2 → ทำ V7–V9 หา <b>posterior STEMI</b>",
+   "เจ็บอกหายแล้ว EKG เห็น T กลับลึก V2–V3 → <b>Wellens syndrome</b> LAD ตีบวิกฤต ห้าม stress test",
+   "หลังให้ streptokinase 90 นาที ST ลงไม่ถึงครึ่ง ยังเจ็บ → <b>rescue PCI</b>",
+   "วันที่ 4 หลัง MI ช็อก มี murmur ใหม่ทั้ง systole → <b>VSD หรือ papillary muscle rupture</b>"
+  ]
+ },
+ "MDCU79|RoA|2": {
+  "interp": "ชาย 68 ปี เหนื่อย นอนราบไม่ได้ ขาบวม ฟิล์ม PA เห็น<b>หัวใจโตเกินครึ่งทรวงอก หลอดเลือดบนเด่น Kerley B ปีกผีเสื้อ และน้ำสองข้าง</b> = CHF ถามอ่านเป็นระบบกับ<b>วินิจฉัย</b>",
+  "why": "LV บีบหรือคลายไม่ดี ความดันย้อนไปที่ pulmonary vein ภาพจึงเรียงตามความดัน เริ่มจาก<b>หลอดเลือดกลีบบนขยาย</b> ต่อด้วยน้ำใน interlobular septum เป็น <b>Kerley B</b> และ cuffing รอบหลอดลม แล้วจึงท่วม alveoli รอบขั้วปอดเป็นปีกผีเสื้อ น้ำในเยื่อหุ้มปอดสองข้างบอกว่าความดันสูงทั้งระบบ หัวใจโตยืนยันว่าเป็นโรคหัวใจ ไม่ใช่ ARDS อาการนอนราบไม่ได้คือเลือดไหลกลับมากขึ้นตอนนอน ต้องต่อด้วย <b>NT-proBNP และ echo</b> เพื่อหาชนิดและสาเหตุ · ไฟล์เขียนแค่ <b>\"แปลแล็บ cxr\"</b> ไฟล์ไม่มีเฉลย",
+  "wrong": [
+   "<b>ARDS</b> ฝ้าขาวสองข้างเหมือนกัน แต่หัวใจไม่โตและไม่มี Kerley B — จะถูกถ้าเป็นคนไข้ sepsis หรือ pancreatitis เหนื่อยภายใน 1 สัปดาห์ <b>PaO₂/FiO₂ 120</b> และ echo ปกติ",
+   "<b>Bilateral pneumonia</b> ฝ้าขาวได้ แต่มักเป็นหย่อมไม่สมมาตรและมี air bronchogram — จะถูกถ้ามี<b>ไข้ ไอเสมหะ WBC 18,000</b> และไม่มีขาบวม",
+   "<b>Pericardial effusion</b> เงาหัวใจโตมากเหมือนกัน แต่ปอดกลับใส — จะถูกถ้าเงาหัวใจ<b>รูปขวดน้ำ</b> EKG low voltage และ echo เห็นน้ำรอบหัวใจ",
+   "<b>วัด CTR จากฟิล์ม AP</b> แล้วสรุปหัวใจโต ทั้งที่หัวใจถูกขยายจากระยะ — จะถูกถ้าเป็นฟิล์ม <b>PA ท่ายืน หายใจเข้าเต็มที่</b> เห็นซี่โครงด้านหลังราว 10 ซี่"
+  ],
+  "trap": "บอกแค่ \"หัวใจโต มีน้ำ\" ทำให้เสียคะแนนรายละเอียด — ใช้ <b>ABCDE</b> ไล่ให้ครบ และพูดก่อนเสมอว่าฟิล์มเป็น <b>PA หรือ AP</b> เพราะ CTR แปลได้เฉพาะ PA",
+  "summary": [
+   "แกน: หัวใจโต + หลอดเลือดปอดคั่ง + effusion สองข้าง = <b>CHF with pulmonary edema</b> · CTR ใช้ได้เฉพาะ PA",
+   "<b>ABCDE</b>: Alveolar edema, Kerley B, Cardiomegaly, Diversion กลีบบน, Effusion",
+   "ความดัน pulmonary vein: <b>13–18 = cephalization · 18–25 = interstitial · เกิน 25 mmHg = alveolar</b>",
+   "ส่งตรวจ: <b>NT-proBNP, echo, EKG, troponin</b>, Cr, K, TSH, CBC เพื่อหาสาเหตุ",
+   "Acute HF: นั่งตัวตรง ให้ O₂ หรือ NIV, <b>furosemide IV</b>, nitrate ถ้า BP สูง แล้ววัดปัสสาวะ",
+   "ตัวกระตุ้น: <b>ACS, AF, ความดันสูง, ขาดยา, เค็ม, ติดเชื้อ, NSAID</b>, thyroid",
+   "HFrEF ระยะยาว 4 เสา: <b>ARNI/ACEI, β-blocker, MRA, SGLT2 inhibitor</b>"
+  ],
+  "mnemonic": "<b>ABCDE</b> ของ CHF บนฟิล์ม · \"น้ำขึ้นทีละชั้น: เส้นบน → เส้น B → ปีกผีเสื้อ\"",
+  "guide": "ESC Guidelines for Acute and Chronic Heart Failure (2021, focused update 2023); AHA/ACC/HFSA Heart Failure Guideline (2022)",
+  "opinion": "<b>ไฟล์จดแค่คำว่า cxr ไม่มีรูป ประวัติ หรือคำตอบ</b> — CHF Claude แต่ง มั่นใจสูงเฉพาะกับเคสนี้ ข้อสอบจริงอาจเป็นภาพอื่น เช่น COPD, pneumothorax หรือ mediastinal mass ที่เคยออกปีก่อน",
+  "variants": [
+   "เหนื่อยเฉียบพลัน BP 210/120 ปอด crepitation เต็ม → <b>NIV + nitroglycerin IV + furosemide</b>",
+   "หญิงหลังคลอด 1 เดือน หัวใจโต EF 25% → <b>peripartum cardiomyopathy</b>",
+   "HF, EF 60% LV หนา low voltage EKG, carpal tunnel สองข้าง → <b>cardiac amyloidosis</b>",
+   "HF ผอม ชาเท้า ดื่มเหล้าแทนข้าว หัวใจบีบแรง → <b>wet beriberi</b> ให้ thiamine IV"
+  ]
+ },
+ "MDCU79|RoA|3": {
+  "interp": "ชาย 22 ปี ซีดตั้งแต่เด็ก ม้ามโต <b>MCV 58 และ Hb typing EF โดยไม่มี HbA เลย</b> ถามแปลผล วินิจฉัย และดูแลระยะยาว คะแนนอยู่ที่ชื่อ <b>HbE/β⁰-thalassemia</b> กับแผนเรื่องเลือดและเหล็ก",
+  "why": "ไม่มี HbA แปลว่า β-globin ปกติสร้างไม่ได้จากทั้งสองข้าง ข้างหนึ่งคือ <b>βE</b> ที่เห็นเป็น HbE อีกข้างเป็น <b>β⁰</b> ที่ไม่สร้างอะไร ร่างกายจึงใช้ γ-globin ชดเชยเป็น HbF 42% α ที่เหลือตกตะกอนฆ่าเม็ดเลือดแดงในไขกระดูกและม้าม จึงซีด เหลือง ม้ามโต RDW สูงและมี NRC ไขกระดูกที่ทำงานหนักกด <b>hepcidin</b> ทำให้ดูดเหล็กเกินแม้ไม่เคยได้เลือด แผนจึงต้องมี ferritin และ chelation ถ้าเป็น EE HbE จะสูงกว่า 85% และแทบไม่มีอาการ · ไฟล์จดแค่คำว่า <b>\"thalassemia\"</b> ไฟล์ไม่มีเฉลย",
+  "wrong": [
+   "<b>Homozygous HbE (EE)</b> ไม่มี HbA เหมือนกัน แต่ HbE เกิน 85% HbF ต่ำ และไม่มีม้ามโต — จะถูกถ้าคน<b>สบายดี Hb 11</b> ตรวจพบโดยบังเอิญ",
+   "<b>Homozygous β⁰-thalassemia</b> ซีดรุนแรงกว่าและไม่มี HbE เลย — จะถูกถ้า Hb typing เป็น <b>A2F</b> ในเด็กอายุ 1 ปีที่ต้องได้เลือดทุกเดือน",
+   "<b>HbH disease</b> ซีดเรื้อรัง ม้ามโตเหมือนกัน แต่ความผิดปกติอยู่ที่ α — จะถูกถ้า Hb typing เป็น <b>A2A Bart's H</b> และย้อมเห็น inclusion body",
+   "<b>ให้ธาตุเหล็ก</b>เพราะซีดและ MCV ต่ำ ยิ่งเร่ง iron overload — จะถูกถ้า<b>ferritin ต่ำ</b>จริงและมีเลือดออก เช่น ประจำเดือนมาก"
+  ],
+  "trap": "ตอบ \"thalassemia\" ลอย ๆ โดยไม่ระบุชนิด หรือเห็น HbE สูงแล้วตอบ <b>homozygous E</b> — ดู <b>HbF สูง</b>และม้ามโตเป็นตัวแยก และในแผนต้องพูดว่า<b>ห้ามให้เหล็ก</b>",
+  "summary": [
+   "แกน: ซีดเรื้อรัง + ม้ามโต + <b>EF ไม่มี HbA = HbE/β⁰-thal</b> · มี HbA บ้าง (EFA) = HbE/β⁺",
+   "Folic acid <b>5 mg/วัน</b> และไม่ให้เหล็กเว้นแต่พิสูจน์ว่าขาด",
+   "ให้เลือดเมื่อ Hb <b>&lt; 7</b> มีอาการหรือโตช้า · TDT ให้ประจำ เป้าก่อนให้ 9–10.5 g/dL",
+   "Chelation: ferritin <b>≥ 800 ใน NTDT · ≥ 1,000 ใน TDT</b> ใช้ deferasirox, deferiprone, desferrioxamine",
+   "ตัดม้ามเมื่อ<b>ต้องใช้เลือดเพิ่มหรือ hypersplenism</b> ฉีดวัคซีนก่อนอย่างน้อย 2 สัปดาห์",
+   "เฝ้าภาวะแทรกซ้อน: <b>หัวใจ ตับ เบาหวาน กระดูกพรุน นิ่ว pulmonary hypertension</b>, thrombosis",
+   "หายขาด: <b>HSCT</b> · ลดเลือดที่ใช้: luspatercept · <b>คัดกรองคู่สมรส</b>ก่อนมีบุตรทุกราย"
+  ],
+  "mnemonic": "<b>\"E + F ไม่มี A = E กับ β⁰\"</b> · โฟเลตได้ เหล็กห้าม",
+  "guide": "TIF Guidelines for the Management of Transfusion Dependent Thalassaemia 4th ed. (2021); TIF Guidelines for Non-Transfusion-Dependent Thalassaemia 3rd ed. (2023)",
+  "opinion": "<b>ไฟล์จดแค่คำว่า thalassemia ค่าแล็บทั้งหมด Claude แต่ง</b> · มั่นใจสูงต่อการแปลเคสนี้ แต่ไม่รู้ว่าของจริงถามแบบใด จุดที่ต้องแยกให้ได้คือ EF กับ EE และต้องเตือนเรื่องธาตุเหล็ก",
+  "variants": [
+   "HbE/β-thal ไข้ ตัดม้ามแล้ว ช็อกเร็ว → <b>overwhelming post-splenectomy infection</b> ให้ ceftriaxone ทันที",
+   "HbE/β-thal ขาอ่อนแรงสองข้าง ปวดหลัง → <b>extramedullary hematopoiesis กดไขสันหลัง</b> MRI",
+   "รับเลือดประจำ ferritin 4,500 หัวใจเต้นผิดจังหวะ → <b>cardiac iron overload</b> เร่ง chelation",
+   "ซีดมากฉับพลันหลังไข้ retic 0.1% → <b>parvovirus B19 aplastic crisis</b>"
+  ]
+ }
+}

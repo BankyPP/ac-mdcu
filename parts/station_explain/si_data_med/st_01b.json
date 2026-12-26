@@ -1,0 +1,176 @@
+{
+ "SI132|Ro403–404|24": {
+  "interp": "สถานีซักประวัติชาย 65 ปีเหนื่อย ไฟล์ให้แยกตามอวัยวะคือ <b>หัวใจ ปอด และ metabolic</b> แล้วสรุปเป็น <b>ADHF</b> คะแนนจึงอยู่ที่การไล่ถามครบสามกลุ่มและหาเหตุที่ทำให้กำเริบ ไม่ใช่พูดชื่อโรคอย่างเดียว",
+  "why": "หัวใจซ้ายบีบไม่ไหว ความดันในหัวใจซ้ายย้อนขึ้นปอด เมื่อนอนราบเลือดจากขากลับมาที่หัวใจเพิ่ม น้ำจึงซึมเข้าปอดจน <b>orthopnea และ PND</b> ซึ่งช่วยชี้โรคหัวใจมากกว่าคำว่าเหนื่อยเฉย ๆ ขาบวมสองข้างบอกว่าน้ำเกินทั้งระบบ ประวัติ <b>MI</b> ให้ที่มาของกล้ามเนื้อที่เสีย ส่วนกินเค็มและขาดยาขับปัสสาวะคือเหตุที่ทรุดใน 2 สัปดาห์ จึงเป็น <b>acute decompensated</b> ไม่ใช่ chronic HF ธรรมดา คำถามเรื่องหวีด ไข้ เจ็บแปลบ ซีด และขี้ร้อนใช้ตัดปอด anemia และ thyrotoxicosis ที่เหนื่อยได้เหมือนกัน · ไฟล์จด <b>\"แยก organ: cardio, RS, Metabolic … dx. ADHF\"</b>",
+  "wrong": [
+   "<b>COPD/asthma exacerbation</b> เหนื่อยและตื่นกลางคืนได้ แต่เด่นที่หวีดและเสมหะ ขาไม่บวม — จะถูกถ้าเป็นชาย 65 ปี สูบบุหรี่ 40 pack-year ไอเรื้อรัง <b>เสมหะเขียวขึ้น 3 วัน</b> wheeze ทั่วปอด",
+   "<b>Pulmonary embolism</b> เหนื่อยทันทีทันใด เจ็บแปลบตอนหายใจเข้า และขาบวมมักข้างเดียว — จะถูกถ้าเป็นหญิงหลังผ่าตัดสะโพก 10 วัน เหนื่อยฉับพลัน <b>น่องขวาบวมเจ็บ</b> ปอดฟังปกติ",
+   "<b>Severe anemia หรือ thyrotoxicosis</b> เหนื่อยเมื่อออกแรงและทำให้หัวใจวายแบบ high output ได้ — จะถูกถ้าเป็นหญิง 40 ปี <b>ใจสั่น น้ำหนักลด มือสั่น คอโต</b> หรือซีดจากประจำเดือนมาก",
+   "<b>จบที่ชื่อ heart failure โดยไม่ถามเหตุกระตุ้น</b> ทำให้วางแผนรักษาไม่ได้ — ที่ถูกคือถาม <b>ขาดยา กินเค็ม เจ็บอก ใจสั่น ไข้ ยาใหม่เช่น NSAIDs</b> ก่อนสรุปทุกครั้ง"
+  ],
+  "trap": "ถาม \"นอนราบได้ไหม\" แล้วหยุด ทั้งที่กรรมการต้องการตัวเลข — ถามต่อว่า <b>หนุนหมอนกี่ใบ เดินได้กี่ก้าวเทียบกับเดิม</b> และเขียนชื่อเต็ม <b>acute decompensated heart failure</b> พร้อมเหตุกระตุ้น",
+  "summary": [
+   "แกน: เหนื่อย → แยก <b>cardio · respiratory · metabolic</b> แล้วหาเหตุกระตุ้น",
+   "HF ชี้ชัด: <b>orthopnea, PND, ขาบวมสองข้าง</b>, JVP สูง, S3, crackles",
+   "NYHA: I ไม่เหนื่อย · II ออกแรงปกติเหนื่อย · III แค่เล็กน้อยก็เหนื่อย · <b>IV เหนื่อยขณะพัก</b>",
+   "เหตุกระตุ้น FAILURE: <b>ลืมยา · arrhythmia/anemia · ischemia/infection · กินเค็ม</b> · thyroid · ไตวาย · embolism",
+   "ตรวจ: EKG, CXR, troponin, Cr, electrolyte, echo และ <b>NT-proBNP (&lt; 300 pg/mL ตัด acute HF ได้)</b>",
+   "รักษา wet-warm: O2 เมื่อ hypoxemia, <b>IV furosemide</b> ± nitrate ถ้าความดันพอ",
+   "พ้นระยะเฉียบพลันใน HFrEF: เริ่ม <b>ARNI/ACEI + beta-blocker + MRA + SGLT2i</b> และลดเค็ม"
+  ],
+  "mnemonic": "<b>\"หัวใจ–ปอด–เลือด–ไทรอยด์\"</b> แล้วปิดด้วยคำถาม \"<b>อะไรทำให้แย่ลง</b>\"",
+  "guide": "ESC Guidelines for acute and chronic heart failure (2021) และ Focused Update (2023); Harrison 21st ed. 2022",
+  "opinion": "เห็นด้วยกับคีย์ ADHF และการซักแยกตามอวัยวะ <b>ความมั่นใจสูง</b> ส่วนอายุ บทผู้ป่วย และ <b>เหตุกระตุ้นเรื่องกินเค็มกับขาดยา Claude แต่ง</b> ตอนสอบให้ใช้เหตุที่ SP เล่าจริง แล้วเติมต่อท้ายคำว่า ADHF",
+  "variants": [
+   "ADHF BP 80/50 ปลายมือเย็น ซึม → <b>cardiogenic shock</b> ให้ inotrope/vasopressor และหาเหตุ",
+   "HF ได้ furosemide แล้ว K 2.7 ใจสั่น → <b>ให้ K และตรวจ Mg</b> ก่อนเกิด VT โดยเฉพาะเมื่อ QT ยาว",
+   "หญิง 75 ปี HT เหนื่อย EF 60% ขาบวม → <b>HFpEF</b> เริ่ม SGLT2 inhibitor คู่ยาที่เหลือ",
+   "เหนื่อย ชีพจร 150 ไม่สม่ำเสมอ ปอดบวมน้ำ ช็อก → <b>synchronized cardioversion</b>"
+  ]
+ },
+ "SI132|Ro403–404|25": {
+  "interp": "ข้อแปลผลน้ำไขสันหลัง ชาย 25 ปีไข้ปวดหัวคอแข็ง ถามการแปลผล โรค และการวินิจฉัยแยก แกนคือ <b>lymphocyte เด่น + glucose ปกติ + protein สูงเล็กน้อย</b> ซึ่งเข้ากับ <b>viral meningitis</b>",
+  "why": "ไวรัสกระตุ้นการอักเสบแบบ T cell ที่เยื่อหุ้มสมอง เซลล์จึงเป็น <b>lymphocyte 90%</b> และมีจำนวนหลักสิบถึงหลักร้อย (180) ต่างจากแบคทีเรียที่เรียก neutrophil มาหลักพัน ไวรัสไม่ใช้น้ำตาลและไม่รบกวนการขนส่งมากนัก glucose จึงปกติ <b>CSF/blood = 62/100 = 0.62</b> เกินเกณฑ์ 0.4 ชัดเจน ส่วนผนังหลอดเลือดรั่วเพียงเล็กน้อย protein จึงแค่ 65 mg/dL และ opening pressure 18 cmH2O ยังไม่สูง Gram stain ไม่พบเชื้อเป็นหลักฐานเสริมเท่านั้น เพราะลบได้ในรายที่ได้ยามาก่อน · ไฟล์จดคำตอบ <b>\"CSF profile - viral meningitis\"</b> โดยไม่มีตัวเลข",
+  "wrong": [
+   "<b>Bacterial meningitis</b> ไข้คอแข็งเหมือนกัน แต่น้ำขุ่น PMN เด่นและน้ำตาลต่ำมาก — จะถูกถ้าเป็น CSF <b>WBC 2,500 PMN 92% glucose 18</b> protein 280 ให้ ceftriaxone + vancomycin + dexamethasone ทันที",
+   "<b>TB meningitis</b> lymphocyte เด่นเหมือนกันแต่น้ำตาลต่ำและ protein สูงมาก — จะถูกถ้าเป็นชาย 40 ปี ปวดหัวค่อยเป็นค่อยไป 3 สัปดาห์ <b>CN VI palsy glucose 25 protein 300</b>",
+   "<b>Cryptococcal meningitis</b> เซลล์อาจน้อยแต่ความดันสูงมาก — จะถูกถ้าเป็นผู้ติดเชื้อ HIV <b>CD4 40</b> ปวดหัว 2 สัปดาห์ opening pressure 38 และ <b>CrAg บวก</b>",
+   "<b>HSV encephalitis</b> CSF คล้ายกันแต่ตัวสมองอักเสบด้วย — จะถูกถ้าเป็นหญิง 50 ปี ไข้ พฤติกรรมเปลี่ยน ชัก มี RBC ใน CSF และ <b>MRI ผิดปกติที่ temporal lobe</b> ต้องให้ acyclovir"
+  ],
+  "trap": "ดูแค่ lymphocyte เด่นแล้วตอบ viral ทันที ทั้งที่ TB กับ cryptococcus ก็ lymphocyte — ตัวตัดสินคือ <b>น้ำตาลเทียบกับเลือดที่เจาะพร้อมกัน</b> ต้องคำนวณ ratio ให้เห็น และถามเสมอว่า <b>ได้ยาฆ่าเชื้อมาก่อนไหม</b>",
+  "summary": [
+   "แกน: อ่าน CSF ครบสี่ช่อง <b>ความดัน · เซลล์และชนิด · protein · glucose ratio</b> แล้วจึงสรุป",
+   "ปกติ: OP 6–20 cmH2O, WBC ≤ 5, protein 15–45 mg/dL, <b>ratio &gt; 0.6</b>",
+   "แบคทีเรีย: WBC มัก &gt; 1,000 <b>PMN เด่น ratio &lt; 0.4</b> protein มัก &gt; 100",
+   "ไวรัส: 10–500 cells <b>lymphocyte glucose ปกติ</b> protein สูงเล็กน้อย (วันแรกอาจเป็น PMN)",
+   "TB: lymphocyte <b>glucose ต่ำ protein สูงมาก</b> ส่ง Xpert MTB/RIF Ultra และเพาะเชื้อ",
+   "Cryptococcus: ความดันสูง <b>CrAg, India ink</b> พบในภูมิคุ้มกันต่ำ ต้องระบายน้ำไขสันหลังซ้ำ ทุกวัน",
+   "เชื้อไวรัสที่พบบ่อย: <b>enterovirus</b> รองมา HSV-2 และ VZV; ส่ง CSF PCR และรักษาตามอาการ ให้ยาแก้ปวดและน้ำพอ"
+  ],
+  "mnemonic": "<b>\"น้ำตาลหาย = ร้าย (แบคทีเรีย TB รา) · น้ำตาลอยู่ = ไวรัส\"</b>",
+  "guide": "ESCMID guideline: diagnosis and treatment of acute bacterial meningitis (2016); Harrison 21st ed. 2022 บท Acute Meningitis",
+  "opinion": "เห็นด้วยกับคีย์ viral meningitis <b>ความมั่นใจสูงสำหรับตัวเลขชุดนี้</b> แต่ไฟล์มีแค่ชื่อโรค <b>ค่า CSF ทั้งหมด Claude แต่ง</b> ในห้องสอบตัวเลขอาจต่าง หาก lymphocyte เด่นแต่ glucose ต่ำให้เปลี่ยนเป็น TB หรือ cryptococcus",
+  "variants": [
+   "CSF lymphocyte 70% glucose ปกติ แต่กิน amoxicillin มา 3 วัน → <b>รักษาแบบ bacterial ไปก่อน</b> รอผลเพาะเชื้อ",
+   "คอแข็ง ซึม papilledema → <b>hemoculture + ให้ยาก่อน แล้ว CT</b> ค่อยเจาะหลัง",
+   "CSF WBC 12 ต่อ RBC 9,000 เจาะหลายครั้ง → <b>traumatic tap</b> หัก WBC 1 ต่อ RBC ราว 700",
+   "ไข้คอแข็งหลังกินหอยดิบ CSF eosinophil 30% → <b>Angiostrongylus cantonensis</b>"
+  ]
+ },
+ "SI132|Ro405–406|A1": {
+  "interp": "ข้อสเมียร์เลือดชาย 30 ปีซีดและมีจุดเลือดออก ถามสามอย่างคือ <b>บรรยาย RBC/WBC/platelet</b> วินิจฉัยแยก 3 โรค และการตรวจ 3 อย่าง ภาพรวมคือ <b>pancytopenia ที่ไม่มีเซลล์ผิดปกติ</b> นำไปสู่ aplastic anemia",
+  "why": "ไขกระดูกที่ stem cell ถูกทำลายและถูกไขมันแทนที่ผลิตเซลล์ทุกสายไม่ได้ แต่เซลล์ที่ออกมายังหน้าตาปกติ สเมียร์จึงเป็น <b>normochromic normocytic ไม่มี aniso/poikilocytosis</b> ไม่มี polychromasia เพราะ <b>reticulocyte ต่ำ</b> ซึ่งบอกว่าสร้างไม่ได้ ไม่ใช่แตก เม็ดเลือดขาวลดเพราะ neutrophil อายุสั้นหายไปก่อน lymphocyte ที่อายุยืนจึงดูเด่น (<b>relative lymphocytosis</b>) platelet 0–2/OF ประมาณไม่ถึง 40,000/µL จึงเกิด petechiae ภาพนี้แยกจาก leukemia ที่ซ่อนอยู่ไม่ได้เด็ดขาด จึงต้องทำ bone marrow · ไฟล์จด <b>\"Bone marrow study, Reticulocyte count, Flow cytometry\"</b>",
+  "wrong": [
+   "<b>Acute leukemia</b> ซีดและเลือดออกเหมือนกัน แต่สเมียร์มักพบ blast — จะถูกถ้าเป็นชาย 25 ปี ไข้ เหงือกบวม WBC 60,000 เห็น <b>เซลล์ตัวใหญ่ nucleolus ชัด มี Auer rod</b>",
+   "<b>Myelophthisis</b> ไขกระดูกถูกเบียดจึงบีบเซลล์อ่อนออกมา ไม่ใช่เซลล์ปกติล้วน — จะถูกถ้าเป็นหญิงมะเร็งเต้านม ปวดหลัง สเมียร์มี <b>teardrop, nucleated RBC, myelocyte</b>",
+   "<b>Megaloblastic anemia</b> ทำให้ pancytopenia ได้ แต่ RBC ใหญ่และ neutrophil หลาย lobe — จะถูกถ้าเป็นชายกินมังสวิรัติเคร่ง ลิ้นเลี่ยน ชาเท้า <b>MCV 125 hypersegmented neutrophil</b>",
+   "<b>ITP</b> มี petechiae เหมือนกัน แต่ลดเฉพาะ platelet — จะถูกถ้าเป็นหญิง 28 ปี จ้ำเลือด 1 สัปดาห์ <b>Hb และ WBC ปกติ</b> สเมียร์มี large platelet"
+  ],
+  "trap": "บรรยายแค่ RBC แล้วข้าม WBC กับ platelet หรือลืมเขียน <b>\"no polychromasia\" และ \"no blast seen\"</b> ซึ่งเป็นสิ่งที่ตัดโรคอื่น — เขียนสามบรรทัด RBC / WBC / Plt ทุกครั้ง โดยใส่ <b>จำนวน ชนิด รูปร่าง</b> ให้ครบ",
+  "summary": [
+   "แกน: pancytopenia + เซลล์หน้าตาปกติ + ไม่มี polychromasia = <b>aplastic anemia จนกว่าไขกระดูกจะบอกอย่างอื่น</b>",
+   "สร้างไม่พอ: AA, MDS, leukemia, myelophthisis, megaloblastic · ทำลายหรือกัก: <b>hypersplenism, SLE, PNH</b>",
+   "Platelet: 1 ตัว/OF ≈ <b>10,000–20,000/µL</b> · ปกติราว 8–20/OF",
+   "ไขกระดูก AA: <b>hypocellular &lt; 25%</b> ไขมันแทนที่ ไม่มี blast ไม่มี fibrosis",
+   "Severe AA: ≥ 2 ใน <b>ANC &lt; 500, platelet &lt; 20,000, reticulocyte ต่ำมาก</b>",
+   "สาเหตุ: ส่วนใหญ่ immune · <b>ยา chloramphenicol, benzene, ไวรัสตับอักเสบ, HIV</b>",
+   "รักษา severe: อายุน้อยมีพี่น้อง HLA ตรง → <b>HSCT</b> · ไม่มี → ATG + cyclosporine + eltrombopag"
+  ],
+  "mnemonic": "<b>\"แห้งสามสาย เซลล์สวย ไม่มีตัวอ่อน\"</b> = aplastic anemia",
+  "guide": "British Society for Haematology guideline: adult aplastic anaemia (2024); Harrison 21st ed. 2022",
+  "opinion": "เห็นด้วยกับคีย์ aplastic anemia อันดับแรก <b>ความมั่นใจสูง</b> ไฟล์ <b>ไม่มีรูปสเมียร์ของโจทย์</b> และ DIC กับ hypersplenism ในรายการเข้ากันน้อย เลือกตอบ <b>aplastic anemia, acute leukemia, MDS</b> ปลอดภัยกว่า · รายการตรวจเสริม Claude เติม",
+  "variants": [
+   "AA ไข้ 38.9°C ANC 150 → <b>febrile neutropenia</b> ให้ piperacillin-tazobactam หรือ cefepime ทันที",
+   "AA รอปลูกถ่ายไขกระดูก ต้องให้เลือด → <b>irradiated leukoreduced</b> ไม่รับเลือดจากญาติ",
+   "Pancytopenia ปัสสาวะดำตอนเช้า → <b>PNH</b> ส่ง flow cytometry CD55/CD59/FLAER",
+   "Pancytopenia ม้ามโตมาก ตับแข็ง → <b>hypersplenism</b> ยืนยันด้วยไขกระดูกและ ultrasound"
+  ]
+ },
+ "SI132|Ro405–406|A2": {
+  "interp": "สถานีซักประวัติชาย 58 ปีเจ็บหน้าอก ไฟล์ให้แยกตามระบบ <b>CVS RS GI MSK</b> แล้วเจาะ typical angina คะแนนเริ่มตั้งแต่ <b>แนะนำตัวและยืนยันชื่อผู้ป่วย</b> ไปจบที่คำตอบ CCS / chronic stable angina",
+  "why": "คราบไขมันที่คงตัวทำให้หลอดเลือดหัวใจตีบตายตัว ขณะพักเลือดยังพอ แต่เมื่อเดินขึ้นบันไดกล้ามเนื้อต้องการออกซิเจนเพิ่ม จึงแน่นหน้าอก <b>ที่ระดับแรงเดิมทุกครั้ง และหายใน 3–5 นาทีเมื่อพัก</b> ครบสามข้อของ <b>typical angina</b> คือตำแหน่งหลังกระดูกอก ออกแรงกระตุ้น พักหรืออม nitrate แล้วหาย ความคงที่ตลอด 2 เดือนบอกว่าคราบยังไม่แตก จึงเป็น CCS ไม่ใช่ ACS คำถามระบบอื่นมีไว้ตัดสิ่งที่ฆ่าเร็วคือ dissection, PE, pneumothorax และ <b>ปัจจัยเสี่ยง HT ไขมัน บุหรี่ พ่อเสียตอน 55</b> ช่วยหนุน · ไฟล์จด <b>\"CCS / Chronic stable angina\"</b>",
+  "wrong": [
+   "<b>Unstable angina/NSTEMI</b> เจ็บแบบเดียวกันแต่เปลี่ยนไปจากเดิม — จะถูกถ้าเป็นชาย 58 ปี เจ็บ <b>ขณะพักนานเกิน 20 นาที</b> หรือถี่และเกิดด้วยแรงน้อยลงใน 2 สัปดาห์ ต้องรับไว้และตรวจ troponin",
+   "<b>GERD</b> แสบกลางอกได้เหมือนกัน แต่สัมพันธ์กับอาหารและท่านอน — จะถูกถ้าเป็นหญิง 40 ปี <b>แสบร้อนขึ้นคอหลังมื้อดึก</b> เรอเปรี้ยว เดินขึ้นบันไดไม่เจ็บ และดีขึ้นด้วย PPI",
+   "<b>Aortic dissection</b> เจ็บฉีกขาดรุนแรงสุดตั้งแต่วินาทีแรก ร้าวทะลุหลัง — จะถูกถ้าเป็นชาย HT คุมไม่ได้ <b>BP สองแขนต่างกันเกิน 20 mmHg</b> และ mediastinum กว้าง",
+   "<b>ข้ามการแนะนำตัวและยืนยันชื่อ</b> แล้วถามเรื่องเจ็บทันที เสียคะแนนที่ไฟล์ย้ำไว้เป็นข้อแรก — ที่ถูกคือ <b>แนะนำตัว ถามชื่อ-นามสกุล ขออนุญาตซัก</b> แล้วเปิดด้วยคำถามปลายเปิด"
+  ],
+  "trap": "ได้ประวัติ angina ชัดแล้วรีบตอบ จนไม่ได้ถามว่า <b>ช่วงนี้ถี่ขึ้น นานขึ้น หรือเจ็บตอนพักไหม</b> — คำถามนี้คือตัวแยก CCS กับ ACS และต้องตอบชื่อเต็ม <b>chronic coronary syndrome</b> ไม่ใช่แค่ \"โรคหัวใจ\"",
+  "summary": [
+   "แกน: เจ็บอก → ตัดโรคฆ่าเร็ว → นับ <b>typical angina 3 ข้อ</b> → ถามว่าคงที่หรือแย่ลง",
+   "3 ข้อ: <b>แน่นหลังกระดูกอก · ออกแรงหรือเครียดกระตุ้น · หายเมื่อพัก/nitrate</b> (2 = atypical, 0–1 = non-anginal)",
+   "โรคฆ่าเร็ว: ACS, <b>aortic dissection</b>, PE, tension pneumothorax, esophageal rupture",
+   "CCS class: I ออกแรงหนัก · II เดินเร็วหรือขึ้นเกิน 1 ชั้น · III ขึ้น 1 ชั้น · <b>IV ขณะพัก</b>",
+   "ตรวจ: EKG ขณะพัก, lipid, HbA1c, echo แล้ว <b>CCTA หรือ stress imaging</b> ตามความน่าจะเป็น",
+   "ยาลดเหตุการณ์: <b>aspirin + statin เข้มข้น</b> เป้า LDL &lt; 55 mg/dL คุมความดัน เลิกบุหรี่",
+   "ยาลดอาการ: <b>beta-blocker หรือ CCB</b> และ nitrate อมใต้ลิ้นเมื่อเจ็บ ห้ามคู่กับ sildenafil"
+  ],
+  "mnemonic": "<b>\"หลังอก–ออกแรง–พักหาย\"</b> ครบสาม = typical angina",
+  "guide": "ESC Guidelines for the management of chronic coronary syndromes (2024); Harrison 21st ed. 2022",
+  "opinion": "เห็นด้วยกับคีย์ CCS / chronic stable angina <b>ความมั่นใจสูง</b> ไฟล์มีแค่หัวข้อและคำแนะนำ อายุและบทผู้ป่วย <b>Claude แต่ง</b> · ESC 2024 ให้น้ำหนักคำว่า typical/atypical น้อยลง แต่การซักครบสามข้อยังใช้ตอบสอบได้",
+  "variants": [
+   "ชาย 60 ปี เจ็บอก 40 นาที เหงื่อแตก → <b>EKG ภายใน 10 นาที</b> หา STEMI",
+   "หญิง 45 ปี เจ็บแปลบเวลานอนราบ ดีขึ้นเมื่อโน้มตัว → <b>acute pericarditis</b> ดู diffuse ST elevation",
+   "เจ็บอกตอนเช้ามืดขณะพัก ST ยกชั่วคราว → <b>vasospastic angina</b> ให้ CCB เลี่ยง beta-blocker",
+   "กดกระดูกอ่อนซี่โครงแล้วเจ็บเหมือนเดิม → <b>costochondritis</b> ให้ยาแก้ปวดและอธิบายให้มั่นใจ"
+  ]
+ },
+ "SI132|Ro405–406|A3": {
+  "interp": "สถานีตรวจร่างกายชาย 55 ปีบ้านหมุนและเซซ้าย ไฟล์ให้ตรวจ <b>cerebellar function 7 อย่างทั้งสองข้าง</b> แล้วบอกผลว่า <b>left cerebellar ataxia</b> คะแนนรวมถึงการพยุงกันล้มและบอกอาจารย์ว่าตรวจหาอะไร",
+  "why": "cerebellum ซีกซ้ายคุมแขนขาซ้าย เพราะทางเดินประสาท <b>ไขว้สองครั้ง</b> (ออกไขว้ที่ midbrain แล้ว corticospinal tract ไขว้กลับที่ medulla) รอยโรคจึงให้อาการ <b>ข้างเดียวกัน (ipsilateral)</b> เมื่อ cerebellum ปรับจังหวะและระยะไม่ได้ มือจะเลยเป้าหมาย สั่นเมื่อใกล้ถึง สลับคว่ำหงายมือไม่เป็นจังหวะ กล้ามเนื้ออ่อนตัว และเดินฐานกว้างเอนไปข้างที่เสีย <b>กำลังกล้ามเนื้อปกติ</b> จึงไม่ใช่ hemiparesis และการเซตั้งแต่ลืมตาแยกจาก sensory ataxia การเทียบสองข้างทำให้รู้ว่าผิดปกติข้างเดียว · ไฟล์จด <b>\"Lt. cerebellar ataxia\"</b> และย้ำ \"อย่าลืมตรวจ 2 ข้างเสมอ\"",
+  "wrong": [
+   "<b>Vestibular neuritis</b> บ้านหมุนและเซเหมือนกัน แต่ไม่มี dysmetria และ head impulse ผิดปกติ — จะถูกถ้าเป็นหญิง 35 ปี เวียนหัวต่อเนื่องหลังเป็นหวัด <b>nystagmus ทิศเดียว</b> finger-to-nose ปกติ ยังเดินเองได้",
+   "<b>Sensory ataxia</b> เดินเซจาก proprioception เสีย ลืมตาแล้วดีขึ้น — จะถูกถ้าเป็นชายขาด B12 เดินกระแทกเท้า <b>Romberg บวกเมื่อหลับตา</b> และ vibration ที่นิ้วเท้าหาย",
+   "<b>ตรวจเฉพาะข้างซ้าย</b> เพราะเห็นว่าเซซ้าย ทำให้บอกไม่ได้ว่าอีกข้างปกติ — ที่ถูกคือทำ finger-to-nose, heel-to-shin และ alternating movement <b>ทั้งสองข้างแล้วพูดเปรียบเทียบ</b>",
+   "<b>ให้เดิน tandem โดยยืนห่าง</b> ผู้ป่วยเสี่ยงล้มและเสียคะแนนความปลอดภัย — ที่ถูกคือ <b>ยืนชิดข้างที่เซ กางแขนพร้อมรับ</b> และบอกผู้ป่วยก่อนว่าจะประคอง"
+  ],
+  "trap": "ตรวจครบแต่สรุปรอยโรคเป็น <b>ซีกขวา</b> เพราะเผลอใช้กฎของ cerebrum — จำว่า cerebellum ให้อาการข้างเดียวกัน แล้วบอกต่อว่าในคนที่เป็นเฉียบพลันต้องทำ <b>CT/MRI brain ด่วน</b> หาเลือดออกหรือขาดเลือด",
+  "summary": [
+   "แกน: cerebellar sign ข้างไหน รอยโรค <b>ข้างนั้น</b> ตรวจสองข้างทุกท่า",
+   "7 ท่า: <b>nystagmus · tone · finger-nose/heel-shin · alternating movement · gait/tandem · overshooting · dysarthria</b>",
+   "Hemisphere → แขนขาข้างเดียวกันเสีย · <b>vermis → ลำตัวเซ</b> นั่งไม่ตรงโดยแขนขาดี",
+   "HINTS ชี้ central: head impulse <b>ปกติ</b>, nystagmus เปลี่ยนทิศ, <b>skew deviation</b>",
+   "Lateral medullary (PICA): vertigo, Horner, กลืนลำบาก, <b>ชาหน้าข้างเดียวกับตัวอีกข้าง</b>",
+   "สาเหตุ: stroke, <b>alcohol, phenytoin</b>, เนื้องอก, MS, hypothyroidism, paraneoplastic",
+   "Cerebellar hemorrhage <b>&gt; 3 cm หรือกด brainstem</b> → ปรึกษาศัลยกรรมประสาทผ่าตัดด่วน"
+  ],
+  "mnemonic": "<b>DANISH</b>: Dysdiadochokinesia · Ataxia · Nystagmus · Intention tremor · Slurred speech · Hypotonia",
+  "guide": "Bates' Guide to Physical Examination 13th ed. (2021); Harrison 21st ed. 2022 บท Ataxic Disorders",
+  "opinion": "เห็นด้วยกับคีย์ left cerebellar ataxia และรายการตรวจ 7 อย่าง <b>ความมั่นใจสูง</b> ส่วนอายุ เพศ และ <b>ผลตรวจในบท Claude แต่ง</b> โจทย์ไม่ได้บอกตรง ๆ ว่าให้ตรวจ cerebellum จึงควรพูดเหตุผลก่อนเริ่มว่าเลือกตรวจเพราะเซและบ้านหมุน",
+  "variants": [
+   "บ้านหมุน 20 วินาทีเวลาพลิกตัว ตรวจ cerebellum ปกติ → <b>BPPV</b> ทำ Dix-Hallpike แล้ว Epley",
+   "ดื่มเหล้านาน สับสน ตากลอกไม่สุด เดินเซ → <b>Wernicke</b> ให้ thiamine IV ก่อน glucose",
+   "เซซ้ายเฉียบพลัน 2 ชั่วโมง → <b>stroke fast track</b> CT และ CTA ทันที",
+   "หญิง 30 ปี เซ เป็น ๆ หาย ๆ เคยตามัวข้างเดียว → <b>MRI หา multiple sclerosis</b> และเจาะ CSF"
+  ]
+ },
+ "SI132|Ro405–406|A4": {
+  "interp": "สถานีซักประวัติชาย 45 ปีไข้และไอ 1 เดือน ต้องซักกว้างแบบ prolonged fever ก่อน แล้วเจาะ <b>น้ำหนักลดและประวัติสัมผัส TB</b> คำตอบต้องระบุอวัยวะเป็น <b>pulmonary tuberculosis</b> ไม่ใช่ TB เฉย ๆ",
+  "why": "เชื้อวัณโรคแบ่งตัวช้าราว 20 ชั่วโมงต่อรอบ และร่างกายคุมด้วย granuloma อาการจึงคืบคลานเป็นสัปดาห์ถึงเดือน cytokine เช่น <b>TNF</b> ทำให้ไข้ต่ำตอนเย็น เหงื่อกลางคืน เบื่ออาหาร และน้ำหนักลด เมื่อ granuloma เน่าทะลุหลอดลมก็ไอมีเสมหะและ <b>ไอปนเลือด</b> ไข้เกิน 3 สัปดาห์มีสามกลุ่มใหญ่คือ infection, autoimmune, malignancy จึงต้องถามผื่น ปวดข้อ ต่อมน้ำเหลืองด้วย ส่วน <b>ประวัติคนในบ้านเป็นวัณโรคปีที่แล้ว</b> เพิ่มโอกาสอย่างมาก เพราะความเสี่ยงป่วยสูงสุดใน 2 ปีแรกหลังรับเชื้อ · ไฟล์ย้ำ <b>\"Pulmonary TB (ตอบ TB อย่างเดียวไม่ได้นะ)\"</b>",
+  "wrong": [
+   "ตอบแค่ <b>\"TB\"</b> ขาดตำแหน่งโรค เพราะวัณโรคเป็นได้ทั้งต่อมน้ำเหลือง เยื่อหุ้มปอด เยื่อหุ้มสมอง และกระดูก — ที่ถูกคือเขียน <b>pulmonary tuberculosis</b> ซึ่งบอกด้วยว่าแพร่เชื้อทางอากาศได้",
+   "<b>Lung cancer</b> ไอเรื้อรัง ไอเป็นเลือด น้ำหนักลดเหมือนกัน แต่มักไม่มีไข้กลางคืน — จะถูกถ้าเป็นชาย 65 ปี สูบ 50 pack-year <b>เสียงแหบ นิ้วปุ้ม</b> ก้อนที่ขั้วปอด",
+   "<b>Melioidosis</b> เลียนวัณโรคปอดได้มากในไทย — จะถูกถ้าเป็นชาวนาเบาหวานจากอีสาน ไข้ 3 สัปดาห์ ฝีในตับและม้าม <b>hemoculture ขึ้น B. pseudomallei</b> และเสมหะ AFB ลบซ้ำ",
+   "<b>Community-acquired pneumonia</b> ไข้ไอเหมือนกันแต่มาเร็วเป็นวัน — จะถูกถ้าเป็นชาย 45 ปี ไข้สูงหนาวสั่น <b>4 วัน</b> เสมหะสีสนิม และดีขึ้นใน 3 วันหลังได้ ceftriaxone"
+  ],
+  "trap": "เจาะ TB เร็วเกินจนไม่ได้ถามกลุ่มอื่นและ <b>ปัจจัยเสี่ยง HIV เบาหวาน steroid</b> — ให้ถามกว้างหนึ่งรอบสั้น ๆ ก่อน แล้วค่อยถาม contact โดยถามด้วยว่า <b>คนนั้นรักษาครบหรือดื้อยาไหม</b>",
+  "summary": [
+   "แกน: ไข้ + ไอเกิน 2–3 สัปดาห์ในไทย = <b>pulmonary TB จนกว่าจะพิสูจน์ว่าไม่ใช่</b>",
+   "ไข้นาน: <b>infection · autoimmune · malignancy</b> และอื่น ๆ เช่น ยา DVT แต่ละกลุ่มใกล้เคียงกันราวหนึ่งในสาม",
+   "อาการ TB: ไอ ไข้ต่ำเย็น <b>เหงื่อกลางคืน น้ำหนักลด ไอเป็นเลือด</b> + contact ถามปริมาณเลือดด้วย",
+   "เสี่ยง: <b>HIV</b>, เบาหวาน, CKD, steroid/anti-TNF, silicosis, สูบบุหรี่, เรือนจำ",
+   "ตรวจ: CXR, sputum AFB 2–3 ครั้ง, <b>Xpert MTB/RIF</b>, culture + ความไวยา และ HIV ทุกราย",
+   "สูตรมาตรฐานไวต่อยา: <b>2HRZE/4HR</b> ตรวจ LFT และถามตามัวจาก ethambutol",
+   "แยกห้องอากาศ ใส่ surgical mask <b>ตรวจผู้สัมผัสร่วมบ้าน</b> และแจ้งโรค ตามระบบเฝ้าระวัง"
+  ],
+  "mnemonic": "<b>\"ไอ ไข้ เหงื่อ ผอม เลือด บ้านเดียวกัน\"</b> แล้วเขียน <b>Pulmonary</b> นำหน้า TB",
+  "guide": "WHO consolidated guidelines on tuberculosis, Module 4 (2022); แนวทางการควบคุมวัณโรคประเทศไทย พ.ศ. 2564; Harrison 21st ed. 2022",
+  "opinion": "เห็นด้วยกับคีย์ pulmonary TB <b>ความมั่นใจสูง</b> และคำเตือนในไฟล์ว่าตอบ TB อย่างเดียวไม่ได้นั้นถูกต้อง ส่วนอายุ บทผู้ป่วย และ <b>รายการโรคแยก Claude เติม</b> ตอนสอบให้ซักกว้างก่อนแล้วจึงเจาะ TB",
+  "variants": [
+   "Xpert พบ MTB และ rifampicin resistance → <b>MDR/RR-TB</b> ส่งต่อใช้สูตร BPaLM",
+   "กิน HRZE 3 สัปดาห์ ตาเหลือง ALT 400 → <b>หยุดยาทั้งหมด</b> แล้วเริ่มกลับทีละตัว เมื่อค่าลง",
+   "HIV CD4 60 พบ TB ปอด → <b>ยา TB ก่อน แล้ว ART ภายใน 2 สัปดาห์</b>",
+   "ไข้ 1 เดือน มี murmur ใหม่ จุดเลือดที่เล็บ → <b>infective endocarditis</b> hemoculture 3 ชุด และ echo"
+  ]
+ }
+}

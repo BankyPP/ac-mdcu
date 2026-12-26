@@ -1,0 +1,176 @@
+{
+ "SI128|Ro409–412|26": {
+  "interp": "สถานีตรวจร่างกายคนเบาหวานแบบเจาะจง ผลคือ<b>อ้วน BMI 33.8 มี acanthosis nigricans</b> เท้าและตาปกติ คะแนนอยู่ที่ตรวจครบ BMI, BP, ตา, bruit, <b>เท้า + monofilament</b> แล้วสรุปเป็น T2DM with obesity",
+  "why": "การตรวจคนเบาหวานตอบสองคำถาม คือเป็นชนิดไหน และมีภาวะแทรกซ้อนหรือยัง คำถามแรกดูจาก<b>ความอ้วนและ acanthosis nigricans</b> ซึ่งเกิดจาก insulin สูงไปกระตุ้น IGF-1 receptor ที่ผิวหนัง จึงชี้ insulin resistance = type 2 คำถามที่สองแบ่งเป็นหลอดเลือดเล็กกับใหญ่ fundus และ <b>10-g monofilament</b> หา retinopathy กับ loss of protective sensation ส่วน carotid bruit และชีพจรเท้าหาหลอดเลือดใหญ่ตีบ เท้าที่ไม่รู้สึกแต่ชีพจรดีเกิดแผลที่จุดรับน้ำหนักได้เงียบ ๆ จึงต้องตรวจทุกปี · ผู้จดสรุปว่า <b>\"T2DM with obesity\"</b>",
+  "wrong": [
+   "<b>กด monofilament บน callus</b> หรือให้ผู้ป่วยมองเท้า ทำให้ผลผิด — ที่ถูกคือให้หลับตา กดตั้งฉากจนเส้น<b>งอเป็นรูป C ราว 1–2 วินาที</b> เลี่ยง callus และแผล แล้วสลับกดหลอก",
+   "<b>ใช้เกณฑ์ BMI ตะวันตก</b> แล้วเรียก BMI 27 ว่า overweight — ที่ถูกคือใช้เกณฑ์เอเชีย <b>≥ 25 = obesity, ≥ 30 = obesity class II</b> พร้อมวัดรอบเอว (ชาย ≥ 90, หญิง ≥ 80 cm)",
+   "<b>ดูเท้าทั้งที่ใส่ถุงเท้าหรือดูแค่หลังเท้า</b> พลาดแผลที่ฝ่าเท้าและซอกนิ้ว — ที่ถูกคือถอดทั้งสองข้าง ดูฝ่าเท้า ส้น <b>ซอกนิ้ว เล็บ และรองเท้า</b> ที่ใส่มา แล้วคลำ dorsalis pedis กับ posterior tibial",
+   "ข้าม <b>fundoscopy</b> เพราะคิดว่าเป็นงานของจักษุแพทย์ — ที่ถูกคือพูดว่าจะตรวจ <b>visual acuity และส่องตา</b> ผู้คุมจึงจะบอกผล แล้วเสนอส่งตรวจจอตาตั้งแต่วันที่วินิจฉัย T2DM"
+  ],
+  "trap": "ตรวจ monofilament อย่างเดียวแล้วสรุปว่าไม่มี neuropathy — ADA ให้ทำ<b>คู่กับอีกหนึ่งการทดสอบ</b> เช่น vibration 128 Hz, pinprick หรือ ankle reflex และอย่าลืม<b>postural BP กับจุดฉีด insulin</b>",
+  "summary": [
+   "ลำดับ: <b>BP → BMI/รอบเอว → ผิวหนัง → ตา → CVS/bruit → เท้า</b> → สรุปชนิดและภาวะแทรกซ้อน",
+   "Acanthosis nigricans ที่คอ รักแร้ = <b>insulin resistance</b> · ขึ้นเร็วมากในคนผอมให้คิด gastric cancer",
+   "เท้าเสี่ยง: ไม่รู้สึก monofilament, ชีพจรหาย, deformity, <b>เคยมีแผลหรือตัดนิ้ว</b> → นัดถี่ขึ้น",
+   "Charcot foot: <b>เท้าอุ่น แดง บวม ไม่เจ็บมาก</b> อุ้งเท้ายุบ ต้องงดลงน้ำหนักทันที",
+   "PAD: ขนร่วง ผิวมัน เย็น capillary refill ช้า → ส่ง <b>ABI</b> (ค่าสูงปลอมจาก medial calcification ใช้ TBI)",
+   "คัดกรองต่อปี: <b>จอตา, UACR + eGFR, เท้า</b>, lipid · HbA1c ทุก 3–6 เดือน",
+   "แผนของ T2DM ที่อ้วน: ลดน้ำหนัก, metformin และพิจารณา <b>GLP-1 RA หรือ SGLT2 inhibitor</b> · BP เป้า &lt; 130/80"
+  ],
+  "mnemonic": "<b>\"ดัน–ดัชนี–ดำที่คอ–ดวงตา–เดินเท้า\"</b>: BP, BMI, acanthosis, fundus, foot exam",
+  "guide": "ADA Standards of Care in Diabetes 2025; แนวทางเวชปฏิบัติสำหรับโรคเบาหวาน สมาคมโรคเบาหวานแห่งประเทศไทย 2566",
+  "opinion": "<b>เห็นด้วยกับรายการตรวจและ Dx ในไฟล์ ความมั่นใจสูง</b> ผลตรวจใน sp Claude แต่ง · ใช้เกณฑ์ BMI เอเชีย ตรวจเท้าให้ครบผิว ชีพจร ประสาท และเติม <b>postural BP กับ lipohypertrophy</b> ที่คนมักลืม",
+  "variants": [
+   "เท้าซ้ายอุ่นบวมแดง ไม่เจ็บ ไม่มีแผล ฟิล์มเห็นกระดูกกลางเท้าหัก → <b>acute Charcot foot</b> ใส่ total contact cast",
+   "ลุกยืน BP ลดจาก 140 เป็น 105 HR ไม่เพิ่ม → <b>cardiovascular autonomic neuropathy</b>",
+   "หน้ากลม striae ม่วงกว้าง ต้นขาอ่อนแรง น้ำตาลสูง → <b>Cushing syndrome</b> ส่ง 1-mg DST",
+   "ส่องตาเห็น neovascularization ที่ disc → <b>proliferative DR</b> ส่งจักษุแพทย์ด่วน"
+  ]
+ },
+ "SI128|Ro409–412|27": {
+  "interp": "ค่าน้ำตาลสามตัวของชาย 28 ปี อยู่ช่วง <b>prediabetes ทั้งหมด</b> และ BP 150/96 ถามแปลผลกับวินิจฉัยรวม คะแนนส่วนที่สองอยู่ที่<b>โยง HT อายุน้อยไปหา secondary cause</b> ไม่ใช่แค่บอกว่าเสี่ยงเบาหวาน",
+  "why": "FPG 112 อยู่ในช่วง 100–125 = <b>IFG</b> สะท้อนตับดื้อ insulin ส่วน 2-h OGTT 165 อยู่ในช่วง 140–199 = <b>IGT</b> สะท้อนกล้ามเนื้อดื้อ insulin และ HbA1c 6.1% ยืนยันแนวเดียวกัน ไม่มีค่าใดถึงเกณฑ์เบาหวาน เมื่อความดันสูงในอายุ 28 ปีมาพร้อมน้ำตาลผิดปกติ ต้องหาฮอร์โมนตัวเดียวที่ทำได้ทั้งสองอย่าง <b>cortisol</b> เพิ่ม gluconeogenesis <b>aldosterone</b> ทำให้ K ต่ำจึงหลั่ง insulin ลดลง และ catecholamine กดการหลั่ง insulin จึงต้องดู K ก่อนเสมอ · ไฟล์มีแค่หัวข้อ <b>\"pre diabetics HT in the young\"</b> ไม่มีเฉลย",
+  "wrong": [
+   "<b>Type 2 diabetes</b> เป็นคำตอบที่เกินข้อมูล เพราะต้องถึง FPG ≥ 126, 2-h ≥ 200 หรือ HbA1c ≥ 6.5% — จะถูกถ้าเป็นคนที่ FPG 132 กับ <b>HbA1c 6.8% ในวันเดียวกัน</b> ซึ่งยืนยันได้เลย",
+   "<b>Essential hypertension</b> แล้วเริ่มยาโดยไม่ตรวจต่อ พลาดโรคที่รักษาหายได้ — จะถูกถ้าเป็นคนอายุ 50 ปี อ้วน พ่อแม่ความดันสูง <b>K, creatinine และ UA ปกติ</b> และ ARR ปกติ",
+   "<b>Pheochromocytoma</b> ทำให้ทั้ง BP และน้ำตาลสูงได้ แต่ควรมีอาการเป็นพัก ๆ — จะถูกถ้าเป็นคนที่<b>ปวดศีรษะ ใจสั่น เหงื่อแตกพร้อมกัน</b> และ plasma metanephrines สูงเกิน 3 เท่า",
+   "ตอบ <b>metabolic syndrome</b> ทันทีจาก BP กับน้ำตาล ซึ่งได้แค่ 2 ข้อ — จะถูกถ้าเป็นคนที่<b>รอบเอว 98 cm และ TG 210</b> ร่วมด้วย เพราะเกณฑ์ต้องครบอย่างน้อย 3 ใน 5"
+  ],
+  "trap": "แปล FPG ตัวเดียวแล้วหยุด — ต้องเขียนชื่อครบ <b>IFG + IGT + HbA1c ในช่วง prediabetes</b> จากนั้นเขียน <b>HT in the young</b> เป็นวินิจฉัยแยกอีกบรรทัด พร้อมรายการหา secondary cause",
+  "summary": [
+   "Prediabetes: <b>FPG 100–125, 2-h OGTT 140–199, HbA1c 5.7–6.4%</b> เข้าข้อเดียวก็พอ",
+   "Diabetes: FPG ≥ 126, 2-h ≥ 200, HbA1c ≥ 6.5% ต้องได้ <b>2 ค่าหรือ 2 ครั้ง</b> ถ้าไม่มีอาการ",
+   "คิด secondary HT: <b>อายุ &lt; 30 ปี</b>, ดื้อยา ≥ 3 ตัว, ขึ้นฉับพลัน, K ต่ำ, มี adrenal mass",
+   "Cushing: striae ม่วง อ้วนกลางตัว <b>proximal weakness</b> → 1-mg DST, late-night salivary cortisol หรือ UFC",
+   "Primary aldosteronism: K ต่ำหรือปกติ → <b>aldosterone/renin ratio</b> · แนวทางใหม่ให้คัดกรองกว้างขึ้น",
+   "ตรวจพื้นฐาน: <b>K, creatinine, UA, UACR, lipid, TSH, EKG</b> · คลำชีพจรขาและฟัง renal bruit",
+   "Prediabetes: ลดน้ำหนัก 7% + ออกกำลังกาย 150 นาที/สัปดาห์ <b>ลดเบาหวานราว 58%</b> ตรวจซ้ำทุกปี"
+  ],
+  "mnemonic": "<b>\"100–140–5.7 = pre · 126–200–6.5 = DM\"</b> · อายุน้อยดันสูงให้ดู K ก่อน",
+  "guide": "ADA Standards of Care in Diabetes 2025; ESH Guidelines for the Management of Arterial Hypertension 2023; Endocrine Society Guideline on Primary Aldosteronism 2025",
+  "opinion": "<b>ความมั่นใจปานกลาง</b> เพราะ<b>⚠ ไฟล์ไม่มีตัวเลขและไม่มีเฉลย</b> ค่าทั้งหมด Claude แต่งตามหัวข้อ prediabetes + HT in the young · ถ้าตัวเลขในห้องสอบถึงเกณฑ์เบาหวานให้ตอบ diabetes แทน แต่ยังต้องโยง <b>secondary HT</b> เหมือนเดิม",
+  "variants": [
+   "หญิง 27 ปี BP 170/100 K 2.8 ไม่ได้กินยาขับปัสสาวะ → <b>primary aldosteronism</b> ส่ง ARR",
+   "ชาย 35 ปี อ้วน คอใหญ่ กรนดัง ง่วงกลางวัน BP คุมไม่ได้ → <b>OSA</b> ส่ง sleep study",
+   "ชาย 19 ปี BP แขน 170/90 ขา 110/70 ชีพจรขาช้า → <b>coarctation of the aorta</b>",
+   "HbA1c 5.4% แต่ FPG 130 สองครั้ง เป็น HbE → <b>diabetes</b> ใช้ค่าน้ำตาลแทน HbA1c"
+  ]
+ },
+ "SI128|Ro409–412|28": {
+  "interp": "ปวดใต้ชายโครงขวาหลังอาหารมัน มีไข้ ตรวจได้ <b>RUQ guarding + Murphy sign positive</b> = acute cholecystitis คะแนนอยู่ที่ตรวจท้องครบลำดับ <b>คลำม้ามสองท่า</b> และทำ Murphy ให้ถูกวิธี ก่อนลงวินิจฉัย",
+  "why": "นิ่วอุด <b>cystic duct</b> ค้างนานทำให้ถุงน้ำดีโป่งและอักเสบจนเยื่อบุช่องท้องข้างเคียงระคาย เมื่อหายใจเข้า กะบังลมดันถุงน้ำดีลงมาชนนิ้วที่กดไว้ ผู้ป่วยจึง<b>หยุดหายใจกลางคัน</b> นี่คือ Murphy sign ถ้าทำข้างซ้ายแล้วไม่เจ็บจึงนับว่าบวก ปวดนานเกิน 6 ชั่วโมงร่วมกับไข้แยกจาก biliary colic และการไม่เหลืองทำให้ cholangitis เป็นไปได้น้อย ม้ามต้องคลำ<b>ทั้งท่านอนหงายและตะแคงขวา</b> เพราะแรงโน้มถ่วงดึงม้ามที่โตน้อยลงมาหามือ · ไฟล์เขียน <b>\"Murphy positive · acute cholecystitis\"</b>",
+  "wrong": [
+   "<b>Acute cholangitis</b> ไข้และปวด RUQ เหมือนกัน แต่ต้องมีการอุดตันของท่อน้ำดีใหญ่ — จะถูกถ้าเป็นคนที่<b>ตัวเหลือง หนาวสั่น</b> bilirubin 6 และ CBD ขยาย ซึ่งต้องทำ ERCP ระบายน้ำดี",
+   "<b>Biliary colic</b> ปวดที่เดิมหลังอาหารมันเหมือนกัน แต่หายเองใน 6 ชั่วโมง — จะถูกถ้าเป็นคนที่ปวดเป็นพัก ๆ <b>ไม่มีไข้ Murphy ลบ</b> WBC ปกติ และ U/S เห็นแค่นิ่ว",
+   "<b>Liver abscess</b> ไข้และเจ็บเมื่อทุบชายโครงขวาได้ แต่มักคลำตับโตและไข้เป็นสัปดาห์ — จะถูกถ้าเป็นคนเบาหวาน ไข้หนาวสั่น 10 วัน <b>ตับโตกดเจ็บระหว่างซี่โครง</b> และ U/S เห็นโพรงหนอง",
+   "<b>คลำม้ามเฉพาะท่านอนหงาย</b> หรือเริ่มคลำที่จุดปวดก่อน เสียคะแนนและทำให้ท้องเกร็ง — ที่ถูกคือเริ่มจาก <b>LLQ หรือจุดไม่ปวด</b> แล้วคลำม้ามจาก RLQ เฉียงขึ้น ทำซ้ำตอนตะแคงขวา"
+  ],
+  "trap": "กดใต้ชายโครงขวาแล้วเจ็บก็บอก Murphy บวกเลย — ต้องเห็น<b>การหยุดหายใจเข้า</b> และ<b>ทำซ้ำข้างซ้ายแล้วไม่เป็น</b> และต้องรายงานเรื่องตาเหลืองกับคลำถุงน้ำดีได้หรือไม่",
+  "summary": [
+   "ลำดับตรวจท้อง: <b>ดู → ฟัง → เคาะ → คลำ</b> เริ่มจากจุดไม่ปวด มองสีหน้า",
+   "Murphy: ปลายนิ้วใต้ชายโครงขวาแนว MCL ให้หายใจเข้าลึก <b>หยุดกลางคัน = บวก</b> · ผู้สูงอายุอาจลบ",
+   "Acute cholecystitis: ปวด RUQ <b>เกิน 6 ชั่วโมง + ไข้ + WBC สูง</b> · อาจร้าวสะบักขวา",
+   "TG18: <b>local sign + systemic sign + imaging</b> ครบสามหมวด = definite diagnosis",
+   "U/S: นิ่ว, <b>ผนังหนา ≥ 4 mm</b>, pericholecystic fluid, sonographic Murphy · ไม่ชัดใช้ HIDA",
+   "รักษา: NPO, IV fluid, ยาแก้ปวด, antibiotic แล้ว <b>early laparoscopic cholecystectomy</b> โดยเร็วในรอบนอนนี้",
+   "ผ่าไม่ได้หรือช็อก (grade III): <b>gallbladder drainage</b> ร่วมกับดูแลใน ICU ก่อน"
+  ],
+  "mnemonic": "<b>\"มัน–ไข้–เมอร์ฟี = ถุงน้ำดี · เพิ่มเหลือง = ท่อน้ำดี\"</b>",
+  "guide": "Tokyo Guidelines 2018 (TG18); Bates' Guide to Physical Examination 13th ed. (2021) บท Abdomen",
+  "opinion": "<b>เห็นด้วยกับไฟล์ว่า acute cholecystitis ความมั่นใจสูง</b> แต่<b>ไม่แน่ใจคำว่า \"fit test\"</b> เราอ่านเป็น fist percussion ที่ชายโครงขวาซึ่งอาจผิด · อาการนำและ sp Claude แต่ง · รุ่นก่อนมีสถานีเดียวกันที่ให้แค่ Murphy บวก",
+  "variants": [
+   "ICU 3 สัปดาห์ ไข้ใหม่ ถุงน้ำดีโป่งไม่มีนิ่ว → <b>acalculous cholecystitis</b> ทำ percutaneous drainage",
+   "เหลืองไม่เจ็บ คลำถุงน้ำดีได้ น้ำหนักลด → <b>pancreatic head cancer</b> (Courvoisier sign)",
+   "ปวดลิ้นปี่ร้าวหลัง lipase 5 เท่า มีนิ่วถุงน้ำดี → <b>gallstone pancreatitis</b>",
+   "หญิง 24 ปี ปวด RUQ ตกขาว LFT ปกติ ไม่มีนิ่ว → <b>Fitz-Hugh–Curtis syndrome</b>"
+  ]
+ },
+ "SI128|Ro409–412|29": {
+  "interp": "EKG ของคนไตวายที่อ่อนแรง มี<b>T สูงแหลมฐานแคบ</b>กับ PR ยาวราว 240 ms ทุก beat = <b>hyperkalemia ร่วมกับ first-degree AV block</b> ถามอ่านแบบเป็นระบบและหาความผิดปกติต้นเหตุ",
+  "why": "K นอกเซลล์สูงทำให้ resting potential ของกล้ามเนื้อหัวใจใกล้ศูนย์ขึ้น ช่อง Na ส่วนหนึ่งจึงค้างในสภาพ inactivated การนำไฟฟ้าช้าลงจึงเห็น<b>PR ยาว P แบน และ QRS กว้าง</b> ส่วน K channel เปิดมากขึ้นทำให้ repolarization เร็ว T จึง<b>สูง แหลม ฐานแคบ</b> คนไตวายขับ K ไม่ได้จึงเป็นสาเหตุที่เข้ากันที่สุด เมื่อ EKG เปลี่ยนแล้วต้องให้ <b>calcium IV ก่อน</b>เพราะช่วยคืนส่วนต่างของ membrane ใน 1–3 นาที แม้ไม่ลดระดับ K · ผู้จดเขียนคำตอบไว้ในช่องโจทย์ว่า <b>\"first degree av block · prolong pR interval · tall t wave\"</b>",
+  "wrong": [
+   "<b>Hyperacute T wave ของ STEMI</b> สูงเหมือนกัน แต่ฐานกว้าง ไม่สมมาตร อยู่เฉพาะผนังเดียว — จะถูกถ้าเป็นชายเจ็บหน้าอก 30 นาที T สูง V2–V4 แล้ว<b>ST ยกตามมาใน EKG ซ้ำ</b>",
+   "<b>Second-degree AV block Mobitz I</b> มี PR ยาวเหมือนกันแต่ยาวขึ้นเรื่อย ๆ — จะถูกถ้าเป็นคนที่ PR ค่อย ๆ ยืดแล้ว<b>มี P ที่ไม่มี QRS ตาม</b> ส่วนฟิล์มนี้ P ทุกตัวมี QRS",
+   "<b>Hypokalemia</b> ทำให้อ่อนแรงเหมือนกันแต่ EKG ตรงข้าม — จะถูกถ้าเป็นคนท้องเสียหรือได้ diuretic ที่ T แบน ST ลด <b>มี U wave</b> และ QU ยาว ซึ่งต้องให้ KCl",
+   "สั่งแค่ <b>Kayexalate แล้วรอผล K ซ้ำ</b> ช้าเกินไปเพราะยาออกฤทธิ์เป็นชั่วโมง — จะถูกถ้าเป็นคนที่ K 5.7 <b>EKG ปกติ ไม่มีอาการ</b> และจะปรับยาเป็นผู้ป่วยนอก"
+  ],
+  "trap": "อ่านแค่ T wave แล้วลืมวัด PR — คะแนนข้อแรกต้องมีคำว่า <b>first-degree AV block, PR &gt; 200 ms ทุก beat</b> ส่วนข้อรักษา ให้ <b>calcium ก่อน insulin</b> และไม่ต้องรอผล K ซ้ำ",
+  "summary": [
+   "ลำดับ EKG: <b>peaked T → PR ยาว/P หาย → QRS กว้าง → sine wave → VF/asystole</b>",
+   "First-degree AV block = PR &gt; 200 ms <b>คงที่ทุก beat</b> และ P ทุกตัวมี QRS ตาม",
+   "ระดับ K กับ EKG<b>ไม่ไปด้วยกันเสมอ</b> K 7 อาจ EKG ปกติ จึงดูทั้งสองอย่าง",
+   "ขั้น 1: <b>10% calcium gluconate 10 mL IV</b> ช้า 3–5 นาที ซ้ำได้ถ้า EKG ยังเปลี่ยน",
+   "ขั้น 2 ดัน K เข้าเซลล์: <b>regular insulin 10 units + glucose 25 g</b>, salbutamol พ่น 10–20 mg",
+   "ขั้น 3 เอา K ออก: <b>loop diuretic, binder, hemodialysis</b> ใน CKD ที่ไม่มีปัสสาวะหรือดื้อยา",
+   "หายาที่ทำให้ K สูง: <b>ACEI/ARB, spironolactone, NSAIDs, co-trimoxazole</b> และตัด hemolysis ของตัวอย่างเลือด"
+  ],
+  "mnemonic": "<b>\"C-I-D\"</b>: <b>C</b>alcium กันหัวใจ → <b>I</b>nsulin ดันเข้าเซลล์ → <b>D</b>ialysis/diuretic ขับออก",
+  "guide": "UK Kidney Association Clinical Practice Guideline on Hyperkalaemia 2023; AHA 2020 Guidelines for CPR and ECC",
+  "opinion": "<b>เห็นด้วยกับไฟล์ ความมั่นใจสูง</b> · <b>ไม่มีรูปในไฟล์</b> และประวัติ CKD Claude แต่ง · UK Kidney Association 2023 ใช้ <b>calcium gluconate 30 mL</b> ส่วนตำราไทยมักเขียน 10 mL ซ้ำได้ ตอนสอบเขียน 10 mL แล้วต่อว่าซ้ำจน EKG ดีขึ้น",
+  "variants": [
+   "Dialysis ขาดนัด 1 สัปดาห์ QRS กว้างเป็น sine wave BP ตก → <b>calcium IV ทันที แล้ว emergency HD</b>",
+   "K 6.8 แต่ EKG ปกติ คนแข็งแรง เจาะเลือดยาก → <b>pseudohyperkalemia</b> เจาะซ้ำทันที",
+   "K สูง Na ต่ำ BP ต่ำ ผิวคล้ำ น้ำตาลต่ำ → <b>Addison disease</b> ให้ hydrocortisone",
+   "QT ยาวจาก ST ยาว T รูปร่างปกติ คนไตวาย มือจีบเกร็ง ชารอบปาก → <b>hypocalcemia</b>"
+  ]
+ },
+ "SI128|Ro409–412|30": {
+  "interp": "ฟิล์มเข่าสองข้างของผู้สูงอายุ มี joint space แคบ osteophyte และ<b>หินปูนรูปลิ่มใน meniscus</b> = CPPD ร่วมกับ OA ถามบรรยายและวินิจฉัย คำที่ต้องมีคือ <b>chondrocalcinosis</b> คู่กับลักษณะของ OA",
+  "why": "ผลึก calcium pyrophosphate เกิดใน cartilage ที่มี pyrophosphate มากเกิน จึงตกตะกอนใน <b>fibrocartilage ของ meniscus</b> เห็นเป็นหินปูนรูปลิ่มกลางช่องข้อ และใน hyaline cartilage เห็นเป็นเส้นบางขนานผิวกระดูก ส่วน <b>joint space narrowing, subchondral sclerosis, osteophyte</b> เกิดจาก cartilage สึกแล้วกระดูกรับแรงแทน สองอย่างนี้มาด้วยกันบ่อยในผู้สูงอายุ จึงต้องวินิจฉัยเป็นสองชื่อ การไม่มี erosion ช่วยตัด RA และ gout · ไฟล์เฉลย <b>\"CPPD, OA · subchondral bone sclerosis · joint space narrowing\"</b> และ wedge shape calcification",
+  "wrong": [
+   "<b>OA อย่างเดียว</b> อธิบาย joint space แคบและ osteophyte ได้ แต่อธิบายหินปูนใน meniscus ไม่ได้ — จะถูกถ้าเป็นหญิงอ้วน 65 ปี ที่ฟิล์มแคบเฉพาะ medial compartment และ<b>ไม่มีเส้นหินปูนในช่องข้อ</b>",
+   "<b>Gout</b> ปวดเข่าเป็นพักได้เหมือนกัน แต่ฟิล์มเป็น erosion ขอบคมนอกข้อ — จะถูกถ้าเป็นชายดื่มเบียร์ มี tophi ฟิล์มเห็น <b>overhanging edge</b> และน้ำข้อเจอผลึกรูปเข็ม negative birefringence",
+   "<b>Rheumatoid arthritis</b> เข่าสองข้างแคบได้ แต่แคบทั่วทั้งข้อและกระดูกบาง — จะถูกถ้าเป็นหญิง 45 ปี ข้อนิ้วมือบวมสองข้าง <b>morning stiffness เกิน 1 ชั่วโมง</b> และ anti-CCP บวก",
+   "<b>Calcification ของหลอดเลือด popliteal</b> เห็นเป็นเส้นหลังเข่า อ่านเป็น chondrocalcinosis ผิด — จะถูกถ้าเป็นคนไตวายหรือเบาหวาน ที่เส้นหินปูน<b>คู่ขนานตามแนวหลอดเลือด</b>นอกช่องข้อ"
+  ],
+  "trap": "เขียน pseudogout เป็นคำวินิจฉัยของฟิล์ม — ฟิล์มบอกได้แค่ <b>CPPD/chondrocalcinosis</b> ส่วน pseudogout คือข้ออักเสบเฉียบพลัน ต้องมีข้อบวมแดงและยืนยันด้วย<b>ผลึกในน้ำข้อ</b>",
+  "summary": [
+   "แกน: <b>chondrocalcinosis + OA changes</b> = CPPD with OA",
+   "ตำแหน่งหินปูนที่พบบ่อย: <b>meniscus เข่า, triangular fibrocartilage ข้อมือ, symphysis pubis</b>",
+   "OA บนฟิล์ม: <b>แคบไม่สมมาตร, osteophyte, subchondral sclerosis, subchondral cyst</b>",
+   "ชวนคิด CPPD แม้หินปูนไม่ชัด: <b>patellofemoral แคบเดี่ยว, radiocarpal, MCP 2–3</b>, SLAC wrist",
+   "ผลึก: CPP <b>รูปสี่เหลี่ยมข้าวหลามตัด weakly positive</b> · urate รูปเข็ม strongly negative",
+   "อายุ &lt; 60 ปี หาเหตุ: <b>hyperparathyroidism, hemochromatosis, Mg ต่ำ, hypophosphatasia</b> ส่ง Ca, PTH, ferritin, Mg, ALP",
+   "กำเริบ: เจาะข้อดูดน้ำ + ฉีด steroid, colchicine หรือ NSAIDs · <b>ไม่มียาละลายผลึก CPP</b>"
+  ],
+  "mnemonic": "<b>\"ลิ่มขาวในหมอน = CPPD · งอกแคบขาวใต้ผิว = OA\"</b>",
+  "guide": "ACR/EULAR Classification Criteria for CPPD Disease 2023; Harrison 21st ed. (2022) บท Gout and Other Crystal-Associated Arthropathies",
+  "opinion": "<b>เห็นด้วยกับไฟล์ (CPPD + OA) ความมั่นใจสูง</b> · <b>ไม่มีรูปในไฟล์</b> อายุและอาการ Claude แต่ง · ตอนสอบเขียนคำว่า <b>chondrocalcinosis ที่ meniscus</b> ให้ชัด และแยกให้เห็นว่า pseudogout คืออาการเฉียบพลันที่ต้องเจาะข้อ",
+  "variants": [
+   "ข้อมือบวมแดงหลังผ่าสะโพก 2 วัน ไข้ต่ำ → เจาะข้อก่อน นึกถึง <b>pseudogout และตัด septic arthritis</b>",
+   "ชาย 45 ปี MCP 2–3 แคบ ผิวคล้ำ เบาหวาน ferritin 2,000 → <b>hemochromatosis</b>",
+   "หญิง 50 ปี นิ่วไต Ca 11.8 PTH สูง หินปูนในเข่า → <b>primary hyperparathyroidism</b>",
+   "ไหล่พังเร็วในหญิงสูงอายุ น้ำข้อปนเลือด ผลึกย้อม alizarin red → <b>Milwaukee shoulder</b>"
+  ]
+ },
+ "SI128|Ro413–416|1": {
+  "interp": "ผล Hb typing ของคู่สมรส สามีมี <b>Hb E 30%</b> ภรรยามี <b>Hb A2 4% กับ MCV ต่ำ</b> ถามสองข้อคือ genotype ของแต่ละคน และโอกาสของลูกแต่ละชนิด คะแนนอยู่ที่ตีความถูกแล้วคูณตารางครบ 100%",
+  "why": "Hb E เกิดจากการกลายที่ codon 26 ของ β-globin (Glu→Lys) คนที่มีหนึ่งยีนจะมี Hb E ราว <b>25–30%</b> ที่เหลือเป็น Hb A จึงเป็น Hb E trait ส่วนภรรยาสร้าง β chain ได้ครึ่งเดียว α ที่เหลือจึงจับ δ มากขึ้น <b>Hb A2 เกิน 3.5%</b> และเม็ดเลือดแดงเล็ก เท่ากับ β-thal trait ยีนทั้งสองอยู่ที่ β locus เดียวกัน ลูกรับข้างละยีน จึงได้สี่แบบเท่ากันแบบละ <b>25%</b> คนที่ได้ทั้ง β-thal และ β-E แทบไม่มี Hb A เลย จึงเป็นโรคจริง · ไฟล์เฉลย <b>\"ลูก beta thal/E 25%, beta thal trait 25%, beta E trait 25%\"</b>",
+  "wrong": [
+   "ให้สามีเป็น <b>homozygous Hb E</b> เพราะเห็น Hb E เด่น แต่ยังมี Hb A 70% — จะถูกถ้าเป็นคนที่ <b>Hb E เกิน 80–90% ไม่มี Hb A</b> MCV ต่ำ แต่แทบไม่ซีดและไม่มีอาการ",
+   "ให้ภรรยาเป็น <b>iron deficiency</b> เพราะ MCV ต่ำ แต่ขาดเหล็กจะทำให้ A2 ปกติหรือต่ำ — จะถูกถ้าเป็นหญิงประจำเดือนมาก <b>ferritin 8 RDW สูง</b> และ Hb A2 2.0%",
+   "ตอบว่าลูกเสี่ยง <b>Hb Bart hydrops fetalis</b> ซึ่งเป็นเรื่องของ α-gene ไม่ใช่ β — จะถูกถ้าเป็นคู่ที่<b>ทั้งสองเป็น α-thal 1 trait</b> (MCV ต่ำ Hb typing ปกติ PCR SEA บวก) เสี่ยง 25%",
+   "ตอบเฉพาะกลุ่มผิดปกติแล้วลืม <b>ลูกปกติ 25%</b> ทำให้รวมไม่ถึง 100% — จะถูกถ้าเป็นคู่ homozygous Hb E กับ β-thal trait เพราะลูก<b>ไม่มีทางปกติเลย</b> เป็น β-thal/E 50% และ E trait 50%"
+  ],
+  "trap": "คำนวณถูกแต่ลืมสรุปว่าเป็น<b>คู่เสี่ยง</b>ต้องเสนอ prenatal diagnosis และลืมว่า Hb typing <b>มองไม่เห็น α-thal 1</b> ในคน MCV ต่ำ จึงควรส่ง PCR α-thal 1 ของภรรยาด้วย",
+  "summary": [
+   "Hb E 25–30% + Hb A = <b>Hb E trait</b> · Hb A2 &gt; 3.5% + MCV ต่ำ = <b>β-thal trait</b>",
+   "คู่นี้: <b>β-thal/Hb E 25% · β-thal trait 25% · E trait 25% · ปกติ 25%</b> ทุกครั้งที่ตั้งครรภ์",
+   "โรครุนแรง 3 กลุ่มที่ไทยป้องกัน: <b>Hb Bart hydrops, homozygous β-thal, β-thal/Hb E</b>",
+   "α-thal 1 trait: MCV &lt; 80 แต่ Hb typing A2A ปกติ → <b>PCR SEA deletion</b>",
+   "Hb E สูงแค่ 15–20% ในคน E trait → คิดว่ามี <b>α-thalassemia ร่วม</b> หรือขาดเหล็ก",
+   "ตรวจทารก: <b>CVS 10–13 สัปดาห์</b>, amniocentesis 16–20 สัปดาห์, cordocentesis หลัง 18 สัปดาห์",
+   "β0-thal/Hb E: ซีดปานกลางถึงมาก ม้ามโต ต้องได้เลือดบางราย ให้ <b>iron chelation</b> เมื่อ ferritin เกิน 1,000"
+  ],
+  "mnemonic": "<b>\"E สามสิบ = พาหะ E · A2 เกินสามครึ่ง = พาหะ β\"</b> คูณกันได้สี่ช่อง ช่องละ 25%",
+  "guide": "TIF: Prevention of Thalassaemias and Other Haemoglobin Disorders 2nd ed. (2013); Harrison 21st ed. (2022)",
+  "opinion": "<b>เห็นด้วยกับไฟล์ ความมั่นใจสูง แต่ไม่ครบ</b> ขาด<b>ลูกปกติ (β/β) อีก 25%</b> · ไฟล์จดภรรยา A97 A2 4 รวม 101% เราจึงปรับเป็น A 96% · ภรรยา MCV ต่ำอาจมี α-thal 1 ซ่อน แต่สามี MCV ปกติจึงเสี่ยง Hb Bart ต่ำ",
+  "variants": [
+   "สามีและภรรยาเป็น Hb E trait ทั้งคู่ → ลูก <b>homozygous Hb E 25%</b> อาการน้อย ไม่ใช่คู่เสี่ยงรุนแรง",
+   "ทั้งคู่ Hb A2 5% MCV 65 → ลูก <b>β-thal major 25%</b> เสนอ prenatal diagnosis",
+   "EA Bart ใน Hb typing ซีดปานกลาง ม้ามโต → <b>HbH disease ร่วมกับ Hb E trait</b>",
+   "ครรภ์ 28 สัปดาห์ รกหนา ทารกบวมน้ำ แม่ BP สูง → <b>Hb Bart hydrops</b> ระวัง preeclampsia"
+  ]
+ }
+}

@@ -1,0 +1,205 @@
+{
+ "SI128|Ro401–404|9": {
+  "interp": "ตรวจอุจจาระพบไข่พยาธิ<b>สองชนิดในสไลด์เดียว</b> ถามให้บอกชื่อและให้ยา ผู้จดตอบ <b>Ascaris + hookworm และ albendazole</b> คะแนนจึงอยู่ที่บรรยายเปลือกไข่ให้แยกกันได้",
+  "why": "ไข่ <b>Ascaris</b> ต้องทนอยู่ในดินหลายเดือน จึงมีเปลือกหนาหลายชั้นและผิวนอกเป็นปุ่ม ติดสีน้ำดีเป็นสีน้ำตาล ส่วนไข่ <b>hookworm</b> ฟักเป็นตัวอ่อนในดินภายใน 1–2 วัน เปลือกจึงบางใส เห็น embryo 4–8 เซลล์และช่องว่างรอบชัด ทั้งคู่เป็น soil-transmitted helminth จึงมักพบร่วมกัน <b>Albendazole</b> จับ β-tubulin ของพยาธิ ทำให้ดูดกลูโคสไม่ได้และตาย ขนาด <b>400 mg ครั้งเดียว</b>คลุมทั้งสองชนิด hookworm เกาะดูดเลือดที่ลำไส้เล็ก จึงต้องตรวจซีดและให้ธาตุเหล็กด้วย · ผู้จดในไฟล์เขียน <b>\"ไข่ Ascaris + Hookworm - albendazole\"</b>",
+  "wrong": [
+   "<b>Trichuris trichiura</b> สีน้ำตาลเปลือกหนาเหมือน Ascaris แต่รูป<b>ถังเบียร์มีจุกใสสองปลาย</b> — จะถูกถ้าเห็นไข่ทรงกระสวยปลายมีจุก ในเด็กถ่ายเป็นมูกเลือดเรื้อรังหรือ rectal prolapse",
+   "<b>Strongyloides stercoralis</b> เข้าทางผิวหนังเหมือน hookworm แต่ในอุจจาระสดเจอ<b>ตัวอ่อน rhabditiform ไม่ใช่ไข่</b> — จะถูกถ้าเห็นตัวอ่อนช่องปากสั้น ในคนที่กำลังจะได้ steroid ซึ่งต้องให้ ivermectin",
+   "<b>Opisthorchis viverrini</b> พบบ่อยในอีสาน ไข่เล็กเพียง 27 µm มี<b>ฝาปิดและไหล่</b> — จะถูกถ้าเป็นคนกินปลาร้าดิบหรือก้อยปลา และต้องเปลี่ยนยาเป็น praziquantel",
+   "<b>Taenia spp.</b> ไข่กลมเปลือกหนาคล้าย Ascaris แต่เปลือกมี<b>ลายรัศมีและมี hooklet 6 อันข้างใน</b> — จะถูกถ้ามีปล้องแบนขาวหลุดออกมากับอุจจาระในคนกินลาบดิบ รักษาด้วย praziquantel"
+  ],
+  "trap": "เห็นไข่ Ascaris เด่นแล้ว<b>หยุดหา</b> จึงพลาด hookworm ที่ใสและจาง — ให้ลดแสง condenser แล้วไล่ทั้งสไลด์ และระวัง <b>Ascaris ที่ไม่ปฏิสนธิหรือไม่มีเปลือกปุ่ม</b>ซึ่งดูคล้ายไข่อื่น",
+  "summary": [
+   "Ascaris fertilized: กลม 45–75 µm <b>เปลือกหนา mammillated สีน้ำตาล</b> เซลล์เดียวข้างใน",
+   "Hookworm: รี 60–75 × 35–40 µm <b>เปลือกบางใส embryo 4–8 เซลล์</b> แยก Necator กับ Ancylostoma ไม่ได้",
+   "ยา: <b>albendazole 400 mg ครั้งเดียว</b> · hookworm ให้ 3 วันได้ผลหายสูงกว่า · ทางเลือก mebendazole",
+   "ตั้งครรภ์ไตรมาสแรก<b>เลี่ยง albendazole</b> รอไตรมาสสอง หรือใช้ pyrantel ตามความจำเป็น",
+   "Ascaris: <b>Löffler syndrome</b> ลำไส้อุดตันในเด็ก และไชเข้าท่อน้ำดีหรือตับอ่อน",
+   "Hookworm: <b>iron deficiency anemia</b> albumin ต่ำ และ ground itch ที่ง่ามเท้า",
+   "ป้องกัน: <b>สวมรองเท้า ใช้ส้วม ล้างมือล้างผัก</b> ตรวจและรักษาคนในบ้านหรือโรงเรียนร่วมกัน"
+  ],
+  "mnemonic": "<b>\"ขรุขระหนา = Ascaris, ใสบางมีช่อง = Hookworm\"</b> ยาเดียวจบคือ albendazole 400",
+  "guide": "CDC DPDx: Ascariasis and Hookworm (2019); WHO Guideline: Preventive Chemotherapy to Control Soil-Transmitted Helminth Infections 2017",
+  "opinion": "<b>เห็นด้วยกับผู้จดทั้งชนิดพยาธิและยา ความมั่นใจสูง</b> แม้<b>ไม่มีรูปในไฟล์</b> คำบรรยายไข่จึงเป็นของ Claude ตามลักษณะมาตรฐาน ตอนสอบให้เขียน<b>ขนาดยาและจำนวนวัน</b>ให้ครบ",
+  "variants": [
+   "เด็ก 5 ปี ปวดบิด อาเจียน ฟิล์มเห็นก้อนพยาธิในลำไส้เล็ก → <b>Ascaris obstruction</b> ประคับประคองก่อน",
+   "ชาวสวน Hb 6, MCV 62 พบไข่ hookworm → albendazole + <b>ferrous sulfate</b> หลายเดือน",
+   "เด็กคันก้นกลางคืน → <b>scotch tape test</b> หา Enterobius แล้วรักษาทั้งบ้าน ซ้ำใน 2 สัปดาห์",
+   "ไอ wheeze ปอดมีฝ้าย้ายที่ eosinophil 25% → <b>Löffler syndrome</b> จากตัวอ่อนผ่านปอด"
+  ]
+ },
+ "SI128|Ro401–404|10": {
+  "interp": "อายุ 35 ปี ซีดและเคย<b>เหลืองหลังได้เลือด</b> ให้บรรยายเฉพาะ RBC วินิจฉัย และเลือกส่งตรวจ 1 อย่าง ผู้จดตอบ <b>HS</b> ข้อนี้จึงวัดการแยก HS ออกจาก hemolysis ที่มี antibody",
+  "why": "HS ขาดโปรตีนยึดผนัง เช่น <b>ankyrin, spectrin หรือ band 3</b> ผนัง RBC จึงหลุดทีละน้อยจนพื้นที่ผิวลดแต่ปริมาตรเท่าเดิม เซลล์กลายเป็นทรงกลม<b>ไม่มี central pallor</b> และแข็งจนติดค้างในม้าม ความผิดปกติมีในทุกเซลล์จึงเห็น spherocyte จำนวนมาก<b>ขนาดใกล้เคียงกัน</b> ส่วน AIHA ถูกกัดผนังไม่เท่ากันขนาดจึงต่างกันมาก แต่ประวัติเหลืองหลังได้เลือดทำให้ต้องนึกถึง delayed transfusion reaction ซึ่งให้ spherocyte ได้ การตรวจเดียวที่แยกกลุ่มภูมิคุ้มกันออกได้คือ <b>DAT</b> · ผู้จดในไฟล์เขียนแค่ <b>\"HS\"</b> ไม่ได้ระบุการตรวจ",
+  "wrong": [
+   "<b>Warm AIHA</b> มี spherocyte และเหลืองเหมือนกัน แต่<b>ขนาดต่างกันมากและ DAT บวก</b> — จะถูกถ้าเป็นหญิงที่เพิ่งซีดไม่กี่สัปดาห์ ไม่มีประวัติครอบครัว และมี SLE หรือ CLL ร่วม",
+   "<b>Delayed hemolytic transfusion reaction</b> เหลืองหลังได้เลือด 3–14 วันจาก antibody เดิมกลับมา — จะถูกถ้า Hb ตกลงเท่าก่อนให้เลือด มีไข้ และ <b>antibody screen กับ DAT บวกใหม่</b>",
+   "<b>Thalassemia</b> ซีดเหลืองม้ามโตแต่เด็กเหมือนกัน แต่ RBC <b>เล็กซีดและมี target cell</b> — จะถูกถ้า MCV 60 สเมียร์เห็น hypochromia มาก และ Hb typing พบ HbH หรือ HbE กับ HbF",
+   "<b>G6PD deficiency</b> เห็น <b>bite cell และ Heinz body</b> ไม่ใช่ spherocyte เด่น — จะถูกถ้าเป็นชายปัสสาวะดำหลังได้ยา sulfa หรือติดเชื้อ แล้วกลับมาปกติเองเมื่อหยุดยา"
+  ],
+  "trap": "โจทย์สั่ง<b>เฉพาะ RBC</b> แต่เสียเวลาเขียนเม็ดขาวและเกล็ดเลือด หรือส่งตรวจหลายอย่างทั้งที่ให้ข้อเดียว — เลือก <b>DAT</b> เพื่อแยก หรือ EMA เพื่อยืนยัน แล้วบอกเหตุผลสั้น ๆ",
+  "summary": [
+   "บรรยาย RBC: ขนาด สี รูปร่าง แล้วระบุ <b>spherocyte 3–4+ ขนาดใกล้กัน + polychromasia</b>",
+   "ค่า CBC ชวนคิด HS: <b>MCHC &gt;35–36 g/dL</b>, RDW สูง, reticulocyte สูง และ MCV ปกติ",
+   "HS ส่วนใหญ่ <b>autosomal dominant</b> ราวหนึ่งในสี่ไม่มีประวัติครอบครัว จึงถามนิ่วถุงน้ำดีและตัดม้ามในญาติด้วย",
+   "ลำดับตรวจ: <b>DAT ลบก่อน</b> → EMA binding · osmotic fragility ไวน้อยกว่าในรายเบา",
+   "ภาวะแทรกซ้อน: <b>pigment gallstone, aplastic crisis (parvovirus B19), hemolytic crisis</b>",
+   "รักษา: folic acid ในรายปานกลางขึ้นไป · <b>splenectomy ในรายรุนแรง หลังอายุ 6 ปี</b>",
+   "ก่อนตัดม้าม: วัคซีน <b>pneumococcus, meningococcus, Hib</b> อย่างน้อย 2 สัปดาห์ ป้องกัน OPSI"
+  ],
+  "mnemonic": "<b>\"กลมเท่ากัน = กรรมพันธุ์ · กลมไม่เท่ากัน = แอนติบอดี\"</b>",
+  "guide": "BSH/BCSH Guidelines for the Diagnosis and Management of Hereditary Spherocytosis (2011 update); Harrison 21st ed. (2022)",
+  "opinion": "<b>เห็นด้วยกับ HS ความมั่นใจปานกลางถึงสูง</b> เพราะ<b>ไม่มีรูปในไฟล์</b> และเหลืองหลังได้เลือดยังเข้ากับ DHTR หรือ AIHA ได้ จึงเลือก <b>DAT</b> เป็นตรวจเดียวที่คุ้มสุด ถ้าถามยืนยันให้ตอบ EMA",
+  "variants": [
+   "HS อายุ 30 ปี ปวดบิดชายโครงขวาหลังอาหารมัน ไม่มีไข้ → <b>ultrasound หานิ่วถุงน้ำดี</b> ชนิด pigment",
+   "สเมียร์เห็น schistocyte เกล็ดเลือด 12,000 ซึม → <b>TTP</b> ทำ plasma exchange",
+   "หลังตัดม้าม 3 ปี ไข้ 39°C หนาวสั่น → <b>ceftriaxone ทันที</b> ไม่รอผลเพาะเชื้อ",
+   "ทารก HS แรกเกิดเหลืองมากใน 24 ชั่วโมงแรก → <b>phototherapy</b> และตามค่า bilirubin"
+  ]
+ },
+ "SI128|Ro401–404|11": {
+  "interp": "ฟิล์มอกมี<b>ก้อนที่ lower lung field</b> ไม่มีประวัติและไม่บอกข้าง ถามบรรยายและแยกโรค 3 ชื่อ คะแนนจึงอยู่ที่<b>บรรยายก้อนเป็นระบบ</b> และเลือกโรคจากต่างกลุ่มกัน",
+  "why": "คำว่า mass ใช้เมื่อ<b>เส้นผ่านศูนย์กลางเกิน 3 cm</b> ก้อนยิ่งใหญ่โอกาสเป็นมะเร็งยิ่งสูง ขอบ spiculated เกิดจากมะเร็งดึงเนื้อปอดและลามตาม lymphatic ส่วนกลีบล่างได้เลือดมากที่สุดตามแรงโน้มถ่วง <b>metastasis</b> จึงชอบมาที่นี่ และเป็นที่ที่สิ่งสำลักตกลงไปในท่านั่ง จึงเกิด <b>lung abscess</b> ได้ การเลือก 3 ชื่อจึงควรมาจากคนละกลไกคือ มะเร็งปฐมภูมิ มะเร็งแพร่กระจาย และการติดเชื้อ ฟิล์มอย่างเดียวตัดสินไม่ได้ ต้องต่อด้วย CT และชิ้นเนื้อ · ผู้จดในไฟล์เขียนแค่ <b>\"pulmonary mass at lower lung field\"</b>",
+  "wrong": [
+   "<b>Round pneumonia</b> เป็นเงากลมที่กลีบล่างได้ แต่พบใน<b>เด็กเล็กเป็นหลัก</b>และหายใน 2–6 สัปดาห์ — จะถูกถ้าเป็นเด็ก 6 ปี ไข้สูง ไอ 2 วัน และฟิล์มหลังรักษากลับมาปกติ",
+   "<b>Encapsulated effusion ใน fissure</b> เห็นเป็นก้อนขอบเรียบเหมือนมะเร็ง (pseudotumor) — จะถูกถ้าเงาเป็น<b>รูปกระสวยตามแนว fissure</b>ในคน heart failure และหายไปหลังได้ furosemide",
+   "<b>Cannonball หลายก้อน</b> ไม่ควรเรียกว่าก้อนเดียว และเปลี่ยนการวินิจฉัยเป็น metastasis แทบทันที — จะถูกถ้าเห็น<b>หลายก้อนขอบเรียบขนาดต่างกันสองข้าง</b>ในคนมี RCC หรือ choriocarcinoma",
+   "<b>Pulmonary sequestration</b> ก้อนที่กลีบล่างซ้ายชิดกระดูกสันหลัง — จะถูกถ้าเป็นคนอายุน้อยปอดอักเสบซ้ำที่เดิม และ CT เห็น<b>หลอดเลือดเลี้ยงจาก aorta โดยตรง</b>"
+  ],
+  "trap": "เขียนแค่ \"lung mass\" แล้วต่อด้วยชื่อมะเร็ง 3 ชนิด ซึ่งนับเป็นกลุ่มเดียว — ให้บอก<b>ข้าง ขนาด ขอบ โพรง หินปูน node น้ำ และกระดูก</b> แล้วเลือกโรค<b>ต่างกลุ่มกัน</b>",
+  "summary": [
+   "Nodule <b>≤3 cm</b> · mass <b>&gt;3 cm</b> ในผู้ใหญ่ให้ถือเป็นมะเร็งจนกว่าจะพิสูจน์ได้ว่าไม่ใช่",
+   "ขอบ <b>spiculated</b>, โตขึ้นจากฟิล์มเก่า, อายุมาก, สูบบุหรี่, เคยเป็นมะเร็งมาก่อน = เสี่ยงมะเร็งสูง",
+   "หินปูนตรงกลาง เป็นชั้น หรือแบบ<b>ข้าวโพดคั่ว</b> = มักไม่ร้าย (granuloma, hamartoma)",
+   "โพรงผนังหนาไม่เรียบ = <b>squamous cell carcinoma</b> · มี air-fluid level และไข้ = abscess",
+   "ขั้นต่อไป: เทียบฟิล์มเก่า → <b>contrast CT chest ถึง upper abdomen</b> → ชิ้นเนื้อ",
+   "ก้อนริมปอด: <b>CT-guided biopsy</b> · ก้อนกลางหรือมี node: bronchoscopy กับ EBUS",
+   "Paraneoplastic: <b>hypercalcemia จาก squamous</b> · SIADH, Cushing และ Lambert–Eaton จาก small cell"
+  ],
+  "mnemonic": "<b>\"ข้าง–ขนาด–ขอบ–โพรง–ปูน–ต่อม–น้ำ–ซี่โครง\"</b> ไล่ 8 คำก่อนบอกโรค",
+  "guide": "NCCN Guidelines Non-Small Cell Lung Cancer 2024; Fleischner Society Guidelines 2017 (nodule); Harrison 21st ed. (2022)",
+  "opinion": "เห็นด้วยกับผู้จดว่าเป็น pulmonary mass แต่<b>ไม่มีรูปในไฟล์และไม่มีประวัติ</b> จึง<b>มั่นใจปานกลาง</b>ใน 3 โรค ให้ปรับตามภาพ เช่น เห็น air-fluid level ให้ยก lung abscess ขึ้นก่อน",
+  "variants": [
+   "ชายสูบบุหรี่ ก้อน 5 cm กลีบล่าง แคลเซียม 13.2 → <b>squamous cell carcinoma</b> ให้ IV saline ก่อน",
+   "ก้อน 4 cm มี air-fluid level ฟันผุ เสมหะเหม็น → <b>lung abscess</b> ให้ยาคลุม anaerobe",
+   "Nodule 5 mm พบบังเอิญ อายุ 35 ปี ไม่สูบบุหรี่ → <b>ไม่ต้องติดตามเป็นประจำ</b> ตาม Fleischner",
+   "หญิงไม่สูบบุหรี่ adenocarcinoma ระยะ 4 → ตรวจ <b>EGFR, ALK, ROS1, PD-L1</b> ก่อนเลือกยา"
+  ]
+ },
+ "SI128|Ro401–404|12": {
+  "interp": "ใจสั่น 30 นาที BP 120/80 รู้ตัวดี = stable ให้อ่าน EKG และบอกการรักษา ผู้จดตอบ <b>SVT และ adenosine</b> คะแนนเพิ่มอยู่ที่<b>ลำดับก่อนให้ยา</b>และเงื่อนไขที่ต้องช็อกไฟฟ้า",
+  "why": "QRS แคบสม่ำเสมอราว 190/min โดยไม่เห็น P เกิดจากวงจร <b>reentry ใน AV node</b> ที่มีทางเร็วกับทางช้า atrium และ ventricle ถูกกระตุ้นเกือบพร้อมกัน P จึงจมใน QRS หรือโผล่เป็น <b>pseudo r' ใน V1</b> วงจรนี้ต้องใช้ AV node ทุกรอบ การทำ <b>vagal maneuver</b> หรือให้ adenosine ที่หยุด AV node ชั่วครู่จึงตัดวงจรได้ทันที ยามีครึ่งชีวิตไม่ถึง 10 วินาที จึงต้อง<b>ฉีดเร็วทางเส้นใหญ่ใกล้หัวใจแล้วไล่ด้วย NSS</b> ถ้าความดันตกไม่ควรเสียเวลากับยา · ผู้จดในไฟล์เขียน <b>\"SVT - adenosine\"</b> โดยไม่ได้เขียน vagal maneuver",
+  "wrong": [
+   "<b>Sinus tachycardia</b> แคบสม่ำเสมอเหมือนกัน แต่ค่อย ๆ เร็วขึ้นและ<b>เห็น P ปกตินำทุก QRS</b> — จะถูกถ้าอัตราไม่เกิน 220 ลบอายุ และมีไข้ เสียเลือด หรือขาดน้ำ ซึ่งต้องแก้สาเหตุ",
+   "<b>Atrial flutter 2:1</b> แคบสม่ำเสมอเหมือนกัน แต่อัตรามัก<b>นิ่งราว 150/min</b> — จะถูกถ้าเห็น sawtooth ใน II, III, aVF หรือให้ adenosine แล้ว flutter wave โผล่ชัดโดยไม่หยุด",
+   "<b>Atrial fibrillation with RVR</b> ใจสั่นและ QRS แคบเหมือนกัน แต่ <b>R–R ไม่สม่ำเสมอเลย</b> — จะถูกถ้าชีพจรเบาแรงไม่เท่ากัน ซึ่งใช้ยาคุม rate และประเมินกันลิ่มเลือด ไม่ใช่ adenosine",
+   "<b>Ventricular tachycardia</b> เร็วสม่ำเสมอเหมือนกัน แต่ <b>QRS ≥120 ms</b> — จะถูกถ้าเป็นคนเคยเป็น MI มี AV dissociation หรือ capture beat ซึ่งใช้ amiodarone หรือ cardioversion"
+  ],
+  "trap": "เขียน adenosine ทันทีโดย<b>ข้าม vagal maneuver</b> หรือลืมบอก rapid push กับ flush — ให้เขียนเงื่อนไขไว้ท้ายด้วยว่า <b>unstable เมื่อไร synchronized cardioversion</b>",
+  "summary": [
+   "อ่าน: <b>regular narrow QRS 150–250/min ไม่เห็น P</b> ± retrograde P หรือ pseudo r' ใน V1",
+   "Stable ขั้น 1: <b>modified Valsalva</b> เป่า 15 วินาทีแล้วนอนราบยกขา ได้ผลราว 40%",
+   "ขั้น 2: <b>adenosine 6 mg → 12 mg</b> rapid push + NSS 20 mL พร้อมบันทึก EKG ต่อเนื่อง",
+   "ขั้น 3: <b>diltiazem หรือ verapamil IV</b> ถ้าไม่มี HF และไม่ใช่ wide QRS หรือ β-blocker",
+   "Unstable (BP ตก ซึม เจ็บอก น้ำท่วมปอด) = <b>synchronized cardioversion</b> ราว 100 J",
+   "ข้อระวัง adenosine: <b>asthma, heart block, pre-excited AF</b> · ลดขนาดใน dipyridamole",
+   "กลับเป็นปกติแล้วทำ EKG ซ้ำหา <b>delta wave</b> ของ WPW · เป็นซ้ำบ่อยส่ง catheter ablation"
+  ],
+  "mnemonic": "<b>\"เบ่ง–หก–สิบสอง–ช็อกถ้าทรุด\"</b>: Valsalva → 6 mg → 12 mg → cardioversion",
+  "guide": "ACC/AHA/HRS Guideline for Adult SVT 2015; ESC Guidelines for Supraventricular Tachycardia 2019; AHA ACLS 2020",
+  "opinion": "<b>เห็นด้วยกับ SVT และ adenosine ความมั่นใจสูง</b> แต่ตาม ACLS ต้อง<b>เริ่ม vagal maneuver ก่อน</b>เมื่อ stable · <b>ไม่มีรูปในไฟล์</b> และ BP 120/80 Claude เติมเอง ข้อสอบจริงให้ดู vital signs ก่อนเลือก",
+  "variants": [
+   "ใจสั่น HR 210 BP 70/40 ซึม QRS แคบ → <b>synchronized cardioversion ทันที</b>",
+   "AF เร็วไม่สม่ำเสมอ QRS กว้างบ้างแคบบ้าง 250/min → <b>pre-excited AF</b> ใช้ procainamide หรือช็อก",
+   "หญิงตั้งครรภ์ 28 สัปดาห์ เป็น PSVT Valsalva ไม่หาย → <b>adenosine</b> ใช้ได้",
+   "PSVT เป็นเดือนละ 3 ครั้ง ไม่อยากกินยาระยะยาว → <b>catheter ablation</b> หายมากกว่า 95%"
+  ]
+ },
+ "SI128|Ro401–404|13": {
+  "interp": "ผื่นตุ่มน้ำหน้าผากขวาในคนอายุ 60 ปี พร้อม Tzanck smear ถามสามอย่างคือ<b>ความผิดปกติในสเมียร์ ชื่อเชื้อ และชื่อโรค</b> ซึ่งต้องใช้<b>ตำแหน่ง V1 ข้างเดียว</b>ช่วยตัดสิน",
+  "why": "Herpesvirus ทำให้เซลล์ผิวหนัง<b>หลอมรวมกัน</b> นิวเคลียสหลายอันเบียดจนขอบแนบกัน chromatin ถูกดันไปขอบเพราะตรงกลางเต็มด้วยไวรัส จึงเห็น <b>multinucleated giant cell</b> ภาพนี้เกิดได้ทั้ง HSV และ VZV สเมียร์จึงบอกได้แค่กลุ่มไวรัส ตัวตัดสินคือผื่นตาม dermatome <b>V1 ข้างเดียวไม่ข้ามเส้นกลาง</b>ในผู้สูงอายุ ซึ่งมาจาก VZV ที่แฝงใน trigeminal ganglion ตื่นขึ้นเมื่อ T cell ลดลง แขนง nasociliary เลี้ยงทั้งปลายจมูกและกระจกตา จึงต้องตรวจตา · ผู้จดในไฟล์ให้คำตอบโรคว่า <b>\"herpes zoster opthamalcus\"</b>",
+  "wrong": [
+   "<b>Herpes simplex</b> Tzanck เหมือนกันทุกอย่าง แต่เป็น<b>กลุ่มเล็กซ้ำที่เดิม</b> — จะถูกถ้าเป็นที่มุมปากหรืออวัยวะเพศ กำเริบปีละหลายครั้ง และไม่เรียงตาม dermatome",
+   "<b>Bullous impetigo</b> เป็นตุ่มน้ำแตกมีสะเก็ดสีน้ำผึ้ง แต่ Tzanck<b>ไม่มี giant cell</b> และ Gram stain เจอ S. aureus — จะถูกถ้าเป็นเด็ก ผื่นรอบจมูกปาก ข้ามเส้นกลางได้ และไม่ปวดแสบ",
+   "<b>Pemphigus vulgaris</b> Tzanck พบเซลล์ผิดปกติได้เหมือนกัน แต่เป็น <b>acantholytic cell นิวเคลียสเดียว</b> — จะถูกถ้าเป็นตุ่มพองนิ่มทั่วตัว แผลในปาก และ Nikolsky sign บวก",
+   "<b>Allergic contact dermatitis</b> มีตุ่มน้ำใสและแดงข้างเดียวได้ แต่<b>คันเด่นไม่ปวดแสบ</b> — จะถูกถ้าเพิ่งทายาย้อมผมหรือสมุนไพรที่หน้าผาก ขอบผื่นตามรอยสัมผัส"
+  ],
+  "trap": "เขียนโรคแค่ \"herpes zoster\" ไม่ระบุ <b>ophthalmicus</b> หรืออ้างว่า Tzanck ยืนยัน VZV — ให้เขียนว่า<b>แยก HSV กับ VZV ไม่ได้ ใช้ dermatome</b> และดูปลายจมูกทุกครั้ง",
+  "summary": [
+   "Tzanck จำ 3M: <b>multinucleation, molding, margination</b> ± Cowdry type A inclusion",
+   "เทคนิค: เปิดตุ่มใหม่ <b>ขูดที่ฐาน</b> ย้อม Giemsa หรือ Wright · ยืนยันชนิดด้วย <b>PCR</b>",
+   "<b>Hutchinson sign</b> (ปลายหรือข้างจมูก) = nasociliary เสี่ยงตาอักเสบ ส่งจักษุแพทย์ด่วน",
+   "ยา: <b>acyclovir 800 mg วันละ 5 ครั้ง 7 วัน</b> หรือ valacyclovir 1 g วันละ 3 ครั้ง ใน 72 ชั่วโมง",
+   "เลย 72 ชั่วโมงแล้วแต่<b>ยังมีตุ่มใหม่ เป็นที่ตา หรือภูมิคุ้มกันต่ำ</b> ยังต้องให้ยาต้านไวรัส",
+   "แทรกซ้อน: keratitis, uveitis, <b>acute retinal necrosis</b>, postherpetic neuralgia และ stroke",
+   "ป้องกัน: <b>recombinant zoster vaccine 2 เข็ม</b> ห่าง 2–6 เดือน อายุ ≥50 ปี"
+  ],
+  "mnemonic": "<b>\"3M ที่ V1 ดูปลายจมูก\"</b>: Multi–Mold–Margin แล้วหา Hutchinson",
+  "guide": "Dworkin et al., Recommendations for the Management of Herpes Zoster, Clin Infect Dis 2007; Fitzpatrick's Dermatology 9th ed. (2019); CDC/ACIP zoster vaccine 2022",
+  "opinion": "<b>เห็นด้วยกับผู้จดเรื่อง herpes zoster ophthalmicus ความมั่นใจสูง</b> แม้<b>ไม่มีรูปในไฟล์</b> เพราะหน้าผากข้างเดียวอายุ 60 ปีเข้ากับ V1 คำบรรยาย Tzanck เป็นของ Claude ให้เขียนครบ 3M",
+  "variants": [
+   "ตุ่มน้ำในช่องหู หน้าเบี้ยวข้างเดียว เวียนศีรษะ → <b>Ramsay Hunt syndrome</b> antiviral + steroid",
+   "HIV ผื่นงูสวัด 3 dermatome ร่วมกับปอดอักเสบ → <b>IV acyclovir 10 mg/kg ทุก 8 ชั่วโมง</b>",
+   "ผื่นหาย 4 เดือนแล้วยังปวดแสบร้อน → <b>postherpetic neuralgia</b> ให้ gabapentin",
+   "หญิงตั้งครรภ์ไม่เคยเป็นอีสุกอีใส สัมผัสตุ่มงูสวัด → ตรวจ VZV IgG และ <b>VZIG</b> ถ้าไม่มีภูมิ"
+  ]
+ },
+ "SI128|Ro401–404|14": {
+  "interp": "กรวยไตอักเสบแล้ว<b>หายใจหอบลึก</b> มี ABG เกลือแร่ และ glucose 480 ถามแปลผลกับวินิจฉัย คะแนนอยู่ที่<b>คำนวณ anion gap กับ Winter's formula</b> แล้วสรุปเป็น DKA",
+  "why": "ขาด insulin ร่วมกับ stress hormone จากการติดเชื้อ ทำให้ไขมันสลายเป็น <b>β-hydroxybutyrate และ acetoacetate</b> กรดใช้ HCO<sub>3</sub><sup>-</sup> ไปจึงเหลือ 8 และเหลือ anion ค้าง <b>AG = 132 − (96 + 8) = 28</b> ปอดชดเชยด้วยการหายใจลึก ค่าที่ควรได้คือ 1.5 × 8 + 8 = 20 ± 2 ตรงกับ PaCO<sub>2</sub> 20 จึงเป็น<b>การชดเชยที่เหมาะสม</b> ไม่มีโรคที่สองซ้อน K 5.8 สูงเพราะไม่มี insulin พาเข้าเซลล์และน้ำตาลดึงน้ำพา K ออกมา แต่ในตัวพร่องไปกับปัสสาวะแล้ว · ผู้จดในไฟล์เขียน <b>\"Hyperglycemia HyperK Met. acido wide AG with compensated res. alkalo Dx. DKA\"</b>",
+  "wrong": [
+   "<b>Lactic acidosis จาก sepsis</b> AG กว้างเหมือนกันและมีการติดเชื้อจริง — จะถูกถ้า BP ต่ำ มือเท้าเย็น <b>lactate &gt;4 mmol/L</b> ketone ลบ และน้ำตาลไม่สูงมาก",
+   "<b>Hyperosmolar hyperglycemic state</b> น้ำตาลสูงจากการติดเชื้อเหมือนกัน แต่ <b>pH ≥7.3 และ HCO<sub>3</sub><sup>-</sup> ≥15</b> — จะถูกถ้าเป็นผู้สูงอายุเบาหวานชนิดที่ 2 ซึม glucose 900 และ osmolality เกิน 320",
+   "<b>Renal tubular acidosis</b> เป็น metabolic acidosis ในโรคไตเหมือนกัน แต่ <b>AG ปกติและ Cl สูง</b> — จะถูกถ้า Na 138, Cl 114, HCO<sub>3</sub><sup>-</sup> 14 น้ำตาลปกติ และมีนิ่วหรือ K ผิดปกติ",
+   "เขียนว่ามี <b>respiratory alkalosis ร่วม</b> ทั้งที่ PaCO<sub>2</sub> เท่ากับค่าที่คาด — จะถูกถ้า PaCO<sub>2</sub> <b>ต่ำกว่า 18</b> ในชุดเดียวกัน ซึ่งแปลว่าหอบเกินชดเชย เช่น sepsis หรือ aspirin เป็นพิษ"
+  ],
+  "trap": "เห็น K 5.8 แล้วรักษา hyperkalemia หรือให้ insulin โดย<b>ไม่วางแผนเติม K</b> — K จะตกเร็วใน 1–2 ชั่วโมงแรก ให้ตรวจทุก 2–4 ชั่วโมง และ<b>ไม่เริ่ม insulin ถ้า K &lt;3.5</b>",
+  "summary": [
+   "ลำดับ: <b>pH → HCO<sub>3</sub><sup>-</sup>/PaCO<sub>2</sub> → AG → Winter's → delta ratio</b> แล้วจึงบอกโรค",
+   "Delta: (28 − 12)/(24 − 8) = 1 → <b>HAGMA ล้วน</b> · &lt;1 มี NAGMA ร่วม · &gt;2 มี metabolic alkalosis ร่วม",
+   "เกณฑ์ DKA 2024: <b>glucose ≥200 หรือเคยเป็นเบาหวาน + BOHB ≥3 + pH &lt;7.3 หรือ HCO<sub>3</sub><sup>-</sup> &lt;18</b>",
+   "Corrected Na = 132 + 1.6 × 3.8 ≈ <b>138</b> จึงไม่ใช่ hyponatremia จริง แต่เป็นน้ำถูกดึงออกจากเซลล์",
+   "รักษา: <b>น้ำก่อน → ดู K → regular insulin 0.1 U/kg/h</b> → glucose &lt;250 เติม dextrose",
+   "เติม K 10–20 mEq ต่อลิตรเมื่อ <b>K 3.5–5.0</b> และปัสสาวะออกดี · bicarbonate เฉพาะ pH &lt;7.0",
+   "หยุด insulin drip เมื่อ<b>กรดหาย</b> ให้ basal insulin ซ้อน 1–2 ชั่วโมง และรักษากรวยไตอักเสบ"
+  ],
+  "mnemonic": "<b>\"น้ำ–โพแทส–อินซูลิน–น้ำตาล\"</b> เรียงตามนี้เสมอ และ Winter's = 1.5 × HCO<sub>3</sub> + 8 ± 2",
+  "guide": "ADA/EASD Consensus Report: Hyperglycemic Crises in Adults with Diabetes 2024; Harrison 21st ed. (2022)",
+  "opinion": "<b>เห็นด้วยกับผู้จดว่า DKA ความมั่นใจสูง</b> แต่คำว่า \"compensated res. alkalo\" ที่ถูกคือ <b>appropriate respiratory compensation</b> ไม่ใช่โรคที่สอง · <b>ค่า ABG เกลือแร่ และ glucose ทั้งหมด Claude แต่ง</b>ให้เข้ากับ Impression",
+  "variants": [
+   "กิน dapagliflozin อาเจียน HCO<sub>3</sub><sup>-</sup> 10 glucose 170 ketone บวก → <b>euglycemic DKA</b> หยุดยา",
+   "DKA แรกรับ K 2.9 glucose 520 → <b>เติม K ก่อน</b> ยังไม่เริ่ม insulin จนกว่า K จะถึง 3.5",
+   "เด็ก DKA ให้น้ำ 6 ชั่วโมงแล้วปวดหัว ซึม → <b>cerebral edema</b> ให้ mannitol",
+   "ดื่มเหล้าหนักแล้วอาเจียน glucose 90 AG กว้าง → <b>alcoholic ketoacidosis</b> ให้ thiamine + dextrose"
+  ]
+ },
+ "SI128|Ro401–404|15": {
+  "interp": "ฟิล์มเข่าที่ไม่มีประวัติ ผู้จดอ่านว่า <b>OA knee</b> ถามแค่บรรยายและวินิจฉัย คะแนนจึงอยู่ที่<b>ลักษณะ 4 อย่างของ OA ให้ครบ</b> และบอกสิ่งที่ไม่เห็นเพื่อตัดโรคข้ออักเสบ",
+  "why": "Cartilage สึกตรงจุดรับน้ำหนักก่อน ซึ่งเข่าคือ <b>medial compartment</b> ช่องข้อจึงแคบ<b>ไม่เท่ากันสองด้าน</b> เมื่อไม่มี cartilage รองรับ กระดูกข้างใต้รับแรงมากขึ้นจนหนาขาวเป็น subchondral sclerosis น้ำข้อดันเข้ารอยร้าวกลายเป็น cyst และร่างกายสร้างกระดูกเพิ่มที่ขอบเพื่อกระจายแรงเป็น <b>osteophyte</b> กลไกนี้ต่างจาก RA ที่ pannus กินทั้งข้อ จึงแคบสม่ำเสมอ กระดูกรอบข้อบาง และมี<b>erosion</b> ความรุนแรงบนฟิล์มไม่ได้ตรงกับอาการเสมอ จึงต้องรักษาตามอาการ · ผู้จดในไฟล์เขียน <b>\"OA knee\"</b> ไฟล์ไม่ได้เขียนคำบรรยาย",
+  "wrong": [
+   "<b>Rheumatoid arthritis</b> ช่องข้อแคบเหมือนกัน แต่<b>แคบเท่ากันทั้งสองด้าน</b> กระดูกบาง มี erosion ไม่มี osteophyte — จะถูกถ้าเป็นหญิงข้อมือและนิ้วบวมสองข้าง ฝืดเช้าเกิน 1 ชั่วโมง anti-CCP บวก",
+   "<b>CPPD arthropathy</b> มี osteophyte ได้เหมือน OA แต่เห็น<b>เส้นหินปูนใน meniscus</b> — จะถูกถ้ามี chondrocalcinosis ร่วมกับ patellofemoral เสียเด่น และเคยปวดบวมเฉียบพลัน",
+   "<b>Septic arthritis</b> ช่องข้อแคบได้แต่<b>เร็วในไม่กี่วันถึงสัปดาห์</b> — จะถูกถ้าเข่าบวมร้อน ไข้ ขยับไม่ได้ และฟิล์มเห็นกระดูกถูกทำลายสองฝั่งโดยไม่มี osteophyte",
+   "<b>Osteonecrosis (SONK)</b> ปวดด้าน medial เหมือนกัน แต่ช่องข้อยังปกติในระยะแรก — จะถูกถ้าปวดทันทีรุนแรงตอนกลางคืน ใช้ steroid และฟิล์มเห็น<b>ผิว femoral condyle แบนหรือยุบ</b>"
+  ],
+  "trap": "เขียนชื่อโรคอย่างเดียวหรือเขียนแค่ \"joint space narrowing\" — ต้องเติมคำว่า <b>asymmetric/medial</b> พร้อม osteophyte sclerosis cyst และผลลบคือ<b>ไม่มี erosion และ osteopenia</b>",
+  "summary": [
+   "จำ <b>LOSS</b>: Loss of joint space, Osteophyte, Subchondral sclerosis, Subchondral cyst",
+   "ฟิล์มที่ควรสั่ง: <b>AP ท่ายืนลงน้ำหนัก</b> + lateral + skyline · ท่านอนทำให้ช่องข้อดูกว้างเกินจริง",
+   "Kellgren–Lawrence: 1 สงสัย · <b>2 มี osteophyte ชัด</b> · 3 แคบปานกลาง · 4 แคบมากและผิดรูป",
+   "ทางคลินิก: อายุ &gt;50 ปี ปวดเมื่อใช้งาน <b>ฝืดเช้า &lt;30 นาที</b> crepitus กระดูกโต ไม่ร้อน",
+   "รักษาหลัก: <b>ลดน้ำหนัก บริหาร quadriceps topical NSAIDs</b> แล้ว oral NSAIDs ช่วงสั้น",
+   "ฉีด steroid เข้าข้อช่วยราว 4–8 สัปดาห์ · ทนไม่ไหวและ grade สูงทำ <b>total knee arthroplasty</b>",
+   "ไม่จำเป็นต้องเจาะเลือด · <b>เจาะข้อเมื่อบวมร้อนหรือสงสัยผลึก/ติดเชื้อ</b>"
+  ],
+  "mnemonic": "<b>\"LOSS\"</b> = OA · ตรงข้ามกับ RA ที่ \"แคบเท่ากัน กระดูกบาง กร่อน\"",
+  "guide": "ACR/Arthritis Foundation Guideline for Osteoarthritis 2019; OARSI Guidelines 2019; Harrison 21st ed. (2022)",
+  "opinion": "<b>เห็นด้วยกับผู้จดว่า OA knee ความมั่นใจสูง</b> แต่<b>ไม่มีรูปและไม่มีประวัติในไฟล์</b> คำบรรยายเป็นลักษณะมาตรฐานที่ Claude เขียน ตอนสอบให้ระบุ<b>ข้างและ compartment ที่แคบ</b>ตามภาพจริง",
+  "variants": [
+   "OA เข่า มี CKD ระยะ 3 และแผลกระเพาะ ปวดมากขึ้น → <b>topical NSAIDs</b> หรือฉีด steroid เข้าข้อ",
+   "อายุ 70 ปี KL grade 4 เดินได้ 50 เมตร ทำกายภาพแล้วไม่ดี → <b>total knee arthroplasty</b>",
+   "OA อยู่เดิม เข่าบวมร้อนทันที มีไข้ → <b>เจาะน้ำข้อ</b> ก่อนให้ยาใด ๆ",
+   "นิ้วมือมีปุ่มแข็งที่ DIP และ PIP ไม่ร้อน → <b>Heberden และ Bouchard node</b> ของ OA"
+  ]
+ }
+}

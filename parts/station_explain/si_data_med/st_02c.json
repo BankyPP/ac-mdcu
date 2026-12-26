@@ -1,0 +1,176 @@
+{
+ "SI133|Ro405–406|3": {
+  "interp": "ชาย 35 ปี ความดันสูง ให้ตรวจร่างกายหา <b>secondary cause</b> แล้วรายงาน คะแนนที่ไฟล์ระบุคือ <b>BP สองแขน ชีพจรทุกจุด bruit ที่ carotid และ renal</b> ตรวจ CVS เต็ม และ thyroid",
+  "why": "ความดันสูงในคนอายุน้อยมีโอกาสมีสาเหตุที่แก้ได้มากกว่าผู้สูงอายุ แต่ละท่าตรวจจึงผูกกับโรคหนึ่งโรค วัด BP สองแขนหา Takayasu หรือ subclavian stenosis เทียบแขนกับขาและคลำ <b>radio-femoral delay หา coarctation</b> เพราะเลือดผ่านจุดตีบไปขาช้าและเบา ฟัง <b>renal bruit หา renal artery stenosis</b> ซึ่งไตที่ขาดเลือดหลั่ง renin ออกมา ดูหน้า ท้องลาย และตรวจ thyroid หา Cushing และ hyperthyroidism ส่วน apex ที่เลื่อนหรือ heave บอกว่าหัวใจเสียหายแล้ว · ไฟล์เขียน <b>“BP แขนสองข้าง, peripheral pulse, vascular bruit (carotid + renal), ตรวจ CVS full, ตรวจ thyroid”</b>",
+  "wrong": [
+   "วัดความดัน<b>แขนเดียว</b>แล้วไปฟังหัวใจ พลาดจุดคะแนนแรก — ที่ถูกคือวัด<b>สองแขน และเพิ่มขาหนึ่งข้าง</b> ปกติความดันขาไม่ต่ำกว่าแขน ถ้าแขนต่างกันเกิน 15 mmHg ให้หาหลอดเลือดตีบ",
+   "คลำแต่ radial pulse แล้วบอกว่าชีพจรปกติ — ที่ถูกคือคลำ <b>radial กับ femoral พร้อมกัน</b>หา delay แล้วไล่ popliteal, dorsalis pedis, posterior tibial ให้ครบสองข้าง",
+   "ฟัง bruit เฉพาะที่คอ ลืมท้อง — ที่ถูกคือฟัง <b>เหนือสะดือเยื้องซ้ายและขวาราว 2–3 cm</b> และสีข้าง bruit ที่ได้ยินทั้ง systole และ diastole จำเพาะต่อหลอดเลือดไตตีบมากกว่า",
+   "ใช้คำว่า <b>PMI</b> และรายงานแค่ว่า “หัวใจปกติ” — ที่ถูกคือใช้ <b>apical impulse</b> ตามที่ไฟล์เตือน แล้วบอกตำแหน่ง ขนาด heave, thrill, S1 S2 และ murmur"
+  ],
+  "trap": "เวลาหมดเพราะตรวจหัวใจละเอียดจนลืม<b>ชีพจรขา renal bruit และ thyroid</b> ให้ทำสามอย่างนี้ก่อนฟังหัวใจ แล้วเก็บเวลา 1 นาทีท้ายไว้<b>รายงานผลบวกและผลลบ</b>ตามที่โจทย์สั่ง",
+  "summary": [
+   "แกน: อายุน้อย + ความดันสูง = <b>BP 2 แขน + ขา → ชีพจรทุกจุด → bruit → CVS → thyroid/Cushing</b>",
+   "หลอดเลือดไต: <b>abdominal bruit</b> · FMD ในหญิงสาว, atherosclerosis ในผู้สูงอายุ, Takayasu ในเอเชีย",
+   "Coarctation: <b>radio-femoral delay, BP แขนสูงกว่าขา</b>, rib notching ใน CXR",
+   "ต่อมไร้ท่อ: aldosteronism (K ต่ำ), <b>pheochromocytoma (ปวดหัว ใจสั่น เหงื่อ)</b>, Cushing, thyroid",
+   "เนื้อไต: CKD, GN, <b>PCKD คลำไตโตสองข้าง</b> · อื่น ๆ OSA และยา (NSAIDs, OCP, steroid, decongestant)",
+   "วัด BP: พัก 5 นาที หลังพิง ไม่ไขว่ห้าง <b>แขนระดับหัวใจ cuff พอดี</b> คลำ SBP ก่อนแล้วพองเกิน 30 mmHg",
+   "ตรวจแรก: <b>K, Cr, UA, EKG</b> แล้วเจาะจงด้วย aldosterone/renin ratio, metanephrine หรือ renal Doppler"
+  ],
+  "mnemonic": "<b>“แขน–ขา–คอ–ไต–ไทรอยด์”</b> = 5 จุดที่ต้องวัด คลำ ฟัง ใน HT อายุน้อย",
+  "guide": "ESC Guidelines for Elevated Blood Pressure and Hypertension 2024; Bates’ Guide to Physical Examination 13th ed. (2021)",
+  "opinion": "<b>เห็นด้วยกับคีย์ ความมั่นใจสูง</b> · ไฟล์ไม่บอกผลตรวจ ผล renal bruit ในบท Claude แต่ง และเช็กลิสต์ปีอื่นให้คะแนนต่างกันได้ · ตอนสอบทำ <b>BP สองแขน femoral delay และ renal bruit</b> ก่อนเสมอ",
+  "variants": [
+   "หญิง 28 ปี BP 180/110 K ปกติ มี renal bruit → <b>fibromuscular dysplasia</b> ทำ CTA และ balloon angioplasty",
+   "ชาย 40 ปี BP 170/100 K 2.8 ไม่ได้กินยาขับปัสสาวะ → <b>primary aldosteronism</b> ส่ง ARR",
+   "หญิง 25 ปี แขนซ้ายคลำชีพจรไม่ได้ ESR สูง → <b>Takayasu arteritis</b> ให้ glucocorticoid",
+   "ชายอ้วน คอหนา กรนดัง ง่วงกลางวัน กินยา 3 ตัวยังคุมไม่ได้ → <b>OSA</b> ส่ง sleep study"
+  ]
+ },
+ "SI133|Ro405–406|4": {
+  "interp": "ชาย 50 ปี ปวดเข่าขวาข้างเดียว 1 สัปดาห์ = acute monoarthritis ต้องซักหา<b>ทางที่เชื้อเข้าข้อ</b> แล้วตอบ <b>septic arthritis</b> พร้อมชื่อเชื้อ ถ้าตอบ crystal ได้คะแนนน้อยกว่า",
+  "why": "Synovium มีเลือดมาเลี้ยงมากและไม่มี basement membrane เชื้อในเลือดจึงหลุดเข้าข้อง่าย เอนไซม์จาก PMN กับแรงดันในข้อ<b>ทำลายกระดูกอ่อนได้ในไม่กี่วัน</b> จึงต้องคิดถึงโรคนี้ก่อนโรคอื่น คำถามเรื่องแผลผิวหนัง ผ่าตัด ฉีดยาเข้าข้อ เข็มฉีดยาเสพติด และเพศสัมพันธ์คือการหา<b>ประตูเข้าของเชื้อ</b>และเดาชนิดเชื้อไปพร้อมกัน ส่วนเคยเป็นมาก่อนชี้เกาต์ และเลือดออกง่ายชี้ hemarthrosis ผู้ใหญ่ที่มีแผลผิวหนังพบ S. aureus มากที่สุด · ไฟล์เขียน <b>“Septic arthritis ถามต่อเชื้ออะไร, Crystal induced arthritis คะแนนน้อยกว่า”</b>",
+  "wrong": [
+   "<b>Gout</b> พบบ่อยในชายวัยนี้และข้อแดงร้อนเหมือนกัน แต่ถึงจุดเจ็บสุดใน 24 ชั่วโมง — จะถูกถ้าเป็นชาย 50 ปี <b>เคยปวดโคนนิ้วหัวแม่เท้าเป็น ๆ หาย ๆ</b> หลังดื่มเบียร์ และน้ำข้อมีผลึกรูปเข็ม",
+   "<b>Hemarthrosis</b> เข่าบวมเร็วแต่ไม่มีไข้ — จะถูกถ้าเป็นชายที่กิน warfarin หรือเป็น <b>hemophilia</b> เข่าบวมในไม่กี่ชั่วโมงหลังกระแทกเบา ๆ เจาะได้เลือด",
+   "<b>Reactive arthritis</b> ข้อใหญ่ที่ขาอักเสบได้ แต่ตามหลังการติดเชื้อที่อื่นและเพาะเชื้อจากข้อไม่ขึ้น — จะถูกถ้าเป็นชาย 28 ปี <b>ตาแดง ปัสสาวะแสบ 3 สัปดาห์หลังท้องเสีย</b>",
+   "ซักแต่ LODCRAFT <b>ไม่ถามเพศสัมพันธ์และการใช้เข็ม</b>เพราะเกรงใจ — ที่ถูกคือขออนุญาตก่อน เช่น <b>“ขอถามเรื่องส่วนตัวที่ช่วยหาเชื้อได้”</b> แล้วถามตรง ๆ"
+  ],
+  "trap": "เจอผลึกในน้ำข้อ<b>ไม่ได้ตัด septic arthritis</b> และห้ามให้ยาฆ่าเชื้อก่อน<b>เจาะข้อ</b>เมื่อทำได้ทันที ตอนตอบเชื้อให้ขึ้น S. aureus เป็นตัวแรก แล้วค่อยเพิ่มเชื้อตามความเสี่ยงที่ซักได้",
+  "summary": [
+   "แกน: ข้อเดียว บวมแดงร้อน + ไข้ = <b>septic arthritis จนกว่าน้ำข้อจะบอกว่าไม่ใช่</b>",
+   "ซัก: LODCRAFT · เคยเป็น · <b>แผล ผ่าตัด ฉีดเข้าข้อ IVDU เพศสัมพันธ์</b> · DM ภูมิต่ำ · เลือดออกง่าย · ยา · อาชีพ",
+   "น้ำข้อ 4 อย่าง: <b>cell count, Gram stain, culture, crystal</b> พร้อม hemoculture ก่อนให้ยา",
+   "น่าสงสัยมาก: WBC <b>&gt; 50,000/µL PMN &gt; 90%</b> แต่ค่าต่ำกว่านี้ยังไม่ตัดออก",
+   "เชื้อ: <b>S. aureus &gt; streptococci</b> · gonococcus ในคนหนุ่มสาว · gram-negative ในผู้สูงอายุและ IVDU",
+   "ในไทย เบาหวาน + สัมผัสดินน้ำ = คิดถึง <b>Burkholderia pseudomallei</b> ให้ ceftazidime",
+   "รักษา: <b>ระบายหนอง + ยา IV</b> (cloxacillin/cefazolin, เสี่ยง MRSA ให้ vancomycin) รวมราว 3–4 สัปดาห์"
+  ],
+  "mnemonic": "<b>“ข้อเดียวร้อน เจาะก่อนให้ยา”</b> · เชื้อแรกในหัวคือ Staph",
+  "guide": "SANJO/EBJIS Guideline for Septic Arthritis in Native Joints 2023; Harrison’s Principles of Internal Medicine 21st ed. (2022) บท Infectious Arthritis",
+  "opinion": "<b>เห็นด้วยกับคีย์ ความมั่นใจปานกลางถึงสูง</b> ประวัติแยกจากเกาต์ไม่ได้เด็ดขาด แต่ septic คือโรคที่ห้ามพลาด · บทไข้และแผลที่ขา Claude แต่ง · ตอนสอบพูดคำว่า <b>arthrocentesis</b> ก่อนเริ่มยา",
+  "variants": [
+   "หญิง 21 ปี ปวดย้ายข้อ tenosynovitis ตุ่มหนองที่มือ → <b>disseminated gonococcal infection</b> ให้ ceftriaxone",
+   "เข่าเทียมใส่มา 5 ปี ปวดบวม ไข้ → <b>periprosthetic joint infection</b> เจาะข้อและปรึกษา ortho",
+   "เด็ก 2 ปี ไม่ยอมเดิน ไข้ ข้อสะโพกงอกาง → <b>septic hip</b> ผ่าระบายด่วน",
+   "SLE กินยากดภูมิ เข่าบวม Gram-negative rod โตเร็ว → <b>Salmonella septic arthritis</b>"
+  ]
+ },
+ "SI133|Ro405–406|5": {
+  "interp": "หญิง 30 ปี ทั้งซีดและเหลือง ให้ซักประวัติ สองอาการนี้พร้อมกันชี้ <b>hemolysis</b> ก่อน ไฟล์ต้องการ <b>thalassemia หรือ HS with hemolytic crisis</b> และแล็บยืนยัน",
+  "why": "ซีดเกิดจากสร้างน้อย ทำลายมาก หรือเสียเลือด แต่มีเพียงกลุ่ม<b>ทำลายมาก</b>ที่ทำให้เหลืองด้วย เพราะ heme ถูกเปลี่ยนเป็น indirect bilirubin เกินกำลังตับ คำถามสีอุจจาระและอาการคันจึงใช้ตัดท่อน้ำดีอุดตันออก <b>onset</b> แบ่งกลุ่มโรค ส่วนประวัติซีดแต่เด็ก ญาติตัดม้าม นิ่วถุงน้ำดี และภูมิลำเนาเหนือหรืออีสานชี้โรคพันธุกรรม ไข้หวัดที่นำมาก่อนคือตัวกระตุ้นให้แตกเร็วขึ้น <b>ปัสสาวะสีโค้ก</b>คือ hemoglobinuria จากการแตกในหลอดเลือด · ไฟล์เขียน <b>“Thalassemia or HS with hemolytic crisis”</b> และวาง Approach to Anemia สามทาง",
+  "wrong": [
+   "<b>Acute viral hepatitis</b> เหลืองหลังไข้ได้ แต่ไม่ซีดและ ALT สูงมาก — จะถูกถ้าเป็นหญิง 30 ปี คลื่นไส้ เบื่ออาหาร <b>ปัสสาวะสีชาเข้มจาก direct bilirubin ALT 1,800</b> Hb ปกติ",
+   "<b>Common bile duct stone</b> เหลืองได้ แต่ปวดท้องและอุจจาระซีด — จะถูกถ้าเป็นหญิง 45 ปี <b>ปวดชายโครงขวา ไข้หนาวสั่น คัน ALP สูง</b> และ CBD ขยาย",
+   "<b>AIHA</b> ซีดเหลืองในหญิงอายุน้อยได้เหมือนกัน — จะถูกถ้าเป็นหญิง 30 ปี ไม่เคยซีดมาก่อน <b>ผมร่วง ปวดข้อ ผื่นแพ้แดด DAT บวก</b> ซึ่งต้องหา SLE ร่วม",
+   "ซักแต่อาการตับ<b>ไม่ถามครอบครัว ภูมิลำเนา และยา</b> จึงวินิจฉัยไม่ถึงโรค — ที่ถูกคือถาม <b>ญาติตัดม้าม นิ่วถุงน้ำดี ยา sulfa ถั่วปากอ้า</b> ทุกราย"
+  ],
+  "trap": "ผู้ป่วยมักบอกว่า “ไม่มีโรคประจำตัว” ทั้งที่ซีดมาตลอด ให้ถามแทนว่า<b>เคยให้เลือดไหม มีคนทักว่าซีดหรือตาเหลืองไหม</b> และคำตอบต้องมีคำว่า <b>hemolytic crisis</b> พร้อมตัวกระตุ้น",
+  "summary": [
+   "แกน: ซีด = <b>สร้างน้อย / ทำลายมาก / เสียเลือด</b> · ซีด + เหลือง = คิด hemolysis ก่อน",
+   "Onset: <b>วันถึง 3 สัปดาห์ = เลือดออก/hemolysis · 3 สัปดาห์–3 เดือน = ไขกระดูก · &gt; 3 เดือน = IDA, thalassemia, CKD</b>",
+   "สีปัสสาวะ: <b>โค้ก = intravascular</b> (G6PD, PNH) · extravascular เช่น HS และ thalassemia มักไม่เข้มมาก",
+   "Thalassemia/HbH: <b>MCV ต่ำ RDW สูง ตับม้ามโต</b> → Hb typing",
+   "HS: <b>MCHC &gt; 35–36 spherocyte DAT ลบ</b> → osmotic fragility หรือ EMA binding",
+   "แล็บกลุ่ม hemolysis: <b>retic, LDH, indirect bilirubin สูง haptoglobin ต่ำ + DAT</b> ทุกราย",
+   "ระวัง retic ต่ำในคนกลุ่มนี้: <b>aplastic crisis จาก parvovirus B19</b> ต้องให้เลือด"
+  ],
+  "mnemonic": "<b>“ซีด + เหลือง = แตก”</b> แล้วถาม 3 บ้าน: บ้านเกิด ครอบครัว ยาในบ้าน",
+  "guide": "Harrison’s Principles of Internal Medicine 21st ed. (2022) บท Anemia และ Hemolytic Anemias; BSH Guidelines for Hereditary Spherocytosis (2011 update)",
+  "opinion": "<b>เห็นด้วยกับคีย์ ความมั่นใจสูง</b>ในกลุ่มโรค ตัวโรคต้องรอแล็บ · ไฟล์ยืนยัน HS ด้วย osmotic fragility ตอบได้ แต่ BSH แนะนำ <b>EMA-binding ซึ่งไวและจำเพาะกว่า</b> · บทผู้ป่วย Claude แต่งให้เข้ากับ HbH",
+  "variants": [
+   "HS ซีดปานกลาง จะตัดม้าม ต้องเตรียมอะไร → <b>วัคซีน pneumococcus, meningococcus, Hib</b> ก่อนผ่า 2 สัปดาห์",
+   "ปัสสาวะดำตอนเช้า ซีด platelet ต่ำ เคยมี hepatic vein thrombosis → <b>PNH</b> ส่ง flow CD55/CD59",
+   "ซีด เหลืองเล็กน้อย MCV 122 ลิ้นเลี่ยน ชาปลายเท้า → <b>vitamin B12 deficiency</b>",
+   "ไข้ ซีด เหลือง สับสน Plt 12,000 schistocyte → <b>TTP</b> ทำ plasma exchange ทันที"
+  ]
+ },
+ "SI133|Ro405–406|6": {
+  "interp": "อาเจียน บ้านหมุน เดินเซ ให้ตรวจ cerebellar ครบชุดแล้วรายงาน คำตอบคือ <b>left cerebellar dysfunction</b> คะแนนอยู่ที่<b>ตรวจทีละข้างเทียบกัน</b> และบอกข้างของรอยโรคให้ถูก",
+  "why": "Cerebellar hemisphere คุมแขนขา<b>ข้างเดียวกัน</b> เพราะเส้นทางไขว้สองครั้ง คือไขว้ที่ superior cerebellar peduncle แล้วไขว้กลับที่ corticospinal tract จึงอ่านได้ตรง ๆ ว่าซ้ายผิดปกติคือรอยโรคซ้าย cerebellum ทำหน้าที่ปรับระยะและจังหวะ เมื่อเสียจึงกะระยะพลาด (dysmetria) สั่นเมื่อใกล้เป้า สลับมือไม่ทัน และหยุดแรงไม่ได้เมื่อปล่อย (overshooting) ส่วน nystagmus แบบ gaze-evoked เร็วไปทางข้างที่เสียเมื่อมองข้างนั้น <b>vermis คุมลำตัว</b>จึงทำให้เดินกางขา · ไฟล์เขียนลำดับตั้งแต่ Nystagmus, Tone ถึง Speech และ <b>“Dx : Left cerebellar dysfunction”</b>",
+  "wrong": [
+   "สรุปเป็น <b>รอยโรคข้างขวา</b> เพราะจำแบบ cerebral hemisphere ที่ไขว้ข้าง — จะถูกถ้าเป็นผู้ป่วยที่ <b>finger-to-nose และ heel-to-shin ผิดปกติข้างขวา</b> เซไปขวา และ nystagmus เด่นเมื่อมองขวา",
+   "<b>Vestibular neuritis</b> บ้านหมุนและอาเจียนเหมือนกัน แต่ไม่มี dysmetria — จะถูกถ้าเป็นหญิง 40 ปีหลังเป็นหวัด <b>head impulse บวก nystagmus ทิศเดียว</b> และเดินเองได้",
+   "<b>Sensory ataxia</b> เดินเซเพราะ proprioception เสีย ไม่ใช่ cerebellum — จะถูกถ้าเป็นชาย 60 ปี <b>Romberg บวกเมื่อหลับตา</b> ข้อเท้าไม่รู้ตำแหน่ง และไม่มี nystagmus",
+   "ให้ผู้ป่วยเดินต่อเท้า<b>โดยไม่ยืนประกบ</b> เสี่ยงล้มและเสียคะแนนความปลอดภัย — ที่ถูกคือยืนข้างที่เซ <b>กางแขนพร้อมรับ</b> และบอกผู้ป่วยก่อนว่าจะคอยพยุง"
+  ],
+  "trap": "ตรวจ finger-to-nose โดยวางนิ้วใกล้เกินไปจะไม่เห็น intention tremor ให้วางนิ้วไกลจน<b>ผู้ป่วยต้องเหยียดสุดแขน</b> และต้องทดสอบ<b>กำลังก่อน</b> เพราะแขนอ่อนแรงทำให้ดูเหมือน dysmetria",
+  "summary": [
+   "ลำดับตามไฟล์: <b>nystagmus → tone → มือ → สลับมือ → overshooting → ส้นเท้า–เข่า → gait → tandem → speech</b>",
+   "จำ <b>DANISH</b>: Dysdiadochokinesia, Ataxia, Nystagmus, Intention tremor, Slurred speech, Hypotonia",
+   "<b>Hemisphere = แขนขาข้างเดียวกัน</b> · vermis = ลำตัวและการเดิน",
+   "บ้านหมุนต่อเนื่อง: ใช้ <b>HINTS</b> · head impulse ปกติ nystagmus เปลี่ยนทิศ หรือ skew = central",
+   "<b>เดินเองไม่ได้</b> ปวดหัวรุนแรง หรือมีปัจจัยเสี่ยงหลอดเลือด = คิด cerebellar stroke ก่อน",
+   "ส่งภาพด่วน: <b>CT หาเลือดออก · MRI DWI หา infarct</b> เพราะ CT มอง posterior fossa ไม่ชัด",
+   "อันตรายที่ตามมา: สมองบวมกด 4th ventricle เกิด <b>hydrocephalus</b> ต้องปรึกษาศัลยกรรมประสาท"
+  ],
+  "mnemonic": "<b>“สมองใหญ่ไขว้ สมองน้อยไม่ไขว้”</b> · DANISH เดินเซ",
+  "guide": "Bates’ Guide to Physical Examination 13th ed. (2021) บท Nervous System; Harrison’s Principles of Internal Medicine 21st ed. (2022) บท Ataxic Disorders",
+  "opinion": "<b>เห็นด้วยกับคีย์ ความมั่นใจสูง</b> · ไฟล์ไม่บอกผลรายท่า ผลข้างซ้ายในบท Claude แต่งให้ตรงคำตอบ · ตอนสอบล้างมือ ประคองตอนเดิน และพูดว่าต้องแยก <b>cerebellar infarction/hemorrhage</b> ด่วน",
+  "variants": [
+   "ความดัน 210/120 ปวดท้ายทอย อาเจียน เดินไม่ได้ ซึมลง → <b>cerebellar hemorrhage</b> CT และผ่าระบาย",
+   "บ้านหมุน 20 วินาทีเมื่อพลิกตัว Dix–Hallpike บวก → <b>BPPV</b> ทำ Epley maneuver",
+   "ดื่มเหล้าหนัก สับสน ตาเหล่ เดินเซ → <b>Wernicke encephalopathy</b> ให้ thiamine ก่อน glucose",
+   "กลืนลำบาก หน้าชาซ้าย ตัวชาขวา Horner ซ้าย → <b>lateral medullary syndrome</b> ข้างซ้าย"
+  ]
+ },
+ "SI133|Ro405–406|7": {
+  "interp": "ชาย 60 ปี ซีดและเหลือง ให้บรรยายสเมียร์ โรค และแล็บ คีย์คือ <b>polychromasia + agglutination</b> = <b>AIHA</b> ยืนยันด้วย Direct Coombs · ไฟล์ไม่มีรูปโจทย์จริง",
+  "why": "แอนติบอดีที่จับผิว RBC ทำให้เกิดภาพสองแบบ <b>warm type เป็น IgG</b> ม้ามแทะผิวออกทีละน้อยจนกลายเป็น spherocyte ส่วน <b>cold type เป็น IgM</b> ขนาดใหญ่เชื่อม RBC หลายตัวจนเกาะเป็นก้อนที่อุณหภูมิต่ำ และจับ complement ไขกระดูกปล่อยเซลล์อ่อนมาชดเชยจึงเห็น polychromasia ข้อนี้มี agglutination จึงเอียงไปทาง cold type และอายุ 60 ปีต้องหา lymphoma ร่วม DAT หา IgG หรือ C3 บนผิว RBC จึงเป็นตัวตัดสิน · ไฟล์เขียน <b>“NCNC RBC, polychromasia, agglutination”</b>, AIHA และ Direct Coomb test, Agglutination test, retic, CBC",
+  "wrong": [
+   "<b>Hereditary spherocytosis</b> มี spherocyte และเหลืองได้ แต่ไม่มี agglutination — จะถูกถ้าเป็นชาย 25 ปี <b>DAT ลบ พ่อตัดม้าม</b> มีนิ่วถุงน้ำดีตั้งแต่อายุน้อย",
+   "<b>Rouleaux จาก myeloma</b> RBC เรียงเป็นแถวเหรียญ ไม่ใช่ก้อน — จะถูกถ้าเป็นชาย 60 ปี ปวดหลัง Cr สูง <b>หยด saline แล้ว RBC แยกออกจากกัน</b> และ SPEP มี M-spike",
+   "<b>TTP/DIC</b> ซีดเหลืองได้ แต่ต้องเห็นชิ้นแตกและเกล็ดเลือดต่ำ — จะถูกถ้าเป็นชาย 60 ปี สับสน <b>schistocyte 3–4 ตัวต่อ field platelet 15,000</b> และ DAT ลบ",
+   "<b>Thalassemia crisis</b> ซีดเหลืองหลังไข้ได้ แต่ RBC เล็กซีด — จะถูกถ้าเป็นชายที่ซีดมาตั้งแต่เด็ก MCV 65 <b>target cell และ aniso-poikilocytosis มาก</b>"
+  ],
+  "trap": "Agglutination ทำให้เครื่องนับ<b>MCV และ MCHC สูงลวง RBC count ต่ำลวง</b> อย่าแปลเป็น macrocytosis ให้<b>อุ่นหลอดเลือดที่ 37 °C</b> แล้วนับใหม่ และอย่าเรียก agglutination ว่า rouleaux",
+  "summary": [
+   "แกน: ซีด + เหลือง + polychromasia = hemolysis · <b>DAT บวก = AIHA</b>",
+   "Warm: <b>IgG, spherocyte</b> ตัดม้ามได้ผล · สาเหตุ SLE, CLL, ยา",
+   "Cold: <b>IgM + C3, agglutination</b> ปลายนิ้วเขียวเมื่อเย็น · Mycoplasma, EBV, lymphoma",
+   "แยก rouleaux: <b>แถวเหรียญ หายเมื่อเติม saline</b> · agglutination เป็นก้อน ไม่หายด้วย saline แต่คลายเมื่ออุ่น",
+   "แล็บ: <b>CBC, retic, LDH, indirect bilirubin, haptoglobin, DAT, cold agglutinin titer</b>",
+   "รักษา warm: <b>prednisolone 1 mg/kg/day</b> ± rituximab · ให้ folic acid และป้องกันลิ่มเลือดเมื่อแตกรุนแรง",
+   "รักษา cold: <b>เลี่ยงเย็น อุ่นเลือดก่อนให้ rituximab</b> · steroid และการตัดม้ามไม่ค่อยได้ผล"
+  ],
+  "mnemonic": "<b>“Warm = G กลม · Cold = M เกาะ”</b>: IgG ทำ spherocyte, IgM ทำ agglutination",
+  "guide": "First International Consensus on Diagnosis and Treatment of AIHA (Blood Reviews 2020); Harrison’s Principles of Internal Medicine 21st ed. (2022)",
+  "opinion": "<b>เห็นด้วยกับคีย์ ความมั่นใจสูง</b> · Key PBS อีกชุดเพิ่ม spherocyte และ anisocytosis 3–4+ เขียนเสริมได้ถ้าเห็น · <b>ไม่มีรูปโจทย์ในไฟล์</b> มีแต่รูปตัวอย่างที่มี label คำบรรยายจึงเป็นสิ่งที่คาดว่าจะเห็น",
+  "variants": [
+   "AIHA ร่วมกับ platelet 18,000 DAT บวก → <b>Evans syndrome</b> หา SLE และ lymphoma",
+   "หญิง 22 ปี ไอ 2 สัปดาห์ CXR ฝ้าสองข้าง ซีดลงเร็ว → <b>cold agglutinin จาก Mycoplasma</b>",
+   "Warm AIHA Hb 4.5 หอบ หาเลือดเข้ากันไม่ได้เลย → <b>ให้เลือดที่เข้ากันมากที่สุด ไม่รอ</b>",
+   "ให้ ceftriaxone แล้ว Hb ตกใน 1 ชั่วโมง ปัสสาวะแดง → <b>drug-induced immune hemolysis</b> หยุดยา"
+  ]
+ },
+ "SI133|Ro405–406|8": {
+  "interp": "สถานี ABG กับหุ่น ไฟล์ให้คะแนน 5 จุดคือ <b>เคลือบ heparin, one-hand technique, ล้างมือสวมถุงมือ, Modified Allen, sticker</b> และถามเหตุผลกับการแปลผล <b>Allen’s test</b>",
+  "why": "เลือดแดงแข็งตัวในหลอดแล้วเครื่องอ่านไม่ได้ จึงต้องเคลือบ heparin แต่ heparin เป็นกรดและเป็นของเหลว ถ้าเหลือมากจะ<b>เจือจางจน HCO3 และ PCO2 ต่ำลวง</b> จึงต้องดึงเคลือบแล้วไล่ทิ้งให้หมด Modified Allen’s test ถามคำถามเดียวว่า <b>ulnar artery เลี้ยงมือแทนได้ไหม</b>หาก radial อุดตันหลังเจาะ ขั้นตอนคือกดทั้งสองเส้น กำแบจนซีด แล้วปล่อยเฉพาะ ulnar มือที่แดงเร็วแปลว่าเจาะได้ ส่วน one-hand technique ลดเข็มตำมือเพราะไม่มีมืออีกข้างถือปลอก · ไฟล์เขียน <b>“อย่าลืมดึงเข็มเคลือบ heparin, one hand technique”</b> และโน้ตให้มือแดงภายใน 15 วินาที",
+  "wrong": [
+   "ทำ Allen’s test แล้ว<b>ปล่อย radial แทน ulnar</b> ผลที่ได้ตอบผิดคำถาม — ที่ถูกคือปล่อย <b>ulnar อย่างเดียว กด radial ค้างไว้</b> แล้วจับเวลาที่ฝ่ามือกลับมาแดง",
+   "<b>เหลือ heparin 0.5 mL ค้างในหลอด</b>เพราะคิดว่ายิ่งมากยิ่งดี ค่าจะดูเหมือน metabolic acidosis — ที่ถูกคือดูดราว 0.2 mL ฉาบทั่วผนัง แล้ว<b>ไล่ออกจนเหลือแค่ค้างในหัวเข็ม</b>",
+   "<b>สวมปลอกเข็มกลับด้วยสองมือ</b>หลังเจาะ เสี่ยงเข็มตำและติด HIV หรือ hepatitis — ที่ถูกคือวางปลอกบนพื้นเรียบ ใช้มือเดียว<b>ตักปลอก (one-hand scoop)</b> หรือทิ้งลงกล่องของมีคมทันที",
+   "ใช้สำลีกด 10 วินาทีแล้วติดเทป แม้ไฟล์ไม่ได้บอกเวลา — ที่ถูกคือ<b>กดแน่น 5 นาที</b> ถ้ากิน anticoagulant หรือเลือดออกง่ายให้ 10 นาที แล้วตรวจสีมือและชีพจร"
+  ],
+  "trap": "ลืมถาม<b>ยาละลายลิ่มเลือดและ FiO2</b> เพราะมัวจำขั้นตอนมือ ในบทผู้ป่วยได้ O2 cannula 3 L/min ต้องเขียนลงใบส่ง และเรื่อง Allen ให้ตอบเวลา<b>พร้อมบอกว่าปกติควรเร็วกว่า 5–7 วินาที</b>",
+  "summary": [
+   "เตรียม: เทียบชื่อกับป้ายข้อมือ ล้างมือ สวมถุงมือ · เข็ม 20 G ดูด heparin 0.2 mL → <b>เปลี่ยนเข็ม 25 G ฉาบ แล้วไล่ทิ้งหมด</b>",
+   "Allen: <b>กดสองเส้น → กำแบจนซีด → ปล่อย ulnar → จับเวลา</b>",
+   "แปลผลตามตำรา: <b>≤ 5–7 วินาทีปกติ · 8–14 ก้ำกึ่ง · ≥ 15 ผิดปกติ</b> ให้เปลี่ยนข้างหรือใช้ femoral",
+   "เจาะ: คลำชีพจร เช็ดแอลกอฮอล์ <b>แทง 45° หันปลายตัดขึ้น</b> รอเลือดดันขึ้นเอง",
+   "หลังเจาะ: <b>กด 5 นาที → ไล่ฟอง → ปิดจุก → คลึง → sticker</b> → ส่งภายใน 15 นาทีตามไฟล์",
+   "ความปลอดภัย: <b>ไม่สวมปลอกคืนสองมือ</b> ทิ้งเข็มลง sharp box ทันทีข้างเตียง",
+   "แทรกซ้อน: <b>hematoma, arterial spasm, thrombosis</b>, ติดเชื้อ และเจ็บจากโดนเส้นประสาท"
+  ],
+  "mnemonic": "<b>“เคลือบ–Allen–แทง 45–กด 5–แปะ”</b> และเข็มใช้มือเดียวเสมอ",
+  "guide": "WHO Guidelines on Drawing Blood: Best Practices in Phlebotomy 2010; AARC Clinical Practice Guideline: Blood Gas Analysis and Hemoximetry 2013",
+  "opinion": "เห็นด้วยกับขั้นตอนในคีย์ <b>ความมั่นใจสูง</b> · <b>ไม่เห็นด้วยกับเกณฑ์ Allen 15 วินาที</b>ในโน้ต ตำราส่วนใหญ่ถือปกติ ≤ 5–7 วินาที และ ≥ 15 วินาทีคือผิดปกติ · แช่น้ำแข็งทำตามไฟล์ได้ แม้หลอดพลาสติกที่ตรวจใน 30 นาทีไม่จำเป็น · one-hand technique ไฟล์ไม่อธิบาย จึงตีความว่าจัดการเข็มด้วยมือเดียว ยังไม่แน่ใจ",
+  "variants": [
+   "Allen’s test มือซีดนาน 18 วินาทีทั้งสองข้าง → <b>ไม่เจาะ radial</b> ใช้ femoral หรือ brachial",
+   "หลังเจาะ 10 นาที นิ้วเย็นซีด คลำ radial ไม่ได้ → <b>arterial occlusion</b> ปรึกษา vascular ทันที",
+   "เข็มตำมือหลังเจาะผู้ป่วย HIV → ล้างน้ำสบู่ แล้วเริ่ม <b>PEP ภายใน 72 ชั่วโมง ยิ่งเร็วยิ่งดี</b>",
+   "pH 7.25 PaCO2 60 HCO3 26 → <b>acute respiratory acidosis</b>"
+  ]
+ }
+}

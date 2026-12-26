@@ -1,0 +1,234 @@
+{
+ "MDCU77|RoA|1": {
+  "interp": "ชาย HIV ไข้ ปวดหัวหนักตอนตื่น แล้วซึม ภาพ CSF สองสีเห็นยีสต์มีวงใส = <b>cryptococcal meningitis</b> ข้อนี้มีคีย์ ถามชื่อสีตามลำดับ ชื่อเชื้อ และ<b>ยาเพียงหนึ่งอย่าง</b> จึงต้องเลือกตัวหลัก",
+  "why": "หมึกอินเดียย้อมพื้นหลังไม่ย้อมเชื้อ จึงเห็นยีสต์สว่างกลางวงใสที่เป็น <b>capsule</b> ส่วน Gram stain ย้อมตัวยีสต์ม่วงเข้มแต่ capsule ไม่ติดสี จึงเป็นวงขาวบนพื้นแดง ยาที่ให้ตอบตัวเดียวคือ <b>amphotericin B</b> เพราะฆ่าเชื้อราโดยจับ ergosterol ให้ผนังรั่ว ขณะที่ fluconazole เพียงยับยั้งการโต ใช้เดี่ยวจึงล้างเชื้อช้าและตายมากกว่า สูตรปัจจุบันให้ <b>liposomal AmB ขนาดสูงครั้งเดียว</b>ร่วมกับ flucytosine และ fluconazole 14 วัน · คีย์ในไฟล์เขียน <b>India ink, Gram stain, Cryptococcus neoformans</b> และ induction ด้วย liposomal amphotericin B + flucytosine + fluconazole ตาม WHO",
+  "wrong": [
+   "ตอบภาพ 2 เป็น <b>Wright หรือ Giemsa stain</b> เพราะพื้นชมพู — จะถูกถ้าเป็นการย้อม bone marrow หรือเลือดหา <b>Talaromyces หรือ Histoplasma</b> ที่เห็นยีสต์เล็กในเซลล์ macrophage",
+   "ตอบ <b>AFB stain</b> เพราะเป็น HIV — จะถูกถ้าภาพเป็น<b>แท่งแดงเรียวบนพื้นฟ้า</b> จาก CSF ที่ protein สูงมาก glucose ต่ำ ซึ่งชี้ TB meningitis",
+   "ตอบเชื้อเป็น <b>Cryptococcus gattii</b> หน้าตาเหมือนกันทุกสี — จะถูกถ้าเป็นคน<b>ภูมิคุ้มกันปกติ</b> มีก้อนในปอดหรือสมอง และเพาะบน CGB agar เปลี่ยนเป็นสีน้ำเงิน",
+   "ตอบยาหนึ่งอย่างเป็น <b>fluconazole</b> ซึ่งอยู่ในสูตรแต่ไม่ใช่ตัวหลักของ induction — จะถูกถ้าถามยาระยะ <b>consolidation หรือ maintenance</b> หรือรักษา CrAg บวกที่ไม่มีอาการ"
+  ],
+  "trap": "ตอบสลับลำดับภาพ 1 กับ 2 หรือเขียนยาเป็นรายการยาวทั้งที่ขอหนึ่งอย่าง — เขียน <b>\"1 = India ink, 2 = Gram stain\"</b> และขึ้นต้นด้วย <b>amphotericin B</b> แล้วค่อยวงเล็บสูตรเต็ม",
+  "summary": [
+   "แกน: <b>พื้นดำวงใส = India ink · ยีสต์ม่วงวงใส = Gram</b> ทั้งคู่คือ capsule ของ C. neoformans",
+   "สีอื่น: mucicarmine ย้อม capsule แดง · GMS ย้อมผนังดำ · <b>CrAg ไวสุด</b> (India ink ~70–80%)",
+   "Induction WHO 2022: <b>L-AmB 10 mg/kg × 1 + 5-FC 100 mg/kg/วัน + fluconazole 1,200 mg/วัน 14 วัน</b>",
+   "ทางเลือกในไทย: <b>AmB deoxycholate 0.7–1 mg/kg/วัน + fluconazole 800–1,200 mg</b> 2 สัปดาห์",
+   "Consolidation fluconazole 800 mg 8 สัปดาห์ → maintenance 200 mg จน <b>CD4 &gt; 200 หรือ &gt; 100 ร่วมกับ viral load กดได้</b>",
+   "Opening pressure ≥ 25 cmH₂O → <b>ระบายซ้ำทุกวัน</b>จนความดันและอาการคงที่",
+   "ART เริ่มที่ <b>4–6 สัปดาห์</b> · พิษ AmB: ไตวาย K และ Mg ต่ำ ไข้หนาวสั่นขณะให้"
+  ],
+  "mnemonic": "<b>\"หมึก–แกรม–นีโอ–แอมโฟ\"</b> สี่ช่องคำตอบเรียงตามข้อ",
+  "guide": "WHO Guidelines for Cryptococcal Disease in People Living with HIV 2022; NEJM Images in Clinical Medicine 2018 (ตามที่คีย์อ้าง)",
+  "opinion": "<b>เห็นด้วยกับคีย์ทุกส่วน ความมั่นใจสูง</b> ภาพตรงกับคำตอบ โจทย์ใช้คำว่า antibiotics แต่ต้องตอบ antifungal ถ้าให้เขียนหนึ่งอย่างเลือก <b>amphotericin B</b> ถ้ามีที่ให้เติมสูตรเต็มกับ therapeutic LP",
+  "variants": [
+   "HIV ภาคเหนือ ผื่นตุ่มมีสะดือ ยีสต์แบ่งตัวมีผนังกั้นกลาง → <b>Talaromyces marneffei</b> ให้ amphotericin B",
+   "ให้ AmB วันที่ 5 K 2.4 Cr 2.0 → <b>ให้ KCl, Mg และ NSS</b> ปรับขนาดหรือเปลี่ยนเป็น liposomal",
+   "ได้ flucytosine แล้ว WBC 1,800 → <b>bone marrow suppression</b> ลดขนาดตามไต",
+   "ผ่านครบ 2 สัปดาห์ ยังไม่เริ่ม ART อาการดี → <b>เริ่ม ART สัปดาห์ที่ 4–6</b>"
+  ]
+ },
+ "MDCU77|RoA|2": {
+  "interp": "ชาย 45 ปี thyrotoxicosis T3 สูง TSH ต่ำมาก <b>ต่อมไม่โตแต่มีก้อน 2 cm</b> scan เข้มที่กลีบขวา = <b>toxic thyroid adenoma</b> ถามวินิจฉัยและวางแผน ต้องมีทั้งยาคุมอาการและวิธีรักษาถาวร",
+  "why": "ก้อนมี mutation ของ TSH receptor จึงสร้างฮอร์โมนเองโดยไม่รอ TSH เมื่อ TSH ถูกกดเหลือ 0.003 <b>เนื้อปกติจึงหยุดจับสาร</b> ส่วนก้อนยังเข้ม ในภาพเห็นจุดเข้มที่กลีบขวาและกลีบซ้ายจางกว่าแต่ยังไม่หายสนิท ข้อมูลที่ช่วยคือต่อมไม่โตและไม่มีตาโปน จึงไม่ใช่ Graves ส่วน lid lag พบได้ทุกสาเหตุ ก้อนชนิดนี้<b>ไม่หายด้วย antithyroid drug</b> จึงใช้ยาเพียงเตรียมก่อน <b>RAI หรือผ่าตัด</b> · คีย์เขียน <b>\"Toxic thyroid adenoma\"</b> รักษาด้วย surgery/radioiodine, methimazole เตรียม และ atenolol 25–50 mg/day",
+  "wrong": [
+   "<b>Graves disease</b> thyrotoxic และ lid lag เหมือนกัน แต่ต้องจับสารทั่วต่อม — จะถูกถ้าเป็นหญิง 30 ปี ต่อมโตเรียบมี bruit <b>ตาโปน TRAb บวก</b> และ scan เข้มทั้งสองกลีบ",
+   "<b>Toxic multinodular goiter</b> มีหลายก้อนสลับเข้มจาง — จะถูกถ้าเป็นหญิง 68 ปี คอโตมา 20 ปี <b>คลำได้หลายก้อน</b> และ scan เป็นหย่อม ๆ",
+   "<b>Subacute thyroiditis</b> thyrotoxic ได้แต่ uptake ต่ำทั้งต่อม เพราะฮอร์โมนรั่วไม่ใช่สร้างเพิ่ม — จะถูกถ้า<b>เจ็บคอด้านหน้าหลังเป็นหวัด ESR สูง</b> และ scan แทบไม่เห็นต่อม",
+   "วางแผนให้ <b>methimazole 18 เดือนแล้วหยุด</b>แบบ Graves ซึ่งก้อนจะกลับมาทำงานทันที — จะถูกถ้าเป็นผู้ป่วยที่<b>ทำ definitive ไม่ได้</b> และตั้งใจให้ขนาดต่ำระยะยาว"
+  ],
+  "trap": "เห็นกลีบซ้ายยังจับสารแล้วเปลี่ยนไปตอบ Graves หรือ TMNG — ให้ใช้<b>ก้อนเดี่ยวที่คลำได้ตรงกับจุดเข้ม</b>เป็นตัวตัดสิน และอย่าสั่ง <b>FNA ใน hot nodule</b> เพราะแทบไม่เป็นมะเร็งและอ่านผลหลอก",
+  "summary": [
+   "แกน: <b>TSH ต่ำ + ก้อนเดี่ยว + scan เข้มที่ก้อน = toxic adenoma</b> ไม่ต้อง FNA",
+   "ลำดับตรวจ: ก้อน → TSH · <b>TSH ต่ำ → scan</b> · TSH ปกติหรือสูง → US แล้ว FNA ตามเกณฑ์ขนาดและลักษณะ",
+   "มักเป็น <b>T3 toxicosis</b> คือ T3 สูงแต่ T4 อาจปกติ จึงต้องส่ง T3 ด้วยเมื่อ TSH ต่ำ",
+   "คุมอาการ: <b>β-blocker</b> · เตรียม euthyroid ด้วย methimazole ในผู้สูงอายุ โรคหัวใจ หรือก่อนผ่า",
+   "RAI: เนื้อปกติที่ถูกกดไม่จับสาร <b>hypothyroid จึงน้อยกว่า Graves</b> · ห้ามในตั้งครรภ์/ให้นม",
+   "ผ่าตัด: <b>ipsilateral lobectomy</b> เหมาะกับก้อนใหญ่ &gt; 4 cm กดเบียด หรือสงสัยมะเร็งร่วม",
+   "ภาวะแทรกซ้อนที่ต้องหา: <b>AF, heart failure, osteoporosis</b> · ติดตาม TFT หลังรักษา"
+  ],
+  "mnemonic": "<b>\"ก้อนเดียวร้อน: ไม่เจาะ ไม่หายด้วยยา ใช้แร่หรือตัดครึ่ง\"</b>",
+  "guide": "ATA Guidelines for Diagnosis and Management of Hyperthyroidism 2016; Harrison's Principles of Internal Medicine 21st ed. (2022)",
+  "opinion": "<b>เห็นด้วยกับคีย์ toxic adenoma ความมั่นใจสูง</b> แม้ภาพในไฟล์กลีบซ้ายยังจับสาร ไม่ suppress แบบตำรา จึงใช้บริบทก้อนเดี่ยวและต่อมไม่โตช่วยตัดสิน ส่วนการผ่าตัดควรระบุ<b>เป็น lobectomy</b> ไม่ใช่ตัดทั้งต่อม",
+  "variants": [
+   "หญิงผอมลง ใจสั่น scan ไม่จับสาร thyroglobulin ต่ำ → <b>factitious thyrotoxicosis</b> กินฮอร์โมนเอง",
+   "หญิงตั้งครรภ์ 9 สัปดาห์ แพ้ท้องมาก TSH ต่ำ T4 สูงเล็กน้อย hCG สูง → <b>gestational thyrotoxicosis</b>",
+   "ชาย 70 ปี คอโตหลายก้อน ฉีดสี CT แล้ว 3 สัปดาห์ใจสั่น → <b>Jod–Basedow phenomenon</b>",
+   "ก้อน 2 cm TSH 2.1 US ดำ ขอบขรุขระ microcalcification → <b>FNA</b>"
+  ]
+ },
+ "MDCU77|RoA|3": {
+  "interp": "EKG หัวใจเต้นเร็ว QRS แคบ ราว 150 ครั้ง/นาที มีคลื่นฟันเลื่อยใน II, III, aVF = <b>typical atrial flutter 2:1</b> ถามให้อ่านเป็นระบบ โดยข้อสอบจริง<b>มี RBBB เพิ่ม</b>จึงต้องอ่าน QRS ให้ครบ",
+  "why": "วงจรหมุนทวนเข็มรอบ tricuspid annulus ผ่าน <b>cavotricuspid isthmus</b> ดัน atrium จากล่างขึ้นบน flutter wave จึง<b>ลบใน II, III, aVF และบวกใน V1</b> atrium ราว 300–330 ครั้ง AV node ปล่อยผ่านทุกสองครั้งได้ราว 150 ในภาพ lead II ยาวมีช่วง R–R กว้างขึ้นตอนต้นและตอนท้าย บอกว่าบางช่วงนำ 3:1 ซึ่งเผยฟันเลื่อยให้เห็นชัด ถ้ามี RBBB ร่วม QRS จะกว้างและ<b>ต้องแยกจาก VT</b> ก่อนรักษา · คีย์อ่านว่า <b>atrial ~330, ventricular ~156, 2:1 with variable 3:1 block</b>, normal axis, QRS 80 ms และไฟล์เตือนว่าข้อสอบจริงมี RBBB",
+  "wrong": [
+   "<b>AVNRT (SVT)</b> แคบและสม่ำเสมอเหมือนกัน แต่ไม่มีฟันเลื่อย P ซ่อนท้าย QRS — จะถูกถ้าเป็นหญิง 28 ปี อัตรา 190 <b>pseudo R' ใน V1</b> แล้วหยุดทันทีหลัง adenosine",
+   "<b>Sinus tachycardia</b> อัตราไม่ค่อยนิ่งที่ 150 และมี P บวกใน II — จะถูกถ้าเป็นผู้ป่วยไข้ 39.5 °C เสียน้ำ <b>อัตราแกว่ง 125–140</b> และ P หน้า QRS ทุกตัว",
+   "<b>Atrial fibrillation</b> เพราะเห็น R–R ไม่เท่าบางช่วง — จะถูกถ้า R–R <b>ไม่เท่ากันตลอดและไม่มีคลื่นรูปซ้ำ</b> ข้อนี้ R–R เปลี่ยนเป็นเท่าของช่วง flutter จึงไม่ใช่",
+   "อ่านคลื่นฟันเลื่อยเป็น <b>ST depression หรือ inferior ischemia</b> — จะถูกถ้าเป็นคนเจ็บอกที่<b>อัตรา 80 มี P ชัด และ ST กดราบ ≥ 1 mm</b> ใน II, III, aVF"
+  ],
+  "trap": "เขียนแค่ SVT rate 150 — ให้<b>กลับหัวกระดาษดู II, III, aVF</b> หรือมองช่วงที่นำ 3:1 จะเห็นฟันเลื่อย และเขียน<b>อัตราของ atrium กับ ventricle พร้อมสัดส่วนการนำ</b>เสมอ",
+  "summary": [
+   "แกน: <b>สม่ำเสมอ ~150 QRS แคบ = คิดถึง flutter 2:1 จนกว่าจะพิสูจน์ได้</b>",
+   "ลำดับอ่าน: rate → rhythm → P/flutter wave → การนำ AV → axis → <b>QRS width</b> → ST–T → สรุป",
+   "Adenosine หรือ vagal maneuver <b>เผยฟันเลื่อย ไม่ได้หยุด flutter</b> ต่างจาก AVNRT ที่มักหยุดทันที",
+   "QRS กว้าง + เร็ว: ถ้าแยกไม่ได้ <b>รักษาแบบ VT</b> · RBBB แบบเดิมใน EKG เก่าช่วยยืนยัน",
+   "ความดันตก เจ็บอก น้ำท่วมปอด → <b>synchronized cardioversion 50–100 J</b> ขึ้นไป",
+   "คงที่ → <b>β-blocker หรือ diltiazem/verapamil</b> (เลี่ยงใน HFrEF) และ anticoagulant ตาม CHA₂DS₂-VASc",
+   "หายขาด: <b>CTI ablation</b> · หาเหตุ: thyrotoxicosis, PE, โรคลิ้นหัวใจ, COPD, หลังผ่าตัดหัวใจ"
+  ],
+  "mnemonic": "<b>\"300 หาร 2 = 150\"</b> เห็น 150 ให้หาฟันเลื่อย",
+  "guide": "ACC/AHA/ACCP/HRS Guideline for Atrial Fibrillation 2023; ESC Guidelines for Supraventricular Tachycardia 2019",
+  "opinion": "<b>เห็นด้วยกับคีย์ ความมั่นใจสูง</b>สำหรับภาพนี้ แต่ไฟล์บอกว่า<b>ข้อสอบจริงมี RBBB ด้วย</b> ภาพจึงเป็นตัวแทน ถ้าเห็น QRS ≥ 120 ms กับ rsR' ใน V1 ให้สรุปเป็น atrial flutter with RBBB และเอ่ยเรื่องแยก VT",
+  "variants": [
+   "Regular wide QRS 180/min ชาย 65 ปี เคย MI ความดัน 100/60 → <b>VT</b> ให้ amiodarone หรือช็อก",
+   "WPW + AF QRS กว้างไม่สม่ำเสมอ 220/min → <b>procainamide หรือช็อก</b> ห้าม diltiazem",
+   "ผู้สูงอายุกิน digoxin คลื่นไส้ เห็นภาพเหลือง atrial tachycardia + AV block → <b>digoxin toxicity</b>",
+   "Flutter 2:1 หญิง 35 ปี น้ำหนักลด มือสั่น ขี้ร้อน → ตรวจ <b>TSH</b>"
+  ]
+ },
+ "MDCU77|RoA|4": {
+  "interp": "หญิง 55 ปี ปวดลิ้นปี่ 10/10 โน้มตัวแล้วดีขึ้น amylase 695 lipase 954 พร้อม ALT 150 และ bilirubin 4 = <b>acute pancreatitis ที่น่าจะมาจากนิ่ว</b> ถามแปล lab โรคเดียว และตรวจเพิ่มหนึ่งอย่าง",
+  "why": "หารด้วย ULN จะเห็นว่า amylase 5 เท่าและ lipase 6 เท่า เกินเกณฑ์ <b>3 เท่าของ revised Atlanta</b> รวมกับอาการปวดจึงวินิจฉัยได้ การโน้มตัวทำให้ตับอ่อนที่บวมห่างจาก peritoneum ด้านหลัง ปวดจึงลด ตัวเลขตับช่วยหาเหตุ <b>ALT 150 คือ 3.75 เท่า</b> ชี้ไปทางนิ่วที่ผ่าน ampulla แล้วอุดชั่วคราว R ratio 3.2 จึงเป็นแบบผสม คำตอบตรวจเพิ่มคือ <b>ultrasound</b> เพื่อดูนิ่วและ CBD ข้อสังเกตคือ direct bilirubin เพียง 25% ซึ่งไม่เข้ากับการอุดตันนัก · คีย์เขียน <b>&gt; 3× ULN, R ratio 3.2 mixed, Acute pancreatitis, Ultrasound abdomen</b>",
+  "wrong": [
+   "<b>Acute cholangitis</b> bilirubin สูงและมีนิ่ว CBD ได้ แต่ต้องมีการติดเชื้อ — จะถูกถ้ามี<b>ไข้หนาวสั่น ตาเหลือง ปวด RUQ</b> WBC 18,000 ซึ่งต้องให้ยาและ ERCP ใน 24 ชั่วโมง",
+   "<b>Peptic ulcer disease</b> ปวดลิ้นปี่สัมพันธ์อาหารเหมือนกัน แต่เอนไซม์ไม่ขึ้นถึง 6 เท่า — จะถูกถ้าปวดแสบเป็นเดือน <b>กินยาลดกรดแล้วหาย</b> lipase ปกติ",
+   "<b>Inferior MI</b> ปวดลิ้นปี่รุนแรงได้ — จะถูกถ้าเป็นคนเบาหวาน เหงื่อแตก <b>troponin สูงและ ST ยกใน II, III, aVF</b> จึงควรทำ EKG ในคนอายุเกิน 40 ทุกราย",
+   "ตอบตรวจเพิ่มเป็น <b>ERCP</b> ทันทีเพราะเหลือง ซึ่งเสี่ยงทำให้ตับอ่อนแย่ลง — จะถูกถ้ามี <b>cholangitis หรือท่อน้ำดีอุดตันต่อเนื่อง</b> ไม่ใช่นิ่วที่หลุดไปแล้ว"
+  ],
+  "trap": "โจทย์ขอ 1 โรคและ 1 การตรวจ แต่เขียนหลายอย่างจนถูกหัก — เขียน <b>\"Acute pancreatitis\"</b> และ <b>\"Ultrasound abdomen\"</b> นำ ส่วนนิ่วเป็นสาเหตุให้ใส่ในวงเล็บ",
+  "summary": [
+   "แกน: <b>เทียบเท่าของ ULN ทุกตัว</b> amylase 5×, lipase 6×, ALT 3.75×, ALP 1.2×",
+   "R ratio = (ALT/ULN) ÷ (ALP/ULN) = <b>3.2 → mixed pattern</b> (&gt; 5 hepatocellular, &lt; 2 cholestatic)",
+   "ALT &gt; 150 U/L ใน 48 ชั่วโมงแรก → <b>gallstone pancreatitis</b> ความน่าจะเป็นราว 85–95% แต่ค่าปกติตัดนิ่วไม่ได้",
+   "US เห็นนิ่วในถุงน้ำดีดี แต่<b>นิ่วใน CBD พลาดได้</b> → สงสัยต่อให้ MRCP หรือ EUS",
+   "CT เมื่อวินิจฉัยไม่ชัดหรือไม่ดีขึ้นใน <b>48–72 ชั่วโมง</b> เพื่อดู necrosis",
+   "BISAP ≥ 3 เสี่ยงตายสูง: <b>B</b>UN &gt; 25, <b>I</b>mpaired mental, <b>S</b>IRS, <b>A</b>ge &gt; 60, <b>P</b>leural effusion",
+   "รักษา: LR แบบพอดี คุมปวด กินเร็ว แล้ว <b>cholecystectomy ในรอบนอนเดียวกัน</b>"
+  ],
+  "mnemonic": "<b>\"โน้มแล้วดี = ตับอ่อน · ALT เกินร้อยห้าสิบ = นิ่ว\"</b>",
+  "guide": "Revised Atlanta Classification 2012; ACG Guideline: Management of Acute Pancreatitis 2024",
+  "opinion": "<b>เห็นด้วยกับคีย์ทั้งสามข้อย่อย ความมั่นใจสูง</b> ค่าปกติในวงเล็บเป็นของที่ Claude เติมตามคีย์ ส่วน DB 1.0 จาก TB 4.0 ไม่เข้ากับท่ออุดตัน <b>อาจจำค่ามาคลาดเคลื่อน</b> จึงเขียนแค่ hyperbilirubinemia แล้วหานิ่ว",
+  "variants": [
+   "หลัง ERCP 6 ชั่วโมง ปวดลิ้นปี่ lipase 5 เท่า → <b>post-ERCP pancreatitis</b>",
+   "ตับอ่อนอักเสบซ้ำ ชาย 60 ปี IgG4 สูง ตับอ่อนบวมเหมือนไส้กรอก → <b>autoimmune pancreatitis</b> ให้ steroid",
+   "US ปกติสองครั้ง Ca 12.8 PTH สูง → <b>primary hyperparathyroidism</b> เป็นต้นเหตุ",
+   "ปวดเรื้อรัง ถ่ายเป็นมัน เบาหวาน CT เห็นหินปูนในตับอ่อน → <b>chronic pancreatitis</b>"
+  ]
+ },
+ "MDCU77|RoA|5": {
+  "interp": "ชาย 45 ปี แสบร้อนหน้าและหูอื้อ ผื่นเป็นตุ่มน้ำกลุ่มที่แก้มล่าง คาง ริมฝีปากล่างขวา = <b>herpes zoster V3</b> ถามบรรยายผื่น โรค และ<b>ระบบที่ต้องตรวจเพิ่ม</b> ซึ่งคีย์กับการตีความของเราต่างกัน",
+  "why": "V3 เลี้ยงผิวหนังตั้งแต่หน้าหู ขมับ ลงมาที่คางและริมฝีปากล่าง ผื่นในภาพกระจายตามแนวนี้ข้างขวา มีทั้งตุ่มน้ำ รอยถลอก และสะเก็ด คือ<b>หลายระยะพร้อมกัน</b> ตามที่ไวรัสออกมาเป็นระลอก การมี<b>หูอื้อ</b>ไม่ใช่อาการของ V3 จึงชี้ว่าเชื้ออาจลามถึง geniculate ganglion และ CN VIII ต้องหา <b>Ramsay Hunt syndrome</b> ด้วยการส่องหู ตรวจ CN VII และการได้ยิน เพราะเปลี่ยนการรักษาเป็นเพิ่ม steroid · คีย์เขียน <b>\"groups of multistage vesicular lesions on erythematous base, right unilateral dermatome V3\"</b> และตอบข้อท้ายเป็น PCR VZV จาก vesicle",
+  "wrong": [
+   "<b>Impetigo</b> ที่หน้ามีสะเก็ดเหมือนกัน แต่เป็นสีน้ำผึ้งและไม่เรียงตามเส้นประสาท — จะถูกถ้าเป็นเด็ก 5 ปี <b>honey-colored crust รอบจมูก</b> ไม่ปวดแสบนำ กระจายสองข้าง",
+   "<b>Herpes labialis (HSV-1)</b> ขึ้นที่ริมฝีปากได้ แต่เป็นกระจุกเล็กและเป็นซ้ำที่เดิม — จะถูกถ้ามี<b>ตุ่มกลุ่มเดียวที่ขอบปาก</b> ขนาดไม่กี่มิลลิเมตร ไม่ลามถึงแก้มและหน้าหู",
+   "<b>Pseudofolliculitis หรือ sycosis barbae</b> เป็นตุ่มในแนวหนวดเครา — จะถูกถ้าเป็นชายโกนหนวดบ่อย <b>ตุ่มหนองตรงรูขนสองข้าง</b> คันมากกว่าแสบ และดีขึ้นเมื่อหยุดโกน",
+   "ตอบว่าต้องตรวจ<b>ตา</b>เป็นอันดับแรก — จะถูกถ้าผื่นอยู่เขต V1 คือ<b>หน้าผากหรือปลายจมูก (Hutchinson sign)</b> ซึ่งเสี่ยง keratitis และ uveitis"
+  ],
+  "trap": "เขียนข้อท้ายแค่ PCR ตามคีย์หรือแค่ตรวจหูอย่างเดียว — เขียนสองส่วนในคำตอบเดียวคือ <b>ENT + CN VII + CN VIII</b> และ <b>\"PCR VZV เมื่อผื่นไม่ชัด\"</b> จะได้คะแนนทั้งสองการตีความ",
+  "summary": [
+   "แกน: <b>grouped vesicles หลายระยะ บนพื้นแดง ข้างเดียว ตาม V3</b> = herpes zoster",
+   "Dermatome หน้า: V1 หน้าผาก–จมูก · V2 แก้ม–ริมฝีปากบน · <b>V3 คาง–ริมฝีปากล่าง–หน้าหู</b> (มุมกรามเป็น C2–C3)",
+   "หูอื้อ → <b>otoscopy, Rinne/Weber, audiogram, facial nerve</b> และดู nystagmus",
+   "ดูในปาก: V3 ทำให้มีแผลที่<b>ลิ้น 2/3 หน้า กระพุ้งแก้ม เหงือกล่าง</b>ข้างเดียว",
+   "ส่ง PCR เมื่อผื่นไม่เป็นแบบฉบับ กระจาย หรือภูมิต่ำ · Tzanck เห็น multinucleated giant cell <b>แต่แยก HSV ไม่ได้</b>",
+   "ยาใน 72 ชั่วโมง: <b>valacyclovir 1 g tid หรือ acyclovir 800 mg × 5 ครั้ง 7 วัน</b> · เกินแล้วแต่ยังมีตุ่มใหม่ก็ให้",
+   "อายุ &lt; 50 ปี รุนแรงหรือเป็นซ้ำ → <b>ตรวจ HIV</b> · แพร่อีสุกอีใสได้จนแห้งเป็นสะเก็ด"
+  ],
+  "mnemonic": "<b>\"V3 + หูอื้อ = ส่องหู ยิงฟัน ฟังเสียง\"</b>",
+  "guide": "Harrison's Principles of Internal Medicine 21st ed. (2022) บท Varicella-Zoster Virus Infections; Recommendations for the Management of Herpes Zoster (Clin Infect Dis 2007)",
+  "opinion": "เห็นด้วยกับคีย์เรื่องผื่นและ herpes zoster แต่<b>ไม่เห็นด้วยกับข้อท้ายที่คีย์ตอบ PCR VZV</b> เพราะโจทย์ถามว่าต้องตรวจระบบใดเพิ่มและให้อาการหูอื้อมา จึงควรเป็นหู, CN VII และ CN VIII เพื่อหา Ramsay Hunt ส่วน PCR ใช้เมื่อผื่นไม่ชัด ความมั่นใจปานกลางถึงสูง ตอนสอบเขียนทั้งสองอย่าง",
+  "variants": [
+   "หน้าเบี้ยวขวา ตุ่มในรูหู เวียนหัว 1 วัน → <b>Ramsay Hunt</b> valacyclovir + prednisolone",
+   "ปวดแสบแก้มขวา 2 วัน ยังไม่มีผื่น ฟันปกติ → <b>นัดดูซ้ำใน 48 ชั่วโมง</b> อาจเป็น zoster ระยะนำ",
+   "ปวดแปลบเป็นวินาทีที่คางเมื่อแปรงฟัน ไม่มีผื่น → <b>trigeminal neuralgia</b> ให้ carbamazepine",
+   "หญิงตั้งครรภ์ไม่เคยเป็นอีสุกอีใส สัมผัสผื่น zoster เปิด → <b>ตรวจ VZV IgG แล้วให้ VZIG</b>"
+  ]
+ },
+ "MDCU77|RoA|6": {
+  "interp": "ชาย 16 ปี บวมทั้งตัว โปรตีน 3+ แต่<b>ไม่มีเม็ดเลือดแดง</b> ภาพเป็นเซลล์กลมอัดด้วยหยดไขมันแวว = <b>oval fat body</b> ถามอ่าน smear กับ DDx 2 โรค ซึ่งต้องเป็นสาเหตุของ <b>nephrotic syndrome</b>",
+  "why": "Podocyte เสียทำให้ albumin รั่ว ตับจึงสร้างโปรตีนรวมถึง <b>lipoprotein เพิ่ม</b> ไขมันที่กรองผ่าน glomerulus ถูกเซลล์ท่อไตดูดกลับจนอัดเต็มเซลล์แล้วหลุดลงปัสสาวะ จึงเห็นเม็ดกลมใสขนาดต่างกันในเซลล์เดียว ใต้แสงโพลาไรซ์เป็น <b>Maltese cross</b> การไม่มี RBC และ cast เม็ดเลือดช่วยแยกจาก nephritic ในวัย 16 ปี โรคที่ควรขึ้นก่อนคือ <b>minimal change disease</b> และ FSGS · คีย์เขียน <b>\"Oval fat bodies (renal tubular epithelial cells engorged with refractile lipid droplets)\"</b> และ DDx เป็น minimal change disease กับ membranous nephropathy",
+  "wrong": [
+   "<b>RBC cast</b> เป็นแท่งยาวอัดเม็ดเลือดขนาดเท่ากัน ไม่ใช่หยดใสขนาดต่างกัน — จะถูกถ้าเป็นเด็กปัสสาวะสีโค้ก ความดันสูง <b>C3 ต่ำหลังเจ็บคอ 2 สัปดาห์</b> คือ PSGN",
+   "<b>WBC หรือ WBC clump</b> เซลล์กลมเหมือนกัน แต่มีนิวเคลียสและไม่แวว — จะถูกถ้าเป็นหญิงปัสสาวะแสบขัด <b>leukocyte esterase และ nitrite บวก</b> WBC เต็ม field",
+   "<b>IgA nephropathy</b> พบบ่อยในวัยรุ่นแต่เด่นที่ปัสสาวะเป็นเลือด — จะถูกถ้าชาย 16 ปีนี้<b>ปัสสาวะแดงพร้อมกับเป็นหวัด</b> และโปรตีนเพียง 1+",
+   "สรุปบวมจาก <b>ตับแข็งหรือหัวใจวาย</b> — จะถูกถ้าปัสสาวะไม่มีโปรตีน และมี<b>ascites เด่นกับ spider nevi</b> หรือ JVP สูง orthopnea ซึ่งไม่ทำให้หนังตาบวมตอนเช้า"
+  ],
+  "trap": "เห็นหยดกลมใสแล้วเขียนว่าเป็นฟองอากาศหรือเม็ดเลือดแดง — ให้ดูว่า<b>ขนาดไม่เท่ากันและรวมอยู่ในเซลล์เดียว</b> แล้วเขียนต่อว่า <b>lipiduria → nephrotic syndrome</b> ก่อนให้ DDx",
+  "summary": [
+   "แกน: <b>oval fat body + โปรตีน 3+ ไม่มี RBC = nephrotic syndrome</b>",
+   "เกณฑ์: <b>โปรตีน &gt; 3.5 g/วัน, albumin &lt; 3 g/dL</b>, บวม, hyperlipidemia",
+   "วัยรุ่น: MCD, FSGS · ผู้ใหญ่: <b>membranous (anti-PLA2R)</b>, FSGS, เบาหวาน, amyloid · หญิงสาวคิด lupus class V",
+   "ส่ง: UPCR, albumin, lipid, Cr, <b>C3/C4, ANA, HBsAg, anti-HCV, anti-HIV</b>",
+   "Renal biopsy: <b>อายุ &gt; 12 ปี</b>, ไม่ตอบ steroid, มี hematuria/HT/C3 ต่ำ หรือไตเสื่อม",
+   "MCD: <b>prednisolone 1 mg/kg (ไม่เกิน 80 mg)</b> ลดบวมด้วยจำกัดเกลือและ loop diuretic",
+   "แทรกซ้อน: <b>ลิ่มเลือด (renal vein thrombosis)</b>, ติดเชื้อ pneumococcus/SBP, AKI, vitamin D ต่ำ ไขมันสูง"
+  ],
+  "mnemonic": "<b>\"หยดมันในเซลล์ = เนโฟรติก · แท่งเลือด = เนไฟรติก\"</b>",
+  "guide": "KDIGO Glomerular Diseases Guideline 2021; Harrison's Principles of Internal Medicine 21st ed. (2022)",
+  "opinion": "<b>เห็นด้วยกับคีย์เรื่อง oval fat body ความมั่นใจสูง</b> DDx คีย์ให้ MCD กับ membranous แต่อายุ 16 ปี FSGS พบบ่อยกว่า membranous ตอบ <b>MCD + FSGS</b> แล้ววงเล็บ membranous · คนละข้อกับ RBC cast + ผื่นของรุ่น 78",
+  "variants": [
+   "Nephrotic ปวดเอวทันที ปัสสาวะเป็นเลือด ไตข้างเดียวโต → <b>renal vein thrombosis</b>",
+   "ชาย 17 ปี ให้ steroid 16 สัปดาห์ โปรตีนไม่ลด → <b>steroid-resistant</b> biopsy หา FSGS",
+   "ชาย 55 ปี nephrotic anti-PLA2R บวก → <b>primary membranous nephropathy</b>",
+   "Nephrotic เด็ก ไข้ ปวดท้อง กดเจ็บทั่ว → <b>spontaneous bacterial peritonitis</b> เจาะน้ำและให้ ceftriaxone"
+  ]
+ },
+ "MDCU77|RoA|7": {
+  "interp": "ชาย 30 ปี เหนื่อย น้ำหนักลด <b>หน้าบวม 2 สัปดาห์</b> มีต่อมเหนือไหปลาร้า ฟิล์มสองท่าเห็น mediastinum กว้างและ retrosternal ทึบ = <b>anterior mediastinal mass กับ SVC syndrome</b> ถามอ่าน DDx 3 และโรคที่คิดถึง",
+  "why": "ท่าข้างเป็นตัวบอกช่อง ปกติหลัง sternum เป็นปอดจึงดำ ในภาพ<b>ช่อง retrosternal ทึบ</b>ตามลูกศรจึงเป็นก้อนด้านหน้า ท่าตรงเห็นขอบเป็นพูสองข้างโดยยังเห็นหลอดเลือดขั้วปอดทะลุก้อน ก้อนกด <b>SVC</b> ซึ่งผนังบางความดันต่ำ เลือดจากหัวและแขนกลับไม่ได้ หน้าจึงบวมเร็ว โตเร็วพร้อมต่อมเหนือไหปลาร้าและน้ำหนักลดในชายหนุ่มเข้ากับ <b>lymphoma</b> มากที่สุด และต่อมนั้นคือจุดตัดชิ้นเนื้อที่ปลอดภัยที่สุด · คีย์อ่านว่า <b>\"opacification of retrosternal airspace; mild tracheal deviation to right; widening of mediastinum\"</b> DDx 4T/5T และ Dx: anterior mediastinal mass",
+  "wrong": [
+   "<b>Thymoma</b> อยู่ช่องหน้าเหมือนกัน แต่พบวัย 40–60 ปี โตช้า ไม่มีต่อมโต — จะถูกถ้าเป็นหญิง 52 ปี <b>หนังตาตก กลืนลำบาก anti-AChR บวก</b> ก้อนขอบชัดข้างเดียว",
+   "<b>Germ cell tumor</b> เป็นคู่แข่งหลักในชายหนุ่ม — จะถูกถ้า <b>AFP หรือ β-hCG สูงมาก</b> หรือก้อนมีไขมันกับหินปูน และอาจพบรอยโรคที่อัณฑะ",
+   "<b>Pericardial effusion หรือ cardiomegaly</b> เงากลางอกกว้างเหมือนกัน แต่กว้างส่วนล่างเป็นรูปขวดน้ำ — จะถูกถ้า<b>JVP สูง heart sound เบา pulsus paradoxus</b> และ echo พบน้ำ",
+   "ให้ <b>dexamethasone ก่อนตัดชิ้นเนื้อ</b>เพราะหน้าบวม ทำให้ lymphoma ยุบจนอ่านผลไม่ได้ — จะถูกถ้ามี <b>stridor หรือหลอดลมถูกกดจนคุกคามชีวิต</b> ซึ่งรอไม่ได้"
+  ],
+  "trap": "ตอบ provisional diagnosis แค่ชื่อก้อนโดย<b>ไม่อธิบายหน้าบวม</b> — เขียนให้ครบ <b>\"anterior mediastinal mass, likely lymphoma, with SVC syndrome\"</b> และถ้าเห็น opacity ที่ minor fissure ให้รายงาน loculated effusion",
+  "summary": [
+   "แกน: <b>retrosternal ทึบ + หน้าบวม + LN เหนือไหปลาร้า = ก้อนหน้า + SVC syndrome</b> คิดถึง lymphoma",
+   "อ่านฟิล์ม: technical → trachea → mediastinum → <b>hilum overlay</b> → ปอด → pleura/fissure → หัวใจ → กระดูก",
+   "DDx 4T: <b>Terrible lymphoma, Thymoma, Teratoma/GCT, Thyroid</b> (+ thoracic aorta)",
+   "ชนิด lymphoma ที่ช่องหน้า: <b>nodular sclerosis Hodgkin, PMBCL, T-lymphoblastic</b>",
+   "ตรวจ SVC: หน้าและแขนบวม <b>หลอดเลือดหน้าอกโป่ง</b> Pemberton sign เป็นมากตอนก้มหรือนอน",
+   "ทำต่อ: ยกหัวสูง <b>CT contrast</b>, AFP, β-hCG, LDH, <b>excisional biopsy ต่อมน้ำเหลือง</b>",
+   "ฉุกเฉินจริง (stridor, สมองบวม, ช็อก) → <b>endovascular stent</b> ± steroid · เลี่ยงดมยาและนอนราบ"
+  ],
+  "mnemonic": "<b>\"หน้าบวม ก้อนหน้า ต่อมบน = ตัดต่อมก่อนให้ยา\"</b>",
+  "guide": "Harrison's Principles of Internal Medicine 21st ed. (2022) บท Oncologic Emergencies; NCCN Guidelines: Hodgkin Lymphoma 2024",
+  "opinion": "<b>เห็นด้วยกับคีย์</b> เราเติมว่าน่าจะเป็น lymphoma กับ SVC syndrome <b>ความมั่นใจปานกลางถึงสูง</b> ภาพเป็นภาพใกล้เคียง ของจริงมี loculated effusion ที่ minor fissure ด้วย คำที่ห้ามขาดคือ anterior mediastinal mass",
+  "variants": [
+   "ชาย 65 ปี สูบบุหรี่ หน้าบวม ก้อน hilum ขวา Na 118 → <b>small cell lung cancer</b> กับ SIADH",
+   "T-lymphoblastic lymphoma ก่อนเคมี LDH 3,000 uric acid 11 → ป้องกัน <b>tumor lysis syndrome</b>",
+   "ฟอกไต catheter ที่คอมา 1 ปี หน้าและแขนบวม → <b>catheter-related SVC thrombosis/stenosis</b>",
+   "ชิ้นเนื้อเห็น Reed–Sternberg cell CD15+ CD30+ → <b>classical Hodgkin lymphoma</b> ส่ง PET-CT"
+  ]
+ },
+ "MDCU77|RoA|8": {
+  "interp": "พนักงานบัญชีชาย 50 ปี เพลีย 1 เดือน Hb 7 MCV 70 <b>RDW 19% เกล็ดเลือด 450,000</b> ให้ซักประวัติแล้ววินิจฉัย ไฟล์ย้ำ <b>social และ family history</b> คำตอบคือ iron deficiency anemia จากเสียเลือดทาง GI",
+  "why": "RDW สูงแปลว่าเม็ดเลือดรุ่นใหม่เล็กกว่ารุ่นเก่าเพราะเหล็กเพิ่งหมด ส่วน thalassemia trait เล็กเท่ากันมาตั้งแต่เกิด RDW จึงปกติ เกล็ดเลือดสูงยังช่วยหนุน <b>IDA</b> ชายวัยนี้ไม่มีทางเสียเหล็กปกติ จึงถือว่า<b>เลือดออกทางเดินอาหาร</b>ก่อน คำถามอาชีพนั่งโต๊ะพาไปสู่ปวดหลังและ<b>ยาชุดหรือ NSAID</b> ซึ่งทำให้เกิดแผลในกระเพาะ และประวัติพ่อเป็นมะเร็งลำไส้ทำให้ต้องส่อง colonoscopy ด้วย · คีย์เขียน <b>\"Iron deficiency anemia\"</b> พร้อมรายการซัก blood loss, GI, NSAID, herbal, alcohol, vegan และไฟล์ดอกจัน <b>\"อย่าลืม social hx, fam hx\"</b>",
+  "wrong": [
+   "<b>Thalassemia (HbH หรือ HbE/β-thal)</b> microcytic เหมือนกัน แต่ซีดมาตั้งแต่เด็กและม้ามโต — จะถูกถ้าเป็นชายที่<b>เคยได้เลือดตอนเด็ก หน้า thalassemic facies</b> ferritin สูง",
+   "<b>Myelodysplastic syndrome</b> เพลียและซีดได้ แต่มัก macrocytic และเม็ดเลือดอื่นต่ำด้วย — จะถูกถ้าเป็นชาย 70 ปี <b>MCV 108 neutrophil และเกล็ดเลือดต่ำ</b> PBS เห็น pseudo-Pelger",
+   "<b>Lead poisoning/sideroblastic anemia</b> microcytic ได้ — จะถูกถ้าทำงาน<b>หลอมแบตเตอรี่ ปวดท้อง ข้อมือตก</b> PBS เห็น basophilic stippling เหล็กในเลือดปกติหรือสูง",
+   "ซักแต่เรื่องเหนื่อยและโรคหัวใจ <b>ข้ามสังคมและครอบครัว</b> ซึ่งไฟล์ใส่ดอกจันไว้ — ที่ถูกคือถาม<b>ยาชุด สมุนไพร เหล้า กาแฟ อาหาร</b> แล้วถามมะเร็งลำไส้และธาลัสซีเมียในญาติทุกครั้ง"
+  ],
+  "trap": "ผู้ป่วยมักบอกว่า \"ไม่ได้กินยาอะไร\" — ให้ถามเจาะว่า<b>ยาแก้ปวดหลัง ยาชุด ยาลูกกลอน อาหารเสริม</b> ทีละคำ และถามสีอุจจาระเป็น <b>\"ดำเหนียวเหมือนยางมะตอยไหม\"</b>",
+  "summary": [
+   "แกน: <b>MCV ต่ำ + RDW สูง + เกล็ดเลือดสูง = IDA</b> ชายวัยกลางคน = หาเลือดออก GI",
+   "ซัก 6 กลุ่ม: อาการซีด → เสียเลือด → ลำไส้ → ยา → <b>social → family</b>",
+   "ชี้ upper GI: ถ่ายดำเหนียว ปวดลิ้นปี่ กิน NSAID หรือยาชุด · ชี้ลำไส้ใหญ่: <b>อุจจาระเปลี่ยน น้ำหนักลด พ่อแม่เป็น CRC</b>",
+   "ชา กาแฟพร้อมมื้ออาหารลดการดูดซึมเหล็ก · <b>H. pylori, ตัดกระเพาะ, celiac, PPI</b> ก็ทำให้ขาดเหล็กได้",
+   "ยืนยัน: ferritin ต่ำ, <b>PBS hypochromic microcytic pencil cell</b> · Mentzer &gt; 13",
+   "ต่อไป: <b>EGD + colonoscopy</b> หยุด NSAID ให้เหล็กวันละครั้งหรือวันเว้นวัน",
+   "Hb 7: ให้เลือดเมื่อ<b>ต่ำกว่า 7 หรือมีอาการ/โรคหัวใจ</b> ไม่ให้เพียงเพราะตัวเลข"
+  ],
+  "mnemonic": "<b>\"เลือด–ไส้–ยา–เหล้า–บ้าน\"</b>: เสียเลือด ลำไส้ ยาชุด สังคม ครอบครัว",
+  "guide": "AGA Clinical Practice Guidelines on Gastrointestinal Evaluation of Iron Deficiency Anemia 2020; Harrison's Principles of Internal Medicine 21st ed. (2022)",
+  "opinion": "<b>เห็นด้วยกับคีย์ IDA ความมั่นใจสูง</b> <b>บทผู้ป่วยเป็นของที่ Claude แต่ง</b> คีย์ให้เพียงหัวข้อซัก ตอนสอบให้พูดหัวข้อ social กับ family ออกเสียงชัด แล้วสรุปว่า IDA จาก chronic GI blood loss พร้อมแผนส่องกล้อง",
+  "variants": [
+   "IDA จากแผล NSAID ที่ต้องกิน aspirin ต่อหลัง stent → ให้ <b>PPI ร่วม</b> และกำจัด H. pylori",
+   "Colonoscopy พบก้อนที่ cecum ชิ้นเนื้อ adenocarcinoma → <b>CT staging + CEA</b> แล้ว right hemicolectomy",
+   "ชาวสวนเดินเท้าเปล่า ซีด eosinophil 15% → <b>hookworm</b> ให้ albendazole และเหล็ก",
+   "หญิง 48 ปี IDA กลืนติดของแข็ง ลิ้นเลี่ยน → <b>Plummer–Vinson syndrome</b>"
+  ]
+ }
+}

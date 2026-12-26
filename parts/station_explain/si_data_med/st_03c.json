@@ -1,0 +1,205 @@
+{
+ "SI133|Ro407–408|LAB 3": {
+  "interp": "AST และ ALT 500 เท่ากันโดยไม่มีค่าอื่น = เซลล์ตับอักเสบเฉียบพลัน ถามสามขั้น คือ <b>วินิจฉัย สาเหตุ 3 อย่าง และการตรวจ 3 อย่าง</b> คะแนนที่หายบ่อยคือ<b>เขียน hepatitis profile ไม่ครบ</b>",
+  "why": "AST/ALT รั่วออกมาเมื่อ hepatocyte ตาย ค่า 500 คือราว <b>10 เท่าของค่าปกติ</b> จึงเป็น hepatocellular injury แบบเฉียบพลัน ไม่ใช่ท่อน้ำดีอุดซึ่ง ALP เด่น อัตราส่วน 1:1 ไม่เข้ากับสุราที่ AST มากกว่า ALT เกิน 2 เท่าและมักไม่เกิน 300–400 สาเหตุที่ต้องไล่คือไวรัส ยา และภูมิตนเอง การตรวจจึงจับคู่กัน: <b>IgM anti-HAV, HBsAg กับ IgM anti-HBc, anti-HCV</b> สำหรับไวรัส และ ANA กับ anti-SMA สำหรับ autoimmune · ไฟล์เฉลย <b>\"Acute hepatitis\"</b> และการตรวจ \"Anti HAV, anti HBs, HBsAg, HBcAg, Anti HCV … ANA, anti SMA\"",
+  "wrong": [
+   "<b>Alcoholic hepatitis</b> เป็นตับอักเสบเหมือนกัน แต่ค่าเอนไซม์ไม่สูงขนาดนี้ — จะถูกถ้าเป็นคนดื่มหนัก ตาเหลือง ไข้ AST 180 ALT 70 คือ <b>AST:ALT เกิน 2</b> พร้อม GGT สูง",
+   "<b>Ischemic hepatitis</b> เอนไซม์ขึ้นเร็วมากหลังช็อก — จะถูกถ้าเป็นคนไข้ septic shock เมื่อวาน AST 6,000 <b>LDH สูงมาก</b> แล้วค่าลดครึ่งหนึ่งภายใน 2–3 วันเมื่อความดันดีขึ้น",
+   "<b>Bile duct obstruction</b> วันแรกเอนไซม์พุ่งได้ แต่ต่อมาเป็น cholestatic — จะถูกถ้าเป็นคนปวดชายโครงขวาบิด ตาเหลือง <b>ALP และ direct bilirubin เด่น</b> ultrasound ท่อน้ำดีโป่ง",
+   "ส่ง <b>LFT ซ้ำ ultrasound และ CBC</b> เป็นสามการตรวจ ไม่ได้หาสาเหตุ — จะถูกถ้าโรครู้สาเหตุแล้วและต้องการ<b>ติดตามความรุนแรง</b> ซึ่งควรเป็น INR กับ bilirubin มากกว่า"
+  ],
+  "trap": "เขียนแค่ \"hepatitis profile\" ไม่แจกแจงชื่อ ไฟล์บอกว่า<b>ต้องเขียนให้ครบ</b> และเขียน HBcAg ทั้งที่ตรวจในเลือดไม่ได้ — ท่องเป็นชุด <b>A–B–B–C</b>: IgM anti-HAV, HBsAg, IgM anti-HBc, anti-HCV",
+  "summary": [
+   "แกน: <b>AST/ALT &gt; 10 เท่า + ALP ไม่เด่น = acute hepatocellular injury</b>",
+   "สาเหตุหลัก 3 กลุ่ม: <b>ไวรัส (A, B, C, E) · ยาและสมุนไพร · autoimmune</b> · รองลงมา Wilson, dengue, leptospirosis",
+   "หลักพัน: คิด <b>ischemic, paracetamol overdose, acute viral</b> · อัตราส่วน &gt; 2 ค่าไม่เกิน 400 = สุรา",
+   "HBV: <b>HBsAg + IgM anti-HBc = เฉียบพลัน</b> · anti-HBs = มีภูมิ · window period พบแต่ IgM anti-HBc",
+   "HCV เฉียบพลัน: anti-HCV อาจยังลบ 8–12 สัปดาห์ ต้องส่ง <b>HCV RNA</b>",
+   "Autoimmune: หญิง <b>ANA/anti-SMA บวก IgG สูง</b> ยืนยันด้วย liver biopsy แล้วให้ steroid ± azathioprine",
+   "ความรุนแรงดูที่ <b>INR และสติ</b> ไม่ใช่ AST · INR ≥ 1.5 + encephalopathy = acute liver failure"
+  ],
+  "mnemonic": "<b>\"ไวรัส–ยา–ภูมิ\"</b> คู่กับ <b>\"A–B–B–C + ANA–SMA\"</b> ตอบได้ครบทั้งสาเหตุและการตรวจ",
+  "guide": "ACG Clinical Guideline: Evaluation of Abnormal Liver Chemistries 2017; Harrison 21st ed. (2022) บท Acute Viral Hepatitis",
+  "opinion": "เห็นด้วยกับการวินิจฉัยและ 3 สาเหตุ <b>ความมั่นใจสูง</b> แต่ไม่เห็นด้วยบางส่วนกับชุดตรวจในไฟล์ เพราะ <b>anti-HBs บอกภูมิ ไม่ได้หาโรคเฉียบพลัน และ HBcAg ไม่ตรวจในเลือด</b> ที่ถูกคือ IgM anti-HBc · เขียนตามไฟล์ได้คะแนน แต่เขียน IgM anti-HAV, HBsAg, IgM anti-HBc, anti-HCV, ANA, anti-SMA ปลอดภัยกว่า · ไฟล์ให้แค่เลข 500 หน่วย U/L Claude ใส่เอง",
+  "variants": [
+   "กิน paracetamol 20 g เมื่อ 6 ชั่วโมงก่อน AST ยังปกติ → เริ่ม <b>N-acetylcysteine</b> ตาม nomogram",
+   "หญิงท้อง 32 สัปดาห์ ตับอักเสบรุนแรงหลังน้ำท่วม → นึกถึง <b>hepatitis E</b>",
+   "HBsAg ลบ anti-HBs บวก anti-HBc ลบ → <b>ภูมิจากวัคซีน</b> ไม่ใช่สาเหตุของตับอักเสบ",
+   "กินยาวัณโรค 3 สัปดาห์ ALT 420 คลื่นไส้ → <b>หยุด H, R, Z ก่อน</b> แล้วค่อยเริ่มทีละตัว"
+  ]
+ },
+ "SI133|Ro407–408|LAB 4": {
+  "interp": "เพาะเลือดขึ้น gram-positive cocci in clusters ในคนที่<b>ไม่เคยนอนโรงพยาบาล</b> = S. aureus ชนิดไวยา ถามเชื้อและยา คะแนนเต็มอยู่ที่เลือก <b>anti-staphylococcal beta-lactam</b> ไม่ใช่ vancomycin",
+  "why": "กลุ่มพวงองุ่นคือ Staphylococcus และ <b>S. aureus ในเลือดถือเป็นเชื้อจริงเสมอ</b> แม้ขึ้นขวดเดียว ต่างจาก CoNS ที่มักปนเปื้อน การไม่มีประวัตินอนโรงพยาบาลทำให้นึกถึง <b>MSSA</b> ก่อน beta-lactam ที่ทน penicillinase ฆ่า MSSA ได้เร็วกว่า vancomycin และให้อัตราตายต่ำกว่า ส่วน ceftriaxone จับ PBP ของเชื้อนี้ได้ด้อยกว่า ไฟล์จึงให้คะแนนน้อยกว่า การรักษาต้องเป็น<b>ยาฉีด</b> หาแหล่งติดเชื้อ และทำ echocardiography · ไฟล์เฉลย <b>\"Dicloxacillin, cefazolin\"</b> ส่วน \"Ceftriaxone, vancomycin ตอบได้แต่คะแนนน้อยกว่า\"",
+  "wrong": [
+   "<b>Vancomycin</b> ฆ่า MSSA ได้ช้ากว่า beta-lactam ไฟล์จึงให้คะแนนน้อยกว่า — จะถูกถ้าเป็นคนฟอกไตผ่าน catheter เพิ่งนอนโรงพยาบาลเดือนก่อน หรือผลไวยาเป็น <b>MRSA</b>",
+   "<b>Coagulase-negative staphylococci</b> ย้อมเห็นเป็นพวงเหมือนกัน — จะถูกถ้าขึ้น<b>ขวดเดียวจากหลายขวด</b>หลังเกิน 24 ชั่วโมง คนไข้ไม่มีไข้ และ coagulase ลบ ซึ่งมักเป็นการปนเปื้อน",
+   "<b>Streptococcus หรือ Enterococcus</b> เป็น GPC แต่เรียงเป็นสายหรือคู่ — จะถูกถ้ารายงานว่า <b>GPC in chains</b> ในคนมี murmur ใหม่หลังถอนฟัน ซึ่งให้ penicillin หรือ ceftriaxone",
+   "<b>Dicloxacillin ชนิดกิน</b>เป็นยาหลักของเชื้อในเลือดไม่ได้ ระดับยาไม่พอ — จะถูกถ้าเป็นคนมี<b>ฝีหรือ cellulitis ไม่รุนแรง</b> ไม่มีไข้ กลับบ้านได้ และเพาะเลือดไม่ขึ้น"
+  ],
+  "trap": "เห็น GPC clusters แล้วเขียน vancomycin เป็นยาเดียว ทั้งที่ประโยค <b>\"ไม่มีประวัตินอนโรงพยาบาล\"</b> คือเบาะแสให้เลือก cloxacillin/cefazolin — และอย่าลืมเขียน<b>ทางให้ยา ขนาด และระยะเวลา</b>",
+  "summary": [
+   "แกน: <b>GPC clusters ในเลือด + จากชุมชน = MSSA</b> → cloxacillin หรือ cefazolin ทางหลอดเลือดดำ",
+   "ขนาดทั่วไป: <b>cloxacillin 2 g IV q4–6h · cefazolin 2 g IV q8h</b> ปรับตามไต",
+   "MRSA: <b>vancomycin (AUC 400–600) หรือ daptomycin</b> · daptomycin ใช้กับปอดอักเสบไม่ได้",
+   "ทำทุกราย: เพาะเลือดซ้ำทุก 24–48 ชม. จนลบ, <b>echocardiography</b>, หาแหล่งและเอาออก",
+   "ระยะเวลา: ไม่ซับซ้อน <b>≥ 14 วันนับจากเพาะเลือดลบ</b> · ซับซ้อนหรือ endocarditis 4–6 สัปดาห์",
+   "ซับซ้อนเมื่อ: ไข้เกิน 72 ชม. เชื้อยังขึ้นที่ 2–4 วัน มีวัสดุเทียม หรือ<b>มีจุดแพร่กระจาย</b>",
+   "จุดแพร่ที่ต้องถาม: <b>ปวดหลัง (vertebral osteomyelitis)</b> ข้อบวม ฝี psoas ลิ้นหัวใจ"
+  ],
+  "mnemonic": "<b>\"พวงองุ่นจากบ้าน = clox/cefazolin · จากโรงพยาบาล = vanco\"</b>",
+  "guide": "Harrison's Principles of Internal Medicine 21st ed. (2022) บท Staphylococcal Infections; IDSA Clinical Practice Guidelines for MRSA Infections 2011",
+  "opinion": "เห็นด้วยกับคีย์เรื่องเชื้อและ cefazolin <b>ความมั่นใจสูง</b> แต่ไม่เห็นด้วยบางส่วนกับ dicloxacillin เพราะในไทยเป็น<b>ยากิน</b> ไม่ควรใช้เริ่มรักษาเชื้อในเลือด ควรเขียน <b>cloxacillin IV หรือ cefazolin IV</b> ซึ่งเป็นยากลุ่มเดียวกับที่ไฟล์ต้องการ · ceftriaxone และ vancomycin ได้คะแนนน้อยกว่าตามไฟล์ · ไม่มีรูปในไฟล์ อายุ เพศ และไข้ Claude แต่ง",
+  "variants": [
+   "MSSA ในเลือด แพ้ penicillin แบบผื่นเล็กน้อย → <b>cefazolin</b> ใช้ได้ เพราะ side chain ต่างกัน",
+   "MSSA เพาะเลือดยังขึ้นวันที่ 5 ปวดหลังมาก → <b>MRI spine</b> หา epidural abscess",
+   "S. aureus จาก catheter ฟอกไต → <b>ถอดสาย</b> ให้ยาทางหลอดเลือดดำ และเพาะเลือดซ้ำ",
+   "ผู้ใช้ยาฉีด ไข้ ไอ มีก้อนโพรงหลายจุดในปอด → <b>tricuspid endocarditis</b> จาก S. aureus"
+  ]
+ },
+ "SI133|Ro407–408|LAB 5": {
+  "interp": "CXR มีก้อนทึบที่ปอดซ้ายบน ขอบเป็นลอน ติดผนังอกด้วยมุมแหลม = <b>ก้อนในเนื้อปอด</b> ถามบรรยายฟิล์มและโรคเบื้องต้น คะแนนอยู่ที่บอก<b>ความทึบ ขอบ และมุมกับผนังอก</b> ให้ครบ",
+  "why": "มุมที่ก้อนทำกับผนังอกบอกที่มา รอยโรคจากเนื้อปอดเบียดเยื่อหุ้มปอดออกไปจึงเป็น <b>acute angle</b> ส่วนรอยโรคจาก pleura หรือผนังอกดันเยื่อหุ้มเข้ามาเป็นมุมป้านขอบเรียวลาด ขอบ <b>lobulated</b> เกิดจากก้อนโตไม่เท่ากันแต่ละส่วน ซึ่งชวนคิดมะเร็ง ความทึบเนื้อเดียวไม่มีโพรงทำให้ abscess น้อยลง แต่ยังตัดไม่ได้จนกว่าจะเห็น air-fluid level และปอดอักเสบบางระยะรวมเป็นก้อนได้ จึงต้อง<b>ติดตามฟิล์มหลังรักษาหรือทำ CT</b> · ไฟล์เขียน <b>\"mass adhere to chest wall with acute angle, lobulated margin\"</b> และให้ CA lung / mass-like pneumonia / lung abscess",
+  "wrong": [
+   "<b>Pleural หรือ chest wall mass</b> ติดผนังอกเหมือนกัน แต่ทำมุมป้าน — จะถูกถ้าก้อนขอบเรียว <b>obtuse angle</b> เห็นชัดด้านเดียว และมีซี่โครงถูกทำลายหรือเคยสัมผัส asbestos",
+   "<b>Pulmonary TB</b> ชอบปอดบนเหมือนกัน แต่เป็น infiltrate ปนโพรงและพังผืดมากกว่าก้อนเดี่ยว — จะถูกถ้าเป็นคนไอ 2 เดือน เหงื่อกลางคืน ฟิล์มเห็น <b>thin-wall cavity และ fibrosis ดึงขั้วปอดขึ้น</b>",
+   "<b>LUL collapse</b> ทึบที่บนซ้ายได้ แต่มีการหดของปอด — จะถูกถ้าเห็น <b>trachea เบี่ยงซ้าย กะบังลมซ้ายยก</b> และเงาฝ้าคลุมขั้วปอดซ้าย ซึ่งมักมีก้อนอุดหลอดลม",
+   "เขียนแค่ <b>\"infiltration LUL\"</b> เสียคะแนนลักษณะก้อน — จะถูกถ้าเป็นเงาขอบไม่ชัดกระจายตามกลีบ มี <b>air bronchogram</b> และไม่เห็นขอบเขตของก้อน"
+  ],
+  "trap": "บอกโรคมะเร็งแต่<b>ไม่พูดถึงมุมกับผนังอก</b> ซึ่งเป็นคำเฉพาะในเฉลย และลืมบอกผลลบ — เติมบรรทัดเดียวว่า <b>ไม่เห็นโพรง air-fluid level, rib destruction, effusion</b> หรือก้อนที่ขั้วปอด",
+  "summary": [
+   "แกน: <b>มุมแหลม = ในเนื้อปอด · มุมป้าน = pleura/ผนังอก</b>",
+   "สูตรบรรยายก้อน: <b>ตำแหน่ง ขนาด ความทึบ ขอบ โพรง หินปูน มุมกับผนังอก สิ่งรอบข้าง</b>",
+   "ขนาด: &gt; 3 cm = mass · ≤ 3 cm = nodule · <b>mass ให้คิดมะเร็งก่อนเสมอ</b> และเทียบฟิล์มเก่า",
+   "ขอบน่าสงสัย: <b>spiculated มากกว่า lobulated มากกว่าเรียบ</b> · หินปูนแบบ popcorn = hamartoma",
+   "Abscess: โพรงผนังหนา <b>air-fluid level</b> ไข้ เสมหะเหม็น เสี่ยงสำลัก · รักษายา 3–6 สัปดาห์",
+   "ปอดอักเสบแบบก้อน: ไข้เฉียบพลัน air bronchogram · <b>ถ่ายซ้ำ 6–8 สัปดาห์</b> ไม่หายให้หามะเร็ง",
+   "ขั้นต่อไป: <b>CT chest ถึงต่อมหมวกไต → ตัดชิ้นเนื้อ</b> (ก้อนชิดผนังอกเหมาะกับ CT-guided)"
+  ],
+  "mnemonic": "<b>\"แหลมในปอด ป้านนอกปอด\"</b> แล้วไล่ 3 โรค: มะเร็ง ปอดอักเสบ ฝี",
+  "guide": "Fleischner Society: Glossary of Terms for Thoracic Imaging 2024; Harrison 21st ed. (2022) บท Neoplasms of the Lung",
+  "opinion": "<b>เห็นด้วยกับคีย์ ความมั่นใจสูงในหลักการ</b> · <b>ไม่มีรูปในไฟล์</b> คำบรรยายจึงเขียนตามเฉลย · ตอนสอบเขียน CA lung เป็นอันดับแรก ตามด้วย mass-like pneumonia และ lung abscess พร้อมความหมายของ acute angle",
+  "variants": [
+   "ก้อนยอดปอดซ้าย ปวดไหล่ ม่านตาซ้ายเล็ก หนังตาตก → <b>Pancoast tumor กับ Horner syndrome</b>",
+   "เคยเป็นวัณโรค ก้อนกลมในโพรงเก่า เคลื่อนตามท่า ไอเป็นเลือด → <b>aspergilloma</b>",
+   "ชายสูบบุหรี่ ก้อนกลางปอด ซึม Na 118 → <b>small cell lung cancer กับ SIADH</b>",
+   "ก้อนมีโพรงผนังหนา ซึม แคลเซียม 14 mg/dL → <b>squamous cell carcinoma</b> สร้าง PTHrP"
+  ]
+ },
+ "SI133|Ro407–408|LAB 6": {
+  "interp": "ภาพลำตัวและแขนของเด็กชายโต เห็นตุ่มแดงเล็กจำนวนมาก บางตุ่มเป็น<b>ตุ่มน้ำหรือมีสะเก็ดตรงกลาง</b> กระจายทั่ว = <b>chickenpox</b> ถามบรรยายผื่น ตรวจ 1 อย่าง และโรค",
+  "why": "VZV แพร่ทางเลือดเป็นระลอก ผื่นจึงขึ้นเป็นชุดและเห็น<b>หลายระยะพร้อมกัน</b> ในภาพมีทั้ง papule แดงเล็ก ตุ่มที่มียอดใส และตุ่มที่ยุบมีสะเก็ด กระจายที่ลำตัวมากกว่าปลายแขน ตุ่มน้ำอยู่ใน epidermis เพราะ keratinocyte บวมแตกและรวมกันเป็น <b>multinucleated giant cell</b> ที่เห็นเมื่อขูดฐานตุ่มย้อม Wright คือ Tzanck smear วิธีนี้เร็วแต่แยก VZV กับ HSV ไม่ได้ ส่วน <b>PCR จากน้ำในตุ่ม</b>ยืนยันได้ดีที่สุด · ไฟล์เฉลย <b>\"Multiple vesicle with erythematous base at trunk\"</b> ตรวจ Tzanck smear / Wright stain และสรุปเป็น Chickenpox",
+  "wrong": [
+   "<b>Herpes zoster</b> ตุ่มน้ำบนฐานแดงจากไวรัสตัวเดียวกัน แต่เรียงตาม dermatome — จะถูกถ้าเป็นคนอายุ 65 ปี <b>ปวดแสบนำ 3 วัน</b> ผื่นเป็นแถบซีกเดียวที่อกไม่ข้ามกลางตัว",
+   "<b>Mpox</b> มีตุ่มน้ำและตุ่มหนองเหมือนกัน แต่แข็งลึกและมักระยะเดียวกัน — จะถูกถ้าเป็นชายมี<b>แผลที่อวัยวะเพศ ต่อมน้ำเหลืองโต</b> ผื่นบุ๋มกลางที่ฝ่ามือ และมีประวัติสัมผัส",
+   "<b>Hand-foot-mouth disease</b> เป็นตุ่มน้ำในเด็กเหมือนกัน แต่อยู่ปลายมือเท้า — จะถูกถ้าเป็นเด็ก 3 ปี มี<b>แผลในปาก</b> และตุ่มรูปไข่ที่ฝ่ามือ ฝ่าเท้า ก้น โดยลำตัวแทบไม่มี",
+   "<b>Scabies หรือแมลงกัด</b> เป็นตุ่มแดงคันหลายจุดได้ — จะถูกถ้าคันมากกลางคืน คนในบ้านคันด้วย เห็น<b>รอยอุโมงค์ที่ง่ามนิ้ว ข้อมือ</b> และขูดผิวพบตัวไร ไม่ใช่ตุ่มน้ำ"
+  ],
+  "trap": "เขียนแค่ \"vesicles\" ไม่บอก<b>ฐานแดง ตำแหน่ง และหลายระยะ</b> หรือเขียนการตรวจเกินหนึ่งอย่าง — ข้อนี้ขอ<b>อย่างเดียว</b> ให้เขียน Tzanck smear ตามไฟล์ แล้ววงเล็บ PCR ว่าดีกว่า",
+  "summary": [
+   "สูตรบรรยายผื่น: <b>จำนวน ชนิด สี ฐาน ขนาด ตำแหน่ง การกระจาย ระยะ</b>",
+   "Varicella: ไข้นำ 1–2 วัน แล้ว <b>macule → papule → vesicle → crust ปนกันทุกระยะ</b> ลำตัวเด่น คัน",
+   "Tzanck: <b>multinucleated giant cell</b> พบทั้ง HSV และ VZV · PCR แยกได้และไวที่สุด",
+   "ระยะแพร่: <b>2 วันก่อนผื่นจนทุกตุ่มตกสะเก็ด</b> · แยกแบบ airborne + contact",
+   "เด็กแข็งแรงรักษาตามอาการ ตัดเล็บสั้น ห้าม <b>aspirin (Reye syndrome)</b> และเลี่ยง ibuprofen",
+   "อายุ &gt; 12 ปี ผู้ใหญ่ หรือโรคปอด/ผิวหนังเรื้อรัง: <b>acyclovir 800 mg วันละ 5 ครั้ง ใน 24 ชม.แรก</b>",
+   "ภาวะแทรกซ้อน: ติดเชื้อผิวหนังซ้ำ, <b>pneumonia ในผู้ใหญ่และหญิงท้อง</b>, cerebellitis"
+  ],
+  "mnemonic": "<b>\"หยดน้ำบนกลีบกุหลาบ หลายรุ่นในวันเดียว\"</b> = varicella",
+  "guide": "CDC Pink Book 14th ed. (2021) บท Varicella; Fitzpatrick's Dermatology 9th ed. (2019)",
+  "opinion": "<b>เห็นด้วยกับคีย์และตรงกับรูป ความมั่นใจสูง</b> · ในรูปหลายตุ่มเป็น papule หรือมีสะเก็ดมากกว่าตุ่มน้ำใส จึงควรเขียนว่าหลายระยะ · <b>PCR ไวกว่า Tzanck</b> แต่ตอบ Tzanck ได้คะแนนตามไฟล์",
+  "variants": [
+   "หญิงท้องไม่เคยเป็นอีสุกอีใส สัมผัสโรคเมื่อวาน IgG ลบ → <b>VZIG ภายใน 10 วัน</b>",
+   "ผู้ใหญ่เป็น varicella วันที่ 4 หอบ SpO₂ 88% → <b>varicella pneumonia</b> ให้ acyclovir IV",
+   "เด็กหาย varicella 1 สัปดาห์ เดินเซ รู้ตัวดี → <b>acute cerebellar ataxia</b> หายเองได้",
+   "คนแข็งแรงไม่มีภูมิ สัมผัสโรค 2 วัน → <b>varicella vaccine ภายใน 3–5 วัน</b>"
+  ]
+ },
+ "SI133|Ro407–408|LAB 7": {
+  "interp": "EKG ใจสั่น เห็น <b>QRS แคบ เร็ว สม่ำเสมอ ไม่เห็น P ชัด</b> วัดระยะ R–R ในรูปได้ราว 160/min = <b>SVT</b> ถามบรรยาย โรค และการรักษา ต้องเขียนให้ครบทั้งสามส่วน",
+  "why": "QRS แคบแปลว่าไฟฟ้าลงทาง His–Purkinje ปกติ จังหวะจึงเกิดเหนือ ventricle ความสม่ำเสมอตัด AF ออก ส่วนใหญ่เป็นวงจรวนใน AV node คือ <b>AVNRT</b> atrium กับ ventricle ถูกกระตุ้นเกือบพร้อมกัน P จึงซ่อนใน QRS ในรูปยังเห็น <b>ST กดใน V3–V6 และยกใน aVR</b> ซึ่งพบได้จากหัวใจเต้นเร็วเอง Vagal maneuver และ adenosine หน่วง AV node ทำให้วงจรขาด จังหวะจึงกลับ sinus และถ้าเป็น flutter จะเผยคลื่นฟันเลื่อย จึงรักษาและวินิจฉัยไปพร้อมกัน · ไฟล์เฉลย <b>\"rate 130–150 bpm, regular narrow complex tachycardia\"</b> และ Adenosine / carotid sinus massage",
+  "wrong": [
+   "<b>Atrial flutter 2:1</b> เร็วสม่ำเสมอ QRS แคบเหมือนกัน — จะถูกถ้า rate <b>ค้างที่ 150 พอดี</b> และเห็นคลื่นฟันเลื่อยใน II, III, aVF หรือโผล่ชัดหลังฉีด adenosine",
+   "<b>Sinus tachycardia</b> เร็วสม่ำเสมอเช่นกัน — จะถูกถ้าเห็น <b>P หัวตั้งใน II นำทุก QRS</b> ความเร็วค่อย ๆ เพิ่มลด และมีเหตุ เช่น ไข้ เสียเลือด ซึ่งรักษาที่เหตุ ไม่ใช่ adenosine",
+   "<b>AF with rapid response</b> QRS แคบและไม่มี P — จะถูกถ้า <b>R–R ไม่เท่ากันแบบไร้รูปแบบ</b> และเส้นฐานสั่น ซึ่งให้คุม rate ด้วย diltiazem หรือ beta-blocker แทน",
+   "<b>Synchronized cardioversion ทันที</b> ข้ามขั้น vagal และ adenosine — จะถูกถ้าเป็นคนใจสั่นที่ <b>ความดัน 70/40 ซึม เจ็บอก หรือน้ำท่วมปอด</b> จากหัวใจเต้นเร็ว"
+  ],
+  "trap": "เขียน \"SVT ให้ adenosine\" แต่<b>ไม่เขียน rate, QRS width, P wave และ axis</b> ซึ่งไฟล์ให้คะแนน และลืมบอก<b>ท่าฉีด</b>: เส้นใหญ่ใกล้หัวใจ ดันเร็ว ไล่ saline 20 mL ทันที",
+  "summary": [
+   "แกน: <b>เร็ว + แคบ + สม่ำเสมอ + ไม่เห็น P = SVT (AVNRT &gt; AVRT)</b>",
+   "คิด rate: <b>300 ÷ จำนวนช่องใหญ่ระหว่าง R–R</b> · รูปนี้ห่างราว 1.9 ช่อง ≈ 160/min",
+   "Pseudo-r′ ใน V1 หรือ pseudo-S ใน II = AVNRT · <b>RP สั้นมี P หลัง QRS = AVRT</b>",
+   "Stable ขั้น 1: <b>modified Valsalva</b> (เป่า 15 วินาที แล้วนอนราบยกขา) หรือ carotid sinus massage",
+   "ขั้น 2: <b>adenosine 6 mg → 12 mg IV push</b> · ขั้น 3: verapamil, diltiazem หรือ beta-blocker",
+   "เลี่ยง adenosine ใน<b>หอบหืดรุนแรง</b> · เลี่ยงนวดคอเมื่อมี carotid bruit หรือเพิ่งเป็น stroke",
+   "Unstable: <b>synchronized cardioversion 50–100 J</b> · เป็นซ้ำบ่อยส่ง catheter ablation"
+  ],
+  "mnemonic": "<b>\"เบ่ง → หก → สิบสอง → ช็อก\"</b>: Valsalva, adenosine 6, 12 แล้ว cardioversion เมื่อ unstable",
+  "guide": "ACC/AHA/HRS Guideline for Supraventricular Tachycardia 2015; ESC Guidelines for Supraventricular Tachycardia 2019",
+  "opinion": "เห็นด้วยกับคีย์ว่าเป็น <b>SVT ความมั่นใจสูง</b> แต่ไม่เห็นด้วยเล็กน้อยกับ rate 130–150 เพราะวัดจากรูปได้ <b>ราว 160/min</b> และเห็น ST กดใน V3–V6 กับยกใน aVR ซึ่งเป็น rate-related · รูปไม่มี lead I, II, III จึงบอก axis และตัด <b>flutter 2:1</b> ได้ไม่เต็มที่ · Modified Valsalva ได้ผลดีกว่านวดคอ อาการใจสั่น Claude เติม",
+  "variants": [
+   "EKG หลังกลับ sinus มี PR สั้นและ delta wave → <b>WPW</b> ส่ง ablation",
+   "หญิงท้อง 24 สัปดาห์เป็น SVT ความดันดี เบ่งไม่ได้ผล → <b>adenosine</b> ใช้ได้",
+   "Wide irregular 220/min ในคน WPW → <b>procainamide หรือ cardioversion</b> ห้าม verapamil",
+   "ฉีด adenosine แล้วเห็นคลื่นฟันเลื่อย 300/min → <b>atrial flutter</b> คุม rate และให้ anticoagulant"
+  ]
+ },
+ "SI133|Ro407–408|LAB 8": {
+  "interp": "หญิง 50 ปี ปอดอักเสบกลีบขวาล่าง เพาะเลือดขึ้น <b>gram-negative coccobacilli</b> คีย์คือ <b>Acinetobacter baumannii</b> ถามเชื้อและยา จุดเฉพาะของข้อนี้คือใบเฉลย<b>ไม่ให้ carbapenem</b>",
+  "why": "Acinetobacter ช่วงแบ่งตัวเร็วเป็นแท่ง พอโตเต็มที่หดสั้นเป็น <b>coccobacilli อ้วนเรียงคู่</b> จึงดูกึ่งกลมกึ่งแท่ง เป็น non-fermenter ที่อยู่บนพื้นผิวแห้งในโรงพยาบาลได้นาน และสร้าง <b>OXA carbapenemase</b> ในไทยจึงดื้อ carbapenem เป็นส่วนใหญ่ เหลือ polymyxin ที่ทำลาย outer membrane เป็นยาหลัก แต่ยาเข้าปอดได้น้อยและเป็นพิษต่อไต ทางปฏิบัติจึงใช้<b>ร่วมกับ sulbactam ขนาดสูง</b> ถ้าผลไวยาบอกว่าไวก็ใช้ carbapenem ได้ · ไฟล์เฉลย <b>\"Colistin / Polymyxin\"</b> และระบุว่าใบเฉลยไม่มี carbapenem",
+  "wrong": [
+   "<b>Haemophilus influenzae</b> เป็น coccobacilli เหมือนกัน แต่ตัวเล็กจาง — จะถูกถ้าเป็นคนสูบบุหรี่ COPD เป็นปอดอักเสบ<b>จากชุมชน</b> ไม่เคยนอนโรงพยาบาล และให้ ceftriaxone ได้ผล",
+   "<b>Meropenem เดี่ยว</b> เป็นยาที่คนมักเขียน แต่ไม่อยู่ในใบเฉลยเพราะเชื้อดื้อสูง — จะถูกถ้าผล <b>susceptibility รายงานว่าไวต่อ carbapenem</b>",
+   "<b>Klebsiella pneumoniae</b> ทำให้ปอดอักเสบและเชื้อในเลือดบ่อยกว่า — จะถูกถ้าย้อมเห็น <b>แท่งใหญ่อ้วนมีวงใสของ capsule</b> ในคนเบาหวานหรือติดสุรา",
+   "<b>Pseudomonas aeruginosa</b> เป็นเชื้อโรงพยาบาลดื้อยาเหมือนกัน แต่เป็นแท่งเรียวยาว — จะถูกถ้าเป็นคน <b>neutropenia หรือ bronchiectasis</b> เชื้อ oxidase บวก โคโลนีสีเขียว กลิ่นองุ่น"
+  ],
+  "trap": "อ่าน coccobacilli แล้วตอบแค่ \"GNB\" หรือให้ ceftriaxone ซึ่ง <b>Acinetobacter ไม่ตอบสนอง</b> — ในข้อนี้ให้ตอบ <b>colistin หรือ polymyxin B</b> เป็นบรรทัดแรก แล้วเติมว่าปรับตามผลไวยาและดูไต",
+  "summary": [
+   "แกน: <b>GN coccobacilli อ้วนเป็นคู่ + โรงพยาบาล/ดื้อยา = A. baumannii</b> → polymyxin เป็นหลักในไทย",
+   "คุณสมบัติ: non-fermenter <b>oxidase ลบ catalase บวก ไม่เคลื่อนที่</b> · บางครั้งติดสีม่วงค้าง",
+   "เสี่ยง: <b>ICU เครื่องช่วยหายใจ catheter</b> เคยได้ยากว้าง นอนนาน · ไม่มีเสี่ยงให้คิด H. influenzae",
+   "Colistin ต้อง <b>loading dose</b> และปรับ maintenance ตาม CrCl · เฝ้า Cr และอาการชา",
+   "CRAB ตาม IDSA 2024: <b>sulbactam-durlobactam + carbapenem</b> · ไม่มีใช้ ampicillin-sulbactam ขนาดสูงร่วมยาอื่น",
+   "ยาที่ใช้คู่ได้: <b>polymyxin B, minocycline, tigecycline, cefiderocol</b> · ไม่แนะนำ colistin เดี่ยว",
+   "คุมการแพร่: <b>contact precaution</b> ล้างมือ แยกห้อง ทำความสะอาดพื้นผิว"
+  ],
+  "mnemonic": "<b>\"อ้วนสั้นเป็นคู่ อยู่ ICU สู้ด้วยโคลิ\"</b> = Acinetobacter → colistin",
+  "guide": "IDSA Guidance on the Treatment of Antimicrobial-Resistant Gram-Negative Infections 2024; Harrison 21st ed. (2022) บท Acinetobacter Infections",
+  "opinion": "เห็นด้วยกับคีย์เมื่อเป็น <b>carbapenem-resistant A. baumannii</b> ความมั่นใจปานกลาง เพราะโจทย์ไม่บอกว่าอยู่ในโรงพยาบาลหรือชุมชน · ไม่เห็นด้วยบางส่วนที่ให้ colistin เดี่ยว <b>IDSA 2024 แนะนำสูตรที่มี sulbactam ร่วมกับยาอื่น</b> และถ้าเชื้อไวใช้ carbapenem ได้ · ตอนสอบเขียน colistin/polymyxin ตามไฟล์ก่อน · ไม่มีรูปในไฟล์",
+  "variants": [
+   "ให้ colistin วันที่ 5 Cr เพิ่มจาก 0.8 เป็น 2.4 → <b>nephrotoxicity</b> ปรับขนาดตามไต",
+   "เสมหะ ICU ขึ้น Acinetobacter แต่ไม่มีไข้ CXR ปกติ → <b>colonization</b> ไม่ต้องให้ยา",
+   "เกษตรกรเบาหวาน ฝีตับ ฝีม้าม เชื้อติดสีหัวท้าย → <b>Burkholderia pseudomallei</b> ให้ ceftazidime",
+   "เลี้ยงแพะ ไข้เรื้อรัง ปวดข้อ GN coccobacilli เล็กมาก → <b>Brucella</b> ให้ doxycycline + rifampicin"
+  ]
+ },
+ "SI133|Ro407–408|LAB 9": {
+  "interp": "ท้องอืด ไม่ถ่าย 5 วัน ฟิล์มเห็นลำไส้ใหญ่โป่งและระดับน้ำ-ลมต่างความสูงในห่วงเดียวกัน = <b>colonic obstruction</b> ถามบรรยายและโรค คะแนนอยู่ที่บอกว่าเป็น<b>ลำไส้ใหญ่</b>และชี้สาเหตุมะเร็ง",
+  "why": "ลำไส้ที่ยังบีบตัวเหนือจุดอุดดันของเหลวสองขาของห่วงให้สูงไม่เท่ากัน จึงเห็น <b>air-fluid level ต่างระดับในห่วงเดียว</b> ซึ่งชี้การอุดกั้นเชิงกลมากกว่า ileus ลำไส้ใหญ่ดูจาก haustra ที่พาดไม่เต็มความกว้างและอยู่รอบขอบท้อง สาเหตุอันดับหนึ่งในผู้ใหญ่คือ <b>colorectal cancer</b> โดยเฉพาะซ้ายที่ลำไส้แคบและอุจจาระแข็ง ถ้า ileocecal valve ปิดสนิทจะเป็น closed loop แรงดันสูงสุดที่ <b>cecum</b> ตาม Laplace จึงแตกที่นั่น · ไฟล์เขียน <b>\"large bowel dilatation with different height in the same loop\"</b> และเฉลย Colonic obstruction / colon cancer",
+  "wrong": [
+   "<b>Small bowel obstruction</b> มีระดับน้ำ-ลมเป็นขั้นบันไดเหมือนกัน — จะถูกถ้าห่วงโป่งอยู่<b>กลางท้อง</b> เห็น valvulae conniventes พาดเต็มความกว้าง ลำไส้ใหญ่แฟบ และเคยผ่าตัดช่องท้อง",
+   "<b>Ogilvie syndrome</b> ลำไส้ใหญ่โป่งทั้งแนวเหมือนกัน — จะถูกถ้าเป็นผู้ป่วย ICU หลังผ่าสะโพก K 2.8 ยังเห็น<b>ลมใน rectum</b> และ CT ไม่พบจุดอุดตัน ซึ่งรักษาด้วย neostigmine",
+   "<b>Sigmoid volvulus</b> เป็นการอุดกั้นลำไส้ใหญ่เช่นกัน — จะถูกถ้าเห็นห่วงเดียวโป่งมากรูป <b>coffee bean</b> ชี้ไป RUQ ในผู้สูงอายุติดเตียงท้องผูกเรื้อรัง",
+   "<b>Fecal impaction</b> ไม่ถ่ายหลายวันและท้องอืดได้ — จะถูกถ้าตรวจทวารพบ<b>อุจจาระแข็งเต็ม rectum</b> ฟิล์มเห็นก้อนอุจจาระลายจุด และดีขึ้นหลังล้วงกับสวน"
+  ],
+  "trap": "เห็นระดับน้ำ-ลมหลายระดับแล้วตอบ SBO โดยไม่ดูว่าห่วงเป็นลำไส้อะไร — เขียนคำว่า <b>haustra, อยู่รอบนอก</b> และรายงาน<b>ขนาด cecum กับ free air</b> ทุกครั้ง เพราะเปลี่ยนความเร่งด่วน",
+  "summary": [
+   "แกน: <b>ลำไส้ใหญ่โป่ง + ระดับน้ำต่างกันในห่วงเดียว = mechanical LBO</b> → มะเร็งก่อนเสมอ",
+   "กฎ 3-6-9: small bowel &gt; 3 · colon &gt; 6 · <b>cecum &gt; 9 cm</b> · cecum &gt; 12 cm เสี่ยงแตกสูง",
+   "แยก: <b>haustra ไม่เต็มความกว้าง อยู่รอบนอก</b> = ใหญ่ · valvulae เต็มความกว้าง กลางท้อง = เล็ก",
+   "สาเหตุ: <b>มะเร็ง (มากกว่าครึ่ง)</b> รองลงมา volvulus และ diverticular stricture",
+   "ถามเสริม: ถ่ายเป็นเลือด อุจจาระลำเล็ก น้ำหนักลด ประวัติครอบครัว · ตรวจ <b>PR</b> ทุกราย",
+   "เริ่ม: NPO, IV fluid, แก้เกลือแร่, NG แล้ว <b>CT abdomen with contrast</b> หาจุดอุดและ metastasis",
+   "ผ่าฉุกเฉินเมื่อ<b>ทะลุ ขาดเลือด หรือ closed loop</b> · ซ้ายที่ยังคงที่ใส่ stent รอผ่าได้"
+  ],
+  "mnemonic": "<b>\"ใหญ่รอบนอก เล็กตรงกลาง · 3-6-9 ระวัง cecum\"</b>",
+  "guide": "WSES Guidelines on Colon and Rectal Cancer Emergencies 2017; Sabiston Textbook of Surgery 21st ed. (2022)",
+  "opinion": "<b>เห็นด้วยกับคีย์ ความมั่นใจสูง</b> · <b>ไม่มีรูปในไฟล์</b> haustra และลมใน rectum น้อยเติมตามตำรา · ตอนสอบเขียนทั้งสองส่วน คือ colonic obstruction และสาเหตุ colon cancer แล้วเสริมว่าจะส่ง CT",
+  "variants": [
+   "LBO แล้ว cecum 13 cm กดเจ็บ RLQ ไข้ → <b>impending perforation</b> ผ่าตัดฉุกเฉิน",
+   "มะเร็ง sigmoid อุดตัน ลำไส้บวมมาก สัญญาณชีพไม่ดี → <b>Hartmann procedure</b>",
+   "ก้อน cecum อุด ileocecal valve ฟิล์มเหมือน SBO ซีด → <b>right hemicolectomy</b>",
+   "Ogilvie รักษาประคับประคอง 48 ชม. ไม่ดีขึ้น cecum 11 cm → <b>neostigmine IV</b> พร้อมติดตาม EKG"
+  ]
+ }
+}

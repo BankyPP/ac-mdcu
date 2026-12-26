@@ -1,0 +1,205 @@
+{
+ "MEQ:MDCU76|RoC|1": {
+  "interp": "ไฟล์ 76C เขียนว่า <b>\"Infective Endocarditis (โจทย์เหมือน rotate B)\"</b> จึงรู้โรคล่วงหน้า สิ่งที่ต้องซ้อมคือเขียน<b>หลักฐานให้เข้าเกณฑ์ Duke</b> ส่งตรวจ 5 อย่าง อ่าน EKG/CXR และเลือกยาตาม MIC",
+  "why": "IE วินิจฉัยด้วยการพิสูจน์ว่า<b>มีเชื้อในเลือดต่อเนื่องและมีรอยโรคที่ลิ้น</b> จึงต้องเจาะ 3 ชุดคนละตำแหน่ง ไม่ใช่ขวดเดียว เคสนี้ได้ amoxicillin มาก่อน เชื้ออาจขึ้นช้า ต้องบอกห้องแล็บ TTE ทำก่อน แล้ว TEE เมื่อเห็นไม่ชัดหรือสงสัยหนอง UA หา RBC cast จาก immune complex ค่าทั้งหมดนับเป็น <b>2 major + minor อีก 4</b> ยาต้องฆ่าเชื้อและนานเพราะเชื้อซ่อนใน vegetation ที่ไม่มีเลือดเลี้ยง MIC ≤0.125 ใช้ penicillin G หรือ ceftriaxone 4 สัปดาห์ สูงกว่านั้นเติม <b>gentamicin 2 สัปดาห์</b> · โจทย์เดิมให้ผลว่า <b>\"viridans Streptococcus ทั้ง 2 ขวด\"</b> ไฟล์ไม่มีเฉลย",
+  "wrong": [
+   "<b>ใช้สูตรสั้น 2 สัปดาห์</b> (ceftriaxone + gentamicin) เพื่อกลับบ้านเร็ว — จะถูกถ้าเป็น native valve เชื้อไวต่อ penicillin <b>ไม่มี HF ไม่มี emboli ไตปกติ</b> vegetation เล็ก",
+   "<b>ให้ cloxacillin + gentamicin เป็นยาหลัก</b> เล็งผิดเชื้อ — จะถูกถ้าเป็นผู้ฉีดยาเสพติด ไข้สูงเฉียบพลัน 3 วัน <b>เพาะขึ้น MSSA</b> ให้ cloxacillin 6 สัปดาห์",
+   "<b>Culture-negative endocarditis จาก Bartonella/Coxiella</b> ต้องคิดเมื่อเพาะไม่ขึ้น — จะถูกถ้า <b>hemoculture ลบ 3 ชุด</b> เลี้ยงแมวหรือแพะ แล้วส่ง serology/PCR",
+   "<b>ให้ยากินต่อเองที่บ้านตั้งแต่วันแรก</b> ระดับยาไม่พอฆ่าเชื้อใน vegetation — จะถูกถ้าได้ IV แล้ว<b>อย่างน้อย 10 วัน เพาะเชื้อลบ TEE ไม่มีหนอง</b> ตามแนว POET"
+  ],
+  "trap": "เขียน hemoculture โดยไม่บอก<b>จำนวนชุดและก่อนยา</b> และนับ 4 สัปดาห์จากวันเริ่มยา — ต้องนับจาก<b>วันแรกที่ hemoculture ลบ</b> จึงต้องเพาะซ้ำทุก 24–48 ชั่วโมงจนลบ",
+  "summary": [
+   "Major: <b>เชื้อจำเพาะ ≥2 ชุด</b> หรือภาพ (echo, CT, PET) เห็น vegetation, abscess, perforation",
+   "Minor: predisposition, <b>ไข้ ≥38</b>, vascular (Janeway, emboli), immunologic (Osler, Roth, RF, GN)",
+   "เชื้อจำเพาะ: <b>viridans strep, S. gallolyticus, HACEK, S. aureus, E. faecalis</b>",
+   "Lab 5 อย่าง: <b>H/C 3 ชุด, echo, EKG, CXR, UA + Cr</b> เสริม ESR/CRP, RF และ CT brain ก่อนผ่าตัด",
+   "Enterococcus: <b>ampicillin + ceftriaxone 6 สัปดาห์</b> · MRSA: vancomycin หรือ daptomycin",
+   "Gentamicin ให้วันละครั้ง 3 mg/kg เฝ้า <b>Cr และการได้ยิน</b> ทุกสัปดาห์",
+   "ไข้ไม่ลงใน 7 วัน: คิด <b>abscess, metastatic infection, ไข้จากยา</b> ทำ TEE ซ้ำ"
+  ],
+  "mnemonic": "<b>\"3 ชุดก่อนยา 4 อาทิตย์หลังลบ\"</b>",
+  "guide": "ESC Guidelines for the Management of Endocarditis 2023; AHA Scientific Statement: Infective Endocarditis in Adults 2015",
+  "opinion": "<b>เห็นด้วยกับหัวข้อ Infective Endocarditis ในไฟล์ ความมั่นใจสูง</b> · Key_76C มีแค่ชื่อข้อ ไม่มีเฉลย เนื้อหาจึงดึงจากปี 76B ทั้งหมด · EKG/CXR ไม่มีรูปจริง ต้อง<b>เขียนสิ่งที่คาดจาก MS/MR + AF</b>",
+  "variants": [
+   "หญิงไข้ 3 สัปดาห์ เพาะขึ้น viridans strep 1 ใน 6 ขวด echo ปกติ → <b>เพาะซ้ำ + TEE</b> ก่อนสรุป",
+   "Viridans strep penicillin MIC 0.5 → <b>penicillin G 24 MU/วัน + gentamicin</b> 2 สัปดาห์แรก",
+   "UA มี RBC cast C3 ต่ำ ระหว่างเป็น IE → <b>immune-complex GN</b> รักษาด้วยยาฆ่าเชื้อ",
+   "ให้ ceftriaxone 5 วัน PR ยาวจาก 180 เป็น 280 ms → <b>TEE หา perivalvular abscess</b> ปรึกษาผ่าตัด"
+  ]
+ },
+ "MEQ:MDCU78|RoC|1": {
+  "interp": "ไฟล์ 78C เขียน <b>\"ซ้ำ AC 76B ข้อ 2\"</b>: หญิงไข้ต่ำ 3 เดือนแล้วไข้สูง NYHA I เป็น III มี murmur ที่ apex สองเสียง ข้อนี้วัดการ<b>แปลผลตรวจหัวใจเป็น problem list 5 ข้อ</b> แล้วโยงถึง IE บน RHD",
+  "why": "คำตอบ problem list อยู่ในผลตรวจแล้ว diastolic rumble คือลิ้น mitral <b>ตีบ</b> ความดัน LA จึงสูงย้อนไปปอด ได้ orthopnea, crepitation และ <b>loud P2</b> ต่อไป RV ดันแรงจน tricuspid รั่วเกิด giant v wave LA ที่โตทำให้เกิด AF ชีพจรจึง irregular ทั้งหมด เมื่อ AF เต้นเร็ว เวลา diastole สั้น เลือดผ่านลิ้นตีบไม่ทัน HF จึงทรุด ประวัติไข้กับปวดเข่าสองข้างและข้อเท้าเมื่อ 5 ปีก่อนคือ <b>acute rheumatic fever ที่ไม่ได้รับ prophylaxis</b> ส่วน Roth, Osler, Janeway เพิ่ม IE เป็นปัญหาแรก · ผู้จดเล่าว่าไป รพ.เอกชน <b>\"แต่ไม่ทราบวินิจฉัยว่าเป็นโรคอะไร\"</b> ไฟล์ไม่มีเฉลย",
+  "wrong": [
+   "<b>Severe aortic stenosis</b> systolic ejection murmur และ HF เหมือนกัน — จะถูกถ้าเสียงอยู่ที่ <b>RUSB ร้าวขึ้นคอ</b> ชีพจรขึ้นช้า EKG เป็น LVH ไม่ใช่ loud P2 กับ RVH",
+   "<b>Mitral valve prolapse with MR</b> เสียง pansystolic ที่ apex เหมือนกัน — จะถูกถ้ามี <b>midsystolic click</b> ไม่มี diastolic rumble และไม่เคยปวดข้อมีไข้",
+   "<b>Atrial septal defect</b> มี ejection murmur ที่ LUSB เหมือนกัน — จะถูกถ้า <b>S2 แยกคงที่</b> ไม่มีไข้ CXR เห็นหลอดเลือดปอดมาก และ echo เห็นรูรั่ว",
+   "<b>Dilated cardiomyopathy กับ AF</b> HF และ MR จากหัวใจโตได้ — จะถูกถ้า <b>EF 20% ลิ้น mitral ปกติ</b> เสียงเบา ไม่มี rumble และ hemoculture ลบ"
+  ],
+  "trap": "เขียน MS/MR แต่ลืม <b>pulmonary hypertension กับ functional TR</b> ทั้งที่โจทย์ให้ loud P2 และ giant v wave มา — ทุกคำในช่องตรวจร่างกายมีคะแนนของมัน ให้แปล<b>ทีละคำแล้วจับคู่กับปัญหา</b>",
+  "summary": [
+   "ปัญหา 5 ข้อ: <b>IE → RHD (MS/MR) → HF NYHA III → AF with RVR → PH + TR</b> แล้วค่อยซีด",
+   "JVP 4 cm เหนือ sternal angle = <b>ราว 9 cmH₂O</b> (บวก 5) เกินค่าปกติที่ 8",
+   "MS ใน EKG: sinus เห็น P mitrale · AF เห็น <b>f wave หยาบ</b> · RAD, R เด่นใน V1",
+   "MS ใน CXR: <b>ขอบซ้ายตรง, double density, carina &gt;90°</b>, หลอดลมซ้ายยก, Kerley B",
+   "Jones 2015 major: <b>carditis, polyarthritis, chorea, erythema marginatum, subcutaneous nodule</b> + หลักฐาน GAS",
+   "กัน ARF ซ้ำ: benzathine penicillin <b>≥10 ปีหรือถึงอายุ 40</b> เลือกที่นานกว่าเมื่อมีโรคลิ้น",
+   "รักษา: ยาฆ่าเชื้อ 4 สัปดาห์ + furosemide + คุม rate + <b>ปรึกษาศัลยแพทย์</b> + ทันตกรรม"
+  ],
+  "mnemonic": "<b>\"ตีบ → LA โต → AF → ปอดดัน → P2 ดัง → TR\"</b>",
+  "guide": "ACC/AHA Guideline for Valvular Heart Disease 2020; ESC Guidelines for the Management of Endocarditis 2023",
+  "opinion": "<b>ความมั่นใจสูง</b>เรื่องการแปลผลตรวจและ problem list · ไฟล์ 78C มีแค่คำว่าซ้ำ ไม่มีเฉลยและไม่มีรูป · ejection murmur ที่ LUPSB น่าจะเป็น <b>flow murmur จาก PH</b> มากกว่า pulmonic stenosis ซึ่งพบยากใน RHD",
+  "variants": [
+   "หญิง 30 ปี rheumatic MS valve area 1.2 cm² NYHA II ลิ้นยืดหยุ่น ไม่มี clot → <b>PMBC</b>",
+   "หญิง MS ตั้งครรภ์ 26 สัปดาห์ หอบ HR 130 → <b>β-blocker + diuretic</b> ให้หัวใจช้าลง",
+   "เด็ก 10 ปี ปวดข้อย้ายที่ murmur ใหม่ ASO สูง → <b>acute rheumatic fever</b> ให้ aspirin + penicillin",
+   "MS + AF แขนขาซ้ายอ่อนแรงทันที CT ไม่มีเลือดออก → <b>cardioembolic stroke</b> ประเมิน thrombectomy"
+  ]
+ },
+ "MEQ:MDCU78|RoD|1": {
+  "interp": "ไฟล์ 78D เขียน <b>\"ซ้ำ AC 76B ข้อ 2 เหมือนเดิมหมด\"</b>: หญิง IE ที่ mitral จาก viridans strep มี HF, AF และ MS/MR จุดที่ยากที่สุดคือ<b>ใบสั่งรักษา 20 คะแนน</b> ซึ่งต้องครบตั้งแต่ยา ผ่าตัด จนถึงการป้องกันซ้ำ",
+  "why": "ยาฆ่าเชื้อแก้การติดเชื้อได้แต่<b>แก้ลิ้นที่ขาดไม่ได้</b> HF จากลิ้นจึงเป็นข้อบ่งชี้ผ่าตัดอันดับหนึ่งและไม่ต้องรอครบคอร์ส ปอดบวมน้ำดื้อยาหรือช็อกให้ผ่าใน 24 ชั่วโมง มี HF ให้ผ่าใน 3–5 วัน ระหว่างนั้นให้ furosemide และคุม rate เพื่อยืด diastole เรื่อง anticoagulant ขัดกันเอง AF + MS ต้องใช้ <b>warfarin ไม่ใช่ DOAC</b> แต่ vegetation อาจหลุดไปสมองแล้วเลือดออก จึงทำภาพสมองก่อนและใช้ <b>UFH ที่หยุดได้เร็ว</b> ช่วงรอผ่า ถอนฟันแค่ 1 สัปดาห์แต่ไข้มา 3 เดือน แปลว่าเชื้อน่าจะเข้าจากช่องปากก่อนหน้านั้น · ช่องเฉลย 78D ว่าง",
+  "wrong": [
+   "<b>ให้ยาครบ 4 สัปดาห์ก่อนแล้วค่อยปรึกษาผ่าตัด</b> เสี่ยงตายจาก HF — จะถูกถ้า <b>NYHA I ลิ้นรั่วน้อย vegetation 5 mm</b> เชื้อหมดเร็ว ไม่มี emboli",
+   "<b>เริ่ม apixaban เพราะมี AF</b> ใช้ไม่ได้ใน rheumatic MS ปานกลางขึ้นไป — จะถูกถ้าเป็น AF ในคนความดันสูง <b>ไม่มี MS ไม่มีลิ้นโลหะ</b> และไม่ติดเชื้อ",
+   "<b>ให้ aspirin เพื่อกัน emboli</b> ไม่ลดเหตุและเพิ่มเลือดออก — จะถูกถ้ามีข้อบ่งชี้อื่น เช่น <b>ใส่ stent มาก่อน</b> และไม่มีเลือดออกในสมอง",
+   "<b>คุม rate ด้วย metoprolol IV ขนาดสูงขณะปอดบวมน้ำ</b> กดการบีบตัว — จะถูกถ้า<b>ไม่มีภาวะน้ำเกิน</b> ใน MS เดี่ยว ๆ เคสนี้เริ่ม digoxin หรือขนาดต่ำ"
+  ],
+  "trap": "เขียนชื่อยาแล้วจบ ไม่มีแผนหลังกลับบ้าน — ป้องกันสองโรคแยกกัน คือ <b>benzathine penicillin กันรูมาติก</b> ทุก 3–4 สัปดาห์ และ <b>amoxicillin 2 g กัน IE</b> ก่อนทำฟัน ตัวหนึ่งแทนอีกตัวไม่ได้",
+  "summary": [
+   "ข้อบ่งชี้ผ่าตัด 3 กลุ่ม: <b>HF · คุมเชื้อไม่ได้ (abscess, เพาะขึ้น &gt;7 วัน, เชื้อรา) · กัน emboli</b>",
+   "Vegetation <b>≥10 mm + เคย emboli</b> หรือร่วมลิ้นเสียรุนแรง → ผ่าเร็ว",
+   "Penicillin G <b>12–18 MU/วันแบ่งทุก 4 ชั่วโมง</b> หรือ ceftriaxone 2 g OD × 4 สัปดาห์",
+   "AF: <b>digoxin/β-blocker ขนาดต่ำ</b> · ไม่คงที่ → cardioversion · ระยะยาว warfarin INR 2–3",
+   "IE prophylaxis เฉพาะเสี่ยงสูง: <b>เคย IE, ลิ้นเทียม, cyanotic CHD</b> และหัตถการที่ตัดเหงือก",
+   "แพ้ penicillin ก่อนทำฟัน: <b>azithromycin 500 mg หรือ doxycycline 100 mg</b> ไม่ใช้ clindamycin",
+   "สอน: ไข้ให้<b>เพาะเชื้อก่อนกินยาฆ่าเชื้อ</b> ตรวจฟันทุก 6 เดือน วางแผนครรภ์เพราะ warfarin"
+  ],
+  "mnemonic": "<b>\"ยา–มีด–น้ำ–จังหวะ–เลือด–ฟัน–รูมาติก\"</b> 7 หัวของใบสั่ง",
+  "guide": "ESC Guidelines for the Management of Endocarditis 2023; AHA Scientific Statement: Prevention of Viridans Group Streptococcal Infective Endocarditis 2021",
+  "opinion": "<b>ความมั่นใจสูง</b>เรื่องยาและข้อบ่งชี้ผ่าตัด <b>ปานกลาง</b>เรื่อง anticoagulant ระหว่าง active IE เพราะไม่มีหลักฐานชัด ตัดสินเป็นรายคน · ไฟล์ 78D ช่องเฉลยว่าง ไม่มีรูป เนื้อหาดึงจาก 76B",
+  "variants": [
+   "IE ไข้ลงแล้วปวดศีรษะรุนแรง CT เห็นเลือดออก → <b>CTA หา mycotic aneurysm</b> หยุด heparin และปรึกษาศัลยแพทย์สมอง",
+   "คนใส่ลิ้นเทียมจะขูดหินปูน → <b>amoxicillin 2 g ก่อนทำ 30–60 นาที</b> ครั้งเดียว",
+   "คนเป็น MVP ธรรมดาจะอุดฟัน → <b>ไม่ต้องให้ยาป้องกัน</b> เน้นดูแลสุขภาพช่องปาก",
+   "IE เพาะขึ้น Candida ที่ลิ้น → <b>amphotericin B + ผ่าตัดเปลี่ยนลิ้น</b>"
+  ]
+ },
+ "MEQ:MDCU76|RoC|2": {
+  "interp": "หญิงสูงอายุ ไข้และซึม 5 วัน <b>DTX ต่ำ แต่ปัสสาวะมี ketone</b> และ WBC 100 = <b>hypoglycemia ที่ insulin ไม่สูง จาก sepsis + อดอาหาร</b> ถามประวัติ/ตรวจ ส่งตรวจ วินิจฉัย กลไก<b>ทั้งหมด</b> และการรักษา",
+  "why": "Ketone คือกุญแจของข้อนี้ insulin แม้น้อยก็กดการสลายไขมันได้ ถ้าน้ำตาลต่ำเพราะ insulin หรือ sulfonylurea <b>ketone ต้องไม่ขึ้น</b> การที่ขึ้นจึงแปลว่า insulin ถูกกดอย่างเหมาะสม ปัญหาอยู่ที่น้ำตาลเข้าน้อยหรือใช้มาก การอด 5 วันทำให้ glycogen หมด cytokine เพิ่มการใช้น้ำตาลและกด <b>gluconeogenesis</b> ความดันต่ำทำให้ตับกับไตซึ่งช่วยสร้างน้ำตาลขาดเลือด และต้องระวัง cortisol ไม่พอ รักษาจึงต้องให้ glucose <b>พร้อม</b>ยาฆ่าเชื้อและสารน้ำ ไม่ใช่แก้น้ำตาลอย่างเดียว · ไฟล์ถามว่า <b>\"Pathophysio ของ hypoglycemia ที่เป็นไปได้ทั้งหมด\"</b> ไม่มีเฉลย",
+  "wrong": [
+   "<b>Diabetic ketoacidosis</b> เพราะเห็น ketone — จะถูกถ้า <b>glucose ≥200 หรือเป็นเบาหวาน</b>ที่ใช้ SGLT2i ร่วมกับ pH &lt;7.3 ส่วนน้ำตาล 38 เป็น starvation ketosis",
+   "<b>Sulfonylurea-induced hypoglycemia</b> พบบ่อยกว่าในข้อสอบ แต่ insulin สูงจะกด ketone — จะถูกถ้า<b>กิน glipizide</b> ketone ลบ และ C-peptide สูง",
+   "<b>Insulinoma</b> น้ำตาลต่ำตอนอด แต่คนไข้ดูแข็งแรงและเป็นซ้ำ ๆ — จะถูกถ้า <b>insulin/C-peptide สูง BHB ต่ำ</b> ขณะน้ำตาล &lt;55 โดยไม่มีไข้",
+   "<b>Adrenal crisis</b> ไข้ BP ต่ำ น้ำตาลต่ำเหมือนกัน — จะถูกถ้ากิน<b>ยาลูกกลอนหรือ steroid แล้วหยุด</b> Na 122 K 5.8 และ BP ไม่ขึ้นหลังให้น้ำ ให้ hydrocortisone"
+  ],
+  "trap": "ข้อกลไกบอกว่า<b>ทั้งหมด</b> แต่ตอบแค่กินน้อย — แบ่งเป็น 4 ช่องเสมอ คือ <b>เข้าน้อย ใช้มาก สร้างไม่ได้ ฮอร์โมนต้านไม่พอ</b> แล้วเติมเรื่องยาเป็นช่องที่ห้า",
+  "summary": [
+   "ซึม + ไข้ในผู้สูงอายุ: <b>DTX ทันที</b> แล้วหา source (ปัสสาวะ ปอด ท้อง ผิวหนัง สมอง)",
+   "Ketone สูง = <b>อดอาหาร, sepsis, cortisol ต่ำ, ตับวาย, สุรา</b> · ketone ต่ำ = insulin, SU, insulinoma",
+   "Critical sample ก่อนให้น้ำตาลถ้าไม่ช้า: <b>glucose, insulin, C-peptide, BHB, cortisol, SU screen</b>",
+   "Glycogen อยู่ได้ <b>24–48 ชั่วโมง</b> · ไตช่วยสร้างน้ำตาลราว 20–25% ตอนอด",
+   "แก้: <b>50% glucose 50 mL + thiamine 100 mg</b> แล้ว D5–D10 หยด · glucagon ไม่ค่อยได้ผล",
+   "Sepsis: <b>lactate, H/C, ceftriaxone 2 g ใน 1 ชั่วโมง, crystalloid 30 mL/kg</b>, MAP ≥65",
+   "Pyelonephritis ที่ช็อก: <b>US หาอุดตัน</b> พบต้องระบาย · ระวัง refeeding (K, PO₄, Mg ต่ำ)"
+  ],
+  "mnemonic": "<b>\"น้ำตาลต่ำ + ketone = ไม่ใช่ insulin\"</b>",
+  "guide": "Surviving Sepsis Campaign Guidelines 2021; Endocrine Society Guideline: Evaluation and Management of Adult Hypoglycemic Disorders 2009",
+  "opinion": "<b>ความมั่นใจสูง</b>เรื่องกลไกจาก DTX ต่ำ + ketone · อายุ เพศ ประวัติ ค่า 38 และข้อ (f) management Claude ประกอบเอง เพราะผู้จดจำได้แค่หัว a–e · ของจริง<b>อาจใช้ sulfonylurea แบบปี 77B/78B</b> ให้เติมกลไก K-ATP ถ้ามียาในโจทย์",
+  "variants": [
+   "ตับแข็งระยะท้าย ติดเชื้อ น้ำตาล 45 → <b>gluconeogenesis ล้มเหลว</b> ให้ D10 หยดและรักษาเชื้อ",
+   "ก้อนใหญ่ใน retroperitoneum น้ำตาลต่ำ insulin ต่ำ BHB ต่ำ → <b>IGF-2-mediated (NICTH)</b>",
+   "ดื่มเหล้าหนักไม่กินข้าว 3 วัน น้ำตาล 40 ketone บวก → <b>alcoholic hypoglycemia</b> จาก NADH สูง",
+   "ให้อาหารเต็มที่วันที่ 2 PO₄ 0.8 หายใจอ่อนแรง → <b>refeeding syndrome</b> ให้ phosphate"
+  ]
+ },
+ "MEQ:MDCU75|RoA|1": {
+  "interp": "ชาย 28 ปี เจ็บอกแหลมหลังเจ็บคอ โน้มตัวแล้วดีขึ้น มี <b>friction rub 3 จังหวะ</b> echo มีน้ำ 12 mm ไม่มี collapse = <b>acute pericarditis + moderate effusion</b> ถามประวัติ ตรวจ อ่าน EKG วินิจฉัย และรักษา",
+  "why": "ผิวเยื่อหุ้มหัวใจอักเสบเสียดกันเมื่อหายใจและนอนราบ จึงเจ็บแบบเปลี่ยนตามท่า การอักเสบครอบทั้งหัวใจทำให้ <b>ST ยกเว้าทุกพื้นที่</b> และ atrium อักเสบทำให้ <b>PR กด</b> ต่างจากหลอดเลือดอุดซึ่งยกเฉพาะเขต ลำดับที่ข้อสอบเปิดคือ troponin ปกติ (กล้ามเนื้อไม่โดน) แล้ว echo บอกขนาดน้ำและตัด tamponade จึงเข้าเกณฑ์ ESC ครบ 4 จาก 4 รักษาด้วย NSAID เพื่อลดอักเสบ และ <b>colchicine 3 เดือน</b>ลดเป็นซ้ำราวครึ่งหนึ่ง steroid ทำให้กลับซ้ำง่ายจึงไม่ใช่ตัวแรก · ไฟล์จดว่า <b>\"diag หลังรู้ผล echocardiogram. มาเป็นตอนๆ\"</b> ไม่มีเฉลย",
+  "wrong": [
+   "<b>Acute STEMI</b> ST ยกและเจ็บอกเหมือนกัน — จะถูกถ้า ST <b>โค้งนูนเฉพาะเขตพร้อม reciprocal</b> troponin พุ่ง และเจ็บแน่นไม่เปลี่ยนตามท่า",
+   "<b>Early repolarization</b> พบในชายหนุ่ม ST เว้าเหมือนกัน — จะถูกถ้า<b>ไม่มีอาการ PR ไม่กด</b> ST/T ใน V6 น้อยกว่า 0.25 และเหมือน EKG เก่า",
+   "<b>Myopericarditis</b> มาหลังหวัดเหมือนกัน — จะถูกถ้า <b>troponin สูง EF ลด</b> หรือผนังบีบผิดปกติ ต้อง admit งดออกกำลังกาย 3–6 เดือน และทำ cardiac MRI",
+   "<b>Pneumothorax</b> ชายหนุ่มเจ็บอกเวลาหายใจเหมือนกัน — จะถูกถ้าเจ็บทันทีขณะพัก <b>เสียงหายใจลดข้างเดียว เคาะโปร่ง</b> CXR เห็นขอบปอด"
+  ],
+  "trap": "เห็นคำว่า effusion แล้วตอบ tamponade — ต้องดู<b>ผลต่อการไหลเวียน</b> (BP 118/76, JVP ปกติ, ไม่มี RV collapse, IVC ยุบได้) แล้วเขียนกำกับว่า <b>without tamponade</b> และบอกเหตุผลที่ไม่ใช่ MI",
+  "summary": [
+   "เกณฑ์ ≥2 ใน 4: <b>เจ็บอกจำเพาะ, friction rub, ST ยกทั่ว/PR กด, น้ำใหม่หรือเพิ่มขึ้น</b> · CRP สูงช่วยหนุน",
+   "EKG 4 ระยะ: <b>ST ยก+PR กด → กลับเส้นฐาน → T หัวกลับ → ปกติ</b> ใช้เวลาหลายสัปดาห์",
+   "ขนาดน้ำตอน diastole: <b>&lt;10 เล็ก, 10–20 ปานกลาง, &gt;20 mm มาก</b> · tamponade ขึ้นกับความเร็วด้วย",
+   "เสี่ยงสูงต้อง admit: <b>ไข้ &gt;38, ค่อยเป็น, น้ำมาก, tamponade, NSAID 1 สัปดาห์ไม่ดี</b>, ภูมิต่ำ, ได้ anticoagulant",
+   "Ibuprofen 600 mg หรือ aspirin 750–1,000 mg q8h 1–2 สัปดาห์แล้วลด + <b>PPI</b>",
+   "Colchicine <b>0.5 mg วันละ 2 ครั้ง (&lt;70 kg วันละครั้ง) 3 เดือน</b> ปรับตามไต",
+   "ติดตาม CRP + echo · หลัง MI ใช้ <b>aspirin</b> แทน NSAID อื่น · น้ำไม่ลดให้หา TB และมะเร็ง"
+  ],
+  "mnemonic": "<b>\"นั่งดี นอนร้าย ยกทั่ว PR กด\"</b>",
+  "guide": "ESC Guidelines for the Diagnosis and Management of Pericardial Diseases 2015 และ ESC Guidelines for Myocarditis and Pericarditis 2025",
+  "opinion": "<b>ความมั่นใจสูง</b>เรื่องเกณฑ์และยา · ไฟล์จดแค่หัวข้อ ไม่มีรูป EKG ผู้ป่วยและเฉลย Claude แต่งทั้งหมด ของจริงอาจมี tamponade แบบปี 77B · V1 มักไปทางเดียวกับ <b>aVR</b> คือ ST กดและ PR ยก",
+  "variants": [
+   "หยุดยาหาย 6 สัปดาห์แล้วเจ็บอกแบบเดิม CRP สูง → <b>recurrent pericarditis</b> NSAID + colchicine ≥6 เดือน",
+   "หลัง MI 3 สัปดาห์ ไข้ เจ็บอก rub น้ำในอก → <b>Dressler syndrome</b> ให้ aspirin + colchicine",
+   "กลับเป็นซ้ำครั้งที่ 4 ต้องพึ่ง steroid CRP สูง → <b>anakinra/rilonacept</b>",
+   "กิน NSAID 10 วันไม่ดี ไข้ต่ำ เหงื่อกลางคืน น้ำเพิ่ม → เจาะตรวจ <b>ADA/Xpert หา TB</b>"
+  ]
+ },
+ "MEQ:MDCU75|RoA|2": {
+  "interp": "ชาย 20 ปี หอบ 1 วัน ปากแห้ง JVP แบน เคยปัสสาวะมากแล้ว<b>ปัสสาวะไม่ออก</b> pH 7.1 HCO₃ 7 Cr 2.1 = <b>DKA รายใหม่ + AKI</b> จุดเด่นคือตอนที่ 4 ให้<b>แปลแล็บเป็นภาวะแทรกซ้อน</b>และวางแผนเฝ้าระวัง",
+  "why": "คำนวณทีละบรรทัดจะได้คะแนน <b>AG = 128 − 107 = 21</b> จึงเป็นกรดจาก ketone Winter ให้ pCO₂ ที่ควรเป็น 18.5 ตรงกับ 18 แปลว่าชดเชยพอดี ไม่มีโรคปอดซ้อน น้ำตาล 358 ดึงน้ำออกจากเซลล์ทำให้ Na เจือจาง ค่าจริงราว <b>132</b> BUN:Cr ใกล้ 20 และปัสสาวะไม่มี protein ชี้ <b>prerenal AKI</b> จากปัสสาวะทิ้งน้ำมาหลายวัน K 4.0 ดูปกติแต่ทั้งตัวขาด เพราะกรดดัน K ออกมา พอให้ insulin จะร่วงทันที จึงให้น้ำจนปัสสาวะออกแล้วเติม K · โจทย์ในไฟล์สั่ง <b>\"บอกการวินิจฉัยเบื้องต้นมา 1 อย่าง\"</b> ไฟล์ไม่มีเฉลย",
+  "wrong": [
+   "<b>Uremic acidosis จากไตวายเรื้อรัง</b> Cr สูงและหอบลึกเหมือนกัน — จะถูกถ้า <b>Cr 14 BUN 160</b> ซีด ไตเล็กใน US K สูง และน้ำตาลปกติ",
+   "<b>Lactic acidosis จาก sepsis</b> AG สูงเหมือนกัน — จะถูกถ้าไข้ BP 80/40 <b>lactate 8</b> และ ketone ไม่ขึ้น ส่วนเคสนี้ไม่มีไข้และไม่มีอาการติดเชื้อ",
+   "<b>ให้ NaHCO₃ เพราะ pH 7.1</b> ทำให้ K ต่ำและกรดในสมองแย่ลง — จะถูกถ้า <b>pH ต่ำกว่า 7.0</b> หรือมี hyperkalemia ที่ EKG เปลี่ยน",
+   "<b>แก้ Na 128 ด้วย 3% NaCl</b> ผิดเพราะเป็น Na เจือจางจากน้ำตาล — จะถูกถ้า<b>น้ำตาลปกติ Na 112 แล้วชัก</b> ในคนเป็น SIADH หรือดื่มน้ำมาก"
+  ],
+  "trap": "เห็น K 4.0 แล้วเขียนว่า \"K ปกติ\" เสียคะแนนสำคัญ — เขียนว่า <b>total-body K ขาด</b> และจะตกเมื่อให้ insulin แต่เพราะมี AKI ให้<b>รอปัสสาวะออกก่อนเติม 20–30 mEq/L</b> ตรวจซ้ำทุก 2 ชั่วโมง",
+  "summary": [
+   "AG = <b>Na − (Cl + HCO₃)</b> ปกติ 8–12 บวกเพิ่ม 2.5 ต่อ albumin ที่ลดทุก 1 · delta ratio 1–2 = AG acidosis เดี่ยว ๆ",
+   "Winter: <b>pCO₂ = 1.5 × HCO₃ + 8 ± 2</b> · สูงกว่านี้ = หายใจล้า ต้องระวังท่อช่วยหายใจ",
+   "Corrected Na = <b>Na + 1.6 ต่อน้ำตาลที่เกินทุก 100</b> · Osm = 2Na + glu/18",
+   "ความรุนแรงใช้ค่าที่แย่สุด: <b>HCO₃ &lt;10 หรือ pH &lt;7.0 = severe</b> · pH 7.0–7.25 = moderate",
+   "เฝ้า: <b>DTX q1h, K/VBG/ketone q2–4h</b>, I/O, GCS, EKG · รับ ICU/HDU",
+   "ยืนยันโรคข้อเดียว: <b>β-hydroxybutyrate</b> · urine ketone วัด acetoacetate อาจต่ำกว่าจริง",
+   "AKI ไม่ดีใน 24–48 ชั่วโมง → คิด ATN · เลี่ยง <b>NSAID และ contrast</b> · Foley เมื่อวัดไม่ได้"
+  ],
+  "mnemonic": "<b>\"AG–Winter–Na แก้–K หลอก–ไตแห้ง\"</b> 5 ข้อที่ต้องอ่านทุก DKA",
+  "guide": "Hyperglycemic Crises in Adults With Diabetes: A Consensus Report (ADA/EASD/JBDS/AACE/DTS) 2024",
+  "opinion": "<b>ความมั่นใจสูง</b>เรื่องการคำนวณและ AKI · ไฟล์ไม่มีเฉลย ค่า K \"4.0?\" และ BUN/Cl ผู้จดไม่แน่ใจ · consensus 2024 ใช้เกณฑ์แย่สุด HCO₃ 7 จึงควรเขียน <b>severe DKA</b> มากกว่า moderate–severe · ข้อยืนยันโรคเลือก ketone ก่อน DTX",
+  "variants": [
+   "DKA แรกรับ K 2.9 → <b>KCl 10–20 mEq/ชั่วโมง ยังไม่เริ่ม insulin</b> จนเกิน 3.5",
+   "DKA ได้ NSS 6 L AG ปิดแล้ว แต่ HCO₃ 15 Cl 118 → <b>hyperchloremic acidosis</b> ไม่ต้องเร่ง insulin",
+   "DKA ปวดหน้า จมูกดำ ตาบวม → <b>mucormycosis</b> ให้ amphotericin B + ผ่าตัด",
+   "หยุด IV insulin ก่อนฉีด basal 4 ชั่วโมงต่อมากรดกลับ → <b>rebound DKA</b> เริ่ม drip ใหม่"
+  ]
+ },
+ "MEQ:MDCU75|RoA|3": {
+  "interp": "หญิง 17 ปี T1DM เดิม อาเจียน ปวดท้อง หายใจลึก glucose 520 <b>BHB 5.6 pH 7.05 K 5.4</b> = <b>DKA จากการข้าม insulin</b> ข้อนี้ต่างจากข้ออื่นตรงที่คะแนนอยู่ที่<b>หาเหตุและคำแนะนำวัยรุ่นที่กลัวอ้วน</b>",
+  "why": "อาเจียนกับปวดท้องใน T1DM คือ DKA จนกว่าจะพิสูจน์ได้ เพราะกรดทำให้กระเพาะลำไส้หยุดทำงาน ท้องนุ่มและไม่มี rebound จึง<b>รักษากรดก่อนแล้วตรวจท้องซ้ำ</b> K 5.4 สูงหลอกจากการขาด insulin ให้ <b>เริ่ม insulin ได้แต่ยังไม่เติม K</b> รอต่ำกว่า 5 จึงเติม WBC 16,000 เกิดจากความเครียดได้ ต้องหาเชื้อแต่ไม่ให้ยาทุกราย ต้นเหตุจริงคือหยุด basal 3 วันเพราะกลัวน้ำหนักขึ้น ถ้าดุว่าไม่ร่วมมือจะซ่อนเรื่องนี้และกลับมาอีก จึงถาม<b>แบบไม่ตัดสิน</b>และส่งทีมสุขภาพจิต · ไฟล์จดเพียง <b>\"ให้การรักษาฉุกเฉิน แนะนำคนไข้ เป็นตอนๆ\"</b>",
+  "wrong": [
+   "<b>Acute appendicitis</b> ปวดท้อง อาเจียน WBC สูงเหมือนกัน — จะถูกถ้า<b>ปวดย้ายมา RLQ มี guarding</b> และยังปวดหลังแก้กรดแล้ว 6 ชั่วโมง ให้ US/CT",
+   "<b>Ectopic pregnancy</b> หญิงวัยเจริญพันธุ์ปวดท้องต้องตัด — จะถูกถ้า <b>β-hCG บวก</b> ขาดประจำเดือน เลือดออกทางช่องคลอด BP ตก",
+   "<b>Gastroenteritis</b> อาเจียนปวดท้องได้ แต่มักถ่ายเหลวและกรดแบบ AG ปกติ — จะถูกถ้า<b>น้ำตาลและ ketone คุมได้</b> และยังคงฉีด basal ตาม sick day",
+   "<b>เติม KCl ในขวดแรกเหมือนทุกราย</b> ทั้งที่ K 5.4 เสี่ยงหัวใจเต้นผิดจังหวะ — จะถูกถ้า <b>K 3.5–5.0 และปัสสาวะออก</b> จึงเติม 20–30 mEq/L"
+  ],
+  "trap": "บอกแค่ \"ห้ามหยุดยา\" โดยไม่แตะ<b>ความกลัวอ้วน</b> — รับฟังก่อน อธิบายว่าการงด insulin อันตรายถึงตาย ปรับอาหารกับ dose ร่วมกัน คัดกรอง <b>eating disorder/ซึมเศร้า</b> แล้วให้เธอทวนกฎวันป่วย",
+  "summary": [
+   "ประวัติ: <b>insulin ชนิด ขนาด ขาดเมื่อไร ทำไม</b>, ผลเจาะที่บ้าน, ติดเชื้อ, LMP, DKA ครั้งก่อน, จิตสังคม",
+   "ส่งทันที: <b>DTX, BHB, VBG, K, Cr, EKG, β-hCG</b> · lipase ขึ้นได้ใน DKA โดยไม่มีตับอ่อนอักเสบ",
+   "AG 27 · osm ราว 301 → <b>ไม่ใช่ HHS</b> ซึ่งต้อง &gt;320 และ ketone น้อย",
+   "52 kg: น้ำ <b>500–1,000 mL/ชั่วโมง</b> ช่วงแรก · insulin 0.1 U/kg = <b>5 U/ชั่วโมง</b>",
+   "อายุน้อยเสี่ยง <b>cerebral edema</b>: ปวดศีรษะ ซึม หัวใจช้า → mannitol 0.5–1 g/kg",
+   "Sick day: <b>ฉีด basal เสมอ</b> เจาะ ketone ทุก 2–4 ชั่วโมง BHB ≥1.5 ติดต่อทีม ≥3 มา รพ.",
+   "นัด 1–2 สัปดาห์ · HbA1c ทุก 3 เดือน · ตรวจ <b>ตา ไต เท้า หลังเป็น 5 ปี</b> TSH วัคซีน คุมกำเนิด"
+  ],
+  "mnemonic": "<b>\"ป่วยแค่ไหน basal ห้ามหยุด\"</b> และ K สูงให้รอ insulin ให้ก่อน",
+  "guide": "Hyperglycemic Crises in Adults With Diabetes: A Consensus Report 2024; ISPAD Clinical Practice Consensus Guidelines 2022",
+  "opinion": "<b>ความมั่นใจสูง</b>เรื่อง DKA และการดูแล · ไฟล์จดแค่หัวข้อ T1DM ผู้ป่วย ผลตรวจ และเฉลย Claude แต่งทั้งหมด ของจริงอาจเป็นเคสเดียวกับ DKA ชาย 20 ปีของชุดเดียวกัน · HCO₃ 6 ตามเกณฑ์ 2024 จัดเป็น <b>severe</b> แม้ pH 7.05",
+  "variants": [
+   "T1DM ใช้ insulin pump น้ำตาล 380 ketone ขึ้นหลังสายหลุด → <b>ฉีด rapid insulin ด้วยปากกา</b> เปลี่ยนสาย",
+   "T1DM ไข้หวัด น้ำตาล 270 BHB 1.8 ยังดื่มได้ → <b>เพิ่ม rapid insulin 10–20%</b> ตรวจซ้ำ 2 ชั่วโมง",
+   "T1DM หมดสติที่บ้าน DTX 32 → ญาติให้ <b>glucagon 1 mg IM หรือพ่นจมูก 3 mg</b>",
+   "T1DM น้ำตาลต่ำบ่อย ผอม ผิวคล้ำ → ตรวจ <b>Addison disease</b> (cortisol/ACTH)"
+  ]
+ }
+}

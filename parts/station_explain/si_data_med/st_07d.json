@@ -1,0 +1,234 @@
+{
+ "SI127|Ro417–420|4": {
+  "interp": "สเมียร์เลือดเห็นเม็ดเลือดขาวแน่นทั้งภาพ มี<b>สาย granulocyte ทุกระยะ</b>ตั้งแต่ตัวอ่อนถึง segmented พร้อม eosinophil และ basophil ถามบรรยายกับวินิจฉัย คำตอบคือ <b>chronic myeloid leukemia</b>",
+  "why": "t(9;22) สร้าง <b>BCR::ABL1</b> ที่เป็น tyrosine kinase เปิดตลอด เซลล์ต้นกำเนิดสาย myeloid จึงแบ่งตัวมากแต่<b>ยังพัฒนาต่อได้</b> เลือดจึงมีครบทุกระยะและ blast น้อย ต่างจาก acute leukemia ที่หยุดอยู่แค่ blast ตัวที่ชี้ขาดคือ <b>basophil กับ eosinophil สูง</b> และ myelocyte มากกว่า metamyelocyte ซึ่งการติดเชื้อรุนแรงไม่ทำให้เกิด เกล็ดเลือดมักปกติหรือสูง ต้องยืนยันด้วย PCR/FISH เพราะผลนี้คือเป้าของยา <b>TKI</b> · ตรงกับไฟล์ <b>\"Chronic myelocytic leukemia\"</b> ส่วนคำบรรยายไฟล์เว้นไว้ จึงอ่านจากภาพ",
+  "wrong": [
+   "<b>Leukemoid reaction</b> เห็นตัวอ่อนได้ แต่ส่วนใหญ่เป็น band กับ segmented มี toxic granule ไม่มี basophil สูง — จะถูกถ้าเป็นคนติดเชื้อรุนแรง WBC 60,000 <b>LAP score สูง BCR::ABL1 ลบ</b>",
+   "<b>Acute myeloid leukemia</b> มี blast เด่นและขาดตัวกลาง (leukemic hiatus) — จะถูกถ้าสเมียร์มี <b>blast ≥ 20%</b> ร่วมกับ Hb และเกล็ดเลือดต่ำ คนไข้ไข้และเลือดออกมาไม่กี่สัปดาห์",
+   "<b>Primary myelofibrosis</b> มีตัวอ่อนปนกับ NRC และม้ามโตมาก — จะถูกถ้าเห็น <b>teardrop cell จำนวนมาก</b> เจาะไขกระดูกไม่ออก (dry tap) และพบ JAK2/CALR",
+   "<b>Chronic lymphocytic leukemia</b> เม็ดเลือดขาวสูงเหมือนกัน แต่เป็น lymphocyte ตัวเล็กโตเต็มวัย — จะถูกถ้าเป็นคนอายุ 70 ปี ต่อมน้ำเหลืองโต สเมียร์มี <b>smudge cell</b>"
+  ],
+  "trap": "บรรยายว่า \"พบตัวอ่อนจำนวนมาก\" แล้วถูกอ่านเป็น acute leukemia — ต้องเขียนว่า <b>ทุกระยะ และ blast น้อย</b> และเอ่ย <b>basophil/eosinophil</b> ซึ่งเป็นตัวแยกจาก leukemoid reaction",
+  "summary": [
+   "แกน: <b>granulocyte ทุกระยะ + basophilia + ม้ามโต</b> = CML จนกว่า BCR::ABL1 จะลบ",
+   "Myelocyte bulge: <b>myelocyte มากกว่า metamyelocyte</b> พบใน CML ไม่พบใน leukemoid reaction",
+   "ยืนยัน: <b>RT-PCR หรือ FISH BCR::ABL1</b> จากเลือด + karyotype ไขกระดูกหา t(9;22) และความผิดปกติเพิ่ม",
+   "ระยะ: chronic มี <b>blast &lt; 10%</b> · blast phase เมื่อ ≥ 20% หรือมีก้อน blast นอกไขกระดูก",
+   "อาการ: เหนื่อย แน่นท้องซ้าย อิ่มเร็ว น้ำหนักลด หรือ<b>เจอจากตรวจสุขภาพ</b> uric acid สูง",
+   "รักษา: <b>imatinib</b> เป็นตัวแรก · dasatinib/nilotinib เมื่อเสี่ยงสูงหรือไม่ตอบสนอง กินต่อเนื่องห้ามขาดยา",
+   "ติดตาม: BCR::ABL1 ทุก 3 เดือน เป้า <b>≤ 10% ที่ 3 เดือน และ ≤ 0.1% ที่ 12 เดือน</b>"
+  ],
+  "mnemonic": "<b>\"ครบรุ่น บวกเบส\"</b> = granulocyte ครบทุกระยะ + basophil → CML → BCR::ABL1 → imatinib",
+  "guide": "European LeukemiaNet (ELN) Recommendations for Treating Chronic Myeloid Leukemia 2020; WHO Classification of Haematolymphoid Tumours 5th ed. (2022)",
+  "opinion": "<b>เห็นด้วยกับคำตอบในไฟล์ ความมั่นใจสูง</b> เพราะภาพเห็นหลายระยะร่วมกับ basophil และ eosinophil · คำบรรยาย Claude อ่านจากรูป ตอนสอบเขียน \"CML, likely chronic phase\" แล้วเติมว่ายืนยันด้วย BCR::ABL1",
+  "variants": [
+   "CML กิน imatinib 2 ปี ไข้ blast 35% ในเลือด → <b>blast phase</b> เปลี่ยน TKI + เคมีบำบัด",
+   "CML ตรวจพบ mutation T315I → <b>ponatinib หรือ asciminib</b>",
+   "ชาย 40 ปี CML WBC 350,000 ตามัว อวัยวะเพศแข็งค้าง → <b>leukostasis</b> ทำ leukapheresis + hydroxyurea",
+   "Hb 19 คันหลังอาบน้ำอุ่น ม้ามโต JAK2 V617F บวก → <b>polycythemia vera</b> เจาะเลือดออก + aspirin"
+  ]
+ },
+ "SI127|Ro417–420|5": {
+  "interp": "สถานีซักประวัติคน 35 ปี หมดสติ 3 ชั่วโมงก่อนมาแล้วฟื้นดี ถามซักประวัติกับวินิจฉัย คะแนนอยู่ที่ถามครบ<b>ก่อน ระหว่าง หลัง</b> และแยก <b>syncope จากชัก</b> กับ<b>สาเหตุจากหัวใจ</b>",
+  "why": "Syncope คือเลือดไปสมองลดทั่วทั้งสมองชั่วคราว จึง<b>หมดสติสั้นและฟื้นเต็มทันที</b> ส่วนชักมีไฟฟ้าผิดปกติ หลังชักสมองล้าจึงสับสนนาน ยืนกลางแดดนานทำให้เลือดค้างที่ขา ร่างกายตอบสนองผิดด้วย vagal สูงและหลอดเลือดขยาย เกิด<b>หน้ามืด คลื่นไส้ เหงื่อแตก</b>ก่อนล้ม เป็น <b>vasovagal</b> การกระตุกสั้น ๆ เกิดจากสมองขาดเลือด ไม่ใช่ชัก แต่ต้องถามใจสั่น เกิดขณะออกแรง และญาติตายกะทันหัน เพราะ <b>cardiac syncope</b> ทำให้ตายได้ ทุกรายจึงต้องทำ EKG · ไฟล์จดแค่ <b>\"เป็น Syncope\"</b> ไม่ได้ระบุชนิด",
+  "wrong": [
+   "<b>Generalized seizure</b> มีเกร็งกระตุกนาน 1–2 นาที หน้าเขียว แล้วสับสนหลายนาทีถึงชั่วโมง — จะถูกถ้าเป็นคน<b>กัดลิ้นด้านข้าง ปัสสาวะราด</b> ปวดเมื่อยทั้งตัว จำเหตุการณ์ไม่ได้",
+   "<b>Cardiac syncope</b> มักไม่มีอาการนำหรือมีใจสั่นไม่กี่วินาที เกิดตอนออกแรงหรือนอน — จะถูกถ้าเป็นนักบาสหมดสติกลางสนาม <b>พี่ชายตายกะทันหันอายุ 28</b> EKG ผิดปกติ",
+   "<b>Orthostatic hypotension</b> หน้ามืดภายใน 3 นาทีหลังลุก ไม่ใช่หลังยืนนาน — จะถูกถ้าเป็นคนกิน prazosin หรือถ่ายดำ <b>SBP ตก ≥ 20 mmHg</b> เมื่อยืน",
+   "<b>ซักจากผู้ป่วยคนเดียว</b> ซึ่งจำช่วงหมดสติไม่ได้ — ที่ถูกคือขอถาม<b>คนที่เห็นเหตุการณ์</b> เรื่องสีหน้า ระยะเวลา การกระตุก ตา และใช้เวลานานแค่ไหนกว่าจะคุยรู้เรื่อง"
+  ],
+  "trap": "ได้ยินว่า \"กระตุก\" แล้วตอบชักทันที — <b>convulsive syncope</b> กระตุกได้ไม่กี่ครั้งในไม่กี่วินาที ให้ใช้ <b>ระยะสับสนหลังฟื้น</b> เป็นตัวตัดสิน และต้องตอบให้ถึงชนิดของ syncope",
+  "summary": [
+   "แกน: หมดสติ<b>สั้น ฟื้นเร็ว ไม่สับสน</b> = syncope แล้วแยก reflex, orthostatic, cardiac",
+   "ถามสามช่วง: <b>ก่อน</b> (ท่า สิ่งกระตุ้น อาการนำ) <b>ระหว่าง</b> (สี กระตุก เวลา) <b>หลัง</b> (สับสน บาดเจ็บ)",
+   "Reflex: <b>ยืนนาน ร้อน เจ็บ เห็นเลือด</b> ไอ เบ่งปัสสาวะ มีหน้ามืด คลื่นไส้ เหงื่อแตกนำ",
+   "ธงแดงหัวใจ: <b>ขณะออกแรง ขณะนอน ใจสั่นนำ</b> มีโรคหัวใจ ญาติตายกะทันหันอายุ &lt; 40–50",
+   "ชัก: aura, <b>กัดลิ้นด้านข้าง</b> สับสนนาน &gt; 5 นาที · ปัสสาวะราดพบได้ทั้งสองแบบ",
+   "ทุกราย: <b>ประวัติ + ตรวจร่างกาย + BP นอน/ยืน + 12-lead EKG</b> · CT สมองไม่ใช่ตรวจประจำ",
+   "แนะนำ vasovagal: <b>นอนราบยกขาเมื่อมีอาการนำ</b> ไขว้ขาเกร็ง ดื่มน้ำพอ เลี่ยงยืนนานในที่ร้อน"
+  ],
+  "mnemonic": "<b>\"ก่อน–ระหว่าง–หลัง · ใจ–ท่า–เส้น\"</b> (cardiac, orthostatic, reflex)",
+  "guide": "ESC Guidelines for the Diagnosis and Management of Syncope 2018; ACC/AHA/HRS Guideline for the Evaluation and Management of Patients With Syncope 2017",
+  "opinion": "<b>เห็นด้วยกับไฟล์ที่ว่าเป็น syncope ความมั่นใจสูง</b> · ชนิด vasovagal เป็นของบทที่ Claude แต่ง เพราะไฟล์จดกว้าง ๆ ตอนสอบให้ระบุชนิดตามที่ผู้ป่วยเล่า และพูดว่าจะทำ EKG ทุกรายแม้อาการเข้าได้กับ vasovagal",
+  "variants": [
+   "ชาย 75 ปี เป็นลมตอนขึ้นบันได systolic murmur ร้าวคอ → <b>severe aortic stenosis</b> ทำ echo",
+   "หญิง 20 ปี ได้ยินเสียงนาฬิกาปลุกแล้วหมดสติ QTc 520 → <b>long QT syndrome</b>",
+   "หญิง 28 ปี ประจำเดือนขาด ปวดท้อง เป็นลม → <b>ruptured ectopic pregnancy</b> ตรวจ hCG",
+   "ชายไทย 35 ปี ใหลตายในครอบครัว EKG ST ยกแบบ coved ใน V1–V2 → <b>Brugada syndrome</b> ใส่ ICD"
+  ]
+ },
+ "SI127|Ro417–420|6": {
+  "interp": "สถานีให้เลือดที่<b>ถุงแรกมีจุดไม่ตรง</b> คำสั่งเน้นตรวจสอบและอธิบายผู้ป่วยพร้อมพูดทุกขั้น คะแนนชี้ขาดคือ<b>จับจุดผิดแล้วขอเปลี่ยนถุง</b> ถามประวัติแพ้เลือด และสั่งวัด vital sign ตามเวลา",
+  "why": "ไฟล์เน้นตัวแดงว่า <b>ขอเปลี่ยนถุงเลือดได้</b> เพราะสถานีนี้ทดสอบว่ากล้าหยุดหรือไม่ เลข unit บนใบคล้องไม่ตรงกับถุงแปลว่าผล crossmatch ใช้กับถุงนี้ไม่ได้ ถ้าให้ไปอาจเป็น <b>ABO-incompatible</b> เม็ดเลือดแตกในหลอดเลือดและตายได้ตั้งแต่ปริมาณน้อย จึงต้องตรวจสองคนแล้วคืนถุง ไม่แก้ตัวเลขเอง ถามเคยแพ้เพื่อวางแผนชนิดเลือดและเฝ้าระวัง การบอกอาการให้ผู้ป่วยทำให้รู้ตัวเร็วกว่ารอวัด vital sign · ตรงกับไฟล์ <b>\"วัด Vital sign ก่อนให้เลือด + ระหว่าง 5 นาที + หลัง 15 นาที\"</b>",
+  "wrong": [
+   "<b>เห็นเลข unit ไม่ตรงแล้วขีดแก้ใบคล้อง</b>หรือให้ต่อเพราะหมู่เลือดตรง — ที่ถูกคือ<b>ไม่ให้ถุงนั้นเด็ดขาด</b> ส่งคืนธนาคารเลือดพร้อมแจ้งเหตุ แล้วเริ่มตรวจถุงใหม่ทั้งหมด",
+   "<b>ให้พยาบาลเซ็นตามโดยไม่อ่านออกเสียง</b> เป็นการตรวจคนเดียวที่มีสองลายเซ็น — ที่ถูกคือคนหนึ่งอ่านจากถุง อีกคนอ่านจาก order <b>แยกกันทีละรายการ</b>",
+   "<b>สั่ง premed ทุกครั้ง</b> paracetamol กับ antihistamine แบบประจำไม่ช่วยกัน reaction และบังอาการไข้ — จะถูกถ้าเป็นคน<b>เคยแพ้แบบลมพิษหรือไข้ซ้ำ</b>จากการให้เลือด",
+   "<b>ขอ consent แค่ให้เซ็นชื่อ</b> ไม่บอกเหตุผล ความเสี่ยง หรือทางเลือก — ที่ถูกคือบอก<b>ทำไมต้องให้ ผลข้างเคียง และอาการที่ต้องเรียก</b> แล้วเปิดให้ถามก่อนเซ็น"
+  ],
+  "trap": "ตรวจป้ายครบแต่<b>ไม่ทักเรื่องถุงที่ผิด</b> เพราะคิดว่าผู้คุมเตรียมผิดเอง — ในสถานีนี้ให้เชื่อว่า<b>จุดไม่ตรงคือข้อสอบ</b> พูดดัง ๆ ว่าพบอะไรไม่ตรง และขอเปลี่ยนถุง",
+  "summary": [
+   "แกน: <b>ไม่ตรงแม้จุดเดียว = ไม่ให้ คืนถุง ขอใหม่</b> แล้วเริ่มตรวจตั้งแต่ต้น",
+   "ก่อนรับถุง: <b>indication, order, consent, ประวัติแพ้</b> และเส้น IV ที่ไหลดี",
+   "ตรวจถุง 6 จุด: <b>ชื่อ-HN, unit number, ABO/Rh, ชนิดเลือด, วันหมดอายุ, สภาพถุง</b>",
+   "ที่เตียง: <b>ให้บอกชื่อเอง + ป้ายข้อมือ</b> เทียบกับถุงอีกครั้งทันทีก่อนต่อสาย ห้ามวางถุงทิ้งไว้แล้วกลับมาต่อ",
+   "บอกอาการเตือน: <b>ไข้ หนาวสั่น คัน แน่นหน้าอก ปวดหลัง</b> หายใจไม่ออก ปัสสาวะสีเข้ม",
+   "LPRC ลดเม็ดเลือดขาว จึงลด <b>febrile reaction, CMV และ HLA alloimmunization</b>",
+   "มี reaction → <b>หยุดเลือด เปลี่ยนสาย ให้ NSS</b> ตรวจป้ายซ้ำ ส่งเลือดและปัสสาวะตรวจ แจ้งธนาคารเลือด"
+  ],
+  "mnemonic": "<b>\"สั่ง–ถุง–คู่–คน–แพ้–ชีพ\"</b>: order, ตรวจถุง, ตรวจคู่, ตัวผู้ป่วย, ประวัติแพ้, vital sign",
+  "guide": "British Society for Haematology (BSH) Guideline on the Administration of Blood Components 2017; AABB Red Blood Cell Transfusion Guidelines 2023",
+  "opinion": "<b>เห็นด้วยกับขั้นตอนในไฟล์ ความมั่นใจสูง</b> · ไฟล์วัด vital sign ที่ 5 นาที ส่วน BSH/AABB ใช้ราว 15 นาทีหลังเริ่ม จึงทำได้ทั้งสองจุด · premed ให้เฉพาะมี order หรือเคยแพ้ · ถุงที่มีจุดผิด Claude แต่งจากตัวแดงในไฟล์",
+  "variants": [
+   "ให้เลือด 1 ชั่วโมง ไข้ขึ้น 1.2 °C หนาวสั่น BP ปกติ ป้ายตรง → <b>febrile non-hemolytic reaction</b> หลังตัดโรคอื่น",
+   "ผื่นลมพิษอย่างเดียว ไม่มีอาการอื่น → <b>หยุดชั่วคราว ให้ antihistamine</b> แล้วให้ต่อช้า ๆ ได้",
+   "หลังได้เลือด 7 วัน ซีดลง ตัวเหลือง DAT บวก → <b>delayed hemolytic transfusion reaction</b>",
+   "เลือดออกจนช็อก ยังไม่รู้หมู่เลือด หญิงวัยมีบุตร → <b>group O Rh-negative PRC</b>"
+  ]
+ },
+ "SI127|Ro417–420|7": {
+  "interp": "สถานีตรวจ <b>cerebellar signs</b> กับผู้ป่วยจำลองที่ผลปกติ ให้ตรวจแล้วรายงาน คะแนนจึงอยู่ที่ทำครบทุกท่า ไฟล์เตือนตัวแดงสามอย่างที่คนลืมคือ <b>nystagmus, muscle tone, walking</b>",
+  "why": "Cerebellum เทียบคำสั่งกับการเคลื่อนไหวจริงแล้วแก้ให้พอดี เสียแล้วจึง<b>กะระยะผิดและจังหวะเพี้ยน</b> เห็นเป็น dysmetria, intention tremor และ dysdiadochokinesia ทางเดินไขว้สองครั้ง อาการจึงอยู่<b>ข้างเดียวกับรอยโรค</b> hemisphere คุมแขนขา ส่วน <b>vermis คุมลำตัวและการเดิน</b> ถ้าตรวจแค่ finger-nose บนเตียงจะพลาดรอยโรค vermis ทั้งหมด จึงต้องให้เดิน nystagmus กับ hypotonia มาจาก flocculonodular lobe และการลด facilitation ของ motor neuron · ไฟล์ย้ำ <b>\"อย่าลืม Nystagmus, muscle tone, walking\"</b>",
+  "wrong": [
+   "<b>ตรวจแต่แขนขาแล้วจบ</b> ไม่ให้ลุกเดิน พลาดอาการของ vermis — ที่ถูกคือให้เดินไปกลับแล้ว <b>tandem gait</b> โดยยืนประกบข้างเพื่อกันล้ม",
+   "<b>ถือ Romberg บวกเป็น cerebellar sign</b> — จะถูกถ้าเป็น <b>sensory ataxia</b> เช่นขาด B₁₂ ซึ่งยืนได้ตอนลืมตาแต่ล้มเมื่อหลับตา · cerebellar เซตั้งแต่ลืมตา",
+   "<b>วางนิ้วผู้ตรวจใกล้เกินไปตอน finger-nose</b> แขนผู้ป่วยไม่ต้องเหยียด จึงไม่เห็น dysmetria — ที่ถูกคือวาง<b>สุดช่วงแขน</b> ย้ายตำแหน่งไปมา และทำทั้งสองข้าง",
+   "<b>ให้มองข้างจนสุดแล้วบอกว่ามี nystagmus</b> คนปกติตากระตุกได้เมื่อมองสุด — ที่ถูกคือหยุดที่<b>ราว 30 องศา</b> ค้างไว้หลายวินาที แล้วบอกทิศ fast phase"
+  ],
+  "trap": "แปลผลทั้งที่<b>แขนขาอ่อนแรง</b> ทำให้ดูเหมือน dysmetria — ตรวจกำลังคร่าว ๆ ก่อน และปิดด้วยการรายงานครบทั้งข้อที่<b>ปกติ</b> เช่น no nystagmus, normal tone, tandem gait ได้",
+  "summary": [
+   "แกน: <b>DANISH</b> = Dysdiadochokinesia, Ataxia, Nystagmus, Intention tremor, Speech, Hypotonia",
+   "ลำดับ: <b>พูด → ตา → tone → แขน → ขา → เดิน</b> จากหัวลงเท้า ไม่ตกข้อ",
+   "แขน: <b>finger-nose-finger, rapid alternating movement, rebound</b> · ขา: heel-knee-shin, foot tapping",
+   "Hemisphere = <b>แขนขาข้างเดียวกัน</b> · vermis = ลำตัวและเดินกางขา · flocculonodular = nystagmus เวียนหัว",
+   "เดิน: <b>wide-based</b> เซไปข้างรอยโรค ต่อส้นไม่ได้ · tandem gait ไวที่สุดสำหรับรอยโรคน้อย",
+   "เฉียบพลัน: <b>stroke เลือดออก</b> · กึ่งเฉียบพลัน: Wernicke, paraneoplastic, MS · เรื้อรัง: แอลกอฮอล์, SCA",
+   "ยาที่ทำให้เดินเซ: <b>phenytoin, carbamazepine, lithium</b>, metronidazole ใช้นาน และแอลกอฮอล์"
+  ],
+  "mnemonic": "<b>DANISH</b> + ตัวแดงของไฟล์ <b>\"ตา–ตึง–เดิน\"</b> (nystagmus, tone, walking)",
+  "guide": "Bates' Guide to Physical Examination and History Taking 13th ed. (2021) บท Nervous System; DeMyer's The Neurologic Examination 7th ed. (2017)",
+  "opinion": "<b>เห็นด้วยกับไฟล์ ความมั่นใจสูง</b> ตัวแดงสามข้อเป็นจุดที่เสียคะแนนบ่อยจริง · ผลตรวจปกติ Claude แต่ง เพราะไฟล์ไม่ได้บอกผล ถ้าทำ Romberg ให้พูดว่าใช้แยก sensory ataxia ไม่ใช่ cerebellar sign",
+  "variants": [
+   "เวียนหัวทันที เดินไม่ได้ ปวดหัวท้ายทอย BP 200/110 → <b>cerebellar hemorrhage</b> CT ด่วน",
+   "คนดื่มหนัก สับสน ตากลอกไม่สุด เดินเซ → <b>Wernicke encephalopathy</b> ให้ thiamine ก่อน glucose",
+   "เวียนหัวเฉียบพลัน head impulse ปกติ nystagmus เปลี่ยนทิศ → <b>central vertigo</b> ทำ MRI",
+   "หน้าชาซ้าย ตัวชาขวา กลืนลำบาก Horner ซ้าย เดินเซ → <b>lateral medullary syndrome</b>"
+  ]
+ },
+ "SI127|Ro417–420|8": {
+  "interp": "สถานีซักประวัติคน 33 ปี ขาบวม ถามซักประวัติกับวินิจฉัยหนึ่งข้อ ไฟล์ตั้งไว้เป็น <b>nephritic syndrome</b> จึงต้องถามให้ได้ <b>ปัสสาวะสีน้ำล้างเนื้อ ปัสสาวะน้อย ความดันสูง</b> และการติดเชื้อที่นำมา",
+  "why": "Immune complex ไปเกาะ glomerulus เกิดอักเสบและ capillary แตก RBC จึงรั่วเป็น<b>ปัสสาวะสีโค้ก</b> เซลล์อุด capillary ทำให้ GFR ตก น้ำและเกลือคั่ง เกิด<b>บวม ปัสสาวะน้อย ความดันสูง</b> ต่างจาก nephrotic ที่บวมจากโปรตีนรั่ว ระยะเวลาหลังเจ็บคอชี้โรค: <b>1–3 สัปดาห์ = post-streptococcal</b> เพราะต้องรอสร้าง antibody ส่วน 1–3 วัน = IgA nephropathy หญิงวัยนี้ต้องถาม SLE เสมอเพราะการรักษาต่างกันมาก · ไฟล์จดแค่ <b>\"เป็น Nephritic syndromes\"</b> รายละเอียดในบทแต่งเพิ่ม",
+  "wrong": [
+   "<b>Nephrotic syndrome</b> บวมมากกว่า ปัสสาวะเป็นฟอง แต่ความดันมักปกติและไม่มีสีโค้ก — จะถูกถ้าเป็นคนบวมทั้งตัว <b>โปรตีน &gt; 3.5 g/วัน albumin 1.8</b> ไขมันสูง",
+   "<b>IgA nephropathy</b> ปัสสาวะเป็นเลือดเหมือนกันแต่มา<b>พร้อมเจ็บคอ</b> — จะถูกถ้าเป็นชายหนุ่มปัสสาวะสีโค้ก 2 วันหลังเป็นหวัด เป็นซ้ำหลายครั้ง และ C3 ปกติ",
+   "<b>Congestive heart failure</b> บวมที่ขาตอนเย็น ไม่ใช่หนังตาตอนเช้า — จะถูกถ้าเป็นคน<b>นอนราบไม่ได้ ตื่นมาหอบกลางคืน</b> JVP สูง ฟังปอดมีน้ำ และปัสสาวะสีปกติ",
+   "<b>ถามแค่ \"ปัสสาวะปกติไหม\"</b> ผู้ป่วยมักตอบว่าปกติ — ที่ถูกคือถาม<b>สี ฟอง ปริมาณ จำนวนครั้ง</b> แยกกัน และเทียบให้เห็นภาพ เช่น น้ำล้างเนื้อหรือโค้ก"
+  ],
+  "trap": "ตอบ PSGN โดยไม่เขียนชื่อกลุ่มอาการ — ไฟล์ให้คะแนนที่คำว่า <b>nephritic syndrome</b> จึงเขียนกลุ่มอาการก่อน แล้วค่อยตามด้วยสาเหตุ และ<b>อย่าลืมถามการติดเชื้อนำ</b>",
+  "summary": [
+   "แกน: <b>ปัสสาวะเป็นเลือด + ความดันสูง + บวม + ปัสสาวะน้อย</b> = acute nephritic syndrome",
+   "บวมแยกระบบ: <b>หนังตาเช้า = ไต</b> · ขาเย็น + นอนราบไม่ได้ = หัวใจ · ท้องนำขา = ตับ · ข้างเดียว = DVT",
+   "PSGN: หลังคอ <b>1–3 สัปดาห์</b> หลังผิวหนัง 3–6 สัปดาห์ · C3 ต่ำแล้วกลับใน 6–8 สัปดาห์",
+   "C3 ต่ำ: <b>PSGN, lupus, MPGN, endocarditis, cryoglobulin</b> · C3 ปกติ: IgA, ANCA, anti-GBM",
+   "ตรวจ: <b>UA หา RBC cast, Cr, C3/C4, ASO/anti-DNase B, ANA</b>, HBV, HCV, HIV, UPCR",
+   "Cr ขึ้นเร็วในไม่กี่วันถึงสัปดาห์ = <b>RPGN</b> → biopsy ด่วน เริ่ม pulse methylprednisolone",
+   "รักษา PSGN: <b>จำกัดเกลือและน้ำ furosemide คุมความดัน</b> ไม่ต้องใช้ steroid ในรายทั่วไป"
+  ],
+  "mnemonic": "<b>\"เลือด–ดัน–บวม–น้อย\"</b> = nephritic · <b>\"ฟอง–บวม–ไข่ขาวต่ำ–ไขมัน\"</b> = nephrotic",
+  "guide": "KDIGO Clinical Practice Guideline for the Management of Glomerular Diseases 2021; Harrison's Principles of Internal Medicine 21st ed. (2022)",
+  "opinion": "<b>เห็นด้วยกับไฟล์ว่าเป็น nephritic syndrome</b> <b>ความมั่นใจปานกลาง</b> เพราะไฟล์จดแค่ชื่อโรค บทเจ็บคอนำ 2 สัปดาห์ Claude แต่ง · โจทย์นำด้วยขาบวมซึ่งชวนคิด nephrotic จึงต้องซักสีปัสสาวะและความดันให้ชัด",
+  "variants": [
+   "ไอเป็นเลือด + Cr ขึ้นเร็ว + anti-GBM บวก → <b>Goodpasture syndrome</b> ทำ plasmapheresis",
+   "หญิง 25 ปี ผื่นแก้ม ข้ออักเสบ RBC cast C3 C4 ต่ำ → <b>lupus nephritis</b> ทำ kidney biopsy",
+   "เด็กผื่นจ้ำที่ขา ปวดท้อง ปวดข้อ ปัสสาวะเป็นเลือด → <b>IgA vasculitis (HSP)</b>",
+   "PSGN ปวดหัว ชัก BP 200/120 → <b>hypertensive encephalopathy</b> ให้ IV nicardipine"
+  ]
+ },
+ "SI127|Ro417–420|9": {
+  "interp": "ตะกอนปัสสาวะแบบ phase contrast เห็น <b>RBC หลายขนาด ขอบมีตุ่มยื่น</b>คล้ายหูมิกกี้เมาส์ ถามบรรยายกับวินิจฉัย ไฟล์ตอบ PSGN แต่ภาพบอกได้แน่แค่<b>เลือดออกจาก glomerulus</b>",
+  "why": "RBC ที่ออกจาก glomerulus ต้องเบียดผ่าน <b>basement membrane ที่ขาด</b> แล้วเจอความเข้มข้นและ pH เปลี่ยนไปตลอด tubule เยื่อจึงบิดเป็นตุ่มเรียก <b>acanthocyte</b> เลือดจากนิ่วหรือเนื้องอกไม่ผ่านทางนี้จึงกลมเท่ากัน ดังนั้น dysmorphic RBC แปลว่า <b>glomerular hematuria</b> แต่ไม่บอกโรค จะเรียก PSGN ได้ต้องมีเจ็บคอหรือแผลผิวหนังนำ 1–3 สัปดาห์กับ <b>C3 ต่ำ</b> ภาพนี้ไม่เห็น RBC cast ซึ่งถ้าเจอจะยิ่งแน่ใจ · ไฟล์ตอบ <b>\"Dysmorphic RBC 30-50 cells/HPF · Poststreptococcal glomerulonephritis\"</b> โดยไม่ได้จดประวัติ",
+  "wrong": [
+   "<b>Urinary stone</b> RBC <b>กลมขนาดเท่ากัน</b> อาจมีผลึกร่วม ไม่มีโปรตีนมาก — จะถูกถ้าเป็นคนปวดบิดเอวร้าวขาหนีบ สเมียร์เห็น isomorphic RBC และ CT พบนิ่ว",
+   "<b>Bladder cancer</b> เลือดออกแบบไม่เจ็บ RBC รูปปกติ อาจมีลิ่มเลือด — จะถูกถ้าเป็นชาย 65 ปีสูบบุหรี่ ปัสสาวะแดงสด<b>มีลิ่มเลือด</b> ซึ่ง glomerulus แทบไม่ทำให้เกิด",
+   "<b>Acute pyelonephritis</b> ตะกอนเด่นที่ WBC และ <b>WBC cast</b> มีแบคทีเรีย — จะถูกถ้าเป็นหญิงไข้หนาวสั่น เคาะเอวเจ็บ nitrite บวก",
+   "<b>Rhabdomyolysis</b> dipstick บวกเลือดแต่<b>ส่องไม่เจอ RBC</b> — จะถูกถ้าเป็นคนวิ่งมาราธอน ปวดกล้ามเนื้อ ปัสสาวะสีชา CK 40,000"
+  ],
+  "trap": "เขียน \"พบ RBC\" เฉย ๆ เสียคะแนน ต้องมีทั้ง<b>จำนวนต่อ HPF</b> และคำว่า <b>dysmorphic</b> แล้วตอบวินิจฉัยสองชั้น: glomerulonephritis ก่อน ตามด้วย <b>PSGN เมื่อมีประวัติติดเชื้อนำ</b>",
+  "summary": [
+   "แกน: <b>dysmorphic RBC/acanthocyte หรือ RBC cast</b> = เลือดมาจาก glomerulus ไม่ใช่ทางเดินปัสสาวะ",
+   "Acanthocyte <b>≥ 5%</b> จำเพาะสูง · dysmorphic เกินราว 80% ก็สนับสนุน glomerular origin",
+   "Hematuria = <b>RBC ≥ 3 ตัว/HPF</b> ในปัสสาวะสดปั่นตะกอน · ควรส่องภายใน 1–2 ชั่วโมง",
+   "Cast บอกตำแหน่ง: <b>RBC = GN</b> · WBC = pyelonephritis/AIN · muddy brown = ATN · waxy = CKD",
+   "PSGN: <b>C3 ต่ำ C4 มักปกติ</b> anti-DNase B ไวกว่า ASO ในรายที่มาจากผิวหนัง",
+   "ข้อบ่งชี้ biopsy: <b>Cr ขึ้นเร็ว โปรตีนมากนาน C3 ต่ำเกิน 8 สัปดาห์</b> หรือสงสัย SLE, ANCA, anti-GBM",
+   "Isomorphic RBC อายุ &gt; 40 หรือสูบบุหรี่ → <b>CT urography + cystoscopy</b> หามะเร็ง"
+  ],
+  "mnemonic": "<b>\"เบี้ยว = กรองรั่ว กลม = ท่อรั่ว\"</b> (dysmorphic = glomerulus, isomorphic = ทางเดินปัสสาวะ)",
+  "guide": "KDIGO Clinical Practice Guideline for the Management of Glomerular Diseases 2021; AUA/SUFU Guideline on Microhematuria 2020",
+  "opinion": "เห็นด้วยกับไฟล์เรื่อง dysmorphic RBC <b>ความมั่นใจสูง</b> แต่<b>ไม่เห็นด้วยที่จะเรียก PSGN จากภาพตะกอนอย่างเดียว</b> เพราะไฟล์ไม่มีประวัติติดเชื้อนำ โจทย์จริงน่าจะให้ประวัติที่คนจดไม่ได้จด ตอนสอบเขียน \"acute glomerulonephritis\" แล้วตามด้วย PSGN ถ้ามีเจ็บคอหรือแผลผิวหนังนำ พร้อม ddx IgA nephropathy และ lupus nephritis",
+  "variants": [
+   "ตะกอนเห็นไข่แดงรูปไม้กางเขนใต้ polarized light บวมทั้งตัว → <b>oval fat body</b> ใน nephrotic",
+   "หลังช็อก Cr ขึ้น ตะกอนเป็นแท่งขุ่นสีน้ำตาล (muddy brown) → <b>acute tubular necrosis</b>",
+   "ผลึกรูปซองจดหมาย กรดคั่ง ตามัว ดื่มของเหลวไม่ทราบชนิด → <b>ethylene glycol poisoning</b>",
+   "หูตึงตั้งแต่เด็ก พ่อไตวาย ปัสสาวะมี RBC ตลอด → <b>Alport syndrome</b>"
+  ]
+ },
+ "SI127|Ro417–420|10": {
+  "interp": "สถานีตรวจ <b>precordium</b> ในคนอายุน้อยเจ็บอก ผลปกติทั้งหมด ไฟล์เตือนตัวแดงให้ตรวจ<b>ท่าพิเศษของ AR และ MS</b> และไม่ต้องตรวจ JVP กับชีพจรส่วนปลาย คะแนนจึงอยู่ที่ลำดับและท่าฟัง",
+  "why": "เสียงเบาจะได้ยินเมื่อดึงหัวใจเข้าใกล้ผนังอก <b>ตะแคงซ้าย</b>พา LV apex มาชิด จึงได้ยิน rumble ของ MS ซึ่งเสียงต่ำต้องใช้ <b>bell แตะเบา</b> ส่วน<b>นั่งโน้มตัว หายใจออกสุด</b>พา aortic root มาใกล้ จึงได้ยินเสียง AR ที่สูงด้วย <b>diaphragm กดแน่น</b> ท่าเดียวกันนี้ยังดีที่สุดสำหรับ <b>pericardial rub</b> ซึ่งต้องนึกถึงในคนหนุ่มเจ็บอก การคลำ apex ก่อนฟังบอกว่าหัวใจโตหรือไม่ และช่วยตั้งตำแหน่งวางหูฟัง · ไฟล์จด <b>\"Normal!!!!! อย่าลืมตรวจท่า AR, MS + ไม่ต้องตรวจ JVP, peripheral pulse\"</b>",
+  "wrong": [
+   "<b>ข้ามการดูและคลำไปฟังทันที</b> เสียคะแนน apex, heave และ thrill — ที่ถูกคือดูแผลผ่าตัดและอกผิดรูป แล้วคลำ <b>apex → parasternal heave → thrill</b> ก่อนหยิบหูฟัง",
+   "<b>ใช้ diaphragm ฟัง MS ในท่านอนหงาย</b> เสียงต่ำจึงถูกกรองหาย — ที่ถูกคือให้ตะแคงซ้าย วาง <b>bell เบา ๆ ที่ apex</b> แล้วฟังตอนหายใจออก",
+   "<b>ฟัง AR ที่ aortic area ขณะนอน</b> มักไม่ได้ยิน — ที่ถูกคือให้นั่งโน้มตัว หายใจออกแล้วกลั้น กด diaphragm ที่ <b>left lower sternal border</b>",
+   "<b>เสียเวลาตรวจ JVP และชีพจรทุกจุด</b> ทั้งที่ผู้คุมบอกว่าไม่ต้อง — จะถูกถ้าเป็นคำสั่ง<b>ตรวจระบบหัวใจและหลอดเลือดทั้งหมด</b> ในคนสงสัย heart failure"
+  ],
+  "trap": "ผลปกติทำให้รายงานสั้นว่า \"ปกติครับ/ค่ะ\" — ให้รายงานเป็นรายการ: <b>apex 5th ICS MCL, no heave, no thrill, S1 S2 ปกติ, no murmur, no rub</b> และบอกว่า<b>ทำท่า AR/MS แล้ว</b>",
+  "summary": [
+   "แกน: <b>ดู → คลำ → ฟัง 4 จุด → ตะแคงซ้าย → นั่งโน้มตัว → รายงาน</b> ทำทางขวาของเตียง",
+   "Apex ปกติ: <b>5th intercostal space แนว midclavicular</b> กว้างไม่เกินเหรียญ ไม่ค้างนาน",
+   "Apex เลื่อนออกด้านข้าง = LV ขยาย · apex แรงค้าง = LVH · <b>parasternal heave = RVH</b>",
+   "MS: <b>ตะแคงซ้าย + bell + apex</b> → opening snap ตามด้วย mid-diastolic rumble",
+   "AR: <b>นั่งโน้มตัว หายใจออก + diaphragm + LLSB</b> → early diastolic decrescendo",
+   "HCM: เสียง systolic <b>ดังขึ้นเมื่อยืนหรือ Valsalva</b> · ส่วน AS เบาลง · MVP มี mid-systolic click",
+   "เสียงฝั่งขวาดังขึ้นเมื่อ<b>หายใจเข้า</b> · pericardial rub เหมือนขูดกระดาษ ได้ยินทั้งสามจังหวะ"
+  ],
+  "mnemonic": "<b>\"ซ้าย–bell–MS · นั่ง–ไดอะ–AR\"</b> จับคู่ท่า หูฟัง และโรค",
+  "guide": "Bates' Guide to Physical Examination and History Taking 13th ed. (2021) บท Cardiovascular System",
+  "opinion": "<b>เห็นด้วยกับไฟล์ ความมั่นใจสูง</b> เรื่องท่า AR, MS และไม่ต้องตรวจ JVP/peripheral pulse · รายละเอียดผลปกติ Claude แต่ง ตอนสอบคลำ carotid จับ systole ได้ และพูดว่าปกติจะตรวจ JVP ด้วยแต่ข้ามตามคำสั่ง",
+  "variants": [
+   "หนุ่มเจ็บอกแปลบ ดีขึ้นเมื่อโน้มตัว ST ยกทั่ว PR ลง → <b>acute pericarditis</b> ให้ NSAIDs + colchicine",
+   "นักกีฬาเป็นลม murmur ดังขึ้นเมื่อยืน → <b>hypertrophic cardiomyopathy</b> ทำ echo",
+   "สูงผอม แขนยาว เจ็บอกฉีกร้าวหลัง AR ใหม่ → <b>aortic dissection ใน Marfan syndrome</b>",
+   "S2 แยกกว้างคงที่ systolic murmur ที่ pulmonic area → <b>atrial septal defect</b>"
+  ]
+ },
+ "SI127|Ro417–420|11": {
+  "interp": "Gram stain น้ำเจาะข้อ เห็น<b>เม็ดกลมสีม่วงเรียงเป็นสาย</b>อยู่ใน PMN ถามบรรยายและเชื้อที่เป็นไปได้<b>สองชนิด</b> จึงต้องเขียนชื่อ species เต็ม เช่น <b>S. pyogenes และ S. agalactiae</b>",
+  "why": "Streptococcus แบ่งตัว<b>ระนาบเดียวแล้วติดกัน</b> จึงเรียงเป็นสาย ผนังหนากักสีม่วง ภาพเห็นสายอยู่<b>ในช่องว่างของ PMN</b> แปลว่าถูกกลืนกินอยู่ เป็นเชื้อก่อโรคจริง น้ำข้อปกติปราศจากเชื้อ เห็นเชื้อแม้น้อยก็เป็น <b>septic arthritis</b> ข้อนี้ถามสองชื่อเพราะ Gram stain แยก species ไม่ได้ ต้องใช้ hemolysis และ Lancefield group: group A มักมาจากผิวหนัง ส่วน group B พบในผู้สูงอายุ เบาหวาน และมะเร็ง · ไฟล์ตอบ <b>\"Streptococcus pyogenes, Streptococcus ตัวอื่นๆ\"</b> คำบรรยายเว้นไว้",
+  "wrong": [
+   "<b>Staphylococcus aureus</b> เป็นเชื้อที่พบบ่อยที่สุดในข้อติดเชื้อ แต่เรียงเป็นพวง — จะถูกถ้าสเมียร์เห็น <b>gram-positive cocci in clusters</b> ในคน RA หรือเพิ่งฉีดยาเข้าข้อ",
+   "<b>Neisseria gonorrhoeae</b> ติดสีชมพูเป็นคู่คล้ายเมล็ดกาแฟใน PMN — จะถูกถ้าเป็นหนุ่มสาวมีเพศสัมพันธ์ <b>ปวดข้อย้ายที่ เอ็นอักเสบ ตุ่มหนองที่ผิว</b>",
+   "<b>Gout/CPPD</b> บวมแดงร้อนเหมือนกัน แต่ต้องเห็นผลึก ไม่ใช่เชื้อ — จะถูกถ้าน้ำข้อมี<b>ผลึกเข็ม negatively birefringent</b> Gram stain และเพาะเชื้อลบ",
+   "เขียน <b>\"Streptococcus ตัวอื่น ๆ\"</b> เป็นชื่อที่สอง ไม่ได้ระบุเชื้อ — ที่ถูกคือเขียน <b>Streptococcus agalactiae (group B)</b> หรือ S. dysgalactiae (group C/G)"
+  ],
+  "trap": "เห็นเม็ดม่วงแล้วเขียน Staph ตามความเคยชินเพราะเป็นเชื้อข้อที่พบบ่อยสุด — ดู<b>การเรียงตัวก่อน</b>: สาย = Strep แล้วบอกว่ามี <b>PMN และเชื้ออยู่ในเซลล์</b>",
+  "summary": [
+   "แกน: <b>gram-positive cocci in chains ใน PMN</b> จากน้ำข้อ = streptococcal septic arthritis",
+   "น้ำข้อ: WBC <b>&gt; 50,000/µL PMN &gt; 90%</b> ชวนคิดติดเชื้อ แต่ค่าต่ำกว่านี้ก็ตัดไม่ได้",
+   "ส่งน้ำข้อครบ: <b>cell count, Gram stain, culture, crystal</b> และเจาะ hemoculture ก่อนให้ยา",
+   "แยก strep: <b>β-hemolysis + bacitracin ไว = GAS</b> · CAMP บวก = GBS · optochin ไว = S. pneumoniae",
+   "รักษาคู่กัน: <b>ระบายหนองในข้อ + IV antibiotic</b> ทำเร็ว กระดูกอ่อนเสียได้ในไม่กี่วัน",
+   "ยา: เริ่ม<b>คลุม S. aureus</b> จนรู้เชื้อ · strep ใช้ penicillin G หรือ ceftriaxone ราว 3–4 สัปดาห์",
+   "ข้อสะโพกติดเชื้อหรือดูดซ้ำไม่ดีขึ้น → <b>arthroscopy/arthrotomy</b> · ข้อเทียมปรึกษาศัลยแพทย์ก่อน"
+  ],
+  "mnemonic": "<b>\"สายสร้อย = สเตร็ป · สองชื่อ A กับ B\"</b> (pyogenes = A, agalactiae = B)",
+  "guide": "SANJO Guideline for Management of Septic Arthritis in Native Joints 2023; Harrison's Principles of Internal Medicine 21st ed. (2022)",
+  "opinion": "<b>เห็นด้วยกับไฟล์ว่าเป็น Streptococcus ความมั่นใจสูง</b>เพราะเห็นเป็นสายชัด แต่ชื่อที่สอง \"Streptococcus ตัวอื่น ๆ\" กว้างไป ควรเขียน S. agalactiae หรือ group C/G · อาการปวดบวมข้อในโจทย์ Claude เติม",
+  "variants": [
+   "คนเลี้ยงหมูกินลาบดิบ ไข้ หูดับ เยื่อหุ้มสมองอักเสบ → <b>Streptococcus suis</b> ให้ ceftriaxone",
+   "เบาหวาน ทำนา เข่าบวม gram-negative rod → <b>Burkholderia pseudomallei</b> ให้ ceftazidime",
+   "เข่าบวมหลังถ่ายเหลว 2 สัปดาห์ ตาแดง เพาะเชื้อลบ → <b>reactive arthritis</b>",
+   "S. gallolyticus (bovis) ขึ้นในเลือด → หา <b>มะเร็งลำไส้ใหญ่และ endocarditis</b>"
+  ]
+ }
+}

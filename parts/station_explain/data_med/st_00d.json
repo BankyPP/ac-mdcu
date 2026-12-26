@@ -1,0 +1,205 @@
+{
+ "MDCU78|RoC|5": {
+  "interp": "ผล HBsAg ลบ anti-HBc บวก anti-HBs ลบ และ anti-HCV บวก ต้องแปล<b>ทีละไวรัส</b> คือ <b>isolated anti-HBc</b> กับ HCV antibody แล้วบอกการดูแลพร้อม lab ที่ส่งต่อ ซึ่งแกนคือ <b>HCV RNA และ HBV DNA</b>",
+  "why": "Anti-HBc เกิดจากการติดเชื้อจริงเท่านั้น วัคซีนไม่ทำให้ขึ้น การที่มันบวกตัวเดียวจึงแปลได้สี่ทาง คือ <b>หายแล้วแต่ anti-HBs จาง</b> (บ่อยสุด), occult HBV, window period และผลบวกลวง ส่วน anti-HCV บอกแค่<b>เคยเจอเชื้อ</b> เพราะราวหนึ่งในสี่หายเองแต่ antibody ยังค้าง ต้องใช้ <b>HCV RNA</b> ตัดสินว่ายังติดอยู่ไหม สองไวรัสเกี่ยวกันตรงที่ HCV กด HBV ไว้ เมื่อ DAA กำจัด HCV แล้ว <b>HBV อาจกำเริบ</b>จนตับวายได้ จึงต้องรู้ HBV DNA ก่อนเริ่มยา · ไฟล์ไม่มีเฉลย ถามเพียง <b>\"Management กับผู้ป่วย ส่ง lab ไรเพิ่ม\"</b>",
+  "wrong": [
+   "<b>Chronic hepatitis B</b> ต้องมี HBsAg บวกเกิน 6 เดือน ข้อนี้ HBsAg ลบจึงเรียกไม่ได้ — จะถูกถ้าผลเป็น <b>HBsAg บวก anti-HBc IgG บวก</b> สองครั้งห่างกัน 6 เดือน",
+   "<b>มีภูมิจากวัคซีน</b> ต้องเป็น anti-HBs บวกตัวเดียว — จะถูกถ้าผลเป็น <b>HBsAg ลบ anti-HBc ลบ anti-HBs 250 mIU/mL</b> ในบุคลากรที่ฉีดครบสามเข็ม",
+   "สรุปว่าเป็น <b>chronic hepatitis C แล้วเริ่ม DAA เลย</b>จาก anti-HCV อย่างเดียว — จะถูกถ้ามี <b>HCV RNA ตรวจพบ</b> และประเมิน fibrosis กับ HBV แล้ว",
+   "<b>ฉีด HBV vaccine แล้วจบ</b>โดยไม่หา occult HBV ทั้งที่กำลังจะให้ DAA — จะถูกถ้า<b>HBV DNA ตรวจไม่พบและ HCV RNA ลบ</b> ซึ่งวัคซีนช่วยดู anamnestic response ได้"
+  ],
+  "trap": "เขียนแปลผลรวมประโยคเดียวว่า \"เคยติดตับอักเสบ\" — ให้แยกเป็นสองบรรทัด <b>HBV: isolated anti-HBc (4 ความหมาย)</b> กับ <b>HCV: เคยสัมผัส ต้องส่ง RNA</b> แล้วเติมคำเตือนเรื่อง HBV reactivation",
+  "summary": [
+   "แกน: <b>anti-HCV บวก → HCV RNA</b> · <b>isolated anti-HBc → HBV DNA</b> ± anti-HBc IgM",
+   "Pattern: HBsAg+ = ติดเชื้ออยู่ · anti-HBs+ ตัวเดียว = วัคซีน · <b>anti-HBs+ กับ anti-HBc+ = หายแล้ว</b>",
+   "Window period: <b>anti-HBc IgM บวก</b> ALT สูงมาก HBsAg เพิ่งหาย anti-HBs ยังไม่ขึ้น",
+   "ประเมินตับ: LFT, platelet, INR, <b>APRI/FIB-4 หรือ elastography</b>, US ± AFP, anti-HIV",
+   "HCV RNA บวก → <b>sofosbuvir/velpatasvir 12 สัปดาห์</b> ตรวจ SVR12 · decompensated ให้เติม ribavirin",
+   "HBV reactivation เสี่ยงเมื่อได้ <b>anti-CD20 (rituximab)</b>, เคมีบำบัด, steroid ขนาดสูง, DAA",
+   "คำแนะนำ: งดเหล้า ไม่ใช้ของมีคมร่วม ฉีดวัคซีน HAV/HBV · ตับแข็ง<b>เฝ้า HCC ทุก 6 เดือนแม้หาย HCV</b>"
+  ],
+  "mnemonic": "<b>\"c = เคยเจอ, s = มีเชื้อ, anti-s = มีภูมิ\"</b> ส่วน anti-HCV ต้องถาม RNA",
+  "guide": "AASLD/IDSA HCV Guidance 2023 update; EASL Clinical Practice Guidelines on Hepatitis B 2025; WHO Hepatitis C Guidelines 2022",
+  "opinion": "ไฟล์ไม่มีเฉลย เฉลยเป็นของเราเอง <b>ความมั่นใจสูง</b> จุดที่คนลืมคือ<b>ตรวจ HBV DNA ก่อนให้ DAA</b> และบอกว่า anti-HCV แยก current กับ past ไม่ได้ ตอนสอบแปลทีละไวรัสแล้วจึงเขียนแผน",
+  "variants": [
+   "Anti-HCV บวก HCV RNA ลบสองครั้ง → <b>หายแล้วหรือผลบวกลวง</b> ไม่ต้องรักษา แต่ติดซ้ำได้",
+   "Lymphoma จะได้ rituximab HBsAg ลบ anti-HBc บวก → <b>entecavir ป้องกัน</b>ระหว่างและหลังยา ≥ 12 เดือน",
+   "พยาบาลถูกเข็มตำ แหล่ง HBsAg บวก ไม่เคยฉีดวัคซีน → <b>HBIG + HBV vaccine</b> ใน 24 ชั่วโมง",
+   "HBsAg บวก HBeAg ลบ ALT ปกติ DNA 300 IU/mL → <b>inactive carrier</b> ติดตามไม่ต้องรักษา"
+  ]
+ },
+ "MDCU78|RoC|6": {
+  "interp": "ข้อออกซ้ำของรอบ A หนองฝีตับในผู้ป่วยเบาหวาน ภาพ Gram เห็น <b>gram-negative bacilli ปนเม็ดเลือดขาว</b> ถามอ่านผล เชื้อ 2 ตัว และยา โดยผู้ให้คะแนนดูว่า<b>คลุม melioidosis ไหม</b>",
+  "why": "การเรียงคำตอบควรเดินจากภาพไปหายา เห็น<b>แท่งชมพูจำนวนมากใน PMN</b> แปลว่าเป็น pyogenic abscess ไม่ใช่บิดอะมีบา แต่ Gram stain <b>แยก species ไม่ได้</b> จึงต้องใช้บริบท คนเบาหวานในไทยทำให้สองชื่อขึ้นมานำคือ K. pneumoniae และ B. pseudomallei ซึ่งดื้อต่อ aminoglycoside และยากลุ่ม penicillin ธรรมดา ยาแรกจึงเลือกตัวที่<b>ฆ่าได้ทั้งคู่ คือ ceftazidime หรือ meropenem</b> แล้วค่อยลดระดับเมื่อผลเพาะเชื้อออก พร้อมใส่สายระบายหนอง · ไฟล์ไม่มีเฉลย โจทย์เขียน <b>\"Treatment ไม่ต้องบอก dose\"</b> จึงให้คะแนนชื่อยาและขั้นตอน",
+  "wrong": [
+   "<b>E. coli + Enterococcus</b> เป็นคู่ของฝีที่มาจากท่อน้ำดี แต่ Enterococcus ย้อมม่วงเป็นเม็ดคู่หรือสายสั้น — จะถูกถ้าเป็นหญิง 70 ปี นิ่วใน CBD และหนองเห็น<b>ทั้งแท่งแดงและเม็ดม่วง</b>",
+   "<b>Salmonella</b> เป็นแท่งแดงและทำฝีได้ในคนภูมิต่ำ แต่พบที่ม้าม กระดูก หรือผนัง aorta มากกว่า — จะถูกถ้าเป็นผู้ป่วย HIV ไข้เรื้อรัง <b>hemoculture ขึ้น non-typhoidal Salmonella</b>",
+   "เลือก <b>gentamicin</b> เป็นยาหลักเพราะเป็น GNB ซึ่ง B. pseudomallei ดื้อเกือบทั้งหมดและยาเข้าฝีไม่ดี — จะถูกถ้าใช้<b>เสริมระยะสั้น</b>ใน sepsis จาก Enterobacterales ที่รู้ว่าไวต่อยา",
+   "ใช้ <b>cotrimoxazole กินอย่างเดียวตั้งแต่วันแรก</b> ข้ามระยะเข้มข้น — จะถูกถ้าเป็น melioidosis ที่<b>ได้ยาฉีดครบและไข้ลงแล้ว</b> เข้าสู่ eradication phase"
+  ],
+  "trap": "ข้อออกซ้ำจึงมักเขียนสั้นจนขาดส่วน — ต้องมีครบสี่คำ <b>PMN, gram-negative bacilli, ชื่อเชื้อเต็มสองตัว, drainage</b> และอย่าใช้คำว่า <b>safety-pin</b> ถ้าภาพในห้องสอบไม่เห็นหัวท้ายเข้ม",
+  "summary": [
+   "แกน: <b>ภาพ → GNB, บริบท → Klebsiella/Burkholderia, ยา → ceftazidime หรือ meropenem + ระบาย</b>",
+   "Ceftriaxone, gentamicin, ampicillin <b>เอา melioidosis ไม่อยู่</b>",
+   "ระบาย: ก้อน <b>&gt; 5 cm ใส่สายคา</b> · 3–5 cm ดูดหรือใส่สาย · เล็กหลายก้อนให้ยาแล้วติดตาม US",
+   "ส่ง: culture หนอง, <b>hemoculture 2 ชุด</b>, CXR, HbA1c, US/CT ช่องท้องดูม้ามและไต · ชายดูต่อมลูกหมาก",
+   "บอกห้องแล็บว่า<b>สงสัย melioidosis</b> เพราะต้องใช้อาหาร Ashdown และอาจถูกอ่านเป็นเชื้อปนเปื้อน",
+   "Melioidosis: IV ≥ 2–4 สัปดาห์ → <b>cotrimoxazole ≥ 3 เดือน</b> · Klebsiella: รวม 4–6 สัปดาห์",
+   "ไข้ยังอยู่หลังยาถูก 1 สัปดาห์พบได้ใน melioidosis (ไข้ลงเฉลี่ยราว 9 วัน) <b>ดูฝีที่ยังไม่ระบายก่อนเปลี่ยนยา</b>"
+  ],
+  "mnemonic": "<b>\"ซ้ำได้แต่ห้ามสั้น: PMN–แท่งแดง–สองเชื้อ–เจาะ–เซฟตาซ\"</b>",
+  "guide": "Darwin Melioidosis Treatment Guideline 2020 revision; Harrison's Principles of Internal Medicine 21st ed. (2022)",
+  "opinion": "ไฟล์ไม่มีเฉลย ภาพเดียวกับรอบ A คำตอบจึงเหมือนกัน <b>ความมั่นใจปานกลางถึงสูง</b> เพราะเป็นภาพใกล้เคียง ของจริงเชื้อกระจาย ถ้าเห็น <b>gram-positive cocci เป็นกลุ่ม</b> ต้องเปลี่ยนเป็น S. aureus",
+  "variants": [
+   "ผลเพาะหนองรายงาน Pseudomonas spp. ดื้อ gentamicin และ colistin → สงสัย <b>B. pseudomallei</b> ให้ส่งยืนยัน",
+   "Melioidosis หยุด cotrimoxazole เองที่ 1 เดือน ไข้กลับ → <b>relapse</b> เริ่ม IV ใหม่",
+   "ฝีตับแตกเข้าช่องท้อง ท้องแข็งทั้งท้อง ความดันตก → <b>ผ่าตัดระบาย</b>",
+   "ชายเบาหวาน melioidosis ปัสสาวะขัด PR เจ็บ → <b>CT หา prostatic abscess</b>"
+  ]
+ },
+ "MDCU78|RoC|7": {
+  "interp": "CT สองระดับ เห็นเสี้ยวนอกสมองซีกซ้าย ส่วนหน้าดำ ส่วนหลังขาว พร้อม midline shift ไปขวา = <b>acute-on-chronic subdural hematoma</b> ถามอ่านและวินิจฉัย ต้องบอก<b>ข้าง รูปร่าง ความหนาแน่น และ mass effect</b>",
+  "why": "เลือดจาก <b>bridging vein</b> ที่ขาดสะสมระหว่าง dura กับ arachnoid จึงแผ่เป็น<b>พระจันทร์เสี้ยวข้าม suture ได้</b> เลือดใหม่ขาว ผ่านไปราว 1–3 สัปดาห์สีเท่าเนื้อสมอง แล้วดำเมื่อเป็นน้ำเก่า ภาพนี้มีทั้งส่วนดำด้านหน้าและส่วนขาวที่ตกอยู่ด้านหลัง แปลว่า<b>เลือดใหม่ออกซ้ำในก้อนเก่า</b> แรงกดทำให้ร่องสมองซ้ายหาย ventricle ซ้ายแคบ แนวกลางเบี้ยวไปขวา และ occipital horn ขวาโตเพราะทางออก CSF ถูกอุด จุดขาวจัดคือหินปูนใน pineal และ choroid plexus · ไฟล์ไม่มีเฉลย เขียนเพียง <b>\"1. อ่าน 2. Dx\"</b>",
+  "wrong": [
+   "<b>Epidural hematoma</b> เป็นเลนส์นูนสองด้าน ไม่ข้าม suture มักมีกะโหลกแตก — จะถูกถ้าเป็นชาย 22 ปี หัวกระแทก <b>มี lucid interval</b> แล้วซึม และก้อนขาวรูปเลนส์ที่ขมับ",
+   "<b>MCA infarction</b> ดำและมี shift ได้ แต่รอยดำอยู่ในเนื้อสมองตามเขตหลอดเลือด — จะถูกถ้าเป็นผู้ป่วย AF อ่อนแรงครึ่งซีกทันที และ<b>รอยดำรูปลิ่มกินถึง cortex</b> ไม่มีก้อนนอกสมอง",
+   "<b>Subdural empyema</b> เป็นเสี้ยวดำเหมือนกัน แต่มีไข้และขอบติดสี — จะถูกถ้าเป็นเด็กโตไซนัสอักเสบ ไข้สูง ชัก และ <b>MRI DWI สว่างในก้อน</b>",
+   "อ่านจุดขาวกลางภาพเป็น <b>intraventricular hemorrhage</b> ทั้งที่เป็นหินปูนปกติ — จะถูกถ้าเห็น<b>ระดับน้ำสีขาวใน occipital horn</b> ทั้งสองข้างร่วมกับเลือดในเนื้อสมอง"
+  ],
+  "trap": "บอกว่าเป็นข้างขวาเพราะเห็นอยู่ขวาของภาพ — CT มองจากปลายเท้า <b>ขวาของภาพคือซ้ายของผู้ป่วย</b> และต้องพูดคำว่า <b>mixed density</b> ถ้าเขียนแค่ chronic SDH จะเสียส่วนเลือดออกใหม่",
+  "summary": [
+   "แกน: <b>เสี้ยวนอกสมอง + ดำปนขาว + shift = acute-on-chronic SDH</b>",
+   "อายุเลือด: ขาว &lt; 3 วัน · <b>เทาเท่าสมอง ~1–3 สัปดาห์</b> · ดำ &gt; 3 สัปดาห์",
+   "SDH ข้าม suture <b>แต่ไม่ข้าม falx</b> และเลาะไปตาม tentorium ได้ · EDH ไม่ข้าม suture แต่ข้ามแนวกลางได้",
+   "เสี่ยง: ผู้สูงอายุที่สมองฝ่อ ติดแอลกอฮอล์ <b>ยาต้านการแข็งตัวหรือต้านเกล็ดเลือด</b> ล้มเบา ๆ ก็เกิดได้",
+   "อาการ: ปวดหัว สับสน เดินเซ อ่อนแรงครึ่งซีกค่อยเป็น <b>เลียนแบบ dementia หรือ stroke</b>",
+   "Acute SDH ผ่าเมื่อ<b>หนา &gt; 10 mm หรือ shift &gt; 5 mm</b> ไม่ว่า GCS เท่าไร",
+   "Chronic SDH มีอาการ → <b>burr hole + subdural drain</b> · หยุดและแก้ฤทธิ์ anticoagulant · MMA embolization ลดการเป็นซ้ำ"
+  ],
+  "mnemonic": "<b>\"เสี้ยว = ซับ, เลนส์ = เอพิ\"</b> · ดำปนขาว = เก่าแล้วออกใหม่",
+  "guide": "Brain Trauma Foundation Guidelines for the Surgical Management of TBI 2006; Harrison's Principles of Internal Medicine 21st ed. (2022)",
+  "opinion": "ไฟล์ไม่มีเฉลยและไม่มีประวัติ เปิดภาพแล้ว<b>ตรงกับคำตอบบนเว็บ</b> การอ่านภาพมั่นใจสูง แต่เป็น<b>ภาพใกล้เคียง</b>ที่ผู้จดหามา จึงมั่นใจปานกลางว่าข้อสอบจริงจะเหมือนกัน ถ้าเป็นรูปเลนส์ให้ตอบ EDH",
+  "variants": [
+   "ชาย 80 ปี กิน warfarin INR 4 SDH ซึมลง → <b>vitamin K + 4-factor PCC</b> แล้วผ่าตัด",
+   "SDH เรื้อรัง หนา 5 mm พบโดยบังเอิญ ไม่มีอาการ ไม่มี shift → <b>เฝ้าติดตาม CT</b>",
+   "ทารก 5 เดือน SDH สองข้างอายุต่างกัน retinal hemorrhage → <b>abusive head trauma</b>",
+   "ปวดหัวเฉพาะเวลายืน SDH บางสองข้าง ไม่เคยล้ม → <b>spontaneous intracranial hypotension</b>"
+  ]
+ },
+ "MDCU78|RoC|8": {
+  "interp": "รูปแขนพัน cuff ข้อมือและ MCP งอ นิ้วเหยียดชิด นิ้วโป้งหุบเข้า = <b>Trousseau sign</b> ถามชื่อ วิธีทำ และสาเหตุ 2 ภาวะ คะแนนอยู่ที่<b>ตัวเลขความดันกับเวลา 3 นาที</b> และ Ca/Mg ต่ำ",
+  "why": "แคลเซียมนอกเซลล์ช่วยปิดช่องโซเดียมให้นิ่ง เมื่อ <b>ionized Ca ต่ำ</b> เส้นประสาทจะยิงสัญญาณง่ายขึ้น การบีบ cuff ให้<b>สูงกว่า systolic ราว 20 mmHg นาน 3 นาที</b>ทำให้ ulnar และ median nerve ขาดเลือด ความไวจึงเกินขีดจนมือเกร็งแบบ obstetrician's hand แมกนีเซียมที่ต่ำมากทำให้<b>หลั่ง PTH ไม่ได้และกระดูกดื้อ PTH</b> จึงให้ผลแบบเดียวกันและต้องแก้ก่อน ส่วน alkalosis ทำให้ Ca จับ albumin มากขึ้น ค่า total จึงปกติแต่มือเกร็งได้ · ไฟล์ไม่มีเฉลย ถามว่า <b>\"ทำยังไง … อะไรทำให้เกิด 2 โรค\"</b>",
+  "wrong": [
+   "<b>Chvostek sign</b> เป็น sign ของ Ca ต่ำเหมือนกัน แต่ทำที่ใบหน้า และพบในคนปกติได้ราว 10% — จะถูกถ้าเป็นรูปผู้ตรวจ<b>เคาะ facial nerve หน้าหู</b>แล้วมุมปากกระตุก",
+   "<b>Tourniquet (Rumpel–Leede) test</b> ใช้ cuff เหมือนกัน แต่บีบที่กึ่งกลางระหว่าง SBP กับ DBP นาน 5 นาที — จะถูกถ้าเป็นผู้ป่วยไข้สงสัย dengue แล้ว<b>นับ petechiae ≥ 10 จุดต่อตารางนิ้ว</b>",
+   "<b>Carpal tunnel syndrome (Durkan/Phalen)</b> ชานิ้วโป้งถึงนิ้วนาง ไม่ใช่มือเกร็ง — จะถูกถ้าเป็นหญิงทำงานบ้าน <b>ชากลางคืนต้องสะบัดมือ</b> thenar ลีบ",
+   "ตอบสาเหตุว่า <b>hyperkalemia หรือ hypercalcemia</b> ซึ่งทำงานตรงข้าม — ไม่มีสถานการณ์ใดที่ <b>Ca สูงทำให้เกิด Trousseau</b> เพราะ Ca สูงลดความไวของเส้นประสาท"
+  ],
+  "trap": "บีบ cuff แค่เท่าความดันหรือบีบไม่ถึงเวลา แล้วเขียนวิธีไม่มีตัวเลข — ต้องมี <b>\"&gt; SBP 20 mmHg นาน 3 นาที\"</b> และเลือกภาวะเป็น <b>hypocalcemia กับ hypomagnesemia</b> ไม่ใช่สาเหตุย่อยสองข้อของ Ca ต่ำ",
+  "summary": [
+   "แกน: <b>cuff เหนือ SBP 20 mmHg 3 นาที → carpal spasm = latent tetany</b>",
+   "Trousseau <b>ไวและจำเพาะกว่า Chvostek</b> มาก (ราว 94% เทียบกับต่ำกว่า 30%)",
+   "Ca ต่ำ: ชารอบปาก ตะคริว ชัก laryngospasm หัวใจบีบตัวแย่ลง · EKG <b>QTc ยาวจาก ST segment ยืด</b>",
+   "สาเหตุ: <b>หลังผ่าตัดไทรอยด์/พาราไทรอยด์</b>, vitamin D ขาด, CKD, pancreatitis, ได้เลือดจำนวนมาก (citrate)",
+   "แปล lab: corrected Ca = Ca + 0.8 × (4 − albumin) หรือวัด ionized Ca · <b>ส่ง Mg, PO₄, PTH ด้วย</b>",
+   "มีอาการ: <b>10% calcium gluconate 10–20 mL IV ช้า ๆ 10 นาที</b> ติด EKG แล้วหยดต่อ",
+   "Mg ต่ำต้องให้ <b>MgSO₄ ก่อนหรือพร้อมกัน</b> ไม่อย่างนั้นให้ Ca เท่าไรค่าก็ไม่ขึ้น"
+  ],
+  "mnemonic": "<b>\"Trousseau = Tourniquet ที่แขน · Chvostek = Cheek ที่แก้ม\"</b>",
+  "guide": "Harrison's Principles of Internal Medicine 21st ed. (2022) บท Disorders of the Parathyroid Gland and Calcium Homeostasis; Bates 13th ed. (2021)",
+  "opinion": "ไฟล์ไม่มีเฉลย เฉลยเป็นของเราเอง ภาพชัดว่าเป็น Trousseau <b>ความมั่นใจสูง</b> สองภาวะที่ปลอดภัยคือ <b>hypocalcemia กับ hypomagnesemia</b> ถ้าอาจารย์ขอเป็นโรค ให้ยก hypoparathyroidism หลังผ่าตัดไทรอยด์",
+  "variants": [
+   "หลัง total thyroidectomy 1 วัน ชารอบปาก Ca 6.8 → <b>IV calcium gluconate</b> + calcitriol",
+   "หญิงตกใจ หายใจเร็ว มือจีบ Ca รวมปกติ pH 7.55 → <b>hyperventilation</b> สอนหายใจช้า",
+   "ชายดื่มเหล้า Ca 7 K 2.8 ให้ทดแทนแล้วไม่ขึ้นทั้งคู่ → <b>ตรวจและให้ Mg</b>",
+   "Ca ต่ำ PO₄ สูง PTH สูง ตัวเตี้ย นิ้วนางสั้น ไตปกติ → <b>pseudohypoparathyroidism</b>"
+  ]
+ },
+ "MDCU78|RoC|9": {
+  "interp": "ไข้ เจ็บคอ ผื่นลามจากหัวลงตัวใน 3 วัน ภาพแรกผื่นแดงทั่วอก ภาพสองจุดขาวบนกระพุ้งแก้ม = <b>measles</b> ถามบรรยายสองภาพและ <b>most common complication</b> ซึ่งต้องแยกคำว่าบ่อยกับร้ายแรง",
+  "why": "ไวรัสหัดเข้าทางเดินหายใจแล้วกระจายตามเลือด ผื่นเกิดจาก <b>T cell ไปจัดการเซลล์ผิวที่ติดเชื้อ</b> จึงขึ้นพร้อมช่วงที่ภูมิเริ่มทำงานและเรียงจากไรผม หน้า คอ ลงลำตัวใน 3 วัน จุดขาวบนพื้นแดงตรงข้ามฟันกรามคือ <b>Koplik spots</b> พบก่อนผื่น 1–2 วันและจำเพาะต่อหัด ไวรัสกดภูมิและทำลายเยื่อบุ ภาวะแทรกซ้อนที่พบบ่อยจึงเป็น <b>diarrhea (ราว 8%) และ otitis media (ราว 7%)</b> ส่วน pneumonia ราว 6% แต่ทำให้ตายมากที่สุด · ไฟล์ไม่มีเฉลย จดว่า <b>\"ไข้ เจ็บคอ ผื่น หัวลงตัว 3 วัน\"</b>",
+  "wrong": [
+   "<b>Scarlet fever</b> ไข้เจ็บคอเด่นเหมือนกัน แต่ผื่นสากเหมือนกระดาษทรายและรอบปากซีด — จะถูกถ้าเป็นเด็ก 6 ปี <b>strawberry tongue, Pastia lines</b> ทอนซิลมีหนอง และ rapid strep บวก",
+   "<b>Rubella</b> ผื่นลงจากหน้าเหมือนกันแต่จางใน 3 วัน ไข้ต่ำ ไม่มี Koplik — จะถูกถ้าเป็นหญิง 20 ปี ไข้ต่ำ <b>ต่อมน้ำเหลืองหลังหูและท้ายทอยโต</b> ปวดข้อ",
+   "<b>Oral candidiasis</b> เป็นฝ้าขาวในปากเหมือนกัน แต่เป็นแผ่นขูดออกได้ — จะถูกถ้าเป็นผู้ป่วย HIV หรือพ่น steroid แล้วไม่บ้วนปาก ขูดแล้ว<b>เห็นพื้นแดงเลือดซึม</b> ไม่มีผื่นตัว",
+   "ตอบภาวะแทรกซ้อนเป็น <b>SSPE หรือ encephalitis</b> ซึ่งน่ากลัวแต่พบน้อย — จะถูกถ้าถามถึงภาวะที่<b>เกิดหลังหัดหลายปี</b> เช่น เด็กโตเรียนแย่ลง กระตุก myoclonus"
+  ],
+  "trap": "คำว่า most common กับ most common cause of death ให้คำตอบคนละตัว — เขียน <b>\"otitis media/diarrhea พบบ่อยสุด, pneumonia เป็นเหตุตายบ่อยสุด\"</b> ในบรรทัดเดียว กันคีย์ต่างแหล่ง",
+  "summary": [
+   "แกน: <b>3C (cough, coryza, conjunctivitis) + Koplik + ผื่นหัวลงเท้า = measles</b>",
+   "บรรยายภาพ 1: <b>generalized erythematous maculopapular rash</b> บางส่วนรวมกัน ที่อก ท้อง แขน",
+   "บรรยายภาพ 2: <b>จุดขาวเทาเล็กเหมือนเม็ดเกลือบนพื้นแดง</b>ที่ buccal mucosa",
+   "แพร่เชื้อ <b>4 วันก่อนถึง 4 วันหลังผื่นขึ้น</b> แยกแบบ airborne ห้อง negative pressure",
+   "ยืนยัน: <b>measles IgM</b> หรือ RT-PCR จาก throat swab/ปัสสาวะ · เป็นโรคที่ต้องรายงาน",
+   "รักษา: ประคับประคอง + <b>vitamin A 2 วัน</b> ในเด็ก · ให้ยาฆ่าเชื้อเมื่อมี bacterial infection",
+   "ผู้สัมผัส: <b>MMR ใน 72 ชั่วโมง</b> หรือ immunoglobulin ใน 6 วัน ในทารก หญิงตั้งครรภ์ ภูมิต่ำ"
+  ],
+  "mnemonic": "<b>\"บ่อยคือหูกับท้อง ตายคือปอด\"</b>",
+  "guide": "CDC Pink Book 14th ed. (2021) บท Measles; Nelson Textbook of Pediatrics 22nd ed. (2024)",
+  "opinion": "ไฟล์ไม่มีเฉลย อ่านเป็น measles จากการลามของผื่นและ Koplik <b>ความมั่นใจปานกลาง</b>เพราะเป็นภาพใกล้เคียงและเจ็บคอเข้าได้กับ <b>scarlet fever</b> ข้อท้ายคีย์อาจเป็น pneumonia จึงควรเขียนทั้งสองแบบพร้อมเหตุผล",
+  "variants": [
+   "หัดวันที่ 5 ไข้กลับ หอบ ชายปอดขวามี crepitation → <b>bacterial pneumonia ซ้อน</b> CXR และ antibiotic",
+   "ทารก 7 เดือนสัมผัสหัดเมื่อวาน → <b>MMR ใน 72 ชั่วโมง</b> แล้วฉีดซ้ำตามเกณฑ์",
+   "เด็ก 1 ปี ไข้สูง 3 วัน ไข้ลงแล้วผื่นขึ้นที่ตัว → <b>roseola infantum</b>",
+   "กิน amoxicillin ตอนเป็น mononucleosis แล้วผื่นขึ้นทั้งตัว → <b>EBV-associated drug rash</b> หยุดยา"
+  ]
+ },
+ "MDCU78|RoD|1": {
+  "interp": "ชาย chronic hepatitis B ขาดการติดตาม ท้องโต 1 เดือน ตาเหลือง ให้<b>แสดงท่าตรวจท้อง</b>กับอาจารย์แล้ว<b>แนะนำการส่งตรวจ</b> ผู้ป่วยจำลองปกติหมด คะแนนจึงอยู่ที่ท่าและการพูดให้เข้าใจ",
+  "why": "ท้องโตกับตาเหลืองในคน HBV ทำให้คิดถึง <b>decompensated cirrhosis ± HCC</b> ท่าตรวจจึงต้องตอบสองคำถามคือมีน้ำไหม และตับกับม้ามเป็นอย่างไร <b>Shifting dullness</b> ใช้หลักว่าลำไส้ลอยเหนือน้ำ พอตะแคงแล้วรอ 30 วินาที จุดทึบจะย้าย พบได้เมื่อน้ำเกินราว 1.5 L ส่วนตับและม้ามต้องคลำ<b>จากล่างขึ้นตามจังหวะหายใจเข้า</b> ไม่งั้นมือจะอยู่บนอวัยวะโดยไม่รู้ การส่งตรวจที่ห้ามขาดคือ<b>เจาะน้ำในท้อง HBV DNA และ US</b> · ไฟล์ไม่มีเฉลย เขียนว่า <b>\"อาจารย์เน้นแค่ท่า ไม่ได้ซีตอนแปรผล\"</b>",
+  "wrong": [
+   "<b>คลำก่อนฟัง</b> กระตุ้นลำไส้และทำให้ผู้ป่วยเกร็ง — ที่ถูกคือ <b>ดู → ฟัง → เคาะ/คลำ</b> เริ่มคลำเบาไกลจุดเจ็บ และมองหน้าผู้ป่วยตลอด",
+   "<b>เริ่มคลำม้ามที่ชายโครงซ้ายเลย</b> พลาดม้ามที่โตเลยลงมา — ที่ถูกคือเริ่มจาก <b>RLQ ไล่เฉียงขึ้น LUQ</b> ถ้าไม่ได้ให้ตะแคงขวาแล้วคลำซ้ำ และเคาะ Traube space",
+   "<b>เคาะ shifting dullness แล้วไม่รอหลังตะแคง</b> ทำให้ได้ผลลบลวง — ที่ถูกคือ<b>กดนิ้วค้างที่รอยต่อ ตะแคงเข้าหาผู้ตรวจ รอ 30 วินาที</b> แล้วเคาะซ้ำที่จุดเดิม",
+   "แนะนำส่งแค่ <b>LFT แล้วนัดเดือนหน้า</b> ทั้งที่เหลืองและท้องโต — จะถูกถ้าเป็น inactive carrier <b>ไม่มีอาการ ไม่เหลือง</b> ที่มาติดตามทุก 6 เดือน"
+  ],
+  "trap": "อ่านชื่อ lab เป็นชุดให้ผู้ป่วยฟังโดยไม่มีเหตุผล — ให้แปลงเป็นภาษาคน เช่น <b>\"ตรวจดูว่าไวรัสยังแบ่งตัวไหม\" \"เจาะน้ำในท้องดูการติดเชื้อ\"</b> และบอกว่า<b>ทำไมต้องไม่ขาดนัดอีก</b>",
+  "summary": [
+   "แกน: <b>ท่านอนราบ ยืนข้างขวา → ดู ฟัง เคาะ คลำ → ตับ ม้าม ไต → shifting dullness → ขอบคุณ</b>",
+   "ดู stigmata: spider nevi, palmar erythema, gynecomastia, leukonychia, <b>asterixis, caput medusae</b>",
+   "คลำ: เบาแล้วลึก 9 ส่วน · <b>ตับจาก RLQ ขึ้นตามหายใจเข้า</b> · liver span ปกติ 6–12 cm ที่ midclavicular",
+   "น้ำในท้อง: <b>bulging flank, shifting dullness, fluid thrill</b> · บอกว่าจะตรวจ PR, hernia, อัณฑะ, ขาบวม",
+   "ส่ง: LFT, albumin, INR, CBC, Cr, <b>HBeAg, HBV DNA</b>, anti-HCV, anti-HIV, US ± AFP, EGD",
+   "Paracentesis: <b>SAAG ≥ 1.1 = portal hypertension</b> · PMN ≥ 250/µL = SBP → ceftriaxone + albumin",
+   "ตับแข็งจาก HBV: <b>tenofovir หรือ entecavir ตลอดชีวิต</b> ไม่ว่า DNA เท่าไร และเฝ้า HCC ทุก 6 เดือน"
+  ],
+  "mnemonic": "<b>\"ดู–ฟัง–เคาะ–คลำ แล้วตะแคงรอ 30\"</b>",
+  "guide": "Bates' Guide to Physical Examination 13th ed. (2021); AASLD Practice Guidance: Ascites, SBP and HRS 2021; EASL Hepatitis B Guidelines 2025",
+  "opinion": "ไฟล์ไม่มีเฉลยแต่บอกว่า<b>อาจารย์เน้นท่า ผู้ป่วยจำลองปกติ</b> เฉลยเป็นของเราเอง ความมั่นใจสูง ตอนสอบอย่าแต่งผลบวก ให้พูดว่ากำลังหาอะไร และ<b>เอ่ย diagnostic paracentesis</b> ให้ได้",
+  "variants": [
+   "HBV ตับแข็ง US เจอก้อนใหม่ 3 cm ที่กลีบขวา → <b>CT/MRI หลายเฟส</b> หา arterial enhancement และ washout",
+   "Ascites SAAG 0.8 protein 4 g/dL lymphocyte เด่น ADA สูง → <b>TB peritonitis</b>",
+   "ตับแข็ง เจาะน้ำออก 7 L → ให้ <b>albumin 6–8 g ต่อลิตร</b>",
+   "ท้องโต JVP สูง ขาบวม SAAG 1.5 protein 3.5 → <b>cardiac ascites/constrictive pericarditis</b>"
+  ]
+ },
+ "MDCU78|RoD|2": {
+  "interp": "หญิง 30 ปี ไข้สูง ไอ น้ำมูกใส ปอดโล่ง มีคนในบ้านเป็นไข้หวัดใหญ่ ให้ซักประวัติ วินิจฉัย ส่งตรวจหนึ่งอย่าง แล้วแนะนำ คำตอบคือ <b>influenza</b> และต้องขอ <b>rapid influenza antigen test</b>",
+  "why": "ไข้สูงฉับพลัน ปวดเมื่อย ไอแห้ง และ<b>นอนห้องเดียวกับผู้ป่วยไข้หวัดใหญ่เมื่อ 5 วันก่อน</b> ตรงกับระยะฟักตัว 1–4 วัน โอกาสเป็นจึงสูงก่อนตรวจ ชุดตรวจใช้ antibody จับ nucleoprotein ของไวรัส อ่านโดย<b>ขีด C ต้องขึ้นก่อนจึงแปลผลได้</b> แล้วดูขีด A หรือ B ผลบวกเชื่อได้แต่<b>ผลลบตัดโรคไม่ได้</b> คำแนะนำมุ่งดูแลตนเอง กันแพร่ และสัญญาณอันตราย oseltamivir ให้ประโยชน์สุดใน 48 ชั่วโมงแรกหรือในกลุ่มเสี่ยง · ไฟล์เขียน <b>\"common cold suspected influenza\"</b> และว่าต้องตอบ rapid antigen test แล้วอาจารย์ให้ผลขีด A + control",
+  "wrong": [
+   "<b>Common cold</b> น้ำมูกและจามเด่น ไข้ต่ำหรือไม่มี ไม่ค่อยปวดเมื่อย — จะถูกถ้าเป็นคนน้ำมูกไหล 2 วัน อุณหภูมิ 37.4 °C <b>ทำงานได้ตามปกติ</b> ไม่มีคนใกล้ตัวป่วยไข้สูง",
+   "<b>Dengue fever</b> ไข้สูงปวดเมื่อยเหมือนกัน แต่ไม่ค่อยมีน้ำมูกหรือไอ — จะถูกถ้าหน้าแดง ปวดกระบอกตา <b>tourniquet test บวก WBC 2,800 เกล็ดเลือดเริ่มลด</b>",
+   "<b>Pneumonia แล้วส่ง CXR</b> เป็นอย่างแรก ทั้งที่เสียงปอดเท่ากันและโล่ง — จะถูกถ้ามี<b>หอบ SpO₂ 92% crepitation เฉพาะที่</b> หรือไข้กลับหลังดีขึ้นแล้ว",
+   "<b>ให้ amoxicillin กันไว้ก่อน</b> ไม่ช่วยไวรัสและเพิ่มดื้อยา — จะถูกถ้าไข้หวัดใหญ่ดีขึ้นแล้ว<b>กลับมาไข้สูง เสมหะเขียว</b> จาก secondary bacterial pneumonia"
+  ],
+  "trap": "ขอ CBC หรือ CXR แทน <b>rapid influenza test</b> จะไม่ได้ผลต่อจากอาจารย์ — และเวลาอ่านแถบ ถ้า<b>ขีด C ไม่ขึ้นคือผลใช้ไม่ได้</b> ถ้าขึ้นเฉพาะ C คือลบ อย่าอ่านขีดเดียวเป็นบวก",
+  "summary": [
+   "แกน: <b>ไข้สูง + ปวดเมื่อย + ไอ + สัมผัสผู้ป่วย = influenza</b> → rapid antigen test",
+   "อ่านแถบ: C + A = influenza A · C + B = influenza B · <b>C อย่างเดียว = ลบ · ไม่มี C = invalid</b>",
+   "Rapid test จำเพาะเกิน 95% แต่ไวแค่ <b>50–70%</b> · สงสัยมากแต่ลบให้ส่ง RT-PCR",
+   "ซักกลุ่มเสี่ยง: <b>ตั้งครรภ์ อายุ ≥ 65 หรือ &lt; 5 ปี โรคเรื้อรัง ภูมิต่ำ BMI ≥ 40</b>",
+   "Oseltamivir <b>75 mg วันละ 2 ครั้ง 5 วัน</b> ในกลุ่มเสี่ยง อาการหนัก หรือต้องนอน รพ. แม้เกิน 48 ชั่วโมง",
+   "ดูแลตนเอง: พัก ดื่มน้ำ <b>paracetamol</b> เลี่ยง aspirin · ใส่หน้ากาก แยกตัวจนไม่มีไข้ 24 ชั่วโมง",
+   "กลับมาทันที: <b>หอบ เจ็บอก ซึม ไข้เกิน 3 วันหรือไข้กลับ</b> · ฉีดวัคซีนทุกปี"
+  ],
+  "mnemonic": "<b>\"C ไม่ขึ้น = ทิ้ง · C เดี่ยว = ลบ · C + A = ไข้หวัดใหญ่ A\"</b>",
+  "guide": "IDSA Clinical Practice Guidelines on Seasonal Influenza 2018; CDC Influenza Antiviral Medications: Summary for Clinicians 2024",
+  "opinion": "เห็นด้วยกับคีย์เรื่อง rapid test แต่<b>ไม่เห็นด้วยที่เรียก common cold</b> เพราะเป็นคนละโรคกับ influenza ตอนสอบพูดว่า influenza-like illness, suspected influenza จะครอบทั้งสองคำ · <b>ภาพชุดตรวจบนเว็บขึ้นเฉพาะขีด C จึงเป็นตัวอย่างผลลบ</b> ส่วนคำตอบ influenza A มาจากข้อความในไฟล์ที่ว่าอาจารย์ให้ขีด A กับ control ความมั่นใจสูง",
+  "variants": [
+   "หญิงตั้งครรภ์ 28 สัปดาห์ influenza A วันที่ 3 → <b>เริ่ม oseltamivir ทันที</b> แม้เกิน 48 ชั่วโมง",
+   "Influenza วันที่ 6 ไข้กลับ หอบ เสมหะปนเลือด CXR มีโพรง → <b>S. aureus pneumonia</b>",
+   "เด็ก 8 ปี influenza B กิน aspirin อาเจียน ซึม ตับโต → <b>Reye syndrome</b>",
+   "อาการชัด แต่ rapid test ขึ้นเฉพาะ C และเป็นโรคหอบหืด → <b>ให้ยาได้เลย</b> และส่ง RT-PCR"
+  ]
+ }
+}

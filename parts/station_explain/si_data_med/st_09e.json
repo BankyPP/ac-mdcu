@@ -1,0 +1,205 @@
+{
+ "SI128|Ro409–412|7": {
+  "interp": "ท้องโต 1 เดือนกับผลน้ำในท้องที่ lymphocyte เด่น ถามให้<b>แสดงวิธีคำนวณ SAAG</b> แปลผล แล้วบอกสาเหตุที่น่าจะเป็นที่สุด คำตอบคือ <b>TB peritonitis และ malignancy</b>",
+  "why": "เมื่อเยื่อบุช่องท้องอักเสบหรือมีมะเร็งเกาะ หลอดเลือดฝอยรั่ว albumin ออกมาพร้อมน้ำ ความเข้มข้นสองฝั่งจึงใกล้กัน <b>SAAG = 3.6 − 2.8 = 0.8 (&lt; 1.1)</b> ต่างจาก portal hypertension ที่น้ำถูกดันออกมาโดย albumin ค้างอยู่ในเลือด protein 4.5 g/dL ยืนยันว่าเยื่อรั่ว ส่วน WBC 1,200 เป็น lymphocyte 85% บอกการอักเสบเรื้อรังแบบ T-cell โดย PMN = 1,200 × 0.15 = <b>180 (&lt; 250)</b> จึงไม่ใช่ SBP สองโรคที่ให้ภาพนี้แยกด้วยตัวเลขชุดนี้ไม่ได้ ต้องใช้ ADA, cytology และชิ้นเนื้อ · ไฟล์เฉลยว่า <b>\"แสดงวิธีการคำนวณ · TB, malignancy\"</b>",
+  "wrong": [
+   "<b>Cirrhosis with portal hypertension</b> เป็นสาเหตุท้องโตที่พบบ่อยสุด แต่ SAAG ต้อง ≥ 1.1 — จะถูกถ้าเป็นชายดื่มสุรา มี spider nevi น้ำในท้อง <b>albumin 0.8 protein 1.2</b> และเซลล์น้อย",
+   "<b>SBP</b> เพราะเห็น WBC สูงถึง 1,200 แต่ลืมว่านับเฉพาะ PMN — จะถูกถ้าเป็นผู้ป่วยตับแข็ง ไข้ ปวดท้อง และ <b>PMN ≥ 250</b> เช่น WBC 1,200 ที่เป็น neutrophil 80%",
+   "<b>Nephrotic syndrome</b> SAAG ต่ำเหมือนกัน แต่เพราะ albumin ในเลือดต่ำ protein ในน้ำจึงต่ำด้วย — จะถูกถ้าเป็นคนบวมทั้งตัว <b>serum albumin 1.5 ascitic protein 0.8</b> และปัสสาวะเป็นฟอง",
+   "<b>Pancreatic ascites</b> SAAG ต่ำ protein สูงได้เหมือนกัน แต่ต้องมีประวัติตับอ่อน — จะถูกถ้าเป็นชายดื่มสุราปวดท้องเรื้อรัง และ <b>ascitic amylase เกิน 1,000 U/L</b>"
+  ],
+  "trap": "เขียนแค่ low SAAG โดยไม่โชว์ตัวเลข หรือตอบ TB อย่างเดียว — โจทย์ให้คะแนน<b>วิธีลบและหน่วย</b> และถามสาเหตุแบบพหูพจน์ ให้ตอบ <b>TB คู่กับ carcinomatosis</b> พร้อมการตรวจที่แยกสองโรค",
+  "summary": [
+   "แกน: <b>low SAAG + high protein + lymphocyte เด่น</b> = TB peritonitis หรือ carcinomatosis",
+   "SAAG ใช้ albumin ทั้งสองฝั่ง <b>เจาะวันเดียวกัน</b> ความแม่นราว 97% ในการแยก portal hypertension",
+   "TB: ไข้ต่ำ น้ำหนักลด ท้องหยุ่นแบบ doughy · <b>ADA &gt; 39 U/L</b> · AFB smear ไวน้อยกว่า 5%",
+   "มะเร็ง: รังไข่ กระเพาะ ลำไส้ใหญ่ ตับอ่อน · <b>cytology ไวสูงเมื่อเยื่อบุถูกเกาะ</b> ส่งอย่างน้อย 50 mL",
+   "CA-125 สูงได้<b>ทั้ง TB และมะเร็งรังไข่</b> จึงใช้แยกกันไม่ได้",
+   "ยืนยันดีที่สุด: <b>laparoscopic peritoneal biopsy</b> เห็น granuloma หรือเซลล์มะเร็ง",
+   "รักษา TB: <b>2HRZE/4HR</b> และตรวจ HIV กับ CXR ทุกราย เพราะวัณโรคปอดอาจเป็นร่วมและต้องแยกผู้ป่วย"
+  ],
+  "mnemonic": "<b>\"ต่ำ-สูง-ลิมป์ = TB หรือ CA\"</b> (SAAG ต่ำ โปรตีนสูง lymphocyte)",
+  "guide": "AASLD Practice Guidance: Ascites, SBP and Hepatorenal Syndrome 2021; Harrison's Principles of Internal Medicine 21st ed. (2022)",
+  "opinion": "เห็นด้วยกับไฟล์ที่ตอบ TB และ malignancy <b>ความมั่นใจสูง</b> แต่ไฟล์ไม่ให้ตัวเลข <b>ค่าแลป อายุ และระยะเวลา Claude แต่งเอง</b> ตอนสอบเขียนสมการ SAAG ก่อน แล้วคิด PMN เพื่อบอกว่าไม่ใช่ SBP",
+  "variants": [
+   "หญิง 60 ปี ท้องโต ก้อนที่รังไข่ CA-125 2,000 cytology พบ adenocarcinoma → <b>CA ovary</b>",
+   "ท้องโต SAAG 1.6 protein 3.5 JVP สูง Kussmaul sign → <b>constrictive pericarditis</b>",
+   "ท้องโตเร็ว ตับโตเจ็บ SAAG สูง หญิงกินยาคุม → <b>Budd-Chiari syndrome</b> ทำ Doppler",
+   "ล้างไตทางช่องท้อง น้ำขุ่น WBC 400 PMN 80% → <b>PD peritonitis</b> ใส่ยาทางช่องท้อง"
+  ]
+ },
+ "SI128|Ro409–412|8": {
+  "interp": "ชาย 40 ปีปวดข้อเท้าซ้าย 4 วัน ให้ซักประวัติแล้ววินิจฉัย เฉลยเน้นถาม<b>เคยเป็นถี่แค่ไหน หายสนิทไหม เหล้า นิ่ว ครอบครัว</b> จนได้ acute gouty arthritis at left ankle",
+  "why": "ผลึก MSU ที่สะสมในข้อถูก macrophage กินแล้วกระตุ้น <b>NLRP3 inflammasome</b> หลั่ง IL-1β ทำให้ neutrophil ทะลักเข้าข้ออย่างรวดเร็ว อาการจึงพุ่งสูงสุดใน 24 ชั่วโมงและมักเริ่มกลางดึกที่เท้าเย็น การอักเสบดับเองใน 1–2 สัปดาห์ จึงมี<b>ช่วงหายสนิทระหว่างครั้ง</b> ซึ่งเป็นคำถามที่แยก gout จากข้ออักเสบเรื้อรังได้ดีที่สุด เบียร์เพิ่ม purine และทำให้ไตขับ urate ลดลงเช่นเดียวกับ thiazide นิ่วในไตบอกว่า urate สูงมานาน · ไฟล์จดคำถามถึง \"กินเหล้ามาป่าว gout กำเริบ <b>นิ่วในไต ประวัติครอบครัว</b>\" และเฉลย <b>\"Acute gouty arthritis at left ankle\"</b>",
+  "wrong": [
+   "<b>ไม่ถามว่าหายสนิทระหว่างครั้งไหม</b> จึงได้แค่ข้ออักเสบเฉียบพลันไม่ถึง gout — ที่ถูกคือถาม<b>ครั้งก่อนข้อไหน กี่วันหาย ปีละกี่ครั้ง</b> ระหว่างนั้นเดินได้ปกติหรือไม่",
+   "<b>ถามเหล้าแต่ลืมถามยา</b> ทั้งที่ยาแก้ได้ง่ายที่สุด — ที่ถูกคือถาม <b>thiazide, aspirin ขนาดต่ำ, cyclosporine, ยาวัณโรค (pyrazinamide)</b> และเพิ่งเริ่ม allopurinol หรือไม่",
+   "<b>ปักใจ gout แล้วไม่คัด septic arthritis</b> ทั้งที่มีไข้ต่ำได้ทั้งคู่ — ที่ถูกคือถามหนาวสั่น แผลที่เท้า ภูมิคุ้มกันต่ำ และบอกว่า<b>สงสัยเมื่อไรต้องเจาะข้อ</b>",
+   "<b>วินิจฉัย reactive arthritis</b> เพราะเป็นข้อขาข้างเดียวในชายวัยทำงาน — จะถูกถ้ามี<b>ท้องเสียหรือหนองในท่อปัสสาวะ 1–4 สัปดาห์ก่อน</b> ร่วมกับตาแดงและเจ็บเอ็นร้อยหวาย"
+  ],
+  "trap": "ตอบว่า gout เฉย ๆ เสียคะแนน เพราะเฉลยระบุ<b>ระยะและตำแหน่ง</b> — ให้เขียนเต็มว่า <b>acute gouty arthritis at left ankle</b> และอย่าใช้ uric acid ปกติมาตัดโรค เพราะช่วงกำเริบค่าอาจลดลง",
+  "summary": [
+   "แกน: ปวดข้อเดียว<b>พุ่งสุดใน 24 ชั่วโมง + เคยเป็นแล้วหายสนิท + ตัวกระตุ้น</b> = acute gout",
+   "คำถามตามเฉลย: <b>บวมแดงร้อน · นานเท่าไร · ถี่ · หายสนิท · ทำอะไรมา · เหล้า · นิ่ว · ครอบครัว</b>",
+   "ตัวกระตุ้น: เบียร์ เครื่องใน ขาดน้ำ ผ่าตัด <b>thiazide และเพิ่งเริ่มยาลดกรดยูริก</b>",
+   "ยืนยัน: น้ำข้อพบ <b>เข็มเรียว negatively birefringent</b> · WBC 10,000–100,000 ต้องส่ง culture ด้วย",
+   "รักษาช่วงกำเริบ: <b>colchicine 1.2 mg แล้ว 0.6 mg ใน 1 ชั่วโมง</b> หรือ NSAIDs หรือ prednisolone 30–40 mg",
+   "ไตเสื่อมเลี่ยง NSAIDs และลด colchicine · <b>กิน allopurinol อยู่แล้วไม่ต้องหยุด</b>",
+   "เริ่มยาลดกรดเมื่อ <b>กำเริบ ≥ 2 ครั้ง/ปี มี tophus หรือกระดูกกร่อน</b> · เปลี่ยน thiazide เป็น losartan"
+  ],
+  "mnemonic": "<b>\"ดึก–เดี่ยว–แดง–ดื่ม–หายสนิท\"</b> = gout · มีแผลหรือหนาวสั่น = <b>เจาะ</b>",
+  "guide": "ACR Guideline for the Management of Gout 2020; Harrison's Principles of Internal Medicine 21st ed. (2022)",
+  "opinion": "เห็นด้วยกับไฟล์ทั้งรายการคำถามและโรค <b>ความมั่นใจสูง</b> ไฟล์เขียนแค่ปวดข้อข้างซ้าย จึงใช้ข้อเท้าตามเฉลย ส่วน<b>บทผู้ป่วย Claude แต่ง</b> ตอนสอบอย่าลืมบอกว่าจะเจาะข้อแยก septic arthritis",
+  "variants": [
+   "Gout กำเริบใน CKD 4 กิน warfarin → <b>prednisolone ระยะสั้นหรือฉีด steroid เข้าข้อ</b>",
+   "กิน colchicine ร่วมกับ clarithromycin ท้องเสีย เม็ดเลือดต่ำ → <b>colchicine toxicity</b>",
+   "เริ่ม allopurinol 2 สัปดาห์แล้วข้อบวมอีก → <b>ให้ allopurinol ต่อ รักษา flare</b> และเพิ่ม colchicine ป้องกัน",
+   "ปวดเอวบิด ฟิล์มไม่เห็นนิ่ว CT เห็น ปัสสาวะ pH 5 → <b>uric acid stone</b> ให้ potassium citrate"
+  ]
+ },
+ "SI128|Ro409–412|9": {
+  "interp": "หญิงเพลียและซีด ให้บรรยาย PBS แล้ววินิจฉัย <b>iron deficiency anemia</b> พร้อมวิธียืนยัน จุดท้าทายคือคำบรรยายในเฉลยมี macro-ovalocyte ซึ่ง<b>ขัดกับหัวข้อ IDA</b> ต้องยึดขนาดเซลล์จริง",
+  "why": "เหล็กไม่พอทำให้สร้าง heme ได้น้อย เซลล์ตัวอ่อนจึงแบ่งตัวเพิ่มอีกรอบก่อนที่ hemoglobin จะเต็ม ผลคือเม็ดเลือดแดง<b>เล็กและซีดกลาง (hypochromic microcytic)</b> เซลล์รุ่นใหม่เล็กลงเรื่อย ๆ ทำให้ขนาดปนกัน RDW สูง และเห็น <b>pencil cell</b> ไขกระดูกขาดวัตถุดิบจึงตอบสนองไม่ได้ polychromasia จึงน้อย เกล็ดเลือดมักสูงเล็กน้อย ferritin ต่ำยืนยันเพราะไม่มีภาวะอื่นที่ทำให้คลังเหล็กต่ำ · หัวข้อในไฟล์คือ <b>\"PBS IDA\"</b> แต่เฉลยจดว่า \"Macroovalocyte RBC aniso poikilo · tear drop · normal wbc neutrophil predominant\"",
+  "wrong": [
+   "<b>Megaloblastic anemia</b> ตรงกับคำว่า macro-ovalocyte ที่ผู้จดเขียน — จะถูกถ้าสไลด์เห็นเม็ดเลือดแดงใหญ่กว่า nucleus ของ small lymphocyte ร่วมกับ <b>hypersegmented neutrophil</b> และ MCV 118",
+   "<b>Thalassemia trait</b> เล็กและซีดเหมือนกัน แต่ target cell และ basophilic stippling เด่นกว่า — จะถูกถ้าเป็นคนอายุน้อย <b>MCV 65 RBC count สูง RDW ปกติ</b> ferritin ปกติ",
+   "<b>Myelofibrosis</b> ให้ teardrop cell เด่น แต่ต้องมี NRC และ myeloid ตัวอ่อนร่วม — จะถูกถ้าเป็นชาย 65 ปี <b>ม้ามโตมาก leukoerythroblastic smear</b> และเจาะไขกระดูกไม่ออก",
+   "<b>Anemia of chronic disease</b> ซีดเล็กน้อย เซลล์ปกติหรือเล็กนิดหน่อย — จะถูกถ้าเป็นผู้ป่วย RA ที่กำเริบ <b>ferritin 350 TIBC ต่ำ</b> transferrin saturation ต่ำ และ CRP สูง"
+  ],
+  "trap": "ลอกคำว่า macro-ovalocyte จากโพยลงไปคู่กับ IDA ทำให้คำตอบขัดกันเอง — เทียบเม็ดเลือดแดงกับ <b>nucleus ของ small lymphocyte</b> ก่อน เล็กกว่าเขียน microcytic และเรียกเซลล์ยาวว่า <b>pencil cell</b>",
+  "summary": [
+   "แกน: <b>hypochromic microcytic + pencil cell + polychromasia น้อย</b> = IDA",
+   "วัดขนาด: เทียบ<b>นิวเคลียสของ small lymphocyte (ราว 7–8 µm)</b> · ซีดกลางเกิน 1/3 = hypochromic",
+   "Mentzer index (MCV ÷ RBC): <b>&lt; 13 นึกถึง thalassemia · &gt; 13 นึกถึง IDA</b> ใช้คัดกรองเท่านั้น",
+   "ยืนยัน: <b>ferritin &lt; 30 ng/mL</b> (มีการอักเสบใช้ &lt; 100) · TSAT &lt; 16–20% · TIBC สูง",
+   "หาเหตุทุกราย: <b>ประจำเดือนมาก GI bleeding พยาธิปากขอ</b> ผ่าตัดกระเพาะ และ celiac disease",
+   "ชายหรือหญิงหมดประจำเดือน → <b>EGD + colonoscopy</b> หามะเร็ง",
+   "รักษา: <b>ferrous sulfate วันละเม็ดหรือวันเว้นวัน</b> Hb ขึ้นราว 2 g/dL ใน 3–4 สัปดาห์ กินต่ออีก 3 เดือน"
+  ],
+  "mnemonic": "<b>\"เล็ก–ซีด–ดินสอ = ขาดเหล็ก\"</b> · <b>\"ใหญ่–ไข่–หลายกลีบ = B12/folate\"</b>",
+  "guide": "AGA Clinical Practice Guideline: Gastrointestinal Evaluation of Iron Deficiency Anemia 2020; Harrison's Principles of Internal Medicine 21st ed. (2022)",
+  "opinion": "<b>ไม่เห็นด้วยกับคำว่า macro-ovalocyte ในไฟล์</b> เพราะเป็นลักษณะของ megaloblastic anemia ขัดกับหัวข้อ PBS IDA ที่เขียนเอง ผู้จดน่าจะเห็น pencil cell/elliptocyte แล้วเรียกผิด จึงยึด IDA ความมั่นใจปานกลาง เพราะไฟล์ไม่มีรูปและประวัติ Claude แต่ง · ถ้าสไลด์จริงเซลล์ใหญ่และ neutrophil หลายกลีบ ให้ตอบ megaloblastic anemia",
+  "variants": [
+   "IDA กินเหล็ก 6 สัปดาห์ Hb ไม่ขึ้น กิน omeprazole อยู่ → <b>ดูดซึมไม่ดี</b> ปรับยาหรือให้ IV iron",
+   "ซีด กลืนติด ลิ้นเลี่ยน เล็บช้อน → <b>Plummer-Vinson syndrome</b> มี esophageal web",
+   "ทารก 1 ปี ดื่มนมวัววันละ 1 ลิตร ซีด → <b>IDA จากนมวัว</b> ลดนมและให้เหล็ก",
+   "หญิงตั้งครรภ์ MCV 68 ferritin 80 สามี MCV ต่ำ → <b>ตรวจ Hb typing และยีน alpha ทั้งคู่</b>"
+  ]
+ },
+ "SI128|Ro409–412|10": {
+  "interp": "ส่องอุจจาระสดพบ<b>ตัวอ่อนพยาธิ</b>แทนที่จะเป็นไข่ ถามสามข้อคือบรรยาย วินิจฉัย และรักษา คำตอบคือ rhabditiform larva ของ <b><i>Strongyloides stercoralis</i></b> รักษาด้วย ivermectin",
+  "why": "พยาธิตัวเมียฝังในเยื่อบุลำไส้เล็กและวางไข่ที่<b>ฟักก่อนออกมากับอุจจาระ</b> จึงพบตัวอ่อนในอุจจาระสด ต่างจากพยาธิปากขอที่ออกมาเป็นไข่ ตัวอ่อนระยะ rhabditiform มีช่องปากสั้น หลอดอาหารเป็นกระเปาะ และ <b>genital primordium ใหญ่</b> บางตัวเปลี่ยนเป็น filariform ในลำไส้แล้วไชกลับเข้าตัวเดิม (<b>autoinfection</b>) เชื้อจึงอยู่ได้หลายสิบปี และเพิ่มจำนวนมหาศาลเมื่อได้ steroid จึงต้องรักษาแม้ไม่มีอาการ · ไฟล์เฉลย \"Rhabditiform larva of strongyloides stercorales\", \"Intestinal strongyloides\" และ <b>\"Ivermectin\"</b>",
+  "wrong": [
+   "<b>Hookworm larva</b> หน้าตาคล้ายกันมาก แต่ช่องปากยาวและ genital primordium เล็ก — จะถูกถ้าเป็น<b>อุจจาระที่ทิ้งไว้เกิน 24 ชั่วโมง</b>จนไข่ฟัก และตรวจซ้ำแบบสดพบไข่เปลือกบาง",
+   "<b><i>Enterobius vermicularis</i></b> คันก้นกลางคืนในเด็ก พบไข่แบนด้านเดียว ไม่ใช่ตัวอ่อน — จะถูกถ้าเป็นเด็กอนุบาล ตรวจด้วย <b>Scotch tape ตอนเช้า</b> แล้วเห็นไข่รูปตัว D",
+   "<b><i>Capillaria philippinensis</i></b> ท้องเสียเรื้อรังและ albumin ต่ำ จากกินปลาน้ำจืดดิบ — จะถูกถ้าเห็น<b>ไข่รูปถั่วลิสงมีจุกแบนสองข้าง</b> รักษาด้วย albendazole นาน 10 วัน",
+   "ให้ <b>albendazole เป็นยาหลัก</b> เพราะใช้กับพยาธิตัวกลมอื่นได้ดี แต่หายน้อยกว่าในโรคนี้ — จะถูกถ้าเป็น <b>hookworm หรือ Ascaris</b> หรือหา ivermectin ไม่ได้ (400 mg วันละ 2 ครั้ง 7 วัน)"
+  ],
+  "trap": "เขียนชื่อพยาธิถูกแต่ไม่บอกระยะและเหตุผล — ต้องมีคำว่า <b>rhabditiform larva</b> พร้อมลักษณะสองอย่างคือ <b>short buccal canal, prominent genital primordium</b> และสะกด stercoralis ไม่ใช่ stercorales",
+  "summary": [
+   "แกน: <b>ตัวอ่อนในอุจจาระสด = Strongyloides</b> · ไข่ในอุจจาระสด = hookworm",
+   "Rhabditiform: ยาวราว 250 µm <b>ปากสั้น primordium ใหญ่</b> · filariform: ยาวเรียว ปลายหางเป็นแฉก",
+   "อาการ: ปวดจุกลิ้นปี่ ท้องเสียสลับ eosinophilia และ <b>larva currens</b> (ผื่นเส้นวิ่งเร็ว)",
+   "ตรวจอุจจาระครั้งเดียวพลาดบ่อย ให้<b>ตรวจซ้ำ 3 วัน หรือ agar plate culture หรือ serology</b>",
+   "รักษา: <b>ivermectin 200 µg/kg/วัน 1–2 วัน</b> กินตอนท้องว่าง แล้วตรวจอุจจาระซ้ำใน 2–4 สัปดาห์",
+   "ก่อนให้ steroid/ยากดภูมิในคนพื้นที่ระบาด ให้<b>ตรวจหรือรักษาไปก่อน</b>",
+   "Hyperinfection: ช็อก ปอดอักเสบ <b>gram-negative meningitis</b> → ivermectin ทุกวันจนตรวจไม่พบ ≥ 2 สัปดาห์"
+  ],
+  "mnemonic": "<b>\"ปากสั้น พันธุ์ใหญ่ = Strong\"</b> · <b>\"ก่อน steroid ให้ iver\"</b>",
+  "guide": "Harrison's Principles of Internal Medicine 21st ed. (2022) บท Intestinal Nematode Infections; WHO Guideline on Preventive Chemotherapy for Strongyloidiasis 2024",
+  "opinion": "เห็นด้วยกับไฟล์ทุกข้อ <b>ความมั่นใจสูง</b> แม้<b>ไฟล์ไม่มีรูป</b>จึงบรรยายตามลักษณะมาตรฐาน ตอนสอบเขียนโรคเป็น intestinal strongyloidiasis (ไฟล์เขียนเป็นชื่อเชื้อ) และใส่ขนาด ivermectin ต่อ kg",
+  "variants": [
+   "ได้ prednisolone 60 mg/วัน 3 สัปดาห์ ช็อก เสมหะพบตัวอ่อน → <b>Strongyloides hyperinfection</b> ลด steroid",
+   "เดินเท้าเปล่าชายหาด ผื่นเส้นคดเคี้ยวขยับช้าที่เท้า → <b>cutaneous larva migrans</b>",
+   "ชาวสวนซีด MCV ต่ำ พบไข่เปลือกบางรูปรี → <b>hookworm</b> ให้ albendazole และเหล็ก",
+   "Strongyloides เป็นซ้ำหลัง ivermectin 2 รอบ → <b>ตรวจ HTLV-1</b>"
+  ]
+ },
+ "SI128|Ro409–412|11": {
+  "interp": "หญิงเคยเป็นมะเร็งเต้านมเหนื่อยมากขึ้น ฟิล์มเห็น<b>ทึบที่ทรวงอกซ้ายส่วนล่างขอบบนเว้า</b> ถามบรรยายฟิล์มและวินิจฉัย คำตอบคือ <b>left malignant pleural effusion</b> และต้องบอกว่าจะเจาะตรวจ",
+  "why": "น้ำไหลลงที่ต่ำตามแรงโน้มถ่วง แต่แรงดึงของปอดทำให้น้ำไต่ขึ้นด้านข้างสูงกว่าตรงกลาง จึงเห็นขอบเว้าแบบ <b>meniscus sign</b> และลบมุมชายโครงกับกะบังลม น้ำราว 200 mL จึงเห็นใน PA ในคนที่เคยเป็นมะเร็งเต้านม เซลล์มะเร็งไปเกาะเยื่อหุ้มปอดและ<b>อุดทางระบายน้ำเหลือง</b> น้ำจึงสะสมช้า ๆ และกลับมาซ้ำ แต่ฟิล์มบอกได้แค่ว่ามีน้ำ คำว่า malignant ต้องพิสูจน์ด้วย <b>cytology</b> · ไฟล์เฉลย \"pleural effusion · meniscus sign · opacity at left lower hemithorax\" และ <b>\"left malignant pleural effusion\"</b>",
+  "wrong": [
+   "<b>Left lower lobe pneumonia</b> ทึบที่เดียวกันและลบกะบังลมได้ แต่มี air bronchogram และขอบบนไม่เว้า — จะถูกถ้าเป็นคนไข้สูง เสมหะเขียว 3 วัน <b>เสียง bronchial และ vocal resonance เพิ่ม</b>",
+   "<b>Left lung collapse</b> ทึบทั้งแถบเหมือนกัน แต่ดึง mediastinum เข้าหาข้างที่เป็น — จะถูกถ้าเห็น <b>trachea เบี้ยวไปซ้าย กะบังลมซ้ายยกสูง</b> จากก้อนอุดหลอดลมหลัก",
+   "<b>Heart failure effusion</b> มีน้ำเหมือนกัน แต่มักสองข้างหรือขวามากกว่าและหัวใจโต — จะถูกถ้าเป็นคนนอนราบไม่ได้ ขาบวม <b>Kerley B line, cardiomegaly</b> และ NT-proBNP สูง",
+   "<b>TB pleurisy</b> เป็น exudate ข้างเดียวที่พบบ่อยในไทย — จะถูกถ้าเป็นคนอายุน้อย ไข้ต่ำ ไม่มีประวัติมะเร็ง น้ำเป็น <b>lymphocyte เด่น ADA สูง</b> และชิ้นเนื้อเห็น granuloma"
+  ],
+  "trap": "เขียน \"malignant\" จากฟิล์มอย่างเดียวโดยไม่อ้างหลักฐาน — ให้โยงกับ<b>ประวัติมะเร็งเต้านมหรือเงาเต้านมที่หายไป</b> และถ้าไม่มีประวัติให้ตอบ pleural effusion พร้อม <b>ddx มะเร็ง TB ปอดอักเสบ</b>",
+  "summary": [
+   "แกน: <b>ทึบเนื้อเดียวด้านล่าง + meniscus + มุมชายโครงหาย</b> = pleural effusion",
+   "ปริมาณ: lateral เห็นที่ ~50 mL · <b>PA ~200 mL</b> · ลบกะบังลม ~500 mL",
+   "น้ำมากดัน mediastinum ไปตรงข้าม · <b>น้ำมากแต่ไม่ดัน = หลอดลมอุดร่วมหรือ mediastinum ถูกตรึง</b>",
+   "หาเบาะแสมะเร็งบนฟิล์ม: เงาเต้านมหายข้างหนึ่ง ก้อนปอด <b>กระดูกซี่โครงถูกทำลาย</b> lymphangitic pattern",
+   "เจาะตรวจโดยใช้ ultrasound: <b>protein, LDH, glucose, pH, cell, cytology, ADA/AFB</b>",
+   "Cytology ครั้งแรกบวกราว 60% ลบให้<b>ส่งซ้ำแล้วทำ pleural biopsy/thoracoscopy</b>",
+   "กลับมาซ้ำและปอดขยายได้: <b>talc pleurodesis หรือ indwelling catheter</b> · trapped lung ใช้ catheter"
+  ],
+  "mnemonic": "<b>\"เว้า–ขาว–มุมหาย = น้ำ\"</b> · มะเร็งต้องมี<b>เซลล์ยืนยัน</b>",
+  "guide": "ATS/STS/STR Guideline: Management of Malignant Pleural Effusions 2018; BTS Guideline for Pleural Disease 2023",
+  "opinion": "เห็นด้วยกับไฟล์ <b>ความมั่นใจปานกลาง</b> เพราะ<b>ไฟล์ไม่มีรูปและไม่มีประวัติ</b> ประวัติมะเร็งเต้านมเติมจากข้อสอบปีอื่น ฟิล์มอย่างเดียวฟันธง malignant ไม่ได้ ตอนสอบเขียน effusion ก่อนแล้วต่อเหตุผล",
+  "variants": [
+   "CA breast หอบ BP 80/60 JVP สูง เสียงหัวใจเบา → <b>malignant tamponade</b> pericardiocentesis",
+   "CA breast ปวดหลัง ขาอ่อนแรง 2 วัน → <b>spinal cord compression</b> dexamethasone + MRI",
+   "คนงานแร่ใยหิน เยื่อหุ้มปอดหนาเป็นก้อน น้ำข้างเดียว → <b>mesothelioma</b>",
+   "หญิงก้อนรังไข่ชนิดไม่ร้าย ท้องมาน น้ำปอดขวา → <b>Meigs syndrome</b> ผ่าแล้วหาย"
+  ]
+ },
+ "SI128|Ro409–412|12": {
+  "interp": "ชายวัย 50 มีไข้ เพลีย จ้ำเลือดง่าย สเมียร์มี <b>myeloblast</b> ถามสามข้อคือบรรยาย PBS <b>การส่งตรวจ</b> และวินิจฉัย คำตอบตามเฉลยคือ BM biopsy, flow cytometry และ AML",
+  "why": "ไข้ เพลีย และจ้ำเลือดคือผลของ<b>ไขกระดูกล้มเหลวสามสาย</b> เพราะ blast ครองพื้นที่ สเมียร์ชี้ทางได้ว่าเป็นสาย myeloid เมื่อเห็นเซลล์ใหญ่ มี granule และ <b>Auer rod</b> ซึ่งคือ granule ที่เรียงตัวเป็นแท่ง แต่การรักษาต้องรู้มากกว่าชื่อ จึงส่งสามชั้น คือ bone marrow นับ blast (≥ 20%), flow cytometry พิสูจน์สาย (<b>CD13, CD33, CD117, MPO</b>) และ cytogenetics/molecular แบ่งความเสี่ยง โดยเฉพาะ t(15;17) ที่เปลี่ยนไปใช้ ATRA ทันที · ไฟล์เฉลย <b>\"BM biopsy, flow cytometry · AML\"</b> ไม่มีคำบรรยายสเมียร์",
+  "wrong": [
+   "<b>Acute lymphoblastic leukemia</b> มี blast เหมือนกัน แต่ตัวเล็กกว่า cytoplasm น้อยและไม่มี granule — จะถูกถ้าเป็นเด็กหรือวัยรุ่น ต่อมน้ำเหลืองโต มีก้อน mediastinum <b>flow พบ TdT, CD19 หรือ CD3</b>",
+   "<b>Myelodysplastic syndrome</b> ซีดและเกล็ดเลือดต่ำเหมือนกัน แต่ blast &lt; 20% — จะถูกถ้าเป็นชาย 75 ปี ซีดเรื้อรังหลายเดือน <b>pseudo-Pelger-Huët และ MCV สูง</b> ไขกระดูกมี blast 6%",
+   "<b>ITP</b> จ้ำเลือดเหมือนกัน แต่ผิดปกติสายเดียวและสเมียร์มีเกล็ดเลือดตัวใหญ่ — จะถูกถ้าเป็นหญิง 25 ปี แข็งแรงดี <b>platelet 8,000 แต่ Hb และ WBC ปกติ</b> ไม่มี blast",
+   "<b>ส่งแค่ CBC ซ้ำกับ hemoculture</b> เพราะคิดว่าไข้จากติดเชื้อธรรมดา — จะถูกถ้าสเมียร์เห็น<b>toxic granulation และ band</b> โดยไม่มี blast ในผู้ป่วยที่มีแหล่งติดเชื้อชัด"
+  ],
+  "trap": "ตอบ bone marrow อย่างเดียวได้ครึ่งเดียว เฉลยต้องการ <b>flow cytometry คู่กัน</b> — และเห็น blast มีไข้ให้เขียนต่อทันทีว่าส่ง <b>coagulogram/fibrinogen หา APL</b> กับให้ยาปฏิชีวนะถ้า neutrophil ต่ำ",
+  "summary": [
+   "แกน: <b>myeloblast ± Auer rod + ซีด + เกล็ดเลือดต่ำ</b> = AML · ไข้จาก neutrophil ต่ำ",
+   "บรรยาย: blast ใหญ่ N:C สูง chromatin ละเอียด <b>nucleoli ชัด cytoplasm ฟ้ามี granule</b>",
+   "ส่งวินิจฉัย: <b>BM aspirate + biopsy, flow, cytogenetics, FLT3/NPM1</b>",
+   "WHO 2022 และ ICC 2022: มี <b>defining genetic abnormality</b> วินิจฉัยได้แม้ blast &lt; 20%",
+   "ส่งประเมินฉุกเฉิน: PT, aPTT, fibrinogen · <b>uric acid, K, PO₄, Ca, Cr</b> · hemoculture",
+   "Febrile neutropenia (ANC &lt; 500): <b>piperacillin-tazobactam หรือ cefepime ภายใน 1 ชั่วโมง</b>",
+   "รักษา: <b>7+3 (cytarabine + anthracycline)</b> · สูงอายุใช้ azacitidine + venetoclax · APL ใช้ ATRA + arsenic"
+  ],
+  "mnemonic": "<b>\"ไขกระดูก–โฟลว์–ยีน\"</b> สามชั้น · <b>Auer = myeloid</b>",
+  "guide": "WHO Classification of Haematolymphoid Tumours 5th ed. (2022); ELN Recommendations for AML in Adults 2022",
+  "opinion": "เห็นด้วยกับไฟล์ <b>ความมั่นใจปานกลางถึงสูง</b> เพราะ<b>ไฟล์ไม่มีรูป</b> จะเรียก AML ได้มั่นใจเมื่อเห็น Auer rod หรือ granule ไม่เห็นให้เขียน acute leukemia แล้วให้ flow ตัดสิน · อายุและอาการ Claude แต่ง",
+  "variants": [
+   "AML เหงือกบวม ผื่นนูน WBC 90,000 → <b>AML ชนิด monocytic</b> ระวัง leukostasis",
+   "APL ได้ ATRA 5 วัน ไข้ หอบ น้ำท่วมปอด → <b>differentiation syndrome</b> ให้ dexamethasone ทันที",
+   "เคยได้เคมีมะเร็งเต้านม 5 ปีก่อน ตอนนี้ blast 40% → <b>therapy-related AML</b>",
+   "AML ก่อนให้เคมี WBC 80,000 → <b>hydration + allopurinol/rasburicase</b> กัน tumor lysis"
+  ]
+ },
+ "SI128|Ro409–412|13": {
+  "interp": "ภาพกล้องจุลทรรศน์เห็น<b>ไข่รูปรีเกาะแน่นด้านหนึ่งของเส้นผม</b> มีฝาที่ปลาย = nit ของเหา ถามสามข้อคือบรรยาย โรคกับชื่อเชื้อ และการติดต่อ คะแนนอยู่ที่ชื่อ <b><i>Pediculus humanus capitis</i></b>",
+  "why": "เหาตัวเมียวางไข่ชิดหนังศีรษะเพราะต้องการความอุ่น แล้วหลั่ง<b>กาวหุ้มรอบเส้นผม</b> ในภาพจึงเห็นปลอกสีน้ำตาลโอบเส้นผมที่ฐานไข่ ส่วนปลายบนมี <b>operculum</b> เป็นแถวปุ่มเล็กซึ่งเป็นรูหายใจของตัวอ่อน ภายในทึบเพราะยังมีตัวอ่อนอยู่ จึงเป็นไข่ที่ยังไม่ฟัก อาการคันมาจากการแพ้น้ำลายเหา ใช้เวลา 2–6 สัปดาห์ในครั้งแรก เหาคลานได้อย่างเดียว จึงติดเมื่อ<b>ศีรษะแตะกัน</b> · ไฟล์เฉลย \"Louse nest · Pediculosis · Pediculus humanus · <b>head to head contact หวี หมวก</b>\" ซึ่ง louse nest ที่ถูกคือ nit",
+  "wrong": [
+   "<b>รังแคหรือ hair cast</b> เป็นสีขาวติดเส้นผมเหมือนกัน แต่รูดเลื่อนได้และไม่มีฝา — จะถูกถ้าภาพเห็น<b>ปลอก keratin หุ้มรอบเส้นผมทุกด้าน</b> เลื่อนไปมาง่าย และไม่พบเหาตัวเป็น",
+   "<b>Tinea capitis</b> เด็กคันศีรษะเหมือนกัน แต่มีผมร่วงเป็นหย่อมและขุย — จะถูกถ้าดูเส้นผมด้วย KOH แล้วเห็น<b>สปอร์เรียงในหรือรอบเส้นผม</b> ต้องกิน griseofulvin หรือ terbinafine",
+   "<b>Piedra</b> เป็นก้อนแข็งเกาะเส้นผมจากเชื้อรา ไม่มีเปลือกไข่ — จะถูกถ้าเห็น<b>ปุ่มดำหรือขาวเนื้อแน่น</b>ที่บีบด้วย KOH แล้วเป็นสายราและสปอร์ ไม่มีตัวอ่อนข้างใน",
+   "<b><i>Phthirus pubis</i></b> วางไข่แบบเดียวกัน แต่ชอบขนหยาบ — จะถูกถ้าพบไข่ที่<b>ขนหัวหน่าวหรือขนตา</b> ตัวเหากว้างสั้นคล้ายปู และต้องซักประวัติคู่นอนกับตรวจโรคติดต่อทางเพศ"
+  ],
+  "trap": "ลอกคำว่า louse nest หรือเขียนแค่ Pediculus humanus — ให้ใช้คำ <b>nit (louse egg)</b> และเติม <b>capitis</b> เพราะ P. humanus corporis คือเหาตัวซึ่งอยู่ตามเสื้อผ้าและนำ epidemic typhus",
+  "summary": [
+   "แกน: <b>ไข่รูปรี + operculum + ปลอกกาวหุ้มเส้นผม</b> = nit → pediculosis capitis",
+   "บรรยายครบ: รูปร่าง สี <b>ด้านที่เกาะ ฝาปิด สิ่งที่อยู่ข้างใน</b> และเส้นผมที่เกาะ",
+   "ยังมีเหาจริงต้องเห็น<b>ตัวเป็นที่เคลื่อนไหว</b> · nit ห่างหนังศีรษะเกิน 1 cm มักเป็นไข่เก่า",
+   "วงจร: ไข่ฟัก <b>7–10 วัน</b> · ตัวเต็มวัยอยู่บนหัวราว 30 วัน นอกหัวตายใน 1–2 วัน",
+   "ติดต่อ: <b>ศีรษะชนกันเป็นหลัก</b> รองลงมาคือหวี หมวก หมอน ผ้าเช็ดตัว · เหากระโดดหรือบินไม่ได้",
+   "รักษา: <b>1% permethrin 10 นาทีบนผมหมาด ซ้ำวันที่ 9</b> และใช้หวีเสนียด · ดื้อยาใช้ ivermectin",
+   "ตรวจทั้งบ้าน ซักของใช้ด้วยน้ำร้อน และ<b>ไม่ต้องให้เด็กหยุดเรียน</b> เริ่มรักษาแล้วกลับไปได้เลย"
+  ],
+  "mnemonic": "<b>\"ไข่มีฝา กาวติดผม = nit\"</b> · รูดไม่ออกคือไข่เหา <b>รูดออกคือรังแค</b>",
+  "guide": "AAP Clinical Report: Head Lice 2022; Fitzpatrick's Dermatology 9th ed. (2019)",
+  "opinion": "เห็นด้วยกับโรคและการติดต่อ <b>ความมั่นใจสูง</b> เพราะรูปเห็นฝาและปลอกกาวชัด แต่คำว่า Louse nest ในไฟล์ควรเป็น <b>nit</b> และชื่อเชื้อควรเติม capitis (เขียน Pediculus humanus ก็ตอบได้)",
+  "variants": [
+   "คันมากตอนกลางคืน ตุ่มที่ง่ามนิ้ว ข้อมือ คนในบ้านเป็นด้วย → <b>scabies</b> 5% permethrin ทั้งตัว",
+   "คนไร้บ้าน คันลำตัว พบเหาในตะเข็บเสื้อ → <b>pediculosis corporis</b> ซักเสื้อผ้าน้ำร้อน",
+   "คันศีรษะจนเป็นแผลหนองสะเก็ดเหลือง ต่อมหลังหูโต → <b>secondary impetigo</b>",
+   "ใช้ permethrin ครบ 2 รอบยังเห็นตัวเป็น → <b>เปลี่ยนเป็น oral ivermectin</b>"
+  ]
+ }
+}

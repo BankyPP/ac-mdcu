@@ -1,0 +1,205 @@
+{
+ "SI128|Ro405–408|13": {
+  "interp": "ผู้ป่วยเหนื่อยเพลียกับ peripheral blood smear ที่มี blast เต็มสนาม = <b>acute leukemia</b> ถามสองข้อคือบรรยายสเมียร์กับวินิจฉัย คะแนนอยู่ที่<b>บรรยาย RBC, WBC, platelet ครบสามสาย</b>ก่อนสรุปชื่อโรค",
+  "why": "ในสเมียร์ปกติจะไม่พบ blast เลย เมื่อ clone ในไขกระดูกหยุดเจริญที่ระยะ blast เซลล์ตัวอ่อนจึงล้นออกมาในเลือดและ<b>เบียดการสร้างเซลล์ปกติ</b> ทำให้ซีดแบบ normochromic normocytic (จึงเหนื่อย) และ<b>เกล็ดเลือดต่ำ</b> ไปพร้อมกัน ลักษณะ blast คือเซลล์ใหญ่ N:C ratio สูง chromatin ละเอียด เห็น nucleoli ถ้ามี <b>Auer rod</b> ถือว่าเป็นสาย myeloid แน่ แต่ถ้าไม่เห็นจะแยก AML กับ ALL ด้วยตาไม่ได้ ต้องใช้ bone marrow (blast ≥ 20%) กับ flow cytometry · ไฟล์เขียนแค่ <b>\"Acute leukemia\"</b> ไม่ระบุชนิดและไม่มีคำบรรยายสเมียร์",
+  "wrong": [
+   "<b>Chronic myeloid leukemia</b> เม็ดเลือดขาวสูงมากเหมือนกัน แต่เห็นครบทุกระยะตั้งแต่ myelocyte ถึง neutrophil และเกล็ดเลือดมักปกติหรือสูง — จะถูกถ้าเป็นชาย 45 ปี ม้ามโตถึงสะดือ WBC 180,000 <b>basophil เพิ่ม และ blast น้อยกว่า 10%</b>",
+   "<b>Leukemoid reaction</b> คือ neutrophil สูงจากการติดเชื้อหนัก เห็น band, toxic granule และ Döhle body ไม่ใช่ blast — จะถูกถ้าเป็นผู้ป่วยปอดอักเสบรุนแรง WBC 55,000 <b>LAP score สูง</b> และกลับเป็นปกติเมื่อหายติดเชื้อ",
+   "<b>Aplastic anemia</b> ซีด ติดเชื้อ เลือดออกได้เหมือนกัน แต่สเมียร์โล่งและไม่มีเซลล์ผิดปกติ — จะถูกถ้าเป็นหญิง 25 ปี <b>pancytopenia ไม่มี blast</b> reticulocyte ต่ำ และไขกระดูกมีแต่ไขมัน",
+   "<b>Chronic lymphocytic leukemia</b> มี smudge cell คล้าย ALL แต่ lymphocyte ตัวเล็ก chromatin เป็นก้อน ไม่มี nucleoli — จะถูกถ้าเป็นชาย 70 ปี ไม่มีอาการ ต่อมน้ำเหลืองโต <b>mature lymphocyte เกิน 5,000/µL นานกว่า 3 เดือน</b>"
+  ],
+  "trap": "มักเขียนชื่อโรคทันทีโดยไม่บรรยาย หรือฟันธงว่า AML ทั้งที่ไม่เห็นหลักฐาน — ให้มองหา <b>Auer rod และ granule</b> ก่อน ไม่เห็นให้ตอบ <b>acute leukemia</b> แล้วเขียนว่าแยกชนิดด้วย flow cytometry",
+  "summary": [
+   "แกน: <b>blast เด่น + ซีด + เกล็ดเลือดต่ำ</b> = acute leukemia · neutrophil ตัวแก่มักลดด้วย จึงมีไข้ติดเชื้อ",
+   "บรรยายเรียง RBC (ขนาด สี รูปร่าง) → WBC (จำนวน ชนิดเด่น) → <b>platelet ต่อ oil field</b>",
+   "Myeloblast: ใหญ่ cytoplasm มากกว่า nucleoli ชัด ± granule และ <b>Auer rod</b>",
+   "Lymphoblast: เล็กกว่า cytoplasm น้อยมาก nucleoli ไม่ชัด <b>± smudge cell</b> พบบ่อยในเด็ก",
+   "APL: promyelocyte granule แน่น มี faggot cell และ DIC → <b>เริ่ม ATRA ทันทีที่สงสัย</b>",
+   "ยืนยัน: <b>bone marrow blast ≥ 20%</b> + flow cytometry + cytogenetics/molecular",
+   "ตรวจพร้อมกัน: coagulogram, fibrinogen, <b>uric acid, K, phosphate, Ca, Cr</b> หา DIC และ tumor lysis"
+  ],
+  "mnemonic": "<b>\"Blast เบียด 3 สาย\"</b>: ซีด ติดเชื้อ เลือดออก · เห็น <b>Auer = AML</b>",
+  "guide": "WHO Classification of Haematolymphoid Tumours 5th ed. (2022); Harrison's Principles of Internal Medicine 21st ed. (2022)",
+  "opinion": "เห็นด้วยกับไฟล์ว่าเป็น acute leukemia <b>ความมั่นใจสูง</b> แต่<b>มั่นใจต่ำเรื่องชนิด</b> เพราะไฟล์ไม่มีรูปและไม่มีคำบรรยาย ส่วนบรรยายเติมจาก Key PBS ตอนสอบเห็น Auer rod ค่อยเขียน AML",
+  "variants": [
+   "สเมียร์เห็น promyelocyte มี Auer rod เป็นมัด PT ยาว fibrinogen ต่ำ → <b>APL ให้ ATRA ทันที</b>",
+   "เด็ก 5 ปี ซีด ปวดกระดูก blast ตัวเล็ก cytoplasm น้อย → <b>acute lymphoblastic leukemia</b>",
+   "AML ที่ WBC 150,000 ซึมและหอบ → <b>leukostasis</b> ให้ hydroxyurea/leukapheresis และเริ่มเคมีบำบัดเร็ว",
+   "หลังให้เคมีบำบัด 24 ชั่วโมง K 6.5 uric acid 14 ปัสสาวะน้อย → <b>tumor lysis syndrome</b>"
+  ]
+ },
+ "SI128|Ro405–408|14": {
+  "interp": "ผลน้ำในท้องของผู้ป่วย alcoholic cirrhosis ที่มีไข้ปวดท้อง ถามสองข้อคือ <b>คำนวณ SAAG พร้อมแปลผล</b> และวินิจฉัย คะแนนอยู่ที่แสดงวิธีลบ และ<b>คิด absolute PMN</b> ให้เห็นเป็นตัวเลข",
+  "why": "SAAG สะท้อนแรงดันใน portal vein เพราะแรงดันสูงดันน้ำออกมาโดย albumin ไม่ตามมา คิดได้ 2.6 − 0.8 = <b>1.8 g/dL (≥ 1.1)</b> จึงเป็น portal hypertension ส่วน total protein 1.2 (&lt; 2.5) บอกว่า sinusoid ของตับแข็งรั่ว protein ได้น้อย ต่างจาก cardiac ascites ที่ protein สูง น้ำที่ protein ต่ำมี complement น้อยจึงติดเชื้อง่าย เชื้อจากลำไส้ผ่านเข้ากระแสเลือดมาโตในน้ำนี้ PMN = 800 × 0.75 = <b>600 cells/mm³ (≥ 250)</b> พอวินิจฉัย <b>SBP</b> ได้แม้ Gram stain ไม่เห็นเชื้อ · ตรงกับไฟล์ <b>\"Wide SAAG, low protein\"</b> และ \"SBP\"",
+  "wrong": [
+   "<b>Secondary bacterial peritonitis</b> PMN สูงเหมือนกันแต่มักพบหลายเชื้อ glucose &lt; 50 LDH เกิน ULN ของ serum — จะถูกถ้าเป็นผู้ป่วยตับแข็งท้องแข็ง PMN 8,000 Gram stain เห็น<b>เชื้อหลายชนิด</b> และ CT พบลำไส้ทะลุ",
+   "<b>TB peritonitis</b> มีไข้ปวดท้องได้ แต่ SAAG ต่ำกว่า 1.1 protein สูง และ lymphocyte เด่น — จะถูกถ้าเป็นคนไม่มีโรคตับ ท้องโตหลายสัปดาห์ น้ำหนักลด <b>ascitic ADA สูง</b>",
+   "<b>Cardiac ascites</b> SAAG สูงเหมือนกัน แต่ ascitic protein ≥ 2.5 เพราะ sinusoid ยังปกติ — จะถูกถ้าเป็นผู้ป่วยขาบวม JVP สูง ตับโตกดเจ็บ และ <b>BNP สูงมาก</b> โดย PMN ต่ำ",
+   "ตอบแค่ <b>cirrhotic ascites ไม่ติดเชื้อ</b> เพราะ Gram stain ลบ ทั้งที่ Gram stain ใน SBP ไวต่ำมาก — จะถูกถ้าเป็นผู้ป่วยท้องโตเรื้อรัง ไม่มีไข้ และ <b>PMN ต่ำกว่า 250</b>"
+  ],
+  "trap": "พลาดที่สลับตัวลบ ใช้ total protein แทน albumin หรือเอา WBC รวม 800 ไปเทียบ 250 โดยไม่คูณ % PMN — ให้เขียน <b>serum ลบ ascites</b> และ <b>WBC × %PMN</b> เป็นสองบรรทัดแยกกัน",
+  "summary": [
+   "แกน: <b>SAAG = serum albumin − ascitic albumin</b> เจาะวันเดียวกัน",
+   "SAAG ≥ 1.1 + protein &lt; 2.5 = <b>cirrhosis</b> · protein ≥ 2.5 = cardiac หรือ early Budd-Chiari",
+   "SAAG &lt; 1.1 = <b>เยื่อบุช่องท้องผิดปกติ</b> (TB, carcinomatosis), pancreatic ascites หรือ nephrotic syndrome ซึ่ง protein ต่ำ",
+   "<b>PMN ≥ 250/mm³ = SBP</b> เริ่มยาทันที ไม่รอผลเพาะเชื้อ · ใส่น้ำใน hemoculture bottle ข้างเตียง",
+   "รักษา: <b>cefotaxime หรือ ceftriaxone</b> 5–7 วัน ปรับตามเชื้อดื้อยาในโรงพยาบาล",
+   "<b>IV albumin 1.5 g/kg วันที่ 1 และ 1 g/kg วันที่ 3</b> ลด hepatorenal syndrome",
+   "หายแล้วให้ secondary prophylaxis (norfloxacin หรือ TMP-SMX) และ<b>ประเมินปลูกถ่ายตับ</b>"
+  ],
+  "mnemonic": "<b>\"1.1 ประตูตับ · 2.5 หัวใจ · 250 ติดเชื้อ\"</b>",
+  "guide": "AASLD Practice Guidance: Ascites, SBP and Hepatorenal Syndrome 2021; EASL Decompensated Cirrhosis 2018",
+  "opinion": "เห็นด้วยกับไฟล์ทั้ง wide SAAG, low protein และ SBP <b>ความมั่นใจสูง</b> แต่ไฟล์ไม่ให้ตัวเลข <b>ค่าแลปและประวัติ Claude แต่งเอง</b> ข้อสอบจริงตัวเลขอาจต่าง ให้ยึดวิธีคำนวณและเกณฑ์ 250",
+  "variants": [
+   "รักษา SBP 48 ชั่วโมง PMN ลดไม่ถึง 25% → <b>สงสัยเชื้อดื้อยาหรือ secondary peritonitis</b> เปลี่ยนยาและทำ CT",
+   "ตับแข็ง อาเจียนเป็นเลือด ยังไม่ติดเชื้อ → <b>ceftriaxone 1 g/วัน ป้องกัน</b> ไม่เกิน 7 วัน",
+   "PMN 100 แต่เพาะเชื้อขึ้น E. coli และไม่มีอาการ → <b>bacterascites</b> เจาะซ้ำ",
+   "SBP แล้ว Cr ขึ้นจาก 0.9 เป็น 2.4 ไม่ดีขึ้นหลังให้ albumin → <b>HRS-AKI</b> ให้ terlipressin + albumin"
+  ]
+ },
+ "SI128|Ro405–408|15": {
+  "interp": "ผู้ป่วยใส่เครื่องช่วยหายใจเกิด VAP แล้วย้อม tracheal aspirate พบ <b>gram-negative coccobacilli</b> ถามสองข้อคือบรรยายภาพและชื่อเชื้อหนึ่งชนิด โดยย้ำให้<b>สะกดชื่อให้ถูกต้อง</b>",
+  "why": "ก่อนแปลเชื้อต้องบอกว่าเสมหะมาจากหลอดลมจริง คือ <b>PMN &gt; 25 และ squamous cell &lt; 10 ต่อ low-power field</b> จึงเชื่อได้ว่าเชื้อที่เห็นไม่ใช่เชื้อในปาก เชื้อติดสีแดงรูปป้อมสั้นมักอยู่เป็นคู่เรียกว่า coccobacilli ในบริบท ICU ของไทยตรงกับ <b><i>Acinetobacter baumannii</i></b> ที่สุด เพราะเชื้อนี้ทนแห้ง อยู่บนเครื่องมือและมือบุคลากรได้นาน สร้าง biofilm บนท่อช่วยหายใจ และมักดื้อ carbapenem · ไฟล์เขียน <b>\"Adequate sputum, Numerous PMN, Numerous gram-negative coccobacilli\"</b> และกำกับว่าต้องสะกดชื่อเชื้อให้ถูก",
+  "wrong": [
+   "<b><i>Pseudomonas aeruginosa</i></b> ก่อ VAP บ่อยเหมือนกัน แต่ภาพเป็นแท่งเรียวยาว ไม่ใช่รูปป้อม — จะถูกถ้าเป็น VAP ใน bronchiectasis ที่เห็น <b>slender gram-negative rod</b> เสมหะเขียว และ oxidase บวก",
+   "<b><i>Klebsiella pneumoniae</i></b> เป็นแท่งอ้วนสั้นขนาดใหญ่ มี capsule ใสล้อมรอบ — จะถูกถ้าเป็นชายดื่มสุรา ปอดอักเสบกลีบบน เสมหะเหนียวสีแดง เห็น <b>gram-negative rod มีวงใสรอบตัว</b>",
+   "<b><i>Haemophilus influenzae</i></b> เป็น coccobacilli สีแดงเหมือนกันทุกอย่างบนสไลด์ ต่างที่บริบท — จะถูกถ้าเป็นผู้ป่วย <b>COPD มาจากบ้าน</b> ปอดอักเสบชุมชน หรือ VAP ใน 4 วันแรกที่ยังไม่เคยได้ยา",
+   "<b><i>Staphylococcus aureus</i></b> เป็นสาเหตุ VAP อันดับต้น แต่ติดสีม่วงและเกาะเป็นพวงองุ่น — จะถูกถ้าเป็นผู้ป่วยบาดเจ็บศีรษะใส่ท่อ ภาพเห็น <b>gram-positive cocci in clusters</b>"
+  ],
+  "trap": "เสียคะแนนเพราะข้ามคำว่า <b>adequate sputum</b> หรือสะกดชื่อผิด — จำว่า baumannii มี <b>n สองตัวและ i สองตัว</b> ชื่อสกุลขึ้นต้นตัวใหญ่ ชื่อชนิดตัวเล็ก และขีดเส้นใต้เมื่อเขียนด้วยมือ",
+  "summary": [
+   "แกน: บรรยาย 3 ชั้น <b>คุณภาพเสมหะ → PMN → การติดสีและรูปร่างเชื้อ</b>",
+   "เสมหะใช้ได้: <b>PMN &gt; 25 และ epithelial cell &lt; 10 ต่อ LPF</b> ไม่ผ่านให้เก็บใหม่ ไม่แปลเชื้อ",
+   "VAP = ปอดอักเสบที่เกิด<b>หลังใส่ท่อช่วยหายใจ ≥ 48 ชั่วโมง</b> ร่วมกับ infiltrate ใหม่ ไข้ เสมหะหนอง",
+   "Coccobacilli = <b>Acinetobacter</b> · rod เรียว = Pseudomonas · rod อ้วนมี capsule = Klebsiella",
+   "เชื้อดื้อ carbapenem (CRAB): ใช้ <b>sulbactam ขนาดสูงเป็นแกน</b> ร่วมกับ colistin/polymyxin หรือยาอื่นตามความไว",
+   "รักษา VAP ทั่วไปประมาณ <b>7 วัน</b> แล้วปรับยาให้แคบลงตามผลเพาะเชื้อ",
+   "ป้องกัน: <b>หัวสูง 30–45 องศา</b> ลดยานอนหลับทุกวัน ดูแลปาก ล้างมือ และถอดท่อให้เร็ว"
+  ],
+  "mnemonic": "<b>\"ป้อม-แดง-ใน ICU = Acinetobacter\"</b> · บาว-<b>man-nii</b> n คู่ i คู่",
+  "guide": "IDSA/ATS Guidelines for HAP/VAP 2016; IDSA Guidance on Antimicrobial-Resistant Gram-Negative Infections 2024",
+  "opinion": "เห็นด้วยกับไฟล์ <b>ความมั่นใจสูง</b>ในบริบท VAP ของไทย แม้<b>ไฟล์ไม่มีรูป</b>จึงบรรยายตามคำตอบผู้จด ตอนสอบเขียนชื่อเต็มไม่ย่อ A. baumannii เพราะข้อนี้ให้คะแนนการสะกด",
+  "variants": [
+   "เพาะเชื้อได้ Acinetobacter แต่ไม่มีไข้ ฟิล์มปอดใส → <b>colonization</b> ไม่ต้องให้ยาฆ่าเชื้อ",
+   "ผู้ป่วยได้ colistin แล้ว Cr ขึ้นเป็น 2 เท่า → <b>colistin nephrotoxicity</b> ปรับขนาดหรือเปลี่ยนยา",
+   "เสมหะ epithelial cell 30/LPF เชื้อหลายแบบปนกัน → <b>น้ำลายปน เก็บใหม่</b>",
+   "พบเชื้อดื้อยาในผู้ป่วย 3 เตียงติดกัน → <b>contact precautions</b> และทำความสะอาดเครื่องมือ"
+  ]
+ },
+ "SI128|Ro405–408|17": {
+  "interp": "ผื่นแดงขอบชัดมีขุยที่<b>รักแร้ซ้าย</b> ถามสองข้อคือบรรยายผื่น และเลือกตรวจข้างเตียงพร้อมสิ่งที่คาดว่าจะเห็น คะแนนอยู่ที่ใช้ศัพท์ผิวหนังให้ครบ แล้วต่อด้วย <b>KOH examination</b>",
+  "why": "ผื่นแดงมีขุยในซอกพับมีสาเหตุหลายอย่างที่หน้าตาใกล้กัน แต่รักษาตรงข้ามกัน เช่น เชื้อราแย่ลงเมื่อทา steroid ส่วน inverse psoriasis กลับดีขึ้น การตรวจที่ตัดสินได้ใน 5 นาทีคือ <b>ขูดขุยที่ขอบผื่นหยด KOH 10–20%</b> ซึ่งละลาย keratin จนเห็นสายรา ถ้าเห็น <b>septate branching hyphae</b> คือ dermatophyte ถ้าเห็น <b>pseudohyphae กับ budding yeast</b> คือ Candida ต้องขูดที่ขอบเพราะเชื้ออยู่ตรงที่กำลังลาม · ไฟล์เขียน <b>\"Well-defined erythematous plaque with scaly on-top at left axilla area\"</b> และ \"KOH exa\"",
+  "wrong": [
+   "<b>Candidal intertrigo</b> แดงสด เปียกแฉะ มีตุ่มหนองบริวารรอบผื่น ขุยน้อย — จะถูกถ้าเป็นหญิงอ้วนเบาหวาน ผื่นใต้ราวนมสองข้าง มี <b>satellite pustule</b> และ KOH เห็น pseudohyphae",
+   "<b>Erythrasma</b> เป็นปื้นน้ำตาลแดงเรียบ ขุยละเอียด ไม่ค่อยคัน KOH ลบ เพราะเป็นแบคทีเรีย — จะถูกถ้าส่อง <b>Wood's lamp แล้วเรืองแสง coral-red</b> รักษาด้วย clindamycin หรือ erythromycin",
+   "<b>Inverse psoriasis</b> แดงขอบชัดมันวาว แทบไม่มีขุยในซอกพับและมักเป็นสองข้าง — จะถูกถ้าเป็นผู้ป่วยที่มี<b>เล็บบุ๋มและผื่นหนาที่ศอกเข่า</b>ร่วมด้วย และ KOH ให้ผลลบ",
+   "<b>Contact dermatitis</b> จากโรลออนมีตุ่มแดงหรือตุ่มน้ำ คันมาก ขอบตามบริเวณที่สัมผัส — จะถูกถ้าเป็นคนเพิ่ง<b>เปลี่ยนยาระงับกลิ่นกาย</b> 3 วัน เป็นสองข้างเท่ากัน และหายเมื่อหยุดใช้"
+  ],
+  "trap": "มักบรรยายแค่ \"ผื่นแดงที่รักแร้\" หรือตอบ KOH แล้วไม่บอกว่าจะเห็นอะไร — ให้เรียง <b>ขอบ สี ชนิดผื่น ขุย ตำแหน่ง</b> แล้วต่อว่าขูดจาก<b>ขอบผื่น</b> และเขียนผลของราแต่ละชนิด",
+  "summary": [
+   "แกน: ผื่นแดงมีขุยขอบชัดในซอกพับ → <b>ขูดขอบผื่นทำ KOH ก่อนให้ยา</b> และอย่าเริ่ม steroid เดา",
+   "สูตรบรรยาย: <b>จำนวน + ขอบ + สี + primary lesion + secondary change + ตำแหน่ง</b>",
+   "Plaque = นูนกว้างกว่า 1 cm · patch = แบนกว้างกว่า 1 cm · <b>scale = ขุยจากชั้น keratin</b>",
+   "Tinea: ขอบนูนมีขุย <b>ตรงกลางจางลง</b> KOH เห็น long branching septate hyphae",
+   "Candida: แดงสด satellite pustule KOH เห็น <b>pseudohyphae + budding yeast</b> · erythrasma ใช้ Wood's lamp",
+   "รักษา tinea เฉพาะที่: terbinafine หรือ azole ทา 2–4 สัปดาห์ <b>ทาเลยขอบผื่นประมาณ 2 cm</b>",
+   "ให้ยากิน (terbinafine, itraconazole) เมื่อ<b>ผื่นกว้าง เป็นที่ผมหรือเล็บ หรือภูมิคุ้มกันต่ำ</b>"
+  ],
+  "mnemonic": "<b>\"ขูดขอบ หยด KOH\"</b> — ยาว-มีผนังกั้น = กลาก · ไส้กรอก+ยีสต์ = <b>Candida</b>",
+  "guide": "Fitzpatrick's Dermatology 9th ed. (2019) บท Superficial Fungal Infections; Harrison's Principles of Internal Medicine 21st ed. (2022)",
+  "opinion": "เห็นด้วยกับผู้จดเรื่องบรรยายและ KOH <b>ความมั่นใจปานกลาง</b> เพราะ<b>ไฟล์ไม่มีรูปและช่องคำถามว่าง</b> Claude จึงเรียบเรียงโจทย์จากคำตอบ ตอนสอบถ้าถูกถามโรคให้ตอบ tinea corporis นำแล้วตามด้วย Candida",
+  "variants": [
+   "ผื่นวงทา steroid มา 1 เดือน ขอบจาง ลามกว้าง คันมาก → <b>tinea incognito</b> หยุด steroid แล้วทำ KOH",
+   "เด็กผมร่วงเป็นหย่อม มีขุยและจุดดำ → <b>tinea capitis</b> ต้องกินยา ไม่ใช่ทา",
+   "ปื้นขาวมีขุยละเอียดที่หลัง KOH เห็นเส้นสั้นกับกลุ่มยีสต์ → <b>pityriasis versicolor</b>",
+   "รักแร้ดำหนาเหมือนกำมะหยี่ในคนอ้วน → <b>acanthosis nigricans</b> ตรวจน้ำตาล"
+  ]
+ },
+ "SI128|Ro405–408|18": {
+  "interp": "EKG 12 lead ที่ ST ยกใน II, III, aVF ร่วมกับหลักฐานของผนังหลังและ PR ยาว ถามให้<b>อ่าน EKG</b> แล้ววินิจฉัย คำตอบเต็มมีสามส่วนคือ <b>inferior + posterior STEMI + 1st-degree AV block</b>",
+  "why": "Lead II, III, aVF มองผนังล่างของหัวใจซึ่ง <b>RCA</b> เลี้ยงเป็นส่วนใหญ่ เมื่อหลอดเลือดอุดตันสนิท ST จึงยกใน lead กลุ่มนี้และกดลงใน I, aVL ซึ่งอยู่ตรงข้าม RCA มักให้แขนง posterior descending ด้วย ผนังหลังไม่มี lead มองตรง จึงเห็นเป็นภาพกลับหัวใน <b>V1–V3 คือ ST กดลงและ R สูงกว้าง</b> RCA ยังเลี้ยง AV node ราว 90% ขาดเลือดร่วมกับ vagal tone สูงทำให้ <b>PR &gt; 200 ms</b> · ไฟล์เขียน \"Sinus rhythm rate 90 bpm, ST elevation in lead II, III, aVF\" และ <b>\"Acute inferoposterior wall STEMI with 1st degree AV block\"</b>",
+  "wrong": [
+   "<b>Acute pericarditis</b> ST ยกหลาย lead แบบเว้าขึ้น PR กดลง และไม่มี reciprocal นอกจาก aVR — จะถูกถ้าเป็นชาย 28 ปี หลังเป็นหวัด เจ็บอกแปลบ<b>ดีขึ้นเมื่อโน้มตัวไปหน้า</b> มี friction rub",
+   "<b>Anterior NSTEMI</b> เพราะเห็น ST กดลงใน V1–V3 ทั้งที่เป็นภาพกลับของผนังหลัง — จะถูกถ้า ST กดลงใน V1–V4 ร่วมกับ T หัวกลับ โดย <b>V7–V9 ไม่มี ST ยก</b> และ inferior lead ปกติ",
+   "<b>Second-degree AV block, Mobitz I</b> พบใน inferior MI ได้บ่อย แต่ PR ต้องยาวขึ้นเรื่อย ๆ แล้ว QRS หาย — จะถูกถ้าเห็น <b>P ที่ไม่มี QRS ตามเป็นรอบ</b> ไม่ใช่ PR ยาวคงที่ทุกจังหวะ",
+   "<b>Inferior STEMI อย่างเดียว</b> ตกผนังหลังและ AV block ทำให้ได้คะแนนไม่ครบ — จะถูกถ้า ST ยกเฉพาะ II, III, aVF โดย <b>V1–V3 เรียบปกติ</b> และ PR อยู่ในช่วง 120–200 ms"
+  ],
+  "trap": "เห็น ST ยกแล้วหยุดอ่าน จึงลืมวัด PR และลืมดู V1–V3 — บังคับตัวเองอ่าน <b>rate, rhythm, axis, PR, QRS แล้วค่อย ST</b> และเห็น inferior STEMI เมื่อใดให้ขอ <b>V4R กับ V7–V9</b> เสมอ",
+  "summary": [
+   "แกน: <b>ST ยก II, III, aVF</b> + ST กด V1–V3 พร้อม R สูง = inferoposterior STEMI",
+   "ST ยกใน <b>III มากกว่า II</b> และ aVL กดลง ชี้ไปทาง RCA มากกว่า LCx",
+   "Posterior: ยืนยันด้วย <b>V7–V9 ST ยก ≥ 0.5 mm</b> · PR คงที่และเกิน 200 ms ทุกจังหวะ = 1st-degree block",
+   "ขอ V4R ทุกราย: <b>ST ยก ≥ 0.5 mm = RV infarction</b> → เลี่ยง nitrate, morphine, diuretic และให้น้ำเกลือ",
+   "AV block ใน inferior MI มัก<b>ชั่วคราว อยู่ที่ AV node</b> ตอบสนอง atropine · anterior MI + block รุนแรงกว่า",
+   "รักษา: aspirin + P2Y12 inhibitor + anticoagulant + <b>primary PCI ภายใน 120 นาที</b>",
+   "PCI ไม่ทัน → fibrinolysis ภายใน 10–30 นาทีหลังวินิจฉัย แล้ว<b>ส่งต่อศูนย์ PCI</b>"
+  ],
+  "mnemonic": "<b>\"2-3-F ล่าง · V1–V3 กลับหัว = หลัง\"</b> · ล่างเมื่อไร <b>ขอ V4R</b>",
+  "guide": "ESC Guidelines for Acute Coronary Syndromes 2023; Fourth Universal Definition of Myocardial Infarction 2018",
+  "opinion": "เห็นด้วยกับไฟล์ <b>ความมั่นใจสูง</b> แต่<b>ไฟล์ไม่มีรูปและไม่มีประวัติ</b> ผู้จดไม่ได้เขียนหลักฐานผนังหลังกับ PR ยาว Claude จึงเติม ตอนสอบต้องเขียนหลักฐานสองอย่างนี้ก่อนสรุปชื่อ",
+  "variants": [
+   "Inferior STEMI ได้ nitroglycerin แล้ว BP 70/40 ปอดใส → <b>RV infarction</b> หยุด nitrate ให้ NSS",
+   "Inferior MI ชีพจร 38 หน้ามืด BP ต่ำ → <b>atropine 1 mg IV</b> แล้วเตรียม pacing",
+   "ST กดลง V1–V3 อย่างเดียว เจ็บอกไม่หาย → <b>ทำ V7–V9 หา posterior STEMI</b>",
+   "หลัง inferior MI วันที่ 4 หอบ มี systolic murmur ใหม่ที่ apex → <b>papillary muscle rupture</b>"
+  ]
+ },
+ "SI128|Ro405–408|19": {
+  "interp": "ฟิล์มกะโหลก AP และ lateral เห็น <b>punched-out osteolytic lesion</b> หลายจุดไม่มีขอบขาว = multiple myeloma ถามสามข้อ คือบรรยายฟิล์ม <b>การส่งตรวจเพื่อยืนยัน 5 อย่าง</b> และวินิจฉัย",
+  "why": "Plasma cell ที่ผิดปกติหลั่ง <b>RANKL และ DKK1</b> กระตุ้น osteoclast พร้อมกับกด osteoblast กระดูกจึงถูกกินเป็นรูโดยไม่มีการซ่อม เห็นเป็นรูขอบคมที่<b>ไม่มี sclerotic rim</b> และ bone scan มักไม่ขึ้น การยืนยันต้องพิสูจน์สองอย่าง คือ clone ในไขกระดูก (<b>plasma cell ≥ 10%</b>) กับโปรตีนที่ clone สร้าง SPEP หา M-spike, immunofixation บอกชนิด, serum free light chain จับรายที่หลั่งแต่ light chain และ UPEP หา Bence Jones protein · ไฟล์เขียน <b>\"bone marrow study, serum protein electrophoresis, serum light chain, Immunofixation, UA\"</b> และ Multiple myeloma",
+  "wrong": [
+   "<b>Lytic bone metastasis</b> รูมักขนาดไม่เท่ากัน ขอบไม่คม และชอบ pedicle ของกระดูกสันหลัง — จะถูกถ้าเป็นหญิงมีก้อนเต้านมหรือก้อนไทรอยด์ <b>SPEP ปกติ</b> และ bone scan ขึ้นหลายจุด",
+   "<b>Hyperparathyroidism</b> กะโหลกเป็นจุดพรุนละเอียดแบบ salt and pepper ไม่ใช่รูขอบคม — จะถูกถ้าเป็นผู้ป่วยไตวายเรื้อรัง <b>PTH สูงมาก</b> ฟิล์มมือเห็น subperiosteal resorption ที่นิ้วกลาง",
+   "<b>Paget disease of bone</b> ระยะแรกเป็นปื้นใสขอบเขตใหญ่ ต่อมากะโหลกหนาเป็นปุยฝ้าย — จะถูกถ้าเป็นชายสูงอายุหมวกคับขึ้น <b>ALP สูงมากแต่ Ca ปกติ</b> และหูตึง",
+   "<b>Langerhans cell histiocytosis</b> เป็นรูขอบคมเหมือนกัน แต่มักรูเดียวขอบเอียง และเป็นในเด็ก — จะถูกถ้าเป็น<b>เด็ก 6 ปี ก้อนนุ่มเจ็บที่ศีรษะ</b> biopsy พบเซลล์ CD1a บวก"
+  ],
+  "trap": "ข้อส่งตรวจมักได้ไม่ครบ 5 หรือเขียนแค่ CBC, Ca, Cr ซึ่งเป็นการหา CRAB ไม่ใช่ยืนยันโรค — จัดเป็นชุด <b>ไขกระดูก 1 + serum 3 + urine 1</b> และระบุ urine เป็น <b>UPEP/immunofixation</b> ไม่ใช่ UA",
+  "summary": [
+   "แกน: <b>punched-out lytic lesion ไม่มี sclerotic rim</b> ในผู้สูงอายุ = multiple myeloma",
+   "ยืนยัน 5 อย่าง: <b>bone marrow, SPEP, serum immunofixation, serum FLC, UPEP/UIFE</b>",
+   "เกณฑ์ IMWG: clonal plasma cell ≥ 10% หรือ plasmacytoma <b>+ myeloma-defining event</b>",
+   "CRAB: <b>Ca &gt; 11 · Cr &gt; 2 · Hb &lt; 10 · กระดูกมี lytic lesion</b>",
+   "SLiM: plasma cell ≥ 60%, <b>FLC ratio ≥ 100</b>, MRI focal lesion มากกว่า 1 จุด เข้าข้อเดียวก็เริ่มรักษาได้",
+   "Dipstick จับ albumin <b>ไม่จับ light chain</b> UA จึงดูปกติได้แม้มี Bence Jones protein",
+   "รักษา: VRd ± daratumumab แล้ว autologous transplant · <b>bisphosphonate</b> และเลี่ยง NSAIDs"
+  ],
+  "mnemonic": "<b>\"CRAB เจาะกะโหลก\"</b> · ส่ง <b>1 ไข 3 เลือด 1 ฉี่</b>",
+  "guide": "International Myeloma Working Group Updated Criteria 2014; Harrison's Principles of Internal Medicine 21st ed. (2022)",
+  "opinion": "เห็นด้วยเรื่องวินิจฉัย <b>ความมั่นใจสูง</b> แต่<b>ไม่เห็นด้วยกับ \"UA\" ในคีย์</b> เพราะ dipstick ตรวจ light chain ไม่ได้ การตรวจปัสสาวะที่ช่วยวินิจฉัยคือ 24-hour UPEP/immunofixation ตอนสอบเขียน UPEP/UIFE (ตอบ UA ได้คะแนนบางส่วน) · ไฟล์ไม่มีรูปและไม่มีประวัติ จึงบรรยายตามคำตอบผู้จด",
+  "variants": [
+   "M-protein 1.5 g/dL plasma cell 5% ไม่มี CRAB → <b>MGUS</b> ติดตาม ไม่ต้องรักษา",
+   "Myeloma ปวดหลังรุนแรง ขาอ่อนแรง ปัสสาวะไม่ออก → <b>cord compression</b> ให้ dexamethasone และ MRI ด่วน",
+   "Myeloma ซึม ท้องผูก Ca 14 → <b>IV NSS + zoledronic acid + calcitonin</b>",
+   "IgM สูง ตามัว เลือดกำเดาไหล ไม่มี lytic lesion → <b>Waldenström macroglobulinemia</b>"
+  ]
+ },
+ "SI128|Ro405–408|21": {
+  "interp": "ผล CSF ของชายอายุน้อยที่มีไข้ ปวดศีรษะ <b>สับสนและชัก</b> ถามให้แปลผล CSF แล้วบอกโรคกับการรักษาเริ่มแรก คะแนนอยู่ที่บอก <b>viral pattern</b> แล้วไม่ลืมสั่ง acyclovir",
+  "why": "CSF ใส WBC 150 เป็น lymphocyte 85% protein 80 และ glucose 65 ต่อเลือด 105 คิดเป็น <b>ratio 0.62</b> คือ glucose ไม่ต่ำ เพราะไวรัสไม่ได้ทำให้การขนส่งและการใช้น้ำตาลผิดปกติแบบแบคทีเรีย วัณโรค หรือรา ส่วนอาการ<b>สับสนและชัก</b>บอกว่าเนื้อสมองอักเสบด้วย ไม่ใช่แค่เยื่อหุ้มสมอง จึงเป็น meningoencephalitis สาเหตุที่รักษาได้และห้ามพลาดคือ <b>HSV-1</b> ซึ่งไม่รักษาตายได้ราว 70% จึงให้ <b>acyclovir 10 mg/kg IV q8h</b> ทันทีโดยไม่รอ PCR · ไฟล์มีแค่ <b>\"Acute viral meningoencephalitis\"</b>",
+  "wrong": [
+   "<b>Acute bacterial meningitis</b> CSF ขุ่น PMN เด่น glucose ratio &lt; 0.4 protein มักเกิน 200 — จะถูกถ้าเป็นไข้คอแข็ง 1 วัน WBC 3,000 PMN 92% <b>glucose 15</b> และ Gram stain พบ diplococci",
+   "<b>Tuberculous meningitis</b> lymphocyte เด่นเหมือนกัน แต่ glucose ต่ำ protein สูงมาก และค่อยเป็นค่อยไป — จะถูกถ้าปวดศีรษะ 3 สัปดาห์ CN VI palsy <b>CSF glucose 25 protein 180</b>",
+   "<b>Viral meningitis เฉย ๆ</b> CSF เหมือนกันแต่ผู้ป่วยรู้ตัวดี ให้ supportive ก็พอ — จะถูกถ้าเป็นนักศึกษาไข้ ปวดศีรษะ คอแข็ง <b>ไม่สับสน ไม่ชัก</b> และ PCR พบ enterovirus",
+   "<b>Autoimmune (anti-NMDAR) encephalitis</b> CSF เป็น lymphocyte ได้ แต่อาการนานหลายสัปดาห์ — จะถูกถ้าเป็นหญิง 22 ปี หลอน <b>ปากขยับผิดปกติ</b> ชัก HSV PCR ลบ และพบ ovarian teratoma"
+  ],
+  "trap": "อ่านว่าไวรัสแล้วตอบ supportive care คือจุดที่เสียคะแนน — ถามตัวเองว่า<b>ผู้ป่วยรู้ตัวดีไหม</b> ถ้าสับสน ชัก หรือมีอาการเฉพาะที่ ให้เขียน <b>IV acyclovir ทันที</b> พร้อมส่ง HSV PCR",
+  "summary": [
+   "แกน: ไข้ + สับสนหรือชัก + CSF lymphocyte glucose ปกติ = <b>viral encephalitis → acyclovir</b>",
+   "คิด <b>CSF/serum glucose ratio</b> ทุกครั้ง ปกติประมาณ 0.6 ต่ำกว่า 0.4 คิดถึงแบคทีเรีย TB รา",
+   "Acyclovir <b>10 mg/kg IV q8h นาน 14–21 วัน</b> ให้น้ำพอ กันยาตกผลึกในไต และปรับตาม CrCl",
+   "ส่ง <b>HSV-1/2 PCR</b>, VZV, enterovirus และ JE IgM · PCR ลบใน 72 ชั่วโมงแรกให้เจาะซ้ำ",
+   "MRI: HSV ชอบ <b>temporal lobe และ insula</b> · JE ชอบ thalamus · EEG เห็น periodic discharge ที่ temporal",
+   "ยังตัดแบคทีเรียไม่ได้ ให้ <b>ceftriaxone ± vancomycin</b> ควบคู่ไปก่อน",
+   "ในไทยนึกเพิ่ม: <b>JE, scrub typhus, leptospirosis, rabies</b> และ dengue"
+  ],
+  "mnemonic": "<b>\"สับสน = สมอง = สั่ง acyclovir\"</b> · น้ำตาลปกติ คือ<b>ไวรัส</b>",
+  "guide": "IDSA Clinical Practice Guidelines: Management of Encephalitis 2008; Harrison's Principles of Internal Medicine 21st ed. (2022)",
+  "opinion": "เห็นด้วยกับชื่อโรคในไฟล์ <b>ความมั่นใจสูง</b> แต่<b>มั่นใจต่ำเรื่องรูปแบบสถานี</b> ไฟล์มีแต่คำตอบ ประวัติ ค่า CSF และการรักษา Claude แต่งเอง ของจริงอาจเป็นซักประวัติ ให้ยึดหลักสับสน/ชักแล้วเริ่ม acyclovir",
+  "variants": [
+   "ชัก อาเจียน GCS 9 ม่านตาไม่เท่ากัน ก่อนเจาะหลัง → <b>CT brain ก่อน</b> แต่ให้ยาไปเลย",
+   "ได้ acyclovir 3 วัน Cr ขึ้นจาก 0.8 เป็น 2.1 → <b>crystal nephropathy</b> ให้น้ำและลดขนาด",
+   "เด็กชนบทไม่ได้วัคซีน ไข้ ซึม MRI ผิดปกติที่ thalamus → <b>Japanese encephalitis</b> ส่ง JE IgM",
+   "ถูกสุนัขกัด 2 เดือนก่อน ไข้ กลัวน้ำ กลืนแล้วเกร็ง → <b>rabies</b>"
+  ]
+ }
+}

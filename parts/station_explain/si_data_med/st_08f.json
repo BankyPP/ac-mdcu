@@ -1,0 +1,147 @@
+{
+ "SI128|Ro405–408|7": {
+  "interp": "คนไข้ DM มาด้วยใจสั่นเป็นพัก ๆ ผู้จดเน้นว่าต้องซักให้ได้<b>สามเบาะแส</b>คือ ยาเพิ่มจาก 1 เป็น 2 ตัว กินข้าวไม่ตรงเวลา และเป็นตอนกินช้า = <b>drug-induced mild hypoglycemia</b>",
+  "why": "เมื่อน้ำตาลต่ำกว่าราว 70 mg/dL ร่างกายหลั่ง <b>epinephrine</b> มาดันน้ำตาลขึ้น ใจสั่น มือสั่น เหงื่อแตก และหิวจึงเป็นสัญญาณเตือน ไม่ใช่โรคหัวใจ ถ้าต่ำกว่าราว 54 สมองขาดกลูโคสจึงมึนและสับสน <b>Metformin เดี่ยว ๆ แทบไม่ทำให้น้ำตาลต่ำ</b> แต่ sulfonylurea ปิด K<sub>ATP</sub> channel ให้ตับอ่อนหลั่ง insulin ตลอดไม่ว่าจะกินข้าวหรือไม่ กินช้าหรืองดมื้อจึงน้ำตาลตก นี่คือเหตุที่คำถาม<b>\"เพิ่งเพิ่มยาไหม กินข้าวตรงเวลาไหม\"</b> เปลี่ยนการวินิจฉัยทันที · ผู้จดในไฟล์เขียน <b>\"Dx drug-induced mild hypoglycemia\"</b>",
+  "wrong": [
+   "<b>Paroxysmal SVT หรือ AF</b> ใจสั่นเป็นพักเหมือนกัน แต่<b>เริ่มและหยุดทันที ไม่เกี่ยวกับมื้ออาหาร</b> — จะถูกถ้าชีพจร 180 สม่ำเสมอขณะนั่งพัก กินน้ำหวานไม่ช่วย และ EKG ตอนเป็นผิดปกติ",
+   "<b>Hyperthyroidism</b> ใจสั่น มือสั่น เหงื่อออกเหมือนกัน แต่<b>เป็นตลอดทั้งวัน</b> — จะถูกถ้าน้ำหนักลดทั้งที่กินจุ ขี้ร้อน ถ่ายบ่อย คอโต และ TSH ต่ำ",
+   "<b>Panic attack</b> ใจสั่น มือสั่น กลัวตายเหมือนกัน แต่ไม่ดีขึ้นจากของหวาน — จะถูกถ้าถึงจุดสูงสุดใน 10 นาที ไม่สัมพันธ์กับมื้ออาหาร และ<b>น้ำตาลขณะมีอาการปกติ</b>",
+   "ถามแค่ว่า<b>\"กินยาอะไรอยู่\"</b> แล้วจดชื่อ ไม่ถามว่าเปลี่ยนเมื่อไร — ที่ถูกคือถาม <b>เดิมกี่ตัว ตอนนี้กี่ตัว เพิ่มเมื่อไร กินก่อนหรือหลังอาหาร</b> ให้เห็นว่าอาการเริ่มหลังเพิ่มยา"
+  ],
+  "trap": "ซักใจสั่นแบบโรคหัวใจจนหมดเวลา ไม่ถาม<b>\"กินข้าวกี่โมง กินของหวานแล้วดีขึ้นไหม\"</b> — ในคนเบาหวานให้<b>ถามเรื่องยาและมื้ออาหารก่อน</b> arrhythmia เสมอ",
+  "summary": [
+   "Whipple triad: <b>อาการ + น้ำตาลต่ำตอนนั้น + ดีขึ้นเมื่อได้กลูโคส</b> จึงควรให้เจาะ DTX ตอนมีอาการ",
+   "Autonomic: ใจสั่น สั่น เหงื่อ หิว · <b>Neuroglycopenic</b>: มึน สับสน ตาพร่า ชัก หมดสติ",
+   "ระดับตาม ADA: <b>1 = 54–69 · 2 = &lt;54 · 3 = ต้องมีคนช่วย</b> ไม่ว่าค่าเท่าไร",
+   "ตัวการ: <b>insulin, sulfonylurea, glinide</b> · เสริมด้วย CKD เหล้า ออกกำลังกาย งดมื้อ",
+   "แก้: <b>กลูโคส 15 g → ตรวจซ้ำ 15 นาที</b> → กินมื้อหลักต่อ · ใช้ acarbose ต้องให้กลูโคสเท่านั้น",
+   "หมดสติ: <b>50% glucose 50 mL IV</b> หรือ glucagon IM · SU ต้องเฝ้าต่อ 24 ชั่วโมงขึ้นไป",
+   "ป้องกัน: ปรับ SU เป็น <b>DPP-4i, SGLT2i หรือ GLP-1 RA</b> พกของหวาน ตรวจ DTX ก่อนขับรถ"
+  ],
+  "mnemonic": "<b>\"ยาเพิ่ม–ข้าวช้า–หวานหาย\"</b> = hypoglycemia จากยา",
+  "guide": "ADA Standards of Care in Diabetes 2025 (Glycemic Goals and Hypoglycemia); แนวทางเวชปฏิบัติสำหรับโรคเบาหวาน ประเทศไทย 2566",
+  "opinion": "<b>เห็นด้วยกับผู้จด ความมั่นใจสูง</b> เพราะไฟล์บอกเบาะแสครบสามข้อ แต่ชื่อยาตัวที่สองเป็น sulfonylurea และอายุเพศ <b>Claude แต่ง</b> ข้อสอบจริงอาจเป็น insulin ให้ถามชื่อยาเองเสมอ",
+  "variants": [
+   "ใช้ glibenclamide eGFR 28 ซึม DTX 32 → 50% glucose แล้ว <b>นอนโรงพยาบาลเฝ้าน้ำตาล</b>",
+   "กิน β-blocker น้ำตาลต่ำแต่ไม่ใจสั่น → อาการเตือนที่เหลือคือ<b>เหงื่อออก</b>",
+   "ฉีด NPH ก่อนนอน ตื่นเช้าปวดหัว น้ำตาลเช้าสูง → <b>เจาะน้ำตาลตี 3</b> หา hypoglycemia",
+   "ไม่เป็นเบาหวาน น้ำตาล 38, C-peptide สูง ไม่พบ SU → <b>insulinoma</b> ทำ 72-hour fast"
+  ]
+ },
+ "SI128|Ro405–408|8": {
+  "interp": "สถานีตรวจระบบ GI ในผู้ป่วยตับแข็ง ผู้จดเขียนว่า <b>\"ตรวจให้หมด\"</b> พร้อมรายการ 13 อย่าง คะแนนจึงมาจาก<b>ความครบ</b> ตั้งแต่ซีดเหลือง signs of chronic liver disease ถึง fluid thrill",
+  "why": "ตับที่เสียหน้าที่ทำลาย estrogen ไม่ได้ จึงเกิด <b>spider nevi, palmar erythema, gynecomastia</b> สร้าง albumin ได้น้อยจึงบวม ส่วนพังผืดในตับดัน portal pressure สูงจนม้ามโตและเลือดไหลย้อนผ่านสะดือ น้ำที่คั่งไหลลงข้างลำตัวตามแรงโน้มถ่วง เมื่อพลิกตัวแนวทึบจึงย้าย นี่คือ <b>shifting dullness</b> ซึ่งต้องมีน้ำราว 1.5 ลิตร fluid thrill ต้องมีน้ำมากและตึงกว่านั้น การตรวจจึงแยกได้สองกลุ่มคือ <b>ตับเสียหน้าที่</b> กับ portal hypertension แล้วรวมเป็นข้อสรุปเดียว · ผู้จดในไฟล์ระบุ <b>\"liver span, splenic dullness, fluid thrill, shifting dullness\"</b> ไว้ครบ",
+  "wrong": [
+   "เริ่มที่<b>คลำท้องทันที</b> ข้ามมือ ตา และหน้าอก เสียคะแนนหมวด signs of chronic liver disease — ที่ถูกคือไล่<b>มือ → แขน → ตา/หน้า → อก → ท้อง → ขา</b> แล้วค่อยสรุป",
+   "<b>คลำม้ามเริ่มที่ชายโครงซ้าย</b> ทำให้พลาดม้ามที่โตมากเพราะขอบอยู่ต่ำกว่ามือ — ที่ถูกคือเริ่มจาก <b>RLQ เฉียงขึ้น LUQ</b> ตามการหายใจเข้า แล้วตะแคงขวาถ้าคลำไม่ได้",
+   "ทำ shifting dullness แล้ว<b>พลิกตัวเคาะทันที</b> น้ำยังไม่ย้าย ผลจึงลบลวง — ที่ถูกคือเคาะหาแนวทึบ วางนิ้วค้าง ให้ตะแคง <b>รอราว 30 วินาที</b> แล้วเคาะซ้ำว่ากลายเป็นโปร่ง",
+   "เห็นเส้นเลือดที่ท้องแล้วเรียก <b>caput medusae</b> ทุกกรณี — จะถูกถ้ารีดเลือดแล้วพบว่า<b>ไหลออกจากสะดือทุกทิศ</b> ถ้าไหลขึ้นด้านบนทั้งหมดแม้ใต้สะดือคือ IVC obstruction"
+  ],
+  "trap": "ตรวจครบแต่รายงานเป็นรายการยาวไม่มีข้อสรุป หรือลืม <b>asterixis กับ pitting edema</b> ซึ่งอยู่นอกท้อง — ปิดด้วยประโยค <b>\"chronic liver disease with portal hypertension, no encephalopathy\"</b>",
+  "summary": [
+   "มือ: <b>palmar erythema, clubbing, leukonychia, Dupuytren, flapping tremor</b> กางมือค้างราว 15–30 วินาที",
+   "หน้าและอก: <b>jaundice, pallor, parotid โต, spider nevi (&gt;3–5 จุด), gynecomastia</b> ขนรักแร้บาง",
+   "ดูท้อง: distension, สะดือจุ่น, <b>surgical scar, superficial vein</b> ทดสอบทิศการไหล",
+   "ฟังก่อนเคาะและคลำ: <b>bowel sound</b>, hepatic bruit (HCC), venous hum",
+   "Liver span ที่ MCL ปกติ <b>6–12 cm</b> · ตับแข็งระยะท้ายมักหด · ผิวตะปุ่มตะป่ำให้คิดถึง HCC",
+   "Portal HT: <b>splenomegaly (Traube ทึบ), ascites, collateral vein</b>",
+   "Ascites: <b>shifting dullness ไวกว่า · fluid thrill จำเพาะกว่า</b> จบด้วยกดขาหา pitting edema"
+  ],
+  "mnemonic": "<b>\"มือ–ตา–อก–ท้อง–ขา\"</b> และ \"ม้าม–น้ำ–เส้น\" = portal hypertension สามอย่าง",
+  "guide": "Bates' Guide to Physical Examination 13th ed. (2021) บท Abdomen; Harrison 21st ed. (2022) บท Cirrhosis",
+  "opinion": "<b>เห็นด้วยกับรายการของผู้จด ความมั่นใจสูง</b> ผลที่ผู้คุมบอก<b>Claude แต่ง</b> ควรเติม asterixis, spider nevi และทิศเลือดซึ่งไฟล์ไม่ได้แจกแจง แล้วสรุปว่ามี <b>portal hypertension</b>",
+  "variants": [
+   "ตับแข็ง ไข้ ปวดท้อง ท้องมานเพิ่ม → <b>diagnostic paracentesis ทันที</b> หา SBP ก่อนให้ยา",
+   "ตับแข็ง น้ำหนักลด คลำก้อนแข็งใต้ชายโครงขวา ฟังได้ bruit → <b>HCC</b> ทำ multiphase CT และ AFP",
+   "ท้องมาน ตับโต JVP สูง Kussmaul sign บวก → <b>constrictive pericarditis</b>",
+   "ม้ามโตเลยสะดือ ไม่มี signs ของตับแข็ง WBC 180,000 → <b>CML</b> ส่ง BCR::ABL1"
+  ]
+ },
+ "SI128|Ro405–408|9": {
+  "interp": "ชาย 60 ปี<b>เหนื่อย 2 สัปดาห์</b> อ่าน PBS วินิจฉัย และส่งตรวจ 3 อย่าง ผู้จดตอบ <b>AIHA</b> กับ direct Coombs' test, ANA, cold agglutinin คะแนนจึงอยู่ที่ภาพ spherocyte และการหาชนิดกับสาเหตุ",
+  "why": "Autoantibody ชนิด <b>IgG</b> เคลือบ RBC ที่ 37°C macrophage ในม้ามกัดผนังออกบางส่วน จึงเหลือ spherocyte ที่<b>ขนาดต่างกันมาก</b>เพราะแต่ละเซลล์เสียผนังไม่เท่ากัน ไขกระดูกปล่อย reticulocyte ออกมาชดเชยเป็น polychromasia ถ้าเป็น IgM จะจับที่อุณหภูมิต่ำและทำให้ RBC <b>เกาะกลุ่ม</b>พร้อม C3d ค้างที่ผิว <b>DAT</b> พิสูจน์ว่ามี antibody หรือ complement บน RBC ส่วน cold agglutinin titer แยกชนิด และ ANA หา SLE ชุดที่ผู้จดเลือกจึงตอบทั้ง<b>ใช่ไหม ชนิดไหน และจากอะไร</b> · ผู้จดในไฟล์เขียน <b>\"Direct Coomb's test, ANA, Cold agglutinin test\"</b>",
+  "wrong": [
+   "<b>Hereditary spherocytosis</b> เห็น spherocyte เหมือนกัน แต่<b>ขนาดใกล้กันและ DAT ลบ</b> — จะถูกถ้าเป็นมาแต่เด็ก พ่อเคยตัดม้าม มีนิ่วถุงน้ำดีตอนอายุ 20 ปี และ EMA ผิดปกติ",
+   "<b>Microangiopathic hemolytic anemia</b> ซีดเร็วเหมือนกัน แต่เซลล์เด่นคือ <b>schistocyte กับเกล็ดเลือดต่ำ</b> — จะถูกถ้าซึม ไข้ ไตเสื่อม ซึ่งเป็น TTP และต้องทำ plasma exchange",
+   "<b>Megaloblastic anemia</b> เหนื่อยและ LDH สูงเหมือนกัน แต่เป็น <b>oval macrocyte กับ hypersegmented neutrophil</b> — จะถูกถ้า MCV 125 reticulocyte ต่ำ กินมังสวิรัติเคร่งหรือเคยตัดกระเพาะ",
+   "<b>Myelodysplastic syndrome</b> อายุ 60 ปีซีดเหมือนกัน แต่ค่อยเป็นค่อยไปและ<b>reticulocyte ต่ำ</b> — จะถูกถ้าเห็น neutrophil สองกลีบแบบ pseudo-Pelger–Huët และซีดหลายสาย"
+  ],
+  "trap": "ส่ง <b>indirect Coombs</b> แทน direct หรือจบที่ AIHA โดยไม่คิดสาเหตุรองในวัย 60 ปี — ต้องเขียนคำว่า <b>direct</b> และเสนอหา <b>CLL/lymphoma</b> กับยาที่เพิ่งเริ่ม",
+  "summary": [
+   "PBS: <b>spherocyte ขนาดต่างกัน + anisocytosis มาก + polychromasia ± NRC</b> ± autoagglutination",
+   "ยืนยัน hemolysis: <b>reticulocyte ↑ LDH ↑ indirect bilirubin ↑ haptoglobin ↓</b>",
+   "Warm (ราว 70%): <b>DAT IgG ± C3d</b> สัมพันธ์กับ SLE, CLL, lymphoma, ยา",
+   "Cold: <b>DAT C3d อย่างเดียว + titer ≥1:64</b> สัมพันธ์กับ Mycoplasma, EBV, lymphoma",
+   "Warm รักษา: <b>prednisolone 1 mg/kg/วัน</b> แล้วลดช้า · ไม่ตอบสนองให้ rituximab หรือตัดม้าม",
+   "Cold: <b>อยู่ในที่อุ่น อุ่นเลือดก่อนให้ + rituximab</b> · steroid และตัดม้ามได้ผลน้อย",
+   "ซีดจนอันตรายให้ PRC ได้ แม้ crossmatch ไม่เข้ากันสนิท <b>อย่ารอจนช็อก</b> และให้ folic acid ทุกราย"
+  ],
+  "mnemonic": "<b>\"DAT ใช่ไหม · Cold ชนิดไหน · ANA จากอะไร\"</b> = 3 แลปของ AIHA",
+  "guide": "First International Consensus Meeting on AIHA (Jäger et al.) 2020; BSH Guideline on Primary AIHA 2017; Harrison 21st ed. (2022)",
+  "opinion": "<b>เห็นด้วยกับผู้จดทั้งโรคและแลป 3 อย่าง ความมั่นใจสูง</b> ส่วนคำบรรยายสเมียร์ใช้แนว Key PBS เพราะ<b>ไม่มีรูปในไฟล์และผู้จดไม่ได้เขียน</b> จึงมั่นใจปานกลาง ถ้าเห็น RBC เกาะกลุ่มให้เอนไป cold type",
+  "variants": [
+   "นิ้วเขียวเวลาเปิดตู้เย็น Hb 8, DAT C3d บวก titer 1:1,024 → <b>cold agglutinin disease</b>",
+   "วัยรุ่นไอ 2 สัปดาห์ ปอดอักเสบสองข้าง แล้วซีด RBC เกาะกลุ่ม → <b>Mycoplasma pneumoniae</b>",
+   "AIHA ร่วมกับ platelet 15,000 ที่ DAT บวก ไม่มี schistocyte → <b>Evans syndrome</b>",
+   "Hb 4.2 เจ็บอก หา crossmatch ที่เข้ากันไม่ได้ → <b>ให้ PRC ที่เข้ากันมากที่สุด</b> ช้า ๆ พร้อม steroid"
+  ]
+ },
+ "SI128|Ro405–408|10": {
+  "interp": "ชาขาสองข้าง 1 สัปดาห์ ถามซักประวัติ <b>ตำแหน่งรอยโรค</b> และโรค ผู้จดตอบ <b>spinal cord lesion, transverse myelitis</b> คะแนนอยู่ที่คำถามหา sensory level และการขับถ่าย",
+  "why": "Spinothalamic และ posterior column วิ่งขึ้นใน cord รอยโรคที่ระดับหนึ่งจึงทำให้<b>ชาตั้งแต่ระดับนั้นลงไปทั้งสองข้าง</b> และรู้สึกรัดที่ขอบบน corticospinal tract เสียทำให้ขาอ่อนแรง ทางลงไปกระเพาะปัสสาวะเสียทำให้ปัสสาวะไม่ออก สามอย่างนี้รวมกันชี้ <b>thoracic cord</b> ระดับสะดือคือ T10 การดำเนินโรคเป็นวันและหวัดนำมาก่อนเข้ากับ immune โจมตี myelin แต่<b>ก้อนหรือหนองกดไขสันหลัง</b>ให้ภาพเดียวกันและผ่าช้าจะเดินไม่ได้ จึงต้อง MRI ก่อนสรุป · ผู้จดในไฟล์เขียน <b>\"Transverse myelitis · Spinal cord lesion\"</b>",
+  "wrong": [
+   "<b>Guillain–Barré syndrome</b> อ่อนแรงสองข้างหลังติดเชื้อเหมือนกัน แต่<b>ไม่มี sensory level และ reflex หาย</b> — จะถูกถ้าลามขึ้นแขนและหน้า ปัสสาวะยังดี และ CSF โปรตีนสูงเซลล์ปกติ",
+   "<b>Cauda equina syndrome</b> ปัสสาวะไม่ออกและขาอ่อนแรงเหมือนกัน แต่ชา<b>รอบก้นแบบ saddle และเป็น LMN</b> — จะถูกถ้าปวดหลังร้าวขาสองข้างหลังยกของ และ ankle reflex หาย",
+   "<b>Diabetic polyneuropathy</b> ชาเท้าสองข้างเหมือนกัน แต่<b>ค่อยเป็นหลายเดือนแบบถุงเท้าถุงมือ</b> — จะถูกถ้าเบาหวานมานาน ไม่อ่อนแรงมาก ไม่มีขอบบนที่ลำตัว และปัสสาวะปกติ",
+   "<b>Anterior spinal artery infarction</b> ขาอ่อนแรงและปัสสาวะไม่ออกเหมือนกัน แต่<b>เกิดในนาทีถึงชั่วโมง</b>และ proprioception ยังดี — จะถูกถ้าเป็นหลังผ่าตัด aorta หรือความดันตก"
+  ],
+  "trap": "ถามแค่ \"ชาตรงไหน\" แล้วไม่ไล่ว่า<b>ชาขึ้นมาถึงระดับไหนของลำตัว</b> หรือไม่ถามปัสสาวะ — สองคำถามนี้แยก cord จาก peripheral nerve ได้เกือบหมด และต้องพูดคำว่า <b>MRI ด่วน</b>",
+  "summary": [
+   "แกน: <b>sensory level + paraparesis + sphincter ผิดปกติ = spinal cord</b>",
+   "ระดับที่จำ: <b>T4 ราวนม · T10 สะดือ · L1 ขาหนีบ</b> · S2–4 รอบทวารหนักและ sphincter",
+   "Red flag กดไขสันหลัง: <b>ปวดหลังตอนกลางคืน ไข้ มะเร็ง TB อุบัติเหตุ ยา anticoagulant</b>",
+   "หาสาเหตุ: หวัด/วัคซีนนำ, <b>ตามัวข้างเดียว สะอึกไม่หยุด (NMOSD)</b>, ผื่นปวดข้อ (SLE), HIV, syphilis",
+   "ส่ง: <b>MRI whole spine + gadolinium ด่วน</b>, MRI brain, CSF, AQP4-IgG, MOG-IgG, B12",
+   "รอยโรคยาว <b>≥3 vertebral segment</b> ชวนคิด NMOSD/MOGAD · สั้นและอยู่ริม cord ชวนคิด MS",
+   "รักษา: <b>methylprednisolone 1 g/วัน 3–5 วัน</b> → plasma exchange ถ้าไม่ดี + สวนปัสสาวะ กัน DVT"
+  ],
+  "mnemonic": "<b>\"ชาเป็นขอบ–ขาอ่อน–ฉี่ไม่ออก\"</b> = cord แล้ว \"MRI ก่อน steroid\"",
+  "guide": "Transverse Myelitis Consortium Working Group criteria (Neurology 2002); Harrison 21st ed. (2022) บท Diseases of the Spinal Cord",
+  "opinion": "เห็นด้วยกับผู้จดเรื่องตำแหน่งและโรค แต่<b>ความมั่นใจปานกลาง</b>เพราะไฟล์ไม่บอกว่าเป็นสถานีซักหรือตรวจร่างกาย และ<b>บทผู้ป่วย Claude แต่ง</b> รวมถึงระดับ T10 ต้องพูดว่า<b>ตัด cord compression ก่อน</b>เสมอ",
+  "variants": [
+   "มะเร็งต่อมลูกหมาก ปวดหลัง ขาอ่อนแรง 2 วัน → <b>dexamethasone + MRI ด่วน</b> แล้วผ่า/ฉายแสง",
+   "เบาหวาน ไข้ ปวดหลัง ขาอ่อนแรงเร็ว → <b>spinal epidural abscess</b> ให้ยาและผ่าระบาย",
+   "ตาบอดเจ็บตาปีก่อน ครั้งนี้ myelitis ยาว 6 segment → <b>NMOSD</b> ส่ง AQP4-IgG",
+   "ตัดกระเพาะ 8 ปี ชาเท้า เดินเซตอนมืด reflex ไวเกิน → <b>B12 deficiency</b> ฉีด B12"
+  ]
+ },
+ "SI128|Ro405–408|11": {
+  "interp": "ดูน้ำเจาะข้อใต้กล้อง ผู้จดบรรยาย <b>numerous PMN และ intracellular gram-negative diplococci รูปไต</b> แล้วตอบ gonococcal arthritis หรือ DGI ก็ได้ ข้อนี้วัดคำบรรยาย<b>ครบ 4 คำ</b>",
+  "why": "Neisseria gonorrhoeae มี <b>pili และ Opa protein</b> ช่วยเกาะเยื่อบุและถูก neutrophil กลืนเข้าไป แต่ยังรอดอยู่ในเซลล์ได้ จึงเห็นเชื้อ<b>อยู่ใน PMN</b> เป็นคู่ หันด้านแบนเข้าหากันคล้ายเมล็ดกาแฟหรือไต ผนังบางแบบ gram-negative จึงติดชมพู เชื้อเข้าเลือดจากการติดเชื้อที่เยื่อบุซึ่งมัก<b>ไม่มีอาการ</b>โดยเฉพาะที่ปากมดลูกและคอ แล้วไปลงข้อและผิวหนัง การเห็นลักษณะนี้ในน้ำข้อจึงวินิจฉัยได้เลย และทำให้เลือก ceftriaxone ได้ทันที · ผู้จดในไฟล์ตอบ <b>\"gonococcal arthritis หรือ disseminated gonococcal infection ก็ได้\"</b>",
+  "wrong": [
+   "<b>Staphylococcus aureus arthritis</b> พบบ่อยสุดใน septic arthritis แต่เป็น <b>gram-positive cocci เป็นกลุ่ม</b> — จะถูกถ้าเป็นคนสูงอายุ มีข้อเทียมหรือ RA และเห็นเม็ดม่วงเป็นพวงองุ่น ให้ cloxacillin",
+   "<b>Reactive arthritis</b> ตามหลังหนองในเหมือนกัน แต่น้ำข้อ<b>ไม่มีเชื้อ</b> — จะถูกถ้า Gram stain และ culture ลบ มีตาแดง ท่อปัสสาวะอักเสบจาก chlamydia และ HLA-B27 บวก",
+   "<b>Acute gout</b> PMN มากในน้ำข้อเหมือนกัน แต่ต้องเห็น<b>ผลึกรูปเข็ม</b>ในกล้องโพลาไรซ์ — จะถูกถ้าปวดโคนนิ้วโป้งกลางดึกหลังดื่มเบียร์ และ Gram stain ไม่พบเชื้อ",
+   "<b>Neisseria meningitidis</b> หน้าตาในกล้อง<b>เหมือนกันจนแยกไม่ได้</b> — จะถูกถ้ามีคอแข็ง จ้ำเลือดลามเร็ว ช็อก และ culture หรือ NAAT ยืนยัน ซึ่ง ceftriaxone ใช้ได้เหมือนกัน"
+  ],
+  "trap": "บรรยายว่า \"gram-negative cocci\" โดยขาดคำว่า <b>intracellular กับ diplococci</b> ซึ่งเป็นคำที่ได้คะแนน — และ<b>Gram stain น้ำข้อลบไม่ได้ตัดโรค</b> เพราะเจอเชื้อไม่ถึงครึ่ง ให้ส่ง NAAT จากเยื่อบุด้วย",
+  "summary": [
+   "คำบรรยาย: <b>numerous PMN + intracellular + gram-negative + kidney-shaped diplococci</b>",
+   "DGI แบบที่ 1: <b>tenosynovitis + ตุ่มหนองที่ผิวหนัง + ปวดข้อย้ายที่</b> น้ำข้อมักเพาะไม่ขึ้น",
+   "DGI แบบที่ 2: <b>purulent monoarthritis</b> ที่เข่า ข้อมือ หรือข้อเท้า น้ำข้อ WBC มัก &gt;50,000",
+   "ส่ง: culture น้ำข้อและเลือด, <b>NAAT จากปากมดลูก/ท่อปัสสาวะ คอ ทวารหนัก</b>",
+   "รักษา: <b>ceftriaxone 1 g IV/IM วันละครั้ง ≥7 วัน</b> + doxycycline ถ้ายังไม่ตัด chlamydia",
+   "ร่วมด้วย: <b>เจาะระบายข้อ</b> ตรวจ HIV, syphilis, HBV และรักษาคู่นอนใน 60 วันที่ผ่านมา",
+   "เสี่ยง: หญิงช่วงมีประจำเดือนหรือตั้งครรภ์ และ <b>complement C5–C9 deficiency</b> ถ้าเป็นซ้ำ"
+  ],
+  "mnemonic": "<b>\"ไตคู่ในเม็ดขาว = โกโนฯ → ceftriaxone 1 กรัม\"</b>",
+  "guide": "CDC Sexually Transmitted Infections Treatment Guidelines 2021; Harrison 21st ed. (2022) บท Gonococcal Infections",
+  "opinion": "<b>เห็นด้วยกับผู้จดทั้งคำบรรยายและโรค ความมั่นใจสูง</b> แม้<b>ไม่มีรูปในไฟล์</b> ตอบ gonococcal arthritis หรือ DGI ได้คะแนนเหมือนกันตามไฟล์ ควรเขียนคู่กันแล้วต่อด้วยชื่อเชื้อเต็ม",
+  "variants": [
+   "หญิง 22 ปี ปวดข้อมือย้ายที่ ตุ่มหนอง 6 จุดที่มือ → <b>DGI</b> ส่ง NAAT ปากมดลูกและคอ",
+   "DGI ร่วมกับคอแข็ง CSF มี PMN → <b>gonococcal meningitis</b> ให้ ceftriaxone IV นาน 10–14 วัน",
+   "เป็น DGI ซ้ำครั้งที่สาม → ตรวจ <b>CH50</b> หา terminal complement deficiency",
+   "ทารกแรกเกิด 3 วัน ตาหนองมาก gram-negative diplococci → <b>gonococcal ophthalmia</b> ให้ ceftriaxone"
+  ]
+ }
+}

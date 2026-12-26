@@ -1,0 +1,205 @@
+{
+ "MDCU74|RoX|12": {
+  "interp": "LFT เฉียบพลัน AST/ALT เกิน 2,000 แต่ ALP ขึ้นไม่ถึงสองเท่า พร้อม direct bilirubin สูง = <b>acute hepatocellular injury</b> ถามสองส่วน คือ <b>แปลรูปแบบ</b> และ <b>DDx ของ transaminase เกิน 1,000</b>",
+  "why": "AST/ALT อยู่ในเซลล์ตับ เมื่อเซลล์ตายพร้อมกันจำนวนมากจึงรั่วออกมาหลักพัน ส่วน ALP มาจากเยื่อบุท่อน้ำดี ขึ้นน้อยแปลว่าท่อไม่ใช่ปัญหาหลัก คำนวณ <b>R ratio ≈ 30 (&gt;5 = hepatocellular)</b> direct bilirubin สูงเพราะเซลล์ที่บาดเจ็บขับ conjugated bilirubin ออกไม่ได้ และ albumin 3.9 ปกติเพราะ half-life ราว 3 สัปดาห์ จึงบอกว่า<b>เพิ่งเกิด</b> ระดับเกิน 1,000 มีสาเหตุไม่กี่อย่าง คือ <b>ไวรัส ขาดเลือด และยาหรือสารพิษ</b> ที่เหลือคือนิ่วอุด CBD ระยะแรก autoimmune และ Wilson ตัวบอกความรุนแรงจริงคือ INR กับความรู้สึกตัว ไม่ใช่ความสูงของ ALT · โน้ตแดงในสมุดเขียน <b>\"viral hepatitis, ischemic hepatitis, drug-induced hepatitis ?\"</b>",
+  "wrong": [
+   "<b>Alcoholic hepatitis</b> ทำให้ตัวเหลืองได้ แต่ AST มักไม่เกิน 400 และ AST:ALT มากกว่า 2 — จะถูกถ้าเป็นชายดื่มหนักทุกวัน ไข้ต่ำ ตับโตเจ็บ <b>AST 220 ALT 85</b> และ bilirubin 14",
+   "<b>Cholestatic jaundice จากท่อน้ำดีอุดตัน</b> direct bilirubin สูงเหมือนกัน แต่ตัวเด่นคือ ALP และ GGT — จะถูกถ้าเป็นชาย 68 ปี ตัวเหลืองไม่ปวด คันมาก อุจจาระซีด <b>ALP 780 ALT 110</b> นึกถึงมะเร็งหัวตับอ่อน",
+   "<b>Hemolysis</b> ให้ bilirubin สูงและ AST ขึ้นได้ แต่เป็น <b>indirect bilirubin</b> และ ALT แทบไม่ขึ้น — จะถูกถ้าเป็นคน G6PD deficiency ซีดลงเร็ว ปัสสาวะสีโคล่า LDH สูง haptoglobin ต่ำ",
+   "<b>Chronic hepatitis B/C หรือ cirrhosis</b> มัก ALT ขึ้นไม่กี่เท่า และ albumin ต่ำ INR ยาวเรื้อรัง — จะถูกถ้าเป็นคน HBsAg บวกมาหลายปี ALT 90 <b>เกล็ดเลือดต่ำ ม้ามโต</b> และไม่มีอาการเฉียบพลัน"
+  ],
+  "trap": "มักเขียนแค่ว่า \"ค่าตับสูง\" แล้วข้ามไป DDx — ต้องเขียนชื่อ pattern พร้อม <b>R ratio</b> และชนิดของ bilirubin ก่อน แล้วปิดด้วยการขอ <b>INR และดู encephalopathy</b> เพื่อไม่พลาดตับวายเฉียบพลัน",
+  "summary": [
+   "แกน: <b>AST/ALT &gt;1,000 + ALP &lt;2 เท่า</b> = hepatocellular injury เฉียบพลัน",
+   "R ratio = (ALT/ULN) ÷ (ALP/ULN): <b>&gt;5 hepatocellular · 2–5 mixed · &lt;2 cholestatic</b>",
+   "ไวรัส: ขอ <b>anti-HAV IgM, HBsAg + anti-HBc IgM, anti-HEV IgM</b>, anti-HCV/HCV RNA",
+   "Ischemic hepatitis: มีช่วงความดันตกหรือหัวใจล้มเหลว <b>LDH สูงมาก ขึ้นเร็วลงเร็ว</b>ในไม่กี่วันเมื่อแก้ perfusion ได้",
+   "ยา/สารพิษ: <b>acetaminophen</b>, INH, rifampicin, PZA, สมุนไพร และเห็ดพิษ",
+   "ที่เหลือ: <b>นิ่วใน CBD ระยะแรก</b> (ALT ลงเร็ว ALP ตามขึ้น), AIH, Wilson, Budd–Chiari",
+   "ตับวายเฉียบพลัน = <b>INR ≥1.5 + encephalopathy</b> ในคนไม่มี cirrhosis → ส่งต่อศูนย์ปลูกถ่ายตับ"
+  ],
+  "mnemonic": "<b>\"พันขึ้นไป: ไวรัส–ช็อก–ยา\"</b> แล้วตามด้วย นิ่ว ภูมิ ทองแดง",
+  "guide": "ACG Clinical Guideline: Evaluation of Abnormal Liver Chemistries 2017; ACG Clinical Guidelines: Acute Liver Failure 2023; Harrison's Principles of Internal Medicine 21st ed. (2022)",
+  "opinion": "<b>เห็นด้วยกับ DDx สามข้อในสมุด ความมั่นใจสูง</b> แม้ท้ายโน้ตมีเครื่องหมาย ? · ตัวเลข bilirubin และ albumin <b>Claude เติมเอง</b> เพราะ recall ให้แค่ค่าประมาณ · ตอนสอบระบุยา acetaminophen และขอ INR",
+  "variants": [
+   "หญิง 20 ปี กิน paracetamol 15 g เมื่อ 10 ชั่วโมงก่อน ALT 3,000 → <b>N-acetylcysteine ทันที</b>",
+   "ชายหลัง cardiac arrest 1 วัน ALT 5,200 LDH 8,000 → <b>ischemic hepatitis</b> แก้ perfusion",
+   "ชาย 19 ปี ตัวเหลือง ซีดจาก hemolysis ALP ต่ำ มี tremor → <b>Wilson disease</b> ส่ง ceruloplasmin",
+   "กินยาต้านวัณโรค 3 สัปดาห์ คลื่นไส้ ตัวเหลือง ALT 900 → <b>หยุด INH, rifampicin และ PZA</b>"
+  ]
+ },
+ "MDCU74|RoX|13": {
+  "interp": "ชายสูบบุหรี่มานาน น้ำหนักลดหลายกิโลใน 3 เดือน ให้อ่าน CXR = <b>ก้อนสงสัยมะเร็งปอดในปอดที่เป็น COPD</b> คะแนนอยู่ที่บรรยาย <b>hyperinflation และก้อน</b>ให้ครบ แล้วสรุปโรคทั้งสอง",
+  "why": "ควันบุหรี่ทำลายผนังถุงลมและทำให้หลอดลมเล็กตีบ ลมจึงค้าง กะบังลมถูกกดจน<b>แบนราบ</b> เห็นซี่โครงหน้าเกิน 6–7 ซี่ และหัวใจเรียวแคบ ควันเดียวกันยังก่อการกลายพันธุ์ของเยื่อบุหลอดลม คนที่มี COPD จึงเสี่ยงมะเร็งปอดสูงกว่าคนสูบบุหรี่ที่ปอดปกติ เงาทึบ<b>เกิน 3 cm เรียก mass</b> และขอบเป็นแฉกเกิดจากเนื้อมะเร็งลามตาม interstitium ชวนคิดถึงมะเร็ง น้ำหนักลดบอกว่าโรคอาจลุกลามแล้ว ภาพฟิล์มยืนยันโรคไม่ได้ ต้องต่อด้วย <b>CT และชิ้นเนื้อ</b> และในไทยต้องส่งเสมหะแยก TB คู่กัน · recall เขียนเพียง <b>\"น่าจะ lung cancer ใน COPD\"</b>",
+  "wrong": [
+   "<b>Pulmonary tuberculosis</b> ทำให้น้ำหนักลดและมีเงาที่ upper lobe ได้ แต่มักเป็น infiltrate ปนโพรงและ fibrosis — จะถูกถ้าเป็นชาย 45 ปี ไข้ต่ำ เหงื่อออกกลางคืน ไอ 2 เดือน และ <b>sputum AFB หรือ GeneXpert บวก</b>",
+   "<b>Lung abscess</b> เห็นเป็นก้อนกลมได้ แต่มีโพรงผนังหนาพร้อม <b>air–fluid level</b> — จะถูกถ้าเป็นชายติดสุรา ฟันผุ ไข้สูง ไอเสมหะเหม็นมา 2 สัปดาห์ และเงาอยู่ segment ที่สำลักลงง่าย",
+   "<b>COPD อย่างเดียว</b> อธิบาย hyperinflation ได้และผอมลงได้ช้า ๆ แต่ไม่ทำให้เกิดก้อน — จะถูกถ้าเป็นชาย 65 ปี หอบเรื้อรัง ฟิล์มมีแค่กะบังลมแบน <b>ไม่มี mass และเทียบฟิล์มเก่าไม่เปลี่ยน</b>",
+   "<b>Solitary pulmonary nodule ชนิด benign</b> เช่น granuloma หรือ hamartoma ขนาดไม่เกิน 3 cm ขอบเรียบ — จะถูกถ้าเป็นคนไม่สูบบุหรี่ ก้อน 1 cm มี<b>แคลเซียมแบบ popcorn</b> และขนาดคงที่เกิน 2 ปี"
+  ],
+  "trap": "เห็นก้อนแล้วรีบเขียน lung cancer โดยไม่บรรยาย <b>กะบังลมแบนและจำนวนซี่โครง</b> จึงเสียคะแนน COPD ทั้งส่วน — ให้ไล่ปอดทั้งสองข้างก่อน แล้วจึงบอกก้อนตาม <b>ตำแหน่ง ขนาด ขอบ โพรง</b>",
+  "summary": [
+   "แกน: <b>hyperinflation + mass</b> ในคนสูบบุหรี่น้ำหนักลด = มะเร็งปอดใน COPD จนกว่าจะพิสูจน์ได้",
+   "COPD ในฟิล์ม: <b>กะบังลมแบน ซี่โครงหน้า &gt;6–7 ซี่ ปอดดำ หัวใจเรียว</b> ± bullae",
+   "คำเรียก: <b>≤3 cm = nodule · &gt;3 cm = mass</b> และต้องขอฟิล์มเก่ามาเทียบขนาดทุกครั้ง",
+   "ขอบชวนมะเร็ง: <b>spiculated, lobulated</b> ผนังโพรงหนา ไม่มีแคลเซียมแบบ benign โตกว่าเดิม",
+   "มองหาการลุกลาม: <b>hilar node, effusion, collapse, ซี่โครงถูกกัด</b>",
+   "ตรวจต่อ: <b>CT chest with contrast รวม adrenal</b> → bronchoscopy/EBUS หรือ CT-guided biopsy → PET-CT, MRI brain",
+   "เนื้อเป็น non-squamous ส่ง <b>EGFR, ALK, ROS1 และ PD-L1</b> · COPD ยืนยันด้วย post-BD FEV₁/FVC &lt;0.7"
+  ],
+  "mnemonic": "<b>\"แบน–เยอะ–ดำ–เรียว แล้วมีก้อน\"</b> = COPD ที่มีมะเร็งซ่อนอยู่",
+  "guide": "NCCN Guidelines: Non-Small Cell Lung Cancer 2025; GOLD Report 2025; Harrison's Principles of Internal Medicine 21st ed. (2022)",
+  "opinion": "<b>เห็นด้วยกับ recall ความมั่นใจปานกลางเรื่องโรค แต่ต่ำเรื่องคำบรรยาย</b> เพราะ<b>สมุดไม่มีรูปฟิล์ม</b> ตำแหน่งและขนาดก้อนเป็นภาพที่คาดไว้ ไม่ใช่ของจริง · ตอนสอบบรรยายตามที่เห็น และใส่ TB เป็น DDx",
+  "variants": [
+   "ก้อน apex ขวา ปวดแขน หนังตาตก รูม่านตาเล็ก → <b>Pancoast tumor</b> กดเบียด sympathetic chain",
+   "ก้อน hilar มีโพรง Ca 13 PTH ต่ำ → <b>squamous cell carcinoma หลั่ง PTHrP</b>",
+   "คนสูบบุหรี่ หน้าและคอบวม เส้นเลือดที่อกโป่ง → <b>SVC syndrome</b> ทำ CT chest ด่วนและยกหัวสูง",
+   "ก้อนกลางปอด Na 118 ไม่บวม urine osmolality สูง → <b>SIADH จาก small cell lung cancer</b>"
+  ]
+ },
+ "MDCU74|RoX|14": {
+  "interp": "ภาพตะกอนปัสสาวะของคนที่มี hematuria เห็นแท่งทรงกระบอกอัดด้วยเม็ดกลมขอบชัด = <b>RBC cast</b> ถามสองส่วน คือ <b>สิ่งที่เห็นพร้อมความหมาย</b> และ <b>DDx ของ glomerulonephritis</b>",
+  "why": "Cast เกิดจาก <b>Tamm–Horsfall protein</b> แข็งตัวเป็นแม่พิมพ์ในท่อไตส่วนปลาย สิ่งที่ติดอยู่ข้างในจึงมาจากไตเท่านั้น ไม่ใช่กระเพาะปัสสาวะหรือท่อปัสสาวะ เมื่อในแท่งเป็นเม็ดเลือดแดงเต็มแปลว่าเลือดรั่วผ่าน <b>glomerular basement membrane ที่อักเสบ</b> คือ glomerulonephritis จากนั้นแยกสาเหตุด้วย <b>C3</b> เพราะโรคที่ immune complex กระตุ้น complement จะใช้ C3 จนต่ำ เช่น PSGN, lupus, MPGN และ endocarditis ส่วน IgA nephropathy, ANCA และ anti-GBM มักมี C3 ปกติ ถ้า Cr ขึ้นในหลักวันถึงสัปดาห์คือ <b>RPGN</b> ต้องเจาะไตด่วน · ลายมือสีน้ำเงินข้างภาพเขียน <b>\"RBC cast\"</b>",
+  "wrong": [
+   "<b>WBC cast</b> เป็นแท่งเหมือนกัน แต่เซลล์ใหญ่กว่า มีนิวเคลียสและ granule — จะถูกถ้าเป็นหญิง 25 ปี ไข้หนาวสั่น เคาะเจ็บ CVA พบแบคทีเรียในปัสสาวะ = <b>acute pyelonephritis</b> หรือพบใน interstitial nephritis",
+   "<b>Muddy brown granular cast</b> เป็นแท่งสีน้ำตาลเม็ดหยาบ ไม่เห็นขอบเซลล์ชัด — จะถูกถ้าเป็นผู้ป่วยช็อก 2 วัน ปัสสาวะน้อย <b>FENa เกิน 2%</b> ซึ่งบอก acute tubular necrosis",
+   "<b>เลือดออกจากนิ่วหรือมะเร็งทางเดินปัสสาวะ</b> มี RBC มากได้ แต่รูปร่างกลมปกติและไม่มี cast — จะถูกถ้าเป็นชายสูบบุหรี่ 60 ปี ปัสสาวะแดงไม่เจ็บ <b>มีลิ่มเลือด ไม่มี proteinuria</b> → CT urography + cystoscopy",
+   "<b>Nephrotic syndrome ล้วน</b> เช่น minimal change ตะกอนเป็น fatty cast และ oval fat body ไม่ใช่ RBC cast — จะถูกถ้าเป็นคนบวมทั้งตัว <b>UPCR 8 g/g</b> albumin 1.8 และปัสสาวะไม่มีเลือด"
+  ],
+  "trap": "ตอบ \"hematuria\" หรือ \"cast\" เฉย ๆ ไม่พอ ต้องบอกว่าเป็นแท่งที่มี <b>RBC อยู่ข้างใน</b> และแปลเป็น <b>glomerulonephritis</b> · DDx ให้จัดตาม C3 สูงต่ำ แทนการไล่ชื่อโรคลอย ๆ",
+  "summary": [
+   "แกน: <b>RBC cast = เลือดออกจาก glomerulus = glomerulonephritis</b> ต่างจากเลือดจากนิ่วหรือเนื้องอกที่ไม่มี cast",
+   "C3 ต่ำ: <b>PSGN, lupus nephritis, MPGN/C3G, endocarditis, cryoglobulinemia</b>",
+   "C3 ปกติ: <b>IgA nephropathy, ANCA vasculitis, anti-GBM disease</b> และ IgA vasculitis ที่มี purpura ขา",
+   "เวลาหลังติดเชื้อ: IgAN <b>1–2 วัน</b> · PSGN <b>1–3 สัปดาห์</b>หลังเจ็บคอ หรือ 3–6 สัปดาห์หลังผิวหนังอักเสบ",
+   "Cr ขึ้นเร็ว = <b>RPGN</b> → biopsy ด่วน + pulse steroid ± cyclophosphamide/rituximab",
+   "ไอเป็นเลือดร่วม = <b>pulmonary–renal syndrome</b> นึกถึง anti-GBM และ ANCA",
+   "ชุดตรวจ: Cr, UPCR, <b>C3/C4, ASO, ANA, anti-dsDNA, ANCA, anti-GBM</b>, HBV/HCV"
+  ],
+  "mnemonic": "<b>\"แท่งแดง = ไตอักเสบ\"</b> แล้วถาม C3: ต่ำคือ คอ–ลูปัส–ลิ้นหัวใจ",
+  "guide": "KDIGO Clinical Practice Guideline for the Management of Glomerular Diseases 2021; Harrison's Principles of Internal Medicine 21st ed. (2022)",
+  "opinion": "<b>เห็นด้วยกับสมุดว่าเป็น RBC cast ความมั่นใจสูง</b> รูปตรงกับคำตอบ · ส่วน DDx <b>ไฟล์ไม่มีเฉลย</b> จัดตาม C3 เอง · โน้ตในสมุดรวม IgAN กับกลุ่ม immune complex ซึ่งถูก แต่ C3 มักปกติ",
+  "variants": [
+   "เด็ก 8 ปี แผลพุพองที่ขาหายไป 3 สัปดาห์ บวม ปัสสาวะสีโคล่า → <b>PSGN</b> ส่ง C3 และ anti-DNase B",
+   "ชาย 24 ปี ปัสสาวะแดงหลังเจ็บคอ 1 วัน C3 ปกติ → <b>IgA nephropathy</b>",
+   "ชาย 30 ปี ไอเป็นเลือด Cr 5 anti-GBM บวก → <b>plasma exchange + steroid + cyclophosphamide</b>",
+   "หญิง 26 ปี ผื่นแก้ม ปวดข้อ C3/C4 ต่ำ → <b>lupus nephritis</b> เจาะไตเพื่อแบ่ง class"
+  ]
+ },
+ "MDCU71|RoX|Skin1": {
+  "interp": "ชายหนุ่มมีคู่นอนหลายคน มีตุ่มเนื้อไม่เจ็บที่องคชาต ผิวขรุขระคล้ายดอกกะหล่ำ = <b>condyloma acuminata</b> ถามสามอย่าง คือ บรรยาย โรค และ <b>เชื้อก่อโรคกับปัจจัยเสี่ยงมะเร็ง</b> ซึ่งเป็นคนละสายพันธุ์",
+  "why": "HPV เข้าเซลล์ชั้น basal ผ่านรอยถลอกตอนมีเพศสัมพันธ์ แล้วทำให้ keratinocyte แบ่งตัวจนผิวงอกเป็นปุ่มซ้อนกัน จึงเห็นเป็น <b>skin-colored cauliflower-like papules</b> สายพันธุ์ <b>6 และ 11 ก่อหูดราว 90%</b> แต่แทบไม่รวมตัวเข้า DNA ของเซลล์ จึงเป็น low-risk ส่วน <b>16 และ 18</b> สร้าง E6 ที่ทำลาย p53 และ E7 ที่จับ Rb เซลล์จึงกลายเป็นมะเร็งได้ บุหรี่และภูมิคุ้มกันต่ำทำให้กำจัดเชื้อไม่ได้และเพิ่มความเสี่ยง คนไข้คนเดียวติดหลายสายพันธุ์พร้อมกันได้ · ไฟล์เขียน <b>\"Malignancy risk factor: HPV 16, 18; smoking\"</b>",
+  "wrong": [
+   "<b>Condyloma lata</b> ของ secondary syphilis เป็นตุ่มที่อวัยวะเพศเหมือนกัน แต่<b>ผิวเรียบ แบน แฉะ</b> และมีเชื้อมาก — จะถูกถ้าเป็นชายที่มีผื่นฝ่ามือฝ่าเท้า ต่อมน้ำเหลืองโต และ RPR 1:64",
+   "<b>Pearly penile papules</b> เป็นตุ่มเล็กขนาดเท่ากัน เรียงแถวเป็นระเบียบรอบ corona เป็นลักษณะปกติ — จะถูกถ้าเป็นชาย 20 ปี ตุ่ม 1 mm <b>เรียงรอบขอบ glans</b> มานานหลายปีไม่เปลี่ยน ไม่ต้องรักษา",
+   "<b>Molluscum contagiosum</b> เป็นตุ่มจากไวรัสที่ติดทางเพศสัมพันธ์ได้ แต่ผิวเรียบมันวาวและ<b>มีรอยบุ๋มตรงกลาง</b> — จะถูกถ้าเป็นตุ่มโดม 3 mm ที่หัวหน่าว บีบแล้วได้แกนขาว",
+   "<b>Bowenoid papulosis</b> เกิดจาก HPV 16 เป็นตุ่มแบนสีน้ำตาลเข้ม ผิวค่อนข้างเรียบ — จะถูกถ้าเป็นหลายตุ่มสีคล้ำที่ลำองคชาต และ<b>ชิ้นเนื้อเป็น squamous cell carcinoma in situ</b>"
+  ],
+  "trap": "จุดหลอกอยู่ที่ข้อ c: เขียน HPV 16, 18 เป็น<b>ตัวก่อหูด</b> — ให้แยกสองบรรทัด บรรทัดแรก <b>เชื้อก่อหูด 6, 11</b> บรรทัดที่สอง <b>ความเสี่ยงมะเร็ง 16, 18 และบุหรี่</b>",
+  "summary": [
+   "แกน: ตุ่ม<b>สีเนื้อ ผิวดอกกะหล่ำ ไม่เจ็บ</b> ที่อวัยวะเพศ = condyloma acuminata",
+   "ก่อหูด: <b>HPV 6, 11</b> (low-risk) · ก่อมะเร็งองคชาต ปากมดลูก ทวารหนัก: <b>HPV 16, 18</b> (high-risk)",
+   "เสี่ยงมะเร็งเพิ่ม: <b>สูบบุหรี่ HIV หรือยากดภูมิ</b> phimosis/ไม่ขลิบ และอักเสบเรื้อรัง",
+   "ทาเองที่บ้าน: <b>podophyllotoxin หรือ imiquimod</b> (ห้าม podophyllin/podophyllotoxin ในหญิงตั้งครรภ์)",
+   "แพทย์ทำ: <b>cryotherapy, TCA 80–90%, ตัดหรือจี้ไฟฟ้า</b> · รักษาแล้วเป็นซ้ำได้บ่อย",
+   "ตรวจร่วมทุกคน: <b>syphilis, HIV</b>, gonorrhea, chlamydia และแนะนำคู่นอนมาตรวจด้วย ใช้ถุงยางลดการแพร่ได้บางส่วน",
+   "Biopsy เมื่อ<b>สีคล้ำ แข็ง เป็นแผล เลือดออก หรือไม่ตอบสนองต่อการรักษา</b>"
+  ],
+  "mnemonic": "<b>\"6–11 หูดหงอนไก่ · 16–18 มะเร็งร้าย\"</b>",
+  "guide": "CDC Sexually Transmitted Infections Treatment Guidelines 2021 หัวข้อ Anogenital Warts; Fitzpatrick's Dermatology 9th ed. (2019)",
+  "opinion": "<b>เห็นด้วยกับไฟล์เรื่องโรคและความเสี่ยงมะเร็ง ความมั่นใจสูง</b> · ไฟล์เขียนแค่ HPV 16, 18 ไม่ได้บอก<b>ตัวก่อหูดจริงคือ 6, 11</b> จึงเติมให้ · ตอนสอบเขียนแยกสองกลุ่ม และเสนอคัดกรอง syphilis กับ HIV",
+  "variants": [
+   "หญิงตั้งครรภ์ 20 สัปดาห์ มีหูดหงอนไก่ → <b>cryotherapy หรือ TCA</b> เลี่ยง podophyllotoxin และ imiquimod",
+   "หูดก้อนใหญ่ลามลึก โตเร็ว กัดเนื้อข้างเคียง → <b>Buschke–Löwenstein tumor</b> ตัดออกและส่งชิ้นเนื้อ",
+   "หญิง 30 ปี pap smear พบ HSIL → <b>colposcopy + biopsy</b> เชื้อหลักคือ HPV 16",
+   "เด็กหญิง 12 ปี ยังไม่มีเพศสัมพันธ์ ขอป้องกัน → <b>วัคซีน HPV 9 สายพันธุ์</b>"
+  ]
+ },
+ "MDCU71|RoX|Skin2": {
+  "interp": "หญิง 35 ปี น้ำหนักขึ้น ช้ำง่าย หน้าท้องมีแถบแตกลายกว้างสีม่วง = <b>Cushing's syndrome</b> ถามบรรยายผิว วินิจฉัย และ<b>อาการแสดงอื่น 4 อย่าง</b> คะแนนครึ่งหนึ่งอยู่ที่ข้อหลัง",
+  "why": "Cortisol ที่สูงนานสลาย collagen และยับยั้ง fibroblast <b>ผิวจึงบางและฉีก</b>เมื่อไขมันหน้าท้องดันออก มองเห็นหลอดเลือดข้างใต้เป็นสีม่วง และแถบกว้างเกิน 1 cm ต่างจากลายของคนอ้วนหรือตั้งครรภ์ที่แคบและซีด หลอดเลือดเปราะทำให้ช้ำง่าย cortisol ย้ายไขมันมาที่หน้า ต้นคอ และลำตัว สลาย<b>กล้ามเนื้อต้นแขนต้นขา</b> และจับ mineralocorticoid receptor จนความดันสูง อาการที่แยกจากอ้วนธรรมดาได้ดีที่สุดคือ <b>ช้ำง่าย หน้าแดง กล้ามเนื้อต้นขาอ่อนแรง และ striae ม่วงกว้าง</b> · ไฟล์เขียน <b>\"Moon face, buffalo hump, facial plethora, proximal muscle weakness, hypertension\"</b>",
+  "wrong": [
+   "<b>Striae distensae จากอ้วนหรือตั้งครรภ์</b> เป็นแถบแตกที่หน้าท้องเหมือนกัน แต่แคบ สีชมพูแล้วจางเป็นขาว — จะถูกถ้าเป็นหญิงหลังคลอด 6 เดือน <b>แถบขาวกว้าง 3 mm</b> ไม่ช้ำง่าย แรงดี",
+   "<b>Metabolic syndrome/อ้วนธรรมดา</b> มีพุง ความดันและน้ำตาลสูงได้ แต่ผิวไม่บางและแรงต้นขาปกติ — จะถูกถ้าเป็นชาย BMI 34 มี acanthosis nigricans <b>ลุกจากเก้าอี้โดยไม่ใช้มือได้</b>",
+   "<b>Hypothyroidism</b> น้ำหนักขึ้นและหน้าบวมได้ แต่ผิวแห้งหนา ขี้หนาว และชีพจรช้า — จะถูกถ้าเป็นหญิงท้องผูก เสียงแหบ <b>reflex คลายตัวช้า TSH 60</b>",
+   "<b>PCOS</b> อ้วน ขนดก ประจำเดือนไม่มาเหมือนกัน แต่ไม่มีผิวบางหรือ striae ม่วง — จะถูกถ้าเป็นหญิง 22 ปี ประจำเดือนห่างตั้งแต่วัยรุ่น สิวมาก และ <b>1-mg DST กด cortisol ได้ปกติ</b>"
+  ],
+  "trap": "เขียนแค่ \"striae\" โดยไม่บอก<b>ความกว้างและสีม่วง</b>จะดูเหมือนคนอ้วนทั่วไป · อีกจุดคือลืมถาม<b>ยาชุด ยาลูกกลอน ยาหม้อ</b> ซึ่งเป็นสาเหตุที่พบบ่อยในไทย ก่อนส่งตรวจฮอร์โมน",
+  "summary": [
+   "แกน: <b>striae ม่วงกว้าง &gt;1 cm + ช้ำง่าย</b> ในคนน้ำหนักขึ้นแบบลงพุง แขนขาลีบ = Cushing's syndrome",
+   "ห้าอย่างในไฟล์: <b>moon face, buffalo hump, plethora, proximal weakness, HT</b>",
+   "เติมได้: supraclavicular fat pad, ผิวบาง, central obesity, สิว ขนดก, <b>กระดูกพรุน เบาหวาน</b> ติดเชื้อง่าย ประจำเดือนผิดปกติ",
+   "สาเหตุบ่อยสุดคือ <b>steroid จากภายนอก</b> ซักยาก่อนส่งตรวจเสมอ",
+   "คัดกรองอย่างน้อย 2 วิธีผิดปกติ: <b>1-mg DST, late-night salivary cortisol, 24-h UFC</b>",
+   "1-mg DST: กินยา 23.00 น. เจาะ 8.00 น. ผิดปกติเมื่อ cortisol <b>&gt;1.8 µg/dL</b>",
+   "ยืนยันแล้วเจาะ <b>ACTH</b>: ต่ำ → CT ต่อมหมวกไต · ปกติ/สูง → MRI pituitary แล้วแยก ectopic"
+  ],
+  "mnemonic": "<b>\"หน้ากลม คอหนอก ท้องลายม่วง ขาไม่มีแรง ความดันแรง\"</b>",
+  "guide": "Endocrine Society Clinical Practice Guideline: The Diagnosis of Cushing's Syndrome 2008; Harrison's Principles of Internal Medicine 21st ed. (2022)",
+  "opinion": "<b>เห็นด้วยกับไฟล์ทุกข้อ ความมั่นใจสูง</b> · ไฟล์เขียน purplish striae เฉย ๆ ตอนสอบเติมคำว่า <b>wide &gt;1 cm</b> และเลือกตอบ facial plethora กับ proximal weakness ก่อน เพราะจำเพาะกว่า moon face",
+  "variants": [
+   "กินยาลูกกลอนมา 2 ปี หน้ากลม หยุดเองแล้วความดันตก → <b>adrenal crisis</b> ให้ hydrocortisone 100 mg IV",
+   "Cushing ชัด ไม่ได้ใช้ steroid ACTH ต่ำมาก → <b>CT ต่อมหมวกไต</b> หา adenoma",
+   "ชายสูบบุหรี่ K 2.4 ผิวคล้ำ ACTH สูงมาก → <b>ectopic ACTH จาก small cell lung cancer</b>",
+   "ACTH สูงเล็กน้อย MRI พบก้อน pituitary 11 mm → <b>transsphenoidal surgery</b>"
+  ]
+ },
+ "MDCU72|RoA|Skin": {
+  "interp": "ภาพท้องแขนมีวงและปื้นสีขาวกว่าผิว บางส่วนรวมกัน = <b>pityriasis versicolor</b> ถามสี่ข้อ คือ บรรยาย โรค <b>การตรวจพร้อมผลที่คาด</b> และการรักษา คะแนนแยกโรคอยู่ที่ <b>KOH</b>",
+  "why": "<b>Malassezia</b> เป็นยีสต์ประจำผิวที่ชอบไขมันและเหงื่อ เมื่ออากาศร้อนชื้นจะเปลี่ยนเป็นรูปสายราแล้วรุกชั้น stratum corneum สาร <b>azelaic acid</b> ที่มันสร้างไปยับยั้ง tyrosinase ทำให้ melanocyte สร้างเม็ดสีน้อยลง ผื่นจึงเป็น <b>hypopigmented ไม่ใช่ depigmented</b> และมีขุยละเอียดเมื่อขูด ในหนึ่งแผ่น KOH จึงเห็นทั้ง<b>ยีสต์แตกหน่อและสายราสั้น</b> เชื้ออยู่ตื้น ยาทาจึงพอ แต่สีผิวกลับช้าเป็นเดือนเพราะต้องรอ melanocyte ทำงานใหม่ · ไฟล์เขียน <b>\"10% KOH: Budding yeasts and short hyphae\"</b> และ topical ketoconazole",
+  "wrong": [
+   "<b>Vitiligo</b> เป็นวงขาวเหมือนกัน แต่<b>ขาวสนิทแบบ depigmented</b> ขอบชัด ไม่มีขุย และสว่างจ้าใต้ Wood's lamp — จะถูกถ้าเป็นวงขาวชอล์กสมมาตรที่หลังมือและรอบปาก KOH ลบ",
+   "<b>Pityriasis alba</b> เป็นปื้นจางขอบไม่ชัด ขุยบาง มักที่แก้มเด็ก — จะถูกถ้าเป็นเด็ก 8 ปี มีประวัติ <b>atopic dermatitis</b> ปื้นจางที่แก้มสองข้าง และขูด KOH ไม่พบเชื้อ",
+   "<b>Tuberculoid leprosy</b> เป็นปื้นจางได้ แต่<b>ชา ขนร่วง เหงื่อไม่ออก</b> และเส้นประสาทโต — จะถูกถ้าเป็นปื้นเดียวขอบชัดที่แขน ทดสอบสัมผัสเบาแล้วไม่รู้สึก คลำ ulnar nerve ได้หนา",
+   "<b>Tinea corporis</b> เป็นเชื้อราที่ขูดพบได้เหมือนกัน แต่เป็นวงแดง ขอบ active มีขุย ตรงกลางจาง — จะถูกถ้าเป็นผื่นวงคันมาก และ KOH พบ <b>septate branching hyphae</b> ไม่มียีสต์"
+  ],
+  "trap": "เห็นวงขาวแล้วตอบ vitiligo — ให้มองว่า<b>จางหรือขาวสนิท</b> และเขียนว่าขูดแล้วมีขุยละเอียด · ผล KOH ต้องมี<b>ทั้งยีสต์และ hyphae สั้น</b> ถ้าเขียน hyphae อย่างเดียวจะกลายเป็น tinea",
+  "summary": [
+   "แกน: <b>hypopigmented macules/patches + ขุยละเอียด</b> = pityriasis versicolor จาก Malassezia",
+   "ตำแหน่งที่พบบ่อย: ลำตัวส่วนบน คอ ต้นแขน ซึ่งมี sebum มาก · กระตุ้นด้วย<b>เหงื่อ อากาศร้อนชื้น ผิวมัน</b>",
+   "สีได้หลายแบบ: <b>ขาวจาง น้ำตาล หรือชมพู</b> จึงชื่อ versicolor",
+   "10% KOH: <b>budding yeasts + short hyphae</b> (spaghetti and meatballs)",
+   "Wood's lamp อาจเรือง<b>เหลืองทองถึงเขียวอมเหลือง</b> ช่วยดูขอบเขต แต่ไม่เรืองก็ตัดโรคไม่ได้",
+   "รักษา: <b>topical ketoconazole หรือ selenium sulfide</b> · กว้างหรือเป็นซ้ำใช้ itraconazole/fluconazole กิน",
+   "บอกผู้ป่วย: <b>ไม่ติดต่อ สีกลับช้าหลายเดือน</b> และเป็นซ้ำได้ ไม่ใช่รักษาล้มเหลว"
+  ],
+  "mnemonic": "<b>\"เกลื้อน = สปาเกตตีกับลูกชิ้น\"</b> · กลาก = เส้นมีข้อไม่มีลูกชิ้น",
+  "guide": "Fitzpatrick's Dermatology 9th ed. (2019) บท Superficial Fungal Infection; Harrison's Principles of Internal Medicine 21st ed. (2022)",
+  "opinion": "<b>เห็นด้วยกับไฟล์ทุกข้อ ความมั่นใจสูง</b> · รูปเห็น hypopigmented ตรงกัน แต่ปื้นตรงกลาง<b>รวมกันเป็นแผ่น</b> ไม่ได้แยกเป็นวงทั้งหมด ตอนสอบเติม some confluent และ fine scale ได้",
+  "variants": [
+   "ผื่นเกลื้อนทั่วลำตัว ทายาแล้วเป็นซ้ำ 3 ครั้ง → <b>itraconazole กิน</b> และแชมพู ketoconazole ป้องกันช่วงหน้าร้อน",
+   "ขอยาเกลื้อนเป็น oral ketoconazole → <b>ไม่ให้</b> เพราะเสี่ยงตับอักเสบรุนแรง",
+   "ตุ่มหนองคันรอบรูขุมขนที่หลังวัยรุ่น ไม่มีสิวอุดตัน → <b>Malassezia folliculitis</b>",
+   "ปื้นขาวหลังแผลไฟไหม้หาย ไม่มีขุย → <b>post-inflammatory hypopigmentation</b>"
+  ]
+ },
+ "MDCU72|RoB|Skin": {
+  "interp": "ภาพผื่นวงแหวนสีแดงบนผิวมีขน ขอบแดงมีขุย ตรงกลางจางลง คัน = <b>tinea corporis</b> ถามสี่ข้อ คือ บรรยาย โรค ตรวจ และรักษา คำที่ให้คะแนนคือ <b>active border, scale และ central clearing</b>",
+  "why": "Dermatophyte กิน <b>keratin</b> ในชั้นหนังกำพร้าแล้วลามออกเป็นวงรัศมี ขอบนอกจึงเป็นจุดที่เชื้อยังมีชีวิตและร่างกายกำลังตอบสนอง เห็นเป็น<b>ขอบแดงนูนมีขุย</b> ส่วนตรงกลางเชื้อถูกกำจัดไปแล้วจึงจางลง ด้วยเหตุนี้ต้อง<b>ขูดที่ขอบ</b> KOH ละลาย keratin เหลือสายราให้เห็นเป็น <b>septate branching hyphae</b> และ arthroconidia ยาทา terbinafine ยับยั้ง squalene epoxidase ฆ่าเชื้อที่ผิวได้ แต่ซึมไม่ถึงรากผมและเล็บ จึงใช้<b>ยากินใน tinea capitis และ onychomycosis</b> · ไฟล์เขียน <b>\"annular patch with active border covered with scale\"</b> และ topical terbinafine",
+  "wrong": [
+   "<b>Nummular eczema</b> เป็นวงกลมแดงคันมีขุยเหมือนกัน แต่<b>แดงแฉะทั่ววง ไม่จางตรงกลาง</b> — จะถูกถ้าเป็นผื่นรูปเหรียญหลายวงที่ขาในคนผิวแห้ง KOH ลบ และดีขึ้นด้วย topical steroid",
+   "<b>Granuloma annulare</b> เป็นวงแหวนได้ แต่ขอบเป็นตุ่มสีเนื้อเรียงกัน <b>ไม่มีขุยและไม่ค่อยคัน</b> — จะถูกถ้าเป็นวงที่หลังมือเด็ก ผิวเรียบ อยู่มาหลายเดือน",
+   "<b>Pityriasis rosea</b> ที่มี herald patch วงเดียวดูคล้ายกลากมาก แต่ขุยเกาะ<b>ด้านในของขอบ</b> — จะถูกถ้าเป็นวัยรุ่นที่ 1 สัปดาห์ต่อมามีวงรีเล็กเรียงตามแนวซี่โครงทั่วหลัง KOH ลบ",
+   "รักษาด้วย <b>topical steroid หรือยาผสม steroid</b> ผื่นแดงลดชั่วคราวแต่เชื้อลามเป็น tinea incognito — จะถูกถ้าเป็น<b>ผื่น eczema ที่ขูด KOH แล้วไม่พบเชื้อ</b>"
+  ],
+  "trap": "บอกแค่ว่า \"ขูดผิวส่ง KOH\" เสียคะแนนตำแหน่ง ต้องระบุว่า<b>ขูดที่ขอบ active</b> และผลต้องมีคำว่า <b>septate</b> · ข้อรักษาอย่าลืมว่าศีรษะกับเล็บใช้ยากิน",
+  "summary": [
+   "แกน: <b>annular + active scaly border + central clearing + คัน</b> = tinea จาก dermatophyte",
+   "ชื่อตามตำแหน่ง: ตัว corporis · ขาหนีบ cruris · เท้า pedis · ศีรษะ <b>capitis</b> · เล็บ <b>unguium</b>",
+   "10% KOH จากขอบ: <b>septate branching hyphae ± arthroconidia</b> · เพาะเชื้อเมื่อ KOH ลบแต่ยังสงสัย",
+   "ทา <b>terbinafine หรือ azole</b> เลยขอบผื่นราว 2 cm และต่ออีก 1–2 สัปดาห์หลังหาย",
+   "ยากินเมื่อ: <b>capitis, เล็บ, ผื่นกว้าง, ภูมิต่ำ, ทาไม่หาย</b>",
+   "ห้ามทา steroid เดี่ยว เพราะเกิด <b>tinea incognito</b> ขอบหายแต่เชื้อลาม",
+   "ป้องกัน: <b>เช็ดให้แห้ง ไม่ใช้ผ้าร่วมกัน</b> และดูแมวหรือสุนัขที่บ้านซึ่งเป็นแหล่งของ Microsporum canis"
+  ],
+  "mnemonic": "<b>\"กลากลามที่ขอบ ขูดที่ขอบ ทาเลยขอบ\"</b>",
+  "guide": "Fitzpatrick's Dermatology 9th ed. (2019) บท Superficial Fungal Infection; Harrison's Principles of Internal Medicine 21st ed. (2022)",
+  "opinion": "<b>เห็นด้วยกับไฟล์ ความมั่นใจสูง</b> รูปเป็นวงแดงขอบมีขุยตรงกลางจางจริง · ไฟล์เขียนแค่ tinea จึงเติมชื่อ <b>corporis</b> ตามตำแหน่งผิวเรียบ · ตอนสอบเขียน central clearing ซึ่งไฟล์ไม่ได้ใส่",
+  "variants": [
+   "เด็ก 6 ปี ผมร่วงเป็นหย่อม เส้นผมหักเป็นจุดดำ ต่อมหลังหูโต → <b>tinea capitis</b> ให้ยากิน",
+   "เล็บเท้าหนาเหลือง KOH บวก → <b>terbinafine 250 mg/วัน 12 สัปดาห์</b> ตรวจ LFT ก่อน",
+   "ผื่นขาหนีบแดงจัด มีตุ่ม satellite เข้าถุงอัณฑะ → <b>candidiasis</b> ไม่ใช่ tinea cruris",
+   "ปื้นน้ำตาลแดงที่รักแร้ เรือง coral-red ใต้ Wood's lamp → <b>erythrasma</b>"
+  ]
+ }
+}

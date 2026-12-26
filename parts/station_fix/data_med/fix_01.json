@@ -1,0 +1,614 @@
+{
+ "MDCU78|RoB|7": {
+  "flag": "⚠ ไฟล์ไม่มีประวัติและไม่มีเฉลย — เฉลยจากการอ่านภาพ = right MCA infarction · แก้คำตอบ 26 ธ.ค. 2026 หลังเปิดรูปเทียบซ้ำ (เดิมอ่านเป็น isodense subdural hematoma)",
+  "seen": "CT brain ข้ออื่น: MDCU75 RoD ข้อ 24 (left MCA infarct) · MDCU77 RoC ข้อ 3 (SDH)",
+  "subs": {
+   "1": {
+    "ans": "Non-contrast CT brain, axial, ระดับ lateral ventricles · <b>ซีกขวา (ด้านซ้ายของภาพ)</b>: <b>large wedge-shaped hypodensity ในเขต right middle cerebral artery (MCA)</b> (frontal–temporal–parietal ด้านข้าง) กินทั้ง gray และ white matter <b>ถึง cortex</b> — <b>loss of gray–white differentiation</b> · เขต ACA (ด้านในหน้าผาก) และ PCA (ท้ายทอย) ยังปกติ · <b>Sulcal effacement</b> ซีกขวา · <b>Right lateral ventricle ถูกกดจนแทบมองไม่เห็น</b> · <b>Midline shift ไปทางซ้าย</b> · ซีกซ้ายมี sulci และ ventricle ปกติ · ไม่เห็น hyperdense hemorrhage และไม่เห็น extra-axial collection",
+    "points": [
+     "Hypodensity กว้างในเขต right MCA ถึง cortex / loss of gray–white differentiation",
+     "Midline shift ไปทางซ้าย",
+     "Sulcal effacement / ventricle ขวาถูกกด"
+    ],
+    "kw": [
+     [
+      "hypodens",
+      "mca",
+      "middle cerebral",
+      "gray.?white",
+      "grey.?white",
+      "infarct"
+     ],
+     [
+      "midline shift",
+      "shift",
+      "subfalcine"
+     ],
+     [
+      "effac",
+      "sulc",
+      "compress",
+      "ventricle",
+      "ventricular"
+     ]
+    ],
+    "crit": [
+     0,
+     1
+    ],
+    "rubric": "ได้ = บอกว่ามี hypodensity ตามเขต MCA ขวา + mass effect (sulcal effacement, ventricle ถูกกด, midline shift) · บางส่วน = บอก mass effect แต่ไม่บอกตำแหน่ง/เขตหลอดเลือด",
+    "exp": "Infarction = ดำตามเขตหลอดเลือด กินทั้ง gray และ white matter ถึง cortex · vasogenic edema จาก tumor = ดำเฉพาะ white matter เว้น cortex · isodense SDH = เสี้ยวนอกสมอง ดัน gray–white junction เข้าด้านใน · ดำชัดหลัง 12–24 ชม. บวมสุดวันที่ 2–5"
+   },
+   "2": {
+    "ans": "<b>Large right MCA territory infarction (acute–subacute ischemic stroke) with cerebral edema, mass effect and leftward midline shift</b> — เสี่ยง malignant MCA infarction → ปรึกษาประสาทศัลย์ประเมิน decompressive hemicraniectomy",
+    "points": [
+     "Right MCA infarction / ischemic stroke"
+    ],
+    "kw": [
+     [
+      "infarct",
+      "ischemic stroke",
+      "mca"
+     ]
+    ],
+    "crit": [
+     0
+    ]
+   }
+  }
+ },
+ "MDCU76|RoA|1": {
+  "title": "CXR — describe and diagnose (large right middle–lower opacity)",
+  "subs": {
+   "1": {
+    "ans": "<b>ข้อมูลภาพ</b>: ชื่อ-สกุล วันที่ เวลา · <b>Chest PA upright</b> · <b>Technical</b>: inspiration พอ, ไม่ rotate มาก, exposure พอ · <b>Soft tissue/bones</b>: ปกติ · <b>Trachea และหลอดลมใหญ่</b>: <b>เบนไปทางขวา</b> (ถูกดึงเข้าหาฝั่งที่ทึบ = volume loss) · <b>Right hemithorax</b>: <b>homogeneous opacity ที่ middle–lower zone ขวา</b> ขอบบนคมและ<b>ลาดต่ำลงไปทางด้านข้าง</b> = minor fissure (ลูกศรขาว) และ major fissure (ลูกศรดำ) ถูกดึงลง ไม่ใช่ meniscus ที่ต้องสูงด้านข้าง · <b>ขอบหัวใจขวาหาย</b> (RML) และ <b>right hemidiaphragm กับ costophrenic angle มองไม่เห็น</b> (RLL) · ไม่เห็น air bronchogram ชัด · ปอดขวาส่วนบนที่เหลือโปร่ง · <b>Left lung</b>: ปกติ CP angle ซ้ายคม · <b>Heart</b>: ประเมินขนาดไม่ได้เพราะขอบขวาหาย · <b>Left hemidiaphragm</b>: ปกติ เห็น gastric bubble",
+    "points": [
+     "ชื่อ วันที่ ท่า (PA upright) + technical",
+     "Heart / left lung / bones",
+     "Homogeneous opacity right middle–lower hemithorax",
+     "Trachea / mediastinum เบนไปขวา (volume loss)",
+     "Fissure ถูกดึงลง ขอบบนลาดต่ำออกด้านข้าง (ไม่ใช่ meniscus)",
+     "ขอบหัวใจขวาหาย + hemidiaphragm/CP angle ขวาหาย"
+    ],
+    "kw": [
+     [
+      "\\bpa\\b",
+      "upright",
+      "technical",
+      "inspirat",
+      "rotat",
+      "exposure",
+      "penetrat"
+     ],
+     [
+      "heart",
+      "หัวใจ",
+      "left lung",
+      "bone"
+     ],
+     [
+      "homogen",
+      "opaci",
+      "ทึบ",
+      "right lower",
+      "right hemithorax"
+     ],
+     [
+      "trachea",
+      "mediastin",
+      "volume loss",
+      "เบน",
+      "shift"
+     ],
+     [
+      "fissure",
+      "ลาด",
+      "slop"
+     ],
+     [
+      "costophrenic",
+      "cp angle",
+      "\\bcpa\\b",
+      "diaphragm",
+      "silhouette",
+      "heart border"
+     ]
+    ],
+    "crit": [
+     2,
+     3
+    ],
+    "secs": [
+     [
+      "อ่านเป็นระบบ",
+      0,
+      30
+     ],
+     [
+      "Findings",
+      2,
+      70
+     ]
+    ],
+    "rubric": "ได้ = อ่านเป็นระบบ + homogeneous opacity right middle–lower zone + trachea/fissure ถูกดึงเข้าหา (volume loss) + ขอบหัวใจขวาและ hemidiaphragm หาย · บางส่วน = บอกแค่ 'ทึบที่ปอดขวาล่าง'",
+    "exp": "แยก 3 อย่างที่ทึบทั้งครึ่งล่าง: <b>collapse</b> = volume loss ดึง trachea/fissure/hilum เข้าหา ขอบบนลาดต่ำออกด้านข้าง · <b>effusion</b> = meniscus สูงด้านข้าง และดัน mediastinum ไปฝั่งตรงข้ามเมื่อน้ำมาก · <b>consolidation</b> = air bronchogram ปริมาตรคงเดิม · RML ลบขอบหัวใจขวา · RLL ลบกะบังลมขวา"
+   },
+   "2": {
+    "ans": "<b>Combined right middle and right lower lobe collapse (atelectasis)</b> — ตำแหน่งอุดที่ <b>bronchus intermedius</b> · สาเหตุที่ต้องหา: <b>มะเร็งหลอดลม</b> (ผู้ใหญ่ สูบบุหรี่), เสมหะอุด (หลังผ่าตัด/ใส่ท่อ), สิ่งแปลกปลอม, endobronchial TB · <b>DDx: right pleural effusion</b> (คำตอบในคีย์รุ่นพี่ — แต่ effusion มากต้องดัน trachea ไปซ้ายและมี meniscus สูงด้านข้าง) หรือมีทั้งสองอย่างร่วมกัน · <b>ขั้นต่อไป</b>: chest ultrasound ยืนยันว่ามีน้ำหรือไม่ → <b>contrast-enhanced CT chest → bronchoscopy + biopsy</b> · ถ้าพบน้ำจึงทำ ultrasound-guided thoracentesis ส่ง Light's criteria, cell count, culture, ADA, cytology",
+    "points": [
+     "Right middle + lower lobe collapse/atelectasis (DDx right pleural effusion)",
+     "CT chest / bronchoscopy หาจุดอุดกั้น (± ultrasound แยกน้ำ)"
+    ],
+    "kw": [
+     [
+      "collapse",
+      "atelect",
+      "effusion",
+      "น้ำในช่องเยื่อหุ้มปอด"
+     ],
+     [
+      "\\bct\\b",
+      "bronchosc",
+      "ultrasound",
+      "thoracent"
+     ]
+    ],
+    "crit": [
+     0
+    ],
+    "exp": "RML + RLL ยุบพร้อมกัน = จุดอุดอยู่ที่ <b>bronchus intermedius</b> จึงต้องส่องกล้องหามะเร็งในผู้ใหญ่ที่สูบบุหรี่ · ถ้าเจาะพบน้ำ ใช้ Light's criteria: pleural/serum protein &gt; 0.5, pleural/serum LDH &gt; 0.6, pleural LDH &gt; 2/3 ULN (เข้า ≥1 ข้อ = exudate)"
+   }
+  }
+ },
+ "MDCU77|RoB|5": {
+  "subs": {
+   "1": {
+    "ans": "<b>Technical</b>: PA erect, inspiration พอ, no rotation, ค่อนข้าง underexposed · <b>Trachea</b>: อยู่กลางหรือ<b>เอียงขวาเล็กน้อย</b> ไม่ถูกดันไปซ้ายทั้งที่ทึบมาก · <b>Right hemithorax</b>: <b>homogeneous opacification ของ mid–lower zone</b> ไม่มี air bronchogram · <b>ขอบบนเป็น meniscus (สูงด้านนอก ลาดต่ำเข้าหา hilum)</b> และขอบปอดห่างจากผนังอกด้านข้าง · <b>ลบ right heart border, right hemidiaphragm และ right CPA</b> · ปอดส่วนบนขวายังมีอากาศ · <b>Left lung</b>: ปกติ · Heart: ขนาดประเมินยาก (ขอบขวาหาย) · Bones/soft tissue: ไม่มี lytic lesion ชัด · <b>Impression</b>: <b>large right pleural effusion ร่วมกับ RML + RLL atelectasis</b> (trachea ไม่ถูกดันออก = มี volume loss ร่วม)",
+    "points": [
+     "Technical (PA erect, inspiration, rotation, exposure)",
+     "Trachea กลาง/เอียงขวาเล็กน้อย ไม่ถูกดันออก",
+     "Opacification right mid–lower zone (no air bronchogram) + meniscus",
+     "Silhouette: ลบ right heart border / hemidiaphragm / CPA",
+     "Pleural effusion ร่วมกับ volume loss (collapse)"
+    ],
+    "kw": [
+     [
+      "\\bpa\\b",
+      "erect",
+      "inspirat",
+      "rotation",
+      "expos",
+      "penetrat"
+     ],
+     [
+      "trachea",
+      "หลอดลม"
+     ],
+     [
+      "opaci",
+      "ทึบ",
+      "homogen",
+      "right lower",
+      "rll",
+      "rml",
+      "menisc"
+     ],
+     [
+      "silhouette",
+      "heart border",
+      "hemidiaphragm",
+      "costophrenic",
+      "\\bcpa\\b",
+      "obliterat"
+     ],
+     [
+      "collapse",
+      "atelect",
+      "volume loss",
+      "effusion"
+     ]
+    ],
+    "crit": [
+     2,
+     3
+    ],
+    "secs": [
+     [
+      "อ่านเป็นระบบ",
+      0,
+      30
+     ],
+     [
+      "Findings",
+      2,
+      70
+     ]
+    ],
+    "rubric": "ได้ = อ่านเป็นระบบ + opacity ขวากลาง–ล่าง ขอบบนเป็น meniscus + silhouette sign + trachea ไม่ถูกดันออก + แปลเป็น effusion ร่วมกับ collapse"
+   },
+   "2": {
+    "ans": "<b>Large right pleural effusion ร่วมกับ right middle และ lower lobe atelectasis</b> ในผู้สูบบุหรี่ 40 pack-years → <b>สงสัย bronchogenic carcinoma (malignant effusion ± central tumor อุด bronchus intermedius)</b> · แผน: <b>ultrasound + thoracentesis</b> ส่ง protein, LDH, cell count, cytology, culture, ADA → <b>CT chest with contrast</b> → <b>bronchoscopy + biopsy</b>",
+    "points": [
+     "Right pleural effusion + RML/RLL collapse (atelectasis)",
+     "สาเหตุ: bronchogenic carcinoma"
+    ],
+    "kw": [
+     [
+      "collapse",
+      "atelect",
+      "effusion"
+     ],
+     [
+      "carcinoma",
+      "cancer",
+      "malignan",
+      "มะเร็ง",
+      "tumor",
+      "tumour",
+      "obstruct"
+     ]
+    ],
+    "crit": [
+     0,
+     1
+    ]
+   }
+  }
+ },
+ "MDCU76|RoA|2": {
+  "subs": {
+   "1": {
+    "ans": "<b>ข้อมูล</b>: ชื่อ-สกุล วันที่ เวลาที่ทำ · <b>Calibration</b>: 25 mm/s, 10 mm/mV (standard) · <b>Rate</b>: ~<b>55–56 /min</b> (300 ÷ ช่องใหญ่ระหว่าง R–R ~5.5 หรือ QRS ~9 ตัวใน 10 วินาที × 6) → <b>bradycardia</b> · <b>Rhythm</b>: regular, <b>P wave นำหน้าทุก QRS</b>, P บวกใน I, II และลบใน aVR → <b>sinus rhythm</b> · <b>Axis</b>: QRS บวกใน I และ II → <b>normal axis</b> · <b>P wave</b>: ปกติ · <b>PR interval</b>: ~0.16 s ปกติ (0.12–0.20 s) · <b>QRS</b>: <b>กว้าง ~0.13 s (≥0.12 s)</b>, <b>rsR′ ใน V1–V2 (R′ สูงกว่า r)</b>, <b>S wave ปลายกว้างใน I, aVL</b> → <b>right bundle branch block (RBBB)</b> · ไม่มี pathologic Q ไม่มี LVH voltage · <b>QT</b>: ไม่ยาว (&lt; ½ R–R) · <b>ST segment</b>: ไม่มี ST elevation · <b>T wave</b>: กลับใน V1 (secondary change จาก RBBB) และ aVR, upright ใน I, II, V2–V6 · <b>สรุป: sinus bradycardia ~55/min with RBBB, normal axis, no acute ST change</b>",
+    "points": [
+     "ชื่อ วันที่ calibration 25 mm/s 10 mm/mV",
+     "Rate ~56/min → bradycardia",
+     "Sinus rhythm (P นำหน้าทุก QRS, P บวกใน I, II, aVF)",
+     "Normal axis",
+     "PR interval ปกติ",
+     "QRS กว้าง ≥0.12 s + rsR′ V1 = RBBB",
+     "QT ไม่ยาว",
+     "ไม่มี ST elevation; T กลับใน V1 จาก RBBB"
+    ],
+    "kw": [
+     [
+      "calibrat",
+      "25 mm",
+      "10 mm",
+      "standard"
+     ],
+     [
+      "bradycard",
+      "56",
+      "55",
+      "rate",
+      "ช้า"
+     ],
+     [
+      "sinus",
+      "p wave",
+      "p before",
+      "p นำ"
+     ],
+     [
+      "axis",
+      "แกน"
+     ],
+     [
+      "\\bpr\\b",
+      "pr interval"
+     ],
+     [
+      "rbbb",
+      "right bundle",
+      "rsr",
+      "wide",
+      "กว้าง"
+     ],
+     [
+      "\\bqt",
+      "qtc"
+     ],
+     [
+      "\\bst\\b",
+      "st segment",
+      "t wave",
+      "isoelectric"
+     ]
+    ],
+    "crit": [
+     1,
+     2,
+     7
+    ],
+    "secs": [
+     [
+      "ข้อมูล + calibration",
+      0,
+      10
+     ],
+     [
+      "Rate + rhythm",
+      1,
+      40
+     ],
+     [
+      "ส่วนอื่น",
+      3,
+      50
+     ]
+    ],
+    "rubric": "ได้ = อ่านครบลำดับ (calibration, rate, rhythm, axis, P, PR, QRS, QT, ST, T) + rate ~56 → bradycardia + sinus rhythm + RBBB (QRS กว้าง rsR′ ใน V1) · บางส่วน = บอกแค่ rate/rhythm"
+   }
+  }
+ },
+ "MDCU74|RoX|7": {
+  "subs": {
+   "1": {
+    "ans": "<b>Rate</b>: ventricular rate ราว <b>84/min</b> (14 QRS ใน 10 วินาที × 6) · <b>Rhythm</b>: <b>irregularly irregular</b> (R–R ไม่เท่ากันและไม่มีแบบแผน) · <b>P wave</b>: <b>ไม่มี P wave ที่ชัดเจน</b> — baseline เป็น <b>fibrillatory (f) waves</b> ขนาดเล็กไม่สม่ำเสมอ · <b>PR</b>: วัดไม่ได้ · <b>QRS</b>: <b>แคบ</b> (&lt;120 ms) — ไม่มี BBB/aberrancy · <b>Axis</b>: ปกติ · <b>Negative findings</b>: ไม่มี ST elevation/depression ที่มีนัยสำคัญ, ไม่มี pathologic Q, ไม่มี LVH, ไม่มี delta wave (WPW), ไม่มี flutter wave แบบฟันเลื่อย, QT ไม่ยาว",
+    "points": [
+     "Irregularly irregular rhythm",
+     "ไม่มี P wave / f waves",
+     "Narrow QRS",
+     "Ventricular rate (~84/min, 80–90)",
+     "ไม่มี ST-T change / Q wave",
+     "ไม่มี LVH / delta wave / flutter wave"
+    ],
+    "kw": [
+     [
+      "irregular",
+      "ไม่สม่ำเสมอ"
+     ],
+     [
+      "no p",
+      "ไม่มี p",
+      "absent p",
+      "f wave",
+      "fibrillatory"
+     ],
+     [
+      "narrow",
+      "แคบ",
+      "qrs"
+     ],
+     [
+      "rate",
+      "hr",
+      "อัตรา",
+      "80",
+      "84",
+      "90",
+      "bpm",
+      "/min"
+     ],
+     [
+      "st",
+      "q wave",
+      "ischemi",
+      "infarct"
+     ],
+     [
+      "lvh",
+      "delta",
+      "wpw",
+      "flutter"
+     ]
+    ],
+    "crit": [
+     0,
+     1
+    ],
+    "secs": [
+     [
+      "Positive",
+      0,
+      60
+     ],
+     [
+      "Negative",
+      4,
+      40
+     ]
+    ]
+   },
+   "2": {
+    "ans": "<b>Atrial fibrillation with controlled ventricular rate (~84/min), narrow QRS</b> · ข้อตรวจร่างกายที่สัมพันธ์ (โน้ตสมุด): <b>pulse irregularly irregular ('totally irregular')</b>, <b>pulse deficit</b> (HR ที่หัวใจ &gt; ชีพจรที่ข้อมือ), <b>varying intensity of S1</b>, <b>ไม่มี a wave ใน JVP</b> (เพราะไม่มี atrial contraction) · ต่อ: หาสาเหตุ (thyroid, HT, valvular, ischemia, alcohol, OSA), CHA₂DS₂-VA → anticoagulation, rate control (BB/non-DHP CCB; digoxin/amiodarone ถ้า HF)",
+    "points": [
+     "Atrial fibrillation",
+     "Ventricular response (controlled)"
+    ],
+    "kw": [
+     [
+      "atrial fib",
+      "\\baf\\b",
+      "af ",
+      "หัวใจห้องบนสั่นพลิ้ว"
+     ],
+     [
+      "rvr",
+      "rapid",
+      "ventricular response",
+      "controlled"
+     ]
+    ],
+    "crit": [
+     0
+    ]
+   }
+  }
+ },
+ "MDCU75|RoD|8": {
+  "subs": {
+   "1": {
+    "ans": "<b>Rate</b> ~55/min (R–R ~5.5 ช่องใหญ่ กระดาษ 25 mm/s) · <b>Rhythm</b>: regular, <b>sinus</b> (P นำ QRS ทุกตัว, upright ใน II, ไม่มี ectopic) · <b>Axis</b>: normal (QRS บวกใน I, II, aVF) · <b>P wave</b> ปกติ · <b>PR</b> ~0.16–0.20 s (ไม่มี AV block) · <b>QRS</b> แคบ ~0.08–0.10 s (<b>ไม่มี BBB</b>) · <b>R wave progression</b>: <b>QS ที่ V1–V4 (loss of R = pathologic Q)</b> · <b>ST segment</b>: <b>ST elevation V1–V6 รูป convex</b> มากที่สุดที่ V2–V4, V1 และ V6 ยกเล็กน้อย, aVL ยกเล็กน้อย, <b>reciprocal ST depression ที่ III และ aVF</b> · <b>T wave</b>: ตัวตั้ง กว้าง ต่อเนื่องกับ ST ใน V2–V5, ไม่มี T inversion ชัด · <b>QT</b> ไม่ยาวชัด · ไม่มี LVH",
+    "points": [
+     "Rate ~55–60 regular sinus (P นำ QRS)",
+     "Axis ปกติ / PR ปกติ / QRS แคบ",
+     "ST elevation V1–V5/V6 (convex)",
+     "QS/loss of R wave V1–V4 (Q wave)",
+     "Reciprocal ST depression (III, aVF)"
+    ],
+    "kw": [
+     [
+      "rate",
+      "regular",
+      "sinus",
+      "55",
+      "60",
+      "brady"
+     ],
+     [
+      "axis",
+      "normal",
+      "pr",
+      "qrs",
+      "narrow",
+      "แคบ"
+     ],
+     [
+      "st.?elevat",
+      "st ยก",
+      "v1",
+      "v2",
+      "v3",
+      "v4",
+      "tombstone",
+      "convex"
+     ],
+     [
+      "\\bq\\b",
+      "qs",
+      "loss of r",
+      "poor r",
+      "r progress",
+      "q wave"
+     ],
+     [
+      "reciprocal",
+      "depress",
+      "iii",
+      "avr",
+      "avf"
+     ]
+    ],
+    "crit": [
+     2,
+     3
+    ],
+    "secs": [
+     [
+      "พื้นฐาน",
+      0,
+      30
+     ],
+     [
+      "ส่วนสำคัญ",
+      2,
+      70
+     ]
+    ]
+   }
+  }
+ },
+ "MDCU75|RoD|24": {
+  "subs": {
+   "3": {
+    "ans": "<b>(1) POCT blood glucose</b> (แยก hypoglycemia ที่ทำให้ hemiparesis ล้อเลียน stroke — ผล <b>80 mg/dL = ปกติ</b> ไม่ใช่ hypoglycemia/ไม่มีข้อห้ามเรื่องน้ำตาล) · <b>(2) Non-contrast CT brain (emergency)</b> เพื่อ <b>แยก hemorrhage</b> ก่อนให้ rt-PA/antithrombotic · <b>แปลผล CT</b>: แผ่นล่างเห็น <b>hyperdense left MCA sign</b> (เส้นขาวตามแนว M1 = ลิ่มเลือดในหลอดเลือด ไม่ใช่เลือดออกในสมอง) · แผ่นบนเห็น <b>acute, well-demarcated, homogeneous hypodense wedge-shaped area</b> ที่ <b>left hemisphere</b> (ด้านขวาของภาพ) ใน <b>MCA territory: frontal–parietal–temporal</b> + <b>loss of grey–white differentiation</b> · มี <b>sulcal effacement</b> + กดเบียด left lateral ventricle เล็กน้อย (mild mass effect) · <b>ไม่มี intracranial hemorrhage</b> · ไม่เห็น midline shift ชัด · = <b>large acute left MCA infarct</b> (hypodensity ชัดบน CT แปลว่าเกิดมานานราว &gt;6 ชม. สอดคล้อง LKW เที่ยงคืน) · ตรวจต่อ: EKG (AF), CBC, BUN/Cr, electrolytes, coagulation (PT/INR), CTA/MRA (ยืนยัน LVO), echocardiogram (valve, thrombus)"
+   }
+  }
+ },
+ "MDCU77|RoD|6": {
+  "flag": "⚠ ไม่มีรูปในไฟล์ — ข้อนี้ฝึกบรรยายสิ่งที่คาดว่าจะเห็น · ไฟล์ให้แค่ 'CXR copd + lung mass' — ประวัติ Claude แต่ง · ตำแหน่ง mass Claude สมมติเป็น left upper zone",
+  "subs": {
+   "1": {
+    "ans": "PA upright, technical adequate · <b>Hyperinflation</b>: เห็น anterior ribs &gt; 6–7 / posterior ribs &gt; 10, <b>flattened hemidiaphragms</b>, <b>hyperlucent lung fields</b> ลด peripheral vascular markings (± bullae), <b>narrow tubular heart</b> = COPD/emphysema · <b>Mass</b>: <b>solitary rounded/lobulated opacity ขนาด ~5 cm (&gt; 3 cm) ที่ left upper zone</b> ขอบไม่เรียบ/<b>spiculated</b> ± cavity (ผนังหนาไม่เรียบ → squamous cell) · ดูเพิ่ม: <b>hilar/mediastinal widening</b> (lymph node), <b>pleural effusion</b>, rib destruction (bone mets/Pancoast), <b>collapse/consolidation ส่วนปลาย</b> (endobronchial obstruction), hemidiaphragm สูงข้างเดียว (phrenic nerve) · trachea midline"
+   }
+  }
+ },
+ "MDCU78|RoD|2": {
+  "flag": "⚠ ภาพชุดตรวจเป็นตัวอย่างในไฟล์ ขึ้นเฉพาะขีด C (ผลลบ) — ในข้อสอบจริงอาจารย์ให้ผลขึ้นขีด C และ A (influenza A positive)"
+ },
+ "MDCU78|RoD|8": {
+  "imgAlt": "Peripheral blood smear: เม็ดเลือดแดงส่วนใหญ่ขนาดและสีปกติ · บางเซลล์ที่ติดเชื้อมีขนาดใหญ่กว่าเซลล์รอบข้าง สีซีด มีจุดชมพูละเอียดทั่วเซลล์ ภายในมีตัวเชื้อรูปร่างไม่แน่นอนแผ่เป็นเส้นสาย มีจุดโครมาตินแดง 1 จุด บางเซลล์มีเชื้อแบ่งเป็น 12–16 ก้อนเล็ก · เม็ดเลือดขาวปกติ เกล็ดเลือดลดลง"
+ },
+ "MDCU78|RoA|6": {
+  "subs": {
+   "1": {
+    "ans": "<b>Numerous polymorphonuclear leukocytes</b> (pus) with <b>Gram-negative bacilli</b> (rods สีชมพู) — ภาพนี้ bipolar staining ไม่ชัด (ถ้าเห็นหัวท้ายเข้มแบบ 'safety pin' ให้นึกถึง <i>B. pseudomallei</i>)"
+   }
+  }
+ },
+ "MDCU77|RoB|1": {
+  "subs": {
+   "1": {
+    "ans": "<b>Numerous polymorphonuclear leukocytes (neutrophils)</b> = pus · with <b>Gram-negative bacilli</b> (rods สีชมพู) อยู่เดี่ยวหรือต่อคู่ <b>มีวงใส (halo) รอบตัวเชื้อ = capsule</b> → เข้ากับ <i>Klebsiella</i> · ภาพนี้ไม่เห็น <b>bipolar 'safety-pin'</b> ชัด (ถ้าเห็นให้นึกถึง <i>B. pseudomallei</i>)"
+   }
+  }
+ },
+ "MDCU78|RoA|8": {
+  "subs": {
+   "1": {
+    "ans": "<b>Amylase 450 และ lipase 680 สูง &gt; 3 เท่าของค่าปกติ</b> (ULN amylase ~100–125, lipase ~60) · AST/ALT สูงเล็กน้อย (~2 เท่า) · ALP ปกติ/สูงเล็กน้อย · total bilirubin สูงเล็กน้อย (direct ~50%) · <b>ALT &lt; 150 U/L</b> → ไม่ชี้ชัดว่าเป็น gallstone pancreatitis (ALT &gt; 150 มี PPV ราว 85–95% สำหรับ biliary cause)"
+   }
+  }
+ },
+ "MDCU77|RoA|4": {
+  "subs": {
+   "1": {
+    "ans": "(1) <b>Amylase ~5× และ lipase ~6× ULN</b> (&gt; 3× ULN) → เข้าเกณฑ์ <b>acute pancreatitis</b> ร่วมกับอาการปวดท้องแบบตับอ่อน (revised Atlanta: 2 ใน 3 ข้อ) · (2) <b>Transaminase สูง</b> (ALT 3.75× ULN) + ALP สูงเล็กน้อย → <b>R ratio = (150/40)/(140/120) ≈ 3.2 = mixed pattern</b> · (3) <b>Hyperbilirubinemia</b> (TB 4.0) · <b>ALT &gt; 150 U/L (≥ 3× ULN) ใน 48 ชม.แรกบ่งชี้ gallstone pancreatitis</b> (PPV ราว 85–95%)"
+   }
+  }
+ },
+ "XX|RoX|XX-IDA": {
+  "subs": {
+   "1": {
+    "ans": "<b>RBC</b>: <b>hypochromic microcytic anemia</b>, anisocytosis 3+ &gt; poikilocytosis 2+, moderate <b>pencil cells (elliptocytes)</b>, some <b>teardrop cells</b>, few target cells, few polychromasia (ไม่มี basophilic stippling/nRBC) · <b>WBC</b>: normal number and proportion, no abnormal cell (ตามสมุด — ไม่เห็น WBC ใน field นี้) · <b>Plt</b>: <b>thrombocytosis</b>, normal morphology (ตามสมุด — ใน field นี้เห็นไม่มากชัด)"
+   }
+  }
+ },
+ "XX|RoX|XX-Thyro": {
+  "subs": {
+   "1": {
+    "ans": "<b>Graves' disease</b> (เหมาะสุด — diffuse goiter) · <b>Painless (silent) thyroiditis</b> (ระยะ thyrotoxic อาจนานถึง 2–3 เดือน) · <b>Subacute (de Quervain) thyroiditis</b> (คอเจ็บ ESR สูง) · (สมุดตอบ <b>toxic adenoma</b> และ <b>toxic multinodular goiter</b> — เข้ากว่าเมื่อคลำได้ก้อน; สมุดตัด thyroiditis เพราะอาการ 2 เดือน) · อื่น ๆ: exogenous thyroid hormone (ต่อมมักไม่โต) · <b>ไม่ใช่</b> TSH-secreting adenoma เพราะ TSH ต้องไม่ต่ำ"
+   }
+  }
+ },
+ "MDCU75|RoB|2": {
+  "subs": {
+   "1": {
+    "ans": "<b>Gram-positive cocci</b> ติดสี<b>ม่วง–น้ำเงินเข้ม</b> ทรงกลม ขนาดเท่ากัน เรียงตัวเป็น<b>กลุ่มคล้ายพวงองุ่น (clusters)</b> ปนกับเรียงเดี่ยว/เป็นคู่/สายสั้น ๆ · พื้นหลังมีเซลล์/นิวเคลียสรูปรีและเส้นใยเนื้อเยื่อติดสีชมพู · ไม่พบ Gram-negative organism",
+    "exp": "Gram-positive cocci in clusters = Staphylococcus · in chains = Streptococcus/Enterococcus · lancet-shaped pairs = S. pneumoniae · ในสไลด์จริงของหนองควรเห็น PMN จำนวนมาก"
+   }
+  }
+ },
+ "MDCU75|RoA|16": {
+  "subs": {
+   "3": {
+    "ans": "<b>Parathyroidectomy</b> (การรักษาที่หายขาด) — ถ้า sestamibi/US ระบุต่อมเดียวชัดเจน ทำ <b>minimally invasive (focused) parathyroidectomy</b> ร่วมกับ intraoperative PTH (ลด >50% หลังตัด) · ข้อบ่งชี้ผ่าตัดใน asymptomatic PHPT (ตาม Fifth International Workshop 2022): อายุ &lt;50, Ca สูงกว่าค่าสูงสุดของปกติ &gt;1 mg/dL, T-score ≤−2.5 หรือ fracture, eGFR &lt;60, นิ่วไต/nephrocalcinosis, urinary Ca &gt;250 mg/วัน (หญิง) หรือ &gt;300 mg/วัน (ชาย) · และ<b>ทุกคนที่มีอาการ</b> · <b>ระหว่างรอ/ผ่าตัดไม่ได้</b>: ดื่มน้ำมาก หลีกเลี่ยง thiazide, ลิเธียม และการขาดน้ำ, Vitamin D ให้พอ, ออกกำลังกาย; <b>cinacalcet</b> (ลด Ca) ± bisphosphonate/denosumab (กระดูก) · hypercalcemic crisis (Ca &gt;14): IV saline + calcitonin ± zoledronic acid → ผ่าตัดเร็ว · หลังผ่าตัด: เฝ้า <b>hypocalcemia (hungry bone syndrome)</b>"
+   },
+   "1": {
+    "ans": "<b>Early image (15 นาที)</b>: ต่อมไทรอยด์ 2 กลีบ (รูปตัว V/butterfly) จับสาร tracer ชัดเจนทั้งสองข้าง และมี<b>จุดจับเข้มกว่าเป็น focus</b> ที่ <b>ขั้วล่าง (lower pole) ของกลีบทางด้านซ้ายของภาพ</b> · <b>Delayed image (2.5 ชม.)</b>: ไทรอยด์<b>ล้าง tracer ออกเกือบหมด (washout)</b> แต่ <b>focus ที่ขั้วล่างซ้ายของภาพยัง 'คงอยู่' (persistent uptake)</b> เด่นชัด ไม่มี ectopic focus ที่อื่นในภาพ · = <b>focal retained uptake ที่ lower pole ของกลีบไทรอยด์ ด้านเดียว</b> (ภาพมองจากด้านหน้า = ข้างขวาของผู้ป่วย)"
+   }
+  }
+ },
+ "MDCU74|RoX|3": {
+  "subs": {
+   "1": {
+    "ans": "<b>เปิด</b>: แนะนำตัว สร้างสัมพันธภาพ รักษาความลับ ถามความเข้าใจ/ความกังวล · <b>1. วางแผนก่อนตั้งครรภ์</b>: มีลูกได้ — ความเสี่ยงติดเชื้อจากแม่สู่ลูก (<b>PMTCT</b>) ลดเหลือ &lt;1% ถ้ากินยาต้านไวรัสสม่ำเสมอและ <b>viral load undetectable</b> ก่อนและตลอดการตั้งครรภ์ · กินยาต่อเนื่อง (สูตรที่มี dolutegravir ใช้ได้ในหญิงตั้งครรภ์) + กรดโฟลิก · ตรวจ VL/CD4 ก่อนตั้งครรภ์ ตรวจโรคติดต่อทางเพศสัมพันธ์ (syphilis, HBV) ทั้งคู่ · <b>2. ระหว่างตั้งครรภ์/คลอด</b>: ฝากครรภ์เร็ว · <b>ตรวจ viral load ช่วง 32–36 สัปดาห์</b> เพื่อวางแผนการคลอด: VL &lt;50 → คลอดทางช่องคลอดได้ · VL สูง (&gt;1,000) → <b>ผ่าตัดคลอดเมื่อ 38 สัปดาห์</b> + ให้ zidovudine (AZT) ระหว่างคลอด (ไทยใช้ชนิดกินเป็นหลัก) · <b>3. หลังคลอด</b>: ทารกได้ <b>ยาต้านไวรัสป้องกัน</b> (เสี่ยงต่ำ: AZT 4 สัปดาห์; เสี่ยงสูง: สูตรหลายตัว) + ตรวจ HIV PCR ทารกตามนัด · <b>แนวทางไทย: งดให้นมแม่ ใช้นมผสม</b> (รัฐสนับสนุน) · <b>4. เพศสัมพันธ์ (serodiscordant)</b>: <b>U=U — Undetectable = Untransmissible</b>: ถ้า VL &lt;200 copies/mL ต่อเนื่อง ≥6 เดือน จะไม่ส่งต่อเชื้อทางเพศสัมพันธ์ · ช่วงพยายามมีลูก: ตั้งใจมีเพศสัมพันธ์แบบไม่ใช้ถุงยางเฉพาะช่วงไข่ตก (timed intercourse) เมื่อ VL undetectable · สามีพิจารณา <b>PrEP</b> ถ้า VL ยังไม่ต่ำ/ไม่แน่ใจ · นอกช่วงนั้นใช้<b>ถุงยางอนามัย</b> (ป้องกัน STI อื่น) · สามีตรวจ HIV เป็นระยะ · <b>ปิด</b>: สรุป ถามคำถาม นัดติดตาม"
+   }
+  }
+ },
+ "MDCU75|RoD|20": {
+  "subs": {
+   "1": {
+    "ans": "(จากที่ผู้จดบรรยาย — ไม่มีรูป) <b>Non-contrast CT brain</b> · <b>Homogeneous hypodense lesion ที่ right cerebellar hemisphere</b> และ <b>บริเวณ pons ฝั่งขวา</b> (wedge/ตามเขต territory หลอดเลือด) · <b>ไม่มี loss of grey–white differentiation</b> (ตามโน้ตผู้จด — ในบริเวณที่ดำชัดมักเสียขอบเนื้อเทา-ขาวแล้ว ให้บรรยายตามภาพจริง) · ไม่มี hemorrhage · <b>mastoid air cells ปกติ</b> (ไม่มี mastoiditis/ cholesteatoma ที่ทำให้ cerebellar abscess) · <b>ลูกตาอยู่ตำแหน่งปกติ</b> (ไม่มี proptosis) · แนะนำดู 4th ventricle (effacement), hydrocephalus (obstructive จาก cerebellar swelling), mass effect, midline shift, basilar hyperdensity (hyperdense basilar artery sign)"
+   }
+  }
+ },
+ "MDCU76|RoC|4": {
+  "subs": {
+   "2": {
+    "ans": "<b>Acute right subdural hematoma (hemorrhage)</b> without significant midline shift · จัดการ: ABC, GCS/pupils, หยุด/แก้ antiplatelet-anticoagulant, ปรึกษา neurosurgery — ผ่าตัด (craniotomy) เมื่อหนา &gt;10 mm หรือ midline shift &gt;5 mm หรือ GCS ลดลง ≥2; ถ้าไม่ถึงเกณฑ์ observe + CT ซ้ำ · ภาพนี้ SDH กะด้วยตาหนาเกิน 10 mm → ปรึกษาประสาทศัลย์เรื่องผ่าตัด"
+   }
+  }
+ }
+}

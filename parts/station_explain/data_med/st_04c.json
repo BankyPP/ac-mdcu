@@ -1,0 +1,205 @@
+{
+ "XX|RoX|ASCE": {
+  "interp": "สถานีไข้เฉียบพลันช่วงระบาด = <b>influenza</b> ให้ทำสามอย่างต่อกัน คือ ซักประวัติ เลือกตรวจหนึ่งอย่าง และให้คำแนะนำ แกนที่เชื่อมทั้งสามคือ<b>ผู้ป่วยอยู่ในกลุ่มเสี่ยงโรครุนแรงหรือไม่</b>",
+  "why": "ไวรัสทำลายเยื่อบุทางเดินหายใจและกระตุ้น cytokine จำนวนมาก ไข้และ<b>ปวดเมื่อยจึงมาทันทีและแรง</b> ต่างจากหวัดที่น้ำมูกเด่น คำถามกลุ่มเสี่ยงเปลี่ยนการรักษาจริง เพราะคนอายุ ≥65 ปี ตั้งครรภ์ โรคเรื้อรัง หรือภูมิต่ำ ควรได้ <b>oseltamivir 75 mg วันละ 2 ครั้ง 5 วัน แม้เกิน 48 ชั่วโมง</b> ส่วนคนแข็งแรงได้ประโยชน์เมื่อเริ่มเร็วเท่านั้น สิ่งส่งตรวจคือ nasopharyngeal swab เพราะเชื้อมากที่สุดตรงนั้น และเลือก <b>RT-PCR</b> เพราะ rapid antigen ไวราว 50–70% ผลลบตัดโรคไม่ได้ · สมุดมีเพียงหัวข้อ <b>\"ASCE (influenza)\"</b> กับสามคำสั่ง ไฟล์ไม่มีเฉลย",
+  "wrong": [
+   "<b>ซักเฉพาะไข้กับไอ</b> ไม่ถามการตั้งครรภ์ โรคประจำตัว และภูมิคุ้มกัน จึงตัดสินใจเรื่องยาต้านไวรัสไม่ได้ — ที่ถูกคือถาม<b>กลุ่มเสี่ยงให้ครบ</b>แล้วพูดสรุปให้อาจารย์ได้ยินว่าเสี่ยงหรือไม่",
+   "<b>เลือก CBC หรือ CXR เป็นการตรวจเดียว</b> ทั้งที่ไม่บอกชนิดเชื้อ — จะถูกถ้าเป็นคนไข้วันที่ 4 หอบ SpO₂ 92% มี crackles ซึ่ง <b>CXR</b> ใช้หาปอดอักเสบแทรกซ้อน",
+   "<b>สั่ง oseltamivir ให้ทุกคน หรือจ่าย amoxicillin เผื่อไว้</b> — ที่ถูกคือให้ยาต้านไวรัสตาม<b>ความเสี่ยง ความรุนแรง และเวลา</b> ส่วนยาปฏิชีวนะใช้เมื่อมีหลักฐานแบคทีเรียแทรก",
+   "<b>แนะนำ ibuprofen หรือ aspirin ลดไข้</b>โดยยังไม่แยก dengue เสี่ยงเลือดออก และ aspirin ในเด็กเสี่ยง Reye syndrome — ที่ถูกคือให้ <b>paracetamol</b> และบอกอาการเตือนของไข้เลือดออก"
+  ],
+  "trap": "ให้คำแนะนำยาวเรื่องพักผ่อน แต่ลืม<b>อาการที่ต้องกลับมาทันที</b> และลืมบอกว่าหยุดงานถึงเมื่อไร — ปิดสถานีด้วยเกณฑ์ชัด ๆ คือ <b>ไข้ลงเองโดยไม่กินยาครบ 24 ชั่วโมง</b>",
+  "summary": [
+   "แกน: <b>ไข้เฉียบพลัน + ปวดเมื่อยมาก + ไอแห้ง</b> ในช่วงระบาด = influenza",
+   "กลุ่มเสี่ยง: <b>≥65 ปี เด็กเล็ก ตั้งครรภ์ โรคปอด/หัวใจ/ไต/DM ภูมิต่ำ BMI ≥40</b>",
+   "Red flag: หอบ เจ็บอก ซึม ปัสสาวะน้อย <b>ไข้ดีขึ้นแล้วกลับมาใหม่</b> (ปอดอักเสบซ้ำจาก S. aureus/pneumococcus)",
+   "ตรวจ: <b>nasopharyngeal swab RT-PCR</b> · อย่ารอผลก่อนให้ยาในรายรุนแรงหรือกลุ่มเสี่ยง",
+   "ยา: <b>oseltamivir 75 mg bid 5 วัน</b> ปรับตามไต · ลดไข้ด้วย paracetamol",
+   "แยกในไทย: <b>dengue, COVID-19, scrub typhus, leptospirosis</b> ถามจุดเลือดออก เข้าป่า ลุยน้ำ",
+   "โครงแนะนำ GETPAQ: ทักทาย <b>อธิบายโรค รักษา กันแพร่ ภาวะแทรกซ้อน ถามข้อสงสัย</b> + วัคซีนทุกปี"
+  ],
+  "mnemonic": "<b>\"เสี่ยงไหม–แยงจมูก–แยกตัว\"</b> ครบสามคำสั่งของสถานี",
+  "guide": "IDSA Clinical Practice Guidelines on Seasonal Influenza 2018; Harrison's Principles of Internal Medicine 21st ed. (2022); แนวทางไข้หวัดใหญ่ กรมควบคุมโรค",
+  "opinion": "<b>ไฟล์ไม่มีเฉลย</b> recall บอกแค่หัวข้อ influenza ส่วนบทผู้ป่วย Claude แต่งเอง <b>ความมั่นใจปานกลาง</b> หลักการถูกแต่ไม่รู้ตัวเลือก investigation จริง · ตอนสอบพูดชื่อกลุ่มเสี่ยงและ dengue ออกเสียง",
+  "variants": [
+   "หญิงตั้งครรภ์ 28 สัปดาห์ ไข้หวัดใหญ่วันที่ 3 → <b>เริ่ม oseltamivir ทันที</b>",
+   "ไข้ลงแล้ว 2 วัน กลับมาไข้สูง ไอเสมหะหนอง → <b>secondary bacterial pneumonia</b> ทำ CXR",
+   "ไข้วันที่ 3 ปวดกระบอกตา tourniquet test บวก เกล็ดเลือดลด → <b>dengue</b> งด NSAID",
+   "คนในหอผู้ป่วยสูงอายุป่วยหลายราย → <b>oseltamivir ป้องกันวันละครั้ง</b> และแยกผู้ป่วย"
+  ]
+ },
+ "XX|RoX|1": {
+  "interp": "ชายดื่มสุรา ปวดลิ้นปี่ทะลุหลัง โน้มตัวไปหน้าแล้วดีขึ้น = <b>acute pancreatitis</b> ให้ซักประวัติและบอก DDx 3 โรค คะแนนอยู่ที่ <b>LODCRAFT สาเหตุ และโรคหลอดเลือดที่พลาดไม่ได้</b>",
+  "why": "ตับอ่อนอยู่หลังเยื่อบุช่องท้องติดกับ celiac plexus การอักเสบจึง<b>ปวดทะลุหลัง</b> และโน้มตัวไปหน้าช่วยลดการดึงรั้ง จึงเป็นคำถามที่เปลี่ยนการวินิจฉัย สุราทำให้ acinar cell ปล่อย trypsin ทำงานก่อนเวลา ส่วนนิ่วอุดปลายท่อน้ำดีร่วม สองอย่างนี้เป็นสาเหตุหลัก วินิจฉัยเมื่อครบ <b>2 ใน 3 ข้อ: ปวดเข้าได้ lipase/amylase &gt;3 เท่า และภาพรังสี</b> แต่ปวดลิ้นปี่ร้าวหลังยังเกิดจาก aorta แตกหรือเซาะได้ จึงต้องถามปวดแบบฉีกและดูชีพจรสองข้าง · ลายมือในสมุดเขียน <b>DDx: aortic dissection, AAA และ PU (perforated)</b>",
+  "wrong": [
+   "<b>ซักแค่ปริมาณสุรา</b>แล้วสรุปสาเหตุ ทำให้พลาดนิ่วซึ่งต้องตัดถุงน้ำดีป้องกันเป็นซ้ำ — ที่ถูกคือถามต่อ<b>ปวดชายโครงขวาหลังอาหารมัน ไขมันสูง ยา ERCP และแคลเซียมสูง</b>",
+   "<b>ไม่ถามอาการแทรกซ้อน</b> จึงประเมินความรุนแรงไม่ได้ — ที่ถูกคือถาม<b>เหนื่อยหอบ ปัสสาวะออกน้อย หน้ามืด ไข้สูง</b> ซึ่งบอก organ failure และตัดสินใจเรื่อง ICU",
+   "<b>เลือก DDx เป็น gastritis, GERD, dyspepsia</b> ทั้งสามข้อ แม้ปวดที่เดียวกันแต่ไม่อันตราย — จะถูกถ้าเป็นคนปวดแสบลิ้นปี่เป็น ๆ หาย ๆ หลังอาหาร <b>ไม่ร้าวหลัง vital signs ปกติ</b>",
+   "<b>ลืม inferior wall MI</b> ที่ปวดลิ้นปี่คลื่นไส้ได้เหมือนกัน — จะถูกถ้าเป็นชาย 60 ปี เบาหวาน ปวดจุกลิ้นปี่ เหงื่อแตก และ <b>ST elevation II, III, aVF</b> จึงควรพูดถึง EKG เสมอ"
+  ],
+  "trap": "ผู้ป่วยจำลองมักไม่บอกท่าที่ดีขึ้นเอง ต้องถามว่า <b>\"ทำท่าไหนแล้วเบาลง\"</b> · ตอนตอบ DDx ระวังนับ acute pancreatitis เป็นหนึ่งในสามข้อ ให้เขียน<b>โรคหลักแล้วต่ออีก 3 โรค</b>",
+  "summary": [
+   "แกน: <b>ปวดลิ้นปี่ทะลุหลัง + โน้มตัวดีขึ้น + สุราหรือนิ่ว</b> = acute pancreatitis",
+   "วินิจฉัย <b>2 ใน 3</b>: อาการเข้าได้ · lipase/amylase &gt;3×ULN · CT/MRI/US เข้าได้",
+   "สาเหตุ: <b>สุรา นิ่ว (ALT &gt;3 เท่าชี้นิ่ว) TG &gt;1,000</b> หลัง ERCP Ca สูง ยา อุบัติเหตุ",
+   "ยาที่ต้องถาม: <b>azathioprine, 6-MP, valproate, thiazide, estrogen</b>",
+   "รุนแรง: <b>organ failure เกิน 48 ชม.</b> · เฝ้า SIRS, BUN และ Hct ที่ไม่ลดหลังให้น้ำ",
+   "รักษา: <b>Ringer's lactate แบบ moderately aggressive</b> คุมปวด กินเร็วใน 24–48 ชม. ไม่ให้ยาฆ่าเชื้อป้องกัน",
+   "DDx ห้ามพลาด: <b>dissection, ruptured AAA, perforated PU, inferior MI</b> → EKG, troponin, CT"
+  ],
+  "mnemonic": "<b>\"ทะลุหลัง โค้งหน้า\"</b> แล้วถามสาเหตุ สุรา–นิ่ว–ไขมัน–ยา",
+  "guide": "ACG Clinical Guideline: Management of Acute Pancreatitis 2024; Harrison's Principles of Internal Medicine 21st ed. (2022)",
+  "opinion": "<b>เห็นด้วยกับลายมือในสมุดทั้งโรคและ DDx ความมั่นใจสูง</b> · รายละเอียด LODCRAFT บางส่วน Claude เติม · ตอนสอบเลือก dissection, ruptured AAA และ perforated PU ก่อน แล้วพูด <b>inferior MI</b> เสริม",
+  "variants": [
+   "ปวดทะลุหลัง ไข้ ตัวเหลือง bilirubin 6 CBD 12 mm → <b>gallstone pancreatitis + cholangitis</b> ทำ ERCP ใน 24 ชั่วโมง",
+   "เลือดเป็นสีน้ำนม TG 3,200 → <b>hypertriglyceridemic pancreatitis</b> ให้ insulin",
+   "ปวดฉีกกลางอก BP แขนต่างกัน 30 mmHg → <b>aortic dissection</b> ทำ CTA",
+   "หลัง pancreatitis 6 สัปดาห์ คลำก้อนลิ้นปี่ อิ่มเร็ว → <b>pseudocyst</b>"
+  ]
+ },
+ "XX|RoX|2": {
+  "interp": "ฟังหุ่นปอดได้เสียงดนตรีหลายระดับช่วงหายใจออกทั้งสองข้าง = <b>expiratory polyphonic wheeze</b> ถามสามข้อ คือ อธิบายเสียง DDx 3 โรค และโรคที่นึกถึงที่สุด คะแนนแรกอยู่ที่<b>คำบรรยายเสียง</b>",
+  "why": "Wheeze เกิดเมื่อหลอดลมตีบจนผนังสั่น ตอน<b>หายใจออก</b>ความดันในช่องอกบีบหลอดลมให้แคบลงอีก เสียงจึงดังช่วงนี้และช่วงหายใจออกยาวขึ้น ถ้าหลอดลมหลายขนาดตีบพร้อมกันจะได้หลายระดับเสียงเรียก <b>polyphonic</b> ซึ่งหมายถึงโรคทั่วปอด เช่น asthma และ COPD ส่วน <b>monophonic เฉพาะที่</b> แปลว่ามีสิ่งอุดหลอดลมเส้นเดียว หัวใจล้มเหลวทำให้ผนังหลอดลมบวมจนเกิด wheeze ได้ จึงต้องอยู่ใน DDx คำบรรยายที่ดีต้องมี phase ชนิดเสียง ตำแหน่ง และสิ่งที่ไม่พบ · recall เขียนว่า <b>\"น่าจะasthma\"</b> ไฟล์ไม่มีเฉลย",
+  "wrong": [
+   "<b>เรียก wheeze เป็น rhonchi หรือ stridor</b> — ที่ถูกคือ wheeze เสียงสูงแบบดนตรี ส่วน rhonchi เสียงต่ำครืดคราดจากเสมหะ และ <b>stridor ดังช่วงหายใจเข้าที่คอ</b> บอกทางเดินหายใจส่วนบนอุด",
+   "<b>ฟังจุดเดียวหรือข้างเดียว</b>แล้วตอบ ทำให้บอกไม่ได้ว่าเสียงกระจายหรือเฉพาะที่ — ที่ถูกคือฟัง<b>หน้า ข้าง หลัง เทียบซ้าย–ขวาทีละระดับ</b> ครบหนึ่งรอบหายใจเข้าออกต่อจุด",
+   "<b>ตอบ pneumonia เป็นโรคหลัก</b> ซึ่งเสียงเด่นคือ crackles และ bronchial breath sound — จะถูกถ้าหุ่นให้เสียง <b>coarse crackles เฉพาะ RLL</b> ร่วมกับ vocal resonance เพิ่ม",
+   "<b>ตอบก้อนหรือสิ่งแปลกปลอม</b> ซึ่งให้เสียงระดับเดียวเฉพาะจุด — จะถูกถ้าได้ยิน <b>monophonic wheeze ที่ปอดขวาข้างเดียว</b> ในเด็กที่สำลักถั่วหรือคนสูบบุหรี่น้ำหนักลด"
+  ],
+  "trap": "ผู้สอบบอกว่า \"มี wheezing\" แล้วหยุด ให้พูดเต็มประโยคว่า <b>bilateral, expiratory, polyphonic, prolonged expiration, no crackles</b> · ข้อสุดท้ายตอบว่า <b>acute exacerbation of asthma</b> ไม่ใช่ asthma เฉย ๆ",
+  "summary": [
+   "แกน: <b>bilateral expiratory polyphonic wheeze + หายใจออกยาว</b> = หลอดลมตีบทั่วปอด",
+   "DDx 3 โรค: <b>asthma, COPD, acute heart failure (cardiac asthma)</b> · เสริม anaphylaxis, bronchiolitis",
+   "แยก asthma: <b>เป็น ๆ หาย ๆ กลางคืน มีตัวกระตุ้น ภูมิแพ้</b> FEV₁ เพิ่ม ≥12% และ 200 mL หลังพ่นยา",
+   "แยก COPD: อายุ &gt;40 ปี <b>สูบบุหรี่ หอบถาวร</b> post-BD FEV₁/FVC &lt;0.7",
+   "แยก heart failure: <b>orthopnea, JVP สูง, S3, crackles ฐานปอด</b> ขาบวม BNP สูง",
+   "<b>Silent chest</b> = ลมแทบไม่ผ่าน อันตรายกว่า wheeze ดัง เตรียมช่วยหายใจ",
+   "Exacerbation: <b>O₂ เป้า 93–95%, salbutamol + ipratropium พ่น, systemic steroid</b> ใน 1 ชั่วโมงแรก"
+  ],
+  "mnemonic": "<b>\"หลายเสียงสองข้าง = หอบ · เสียงเดียวข้างเดียว = มีของอุด\"</b>",
+  "guide": "GINA Global Strategy for Asthma Management and Prevention 2024; Bates' Guide to Physical Examination 13th ed. (2021)",
+  "opinion": "<b>ไฟล์ไม่มีเฉลย</b> ผู้จดเดาว่า asthma และเสียงในหุ่น Claude ตั้งตามนั้น <b>ความมั่นใจปานกลาง</b> ถ้าหุ่นจริงเป็นเสียงเฉพาะที่หรือ crackles คำตอบเปลี่ยน · ตอนสอบบรรยายเสียงก่อนบอกโรค",
+  "variants": [
+   "ได้ยินเสียงแหลมช่วงหายใจเข้าที่คอหลังถอดท่อช่วยหายใจ → <b>post-extubation stridor</b>",
+   "กินกุ้งแล้ว wheeze ผื่นลมพิษ BP 80/50 → <b>epinephrine 0.5 mg IM</b> ต้นขา",
+   "Fine crackles เหมือน Velcro ที่ฐานปอดสองข้าง นิ้วปุ้ม → <b>idiopathic pulmonary fibrosis</b>",
+   "หอบหืดซึม เสียงปอดเงียบ PaCO₂ 48 → <b>impending respiratory failure</b> เข้า ICU"
+  ]
+ },
+ "XX|RoX|3": {
+  "interp": "EKG ให้อ่านเป็นระบบ ภาพตามที่บรรยายเป็น narrow complex สม่ำเสมอราว 150/min เส้นฐานเป็นฟันเลื่อย = <b>atrial flutter with 2:1 conduction</b> คะแนนอยู่ที่<b>ลำดับการอ่าน</b>และชื่ออัตราส่วนการนำไฟฟ้า",
+  "why": "ไฟฟ้าวิ่งวนใน atrium ขวารอบ tricuspid valve ผ่าน <b>cavotricuspid isthmus</b> ครบรอบราว 0.2 วินาที จึงได้ F wave เกือบ <b>300/min</b> ต่อเนื่องไม่มีเส้นฐานราบ เกิดรูปฟันเลื่อย วงที่หมุนทวนเข็มทำให้คลื่นเป็นลบใน <b>II, III, aVF</b> และบวกใน V1 ส่วน AV node รับไม่ทันจึงปล่อยผ่านทุกสองครั้ง หัวใจห้องล่างเลยเต้น <b>150/min สม่ำเสมอ</b> QRS แคบเพราะลงตามทางปกติ คลื่นที่สองมักซ่อนใน T wave จึงถูกอ่านเป็น sinus tachycardia · recall เขียน <b>\"น่าจะ atrial flutter\"</b> ไม่มีรูป และไฟล์ไม่มีเฉลย",
+  "wrong": [
+   "<b>AVNRT/SVT</b> narrow complex สม่ำเสมอเหมือนกัน แต่มักเร็ว 160–220 และไม่มีฟันเลื่อย — จะถูกถ้าเป็นหญิง 28 ปี ใจสั่นเริ่มและหยุดทันที <b>pseudo-R′ ใน V1</b> และ adenosine ทำให้กลับเป็น sinus",
+   "<b>Atrial fibrillation</b> เกิดในคนกลุ่มเดียวกันและรักษาคล้ายกัน แต่ <b>RR ไม่สม่ำเสมอเลย</b> และเส้นฐานสั่นไร้รูปแบบ — จะถูกถ้าเป็นชายชีพจรเต้นไม่เป็นจังหวะ มี pulse deficit",
+   "<b>Sinus tachycardia</b> สม่ำเสมอเหมือนกัน แต่มี P หัวตั้งใน II หน้าทุก QRS และอัตราค่อย ๆ เปลี่ยน — จะถูกถ้าเป็นคนไข้สูงหรือเสียเลือด <b>rate ลดลงเมื่อแก้สาเหตุ</b>",
+   "<b>Ventricular tachycardia</b> เร็วและสม่ำเสมอได้ แต่ <b>QRS กว้าง ≥0.12 วินาที</b> มี AV dissociation — จะถูกถ้าเป็นชายเคยมี MI ใจสั่น หน้ามืด QRS 0.16 วินาที"
+  ],
+  "trap": "ตอบ \"SVT\" หรือ \"sinus tachycardia\" เพราะมองไม่เห็นคลื่นที่ซ่อนใน T — เจอ <b>narrow regular ราว 150 คงที่</b>ให้กางหา F wave ใน II, III, aVF, V1 แล้วเขียน <b>2:1</b> ต่อท้ายชื่อโรคเสมอ",
+  "summary": [
+   "แกน: <b>F wave ~300/min + ventricular rate 150</b> = atrial flutter 2:1 เห็นชัดสุดใน II, III, aVF และ V1",
+   "ลำดับอ่าน: <b>rate → rhythm → axis → P/F → PR → QRS → ST–T → QT → สรุป</b>",
+   "อัตราส่วน: 2:1 = 150 · 3:1 = 100 · 4:1 = 75 · <b>variable block ทำให้ไม่สม่ำเสมอคล้าย AF</b>",
+   "มองไม่ชัด: <b>vagal maneuver หรือ adenosine</b> ชะลอ AV node ให้ F wave โผล่ ไม่ได้รักษา",
+   "Unstable → <b>synchronized cardioversion 50–100 J</b> · ห้ามใช้ class IC เดี่ยว เสี่ยงนำ 1:1",
+   "Stable → <b>β-blocker หรือ diltiazem/verapamil</b> (เลี่ยง CCB กลุ่มนี้ใน HFrEF)",
+   "กันลิ่มเลือดตาม <b>CHA₂DS₂-VA</b> เหมือน AF · หายขาดด้วย <b>CTI ablation</b> ซึ่งสำเร็จเกิน 90%"
+  ],
+  "mnemonic": "<b>\"ร้อยห้าสิบเป๊ะ ให้หาเลื่อย\"</b>",
+  "guide": "ESC Guidelines for the Management of Atrial Fibrillation 2024; ACC/AHA/HRS Guideline for Supraventricular Tachycardia 2015",
+  "opinion": "<b>ไฟล์ไม่มีเฉลยและไม่มีรูป</b> เฉลยตามที่ผู้จดเดาว่า atrial flutter <b>ความมั่นใจต่ำถึงปานกลาง</b> อาจเป็น SVT หรือ AF จริง · ตอนสอบไล่อ่านทีละหัวข้อ ได้คะแนนระบบแม้สรุปผิด",
+  "variants": [
+   "Flutter 3 วัน อาการคงที่ อยากกลับเป็น sinus → <b>TEE หรือ anticoagulant 3 สัปดาห์ก่อน cardioversion</b>",
+   "Rate 150 BP 70/40 ซึม → <b>synchronized cardioversion ทันที</b>",
+   "ชายถุงลมโป่งพอง P wave ≥3 รูปแบบ rate 120 ไม่สม่ำเสมอ → <b>multifocal atrial tachycardia</b>",
+   "WPW ร่วมกับ AF ชีพจร 220 QRS กว้างไม่สม่ำเสมอ → <b>procainamide</b> ห้าม AV nodal blocker"
+  ]
+ },
+ "XX|RoX|4": {
+  "interp": "ผลเลือด aPTT ยาวแต่ PT ปกติ ถาม DDx และตรวจเพิ่ม 3 อย่าง = ปัญหาอยู่ที่ <b>intrinsic pathway หรือมีสารยับยั้ง</b> คำตอบที่กรรมการรอคือ <b>mixing study</b> ซึ่งแยกสองกลุ่มนี้ออกจากกัน",
+  "why": "aPTT วัดเส้น <b>XII, XI, IX, VIII</b> แล้วต่อ common pathway ส่วน PT วัด VII แล้วต่อ common pathway เช่นกัน เมื่อ PT ปกติแปลว่า X, V, II และ fibrinogen ใช้ได้ จุดเสียจึงอยู่เหนือ factor X ฝั่ง intrinsic vWF เป็นตัวพยุง factor VIII จึงทำให้ aPTT ยาวได้เมื่อ vWD รุนแรง เมื่อผสมพลาสมาปกติ 1:1 จะเติม factor ให้ครบ 50% ซึ่งพอให้ค่ากลับปกติ <b>แก้ได้จึงแปลว่าขาด factor</b> แต่ถ้ามี inhibitor, lupus anticoagulant หรือ heparin มันจะยับยั้งพลาสมาใหม่ด้วย <b>ค่าจึงไม่กลับ</b> · ไฟล์มีแค่โจทย์ <b>\"APTT prolong PT ปกติ\"</b> ไฟล์ไม่มีเฉลย",
+  "wrong": [
+   "<b>Vitamin K deficiency/warfarin</b> ขาด II, VII, IX, X โดย VII หมดก่อน จึง PT ยาวก่อน aPTT — จะถูกถ้าเป็นคนกินยาปฏิชีวนะนาน กินอาหารไม่ได้ <b>INR 4 aPTT ยาวเล็กน้อย</b>",
+   "<b>DIC</b> ใช้ factor หมดทุกตัว ทั้ง PT และ aPTT ยาว เกล็ดเลือดและ fibrinogen ต่ำ — จะถูกถ้าเป็นคน septic shock เลือดซึมทุกจุดเจาะ <b>D-dimer สูงมาก fibrinogen 80</b>",
+   "<b>ITP</b> เลือดออกจากเกล็ดเลือดต่ำ แต่ PT และ aPTT ปกติทั้งคู่ — จะถูกถ้าเป็นหญิง 25 ปี จุดเลือดออกที่ขา <b>platelet 8,000</b> และ smear ส่วนอื่นปกติ",
+   "เลือกตรวจ <b>bleeding time หรือ D-dimer</b> ซึ่งไม่ช่วยแยกสาเหตุของ aPTT — จะถูกถ้าสงสัย <b>ลิ่มเลือดที่ขาหรือปอด</b>ในคนความเสี่ยงต่ำ จึงใช้ D-dimer ตัดโรค"
+  ],
+  "trap": "คิดว่า aPTT ยาวแปลว่าเลือดออกง่ายเสมอ — <b>lupus anticoagulant ทำให้ลิ่มเลือดอุด</b> และ <b>factor XII deficiency ไม่เลือดออกเลย</b> · ก่อนส่งตรวจแพงให้ถามว่าเจาะจากสายที่มี heparin หรือไม่",
+  "summary": [
+   "แกน: <b>PT ปกติ + aPTT ยาว</b> = ขาด VIII, IX, XI, XII หรือมี inhibitor, LA, heparin",
+   "ขั้นแรก: <b>ถามเลือดออกหรือลิ่มเลือด ยา ครอบครัว</b> และเจาะเลือดซ้ำจากเส้นใหม่ที่ไม่มี heparin",
+   "Mixing study 1:1 <b>กลับปกติ = ขาด factor · ไม่กลับ = inhibitor, LA, heparin</b>",
+   "Inhibitor ต่อ VIII อาจแก้ได้ทันทีแล้ว<b>ยาวอีกหลัง incubate 1–2 ชั่วโมง</b>",
+   "ตรวจ 3 อย่าง: <b>mixing study, factor VIII/IX (± vWF) assay, LA (dRVVT)</b> หรือ thrombin time",
+   "<b>Hemophilia A/B</b>: ชาย X-linked เลือดออกในข้อและกล้ามเนื้อ รักษาด้วย factor concentrate",
+   "<b>vWD</b>: เลือดออกตามเยื่อบุ ประจำเดือนมาก aPTT ปกติได้ ชนิด 1 ใช้ desmopressin"
+  ],
+  "mnemonic": "<b>\"aPTT = 8 9 11 12\"</b> · ผสมแล้วหาย = ขาด · ผสมไม่หาย = มีตัวขวาง",
+  "guide": "Harrison's Principles of Internal Medicine 21st ed. (2022) บท Bleeding and Thrombosis; ISTH-SSC Guidance on Lupus Anticoagulant Detection 2020",
+  "opinion": "<b>ไฟล์ไม่มีเฉลย</b> ตอบตามหลัก hemostasis มาตรฐาน <b>ความมั่นใจสูง</b> · ตอนสอบเขียน mixing study เป็นข้อแรกพร้อมวิธีแปลผล และอย่าลืม <b>heparin ปนจากสาย</b>ใน DDx",
+  "variants": [
+   "หญิง 72 ปี ช้ำเป็นปื้นใหญ่ ไม่เคยเลือดออกมาก่อน mixing ไม่แก้ → <b>acquired hemophilia A</b> ให้ bypassing agent + ยากดภูมิ",
+   "หญิง 29 ปี แท้ง 3 ครั้ง เคยเป็น DVT aPTT ยาว → <b>antiphospholipid syndrome</b>",
+   "PT ยาว aPTT ปกติ → <b>factor VII ต่ำ</b> warfarin ระยะแรก หรือโรคตับต้น",
+   "Thrombin time ยาว reptilase time ปกติ → <b>heparin ในตัวอย่าง</b>"
+  ]
+ },
+ "XX|RoX|5": {
+  "interp": "CXR ที่ผู้จดเล่าว่ามี<b>ก้อนปอดซ้ายบน</b> ให้อ่านเป็นระบบแล้วบอกโรค = สงสัย <b>bronchogenic carcinoma</b> คะแนนส่วนใหญ่อยู่ที่ไล่ A ถึง I ครบ และหาหลักฐานว่าก้อนลุกลามไปที่ใด",
+  "why": "ก้อนเดี่ยวทึบ<b>เกิน 3 cm</b> ในผู้ใหญ่มีโอกาสเป็นมะเร็งสูงมาก จึงถือเป็นมะเร็งจนกว่าชิ้นเนื้อจะบอกอย่างอื่น การอ่าน A–I บังคับให้มองจุดที่มะเร็งปอดซ้ายบนมักลามไป คือ <b>ซี่โครง (B)</b> ถูกกัดจากก้อนชิดผนัง <b>กะบังลมซ้ายยกสูง (D)</b> จาก phrenic nerve ถูกกด <b>น้ำในช่องปอด (E)</b> และ <b>ขั้วปอด (H)</b> โต ซึ่งเปลี่ยน stage และการรักษา เสียงแหบจาก recurrent laryngeal nerve ที่คล้องใต้ aortic arch พบเฉพาะฝั่งซ้าย เงาที่ปอดบนในไทยต้องคิด TB ควบคู่ · recall เขียนเพียง <b>\"ก้อนปอดซ้ายบน\"</b> ไฟล์ไม่มีเฉลย",
+  "wrong": [
+   "<b>Tuberculoma</b> เป็นก้อนกลมปอดบนได้ แต่มักไม่เกิน 3 cm มีแคลเซียมและจุดเล็กรอบ ๆ — จะถูกถ้าเป็นคนเคยรักษา TB <b>ก้อนไม่โตขึ้นเทียบกับฟิล์ม 3 ปีก่อน</b>",
+   "<b>Left upper lobe collapse</b> เป็นเงาทึบซ้ายบนเหมือนกัน แต่ปอดหดตัว หลอดลมเบี้ยวเข้าหา และเห็น <b>luftsichel sign</b> — จะถูกถ้าเงาจางคลุมครึ่งบนซ้าย กะบังลมซ้ายยก ขอบหัวใจซ้ายหาย",
+   "<b>Lobar pneumonia</b> เงาทึบมี air bronchogram ขอบเขตตาม lobe — จะถูกถ้าเป็นคนไข้สูงหนาวสั่น 2 วัน เจ็บอกเวลาหายใจ และ<b>เงาหายภายใน 6–8 สัปดาห์หลังรักษา</b>",
+   "<b>Aortic aneurysm หรือก้อน mediastinum</b> ชิดซ้ายบนดูเหมือนก้อนปอดได้ แต่ขอบเรียบต่อเนื่องกับ aortic knob — จะถูกถ้าเป็นชาย 70 ปี ความดันสูง <b>CT เห็นก้อนรับ contrast เท่า aorta</b>"
+  ],
+  "trap": "เห็นก้อนแล้วกระโดดไปข้อวินิจฉัย ข้าม A–E — คะแนนอ่านระบบหายเกือบหมด ให้พูด<b>สิ่งที่ปกติ</b>ด้วย และบรรยายก้อนครบ <b>ตำแหน่ง ขนาด ขอบ โพรง แคลเซียม</b> ก่อนสรุป",
+  "summary": [
+   "แกน: <b>solitary mass ปอดบนซ้าย</b> ในผู้ใหญ่ = lung cancer until proven otherwise",
+   "A–C: ท่าถ่าย การหมุน หายใจเข้าพอ trachea อยู่กลางหรือถูกดัน · <b>กระดูกซี่โครงถูกกัดหรือไม่</b> · CTR &lt;0.5",
+   "D–F: กะบังลมขวาสูงกว่าซ้าย มุมแหลม · ไม่มีน้ำ/ลม · <b>ก้อนใน lung field</b>",
+   "G–I: gastric bubble, great vessels · <b>hilum โตไหม</b> · มีสายหรืออุปกรณ์ในร่างกายไหม",
+   "ก้อน apex: <b>Pancoast</b> ปวดไหล่ร้าวแขนด้านใน Horner syndrome และกล้ามเนื้อมือลีบ",
+   "ขั้นต่อไป: <b>CT chest + upper abdomen → ชิ้นเนื้อ → staging PET-CT/MRI brain</b>",
+   "ส่งเสมหะ <b>AFB/GeneXpert</b> คู่กันในไทย · ถามบุหรี่ น้ำหนักลด ไอเป็นเลือด เสียงแหบ ปวดกระดูก"
+  ],
+  "mnemonic": "<b>\"A ถึง I ให้ครบ ก่อนพบก้อน\"</b> · ก้อนบอก 5 อย่าง: ที่–ขนาด–ขอบ–โพรง–ปูน",
+  "guide": "Fleischner Society Guidelines for Pulmonary Nodules 2017; NCCN Guidelines: Non-Small Cell Lung Cancer 2025; Harrison's 21st ed. (2022)",
+  "opinion": "<b>ไฟล์ไม่มีเฉลยและไม่มีรูป</b> ตอบตามที่ผู้จดเล่า <b>ความมั่นใจปานกลาง</b> เพราะไม่รู้ขอบ โพรง และขนาดจริง · ตอนสอบใส่ TB เป็น DDx และใช้ลำดับ A–I ของ Med MDCU",
+  "variants": [
+   "ก้อนซ้ายบน เสียงแหบ 1 เดือน สายเสียงซ้ายไม่ขยับ → <b>left recurrent laryngeal nerve ถูกกด</b> ตัดผ่ามักไม่ได้",
+   "Solid nodule 7 mm ก้อนเดียวในคนสูบบุหรี่ → <b>ติดตาม CT ที่ 6–12 เดือน</b> และช่วยเลิกบุหรี่",
+   "ก้อนกลมหลายขนาดกระจายปอดสองข้าง → <b>pulmonary metastasis</b> หา primary",
+   "โพรงในปอดบนมีก้อนกลมขยับได้ ไอเป็นเลือด → <b>aspergilloma</b>"
+  ]
+ },
+ "XX|RoX|6": {
+  "interp": "หนองจากฝีในช่องท้องย้อม Gram เห็นเชื้อกลมสีม่วงเป็นกลุ่มปนเม็ดเลือดขาว = <b>Staphylococcus aureus</b> ถามไล่สามขั้น คือ บรรยาย เชื้อ และยา โดยคำตอบรักษาต้องมี <b>drainage นำยา</b>",
+  "why": "ผนัง peptidoglycan หนาจับ crystal violet จึงติด<b>สีม่วง</b> และ Staphylococcus แบ่งตัวหลายระนาบจึงเกาะเป็น<b>พวงองุ่น</b> ขณะที่ Streptococcus แบ่งระนาบเดียวจึงเป็นสาย ฝีเต็มไปด้วย PMN กับเนื้อตาย ความเป็นกรดและไม่มีหลอดเลือดทำให้ยาเข้าไม่ถึง จึงต้อง<b>ระบายก่อน</b> MSSA ใช้ β-lactam ต้าน staph เพราะฆ่าเชื้อดีกว่า vancomycin เชื้อนี้ไม่ใช่เจ้าถิ่นในลำไส้ การพบเดี่ยว ๆ ในท้องจึงชี้ว่า<b>มาทางกระแสเลือด</b> ต้องส่ง hemoculture และหา endocarditis · ผู้จดเขียน <b>\"น่าจะ S.aureus\"</b> ไม่มีรูป และไฟล์ไม่มีเฉลย",
+  "wrong": [
+   "<b>Enterobacterales ปน anaerobe</b> เป็นเชื้อหลักของฝีจากลำไส้ทะลุ ย้อมเห็นแท่งสีแดงหลายแบบ — จะถูกถ้าเป็นคนไส้ติ่งแตก หนองเหม็น Gram stain พบ <b>gram-negative bacilli ปนเชื้อหลายรูป</b> → ceftriaxone + metronidazole",
+   "<b>Klebsiella pneumoniae</b> พบบ่อยสุดในฝีตับของคนไทย เป็น<b>แท่งแดงอ้วนมี capsule</b> — จะถูกถ้าเป็นชายเบาหวาน ไข้ ปวดชายโครงขวา ฝีตับก้อนเดียว ตามัว",
+   "<b>Enterococcus</b> เป็น gram-positive cocci เช่นกัน แต่เรียงเป็น<b>คู่หรือสายสั้น</b> — จะถูกถ้าเป็นฝีหลังผ่าตัดทางเดินน้ำดีที่ได้ cephalosporin มาก่อน เลือก ampicillin หรือ vancomycin",
+   "ตอบ <b>vancomycin เป็นยาหลักของ MSSA</b> ซึ่งผลรักษาด้อยกว่า β-lactam — จะถูกถ้าเป็น <b>MRSA, เคยนอน รพ. หรือแพ้ penicillin แบบ anaphylaxis</b>"
+  ],
+  "trap": "บรรยายแค่ \"gram-positive cocci\" แล้วขาดคำว่า <b>in clusters และ numerous PMNs</b> · ข้อยาตอบชื่อยาแต่ไม่พูด<b>การระบายหนอง</b> ซึ่งเป็นการรักษาหลักของฝีทุกชนิด",
+  "summary": [
+   "แกน: <b>GPC in clusters + PMN มาก</b> = S. aureus → ระบาย + ยาต้าน staph",
+   "อ่าน Gram stain สี่ชั้น: <b>เซลล์ → สี → รูปร่าง → การเรียงตัว</b> แล้วบอกว่าอยู่ในหรือนอกเซลล์",
+   "MSSA: <b>cloxacillin 2 g IV q4h หรือ cefazolin 2 g IV q8h</b>",
+   "MRSA: <b>vancomycin</b> ปรับตามระดับยา/AUC · ทางเลือก linezolid, daptomycin (ห้ามใช้กับปอดอักเสบ)",
+   "ฝีที่คิดถึงเชื้อนี้: <b>psoas, ม้าม, ไต, ผิวหนัง</b> มักมาทางกระแสเลือดหรือลามจากกระดูกสันหลัง",
+   "S. aureus ในเลือด: <b>hemoculture ซ้ำทุก 24–48 ชม., echocardiogram, ยา ≥14 วัน</b>",
+   "ฝีจากลำไส้โดยทั่วไป: <b>GNB + anaerobe</b> ให้ ceftriaxone + metronidazole หรือ piperacillin-tazobactam"
+  ],
+  "mnemonic": "<b>\"องุ่นม่วง = Staph · สร้อยม่วง = Strep\"</b> แล้วเจาะหนองก่อนให้ยา",
+  "guide": "IDSA Clinical Practice Guidelines for MRSA Infections 2011; Harrison's Principles of Internal Medicine 21st ed. (2022) บท Staphylococcal Infections",
+  "opinion": "<b>ไฟล์ไม่มีเฉลยและไม่มีรูป</b> ตอบตามที่ผู้จดเดา <b>ความมั่นใจต่ำถึงปานกลาง</b> เพราะหนองในท้องมักเป็น GNB ปน anaerobe · รูปจริงเป็นแท่งแดงให้เปลี่ยนยาเป็น ceftriaxone + metronidazole",
+  "variants": [
+   "ไข้ ปวดหลัง เหยียดสะโพกแล้วปวด CT พบฝีข้างกระดูกสันหลัง → <b>psoas abscess</b> ระบายผ่านผิวหนัง",
+   "หนองเป็นเส้นสายแตกกิ่ง gram-positive มี sulfur granule → <b>Actinomyces</b> ให้ penicillin นาน",
+   "ฝีตับ+ม้ามหลายจุดในชาวนาเบาหวาน → <b>melioidosis</b> ให้ ceftazidime",
+   "Cloxacillin แล้วเลือดยังขึ้นเชื้อวันที่ 4 → <b>หาฝีหรือลิ้นหัวใจติดเชื้อ</b>"
+  ]
+ }
+}

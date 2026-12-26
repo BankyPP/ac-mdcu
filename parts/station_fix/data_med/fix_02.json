@@ -1,0 +1,97 @@
+{
+ "MEQ:MDCU77|RoD|1": {
+  "subs": {
+   "4": {
+    "ans": "<b>Diagnoses</b>: (1) <b>Spontaneous bacterial peritonitis</b> (ascitic PMN 900×70% = 630 ≥250/mm³, ไม่มีหลักฐาน secondary peritonitis) · (2) <b>Decompensated cirrhosis (ascites) จาก chronic hepatitis B</b>, <b>Child-Pugh C (10 คะแนน)</b>: bilirubin 2.8 (2) + albumin 2.6 (3) + INR 1.6 (1) + ascites ปานกลาง (3) + ไม่มี HE (1) · (3) <b>Portal hypertension</b>: SAAG 2.0, ascites, splenomegaly, thrombocytopenia (hypersplenism) — สงสัย esophageal varices · (4) Hypervolemic hyponatremia (mild) · (5) Anemia (หาสาเหตุ: GI blood loss, hypersplenism, nutrition) · (6) Coagulopathy จาก synthetic dysfunction<br><b>Treatment</b>: <b>SBP</b> — <b>cefotaxime 2 g IV q8h หรือ ceftriaxone 2 g IV OD × 5–7 วัน</b> (nosocomial/เคยได้ prophylaxis → carbapenem) + <b>IV 20% albumin 1.5 g/kg วันที่ 1 และ 1 g/kg วันที่ 3</b> (ลด AKI/HRS และ mortality) · หยุด/ชะลอ diuretic, NSAID, nephrotoxin ระหว่างติดเชื้อ, ระวัง NSBB ถ้า BP ต่ำ/AKI · ถ้าไม่ดีขึ้นใน 48 ชม. → เจาะซ้ำ (PMN ควรลด ≥25%) · หลังหาย → <b>secondary prophylaxis ตลอดชีวิต</b>: norfloxacin 400 mg/d หรือ ciprofloxacin 500 mg/d หรือ TMP-SMX 1 DS/d · <b>HBV</b>: ใน decompensated cirrhosis รักษา<b>ทุกรายที่ HBsAg+ ไม่ว่า HBV DNA/ALT เท่าไร</b> → <b>tenofovir (TDF/TAF) หรือ entecavir 1 mg/day</b> ตลอดชีวิต (ส่ง HBV DNA, HBeAg ก่อนเริ่ม, ปรับขนาดตาม CrCl) · <b>Ascites</b> (หลัง SBP/AKI ดีขึ้น): Na restriction 2 g/day (~88 mmol), <b>spironolactone 100 mg + furosemide 40 mg</b> (อัตรา 100:40) ปรับตามน้ำหนัก, ไม่จำกัดน้ำเว้น Na &lt;125 · <b>Varices</b>: EGD screening → NSBB (carvedilol/propranolol) หรือ EVL · <b>HCC surveillance</b>: US ± AFP ทุก 6 เดือน · <b>อื่น ๆ</b>: งดสุรา/สมุนไพร ยาเลี่ยง NSAID, โภชนาการ (protein 1.2–1.5 g/kg/d, late-evening snack), วัคซีน HAV/pneumococcal/influenza, ตรวจคัดกรอง HBV ในครอบครัว · <b>Liver transplant evaluation</b> (decompensation, MELD ≥15)"
+   }
+  }
+ },
+ "MEQ:MDCU78|RoD|2": {
+  "subs": {
+   "4": {
+    "ans": "<b>Decompensated alcohol-associated liver cirrhosis</b> (Child-Pugh class B–C — ตัวเหลือง, albumin ~3, ascites ปานกลางขึ้นไป, ไม่มี HE; คำนวณคะแนนเต็มไม่ได้เพราะไม่ทราบค่า bilirubin และ INR) <b>with portal hypertension</b> (SAAG ≥ 1.1 g/dL, splenomegaly) <b>complicated by ascites and spontaneous bacterial peritonitis</b> (ascitic PMN &gt; 250/mm³, culture pending) · <b>Anemia</b> (สาเหตุที่เป็นไปได้: GI blood loss/varices, folate deficiency, hypersplenism, alcohol)",
+    "points": [
+     "Cirrhosis (decompensated) จาก alcohol",
+     "Portal hypertension (SAAG ≥1.1, splenomegaly)",
+     "Spontaneous bacterial peritonitis",
+     "Ascites",
+     "Anemia",
+     "Child-Pugh class (B–C)"
+    ],
+    "kw": [
+     [
+      "cirrho",
+      "ตับแข็ง",
+      "alcohol",
+      "alcoholic"
+     ],
+     [
+      "portal hypert",
+      "saag",
+      "splenomeg"
+     ],
+     [
+      "\\bsbp\\b",
+      "spontaneous bacterial",
+      "peritonit"
+     ],
+     [
+      "ascites"
+     ],
+     [
+      "anemi",
+      "ซีด"
+     ],
+     [
+      "child",
+      "pugh",
+      "meld"
+     ]
+    ],
+    "crit": [
+     0,
+     2
+    ],
+    "rubric": "<b>ได้</b>: alcoholic cirrhosis, decompensated (ascites) + portal hypertension (SAAG ≥1.1, splenomegaly) + <b>SBP</b> (PMN ≥250) + anemia · Child-Pugh ประมาณ B–C · <b>บางส่วน</b>: ขาด SBP หรือขาดสาเหตุ (alcohol) · <b>ไม่ได้</b>: ไม่บอก cirrhosis"
+   }
+  }
+ },
+ "MEQ:MDCU75|RoA|1": {
+  "subs": {
+   "3": {
+    "ans": "<b>EKG ที่คาดว่าเห็น</b>: <b>Rate ~100/min sinus tachycardia</b>, regular, normal axis · <b>diffuse concave-upward (saddle-shaped) ST elevation</b> ใน I, II, aVF, aVL และ V2–V6 (ไม่ตาม coronary territory เดียว) · <b>PR depression</b> ในลีดเดียวกัน (<b>PR elevation + ST depression ใน aVR</b> และอาจเห็นแบบเดียวกันใน V1) · ไม่มี pathological Q wave, ไม่มี reciprocal ST depression (ยกเว้น aVR/V1) · QRS voltage ปกติ (ถ้า effusion มากอาจ low voltage/electrical alternans) · = <b>Stage 1 acute pericarditis</b> (ต่อมา ST กลับเส้นฐาน → T inversion → ปกติ)<br><b>DDx</b>: (1) <b>Acute STEMI</b> — ST convex/ตาม territory + reciprocal change + Q wave เกิดใน evolution; (2) <b>Early repolarization</b> — ไม่มี PR depression, ST/T ratio ใน V6 &lt;0.25, EKG คงที่ ไม่เปลี่ยนตามเวลา; (3) <b>Myocarditis/myopericarditis</b> (troponin สูง, regional wall motion); (4) Takotsubo, LV aneurysm (persistent ST↑ หลัง MI)"
+   }
+  }
+ },
+ "MEQ:MDCU77|RoB|1": {
+  "subs": {
+   "3": {
+    "ans": "<b>Standard</b>: 12-lead + rhythm strip (V1, II), paper speed 25 mm/s, calibration 10 mm/mV · <b>Rhythm</b>: <b>sinus tachycardia</b> (P นำทุก QRS, P upright ใน II) · <b>Rate</b>: ~<b>110–120/min</b> (RR ≈ 2.5–3 ช่องใหญ่) · <b>Axis</b>: ปกติ · <b>P wave/PR</b>: ปกติ PR ~0.16 s (ไม่เห็น PR depression ชัด) · <b>QRS</b>: แคบ (~80 ms); <b>low voltage</b> — QRS ใน precordial leads &lt;10 mm ทุก lead และเตี้ยใน limb leads ส่วนใหญ่ (lead II จังหวะที่สูงเกิน 5 mm เล็กน้อย); <b>electrical alternans</b> — ความสูงของ QRS สลับสูง–ต่ำทีละตัว (เห็นใน rhythm strip lead II และ precordial leads); poor R wave progression · <b>ST/T</b>: ไม่มี ST elevation/depression ที่ชัด, T wave flat ในหลาย lead · <b>QT/QTc</b>: ไม่ยาว · <b>Interpretation</b>: <b>sinus tachycardia with low QRS voltage and electrical alternans → large pericardial effusion with cardiac tamponade</b><br><b>DDx 2 โรค</b>: (1) <b>Massive pericardial effusion with cardiac tamponade</b> (จาก pericarditis — idiopathic/viral, TB, malignancy) · (2) โรคอื่นที่ทำ low voltage: <b>severe COPD/emphysema</b>, pneumothorax/large pleural effusion, obesity, <b>hypothyroidism (myxedema)</b> — มักมี pericardial effusion ด้วย, infiltrative cardiomyopathy (amyloidosis) · alternans อื่น: AVRT/SVT (rate-related), severe LV dysfunction"
+   }
+  }
+ },
+ "MEQ:MDCU78|RoA|2": {
+  "subs": {
+   "3": {
+    "ans": "<b>Standard</b>: 12-lead + rhythm strip (V1, II), paper speed 25 mm/s, calibration 10 mm/mV · <b>Rhythm</b>: <b>sinus tachycardia</b> (P นำทุก QRS, P upright ใน II) · <b>Rate</b>: ~<b>110–120/min</b> (RR ≈ 2.5–3 ช่องใหญ่) · <b>Axis</b>: ปกติ · <b>P wave/PR</b>: ปกติ PR ~0.16 s (ไม่เห็น PR depression ชัด) · <b>QRS</b>: แคบ (~80 ms); <b>low voltage</b> — QRS ใน precordial leads &lt;10 mm ทุก lead และเตี้ยใน limb leads ส่วนใหญ่ (lead II จังหวะที่สูงเกิน 5 mm เล็กน้อย); <b>electrical alternans</b> — ความสูงของ QRS สลับสูง–ต่ำทีละตัว (เห็นใน rhythm strip lead II และ precordial leads); poor R wave progression · <b>ST/T</b>: ไม่มี ST elevation/depression ที่ชัด, T wave flat ในหลาย lead · <b>QT/QTc</b>: ไม่ยาว · <b>Interpretation</b>: <b>sinus tachycardia with low QRS voltage and electrical alternans → large pericardial effusion with cardiac tamponade</b><br><b>DDx 2 โรค</b>: (1) <b>Massive pericardial effusion with cardiac tamponade</b> (จาก pericarditis — idiopathic/viral, TB, malignancy) · (2) โรคอื่นที่ทำ low voltage: <b>severe COPD/emphysema</b>, pneumothorax/large pleural effusion, obesity, <b>hypothyroidism (myxedema)</b> — มักมี pericardial effusion ด้วย, infiltrative cardiomyopathy (amyloidosis) · alternans อื่น: AVRT/SVT (rate-related), severe LV dysfunction"
+   }
+  }
+ },
+ "MEQ:MDCU79|RoB|2": {
+  "subs": {
+   "3": {
+    "ans": "<b>Standard</b>: 12-lead + rhythm strip (V1, II), paper speed 25 mm/s, calibration 10 mm/mV · <b>Rhythm</b>: <b>sinus tachycardia</b> (P นำทุก QRS, P upright ใน II) · <b>Rate</b>: ~<b>110–120/min</b> (RR ≈ 2.5–3 ช่องใหญ่) · <b>Axis</b>: ปกติ · <b>P wave/PR</b>: ปกติ PR ~0.16 s (ไม่เห็น PR depression ชัด) · <b>QRS</b>: แคบ (~80 ms); <b>low voltage</b> — QRS ใน precordial leads &lt;10 mm ทุก lead และเตี้ยใน limb leads ส่วนใหญ่ (lead II จังหวะที่สูงเกิน 5 mm เล็กน้อย); <b>electrical alternans</b> — ความสูงของ QRS สลับสูง–ต่ำทีละตัว (เห็นใน rhythm strip lead II และ precordial leads); poor R wave progression · <b>ST/T</b>: ไม่มี ST elevation/depression ที่ชัด, T wave flat ในหลาย lead · <b>QT/QTc</b>: ไม่ยาว · <b>Interpretation</b>: <b>sinus tachycardia with low QRS voltage and electrical alternans → large pericardial effusion with cardiac tamponade</b><br><b>DDx 2 โรค</b>: (1) <b>Massive pericardial effusion with cardiac tamponade</b> (จาก pericarditis — idiopathic/viral, TB, malignancy) · (2) โรคอื่นที่ทำ low voltage: <b>severe COPD/emphysema</b>, pneumothorax/large pleural effusion, obesity, <b>hypothyroidism (myxedema)</b> — มักมี pericardial effusion ด้วย, infiltrative cardiomyopathy (amyloidosis) · alternans อื่น: AVRT/SVT (rate-related), severe LV dysfunction"
+   }
+  }
+ },
+ "MDCU66|RoB|4": {
+  "imgAlt": "CXR ด้านหน้าและด้านข้าง: ก้อนเงาขาวขนาด ~5 cm ที่ปอดขวาส่วนบน ขอบไม่เรียบมีเส้นแหลมแผ่ออก ภาพด้านข้างก้อนอยู่หน้า major fissure (anterior segment) · ขั้วปอดขวาโตเป็นก้อน · ปอดซ้ายปกติ ไม่มีน้ำในเยื่อหุ้มปอด"
+ },
+ "MEQ:MDCU75|RoA|2": {
+  "subs": {
+   "6": {
+    "ans": "(1) <b>Severe high-anion-gap metabolic acidosis</b>: pH 7.1, HCO₃ 7, <b>AG = 128 − (100+7) ≈ 21</b> (ปกติ 8–12) · pCO₂ 18 ≈ expected (Winter: 1.5×7+8 = 18.5 ± 2) = <b>respiratory compensation เหมาะสม</b> ไม่มี mixed disorder เด่น · pH 7.00–7.24 = moderate, HCO₃ &lt;10 อยู่ในเกณฑ์ severe → จัดเป็น <b>severe DKA (HCO₃ &lt;10 ตาม consensus 2024)</b> (2) <b>Acute kidney injury (prerenal)</b>: Cr 2.1, BUN ~40 (BUN:Cr ≈19), ปัสสาวะไม่ออก, UA ไม่มี protein/RBC/WBC → จาก volume depletion (osmotic diuresis); ถ้าไม่ดีขึ้นหลัง fluid คิด ATN (3) <b>Hyponatremia (translocational / pseudohyponatremia จาก hyperglycemia)</b>: Na 128 → <b>corrected Na ≈ 128 + 1.6×(358−100)/100 ≈ 132</b> (ใช้ 2.4 → ~134) = ยังต่ำเล็กน้อยจาก Na loss ใน osmotic diuresis; serum osm ≈ 2×128 + 358/18 + 40/2.8 ≈ 290 (ไม่ใช่ HHS) (4) <b>K 4.0 'ปกติ' ทั้งที่ total-body K ขาด</b> (acidosis + insulin deficiency ดัน K ออกนอกเซลล์; osmotic diuresis ทำ K เสีย) → K จะตกเมื่อให้ insulin/แก้ acidosis และ AKI อาจทำให้ K ค้าง (5) <b>Severe volume depletion/hypovolemia</b> (flat JVP, ปัสสาวะไม่ออก) · ยังต้องหา: hypophosphatemia/hypomagnesemia, ketone/lactate"
+   }
+  }
+ }
+}
