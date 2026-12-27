@@ -61,6 +61,8 @@ Subspe 964 · Ped 195 · OB-GYN MDCU 205 · Med MDCU 296 · Med SI 482 · Gyne S
 - คำตอบเก่าของข้อที่แยกข้อย่อยเพิ่มย้ายให้เอง (`q.spx`, `mqSpl` ใน site/meq.js) · `_t0.txt` ห้ามเปลี่ยน
 
 ## 🅱 แก้ตัวหนาเฉลยเก่าโดยไม่แตะเนื้อหา (ผู้ใช้สั่ง 26 ธ.ค. 2026 · ทวทว เริ่ม Subspe)
-- ✅ Subspe MCQ 1,634 ข้อ (66–79) ครบ 26 ธ.ค. · เหลือ Med MDCU 1,193 · Med SI 1,441 · Gen Sx 1,628 (ต้องถามผู้ใช้ก่อนแตะ Gen Sx) · Ped/OB-GYN/Gyne SI มีตัวหนาครบอยู่แล้ว · Unit Subspe ผู้ใช้สั่งไม่ต้องทำ
+- ✅ ครบ: Subspe 1,634 (66–79 · 26 ธ.ค.) · **Med MDCU 1,193** (79–66 + P’Pugun + Prac) · **Med SI 1,441** (SI134–127) เสร็จ 27 ธ.ค. 2026 — `bf.py scan` ไม่ผ่าน 0 ทั้งสามวอร์ด · Ped/OB-GYN/Gyne SI มีครบอยู่แล้ว · Unit Subspe ผู้ใช้สั่งไม่ต้องทำ
+- ⏳ เหลือ **Gen Sx (data) 1,628 ข้อ — ต้องถามผู้ใช้ก่อนแตะ**
 - วิธี: `node kit78/dump.js <DIR> /tmp/all.json` → `python3 kit78/boldfix/bf.py split /tmp/all.json /tmp/w/<ชุด> 23 <SET>` → subagent ตัวละ 2 ชุด อ่าน `kit78/boldfix/BRIEF_BOLD.md` เขียน spec จน `SPEC OK` → `bash kit78/boldfix/ship.sh <DIR> /tmp/all.json "ข้อความ" <spec …>` (เทียบเนื้อหาก่อน/หลังให้เอง ต่างแม้ตัวเดียว = หยุด)
-- เนื้อหาที่เจอว่าขัดกัน: `kit78/boldfix/FLAGS_subspe.md` (รอผู้ใช้สั่ง)
+- จบวอร์ดแล้วรัน `python3 kit78/boldfix/neg.py <dump>` หาตัวหนาที่คำว่า ห้าม/เลี่ยง/ไม่มี หลุดอยู่ข้างนอก (ความหมายกลับ) · เว็บ SI: ship.sh เติม `--inst si` ให้เองแล้ว
+- เนื้อหาที่เจอว่าขัดกัน: `kit78/boldfix/FLAGS_subspe.md`, `kit78/boldfix/FLAGS_med.md` (รอผู้ใช้สั่ง)
