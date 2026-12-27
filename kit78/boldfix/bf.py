@@ -90,7 +90,7 @@ def judge(code,s,sp):
       if cuts and (re.match('[ก-๙]',p[-1:] or ' ') or re.match('[ก-๙]',p[:1] or ' ')):
         c=cuts(s)
         if re.match('[ก-๙]',p[0]) and a not in c or re.match('[ก-๙]',p[-1]) and z not in c:w.append(f'อาจตัดกลางคำไทย "{s[max(0,a-6):a]}[{p}]{s[z:z+6]}"')
-    if tot>(.9 if L<=40 else .8 if L<110 else .6)*L and not (f in'sv' and L<=30):   # bullet สั้นมาก ("5H5T", "ห้ามให้ thrombolytic") หนาทั้งบรรทัดได้
+    if tot>(.9 if L<=40 else .8 if L<110 else .6)*L and not (f in'sv' and (L<=30 or L<=60 and any(re.match('ห้าม|เลี่ยง|หลีกเลี่ยง|ไม่|งด',s[x:]) for x,_ in sp))):   # bullet สั้นมาก ("5H5T", "ห้ามให้ thrombolytic") หนาทั้งบรรทัดได้
       e.append(f'หนา {round(100*tot/L)}% ของช่อง')
     if 0:e.append(f'หนา {round(100*tot/L)}% ของช่อง')
     need=1 if L<=140 or f in'vo' else 2
@@ -206,6 +206,7 @@ def apply(D,slug,ps):
   for k,q in D.items():
     b=f"{q['set']}|{q.get('ro') or ''}|{q['orig']}";bp=f"{b}@p{q.get('page')}";n=oc[bp]=oc.get(bp,0)+1
     form[k]=next((x for x in(f'{bp}#{n}',bp,b) if x in allk),k)
+  NM=lambda x:html.unescape(strip(x))   # < กับ &lt; ถือว่าเหมือนกัน (27 ธ.ค. 2026: เคยเทียบไม่ตรงตอนรันซ้ำ แล้วตัวหนาบรรทัดอื่นในช่องหาย)
   new={};dirty=set();n1=n2=0
   for p in ps:
     K,o,er=read(D,p);out,E,_=resolve(D,K,o)
@@ -215,7 +216,7 @@ def apply(D,slug,ps):
       for (f,i),r in ch.items():
         g=own.get((kk,f));cur=J[g][kk][f] if g else None
         tgt=cur if i is None else cur[i] if cur is not None else None
-        if g and strip(esc(tgt))==strip(D[k][f] if i is None else D[k][f][i]):
+        if g and NM(tgt)==NM(D[k][f] if i is None else D[k][f][i]):
           if i is None:J[g][kk][f]=r
           else:J[g][kk][f][i]=r
           dirty.add(g);n1+=1
