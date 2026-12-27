@@ -1,7 +1,10 @@
 /* ---------- Teaching round › Flashcard ----------
    Look = the "Bug → Drug Drill" artifact 1:1 (Flashcards · Quiz 4 ตัวเลือก · Match, group chips, จำได้ meter).
    Decks live in site/flash_data.js (FLASH); a deck shows in the wards listed in deck.wards on its institution's site.
-   The front of a card is a picture only; the answer is the name only. Progress stays in this browser (localStorage). */
+   The front of a card is a picture only; the answer is the name only. Progress stays in this browser (localStorage).
+   Rich decks (D.qz, user 27 Dec 2026 — made by parts/flash/subspe_tools.py): card.k = list of pictures (one per source file) or card.q = text clue when the files have no picture ·
+   back = n + al (other names) + rows (suture properties) + u (uses) + t (what to look for) · quiz asks one of D.qz at random (f: n name · u uses · c properties · m generic);
+   cards with the same card.fam never stand against each other in a "uses" question */
 function flashDecks(wid){return (typeof FLASH==="undefined"?[]:FLASH).filter(d=>(d.inst||"mdcu")===INST.id&&(d.wards||[]).includes(wid||ward));}
 const FD_CSS=`
 .fdr{--bg:#f5f3f8;--surface:#ffffff;--surface-2:#eeeaf4;--ink:#1e1830;--muted:#6a6380;--line:#dcd6e6;
@@ -123,14 +126,38 @@ const FD_CSS=`
 .fdr .fd-confirm button{border:1px solid var(--line);background:var(--surface);border-radius:8px;padding:3px 10px;font-size:13px}
 .fdr .fd-confirm button.danger{color:var(--bad);border-color:var(--bad)}
 .fdr .fd-foot{font-size:12px;color:var(--muted);border-top:1px solid var(--line);padding-top:12px}
+.fdr .fd-card.rich{min-height:460px}
+.fdr .fd-card.rich .face{padding:42px 18px 36px}
+.fdr .fd-card.rich .back{justify-content:flex-start;align-items:stretch;text-align:left;overflow:auto}
+.fdr .fd-pics{display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:center;max-width:100%}
+.fdr .fd-clue{font-weight:600;font-size:21px;line-height:1.45;color:var(--ink);max-width:22em;text-wrap:balance}
+.fdr .fd-bk{display:flex;flex-direction:column;gap:12px;max-width:560px;width:100%;margin:auto}
+.fdr .fd-bk .drug{font-size:clamp(22px,4.4vw,30px)}
+.fdr .fd-al{font-size:14.5px;color:var(--ink);margin-top:4px;overflow-wrap:anywhere}
+.fdr .fd-lb{font-size:12px;font-weight:700;color:var(--safranin);margin-bottom:3px}
+.fdr .fd-bk ul{margin:0;padding-left:1.15em}
+.fdr .fd-bk li{font-size:16px;line-height:1.5;color:var(--ink);font-weight:500}
+.fdr .fd-rw{display:grid;grid-template-columns:auto 1fr;gap:4px 14px;font-size:15.5px;color:var(--ink)}
+.fdr .fd-rw span{color:var(--muted);font-size:13.5px;padding-top:1px}
+.fdr .fd-rw b{font-weight:600;overflow-wrap:anywhere}
+.fdr .fd-tip{font-size:13.5px;color:var(--muted)}
+.fdr .fd-ans{border-top:1px solid var(--line);padding-top:12px}
 @media (prefers-reduced-motion:reduce){.fdr .fd-card .face,.fdr .fd-tile,.fdr .fd-meter i{transition:none}.fdr .fd-tile.wrong{animation:none}}`;
 function fdSetup(){
   if(!document.getElementById("fdCss")){const s=document.createElement("style");s.id="fdCss";s.textContent=FD_CSS;document.head.appendChild(s);}
   if(!document.getElementById("fdFont")){const l=document.createElement("link");l.id="fdFont";l.rel="stylesheet";l.href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=IBM+Plex+Sans+Thai:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500&display=swap";document.head.appendChild(l);}}
 /* picture only, sized to fit a box of max height mh */
-function fdPic(k,mh){const v=IMGS[k];if(!v)return "";
+function fdPic(k,mh,mw){const v=IMGS[k];if(!v)return "";if(mw&&typeof v!=="string")mh=Math.min(mh,mw*v.h/v.w);
   if(typeof v==="string")return `<span class="fd-pic" style="--ph:${mh}px"><img src="${v}" alt=""></span>`;
   return `<span class="fd-pic">${imgHTML(k,"").replace(`width:min(100%,${v.w}px)`,`width:${Math.round(Math.min(v.w,mh*v.w/v.h))}px;max-width:100%`)}</span>`;}
+/* all pictures of a card (rich decks: 1–3, one per source file) or its text clue */
+function fdPics(c,mh){if(!Array.isArray(c.k))return fdPic(c.k,mh);const L=c.k.filter(k=>IMGS[k]);if(!L.length)return `<div class="fd-clue">${esc(c.q||"")}</div>`;
+  if(L.length===1)return fdPic(L[0],mh,300);
+  const h=L.length===2?mh*.66:mh*.45;return `<div class="fd-pics">${L.map(k=>{const v=IMGS[k];return fdPic(k,h,typeof v!=="string"&&v.w/v.h>2.1?278:124);}).join("")}</div>`;}
+const fdPic1=(c,mh)=>!Array.isArray(c.k)?fdPic(c.k,mh):c.k.some(k=>IMGS[k])?fdPic(c.k.find(k=>IMGS[k]),mh,150):`<span style="font-size:12.5px;line-height:1.35">${esc(c.q||"")}</span>`;
+const fdBack=c=>`<div class="fd-bk"><div><div class="drug">${esc(c.n)}</div>${!c.rows&&(c.al||[]).length?`<div class="fd-al">= ${c.al.map(esc).join(" = ")}</div>`:""}</div>
+  ${c.rows?`<div class="fd-rw">${c.rows.map(([a,b])=>`<span>${esc(a)}</span><b>${esc(b)}</b>`).join("")}</div>`:""}
+  <div><div class="fd-lb">ใช้ทำอะไร</div><ul>${(c.u||[]).map(x=>`<li>${esc(x)}</li>`).join("")}</ul></div>${c.t?`<div class="fd-tip">จุดสังเกต: ${esc(c.t)}</div>`:""}</div>`;
 let FD=null;
 /* topic picker: always shown first, even with only one deck (standing rule, every site) */
 function fdKnown(D){try{const o=JSON.parse(localStorage.getItem("fdrill-"+D.id+"-v1")||"{}");return Array.isArray(o.known)?o.known.filter(i=>i<D.cards.length).length:0;}catch(e){return 0;}}
@@ -158,7 +185,7 @@ function rFlash(){
   const persist=()=>store.save({groups:[...S.groups],known:[...S.known],shuffle:S.shuffle,onlyUnknown:S.onlyUnknown,best:S.best});
   const q=s=>document.querySelector(".fdr "+s);
   const sh=a=>{const b=a.slice();for(let i=b.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[b[i],b[j]]=[b[j],b[i]];}return b;};
-  const gcol=g=>`var(--g${g})`;
+  const gcol=g=>`var(--g${g%6})`,RICH=!!D.qz,mt=c=>c.md||c.n;
   const pool=()=>{let ids=C.map((c,i)=>i).filter(i=>S.groups.has(C[i].g));if(S.onlyUnknown)ids=ids.filter(i=>!S.known.has(i));return S.shuffle?sh(ids):ids;};
   $("main").innerHTML=`<div class="fdr"><div class="fd-wrap">
     <a class="fd-back" href="#/${esc(ward)}/tch/flash">← Flashcard</a>
@@ -177,7 +204,7 @@ function rFlash(){
     f.innerHTML=D.groups.map((g,i)=>`<button type="button" class="fd-chip" data-g="${i}" style="--c:${gcol(i)}" aria-pressed="${S.groups.has(i)}" title="${esc(g.name)}"><span class="dot"></span>${esc(g.short)} <span class="n"></span></button>`).join("");
     f.querySelectorAll(".fd-chip").forEach(ch=>ch.onclick=()=>{const g=+ch.dataset.g;if(S.groups.has(g)){if(S.groups.size>1)S.groups.delete(g);}else S.groups.add(g);ch.setAttribute("aria-pressed",S.groups.has(g));persist();restart();});}
   const emptyMsg=`<div class="fd-summary fd-empty">ไม่มีการ์ดในชุดนี้ — เลือกกลุ่มเพิ่ม หรือเอาติ๊ก "เฉพาะที่ยังจำไม่ได้" ออก</div>`;
-  const missRow=i=>`<div>${fdPic(C[i].k,56)}<span>${esc(C[i].n)}</span></div>`;
+  const missRow=i=>`<div>${fdPic1(C[i],56)}<span>${esc(C[i].n)}</span></div>`;
   /* ---- Flashcards ---- */
   function startFlash(ids){const qq=ids||pool();S.flash={queue:qq,total:qq.length,done:0,againSet:new Set(),flipped:false};}
   function renderFlash(){const F=S.flash,st=stage();if(!st)return;
@@ -190,12 +217,12 @@ function rFlash(){
       $("fdNew").onclick=()=>{startFlash();renderFlash();};if(miss.length)$("fdRedo").onclick=()=>{startFlash(sh(miss));renderFlash();};return;}
     const i=F.queue[0],c=C[i];
     st.innerHTML=`<div class="fd-progress"><span>${F.done+1>F.total?F.total:F.done+1} / ${F.total}</span><span>เหลือในคิว ${F.queue.length}</span></div>
-      <div class="fd-card ${F.flipped?"flipped":""}" id="fdCard" role="button" tabindex="0" aria-label="พลิกการ์ด">
+      <div class="fd-card ${RICH?"rich":""} ${F.flipped?"flipped":""}" id="fdCard" role="button" tabindex="0" aria-label="พลิกการ์ด">
         <div class="face front" style="--c:${gcol(c.g)}"><span class="fd-tag">${esc(D.groups[c.g].short)}</span><span class="side">${esc(D.front)}</span>
-          ${fdPic(c.k,250)}<div class="fd-ask">${esc(D.ask)}</div>
+          ${fdPics(c,RICH?270:250)}<div class="fd-ask">${esc(D.ask)}</div>
           ${S.known.has(i)?`<span class="known-badge">✓ เคยจำได้</span>`:""}<span class="fd-hint">แตะเพื่อพลิก</span></div>
         <div class="face back" style="--c:${gcol(c.g)}"><span class="fd-tag">${esc(D.groups[c.g].short)}</span><span class="side">${esc(D.back)}</span>
-          <div class="drug">${esc(c.n)}</div></div></div>
+          ${RICH?fdBack(c):`<div class="drug">${esc(c.n)}</div>`}</div></div>
       <div class="fd-row"><button class="fd-btn again" id="fdAgain" type="button" ${F.flipped?"":"disabled"}><kbd>←</kbd> ยังจำไม่ได้</button>
         <button class="fd-btn know" id="fdKnow" type="button" ${F.flipped?"":"disabled"}>จำได้แล้ว <kbd>→</kbd></button></div>
       ${F.flipped?"":`<button class="fd-btn primary" id="fdFlip" type="button">ดูคำตอบ <kbd>Space</kbd></button>`}`;
@@ -207,7 +234,10 @@ function rFlash(){
     F.flipped=false;persist();renderTally();renderFlash();}
   /* ---- Quiz ---- */
   function startQuiz(){S.quiz={order:pool(),pos:0,score:0,answered:null,opts:null,missed:[]};}
-  function buildOpts(i){const c=C[i],right=c.n;
+  const qv=(c,f)=>f==="u"?(c.u||[]).join(" · "):f==="c"?c.ch||"":f==="m"?mt(c):c.n,qk=c=>{const L=(D.qz||[]).filter(z=>qv(c,z.f)&&!(z.f==="m"&&c.n===mt(c)));return L.length?L[Math.floor(Math.random()*L.length)]:{f:"n",ask:"ข้อนี้คืออะไร?"};};
+  function buildOpts(i,f){const c=C[i],right=RICH?qv(c,f):c.n;
+    if(RICH){const ok=x=>x!==c&&qv(x,f)&&qv(x,f)!==right&&!(f==="u"&&c.fam&&x.fam===c.fam),V=L=>sh(L).map(x=>qv(x,f)),P=[];
+      for(const d of [...V(C.filter(x=>ok(x)&&x.g===c.g)),...V(C.filter(ok))]){if(!P.includes(d))P.push(d);if(P.length===3)break;}return sh([right,...P]);}
     const same=sh(C.filter((x,j)=>j!==i&&x.g===c.g&&x.n!==right).map(x=>x.n)),other=sh(C.filter((x,j)=>j!==i&&x.n!==right).map(x=>x.n)),picks=[];
     for(const d of [...same,...other]){if(!picks.includes(d))picks.push(d);if(picks.length===3)break;}return sh([right,...picks]);}
   function renderQuiz(){const Q=S.quiz,st=stage();if(!st)return;
@@ -219,22 +249,23 @@ function rFlash(){
         <div class="fd-row">${Q.missed.length?`<button class="fd-btn primary" id="fdQMiss" type="button">ทำใหม่เฉพาะ ${Q.missed.length} ข้อที่ผิด</button>`:""}<button class="fd-btn" id="fdQNew" type="button">เริ่มชุดใหม่</button></div></div>`;
       $("fdQNew").onclick=()=>{startQuiz();renderQuiz();};
       if(Q.missed.length)$("fdQMiss").onclick=()=>{S.quiz={order:sh(Q.missed),pos:0,score:0,answered:null,opts:null,missed:[]};renderQuiz();};return;}
-    const i=Q.order[Q.pos],c=C[i];if(!Q.opts)Q.opts=buildOpts(i);const a=Q.answered;
+    const i=Q.order[Q.pos],c=C[i];if(!Q.opts){Q.kind=RICH?qk(c):null;Q.opts=buildOpts(i,Q.kind&&Q.kind.f);}const a=Q.answered,R=Q.right=RICH?qv(c,Q.kind.f):c.n;
     st.innerHTML=`<div class="fd-progress"><span>ข้อ ${Q.pos+1} / ${Q.order.length}</span><span>ถูก ${Q.score}</span></div>
       <div class="fd-qcard" style="--c:${gcol(c.g)}"><span class="fd-tag">${esc(D.groups[c.g].short)}</span>
-        ${fdPic(c.k,230)}<div class="fd-ask" style="margin-top:-6px;text-align:center">${esc(D.qask)}</div>
-        <div class="fd-choices">${Q.opts.map((d,k)=>{let cls="";if(a!==null){if(d===c.n)cls="ok";else if(k===a)cls="no";}
+        ${RICH?fdPics(c,230):fdPic(c.k,230)}<div class="fd-ask" style="margin-top:-6px;text-align:center">${esc(Q.kind?Q.kind.ask:D.qask)}</div>
+        <div class="fd-choices">${Q.opts.map((d,k)=>{let cls="";if(a!==null){if(d===R)cls="ok";else if(k===a)cls="no";}
           return `<button class="fd-choice ${cls}" type="button" data-k="${k}" ${a!==null?"disabled":""}><span class="k">${k+1}</span><span class="t">${esc(d)}</span></button>`;}).join("")}</div>
-        <div class="fd-feedback ${a===null?"":(Q.opts[a]===c.n?"ok":"no")}">${a===null?"":(Q.opts[a]===c.n?"ถูกต้อง":"ยังไม่ใช่ — คำตอบคือ "+esc(c.n))}</div>
+        <div class="fd-feedback ${a===null?"":(Q.opts[a]===R?"ok":"no")}">${a===null?"":(Q.opts[a]===R?"ถูกต้อง":"ยังไม่ใช่ — คำตอบคือ "+esc(R))}</div>
+        ${a!==null&&RICH?`<div class="fd-ans">${fdBack(c)}</div>`:""}
         ${a!==null?`<button class="fd-btn primary" id="fdQNext" type="button">ข้อถัดไป <kbd>Enter</kbd></button>`:""}</div>`;
     st.querySelectorAll(".fd-choice").forEach(b=>b.onclick=()=>quizPick(+b.dataset.k));
     if($("fdQNext")){$("fdQNext").onclick=quizNext;$("fdQNext").focus({preventScroll:true});}}
   function quizPick(k){const Q=S.quiz;if(Q.answered!==null||Q.pos>=Q.order.length)return;const i=Q.order[Q.pos];Q.answered=k;
-    if(Q.opts[k]===C[i].n){Q.score++;S.known.add(i);}else{Q.missed.push(i);S.known.delete(i);}persist();renderTally();renderQuiz();}
+    if(Q.opts[k]===Q.right){Q.score++;S.known.add(i);}else{Q.missed.push(i);S.known.delete(i);}persist();renderTally();renderQuiz();}
   function quizNext(){const Q=S.quiz;if(Q.answered===null)return;Q.pos++;Q.answered=null;Q.opts=null;renderQuiz();}
   /* ---- Match ---- */
   function startMatch(){const ids=pool(),picked=[],used=new Set();
-    for(const i of (S.shuffle?ids:sh(ids))){if(!used.has(C[i].n)){picked.push(i);used.add(C[i].n);}if(picked.length===6)break;}
+    for(const i of (S.shuffle?ids:sh(ids))){if(!used.has(mt(C[i]))){picked.push(i);used.add(mt(C[i]));}if(picked.length===6)break;}
     S.match={tiles:sh([...picked.map(i=>({i,t:"b"})),...picked.map(i=>({i,t:"d"}))]),sel:null,done:new Set(),start:null,end:null,errors:0,timer:null};}
   const fmt=ms=>(ms/1000).toFixed(1)+" s";
   function renderMatch(){const M=S.match,st=stage();if(!st)return;
@@ -247,7 +278,7 @@ function rFlash(){
       $("fdMNew").onclick=()=>{startMatch();renderMatch();};return;}
     st.innerHTML=`<div class="fd-progress"><span>${esc(D.mlabel)} · ${M.done.size}/${pairs}</span><span id="fdMt">${M.start?fmt(Date.now()-M.start):"แตะเพื่อเริ่มจับเวลา"}</span></div>
       <div class="fd-mgrid">${M.tiles.map((x,k)=>{const c=C[x.i];
-        return `<button type="button" class="fd-tile ${x.t==="b"?"bugt":"drugt"} ${M.done.has(x.i)?"done":""} ${M.sel===k?"sel":""}" data-k="${k}" style="${x.t==="b"?`border-left:4px solid ${gcol(c.g)}`:""}">${x.t==="b"?fdPic(c.k,96):esc(c.n)}</button>`;}).join("")}</div>
+        return `<button type="button" class="fd-tile ${x.t==="b"?"bugt":"drugt"} ${M.done.has(x.i)?"done":""} ${M.sel===k?"sel":""}" data-k="${k}" style="${x.t==="b"?`border-left:4px solid ${gcol(c.g)}`:""}">${x.t==="b"?(RICH?fdPic1(c,96):fdPic(c.k,96)):esc(mt(c))}</button>`;}).join("")}</div>
       <div class="fd-row"><button class="fd-btn" id="fdMShuf" type="button">สุ่มชุดใหม่</button></div>`;
     st.querySelectorAll(".fd-tile").forEach(t=>t.onclick=()=>matchPick(+t.dataset.k));
     $("fdMShuf").onclick=()=>{clearInterval(M.timer);startMatch();renderMatch();};}
