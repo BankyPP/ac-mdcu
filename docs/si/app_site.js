@@ -108,25 +108,25 @@ function mqRich(s){return String(s||"").replace(/\{\{IMG:(\w+)\}\}/g,(m,k)=>mqIm
 function mqImgs(x,note){if(!x)return note?`<div class="img-missing">🖼 ${note}</div>`:"";const L=[].concat(x).filter(k=>IMGS[k]);return L.length?`<div class="stem-img">${L.map(k=>imgHTML(k,"ภาพประกอบโจทย์",1)).join("")}${note?`<div class="img-note">${note}</div>`:""}</div>`:"";}
 function mqTopics(){const W=W_(),T=((mqIsOS()?W.cfg.osceTopics:W.cfg.meqTopics)||[]).map(t=>Array.isArray(t)?t:[t.id,t.name]),have=new Set();mqL().forEach(q=>q.subs.forEach(s=>(s.tags||[]).forEach(t=>have.add(t))));
   const o=T.filter(([k])=>have.has(k));have.forEach(k=>{if(!o.some(x=>x[0]===k))o.push([k,k]);});return o;}
-const mqTN=k=>(mqTopics().find(x=>x[0]===k)||[k,k])[1];
+const mqTN=k=>(mqTopics().find(x=>x[0]===k&&x[1]!==k)||[k,uxTName("",k)])[1];
 /* Service round Tag filter: a case counts by the Tags of all its Parts, because the Service round opens the whole case */
 const mqQTags=q=>[...new Set(q.subs.flatMap(s=>s.tags||[]))];
 /* Tags for the Ward staff / Advisor filters — AI stations / cases without per-part Tags fall back to their topic */
 const mqQTagsX=q=>{const t=mqQTags(q);return t.length?t:q.topic?[q.topic]:[];};
 /* แบบข้อ (แท็กชุดที่ 2 ของ MEQ: Imaging, Spot Diagnosis, … แบบหัวข้อ OSCE) — config meqTypes + q.xt · มีเฉพาะวอร์ดที่ MEQ เป็นข้อสั้นจากสถานี (วอร์ด long case ไม่มี) · ผู้ใช้สั่ง 17 ธ.ค. 2026
    v.xf[round] = แบบข้อที่เลือก (ว่าง = ทุกแบบ) ใช้ร่วมกับ Tag เรื่อง medical (ต้องผ่านทั้งสอง) */
-function mqXT(){if(mqIsOS())return [];const T=((W_().cfg||{}).meqTypes||[]).map(t=>[t.id,t.name]);if(!T.length)return [];const have=new Set();mqL().forEach(q=>(q.xt||[]).forEach(t=>have.add(t)));return T.filter(t=>have.has(t[0]));}
-const mqXN=k=>(((W_().cfg||{}).meqTypes||[]).find(t=>t.id===k)||{name:k}).name;
+function mqXT(rk){if(mqIsOS())return [];if((rk==="staff"||rk==="advisor")&&uxOn("MEQ")){const U=uxAll();return uxTypes().filter(t=>mqL().concat(U).some(q=>(q.xt||[]).includes(t.id))).map(t=>[t.id,t.name]);}const T=((W_().cfg||{}).meqTypes||[]).map(t=>[t.id,t.name]);if(!T.length)return [];const have=new Set();mqL().forEach(q=>(q.xt||[]).forEach(t=>have.add(t)));return T.filter(t=>have.has(t[0]));}
+const mqXN=k=>uxTName("",k);
 const mqXSel=rk=>{const v=mqS().v;v.xf=v.xf||{};return Array.isArray(v.xf[rk])?v.xf[rk]:(v.xf[rk]=[]);};
 const mqXOk=(q,rk)=>{if(mqIsOS())return true;const S=mqXSel(rk);return !S.length||(q.xt||[]).some(t=>S.includes(t));};
-function mqXBar(rk,base){const T=mqXT();if(!T.length)return "";const S=mqXSel(rk),c={};base.forEach(q=>(q.xt||[]).forEach(t=>{c[t]=(c[t]||0)+1;}));
+function mqXBar(rk,base){const T=mqXT(rk);if(!T.length)return "";const S=mqXSel(rk),c={};base.forEach(q=>(q.xt||[]).forEach(t=>{c[t]=(c[t]||0)+1;}));
   return `<div class="tl-h">แบบข้อ (หัวข้อแบบ OSCE) <span class="hint">เลือกได้หลายแบบ · ไม่เลือก = ทุกแบบ</span></div><div class="chips"><button class="chip" type="button" data-mxt="" aria-pressed="${!S.length}">${S.length?`ทุกแบบ (เลือก ${S.length})`:"ทุกแบบ"}</button>${T.map(([k,n])=>`<button class="chip" type="button" data-mxt="${esc(k)}" aria-pressed="${S.includes(k)}">${esc(n)} <span class="cnt">${c[k]||0}</span></button>`).join("")}</div>`;}
 /* ป้าย Tag บนหน้าโจทย์ MEQ เหมือน MCQ (ก่อนและหลังตอบ): เคสหลาย Part โชว์เฉพาะของ Part ที่เปิดแล้ว · เคส Morning round ไม่โชว์จนกว่าจะทำครบ (ไม่ใบ้ระบบ) */
 function mqTagRow(q){if(mqIsOS()||(mqTM()&&!q.mst)||(q.mday&&!mqCaseDone(q)))return "";const ps=mqPs(q),T=[...new Set(q.subs.filter(s=>s._p<=ps).flatMap(s=>s.tags||[]))],X=q.xt||[];if(!T.length&&!X.length)return "";
   return `<div class="ttags">${T.length?`<span class="tl">เรื่อง</span>${T.map(t=>`<span class="tt">${esc(mqTN(t))}</span>`).join("")}`:""}${X.length?`<span class="tl">แบบข้อ</span>${X.map(t=>`<span class="tt">${esc(mqXN(t))}</span>`).join("")}`:""}</div>`;}
 const mqRTg=rk=>{const v=mqS().v;return rk==="staff"?v.tgs:rk==="advisor"?v.tga:rk==="service"?v.tg:null;};
 /* Tag list for a panel: the ward's topics first (with their names), then any other Tag the questions carry */
-const mqTgAll=qs=>{const T=mqTopics(),have=new Set();qs.forEach(q=>mqQTagsX(q).forEach(t=>have.add(t)));return tgSort(T.filter(([k])=>have.has(k)).concat([...have].filter(k=>!T.some(x=>x[0]===k)).map(k=>[k,k])));};
+const mqTgAll=qs=>{const T=mqTopics(),have=new Set();qs.forEach(q=>mqQTagsX(q).forEach(t=>have.add(t)));return tgSort(T.filter(([k])=>have.has(k)).concat([...have].filter(k=>!T.some(x=>x[0]===k)).map(k=>[k,mqTN(k)])));};
 /* ---- topic context (Unit round): only Parts tagged with a chosen topic ---- */
 const mqTM=()=>!mpqOn()&&mqS().v.ctx==="topic";
 const mqTmatch=s=>{const v=mqS().v,X=(v.xf&&v.xf.unit)||[];if(!v.tags.length&&!X.length)return false;return (!v.tags.length||(s.tags||[]).some(t=>v.tags.includes(t)))&&(!X.length||(s._xt||[]).some(t=>X.includes(t)));};
@@ -256,7 +256,7 @@ const MQ_RN=k=>k==="hyset"?(mqS().v.hyt||"High-yield · ทำโจทย์ร
 const MQ_SAD={grand:"สุ่มจากข้อสอบเก่า MEQ ทั้งคลังทีละข้อ ไม่สนปีหรือหัวข้อ",service:"เลือกปีและ rotation · เลือกเรื่อง medical (Tag) และแบบข้อ (Imaging, Spot Diagnosis …) ได้ · ข้อย่อยขึ้นพร้อมกัน พิมพ์ตอบแล้วดูเฉลยแบบ checklist + คะแนน",
   staff:"ทวนข้อ MEQ ที่ทำแล้วแต่ยังมีข้อย่อยที่ไม่ได้เต็ม",unit:"ทำ MEQ ตามหัวข้อ — เลือกตามเรื่อง medical หรือตามแบบข้อ หรือทั้งสองอย่าง"};   /* วอร์ดที่ MEQ เป็นข้อสั้นทั้งหมด (Subspe Sx) */
 /* Unit round แบบเลือกตอบของแท็บ MEQ / OSCE (ผู้ใช้สั่ง 27 ธ.ค. 2026: เลิก Unit round แบบเดิมในวอร์ดที่มีบทแบบนี้ เพราะ Service round เลือกหัวข้อได้อยู่แล้ว) — หน้าเดียวกับ Unit round MCQ (rUnit ใน app.js) */
-const UX_D=T=>`โจทย์ใหม่แบบเลือกตอบ (MCQ) จากไฟล์ของแท็บ ${T} · เลือกบท จำนวนข้อ เรียงตามไฟล์ แบบข้อ และ Tag ได้`;
+const UX_D=T=>`โจทย์ใหม่แบบเลือกตอบ (MCQ) ชุดเดียวกันทั้ง MEQ และ OSCE · เรียงตามไฟล์หรือสุ่ม · กรองแท็ก MEQ / OSCE แบบข้อ และ Tag ได้`;
 function mqRounds(type){if(!mqRounds._ux&&uxOn(type)){mqRounds._ux=1;try{return mqRounds(type).map(r=>r.k==="unit"?Object.assign({},r,{d:UX_D(type)}):r.k==="staff"?Object.assign({},r,{d:r.d+" · รวมข้อ Unit round ที่ยังถูกติดกันไม่ถึง 2 ครั้ง หรือติด ⚑ / 📌"}):r.k==="advisor"?Object.assign({},r,{d:r.d+" · รวมข้อ Unit round ที่ทำแล้ว"}):r.k==="morning"&&type==="OSCE"?Object.assign({},r,{d:"วันละ 3 สถานี สุ่มจากข้อสอบเก่า OSCE (สถานีที่เคยทำแล้วมาก่อน) · ไม่ซ้ำตลอดทั้งวอร์ด · ชุดใหม่ทุกวัน 07:30"}):r);}finally{mqRounds._ux=0;}}
   if(type!=="OSCE"&&mSetOn("MEQ")&&!mqRounds._in){mqRounds._in=1;try{return mqRounds(type).map(r=>MQ_SAD[r.k]?Object.assign({},r,{d:MQ_SAD[r.k]}):r);}finally{mqRounds._in=0;}}
   if(type!=="OSCE")return MQ_ROUNDS.map(r=>r.k==="legend"?Object.assign({},r,{note:"ปิดไว้ก่อน — ยังไม่เปิดใน MEQ"}):r.k==="morning"&&mSetOn("MEQ")?Object.assign({},r,{d:"วันละ 3 ข้อ สุ่มจากข้อสอบเก่า MEQ (ข้อที่เคยทำแล้วมาก่อน) · ไม่ซ้ำตลอดทั้งวอร์ด · ชุดใหม่ทุกวัน 07:30"}):r.k==="morning"&&!mornMQOn()?Object.assign({},r,{soon:1,off:1,note:"ปิดไว้ — รูปแบบ Morning round MEQ ของวอร์ดนี้ยังไม่ได้กำหนด"}):r);
@@ -278,7 +278,7 @@ function mqStaffL(){return mqStaffL0().concat(uxAll().filter(q=>inStaff(P_(),q.u
 function mqStaffL0(){return mqL().filter(q=>{const r=mqRec(q),rc=mqCnt(r);return r&&q.subs.some(s=>(mqSubDone(q,s,r)||mqCntHas(r,s._i))&&!(rc.g&&rc.g[s._i]===2));});}
 /* Advisor round (MEQ / OSCE): every case/station answered (OSCE also the AI stations of Legendary runs) · filters: sets/Ro, full or not, ★ · order: newest first (user 13 Nov 2026) or lowest score first */
 const mqRecTs=q=>{const r=mqRec(q);return r?(r.ts||r.at||0):0;};
-function mqAdvL(){const v=mqS().v,L=mqL().concat(mqIsOS()?Object.values(osAIMap()).map(x=>x.q).filter(q=>!mqL().some(y=>y.uid===q.uid)):[],mqXAll()),as=v.aset||"all",st=v.ast||"all";
+function mqAdvL(){const v=mqS().v,L=mqL().concat(mqIsOS()?Object.values(osAIMap()).map(x=>x.q).filter(q=>!mqL().some(y=>y.uid===q.uid)):[],mqXAll()),as=/Unit round R\d/.test(v.aset||"")?(v.aset="all"):v.aset||"all",st=v.ast||"all";
   return L.filter(mqAnyDone).filter(q=>as==="all"||as.split("|").includes(mqSK(q))).map(q=>{const r=mqRec(q),S=q.subs.filter(s=>mqSubDone(q,s,r)),sc=mqScoreOf(S,mqCnt(r));return [q,sc.tot?sc.got/sc.tot:1];})
     .filter(x=>st==="all"||(st==="full"?x[1]>=1:st==="notfull"?x[1]<1:st==="note"?noted(x[0].uid):mqStar(x[0])))
     .sort((a,b)=>v.aord==="score"?a[1]-b[1]||(a[0].n||0)-(b[0].n||0):mqRecTs(b[0])-mqRecTs(a[0])||a[1]-b[1]).map(x=>x[0]);}
@@ -310,7 +310,7 @@ function mqHomeHTML(type){type=type||"MEQ";const P=P_(),p=ph(),L=mqL(ward,type),
   const hyGo=!L.length&&((W&&W.cfg&&W.cfg.hyGo)||{})[type];   /* MEQ ที่สอบรวมกับ OSCE (Subspe Sx, 21 พ.ย. 2026) → ชี้ไปแท็บ OSCE */
   if(hyGo)h+=`<div class="card"><h3>${type} สอบรวมกับ ${hyGo}</h3><span class="rd" style="margin:0">ข้อสอบเก่าพาร์ท ${type} ของวอร์ดนี้อยู่ในแท็บ ${hyGo} (พาร์ท Short Answers) — ฝึกและดูสรุป High-yield ที่แท็บ ${hyGo}</span><div class="tools" style="margin-top:8px"><button class="tool" type="button" data-type="${hyGo}">ไปแท็บ ${hyGo} →</button><button class="tool" data-go="mqhy">📘 สรุป High-yield ${type}</button></div></div>`;
   else if(!L.length)h+=`<div class="card"><h3>ยังไม่มีข้อสอบ ${type} ในคลัง</h3><span class="rd" style="margin:0">ส่งไฟล์ข้อสอบเก่า ${type} (PDF/รูป/เอกสาร) ให้ Claude แล้วให้เพิ่มเข้าเว็บ ปุ่ม round ด้านล่างจะใช้ได้เมื่อมีข้อสอบ (Round I/O, Teaching และ Long case ใช้ได้เลย)</span></div>`;
-  h+=`<p class="statline">คลังมี <b>${L.length+uxN(ward,type)}</b> ข้อ${type==="OSCE"&&L.length&&!uxN(ward,type)?` (ไม่มีอาจารย์ ${L.filter(q=>!q.ex).length} · มีอาจารย์ ${L.filter(q=>q.ex).length})`:""} · ข้อสอบเก่า <b>${L.length}</b> ข้อ${type==="OSCE"&&uxN(ward,type)?` (ไม่มีอาจารย์ ${L.filter(q=>!q.ex).length} · มีอาจารย์ ${L.filter(q=>q.ex).length})`:""}${type==="MEQ"&&L.length?(mqStyC()?" ("+mqStyC().map(([k,n])=>[n,L.filter(q=>mqStyK(q)===k).length]).filter(x=>x[1]).map(x=>esc(x[0])+" "+x[1]).join(" · ")+")":` ${nC?`(case ${nC} · short answer ${nS})`:`(short answer ทั้งหมด)`}`):""}${uxN(ward,type)?` · Unit round <b>${uxN(ward,type)}</b> ข้อ`:""} · Phase ${p} ทำแล้ว <b>${done.length}</b> ข้อ · คะแนนเฉลี่ย <b>${avg==null?"–":avg+"%"}</b></p>`;
+  h+=`<p class="statline">คลังมี <b>${L.length+uxN(ward,type)}</b> ข้อ${type==="OSCE"&&L.length&&!uxN(ward,type)?` (ไม่มีอาจารย์ ${L.filter(q=>!q.ex).length} · มีอาจารย์ ${L.filter(q=>q.ex).length})`:""} · ข้อสอบเก่า <b>${L.length}</b> ข้อ${type==="OSCE"&&uxN(ward,type)?` (ไม่มีอาจารย์ ${L.filter(q=>!q.ex).length} · มีอาจารย์ ${L.filter(q=>q.ex).length})`:""}${type==="MEQ"&&L.length?(mqStyC()?" ("+mqStyC().map(([k,n])=>[n,L.filter(q=>mqStyK(q)===k).length]).filter(x=>x[1]).map(x=>esc(x[0])+" "+x[1]).join(" · ")+")":` ${nC?`(case ${nC} · short answer ${nS})`:`(short answer ทั้งหมด)`}`):""}${uxN(ward,type)?` · Unit round <b>${uxN(ward,type)}</b> ข้อ (ใช้ร่วมกันทั้ง MEQ และ OSCE)`:""} · Phase ${p} ทำแล้ว <b>${done.length}</b> ข้อ · คะแนนเฉลี่ย <b>${avg==null?"–":avg+"%"}</b></p>`;
   {const s=P.sess;if(s&&s.tab===type&&s.list&&s.list.length&&s.ph===p){const a=Object.keys(s.ans).length;if(a<s.list.length&&!rsHidden(P,"sess"+type,Math.max(s.vt||0,s.ts||0)))h+=rsBox("sess"+type,`<button class="resume" data-rs="sess"><span>ทำต่อ: <b>${esc(s.title)}</b><span class="rd">ทำไป ${a}/${s.list.length} ข้อ · ล่าสุดอยู่ข้อ ${s.cur+1}</span></span><span class="go">→</span></button>`);}}
   const v=mqS().v,cq=v.u&&L.find(q=>q.uid===v.u);
   if(cq&&!mqCaseDone(cq)&&mqAnyDone(cq)&&!rsHidden(P,"mq"+type,v.vt))h+=rsBox("mq"+type,`<button class="resume${mqPkQ(cq,0,type)}" id="mqResume"><span>ทำต่อ: <b>${type} ข้อ ${esc(mqNum(cq))}</b><span class="rd">${esc(cq.set)} · ${esc(mqTitle(cq))}</span></span><span class="go">→</span></button>`);
@@ -1245,15 +1245,15 @@ function osSpcQ(u){const S=osSpcS(),raw=S.B[u];if(!raw)return null;const k="S"+u
 function mornMQWait(){const d=mDay(),W=W_(),nx=(W&&W.MORN||[]).filter(c=>c.day>d).sort((a,b)=>a.day<b.day?-1:1)[0];if(!nx)return "ยังไม่มีเคสใหม่ — รอเติมเคส";
   const [y,m,dd]=nx.day.split("-").map(Number),wd=["วันอาทิตย์","วันจันทร์","วันอังคาร","วันพุธ","วันพฤหัสบดี","วันศุกร์","วันเสาร์"][new Date(y,m-1,dd).getDay()];
   return `รอ${wd} ${dd} ${TH_MO[m-1]} 07:30 ${nx.no?`เริ่มเคสที่ ${nx.no}`:"— เคสถัดไป"}`;}
-function mqXFind(u){if(!u)return null;if(/^U\|/.test(u)){const q=uxTabOf(u)===mqKind()&&W_().byU[u];return q?uxW(q,mqKind()):null;}if(mqIsOS()){if(/^OSU\|/.test(u))return osUnitAll().find(q=>q.uid===u)||null;return osSpcQ(u)||mqMoved(u);}
+function mqXFind(u){if(!u)return null;if(/^U\|/.test(u)){const q=uxTabOf(u)&&W_().byU[u];return q?uxW(q,mqKind()):null;}if(mqIsOS()){if(/^OSU\|/.test(u))return osUnitAll().find(q=>q.uid===u)||null;return osSpcQ(u)||mqMoved(u);}
   if(/^MORN\|/.test(u))return mornMQAll().find(q=>q.uid===u&&q.mday<=mDay())||null;return null;}
 function mqXAll(){if(mqIsOS())return uxAll().concat(osUnitAll(),osSpcS().list.map(osSpcQ).filter(Boolean));return uxAll().concat(mornMQAll().filter(q=>q.mday<=mDay()));}
 const mqXAny=()=>mqXAll().length>0;
 /* records in either Phase (Morning sets are shared by both Phases, like Morning MCQ) */
-/* ---- Unit round แบบเลือกตอบของแท็บ MEQ / OSCE (W.UNITX) ใน Ward staff / Advisor ของแท็บนั้นเอง · ไม่เข้า Morning (ผู้ใช้สั่ง 27 ธ.ค. 2026) ----
+/* ---- Unit round แบบเลือกตอบของแท็บ MEQ / OSCE (W.UNITX) ชุดเดียวกันทั้งสองแท็บ ขึ้นใน Ward staff / Advisor ทั้งสองแท็บ (ชุด "Unit round MEQ" / "Unit round OSCE" ตามแท็ก) · ไม่เข้า Morning (ผู้ใช้สั่ง 27 ธ.ค. 2026) ----
    uxW(q) = ตัวแทนของโจทย์ MCQ ในรายการของ engine MEQ/OSCE (q.uxq = โจทย์จริง) · ผลอ่านจาก P.unit.att (ใช้ร่วมสอง Phase เหมือน Unit MCQ) · แตะแล้วเปิดในหน้าทำ MCQ (uxOpen) ไม่ใช่หน้า mq */
-function uxW(q,K){const k="X"+q.uid;if(!XQ[k]){const Lc=W_().byLec[q.unit]||{},T=[...new Set((K==="OSCE"?(q.xt||[]):[]).concat(q.tags||[]))];
-  XQ[k]=mqNormX({uid:q.uid,uxq:q,set:"Unit round",ro:Lc.short||"",orig:q.id,num:q.id,title:plain(q.stem).slice(0,90),stem:q.stem,img:q.img,sa:1,mst:K==="MEQ"?1:0,topic:(q.xt||[])[0]||"",xt:q.xt||[],n:1e5+q.n,parts:[{subs:[{q:q.stem,tags:T}]}]},K==="OSCE");XQ[k].subs.forEach(s=>{s._st=1;s._xt=q.xt;});}return XQ[k];}
+function uxW(q,K){const k="X"+K+q.uid;if(!XQ[k]){const Lc=W_().byLec[q.unit]||{},T=[...new Set((K==="OSCE"?(q.xt||[]):[]).concat(q.tags||[]))];
+  XQ[k]=mqNormX({uid:q.uid,uxq:q,set:"Unit round",ro:Lc.tab||"",orig:q.id,num:q.id,title:plain(q.stem).slice(0,90),stem:q.stem,img:q.img,sa:1,mst:K==="MEQ"?1:0,topic:(q.xt||[])[0]||"",xt:q.xt||[],n:1e5+(q.uxo||0),parts:[{subs:[{q:q.stem,tags:T}]}]},K==="OSCE");XQ[k].subs.forEach(s=>{s._st=1;s._xt=q.xt;});}return XQ[k];}
 function uxAll(K){K=K||mqKind();return uxL(ward,K).flatMap(Lc=>Lc.ord||Lc.QB).map(q=>uxW(q,K));}
 const uxRecOf=(q,x)=>{const ok=x[0]===q.uxq.ans;return {t:{},g:{0:ok?2:0},gm:{0:1},c:{},cs:{},ps:1,sd:{0:1},sub:1,at:x[1]||0,ts:x[1]||0};};
 const uxRecs=q=>uAtts(P_(),q.uid).map(x=>uxRecOf(q,x));
@@ -3499,15 +3499,21 @@ function initWard(w){
     Lc.ord=uOrdOf(Lc);Lc.ord.forEach((q,k)=>{q.id="U"+(k+1);});});
   /* user 27 Dec 2026: Lc.tab = "MEQ" | "OSCE" → an MCQ-format Unit chapter that belongs to that tab only (its own Unit round page, counted in that tab's total) ·
      kept apart in W.UNITX so everything of the MCQ tab (Unit list, Morning, Ward staff, Advisor, Legendary, totals) never sees it · byLec / byU know both */
-  W.UNITX=W.UNIT.filter(x=>x.tab);W.UNIT=W.UNIT.filter(x=>!x.tab);
+  W.UNITX=W.UNIT.filter(x=>x.tab);W.UNIT=W.UNIT.filter(x=>!x.tab);W.UXM=uxMerge(W);
 }
-const uxL=(wid,T)=>((WARDS[wid||ward]||{}).UNITX||[]).filter(x=>x.tab===T);   /* Unit chapters of the MEQ / OSCE tab */
+/* user 27 Dec 2026 11:15: the -MEQ and -OSCE chapters of one file are ONE Unit bank shared by both tabs (filter by the MEQ / OSCE tag on the page), numbered U1… in file-page order ·
+   q.unit / q.n / q.uid keep the chapter each question was written in, so saved answers and notes stay · inside a chapter its own slideOrd order is kept; same page → stay with the chapter being listed */
+function uxMerge(W){const G={},pg=q=>+((/หน้า\s*(\d+)/.exec(q.src||"")||[])[1]||0);W.UNITX.forEach(Lc=>{const k=String(Lc.id).replace(/-(MEQ|OSCE)$/,"");(G[k]=G[k]||[]).push(Lc);});
+  return Object.keys(G).map(k=>{const S=G[k].map(Lc=>{let m=0;return {i:0,L:Lc.ord.map(q=>({q,p:m=Math.max(m,pg(q))}))};}),o=[];let cur=null;
+    for(;;){const A=S.filter(x=>x.i<x.L.length);if(!A.length)break;const lo=Math.min(...A.map(x=>x.L[x.i].p));if(!cur||cur.i>=cur.L.length||cur.L[cur.i].p>lo)cur=A.find(x=>x.L[x.i].p===lo);o.push(cur.L[cur.i++].q);}
+    o.forEach((q,i)=>{q.id="U"+(i+1);q.uxo=i;});const M=Object.assign({},G[k][0],{id:k+"-UX",tab:"MEQ + OSCE",QB:o,ord:o});delete M.slideOrd;W.byLec[M.id]=M;return M;});}
+const uxL=(wid,T)=>T==="MEQ"||T==="OSCE"?(WARDS[wid||ward]||{}).UXM||[]:[];   /* Unit bank shared by the MEQ and OSCE tabs */
 const uxOn=T=>(T==="MEQ"||T==="OSCE")&&uxL(ward,T).length>0;
 const uxN=(wid,T)=>uxL(wid,T).reduce((a,L)=>a+L.QB.length,0);
 const uxTabOf=u=>{const m=/^U\|[^|]*-(MEQ|OSCE)\|/.exec(String(u||""));return m?m[1]:"";};   /* chapter id ends with -MEQ / -OSCE */
 /* แบบข้อ (หัวข้อแบบ OSCE) ของโจทย์ Unit ในแท็บ MEQ / OSCE */
-const uxTypes=T=>{const c=(W_()||{}).cfg||{};return (T==="OSCE"?c.osceTopics:c.meqTypes)||[];};
-const uxTName=(T,k)=>(uxTypes(T).find(t=>t.id===k)||{name:k}).name;
+const uxTypes=()=>{const c=(W_()||{}).cfg||{},o=[];(c.meqTypes||[]).concat(c.osceTopics||[]).forEach(t=>{if(!o.some(x=>x.id===t.id))o.push(t);});return o;};   /* both tabs' types, same id = same type */
+const uxTName=(T,k)=>(uxTypes().find(t=>t.id===k)||{name:k}).name;
 /* Lc.slideOrd = [n,…] written from the chapter's coverage plan (tools/unit_plan_ord.py: plan points in order = slide topics) wins; otherwise from q.src */
 function uOrdOf(Lc){const Q=Lc.QB;if(Array.isArray(Lc.slideOrd)&&Lc.slideOrd.length){const byN={};Q.forEach(q=>{byN[q.n]=q;});const o=[],got=new Set();
     Lc.slideOrd.forEach(n=>{const q=byN[n];if(q&&!got.has(q)){got.add(q);o.push(q);}});
@@ -4598,7 +4604,7 @@ function tagRow(q){const W=W_();let t=[];
   if(!t.length)return "";
   const lec=W.TAGLEC||{};   /* future: tag → lecture code */
   const XT=q.unit&&(W.byLec[q.unit]||{}).tab&&q.xt||[];
-  return `<div class="ttags"><span class="tl">เรื่อง</span>${t.map(x=>`<span class="tt">${esc(x)}${lec[x]?` <b>${esc(lec[x])}</b>`:""}</span>`).join("")}${XT.length?`<span class="tl">แบบข้อ</span>${XT.map(x=>`<span class="tt">${esc(uxTName(W.byLec[q.unit].tab,x))}</span>`).join("")}`:""}</div>`;}
+  return `<div class="ttags"><span class="tl">เรื่อง</span>${t.map(x=>`<span class="tt">${esc(x)}${lec[x]?` <b>${esc(lec[x])}</b>`:""}</span>`).join("")}${XT.length?`<span class="tl">แบบข้อ</span>${XT.map(x=>`<span class="tt">${esc(uxTName(W.byLec[q.unit].tab,x))}</span>`).join("")}`:""}${q.unit&&(W.byLec[q.unit]||{}).tab?`<span class="tl">แท็ก</span><span class="tt">${esc(W.byLec[q.unit].tab)}</span>`:""}</div>`;}
 function seenFields(q,rk){const P=P_(),W=W_();let h="";
   const a=seenIn(P,q.uid).filter(k=>k!==rk),b=relSeen(P,W,q.uid);
   if(a.length)h+=`<span class="field seen"><b>เคยเจอใน</b>${esc(rkNames(a))}</span>`;
@@ -4958,12 +4964,12 @@ function nPickHTML(id,n,unit){const custom=!N_OPTS.includes(n);
   return `<div class="yh" style="font-family:var(--num);font-weight:700;margin-bottom:6px">สุ่มครั้งละ <span class="hint" style="font-weight:400">แตะตัวเลข หรือพิมพ์จำนวนเองกี่${unit}ก็ได้</span></div><div class="chips npick">${N_OPTS.map(x=>`<button class="chip" type="button" data-np-${id}="${x}" aria-pressed="${x===n}">${x} ${unit}</button>`).join("")}<label class="chip npc" aria-pressed="${custom}">กำหนดเอง <input class="field-in num" type="number" min="1" max="999" inputmode="numeric" id="np-${id}" value="${custom?n:""}" placeholder="${n}" aria-label="จำนวน${unit}ที่จะสุ่ม"> ${unit}</label></div>`;}
 function nPickWire(id,cb){document.querySelectorAll(`[data-np-${id}]`).forEach(b=>b.onclick=()=>cb(+b.getAttribute(`data-np-${id}`)));
   const i=$("np-"+id);if(!i)return;const ok=()=>{if(i._d)return;const x=Math.round(+i.value);if(x>=1){i._d=1;setTimeout(()=>cb(Math.min(999,x)),0);}};i.addEventListener("change",ok);i.addEventListener("keydown",e=>{if(e.key==="Enter"){e.preventDefault();ok();}});}
-/* TB = "MEQ" | "OSCE": Unit round of that tab (user 27 Dec 2026, chapters with Lc.tab) — same page and features as MCQ (order, how many, chapters, not-yet-done)
-   plus: pick by แบบข้อ (หัวข้อแบบ OSCE) and by medical Tag exactly like the Service round · its choices are saved apart (st.ux[TB]) · "" = the MCQ Unit round, unchanged */
+/* TB = "MEQ" | "OSCE": opened from that tab, one bank and one set of choices for both (st.ux.ALL, filter S.tf = "" | "MEQ" | "OSCE"; in file order unless unticked — user 27 Dec 2026) — same page and features as MCQ (order, how many, chapters, not-yet-done)
+   plus: pick by แบบข้อ (หัวข้อแบบ OSCE) and by medical Tag exactly like the Service round · its choices are saved apart · "" = the MCQ Unit round, unchanged */
 function rUnit(){
-  const TB=uxOn((P_()||{}).type)?P_().type:"";st.ux=st.ux||{};const S=TB?(st.ux[TB]=st.ux[TB]||{}):st;
+  const TB=uxOn((P_()||{}).type)?P_().type:"";st.ux=st.ux||{};const S=TB?(st.ux.ALL=st.ux.ALL||{unitOrd:true}):st;
   const W=W_(),P=P_(),Ls=TB?uxL(ward,TB):W.UNIT;
-  let h=TB?`<h1 class="h2">Unit round · ${TB}</h1><p class="sub">โจทย์ใหม่แบบเลือกตอบ (MCQ) จากไฟล์ของแท็บ ${TB} เท่านั้น ครอบคลุมทุกเรื่องในไฟล์ · สุ่มใหม่ทุกครั้งที่เริ่ม หรือติ๊ก "เรียงข้อตามเรื่องในไฟล์" เพื่อทำตามลำดับ U1, U2, … · เลือกทำเฉพาะบางเรื่องด้วยแบบข้อและ Tag ได้ · ใช้ร่วมกันทั้งสอง Phase</p>`
+  let h=TB?`<h1 class="h2">Unit round · MEQ + OSCE</h1><p class="sub">โจทย์ใหม่แบบเลือกตอบ (MCQ) ชุดเดียวกันทั้งแท็บ MEQ และ OSCE ครอบคลุมทุกเรื่องในไฟล์ · เรียงตามไฟล์ U1, U2, … (เอาติ๊กออก = สุ่ม) · เลือกเฉพาะข้อที่ติดแท็ก MEQ หรือ OSCE แบบข้อ และ Tag ได้ · ใช้ร่วมกันทั้งสอง Phase</p>`
     :`<h1 class="h2">Unit round</h1><p class="sub">โจทย์ใหม่แบบ case-based ที่สร้างจาก lecture แต่ละบท ครอบคลุมทุกจุดในสไลด์ เก็บไว้ในคลังแล้ว ทำได้ทั้งในเว็บและใน Claude ไม่ต้องสร้างใหม่ · สุ่มใหม่ทุกครั้งที่เริ่ม (เจอข้อซ้ำได้ ถ้าไม่ติ๊ก "เฉพาะข้อที่ยังไม่เคยทำ") หรือติ๊ก "เรียงข้อตามเรื่องในสไลด์" เพื่อทำทุกข้อตามลำดับ U1, U2, … · ใช้ร่วมกันทั้งสอง Phase</p>`;
   if(!Ls.length){h+=`<div class="card"><h3>ยังไม่มีโจทย์ Unit round ในวอร์ดนี้</h3><span class="rd" style="margin:0">ส่งไฟล์ lecture ให้ Claude แล้วจะสร้างโจทย์ case-based ภาษาอังกฤษให้บทละประมาณ 200 ข้อ ครอบคลุมทุกเรื่องในสไลด์</span></div>`;$("main").innerHTML=h;return;}
   let n=Math.max(1,Math.round(+S.unitN||10));
@@ -4976,10 +4982,12 @@ function rUnit(){
   h+=`<div class="yh" style="font-family:var(--num);font-weight:700;margin:14px 0 6px">บท <span class="hint" style="font-weight:400">เลือกได้หลายบท · ไม่เลือกเลย = สุ่มรวมทุกบท · ตัวเลข = เคยเจอแล้ว/ทั้งหมด</span></div><div class="chips" style="margin:0 0 6px">${saBtn("[data-lec]")}</div>`;
   h+=`<div class="stack" style="margin-top:0">`+Ls.map(Lc=>`<button class="resume qprog${Lc.nolec?" nolec":""}" data-lec="${esc(Lc.id)}" aria-pressed="${sel.has(Lc.id)}"><span><b>${esc(Lc.title)}</b><span class="rd">${Lc.QB.length?`เคยเจอแล้ว ${seen(Lc.QB)}/${Lc.QB.length} ข้อ`:Lc.nolec?(Lc.nolecNote||"ยังไม่มีไฟล์ lecture — มีแค่หัวข้อบทไว้ก่อน"):"ยังไม่มีโจทย์ — มีแค่หัวข้อบทไว้ก่อน"}</span></span><span class="go">${sel.has(Lc.id)?"✓":""}</span></button>`).join("")+`</div>`;
   const lecQ=[].concat(...Ls.filter(Lc=>!sel.size||sel.has(Lc.id)).map(Lc=>ordM?Lc.ord||Lc.QB:Lc.QB));let xOk=()=>true,g=null,picked=false;
-  if(TB){g=S.tg=tgNorm(S.tg);S.xf=Array.isArray(S.xf)?S.xf:[];
-    const XT=uxTypes(TB).filter(t=>lecQ.some(q=>(q.xt||[]).includes(t.id)));S.xf=S.xf.filter(k=>XT.some(t=>t.id===k));xOk=q=>!S.xf.length||(q.xt||[]).some(t=>S.xf.includes(t));
-    const cx={},ct={},bx=lecQ.filter(xOk),allT=tgSort([...new Set(lecQ.flatMap(qTags))].map(t=>[t,t]));lecQ.filter(q=>tgPass(qTags(q),g)).forEach(q=>(q.xt||[]).forEach(t=>{cx[t]=(cx[t]||0)+1;}));bx.forEach(q=>qTags(q).forEach(t=>{ct[t]=(ct[t]||0)+1;}));
-    g.tags=g.tags.filter(t=>allT.some(a=>a[0]===t));picked=S.xf.length>0||tgActive(g);
+  if(TB){g=S.tg=tgNorm(S.tg);S.xf=Array.isArray(S.xf)?S.xf:[];const tfK=["MEQ","OSCE"].filter(k=>lecQ.some(q=>uxTabOf(q.uid)===k));if(!tfK.includes(S.tf))S.tf="";const tOk=q=>!S.tf||uxTabOf(q.uid)===S.tf,xo=q=>!S.xf.length||(q.xt||[]).some(t=>S.xf.includes(t));
+    const XT=uxTypes().filter(t=>lecQ.some(q=>(q.xt||[]).includes(t.id)));S.xf=S.xf.filter(k=>XT.some(t=>t.id===k));xOk=q=>tOk(q)&&xo(q);
+    const cf={};lecQ.filter(q=>xo(q)&&tgPass(qTags(q),g)).forEach(q=>{const k=uxTabOf(q.uid);cf[k]=(cf[k]||0)+1;});
+    const cx={},ct={},bx=lecQ.filter(xOk),allT=tgSort([...new Set(lecQ.flatMap(qTags))].map(t=>[t,t]));lecQ.filter(q=>tOk(q)&&tgPass(qTags(q),g)).forEach(q=>(q.xt||[]).forEach(t=>{cx[t]=(cx[t]||0)+1;}));bx.forEach(q=>qTags(q).forEach(t=>{ct[t]=(ct[t]||0)+1;}));
+    g.tags=g.tags.filter(t=>allT.some(a=>a[0]===t));picked=!!S.tf||S.xf.length>0||tgActive(g);
+    if(tfK.length>1)h+=`<div class="yh" style="font-family:var(--num);font-weight:700;margin:14px 0 6px">แท็ก MEQ / OSCE</div><div class="chips">${[["","ทั้งหมด"],["MEQ","MEQ"],["OSCE","OSCE"]].map(([k,n])=>`<button class="chip" type="button" data-uxtf="${k}" aria-pressed="${S.tf===k}">${n} <span class="cnt">${k?cf[k]||0:(cf.MEQ||0)+(cf.OSCE||0)}</span></button>`).join("")}</div>`;
     if(XT.length)h+=`<div class="yh" style="font-family:var(--num);font-weight:700;margin:14px 0 6px">แบบข้อ (หัวข้อแบบ OSCE) <span class="hint" style="font-weight:400">เลือกได้หลายแบบ · ไม่เลือก = ทุกแบบ</span></div><div class="chips"><button class="chip" type="button" data-uxt="" aria-pressed="${!S.xf.length}">${S.xf.length?`ทุกแบบ (เลือก ${S.xf.length})`:"ทุกแบบ"}</button>${XT.map(t=>`<button class="chip" type="button" data-uxt="${esc(t.id)}" aria-pressed="${S.xf.includes(t.id)}">${esc(t.name)} <span class="cnt">${cx[t.id]||0}</span></button>`).join("")}</div>`;
     if(allT.length)h+=`<div id="tgWrap">${tgPanel(allT,g,ct,bx.filter(q=>tgPass(qTags(q),g)).length)}</div>`;}
   const fresh=!!S.unitFresh,base=TB?lecQ.filter(q=>xOk(q)&&tgPass(qTags(q),g)):lecQ,pool=fresh?base.filter(q=>!uAtts(P,q.uid).length):base;
@@ -4987,16 +4995,17 @@ function rUnit(){
      ข้อที่ทำแล้วโชว์คำตอบล่าสุดไว้ (ไม่นับเป็นการตอบใหม่ — กด "ทำใหม่" ถ้าจะตอบอีกครั้ง) */
   const ordF=ordM&&fresh,f0=ordF?base.indexOf(pool[0]):-1;
   h+=`<label class="chk"><input type="checkbox" id="uFresh" ${fresh?"checked":""}><span>เฉพาะข้อที่ยังไม่เคยทำ <span class="hint">${ordM?"(ติ๊ก = ขึ้นทุกข้อตามลำดับ แต่เริ่มที่ข้อแรกที่ยังไม่เคยทำ ข้อที่ทำแล้วโชว์คำตอบเดิมไว้ · ไม่ติ๊ก = เริ่มที่ข้อแรกของบท)":"(ไม่ติ๊ก = สุ่มรวมทั้งข้อที่เคยทำและยังไม่เคยทำ)"}</span></span></label>`;
-  h+=`<p class="statline" style="margin-top:10px">${sel.size?`จาก ${sel.size} บทที่เลือก`:"สุ่มรวมทุกบท"}${picked?" · ตามแบบข้อ/Tag ที่เลือก":""} · มีโจทย์ ${base.length} ข้อ (เคยเจอแล้ว ${seen(base)}${fresh?` · ยังไม่เคยทำ <b>${pool.length}</b>`:""})</p><div class="row2"><button class="btn ghost" id="uClr" type="button" ${sel.size||picked?"":"disabled"}>ล้างที่เลือก</button><span class="spacer"></span><button class="btn primary" id="uGo" type="button" ${pool.length?"":"disabled"}>${pool.length?ordF?`เริ่มที่ ${esc(pool[0].id)}${sel.size===1?"":" "+esc((W.byLec[pool[0].unit]||{}).short||"")} · เปิดทั้งหมด ${base.length} ข้อ`:`เริ่มทำ ${ordM?pool.length:Math.min(n,pool.length)} ข้อ${ordM?` (เรียงตาม${TB?"ไฟล์":"สไลด์"})`:""}`:fresh&&base.length?"ทำครบทุกข้อแล้ว":"เริ่มทำ 0 ข้อ"}</button></div>`;
+  h+=`<p class="statline" style="margin-top:10px">${sel.size?`จาก ${sel.size} บทที่เลือก`:ordM&&TB?"เรียงตามไฟล์":"สุ่มรวมทุกบท"}${picked?" · ตามที่เลือก":""} · มีโจทย์ ${base.length} ข้อ (เคยเจอแล้ว ${seen(base)}${fresh?` · ยังไม่เคยทำ <b>${pool.length}</b>`:""})</p><div class="row2"><button class="btn ghost" id="uClr" type="button" ${sel.size||picked?"":"disabled"}>ล้างที่เลือก</button><span class="spacer"></span><button class="btn primary" id="uGo" type="button" ${pool.length?"":"disabled"}>${pool.length?ordF?`เริ่มที่ ${esc(pool[0].id)}${sel.size===1?"":" "+esc((W.byLec[pool[0].unit]||{}).short||"")} · เปิดทั้งหมด ${base.length} ข้อ`:`เริ่มทำ ${ordM?pool.length:Math.min(n,pool.length)} ข้อ${ordM?` (เรียงตาม${TB?"ไฟล์":"สไลด์"})`:""}`:fresh&&base.length?"ทำครบทุกข้อแล้ว":"เริ่มทำ 0 ข้อ"}</button></div>`;
   $("main").innerHTML=h;
   if(!ordM)nPickWire("un",x=>{S.unitN=x;persist();rUnit();});
   $("uOrd").onchange=e=>{S.unitOrd=e.target.checked;persist();rUnit();};
   document.querySelectorAll("[data-lec]").forEach(b=>b.onclick=()=>{const id=b.dataset.lec;if(sel.has(id))sel.delete(id);else sel.add(id);S.unitSel=[...sel];persist();rUnit();});
-  $("uClr").onclick=()=>{S.unitSel=[];if(TB){S.xf=[];g.tags.length=0;}persist();rUnit();};
-  if(TB){document.querySelectorAll("[data-uxt]").forEach(b=>b.onclick=()=>{const k=b.dataset.uxt,i=S.xf.indexOf(k);if(!k)S.xf=[];else if(i>=0)S.xf.splice(i,1);else S.xf.push(k);persist();rUnit();});
+  $("uClr").onclick=()=>{S.unitSel=[];if(TB){S.xf=[];S.tf="";g.tags.length=0;}persist();rUnit();};
+  if(TB){document.querySelectorAll("[data-uxtf]").forEach(b=>b.onclick=()=>{S.tf=b.dataset.uxtf;persist();rUnit();});
+    document.querySelectorAll("[data-uxt]").forEach(b=>b.onclick=()=>{const k=b.dataset.uxt,i=S.xf.indexOf(k);if(!k)S.xf=[];else if(i>=0)S.xf.splice(i,1);else S.xf.push(k);persist();rUnit();});
     const tw=$("tgWrap");if(tw)tgWire(tw,g,()=>{persist();rUnit();});}
   $("uFresh").onchange=e=>{S.unitFresh=e.target.checked;persist();rUnit();};
-  $("uGo").onclick=()=>{const t=(sel.size===1?W.byLec[[...sel][0]].title:sel.size?sel.size+" บท":"ทุกบท")+(picked?" · เลือกเรื่อง":""),RN=TB?"Unit round "+TB+" · ":"Unit round · ",OT=TB?" · เรียงตามไฟล์":" · เรียงตามสไลด์",tb=TB?{tab:TB}:{};if(ordF){const ans={};base.forEach(q=>{const a=uAtts(P,q.uid);if(a.length)ans[q.uid]=a[a.length-1][0];});
+  $("uGo").onclick=()=>{const t=(sel.size===1?W.byLec[[...sel][0]].title:sel.size?sel.size+" บท":"ทุกบท")+(picked?" · เลือกเรื่อง":""),RN=TB?"Unit round "+(S.tf||"MEQ + OSCE")+" · ":"Unit round · ",OT=TB?" · เรียงตามไฟล์":" · เรียงตามสไลด์",tb=TB?{tab:TB}:{};if(ordF){const ans={};base.forEach(q=>{const a=uAtts(P,q.uid);if(a.length)ans[q.uid]=a[a.length-1][0];});
     startSess("unit",RN+t+OT,base.map(q=>q.uid),Object.assign({ans,cur:f0},tb));return;}
   startSess("unit",RN+t+(ordM?OT:""),(ordM?pool:shuffle(pool).slice(0,n)).map(q=>q.uid),TB?tb:undefined);};
 }
