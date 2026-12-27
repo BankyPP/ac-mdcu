@@ -1,0 +1,324 @@
+{
+ "MEQ:SI134|Ro401|MEQ": {
+  "c": "=",
+  "s": [
+   "Write the problem list for this patient.",
+   "What investigation should be done first in this patient?",
+   "What single investigation would you do next?",
+   "Based on this result, what single investigation would you do next?",
+   "What is the most likely diagnosis, and what findings support it?",
+   "Name one procedure that both confirms the diagnosis and treats this condition."
+  ]
+ },
+ "MEQ:SI134|Ro401|SEQ 1": {
+  "c": "A 44-year-old woman with a large pelvic mass arising above the umbilicus is scheduled for an open abdominal operation. Her vital signs are normal, and she is fit for surgery. The nature of the mass is still uncertain. She asks for a “bikini-line” scar like the one from her previous cesarean section, but the surgeon plans a low midline incision instead of a Pfannenstiel incision. You are asked to explain the difference to her.",
+  "s": [
+   [
+    "What are the advantages of a low midline incision compared with a Pfannenstiel incision?",
+    1,
+    5,
+    [
+     0
+    ],
+    "<b>ข้อดีของ low midline (เทียบกับ Pfannenstiel):</b> (1) เปิดเข้าช่องท้องได้เร็วกว่า เหมาะกับภาวะฉุกเฉิน (2) เห็นบริเวณผ่าตัดกว้างกว่า (3) ขยายแผลขึ้นเหนือสะดือได้ จึงเหมาะกับก้อนใหญ่ สงสัยมะเร็งที่ต้องทำ surgical staging หรือยังไม่แน่ใจการวินิจฉัย (4) เสียเลือดน้อยกว่า เพราะผ่าน linea alba ซึ่งมีหลอดเลือดน้อย และเลาะเนื้อเยื่อน้อย (5) เสี่ยงโดนเส้นประสาท ilioinguinal/iliohypogastric น้อยกว่า"
+   ],
+   [
+    "What are the disadvantages of a low midline incision compared with a Pfannenstiel incision?",
+    1,
+    5,
+    [
+     1
+    ],
+    "<b>ข้อเสียของ low midline:</b> (1) ปวดแผลหลังผ่าตัดมากกว่า และรบกวนการหายใจลึกมากกว่า (2) เสี่ยงแผลแยก (fascial dehiscence) มากกว่า (3) เสี่ยง incisional hernia มากกว่า (4) แผลเป็นเห็นชัด สวยน้อยกว่า"
+   ]
+  ]
+ },
+ "MEQ:SI134|Ro401|SEQ 2": {
+  "c": "A 38-year-old woman with two children comes to the clinic because of dysmenorrhea. Her last child was born 2 years ago by cesarean section, and tubal sterilization was done during the same operation. Her periods were painless before that pregnancy. She has no underlying disease or drug allergy. Her blood pressure is 122/76 mmHg.",
+  "s": [
+   "Give two differential diagnoses for this patient.",
+   "Transvaginal ultrasound shows a ground-glass appearance at the left adnexa, and everything else is normal. Give two methods of treatment for this patient."
+  ]
+ },
+ "MEQ:SI134|Ro401|SEQ 3": {
+  "c": "A 23-year-old woman comes to the clinic because she is worried about an unplanned pregnancy. She had sexual intercourse 2 days ago using a condom, but it broke. She takes no regular contraceptive. Her menses are regular, and her last menstrual period began 13 days ago. She has no underlying disease and takes no medicine. Her blood pressure is 108/68 mmHg.",
+  "s": [
+   "Give two contraceptive methods that can be used in this situation, including how and when each one is used. Only the first two methods will be scored."
+  ]
+ },
+ "MEQ:SI134|Ro402|MEQ": {
+  "c": "=",
+  "s": [
+   "Write the problem list for this patient.",
+   [
+    "Give three differential diagnoses for this patient.",
+    2,
+    18,
+    [
+     0,
+     1
+    ],
+    "<b>DDx (ข้างขวา):</b> (1) <b>Malignant ovarian germ cell tumor</b> เช่น dysgerminoma, immature teratoma, yolk sac tumor (2) <b>Mature cystic teratoma (dermoid)</b> (3) <b>Epithelial ovarian tumor</b> เช่น mucinous cystadenoma/borderline tumor · ตอบ sex cord-stromal tumor (fibroma) หรือ pedunculated subserous myoma แทนได้"
+   ],
+   [
+    "Give two investigations you would request for this patient.",
+    2,
+    12,
+    [
+     2,
+     3
+    ],
+    "<b>Ix:</b> (1) <b>Pelvic ultrasound (TVS + TAS)</b> (2) <b>Serum tumor markers: AFP, hCG, LDH</b> ± CA-125, CEA"
+   ],
+   [
+    "What is the definite diagnosis, including the side involved?",
+    3,
+    10,
+    [
+     0
+    ],
+    "<b>Dx: right ovarian malignant germ cell tumor น่าจะเป็น dysgerminoma</b> (ยืนยันด้วยพยาธิวิทยา)"
+   ],
+   [
+    "Outline the management of this patient.",
+    3,
+    20,
+    [
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "<b>Mx:</b> (1) ก่อนผ่า: ส่ง hCG และ CA-125 เพิ่ม, CBC, CT chest/abdomen/pelvis, ปรึกษา gynecologic oncologist และคุยเรื่องมีบุตร (2) <b>Exploratory laparotomy ผ่าน midline: right salpingo-oophorectomy เอาก้อนออกทั้งก้อนไม่ให้แตก ส่ง frozen section</b> (3) <b>เก็บมดลูกและรังไข่ซ้าย</b> ไม่ต้อง biopsy รังไข่ซ้ายที่ดูปกติ (4) Staging: peritoneal washing สำรวจช่องท้อง biopsy omentum/peritoneum และเอาต่อมน้ำเหลืองที่โตออก (5) หลังผลถาวร: dysgerminoma stage IA → ติดตามใกล้ชิด · ระยะสูงกว่านั้นหรือชนิดอื่น → <b>BEP</b> ตามข้อบ่งชี้ (6) ติดตามอาการ ตรวจภายใน LDH/hCG และภาพ"
+   ],
+   [
+    "What is the principle of frozen section?",
+    4,
+    8,
+    [
+     0
+    ],
+    "<b>หลักการ:</b> ส่ง<b>ชิ้นเนื้อสด (ไม่แช่ formalin)</b> ให้พยาธิแพทย์ระหว่างผ่าตัด เลือกบริเวณที่สงสัยที่สุด ทำให้<b>แข็งตัวอย่างรวดเร็ว</b> ตัดเป็นแผ่นบางด้วย cryostat ย้อมสี แล้วอ่านผลกลับมาในราว 20–30 นาที"
+   ],
+   [
+    "What are the benefits and the limitation of frozen section?",
+    4,
+    12,
+    [
+     1,
+     2,
+     3,
+     4
+    ],
+    "<b>ประโยชน์:</b> (1) แยก benign, borderline และ malignant ได้ขณะผ่าตัด (2) เลือกขอบเขตผ่าตัดทันที ว่าพอแค่ตัดก้อนหรือต้องทำ staging (3) ลดการผ่าตัดซ้ำ (4) เลี่ยงการผ่าเกินจำเป็น จึงเก็บภาวะเจริญพันธุ์ได้ (5) ดูขอบแผล ต่อมน้ำเหลือง หรือความเพียงพอของชิ้นเนื้อ · <b>ข้อจำกัด:</b> เป็นผลเบื้องต้น ต้องยืนยันด้วย permanent (paraffin) section"
+   ]
+  ]
+ },
+ "MEQ:SI134|Ro402|SEQ 1": {
+  "c": "A 45-year-old woman with a body mass index of 40 kg/m<sup>2</sup> comes to the gynecology clinic because of abnormal uterine bleeding (AUB) for 6 weeks. Her menstruation has been irregular since menarche, and she often misses her period for 2–3 months. She takes no hormones or anticoagulants. Her pulse rate is 84/min and blood pressure is 138/86 mmHg.",
+  "s": [
+   "List four possible causes of this patient’s bleeding according to the FIGO classification (PALM-COEIN), with your reasons."
+  ]
+ },
+ "MEQ:SI134|Ro402|SEQ 2": {
+  "c": "A 22-year-old woman gave birth to her first child 6 weeks ago and comes for her postpartum visit. She is breastfeeding and has not had sexual intercourse since the delivery. She is healthy, and her blood pressure is 112/70 mmHg. She does not want to remember a daily pill and wishes to use a contraceptive implant.",
+  "s": [
+   "How many types of contraceptive implant are there? For each type, state the number of rods, the drug it contains and its duration of use.",
+   "What is the correct site for inserting the contraceptive implant?",
+   "Give three side effects of the contraceptive implant."
+  ]
+ },
+ "MEQ:SI134|Ro402|SEQ 3": {
+  "c": "An 11-year-old girl is about to receive an HPV vaccine at school. She is healthy and has never had sexual intercourse. Her mother telephones the clinic and asks why a child with no disease needs this injection, when she herself has been told only to have regular cervical smears. You explain to her that the vaccine is primary prevention of cervical cancer.",
+  "s": [
+   "Explain why HPV vaccination is considered primary prevention of cervical cancer."
+  ]
+ },
+ "MEQ:SI134|Ro403|MEQ": {
+  "c": "A 45-year-old woman who works in a restaurant in America comes to the clinic because of abnormal vaginal bleeding for 2 months. She has not been treated anywhere for it. She is alert and not in distress. Her pulse rate is 90/min and blood pressure is 130/82 mmHg.",
+  "s": [
+   "What further history would you take from this patient?",
+   "Give two differential diagnoses for this patient.",
+   "Give two investigations you would request for this patient.",
+   "What happened after the curettage, and what finding supports your answer?",
+   "How would you manage this patient now?",
+   "Which treatment would you choose for this patient, and why?"
+  ]
+ },
+ "MEQ:SI134|Ro403|SEQ 1": {
+  "c": "A 27-year-old woman comes to the clinic because she has had no menstrual period for 5 months. Her cycles were regular before that. She has no underlying disease and takes no medicine. Her general physical examination and pelvic examination are normal. You plan to perform a progesterone challenge test, and she asks you what the test is for and what she has to do.",
+  "s": [
+   "Explain the purpose of the progesterone challenge test to this patient.",
+   [
+    "Explain to this patient how the test is performed.",
+    2,
+    30,
+    [
+     0,
+     1,
+     2,
+     3
+    ],
+    "<b>1) ก่อนให้ยา:</b> ตรวจ<b>การตั้งครรภ์ (UPT/β-hCG)</b> ให้ผลลบก่อน ถามโรคและยาที่ใช้ เช่น เคยแพ้ progestin เลือดออกผิดปกติที่ยังไม่ทราบสาเหตุ มะเร็งเต้านม โรคตับ · <b>2) กินยา:</b> <b>medroxyprogesterone acetate (Provera) 10 mg วันละ 1 ครั้ง 5–10 วัน แล้วหยุด</b> (ทางเลือก: micronized progesterone 200 mg/วัน หรือ dydrogesterone 20 mg/วัน) · <b>3) สังเกตเลือด:</b> มักมาใน <b>2–7 วันหลังหยุดยา</b> รอได้ถึง 14 วัน จดวันที่ จำนวนวัน และปริมาณ · <b>4) นัดกลับ</b>พร้อมบันทึก แม้เลือดไม่ออก"
+   ],
+   [
+    "How is the result of the test interpreted?",
+    2,
+    20,
+    [
+     4,
+     5
+    ],
+    "<b>แปลผล:</b> <b>มีเลือดออก</b> = estrogen พอและทางออกปกติ สาเหตุคือไม่ตกไข่ · <b>ไม่มีเลือด</b> = estrogen ต่ำ หรือเยื่อบุ/ทางออกผิดปกติ → ตรวจ FSH, estradiol และ/หรือ estrogen–progestin challenge"
+   ]
+  ]
+ },
+ "MEQ:SI134|Ro403|SEQ 2": {
+  "c": "A 20-year-old university student comes to the clinic to ask about contraception. She has a boyfriend and is interested in taking 21-tablet combined oral contraceptive pills. Her menses come every 30 days, and her last menstrual period began yesterday. She is a non-smoker with no underlying disease or migraine. Her body mass index is 20 kg/m<sup>2</sup> and blood pressure is 106/66 mmHg.",
+  "s": [
+   "How should this woman take the 21-tablet combined oral contraceptive pills?",
+   "What should she do if she misses one pill?",
+   "What are the mechanisms of action of this type of contraceptive pill?"
+  ]
+ },
+ "MEQ:SI134|Ro403|SEQ 3": {
+  "c": "A mother brings her 11-year-old daughter to the clinic for advice about the quadrivalent HPV vaccine. The girl is healthy, has not yet had her first period and has never had sexual intercourse. Her childhood vaccinations are complete, and she has no history of allergy to any vaccine or food. The mother asks you several questions, and you advise her according to the guideline of the Royal Thai College of Obstetricians and Gynaecologists (RTCOG).",
+  "s": [
+   "How many HPV types does this vaccine cover, and which types are they?",
+   "How many doses does this girl need?",
+   "What is the interval between the doses for this girl?",
+   "When should a booster dose of this vaccine be given?",
+   "How effective is this vaccine in preventing cervical cancer?",
+   "What adverse effects can occur after this vaccine is given?",
+   "What are the contraindications to this vaccine?"
+  ]
+ },
+ "MEQ:SI134|Ro404|MEQ": {
+  "c": "A 25-year-old nulligravid woman (G0) comes to the clinic because she has had amenorrhea for 4 months. She lives with her third husband and has unprotected intercourse because she wants to have a child. Her last menstrual period is recorded as 2 months ago and her previous menstrual period as 4 months ago. Before this, she had never missed a period for more than 3 weeks, and her menses lasted 5 days. She has a dull, tight discomfort in the lower abdomen. Her pulse rate is 80/min and blood pressure is 110/68 mmHg.",
+  "s": [
+   "Give two differential diagnoses for this patient.",
+   "Give three appropriate investigations for this patient.",
+   "Based on these results, what investigation would you send next?",
+   [
+    "How do you interpret this result together with the previous findings?",
+    4,
+    2,
+    [
+     0,
+     1
+    ],
+    "<b>แปลผล:</b> ตั้งครรภ์จริง แต่ยังระบุตำแหน่งไม่ได้ = <b>pregnancy of unknown location</b> · ค่า 2,000 <b>ต่ำกว่า discriminatory level (ราว 3,500; ศิริราช 3,510)</b> มดลูกว่างจึงยังเป็นได้ทั้งครรภ์ในมดลูกระยะแรก แท้ง หรือ ectopic"
+   ],
+   [
+    "How would you manage this patient at this stage?",
+    4,
+    4,
+    [
+     2,
+     3,
+     4
+    ],
+    "<b>จัดการ (stable):</b> (1) <b>β-hCG ซ้ำที่ 48 ชั่วโมง</b> (2) <b>TVS ซ้ำ</b>พร้อมผล hCG หรือทันทีเมื่ออาการเปลี่ยน (3) CBC, หมู่เลือด/Rh (4) ติดตามแบบผู้ป่วยนอกได้ถ้ามาโรงพยาบาลสะดวก สอนให้<b>มาทันที</b>เมื่อปวดท้องมาก หน้ามืด เป็นลม ปวดไหล่ หรือเลือดออกมาก (5) paracetamol เมื่อปวด (6) <b>ยังไม่ให้ methotrexate หรือขูดมดลูก</b> เพราะอาจเป็นครรภ์ปกติที่ต้องการ"
+   ],
+   "What is the diagnosis, including the side and whether there is any complication?",
+   "Give the treatment options for this patient, with your reasons."
+  ]
+ },
+ "MEQ:SI134|Ro404|SEQ 1": {
+  "c": "A 30-year-old mother of two comes to the family planning clinic 6 weeks after an uncomplicated vaginal delivery. She is breastfeeding and does not want another child for at least 5 years. She prefers a method without hormones and is interested in a copper intrauterine device (Cu-IUD). She has no underlying disease, and her uterus has returned to normal size.",
+  "s": [
+   "How many types of Cu-IUD are available, what are they, and for how many years does each one provide contraception?",
+   "Give three side effects or complications of Cu-IUD insertion.",
+   "Give three contraindications to Cu-IUD insertion."
+  ]
+ },
+ "MEQ:SI134|Ro404|SEQ 2": {
+  "c": "A 52-year-old woman comes to the clinic with her daughter for a health check-up. Her last menstrual period was 14 months ago. She has no underlying disease, takes no medicine and has not had gynecologic surgery. Her blood pressure is 124/78 mmHg. She has heard that many changes in the body follow the end of menstruation and asks you what to expect, both now and in the years to come.",
+  "s": [
+   "Describe the symptoms that occur in menopausal women, from the early period to the long term."
+  ]
+ },
+ "MEQ:SI134|Ro404|SEQ 3": {
+  "c": "A 48-year-old woman, G2P2A0, comes to the clinic because of bleeding after sexual intercourse and a foul-smelling, blood-stained vaginal discharge for 2 months. She has had tubal sterilization. She has never been screened for cervical cancer. Her pulse rate is 84/min and blood pressure is 122/76 mmHg. Pelvic examination reveals a mass at the ectocervix with contact bleeding, and bloody discharge in the vagina. The examination is otherwise normal.",
+  "s": [
+   "Give two differential diagnoses for this patient.",
+   "What investigation would you do next to establish the diagnosis?",
+   [
+    "What is the main cause of the most likely disease in this patient?",
+    3,
+    15,
+    [
+     0
+    ],
+    "<b>สาเหตุหลัก:</b> <b>persistent infection ของ high-risk HPV</b> โดยเฉพาะชนิด 16 และ 18"
+   ],
+   [
+    "Give one method of preventing this disease.",
+    3,
+    15,
+    [
+     1
+    ],
+    "<b>การป้องกัน:</b> <b>ฉีด HPV vaccine ก่อนเริ่มมีเพศสัมพันธ์</b> (primary prevention) · อื่นที่ตอบได้: คัดกรองด้วย HPV test/Pap แล้วรักษารอยโรคก่อนมะเร็ง ใช้ถุงยาง จำกัดคู่นอน งดบุหรี่"
+   ]
+  ]
+ },
+ "MEQ:SI134|Ro408|MEQ": {
+  "c": "A 34-year-old woman comes to the emergency department because of abdominal pain that began 4 hours ago. Her husband brought her in because the pain did not go away. She is fully conscious and can give her own history, but she looks uncomfortable.",
+  "s": [
+   "What history would you take from this patient?",
+   "Give three differential diagnoses for this patient, with two reasons for each.",
+   "Give two investigations that are essential for the diagnosis, with one reason for each.",
+   "What is the final diagnosis, including the side and the underlying cause?",
+   "After the operation, she has hot flushes and cannot sleep. What advice would you give this patient?"
+  ]
+ },
+ "MEQ:SI134|Ro408|SEQ 1": {
+  "c": "A 25-year-old woman comes for a pre-employment check-up. She has no symptoms, and her menses are regular. She has no underlying disease. Her vital signs are normal. On pelvic examination, a mobile, non-tender cystic mass is found at the adnexa. Before arranging an ultrasound, you warn her to come back at once if she has sudden severe pain, because some cystic masses can undergo torsion.",
+  "s": [
+   "Which cystic masses of the adnexa can undergo torsion?"
+  ]
+ },
+ "MEQ:SI134|Ro408|SEQ 2": {
+  "c": "A 24-year-old woman comes to the clinic because of painful vesicles on the genitalia for 2 days, with burning on urination. She has never had them before. She started a relationship with a new partner 3 weeks ago. She is not pregnant and has no underlying disease or drug allergy. Temperature is 37.6°C, and she can drink and pass urine. The most likely diagnosis is herpes genitalis.",
+  "s": [
+   "Describe the treatment of this patient in detail, including the names and doses of any drugs you would give."
+  ]
+ },
+ "MEQ:SI134|Ro408|SEQ 3": {
+  "c": "A 26-year-old woman comes to the clinic to hear the results of her first cervical cancer screening. She has no symptoms and is not pregnant. She has never had an HPV vaccine. Her cytology shows atypical squamous cells of undetermined significance (ASC-US), and she is positive for high-risk HPV other than types 16 and 18.",
+  "s": [
+   [
+    "What is the current management of this patient?",
+    1,
+    2,
+    [
+     0,
+     1
+    ],
+    "<b>ปัจจุบัน:</b> <b>colposcopy</b> ทุกราย พร้อม <b>directed biopsy</b> เมื่อเห็นรอยโรค และ ECC เมื่อเห็น transformation zone ไม่ครบ"
+   ],
+   [
+    "What is the future management of this patient, according to the possible results?",
+    1,
+    3,
+    [
+     2,
+     3
+    ],
+    "<b>อนาคต ขึ้นกับผล:</b> (1) <b>ไม่พบ CIN หรือ CIN 1</b> → co-test/HPV test ซ้ำที่ <b>1 ปี</b> ผิดปกติอีกให้ colposcopy ซ้ำ ปกติแล้วจึงค่อยยืดระยะตามแนวทาง (2) <b>CIN 2–3</b> → excision เช่น LEEP แล้วติดตาม HPV-based test (3) <b>มะเร็ง</b> → staging และรักษาตามระยะ · งดบุหรี่ ตรวจ HIV ถ้ายังไม่รู้ผล"
+   ],
+   [
+    "According to which guideline is this management given?",
+    1,
+    1,
+    [
+     4
+    ],
+    "ตาม <b>RTCOG GY 68-038 (2568)</b> ซึ่งตรงกับ ASCCP 2019 (immediate CIN 3+ risk ≥ 4%)"
+   ],
+   "Would you recommend HPV vaccination for this patient, and why?"
+  ]
+ }
+}

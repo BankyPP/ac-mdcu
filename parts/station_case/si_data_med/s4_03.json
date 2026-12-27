@@ -1,0 +1,208 @@
+{
+ "SI128|Ro409–412|4+": {
+  "c": "A 45-year-old woman is sitting in the examination room of the outpatient clinic. This is her first visit to this hospital. The nurse has recorded a temperature of 36.8°C, a pulse rate of 80/min, a respiratory rate of 16/min and a blood pressure of 138/86 mmHg, but has not written down why she came. She is a simulated patient and will answer your questions. The examiner is observing.",
+  "s": [
+   "Take a history from this woman, starting with the reason for her visit.",
+   [
+    "What is the most likely diagnosis, including the type?",
+    2,
+    2,
+    [
+     0
+    ],
+    "<b>Type 2 diabetes mellitus</b> (ตามคำตอบผู้จด \"เป็นเบาหวาน\") — symptomatic hyperglycemia (polyuria, polydipsia, น้ำหนักลด) ในผู้หญิงอ้วนที่มีประวัติครอบครัวและเคยมี GDM"
+   ],
+   [
+    "What investigation would you send to confirm the diagnosis, and what results would confirm it?",
+    2,
+    1,
+    [
+     1
+    ],
+    "ยืนยันด้วย <b>plasma glucose</b> (random ≥ 200 mg/dL ร่วมกับอาการ, FPG ≥ 126 mg/dL หรือ <b>HbA1c ≥ 6.5%</b>)"
+   ]
+  ]
+ },
+ "SI128|Ro409–412|5": {
+  "c": "A 28-year-old woman comes to the emergency department with fever and chills, burning on urination and back pain for 2 days. She is not pregnant and has no underlying disease. Temperature is 39.0°C, pulse rate 106/min, respiratory rate 20/min and blood pressure 112/70 mmHg. She is a simulated patient and has given consent to be examined. The examiner is observing.",
+  "s": [
+   "If you could perform only one physical examination on this patient, which one would you choose? Name it and demonstrate it.",
+   [
+    "What is the most likely diagnosis in this patient?",
+    2,
+    1,
+    [
+     0
+    ],
+    "<b>Acute pyelonephritis</b> (ไข้ + ปัสสาวะแสบขัด + ปวดหลัง + CVA tenderness ข้างขวา)"
+   ],
+   [
+    "What investigations would you send for this patient, and when should imaging be done?",
+    2,
+    1,
+    [
+     1
+    ],
+    "ส่ง <b>UA</b> (pyuria, WBC cast), <b>urine culture ก่อนให้ยา</b>, hemoculture ถ้ารุนแรง · ทำ imaging (U/S) ถ้าไม่ดีขึ้นใน 48–72 ชม. หรือสงสัยอุดกั้น"
+   ],
+   [
+    "What is the specific treatment of this patient?",
+    2,
+    1,
+    [
+     [
+      "Antibiotic (e.g. ceftriaxone IV, oral fluoroquinolone)",
+      [
+       "antibiotic",
+       "ceftriaxone",
+       "fluoroquinolone",
+       "ciprofloxacin",
+       "ปฏิชีวนะ"
+      ]
+     ]
+    ],
+    "ให้ <b>antibiotic</b> (เช่น ceftriaxone IV ถ้าต้อง admit; oral fluoroquinolone ถ้าอาการไม่รุนแรงและเชื้อในพื้นที่ไม่ดื้อ)"
+   ]
+  ]
+ },
+ "SI128|Ro409–412|6": {
+  "c": "A 25-year-old man was found to have high blood pressure at a pre-employment check-up 1 month ago. It has remained high on two further visits. He feels well, takes no medication or supplements, and does not smoke. No one in his family has hypertension. You are asked to find out whether there is an underlying cause. He is a simulated patient and has given consent to be examined. The examiner is observing and will tell you each finding when you examine it correctly.",
+  "s": [
+   "Perform a cardiovascular examination on this patient, focused on his high blood pressure at a young age.",
+   [
+    "Report your examination findings to the examiner.",
+    2,
+    1,
+    [
+     0
+    ],
+    "ผลตรวจ<b>ปกติทั้งหมด</b> (ตามผู้จด): BP แขนสองข้างใกล้เคียงกัน BP ขาสูงกว่าแขน, pulse ปกติเท่ากัน ไม่มี radio-femoral delay, ไม่มี bruit, หัวใจปกติ → ไม่พบหลักฐานของ coarctation หรือ renovascular disease จากการตรวจร่างกาย"
+   ],
+   [
+    "What further investigations would you send to look for a cause of this patient’s high blood pressure?",
+    2,
+    1,
+    [
+     1
+    ],
+    "ส่งตรวจหา <b>secondary cause</b> ต่อ: <b>creatinine, electrolyte</b> (K ต่ำ → aldosteronism), <b>UA</b>, aldosterone/renin ratio, TSH ตามอาการ"
+   ]
+  ]
+ },
+ "SI128|Ro409–412|7": {
+  "c": "A 40-year-old man has abdominal distension for 1 month. He has lost his appetite and 6 kg in weight. He does not drink alcohol and has no history of liver, heart or kidney disease. Temperature is 37.6°C, pulse rate 88/min and blood pressure 116/72 mmHg. There is shifting dullness, but no jaundice, spider nevi, leg edema or enlarged spleen. Diagnostic paracentesis is performed.<br><b>Serum:</b> albumin 3.6 g/dL<br><b>Ascitic fluid:</b> appearance clear yellow · albumin 2.8 g/dL · total protein 4.5 g/dL · WBC 1,200 cells/µL (lymphocytes 85%, neutrophils 15%) · glucose 70 mg/dL (serum 105 mg/dL) · LDH 320 U/L (serum 220 U/L)",
+  "s": [
+   "Calculate the serum–ascites albumin gradient (SAAG) and interpret the ascitic fluid results, showing your calculation.",
+   [
+    "What are the two most likely causes of ascites in this patient?",
+    2,
+    3,
+    [
+     0,
+     1
+    ],
+    "<b>Tuberculous peritonitis</b> และ <b>peritoneal carcinomatosis (malignant ascites)</b>"
+   ],
+   [
+    "What further investigations would you send to distinguish between these causes?",
+    2,
+    1,
+    [
+     2
+    ],
+    "ส่งต่อ: <b>ascitic ADA</b> (สูง เช่น &gt; 39 U/L สนับสนุน TB), AFB smear/Xpert MTB/RIF/culture (sensitivity ต่ำ), <b>cytology</b> (malignancy), CT abdomen, CA-125/tumor marker ตามสงสัย, <b>laparoscopic peritoneal biopsy</b> (มาตรฐานยืนยัน)"
+   ]
+  ]
+ },
+ "SI128|Ro409–412|8": {
+  "c": "A 40-year-old man comes to the outpatient clinic with left ankle pain for 4 days. He has been unable to go to work, and he limps into the examination room. Temperature is 37.8°C, pulse rate 88/min, respiratory rate 16/min and blood pressure 144/90 mmHg. He is a simulated patient and will answer your questions. The examiner is observing.",
+  "s": [
+   "Take a focused history from this patient about his ankle pain.",
+   [
+    "What is the most likely diagnosis, including the joint involved?",
+    2,
+    2,
+    [
+     0
+    ],
+    "<b>Acute gouty arthritis at left ankle</b> (recurrent acute monoarthritis หายสนิทระหว่างครั้ง + เหล้า/purine + thiazide + นิ่วไต + ครอบครัว)"
+   ],
+   [
+    "Give the differential diagnosis for this patient, starting with the condition that is the most important to exclude.",
+    2,
+    1,
+    [
+     1
+    ],
+    "Ddx: <b>septic arthritis</b> (ต้องเจาะข้อถ้าสงสัย), CPPD (pseudogout), reactive arthritis, cellulitis"
+   ]
+  ]
+ },
+ "SI128|Ro409–412|9": {
+  "c": "A 35-year-old woman presents with fatigue and pallor. She has become increasingly tired over 5 months and now feels short of breath when climbing stairs. She has no fever, and no one in her family has a blood disease. Pulse rate is 96/min and blood pressure is 114/68 mmHg. Her conjunctivae are pale, there is no jaundice, and the liver and spleen are not palpable. Hemoglobin is 7.4 g/dL. The peripheral blood smear is shown.",
+  "s": [
+   "Describe the red cells, white cells and platelets on this peripheral blood smear.",
+   [
+    "What is the most likely diagnosis?",
+    2,
+    1,
+    [
+     0
+    ],
+    "<b>Iron deficiency anemia</b> · Ddx: thalassemia trait, anemia of chronic disease"
+   ],
+   [
+    "What investigations would you send to confirm the diagnosis, and what results do you expect?",
+    2,
+    1,
+    [
+     1
+    ],
+    "ยืนยันด้วย <b>serum ferritin ต่ำ</b> (&lt; 30 ng/mL), transferrin saturation &lt; 16–20%, TIBC สูง"
+   ],
+   [
+    "What underlying causes would you look for in a patient with this condition?",
+    2,
+    1,
+    [
+     2
+    ],
+    "หาสาเหตุเสมอ: <b>เสียเลือดประจำเดือนมาก, GI blood loss</b> (ผู้ชาย/หญิงหมดประจำเดือน → endoscopy), <b>พยาธิปากขอ</b>, กินไม่พอ"
+   ]
+  ]
+ },
+ "SI128|Ro409–412|10": {
+  "c": "A 52-year-old man, a rubber farmer from southern Thailand who usually works barefoot, has had intermittent loose stools, bloating and epigastric discomfort for 3 months. He has no fever or weight loss and takes no regular medication. His vital signs and abdominal examination are normal. He weighs 60 kg. The complete blood count shows a white cell count of 9,800/mm³ with 18% eosinophils. A fresh stool wet preparation is examined under the microscope. The microscopic picture is shown.",
+  "s": [
+   "Describe what you see in this stool wet preparation, including the stage of the organism and the features that identify it.",
+   "What is the most likely diagnosis?",
+   "How would you treat this patient? Give the drug, dose and duration."
+  ],
+  "alt": "ภาพสดอุจจาระใต้กล้องจุลทรรศน์: สิ่งมีชีวิตรูปทรงกระบอกเรียวยาว ~250 µm ปลายหางแหลม เคลื่อนไหวได้ · ช่องที่ปลายหัวสั้นมาก ส่วนต้นของทางเดินอาหารคอดแล้วพองเป็นกระเปาะ · กลางลำตัวมีกลุ่มเซลล์รูปรีขนาดใหญ่เห็นชัด · ไม่เห็นไข่"
+ },
+ "SI128|Ro409–412|11": {
+  "c": "A 55-year-old woman previously treated for breast cancer presents with progressive dyspnea for 3 weeks. She had surgery and chemotherapy 4 years ago and has missed her follow-up visits for the past 2 years. She has a dry cough but no fever. Pulse rate is 98/min, respiratory rate 26/min, blood pressure 118/74 mmHg and SpO<sub>2</sub> 93% on room air. A chest radiograph is shown.",
+  "s": [
+   "Describe the abnormalities on this chest radiograph, including the side and the position of the mediastinum.",
+   [
+    "What is the diagnosis, including the side and the most likely underlying cause?",
+    2,
+    2,
+    [
+     0,
+     1
+    ],
+    "<b>Left pleural effusion — likely malignant pleural effusion</b> (metastatic breast cancer)"
+   ],
+   [
+    "What would you do next to confirm the cause and relieve this patient’s symptoms?",
+    2,
+    1,
+    [
+     2
+    ],
+    "ต่อ: <b>diagnostic thoracentesis</b> (protein, LDH ตาม Light's criteria → exudate, cell count, glucose, <b>cytology</b>, ส่ง ADA/AFB เพื่อแยก TB) · ถ้าเหนื่อยมาก → therapeutic thoracentesis · effusion กลับมาซ้ำ → pleurodesis หรือ indwelling pleural catheter"
+   ]
+  ]
+ }
+}

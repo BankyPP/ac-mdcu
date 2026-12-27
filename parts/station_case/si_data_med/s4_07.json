@@ -1,0 +1,177 @@
+{
+ "SI128|Ro413–416|6": {
+  "c": "A 20-year-old woman was found to have high blood pressure at a health check before starting a new job. Repeated measurements over the next 3 weeks were also high. She has no symptoms, takes no oral contraceptives or other drugs, and has no family history of hypertension. She is a simulated patient and has given consent to be examined. A stethoscope and blood pressure cuffs of different sizes are provided. The examiner is observing and will tell you each finding when you examine it correctly.",
+  "s": [
+   "Perform the relevant cardiovascular examination on this patient. Type what you do, in order.",
+   [
+    "Report the findings from your cardiovascular examination of this patient.",
+    2,
+    1,
+    [
+     0
+    ],
+    "BP สูงทั้งแขนและขา (ขาสูงกว่าแขนตามปกติ) · pulses ปกติ ไม่มี radio-femoral delay · <b>systolic-diastolic bruit ที่ epigastrium/flank</b>"
+   ],
+   [
+    "What is the most likely cause of this patient’s high blood pressure, including the underlying disease?",
+    2,
+    2,
+    [
+     1,
+     2
+    ],
+    "→ <b>renovascular hypertension</b> — หญิงอายุน้อย = <b>fibromuscular dysplasia</b> (ในไทยนึกถึง Takayasu arteritis ด้วย)"
+   ],
+   [
+    "Give at least two other causes of high blood pressure that should be considered at this age.",
+    2,
+    1,
+    [
+     3
+    ],
+    "Ddx secondary HT: <b>renal parenchymal disease, primary aldosteronism</b>, pheochromocytoma, Cushing syndrome, hyperthyroidism, coarctation of aorta"
+   ]
+  ]
+ },
+ "SI128|Ro413–416|7": {
+  "c": "A 58-year-old man comes to the emergency department with knee pain for 2 days. His son has pushed him in on a wheelchair. He is alert and answers questions well. The triage nurse is still preparing to measure his vital signs. He is a simulated patient and will answer your questions. The examiner is observing.",
+  "s": [
+   "Take a focused history from this patient about his knee pain.",
+   [
+    "What is the most likely diagnosis, including the joint and side involved?",
+    2,
+    1,
+    [
+     0
+    ],
+    "<b>Acute septic arthritis of the right knee</b> (น่าจะ <i>S. aureus</i>: DM + ฉีดยาเข้าข้อ/แผลที่ขา)"
+   ],
+   [
+    "What is the most important next step, and when should it be done in relation to treatment?",
+    2,
+    1,
+    [
+     1
+    ],
+    "ต้อง <b>arthrocentesis ก่อนให้ antibiotic</b>"
+   ],
+   [
+    "Which other conditions should be included in the differential diagnosis?",
+    2,
+    1,
+    [
+     2
+    ],
+    "Ddx: <b>acute gouty arthritis, CPPD (pseudogout)</b>, gonococcal arthritis, reactive arthritis"
+   ]
+  ]
+ },
+ "SI128|Ro413–416|8": {
+  "c": "A 35-year-old woman, an office worker, comes to the outpatient clinic with abdominal pain for 3 months. She looks well. Temperature is 36.7°C, pulse rate 76/min, respiratory rate 16/min and blood pressure 112/70 mmHg. She is a simulated patient and will answer your questions. The examiner is observing.",
+  "s": [
+   "Take a focused history from this patient about her abdominal pain.",
+   [
+    "What is the most likely diagnosis? Support your answer with important negative points from the history.",
+    2,
+    2,
+    [
+     0,
+     1
+    ],
+    "<b>Dyspepsia without alarm features</b> (uninvestigated dyspepsia; น่าจะ <b>functional dyspepsia</b> ชนิด postprandial distress)"
+   ],
+   [
+    "Outline the initial management of this patient, and state when endoscopy would be needed.",
+    2,
+    1,
+    [
+     2
+    ],
+    "Management: ปรับพฤติกรรม (กินตรงเวลา ลดกาแฟ/อาหารมัน) · <b>test-and-treat <i>H. pylori</i></b> (UBT หรือ stool antigen) และ/หรือ <b>PPI 4–8 สัปดาห์</b> · ไม่ดีขึ้นหรือมี alarm feature → EGD"
+   ]
+  ]
+ },
+ "SI128|Ro413–416|9": {
+  "c": "A 42-year-old woman presents with fatigue for 4 months. She is pale. Pulse rate is 94/min and blood pressure is 110/64 mmHg. Her CBC shows Hb 7 g/dL and MCV 112 fL. She is a simulated patient and will answer your questions. The examiner is observing.",
+  "s": [
+   "Take a history from this patient, focusing on the cause of her anemia.",
+   [
+    "What is the most likely diagnosis, including the underlying cause?",
+    2,
+    2,
+    [
+     0,
+     1
+    ],
+    "<b>Megaloblastic anemia from vitamin B12 deficiency</b> (nutritional — strict vegan) ± subacute combined degeneration (ชาปลายเท้า เดินเซ)"
+   ],
+   [
+    "Give other conditions that should be included in the differential diagnosis of this type of anemia.",
+    2,
+    1,
+    [
+     2
+    ],
+    "Ddx: <b>folate deficiency, pernicious anemia, hypothyroidism</b>, alcohol/liver disease, MDS"
+   ]
+  ]
+ },
+ "SI128|Ro413–416|10": {
+  "c": "An 80-year-old woman is brought to the emergency department with vomiting of blood this morning. She is being resuscitated in the next room and cannot give a history. Her blood pressure on arrival was 92/54 mmHg and her pulse rate was 112/min. Her daughter, who is 50 years old, came with her and is sitting in front of you with the patient’s handbag. The daughter will answer your questions. The examiner is observing.",
+  "s": [
+   "Take a history about the patient from her daughter.",
+   [
+    "What is the most likely diagnosis, including its cause?",
+    2,
+    2,
+    [
+     0,
+     1
+    ],
+    "<b>Upper GI bleeding</b> from <b>NSAID-induced peptic ulcer</b> (ibuprofen ร่วมกับ aspirin) ในผู้สูงอายุ · ประเมินภาวะ hypovolemia"
+   ],
+   [
+    "What problem at home contributed to this event and should be corrected to prevent it from happening again?",
+    2,
+    1,
+    [
+     2
+    ],
+    "ผู้สูงอายุ<b>จัดยาเอง</b> (<b>polypharmacy</b>, ยาจากหลายแหล่ง)"
+   ]
+  ]
+ },
+ "SI128|Ro413–416|11": {
+  "c": "A 30-year-old man comes to the outpatient clinic in Bangkok with high fever for 3 days. He is alert but looks tired. Temperature is 39.4°C, pulse rate 98/min, respiratory rate 18/min and blood pressure 114/76 mmHg. He is a simulated patient and will answer your questions. The examiner is observing.",
+  "s": [
+   "Take a focused history from this patient to find the cause of his fever.",
+   "Give three differential diagnoses for this patient’s fever, in order of likelihood."
+  ]
+ },
+ "SI128|Ro413–416|12": {
+  "c": "A 56-year-old man comes to the emergency department with acute chest pain for 90 minutes. The pain is crushing and spreads to his jaw. He has dyslipidemia and smokes one pack of cigarettes a day. He has never had bleeding or a stroke. Respiratory rate is 20/min, blood pressure 132/80 mmHg and SpO<sub>2</sub> 97% on room air. The neck veins are not distended, and the lungs are clear. A 12-lead EKG is shown.",
+  "s": [
+   "Interpret this 12-lead EKG, including the leads involved and the area of the heart that is affected.",
+   [
+    "What is the most likely diagnosis in this patient?",
+    2,
+    1,
+    [
+     0
+    ],
+    "<b>Acute ST-elevation myocardial infarction (STEMI)</b> (ระบุตำแหน่งตาม lead)"
+   ],
+   [
+    "Outline the immediate management of this patient in the emergency department.",
+    2,
+    3,
+    [
+     1,
+     2
+    ],
+    "Management: monitor, O₂ เมื่อ SpO₂ &lt; 90%, IV access · <b>Aspirin 162–325 mg เคี้ยว</b> + <b>P2Y12 inhibitor</b> (clopidogrel 300–600 mg หรือ ticagrelor 180 mg) · anticoagulant (heparin/enoxaparin) · nitroglycerin SL ถ้า BP ปกติและไม่ใช่ RV infarction · <b>Reperfusion ทันที</b>: <b>primary PCI</b> (FMC-to-device ≤ 90 นาที / ≤ 120 นาทีถ้าต้องส่งต่อ) หรือ <b>fibrinolysis</b> (streptokinase/tenecteplase) ภายใน 30 นาทีถ้า PCI ไม่ทันและอาการ &lt; 12 ชม."
+   ]
+  ],
+  "alt": "(ไฟล์ไม่มีรูป คำบรรยายนี้แต่งขึ้นให้ตรงเฉลย) EKG 12 lead (25 mm/s, 10 mm/mV): RR interval สม่ำเสมอ อัตรา ~80/min มี P wave นำหน้า QRS ทุกตัว · PR 160 ms · QRS แคบ แกนปกติ · ST segment สูงกว่า baseline 2–3 mm ใน II, III, aVF · ST segment ต่ำกว่า baseline 1–2 mm ใน I, aVL · V1–V6 ไม่มีการเปลี่ยนแปลงของ ST"
+ }
+}

@@ -1,0 +1,178 @@
+{
+ "SI128|Ro409–412|28": {
+  "c": "A 45-year-old woman comes to the emergency department with constant abdominal pain for 1 day. She has vomited twice and has not been able to sleep. Temperature is 38.4°C, pulse rate 100/min, respiratory rate 18/min and blood pressure 126/78 mmHg. She is a simulated patient and has given consent to be examined. The examiner is observing and will tell you each finding when you examine it correctly.",
+  "s": [
+   "Perform a complete abdominal examination on this patient.",
+   [
+    "Report the abnormal findings from your examination.",
+    2,
+    1,
+    [
+     0
+    ],
+    "RUQ tenderness with guarding, <b>Murphy sign positive</b>, fist percussion ที่ชายโครงขวาเจ็บ, ตับม้ามคลำไม่ได้"
+   ],
+   [
+    "What is the most likely diagnosis?",
+    2,
+    1,
+    [
+     1
+    ],
+    "→ <b>acute calculous cholecystitis</b>"
+   ],
+   [
+    "What investigations would you request to confirm the diagnosis, and what findings do you expect?",
+    2,
+    1,
+    [
+     2
+    ],
+    "ยืนยันด้วย <b>ultrasound</b> (gallstone, ถุงน้ำดีผนังหนา &gt; 4 mm, pericholecystic fluid, sonographic Murphy sign) + CBC, LFT, lipase"
+   ]
+  ]
+ },
+ "SI128|Ro409–412|29": {
+  "c": "A 60-year-old man with chronic kidney disease presents with generalized weakness for 1 day. He has passed only a small amount of urine for the past week, and he recently bought some painkillers for his back pain. He is alert and has no chest pain. Temperature is 36.8°C, respiratory rate 22/min and blood pressure 146/88 mmHg. Muscle power is grade 4/5 in all limbs. His 12-lead EKG is shown.",
+  "s": [
+   "Read this 12-lead EKG systematically and describe the abnormalities.",
+   [
+    "What is the most likely underlying abnormality causing these EKG changes?",
+    2,
+    1,
+    [
+     0
+    ],
+    "<b>Hyperkalemia</b> (tall peaked T + PR prolonged/1st-degree AV block) — เป็นภาวะฉุกเฉิน · ส่ง serum K ซ้ำ (ตัด hemolysis), creatinine, glucose, ABG"
+   ],
+   [
+    "Outline the emergency treatment of this patient in the correct order, stating the purpose of each step.",
+    2,
+    2,
+    [
+     1,
+     2,
+     3
+    ],
+    "รักษาทันทีเมื่อมี EKG change: <b>calcium gluconate 10% 10 mL IV</b> (stabilize membrane) → shift K: <b>regular insulin 10 units + glucose 25 g</b>, salbutamol nebulization, NaHCO3 ถ้า acidosis → เอา K ออก: loop diuretic, potassium binder, <b>hemodialysis</b> ถ้า CKD/ไม่ตอบสนอง · หยุดยาที่เพิ่ม K (ACEI/ARB, spironolactone, NSAIDs)"
+   ]
+  ],
+  "alt": "EKG 12 lead (25 mm/s, 10 mm/mV): RR interval สม่ำเสมอ อัตรา ~75/min มี P wave หัวตั้งใน lead II นำหน้า QRS ทุกตัว · ระยะจากต้น P ถึงต้น QRS ~240 ms เท่ากันทุกจังหวะ ไม่มี QRS หายไป · QRS กว้าง 90 ms แกนปกติ · T wave ใน V2–V5 สูง 12–14 mm ยอดแหลม ฐานแคบ"
+ },
+ "SI128|Ro409–412|30": {
+  "c": "A 73-year-old woman has had chronic pain in both knees for 6 years. The pain is worse when she climbs stairs and better when she rests. Twice in the past year her right knee suddenly became swollen and very painful for about a week and then recovered. Today she is afebrile, and there is crepitus in both knees without warmth or effusion. Radiographs of both knees are shown.",
+  "s": [
+   "Describe the abnormalities on these radiographs of both knees.",
+   [
+    "What is the complete diagnosis based on the history and the radiographs?",
+    2,
+    2,
+    [
+     0,
+     1
+    ],
+    "<b>Calcium pyrophosphate deposition disease (CPPD) with osteoarthritis</b> ของข้อเข่าทั้งสองข้าง (chondrocalcinosis + OA changes) · อาการเฉียบพลัน = <b>pseudogout</b> (acute CPP crystal arthritis) · ผู้ป่วยอายุน้อย (&lt; 60) หรือเป็นมาก → หาสาเหตุ: hyperparathyroidism, hemochromatosis, hypomagnesemia, hypophosphatasia"
+   ],
+   [
+    "If the right knee becomes acutely swollen again, what investigation would confirm the diagnosis, and what would you expect to find?",
+    2,
+    1,
+    [
+     2
+    ],
+    "ยืนยันด้วย <b>การเจาะข้อ</b> (arthrocentesis) พบ <b>rhomboid-shaped, weakly positively birefringent crystals</b>"
+   ]
+  ],
+  "alt": "ฟิล์มเข่าสองข้างหน้าตรง: ช่องระหว่างกระดูกด้านในแคบกว่าด้านนอกทั้งสองเข่า · แนวกระดูกที่ติดกับช่องข้อขาวหนาขึ้น · ขอบกระดูกด้านข้างมีปุ่มกระดูกยื่นออก · ภายในช่องข้อเห็นแถบขาวรูปลิ่มที่ตำแหน่งหมอนรองเข่า และเส้นขาวบางทอดขนานกับผิวกระดูก · ไม่มีรอยแหว่งของกระดูก"
+ },
+ "SI128|Ro413–416|1": {
+  "c": "A 30-year-old man and his 27-year-old wife attend premarital and prenatal counselling because they plan to have a child next year. Both feel well and have never received a blood transfusion. Neither of them knows of any blood disease in the family. The results of their screening are as follows.<br>Husband: Hb 13 g/dL, MCV within the normal range. Hb typing: Hb A 70%, Hb E 30%.<br>Wife: Hb 12 g/dL, MCV low. Hb typing: Hb A 96%, Hb A<sub>2</sub> 4%.",
+  "s": [
+   "State the genotype (carrier status) of the husband and of the wife, giving the laboratory evidence for each.",
+   [
+    "What are the chances that their child will be a carrier or have each type of thalassemia?",
+    2,
+    3,
+    [
+     0,
+     1,
+     2,
+     3
+    ],
+    "ทุกการตั้งครรภ์: <b>β-thalassemia/Hb E disease 25%</b> · <b>β-thal trait 25%</b> · <b>Hb E trait 25%</b> · <b>ปกติ 25%</b>"
+   ],
+   [
+    "What is the significance of these results for this couple, and what would you offer them?",
+    2,
+    1,
+    [
+     4
+    ],
+    "เป็น<b>คู่เสี่ยง</b>ต่อโรคธาลัสซีเมียชนิดรุนแรง (β<sup>0</sup>-thal/Hb E) → genetic counselling และเสนอ <b>prenatal diagnosis</b> (CVS 10–12 wk, amniocentesis 16–18 wk, cordocentesis) เมื่อตั้งครรภ์"
+   ]
+  ]
+ },
+ "SI128|Ro413–416|2": {
+  "c": "A 29-year-old man developed pallor and black urine 2 days after taking an antimalarial drug, which he was given for work near the border. Investigation showed an enzyme deficiency that had never been diagnosed before (G6PD deficiency). He received a blood transfusion. He is married but has no children yet, and he and his wife plan to have a child next year. He has recovered, his vital signs are normal, and he is about to be discharged. He is a simulated patient and may ask you questions. The examiner is observing.",
+  "s": [
+   "Counsel this patient about his condition before he goes home. Type what you would tell him, in order."
+  ]
+ },
+ "SI128|Ro413–416|3": {
+  "c": "A 45-year-old woman has had difficulty getting up from a chair and climbing stairs for 6 weeks. She has no back pain and no problem with urination. Temperature is 36.9°C, pulse rate 80/min and blood pressure 122/76 mmHg. You are asked to examine her legs. She is a simulated patient and has given consent to be examined. The examiner is observing and will tell you each finding when you examine it correctly.",
+  "s": [
+   "Perform the motor examination of this patient’s lower extremities. Type what you do, in order.",
+   [
+    "Report your findings, including the pattern of the abnormality.",
+    2,
+    2,
+    [
+     0,
+     1
+    ],
+    "<b>Bilateral proximal muscle weakness</b> of the lower limbs (hip 3/5, knee 4/5, ankle/toe 5/5), no atrophy/fasciculation, normal tone, reflexes and sensation → <b>myopathy</b>"
+   ],
+   [
+    "Give at least two diseases that could cause these findings.",
+    2,
+    1,
+    [
+     2
+    ],
+    "Ddx: <b>inflammatory myopathy</b> (polymyositis/dermatomyositis), <b>endocrine</b> (hypo/hyperthyroidism, Cushing/steroid), <b>hypokalemia</b>, drug (statin), myasthenia gravis"
+   ]
+  ]
+ },
+ "SI128|Ro413–416|4": {
+  "c": "A 55-year-old man presents with abdominal distension that has increased over 2 months. His trousers no longer fit him, and he feels full after eating only a little. He has no abdominal pain or fever. Temperature is 36.8°C, pulse rate 84/min, respiratory rate 20/min and blood pressure 110/68 mmHg. He is a simulated patient and has given consent to be examined. The examiner is observing and will tell you each finding when you examine it correctly.",
+  "s": [
+   "Perform a complete abdominal examination on this patient, including any relevant signs outside the abdomen. Type what you do, in order.",
+   [
+    "Report the abnormal findings from your examination.",
+    2,
+    2,
+    [
+     0,
+     1
+    ],
+    "Bulging flank, bowel sound ปกติ, ไม่พบก้อน, ม้ามโต, <b>shifting dullness positive</b> = <b>ascites</b> (ปานกลาง) + <b>signs of chronic liver disease</b> (palmar erythema, spider nevi, gynecomastia, jaundice)"
+   ],
+   [
+    "What is the most likely diagnosis?",
+    2,
+    1,
+    [
+     2
+    ],
+    "→ <b>cirrhosis with portal hypertension</b> (น่าจะ alcoholic)"
+   ]
+  ]
+ },
+ "SI128|Ro413–416|5": {
+  "c": "A 49-year-old woman is admitted for elective varicose vein surgery tomorrow. The anesthesiologist has asked for a full respiratory examination before the operation. She has never smoked, and she has had no recent illness. Temperature is 36.6°C, pulse rate 72/min and blood pressure 124/78 mmHg. She has given consent to be examined, and she is wearing a hospital gown. The examiner is observing and will tell you each finding when you examine it correctly.",
+  "s": [
+   "Perform a complete examination of the respiratory system on this patient. Type what you do, in order.",
+   "Report your findings from the respiratory examination in the order in which you examined the patient."
+  ]
+ }
+}

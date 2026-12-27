@@ -1,0 +1,192 @@
+{
+ "SI131|Ro409–412|20": {
+  "c": "A 55-year-old man is sent to the medical ward because his abdomen has become larger over several weeks. He has drunk alcohol for many years. He is fully conscious and cooperative. Temperature is 36.9°C, pulse rate 84/min and blood pressure 114/68 mmHg. He is a simulated patient and has agreed to be examined. The examiner is observing and will give you each finding when you use the correct technique.",
+  "s": [
+   "Perform an abdominal examination on this patient, and look for signs of chronic liver disease, in the correct order.",
+   [
+    "Report the positive findings from your examination.",
+    2,
+    1,
+    [
+     [
+      "Report stigmata of chronic liver disease, splenomegaly and ascites",
+      [
+       "jaundice",
+       "parotid",
+       "spider",
+       "palmar erythema",
+       "gynecomastia",
+       "splenomegaly",
+       "ascites",
+       "shifting dullness"
+      ]
+     ]
+    ],
+    "<b>Jaundice, bilateral parotid enlargement, spider nevi, palmar erythema, gynecomastia, splenomegaly, moderate ascites</b> (shifting dullness +) ± testicular atrophy"
+   ],
+   [
+    "What is the diagnosis, including any complication that explains the findings?",
+    2,
+    1,
+    [
+     0,
+     1
+    ],
+    "<b>Chronic liver disease / cirrhosis with portal hypertension (ascites, splenomegaly)</b> — น่าจะจาก alcohol"
+   ]
+  ]
+ },
+ "SI131|Ro409–412|21": {
+  "c": "A 61-year-old woman with diabetes mellitus has had severe pain and swelling of her left knee for 2 days. She cannot bend the knee or put weight on the leg. Temperature is 38.9°C, pulse rate 108/min and blood pressure 124/70 mmHg. The knee is red, hot and tense, and no other joint is involved. Aspiration yields 30 mL of cloudy yellow fluid. A Gram-stained smear of the joint fluid is shown.",
+  "s": [
+   "Describe the findings on this Gram stain of the joint fluid.",
+   [
+    "What is the most likely causative organism?",
+    2,
+    1,
+    [
+     0
+    ],
+    "<b><i>Staphylococcus aureus</i></b>"
+   ],
+   [
+    "Outline the treatment of this patient.",
+    2,
+    1,
+    [
+     1
+    ],
+    "รักษา: <b>joint drainage</b> (needle aspiration ซ้ำ/arthroscopic/open) + <b>IV antibiotic</b> — cloxacillin/cefazolin (MSSA) หรือ vancomycin ถ้าเสี่ยง MRSA"
+   ]
+  ]
+ },
+ "SI131|Ro409–412|22": {
+  "c": "A 45-year-old man comes to the outpatient clinic because of a mass on the right side of his neck that has been enlarging for 2 months. He looks well. Temperature is 36.8°C, pulse rate 78/min and blood pressure 126/80 mmHg. He is a simulated patient and will answer your questions. The examiner is observing.",
+  "s": [
+   "Take a focused history from this patient about the neck mass.",
+   [
+    "What is the most likely diagnosis?",
+    2,
+    1,
+    [
+     0
+    ],
+    "<b>Nasopharyngeal carcinoma (NPC) with cervical lymph node metastasis</b> · ต่อ: nasopharyngoscopy + biopsy, FNA ต่อมน้ำเหลือง, EBV DNA, CT/MRI nasopharynx and neck"
+   ],
+   [
+    "Give at least two differential diagnoses for this neck mass.",
+    2,
+    2,
+    [
+     1
+    ],
+    "Ddx: <b>tuberculous lymphadenitis</b>, <b>lymphoma</b>, metastatic SCC จาก primary อื่นใน head and neck"
+   ]
+  ]
+ },
+ "SI131|Ro409–412|23": {
+  "c": "A 53-year-old man has had fever, headache and a stiff neck since yesterday. He had an ear infection last week. Temperature is 39.6°C, pulse rate 118/min and blood pressure 132/78 mmHg. He is confused, with no focal neurological deficit. Cerebrospinal fluid analysis shows:<br>Opening pressure 32 cmH₂O<br>Appearance: turbid<br>WBC 1,800 cells/µL (PMN 90%, lymphocytes 10%)<br>Protein 250 mg/dL<br>Glucose 20 mg/dL (blood glucose 110 mg/dL)<br>A Gram-stained smear of the cerebrospinal fluid is also shown.",
+  "s": [
+   [
+    "Interpret this patient’s cerebrospinal fluid results.",
+    1,
+    3,
+    [
+     0,
+     1,
+     2,
+     3
+    ],
+    "Opening pressure สูง · turbid · <b>WBC สูง เด่น PMN</b> · <b>protein สูง</b> · <b>glucose ต่ำ</b> (CSF/blood glucose ratio 0.18 < 0.4)"
+   ],
+   [
+    "What is the most likely diagnosis?",
+    1,
+    1,
+    [
+     4
+    ],
+    "<b>Acute bacterial meningitis</b>"
+   ],
+   [
+    "Describe the findings on the Gram-stained smear of the cerebrospinal fluid.",
+    2,
+    1,
+    [
+     0,
+     1
+    ],
+    "(ตามสไลด์ที่ให้) Numerous PMNs with organisms — ที่พบบ่อยในผู้ใหญ่: <b>Gram-positive diplococci, lancet-shaped</b>"
+   ],
+   [
+    "What is the most likely causative organism?",
+    2,
+    1,
+    [
+     2
+    ],
+    "<b><i>Streptococcus pneumoniae</i></b> · ทางเลือกตามที่เห็นในสไลด์: Gram-negative diplococci (kidney bean) → <i>Neisseria meningitidis</i> · Gram-positive cocci in pairs/short chains + กินหมูดิบ/หูดับ → <i>Streptococcus suis</i> · Gram-positive bacilli → <i>Listeria monocytogenes</i>"
+   ]
+  ]
+ },
+ "SI131|Ro409–412|24": {
+  "c": "A 23-year-old man was found to be anemic when he tried to donate blood. He has tired easily since childhood, and his younger sister has received several blood transfusions. He eats a normal diet and has no history of bleeding. He is pale and mildly icteric, and the spleen is palpable 4 cm below the left costal margin. Hemoglobin is 7.8 g/dL. His peripheral blood smear is shown.",
+  "s": [
+   "Describe the red cells, white cells and platelets on this peripheral blood smear.",
+   "What is the most likely diagnosis, and which other disease should be considered?",
+   "Which investigations would you request to confirm the diagnosis?"
+  ],
+  "alt": "Peripheral blood smear (ไฟล์ไม่มีรูป): เม็ดเลือดแดงส่วนใหญ่เล็กกว่านิวเคลียสของ lymphocyte ตัวเล็ก ช่องสีจางตรงกลางกว้างเกินครึ่งเซลล์ ขนาดและรูปร่างต่างกันมาก มีเซลล์รูปหยดน้ำ เซลล์ยาวคล้ายดินสอ เซลล์รูปเป้า และเซลล์ใหญ่สีม่วงอ่อนปน · เม็ดเลือดขาวราว 1–2 เซลล์ต่อ high-power field ส่วนใหญ่นิวเคลียสหลายพู · เกล็ดเลือด 10–15 ตัวต่อ oil field"
+ },
+ "SI131|Ro413–416|1": {
+  "c": "A 66-year-old man was intubated 7 days ago for respiratory failure from a severe asthma attack and is still on an endotracheal tube. Since last night he has had fever, more frequent coughing against the ventilator and dyspnea. Temperature is 38.8°C, pulse rate 114/min and blood pressure 122/70 mmHg. The ventilator now needs a higher oxygen setting. A Gram stain of his sputum is shown.",
+  "s": [
+   "Describe what you see on this sputum Gram stain, including the quality of the specimen.",
+   "Which organism is the most likely cause of this patient’s infection?"
+  ]
+ },
+ "SI131|Ro413–416|2": {
+  "c": "A 29-year-old man and his 27-year-old wife attend a preconception clinic because they plan to have their first child next year. Both are healthy and have never received a blood transfusion. Physical examination is normal in both. Their hemoglobin typing results are as follows:<br>Husband: Hb A 70%, Hb E 30%<br>Wife: Hb A 94%, Hb A<sub>2</sub> 4%",
+  "s": [
+   "Interpret the hemoglobin typing results of the husband and of the wife.",
+   "What are the possible genotypes of this couple’s children, and what is the chance of each in every pregnancy?"
+  ]
+ },
+ "SI131|Ro413–416|3": {
+  "c": "A 55-year-old man comes to the medical outpatient clinic because his abdomen has been getting larger for 3 months and his trousers no longer fit. He can walk and lie flat. Pulse rate is 82/min and blood pressure 118/72 mmHg. He is a simulated patient and has agreed to be examined. The examiner is observing and will give you the findings when you use the correct technique.",
+  "s": [
+   "Perform a complete abdominal examination on this patient, and report the positive and important negative findings."
+  ]
+ },
+ "SI131|Ro413–416|4": {
+  "c": "A 20-year-old man comes back to the clinic to hear his blood test result. Two weeks ago he had a cold and then became pale and jaundiced, with cola-colored urine. He has now recovered, and today’s blood test shows glucose-6-phosphate dehydrogenase (G6PD) deficiency. He is worried and has several questions. He is a simulated patient, and the examiner is observing.",
+  "s": [
+   "Counsel this patient about G6PD deficiency."
+  ]
+ },
+ "SI131|Ro413–416|5": {
+  "c": "A 50-year-old man has had difficulty hearing on the telephone with his left ear for several months. He has no ear pain or discharge. Otoscopic examination is normal in both ears. A set of tuning forks is provided. He is a simulated patient and has agreed to be examined. The examiner is observing and will tell you the patient’s response when each test is done correctly.",
+  "s": [
+   "Examine the hearing function of cranial nerve VIII in both ears of this patient, using a tuning fork.",
+   [
+    "Report the findings of the tuning fork tests in both ears.",
+    2,
+    2,
+    [
+     0,
+     1
+    ],
+    "Whisper test หูซ้ายลดลง · <b>Weber lateralized to the right</b> · <b>Rinne positive ทั้งสองข้าง</b> (AC &gt; BC)"
+   ],
+   [
+    "What is your interpretation of these findings, including the side and type of hearing loss?",
+    2,
+    2,
+    [
+     2
+    ],
+    "<b>left sensorineural hearing loss</b>"
+   ]
+  ]
+ }
+}

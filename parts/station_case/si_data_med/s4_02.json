@@ -1,0 +1,190 @@
+{
+ "SI128|Ro405–408|29": {
+  "c": "A 58-year-old man comes to the emergency department because of joint pain for 1 day. He was helped into the room in a wheelchair. Temperature is 38.8°C, pulse rate 108/min, respiratory rate 20/min and blood pressure 128/74 mmHg. He is a simulated patient and will answer your questions. The examiner is observing.",
+  "s": [
+   "Take a focused history from this patient about his joint pain.",
+   [
+    "What is the most likely diagnosis, including the joint and side involved?",
+    2,
+    1,
+    [
+     0
+    ],
+    "<b>Acute septic (bacterial) arthritis</b> of the right knee"
+   ],
+   [
+    "Name the two most likely causative organisms.",
+    2,
+    2,
+    [
+     1,
+     2
+    ],
+    "เชื้อ: <b><i>Staphylococcus aureus</i></b> (พบบ่อยที่สุด) และ <b><i>Streptococcus</i> spp.</b> (group A/B — group B พบในผู้ป่วยเบาหวาน)"
+   ]
+  ]
+ },
+ "SI128|Ro405–408|31": {
+  "c": "A 68-year-old man is brought to the emergency department by his daughter because of dizziness for 6 hours. He is fully conscious and is lying on a stretcher with his eyes closed. Temperature is 36.6°C, pulse rate 84/min, respiratory rate 18/min and blood pressure 172/98 mmHg. Capillary blood glucose is 156 mg/dL. He is a simulated patient and will answer your questions. The examiner is observing.",
+  "s": [
+   "Take a focused history from this patient about his dizziness.",
+   [
+    "What is the most likely diagnosis?",
+    2,
+    2,
+    [
+     0
+    ],
+    "<b>Acute cerebellar stroke</b> (posterior circulation ischemic stroke)"
+   ],
+   [
+    "Where is the lesion? State the structure and the side, with your reason.",
+    2,
+    2,
+    [
+     1
+    ],
+    "ตำแหน่ง: <b>left cerebellar hemisphere</b> (อาการ ataxia/เซไปข้างเดียวกับรอยโรค) — หลอดเลือด left PICA/vertebral artery territory"
+   ]
+  ]
+ },
+ "SI128|Ro405–408|32": {
+  "c": "A 48-year-old man comes to the outpatient clinic because of an enlarging mass on the right side of his neck for 3 months. His general condition is fair. Temperature is 36.9°C, pulse rate 78/min and blood pressure 126/80 mmHg. He has not been examined by any doctor before. He is a simulated patient and will answer your questions. The examiner is observing.",
+  "s": [
+   "Take a focused history from this patient to find the cause of his neck mass.",
+   [
+    "What is the most likely diagnosis?",
+    2,
+    2,
+    [
+     0
+    ],
+    "<b>Nasopharyngeal carcinoma</b> with right cervical lymph node metastasis"
+   ],
+   [
+    "Give at least one other condition that should be included in the differential diagnosis.",
+    2,
+    1,
+    [
+     1
+    ],
+    "ddx: <b>lymphoma</b>, metastatic SCC จาก head & neck primary อื่น, <b>TB lymphadenitis</b>"
+   ]
+  ]
+ },
+ "SI128|Ro405–408|33": {
+  "c": "A 50-year-old man presents with fever, productive cough and right pleuritic chest pain for 5 days. He has no underlying disease. Temperature is 38.6°C, respiratory rate 24/min, blood pressure 122/76 mmHg and SpO<sub>2</sub> 95% on room air. Chest radiograph shows right lower lobe consolidation with a moderate right pleural effusion. Thoracentesis is performed.<br><br><b>Pleural fluid:</b> yellow, slightly turbid · protein 4.2 g/dL · LDH 450 U/L · glucose 75 mg/dL · pH 7.35 · WBC 5,000 cells/mm³ (PMN 85%, lymphocyte 15%) · Gram stain: no organisms<br><b>Serum:</b> protein 7.0 g/dL · LDH 200 U/L (ULN 250) · glucose 110 mg/dL",
+  "s": [
+   "Classify this pleural effusion, showing your calculations, and comment on the predominant cell type.",
+   [
+    "What is the diagnosis of this pleural effusion?",
+    2,
+    1,
+    [
+     0
+    ],
+    "<b>Exudative neutrophilic parapneumonic effusion</b>"
+   ],
+   [
+    "Does this patient need chest drainage? Give the reasons for your decision and state the appropriate treatment.",
+    2,
+    2,
+    [
+     1,
+     2
+    ],
+    "เป็นแบบ <b>uncomplicated</b> (pH 7.35 ≥ 7.2, glucose 75 ≥ 60 mg/dL, Gram stain/culture ลบ, ไม่ใช่หนอง) → <b>รักษาด้วย antibiotic อย่างเดียว ไม่ต้องใส่สายระบาย</b> ติดตามอาการและภาพรังสี"
+   ]
+  ]
+ },
+ "SI128|Ro405–408|35": {
+  "c": "A 63-year-old woman is admitted because of dyspnea on exertion and palpitations for 2 weeks. She has had chronic gastrointestinal blood loss from a cecal angiodysplasia, and her hemoglobin is 6.2 g/dL. Pulse rate is 104/min and blood pressure is 118/70 mmHg. The attending physician has ordered one unit of packed red cells. The order sheet, one unit of blood with its attached tag, a blood administration set and gloves are provided. The simulated patient is lying in bed. The examiner is observing and will take any other role that you ask for.",
+  "s": [
+   "Before going to the bedside, check the order and the unit of blood provided. Say aloud every step you check and what you decide to do.",
+   "At the bedside, demonstrate how you would start the transfusion safely, from meeting the patient until the early period after the transfusion begins."
+  ]
+ },
+ "SI128|Ro405–408|36": {
+  "c": "A 62-year-old man with chronic kidney disease stage 5 who has not received kidney replacement therapy comes for a follow-up visit. He cooks for himself every day and uses a lot of seasoning. He asks you which seasoning sauce he should buy, and he shows you the nutrition labels of three products. The labels of the three sauces (A, B and C, per 1 tablespoon / 15 mL) are shown:<br>Sauce A: sodium 1,350 mg · potassium 80 mg · phosphorus 25 mg<br>Sauce B: sodium 380 mg · potassium 40 mg · phosphorus 15 mg<br>Sauce C (\"low-sodium, salt substitute\"): sodium 420 mg · potassium 650 mg · phosphorus 20 mg<br>He is a simulated patient. The examiner is observing.",
+  "s": [
+   "Choose the most suitable sauce for this patient, and explain to him why you choose it and why you do not choose the other two.",
+   "Give this patient dietary advice that is appropriate for his kidney disease."
+  ]
+ },
+ "SI128|Ro405–408|37": {
+  "c": "A 46-year-old man, a taxi driver, comes to the emergency department with fever, chills and a productive cough with yellow sputum for 4 days. He has no underlying disease and has never been admitted to hospital. Temperature is 38.9°C, pulse rate 102/min, respiratory rate 24/min, blood pressure 124/78 mmHg and SpO<sub>2</sub> 95% on room air. A chest radiograph is shown.",
+  "s": [
+   "Describe the abnormalities on this chest radiograph, including their location.",
+   "What is the most likely diagnosis, including the anatomical location?"
+  ],
+  "alt": "(ไฟล์ไม่มีรูป คำบรรยายนี้แต่งขึ้นให้ตรงเฉลย) ภาพรังสีทรวงอกหน้าตรง: ส่วนล่างของปอดขวามีบริเวณสีขาวขอบไม่ชัด ภายในเห็นแขนงสีดำแตกกิ่งพาดผ่าน · แนวเส้นโค้งของกะบังลมขวามองไม่เห็น แต่ขอบขวาของเงาหัวใจยังคมชัด · ปอดซ้ายและกะบังลมซ้ายปกติ หลอดลมอยู่กลาง"
+ },
+ "SI128|Ro405–408|39": {
+  "c": "A 59-year-old man comes to the clinic because of constant pain and stiffness of both feet for 1 year. Over the past 12 years he has had many attacks of sudden severe foot pain, each lasting about a week, and he treated them himself with painkillers from a drugstore. He drinks beer almost every day. He is afebrile, and he walks with a limp. Radiographs of both feet are shown.",
+  "s": [
+   "Describe the abnormalities on these radiographs of the feet, including the joint mainly involved.",
+   "What is the most likely diagnosis?"
+  ],
+  "alt": "(ไฟล์ไม่มีรูป คำบรรยายนี้แต่งขึ้นให้ตรงเฉลย) ฟิล์มเท้าสองข้างถ่ายจากด้านหลังเท้า: กระดูกใกล้ข้อโคนนิ้วหัวแม่เท้ามีรอยแหว่งดำกลมขอบคม มีเส้นขาวบาง ๆ ล้อมขอบ และมีสันกระดูกบางยื่นงอนคลุมเหนือรอยแหว่ง เท้าขวาเป็นมากกว่าเท้าซ้าย · เนื้อเยื่ออ่อนรอบข้อเดียวกันนูนเป็นก้อนทึบกว่าปกติ · ช่องข้อยังกว้างใกล้เคียงปกติ ความทึบของกระดูกใกล้ข้อไม่ลดลง"
+ },
+ "SI128|Ro409–412|1": {
+  "c": "A 66-year-old woman with poorly controlled type 2 diabetes mellitus has had an acutely swollen, painful left knee for 2 days. She has had no injury and has never had this problem before. Temperature is 38.7°C, pulse rate 104/min and blood pressure 122/70 mmHg. The knee is warm and she cannot bend it. She undergoes arthrocentesis, which yields turbid yellow fluid. The Gram stain of the synovial fluid shows numerous Gram-positive cocci in pairs and chains.",
+  "s": [
+   "Based on the Gram stain result, name two organisms, to species level, that are likely to be causing this patient’s joint infection."
+  ]
+ },
+ "SI128|Ro409–412|2": {
+  "c": "A 58-year-old man comes to the emergency department because of chest pain for 1 hour. He is alert and looks distressed. Temperature is 36.7°C, pulse rate 102/min, respiratory rate 22/min, blood pressure 148/90 mmHg in both arms and SpO<sub>2</sub> 97% on room air. He is a simulated patient and will answer your questions. The examiner is observing.",
+  "s": [
+   "Take a focused history from this patient about his chest pain.",
+   [
+    "What is the most likely diagnosis?",
+    2,
+    2,
+    [
+     0
+    ],
+    "<b>Acute coronary syndrome</b> (typical chest pain เริ่มขณะออกแรง พักแล้วไม่หาย นาน &gt; 20 นาที ร้าวแขนซ้าย/กราม + เหงื่อออก + risk factors หลายข้อ) · Ddx: aortic dissection, pulmonary embolism, pericarditis"
+   ],
+   [
+    "What investigations would you request immediately, and what is their purpose?",
+    2,
+    1,
+    [
+     1
+    ],
+    "แยก STEMI/NSTEMI/unstable angina ด้วย <b>12-lead EKG ภายใน 10 นาที</b> และ <b>high-sensitivity troponin</b>"
+   ]
+  ]
+ },
+ "SI128|Ro409–412|3": {
+  "c": "A 54-year-old man has had unsteady walking for 3 weeks and has almost fallen several times. He has no headache, fever or limb weakness. Temperature is 36.8°C, pulse rate 76/min and blood pressure 138/84 mmHg. You are asked to examine his cerebellar function. He is a simulated patient and has given consent to be examined. The examiner is observing and will tell you the result of each test when you perform it correctly.",
+  "s": [
+   "Examine the cerebellar function of this patient, and explain to the examiner what you are examining as you go.",
+   [
+    "Report the abnormal findings from your examination, including the side.",
+    2,
+    1,
+    [
+     0
+    ],
+    "Horizontal nystagmus เด่นเมื่อมองซ้าย, dysarthria (scanning speech), dysmetria + intention tremor, dysdiadochokinesia และ heel-knee-shin ผิดปกติ<b>ด้านซ้าย</b>, broad-based ataxic gait เซไปซ้าย"
+   ],
+   [
+    "Based on these findings, where is the lesion? State the structure and the side.",
+    2,
+    1,
+    [
+     1
+    ],
+    "→ <b>left cerebellar hemisphere lesion</b> (รอยโรคอยู่ข้างเดียวกับอาการ)"
+   ]
+  ]
+ },
+ "SI128|Ro409–412|4": {
+  "c": "You walk alone into a waiting room at the hospital and find a man, about 60 years old, lying unconscious on the floor. A nurse at the far end of the corridor says that he was walking normally 2 minutes ago. A manikin represents this man. The examiner is observing and will tell you what you find each time you check the patient, and will bring any equipment that you ask for.",
+  "s": [
+   "Demonstrate what you would do for this man from the moment you find him, saying aloud each step and what you find."
+  ]
+ }
+}

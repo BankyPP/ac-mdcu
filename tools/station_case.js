@@ -4,6 +4,7 @@
    q.spx = [ข้อย่อยเดิมของแต่ละข้อย่อยใหม่] + s.fp/s.fs → site/meq.js mqSpl ย้ายคำตอบ/คะแนนเก่ามาให้ · สมาชิกใน High-yield (key#k) เลื่อนตามเลขข้อย่อยใหม่ */
 function stationCase(W){
   const sig=p=>{const t=JSON.stringify(p||[]);let h=5381;for(let i=0;i<t.length;i++)h=((h<<5)+h+t.charCodeAt(i))|0;return (h>>>0).toString(36);};   /* = mqSig ใน site/meq.js */
+  const CTX0=/\s*[—·(]*\s*(?:(?:ยัง)?(?:ไม่มีประวัติ(?:ประกอบ|หรือผลตรวจ[^·]*|เรื่องการตั้งครรภ์[^·]*|\/[^·]*)|ไม่ได้(?:บอกอายุ|ให้ประวัติ|ให้สัญญาณชีพ)[^·]*|ไม่มีข้อมูล(?:อื่น|เพิ่มเติม|ของผู้ใช้ยา))|ไฟล์ไม่บอกอายุ(?: ถือว่า[^·]*)?)\)?\s*$/;
   const RMS={},cp=x=>JSON.parse(JSON.stringify(x)),QK=L=>{const c={},n={},m=new Map();L.forEach(q=>{const b=q.set+'|'+(q.ro||'')+'|'+q.orig;c[b]=(c[b]||0)+1;});L.forEach(q=>{if(q.hk){m.set(q,q.hk);return;}let b=q.set+'|'+(q.ro||'')+'|'+q.orig;if(c[b]>1)b+='@p'+q.page;if(n[b])b+='~'+(++n[b]);else n[b]=1;m.set(q,b);});return m;};
   for(const a of ['OS','MQ']){const L=W[a]||[],K=QK(L),RM=RMS[a]={};L.forEach(q=>{const e=q._sc;if(!e)return;delete q._sc;
     const P=Array.isArray(q.parts)&&q.parts.length?q.parts:[{subs:q.subs||[]}],old=P.flatMap(p=>p.subs||[]),part=[];P.forEach((p,i)=>(p.subs||[]).forEach(()=>part.push(i)));
@@ -22,6 +23,8 @@ function stationCase(W){
     for(const i in e.info||{})P[i-1].info=e.info[i];   /* ข้อมูลใหม่ของ Part ที่เดิมบอกคำตอบ */
     if(e.alt)q.imgAlt=e.alt;   /* คำบรรยายแทนรูปที่เดิมบอกคำตอบ */
     if(e.img){q.img=e.img;}if(e.kimg)q.kimg=[...new Set([].concat(q.kimg||[],e.kimg))];   /* รูปโจทย์ที่มีเฉลยติดมา → รูปปิดชื่อ, รูปเดิมไปโชว์หลังตอบ */
+    /* ช่อง "เคสส่วนที่เกี่ยวกับข้อนี้": ตัดท้าย "ไม่มีประวัติประกอบ / ไม่ได้บอกอายุ / ยังไม่มีข้อมูลอื่น" ที่ไม่จริงแล้วหลังมีเคสใหม่ */
+    N.forEach(s=>{if(s.ctx)s.ctx=s.ctx.replace(CTX0,'').trim()||undefined;});
     for(const k in e.rx||{})for(const [o,n] of e.rx[k])if(typeof q[k]==='string')q[k]=q[k].replace(o,()=>n);
     const hk=K.get(q);if(from.some((f,i)=>f!==i)||from.length!==old.length)from.forEach((f,i)=>{(RM[hk+'#'+(f+1)]=RM[hk+'#'+(f+1)]||[]).push(hk+'#'+(i+1));});});}
   const fx=RM=>x=>{if(x&&typeof x==='object'&&Array.isArray(x.members))x.members=[...new Set(x.members.flatMap(k=>RM[k]||[k]))];};

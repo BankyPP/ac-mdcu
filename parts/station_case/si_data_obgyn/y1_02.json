@@ -1,0 +1,284 @@
+{
+ "MEQ:SI133|Ro404|MEQ": {
+  "c": "A 29-year-old woman comes to the gynecology clinic because she has had no menstrual period for 8 months. She had her first period at the age of 13, and her cycles were regular until then. She has no galactorrhea, headache, acne or excess hair. Her body mass index is 21 kg/m<sup>2</sup> and blood pressure is 110/70 mmHg. General physical examination and secondary sexual characteristics are normal.",
+  "s": [
+   "What are the first investigations you would perform in this patient?",
+   "What would you request next for this patient?",
+   "Based on this result, what would you request next?",
+   [
+    "What would you request next to establish the diagnosis?",
+    4,
+    2,
+    [
+     0
+    ],
+    "<b>ส่งตรวจ: hysteroscopy</b> เป็น gold standard เห็นพังผืดโดยตรง บอกความรุนแรง และรักษาได้ในครั้งเดียว · ถ้าไม่มีให้ใช้ <b>HSG</b> หรือ saline infusion sonohysterography"
+   ],
+   [
+    "What is the final diagnosis?",
+    4,
+    2,
+    [
+     1
+    ],
+    "<b>Final diagnosis: Asherman syndrome (intrauterine adhesions, uterine synechiae)</b>"
+   ],
+   "What is the treatment of this patient?"
+  ]
+ },
+ "MEQ:SI133|Ro404|SEQ 1": {
+  "c": "A 15-year-old girl who recently became sexually active with her boyfriend comes to the clinic because of vaginal discharge. She has no fever, abdominal pain or abnormal bleeding, and has no underlying disease. The doctor performs a Pap smear. The results show high-risk HPV non-16/18 positive, with cytology reported as negative for intraepithelial lesion or malignancy (NILM). The doctor then performs colposcopy.",
+  "s": [
+   [
+    "Identify two mistakes in the way this patient was managed.",
+    1,
+    3,
+    [
+     0,
+     2
+    ],
+    "<b>ผิดพลาดที่ 1 — ตรวจคัดกรองมะเร็งปากมดลูกในเด็ก 15 ปี</b> แม้เคยมีเพศสัมพันธ์แล้ว และ Pap smear ไม่ใช่การตรวจหาสาเหตุตกขาว · <b>ผิดพลาดที่ 2 — ส่ง colposcopy ทั้งที่ HPV non-16/18 + NILM</b>"
+   ],
+   [
+    "What should have been done instead for each of the two mistakes?",
+    1,
+    3,
+    [
+     1,
+     3,
+     4
+    ],
+    "<b>แทนข้อผิดที่ 1:</b> RTCOG ให้เริ่มคัดกรองที่ <b>25 ปี</b> · ที่ควรทำกับตกขาว: ซักประวัติ ตรวจ speculum วัด pH, wet smear, KOH และตรวจ gonorrhea/chlamydia แล้วรักษาตามสาเหตุ · <b>แทนข้อผิดที่ 2:</b> แม้ในผู้ใหญ่ก็แค่ <b>co-testing ซ้ำที่ 1 ปี</b> จะส่ง colposcopy เมื่อ HPV 16/18 บวก, cytology ผิดปกติ หรือ HPV ยังบวกรอบถัดไป · <b>แผนต่อ:</b> ไม่รักษา HPV เริ่มคัดกรองตามปกติเมื่ออายุ 25 ปี ให้ HPV vaccine คุมกำเนิดและถุงยาง พร้อมประเมินความสมัครใจและความปลอดภัย"
+   ]
+  ]
+ },
+ "MEQ:SI133|Ro404|SEQ 2": {
+  "c": "A 38-year-old woman comes to the clinic because of progressive dysmenorrhea for 1 year. The pain began after her last delivery, which was by cesarean section with tubal sterilization (TS), and it now makes her miss work on some days. She has no underlying disease or drug allergy. Her vital signs are normal, and she has no pain today. Ultrasound shows a ground-glass appearance on the left ovary.",
+  "s": [
+   "Describe two treatment approaches for this patient."
+  ]
+ },
+ "MEQ:SI133|Ro406|MEQ": {
+  "c": "=",
+  "s": [
+   "Write the problem list for this patient.",
+   [
+    "Give three differential diagnoses for this patient.",
+    2,
+    3,
+    [
+     0,
+     1,
+     2
+    ],
+    "<b>1. Endometrial hyperplasia</b><br><b>2. Endometrial carcinoma</b> ต้องแยกให้ได้ เพราะอายุ &gt;45 ปีมี AUB ร่วมกับ DM<br><b>3. Endometrial polyp</b><br>(แยกเพิ่ม: AUB-O จาก perimenopause, submucous myoma, ภาวะที่เกี่ยวกับการตั้งครรภ์แม้ทำหมันแล้ว)"
+   ],
+   [
+    "Which single diagnosis do you consider most likely, and what are your reasons?",
+    2,
+    2,
+    [
+     3
+    ],
+    "นึกถึง <b>endometrial hyperplasia</b> มากที่สุด เพราะอายุ 51 ปีวัยใกล้หมดระดู ระดูขาด 4 เดือนแล้วมี spotting เข้ากับ <b>anovulation → unopposed estrogen</b> และมี DM เป็นปัจจัยเสี่ยง"
+   ],
+   "What investigation is needed to confirm the diagnosis in this patient?",
+   "Describe the complete management of this patient."
+  ]
+ },
+ "MEQ:SI133|Ro406|SEQ 1": {
+  "c": "A 32-year-old woman comes to the clinic because she has had no menstrual period for 7 months. Her cycles were regular before that. She lives with her husband and does not use contraception. General physical examination is normal. Before ordering any tests, you list the possible physiologic and pathologic causes of her secondary amenorrhea, arranging the pathologic causes into four compartments.",
+  "s": [
+   [
+    "Give one physiologic cause of secondary amenorrhea in a woman of reproductive age.",
+    1,
+    1,
+    [
+     0
+    ],
+    "<b>Physiologic:</b> <b>pregnancy</b> (อื่น ๆ: lactation, menopause)"
+   ],
+   [
+    "Name the organ involved in each of the four compartments (I–IV).",
+    1,
+    4,
+    [
+     1,
+     2,
+     3,
+     4
+    ],
+    "<b>Compartment I</b> — <b>outflow tract/uterus</b><br><b>Compartment II</b> — <b>ovary</b><br><b>Compartment III</b> — <b>anterior pituitary</b><br><b>Compartment IV</b> — <b>hypothalamus/CNS</b>"
+   ],
+   [
+    "Give two pathologic causes of secondary amenorrhea for each compartment.",
+    1,
+    8,
+    [
+     5,
+     6,
+     7,
+     8
+    ],
+    "<b>Compartment I:</b> Asherman syndrome, cervical stenosis<br><b>Compartment II:</b> primary ovarian insufficiency (autoimmune), chemotherapy หรือ pelvic radiation<br><b>Compartment III:</b> prolactinoma (hyperprolactinemia), Sheehan syndrome<br><b>Compartment IV:</b> functional hypothalamic amenorrhea (energy deficit, ออกกำลังกายหนัก, เครียด), hypothalamic tumor/infiltrative disease หรือ traumatic brain injury"
+   ]
+  ]
+ },
+ "MEQ:SI133|Ro406|SEQ 2": {
+  "c": "A 20-year-old single woman comes to the emergency department because of lower abdominal pain for 6 hours. She feels nauseated and prefers to lie still. Temperature is 37.3°C, pulse rate 102/min, respiratory rate 20/min and blood pressure 112/70 mmHg. The lower abdomen is tender on the left side. Per rectal examination reveals a 6 cm left adnexal mass with marked tenderness.",
+  "s": [
+   "Give four differential diagnoses for this patient, including the side involved."
+  ]
+ },
+ "MEQ:SI133|Ro406|SEQ 3": {
+  "c": "A 25-year-old woman comes to the sexually transmitted infection clinic because of an abnormal vaginal discharge for 5 days. She started a relationship with a new partner 2 months ago and does not use condoms. Her vital signs are normal, and she has no lower abdominal pain. Before the speculum examination, your teacher asks you to describe the discharge you would expect to see in each of the diseases that you are considering.",
+  "s": [
+   [
+    "Describe the characteristics of the vaginal discharge in bacterial vaginosis.",
+    1,
+    1,
+    [
+     0
+    ],
+    "<b>Bacterial vaginosis:</b> <b>thin, homogeneous, whitish-gray</b> discharge กลิ่นคาวปลา (fishy odor)"
+   ],
+   [
+    "Describe the characteristics of the vaginal discharge in trichomoniasis.",
+    1,
+    1,
+    [
+     1
+    ],
+    "<b>Trichomoniasis:</b> <b>yellow-green, frothy</b>, profuse, malodorous discharge"
+   ],
+   [
+    "Describe the characteristics of the vaginal discharge in vulvovaginal candidiasis.",
+    1,
+    1,
+    [
+     2
+    ],
+    "<b>Vulvovaginal candidiasis:</b> <b>thick, white, curd-like (cottage cheese)</b> discharge เกาะผนังช่องคลอด ไม่มีกลิ่น มักคัน"
+   ],
+   [
+    "Describe the characteristics of the vaginal discharge in gonorrhea.",
+    1,
+    1,
+    [
+     3
+    ],
+    "<b>Gonorrhea:</b> <b>yellow-green purulent/mucopurulent</b> discharge ออกจาก<b>ปากมดลูก</b> (endocervix)"
+   ]
+  ]
+ },
+ "MEQ:SI133|Ro407|MEQ": {
+  "c": "A 40-year-old woman comes to the gynecology outpatient department because of abnormal vaginal bleeding for 5 days. She is anxious but looks well. Temperature is 36.7°C, pulse rate 80/min and blood pressure 118/74 mmHg.",
+  "s": [
+   "What additional history would you take from this patient?",
+   "What further investigations would you order for this patient?",
+   "What condition do you suspect during this procedure, and what is your reason?",
+   "What is the initial management of this condition?",
+   "How would you manage this patient at this visit?"
+  ]
+ },
+ "MEQ:SI133|Ro407|SEQ 1": {
+  "c": "A 26-year-old woman comes for a postpartum visit 4 weeks after an uncomplicated vaginal delivery of her first child. She is breastfeeding and wishes to continue. She plans to have another child in about 2 years and wants to start contraception before the sixth week postpartum. She has no underlying disease, and her blood pressure is 114/72 mmHg.",
+  "s": [
+   "Give four contraceptive methods that are suitable for a breastfeeding woman within the first 6 weeks postpartum."
+  ]
+ },
+ "MEQ:SI133|Ro407|SEQ 2": {
+  "c": "A 28-year-old woman comes to the clinic because of severe dysmenorrhea. In some months the pain is so severe that she cannot go to work. Her menses come regularly every cycle with normal volume. She has no underlying disease and does not plan to have a child yet. Vaginal and rectal examinations reveal nodularity at the cul-de-sac. Transrectal ultrasound is normal.",
+  "s": [
+   "What is the most likely diagnosis?",
+   "Name five drugs that can be used to treat this patient."
+  ]
+ },
+ "MEQ:SI133|Ro407|SEQ 3": {
+  "c": "A 35-year-old woman comes to the outpatient clinic because of an abnormal vaginal discharge with irritation for 4 days. She has no fever or lower abdominal pain, and her last menstrual period ended 10 days ago. You explain that you will collect a sample of the discharge during the speculum examination and perform a wet smear in the clinic laboratory.",
+  "s": [
+   "List the equipment needed to perform a wet smear for this patient.",
+   "List the diseases that can be diagnosed by wet smear."
+  ]
+ },
+ "MEQ:SI133|Ro408|MEQ": {
+  "c": "A 33-year-old woman, G2P1A1, comes to the clinic because she has had amenorrhea for 1 year. Her abortion was managed by uterine curettage. She also has a history of placenta previa. She takes no medicine. Her vital signs and general physical examination are normal.",
+  "s": [
+   "List all of this patient’s problems.",
+   "What is the single most important initial investigation for this patient?",
+   "What would you do next for this patient?",
+   "Based on these results, what would you do next?",
+   [
+    "Give the single most likely diagnosis, with supporting reasons.",
+    5,
+    2,
+    [
+     0,
+     1
+    ],
+    "<b>Diagnosis: Asherman syndrome (intrauterine adhesions/synechiae)</b><br><b>เหตุผล:</b> (1) เคยขูดมดลูกจากการแท้ง (2) E+P challenge ลบ แปลว่าเยื่อบุ/ทางออกผิดปกติ (3) FSH และ E2 ปกติ แปลว่า HPO axis และรังไข่ทำงาน (4) UPT ลบ TSH และ prolactin ปกติ"
+   ],
+   [
+    "What would you do next to confirm and treat this condition?",
+    5,
+    3,
+    [
+     2,
+     3,
+     4
+    ],
+    "<b>ทำต่อ:</b> <b>hysteroscopy</b> ยืนยัน บอกความรุนแรง และทำ <b>hysteroscopic adhesiolysis</b> (ถ้าไม่มีใช้ SIS หรือ HSG ก่อน)<br><b>หลังเลาะ:</b> ใส่ตัวกั้น เช่น balloon/catheter หรือ hyaluronic acid gel ± estrogen แล้วประเมินโพรงมดลูกซ้ำหลัง 2–3 รอบระดู · ให้คำปรึกษาเรื่องเป็นซ้ำและความเสี่ยงเมื่อตั้งครรภ์"
+   ]
+  ]
+ },
+ "MEQ:SI133|Ro408|SEQ 1": {
+  "c": "A 34-year-old woman has been using depot medroxyprogesterone acetate (DMPA) injections for contraception for 7–8 months without any problems. Today she comes to the family planning clinic because of light bleeding (oozing) from the genital tract. She has no abdominal pain, fever or dizziness. Her pulse rate is 76/min and blood pressure is 116/74 mmHg.",
+  "s": [
+   "Explain the mechanism by which this bleeding occurs in a woman using DMPA.",
+   "How would you manage this patient’s bleeding?",
+   "List the side effects of DMPA."
+  ]
+ },
+ "MEQ:SI133|Ro408|SEQ 2": {
+  "c": "A 31-year-old woman with a positive home pregnancy test comes to the emergency department because of dark red vaginal bleeding for 6 hours. Her last menstrual period was 6–8 weeks ago, but she is not certain of the exact date. She has mild pain on the right side of the lower abdomen. Pulse rate is 88/min and blood pressure is 118/72 mmHg. On pelvic examination, a mass is found at the right adnexa.",
+  "s": [
+   [
+    "What is the provisional diagnosis, including the side involved?",
+    1,
+    1,
+    [
+     0
+    ],
+    "<b>Provisional diagnosis:</b> right tubal <b>ectopic pregnancy</b>"
+   ],
+   [
+    "Give two differential diagnoses.",
+    1,
+    2,
+    [
+     1
+    ],
+    "<b>DDx:</b><br>1. <b>Spontaneous abortion</b> (threatened/incomplete) ร่วมกับ corpus luteum cyst ข้างขวา<br>2. <b>Ruptured/hemorrhagic right corpus luteum cyst</b> ในครรภ์ในมดลูก"
+   ],
+   [
+    "Name two investigations you would request for this patient.",
+    1,
+    2,
+    [
+     2,
+     3
+    ],
+    "<b>Investigation:</b><br>1. <b>Transvaginal ultrasound (TVS)</b><br>2. <b>Quantitative serum β-hCG</b> ซ้ำใน 48 ชั่วโมงเมื่อยังระบุตำแหน่งไม่ได้"
+   ]
+  ]
+ },
+ "MEQ:SI133|Ro408|SEQ 3": {
+  "c": "Four women come to the clinic on the same morning to receive their cervical cancer screening results. None of them has symptoms, and none is pregnant or has been treated for a cervical lesion before.<br>Woman A is 34 years old. Her cytology shows atypical squamous cells of undetermined significance (AUS), and her HPV status is not known.<br>Woman B is 41 years old. Her cytology shows AUS, and she is positive for a non-16/18 HPV type (HPV51).<br>Woman C is 29 years old. Her cytology is negative for intraepithelial lesion or malignancy (NILM), and she is positive for HPV51.<br>Woman D is 23 years old. Her cytology shows AUS.",
+  "s": [
+   "What is the guideline-based management of Woman A (age &gt;25 years, AUS, HPV status not known)?",
+   "What is the guideline-based management of Woman B (age &gt;25 years, AUS, positive for HPV51)?",
+   "What is the guideline-based management of Woman C (age &gt;25 years, NILM, positive for HPV51)?",
+   "What is the guideline-based management of Woman D (age &lt;25 years, AUS)?"
+  ]
+ }
+}

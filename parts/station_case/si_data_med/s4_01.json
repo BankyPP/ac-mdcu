@@ -1,0 +1,200 @@
+{
+ "SI128|Ro405–408|14": {
+  "c": "A 55-year-old man with alcoholic cirrhosis presents with fever and diffuse abdominal pain for 2 days. His abdomen has been swollen for 3 months. Temperature is 38.3°C, pulse rate 104/min, respiratory rate 20/min and blood pressure 108/66 mmHg. The abdomen is distended with shifting dullness and mild generalized tenderness, but it is not rigid. Diagnostic paracentesis is performed.<br><br><b>Serum:</b> albumin 2.6 g/dL, total protein 6.0 g/dL<br><b>Ascitic fluid:</b> straw-coloured, slightly turbid · albumin 0.8 g/dL · total protein 1.2 g/dL · WBC 800 cells/mm³ (PMN 75%, lymphocyte 25%) · RBC 50 cells/mm³ · glucose 90 mg/dL · LDH 120 U/L (serum ULN 250) · Gram stain: no organisms seen",
+  "s": [
+   "Calculate the serum–ascites albumin gradient (SAAG) and interpret the ascitic fluid results, showing your calculations.",
+   [
+    "What is the most likely diagnosis?",
+    2,
+    2,
+    [
+     0
+    ],
+    "<b>Spontaneous bacterial peritonitis (SBP)</b> ในผู้ป่วย cirrhosis with portal hypertension (ascitic PMN ≥ 250/mm³ ไม่มีแหล่งติดเชื้อในช่องท้องที่ต้องผ่าตัด)"
+   ],
+   [
+    "What initial treatment would you give this patient?",
+    2,
+    1,
+    [
+     1
+    ],
+    "รักษาด้วย <b>cefotaxime/ceftriaxone + IV albumin</b>"
+   ]
+  ]
+ },
+ "SI128|Ro405–408|15": {
+  "c": "A 67-year-old man has been intubated and on mechanical ventilation in the medical intensive care unit for 9 days because of a massive intracerebral hemorrhage. Since yesterday he has had fever and an increased amount of thick yellow secretions, and his oxygen requirement has risen. Temperature is 38.9°C. A new infiltrate is found on his chest radiograph, and he is diagnosed with ventilator-associated pneumonia (VAP). A tracheal aspirate is sent to the laboratory. The Gram stain of the aspirate is shown.",
+  "s": [
+   "Describe the findings on this Gram stain, including whether the specimen is adequate for interpretation.",
+   "Name one organism that is most likely to be the cause of this patient’s pneumonia. Spell its full scientific name correctly."
+  ],
+  "alt": "(ไฟล์ไม่มีรูป คำบรรยายนี้แต่งขึ้นให้ตรงเฉลย) ภาพย้อมเสมหะที่ดูดจากท่อช่วยหายใจ: กำลังขยายต่ำพบเซลล์ที่นิวเคลียสหลายพูมากกว่า 25 ตัวต่อ field และเซลล์เยื่อบุแบนขนาดใหญ่ 2–3 ตัวต่อ field · กำลังขยาย oil พบเชื้อจำนวนมากติดสีแดงชมพู รูปป้อมสั้นเกือบกลม ส่วนหนึ่งอยู่ติดกันเป็นคู่ กระจายทั้งในและนอกเซลล์"
+ },
+ "SI128|Ro405–408|17": {
+  "c": "A 32-year-old man, a construction worker, comes to the outpatient clinic because of an itchy rash that has slowly enlarged over 4 weeks. He sweats heavily at work and shares towels with his co-workers. He has no underlying disease and has not applied any medicine to the rash. He is afebrile and has no other skin lesions. A photograph of the skin lesion is shown.",
+  "s": [
+   "Describe this skin lesion using dermatological terms, including its location.",
+   [
+    "What bedside investigation would you perform on this lesion?",
+    2,
+    1,
+    [
+     0
+    ],
+    "<b>KOH examination</b> (ขูดขุยที่ขอบผื่น + 10–20% KOH)"
+   ],
+   [
+    "What do you expect to find from the bedside investigations of this lesion, according to each possible cause?",
+    2,
+    2,
+    [
+     1,
+     2
+    ],
+    "dermatophyte → <b>long branching septate hyphae</b> (± arthroconidia) = <b>tinea corporis</b> · ถ้าเป็น <i>Candida</i> intertrigo → <b>pseudohyphae + budding yeast</b> · อื่น ๆ: <b>Wood's lamp</b> (erythrasma เรืองแสงสีแดงอมส้ม coral-red)"
+   ]
+  ],
+  "alt": "(ไฟล์ไม่มีรูป คำบรรยายนี้แต่งขึ้นให้ตรงเฉลย) ภาพถ่ายผิวหนังบริเวณรักแร้ข้างซ้าย: รอยโรคนูนแบนกว้างราว 6 cm หนึ่งรอย สีแดง แยกจากผิวปกติรอบ ๆ ได้ชัด ผิวด้านบนมีแผ่นขาวบางลอกเป็นชิ้นเล็ก ๆ โดยเฉพาะที่ขอบ ไม่มีตุ่มหนองรอบรอยโรค"
+ },
+ "SI128|Ro405–408|18": {
+  "c": "A 61-year-old man with hypertension and a long history of smoking comes to the emergency department with severe, pressing chest pain and sweating that began 2 hours ago while he was watching television. He has vomited once. Temperature is 36.8°C, respiratory rate 20/min, blood pressure 112/70 mmHg and SpO<sub>2</sub> 97% on room air. The lungs are clear. A 12-lead EKG is shown.",
+  "s": [
+   "Interpret this 12-lead EKG in a systematic order.",
+   "What is the complete diagnosis based on this EKG, including the wall or walls involved and any associated conduction abnormality?"
+  ],
+  "alt": "(ไฟล์ไม่มีรูป คำบรรยายนี้แต่งขึ้นให้ตรงเฉลย) EKG 12 lead (25 mm/s, 10 mm/mV): RR interval สม่ำเสมอ อัตราประมาณ 90/min มี P wave หัวตั้งใน lead II นำหน้า QRS ทุกตัว · PR interval 240 ms เท่ากันทุกจังหวะ · QRS แคบ · ST segment อยู่สูงกว่า baseline 3 mm ใน II, III, aVF และต่ำกว่า baseline 1–2 mm ใน I, aVL, V1–V3 โดย R wave ใน V2–V3 สูงเด่น"
+ },
+ "SI128|Ro405–408|19": {
+  "c": "A 68-year-old man, a retired farmer, has had back pain and bone pain at several sites for 4 months. He has become easily tired and has lost 5 kg. He is pale and has tenderness over the lower thoracic spine, but no enlarged lymph nodes, liver or spleen. Hemoglobin is 8.1 g/dL and serum creatinine is 2.4 mg/dL. Because he also complains of pain in the head, radiographs of the skull are taken. The radiographs are shown.",
+  "s": [
+   "Describe these skull radiographs, including the views taken and the characteristics of the abnormality.",
+   "List five further investigations that you would send to establish a definite diagnosis.",
+   "What is the most likely diagnosis?"
+  ],
+  "alt": "(ไฟล์ไม่มีรูป คำบรรยายนี้แต่งขึ้นให้ตรงเฉลย) ฟิล์มกะโหลกสองภาพ ภาพหนึ่งถ่ายหน้าตรง อีกภาพถ่ายจากด้านข้าง: มีเงาดำกลมขอบคมขนาดต่าง ๆ กัน ราว 0.5–2 cm จำนวนมาก กระจายทั่วกระดูกส่วนหุ้มสมอง ไม่มีเส้นขาวหนาล้อมรอบเงาดำ และไม่มีบริเวณที่กระดูกขาวขึ้นผิดปกติ"
+ },
+ "SI128|Ro405–408|21": {
+  "c": "A 30-year-old man presents with fever and headache for 3 days, followed by confusion and a generalized seizure today. He was previously healthy. Temperature is 38.7°C, pulse rate 98/min and blood pressure 126/78 mmHg. He is drowsy and disoriented, with mild neck stiffness and no focal weakness. CT of the brain shows no mass lesion. Lumbar puncture is performed.<br><br><b>CSF:</b> opening pressure 22 cmH₂O · clear, colourless · WBC 150 cells/mm³ (lymphocyte 85%, PMN 15%) · RBC 20 cells/mm³ · protein 80 mg/dL · glucose 65 mg/dL (blood glucose 105 mg/dL) · Gram stain: no organisms · India ink: negative",
+  "s": [
+   "Interpret this patient’s cerebrospinal fluid findings.",
+   [
+    "What is the most likely diagnosis?",
+    2,
+    1,
+    [
+     0
+    ],
+    "<b>Acute viral meningoencephalitis</b> (มีไข้ ปวดหัว + สับสน/ชัก = encephalitis)"
+   ],
+   [
+    "What specific treatment would you start immediately, and why?",
+    2,
+    1,
+    [
+     1
+    ],
+    "สาเหตุสำคัญที่ต้องรักษา: <b>HSV-1</b> · เริ่ม <b>IV acyclovir 10 mg/kg q8h</b> ทันที (ปรับตามไต) ระหว่างรอผลตรวจหาเชื้อ · ควบคุมชัก"
+   ],
+   [
+    "What further investigation would you send to identify the cause?",
+    2,
+    1,
+    [
+     2
+    ],
+    "<b>CSF HSV PCR</b> · ร่วมกับ <b>MRI brain</b>"
+   ]
+  ]
+ },
+ "SI128|Ro405–408|22": {
+  "c": "A 74-year-old woman with long-standing hypertension comes to the emergency department because of palpitations and mild chest discomfort since this morning. She has never had these symptoms before. She is alert, with a temperature of 36.7°C, respiratory rate 20/min, blood pressure 124/76 mmHg and SpO<sub>2</sub> 97% on room air. There is no leg edema, and the lungs are clear. A 12-lead EKG is shown.",
+  "s": [
+   "Describe this 12-lead EKG in a systematic order.",
+   "What is the complete diagnosis based on this EKG?"
+  ],
+  "alt": "(ไฟล์ไม่มีรูป คำบรรยายนี้แต่งขึ้นให้ตรงเฉลย) EKG 12 lead (25 mm/s, 10 mm/mV): RR interval ไม่เท่ากันและไม่มีแบบแผน อัตราเฉลี่ย 130–140/min · เส้น baseline เป็นคลื่นเล็กละเอียดไม่สม่ำเสมอ หา P wave ไม่ได้ · QRS แคบ แกนปกติ ความสูงของ R และ S อยู่ในเกณฑ์ปกติ · ST segment ต่ำกว่า baseline 1–2 mm ใน I, aVL, V5–V6"
+ },
+ "SI128|Ro405–408|23": {
+  "c": "A 24-year-old man is brought to the emergency department because of sudden severe dyspnea and sharp chest pain for 40 minutes. The symptoms began while he was lifting a heavy box, and they have become rapidly worse. He is agitated and sweating, and can speak only single words. Pulse rate is 138/min, respiratory rate 38/min, blood pressure 78/50 mmHg and SpO<sub>2</sub> 82% on room air. A chest radiograph taken on arrival is shown.",
+  "s": [
+   "Describe the abnormalities on this chest radiograph.",
+   "What is the most likely diagnosis?",
+   "What is the immediate management of this patient, in the correct sequence?"
+  ],
+  "alt": "(ไฟล์ไม่มีรูป คำบรรยายนี้แต่งขึ้นให้ตรงเฉลย) ภาพรังสีทรวงอกหน้าตรง: ทรวงอกข้างขวาดำสนิทกว่าข้างซ้าย ไม่มีลายเส้นหลอดเลือดในบริเวณนั้น มีเส้นขาวบางโค้งใกล้ขั้วปอดขวา โดยเนื้อปอดเหลือเป็นก้อนเล็กชิดขั้วปอด · หลอดลมและเงาหัวใจอยู่ค่อนไปทางซ้าย · กะบังลมขวาแบนและอยู่ต่ำ ช่องระหว่างซี่โครงขวากว้างกว่าข้างซ้าย"
+ },
+ "SI128|Ro405–408|24": {
+  "c": "A 62-year-old man presents with progressive jaundice and pruritus for 1 month. His urine has become dark and his stools pale. He has no fever, takes no regular medication and drinks alcohol only occasionally. His vital signs are normal. He is markedly jaundiced with scratch marks on his arms, and there are no spider nevi or ascites.<br><br><b>LFT:</b> total bilirubin 12.5 mg/dL · direct bilirubin 10.2 mg/dL · AST 95 U/L · ALT 110 U/L · ALP 680 U/L (ULN 120) · GGT 520 U/L · albumin 3.8 g/dL · globulin 3.2 g/dL",
+  "s": [
+   "What type of jaundice does this patient have? Support your answer with the laboratory results.",
+   "Give the three most likely causes of jaundice in this patient.",
+   "What further investigations would you send to find the cause of this patient’s jaundice?"
+  ]
+ },
+ "SI128|Ro405–408|26": {
+  "c": "A 20-year-old man, a university student, presents with generalized edema for 1 week. The swelling began around his eyes and then spread to both legs. He has had no fever, sore throat, rash or joint pain, and he takes no medication. Blood pressure is 118/74 mmHg. There is pitting edema of both legs. His urine is frothy, and the sediment is examined under the microscope. The microscopic picture of the urine sediment is shown.",
+  "s": [
+   "Describe the findings in this urine sediment.",
+   [
+    "What clinical syndrome does this patient have?",
+    2,
+    1,
+    [
+     0
+    ],
+    "<b>Nephrotic syndrome</b> (บวมทั้งตัวร่วมกับไขมันในตะกอนปัสสาวะ)"
+   ],
+   [
+    "What is the most likely underlying kidney disease in this patient?",
+    2,
+    1,
+    [
+     1
+    ],
+    "สาเหตุที่นึกถึงมากที่สุดในชายอายุ 20 ปี: <b>minimal change disease</b>"
+   ],
+   [
+    "Give one other kidney disease that should be included in the differential diagnosis.",
+    2,
+    1,
+    [
+     2
+    ],
+    "ddx: <b>FSGS</b> (focal segmental glomerulosclerosis), <b>membranous nephropathy (MN)</b>"
+   ]
+  ],
+  "alt": "(ไฟล์ไม่มีรูป คำบรรยายนี้แต่งขึ้นให้ตรงเฉลย) ภาพตะกอนปัสสาวะกำลังขยายสูง: เซลล์กลมขนาดใหญ่ที่ภายในอัดแน่นด้วยหยดกลมเล็กวาวหลายขนาด · แท่งทรงกระบอกที่เนื้อในมีหยดกลมวาวแบบเดียวกัน · WBC 1–2/HPF · RBC 0–1/HPF · ไม่มีแท่งทรงกระบอกที่มีเม็ดเลือดแดงอยู่ข้างใน"
+ },
+ "SI128|Ro405–408|27": {
+  "c": "A 24-year-old woman with type 1 diabetes mellitus presents with nausea, vomiting and abdominal pain for 1 day. She stopped taking her insulin 3 days ago while travelling. She is drowsy but can answer questions, and she is breathing deeply and rapidly. Temperature is 37.0°C, pulse rate 118/min, respiratory rate 30/min and blood pressure 102/64 mmHg. Her mucous membranes are dry.<br><br><b>ABG (room air):</b> pH 7.18 · PaCO₂ 22 mmHg · HCO₃⁻ 8 mEq/L · PaO₂ 100 mmHg<br><b>Electrolytes:</b> Na 135 · K 5.2 · Cl 100 mEq/L · glucose 480 mg/dL · serum ketone positive · albumin 4.0 g/dL",
+  "s": [
+   "Interpret this patient’s acid–base status, showing all of your calculations.",
+   "What is the most likely diagnosis?"
+  ]
+ },
+ "SI128|Ro405–408|28": {
+  "c": "A 66-year-old man comes to the outpatient clinic because of progressive dyspnea for 2 months. He walked into the examination room slowly and can speak in full sentences. Temperature is 36.8°C, pulse rate 96/min, respiratory rate 24/min, blood pressure 156/92 mmHg and SpO<sub>2</sub> 94% on room air. He is a simulated patient and will answer your questions. The examiner is observing.",
+  "s": [
+   "Take a focused history from this patient to find the cause of his dyspnea.",
+   [
+    "What is the most likely diagnosis?",
+    2,
+    2,
+    [
+     0
+    ],
+    "<b>Congestive heart failure</b> (chronic HF with acute decompensation)"
+   ],
+   [
+    "What are the likely underlying cause and precipitating factors of this condition in this patient?",
+    2,
+    1,
+    [
+     1
+    ],
+    "สาเหตุนึกถึง <b>hypertensive/ischemic heart disease</b>, precipitated by <b>poor adherence, high-salt diet และ NSAIDs</b>"
+   ]
+  ]
+ }
+}

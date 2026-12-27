@@ -1,0 +1,95 @@
+{
+ "SI132|Ro403–404|21": {
+  "c": "An 80-year-old man is brought to the emergency department because of hematemesis this morning. He is drowsy and cannot give a clear history. Two intravenous lines have been placed and fluid is running. Blood pressure is 102/58 mmHg, pulse rate 108/min and SpO<sub>2</sub> 97% on room air. His daughter, who lives with him, is waiting outside the resuscitation room. She is a simulated relative and will answer your questions. The examiner is observing.",
+  "s": [
+   "Take a history from the daughter about her father’s bleeding and about other problems that are common at his age.",
+   "Summarize this patient’s problem list, including the most likely cause of his bleeding."
+  ]
+ },
+ "SI132|Ro403–404|22": {
+  "c": "A 25-year-old man is referred because of hypertension found at a health check for a new job. Three readings on different days were all above 160/95 mmHg. He has no symptoms, is not overweight, takes no medicine or herbal product, and nobody in his family has hypertension. He has agreed to be examined. The examiner is observing and will tell you the findings when you perform each step correctly.",
+  "s": [
+   "Perform a focused physical examination to look for a secondary cause of this patient’s hypertension, saying aloud what you are looking for at each step.",
+   "Give three secondary causes of hypertension that should be considered in this patient."
+  ]
+ },
+ "SI132|Ro403–404|23": {
+  "c": "A 54-year-old man presents with abdominal distension that has increased slowly over 6 weeks. He feels full after small meals but has no abdominal pain, fever or vomiting. He has drunk rice whisky daily since his twenties. Temperature is 36.9°C, blood pressure 108/64 mmHg and pulse rate 88/min. He is lying on the bed and has agreed to be examined. The examiner is observing.",
+  "s": [
+   "Perform an abdominal examination on this patient, saying aloud what you do and what you are looking for at each step.",
+   [
+    "Based on your examination, what is causing this patient’s abdominal distension?",
+    2,
+    1,
+    [
+     0
+    ],
+    "<b>Ascites</b>"
+   ],
+   [
+    "What is the most likely underlying condition responsible for this finding?",
+    2,
+    1,
+    [
+     [
+      "Cirrhosis with portal hypertension",
+      [
+       "cirrhosis",
+       "portal hypertension",
+       "ตับแข็ง"
+      ]
+     ]
+    ],
+    "ร่วมกับ stigmata of chronic liver disease → นึกถึง <b>cirrhosis with portal hypertension</b> (ส่ง diagnostic paracentesis: SAAG, cell count, albumin, culture)"
+   ]
+  ]
+ },
+ "SI132|Ro403–404|24": {
+  "c": "A 65-year-old man, a retired bus driver, comes to the emergency department because of dyspnea that has become worse over 2 weeks. He is sitting upright and can speak in short sentences. Blood pressure is 146/88 mmHg, pulse rate 104/min, respiratory rate 26/min and SpO<sub>2</sub> 92% on room air. He is a simulated patient and will answer your questions. The examiner is observing.",
+  "s": [
+   "Take a focused history from this patient to find the cause of his dyspnea.",
+   "What is the diagnosis, including the factor that precipitated this episode?"
+  ]
+ },
+ "SI132|Ro403–404|25": {
+  "c": "A 25-year-old man presents with fever, headache and neck stiffness for 3 days. He has vomited twice but has had no seizure, and he took no antibiotic before coming. Temperature is 38.4°C, pulse rate 92/min and blood pressure 122/76 mmHg. He is fully conscious with no focal neurological deficit. CSF analysis: opening pressure 18 cmH<sub>2</sub>O, clear appearance, WBC 180 cells/mm³ (lymphocytes 90%, neutrophils 10%), protein 65 mg/dL, glucose 62 mg/dL (simultaneous blood glucose 100 mg/dL), Gram stain: no organisms seen.",
+  "s": [
+   "Interpret this patient’s cerebrospinal fluid profile, covering the cells, protein and glucose.",
+   "What is the most likely diagnosis?",
+   "Give at least one other diagnosis that should be considered with this cerebrospinal fluid profile."
+  ]
+ },
+ "SI132|Ro405–406|A1": {
+  "c": "A 30-year-old man presents with fatigue for 4 weeks and petechiae on both legs for 1 week. His gums bleed when he brushes his teeth. He sprays pesticide on his orange farm. Temperature is 37.2°C, pulse rate 100/min and blood pressure 116/70 mmHg. Physical examination shows pallor without jaundice, and the liver, spleen and lymph nodes are not palpable. His peripheral blood smear is shown.",
+  "s": [
+   "Describe the peripheral blood smear, including the red cells, white cells and platelets.",
+   "Give three differential diagnoses for this patient.",
+   "List three investigations that would help to confirm the diagnosis."
+  ],
+  "alt": "Peripheral blood smear: เม็ดเลือดแดงจำนวนน้อยลง ขนาดใกล้เคียงนิวเคลียสของเซลล์เม็ดเลือดขาวตัวเล็ก ซีดตรงกลางราวหนึ่งในสามของเซลล์ รูปร่างกลมใกล้เคียงกัน ไม่เห็นเซลล์ใหญ่สีม่วงอ่อน · เม็ดเลือดขาวเหลือเพียง 1 ตัวต่อหลาย field ส่วนใหญ่เป็นเซลล์ตัวเล็ก นิวเคลียสกลมทึบ ไซโทพลาสซึมน้อย ไม่เห็นเซลล์ใหญ่ที่มี nucleoli · เกล็ดเลือด 0–2 ตัวต่อหัวน้ำมัน"
+ },
+ "SI132|Ro405–406|A2": {
+  "c": "A 58-year-old man comes to the medical outpatient clinic because of chest pain that has come and gone for 2 months. He has no pain now. Blood pressure is 148/86 mmHg, pulse rate 78/min and SpO<sub>2</sub> 98% on room air. He is a simulated patient and will answer your questions. The examiner is observing.",
+  "s": [
+   "Take a focused history from this patient about his chest pain.",
+   [
+    "What is the most likely diagnosis?",
+    2,
+    1,
+    [
+     0
+    ],
+    "<b>Chronic coronary syndrome (CCS) — chronic stable angina</b> (typical angina)"
+   ],
+   [
+    "Give two differential diagnoses for this patient’s chest pain.",
+    2,
+    2,
+    [
+     1
+    ],
+    "Ddx: <b>unstable angina / NSTEMI / STEMI (ACS)</b>, <b>aortic dissection</b>, acute pericarditis, pulmonary embolism, GERD, musculoskeletal chest pain"
+   ]
+  ]
+ }
+}

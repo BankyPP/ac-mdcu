@@ -1,0 +1,182 @@
+{
+ "SI128|Ro409–412|20": {
+  "c": "A 35-year-old woman had fever for 5 days. She took some medicine that she bought at a local shop and then became jaundiced. She has nausea, poor appetite and dark urine, but no pruritus. She does not drink alcohol, and two people in her workplace have recently had a similar illness. She is alert. Temperature is 37.8°C, pulse rate 88/min and blood pressure 114/70 mmHg. The liver is slightly enlarged and tender.<br><b>LFT:</b> total bilirubin 6.8 mg/dL, direct bilirubin 4.9 mg/dL, AST 1,450 U/L, ALT 1,820 U/L, ALP 160 U/L (ref 40–120), albumin 4.0 g/dL",
+  "s": [
+   [
+    "Interpret the liver function tests. What is the diagnosis and the type of jaundice?",
+    1,
+    1,
+    [
+     0
+    ],
+    "<b>Acute hepatitis (hepatocellular jaundice)</b> — AST/ALT สูงมาก (&gt; 10 เท่า, ALT &gt; AST) ร่วมกับ ALP สูงเล็กน้อย (R ratio = (ALT/ULN)/(ALP/ULN) &gt; 5 → hepatocellular)"
+   ],
+   [
+    "What is the most likely cause of this patient’s illness?",
+    1,
+    1,
+    [
+     1
+    ],
+    "สาเหตุที่น่าจะเป็นที่สุด: <b>acute viral hepatitis (A, B, E)</b>"
+   ],
+   [
+    "What other causes should be considered in this patient?",
+    1,
+    1,
+    [
+     2
+    ],
+    "Ddx: <b>drug-induced liver injury</b> (paracetamol, สมุนไพร), ischemic hepatitis · ในบริบทไทยที่มีไข้นำ: leptospirosis, dengue, scrub typhus ก็ทำให้ transaminase/bilirubin สูงได้"
+   ],
+   "What investigations would you send to identify the cause and assess the severity?"
+  ]
+ },
+ "SI128|Ro409–412|21": {
+  "c": "A 71-year-old man with chronic obstructive pulmonary disease is admitted because of increasing breathlessness for 2 days. This morning he has become drowsy but can still tell you his name. Respiratory rate is 28/min, blood pressure is 142/84 mmHg and SpO<sub>2</sub> is 88% on oxygen 2 L/min by nasal cannula. He has no bleeding disorder and takes no anticoagulant. The attending physician asks you to take an arterial blood sample from his wrist for blood gas analysis. A manikin arm and a tray of equipment are provided. The examiner is observing.",
+  "s": [
+   "Demonstrate arterial blood gas sampling on the manikin arm, from preparing the patient until the sample is sent to the laboratory. Explain each step to the examiner as you perform it."
+  ]
+ },
+ "SI128|Ro409–412|22": {
+  "c": "A 33-year-old man comes to the outpatient clinic because of an occasional dry cough for 2 weeks. He works in a furniture factory and has never smoked. He has no underlying disease. Temperature is 36.7°C, pulse rate 74/min and blood pressure 118/76 mmHg. He is a simulated patient and has given consent to be examined. The examiner is observing and will tell you each finding when you examine it correctly.",
+  "s": [
+   "Perform a complete examination of this patient’s respiratory system.",
+   "Report your findings from the respiratory examination to the examiner."
+  ]
+ },
+ "SI128|Ro409–412|23": {
+  "c": "A 22-year-old woman, a university student, comes to the outpatient clinic because of yellow eyes for 3 days. Temperature is 37.4°C, pulse rate 92/min, respiratory rate 16/min and blood pressure 108/66 mmHg. She is a simulated patient and will answer your questions. The examiner is observing.",
+  "s": [
+   "Take a focused history from this patient to find the cause of her yellow eyes.",
+   [
+    "What type of disorder is the most likely cause of her jaundice? Give your reasons from the history.",
+    2,
+    1,
+    [
+     0
+    ],
+    "<b>Chronic hereditary hemolytic anemia with hemolytic crisis triggered by infection</b> · ไม่น่าเป็น G6PD deficiency เพราะไม่มีตัวกระตุ้นจากยา/อาหาร และมีซีดเหลืองเป็น baseline ตั้งแต่เด็ก (G6PD มักเป็นเฉียบพลันเป็นครั้งคราว ระหว่างครั้งปกติ)"
+   ],
+   [
+    "Name two specific diseases that are the most likely causes of this disorder.",
+    2,
+    1,
+    [
+     1
+    ],
+    "<b>thalassemia</b> (เช่น HbH disease, β-thal/HbE) หรือ <b>hereditary spherocytosis</b>"
+   ],
+   [
+    "What investigations would you send to reach a specific diagnosis?",
+    2,
+    1,
+    [
+     [
+      "CBC, reticulocyte, PBS, Hb typing, DAT, osmotic fragility/EMA",
+      [
+       "reticulocyte",
+       "hb typing",
+       "\\bpbs",
+       "osmotic fragility",
+       "\\bema\\b",
+       "\\bdat\\b"
+      ]
+     ]
+    ],
+    "ส่ง: <b>CBC, reticulocyte, PBS</b>, indirect bilirubin, LDH, haptoglobin, <b>Hb typing</b>, DAT, <b>osmotic fragility/EMA binding test</b>, G6PD"
+   ]
+  ]
+ },
+ "SI128|Ro409–412|24": {
+  "c": "A 32-year-old man with HIV infection presents with petechiae and gum bleeding for 5 days. HIV was diagnosed 2 months ago, and he has not started any treatment. He has no fever, headache or weight loss. He is alert, and his vital signs are normal. There are petechiae on both legs, and the liver, spleen and lymph nodes are not enlarged.<br><b>CBC:</b> Hb 13.2 g/dL, Hct 40%, MCV 88 fL, WBC 6,200/µL (N 62%, L 30%, M 6%, E 2%), platelets 12,000/µL<br>The peripheral blood smear is shown.",
+  "s": [
+   "Describe the red cells, white cells and platelets on this peripheral blood smear.",
+   [
+    "What is the most likely diagnosis, including its underlying cause?",
+    2,
+    2,
+    [
+     0,
+     1
+    ],
+    "<b>Secondary immune thrombocytopenia (ITP) associated with HIV infection</b> · ตัด: TTP (schistocyte, hemolysis), DIC, ยา (เช่น co-trimoxazole), hypersplenism, marrow infiltration (opportunistic infection/lymphoma) · ตรวจเพิ่ม: CD4, HIV viral load, anti-HCV, HBsAg, H. pylori"
+   ],
+   [
+    "How would you treat this patient’s condition?",
+    2,
+    1,
+    [
+     2
+    ],
+    "รักษาด้วย <b>antiretroviral therapy (ART)</b> ± <b>steroids/IVIG</b> (เกล็ดเลือดต่ำมากและมีเลือดออก)"
+   ]
+  ]
+ },
+ "SI128|Ro409–412|25": {
+  "c": "A 72-year-old man with a myelodysplastic neoplasm is admitted because of increasing fatigue and dizziness on standing for 1 week. He has no active bleeding. His hemoglobin is 5.8 g/dL. Pulse rate is 98/min and blood pressure is 124/66 mmHg. One unit of packed red cells has been ordered. The order sheet, the consent form, one unit of blood with its attached tag, a blood administration set and gloves are provided on a trolley. The patient has a heparin lock in his left forearm. The examiner is observing and will take any other role that you ask for.",
+  "s": [
+   "Demonstrate how you would check the order and the unit of blood before giving it to this patient. Say aloud every step you check.",
+   "Go to the bedside and demonstrate how you would give the blood to this patient, including what you would tell him and how you would monitor him."
+  ]
+ },
+ "SI128|Ro409–412|26": {
+  "c": "A 45-year-old woman was found to have diabetes mellitus 6 months ago and has been taking metformin. She has come for a follow-up visit and feels well. She has never had a full physical examination since the diagnosis. She is a simulated patient and has given consent to be examined. A weighing scale, a height scale and a tray of examination equipment are provided. The examiner is observing and will tell you each finding when you examine it correctly.",
+  "s": [
+   "Perform a focused physical examination of this patient with diabetes mellitus.",
+   [
+    "Based on your findings, what is the complete diagnosis?",
+    2,
+    1,
+    [
+     0
+    ],
+    "<b>Type 2 diabetes mellitus with obesity</b> (BMI ≥ 25 kg/m² = obesity ตามเกณฑ์เอเชีย; BMI 33.8 = obesity class II) + acanthosis nigricans (insulin resistance)"
+   ],
+   [
+    "Summarise whether this patient has any complications of diabetes, and comment on her blood pressure.",
+    2,
+    1,
+    [
+     1
+    ],
+    "<b>ยังไม่พบ microvascular complication</b> (retinopathy, neuropathy) หรือ PAD · BP ยังไม่ถึงเป้า &lt; 130/80"
+   ]
+  ]
+ },
+ "SI128|Ro409–412|27": {
+  "c": "A 28-year-old man was found to have high blood pressure at a health check (BP 150/96 mmHg on repeated measurements). He has no symptoms, takes no medication and has never had any health problems. He does not drink alcohol or smoke. Neither of his parents has hypertension. His laboratory results are as follows:<br>Fasting plasma glucose 112 mg/dL · HbA1c 6.1% · 2-hour plasma glucose after 75-g OGTT 165 mg/dL",
+  "s": [
+   "Interpret each of this patient’s glucose results and state his glycemic status.",
+   [
+    "What is the overall diagnosis in this patient?",
+    2,
+    1,
+    [
+     0
+    ],
+    "<b>Prediabetes (IFG + IGT + HbA1c 5.7–6.4%) ร่วมกับ hypertension in the young</b> (อายุ &lt; 30–40 ปี) → ต้อง<b>หา secondary hypertension</b>"
+   ],
+   [
+    "Which underlying conditions would you look for in this patient?",
+    2,
+    2,
+    [
+     1,
+     2,
+     3
+    ],
+    "<b>Cushing syndrome</b> และ <b>primary aldosteronism</b> (ทั้งคู่ทำให้ทั้งความดันสูงและน้ำตาลผิดปกติ), pheochromocytoma, renal parenchymal/renovascular disease, OSA, ยา · และประเมิน metabolic syndrome (อ้วนลงพุง ไขมัน)"
+   ],
+   [
+    "What further investigations would you send?",
+    2,
+    1,
+    [
+     4
+    ],
+    "ส่ง: <b>electrolyte (K), creatinine, UA, aldosterone/renin ratio, overnight 1-mg dexamethasone suppression test</b> ถ้ามีลักษณะ Cushing, plasma metanephrines ถ้ามีอาการ, lipid profile"
+   ]
+  ]
+ }
+}
