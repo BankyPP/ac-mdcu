@@ -58,6 +58,7 @@ for tab in ('OSCE','MEQ'):
             L=blk.strip().split('\n');n=int(L[0]);assert n not in EX and n not in DD,(tab,n);EX.add(n);q=B.Q[n];F=q['_f'];nm=dict(i='interp',t='trap',o='opinion',y='why')
             for l in L[1:]:
                 k,t=re.match(r'([A-Z]\d|[a-zA-Z1-4]) ?(.*)',l).groups();t=F(t.strip())
+                if not t or k in 'sv' and not t.strip('| '):continue
                 if k.lower() in nm:
                     m=nm[k.lower()]
                     if k.isupper():q[m]=t
@@ -65,7 +66,7 @@ for tab in ('OSCE','MEQ'):
                     else:q[m]+=' '+t
                 elif k in '1234':
                     c=q['_ord'][int(k)-1];w=q['wrong'][c];p,_,e=t.partition('||');i=w.find(' — ')
-                    if p.strip():assert i>0,(tab,n,k);w=w[:i]+' '+p.strip()+w[i:]
+                    if p.strip():w=w[:i]+' '+p.strip()+w[i:] if i>0 else w+' '+p.strip()
                     q['wrong'][c]=w+(' '+e.strip() if e.strip() else '')
                 elif k in 'sv':
                     Z=q['summary' if k=='s' else 'variants']
