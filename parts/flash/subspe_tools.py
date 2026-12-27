@@ -3,7 +3,7 @@ python3 parts/flash/subspe_tools.py → เขียนบล็อก FLASH.pus
 บรรทัด I: ชื่อหลัก | ชื่ออื่น ; | รูป (r=r04_q, f=fsi_, n=fs2_) | กลุ่ม | ตระกูล (ห้ามเป็นช้อยหลอกกันในข้อถามการใช้) | ใช้ทำอะไร ; | จุดสังเกต
 บรรทัด S: ชื่อการค้า | ชื่อการค้าอื่น | generic | ns | filament | absorb | รูป | ใช้ทำอะไร ;"""
 import json,os,re
-G=['Clamps','Tissue forceps','Scissors · Blade','Retractors','Needle · Staple · Energy','Laparoscopic','Tubes · Drains','Scopes','Wound care','Ostomy care']
+G=['Clamps','Tissue forceps','Scissors · Blade','Retractors','Needle · Staple · Energy','Laparoscopic','Tubes · Drains','Scopes','Wound care','Ostomy care','อื่น ๆ (ไม่มีรูปในไฟล์)']
 I='''
 Mosquito clamp | Halsted mosquito clamp ; Mosquito hemostat | f:mosquito n:mosquito n:mosq4 | 0 | hemo | Clamp small vessels for hemostasis (หนีบหลอดเลือดเล็กเพื่อห้ามเลือด) | เล็กสุดในกลุ่ม
 Crile hemostat | Crile clamp | f:crile | 0 | hemo | Clamp small to medium vessels for hemostasis (หนีบหลอดเลือดเล็ก–กลางเพื่อห้ามเลือด) | ร่องขวางตลอดปาก
@@ -20,7 +20,7 @@ Tooth forceps | Toothed tissue forceps | r:tooth n:tooth f:tissue | 1 | fcp | Gr
 Non-tooth forceps | Non-toothed tissue forceps ; Plain forceps | n:nontooth | 1 | fcp | Handle delicate tissue, e.g. fat, muscle (จับเนื้อบอบบาง เช่น ไขมัน กล้ามเนื้อ) ; Hold cotton and gauze (หยิบสำลีและ gauze) | ปลายทู่ ไม่มีเขี้ยว
 Adson forceps | Adson tissue forceps | r:adson f:adson | 1 | fcp | Handle skin edges in fine work, e.g. face (จับขอบผิวหนังงานละเอียด เช่น ใบหน้า) | ด้ามกว้าง ปลายเรียว
 DeBakey forceps | DeBakey vascular forceps | n:debakey | 1 | fcp | Atraumatically grasp vessels (จับหลอดเลือดโดยไม่ช้ำ) | ปลายยาว ร่องละเอียด = atraumatic
-Needle holder | Needle driver | r:needle n:needleh | 1 | | Hold the needle during suturing, 2/3 back from the tip (จับเข็มตอนเย็บแผล ที่ 2/3 จากปลายเข็ม) | ปากสั้นหนา
+Needle holder | Needle driver | r:needle n:needleh | 4 | | Hold the needle during suturing, 2/3 back from the tip (จับเข็มตอนเย็บแผล ที่ 2/3 จากปลายเข็ม) | ปากสั้นหนา
 Mayo scissors (straight) | Suture scissors | r:mayo n:mayo_s f:mayo | 2 | sci | Cut sutures (ตัดไหม) | ปลายตรง ปากหนา ยาวพอ ๆ กับด้าม
 Mayo scissors (curved) | Curved Mayo scissors | r:mayocv n:mayo_c | 2 | sci | Cut thick, tough tissue, e.g. fascia, tendon, muscle (ตัดเนื้อหนาเหนียว เช่น fascia เอ็น กล้ามเนื้อ) | ปลายโค้ง ปากหนา
 Metzenbaum scissors | Metz | r:metz n:metz f:metzenbaum | 2 | sci | Cut and dissect delicate tissue, e.g. bowel, vessel, adhesion (ตัดและเลาะเนื้อบอบบาง เช่น ลำไส้ หลอดเลือด พังผืด) | ปากบาง สั้นกว่าด้ามมาก
@@ -84,6 +84,25 @@ Ostomy baseplate | Ostomy wafer ; Flange | r:ostbase | 9 | ost | Attach the bag 
 Skin barrier powder | Stoma powder | n:powder n:powder2 | 9 | ost | Absorb moisture on weepy peristomal skin (โรยรอบ stoma ดูดความชื้นที่ผิวแฉะ) |
 Skin barrier paste | Stoma paste | n:paste n:paste2 | 9 | ost | Fill gaps around the stoma to level the skin and prevent leakage (อุดร่องรอบ stoma ให้ผิวเรียบ กันรั่ว) |
 Skin barrier film | No-sting barrier film ; Cavilon | n:film | 9 | ost | Protect peristomal skin from stool and adhesive (เคลือบผิวรอบ stoma กันระคายจากอุจจาระและกาว) |
+Fine long non-toothed forceps | Long smooth forceps | | 1 | fcp | Grasp small, deep, delicate tissue (จับของเล็ก อยู่ลึก และบอบบาง) | ? Tissue forceps ปลายเล็ก ก้านยาว ไม่มีเขี้ยว
+Scalpel handle No. 3, No. 7 | Bard-Parker handle ; Knife handle | | 2 | | Hold blade No. 10, 11 and 15 (ใส่ใบมีดเบอร์ 10, 11, 15) | ? ด้ามโลหะที่ต้องใส่ใบมีดก่อนใช้
+Alexis retractor | Wound protector ; Alexis wound retractor | | 3 | | Protect and retract the wound edge, e.g. open appendectomy (กันขอบแผลปนเปื้อนและถ่างแผล เช่น ผ่าไส้ติ่งแบบเปิด) | ? ห่วงยางสองวงเชื่อมด้วยแผ่นพลาสติกใส
+EGD scope | Esophagogastroduodenoscope ; Gastroscope | | 7 | | Examine esophagus, stomach and duodenum with biopsy, e.g. esophageal cancer (ส่องหลอดอาหาร กระเพาะ duodenum และตัดชิ้นเนื้อ เช่น มะเร็งหลอดอาหาร) | ? กล้องอ่อน ใส่ทางปาก
+Fundoscope | Ophthalmoscope | | 7 | | Look for papilledema in increased ICP (ดูจานประสาทตาบวมเมื่อความดันในกะโหลกสูง) | ? เครื่องมือส่องตาผ่านรูม่านตา
+Needle No. 18 or 21 | Drawing-up needle | | 10 | inj | Draw up local anesthetic (ดูดยาชาเข้า syringe) | ? เข็มใหญ่ หัวสีชมพูหรือสีเขียว ใช้ก่อนเปลี่ยนเป็นเข็มเล็ก
+Needle No. 24 | Injection needle | | 10 | inj | Inject local anesthetic around the wound (ฉีดยาชารอบแผล) | ? เข็มเล็ก หัวสีม่วง
+Fogarty catheter | Embolectomy catheter | | 10 | vas | Remove arterial embolus in acute limb ischemia (ดึงลิ่มเลือดออกจากหลอดเลือดแดงเมื่อขาขาดเลือดเฉียบพลัน) | ? สายสวนปลายมีลูกโป่งเล็ก สอดผ่าน femoral artery
+Angioplasty balloon catheter | Balloon catheter ; PTA balloon | | 10 | vas | Dilate a narrowed artery (ขยายหลอดเลือดแดงที่ตีบ) | ? สายสวนมีลูกโป่งทรงยาว ใช้ร่วมกับ angiography
+Vacuum dressing | Negative pressure wound therapy (NPWT) ; VAC dressing | | 10 | drs | Large open wound after debridement, e.g. necrotizing fasciitis (แผลเปิดใหญ่หลังตัดเนื้อตาย เช่น necrotizing fasciitis) | ? แผ่น foam ปิดด้วยฟิล์มใส ต่อเครื่องดูดความดันลบ
+Moist dressing | Wet dressing | | 10 | drs | Burn wound, barrier against infection and exudate absorption (แผลไหม้ กันเชื้อและซับน้ำเหลือง) | ? ผ้า sterile ชุบน้ำหรือ saline อุณหภูมิห้อง
+Vaseline gauze | Petrolatum gauze | | 10 | drs | Cover omphalocele to prevent heat and fluid loss (คลุม omphalocele กันเสียความร้อนและน้ำ) | ? ผ้า gauze เคลือบไขมัน
+Bowel bag | Sterile intestinal bag | | 10 | | Cover exposed bowel in gastroschisis (คลุมลำไส้ที่ออกมานอกท้องใน gastroschisis) | ? ถุงพลาสติก sterile ใส่ตัวทารกครึ่งล่าง
+Orogastric tube | OG tube | | 10 | | Gastric decompression in newborns, e.g. gastroschisis (ลดแรงดันในกระเพาะของทารก เช่น gastroschisis) | ? สายที่ใส่ทางปากลงกระเพาะ
+Elastic bandage | Compression bandage | | 10 | | Compression for lymphedema (พันกระชับลดแขนขาบวมจาก lymphedema) | ? ผ้ายืดพันจากปลายขึ้นโคน
+Rubber band ligator | Barron ligator ; Hemorrhoid ligator | | 10 | hem | Ligate internal hemorrhoid grade II–III through a proctoscope (รัดยางริดสีดวงภายใน grade II–III ผ่าน proctoscope) | ? อุปกรณ์ปล่อยห่วงยางขนาดเล็ก
+PPH stapler | Circular stapler ; Stapled hemorrhoidopexy | | 10 | hem | Circumferential prolapsed internal hemorrhoid (ริดสีดวงภายในที่ยื่นออกมารอบวง) | ? เครื่องเย็บลวดทรงกลม ใช้ทางทวารหนัก
+Core biopsy needle | Tru-cut needle | | 10 | | Tissue diagnosis of a breast mass (ตัดชิ้นเนื้อจากก้อนเต้านม) | ? เข็มใหญ่ที่ได้ชิ้นเนื้อเป็นแท่ง ต่างจาก FNA
+Plate and screw | Miniplate | | 10 | | Rigid fixation in ORIF of facial fracture (ยึดกระดูกใบหน้าที่หักหลังจัดเข้าที่) | ? แผ่นโลหะยึดกับกระดูก
 '''
 S='''
 Ethilon | Dafilon | Polyamide (nylon) | synthetic | monofilament | non-absorbable | n:nylon r:nylon | Skin closure (เย็บผิวหนัง) ; Secure Redivac drain (ตรึงสาย Redivac) ; Hernia mesh darning (เย็บสานซ่อมไส้เลื่อน)
@@ -98,6 +117,50 @@ Maxon | | Polyglyconate | synthetic | monofilament | absorbable | | Fascial clos
 Polysorb | | Lactomer (glycolide + lactide) | synthetic | multifilament | absorbable | | Internal anastomosis (ต่ออวัยวะภายใน) ; Subcutaneous closure (เย็บชั้นใต้ผิวหนัง)
 Surgipro | | Polypropylene | synthetic | monofilament | non-absorbable | | Vascular anastomosis (ต่อหลอดเลือด) ; Skin closure (เย็บผิวหนัง)
 Monosof | | Polyamide (nylon) | synthetic | monofilament | non-absorbable | | Skin closure (เย็บผิวหนัง)
+'''
+# ใช้อื่น ๆ ที่ไฟล์พูดถึง (โชว์บรรทัด Also ตัวเล็ก ไม่เอาไปถามใน quiz)
+X='''
+Mosquito clamp|Hold fine suture or dressing, straight type (แบบตรงจับไหมหรือผ้าปิดแผล)
+Crile hemostat|Hold suture or dressing, straight type (แบบตรงจับไหมหรือผ้าปิดแผล)
+Arterial clamp|Hold large tissue (จับเนื้อชิ้นใหญ่)
+Right angle clamp|Dissect through a small wound (เลาะผ่านแผลเล็ก)
+Towel clamp|Hold dermis (จับชั้น dermis)
+Allis tissue forceps|Bone (กระดูก)
+Babcock clamp|Gallbladder, vas deferens, fimbriae (ถุงน้ำดี ท่อนำอสุจิ ปลายท่อนำไข่)
+Kocher clamp|Bone, thyroid, vessels, bowel before resection or anastomosis (กระดูก ไทรอยด์ หลอดเลือด และลำไส้ก่อนตัดต่อ)
+Sponge holder|Hold gallbladder, apply gentle pressure, help draping (หนีบถุงน้ำดี กดเบา ๆ ช่วยปูผ้า)
+Tooth forceps|Test numbness after local anesthesia (จิ้มทดสอบว่าชาหรือยัง)
+Non-tooth forceps|Dead tissue (หนีบเนื้อตาย)
+Mayo scissors (curved)|Sheath, aponeurosis, deeper tissue (sheath, aponeurosis และเนื้อที่ลึกลงไป)
+Metzenbaum scissors|Lipoma, heart (ก้อนไขมัน หัวใจ)
+Blade No. 11|Puncture (เจาะ)
+Army-Navy retractor|Expose the skin layer (เปิดชั้นผิวหนัง)
+Richardson retractor|Breast, chest surgery, hepatectomy (ผ่าตัดเต้านม ช่องอก และตับ)
+Deaver retractor|Retract bowel (รั้งลำไส้)
+Malleable retractor|Shield under the wound while suturing bowel (รองใต้แผลตอนเย็บลำไส้)
+Linear stapler|Ligation and anastomosis (เย็บปิดและช่วยต่อลำไส้)
+Hemoclip|Intraoperative hemostasis (ห้ามเลือดระหว่างผ่าตัด)
+Electrocautery|Seal appendiceal stump mucosa, anal wart excision (จี้เยื่อบุตอไส้ติ่ง ตัดจี้หูดทวารหนัก)
+Yankauer suction tube|Some intra-abdominal suction (ดูดในช่องท้องได้บ้าง)
+Prolene mesh|Not for herniorrhaphy (ไม่ใช้ใน herniorrhaphy)
+Nasogastric tube|Medication, contrast, CXR landmark of esophagus (ให้ยา ใส่สารทึบรังสี ระบุตำแหน่งหลอดอาหารใน CXR)
+Chest tube|Tension pneumothorax (ลมรั่วแบบกดเบียด)
+Redivac drain|Amputation (หลังตัดแขนขา)
+Penrose drain|Dense collection (สิ่งคั่งข้น)
+Two-way Foley catheter|Pelvic or prolonged surgery, neurogenic bladder, bedridden, bladder irrigation (ผ่าตัดอุ้งเชิงกรานหรือผ่านาน neurogenic bladder ผู้ป่วยติดเตียง สวนล้าง)
+Double J stent|Kidney stone, urinary diversion (นิ่วในไต เบี่ยงทางเดินปัสสาวะ)
+PICC line|CVP monitoring, venous sampling (วัด CVP เจาะเลือด)
+Proctoscope|Rubber band ligation, anal wart (รัดยางริดสีดวง ดูหูดทวารหนัก)
+Colonoscope|Follow-up of colon cancer (ติดตามมะเร็งลำไส้ใหญ่)
+Ostomy bag|LAR with colostomy (หลัง LAR ที่มี colostomy)
+Ethilon|Tendon repair (เย็บเอ็น)
+Prolene|Sheath and skin closure, vessel ligation (เย็บ sheath ผิวหนัง และผูกหลอดเลือด)
+PDS|Hollow viscus organ (เย็บอวัยวะกลวง)
+Vicryl|Breast, fat, aponeurosis, hernia (เต้านม ไขมัน aponeurosis ไส้เลื่อน) ; Not for tendon (ห้ามใช้เย็บเอ็น)
+Silk|Secure Penrose drain, double ligation of the appendiceal stump, skin (ตรึง Penrose ผูกตอไส้ติ่งสองรอบ เย็บผิวหนัง)
+Chromic catgut|Bowel anastomosis, appendectomy, liver and spleen repair (ต่อลำไส้ ผ่าไส้ติ่ง เย็บตับและม้าม)
+Surgipro|Reapproximate laceration (เย็บขอบแผลฉีกขาด)
+Monosof|Reapproximate laceration (เย็บขอบแผลฉีกขาด)
 '''
 P=dict(r='r04_q',f='fsi_',n='fs2_')
 sp=lambda x:[y.strip() for y in x.split(';') if y.strip()]
@@ -122,6 +185,10 @@ sc.append(dict(n='Retention suture',al=['Tension suture'],k=img('n:retention'),g
 assert len({c['n'] for c in ic})==len(ic)
 for c in ic+sc:
     for u in c['u']:assert re.fullmatch(r'[^ก-๙]+ \([^()]*[ก-๙][^()]*\)',u),(c['n'],u)   # การใช้ = อังกฤษหลัก (ไทย) — ผู้ใช้สั่ง 27 ธ.ค. 2026 19:48
+XX=dict(l.split('|',1) for l in X.strip().split('\n'))
+for c in ic+sc:
+    if c['n'] in XX:c['x']=sp(XX.pop(c['n']));assert all(re.fullmatch(r'[^ก-๙]+ \([^()]*[ก-๙][^()]*\)',u) for u in c['x']),c
+assert not XX,XX
 D=[dict(id='ssinst2',title='Instruments: ชื่อ + ใช้ทำอะไร',inst='mdcu',wards=['subspe'],h1=['Instruments','ชื่อ + ใช้ทำอะไร'],sub=f'เครื่องมือและอุปกรณ์ {len(ic)} ชิ้น · รวมจาก 3 ไฟล์ (R04 OSCE + MEQ (2) · R03 Surgical Tools, Suture · R03 Surgical instruments)',
  ask='ชื่ออะไร (ทุกชื่อ) และใช้ทำอะไร?',front='รูป',back='ชื่อ + ใช้',mlabel='จับคู่รูปกับชื่อ',qz=[dict(f='n',ask='ชิ้นนี้ชื่ออะไร?'),dict(f='u',ask='ชิ้นนี้ใช้ทำอะไร?')],qask='',groups=[dict(name=g,short=g) for g in G],cards=ic),
  dict(id='sssuture',title='Suture materials',inst='mdcu',wards=['subspe'],h1=['Suture','คุณสมบัติ + ใช้ทำอะไร'],sub=f'ไหมเย็บ {len(sc)-1} ชนิด + Retention suture · Trade, generic, natural/synthetic, filament, absorb, ใช้ทำอะไร',

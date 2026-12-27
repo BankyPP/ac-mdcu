@@ -136,6 +136,8 @@ Publish: ไฟล์หน้า = out/index.html ; รูปทุกไฟล
 - ลิงก์ที่พาไปเปิดข้อใน Service round (`openQ`, สรุป High-yield, ผล OSCE) ปิดตัวกรอง Tag เหมือนที่ล้างชุด/สถานะ
 
 ## Flashcard Subspe Sx: เครื่องมือ + ไหม (ผู้ใช้สั่ง 27 ธ.ค. 2026 19:10)
-- 2 ชุดใน Teaching round › Flashcard (เฉพาะ Subspe): `ssinst2` เครื่องมือ 79 ชิ้น (ทุกชื่อ + ใช้ทำอะไร) · `sssuture` ไหม 12 ชนิด + retention suture (trade, generic, natural/synthetic, filament, absorb, ใช้ทำอะไร) · รวม 3 ไฟล์: R04, R03 Surgical Tools Suture, R03 Surgical instruments · ชุดเดิม `sxinst` ไม่เปลี่ยน
+- 2 ชุดใน Teaching round › Flashcard (เฉพาะ Subspe): `ssinst2` เครื่องมือ 98 ชิ้น (79 ชิ้นแรกจากหน้าเครื่องมือ + 19 ชิ้นที่ไฟล์เอ่ยชื่อแต่ไม่มีรูป) (ทุกชื่อ + ใช้ทำอะไร) · `sssuture` ไหม 12 ชนิด + retention suture (trade, generic, natural/synthetic, filament, absorb, ใช้ทำอะไร) · รวม 3 ไฟล์: R04, R03 Surgical Tools Suture, R03 Surgical instruments · ชุดเดิม `sxinst` ไม่เปลี่ยน
 - แก้/เพิ่มการ์ดที่ `parts/flash/subspe_tools.py` แล้วรัน `python3 parts/flash/subspe_tools.py` (ห้ามแก้บล็อกท้าย `site/flash_data.js` ตรง ๆ) · **เพิ่มการ์ดต่อท้ายเท่านั้น** ห้ามแทรก เพราะ "จำได้แล้ว" ผูกกับลำดับ · รูป `img/fs2_*.jpg`
 - การใช้ต้องสั้น ตอบสอบได้จริง 1–4 จุด · เขียน**อังกฤษหลัก (วงเล็บแปลไทย)** ทุกจุด (ผู้ใช้สั่ง 27 ธ.ค. 2026 19:48)
+- **นับ "จำได้" เหมือน Ward staff round แต่ต้องถูกติดกัน 3 ครั้ง** (ผู้ใช้สั่ง 27 ธ.ค. 2026 19:54) ผิดเมื่อไหร่นับใหม่ · "เฉพาะที่ยังจำไม่ได้" = ล่าสุดผิด + ถูก 1–2 ครั้ง + ยังไม่เคยทำ · ใช้กับทุกชุดใน Subspe (`fdNeed` ใน `site/flash.js`) · Gen Sx ยังเป็นกติกาเดิม (ถูกครั้งเดียว)
+- บรรทัด Also บนการ์ด = การใช้อื่นที่ไฟล์พูดถึง (ตัวแปร `X`) ไม่เอาไปถามใน quiz

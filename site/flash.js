@@ -126,7 +126,7 @@ const FD_CSS=`
 .fdr .fd-confirm button{border:1px solid var(--line);background:var(--surface);border-radius:8px;padding:3px 10px;font-size:13px}
 .fdr .fd-confirm button.danger{color:var(--bad);border-color:var(--bad)}
 .fdr .fd-foot{font-size:12px;color:var(--muted);border-top:1px solid var(--line);padding-top:12px}
-.fdr .fd-card.rich{min-height:460px}
+.fdr .fd-card.rich{min-height:480px}
 .fdr .fd-card.rich .face{padding:42px 18px 36px}
 .fdr .fd-card.rich .back{justify-content:flex-start;align-items:stretch;text-align:left;overflow:auto}
 .fdr .fd-pics{display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:center;max-width:100%}
@@ -138,6 +138,11 @@ const FD_CSS=`
 .fdr .fd-bk ul{margin:0;padding-left:1.15em}
 .fdr .fd-bk li{font-size:16px;line-height:1.5;color:var(--ink);font-weight:500}
 .fdr .fd-th{font-size:14px;font-weight:400;color:var(--muted)}
+.fdr .fd-also{font-size:14px;line-height:1.45;margin-top:6px;color:var(--ink)}
+.fdr .fd-also .fd-th{font-size:13px}
+.fdr .fd-stk{font-size:13px;color:var(--muted);margin-top:-6px}
+.fdr .fd-stk b{color:var(--ink);font-weight:600}
+.fdr .face .stk-badge{position:absolute;bottom:14px;left:16px;font-size:12px;color:var(--muted);font-weight:600}
 .fdr .fd-rw{display:grid;grid-template-columns:auto 1fr;gap:4px 14px;font-size:15.5px;color:var(--ink)}
 .fdr .fd-rw span{color:var(--muted);font-size:13.5px;padding-top:1px}
 .fdr .fd-rw b{font-weight:600;overflow-wrap:anywhere}
@@ -156,12 +161,17 @@ function fdPics(c,mh){if(!Array.isArray(c.k))return fdPic(c.k,mh);const L=c.k.fi
   if(L.length===1)return fdPic(L[0],mh,300);
   const h=L.length===2?mh*.66:mh*.45;return `<div class="fd-pics">${L.map(k=>{const v=IMGS[k];return fdPic(k,h,typeof v!=="string"&&v.w/v.h>2.1?278:124);}).join("")}</div>`;}
 const fdPic1=(c,mh)=>!Array.isArray(c.k)?fdPic(c.k,mh):c.k.some(k=>IMGS[k])?fdPic(c.k.find(k=>IMGS[k]),mh,150):`<span style="font-size:12.5px;line-height:1.35">${esc(c.q||"")}</span>`;
+const fdEnTh=x=>{const m=/^(.*?)( \([^()]*[ก-๙][^()]*\))$/.exec(x);return m?esc(m[1])+`<span class="fd-th">${esc(m[2])}</span>`:esc(x);};
 const fdBack=c=>`<div class="fd-bk"><div><div class="drug">${esc(c.n)}</div>${!c.rows&&(c.al||[]).length?`<div class="fd-al">= ${c.al.map(esc).join(" = ")}</div>`:""}</div>
   ${c.rows?`<div class="fd-rw">${c.rows.map(([a,b])=>`<span>${esc(a)}</span><b>${esc(b)}</b>`).join("")}</div>`:""}
-  <div><div class="fd-lb">Use (ใช้ทำอะไร)</div><ul>${(c.u||[]).map(x=>{const m=/^(.*?)( \([^()]*[ก-๙][^()]*\))$/.exec(x);return `<li>${m?esc(m[1])+`<span class="fd-th">${esc(m[2])}</span>`:esc(x)}</li>`;}).join("")}</ul></div>${c.t?`<div class="fd-tip">จุดสังเกต: ${esc(c.t)}</div>`:""}</div>`;
+  <div><div class="fd-lb">Use (ใช้ทำอะไร)</div><ul>${(c.u||[]).map(x=>`<li>${fdEnTh(x)}</li>`).join("")}</ul>${(c.x||[]).length?`<div class="fd-also"><b>Also:</b> ${c.x.map(fdEnTh).join(" · ")}</div>`:""}</div>${c.t?`<div class="fd-tip">จุดสังเกต: ${esc(c.t)}</div>`:""}</div>`;
 let FD=null;
 /* topic picker: always shown first, even with only one deck (standing rule, every site) */
-function fdKnown(D){try{const o=JSON.parse(localStorage.getItem("fdrill-"+D.id+"-v1")||"{}");return Array.isArray(o.known)?o.known.filter(i=>i<D.cards.length).length:0;}catch(e){return 0;}}
+/* "จำได้" counts like Ward staff round: correct answers in a row, a wrong one starts over (user, 27 Dec 2026 19:54) — Subspe needs 3 in a row, other wards keep the old rule (latest answer correct).
+   saved.st = {card index: correct in a row, 0 = latest wrong}; old saves (known list) come in as 1 in a row */
+const fdNeed=()=>ward==="subspe"?3:1;
+function fdSt(o,n){const r={};if(o&&o.st&&typeof o.st==="object")Object.keys(o.st).forEach(i=>{if(+i<n&&Number.isFinite(o.st[i]))r[i]=o.st[i];});else if(o&&Array.isArray(o.known))o.known.forEach(i=>{if(i<n)r[i]=1;});return r;}
+function fdKnown(D){try{const s=fdSt(JSON.parse(localStorage.getItem("fdrill-"+D.id+"-v1")||"{}"),D.cards.length);return Object.keys(s).filter(i=>s[i]>=fdNeed()).length;}catch(e){return 0;}}
 function fdPick(decks){
   $("main").innerHTML=`<div class="fdr"><div class="fd-wrap">
     <a class="fd-back" href="#/${esc(ward)}/teach">← Teaching round</a>
@@ -179,28 +189,30 @@ function rFlash(){
   const D=decks.find(d=>d.id===a[1]);if(!D){go(ward+"/tch/flash");return;}
   const C=D.cards,KEY="fdrill-"+D.id+"-v1",store={load(){try{return JSON.parse(localStorage.getItem(KEY)||"{}");}catch(e){return {};}},save(o){try{localStorage.setItem(KEY,JSON.stringify(o));}catch(e){}}};
   const saved=store.load(),allG=D.groups.map((g,i)=>i);
-  const S={mode:FD&&FD.deck===D.id?FD.mode:"flash",groups:new Set(Array.isArray(saved.groups)?saved.groups:allG),known:new Set(Array.isArray(saved.known)?saved.known:[]),
+  const S={mode:FD&&FD.deck===D.id?FD.mode:"flash",groups:new Set(Array.isArray(saved.groups)?saved.groups:allG),st:fdSt(saved,C.length),
     shuffle:saved.shuffle!==false,onlyUnknown:!!saved.onlyUnknown,best:saved.best||null,flash:null,quiz:null,match:null};
   if(FD&&FD.S&&FD.S.match&&FD.S.match.timer)clearInterval(FD.S.match.timer);
   FD={deck:D.id,S};
-  const persist=()=>store.save({groups:[...S.groups],known:[...S.known],shuffle:S.shuffle,onlyUnknown:S.onlyUnknown,best:S.best});
+  const persist=()=>store.save({groups:[...S.groups],st:S.st,shuffle:S.shuffle,onlyUnknown:S.onlyUnknown,best:S.best});
+  const NEED=fdNeed(),K=i=>(S.st[i]||0)>=NEED,nK=()=>C.reduce((n,c,i)=>n+(K(i)?1:0),0),mark=(i,ok)=>{S.st[i]=ok?(S.st[i]||0)+1:0;};
   const q=s=>document.querySelector(".fdr "+s);
   const sh=a=>{const b=a.slice();for(let i=b.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[b[i],b[j]]=[b[j],b[i]];}return b;};
   const gcol=g=>`var(--g${g%6})`,RICH=!!D.qz,mt=c=>c.md||c.n;
-  const pool=()=>{let ids=C.map((c,i)=>i).filter(i=>S.groups.has(C[i].g));if(S.onlyUnknown)ids=ids.filter(i=>!S.known.has(i));return S.shuffle?sh(ids):ids;};
+  const pool=()=>{let ids=C.map((c,i)=>i).filter(i=>S.groups.has(C[i].g));if(S.onlyUnknown)ids=ids.filter(i=>!K(i));return S.shuffle?sh(ids):ids;};
   $("main").innerHTML=`<div class="fdr"><div class="fd-wrap">
     <a class="fd-back" href="#/${esc(ward)}/tch/flash">← Flashcard</a>
     <div class="fd-head"><div class="fd-brand"><h1>${esc(D.h1[0])} <span class="arrow">→</span> ${esc(D.h1[1])}</h1><p>${esc(D.sub)}</p></div>
       <div class="fd-tally"><span>จำได้ <b id="fdKnown">0</b>/<b id="fdTotal">0</b></span><span class="fd-meter"><i id="fdMeter"></i></span></div></div>
     <div class="fd-tabs" role="tablist"><button type="button" role="tab" data-fmode="flash">Flashcards</button><button type="button" role="tab" data-fmode="quiz">Quiz 4 ตัวเลือก</button><button type="button" role="tab" data-fmode="match">Match</button></div>
     <div class="fd-filters" id="fdFilters"></div>
-    <div class="fd-opts"><label><input type="checkbox" id="fdShuffle"> สลับลำดับ</label><label><input type="checkbox" id="fdUnknown"> เฉพาะที่ยังจำไม่ได้</label><span id="fdReset"></span></div>
+    <div class="fd-opts"><label><input type="checkbox" id="fdShuffle"> สลับลำดับ</label><label><input type="checkbox" id="fdUnknown"> เฉพาะที่ยังจำไม่ได้</label><span id="fdReset"></span></div>${NEED>1?`<div class="fd-stk" id="fdStk"></div>`:""}
     <div class="fd-stage" id="fdStage"></div>
-    <div class="fd-foot">Flashcards: แตะการ์ดหรือกด Space เพื่อพลิก · ← / 1 = ยังจำไม่ได้ · → / 2 = จำได้แล้ว &nbsp;·&nbsp; Quiz: กด 1–4 เลือก, Enter ไปข้อถัดไป · ความคืบหน้าเก็บไว้ในเบราว์เซอร์เครื่องนี้เท่านั้น</div>
+    <div class="fd-foot">Flashcards: แตะการ์ดหรือกด Space เพื่อพลิก · ← / 1 = ยังจำไม่ได้ · → / 2 = จำได้แล้ว &nbsp;·&nbsp; Quiz: กด 1–4 เลือก, Enter ไปข้อถัดไป · ${NEED>1?`ต้องถูกติดกัน ${NEED} ครั้งถึงนับว่าจำได้ (นับรวม Flashcards และ Quiz) ผิดเมื่อไหร่นับใหม่ · `:""}ความคืบหน้าเก็บไว้ในเบราว์เซอร์เครื่องนี้เท่านั้น</div>
   </div></div>`;
   const stage=()=>$("fdStage");
-  function renderTally(){$("fdKnown").textContent=S.known.size;$("fdTotal").textContent=C.length;$("fdMeter").style.width=(S.known.size/C.length*100)+"%";
-    document.querySelectorAll(".fdr .fd-chip").forEach(ch=>{const g=+ch.dataset.g,all=C.filter(c=>c.g===g).length,k=C.reduce((n,c,i)=>n+(c.g===g&&S.known.has(i)?1:0),0);ch.querySelector(".n").textContent=`${k}/${all}`;});}
+  function renderTally(){const kn=nK();$("fdKnown").textContent=kn;$("fdTotal").textContent=C.length;$("fdMeter").style.width=(kn/C.length*100)+"%";
+    document.querySelectorAll(".fdr .fd-chip").forEach(ch=>{const g=+ch.dataset.g,all=C.filter(c=>c.g===g).length,k=C.reduce((n,c,i)=>n+(c.g===g&&K(i)?1:0),0);ch.querySelector(".n").textContent=`${k}/${all}`;});
+    const sk=$("fdStk");if(sk){const n=[0,0,0,0];C.forEach((c,i)=>{if(!S.groups.has(c.g)||K(i))return;const v=S.st[i];n[v===undefined?3:v]++;});sk.innerHTML=`ยังจำไม่ได้: ล่าสุดผิด <b>${n[0]}</b> · ถูก 1 ครั้ง <b>${n[1]}</b> · ถูก 2 ครั้ง <b>${n[2]}</b> · ยังไม่เคยทำ <b>${n[3]}</b>`;}}
   function renderFilters(){const f=$("fdFilters");
     f.innerHTML=D.groups.map((g,i)=>`<button type="button" class="fd-chip" data-g="${i}" style="--c:${gcol(i)}" aria-pressed="${S.groups.has(i)}" title="${esc(g.name)}"><span class="dot"></span>${esc(g.short)} <span class="n"></span></button>`).join("");
     f.querySelectorAll(".fd-chip").forEach(ch=>ch.onclick=()=>{const g=+ch.dataset.g;if(S.groups.has(g)){if(S.groups.size>1)S.groups.delete(g);}else S.groups.add(g);ch.setAttribute("aria-pressed",S.groups.has(g));persist();restart();});}
@@ -221,7 +233,7 @@ function rFlash(){
       <div class="fd-card ${RICH?"rich":""} ${F.flipped?"flipped":""}" id="fdCard" role="button" tabindex="0" aria-label="พลิกการ์ด">
         <div class="face front" style="--c:${gcol(c.g)}"><span class="fd-tag">${esc(D.groups[c.g].short)}</span><span class="side">${esc(D.front)}</span>
           ${fdPics(c,RICH?270:250)}<div class="fd-ask">${esc(D.ask)}</div>
-          ${S.known.has(i)?`<span class="known-badge">✓ เคยจำได้</span>`:""}<span class="fd-hint">แตะเพื่อพลิก</span></div>
+          ${K(i)?`<span class="known-badge">✓ ${NEED>1?`จำได้แล้ว · ถูกติดกัน ${S.st[i]} ครั้ง`:"เคยจำได้"}</span>`:NEED>1&&S.st[i]!==undefined?`<span class="stk-badge">${S.st[i]?`ถูกติดกัน ${S.st[i]}/${NEED}`:"ล่าสุดผิด"}</span>`:""}<span class="fd-hint">แตะเพื่อพลิก</span></div>
         <div class="face back" style="--c:${gcol(c.g)}"><span class="fd-tag">${esc(D.groups[c.g].short)}</span><span class="side">${esc(D.back)}</span>
           ${RICH?fdBack(c):`<div class="drug">${esc(c.n)}</div>`}</div></div>
       <div class="fd-row"><button class="fd-btn again" id="fdAgain" type="button" ${F.flipped?"":"disabled"}><kbd>←</kbd> ยังจำไม่ได้</button>
@@ -231,7 +243,7 @@ function rFlash(){
     $("fdCard").onclick=flip;$("fdCard").onkeydown=e=>{if(e.key==="Enter"){e.preventDefault();flip();}};
     if($("fdFlip"))$("fdFlip").onclick=flip;$("fdAgain").onclick=()=>flashAnswer(false);$("fdKnow").onclick=()=>flashAnswer(true);}
   function flashAnswer(ok){const F=S.flash;if(!F.flipped||!F.queue.length)return;const i=F.queue.shift();
-    if(ok){S.known.add(i);F.done++;}else{S.known.delete(i);F.againSet.add(i);F.queue.push(i);}
+    mark(i,ok);if(ok)F.done++;else{F.againSet.add(i);F.queue.push(i);}
     F.flipped=false;persist();renderTally();renderFlash();}
   /* ---- Quiz ---- */
   function startQuiz(){S.quiz={order:pool(),pos:0,score:0,answered:null,opts:null,missed:[]};}
@@ -262,7 +274,7 @@ function rFlash(){
     st.querySelectorAll(".fd-choice").forEach(b=>b.onclick=()=>quizPick(+b.dataset.k));
     if($("fdQNext")){$("fdQNext").onclick=quizNext;$("fdQNext").focus({preventScroll:true});}}
   function quizPick(k){const Q=S.quiz;if(Q.answered!==null||Q.pos>=Q.order.length)return;const i=Q.order[Q.pos];Q.answered=k;
-    if(Q.opts[k]===Q.right){Q.score++;S.known.add(i);}else{Q.missed.push(i);S.known.delete(i);}persist();renderTally();renderQuiz();}
+    if(Q.opts[k]===Q.right){Q.score++;mark(i,true);}else{Q.missed.push(i);mark(i,false);}persist();renderTally();renderQuiz();}
   function quizNext(){const Q=S.quiz;if(Q.answered===null)return;Q.pos++;Q.answered=null;Q.opts=null;renderQuiz();}
   /* ---- Match ---- */
   function startMatch(){const ids=pool(),picked=[],used=new Set();
@@ -300,7 +312,7 @@ function rFlash(){
   $("fdUnknown").onchange=e=>{S.onlyUnknown=e.target.checked;persist();restart();};
   function resetUI(){const w=$("fdReset");w.innerHTML=`<button class="fd-link" id="fdResetBtn" type="button">ล้างความคืบหน้า</button>`;
     $("fdResetBtn").onclick=()=>{w.innerHTML=`<span class="fd-confirm">ล้างการ์ดที่จำได้ทั้งหมด? <button class="danger" id="fdRYes" type="button">ล้าง</button><button id="fdRNo" type="button">ยกเลิก</button></span>`;
-      $("fdRYes").onclick=()=>{S.known.clear();S.best=null;persist();resetUI();restart();};$("fdRNo").onclick=resetUI;};}
+      $("fdRYes").onclick=()=>{S.st={};S.best=null;persist();resetUI();restart();};$("fdRNo").onclick=resetUI;};}
   resetUI();
   FD.key=e=>{if(!document.querySelector(".fdr")||e.target.matches("input,textarea,[contenteditable='true']"))return;
     if(S.mode==="flash"&&S.flash&&S.flash.queue.length){
