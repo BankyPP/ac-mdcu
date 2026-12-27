@@ -38,3 +38,25 @@
 - 68 RoBx8, 68 RoC52 o: คำตอบเว็บไม่ตรงสมุด (เฉลยระบุไว้แล้ว)
 - 68 RoD37 y/s4 vs o: เริ่ม ULT เมื่อ CKD ≥2 vs ACR 2020 (CKD ≥3)
 - 68 RoD74: อ้าง consensus 2024 แต่ใช้เกณฑ์ DKA เก่า (glucose >250, K <3.3, pH <6.9)
+- 67 RoB4 y: adenosine 6 → 12 → 12 mg vs ตำราที่แปะ 6–18 mg
+- 67 RoB35 t/o: บอกว่าช้อยใน recall ไม่มีคำตอบ แต่ช้อยบนเว็บมี (D)
+- 67 RoB40 o vs y/s4: EGD ใน 12 ชม. ทุก high-risk vs เฉพาะ variceal
+- 67 RoB41 y vs s5: triple therapy 10–14 วัน vs 14 วัน
+- **67 RoB48 v1: "ไข้ ปวดท้อง" แต่ "ไม่มีอาการ" แล้วตอบ MNBA เจาะซ้ำ · ขัดกับ y (MNBA มีอาการให้รักษา)**
+- 67 RoC10 o: เรียก "ช้อยแรก" แต่บนเว็บเป็น E
+- 67 RoC56 o: ไม่แน่ใจว่าโจทย์จริงเขียน A:T กลับด้านไหม (เฉลยระบุไว้แล้ว)
+- 67 RoD25, 67 RoD32: คำตอบเว็บไม่ตรงที่วงในสมุด (เฉลยระบุไว้แล้ว · 32 ความมั่นใจปานกลาง ควรถามอาจารย์)
+- 67 RoD31 s4 vs y: RA/RV diastolic collapse vs RA systolic collapse
+- **67 RoD33 v1: งูเขียวหางไหม้ 20WBCT ไม่แข็งตัว ตอบ "ติดตาม" ขัดกับ y/s3 ที่ให้ antivenom**
+- 66 RoAx1 y: Candida albicans อยู่ในกลุ่ม enterotoxin food poisoning (คัดจากลายมือ)
+- 66 RoAx2: อ้าง consensus 2024 แต่ใช้เกณฑ์ DKA เก่า (pH <6.9, K <3.3)
+- **66 RoAx12 y/v2: เลียบนแผลถลอก = rabies category II แต่ WHO = category III (ต้องให้ RIG) และขัดกับ y เอง**
+- P’Pugun 40 โจทย์: PT 25 แต่ INR 1.0
+- P’Pugun 42 t/y: pretest สูง แต่น่องโต 2 cm ไม่ถึงเกณฑ์ Wells ≥3 cm
+- P’Pugun 88: เกณฑ์ metformin "อายุ <60" แต่สรุปว่าอายุ 30 ไม่เข้าเกณฑ์
+- P’Pugun 101 o: เฉลย 2 ไฟล์ไม่ตรงกัน (เฉลยระบุไว้แล้ว)
+- Prac 6 E/o: IV amiodarone ก็ควรเลี่ยงใน pre-excited AF (มีช้อยที่ควรเลี่ยง 2 ข้อ · เฉลยระบุไว้แล้ว)
+- Prac 11 y: เรียกกฎ CT ใน 6 ชม. ว่า Ottawa SAH rule (คนละกฎ)
+- Prac 12 โจทย์: ยกคิ้วไม่ได้ (peripheral) ขัดกับคีย์ B forehead sparing (เฉลยระบุไว้แล้ว)
+- Prac 21 y: ยังแนะนำ bezlotoxumab (เลิกจำหน่าย ม.ค. 2025)
+- Prac 22: เพิ่ม ampicillin >50 vs ≥50 ปี
