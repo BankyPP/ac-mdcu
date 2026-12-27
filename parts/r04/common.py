@@ -15,4 +15,5 @@ class Bank:
         if img: q['img']=img
         if imgNote: q['imgNote']=imgNote
         if imgFull: q['imgFull']=imgFull
+        q['_ord']=[L[j] for i in range(1,5) for j,o in enumerate(order) if o==i]; q['_f']=f
         s.Q[n]=q

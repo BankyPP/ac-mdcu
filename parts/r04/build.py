@@ -21,12 +21,21 @@ def notes(ps):
     for p in ps:
         t,im,hw=PG[p]; o.append(f'<b>หน้า {p}</b> · ตัวพิมพ์: {t}<br>รูปในหน้า: {im}<br>ลายมือ/ไฮไลต์: {hw}')
     return '<br>'.join(o)
+TG=dict(interp=(130,185),why=(430,600),wrong=(150,235),trap=(145,190),summary=(560,700),opinion=(160,210),variants=(305,365))
 bad=0;tot={}
 for tab in ('OSCE','MEQ'):
     B=Bank(tab)
     for f in sorted(glob.glob(f'{D}/{tab.lower()}_q*.py')):
         src=open(f,encoding='utf-8').read(); exec(compile(src,f,'exec'),{'Q':B})
     if not B.Q: continue
+    # ฉบับเต็มถึงเป้าความยาว ⭐ (ผู้ใช้ล็อก 78 RoB ข้อ 2): deep_<tab>_*.py → DD[n]=dict(interp,why,wrong=[4 ช้อยผิดตามลำดับที่เขียนใน Q],trap,summary,opinion,variants) แทนช่องเดิม · ช่องที่ให้มาไม่รับ FX
+    DD={}
+    for f in sorted(glob.glob(f'{D}/deep_{tab.lower()}_*.py')): exec(compile(open(f,encoding='utf-8').read(),f,'exec'),{'DD':DD})
+    for n,d in DD.items():
+        q=B.Q[n]
+        for k,v in d.items():
+            if k=='wrong': assert len(v)==4,(tab,n); q['wrong']={c:t for c,t in sorted(zip(q['_ord'],[q['_f'](x) for x in v]))}
+            else: q[k]=[q['_f'](x) for x in v] if isinstance(v,list) else q['_f'](v)
     fx=f'{D}/{tab.lower()}_fx.py'   # เติมข้อความให้ช่องที่สั้น: FX[n]={'A'..'E': แทรกก่อน ' — ' · ช่องอื่น: ต่อท้าย · 'v0'/'s0': ต่อท้าย bullet}
     if os.path.exists(fx):
         g={};exec(open(fx,encoding='utf-8').read(),g)
@@ -34,6 +43,7 @@ for tab in ('OSCE','MEQ'):
             if n not in B.Q: continue
             q=B.Q[n]
             for k,t in d.items():
+                if (dict(v='variants',s='summary').get(k[0]) if k[:2] in('s+','v+') or k[1:].isdigit() else 'wrong' if k[0]=='~' else k) in DD.get(n,{}): continue
                 if k[0]=='~':   # '~ต้นข้อความของช้อยผิด' (ห้ามใช้ตัวอักษรช้อย เพราะตำแหน่งสุ่ม) · ปกติแทรกก่อน ' — ' · ลงท้ายคีย์ด้วย > = ต่อท้ายทั้งช้อย
                     end=k[-1]=='>'; hit=[c for c,w in q['wrong'].items() if T(w).startswith(k[1:].rstrip('>'))]; assert len(hit)==1,(tab,n,k,hit); k=hit[0]
                     w=q['wrong'][k];i=-1 if end else w.find(' — ');q['wrong'][k]=J(w[:i],t)+w[i:] if i>0 else J(w,t)
@@ -43,7 +53,7 @@ for tab in ('OSCE','MEQ'):
                 else: q[k]=J(q[k],t)
     QB=[]
     for n in sorted(B.Q):
-        q=SP(esc(B.Q[n]));e=[]
+        fn=B.Q[n].pop('_f',None);q=SP(esc(B.Q[n]));e=[]
         a=q['ans'];Lx=[len(x) for x in q['opts']]
         if len(set(q['opts']))!=5:e.append('opts')
         if Lx[a]>=max(Lx[i] for i in range(5) if i!=a):e.append(f'ช้อยถูกยาวสุด/เท่า {Lx}')
@@ -60,6 +70,11 @@ for tab in ('OSCE','MEQ'):
             if not os.path.exists(f'img/{k}.jpg'):e.append('ไม่มีรูป '+k)
         for p in q['pages']:
             if not os.path.exists(f'img/r04_p{p}.jpg'):e.append(f'ไม่มีรูปหน้า {p}')
+        if n in DD:
+            z={k:(sum(len(T(x)) for x in q[k]) if isinstance(q[k],list) else len(T(q[k]))) for k in TG if k!='wrong'}
+            w=[f'{k} {v} (เป้า {TG[k][0]}–{TG[k][1]})' for k,v in z.items() if not TG[k][0]*.93<=v<=TG[k][1]*1.12]+[f'wrong{c} {len(T(x))}' for c,x in q['wrong'].items() if not 142<=len(T(x))<=240]
+            if w:print(f'  ~ {tab} {n} ห่างเป้า: '+' | '.join(w),flush=True)
+        q.pop('_ord',0);q.pop('_f',0)
         ps=q.pop('pages'); q['notes']=notes(ps); q['kimg']=[f'r04_p{p}' for p in ps]; q['src']=f'{FN} · หน้า {", ".join(map(str,ps))}'; q['_p']=ps
         r=subprocess.run(['node','-e',"const {check}=require('./tools/style_gate.js');console.log(check(JSON.parse(require('fs').readFileSync(0,'utf8')),'unit').map(x=>x.f+': '+x.m).join(' · '))"],input=json.dumps(q),capture_output=True,text=True)
         if r.stdout.strip() or r.returncode:e.append(r.stdout.strip() or r.stderr[-200:])
@@ -70,7 +85,7 @@ for tab in ('OSCE','MEQ'):
     order=[q['n'] for q in sorted(QB,key=lambda q:(q['_p'][0],q.get('_k',0),q['n']))]
     for q in QB:q.pop('_p')
     U=dict(id='R04-'+tab,tab=tab,title=FN,short='R04',topic='OSCE / MEQ',src='ไฟล์ OSCE + MEQ (2) 79 หน้า',slideOrd=order,QB=QB)
-    if not bad:
+    if not bad or "-w" in sys.argv:
         open(f'data_subspe/unit_R04-{tab}.js','w',encoding='utf-8').write(f'/* Unit round แบบเลือกตอบของแท็บ {tab} (tab:"{tab}" = เห็นเฉพาะแท็บนั้น ไม่ขึ้นใน Unit round MCQ) · ผู้ใช้สั่ง 27 ธ.ค. 2026 · แหล่งจริง parts/r04/{tab.lower()}_q*.py → python3 parts/r04/build.py */\nW.UNIT.push('+json.dumps(U,ensure_ascii=False)+');\n')
     d={};[d.__setitem__('ABCDE'[q['ans']],d.get('ABCDE'[q['ans']],0)+1) for q in QB];tot[tab]=(len(QB),d)
 

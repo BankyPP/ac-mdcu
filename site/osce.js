@@ -483,12 +483,28 @@ function osSpcQ(u){const S=osSpcS(),raw=S.B[u];if(!raw)return null;const k="S"+u
 function mornMQWait(){const d=mDay(),W=W_(),nx=(W&&W.MORN||[]).filter(c=>c.day>d).sort((a,b)=>a.day<b.day?-1:1)[0];if(!nx)return "ยังไม่มีเคสใหม่ — รอเติมเคส";
   const [y,m,dd]=nx.day.split("-").map(Number),wd=["วันอาทิตย์","วันจันทร์","วันอังคาร","วันพุธ","วันพฤหัสบดี","วันศุกร์","วันเสาร์"][new Date(y,m-1,dd).getDay()];
   return `รอ${wd} ${dd} ${TH_MO[m-1]} 07:30 ${nx.no?`เริ่มเคสที่ ${nx.no}`:"— เคสถัดไป"}`;}
-function mqXFind(u){if(!u)return null;if(mqIsOS()){if(/^OSU\|/.test(u))return osUnitAll().find(q=>q.uid===u)||null;return osSpcQ(u)||mqMoved(u);}
+function mqXFind(u){if(!u)return null;if(/^U\|/.test(u)){const q=uxTabOf(u)===mqKind()&&W_().byU[u];return q?uxW(q,mqKind()):null;}if(mqIsOS()){if(/^OSU\|/.test(u))return osUnitAll().find(q=>q.uid===u)||null;return osSpcQ(u)||mqMoved(u);}
   if(/^MORN\|/.test(u))return mornMQAll().find(q=>q.uid===u&&q.mday<=mDay())||null;return null;}
-function mqXAll(){if(mqIsOS())return osUnitAll().concat(osSpcS().list.map(osSpcQ).filter(Boolean));return mornMQAll().filter(q=>q.mday<=mDay());}
+function mqXAll(){if(mqIsOS())return uxAll().concat(osUnitAll(),osSpcS().list.map(osSpcQ).filter(Boolean));return uxAll().concat(mornMQAll().filter(q=>q.mday<=mDay()));}
 const mqXAny=()=>mqXAll().length>0;
 /* records in either Phase (Morning sets are shared by both Phases, like Morning MCQ) */
-function xRecs(q,kind){const m=mqInitP(P_(),kind||mqKind());return [m.a1[q.uid],m.a2[q.uid]].filter(Boolean);}
+/* ---- Unit round แบบเลือกตอบของแท็บ MEQ / OSCE (W.UNITX) ใน Ward staff / Advisor / Morning ของแท็บนั้นเอง (ผู้ใช้สั่ง 27 ธ.ค. 2026) ----
+   uxW(q) = ตัวแทนของโจทย์ MCQ ในรายการของ engine MEQ/OSCE (q.uxq = โจทย์จริง) · ผลอ่านจาก P.unit.att (ใช้ร่วมสอง Phase เหมือน Unit MCQ) · แตะแล้วเปิดในหน้าทำ MCQ (uxOpen) ไม่ใช่หน้า mq */
+function uxW(q,K){const k="X"+q.uid;if(!XQ[k]){const Lc=W_().byLec[q.unit]||{},T=[...new Set((K==="OSCE"?(q.xt||[]):[]).concat(q.tags||[]))];
+  XQ[k]=mqNormX({uid:q.uid,uxq:q,set:"Unit round",ro:Lc.short||"",orig:q.id,num:q.id,title:plain(q.stem).slice(0,90),stem:q.stem,img:q.img,sa:1,mst:K==="MEQ"?1:0,topic:(q.xt||[])[0]||"",xt:q.xt||[],n:1e5+q.n,parts:[{subs:[{q:q.stem,tags:T}]}]},K==="OSCE");XQ[k].subs.forEach(s=>{s._st=1;s._xt=q.xt;});}return XQ[k];}
+function uxAll(K){K=K||mqKind();return uxL(ward,K).flatMap(Lc=>Lc.ord||Lc.QB).map(q=>uxW(q,K));}
+const uxRecOf=(q,x)=>{const ok=x[0]===q.uxq.ans;return {t:{},g:{0:ok?2:0},gm:{0:1},c:{},cs:{},ps:1,sd:{0:1},sub:1,at:x[1]||0,ts:x[1]||0};};
+const uxRecs=q=>uAtts(P_(),q.uid).map(x=>uxRecOf(q,x));
+const uxLast=q=>{const a=uAtts(P_(),q.uid);return a.length?uxRecOf(q,a[a.length-1]):undefined;};
+/* rk = staff · advisor · morning · mhday → รอบ MCQ ที่มีเฉพาะข้อ Unit ในรายการนั้น เริ่มที่ข้อที่แตะ */
+function uxOpen(q,rk){const K=mqKind(),v=mqS().v,D=rk==="morning"?(mornDayOf(q.uid,v.mday)||mDay()):rk==="mhday"?v.mhday:"",X=D?osMSet(D,K):null;
+  const Q=(D?(X?X.list.map(mqFindU).filter(Boolean):[]):mqList(rk)).filter(z=>z.uxq);if(!Q.includes(q))Q.unshift(q);const ans={};
+  if(X)Q.forEach(z=>{const a=uAtts(P_(),z.uid).filter(x=>(x[1]||0)>=(X.ts||0));if(a.length)ans[z.uid]=a[a.length-1][0];});
+  if(rk==="morning"&&D)v.mday=D;
+  startSess(rk==="advisor"?"advisor":D?"mornx":"staff",MQ_RN(rk)+" "+K+(D?" · Unit · ชุดวัน "+dayTH(D):" · Unit"),Q.map(z=>z.uid),{tab:K,mqr:rk,day:D||undefined,hp:"all",ans,cur:Q.indexOf(q)});}
+/* ข้อถัดไปของชุด Morning ที่ยังไม่ได้ทำ (ใช้ในหน้าสรุปหลังทำข้อ Unit) */
+function uxMornNext(s){if(s.kind!=="mornx")return null;return mqKindDo(s.tab,()=>{const x=osMSet(s.day,s.tab);return x?x.list.map(mqFindU).filter(Boolean).find(z=>!osMDone(z,x))||null:null;});}
+function xRecs(q,kind){if(q.uxq)return uxRecs(q);const m=mqInitP(P_(),kind||mqKind());return [m.a1[q.uid],m.a2[q.uid]].filter(Boolean);}
 const xDone=(q,kind)=>xRecs(q,kind).some(r=>mqCaseDone(q,r));
 const xTouched=(q,kind)=>xRecs(q,kind).some(r=>q.subs.some(s=>mqSubDone(q,s,r)));
 /* ---- Morning round (MEQ / OSCE) ---- */
@@ -501,11 +517,11 @@ function osMorn(make,K){K=K||mqKind();const m=mqInitP(P_(),K),d=mDay();m.mornH=m
   if(K==="MEQ"){const o=mqInitP(P_(),"OSCE");Object.values(o.mornH||{}).concat(o.morn||[]).forEach(h=>(h.list||[]).forEach(u=>used.add(u)));}   /* ข้อที่เคยออกใน Morning OSCE ก่อนย้ายมา MEQ ไม่ออกซ้ำ */
   /* exactly like Morning MCQ (user 14 Nov 2026): old stations already done first, then old stations not done yet · Unit stations not met yet first, then ones met before ·
      1 AC + 2 Unit, a short side topped up from the other — always 3 a day while the ward still has stations never used in Morning */
-  const fresh=q=>!used.has(q.uid),A=mqL(ward,K).filter(fresh),U=K==="OSCE"?osUnitAll().filter(fresh):[],
+  const fresh=q=>!used.has(q.uid),A=mqL(ward,K).filter(fresh),U=uxAll(K).concat(K==="OSCE"?osUnitAll():[]).filter(fresh),
     ac=shuffle(A.filter(q=>xTouched(q,K))).concat(shuffle(A.filter(q=>!xTouched(q,K)))),un=shuffle(U.filter(q=>!xRecs(q,"OSCE").length)).concat(shuffle(U.filter(q=>xRecs(q,"OSCE").length)));
   let a=ac.slice(0,OS_MORN_AC),u=un.slice(0,OS_MORN_N-OS_MORN_AC);
   if(u.length<OS_MORN_N-OS_MORN_AC)a=ac.slice(0,OS_MORN_N-u.length);else if(a.length<OS_MORN_AC)u=un.slice(0,OS_MORN_N-a.length);
-  const list=shuffle(a.concat(u)).map(q=>q.uid);
+  const list=(u.some(q=>q.uxq)?a.concat(u.filter(q=>!q.uxq),u.filter(q=>q.uxq)):shuffle(a.concat(u))).map(q=>q.uid);   /* ข้อ Unit แบบเลือกตอบอยู่ท้ายติดกัน = ทำต่อเนื่องในหน้า MCQ */
   osMornOut=!list.length&&used.size>0;if(!list.length)return null;
   x=m.morn={day:d,list,ts:now()};save();return x;}
 /* state of the Morning MEQ case / OSCE set of day d for the current ward, whatever tab is open (P.type switched for the lookup only) */
@@ -543,8 +559,8 @@ function mornXStart(type){
    The set draws old stations already done first, so a station's lifetime record cannot say whether it was done this morning:
    done / touched / score = a record submitted (at) or changed (ts) after the set was made (x.ts) · opening a Morning station whose record is older than the set
    starts it fresh (same as "ทำข้อนี้ใหม่" for the whole station, no question asked) so the old answers and key are not shown before answering */
-const osMAll=q=>xRecs(q,"OSCE").concat(xRecs(q,"MEQ"));   /* ข้อที่ย้ายจาก OSCE ไป MEQ มีบันทึกได้ทั้งสองที่ */
-const osMRecs=(q,x)=>osMAll(q).filter(r=>((r.at||r.ts||0)>=((x&&x.ts)||0)));
+const osMAll=q=>q.uxq?uxRecs(q):xRecs(q,"OSCE").concat(xRecs(q,"MEQ"));   /* ข้อที่ย้ายจาก OSCE ไป MEQ มีบันทึกได้ทั้งสองที่ */
+const osMRecs=(q,x)=>{const a=osMAll(q).filter(r=>((r.at||r.ts||0)>=((x&&x.ts)||0)));return q.uxq?a.slice(0,1):a;};   /* MCQ = นับคำตอบแรกของวันนั้น เหมือน Morning MCQ */
 const osMDone=(q,x)=>osMRecs(q,x).some(r=>mqCaseDone(q,r));
 const osMTouched=(q,x)=>osMAll(q).some(r=>(r.ts||0)>=((x&&x.ts)||0)&&q.subs.some(s=>mqSubDone(q,s,r)));
 function osMPct(q,x){const v=osMRecs(q,x).filter(r=>mqCaseDone(q,r)).map(r=>{const s=mqScoreOf(q.subs,r);return s.all&&s.tot?s.got/s.tot:null;}).filter(v=>v!=null);return v.length?Math.max(...v):null;}
@@ -616,7 +632,7 @@ function rMHistX(type){const OS=mSetOn(type),UN=type==="MEQ"?"ข้อ":"สถ
       :(()=>{const c=[r.onT||(isT&&r.dn)?"mgood":"mred"];if(r.onT)c.push("mgold");if(r.onT&&r.p!=null&&r.p>=MX_GOOD)c.push("maura");return c;})();
     const id=(isT?' id="mhToday"':"")+(fx.length?` data-fx="${fx.join(" ")}"`:"")+(fx.includes("maura")?` style="${auraVars(d)}"`:"");const fxc=fx.length?" "+fx.join(" "):"";
     const items=OS?(r.it||[]).map(i=>{const q=i.q,res=i.on?`<span class="mhx ok">✓ ทันวัน · ${pc(i.p)}</span>`:i.lateDone?`<span class="mhx no">ทำภายหลัง</span>`:i.touch?`<span class="mhx no">ทำค้าง</span>`:`<span class="mhx na">ไม่ได้ทำ</span>`;
-        const src=/^OSU\|/.test(q.uid)?`Unit · ${esc(q.ro||"")}`:`AC ${esc(q.set)} ${esc(q.ro||"")} · ข้อ ${esc(mqNum(q))} · ${esc(type==="MEQ"?mqXN(q.topic||""):osTN(q.topic||""))}`;
+        const src=q.uxq?`Unit ${esc(q.ro)} · ${esc(mqNum(q))} (เลือกตอบ)`:/^OSU\|/.test(q.uid)?`Unit · ${esc(q.ro||"")}`:`AC ${esc(q.set)} ${esc(q.ro||"")} · ข้อ ${esc(mqNum(q))} · ${esc(type==="MEQ"?mqXN(q.topic||""):osTN(q.topic||""))}`;
         return `<li><button class="mhopen${mqPkQ(q,0,type)}" type="button" data-mxd="${esc(d)}" data-mxu="${esc(q.uid)}"><span class="mhsrc">${src}</span><span class="mhst">${esc(plain(q.stem||"").slice(0,110))}${plain(q.stem||"").length>110?"…":""}</span>${res}</button></li>`;})
       :(r.q?[(()=>{const q=r.q,res=r.onT?`<span class="mhx ok">✓ ทันวัน · ${pc(r.p)}</span>`:r.dn?`<span class="mhx no">ทำภายหลัง · ${pc(r.p)}</span>`:r.tc?`<span class="mhx no">ทำค้าง</span>`:`<span class="mhx na">ไม่ได้ทำ</span>`;
         return `<li><button class="mhopen${mqPkQ(q,0,type)}" type="button" data-mxd="${esc(d)}" data-mxu="${esc(q.uid)}"><span class="mhsrc">${r.c&&r.c.no?`เคสที่ ${esc(r.c.no)}`:"เคสประจำวัน"} · ${q.parts.length} Part</span><span class="mhst">${esc(plain(q.stem||"").slice(0,110))}${plain(q.stem||"").length>110?"…":""}</span>${res}</button></li>`;})()]:[]);
