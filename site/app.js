@@ -161,8 +161,9 @@ function initWard(w){
 /* user 27 Dec 2026 11:15: the -MEQ and -OSCE chapters of one file are ONE Unit bank shared by both tabs (filter by the MEQ / OSCE tag on the page), numbered U1… in file-page order ·
    q.unit / q.n / q.uid keep the chapter each question was written in, so saved answers and notes stay · inside a chapter its own slideOrd order is kept; same page → stay with the chapter being listed */
 function uxMerge(W){const G={},pg=q=>+((/หน้า\s*(\d+)/.exec(q.src||"")||[])[1]||0);W.UNITX.forEach(Lc=>{const k=String(Lc.id).replace(/-(MEQ|OSCE)$/,"");(G[k]=G[k]||[]).push(Lc);});
-  return Object.keys(G).map(k=>{const S=G[k].map(Lc=>{let m=0;return {i:0,L:Lc.ord.map(q=>({q,p:m=Math.max(m,pg(q))}))};}),o=[];let cur=null;
+  return Object.keys(G).map(k=>{const late=G[k].flatMap(Lc=>Lc.tail?Lc.ord.filter(q=>q.n>Lc.tail):[]),S=G[k].map(Lc=>{let m=0;return {i:0,L:Lc.ord.filter(q=>!(Lc.tail&&q.n>Lc.tail)).map(q=>({q,p:m=Math.max(m,pg(q))}))};}),o=[];let cur=null;
     for(;;){const A=S.filter(x=>x.i<x.L.length);if(!A.length)break;const lo=Math.min(...A.map(x=>x.L[x.i].p));if(!cur||cur.i>=cur.L.length||cur.L[cur.i].p>lo)cur=A.find(x=>x.L[x.i].p===lo);o.push(cur.L[cur.i++].q);}
+    o.push(...late);   /* Lc.tail: questions written later keep the numbers already in use and go last (U251… — user 27 Dec 2026) */
     o.forEach((q,i)=>{q.id="U"+(i+1);q.uxo=i;});const M=Object.assign({},G[k][0],{id:k+"-UX",tab:"MEQ + OSCE",QB:o,ord:o});delete M.slideOrd;W.byLec[M.id]=M;return M;});}
 const uxL=(wid,T)=>T==="MEQ"||T==="OSCE"?(WARDS[wid||ward]||{}).UXM||[]:[];   /* Unit bank shared by the MEQ and OSCE tabs */
 const uxOn=T=>(T==="MEQ"||T==="OSCE")&&uxL(ward,T).length>0;
@@ -1626,7 +1627,7 @@ function nPickWire(id,cb){document.querySelectorAll(`[data-np-${id}]`).forEach(b
 function rUnit(){
   const TB=uxOn((P_()||{}).type)?P_().type:"";st.ux=st.ux||{};const S=TB?(st.ux.ALL=st.ux.ALL||{unitOrd:true}):st;
   const W=W_(),P=P_(),Ls=TB?uxL(ward,TB):W.UNIT;
-  let h=TB?`<h1 class="h2">Unit round · MEQ + OSCE</h1><p class="sub">โจทย์ใหม่แบบเลือกตอบ (MCQ) ชุดเดียวกันทั้งแท็บ MEQ และ OSCE ครอบคลุมทุกเรื่องในไฟล์ · เรียงตามไฟล์ U1, U2, … (เอาติ๊กออก = สุ่ม) · เลือกเฉพาะข้อที่ติดแท็ก MEQ หรือ OSCE แบบข้อ และ Tag ได้ · ใช้ร่วมกันทั้งสอง Phase</p>`
+  let h=TB?`<h1 class="h2">Unit round · MEQ + OSCE</h1><p class="sub">โจทย์ใหม่แบบเลือกตอบ (MCQ) ชุดเดียวกันทั้งแท็บ MEQ และ OSCE ครอบคลุมทุกเรื่องในไฟล์ · U251 เป็นต้นไป = ข้อมีรูปทั้งหมด · เรียงตามไฟล์ U1, U2, … (เอาติ๊กออก = สุ่ม) · เลือกเฉพาะข้อที่ติดแท็ก MEQ หรือ OSCE แบบข้อ และ Tag ได้ · ใช้ร่วมกันทั้งสอง Phase</p>`
     :`<h1 class="h2">Unit round</h1><p class="sub">โจทย์ใหม่แบบ case-based ที่สร้างจาก lecture แต่ละบท ครอบคลุมทุกจุดในสไลด์ เก็บไว้ในคลังแล้ว ทำได้ทั้งในเว็บและใน Claude ไม่ต้องสร้างใหม่ · สุ่มใหม่ทุกครั้งที่เริ่ม (เจอข้อซ้ำได้ ถ้าไม่ติ๊ก "เฉพาะข้อที่ยังไม่เคยทำ") หรือติ๊ก "เรียงข้อตามเรื่องในสไลด์" เพื่อทำทุกข้อตามลำดับ U1, U2, … · ใช้ร่วมกันทั้งสอง Phase</p>`;
   if(!Ls.length){h+=`<div class="card"><h3>ยังไม่มีโจทย์ Unit round ในวอร์ดนี้</h3><span class="rd" style="margin:0">ส่งไฟล์ lecture ให้ Claude แล้วจะสร้างโจทย์ case-based ภาษาอังกฤษให้บทละประมาณ 200 ข้อ ครอบคลุมทุกเรื่องในสไลด์</span></div>`;$("main").innerHTML=h;return;}
   let n=Math.max(1,Math.round(+S.unitN||10));

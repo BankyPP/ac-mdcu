@@ -1,0 +1,99 @@
+@192|59|spot|Burn|burn1|ภาพถ่ายผิวหนังบริเวณไหล่|First-degree burn: ผิวแดงเรียบ ไม่มีตุ่มน้ำ มีรอยสายเสื้อที่ไม่โดนแดด
+q A 60-kg tourist has painful skin over her whole back and both shoulders after a day at the beach, as shown. How should this area be handled when the burn size is calculated for fluid resuscitation?
+a It is not counted, so no formula is needed
+b It is counted at half of its true surface area
+c It is counted fully as 18% of the body surface
+d It is counted only if she is older than 60 years
+e It is doubled, because the pain is severe
+i เจ็บผิวหนังทั้งหลังและไหล่หลัง*ตากแดดทั้งวัน* พร้อมภาพ → ประเมินความลึกจากภาพ แล้วตอบว่า*ต้องนับพื้นที่นี้ใน %TBSA สำหรับคำนวณน้ำหรือไม่*
+y ผิวแดงเรียบ*ไม่มีตุ่มน้ำ*หลังตากแดดคือ *first-degree (superficial) burn* ทำลายแค่ epidermis หลอดเลือดใน dermis ขยายจึงแดงและเจ็บ แต่*ไม่มีพลาสมารั่วออกจำนวนมาก* จึงไม่ทำให้ช็อก · การคำนวณ %TBSA เพื่อให้น้ำ*นับเฉพาะ second-degree ขึ้นไป* · รักษาด้วยประคบเย็น มอยส์เจอไรเซอร์ ยาแก้ปวดกลุ่ม NSAIDs ดื่มน้ำ หายเองใน 3–7 วันโดยลอกและไม่เป็นแผลเป็น ถ้าเกิดตุ่มน้ำภายหลังต้องประเมินใหม่ · ในไฟล์หน้า 59 เขียนว่า *"ผิวสีแดงเหมือนโดนแดดเผา · involve only epidermis layer · ไม่นับ %burn"*
+1 ไม่มีหลักการนับครึ่งเดียว ความลึกแต่ละส่วน*นับเต็มหรือไม่นับเลย* — จะถูกถ้าแผล*กินครึ่งหนึ่งของแผ่นหลัง*จริง โดยเป็น second-degree ซึ่งนับ 9%
+2 18% คือพื้นที่*หลังทั้งหมด*ตาม rule of nines ใช้เมื่อเป็น second-degree ขึ้นไป — จะถูกถ้าทั้งแผ่นหลังมี*ตุ่มน้ำพองหรือผิวขาวซีด*แทนผิวแดงเรียบ
+3 อายุมีผลต่อ*เกณฑ์ส่งต่อและพยากรณ์* ไม่ได้เปลี่ยนวิธีนับพื้นที่ — จะถูกถ้าพิจารณาเรื่อง*ส่งศูนย์ burn* ซึ่งผู้สูงอายุควรส่งแม้แผลไม่กว้างมาก
+4 ความเจ็บบอกว่า*ปลายประสาทยังดี คือแผลตื้น* ไม่ทำให้ต้องนับเพิ่ม — จะถูกถ้าหมายถึง*การให้ยาแก้ปวด* ซึ่งปรับตามความเจ็บ ไม่ใช่การให้น้ำ
+t นับผิวแดงรวมเข้าไปจน %TBSA สูงเกินจริงแล้วให้น้ำมากไป — ทำให้เกิด*fluid creep, ปอดบวมน้ำ และ compartment syndrome* ให้ระบายสีเฉพาะส่วนที่*พองหรือลึกกว่า*
+s นับ %TBSA: *เฉพาะ 2° และ 3°* · 1° ไม่นับ|Rule of nines: หัว 9 · แขนข้างละ 9 · ขาข้างละ 18 · หน้า 18 · หลัง 18 · perineum 1|ฝ่ามือรวมนิ้วของผู้ป่วย = *1%* ใช้กับแผลกระจาย|ให้น้ำเมื่อ *≥ 20% ในผู้ใหญ่ · ≥ 10% ในเด็ก* (ATLS/ABA ใช้เกณฑ์ใกล้กัน)|สูตร: *2–4 mL × kg × %TBSA* ของ LR ครึ่งแรกใน 8 ชม. นับจากเวลาไหม้|ปรับตาม*ปัสสาวะ 0.5 mL/kg/ชม.* ผู้ใหญ่ · 1 mL/kg/ชม. เด็ก|แดดเผามีตุ่มน้ำกว้าง ไข้ ซึม → *ประเมินเป็น 2° และ heat stroke*
+o เห็นด้วยกับคำตอบ {K} *ความมั่นใจสูง* — ไม่มีตุ่มน้ำและมีรอยเสื้อชัดคือแดดเผาธรรมดา · ไฟล์ให้เหตุผลที่ไม่นับว่า*ยังมี keratinocyte ที่ basal layer สร้างใหม่ได้* ซึ่งใช้อธิบายว่าหายไม่เป็นแผลเป็น ส่วนเรื่องน้ำให้เน้นว่า*ไม่มีการรั่วของพลาสมา*
+m *"แดงเฉย ๆ ไม่นับ พองเมื่อไร ค่อยนับ"*
+g ATLS, 10th ed. (2018); American Burn Association Guidelines: Burn Shock Resuscitation (2023)
+v ผู้ใหญ่ 70 kg ไหม้ 2° ทั้งแขนขวาและลำตัวด้านหน้า คิด %TBSA → *9 + 18 = 27%*|เด็ก 4 ปี น้ำร้อนลวกเป็นตุ่มน้ำ 12% ต้องให้น้ำตามสูตรไหม → *ต้องให้* เพราะเด็กเกิน 10%|ผู้ป่วย burn ปัสสาวะ 20 mL/ชม. หนัก 70 kg → *เพิ่มอัตรา LR* เป้าราว 35 mL/ชม.|แดดเผา วันถัดมามีตุ่มน้ำพองที่ไหล่สองข้าง แปลว่า → *กลายเป็น second-degree* ประเมินใหม่
+
+@193|59,60|spot|Burn, Plastic|burnmid|ภาพถ่ายแผลไฟไหม้ที่ต้นแขน|Mid-partial thickness burn: พื้นแผลแดงสลับซีด ผิวหนังชั้นนอกหลุดแล้ว
+q A 29-year-old cook was burned by hot oil this morning. The wound after gentle cleaning is shown. Which simple bedside check best helps to decide how deep it is?
+a Pressing the wound and watching for color return
+b Measuring the length and the width of the wound with a ruler
+c Taking a swab for bacterial culture
+d Counting the white cells in the blood
+e Asking how hot the oil was
+i น้ำมันร้อนลวกเช้านี้ ภาพเป็น*แผลหลังล้างแล้ว* → เห็นว่าเป็น partial thickness แต่ยังไม่รู้ว่าตื้นหรือลึก ถามว่า*ตรวจข้างเตียงวิธีใดบอกความลึกได้ดีที่สุด*
+y แผลที่ผิวชั้นนอกหลุดแล้วเห็นพื้น*แดงสลับซีด*คือ partial-thickness burn ที่ความลึกยังก้ำกึ่ง · *กดแล้วดูสีกลับ (capillary refill)* บอกว่าหลอดเลือดใน dermis ยังดีหรือไม่ *ซีดแล้วแดงกลับเร็ว = superficial* หายใน 2–3 สัปดาห์ ส่วน*กลับช้าหรือไม่ซีดเลย (fixed staining) = deep* หายช้าและมีแผลเป็น มักต้องตัดเนื้อตายและปลูกผิวหนัง · ตรวจร่วมกับความรู้สึกเข็มแตะและความชื้นของแผล แล้ว*ประเมินซ้ำที่ 48–72 ชั่วโมง*เพราะแผลเปลี่ยนได้ · ในไฟล์หน้า 60 เขียนว่า *"superficial type สามารถพัฒนามาเป็น deep type ได้ หากได้รับการรักษาที่ไม่ดี"*
+1 ขนาดบอก *%TBSA และปริมาณน้ำที่ต้องให้* แต่ไม่บอกความลึก — จะถูกถ้ากำลังคำนวณ*Parkland formula* หรือประเมินว่าต้องส่งศูนย์ burn หรือไม่
+2 เพาะเชื้อวันแรกได้แค่*เชื้อประจำผิวหนัง* ไม่เกี่ยวกับความลึก — จะถูกถ้าแผล*เปลี่ยนสี มีกลิ่น หรือไข้*หลังวันที่ 3–5 ซึ่งสงสัย burn wound infection
+3 เม็ดเลือดขาวสูงได้จาก*ความเครียดของร่างกาย*หลังไหม้ทุกความลึก — จะถูกถ้าติดตาม*sepsis* ร่วมกับไข้ ความดัน และผลเพาะเชื้อในวันต่อ ๆ มา
+4 อุณหภูมิและเวลาสัมผัสช่วย*คาดเดา* น้ำมันมักลึกกว่าน้ำ แต่ไม่แทนการดูแผลจริง — จะถูกถ้าใช้*เตือนให้ระวัง*ว่าแผลจากน้ำมันอาจลึกกว่าที่เห็น
+t ตัดสินความลึกจาก*สีแดงอย่างเดียว* — แผลลึกก็แดงได้จาก hemoglobin ที่ค้างในเนื้อ แต่*กดแล้วไม่ซีด* จึงต้องกดทุกครั้งก่อนบอกผู้ป่วยว่าจะหายเองหรือไม่
+s Superficial 2°: *ชมพูชื้น กดซีดแล้วแดงกลับเร็ว เจ็บมาก* หาย 2–3 สัปดาห์|Deep 2°: *แดงเข้มหรือขาวซีด กลับช้าหรือไม่กลับ เจ็บน้อย* หาย > 3 สัปดาห์|3°: *แข็งเหมือนหนัง ไม่ซีด ไม่เจ็บ* ต้องตัดและปลูกผิวหนัง|ความแม่นของการดูด้วยตา ราว *60–75%* · laser Doppler ช่วยได้ในวันที่ 2–5|ไม่หายใน 3 สัปดาห์ → *เสี่ยง hypertrophic scar สูง* ปรึกษาปลูกผิวหนัง|แผลเปลี่ยนลึกขึ้นได้จาก *ติดเชื้อ แห้ง บวม และช็อก* จึงต้องคุมให้ดีใน 72 ชม.|ปฐมพยาบาล: *น้ำไหล 20 นาที* ถอดแหวน ห้ามน้ำแข็ง ห้ามยาสีฟัน
+o เห็นด้วยกับคำตอบ {K} *ความมั่นใจสูง* — capillary refill เป็นการตรวจที่เร็วและบอกหลอดเลือดใน dermis ได้ตรงที่สุด · ในไฟล์ภาพนี้กำกับว่า *4-C Mid-partial thickness burn* คืออยู่ตรงกลางระหว่างตื้นกับลึก จึงเป็นภาพที่*ต้องตรวจเพิ่ม*ก่อนตอบ
+m *"กดแล้วซีดแล้วแดง = ยังดี · กดแล้วนิ่ง = ลึก"*
+g ISBI Practice Guidelines for Burn Care (2016, 2018); Sabiston Textbook of Surgery, 21st ed. (2022)
+v แผลน้ำร้อนลวก แดงเข้ม กดแล้วสีไม่เปลี่ยน เจ็บน้อย → *deep partial thickness* นัดประเมินปลูกผิวหนัง|แผลไหม้รอบแขนทั้งวง แข็ง ปลายมือซีดเย็น ชีพจรหาย → *escharotomy* ทันที|แผลวันแรกตื้น วันที่ 3 พื้นแผลซีดและมีกลิ่น → *burn wound conversion จากติดเชื้อ*|แผลลวกไม่หายใน 4 สัปดาห์ที่ข้อศอก ควรทำ → *ตัดเนื้อตายและปลูกผิวหนัง* กันข้อติด
+
+@194|62,38|spot|Hernia|hernia|ภาพถ่ายระหว่างผ่าตัดซ่อมไส้เลื่อนที่ขาหนีบ|Open inguinal hernia repair: เปิดเห็น spermatic cord และผนังหลังของ inguinal canal
+q During the open groin operation shown, a thin nerve is found on the surface of the spermatic cord and is cut by accident. Where will the patient most likely notice numbness?
+a The upper inner thigh and the base of the scrotum
+b The whole lateral thigh down to the level of the knee
+c The skin around the umbilicus
+d The sole of the foot
+e The buttock and the back of the thigh
+i ผ่าตัดซ่อมไส้เลื่อนตามภาพ พบ*เส้นประสาทเล็กบนผิวของ spermatic cord* แล้วถูกตัด → เส้นไหนวิ่งบน cord และ*เลี้ยงผิวหนังบริเวณใด*
+y เส้นที่วิ่งบนผิวด้านหน้าของ cord แล้วออกทาง external ring คือ *ilioinguinal nerve (L1)* เลี้ยงผิวหนัง*ต้นขาด้านในส่วนบน โคนองคชาต และด้านหน้าของถุงอัณฑะ* ถูกตัดแล้วชา ถ้าถูกเย็บหรือติด mesh จะ*ปวดแสบเรื้อรัง* · เส้นที่ต้องระวังในการผ่าแบบเปิดมีสามเส้นคือ *iliohypogastric, ilioinguinal, genital branch ของ genitofemoral* ควรมองหาให้ครบ (pragmatic neurectomy ถ้าเกะกะหรือบาดเจ็บ) · ในไฟล์หน้า 62 ภาพนี้มาคู่กับคำสั่งหลังผ่าว่า *"Observe scrotal hematoma, wound hematoma"*
+1 ต้นขาด้านนอกเลี้ยงโดย*lateral femoral cutaneous nerve* ซึ่งอยู่ชิด ASIS ไม่ได้อยู่บน cord — จะถูกถ้า*ผ่าตัดผ่านกล้อง*แล้วยิง tack ใต้ iliopubic tract ด้านข้าง
+2 รอบสะดือเลี้ยงโดย*T10* อยู่สูงกว่าแผลขาหนีบมาก — จะถูกถ้าเป็นอาการของ*ไส้ติ่งอักเสบระยะแรก* ที่ปวดร้าวไปสะดือ หรืองูสวัดระดับ T10
+3 ฝ่าเท้าเลี้ยงโดย*tibial nerve (S1)* จาก sciatic ไม่ผ่านขาหนีบ — จะถูกถ้าเป็น*tarsal tunnel syndrome* หรือเบาหวานลงปลายประสาทที่ชาสองข้าง
+4 ก้นและต้นขาด้านหลังเลี้ยงโดย*posterior femoral cutaneous nerve (S1–S3)* — จะถูกถ้าบาดเจ็บจาก*ฉีดยาที่สะโพก*ผิดตำแหน่ง หรือผ่าตัดข้อสะโพกทางด้านหลัง
+t สลับ ilioinguinal กับ iliohypogastric — *iliohypogastric ชาเหนือหัวหน่าว* ส่วน*ilioinguinal ชาต้นขาด้านในและถุงอัณฑะ* ส่วน genital branch ทำให้*cremasteric reflex หาย*
+s *Ilioinguinal (L1)*: บน cord → ต้นขาด้านในบน โคนองคชาต ถุงอัณฑะด้านหน้า|*Iliohypogastric (T12–L1)*: เหนือ cord → ผิวหนังเหนือหัวหน่าว|*Genital branch (L1–2)*: ใน/หลัง cord → cremaster และถุงอัณฑะ|ผ่านกล้อง: ระวัง *triangle of doom* (external iliac) และ *triangle of pain* (เส้นประสาทด้านข้าง)|ปวดเรื้อรังเกิน 3 เดือนพบราว *10%* · รักษายา ฉีดยาชา แล้วจึงผ่าตัดเส้นประสาท|แทรกซ้อนอื่น: *seroma · hematoma ถุงอัณฑะ · ปัสสาวะคั่ง · ischemic orchitis*|มาตรฐานผู้ใหญ่: *mesh repair (Lichtenstein หรือผ่านกล้อง)* · ติดเชื้อหรือเนื้อตายพิจารณาเย็บเนื้อ
+o เห็นด้วยกับคำตอบ {K} *ความมั่นใจสูง* — เส้นที่อยู่บน cord แบบเห็นชัดคือ ilioinguinal · ไฟล์ใช้ภาพนี้ถาม*คำสั่งหลังผ่า* ไม่ได้ถามเส้นประสาท จึงควรเตรียมทั้งสองแบบ คำสั่งในไฟล์รวมถึง*ตามถ้าไม่ปัสสาวะใน 6–8 ชั่วโมง*
+m *"IH เหนือหัวหน่าว · II ต้นขาในกับถุง · GF ทำ cremaster"*
+g HerniaSurge International Guidelines for Groin Hernia Management (2018, update 2023)
+v หลังผ่าไส้เลื่อน 7 ชม. ปัสสาวะไม่ออก ท้องน้อยโป่ง → *สวนปัสสาวะ* จากภาวะปัสสาวะคั่ง|หลังผ่า 3 วัน อัณฑะบวมแข็งเจ็บ ไม่มีไข้ → *ischemic orchitis* จากหลอดเลือดดำใน cord|หลังผ่าผ่านกล้อง ปวดแสบต้นขาด้านนอก → *lateral femoral cutaneous nerve* ถูก tack|ถุงแตกออกมาทางด้านในต่อ inferior epigastric → *direct hernia* ผ่าน transversalis fascia
+
+@195|67,66|img|Pediatric surgery, Small bowel|duod|ภาพ plain film ช่องท้องของทารก|Plain film: กระเพาะและ duodenum ส่วนต้นโป่ง มีลมปลายทางน้อย พบได้ใน midgut volvulus
+q A 6-day-old boy who was well suddenly begins to vomit green fluid. He is alert, and his blood pressure and abdomen are normal. The plain film is shown. Which investigation should be done urgently?
+a An upper GI contrast series
+b A repeat plain film in 24 hours
+c A water-soluble contrast enema only
+d Rectal suction biopsy
+e Esophageal manometry
+i ทารกอายุ 6 วันที่*เคยปกติ* อยู่ ๆ *อาเจียนสีเขียว* แต่ยังสัญญาณชีพดี พร้อม plain film → โรคที่ห้ามพลาดคืออะไร และ*ต้องยืนยันด้วยการตรวจใดโดยด่วน*
+y ทารกอาเจียนเป็นน้ำดีถือเป็น *malrotation with midgut volvulus จนกว่าจะพิสูจน์ว่าไม่ใช่* เพราะลำไส้ทั้งท่อน*ขาดเลือดได้ใน 6 ชั่วโมง* · plain film อาจเห็นกระเพาะโป่งและลมปลายทางน้อยหรือปกติก็ได้ จึงตัดโรคไม่ได้ · คนที่ยังคงที่ให้ทำ *upper GI contrast series* ทันที ดู*ตำแหน่ง ligament of Treitz* ผิดที่ (ไม่ข้ามไปซ้ายของกระดูกสันหลัง) และภาพ*corkscrew* · ultrasound เห็น whirlpool sign ช่วยได้ · ถ้าท้องแข็งหรือช็อก*เข้าห้องผ่าตัดเลย* · ในไฟล์หน้า 66 เขียนว่า *"sudden bilous vomiting · corkscrew appearance · Tx: Ladd's procedure"*
+1 การรอ 24 ชั่วโมงทำให้ลำไส้*ตายทั้งท่อน* จนเกิด short bowel หรือเสียชีวิต — จะถูกถ้าเป็นทารก*สำรอกนมสีขาวปริมาณน้อย* น้ำหนักขึ้นดีและตรวจร่างกายปกติ
+2 สวนแป้งดูได้แค่*ตำแหน่ง cecum* ซึ่งในทารกปกติก็อาจอยู่สูงได้ จึงไม่ใช่ตัวแรก — จะถูกถ้า*ไม่ถ่ายขี้เทาใน 24–48 ชั่วโมง* ท้องอืดมาก สงสัย Hirschsprung หรือ meconium ileus
+3 Rectal biopsy ยืนยัน*Hirschsprung disease* ซึ่งมาด้วยท้องอืดและถ่ายขี้เทาช้า — จะถูกถ้า*สวนแป้งเห็น transition zone* แล้วต้องการยืนยันว่าไม่มี ganglion cell
+4 Manometry ใช้ดู*การบีบของหลอดอาหาร* ในผู้ใหญ่ที่กลืนลำบาก — จะถูกถ้าสงสัย*achalasia* ที่ส่องกล้องแล้วไม่มีก้อนอุด
+t เห็นเด็กยังดูดีแล้วคิดว่ารอได้ — volvulus ระยะแรก*ท้องนิ่มและสัญญาณชีพปกติ* อาเจียน*สีเขียวในทารกคือฉุกเฉินเสมอ* แม้ film จะดูไม่รุนแรง
+s อาเจียนเขียวในทารก: *volvulus จนกว่าจะพิสูจน์ว่าไม่ใช่* → upper GI ด่วน|ปกติ Treitz อยู่*ซ้ายของกระดูกสันหลัง ระดับ pylorus* · ผิดที่ = malrotation|ภาพ: *corkscrew (UGI) · whirlpool (US)* · SMV อยู่ซ้ายของ SMA|Double bubble ไม่มีลมปลาย → *duodenal atresia* มักพบตั้งแต่วันแรก|อาเจียนพุ่งไม่มีน้ำดี อายุ 3–6 สัปดาห์ → *pyloric stenosis* ทำ ultrasound|Ladd's: *คลายหมุนทวนเข็ม · ตัด Ladd band · ขยาย mesentery · ตัดไส้ติ่ง*|เตรียม: *NPO, OG tube, น้ำเกลือ 10–20 mL/kg, ยาปฏิชีวนะ* พร้อมโทรหาศัลยแพทย์เด็ก
+o เห็นด้วยกับคำตอบ {K} *ความมั่นใจสูง* — ยังคงที่จึงมีเวลาทำ UGI แต่ต้องทำทันที · ในไฟล์ plain film นี้อยู่ใต้หัวข้อ midgut volvulus ต่อจากภาพ corkscrew จึงเป็นการเตือนว่า*film ธรรมดาอาจไม่จำเพาะ* ต้องฉีดแป้งยืนยัน
+m *"เด็กอ้วกเขียว = UGI เดี๋ยวนี้"*
+g Holcomb and Ashcraft's Pediatric Surgery, 7th ed. (2020); ACR Appropriateness Criteria: Vomiting in Infants (2020)
+v ทารกอาเจียนเขียว ท้องแข็ง ซีด ความดันต่ำ ถ่ายเป็นเลือด → *ผ่าตัดทันที* ไม่ต้องรอ UGI|อายุ 4 สัปดาห์ อาเจียนพุ่งไม่มีน้ำดี หิวตลอด → *pyloric stenosis* ultrasound และแก้ Cl ต่ำก่อน|แรกเกิดอาเจียนเขียว film double bubble ไม่มีลมปลาย หน้าตา Down → *duodenal atresia*|ผ่าพบลำไส้ดำทั้งท่อน คลายแล้วยังไม่แน่ใจ → *ปิดชั่วคราว second look 24–48 ชม.*
+
+@196|68,67|img|Colorectal, Acute abdomen|sigvol2|ภาพ plain film ช่องท้อง|Sigmoid volvulus: ลำไส้ใหญ่โป่งมากเป็นรูปเมล็ดกาแฟจากอุ้งเชิงกราน
+q A 71-year-old man's abdomen is shown. The affected bowel was successfully decompressed with an endoscope yesterday, and the mucosa looked healthy. He is fit for surgery. What should be offered next?
+a Sigmoid resection during this admission
+b Discharge with laxatives and no further plan
+c Repeat endoscopic decompression every month
+d Total proctocolectomy with ileostomy
+e Lifelong metronidazole
+i *คลายลำไส้ที่บิดด้วยกล้องสำเร็จแล้ว* เยื่อบุดี และ*แข็งแรงพอผ่าตัด* ให้ดูภาพก่อนรักษา → อ่านว่าเป็นลำไส้ส่วนใด แล้วตอบ*แผนหลังพ้นภาวะฉุกเฉิน*
+y ภาพเป็นลำไส้ใหญ่โป่งมาก*รูปเมล็ดกาแฟ ฐานอยู่ในอุ้งเชิงกราน*คือ *sigmoid volvulus* การส่องกล้องคลายได้ผลราว 60–95% แต่*สาเหตุคือ sigmoid ยาวและ mesentery ฐานแคบยังอยู่* จึงเป็นซ้ำได้ราว *40–70%* และครั้งต่อไปอาจเนื้อตาย · คนที่ผ่าได้ควร*ตัด sigmoid ในการนอนโรงพยาบาลครั้งเดียวกัน* หลังเตรียมลำไส้ มักต่อลำไส้ได้เลย · คาสาย rectal tube 1–3 วันระหว่างรอ · ในไฟล์หน้า 67 เขียนว่า *"sigmoidoscope (ทำก่อนมี alarm sign) → พิจารณาทำ sigmoidectomy"*
+1 ยาระบายช่วยท้องผูกแต่*ไม่แก้กายวิภาคที่บิดง่าย* จึงเป็นซ้ำสูง — จะถูกถ้าเป็น*ผู้ป่วยติดเตียงที่เสี่ยงผ่าตัดมากและครอบครัวเลือกไม่ผ่า* แต่ต้องมีแผนกลับมาเมื่อท้องอืด
+2 การส่องคลายซ้ำตามกำหนด*ไม่ได้ป้องกันการบิด* และเสี่ยงทะลุทุกครั้ง — จะถูกถ้า*บิดซ้ำจริงแล้ว*และยังไม่มีเนื้อตาย จึงส่องคลายเพื่อพาไปผ่าตัด
+3 ตัดลำไส้ใหญ่ทั้งหมด*มากเกินจำเป็น* เพราะโรคอยู่ที่ sigmoid — จะถูกถ้าเป็น*familial adenomatous polyposis* หรือ ulcerative colitis ที่มี dysplasia
+4 ยาปฏิชีวนะ*ไม่เปลี่ยนกลไกการบิด* และใช้ตลอดชีวิตมีพิษต่อเส้นประสาท — จะถูกถ้าเป็นช่วงสั้น ๆ*ก่อนและหลังผ่าตัด* หรือเมื่อมี ischemia
+t คลายได้แล้วคิดว่าหาย — การส่องกล้องเป็นแค่*การซื้อเวลา* ให้วางแผนตัด sigmoid ก่อนกลับบ้าน และถ้าเห็น*เยื่อบุดำหรือท้องแข็ง*ต้องผ่าทันที ไม่ใช่ส่องต่อ
+s Coffee bean: *ฐานที่อุ้งเชิงกราน ปลายชี้ขึ้นขวาบน* ไม่มี haustra → sigmoid|Cecal volvulus: *โป่งไปซ้ายบน ยังมี haustra* → ผ่าตัด right hemicolectomy ไม่ส่องคลาย|เสี่ยง: *สูงอายุ ท้องผูกเรื้อรัง ติดเตียง ยาจิตเวช* กากใยสูงในบางประเทศ|ไม่มีสัญญาณอันตราย: *NPO NG IV Foley → flexible sigmoidoscopy + rectal tube*|มี peritonitis ไข้ ช็อก เยื่อบุดำ: *ผ่าทันที · Hartmann's* ถ้าไม่ปลอดภัยที่จะต่อ|หลังคลายสำเร็จ: *sigmoidectomy ภายในการนอนครั้งเดียวกัน* ลดซ้ำเหลือน้อยมาก|ยืนยันเมื่อ film ไม่ชัด: *CT เห็น whirl sign* และดูการขาดเลือดของผนังได้ด้วย
+o เห็นด้วยกับคำตอบ {K} *ความมั่นใจสูง* — ASCRS แนะนำตัดหลังคลายสำเร็จในคนที่ผ่าได้ · ไฟล์เขียนว่า*พิจารณา* sigmoidectomy ให้ตอบเต็มว่า*sigmoidoscopic detorsion แล้วตามด้วย sigmoidectomy* จะครบทั้งระยะฉุกเฉินและระยะยาว
+m *"ส่องคลายวันนี้ ตัดก่อนกลับบ้าน"*
+g ASCRS Clinical Practice Guidelines: Colonic Volvulus and Acute Colonic Pseudo-Obstruction (2021)
+v ส่องกล้องพบเยื่อบุดำ ท้องแข็ง ไข้ → *emergency laparotomy + Hartmann's* ไม่คลายต่อ|ลำไส้โป่งไปซ้ายบน ยังเห็น haustra ลำไส้เล็กโป่งด้วย → *cecal volvulus* ทำ right hemicolectomy|ลำไส้ใหญ่โป่งทั้งหมดหลังผ่าสะโพก CT ไม่มีจุดอุดตัน → *Ogilvie syndrome* แก้เกลือแร่ แล้ว neostigmine|ภาพ CT หมุนเป็นวงของ mesentery เรียกว่า → *whirl sign* บอกว่าลำไส้บิดขั้ว

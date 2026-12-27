@@ -112,6 +112,7 @@ for tab in ('OSCE','MEQ'):
     order=[q['n'] for q in sorted(QB,key=lambda q:(q['_p'][0],q.get('_k',0),q['n']))]
     for q in QB:q.pop('_p')
     U=dict(id='R04-'+tab,tab=tab,title=FN,short='R04',topic='OSCE / MEQ',src='ไฟล์ OSCE + MEQ (2) 79 หน้า',slideOrd=order,QB=QB)
+    if tab=='MEQ':U['tail']=150   # ข้อ 151+ = ชุดข้อมีรูปที่เพิ่มทีหลัง → ต่อท้ายเป็น U251… (ผู้ใช้สั่ง 27 ธ.ค. 2026 17:54) ไม่แทรกกลางลำดับเดิม
     if not bad or "-w" in sys.argv:
         open(f'data_subspe/unit_R04-{tab}.js','w',encoding='utf-8').write(f'/* Unit round แบบเลือกตอบของแท็บ {tab} (tab:"{tab}" = เห็นเฉพาะแท็บนั้น ไม่ขึ้นใน Unit round MCQ) · ผู้ใช้สั่ง 27 ธ.ค. 2026 · แหล่งจริง parts/r04/{tab.lower()}_q*.py → python3 parts/r04/build.py */\nW.UNIT.push('+json.dumps(U,ensure_ascii=False)+');\n')
     d={};[d.__setitem__('ABCDE'[q['ans']],d.get('ABCDE'[q['ans']],0)+1) for q in QB];tot[tab]=(len(QB),d)

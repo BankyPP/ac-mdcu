@@ -1,6 +1,6 @@
 # R04 OSCE + MEQ (2) — ครบแล้ว 27 ธ.ค. 2026
 - Resource R04 (แท็บ MEQ + OSCE) · Round I/O 16 หน้า: `io_1–io_5.py` → `python3 parts/r04/build_io.py` → `data_subspe/io.js`
-- Unit OSCE 100 ข้อ (`osce_q01–q09.py`) · Unit MEQ 150 ข้อ (`meq_q01–q12.py`) → `python3 parts/r04/build.py` → `data_subspe/unit_R04-{OSCE,MEQ}.js`
+- Unit OSCE 100 ข้อ (`osce_q01–q09.py`) · Unit MEQ 200 ข้อ (`meq_q01–q12.py` = 1–150 · `meq_q13.py` + `pic_*.txt` = 151–200 ข้อมีรูปทั้งหมด) → `python3 parts/r04/build.py` → `data_subspe/unit_R04-{OSCE,MEQ}.js`
 - เติมช่องที่สั้น: `osce_fx.py`, `meq_fx.py` (คีย์อธิบายใน build.py) → ตรวจทุกครั้งด้วย `python3 parts/r04/fxview.py MEQ|OSCE [จากข้อ]`
 - `-j` ใน build.py = พิมพ์จุดที่ต่อข้อความติดกัน · `-v` = ความยาวรวมต่อข้อ
 - ส่งขึ้นเว็บ: `bash parts/r04/ship.sh "ข้อความ"` (ตรวจ → commit → rebase → build → push ราว 4 นาที)
@@ -10,3 +10,7 @@
 - `ext_<tab>_*.txt` = ข้อความเติมต่อจากต้นฉบับ `<tab>_q*.py` (แก้เฉลยให้แก้ที่ ext ก่อน) · `deep_*.py` = เขียนแทนทั้งช่อง · รูปแบบบรรทัดอยู่ในหัว build.py
 - `python3 parts/r04/build.py` เตือนช่องที่สั้นกว่าเป้า (interp 130 · why 430 · wrong 150 · trap 145 · summary 560 · opinion 160 · variants 305)
 - อ่านทวนครบ 250 ข้อแล้ว · กติกาตอนเติม: ห้ามอ้างสิ่งที่โจทย์ไม่ได้บอก ให้เขียนว่า "โจทย์ไม่ได้บอกว่า…"
+
+## ข้อมีรูป U251–U300 (ผู้ใช้สั่ง 27 ธ.ค. 2026 17:54)
+- MEQ 151–200 = ต่อท้ายเป็น U251–U300 (`tail:150` ใน unit file → `uxMerge` ไม่แทรกกลางลำดับเดิม) · เนื้อหาใน `pic_01–08.txt` (รูปแบบอยู่ในหัว `meq_q13.py`, `*คำ*` = ตัวหนา) · เติมความยาวใน `ext_meq_07.txt` (`1 ||ข้อความ` = ต่อท้ายหลัง "จะถูกถ้า…" · ไม่มี || = แทรกก่อน)
+- รูปที่ยังไม่ได้ใช้เป็นโจทย์: subdural empyema (หน้า 78 เล็กประมาณ 100 px และมีป้ายเฉลยทับ) · SBO ชุดที่ 2 (หน้า 65 มีลูกศรชี้) · รูปแผลไฟไหม้ในเด็ก (หน้า 59) · Waters position (หน้า 76) · แผนภาพ facial nerve / parotid duct (หน้า 47) · colonoscopy (หน้า 53) · mammogram CC/MLO ที่มีลายมือ (หน้า 74)
