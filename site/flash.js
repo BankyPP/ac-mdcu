@@ -137,6 +137,7 @@ const FD_CSS=`
 .fdr .fd-lb{font-size:12px;font-weight:700;color:var(--safranin);margin-bottom:3px}
 .fdr .fd-bk ul{margin:0;padding-left:1.15em}
 .fdr .fd-bk li{font-size:16px;line-height:1.5;color:var(--ink);font-weight:500}
+.fdr .fd-th{font-size:14px;font-weight:400;color:var(--muted)}
 .fdr .fd-rw{display:grid;grid-template-columns:auto 1fr;gap:4px 14px;font-size:15.5px;color:var(--ink)}
 .fdr .fd-rw span{color:var(--muted);font-size:13.5px;padding-top:1px}
 .fdr .fd-rw b{font-weight:600;overflow-wrap:anywhere}
@@ -157,7 +158,7 @@ function fdPics(c,mh){if(!Array.isArray(c.k))return fdPic(c.k,mh);const L=c.k.fi
 const fdPic1=(c,mh)=>!Array.isArray(c.k)?fdPic(c.k,mh):c.k.some(k=>IMGS[k])?fdPic(c.k.find(k=>IMGS[k]),mh,150):`<span style="font-size:12.5px;line-height:1.35">${esc(c.q||"")}</span>`;
 const fdBack=c=>`<div class="fd-bk"><div><div class="drug">${esc(c.n)}</div>${!c.rows&&(c.al||[]).length?`<div class="fd-al">= ${c.al.map(esc).join(" = ")}</div>`:""}</div>
   ${c.rows?`<div class="fd-rw">${c.rows.map(([a,b])=>`<span>${esc(a)}</span><b>${esc(b)}</b>`).join("")}</div>`:""}
-  <div><div class="fd-lb">ใช้ทำอะไร</div><ul>${(c.u||[]).map(x=>`<li>${esc(x)}</li>`).join("")}</ul></div>${c.t?`<div class="fd-tip">จุดสังเกต: ${esc(c.t)}</div>`:""}</div>`;
+  <div><div class="fd-lb">Use (ใช้ทำอะไร)</div><ul>${(c.u||[]).map(x=>{const m=/^(.*?)( \([^()]*[ก-๙][^()]*\))$/.exec(x);return `<li>${m?esc(m[1])+`<span class="fd-th">${esc(m[2])}</span>`:esc(x)}</li>`;}).join("")}</ul></div>${c.t?`<div class="fd-tip">จุดสังเกต: ${esc(c.t)}</div>`:""}</div>`;
 let FD=null;
 /* topic picker: always shown first, even with only one deck (standing rule, every site) */
 function fdKnown(D){try{const o=JSON.parse(localStorage.getItem("fdrill-"+D.id+"-v1")||"{}");return Array.isArray(o.known)?o.known.filter(i=>i<D.cards.length).length:0;}catch(e){return 0;}}

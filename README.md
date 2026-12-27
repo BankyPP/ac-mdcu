@@ -138,4 +138,4 @@ Publish: ไฟล์หน้า = out/index.html ; รูปทุกไฟล
 ## Flashcard Subspe Sx: เครื่องมือ + ไหม (ผู้ใช้สั่ง 27 ธ.ค. 2026 19:10)
 - 2 ชุดใน Teaching round › Flashcard (เฉพาะ Subspe): `ssinst2` เครื่องมือ 79 ชิ้น (ทุกชื่อ + ใช้ทำอะไร) · `sssuture` ไหม 12 ชนิด + retention suture (trade, generic, natural/synthetic, filament, absorb, ใช้ทำอะไร) · รวม 3 ไฟล์: R04, R03 Surgical Tools Suture, R03 Surgical instruments · ชุดเดิม `sxinst` ไม่เปลี่ยน
 - แก้/เพิ่มการ์ดที่ `parts/flash/subspe_tools.py` แล้วรัน `python3 parts/flash/subspe_tools.py` (ห้ามแก้บล็อกท้าย `site/flash_data.js` ตรง ๆ) · **เพิ่มการ์ดต่อท้ายเท่านั้น** ห้ามแทรก เพราะ "จำได้แล้ว" ผูกกับลำดับ · รูป `img/fs2_*.jpg`
-- การใช้ต้องสั้น ตอบสอบได้จริง 1–4 จุด
+- การใช้ต้องสั้น ตอบสอบได้จริง 1–4 จุด · เขียน**อังกฤษหลัก (วงเล็บแปลไทย)** ทุกจุด (ผู้ใช้สั่ง 27 ธ.ค. 2026 19:48)
