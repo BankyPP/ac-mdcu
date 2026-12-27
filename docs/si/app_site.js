@@ -3216,6 +3216,45 @@ const FD_CSS=`
 .fdr .fd-rw b{font-weight:600;overflow-wrap:anywhere}
 .fdr .fd-tip{font-size:13.5px;color:var(--muted)}
 .fdr .fd-ans{border-top:1px solid var(--line);padding-top:12px}
+@media (max-width:430px){.fdr .fd-tabs.four{width:100%;justify-content:space-between;flex-wrap:nowrap;gap:0}.fdr .fd-tabs.four button{padding:7px 7px;font-size:13px;white-space:nowrap}}
+.fdr .fd-allcard{display:flex;align-items:center;gap:14px;border-radius:18px;background:linear-gradient(120deg,var(--violet-soft),var(--safranin-soft));border:1px solid var(--line);box-shadow:var(--shadow);padding:14px 18px;color:var(--ink);text-decoration:none;transition:transform .15s}
+.fdr .fd-allcard:hover{transform:translateY(-2px);border-color:var(--violet)}
+.fdr .fd-allcard svg{flex:none;color:var(--violet)}
+.fdr .fd-allcard b{display:block;font-family:var(--f-display);font-weight:800;font-size:20px;line-height:1.2}
+.fdr .fd-allcard .d{font-size:13px;color:var(--muted)}
+.fdr .fd-allcard .go{margin-left:auto;font-size:20px;color:var(--violet)}
+.fdr .fd-find{display:flex;align-items:center;gap:8px;border:1px solid var(--line);background:var(--surface);border-radius:12px;padding:0 12px;color:var(--muted)}
+.fdr .fd-find:focus-within{border-color:var(--violet)}
+.fdr .fd-find input{flex:1;min-width:0;border:0!important;outline:0;background:none!important;box-shadow:none!important;color:var(--ink);font:inherit;font-size:16px;padding:10px 0;margin:0}
+.fdr .fd-sec{border:1px solid var(--line);border-radius:18px;background:var(--surface);box-shadow:var(--shadow);overflow:hidden}
+.fdr .fd-sec>header{display:flex;align-items:center;gap:9px;padding:11px 16px;background:color-mix(in srgb,var(--c) 13%,var(--surface));border-bottom:1px solid var(--line);border-left:5px solid var(--c)}
+.fdr .fd-sec>header b{font-weight:700;font-size:16.5px;line-height:1.3;color:var(--c)}
+.fdr .fd-sec>header span{margin-left:auto;flex:none;font-family:var(--f-mono);font-size:12px;color:var(--muted)}
+.fdr .fd-tr{display:grid;grid-template-columns:122px minmax(0,1fr);content-visibility:auto;contain-intrinsic-size:auto 190px}
+.fdr .fd-tr+.fd-tr{border-top:1px solid var(--line)}
+.fdr .fd-tr>.l{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;padding:10px 8px;border:0;border-right:1px solid var(--line);border-radius:0;background:var(--surface-2);min-width:0;text-align:center}
+.fdr .fd-tr>.l .fd-pic{padding:5px;border-radius:9px}
+.fdr .fd-tr>.l .q{font-size:12.5px;line-height:1.45;color:var(--muted)}
+.fdr .fd-tr>.r{padding:12px 14px;min-width:0;display:grid;gap:7px;align-content:center}
+.fdr .fd-nm{display:flex;align-items:baseline;gap:8px}
+.fdr .fd-nm b{font-weight:700;font-size:17.5px;line-height:1.3;color:var(--violet);overflow-wrap:anywhere;text-wrap:balance}
+.fdr .fd-nm i{margin-left:auto;flex:none;font-style:normal;font-size:11.5px;font-weight:600;color:var(--muted)}
+.fdr .fd-nm i.ok{color:var(--good)}.fdr .fd-nm i.no{color:var(--bad)}
+.fdr .fd-tr .fd-al{font-size:13.5px;line-height:1.4;margin:1px 0 0;color:var(--muted)}
+.fdr .fd-tr ul{margin:0;padding-left:1.05em}
+.fdr .fd-tr li{font-size:15px;line-height:1.45;font-weight:500}
+.fdr .fd-tr li .fd-th{font-size:13.5px}
+.fdr .fd-tr .fd-also{font-size:13px;margin:0}
+.fdr .fd-tr .fd-also .fd-th{font-size:12.5px}
+.fdr .fd-props{display:flex;flex-wrap:wrap;gap:5px}
+.fdr .fd-props span{font-size:12.5px;font-weight:600;line-height:1.3;border-radius:999px;padding:3px 9px;background:var(--surface-2);color:var(--ink)}
+.fdr .fd-props .a{background:var(--good-soft);color:var(--good)}.fdr .fd-props .b{background:var(--violet-soft);color:var(--violet)}.fdr .fd-props .c{background:var(--safranin-soft);color:var(--safranin)}.fdr .fd-props .d{background:color-mix(in srgb,var(--g2) 16%,var(--surface));color:var(--g2)}
+.fdr .fd-tr .fd-kv{font-size:13.5px;line-height:1.45;color:var(--muted)}.fdr .fd-tr .fd-kv b{color:var(--ink);font-weight:600}
+@media (min-width:700px){.fdr .fd-tr{grid-template-columns:200px minmax(0,1fr)}.fdr .fd-tr>.r{grid-template-columns:minmax(0,2fr) minmax(0,3fr);gap:20px;align-items:center;padding:14px 20px}}
+.fd-zoom{position:fixed;inset:0;z-index:9999;background:rgba(12,9,20,.86);display:flex;flex-wrap:wrap;align-content:center;align-items:center;justify-content:center;gap:12px;padding:20px;overflow:auto;cursor:zoom-out}
+.fd-zoom .fd-pic{background:#fff;border-radius:12px;padding:10px;max-width:100%}
+.fd-zoom .fd-pic img:not(.sp){display:block;max-width:100%;max-height:var(--ph,250px)}
+.fd-zoom .x{position:fixed;top:14px;right:16px;color:#fff;font-size:15px;font-weight:600}
 @media (prefers-reduced-motion:reduce){.fdr .fd-card .face,.fdr .fd-tile,.fdr .fd-meter i{transition:none}.fdr .fd-tile.wrong{animation:none}}`;
 function fdSetup(){
   if(!document.getElementById("fdCss")){const s=document.createElement("style");s.id="fdCss";s.textContent=FD_CSS;document.head.appendChild(s);}
@@ -3244,16 +3283,63 @@ function fdPick(decks){
   $("main").innerHTML=`<div class="fdr"><div class="fd-wrap">
     <a class="fd-back" href="#/${esc(ward)}/teach">← Teaching round</a>
     <div class="fd-head"><div class="fd-brand"><h1>Flashcard</h1><p>${esc(W_().cfg.name)} · เลือกเรื่องที่จะฝึก</p></div></div>
+    ${fdRich(decks).length?`<a class="fd-allcard" href="#/${esc(ward)}/tch/flash/all">${FD_TICON}<span><b>ดูรวมทั้งหมด</b><span class="d">ตารางรูปคู่คำตอบ ${fdRich(decks).reduce((n,D)=>n+D.cards.length,0)} รายการ เลือกดูทีละกลุ่มหรือค้นหาชื่อได้</span></span><span class="go">→</span></a>`:""}
     <div class="fd-decks">${decks.map((D,i)=>{const k=fdKnown(D),n=D.cards.length;
       return `<a class="fd-deck" href="#/${esc(ward)}/tch/flash/${encodeURIComponent(D.id)}" style="--c:var(--g${i%6})">
         <span class="fd-tag">${String(i+1).padStart(2,"0")} · ${n} การ์ด</span>
         <b>${esc(D.title)}</b><span class="d">${esc(D.sub)}</span>
         <span class="fd-tally"><span>จำได้ <b>${k}</b>/<b>${n}</b></span><span class="fd-meter"><i style="width:${(k/n*100).toFixed(1)}%"></i></span></span></a>`;}).join("")}</div>
   </div></div>`;}
+/* ดูรวมทั้งหมด (user, 27 Dec 2026 21:02): every rich deck of the ward as one two-sided table — picture on the left, name + uses on the right —
+   with the same group chips / "เฉพาะที่ยังจำไม่ได้" filter as the card page. Read only: nothing here changes the correct-in-a-row counts */
+const FD_TICON=`<svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2.5"/><path d="M9.5 4v16M3 9.3h18M3 14.7h18"/></svg>`;
+const fdRich=l=>l.filter(d=>d.qz);
+function fdZoom(c){const L=c.k.filter(k=>IMGS[k]);if(!L.length)return;const z=document.createElement("div");z.className="fd-zoom";z.setAttribute("role","dialog");z.setAttribute("aria-label",c.n);
+  const mh=Math.max(130,(innerHeight-90)/L.length-34),mw=Math.min(innerWidth-64,680);z.innerHTML=`<span class="x">✕ ปิด</span>`+L.map(k=>fdPic(k,mh,mw)).join("");
+  const off=()=>{z.remove();document.removeEventListener("keydown",esk);removeEventListener("hashchange",off);},esk=e=>{if(e.key==="Escape")off();};z.onclick=off;document.addEventListener("keydown",esk);addEventListener("hashchange",off);document.body.appendChild(z);}
+function fdAll(decks){
+  const KEY="fdrill-all-v1";let o={};try{o=JSON.parse(localStorage.getItem(KEY)||"{}")||{};}catch(e){}
+  const V={deck:decks.some(d=>d.id===o.deck)?o.deck:"",off:new Set(Array.isArray(o.off)?o.off:[]),unk:!!o.unk,q:""},NEED=fdNeed();
+  const save=()=>{try{localStorage.setItem(KEY,JSON.stringify({deck:V.deck,off:[...V.off],unk:V.unk}));}catch(e){}};
+  const stOf={};decks.forEach(D=>{let x={};try{x=JSON.parse(localStorage.getItem("fdrill-"+D.id+"-v1")||"{}");}catch(e){}stOf[D.id]=fdSt(x,D.cards.length);});
+  if(FD&&FD.S&&FD.S.match&&FD.S.match.timer)clearInterval(FD.S.match.timer);FD=null;
+  const total=decks.reduce((n,D)=>n+D.cards.length,0),short=D=>D.h1[0],shown=()=>decks.filter(D=>!V.deck||D.id===V.deck);
+  $("main").innerHTML=`<div class="fdr"><div class="fd-wrap">
+    <a class="fd-back" href="#/${esc(ward)}/tch/flash">← Flashcard</a>
+    <div class="fd-head"><div class="fd-brand"><h1>ดูรวมทั้งหมด</h1><p>ซ้ายเป็นรูป ขวาเป็นชื่อและการใช้ · แตะรูปเพื่อขยาย</p></div><div class="fd-tally"><span>แสดง <b id="faN">0</b>/<b>${total}</b></span></div></div>
+    ${decks.length>1?`<div class="fd-tabs" role="tablist" id="faTabs">${[["","ทั้งหมด"],...decks.map(D=>[D.id,short(D)])].map(([v,t])=>`<button type="button" role="tab" data-v="${esc(v)}">${esc(t)}</button>`).join("")}</div>`:""}
+    <label class="fd-find"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg><input id="faQ" type="search" placeholder="ค้นหาชื่อหรือการใช้" autocomplete="off" aria-label="ค้นหาชื่อหรือการใช้"></label>
+    <div class="fd-filters" id="faF"></div>
+    <div class="fd-opts"><label><input type="checkbox" id="faU"> เฉพาะที่ยังจำไม่ได้</label><button class="fd-link" id="faOn" type="button">เลือกทุกกลุ่ม</button><button class="fd-link" id="faOff" type="button">ไม่เลือกเลย</button></div>
+    <div class="fd-stage" id="faL"></div></div></div>`;
+  const keys=()=>shown().flatMap(D=>D.groups.map((g,i)=>D.id+":"+i));
+  const hay=(D,c)=>[c.n,...(c.al||[]),...(c.rows||[]).map(x=>x[1]),...(c.u||[]),...(c.x||[])].join(" ").toLowerCase();
+  const badge=v=>v===undefined?"":v>=NEED?`<i class="ok">✓ จำได้</i>`:v?`<i>ถูก ${v}/${NEED}</i>`:`<i class="no">ล่าสุดผิด</i>`;
+  const tone=x=>/^synthetic|^natural/.test(x)?"b":/filament/.test(x)?"c":/^non-/.test(x)?"d":"a";
+  const row=(D,c,i)=>{const L=(c.k||[]).filter(k=>IMGS[k]),mw=innerWidth>=740?168:94,mh=(innerWidth>=740?[0,130,96,80]:[0,120,92,74])[L.length]||74,R=c.rows||[],gen=c.ch&&R.find(x=>x[0]==="Generic");
+    return `<div class="fd-tr">${L.length?`<button class="l" type="button" data-z="${esc(D.id)}:${i}" aria-label="ขยายรูป ${esc(c.n)}">${L.map(k=>fdPic(k,mh,mw).replace("<img ",'<img loading="lazy" ')).join("")}</button>`:`<div class="l"><span class="q">${c.q&&c.q!==c.n?esc(c.q):"ไม่มีรูปในไฟล์"}</span></div>`}
+      <div class="r"><div><div class="fd-nm"><b>${esc(c.n)}</b>${badge(stOf[D.id][i])}</div>${(c.al||[]).length?`<div class="fd-al">= ${c.al.map(esc).join(" = ")}</div>`:""}
+        ${gen?`<div class="fd-kv">Generic: <b>${esc(gen[1])}</b></div><div class="fd-props" style="margin-top:6px">${c.ch.split(" · ").map(x=>`<span class="${tone(x)}">${esc(x)}</span>`).join("")}</div>`:R.map(x=>`<div class="fd-kv">${esc(x[0])}: <b>${esc(x[1])}</b></div>`).join("")}</div>
+      <div><ul>${(c.u||[]).map(x=>`<li>${fdEnTh(x)}</li>`).join("")}</ul>${(c.x||[]).length?`<div class="fd-also" style="margin-top:5px"><b>Also:</b> ${c.x.map(fdEnTh).join(" · ")}</div>`:""}${c.t?`<div class="fd-tip" style="font-size:13px;margin-top:5px">จุดสังเกต: ${esc(c.t)}</div>`:""}</div></div></div>`;};
+  function chips(){document.querySelectorAll("#faTabs [data-v]").forEach(b=>b.setAttribute("aria-selected",b.dataset.v===V.deck));
+    $("faF").innerHTML=shown().map(D=>D.groups.map((g,i)=>{const id=D.id+":"+i,n=D.cards.filter(c=>c.g===i).length;return `<button type="button" class="fd-chip" data-g="${esc(id)}" style="--c:var(--g${i%6})" aria-pressed="${!V.off.has(id)}"><span class="dot"></span>${!V.deck&&D.id==="sssuture"?"Suture · ":""}${esc(g.short)} <span class="n">${n}</span></button>`;}).join("")).join("");
+    document.querySelectorAll("#faF .fd-chip").forEach(b=>b.onclick=()=>{const id=b.dataset.g;V.off.has(id)?V.off.delete(id):V.off.add(id);b.setAttribute("aria-pressed",!V.off.has(id));save();list();});}
+  function list(){let n=0;const w=V.q.trim().toLowerCase().split(/\s+/).filter(Boolean);
+    const h=shown().map(D=>D.groups.map((g,gi)=>{if(V.off.has(D.id+":"+gi))return "";
+      const L=D.cards.map((c,i)=>[c,i]).filter(([c,i])=>c.g===gi&&!(V.unk&&(stOf[D.id][i]||0)>=NEED)&&w.every(x=>hay(D,c).includes(x)));if(!L.length)return "";n+=L.length;
+      return `<section class="fd-sec" style="--c:var(--g${gi%6})"><header><b>${D.id==="sssuture"?"Suture · ":""}${esc(g.name)}</b><span>${L.length} รายการ</span></header>${L.map(([c,i])=>row(D,c,i)).join("")}</section>`;}).join("")).join("");
+    $("faN").textContent=n;$("faL").innerHTML=h||`<div class="fd-summary fd-empty">ไม่มีรายการที่ตรงกับตัวกรอง — เลือกกลุ่มเพิ่ม ลบคำค้น หรือเอาติ๊ก "เฉพาะที่ยังจำไม่ได้" ออก</div>`;
+    document.querySelectorAll("#faL [data-z]").forEach(b=>b.onclick=()=>{const [d,i]=b.dataset.z.split(":");fdZoom(decks.find(D=>D.id===d).cards[+i]);});}
+  document.querySelectorAll("#faTabs [data-v]").forEach(b=>b.onclick=()=>{V.deck=b.dataset.v;save();chips();list();});
+  $("faU").checked=V.unk;$("faU").onchange=e=>{V.unk=e.target.checked;save();list();};
+  $("faQ").oninput=e=>{V.q=e.target.value;list();};
+  $("faOn").onclick=()=>{keys().forEach(k=>V.off.delete(k));save();chips();list();};$("faOff").onclick=()=>{keys().forEach(k=>V.off.add(k));save();chips();list();};
+  chips();list();}
 function rFlash(){
   const decks=flashDecks();if(!decks.length){toast("ยังไม่มี flashcard ในวอร์ดนี้");go(ward+"/teach");return;}
   fdSetup();
   const a=tSeg();if(!a[1])return fdPick(decks);
+  if(a[1]==="all"&&fdRich(decks).length)return fdAll(fdRich(decks));
   const D=decks.find(d=>d.id===a[1]);if(!D){go(ward+"/tch/flash");return;}
   const C=D.cards,KEY="fdrill-"+D.id+"-v1",store={load(){try{return JSON.parse(localStorage.getItem(KEY)||"{}");}catch(e){return {};}},save(o){try{localStorage.setItem(KEY,JSON.stringify(o));}catch(e){}}};
   const saved=store.load(),allG=D.groups.map((g,i)=>i);
@@ -3271,7 +3357,7 @@ function rFlash(){
     <a class="fd-back" href="#/${esc(ward)}/tch/flash">← Flashcard</a>
     <div class="fd-head"><div class="fd-brand"><h1>${esc(D.h1[0])} <span class="arrow">→</span> ${esc(D.h1[1])}</h1><p>${esc(D.sub)}</p></div>
       <div class="fd-tally"><span>จำได้ <b id="fdKnown">0</b>/<b id="fdTotal">0</b></span><span class="fd-meter"><i id="fdMeter"></i></span></div></div>
-    <div class="fd-tabs" role="tablist"><button type="button" role="tab" data-fmode="flash">Flashcards</button><button type="button" role="tab" data-fmode="quiz">Quiz 4 ตัวเลือก</button><button type="button" role="tab" data-fmode="match">Match</button></div>
+    <div class="fd-tabs${RICH?" four":""}" role="tablist"><button type="button" role="tab" data-fmode="flash">Flashcards</button><button type="button" role="tab" data-fmode="quiz">Quiz 4 ตัวเลือก</button><button type="button" role="tab" data-fmode="match">Match</button>${RICH?`<button type="button" id="fdToAll">ดูทั้งหมด</button>`:""}</div>
     <div class="fd-filters" id="fdFilters"></div>
     <div class="fd-opts"><label><input type="checkbox" id="fdShuffle"> สลับลำดับ</label><label><input type="checkbox" id="fdUnknown"> เฉพาะที่ยังจำไม่ได้</label><span id="fdReset"></span></div>${NEED>1?`<div class="fd-stk" id="fdStk"></div>`:""}
     <div class="fd-stage" id="fdStage"></div>
@@ -3375,6 +3461,7 @@ function rFlash(){
     if(S.mode==="flash"){startFlash();renderFlash();}else if(S.mode==="quiz"){startQuiz();renderQuiz();}else{startMatch();renderMatch();}renderTally();}
   function setMode(m){S.mode=m;FD.mode=m;document.querySelectorAll(".fdr [data-fmode]").forEach(b=>b.setAttribute("aria-selected",b.dataset.fmode===m));restart();}
   document.querySelectorAll(".fdr [data-fmode]").forEach(b=>b.onclick=()=>setMode(b.dataset.fmode));
+  if($("fdToAll"))$("fdToAll").onclick=()=>{let o={};try{o=JSON.parse(localStorage.getItem("fdrill-all-v1")||"{}")||{};}catch(e){}o.deck=D.id;try{localStorage.setItem("fdrill-all-v1",JSON.stringify(o));}catch(e){}go(ward+"/tch/flash/all");};
   $("fdShuffle").checked=S.shuffle;$("fdUnknown").checked=S.onlyUnknown;
   $("fdShuffle").onchange=e=>{S.shuffle=e.target.checked;persist();restart();};
   $("fdUnknown").onchange=e=>{S.onlyUnknown=e.target.checked;persist();restart();};
