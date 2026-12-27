@@ -13,7 +13,7 @@ JL=[]
 def J(a,t):   # ต่อข้อความเติม: คำไทยสั้นที่ขยายคำหน้า = ติดกัน (ไม่มีช่องว่าง) · ขึ้นต้นด้วยคำเชื่อม/ประโยคใหม่ = เว้นวรรค
     if len(T(t))<=26 and T(a)[-1:]!='ๆ' and re.search('[ก-๙]$',T(a)) and re.match('[ก-๙]',t) and not KEEP.match(t): JL.append((T(a)[-28:],t)); return a+t
     return a+' '+t
-SP=lambda x:re.sub('([ก-๙])(<b>)([A-Za-z0-9])',r'\1 \2\3',re.sub('([A-Za-z0-9])(</b>)([ก-๙])',r'\1\2 \3',x)) if isinstance(x,str) else [SP(y) for y in x] if isinstance(x,list) else {k:SP(v) for k,v in x.items()} if isinstance(x,dict) else x
+SP=lambda x:re.sub(r'ๆ((?:</?b>)*)(?=[ก-๙])',r'ๆ\1 ',re.sub('([ก-๙])(<b>)([A-Za-z0-9])',r'\1 \2\3',re.sub('([A-Za-z0-9%])(</b>)([ก-๙])',r'\1\2 \3',x))) if isinstance(x,str) else [SP(y) for y in x] if isinstance(x,list) else {k:SP(v) for k,v in x.items()} if isinstance(x,dict) else x
 esc=lambda o:re.sub(r'<(?![a-zA-Z/])','&lt;',o) if isinstance(o,str) else [esc(x) for x in o] if isinstance(o,list) else {k:esc(v) for k,v in o.items()} if isinstance(o,dict) else o
 FN='R04 OSCE + MEQ (2)'
 def notes(ps):
