@@ -483,15 +483,15 @@ function osSpcQ(u){const S=osSpcS(),raw=S.B[u];if(!raw)return null;const k="S"+u
 function mornMQWait(){const d=mDay(),W=W_(),nx=(W&&W.MORN||[]).filter(c=>c.day>d).sort((a,b)=>a.day<b.day?-1:1)[0];if(!nx)return "ยังไม่มีเคสใหม่ — รอเติมเคส";
   const [y,m,dd]=nx.day.split("-").map(Number),wd=["วันอาทิตย์","วันจันทร์","วันอังคาร","วันพุธ","วันพฤหัสบดี","วันศุกร์","วันเสาร์"][new Date(y,m-1,dd).getDay()];
   return `รอ${wd} ${dd} ${TH_MO[m-1]} 07:30 ${nx.no?`เริ่มเคสที่ ${nx.no}`:"— เคสถัดไป"}`;}
-function mqXFind(u){if(!u)return null;if(/^U\|/.test(u)){const q=uxTabOf(u)===mqKind()&&W_().byU[u];return q?uxW(q,mqKind()):null;}if(mqIsOS()){if(/^OSU\|/.test(u))return osUnitAll().find(q=>q.uid===u)||null;return osSpcQ(u)||mqMoved(u);}
+function mqXFind(u){if(!u)return null;if(/^U\|/.test(u)){const q=uxTabOf(u)&&W_().byU[u];return q?uxW(q,mqKind()):null;}if(mqIsOS()){if(/^OSU\|/.test(u))return osUnitAll().find(q=>q.uid===u)||null;return osSpcQ(u)||mqMoved(u);}
   if(/^MORN\|/.test(u))return mornMQAll().find(q=>q.uid===u&&q.mday<=mDay())||null;return null;}
 function mqXAll(){if(mqIsOS())return uxAll().concat(osUnitAll(),osSpcS().list.map(osSpcQ).filter(Boolean));return uxAll().concat(mornMQAll().filter(q=>q.mday<=mDay()));}
 const mqXAny=()=>mqXAll().length>0;
 /* records in either Phase (Morning sets are shared by both Phases, like Morning MCQ) */
-/* ---- Unit round แบบเลือกตอบของแท็บ MEQ / OSCE (W.UNITX) ใน Ward staff / Advisor ของแท็บนั้นเอง · ไม่เข้า Morning (ผู้ใช้สั่ง 27 ธ.ค. 2026) ----
+/* ---- Unit round แบบเลือกตอบของแท็บ MEQ / OSCE (W.UNITX) ชุดเดียวกันทั้งสองแท็บ ขึ้นใน Ward staff / Advisor ทั้งสองแท็บ (ชุด "Unit round MEQ" / "Unit round OSCE" ตามแท็ก) · ไม่เข้า Morning (ผู้ใช้สั่ง 27 ธ.ค. 2026) ----
    uxW(q) = ตัวแทนของโจทย์ MCQ ในรายการของ engine MEQ/OSCE (q.uxq = โจทย์จริง) · ผลอ่านจาก P.unit.att (ใช้ร่วมสอง Phase เหมือน Unit MCQ) · แตะแล้วเปิดในหน้าทำ MCQ (uxOpen) ไม่ใช่หน้า mq */
-function uxW(q,K){const k="X"+q.uid;if(!XQ[k]){const Lc=W_().byLec[q.unit]||{},T=[...new Set((K==="OSCE"?(q.xt||[]):[]).concat(q.tags||[]))];
-  XQ[k]=mqNormX({uid:q.uid,uxq:q,set:"Unit round",ro:Lc.short||"",orig:q.id,num:q.id,title:plain(q.stem).slice(0,90),stem:q.stem,img:q.img,sa:1,mst:K==="MEQ"?1:0,topic:(q.xt||[])[0]||"",xt:q.xt||[],n:1e5+q.n,parts:[{subs:[{q:q.stem,tags:T}]}]},K==="OSCE");XQ[k].subs.forEach(s=>{s._st=1;s._xt=q.xt;});}return XQ[k];}
+function uxW(q,K){const k="X"+K+q.uid;if(!XQ[k]){const Lc=W_().byLec[q.unit]||{},T=[...new Set((K==="OSCE"?(q.xt||[]):[]).concat(q.tags||[]))];
+  XQ[k]=mqNormX({uid:q.uid,uxq:q,set:"Unit round",ro:Lc.tab||"",orig:q.id,num:q.id,title:plain(q.stem).slice(0,90),stem:q.stem,img:q.img,sa:1,mst:K==="MEQ"?1:0,topic:(q.xt||[])[0]||"",xt:q.xt||[],n:1e5+(q.uxo||0),parts:[{subs:[{q:q.stem,tags:T}]}]},K==="OSCE");XQ[k].subs.forEach(s=>{s._st=1;s._xt=q.xt;});}return XQ[k];}
 function uxAll(K){K=K||mqKind();return uxL(ward,K).flatMap(Lc=>Lc.ord||Lc.QB).map(q=>uxW(q,K));}
 const uxRecOf=(q,x)=>{const ok=x[0]===q.uxq.ans;return {t:{},g:{0:ok?2:0},gm:{0:1},c:{},cs:{},ps:1,sd:{0:1},sub:1,at:x[1]||0,ts:x[1]||0};};
 const uxRecs=q=>uAtts(P_(),q.uid).map(x=>uxRecOf(q,x));
