@@ -51,6 +51,31 @@ for tab in ('OSCE','MEQ'):
                 elif k[0] in 'vs' and k[1:].isdigit(): L=q['variants' if k[0]=='v' else 'summary'];L[int(k[1:])]+=' '+t
                 elif k=='why': i=q[k].rfind(' · ในไฟล์');assert i>0,(tab,n);q[k]=q[k][:i]+' '+t+q[k][i:]
                 else: q[k]=J(q[k],t)
+    # ชั้นเติมถึงเป้า ⭐ ext_<tab>_*.txt: "#n" แล้วตามด้วยบรรทัด i/y/1-4/t/o = ต่อท้ายช่องนั้น (1-4 = ช้อยผิดตามลำดับใน Q แทรกก่อน ' — ' · ส่วนหลัง || ต่อท้ายทั้งช้อย) · s/v = คั่นด้วย | ต่อท้าย bullet ตามลำดับ (เกินจำนวนเดิม = bullet ใหม่) · I/Y/T/O/W1-4/S1../V1.. = เขียนแทนทั้งช่อง
+    EX=set()
+    for f in sorted(glob.glob(f'{D}/ext_{tab.lower()}_*.txt')):
+        for blk in re.split(r'^#(?=\d)',open(f,encoding='utf-8').read(),flags=re.M)[1:]:
+            L=blk.strip().split('\n');n=int(L[0]);assert n not in EX and n not in DD,(tab,n);EX.add(n);q=B.Q[n];F=q['_f'];nm=dict(i='interp',t='trap',o='opinion',y='why')
+            for l in L[1:]:
+                k,t=re.match(r'([A-Z]\d|[a-zA-Z1-4]) ?(.*)',l).groups();t=F(t.strip())
+                if k.lower() in nm:
+                    m=nm[k.lower()]
+                    if k.isupper():q[m]=t
+                    elif k=='y':i=q[m].rfind(' · ในไฟล์');assert i>0,(tab,n);q[m]=q[m][:i]+' '+t+q[m][i:]
+                    else:q[m]+=' '+t
+                elif k in '1234':
+                    c=q['_ord'][int(k)-1];w=q['wrong'][c];p,_,e=t.partition('||');i=w.find(' — ')
+                    if p.strip():assert i>0,(tab,n,k);w=w[:i]+' '+p.strip()+w[i:]
+                    q['wrong'][c]=w+(' '+e.strip() if e.strip() else '')
+                elif k in 'sv':
+                    Z=q['summary' if k=='s' else 'variants']
+                    for j,x in enumerate(t.split('|')):
+                        x=x.strip()
+                        if x and j<len(Z):Z[j]+=' '+x
+                        elif x:Z.append(x)
+                elif k[0]=='W':q['wrong'][q['_ord'][int(k[1:])-1]]=t
+                elif k[0] in 'SV':q['summary' if k[0]=='S' else 'variants'][int(k[1:])-1]=t
+                else:raise SystemExit(f'ext {tab} {n}: {l[:40]}')
     QB=[]
     for n in sorted(B.Q):
         fn=B.Q[n].pop('_f',None);q=SP(esc(B.Q[n]));e=[]
@@ -70,10 +95,11 @@ for tab in ('OSCE','MEQ'):
             if not os.path.exists(f'img/{k}.jpg'):e.append('ไม่มีรูป '+k)
         for p in q['pages']:
             if not os.path.exists(f'img/r04_p{p}.jpg'):e.append(f'ไม่มีรูปหน้า {p}')
-        if n in DD:
+        if n in DD or n in EX or '-t' in sys.argv:
             z={k:(sum(len(T(x)) for x in q[k]) if isinstance(q[k],list) else len(T(q[k]))) for k in TG if k!='wrong'}
-            w=[f'{k} {v} (เป้า {TG[k][0]}–{TG[k][1]})' for k,v in z.items() if not TG[k][0]*.93<=v<=TG[k][1]*1.12]+[f'wrong{c} {len(T(x))}' for c,x in q['wrong'].items() if not 142<=len(T(x))<=240]
+            w=[f'{k} {v} (เป้า {TG[k][0]}–{TG[k][1]})' for k,v in z.items() if not TG[k][0]*.93<=v<=TG[k][1]*1.12]+[f'w{q["_ord"].index(c)+1} {len(T(x))}' for c,x in q['wrong'].items() if not 145<=len(T(x))<=240]
             if w:print(f'  ~ {tab} {n} ห่างเป้า: '+' | '.join(w),flush=True)
+            if w and '-t' in sys.argv:e.append('ไม่ถึงเป้าความยาว')
         q.pop('_ord',0);q.pop('_f',0)
         ps=q.pop('pages'); q['notes']=notes(ps); q['kimg']=[f'r04_p{p}' for p in ps]; q['src']=f'{FN} · หน้า {", ".join(map(str,ps))}'; q['_p']=ps
         r=subprocess.run(['node','-e',"const {check}=require('./tools/style_gate.js');console.log(check(JSON.parse(require('fs').readFileSync(0,'utf8')),'unit').map(x=>x.f+': '+x.m).join(' · '))"],input=json.dumps(q),capture_output=True,text=True)
