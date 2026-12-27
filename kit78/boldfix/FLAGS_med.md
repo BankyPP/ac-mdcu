@@ -60,3 +60,23 @@
 - Prac 12 โจทย์: ยกคิ้วไม่ได้ (peripheral) ขัดกับคีย์ B forehead sparing (เฉลยระบุไว้แล้ว)
 - Prac 21 y: ยังแนะนำ bezlotoxumab (เลิกจำหน่าย ม.ค. 2025)
 - Prac 22: เพิ่ม ampicillin >50 vs ≥50 ปี
+- Prac 29: อ้าง EULAR มิ.ย. 2026 ให้ MRI SIJ เป็น first-line — ยังไม่ได้ตรวจแหล่งอ้างอิง
+- Prac 44 y/s3: แนะนำ obeticholic acid เป็น second-line ของ PBC (ถอนจากตลาดสหรัฐฯ ก.ย. 2025)
+## Med SI
+- 133 Ro407–408 ข้อ 24 โจทย์: "enlarged thyroid of 60 cm" น่าจะเป็น 60 g
+- 134 CV2: คีย์สองแหล่ง SVT vs atrial flutter (เฉลยระบุไว้แล้ว)
+- 134 CV3: คีย์ myocarditis ทั้งที่เฉลยบอกว่าที่พบบ่อยคือ valvulitis (ไม่มีในช้อย)
+- 134 CV17 v2: "ถูกต่อยหลังกินกุ้ง" สาเหตุ anaphylaxis ปนสองอย่าง
+- 134 HE7 vs HE10: โจทย์คล้ายกันแต่ตอบ BM biopsy vs Ph chromosome (เฉลยเตือนไว้แล้ว)
+- 134 HE8 y: ตรวจ G6PD ซ้ำ 2–3 เดือน vs ไม่กี่สัปดาห์
+- 134 HE13 y vs s4: ระยะยา cancer VTE 3–6 เดือน vs ≥6 เดือน
+- 134 EN1 i/y: plaque ที่ thighs แต่อธิบายเป็นหน้าแข้ง (pretibial myxedema)
+- 134 EN11 s2: สะกดผิด "ผลลบปลวง/ผลบวกปลวง" → ลวง
+- 134 NE9 y vs s5: ติดตาม IgA vasculitis 6–12 เดือน vs ≥6 เดือน
+- 134 NE14 vs NE1/NE6: อ้าง UKKA 2023 vs 2020
+- 134 ID7 t: กฎช่วยจำพิมพ์ "3–30 / 0.3–3–30"
+- 134 TP8 vs ID6 C: เกณฑ์ FIT ของไทย ทุกปี 50–75 vs ทุก 1–2 ปี 50–70
+- 134 NR1: คีย์ recall เขียน GBS แต่เฉลย CTS (เฉลยระบุไว้แล้ว)
+- **134 NR10: เรียก nitroprusside ว่า venodilator (จริง ๆ balanced) · คีย์ D ไม่ตรง AHA/ASA 2022 (เฉลยระบุไว้แล้ว)**
+- 134 RH7 y vs s3: CK >5 เท่า vs >10 เท่า ULN
+- 134 EM2 t: "ผู้สูงอายุซึม" แต่โจทย์ไม่ได้บอกอายุ

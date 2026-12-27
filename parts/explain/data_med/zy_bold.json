@@ -24920,5 +24920,1165 @@
 "ARR 5% → <b>NNT = 1/0.05 = 20</b>"
 ],
 "opinion": "เห็นด้วยกับคีย์ B <b>มั่นใจปานกลาง</b>: งานวิจัยประเมิน intervention (RCT/cohort) เป็นแบบ <b>prospective คิด incidence ได้โดยตรง</b> จึงรายงาน RR/risk ratio, ARR/NNT และ HR · <b>odds ratio เป็นตัววัดหลักของ case-control</b> · ทั้งนี้ในทางจริง <b>OR ก็พบใน RCT ได้ (logistic regression)</b> แต่เจตนาข้อสอบชัดเจนว่าตอบ OR"
+},
+"Prac|RoX|1": {
+"why": "AF จัดการ 3 แกน: (1) <b>stroke prevention</b> (2) rate/rhythm control (3) รักษา risk factor · การให้ยาต้านการแข็งตัวของเลือด<b>ไม่ขึ้นกับว่าเลือก rate หรือ rhythm control</b> และไม่ขึ้นกับว่า AF เป็น <b>paroxysmal หรือ persistent</b> · CHA2DS2-VASc: C = CHF 1, H = HTN 1, <b>A2 = อายุ ≥75 ได้ 2</b>, D = DM 1, <b>S2 = stroke/TIA/thromboembolism 2</b>, V = vascular disease (MI, PAD, aortic plaque) 1, <b>A = อายุ 65–74 1</b>, Sc = เพศหญิง 1 · <b>ชาย ≥2 / หญิง ≥3 → แนะนำ OAC</b> · ชาย 1 / หญิง 2 → พิจารณา OAC · (ESC 2024 ใช้ CHA2DS2-VA ตัดเพศออก: ≥2 แนะนำ, 1 พิจารณา) · เลือก <b>DOAC มากกว่า warfarin</b> ยกเว้น <b>mechanical valve หรือ moderate–severe mitral stenosis</b> (ใช้ warfarin INR 2–3) · ประเมิน bleeding risk ด้วย HAS-BLED เพื่อแก้ปัจจัยที่แก้ได้ <b>ไม่ใช่เหตุผลในการงด OAC</b> · <b>Aspirin ไม่มีบทบาท</b>ในการป้องกัน stroke ใน AF · ผู้ป่วยรายนี้<b>ได้ 3 คะแนน → OAC</b>",
+"wrong": {
+"A": "Aspirin <b>ป้องกัน stroke ใน AF ได้น้อยมาก</b> แต่<b>เลือดออกใกล้เคียง OAC</b> — guideline ปัจจุบันไม่แนะนำ",
+"C": "Synchronized cardioversion ทันทีใช้เมื่อ <b>hemodynamically unstable</b> · คนนี้ stable และถ้า <b>AF >48 ชม.</b> ต้อง <b>anticoagulate ก่อน ≥3 สัปดาห์หรือทำ TEE</b>",
+"D": "Digoxin เป็น<b>ยาคุม rate (ไม่ใช่ตัวแรก)</b> <b>ไม่ป้องกัน stroke</b> และยังต้องประเมิน TSH, echo, risk score",
+"E": "<b>Rate control ไม่ลดความเสี่ยง stroke</b> — การให้ OAC <b>ขึ้นกับ CHA2DS2-VASc</b> ไม่ใช่สถานะ rate control"
+},
+"trap": "คิดว่าคุม rate ได้แล้วหรือกลับเป็น sinus แล้ว<b>ไม่ต้องให้ anticoagulant</b> — <b>stroke risk ขึ้นกับ score ไม่ใช่ rhythm</b>",
+"summary": [
+"AF ทุกราย (non-valvular) → <b>คิด CHA2DS2-VASc ก่อนตัดสินใจ OAC</b>",
+"<b>ชาย ≥2 / หญิง ≥3 → OAC</b>; DOAC มาก่อน warfarin",
+"Mechanical valve / moderate–severe MS → <b>warfarin เท่านั้น</b>",
+"<b>Aspirin ไม่ใช้ป้องกัน stroke ใน AF</b> · HAS-BLED ใช้แก้ risk factor <b>ไม่ใช่เหตุงดยา</b>"
+],
+"variants": [
+"ถ้า AF + hypotension/ischemic chest pain/acute HF → <b>synchronized cardioversion ทันที</b>",
+"ถ้าชายอายุ 50 ไม่มีโรคร่วม (score 0) → <b>ไม่ต้อง OAC</b>",
+"ถ้า AF + mechanical mitral valve → <b>warfarin</b> (ไม่ใช้ DOAC)"
+],
+"opinion": "เห็นด้วยกับคีย์ B <b>มั่นใจสูง</b> — การป้องกัน stroke ใน AF ตัดสินจาก <b>stroke risk score (CHA2DS2-VASc)</b> ไม่ใช่จากว่าคุม rate ได้หรือไม่ · คนนี้ได้ <b>HTN 1 + DM 1 + อายุ 65–74 1 = 3 คะแนน</b> → ควรได้ oral anticoagulant"
+},
+"Prac|RoX|2": {
+"interp": "IVDU + ไข้ + holosystolic murmur LLSB เพิ่มตอนหายใจเข้า (Carvallo sign = TR) + <b>S. aureus 2 ขวดห่าง 12 ชม.</b> + <b>vegetation ที่ tricuspid</b> → right-sided IE · <b>major 2 ข้อ = definite IE</b>",
+"why": "Modified Duke criteria — <b>Major 2 ข้อ</b>: (1) Blood culture: <b>typical organism (<i>S. aureus</i>, viridans strep, <i>S. gallolyticus</i>, HACEK, <i>Enterococcus</i>)</b> จาก <b>≥2 ขวดแยกกัน</b> หรือ persistently positive (ห่าง >12 ชม. หรือ 3/3 หรือส่วนใหญ่ของ ≥4 ขวด) หรือ <i>Coxiella burnetii</i> 1 ขวด/phase I IgG >1:800 · (2) Evidence of endocardial involvement: <b>echo พบ vegetation, abscess</b>, new dehiscence of prosthetic valve หรือ <b>new valvular regurgitation</b> (2023 Duke-ISCVID เพิ่ม cardiac CT, PET-CT) · <b>Minor 5 ข้อ</b>: predisposition (heart lesion/<b>IVDU</b>), <b>fever ≥38</b>, vascular phenomena (septic emboli, Janeway lesion, ICH, conjunctival hemorrhage), immunologic (Osler node, Roth spot, GN, RF), microbiologic ที่ไม่เข้า major · <b>Definite = 2 major หรือ 1 major + 3 minor หรือ 5 minor</b> · <b>Possible = 1 major + 1 minor หรือ 3 minor</b> · Right-sided IE ใน PWID: เชื้อ <b>S. aureus ส่วนใหญ่</b>, ภาวะแทรกซ้อน = <b>septic pulmonary emboli</b> (nodule/cavity หลายจุด) · รักษา MSSA ด้วย <b>cloxacillin/cefazolin</b>, MRSA/ไม่ทราบ → vancomycin · ผู้ป่วยรายนี้มี <b>major 2 + minor 2 (IVDU, fever) → definite IE</b>",
+"wrong": {
+"A": "<b>มี positive culture และ vegetation ชัดเจน</b> จึงไม่ใช่ 0",
+"B": "นับแค่ <b>blood culture หรือ echo อย่างเดียว</b> ลืมอีกข้อ",
+"D": "Modified Duke มี <b>major แค่ 2 หมวด</b> จึงนับได้สูงสุด 2 · <b>IVDU/fever เป็น minor</b>",
+"E": "<b>TTE พบ vegetation แล้วนับ major ได้เลย</b> · TEE ใช้เมื่อ TTE ไม่ชัด, <b>prosthetic valve, สงสัย abscess</b> — tricuspid valve มักเห็นชัดใน TTE"
+},
+"trap": "นับ <b>IVDU หรือไข้เป็น major</b> จนตอบ 3 — <b>สองอย่างนี้เป็น minor</b>",
+"summary": [
+"Duke major = blood culture (<b>typical organism ≥2 ขวด</b>) + <b>endocardial involvement (echo)</b>",
+"<b>Definite IE = 2 major</b> / 1 major + 3 minor / 5 minor",
+"IVDU + <b>Carvallo sign (TR murmur เพิ่มตอนหายใจเข้า)</b> → tricuspid IE, S. aureus, <b>septic pulmonary emboli</b>",
+"<b>TTE พบ vegetation พอ</b>; TEE เมื่อ <b>prosthetic valve / สงสัย abscess</b> / TTE ไม่ชัด"
+],
+"variants": [
+"ถ้า culture ขึ้น S. epidermidis 1 ใน 2 ขวด → <b>ไม่เข้า major</b> (contaminant) → <b>นับ minor ได้แค่บางกรณี</b>",
+"ถ้ามี 1 major + fever + IVDU + Janeway lesion (3 minor) → <b>definite IE</b>",
+"ถ้าถามยาเริ่มต้นใน MSSA tricuspid IE → <b>cloxacillin</b> (หรือ cefazolin)"
+],
+"opinion": "เห็นด้วยกับคีย์ C <b>มั่นใจสูง</b> — <b>major criteria มีแค่ 2 หมวด</b> (microbiology + imaging) และเข้าทั้งสอง · <b>IVDU และไข้เป็น minor criteria</b>"
+},
+"Prac|RoX|3": {
+"interp": "เจ็บอกแบบ ischemia + <b>STE II, III, aVF</b> + reciprocal ใน I, aVL → <b>inferior STEMI</b> → RCA · ก่อนให้ nitroglycerin ต้องแยก <b>RV infarction</b>",
+"wrong": {
+"A": "LAD ให้ <b>STE ใน V1–V4 (anterior)</b> ไม่ใช่ II, III, aVF",
+"C": "LCx ให้ <b>lateral STE (I, aVL, V5–V6)</b> · papillary muscle rupture <b>เกิดวันที่ 2–7</b> ไม่ใช่สิ่งที่เช็กก่อนให้ nitrate",
+"D": "LAD และ septal rupture (VSD) เป็น<b>ภาวะแทรกซ้อนช้า</b> <b>ไม่เกี่ยวกับการให้ nitrate</b>",
+"E": "RCA ถูก และ AV block ก็พบได้ใน inferior MI แต่<b>ไม่ใช่ข้อห้ามของ nitrate</b> — สิ่งที่<b>ต้องแยกก่อนให้ nitrate คือ RV infarction</b>"
+},
+"trap": "เลือก E เพราะจำได้ว่า <b>inferior MI ทำให้เกิด heart block</b> — แต่คำถามผูกกับ nitroglycerin ซึ่ง<b>อันตรายใน RV infarct</b>",
+"summary": [
+"<b>II, III, aVF = inferior = RCA</b> (ส่วนใหญ่)",
+"Inferior STEMI ทุกราย → <b>right-sided ECG (V4R)</b>",
+"RV infarct: <b>hypotension + ↑JVP + clear lungs</b> → ให้น้ำเกลือ, <b>ห้าม nitrate/morphine/diuretic</b>",
+"Inferior MI ยังเสี่ยง <b>bradycardia/AV block</b> และ <b>posteromedial papillary muscle rupture</b>"
+],
+"variants": [
+"ถ้า STE V1–V4 → <b>LAD, anterior MI</b> (เสี่ยง LV aneurysm, VSD, cardiogenic shock)",
+"ถ้า inferior STEMI + SBP 80 + JVP สูง + ปอดใส → <b>IV NSS bolus</b> (ไม่ใช่ furosemide)",
+"ถ้าวันที่ 3 มี new holosystolic murmur + pulmonary edema ฉับพลัน → <b>papillary muscle rupture</b> (acute MR)"
+],
+"opinion": "เห็นด้วยกับคีย์ B <b>มั่นใจสูง</b> — inferior STEMI ส่วนใหญ่จาก RCA และสิ่งที่ต้องเช็กก่อนให้ nitrate คือ <b>RV infarction (preload dependent → hypotension)</b>"
+},
+"Prac|RoX|4": {
+"interp": "ประวัติ TB + right-sided HF เด่น (ascites, hepatomegaly, edema) + <b>Kussmaul sign</b> + pericardial knock + echo <b>septal bounce</b> และ e′ ไม่ลด → <b>constrictive pericarditis</b>",
+"why": "Constrictive pericarditis: pericardium หนา/แข็ง (calcify) → <b>หัวใจขยายตัวไม่ได้ในช่วง diastole</b> · สาเหตุ: idiopathic/viral, หลังผ่าตัดหัวใจ, radiation และใน<b>ประเทศกำลังพัฒนา (รวมไทย) TB เป็นสาเหตุสำคัญ</b> · อาการ: right-sided HF เด่น (<b>ascites มากกว่า edema</b>, hepatomegaly) · ตรวจร่างกาย: JVP สูง + <b>prominent y descent</b>, <b>Kussmaul sign</b>, <b>pericardial knock</b> (early diastolic sound) · แยกจาก restrictive cardiomyopathy (RCM): CP → <b>ventricular interdependence</b> (septal bounce, respiratory variation ของ mitral inflow >25%), <b>e′ ปกติหรือสูง</b> (myocardium ปกติ; medial e′ > lateral = annulus reversus), pericardium หนา/calcified ใน CT/MRI, BNP ปกติหรือสูงเล็กน้อย · RCM → e′ ลดลง, ไม่มี interdependence, <b>BNP สูงมาก, biatrial enlargement</b>, สาเหตุ amyloidosis/sarcoidosis/hemochromatosis · Cath: equalization of diastolic pressures + <b>dip-and-plateau (square root sign)</b> พบได้ทั้งคู่ · รักษา: diuretic ช่วยอาการ, <b>TB → anti-TB (± steroid)</b> · chronic/calcified → <b>pericardiectomy</b>",
+"wrong": {
+"A": "RCM ก็มี Kussmaul และ EF ปกติได้ แต่ <b>tissue Doppler e′ ต้องลดลง</b> และ<b>ไม่มี septal bounce/knock</b>",
+"C": "Tamponade: <b>pulsus paradoxus, Beck triad</b>, effusion ใน echo, <b>y descent หายไป</b> — <b>ไม่มี knock</b>",
+"D": "DCM มี <b>EF ลดลงและหัวใจโต</b>",
+"E": "RV infarction <b>เกิดเฉียบพลันร่วมกับ inferior STEMI</b> <b>ไม่ใช่ ascites ค่อยเป็นค่อยไป</b>หลัง TB"
+},
+"trap": "<b>เลือก restrictive cardiomyopathy</b> เพราะเห็น Kussmaul sign + EF ปกติ — ตัวแยกคือ <b>e′ (ปกติใน CP, ลดใน RCM)</b> และ <b>septal bounce</b>",
+"summary": [
+"CP: TB/post-op/radiation · <b>knock, Kussmaul, prominent y descent</b>, <b>ascites เด่น</b>",
+"CP vs RCM: <b>e′ ปกติ + septal bounce + resp. variation → CP</b> · <b>e′ ต่ำ + BNP สูงมาก</b> → RCM",
+"Tamponade: <b>pulsus paradoxus, y descent หาย</b>; CP: <b>y descent ชัด</b>",
+"รักษา CP เรื้อรัง = <b>pericardiectomy</b>; TB pericarditis → <b>anti-TB</b>"
+],
+"variants": [
+"ถ้า echo e′ ลดลง + biatrial enlargement + low voltage ECG กับ LVH ใน echo → <b>restrictive cardiomyopathy</b> (amyloidosis)",
+"ถ้ามี pulsus paradoxus + effusion + hypotension → <b>cardiac tamponade</b> → <b>pericardiocentesis</b>",
+"ถ้าถามการรักษาที่หายขาดของ chronic calcific CP → <b>pericardiectomy</b>"
+],
+"opinion": "เห็นด้วยกับคีย์ B <b>มั่นใจสูง</b> — <b>knock + septal bounce + tissue Doppler e′ ปกติ</b> (annulus paradoxus) + <b>ประวัติ TB</b> เป็นลักษณะ constrictive pericarditis ที่แยกจาก restrictive cardiomyopathy"
+},
+"Prac|RoX|5": {
+"interp": "มะเร็งปอดแพร่กระจาย + <b>hypotension + JVP สูง + muffled heart sound</b> (Beck triad) + <b>pulsus paradoxus 18 mmHg</b> → malignant pericardial effusion with tamponade",
+"why": "Cardiac tamponade = ความดันใน pericardium สูงจน<b>กด diastolic filling → stroke volume ↓</b> · <b>ความเร็วของการสะสมสำคัญกว่าปริมาณ</b> · สาเหตุ: <b>malignancy</b> (ปอด, เต้านม, lymphoma), TB, uremia, หลัง MI/ผ่าตัด, aortic dissection, trauma · Beck triad: <b>hypotension + ↑JVP + muffled heart sounds</b> · Pulsus paradoxus: <b>SBP ลด >10 mmHg ตอนหายใจเข้า</b> (ventricular interdependence) · JVP: <b>y descent หายไป</b> · ECG: low voltage, <b>electrical alternans</b> · Echo (ยืนยัน): effusion + <b>RA collapse ช่วง systole, RV diastolic collapse</b>, IVC plethora · รักษา: <b>pericardiocentesis</b> (echo-guided, subxiphoid) ทันทีเมื่อ hemodynamic compromise · ระหว่างรอ: <b>IV fluid</b> ประคอง preload · <b>ห้าม diuretic, nitrate, ยาที่ลด preload/afterload</b>, positive-pressure ventilation ถ้าเลี่ยงได้ (ลด venous return) · Malignant effusion มักกลับเป็นซ้ำ → <b>ใส่ drain ค้าง, pericardial window</b>, sclerosis · ข้อยกเว้น: tamponade จาก <b>aortic dissection/trauma/free wall rupture</b> → <b>ผ่าตัดด่วน ไม่ใช่เจาะ</b>",
+"wrong": {
+"A": "Furosemide <b>ลด preload → ความดันตกมากขึ้น</b>ในผู้ป่วยที่ต้องพึ่ง preload",
+"C": "Nitroglycerin <b>ลด preload และความดัน</b> → อันตราย",
+"D": "Beta-blocker <b>กด tachycardia ซึ่งเป็นกลไกชดเชยเดียว</b>ในการรักษา cardiac output",
+"E": "CABG ไม่เกี่ยว — <b>ไม่ใช่ ischemia</b>; ผ่าตัดด่วนใช้เฉพาะ <b>tamponade จาก dissection/trauma/free wall rupture</b>"
+},
+"trap": "เห็น JVP สูง + เหนื่อย แล้ว<b>ให้ furosemide แบบ heart failure</b> — ใน tamponade <b>ต้องรักษา preload และเจาะระบาย</b>",
+"summary": [
+"<b>Beck triad + pulsus paradoxus >10 mmHg</b> = tamponade",
+"Echo: <b>RA systolic collapse, RV diastolic collapse</b>, IVC plethora · ECG: <b>electrical alternans</b>",
+"Unstable → <b>pericardiocentesis ทันที</b>; ระหว่างรอ<b>ให้ IV fluid</b>",
+"<b>ห้าม diuretic/nitrate/vasodilator</b> · dissection/trauma → <b>ผ่าตัด ไม่เจาะ</b>"
+],
+"variants": [
+"ถ้า tamponade จาก type A aortic dissection → <b>ผ่าตัดด่วน</b> (ไม่ทำ pericardiocentesis)",
+"ถ้า effusion ปานกลางแต่ hemodynamics ปกติไม่มี collapse → <b>หาสาเหตุ/ติดตาม ไม่ต้องเจาะด่วน</b>",
+"ถ้า JVP สูง + Kussmaul + knock + ประวัติ TB นาน → <b>constrictive pericarditis</b>"
+],
+"opinion": "เห็นด้วยกับคีย์ B <b>มั่นใจสูง</b> — <b>Beck triad + pulsus paradoxus >10 mmHg</b> ใน malignant effusion = cardiac tamponade ที่ hypotension แล้ว <b>ต้องระบายทันที</b>"
+},
+"Prac|RoX|6": {
+"interp": "WPW + AF ที่ wide, irregularly irregular, QRS เปลี่ยนรูปร่าง, ~200/min = <b>pre-excited AF</b> (นำผ่าน accessory pathway) · ถามยาที่<b>ต้องหลีกเลี่ยง → AV nodal blocker</b>",
+"why": "Pre-excited AF: AF ใน WPW → impulse ลงสู่ ventricle ผ่าน <b>accessory pathway ซึ่งไม่มี decremental conduction</b> แบบ AV node → ventricular rate สูงมาก (>250) → เสี่ยง <b>VF/sudden death</b> · ECG: <b>irregularly irregular + wide QRS</b> + รูปร่าง QRS เปลี่ยนไปมา (fusion ระดับต่างๆ) + rate สูงมาก · <b>ห้าม AV nodal blocker</b> (จำ ABCD: <b>Adenosine, Beta-blocker, Calcium channel blocker non-DHP (verapamil/diltiazem), Digoxin</b>) และ <b>IV amiodarone</b> (2014 AHA/ACC/HRS: potentially harmful) → block AV node ทำให้ <b>impulse ลงทาง accessory pathway มากขึ้น</b> · Unstable → <b>synchronized cardioversion</b> ทันที · Stable → ยาที่ชะลอการนำใน accessory pathway: <b>procainamide</b> หรือ <b>ibutilide</b> (หรือ elective cardioversion) · ระยะยาว: <b>catheter ablation ของ accessory pathway</b> (curative, แนะนำในผู้ที่มี pre-excited AF) · เทียบกับ orthodromic AVRT (narrow regular SVT ใน WPW): <b>adenosine/vagal ใช้ได้</b>",
+"wrong": {
+"A": "Procainamide <b>ชะลอการนำผ่าน accessory pathway</b> — ยาแนะนำใน <b>pre-excited AF ที่ stable</b>",
+"B": "Ibutilide เป็น<b>ทางเลือกที่แนะนำเช่นกัน</b> (ระวัง <b>QT prolongation/torsades</b>)",
+"D": "Synchronized cardioversion <b>ใช้ได้เสมอ</b> และ<b>จำเป็นทันทีถ้า unstable</b>",
+"E": "<b>ไฟล์ถือว่าใช้ได้</b> แต่ guideline ปัจจุบันจัด IV amiodarone เป็น <b>potentially harmful ใน pre-excited AF</b> ด้วย — ไม่ควรเลือกใช้ในชีวิตจริง (ข้อนี้เป็น<b>จุดอ่อนของโจทย์</b>)"
+},
+"trap": "เห็น tachycardia แล้ว<b>ให้ adenosine/verapamil</b> เพื่อ 'ช้าลง' — ใน pre-excited AF <b>ยิ่งเร็วขึ้นจน VF</b>",
+"summary": [
+"Pre-excited AF = <b>irregular + wide + QRS เปลี่ยนรูป</b> + rate สูงมาก",
+"ห้าม ABCD (<b>adenosine, beta-blocker, non-DHP CCB, digoxin</b>) + <b>IV amiodarone</b>",
+"Stable → <b>procainamide/ibutilide</b> · Unstable → <b>synchronized cardioversion</b>",
+"ระยะยาว → <b>catheter ablation</b> ของ accessory pathway"
+],
+"variants": [
+"ถ้า WPW + narrow regular tachycardia (orthodromic AVRT) stable → <b>vagal maneuver/adenosine ใช้ได้</b>",
+"ถ้า pre-excited AF + hypotension → <b>synchronized cardioversion</b>",
+"ถ้าถามการรักษาระยะยาว → <b>radiofrequency catheter ablation</b>"
+],
+"opinion": "เห็นด้วยกับคีย์ C <b>ความมั่นใจปานกลาง-สูง</b> — <b>adenosine (AV nodal blocker) เป็นคำตอบคลาสสิก</b>ที่ต้องหลีกเลี่ยง · แต่<b>โจทย์มีจุดอ่อน</b>: guideline AF ของ AHA/ACC/HRS 2014 (และฉบับ 2023) จัด <b>IV amiodarone ไว้ในกลุ่ม potentially harmful</b> ใน pre-excited AF ด้วย (เพราะฤทธิ์ blocking AV node และมีรายงาน VF) → ตัวเลือก E ก็ 'ควรหลีกเลี่ยง' เช่นกัน · <b>ถ้าต้องเลือกข้อเดียวยังตอบ adenosine</b>"
+},
+"Prac|RoX|7": {
+"interp": "Ascending symmetric flaccid weakness + <b>areflexia</b> หลังท้องเสีย 2 สัปดาห์ + CSF <b>protein สูง cell ปกติ</b> (albuminocytologic dissociation) → GBS → เชื้อนำ = <b>C. jejuni</b>",
+"why": "Guillain-Barré syndrome (GBS): acute immune-mediated polyradiculoneuropathy · 2/3 มีการติดเชื้อนำ <b>1–4 สัปดาห์ก่อน</b>: <b>Campylobacter jejuni (พบบ่อยที่สุด)</b>, CMV, EBV, <i>Mycoplasma</i>, Zika, influenza, SARS-CoV-2 · กลไก <b>molecular mimicry</b>: lipooligosaccharide ของ C. jejuni คล้าย <b>ganglioside (GM1, GD1a)</b> → antibody ทำลายเส้นประสาท · Subtype: <b>AIDP</b> (demyelinating, พบมากในตะวันตก), <b>AMAN</b> (axonal, anti-GM1, สัมพันธ์ C. jejuni, พบมากในเอเชีย, ฟื้นช้ากว่า), <b>Miller Fisher</b> (ophthalmoplegia + ataxia + areflexia, <b>anti-GQ1b</b>) · ลักษณะ: อ่อนแรงขึ้นจากขา symmetric, <b>areflexia</b>, sensory เล็กน้อย, <b>autonomic dysfunction (arrhythmia, BP แกว่ง)</b>, <b>เป็นมากสุดภายใน 4 สัปดาห์</b> · CSF: <b>albuminocytologic dissociation</b> (อาจปกติใน 1 สัปดาห์แรก) · NCS ยืนยัน subtype · ติดตาม FVC (<b>intubate ถ้า FVC <20 mL/kg</b>, NIF > −30) · รักษา: <b>IVIG 0.4 g/kg/day × 5 วัน หรือ plasma exchange</b> (เท่ากัน, ไม่ให้ร่วมกัน) · <b>steroid ไม่ได้ผล</b>",
+"wrong": {
+"B": "CMV เป็น<b>เชื้อนำ GBS อันดับ 2</b> (มักมี sensory เด่น, ผู้หญิงอายุน้อย) แต่ไม่ใช่คลาสสิกที่สุด และ<b>ไม่ได้ทำให้ท้องเสีย</b>",
+"C": "EBV เป็นเชื้อนำได้แต่<b>พบน้อยกว่า</b> และ<b>ไม่สัมพันธ์กับท้องเสีย</b>",
+"D": "Mycoplasma นำมา<b>หลังอาการทางเดินหายใจ</b> ไม่ใช่ท้องเสีย",
+"E": "Zika สัมพันธ์กับ <b>GBS ในการระบาด</b> แต่ไม่ใช่เชื้อนำคลาสสิกและ<b>ไม่มีประวัติท้องเสีย</b>"
+},
+"trap": "<b>ตอบ CMV</b> เพราะจำได้ว่าเป็นเชื้อนำที่พบบ่อย — แต่<b>ประวัติท้องเสียชี้ C. jejuni</b>",
+"summary": [
+"GBS: <b>ascending flaccid weakness + areflexia</b> + albuminocytologic dissociation",
+"Antecedent infection อันดับ 1 = <b>C. jejuni</b> (<b>molecular mimicry, AMAN, anti-GM1</b>)",
+"Miller Fisher = <b>ophthalmoplegia + ataxia + areflexia</b>, <b>anti-GQ1b</b>",
+"<b>ติดตาม FVC</b> · รักษา <b>IVIG หรือ PLEX</b> · <b>steroid ไม่ช่วย</b>"
+],
+"variants": [
+"ถ้าถามการรักษา → <b>IVIG หรือ plasma exchange</b> (ไม่ใช่ steroid)",
+"ถ้ามี ophthalmoplegia + ataxia + areflexia → <b>Miller Fisher</b> (anti-GQ1b)",
+"ถ้าอาการค่อยเป็นมากกว่า 8 สัปดาห์ → <b>CIDP</b> (ตอบสนอง steroid)"
+],
+"opinion": "เห็นด้วยกับคีย์ A <b>มั่นใจสูง</b> — <b>GBS หลังท้องเสีย → Campylobacter jejuni</b> (antecedent infection ที่พบบ่อยที่สุด, สัมพันธ์กับ AMAN/anti-GM1)"
+},
+"Prac|RoX|8": {
+"interp": "Resting tremor + bradykinesia + cogwheel rigidity ข้างเดียว = <b>Parkinson disease</b> · อายุ 70 + <b>รบกวนการเขียน/เดินมาก</b> → <b>levodopa-carbidopa</b>",
+"why": "Parkinson disease: สูญเสีย dopaminergic neuron ใน <b>substantia nigra pars compacta</b> (Lewy body, α-synuclein) · วินิจฉัย: <b>bradykinesia</b> + resting tremor และ/หรือ rigidity · เริ่ม<b>ข้างเดียว asymmetric</b>, ตอบสนองต่อ levodopa ดี · ยา: (1) <b>Levodopa/carbidopa</b> (carbidopa = peripheral dopa decarboxylase inhibitor ลดคลื่นไส้/hypotension) — <b>ได้ผลต่อ motor ดีที่สุด</b>, ระยะยาวเกิด <b>motor fluctuation (wearing-off) และ dyskinesia</b> · (2) <b>Dopamine agonist</b> (pramipexole, ropinirole, rotigotine) — dyskinesia น้อยกว่า แต่ <b>impulse control disorder, hallucination, somnolence, edema</b> มากกว่า → ใช้ในคนอายุน้อยอาการน้อย · (3) <b>MAO-B inhibitor</b> (selegiline, rasagiline) — ผลน้อย ใช้ในอาการเล็กน้อย · (4) Amantadine — ผลน้อย, <b>ใช้รักษา dyskinesia</b> · (5) Anticholinergic (trihexyphenidyl) — <b>เฉพาะ tremor เด่นในคนอายุน้อย</b>, <b>หลีกเลี่ยงในผู้สูงอายุ</b> (confusion, retention) · หลักปัจจุบัน: <b>อาการกระทบชีวิตประจำวันหรืออายุมาก → levodopa ได้เลย</b> (ไม่ต้องหน่วงการใช้) · <b>DBS</b> (STN/GPi) สำหรับ motor fluctuation/dyskinesia ที่ยาคุมไม่ได้",
+"wrong": {
+"B": "Selegiline monotherapy ผลน้อย เหมาะกับ<b>อาการเล็กน้อยระยะแรก</b> <b>ไม่พอสำหรับ functional impairment มาก</b>",
+"C": "Amantadine <b>ผลต่อ motor น้อย</b> ใช้หลักในการคุม <b>levodopa-induced dyskinesia</b>",
+"D": "Anticholinergic <b>ช่วย tremor เป็นหลัก</b> แต่ใน<b>อายุ 70 เสี่ยง confusion, ปัสสาวะคั่ง</b>, ท้องผูก — หลีกเลี่ยง",
+"E": "DBS <b>เป็นการผ่าตัด ไม่ใช่ยา</b> และใช้ใน <b>PD ระยะหลังที่มี motor fluctuation</b> ทั้งที่ตอบสนองต่อ levodopa"
+},
+"trap": "คิดว่าต้อง <b>'ยืด' การเริ่ม levodopa</b> ไว้ก่อนเสมอ — ใน<b>ผู้สูงอายุที่อาการกระทบชีวิตประจำวัน levodopa คือตัวแรก</b>",
+"summary": [
+"PD: <b>bradykinesia + resting tremor/rigidity</b>, <b>asymmetric</b>, ตอบสนอง levodopa",
+"อายุมาก/อาการมาก → <b>levodopa-carbidopa</b>",
+"อายุน้อยอาการน้อย → <b>dopamine agonist หรือ MAO-B inhibitor</b>",
+"Anticholinergic <b>หลีกเลี่ยงในผู้สูงอายุ</b> · DBS เมื่อ <b>motor fluctuation ดื้อยา</b>"
+],
+"variants": [
+"ถ้าอายุ 45 อาการเล็กน้อย → <b>dopamine agonist หรือ MAO-B inhibitor</b>",
+"ถ้า PD ใช้ levodopa นานแล้วมี peak-dose dyskinesia → <b>amantadine</b>",
+"ถ้า tremor ทั้งสองข้างตอนถือของ ดีขึ้นหลังดื่มเหล้า → <b>essential tremor</b> (propranolol)"
+],
+"opinion": "เห็นด้วยกับคีย์ A <b>มั่นใจสูง</b> — ผู้สูงอายุที่มี <b>functional impairment ชัด → levodopa ได้ผลดีที่สุด</b> เสี่ยง psychiatric side effect จาก dopamine agonist/anticholinergic น้อยกว่า"
+},
+"Prac|RoX|9": {
+"interp": "หญิงอายุ 28 + เจ็บตาเวลากลอกตา + ตามัวข้างเดียว + RAPD = <b>optic neuritis</b> + เคยมี<b>ขาชาหายเอง 8 เดือนก่อน</b> + <b>periventricular lesions</b> → MS",
+"why": "Multiple sclerosis: <b>autoimmune demyelination ของ CNS</b>, หญิงอายุ 20–40 · อาการเริ่ม: <b>optic neuritis</b> (ปวดเวลากลอกตา, central scotoma, color desaturation, RAPD, disc บวมหรือปกติ = retrobulbar), sensory symptom, <b>internuclear ophthalmoplegia</b> (MLF), transverse myelitis บางส่วน, <b>Lhermitte sign</b>, <b>Uhthoff</b> (แย่ลงเมื่อร้อน) · McDonald criteria: ต้องมี <b>dissemination in space</b> (lesion ≥2 ใน 4 ตำแหน่ง: <b>periventricular, cortical/juxtacortical, infratentorial, spinal cord</b>; 2024 เพิ่ม optic nerve) และ <b>dissemination in time</b> (attack 2 ครั้ง, หรือ enhancing + non-enhancing lesion พร้อมกัน, หรือ <b>CSF oligoclonal bands</b>) · MRI: <b>Dawson fingers</b> (ovoid lesion ตั้งฉาก ventricle) · NMOSD แยกโดย: <b>anti-AQP4 IgG</b>, optic neuritis รุนแรง/ทั้งสองข้าง/ลามถึง chiasm, <b>longitudinally extensive transverse myelitis ≥3 segments</b>, <b>area postrema syndrome (สะอึก/อาเจียน)</b>, พบมากในเอเชีย · รักษา acute attack: <b>IV methylprednisolone 1 g × 3–5 วัน</b> · ระยะยาว: <b>disease-modifying therapy</b> (interferon-β, ocrelizumab, natalizumab ฯลฯ)",
+"wrong": {
+"A": "NMOSD: optic neuritis รุนแรง/ทั้งสองข้าง + <b>LETM ≥3 segment + anti-AQP4</b> — ประวัติชาขาเล็กน้อยหายเองและ <b>periventricular lesion เข้ากับ MS มากกว่า</b>",
+"C": "NAION: ผู้สูงอายุมี vascular risk, <b>ตามัวทันทีตอนตื่นนอนโดยไม่ปวด</b>, <b>altitudinal field defect</b>",
+"D": "GCA: <b>อายุ >50, ปวดขมับ, jaw claudication</b>, ESR สูง, ตามัว<b>ไม่ปวดเวลากลอกตา</b>",
+"E": "Optic nerve glioma: <b>เด็ก (NF1)</b>, <b>ตามัวค่อยเป็นค่อยไป proptosis</b> — ไม่ใช่ acute painful"
+},
+"trap": "<b>เลือก NMOSD</b> เพราะเห็น optic neuritis — ต้องดูลักษณะ lesion: <b>periventricular + episode เล็กน้อยหายเอง = MS</b>",
+"summary": [
+"Optic neuritis: <b>ปวดเวลากลอกตา + ตามัว + RAPD</b> ± color desaturation",
+"MS ต้อง <b>DIS + DIT</b> (MRI ± <b>oligoclonal bands</b>)",
+"NMOSD: <b>anti-AQP4, LETM ≥3 segments</b>, <b>area postrema</b>, optic neuritis รุนแรง",
+"Acute attack → <b>IV methylprednisolone</b>"
+],
+"variants": [
+"ถ้ามี LETM ≥3 segments + anti-AQP4 positive → <b>NMOSD</b>",
+"ถ้าอายุ 70 ตามัวไม่ปวดตอนตื่นนอน + altitudinal defect → <b>NAION</b>",
+"ถ้า optic neuritis ครั้งแรก MRI ปกติ ไม่มีอาการอื่น → <b>clinically isolated syndrome</b> (ยังไม่ใช่ MS)"
+],
+"opinion": "เห็นด้วยกับคีย์ B <b>มั่นใจสูง</b> — optic neuritis + อาการทางระบบประสาทครั้งก่อน<b>ต่างตำแหน่งต่างเวลา</b> + periventricular lesion = <b>dissemination in time and space</b>"
+},
+"Prac|RoX|10": {
+"interp": "ติดสุรา + <b>confusion + ophthalmoplegia (nystagmus, CN VI palsy) + ataxia</b> → Wernicke encephalopathy → <b>IV thiamine</b> ก่อนให้ glucose",
+"why": "Wernicke encephalopathy = ขาด <b>thiamine (vitamin B1)</b> ซึ่งเป็น cofactor ของ pyruvate dehydrogenase, α-ketoglutarate dehydrogenase, transketolase → <b>สมองใช้ glucose ไม่ได้</b> → รอยโรคที่ <b>mammillary bodies</b>, medial thalamus, periaqueductal gray · กลุ่มเสี่ยง: <b>alcohol use disorder, hyperemesis, หลัง bariatric surgery/gastrectomy</b>, malnutrition, refeeding · Triad (<b>ครบเพียง ~10–20%</b>): encephalopathy/confusion + <b>ophthalmoplegia/nystagmus (CN VI palsy)</b> + ataxia → <b>สงสัยแค่ข้อเดียวในกลุ่มเสี่ยงก็ให้ยาเลย</b> · รักษา: <b>IV thiamine ขนาดสูง</b> (เช่น 500 mg IV tid × 2–3 วัน แล้ว 250 mg/วัน) <b>ก่อนหรือพร้อม glucose</b> · ให้ glucose ก่อน → ใช้ thiamine ที่เหลือหมด → อาการแย่ลง · <b>แก้ magnesium</b> ด้วย (cofactor ของ thiamine-dependent enzyme) · ถ้าไม่รักษา → <b>Korsakoff syndrome</b>: anterograde + retrograde amnesia, <b>confabulation</b> (มักไม่หาย) · <b>ophthalmoplegia ตอบสนองเร็วสุด</b> (ชั่วโมง–วัน), ataxia และ memory ช้ากว่า · ในห้องฉุกเฉิน ผู้ป่วยซึมที่ hypoglycemia: ไม่ต้องรอ — <b>ให้ thiamine พร้อม dextrose</b>",
+"wrong": {
+"B": "Dextrose ก่อน thiamine อาจกระตุ้นหรือ<b>ทำให้ Wernicke แย่ลง</b> (ถ้า <b>hypoglycemia จริงให้พร้อม thiamine ได้</b>)",
+"C": "Naloxone ใช้ใน <b>opioid overdose (coma + pinpoint pupils + RR ต่ำ)</b> ไม่ใช่ ophthalmoplegia + ataxia",
+"D": "Magnesium <b>ควรแก้ร่วมด้วยเพราะเป็น cofactor</b> แต่<b>ไม่ใช่การรักษาหลัก</b>",
+"E": "Folate <b>ไม่รักษา Wernicke</b> และ <b>oral ไม่เหมาะในภาวะเฉียบพลัน</b>"
+},
+"trap": "<b>ให้ dextrose ก่อน</b>ในผู้ติดสุราที่ซึม — ต้อง <b>thiamine ก่อนหรือพร้อมกัน</b>",
+"summary": [
+"Wernicke triad: <b>confusion + ophthalmoplegia/nystagmus + ataxia</b> (ครบไม่บ่อย)",
+"<b>IV thiamine ขนาดสูง ก่อน/พร้อม glucose</b> · แก้ Mg ด้วย",
+"ไม่รักษา → <b>Korsakoff (amnesia + confabulation)</b>",
+"กลุ่มเสี่ยง: <b>alcohol, hyperemesis, bariatric/gastrectomy</b>, refeeding"
+],
+"variants": [
+"ถ้ามีความจำเสื่อม + confabulation เรื้อรัง → <b>Korsakoff syndrome</b>",
+"ถ้า coma + pinpoint pupils + RR 4/min → <b>naloxone</b>",
+"ถ้าผู้ติดสุรามี high-output HF + edema → <b>wet beriberi</b> (thiamine เช่นกัน)"
+],
+"opinion": "เห็นด้วยกับคีย์ A <b>มั่นใจสูง</b> — <b>triad ของ Wernicke encephalopathy</b> ในผู้ติดสุรา → <b>IV thiamine ก่อน/พร้อม glucose</b>"
+},
+"Prac|RoX|11": {
+"interp": "<b>Thunderclap headache</b> (สูงสุดในไม่กี่วินาที, worst headache) + neck stiffness → สงสัย SAH · <b>CT ปกติที่ 8 ชม.</b> (>6 ชม. sensitivity ลดลง) → <b>LP หา xanthochromia</b>",
+"why": "Subarachnoid hemorrhage (SAH): ~85% จาก <b>ruptured saccular (berry) aneurysm</b> (ACom มากสุด, <b>PCom → CN III palsy</b>) · ปัจจัยเสี่ยง: HTN, สูบบุหรี่, ADPKD, Ehlers-Danlos, ประวัติครอบครัว · อาการ: <b>thunderclap headache</b>, meningismus, vomiting, หมดสติชั่วคราว, sentinel headache ก่อนหน้า · Non-contrast CT: <b>sensitivity ~100% ถ้าทำภายใน 6 ชม.</b> (Ottawa SAH rule, CT รุ่นใหม่) แล้วลดลงเรื่อยๆ (~90% วันแรก, ~50% ที่ 1 สัปดาห์) · <b>CT ปกติ + สงสัยสูง → LP</b>: <b>xanthochromia</b> (bilirubin จากการสลาย RBC; ต้องใช้เวลา <b>≥12 ชม. หลังเริ่มปวด</b>) และ <b>RBC ไม่ลดลงระหว่างหลอด 1→4</b> (ต่างจาก traumatic tap) · LP positive → <b>CTA/DSA</b> หา aneurysm · ภาวะแทรกซ้อน: <b>rebleeding</b> (24 ชม.แรก), <b>vasospasm</b> (วันที่ 4–14 → ให้ <b>nimodipine</b> 60 mg q4h × 21 วัน), hydrocephalus, <b>hyponatremia</b> (SIADH/cerebral salt wasting) · รักษา: <b>securing aneurysm (coiling/clipping) เร็ว</b>, คุม SBP <160",
+"wrong": {
+"A": "MRI (FLAIR/SWI) ช่วยได้บ้างแต่<b>ไม่ใช่ขั้นตอนมาตรฐานถัดไป</b>และหาได้ไม่ทุกที่",
+"C": "ปล่อยกลับบ้าน = <b>พลาด SAH</b> ซึ่งเสี่ยง <b>rebleeding ถึงตาย</b>",
+"D": "CTA บางแนวทางใช้แทน LP ได้ แต่พบ <b>incidental aneurysm ได้ ~2–3%</b> และ<b>ไม่ตัด SAH ที่ไม่ใช่ aneurysm</b> — มาตรฐานในข้อสอบคือ LP",
+"E": "EEG <b>ไม่มีบทบาทในการวินิจฉัย SAH</b>"
+},
+"trap": "เห็น <b>CT ปกติแล้วปล่อยกลับ</b> — CT ที่เกิน 6 ชม. <b>ตัด SAH ไม่ได้</b>",
+"summary": [
+"Thunderclap headache = <b>SAH จนกว่าจะพิสูจน์ว่าไม่ใช่</b>",
+"CT <b>ภายใน 6 ชม. sensitivity ~100%</b>; หลังจากนั้นลดลง",
+"CT ปกติ → <b>LP (≥12 ชม. หลังปวด) หา xanthochromia</b>",
+"<b>Nimodipine</b> ป้องกัน vasospasm (<b>วันที่ 4–14</b>)"
+],
+"variants": [
+"ถ้า CT ภายใน 3 ชม. พบเลือดใน basal cisterns → <b>CTA หา aneurysm</b>",
+"ถ้า LP เลือดลดลงจากหลอด 1 ถึง 4 และไม่มี xanthochromia → <b>traumatic tap</b>",
+"ถ้าวันที่ 7 หลัง SAH มี new focal deficit → <b>vasospasm</b>"
+],
+"opinion": "เห็นด้วยกับคีย์ B <b>มั่นใจสูง</b> — thunderclap headache + <b>CT ปกติหลัง 6 ชม. → ยังตัด SAH ไม่ได้</b> ต้อง LP ดู xanthochromia (ควรทำที่ <b>≥12 ชม. หลังเริ่มปวด</b> เพื่อให้ xanthochromia เกิดทัน)"
+},
+"Prac|RoX|12": {
+"why": "กายวิภาค: facial motor nucleus ส่วนที่เลี้ยง<b>หน้าผาก (upper face)</b> ได้รับ corticobulbar fiber จาก<b>ทั้งสองซีก</b> ส่วนใบหน้าล่างได้จาก<b>ซีกตรงข้ามเป็นหลัก</b> · <b>UMN lesion (stroke)</b> → อ่อนแรงใบหน้าส่วนล่างฝั่งตรงข้าม, <b>forehead sparing</b> (ยังย่นหน้าผาก/ยกคิ้วได้), มักมี <b>hemiparesis/dysarthria/aphasia ร่วม</b>, emotional smile อาจยังดี · LMN lesion (facial nerve/nucleus) → อ่อนแรง<b>ทั้งซีก รวมหน้าผาก</b> + ตาปิดไม่สนิท (Bell phenomenon) · ตำแหน่งตามแขนงของ CN VII: <b>stapedius → hyperacusis</b>, <b>chorda tympani → เสียรส anterior 2/3 ลิ้น</b>, greater petrosal → ตาแห้ง → อาการเหล่านี้บอกว่าเป็นperipheral ระดับต้นๆ ของเส้นประสาท · Bell's palsy: idiopathic (HSV-1), มัก<b>ปวดหลังหู (postauricular pain) นำมาก่อน</b>, เป็นภายใน 72 ชม. · รักษา: <b>prednisolone ภายใน 72 ชม.</b> (60 mg/วัน × 5 วันแล้วลด หรือ 1 mg/kg) ± antiviral ในรายรุนแรง + <b>ป้องกันกระจกตา</b> (น้ำตาเทียม, ปิดตากลางคืน) · แยก <b>Ramsay Hunt</b> (<b>vesicle ที่หู</b>, hearing loss/tinnitus/vertigo), Lyme, sarcoid, parotid tumor, GBS (bilateral)",
+"wrong": {
+"A": "ย่นหน้าผากไม่ได้ = <b>forehead involved = LMN (peripheral)</b> เช่น Bell's palsy",
+"C": "เสียรส anterior 2/3 = chorda tympani ซึ่งเป็น<b>แขนงของ facial nerve → บอก peripheral</b>",
+"D": "Hyperacusis = <b>nerve to stapedius → peripheral</b>",
+"E": "ปวดหลังหูนำมาก่อนเป็น<b>ลักษณะ Bell's palsy (peripheral)</b>"
+},
+"trap": "<b>สลับว่า forehead sparing เป็น peripheral</b> — จำว่า '<b>หน้าผากมีสองสมองดูแล</b>' stroke จึงไม่กระทบหน้าผาก",
+"summary": [
+"Forehead sparing = <b>UMN/central (stroke)</b>",
+"<b>Forehead involved + ตาปิดไม่สนิท</b> = LMN/peripheral (Bell's)",
+"<b>Hyperacusis, เสียรส 2/3 หน้า</b>, ตาแห้ง, ปวดหลังหู → <b>peripheral CN VII</b>",
+"Bell's palsy → <b>prednisolone ภายใน 72 ชม.</b> + <b>ป้องกันกระจกตา</b>"
+],
+"variants": [
+"ถ้าถามการรักษา Bell's palsy ใน 48 ชม. → <b>oral prednisolone</b> (± valacyclovir ในรายรุนแรง) + eye care",
+"ถ้ามี vesicle ที่หู + hearing loss + facial palsy → <b>Ramsay Hunt</b> (VZV) → <b>acyclovir + steroid</b>",
+"ถ้า facial palsy สองข้าง → <b>คิด GBS, Lyme, sarcoidosis, HIV</b>"
+],
+"opinion": "เห็นด้วยกับคีย์ B <b>มั่นใจสูงในหลักการ</b> (<b>forehead sparing = UMN/central</b>) · ข้อสังเกต: stem บรรยายว่า<b>ยกคิ้วขวาไม่ได้อยู่แล้ว</b> (= forehead involved = peripheral) จึง<b>ขัดกับตัวเลือก B เล็กน้อย</b> แต่คำถามเป็นเชิงสมมติ 'ถ้ามี finding ใด' จึงยังตอบ B"
+},
+"Prac|RoX|13": {
+"interp": "ชายอายุ 60 + <b>melena</b> + microcytic anemia + <b>ferritin 5, TIBC สูง, Fe ต่ำ</b> → iron deficiency anemia จาก GI blood loss → <b>EGD + colonoscopy</b>",
+"why": "Iron deficiency anemia (IDA): microcytic hypochromic, RDW สูง, platelet อาจสูง · lab: <b>ferritin ต่ำ</b> (<30 ng/mL; ตัวที่ specific ที่สุด, แต่เป็น acute phase reactant), serum iron ต่ำ, <b>TIBC สูง</b>, transferrin saturation <16–20% · ในชายทุกวัยและหญิงหมดประจำเดือน IDA = <b>GI blood loss จนกว่าจะพิสูจน์ว่าไม่ใช่</b> → <b>bidirectional endoscopy (EGD + colonoscopy)</b> หา peptic ulcer, gastritis (NSAID), <b>colorectal cancer</b> (โดยเฉพาะ right-sided ซึ่งมักเสียเลือดแฝง), angiodysplasia · ถ้าทั้งสองปกติแต่ยังขาดเหล็ก → small bowel (<b>capsule endoscopy</b>), celiac serology, <i>H. pylori</i> · แยกโรคในไทย: <b>thalassemia trait</b> (ferritin ปกติ, <b>Mentzer index MCV/RBC <13</b>, RBC count สูง), anemia of chronic disease (ferritin ปกติ/สูง, <b>TIBC ต่ำ</b>) · รักษา: <b>oral ferrous sulfate</b> (วันเว้นวันดูดซึมดีกว่า) <b>ต่ออีก 3 เดือนหลัง Hb ปกติ</b>เพื่อเติม store · Hb ควรขึ้น ~1 g/dL ใน 2–4 สัปดาห์ · IV iron เมื่อดูดซึมไม่ได้/ทนยาไม่ได้/เสียเลือดต่อเนื่อง · <b>ให้เหล็กได้ แต่ต้องหาสาเหตุด้วยเสมอ</b>",
+"wrong": {
+"A": "ให้เหล็กได้ แต่<b>ห้ามละการหาสาเหตุ</b> — อาจ<b>พลาด colorectal cancer หรือ peptic ulcer</b>",
+"C": "Bone marrow <b>ไม่จำเป็นเมื่อ lab ยืนยัน IDA ชัด</b> (ferritin 5)",
+"D": "เลือดออกทางเดินอาหารต่อเนื่องในผู้สูงอายุ <b>ต้องหาสาเหตุทันที</b> <b>ไม่ใช่รอ 6 เดือน</b>",
+"E": "B12/folate ใช้ใน <b>macrocytic anemia (MCV >100)</b> — <b>คนนี้ MCV 70</b>"
+},
+"trap": "<b>ให้เหล็กแล้วจบ</b> — IDA ในผู้ชาย/หญิงวัยหมดประจำเดือน<b>ต้องหาแหล่งเลือดออกเสมอ</b>",
+"summary": [
+"IDA: <b>ferritin ต่ำ (ตัวที่ specific ที่สุด)</b>, <b>TIBC สูง</b>, Fe ต่ำ, RDW สูง",
+"ชาย/หญิงหมดประจำเดือน + IDA → <b>EGD + colonoscopy</b>",
+"Endoscopy ปกติ → <b>capsule endoscopy, celiac, H. pylori</b>",
+"ให้เหล็กต่ออีก <b>~3 เดือนหลัง Hb ปกติ</b>"
+],
+"variants": [
+"ถ้า MCV 66 แต่ ferritin ปกติ, RBC count สูง, Mentzer <13 → <b>thalassemia trait</b> → <b>Hb typing</b>",
+"ถ้าหญิงอายุ 30 มี menorrhagia + IDA → <b>ให้เหล็ก + ประเมินทางนรีเวช</b> (ไม่ต้อง endoscopy ทันที)",
+"ถ้า EGD และ colonoscopy ปกติ → <b>capsule endoscopy หาแหล่งใน small bowel</b>"
+],
+"opinion": "เห็นด้วยกับคีย์ B <b>มั่นใจสูง</b> — iron deficiency anemia ที่ชัด (ferritin 5) ใน<b>ชายอายุ 60 ที่มี melena</b> → <b>ต้องหาแหล่งเลือดออกในทางเดินอาหาร</b>ด้วย bidirectional endoscopy"
+},
+"Prac|RoX|14": {
+"interp": "<b>MAHA (schistocytes, LDH สูง)</b> + platelet 15,000 + confusion + fever + Cr สูง + <b>PT/aPTT ปกติ</b> → TTP → <b>plasma exchange</b>",
+"why": "TTP = ขาด <b>ADAMTS13</b> (ส่วนใหญ่ acquired จาก autoantibody, บางรายกรรมพันธุ์) → <b>ultra-large vWF multimer ไม่ถูกตัด</b> → platelet microthrombi ทั่วร่างกาย · Pentad (ครบไม่บ่อย): <b>MAHA + thrombocytopenia</b> (สองข้อนี้พอเริ่มรักษา) + neuro symptoms + renal dysfunction (มักเล็กน้อย) + fever · lab: <b>schistocytes</b>, LDH สูง, indirect bilirubin สูง, haptoglobin ต่ำ, reticulocyte สูง, <b>DAT ลบ</b>, <b>PT/aPTT/fibrinogen ปกติ</b> (แยกจาก DIC) · <b>PLASMIC score ≥6</b> = high probability · ส่ง ADAMTS13 activity (<10%) แต่<b>ไม่ต้องรอผล</b> · รักษา: <b>therapeutic plasma exchange (TPE) ทันที</b> (เอา antibody ออก + เติม ADAMTS13) + <b>corticosteroid</b> + <b>caplacizumab</b> (anti-vWF) ± rituximab · ถ้า TPE ยังไม่พร้อม → <b>ให้ FFP ไปก่อน</b> · <b>หลีกเลี่ยง platelet transfusion</b> (เติมเชื้อเพลิงให้ thrombosis) ยกเว้นเลือดออกรุนแรง · ไม่รักษา mortality ~90% · แยก: HUS (<b>Shiga toxin <i>E. coli</i> O157:H7/<i>Shigella</i>, AKI เด่น, เด็ก</b>), DIC (<b>PT/aPTT ยาว, fibrinogen ต่ำ</b>), Evans (DAT บวก)",
+"wrong": {
+"A": "Platelet transfusion อาจทำให้ <b>microvascular thrombosis แย่ลง</b> — หลีกเลี่ยง<b>เว้นแต่เลือดออกรุนแรง/ทำหัตถการ</b>",
+"C": "Steroid เป็นยาเสริมร่วมกับ TPE <b>ใช้เดี่ยวไม่พอ</b>",
+"D": "IVIG <b>ใช้ใน ITP</b> — ITP <b>ไม่มี MAHA/schistocyte</b>",
+"E": "Splenectomy เป็นทางเลือกเก่าใน <b>refractory TTP</b> <b>ไม่ใช่การรักษาเร่งด่วน</b>"
+},
+"trap": "เห็น platelet 15,000 + petechiae แล้ว<b>ให้ platelet</b> — ใน <b>TTP จะยิ่งเกิด thrombosis</b>",
+"summary": [
+"<b>MAHA + thrombocytopenia + PT/aPTT ปกติ</b> → คิด TTP",
+"<b>ADAMTS13 <10%</b> ยืนยัน แต่<b>เริ่ม TPE ทันทีไม่ต้องรอ</b>",
+"<b>TPE + steroid</b> ± caplacizumab/rituximab · <b>ห้าม platelet transfusion</b>",
+"DIC แยกด้วย <b>PT/aPTT ยาว + fibrinogen ต่ำ</b>"
+],
+"variants": [
+"ถ้าเด็กมีท้องเสียเป็นเลือดนำมา + AKI + MAHA → <b>HUS</b> (Shiga toxin) → <b>supportive</b>",
+"ถ้า PT/aPTT ยาว + fibrinogen ต่ำ + sepsis → <b>DIC</b>",
+"ถ้า thrombocytopenia เดี่ยว ไม่มี schistocyte ไม่มี anemia → <b>ITP</b> → <b>steroid/IVIG</b>"
+],
+"opinion": "เห็นด้วยกับคีย์ B <b>มั่นใจสูง</b> — MAHA + thrombocytopenia + neuro + ไข้ + PT/aPTT ปกติ = <b>TTP → plasma exchange ด่วน</b> (<b>steroid เป็นยาเสริม</b> ไม่ใช่ใช้เดี่ยว)"
+},
+"Prac|RoX|15": {
+"interp": "ชายสูงอายุ + CRAB (Ca 11.8, Cr 2.1, Hb 9, lytic lesions) + <b>M-spike</b> = <b>multiple myeloma</b> · RBC <b>ซ้อนเป็นแถว</b> = rouleaux",
+"why": "Multiple myeloma: <b>clonal plasma cell neoplasm</b> ในผู้สูงอายุ · <b>CRAB</b>: <b>Calcium สูง (>11 mg/dL)</b>, <b>Renal insufficiency</b> (cast nephropathy จาก light chain, hypercalcemia), <b>Anemia (normocytic)</b>, <b>Bone lytic lesions</b> (punched-out ที่กะโหลก, ปวดหลัง, pathologic fracture) · ติดเชื้อง่าย (hypogammaglobulinemia ของ Ig ปกติ) · วินิจฉัย (IMWG): <b>clonal BM plasma cells ≥10%</b> + CRAB หรือ SLiM (BM plasma ≥60%, FLC ratio ≥100, >1 focal lesion ใน MRI) · ตรวจ: <b>SPEP + immunofixation, serum free light chain</b>, UPEP (Bence Jones), skeletal survey/low-dose whole-body CT, bone marrow · Rouleaux: protein (Ig) ในเลือดสูง → <b>ลด zeta potential</b> (ประจุลบที่ผลัก RBC ออกจากกัน) → <b>RBC ซ้อนเหมือนกองเหรียญ</b> → <b>ESR สูงมาก</b> · พบใน MGUS, Waldenström, chronic inflammation ได้ด้วย · Lab อื่น: <b>anion gap ต่ำ</b> (paraprotein IgG ประจุบวก), total protein สูง/albumin ต่ำ, ALP มักปกติ (osteoclast เด่น) → <b>bone scan ไม่ไว</b> · รักษา: hypercalcemia (<b>NSS + bisphosphonate/denosumab</b>), induction (bortezomib-lenalidomide-dexamethasone ± daratumumab) → <b>autologous SCT</b> ในผู้ที่เหมาะสม",
+"wrong": {
+"A": "Schistocytes = <b>RBC แตกเป็นชิ้นจาก MAHA</b> (TTP, HUS, DIC, mechanical valve)",
+"C": "Target cells: <b>thalassemia, HbE, liver disease</b>, post-splenectomy",
+"D": "Burr cells (echinocytes): <b>uremia, artifact</b> — <b>ขอบหยักสม่ำเสมอ ไม่ได้เรียงซ้อน</b>",
+"E": "Spherocytes: <b>hereditary spherocytosis, warm AIHA</b>"
+},
+"trap": "สับสน rouleaux (<b>การเรียงซ้อนของ RBC ปกติ</b>) กับ agglutination (<b>กลุ่มก้อนไม่เป็นแถว — cold agglutinin</b>)",
+"summary": [
+"MM = <b>CRAB + M-spike</b> + BM plasma cells ≥10%",
+"Rouleaux: <b>paraprotein ลด zeta potential</b> → RBC ซ้อนแบบเหรียญ → <b>ESR สูง</b>",
+"MM: <b>anion gap ต่ำ, ALP ปกติ</b>, <b>bone scan ไม่ไว</b> → ใช้ skeletal survey/CT",
+"ตรวจ <b>SPEP + immunofixation</b> + serum free light chain"
+],
+"variants": [
+"ถ้ามี M-spike <3 g/dL, BM plasma <10%, ไม่มี CRAB → <b>MGUS</b>",
+"ถ้า IgM M-spike + hyperviscosity + lymphadenopathy ไม่มี lytic lesion → <b>Waldenström macroglobulinemia</b>",
+"ถ้าถาม RBC เกาะกลุ่มเมื่อเย็น + hemolysis หลัง Mycoplasma → <b>cold agglutinin</b> (agglutination ไม่ใช่ rouleaux)"
+],
+"opinion": "เห็นด้วยกับคีย์ B <b>มั่นใจสูง</b> — RBC <b>เรียงซ้อนเป็นแถวแบบเหรียญ</b> = rouleaux จาก <b>paraprotein ใน multiple myeloma</b>"
+},
+"Prac|RoX|16": {
+"interp": "<b>Septic shock (gram-negative)</b> + เลือดซึมจากรอยเจาะ + platelet 45,000, <b>PT/aPTT ยาว, fibrinogen 80</b>, D-dimer สูงมาก → <b>DIC</b>",
+"why": "DIC = <b>การกระตุ้น coagulation ทั่วร่างกาย (tissue factor)</b> → microthrombi + <b>consumption</b> ของ platelet และ clotting factor + secondary fibrinolysis → ทั้ง thrombosis และ bleeding · สาเหตุ: <b>sepsis (gram-negative endotoxin)</b>, trauma/burn, malignancy (<b>APL</b>, adenocarcinoma เช่นตับอ่อน — มักเป็น chronic/thrombotic), obstetric (abruptio, AFE, dead fetus), snakebite (viper), heat stroke, transfusion reaction · lab: <b>platelet ↓, PT ↑, aPTT ↑, fibrinogen ↓, D-dimer/FDP ↑↑</b>, schistocytes อาจพบ · ISTH DIC score (platelet, D-dimer, PT, fibrinogen) <b>≥5 = overt DIC</b> · รักษา: <b>รักษาสาเหตุ</b> (antibiotic, source control) เป็นหลัก · blood component เมื่อมีเลือดออกหรือต้องทำหัตถการ: platelet (<b>keep >50,000 ถ้าออก</b>), <b>FFP</b> (PT/aPTT >1.5×), <b>cryoprecipitate</b> (<b>fibrinogen <150 mg/dL</b>) · heparin ใน DIC ที่ thrombosis เด่น · เทียบ: <b>TTP/HUS → PT/aPTT/fibrinogen ปกติ</b> · liver disease → PT ยาว, factor VIII ปกติหรือสูง (<b>DIC factor VIII ต่ำ</b>) · vitamin K deficiency → <b>PT ยาวกว่า aPTT, platelet ปกติ</b>",
+"wrong": {
+"A": "TTP: MAHA + thrombocytopenia แต่ <b>PT/aPTT และ fibrinogen ปกติ</b>",
+"C": "HUS: MAHA + <b>AKI หลังท้องเสีย Shiga toxin</b> — <b>coag ปกติ</b>",
+"D": "HIT: platelet ลด >50% <b>วันที่ 5–10 หลังเริ่ม heparin</b>, ทำให้ <b>thrombosis ไม่ใช่ bleeding</b>, PT/aPTT/fibrinogen ปกติ",
+"E": "Vitamin K deficiency: PT ยาว (± aPTT) แต่ <b>platelet และ fibrinogen ปกติ</b>, <b>D-dimer ไม่สูง</b>"
+},
+"trap": "<b>เลือก TTP</b> เพราะเห็น thrombocytopenia + bleeding — ตัวแยกคือ <b>PT/aPTT ยาว + fibrinogen ต่ำ = DIC</b>",
+"summary": [
+"DIC: <b>platelet ↓ + PT/aPTT ↑ + fibrinogen ↓</b> + D-dimer ↑↑",
+"สาเหตุพบบ่อย: <b>sepsis, trauma, malignancy (APL)</b>, obstetric, snakebite",
+"<b>รักษาสาเหตุเป็นหลัก</b> · platelet/FFP/cryo เมื่อมีเลือดออก",
+"<b>TTP/HUS coag ปกติ</b> · vitamin K deficiency <b>platelet/fibrinogen ปกติ</b>"
+],
+"variants": [
+"ถ้า platelet ลดวันที่ 7 หลังเริ่ม heparin + DVT ใหม่ → <b>HIT</b> → <b>หยุด heparin ให้ argatroban/fondaparinux</b>",
+"ถ้า AML มี Auer rods + DIC → <b>APL</b> (t(15;17)) → <b>ATRA ทันที</b>",
+"ถ้า PT ยาวเดี่ยวหลังกิน antibiotic นาน/ไม่กินอาหาร → <b>vitamin K deficiency</b>"
+],
+"opinion": "เห็นด้วยกับคีย์ B <b>มั่นใจสูง</b> — sepsis + platelet ต่ำ + <b>PT/aPTT ยาว + fibrinogen ต่ำ + D-dimer สูงมาก</b> = consumptive coagulopathy (DIC)"
+},
+"Prac|RoX|17": {
+"interp": "คันหลังอาบน้ำอุ่น (aquagenic pruritus) + หน้าแดง + <b>erythromelalgia ดีขึ้นด้วย aspirin</b> + <b>Hb 19/Hct 58% + EPO ต่ำ</b> → polycythemia vera → <b>JAK2 V617F</b>",
+"why": "Polycythemia vera (PV): myeloproliferative neoplasm (MPN) ที่ RBC mass เพิ่มโดย<b>ไม่ขึ้นกับ EPO</b> · <b>JAK2 V617F</b> (exon 14) พบ ~95%, JAK2 exon 12 ~3% → <b>JAK-STAT ทำงานตลอด</b> · อาการ: hyperviscosity (ปวดหัว, เวียน, ตามัว), <b>aquagenic pruritus</b> (histamine จาก basophil/mast cell), <b>erythromelalgia</b> (platelet microvascular thrombosis → ตอบสนอง aspirin), plethora, splenomegaly, <b>thrombosis (รวม Budd-Chiari)</b>, gout · lab: Hb/Hct สูง (<b>Hb >16.5 ชาย/>16 หญิง</b>), มักมี leukocytosis + thrombocytosis ร่วม, <b>EPO ต่ำ</b> (แยกจาก <b>secondary polycythemia ซึ่ง EPO สูง</b>: hypoxia, OSA, สูบบุหรี่, RCC, HCC, testosterone) · WHO major: Hb/Hct สูง, BM panmyelosis, JAK2 mutation · minor: EPO ต่ำ · รักษา: <b>phlebotomy keep Hct <45%</b> + <b>low-dose aspirin</b> ทุกราย · high risk (<b>อายุ ≥60 หรือเคย thrombosis</b>) → <b>hydroxyurea</b> (หรือ interferon-α ในหญิงตั้งครรภ์/อายุน้อย, ruxolitinib ถ้าดื้อ) · ภาวะแทรกซ้อนระยะยาว: <b>post-PV myelofibrosis, AML</b> · MPN อื่น: ET (JAK2 ~55%, <b>CALR</b> ~25%, MPL ~5%), PMF (JAK2/CALR/MPL), <b>CML</b> (BCR-ABL)",
+"wrong": {
+"A": "BCR-ABL = <b>CML</b>: <b>WBC สูงมากพร้อม left shift, basophilia</b>, splenomegaly — <b>ไม่ใช่ erythrocytosis เด่น</b>",
+"C": "FLT3-ITD: <b>mutation ใน AML (prognosis แย่)</b> ไม่ใช่ MPN",
+"D": "Philadelphia chromosome t(9;22) = <b>BCR-ABL เหมือนข้อ A (CML, บาง ALL)</b>",
+"E": "MPL W515L พบใน <b>ET และ primary myelofibrosis</b> <b>ไม่ใช่ PV</b>"
+},
+"trap": "<b>เห็น MPN แล้วตอบ BCR-ABL</b> — BCR-ABL บวก = CML ส่วน <b>PV/ET/PMF เป็น BCR-ABL ลบ (JAK2)</b>",
+"summary": [
+"PV: <b>aquagenic pruritus, plethora, erythromelalgia</b>, thrombosis, splenomegaly",
+"<b>JAK2 V617F ~95%</b> (exon 12 อีกส่วนน้อย) · <b>EPO ต่ำ</b>",
+"<b>Phlebotomy (Hct <45%) + aspirin</b> ทุกราย · high risk + <b>hydroxyurea</b>",
+"EPO สูง → <b>secondary polycythemia</b> (<b>hypoxia, OSA, RCC, HCC</b>, androgen)"
+],
+"variants": [
+"ถ้า Hb สูง + EPO สูง + สูบบุหรี่/OSA → <b>secondary polycythemia</b>",
+"ถ้า platelet >450,000 เดี่ยว + JAK2/CALR/MPL → <b>essential thrombocythemia</b>",
+"ถ้า WBC 150,000 + basophilia + splenomegaly → <b>CML</b> (BCR-ABL) → <b>imatinib</b>"
+],
+"opinion": "เห็นด้วยกับคีย์ B <b>มั่นใจสูง</b> — aquagenic pruritus + plethora + erythromelalgia + <b>Hb/Hct สูง + EPO ต่ำ</b> = polycythemia vera ซึ่ง <b>~95% มี JAK2 V617F</b>"
+},
+"Prac|RoX|18": {
+"interp": "ไข้วันที่ 4 ไข้เพิ่งลง (เข้าสู่ <b>critical phase</b>) + <b>ปวดท้อง, อาเจียนต่อเนื่อง, ซึม</b> + <b>Hct ↑25%</b> + platelet 45,000 → <b>dengue with warning signs</b> (plasma leakage แต่ยังไม่ shock)",
+"why": "Dengue 3 ระยะ: febrile (<b>2–7 วัน: ไข้สูงลอย</b>, ปวดเมื่อย, ปวดหลังตา, tourniquet test +, WBC ต่ำ) → critical (ช่วงไข้ลง 24–48 ชม.: <b>plasma leakage</b>, Hct ↑, platelet ↓, pleural effusion/ascites, เสี่ยง shock) → recovery (reabsorption, <b>ระวัง fluid overload</b>, convalescent rash, bradycardia) · WHO 2009: (1) dengue without warning signs (2) <b>with warning signs</b>: <b>abdominal pain/tenderness, persistent vomiting</b>, clinical fluid accumulation, mucosal bleeding, <b>lethargy/restlessness, liver enlargement >2 cm</b>, Hct ↑ พร้อม platelet ↓ เร็ว → admit + IV fluid (3) <b>severe dengue</b>: shock/respiratory distress จาก plasma leakage, severe bleeding, organ impairment (<b>AST/ALT ≥1000</b>, conscious ↓, myocarditis) · แนวทางไทย (WHO SEARO 2011): DF vs <b>DHF</b> (ไข้ + bleeding tendency + platelet ≤100,000 + <b>plasma leakage: Hct ↑ ≥20%</b>) grade I–IV (III–IV = DSS) → คนนี้เข้า DHF (Hct ↑25%) ยังไม่ shock · รักษา: <b>isotonic crystalloid</b> ปรับตาม Hct, <b>urine output (0.5 mL/kg/h)</b>, vital signs ตลอด critical phase (24–48 ชม.) · <b>ห้าม NSAID/aspirin, IM injection</b> · ให้ paracetamol · <b>platelet transfusion ไม่ให้ป้องกัน</b>",
+"wrong": {
+"A": "Without warning signs <b>ต้องไม่มีปวดท้อง อาเจียนต่อเนื่อง ซึม</b> หรือ Hct ขึ้นพร้อม platelet ลด",
+"C": "Severe dengue with shock ต้องมี <b>narrow pulse pressure (≤20 mmHg), hypotension</b>, capillary refill ช้า, มือเท้าเย็น — <b>โจทย์ยังไม่มี</b>",
+"D": "Typhoid: <b>ไข้ขั้นบันไดหลายสัปดาห์</b>, relative bradycardia, rose spots — <b>ไม่มี plasma leakage ช่วงไข้ลง</b>",
+"E": "Leptospirosis: <b>ปวดน่อง, conjunctival suffusion</b>, AKI, jaundice หลังลุยน้ำ — <b>ไม่มี Hct สูงขึ้นจาก leakage</b>"
+},
+"trap": "<b>คิดว่าไข้ลง = ดีขึ้น</b> — ใน dengue ช่วงไข้ลงคือ <b>critical phase ที่ plasma leakage และ shock เกิด</b>",
+"summary": [
+"Dengue: febrile → <b>critical (ไข้ลง, leakage 24–48 ชม.)</b> → recovery",
+"Warning signs: <b>ปวดท้อง, อาเจียนต่อเนื่อง, ซึม</b>, mucosal bleed, ตับโต, fluid accumulation, <b>Hct ↑ + platelet ↓</b>",
+"ไทยใช้ DF/DHF grade I–IV: <b>DHF = plasma leakage (Hct ↑ ≥20%)</b>",
+"IV crystalloid <b>ปรับตาม Hct/urine</b> · <b>ห้าม NSAID/aspirin/IM</b>"
+],
+"variants": [
+"ถ้ามี pulse pressure ≤20 mmHg มือเท้าเย็น → <b>severe dengue/DSS</b> (DHF grade III) → <b>fluid resuscitation</b>",
+"ถ้าไข้วันที่ 2 ไม่มี warning sign กินได้ → <b>dengue without warning signs</b> → <b>OPD + นัดตรวจ CBC ทุกวัน</b>",
+"ถ้าไข้ + ปวดน่อง + conjunctival suffusion หลังลุยน้ำท่วม → <b>leptospirosis</b>"
+],
+"opinion": "เห็นด้วยกับคีย์ B <b>มั่นใจสูง</b> — ไข้ลง (critical phase) + ปวดท้อง อาเจียนต่อเนื่อง ซึม + <b>Hct สูงขึ้นพร้อม platelet ลด</b> = warning signs ตาม WHO 2009 · <b>ยังไม่มี shock</b>"
+},
+"Prac|RoX|19": {
+"interp": "กลับจาก Sub-Saharan Africa + ไข้ + ซึม + ชัก + <b>ring forms 8% parasitemia</b> → <b>severe (cerebral) P. falciparum malaria</b> → IV artesunate",
+"why": "Severe malaria (WHO) — <i>P. falciparum</i> ร่วมกับข้อใดข้อหนึ่ง: <b>impaired consciousness (GCS <11), prostration, multiple convulsions (>2/24 ชม.)</b>, acidosis, hypoglycemia (<40 mg/dL), <b>severe anemia (Hb <7), AKI (Cr >3)</b>, jaundice + parasitemia >100,000/µL, pulmonary edema/ARDS, significant bleeding, shock, <b>hyperparasitemia >10%</b> (บางแนวทาง >5% ในผู้ไม่มีภูมิ) · Falciparum รุนแรงเพราะ<b>บุก RBC ทุกอายุ</b> และ <b>cytoadherence/sequestration</b> (PfEMP1) ใน microvasculature สมอง ไต ฯลฯ · smear: ring form เล็กหลายตัวใน RBC เดียว, appliqué, <b>banana-shaped gametocyte</b> · รักษา: <b>IV artesunate 2.4 mg/kg ที่ 0, 12, 24 ชม. แล้ววันละครั้ง</b> อย่างน้อย 24 ชม. จนกินได้ → ต่อด้วย <b>ACT ครบ 3 วัน</b> (ในไทย: DHA-piperaquine + single low-dose primaquine) · ติดตาม: <b>hypoglycemia</b>, <b>delayed hemolysis หลัง artesunate</b> (สัปดาห์ที่ 1–4) · quinine เป็น<b>ทางเลือกเมื่อไม่มี artesunate</b> (ระวัง hypoglycemia, QT ยาว, cinchonism) · ไม่ทำ exchange transfusion เป็นมาตรฐานแล้ว · แหล่ง: <b>แอฟริกา (falciparum เด่น, chloroquine resistant)</b>, ไทยตามแนวชายแดน (falciparum ลดลง, vivax เด่น)",
+"wrong": {
+"A": "Chloroquine: <b>falciparum ส่วนใหญ่ดื้อ</b> และ<b>ยากินไม่เหมาะกับ severe malaria</b> — ใช้ใน vivax/ovale/malariae ที่ไวต่อยา",
+"C": "Doxycycline <b>ออกฤทธิ์ช้า</b> ใช้เป็นยาร่วม (กับ quinine/artesunate) หรือ <b>prophylaxis ไม่ใช้เดี่ยว</b>",
+"D": "IV quinine เป็น<b>ทางเลือกสำรองเมื่อไม่มี artesunate</b> — <b>mortality สูงกว่า</b>, hypoglycemia, cardiotoxicity",
+"E": "Primaquine ใช้<b>กำจัด hypnozoite ของ vivax/ovale</b> และเป็น gametocytocidal ใน falciparum — <b>ไม่รักษา blood stage ที่รุนแรง</b>"
+},
+"trap": "<b>เลือก IV quinine</b> เพราะจำตำราเก่า — ปัจจุบัน <b>IV artesunate เป็น first-line ทั่วโลก</b>",
+"summary": [
+"Severe malaria: <b>ซึม/ชัก, hypoglycemia, acidosis</b>, Hb <7, AKI, jaundice, shock, <b>hyperparasitemia</b>",
+"Falciparum: <b>sequestration (PfEMP1)</b>, ring หลายตัวใน RBC, <b>banana gametocyte</b>",
+"<b>IV artesunate ≥24 ชม.</b> → ACT ครบคอร์ส",
+"ติดตาม <b>hypoglycemia</b> และ <b>delayed hemolysis หลัง artesunate</b>"
+],
+"variants": [
+"ถ้า uncomplicated falciparum ในไทย → <b>oral ACT</b> (DHA-piperaquine) + single low-dose primaquine",
+"ถ้า P. vivax → <b>chloroquine + primaquine 14 วัน</b> (ตรวจ G6PD ก่อน)",
+"ถ้าไม่มี artesunate → <b>IV quinine</b> (ระวัง hypoglycemia, QT)"
+],
+"opinion": "เห็นด้วยกับคีย์ B <b>มั่นใจสูง</b> — <b>cerebral malaria + parasitemia 8%</b> = severe falciparum malaria → IV artesunate (<b>ลด mortality เทียบ quinine</b> ใน SEAQUAMAT/AQUAMAT)"
+},
+"Prac|RoX|20": {
+"interp": "Trismus + dysphagia + <b>spasm ที่ถูกกระตุ้นด้วยเสียง</b> หลังแผลตะปู/แผลลึก 8 วัน + ไม่ทราบประวัติวัคซีน → <b>generalized tetanus</b> → <b>HTIG + tetanus toxoid</b>",
+"why": "Tetanus: <i>Clostridium tetani</i> (<b>anaerobic spore-forming gram-positive rod</b>) ในแผลลึก/สกปรก → <b>tetanospasmin</b> เดินทาง retrograde ตาม motor neuron → ยับยั้งการหลั่ง <b>GABA และ glycine</b> จาก inhibitory interneuron (ตัด synaptobrevin) → กล้ามเนื้อเกร็งไม่หยุด · Incubation ~3–21 วัน (สั้น = รุนแรง) · อาการ: <b>trismus (lockjaw)</b> มักเป็นอาการแรก, <b>risus sardonicus</b>, <b>opisthotonus</b>, dysphagia, generalized spasm ที่ถูกกระตุ้นด้วยเสียง/แสง/สัมผัส, <b>สติดี</b>, autonomic instability (BP แกว่ง, arrhythmia) · วินิจฉัยทางคลินิก · รักษา: (1) <b>HTIG 500 IU IM</b> (WHO; เดิม 3,000–6,000 IU) ให้เร็วที่สุด — <b>จับ toxin ที่ยังไม่เข้า nerve</b> ส่วนที่จับแล้วแก้ไม่ได้ (ถ้าไม่มี HTIG ใช้ equine TAT) (2) <b>tetanus toxoid</b> ฉีดคนละตำแหน่ง ให้ครบชุด 3 เข็ม — <b>การติดเชื้อไม่สร้างภูมิ</b> เพราะ toxin ปริมาณน้อยมาก (3) <b>wound debridement</b> (4) <b>metronidazole</b> 500 mg q6–8h × 7–10 วัน (ทางเลือก penicillin G) (5) คุม spasm: <b>benzodiazepine</b>, magnesium sulfate, neuromuscular blockade + ventilator ในรายรุนแรง, ห้องมืดเงียบ (6) airway — tracheostomy บ่อย · Prophylaxis แผล: แผลสกปรก + <b>วัคซีน <3 เข็ม/ไม่ทราบ → TT + TIG</b>; ครบ 3 เข็ม → TT ถ้า<b>เข็มสุดท้าย >5 ปี</b>",
+"wrong": {
+"A": "Toxoid อย่างเดียว<b>สร้างภูมิช้าเป็นสัปดาห์</b> <b>ไม่ทันจับ toxin ที่กำลังหมุนเวียน</b>",
+"C": "Metronidazole ฆ่าเชื้อ (<b>ลดการสร้าง toxin ใหม่</b>) แต่<b>ไม่ neutralize toxin</b> และโจทย์บอกว่าให้ antibiotic แล้ว",
+"D": "Diazepam <b>คุม spasm</b> (โจทย์บอกให้แล้ว) <b>ไม่ใช่ immunoprophylaxis</b>",
+"E": "Tetanus ที่มีอาการ <b>mortality สูง</b> <b>ต้องให้ HTIG และวัคซีนเสมอ</b>"
+},
+"trap": "คิดว่า<b>เป็น tetanus แล้วจะมีภูมิ</b> ไม่ต้องฉีดวัคซีน — <b>toxin น้อยเกินจะกระตุ้นภูมิ</b> ต้อง<b>ให้ toxoid ครบชุด</b>",
+"summary": [
+"Tetanospasmin <b>ยับยั้ง GABA/glycine</b> → <b>trismus, risus sardonicus, opisthotonus, สติดี</b>",
+"รักษา: <b>HTIG + toxoid (คนละตำแหน่ง)</b> + <b>debridement + metronidazole</b> + benzodiazepine/Mg",
+"การติดเชื้อไม่สร้างภูมิ → <b>ต้องฉีด toxoid ครบชุด</b>",
+"แผลสกปรก + <b>วัคซีน <3 เข็มหรือไม่ทราบ → TT + TIG</b>"
+],
+"variants": [
+"ถ้าแผลสกปรก ไม่มีอาการ วัคซีนครบ 3 เข็ม เข็มสุดท้าย 7 ปีก่อน → <b>Td/Tdap booster อย่างเดียว</b>",
+"ถ้าแผลสกปรก ไม่มีอาการ ไม่ทราบประวัติวัคซีน → <b>TT + TIG</b> (prophylaxis)",
+"ถ้าทารกแรกเกิดดูดนมไม่ได้ เกร็ง หลังตัดสายสะดือด้วยของไม่สะอาด → <b>neonatal tetanus</b>"
+],
+"opinion": "เห็นด้วยกับคีย์ B <b>มั่นใจสูง</b> — clinical tetanus ต้องได้ทั้ง <b>passive (HTIG จับ toxin อิสระ)</b> และ <b>active immunization</b> (การติดเชื้อไม่สร้างภูมิ)"
+},
+"Prac|RoX|21": {
+"interp": "หลังได้ <b>clindamycin</b> + ท้องเสียเป็นน้ำมาก ไข้ ปวดท้อง + <b>C. difficile toxin +</b> → CDI initial episode → <b>oral vancomycin/fidaxomicin</b>",
+"why": "C. difficile infection (CDI): gram-positive spore-forming anaerobe · ปัจจัยเสี่ยง: antibiotic (<b>clindamycin</b>, fluoroquinolone, cephalosporin, broad-spectrum penicillin), อายุมาก, อยู่โรงพยาบาล, PPI · <b>toxin A/B</b> → colitis, pseudomembrane · วินิจฉัย: ท้องเสีย ≥3 ครั้ง/24 ชม. + stool test (<b>GDH + toxin EIA</b> หรือ NAAT/PCR) — <b>ไม่ตรวจในคนไม่มีอาการ</b> ไม่ต้อง test of cure · ความรุนแรง (IDSA): non-severe = WBC ≤15,000 และ Cr <1.5 · <b>severe = WBC >15,000 หรือ Cr ≥1.5</b> · fulminant = <b>hypotension/shock, ileus, toxic megacolon</b> · รักษา: <b>หยุด antibiotic ที่ไม่จำเป็น</b> · initial (non-severe/severe): <b>fidaxomicin 200 mg bid × 10 วัน</b> (preferred, recurrence น้อยกว่า) หรือ <b>oral vancomycin 125 mg qid × 10 วัน</b> · metronidazole 500 mg tid ใช้<b>เมื่อเข้าถึงยาอื่นไม่ได้ใน non-severe</b> · fulminant: <b>oral vancomycin 500 mg qid</b> (± rectal ถ้า ileus) + <b>IV metronidazole</b> + ปรึกษาศัลย์ (colectomy) · recurrence: fidaxomicin, vancomycin taper/pulse, bezlotoxumab, <b>fecal microbiota transplant</b> (≥2 ครั้ง) · infection control: <b>ล้างมือด้วยสบู่และน้ำ</b> (alcohol ฆ่า spore ไม่ได้), contact precautions · <b>หลีกเลี่ยง antimotility</b>",
+"wrong": {
+"B": "Oral metronidazole ถูกลดเป็นทางเลือกเพราะ <b>cure rate ต่ำกว่า</b> ใช้เฉพาะ <b>non-severe ที่ไม่มียาอื่น</b>",
+"C": "IV vancomycin <b>ไม่ถูกขับเข้าลำไส้ใหญ่</b> → ไม่ได้ผลกับ CDI",
+"D": "Loperamide/antimotility อาจทำให้ <b>toxin ค้างและเกิด toxic megacolon</b>",
+"E": "IV metronidazole ใช้<b>ร่วมกับ oral vancomycin ใน fulminant CDI</b> เท่านั้น <b>ไม่ใช่ first-line เดี่ยว</b>"
+},
+"trap": "<b>ตอบ metronidazole ตามตำราเก่า</b> หรือ IV vancomycin — <b>vancomycin ต้องเป็นยากิน</b>",
+"summary": [
+"CDI <b>หลัง clindamycin/FQ/cephalosporin</b> · ตรวจ <b>GDH + toxin หรือ PCR</b> ในคนมีอาการเท่านั้น",
+"Initial: <b>fidaxomicin (preferred) หรือ oral vancomycin</b> 10 วัน",
+"Fulminant: <b>oral vanco 500 qid + IV metronidazole</b> ± colectomy",
+"<b>ล้างมือด้วยสบู่</b> (alcohol ไม่ฆ่า spore) · <b>เลี่ยง antimotility</b>"
+],
+"variants": [
+"ถ้ามี hypotension + ileus + toxic megacolon → <b>oral/rectal vancomycin + IV metronidazole + surgical consult</b>",
+"ถ้า recurrence ครั้งแรก → <b>fidaxomicin หรือ vancomycin taper/pulse</b>",
+"ถ้า recurrence ≥2 ครั้ง → <b>fecal microbiota transplantation</b>"
+],
+"opinion": "เห็นด้วยกับคีย์ A <b>มั่นใจสูง</b> — IDSA/SHEA 2017 และ focused update 2021 ใช้ <b>oral vancomycin หรือ fidaxomicin (fidaxomicin preferred)</b> สำหรับ initial episode; <b>metronidazole เหลือเป็นทางเลือกใน non-severe</b> เมื่อไม่มียาอื่น"
+},
+"Prac|RoX|22": {
+"interp": "อายุ 60 + ไข้ คอแข็ง กลัวแสง + CSF ขุ่น, WBC 2000 neutrophil เด่น, glucose ต่ำ, protein สูง → <b>bacterial meningitis</b> · <b>อายุ ≥50</b> → ต้องครอบคลุม <b>Listeria</b>",
+"why": "CSF bacterial meningitis: opening pressure สูง, WBC 1,000–5,000 <b>neutrophil เด่น</b>, <b>glucose ต่ำ</b> (CSF/serum <0.4), protein สูง · Empiric ตามอายุ/ภาวะ (IDSA): อายุ 2–50 ปี → <b>vancomycin + ceftriaxone/cefotaxime</b> (pneumococcus ดื้อ penicillin/cephalosporin, meningococcus) · <b>อายุ >50 ปี หรือ impaired cellular immunity</b> (steroid, transplant, HIV, alcohol, ตั้งครรภ์, DM, มะเร็ง) → <b>เพิ่ม ampicillin</b> สำหรับ <i>Listeria monocytogenes</i> (<b>ดื้อ cephalosporin ทุกตัวโดยธรรมชาติ</b>) · post-neurosurgery/shunt → <b>vancomycin + cefepime/ceftazidime/meropenem</b> · ลำดับ: blood culture → <b>dexamethasone 0.15 mg/kg q6h × 4 วัน ก่อนหรือพร้อม antibiotic เข็มแรก</b> (ลด mortality/hearing loss ใน pneumococcal) → antibiotic ทันที (<b>ห้ามรอ CT/LP เกิน 1 ชม.</b>) · CT ก่อน LP เมื่อ: immunocompromised, ประวัติโรค CNS, ชักใหม่, <b>papilledema, conscious ↓, focal deficit</b> · บริบทไทย: <i><b>Streptococcus suis</b></i> (กินหมูดิบ/ลาบเลือด, ชำแหละหมู → meningitis + <b>sensorineural hearing loss</b>) ครอบคลุมด้วย ceftriaxone/penicillin · <b>Cryptococcus/TB → lymphocyte เด่น</b>",
+"wrong": {
+"A": "Ceftriaxone เดี่ยว<b>ไม่ครอบคลุม pneumococcus ที่ดื้อ cephalosporin และ Listeria</b>",
+"B": "Regimen มาตรฐานของ<b>อายุ 2–50 ปีที่ภูมิปกติ</b> — คนนี้<b>อายุ 60 ต้องเพิ่ม ampicillin</b>",
+"D": "Azithromycin ใช้ใน <b>atypical pneumonia</b> <b>ไม่มีบทบาทใน meningitis</b>",
+"E": "Meropenem ครอบคลุม Listeria ได้บางส่วนแต่<b>ไม่ครอบคลุม resistant pneumococcus ดีเท่า vancomycin</b> และไม่ใช่ regimen มาตรฐาน — สงวนไว้ใน <b>post-neurosurgical/แพ้ยา</b>"
+},
+"trap": "<b>ตอบ vancomycin + ceftriaxone</b> ตามความเคยชิน — อายุ ≥50 (หรือภูมิต่ำ/ตั้งครรภ์) <b>ต้องเติม ampicillin</b>",
+"summary": [
+"Bacterial meningitis CSF: <b>neutrophil เด่น, glucose ต่ำ</b>, protein สูง",
+"อายุ <b>2–50: vancomycin + ceftriaxone</b> · >50/ภูมิต่ำ/ตั้งครรภ์: <b>+ ampicillin (Listeria)</b>",
+"Dexamethasone <b>ก่อนหรือพร้อม antibiotic เข็มแรก</b>",
+"Listeria <b>ดื้อ cephalosporin โดยธรรมชาติ</b> · ไทย: <b>S. suis → หูหนวก</b>"
+],
+"variants": [
+"ถ้าอายุ 30 ภูมิปกติ → <b>vancomycin + ceftriaxone</b>",
+"ถ้ากินลาบหมูดิบแล้วมี meningitis + หูหนวก → <b>Streptococcus suis</b> (ceftriaxone)",
+"ถ้าหลังผ่าตัดสมอง/ใส่ shunt → <b>vancomycin + cefepime</b> (หรือ meropenem)"
+],
+"opinion": "เห็นด้วยกับคีย์ C <b>มั่นใจสูง</b> — <b>อายุ ≥50 ต้องครอบคลุม Listeria (ampicillin)</b> เพิ่มจาก vancomycin + 3rd-gen cephalosporin ตาม IDSA"
+},
+"Prac|RoX|23": {
+"interp": "แผลที่องคชาตไม่เจ็บ ขอบแข็ง (chancre) กำลังหาย + <b>ผื่น maculopapular ที่ฝ่ามือฝ่าเท้า</b> → primary ซ้อน <b>secondary syphilis</b> = early syphilis → <b>BPG 2.4 MU IM ครั้งเดียว</b>",
+"why": "Syphilis (<i>Treponema pallidum</i>) · Primary: <b>chancre</b> ไม่เจ็บ ขอบแข็ง ฐานสะอาด + inguinal LN ไม่เจ็บ <b>หายเองใน 3–6 สัปดาห์</b> · Secondary (4–10 สัปดาห์ต่อมา): ผื่น maculopapular ทั่วตัว<b>รวมฝ่ามือฝ่าเท้า</b>, <b>condyloma lata</b>, mucous patch, alopecia, generalized LN, ไข้ · Latent: early (<1 ปี) / <b>late (>1 ปีหรือไม่ทราบ)</b> · Tertiary: <b>gumma, aortitis, neurosyphilis</b> (tabes dorsalis, Argyll Robertson pupil) · ตรวจ: <b>nontreponemal (VDRL/RPR)</b> ใช้คัดกรองและติดตาม titer + <b>treponemal (TPHA/FTA-ABS)</b> ยืนยัน (บวกตลอดชีวิต), darkfield ของแผล · รักษา (CDC 2021): <b>early (primary, secondary, early latent) → benzathine penicillin G 2.4 MU IM ครั้งเดียว</b> · late latent/ไม่ทราบระยะ/tertiary (ไม่ใช่ neuro) → <b>2.4 MU IM สัปดาห์ละครั้ง × 3</b> · neurosyphilis/ocular/otic → <b>aqueous penicillin G IV 18–24 MU/วัน × 10–14 วัน</b> · แพ้ penicillin: doxycycline 100 mg bid × 14 วัน (early) · <b>ตั้งครรภ์ต้องใช้ penicillin เท่านั้น</b> (desensitize) · <b>Jarisch-Herxheimer reaction</b>: ไข้ หนาวสั่น ปวดเมื่อยภายใน 24 ชม. หลังฉีด (พบมากใน secondary) → ให้ antipyretic · ติดตาม RPR ที่ 6, 12 เดือน (<b>ลด ≥4 เท่า</b>) · ตรวจ HIV และรักษาคู่นอน",
+"wrong": {
+"B": "Doxycycline 14 วันเป็นทางเลือกเฉพาะ<b>ผู้แพ้ penicillin ที่ไม่ตั้งครรภ์</b>",
+"C": "Azithromycin มี <b>T. pallidum ดื้อ (macrolide resistance)</b> — ใช้ใน <b>chlamydia/chancroid</b> ไม่แนะนำในซิฟิลิส",
+"D": "Ceftriaxone <b>ครั้งเดียวรักษา gonorrhea</b> — ใน <b>syphilis ต้องให้หลายวัน</b> (ทางเลือก 10–14 วัน)",
+"E": "สามเข็มสัปดาห์ละครั้งใช้ใน <b>late latent/ไม่ทราบระยะ/tertiary</b> — <b>early syphilis ใช้เข็มเดียวพอ</b>"
+},
+"trap": "คิดว่ามีทั้ง chancre และ rash = <b>เป็นมาก ต้อง 3 เข็ม</b> — <b>primary + secondary ยังเป็น early syphilis</b> เข็มเดียว",
+"summary": [
+"<b>Chancre ไม่เจ็บ</b> → secondary: <b>ผื่นฝ่ามือฝ่าเท้า, condyloma lata</b>",
+"Early syphilis (primary/secondary/early latent): <b>BPG 2.4 MU IM × 1</b>",
+"Late latent/ไม่ทราบ/tertiary: <b>BPG × 3 สัปดาห์</b> · neurosyphilis: <b>IV aqueous PenG</b>",
+"<b>ตั้งครรภ์ใช้ penicillin เท่านั้น</b> · ระวัง Jarisch-Herxheimer"
+],
+"variants": [
+"ถ้า RPR บวก ไม่มีอาการ ไม่ทราบเวลาติดเชื้อ → <b>late latent</b> → <b>BPG สัปดาห์ละครั้ง × 3</b>",
+"ถ้ามีอาการตา/หู/ระบบประสาท → <b>neurosyphilis</b> → <b>aqueous penicillin G IV 10–14 วัน</b>",
+"ถ้าแผลเจ็บ ขอบนุ่ม ฐานเป็นหนอง + LN เจ็บ (bubo) → <b>chancroid</b> (H. ducreyi) → <b>azithromycin/ceftriaxone</b>"
+],
+"opinion": "เห็นด้วยกับคีย์ A <b>มั่นใจสูง</b> — primary/secondary syphilis (<b>early syphilis</b>) → <b>benzathine penicillin G 2.4 MU IM ครั้งเดียว</b> (CDC 2021)"
+},
+"Prac|RoX|24": {
+"why": "Approach สงสัย PE (hemodynamically stable): (1) ประเมิน pretest probability ด้วย <b>Wells score</b> (อาการ DVT 3, PE น่าจะเป็นมากกว่าโรคอื่น 3, <b>HR >100 1.5</b>, <b>immobilization ≥3 วัน/ผ่าตัดใน 4 สัปดาห์ 1.5</b>, เคย DVT/PE 1.5, hemoptysis 1, มะเร็ง 1) · (2) Low probability → <b>PERC rule</b> ถ้าผ่านทุกข้อ ไม่ต้องตรวจต่อ · ไม่ผ่าน → D-dimer (<b>ลบ = ตัด PE ได้</b>; อายุ >50 ใช้ age-adjusted cut-off = อายุ×10 µg/L) · (3) Intermediate → D-dimer (high-sensitivity) ถ้าบวก → CTPA · (4) <b>High probability / PE likely (Wells >4)</b> → <b>CTPA ทันที</b> เพราะ <b>D-dimer ลบก็ยังตัด PE ไม่ได้</b> (negative predictive value ต่ำใน high pretest) และ<b>หลังผ่าตัด D-dimer สูงอยู่แล้ว</b> · พิจารณา<b>ให้ anticoagulant ระหว่างรอผล</b>ถ้า bleeding risk ไม่สูง · V/Q scan เมื่อ<b>ห้าม contrast (CKD, แพ้ contrast)</b> หรือตั้งครรภ์ (บางแนวทาง) · Compression US ขา: ถ้าพบ DVT ในผู้มีอาการ PE ถือว่าวินิจฉัย VTE ได้ (ใช้เมื่อ CTPA ไม่ได้) แต่<b>ถ้าปกติก็ไม่ตัด PE</b> · <b>Unstable (SBP <90)</b> → <b>bedside echo</b> (RV dysfunction) → <b>systemic thrombolysis</b> · CXR: มักปกติ (Westermark, Hampton hump) ใช้แยกโรคอื่น · ECG: <b>sinus tachycardia มากสุด</b>, S1Q3T3",
+"wrong": {
+"A": "D-dimer มีประโยชน์<b>เฉพาะ low/intermediate probability</b> · ใน high probability (และหลังผ่าตัด) <b>ค่าลบก็ตัด PE ไม่ได้</b>",
+"C": "V/Q เป็นทางเลือกเมื่อ<b>ห้ามใช้ contrast หรือตั้งครรภ์</b> <b>ไม่ใช่ test แรกในคนทั่วไป</b>",
+"D": "Compression US <b>พบ DVT ช่วยวินิจฉัยได้</b> แต่<b>ผลปกติไม่ตัด PE</b> — ไม่ใช่ test เดี่ยวที่เหมาะสม",
+"E": "CXR ใช้แยกโรคอื่น (pneumothorax, pneumonia) <b>ไม่สามารถวินิจฉัยหรือตัด PE</b>"
+},
+"trap": "<b>ส่ง D-dimer ทุกราย</b>ที่สงสัย PE — ใน <b>high pretest probability ให้ไป CTPA เลย</b>",
+"summary": [
+"<b>Wells/PERC ก่อน</b>เสมอ",
+"Low/intermediate → <b>D-dimer (age-adjusted ถ้า >50 ปี)</b> → <b>บวกค่อย CTPA</b>",
+"High probability → <b>CTPA ทันที</b> ± anticoagulate ระหว่างรอ",
+"Unstable → <b>bedside echo → thrombolysis</b> · <b>ห้าม contrast → V/Q</b>"
+],
+"variants": [
+"ถ้า Wells low และผ่าน PERC ทุกข้อ → <b>ไม่ต้องตรวจเพิ่ม</b>",
+"ถ้า Wells low แต่ไม่ผ่าน PERC → <b>D-dimer</b>",
+"ถ้า SBP 80 + RV dilatation ใน echo → <b>massive PE</b> → <b>systemic thrombolysis</b>"
+],
+"opinion": "เห็นด้วยกับคีย์ B <b>มั่นใจสูง</b> — high pretest probability → <b>ข้าม D-dimer ไปทำ CTPA ได้เลย</b> (และ D-dimer หลังผ่าตัดสูงอยู่แล้ว)"
+},
+"Prac|RoX|25": {
+"interp": "หญิงอายุ 35 + ไอแห้ง เหนื่อย 3 เดือน + <b>bilateral hilar + right paratracheal LN</b> (1-2-3 sign) + <b>ACE สูง</b> + restrictive PFT → สงสัย <b>sarcoidosis</b> → ยืนยันด้วย <b>tissue biopsy (bronchoscopy + LN sampling)</b>",
+"why": "Sarcoidosis: multisystem <b>non-caseating granuloma</b> (Th1/CD4) ไม่ทราบสาเหตุ อายุ 20–40, หญิง > ชาย · ปอดพบ >90% · CXR staging (Scadding): 0 ปกติ, I <b>BHL เดี่ยว</b>, II <b>BHL + parenchyma</b>, III parenchyma เดี่ยว, IV fibrosis · นอกปอด: ตา (uveitis), ผิว (<b>erythema nodosum</b>, lupus pernio), หัวใจ (<b>heart block, VT</b> — ตายกะทันหัน), ระบบประสาท (CN VII palsy), ตับ, <b>hypercalcemia/hypercalciuria</b> (macrophage สร้าง 1α-hydroxylase → calcitriol ↑) · <b>Löfgren syndrome</b>: BHL + erythema nodosum + ข้อเท้าอักเสบ + ไข้ → พยากรณ์ดี <b>วินิจฉัยทางคลินิกได้</b> · lab: ACE สูง (~60%, <b>ไม่ sensitive/specific — ไม่ใช้วินิจฉัย</b>), lymphopenia, BAL CD4/CD8 >3.5 · วินิจฉัย = 3 องค์ประกอบ: (1) clinical/radiologic compatible (2) <b>histology พบ non-caseating granuloma</b> (3) <b>ตัดสาเหตุ granuloma อื่น</b> (TB, fungus, lymphoma, berylliosis) · วิธีเก็บชิ้นเนื้อ: <b>EBUS-TBNA ของ mediastinal/hilar LN</b> (yield สูง, ปลอดภัย) ± transbronchial lung biopsy, หรือ biopsy อวัยวะที่เข้าถึงง่าย (ผิว, LN ส่วนปลาย) · รักษา: <b>หลายรายหายเอง</b> · ให้ <b>prednisolone</b> เมื่อมีอาการ/การทำงานปอดลดลง หรือ organ ที่อันตราย (<b>หัวใจ, ตา, ระบบประสาท, hypercalcemia</b>) · ตรวจ ECG, ตา, Ca ทุกราย",
+"wrong": {
+"A": "Steroid โดยไม่มี tissue <b>เสี่ยงพลาด TB หรือ lymphoma</b> (และอาจทำให้ TB ลุกลาม) — <b>ยกเว้น Löfgren หรือ BHL ไม่มีอาการ</b>",
+"C": "AFB smear ควรส่งเพื่อตัด TB แต่ 'alone' <b>ไม่ยืนยัน sarcoidosis</b> และ <b>smear ลบก็ไม่ตัด TB</b>",
+"D": "HRCT บอกการกระจาย (<b>perilymphatic nodule</b>) ได้ดี แต่<b>ไม่ได้ให้ histology</b>",
+"E": "<b>ACE ไม่ sensitive/specific</b> และการรอ 3 เดือนไม่ช่วยวินิจฉัย"
+},
+"trap": "ถือว่า ACE สูง + BHL = sarcoid แล้ว<b>ให้ steroid เลย</b> — <b>ต้องมีชิ้นเนื้อและตัด TB/lymphoma ก่อน</b>",
+"summary": [
+"Sarcoid = compatible clinical + <b>non-caseating granuloma + ตัดสาเหตุอื่น</b>",
+"<b>EBUS-TBNA ของ mediastinal LN</b> ± TBLB เป็นวิธีหลัก",
+"<b>ACE ไม่ใช้วินิจฉัย</b> · ระวัง <b>hypercalcemia</b> (1α-hydroxylase)",
+"Löfgren (<b>BHL + EN + ข้อเท้าอักเสบ</b>) <b>วินิจฉัยทางคลินิกได้</b> พยากรณ์ดี"
+],
+"variants": [
+"ถ้า BHL + erythema nodosum + ข้อเท้าอักเสบ + ไข้ → <b>Löfgren syndrome</b> → <b>ไม่ต้อง biopsy, NSAID</b>",
+"ถ้าชิ้นเนื้อพบ caseating granuloma + AFB → <b>TB</b>",
+"ถ้า sarcoid มี complete heart block → <b>cardiac sarcoidosis</b> → <b>steroid + pacemaker/ICD</b>"
+],
+"opinion": "เห็นด้วยกับคีย์ B <b>มั่นใจสูง</b> — ภาพเข้ากับ sarcoidosis แต่<b>ต้องยืนยัน non-caseating granuloma และตัด TB/lymphoma</b> (สำคัญมากในไทยที่ TB ชุก) · ATS 2020 แนะนำ <b>EBUS-guided lymph node sampling</b> ในผู้ที่มี mediastinal/hilar LN ที่ต้องการ tissue"
+},
+"Prac|RoX|26": {
+"interp": "ปอดอักเสบ + <b>ซึมสับสนใหม่</b> + BUN 45 + RR 32 + BP 88/58 + อายุ 75 → <b>นับ CURB-65 ได้ 5/5</b> → <b>severe CAP</b>",
+"why": "CURB-65 (BTS) ใช้<b>ประเมินความรุนแรง CAP ให้ข้อละ 1 คะแนน</b>: Confusion (สับสนใหม่) · <b>Urea > 7 mmol/L (≈ BUN > 19–20 mg/dL)</b> · <b>RR ≥ 30/min</b> · BP: <b>SBP < 90 หรือ DBP ≤ 60 mmHg</b> · <b>อายุ ≥ 65</b> · แปลผล: 0–1 = mortality ต่ำ (< 3%) → <b>รักษา OPD</b> · 2 = ปานกลาง (~9%) → <b>admit ward/ระยะสั้น</b> · <b>3–5 = severe (15–40%) → admit และพิจารณา ICU</b> โดยเฉพาะ 4–5 · CRB-65 (ไม่ใช้ urea) ใช้ใน primary care · IDSA/ATS 2019 severe CAP: major = <b>septic shock ต้องใช้ vasopressor หรือ respiratory failure ต้องใส่ท่อ</b> (มีข้อเดียวก็ ICU) · <b>minor ≥ 3 ข้อ</b>: RR ≥ 30, PaO2/FiO2 ≤ 250, multilobar infiltrates, confusion, BUN ≥ 20, WBC < 4,000, platelet < 100,000, T < 36°C, <b>hypotension ต้องให้สารน้ำมาก</b> · การรักษา severe CAP: hemoculture + sputum culture, สารน้ำ, empirical <b>β-lactam (ceftriaxone) + macrolide (azithromycin)</b> หรือ β-lactam + respiratory fluoroquinolone; <b>เพิ่ม anti-MRSA/anti-Pseudomonas เมื่อมีปัจจัยเสี่ยง</b> · IDSA ชอบ PSI (PORT) ในการตัดสินใจ OPD/admit แต่ <b>CURB-65 ใช้ง่ายกว่าในข้อสอบ</b>",
+"wrong": {
+"A": "นับผิด — ผู้ป่วย<b>มีครบ 5 องค์ประกอบ</b>; <b>OPD เหมาะกับคะแนน 0–1 เท่านั้น</b>",
+"B": "นับผิด และแม้<b>คะแนน 3 ก็จัดเป็น severe ที่ควรพิจารณา ICU</b> ไม่ใช่ ward ธรรมดาเสมอไป",
+"D": "นับผิดมาก — <b>คะแนน 1 (เช่น มีแค่อายุ ≥ 65) จึงจะรักษา OPD ได้</b>",
+"E": "นับผิด และคะแนน 4 คือ <b>high risk ห้ามจำหน่ายกลับบ้าน</b>"
+},
+"trap": "<b>ลืมนับ urea</b> เพราะโจทย์ให้เป็น BUN (mg/dL) — <b>BUN > 19 mg/dL ≈ urea > 7 mmol/L</b> นับ 1 คะแนน; และลืมว่า BP นับทั้ง <b>SBP < 90 หรือ DBP ≤ 60</b>",
+"summary": [
+"CURB-65 = Confusion, <b>Urea >7 mmol/L (BUN >19)</b>, <b>RR ≥30</b>, <b>SBP <90/DBP ≤60</b>, Age ≥65",
+"<b>0–1 OPD</b> · 2 admit ward · <b>3–5 severe → พิจารณา ICU</b>",
+"IDSA/ATS major criteria (<b>vasopressor, mechanical ventilation</b>) → ICU ทันที",
+"Severe CAP: <b>β-lactam + macrolide</b> (หรือ + respiratory FQ)"
+],
+"variants": [
+"ถ้าอายุ 50 ปี รู้ตัวดี RR 20 BP ปกติ BUN 15 → <b>score 0</b> → <b>OPD oral antibiotics</b> (amoxicillin/doxycycline/macrolide)",
+"ถ้ามีแค่อายุ 75 + BUN 45 → <b>score 2</b> → <b>admit ward</b> (หรือ OPD ใกล้ชิดในบางกรณี)",
+"ถ้ามี septic shock ต้องใช้ vasopressor → <b>ICU ทันทีตาม IDSA/ATS major criterion ไม่ว่า CURB-65 เท่าไร</b>"
+],
+"opinion": "เห็นด้วยกับคีย์ C <b>มั่นใจสูง</b> — <b>ได้ครบทั้ง 5 องค์ประกอบของ CURB-65</b> (Confusion, BUN 45 > 19 mg/dL, RR 32 ≥ 30, SBP 88 < 90, อายุ 75 ≥ 65) = 5 คะแนนเต็ม → <b>severe CAP ต้องพิจารณา ICU</b> · ผู้ป่วยยังเข้า <b>minor criteria ของ IDSA/ATS ≥ 3 ข้อ</b> (RR ≥ 30, confusion, BUN ≥ 20, hypotension) ซึ่งก็บอก ICU เช่นกัน"
+},
+"Prac|RoX|27": {
+"interp": "ชายสูงอายุ + เหนื่อยค่อยเป็นค่อยไป ไอแห้ง + <b>Velcro crackles</b> + clubbing + HRCT <b>subpleural basal honeycombing (UIP)</b> → <b>IPF → antifibrotic</b>",
+"why": "<b>Idiopathic pulmonary fibrosis (IPF)</b>: fibrosing ILD ที่พบบ่อยสุด <b>อายุ > 60 ปี ชาย สูบบุหรี่</b> · อาการ: เหนื่อยเวลาออกแรงค่อยๆ เป็น, ไอแห้ง, <b>fine bibasilar inspiratory (Velcro) crackles</b>, clubbing · PFT: <b>restrictive (FVC, TLC ลด) + DLCO ลด</b> · HRCT UIP pattern: reticulation <b>เด่นที่ subpleural และ basal, honeycombing</b> ± traction bronchiectasis, ไม่มีลักษณะที่ไม่เข้ากัน (ground-glass เด่น, nodules, air trapping, upper-lobe) → ถ้าบริบทเข้ากันและแยก CTD-ILD, drug, hypersensitivity pneumonitis, asbestosis แล้ว <b>วินิจฉัยได้โดยไม่ต้อง biopsy</b> · รักษา: antifibrotic — <b>pirfenidone</b> (ผลข้างเคียง: photosensitivity rash, คลื่นไส้, LFT สูง) หรือ <b>nintedanib</b> (tyrosine kinase inhibitor; ท้องเสีย, LFT สูง) <b>ชะลออัตราการลดลงของ FVC ราวครึ่งหนึ่ง</b> แต่ไม่ทำให้ fibrosis หายกลับ · ร่วมกับ O2 เมื่อ hypoxemia, pulmonary rehabilitation, วัคซีน, เลิกบุหรี่, รักษา GERD ตามข้อบ่งชี้ และ<b>ส่งประเมิน lung transplant แต่เนิ่นๆ</b> · PANTHER-IPF: <b>prednisone + azathioprine + NAC ทำให้ตายและนอน รพ. มากขึ้น</b> → <b>ห้ามใช้ immunosuppression เป็นการรักษาหลักใน IPF</b> · steroid/immunosuppressant ใช้ได้ใน ILD ชนิดอื่น เช่น <b>hypersensitivity pneumonitis, NSIP, CTD-ILD, sarcoidosis</b>",
+"wrong": {
+"A": "Prednisone <b>ไม่ชะลอ IPF และอาจเพิ่มอันตราย</b> — ใช้ใน <b>hypersensitivity pneumonitis</b>, sarcoidosis, organizing pneumonia",
+"C": "Azathioprine (ในสูตร triple therapy) <b>เพิ่มอัตราตายใน PANTHER-IPF</b> — ใช้ใน <b>CTD-ILD/autoimmune</b>",
+"D": "Cyclophosphamide ใช้ใน <b>SSc-ILD หรือ vasculitis ที่รุนแรง</b> ไม่ใช่ IPF",
+"E": "Long-term macrolide ใช้<b>ลด exacerbation ใน bronchiectasis/COPD</b>/diffuse panbronchiolitis <b>ไม่ชะลอ fibrosis</b>"
+},
+"trap": "<b>คิดว่า fibrosis = inflammation</b> จึงให้ steroid — <b>IPF ไม่ตอบสนองต่อ immunosuppression</b> ต้องใช้ antifibrotic",
+"summary": [
+"IPF: ชายสูงอายุ, <b>Velcro crackles, clubbing</b>, <b>restrictive + DLCO ต่ำ</b>",
+"HRCT UIP (<b>subpleural basal honeycombing</b>) + บริบทเข้ากัน → <b>วินิจฉัยได้ไม่ต้อง biopsy</b>",
+"รักษา: <b>pirfenidone หรือ nintedanib</b> ชะลอ FVC decline",
+"<b>ห้าม prednisone + azathioprine</b> ใน IPF (PANTHER-IPF)",
+"ส่งประเมิน <b>lung transplant</b> แต่เนิ่นๆ"
+],
+"variants": [
+"ถ้า HRCT เป็น upper-lobe predominant + mosaic attenuation/air trapping + เลี้ยงนก → <b>hypersensitivity pneumonitis</b> → <b>หลีกเลี่ยง antigen ± steroid</b>",
+"ถ้าผู้ป่วยเป็น systemic sclerosis + ILD → <b>mycophenolate</b> (หรือ cyclophosphamide) ± nintedanib",
+"ถ้าถามผลข้างเคียงเด่นของ pirfenidone → <b>photosensitivity/GI</b>; nintedanib → <b>diarrhea</b>"
+],
+"opinion": "เห็นด้วยกับคีย์ B <b>มั่นใจสูง</b> — ชายสูงอายุ + Velcro crackles + clubbing + <b>HRCT UIP pattern = idiopathic pulmonary fibrosis</b> (เมื่อแยก CTD, ยา, สิ่งแวดล้อมแล้ว) ยาที่<b>ชะลอการลดลงของ FVC ได้คือ antifibrotic</b>; <b>immunosuppression ไม่ได้ผลและอาจเพิ่มอัตราตาย</b> (PANTHER-IPF)"
+},
+"Prac|RoX|28": {
+"interp": "Asthma + หอบมาก ใช้ accessory muscles + <b>พูดไม่เป็นประโยค</b> + <b>ไม่มี wheeze</b>, เสียงหายใจเบาทั้งสองข้าง → <b>silent chest</b> = life-threatening",
+"why": "เสียง wheeze <b>ต้องอาศัยลมไหลผ่านหลอดลมที่ตีบ</b> ถ้าตีบมากจนลมแทบไม่ผ่าน → <b>silent chest = สัญญาณอันตราย</b> · Severe exacerbation (GINA): พูดเป็นคำๆ, นั่งโน้มตัวไปหน้า, กระสับกระส่าย, <b>RR > 30</b>, ใช้ accessory muscles, HR > 120, <b>SpO2 < 90%, PEF ≤ 50%</b> · Life-threatening: <b>ซึม/สับสน, silent chest, cyanosis</b>, poor respiratory effort/exhaustion, bradycardia, hypotension, <b>PEF < 33%</b>, <b>PaCO2 ปกติหรือสูง</b> (คนหอบเร็วควรมี PaCO2 ต่ำ ถ้า 'ปกติ' แปลว่าเริ่มล้า) · การรักษา: O2 ให้ SpO2 93–95% · <b>SABA (salbutamol) nebulized ต่อเนื่อง + ipratropium</b> · <b>systemic corticosteroid</b> เร็ว (prednisolone 40–50 mg หรือ IV hydrocortisone/methylprednisolone) · <b>IV MgSO4 2 g</b> ใน 20 นาทีใน severe ที่ไม่ตอบสนอง · ย้าย ICU, <b>เตรียม intubation ถ้าซึมลง/ล้า/PaCO2 สูงขึ้น</b> (ketamine เป็นยา induction ที่ดี; ตั้ง ventilator ให้ expiratory time ยาวป้องกัน auto-PEEP) · <b>ห้ามให้ sedative นอก ICU</b> · ถ่าย CXR หา pneumothorax/pneumonia แต่<b>ไม่ใช่สาเหตุของ silent chest ทั้งสองข้าง</b> · อาการดีขึ้นจริงจะ<b>เห็น wheeze 'ดังขึ้น' ชั่วคราวเพราะลมเริ่มผ่าน</b> ร่วมกับหายใจช้าลง พูดได้มากขึ้น",
+"wrong": {
+"A": "Bronchospasm หาย ผู้ป่วย<b>ต้องหายใจสบายขึ้น พูดได้</b> ไม่ใช่ยังใช้ accessory muscles",
+"B": "Mild exacerbation ยัง<b>พูดเป็นประโยคได้และได้ยิน wheeze ชัด</b>",
+"D": "Pneumothorax มัก<b>เสียงหายใจลดข้างเดียว + trachea เบี่ยง/hyperresonance</b> — <b>ไม่อธิบายเสียงเบาทั้งสองข้าง</b> ควร CXR แต่ไม่ใช่ 'sole explanation'",
+"E": "<b>ภาวะหายใจลำบากรุนแรง</b>เช่นนี้ไม่ใช่การทำงานของปอดปกติ"
+},
+"trap": "<b>เห็นว่า wheeze หายแล้วคิดว่าดีขึ้น</b> — ในคนที่ยังหอบหนัก <b>silent chest = ใกล้หยุดหายใจ</b>",
+"summary": [
+"Silent chest = <b>airflow แทบไม่มี</b> = <b>life-threatening asthma</b>",
+"สัญญาณอันตราย: <b>ซึม, cyanosis</b>, bradycardia, hypotension, <b>PaCO2 ปกติ/สูง, PEF < 33%</b>",
+"รักษา: O2, <b>continuous SABA + ipratropium</b>, systemic steroid, <b>IV MgSO4</b>, ICU",
+"ซึมลง/ล้า → <b>intubation (ketamine)</b>"
+],
+"variants": [
+"ถ้าผู้ป่วยเริ่มซึม PaCO2 50 mmHg → <b>intubation and mechanical ventilation</b>",
+"ถ้าหลังพ่นยา wheeze ดังขึ้น หายใจช้าลง พูดได้มากขึ้น → <b>ตอบสนองดี</b> (ไม่ใช่แย่ลง)",
+"ถ้าเสียงหายใจลดข้างเดียว + trachea เบี่ยง + BP ตก → <b>tension pneumothorax</b> → <b>needle decompression</b>"
+],
+"opinion": "เห็นด้วยกับคีย์ C <b>มั่นใจสูง</b> — silent chest ในคนที่หอบมาก ใช้ accessory muscles พูดไม่เป็นประโยค คือ <b>life-threatening (near-fatal) asthma</b>: <b>ลมผ่านน้อยจนไม่เกิดเสียง wheeze</b> ไม่ใช่อาการดีขึ้น"
+},
+"Prac|RoX|29": {
+"interp": "ชายอายุ < 40 + ปวดหลัง > 3 เดือน + <b>ตึงตอนเช้า ดีขึ้นเมื่อออกกำลัง</b> + กดเจ็บ SI joint → <b>inflammatory back pain → axial SpA</b> → <b>ถ่ายภาพ SI joint</b>",
+"why": "<b>Inflammatory back pain</b> (ASAS): เริ่มอายุ < 40, ค่อยเป็นค่อยไป, <b>ดีขึ้นเมื่อออกกำลัง, ไม่ดีขึ้นเมื่อพัก</b>, ปวดกลางคืน (ดีขึ้นเมื่อลุก) — ≥ 4/5 ข้อ ในคน<b>ปวดหลัง > 3 เดือน</b> · axSpA features อื่น: <b>enthesitis (ส้นเท้า), anterior uveitis</b>, dactylitis, peripheral arthritis, psoriasis, IBD, ตอบสนองดีต่อ NSAIDs, ประวัติครอบครัว, <b>HLA-B27</b>, CRP สูง · Imaging: X-ray SIJ/AP pelvis → <b>sacroiliitis สองข้างสมมาตร</b> (erosion, sclerosis, joint widening → ankylosis; ใช้ modified New York criteria) · spine: squaring of vertebrae, <b>syndesmophytes, bamboo spine (ระยะท้าย)</b> · MRI SIJ (STIR): <b>bone marrow edema = active inflammation</b> <b>จับ non-radiographic axSpA ได้ก่อน X-ray หลายปี</b> — แนวทางเดิมใช้เมื่อ X-ray ปกติแต่สงสัยสูง, แนวทาง <b>EULAR ปี 2026 ยกให้เป็น first-line</b> · ASAS classification: <b>sacroiliitis บนภาพ + ≥ 1 SpA feature</b> หรือ HLA-B27 + ≥ 2 features · รักษา: <b>NSAIDs (first-line) + ออกกำลัง/กายภาพ</b> · ไม่ดีขึ้นหลัง NSAIDs 2 ตัว (รวม ~4 สัปดาห์) → <b>TNF inhibitor หรือ IL-17 inhibitor</b> (หรือ JAK inhibitor) · ไม่ใช้ systemic steroid ระยะยาว · csDMARD (sulfasalazine, MTX) <b>ช่วยเฉพาะ peripheral arthritis ไม่ช่วย axial</b>",
+"wrong": {
+"B": "MRI lumbar spine 'only' <b>ดูผิดตำแหน่ง (SIJ คือจุดที่เกิดโรคก่อน)</b> — MRI lumbar ใช้หา <b>disc herniation/radiculopathy</b> · ถ้าเป็น <b>MRI ของ SI joint</b> จะเป็นคำตอบตามแนวทาง EULAR 2026",
+"C": "Bone scan <b>ไม่จำเพาะ (uptake ที่ SIJ ปกติก็สูง)</b> — ใช้หา <b>bone metastasis/occult fracture</b>",
+"D": "DEXA <b>วัดความหนาแน่นกระดูก</b> (AS มี osteoporosis ได้) แต่<b>ไม่ใช้วินิจฉัย sacroiliitis</b>",
+"E": "CT lumbar spine <b>รังสีสูงและผิดตำแหน่ง</b> — <b>low-dose CT ของ SIJ</b> ใช้เป็นทางเลือกเมื่อทำ MRI ไม่ได้"
+},
+"trap": "<b>เลือก MRI เพราะคิดว่าดีที่สุด</b> — ต้องดูว่า MRI ที่ไหน: ช้อยนี้เป็น <b>lumbar spine ไม่ใช่ SI joint</b>",
+"summary": [
+"IBP: <b>อายุ < 40</b>, ค่อยเป็น, <b>ดีขึ้นเมื่อออกกำลัง ไม่ดีขึ้นเมื่อพัก</b>, ปวดกลางคืน",
+"ภาพที่ต้องดูคือ <b>SI joint</b>: <b>X-ray (แนวทางเดิม)</b> / MRI SIJ (EULAR 2026 first-line; <b>จับ non-radiographic axSpA</b>)",
+"<b>HLA-B27 + CRP</b> ช่วยสนับสนุน",
+"รักษา: <b>NSAIDs + exercise → TNFi/IL-17i</b> ถ้าไม่ตอบสนอง; <b>sulfasalazine เฉพาะ peripheral</b>"
+],
+"variants": [
+"ถ้า X-ray SIJ ปกติแต่สงสัยสูง (HLA-B27+, CRP สูง) → <b>MRI SIJ</b> (STIR) หา bone marrow edema",
+"ถ้าถามยาแรก → <b>NSAIDs เต็มขนาด + exercise</b>",
+"ถ้าไม่ตอบสนอง NSAIDs 2 ชนิด → <b>TNF inhibitor</b> (คัดกรอง latent TB และ HBV ก่อน)"
+],
+"opinion": "เห็นด้วยกับคีย์ A ในบริบทของช้อยที่ให้ (<b>มั่นใจปานกลาง–สูง</b>) — ตาม EULAR 2015 และ ACR/SAA 2019 <b>ภาพรังสี SI joint/pelvis เป็น first imaging</b> · หมายเหตุแนวทางใหม่: EULAR อัปเดตคำแนะนำ imaging ใน SpA (ประกาศ มิ.ย. 2026) <b>ให้ MRI ของ sacroiliac joint เป็น first-line แทน X-ray</b> (ถ้าไม่มี/ห้าม MRI ใช้ low-dose CT หรือ X-ray) — แต่ช้อย B คือ <b>'MRI of the lumbar spine only' ไม่ใช่ MRI SIJ</b> จึงยังผิด คำตอบที่ดีที่สุดในข้อนี้จึงยังเป็น A"
+},
+"Prac|RoX|30": {
+"interp": "หญิง อายุ > 50 + ปวดตึง <b>ไหล่และสะโพกสองข้าง</b> (PMR) + ปวดศีรษะใหม่ + <b>jaw claudication</b> + ESR 90 → <b>GCA → steroid ขนาดสูงทันที</b>",
+"why": "Polymyalgia rheumatica (PMR): อายุ > 50, <b>ปวดและตึง shoulder/hip girdle สองข้าง</b>, morning stiffness > 45 นาที, ESR/CRP สูง, ไม่มีกล้ามเนื้ออ่อนแรงจริง (<b>CK ปกติ</b>) → prednisolone <b>ขนาดต่ำ 12.5–25 mg/วัน</b> ตอบสนองเร็วมาก · Giant cell arteritis (GCA): <b>large-vessel vasculitis อายุ > 50</b> · อาการ: ปวดศีรษะใหม่, เจ็บหนังศีรษะ, <b>jaw claudication (จำเพาะสุด)</b>, อาการทางตา (amaurosis fugax, diplopia), temporal artery กดเจ็บ/คลำชีพจรไม่ได้, ไข้, น้ำหนักลด, <b>ESR มัก > 50</b> · <b>PMR พบร่วมใน GCA ~40–50%</b> และ GCA พบในผู้ป่วย PMR ~15–20% · ภาวะแทรกซ้อน: <b>anterior ischemic optic neuropathy → ตาบอดถาวร</b>, aortic aneurysm/dissection ระยะยาว · รักษา: เริ่ม <b>prednisolone 40–60 mg/วัน (~1 mg/kg) ทันทีที่สงสัย</b> · ถ้ามีการมองเห็นผิดปกติ → <b>IV methylprednisolone 500–1,000 mg/วัน × 3 วัน</b> · ยืนยันด้วย <b>temporal artery biopsy</b> (ยาว ≥ 1 cm เพราะ skip lesions; ยังเห็นผลได้หากทำ<b>ภายใน 1–2 สัปดาห์หลังเริ่มยา</b>) หรือ <b>temporal artery ultrasound (halo sign)</b> ตาม EULAR · steroid-sparing: <b>tocilizumab</b> (IL-6R) หรือ methotrexate · ติดตาม aorta ด้วย imaging",
+"wrong": {
+"B": "รอ biopsy <b>เสี่ยงตาบอดถาวร</b> — steroid <b>ไม่ทำให้ biopsy เสียผลภายใน 1–2 สัปดาห์</b>",
+"C": "NSAIDs <b>ไม่พอทั้งสำหรับ PMR และ GCA</b>",
+"D": "Methotrexate เป็น <b>steroid-sparing เสริม</b> ไม่ใช่ยาเริ่มต้นและ<b>ออกฤทธิ์ช้า</b>",
+"E": "Colchicine ใช้ใน <b>gout, FMF, pericarditis</b> ไม่ใช่ vasculitis"
+},
+"trap": "<b>รอผล biopsy ก่อนรักษา</b> หรือให้ <b>prednisolone ขนาด PMR (15 mg)</b> ทั้งที่มีอาการ GCA — <b>ต้องขนาดสูง 40–60 mg</b>",
+"summary": [
+"PMR + <b>ปวดศีรษะใหม่/jaw claudication/อาการตา</b> → คิด <b>GCA</b>",
+"เริ่ม <b>high-dose steroid ทันที ไม่รอ biopsy</b> (40–60 mg/d; <b>ตามัว → IV pulse</b>)",
+"Biopsy ได้<b>ภายใน 1–2 สัปดาห์หลังเริ่ม steroid</b> หรือใช้ <b>ultrasound halo sign</b>",
+"PMR อย่างเดียว → <b>prednisolone 12.5–25 mg/d</b>",
+"Steroid-sparing: <b>tocilizumab</b>"
+],
+"variants": [
+"ถ้ามี PMR อย่างเดียว ไม่มีอาการ GCA → <b>prednisolone ขนาดต่ำ 12.5–25 mg/วัน</b>",
+"ถ้ามีตามัวเฉียบพลันข้างเดียว → <b>IV methylprednisolone pulse ทันที</b>",
+"ถ้าถามการตรวจยืนยัน → <b>temporal artery biopsy</b> (หรือ US halo sign)"
+],
+"opinion": "เห็นด้วยกับคีย์ A <b>มั่นใจสูง</b> — PMR + ปวดศีรษะใหม่ + jaw claudication + ESR สูง = <b>สงสัย giant cell arteritis</b> ต้องเริ่ม <b>high-dose glucocorticoid ทันทีเพื่อป้องกันตาบอดถาวร</b> biopsy ทำตามได้ภายใน 1–2 สัปดาห์"
+},
+"Prac|RoX|31": {
+"interp": "Proximal weakness (ขึ้นบันได หวีผม) + <b>ผื่นม่วงที่หนังตาบน (heliotrope)</b> + <b>papules บนข้อนิ้ว (Gottron)</b> + CK สูง → dermatomyositis → <b>หามะเร็ง</b>",
+"why": "Dermatomyositis (DM): idiopathic inflammatory myopathy · กล้ามเนื้อ: <b>proximal symmetric weakness</b>, <b>CK/aldolase สูง</b>, EMG myopathic, MRI กล้ามเนื้อเห็น edema · ผิวหนัง: <b>heliotrope rash</b> (ม่วงที่หนังตาบน ± บวม), <b>Gottron papules</b> (ตุ่มแดงม่วงมีขุยบน MCP/PIP), shawl sign, V sign, mechanic's hands, periungual telangiectasia · biopsy: <b>perifascicular atrophy</b> (DM) vs endomysial CD8+ (polymyositis) · Myositis-specific antibodies: <b>anti-Jo-1</b> (antisynthetase: ILD, mechanic's hands, arthritis, Raynaud), anti-Mi-2 (ผื่นเด่น พยากรณ์ดี), <b>anti-TIF1-γ และ anti-NXP2 (สัมพันธ์มะเร็ง)</b>, <b>anti-MDA5 (amyopathic + rapidly progressive ILD)</b> · มะเร็ง: <b>เสี่ยงสูงสุดใน ~3 ปีแรกหลังวินิจฉัย</b> — ovary (หญิง), lung, pancreas, stomach, colorectal, NHL; <b>ในคนเอเชียต้องนึกถึง nasopharyngeal carcinoma</b> · คัดกรอง: ซักประวัติ/ตรวจร่างกาย, CBC, <b>CT chest–abdomen–pelvis, mammogram</b>, Pap/pelvic US + CA-125 ในหญิง, colonoscopy ตามอายุ, <b>ตรวจ ENT/nasopharynx</b> · ประเมินร่วม: <b>ILD (PFT, HRCT)</b>, กลืนลำบาก, หัวใจ · รักษา: <b>prednisolone 1 mg/kg/วัน + steroid-sparing</b> (methotrexate, azathioprine, MMF), IVIG เมื่อดื้อ, hydroxychloroquine/ป้องกันแดดสำหรับผื่น",
+"wrong": {
+"B": "Muscle biopsy ช่วยยืนยันได้ แต่ 'alone, no further workup' ผิด — <b>ต้องหามะเร็งและ ILD</b>; ใน DM ที่มี<b>ผื่นชัด + CK สูงบางครั้งไม่ต้อง biopsy</b>",
+"C": "DM ไม่ใช่โรค benign — มีทั้ง <b>ILD, กลืนลำบาก และมะเร็งแฝง</b>",
+"D": "Steroid คือ<b>การรักษาหลัก</b> แต่<b>ต้องประเมินมะเร็ง/ILD ร่วมด้วย</b> ไม่ใช่ 'without further evaluation'",
+"E": "NCS <b>ใช้แยก neuropathy</b> — ภาพนี้เป็น <b>myopathy + ผื่นจำเพาะ</b>"
+},
+"trap": "วินิจฉัย DM ถูกแล้ว<b>รีบให้ steroid อย่างเดียว</b> ลืมว่าผู้ใหญ่ที่เป็น DM <b>ต้องหามะเร็งแฝง (รวม NPC ในคนเอเชีย)</b>",
+"summary": [
+"<b>Heliotrope + Gottron papules</b> + proximal weakness + CK สูง = <b>dermatomyositis</b>",
+"ผู้ใหญ่ (> 40) → <b>age-appropriate malignancy screening เสมอ</b> (ovary, lung, GI, NHL, <b>NPC ในเอเชีย</b>)",
+"<b>Anti-TIF1-γ/NXP2 = cancer-associated</b>; anti-Jo-1 = ILD; <b>anti-MDA5 = RP-ILD</b>",
+"รักษา: <b>prednisolone 1 mg/kg</b> + steroid-sparing"
+],
+"variants": [
+"ถ้าถามการวินิจฉัย → <b>dermatomyositis</b>",
+"ถ้ามี mechanic's hands + ILD + anti-Jo-1 → <b>antisynthetase syndrome</b>",
+"ถ้าผื่นชัดแต่กำลังกล้ามเนื้อปกติ CK ปกติ + ILD ลุกลามเร็ว → <b>amyopathic DM</b> (anti-MDA5)"
+],
+"opinion": "เห็นด้วยกับคีย์ A <b>มั่นใจสูง</b> — heliotrope rash + Gottron papules + proximal weakness + CK สูง = <b>dermatomyositis ในผู้ใหญ่ > 40 ปี สัมพันธ์กับมะเร็งแฝง</b> <b>ต้องคัดกรองมะเร็งเป็นส่วนหนึ่งของ initial workup</b> (การรักษาด้วย steroid ก็ให้ แต่ช้อย D เขียนว่า <b>'without further evaluation'</b>)"
+},
+"Prac|RoX|32": {
+"interp": "RA + <b>immunosuppressed (MTX)</b> + ข้อเข่าข้างเดียวปวดบวมร้อน + ไข้ + synovial <b>WBC 80,000, PMN 95%</b> → <b>septic arthritis → ATB + drainage</b>",
+"why": "Synovial fluid analysis: ปกติ < 200 · <b>non-inflammatory 200–2,000 (OA, trauma)</b> · <b>inflammatory 2,000–50,000 (RA, gout, CPPD)</b> · <b>septic มัก > 50,000</b> (มักเกิน 100,000) <b>PMN > 90%</b> — แต่ crystal arthritis ก็สูงเกิน 50,000 ได้ และ septic ในคนภูมิต่ำอาจต่ำกว่านี้ · <b>การพบ crystal ไม่ได้ตัด infection</b> · ปัจจัยเสี่ยง: <b>RA (ข้อเสียหายเดิม), ยากดภูมิ (MTX, biologics, steroid)</b>, ข้อเทียม, DM, สูงอายุ, IVDU · เชื้อ: <b>S. aureus พบบ่อยสุด (รวมถึงใน RA)</b> · <b>N. gonorrhoeae ในวัยหนุ่มสาว</b>ที่มีเพศสัมพันธ์ · Gram-negative ในผู้สูงอายุ/IVDU/ภูมิต่ำ · Salmonella ใน SLE/sickle cell · ในไทยนึกถึง <b>melioidosis ในเบาหวาน/ชาวนาอีสาน</b> · การจัดการ: <b>เจาะข้อ + hemoculture ก่อน ให้ยา</b> แล้ว<b>เริ่ม empirical IV ทันทีตาม Gram stain</b> — Gram-positive cocci → <b>cloxacillin/cefazolin</b> หรือ <b>vancomycin ถ้าเสี่ยง MRSA</b> · Gram-negative → ceftriaxone (ceftazidime/cefepime ถ้าเสี่ยง Pseudomonas) · Gram stain ลบในคนภูมิต่ำ → <b>vancomycin + 3rd-gen cephalosporin</b> · ระบายข้อ: <b>needle aspiration ซ้ำทุกวัน, arthroscopic หรือ open drainage</b> · ระยะเวลารวม ~3–4 สัปดาห์ (IV ~2 สัปดาห์ ต่อด้วย oral) · <b>หยุด MTX/biologics ระหว่างติดเชื้อ</b>",
+"wrong": {
+"A": "ฉีด steroid เข้าข้อที่ติดเชื้อ = <b>ห้ามเด็ดขาด ทำให้เชื้อลุกลาม</b>",
+"C": "NSAIDs อย่างเดียว<b>ไม่รักษาการติดเชื้อ</b> <b>ข้อจะถูกทำลายภายในไม่กี่วัน</b>",
+"D": "Colchicine สำหรับ gout — <b>แม้พบ crystal ก็ต้องแยกการติดเชื้อร่วมก่อน</b>",
+"E": "รอ culture 2–3 วันทำให้<b>กระดูกอ่อนถูกทำลาย</b> — <b>ให้ยาทันทีหลังเก็บ culture</b>"
+},
+"trap": "<b>คิดว่าเป็น RA flare ในข้อเดียว</b>แล้วให้ steroid — ข้ออักเสบข้อเดียวพร้อมไข้ในคน RA ต้องคิด <b>septic arthritis ก่อนเสมอ</b>",
+"summary": [
+"Synovial WBC <b>> 50,000, PMN > 90%</b> → <b>septic arthritis</b> จนกว่าจะพิสูจน์ว่าไม่ใช่",
+"<b>เจาะข้อ + hemoculture ก่อน</b> แล้วให้ <b>empirical IV ATB</b> ทันที",
+"<b>ต้องระบายข้อ</b> (aspiration ซ้ำ/arthroscopy/open)",
+"<b>S. aureus พบบ่อยสุด</b>; RA และยากดภูมิเพิ่มความเสี่ยง",
+"<b>ห้ามฉีด steroid เข้าข้อ</b>ที่ยังไม่ตัดการติดเชื้อ"
+],
+"variants": [
+"ถ้า Gram stain เป็น Gram-positive cocci in clusters + เสี่ยง MRSA → <b>IV vancomycin + drainage</b>",
+"ถ้าหญิงอายุ 22 มี migratory polyarthralgia, tenosynovitis, pustules → <b>disseminated gonococcal infection</b> → <b>ceftriaxone</b>",
+"ถ้า synovial WBC 20,000 + needle-shaped negatively birefringent crystals + Gram stain ลบ ไม่มีไข้ → <b>acute gout</b>"
+],
+"opinion": "เห็นด้วยกับคีย์ B <b>มั่นใจสูง</b> — acute monoarthritis + ไข้ + <b>synovial WBC 80,000 (PMN 95%)</b> ในผู้ป่วย RA ที่ได้ MTX = <b>septic arthritis จนกว่าจะพิสูจน์ได้ว่าไม่ใช่</b> ต้องเก็บ culture แล้วให้ <b>empirical IV antibiotics + ระบายหนองทันที</b>"
+},
+"Prac|RoX|33": {
+"interp": "Graves + <b>หยุด methimazole</b> + <b>ไข้ + HR 150</b> + กระสับกระส่าย/สับสน → <b>thyroid storm → β-blocker</b> เป็นยาแรก",
+"why": "Thyroid storm: <b>thyrotoxicosis + decompensation หลายระบบ</b> · ตัวกระตุ้น: <b>หยุดยา antithyroid, ติดเชื้อ, ผ่าตัด, คลอด</b>, RAI, iodinated contrast · อาการ: <b>ไข้สูง, tachycardia/AF</b>, heart failure, CNS (<b>กระสับกระส่าย, delirium, ชัก, coma</b>), GI (อาเจียน ท้องเสีย ตัวเหลือง) · <b>Burch–Wartofsky score ≥ 45</b> = highly suggestive · การรักษา (ตามลำดับ): (1) β-blocker: <b>propranolol 60–80 mg PO q4h</b> (ขนาดสูงยับยั้ง T4→T3 ด้วย) หรือ esmolol IV ถ้าห่วง HF · (2) thionamide: <b>PTU 500–1,000 mg loading</b> แล้ว 250 mg q4h (<b>ยับยั้งทั้ง synthesis และ peripheral conversion</b>; ใช้ในไตรมาสแรกของครรภ์) หรือ methimazole 60–80 mg/วัน · (3) <b>iodine (SSKI/Lugol) ให้ ≥ 1 ชม.หลัง thionamide</b> เพื่อยับยั้งการหลั่ง (ให้ก่อนจะเป็นวัตถุดิบสร้าง hormone) · (4) glucocorticoid: <b>hydrocortisone 300 mg IV</b> แล้ว 100 mg q8h (ลด T4→T3, รักษา relative adrenal insufficiency) · (5) supportive: ลดไข้ด้วย acetaminophen (<b>เลี่ยง aspirin</b> เพราะแย่ง T4 ออกจาก TBG), cooling, สารน้ำ, รักษาสาเหตุ · ± cholestyramine · การรักษาถาวรภายหลัง: <b>RAI (ห้ามในครรภ์)</b> หรือ thyroidectomy เมื่อ euthyroid · ครรภ์: <b>PTU ไตรมาสแรก → methimazole ไตรมาส 2–3</b>; <b>ไม่ควรหยุดยาเอง</b>เพราะ storm อันตรายต่อแม่และทารกมากกว่า",
+"wrong": {
+"A": "RAI <b>ห้ามในครรภ์และออกฤทธิ์เป็นสัปดาห์</b> อาจปล่อย hormone เพิ่ม — ใช้เป็น <b>definitive therapy ภายหลัง</b>",
+"C": "Levothyroxine <b>เพิ่ม thyroid hormone ทำให้แย่ลง</b>",
+"D": "ต้องมี thionamide (ในเคสนี้ PTU เพราะห่วงตั้งครรภ์) แต่ <b>'alone' ไม่พอ</b> — <b>ไม่คุม adrenergic</b> และฮอร์โมนที่สร้างแล้ว",
+"E": "ผ่าตัดขณะ storm อันตราย <b>ต้องทำให้ euthyroid ก่อน</b>"
+},
+"trap": "<b>ให้ iodine ก่อน thionamide</b> หรือ<b>ให้ aspirin ลดไข้</b> — ทั้งสองทำให้ thyrotoxicosis แย่ลง",
+"summary": [
+"Thyroid storm: <b>ไข้ + tachycardia + CNS change</b> ในผู้ป่วย hyperthyroid",
+"ลำดับ: <b>β-blocker → thionamide (PTU)</b> → <b>iodine (≥ 1 ชม.หลัง)</b> → hydrocortisone",
+"Burch–Wartofsky <b>≥ 45 = likely storm</b>",
+"ลดไข้ด้วย <b>acetaminophen ไม่ใช่ aspirin</b>",
+"ครรภ์: <b>PTU ไตรมาสแรก</b>, methimazole ไตรมาส 2–3, <b>ห้าม RAI</b>"
+],
+"variants": [
+"ถ้าถาม thionamide ที่ควรเลือกใน storm/ไตรมาสแรก → <b>PTU</b>",
+"ถ้ามี decompensated HF/asthma → <b>esmolol</b> (cardioselective, titrate ได้) หรือระวัง β-blocker",
+"ถ้าถามยาที่ต้องให้หลัง thionamide อย่างน้อย 1 ชั่วโมง → <b>iodine</b> (SSKI/Lugol)"
+],
+"opinion": "เห็นด้วยกับคีย์ B <b>มั่นใจสูง</b> — thyroid storm: <b>ให้ β-blocker คุมอาการ adrenergic ทันที</b> ร่วมกับ thionamide (PTU ชอบกว่าใน storm และไตรมาสแรก) → <b>iodine อย่างน้อย 1 ชม.หลัง thionamide</b> → glucocorticoid · ช้อยอื่นผิดชัด (<b>D ผิดเพราะ 'alone'</b>)"
+},
+"Prac|RoX|34": {
+"interp": "<b>Hyperpigmentation</b> (รอยพับ เหงือก) + Na ต่ำ K สูง + <b>cortisol ต่ำ ACTH สูง</b> → <b>primary adrenal insufficiency (Addison)</b> → ยืนยันด้วย cosyntropin test",
+"why": "Primary adrenal insufficiency (Addison disease): ต่อมหมวกไตเสีย → <b>ขาดทั้ง cortisol และ aldosterone</b> → อ่อนเพลีย น้ำหนักลด คลื่นไส้ ปวดท้อง hypotension/postural hypotension, อยากเกลือ, <b>hyponatremia + hyperkalemia</b> ± hypoglycemia, eosinophilia · ACTH สูง (POMC → α-MSH) → <b>hyperpigmentation ที่รอยพับฝ่ามือ เหงือก/เยื่อบุแก้ม</b> แผลเป็น · สาเหตุ: <b>autoimmune (บ่อยสุดทั่วโลก)</b>, <b>วัณโรค (สำคัญในไทย — CT เห็น adrenal calcification)</b>, HIV/CMV, เชื้อรา, metastasis, adrenal hemorrhage (anticoagulant, meningococcemia) · วินิจฉัย: <b>morning cortisol < 3–5 µg/dL</b> ชี้นำมาก (> 15–18 ตัดออกได้) · Cosyntropin (ACTH) stimulation test: <b>synthetic ACTH 250 µg IV/IM</b> วัด cortisol ที่ 30 และ 60 นาที — <b>peak < 18 µg/dL</b> (assay ใหม่ ~14–15) = adrenal insufficiency · <b>ACTH สูง = primary, ACTH ต่ำ/ปกติ = secondary</b> (ไม่มี hyperpigmentation, ไม่มี hyperkalemia เพราะ aldosterone ยังคุมด้วย RAAS) · รักษา: <b>hydrocortisone 15–25 mg/วัน</b> แบ่งให้ + <b>fludrocortisone</b> 0.05–0.2 mg/วัน (เฉพาะ primary), sick day rules (<b>เพิ่มขนาดเมื่อป่วย</b>), บัตรประจำตัว · Adrenal crisis: <b>hydrocortisone 100 mg IV ทันที + NSS/D5NSS ไม่ต้องรอผลตรวจ</b> (ถ้าจะทำ test ภายหลังใช้ dexamethasone ได้เพราะไม่รบกวน cortisol assay)",
+"wrong": {
+"A": "Dexamethasone suppression test ใช้<b>คัดกรอง/แยก Cushing (cortisol เกิน)</b> ไม่ใช่ขาด",
+"C": "Water deprivation test ใช้<b>แยก diabetes insipidus กับ primary polydipsia</b>",
+"D": "Insulin tolerance test เป็น <b>gold standard ของ HPA axis</b> (secondary AI, GH deficiency) แต่<b>เสี่ยง hypoglycemia ห้ามใน CAD/ชัก</b> — ไม่ใช่ initial confirmatory test",
+"E": "24-h urine free cortisol ใช้<b>คัดกรอง Cushing syndrome</b>"
+},
+"trap": "สับสนระหว่างการทดสอบ 'กด' (<b>dexamethasone suppression = Cushing</b>) กับ 'กระตุ้น' (ACTH stimulation = adrenal insufficiency): <b>สงสัยขาด → กระตุ้น, สงสัยเกิน → กด</b>",
+"summary": [
+"Addison: <b>hyperpigmentation + Na ต่ำ + K สูง</b> + hypotension",
+"ยืนยัน: <b>cosyntropin 250 µg</b> → cortisol <b>peak < 18 µg/dL</b>",
+"<b>ACTH สูง = primary</b>; ACTH ต่ำ = secondary (<b>ไม่มี hyperpigmentation/hyperkalemia</b>)",
+"รักษา: <b>hydrocortisone + fludrocortisone</b>; crisis → <b>hydrocortisone 100 mg IV ทันที</b>",
+"ในไทยอย่าลืม<b>วัณโรคต่อมหมวกไต</b>"
+],
+"variants": [
+"ถ้าผู้ป่วยช็อก BP 70/40 สงสัย adrenal crisis → <b>hydrocortisone 100 mg IV + IV fluid ทันที ไม่รอผล</b>",
+"ถ้า cortisol ต่ำ + ACTH ต่ำ + ไม่มี hyperpigmentation K ปกติ หลังหยุด steroid ระยะยาว → <b>secondary/tertiary AI</b>",
+"ถ้าถามยาที่ต้องเพิ่มใน primary แต่ไม่ต้องใน secondary → <b>fludrocortisone</b>"
+],
+"opinion": "เห็นด้วยกับคีย์ B <b>มั่นใจสูง</b> — hyperpigmentation + hyponatremia + hyperkalemia + <b>cortisol ต่ำ ACTH สูง = primary adrenal insufficiency</b>; การตรวจยืนยันมาตรฐานคือ <b>cosyntropin stimulation test</b>"
+},
+"Prac|RoX|35": {
+"interp": "<b>Small cell lung cancer</b> + Na 118, Posm ต่ำ + <b>Uosm > 300</b> + UNa สูง + <b>euvolemia</b> → SIADH (ectopic ADH)",
+"why": "SIADH — เกณฑ์วินิจฉัย: (1) <b>hypotonic hyponatremia (Posm < 275)</b> (2) <b>Uosm > 100 (เข้มข้นเกินควร)</b> (3) <b>euvolemia</b> (4) <b>UNa > 30–40</b> เมื่อกินเกลือปกติ (5) <b>thyroid, adrenal, ไตปกติ</b> ไม่ได้ใช้ diuretic · ข้อสนับสนุน: <b>uric acid < 4 mg/dL</b>, BUN ต่ำ, FEurate > 12% · สาเหตุ: มะเร็ง (<b>SCLC — ectopic ADH</b>, รวมถึง head-neck), CNS (stroke, SAH, meningitis, trauma), ปอด (pneumonia, TB), ยา (<b>SSRIs, carbamazepine/oxcarbazepine</b>, cyclophosphamide, vincristine, cisplatin, NSAIDs, opioids, MDMA), ปวด/คลื่นไส้/หลังผ่าตัด, HIV · รักษา: อาการรุนแรง (สับสน ชัก ซึม) → <b>3% NaCl 100–150 mL bolus ใน 10–20 นาที</b> (ซ้ำได้ 2–3 ครั้ง) เป้าหมายเพิ่ม Na 4–6 mEq/L ภายในไม่กี่ชั่วโมง · จำกัดการแก้ไข <b>≤ 8–10 mEq/L ใน 24 ชม.</b> <b>ป้องกัน osmotic demyelination</b> (ระวังมากใน alcoholism, ทุพโภชนาการ, hypokalemia, Na < 120) · เรื้อรัง/อาการน้อย: <b>จำกัดน้ำ < 800–1,000 mL/วัน</b>, salt tablets + loop diuretic, oral urea, tolvaptan (vaptan; เลี่ยงในโรคตับ) · <b>รักษาต้นเหตุ (chemotherapy สำหรับ SCLC)</b> · <b>ห้ามให้ NSS ใน SIADH ที่ Uosm สูงกว่า osmolality ของ NSS</b> เพราะ Na อาจต่ำลง",
+"wrong": {
+"A": "DI ทำให้<b>ปัสสาวะมากและเจือจาง (Uosm < 300)</b> + <b>Na ปกติ/สูง</b> — ตรงข้ามกับเคสนี้",
+"C": "Primary polydipsia ปัสสาวะ<b>เจือจางสุด (Uosm < 100)</b> เพราะ <b>ADH ถูกกด</b>",
+"D": "Cerebral salt wasting มี urine Na สูงเหมือนกัน แต่<b>ผู้ป่วย hypovolemic</b> และเกิด<b>หลัง CNS insult (เช่น SAH)</b> — <b>ต้องให้ NaCl ไม่ใช่จำกัดน้ำ</b>",
+"E": "Adrenal insufficiency (โดยเฉพาะ secondary) ให้ภาพคล้าย SIADH จึง<b>ต้องตัดออกตามเกณฑ์</b> แต่ในบริบท <b>SCLC ที่ไม่มีอาการ adrenal</b> SIADH เป็นไปได้มากที่สุด; <b>primary AI มักมี hyperkalemia + hypotension</b>"
+},
+"trap": "แยก SIADH กับ cerebral salt wasting ไม่ได้ — <b>ทั้งคู่ UNa สูง</b>; ต่างกันที่ <b>volume status (euvolemic vs hypovolemic)</b>",
+"summary": [
+"SIADH: hypotonic Na ต่ำ + <b>Uosm > 100</b> + <b>UNa > 30</b> + <b>euvolemia</b> + thyroid/adrenal ปกติ",
+"SCLC = <b>paraneoplastic ectopic ADH</b> ที่คลาสสิก",
+"อาการรุนแรง → <b>3% NaCl bolus 100–150 mL</b>; <b>แก้ ≤ 8–10 mEq/L/24 ชม.</b>",
+"เรื้อรัง → <b>fluid restriction</b>, salt + loop, urea, tolvaptan"
+],
+"variants": [
+"ถ้าผู้ป่วยชัก Na 118 → <b>3% NaCl 100–150 mL bolus</b>",
+"ถ้าอาการน้อย Na 128 → <b>fluid restriction</b>",
+"ถ้าเกิดหลัง SAH + hypovolemic + UNa สูง + polyuria → <b>cerebral salt wasting</b> → <b>IV NaCl</b>"
+],
+"opinion": "เห็นด้วยกับคีย์ B <b>มั่นใจสูง</b> — <b>euvolemic hypotonic hyponatremia</b> + urine เข้มข้นเกินควร + urine Na สูง ใน small cell lung cancer = <b>SIADH จาก ectopic ADH</b> (<b>ต้องตัด hypothyroidism/adrenal insufficiency</b> ร่วมด้วยตามเกณฑ์)"
+},
+"Prac|RoX|36": {
+"interp": "T1DM + <b>Kussmaul</b> + glucose 450 + <b>pH 7.15, HCO3 8</b> → DKA · K 3.0 → <b>ห้ามเริ่ม insulin จนกว่าจะเติม K</b>",
+"why": "ใน DKA ร่างกาย<b>ขาด K ทั้งตัว (3–5 mEq/kg)</b> จาก osmotic diuresis + อาเจียน แม้ <b>serum K แรกรับมักปกติ/สูง</b> (acidosis + ขาด insulin ดึง K ออกนอกเซลล์) · <b>insulin และการแก้ acidosis ดึง K เข้าเซลล์</b> → ถ้า K ต่ำอยู่แล้ว จะเกิด <b>severe hypokalemia → arrhythmia, กล้ามเนื้อหายใจอ่อนแรง</b> · กฎ K (consensus 2024): <b>K < 3.5 (ADA เดิม < 3.3) → เลื่อน insulin</b>, ให้ <b>KCl IV ~10–20 mEq/ชม.</b> จนถึงเกณฑ์ · <b>K 3.5–5.0 → เติม K 20–30 mEq ต่อลิตรของสารน้ำ</b> เป้า 4–5 · <b>K > 5.0 → ยังไม่ให้ K</b> ตรวจซ้ำทุก 2 ชม. · สารน้ำ: <b>isotonic saline หรือ balanced crystalloid 500–1,000 mL/ชม.</b> ใน 2–4 ชม.แรก · insulin: <b>regular insulin IV fixed rate 0.1 U/kg/ชม.</b> · <b>เติม D5–D10 เมื่อ glucose < 250 mg/dL</b> เพื่อให้ insulin ต่อจน ketosis หาย · <b>bicarbonate เฉพาะ pH < 7.0</b> · เกณฑ์วินิจฉัย DKA (2024): glucose ≥ 200 หรือมีประวัติเบาหวาน + <b>β-hydroxybutyrate ≥ 3.0 mmol/L</b> (หรือ urine ketone ≥ 2+) + <b>pH < 7.3 และ/หรือ HCO3 < 18</b> · หาย: pH ≥ 7.3, HCO3 ≥ 18, BHB < 0.6 → <b>ให้ SC basal insulin ทับซ้อน 1–2 ชม.ก่อนหยุด drip</b> · ให้ phosphate เมื่อ < 1.0 mg/dL หรือมี cardiac/respiratory compromise",
+"wrong": {
+"A": "ให้ insulin ขณะ K 3.0 → <b>K ต่ำลงอีกอย่างรวดเร็ว</b> เสี่ยง <b>arrhythmia/หยุดหายใจ</b>",
+"C": "Bicarbonate ใช้<b>เมื่อ pH < 7.0 เท่านั้น</b> และยัง<b>ดึง K เข้าเซลล์</b>ทำให้ hypokalemia แย่ลง",
+"D": "Calcium gluconate ใช้ <b>stabilize membrane ใน hyperkalemia</b> ที่มี ECG change ไม่ใช่ hypokalemia",
+"E": "<b>ต้องรู้ค่า K ก่อนเริ่ม insulin เสมอ</b> — กฎการให้ K/insulin ขึ้นกับระดับ K"
+},
+"trap": "รีบ<b>เริ่ม insulin drip ตามความเคยชิน</b>โดยไม่ดูค่า K — <b>K < 3.5 (เกณฑ์เดิม 3.3) ต้องเติม K ก่อน</b>",
+"summary": [
+"DKA <b>ขาด K ทั้งตัว</b> แม้ serum K แรกรับปกติ",
+"<b>K < 3.5</b> (2024; เดิม 3.3) → <b>เลื่อน insulin, เติม KCl IV ก่อน</b>",
+"<b>K 3.5–5 → เติม K ในสารน้ำ</b>; K > 5 → ยังไม่ให้",
+"ลำดับ: <b>IV fluid → K → insulin 0.1 U/kg/h</b> → เติม dextrose เมื่อ <b>glucose < 250</b>",
+"Bicarbonate เฉพาะ <b>pH < 7.0</b>"
+],
+"variants": [
+"ถ้า K 5.8 → <b>เริ่ม insulin ได้ ไม่ต้องเติม K</b> แต่ตรวจซ้ำทุก 2 ชม.",
+"ถ้า K 4.2 → <b>เริ่ม insulin + เติม K 20–30 mEq/L ในสารน้ำ</b>",
+"ถ้า pH 6.85 → <b>พิจารณา IV bicarbonate</b>"
+],
+"opinion": "เห็นด้วยกับคีย์ B <b>มั่นใจสูง</b> — K 3.0 ต่ำกว่าเกณฑ์ <b>ต้องเลื่อน insulin และเติม K ก่อน</b> · หมายเหตุ: ADA เดิม (2009) ใช้เกณฑ์ K < 3.3 mEq/L ส่วน consensus ปี 2024 (ADA/EASD/JBDS/AACE/DTS) ใช้ <b>K < 3.5 mmol/L</b> — <b>เคสนี้เข้าทั้งสองเกณฑ์</b> · ในทางปฏิบัติ <b>IV fluid (isotonic) เริ่มเป็นขั้นแรกพร้อมกัน</b> แต่ไม่มีในช้อย"
+},
+"Prac|RoX|37": {
+"interp": "<b>Ca 11.5</b> (พบโดยบังเอิญ) + <b>PTH สูง</b> + ท้องผูก ปวดกระดูก → <b>primary hyperparathyroidism → single adenoma</b>",
+"why": "แนวทาง hypercalcemia: <b>ยืนยัน corrected Ca แล้วดู PTH</b> · <b>PTH สูง/ปกติแต่ไม่ถูกกด (PTH-mediated)</b>: primary hyperparathyroidism — <b>single adenoma ~80–85%</b>, 4-gland hyperplasia ~10–15% (MEN1, MEN2A), <b>carcinoma < 1%</b> (Ca มัก > 14, PTH สูงมาก) · <b>tertiary HPT</b> (CKD ระยะยาว/หลังปลูกถ่ายไต) · FHH (CASR mutation; <b>urine Ca/Cr clearance ratio < 0.01, ไม่ต้องผ่าตัด</b>) · lithium · <b>PTH ต่ำ (ถูกกด)</b>: มะเร็ง (<b>PTHrP — squamous cell lung/head-neck</b>, renal, breast; osteolytic — myeloma, bone mets; 1,25-(OH)2D — lymphoma), <b>vitamin D intoxication (25-OH D สูง)</b>, granulomatous disease (sarcoid, TB → 1,25-D สูง), <b>thiazide, milk-alkali</b>, hyperthyroidism, immobilization · อาการ: 'stones, bones, abdominal groans, psychic moans' · <b>PHPT พบบ่อยสุดในผู้ป่วยนอก</b>; มะเร็งพบบ่อยสุดในผู้ป่วยใน · ข้อบ่งชี้ผ่าตัด (มีอาการ หรือ asymptomatic ที่มี): <b>Ca > 1 mg/dL เหนือ ULN</b>, <b>osteoporosis (T-score ≤ −2.5)</b> หรือ vertebral fracture, <b>eGFR < 60, นิ่วไต/nephrocalcinosis</b>, hypercalciuria, <b>อายุ < 50</b> · localization (sestamibi, 4D-CT, ultrasound) <b>ทำหลังวินิจฉัยทางชีวเคมีแล้ว</b> เพื่อวางแผนผ่าตัด · ผ่าตัดไม่ได้ → <b>cinacalcet, bisphosphonate</b> · ผู้ป่วยรายนี้<b>มีอาการ → parathyroidectomy</b>",
+"wrong": {
+"B": "Secondary HPT จาก CKD: <b>PTH สูงแต่ Ca ต่ำ/ปกติ</b> + phosphate สูง — <b>Ca สูงต้องคิด tertiary</b>",
+"C": "FHH: PTH ปกติ/สูงเล็กน้อย, <b>urine Ca ต่ำ (Ca/Cr clearance < 0.01)</b>, มักไม่มีอาการ <b>มีประวัติครอบครัว</b> — พบน้อยกว่า adenoma มาก",
+"D": "Hypercalcemia of malignancy: <b>PTH ถูกกด (ต่ำ)</b> — มักเป็นผู้ป่วยที่มีมะเร็งชัด <b>Ca สูงเร็วและมาก</b>",
+"E": "Vitamin D toxicity: <b>PTH ถูกกด</b> + <b>25-OH vitamin D สูง</b>"
+},
+"trap": "เห็น Ca สูงแล้ว<b>นึกถึงมะเร็งก่อน</b> — ต้องดู PTH: <b>สูง = parathyroid</b>, <b>ต่ำ = นอก parathyroid</b> (มะเร็ง, vitamin D)",
+"summary": [
+"Hypercalcemia: <b>ดู PTH ก่อน</b>",
+"PTH สูง → <b>primary HPT (single adenoma 80–85%)</b> / FHH / tertiary / lithium",
+"<b>PTH ต่ำ → มะเร็ง (PTHrP)</b>, vitamin D, granuloma",
+"FHH แยกด้วย <b>urine Ca/Cr clearance < 0.01</b>",
+"PHPT มีอาการ → <b>parathyroidectomy</b>"
+],
+"variants": [
+"ถ้า PTH ต่ำ + PTHrP สูง ในผู้ป่วย squamous cell lung cancer → <b>humoral hypercalcemia of malignancy</b> → <b>IV fluid + bisphosphonate</b> (± calcitonin)",
+"ถ้า PTH สูงเล็กน้อย + urine Ca/Cr clearance ratio < 0.01 + ญาติเป็นเหมือนกัน → <b>FHH</b> (ไม่ต้องผ่าตัด)",
+"ถ้า Ca สูง + PTH ต่ำ + 25-OH vitamin D สูงมาก ในคนกินอาหารเสริม → <b>vitamin D toxicity</b>"
+],
+"opinion": "เห็นด้วยกับคีย์ A <b>มั่นใจสูง</b> — calcium สูง + <b>PTH สูง (ไม่ถูกกด) = PTH-mediated</b> → primary hyperparathyroidism ซึ่ง <b>80–85% มาจาก single adenoma</b>; FHH ก็มี PTH ปกติ/สูงได้แต่พบน้อยกว่ามากและ<b>ต้องแยกด้วย urine calcium</b>"
+},
+"Prac|RoX|38": {
+"why": "FENa = (UNa × PCr) / (PNa × UCr) × 100 · <b>< 1% = prerenal (ท่อไตทำงานดี ดูดกลับ Na)</b> · <b>> 2% = intrinsic (ATN)</b> · ข้อยกเว้น FENa < 1% ที่ไม่ใช่ prerenal: <b>acute GN, contrast nephropathy, rhabdomyolysis/myoglobin</b>, early obstruction, hepatorenal, sepsis ระยะแรก · ถ้าผู้ป่วยได้ <b>diuretic → ใช้ FEurea (< 35% prerenal, > 50% ATN)</b> · ดัชนีอื่นของ prerenal: <b>BUN/Cr > 20, UNa < 20, Uosm > 500</b>, urine SG สูง, sediment bland หรือมี hyaline cast · ATN: <b>muddy brown granular casts</b>, renal tubular epithelial cells, UNa > 40, Uosm < 350, FENa > 2% · <b>AIN: WBC casts, sterile pyuria</b>, eosinophiluria + ไข้ ผื่น หลังได้ยา (β-lactam, NSAIDs, PPI) · GN: dysmorphic RBC, <b>RBC casts</b>, proteinuria, HT, บวม · Postrenal: <b>hydronephrosis บน ultrasound</b>, กระเพาะปัสสาวะโต, BPH · รักษา prerenal: <b>ให้สารน้ำ (crystalloid), หยุด nephrotoxin/ACEi/ARB/diuretic/NSAIDs</b> ชั่วคราว — creatinine ควร<b>กลับมาภายใน 24–72 ชม.</b> ถ้า<b>ไม่ดีขึ้นแม้ให้สารน้ำพอ = เปลี่ยนเป็น ATN</b>",
+"wrong": {
+"A": "ATN: <b>FENa > 2%, muddy brown granular casts</b> — มักเกิดเมื่อ <b>prerenal นานหรือได้ nephrotoxin</b>",
+"C": "AIN: มี <b>WBC casts/pyuria + ประวัติยา</b> ไข้ ผื่น",
+"D": "GN: มี <b>RBC casts, dysmorphic RBC</b>, proteinuria",
+"E": "Postrenal: <b>hydronephrosis, ปัสสาวะไม่ออก</b> — ประวัติอาเจียนท้องเสียไม่สนับสนุน"
+},
+"trap": "ใช้ FENa ใน<b>ผู้ป่วยที่ได้ diuretic</b> — ต้อง<b>ใช้ FEurea แทน</b>",
+"summary": [
+"FENa <b>< 1% prerenal</b>, <b>> 2% ATN</b>",
+"ได้ diuretic → <b>ใช้ FEurea (< 35% prerenal)</b>",
+"ATN = <b>muddy brown casts</b>; AIN = <b>WBC casts</b>; GN = <b>RBC casts</b>",
+"Prerenal → <b>ให้สารน้ำ</b> หยุดยาที่ทำร้ายไต, ควร<b>ดีขึ้นใน 24–72 ชม.</b>"
+],
+"variants": [
+"ถ้าให้สารน้ำ 6 L แล้ว creatinine ไม่ลง FENa 3% + muddy brown casts → <b>ATN</b>",
+"ถ้าผู้ป่วยกิน furosemide อยู่ → <b>ดู FEurea</b>",
+"ถ้ามีไข้ ผื่น eosinophilia หลังเริ่ม NSAID/β-lactam + WBC casts → <b>AIN</b>"
+],
+"opinion": "เห็นด้วยกับคีย์ B <b>มั่นใจสูง</b> — สูญเสียน้ำ (อาเจียน/ท้องเสีย) + urine sediment <b>ไม่มี cast + FENa < 1% = prerenal azotemia</b> <b>ท่อไตยังดูดกลับ Na ได้ดี</b>"
+},
+"Prac|RoX|39": {
+"interp": "<b>เด็ก 4 ปี</b> + บวมรอบตา, ปัสสาวะเป็นฟอง + <b>proteinuria 4+ ไม่มี hematuria</b> + albumin ต่ำ cholesterol สูง → <b>nephrotic → MCD → steroid</b>",
+"why": "Nephrotic syndrome: <b>proteinuria > 3.5 g/วัน</b> (เด็ก > 40 mg/m²/ชม. หรือ UPCR > 2 g/g) + <b>albumin < 3 g/dL</b> + บวม + hyperlipidemia + lipiduria (oval fat bodies, Maltese cross) · Minimal change disease (MCD): สาเหตุ <b>nephrotic ที่พบบ่อยที่สุดในเด็ก 1–10 ปี (~80–90%)</b> · LM ปกติ, IF ลบ, <b>EM: podocyte foot process effacement</b> · selective proteinuria (albumin เด่น), <b>ไม่มี hematuria/HT, ไตปกติ</b> · รักษาในเด็ก: ให้ <b>prednisolone เลยโดยไม่ biopsy</b> (KDIGO: <b>60 mg/m²/วัน 4–6 สัปดาห์</b> แล้ว 40 mg/m² วันเว้นวัน 4–6 สัปดาห์) — <b>> 90% steroid-sensitive แต่ relapse บ่อย</b> · biopsy ในเด็กเมื่อ: <b>อายุ < 1 หรือ > 12 ปี, hematuria มาก, HT, C3 ต่ำ, ไตเสื่อม, steroid-resistant</b> · ผู้ใหญ่: MCD ~10–15% <b>ต้อง biopsy ก่อน</b> ตอบสนองช้ากว่า · secondary MCD: <b>NSAIDs, Hodgkin lymphoma, lithium</b> · ภาวะแทรกซ้อน nephrotic: <b>thromboembolism</b> (เสีย antithrombin III; renal vein thrombosis เด่นใน membranous), <b>ติดเชื้อ (เสีย IgG — SBP จาก pneumococcus)</b>, AKI, hyperlipidemia · อื่นๆ: FSGS (steroid-resistant, HIV, obesity), membranous (<b>anti-PLA2R</b>; ผู้ใหญ่, มะเร็ง, HBV, SLE class V)",
+"wrong": {
+"B": "FSGS พบในเด็กน้อยกว่า <b>มักมี hematuria/HT และดื้อ steroid</b> — <b>การรักษา primary FSGS ยังเป็น steroid</b> ไม่ใช่ ACEi อย่างเดียว",
+"C": "Membranous <b>พบในผู้ใหญ่ (anti-PLA2R)</b> รักษาด้วย rituximab ได้ แต่<b>ไม่ใช่เด็ก 4 ปี</b>",
+"D": "IgA nephropathy มาด้วย <b>hematuria หลังติดเชื้อทางเดินหายใจ 1–3 วัน</b> (synpharyngitic) <b>ไม่ใช่ nephrotic</b> ไม่มี hematuria",
+"E": "Post-infectious GN เป็น <b>nephritic (hematuria, cola-colored urine, HT, C3 ต่ำ)</b> หลังติดเชื้อ 1–3 สัปดาห์ และรักษาแบบประคับประคอง"
+},
+"trap": "<b>ส่ง biopsy เด็กทุกรายก่อนรักษา</b> — เด็ก 1–10 ปีที่ภาพเข้ากับ MCD <b>ให้ steroid ได้เลย</b>",
+"summary": [
+"<b>เด็ก 1–10 ปี + nephrotic</b> + <b>ไม่มี hematuria/HT = MCD</b> จนกว่าจะพิสูจน์ว่าไม่ใช่",
+"รักษา: <b>prednisolone เลย ไม่ต้อง biopsy</b>",
+"EM: <b>foot process effacement</b>",
+"Biopsy เมื่อ<b>อายุ < 1/> 12</b>, hematuria, HT, <b>C3 ต่ำ, steroid-resistant</b>",
+"<b>ผู้ใหญ่ต้อง biopsy ก่อน</b>; secondary MCD: <b>NSAIDs, Hodgkin</b>"
+],
+"variants": [
+"ถ้าเด็กไม่ตอบสนองต่อ prednisolone 4–6 สัปดาห์ → <b>steroid-resistant</b> → <b>renal biopsy</b> (คิด FSGS)",
+"ถ้าผู้ใหญ่อายุ 60 ปี nephrotic + anti-PLA2R บวก → <b>membranous nephropathy</b>",
+"ถ้าเด็กมีปัสสาวะสีโคล่า บวม HT หลังเจ็บคอ 2 สัปดาห์ + C3 ต่ำ → <b>post-streptococcal GN</b>"
+],
+"opinion": "เห็นด้วยกับคีย์ A <b>มั่นใจสูง</b> — เด็ก 1–10 ปี nephrotic syndrome ไม่มี hematuria/HT/ไตเสื่อม = <b>minimal change disease ~80–90%</b> <b>ให้ corticosteroid ได้เลย</b>โดยไม่ต้อง biopsy"
+},
+"Prac|RoX|40": {
+"why": "ขั้นตอนรักษา hyperkalemia: (1) <b>Stabilize membrane</b>: <b>10% calcium gluconate 10–30 mL IV ใน 2–5 นาที</b> (onset 1–3 นาที อยู่ได้ 30–60 นาที; <b>ซ้ำได้ถ้า ECG ยังผิดปกติ</b>) · calcium chloride มี elemental Ca มากกว่า 3 เท่า ใช้ทาง central line/cardiac arrest · <b>ไม่ลด K</b> · ระวังผู้ป่วยที่ได้ digoxin (ให้ช้าๆ) · (2) Shift เข้าเซลล์: <b>regular insulin 10 U IV + glucose 25–50 g</b> (D50 50 mL) onset 15–30 นาที ลด K ~0.6–1 mEq/L (<b>ระวัง hypoglycemia โดยเฉพาะ CKD</b>) · <b>salbutamol nebulized 10–20 mg</b> เสริมฤทธิ์ · <b>NaHCO3 เฉพาะมี metabolic acidosis</b> · (3) Remove: <b>loop diuretic (ถ้ายังมีปัสสาวะ), K binders</b> (sodium polystyrene sulfonate — ช้า เสี่ยง colonic necrosis; patiromer, sodium zirconium cyclosilicate), <b>hemodialysis = definitive ใน ESRD/ดื้อการรักษา</b> · ECG ตามความรุนแรง: <b>peaked T → PR ยาว, P แบน/หาย → QRS กว้าง → sine wave</b> → VF/asystole · หาสาเหตุ: CKD, <b>ACEi/ARB, spironolactone</b>, NSAIDs, trimethoprim, heparin, tissue breakdown (rhabdo, TLS), hypoaldosteronism · <b>ตัด pseudohyperkalemia</b> (hemolysis, ขันชะเนาะนาน, WBC/platelet สูงมาก)",
+"wrong": {
+"B": "Insulin + glucose เป็น<b>ขั้นที่สอง (shift K)</b> ให้หลัง/ร่วมกับ calcium — <b>ไม่ปกป้องหัวใจทันที</b>",
+"C": "Sodium polystyrene sulfonate <b>ออกฤทธิ์ช้า (ชั่วโมงถึงวัน)</b> ไม่เหมาะในภาวะฉุกเฉิน",
+"D": "Hemodialysis เป็น <b>definitive ใน CKD/ESRD</b> แต่<b>ต้องใช้เวลาเตรียม</b> — ให้ calcium + shift ระหว่างรอ",
+"E": "Albuterol เป็น<b>ตัวช่วย shift K (adjunct)</b> ไม่ใช่ขั้นแรก"
+},
+"trap": "<b>เลือก dialysis เพราะผู้ป่วยเป็น CKD</b> — เมื่อมี ECG change <b>ต้อง IV calcium ก่อนเสมอ</b>",
+"summary": [
+"Hyperkalemia + ECG change → <b>IV calcium gluconate ก่อน (ไม่ลด K)</b>",
+"Shift: <b>insulin 10 U + glucose</b>, <b>salbutamol nebulized</b>, ± NaHCO3",
+"Remove: diuretic, K binder, <b>dialysis (definitive)</b>",
+"ECG: <b>peaked T</b> → PR ยาว/P หาย → <b>QRS กว้าง → sine wave → VF</b>"
+],
+"variants": [
+"ถ้า K 6.0 ECG ปกติ → <b>ไม่ต้อง calcium</b>; shift + หาสาเหตุ หยุดยาที่เพิ่ม K",
+"ถ้าถามยาที่ลด K ได้เร็วที่สุดหลังให้ calcium → <b>insulin + glucose</b>",
+"ถ้า ESRD K สูงซ้ำ ดื้อการรักษา → <b>emergent hemodialysis</b>"
+],
+"opinion": "เห็นด้วยกับคีย์ A <b>มั่นใจสูง</b> — hyperkalemia ที่มี <b>ECG change (peaked T, QRS กว้าง)</b> ต้อง <b>stabilize cardiac membrane ด้วย IV calcium ก่อน</b> แล้วจึง shift (insulin/glucose, β2-agonist) และ remove K (dialysis ใน CKD)"
+},
+"Prac|RoX|41": {
+"interp": "NAGMA + <b>hypokalemia</b> + <b>urine pH > 5.5 แม้มี acidosis</b> + <b>นิ่วไตซ้ำ</b> + ปวดกระดูก → distal RTA",
+"why": "NAGMA: <b>แยกระหว่าง GI loss (ท้องเสีย) กับ RTA ด้วย urine anion gap</b> (UNa + UK − UCl): <b>ลบ = ไตขับ NH4+ ได้ (ท้องเสีย)</b>, บวก = ขับ NH4+ ไม่ได้ (distal RTA) · Type 1 (distal): <b>α-intercalated cell หลั่ง H+ ไม่ได้ → urine pH > 5.5 เสมอ</b>, HCO3 มักต่ำมาก (< 10–15), <b>hypokalemia</b>, <b>nephrocalcinosis/นิ่ว calcium phosphate</b> (hypercalciuria + hypocitraturia + ปัสสาวะด่าง), กระดูกบาง/osteomalacia (เด็ก: rickets, โตช้า) · สาเหตุ: <b>Sjögren</b>, SLE, RA, ยา (<b>amphotericin B, lithium</b>, ifosfamide), toluene (ดมกาว), hypercalciuria, กรรมพันธุ์ (ในไทยพบ distal RTA ชนิดกรรมพันธุ์ในภาคอีสาน) · รักษา: alkali — <b>potassium citrate</b> (1–2 mEq/kg/วัน) แก้ทั้ง acidosis, K และป้องกันนิ่ว · Type 2 (proximal): <b>ดูดกลับ HCO3 ไม่ได้</b> → HCO3 ~12–20, <b>urine pH < 5.5 ได้เมื่อ HCO3 ลดต่ำกว่า threshold</b>, มักมี <b>Fanconi</b> (glycosuria ที่ glucose ปกติ, phosphaturia, aminoaciduria), osteomalacia ไม่มีนิ่ว · สาเหตุ: <b>multiple myeloma (light chain), tenofovir</b>, acetazolamide, ifosfamide · ต้องใช้ alkali ขนาดสูง · Type 4: <b>hypoaldosteronism/aldosterone resistance → hyperkalemia</b>, urine pH < 5.5 · สาเหตุ: <b>diabetic nephropathy, ACEi/ARB</b>, spironolactone, trimethoprim, heparin",
+"wrong": {
+"B": "Proximal RTA: <b>urine pH ลดต่ำกว่า 5.5 ได้</b>เมื่อ HCO3 ต่ำกว่า threshold, มี <b>Fanconi features</b> และไม่ค่อยเป็นนิ่ว",
+"C": "Type 4 RTA: <b>hyperkalemia (ไม่ใช่ hypokalemia)</b> และ urine pH < 5.5",
+"D": "Chronic respiratory alkalosis มี HCO3 ต่ำจากการชดเชย แต่ <b>pH ปกติ/สูง ไม่ใช่ acidosis</b>",
+"E": "ท้องเสีย: ไตชดเชยด้วยการขับ NH4+ → <b>urine pH ต่ำ, urine anion gap ลบ</b>"
+},
+"trap": "เห็น hypokalemia + NAGMA แล้ว<b>ตอบ proximal</b> — ตัวแยกคือ <b>urine pH > 5.5 ตลอดและนิ่วไต = distal</b>",
+"summary": [
+"Distal RTA (type 1): <b>urine pH > 5.5</b> + hypoK + <b>นิ่ว/nephrocalcinosis</b>",
+"Proximal (type 2): <b>Fanconi</b>, urine pH ต่ำได้, <b>ไม่มีนิ่ว (myeloma, tenofovir)</b>",
+"Type 4: <b>hyperK, urine pH < 5.5</b> (DM, ACEi/ARB, spironolactone)",
+"Urine anion gap <b>บวก = RTA</b>; <b>ลบ = ท้องเสีย</b>",
+"รักษา dRTA: <b>potassium citrate</b>"
+],
+"variants": [
+"ถ้ามีตาแห้ง ปากแห้ง + ภาพเดียวกัน → <b>dRTA จาก Sjögren</b>",
+"ถ้ามี glycosuria (glucose ปกติ) + phosphaturia + aminoaciduria → <b>proximal RTA</b> (Fanconi)",
+"ถ้าเบาหวานมี K 5.9 + NAGMA + urine pH 5.0 → <b>type 4 RTA</b>"
+],
+"opinion": "เห็นด้วยกับคีย์ A <b>มั่นใจสูง</b> — NAGMA + hypokalemia + <b>urine pH > 5.5 ทั้งที่ acidosis</b> + นิ่วไต/ปวดกระดูก = <b>distal (type 1) RTA</b> จากการขับ H+ ที่ distal nephron ไม่ได้"
+},
+"Prac|RoX|42": {
+"interp": "<b>Acute pancreatitis</b> จากแอลกอฮอล์ + <b>ถามตัวทำนายความรุนแรง</b> → scoring (Ranson/BISAP) <b>ไม่ใช่ระดับ enzyme</b>",
+"why": "วินิจฉัย acute pancreatitis (2 ใน 3): ปวดท้องแบบเฉพาะ (epigastric ร้าวไปหลัง), <b>lipase/amylase > 3× ULN</b>, imaging เข้าได้ · สาเหตุหลัก: <b>นิ่วถุงน้ำดี, แอลกอฮอล์</b>; อื่นๆ: TG > 1,000 mg/dL, hypercalcemia, ยา, post-ERCP, trauma · <b>ระดับ enzyme ไม่บอกความรุนแรง</b> · Ranson: แรกรับ (GA LAW) — <b>Glucose > 200, Age > 55, LDH > 350, AST > 250, WBC > 16,000</b> · <b>ที่ 48 ชม. (C HOBBS)</b> — <b>Ca < 8, Hct ลด > 10%</b>, Oxygen PaO2 < 60, Base deficit > 4, BUN เพิ่ม > 5, Sequestration fluid > 6 L · <b>≥ 3 = severe</b> · BISAP (ใช้ได้ภายใน 24 ชม.): <b>BUN > 25, impaired mental status, SIRS, age > 60, pleural effusion</b> — ≥ 3 อัตราตายสูง · อื่นๆ: APACHE II ≥ 8, <b>persistent SIRS > 48 ชม.</b>, BUN/Hct ที่สูงขึ้น · Revised Atlanta: mild (ไม่มี organ failure/local complication), moderately severe (organ failure < 48 ชม. หรือ local complication), <b>severe (persistent organ failure > 48 ชม.)</b> · การรักษา: สารน้ำแบบ <b>goal-directed ปริมาณปานกลาง</b> (Lactated Ringer's; การให้แบบ aggressive ทำให้ fluid overload มากขึ้น — WATERFALL trial) · <b>ให้อาหารทางปากเร็วภายใน 24 ชม.</b>เมื่อทนได้ · ระงับปวด · <b>ไม่ให้ prophylactic antibiotics</b> · <b>ERCP ภายใน 24 ชม.เฉพาะมี cholangitis</b> · gallstone pancreatitis ชนิด mild → <b>cholecystectomy ใน admission เดียวกัน</b>",
+"wrong": {
+"B": "ระดับ amylase <b>ไม่สัมพันธ์กับความรุนแรง</b> (และ<b>อาจปกติใน alcoholic</b>/hypertriglyceridemia pancreatitis)",
+"C": "ระดับ lipase <b>ใช้วินิจฉัย (> 3× ULN)</b> แต่<b>ไม่บอกความรุนแรง</b>",
+"D": "กดเจ็บลิ้นปี่<b>พบได้ทุกระดับความรุนแรง</b> ไม่ใช่ตัวทำนาย",
+"E": "ระยะเวลาปวดก่อนมา<b>ไม่ใช่ตัวทำนายที่ validated</b>"
+},
+"trap": "<b>คิดว่า lipase สูงมาก = รุนแรงมาก</b> — ระดับ enzyme <b>ใช้วินิจฉัยเท่านั้น</b>",
+"summary": [
+"Lipase/amylase <b>> 3× ULN ใช้วินิจฉัย</b> <b>ไม่ใช่บอกความรุนแรง</b>",
+"Ranson แรกรับ: <b>GA LAW</b> (Glucose > 200, <b>Age > 55</b>, LDH > 350, AST > 250, <b>WBC > 16k</b>)",
+"<b>BISAP, persistent SIRS, BUN/Hct สูง</b> ใช้ทำนายความรุนแรง",
+"Severe = <b>persistent organ failure > 48 ชม.</b> (revised Atlanta)",
+"สารน้ำ <b>LR แบบ goal-directed</b>, กินเร็ว, <b>ไม่ให้ prophylactic ATB</b>"
+],
+"variants": [
+"ถ้าถามเกณฑ์ใช้ตอน 48 ชม. → <b>Ca < 8, Hct ลด > 10%, PaO2 < 60, base deficit > 4</b>, BUN เพิ่ม > 5, fluid sequestration > 6 L",
+"ถ้าถามสารน้ำที่แนะนำ → <b>Lactated Ringer's แบบ goal-directed</b> (ไม่ aggressive)",
+"ถ้ามีไข้ ตัวเหลือง + นิ่วท่อน้ำดี → <b>ERCP ภายใน 24 ชม.</b>"
+],
+"opinion": "เห็นด้วยกับคีย์ A ในบริบทช้อย (<b>มั่นใจสูง</b>) — <b>ระดับ amylase/lipase ไม่สัมพันธ์กับความรุนแรง</b> ต้องใช้ scoring system · หมายเหตุ: <b>Ranson ครบต้องรอ 48 ชม.</b>; แนวทางปัจจุบันเน้น BISAP, BUN, hematocrit, persistent SIRS และนิยามความรุนแรงตาม revised Atlanta (<b>organ failure > 48 ชม.</b>)"
+},
+"Prac|RoX|43": {
+"interp": "<b>ปวดลิ้นปี่ดีขึ้นเมื่อกิน</b> (duodenal ulcer) + <b>rapid urease test บวก</b> → <b>H. pylori eradication 14 วัน</b>",
+"why": "Peptic ulcer: <b>duodenal ulcer ปวดดีขึ้นเมื่อกิน</b> แย่ลง 2–3 ชม.หลังอาหาร/กลางคืน · <b>gastric ulcer ปวดมากขึ้นเมื่อกิน</b> · สาเหตุหลัก: <b>H. pylori (DU ~90%) และ NSAIDs</b> · การตรวจ H. pylori: ระหว่างส่องกล้อง — <b>rapid urease test (CLO)</b>, histology, culture · ไม่ส่องกล้อง — <b>urea breath test</b>, stool antigen (serology ไม่บอก active infection) · <b>หยุด PPI 2 สัปดาห์ และ antibiotics/bismuth 4 สัปดาห์ก่อนตรวจ</b> (ลด false negative) · สูตรรักษา (14 วัน): clarithromycin triple = <b>PPI bid + amoxicillin 1 g bid + clarithromycin 500 mg bid</b> (เมื่อ resistance ต่ำ/ไวต่อยา) · <b>bismuth quadruple</b> = PPI + bismuth + tetracycline + metronidazole (first-line เมื่อ <b>clarithromycin resistance สูง/ไม่ทราบ หรือแพ้ penicillin</b>) · vonoprazan-based (<b>vonoprazan + amoxicillin</b> dual หรือ triple) · salvage: levofloxacin-based, rifabutin-based · ยืนยันการกำจัดเชื้อ: UBT หรือ stool antigen <b>≥ 4 สัปดาห์หลังจบยา</b> (งด PPI 2 สัปดาห์) · DU ไม่ซับซ้อน ไม่ต้อง PPI ต่อยาว · <b>GU ต้องส่องกล้องซ้ำ 8–12 สัปดาห์</b> เพื่อดูว่าหายและ biopsy แยกมะเร็ง · ในไทย: ข้อมูล clarithromycin resistance แตกต่างตามภูมิภาค จึงควร<b>เลือกสูตรตามข้อมูล resistance ท้องถิ่น</b>",
+"wrong": {
+"B": "PPI อย่างเดียวทำให้แผลหายได้แต่<b>ไม่กำจัดเชื้อ → แผลกลับเป็นซ้ำสูง</b>",
+"C": "Amoxicillin เดี่ยว<b>กำจัดเชื้อไม่ได้ และเสี่ยงดื้อยา</b>",
+"D": "Bismuth ใช้เป็น<b>ส่วนหนึ่งของ quadruple therapy</b> ไม่ใช้เดี่ยว",
+"E": "H2 blocker เดี่ยว<b>ด้อยกว่า PPI และไม่กำจัดเชื้อ</b>"
+},
+"trap": "<b>รักษาแค่แผลด้วย PPI</b> แล้วลืมกำจัด H. pylori — <b>แผลจะกลับเป็นซ้ำ</b>",
+"summary": [
+"DU + H. pylori → <b>eradication 14 วัน</b> <b>ไม่ใช่ PPI อย่างเดียว</b>",
+"Clarithromycin triple เมื่อ <b>resistance ต่ำ/ไวต่อยา</b>; <b>resistance สูง/ไม่ทราบ → bismuth quadruple</b>",
+"แพ้ penicillin → <b>bismuth quadruple</b>",
+"ยืนยันกำจัดเชื้อ: <b>UBT/stool Ag ≥ 4 สัปดาห์หลังยา</b> <b>งด PPI 2 สัปดาห์</b>",
+"GU ต้อง<b>ส่องกล้องซ้ำ + biopsy</b>"
+],
+"variants": [
+"ถ้าผู้ป่วยแพ้ penicillin → <b>bismuth quadruple</b> (PPI + bismuth + tetracycline + metronidazole)",
+"ถ้าเคยได้ clarithromycin มาก่อน/อยู่ในพื้นที่ resistance > 15% → <b>bismuth quadruple</b>",
+"ถ้าถามการตรวจยืนยันหลังรักษา → <b>urea breath test ≥ 4 สัปดาห์หลังจบยา</b>"
+],
+"opinion": "เห็นด้วยกับคีย์ A ในบริบทช้อย (<b>มั่นใจสูง</b>) — เป็น<b>ช้อยเดียวที่เป็นสูตร eradication ครบ</b> · หมายเหตุ: Maastricht VI (2022) และ ACG (2024) แนะนำ <b>bismuth quadruple 14 วัน</b> เป็น first-line เมื่อ <b>clarithromycin resistance > 15% หรือไม่ทราบ</b>; clarithromycin triple ใช้เมื่อทราบว่าไวต่อยาหรืออยู่ใน<b>พื้นที่ resistance ต่ำ</b> (คีย์ในไฟล์ก็ระบุเงื่อนไขนี้)"
+},
+"Prac|RoX|44": {
+"interp": "หญิง 50 ปี + <b>อ่อนเพลีย, คัน</b> + <b>ALP/GGT สูงเด่น</b> (cholestatic) + <b>AMA บวก</b> → PBC",
+"why": "Primary biliary cholangitis (PBC): autoimmune ทำลาย<b>ท่อน้ำดีเล็กในตับ</b> (nonsuppurative destructive cholangitis) · <b>หญิงวัยกลางคน (F:M ~9:1)</b> · อาการแรก: <b>อ่อนเพลีย, คัน</b> · ต่อมา: ตัวเหลือง, xanthelasma/xanthoma, hyperlipidemia, <b>osteoporosis, ขาด fat-soluble vitamins</b> (A, D, E, K), steatorrhea → cirrhosis · โรคร่วม: <b>Sjögren, autoimmune thyroid</b>, scleroderma (CREST), celiac · วินิจฉัย (2 ใน 3): <b>ALP ≥ 1.5× ULN, AMA บวก</b> (> 1:40, M2; sensitivity ~95%), histology เข้าได้ · AMA ลบ → anti-sp100/anti-gp210 · IgM สูง · ultrasound เพื่อตัด biliary obstruction · <b>ส่วนใหญ่ไม่ต้อง biopsy</b> · รักษา: <b>ursodeoxycholic acid (UDCA) 13–15 mg/kg/วัน ตลอดชีวิต</b> (ชะลอโรค เพิ่ม survival) · <b>ประเมินการตอบสนองที่ 12 เดือน</b> (ALP, bilirubin) · ตอบสนองไม่พอ → second-line: obeticholic acid (ห้ามใน decompensated cirrhosis), <b>PPAR agonists (elafibranor, seladelpar)</b> หรือ fibrates (bezafibrate) · คัน: <b>cholestyramine (first-line)</b>, rifampicin, naltrexone, sertraline · ตับวาย → liver transplant · PSC: <b>ชาย สัมพันธ์ UC</b>, ท่อน้ำดีใหญ่และเล็ก, <b>MRCP เป็น beading</b>, p-ANCA, <b>เสี่ยง cholangiocarcinoma/มะเร็งลำไส้ใหญ่</b>",
+"wrong": {
+"B": "PSC: พบใน<b>ชาย สัมพันธ์ ulcerative colitis</b>, MRCP เห็น <b>multifocal strictures/beading</b>, AMA ลบ (p-ANCA บวกได้)",
+"C": "Autoimmune hepatitis: hepatocellular pattern (<b>AST/ALT สูงเด่น</b>), <b>ANA/anti-smooth muscle บวก</b>, IgG สูง",
+"D": "Wilson disease: อายุน้อย (< 40), <b>ceruloplasmin ต่ำ, Kayser–Fleischer rings</b>, อาการทางระบบประสาท/จิตเวช, hemolysis",
+"E": "Hemochromatosis: <b>transferrin saturation > 45%, ferritin สูง</b>, HFE mutation, เบาหวาน ผิวคล้ำ cardiomyopathy"
+},
+"trap": "สับสน PBC กับ PSC — <b>PBC = หญิง + AMA + ท่อเล็ก</b>; <b>PSC = ชาย + UC</b> + MRCP beading",
+"summary": [
+"PBC: หญิงวัยกลางคน + <b>คัน อ่อนเพลีย + ALP สูง</b> + <b>AMA (M2) บวก</b>",
+"ร่วมกับ <b>Sjögren, thyroid, CREST</b>",
+"รักษา: <b>UDCA 13–15 mg/kg/วัน</b>; second-line OCA/PPAR agonist/fibrate",
+"คัน → <b>cholestyramine</b>",
+"PSC: <b>ชาย + UC</b> + <b>MRCP beading</b> + เสี่ยง cholangiocarcinoma"
+],
+"variants": [
+"ถ้าเป็นชาย 35 ปี มี ulcerative colitis + ALP สูง + MRCP beading → <b>PSC</b>",
+"ถ้าถามยาแรกที่ใช้ → <b>ursodeoxycholic acid</b>",
+"ถ้า ALT/AST สูงมาก + ANA/ASMA บวก + IgG สูง → <b>autoimmune hepatitis</b> → <b>steroid ± azathioprine</b>"
+],
+"opinion": "เห็นด้วยกับคีย์ A <b>มั่นใจสูง</b> — หญิงวัยกลางคน + อ่อนเพลีย คัน + <b>cholestatic pattern (ALP/GGT สูงเด่น) + AMA บวก</b> = <b>primary biliary cholangitis</b>"
+},
+"Prac|RoX|45": {
+"interp": "ท้องเสียเรื้อรัง ท้องอืด + <b>iron deficiency anemia</b> + <b>ตุ่มน้ำคันที่ข้อศอก (dermatitis herpetiformis)</b> + anti-tTG IgA สูง → celiac → <b>duodenal biopsy</b>",
+"why": "Celiac disease: ปฏิกิริยาภูมิคุ้มกันต่อ<b>กลูเตน (gliadin) ในคนที่มี HLA-DQ2/DQ8</b> → <b>ทำลายลำไส้เล็กส่วนต้น</b> (duodenum, jejunum) → malabsorption: ขาดเหล็ก (<b>IDA ที่ไม่ตอบสนองต่อเหล็กกิน</b>), folate, Ca/vitamin D (osteoporosis), ท้องเสีย steatorrhea ท้องอืด น้ำหนักลด · นอกลำไส้: <b>dermatitis herpetiformis</b> (ตุ่มน้ำเล็กเป็นกลุ่ม คันมาก ที่ extensor — <b>ข้อศอก เข่า ก้น</b>), transaminase สูง, มีบุตรยาก, neuropathy, ataxia · โรคร่วม: type 1 DM, autoimmune thyroid, Down/Turner, <b>IgA deficiency</b> · คัดกรอง: <b>IgA anti-tTG + total IgA</b> (ถ้าขาด IgA ใช้ IgG-DGP/IgG-tTG) · <b>anti-endomysial (EMA) จำเพาะสูงสุด</b> · ยืนยัน: upper endoscopy ตัด <b>duodenal biopsy ≥ 4–6 ชิ้น</b> (รวม bulb) <b>ขณะยังกินกลูเตน</b> → intraepithelial lymphocytosis, crypt hyperplasia, <b>villous atrophy</b> (Marsh) · เด็ก (ESPGHAN): ไม่ต้อง biopsy ได้ถ้า <b>tTG ≥ 10× ULN + EMA บวกในตัวอย่างที่สอง</b> · รักษา: <b>gluten-free diet ตลอดชีวิต</b> (งด wheat, barley, rye) · DH: GFD + <b>dapsone (ตรวจ G6PD ก่อน — สำคัญในไทย)</b> · ภาวะแทรกซ้อน: <b>enteropathy-associated T-cell lymphoma</b>, small bowel adenocarcinoma, osteoporosis",
+"wrong": {
+"B": "Colonoscopy + random biopsies ใช้วินิจฉัย <b>microscopic colitis / IBD</b> — celiac เป็น<b>โรคลำไส้เล็กส่วนต้น</b>",
+"C": "Stool O&P <b>หา parasite</b> (เช่น Giardia ที่เลียนแบบได้) แต่<b>ไม่อธิบาย DH และ tTG สูง</b>",
+"D": "Hydrogen breath test ใช้กับ <b>lactose intolerance หรือ SIBO</b>",
+"E": "AMA ใช้วินิจฉัย <b>primary biliary cholangitis</b>"
+},
+"trap": "ให้ผู้ป่วย<b>งดกลูเตนก่อนส่องกล้อง</b> — serology และ biopsy จะกลายเป็น<b>ลบปลอม</b> <b>ต้องกินกลูเตนอยู่ขณะตรวจ</b>",
+"summary": [
+"Celiac: ท้องเสีย + <b>IDA + dermatitis herpetiformis</b>",
+"คัดกรอง <b>IgA anti-tTG + total IgA</b>",
+"ยืนยัน: <b>duodenal biopsy (villous atrophy)</b> ขณะ<b>ยังกินกลูเตน</b>",
+"รักษา: <b>gluten-free diet ตลอดชีวิต</b>; DH เพิ่ม <b>dapsone (เช็ค G6PD)</b>",
+"สัมพันธ์ <b>IgA deficiency, T1DM</b>, autoimmune thyroid"
+],
+"variants": [
+"ถ้า anti-tTG IgA ลบแต่สงสัยสูง → <b>ตรวจ total IgA</b> (อาจขาด IgA) แล้วใช้ IgG-DGP",
+"ถ้าถามการรักษาผื่น DH → <b>gluten-free diet + dapsone</b>",
+"ถ้าถามการตรวจคัดกรองแรก → <b>IgA anti-tTG</b>"
+],
+"opinion": "เห็นด้วยกับคีย์ A <b>มั่นใจสูง</b> — celiac disease ในผู้ใหญ่ที่ serology บวก ต้อง<b>ยืนยันด้วย duodenal biopsy ขณะยังกินกลูเตน</b> · หมายเหตุ: dermatitis herpetiformis ยืนยันได้เองด้วย <b>skin biopsy (direct IF เห็น granular IgA ที่ dermal papillae)</b> แต่ไม่ใช่ช้อยในข้อนี้"
+},
+"Prac|RoX|46": {
+"interp": "<b>เริ่ม allopurinol 2 สัปดาห์</b> + ไข้ + แผลในปากและเยื่อบุตา + atypical targets + <b>skin detachment 15% BSA</b> → SJS/TEN overlap → <b>หยุดยา + burn unit</b>",
+"why": "SJS/TEN: severe cutaneous adverse reaction — <b>keratinocyte apoptosis</b> (cytotoxic T cell, granulysin) · แบ่งตาม % BSA ที่ผิวหลุดลอก: <b>SJS < 10%, overlap 10–30%, TEN > 30%</b> · เกิด <b>4–28 วันหลังเริ่มยา</b> · prodrome ไข้ ปวดเมื่อย → ผื่น atypical target/purpuric macules บริเวณลำตัว-หน้า → bullae, <b>Nikolsky sign บวก</b> + <b>mucosa ≥ 2 แห่ง</b> (ปาก ตา อวัยวะเพศ) · ยาสาเหตุ: <b>allopurinol</b> (สาเหตุสำคัญในเอเชีย; <b>HLA-B*58:01 ในคนไทย/จีน</b> — ควรตรวจก่อนเริ่มยาและเริ่มขนาดต่ำโดยเฉพาะใน CKD), aromatic anticonvulsants (<b>carbamazepine — HLA-B*15:02</b>, phenytoin, phenobarbital, lamotrigine), <b>sulfonamides (co-trimoxazole)</b>, nevirapine, oxicam NSAIDs · ในเด็ก Mycoplasma · การจัดการ: <b>หยุดยาที่สงสัยทันที</b> (ปัจจัยพยากรณ์ที่ดีที่สุด) · รับไว้ใน <b>burn unit/ICU</b> · ดูแลแผล (non-adherent dressing), สารน้ำ/electrolyte, อุณหภูมิ, โภชนาการ, ระงับปวด · ดูแลตา (<b>ปรึกษาจักษุแพทย์ทันที</b> ป้องกัน synechiae/ตาบอด), ปาก, อวัยวะเพศ · เฝ้าระวังติดเชื้อ (<b>ไม่ให้ prophylactic antibiotics</b>) · adjunct ยังถกเถียง: <b>cyclosporine, etanercept</b>, IVIG, systemic steroid ระยะแรก · <b>SCORTEN</b> (อายุ > 40, มะเร็ง, HR > 120, <b>ผิวหลุด > 10%, BUN > 28 mg/dL</b>, glucose > 252 mg/dL, HCO3 < 20) ทำนายอัตราตาย · <b>ห้ามให้ยาซ้ำตลอดชีวิต</b> ออกบัตรแพ้ยา · TEN อัตราตาย ~30%",
+"wrong": {
+"A": "ให้ยาต่อทำให้<b>ผื่นลุกลามและเสียชีวิตได้</b> — antihistamine ไม่มีบทบาท",
+"C": "<b>ไม่แนะนำ prophylactic antibiotics</b> และที่ผิดที่สุดคือ<b>ไม่หยุดยา</b>",
+"D": "Topical steroid ไม่พอ และ<b>ให้ allopurinol ต่อ = อันตราย</b>",
+"E": "<b>ห้าม rechallenge</b> ยาที่ทำให้เกิด SJS/TEN <b>ไม่ว่าขนาดใด</b> — ใช้<b>ยาลดกรดยูริกตัวอื่น (เช่น febuxostat ด้วยความระวัง)</b>"
+},
+"trap": "ให้ steroid/antihistamine แล้ว<b>ลืมหยุดยา</b> หรือคิดจะกลับมาให้ <b>allopurinol ขนาดต่ำ</b> — <b>ห้ามใช้ซ้ำตลอดชีวิต</b>",
+"summary": [
+"<b>SJS < 10%</b>, overlap 10–30%, <b>TEN > 30%</b> BSA detachment",
+"<b>หยุดยาที่สงสัยทันที</b> + supportive care ใน <b>burn unit/ICU</b>",
+"ดูแลตาทันที, <b>ไม่ให้ prophylactic antibiotics</b>",
+"Allopurinol ↔ <b>HLA-B*58:01</b>; carbamazepine ↔ <b>HLA-B*15:02</b>",
+"SCORTEN ทำนายอัตราตาย; <b>ห้าม rechallenge</b>"
+],
+"variants": [
+"ถ้าผิวหลุด 40% BSA → <b>TEN</b> (จัดการแบบเดียวกัน อัตราตายสูงกว่า)",
+"ถ้าถามการป้องกันในคนไทยก่อนเริ่ม allopurinol → <b>ตรวจ HLA-B*58:01</b>",
+"ถ้าเป็นผื่น + ไข้ + eosinophilia + ตับอักเสบ 2–8 สัปดาห์หลังเริ่มยา ไม่มีผิวหลุด → <b>DRESS</b>"
+],
+"opinion": "เห็นด้วยกับคีย์ B <b>มั่นใจสูง</b> — skin detachment 15% BSA + mucosal erosions หลังเริ่ม allopurinol 2 สัปดาห์ = <b>SJS/TEN overlap</b> สิ่งที่สำคัญที่สุดคือ<b>หยุดยาที่สงสัยทันทีและดูแลแบบ burn unit</b> · ในบริบทไทยควรรู้ว่า <b>HLA-B*58:01 สัมพันธ์กับ SCAR จาก allopurinol</b>"
+},
+"Prac|RoX|47": {
+"interp": "<b>Typical target 3 วง</b> + ฝ่ามือ/extensor (acral) + <b>หลัง cold sores 1 สัปดาห์</b> + mucosa น้อย <b>ไม่มีผิวหลุด</b> → erythema multiforme จาก HSV",
+"why": "Erythema multiforme (EM): <b>hypersensitivity reaction</b> ส่วนใหญ่ (~90%) ตามหลังการติดเชื้อ โดยเฉพาะ <b>HSV (herpes labialis)</b> · อื่นๆ: <b>Mycoplasma pneumoniae (โดยเฉพาะเด็ก)</b>, ยาพบน้อย · ผื่น: <b>typical target (iris) lesion 3 โซน</b> — ตรงกลางคล้ำ/ตุ่มน้ำ, วงซีดบวม, ขอบนอกแดง · นูน, กระจายแบบ <b>acral (ฝ่ามือ ฝ่าเท้า หลังมือ extensor) สมมาตร</b>, ขึ้นภายใน 24–48 ชม. · EM minor: <b>ไม่มี/มี mucosa เล็กน้อย</b> · EM major: <b>mucosa ชัด (มักปาก) แต่ผิวหลุด < 10%</b> และไม่สัมพันธ์กับยาเหมือน SJS · <b>หายเองใน 1–4 สัปดาห์</b> · รักษา: ตามอาการ (antihistamine, topical steroid, mouthwash) · EM ซ้ำจาก HSV → <b>suppressive acyclovir/valacyclovir ต่อเนื่อง ≥ 6 เดือน</b> · เทียบกับ SJS/TEN: <b>atypical flat target/purpuric macules เด่นที่ลำตัวและหน้า</b>, mucosa รุนแรงหลายตำแหน่ง, ผิวหลุดลอก, <b>ส่วนใหญ่จากยา</b> · Mycoplasma-induced rash and mucositis (MIRM): <b>mucositis เด่น ผิวน้อย</b> · Fixed drug eruption: ผื่นวงกลมขอบชัดสีม่วงคล้ำ <b>ขึ้นซ้ำที่เดิมทุกครั้งที่ได้ยา</b> (sulfonamides, NSAIDs, tetracycline) ทิ้งรอยดำ · Urticarial vasculitis: <b>ลมพิษอยู่นาน > 24 ชม.</b> แสบร้อน ทิ้งรอยช้ำ ± complement ต่ำ",
+"wrong": {
+"B": "SJS: <b>atypical/flat targets ที่ลำตัว, mucosa รุนแรง</b>, ผิวหลุด < 10% และ<b>ส่วนใหญ่จากยา</b> — ไม่เข้ากับ mucosa น้อย ไม่มีผิวหลุด",
+"C": "TEN: <b>ผิวหลุด > 30% BSA + mucosa รุนแรง</b> — ผู้ป่วยไม่มีผิวหลุด",
+"D": "Urticarial vasculitis: ผื่นลมพิษ<b>อยู่นาน > 24 ชม. ทิ้งรอยช้ำ</b> ไม่ใช่ target 3 วงหลังเริม",
+"E": "Fixed drug eruption: ผื่นวงเดียว/ไม่กี่วง <b>ขึ้นซ้ำที่เดิมเมื่อได้ยา</b> <b>ไม่ใช่ target หลายจุดตามหลัง HSV</b>"
+},
+"trap": "<b>เห็น target lesion แล้วตอบ SJS</b> — ดูตำแหน่ง (<b>acral vs ลำตัว</b>), ชนิด target (<b>typical raised vs atypical flat</b>), mucosa และผิวหลุด",
+"summary": [
+"EM: <b>typical target 3 โซน, acral</b>, สมมาตร, mucosa น้อย, <b>ไม่มีผิวหลุด</b>",
+"สาเหตุบ่อยสุด <b>HSV</b>; รองลงมา <b>Mycoplasma</b>",
+"EM ซ้ำจาก HSV → <b>suppressive acyclovir/valacyclovir</b>",
+"SJS/TEN: <b>atypical targets ลำตัว + mucosa รุนแรง + ผิวหลุด</b>, ส่วนใหญ่จากยา"
+],
+"variants": [
+"ถ้าเด็ก/วัยรุ่นมีไอ ไข้ + bullous myringitis + target lesions → <b>Mycoplasma pneumoniae</b>",
+"ถ้าผื่นวงม่วงคล้ำขึ้นซ้ำที่ริมฝีปากทุกครั้งที่กิน co-trimoxazole → <b>fixed drug eruption</b>",
+"ถ้า EM เป็นซ้ำหลายครั้งต่อปีตามหลังเริม → <b>suppressive valacyclovir</b>"
+],
+"opinion": "เห็นด้วยกับคีย์ A <b>มั่นใจสูง</b> — <b>typical target 3 วงที่ฝ่ามือและ extensor</b> หลังเริมที่ปาก 1 สัปดาห์ mucosa น้อย ไม่มีผิวหลุด = <b>erythema multiforme</b> ซึ่งตัวกระตุ้นที่<b>พบบ่อยสุดคือ HSV</b>"
+},
+"Prac|RoX|48": {
+"interp": "หมดสติ + <b>pinpoint pupils</b> + <b>RR 6</b> (respiratory depression) → <b>opioid toxidrome → naloxone</b>",
+"why": "Opioid toxidrome: <b>CNS depression + miosis (pinpoint) + respiratory depression</b> (<b>RR < 12 — สำคัญที่สุด</b>) ± bradycardia, hypotension, hypothermia, bowel sound ลด · การจัดการ: airway + <b>ช่วยหายใจด้วย BVM</b> ก่อน/พร้อมกัน (ถ้าหยุดหายใจ) → <b>naloxone (opioid receptor antagonist)</b> <b>IV 0.04–0.4 mg titrate ซ้ำทุก 2–3 นาที</b> (<b>ผู้ติด opioid เริ่มขนาดต่ำ</b>เพื่อไม่ให้เกิด withdrawal รุนแรง/ปอดบวมน้ำ) จนถึง 2 mg และสูงสุด ~10 mg · <b>intranasal 4 mg</b>, IM ใช้ได้ · เป้าหมาย: <b>หายใจเพียงพอ (RR > 12)</b> ไม่ใช่ปลุกจนตื่นเต็มที่ · naloxone <b>half-life สั้น (30–90 นาที)</b> กว่า opioid หลายตัว (methadone, extended-release) → <b>re-sedation → เฝ้าดู ≥ 4–6 ชม.</b> หรือให้ <b>infusion (2/3 ของขนาดที่ได้ผลต่อชั่วโมง)</b> · ไม่ตอบสนองต่อ 10 mg → คิดสาเหตุอื่น · แยกโรค pinpoint pupils: <b>organophosphate/carbamate</b> (+ SLUDGE, bronchorrhea, fasciculation → atropine + pralidoxime), <b>pontine hemorrhage, clonidine</b> · <b>tramadol/meperidine ทำให้ชักได้</b> (meperidine อาจไม่ทำให้รูม่านตาเล็ก)",
+"wrong": {
+"A": "Flumazenil <b>แก้ benzodiazepine</b> — BZD เดี่ยวมักรูม่านตาปกติและกดการหายใจไม่มาก; <b>ห้ามใช้ในคนติด BZD/กิน TCA ร่วม (ชัก)</b>",
+"C": "N-acetylcysteine เป็น <b>antidote ของ paracetamol</b>",
+"D": "Atropine ใช้ใน <b>organophosphate/carbamate</b> (cholinergic: น้ำลาย น้ำตา เหงื่อ bronchorrhea) หรือ <b>symptomatic bradycardia</b>",
+"E": "Activated charcoal ห้ามให้ในผู้ป่วย<b>หมดสติที่ airway ไม่ปลอดภัย</b> และ<b>ไม่ใช่ยาแก้พิษ</b>"
+},
+"trap": "สับสน opioid กับ organophosphate (<b>ทั้งคู่ pinpoint</b>) — ถ้ามี <b>secretions มาก SLUDGE → atropine</b>; ถ้า<b>แห้ง หายใจช้า → naloxone</b>",
+"summary": [
+"Opioid toxidrome = <b>coma + pinpoint pupils + RR ต่ำ</b>",
+"<b>ช่วยหายใจ</b> + <b>naloxone 0.04–0.4 mg IV</b> titrate (IN 4 mg)",
+"เป้าหมาย <b>RR > 12</b> ไม่ใช่ตื่นเต็มที่",
+"Naloxone สั้นกว่า opioid → เฝ้าดู <b>re-sedation</b>, ให้ <b>infusion</b> ได้",
+"Pinpoint + <b>SLUDGE = organophosphate → atropine</b>"
+],
+"variants": [
+"ถ้ามีน้ำลาย เหงื่อ เสมหะมาก + pinpoint หลังพ่นยาฆ่าแมลง → <b>atropine + pralidoxime</b>",
+"ถ้าตื่นหลัง naloxone แล้วซึมลงอีกใน 1 ชม. (methadone) → <b>naloxone infusion</b>",
+"ถ้าหมดสติหลังกิน benzodiazepine ร่วมกับ TCA → <b>ห้าม flumazenil</b>"
+],
+"opinion": "เห็นด้วยกับคีย์ B <b>มั่นใจสูง</b> — หมดสติ + pinpoint pupils + <b>RR 6 = opioid toxidrome</b>; <b>ช่วยหายใจ (BVM) ร่วมกับให้ naloxone ทันที</b> ใช้เป็นทั้งการรักษาและ diagnostic trial"
+},
+"Prac|RoX|49": {
+"interp": "กิน aspirin จำนวนมาก + <b>หูอื้อ</b> + หายใจเร็ว + อาเจียน + ABG <b>mixed respiratory alkalosis + metabolic acidosis</b> → <b>salicylate toxicity</b> → urinary alkalinization",
+"why": "Salicylate toxicity: (1) <b>กระตุ้นศูนย์หายใจที่ medulla → respiratory alkalosis</b> ระยะแรก (2) uncouple oxidative phosphorylation → lactic acid + ketoacid → <b>high anion gap metabolic acidosis</b> · ผู้ใหญ่มักเป็น mixed (<b>เด็กมัก metabolic acidosis เด่น</b>) · อาการ: <b>tinnitus</b>/หูตึง, คลื่นไส้อาเจียน, หายใจเร็วลึก, ไข้, เหงื่อออก, สับสน/ซึม (CNS glucose ต่ำแม้ serum glucose ปกติ), <b>noncardiogenic pulmonary edema</b>, coagulopathy · <b>ขนาดพิษ > 150 mg/kg</b>, รุนแรง > 300 mg/kg · <b>ตรวจระดับซ้ำทุก 2 ชม.</b> (enteric-coated/bezoar ทำให้ peak ช้า) · การรักษา: <b>activated charcoal 1 g/kg ถ้า airway ปลอดภัย</b> (พิจารณา multiple-dose) · IV fluid · urinary alkalinization: <b>NaHCO3 1–2 mEq/kg IV bolus</b> แล้ว infusion (เช่น 150 mEq ใน D5W 1 L) เป้า <b>urine pH 7.5–8.0</b>, serum pH ไม่เกิน ~7.55 · หลักการ: salicylic acid (pKa 3) ในปัสสาวะด่างแตกตัวเป็น ion → ดูดกลับไม่ได้ (<b>ion trapping</b>) และ serum ด่างลดการเข้าสมอง · <b>ต้องแก้ K ให้ปกติ</b> (hypokalemia ทำให้ปัสสาวะเป็นด่างไม่ได้) · ให้ glucose เมื่อมีอาการทางสมอง · Hemodialysis (EXTRIP): <b>ระดับ > 100 mg/dL (7.2 mmol/L)</b>, > 90 mg/dL ร่วมกับไตเสื่อม, <b>altered mental status</b>, hypoxemia ใหม่ที่ต้องให้ O2, <b>pH ≤ 7.20</b> หรือไม่ตอบสนองการรักษามาตรฐาน · <b>ระวังการใส่ท่อช่วยหายใจ</b>: เสีย hyperventilation ชดเชย → acidemia แย่ลง salicylate เข้าสมองมากขึ้น ถ้าต้องใส่ให้<b>ตั้ง ventilator ให้หายใจเร็ว + bicarbonate bolus</b>",
+"wrong": {
+"B": "Hemodialysis ใช้เมื่อ<b>เข้าเกณฑ์รุนแรง</b> (ระดับสูงมาก, <b>ไตวาย, ซึม/สับสน, hypoxemia, pH ≤ 7.20</b>) ไม่ใช่ทุกราย",
+"C": "<b>ข้อความเท็จ</b> — activated charcoal ใช้ได้และ<b>แนะนำในผู้ที่ airway ปลอดภัย</b> (aspirin ดูดซับได้ดี)",
+"D": "ปัสสาวะเป็นกรด<b>เพิ่มสัดส่วน non-ionized → ดูดกลับมากขึ้น</b>และเข้าสมองมากขึ้น = แย่ลง",
+"E": "NAC เป็น <b>antidote ของ paracetamol</b> ไม่ใช่ salicylate"
+},
+"trap": "<b>ลังเลให้ NaHCO3 เพราะ pH 7.45</b> อยู่แล้ว — ภาวะนี้ยังเป็น indication ของ alkalinization (<b>เป้า urine pH 7.5–8.0</b>) และ<b>ลืมแก้ hypokalemia</b> ทำให้ปัสสาวะไม่เป็นด่าง",
+"summary": [
+"Salicylate: <b>tinnitus + หายใจเร็ว</b> + mixed <b>resp alkalosis + high AG met acidosis</b>",
+"รักษา: charcoal + IV fluid + <b>NaHCO3 (urine pH 7.5–8.0)</b> + <b>แก้ K</b>",
+"Ion trapping: salicylate (กรดอ่อน) ใน<b>ปัสสาวะด่างถูกขับออก</b>",
+"HD เมื่อ: ระดับ <b>> 100 mg/dL</b>, ไตวาย, <b>ซึม/สับสน</b>, hypoxemia, <b>pH ≤ 7.20</b>",
+"<b>เลี่ยง intubation</b>; ถ้าจำเป็น<b>ตั้งหายใจเร็ว</b>"
+],
+"variants": [
+"ถ้าผู้ป่วยสับสน ระดับ salicylate 110 mg/dL → <b>hemodialysis</b>",
+"ถ้าให้ NaHCO3 แล้วปัสสาวะยังเป็นกรด → <b>ตรวจและแก้ hypokalemia</b>",
+"ถ้ากิน paracetamol เกินขนาด 4 ชม.ก่อน ระดับเหนือ treatment line → <b>N-acetylcysteine</b>"
+],
+"opinion": "เห็นด้วยกับคีย์ A <b>มั่นใจสูง</b> — salicylate เป็นกรดอ่อน การทำให้<b>ปัสสาวะเป็นด่าง (ion trapping) เพิ่มการขับทางไต</b> · <b>hemodialysis เฉพาะเกณฑ์รุนแรง</b> · ช้อย C เป็นข้อความเท็จ (activated charcoal ใช้ได้และแนะนำ)"
+},
+"Prac|RoX|50": {
+"why": "Tumor lysis syndrome (TLS): เซลล์มะเร็งแตกจำนวนมาก (มัก<b>ภายใน 12–72 ชม.หลังเริ่ม chemo</b>) → <b>ปล่อย K, phosphate, nucleic acid (→ uric acid)</b> · phosphate จับ Ca → <b>hypocalcemia</b> + <b>ตกตะกอน Ca-phosphate และ uric acid ในท่อไต → AKI</b> · เสี่ยงสูง: <b>Burkitt lymphoma/leukemia</b>, ALL หรือ AML ที่ <b>WBC ≥ 100,000</b>, <b>bulky DLBCL + LDH สูง</b> · ปัจจัยเพิ่ม: LDH สูง, ก้อนใหญ่, CKD, ขาดน้ำ, uric acid สูงก่อนรักษา · Cairo–Bishop laboratory TLS (≥ 2 ข้อ ภายใน 3 วันก่อนถึง 7 วันหลังรักษา): <b>uric acid ≥ 8 mg/dL, K ≥ 6, phosphate ≥ 4.5 mg/dL (ผู้ใหญ่), Ca ≤ 7 mg/dL</b> (หรือเปลี่ยน 25%) · clinical TLS = lab TLS + <b>creatinine ≥ 1.5× ULN</b>, arrhythmia/sudden death หรือชัก · ป้องกัน: <b>IV hydration 2–3 L/m²/วัน</b> ให้ปัสสาวะ ≥ 80–100 mL/m²/ชม. · <b>allopurinol</b> (xanthine oxidase inhibitor — ยับยั้งการสร้าง uric acid ใหม่ <b>ไม่ลดของเดิม</b>) สำหรับ low–intermediate risk หรือ febuxostat · <b>rasburicase</b> (recombinant urate oxidase เปลี่ยน uric acid → allantoin ลดเร็วมาก) สำหรับ <b>high risk หรือ uric acid สูงอยู่แล้ว</b> — <b>ห้ามใน G6PD deficiency</b> (hemolysis, methemoglobinemia) · รักษา: hyperK ตามขั้นตอน (Ca, insulin/glucose…), phosphate binder, <b>แก้ hypocalcemia เฉพาะมีอาการ</b> (tetany, arrhythmia) เพราะเพิ่ม Ca × P ตกตะกอน, dialysis เมื่อดื้อ/ไตวาย · <b>ไม่แนะนำ urinary alkalinization แล้ว</b> (เพิ่มการตกตะกอน Ca-phosphate/xanthine) · loop diuretic ใช้<b>เฉพาะ volume overload หลังให้น้ำพอ</b>",
+"wrong": {
+"B": "วินิจฉัยถูกแต่ <b>loop diuretic อย่างเดียวไม่ใช่ prophylaxis</b> — <b>ต้อง hydration + ยาลดกรดยูริก</b>; diuretic ใช้เฉพาะ volume overload",
+"C": "SIADH <b>ทำให้ hyponatremia</b> ไม่ใช่ hyperK/hyperphosphatemia/hyperuricemia",
+"D": "Cytokine release syndrome เกิด<b>หลัง CAR-T/bispecific antibody</b>: ไข้ BP ต่ำ hypoxia → tocilizumab — <b>ไม่อธิบาย electrolyte pattern</b>",
+"E": "Sepsis <b>มีไข้ BP ต่ำ</b> <b>ไม่อธิบาย K/PO4/uric acid สูง</b> + Ca ต่ำ"
+},
+"trap": "<b>ให้ rasburicase โดยไม่ตรวจ G6PD</b> (สำคัญในไทย) หรือรีบให้ calcium <b>แก้ hypocalcemia ที่ไม่มีอาการ</b>จน Ca-phosphate ตกตะกอน",
+"summary": [
+"TLS: <b>K↑ PO4↑ uric acid↑ Ca↓ + AKI</b> หลัง chemo 12–72 ชม.",
+"High risk: <b>Burkitt</b>, ALL/AML <b>WBC ≥ 100k</b>, bulky lymphoma + LDH สูง",
+"ป้องกัน: <b>IV hydration + rasburicase (high risk)</b> / allopurinol (lower risk)",
+"Rasburicase <b>ห้ามใน G6PD deficiency</b> — ตรวจก่อน",
+"<b>ไม่ alkalinize ปัสสาวะ</b>; แก้ Ca <b>เฉพาะมีอาการ</b>"
+],
+"variants": [
+"ถ้าผู้ป่วยเป็น G6PD deficiency → <b>ห้าม rasburicase ใช้ hydration + allopurinol</b> (หรือ febuxostat)",
+"ถ้าเป็น low–intermediate risk (เช่น CLL ทั่วไป) → <b>hydration + allopurinol</b>",
+"ถ้า K 7 + oliguria ดื้อการรักษา → <b>hemodialysis</b>"
+],
+"opinion": "เห็นด้วยกับคีย์ A <b>มั่นใจสูง</b> — hyperK + hyperphosphatemia + hypoCa + hyperuricemia + AKI 2 วันหลังเริ่ม chemo ใน Burkitt lymphoma (high risk) = <b>tumor lysis syndrome</b>; prophylaxis ในกลุ่ม high risk คือ <b>IV hydration + rasburicase</b> · ในไทย<b>ต้องตรวจ G6PD ก่อนให้ rasburicase</b> (ห้ามใช้ใน G6PD deficiency)"
 }
 }
