@@ -214,7 +214,7 @@ img="r04_qvolkmann",imgNote=NI,imgFull="Volkmann curette: ด้ามยาว 
 Q(10,[18,20],"inst",["Anorectal"],
 "A 34-year-old man has painful defecation with bright red blood on the tissue. After inspection and a gentle rectal examination, the device shown is prepared. Which lesion can be best assessed with it?",
 ["Internal hemorrhoid","Sigmoid volvulus","Cecal angiodysplasia","Descending colon polyp","Carcinoma of the hepatic flexure"],
-"ให้ดูอุปกรณ์แล้วบอกว่า<b>ส่องเห็นรอยโรคถึงระดับใด</b> → ความยาวของเครื่องมือเป็นตัวจำกัด ที่นี่เห็นได้แค่<b>ช่องทวารหนักและ rectum ส่วนล่าง</b>",
+"ให้ดูอุปกรณ์แล้วบอกว่า<b>ส่องเห็นรอยโรคถึงระดับใด</b> → ความยาวของเครื่องมือเป็นตัวจำกัด ชิ้นนี้เห็นได้แค่<b>ช่องทวารหนักและ rectum ส่วนล่าง</b>",
 "เครื่องมือสั้น โปร่ง มี obturator คือ <b>proctoscope (anoscope)</b> ใช้ดูช่องทวารหนักและ rectum ส่วนล่างราว 10 cm แรก จึงเหมาะกับ <b>internal hemorrhoid, anal fissure</b>, รูเปิดด้านในของ fistula และใช้ตัดชิ้นเนื้อหรือรัด rubber band ได้ · ต้องหล่อลื่น ใส่ทั้ง obturator แล้วค่อยดึงแกนออก และดูขณะ<b>ถอยเครื่องมือออก</b> เพราะริดสีดวงจะปูดเข้ามาในช่อง · ในไฟล์หน้า 18 เขียนว่า <b>\"วินิจฉัย lesion ในทวารหนัก ex. Anal fissure, hemorrhoid\"</b>",
 ["ลำไส้ sigmoid อยู่สูงเกินไป — จะถูกถ้าใช้ <b>rigid sigmoidoscope</b> ซึ่งยาวราว 25 cm และใช้คลายเกลียวได้",
 "cecum ต้องส่องทั้งลำไส้ใหญ่ — จะถูกถ้าทำ <b>colonoscopy</b> ในผู้สูงอายุที่ถ่ายเป็นเลือดไม่เจ็บ",
