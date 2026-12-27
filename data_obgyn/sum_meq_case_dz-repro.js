@@ -124,7 +124,7 @@ groups:[
  members:["MDCU77|RoA|Long case 2#1","MDCU77|RoA|Long case 2#2","MDCU77|RoA|Long case 2#3","MDCU77|RoA|Long case 2#4"]},
 {id:"dz-pop", title:"Pelvic organ prolapse",
  ov:{ask:"หญิง 35 ปี มี cystocele + rectocele พร้อมค่าระยะเป็น cm และปัจจัยเสี่ยงครบ → Dx → management ละเอียด",
-  ans:"<b>POP (POP-Q stage __) with cystocele + rectocele</b> + ปัจจัยเสี่ยง → <b>ลดน้ำหนัก เลิกบุหรี่ แก้ท้องผูก เลี่ยงยกของ + Kegel → pessary → anterior / posterior colporrhaphy</b> ไม่ทำ colpocleisis"},
+  ans:"<b>POP (ให้ POP-Q stage จากจุดต่ำสุดตอนเบ่ง) with cystocele + rectocele</b> + ปัจจัยเสี่ยง → <b>ลดน้ำหนัก เลิกบุหรี่ แก้ท้องผูก เลี่ยงยกของ + Kegel → pessary → anterior / posterior colporrhaphy</b> ไม่ทำ colpocleisis"},
  trend:"ออกเป็น long case สองคำถาม คะแนนอยู่ที่บันไดการรักษาครบขั้น",
  asked:[
   "โจทย์ให้ cystocele + rectocele พร้อมระยะ cm ถาม Dx → ตอบ <b>pelvic organ prolapse ระบุ POP-Q stage + anterior และ posterior compartment + ปัจจัยเสี่ยง</b>",
@@ -135,7 +135,7 @@ groups:[
  pattern:[
   "<b>ซักเพิ่ม:</b> ก้อนตุงหรือถ่วง, ปัสสาวะเล็ดหรือออกไม่สุด, ถ่ายลำบาก, เพศสัมพันธ์, ต้องการมีบุตรอีกไหม, จำนวนและวิธีคลอด, ไอเรื้อรัง",
   "<b>ตรวจ:</b> POP-Q ขณะเบ่ง (Aa, Ba, C, D, Ap, Bp, gh, pb, tvl), แผลกดทับ, Q-tip + stress test หา occult SUI, แรงกล้ามเนื้ออุ้งเชิงกราน (modified Oxford 0–5), Pap · UA / culture ถ้าปัสสาวะผิดปกติ",
-  "<b>เขียน Dx:</b> 35-year-old G_P_ with pelvic organ prolapse, POP-Q stage __ (cystocele + rectocele), risk factors: obesity BMI 40, heavy lifting, smoking, chronic constipation",
+  "<b>เขียน Dx:</b> 35-year-old G_P_ with pelvic organ prolapse, POP-Q stage III (Ba +2, cystocele + rectocele), risk factors: obesity BMI 40, heavy lifting, smoking, chronic constipation",
   "<b>1) ปรับปัจจัยเสี่ยง:</b> ลดน้ำหนัก, เลิกบุหรี่ / รักษาไอเรื้อรัง, fiber + น้ำ + stool softener, เลี่ยงยกของหนักหรือปรับงาน",
   "<b>2) Pelvic floor muscle training:</b> เกร็ง 10 วินาที คลาย 10 วินาที × 10 ครั้ง วันละ 3 รอบ + fast twitch 100 ครั้ง นาน 3–6 เดือน ± biofeedback / vaginal cone",
   "<b>3) Pessary:</b> stage I–II ใช้ ring / support · stage III–IV ใช้ Gellhorn / space-occupying · นัด 1–2 สัปดาห์ แล้วทุก 3–6 เดือน ดูตกขาว erosion หลุด ปัสสาวะลำบาก",

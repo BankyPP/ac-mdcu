@@ -1,12 +1,12 @@
 # จุดที่คำตอบน่าสงสัย เจอตอนเขียนเคส MEQ/OSCE (26–27 ธ.ค. 2026) — ยังไม่ได้แก้ รอผู้ใช้สั่ง
 แก้ด้วย `parts/station_fix/<slug>/fix_NN.json` (วิธีใน kit78/README.md หัวข้อ 🩹)
 
-## ควรแก้ก่อน
-- **MDCU78|RoD|2** (Med OSCE): รูปชุดตรวจ FLU A+B ขึ้นขีด C อย่างเดียว = ผลลบ แต่คำตอบเขียนว่า C + A ขึ้น = influenza A positive (เปิดรูปเช็กแล้ว) · ตอนนี้รูปอยู่ในกล่องเฉลย (kimg)
-- **MDCU72|RoC|Skin · MDCU74|RoA|Skin** (Med OSCE): ตอบ pitting nail แต่รูปเล็บเห็น onycholysis + oil drop (เปิดรูปเช็กแล้ว)
-- **MEQ:MDCU74|RoA|1** (Med): โจทย์ให้ Child-Pugh B แต่ค่าใน Part 2 คำนวณได้ C · คำตอบเขียน B–C
-- **MEQ:MDCU79|RoB|ข้อ 3** (OB-GYN): info Part 4 อ้างมาตรา 276 แต่คำตอบใช้มาตรา 277 (14 ปี ยินยอม)
-- **MEQ:MDCU77|RoB|Long case GYN** (OB-GYN): คำตอบยังเว้น "POP-Q stage __"
+## ✅ จัดการแล้ว 27 ธ.ค. 2026 (ผู้ใช้สั่ง)
+- MDCU78|RoD|2: คำตอบ influenza A ถูกตามไฟล์ (อาจารย์ให้ขีด C + A) รูปถ่ายต่างหากที่เป็นผลลบ → เพิ่มภาพวาด mo78d_2r + วิธีอ่านแถบในคำตอบ
+- MDCU72|RoC|Skin · MDCU74|RoA|Skin: "Pitting nail with oil drop sign and onycholysis" เป็นถ้อยคำที่ผู้ใช้กำหนด 14 พ.ย. 2026 → คงไว้ ห้ามแก้ · เพิ่มหมายเหตุว่ารูปเห็นอะไรชัด
+- MEQ:MDCU74|RoA|1: ค่า lab ที่ Claude เติมไม่ตรง Child B → serum albumin 2.9, bilirubin 2.4 (Child-Pugh 9 = B)
+- MEQ:MDCU79|RoB|ข้อ 3: ไม่ต้องแก้ มาตรา 276 เป็นข้อความในข้อสอบ เฉลยอธิบายแล้วว่าตรงกับ 277
+- MEQ:MDCU77|RoB|Long case GYN: เติมค่า POP-Q ที่แต่งขึ้น (มี flag) → stage III
 
 ## Med MDCU
 - MDCU77|RoA|2 เฉลยว่าต่อมส่วนที่เหลือถูกกด แต่กลีบซ้ายยังจับสารอยู่บ้าง · XX|RoX|XX-IDA ให้คะแนน WBC normal + thrombocytosis แต่ field นี้ไม่เห็น · MDCU68|RoA|1 AG 15 ตอบ NAGMA ถ้าใช้ค่าปกติใหม่เป็น mixed · MDCU75|RoD|24 บท sp ตากลอกค้างขวา ขัดกับ left MCA · MEQ MDCU76|RoB|2 และข้อซ้ำ (76|RoC|1, 78|RoC|1, 78|RoD|1) ถอนฟัน 1 สัปดาห์แต่ไข้ 3 เดือน
