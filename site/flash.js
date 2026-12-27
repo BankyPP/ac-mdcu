@@ -4,7 +4,7 @@
    The front of a card is a picture only; the answer is the name only. Progress stays in this browser (localStorage).
    Rich decks (D.qz, user 27 Dec 2026 — made by parts/flash/subspe_tools.py): card.k = list of pictures (one per source file) or card.q = text clue when the files have no picture ·
    back = n + al (other names) + rows (suture properties) + u (uses) + t (what to look for) · quiz asks one of D.qz at random (f: n name · u uses · c properties · m generic);
-   cards with the same card.fam never stand against each other in a "uses" question */
+   cards with the same card.fam never stand against each other in a "uses" question, cards with the same card.am in any question (their pictures look alike) */
 function flashDecks(wid){return (typeof FLASH==="undefined"?[]:FLASH).filter(d=>(d.inst||"mdcu")===INST.id&&(d.wards||[]).includes(wid||ward));}
 const FD_CSS=`
 .fdr{--bg:#f5f3f8;--surface:#ffffff;--surface-2:#eeeaf4;--ink:#1e1830;--muted:#6a6380;--line:#dcd6e6;
@@ -196,10 +196,10 @@ function fdSetup(){
 function fdPic(k,mh,mw){const v=IMGS[k];if(!v)return "";if(mw&&typeof v!=="string")mh=Math.min(mh,mw*v.h/v.w);
   if(typeof v==="string")return `<span class="fd-pic" style="--ph:${mh}px"><img src="${v}" alt=""></span>`;
   return `<span class="fd-pic">${imgHTML(k,"").replace(`width:min(100%,${v.w}px)`,`width:${Math.round(Math.min(v.w,mh*v.w/v.h))}px;max-width:100%`)}</span>`;}
-/* all pictures of a card (rich decks: 1–3, one per source file) or its text clue */
+/* all pictures of a card (rich decks: 1–4, one per source file) or its text clue */
 function fdPics(c,mh){if(!Array.isArray(c.k))return fdPic(c.k,mh);const L=c.k.filter(k=>IMGS[k]);if(!L.length)return `<div class="fd-clue">${esc(c.q||"")}</div>`;
   if(L.length===1)return fdPic(L[0],mh,300);
-  const h=L.length===2?mh*.66:mh*.45;return `<div class="fd-pics">${L.map(k=>{const v=IMGS[k];return fdPic(k,h,typeof v!=="string"&&v.w/v.h>2.1?278:124);}).join("")}</div>`;}
+  const h=L.length===2?mh*.66:mh*.45;return `<div class="fd-pics">${L.map(k=>{const v=IMGS[k];return fdPic(k,h,L.length>3?122:typeof v!=="string"&&v.w/v.h>2.1?278:124);}).join("")}</div>`;}
 const fdPic1=(c,mh)=>!Array.isArray(c.k)?fdPic(c.k,mh):c.k.some(k=>IMGS[k])?fdPic(c.k.find(k=>IMGS[k]),mh,150):`<span style="font-size:12.5px;line-height:1.35">${esc(c.q||"")}</span>`;
 const fdEnTh=x=>{const m=/^(.*?)( \([^()]*[ก-๙][^()]*\))$/.exec(x);return m?esc(m[1])+`<span class="fd-th">${esc(m[2])}</span>`:esc(x);};
 const fdBack=c=>`<div class="fd-bk"><div><div class="drug">${esc(c.n)}</div>${!c.rows&&(c.al||[]).length?`<div class="fd-al">= ${c.al.map(esc).join(" = ")}</div>`:""}</div>
@@ -344,7 +344,7 @@ function rFlash(){
   function startQuiz(){S.quiz={q:[],cur:null,answered:null,opts:null};take(S.quiz);}
   const qv=(c,f)=>f==="u"?(c.u||[]).join(" · "):f==="c"?c.ch||"":f==="m"?mt(c):c.n,qk=c=>{const L=(D.qz||[]).filter(z=>qv(c,z.f)&&!(z.f==="m"&&c.n===mt(c)));return L.length?L[Math.floor(Math.random()*L.length)]:{f:"n",ask:"ข้อนี้คืออะไร?"};};
   function buildOpts(i,f){const c=C[i],right=RICH?qv(c,f):c.n;
-    if(RICH){const ok=x=>x!==c&&qv(x,f)&&qv(x,f)!==right&&!(f==="u"&&c.fam&&x.fam===c.fam),V=L=>sh(L).map(x=>qv(x,f)),P=[];
+    if(RICH){const ok=x=>x!==c&&qv(x,f)&&qv(x,f)!==right&&!(c.am&&x.am===c.am)&&!(f==="u"&&c.fam&&x.fam===c.fam),V=L=>sh(L).map(x=>qv(x,f)),P=[];
       for(const d of [...V(C.filter(x=>ok(x)&&x.g===c.g)),...V(C.filter(ok))]){if(!P.includes(d))P.push(d);if(P.length===3)break;}return sh([right,...P]);}
     const same=sh(C.filter((x,j)=>j!==i&&x.g===c.g&&x.n!==right).map(x=>x.n)),other=sh(C.filter((x,j)=>j!==i&&x.n!==right).map(x=>x.n)),picks=[];
     for(const d of [...same,...other]){if(!picks.includes(d))picks.push(d);if(picks.length===3)break;}return sh([right,...picks]);}
