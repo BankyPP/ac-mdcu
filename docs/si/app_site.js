@@ -646,9 +646,9 @@ function mqSubmit(){const c=mqCur();if(!c)return;const {q,pi}=c;if(mqPDone(q,pi)
   if(mqPs(q,x)>=q.parts.length){x.sub=1;x.at=now();}
   if(typeof dlogMQ==="function")dlogMQ(q,pi);   /* ทำวันนี้กี่ข้อ (user 15 Dec 2026) */
   mqKwFill(q,subs);mqVisDone(q,subs.map(s=>s._i));
-  mqSave(q);mqView();toExp("#mqs"+subs[0]._i+" .mmine-lab");if(HAS_CLAUDE())mqAiRun(q,pi,false);else if(mqClOK()&&mqS().v.ask!==false&&mqTyped(q,x))setTimeout(()=>mqAskAfter(q),450);}
+  mqSave(q);mqView();toExp(".mqv section.part",1);if(HAS_CLAUDE())mqAiRun(q,pi,false);else if(mqClOK()&&mqS().v.ask!==false&&mqTyped(q,x))setTimeout(()=>mqAskAfter(q),450);}
 function mqSubmitReo(q,pi,ids){if(!ids.length)return;mqTStop();const x=mqEns(q);if(typeof dlogMQ==="function")dlogMQ(q,pi);ids.forEach(i=>{if(x.reo)delete x.reo[i];});if(x.pz&&!mqReoIds(q,pi).length)delete x.pz[pi];
-  mqKwFill(q,ids.map(i=>q.subs[i]));mqVisDone(q,ids);mqSave(q);mqView();toExp("#mqs"+ids[0]+" .mmine-lab");if(HAS_CLAUDE())mqAiRun(q,pi,false);}
+  mqKwFill(q,ids.map(i=>q.subs[i]));mqVisDone(q,ids);mqSave(q);mqView();if(document.querySelector(".mqv .subq")===$("mqs"+ids[0]))toExp(".mqv section.part",1);else toExp("#mqs"+ids[0]+" .mmine-lab");if(HAS_CLAUDE())mqAiRun(q,pi,false);}
 async function mqRedoSub(q,pi,i){if(!await uiAsk("ทำข้อนี้ใหม่? คำตอบ ติ๊ก และคะแนนของข้อนี้จะถูกล้าง (ข้ออื่นไม่เปลี่ยน)"))return;mqTStop();const x=mqEns(q);mqVisRedo(q,x,i);mqClearSub(x,i);x.reo=x.reo||{};x.reo[i]=1;x.sub=0;mqSave(q);mqView();
   const ta=$("mqa"+i);if(ta){ta.scrollIntoView({block:"center"});ta.focus({preventScroll:true});}}
 /* OSCE: redoing the station (ทุกข้อย่อย) = the whole station from scratch — score, summary and every key hidden again, like a new attempt (user 15 Dec 2026) */
@@ -4851,13 +4851,14 @@ function bindQuiz(q,locked){
 /* "ทำข้อนี้ใหม่" */
 function redoQ(q){oxWipe(q);const P=P_();if(view==="pq"){delete PQ.key[q.uid];pqAs(()=>redoQ(q));pick=null;rQuiz();window.scrollTo(0,0);return;}visTouch(q);VIS.rd++;const rk=redoKey(q);if(rk){REDO[rk]=null;redoKeep(rk,1);pick=null;rQuiz();window.scrollTo(0,0);return;}if(isSess()){delete P.sess.ans[q.uid];if(P.sess.kind==="morning"&&P.morn[1]&&P.morn[1].day===P.sess.day)delete P.morn[1].ans[q.uid];}else P.open[ph()][q.uid]=now();if(P.sess)P.sess.ts=now();pick=null;save();rQuiz();window.scrollTo(0,0);}
 /* ตอบแล้วเลื่อนให้ขอบบนของกล่องเฉลยอยู่ใต้แถบบนพอดี ทุกข้อสอบ ทุก round (ผู้ใช้สั่ง 26 ธ.ค. 2026 · เว้นด้านบน 25px ตามรูปที่ผู้ใช้ส่ง 27 ธ.ค.) — เผื่อความสูงแถบที่ติดบนจอ แล้วเช็คซ้ำหลังเลื่อนเสร็จเผื่อรูป/กล่องด้านบนขยับ · แตะจอ เลื่อนเอง หรือกดปุ่มใด = หยุดเช็คทันที
-   ใช้ toExp(selector หรือฟังก์ชันที่คืน element) เสมอ ห้ามใช้ scrollIntoView ตรง ๆ หลังส่งคำตอบ */
+   ใช้ toExp(selector หรือฟังก์ชันที่คืน element) เสมอ ห้ามใช้ scrollIntoView ตรง ๆ หลังส่งคำตอบ
+   line=1 (MEQ/OSCE · ผู้ใช้สั่ง 28 ธ.ค. 2026): ขอบล่างของเส้นชมพูบนสุดของกล่อง (section.part) ตรงกับขอบล่างของแถบบนพอดี = เห็นเป็นเส้นเดียวกัน */
 let EXPN=0;
-function toExp(sel){const n=++EXPN,find=()=>typeof sel==="string"?document.querySelector(sel):sel(),ev=["pointerdown","touchstart","wheel","keydown"],off=()=>{if(n===EXPN)EXPN++;ev.forEach(k=>removeEventListener(k,off,true));};
-  const y=()=>{let e=find(),t=0,b=0;if(!e)return null;for(;e;e=e.offsetParent)t+=e.offsetTop;
-    document.querySelectorAll(".bar,.legban,.osbar").forEach(x=>{const c=getComputedStyle(x);if(x.offsetHeight&&c.position==="sticky")b=Math.max(b,(parseFloat(c.top)||0)+x.offsetHeight);});
-    return Math.max(0,Math.min(Math.round(t-b-25),document.documentElement.scrollHeight-innerHeight));};
-  const run=smooth=>{if(n!==EXPN)return;const t=y();if(t!==null&&Math.abs(scrollY-t)>2)scrollTo({top:t,behavior:smooth?"smooth":"auto"});};
+function toExp(sel,line){const n=++EXPN,find=()=>typeof sel==="string"?document.querySelector(sel):sel(),ev=["pointerdown","touchstart","wheel","keydown"],off=()=>{if(n===EXPN)EXPN++;ev.forEach(k=>removeEventListener(k,off,true));};
+  const y=()=>{let e=find(),t=0,b=0;if(!e)return null;if(line)t=e.getBoundingClientRect().top+scrollY+e.clientTop;else for(;e;e=e.offsetParent)t+=e.offsetTop;
+    document.querySelectorAll(".bar,.legban,.osbar").forEach(x=>{const c=getComputedStyle(x);if(x.offsetHeight&&c.position==="sticky")b=Math.max(b,(parseFloat(c.top)||0)+(line?x.getBoundingClientRect().height:x.offsetHeight));});
+    return Math.max(0,Math.min(line?Math.ceil(t-b-.1):Math.round(t-b-25),document.documentElement.scrollHeight-innerHeight));};
+  const run=smooth=>{if(n!==EXPN)return;const t=y();if(t!==null&&Math.abs(scrollY-t)>(line?.6:2))scrollTo({top:t,behavior:smooth?"smooth":"auto"});};
   const calm=PFX.noscroll||matchMedia("(prefers-reduced-motion: reduce)").matches;
   ev.forEach(k=>addEventListener(k,off,{capture:true,passive:true}));
   setTimeout(()=>run(!calm),60);[900,1600].forEach(t=>setTimeout(()=>run(false),t));setTimeout(off,1700);}
