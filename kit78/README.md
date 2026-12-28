@@ -55,6 +55,7 @@ Subspe 964 · Ped 195 · OB-GYN MDCU 205 · Med MDCU 296 · Med SI 482 · Gyne S
 ## 🧑‍⚕️ โจทย์ MEQ/OSCE = เคสจริง + คำถามข้อย่อยเต็ม (26 ธ.ค. 2026 · ทวทว)
 - ผู้ใช้สั่ง: ทุกข้อย่อยต้องแยกและเขียนคำถามเต็มแบบข้อสอบจริง (ห้าม "Answer." "Diagnosis." "Report.") · ข้อที่เกี่ยวกับโรคหรือหัตถการต้องเป็นเคสผู้ป่วยเหมือน MCQ (หัตถการเลือก 1–2 indication จริง) · ข้างบนมีเคส + รายการคำถามครบ ข้างล่างประโยคเดียวกัน
 - brief `kit78/BRIEF_STEM.md` · ตัวอย่าง `kit78/EXAMPLE_STEM.json` · ดึงข้อ `node tools/station_case_dump.js <DIR> /tmp/sc.json` · ดูข้อ `kit78/pk_case.py` · ด่าน `kit78/gate_case_stem.py`
+- **ความยาวเคส ≤ 3 บรรทัดมือถือ (~118 ตัวอักษร · ผู้ใช้สั่ง 28 ธ.ค. 2026):** เคสที่โชว์บนเว็บ = `parts/station_short/<slug>.json` ทับช่อง `c` · ดูข้อ `python3 tools/short_dump.py <slug> a-b` · บันทึก `python3 tools/station_short.py <slug> ไฟล์.txt` (บรรทัด `เลข|ข้อความ`) · ยาวตามไฟล์/แล็บได้ → `--long` · ทุกข้อต้องมี ไม่งั้น build หยุด
 - แพตช์ `parts/station_case/<slug>/*.json` → `tools/station_case_build.py` (build_site.py เรียกเอง) → `<dir>/station_case.js` · ใส่จริงหลัง osce2meq ด้วย `tools/station_case.js` → **โจทย์และคำถามบนเว็บ = แพตช์นี้ ไม่ใช่ใน data**
 - วอร์ดที่มีโฟลเดอร์แล้ว: ข้อ MEQ/OSCE ใหม่ที่ไม่มีแพตช์ = build หยุด (ครบแล้ว: Subspe Sx 964 · Ped 195 · OB-GYN MDCU 205 · Med MDCU 296 · Med SI 482 · Gyne SI 225 = ครบทุกวอร์ด 2,367)
 - เคสทีละ Part: เคสข้างบนไม่ขึ้นรายการคำถามล่วงหน้า · `"info":{"2":…}` แก้ข้อมูลใหม่ของ Part ที่บอกคำตอบ · short answer ของแท็บ MEQ โชว์เคส + รูป + คำถามเต็ม (`q.scv`) · `"="` ใช้เคส/คำถามเดิมที่ผ่านกติกาแล้ว (`kit78/case_keep.py`)
