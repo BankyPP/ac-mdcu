@@ -202,6 +202,19 @@ def img(t):
     for k in o:assert os.path.exists(f'img/{k}.jpg'),k
     return o
 ic=[];sc=[]
+# สีด้าย | สีซอง (ผู้ใช้สั่ง 28 ธ.ค. 2026 08:05) — อ่านจากรูปซองในไฟล์ + ฉลาก Ethicon/Medtronic · Covidien 4 ตัวไฟล์ไม่มีรูปซอง หาแหล่งยืนยันสีซองไม่ได้ → บอกตรง ๆ ห้ามเดา · #hex = จุดสีบนการ์ด
+COL={'Ethilon':('Black (ดำ) · Dafilon: blue (น้ำเงิน)','#1b1b1f #1f4fa3','Green (เขียว)','#5fbf7f'),
+'Prolene':('Blue (น้ำเงิน)','#1f6fd0','Blue (ฟ้า)','#58a9e0'),
+'PDS':('Violet (ม่วง)','#5a3fb5','Silver-gray (เทาเงิน)','#9aa0a8'),
+'Vicryl':('Violet (ม่วง) · มีแบบไม่ย้อม (ขาว)','#7a4fc0 #f4f1ea','Violet (ม่วง)','#a78bd8'),
+'Silk':('Black (ดำ)','#1b1b1f','Light blue (ฟ้าอ่อน)','#63b7e6'),
+'Chromic catgut':('Brown (น้ำตาล) เปียกน้ำยา','#7c5a36','Brown / mustard (น้ำตาล หรือเหลืองมัสตาร์ด)','#b98d4a #e3a93a'),
+'Plain catgut':('Yellowish-tan (เหลืองอ่อนอมน้ำตาล)','#d9c08a','Yellow (เหลือง)','#f2dc1e'),
+'Monocryl':('Undyed (ใส) หรือ violet (ม่วง)','#f4f1ea #7a4fc0','Coral (ส้มอมชมพู)','#f0846a'),
+'Maxon':('Green (เขียว) หรือ undyed (ใส)','#2f9d6a #f4f1ea','',''),
+'Polysorb':('Violet (ม่วง) หรือ undyed (ขาว)','#7a4fc0 #f4f1ea','',''),
+'Surgipro':('Blue (น้ำเงิน)','#1f6fd0','',''),
+'Monosof':('Black (ดำ) หรือ undyed (ใส)','#1b1b1f #f4f1ea','','')}
 for l in I.strip().split('\n'):
     a=[x.strip() for x in l.split('|')];assert len(a)==7,l
     c=dict(n=a[0],al=sp(a[1]),k=img(a[2]),g=int(a[3]),u=sp(a[5]))
@@ -212,8 +225,10 @@ for l in I.strip().split('\n'):
 for l in S.strip().split('\n'):
     a=[x.strip() for x in l.split('|')];assert len(a)==8,l
     c=dict(n=a[0],al=sp(a[1]),k=img(a[6]),g=0 if a[6] else 1,u=sp(a[7]),md=a[2],rows=[['Trade',' · '.join([a[0]]+sp(a[1]))],['Generic',a[2]],['ที่มา',a[3]],['Filament',a[4]],['Absorb',a[5]]],ch=' · '.join(a[3:6]))
+    a1,h1,a2,h2=COL.pop(a[0]);c['rows']+=[['สีด้าย',a1,h1.split()],['สีซอง',a2 or 'ไฟล์ไม่มีรูปซอง ยังยืนยันสีไม่ได้',h2.split()]]
     if not c['k']:c['q']=a[0]
     sc.append(c)
+assert not COL,COL
 sc.append(dict(n='Retention suture',al=['Tension suture'],k=img('n:retention'),g=2,u=['Prevent abdominal wound dehiscence (กันแผลหน้าท้องแยก)'],md='Retention suture',rows=[['วัสดุ','ไหม non-absorbable เบอร์ 1 ร้อยท่อรอง'],['เทคนิค','เย็บทะลุทุกชั้น ห่างกัน 10 cm ผูกหลวม ๆ']]))
 assert len({c['n'] for c in ic})==len(ic)
 for c in ic+sc:
@@ -227,8 +242,8 @@ for c in ic+sc:
 assert not XX,XX
 D=[dict(id='ssinst2',title='Instruments: ชื่อ + ใช้ทำอะไร',inst='mdcu',wards=['subspe'],h1=['Instruments','ชื่อ + ใช้ทำอะไร'],sub=f'เครื่องมือและอุปกรณ์ {len(ic)} ชิ้น · รวมจาก 4 ไฟล์ (สรุป Surgical instrument · R04 OSCE + MEQ (2) · R03 Surgical Tools, Suture · R03 Surgical instruments)',
  ask='ชื่ออะไร (ทุกชื่อ) และใช้ทำอะไร?',front='รูป',back='ชื่อ + ใช้',mlabel='จับคู่รูปกับชื่อ',qz=[dict(f='n',ask='ชิ้นนี้ชื่ออะไร?'),dict(f='u',ask='ชิ้นนี้ใช้ทำอะไร?')],qask='',groups=[dict(name=g,short=g) for g in G],cards=ic),
- dict(id='sssuture',title='Suture materials',inst='mdcu',wards=['subspe'],h1=['Suture','คุณสมบัติ + ใช้ทำอะไร'],sub=f'ไหมเย็บ {len(sc)-1} ชนิด + Retention suture · Trade, generic, natural/synthetic, filament, absorb, ใช้ทำอะไร',
- ask='Trade · Generic · Natural/Synthetic · Filament · Absorb · ใช้ทำอะไร?',front='ไหม',back='เฉลย',mlabel='จับคู่ไหมกับชื่อ generic',qz=[dict(f='c',ask='คุณสมบัติของไหมนี้คือข้อใด?'),dict(f='m',ask='ชื่อ generic คือข้อใด?')],qask='',groups=[dict(name=g,short=g) for g in('มีรูปในไฟล์','ชื่อการค้าอื่นในไฟล์','เทคนิค')],cards=sc)]
+ dict(id='sssuture',title='Suture materials',inst='mdcu',wards=['subspe'],h1=['Suture','คุณสมบัติ + ใช้ทำอะไร'],sub=f'ไหมเย็บ {len(sc)-1} ชนิด + Retention suture · Trade, generic, natural/synthetic, filament, absorb, สีด้าย, สีซอง, ใช้ทำอะไร',
+ ask='Trade · Generic · Natural/Synthetic · Filament · Absorb · สีด้าย · สีซอง · ใช้ทำอะไร?',front='ไหม',back='เฉลย',mlabel='จับคู่ไหมกับชื่อ generic',qz=[dict(f='c',ask='คุณสมบัติของไหมนี้คือข้อใด?'),dict(f='m',ask='ชื่อ generic คือข้อใด?')],qask='',groups=[dict(name=g,short=g) for g in('มีรูปในไฟล์','ชื่อการค้าอื่นในไฟล์','เทคนิค')],cards=sc)]
 p='site/flash_data.js';s=open(p,encoding='utf-8').read();M='/* >>> parts/flash/subspe_tools.py */'
 s=s.split(M)[0].rstrip('\n')+'\n'+M+'\nFLASH.push('+',\n'.join(json.dumps(d,ensure_ascii=False) for d in D)+');\n'
 open(p,'w',encoding='utf-8').write(s);print(len(ic),'instruments',len(sc),'sutures','·'.join(f'{g}:{sum(c["g"]==i for c in ic)}' for i,g in enumerate(G)))

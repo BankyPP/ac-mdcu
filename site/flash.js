@@ -127,7 +127,7 @@ const FD_CSS=`
 .fdr .fd-confirm button{border:1px solid var(--line);background:var(--surface);border-radius:8px;padding:3px 10px;font-size:13px}
 .fdr .fd-confirm button.danger{color:var(--bad);border-color:var(--bad)}
 .fdr .fd-foot{font-size:12px;color:var(--muted);border-top:1px solid var(--line);padding-top:12px}
-.fdr .fd-card.rich{min-height:480px}
+.fdr .fd-card.rich{min-height:480px}.fdr .fd-card.rich.sut{min-height:575px}
 .fdr .fd-card.rich .face{padding:42px 18px 36px}
 .fdr .fd-card.rich .back{justify-content:flex-start;align-items:stretch;text-align:left;overflow:auto}
 .fdr .fd-pics{display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:center;max-width:100%}
@@ -146,6 +146,7 @@ const FD_CSS=`
 .fdr .face .stk-badge{position:absolute;bottom:14px;left:16px;font-size:12px;color:var(--muted);font-weight:600}
 .fdr .fd-rw{display:grid;grid-template-columns:auto 1fr;gap:4px 14px;font-size:15.5px;color:var(--ink)}
 .fdr .fd-rw span{color:var(--muted);font-size:13.5px;padding-top:1px}
+.fdr .fd-sw{display:inline-block;width:14px;height:14px;border-radius:50%;border:1px solid rgba(0,0,0,.28);margin-right:5px;vertical-align:-2px}
 .fdr .fd-rw b{font-weight:600;overflow-wrap:anywhere}
 .fdr .fd-tip{font-size:13.5px;color:var(--muted)}
 .fdr .fd-ans{border-top:1px solid var(--line);padding-top:12px}
@@ -202,8 +203,9 @@ function fdPics(c,mh){if(!Array.isArray(c.k))return fdPic(c.k,mh);const L=c.k.fi
   const h=L.length===2?mh*.66:mh*.45;return `<div class="fd-pics">${L.map(k=>{const v=IMGS[k];return fdPic(k,h,L.length>3?122:typeof v!=="string"&&v.w/v.h>2.1?278:124);}).join("")}</div>`;}
 const fdPic1=(c,mh)=>!Array.isArray(c.k)?fdPic(c.k,mh):c.k.some(k=>IMGS[k])?fdPic(c.k.find(k=>IMGS[k]),mh,150):`<span style="font-size:12.5px;line-height:1.35">${esc(c.q||"")}</span>`;
 const fdEnTh=x=>{const m=/^(.*?)( \([^()]*[ก-๙][^()]*\))$/.exec(x);return m?esc(m[1])+`<span class="fd-th">${esc(m[2])}</span>`:esc(x);};
+const fdSw=h=>(h||[]).map(x=>`<i class="fd-sw" style="background:${esc(x)}"></i>`).join("");   /* rows [label, value, [#hex]] = จุดสี (สีด้าย/สีซอง — user 28 Dec 2026 08:05) */
 const fdBack=c=>`<div class="fd-bk"><div><div class="drug">${esc(c.n)}</div>${!c.rows&&(c.al||[]).length?`<div class="fd-al">= ${c.al.map(esc).join(" = ")}</div>`:""}</div>
-  ${c.rows?`<div class="fd-rw">${c.rows.map(([a,b])=>`<span>${esc(a)}</span><b>${esc(b)}</b>`).join("")}</div>`:""}
+  ${c.rows?`<div class="fd-rw">${c.rows.map(([a,b,h])=>`<span>${esc(a)}</span><b>${fdSw(h)}${esc(b)}</b>`).join("")}</div>`:""}
   <div><div class="fd-lb">Use (ใช้ทำอะไร)</div><ul>${(c.u||[]).map(x=>`<li>${fdEnTh(x)}</li>`).join("")}</ul>${(c.x||[]).length?`<div class="fd-also"><b>Also:</b> ${c.x.map(fdEnTh).join(" · ")}</div>`:""}</div>${c.t?`<div class="fd-tip">จุดสังเกต: ${esc(c.t)}</div>`:""}</div>`;
 let FD=null;
 /* topic picker: always shown first, even with only one deck (standing rule, every site) */
@@ -254,7 +256,7 @@ function fdAll(decks){
   const row=(D,c,i)=>{const L=fdKs(c),mw=innerWidth>=740?168:94,mh=(innerWidth>=740?[0,130,96,80]:[0,120,92,74])[L.length]||74,R=c.rows||[],gen=c.ch&&R.find(x=>x[0]==="Generic");
     return `<div class="fd-tr">${L.length?`<button class="l" type="button" data-z="${esc(D.id)}:${i}" aria-label="ขยายรูป ${esc(c.n)}">${L.map(k=>fdPic(k,mh,mw).replace("<img ",'<img loading="lazy" ')).join("")}</button>`:`<div class="l"><span class="q">${c.q&&c.q!==c.n?esc(c.q):"ไม่มีรูปในไฟล์"}</span></div>`}
       <div class="r"><div><div class="fd-nm"><b>${esc(c.n)}</b>${badge(stOf[D.id][i])}</div>${(c.al||[]).length?`<div class="fd-al">= ${c.al.map(esc).join(" = ")}</div>`:""}
-        ${gen?`<div class="fd-kv">Generic: <b>${esc(gen[1])}</b></div><div class="fd-props" style="margin-top:6px">${c.ch.split(" · ").map(x=>`<span class="${tone(x)}">${esc(x)}</span>`).join("")}</div>`:R.map(x=>`<div class="fd-kv">${esc(x[0])}: <b>${esc(x[1])}</b></div>`).join("")}</div>
+        ${gen?`<div class="fd-kv">Generic: <b>${esc(gen[1])}</b></div><div class="fd-props" style="margin-top:6px">${c.ch.split(" · ").map(x=>`<span class="${tone(x)}">${esc(x)}</span>`).join("")}</div>${R.filter(x=>x[2]).map(x=>`<div class="fd-kv" style="margin-top:4px">${esc(x[0])}: ${fdSw(x[2])}<b>${esc(x[1])}</b></div>`).join("")}`:R.map(x=>`<div class="fd-kv">${esc(x[0])}: <b>${esc(x[1])}</b></div>`).join("")}</div>
       ${(c.u||[]).length?`<div><ul>${(c.u||[]).map(x=>`<li>${fdEnTh(x)}</li>`).join("")}</ul>${(c.x||[]).length?`<div class="fd-also" style="margin-top:5px"><b>Also:</b> ${c.x.map(fdEnTh).join(" · ")}</div>`:""}${c.t?`<div class="fd-tip" style="font-size:13px;margin-top:5px">จุดสังเกต: ${esc(c.t)}</div>`:""}</div>`:""}</div></div>`;};
   function chips(){document.querySelectorAll("#faTabs [data-v]").forEach(b=>b.setAttribute("aria-selected",b.dataset.v===V.deck));
     $("faF").innerHTML=shown().map(D=>D.groups.map((g,i)=>{const id=D.id+":"+i,n=D.cards.filter(c=>c.g===i).length;return `<button type="button" class="fd-chip" data-g="${esc(id)}" style="--c:var(--g${i%6})" aria-pressed="${!V.off.has(id)}"><span class="dot"></span>${!V.deck&&D.id==="sssuture"?"Suture · ":""}${esc(g.short)} <span class="n">${n}</span></button>`;}).join("")).join("");
@@ -326,7 +328,7 @@ function rFlash(){
     if(F.cur===null)return renderDone(st);
     const i=F.cur,c=C[i];
     st.innerHTML=`${prog("ใบที่")}
-      <div class="fd-card ${RICH?"rich":""} ${F.flipped?"flipped":""}" id="fdCard" role="button" tabindex="0" aria-label="พลิกการ์ด">
+      <div class="fd-card ${RICH?"rich":""}${D.cards.some(x=>x.ch)?" sut":""} ${F.flipped?"flipped":""}" id="fdCard" role="button" tabindex="0" aria-label="พลิกการ์ด">
         <div class="face front" style="--c:${gcol(c.g)}"><span class="fd-tag">${esc(D.groups[c.g].short)}</span><span class="side">${esc(D.front)}</span>
           ${fdPics(c,RICH?270:250)}<div class="fd-ask">${esc(D.ask)}</div>
           ${K(i)?`<span class="known-badge">✓ ${NEED>1?`จำได้แล้ว · ถูกติดกัน ${S.st[i]} ครั้ง`:"เคยจำได้"}</span>`:NEED>1&&S.st[i]!==undefined?`<span class="stk-badge">${S.st[i]?`ถูกติดกัน ${S.st[i]}/${NEED}`:"ล่าสุดผิด"}</span>`:""}<span class="fd-hint">แตะเพื่อพลิก</span></div>
