@@ -27,6 +27,7 @@ if __name__=='__main__':
     for f in sys.argv[2:]:
         for l in open(f,encoding='utf-8'):
             if '|' not in l:continue
-            i,t=l.rstrip('\n').split('|',1);D[K[int(i)][0]]=t.strip();n+=1
+            i,t=l.rstrip('\n').split('|',1);k,c=K[int(i)];t=t.strip()
+            t=c if t=='=' else t.replace('{T}','<br>'+''.join(re.findall(r'<table.*?</table>',c,re.S)));D[k]=t;n+=1   # '=' คงเคสเดิม (ไฟล์เขียนเรื่องยาวเอง) · {T} = ตารางเดิม
     os.makedirs(f'{R}/parts/station_short',exist_ok=True);json.dump(D,open(f'{R}/parts/station_short/{s}.json','w',encoding='utf-8'),ensure_ascii=False,indent=0)
     miss=[i for i,(k,_) in enumerate(K) if k not in D];print(s,'เขียน',n,'รวม',len(D),'/',len(K),'ยังไม่มี',miss)
