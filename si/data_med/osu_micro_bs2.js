@@ -11,7 +11,7 @@ const S=(...subs)=>[{subs}];
 QB.push(
 
 U({id:"bs026",num:"26",pg:38,title:"Three red cells after naphthalene exposure — identify A, B and C",img:"ubs_g6cu",
-  stem:`A 6-year-old boy with known G6PD deficiency became jaundiced after playing with mothballs. Three red cells from his smear are shown (A, B, C).`,
+  stem:`A 6-year-old boy with G6PD deficiency became jaundiced after playing with mothballs. Three red cells (A, B, C) are shown.`,
   interp:"ระบุเซลล์จาก oxidative hemolysis และอธิบายกลไก",
   summary:["Ghost cell = intravascular hemolysis รุนแรง Hb รั่วหมด","Bite cell = macrophage ในม้ามตัด Heinz body ออก","Blister cell = Hb ถอยไปข้างหนึ่ง เหลือถุง membrane ว่าง"],
   parts:S(
@@ -27,7 +27,7 @@ U({id:"bs026",num:"26",pg:38,title:"Three red cells after naphthalene exposure �
   )}),
 
 U({id:"bs027",num:"27",pg:39,title:"Fever, confusion and bruising in a young woman — blood smear",img:"ubs_maha",
-  stem:`A 32-year-old woman has fever, intermittent confusion and bruises for 4 days. Hb 7.9 g/dL, reticulocytes 9%, WBC 9,400/µL, platelets 16,000/µL, LDH 1,350 U/L, creatinine 1.6 mg/dL. PT and aPTT normal. Her blood smear is shown.`,
+  stem:`A 32-year-old woman has fever, confusion and bruises for 4 days. Hb 7.9, platelets 16,000, normal PT and aPTT. Smear shown.`,
   interp:"PBS ของ MAHA + clinical ของ TTP + การรักษาเร่งด่วน",
   summary:["MAHA + thrombocytopenia, PT/aPTT ปกติ → TMA (TTP/HUS)","PLASMIC score ≥ 6 = high risk; ADAMTS13 < 10% ยืนยัน","รักษา: plasma exchange ทุกวัน + corticosteroid + rituximab ± caplacizumab (ISTH 2020); ไม่ให้เกล็ดเลือดถ้าไม่มีเลือดออกรุนแรง"],
   parts:S(
@@ -43,7 +43,7 @@ U({id:"bs027",num:"27",pg:39,title:"Fever, confusion and bruising in a young wom
   )}),
 
 U({id:"bs028",num:"28",pg:39,title:"Septic shock with oozing from line sites — blood smear",img:"ubs_maha",
-  stem:`A 58-year-old man with biliary sepsis is in septic shock. Blood is oozing from IV sites. Platelets 38,000/µL, PT 24 s (control 12), aPTT 58 s, fibrinogen 90 mg/dL, D-dimer 18 µg/mL. His blood smear is shown.`,
+  stem:`A 58-year-old man with biliary sepsis oozes from IV sites. Platelets 38,000, PT 24 s, aPTT 58 s, fibrinogen 90. Smear shown.`,
   interp:"บอกความผิดปกติ + แยก DIC กับ TTP + การรักษา DIC",
   summary:["DIC: MAHA + thrombocytopenia + PT/aPTT ยาว + fibrinogen ต่ำ + D-dimer สูง (ISTH score ≥ 5 = overt)","TTP: coagulation ปกติ","รักษาสาเหตุ; ให้ plt ถ้า < 50k และเลือดออก, FFP ถ้า PT/aPTT ยาว, cryo ถ้า fibrinogen < 150 mg/dL"],
   parts:S(
@@ -59,7 +59,7 @@ U({id:"bs028",num:"28",pg:39,title:"Septic shock with oozing from line sites —
   )}),
 
 U({id:"bs029",num:"29",pg:39,title:"Third-trimester pregnancy with headache and right upper quadrant pain — blood smear",img:"ubs_maha",
-  stem:`A 29-year-old woman at 35 weeks of gestation has headache and epigastric/right upper quadrant pain. BP 168/112 mmHg, urine protein 3+. Hb 9.8 g/dL, platelets 62,000/µL, AST 310 U/L, ALT 260 U/L, LDH 980 U/L. Her blood smear is shown.`,
+  stem:`A 29-year-old woman, 35 weeks pregnant, has RUQ pain. BP 168/112. Platelets 62,000, AST 310, LDH 980. Smear shown.`,
   interp:"MAHA ในหญิงตั้งครรภ์ไตรมาสสาม → HELLP syndrome และการจัดการ",
   summary:["HELLP = Hemolysis (schistocyte, LDH ↑) + Elevated Liver enzymes + Low Platelets","รักษา: MgSO4 ป้องกันชัก, ลด BP, คลอดเมื่อ ≥ 34 สัปดาห์ (stabilize ก่อน)","ddx: TTP, AFLP, HUS"],
   parts:S(
@@ -75,7 +75,7 @@ U({id:"bs029",num:"29",pg:39,title:"Third-trimester pregnancy with headache and 
   )}),
 
 U({id:"bs030",num:"30",pg:40,title:"How many fragmented cells are significant? — enlarged field",img:"ubs_mahacu",
-  stem:`A 41-year-old woman with sudden thrombocytopenia (platelets 22,000/µL) has the oil-immersion field shown (enlarged). You must report the red cell morphology to the clinician.`,
+  stem:`A 41-year-old woman has sudden thrombocytopenia (platelets 22,000). Report her red cell morphology from the field shown.`,
   interp:"รู้เกณฑ์รายงาน schistocyte (ICSH 2015) และความสำคัญเชิงวินิจฉัย",
   summary:["ICSH 2015: schistocyte < 1% = few, 1–2% = moderate, > 2% = many","Diagnostic threshold ของ MAHA: ≥ 1% ของ RBC (> 2 ตัว/oil field)","นับเฉพาะ helmet, triangle, keratocyte, microspherocyte ที่มี fragment ร่วม"],
   parts:S(
@@ -91,7 +91,7 @@ U({id:"bs030",num:"30",pg:40,title:"How many fragmented cells are significant? �
   )}),
 
 U({id:"bs031",num:"31",pg:41,title:"High fever settling on day 5 with abdominal pain — blood smear",img:"ubs_reactl",
-  stem:`A 21-year-old woman from Bangkok had high fever, headache and myalgia. On day 5 her fever has subsided but she has abdominal pain, vomiting and cold hands. Hct 49% (day 2: 40%), WBC 2,600/µL, platelets 38,000/µL. Her blood smear is shown.`,
+  stem:`A 21-year-old woman, fever gone on day 5, has abdominal pain and cold hands. Hct 40 → 49%, platelets 38,000. Smear shown.`,
   interp:"PBS ของ dengue (atypical lymph) + ระยะวิกฤต + การให้สารน้ำ (ไม่ซ้ำแนวข้อสอบเก่าที่ถามแค่ dx)",
   summary:["Dengue: leukopenia + atypical lymphocyte ≥ 15–20% + thrombocytopenia","Critical phase 24–48 ชม. รอบ defervescence: plasma leakage (Hct ↑ ≥ 20%)","Warning signs → isotonic crystalloid ตาม Hct/vital signs; หลีกเลี่ยง NSAID/IM injection"],
   parts:S(
@@ -107,7 +107,7 @@ U({id:"bs031",num:"31",pg:41,title:"High fever settling on day 5 with abdominal 
   )}),
 
 U({id:"bs032",num:"32",pg:41,title:"University student with sore throat and swollen neck glands — blood smear",img:"ubs_reactl",
-  stem:`A 19-year-old man has had fever and sore throat for 1 week with tender posterior cervical lymph nodes and a palpable spleen. Exudative tonsils. WBC 13,800/µL (lymphocytes 62%), ALT 140 U/L. His blood smear is shown.`,
+  stem:`A 19-year-old man has had fever and sore throat for 1 week, with neck nodes and a palpable spleen. Lymphocytes 62%. Smear shown.`,
   interp:"reactive lymphocytosis จาก infectious mononucleosis + ตรวจ + คำแนะนำ",
   summary:["IM: lymphocytosis + atypical lymph > 10%, LN posterior cervical, ม้ามโต, transaminase ↑","ตรวจ heterophile (Monospot; ลบเท็จช่วงแรก) หรือ EBV VCA IgM","ห้ามใช้ amoxicillin (ผื่น), งดกีฬาปะทะ ≥ 3–4 สัปดาห์ (ม้ามแตก)"],
   parts:S(
@@ -136,7 +136,7 @@ U({id:"bs033",num:"33",pg:43,title:"Four mononuclear cells — identify A to D",
   )}),
 
 U({id:"bs034",num:"34",pg:45,title:"Fever, gum bleeding and a very high white count — blood smear",img:"ubs_aml",
-  stem:`A 55-year-old man has had fever, fatigue and gum bleeding for 3 weeks. Hb 7.0 g/dL, WBC 82,000/µL, platelets 24,000/µL. His blood smear is shown.`,
+  stem:`A 55-year-old man has had fever and gum bleeding for 3 weeks. Hb 7.0, WBC 82,000, platelets 24,000. Smear shown.`,
   interp:"PBS ของ AML (มี Auer rod) + ส่งตรวจครบชุด",
   summary:["AML: myeloblast เด่น ± Auer rod (pathognomonic ของ myeloid)","WHO 2022/ICC: blast ≥ 20% (ยกเว้นบาง defining genetic abnormalities)","Work-up: BM + flow + cytogenetics + molecular (FLT3, NPM1, CEBPA, IDH1/2, TP53), DIC & TLS labs"],
   parts:S(
@@ -152,7 +152,7 @@ U({id:"bs034",num:"34",pg:45,title:"Fever, gum bleeding and a very high white co
   )}),
 
 U({id:"bs035",num:"35",pg:45,title:"New leukemia with breathlessness and confusion — blood smear",img:"ubs_aml",
-  stem:`A 60-year-old woman with newly diagnosed acute myeloid leukemia has WBC 168,000/µL. She becomes breathless (SpO₂ 88%) and confused. CXR shows bilateral interstitial infiltrates. Her blood smear is shown.`,
+  stem:`A 60-year-old woman with new AML (WBC 168,000) is breathless and confused. SpO₂ 88%, bilateral infiltrates. Smear shown.`,
   interp:"บอกความผิดปกติสั้น ๆ + leukostasis + การรักษาฉุกเฉิน",
   summary:["Hyperleukocytosis (> 100k) + อาการปอด/สมอง = leukostasis = emergency","ลด blast ทันที: induction/hydroxyurea ± leukapheresis; ป้องกัน TLS","หลีกเลี่ยง PRC transfusion ที่ไม่จำเป็น (เพิ่ม viscosity); เกล็ดเลือดให้ได้"],
   parts:S(
@@ -168,7 +168,7 @@ U({id:"bs035",num:"35",pg:45,title:"New leukemia with breathlessness and confusi
   )}),
 
 U({id:"bs036",num:"36",pg:46,title:"Bleeding gums, bruises and very low fibrinogen — blood smear",img:"ubs_apl",
-  stem:`A 34-year-old woman has gum bleeding and large bruises for 5 days. Hb 8.1 g/dL, WBC 3,800/µL, platelets 21,000/µL, PT 19 s, aPTT 41 s, fibrinogen 85 mg/dL, D-dimer &gt; 20 µg/mL. Her blood smear is shown.`,
+  stem:`A 34-year-old woman has bled from her gums for 5 days. WBC 3,800, platelets 21,000, PT 19 s, fibrinogen 85. Smear shown.`,
   interp:"PBS ของ APL (faggot cell) + medical emergency → ATRA ทันที",
   summary:["APL: abnormal promyelocyte granule หยาบแน่น, nucleus bilobed/reniform, faggot cell (Auer rod เป็นมัด)","t(15;17) PML::RARA; CD34−, HLA-DR−","ให้ ATRA ทันทีที่สงสัย + cryo/FFP/plt (fibrinogen > 150 mg/dL, plt > 30–50k) — ATRA + ATO ใน low/intermediate risk"],
   parts:S(
@@ -184,7 +184,7 @@ U({id:"bs036",num:"36",pg:46,title:"Bleeding gums, bruises and very low fibrinog
   )}),
 
 U({id:"bs037",num:"37",pg:47,title:"Breathless and gaining weight on day 6 of leukemia treatment — blood smear at diagnosis",img:"ubs_apl",
-  stem:`A 28-year-old man is on day 6 of ATRA plus arsenic trioxide. He develops fever, dyspnea, a 4-kg weight gain, pleural effusions and rising creatinine. The smear at diagnosis is shown.`,
+  stem:`A 28-year-old man on day 6 of ATRA plus arsenic has fever, dyspnea, 4-kg weight gain and effusions. Smear at diagnosis shown.`,
   interp:"รู้จักเซลล์ใน APL และภาวะแทรกซ้อน differentiation syndrome",
   summary:["Differentiation syndrome: ไข้, หอบ, น้ำหนักขึ้น, effusion, hypotension, AKI ช่วง 1–3 สัปดาห์แรก","รักษา: dexamethasone 10 mg IV q12h; หยุด ATRA/ATO ชั่วคราวถ้ารุนแรง","อาจให้ prednisolone ป้องกันใน WBC สูง"],
   parts:S(
@@ -200,7 +200,7 @@ U({id:"bs037",num:"37",pg:47,title:"Breathless and gaining weight on day 6 of le
   )}),
 
 U({id:"bs038",num:"38",pg:48,title:"Teenager with bone pain, fever and a mediastinal shadow — blood smear",img:"ubs_all",
-  stem:`An 18-year-old man has bone pain, fever and fatigue for 2 weeks. Hb 7.6 g/dL, WBC 46,000/µL, platelets 30,000/µL, LDH 1,100 U/L. Chest X-ray shows a widened mediastinum. His blood smear is shown.`,
+  stem:`An 18-year-old man has bone pain and fever for 2 weeks. WBC 46,000, platelets 30,000, wide mediastinum on film. Smear shown.`,
   interp:"PBS ของ ALL + immunophenotype + หลักการรักษาที่ต้องรู้",
   summary:["ALL: lymphoblast ขนาดเล็ก-กลาง N:C สูงมาก cytoplasm น้อยไม่มี granule ไม่มี Auer rod","Mediastinal mass ชวน T-ALL (cCD3, CD7) · B-ALL: CD19, CD10, CD22, CD79a, TdT","ต้องมี CNS prophylaxis (intrathecal) และป้องกัน TLS"],
   parts:S(
@@ -232,7 +232,7 @@ U({id:"bs039",num:"39",pg:49,title:"Three types of lymphoblasts — identify A, 
   )}),
 
 U({id:"bs040",num:"40",pg:48,title:"Adult leukemia with a fusion gene found on PCR — blood smear",img:"ubs_all",
-  stem:`A 46-year-old man has the blood smear shown. Flow cytometry: CD19+, CD10+, CD22+, TdT+, CD34+. RT-PCR detects the BCR::ABL1 (p190) transcript.`,
+  stem:`A 46-year-old man’s smear is shown. CD19+, CD10+, CD22+, TdT+, CD34+; BCR::ABL1 (p190) transcript detected.`,
   interp:"รู้จัก Ph-positive B-ALL ในผู้ใหญ่และหลักการรักษา",
   summary:["Ph+ ALL พบ ~25–30% ของ ALL ผู้ใหญ่ (p190 เด่น)","รักษา: TKI (imatinib/dasatinib/ponatinib) + steroid/chemo ± blinatumomab → allo-HSCT ใน CR1 ตามความเสี่ยง","ติดตาม BCR::ABL1 MRD"],
   parts:S(
@@ -248,7 +248,7 @@ U({id:"bs040",num:"40",pg:48,title:"Adult leukemia with a fusion gene found on P
   )}),
 
 U({id:"bs041",num:"41",pg:50,title:"Left upper quadrant fullness and a white count of 180,000 — blood smear",img:"ubs_cml",
-  stem:`A 45-year-old man has early satiety and left upper quadrant fullness for 2 months. The spleen is 12 cm below the costal margin. Hb 10.5 g/dL, WBC 180,000/µL, platelets 620,000/µL. His blood smear is shown.`,
+  stem:`A 45-year-old man has early satiety for 2 months. Spleen 12 cm, WBC 180,000, platelets 620,000. Smear shown.`,
   interp:"PBS ของ CML chronic phase + ยืนยัน + การรักษา",
   summary:["CML: granulocyte ทุกระยะ (myelocyte bulge), basophilia, eosinophilia, blast < 10%, thrombocytosis","ยืนยัน BCR::ABL1 (FISH/RT-PCR) / Ph chromosome","Imatinib (หรือ 2nd-gen TKI); ติดตาม BCR::ABL1 IS ทุก 3 เดือน (MMR ≤ 0.1% ใน 12 เดือน)"],
   parts:S(
@@ -264,7 +264,7 @@ U({id:"bs041",num:"41",pg:50,title:"Left upper quadrant fullness and a white cou
   )}),
 
 U({id:"bs042",num:"42",pg:50,title:"Very high white count — leukemia or infection? — blood smear",img:"ubs_cml",
-  stem:`A 52-year-old woman's WBC is 95,000/µL on a routine check. She has no fever. Her blood smear is shown. The intern says it could be a 'leukemoid reaction'.`,
+  stem:`A 52-year-old woman without fever has WBC 95,000. The intern suggests a ‘leukemoid reaction’. Smear shown.`,
   interp:"แยก CML จาก leukemoid reaction",
   summary:["CML: basophilia, eosinophilia, myelocyte > metamyelocyte (bulge), LAP score ต่ำ, ม้ามโต, BCR::ABL1+","Leukemoid: มีการติดเชื้อ/อักเสบ, toxic granulation/Döhle, ไม่มี basophilia, LAP สูง","WBC > 50,000 ที่ไม่มีสาเหตุ → ตรวจ BCR::ABL1"],
   parts:S(
@@ -280,7 +280,7 @@ U({id:"bs042",num:"42",pg:50,title:"Very high white count — leukemia or infect
   )}),
 
 U({id:"bs043",num:"43",pg:52,title:"Elderly man with painless neck lumps and lymphocytosis — blood smear",img:"ubs_cll",
-  stem:`A 68-year-old man has painless cervical and axillary lymphadenopathy for 6 months. Hb 12.6 g/dL, WBC 58,000/µL (lymphocytes 88%), platelets 168,000/µL. His blood smear is shown.`,
+  stem:`A 68-year-old man has had painless nodes for 6 months. Hb 12.6, WBC 58,000 (lymphocytes 88%). Smear shown.`,
   interp:"PBS ของ CLL + immunophenotype + ภาวะแทรกซ้อน",
   summary:["CLL: small mature lymphocytes chromatin เป็นก้อน (soccer ball), smudge cells","iwCLL: clonal B lymphocytes ≥ 5,000/µL ≥ 3 เดือน; flow CD5+ CD19+ CD23+ CD200+ CD20/sIg dim (Matutes score ≥ 4)","ภาวะแทรกซ้อน: AIHA, ITP, hypogammaglobulinemia/ติดเชื้อ, Richter transformation"],
   parts:S(
@@ -296,7 +296,7 @@ U({id:"bs043",num:"43",pg:52,title:"Elderly man with painless neck lumps and lym
   )}),
 
 U({id:"bs044",num:"44",pg:52,title:"Lymphocytosis found at a health check — when to treat? — blood smear",img:"ubs_cll",
-  stem:`A 72-year-old woman has lymphocytes 32,000/µL at a health check. Flow cytometry confirms CLL. She has 2 small cervical nodes, no splenomegaly, Hb 13.1 g/dL, platelets 190,000/µL and no symptoms. Her smear is shown.`,
+  stem:`A 72-year-old woman with CLL, no symptoms, has 2 small cervical nodes, no splenomegaly, Hb 13.1, platelets 190,000. Smear shown.`,
   interp:"รู้ staging (Rai/Binet) และข้อบ่งชี้การรักษาตาม iwCLL",
   summary:["Rai 0–IV / Binet A–C · ระยะต้นไม่มีอาการ → watch & wait","ข้อบ่งชี้รักษา (iwCLL 2018): marrow failure (Hb < 10, plt < 100k), ม้ามโต ≥ 6 ซม./ก้อนน้ำเหลือง ≥ 10 ซม. หรือโตเร็ว, LDT < 6 เดือน, autoimmune cytopenia ดื้อ steroid, B symptoms","MBL = clonal B < 5,000/µL ไม่มี LAD/cytopenia"],
   parts:S(
@@ -312,7 +312,7 @@ U({id:"bs044",num:"44",pg:52,title:"Lymphocytosis found at a health check — wh
   )}),
 
 U({id:"bs045",num:"45",pg:53,title:"Back pain, weight loss and immature blood cells — blood smear",img:"ubs_myelo",
-  stem:`A 54-year-old woman treated for breast cancer 4 years ago now has back pain and weight loss. Hb 8.6 g/dL, WBC 11,200/µL, platelets 88,000/µL, ALP 640 U/L. Her blood smear is shown.`,
+  stem:`A 54-year-old woman, treated for breast cancer 4 years ago, has back pain. Hb 8.6, platelets 88,000, ALP 640. Smear shown.`,
   interp:"PBS แบบ leukoerythroblastic → myelophthisis จากมะเร็งแพร่กระจายสู่ไขกระดูก",
   summary:["Leukoerythroblastic = NRBC + immature granulocyte + teardrop cells","สาเหตุ: มะเร็งแพร่ (เต้านม ต่อมลูกหมาก ปอด), myelofibrosis, TB/เชื้อรา, lymphoma","BM aspiration มัก dry tap → ต้องทำ trephine biopsy"],
   parts:S(
@@ -328,7 +328,7 @@ U({id:"bs045",num:"45",pg:53,title:"Back pain, weight loss and immature blood ce
   )}),
 
 U({id:"bs046",num:"46",pg:53,title:"Massive spleen and a dry tap — blood smear",img:"ubs_myelo",
-  stem:`A 66-year-old man has fatigue, night sweats and a spleen 18 cm below the costal margin. Hb 8.9 g/dL, WBC 14,500/µL, platelets 140,000/µL. Bone marrow aspiration was a 'dry tap'. His blood smear is shown.`,
+  stem:`A 66-year-old man has night sweats and an 18-cm spleen. Hb 8.9, WBC 14,500. Marrow was a ‘dry tap’. Smear shown.`,
   interp:"leukoerythroblastic + ม้ามโตมาก + dry tap → primary myelofibrosis",
   summary:["Teardrop cell เกิดจาก RBC บีบผ่าน fibrotic marrow และ extramedullary hematopoiesis","PMF driver: JAK2 V617F (~55%), CALR (~25%), MPL (~5%)","รักษาตาม DIPSS-plus: ruxolitinib ลดม้าม/อาการ, allo-HSCT ในความเสี่ยงสูง"],
   parts:S(
@@ -344,7 +344,7 @@ U({id:"bs046",num:"46",pg:53,title:"Massive spleen and a dry tap — blood smear
   )}),
 
 U({id:"bs047",num:"47",pg:54,title:"Back pain, constipation and renal impairment in an older man — blood smear",img:"ubs_mm",
-  stem:`A 66-year-old man has back pain for 3 months, constipation and thirst. Hb 8.8 g/dL, creatinine 2.4 mg/dL, calcium 12.1 mg/dL, total protein 10.2 g/dL, albumin 3.0 g/dL. His blood smear is shown.`,
+  stem:`A 66-year-old man has had back pain for 3 months. Hb 8.8, Cr 2.4, Ca 12.1, protein 10.2, albumin 3.0. Smear shown.`,
   interp:"PBS: rouleaux + circulating plasma cell → multiple myeloma + work-up ตาม IMWG",
   summary:["Rouleaux = RBC เรียงเป็นตั้งเหรียญ จาก paraprotein ลด zeta potential (พื้นหลังอาจออกฟ้า)","IMWG: BM clonal PC ≥ 10% + CRAB หรือ SLiM","Work-up: SPEP + IFE, serum FLC, UPEP/IFE, BM, low-dose whole-body CT, β2M/LDH (R-ISS)"],
   parts:S(
@@ -360,7 +360,7 @@ U({id:"bs047",num:"47",pg:54,title:"Back pain, constipation and renal impairment
   )}),
 
 U({id:"bs048",num:"48",pg:54,title:"Very high ESR in a woman with chronic liver disease — blood smear",img:"ubs_mm",
-  stem:`A 50-year-old woman with chronic hepatitis B and cirrhosis has ESR 118 mm/h and globulin 6.0 g/dL. Calcium and creatinine are normal. Her blood smear is shown.`,
+  stem:`A 50-year-old woman with hepatitis B cirrhosis has ESR 118 and globulin 6.0; normal Ca and Cr. Smear shown.`,
   interp:"แยก rouleaux จาก agglutination และ ddx ของ rouleaux (ไม่จำเพาะต่อ myeloma)",
   summary:["Rouleaux = เรียงเป็นแถวเส้นตรง (linear) · agglutination = กองก้อนไม่เป็นระเบียบ","Rouleaux เกิดจาก fibrinogen/globulin สูง — polyclonal (cirrhosis, infection, autoimmune) หรือ monoclonal (MM, Waldenström)","SPEP แยก polyclonal (broad-based) จาก M-spike"],
   parts:S(
@@ -376,7 +376,7 @@ U({id:"bs048",num:"48",pg:54,title:"Very high ESR in a woman with chronic liver 
   )}),
 
 U({id:"bs049",num:"49",pg:55,title:"Myeloma-like illness with plasma cells in the blood — blood smear",img:"ubs_pcl",
-  stem:`A 58-year-old man has bone pain, hypercalcemia and renal impairment. WBC 16,800/µL; the automated differential flags 'atypical lymphocytes'. His blood smear is shown.`,
+  stem:`A 58-year-old man has bone pain, hypercalcemia and renal impairment. WBC 16,800, ‘atypical lymphocytes’ flagged. Smear shown.`,
   interp:"จำ plasma cell ใน PB และเกณฑ์ plasma cell leukemia (IMWG 2021)",
   summary:["Plasma cell: nucleus เยื้องศูนย์ chromatin หยาบแบบหน้าปัดนาฬิกา cytoplasm น้ำเงินเข้มมี perinuclear hof","Primary PCL (IMWG 2021): circulating plasma cells ≥ 5% ใน PB smear (เดิม ≥ 20% หรือ > 2,000/µL)","พยากรณ์โรคแย่ → induction เข้มข้น (เช่น VRd) + ASCT"],
   parts:S(
@@ -392,7 +392,7 @@ U({id:"bs049",num:"49",pg:55,title:"Myeloma-like illness with plasma cells in th
   )}),
 
 U({id:"bs050",num:"50",pg:56,title:"Pregnant woman with a low platelet count — blood smear",img:"ubs_itp",
-  stem:`A 30-year-old woman at 28 weeks of gestation has gum bleeding and petechiae. BP 118/72 mmHg, no proteinuria. Hb 11.4 g/dL, WBC 8,900/µL, platelets 18,000/µL. LFT and coagulation are normal. Her blood smear is shown.`,
+  stem:`A 30-year-old woman, 28 weeks pregnant, has petechiae. BP 118/72, platelets 18,000, normal LFT and coagulation. Smear shown.`,
   interp:"PBS ของ isolated thrombocytopenia ในหญิงตั้งครรภ์ → ITP และการดูแลก่อนคลอด",
   summary:["Gestational thrombocytopenia: plt มัก > 70,000, ไตรมาสสาม, ไม่มีเลือดออก","ITP ในครรภ์: รักษาเมื่อมีเลือดออก/plt < 20–30k หรือใกล้คลอด → prednisolone ขนาดต่ำ หรือ IVIG","เป้าหมาย plt ≥ 50k คลอดทางช่องคลอด/ผ่าตัด, ≥ 70–80k สำหรับ neuraxial anesthesia"],
   parts:S(

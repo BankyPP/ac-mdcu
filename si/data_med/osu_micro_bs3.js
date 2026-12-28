@@ -11,7 +11,7 @@ const S=(...subs)=>[{subs}];
 QB.push(
 
 U({id:"bs051",num:"51",pg:56,title:"Petechiae in a man with chronic hepatitis C — blood smear",img:"ubs_itp",
-  stem:`A 45-year-old man with untreated chronic hepatitis C (no cirrhosis, spleen not palpable) has petechiae for 2 weeks. Hb 14.2 g/dL, WBC 6,800/µL, platelets 21,000/µL. His blood smear is shown.`,
+  stem:`A 45-year-old man with hepatitis C, no cirrhosis, has had petechiae for 2 weeks. Hb 14.2, platelets 21,000. Smear shown.`,
   interp:"isolated thrombocytopenia + ประมาณเกล็ดเลือดจากสเมียร์ + secondary ITP จาก HCV",
   summary:["ประมาณ plt: นับเฉลี่ยต่อ oil field × 15,000–20,000 (SI key: < 5/OF = ต่ำ, > 25/OF = สูง)","ต้องดูหา platelet clump ก่อนสรุปว่าต่ำจริง","Secondary ITP จาก HCV: รักษา HCV ด้วย DAA; ถ้าเลือดออก/plt ต่ำมาก ให้ IVIG ก่อน (steroid ระวัง viral load)"],
   parts:S(
@@ -27,7 +27,7 @@ U({id:"bs051",num:"51",pg:56,title:"Petechiae in a man with chronic hepatitis C 
   )}),
 
 U({id:"bs052",num:"52",pg:57,title:"Toddler with easy bruising and a normal platelet count — blood smear",img:"ubs_apde",
-  stem:`A 2-year-old boy from Khon Kaen has bruises on the shins and trunk for 2 weeks. He is otherwise well. Hb 11.0 g/dL, WBC 14,500/µL (eosinophils 32%), platelets 285,000/µL. PT and aPTT are normal. His blood smear is shown.`,
+  stem:`A well 2-year-old boy has had bruises for 2 weeks. Hb 11.0, eosinophils 32%, platelets 285,000, normal PT and aPTT. Smear shown.`,
   interp:"ลักษณะของ APDE ในเด็กไทย: eosinophilia + pale platelets + plt count ปกติ",
   summary:["APDE: เด็กเล็ก (มัก < 2–3 ปี) ในไทย, จ้ำเลือด, eosinophilia มาก, plt count ปกติ แต่เกล็ดซีดเทา (ขาด α/dense granule) → platelet aggregation บกพร่อง","มักหายเอง; ตรวจอุจจาระหาพยาธิ (พบร่วมบ่อย)","แยก ITP (plt ต่ำ), hemophilia (aPTT ยาว), child abuse"],
   parts:S(
@@ -43,7 +43,7 @@ U({id:"bs052",num:"52",pg:57,title:"Toddler with easy bruising and a normal plat
   )}),
 
 U({id:"bs053",num:"53",pg:13,title:"Three smears with abnormal-looking cells — artifact or disease?",img:"ubs_artif",
-  stem:`A junior lab assistant made three blood smears (A, B, C) from healthy volunteers; each was reported as 'abnormal'. Look at the pictures.`,
+  stem:`Three smears (A, B, C) from healthy volunteers, made by a junior assistant, were each reported as ‘abnormal’.`,
   interp:"รู้จัก artifact ที่พบบ่อยในสเมียร์และวิธีแก้",
   summary:["Crenated cell (echinocyte artifact): แห้งช้า, EDTA เก่า > 2–3 ชม. — ถ้าทุก field เหมือนกันมักเป็น artifact","Water artifact: refractile moth-eaten จากความชื้น/น้ำใน methanol","Stain precipitate: เม็ดดำ-น้ำเงินอยู่คนละระนาบโฟกัสกับเซลล์ เงาวาว — อย่าสับสนกับเชื้อ/parasite"],
   parts:S(
@@ -59,7 +59,7 @@ U({id:"bs053",num:"53",pg:13,title:"Three smears with abnormal-looking cells —
   )}),
 
 U({id:"bs054",num:"54",pg:24,title:"Correcting the white count for nucleated red cells",img:"ubs_bthe",
-  stem:`A 16-year-old with β-thalassemia/Hb E disease has an analyzer WBC of 24,000/µL. On the smear shown, you count 60 nucleated RBCs per 100 white cells.`,
+  stem:`A 16-year-old with β-thalassemia/Hb E has an analyzer WBC of 24,000, with 60 nucleated RBCs per 100 white cells. Smear shown.`,
   interp:"เทคนิคการรายงาน NRBC และแก้ค่า WBC",
   summary:["รายงาน NRBC เป็นจำนวนต่อ 100 WBC","Corrected WBC = WBC × 100 / (100 + NRBC)","ดูสเมียร์ที่ monolayer: 10× scan → 40× เลือกบริเวณ → 100× oil ประเมิน RBC/WBC/plt"],
   parts:S(
@@ -107,7 +107,7 @@ U({r:4,id:"bs056",num:"56",pg:5,title:"Pneumonia with a high white count — ide
   )}),
 
 U({r:4,id:"bs057",num:"57",pg:20,title:"Septic shock — three neutrophils with changes (A–C)",img:"ubs_c_toxic3",
-  stem:`A 63-year-old woman with septic shock from pyelonephritis has WBC 21,500/µL. Three neutrophils from her smear are shown (A, B, C).`,
+  stem:`A 63-year-old woman has septic shock from pyelonephritis. WBC 21,500. Three neutrophils (A, B, C) are shown.`,
   interp:"ระบุ toxic changes ของ neutrophil และความหมาย",
   summary:["Toxic granulation = primary granule ย้อมเข้ม · Vacuolation = phagocytosis/autodigestion (ชวนแบคทีรีเมีย) · Döhle body = rough ER สีฟ้าเทาที่ขอบ cytoplasm","พบใน sepsis, burns, G-CSF, การอักเสบรุนแรง, ตั้งครรภ์ (Döhle)","Döhle-like inclusion + macrothrombocytopenia → MYH9 disorder (May–Hegglin)"],
   parts:S(
@@ -123,7 +123,7 @@ U({r:4,id:"bs057",num:"57",pg:20,title:"Septic shock — three neutrophils with 
   )}),
 
 U({r:4,id:"bs058",num:"58",pg:19,title:"Advanced HIV with fever and skin papules — what is inside the phagocytes?",img:"ubs_c_phago2",
-  stem:`A 32-year-old man with untreated HIV (CD4 18 cells/µL) has fever, weight loss and umbilicated papules on the face for 3 weeks. Hb 8.1 g/dL, platelets 62,000/µL. Two fields of his buffy-coat smear are shown.`,
+  stem:`A 32-year-old man with HIV (CD4 18) has had fever and umbilicated facial papules for 3 weeks. Buffy-coat smear shown.`,
   interp:"เห็น yeast ใน phagocyte ใน PB ของผู้ป่วย HIV ไทย → disseminated talaromycosis",
   summary:["Talaromyces marneffei: yeast รูปรี 2–6 µm มี transverse septum (แบ่งตัวแบบ fission) อยู่ใน macrophage/neutrophil","ddx: Histoplasma (budding ไม่มี septum), Cryptococcus (capsule)","รักษา: liposomal/conventional amphotericin B 2 สัปดาห์ → itraconazole 400 mg/d 10 สัปดาห์ → 200 mg/d จน CD4 > 100 ≥ 6 เดือน + เริ่ม ART"],
   parts:S(
@@ -139,7 +139,7 @@ U({r:4,id:"bs058",num:"58",pg:19,title:"Advanced HIV with fever and skin papules
   )}),
 
 U({r:4,id:"bs059",num:"59",pg:13,title:"Severe headache after a raw snail dish — which cell is increased?",img:"ubs_c_eos",
-  stem:`A 28-year-old man from Nakhon Phanom has severe headache and neck stiffness for 4 days. Two weeks ago he ate raw golden apple snails (koi hoi). WBC 13,600/µL with 24% of the cell shown. CSF: WBC 620/µL, 40% of the same cell.`,
+  stem:`A 28-year-old man has had headache for 4 days, 2 weeks after eating raw snails. The cell shown: 24% in blood, 40% in CSF.`,
   interp:"ระบุ eosinophil + eosinophilic meningitis จาก Angiostrongylus",
   summary:["Eosinophil: nucleus 2 lobe (แว่นตา) granule ส้มหยาบเรียงแน่น","Eosinophilic meningitis (CSF eos ≥ 10%) ในไทย: Angiostrongylus cantonensis (หอยดิบ) > Gnathostoma spinigerum (ปลา/กบดิบ, มักมี radiculomyelitis/เลือดออกในสมอง)","Angiostrongylus: ยาแก้ปวด + เจาะหลังระบาย + prednisolone 60 mg/d 2 สัปดาห์"],
   parts:S(
@@ -168,7 +168,7 @@ U({r:4,id:"bs060",num:"60",pg:9,title:"Normal white cells — identify A to D",i
   )}),
 
 U({r:4,id:"bs061",num:"61",pg:15,title:"Itching after hot showers and a large spleen — identify the cell",img:"ubs_c_baso",
-  stem:`A 52-year-old man has itching after hot showers and the spleen is 6 cm below the costal margin. WBC 32,000/µL with 7% of the cell shown; platelets 710,000/µL.`,
+  stem:`A 52-year-old man itches after hot showers. Spleen 6 cm, WBC 32,000 with 7% of the cell shown, platelets 710,000.`,
   interp:"ระบุ basophil และความหมายของ basophilia",
   summary:["Basophil: granule ม่วงดำใหญ่ขนาดต่าง ๆ บดบัง nucleus","Basophilia ต่อเนื่อง ≈ myeloproliferative neoplasm (CML, PV, PMF) จนกว่าจะพิสูจน์","CML: basophil ≥ 20% = accelerated/blast phase feature (ELN/WHO เก่า)"],
   parts:S(
@@ -181,7 +181,7 @@ U({r:4,id:"bs061",num:"61",pg:15,title:"Itching after hot showers and a large sp
   )}),
 
 U({r:4,id:"bs062",num:"62",pg:11,title:"Persistent high monocyte count in an older man — identify the cell",img:"ubs_c_mono",
-  stem:`A 72-year-old man has had fatigue for 6 months. Hb 9.6 g/dL, platelets 88,000/µL, WBC 9,800/µL with 22% of the cell shown; the count has been similar for 4 months. No infection was found.`,
+  stem:`A 72-year-old man has had fatigue for 6 months, no infection. Hb 9.6, WBC 9,800 with 22% of the cell shown for 4 months.`,
   interp:"ระบุ monocyte + ddx monocytosis + CMML",
   summary:["Monocyte: ใหญ่ 12–20 µm nucleus พับ/รูปไต chromatin โปร่ง cytoplasm ฟ้าเทา มี vacuole","Reactive monocytosis: TB, SBE, recovery phase, autoimmune, splenectomy","CMML (WHO 2022): monocyte ≥ 0.5×10⁹/L และ ≥ 10% ต่อเนื่อง ≥ 3 เดือน + cytopenia/dysplasia, blast < 20%"],
   parts:S(
@@ -197,7 +197,7 @@ U({r:4,id:"bs062",num:"62",pg:11,title:"Persistent high monocyte count in an old
   )}),
 
 U({r:4,id:"bs063",num:"63",pg:22,title:"Fatigue and infections in a young adult — identify the cell",img:"ubs_c_blast",
-  stem:`A 24-year-old woman has recurrent fever and mouth ulcers for 3 weeks. Hb 7.4 g/dL, WBC 3,100/µL, platelets 19,000/µL. Many cells like the one shown are present (34% of white cells).`,
+  stem:`A 24-year-old woman has had fever and mouth ulcers for 3 weeks. WBC 3,100 with 34% of the cell shown, platelets 19,000.`,
   interp:"ระบุ blast จาก PB ของ pancytopenia และขั้นตอนต่อไป",
   summary:["Blast: N:C สูง chromatin ละเอียด nucleoli เด่น cytoplasm น้อยสีน้ำเงิน","WBC อาจต่ำได้ใน acute leukemia (aleukemic)","ต้องทำ BM + flow แยก AML/ALL ก่อนรักษา"],
   parts:S(
@@ -213,7 +213,7 @@ U({r:4,id:"bs063",num:"63",pg:22,title:"Fatigue and infections in a young adult 
   )}),
 
 U({r:4,id:"bs064",num:"64",pg:24,title:"Recovering from chemotherapy-induced neutropenia — identify the cell",img:"ubs_c_promy",
-  stem:`A 48-year-old woman on day 14 after chemotherapy (with G-CSF) has a rising neutrophil count. The cell shown appears in her blood smear.`,
+  stem:`A 48-year-old woman, day 14 after chemotherapy with G-CSF, has a rising neutrophil count. The cell shown is in her blood.`,
   interp:"ระบุ promyelocyte ปกติ แยกจาก blast/APL cell",
   summary:["Promyelocyte: ใหญ่กว่า myeloblast cytoplasm มากสีน้ำเงิน มี primary (azurophilic) granule แดง-ม่วง, nucleus เยื้อง มี hof, อาจเห็น nucleolus","ใน PB: recovery หลังยาเคมี/G-CSF, leukemoid, CML, leukoerythroblastic","APL: abnormal promyelocyte granule หนาแน่น nucleus bilobed + Auer rods/faggot"],
   parts:S(
@@ -226,7 +226,7 @@ U({r:4,id:"bs064",num:"64",pg:24,title:"Recovering from chemotherapy-induced neu
   )}),
 
 U({r:4,id:"bs065",num:"65",pg:26,title:"High white count, bleeding and odd bilobed cells — blood smear",img:"ubs_c_apl3",
-  stem:`A 37-year-old man has epistaxis and bruises. WBC 64,000/µL, platelets 15,000/µL, fibrinogen 70 mg/dL, D-dimer markedly raised. Three fields of the predominant cell are shown.`,
+  stem:`A 37-year-old man has epistaxis. WBC 64,000, platelets 15,000, fibrinogen 70. Three fields of the main cell are shown.`,
   interp:"APL variant แบบ hypogranular (M3v) ที่ WBC สูง — อย่าพลาดเพราะ granule ไม่เด่น",
   summary:["M3v: nucleus bilobed/folded แบบ butterfly, granule ละเอียดจนมองไม่เห็น, WBC มักสูง → high-risk APL","ยังคง t(15;17) PML::RARA, CD34−/HLA-DR−","ATRA ทันที + support DIC; high risk (WBC > 10k) → ATRA + ATO + chemotherapy (idarubicin)"],
   parts:S(
@@ -258,7 +258,7 @@ U({r:4,id:"bs066",num:"66",pg:28,title:"Myeloid cell in a leukoerythroblastic sm
   )}),
 
 U({r:4,id:"bs067",num:"67",pg:32,title:"Prolonged fever after a kidney transplant — identify the cell",img:"ubs_c_reactl4",
-  stem:`A 40-year-old kidney transplant recipient (on tacrolimus and mycophenolate) has had fever for 10 days, ALT 180 U/L and WBC 7,800/µL with 18% of cells like the one shown.`,
+  stem:`A 40-year-old kidney transplant recipient has had fever for 10 days. ALT 180, WBC 7,800 with 18% of the cell shown.`,
   interp:"ระบุ reactive (variant) lymphocyte และสาเหตุในผู้ป่วยกดภูมิ",
   summary:["Reactive lymphocyte: ใหญ่ cytoplasm มากสีน้ำเงินเข้มขึ้นที่ขอบ โอบ RBC (Downey type II)","สาเหตุ: EBV, CMV, dengue, HIV ระยะแรก, hepatitis, toxoplasma, ยา (DRESS)","หลังปลูกถ่ายไต: CMV → CMV PCR (viral load) → ganciclovir/valganciclovir"],
   parts:S(
@@ -274,7 +274,7 @@ U({r:4,id:"bs067",num:"67",pg:32,title:"Prolonged fever after a kidney transplan
   )}),
 
 U({r:4,id:"bs068",num:"68",pg:34,title:"Red itchy skin all over and enlarged nodes — identify the cells",img:"ubs_c_sezary",
-  stem:`A 64-year-old man has had generalized red, scaly, itchy skin for 8 months and axillary lymphadenopathy. WBC 14,000/µL with many cells like those shown (A–C).`,
+  stem:`A 64-year-old man has had red, scaly, itchy skin for 8 months and axillary nodes. WBC 14,000, many cells as shown (A–C).`,
   interp:"ระบุ Sézary cell (cerebriform nucleus) → Sézary syndrome และ flow ที่ช่วย",
   summary:["Sézary cell: nucleus พับเป็นร่องแบบรอยหยักสมอง (cerebriform) cytoplasm น้อย","Sézary syndrome: erythroderma + lymphadenopathy + clonal T cells ใน PB (Sézary ≥ 1,000/µL)","Flow: CD4+ ที่สูญเสีย CD7 และ/หรือ CD26, CD4:CD8 ≥ 10"],
   parts:S(
@@ -290,7 +290,7 @@ U({r:4,id:"bs068",num:"68",pg:34,title:"Red itchy skin all over and enlarged nod
   )}),
 
 U({r:4,id:"bs069",num:"69",pg:35,title:"Generalized painless lymphadenopathy with circulating lymphoid cells",img:"ubs_c_lymphoma",
-  stem:`A 57-year-old woman has painless cervical, axillary and inguinal lymphadenopathy for a year. WBC 12,400/µL with many small lymphoid cells like those shown.`,
+  stem:`A 57-year-old woman has had painless generalized nodes for a year. WBC 12,400 with many cells like those shown.`,
   interp:"เห็น lymphoid cell ที่ nucleus มีรอยแยก (cleaved) → lymphoma ระยะ leukemic (เช่น follicular)",
   summary:["Cleaved/notched nucleus (buttock cells) ชวน follicular lymphoma ระยะ leukemic","ต้องยืนยันด้วย excisional LN biopsy + flow (CD10+, CD19, CD20, BCL2 / t(14;18))","แยกจาก CLL (chromatin เป็นก้อน, nucleus กลม, CD5+ CD23+)"],
   parts:S(
@@ -306,7 +306,7 @@ U({r:4,id:"bs069",num:"69",pg:35,title:"Generalized painless lymphadenopathy wit
   )}),
 
 U({r:4,id:"bs070",num:"70",pg:36,title:"Massive spleen and a very high lymphocyte count — identify the cells",img:"ubs_c_prolymph",
-  stem:`A 74-year-old man has a spleen palpable to the umbilicus and B symptoms, with little lymphadenopathy. WBC 186,000/µL; most cells look like those shown.`,
+  stem:`A 74-year-old man has B symptoms and a spleen down to the umbilicus, few nodes. WBC 186,000, mostly the cells shown.`,
   interp:"ระบุ prolymphocyte (nucleolus เดี่ยวเด่น) และความหมาย",
   summary:["Prolymphocyte: ใหญ่กว่า lymphocyte (12–14 µm) chromatin ค่อนข้างหยาบ มี nucleolus ใหญ่เดี่ยวกลางเซลล์","WHO 2022 ยกเลิก B-PLL เป็นโรคแยก → CLL ที่มี prolymphocyte > 15% (prolymphocytic progression), mantle cell lymphoma, splenic B-cell lymphoma with prominent nucleoli","T-PLL: aggressive, TCL1"],
   parts:S(
@@ -322,7 +322,7 @@ U({r:4,id:"bs070",num:"70",pg:36,title:"Massive spleen and a very high lymphocyt
   )}),
 
 U({r:4,id:"bs071",num:"71",pg:37,title:"Pancytopenia, massive spleen and a 'dry tap' — identify the cells",img:"ubs_c_hairy",
-  stem:`A 52-year-old man has fatigue and left upper quadrant discomfort. Spleen 14 cm below the costal margin. Hb 9.0 g/dL, WBC 2,100/µL (monocytes 0%), platelets 72,000/µL. Bone marrow aspiration was a dry tap. Cells like those shown are seen in the blood.`,
+  stem:`A 52-year-old man has fatigue and a 14-cm spleen. WBC 2,100, monocytes 0%, marrow dry tap. Blood cells are shown.`,
   interp:"ระบุ hairy cell + markers + การรักษา",
   summary:["Hairy cell: ใหญ่ ~2× lymphocyte nucleus กลาง/รี cytoplasm ฟ้าเทามีขนยื่นรอบตัว","Pancytopenia + monocytopenia + ม้ามโตมาก + dry tap (reticulin)","Markers: CD11c, CD25, CD103, CD123, annexin A1, TRAP+, BRAF V600E · รักษา cladribine (± rituximab)"],
   parts:S(
@@ -351,7 +351,7 @@ U({r:4,id:"bs072",num:"72",pg:38,title:"An unusual cell in a febrile patient's s
   )}),
 
 U({r:4,id:"bs073",num:"73",pg:39,title:"Kidney failure and immature-looking plasma cells — identify the cells",img:"ubs_c_myeloma",
-  stem:`A 61-year-old man has acute kidney injury (creatinine 5.8 mg/dL) and serum free κ light chain 4,800 mg/L (κ/λ ratio 320). Cells like those shown are found in his blood.`,
+  stem:`A 61-year-old man has acute kidney injury (Cr 5.8) and serum free κ light chain 4,800 mg/L. His blood cells are shown.`,
   interp:"ระบุ myeloma cell ที่ผิดปกติ + cast nephropathy + การรักษาไต",
   summary:["Myeloma cell: ใหญ่กว่า plasma cell ปกติ, รูปร่างไม่สม่ำเสมอ, chromatin ละเอียดกว่า, อาจมี nucleolus, cytoplasm มาก มีติ่ง","FLC ratio ≥ 100 = myeloma-defining (SLiM)","Cast nephropathy: ให้ bortezomib-based regimen เร็ว + น้ำ + หลีกเลี่ยง nephrotoxin (contrast, NSAID)"],
   parts:S(
@@ -367,7 +367,7 @@ U({r:4,id:"bs073",num:"73",pg:39,title:"Kidney failure and immature-looking plas
   )}),
 
 U({r:4,id:"bs074",num:"74",pg:40,title:"Mild lifelong bleeding with large pale platelets — identify the platelets",img:"ubs_c_gray",
-  stem:`A 25-year-old woman has lifelong easy bruising and heavy periods. Platelets 72,000/µL; the spleen is palpable. Platelets like those shown dominate her smear.`,
+  stem:`A 25-year-old woman has had lifelong easy bruising. Platelets 72,000, palpable spleen. Typical platelets are shown.`,
   interp:"ระบุ gray (agranular) platelets → gray platelet syndrome",
   summary:["Gray platelet: ใหญ่ ซีดเทา ขาด α-granule","Gray platelet syndrome: NBEAL2 (AR), macrothrombocytopenia, เลือดออกเล็กน้อย-ปานกลาง, myelofibrosis/ม้ามโต","แยก APDE (เด็ก, eosinophilia, plt count ปกติ) และ MDS/MPN"],
   parts:S(
@@ -380,7 +380,7 @@ U({r:4,id:"bs074",num:"74",pg:40,title:"Mild lifelong bleeding with large pale p
   )}),
 
 U({r:4,id:"bs075",num:"75",pg:41,title:"Very low platelet count in a healthy man — what is the smear showing?",img:"ubs_c_pltagg",
-  stem:`A 40-year-old man has a pre-employment CBC from an EDTA tube: platelets 32,000/µL. He has no bleeding, no petechiae and takes no drugs. Two fields of the same smear are shown.`,
+  stem:`A well 40-year-old man has platelets of 32,000 in an EDTA tube. No bleeding, no drugs. Two smear fields are shown.`,
   interp:"platelet clumping ใน EDTA → pseudothrombocytopenia",
   summary:["EDTA-dependent antibody (anti-GPIIb/IIIa) ทำให้เกล็ดจับกลุ่ม → analyzer นับต่ำเท็จ","ตรวจซ้ำด้วย citrate tube (คูณ 1.1) หรือ heparin/fingerprick smear","ไม่ต้องรักษา — สำคัญคือไม่ให้เกล็ดเลือด/steroid โดยไม่จำเป็น"],
   parts:S(

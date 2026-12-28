@@ -14,7 +14,7 @@ const S=(...subs)=>[{subs}];
 QB.push(
 
 U({id:"bs001",num:"1",pg:17,title:"Heavy menstrual bleeding and fatigue — blood smear",img:"ubs_ida",
-  stem:`A 38-year-old woman has had heavy menstrual bleeding for 1 year because of uterine fibroids. She feels tired and craves ice. CBC: Hb 8.4 g/dL, MCV 64 fL, MCH 19 pg, RDW 21%, WBC 6,800/µL, platelets 455,000/µL. Her peripheral blood smear is shown.`,
+  stem:`A 38-year-old woman has had heavy menses for 1 year and craves ice. Hb 8.4, MCV 64, RDW 21%, platelets 455,000. Smear shown.`,
   interp:"บรรยาย PBS ครบสามเซลล์ของ iron deficiency anemia แล้วส่งตรวจยืนยันภาวะขาดเหล็ก",
   summary:["IDA: hypochromic microcytic + anisopoikilocytosis + pencil cell (elongated elliptocyte) · ไม่มี basophilic stippling/polychromasia","RDW สูงช่วยแยกจาก thalassemia trait (RDW ปกติ)","Ferritin < 30 ng/mL ยืนยัน (CDC/BSG) — ระวัง ferritin สูงเท็จเมื่อมีการอักเสบ"],
   parts:S(
@@ -36,7 +36,7 @@ U({id:"bs001",num:"1",pg:17,title:"Heavy menstrual bleeding and fatigue — bloo
   )}),
 
 U({id:"bs002",num:"2",pg:17,title:"Elderly man with anemia and positive stool occult blood — blood smear",img:"ubs_ida",
-  stem:`A 71-year-old man has had exertional dyspnea for 3 months. He has lost 4 kg. The fecal immunochemical test is positive. Hb 7.9 g/dL, MCV 66 fL, ferritin 6 ng/mL. His peripheral blood smear is shown.`,
+  stem:`A 71-year-old man has had exertional dyspnea for 3 months. Stool FIT positive. Hb 7.9, MCV 66, ferritin 6. Smear shown.`,
   interp:"ให้บอกเฉพาะความผิดปกติใน PBS แล้วต่อด้วยการหาสาเหตุ IDA ในผู้สูงอายุและการให้เหล็ก",
   summary:["IDA ในชายหรือหญิงวัยหมดประจำเดือน = เลือดออกทางเดินอาหารจนกว่าจะพิสูจน์ได้ว่าไม่ใช่ → bidirectional endoscopy","Oral iron วันละครั้งหรือวันเว้นวัน (ดูดซึมดีกว่าวันละหลายครั้งเพราะ hepcidin)","Reticulocyte เพิ่มใน 7–10 วัน, Hb เพิ่ม ~ 1–2 g/dL ใน 2–4 สัปดาห์"],
   parts:S(
@@ -56,7 +56,7 @@ U({id:"bs002",num:"2",pg:17,title:"Elderly man with anemia and positive stool oc
   )}),
 
 U({id:"bs003",num:"3",pg:18,title:"Three red cells from an anemic patient — identify A, B and C",img:"ubs_idacu",
-  stem:`A 26-year-old woman with Hb 9.1 g/dL and MCV 68 fL. Three fields from her blood smear are shown; the arrow in each picture points to one red cell (A, B, C).`,
+  stem:`A 26-year-old woman has Hb 9.1 and MCV 68. Three fields of her smear are shown; each arrow marks one red cell (A, B, C).`,
   interp:"ระบุ RBC morphology ทีละตัวและกลไกที่ทำให้เกิดใน IDA",
   summary:["A hypochromic microcyte · B pencil cell · C target cell (codocyte)","Target cell = surface area มากเกินต่อปริมาตร (Hb ↓ หรือ membrane lipid ↑ ในโรคตับ)","Pencil cell เด่นใน IDA, พบน้อยใน thalassemia trait"],
   parts:S(
@@ -74,7 +74,7 @@ U({id:"bs003",num:"3",pg:18,title:"Three red cells from an anemic patient — id
   )}),
 
 U({id:"bs004",num:"4",pg:20,title:"Premarital screening — small red cells with a normal Hb",img:"ubs_thtrait",
-  stem:`A 24-year-old woman comes for premarital screening. She is well. CBC: Hb 11.8 g/dL, MCV 66 fL, MCH 21 pg, RBC 5.9 ×10⁶/µL, RDW 13.5%. Her peripheral blood smear is shown.`,
+  stem:`A well 24-year-old woman has premarital screening. Hb 11.8, MCV 66, RBC 5.9 ×10⁶/µL, RDW 13.5%. Smear shown.`,
   interp:"PBS ของ thalassemia trait + คิด Mentzer index + ตรวจคัดกรองคู่สมรส",
   summary:["Thal trait: microcytosis ชัดแต่ Hb ปกติ/ต่ำเล็กน้อย, RBC สูง, RDW ปกติ, smear ผิดปกติน้อย","Mentzer = MCV/RBC < 13 ชวน thalassemia","คัดกรองคู่: OF + DCIP → Hb typing + PCR α-thal 1 (SEA deletion)"],
   parts:S(
@@ -92,7 +92,7 @@ U({id:"bs004",num:"4",pg:20,title:"Premarital screening — small red cells with
   )}),
 
 U({id:"bs005",num:"5",pg:20,title:"Pregnant woman with microcytosis despite normal iron stores",img:"ubs_thtrait",
-  stem:`A 30-year-old woman at 10 weeks of her first pregnancy has Hb 11.2 g/dL, MCV 68 fL, serum ferritin 85 ng/mL. OF test positive, DCIP negative. Her peripheral blood smear is shown.`,
+  stem:`A 30-year-old woman, 10 weeks pregnant, has Hb 11.2, MCV 68, ferritin 85. OF positive, DCIP negative. Smear shown.`,
   interp:"แยก thal trait จาก IDA ในหญิงตั้งครรภ์ และวางแผนต่อ (ไม่ต้องให้เหล็กเกิน, ตรวจสามี)",
   summary:["OF+ / DCIP− = α-thal 1 trait หรือ β-thal trait (DCIP+ = HbE)","ferritin ปกติ → ไม่ใช่ IDA ไม่ต้องให้เหล็กขนาดรักษา","ตรวจสามีทันที เพราะต้องรู้ก่อนอายุครรภ์ ~ 18–20 สัปดาห์เพื่อเสนอ prenatal diagnosis"],
   parts:S(
@@ -108,7 +108,7 @@ U({id:"bs005",num:"5",pg:20,title:"Pregnant woman with microcytosis despite norm
   )}),
 
 U({id:"bs006",num:"6",pg:21,title:"Mild microcytosis with a striking red cell inclusion",img:"ubs_hbcs",
-  stem:`A 28-year-old woman has a routine checkup. Hb 12.0 g/dL, MCV 79 fL, MCH 25 pg. Her blood smear is shown; look at the red cell in the upper-right part of the field.`,
+  stem:`A 28-year-old woman has a checkup. Hb 12.0, MCV 79. Her smear is shown; look at the upper-right red cell.`,
   interp:"เห็น basophilic stippling ใน RBC → คิด Hb Constant Spring และ ddx ของ stippling",
   summary:["Basophilic stippling = RNA/ribosome ตกตะกอน","สาเหตุ: thalassemia (โดยเฉพาะ Hb CS), lead poisoning, P5'N deficiency, MDS, hemolysis","Hb CS: Hb typing พบ CS band เล็ก ~1–2%"],
   parts:S(
@@ -124,7 +124,7 @@ U({id:"bs006",num:"6",pg:21,title:"Mild microcytosis with a striking red cell in
   )}),
 
 U({id:"bs007",num:"7",pg:22,title:"Farmer from the northeast with microcytosis — blood smear",img:"ubs_hbe",
-  stem:`A 35-year-old man from Ubon Ratchathani is found to have Hb 12.3 g/dL, MCV 64 fL, RBC 6.2 ×10⁶/µL. DCIP test positive. He has no splenomegaly. His blood smear is shown.`,
+  stem:`A 35-year-old man has Hb 12.3, MCV 64, RBC 6.2 ×10⁶/µL. DCIP positive, no splenomegaly. Smear shown.`,
   interp:"PBS ที่มี target cell เด่นมาก + DCIP+ → homozygous HbE",
   summary:["Homozygous HbE: Hb ปกติ/ต่ำนิดเดียว, MCV ต่ำ, target cells จำนวนมาก, ไม่มีม้ามโต","Hb typing: Hb E (+A2) ~ 85–95%, ไม่มี Hb A","ไม่ต้องรักษา แต่ต้องตรวจคู่ (เสี่ยงลูกเป็น β-thal/HbE)"],
   parts:S(
@@ -140,7 +140,7 @@ U({id:"bs007",num:"7",pg:22,title:"Farmer from the northeast with microcytosis �
   )}),
 
 U({id:"bs008",num:"8",pg:23,title:"Fever then sudden pallor and dark urine in a young woman with lifelong mild anemia",img:"ubs_hbh",
-  stem:`A 19-year-old woman has had mild anemia since childhood and a palpable spleen 2 cm. After 3 days of fever she becomes very pale with dark urine. Hb 6.4 g/dL (baseline 9), MCV 58 fL, reticulocytes 8%. Her blood smear is shown.`,
+  stem:`A 19-year-old woman with lifelong mild anemia turns pale with dark urine after fever. Hb 6.4 (baseline 9), MCV 58. Smear shown.`,
   interp:"PBS ของ HbH disease ที่มี hemolytic crisis จากไข้ + ให้การดูแล",
   summary:["HbH (--/-α): microcytic รุนแรง, aniso/poik 3–4+, target, teardrop, schistocyte, polychromasia, NRBC","Hemolytic crisis จากการติดเชื้อ/ยา oxidant: ให้ PRC, ไม่ให้ยาเหล็ก","ยืนยัน: HbH inclusion (BCB) + Hb typing (H และ Bart's band)"],
   parts:S(
@@ -156,7 +156,7 @@ U({id:"bs008",num:"8",pg:23,title:"Fever then sudden pallor and dark urine in a 
   )}),
 
 U({id:"bs009",num:"9",pg:26,title:"Supravital stain of red cells — what is shown?",img:"ubs_hbhinc",
-  stem:`A blood sample from a 22-year-old man with Hb 9.5 g/dL and MCV 62 fL was incubated with brilliant cresyl blue for 1 hour before the smear was made. The result is shown.`,
+  stem:`Blood of a 22-year-old man (Hb 9.5, MCV 62) was incubated with brilliant cresyl blue for 1 hour. The smear is shown.`,
   interp:"รู้จัก HbH inclusion (golf ball) และความหมาย/ข้อจำกัดของการตรวจ",
   summary:["Brilliant cresyl blue/new methylene blue ทำให้ HbH (β4) ตกตะกอนเป็นจุดทั่วเซลล์ = golf ball","ไวมากสำหรับ HbH disease, ต่ำสำหรับ α-thal trait","คนละอย่างกับ reticulocyte (reticulum เป็นเส้นร่างแห)"],
   parts:S(
@@ -172,7 +172,7 @@ U({id:"bs009",num:"9",pg:26,title:"Supravital stain of red cells — what is sho
   )}),
 
 U({id:"bs010",num:"10",pg:24,title:"Young man with transfusion-dependent anemia since childhood — blood smear",img:"ubs_bthe",
-  stem:`An 18-year-old man has needed blood transfusions every 1–2 months since age 3. He has frontal bossing, a flat nasal bridge, and the spleen is 8 cm below the costal margin. Pre-transfusion Hb 6.8 g/dL. His blood smear is shown.`,
+  stem:`An 18-year-old man has been transfused every 1–2 months since age 3. Frontal bossing, spleen 8 cm. Hb 6.8. Smear shown.`,
   interp:"PBS ของ β-thalassemia/HbE disease + Hb typing + ภาวะแทรกซ้อนหลัก",
   summary:["β-thal/HbE: hypochromic microcytic รุนแรง, poik หลายแบบ, NRBC, target, polychromasia","Hb typing: E + F, Hb A ต่ำ/ไม่มี (β0/βE)","ภาวะแทรกซ้อนหลัก = iron overload (หัวใจ ตับ ต่อมไร้ท่อ) → chelation"],
   parts:S(
@@ -188,7 +188,7 @@ U({id:"bs010",num:"10",pg:24,title:"Young man with transfusion-dependent anemia 
   )}),
 
 U({id:"bs011",num:"11",pg:24,title:"Thalassemia patient with very high ferritin — treatment questions",img:"ubs_bthe",
-  stem:`A 25-year-old woman with β-thalassemia/Hb E disease receives 2 units of packed red cells every 4 weeks. Serum ferritin is 3,400 ng/mL. Cardiac T2* is 15 ms. Her pre-transfusion smear is shown.`,
+  stem:`A 25-year-old woman with β-thalassemia/Hb E is transfused every 4 weeks. Ferritin 3,400, cardiac T2* 15 ms. Smear shown.`,
   interp:"เน้นการรักษา thalassemia ที่ต้องรับเลือดประจำ (TDT) ตามแนวทาง TIF",
   summary:["Pre-transfusion Hb target 9.5–10.5 g/dL ใน TDT (TIF 2021), ใช้ leukoreduced PRC","Chelators: DFO SC/IV, DFP (เฝ้าระวัง agranulocytosis), DFX (ไต/ตับ)","T2* < 20 ms = cardiac iron → ต้อง chelate เข้มข้น/ combination"],
   parts:S(
@@ -204,7 +204,7 @@ U({id:"bs011",num:"11",pg:24,title:"Thalassemia patient with very high ferritin 
   )}),
 
 U({id:"bs012",num:"12",pg:25,title:"Thalassemia after splenectomy — blood smear",img:"ubs_splen",
-  stem:`A 30-year-old man with β-thalassemia/Hb E disease had a splenectomy 5 years ago. WBC 18,600/µL (after correction for NRBC), platelets 780,000/µL. His blood smear is shown.`,
+  stem:`A 30-year-old man with β-thalassemia/Hb E had a splenectomy 5 years ago. WBC 18,600, platelets 780,000. Smear shown.`,
   interp:"PBS หลังตัดม้าม + การป้องกัน OPSI",
   summary:["Post-splenectomy: NRBC จำนวนมาก, Howell–Jolly bodies, target cells, thrombocytosis","Vaccines: pneumococcal, Hib, meningococcal (ACWY + B), influenza ทุกปี","ไข้หลังตัดม้าม = emergency → ceftriaxone ทันที"],
   parts:S(
@@ -220,7 +220,7 @@ U({id:"bs012",num:"12",pg:25,title:"Thalassemia after splenectomy — blood smea
   )}),
 
 U({id:"bs013",num:"13",pg:27,title:"Numb feet and a sore tongue after gastric surgery — blood smear",img:"ubs_mega",
-  stem:`A 62-year-old woman had a total gastrectomy for gastric cancer 6 years ago. She now has fatigue, a smooth red tongue and numbness of both feet with loss of vibration sense. Hb 7.8 g/dL, MCV 118 fL, WBC 3,600/µL, platelets 112,000/µL, LDH 1,850 U/L. Her blood smear is shown.`,
+  stem:`A 62-year-old woman, 6 years after total gastrectomy, has fatigue and numb feet. Hb 7.8, MCV 118, LDH 1,850. Smear shown.`,
   interp:"PBS ของ megaloblastic anemia + สาเหตุ B12 deficiency หลังตัดกระเพาะ + การรักษา",
   summary:["Megaloblastic: macro-ovalocytes + hypersegmented neutrophils (≥1 ตัว 6 lobes หรือ >5% มี 5 lobes)","Total gastrectomy → ขาด intrinsic factor → B12 deficiency","รักษา IM cyanocobalamin/hydroxocobalamin ตลอดชีวิต; ให้ B12 ก่อน folate"],
   parts:S(
@@ -252,7 +252,7 @@ U({id:"bs014",num:"14",pg:28,title:"Two cells from a patient with MCV 121 fL —
   )}),
 
 U({id:"bs015",num:"15",pg:27,title:"Pancytopenia in a heavy drinker — blood smear",img:"ubs_mega",
-  stem:`A 47-year-old man drinks 1 bottle of rice whisky daily and eats poorly. He has no neurological signs. Hb 8.2 g/dL, MCV 112 fL, WBC 3,200/µL, platelets 95,000/µL. Serum B12 410 pg/mL, serum folate 1.4 ng/mL. His blood smear is shown.`,
+  stem:`A 47-year-old heavy drinker eats poorly. No neurological signs. Hb 8.2, MCV 112, B12 410, folate 1.4. Smear shown.`,
   interp:"บอกเฉพาะความผิดปกติ + วินิจฉัย folate deficiency + หลักการให้ folic acid",
   summary:["Folate stores ~ 3–4 เดือน → ขาดเร็วในคนดื่มสุราที่ขาดอาหาร","แยก B12 vs folate ด้วยระดับในเลือด ± MMA/homocysteine","Folic acid 5 mg/d 4 เดือน — ต้องตัด B12 deficiency ก่อน"],
   parts:S(
@@ -268,7 +268,7 @@ U({id:"bs015",num:"15",pg:27,title:"Pancytopenia in a heavy drinker — blood sm
   )}),
 
 U({id:"bs016",num:"16",pg:29,title:"Bruising and fatigue in a university student — blood smear",img:"ubs_aa",
-  stem:`A 22-year-old man has easy bruising and fatigue for 1 month. No fever, no lymphadenopathy, no hepatosplenomegaly. Hb 6.1 g/dL, MCV 98 fL, WBC 1,500/µL (neutrophils 400/µL), platelets 8,000/µL, reticulocytes 0.2%. His blood smear is shown.`,
+  stem:`A 22-year-old man has bruising for 1 month, no organomegaly. Hb 6.1, ANC 400, platelets 8,000, reticulocytes 0.2%. Smear shown.`,
   interp:"PBS ของ aplastic anemia + ส่งตรวจ + severity และแนวทางรักษา",
   summary:["AA: NCNC/round macrocyte, ไม่มี polychromasia/NRBC/blast/dysplasia, pancytopenia, relative lymphocytosis","Severe AA (Camitta): BM cellularity < 25% + 2 ใน 3: ANC < 500, plt < 20k, retic < 60k/µL · very severe ANC < 200","อายุน้อย + มี HLA-matched sibling → HSCT; ไม่งั้น hATG + cyclosporine + eltrombopag"],
   parts:S(
@@ -284,7 +284,7 @@ U({id:"bs016",num:"16",pg:29,title:"Bruising and fatigue in a university student
   )}),
 
 U({id:"bs017",num:"17",pg:31,title:"Lifelong jaundice, splenomegaly and a family history — blood smear",img:"ubs_hs",
-  stem:`An 18-year-old woman has had intermittent jaundice since childhood. Her mother had a splenectomy. The spleen is 3 cm below the costal margin. Hb 9.4 g/dL, MCV 84 fL, MCHC 37.8 g/dL, reticulocytes 9%, indirect bilirubin 3.2 mg/dL, DAT negative. Her blood smear is shown.`,
+  stem:`An 18-year-old woman has had jaundice on and off since childhood; her mother had a splenectomy. Hb 9.4, MCHC 37.8, DAT negative.`,
   interp:"PBS ของ hereditary spherocytosis + ตรวจยืนยัน + การรักษา",
   summary:["HS: spherocyte จำนวนมาก ขนาดค่อนข้างเท่ากัน, MCHC > 36, DAT ลบ","ยืนยัน: EMA binding test (flow) ± incubated osmotic fragility","รักษา: folic acid; splenectomy ใน moderate–severe (อายุ ≥ 6 ปี), cholecystectomy ถ้ามีนิ่ว"],
   parts:S(
@@ -300,7 +300,7 @@ U({id:"bs017",num:"17",pg:31,title:"Lifelong jaundice, splenomegaly and a family
   )}),
 
 U({id:"bs018",num:"18",pg:31,title:"Known hereditary spherocytosis — sudden severe anemia after a viral illness",img:"ubs_hs",
-  stem:`A 20-year-old woman with known hereditary spherocytosis (usual Hb 10 g/dL) had fever and a 'slapped cheek' rash in her younger brother last week. She now has severe fatigue. Hb 4.9 g/dL, reticulocytes 0.1%. Her smear is shown.`,
+  stem:`A 20-year-old woman with hereditary spherocytosis has severe fatigue. Her brother had a ‘slapped cheek’ rash. Hb 4.9.`,
   interp:"ภาวะแทรกซ้อน aplastic crisis ใน HS จาก parvovirus B19",
   summary:["Parvovirus B19 ติด erythroid progenitor (P antigen) → หยุดสร้าง RBC 1–2 สัปดาห์","ในโรค hemolysis เรื้อรัง → Hb ตกเร็วมาก, retic ≈ 0","รักษา: transfusion; ตรวจ B19 IgM/PCR; ส่วนใหญ่หายเอง"],
   parts:S(
@@ -316,7 +316,7 @@ U({id:"bs018",num:"18",pg:31,title:"Known hereditary spherocytosis — sudden se
   )}),
 
 U({id:"bs019",num:"19",pg:32,title:"Abnormal red cell shape found incidentally — blood smear",img:"ubs_he",
-  stem:`A 30-year-old man has a health check before a new job. He is well with no splenomegaly. Hb 13.6 g/dL, MCV 88 fL, reticulocytes 2.5%. The laboratory reports 'abnormal RBC morphology'. His blood smear is shown.`,
+  stem:`A well 30-year-old man has a health check. No splenomegaly. Hb 13.6, MCV 88, reticulocytes 2.5%. Smear shown.`,
   interp:"ระบุ elliptocyte เด่น → hereditary elliptocytosis และแยกจาก pencil cell/artifact",
   summary:["HE: elliptocyte > 25% ของ RBC, normochromic, กระจายทิศทางสุ่ม","Artifact: elliptocyte เรียงขนานไปทางเดียวกันในบริเวณบางของสเมียร์","ส่วนใหญ่ไม่มีอาการ ไม่ต้องรักษา"],
   parts:S(
@@ -364,7 +364,7 @@ U({id:"bs021",num:"21",pg:30,title:"Three red cell membrane disorders — identi
   )}),
 
 U({id:"bs022",num:"22",pg:34,title:"Woman with lupus and rapidly worsening pallor — blood smear",img:"ubs_waiha",
-  stem:`A 35-year-old woman with systemic lupus erythematosus has had progressive fatigue and yellow eyes for 1 week. Hb 6.6 g/dL, MCV 102 fL, reticulocytes 14%, LDH 980 U/L, indirect bilirubin 3.8 mg/dL, haptoglobin undetectable. Her blood smear is shown.`,
+  stem:`A 35-year-old woman with SLE has had fatigue and yellow eyes for 1 week. Hb 6.6, reticulocytes 14%, LDH 980. Smear shown.`,
   interp:"PBS ของ warm AIHA + ยืนยันด้วย DAT + การรักษา",
   summary:["WAIHA: microspherocytes (ขนาดหลากหลาย), polychromasia, NRBC","DAT IgG (± C3) บวก — secondary ได้จาก SLE, CLL, lymphoma, ยา","Prednisolone 1 mg/kg/d + folic acid ± rituximab; ให้ thromboprophylaxis"],
   parts:S(
@@ -380,7 +380,7 @@ U({id:"bs022",num:"22",pg:34,title:"Woman with lupus and rapidly worsening pallo
   )}),
 
 U({id:"bs023",num:"23",pg:34,title:"Anemia, jaundice and petechiae together — blood smear",img:"ubs_waiha",
-  stem:`A 45-year-old woman has 2 weeks of fatigue, mild jaundice and petechiae on both legs. Hb 7.1 g/dL, reticulocytes 11%, WBC 6,200/µL, platelets 14,000/µL. PT and aPTT are normal. Her blood smear is shown.`,
+  stem:`A 45-year-old woman has jaundice and petechiae for 2 weeks. Hb 7.1, platelets 14,000, normal PT and aPTT. Smear shown.`,
   interp:"spherocytic hemolysis + thrombocytopenia ที่ PT/aPTT ปกติ → Evans syndrome",
   summary:["Evans = AIHA + ITP (± AIN)","ต้องแยก MAHA (TTP/DIC) — ดู schistocyte และ coagulation","หาสาเหตุ secondary: SLE, CLL/lymphoma, CVID, ALPS"],
   parts:S(
@@ -396,7 +396,7 @@ U({id:"bs023",num:"23",pg:34,title:"Anemia, jaundice and petechiae together — 
   )}),
 
 U({id:"bs024",num:"24",pg:35,title:"Blue fingertips in the cold and a strange CBC — blood smear",img:"ubs_cad",
-  stem:`A 64-year-old man has painful bluish fingers and ears in the air-conditioned office and dark urine in the morning. CBC from the analyzer: Hb 8.9 g/dL, RBC 1.6 ×10⁶/µL, MCV 128 fL, MCHC 43 g/dL. His blood smear (made at room temperature) is shown.`,
+  stem:`A 64-year-old man has painful blue fingers in the cold and dark urine. Hb 8.9, RBC 1.6 ×10⁶/µL, MCV 128, MCHC 43. Smear shown.`,
   interp:"RBC agglutination + CBC ผิดเพี้ยน → cold agglutinin disease",
   summary:["Agglutination = กลุ่มก้อน 3 มิติไม่เป็นระเบียบ (ต่างจาก rouleaux ที่เรียงเป็นตั้ง)","CAD: IgM จับที่อุณหภูมิต่ำ → DAT C3d+, MCV/MCHC สูงเท็จ, RBC ต่ำเท็จ → อุ่นตัวอย่าง 37 °C","รักษา: หลีกเลี่ยงความเย็น, ให้เลือดผ่าน warmer, rituximab ± bendamustine, sutimlimab; steroid ไม่ได้ผล"],
   parts:S(
@@ -412,7 +412,7 @@ U({id:"bs024",num:"24",pg:35,title:"Blue fingertips in the cold and a strange CB
   )}),
 
 U({id:"bs025",num:"25",pg:37,title:"Dark urine after a new medicine — blood smear",img:"ubs_g6pd",
-  stem:`A 20-year-old Thai conscript was treated for <i>P. vivax</i> malaria with chloroquine and primaquine 15 mg/day. On day 3 he has dark-brown urine, jaundice and back pain. Hb 7.4 g/dL (day 0: 13.5), reticulocytes 6%. His blood smear is shown.`,
+  stem:`A 20-year-old man on day 3 of chloroquine and primaquine 15 mg/day has dark urine. Hb 13.5 → 7.4. Smear shown.`,
   interp:"PBS ของ G6PD deficiency กับ oxidative hemolysis จาก primaquine + การตรวจ G6PD ที่ถูกเวลา",
   summary:["Oxidative hemolysis: Hb leakage, blister, bite (keratocyte), ghost cells, Heinz bodies (supravital)","G6PD assay ช่วง hemolysis อาจปกติเท็จ (retic มี G6PD สูง) → ตรวจซ้ำ 2–3 เดือน หรือใช้ quantitative","Vivax + G6PD deficient: primaquine 0.75 mg/kg สัปดาห์ละครั้ง × 8 สัปดาห์ ภายใต้การดูแล (WHO)"],
   parts:S(
