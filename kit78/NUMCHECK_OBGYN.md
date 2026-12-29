@@ -1,0 +1,26 @@
+# เทียบตัวเลขที่เติมใน OB-GYN 79B 78B 78C 78D กับแหล่งจริง (เริ่ม 29 ธ.ค. 2026 15:18)
+วิธีนับ: 1 จุด = ตัวเลข 1 ตัวที่ `numadd.py` แสดง · นับเฉพาะที่เห็นข้อความในแหล่งหรือคำนวณซ้ำแล้ว · อ่านผ่านโดยไม่เปิดแหล่ง = ยังไม่เทียบ
+| แหล่งที่เปิด | จุดที่ตรง | จุดที่แก้ |
+|---|---|---|
+| CDC STI 2021 herpes | 78B 29 (HIV 2–3 เท่า · suppressive 70–80%) · 78C Infection 2 และ STD 6 (acyclovir 400 mg x3) = 4 | – |
+| CDC STI 2021 gonorrhea / sexual assault | 78D Sexual assault 1 (gentamicin 240 mg + azithromycin 2 g เมื่อแพ้ cephalosporin) = 1 | 78D Sexual assault 1 เวลานัดและตรวจ HIV/syphilis ซ้ำ = 2 |
+| CDC STI 2021 BV | – | 78C STD 1 gel 4–6 เดือน → นานกว่า 3 เดือน = 1 |
+| US SPR 2024 (EC) | 78D Sexual assault 2 ถุงยาง 7 วัน = 1 | อาเจียน 2–3 → 3 ชั่วโมง = 1 |
+| PMC9979579 / PMC9941051 (oxytocin PK) | 78B 52 half-life 3–6 นาที (แหล่งให้ 4 และ 2–5.7 นาที) = 1 | – |
+| DolPHIN-2 (Lancet HIV 2020/2022) · DHHS perinatal | 79B Infection 6 (2–4 · 34–36 สัปดาห์) = 2 | 78D Infection 1 "100 เท่าใน 4 สัปดาห์" → ค่ากลาง 4 สัปดาห์ถึง <50 copies = 1 · 78C Infection 1 8–12 → 3–12 สัปดาห์ = 1 |
+| ACOG CO 640 + ARUP (cfDNA PPV ตามอายุ) | 78C Gyn อื่น ๆ 2 (>97%) = 1 | PPV T18 15–40 → 13–35% = 1 |
+| UNU/Hytten (ส่วนประกอบน้ำหนัก) | 78D ANC 1 ทารก · รก+น้ำคร่ำ · มดลูก+เต้านม · ไขมัน = 4 (เลือด+สารน้ำ 2.9 ไม่เห็นในแหล่ง แต่ผลรวม 12.5 ตรง) | – |
+| SMFM #52 + RTCOG 64-026 | 78B 44 เวลาคลอด FGR = 6 | – |
+| ADA Standards 2026 | 78B อื่นๆ 4 (175 g) = 1 | 78B 37 ตัด "HbA1c 8% = 5–6%" = 1 · 78D Medical 3 อินซูลิน 2–3 เท่า → ราว 2 เท่า = 1 |
+| NEJM 2021 / ACOG checklist (PPH) | 78D Puerperium 1–2 = 7 | – |
+| MTX protocol (PMC5424401, PMC4643163) + คำนวณซ้ำ | 78C First half bleeding 2–3 = 16 | – |
+| AAFP 2005 dysmenorrhea | 78D Dysmenorrhea 2 (mefenamic 500 → 250) = 2 | – |
+| SMFM TTTS · USFetus 2011 | 78B 3 และ 78D Multifetal 4 (รอด ≥1 คน) = 2 | อัตราตายถ้าไม่รักษา → 70–100% (2 จุด) · รอดคู่ 60–75% (1 จุด) = 3 |
+| AACE/AAFP hormone therapy | 78D Menopause 3 (25–50 µg · 100 · 200 mg · 7 ปี) · 78B 51 (7 ปี) = 5 | – |
+| REFS_OBGYN (RTCOG/ACOG ที่อ่านไว้) | 79B Labor 1, Postterm 1 · 78B 1, 23, 58, อื่นๆ 7 · 78C Labor 11, Hypertensive 1 · 78D Labor 1, Preterm 2, Postterm 1, Medical 3 = 17 | – |
+**เปลี่ยนเป็นกลไกเพราะไม่มีแหล่งยืนยัน (4 ข้อ 6 ตัวเลข):** 78C Preterm 4 (รอด 98% · RDS 10–15%) · 78D Puberty 1 (T:DHT 20–30) · 78D Multifetal 1 (ความถี่ · เสี่ยงซ้ำ) · 78D Endometrial 2 (4–5%)
+**รวม:** ตรง 70 · แก้ 12 · เปลี่ยนเป็นกลไก 6 = **88 จุด** · เดิมเทียบแล้ว 5 · **เหลือราว 475 จุดที่ยังไม่ได้เปิดแหล่ง** (ส่วนใหญ่เป็นระยะเวลานัด ความถี่โรค ร้อยละความสำเร็จ)
+## ที่ควรเปิดแหล่งเป็นลำดับถัดไป
+- ยา/เกณฑ์: 78B 22 (indomethacin 50–100 → 25–50 mg) · 78B 33 (nitrofurantoin ป้องกัน) · 78B 64 (KCl/Na 8–10) · 78B อื่นๆ 4 (insulin 0.7–1.0 U/kg) · 78D Infection 4 (ceftriaxone 1–2 g) · 78D ANC 4 (oseltamivir) · 78C Gyn Anatomy 3 (lidocaine 4.5 mg/kg) · 78B 6 (PUQE) · 78B 65 (Lynch) · 78C Second half bleeding 1 (เป้ากู้ชีพ)
+- 78B 37 และ 78D Medical 3: HbA1c >10% พิการ 20–25% (ADA บอกแค่เพิ่มตามค่า ไม่ให้ร้อยละ)
+- 78C ANC 2: คาร์โบไฮเดรต 35–45% (ADA 2026 ให้ขั้นต่ำ 175 g ≈ 35%)
