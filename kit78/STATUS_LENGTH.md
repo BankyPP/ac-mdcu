@@ -7,4 +7,5 @@ MEQ/OSCE (กล่องสรุปข้อ) ต่ำกว่าทั้�
 2. เขียน `kit78/src_len/<ชุด>_NN.py` (ดูตัวอย่าง 79B_01.py) → `kit78/addk.py` → แพตช์ `parts/explain/<slug>/zzL_<ชุด>_NN.json`
 3. `python3 kit78/gate78.py /tmp/all.json <แพตช์> -v` = OK 0 → สุ่มอ่าน ≥10% → `bash kit78/ship.sh <DIR> "ข้อความ"`
 ## ความคืบหน้า
-- OB-GYN 79B: ทำแล้ว ANC 1–5, Labor 1, Preterm 1, Postterm 1, Fetal surveillance 1–2, Puerperium 1–2 (12/54)
+- OB-GYN 79B: ทำแล้ว 24/54 (ANC 1–5 · Labor 1 · Preterm 1 · Postterm 1 · Fetal surveillance 1–2 · Puerperium 1–4 · First half bleeding 1–2 · Second half bleeding 1–3 · Hypertensive 1, 2, 2b, 3 · Medical disease 1)
+- **ถัดไป:** 79B Multifetal 1 → จบ 79B → 78B → 78C → 78D → 77A–C → 76B–C → YUZU แล้ว Gyne SI แล้ว Ped
