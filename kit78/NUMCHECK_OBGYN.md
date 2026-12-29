@@ -24,3 +24,23 @@
 - ยา/เกณฑ์: 78B 22 (indomethacin 50–100 → 25–50 mg) · 78B 33 (nitrofurantoin ป้องกัน) · 78B 64 (KCl/Na 8–10) · 78B อื่นๆ 4 (insulin 0.7–1.0 U/kg) · 78D Infection 4 (ceftriaxone 1–2 g) · 78D ANC 4 (oseltamivir) · 78C Gyn Anatomy 3 (lidocaine 4.5 mg/kg) · 78B 6 (PUQE) · 78B 65 (Lynch) · 78C Second half bleeding 1 (เป้ากู้ชีพ)
 - 78B 37 และ 78D Medical 3: HbA1c >10% พิการ 20–25% (ADA บอกแค่เพิ่มตามค่า ไม่ให้ร้อยละ)
 - 78C ANC 2: คาร์โบไฮเดรต 35–45% (ADA 2026 ให้ขั้นต่ำ 175 g ≈ 35%)
+## รอบ 2 (29 ธ.ค. 2026 ช่วงเย็น) เปิดแหล่งเพิ่ม 52 จุด · เหลือราว 423 จุด
+| แหล่งที่เปิด | จุดที่ตรง | จุดที่แก้ |
+|---|---|---|
+| ACOG Clinical Consensus 4 (สไลด์สรุป UTHSC 2024) · PMC7123818 Table 2 | 78B 33 เพาะซ้ำ 1–2 สัปดาห์ · 78D Infection 4 (48–72 ชม.) = 2 | 78B 33 nitrofurantoin 50–100 → 100 mg และ "ลด 70–80%" → 20–35% เหลือ 1–4% = 2 · 78D Infection 4 ceftriaxone 1–2 → 1 g = 1 · 78D Infection 5 เพาะเลือดขึ้น → ราว 1 ใน 5 = 1 |
+| OBG Management 2013 + trial protocols (indomethacin) | 78B 22 = 3 | – |
+| GeneReviews / CDC Lynch | 78B 65 = 4 · 78B 60 (<50 ปี) = 1 | – |
+| ACOG PB 190 (ผ่าน Iowa, Prisma, AAFP 2015) | 78B อื่นๆ 4 (0.7–1.0 · 2–3) · 78C ANC 2 (2–3) = 3 | 78C ANC 2 คาร์โบไฮเดรต 35–45 → 33–40% = 1 |
+| Endotext + ACOG 2005 + cohort 2021 (HbA1c กับพิการ) | – | 78B 37 และ 78D Medical 3 → ≤6% 1–3% · ใกล้ 10% 20–25% (รุ่นใหม่ราว 10%) = 5 |
+| RCOG GTG 69 (2024) · MSD Manual (HG) | 78B 64 (1–2 L · เป็นซ้ำ 15%+) · 78B 6 (≥13) = 3 | – |
+| Queensland Health PPH-MHP · OBG Management 2007 | 78C Second half bleeding 1 = 3 | – |
+| CDC (flu) | 78D ANC 4 = 3 | – |
+| Johns Hopkins (pudendal) | 78C Gyn Anatomy 3 (10 mL ต่อข้าง) = 1 | – |
+| Baylor antepartum guideline 2025 (อ้าง ACOG) | 78C Fetal surveillance 1 = 1 | – |
+| สปสช. 2569 (ข่าว) | 78D Cervical screening 3 (30–59) = 1 | – |
+| ACOG VBAC ผ่าน AAFP 2011 | 78C Second half bleeding 2 (60–80) = 1 | – |
+| Fertil Steril 2007 (MTX กับ hCG) | – | 78C First half bleeding 4 "สำเร็จ 95%" → ต่ำกว่า 5,000 = 1 |
+| คำนวณซ้ำ / REFS_OBGYN | 78C อื่น ๆ 2, Gyn อื่น ๆ 2, First half 9 · 78D Infertility 1, Cervical 1 · 79B อื่น ๆ 3, Infection 7 = 10 | – |
+**เปลี่ยนเป็นกลไก 5 ตัวเลข:** 78B 64 (อัตราแก้ Na) · 78D Infection 5 (ARDS 1–8%) · 78C Labor 7 (TOLAC แยกตามเหตุ)
+**ยังไม่แน่ใจ:** 78C Gyn Anatomy 3 lidocaine 4.5 mg/kg (เห็นในแหล่งของทารกเท่านั้น) · 78B 6 เส้นแบ่ง ≤6 / 7–12
+- แก้เลขข้อที่ขึ้นเว็บแล้ว: `python3 kit78/numfix.py data_obgyn < แก้.json` (แก้ src_len และแพตช์พร้อมกัน)
