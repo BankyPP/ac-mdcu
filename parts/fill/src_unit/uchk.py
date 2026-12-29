@@ -4,7 +4,7 @@ L=sys.argv[1];l=L.lower();R='/home/claude/ac-mdcu/'
 O={q['n']:q for q in json.load(open(R+f'parts/{L}_orig.json'))['QB']}
 T=lambda x:re.sub(r'<[^>]+>','',x if isinstance(x,str) else ' '.join(x))
 BAD=('นอกสไลด์','ถ้าโจทย์','คนนี้','ผู้ป่วยรายนี้','คนไข้รายนี้','รายเดียวกัน','จะถูกถ้าถาม','จะถูกถ้าคำถาม','ในบทนี้','นักศึกษา')
-G=dict(interp=100,why=350,wrong=110,trap=100,summary=350,opinion=150,variants=240)
+G=dict(interp=40,why=40,wrong=40,trap=40,summary=120,opinion=40,variants=160)   # 29 ธ.ค. 2026: แต่ละช่องยาวเท่าไรก็ได้ · รวม 5 ช่องต้อง 2,341–3,052 ตรวจที่ tools/style_gate.js (kit78/LENGTH_RULE.md)
 err=[]
 for f in sys.argv[2:]:
   for k,q in json.load(open(f)).items():
@@ -36,7 +36,7 @@ for f in sys.argv[2:]:
       if f"{l.replace('.','')}_p{p}" not in q['kimg']:e('why/opinion อ้างสไลด์หน้า '+p+' ที่ไม่อยู่ใน kimg')
     for p in re.findall(r'ชีท(?: อ\.\S+)?หน้า (\d+)',q['why']+q['opinion']):
       if f"{l.replace('.','')}s_p{p}" not in q['kimg']:e('why/opinion อ้างชีทหน้า '+p+' ที่ไม่อยู่ใน kimg')
-    if not(5<=len(q['summary'])<=7):e('summary ต้อง 5–7 bullet')
+    if len(q['summary'])<3:e('summary ต้อง ≥3 bullet')
     if not(3<=len(q['variants'])<=4):e('variants ต้อง 3–4')
     for fl in ('interp','why','trap','opinion'):
       if len(T(q[fl]))<G[fl]:e(f'{fl} สั้น {len(T(q[fl]))}<{G[fl]}')

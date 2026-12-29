@@ -103,9 +103,9 @@ for tab in ('OSCE','MEQ'):
             if w and '-t' in sys.argv:e.append('ไม่ถึงเป้าความยาว')
         q.pop('_ord',0);q.pop('_f',0)
         ps=q.pop('pages'); q['notes']=notes(ps); q['kimg']=[f'r04_p{p}' for p in ps]; q['src']=f'{FN} · หน้า {", ".join(map(str,ps))}'; q['_p']=ps
-        r=subprocess.run(['node','-e',"const {check}=require('./tools/style_gate.js');console.log(check(JSON.parse(require('fs').readFileSync(0,'utf8')),'unit').map(x=>x.f+': '+x.m).join(' · '))"],input=json.dumps(q),capture_output=True,text=True)
+        r=subprocess.run(['node','-e',"const {check,load}=require('./tools/style_gate.js'),O=load();console.log(check(JSON.parse(require('fs').readFileSync(0,'utf8')),'unit').filter(x=>!O.has(x.id)).map(x=>x.f+': '+x.m).join(' · '))"],input=json.dumps(q),capture_output=True,text=True)
         if r.stdout.strip() or r.returncode:e.append(r.stdout.strip() or r.stderr[-200:])
-        e+=[f'   ↳ {c} {len(T(w))}: {T(w)[:22]}' for c,w in q['wrong'].items() if not 110<=len(T(w).replace('&lt;','<').replace('&gt;','>'))<=240]
+        e+=[f'   ↳ {c} {len(T(w))}: {T(w)[:22]}' for c,w in q['wrong'].items() if len(T(w).replace('&lt;','<').replace('&gt;','>'))<40]
         if '-v' in sys.argv:print(tab,n,'ABCDE'[a],sum(len(T(x)) for x in [q['interp'],q['why'],q['trap'],q['opinion'],*q['wrong'].values(),*q['summary'],*q['variants']]))
         if e:bad+=1;print(f'✗ {tab} {n}: '+' | '.join(e),flush=True)
         QB.append(q)

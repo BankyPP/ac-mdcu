@@ -10,7 +10,8 @@ const MINL={interp:100,why:350,wrong:100,trap:120,sumN:5,sum:600,bullet:15,opini
 const GATE={interp:1,why:1,wrong:1,trap:1,sumN:1,sum:1,bullet:1,opinion:1,varN:1,variants:1,variant:1};
 // ด่านความลึกระดับ Subspe 78 (ผู้ใช้สั่ง 26 พ.ย. 18:10 + 28 พ.ย. 12:31 "ให้วอร์ดหน้าได้เฉลยที่มีคุณภาพ") — explain_gate.js ใช้กับแพตช์ zq*/zz* ทุกวอร์ด
 //   ตั้งจากมัธยฐาน 78 (interp 181 · why 504 · trap 217 · summary 755 · opinion 193 · variants 401) ที่ราว p25 · ชุดต้นแบบที่ยกเว้น: parts/explain/<slug>/_depth_exempt.txt
-const DEPTH78={interp:120,why:350,wrong:110,trap:130,sumN:5,sum:550,bullet:15,opinion:120,varN:4,variants:300,variant:40};
+//   29 ธ.ค. 2026: ผู้ใช้สั่ง "แต่ละพาร์ทจะเขียนเท่าไหร่ก็ได้ แต่รวมทุกช่องต้องอยู่ในช่วง" → ตรงนี้เหลือแค่กันช่องว่าง + เนื้อหาบังคับ · ความยาวรวมตรวจที่ tools/style_gate.js (tools/len_rule.json)
+const DEPTH78={interp:40,why:40,wrong:40,trap:40,sumN:3,sum:120,bullet:15,opinion:40,varN:4,variants:160,variant:20};
 const BANNED=/นอกสไลด์|จะถูกถ้า\s*คำถาม/;
 const txt=v=>T(typeof v==='string'?v:JSON.stringify(v));
 // คืนรายการปัญหา [{f:ฟิลด์, m:เหตุผล}] · ว่าง = ผ่าน

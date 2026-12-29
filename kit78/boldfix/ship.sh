@@ -17,5 +17,5 @@ print('เปลี่ยนตัวหนา',sum(a[k]!=b.get(k) for k in a),'
 P
 I=; case $D in si/*) I="--inst si";; esac   # วอร์ดของเว็บ SI ต้อง build ด้วย --inst si
 python3 build_site.py $I >/tmp/bf3.txt 2>&1 || { tail -8 /tmp/bf3.txt; exit 1; }
-git add kit78/boldfix "parts/explain/$SL" "$D/explain.js" tools/style_old.bin docs; git commit -qm "$M"
+git add kit78/boldfix "parts/explain/$SL" "$D/explain.js" tools/style_old_29dec.bin docs; git commit -qm "$M"
 git push -q origin HEAD:main && echo "PUSHED $(git rev-parse --short HEAD)"; grep -oh 'const BUILD="[^"]*"' docs/index.html docs/si/index.html 2>/dev/null
