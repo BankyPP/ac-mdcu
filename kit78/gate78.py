@@ -48,8 +48,8 @@ if any('data_obgyn' in p for p in sys.argv[2:]):
   n=[k for k,v in D.items() if not re.search('RTCOG|ACOG|Williams',v['guide'])]
   if n:print(f'⚠ เตือน (ไม่บล็อก): {len(n)} ข้อไม่มี RTCOG/ACOG/Williams ใน guide — อ่าน kit78/REFS_OBGYN.md แล้วเช็กว่าไม่มีแหล่งลำดับ 1 จริง:',' · '.join(n[:15]))
 sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)))
-from nocase import nocase
-nc=[k for p in sys.argv[2:] if p!='-v' for k in json.load(open(p)) if k in A and nocase(A[k].get('stem'))]
+from nocase import nocase,web
+nc=[k for p in sys.argv[2:] if p!='-v' for k in json.load(open(p)) if k in A and nocase(web(A[k]))]
 if nc:print(f'⚠ เตือน (ไม่บล็อก) โจทย์ยังไม่เป็นเคส {len(nc)} ข้อ → ทำเป็นเคสตาม kit78/CASE_RULE.md ในรอบเดียวกัน: '+' · '.join(nc[:12]))
 if rep:print('⚠ เตือน (ไม่บล็อก) วลีเดิมซ้ำ ≥3 ช่อง ตัดออกแล้วใส่ความรู้ใหม่แทน:\n  '+'\n  '.join(rep))
 print('\n'.join(err) if err else 'OK',len(err))
