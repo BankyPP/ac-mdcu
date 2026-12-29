@@ -24,6 +24,7 @@ for k,a in N.items():
     S=list(q['summary'])
     for i,t in a.get('sa',{}).items():S[int(i)]=j(S[int(i)],t)
     o['summary']=S+a.get('s',[])
+  if len(re.sub('<[^>]+>','',a.get('o','x'*40)))<18:print('⚠ ความเห็นที่เติมสั้นจนเหมือนเติมคำ:',k,a['o'])
   if 'o' in a:o['opinion']=j(q['opinion'],a['o'])
   if 'm' in a:o['mnemonic']=a['m']
   if 'v' in a:

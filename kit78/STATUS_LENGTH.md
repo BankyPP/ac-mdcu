@@ -7,6 +7,8 @@ MEQ/OSCE (กล่องสรุปข้อ) ต่ำกว่าทั้�
    · อ่านแบบย่อประหยัดกว่า: `python3 kit78/showc.py /tmp/all.json "MDCU78|RoB|" 0 8` · อ่านฉบับรวมก่อน ship: `kit78/readm.py`
 2. เขียน `kit78/src_len/<ชุด>_NN.py` (ดูตัวอย่าง 79B_01.py) → `kit78/addk.py` → แพตช์ `parts/explain/<slug>/zzL_<ชุด>_NN.json`
 3. `python3 kit78/gate78.py /tmp/all.json <แพตช์> -v` = OK 0 → สุ่มอ่าน ≥10% → `bash kit78/ship.sh <DIR> "ข้อความ"`
+· ความเห็น/ช่วยจำ/โจทย์ใหม่ที่สั้น ให้เติมข้อมูลที่มีประโยชน์จริง (≥18 ตัวอักษร) ห้ามเติมคำลอย ๆ เช่น "ในข้อนี้" ให้ครบเลข · รันเร็ว: `bash kit78/runl.sh /tmp/all.json <slug> <ชุด_NN> -v`
 ## ความคืบหน้า
 - OB-GYN 79B: **ครบ 54/54** (zzL_79B_01–04)
-- **ถัดไป:** 78B → 78C → 78D → 77A–C → 76B–C → YUZU แล้ว Gyne SI แล้ว Ped
+- OB-GYN 78B: **ครบ 80/80** (zzL_78B_01–04)
+- **ถัดไป:** 78C → 78D → 77A–C → 76B–C → YUZU แล้ว Gyne SI แล้ว Ped
