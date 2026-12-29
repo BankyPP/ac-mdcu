@@ -50,7 +50,7 @@ if any('data_obgyn' in p for p in sys.argv[2:]):
 sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)))
 from nocase import nocase,web
 nc=[k for p in sys.argv[2:] if p!='-v' for k in json.load(open(p)) if k in A and nocase(web(A[k]))]
-if nc:print(f'⚠ เตือน (ไม่บล็อก) โจทย์ยังไม่เป็นเคส {len(nc)} ข้อ → ทำเป็นเคสตาม kit78/CASE_RULE.md ในรอบเดียวกัน: '+' · '.join(nc[:12]))
+if nc:print(f'⚠ เตือน (ไม่บล็อก) โจทย์ไม่มีผู้ป่วย {len(nc)} ข้อ → ถ้าถามเป็นเคสได้ให้ทำตาม kit78/CASE_RULE.md ถ้าไม่ได้ให้คงคำถามเดิม: '+' · '.join(nc[:12]))
 if rep:print('⚠ เตือน (ไม่บล็อก) วลีเดิมซ้ำ ≥3 ช่อง ตัดออกแล้วใส่ความรู้ใหม่แทน:\n  '+'\n  '.join(rep))
 print('\n'.join(err) if err else 'OK',len(err))
 sys.exit(1 if err else 0)
