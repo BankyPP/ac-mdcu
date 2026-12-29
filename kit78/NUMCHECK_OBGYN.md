@@ -68,3 +68,24 @@
 | ABM protocol 20 | Puerperium 1 คัดเต้าวันที่ 3–5 = 1 | – |
 | REFS_OBGYN (OB 63-025) | Labor 1 ฟัง FHR ระยะเบ่ง 15/5 นาที = 1 | – |
 - 79B ที่ยังไม่ได้เปิดแหล่ง: ANC 2, 3, 5 · Labor 1 (ฝีเย็บ 3–4) · Fetal surveillance 1 (20–30 bpm) · Puerperium 3 · First half 2 · Second half 1 · Hypertensive 3 · Multifetal 2 (1 ใน 20) · GTD 1 · อื่น ๆ 4, 6 (วันที่ 20–24), 8 (เดือนที่ 3–6), 10 · Gyn Anatomy 2 · Dysmenorrhea 1 · Sexual assault 1 · Ovarian neoplasm 1, 2 · Cervical screening 1
+
+## รอบ 4 (30 ธ.ค. 2026 02:30) เปิดแหล่งเพิ่ม 25 จุด (ตรง 22 · แก้ 3 · ไม่นับจุดที่นับไปแล้วในรอบ 1–3) · เหลือราว 387 จุด · จุดที่เคยไม่แน่ใจทั้ง 3 จุดปิดแล้ว
+| แหล่งที่เปิด | จุดที่ตรง | จุดที่แก้ |
+|---|---|---|
+| Pfizer/FDA lidocaine label · Iowa Protocols | 78C Gyn Anatomy 3 lidocaine ไม่ผสม epinephrine 4.5 mg/kg (รวมไม่เกิน 300 mg) = 1 | – |
+| PUQE-24 (BMJ Open 2020 PMC7202694 · Koren 2002 · NSW Health) | 78B 6 เส้นแบ่ง ≤6 / 7–12 / ≥13 ใน 24 ชม. = 2 | – |
+| CDC STI 2021 anogenital warts (เปิดหน้าปัจจุบัน) | YUZU 10.14 หูดกลับซ้ำใน 3 เดือนแรก = 1 (ไม่ใช่แค่ฉบับ 1993) | – |
+| CDC STI 2021 chlamydia | 78C STD 3 pneumonia 1–3 เดือน = 1 | 78C STD 3 และ 77A ตาอักเสบทารก วันที่ 5–14 → 5–12 = 2 |
+| CDC STI 2021 BV | – | 78C STD 2 Amsel "ไวราว 90%" → จำเพาะ 94–99% ไว 37–70% เทียบ Nugent = 1 |
+| CDC STI 2021 candidiasis · herpes | 78C STD 7b (10–20%) · 78C Infection 2 (400 mg x3) = 2 | – |
+| ACOG CO 764/831 (ผ่าน SMFM, Lamaze) | 78C Labor 10 (เคย classical ผ่า 36–37) = 1 | – |
+| ACOG/SMFM OCC 10 (สรุป) · Baylor 2025 | 78B 24 (32 สัปดาห์หรือก่อนอายุครรภ์เดิม 1–2 สัปดาห์ · คลอด 39) = 2 | – |
+| SOGC (CAPS) · SFP 2025 · PMC7403257 | 78B 41 (7–14 วัน · hCG ลด ≥80%) = 2 | – |
+| AAFP 2020 shoulder dystocia (อ้าง ACOG) | 78C Puerperium 2 (ถาวรราว 10% = ฟื้น 80–90%) = 1 | – |
+| CDC Pink Book varicella | 78D ANC 5 (<2% ใน 20 สัปดาห์แรก · ห่าง ≥4 สัปดาห์) = 2 | – |
+| Am J Perinatol 2024 (เป้า 70–110) | 78C ANC 7 คุมน้ำตาลช่วงคลอด = 1 | – |
+| ASCCP 2006 (ผ่าน OBG Management 2011) | 78D Cervical 2 (9–38% · 3–17%) = 2 | – |
+| REFS_OBGYN | 78C Hypertensive 2 (หายใจ 12–14 · ปัสสาวะ 25–30) · 78B 20 (LDH 600) = 3 | – |
+| คำนวณซ้ำ | 78C Second half 3 (60 ÷ 300 = 20%) = 1 | – |
+- เปิดไม่ได้: หน้า ACOG (OCC stillbirth, CO 797), NEJM Lei 2020, CDC vitamin K, CDC syphilis overview → จุดเหล่านั้นยังไม่นับ
+- ที่เหลือเป็นระยะเวลานัด ความถี่โรค ร้อยละความสำเร็จเป็นหลัก · ⚡ WebFetch หน้า CDC/AAFP ประหยัดกว่า WebSearch มาก (ราว 200 ต่อ 5,000 tokens) ถามหลายจุดในคำสั่งเดียว
