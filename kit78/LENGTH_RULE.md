@@ -35,7 +35,7 @@
 
 ด่านวัดความยาวได้ แต่ไม่รู้ว่าเนื้อหา "ครบและเหมาะ" → ก่อนขึ้นเว็บทุกชุด สุ่มอ่านเฉลยจริงอย่างน้อย 10% (ขั้นต่ำ 2 ข้อ) เทียบหัวข้อ "เติมอะไร" แล้วรายงานว่าอ่านกี่ข้อ
 
-## งานแก้ข้อเก่า (ลำดับที่ผู้ใช้สั่ง): OB-GYN MDCU → Gyne SI → Ped MDCU (แต่ละวอร์ดทำ MCQ แล้วต่อ MEQ/OSCE) · **Subspe Sx ไม่ต้องแก้ สอบไปแล้ว (ผู้ใช้สั่ง 29 ธ.ค. 2026 09:14)**
+## งานแก้ข้อเก่า (ลำดับล่าสุด ผู้ใช้สั่ง 29 ธ.ค. 2026 09:26): 1) MCQ OB-GYN MDCU → 2) MCQ Gyne SI → 3) MEQ/OSCE OB-GYN MDCU → 4) MEQ/OSCE Gyne SI → 5) MCQ+MEQ+OSCE Ped MDCU → 6) Unit round NL เฉพาะข้อที่ไม่เข้ากฎ (สั้น 1,510 · ยาว 41) · Subspe Sx ไม่ต้องแก้ สอบไปแล้ว
 - MEQ/OSCE: ดึงข้อ `node kit78/dump_st.js <DIR> /tmp/st.json` · แก้ใน `parts/station_explain/<slug>/` · ด่าน `gate_st.py` · รวม `tools/station_explain_build.py <slug>` (`addk.py` ใช้กับ MCQ เท่านั้น เพราะ wrong ของ MEQ/OSCE เป็น list)
 - วิธี: `kit78/BRIEF_DEEPEN.md` · เก็บข้อความเดิมที่ดีไว้ เติมส่วนที่ขาด · แพตช์ `parts/explain/<slug>/zzL_<ชุด>_NN.json` (OB-GYN มีแพตช์ชื่อ zqZ_* อยู่แล้ว ชื่อ zzL_ เรียงหลังสุดจึงทับได้)
 - ขึ้นเว็บ: `bash kit78/ship.sh <DIR> "ข้อความ"` · สถานะ: `kit78/STATUS_LENGTH.md`
