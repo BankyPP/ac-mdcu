@@ -56,3 +56,15 @@
 ## YUZU_12–17 (30 ธ.ค. 2026) — เติมกลไก/วิธีแยกโรคล้วน
 - `numadd.py` เจอ 2 จุดระหว่างเขียน (38.2, 39.14) แก้เป็นคำที่ไม่ใช้ตัวเลขแล้ว เหลือเพียงชื่อสาร CA-125/CA 19-9 (39.12) · ไม่มีขนาดยาหรือเกณฑ์ใหม่ จึงไม่ได้เปิดแหล่งเพิ่ม
 - YUZU_16–17: เหลือตัวเลข 2 จุด เป็นการแปลงจากตัวเลขในข้อเดิม (45.1 เสี่ยง 1:150 = ปกติ 149 คน · 46.1 เสี่ยง 3% = ไม่เป็น 97 ใน 100)
+
+## รอบ 3 (30 ธ.ค. 2026) 79B เปิดแหล่งเพิ่ม 13 จุด · เหลือราว 410 จุด
+| แหล่งที่เปิด | จุดที่ตรง | จุดที่แก้ |
+|---|---|---|
+| Kansas PQC / Texas Children's (อ้าง ACOG PB 222, 203) | Hypertensive 1 วัดซ้ำ 10–20 นาที · Hypertensive 2 (140–159/90–109 ไม่ต้องให้ยาฉุกเฉิน) = 2 | – |
+| AHRQ · NICHD | Fetal surveillance 2 recurrent ≥50% ใน 20 นาที = 1 | – |
+| SMFM Consult #37 (ยืนยันซ้ำ 2024) | Second half bleeding 2 vasa previa รับไว้ 30–34 สัปดาห์ = 1 | – |
+| PMC3679607 · GLOWM | อื่น ๆ 6 แฝดไข่ใบเดียว 1–3 · 8–12 · 13 = 3 | – |
+| StatPearls fetal circulation · MHNP 2015 | อื่น ๆ 7 LV 65 · RV 55 · อื่น ๆ 8 หัวใจเริ่มวันที่ 22 = 3 | อื่น ๆ 7 umbilical artery ~58% → ราว 55% = 1 |
+| ABM protocol 20 | Puerperium 1 คัดเต้าวันที่ 3–5 = 1 | – |
+| REFS_OBGYN (OB 63-025) | Labor 1 ฟัง FHR ระยะเบ่ง 15/5 นาที = 1 | – |
+- 79B ที่ยังไม่ได้เปิดแหล่ง: ANC 2, 3, 5 · Labor 1 (ฝีเย็บ 3–4) · Fetal surveillance 1 (20–30 bpm) · Puerperium 3 · First half 2 · Second half 1 · Hypertensive 3 · Multifetal 2 (1 ใน 20) · GTD 1 · อื่น ๆ 4, 6 (วันที่ 20–24), 8 (เดือนที่ 3–6), 10 · Gyn Anatomy 2 · Dysmenorrhea 1 · Sexual assault 1 · Ovarian neoplasm 1, 2 · Cervical screening 1
