@@ -278,6 +278,14 @@ details.pre[open]>summary{margin-bottom:8px}
 .yr .yh.yh-all::after{content:"ทั้งปี";font-family:var(--body);font-weight:500;font-size:11.5px;border:1px solid var(--rule);border-radius:999px;padding:1px 8px;color:var(--muted)}
 .yr .yh.yh-all[aria-pressed="true"]::after{content:"✓ ทั้งปี";background:var(--ink);border-color:var(--ink);color:var(--paper)}
 .yr .yh.yh-all:focus-visible{outline:2px solid var(--form);outline-offset:2px}
+/* set split by chapter (YUZU, 30 Dec 2026): heading "ทั้งหมด" + fold button; chapter chips hidden until opened */
+.yr.chyr .yh.yh-all::after{content:"ทั้งหมด"}
+.yr.chyr .yh.yh-all[aria-pressed="true"]::after{content:"✓ ทั้งหมด"}
+.chyr .chhd{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-bottom:6px}
+.chyr .chhd .yh{margin-bottom:0}
+.chyr .chsum{margin:0 0 6px}
+.chyr .chips[hidden],.chyr .chsum[hidden]{display:none}
+.chyr .chips .chip{white-space:normal;text-align:left}
 /* ชื่อกับจำนวนต้องเว้นห่างกันเสมอ เช่น "Imaging 30" ไม่ใช่ "Imaging30" (ผู้ใช้สั่ง 27 ธ.ค. 2026) — เว้นวรรคจริงใน HTML หน้า span จำนวน + margin นี้ · ทุกหน้า ไม่ใช่เฉพาะ .mqv */
 .chip .c,.chip .cnt{font-family:var(--num);font-size:11.5px;opacity:.75;margin-left:2px}
 .stack{display:flex;flex-direction:column;gap:10px;margin-top:16px}

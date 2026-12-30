@@ -4462,7 +4462,7 @@ function homeResume(P,p){qRestore();const W=W_(),out=[],s=P.sess;
   if(s&&!s.tab&&s.list&&s.list.length&&s.ph===p){const a=Object.keys(s.ans).length;if(a<s.list.length||s.chill)out.push({k:"sess",t:Math.max(s.vt||0,s.ts||0),title:s.title,d:`ทำไป ${a}${s.chill?"":"/"+s.list.length} ข้อ · ล่าสุดอยู่ข้อ ${s.cur+1}${QR&&!QR.done&&QR.ward===ward&&s.kind==="quality"?" · กำลังจับเวลา":""}`});}
   const sv=P.svc[p];
   if(sv&&(sv.vt||sv.cur)&&W.QB.length){const L=svcList().filter(q=>!q.notice),d=L.filter(q=>lockedAns(P,p,q.uid)!==undefined).length,c=L.find(q=>lockedAns(P,p,q.uid)===undefined);
-    if(L.length&&d<L.length){const ss=selSets(),nm=(sv.set==="all"?"ทุกชุด":ss.length>2?`${ss.slice(0,2).join(", ")} +${ss.length-2} ชุด`:ss.join(", "))+(tgActive(sv.tg)?` · ${sv.tg.tags.length} Tag`:"");
+    if(L.length&&d<L.length){const cn=!sv.ch||sv.ch==="all"?0:sv.ch.split("|").length,ss=selSets().map(k=>cn&&chWhole(W,k)?`${k.trim()} ${cn} บท`:k.trim()),nm=(sv.set==="all"?"ทุกชุด":ss.length>2?`${ss.slice(0,2).join(", ")} +${ss.length-2} ชุด`:ss.join(", "))+(tgActive(sv.tg)?` · ${sv.tg.tags.length} Tag`:"");
       out.push({k:"svc",t:sv.vt||0,title:"Service round · "+nm,d:`ทำไป ${d}/${L.length} ข้อ${c&&!c.notice?` · ไปข้อแรกที่ยังไม่ทำ${ss.length===1?"":" "+esc(setKey(c))} ข้อ ${c.id}`:""}`});}}
   const H=P.rsHide||{};return out.filter(x=>!(H[x.k+"|"+p]>=x.t)).sort((a,b)=>b.t-a.t);}
 function startSess(kind,title,uids,extra){
@@ -4562,29 +4562,57 @@ function tgLine(all,g,onOff,onEdit){const el=$("tgLine");if(!el)return;if(!tgAct
   el.hidden=false;$("tgLEdit").onclick=onEdit;$("tgLOff").onclick=onOff;}
 function tgAllQ(W){if(!W._tgAll){const s=new Set();W.QB.forEach(q=>qTags(q).forEach(t=>s.add(t)));W._tgAll=tgSort([...s].map(t=>[t,t]));}return W._tgAll;}
 
+/* a chaptered set with no Ro (YUZU: W.CHAP["YUZU "]) — in the year pickers of Service / Quality / Advisor every chapter is its own chip, like a Ro
+   (user 30 Dec 2026). The chips stay folded behind "เลือกบท"; the heading's "ทั้งหมด" is always there. Pick key = setKey+"บท <n>"; the whole set is stored as its plain setKey,
+   so picks saved before this still work */
+const chWhole=(W,k)=>!!(W.CHAP&&W.CHAP[k])&&/ $/.test(k);
+const pkKey=(W,q)=>{const k=setKey(q);return chWhole(W,k)?k+"บท "+chOf(q):k;};
+const pkOf=(W,k)=>{if(!chWhole(W,k))return [k];const c=W._chK||(W._chK={});return c[k]||(c[k]=[...new Set(W.QB.filter(q=>setKey(q)===k).map(q=>pkKey(W,q)))]);};
+const pkAll=W=>W.sets.flatMap(k=>pkOf(W,k));
+const pkIn=(W,L)=>{const ok=new Set(pkAll(W));return new Set((L||[]).flatMap(k=>W.sets.includes(k)?pkOf(W,k):ok.has(k)?[k]:[]));};
+const pkPack=(W,sel)=>W.sets.flatMap(k=>{const a=pkOf(W,k),b=a.filter(x=>sel.has(x));return b.length===a.length?[k]:b;});
+const CHOPEN={};
+/* one year of a picker · cnt(questions) = how many are done · attr = the page's own data-* name */
+function yrHTML(W,y,sel,attr,cnt){const ks=W.sets.filter(k=>W.QB.some(q=>q.set===y&&setKey(q)===k)),ch=ks.length===1&&chWhole(W,ks[0])?ks[0]:"";
+  const chip=(k,t)=>{const qs=W.QB.filter(q=>(ch?pkKey(W,q):setKey(q))===k),g=pcChip(cnt(qs),qs.length);return `<button class="chip${g.c}" data-${attr}="${esc(k)}" aria-pressed="${sel.has(k)}"${g.s}>${esc(t)} <span class="c">${g.t}</span></button>`;};
+  if(!ch)return `<div class="yr">${YHD(y)}<div class="chips">${ks.map(k=>chip(k,k.slice(y.length).trim()||"ทั้งชุด")).join("")}</div></div>`;
+  const C=W.CHAP[ch],L=pkOf(W,ch),all=W.QB.filter(q=>setKey(q)===ch),g=pcChip(cnt(all),all.length),op=!!CHOPEN[ch];
+  return `<div class="yr chyr"><div class="chhd"><div class="yh" role="button" tabindex="0" title="แตะเพื่อเลือก/ยกเลิกทุกบท">${esc(y)}</div><button class="chip chtog${g.c}" type="button" data-chtog="${esc(ch)}" aria-expanded="${op}"${g.s}><span class="cht">${op?"▾ ซ่อนบท":"▸ เลือกบท"}</span> <span class="c">${g.t}</span></button></div><p class="hint chsum" hidden></p><div class="chips"${op?"":" hidden"}>${L.map(k=>{const c=k.slice((ch+"บท ").length);return chip(k,/^\d+$/.test(c)?"บท "+c+(C[c]?" · "+C[c]:""):C[c]||c);}).join("")}</div></div>`;}
+document.addEventListener("click",e=>{const b=e.target.closest&&e.target.closest("[data-chtog]");if(!b)return;const k=b.dataset.chtog,op=CHOPEN[k]=!CHOPEN[k];b.setAttribute("aria-expanded",op);b.querySelector(".cht").textContent=op?"▾ ซ่อนบท":"▸ เลือกบท";b.closest(".yr").querySelector(".chips").hidden=!op;});
+/* pick / un-pick many chips in one go (the page sets this when it draws) — 48 chapters would otherwise redraw the page 48 times */
+let yrBulk=null;
+function yrSet(keys,on){const v=keys.map(x=>x[1]);if(yrBulk&&yrBulk.view===view&&keys.every(x=>x[0]==="data-"+yrBulk.a)){yrBulk.f(v,on);return;}
+  keys.forEach(([a,x])=>{const b=[...document.querySelectorAll(`[${a}]`)].find(z=>z.getAttribute(a)===x);if(b&&(b.getAttribute("aria-pressed")==="true")!==on)b.click();});}
+/* "3 ชุด" / "5 บท" / "2 ชุด + 5 บท" */
+const pkCnt=(W,sel)=>{const L=pkPack(W,sel),a=L.filter(k=>W.sets.includes(k)).length,b=L.length-a;return [a?a+" ชุด":"",b?b+" บท":""].filter(Boolean).join(" + ");};
+const selSet=(sel,v,on)=>v.forEach(k=>{if(on)sel.add(k);else sel.delete(k);});
+
 /* ---------------- service round: choose sets ---------------- */
 function rService(){
   const W=W_(),P=P_(),p=ph(),QB=W.QB;
   if(!QB.length){$("main").innerHTML=`<div class="empty">ยังไม่มีข้อสอบในคลัง</div>`;return;}
-  const sel=new Set(P.pick.filter(k=>W.sets.includes(k)));
+  const sel=pkIn(W,P.pick);
+  {const c=P.svc[p].ch;if(c&&c!=="all"){const cs=c.split("|");P.pick.filter(k=>chWhole(W,k)).forEach(k=>{const L=pkOf(W,k),L1=L.filter(x=>cs.includes(x.slice((k+"บท ").length)));if(L1.length)L.forEach(x=>{if(!L1.includes(x))sel.delete(x);});});}}
   const years=[...new Set(QB.map(q=>q.set))];
   let h=`<h1 class="h2">Service round</h1><p class="sub">เลือกปีและ rotation ที่อยากทำ เลือกได้หลายชุด ไม่เลือกเลย = ทุกชุด · แตะชื่อปีเพื่อเลือกทุก Ro ในปีนั้น</p>`;
-  h+=years.map(y=>{const ks=W.sets.filter(k=>W.QB.some(q=>q.set===y&&setKey(q)===k));return `<div class="yr"><div class="yh" role="button" tabindex="0" title="แตะเพื่อเลือก/ยกเลิกทุก Ro ในปีนี้">${esc(y)}</div><div class="chips">${ks.map(k=>{const qs=QB.filter(q=>setKey(q)===k),d=qs.filter(q=>lockedAns(P,p,q.uid)!==undefined).length;const full=d===qs.length,pc=Math.round(d/qs.length*100);return `<button class="chip svchip${full?" done":""}" data-k="${esc(k)}" aria-pressed="${sel.has(k)}" style="--pc:${pc}%">${esc(k.slice(y.length).trim()||"ทั้งชุด")} <span class="c">${full?"✓ ครบ ":""}${d}/${qs.length}</span></button>`;}).join("")}</div></div>`;}).join("");
+  h+=years.map(y=>yrHTML(W,y,sel,"k",qs=>qs.filter(q=>lockedAns(P,p,q.uid)!==undefined).length)).join("");
   h+=`<p class="hint">แถบสีในปุ่ม = สัดส่วนที่ทำแล้วใน Phase ${p} · ✓ ครบ = ทำครบทุกข้อในชุดนั้นแล้ว</p>`;
   h+=`<div id="tgWrap"></div>`;
   h+=`<p class="statline" id="spN" style="margin-top:14px"></p>`;
   h+=`<div class="row2"><button class="btn ghost" id="spClear">ล้างที่เลือก</button><span class="spacer"></span><button class="btn primary" id="spGo">เริ่มทำ</button></div>`;
   $("main").innerHTML=h;
-  const allT=tgAllQ(W),tg=tgNorm(P.svc[p].tg,allT),tgPool=()=>QB.filter(q=>!sel.size||sel.has(setKey(q))),
+  const allT=tgAllQ(W),tg=tgNorm(P.svc[p].tg,allT),tgPool=()=>QB.filter(q=>!sel.size||sel.has(pkKey(W,q))),
     /* how many questions this start will give — like the Ward staff / Advisor rounds (user 17 Nov 2026, ทวทว) */
     paintN=()=>{const el=$("spN");if(!el)return;const L=tgPool().filter(q=>!q.notice&&tgPass(qTags(q),tg)),d=L.filter(q=>lockedAns(P,p,q.uid)!==undefined).length;
-      el.innerHTML=L.length?`จะได้ทำ <b>${L.length}</b> ข้อ${sel.size?` จาก ${sel.size} ชุด`:" (ทุกชุด)"}${tgActive(tg)?" ตาม Tag ที่เลือก":""} · ทำแล้ว ${d} · ยังไม่ทำ <b>${L.length-d}</b> ข้อ`:"ไม่มีข้อที่ตรงกับชุดและ Tag ที่เลือก";},
+      el.innerHTML=L.length?`จะได้ทำ <b>${L.length}</b> ข้อ${sel.size?` จาก ${pkCnt(W,sel)}`:" (ทุกชุด)"}${tgActive(tg)?" ตาม Tag ที่เลือก":""} · ทำแล้ว ${d} · ยังไม่ทำ <b>${L.length-d}</b> ข้อ`:"ไม่มีข้อที่ตรงกับชุดและ Tag ที่เลือก";},
     paintTg=()=>{paintN();const el=$("tgWrap");if(!el||!allT.length)return;const pool=tgPool(),cnt={};pool.forEach(q=>qTags(q).forEach(t=>{cnt[t]=(cnt[t]||0)+1;}));el.innerHTML=tgPanel(allT,tg,cnt,pool.filter(q=>tgPass(qTags(q),tg)).length);tgWire(el,tg,paintTg);};
   paintTg();
   document.querySelectorAll("[data-k]").forEach(b=>b.onclick=()=>{const k=b.dataset.k;if(sel.has(k))sel.delete(k);else sel.add(k);b.setAttribute("aria-pressed",sel.has(k));paintTg();});
-  $("spClear").onclick=()=>{sel.clear();tg.tags.length=0;document.querySelectorAll("[data-k]").forEach(b=>b.setAttribute("aria-pressed","false"));paintTg();};
+  yrBulk={view,a:"k",f:(v,on)=>{selSet(sel,v,on);document.querySelectorAll("[data-k]").forEach(b=>b.setAttribute("aria-pressed",sel.has(b.dataset.k)));paintTg();}};
+  $("spClear").onclick=()=>{sel.clear();tg.tags.length=0;document.querySelectorAll("[data-k]").forEach(b=>b.setAttribute("aria-pressed","false"));paintTg();yrPaint();yrAllPaint();};
   $("spGo").onclick=()=>{if(!tgPool().some(q=>tgPass(qTags(q),tg))){toast("ไม่มีข้อที่ตรงกับชุดและ Tag ที่เลือก");return;}
-    const order=W.sets;P.pick=[...sel].sort((a,b)=>order.indexOf(a)-order.indexOf(b));const s=P.svc[p];s.set=P.pick.length?P.pick.join("|"):"all";s.tg=tg;
+    const pk=pkPack(W,sel),s=P.svc[p];P.pick=W.sets.filter(k=>pkOf(W,k).some(x=>sel.has(x)));s.set=P.pick.length?P.pick.join("|"):"all";s.tg=tg;
+    if(W.sets.some(k=>chWhole(W,k))){const cs=W.sets.filter(k=>chWhole(W,k)&&!pk.includes(k)).flatMap(k=>pkOf(W,k).filter(x=>sel.has(x)).map(x=>x.slice((k+"บท ").length)));s.ch=cs.length?cs.join("|"):"all";}
     {const nx=svcNextTodo();if(nx)s.cur=nx.uid;else{toast("ทำครบทุกข้อในชุดที่เลือกแล้ว");const c=W.byU[s.cur];if(!c||!inSet(c)){const v=svcVisible();s.cur=(svcStart(v)||svcList()[0]).uid;}}}save();go(ward+"/svc");};
 }
 
@@ -4606,10 +4634,11 @@ document.addEventListener("click",e=>{if(e.target.closest&&!e.target.closest("[d
    (re-finding each by its data key, since some pages re-render after every click), so each page keeps its own saving logic. */
 function yrChipKey(b){for(const a of b.attributes)if(a.name.startsWith("data-"))return [a.name,a.value];return null;}
 function yrChips(yr){return [...yr.querySelectorAll(".chips button.chip")].filter(b=>!b.disabled&&b.getAttribute("aria-disabled")!=="true"&&yrChipKey(b));}
-function yrPaint(){document.querySelectorAll(".yr").forEach(yr=>{const h=yr.querySelector(".yh"),c=yrChips(yr);if(!h)return;h.classList.toggle("yh-all",c.length>1);if(c.length<2)return;h.setAttribute("aria-pressed",c.every(b=>b.getAttribute("aria-pressed")==="true"));});}
+function yrPaint(){document.querySelectorAll(".yr").forEach(yr=>{const h=yr.querySelector(".yh"),c=yrChips(yr);if(!h)return;h.classList.toggle("yh-all",c.length>1);if(c.length<2)return;const on=c.filter(b=>b.getAttribute("aria-pressed")==="true");h.setAttribute("aria-pressed",on.length===c.length);
+  const cs=yr.querySelector(".chsum");if(cs){const t=!on.length?"":on.length===c.length?"เลือกครบทุกบท":`เลือก ${on.length} บท: ${on.map(b=>/บท (\d+)$/.exec(yrChipKey(b)[1])).map((m,i)=>m?m[1]:on[i].firstChild.textContent.split("—")[0].trim()).join(", ")}`;if(cs.textContent!==t)cs.textContent=t;if(cs.hidden!==!t)cs.hidden=!t;}});}
 function yrToggle(h){const yr=h.closest(".yr"),c=yrChips(yr);if(c.length<2)return;const on=!c.every(b=>b.getAttribute("aria-pressed")==="true"),keys=c.map(yrChipKey);
-  keys.forEach(([a,v])=>{const b=[...document.querySelectorAll(`[${a}]`)].find(x=>x.getAttribute(a)===v);if(b&&(b.getAttribute("aria-pressed")==="true")!==on)b.click();});
-  yrPaint();toast(on?`เลือกทุก Ro ของ ${h.textContent.trim()} แล้ว`:`ยกเลิกทุก Ro ของ ${h.textContent.trim()} แล้ว`);}
+  const u=yr.classList.contains("chyr")?"บท":" Ro ",nm=h.textContent.trim();yrSet(keys,on);
+  yrPaint();yrAllPaint();toast(`${on?"เลือก":"ยกเลิก"}ทุก${u}ของ ${nm} แล้ว`);}
 document.addEventListener("click",e=>{const h=e.target.closest&&e.target.closest(".yr .yh");if(h&&h.classList.contains("yh-all")){e.preventDefault();yrToggle(h);return;}
   if(e.target.closest&&e.target.closest(".yr .chips"))setTimeout(()=>{yrPaint();yrAllPaint();},0);});
 document.addEventListener("keydown",e=>{if(e.key!=="Enter"&&e.key!==" ")return;const h=e.target.closest&&e.target.closest(".yr .yh.yh-all");if(h){e.preventDefault();yrToggle(h);}});
@@ -4624,7 +4653,7 @@ function yrAllPaint(){yrPickers().forEach(par=>{let has=yrAllHas(par);if(has==="
   if(b.textContent!==t)b.textContent=t;const pr=String(!n);if(b.getAttribute("aria-pressed")!==pr)b.setAttribute("aria-pressed",pr);});}
 document.addEventListener("click",e=>{const b=e.target.closest&&e.target.closest("[data-yrall]");if(!b)return;e.preventDefault();const par=b.closest(".yrall").parentElement;
   const keys=[...par.querySelectorAll(":scope>.yr .chips button.chip")].filter(x=>x.getAttribute("aria-pressed")==="true").map(yrChipKey).filter(Boolean);
-  keys.forEach(([a,v])=>{const x=[...document.querySelectorAll(`[${a}]`)].find(y=>y.getAttribute(a)===v);if(x&&x.getAttribute("aria-pressed")==="true")x.click();});
+  if(keys.length)yrSet(keys,false);
   setTimeout(()=>{yrPaint();yrAllPaint();},0);if(keys.length)toast("เลือกทุกชุดแล้ว");});
 {let yrT=0;new MutationObserver(()=>{if(yrT)return;yrT=requestAnimationFrame(()=>{yrT=0;yrPaint();yrAllPaint();});}).observe(document.getElementById("main")||document.body,{childList:true,subtree:true});}
 /* year groups for set keys "<year> <Ro>" (MEQ / OSCE pickers) — keys whose year can't be found stay in a plain row first */
@@ -5351,8 +5380,8 @@ $("qbVol").onchange=()=>{save();SND.play("ding");};
 
 function rQuality(){
   const W=W_(),P=P_(),p=ph(),q=qpS(),PG=qProgs();
-  if(q.mode!=="sets")q.mode="all";q.sets=(q.sets||[]).filter(k=>W.sets.includes(k));
-  const base=q.mode==="sets"?W.QB.filter(x=>!q.sets.length||q.sets.includes(setKey(x))):W.QB,pool=q.fresh?base.filter(x=>!atts(P,p,x.uid).length):base;
+  if(q.mode!=="sets")q.mode="all";const qSel=pkIn(W,q.sets);q.sets=pkPack(W,qSel);
+  const base=q.mode==="sets"?W.QB.filter(x=>!qSel.size||qSel.has(pkKey(W,x))):W.QB,pool=q.fresh?base.filter(x=>!atts(P,p,x.uid).length):base;
   if(!PG.some(x=>x.id===q.sel))q.sel=PG[0].id;
   let h=`<h1 class="h2">Quality round</h1><p class="sub">Speedrun ข้อสอบเก่า จับเวลาเป็นเซตแบบ OSCE · เลือกชุดจับเวลา แล้วเลือกว่าจะทำปีไหน หรือสุ่มจากทั้งคลัง</p>`;
   const live=!!(QR&&!QR.done&&QR.ward===ward&&P.sess&&P.sess.kind==="quality");
@@ -5361,8 +5390,8 @@ function rQuality(){
   {const chips=(id,list,cur)=>`<div class="chips" id="${id}">${list.map(([v,t])=>`<button class="chip" data-v="${esc(v)}" aria-pressed="${String(v)===String(cur)}">${t}</button>`).join("")}</div>`;
     h+=`<div class="yh" style="font-family:var(--num);font-weight:700;margin:14px 0 6px">ข้อสอบที่จะทำ</div>${chips("qMode",[["all","สุ่มจากข้อสอบเก่าทั้งหมด"],["sets","เลือกปีที่จะทำ"]],q.mode)}`;
     h+=`<p class="hint" style="margin:6px 0 0">${q.mode==="all"?"สุ่มลำดับจากข้อสอบเก่าทุกปีในคลัง ไม่ว่าเคยทำแล้วหรือยัง":"เหมือน Service round แต่จับเวลา — เรียงข้อตามชุดที่เลือก เลือกได้หลายชุด ไม่เลือกเลย = ทุกชุด · แตะชื่อปีเพื่อเลือกทุก Ro ในปีนั้น · แถบสี/ตัวเลข = ทำแล้ว/ทั้งหมด ใน Phase "+p}</p>`;
-    if(q.mode==="sets"){const sel=new Set(q.sets),years=[...new Set(W.QB.map(x=>x.set))];
-      h+=years.map(y=>{const ks=W.sets.filter(k=>W.QB.some(q=>q.set===y&&setKey(q)===k));return `<div class="yr"><div class="yh" role="button" tabindex="0" title="แตะเพื่อเลือก/ยกเลิกทุก Ro ในปีนี้">${esc(y)}</div><div class="chips">${ks.map(k=>{const qs=W.QB.filter(x=>setKey(x)===k),d=qs.filter(x=>atts(P,p,x.uid).length).length,g=pcChip(d,qs.length);return `<button class="chip${g.c}" data-qk="${esc(k)}" aria-pressed="${sel.has(k)}"${g.s}>${esc(k.slice(y.length).trim()||"ทั้งชุด")} <span class="c">${g.t}</span></button>`;}).join("")}</div></div>`;}).join("");}
+    if(q.mode==="sets"){const years=[...new Set(W.QB.map(x=>x.set))];
+      h+=years.map(y=>yrHTML(W,y,qSel,"qk",qs=>qs.filter(x=>atts(P,p,x.uid).length).length)).join("");}
     h+=`<label class="chk"><input type="checkbox" id="qFresh" ${q.fresh?"checked":""}><span>เฉพาะข้อที่ยังไม่เคยทำใน Phase ${p}</span></label>`;
     h+=`<p class="statline" style="margin-top:10px">รอบนี้มี <b>${pool.length}</b> ข้อ</p>`;}
   h+=`<label class="chk"><input type="checkbox" id="qMand" ${q.mand?"checked":""}><span><b>Mandatory</b> — หมดเวลาแล้วเปลี่ยนหน้าจอให้อัตโนมัติ: หมดเวลาตอบ = ส่งคำตอบที่เลือกไว้ (ไม่ได้เลือก = ข้าม + เสียง alarm) · จบช่วงพัก = ไปข้อต่อไป · ช่วงอ่านเฉลยเลื่อนดูข้อที่ทำไปแล้วได้</span></label>`;
@@ -5375,14 +5404,15 @@ function rQuality(){
   document.querySelectorAll("[data-pg]").forEach(b=>b.onclick=()=>{q.sel=b.dataset.pg;save();rQuality();});
   $("qMand").onchange=e=>{q.mand=e.target.checked;save();};
   document.querySelectorAll("#qMode [data-v]").forEach(b=>b.onclick=()=>{q.mode=b.dataset.v;save();rQuality();});
-  document.querySelectorAll("[data-qk]").forEach(b=>b.onclick=()=>{const k=b.dataset.qk,c=new Set(q.sets);if(c.has(k))c.delete(k);else c.add(k);q.sets=W.sets.filter(x=>c.has(x));save();rQuality();});
+  document.querySelectorAll("[data-qk]").forEach(b=>b.onclick=()=>{const k=b.dataset.qk;selSet(qSel,[k],!qSel.has(k));q.sets=pkPack(W,qSel);save();rQuality();});
+  yrBulk={view,a:"qk",f:(v,on)=>{selSet(qSel,v,on);q.sets=pkPack(W,qSel);save();rQuality();}};
   $("qFresh").onchange=e=>{q.fresh=e.target.checked;save();rQuality();};
   $("qVol").oninput=e=>{q.vol=+e.target.value;persist();};$("qVol").onchange=()=>save();
   document.querySelectorAll("[data-snd]").forEach(b=>b.onclick=()=>SND.play(b.dataset.snd));
   $("qEdit").onclick=()=>{QED=clone(qProg(q.sel));go(ward+"/qedit");};
   $("qNew").onclick=()=>{QED={name:"ชุดใหม่",warm:{sec:5,sound:"bell"},loops:10,end:"triple",blocks:[{name:"เซต 1",rep:1,phases:[{name:"ตอบคำถาม",sec:30,sound:"ding2",kind:"q"},{name:"พัก",sec:5,sound:"ding",kind:"rest"}]}]};go(ward+"/qedit");};
   $("qGo").onclick=async()=>{if(live&&!await uiAsk("เริ่มรอบใหม่? รอบที่กำลังจับเวลาอยู่จะจบ (ข้อที่ตอบไปแล้วยังนับเป็นทำแล้ว)"))return;if(!pool.length){toast(q.fresh?"ไม่มีข้อที่ยังไม่เคยทำในชุดที่เลือก":"ไม่มีข้อในชุดที่เลือก");return;}const pg=qProg(q.sel);
-    const nm=q.mode==="sets"&&q.sets.length?" · "+q.sets.join(", "):"";
+    const nm=q.mode==="sets"&&q.sets.length?" · "+(q.sets.length>4?q.sets.slice(0,3).join(", ")+` +${q.sets.length-3}`:q.sets.join(", ")):"";
     startSess("quality","Quality round · "+pg.name+nm,(q.mode==="sets"?pool:shuffle(pool)).map(x=>x.uid));qStart(pg,q.mand);if(view==="sess")rQuiz();};
 }
 let QED=null;   /* timer set being edited */
@@ -5622,8 +5652,8 @@ const ADVF=[["all","ทุกข้อที่ทำแล้ว"],["right","�
 const ADVO=[["recent","ทำล่าสุดอยู่บน"],["bank","ตามลำดับในคลัง"],["wrong","ผิดบ่อยสุดก่อน"],["topic","จัดตามหัวข้อ"],["rand","สุ่ม"]];
 function advPass(f,q,h){const w=nWrong(h,q),l=h[h.length-1];
   switch(f){case"w1":return w>=1;case"w2":return w>=2;case"w3":return w>=3;case"last":return l[0]!==q.ans;case"right":return l[0]===q.ans;case"fixed":return w>=1&&l[0]===q.ans;case"clean":return w===0;default:return true;}}
-function advPool(a){const W=W_(),P=P_(),sel=a.sets.filter(k=>W.sets.includes(k)),out=[],seen=new Set();
-  a.src.forEach(kd=>advSrcQs(kd,a.lec).forEach(q=>{if(seen.has(q.uid))return;if(kd==="ac"&&sel.length&&!sel.includes(setKey(q)))return;seen.add(q.uid);
+function advPool(a){const W=W_(),P=P_(),sel=pkIn(W,a.sets),out=[],seen=new Set();
+  a.src.forEach(kd=>advSrcQs(kd,a.lec).forEach(q=>{if(seen.has(q.uid))return;if(kd==="ac"&&sel.size&&!sel.has(pkKey(W,q)))return;seen.add(q.uid);
     if(a.flag&&!flagged(P,q.uid))return;if(a.note&&!noted(q.uid))return;if(!tgPass(tgOf(q),a.tg))return;const h=hist(P,q.uid,a.hp);if(a.rk.length&&!h.some(x=>a.rk.includes(x[3])))return;
     if(h.length?advPass(a.f,q,h):a.undone)out.push([q,h,out.length]);}));return out;}
 /* round keys found in the answer histories of the chosen sources (for the "ทำใน round" filter) */
@@ -5638,7 +5668,7 @@ function rAdvisor(){
   const W=W_(),P=P_(),QB=W.QB,a=advS(),src=new Set(a.src);
   const SQ={};ADVSRC.forEach(([k])=>{SQ[k]=advSrcQs(k);});
   if(!ADVSRC.some(([k])=>SQ[k].length)){$("main").innerHTML=`<div class="empty">ยังไม่มีข้อสอบในคลัง</div>`;return;}
-  const sel=new Set(a.sets.filter(k=>W.sets.includes(k))),years=[...new Set(QB.map(q=>q.set))],lsel=new Set(a.lec);
+  const sel=pkIn(W,a.sets),years=[...new Set(QB.map(q=>q.set))],lsel=new Set(a.lec);
   const chips=(id,list,cur)=>`<div class="chips" id="${id}">${list.map(([v,t])=>`<button class="chip" data-v="${esc(v)}" aria-pressed="${String(v)===String(cur)}">${t}</button>`).join("")}</div>`;
   const dn=qs=>qs.filter(q=>hist(P,q.uid,a.hp).length).length;
   let h=`<h1 class="h2">Advisor round</h1><p class="sub">อ่านเฉลยข้อที่เคยทำแล้วแบบเร็ว ๆ ไม่ต้องตอบ ทุกข้อมีคำแนะนำเฉพาะช้อยที่คุณเคยเลือก และกดรีเซ็ตให้ข้อสอบเก่าข้อไหนกลับเป็นข้อที่ยังไม่ทำได้ เผื่ออยากทำใหม่ · เลือกได้ว่าจะอ่านข้อสอบเก่า หรือโจทย์จาก round อื่นที่ไม่ใช่ข้อสอบเก่าด้วย</p>`;
@@ -5647,7 +5677,7 @@ function rAdvisor(){
   if(a.src.some(k=>k!=="ac"))h+=`<p class="hint" style="margin:6px 0 0">โจทย์ที่ไม่ใช่ข้อสอบเก่า (Unit · Admission · Specialty · โจทย์ AI ของ Legendary) นับประวัติรวมทั้ง 2 Phase และรีเซ็ตไม่ได้ — กด “ทำข้อนี้ใหม่” ในเฉลยแทนได้</p>`;
   h+=`<div class="lbl">ใช้ประวัติการตอบจาก${a.src.some(k=>k!=="ac")?` <span class="hint">(มีผลกับข้อสอบเก่า)</span>`:""}</div>${chips("aHp",[["all","ทั้ง 2 Phase"],["p",`เฉพาะ Phase ${ph()}`]],a.hp)}`;
   if(src.has("ac")&&QB.length){h+=`<div class="lbl">ข้อสอบเก่า · ปีและ rotation <span class="hint">ไม่เลือกเลย = ทุกชุด · แตะชื่อปีเพื่อเลือกทุก Ro ในปีนั้น · แถบสี/ตัวเลข = ทำแล้ว/ทั้งหมด</span></div>`;
-    h+=years.map(y=>{const ks=W.sets.filter(k=>W.QB.some(q=>q.set===y&&setKey(q)===k));return `<div class="yr"><div class="yh" role="button" tabindex="0" title="แตะเพื่อเลือก/ยกเลิกทุก Ro ในปีนี้">${esc(y)}</div><div class="chips">${ks.map(k=>{const qs=QB.filter(q=>setKey(q)===k),d=dn(qs),g=pcChip(d,qs.length);return `<button class="chip${g.c}" data-k="${esc(k)}" aria-pressed="${sel.has(k)}"${g.s}>${esc(k.slice(y.length).trim()||"ทั้งชุด")} <span class="c">${g.t}</span></button>`;}).join("")}</div></div>`;}).join("");}
+    h+=years.map(y=>yrHTML(W,y,sel,"k",dn)).join("");}
   if(src.has("unit")){const LS=W.UNIT.filter(Lc=>(Lc.QB||[]).length);if(LS.length)h+=`<details class="grp"${lsel.size?" open":""}><summary>Unit round · เลือกบท <span class="hint">${lsel.size?`เลือกไว้ ${lsel.size} บท`:"ไม่เลือกเลย = ทุกบท"}</span></summary><div class="chips" id="aLec">${saBtn("#aLec [data-lec]")}${LS.map(Lc=>`<button class="chip" data-lec="${esc(Lc.id)}" aria-pressed="${lsel.has(Lc.id)}">${esc(Lc.short||Lc.title)} <span class="c">${dn(Lc.QB)}/${Lc.QB.length}</span></button>`).join("")}</div></details>`;}
   h+=`<div class="lbl">ถูก / ผิด</div>${chips("aF",ADVF,a.f)}`;
   {const ks=advRKs(a),rs=new Set(a.rk);if(ks.length||rs.size)h+=`<div class="lbl">ทำใน round <span class="hint">ไม่เลือกเลย = ทุก round · เลือกแล้ว = ข้อที่เคยตอบใน round นั้น</span></div><div class="chips" id="aRk">${[...new Set(ks.concat(a.rk))].map(k=>`<button class="chip" data-rk="${esc(k)}" aria-pressed="${rs.has(k)}">${k==="?"?"ไม่ได้บันทึก round":esc(RKL[k]||k)}</button>`).join("")}</div>`;}
@@ -5655,7 +5685,7 @@ function rAdvisor(){
   h+=`<label class="chk" style="display:flex;gap:8px;align-items:center;margin-top:8px;font-size:15px"><input type="checkbox" id="aNote" ${a.note?"checked":""} style="width:20px;height:20px"> เฉพาะข้อที่มี 📝 โน้ต</label>`;
   h+=`<label class="chk" style="display:flex;gap:8px;align-items:center;margin-top:8px;font-size:15px"><input type="checkbox" id="aUndone" ${a.undone?"checked":""} style="width:20px;height:20px"> รวมข้อที่ยังไม่เคยทำด้วย</label>`;
   /* Tag filter like the Service round — Tags of every question in the chosen sources (user 17 Nov 2026, ทวทว) */
-  const tgQs=[],tgSeen=new Set();a.src.forEach(kd=>advSrcQs(kd,a.lec).forEach(q=>{if(tgSeen.has(q.uid))return;if(kd==="ac"&&sel.size&&!sel.has(setKey(q)))return;tgSeen.add(q.uid);tgQs.push(q);}));
+  const tgQs=[],tgSeen=new Set();a.src.forEach(kd=>advSrcQs(kd,a.lec).forEach(q=>{if(tgSeen.has(q.uid))return;if(kd==="ac"&&sel.size&&!sel.has(pkKey(W,q)))return;tgSeen.add(q.uid);tgQs.push(q);}));
   const allT=tgAllOf(tgQs);a.tg.tags=a.tg.tags.filter(t=>allT.some(x=>x[0]===t));
   if(allT.length){const cnt={},tg0=a.tg,on0=tg0.on;a.tg={on:false,tags:[],mode:"bare"};const base=advPool(a);a.tg=tg0;base.forEach(([q])=>tgOf(q).forEach(t=>{cnt[t]=(cnt[t]||0)+1;}));
     h+=`<div id="tgWrap">${tgPanel(allT,a.tg,cnt,on0?advPool(a).length:base.length)}</div>`;}
@@ -5670,7 +5700,8 @@ function rAdvisor(){
   {const tw=$("tgWrap");if(tw)tgWire(tw,a.tg,re);}
   [["aHp","hp"],["aF","f"],["aO","ord"],["aN","n"]].forEach(([id,k])=>document.querySelectorAll(`#${id} [data-v]`).forEach(b=>b.onclick=()=>{a[k]=k==="n"?+b.dataset.v:b.dataset.v;re();}));
   document.querySelectorAll("[data-src]").forEach(b=>b.onclick=()=>{const k=b.dataset.src,s=new Set(a.src);if(s.has(k)){if(s.size===1){toast("เลือกไว้อย่างน้อย 1 แหล่ง");return;}s.delete(k);}else s.add(k);a.src=ADVSRC.map(x=>x[0]).filter(x=>s.has(x));re();});
-  document.querySelectorAll("[data-k]").forEach(b=>b.onclick=()=>{const k=b.dataset.k;if(sel.has(k))sel.delete(k);else sel.add(k);a.sets=W.sets.filter(x=>sel.has(x));re();});
+  document.querySelectorAll("[data-k]").forEach(b=>b.onclick=()=>{const k=b.dataset.k;if(sel.has(k))sel.delete(k);else sel.add(k);a.sets=pkPack(W,sel);re();});
+  yrBulk={view,a:"k",f:(v,on)=>{selSet(sel,v,on);a.sets=pkPack(W,sel);re();}};
   document.querySelectorAll("[data-lec]").forEach(b=>b.onclick=()=>{const k=b.dataset.lec;if(lsel.has(k))lsel.delete(k);else lsel.add(k);a.lec=W.UNIT.map(Lc=>Lc.id).filter(x=>lsel.has(x));re();});
   $("aUndone").onchange=e=>{a.undone=e.target.checked;re();};
   $("aFlag").onchange=e=>{a.flag=e.target.checked;re();};
