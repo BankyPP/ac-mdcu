@@ -46,6 +46,6 @@ MEQ/OSCE (กล่องสรุปข้อ) ต่ำกว่าทั้�
 
 ### MEQ/OSCE OB-GYN MDCU (slug `data_obgyn` · 205 ข้อ · เริ่ม 30 ธ.ค. 2026 19:20)
 - วิธี: `node kit78/dump_st.js data_obgyn /home/claude/st.json` (ครั้งเดียวก่อนเริ่มชุด ห้าม dump ทับ) → `python3 kit78/showst.py /home/claude/st.json <ลำดับเริ่ม> 4 150` → เขียนเติมใน /tmp/s/NN.txt รูป `'ลำดับ':{'y':…,'s':[…],'o':…,'m':…,'v':{…}},` → `python3 kit78/addst.py /home/claude/st.json data_obgyn /tmp/s/*.txt` ต้อง OK 0 (เขียนกลับลง parts/station_explain ให้เอง รันซ้ำได้) → `numst.py` (ตัวเลขใหม่) → `readst.py data_obgyn @ลำดับ` สุ่มอ่าน ≥10% → `python3 tools/station_explain_build.py data_obgyn` → commit (kit78 parts/station_explain data_obgyn) → ship.sh data_obgyn
-- ✅ ครบแล้ว: ลำดับ 0–143 = 144/205 ข้อ
+- ✅ ครบแล้ว: ลำดับ 0–204 = 205/205 ข้อ (ครบทั้งหมด)
 - เกร็ด: เติม y + s รวม ≥ ที่ขาด + 40 · O(n)/M(n)/V(n) ที่โชว์ต้องเติมทุกช่อง (o ≥ n+3 และ ≥ 18) · V รวม ≥ n+3 · ไม่ใช้ตัวเลขใหม่
 - ไฟล์เติมของแต่ละรอบเก็บที่ kit78/src_st/
