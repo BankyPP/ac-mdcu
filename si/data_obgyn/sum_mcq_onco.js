@@ -519,7 +519,7 @@ SUMM.push({
      ],
      "pattern": [
       "ยึด <b>จุดที่ลุกลามมากที่สุด</b> ดูทีละแนว",
-      "แนวลง: upper 2/3 vagina = <b>IIA</b> (IIA1 &lt;4 cm, IIA2 ≥4 cm) · lower 1/3 = <b>IIIA</b>",
+      "แนวลง: upper 2/3 vagina = <b>IIA</b> (IIA1 ≤4 cm, IIA2 &gt;4 cm) · lower 1/3 = <b>IIIA</b>",
       "แนวข้าง: parametrium ไม่ถึงผนัง = <b>IIB</b> · ถึง pelvic sidewall <b>หรือ hydronephrosis / nonfunctioning kidney</b> = <b>IIIB</b>",
       "Lower 1/3 vagina + parametrium ไม่ถึงผนัง = <b>IIIA</b> (สูงกว่า IIB)",
       "Hydronephrosis = IIIB ทันทีแม้คลำด้านข้างไม่ติดผนัง (ยกเว้นรู้ว่าเกิดจากเหตุอื่น เช่น นิ่ว)",

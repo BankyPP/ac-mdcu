@@ -49,7 +49,7 @@ cx_stage=[
 S("stage-local-extension","FIGO 2018: IIB / IIIA / IIIB แยกจากทิศที่ลาม",
  "ให้ผลตรวจภายในมาแล้วถาม stage มักลามสองทิศพร้อมกัน",
  ["Mass ลาม lower 1/3 vagina + parametrium ไม่ถึง pelvic sidewall, no hydronephrosis → stage","Which finding defines stage IIIA","Upper vagina + parametrium ไม่ถึง sidewall แต่ IVP มี hydronephrosis → stage"],
- ["ยึด <b>จุดที่ลุกลามมากที่สุด</b> ดูทีละแนว","แนวลง: upper 2/3 vagina = <b>IIA</b> (IIA1 &lt;4 cm, IIA2 ≥4 cm) · lower 1/3 = <b>IIIA</b>","แนวข้าง: parametrium ไม่ถึงผนัง = <b>IIB</b> · ถึง pelvic sidewall <b>หรือ hydronephrosis / nonfunctioning kidney</b> = <b>IIIB</b>","Lower 1/3 vagina + parametrium ไม่ถึงผนัง = <b>IIIA</b> (สูงกว่า IIB)","Hydronephrosis = IIIB ทันทีแม้คลำด้านข้างไม่ติดผนัง (ยกเว้นรู้ว่าเกิดจากเหตุอื่น เช่น นิ่ว)","IB: IB1 &lt;2 cm · IB2 2 ถึง &lt;4 cm · IB3 ≥4 cm","IVA = mucosa ของ bladder / rectum · IVB = distant"],
+ ["ยึด <b>จุดที่ลุกลามมากที่สุด</b> ดูทีละแนว","แนวลง: upper 2/3 vagina = <b>IIA</b> (IIA1 ≤4 cm, IIA2 &gt;4 cm) · lower 1/3 = <b>IIIA</b>","แนวข้าง: parametrium ไม่ถึงผนัง = <b>IIB</b> · ถึง pelvic sidewall <b>หรือ hydronephrosis / nonfunctioning kidney</b> = <b>IIIB</b>","Lower 1/3 vagina + parametrium ไม่ถึงผนัง = <b>IIIA</b> (สูงกว่า IIB)","Hydronephrosis = IIIB ทันทีแม้คลำด้านข้างไม่ติดผนัง (ยกเว้นรู้ว่าเกิดจากเหตุอื่น เช่น นิ่ว)","IB: IB1 &lt;2 cm · IB2 2 ถึง &lt;4 cm · IB3 ≥4 cm","IVA = mucosa ของ bladder / rectum · IVB = distant"],
  ["อย่าหยุดที่คำว่า parametrium แล้วตอบ IIB — เช็ก lower vagina, ไต และ node ก่อน","ขนาดก้อน (เช่น 6 cm) ไม่เปลี่ยน stage เมื่อเป็น IIB ขึ้นไป","ถ้าโจทย์จำมาแบบกว้างว่า “ข้อใดเป็น stage III” pelvic node (IIIC1) ก็นับด้วย"],
  G(4,14,101,138)),
 S("stage-node","FIGO 2018: ต่อมน้ำเหลือง — IIIC1 / IIIC2 / IVB",
