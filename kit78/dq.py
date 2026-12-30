@@ -1,8 +1,9 @@
 import json,re,glob,os
 A=json.load(open('/home/claude/si.json'))
-def load():
+def load(skip=None):
   D={}
   for f in sorted(glob.glob('/home/claude/ac-mdcu/kit78/src_len/SI*.py')):
+    if skip and f.endswith("/"+skip+".py"):continue
     s=open(f).read();i=s.index('import json;');ns={};exec(s[:i],ns)
     for k,v in ns['P'].items():D[ns['K']+k]=v
   return D
@@ -46,7 +47,7 @@ if __name__=='__main__':
     print(f"## {k} ← {d} need {need} {w}\nS: {st[:260]}"+('' if st[:60]==sd[:60] else f"\n  src: {sd[:130]}")+f"\nans {'ABCDE'[q['ans']]} {H.sub('',q['opts'][q['ans']])[:60]} | src {H.sub('',A[d]['opts'][A[d]['ans']])[:50]}"+(f"\nO…{H.sub('',q['opinion'])[-120:]}" if 'O' in need else '')+(f"\nM {H.sub('',q['mnemonic'])}" if 'M' in need else ''))
   print(c)
 def gen(setname,pre,ov,only=None,skip=()):
-  D=load();out=[];cnt=0
+  D=load(setname);out=[];cnt=0
   for k in A:
     if k in D or not k.startswith(pre):continue
     s=k[len(pre):]
