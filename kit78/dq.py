@@ -48,10 +48,11 @@ if __name__=='__main__':
   print(c)
 def gen(setname,pre,ov,only=None,skip=()):
   D=load(setname);out=[];cnt=0
+  own=set(re.findall(r"^'([^']+)':\{",open(f'/tmp/p/{setname}_1.txt').read(),re.M)) if os.path.exists(f'/tmp/p/{setname}_1.txt') else set()  # ข้อที่เขียนเองห้ามทับ
   for k in A:
     if k in D or not k.startswith(pre):continue
     s=k[len(pre):]
-    if s in skip or (only and s not in only):continue
+    if s in own or s in skip or (only and s not in only):continue
     d=srcs(D,k)
     if not d:continue
     a,need=mk(D,k,d)
