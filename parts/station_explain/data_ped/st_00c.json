@@ -23,10 +23,10 @@
   "guide": "Nelson Textbook of Pediatrics 22nd ed. (2024) บท Acute Inflammatory Upper Airway Obstruction; Cochrane Review: Glucocorticoids for Croup in Children 2023",
   "opinion": "<b>เห็นด้วยกับหัวเรื่อง Croup ความมั่นใจสูง</b> เพราะคำตรวจร่างกายตรงกับช่องของ croup score ทุกคำ · ไฟล์ไม่มีคีย์การรักษา จึงใช้แนวทางมาตรฐาน · ตอนสอบเขียน <b>score = 4 (moderate)</b> แล้วตามด้วยยาสองตัวพร้อมขนาด และบอกว่าจะเฝ้าดูอาการหลังให้ยา",
   "variants": [
-   "เด็ก 2 ปี ไอเสียงก้อง ไม่มี stridor ขณะพัก → <b>dexamethasone ครั้งเดียว</b> กลับบ้านพร้อมคำแนะนำ ให้แม่",
-   "ทารก 2 เดือน stridor ตั้งแต่เกิด ดังขึ้นตอนนอนหงาย → <b>laryngomalacia</b> นัดติดตาม",
-   "เด็ก croup ซึม เขียว เสียงหายใจแทบไม่ได้ยิน → <b>ใส่ท่อช่วยหายใจ</b>โดยคนชำนาญที่สุด ทันที",
-   "เด็ก 4 ปี ไข้ คอแข็ง กลืนเจ็บ film คอเห็น prevertebral หนา → <b>retropharyngeal abscess</b> ปรึกษา ENT"
+   "เด็ก 2 ปี ไอเสียงก้อง ไม่มี stridor ขณะพัก → <b>dexamethasone ครั้งเดียว</b> กลับบ้านพร้อมคำแนะนำ",
+   "ทารก 2 เดือน stridor ตั้งแต่เกิด ดังขึ้นตอนนอนหงาย → <b>laryngomalacia</b> เพราะเนื้อเยื่อกล่องเสียงอ่อนยุบตอนสูดลม",
+   "เด็ก croup ซึม เขียว เสียงหายใจแทบไม่ได้ยิน → <b>ใส่ท่อช่วยหายใจ</b>โดยคนชำนาญที่สุด",
+   "เด็ก 4 ปี ไข้ คอแข็ง กลืนเจ็บ film คอเห็น prevertebral หนา → <b>retropharyngeal abscess</b>"
   ]
  },
  "MDCU73|RoA|15": {
@@ -53,10 +53,10 @@
   "guide": "GINA Global Strategy for Asthma Management and Prevention 2024; AARC Guide to Aerosol Delivery Devices for Respiratory Therapists 4th ed. (2017)",
   "opinion": "<b>เห็นด้วยกับคำใบ้ในไฟล์</b>ว่าใช้ mask มีรูและไม่ใช้ humidifier <b>ความมั่นใจสูงในวิธีต่อ</b> ปานกลางในสัดส่วนคะแนน เพราะไฟล์ไม่มี checklist · ตัวอย่าง salbutamol และเด็ก 3 ปีเป็นส่วนที่ Claude แต่ง และไม่ใช่ข้อมูลในไฟล์เดิม",
   "variants": [
-   "พ่นยาแล้วไม่มีละอองทั้งที่เปิด O2 7 L/min → เช็ก<b>สายหลุด กระเปาะเอียง หรือหัวดูดยาไม่ได้ใส่</b> ให้เข้าที่",
-   "เด็ก asthma หอบหนัก SpO2 88% → salbutamol + <b>ipratropium พ่นทุก 20 นาที 3 ครั้ง</b> และ steroid เร็ว แล้วประเมินซ้ำ",
-   "เด็กหอบสงสัยวัณโรคปอด ต้องพ่นยา → <b>ห้องแยกความดันลบและ N95</b> ทั้งทีม",
-   "ไม่มี O2 ที่บ้าน ต้องพ่นยาเอง → ใช้ <b>air compressor</b> เป็นตัวขับแทนได้ เมื่อพ้นระยะเสี่ยง"
+   "พ่นยาแล้วไม่มีละอองทั้งที่เปิด O2 7 L/min → เช็ก<b>สายหลุด กระเปาะเอียง หรือหัวดูดยาไม่ได้ใส่</b>",
+   "เด็ก asthma หอบหนัก SpO2 88% → salbutamol + <b>ipratropium พ่นทุก 20 นาที 3 ครั้ง</b> และ steroid",
+   "เด็กหอบสงสัยวัณโรคปอด ต้องพ่นยา → <b>ห้องแยกความดันลบและ N95</b> เพราะละอองจากการพ่นพาเชื้อลอยในอากาศได้นาน",
+   "ไม่มี O2 ที่บ้าน ต้องพ่นยาเอง → ใช้ <b>air compressor</b> เป็นตัวขับแทนได้"
   ]
  },
  "MDCU73|RoA|16": {
@@ -113,10 +113,10 @@
   "guide": "ESPGHAN/NASPGHAN Evidence-Based Recommendations: Evaluation and Treatment of Functional Constipation in Infants and Children 2014; Rome IV Criteria 2016",
   "opinion": "<b>เห็นด้วยกับคีย์ functional constipation ความมั่นใจสูง</b> เพราะไฟล์ระบุ alarm symptoms ลบทั้งหมดและโตดี ท่ากลั้นและปริมาณนมเป็นส่วนที่ Claude แต่ง · ตอนสอบ<b>ถาม red flags ออกเสียงทีละข้อ</b>ก่อนสรุปโรค เพราะเป็นข้อที่มักหลุด",
   "variants": [
-   "ทารก 5 วัน ท้องอืด ยังไม่ถ่ายขี้เทา → <b>contrast enema และ rectal biopsy</b> หา Hirschsprung ส่งศัลยกรรม",
-   "เด็ก 5 ปี ท้องผูก อุจจาระเหลวเล็ดเปื้อนกางเกงทุกวัน → <b>overflow จาก fecal impaction</b> ให้ PEG ล้างก้อนก่อน",
-   "ทารก 2 เดือนกินนมแม่ ถ่าย 7 วันครั้งแต่นิ่ม → <b>ปกติ</b> ไม่ต้องให้ยา แค่ติดตาม",
-   "ทารก 4 เดือน เบ่งหน้าแดง 15 นาทีแล้วอุจจาระนิ่ม → <b>infant dyschezia</b> หายเอง"
+   "ทารก 5 วัน ท้องอืด ยังไม่ถ่ายขี้เทา → <b>contrast enema และ rectal biopsy</b> หา Hirschsprung",
+   "เด็ก 5 ปี ท้องผูก อุจจาระเหลวเล็ดเปื้อนกางเกงทุกวัน → <b>overflow จาก fecal impaction</b> ให้ PEG",
+   "ทารก 2 เดือนกินนมแม่ ถ่าย 7 วันครั้งแต่นิ่ม → <b>ปกติ</b> ไม่ต้องให้ยา เพราะนมแม่ย่อยเกือบหมด กากจึงเหลือน้อยกว่านมผสม",
+   "ทารก 4 เดือน เบ่งหน้าแดง 15 นาทีแล้วอุจจาระนิ่ม → <b>infant dyschezia</b>"
   ]
  },
  "MDCU73|RoB|2": {
@@ -143,10 +143,10 @@
   "guide": "EULAR/PRINTO/PRES criteria for Henoch-Schönlein purpura 2010; SHARE recommendations for IgA vasculitis 2019; Nelson Textbook of Pediatrics 22nd ed. (2024)",
   "opinion": "<b>ไฟล์ไม่มีคีย์</b> แต่รูปผื่นที่ขากับปวดข้อเท้าสองข้างเข้ากับ IgA vasculitis <b>ความมั่นใจสูง</b> · ไฟล์บอกว่าผื่นที่แขนด้วยแต่มีเฉพาะรูปขา · ตอนสอบเขียนชื่อใหม่ควบ HSP แล้วไล่ภาวะแทรกซ้อนแยกระบบ ที่ต้องเฝ้าพร้อมเหตุผลสั้น ๆ",
   "variants": [
-   "HSP วันที่ 5 ปวดท้องบิดเป็นพัก อาเจียนเขียว → <b>ultrasound หา ileoileal intussusception</b> โดยด่วน",
-   "HSP 4 สัปดาห์ บวม UPCR 3 BP สูง → ปรึกษาโรคไต <b>renal biopsy</b> เพื่อเลือกยา",
-   "เด็กหญิง 13 ปี purpura ข้ออักเสบ C3 และ C4 ต่ำ → <b>SLE</b> ส่ง ANA และ anti-dsDNA เพิ่มเติม",
-   "HSP หายแล้ว 3 เดือน ผื่นกลับมาอีก UA ปกติ → <b>เป็นซ้ำได้ราว 1 ใน 3</b> รักษาประคับประคอง และตรวจฉี่"
+   "HSP วันที่ 5 ปวดท้องบิดเป็นพัก อาเจียนเขียว → <b>ultrasound หา ileoileal intussusception</b>",
+   "HSP 4 สัปดาห์ บวม UPCR 3 BP สูง → ปรึกษาโรคไต <b>renal biopsy</b> เพราะไตอักเสบรุนแรงต้องรู้ระยะก่อนเลือกยากดภูมิคุ้มกัน",
+   "เด็กหญิง 13 ปี purpura ข้ออักเสบ C3 และ C4 ต่ำ → <b>SLE</b> ส่ง ANA และ anti-dsDNA",
+   "HSP หายแล้ว 3 เดือน ผื่นกลับมาอีก UA ปกติ → <b>เป็นซ้ำได้ราว 1 ใน 3</b> รักษาประคับประคอง"
   ]
  },
  "MDCU73|RoB|3": {
@@ -173,10 +173,10 @@
   "guide": "Nelson Textbook of Pediatrics 22nd ed. (2024) บท Fever Without a Focus; AAP Clinical Practice Guideline: Urinary Tract Infection 2026 (อายุ 8 วัน–5 ปี)",
   "opinion": "<b>ไฟล์ไม่มีคีย์</b> ความมั่นใจปานกลาง เพราะยอมรับได้หลายโรค แต่ <b>UTI, AOM, meningitis และ bacteremia</b> เข้ากับข้อมูลดีที่สุด · ตอนสอบเขียนโรคคู่กับการตรวจทีละข้อ จะได้คะแนนทั้งสองคำถาม โดยไม่ต้องเขียนอธิบายยาวเพิ่มอีก",
   "variants": [
-   "ทารก 20 วัน ไข้ 38.2 °C ดูดี → <b>full septic workup รวม LP</b> admit ให้ ampicillin + cefotaxime ทันที",
+   "ทารก 20 วัน ไข้ 38.2 °C ดูดี → <b>full septic workup รวม LP</b> admit ให้ ampicillin + cefotaxime",
    "ปัสสาวะจากการสวน WBC 50/HPF nitrite บวก → <b>acute pyelonephritis</b> ให้ cephalosporin รุ่น 3",
    "ไข้ ไม่ขยับขาขวา ร้องเมื่อกางสะโพก → <b>septic arthritis of hip</b> ultrasound และเจาะข้อด่วน",
-   "ไข้ลงวันที่ 4 ผื่นชมพูขึ้นลำตัว เล่นได้ → <b>roseola infantum</b> (HHV-6) ไม่ต้องให้ยา"
+   "ไข้ลงวันที่ 4 ผื่นชมพูขึ้นลำตัว เล่นได้ → <b>roseola infantum</b> (HHV-6) เพราะผื่นขึ้นหลังไข้ลง"
   ]
  },
  "MDCU73|RoB|4": {
@@ -203,9 +203,9 @@
   "guide": "ISPAD Clinical Practice Consensus Guidelines 2022: Diabetic Ketoacidosis; Sick Day Management; Diabetes Education in Children and Adolescents",
   "opinion": "<b>ไฟล์ไม่มีคีย์</b> มีโจทย์บรรทัดเดียว รายละเอียดเด็กและบทมารดาเป็นส่วนที่ <b>Claude แต่งทั้งหมด</b> · ลำดับแจ้งข่าวและหลักเปลี่ยนเป็น SC insulin <b>ความมั่นใจสูง</b> ส่วน checklist ละเอียดมั่นใจปานกลาง เพราะไฟล์ไม่ได้ให้เกณฑ์ไว้",
   "variants": [
-   "หลังกลับบ้าน 1 เดือน ใช้ยาน้อยลงมาก น้ำตาลยังดี → <b>honeymoon period</b> ห้ามหยุดอินซูลินเอง ลดขนาดได้",
-   "ระหว่างรักษา DKA ปวดหัว ซึม ชีพจรช้า → <b>cerebral edema</b> ให้ mannitol หรือ 3% NaCl ทันที ก่อนทำ CT",
-   "จะเล่นฟุตบอลบ่าย น้ำตาล 85 mg/dL → <b>กินคาร์บเพิ่มก่อนเล่น</b> และพกน้ำหวาน ไว้เสมอ",
+   "หลังกลับบ้าน 1 เดือน ใช้ยาน้อยลงมาก น้ำตาลยังดี → <b>honeymoon period</b> ห้ามหยุดอินซูลินเอง",
+   "ระหว่างรักษา DKA ปวดหัว ซึม ชีพจรช้า → <b>cerebral edema</b> ให้ mannitol หรือ 3% NaCl ทันที",
+   "จะเล่นฟุตบอลบ่าย น้ำตาล 85 mg/dL → <b>กินคาร์บเพิ่มก่อนเล่น</b> และพกน้ำหวาน เพราะกล้ามเนื้อใช้น้ำตาลมากขณะเล่น",
    "เด็กอ้วน 13 ปี คอดำ น้ำตาล 240 antibody ลบ → <b>type 2 diabetes</b> เริ่ม metformin"
   ]
  }
