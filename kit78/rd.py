@@ -1,6 +1,12 @@
-import json,sys,re
-A=json.load(open('/home/claude/si.json'));P=json.load(open(f'/home/claude/ac-mdcu/parts/explain/si_data_obgyn/zzL_{sys.argv[1]}.json'))
-for s in sys.argv[2:]:
-  k=[x for x in P if x.endswith('|'+s)][0];q={**A[k],**P[k]};T=lambda x:x.replace('&lt;','<').replace('&gt;','>').replace('<b>','*').replace('</b>','*')
-  n=len(A[k]['summary'])
-  print(f"\n## {k} {A[k]['stem'][:140]} → {A[k]['opts'][A[k]['ans']]}\nY {T(q['why'])[-620:]}\nS {' / '.join(T(x) for x in q['summary'][n:])}\nO {T(q['opinion'])}\nM {T(q['mnemonic'])}\nV {' ¦ '.join(T(x) for x in q['variants'])}")
+import subprocess,sys,re
+t=subprocess.run(['python3','/home/claude/ac-mdcu/kit78/pm.py','/home/claude/ped.json',sys.argv[1],sys.argv[2],sys.argv[3]],capture_output=True,text=True).stdout
+for l in t.split('\n'):
+    if l.startswith('W:'):continue
+    if l.startswith('S:'):
+        q,_,o=l.rpartition(' | ')
+        if len(q)>300:q=q[:170]+'…'+q[-130:]
+        o=' / '.join(x[:52] for x in o.split(' / '))
+        print(q+' | '+o)
+    elif l.startswith('Y:'):print(l[:240])
+    elif l.startswith('s:'):print(' / '.join(l.split(' / '))[:210])
+    else:print(l[:210])
