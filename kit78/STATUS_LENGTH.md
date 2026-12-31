@@ -71,3 +71,8 @@ MEQ/OSCE (กล่องสรุปข้อ) ต่ำกว่าทั้�
 - ข้อซ้ำข้ามปี: `kit78/dst.py` จัดกลุ่มจากคำตอบ แล้ว gen() คัดส่วน y+s จากต้นฉบับ เติม o/m/v ของข้อนั้นเอง ตัวอย่างที่ kit78/src_st/gen/
 - เกร็ด: m (รวมของเดิม) ต้อง ≥60 ตัว ควรเขียนให้ถึง ~66 · o ≥ O(n)+4 · V รวม ≥ V(n)+4 · y+s เกินที่ขาด ~60
 - เครื่องมือ: `kit78/fs.py` fs(ไฟล์,{ข้อ:{'m+':'ต่อท้าย','o':'แทน','v':{…}}}) แก้ไฟล์เติม · `kit78/chkset.sh <ชุด> '<prefix>' [gen.py]` ตรวจ MCQ ครบชุดในคำสั่งเดียว · `kit78/ship2.sh "ข้อความ" [slug]` ขึ้นเว็บจาก worktree /home/claude/shipwt (สร้างด้วย `git worktree add --detach /home/claude/shipwt HEAD`) จึงทำงานต่อใน clone หลักได้ระหว่าง ship · dq.gen ไม่ทับข้อที่เขียนเองใน /tmp/p/<ชุด>_1.txt แล้ว
+
+### MEQ/OSCE Ped (slug `data_ped` · 195 ข้อ · 31 ธ.ค. 2026)
+- dump: `node kit78/dump_st.js data_ped /home/claude/stped.json` (ครั้งเดียว ห้ามทับ) · อ่านแบบย่อสุด `python3 kit78/stk2.py /home/claude/stped.json <เริ่ม> 9` · ไฟล์เติม /tmp/sp/NN.txt → เก็บที่ kit78/src_st/data_ped/ · สร้างจาก kit78/src_st/gen/pN.py (รันด้วย env ST=stped.json SD=/tmp/sp) · `patch.py` ใช้แก้ทีละข้อ
+- ✅ ทำแล้ว ลำดับ 0–132 (133/195) · **ถัดไป ลำดับ 133**
+- เกร็ด: ความยาว m ต้อง ≥60 หลังไม่นับแท็ก ให้เขียน m+ ยาวเกินเลข M อย่างน้อย 6 ตัว · o ยาวเกินเลข O 4 ตัวและต้องเป็นวลีที่มีความหมาย

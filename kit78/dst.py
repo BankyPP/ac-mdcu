@@ -2,7 +2,7 @@
 # gen(ไฟล์ออก,[ลำดับ…],{ลำดับ:{o,m,v,s,y,src}}) คัด y+s จากต้นฉบับที่เขียนแล้ว แล้วเติม o/m/v ของข้อนั้นเอง
 import json,re,sys,glob,os
 H=re.compile('<[^>]+>');T0=lambda s:re.sub(r'\s+',' ',H.sub('',s if isinstance(s,str) else json.dumps(s or '',ensure_ascii=False))).replace('&lt;','<').replace('&gt;','>').replace('&amp;','&').strip()
-A=json.load(open('/home/claude/st.json'));K=list(A);S=lambda x:sum(len(T0(i)) for i in x)
+A=json.load(open(os.environ.get('ST','/home/claude/st.json')));K=list(A);S=lambda x:sum(len(T0(i)) for i in x)
 core=lambda q:S([q['interp'],q['why'],q['trap']]+q['wrong']+q['summary'])
 def subs(q):
   return [z for p in q.get('parts') or [] for z in (p.get('qs') or p.get('subs') or [p])]
@@ -13,7 +13,7 @@ def sig(q):
 SG=[sig(A[k]) for k in K]
 def fills():
   D={}
-  for f in sorted(glob.glob('/tmp/s/*.txt')):
+  for f in sorted(glob.glob(os.environ.get('SD','/tmp/s')+'/*.txt')):
     for k,v in eval('{'+open(f).read()+'}').items():D[int(k)]=v
   return D
 def cands(i,D):
