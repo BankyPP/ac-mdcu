@@ -63,3 +63,11 @@ MEQ/OSCE (กล่องสรุปข้อ) ต่ำกว่าทั้�
 - `exec(open('kit78/rp.py').read()); r(ไฟล์,[(เดิม,ใหม่)])` แก้ข้อความในไฟล์ /tmp ขึ้น MISS ถ้าไม่เจอ
 - dq.gen แก้แล้ว: ไม่เติมข้อความซ้ำที่มีอยู่แล้ว
 - ต้องรัน go.sh จนเห็น OK 0 ก่อน explain_build ทุกครั้ง ถ้า ship.sh ขึ้น "ห้าม build/push" แปลว่ายังไม่ได้ขึ้นเว็บ
+
+### MEQ/OSCE Gyne SI (slug `si_data_obgyn` · 225 ข้อ · เริ่ม 31 ธ.ค. 2026 18:55)
+- ✅ MCQ Gyne SI ครบ 2,140/2,140 (BUILD 31 ธ.ค. 18:43) ไม่ต้องทำซ้ำ
+- วิธีเดียวกับ OB-GYN MDCU แต่ใช้ slug `si_data_obgyn` · dump: `node kit78/dump_st.js si/data_obgyn /home/claude/st.json` (ครั้งเดียว ห้าม dump ทับ) · อ่านแบบย่อ `python3 kit78/stk.py /home/claude/st.json <เริ่ม> 7` (ครั้งละ 7 ข้อ เรียกหลายคำสั่งขนานกัน)
+- ✅ ทำแล้ว ลำดับ 0–73 (74/225) · ไฟล์เติมเก็บที่ kit78/src_st/si_data_obgyn/ · **ถัดไป ลำดับ 74**
+- รอแก้: boric acid 14 วัน → 3 สัปดาห์ (CDC 2021) ด้วยคีย์ x ที่ลำดับ 152 และ 183 (ลำดับ 46 แก้แล้ว)
+- เกร็ด: m (รวมของเดิม) ต้อง ≥60 ตัว ควรเขียนให้ถึง ~66 · o ≥ O(n)+4 · V รวม ≥ V(n)+4 · y+s เกินที่ขาด ~60
+- เครื่องมือ: `kit78/fs.py` fs(ไฟล์,{ข้อ:{'m+':'ต่อท้าย','o':'แทน','v':{…}}}) แก้ไฟล์เติม · `kit78/chkset.sh <ชุด> '<prefix>' [gen.py]` ตรวจ MCQ ครบชุดในคำสั่งเดียว · `kit78/ship2.sh "ข้อความ" [slug]` ขึ้นเว็บจาก worktree /home/claude/shipwt (สร้างด้วย `git worktree add --detach /home/claude/shipwt HEAD`) จึงทำงานต่อใน clone หลักได้ระหว่าง ship · dq.gen ไม่ทับข้อที่เขียนเองใน /tmp/p/<ชุด>_1.txt แล้ว
