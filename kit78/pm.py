@@ -15,6 +15,7 @@ def show(D,pre,a,b):
     q=A[K[i]];C,O,M,V=need(q);print(f"\n@{i} {K[i].split('|')[-1]} C{C}"+(f' O{O}' if O>0 else '')+(f' M{M}' if M>0 else '')+(f' V{V}' if V>0 else '')+(' img' if q.get('img') else ''))
     print('S:',T(q['stem'])[:300],'|',' / '.join(('*' if j==q['ans'] else '')+'ABCDEFGH'[j]+' '+T(o)[:55] for j,o in enumerate(q['opts'])))
     print('Y:',T(q['why'])[:330]);print('s:',' / '.join(T(x)[:62] for x in q['summary']))
+    print('W:',' ¦ '.join(str(j)+' '+T(x)[:95] for j,x in q['wrong'].items()))
     if O>0:print('O:','…'+T(q['opinion'])[-70:])
     if M>0:print('M:',T(q['mnemonic']))
     if V>0:print('V:',' ¦ '.join(f'{j}:'+T(x)[-75:] for j,x in sorted(enumerate(q['variants']),key=lambda z:len(T(z[1])))[:2]))
