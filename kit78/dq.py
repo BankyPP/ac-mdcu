@@ -58,9 +58,9 @@ def gen(setname,pre,ov,only=None,skip=()):
     for f in('x','R'):
       if f in D[d]:print('NOTE',k,'src has',f,str(D[d][f])[:300])
     for f,t in ov.get(s,{}).items():
-      if f[0]=='v':a.setdefault('v',{});a['v'][f[1]]=(a['v'].get(f[1],'')+' '+t).strip()
+      if f[0]=='v':a.setdefault('v',{});b=a['v'].get(f[1],'');a['v'][f[1]]=b if t in b else (b+' '+t).strip()
       elif f=='s':a['s']=a.get('s',[])+[t]
       elif f=='m':a['m']=t if '<b>' in t else a.get('m',A[k]['mnemonic'])+' '+t
-      else:a[f]=(a.get(f,'')+' '+t).strip()
+      elif t not in a.get(f,''):a[f]=(a.get(f,'')+' '+t).strip()
     out.append(repr(s)+':'+json.dumps(a,ensure_ascii=False)+',');cnt+=1
   open(f'/tmp/p/{setname}_dup.txt','w').write('\n'.join(out));print(cnt,'dup')
