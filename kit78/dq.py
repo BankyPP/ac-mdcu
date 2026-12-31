@@ -44,7 +44,7 @@ if __name__=='__main__':
     q=A[k];t=' '.join(a.get(f,'') for f in('y','t'))+' '.join(a.get('s',[]))
     w='⚠'+','.join(re.findall('(?:ข้อ|ช้อย) [A-E]',H.sub('',t))) if re.search('(?:ข้อ|ช้อย) [A-E]',H.sub('',t)) else ''
     st=H.sub('',q['stem']);sd=H.sub('',A[d]['stem'])
-    print(f"## {k} ← {d} need {need} {w}\nS: {st[:260]}"+('' if st[:60]==sd[:60] else f"\n  src: {sd[:130]}")+f"\nans {'ABCDE'[q['ans']]} {H.sub('',q['opts'][q['ans']])[:60]} | src {H.sub('',A[d]['opts'][A[d]['ans']])[:50]}"+(f"\nO…{H.sub('',q['opinion'])[-120:]}" if 'O' in need else '')+(f"\nM {H.sub('',q['mnemonic'])}" if 'M' in need else ''))
+    print(f"## {k} ← {d} need {need} {w}\nS: {st[:260]}"+('' if st[:60]==sd[:60] else f"\n  src: {sd[:130]}")+f"\nans {'ABCDE'[q['ans']]} {H.sub('',q['opts'][q['ans']])[:60]} | src {H.sub('',A[d]['opts'][A[d]['ans']])[:50]}"+(f"\nO…{H.sub('',q['opinion'])[-120:]}" if 'O' in need else '')+(f"\nM {H.sub('',q['mnemonic'])}" if 'M' in need else '')+(("\nV "+' ¦ '.join(f"{i} "+H.sub('',x)+(' +['+a['v'][str(i)]+']' if str(i) in a.get('v',{}) else '') for i,x in enumerate(q['variants']))) if 'V' in need else '')+(("\n➕ "+H.sub('',t)[:700]) if st[:60]!=sd[:60] or H.sub('',q['opts'][q['ans']])[:50]!=H.sub('',A[d]['opts'][A[d]['ans']])[:50] or 'core' in need else ''))
   print(c)
 def gen(setname,pre,ov,only=None,skip=()):
   D=load(setname);out=[];cnt=0
