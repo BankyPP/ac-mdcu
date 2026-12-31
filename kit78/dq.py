@@ -60,6 +60,7 @@ def gen(setname,pre,ov,only=None,skip=()):
     for f,t in ov.get(s,{}).items():
       if f[0]=='v':a.setdefault('v',{});b=a['v'].get(f[1],'');a['v'][f[1]]=b if t in b else (b+' '+t).strip()
       elif f=='s':a['s']=a.get('s',[])+[t]
+      elif f in('x','R'):a[f]=t
       elif f=='m':a['m']=t if '<b>' in t else a.get('m',A[k]['mnemonic'])+' '+t
       elif t not in a.get(f,''):a[f]=(a.get(f,'')+' '+t).strip()
     out.append(repr(s)+':'+json.dumps(a,ensure_ascii=False)+',');cnt+=1
