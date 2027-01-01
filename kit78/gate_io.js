@@ -1,6 +1,6 @@
 // node kit78/gate_io.js R01_X.json … → ต้อง OK 0
 const fs=require('fs'),path=require('path');const E=[];let n=0;
-const TP=new Set(["Procedure","Counseling","History taking","Physical examination","Growth & Development","Microscope","Imaging","EKG","Dysmorphic feature","Spot diagnosis","Written case",
+const TP=new Set(["Preterm labor & PROM","Hypertensive disorders in pregnancy","Multifetal gestation & amniotic fluid","Antepartum hemorrhage","Dysmenorrhea, endometriosis & pelvic pain","Infertility","Ovarian & adnexal mass","Cervical neoplasia & screening","Vaginitis, STI & PID","Sexual assault & sexual health","Postterm & induction of labor","Puberty, amenorrhea & menopause","Procedure","Counseling","History taking","Physical examination","Growth & Development","Microscope","Imaging","EKG","Dysmorphic feature","Spot diagnosis","Written case",
 // OB-GYN MDCU (1 ม.ค. 2027): หัวข้อ OSCE + topic ของ MCQ
 "Anemia & thalassemia in pregnancy", "Antenatal care & prenatal diagnosis", "Contraception & abortion", "Counseling", "EFM & labor record", "Early pregnancy loss & ectopic pregnancy", "Fetal surveillance & FGR", "Gestational trophoblastic disease", "History taking", "Infections in pregnancy", "Medical diseases in pregnancy", "Neonate & lactation", "Normal & abnormal labor", "Physical examination", "Puerperium & postpartum hemorrhage", "Spot diagnosis", "Uterine & endometrial disease"]);
 for(const f of process.argv.slice(2))for(const p of JSON.parse(fs.readFileSync(f,'utf8'))){n++;const e=x=>E.push(p.id+': '+x);
