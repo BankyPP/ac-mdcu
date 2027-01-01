@@ -1,0 +1,673 @@
+{
+ "topic": "14",
+ "title": "ใบสั่งยาแพ้ท้อง",
+ "pages": "A p17 · B p20 (ลำดับยาและการรักษาเทียบกับเคส 12: A p15 · B p18)",
+ "points": [
+  {
+   "id": "a1",
+   "text": "Vitamin B6 (50 mg) 1 tab ต่อครั้ง",
+   "pg": "A17, B20"
+  },
+  {
+   "id": "a2",
+   "text": "Vitamin B6 ให้ po bid",
+   "pg": "A17, B20"
+  },
+  {
+   "id": "a3",
+   "text": "Vitamin B6 ให้ pc (ไฟล์ A เคส 12 เขียน ac)",
+   "pg": "A17, B20, A15"
+  },
+  {
+   "id": "a4",
+   "text": "Vitamin B6 จำนวน 60 tab",
+   "pg": "B20"
+  },
+  {
+   "id": "b1",
+   "text": "Dimenhydrinate (50 mg) 1 tab ต่อครั้ง",
+   "pg": "A17, B20"
+  },
+  {
+   "id": "b2",
+   "text": "Dimenhydrinate ให้ po tid",
+   "pg": "A17, B20"
+  },
+  {
+   "id": "b3",
+   "text": "Dimenhydrinate ไฟล์ A = ac, ไฟล์ B = pc",
+   "pg": "A17, B20"
+  },
+  {
+   "id": "b4",
+   "text": "Dimenhydrinate จำนวน 90 tab (30 วัน)",
+   "pg": "B20"
+  },
+  {
+   "id": "c1",
+   "text": "Diazepam (5 mg) 1 tab po hs (ไฟล์ A)",
+   "pg": "A17"
+  },
+  {
+   "id": "c2",
+   "text": "Diazepam ถูกขีดฆ่า ไม่สั่ง (ไฟล์ B)",
+   "pg": "B20"
+  },
+  {
+   "id": "c3",
+   "text": "Diazepam ×30 tab (ส่วนที่ขีดฆ่า)",
+   "pg": "B20"
+  },
+  {
+   "id": "d1",
+   "text": "Metoclopramide 10 mg PO",
+   "pg": "B20"
+  },
+  {
+   "id": "d2",
+   "text": "Metoclopramide q 8 h",
+   "pg": "B20"
+  },
+  {
+   "id": "d3",
+   "text": "Metoclopramide สั่งแบบ prn for n/v",
+   "pg": "B20"
+  },
+  {
+   "id": "e1",
+   "text": "ผู้ป่วยแพ้ท้อง มีอาการอาเจียน (เขียนใบสั่งยาแบบผู้ป่วยนอก)",
+   "pg": "A17, B20"
+  },
+  {
+   "id": "e2",
+   "text": "รูปแบบใบสั่งยา: ชื่อยา ความแรง จำนวนต่อครั้ง ทาง ความถี่ เวลา จำนวนรวม",
+   "pg": "A17, B20"
+  }
+ ],
+ "skip": [
+  "จำนวนเม็ดของ dimenhydrinate ในไฟล์ B ลายมืออ่านได้คล้าย ×40 แต่ 1 tab tid 30 วัน = 90 เท่ากับอีกสองบรรทัดที่สั่ง 30 วัน (60 และ 30) จึงยึด 90 ตรงกับ Round I/O",
+  "รายละเอียดการให้สารน้ำและการนอนโรงพยาบาลอยู่ในหัวข้อ 12 หัวข้อนี้แตะเฉพาะเมื่อใบสั่งยาอย่างเดียวไม่พอ"
+ ],
+ "rows": [
+  {
+   "n": 1,
+   "pts": [
+    "a1",
+    "e1"
+   ],
+   "angle": "ยาตัวแรก",
+   "ask": "G1 9 สัปดาห์ คลื่นไส้อาเจียนวันละ 2–3 ครั้ง กินได้ น้ำหนักคงที่ ปรับอาหารแล้วไม่ดีขึ้น ถามยาตัวแรกที่ควรเขียน",
+   "ans": "Vitamin B6",
+   "pg": "A17, B20, B18",
+   "out": 0
+  },
+  {
+   "n": 2,
+   "pts": [
+    "a1"
+   ],
+   "angle": "ชื่อสามัญ",
+   "ask": "เภสัชกรมีขวดวิตามินบีหลายชนิด ผู้ป่วยแพ้ท้องได้ใบสั่ง vitamin B6 ถามว่าต้องจ่ายตัวใด",
+   "ans": "Pyridoxine",
+   "pg": "A17, B20",
+   "out": 0
+  },
+  {
+   "n": 3,
+   "pts": [
+    "a1"
+   ],
+   "angle": "เหตุผลที่เลือกก่อน",
+   "ask": "G2 8 สัปดาห์ แพ้ท้องเล็กน้อยถึงปานกลาง ถามเหตุผลที่เริ่มด้วย vitamin B6 ก่อนยากลุ่มอื่น",
+   "ans": "It reduces nausea and has a well-established safety record in the first trimester",
+   "pg": "A17, B18, B20",
+   "out": 0
+  },
+  {
+   "n": 4,
+   "pts": [
+    "a1",
+    "a2"
+   ],
+   "angle": "ขนาดและความถี่",
+   "ask": "มีเม็ด 50 mg ถามวิธีเขียน vitamin B6 ที่ถูกสำหรับผู้ป่วยแพ้ท้องผู้ป่วยนอก",
+   "ans": "50 mg, 1 tablet by mouth twice daily",
+   "pg": "A17, B20",
+   "out": 0
+  },
+  {
+   "n": 5,
+   "pts": [
+    "a3"
+   ],
+   "angle": "เวลากิน",
+   "ask": "ผู้ป่วยถามว่า vitamin B6 วันละ 2 ครั้งในใบสั่ง bid pc ต้องกินเมื่อไร",
+   "ans": "After breakfast and after the evening meal",
+   "pg": "A17, B20",
+   "out": 0,
+   "fix": "ไฟล์ A เคส 12 เขียน vitamin B6 bid ac แต่เคส 14 ทั้งสองไฟล์เขียน pc ในใบสั่งยายึด pc และระวังไม่ให้ช้อยมีทั้ง ac กับ pc โดยไม่เขียนคำสั่งในโจทย์"
+  },
+  {
+   "n": 6,
+   "pts": [
+    "a2"
+   ],
+   "angle": "คำนวณขนาดรวมต่อวัน",
+   "ask": "ได้ vitamin B6 50 mg 1 tab bid ถามขนาดรวมต่อวัน",
+   "ans": "100 mg",
+   "pg": "A17, B20",
+   "out": 0
+  },
+  {
+   "n": 7,
+   "pts": [
+    "a4"
+   ],
+   "angle": "คำนวณจำนวนเม็ด 30 วัน",
+   "ask": "นัดติดตาม 30 วัน สั่ง vitamin B6 1 tab bid ถามจำนวนเม็ดที่ต้องเขียน",
+   "ans": "60 tablets",
+   "pg": "B20",
+   "out": 0
+  },
+  {
+   "n": 8,
+   "pts": [
+    "a4",
+    "a2"
+   ],
+   "angle": "คำนวณกลับเป็นจำนวนวัน",
+   "ask": "ผู้ป่วยได้ vitamin B6 มา 28 เม็ด กิน bid ถามว่ายาหมดในกี่วัน",
+   "ans": "14 days",
+   "pg": "B20",
+   "out": 0
+  },
+  {
+   "n": 9,
+   "pts": [
+    "a1"
+   ],
+   "angle": "เทียบขนาด guideline",
+   "ask": "G1 9 สัปดาห์ ถามขนาด pyridoxine ตาม ACOG ที่ใช้เป็นยาแรก จะให้เดี่ยวหรือคู่ doxylamine ก็ได้",
+   "ans": "10 to 25 mg by mouth three or four times daily",
+   "pg": "A17, B20",
+   "out": 1,
+   "fix": "ไฟล์ใช้ vitamin B6 50 mg bid (100 mg/วัน) ตามขนาดเม็ดในไทย · ACOG PB 189 ใช้ 10–25 mg วันละ 3–4 ครั้ง ± doxylamine ทั้งสองแบบขนาดรวมไม่เกินช่วงที่ใช้กันทั่วไป ให้บอกทั้งคู่"
+  },
+  {
+   "n": 10,
+   "pts": [
+    "b1"
+   ],
+   "angle": "ยาตัวที่สอง",
+   "ask": "ได้ vitamin B6 ครบขนาด 1 สัปดาห์ยังอาเจียนวันละ 3 ครั้ง ไม่ขาดน้ำ ถามยากินที่เพิ่มเป็นตัวถัดไป",
+   "ans": "Dimenhydrinate",
+   "pg": "A17, B18, B20",
+   "out": 0
+  },
+  {
+   "n": 11,
+   "pts": [
+    "b2",
+    "b3"
+   ],
+   "angle": "ให้ประจำหรือเมื่อมีอาการ",
+   "ask": "ผู้ป่วยอาเจียนหลังอาหารทุกมื้อทุกวันจนกินได้น้อย เดิมกิน dimenhydrinate เฉพาะตอนที่อาเจียนแล้ว ถามการปรับวิธีใช้ที่เหมาะที่สุด",
+   "ans": "Scheduled dimenhydrinate 50 mg three times daily before meals",
+   "pg": "A17, B18",
+   "out": 0
+  },
+  {
+   "n": 12,
+   "pts": [
+    "b1",
+    "b2"
+   ],
+   "angle": "ขนาดและความถี่",
+   "ask": "ถามวิธีเขียน dimenhydrinate แบบกินประจำสำหรับผู้ป่วยแพ้ท้อง",
+   "ans": "50 mg, 1 tablet by mouth three times daily",
+   "pg": "A17, B20",
+   "out": 0
+  },
+  {
+   "n": 13,
+   "pts": [
+    "b3"
+   ],
+   "angle": "เวลากินที่เหมาะ",
+   "ask": "ผู้ป่วยอาเจียนทันทีที่เริ่มกินข้าวทุกมื้อ ถามเวลากิน dimenhydrinate ที่เหมาะที่สุด",
+   "ans": "About 30 minutes before each meal",
+   "pg": "A17, B20",
+   "out": 0,
+   "fix": "ไฟล์ B เขียน tid pc ไฟล์ A เขียน tid ac ที่เหมาะกว่าคือก่อนอาหารราว 30 นาที ให้ยาออกฤทธิ์ทันมื้ออาหาร"
+  },
+  {
+   "n": 14,
+   "pts": [
+    "b3"
+   ],
+   "angle": "เหตุผลที่ต่างจาก B6",
+   "ask": "ใบเดียวกันมี vitamin B6 pc และ dimenhydrinate ac ถามเหตุผลที่ dimenhydrinate ให้ก่อนอาหาร",
+   "ans": "The antiemetic effect needs time to develop before food triggers vomiting",
+   "pg": "A17",
+   "out": 0
+  },
+  {
+   "n": 15,
+   "pts": [
+    "b2"
+   ],
+   "angle": "คำนวณขนาดรวมต่อวัน",
+   "ask": "ได้ dimenhydrinate 50 mg 1 tab tid ถามขนาดรวมต่อวัน",
+   "ans": "150 mg",
+   "pg": "A17, B20",
+   "out": 0
+  },
+  {
+   "n": 16,
+   "pts": [
+    "b4"
+   ],
+   "angle": "คำนวณจำนวนเม็ด 30 วัน",
+   "ask": "สั่ง dimenhydrinate 1 tab tid นัด 30 วัน ถามจำนวนเม็ด",
+   "ans": "90 tablets",
+   "pg": "B20",
+   "out": 0,
+   "fix": "ไฟล์ B ลายมืออ่านได้คล้าย ×40 tab แต่ tid 30 วันต้องเป็น 90 tab"
+  },
+  {
+   "n": 17,
+   "pts": [
+    "b4",
+    "b2"
+   ],
+   "angle": "คำนวณจากวันนัด",
+   "ask": "นัดอีก 10 วัน สั่ง dimenhydrinate 1 tab tid ถามจำนวนเม็ดที่พอดี",
+   "ans": "30 tablets",
+   "pg": "B20",
+   "out": 0
+  },
+  {
+   "n": 18,
+   "pts": [
+    "b1"
+   ],
+   "angle": "จ่ายซ้ำซ้อน",
+   "ask": "ผู้ป่วยได้ dimenhydrinate 50 mg tid แล้วซื้อยาแก้เมารถ 50 mg กินเพิ่มอีกวันละ 3 เม็ด ง่วงมาก ถามปัญหาของยาที่น่าจะเป็นที่สุด",
+   "ans": "Duplicate dimenhydrinate dosing",
+   "pg": "A17, B20",
+   "out": 0
+  },
+  {
+   "n": 19,
+   "pts": [
+    "b1"
+   ],
+   "angle": "ผลข้างเคียงที่ต้องเตือน",
+   "ask": "ผู้ป่วยขับรถส่งของเพิ่งได้ dimenhydrinate ถามคำเตือนที่สำคัญที่สุด",
+   "ans": "Avoid driving because the drug causes drowsiness",
+   "pg": "A17, B20",
+   "out": 1
+  },
+  {
+   "n": 20,
+   "pts": [
+    "b1"
+   ],
+   "angle": "ผู้ป่วยที่ต้องเลี่ยง",
+   "ask": "หญิงตั้งครรภ์ 5 แบบ ถามรายใดที่ฤทธิ์ anticholinergic ของ dimenhydrinate อันตรายที่สุด",
+   "ans": "A woman with narrow-angle glaucoma",
+   "pg": "A17, B20",
+   "out": 1
+  },
+  {
+   "n": 21,
+   "pts": [
+    "c2"
+   ],
+   "angle": "ยาที่ควรตัดออก",
+   "ask": "ใบสั่งยาแพ้ท้องมี vitamin B6, dimenhydrinate, metoclopramide, folic acid และ diazepam 5 mg hs ถามยาที่ควรตัดออก",
+   "ans": "Diazepam",
+   "pg": "A17, B20",
+   "out": 0,
+   "fix": "ไฟล์ A ยังสั่ง diazepam 5 mg hs · ที่ถูกตามไฟล์ B คือขีดทิ้ง ไม่สั่งเป็นประจำในครรภ์"
+  },
+  {
+   "n": 22,
+   "pts": [
+    "c2"
+   ],
+   "angle": "เหตุผลที่ตัดออก",
+   "ask": "เพื่อนแพทย์ถามว่าทำไมไม่ให้ diazepam ทุกคืนแก่ผู้ป่วยแพ้ท้อง 8 สัปดาห์ ถามเหตุผลที่ดีที่สุด",
+   "ans": "It is a sedative with little antiemetic benefit and carries potential fetal and neonatal risk",
+   "pg": "B20, A17",
+   "out": 0,
+   "fix": "ไฟล์ A สั่ง diazepam เป็นประจำ ที่ถูกคือไม่สั่งตามไฟล์ B"
+  },
+  {
+   "n": 23,
+   "pts": [
+    "c1"
+   ],
+   "angle": "จุดประสงค์เดิมของยา",
+   "ask": "ใบสั่งเก่าของผู้ป่วยแพ้ท้องที่กังวลและนอนไม่หลับมี diazepam 5 mg hs ถามว่าผู้สั่งต้องการผลใด",
+   "ans": "Relief of anxiety and insomnia",
+   "pg": "A17, A15",
+   "out": 0
+  },
+  {
+   "n": 24,
+   "pts": [
+    "c1"
+   ],
+   "angle": "อ่านคำย่อ hs",
+   "ask": "ผู้ป่วยนำใบสั่งเก่าที่เขียน 1 tab po hs มาถามวิธีกิน ถามความหมาย",
+   "ans": "One tablet by mouth at bedtime",
+   "pg": "A17",
+   "out": 0
+  },
+  {
+   "n": 25,
+   "pts": [
+    "c3",
+    "c2"
+   ],
+   "angle": "จำนวนเม็ดที่มากเกิน",
+   "ask": "ใบสั่งเก่าให้ diazepam 30 เม็ดแก่ผู้ป่วยแพ้ท้อง ถามความเสี่ยงหลักของการใช้ทุกคืนต่อเนื่องในครรภ์",
+   "ans": "Maternal dependence with neonatal sedation or withdrawal",
+   "pg": "B20",
+   "out": 0
+  },
+  {
+   "n": 26,
+   "pts": [
+    "c2",
+    "e1"
+   ],
+   "angle": "ทางเลือกแทนยานอนหลับ",
+   "ask": "ผู้ป่วยแพ้ท้องนอนไม่หลับเพราะคลื่นไส้กลางคืน ขอ diazepam ถามคำตอบที่เหมาะที่สุด",
+   "ans": "Control the nausea and advise sleep hygiene without a benzodiazepine",
+   "pg": "B20",
+   "out": 0
+  },
+  {
+   "n": 27,
+   "pts": [
+    "c2"
+   ],
+   "angle": "กินไปแล้วก่อนรู้",
+   "ask": "กิน diazepam 5 mg ไป 2 เม็ดก่อนรู้ว่าท้อง 6 สัปดาห์ กังวลมากและถามว่าต้องยุติครรภ์ไหม ถามคำแนะนำที่เหมาะที่สุด",
+   "ans": "Stop the drug and continue routine antenatal care",
+   "pg": "B20",
+   "out": 1
+  },
+  {
+   "n": 28,
+   "pts": [
+    "d1",
+    "d2"
+   ],
+   "angle": "ขนาดยาตัวที่สาม",
+   "ask": "ได้ vitamin B6 และ dimenhydrinate ครบขนาดแล้วยังอาเจียน แต่ดื่มน้ำได้ ถามวิธีเขียน metoclopramide ที่ถูก",
+   "ans": "10 mg by mouth every 8 hours as needed",
+   "pg": "B20",
+   "out": 0
+  },
+  {
+   "n": 29,
+   "pts": [
+    "d3",
+    "d2"
+   ],
+   "angle": "สอนวิธีใช้ยา prn",
+   "ask": "ผู้ป่วยแพ้ท้องได้ metoclopramide 10 mg po q8h prn for n/v กลับบ้าน ถามคำอธิบายวิธีใช้ที่ถูกที่สุด",
+   "ans": "Take one tablet only when nausea or vomiting occurs, at least 8 hours apart",
+   "pg": "B20",
+   "out": 0
+  },
+  {
+   "n": 30,
+   "pts": [
+    "d3"
+   ],
+   "angle": "ประจำหรือเมื่อมีอาการ",
+   "ask": "ใบสั่งมี vitamin B6 bid, dimenhydrinate tid, metoclopramide prn วันนี้ไม่คลื่นไส้เลย ถามว่ายาใดไม่ต้องกินวันนี้",
+   "ans": "Metoclopramide",
+   "pg": "B20",
+   "out": 0
+  },
+  {
+   "n": 31,
+   "pts": [
+    "d2",
+    "d3"
+   ],
+   "angle": "คำนวณเวลายาครั้งถัดไป",
+   "ask": "กิน metoclopramide prn q8h ครั้งล่าสุด 08:00 น. คลื่นไส้อีก 11:00 น. ถามว่ากินซ้ำได้เร็วที่สุดเมื่อไร",
+   "ans": "16:00",
+   "pg": "B20",
+   "out": 0
+  },
+  {
+   "n": 32,
+   "pts": [
+    "d2"
+   ],
+   "angle": "ขนาดสูงสุดต่อวันตามใบสั่ง",
+   "ask": "metoclopramide 10 mg q8h prn ถามขนาดสูงสุดต่อวันตามที่สั่ง",
+   "ans": "30 mg",
+   "pg": "B20",
+   "out": 0
+  },
+  {
+   "n": 33,
+   "pts": [
+    "d1"
+   ],
+   "angle": "ผลข้างเคียงเฉียบพลัน",
+   "ask": "2 ชม. หลังกิน metoclopramide คอบิด ตาเหลือกขึ้น รู้ตัวดี ถามภาวะนี้",
+   "ans": "Acute dystonic reaction",
+   "pg": "B20",
+   "out": 1
+  },
+  {
+   "n": 34,
+   "pts": [
+    "d1"
+   ],
+   "angle": "ผู้ป่วยที่ไม่ควรได้",
+   "ask": "ผู้ป่วยแพ้ท้อง 5 แบบ ถามรายใดไม่ควรได้ metoclopramide",
+   "ans": "A woman with a previous tardive dyskinesia",
+   "pg": "B20",
+   "out": 1
+  },
+  {
+   "n": 35,
+   "pts": [
+    "d1",
+    "d3"
+   ],
+   "angle": "เปลี่ยนทางให้ยา",
+   "ask": "ได้ยากินครบแต่อาเจียนทุกเม็ด รับไว้ในโรงพยาบาลแล้ว ถามการให้ metoclopramide ที่เหมาะที่สุด",
+   "ans": "10 mg intravenously every 8 hours as needed",
+   "pg": "B18, B20",
+   "out": 0
+  },
+  {
+   "n": 36,
+   "pts": [
+    "e2"
+   ],
+   "angle": "แปลใบสั่ง ac",
+   "ask": "ผู้ป่วยถามความหมายของ \"1 tab po tid ac\"",
+   "ans": "One tablet by mouth three times daily before meals",
+   "pg": "A17",
+   "out": 0
+  },
+  {
+   "n": 37,
+   "pts": [
+    "e2"
+   ],
+   "angle": "แปลใบสั่ง pc",
+   "ask": "ผู้ป่วยถามความหมายของ \"1 tab po bid pc\"",
+   "ans": "One tablet by mouth twice daily after meals",
+   "pg": "A17, B20",
+   "out": 0
+  },
+  {
+   "n": 38,
+   "pts": [
+    "e2"
+   ],
+   "angle": "ส่วนที่ขาด: ความแรง",
+   "ask": "เภสัชกรโทรกลับเพราะใบสั่งเขียน \"Dimenhydrinate 1 tab po tid ac × 90 tab\" ถามว่าขาดอะไร",
+   "ans": "Tablet strength",
+   "pg": "A17, B20",
+   "out": 0
+  },
+  {
+   "n": 39,
+   "pts": [
+    "e2"
+   ],
+   "angle": "ส่วนที่ขาด: จำนวนรวม",
+   "ask": "ใบสั่งเขียน \"Vitamin B6 (50 mg) 1 tab po bid pc\" ถามว่าขาดอะไรจึงจ่ายยาไม่ได้พอดีวันนัด",
+   "ans": "Total quantity to dispense",
+   "pg": "A17, B20",
+   "out": 0,
+   "fix": "ไฟล์ A ไม่เขียนจำนวนเม็ดเลยทั้งสามบรรทัด ไฟล์ B เขียนครบ ตอนสอบให้เขียนจำนวนรวมทุกครั้ง"
+  },
+  {
+   "n": 40,
+   "pts": [
+    "e2",
+    "a1"
+   ],
+   "angle": "จับผิดขนาดยา",
+   "ask": "ใบสั่ง 5 บรรทัด ถามบรรทัดใดเขียนขนาดผิดจนอันตราย (vitamin B6 500 mg 1 tab bid เทียบกับบรรทัดอื่นที่ถูก)",
+   "ans": "Vitamin B6 500 mg, 1 tablet twice daily",
+   "pg": "A17, B20",
+   "out": 0
+  },
+  {
+   "n": 41,
+   "pts": [
+    "e1",
+    "a2",
+    "b2",
+    "d3"
+   ],
+   "angle": "เลือกใบสั่งทั้งใบ",
+   "ask": "G1 9 สัปดาห์ แพ้ท้อง อาเจียนวันละ 4 ครั้ง ดื่มน้ำได้ ไม่ขาดน้ำ ถามใบสั่งชุดใดเหมาะที่สุด",
+   "ans": "Vitamin B6 50 mg twice daily, dimenhydrinate 50 mg three times daily, and metoclopramide 10 mg as needed",
+   "pg": "A17, B20",
+   "out": 0
+  },
+  {
+   "n": 42,
+   "pts": [
+    "e1",
+    "a1",
+    "b1",
+    "d1"
+   ],
+   "angle": "ลำดับขั้นการเพิ่มยา",
+   "ask": "ถามลำดับการเพิ่มยาเมื่อแพ้ท้องไม่ดีขึ้นทีละขั้นในผู้ป่วยที่ไม่ขาดน้ำ",
+   "ans": "Vitamin B6, then dimenhydrinate, then metoclopramide",
+   "pg": "B18, B20",
+   "out": 0
+  },
+  {
+   "n": 43,
+   "pts": [
+    "a2",
+    "b2"
+   ],
+   "angle": "จำนวนเม็ดประจำต่อวัน",
+   "ask": "ได้ vitamin B6 bid และ dimenhydrinate tid ไม่ได้ใช้ยา prn ถามจำนวนเม็ดที่กินต่อวัน",
+   "ans": "5 tablets",
+   "pg": "A17, B20",
+   "out": 0
+  },
+  {
+   "n": 44,
+   "pts": [
+    "a4",
+    "b4"
+   ],
+   "angle": "คำนวณทั้งใบ 2 สัปดาห์",
+   "ask": "นัด 14 วัน ได้ vitamin B6 1 tab bid และ dimenhydrinate 1 tab tid ถามจำนวนเม็ดที่ต้องจ่าย",
+   "ans": "28 tablets of vitamin B6 and 42 tablets of dimenhydrinate",
+   "pg": "B20",
+   "out": 0
+  },
+  {
+   "n": 45,
+   "pts": [
+    "e1"
+   ],
+   "angle": "ยังไม่ต้องใช้ยา",
+   "ask": "G1 7 สัปดาห์ คลื่นไส้ตอนเช้า ไม่อาเจียน กินได้ ยังไม่เคยปรับอะไร ถามคำแนะนำแรก",
+   "ans": "Small, frequent low-fat meals and avoidance of trigger foods",
+   "pg": "A15, B18, A17",
+   "out": 0
+  },
+  {
+   "n": 46,
+   "pts": [
+    "e1"
+   ],
+   "angle": "ใบสั่งยาอย่างเดียวไม่พอ",
+   "ask": "G1 9 สัปดาห์ อาเจียนทุกอย่างที่กิน 2 วัน ปัสสาวะน้อย PR 112 BP 90/60 ketone 3+ ถามการดูแลที่เหมาะแทนการให้ยากลับบ้าน",
+   "ans": "Admission for intravenous rehydration and electrolyte correction",
+   "pg": "A15, B18, B20",
+   "out": 0
+  },
+  {
+   "n": 47,
+   "pts": [
+    "e1"
+   ],
+   "angle": "หาเหตุก่อนเขียนยา (ภาพ)",
+   "ask": "G1 9 สัปดาห์ แพ้ท้องรุนแรงและเลือดออกเล็กน้อย มดลูกขนาด 14 สัปดาห์ ได้ภาพอัลตราซาวด์ดังรูป ถามการรักษาที่แก้สาเหตุของอาเจียน",
+   "ans": "Suction curettage after medical stabilization",
+   "pg": "A14, A15, A17",
+   "out": 0,
+   "img": "obr01_mole"
+  },
+  {
+   "n": 48,
+   "pts": [
+    "e1"
+   ],
+   "angle": "อาเจียนที่ไม่ใช่แพ้ท้อง",
+   "ask": "G2 10 สัปดาห์ อาเจียน 1 วัน ร่วมกับไข้ ปวดท้องบิด ถ่ายเหลว 6 ครั้ง ถามสาเหตุที่ต้องคิดก่อนเขียนใบสั่งยาแพ้ท้อง",
+   "ans": "Acute gastroenteritis",
+   "pg": "A15, A17",
+   "out": 0
+  },
+  {
+   "n": 49,
+   "pts": [
+    "e1"
+   ],
+   "angle": "ถามก่อนเขียนใบสั่ง",
+   "ask": "กำลังเขียนใบสั่งยาแพ้ท้องให้ผู้ป่วยที่ไม่เคยรู้จัก ถามข้อมูลที่ต้องถามก่อนลงชื่อทุกครั้ง",
+   "ans": "Drug allergies and current medications",
+   "pg": "A17, B20, B19",
+   "out": 0
+  },
+  {
+   "n": 50,
+   "pts": [
+    "e1"
+   ],
+   "angle": "ก่อนให้ dextrose",
+   "ask": "ใบสั่งยากินไม่ได้ผล อาเจียนต่อเนื่อง 4 สัปดาห์ น้ำหนักลด 7 kg รับไว้และจะให้น้ำเกลือผสม dextrose ถามสิ่งที่ต้องให้ก่อน",
+   "ans": "Thiamine 100 mg intravenously",
+   "pg": "B18, A15",
+   "out": 1,
+   "fix": "ไฟล์ทั้งสองไม่เขียน thiamine ที่ถูกต้องให้ก่อนหรือพร้อมน้ำเกลือผสม dextrose เพื่อกัน Wernicke encephalopathy"
+  }
+ ]
+}
