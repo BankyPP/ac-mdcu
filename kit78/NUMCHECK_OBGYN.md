@@ -197,3 +197,40 @@ Gyne SI เทียบแล้ว: ยาคุมฉุกเฉินให�
 - เปลี่ยนเป็นกลไก: 79B Fetal surveillance 1 (early deceleration ลึก 20–30 bpm) ค้นแล้วไม่พบตัวเลขในแหล่ง
 - 79B ที่ยังไม่ได้เปิดแหล่ง: ANC 5 · Labor 1 · อื่น ๆ 10 · Ovarian neoplasm 1 (4–6 ชม.), 2 (8–10 cm)
 - ลำดับถัดไปที่ควรเปิด: 78B 29 (HIV 2–3 เท่าแล้ว) → 78B 62 (VZIG 3–6 เดือน) · 78B 65 (เวลาตรวจ Lynch) · 78B อื่นๆ 5 (1 ใน 3,000) · 78C Multifetal 3 (>90% · 4 ต่อ 1,000) · 78C Multifetal 5 (สายสะดือย้อย 1–6 ต่อ 1,000) · 78C Infertility 2 (40–50%) · 78D Medical/Multifetal/Menopause 1 · 78D Infertility 2 (30–40 · 5–10 · 1%) · 78D Endometrium 1 · 78D Vulva 1 (VAIN 1–7%)
+
+## รอบ 11 (1 ม.ค. 2027 บ่าย) เปิดแหล่งเพิ่ม 52 จุด (ตรง 42 · แก้ 10) · เหลือราว 224 จุด + ที่เขียนเป็นคำ 8 จุด
+| แหล่งที่เปิด (WebSearch) | จุดที่ตรง | จุดที่แก้ |
+|---|---|---|
+| PMC4457318 | 78B 25 · 78C Multifetal 3 · 78D Multifetal 2 conjoined 1 ใน 50,000–100,000 = 3 | – |
+| PMC4858569 · PMC13604789 · PMC8608953 · PMC2954517 | 78C Multifetal 3 แฝดไข่ใบเดียว 4 ต่อ 1,000 · 78C Multifetal 4b (วันที่ 4–8 · 70% · 8–12) · 78D Multifetal 2 (70% ของไข่ใบเดียว · MCDA ราว 20% ของแฝดทั้งหมด = 30% × 70%) = 6 | – |
+| StatPearls NBK542241 · PMC9689471 · PubMed 12175713 (39/1,000) · 7547741 (91/1,000) | 78C Multifetal 5 สายสะดือย้อย 1–6 ต่อ 1,000 = 2 | "คลอดใน 30 นาทีตายต่ำมาก" → ตายปริกำเนิดราว 4–9% = 1 |
+| PMC13649221 · PubMed 24231199 · PMC6862891 | 78C Infertility 2 ท้องเองหลังผ่า 40–50% ใน 1–2 ปี = 2 | – |
+| PMC8936153 · PMC11496856 | 78D Vulva 1 VAIN 1–7% = 1 | – |
+| PubMed 8133536 (NSABP B-14) | 78D Endometrium 1 tamoxifen 1.6 เทียบ 0.2 ต่อ 1,000 = 3 | – |
+| CDC ART 2013, 2015, 2016 | – | 78D Infertility 2 IVF 35–37 ปี 30–40 → 24–32% · >42 ปี 5–10 → 43–44 ปี 3–5% = 2 |
+| PubMed 10411810 (1:3,000 · ผ่าคลอด 1:800 · ปกติ 1:9,000) | 78B อื่นๆ 5 = 2 | – |
+| PubMed 1971232 (9.5 → 3.1 วัน) · AAFP 2006 (สั้นลงเฉลี่ย 9 วัน) · PubMed 8113640 จุฬาฯ (ไม่ต่าง แต่ติดเชื้อมากขึ้น) | – | 78C Preterm 2 latency 11 → 2 วัน เป็น 9.5 → 3.1 วัน = 1 |
+| PubMed 21199293 (pH 0.011/นาที) · PMC12781657 (>5 นาที) | – | 78B 34 pH 0.01–0.04 → เฉลี่ยราว 0.01 ต่อนาที = 1 |
+| PMC4220819 · PMC6486192 | 78D Cervical 1 ตัดลึก ≥10 mm เสี่ยง 1.5–2 เท่า = 1 | – |
+| PMC3881745 · PMC5557179 · AAFP 2013 (11%) | 78C First half 5 PUL เป็น ectopic 6–20% = 1 | – |
+| PubMed 3209400 · PMC4171515 | 78D Anemia 3 alpha 20–30% · beta 3–9% = 2 | – |
+| PubMed 32749941 (PORTEC-3: 98% · 48%) | 78D Endometrial 1 POLE ≥95% · p53abn 50% = 2 | – |
+| StatPearls NBK560881 · PMC11617487 | 78C อื่น ๆ 4 PUV ไตวาย 1 ใน 3 = 1 | – |
+| PMC6688889 · PMC13644163 | 78D PID 1 TOA แตกตาย 5–10% = 1 | – |
+| PMC9836963 (97% หลัง 24 สัปดาห์) · PubMed 30019431 (เสียรวม 10.8%) · PMC3595717 (พันกันราว 70%) | – | 78C Multifetal 3 MCMA รอดเกิน 90 → ราว 90% และ "พันกันเกือบทุกราย" → บ่อยมาก = 1 |
+| PMC4137164 · NBK534789 (นับรุ่นใหม่ราว 480 ล้าน) | 78C อื่น ๆ 5 ถุงลม 50 · 300 ล้าน = 2 | – |
+| PMC5129824 · PMC8566710 · PMC3349921 (5–38%) | 78D Endometrial 4 (70% ใน 3 ปี) · Endometrial 3 (1–3% · lymphedema 10–40%) = 3 | – |
+| PubMed 24142054 | 78D POP & UI 1 มีอาการ 3–6% = 1 | – |
+| PMC13271525 (>90%) · PMC7658124 · NCI PDQ (EFS 80%) | – | 78C Amenorrhea 1 sarcoma botryoides หาย 85–90% → รอด 5 ปีราว 90% เมื่ออยู่เฉพาะที่ = 1 |
+| PubMed 8213105 · PMC2911462 | 78D Dysmenorrhea 1 ญาติสายตรง 7 เท่า = 1 | – |
+| PMC3648852 · PMC4493980 | 78D Preterm 1 เป็นซ้ำ 1.5–2 เท่า = 1 | – |
+| PubMed 3524235 · 11599236 · PMC13905118 (15–36%) | 78C Multifetal 4b vanishing twin 20–30% = 1 | – |
+| PMC3941392 (4.7) · PMC4644749 (3.1–7.5) · AAFP 1999 (14 mGy) · PMC6197562 (<50 mGy) | 78C Medical 3 เกณฑ์ 50 mGy = 1 | IVP 5–10 → 5–14 mGy = 1 |
+| PMC4957510 | 78C STD 1 BV กลับซ้ำเกินครึ่งใน 6–12 เดือน = 1 | – |
+| CDC STI 2021 HBV | 78B 62 HBIG 3–6 เดือน = 1 | – |
+| PMC5428160 (500–800) · PubMed 2301480 (12% ของ CO) | 78C Labor 11 เลือดไปมดลูก 500–700 mL/min = 1 | – |
+| PMC10729850 · PMC13435612 | 78D Sexual assault 1 หนองในไทยดื้อ ciprofloxacin >90% = 1 | – |
+| CDC NISVS 2011 | – | 78D Sexual assault 3 "คนรู้จัก 7–8 ใน 10" → คนรู้จักราว 47% · คู่/อดีตคู่ราว 45% = 2 |
+| PMC5710996 | 78B 44 ติดเชื้อเป็นเหตุ 5–10% ของ FGR = 1 | – |
+- ค้นแล้วไม่พบตัวเลขในแหล่ง (ยังไม่นับ): 78D Preterm 1 late preterm ราว 70% ของคลอดก่อนกำหนด
+- ลำดับถัดไปที่ควรเปิด: 78C Labor 3 (oxytocin สูงสุด 20–40 mU/min) · 78B 59 (endometrioma >4–5 cm) · 78C First half 4 (MVA/misoprostol เหลือเนื้อเยื่อ 5–15%) · 78C Labor 1 (ท่าก้น 3–5 นาที) · 78D Cervical 3 (HPV 10–20%) · 78D Menopause 2 · 78D Infertility 2 (IUI 10–15% · ท้องเอง 2–5%) · 78D Puberty 3 (progestin challenge 20%) · 78B 43 · 78B 46 · 78C Postterm 1 (stillbirth 2–3 เท่า) · 79B ANC 5 · 79B Ovarian neoplasm 1–2
