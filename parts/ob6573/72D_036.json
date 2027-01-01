@@ -1,0 +1,598 @@
+[
+ {
+  "set": "MDCU72",
+  "ro": "RoD",
+  "file": "M27",
+  "kfile": "M27",
+  "page": 36,
+  "page2": "-",
+  "orig": "P036-01",
+  "stem": "Which statistical measure should be used to find the number of patients with recently diagnosed cervical cancer in the year 2018?",
+  "gray": "หากต้องการดูจำนวน recently diagnosed CA cervix ที่ผ่านมาในปี 2018 ให้ดูจากค่าสถิติใด A. Incidence B. Prevalence",
+  "opts": [
+   "Incidence",
+   "Prevalence",
+   "Mortality rate",
+   "Case fatality rate",
+   "Odds ratio"
+  ],
+  "ans": 0,
+  "key": "A Incidence (คีย์ลายมือในไฟล์ 02.7)",
+  "notes": "<b>โจทย์ที่พิมพ์ในไฟล์ (หน้า 36):</b> หากต้องการดูจำนวน recently diagnosed CA cervix ที่ผ่านมาในปี 2018 ให้ดูจากค่าสถิติใด A. Incidence B. Prevalence<br><b>คีย์:</b> กากบาทน้ำเงินและวงแดงที่ช้อย A · ไฮไลต์ฟ้าคำ Incidence<br><b>ลายมือ/ไฮไลต์:</b> ไฮไลต์ฟ้าเป็นวงที่คำ \"recently\" และ \"diagnosed\" · ขีดเส้นใต้แดงสองเส้นที่ diagnosed และเส้นเดียวที่ \"ที่ผ่านมาในปี 2018 ให้ดูจากค่าสถิติใด\"<br><b>ที่ปรับในเว็บ:</b> แปลโจทย์เป็นอังกฤษ · เติมช้อย C–E เพราะผู้จดจำได้สองช้อย · ข้อถามนิยามทางสถิติจึงไม่ใส่เคส",
+  "tp": "Ethics, epidemiology & others",
+  "tg": [
+   "Ethics & epidemiology",
+   "Cervix"
+  ],
+  "kimg": [
+   "kob27_036_01"
+  ]
+ },
+ {
+  "set": "MDCU72",
+  "ro": "RoD",
+  "file": "M27",
+  "kfile": "M27",
+  "page": 36,
+  "page2": "-",
+  "orig": "P036-02",
+  "stem": "A 30-year-old woman is found to have a 9-cm right endometriotic cyst. What is the most appropriate management?",
+  "gray": "ผู้หญิง จำอายุไม่ได้ สัก 30 ปี มี right endometriotic cyst ขนาด 9 cm. ให้การรักษาอย่างไร (โจทย์มีแค่นี้ ไม่ได้บรรยายเรื่อง dysmenorrhea หรือ infertile เลย) A. Cystectomy B. TAH with BSO C. DMPA D. GnRH agonist",
+  "opts": [
+   "Cystectomy",
+   "TAH with BSO",
+   "DMPA",
+   "GnRH agonist",
+   "Repeat ultrasonography in 12 months"
+  ],
+  "ans": 0,
+  "key": "A Cystectomy (วง ไฮไลต์ และติ๊กถูก) · C DMPA ถูกกากบาทและวงด้วย (คีย์ลายมือในไฟล์ 02.7)",
+  "notes": "<b>โจทย์ที่พิมพ์ในไฟล์ (หน้า 36):</b> ผู้หญิง จำอายุไม่ได้ สัก 30 ปี มี right endometriotic cyst ขนาด 9 cm. ให้การรักษาอย่างไร (โจทย์มีแค่นี้ ไม่ได้บรรยายเรื่อง dysmenorrhea หรือ infertile เลย) A. Cystectomy B. TAH with BSO C. DMPA D. GnRH agonist<br><b>คีย์:</b> ช้อย A มีไฮไลต์ฟ้า วงแดงเข้ม และเครื่องหมาย \"✓.\" สีน้ำเงินท้ายช้อย · ช้อย C มีกากบาทน้ำเงินและวงแดง · หน้าทั้งสองช้อยมี \"?\" สีแดง = ผู้เฉลยไม่แน่ใจ<br><b>ลายมือ/ไฮไลต์:</b> ขีดเส้นใต้แดงสองเส้นที่ \"จำอายุไม่ได้ สัก30ปี\" · ไฮไลต์ฟ้า \"right endometriotic cyst\" และ \"9 cm.\" · เขียนน้ำเงินด้านขวาว่า \"น่าจะต้องตัดนะ เดี๋ยวแตก\" (คำท้ายอ่านไม่ชัด)<br><b>ที่ปรับในเว็บ:</b> แปลโจทย์เป็นอังกฤษ ใช้อายุ 30 ปีตามที่ผู้จดประมาณไว้ · เติมช้อย E",
+  "tp": "Dysmenorrhea, endometriosis & pelvic pain",
+  "tg": [
+   "Pelvic pain & endometriosis",
+   "Ovary"
+  ],
+  "kimg": [
+   "kob27_036_02"
+  ],
+  "flag": "⚠ คีย์ในไฟล์ไม่ลงตัว — ทำเครื่องหมายทั้ง Cystectomy และ DMPA พร้อม \"?\""
+ },
+ {
+  "set": "MDCU72",
+  "ro": "RoD",
+  "file": "M27",
+  "kfile": "M27",
+  "page": 36,
+  "page2": "-",
+  "orig": "P036-03",
+  "stem": "What is the most common type of ovarian cyst in women of reproductive age, and what size does this cyst mostly not exceed?",
+  "gray": "Most common ovarian cyst in reproductive age woman is ... and mostly size of this cyst is not more than ... A. Follicular cyst, 5 cm B. Follicular cyst, 10 cm C. choice อื่น ๆ เป็นพวก Corpus luteam cyst, Theca lutein cyst",
+  "opts": [
+   "Follicular cyst, 5 cm",
+   "Follicular cyst, 10 cm",
+   "Corpus luteum cyst, 5 cm",
+   "Theca lutein cyst, 10 cm",
+   "Mature cystic teratoma, 10 cm"
+  ],
+  "ans": 1,
+  "key": "เขียนเองว่า 8 cm ? (ไม่ตรงกับช้อยใด · ไฮไลต์คำ Follicular cyst ทั้ง A และ B) (คีย์ลายมือในไฟล์ 02.7)",
+  "notes": "<b>โจทย์ที่พิมพ์ในไฟล์ (หน้า 36):</b> Most common ovarian cyst in reproductive age woman is ... and mostly size of this cyst is not more than ... A. Follicular cyst, 5 cm B. Follicular cyst, 10 cm C. choice อื่น ๆ เป็นพวก Corpus luteam cyst, Theca lutein cyst<br><b>คีย์:</b> ไม่ได้กากบาทช้อยใด · เขียนน้ำเงินว่า \"X 8 cm\" วงแดงรอบ \"8 cm\" แล้วตามด้วย \"?\" สีแดง<br><b>ลายมือ/ไฮไลต์:</b> ไฮไลต์ฟ้าคำ \"Follicular cyst\" ทั้งช้อย A และ B · ขีดเส้นใต้แดง \"in reproductive age woman is ...\"<br><b>ที่ปรับในเว็บ:</b> เปลี่ยนโจทย์เติมคำเป็นประโยคคำถาม · แก้สะกด luteam เป็น luteum · ไฟล์บอกแค่ว่าช้อยอื่นเป็นพวก corpus luteum cyst กับ theca lutein cyst จึงแยกเป็นช้อย C, D และใส่ขนาดเอง · เติมช้อย E · ข้อความรู้จึงไม่ใส่เคส",
+  "tp": "Ovarian & adnexal mass",
+  "tg": [
+   "Ovary"
+  ],
+  "kimg": [
+   "kob27_036_03"
+  ],
+  "flag": "⚠ recall ไม่ครบ — ลายมือเขียน 8 cm ซึ่งไม่มีในช้อยที่จำได้"
+ },
+ {
+  "set": "MDCU72",
+  "ro": "RoD",
+  "file": "M27",
+  "kfile": "M27",
+  "page": 36,
+  "page2": "-",
+  "orig": "P036-04",
+  "stem": "A 24-year-old woman presents with lower abdominal pain, fever and vaginal discharge. Her vital signs are otherwise stable. Pelvic examination shows cervical motion tenderness and adnexal tenderness. Abdominal examination shows tenderness with rebound tenderness. A urine pregnancy test is negative. What is the most appropriate treatment?",
+  "gray": "โจทย์ชงว่าเป็น PID มาก ๆ มีปวดท้องน้อย ไข้ ตกขาว cervical and adnexal tenderness อาการอื่น ๆ stable แต่เหมือนมี abdominal tenderness and rebound tenderness ด้วย ให้การรักษาอย่างไร A. Ceftriaxone IM single dose and Doxycycline po for 14 days B. Admit and IV Clindamycin plus Gentamicin (ไปดูเรื่อง criteria ในการ admit มาดี ๆ ไม่ชัวว่าอันนี้คือ R/O surgical cause ได้มั๊ย)",
+  "opts": [
+   "Ceftriaxone IM single dose and doxycycline PO for 14 days",
+   "Admit and IV clindamycin plus gentamicin",
+   "Azithromycin PO single dose",
+   "Metronidazole PO for 7 days",
+   "Admit and observe without antibiotics"
+  ],
+  "ans": 1,
+  "key": "B Admit and IV Clindamycin plus Gentamicin (คีย์ลายมือในไฟล์ 02.7)",
+  "notes": "<b>โจทย์ที่พิมพ์ในไฟล์ (หน้า 36):</b> โจทย์ชงว่าเป็น PID มาก ๆ มีปวดท้องน้อย ไข้ ตกขาว cervical and adnexal tenderness อาการอื่น ๆ stable แต่เหมือนมี abdominal tenderness and rebound tenderness ด้วย ให้การรักษาอย่างไร A. Ceftriaxone IM single dose and Doxycycline po for 14 days B. Admit and IV Clindamycin plus Gentamicin (ไปดูเรื่อง criteria ในการ admit มาดี ๆ ไม่ชัวว่าอันนี้คือ R/O surgical cause ได้มั๊ย)<br><b>คีย์:</b> กากบาทน้ำเงินและวงแดงที่ช้อย B<br><b>ลายมือ/ไฮไลต์:</b> ขีดเส้นใต้แดง \"abdominal tenderness and rebound tenderness\" แล้วเขียนน้ำเงินต่อท้ายคำถามว่า \"→ admit\" · เขียนแดงข้างช้อย B ว่า \"มัน R/O surgical ไม่ได้.\"<br><b>ที่ปรับในเว็บ:</b> แปลเคสเป็นอังกฤษ เติมอายุและผล UPT ลบ · เติมช้อย C–E",
+  "tp": "Vaginitis, STI & PID",
+  "tg": [
+   "PID",
+   "Vaginitis & STI"
+  ],
+  "kimg": [
+   "kob27_036_04"
+  ]
+ },
+ {
+  "set": "MDCU72",
+  "ro": "RoD",
+  "file": "M27",
+  "kfile": "M27",
+  "page": 36,
+  "page2": "-",
+  "orig": "P036-05",
+  "stem": "A 29-year-old woman with pelvic inflammatory disease is found to have an unruptured 5-cm tubo-ovarian abscess (TOA). She is hemodynamically stable. What is the main treatment?",
+  "gray": "การรักษาหลักของ TOA คืออะไร A. IV ATB only B. IV ATB and then explore laparotomy in 24 hr C. Surgical drainage D. Cystectomy E. Salpingo-oophorectomy",
+  "opts": [
+   "IV antibiotics only",
+   "IV antibiotics and then exploratory laparotomy in 24 hours",
+   "Surgical drainage",
+   "Cystectomy",
+   "Salpingo-oophorectomy"
+  ],
+  "ans": 0,
+  "key": "A IV ATB only (คีย์ลายมือในไฟล์ 02.7)",
+  "notes": "<b>โจทย์ที่พิมพ์ในไฟล์ (หน้า 36):</b> การรักษาหลักของ TOA คืออะไร A. IV ATB only B. IV ATB and then explore laparotomy in 24 hr C. Surgical drainage D. Cystectomy E. Salpingo-oophorectomy<br><b>คีย์:</b> กากบาทน้ำเงินและวงแดงที่ช้อย A · ไฮไลต์ฟ้า \"IV ATB only\"<br><b>ลายมือ/ไฮไลต์:</b> ตัว \"N\" สีน้ำเงินเหนือคำถาม<br><b>ที่ปรับในเว็บ:</b> เติมเคสหญิง 29 ปี ฝียังไม่แตก ขนาด 5 cm และสัญญาณชีพคงที่ เพื่อให้มีคำตอบเดียว · เขียน ATB เต็มเป็น antibiotics · ช้อยครบตามไฟล์",
+  "tp": "Vaginitis, STI & PID",
+  "tg": [
+   "PID"
+  ],
+  "kimg": [
+   "kob27_036_05"
+  ]
+ },
+ {
+  "set": "MDCU72",
+  "ro": "RoD",
+  "file": "M27",
+  "kfile": "M27",
+  "page": 36,
+  "page2": "-",
+  "orig": "P036-06",
+  "stem": "In the female sexual response, how long does it take to go from the resolution phase to the resting stage?",
+  "gray": "How long does it takes from female resolution phase to resting stage in term of sexual response? A. 1-2 minutes",
+  "opts": [
+   "1-2 minutes",
+   "5-10 minutes",
+   "10-20 minutes",
+   "30-50 minutes",
+   "1-2 hours"
+  ],
+  "ans": 2,
+  "key": "10-15 min ? (เขียนเอง · ช้อย A ถูกขีดฆ่า) (คีย์ลายมือในไฟล์ 02.7)",
+  "notes": "<b>โจทย์ที่พิมพ์ในไฟล์ (หน้า 36):</b> How long does it takes from female resolution phase to resting stage in term of sexual response? A. 1-2 minutes<br><b>คีย์:</b> ช้อย A (1-2 minutes) มีกากบาทน้ำเงินแล้วถูกขีดทับด้วยสีแดงจนทึบ = ยกเลิก · เขียนแดงเข้มบนไฮไลต์ฟ้าว่า \"10-15 min ?\" (เลขตัวหลังอ่านไม่ชัด อาจเป็น 12) มีวงแดงล้อมรอบ<br><b>ลายมือ/ไฮไลต์:</b> เครื่องหมาย \"?\" สีฟ้าขนาดใหญ่หน้าข้อ · ไฮไลต์ฟ้า \"resolution phase to resting stage in term o\" · ขีดเส้นใต้แดงที่ \"resolution phase to resting stage in term\"<br><b>ที่ปรับในเว็บ:</b> แก้ไวยากรณ์คำถาม · ไฟล์จำได้ช้อยเดียว จึงใช้ช้อย B–E จากข้อเดียวกันในชุด Yuzu · ข้อถามตัวเลขจึงไม่ใส่เคส",
+  "tp": "Sexual assault & sexual health",
+  "tg": [
+   "Sexual health"
+  ],
+  "kimg": [
+   "kob27_036_06"
+  ],
+  "flag": "⚠ recall ไม่ครบ — จำได้ช้อยเดียว และผู้เฉลยใส่ \"?\" ไว้"
+ },
+ {
+  "set": "MDCU72",
+  "ro": "RoD",
+  "file": "M27",
+  "kfile": "M27",
+  "page": 36,
+  "page2": "-",
+  "orig": "P036-07",
+  "stem": "An elderly woman presents with an ovarian mass and ascites. Ultrasonography shows a solid-cystic mass, and her serum CA-125 is 2,500 U/mL. CT shows omental nodules, and primary cytoreductive surgery is planned. Which of the following is the most appropriate counseling?",
+  "gray": "ผู้หญิงแก่มาด้วย Ovarian mass with ascites, USG เจอเป็น solid-cystic mass, CA125 ได้ 2,500 ข้อใดคือ the most appropriate counseling A. ควรเตรียม Frozen section ให้พร้อมในห้องผ่าตัด B. จะมี Post-op chemotherapy C. การส่ง HE4 level จะช่วย diagnose ovarian cancer",
+  "opts": [
+   "A frozen section should be prepared in the operating room",
+   "Postoperative chemotherapy will be needed",
+   "Measuring the HE4 level will help diagnose ovarian cancer",
+   "Cyst aspiration should be performed before surgery",
+   "Ultrasonography should be repeated in 3 months"
+  ],
+  "ans": 1,
+  "key": "B จะมี Post-op chemotherapy (คีย์ลายมือในไฟล์ 02.7)",
+  "notes": "<b>โจทย์ที่พิมพ์ในไฟล์ (หน้า 36):</b> ผู้หญิงแก่มาด้วย Ovarian mass with ascites, USG เจอเป็น solid-cystic mass, CA125 ได้ 2,500 ข้อใดคือ the most appropriate counseling A. ควรเตรียม Frozen section ให้พร้อมในห้องผ่าตัด B. จะมี Post-op chemotherapy C. การส่ง HE4 level จะช่วย diagnose ovarian cancer<br><b>คีย์:</b> กากบาทน้ำเงินและวงแดงที่ช้อย B<br><b>ลายมือ/ไฮไลต์:</b> ตัว \"N\" สีน้ำเงินหน้าข้อ · ไฮไลต์ฟ้า \"ascites\" · ขีดเส้นใต้แดง \"Ovarian mass with ascites\" และ \"solid-cystic mass\" · วงแดงรอบ \"CA125 ได้ 2,500\" · กากบาทน้ำเงินทับ \"ช่วย diagnose\" ในช้อย C และเขียนใต้ว่า \"only F/U.\"<br><b>ที่ปรับในเว็บ:</b> แปลเป็นอังกฤษ · เติมผล CT พบก้อนที่ omentum และแผนผ่าตัด cytoreductive เพื่อให้ตัดสินระหว่างช้อย A กับ B ได้ · เติมช้อย D, E",
+  "tp": "Ovarian & adnexal mass",
+  "tg": [
+   "Ovary",
+   "Onco"
+  ],
+  "kimg": [
+   "kob27_036_07"
+  ]
+ },
+ {
+  "set": "MDCU72",
+  "ro": "RoD",
+  "file": "M27",
+  "kfile": "M27",
+  "page": 36,
+  "page2": "-",
+  "orig": "P036-08",
+  "stem": "A 27-year-old primigravida at 39 weeks of gestation has a prolonged second stage of labor. Uterine contractions are adequate and the pelvis is clinically adequate. The fetal head is in the occiput anterior position at station +3, and the fetal heart rate tracing is normal. Which of the following is the LEAST appropriate management?",
+  "gray": "โจทย์มี prolonged second stage แต่ station +3 แล้ว ข้อใดเป็น least appropriate management A. LT C/S",
+  "opts": [
+   "Low transverse cesarean section",
+   "Vacuum extraction",
+   "Forceps extraction",
+   "Rechecking the fetal head position",
+   "Emptying the urinary bladder"
+  ],
+  "ans": 0,
+  "key": "A LT C/S (คีย์ลายมือในไฟล์ 02.7)",
+  "notes": "<b>โจทย์ที่พิมพ์ในไฟล์ (หน้า 36):</b> โจทย์มี prolonged second stage แต่ station +3 แล้ว ข้อใดเป็น least appropriate management A. LT C/S<br><b>คีย์:</b> กากบาทน้ำเงินและวงแดงที่ช้อย A<br><b>ลายมือ/ไฮไลต์:</b> ขีดเส้นใต้แดง \"second stage\" \"station +3\" และ \"least\" · กากบาทแดงเหนือคำ least · ลูกศรแดงจาก station +3 ลงมาเขียนว่า \"F/E, V/E ได้.\"<br><b>ที่ปรับในเว็บ:</b> เติมอายุ GA ท่า OA เชิงกราน และ FHR ปกติ เพื่อให้เข้าเงื่อนไขช่วยคลอดทางช่องคลอด · เขียน LT C/S เต็มคำ · ไฟล์จำได้ช้อยเดียว จึงเติมช้อย B–E",
+  "tp": "Normal & abnormal labor",
+  "tg": [
+   "Labor",
+   "Operative delivery"
+  ],
+  "kimg": [
+   "kob27_036_08"
+  ],
+  "flag": "⚠ recall ไม่ครบ — จำได้ช้อยเดียว"
+ },
+ {
+  "set": "MDCU72",
+  "ro": "RoD",
+  "file": "M27",
+  "kfile": "M27",
+  "page": 37,
+  "page2": "-",
+  "orig": "P037-01",
+  "stem": "A 34-year-old woman who had a tubal resection for sterilization 6 years ago now wishes to conceive and is scheduled for surgical reversal of the sterilization. Which of the following risks must be explained to her?",
+  "gray": "ข้อใดเป็น risk ที่ต้องอธิบายในการผ่าตัดแก้หมันของ tubal resection A. Ectopic pregnancy",
+  "opts": [
+   "Ectopic pregnancy",
+   "Premature ovarian insufficiency",
+   "Molar pregnancy",
+   "Ovarian cancer",
+   "Uterine rupture during labor"
+  ],
+  "ans": 0,
+  "key": "A Ectopic pregnancy (คีย์ลายมือในไฟล์ 02.7)",
+  "notes": "<b>โจทย์ที่พิมพ์ในไฟล์ (หน้า 37):</b> ข้อใดเป็น risk ที่ต้องอธิบายในการผ่าตัดแก้หมันของ tubal resection A. Ectopic pregnancy<br><b>คีย์:</b> กากบาทน้ำเงินและวงแดงที่ช้อย A · ไฮไลต์ฟ้าคำ Ectopic pregnancy<br><b>ลายมือ/ไฮไลต์:</b> ไฮไลต์ฟ้า \"risk ที่ต้องอธิบายในการผ่าตัดแก้\" · ขีดเส้นใต้แดงแนวเดียวกัน<br><b>ที่ปรับในเว็บ:</b> ทำเป็นเคสหญิง 34 ปีที่เคยทำหมันและต้องการมีบุตร · ไฟล์จำได้ช้อยเดียว จึงเติมช้อย B–E",
+  "tp": "Contraception & abortion",
+  "tg": [
+   "Contraception",
+   "Infertility"
+  ],
+  "kimg": [
+   "kob27_037_01"
+  ],
+  "flag": "⚠ recall ไม่ครบ — จำได้ช้อยเดียว"
+ },
+ {
+  "set": "MDCU72",
+  "ro": "RoD",
+  "file": "M27",
+  "kfile": "M27",
+  "page": 37,
+  "page2": "-",
+  "orig": "P037-02",
+  "stem": "A 28-year-old primigravida at 39 weeks of gestation is in the active phase of labor. Electronic fetal monitoring (EFM) has just been noted to show a sinusoidal pattern. No treatment has been given yet. What should be done next?",
+  "gray": "EFM เป็น sinusoidal pattern ให้ทำอะไรต่อ A. Intrauterine resuscitation B. LT C/S",
+  "opts": [
+   "Intrauterine resuscitation",
+   "Low transverse cesarean section",
+   "Reassurance and routine monitoring",
+   "Oxytocin augmentation",
+   "Fetal scalp stimulation only"
+  ],
+  "ans": 0,
+  "key": "A Intrauterine resuscitation (วงแดง) · เดิมกากบาทน้ำเงินที่ B LT C/S (คีย์ลายมือในไฟล์ 02.7)",
+  "notes": "<b>โจทย์ที่พิมพ์ในไฟล์ (หน้า 37):</b> EFM เป็น sinusoidal pattern ให้ทำอะไรต่อ A. Intrauterine resuscitation B. LT C/S<br><b>คีย์:</b> สองสีไม่ตรงกัน — กากบาทน้ำเงินที่ช้อย B (LT C/S) แต่ต่อมาวงแดงที่ช้อย A พร้อมขีดเส้นใต้แดง \"Intrauterine resuscitation\" และมีกากบาทแดงใหญ่หน้าข้อ = แก้คำตอบเป็น A<br><b>ลายมือ/ไฮไลต์:</b> ไม่มีข้อความอื่น<br><b>ที่ปรับในเว็บ:</b> เติมเคสครรภ์ 39 สัปดาห์กำลังเจ็บครรภ์ และระบุว่าเพิ่งเห็นกราฟ ยังไม่ได้รักษา เพื่อให้ถามขั้นถัดไปได้ชัด · เขียน LT C/S เต็มคำ · เติมช้อย C–E",
+  "tp": "Fetal surveillance & FGR",
+  "tg": [
+   "Fetal surveillance",
+   "Labor"
+  ],
+  "kimg": [
+   "kob27_037_02"
+  ],
+  "flag": "⚠ คีย์ในไฟล์ขัดกัน — น้ำเงินเลือก LT C/S แดงแก้เป็น Intrauterine resuscitation"
+ },
+ {
+  "set": "MDCU72",
+  "ro": "RoD",
+  "file": "M27",
+  "kfile": "M27",
+  "page": 37,
+  "page2": "-",
+  "orig": "P037-03",
+  "stem": "A 30-year-old woman with a twin pregnancy undergoes ultrasonography at 12 weeks of gestation. An image from the examination is shown. What type of twin pregnancy is this?",
+  "gray": "ให้รูป USG twin มา ถามว่าเป็นแบบไหน (ไม่มั่นใจกับรูปนะ คล้าย ๆ นี้สักอัน น่าจะ lambda sign แต่เห็น fetal pole มั้ง 555) A. MCMA B. MCDA C. DCDA D. Conjoined twin (แปะภาพ ultrasound สองภาพ: 'T' sign in MCDA และ 'λ' sign in DCDA)",
+  "opts": [
+   "MCMA",
+   "MCDA",
+   "DCDA",
+   "Conjoined twin",
+   "Dichorionic monoamniotic twin"
+  ],
+  "ans": 2,
+  "key": "C DCDA (คีย์ลายมือในไฟล์ 02.7)",
+  "notes": "<b>โจทย์ที่พิมพ์ในไฟล์ (หน้า 37):</b> ให้รูป USG twin มา ถามว่าเป็นแบบไหน (ไม่มั่นใจกับรูปนะ คล้าย ๆ นี้สักอัน น่าจะ lambda sign แต่เห็น fetal pole มั้ง 555) A. MCMA B. MCDA C. DCDA D. Conjoined twin (แปะภาพ ultrasound สองภาพ: 'T' sign in MCDA และ 'λ' sign in DCDA)<br><b>คีย์:</b> กากบาทน้ำเงินและวงแดงที่ช้อย C<br><b>ลายมือ/ไฮไลต์:</b> ไม่มีข้อความเขียนเพิ่ม<br><b>สไลด์/ตารางที่แปะ:</b> ภาพ ultrasound สองภาพ คำบรรยายใต้ภาพ 'T' sign in MCDA (ซ้าย) และ 'λ' sign in DCDA (ขวา)<br><b>ที่ปรับในเว็บ:</b> เติมอายุและอายุครรภ์ 12 สัปดาห์ · ใช้เฉพาะภาพขวาเป็นภาพโจทย์ เพราะผู้จดจำว่าน่าจะเป็น lambda sign และคีย์ตอบ DCDA · ตัดคำบรรยายใต้ภาพที่บอกคำตอบออก · เติมช้อย E",
+  "tp": "Multifetal gestation & amniotic fluid",
+  "tg": [
+   "Multifetal"
+  ],
+  "kimg": [
+   "kob27_037_03"
+  ],
+  "img": [
+   "qob27_037_03"
+  ],
+  "imgNote": "ภาพ ultrasound ของครรภ์แฝด (จากไฟล์ 02.7)",
+  "imgFull": "เห็น<b>โพรงน้ำคร่ำสีดำสองถุงคั่นด้วยเยื่อกั้นหนึ่งเส้น</b> ด้านล่างเป็นเนื้อรกสีเทา ตรงโคนเยื่อที่ชนรก เนื้อรกแทรกขึ้นไปเป็น<b>ลิ่มสามเหลี่ยม = lambda (twin peak) sign</b> โคนจึงหนาและบานออก ไม่ได้ตั้งฉากบาง ๆ แบบ T sign จึงเป็น DCDA",
+  "flag": "⚠ ผู้จดไม่แน่ใจว่าภาพในข้อสอบจริงเป็นภาพนี้"
+ },
+ {
+  "set": "MDCU72",
+  "ro": "RoD",
+  "file": "M27",
+  "kfile": "M27",
+  "page": 37,
+  "page2": "-",
+  "orig": "P037-04",
+  "stem": "A 60-year-old woman has an endometrial biopsy that shows well-differentiated adenocarcinoma. She undergoes surgical staging, which shows superficial myometrial invasion. The cervix, vagina and pelvic nodes are normal, and there is no lymphovascular space invasion. What is the most appropriate management?",
+  "gray": "หญิงอายุ 60 ปี Endometrial biopsy เจอ well differentiated adenocarcinoma. ไปทำ surgical staging เจอ superficial myometrial invasion. แต่ cervix vagina pelvic node ปกติ ถาม management A. Follow up B. Chemotherapy C. Radiotherapy D. Concurrent chemoradiotherapy",
+  "opts": [
+   "Follow-up",
+   "Chemotherapy",
+   "Radiotherapy",
+   "Concurrent chemoradiotherapy",
+   "High-dose progestin"
+  ],
+  "ans": 0,
+  "key": "A Follow up (คีย์ลายมือในไฟล์ 02.7)",
+  "notes": "<b>โจทย์ที่พิมพ์ในไฟล์ (หน้า 37):</b> หญิงอายุ 60 ปี Endometrial biopsy เจอ well differentiated adenocarcinoma. ไปทำ surgical staging เจอ superficial myometrial invasion. แต่ cervix vagina pelvic node ปกติ ถาม management A. Follow up B. Chemotherapy C. Radiotherapy D. Concurrent chemoradiotherapy<br><b>คีย์:</b> กากบาทน้ำเงินและวงแดงที่ช้อย A · ไฮไลต์ฟ้าคำ Follow up · ช้อย D ถูกขีดทับสีแดงจนทึบ = ยกเลิก<br><b>ลายมือ/ไฮไลต์:</b> เครื่องหมายแดงคล้าย \"?\" หน้าข้อ · ไฮไลต์ฟ้า \"well differentiated adenocarcinoma.\" และ \"แต่ cervix vagina pelvic node ปกติ ถามmanagement\" · ขีดเส้นใต้แดง \"superficial myometrial invasion\" ลากลูกศรลงเขียนว่า \"IA\" ขีดเส้นใต้สองเส้น · เขียนน้ำเงินว่า \"IA\" และ \"Sx.แล้ว = ไม่ทำอะไร.\"<br><b>ที่ปรับในเว็บ:</b> แปลเป็นอังกฤษ · เติมว่าไม่มี lymphovascular space invasion เพื่อให้เข้ากลุ่ม low risk ชัดเจน · เติมช้อย E",
+  "tp": "Uterine & endometrial disease",
+  "tg": [
+   "Uterus & endometrium",
+   "Onco"
+  ],
+  "kimg": [
+   "kob27_037_04"
+  ]
+ },
+ {
+  "set": "MDCU72",
+  "ro": "RoD",
+  "file": "M27",
+  "kfile": "M27",
+  "page": 37,
+  "page2": "-",
+  "orig": "P037-05",
+  "stem": "A newborn is examined in the nursery. The mother had a febrile illness at 15 weeks of gestation that resolved without treatment. The lesion on the infant's lower limb, present at birth, is shown. Which congenital infection is the most likely cause?",
+  "gray": "ทารกเกิดมามี lesion ตามรูป ถามว่าติดเชื้ออะไร A. Varicella B. Syphilis C. HSV D. Chancroid E. Gonorrhea (มีภาพถ่ายขาทารก)",
+  "opts": [
+   "Varicella",
+   "Syphilis",
+   "HSV",
+   "Chancroid",
+   "Gonorrhea"
+  ],
+  "ans": 0,
+  "key": "A Varicella (คีย์ลายมือในไฟล์ 02.7)",
+  "notes": "<b>โจทย์ที่พิมพ์ในไฟล์ (หน้า 37):</b> ทารกเกิดมามี lesion ตามรูป ถามว่าติดเชื้ออะไร A. Varicella B. Syphilis C. HSV D. Chancroid E. Gonorrhea (มีภาพถ่ายขาทารก)<br><b>คีย์:</b> กากบาทน้ำเงินและวงแดงที่ช้อย A<br><b>ลายมือ/ไฮไลต์:</b> ไม่มีข้อความเขียนเพิ่ม<br><b>สไลด์/ตารางที่แปะ:</b> ภาพถ่ายขาวดำของขาทารกที่มีมือผู้ใหญ่ประคอง ไม่มีคำบรรยาย<br><b>ที่ปรับในเว็บ:</b> เติมว่าแม่มีไข้ช่วงครรภ์ 15 สัปดาห์และหายเอง เพื่อให้เป็นเคส · ช้อยครบตามไฟล์",
+  "tp": "Infections in pregnancy",
+  "tg": [
+   "Infection in pregnancy",
+   "Neonate"
+  ],
+  "kimg": [
+   "kob27_037_05"
+  ],
+  "img": [
+   "qob27_037_05"
+  ],
+  "imgNote": "ภาพถ่ายรอยโรคที่ขาของทารกแรกเกิด (มือผู้ใหญ่ประคองอยู่)",
+  "imgFull": "เห็น<b>แผลเป็นบุ๋มย่นเป็นแนวยาวตามขาท่อนล่าง</b> ผิวขรุขระมีร่องลึกและสีเข้มเป็นจุด ใกล้ข้อเท้ามีรอยคอดเป็นวง ส่วนที่อยู่ต่ำกว่านั้นบวม ขาส่วนที่เป็นแผล<b>ผอมและผิดรูป</b> ลักษณะนี้คือ cicatricial skin lesion ร่วมกับ limb hypoplasia ไม่ใช่ตุ่มน้ำหรือแผลสด"
+ },
+ {
+  "set": "MDCU72",
+  "ro": "RoD",
+  "file": "M27",
+  "kfile": "M27",
+  "page": 38,
+  "page2": "-",
+  "orig": "P038-01",
+  "stem": "A 26-year-old woman presents with a missed menstrual period, unilateral lower abdominal pain and vaginal bleeding. Her vital signs are stable, and there are no peritoneal signs. A urine pregnancy test is positive. Transvaginal ultrasonography shows no intrauterine pregnancy, no adnexal mass and a small amount of free fluid in the cul-de-sac. Her serum beta-hCG is 980 mIU/mL. What is the most appropriate management?",
+  "gray": "Missed mens, unilateral lower abdominal pain, bleeding per vagina, UPT positive, TVS: no intrauterine pregnancy, no adnexal mass, free fluid in cul-de-sac B-hCG 980 ถาม management A. Dilatation and curettage B. Culdocentesis C. Repeat B-hCG at 48 hours then TVS when reached discriminatory level D. Laparoscopic explore E. Emergency explore laparotomy",
+  "opts": [
+   "Dilatation and curettage",
+   "Culdocentesis",
+   "Repeat beta-hCG at 48 hours then TVS when it reaches the discriminatory level",
+   "Laparoscopic exploration",
+   "Emergency exploratory laparotomy"
+  ],
+  "ans": 2,
+  "key": "C Repeat B-hCG at 48 hours then TVS when reached discriminatory level (คีย์ลายมือในไฟล์ 02.7)",
+  "notes": "<b>โจทย์ที่พิมพ์ในไฟล์ (หน้า 38):</b> Missed mens, unilateral lower abdominal pain, bleeding per vagina, UPT positive, TVS: no intrauterine pregnancy, no adnexal mass, free fluid in cul-de-sac B-hCG 980 ถาม management A. Dilatation and curettage B. Culdocentesis C. Repeat B-hCG at 48 hours then TVS when reached discriminatory level D. Laparoscopic explore E. Emergency explore laparotomy<br><b>คีย์:</b> ไฮไลต์ฟ้า กากบาทน้ำเงิน และวงแดงที่ช้อย C<br><b>ลายมือ/ไฮไลต์:</b> วงแดงรอบ \"B-hCG 980\" ลากเส้นน้ำเงินไปเขียนว่า \"[น่าจะ: ต้อง] 1500\"<br><b>ที่ปรับในเว็บ:</b> เติมอายุ หน่วย mIU/mL และสัญญาณชีพคงที่ ไม่มี peritoneal sign · ระบุว่า free fluid เล็กน้อย เพราะถ้าน้ำมากหรือไม่คงที่คำตอบจะเปลี่ยน · แก้ถ้อยคำช้อย C–E ให้ถูกไวยากรณ์",
+  "tp": "Early pregnancy loss & ectopic pregnancy",
+  "tg": [
+   "Early pregnancy"
+  ],
+  "kimg": [
+   "kob27_038_01"
+  ]
+ },
+ {
+  "set": "MDCU72",
+  "ro": "RoD",
+  "file": "M27",
+  "kfile": "M27",
+  "page": 38,
+  "page2": "-",
+  "orig": "P038-02",
+  "stem": "A 27-year-old woman at 42 weeks of gestation is in labor. The fetal heart rate tracing shows decelerations that have no consistent relationship to the uterine contractions. Which condition is most consistent with these findings?",
+  "gray": "หญิงอายุ 27 ปี GA42wk โจทย์ยาว ๆ มี deceleration ไม่สัมพันธ์กับ uterine contraction ถาม condition ที่สอดคล้องกับโจทย์ A. Uteroplacental insufficiency B. Meconium stained AF C. Vagovagal reflex D. Oligohydramnios E. Fetal anemia",
+  "opts": [
+   "Uteroplacental insufficiency",
+   "Meconium-stained amniotic fluid",
+   "Vagovagal reflex",
+   "Oligohydramnios",
+   "Fetal anemia"
+  ],
+  "ans": 3,
+  "key": "D Oligohydramnios (คีย์ลายมือในไฟล์ 02.7)",
+  "notes": "<b>โจทย์ที่พิมพ์ในไฟล์ (หน้า 38):</b> หญิงอายุ 27 ปี GA42wk โจทย์ยาว ๆ มี deceleration ไม่สัมพันธ์กับ uterine contraction ถาม condition ที่สอดคล้องกับโจทย์ A. Uteroplacental insufficiency B. Meconium stained AF C. Vagovagal reflex D. Oligohydramnios E. Fetal anemia<br><b>คีย์:</b> กากบาทน้ำเงินและวงแดงที่ช้อย D · ช้อย A, B, C, E มีเครื่องหมาย \"✓\" สีแดงท้ายช้อย<br><b>ลายมือ/ไฮไลต์:</b> ไฮไลต์ฟ้า \"มี deceleration ไม่สัมพันธ์กับ uterine contraction\" · เขียนน้ำเงินเหนือโจทย์ว่า \"variable?\" · ขีดเส้นใต้แดง \"ไม่สัมพันธ์\" มีกากบาทแดงเหนือคำ และเขียนแดงใต้ว่า \"variable\" · ลากจากช้อย D เขียนว่า \"cord compression ✓.\"<br><b>ที่ปรับในเว็บ:</b> แปลเป็นอังกฤษ เติมว่ากำลังเจ็บครรภ์ · ช้อยครบตามไฟล์ เขียน AF เต็มเป็น amniotic fluid",
+  "tp": "Fetal surveillance & FGR",
+  "tg": [
+   "Fetal surveillance",
+   "Amniotic fluid"
+  ],
+  "kimg": [
+   "kob27_038_02"
+  ]
+ },
+ {
+  "set": "MDCU72",
+  "ro": "RoD",
+  "file": "M27",
+  "kfile": "M27",
+  "page": 38,
+  "page2": "-",
+  "orig": "P038-03",
+  "stem": "A 24-year-old primigravida with asthma and HIV infection comes for her first visit. She does not drink alcohol or smoke. The doctor recommends antiretroviral therapy and explains that in some conditions a cesarean delivery can reduce mother-to-child transmission of HIV. After hearing this, she decides not to take the medication and wants a vaginal delivery. What is the approximate risk of HIV transmission to her infant?",
+  "gray": "หญิงตั้งครรภ์อายุ 24 ปี มีโรคประจำตัว asthma, HIV infection ไม่ดื่มสุรา ไม่สูบบุหรี่ ตั้งครรภ์แรกจึงไปหาแพทย์ แพทย์แนะนำให้ทานยาต้านไวรัส และกล่าวถึง condition ที่อาจจะต้องได้รับการผ่าคลอดจะช่วยลดโอกาสถ่ายทอด HIV จากแม่สู่ลูก เมื่อได้ฟังจากแพทย์ผู้ป่วยตัดสินใจไม่ทานยา และต้องการคลอดปกติ ถามว่าโอกาสจะถ่ายทอด HIV ไปสู่ลูกเป็นร้อยละเท่าไร A. 8% B. 25% C. 50% D. 75% E. 100%",
+  "opts": [
+   "8%",
+   "25%",
+   "50%",
+   "75%",
+   "100%"
+  ],
+  "ans": 1,
+  "key": "B 25% (คีย์ลายมือในไฟล์ 02.7)",
+  "notes": "<b>โจทย์ที่พิมพ์ในไฟล์ (หน้า 38):</b> หญิงตั้งครรภ์อายุ 24 ปี มีโรคประจำตัว asthma, HIV infection ไม่ดื่มสุรา ไม่สูบบุหรี่ ตั้งครรภ์แรกจึงไปหาแพทย์ แพทย์แนะนำให้ทานยาต้านไวรัส และกล่าวถึง condition ที่อาจจะต้องได้รับการผ่าคลอดจะช่วยลดโอกาสถ่ายทอด HIV จากแม่สู่ลูก เมื่อได้ฟังจากแพทย์ผู้ป่วยตัดสินใจไม่ทานยา และต้องการคลอดปกติ ถามว่าโอกาสจะถ่ายทอด HIV ไปสู่ลูกเป็นร้อยละเท่าไร A. 8% B. 25% C. 50% D. 75% E. 100%<br><b>คีย์:</b> ไฮไลต์ฟ้าเป็นวง กากบาทน้ำเงิน และวงแดงที่ช้อย B<br><b>ลายมือ/ไฮไลต์:</b> ไม่มีข้อความของข้อนี้<br><b>ที่ปรับในเว็บ:</b> แปลเคสเป็นอังกฤษโดยคงรายละเอียดครบ · ช้อยครบตามไฟล์",
+  "tp": "Infections in pregnancy",
+  "tg": [
+   "Infection in pregnancy"
+  ],
+  "kimg": [
+   "kob27_038_03",
+   "kob27_038_03b"
+  ]
+ },
+ {
+  "set": "MDCU72",
+  "ro": "RoD",
+  "file": "M27",
+  "kfile": "M27",
+  "page": 38,
+  "page2": "-",
+  "orig": "P038-04",
+  "stem": "Which vessel lies in the subcutaneous layer and may be encountered during a low midline incision?",
+  "gray": "Vessel ที่อยู่ในชั้น subcu ตอนผ่า low midline คือ vss อะไร",
+  "opts": [
+   "Superficial inferior epigastric artery",
+   "Deep inferior epigastric artery",
+   "Superior epigastric artery",
+   "Deep circumflex iliac artery",
+   "Obturator artery"
+  ],
+  "ans": 0,
+  "key": "superficial inf. epigastric a. (เขียนเอง) (คีย์ลายมือในไฟล์ 02.7)",
+  "notes": "<b>โจทย์ที่พิมพ์ในไฟล์ (หน้า 38):</b> Vessel ที่อยู่ในชั้น subcu ตอนผ่า low midline คือ vss อะไร<br><b>คีย์:</b> เขียนคำตอบเอง — ท้ายโจทย์เขียนน้ำเงินว่า \"sup. epigastric\" มีวงแดงล้อม · เหนือโจทย์เขียนน้ำเงินว่า \"superficial inf. epigastric a.\" โดยขีดฆ่าคำ \"Superior\" ที่เขียนไว้เดิมและมีลูกศรชี้แทรกคำ inf.<br><b>ลายมือ/ไฮไลต์:</b> ไม่มีไฮไลต์<br><b>ที่ปรับในเว็บ:</b> แปลเป็นอังกฤษ · ไฟล์ไม่มีช้อย จึงแต่งช้อยทั้งห้าจากหลอดเลือดผนังหน้าท้องและเชิงกราน · ข้อกายวิภาคจึงไม่ใส่เคส",
+  "tp": "Gynecologic anatomy",
+  "tg": [
+   "Anatomy",
+   "Operative delivery"
+  ],
+  "kimg": [
+   "kob27_038_04",
+   "kob27_038_04b"
+  ],
+  "flag": "⚠ recall ไม่ครบ — ไฟล์ไม่มีช้อย"
+ },
+ {
+  "set": "MDCU72",
+  "ro": "RoD",
+  "file": "M27",
+  "kfile": "M27",
+  "page": 38,
+  "page2": "-",
+  "orig": "P038-05",
+  "stem": "A 19-year-old sexually active woman presents with dysmenorrhea since the age of 14. The cramping pain begins with each period and resolves within 2 days. She does not want to become pregnant now. Pelvic examination is normal, and a urine pregnancy test is negative. What is the most appropriate treatment?",
+  "gray": "ผู้ป่วยหญิงอายุ 19 ปี sexually active มาด้วย dysmenorrhea ตั้งแต่อายุ 14 ปี ควรให้อะไรเป็น treatment A. IUD B. OCP C. Progestin D. GnRH analogue",
+  "opts": [
+   "IUD",
+   "OCP",
+   "Progestin",
+   "GnRH analogue",
+   "Danazol"
+  ],
+  "ans": 1,
+  "key": "NSAID ? (เขียนเอง ไม่ตรงกับช้อยใด) (คีย์ลายมือในไฟล์ 02.7)",
+  "notes": "<b>โจทย์ที่พิมพ์ในไฟล์ (หน้า 38):</b> ผู้ป่วยหญิงอายุ 19 ปี sexually active มาด้วย dysmenorrhea ตั้งแต่อายุ 14 ปี ควรให้อะไรเป็น treatment A. IUD B. OCP C. Progestin D. GnRH analogue<br><b>คีย์:</b> ไม่ได้กากบาทช้อยใด · เขียนน้ำเงินว่า \"NSAID ?\" มีวงแดงล้อม<br><b>ลายมือ/ไฮไลต์:</b> ขีดเส้นใต้น้ำเงิน \"dysmenorrhea ตั้งแต่อายุ 14 ปี\"<br><b>ที่ปรับในเว็บ:</b> เติมลักษณะปวด ตรวจภายในปกติ UPT ลบ และยังไม่ต้องการตั้งครรภ์ เพื่อให้เป็น primary dysmenorrhea ชัดเจน · เติมช้อย E เป็นยาที่ไม่ใช่ตัวเลือกแรก ไม่เติม NSAID เพราะจะทำให้มีสองคำตอบ",
+  "tp": "Dysmenorrhea, endometriosis & pelvic pain",
+  "tg": [
+   "Pelvic pain & endometriosis",
+   "Contraception"
+  ],
+  "kimg": [
+   "kob27_038_05"
+  ],
+  "flag": "⚠ ตอบต่างจากคีย์ — ลายมือเขียน NSAID ? ซึ่งไม่อยู่ในช้อย จึงเลือก OCP"
+ },
+ {
+  "set": "MDCU72",
+  "ro": "RoD",
+  "file": "M27",
+  "kfile": "M27",
+  "page": 38,
+  "page2": "-",
+  "orig": "P038-06",
+  "stem": "Which of the following is the only factor that can objectively define the perimenopausal period?",
+  "gray": "Only factor that can objectively define perimenopausal period A. FSH level B. Vasomotor symptoms C. Vaginal maturity index D. Irregular menstruation E. BMD",
+  "opts": [
+   "FSH level",
+   "Vasomotor symptoms",
+   "Vaginal maturity index",
+   "Irregular menstruation",
+   "BMD"
+  ],
+  "ans": 3,
+  "key": "A FSH level (กากบาทและวง) · ช้อย D มี ✓ แดง (คีย์ลายมือในไฟล์ 02.7)",
+  "notes": "<b>โจทย์ที่พิมพ์ในไฟล์ (หน้า 38):</b> Only factor that can objectively define perimenopausal period A. FSH level B. Vasomotor symptoms C. Vaginal maturity index D. Irregular menstruation E. BMD<br><b>คีย์:</b> กากบาทน้ำเงินและวงแดงที่ช้อย A · ไฮไลต์ฟ้าคำ FSH level · ช้อย D มีเครื่องหมาย \"✓\" สีแดงท้ายช้อย<br><b>ลายมือ/ไฮไลต์:</b> เขียนน้ำเงินข้าง FSH ว่า \"&gt;25\" · ลากเส้นแดงจาก FSH level ไปที่จุดดาวแดงแล้วเขียนว่า \"เข้า[อ่านไม่ออก]\" · วงแดงและขีดเส้นใต้น้ำเงินที่ \"objectively\" · ขีดเส้นใต้แดงสองเส้นที่ \"perimenopausal period\"<br><b>ที่ปรับในเว็บ:</b> เรียบเรียงเป็นประโยคคำถาม · ช้อยครบตามไฟล์ · ข้อถามเกณฑ์จึงไม่ใส่เคส",
+  "tp": "Puberty, amenorrhea & menopause",
+  "tg": [
+   "Menopause",
+   "Reproductive endocrinology"
+  ],
+  "kimg": [
+   "kob27_038_06"
+  ],
+  "flag": "⚠ ตอบต่างจากคีย์ — คีย์กากบาท FSH level แต่เกณฑ์ STRAW+10 ใช้รอบเดือน"
+ },
+ {
+  "set": "MDCU72",
+  "ro": "RoD",
+  "file": "M27",
+  "kfile": "M27",
+  "page": 39,
+  "page2": "-",
+  "orig": "P039-01",
+  "stem": "A woman, G2P1, is at 24 weeks of gestation. Her first pregnancy was delivered by cesarean section at 34 weeks of gestation because of abruptio placentae. What is the recurrence rate of abruptio placentae in this case?",
+  "gray": "G2P1 GA 24 weeks pregnancy with history of C/S due to delivery abruption placenta at GA 34 weeks. What is the recurrence rate of abruption placenta in this case? A. 5% B. 7% C. 12% D. 15% E. 19%",
+  "opts": [
+   "5%",
+   "7%",
+   "12%",
+   "15%",
+   "19%"
+  ],
+  "ans": 2,
+  "key": "A 5% (กากบาทและวงแดง) · C 12% มีไฮไลต์ฟ้า (คีย์ลายมือในไฟล์ 02.7)",
+  "notes": "<b>โจทย์ที่พิมพ์ในไฟล์ (หน้า 39):</b> G2P1 GA 24 weeks pregnancy with history of C/S due to delivery abruption placenta at GA 34 weeks. What is the recurrence rate of abruption placenta in this case? A. 5% B. 7% C. 12% D. 15% E. 19%<br><b>คีย์:</b> สองเครื่องหมายไม่ตรงกัน — กากบาทน้ำเงินและวงแดงที่ช้อย A (5%) · ไฮไลต์ฟ้าเป็นวงที่ช้อย C (12%)<br><b>ลายมือ/ไฮไลต์:</b> ขีดเส้นใต้แดง \"due to\" และ \"abruption placenta at GA 34 weeks\" · ขีดเส้นใต้แดงสองเส้นที่ \"recurrence rate of abruption placenta\"<br><b>ที่ปรับในเว็บ:</b> แก้ไวยากรณ์และเขียน abruptio placentae · ช้อยครบตามไฟล์",
+  "tp": "Antepartum hemorrhage",
+  "tg": [
+   "APH"
+  ],
+  "kimg": [
+   "kob27_039_01"
+  ],
+  "flag": "⚠ ตอบต่างจากคีย์ — กากบาทที่ 5% แต่ไฮไลต์ที่ 12% · เลือก 12%"
+ }
+]
