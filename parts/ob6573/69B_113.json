@@ -1,0 +1,832 @@
+[
+ {
+  "set": "MDCU69",
+  "ro": "RoB",
+  "file": "M27",
+  "kfile": "M27",
+  "page": 113,
+  "page2": "-",
+  "orig": "P113-01",
+  "stem": "A 31-year-old woman presents with high fever and pelvic pain. She is not pregnant. Transvaginal ultrasonography shows bilateral tubo-ovarian complexes. Her blood pressure is 116/72 mmHg, and she has no generalized peritonitis. What is the most appropriate antibiotic management?",
+  "gray": "high fever pelvic pain with bilateral tuboovarian complex. What is management? A. levofloxacin B. doxycycline+ceftriazone C. gentamicin+clindamycin",
+  "opts": [
+   "Levofloxacin",
+   "Doxycycline + ceftriaxone",
+   "Gentamicin + clindamycin",
+   "Oral metronidazole",
+   "Cotrimoxazole"
+  ],
+  "ans": 2,
+  "key": "C gentamicin+clindamycin (คีย์ลายมือในไฟล์ 02.7)",
+  "notes": "<b>โจทย์ที่พิมพ์ในไฟล์ (หน้า 113):</b> high fever pelvic pain with bilateral tuboovarian complex. What is management? A. levofloxacin B. doxycycline+ceftriazone C. gentamicin+clindamycin<br><b>คีย์:</b> วงไฮไลต์ฟ้าที่ตัว C และไฮไลต์ส้มทั้งช้อย \"C. gentamicin+clindamycin\"<br><b>ลายมือ/ไฮไลต์:</b> ไฮไลต์เขียว \"high fever pelvic pain with bilateral tuboovarian complex.\" · วงไฮไลต์ฟ้าทับคำ complex ลากเส้นไปเขียน \"TOA.\" · ข้างช้อย B เขียน \"OPD\" · ข้างช้อย C เขียน \"IPD\"<br><b>ไฟล์อื่นที่มีข้อเดียวกัน (MALL หน้า 67):</b> ขีดช้อย C · เขียน \"abscess\" เหนือคำ complex<br><b>สไลด์/ตารางที่แปะ:</b> ไม่มี<br><b>ที่ปรับในเว็บ:</b> เลขข้อที่พิมพ์ในไฟล์คือ 65 · เติมอายุ ไม่ตั้งครรภ์ ความดันปกติ และไม่มี generalized peritonitis · แก้สะกด tuboovarian, ceftriazone · เติมช้อย D, E",
+  "tp": "Vaginitis, STI & PID",
+  "tg": [
+   "PID"
+  ],
+  "kimg": [
+   "kob27_113_01"
+  ]
+ },
+ {
+  "set": "MDCU69",
+  "ro": "RoB",
+  "file": "M27",
+  "kfile": "M27",
+  "page": 113,
+  "page2": "-",
+  "orig": "P113-02",
+  "stem": "Which of the following correctly states which pelvic structure lies over the other beside the uterus?",
+  "gray": "Ligament ตรงuterusอันไหนพาดบนอันไหน",
+  "opts": [
+   "Ureter over uterine artery",
+   "Utero-ovarian ligament over round ligament",
+   "Uterine artery over ureter",
+   "Ureter over ovarian vessels",
+   "Cardinal ligament over uterine artery"
+  ],
+  "ans": 2,
+  "key": "ไม่มีเฉลยในไฟล์ (เฉลยโดย Claude) — ผู้จดใส่คำตอบไว้: \"น้ำใต้สะพาน\" (ลายมือในไฟล์ MALL หน้า 67 · ไฟล์ 02.7 ไม่มี)",
+  "notes": "<b>โจทย์ที่พิมพ์ในไฟล์ (หน้า 113):</b> Ligament ตรงuterusอันไหนพาดบนอันไหน<br><b>คีย์:</b> ไฟล์ 02.7 ไม่มีเครื่องหมายหรือคำตอบของข้อนี้<br><b>ลายมือ/ไฮไลต์:</b> ไม่มี<br><b>ไฟล์อื่นที่มีข้อเดียวกัน (MALL หน้า 67):</b> ลายมือท้ายโจทย์ \"น้ำใต้สะพาน\"<br><b>สไลด์/ตารางที่แปะ:</b> ไม่มี<br><b>ที่ปรับในเว็บ:</b> เลขข้อที่พิมพ์ในไฟล์คือ 79 · ไฟล์จดแค่ประโยคเดียวไม่มีช้อย เว็บแปลงเป็นคำถามว่าโครงสร้างใดพาดเหนือโครงสร้างใดข้างมดลูก โดยตีความคำว่า ligament กว้างขึ้นตามลายมือ \"น้ำใต้สะพาน\" · แต่งช้อยทั้ง 5",
+  "tp": "Gynecologic anatomy",
+  "tg": [
+   "Anatomy"
+  ],
+  "kimg": [
+   "kob27_113_02"
+  ],
+  "flag": "⚠ recall ไม่ครบ — ไฟล์จดแค่ \"Ligament ตรง uterus อันไหนพาดบนอันไหน\" เว็บแต่งช้อยตามลายมือ \"น้ำใต้สะพาน\" ของอีกไฟล์"
+ },
+ {
+  "set": "MDCU69",
+  "ro": "RoB",
+  "file": "M27",
+  "kfile": "M27",
+  "page": 113,
+  "page2": "-",
+  "orig": "P113-03",
+  "stem": "A 28-year-old woman with HIV infection has had cervical cytology every 6 months. The results of the last two tests were negative. When should her next cervical cytology be performed?",
+  "gray": "ผู้ป่วยติดเชื้อ HIV ตรวจ cervical cytology ทุก 6 เดือน ผล negative 2 ครั้ง ควรตรวจครั้งถัดไปทุกกี่ปี A. 6 mo B. 1 yr C. 2 yr D. 3 yr E. 5 yr",
+  "opts": [
+   "6 months",
+   "1 year",
+   "2 years",
+   "3 years",
+   "5 years"
+  ],
+  "ans": 1,
+  "key": "B 1 yr (คีย์ลายมือในไฟล์ 02.7)",
+  "notes": "<b>โจทย์ที่พิมพ์ในไฟล์ (หน้า 113):</b> ผู้ป่วยติดเชื้อ HIV ตรวจ cervical cytology ทุก 6 เดือน ผล negative 2 ครั้ง ควรตรวจครั้งถัดไปทุกกี่ปี A. 6 mo B. 1 yr C. 2 yr D. 3 yr E. 5 yr<br><b>คีย์:</b> วงไฮไลต์ฟ้าที่ตัว B และไฮไลต์ส้มทั้งช้อย \"B. 1 yr\"<br><b>ลายมือ/ไฮไลต์:</b> กากบาทน้ำเงินทับคำ HIV แล้วเขียนข้างบนว่า \"HPV.\" · ไฮไลต์เขียว \"HIV ตรวจ cervical cytology ทุก 6 เดือน ผล negative 2 ครั้ง\"<br><b>ไฟล์อื่นที่มีข้อเดียวกัน (MALL หน้า 67):</b> ขีดช้อย B และไม่ได้แก้คำ HIV<br><b>สไลด์/ตารางที่แปะ:</b> ไม่มี<br><b>ที่ปรับในเว็บ:</b> เลขข้อที่พิมพ์ในไฟล์คือ 81 · เติมอายุ · คงคำว่า HIV ตามตัวพิมพ์ ไม่แก้ตามลายมือ เพราะตารางตรวจทุก 6 เดือนสองครั้งเป็นของผู้ติดเชื้อ HIV และตรงกับข้อเดียวกันในชุดอื่น",
+  "tp": "Cervical neoplasia & screening",
+  "tg": [
+   "Cervix"
+  ],
+  "kimg": [
+   "kob27_113_03"
+  ]
+ },
+ {
+  "set": "MDCU69",
+  "ro": "RoB",
+  "file": "M27",
+  "kfile": "M27",
+  "page": 113,
+  "page2": "-",
+  "orig": "P113-04",
+  "stem": "What is the most common cause of first-trimester spontaneous abortion?",
+  "gray": "most common cause of first semester spontaneous abortion A. Fetal aneuploidy B. Uterine anomaly C. Immunological defect D. Endocrine abnormalities E. Environmental factors",
+  "opts": [
+   "Fetal aneuploidy",
+   "Uterine anomaly",
+   "Immunological defect",
+   "Endocrine abnormalities",
+   "Environmental factors"
+  ],
+  "ans": 0,
+  "key": "A Fetal aneuploidy (คีย์ลายมือในไฟล์ 02.7)",
+  "notes": "<b>โจทย์ที่พิมพ์ในไฟล์ (หน้า 113):</b> most common cause of first semester spontaneous abortion A. Fetal aneuploidy B. Uterine anomaly C. Immunological defect D. Endocrine abnormalities E. Environmental factors<br><b>คีย์:</b> วงไฮไลต์ฟ้าที่ตัว A และไฮไลต์ส้มทั้งช้อย \"A. Fetal aneuploidy\"<br><b>ลายมือ/ไฮไลต์:</b> ไฮไลต์เขียว \"most common cause of first semester spontaneous abortion\" · ไม่มีลายมือเขียน<br><b>ไฟล์อื่นที่มีข้อเดียวกัน (MALL หน้า 67):</b> ขีดช้อย A<br><b>สไลด์/ตารางที่แปะ:</b> ไม่มี<br><b>ที่ปรับในเว็บ:</b> เลขข้อที่พิมพ์ในไฟล์คือ 83 · แก้ \"first semester\" เป็น first-trimester · เป็นข้อความรู้จึงไม่ใส่เคส",
+  "tp": "Early pregnancy loss & ectopic pregnancy",
+  "tg": [
+   "Early pregnancy",
+   "Prenatal genetics"
+  ],
+  "kimg": [
+   "kob27_113_04"
+  ]
+ },
+ {
+  "set": "MDCU69",
+  "ro": "RoB",
+  "file": "M27",
+  "kfile": "M27",
+  "page": 113,
+  "page2": "-",
+  "orig": "P113-05",
+  "stem": "A 60-year-old woman comes for an annual checkup and is found to have uterine prolapse and a cystocele. She also has urinary frequency and difficulty holding her urine. She has a history of deep vein thrombosis and ischemic heart disease. What is the most appropriate management?",
+  "gray": "ผู้ป่วยหญิงอายุ 60 ปี มาตรวจประจำปี เจอว่ามี uterine prolapsed และ cystocele มีอาการปัสสาวะบ่อย กลั้นไม่ค่อยอยู่ร่วมด้วย มีโรคประจำตัวเป็น DVT, ischemic heart disease ถามว่าควร management ยังไง A. insert pessary B. vaginal hysterectomy C. vaginal hysterectomy + anterior corporhaphy D. vaginal hysterectomy + posterior corpoperineorhaphy E. anterior corporhaphy + posterior corpoperineorhaphy",
+  "opts": [
+   "Insert pessary",
+   "Vaginal hysterectomy",
+   "Vaginal hysterectomy + anterior colporrhaphy",
+   "Vaginal hysterectomy + posterior colpoperineorrhaphy",
+   "Anterior colporrhaphy + posterior colpoperineorrhaphy"
+  ],
+  "ans": 0,
+  "key": "A insert pessary (คีย์ลายมือในไฟล์ 02.7)",
+  "notes": "<b>โจทย์ที่พิมพ์ในไฟล์ (หน้า 113):</b> ผู้ป่วยหญิงอายุ 60 ปี มาตรวจประจำปี เจอว่ามี uterine prolapsed และ cystocele มีอาการปัสสาวะบ่อย กลั้นไม่ค่อยอยู่ร่วมด้วย มีโรคประจำตัวเป็น DVT, ischemic heart disease ถามว่าควร management ยังไง A. insert pessary B. vaginal hysterectomy C. vaginal hysterectomy + anterior corporhaphy D. vaginal hysterectomy + posterior corpoperineorhaphy E. anterior corporhaphy + posterior corpoperineorhaphy<br><b>คีย์:</b> วงไฮไลต์ฟ้าที่ตัว A และไฮไลต์ส้มทั้งช้อย \"A. insert pessary\"<br><b>ลายมือ/ไฮไลต์:</b> ข้างช้อย A เขียน \"มี U/D เยอะไม่ควรผ่าตัด\" · เหนือคำ cystocele เขียน \"= anterior\" · ไฮไลต์เขียว \"uterine prolapsed และ cystocele มีอาการปัสสาวะบ่อย กลั้นไม่ค่อยอยู่ร่วมด้วย\", \"DVT\", \"ischemic heart disease\"<br><b>ไฟล์อื่นที่มีข้อเดียวกัน (MALL หน้า 67):</b> ขีดช้อย A<br><b>สไลด์/ตารางที่แปะ:</b> ไม่มี<br><b>ที่ปรับในเว็บ:</b> เลขข้อที่พิมพ์ในไฟล์คือ 84 · แปลเป็นอังกฤษ รายละเอียดครบตามไฟล์ · แก้สะกด prolapsed, corporhaphy, corpoperineorhaphy",
+  "tp": "Pelvic organ prolapse & incontinence",
+  "tg": [
+   "Pelvic floor"
+  ],
+  "kimg": [
+   "kob27_113_05",
+   "kob27_113_05b"
+  ]
+ },
+ {
+  "set": "MDCU69",
+  "ro": "RoB",
+  "file": "M27",
+  "kfile": "M27",
+  "page": 113,
+  "page2": "-",
+  "orig": "P113-06",
+  "stem": "A 55-year-old postmenopausal woman has had vaginal bleeding for 2 days. Which of the following findings is an indication for fractional curettage?",
+  "gray": "55yrs post menopausal bleeding มา 2 วัน finding แบบไหนที่ต้องทำ F/C A. 0.5cm exophytic mass at cervix on speculum examination B. pap AGC C. TVS endometrial thickness 0.3mm D. TVS hydrometra endometrial thickness 0.2mm",
+  "opts": [
+   "0.5-cm exophytic mass at the cervix on speculum examination",
+   "Pap smear showing AGC",
+   "TVS showing endometrial thickness of 0.3 cm",
+   "TVS showing hydrometra with endometrial thickness of 0.2 cm",
+   "Pale, thin vaginal mucosa with petechiae on speculum examination"
+  ],
+  "ans": 1,
+  "key": "B pap AGC (คีย์ลายมือในไฟล์ 02.7)",
+  "notes": "<b>โจทย์ที่พิมพ์ในไฟล์ (หน้า 113):</b> 55yrs post menopausal bleeding มา 2 วัน finding แบบไหนที่ต้องทำ F/C A. 0.5cm exophytic mass at cervix on speculum examination B. pap AGC C. TVS endometrial thickness 0.3mm D. TVS hydrometra endometrial thickness 0.2mm<br><b>คีย์:</b> วงไฮไลต์ฟ้าที่ตัว B และไฮไลต์ส้มทั้งช้อย \"B. pap AGC\"<br><b>ลายมือ/ไฮไลต์:</b> ช้อย C เขียนเหนือคำ thickness ว่า \"atrophic\" และกากบาทท้ายช้อย · ไฮไลต์เขียว \"post menopausal bleeding\" และ \"F/C\"<br><b>ไฟล์อื่นที่มีข้อเดียวกัน (MALL หน้า 67):</b> ขีดช้อย B · ข้างช้อย C เขียน \"&gt; 5 mm\"<br><b>สไลด์/ตารางที่แปะ:</b> ไม่มี<br><b>ที่ปรับในเว็บ:</b> เลขข้อที่พิมพ์ในไฟล์คือ 87 · แก้หน่วยช้อย C, D จาก 0.3 mm และ 0.2 mm เป็น 0.3 cm และ 0.2 cm เพราะเยื่อบุหนา 0.3 mm เป็นไปไม่ได้ในทางปฏิบัติ และข้อเดียวกันในชุดอื่นใช้ cm · เติมช้อย E",
+  "tp": "Uterine & endometrial disease",
+  "tg": [
+   "Uterus & endometrium",
+   "Cervix",
+   "Menopause"
+  ],
+  "kimg": [
+   "kob27_113_06"
+  ]
+ },
+ {
+  "set": "MDCU69",
+  "ro": "RoB",
+  "file": "M27",
+  "kfile": "M27",
+  "page": 113,
+  "page2": "-",
+  "orig": "P113-07",
+  "stem": "A 27-year-old nonpregnant woman presents with vaginal discharge. Microscopic examination of the discharge shows polygonal cells with adherent coccobacilli. What is the most likely diagnosis?",
+  "gray": "Polygonal cell with adherent coccobacilli A. BV",
+  "opts": [
+   "BV",
+   "Trichomoniasis",
+   "Vulvovaginal candidiasis",
+   "Gonococcal cervicitis",
+   "Chlamydial cervicitis"
+  ],
+  "ans": 0,
+  "key": "A BV (คีย์ลายมือในไฟล์ 02.7)",
+  "notes": "<b>โจทย์ที่พิมพ์ในไฟล์ (หน้า 113):</b> Polygonal cell with adherent coccobacilli A. BV<br><b>คีย์:</b> ไฮไลต์ส้มทั้งช้อย \"A. BV\" (มีช้อยเดียว)<br><b>ลายมือ/ไฮไลต์:</b> ท้ายโจทย์เขียน \"clue cell\" · ไฮไลต์เขียว \"Polygonal cell with adherent coccobacilli\"<br><b>ไฟล์อื่นที่มีข้อเดียวกัน (MALL หน้า 67):</b> ขีดช้อย A และเขียน \"clue cell\"<br><b>สไลด์/ตารางที่แปะ:</b> ไม่มี<br><b>ที่ปรับในเว็บ:</b> เลขข้อที่พิมพ์ในไฟล์คือ 88 · เติมผู้ป่วย อายุ และอาการตกขาว · เติมช้อย B–E",
+  "tp": "Vaginitis, STI & PID",
+  "tg": [
+   "Vaginitis & STI"
+  ],
+  "kimg": [
+   "kob27_113_07"
+  ],
+  "flag": "⚠ recall ไม่ครบ — ไฟล์มีแค่ผลกล้องกับช้อย A เว็บเติมผู้ป่วยและช้อย B–E"
+ },
+ {
+  "set": "MDCU69",
+  "ro": "RoB",
+  "file": "M27",
+  "kfile": "M27",
+  "page": 113,
+  "page2": "-",
+  "orig": "P113-08",
+  "stem": "A 29-year-old woman at 38 weeks of gestation is in labor with the fetus in breech presentation. On vaginal examination, the fetal scrotum is palpated at the left anterior part of the maternal pelvis. What is the fetal position?",
+  "gray": "ทารกเป็น breech presentation คลำเจอ scrotum ที่ left anterior of maternal pelvis ถาม position ของเด็ก A. LSA B. RSP C. LScA D. RScP E. RSA",
+  "opts": [
+   "LSA",
+   "RSP",
+   "LScA",
+   "RScP",
+   "RSA"
+  ],
+  "ans": 1,
+  "key": "B RSP (คีย์ลายมือในไฟล์ 02.7)",
+  "notes": "<b>โจทย์ที่พิมพ์ในไฟล์ (หน้า 113):</b> ทารกเป็น breech presentation คลำเจอ scrotum ที่ left anterior of maternal pelvis ถาม position ของเด็ก A. LSA B. RSP C. LScA D. RScP E. RSA<br><b>คีย์:</b> วงไฮไลต์ฟ้าที่ตัว B และไฮไลต์ส้มทั้งช้อย \"B. RSP\"<br><b>ลายมือ/ไฮไลต์:</b> ข้างช้อย B เขียน \"right sacroposterior\" · ใต้ช้อย C ลากลูกศรเขียน \"left scapuloanterior\" · ไฮไลต์เขียว \"breech presentation คลำเจอ scrotum ที่ left anterior of maternal pelvis\"<br><b>ไฟล์อื่นที่มีข้อเดียวกัน (MALL หน้า 67–68):</b> ขีดช้อย B · เขียน \"sacrum\" ใต้คำ breech มีลูกศรโค้งจาก scrotum ไปอีกด้าน และขีดเส้นใต้คำ scrotum<br><b>สไลด์/ตารางที่แปะ:</b> ไม่มี<br><b>ที่ปรับในเว็บ:</b> เลขข้อที่พิมพ์ในไฟล์คือ 89 · เติมอายุ อายุครรภ์ และอยู่ในระยะเจ็บครรภ์ · ช้อยครบตามไฟล์ (D, E อยู่ต้นหน้า 114)",
+  "tp": "Normal & abnormal labor",
+  "tg": [
+   "Labor",
+   "Anatomy"
+  ],
+  "kimg": [
+   "kob27_113_08",
+   "kob27_113_08b"
+  ]
+ },
+ {
+  "set": "MDCU69",
+  "ro": "RoB",
+  "file": "M27",
+  "kfile": "M27",
+  "page": 114,
+  "page2": "-",
+  "orig": "P114-01",
+  "stem": "A 28-year-old woman is found to be pregnant at 8 weeks of gestation with an intrauterine device (IUD) in place. Ultrasonography shows a viable intrauterine pregnancy. On speculum examination, the IUD strings are seen protruding through the cervix. She has no fever or bleeding and wishes to continue the pregnancy. What is the most appropriate management?",
+  "gray": "หญิงท้อง แต่ใส่ IUD ต้องการลูก เห็นสาย IUD โผล่พ้นปากมดลูก ทำไง? A. ปล่อยไว้ ไม่ทำไร B. ปล่อยไว้และให้ ATB C. เอา IUD ออกทันที",
+  "opts": [
+   "Leave the IUD in place",
+   "Leave the IUD in place and give antibiotics",
+   "Remove the IUD immediately",
+   "Terminate the pregnancy",
+   "Remove the IUD at the time of delivery"
+  ],
+  "ans": 2,
+  "key": "C เอา IUD ออกทันที (คีย์ลายมือในไฟล์ 02.7)",
+  "notes": "<b>โจทย์ที่พิมพ์ในไฟล์ (หน้า 114):</b> หญิงท้อง แต่ใส่ IUD ต้องการลูก เห็นสาย IUD โผล่พ้นปากมดลูก ทำไง? A. ปล่อยไว้ ไม่ทำไร B. ปล่อยไว้และให้ ATB C. เอา IUD ออกทันที<br><b>คีย์:</b> วงไฮไลต์ฟ้าที่ตัว C และไฮไลต์ส้มทั้งช้อย \"C. เอา IUD ออกทันที\"<br><b>ลายมือ/ไฮไลต์:</b> ไฮไลต์เขียว \"หญิงท้อง แต่ใส่ IUD ต้องการลูก เห็นสาย IUD โผล่พ้นปากมดลูก\" · ไม่มีลายมือเขียน<br><b>ไฟล์อื่นที่มีข้อเดียวกัน (MALL หน้า 68):</b> ขีดช้อย C<br><b>สไลด์/ตารางที่แปะ:</b> ไม่มี<br><b>ที่ปรับในเว็บ:</b> เลขข้อที่พิมพ์ในไฟล์คือ 90 · เติมอายุ อายุครรภ์ ผล ultrasound ว่าครรภ์อยู่ในมดลูก และไม่มีไข้หรือเลือดออก · เติมช้อย D, E",
+  "tp": "Contraception & abortion",
+  "tg": [
+   "Contraception",
+   "Early pregnancy"
+  ],
+  "kimg": [
+   "kob27_114_01"
+  ]
+ },
+ {
+  "set": "MDCU69",
+  "ro": "RoB",
+  "file": "M27",
+  "kfile": "M27",
+  "page": 114,
+  "page2": "-",
+  "orig": "P114-02",
+  "stem": "A 35-year-old woman who underwent bilateral tubal resection for sterilization 7 years ago has remarried and asks about surgical reversal of the procedure. Which complication of reversal should be discussed with her?",
+  "gray": "คุยเรื่อง reversal ของ tubal resection ควรพูดถึง compication อะไร A. hydrosalpinx B. ectopic pregnancy",
+  "opts": [
+   "Hydrosalpinx",
+   "Ectopic pregnancy",
+   "Premature ovarian insufficiency",
+   "Endometriosis",
+   "Placenta accreta"
+  ],
+  "ans": 1,
+  "key": "B ectopic pregnancy (คีย์ลายมือในไฟล์ 02.7)",
+  "notes": "<b>โจทย์ที่พิมพ์ในไฟล์ (หน้า 114):</b> คุยเรื่อง reversal ของ tubal resection ควรพูดถึง compication อะไร A. hydrosalpinx B. ectopic pregnancy<br><b>คีย์:</b> วงไฮไลต์ฟ้าที่ตัว B และไฮไลต์ส้มทั้งช้อย \"B. ectopic pregnancy\"<br><b>ลายมือ/ไฮไลต์:</b> วาดดาวน้ำเงิน 3 ดวงท้ายช้อย B · ไฮไลต์เขียว \"reversal ของ tubal resection\" และ \"compication\"<br><b>ไฟล์อื่นที่มีข้อเดียวกัน (MALL หน้า 68):</b> ขีดช้อย B<br><b>สไลด์/ตารางที่แปะ:</b> ไม่มี<br><b>ที่ปรับในเว็บ:</b> เลขข้อที่พิมพ์ในไฟล์คือ 94 · เติมผู้ป่วย อายุ และเวลาที่ทำหมัน · แก้สะกด compication · เติมช้อย C–E",
+  "tp": "Contraception & abortion",
+  "tg": [
+   "Contraception",
+   "Infertility",
+   "Early pregnancy"
+  ],
+  "kimg": [
+   "kob27_114_02"
+  ]
+ },
+ {
+  "set": "MDCU69",
+  "ro": "RoB",
+  "file": "M27",
+  "kfile": "M27",
+  "page": 114,
+  "page2": "-",
+  "orig": "P114-03",
+  "stem": "A 23-year-old woman at 20 weeks of gestation has several small external genital warts. What is the most appropriate treatment?",
+  "gray": "Treatment of External wart in pregnancy A. TCA B. Podophyllin resin C. Interferon D. Imiquimod E. 5 FU cream",
+  "opts": [
+   "TCA",
+   "Podophyllin resin",
+   "Interferon",
+   "Imiquimod",
+   "5-FU cream"
+  ],
+  "ans": 0,
+  "key": "A TCA (คีย์ลายมือในไฟล์ 02.7)",
+  "notes": "<b>โจทย์ที่พิมพ์ในไฟล์ (หน้า 114):</b> Treatment of External wart in pregnancy A. TCA B. Podophyllin resin C. Interferon D. Imiquimod E. 5 FU cream<br><b>คีย์:</b> วงไฮไลต์ฟ้าที่ตัว A และไฮไลต์ส้มทั้งช้อย \"A. TCA\"<br><b>ลายมือ/ไฮไลต์:</b> ข้าง A เขียน \"trichloroacetic acid\" และดาวแดง 2 ดวงกับคำ \"จำ\" · ข้าง B เขียน \"teratogen\" · ข้าง D เขียน \"not approved for use in pregnancy\" · ข้าง E เขียน \"teratogen\" · ไฮไลต์เขียว \"External wart in pregnancy\"<br><b>ไฟล์อื่นที่มีข้อเดียวกัน (MALL หน้า 68):</b> ขีดช้อย A<br><b>สไลด์/ตารางที่แปะ:</b> ไม่มี<br><b>ที่ปรับในเว็บ:</b> เลขข้อที่พิมพ์ในไฟล์คือ 97 · เติมอายุ อายุครรภ์ และขนาดหูด · ช้อยครบตามไฟล์",
+  "tp": "Infections in pregnancy",
+  "tg": [
+   "Infection in pregnancy",
+   "Vaginitis & STI",
+   "Vulva & vagina"
+  ],
+  "kimg": [
+   "kob27_114_03"
+  ]
+ },
+ {
+  "set": "MDCU69",
+  "ro": "RoB",
+  "file": "M27",
+  "kfile": "M27",
+  "page": 114,
+  "page2": "-",
+  "orig": "P114-04",
+  "stem": "A 26-year-old woman at 42 weeks and 5 days of gestation is in labor. Electronic fetal monitoring shows variable decelerations. What is the most likely cause?",
+  "gray": "ตั้งครรภ์ 42+5wk พบ variable deceleration เกิดจากอะไร A. uteroplacental insufficiency B. oligohydramnios",
+  "opts": [
+   "Uteroplacental insufficiency",
+   "Oligohydramnios",
+   "Fetal head compression",
+   "Fetal anemia",
+   "Maternal hypotension"
+  ],
+  "ans": 1,
+  "key": "B oligohydramnios (คีย์ลายมือในไฟล์ 02.7)",
+  "notes": "<b>โจทย์ที่พิมพ์ในไฟล์ (หน้า 114):</b> ตั้งครรภ์ 42+5wk พบ variable deceleration เกิดจากอะไร A. uteroplacental insufficiency B. oligohydramnios<br><b>คีย์:</b> ไฮไลต์ส้มทั้งช้อย \"B. oligohydramnios\"<br><b>ลายมือ/ไฮไลต์:</b> ใต้คำ variable deceleration เขียน \"cord compression\" · ข้างช้อย A เขียน \"late deceleration (hypoxia)\" · ไฮไลต์เขียว \"42+5wk พบ variable deceleration\"<br><b>ไฟล์อื่นที่มีข้อเดียวกัน (MALL หน้า 68):</b> ขีดช้อย B · ข้างช้อยเขียน \"postterm\" · ใต้คำ variable เขียน \"cord compress\"<br><b>สไลด์/ตารางที่แปะ:</b> ไม่มี<br><b>ที่ปรับในเว็บ:</b> เลขข้อที่พิมพ์ในไฟล์คือ 105 · เติมอายุและอยู่ในระยะเจ็บครรภ์ · เติมช้อย C–E",
+  "tp": "Fetal surveillance & FGR",
+  "tg": [
+   "Fetal surveillance",
+   "Amniotic fluid"
+  ],
+  "kimg": [
+   "kob27_114_04"
+  ]
+ },
+ {
+  "set": "MDCU69",
+  "ro": "RoB",
+  "file": "M27",
+  "kfile": "M27",
+  "page": 114,
+  "page2": "-",
+  "orig": "P114-05",
+  "stem": "A 45-year-old woman, para 2, has a Pap smear reported as atypical glandular cells, favor neoplastic. Colposcopy is normal. Endocervical curettage and endometrial biopsy show no lesion. What is the most appropriate next step?",
+  "gray": "ทำ pap smear พบ ASC favor neoplasm ทำ colposcopy ปกติ ทำไรต่อ",
+  "opts": [
+   "Repeat Pap smear in 6 months",
+   "HPV DNA testing",
+   "Conization",
+   "Cryotherapy of the cervix",
+   "Radical hysterectomy"
+  ],
+  "ans": 2,
+  "key": "conization (คีย์ลายมือในไฟล์ 02.7)",
+  "notes": "<b>โจทย์ที่พิมพ์ในไฟล์ (หน้า 114):</b> ทำ pap smear พบ ASC favor neoplasm ทำ colposcopy ปกติ ทำไรต่อ<br><b>คีย์:</b> ท้ายโจทย์เขียน \"conization\" และวงไฮไลต์ฟ้าทับ (ไฟล์ไม่มีช้อย)<br><b>ลายมือ/ไฮไลต์:</b> วงแดงที่เลขข้อ 108 · เหนือโจทย์เขียน \"ASCUSG\" · ลากเส้นจากคำ ASC ไปเขียนดาว 2 ดวง \"ต้องทำ conization เสมอ\" · ไฮไลต์เขียว \"pap smear พบ ASC favor neoplasm ทำ colposcopy ปกติ\"<br><b>ไฟล์อื่นที่มีข้อเดียวกัน (MALL หน้า 68):</b> เขียน \"diagnostic excisional\" และขีดเส้นใต้ \"favor neoplasm\"<br><b>สไลด์/ตารางที่แปะ:</b> ไม่มี<br><b>ที่ปรับในเว็บ:</b> เลขข้อที่พิมพ์ในไฟล์คือ 108 · แก้ \"ASC favor neoplasm\" เป็น atypical glandular cells, favor neoplastic เพราะคำว่า favor neoplastic มีเฉพาะกลุ่มเซลล์ต่อม (AGC) · เติมอายุ จำนวนบุตร และผล ECC กับ endometrial biopsy · แต่งช้อยทั้ง 5",
+  "tp": "Cervical neoplasia & screening",
+  "tg": [
+   "Cervix",
+   "Onco"
+  ],
+  "kimg": [
+   "kob27_114_05"
+  ],
+  "flag": "⚠ recall ไม่ครบ — ไฟล์จด \"ASC favor neoplasm\" ไม่มีช้อย เว็บอ่านเป็น AGC favor neoplastic และแต่งช้อย"
+ },
+ {
+  "set": "MDCU69",
+  "ro": "RoB",
+  "file": "M27",
+  "kfile": "M27",
+  "page": 114,
+  "page2": "-",
+  "orig": "P114-06",
+  "stem": "A 29-year-old nonpregnant woman has condyloma lesions at the labia majora. Which treatment has the highest success rate and the lowest recurrence rate?",
+  "gray": "condyloma lesion at labia majora...which treatment has the highest success rate and lowest recurrent rate. A. TCA cream B. podophyllin C. laser ablation D. cryotherapy E. electrical...",
+  "opts": [
+   "TCA cream",
+   "Podophyllin",
+   "Laser ablation",
+   "Cryotherapy",
+   "Electrosurgery"
+  ],
+  "ans": 4,
+  "key": "C laser ablation (คีย์ลายมือในไฟล์ 02.7) · อีกไฟล์ (MALL หน้า 68) ขีด E electrosurgery",
+  "notes": "<b>โจทย์ที่พิมพ์ในไฟล์ (หน้า 114):</b> condyloma lesion at labia majora...which treatment has the highest success rate and lowest recurrent rate. A. TCA cream B. podophyllin C. laser ablation D. cryotherapy E. electrical...<br><b>คีย์:</b> วงไฮไลต์ฟ้าที่ตัว C และไฮไลต์ส้มทั้งช้อย \"C. laser ablation\"<br><b>ลายมือ/ไฮไลต์:</b> ข้างช้อย B–C เขียน \"CO2 laser จำ\" · ไฮไลต์เขียว \"condyloma lesion at labia majora\", \"highest success rate and lowest recurrent rate\"<br><b>ไฟล์อื่นที่มีข้อเดียวกัน (MALL หน้า 68):</b> ขีดช้อย E และเขียนต่อท้ายว่า \"electrosurgery\" · ขีดเส้นใต้ \"highest success rate and\"<br><b>สไลด์/ตารางที่แปะ:</b> ไม่มี<br><b>ที่ปรับในเว็บ:</b> เลขข้อที่พิมพ์ในไฟล์คือ 109 · เติมอายุและไม่ตั้งครรภ์ · ช้อย E ในไฟล์พิมพ์ค้างว่า \"electrical...\" เว็บเติมเป็น Electrosurgery ตามลายมืออีกไฟล์",
+  "tp": "Vaginitis, STI & PID",
+  "tg": [
+   "Vaginitis & STI",
+   "Vulva & vagina"
+  ],
+  "kimg": [
+   "kob27_114_06"
+  ],
+  "flag": "⚠ ตอบต่างจากคีย์ — ไฟล์ 02.7 เลือก C laser ablation แต่อีกไฟล์ในปีเดียวกันและข้อเดียวกันในคลังตอบ E electrosurgery"
+ },
+ {
+  "set": "MDCU69",
+  "ro": "RoB",
+  "file": "M27",
+  "kfile": "M27",
+  "page": 114,
+  "page2": "-",
+  "orig": "P114-07",
+  "stem": "A 27-year-old woman with a monochorionic diamniotic twin pregnancy undergoes ultrasonography at 22 weeks of gestation. There is a 25% weight discordance between the fetuses. The deepest vertical pocket of amniotic fluid is 9 cm in the sac of the larger fetus and 1.5 cm in the sac of the smaller fetus. What is the complication?",
+  "gray": "twin pregnancy: us weight discordance btw fetus 25%. Larger AFI 9 cm smaller 1.5 cm complication? A. Single iugr B. TTTS",
+  "opts": [
+   "Single IUGR",
+   "TTTS",
+   "Twin anemia-polycythemia sequence",
+   "Twin reversed arterial perfusion sequence",
+   "Normal variation"
+  ],
+  "ans": 1,
+  "key": "B TTTS (คีย์ลายมือในไฟล์ 02.7)",
+  "notes": "<b>โจทย์ที่พิมพ์ในไฟล์ (หน้า 114):</b> twin pregnancy: us weight discordance btw fetus 25%. Larger AFI 9 cm smaller 1.5 cm complication? A. Single iugr B. TTTS<br><b>คีย์:</b> วงไฮไลต์ฟ้าที่ตัว B และไฮไลต์ส้มทั้งช้อย \"B. TTTS\"<br><b>ลายมือ/ไฮไลต์:</b> เหนือเลข 25% เขียน \"&gt;15-20%\" · ไฮไลต์เขียว \"us weight discordance\"<br><b>ไฟล์อื่นที่มีข้อเดียวกัน (MALL หน้า 68):</b> ขีดช้อย B<br><b>สไลด์/ตารางที่แปะ:</b> ไม่มี<br><b>ที่ปรับในเว็บ:</b> เลขข้อที่พิมพ์ในไฟล์คือ 115 · แก้ AFI เป็น deepest vertical pocket เพราะแฝดวัดน้ำคร่ำแยกถุง และตัวเลข 9 กับ 1.5 ตรงเกณฑ์ DVP · เติมอายุ อายุครรภ์ และ monochorionic diamniotic ซึ่งเป็นเงื่อนไขของโรค · เติมช้อย C–E",
+  "tp": "Multifetal gestation & amniotic fluid",
+  "tg": [
+   "Multifetal",
+   "Amniotic fluid"
+  ],
+  "kimg": [
+   "kob27_114_07"
+  ]
+ },
+ {
+  "set": "MDCU69",
+  "ro": "RoB",
+  "file": "M27",
+  "kfile": "M27",
+  "page": 114,
+  "page2": "-",
+  "orig": "P114-08",
+  "stem": "A 30-year-old woman at 39 weeks of gestation is in labor. After spontaneous rupture of the membranes, vaginal examination reveals a prolapsed umbilical cord. The cervix is 5 cm dilated, and the fetal heart rate is 90 bpm. What should be done first?",
+  "gray": "PV เจอ prolapse cord ทำไร",
+  "opts": [
+   "Replace the cord into the uterus",
+   "Call for help",
+   "Start oxytocin infusion",
+   "Perform vacuum extraction",
+   "Apply fundal pressure"
+  ],
+  "ans": 1,
+  "key": "ไม่มีเฉลยในไฟล์ (เฉลยโดย Claude) — ผู้จดใส่คำตอบไว้: \"call for help\" (ลายมือในไฟล์ MALL หน้า 68 · ไฟล์ 02.7 ไม่มี)",
+  "notes": "<b>โจทย์ที่พิมพ์ในไฟล์ (หน้า 114):</b> PV เจอ prolapse cord ทำไร<br><b>คีย์:</b> ไฟล์ 02.7 ไม่มีเครื่องหมายหรือคำตอบของข้อนี้<br><b>ลายมือ/ไฮไลต์:</b> ไม่มี<br><b>ไฟล์อื่นที่มีข้อเดียวกัน (MALL หน้า 68):</b> ลายมือท้ายโจทย์ \"call for help\"<br><b>สไลด์/ตารางที่แปะ:</b> ไม่มี<br><b>ที่ปรับในเว็บ:</b> เลขข้อที่พิมพ์ในไฟล์คือ 129 · ไฟล์จดแค่ประโยคเดียวไม่มีช้อย เว็บเติมเคส (อายุ อายุครรภ์ ถุงน้ำแตก ปากมดลูก 5 cm FHR 90) ระบุว่าถามสิ่งที่ต้องทำก่อน และแต่งช้อยทั้ง 5",
+  "tp": "Normal & abnormal labor",
+  "tg": [
+   "Labor",
+   "Fetal surveillance"
+  ],
+  "kimg": [
+   "kob27_114_08"
+  ],
+  "flag": "⚠ recall ไม่ครบ — ไฟล์จดแค่ \"PV เจอ prolapse cord ทำไร\" เว็บเติมเคสและช้อยตามลายมือ \"call for help\" ของอีกไฟล์"
+ },
+ {
+  "set": "MDCU69",
+  "ro": "RoB",
+  "file": "M27",
+  "kfile": "M27",
+  "page": 114,
+  "page2": "-",
+  "orig": "P114-09",
+  "stem": "A 23-year-old pregnant woman undergoes ultrasonography in the second trimester to assess gestational age. She has had no previous ultrasonography. The gestational age by ultrasonography (USG) and that by last menstrual period (LMP) differ by 16 days. Which of the following statements is correct?",
+  "gray": "ทำ USG ตอน second trimester เพื่อประเมินอายุครรภ์ในหญิงอายุ 23 yrs พบ GA by USG และ LMP ห่างกัน 16 วัน ข้อใดถูกต้อง A. GA by USG น่าจะถูกมากกว่า B. ไม่ควรพบ IUGR ในครรภ์นี้ C. ตรวจเพิ่มเติมเพื่อยืนยันอายุครรภ์ เช่น serum HCG D. ควรกลับมาตรวจ biometry เพิ่มเติมให้มั่นใจว่าทารกโตปกติ E. ผู้ป่วยมีความเสี่ยง IUGR และ perinatal complications สูง",
+  "opts": [
+   "GA by USG is more likely to be correct",
+   "IUGR should not be found in this pregnancy",
+   "Further tests such as serum hCG should be performed to confirm GA",
+   "Repeat biometry is needed to make sure the fetus is growing normally",
+   "The patient is at high risk of IUGR and perinatal complications"
+  ],
+  "ans": 0,
+  "key": "A GA by USG น่าจะถูกมากกว่า (คีย์ลายมือในไฟล์ 02.7)",
+  "notes": "<b>โจทย์ที่พิมพ์ในไฟล์ (หน้า 114):</b> ทำ USG ตอน second trimester เพื่อประเมินอายุครรภ์ในหญิงอายุ 23 yrs พบ GA by USG และ LMP ห่างกัน 16 วัน ข้อใดถูกต้อง A. GA by USG น่าจะถูกมากกว่า B. ไม่ควรพบ IUGR ในครรภ์นี้ C. ตรวจเพิ่มเติมเพื่อยืนยันอายุครรภ์ เช่น serum HCG D. ควรกลับมาตรวจ biometry เพิ่มเติมให้มั่นใจว่าทารกโตปกติ E. ผู้ป่วยมีความเสี่ยง IUGR และ perinatal complications สูง<br><b>คีย์:</b> วงไฮไลต์ฟ้าที่ตัว A และไฮไลต์ส้มทั้งช้อย \"A. GA by USG น่าจะถูกมากกว่า\"<br><b>ลายมือ/ไฮไลต์:</b> เหนือคำ second trimester เขียน \"&gt;2wks.\" · วงไฮไลต์ฟ้าทับคำ trimester และ \"16 วัน\" · ไฮไลต์เขียว \"USG ตอน second trimester\", \"GA by USG และ LMP ห่างกัน 16 วัน\"<br><b>ไฟล์อื่นที่มีข้อเดียวกัน (MALL หน้า 68):</b> ขีดช้อย A · เขียน \"&gt;2 wk\" เหนือ 16 วัน และขีดเส้นใต้ \"ห่างกัน 16 วัน\"<br><b>สไลด์/ตารางที่แปะ:</b> ไม่มี<br><b>ที่ปรับในเว็บ:</b> เลขข้อที่พิมพ์ในไฟล์คือ 131 · แปลโจทย์และช้อยเป็นอังกฤษ · เติมว่าไม่เคยทำ ultrasound มาก่อน เพราะถ้ามี CRL ไตรมาสแรกยืนยันแล้วห้ามเปลี่ยนวัน · ช้อยครบตามไฟล์ (E อยู่ต้นหน้า 115)",
+  "tp": "Antenatal care & prenatal diagnosis",
+  "tg": [
+   "ANC",
+   "Fetal surveillance"
+  ],
+  "kimg": [
+   "kob27_114_09",
+   "kob27_114_09b"
+  ]
+ },
+ {
+  "set": "MDCU69",
+  "ro": "RoB",
+  "file": "M27",
+  "kfile": "M27",
+  "page": 115,
+  "page2": "-",
+  "orig": "P115-01",
+  "stem": "A 22-year-old woman, G1P0, at 39 weeks of gestation presents with mucous vaginal bleeding and mild uterine contractions. Her vital signs are stable, the fetal heart sound is normal, and the fetus is in cephalic presentation. What is the most likely cause?",
+  "gray": "22yr old g1p0 mucous vaginal bleeding mild contraction stable vital signs fhs normal cephalic presentation most likely cause A. Placenta previa totalis B. Abruptio placenta C. Uterine disherence E. Ruptured vasa previa D. Bloody show",
+  "opts": [
+   "Placenta previa totalis",
+   "Abruptio placentae",
+   "Uterine dehiscence",
+   "Bloody show",
+   "Ruptured vasa previa"
+  ],
+  "ans": 3,
+  "key": "D Bloody show (คีย์ลายมือในไฟล์ 02.7)",
+  "notes": "<b>โจทย์ที่พิมพ์ในไฟล์ (หน้า 115):</b> 22yr old g1p0 mucous vaginal bleeding mild contraction stable vital signs fhs normal cephalic presentation most likely cause A. Placenta previa totalis B. Abruptio placenta C. Uterine disherence E. Ruptured vasa previa D. Bloody show<br><b>คีย์:</b> วงไฮไลต์ฟ้าที่ตัว D และไฮไลต์ส้มทั้งช้อย \"D. Bloody show\"<br><b>ลายมือ/ไฮไลต์:</b> ข้าง A เขียน \"abnormal presentation\" · ข้าง B เขียน \"pain, contraction\" · ข้าง C เขียน \"FHS ↓\" · ข้าง E เขียน \"V/S not stable\" · ไฮไลต์เขียว \"mucous vaginal bleeding mild contraction\"<br><b>ไฟล์อื่นที่มีข้อเดียวกัน (MALL หน้า 69):</b> ขีดช้อย D<br><b>สไลด์/ตารางที่แปะ:</b> ไม่มี<br><b>ที่ปรับในเว็บ:</b> เลขข้อที่พิมพ์ในไฟล์คือ 133 · เติมอายุครรภ์ 39 สัปดาห์ · ในไฟล์พิมพ์ E มาก่อน D เว็บเรียงตามตัวอักษร · แก้สะกด disherence เป็น dehiscence",
+  "tp": "Normal & abnormal labor",
+  "tg": [
+   "Labor",
+   "APH"
+  ],
+  "kimg": [
+   "kob27_115_01"
+  ]
+ },
+ {
+  "set": "MDCU69",
+  "ro": "RoB",
+  "file": "M27",
+  "kfile": "M27",
+  "page": 115,
+  "page2": "-",
+  "orig": "P115-02",
+  "stem": "A 30-year-old woman presents with infertility and progressive dysmenorrhea. Ultrasonography shows a 4-cm unilocular, homogeneous, hypoechoic cyst of the right ovary. What is the most appropriate management?",
+  "gray": "ผู้ป่วยหญิงอายุ 30 ปี มาด้วย infertile และมี progressive dysmenorrhea Ultrasound พบ Rt ovarion cyst, unilocular, homogenous, hypoechoic cyst 4 cm ถามว่าควร management อย่างไรดี A. Rt ovarion cystectomy B. Rt salpingooporectomy C. Oral contraceptive drugs D. DMPA",
+  "opts": [
+   "Right ovarian cystectomy",
+   "Right salpingo-oophorectomy",
+   "Oral contraceptive drugs",
+   "DMPA",
+   "GnRH agonist"
+  ],
+  "ans": 0,
+  "key": "A Rt ovarian cystectomy (คีย์ลายมือในไฟล์ 02.7)",
+  "notes": "<b>โจทย์ที่พิมพ์ในไฟล์ (หน้า 115):</b> ผู้ป่วยหญิงอายุ 30 ปี มาด้วย infertile และมี progressive dysmenorrhea Ultrasound พบ Rt ovarion cyst, unilocular, homogenous, hypoechoic cyst 4 cm ถามว่าควร management อย่างไรดี A. Rt ovarion cystectomy B. Rt salpingooporectomy C. Oral contraceptive drugs D. DMPA<br><b>คีย์:</b> วงไฮไลต์ฟ้าที่ตัว A และไฮไลต์ส้มทั้งช้อย \"A. Rt ovarion cystectomy\"<br><b>ลายมือ/ไฮไลต์:</b> ข้างช้อย A เขียน \"แก้ infertile\" · วงไฮไลต์ฟ้าทับคำ infertile · ไฮไลต์เขียว \"infertile และมี progressive dysmenorrhea\", \"ovarion cyst\"<br><b>ไฟล์อื่นที่มีข้อเดียวกัน (MALL หน้า 69):</b> ขีดช้อย A · ขีดเส้นใต้ infertile ลากลูกศรเขียน \"Sx\"<br><b>สไลด์/ตารางที่แปะ:</b> ไม่มี<br><b>ที่ปรับในเว็บ:</b> เลขข้อที่พิมพ์ในไฟล์คือ 134 · แปลเป็นอังกฤษ รายละเอียดครบตามไฟล์ · แก้สะกด ovarion, salpingooporectomy · เติมช้อย E",
+  "tp": "Dysmenorrhea, endometriosis & pelvic pain",
+  "tg": [
+   "Pelvic pain & endometriosis",
+   "Infertility",
+   "Ovary"
+  ],
+  "kimg": [
+   "kob27_115_02"
+  ]
+ },
+ {
+  "set": "MDCU69",
+  "ro": "RoB",
+  "file": "M27",
+  "kfile": "M27",
+  "page": 115,
+  "page2": "-",
+  "orig": "P115-03",
+  "stem": "According to the ACOG classification, what is a forceps delivery performed with the fetal head in left occiput transverse (LOT) position at station +2 called?",
+  "gray": "due to ACOG ทำ forceps LOT station 2+ เรียกว่าอะไร A. hign forcep B. mid forcep C. low forcep D. outlet forcep",
+  "opts": [
+   "High forceps",
+   "Midforceps",
+   "Low forceps",
+   "Outlet forceps",
+   "Trial forceps"
+  ],
+  "ans": 2,
+  "key": "C low forcep (คีย์ลายมือในไฟล์ 02.7)",
+  "notes": "<b>โจทย์ที่พิมพ์ในไฟล์ (หน้า 115):</b> due to ACOG ทำ forceps LOT station 2+ เรียกว่าอะไร A. hign forcep B. mid forcep C. low forcep D. outlet forcep<br><b>คีย์:</b> วงไฮไลต์ฟ้าที่ตัว C และไฮไลต์ส้มทั้งช้อย \"C. low forcep\"<br><b>ลายมือ/ไฮไลต์:</b> ข้าง A เขียน \"unengaged → ไม่ทำแล้ว\" · ข้าง B เขียน \"engaged แต่ยังไม่ถึง 2+\" · ข้าง C เขียน \"≥ 2+\" มีวงไฮไลต์ฟ้าทับ · ข้าง D เขียน \"หัวอยู่ @ ฝีเย็บโดยไม่ต้องแหวก labia\" · ไฮไลต์เขียว \"forceps LOT station 2+\"<br><b>ไฟล์อื่นที่มีข้อเดียวกัน (MALL หน้า 69):</b> ขีดช้อย C และขีดเส้นใต้ station 2+<br><b>สไลด์/ตารางที่แปะ:</b> ไม่มี<br><b>ที่ปรับในเว็บ:</b> เลขข้อที่พิมพ์ในไฟล์คือ 137 · เป็นข้อนิยามจึงไม่ใส่เคส · แก้สะกด hign forcep · เติมช้อย E",
+  "tp": "Normal & abnormal labor",
+  "tg": [
+   "Operative delivery",
+   "Labor"
+  ],
+  "kimg": [
+   "kob27_115_03"
+  ]
+ },
+ {
+  "set": "MDCU69",
+  "ro": "RoB",
+  "file": "M27",
+  "kfile": "M27",
+  "page": 115,
+  "page2": "-",
+  "orig": "P115-04",
+  "stem": "A 31-year-old pregnant woman at 35 weeks of gestation presents with severe epigastric pain. Her blood pressure is 160/100 mmHg, and her urine protein is 3+. What is your initial management?",
+  "gray": "Ga 35 wk severe epigatric pain BP160/100 urine protein3+ What is your initial management A. dexamethasone B. MgSo4 C. c/s",
+  "opts": [
+   "Dexamethasone",
+   "MgSO4",
+   "Cesarean section",
+   "Oral methyldopa",
+   "Expectant management until 37 weeks of gestation"
+  ],
+  "ans": 1,
+  "key": "B MgSO4 (คีย์ลายมือในไฟล์ 02.7)",
+  "notes": "<b>โจทย์ที่พิมพ์ในไฟล์ (หน้า 115):</b> Ga 35 wk severe epigatric pain BP160/100 urine protein3+ What is your initial management A. dexamethasone B. MgSo4 C. c/s<br><b>คีย์:</b> วงไฮไลต์ฟ้าที่ตัว B และไฮไลต์ส้มทั้งช้อย \"B. MgSo4\"<br><b>ลายมือ/ไฮไลต์:</b> ใต้โจทย์เขียน \"severe pre,\" (severe preeclampsia) · ไฮไลต์เขียว \"severe epigatric pain BP160/100 urine protein3+\"<br><b>ไฟล์อื่นที่มีข้อเดียวกัน (MALL หน้า 69):</b> ขีดช้อย B<br><b>สไลด์/ตารางที่แปะ:</b> ไม่มี<br><b>ที่ปรับในเว็บ:</b> เลขข้อที่พิมพ์ในไฟล์คือ 138 · เติมอายุ · แก้สะกด epigatric · เติมช้อย D, E",
+  "tp": "Hypertensive disorders in pregnancy",
+  "tg": [
+   "Hypertension in pregnancy"
+  ],
+  "kimg": [
+   "kob27_115_04"
+  ]
+ },
+ {
+  "set": "MDCU69",
+  "ro": "RoB",
+  "file": "M27",
+  "kfile": "M27",
+  "page": 115,
+  "page2": "-",
+  "orig": "P115-05",
+  "stem": "A 27-year-old woman has had normal progression of labor until full cervical dilatation. The fetal head is at station +3, and the membranes have been ruptured for 2 hours. Forceps extraction is attempted but fails. What is the next step in management?",
+  "gray": "ผู้ป่วยเจ็บครรภ์ progression ปกติ จนมี fully dilated, station +3, MR มา 2 ชม. forceps extraction แล้ว fail จะ management ยังไงต่อ",
+  "opts": [
+   "Vacuum extraction",
+   "Repeat forceps extraction",
+   "Oxytocin augmentation",
+   "Cesarean section",
+   "Fundal pressure"
+  ],
+  "ans": 3,
+  "key": "C/S (คีย์ลายมือในไฟล์ 02.7)",
+  "notes": "<b>โจทย์ที่พิมพ์ในไฟล์ (หน้า 115):</b> ผู้ป่วยเจ็บครรภ์ progression ปกติ จนมี fully dilated, station +3, MR มา 2 ชม. forceps extraction แล้ว fail จะ management ยังไงต่อ<br><b>คีย์:</b> ท้ายโจทย์เขียน \"C/S\" และวงไฮไลต์ฟ้าทับ (ไฟล์ไม่มีช้อย)<br><b>ลายมือ/ไฮไลต์:</b> วงไฮไลต์ฟ้าทับ \"+3\" · ไฮไลต์เขียว \"forceps extraction แล้ว fail\"<br><b>ไฟล์อื่นที่มีข้อเดียวกัน (MALL หน้า 69):</b> ลายมือท้ายโจทย์ \"C/S\"<br><b>สไลด์/ตารางที่แปะ:</b> ไม่มี<br><b>ที่ปรับในเว็บ:</b> เลขข้อที่พิมพ์ในไฟล์คือ 139 · แปลเป็นอังกฤษ รายละเอียดครบตามไฟล์ · เติมอายุ · แต่งช้อยทั้ง 5 โดยช้อย D ตรงกับลายมือ",
+  "tp": "Normal & abnormal labor",
+  "tg": [
+   "Operative delivery",
+   "Labor"
+  ],
+  "kimg": [
+   "kob27_115_05"
+  ]
+ },
+ {
+  "set": "MDCU69",
+  "ro": "RoB",
+  "file": "M27",
+  "kfile": "M27",
+  "page": 115,
+  "page2": "-",
+  "orig": "P115-06",
+  "stem": "Which of the following is the best parameter for determining gestational age at approximately 8 weeks of gestation?",
+  "gray": "อะไรเป็น best parameter ดู GA ตอนอายุครรภ์ประมาณ 8 weeks? A. CRL B. BPD C. HC D. Femur length",
+  "opts": [
+   "CRL",
+   "BPD",
+   "HC",
+   "Femur length",
+   "Abdominal circumference"
+  ],
+  "ans": 0,
+  "key": "A CRL (คีย์ลายมือในไฟล์ 02.7)",
+  "notes": "<b>โจทย์ที่พิมพ์ในไฟล์ (หน้า 115):</b> อะไรเป็น best parameter ดู GA ตอนอายุครรภ์ประมาณ 8 weeks? A. CRL B. BPD C. HC D. Femur length<br><b>คีย์:</b> วงไฮไลต์ฟ้าที่ตัว A และไฮไลต์ส้มทั้งช้อย \"A. CRL\"<br><b>ลายมือ/ไฮไลต์:</b> ไฮไลต์เขียว \"best parameter ดู GA ตอนอายุครรภ์ประมาณ 8 weeks?\" · ไม่มีลายมือเขียน<br><b>ไฟล์อื่นที่มีข้อเดียวกัน (MALL หน้า 69):</b> ขีดช้อย A<br><b>สไลด์/ตารางที่แปะ:</b> ไม่มี<br><b>ที่ปรับในเว็บ:</b> เลขข้อที่พิมพ์ในไฟล์คือ 140 · เป็นข้อความรู้จึงไม่ใส่เคส · เติมช้อย E",
+  "tp": "Antenatal care & prenatal diagnosis",
+  "tg": [
+   "ANC",
+   "Early pregnancy"
+  ],
+  "kimg": [
+   "kob27_115_06"
+  ]
+ },
+ {
+  "set": "MDCU69",
+  "ro": "RoB",
+  "file": "M27",
+  "kfile": "M27",
+  "page": 115,
+  "page2": "-",
+  "orig": "P115-07",
+  "stem": "A 25-year-old primigravida at 41 weeks of gestation is assessed before induction of labor. Pelvic examination shows a cervix of medium consistency in midposition, with dilatation of 2 cm, effacement of 70%, and station -1. What is her Bishop score?",
+  "gray": "คำนวน bishop score Medium consistency, Mid position, Dilatation 2cm, Effacement 70%, Station -1 A. 5 B. 6 C. 7 D. 9 E. 11",
+  "opts": [
+   "5",
+   "6",
+   "7",
+   "9",
+   "11"
+  ],
+  "ans": 2,
+  "key": "C 7 (คีย์ลายมือในไฟล์ 02.7)",
+  "notes": "<b>โจทย์ที่พิมพ์ในไฟล์ (หน้า 115):</b> คำนวน bishop score Medium consistency, Mid position, Dilatation 2cm, Effacement 70%, Station -1 A. 5 B. 6 C. 7 D. 9 E. 11<br><b>คีย์:</b> วงไฮไลต์ฟ้าที่ตัว C และไฮไลต์ส้มทั้งช้อย \"C. 7\"<br><b>ลายมือ/ไฮไลต์:</b> เขียนคะแนนเหนือแต่ละหัวข้อ consistency 1 · position 1 · 2 cm 1 · effacement 2 · station 2 · ข้างขวาเขียนไล่ระดับ \"-3 / -2 / 0 -1 / +1 +2\" · ไฮไลต์เขียว \"คำนวนbishop score\"<br><b>ไฟล์อื่นที่มีข้อเดียวกัน (MALL หน้า 69):</b> ขีดช้อย C และเขียนคะแนน 1, 1, 1, 2, 2 เหมือนกัน<br><b>สไลด์/ตารางที่แปะ:</b> ตาราง Cervix/Score 0, 1, 2, 3 — Position: Posterior, Midposition, Anterior, --- · Consistency: Firm, Medium, Soft, --- · Effacement: 0-30%, 40-50%, 60-70%, &gt;80% · Dilation: Closed, 1-2 cm, 3-4 cm, &gt;5 cm · Baby's Station: -3, -2, -1, +1, +2<br><b>ที่ปรับในเว็บ:</b> เลขข้อที่พิมพ์ในไฟล์คือ 144 · เติมอายุ ครรภ์แรก อายุครรภ์ และว่ากำลังจะชักนำคลอด · ผลตรวจทั้งห้าหัวข้อและช้อยตามไฟล์",
+  "tp": "Postterm & induction of labor",
+  "tg": [
+   "Induction of labor"
+  ],
+  "kimg": [
+   "kob27_115_07"
+  ]
+ },
+ {
+  "set": "MDCU69",
+  "ro": "RoB",
+  "file": "M27",
+  "kfile": "M27",
+  "page": 116,
+  "page2": "-",
+  "orig": "P116-01",
+  "stem": "A 29-year-old woman, G2P1, at 39 weeks of gestation has a normal vaginal delivery. After delivery, the posture of her infant is as shown in the picture. What is the most likely diagnosis?",
+  "gray": "G2P1 GA 39 week, After normal delivery, Fetal position เป็นดังรูป [ภาพทารก] A. klumpke palsy B. Erb's palsy C. Honor syndrome",
+  "opts": [
+   "Klumpke palsy",
+   "Erb's palsy",
+   "Horner syndrome",
+   "Facial nerve palsy",
+   "Spinal cord injury"
+  ],
+  "ans": 1,
+  "key": "B Erb's palsy (คีย์ลายมือในไฟล์ 02.7)",
+  "notes": "<b>โจทย์ที่พิมพ์ในไฟล์ (หน้า 116):</b> G2P1 GA 39 week, After normal delivery, Fetal position เป็นดังรูป [ภาพทารก] A. klumpke palsy B. Erb's palsy C. Honor syndrome<br><b>คีย์:</b> วงไฮไลต์ฟ้าที่ตัว B และไฮไลต์ส้มทั้งช้อย \"B. Erb's palsy\"<br><b>ลายมือ/ไฮไลต์:</b> ไม่มีลายมือเขียน<br><b>ไฟล์อื่นที่มีข้อเดียวกัน (MALL หน้า 70):</b> ขีดช้อย B<br><b>สไลด์/ตารางที่แปะ:</b> ภาพถ่ายทารกนอนหงายสวมผ้าอ้อม ไม่มีข้อความในภาพ<br><b>ที่ปรับในเว็บ:</b> เลขข้อที่พิมพ์ในไฟล์คือ 147 · เติมอายุแม่ · แก้ Fetal position เป็นท่าทางของทารกหลังคลอด · แก้สะกด Honor เป็น Horner · เติมช้อย D, E · ใช้ภาพจากไฟล์",
+  "tp": "Neonate & lactation",
+  "tg": [
+   "Neonate",
+   "Labor"
+  ],
+  "kimg": [
+   "kob27_116_01"
+  ],
+  "img": [
+   "qob27_116_01"
+  ],
+  "imgNote": "ภาพถ่ายทารกนอนหงายสวมผ้าอ้อม เห็นลำตัวและแขนทั้งสองข้าง (ตัดส่วนใบหน้าออก)",
+  "imgFull": "แขน<b>ขวาของทารก</b> (ซ้ายของภาพ) แนบข้างลำตัว <b>ไหล่หุบและหมุนเข้าใน ศอกเหยียด ปลายแขนคว่ำ ข้อมืองอ</b> คือท่า waiter's tip ส่วนแขนซ้ายกางออกได้ตามปกติ เข้ากับ <b>Erb palsy (C5–C6)</b>"
+ },
+ {
+  "set": "MDCU69",
+  "ro": "RoB",
+  "file": "M27",
+  "kfile": "M27",
+  "page": 116,
+  "page2": "-",
+  "orig": "P116-02",
+  "stem": "The figure shows a cross-section of the scalp and skull of a newborn. What are the lesions labeled 1, 2, and 3, respectively?",
+  "gray": "ชี้เลขมา 1,2,3 ถามว่าเป็นไร Caput seccedaneum, Cephalhematoma, Subgaleal hematoma [ภาพตัดขวางหนังศีรษะทารก มีป้าย Skin, Galea or epicranial aponeurosis, Periosteum, Skull, Dura, Caput, Cephalhematoma, Subgaleal hemorrhage, Extradural hemorrhage]",
+  "opts": [
+   "Cephalhematoma, caput succedaneum, subgaleal hematoma",
+   "Subgaleal hematoma, cephalhematoma, caput succedaneum",
+   "Caput succedaneum, subgaleal hematoma, cephalhematoma",
+   "Caput succedaneum, cephalhematoma, subgaleal hematoma",
+   "Cephalhematoma, subgaleal hematoma, caput succedaneum"
+  ],
+  "ans": 3,
+  "key": "ไม่มีเฉลยในไฟล์ (เฉลยโดย Claude) — ผู้จดใส่คำตอบไว้: \"Caput seccedaneum, Cephalhematoma, Subgaleal hematoma\" และป้ายชื่อในรูปของไฟล์",
+  "notes": "<b>โจทย์ที่พิมพ์ในไฟล์ (หน้า 116):</b> ชี้เลขมา 1,2,3 ถามว่าเป็นไร Caput seccedaneum, Cephalhematoma, Subgaleal hematoma [ภาพตัดขวางหนังศีรษะทารก มีป้าย Skin, Galea or epicranial aponeurosis, Periosteum, Skull, Dura, Caput, Cephalhematoma, Subgaleal hemorrhage, Extradural hemorrhage]<br><b>คีย์:</b> ไม่มีกากบาทหรือวง ผู้จดพิมพ์ชื่อสามอย่างไว้ใต้โจทย์ และรูปที่แปะมีชื่อกำกับอยู่แล้ว<br><b>ลายมือ/ไฮไลต์:</b> ไม่มี (อีกไฟล์ MALL หน้า 70 ก็ไม่มี)<br><b>สไลด์/ตารางที่แปะ:</b> ภาพตัดขวางหนังศีรษะและกะโหลกทารก ป้ายในภาพ: Caput · Cephalhematoma · Subgaleal hemorrhage · Extradural hemorrhage · Skin · Galea or epicranial aponeurosis · Periosteum · Skull · Dura<br><b>ที่ปรับในเว็บ:</b> เลขข้อที่พิมพ์ในไฟล์คือ 148 · ลบชื่อรอยโรคในภาพแล้วใส่เลข 1, 2, 3 ตามลำดับที่ผู้จดพิมพ์ไว้ · แก้สะกด seccedaneum · แต่งช้อยเป็นการเรียงลำดับ 5 แบบ",
+  "tp": "Neonate & lactation",
+  "tg": [
+   "Neonate",
+   "Operative delivery"
+  ],
+  "kimg": [
+   "kob27_116_02"
+  ],
+  "img": [
+   "qob27_116_02"
+  ],
+  "flag": "⚠ recall ไม่ครบ — ไฟล์บอกแค่ว่าชี้เลข 1, 2, 3 ไม่ได้บอกว่าเลขใดอยู่ตรงไหน เว็บวางเลขตามลำดับชื่อที่จดไว้",
+  "imgNote": "ภาพวาดตัดขวางหนังศีรษะและกะโหลกทารกแรกเกิด มีป้ายชื่อชั้นเนื้อเยื่อ และเลข 1, 2, 3",
+  "imgFull": "<b>เลข 1</b> อยู่ใต้ผิวหนัง <b>เหนือ galea</b> = caput succedaneum · <b>เลข 2</b> อยู่<b>ใต้เส้นประ periosteum</b> ติดกะโหลกและหยุดที่รอยต่อ = cephalhematoma · <b>เลข 3</b> อยู่<b>ใต้ galea เหนือ periosteum</b> แผ่ยาวตามโค้งศีรษะ = subgaleal hematoma · ลูกศรล่างที่ไม่มีเลขชี้ extradural hemorrhage ใต้กะโหลก"
+ },
+ {
+  "set": "MDCU69",
+  "ro": "RoB",
+  "file": "M27",
+  "kfile": "M27",
+  "page": 116,
+  "page2": "-",
+  "orig": "P116-03",
+  "stem": "Which of the following conditions is the DCIP test used to screen for?",
+  "gray": "dcip ใช้ screening อะไร A. Beta thal B. Alpha thal C. hbE trait D. IDA E. megaloblastic",
+  "opts": [
+   "Beta-thalassemia",
+   "Alpha-thalassemia",
+   "HbE trait",
+   "Iron deficiency anemia",
+   "Megaloblastic anemia"
+  ],
+  "ans": 2,
+  "key": "C hbE trait (คีย์ลายมือในไฟล์ 02.7)",
+  "notes": "<b>โจทย์ที่พิมพ์ในไฟล์ (หน้า 116):</b> dcip ใช้ screening อะไร A. Beta thal B. Alpha thal C. hbE trait D. IDA E. megaloblastic<br><b>คีย์:</b> วงไฮไลต์ฟ้าที่ตัว C และไฮไลต์ส้มทั้งช้อย \"C. hbE trait\"<br><b>ลายมือ/ไฮไลต์:</b> ไฮไลต์เขียวคำ \"dcip\" · ไม่มีลายมือเขียน<br><b>ไฟล์อื่นที่มีข้อเดียวกัน (MALL หน้า 70):</b> ขีดช้อย C<br><b>สไลด์/ตารางที่แปะ:</b> ไม่มี<br><b>ที่ปรับในเว็บ:</b> ไฟล์ไม่มีเลขข้อ พิมพ์แค่ \"Xx\" · เป็นข้อความรู้จึงไม่ใส่เคส · เขียนชื่อช้อยเต็ม (thal → thalassemia, IDA → iron deficiency anemia)",
+  "tp": "Anemia & thalassemia in pregnancy",
+  "tg": [
+   "Anemia & thalassemia",
+   "ANC"
+  ],
+  "kimg": [
+   "kob27_116_03"
+  ]
+ },
+ {
+  "set": "MDCU69",
+  "ro": "RoB",
+  "file": "M27",
+  "kfile": "M27",
+  "page": 116,
+  "page2": "-",
+  "orig": "P116-04",
+  "stem": "A 37-year-old Thai woman, para 1-0-1-1, with a history of hydatidiform mole presents with a hyperpigmented, friable mass at the left labia minora. What is the most appropriate management?",
+  "gray": "thai female age 37 year para 1-0-1-1 history of hydratiduform mole Present with hyperpigmented friable mass at left labia minora. What is management A. Punch biopsy B. Excisional biopsy C. Vulvectomy D. (ว่าง) E. serum hcg",
+  "opts": [
+   "Punch biopsy",
+   "Excisional biopsy",
+   "Vulvectomy",
+   "Cryotherapy",
+   "Serum hCG"
+  ],
+  "ans": 4,
+  "key": "C Vulvectomy (คีย์ลายมือในไฟล์ 02.7) · อีกไฟล์ (MALL หน้า 70) วง E serum hCG",
+  "notes": "<b>โจทย์ที่พิมพ์ในไฟล์ (หน้า 116):</b> thai female age 37 year para 1-0-1-1 history of hydratiduform mole Present with hyperpigmented friable mass at left labia minora. What is management A. Punch biopsy B. Excisional biopsy C. Vulvectomy D. (ว่าง) E. serum hcg<br><b>คีย์:</b> วงน้ำเงินที่ตัว C และเขียนเครื่องหมายถูกท้าย \"C. Vulvectomy\"<br><b>ลายมือ/ไฮไลต์:</b> ช้อย E \"serum hcg\" มีไฮไลต์ส้มและเขียน \"r/o GTN ก่อน\" แต่ถูกกากบาทน้ำเงินขีดทับ 4 ตัว · วงแดงที่ \"Xx\" · วงไฮไลต์ฟ้าทับคำ hyperpigmented · ไฮไลต์เขียว \"history of hydratiduform mole\", \"hyperpigmented friable mass at left labia minora\"<br><b>ไฟล์อื่นที่มีข้อเดียวกัน (MALL หน้า 70):</b> วงแดงที่ช้อย E และที่ \"Xx\"<br><b>สไลด์/ตารางที่แปะ:</b> ไม่มี<br><b>ที่ปรับในเว็บ:</b> ไฟล์ไม่มีเลขข้อ พิมพ์แค่ \"Xx\" · แก้สะกด hydratiduform · ช้อย D ในไฟล์ว่าง เว็บเติม Cryotherapy",
+  "tp": "Gestational trophoblastic disease",
+  "tg": [
+   "GTD",
+   "Vulva & vagina",
+   "Onco"
+  ],
+  "kimg": [
+   "kob27_116_04"
+  ],
+  "flag": "⚠ ตอบต่างจากคีย์ — ไฟล์ 02.7 วง C Vulvectomy แต่อีกไฟล์ในปีเดียวกันและข้อเดียวกันในคลังตอบ E serum hCG"
+ }
+]
