@@ -15,6 +15,9 @@
 (R1=RoA … R4=RoD) · ประมาณ 900 ข้อ (ยังไม่ได้นับแน่)
 ## สถานะ
 - ✅ R03 (6 หน้า), R04 (2 หน้า), R05 (4 หน้า) Round I/O + resources.js · ต้นฉบับ parts/io_obgyn/*.py
-- ⏳ R02 · MCQ 65–73 · OSCE 66–69 · R01 · Morning MEQ
+- ✅ R02 Round I/O 11 หน้า 33 เคส (`parts/io_obgyn/r02c.py` ส่วนกลาง · r02a.py · r02b.py → `node parts/io_obgyn/add_doc.js parts/io_obgyn/r02_meta.json <json…>`) · โจทย์ถอดตามไฟล์ทุกเคส/ทุก Part อยู่ `parts/r02/cases.py` (ใช้เขียน Unit ได้เลย ไม่ต้องเปิด PDF ซ้ำ)
+- ✅ สรุป PDF R02 4 หน้า A3 (`parts/r02/pdf_mk.py` + `pdf_content.py`) ส่งในแชทแล้ว
+- ✅ Morning MEQ OB-GYN: config `mornCase:true` · โค้ด `mornCPick` ใน site/osce.js · AC 1 : R02 2 · เรื่องซ้ำจับคู่ใน `data_obgyn/morn_meq_map.js` · เคส R02 ข้อ 10–31 (21 เคส ข้อ 11 รวมกับ 28) จาก `parts/r02/morn_*.py` → `python3 parts/r02/morn_build.py` · ทดสอบ `window.__os.mornSim(99)` = 63 วันไม่ซ้ำ (ลงข้อสอบเก่า MEQ เพิ่ม = เข้าชุดเอง ถ้าเป็นเคสเดียวกับ R02 ให้เติม acmap)
+- ⏳ Unit R02 (หัวข้อละเคส 5 ตัวเลือก ลงท้าย -50/-00 · เว็บยังต้องรองรับหลายหัวข้อในแท็บ MEQ ของ OB-GYN) · MCQ 65–73 · OSCE 66–69 · R01
 - วิธีลง MCQ: ทำตาม kit78/src_ob7579 (lib.py → parts/ob7579 → mkdups.py → asm_ob7579.js) ตั้งโฟลเดอร์ใหม่ src_ob6573 / data_b8.js เป็นต้นไป
 - รูปใน R05/R01/OALL บางรูปมีชื่อผู้ป่วยบนจอ ultrasound → ต้องครอปออกและเปิดดูทุกรูป
