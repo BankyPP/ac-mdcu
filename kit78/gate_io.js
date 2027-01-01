@@ -1,6 +1,8 @@
 // node kit78/gate_io.js R01_X.json … → ต้อง OK 0
 const fs=require('fs'),path=require('path');const E=[];let n=0;
-const TP=new Set(["Procedure","Counseling","History taking","Physical examination","Growth & Development","Microscope","Imaging","EKG","Dysmorphic feature","Spot diagnosis","Written case"]);
+const TP=new Set(["Procedure","Counseling","History taking","Physical examination","Growth & Development","Microscope","Imaging","EKG","Dysmorphic feature","Spot diagnosis","Written case",
+// OB-GYN MDCU (1 ม.ค. 2027): หัวข้อ OSCE + topic ของ MCQ
+"Anemia & thalassemia in pregnancy", "Antenatal care & prenatal diagnosis", "Contraception & abortion", "Counseling", "EFM & labor record", "Early pregnancy loss & ectopic pregnancy", "Fetal surveillance & FGR", "Gestational trophoblastic disease", "History taking", "Infections in pregnancy", "Medical diseases in pregnancy", "Neonate & lactation", "Normal & abnormal labor", "Physical examination", "Puerperium & postpartum hemorrhage", "Spot diagnosis", "Uterine & endometrial disease"]);
 for(const f of process.argv.slice(2))for(const p of JSON.parse(fs.readFileSync(f,'utf8'))){n++;const e=x=>E.push(p.id+': '+x);
  if(!/^R\d\d-[A-Z0-9]+$/.test(p.id))e('id');for(const k of['title','html','upd'])if(!p[k])e('ขาด '+k);
  (p.topics||[]).forEach(t=>TP.has(t)||e('topic '+t));if(!(p.topics||[]).length)e('ไม่มี topic');
