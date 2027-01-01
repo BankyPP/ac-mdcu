@@ -1,0 +1,1219 @@
+{
+ "kind": "osce",
+ "qb": [
+  {
+   "set": "MDCU67",
+   "ro": "RoX",
+   "file": "OALL",
+   "orig": "1",
+   "page": 8,
+   "title": "Written case — an antenatal record of a 36-year-old woman at 32 weeks",
+   "stem": "A 36-year-old woman, G3P1-1-0-1, is at 32 weeks of gestation by early ultrasound.<br><table><tr><th>Item</th><th>Record</th></tr><tr><td>Body</td><td>158 cm, 54 kg before pregnancy</td></tr><tr><td>Medical</td><td>Seizures since age 12; sodium valproate until 10 weeks, then levetiracetam. BP 148/94 and 150/92 before pregnancy, untreated</td></tr><tr><td>Past births</td><td>2020: spontaneous labor, 30 weeks, 1,300 g, died on day 4. 2023: forceps, 39 weeks, 3,300 g, anal sphincter torn and repaired</td></tr><tr><td>Blood (10 weeks)</td><td>Hb 11.4 g/dL, MCV 74 fL, Hb typing EA; husband MCV 65 fL, HbA<sub>2</sub> 5.8%. VDRL 1:16, TPHA reactive, no treatment recorded; HBsAg, HIV negative</td></tr><tr><td>Blood (28 weeks)</td><td>Hb 9.4 g/dL, ferritin 9 ng/mL; 75-g OGTT 84/148/126 mg/dL</td></tr><tr><td>Ultrasound</td><td>12 weeks: two fetuses, one placenta, thin membrane meeting it at a right angle. 22 weeks: normal anatomy, cervix 19 mm. 32 weeks: twin A breech, 1,850 g; twin B cephalic, 1,300 g (3rd percentile); deepest pockets 5 and 4 cm; normal cord Doppler</td></tr></table><table><tr><th>GA</th><th>Weight (kg)</th><th>BP</th><th>Urine protein</th><th>Fundus (cm)</th></tr><tr><td>10</td><td>55</td><td>146/92</td><td>negative</td><td>–</td></tr><tr><td>28</td><td>65</td><td>142/90</td><td>negative</td><td>32</td></tr><tr><td>32 (today)</td><td>67</td><td>168/112, then 166/110 after 15 min</td><td>3+</td><td>37</td></tr></table>She feels well. Platelets, creatinine and AST are normal.",
+   "gray": "1 identify risk",
+   "notes": "<b>โจทย์ที่พิมพ์ในไฟล์ (หน้า 8):</b> 1 identify risk<br><b>คีย์/บันทึกในไฟล์:</b> ไม่มีเฉลย ไฟล์จดแค่ชื่อสถานี · หัวหน้าเขียนว่า \"OSCE สูติ\" และท้ายหน้าเขียนว่า \"ปล. มีอาจารย์มาเฉลยตอนสอบเสร็จให้ ลองถามจากเพื่อนๆดูนะว่ามีใครจดไว้ไหม\"<br><b>ลายมือ/สไลด์ที่แปะ:</b> ไม่มี<br><b>ที่ปรับในเว็บ:</b> ไฟล์ไม่ได้แปะใบฝากครรภ์ ไม่บอกว่ามีความเสี่ยงอะไรหรือกี่ข้อ เว็บแต่งใบทั้งใบและกำหนดให้มี 15 ข้อ · คำถามภาษาอังกฤษและคะแนนเว็บแต่งเอง ให้ทุกข้อน้ำหนักใกล้เคียงกัน",
+   "interp": "หญิง 36 ปี ครรภ์แฝด 32 สัปดาห์ มีใบฝากครรภ์หนึ่งใบกับความเสี่ยง 15 ข้อ วัดว่า<b>เปลี่ยนค่าดิบเป็นชื่อโรค</b>ได้ครบใน 4 นาที และเห็นว่าแถวสุดท้ายคือ<b>เรื่องด่วนของวันนี้</b>",
+   "trap": "สามข้อที่<b>ต้องคำนวณหรือจับคู่เอง</b>คือ น้ำหนักแฝดที่ต่างกัน 30% คู่เสี่ยงที่ต้องอ่านผลสามีด้วย และ valproate ที่หยุดไปแล้วแต่ผ่านช่วงสร้างอวัยวะไปแล้ว · ยอดมดลูก 37 cm กับน้ำหนักที่เพิ่ม 13 kg <b>ไม่ใช่ความผิดปกติใหม่</b> เพราะเป็นครรภ์แฝด เขียนไปก็เสียเวลา · โรคลมชักกับความดันสูงอยู่ในใบเดียวกัน ให้เขียนแยก อย่ารวบเป็น eclampsia เพราะ<b>ยังไม่ได้ชักในครรภ์นี้</b>",
+   "summary": [
+    "แกน: ไล่ <b>อายุ → โรคและยา → ครรภ์ก่อน → เลือดแม่และสามี → ultrasound → ตารางความดัน</b>",
+    "เรื่องด่วน: <b>admit, MgSO<sub>4</sub>, ลดความดันภายใน 1 ชั่วโมง</b> และ steroid · คลอดเมื่อแม่คงที่และถึง 34 สัปดาห์ หรือเร็วกว่านั้นถ้าแย่ลง",
+    "ทางคลอด: แฝดคนแรกไม่ใช่ท่าหัว → <b>cesarean section</b> ซึ่งเลี่ยงหูรูดฉีกซ้ำได้ด้วย",
+    "ซิฟิลิสไม่รู้ระยะเวลา: <b>benzathine penicillin 2.4 ล้านยูนิต IM สัปดาห์ละครั้ง 3 ครั้ง</b> รักษาสามี และตรวจทารก",
+    "MCDA: ultrasound <b>ทุก 2 สัปดาห์ตั้งแต่ 16 สัปดาห์</b> ดูน้ำคร่ำ กระเพาะปัสสาวะ และการเติบโต",
+    "ครรภ์หน้า: <b>เปลี่ยนยากันชักและเริ่ม folic acid ก่อนท้อง</b> ส่วน aspirin เริ่มก่อน 16 สัปดาห์",
+    "ซีดและคู่เสี่ยง: <b>ให้เหล็ก 200 mg/วัน</b>ได้แม้เป็นพาหะ HbE · เกิน 32 สัปดาห์แล้ว จึงวางแผน<b>ตรวจเลือดทารกทั้งสองหลังคลอด</b>"
+   ],
+   "opinion": "<b>ไฟล์ไม่มีเฉลย</b> ใบนี้เว็บแต่งทั้งใบ ของจริงน่าจะเป็นปัญหาคนละชุด · มั่นใจสูงว่าค่าแต่ละค่าแปลถูก เพราะใช้เกณฑ์ RTCOG/ACOG · ข้อ valproate กับ neonatal death บางคนรวมกับข้ออื่น ตอนสอบ<b>แยกเขียนเป็นคนละข้อ</b> เขียนเกินมักไม่โดนหัก แต่ขาดเสียคะแนน",
+   "mnemonic": "<b>\"แก่ ชัก ยา ดัน\"</b> → <b>\"ก่อนกำหนด ตาย ฉีก\"</b> → <b>\"ซิฟ ซีด คู่เสี่ยง\"</b> → <b>\"แฝด สั้น ก้น เล็ก\"</b> → ดันพุ่งวันนี้",
+   "variants": [
+    "ใบเดียวกันแต่เธอชักเกร็งกระตุกตอนรอตรวจ → <b>รักษาแบบ eclampsia ก่อน</b> ให้ MgSO<sub>4</sub> ไม่โทษลมชักเดิม",
+    "Twin A น้ำคร่ำ 1 cm ไม่เห็นกระเพาะปัสสาวะ twin B 10 cm ที่ 20 สัปดาห์ → <b>TTTS</b> ส่งศูนย์ที่ทำ fetoscopic laser ได้",
+    "สามี Hb typing และ MCV ปกติ → <b>ไม่ใช่คู่เสี่ยง</b> เหลือแค่แม่เป็นพาหะ HbE ให้คำแนะนำตามปกติ",
+    "ความดัน 146/92 คงที่ โปรตีนลบ ผลเลือดปกติ → <b>chronic hypertension</b> อย่างเดียว เฝ้าความดันและการเติบโตของทารก"
+   ],
+   "sec": "OSCE",
+   "topic": "case",
+   "flag": "⚠ ไฟล์จดแค่ชื่อสถานี \"identify risk\" เว็บแต่งใบฝากครรภ์และความเสี่ยงทั้ง 15 ข้อ",
+   "parts": [
+    {
+     "subs": [
+      {
+       "gray": "1 identify risk",
+       "q": "List all the risk factors and problems in this antenatal record, using diagnostic terms.",
+       "marks": 10,
+       "rubric": "ได้เต็ม = ครบ 15 ข้อเป็นชื่อการวินิจฉัย · ได้บางส่วน = เขียนค่าดิบ เช่น VDRL 1:16, CL 19 mm, BP 168/112 ได้ครึ่งหนึ่งของข้อนั้น · ไม่ได้ = ไม่เขียน หรือเขียนโรคที่ใบนี้ไม่มี เช่น GDM",
+       "key": "ไม่มีเฉลยในไฟล์ (เฉลยโดย Claude)",
+       "ans": "<b>ตัวแม่ (4 ข้อ)</b><br>1. <b>Advanced maternal age</b> (36 ปี, ≥ 35)<br>2. <b>Epilepsy</b> (ตอนนี้ใช้ levetiracetam)<br>3. <b>First-trimester valproate exposure</b> (ได้ยาจนถึง 10 สัปดาห์ = teratogen)<br>4. <b>Chronic hypertension</b> (≥ 140/90 ตั้งแต่ก่อนท้องและที่ 10 สัปดาห์)<br><b>ประวัติครรภ์ (3 ข้อ)</b><br>5. <b>Previous spontaneous preterm birth</b> (30 สัปดาห์)<br>6. <b>Previous neonatal death</b> (เสียชีวิตวันที่ 4)<br>7. <b>Previous obstetric anal sphincter injury (OASIS)</b> หลังใช้ forceps<br><b>ผลเลือด (3 ข้อ)</b><br>8. <b>Syphilis</b> ยังไม่มีบันทึกการรักษา (VDRL 1:16 + TPHA reactive)<br>9. <b>Iron deficiency anemia</b> (Hb 9.4 g/dL, ferritin 9)<br>10. <b>Couple at risk of β-thalassemia/HbE</b> (แม่ HbE trait, สามี β-thalassemia trait) ทารกเสี่ยง 25%<br><b>Ultrasound (4 ข้อ)</b><br>11. <b>Monochorionic diamniotic (MCDA) twin pregnancy</b> (รกเดียว + T sign)<br>12. <b>Short cervix</b> (19 mm ที่ 22 สัปดาห์, ≤ 25)<br>13. <b>Breech presentation ของแฝดคนแรก</b><br>14. <b>Twin growth discordance with fetal growth restriction of twin B</b>: (1,850 − 1,300) ÷ 1,850 = 30%<br><b>วันนี้ (1 ข้อ)</b><br>15. <b>Superimposed preeclampsia with severe features</b> (168/112 และ 166/110 + protein 3+ เพิ่งเกิด) = <b>เรื่องที่ต้องจัดการทันที</b><br>ค่าที่ปกติ ไม่ต้องเขียน: BMI 21.6, น้ำหนัก +13 kg, OGTT, HBsAg, HIV, น้ำคร่ำ, Doppler · ยอดมดลูก 37 cm สูงเพราะแฝด",
+       "exp": "ไล่ทีละแถวแล้ว<b>แปลค่าเป็นชื่อโรค</b> · ความดันสูงก่อน 20 สัปดาห์ = chronic hypertension แล้วมี proteinuria ใหม่หลัง 20 สัปดาห์ = superimposed · severe เพราะถึง <b>160/110</b> วัดซ้ำยังสูง ไม่ต้องรอ 4 ชั่วโมงและไม่ต้องมีอาการ · OGTT 75 g ใช้เส้น 92/180/153 เธอไม่ถึงสักค่า จึงไม่ใช่ GDM · MCV 74 มาจาก HbE trait ได้ แต่ ferritin &lt; 15 บอกว่า<b>ขาดเหล็กซ้อนอยู่จริง</b> · เยื่อบางชนรกเป็นมุมฉากคือ T sign = ใช้รกร่วมกัน · น้ำคร่ำ 5 และ 4 cm อยู่ในช่วงปกติทั้งคู่ จึงยังไม่ใช่ TTTS · VDRL บวกต้องมี treponemal test ยืนยัน ซึ่ง TPHA บวกแล้ว",
+       "points": [
+        "Advanced maternal age",
+        "Epilepsy",
+        "First-trimester valproate exposure",
+        "Chronic hypertension",
+        "Previous preterm birth",
+        "Previous neonatal death",
+        "Previous OASIS",
+        "Syphilis",
+        "Iron deficiency anemia",
+        "Couple at risk of β-thalassemia/HbE",
+        "MCDA twin pregnancy",
+        "Short cervix",
+        "Breech of the first twin",
+        "Growth discordance / FGR of twin B",
+        "Superimposed preeclampsia with severe features"
+       ],
+       "kw": [
+        [
+         "อายุมาก",
+         "advanced maternal age|elderly gravid"
+        ],
+        [
+         "ลมชัก",
+         "epilep|seizure disorder"
+        ],
+        [
+         "ได้ยา.{0,20}ไตรมาสแรก",
+         "valpro|teratogen"
+        ],
+        [
+         "ความดัน(โลหิต)?สูงเรื้อรัง",
+         "chronic (hypertension|HT)|\\bCHT"
+        ],
+        [
+         "เคยคลอดก่อนกำหนด",
+         "(previous|prior|history of).{0,15}preterm"
+        ],
+        [
+         "ทารก.{0,12}เสียชีวิต",
+         "neonatal death"
+        ],
+        [
+         "หูรูด.{0,8}ฉีก",
+         "OASIS|sphincter|(third|fourth|3rd|4th).degree"
+        ],
+        [
+         "ซิฟิลิส",
+         "syphilis"
+        ],
+        [
+         "โลหิตจาง",
+         "an(a)?emia"
+        ],
+        [
+         "คู่เสี่ยง",
+         "couple at risk|thal.{0,12}HbE|HbE trait"
+        ],
+        [
+         "แฝด",
+         "MCDA|monochorionic|twin pregnancy"
+        ],
+        [
+         "ปากมดลูกสั้น",
+         "short cervix"
+        ],
+        [
+         "ท่าก้น",
+         "breech|malpresentation"
+        ],
+        [
+         "โตช้า|ขนาดต่างกัน",
+         "discordan|growth restriction|\\bFGR|\\bIUGR"
+        ],
+        [
+         "ครรภ์เป็นพิษ.{0,15}(ซ้อน|รุนแรง)",
+         "superimposed|severe pre-?eclampsia|pre-?eclampsia with severe"
+        ]
+       ],
+       "crit": [
+        3,
+        10,
+        14
+       ],
+       "secs": [
+        [
+         "ตัวแม่",
+         0,
+         25
+        ],
+        [
+         "ประวัติครรภ์",
+         4,
+         18
+        ],
+        [
+         "ผลเลือด",
+         7,
+         20
+        ],
+        [
+         "Ultrasound",
+         10,
+         25
+        ],
+        [
+         "วันนี้",
+         14,
+         12
+        ]
+       ],
+       "tags": [
+        "case"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "set": "MDCU67",
+   "ro": "RoX",
+   "file": "OALL",
+   "orig": "2",
+   "page": 8,
+   "title": "Electronic fetal monitoring — a primigravida 20 minutes after an epidural",
+   "stem": "A 28-year-old woman, G1P0 at 39 weeks of gestation with a normal antenatal course, is in spontaneous active labor. Her cervix is 6 cm dilated, the head is at station 0, and the membranes ruptured 2 hours ago with clear fluid. Epidural analgesia was started 20 minutes ago, and she is now comfortable and lying on her back. Before the epidural her BP was 122/76 mmHg and the fetal heart rate tracing was normal. Now BP is 84/48 mmHg, PR 108/min, BT 36.9 °C and SpO<sub>2</sub> 98%. She has received no oxytocin, and she has no vaginal bleeding or pain between contractions. A 20-minute strip from external electronic fetal monitoring is described.",
+   "gray": "2 อ่าน EFM",
+   "notes": "<b>โจทย์ที่พิมพ์ในไฟล์ (หน้า 8):</b> 2 อ่าน EFM<br><b>คีย์/บันทึกในไฟล์:</b> ไม่มีเฉลย ไฟล์จดแค่ชื่อสถานี<br><b>ลายมือ/สไลด์ที่แปะ:</b> ไม่มี และไฟล์ไม่ได้แปะแถบ EFM<br><b>ที่ปรับในเว็บ:</b> ไฟล์ไม่บอกว่าแถบเป็นแบบไหน เว็บเลือกแบบที่สอนบ่อยและยังไม่มีใน OSCE ชุดใกล้กัน แล้วแต่งประวัติ สัญญาณชีพ และคำบรรยายแถบทั้งหมด · ข้อย่อยที่สามเรื่องการแก้ไขเป็นส่วนที่เว็บเพิ่ม ไฟล์เขียนแค่ \"อ่าน\" · คะแนนเว็บแบ่ง 5 / 2 / 3",
+   "interp": "ครรภ์แรก 39 สัปดาห์ เพิ่งได้ epidural แล้วความดันตก มีแถบ EFM ให้อ่าน จุดตัดสินคือ<b>จุดต่ำสุดของหัวใจทารกมาหลังยอด contraction</b> และ <b>variability ยังดี</b> จึงเป็น Category II ที่ยังแก้ได้",
+   "trap": "อย่าเริ่มที่ชื่อ deceleration แล้วหยุด คะแนนส่วนใหญ่อยู่ที่<b>ไล่ครบทุกหัวข้อพร้อมตัวเลข</b> · แถบที่ฝึกอ่านมักเป็น late กับเส้นเรียบ จนจำว่า <b>late = Category III</b> ทั้งที่ต้องดู variability คู่กันเสมอ · สัญญาณชีพในเนื้อเรื่องไม่ได้ใส่มาประดับ เหตุของ late มักซ่อนอยู่ตรงนั้น",
+   "summary": [
+    "แกน: <b>ลาดลง + ต่ำสุดหลังยอด = late = เลือดไปรกไม่พอ</b> แล้วดู variability เพื่อจัดกลุ่ม",
+    "ลำดับบรรยาย: <b>contraction → baseline → variability → accel → decel → category</b>",
+    "Variability: absent เรียบ · minimal ≤ 5 · <b>moderate 6–25</b> · marked &gt; 25 bpm",
+    "เหตุของ late ฝั่งแม่: <b>ความดันตก ช็อก ซีดมาก</b> · ฝั่งมดลูก: tachysystole · ฝั่งรก: preeclampsia, abruption, FGR, เกินกำหนด",
+    "Tachysystole: หยุด oxytocin แล้วจึงให้ <b>terbutaline 0.25 mg SC</b>",
+    "Scalp stimulation ได้ acceleration = <b>ไม่น่าเป็นกรดขณะนั้น</b> · ไม่ได้ ไม่ได้แปลว่าเป็นกรดเสมอ",
+    "กันความดันตกหลัง epidural: <b>ไม่นอนหงายราบ</b> ให้สารน้ำ วัดความดันถี่ช่วงแรก"
+   ],
+   "opinion": "<b>ไฟล์ไม่มีเฉลยและไม่มีรูป</b> ข้อสอบจริงอาจเป็นแถบแบบอื่น เว็บเลือก late deceleration มาฝึก · สำหรับแถบที่บรรยายไว้ <b>ความมั่นใจสูง</b>ว่าเป็น Category II · เรื่อง O<sub>2</sub> แนวทางไทยกับ ACOG ขัดกัน ตอนสอบเขียนว่าให้เมื่อแม่ SpO<sub>2</sub> ต่ำ",
+   "mnemonic": "<b>\"Early ตรงยอด · Late เลยยอด · Variable ดิ่ง\"</b> และ <b>\"หยักยังอยู่ = ยังมีเวลา\"</b>",
+   "variants": [
+    "แก้ความดันเป็น 118/70 แล้ว late หาย variability 10 bpm → <b>คลอดทางช่องคลอดต่อ</b> เฝ้า EFM ต่อเนื่อง",
+    "Late ซ้ำ ปวดท้องตลอดเวลา มดลูกแข็ง เลือดคล้ำออก → <b>placental abruption</b> ให้สารน้ำ จองเลือด คลอดเร็วที่สุด",
+    "Late ทุกครั้งและเส้นเรียบ 30 นาทีหลังแก้ครบ → <b>Category III</b> ผ่าคลอดฉุกเฉินที่ 6 cm",
+    "เปิดหมด ศีรษะ +3 แล้วเป็น Category III → <b>vacuum หรือ forceps extraction</b> เร็วกว่าผ่า"
+   ],
+   "sec": "OSCE",
+   "topic": "efm",
+   "flag": "⚠ ไฟล์จดแค่ \"อ่าน EFM\" ไม่มีรูป เว็บแต่งเคส แถบ EFM และข้อย่อยเรื่องการแก้ไขเอง",
+   "imgAlt": "แถบ external EFM ยาว 20 นาที พิมพ์กำกับความเร็วกระดาษ 1 cm/min · <b>เส้นล่าง (มดลูก)</b>: มีโหนก 8 ลูก ห่างกันราว 2 นาทีครึ่ง กว้างลูกละราว 1 นาที ระหว่างลูกกลับถึงเส้นพื้น · <b>เส้นบน (หัวใจทารก)</b>: ช่วงก่อนเริ่มโหนกแต่ละลูกอยู่ราว 135 ครั้ง/นาที มีรอยหยักขึ้นลง 8–12 ครั้ง/นาที ไม่มีช่วงพุ่งขึ้นเกิน 15 · โหนก 6 ใน 8 ลูกมีเส้นบนโค้งลาดลง เริ่มหลังโหนกเริ่มไปแล้วราว 20 วินาที ใช้เวลาราว 40 วินาทีจึงถึงจุดต่ำสุดที่ 110–115 ซึ่งอยู่ถัดจากยอดโหนกไปราว 30 วินาที แล้วโค้งกลับมาที่ 135 หลังโหนกหมดไปแล้ว · ทั้ง 6 ครั้งหน้าตาเหมือนกัน",
+   "imgNeed": "electronic fetal monitoring strip with recurrent late decelerations and moderate variability, baseline 135 bpm",
+   "parts": [
+    {
+     "subs": [
+      {
+       "gray": "อ่าน EFM",
+       "q": "Describe this fetal heart rate tracing systematically.",
+       "marks": 5,
+       "rubric": "ได้เต็ม = contraction + baseline + variability + acceleration + late deceleration พร้อมเวลาเทียบยอดและสัดส่วน · ได้บางส่วน = ตอบ late deceleration คำเดียว หรือบรรยายครบแต่ไม่ให้ชื่อ · ไม่ได้ = อ่านเป็น early หรือ variable deceleration",
+       "key": "ไม่มีเฉลยในไฟล์ (เฉลยโดย Claude)",
+       "ans": "1. <b>ชนิดและคุณภาพ</b>: external EFM ระยะคลอด ยาว 20 นาที ความเร็วกระดาษ 1 cm/min เส้นต่อเนื่อง อ่านได้<br>2. <b>Uterine contraction</b>: 8 ครั้งใน 20 นาที = 4 ครั้ง/10 นาที นานราว 60 วินาที คลายตัวเต็มที่ <b>ไม่มี tachysystole</b><br>3. <b>Baseline FHR 135 bpm</b> = ปกติ (110–160)<br>4. <b>Variability 8–12 bpm = moderate</b><br>5. <b>Acceleration</b>: ไม่มี<br>6. <b>Deceleration: late decelerations</b> ค่อย ๆ ลง ใช้ราว 40 วินาทีถึงจุดต่ำสุด เหลือ 110–115 bpm (ลึก 20–25) <b>จุดต่ำสุดตามหลังยอด contraction ราว 30 วินาที</b> และกลับถึง baseline หลังมดลูกคลายแล้ว รูปร่างเหมือนกันทุกครั้ง · เกิด 6 จาก 8 ครั้ง = 75% = <b>recurrent</b><br><b>สรุป: recurrent late decelerations with moderate variability</b>",
+       "exp": "แยกชนิดด้วยสองคำถาม · <b>ลงช้าหรือเร็ว</b>: ตั้งแต่เริ่มลงถึงต่ำสุด ≥ 30 วินาที = early หรือ late น้อยกว่านั้น = variable · <b>ต่ำสุดเมื่อไร</b>: ตรงยอด contraction = early เลยยอดไป = late · นับสัดส่วนเสมอ เพราะ <b>≥ 50% ของ contraction ในช่วง 20 นาที</b>จึงเรียก recurrent ซึ่งใช้ตัดสินกลุ่ม · late มักตื้นเพียง 10–30 bpm จึงถูกมองข้ามง่าย ความตื้นไม่ได้แปลว่าไม่อันตราย · ไม่มี acceleration ในระยะคลอดไม่นับเป็นความผิดปกติด้วยตัวเอง (RTCOG OB 63-025)",
+       "points": [
+        "Contraction 4 ครั้ง/10 นาที ไม่มี tachysystole",
+        "Baseline 135 ปกติ",
+        "Moderate variability",
+        "บอกเรื่อง acceleration",
+        "Late deceleration",
+        "เหตุผล: ลงช้า จุดต่ำสุดหลังยอด contraction",
+        "Recurrent (≥ 50%)"
+       ],
+       "kw": [
+        [
+         "หดรัดตัว",
+         "contraction|tachysystole"
+        ],
+        [
+         "เส้นฐาน",
+         "baseline"
+        ],
+        [
+         "แปรปรวนปานกลาง",
+         "moderate|variability"
+        ],
+        [
+         "ไม่มี accel",
+         "accel"
+        ],
+        [
+         "ตามหลังยอด|ช้ากว่ายอด",
+         "late decel"
+        ],
+        [
+         "จุดต่ำสุด|ค่อย ๆ ลง",
+         "gradual|nadir"
+        ],
+        [
+         "75%|6 จาก 8",
+         "recurrent"
+        ]
+       ],
+       "crit": [
+        2,
+        4
+       ],
+       "tags": [
+        "efm"
+       ]
+      },
+      {
+       "gray": "อ่าน EFM",
+       "q": "To which fetal heart rate category does this tracing belong, and what is your reasoning?",
+       "marks": 2,
+       "rubric": "ได้เต็ม = Category II พร้อมเหตุผลเรื่อง variability · ได้บางส่วน = Category II แต่ไม่มีเหตุผล หรือบอกแค่ non-reassuring · ไม่ได้ = Category I หรือ Category III",
+       "key": "ไม่มีเฉลยในไฟล์ (เฉลยโดย Claude)",
+       "ans": "<b>Category II (indeterminate)</b><br>• <b>ไม่ใช่ Category I</b> เพราะมี late decelerations<br>• <b>ไม่ใช่ Category III</b> เพราะ variability ยัง moderate · Category III ต้องมี <b>absent variability</b> ร่วมกับ recurrent late, recurrent variable หรือ bradycardia หรือเป็น sinusoidal<br>• แปลว่า <b>non-reassuring</b>: เลือดไปรกลดลง แต่ตอนนี้ทารกยังไม่น่าเป็นกรด จึงมีเวลาแก้เหตุก่อน",
+       "exp": "Variability ที่ยังดีแปลว่าสมองส่วนคุมหัวใจของทารกยังได้ออกซิเจนพอ เป็น<b>ตัวบอกว่าขณะนั้นไม่น่ามี acidemia</b> ได้น้ำหนักเท่ากับการเห็น acceleration · ระบบสามกลุ่มเปลี่ยนได้ตลอดเวลา แถบเดียวกันอาจกลายเป็น Category I หลังแก้ความดัน หรือเป็น Category III เมื่อ variability หายไป จึงต้อง<b>ประเมินซ้ำ ไม่ใช่ตัดสินครั้งเดียว</b> · เกณฑ์ตรงกันทั้ง RTCOG 2563 และ ACOG CPG 10 (2025)",
+       "points": [
+        "Category II",
+        "ไม่ใช่ III เพราะ variability ยังปกติ",
+        "Non-reassuring"
+       ],
+       "kw": [
+        [
+         "กลุ่ม(ที่)? ?2",
+         "cat(egory)?\\.? ?(II|2)\\b"
+        ],
+        [
+         "variability ยัง",
+         "moderate|absent"
+        ],
+        [
+         "ไม่น่าไว้วางใจ",
+         "non-?reassuring|indeterminate"
+        ]
+       ],
+       "crit": [
+        0
+       ],
+       "tags": [
+        "efm"
+       ]
+      },
+      {
+       "gray": "(เว็บเพิ่ม ไฟล์เขียนแค่ \"อ่าน EFM\")",
+       "q": "What would you do now to correct the cause of this pattern?",
+       "marks": 3,
+       "rubric": "ได้เต็ม = บอกเหตุว่าความดันตก + ตะแคง + IV fluid + vasopressor + ประเมินซ้ำพร้อมเกณฑ์ผ่าคลอด · ได้บางส่วน = ตอบ intrauterine resuscitation กว้าง ๆ โดยไม่แก้ความดัน · ไม่ได้ = ผ่าคลอดทันที หรือเฝ้าดูเฉย ๆ",
+       "key": "ไม่มีเฉลยในไฟล์ (เฉลยโดย Claude)",
+       "ans": "<b>เหตุ: แม่ความดันตกหลัง epidural + นอนหงาย</b> → เลือดไปรกไม่พอ (uteroplacental insufficiency)<br><b>ทำพร้อมกันทันที</b><br>1. “คุณแม่คะ ความดันต่ำลงหลังฉีดยา หมอขอให้<b>นอนตะแคงซ้าย</b>นะคะ หัวใจลูกช้าลงเป็นช่วง ๆ กำลังแก้ให้ค่ะ”<br>2. <b>RLS 500–1,000 mL IV bolus</b><br>3. เรียกวิสัญญี <b>ลดหรือหยุดยา epidural</b> และให้ <b>ephedrine หรือ phenylephrine IV</b> เมื่อความดันไม่ขึ้นเร็ว<br>4. วัด BP ทุก 2–5 นาทีจนคงที่ ดูระดับชาและการหายใจ<br>5. <b>PV</b>: ปากมดลูก station คลำหา cord prolapse และดูเลือดออก<br>6. Continuous EFM แจ้งอาจารย์แพทย์และกุมารแพทย์<br><b>ประเมินซ้ำ</b><br>7. ความดันขึ้นและ late หายไป → <b>คลอดทางช่องคลอดต่อ</b><br>8. ไม่ดีขึ้น → <b>fetal scalp stimulation</b> หาเหตุอื่น · variability หายหรือ bradycardia = Category III → คลอดทางที่เร็วที่สุด ซึ่งที่ 6 cm คือ <b>cesarean section</b><br>O<sub>2</sub>: RTCOG 2563 ยังรวมไว้ ACOG 2025 ไม่ให้เป็นประจำ เธอ SpO<sub>2</sub> 98% จึงไม่จำเป็น",
+       "exp": "Epidural กั้น sympathetic หลอดเลือดขาขยาย เลือดค้างที่ขา ท่านอนหงายให้มดลูก<b>ทับ inferior vena cava</b> ซ้ำ เลือดกลับหัวใจจึงลดสองทาง · หลอดเลือดรกปรับตัวเองไม่ได้ เลือดที่ไปหาลูกจึงลดตามความดันแม่ตรง ๆ <b>แก้แม่ก่อนจึงเท่ากับแก้ลูก</b> · เธอไม่ได้ oxytocin จึงไม่มียาให้หยุด และ contraction ไม่ถี่เกิน จึงไม่ต้องใช้ terbutaline · Terbutaline ยังทำให้ความดันตกลงอีก · การผ่าคลอดทันทีทั้งที่ยังไม่แก้ความดันเพิ่มความเสี่ยงให้แม่โดยไม่จำเป็น",
+       "points": [
+        "เหตุคือแม่ความดันตกหลัง epidural",
+        "นอนตะแคง",
+        "IV fluid bolus",
+        "Ephedrine หรือ phenylephrine",
+        "ตามวิสัญญี ลดยา epidural",
+        "PV หา cord prolapse",
+        "ประเมินซ้ำ และผ่าคลอดเมื่อเป็น Category III"
+       ],
+       "kw": [
+        [
+         "ความดัน(ตก|ต่ำ)",
+         "hypotension"
+        ],
+        [
+         "ตะแคง",
+         "left lateral|lateral"
+        ],
+        [
+         "สารน้ำ|น้ำเกลือ",
+         "\\bRLS|bolus|hydrat"
+        ],
+        [
+         "ยาเพิ่มความดัน",
+         "ephedrine|phenylephrine|vasopressor"
+        ],
+        [
+         "วิสัญญี",
+         "anesth"
+        ],
+        [
+         "ตรวจภายใน",
+         "\\bPV\\b|cord"
+        ],
+        [
+         "ประเมินซ้ำ|ผ่าคลอด",
+         "cesarean|reassess"
+        ]
+       ],
+       "crit": [
+        0,
+        1,
+        2
+       ],
+       "tags": [
+        "efm"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "set": "MDCU67",
+   "ro": "RoX",
+   "file": "OALL",
+   "orig": "3",
+   "page": 8,
+   "title": "Labor record — a 33-year-old woman in her third labor at 16:00",
+   "stem": "A 33-year-old woman, G3P2-0-0-2 at 39 weeks of gestation, is in spontaneous labor with a single fetus in cephalic presentation. Both children were born vaginally, weighing 2,900 and 3,100 g. Her height is 157 cm, her 75-g OGTT was normal, and the estimated fetal weight is 4,100 g. She has had no epidural and no oxytocin.<br><table><tr><th>Time</th><th>Cervix (cm)</th><th>Station</th><th>Contractions</th><th>FHR (/min)</th><th>Note</th></tr><tr><td>06:00</td><td>4</td><td>−2</td><td>every 3 min, 45 s</td><td>138</td><td>membranes intact</td></tr><tr><td>08:00</td><td>6</td><td>−2</td><td>every 3 min, 45 s</td><td>142</td><td></td></tr><tr><td>10:00</td><td>7</td><td>−1</td><td>every 2–3 min, 50 s, strong</td><td>140</td><td>membranes ruptured, clear; LOT</td></tr><tr><td>12:00</td><td>8</td><td>−1</td><td>every 2–3 min, 50 s, strong</td><td>144</td><td>LOT</td></tr><tr><td>14:00</td><td>8</td><td>−1</td><td>every 2–3 min, 55 s, strong</td><td>146</td><td>LOT, caput 1+, molding 1+</td></tr><tr><td>16:00</td><td>8</td><td>−1</td><td>every 2–3 min, 55 s, strong</td><td>150, category I</td><td>LOT, caput 2+, molding 2+, anterior lip swollen</td></tr></table>It is now 16:00. BP is 120/74 mmHg, PR 96/min and BT 37.1 °C. Her bladder is empty and the urine is clear. She has no pain between contractions and no transverse groove on the abdomen. The sacral promontory cannot be reached and the ischial spines are not prominent.",
+   "gray": "3 อ่าน Labor record",
+   "notes": "<b>โจทย์ที่พิมพ์ในไฟล์ (หน้า 8):</b> 3 อ่าน Labor record<br><b>คีย์/บันทึกในไฟล์:</b> ไม่มีเฉลย ไฟล์จดแค่ชื่อสถานี<br><b>ลายมือ/สไลด์ที่แปะ:</b> ไม่มี และไฟล์ไม่ได้แปะ labor record<br><b>ที่ปรับในเว็บ:</b> แต่งผู้คลอดและตารางทั้งใบ เลือกเป็นครรภ์หลังเพื่อฝึกเกณฑ์ที่ต่างจากครรภ์แรก · ไฟล์ไม่เขียนคำถามย่อย เว็บใช้โครงเดียวกับสถานี labor record ปีอื่น คือความผิดปกติ สาเหตุ และการดูแล · คะแนนเว็บแบ่ง 3 / 3 / 4",
+   "interp": "ครรภ์ที่สาม เคยคลอดเองสองครั้ง แต่คราวนี้<b>ค้างที่ 8 cm นาน 4 ชั่วโมงทั้งที่มดลูกบีบแรงพอ</b> ต้องหาความผิดปกติ บอกเหตุ แล้วเลือกทางคลอด จุดที่หลอกคือประวัติคลอดง่ายทำให้ไม่นึกถึง CPD",
+   "trap": "เผลอใช้เส้น <b>1.2 cm/ชม. ของครรภ์แรก</b>กับทุกคน ดู G P ก่อนคิดอัตรา · เห็นคำว่าเปิด 8 cm แล้วรีบบอกว่าใกล้คลอด ทั้งที่ไม่ขยับมา 4 ชั่วโมง · caput บวมทำให้นิ้วแตะเจอเร็ว จึงอาจ<b>อ่าน station ต่ำเกินจริง</b> ให้คลำหน้าท้องเทียบ · ใบที่พิมพ์ช่องหดรัดตัวเต็มทุกแถวมีไว้ให้<b>ตัดเรื่องแรงออก</b> อย่าเขียน 3P แบบท่องมาโดยไม่ชี้ว่าข้อไหนใช้กับเธอ",
+   "summary": [
+    "แกน: <b>G P → คิดอัตรา → ดูแรง → ดู station, molding → 3P → ทางคลอด</b>",
+    "เปิดช้า (Friedman): ครรภ์แรก &lt; 1.2 · <b>ครรภ์หลัง &lt; 1.5 cm/ชม.</b> · ลงช้า &lt; 1 และ &lt; 2 cm/ชม.",
+    "Arrest ระยะที่หนึ่ง (ACOG 2024): ≥ 6 cm + น้ำแตก + <b>แรงพอ 4 ชม. หรือแรงไม่พอ 6 ชม.</b>หลังให้ oxytocin",
+    "แรงพอ = <b>3–5 ครั้ง/10 นาที นาน 40–60 วินาที</b> หรือ ≥ 200 Montevideo units",
+    "สัญญาณมดลูกแตกแล้ว: <b>FHR ตก การหดรัดตัวหาย ศีรษะลอยขึ้น</b> แม่ช็อก → เปิดหน้าท้องทันที",
+    "ระยะที่สองเกินเกณฑ์: เบ่ง <b>&gt; 2 ชม. ในครรภ์หลัง</b> และ &gt; 3 ชม. ในครรภ์แรก",
+    "Molding: 1+ ขอบชิดกัน · <b>2+ เกยแต่ดันแยกได้</b> · 3+ เกยและดันแยกไม่ได้"
+   ],
+   "opinion": "<b>ไฟล์ไม่มีเฉลยและไม่มีใบจริง</b> ตารางเว็บแต่งเอง ของจริงอาจเป็นความผิดปกติแบบอื่น · ความมั่นใจสูงสำหรับใบนี้ เพราะเข้าเกณฑ์ทั้ง Friedman และ ACOG · ตอนสอบ<b>เขียนเวลา ตัวเลข และคำว่าแรงพอ</b>กำกับทุกครั้ง เพราะเป็นเหตุผลที่ทำให้ผ่าแทนการเร่ง",
+   "mnemonic": "<b>\"แรงพอ 4 · แรงไม่พอ 6\"</b> ชั่วโมง · เคยคลอดง่ายไม่ได้แปลว่าคราวนี้ผ่าน <b>ลูกโต = CPD ได้</b>",
+   "variants": [
+    "ใบเดียวกันแต่บีบทุก 5 นาที นาน 30 วินาที ไม่มี molding → <b>oxytocin augmentation</b> ขนาดระวังเพราะครรภ์หลัง",
+    "PV คลำได้สันจมูกและขอบตา ศีรษะค้าง −1 → <b>brow presentation</b> ค้างแบบนี้ผ่าคลอด",
+    "16:00 เจ็บแปลบแล้วการบีบหายไป FHR 70 คลำส่วนเด็กชัดที่หน้าท้อง → <b>uterine rupture</b> ผ่าเปิดหน้าท้องทันที",
+    "เปิด 5 → 10 cm ใน 20 นาทีแล้วคลอด → <b>precipitous labor</b> เฝ้าแผลฉีกช่องคลอดและตกเลือดหลังคลอด"
+   ],
+   "sec": "OSCE",
+   "topic": "case",
+   "flag": "⚠ ไฟล์จดแค่ \"อ่าน Labor record\" เว็บแต่งตารางทั้งใบและคำถามย่อยเอง",
+   "parts": [
+    {
+     "subs": [
+      {
+       "gray": "อ่าน Labor record",
+       "q": "What are the abnormalities of labor in this record?",
+       "marks": 3,
+       "rubric": "ได้เต็ม = arrest of dilatation พร้อมเวลาและบอกว่าแรงพอ + protraction ก่อนหน้า + สัญญาณติดขัด · ได้บางส่วน = บอกว่าคลอดช้าหรือบอกชื่อโดยไม่มีตัวเลข · ไม่ได้ = prolonged second stage หรือ hypotonic contraction",
+       "key": "ไม่มีเฉลยในไฟล์ (เฉลยโดย Claude)",
+       "ans": "1. <b>Arrest of dilatation (secondary arrest) ใน active phase</b>: 12:00–16:00 ค้างที่ <b>8 cm นาน 4 ชั่วโมง</b> ทั้งที่น้ำแตกแล้วและมดลูกบีบแรงพอ<br>• Friedman: ไม่เปิดเพิ่ม ≥ 2 ชั่วโมง = เข้า · ACOG 2024: ≥ 6 cm น้ำแตก แรงพอ ไม่เปิดเพิ่ม ≥ 4 ชั่วโมง = เข้าพอดี<br>2. <b>Protracted active phase dilatation</b> ก่อนหน้านั้น: 08:00–12:00 เปิด 6 → 8 cm = <b>0.5 cm/ชม.</b> ช้ากว่าเกณฑ์ครรภ์หลัง <b>1.5 cm/ชม.</b><br>3. <b>สัญญาณทางคลอดติดขัด</b>: station ค้าง −1 ตั้งแต่ 10:00 (6 ชั่วโมง) · caput และ molding เพิ่มจาก 0 เป็น 2+ · ขอบหน้าปากมดลูกบวม<br>4. <b>Persistent occiput transverse (LOT)</b> ไม่หมุนเลย 6 ชั่วโมง<br>ส่วนที่ปกติ: แรงและความถี่การหดรัดตัว, FHR Category I, น้ำคร่ำใส, V/S แม่ · ยังไม่ถึงระยะที่สอง จึงไม่มี prolonged second stage",
+       "exp": "ทุก 2–3 นาที = <b>4 ครั้งใน 10 นาที</b> นาน 50–55 วินาที คลำแรง ถือว่าพอ จึงใช้เส้น 4 ชั่วโมง ถ้าแรงไม่พอ ACOG ให้รอ ≥ 6 ชั่วโมงหลังให้ oxytocin · คนที่เคยคลอดควรเปิดเร็วกว่าครรภ์แรก เลขเดียวกันนี้จึงผิดปกติมากกว่า · ช่วง 06:00–08:00 เปิด 1 cm/ชม. ก่อน 6 cm ยังไม่นับว่าช้าตาม ACOG · <b>ไม่เรียก arrest of descent</b> เพราะเกณฑ์นั้นใช้เมื่อปากมดลูกเปิดหมด แต่ต้องเขียน station ที่ค้างไว้เป็นหลักฐานประกอบ",
+       "points": [
+        "Arrest of dilatation ที่ 8 cm นาน 4 ชั่วโมง",
+        "Protracted active phase ช่วง 08:00–12:00",
+        "ใช้เกณฑ์ครรภ์หลัง 1.5 cm/ชม.",
+        "Station ค้าง / caput molding เพิ่ม",
+        "Occiput transverse ไม่หมุน"
+       ],
+       "kw": [
+        [
+         "ค้างที่ 8|ไม่เปิดเพิ่ม",
+         "arrest of dilat|secondary arrest|arrest of cervical"
+        ],
+        [
+         "เปิดช้า",
+         "protract"
+        ],
+        [
+         "1\\.5",
+         "1\\.5"
+        ],
+        [
+         "ศีรษะไม่ลง|station ค้าง",
+         "molding|caput|no descent"
+        ],
+        [
+         "ไม่หมุน",
+         "occiput transverse|\\bLOT|\\bOT\\b"
+        ]
+       ],
+       "crit": [
+        0
+       ],
+       "tags": [
+        "case"
+       ]
+      },
+      {
+       "gray": "อ่าน Labor record",
+       "q": "What are the likely causes of these abnormalities in this woman?",
+       "marks": 3,
+       "rubric": "ได้เต็ม = ทารกโต + malposition → CPD และบอกว่าแรงพอไม่ใช่เหตุ · ได้บางส่วน = เขียน 3P ครบแต่ไม่อ้างข้อมูลในใบ · ไม่ได้ = โทษแรงหดรัดตัวไม่พอ หรือบอกว่าเคยคลอดแล้วจึงไม่มี CPD",
+       "key": "ไม่มีเฉลยในไฟล์ (เฉลยโดย Claude)",
+       "ans": "ไล่ตาม <b>3P</b> แล้วอ้างหลักฐานจากใบ<br><b>Passenger (เด่นที่สุด)</b><br>1. <b>ทารกตัวโต EFW 4,100 g</b> หนักกว่าลูกสองคนก่อนราว 1 kg<br>2. <b>Malposition: persistent OT</b> ไม่หมุนเป็น OA ต้องคลำหา <b>asynclitism</b> และศีรษะเงย (brow) ร่วม<br><b>Passage</b><br>3. เชิงกรานคลำได้ปกติ และเคยผ่านได้เพียง 3,100 g → รวมกับข้อ 1–2 เป็น <b>relative cephalopelvic disproportion (CPD)</b> = ข้อสรุป<br><b>Power</b><br>4. แรงพอ จึง<b>ไม่ใช่สาเหตุ</b><br><b>ต้องตรวจตัดออก</b>: ก้อนขวางทาง (myoma ส่วนล่าง ถุงน้ำรังไข่), hydrocephalus, มือหรือแขนลงมาคู่ศีรษะ · กระเพาะปัสสาวะว่างแล้ว",
+       "exp": "การเคยคลอดเองพิสูจน์ว่าเชิงกราน<b>พอสำหรับศีรษะขนาดนั้น</b> ไม่ได้รับประกันขนาดต่อไป · ศีรษะที่อยู่ท่าขวางใช้เส้นผ่านศูนย์กลางกว้างกว่าที่ช่องกลางเชิงกรานรับได้ จึงค้างเหนือ ischial spine · molding 2+ คือกระดูกเกยแต่ยังดันแยกได้ บอกว่าศีรษะถูกบีบอยู่ · ขอบปากมดลูกบวมเป็น<b>ผล</b>ของการถูกหนีบ ไม่ใช่เหตุ · OGTT ปกติ ทารกโตจึงน่าจะเป็นจากพันธุกรรมและลำดับครรภ์ แต่ EFW คลาดเคลื่อนได้ ให้ใช้ร่วมกับการตรวจเสมอ",
+       "points": [
+        "CPD",
+        "ทารกตัวโต",
+        "Malposition OT / asynclitism",
+        "แรงหดรัดตัวพอ ไม่ใช่สาเหตุ",
+        "ก้อนขวางทางหรือ hydrocephalus"
+       ],
+       "kw": [
+        [
+         "ผิดสัดส่วน",
+         "\\bCPD|disproportion"
+        ],
+        [
+         "ตัวโต|4,100",
+         "macrosom|large"
+        ],
+        [
+         "ท่าผิด|ไม่หมุน",
+         "malposition|\\bOT\\b|asynclit"
+        ],
+        [
+         "แรงพอ",
+         "adequate contraction"
+        ],
+        [
+         "ก้อนขวางทาง",
+         "hydroceph|myoma|tumor"
+        ]
+       ],
+       "crit": [
+        0,
+        1
+       ],
+       "tags": [
+        "case"
+       ]
+      },
+      {
+       "gray": "อ่าน Labor record",
+       "q": "How would you manage her now?",
+       "marks": 4,
+       "rubric": "ได้เต็ม = cesarean section พร้อมเหตุผล + ไม่ให้ oxytocin + เฝ้ามดลูกแตก + เตรียมผ่าตัด · ได้บางส่วน = ตอบผ่าคลอดโดยไม่บอกเหตุหรือไม่เตรียมอะไร · ไม่ได้ = ให้ oxytocin แล้วรอ หรือใช้ vacuum ที่ 8 cm",
+       "key": "ไม่มีเฉลยในไฟล์ (เฉลยโดย Claude)",
+       "ans": "<b>คำตอบหลัก: cesarean section</b> เพราะ arrest of dilatation จาก CPD ทั้งที่แรงพอ<br><b>ทำทันที</b><br>1. แจ้งอาจารย์แพทย์ วิสัญญี กุมารแพทย์ ห้องผ่าตัด · <b>ไม่ให้ oxytocin</b><br>2. ประเมินซ้ำครั้งเดียวให้จบ: คลำศีรษะเหนือหัวหน่าว, position, asynclitism, molding, เชิงกราน<br>3. เฝ้า <b>สัญญาณมดลูกจะแตก</b>: ปวดไม่หยุด, Bandl ring, ปัสสาวะเป็นเลือด, FHR เปลี่ยน · continuous EFM นอนตะแคงซ้าย<br>4. “ปากมดลูกไม่เปิดเพิ่มมา 4 ชั่วโมงแล้วค่ะ ลูกคนนี้ตัวใหญ่กว่าพี่ ๆ และศีรษะติดอยู่ รอต่อเสี่ยงมดลูกแตก หมอแนะนำ<b>ผ่าคลอด</b>นะคะ” ขอ<b>ใบยินยอม</b><br><b>เตรียมผ่าตัด</b><br>5. NPO, RLS 1,000 mL IV 120 mL/ชม. เข็มเบอร์ใหญ่, retain Foley catheter<br>6. CBC, <b>จองเลือด PRC 2 ยูนิต</b><br>7. <b>Cefazolin 2 g IV ภายใน 60 นาทีก่อนลงมีด + azithromycin 500 mg IV</b><br><b>ระหว่างและหลังผ่า</b><br>8. ระวังแผลมดลูกฉีกต่อลงล่าง เพราะส่วนล่างยืดบาง<br>9. <b>เตรียมรับตกเลือด</b>: oxytocin หลังทารกคลอด, TXA และ uterotonic ตัวที่สองพร้อมใช้<br>10. ทารกตัวโต: ตรวจการบาดเจ็บและน้ำตาลหลังคลอด",
+       "exp": "แรงพออยู่แล้ว oxytocin จึงเพิ่มได้แค่ความเสี่ยง โดยเฉพาะ<b>ครรภ์หลังที่ทางคลอดติด มดลูกมักบีบสู้จนแตก</b> ต่างจากครรภ์แรกที่มักล้าแล้วบีบเบาลง · ยังเปิดไม่หมด vacuum และ forceps จึงทำไม่ได้ · FHR Category I ให้เวลาเตรียมให้ครบ ไม่ใช่เหตุให้รอ · ครรภ์หลายครั้ง ทารกโต และคลอดนานเป็นเหตุ uterine atony ทั้งสามข้อ จึงเตรียมยาและเลือดไว้ก่อน · ถ้าแรงไม่พอและไม่มีสัญญาณติดขัด ทางเลือกจะเป็น augmentation",
+       "points": [
+        "Cesarean section",
+        "ไม่ให้ oxytocin",
+        "เฝ้าสัญญาณ uterine rupture",
+        "แจ้งทีม ขอใบยินยอม",
+        "NPO IV fluid Foley",
+        "CBC จองเลือด",
+        "Antibiotic ก่อนลงมีด",
+        "เตรียมรับตกเลือดหลังคลอด"
+       ],
+       "kw": [
+        [
+         "ผ่า(ตัด)?คลอด|ผ่าท้องคลอด",
+         "c(a)?esarean|\\bc/?s\\b"
+        ],
+        [
+         "ไม่ให้ oxytocin|ไม่ให้ยาเร่ง",
+         "no oxytocin|avoid oxytocin"
+        ],
+        [
+         "มดลูก(จะ)?แตก",
+         "rupture|bandl"
+        ],
+        [
+         "ใบยินยอม|แจ้งอาจารย์",
+         "consent|notify"
+        ],
+        [
+         "งดน้ำ|สวนปัสสาวะ",
+         "\\bNPO|foley|\\bRLS"
+        ],
+        [
+         "จองเลือด",
+         "\\bCBC|cross|G/M"
+        ],
+        [
+         "ยาปฏิชีวนะ",
+         "cefazolin|antibiotic"
+        ],
+        [
+         "ตกเลือด",
+         "\\bPPH|uterotonic|hemorrhage"
+        ]
+       ],
+       "crit": [
+        0,
+        1
+       ],
+       "tags": [
+        "case"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "set": "MDCU67",
+   "ro": "RoX",
+   "file": "OALL",
+   "orig": "4",
+   "page": 8,
+   "title": "Manikin — a laboring woman asks for pain relief in a community hospital",
+   "stem": "An examiner and a pelvic manikin are in the delivery room of a community hospital. The manikin represents a 22-year-old woman, G1P0 at 39 weeks of gestation, who weighs 54 kg. Her cervix has just become fully dilated, the fetal head is at station +2 in the occiput anterior position, and she is pushing well. She has severe pain in the vagina and perineum, epidural analgesia is not available, and an episiotomy is planned because the perineum is tight. You and your senior have chosen a pudendal nerve block. An intravenous line is running, her bladder is empty, and the fetal heart rate is 142/min. On the table are 1% lidocaine without adrenaline, 10-mL syringes, a 15-cm needle with a needle guide, sterile gloves, antiseptic solution, drapes and toothed forceps. The examiner is observing.",
+   "gray": "4 Pudendal nerve block • บอก contraindication ด้วย",
+   "notes": "<b>โจทย์ที่พิมพ์ในไฟล์ (หน้า 8):</b> 4 Pudendal nerve block • บอก contraindication ด้วย<br><b>คีย์/บันทึกในไฟล์:</b> ไม่มีเฉลย ไฟล์จดชื่อหัตถการกับคำสั่งหนึ่งบรรทัดว่า \"บอก contraindication ด้วย\"<br><b>ลายมือ/สไลด์ที่แปะ:</b> ไม่มี<br><b>ที่ปรับในเว็บ:</b> แต่งผู้คลอด น้ำหนัก ระดับศีรษะ เหตุที่ต้องฉีด และอุปกรณ์ทั้งหมด · ไฟล์ไม่บอกคะแนนและไม่บอกว่าต้องทดสอบยาชา เว็บรวมการทดสอบไว้ท้ายข้อย่อยแรก · คะแนนเว็บแบ่ง 8 / 2",
+   "interp": "ครรภ์แรกเปิดหมด เจ็บฝีเย็บมากและจะตัดฝีเย็บ ไม่มี epidural ให้ใช้ ต้อง<b>ฉีดยาชาสองข้างให้ถูกที่แล้วพิสูจน์ว่าชา</b> และบอก<b>ข้อห้าม</b>ตามที่ไฟล์สั่งเพิ่มไว้หนึ่งบรรทัด",
+   "trap": "ซักข้อห้ามกับผู้คลอดตอนเตรียมแล้ว <b>ยังต้องตอบอาจารย์อีกครั้ง</b>เป็นรายการ เพราะเป็นคะแนนคนละส่วน · มีดและกรรไกรตัดฝีเย็บไม่อยู่ในงานนี้ จบที่พิสูจน์ว่าชา · ผู้คลอดยังร้องตอนท้องแข็งหลังฉีด <b>ไม่ได้แปลว่าฉีดพลาด</b> ให้ดูผลหนีบที่ฝีเย็บ · ขวดบนโต๊ะเป็นแบบไม่ผสม adrenaline ถ้าเป็นแบบผสม <b>เพดานขนาดคนละค่า</b> ต้องอ่านฉลากก่อนคิดเลข",
+   "summary": [
+    "แกน: <b>ถามแพ้ → คลำ spine → ผ่านเอ็น → ดูดทุกครั้ง → สองข้าง → ทดสอบ</b>",
+    "แบ่งยาต่อข้าง: <b>เยื่อบุ 1 · เอ็น 3 · หลังเอ็น 3 · เหนือ spine 3</b> = 10 mL",
+    "คิดเพดาน: <b>น้ำหนัก × 4.5 mg</b> หาร 10 = mL ของ 1% · 54 kg ได้ราว 24 mL รวมทุกตำแหน่ง",
+    "ใช้ได้กับ: ตัดและเย็บฝีเย็บ, outlet forceps หรือ vacuum, <b>ช่วยคลอดท่าก้น</b>",
+    "ไม่พอสำหรับ: เจ็บมดลูกบีบ ล้วงรก <b>เย็บปากมดลูกหรือช่องคลอดส่วนบน</b>",
+    "พิษยาชา: หยุดฉีด เรียกคนช่วย ให้ออกซิเจน คุมชักด้วย benzodiazepine แล้วให้ <b>20% lipid emulsion</b>",
+    "แทรกซ้อนหลังคลอด: ปวดก้นลึก ซีด = <b>hematoma</b> · ไข้ ปวดสะโพกร้าวขาหลายวันต่อมา = ฝีลึก"
+   ],
+   "opinion": "<b>ไฟล์ไม่มีเฉลย</b> มั่นใจสูงเรื่องตำแหน่ง การดูดก่อนฉีด และข้อห้ามสามข้อแรก · ปานกลางเรื่องแบ่งยากี่จุด เพราะแต่ละที่สอนต่างกัน บางที่ฉีดจุดเดียวหลังเอ็น ตอนสอบ<b>พูดให้ได้ว่าผ่านเอ็น ดูดก่อน และไม่เกินเพดาน</b> · เคสเว็บแต่งเอง",
+   "mnemonic": "<b>\"Spine–เอ็น–ดูด–ดัน สองข้าง\"</b> · ห้ามเมื่อ <b>\"แพ้ – เลือด – หนอง – ไม่ยอม\"</b>",
+   "variants": [
+    "กินยา warfarin จากลิ้นหัวใจเทียม INR 2.8 → <b>ไม่ทำ</b> ใช้ยาชาเฉพาะที่ที่ฝีเย็บซึ่งกดห้ามเลือดได้",
+    "ฉีดข้างแรกแล้วบอกว่าลิ้นชา พูดไม่ชัด → <b>หยุดฉีด</b> ให้ออกซิเจน เฝ้า EKG เตรียม lipid emulsion",
+    "หนีบข้างขวายังเจ็บ ข้างซ้ายชา จะตัดฝีเย็บเฉียงขวา → <b>เติมยาเฉพาะข้างขวา</b> ไม่เกิน 4 mL แล้วทดสอบใหม่",
+    "เปิด 5 cm ปวดมดลูกบีบมาก → <b>ไม่ใช่ข้อบ่งชี้</b>ของ block นี้ ให้ opioid หรือส่งต่อทำ epidural"
+   ],
+   "sec": "OSCE",
+   "topic": "proc",
+   "ex": 1,
+   "proc": 1,
+   "flag": "⚠ ไฟล์จดแค่ชื่อหัตถการกับคำสั่งให้บอก contraindication เว็บแต่งเคส อุปกรณ์ และขั้นตอน",
+   "sp": "จากไฟล์: แสดงการทำ pudendal nerve block และบอก contraindication<br>Claude แต่ง: หุ่นเชิงกรานมีศีรษะทารกที่ +2 <b>คลำ ischial spine ได้</b>สองข้าง · บนโต๊ะมี 1% lidocaine ไม่ผสม adrenaline, syringe 10 mL 2 อัน, เข็มยาว 15 cm พร้อมปลอกนำเข็ม, ถุงมือ น้ำยาฆ่าเชื้อ ผ้าปู, toothed forceps, กล่องทิ้งของมีคม<br>ตอบเมื่อถูกถาม: หนัก 54 kg <b>ไม่แพ้ยา</b> เคยเย็บแผลใช้ยาชาได้ · ไม่มีโรคเลือด ไม่กินยาละลายลิ่มเลือด เกล็ดเลือด 230,000 · ไม่มีฝีหรือตกขาวเหม็น · ยินยอมให้ทำ “จะยังเบ่งได้ไหมคะ” → ได้ แค่ฝีเย็บชา<br>ผลที่อาจารย์บอก: ดูดแล้ว<b>ไม่มีเลือด</b>ทั้งสองข้าง · ไม่มีหูอื้อหรือชารอบปาก · หลังฉีด FHR 140/min BP 114/72 mmHg · ที่ 5 นาที หนีบไม่เจ็บสองข้าง anal wink หาย<br>คำถามที่อาจารย์อาจถาม: “ยาเหลือใช้ได้อีกเท่าไร” → 43 mg หรือราว 4 mL ของ 1% · “ข้อห้ามมีอะไร” → แพ้ยาชา เลือดแข็งตัวผิดปกติ ติดเชื้อที่แทง ไม่ยินยอม · “เคยผ่าคลอดทำได้ไหม” → ได้",
+   "parts": [
+    {
+     "subs": [
+      {
+       "gray": "4 Pudendal nerve block",
+       "q": "Demonstrate the pudendal nerve block on this manikin, explaining each step until you are ready for the episiotomy.",
+       "marks": 8,
+       "rubric": "ได้เต็ม = ขนาดยาไม่เกินเพดาน + คลำ ischial spine + ผ่าน sacrospinous ligament + ดูดทุกครั้ง + สองข้าง + ทดสอบก่อนตัด · ได้บางส่วน = ตำแหน่งถูกแต่ลืมดูดหรือทำข้างเดียว · ไม่ได้ = ฉีดเฉพาะผิวฝีเย็บ หรือฉีดโดยไม่คลำจุดอ้างอิง",
+       "key": "ไม่มีเฉลยในไฟล์ (เฉลยโดย Claude)",
+       "ans": "<b>เตรียม</b><br>1. “สวัสดีครับ หมอจะฉีดยาชาผ่านช่องคลอดสองข้าง ให้ช่องคลอดส่วนล่างและฝีเย็บชาครับ ยังรู้สึกท้องแข็งและเบ่งได้ตามปกติ” <b>ขอความยินยอม</b><br>2. ถาม<b>แพ้ยาชา โรคเลือด ยาละลายลิ่มเลือด</b> · ดู V/S, FHR, สายน้ำเกลือ, อุปกรณ์กู้ชีพ และกระเพาะปัสสาวะว่าง<br>3. อ่านฉลากออกเสียง “<b>1% lidocaine เท่ากับ 10 mg/mL</b> ใช้ข้างละ 10 mL รวม <b>200 mg</b> เพดาน 4.5 mg/kg ของคน 54 kg คือ 243 mg ครับ”<br>4. ท่า lithotomy ล้างมือ <b>ถุงมือปราศจากเชื้อ</b> ทาน้ำยาฆ่าเชื้อ ปูผ้า ดูดยาและไล่อากาศ รอจังหวะมดลูกคลาย<br><b>ฉีดข้างซ้ายของผู้คลอด</b><br>5. สอดนิ้วชี้กับนิ้วกลางมือซ้าย คลำ <b>ischial spine</b> ที่ราว 4 นาฬิกา ไล่ตามเอ็น <b>sacrospinous ligament</b> ที่ทอดไปหา sacrum<br>6. มือขวาสอด<b>ปลอกนำเข็ม</b>ไปตามนิ้ว เข็มยังซ่อนอยู่ นิ้วกั้นระหว่างเข็มกับศีรษะทารก วางปลายปลอกชิดเยื่อบุ<b>ใต้ปลาย spine</b><br>7. ดันเข็มผ่านเยื่อบุ <b>ดูดก่อนฉีด</b> ไม่มีเลือด ฉีด 1 mL<br>8. ดันถึงเอ็น ดูด ฉีด 3 mL → <b>ดันทะลุเอ็น</b>จนแรงต้านหายวูบ ดูด ฉีดอีก 3 mL<br>9. ถอยเข็มเข้าปลอก ย้ายไป<b>เหนือปลาย spine</b> ดูด ฉีดที่เหลือ 3 mL<br>10. “ถ้าดูดได้เลือด ผม<b>ไม่ฉีด</b> ถอยแล้วเปลี่ยนตำแหน่งครับ”<br><b>ฉีดอีกข้าง</b><br>11. สลับมือ <b>ทำข้างขวาแบบเดียวกัน</b><br>12. ถามระหว่างฉีด “<b>หูอื้อ ชารอบปาก</b> เวียนหัว ใจสั่นไหมครับ” มีเมื่อไรหยุดทันที<br><b>หลังฉีด</b><br>13. ทิ้งเข็มในกล่องของมีคม <b>ฟัง FHR</b> วัด BP และชีพจร<br>14. รอราว <b>5 นาที</b> แล้วทดสอบ: หนีบเบา ๆ ที่ฝีเย็บและช่องคลอดส่วนล่าง<b>ทีละข้าง</b> ไม่เจ็บ และเขี่ยข้างทวารหนักแล้วหูรูดไม่ขมิบ (anal wink หาย)<br>15. ชาทั้งสองข้างจึงตัดฝีเย็บ · ไม่ชาให้ฉีดเฉพาะที่ที่ฝีเย็บ โดย<b>เหลือยาได้อีกราว 4 mL</b> · บันทึกยา ขนาด เวลา",
+       "exp": "ปลาย ischial spine เป็นจุดที่ใช้ได้เพราะเส้นประสาทอ้อมมาอยู่<b>หลังเอ็นตรงนี้พอดี</b> ก่อนแตกแขนง ยาจุดเดียวจึงได้ทั้งเขต · แบ่งฉีดเป็นหลายชั้นเพราะความลึกของเส้นประสาทแต่ละคนต่างกัน และบางแขนงวิ่งเหนือ spine · หลอดเลือด internal pudendal อยู่ชิดกัน จึง<b>ดูดทุกครั้งที่ปลายเข็มขยับ</b> ไม่ใช่ครั้งเดียว · นับขนาดเป็น mg ตั้งแต่ต้น เพราะถ้าชาไม่พอยังต้องเติมที่ฝีเย็บ ยาสองที่นับรวมกัน · ใช้ 1% ไม่ใช้ 2% เพราะปริมาตรเท่ากันแต่ยาเป็นสองเท่า เกินเพดานทันที · รีบตัดฝีเย็บก่อนทดสอบทำให้เจ็บเท่ากับไม่ได้ฉีด",
+       "points": [
+        "อธิบายและขอความยินยอม",
+        "ถามแพ้ยาชาและเลือดออกง่าย",
+        "1% lidocaine ข้างละ 10 mL ไม่เกิน 4.5 mg/kg",
+        "ปราศจากเชื้อ",
+        "คลำ ischial spine",
+        "ผ่าน sacrospinous ligament",
+        "ปลอกนำเข็มและนิ้วกั้นศีรษะทารก",
+        "ดูดก่อนฉีดทุกครั้ง",
+        "ทำทั้งสองข้าง",
+        "ถามอาการพิษยาชา",
+        "ฟัง FHR และวัด V/S",
+        "รอราว 5 นาที",
+        "ทดสอบว่าชาก่อนตัดฝีเย็บ",
+        "ไม่ชาให้เติมโดยนับขนาดรวม"
+       ],
+       "kw": [
+        [
+         "ยินยอม|อธิบาย",
+         "consent|explain"
+        ],
+        [
+         "แพ้ยาชา|โรคเลือด",
+         "allerg|anticoag"
+        ],
+        [
+         "ข้างละ 10|เพดาน",
+         "lidocaine|xylocaine|4\\.5 ?mg"
+        ],
+        [
+         "ปราศจากเชื้อ|น้ำยาฆ่าเชื้อ",
+         "steril|aseptic|antiseptic"
+        ],
+        [
+         "ปลาย ?spine",
+         "ischial spine"
+        ],
+        [
+         "ทะลุเอ็น",
+         "sacrospinous"
+        ],
+        [
+         "ปลอกนำเข็ม",
+         "needle guide|trumpet"
+        ],
+        [
+         "ดูดก่อนฉีด",
+         "aspirat"
+        ],
+        [
+         "สองข้าง|อีกข้าง",
+         "bilateral|both sides|other side"
+        ],
+        [
+         "หูอื้อ|ชารอบปาก",
+         "tinnitus|perioral|toxicity"
+        ],
+        [
+         "ฟัง ?FHR|เสียงหัวใจ",
+         "\\bFHR|fetal heart"
+        ],
+        [
+         "5 นาที",
+         "5 ?min|wait"
+        ],
+        [
+         "หนีบ|ทดสอบ",
+         "pinch|pin.?prick|anal wink"
+        ],
+        [
+         "ฉีดเฉพาะที่|เหลือยา",
+         "infiltrat|maximum"
+        ]
+       ],
+       "crit": [
+        1,
+        4,
+        5,
+        7,
+        8,
+        12
+       ],
+       "secs": [
+        [
+         "เตรียม",
+         0,
+         25
+        ],
+        [
+         "ฉีดยา",
+         4,
+         50
+        ],
+        [
+         "หลังฉีด",
+         10,
+         25
+        ]
+       ],
+       "tags": [
+        "proc"
+       ]
+      },
+      {
+       "gray": "บอก contraindication ด้วย",
+       "q": "What are the contraindications to this procedure?",
+       "marks": 2,
+       "rubric": "ได้เต็ม = อย่างน้อย 3 ข้อ รวมแพ้ยาชา เลือดแข็งตัวผิดปกติ และติดเชื้อที่ตำแหน่งแทง · ได้บางส่วน = 1–2 ข้อ · ไม่ได้ = ตอบสิ่งที่เป็นข้อบ่งชี้ หรือข้อห้ามของ epidural เช่น ความดันต่ำ",
+       "key": "ไม่มีเฉลยในไฟล์ (เฉลยโดย Claude)",
+       "ans": "<b>ห้ามทำ</b><br>1. <b>แพ้ยาชาเฉพาะที่</b> (lidocaine หรือกลุ่ม amide)<br>2. <b>เลือดแข็งตัวผิดปกติ</b> เกล็ดเลือดต่ำมาก หรือได้ยาละลายลิ่มเลือดขนาดรักษา<br>3. <b>ติดเชื้อตรงทางที่เข็มผ่าน</b> เช่น ฝีในช่องคลอด ฝี ischiorectal<br>4. <b>ผู้คลอดปฏิเสธ</b> หรืออยู่นิ่งไม่ได้จนเข็มเป็นอันตราย<br><b>ไม่ควรเลือก</b><br>5. ต้องให้ทารกออก<b>ทันที</b>จนรอยาออกฤทธิ์ไม่ได้<br>6. ได้ยาชามาใกล้เพดานแล้ว<br>7. คลำ ischial spine ไม่ได้เพราะศีรษะลงมาบัง → ฉีดเฉพาะที่ที่ฝีเย็บแทน<br>“คนนี้ไม่แพ้ยา ไม่มีโรคเลือด ไม่มีการติดเชื้อ <b>ทำได้ครับ</b>”",
+       "exp": "จำจากสองเรื่อง คือ <b>ตัวยา</b> (แพ้ เกินขนาด) กับ<b>ทางที่เข็มผ่าน</b> (เลือดไม่แข็งตัว ติดเชื้อ) · หลอดเลือดข้าง ischial spine อยู่ลึก กดจากภายนอกไม่ได้ เลือดจึงเซาะขึ้นไปหลังเยื่อบุช่องท้องได้โดยไม่เห็น · เข็มที่ผ่านหนองพาเชื้อไปหลังเอ็นเป็นฝีลึก · คนที่บอกว่าแพ้ยาชาให้ถามอาการ <b>ใจสั่นหลังทำฟันมักมาจาก adrenaline</b> ไม่ใช่แพ้จริง · เคยผ่าคลอด ท่าก้น และความดันต่ำไม่ห้าม เพราะยาไม่ได้กั้น sympathetic",
+       "points": [
+        "แพ้ยาชา",
+        "เลือดแข็งตัวผิดปกติ",
+        "ติดเชื้อตรงที่แทง",
+        {
+         "label": "อื่น ๆ อย่างน้อย 1 ข้อ",
+         "any": [
+          "ผู้คลอดปฏิเสธ/ไม่ร่วมมือ",
+          "ต้องคลอดทันที",
+          "คลำ ischial spine ไม่ได้"
+         ],
+         "need": 1
+        }
+       ],
+       "kw": [
+        [
+         "แพ้ยาชา",
+         "allerg|hypersens"
+        ],
+        [
+         "แข็งตัวผิดปกติ|ละลายลิ่มเลือด",
+         "coagulopath|anticoag"
+        ],
+        [
+         "ติดเชื้อ|ฝี",
+         "infect|abscess"
+        ],
+        [
+         [
+          "ปฏิเสธ|ไม่ยินยอม|อยู่นิ่ง",
+          "refus"
+         ],
+         [
+          "รอยา",
+          "immediate|urgent"
+         ],
+         [
+          "คลำ.{0,20}ไม่ได้",
+          "cannot palpate"
+         ]
+        ]
+       ],
+       "crit": [
+        0,
+        1
+       ],
+       "tags": [
+        "proc"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "set": "MDCU67",
+   "ro": "RoX",
+   "file": "OALL",
+   "orig": "5",
+   "page": 8,
+   "title": "Manikin — heavy vaginal bleeding after removal of a cervical polyp",
+   "stem": "An examiner and a pelvic manikin are in the outpatient procedure room. The manikin represents a 46-year-old woman, P2, who came with spotting after intercourse for 3 months. Ten minutes ago a 2.5-cm polyp on a thick stalk was twisted off at the external os, and she has bled heavily since then. Firm pressure and Monsel solution have not stopped the bleeding, which wells up from the cut stalk just inside the os, and no single vessel can be seen to suture. Blood loss is about 350 mL, BP is 100/64 mmHg and PR 112/min. The vaginal walls are intact and her urine pregnancy test is negative. One intravenous line is running, she is in the lithotomy position, and a nurse is helping you. On the table are a bivalve speculum, sterile gloves, lubricating gel, antiseptic solution, cotton balls, packing forceps, two rolls of vaselined gauze, scissors, a Foley catheter with a urine bag, sanitary pads and a jar of 10% formalin. The examiner is observing.",
+   "gray": "5 Vaginal packing • ผู้ป่วยทำ polypectomy แล้ว vaginal bleeding มาก • บอกการ manage หลังจากทำ",
+   "notes": "<b>โจทย์ที่พิมพ์ในไฟล์ (หน้า 8):</b> 5 Vaginal packing • ผู้ป่วยทำ polypectomy แล้ว vaginal bleeding มาก • บอกการ manage หลังจากทำ<br><b>คีย์/บันทึกในไฟล์:</b> ไม่มีเฉลย ไฟล์จดชื่อหัตถการกับสองบรรทัด คือ \"ผู้ป่วยทำ polypectomy แล้ว vaginal bleeding มาก\" และ \"บอกการ manage หลังจากทำ\"<br><b>ลายมือ/สไลด์ที่แปะ:</b> ไม่มี<br><b>ที่ปรับในเว็บ:</b> แต่งอายุ อาการนำ ขนาดติ่ง ปริมาณเลือด สัญญาณชีพ และอุปกรณ์ · เติมว่ากดและทา Monsel solution แล้วไม่หยุด เพื่อให้ packing เป็นขั้นที่เหมาะจริง · ขั้นตอนเขียนตาม CTA ของ MDCU · คะแนนเว็บแบ่ง 6 / 4",
+   "interp": "หญิง 46 ปี เลือดออกมากหลังบิดติ่งเนื้อที่ปากมดลูก กดและทายาแล้วไม่หยุด ต้อง<b>อัดก๊อซให้ถึงขั้วติ่ง</b> แล้วตอบ<b>แผนดูแลต่อ</b> ซึ่งไฟล์เขียนเป็นคำสั่งแยกไว้อีกบรรทัด",
+   "trap": "สถานี packing ปีอื่นเริ่มจากก้อนมะเร็ง แต่ข้อนี้เป็น<b>ติ่งเนื้อที่เอาออกไปแล้ว</b> อย่าท่องแผนฉายแสงมาตอบ · แผ่นรองแห้งไม่ได้แปลว่าเลือดหยุด ปวดบีบท้องน้อยกับยอดมดลูกที่โตขึ้นบอกว่า<b>เลือดขังในโพรงมดลูก</b> · เห็นเส้นเลือดชัดเมื่อไร เย็บหรือจี้ดีกว่าอัด",
+   "summary": [
+    "แกน: <b>เปิดเส้น → Foley → เห็นขั้ว → ม้วนยาวแน่นจากใน → เหลือปลาย → เฝ้า → เอาออก 12–24 ชม.</b>",
+    "บันไดห้ามเลือดหลังตัดติ่ง: <b>กด → Monsel หรือ silver nitrate → จี้/เย็บขั้ว → pack → embolization</b>",
+    "ห้าม pack เมื่อ<b>ผนังช่องคลอดฉีกทะลุ</b> · เลือดหลังคลอดจากมดลูกไม่หดใช้ uterotonic ก่อน",
+    "เรียกแพทย์: เลือดชุ่มผ่านก๊อซ, <b>BP &lt; 90/60, PR &gt; 120</b>, ไข้ ≥ 38 °C, ปัสสาวะน้อย",
+    "ติ่งคอมดลูก: แดง นุ่ม ก้านบาง เลือดออกหลังร่วมเพศ · <b>myoma ยื่น: แข็ง ก้านหนา ปวดบีบ ประจำเดือนมาก</b>",
+    "กันไว้ก่อนตัด: ดูความหนาก้าน <b>ผูกหรือหนีบขั้วก่อน</b>ถ้าหนา และตัดในห้องผ่าตัดเมื่อสงสัย myoma"
+   ],
+   "opinion": "<b>ไฟล์ไม่มีเฉลย</b> ความมั่นใจสูงเรื่องขั้นตอน packing เพราะตรงกับ CTA ของ MDCU · เวลาเอาออกแต่ละที่เขียน 12–24 หรือไม่เกิน 48 ชั่วโมง ตอนสอบตอบ <b>12–24 ชั่วโมง</b> · ยาปฏิชีวนะหลักฐานยังน้อย แต่ควรพูดเพราะเป็นแบบที่สอน · V/S เว็บแต่งให้เข้ากับคำว่าเลือดออกมาก",
+   "mnemonic": "<b>\"เส้น–ฉี่–เห็นขั้ว–อัด–หาง–เฝ้า\"</b> · หลังทำ <b>\"นอน น้ำ เลือด ยา ดึง ผล\"</b>",
+   "variants": [
+    "หลัง pack 4 ชั่วโมง แผ่นรองแห้ง แต่ปวดบีบ ยอดมดลูกโตขึ้น ชีพจร 124 → <b>เลือดขังในโพรงมดลูก</b> เปิดก๊อซและเข้าห้องผ่าตัด",
+    "ผลชิ้นเนื้อเป็น leiomyoma → <b>submucous myoma</b> นัด TVS หรือ hysteroscopy ตัดขั้วที่เหลือ",
+    "ติ่งก้านบาง ตัดแล้วซึม 5 mL ชีพจร 78 → <b>กดหรือทา Monsel solution</b> พอ ไม่ต้อง pack",
+    "ตัดติ่งขณะตั้งครรภ์ 14 สัปดาห์แล้วเลือดออกมาก → <b>กดและเย็บขั้ว</b> ปรึกษาสูติแพทย์ เลี่ยงสิ่งที่เข้าคอมดลูก"
+   ],
+   "sec": "OSCE",
+   "topic": "proc",
+   "ex": 1,
+   "proc": 1,
+   "flag": "⚠ ไฟล์จดแค่ชื่อหัตถการกับสถานการณ์หลัง polypectomy เว็บแต่งเคส สัญญาณชีพ และแผนการดูแล",
+   "sp": "จากไฟล์: ผู้ป่วยทำ polypectomy แล้วเลือดออกทางช่องคลอดมาก · ให้ทำ vaginal packing และบอกการดูแลหลังทำ<br>Claude แต่ง: อุปกรณ์ = bivalve speculum เจล ถุงมือปราศจากเชื้อ น้ำยาฆ่าเชื้อ สำลี packing forceps <b>vaselined gauze 2 ม้วน</b> กรรไกร Foley 16 Fr พร้อมถุง แผ่นรอง ขวด 10% formalin ที่มีติ่งเนื้อวางรอ<br>ตอบเมื่อถูกถาม: ไม่แพ้ยา ไม่แพ้ iodine ไม่มีโรคเลือด ไม่กินยาละลายลิ่มเลือด ไม่เคยมีลิ่มเลือดอุดตัน · ประจำเดือนมามากขึ้นใน 1 ปี ไม่ได้ตั้งครรภ์ · ยินยอมให้ทำ<br>ผลที่อาจารย์บอก: ผนังช่องคลอดไม่ฉีก <b>เลือดเอ่อจากขั้วที่ปากมดลูก</b> ไม่เห็นเส้นเลือด · ปัสสาวะใส 120 mL · ใช้ 1 ม้วนครึ่ง ต่อปม 1 ปม · ครบ 10 นาทีไม่มีเลือดซึม ยอดมดลูกไม่โต BP 108/70 mmHg PR 98/min · Hb 10.8 g/dL<br>คำถามที่อาจารย์อาจถาม: “ให้กลับบ้านได้ไหม” → ไม่ได้ เสียเลือดมากและชีพจรยังเร็ว · “เอาออกเมื่อไร ใครเอาออก” → 12–24 ชั่วโมง แพทย์เป็นคนเอาออก · “ถ้าดึงแล้วออกอีก” → อัดใหม่ แล้วจี้หรือเย็บขั้วในห้องผ่าตัด · ผู้ป่วยถาม “เป็นมะเร็งไหมคะ” → ส่วนใหญ่ไม่ใช่ แต่ต้องรอผลชิ้นเนื้อ",
+   "parts": [
+    {
+     "subs": [
+      {
+       "gray": "5 Vaginal packing • ผู้ป่วยทำ polypectomy แล้ว vaginal bleeding มาก",
+       "q": "Demonstrate vaginal packing on this manikin, describing each step aloud.",
+       "marks": 6,
+       "rubric": "ได้เต็ม = ขอคนช่วยและเปิดเส้น + Foley ก่อน + เห็นจุดเลือดออก + ก๊อซม้วนยาวแน่นเป็นชั้นจากในออกนอก + เหลือปลาย + เฝ้าดูว่าเลือดหยุด · ได้บางส่วน = อัดแน่นแต่ลืม Foley หรือไม่นับ · ไม่ได้ = อัดเฉพาะปากช่องคลอด หรือยัดสำลีหลายก้อน",
+       "key": "ไม่มีเฉลยในไฟล์ (เฉลยโดย Claude)",
+       "ans": "<b>ก่อนทำ</b><br>1. “เลือดยังออกจากขั้วติ่งเนื้อค่ะ หมอจะ<b>ใส่ผ้าก๊อซยาวกดไว้ในช่องคลอด</b> จะแน่นและหน่วง ต้องคาสายปัสสาวะด้วย ตกลงนะคะ” <b>ขอความยินยอม</b><br>2. บอกพยาบาล “เปิดเส้นเบอร์ใหญ่<b>เส้นที่สอง</b> เจาะ CBC, coagulogram, จองเลือด วัด V/S ทุก 5 นาทีค่ะ”<br>3. ถาม<b>แพ้ยา แพ้ iodine ยาละลายลิ่มเลือด</b> โรคเลือด · ยืนยันว่า<b>ผนังช่องคลอดไม่ฉีกทะลุ</b><br>4. ล้างมือ ถุงมือปราศจากเชื้อ ทำความสะอาด ปูผ้า <b>ใส่ Foley catheter คาไว้</b> เห็นปัสสาวะก่อนเป่าบอลลูน<br><b>ระหว่างทำ</b><br>5. ใส่ <b>speculum</b> ที่หล่อลื่นแล้ว กางจนเห็นปากมดลูก ล็อก<br>6. เช็ดลิ่มเลือดและทาน้ำยาฆ่าเชื้อ ดูจุดที่ออกอีกครั้ง เอาสำลีออกครบ<br>7. ใช้ packing forceps จับปลาย <b>vaselined gauze ม้วนยาว</b> วางชั้นแรก<b>กดแนบขั้วติ่งที่ปากมดลูก</b> แล้วเติม posterior, anterior และ lateral fornix ให้เต็ม<br>8. <b>พับทบเป็นชั้น แน่นเท่ากัน</b>จากในออกนอก ไม่เหลือช่องว่าง<br>9. <b>ถอย speculum ทีละน้อย</b>พร้อมอัดตามจนถึงเหนือปากช่องคลอด<br>10. หมดม้วนให้<b>ผูกปมต่อ</b>และนับออกเสียง<br>11. ตัดส่วนเกิน <b>เหลือปลายให้เห็น</b><br><b>หลังใส่</b><br>12. เฝ้า 5–10 นาที <b>ไม่มีเลือดซึมผ่าน</b> ปัสสาวะไหลดี คลำหน้าท้อง<b>ยอดมดลูกไม่โตขึ้น</b><br>13. เช็ดทำความสะอาด ใส่แผ่นรอง เอาขาลงช้า ๆ วัด V/S ซ้ำ<br>14. บันทึกจำนวนม้วน เวลาใส่ เวลาที่ต้องเอาออก · ติ่งเนื้อใส่ <b>10% formalin ส่งพยาธิวิทยา</b>",
+       "exp": "ติ่งที่มีก้านหนามักมี<b>หลอดเลือดแดงเลี้ยงกลางก้าน</b> เมื่อบิดขาด ปลายหดเข้าไปในคอมดลูก จึงเห็นเลือดเอ่อแต่ไม่เห็นเส้นให้เย็บ · ก๊อซชั้นแรกต้องแนบขั้วพอดี ถ้าอัดเฉพาะช่องคลอดส่วนนอก เลือดจะขังข้างในแล้วดูเหมือนหยุด · เลือดที่ขั้วอยู่ในคอมดลูกยังไหล<b>ย้อนขึ้นโพรงมดลูก</b>ได้ จึงคลำยอดมดลูกและถามเรื่องปวดบีบ · Foley ใส่ก่อนเพราะก๊อซแน่นกดท่อปัสสาวะ · ผนังช่องคลอดฉีกทะลุเป็นข้อห้ามเพราะก๊อซอาจเข้าช่องท้อง",
+       "points": [
+        "อธิบายและขอความยินยอม",
+        "ขอคนช่วย เปิดเส้นเพิ่ม เจาะเลือด จองเลือด",
+        "ถามแพ้ยา ยาละลายลิ่มเลือด ดูข้อห้าม",
+        "ถุงมือปราศจากเชื้อ",
+        "ใส่ Foley catheter คาไว้",
+        "Speculum เห็นปากมดลูกและจุดเลือดออก",
+        "เช็ดลิ่มเลือดก่อน",
+        "Vaselined gauze ม้วนยาว ไม่ใช่หลายชิ้น",
+        "ชั้นแรกกดที่ขั้วติ่ง/เติม fornix",
+        "แน่นเป็นชั้นจากในออกนอก",
+        "ถอย speculum พร้อมอัด",
+        "ผูกต่อ นับ และเหลือปลาย",
+        "เฝ้าดูว่าเลือดหยุด",
+        "V/S ซ้ำ และดูยอดมดลูก",
+        "บันทึกจำนวนและเวลา ส่งชิ้นเนื้อ"
+       ],
+       "kw": [
+        [
+         "ยินยอม|ตกลง",
+         "consent|explain"
+        ],
+        [
+         "จองเลือด|เส้นที่สอง",
+         "\\bCBC|cross.?match|second (iv|line)"
+        ],
+        [
+         "แพ้ยา|ไม่ฉีก",
+         "allerg|contraindic|anticoag"
+        ],
+        [
+         "ปราศจากเชื้อ",
+         "steril|aseptic"
+        ],
+        [
+         "สายปัสสาวะ|สายสวน",
+         "foley"
+        ],
+        [
+         "เห็นปากมดลูก",
+         "speculum"
+        ],
+        [
+         "เช็ดลิ่มเลือด|เช็ดเลือด",
+         "clean|swab|clot"
+        ],
+        [
+         "ม้วนยาว",
+         "vaselin|roll"
+        ],
+        [
+         "กดแนบขั้ว|กดตรงแผล",
+         "fornix"
+        ],
+        [
+         "เป็นชั้น|แน่น",
+         "layer|tight|firm"
+        ],
+        [
+         "ถอย speculum",
+         "withdraw"
+        ],
+        [
+         "นับ|เหลือปลาย",
+         "count|tail|\\bknot"
+        ],
+        [
+         "เลือดซึม|เฝ้า",
+         "observe|no bleeding"
+        ],
+        [
+         "V/S ซ้ำ|ยอดมดลูก",
+         "vital|fundus"
+        ],
+        [
+         "บันทึก|พยาธิ",
+         "record|patholog|formalin"
+        ]
+       ],
+       "crit": [
+        1,
+        4,
+        5,
+        8,
+        9,
+        12
+       ],
+       "secs": [
+        [
+         "ก่อนทำ",
+         0,
+         35
+        ],
+        [
+         "ใส่ก๊อซ",
+         5,
+         45
+        ],
+        [
+         "หลังใส่",
+         12,
+         20
+        ]
+       ],
+       "tags": [
+        "proc"
+       ]
+      },
+      {
+       "gray": "บอกการ manage หลังจากทำ",
+       "q": "How would you manage the patient after the packing?",
+       "marks": 4,
+       "rubric": "ได้เต็ม = admit เฝ้า V/S และเลือดซึม + สารน้ำ CBC ซ้ำ จองเลือด + แพทย์เอาออกใน 12–24 ชั่วโมง + แผนเมื่อเลือดไม่หยุด + ฟังผลชิ้นเนื้อ · ได้บางส่วน = บอกแค่เวลาเอาออกกับยาแก้ปวด · ไม่ได้ = ให้กลับบ้านและดึงก๊อซออกเอง",
+       "key": "ไม่มีเฉลยในไฟล์ (เฉลยโดย Claude)",
+       "ans": "<b>1. Admit เฝ้าใกล้ชิด</b> (เสียเลือด 350 mL ชีพจร 112)<br>• Bed rest, <b>NPO ไว้ก่อน</b>เผื่อเข้าห้องผ่าตัด<br>• <b>V/S ทุก 15 นาที × 4 → 30 นาที × 2 → ทุก 1 ชม.</b> ดูแผ่นรอง ยอดมดลูก และปัสสาวะ ≥ 0.5 mL/kg/ชม.<br><b>2. สารน้ำและเลือด</b><br>• <b>RLS 1,000 mL IV load</b> ราว 500 mL แล้วปรับตาม V/S ต่อ 120 mL/ชม.<br>• CBC ตอนนี้และ<b>ซ้ำใน 6 ชม.</b>, PT/INR · G/M PRC 2 U ให้เมื่อ <b>Hb &lt; 7</b> หรือยังเลือดออก/ไม่คงที่<br><b>3. ยา</b><br>• <b>Tranexamic acid 1 g IV ช้าใน 10 นาที</b> แล้ว q 8 h จนเลือดหยุด (ไม่มีประวัติลิ่มเลือดอุดตัน)<br>• Paracetamol 500 mg 1 tab PO q 6 h prn เมื่อกินได้ · เลี่ยง NSAIDs และ aspirin<br>• <b>ยาปฏิชีวนะป้องกัน</b>ตามที่ MDCU สอน เลือกตัวยาหลังถามแพ้ยา<br><b>4. เอาก๊อซออกใน 12–24 ชม. โดยแพทย์</b><br>• ให้ยาแก้ปวดก่อน ดึงช้า ๆ <b>นับครบตามที่บันทึก</b> มีก๊อซใหม่และ speculum พร้อม ดูซ้ำว่าไม่ออก แล้วจึงถอด Foley<br><b>5. เลือดไม่หยุดหรือออกซ้ำ</b><br>• ตามอาจารย์ เข้าห้องผ่าตัด: <b>จี้หรือเย็บขั้วติ่งภายใต้ hysteroscopy</b>, Foley balloon กดในคอมดลูก · ไม่หยุดทำ uterine artery embolization ทางเลือกสุดท้ายคือ hysterectomy<br><b>6. หาสาเหตุและแนะนำ</b><br>• <b>ฟังผลชิ้นเนื้อ</b>: endocervical polyp, submucous myoma ที่ยื่นออกมา หรือมะเร็ง<br>• <b>TVS และพิจารณา endometrial biopsy</b> เพราะอายุเกิน 45 ปี · Pap smear/HPV ถ้าเกินกำหนด<br>• “ห้ามดึงผ้าเอง กดเรียกเมื่อเลือดชุ่มแผ่น หน้ามืด ไข้ ปวดบีบท้องน้อย หลังกลับบ้าน<b>งดเพศสัมพันธ์และสวนล้าง 2 สัปดาห์</b> แล้วมาฟังผลนะคะ”",
+       "exp": "Packing ซื้อเวลา ไม่ได้ปิดหลอดเลือด แผนจึงต้องตอบสามเรื่อง คือ <b>เลือดยังออกไหม จะเอาออกเมื่อไร และจะทำอะไรถ้าออกอีก</b> · ชีพจร 112 กับเลือด 350 mL ต้อง admit ไม่ใช่เฝ้าสั้น ๆ แล้วกลับบ้าน · ค่า Hb แรกยังไม่ตกเพราะเลือดที่เหลือเข้มข้นเท่าเดิม จึงต้องเจาะซ้ำ · ก๊อซค้างนานเสี่ยง toxic shock และแผลกดทับ · ติ่งที่เลือดออกมากผิดปกติให้นึกถึง <b>submucous myoma ที่มีก้าน</b>ซึ่งต้นขั้วอยู่ในโพรงมดลูก การรักษาต่อจึงต่างกัน",
+       "points": [
+        "Admit เฝ้า V/S และเลือดซึม",
+        "สารน้ำ CBC ซ้ำ จองเลือด",
+        "Tranexamic acid",
+        "ยาแก้ปวดและยาปฏิชีวนะ",
+        "แพทย์เอาก๊อซออกใน 12–24 ชั่วโมง นับครบ",
+        "แผนเมื่อไม่หยุด: เย็บ/จี้ขั้ว balloon embolization",
+        "ส่งและฟังผลชิ้นเนื้อ",
+        "หาสาเหตุในโพรงมดลูก",
+        "คำแนะนำอาการที่ต้องเรียก/กลับมา"
+       ],
+       "kw": [
+        [
+         "นอนโรงพยาบาล|เฝ้า",
+         "admit|observe"
+        ],
+        [
+         "สารน้ำ|จองเลือด",
+         "\\bCBC|\\bRLS|PRC|G/M"
+        ],
+        [
+         "ยาห้ามเลือด",
+         "tranexamic|\\bTXA"
+        ],
+        [
+         "ยาแก้ปวด|ยาปฏิชีวนะ",
+         "paracetamol|antibiotic"
+        ],
+        [
+         "เอาก๊อซออก|เอาออก",
+         "(remove|off).{0,25}(12|24)"
+        ],
+        [
+         "เข้าห้องผ่าตัด|เย็บขั้ว|จี้",
+         "hysteroscop|emboli|balloon|sutur"
+        ],
+        [
+         "ผลชิ้นเนื้อ|พยาธิ",
+         "patholog|biopsy result"
+        ],
+        [
+         "โพรงมดลูก",
+         "\\bTVS|endometrial|ultrasound"
+        ],
+        [
+         "กดเรียก|หน้ามืด",
+         "warning|return"
+        ]
+       ],
+       "crit": [
+        0,
+        4,
+        5,
+        6
+       ],
+       "tags": [
+        "proc"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "set": "MDCU67",
+   "ro": "RoX",
+   "file": "OALL",
+   "orig": "6",
+   "page": 8,
+   "title": "Manikin — a 33-year-old woman attending a well-woman clinic",
+   "stem": "An examiner and a pelvic manikin are in the outpatient room. The manikin represents a 33-year-old married woman, P1 by vaginal delivery, who attends a well-woman clinic for a pelvic examination and a Pap smear. Her last Pap smear, 3 years ago, was normal. Her last menstrual period began 12 days ago, she uses condoms, and she has no symptoms, known disease or drug allergy. She has emptied her bladder, she is in the lithotomy position, and a female nurse is present. On the table are bivalve speculums of three sizes, clean gloves, normal saline, lubricating gel, gauze, a wooden spatula, an endocervical brush, a labeled vial of liquid-based cytology solution and a cytology request form. The examiner is observing.",
+   "gray": "6 PV & PAP",
+   "notes": "<b>โจทย์ที่พิมพ์ในไฟล์ (หน้า 8):</b> 6 PV & PAP<br><b>คีย์/บันทึกในไฟล์:</b> ไม่มีเฉลย ไฟล์จดแค่ชื่อสถานี \"PV &amp; PAP\"<br><b>ลายมือ/สไลด์ที่แปะ:</b> ไม่มี<br><b>ที่ปรับในเว็บ:</b> แต่งผู้รับการตรวจ ประวัติคัดกรอง และอุปกรณ์ทั้งหมด · ไฟล์ไม่บอกว่าหุ่นมีรอยโรคหรือไม่ เว็บให้เป็นหุ่นปกติเพื่อฝึกลำดับให้ครบ · ขั้นตอนเขียนตาม CTA ของ MDCU ใช้ชุด liquid-based cytology · แยกเป็นสองข้อย่อย คะแนนเว็บแบ่ง 6 / 4",
+   "interp": "หญิง 33 ปีไม่มีอาการ มาตรวจประจำ สถานีวัด<b>ลำดับ ภายนอก → speculum → Pap smear → PV</b> ให้ครบใน 4 นาที พร้อมพูดทุกขั้นและ<b>รายงานผลกับนัดฟังผล</b> ไม่มีรอยโรคให้พบ คะแนนจึงอยู่ที่ความครบ",
+   "trap": "ทำเงียบ ๆ บนหุ่นแล้วอาจารย์<b>ไม่รู้ว่าตรวจอะไร</b> ให้พูดสิ่งที่เห็นและคลำทุกขั้น · หุ่นบางตัวใส่รอยโรคไว้ <b>เห็นก้อนเมื่อไรเปลี่ยนเป็นตัดชิ้นเนื้อ</b> ไม่ฝืนทำ Pap ให้จบ · ถุงน้ำสีเหลืองนวลเล็ก ๆ ที่ปากมดลูกเป็น Nabothian cyst ไม่ต้องรักษา",
+   "summary": [
+    "แกน: <b>ขอ → ดูนอก → ส่อง → ป้าย 360 → แปรงครึ่งรอบ → คลำ → รายงาน → นัด</b>",
+    "เลื่อนเก็บเซลล์เมื่อ<b>มีประจำเดือนมากหรือติดเชื้อชัด</b> · ก่อนตรวจ 48 ชั่วโมงงดสวนล้าง เหน็บยา ร่วมเพศ",
+    "รอบคัดกรอง RTCOG 2564: <b>cytology ทุก 2 ปี หรือ HPV ทุก 5 ปี</b>",
+    "ASC-US อายุ ≥ 25: <b>reflex HPV</b> บวก → colposcopy ลบ → ตรวจอีก 3 ปี · LSIL ≥ 25 → colposcopy",
+    "HSIL หรือ ASC-H: <b>colposcopy + ECC</b> ไม่ใช่ทำ Pap ซ้ำ",
+    "ผลคลำปกติ: มดลูกยาวราว 7–8 cm <b>ผิวเรียบ เคลื่อนได้ ไม่เจ็บ</b> · ตึงแน่นติดไปด้านหลังและเจ็บ cul-de-sac นึกถึง endometriosis",
+    "ผิวขรุขระโตแข็ง = <b>myoma</b> · โตสม่ำเสมอ นุ่ม ประจำเดือนขาด = ตรวจการตั้งครรภ์ก่อนเสมอ"
+   ],
+   "opinion": "<b>ไฟล์ไม่มีเฉลย</b> ความมั่นใจสูงเรื่องลำดับและวิธีเก็บเซลล์ เพราะตรงกับ CTA ของ MDCU · ไม่แน่ใจว่าหุ่นจริงมีรอยโรคหรือไม่ เพราะปีเดียวกันโรเตอื่นมีก้อนซ่อนอยู่ ตอนสอบ<b>พูดผลของปากมดลูกก่อนหยิบ spatula</b> แล้วเลือกทางต่อ",
+   "mnemonic": "<b>\"นอก–ส่อง–ป้าย–แปรง–คลำ–บอก–นัด\"</b> · ไม้ 360 องศา แปรงครึ่งรอบ <b>เก็บก่อนคลำ</b>",
+   "variants": [
+    "เปิด speculum แล้วพบก้อน 2 cm เลือดออกเมื่อแตะ → <b>cervical punch biopsy</b> แล้วทำ PV ร่วมกับ PR",
+    "ผลกลับมาว่า unsatisfactory เพราะเลือดบัง → <b>นัดเก็บใหม่</b> ไม่แปลว่าปกติหรือผิดปกติ",
+    "โยกปากมดลูกเจ็บมาก ไข้ 38.6 °C ตกขาวเป็นหนอง → <b>PID</b> เก็บตรวจเชื้อ เริ่มยาปฏิชีวนะ เลื่อน Pap smear",
+    "อายุ 58 ปี หลังหมดระดู คลำปีกมดลูกซ้ายได้ 4 cm → <b>ส่ง TVS และ CA-125</b> ไม่รอปีหน้า"
+   ],
+   "sec": "OSCE",
+   "topic": "proc",
+   "ex": 1,
+   "proc": 1,
+   "flag": "⚠ ไฟล์จดแค่ชื่อสถานี \"PV &amp; PAP\" เว็บแต่งเคส และให้หุ่นเป็นปกติ",
+   "sp": "จากไฟล์: สถานีชื่อ PV &amp; PAP ไม่มีรายละเอียดอื่น<br>Claude แต่ง: หุ่นเชิงกรานปกติ · บนโต๊ะมี bivalve speculum 3 ขนาด ถุงมือสะอาด น้ำเกลือ เจล ก๊อซ <b>wooden spatula, endocervical brush</b> ขวด liquid-based cytology ที่ติดชื่อแล้ว ใบส่งตรวจ<br>ตอบเมื่อถูกถาม: หญิง 33 ปี LMP 12 วันก่อน ประจำเดือนปกติ · ไม่มีเลือดออกหลังร่วมเพศ ตกขาวปกติ · <b>ไม่ได้สวนล้าง เหน็บยา หรือร่วมเพศใน 48 ชั่วโมง</b> · ไม่แพ้ยา · คลอดเอง 1 คน ใช้ถุงยาง · อนุญาตให้ตรวจ<br>ผลที่อาจารย์บอก: ภายนอกปกติ ขาหนีบไม่โต Bartholin คลำไม่ได้ เบ่งไม่หย่อน · ปากมดลูกสีชมพู เรียบ รูเปิดเป็นแนวขวาง มี Nabothian cyst 3 mm ที่ 10 นาฬิกา · มดลูกคว่ำหน้า ขนาดปกติ เคลื่อนไหวดี โยกไม่เจ็บ · ปีกมดลูกไม่มีก้อน<br>คำถามที่อาจารย์หรือผู้ป่วยอาจถาม: “ทำไมไม่ใช้เจล” → ปนตัวอย่าง อ่านเซลล์ยาก · “ตุ่มเหลืองคืออะไร” → ต่อมเมือกอุดตัน ไม่ใช่โรค · “ฉีดวัคซีน HPV แล้วยังต้องตรวจไหมคะ” → ต้องตรวจ เพราะวัคซีนไม่ครอบคลุมทุกสายพันธุ์ · “ต้องมาทุกปีไหม” → ผลปกติมาอีก 2 ปี หรือ 5 ปีถ้าใช้ HPV test",
+   "parts": [
+    {
+     "subs": [
+      {
+       "gray": "6 PV & PAP",
+       "q": "Demonstrate the external and speculum examinations and collect the Pap smear, explaining each step aloud.",
+       "marks": 6,
+       "rubric": "ได้เต็ม = ขออนุญาต + ภายนอก + speculum ถูกวิธีจนเห็นปากมดลูก + spatula 360 องศา + brush + ติดฉลาก · ได้บางส่วน = เก็บเซลล์ครบแต่ข้ามภายนอก ใช้เจล หรือไม่ตรวจฉลาก · ไม่ได้ = เก็บเซลล์โดยไม่เห็นปากมดลูก หรือไม่ขออนุญาต",
+       "key": "ไม่มีเฉลยในไฟล์ (เฉลยโดย Claude)",
+       "ans": "<b>ก่อนตรวจ</b><br>1. “สวัสดีค่ะ หมอขอทราบชื่อกับวันเกิดนะคะ วันนี้จะตรวจภายในและเก็บเซลล์ปากมดลูก จะตึง ๆ ไม่ควรเจ็บ เจ็บบอกได้ หมอหยุดทันที <b>อนุญาตให้ตรวจนะคะ</b>” มีพยาบาลหญิงอยู่ด้วย<br>2. ถามสั้น ๆ: ประจำเดือนครั้งสุดท้าย เลือดออกหลังร่วมเพศ ตกขาว และ <b>48 ชั่วโมงที่ผ่านมาสวนล้าง เหน็บยา หรือร่วมเพศไหม</b><br>3. คลุมผ้า จัดไฟ ถอดแหวนนาฬิกา ล้างมือ <b>สวมถุงมือสะอาด</b><br><b>ตรวจภายนอก</b><br>4. “หมอจะแตะที่ต้นขาก่อนนะคะ” ดู mons pubis, labia, perineum, รอบทวารหนัก <b>คลำต่อมน้ำเหลืองขาหนีบ</b><br>5. แหวก labia minora ดู clitoris, urethra, introitus คลำ <b>Bartholin gland</b> ที่ 4 และ 8 นาฬิกา ให้เบ่งดูผนังหย่อน<br><b>Speculum</b><br>6. เลือกขนาดกลาง ลองกลไกกาง–ล็อก หล่อลื่นด้วย<b>น้ำเกลือ ไม่ใช้เจล</b><br>7. ให้หายใจออกและเบ่งลงก้นเบา ๆ สอด<b>เอียง 45 องศา กดไปทางผนังหลัง</b> ครึ่งทางหมุนเป็นแนวขวาง ดันจนสุดแล้วกาง เห็นปากมดลูกทั้งหมดจึงล็อก<br>8. รายงาน “ผนังช่องคลอดสีชมพู ตกขาวเล็กน้อยไม่มีกลิ่น <b>ปากมดลูกเรียบ ไม่มีก้อนหรือแผล</b>”<br><b>เก็บเซลล์</b><br>9. มูกมากให้ซับเบา ๆ ด้วยก๊อซ ไม่ถู<br>10. <b>Spatula</b> ปลายยาวเข้า os หมุนแนบ <b>squamocolumnar junction ครบ 360 องศา</b> แกว่งในขวดราว 10 ครั้ง<br>11. <b>Endocervical brush</b> สอดจนเหลือขนแปรงแถวล่าง หมุนทางเดียว <b>¼–½ รอบ</b> แกว่งในขวด 10 ครั้ง<br>12. ปิดฝาแน่น <b>ตรวจชื่อ HN บนขวดกับใบส่ง</b> เขียนอายุ LMP วิธีคุมกำเนิด ผลครั้งก่อน<br><b>ถอด speculum</b><br>13. คลายล็อก ถอยพ้นปากมดลูกก่อนแล้วค่อยหุบ หมุนเอียงออก ดูผนังช่องคลอดหน้าและหลังระหว่างถอย",
+       "exp": "มะเร็งปากมดลูกเริ่มที่ <b>transformation zone</b> การหมุนให้ครบรอบจึงสำคัญกว่าการขูดแรง · brush เก็บเซลล์ในคลองซึ่ง spatula เข้าไม่ถึง ทำทีหลังเพราะ<b>เลือดออกง่าย</b> เลือดที่บังเซลล์ทำให้ผลอ่านไม่ได้ · เจลมากเกินปนในขวดลดจำนวนเซลล์ที่อ่านได้ น้ำเกลือจึงปลอดภัยกว่า · กดไปทางผนังหลังเพราะผนังหน้ามี urethra ซึ่งเจ็บง่าย · ดูปากมดลูกก่อนเก็บเซลล์เสมอ เพราะ<b>เห็นก้อนต้องเปลี่ยนเป็น biopsy</b> · LMP วันที่ 12 เหมาะ เพราะไม่มีเลือดประจำเดือนปน",
+       "points": [
+        "แนะนำตัว ขออนุญาต มีผู้ช่วยหญิง",
+        "ถาม LMP การสวนล้าง เหน็บยา",
+        "ล้างมือ สวมถุงมือ คลุมผ้า",
+        "ตรวจอวัยวะเพศภายนอกและขาหนีบ",
+        "Bartholin gland และ urethra",
+        "หล่อลื่นด้วยน้ำเกลือ ไม่ใช้เจล",
+        "สอด speculum เอียงแล้วหมุน จนเห็นปากมดลูก",
+        "รายงานผนังช่องคลอดและปากมดลูก",
+        "Spatula รอบ squamocolumnar junction 360 องศา",
+        "Endocervical brush หมุน ¼–½ รอบ",
+        "แกว่งเซลล์ในขวด",
+        "ตรวจชื่อ HN และใบส่ง",
+        "ถอด speculum พ้นปากมดลูกก่อนหุบ"
+       ],
+       "kw": [
+        [
+         "อนุญาต|ยินยอม",
+         "consent|permission|chaperone"
+        ],
+        [
+         "สวนล้าง|เหน็บยา",
+         "douch|\\bLMP"
+        ],
+        [
+         "ถุงมือ|คลุมผ้า",
+         "glove|drape"
+        ],
+        [
+         "ภายนอก|ขาหนีบ",
+         "external|inguinal"
+        ],
+        [
+         "ต่อมบาร์โธลิน",
+         "bartholin|urethra"
+        ],
+        [
+         "น้ำเกลือ|ไม่ใช้เจล",
+         "saline|no gel"
+        ],
+        [
+         "เอียง|หมุนเป็นแนวขวาง",
+         "speculum|oblique"
+        ],
+        [
+         "ปากมดลูกเรียบ|รายงาน",
+         "cervix|report"
+        ],
+        [
+         "360|ครบรอบ",
+         "spatula|squamocolumnar|transformation"
+        ],
+        [
+         "แปรง",
+         "brush"
+        ],
+        [
+         "แกว่ง",
+         "rinse|swirl|vial"
+        ],
+        [
+         "ชื่อ HN|ฉลาก",
+         "label|request"
+        ],
+        [
+         "คลายล็อก|ค่อยหุบ",
+         "withdraw|remove"
+        ]
+       ],
+       "crit": [
+        0,
+        6,
+        8,
+        9,
+        11
+       ],
+       "secs": [
+        [
+         "ก่อนตรวจ",
+         0,
+         20
+        ],
+        [
+         "ภายนอกและ speculum",
+         3,
+         40
+        ],
+        [
+         "เก็บเซลล์",
+         8,
+         40
+        ]
+       ],
+       "tags": [
+        "proc"
+       ]
+      },
+      {
+       "gray": "6 PV & PAP",
+       "q": "Complete the pelvic examination with your hands, then report your findings and close the visit.",
+       "marks": 4,
+       "rubric": "ได้เต็ม = คลำปากมดลูก มดลูก ปีกมดลูกสองข้าง และ cul-de-sac + รายงานผล + นัดฟังผลและบอกรอบครั้งหน้า · ได้บางส่วน = ตรวจครบแต่ไม่รายงานหรือไม่นัด · ไม่ได้ = สอดนิ้วโดยไม่ใช้มือที่หน้าท้อง หรือบอกว่าผล Pap ปกติทันที",
+       "key": "ไม่มีเฉลยในไฟล์ (เฉลยโดย Claude)",
+       "ans": "<b>Bimanual examination (PV)</b><br>1. ใส่เจลที่นิ้ว “หมอจะใช้นิ้วตรวจต่อ และกดหน้าท้องเบา ๆ นะคะ” สอดนิ้วชี้กับนิ้วกลาง อีกมือวางเหนือหัวหน่าว<br>2. <b>ช่องคลอดและปากมดลูก</b>: ก้อน ความแข็ง โยกปากมดลูกดู <b>cervical motion tenderness</b><br>3. <b>มดลูก</b>: ดันปากมดลูกขึ้น กดหน้าท้องลงหา บอก<b>ขนาด ทิศ ผิว การเคลื่อนไหว กดเจ็บ</b><br>4. <b>ปีกมดลูกทั้งสองข้าง</b>: เลื่อนนิ้วไป lateral fornix มือบนกดจากข้างสะดือลงมาหากัน หาก้อนและกดเจ็บ<br>5. <b>Cul-de-sac</b>: โป่ง ปุ่มแข็ง เจ็บ<br>6. บอกว่าจะทำ <b>rectovaginal examination</b> เมื่อสงสัยก้อน endometriosis หรือมะเร็ง ในรายนี้ไม่จำเป็น<br>7. ถอนนิ้ว ดูเลือดหรือตกขาวที่ถุงมือ<br><b>จบการตรวจ</b><br>8. เช็ดทำความสะอาด เอาขาลงพร้อมกัน <b>ให้แต่งตัวก่อนคุย</b> ทิ้งถุงมือ ล้างมือ<br>9. <b>รายงาน</b>: “ภายนอกปกติ ปากมดลูกเรียบ โยกไม่เจ็บ มดลูกคว่ำหน้า ขนาดปกติ เคลื่อนไหวดี ปีกมดลูกไม่มีก้อน cul-de-sac ไม่เจ็บ เก็บ Pap smear แล้วค่ะ”<br>10. บอกผู้รับการตรวจ: “ตรวจด้วยมือปกติค่ะ ส่วนเซลล์ต้องรอผล <b>นัดฟังผล 2–4 สัปดาห์</b> ผลปกติแล้วตรวจครั้งต่อไป<b>อีก 2 ปี หรืออีก 5 ปีถ้าใช้ HPV test</b>”<br>11. “วันนี้อาจมีเลือดจาง ๆ 1–2 วัน ถ้าเลือดออกมาก ปวดท้อง มีไข้ หรือ<b>เลือดออกหลังร่วมเพศ</b> ให้มาก่อนนัดนะคะ” ถามข้อสงสัยแล้วบันทึก",
+       "exp": "PV ต้องทำ<b>หลังเก็บเซลล์</b> เพราะเจลและการคลำรบกวนตัวอย่าง · มือที่หน้าท้องเป็นมือที่หาอวัยวะ ส่วนนิ้วในช่องคลอดเป็นตัวดันขึ้นมาให้เจอ จึงต้องกดลึกพอแต่ช้า · รังไข่วัยเจริญพันธุ์คลำได้บ้างขนาดราวเม็ดอัลมอนด์ แต่<b>คลำได้หลังหมดระดูต้องตรวจต่อ</b> · โยกปากมดลูกเจ็บบอกการอักเสบของเยื่อบุช่องท้องในอุ้งเชิงกราน · คุยหลังแต่งตัวทำให้จำคำแนะนำได้และรักษาความเป็นส่วนตัว · รอบตรวจใช้ RTCOG 2564 ส่วน ACOG ให้ cytology ทุก 3 ปี หรือ HPV ทุก 5 ปีในวัย 30–65 ปี จึง<b>ไม่ตรงกัน</b>",
+       "points": [
+        "ใช้สองมือ มือหน้าท้องช่วย",
+        "ปากมดลูก: ก้อนและโยกเจ็บ",
+        "มดลูก: ขนาด ทิศ การเคลื่อนไหว กดเจ็บ",
+        "ปีกมดลูกทั้งสองข้าง",
+        "Cul-de-sac",
+        "ให้แต่งตัว ล้างมือ",
+        "รายงานสิ่งที่ตรวจพบ",
+        "นัดฟังผล Pap smear",
+        "รอบคัดกรองครั้งต่อไป",
+        "อาการที่ต้องมาก่อนนัด"
+       ],
+       "kw": [
+        [
+         "หน้าท้อง",
+         "bimanual"
+        ],
+        [
+         "โยกปากมดลูก|โยกไม่เจ็บ",
+         "motion tenderness|cervi"
+        ],
+        [
+         "ขนาด",
+         "uter(us|ine).{0,20}(size|position)"
+        ],
+        [
+         "ปีกมดลูก",
+         "adnexa"
+        ],
+        [
+         "ถุงหลังมดลูก",
+         "cul.?de.?sac"
+        ],
+        [
+         "แต่งตัว|ล้างมือ",
+         "dress"
+        ],
+        [
+         "รายงาน",
+         "report|normal"
+        ],
+        [
+         "ฟังผล",
+         "result|follow"
+        ],
+        [
+         "อีก 2 ปี|อีก 5 ปี",
+         "interval|every"
+        ],
+        [
+         "เลือดออก(มาก|หลัง)",
+         "postcoital|bleeding"
+        ]
+       ],
+       "crit": [
+        0,
+        2,
+        3,
+        6
+       ],
+       "secs": [
+        [
+         "Bimanual",
+         0,
+         60
+        ],
+        [
+         "จบการตรวจ",
+         5,
+         40
+        ]
+       ],
+       "tags": [
+        "proc"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "short": {
+  "MDCU67|RoX|1": "A 36-year-old woman, G3P1-1-0-1, is at 32 weeks of gestation by early ultrasound.<br><table><tr><th>Item</th><th>Record</th></tr><tr><td>Body</td><td>158 cm, 54 kg before pregnancy</td></tr><tr><td>Medical</td><td>Seizures since age 12; sodium valproate until 10 weeks, then levetiracetam. BP 148/94 and 150/92 before pregnancy, untreated</td></tr><tr><td>Past births</td><td>2020: spontaneous labor, 30 weeks, 1,300 g, died on day 4. 2023: forceps, 39 weeks, 3,300 g, anal sphincter torn and repaired</td></tr><tr><td>Blood (10 weeks)</td><td>Hb 11.4 g/dL, MCV 74 fL, Hb typing EA; husband MCV 65 fL, HbA<sub>2</sub> 5.8%. VDRL 1:16, TPHA reactive, no treatment recorded; HBsAg, HIV negative</td></tr><tr><td>Blood (28 weeks)</td><td>Hb 9.4 g/dL, ferritin 9 ng/mL; 75-g OGTT 84/148/126 mg/dL</td></tr><tr><td>Ultrasound</td><td>12 weeks: two fetuses, one placenta, thin membrane meeting it at a right angle. 22 weeks: normal anatomy, cervix 19 mm. 32 weeks: twin A breech, 1,850 g; twin B cephalic, 1,300 g (3rd percentile); deepest pockets 5 and 4 cm; normal cord Doppler</td></tr></table><table><tr><th>GA</th><th>Weight (kg)</th><th>BP</th><th>Urine protein</th><th>Fundus (cm)</th></tr><tr><td>10</td><td>55</td><td>146/92</td><td>negative</td><td>–</td></tr><tr><td>28</td><td>65</td><td>142/90</td><td>negative</td><td>32</td></tr><tr><td>32 (today)</td><td>67</td><td>168/112, then 166/110 after 15 min</td><td>3+</td><td>37</td></tr></table>She feels well. Platelets, creatinine and AST are normal.",
+  "MDCU67|RoX|2": "A 28-year-old G1P0 at 39 weeks, 6 cm, had an epidural 20 min ago. BP fell from 122/76 to 84/48. Her EFM strip is described.",
+  "MDCU67|RoX|3": "A 33-year-old woman, G3P2-0-0-2 at 39 weeks of gestation, is in spontaneous labor with a single fetus in cephalic presentation. Both children were born vaginally, weighing 2,900 and 3,100 g. Her height is 157 cm, her 75-g OGTT was normal, and the estimated fetal weight is 4,100 g. She has had no epidural and no oxytocin.<br><table><tr><th>Time</th><th>Cervix (cm)</th><th>Station</th><th>Contractions</th><th>FHR (/min)</th><th>Note</th></tr><tr><td>06:00</td><td>4</td><td>−2</td><td>every 3 min, 45 s</td><td>138</td><td>membranes intact</td></tr><tr><td>08:00</td><td>6</td><td>−2</td><td>every 3 min, 45 s</td><td>142</td><td></td></tr><tr><td>10:00</td><td>7</td><td>−1</td><td>every 2–3 min, 50 s, strong</td><td>140</td><td>membranes ruptured, clear; LOT</td></tr><tr><td>12:00</td><td>8</td><td>−1</td><td>every 2–3 min, 50 s, strong</td><td>144</td><td>LOT</td></tr><tr><td>14:00</td><td>8</td><td>−1</td><td>every 2–3 min, 55 s, strong</td><td>146</td><td>LOT, caput 1+, molding 1+</td></tr><tr><td>16:00</td><td>8</td><td>−1</td><td>every 2–3 min, 55 s, strong</td><td>150, category I</td><td>LOT, caput 2+, molding 2+, anterior lip swollen</td></tr></table>It is now 16:00. BP is 120/74 mmHg, PR 96/min and BT 37.1 °C. Her bladder is empty and the urine is clear. She has no pain between contractions and no transverse groove on the abdomen. The sacral promontory cannot be reached and the ischial spines are not prominent.",
+  "MDCU67|RoX|4": "A 22-year-old G1P0 at 39 weeks, 54 kg, fully dilated at station +2, needs a pudendal nerve block before episiotomy.",
+  "MDCU67|RoX|5": "A 46-year-old P2 bleeds heavily after polypectomy at the external os. Pressure failed. Blood loss 350 mL, BP 100/64, PR 112.",
+  "MDCU67|RoX|6": "A 33-year-old P1 without symptoms attends for a pelvic examination and Pap smear. Her last Pap smear 3 years ago was normal."
+ },
+ "long": [
+  "MDCU67|RoX|1",
+  "MDCU67|RoX|3"
+ ]
+}
