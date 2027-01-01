@@ -16,8 +16,11 @@ add("topics.js",TOP);add("tags.js",TAG);
 const S=new Set();fs.readdirSync(D).filter(f=>/^data_b\d+\.js$/.test(f)).forEach(f=>{const QB=[];vm.runInNewContext(fs.readFileSync(D+f,"utf8"),{QB,console});QB.forEach(q=>S.add(q.set+"|"+(q.ro||"")+"|"+q.orig));});
 let G=[];const DD=P+"dups/";if(fs.existsSync(DD))fs.readdirSync(DD).sort().forEach(f=>{if(done.has(f.split("_")[0]))G.push(...rd(DD+f));});if(fs.existsSync(P+"dups_extra.json"))G.push(...rd(P+"dups_extra.json"));
 G=G.map(g=>[...new Set((Array.isArray(g)?g:[g]).map(k=>MAP[k]||k))]);const bad=new Set();G=G.map(g=>g.filter(k=>S.has(k)||(bad.add(k),0)));if(bad.size)console.log("⚠ ไม่รู้จัก key",[...bad].slice(0,20).join(" · "));
-const W={};new Function("W",fs.readFileSync(D+"dups.js","utf8"))(W);let g0=W.DUP.map(g=>g.filter(k=>!mine(k))).filter(g=>g.length>1);
-G.forEach(g=>{if(g.length<2)return;const h=g0.filter(x=>x.some(k=>g.includes(k)));g0=g0.filter(x=>!h.includes(x));g0.push([...new Set([].concat(...h,g))]);});
+// กลุ่มเดิม (ก่อนลงปี 73–65) อยู่ใน dups_base.json · ข้อใหม่เข้ากลุ่มเดิมเมื่อคู่ของมันอยู่ในกลุ่มเดียว · คร่อมหลายกลุ่ม = แยกเป็นกลุ่มของตัวเอง (เว็บรองรับข้อเดียวอยู่หลายกลุ่ม) ไม่รวมกลุ่มต่อ ๆ กันจนคนละเรื่อง
+const BASE=rd(P+"dups_base.json"),g0=BASE.map(g=>[...g]),own=[];
+G.forEach(g=>{if(g.length<2)return;const old=g.filter(k=>!mine(k)),nw=g.filter(mine),h=old.length?BASE.map((x,i)=>[x,i]).filter(([x])=>old.every(k=>x.includes(k))):[];
+  if(h.length)h.forEach(([,i])=>nw.forEach(k=>{if(!g0[i].includes(k))g0[i].push(k);}));else own.push(g);});
+own.forEach(g=>{if(!g0.some(x=>g.every(k=>x.includes(k))))g0.push(g);});
 const ds=fs.readFileSync(D+"dups.js","utf8");fs.writeFileSync(D+"dups.js",ds.slice(0,ds.indexOf("W.DUP="))+"W.DUP=[\n"+g0.map(g=>JSON.stringify(g)).join(",\n")+"\n];\n");
 const inG=new Set(g0.flat());fs.writeFileSync("/tmp/nodup6573.json",JSON.stringify(Object.values(MAP).filter(k=>!inG.has(k))));
 console.log("รวม",Object.values(Y).flat().length,"ข้อ · กลุ่มข้อคล้าย",g0.length,"· ใหญ่สุด",Math.max(...g0.map(g=>g.length)),"· ไม่มีคู่",JSON.parse(fs.readFileSync("/tmp/nodup6573.json")).length);
