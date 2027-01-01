@@ -233,4 +233,14 @@ Gyne SI เทียบแล้ว: ยาคุมฉุกเฉินให�
 | CDC NISVS 2011 | – | 78D Sexual assault 3 "คนรู้จัก 7–8 ใน 10" → คนรู้จักราว 47% · คู่/อดีตคู่ราว 45% = 2 |
 | PMC5710996 | 78B 44 ติดเชื้อเป็นเหตุ 5–10% ของ FGR = 1 | – |
 - ค้นแล้วไม่พบตัวเลขในแหล่ง (ยังไม่นับ): 78D Preterm 1 late preterm ราว 70% ของคลอดก่อนกำหนด
-- ลำดับถัดไปที่ควรเปิด: 78C Labor 3 (oxytocin สูงสุด 20–40 mU/min) · 78B 59 (endometrioma >4–5 cm) · 78C First half 4 (MVA/misoprostol เหลือเนื้อเยื่อ 5–15%) · 78C Labor 1 (ท่าก้น 3–5 นาที) · 78D Cervical 3 (HPV 10–20%) · 78D Menopause 2 · 78D Infertility 2 (IUI 10–15% · ท้องเอง 2–5%) · 78D Puberty 3 (progestin challenge 20%) · 78B 43 · 78B 46 · 78C Postterm 1 (stillbirth 2–3 เท่า) · 79B ANC 5 · 79B Ovarian neoplasm 1–2
+- ลำดับถัดไปที่ควรเปิด: 78B 59 (endometrioma >4–5 cm) · 78C First half 4 (persistent trophoblast หลัง salpingostomy 5–15%) · 78C Labor 1 (ท่าก้น 3–5 นาที) · 78D Infertility 2 (IUI 10–15% · ท้องเอง 2–5%) · 78B 43 · 78B 46 · 79B ANC 5 · 79B Ovarian neoplasm 1–2
+
+## รอบ 12 (1 ม.ค. 2027 บ่าย) เปิดแหล่งเพิ่ม 7 จุด (ตรง 5 · แก้ 1 · เปลี่ยนเป็นกลไก 1) · เหลือราว 217 จุด + ที่เขียนเป็นคำ 8 จุด
+| แหล่งที่เปิด (WebSearch) | จุดที่ตรง | จุดที่แก้ |
+|---|---|---|
+| AAFP 2022 p177 (สูงสุด 32 / 40) · PMC4864341 (20–40) | 78C Labor 3 oxytocin สูงสุด 20–40 mU/min = 1 | – |
+| PMC1117555 (0.87 ที่ 40 · 1.55 ที่ 42 · 2.13 ที่ 43) · PMC6605635 (3.18 ที่ 42) | 78C Postterm 1 stillbirth 1 ต่อ 1,000 → 2–3 เท่า = 2 | – |
+| PMC3970295 · PMC11591690 | 78D Menopause 2 สลายกระดูก 2–3 สัปดาห์ · สร้าง 3–4 เดือน = 2 | – |
+| CDC STI 2021 WSW (13–30%) · PubMed 10977974 (19% ในคนไม่เคยมีเพศสัมพันธ์กับชาย) | – | 78D Cervical screening 3 HPV 10–20 → 13–30% = 1 |
+- เปลี่ยนเป็นกลไก: 78D Puberty 3 progestin challenge "ราว 20%" (ค้นแล้วไม่พบตัวเลขในแหล่ง)
+- ยังไม่ได้เปิด: 78C First half 4 คือเนื้อรกค้างหลัง salpingostomy 5–15% (ไม่ใช่หลังแท้ง) ให้ค้น persistent trophoblast
