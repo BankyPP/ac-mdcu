@@ -20,7 +20,6 @@
 - ✅ Morning MEQ OB-GYN: config `mornCase:true` · โค้ด `mornCPick` ใน site/osce.js · AC 1 : R02 2 · เรื่องซ้ำจับคู่ใน `data_obgyn/morn_meq_map.js` · เคส R02 ข้อ 10–31 (21 เคส ข้อ 11 รวมกับ 28) จาก `parts/r02/morn_*.py` → `python3 parts/r02/morn_build.py` · ทดสอบ `window.__os.mornSim(99)` = 63 วันไม่ซ้ำ (ลงข้อสอบเก่า MEQ เพิ่ม = เข้าชุดเอง ถ้าเป็นเคสเดียวกับ R02 ให้เติม acmap)
 - ลำดับที่ผู้ใช้สั่ง 1 ม.ค. 13:18: ทุกอย่างที่ไม่ใช่ Unit ก่อน (MCQ 73→65 → OSCE 69→66 → R01) แล้วค่อย Unit R02
 - ✅ MCQ ครบปี 73–65 ขึ้นเว็บแล้ว 986 ข้อ (1 ม.ค. 2027 20:00) · ต้นฉบับ `kit78/src_ob6573/*.py` → `parts/ob6573/*.json` → `node parts/asm_ob6573.js <ชุด…>` · กติกา `kit78/src_ob6573/BRIEF.md` แผน `PLAN.md` · กลุ่มข้อคล้ายเดิมล็อกไว้ใน `parts/ob6573/dups_base.json` ห้ามรวมกลุ่มต่อกันเป็นลูกโซ่
-- ✅ OSCE 69 A–C, 68 B, C ขึ้นเว็บแล้ว 59 สถานี (19:57)
-- ⏳ กำลังเขียน: OSCE 68X, 67, 66 (`kit78/src_ob66os/BRIEF.md`, `PLAN.md` → `node parts/asm_ob66os.js <ชุด…>` · ไม่รู้โร: 66X, 67X, 67Y, 68X)
+- ✅ OSCE ครบปี 69–66 ขึ้นเว็บแล้ว 155 สถานี (1 ม.ค. 2027 20:16) · แก้ตัวเลข previa + เคยผ่าคลอดทั้งเว็บเป็นแบบ ACOG (เคย 1/2/3 ครั้ง = 11/40/61%) (`kit78/src_ob66os/BRIEF.md`, `PLAN.md` → `node parts/asm_ob66os.js <ชุด…>` · ไม่รู้โร: 66X, 67X, 67Y, 68X)
 - ⏳ R01 · Unit R02 (หัวข้อละเคส 5 ตัวเลือก ลงท้าย -50/-00 · เว็บยังต้องรองรับหลายหัวข้อในแท็บ MEQ ของ OB-GYN)
 - รูปใน R05/R01/OALL บางรูปมีชื่อผู้ป่วยบนจอ ultrasound → ต้องครอปออกและเปิดดูทุกรูป
