@@ -256,7 +256,7 @@ const MQ_RN=k=>k==="hyset"?(mqS().v.hyt||"High-yield · ทำโจทย์ร
 const MQ_SAD={grand:"สุ่มจากข้อสอบเก่า MEQ ทั้งคลังทีละข้อ ไม่สนปีหรือหัวข้อ",service:"เลือกปีและ rotation · เลือกเรื่อง medical (Tag) และแบบข้อ (Imaging, Spot Diagnosis …) ได้ · ข้อย่อยขึ้นพร้อมกัน พิมพ์ตอบแล้วดูเฉลยแบบ checklist + คะแนน",
   staff:"ทวนข้อ MEQ ที่ทำแล้วแต่ยังมีข้อย่อยที่ไม่ได้เต็ม",unit:"ทำ MEQ ตามหัวข้อ — เลือกตามเรื่อง medical หรือตามแบบข้อ หรือทั้งสองอย่าง"};   /* วอร์ดที่ MEQ เป็นข้อสั้นทั้งหมด (Subspe Sx) */
 /* Unit round แบบเลือกตอบของแท็บ MEQ / OSCE (ผู้ใช้สั่ง 27 ธ.ค. 2026: เลิก Unit round แบบเดิมในวอร์ดที่มีบทแบบนี้ เพราะ Service round เลือกหัวข้อได้อยู่แล้ว) — หน้าเดียวกับ Unit round MCQ (rUnit ใน app.js) */
-const UX_D=T=>`โจทย์ใหม่แบบเลือกตอบ (MCQ) ชุดเดียวกันทั้ง MEQ และ OSCE · เรียงตามไฟล์หรือสุ่ม · กรองแท็ก MEQ / OSCE แบบข้อ และ Tag ได้`;
+const UX_D=T=>uxSolo(T)?`โจทย์ใหม่แบบเลือกตอบ (MCQ) จากไฟล์ดำ MEQ แยกหัวข้อละ 1 เคส · เรียงตามไฟล์หรือสุ่ม · กรองตาม Tag ได้`:`โจทย์ใหม่แบบเลือกตอบ (MCQ) ชุดเดียวกันทั้ง MEQ และ OSCE · เรียงตามไฟล์หรือสุ่ม · กรองแท็ก MEQ / OSCE แบบข้อ และ Tag ได้`;
 function mqRounds(type){if(!mqRounds._ux&&uxOn(type)){mqRounds._ux=1;try{return mqRounds(type).map(r=>r.k==="unit"?Object.assign({},r,{d:UX_D(type)}):r.k==="staff"?Object.assign({},r,{d:r.d+" · รวมข้อ Unit round ที่ยังถูกติดกันไม่ถึง 2 ครั้ง หรือติด ⚑ / 📌"}):r.k==="advisor"?Object.assign({},r,{d:r.d+" · รวมข้อ Unit round ที่ทำแล้ว"}):r.k==="morning"&&type==="OSCE"?Object.assign({},r,{d:"วันละ 3 สถานี สุ่มจากข้อสอบเก่า OSCE (สถานีที่เคยทำแล้วมาก่อน) · ไม่ซ้ำตลอดทั้งวอร์ด · ชุดใหม่ทุกวัน 07:30"}):r);}finally{mqRounds._ux=0;}}
   if(type!=="OSCE"&&mSAOn()&&!mqRounds._in){mqRounds._in=1;try{return mqRounds(type).map(r=>MQ_SAD[r.k]?Object.assign({},r,{d:MQ_SAD[r.k]}):r);}finally{mqRounds._in=0;}}
   if(type!=="OSCE")return MQ_ROUNDS.map(r=>r.k==="legend"?Object.assign({},r,{note:"ปิดไว้ก่อน — ยังไม่เปิดใน MEQ"}):r.k==="morning"&&mCaseOn()?Object.assign({},r,{d:"วันละ 1 เคสเต็ม ตอบทีละ Part แล้วค่อยเปิดข้อมูลถัดไป · สุ่มจากเคสข้อสอบเก่า MEQ และเคสไฟล์ดำ R02 · แต่ละคนได้ไม่เหมือนกัน ไม่ซ้ำตลอดวอร์ด · ระหว่างทำไม่บอกที่มา · เคสใหม่ทุกวัน 07:30"}):r.k==="morning"&&mSetOn("MEQ")?Object.assign({},r,{d:"วันละ 3 ข้อ สุ่มจากข้อสอบเก่า MEQ (ข้อที่เคยทำแล้วมาก่อน) · ไม่ซ้ำตลอดทั้งวอร์ด · ชุดใหม่ทุกวัน 07:30"}):r.k==="morning"&&!mornMQOn()?Object.assign({},r,{soon:1,off:1,note:"ปิดไว้ — รูปแบบ Morning round MEQ ของวอร์ดนี้ยังไม่ได้กำหนด"}):r);
@@ -3696,8 +3696,10 @@ function uxMerge(W){const G={},pg=q=>+((/หน้า\s*(\d+)/.exec(q.src||"")||
   return Object.keys(G).map(k=>{const late=G[k].flatMap(Lc=>Lc.tail?Lc.ord.filter(q=>q.n>Lc.tail):[]),S=G[k].map(Lc=>{let m=0;return {i:0,L:Lc.ord.filter(q=>!(Lc.tail&&q.n>Lc.tail)).map(q=>({q,p:m=Math.max(m,pg(q))}))};}),o=[];let cur=null;
     for(;;){const A=S.filter(x=>x.i<x.L.length);if(!A.length)break;const lo=Math.min(...A.map(x=>x.L[x.i].p));if(!cur||cur.i>=cur.L.length||cur.L[cur.i].p>lo)cur=A.find(x=>x.L[x.i].p===lo);o.push(cur.L[cur.i++].q);}
     o.push(...late);   /* Lc.tail: questions written later keep the numbers already in use and go last (U251… — user 27 Dec 2026) */
-    o.forEach((q,i)=>{q.id="U"+(i+1);q.uxo=i;});const M=Object.assign({},G[k][0],{id:k+"-UX",tab:"MEQ + OSCE",QB:o,ord:o});delete M.slideOrd;W.byLec[M.id]=M;return M;});}
-const uxL=(wid,T)=>T==="MEQ"||T==="OSCE"?(WARDS[wid||ward]||{}).UXM||[]:[];   /* Unit bank shared by the MEQ and OSCE tabs */
+    o.forEach((q,i)=>{q.id="U"+(i+1);q.uxo=i;});const M=Object.assign({},G[k][0],{id:k+"-UX",tab:G[k][0].only||"MEQ + OSCE",QB:o,ord:o});delete M.slideOrd;W.byLec[M.id]=M;return M;});}
+/* Lc.only = "MEQ" | "OSCE": bank that shows in that tab only (OB-GYN R02, 1 topic = 1 case — user 1 Jan 2027) */
+const uxL=(wid,T)=>T==="MEQ"||T==="OSCE"?((WARDS[wid||ward]||{}).UXM||[]).filter(L=>!L.only||L.only===T):[];
+const uxSolo=T=>uxL(ward,T).length>0&&uxL(ward,T).every(L=>L.only);   /* Unit bank shared by the MEQ and OSCE tabs */
 const uxOn=T=>(T==="MEQ"||T==="OSCE")&&uxL(ward,T).length>0;
 const uxN=(wid,T)=>uxL(wid,T).reduce((a,L)=>a+L.QB.length,0);
 const uxTabOf=u=>{const m=/^U\|[^|]*-(MEQ|OSCE)\|/.exec(String(u||""));return m?m[1]:"";};   /* chapter id ends with -MEQ / -OSCE */
@@ -5211,7 +5213,8 @@ function nPickWire(id,cb){document.querySelectorAll(`[data-np-${id}]`).forEach(b
 function rUnit(){
   const TB=uxOn((P_()||{}).type)?P_().type:"";st.ux=st.ux||{};const S=TB?(st.ux.ALL=st.ux.ALL||{unitOrd:true}):st;
   const W=W_(),P=P_(),Ls=TB?uxL(ward,TB):W.UNIT;
-  let h=TB?`<h1 class="h2">Unit round · MEQ + OSCE</h1><p class="sub">โจทย์ใหม่แบบเลือกตอบ (MCQ) ชุดเดียวกันทั้งแท็บ MEQ และ OSCE ครอบคลุมทุกเรื่องในไฟล์ · U251 เป็นต้นไป = ข้อมีรูปทั้งหมด · เรียงตามไฟล์ U1, U2, … (เอาติ๊กออก = สุ่ม) · เลือกเฉพาะข้อที่ติดแท็ก MEQ หรือ OSCE แบบข้อ และ Tag ได้ · ใช้ร่วมกันทั้งสอง Phase</p>`
+  let h=TB&&uxSolo(TB)?`<h1 class="h2">Unit round · ${TB}</h1><p class="sub">โจทย์ใหม่แบบเลือกตอบ (MCQ) จากไฟล์ดำ MEQ (R02) แยกหัวข้อละ 1 เคส ครอบคลุมทุกประเด็นในไฟล์ · เลือกเคสที่อยากทำ หรือไม่เลือก = ทุกเคส · เรียงตามไฟล์ U1, U2, … (เอาติ๊กออก = สุ่ม) · เลือกตาม Tag ได้ · ใช้ร่วมกันทั้งสอง Phase</p>`
+    :TB?`<h1 class="h2">Unit round · MEQ + OSCE</h1><p class="sub">โจทย์ใหม่แบบเลือกตอบ (MCQ) ชุดเดียวกันทั้งแท็บ MEQ และ OSCE ครอบคลุมทุกเรื่องในไฟล์ · U251 เป็นต้นไป = ข้อมีรูปทั้งหมด · เรียงตามไฟล์ U1, U2, … (เอาติ๊กออก = สุ่ม) · เลือกเฉพาะข้อที่ติดแท็ก MEQ หรือ OSCE แบบข้อ และ Tag ได้ · ใช้ร่วมกันทั้งสอง Phase</p>`
     :`<h1 class="h2">Unit round</h1><p class="sub">โจทย์ใหม่แบบ case-based ที่สร้างจาก lecture แต่ละบท ครอบคลุมทุกจุดในสไลด์ เก็บไว้ในคลังแล้ว ทำได้ทั้งในเว็บและใน Claude ไม่ต้องสร้างใหม่ · สุ่มใหม่ทุกครั้งที่เริ่ม (เจอข้อซ้ำได้ ถ้าไม่ติ๊ก "เฉพาะข้อที่ยังไม่เคยทำ") หรือติ๊ก "เรียงข้อตามเรื่องในสไลด์" เพื่อทำทุกข้อตามลำดับ U1, U2, … · ใช้ร่วมกันทั้งสอง Phase</p>`;
   if(!Ls.length){h+=`<div class="card"><h3>ยังไม่มีโจทย์ Unit round ในวอร์ดนี้</h3><span class="rd" style="margin:0">ส่งไฟล์ lecture ให้ Claude แล้วจะสร้างโจทย์ case-based ภาษาอังกฤษให้บทละประมาณ 200 ข้อ ครอบคลุมทุกเรื่องในสไลด์</span></div>`;$("main").innerHTML=h;return;}
   let n=Math.max(1,Math.round(+S.unitN||10));
@@ -5247,7 +5250,7 @@ function rUnit(){
     document.querySelectorAll("[data-uxt]").forEach(b=>b.onclick=()=>{const k=b.dataset.uxt,i=S.xf.indexOf(k);if(!k)S.xf=[];else if(i>=0)S.xf.splice(i,1);else S.xf.push(k);persist();rUnit();});
     const tw=$("tgWrap");if(tw)tgWire(tw,g,()=>{persist();rUnit();});}
   $("uFresh").onchange=e=>{S.unitFresh=e.target.checked;persist();rUnit();};
-  $("uGo").onclick=()=>{const t=(sel.size===1?W.byLec[[...sel][0]].title:sel.size?sel.size+" บท":"ทุกบท")+(picked?" · เลือกเรื่อง":""),RN=TB?"Unit round "+(S.tf||"MEQ + OSCE")+" · ":"Unit round · ",OT=TB?" · เรียงตามไฟล์":" · เรียงตามสไลด์",tb=TB?{tab:TB}:{};if(ordF){const ans={};base.forEach(q=>{const a=uAtts(P,q.uid);if(a.length)ans[q.uid]=a[a.length-1][0];});
+  $("uGo").onclick=()=>{const t=(sel.size===1?W.byLec[[...sel][0]].title:sel.size?sel.size+" บท":"ทุกบท")+(picked?" · เลือกเรื่อง":""),RN=TB?"Unit round "+(S.tf||(uxSolo(TB)?TB:"MEQ + OSCE"))+" · ":"Unit round · ",OT=TB?" · เรียงตามไฟล์":" · เรียงตามสไลด์",tb=TB?{tab:TB}:{};if(ordF){const ans={};base.forEach(q=>{const a=uAtts(P,q.uid);if(a.length)ans[q.uid]=a[a.length-1][0];});
     startSess("unit",RN+t+OT,base.map(q=>q.uid),Object.assign({ans,cur:f0},tb));return;}
   startSess("unit",RN+t+(ordM?OT:""),(ordM?pool:shuffle(pool).slice(0,n)).map(q=>q.uid),TB?tb:undefined);};
 }
