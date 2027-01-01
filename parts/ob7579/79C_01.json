@@ -1,0 +1,358 @@
+[
+ {
+  "set": "MDCU79",
+  "ro": "RoC",
+  "file": "O79CQ",
+  "kfile": "O79CQ",
+  "page": 2,
+  "page2": 2,
+  "orig": "ANC 1",
+  "stem": "A couple has been trying to conceive for 14 months. The 29-year-old wife has regular cycles and a normal evaluation. Her husband has two semen analyses performed 6 weeks apart with similar results: volume 2.5 mL, sperm concentration 42 million/mL, total motility 28%, progressive motility 15%, and normal morphology 2%. How should his semen analysis be classified?",
+  "gray": "หญิงปกติ ชายให้ค่า sperm analysis มา ถามไปจำพวก zoospermia — 1. normal sperm 2. asthenoteratospermia 3. Teratospermia",
+  "opts": [
+   "Normal sperm",
+   "Asthenoteratospermia",
+   "Teratospermia",
+   "Oligospermia",
+   "Asthenospermia"
+  ],
+  "ans": 1,
+  "key": "ไม่มีเฉลยในไฟล์ (เฉลยโดย Claude)",
+  "notes": "<b>โจทย์ที่พิมพ์ในไฟล์ (หน้า 2):</b> หญิงปกติ ชายให้ค่า sperm analysis มา ถามไปจำพวก zoospermia — 1. normal sperm 2. asthenoteratospermia 3. Teratospermia<br><b>คีย์ (ช่อง Choice):</b> ว่าง ไม่มีคีย์<br><b>ลายมือ/ไฮไลต์:</b> ไม่มีลายมือ<br><b>ที่ปรับในเว็บ:</b> ไฟล์บอกแค่ว่าให้ค่า sperm analysis มา ไม่ได้จดตัวเลข จึงแต่งค่าทั้งชุดตามเกณฑ์ WHO 2021 ให้ตอบได้ข้อเดียว · เติมอายุ ระยะเวลาที่พยายามมีบุตร และการตรวจซ้ำ 2 ครั้ง · เติมช้อย D, E",
+  "tp": "Infertility",
+  "tg": [
+   "Infertility"
+  ],
+  "kimg": [
+   "kob79c_anc1"
+  ],
+  "flag": "⚠ recall ไม่ครบ — ไฟล์ไม่ได้จดค่าน้ำอสุจิและไม่มีคีย์ ตัวเลขทั้งชุดเว็บแต่งเอง"
+ },
+ {
+  "set": "MDCU79",
+  "ro": "RoC",
+  "file": "O79CQ",
+  "kfile": "O79CQ",
+  "page": 2,
+  "page2": 2,
+  "orig": "ANC 2",
+  "stem": "A healthy 27-year-old primigravida at 39 weeks of gestation presents in active labor after an uncomplicated pregnancy. The cervix is 4 cm dilated, the membranes are intact, and the placenta is fundal. Ultrasonography shows a singleton fetus in transverse lie with an estimated weight of 3,100 g and a normal heart rate. What is the most appropriate route of delivery?",
+  "gray": "คนท้องปกติ เด็ก transverse ต้องคลอดยังไง (ไฟล์ไม่ได้จดช้อย · ช่อง Choice เขียน C/S)",
+  "opts": [
+   "Spontaneous vaginal delivery after full dilatation",
+   "Vacuum-assisted vaginal delivery",
+   "Cesarean section",
+   "Internal podalic version and breech extraction",
+   "Forceps-assisted vaginal delivery"
+  ],
+  "ans": 2,
+  "key": "C Cesarean section (ช่องเฉลยในไฟล์ 79C เขียน \"C/S\")",
+  "notes": "<b>โจทย์ที่พิมพ์ในไฟล์ (หน้า 2):</b> คนท้องปกติ เด็ก transverse ต้องคลอดยังไง (ไฟล์ไม่ได้จดช้อย · ช่อง Choice เขียน C/S)<br><b>คีย์ (ช่อง Choice):</b> \"C/S\"<br><b>ลายมือ/ไฮไลต์:</b> ไม่มีลายมือ<br><b>ที่ปรับในเว็บ:</b> ไฟล์จดประโยคเดียว จึงเติมเคสครรภ์ครบกำหนดที่เจ็บครรภ์แล้ว ตำแหน่งรก น้ำหนักทารก และหัวใจทารกปกติ เพื่อให้ตอบได้ข้อเดียว · ไฟล์ไม่มีช้อย เว็บเติมช้อย A, B, D, E",
+  "tp": "Normal & abnormal labor",
+  "tg": [
+   "Labor",
+   "Operative delivery"
+  ],
+  "kimg": [
+   "kob79c_anc2"
+  ],
+  "flag": "⚠ recall ไม่ครบ — ไฟล์จดโจทย์ประโยคเดียวและไม่มีช้อย"
+ },
+ {
+  "set": "MDCU79",
+  "ro": "RoC",
+  "file": "O79CQ",
+  "kfile": "O79CQ",
+  "page": 2,
+  "page2": 3,
+  "orig": "ANC 3",
+  "stem": "A 31-year-old woman with a spontaneously conceived triplet pregnancy at 15 weeks of gestation has no abdominal pain. A transvaginal ultrasound image of her right ovary is shown. What is the most likely diagnosis?",
+  "gray": "แม่ท้องแฝดสาม ทำ u/s พบสิ่งนี้ ถามว่าคืออะไร [รูป ultrasound รังไข่ขวา] 1.leuteoma 2.hyperreactio luteinalis",
+  "opts": [
+   "Luteoma",
+   "Hyperreactio luteinalis",
+   "Mature cystic teratoma",
+   "Endometrioma",
+   "Corpus luteum cyst"
+  ],
+  "ans": 1,
+  "key": "B (2) hyperreactio luteinalis (ช่องเฉลยในไฟล์ 79C)",
+  "notes": "<b>โจทย์ที่พิมพ์ในไฟล์ (หน้า 2):</b> แม่ท้องแฝดสาม ทำ u/s พบสิ่งนี้ ถามว่าคืออะไร [รูป ultrasound รังไข่ขวา] 1.leuteoma 2.hyperreactio luteinalis<br><b>คีย์ (ช่อง Choice):</b> \"2\" = hyperreactio luteinalis<br><b>ลายมือ/ไฮไลต์:</b> ไม่มีลายมือ<br><b>ข้อความในรูปที่แปะ:</b> \"Trans-Rt-Ov\" · \"Ov-W\" · \"HI H PI 12.20 - 4.30 · Gn -5 · C7/M15 · P5/E3 · SRI II 4\"<br><b>ที่ปรับในเว็บ:</b> แก้ตัวสะกด leuteoma เป็น luteoma · เติมอายุ อายุครรภ์ ตั้งครรภ์เอง และไม่ปวดท้อง · เติมช้อย C–E",
+  "tp": "Multifetal gestation & amniotic fluid",
+  "tg": [
+   "Multifetal",
+   "Ovary"
+  ],
+  "kimg": [
+   "kob79c_anc3",
+   "kob79c_anc3b"
+  ],
+  "img": [
+   "qob79c_anc3"
+  ],
+  "imgNote": "ภาพ ultrasound ทางช่องคลอดของรังไข่ขวา (จากไฟล์ 79C)",
+  "imgFull": "รังไข่ขวาโต มี<b>ถุงน้ำหลายใบเบียดกัน</b> แต่ละใบดำสนิท (anechoic) ผนังและผนังกั้นบางเรียบ เรียงรอบเนื้อรังไข่ตรงกลางคล้ายซี่ล้อ ไม่มีก้อนตัน ไม่มีติ่งยื่นเข้าในถุง เส้นประระหว่างกากบาทคือความกว้างของรังไข่ (Ov-W) = <b>theca lutein cysts ของ hyperreactio luteinalis</b>"
+ },
+ {
+  "set": "MDCU79",
+  "ro": "RoC",
+  "file": "O79CQ",
+  "kfile": "O79CQ",
+  "page": 3,
+  "page2": 3,
+  "orig": "ANC 4",
+  "stem": "Fetal heart sounds can be heard with a standard nonamplified stethoscope as early as x weeks of gestation. In 80% of pregnancies, fetal heart sounds should be heard by y weeks, and in 100% of pregnancies by z weeks. What are x, y and z, respectively?",
+  "gray": "Fetal heart sounds can be heard with a standard nonamplified stethoscope as early as x weeks of gestation. In 80% of pregnancies, fetal heart sounds should be heard by y weeks, and in 100% of pregnancies by z weeks. What are x, y and z, respectively? (ไฟล์ไม่ได้จดช้อย · ช่อง Choice เขียน 16, 20, 22)",
+  "opts": [
+   "12, 18, 20",
+   "14, 18, 20",
+   "14, 20, 22",
+   "16, 20, 22",
+   "12, 16, 18"
+  ],
+  "ans": 3,
+  "key": "D 16, 20, 22 (ช่องเฉลยในไฟล์ 79C เขียน \"16, 20, 22\")",
+  "notes": "<b>โจทย์ที่พิมพ์ในไฟล์ (หน้า 3):</b> Fetal heart sounds can be heard with a standard nonamplified stethoscope as early as x weeks of gestation. In 80% of pregnancies, fetal heart sounds should be heard by y weeks, and in 100% of pregnancies by z weeks. What are x, y and z, respectively? (ไฟล์ไม่ได้จดช้อย · ช่อง Choice เขียน 16, 20, 22)<br><b>คีย์ (ช่อง Choice):</b> \"16, 20, 22\"<br><b>ลายมือ/ไฮไลต์:</b> ไม่มีลายมือ<br><b>ที่ปรับในเว็บ:</b> ไฟล์นี้ไม่ได้จดช้อย จึงใช้ชุดช้อยของข้อเดียวกันในไฟล์ปี 78 RoD โดยสลับตำแหน่ง · โจทย์คงถ้อยคำเดิมทั้งหมด",
+  "tp": "Antenatal care & prenatal diagnosis",
+  "tg": [
+   "ANC"
+  ],
+  "kimg": [
+   "kob79c_anc4"
+  ]
+ },
+ {
+  "set": "MDCU79",
+  "ro": "RoC",
+  "file": "O79CQ",
+  "kfile": "O79CQ",
+  "page": 3,
+  "page2": 3,
+  "orig": "ANC 5",
+  "stem": "Which of the following is the correct sequence of the anatomic segments of the fallopian tube from proximal to distal?",
+  "gray": "เรียงลำดับ anatomy of fallopian tube proximal to distal — Interstitial->isthmus->ampulla-> infundibulum",
+  "opts": [
+   "Isthmus, interstitial, ampulla, infundibulum",
+   "Interstitial, ampulla, isthmus, infundibulum",
+   "Infundibulum, ampulla, isthmus, interstitial",
+   "Interstitial, isthmus, infundibulum, ampulla",
+   "Interstitial, isthmus, ampulla, infundibulum"
+  ],
+  "ans": 4,
+  "key": "ไม่มีเฉลยในไฟล์ (เฉลยโดย Claude) — ผู้จดใส่คำตอบไว้: Interstitial->isthmus->ampulla-> infundibulum",
+  "notes": "<b>โจทย์ที่พิมพ์ในไฟล์ (หน้า 3):</b> เรียงลำดับ anatomy of fallopian tube proximal to distal — Interstitial->isthmus->ampulla-> infundibulum<br><b>คีย์ (ช่อง Choice):</b> ว่าง · ผู้จดเขียนลำดับคำตอบไว้ในช่องโจทย์ \"Interstitial->isthmus->ampulla-> infundibulum\"<br><b>ลายมือ/ไฮไลต์:</b> ไม่มีลายมือ<br><b>ที่ปรับในเว็บ:</b> แปลโจทย์เป็นอังกฤษ · ไฟล์มีแต่ลำดับที่เป็นคำตอบ เว็บเติมช้อย A–D เป็นลำดับที่สลับตำแหน่ง",
+  "tp": "Gynecologic anatomy",
+  "tg": [
+   "Anatomy"
+  ],
+  "kimg": [
+   "kob79c_anc5"
+  ],
+  "flag": "⚠ recall ไม่ครบ — ไฟล์จดแต่ลำดับที่เป็นคำตอบ ไม่มีช้อยอื่น"
+ },
+ {
+  "set": "MDCU79",
+  "ro": "RoC",
+  "file": "O79CQ",
+  "kfile": "O79CQ",
+  "page": 3,
+  "page2": 3,
+  "orig": "ANC 7",
+  "stem": "Which vaccine is contraindicated in pregnancy?",
+  "gray": "Which vaccine is the contraindication in pregnancy? 1. Influenza 2. Chicken pox 3. Rabies 4. Pneumococcal",
+  "opts": [
+   "Influenza",
+   "Chicken pox",
+   "Rabies",
+   "Pneumococcal",
+   "Hepatitis B"
+  ],
+  "ans": 1,
+  "key": "B (2) Chicken pox (ช่องเฉลยในไฟล์ 79C)",
+  "notes": "<b>โจทย์ที่พิมพ์ในไฟล์ (หน้า 3):</b> Which vaccine is the contraindication in pregnancy? 1. Influenza 2. Chicken pox 3. Rabies 4. Pneumococcal<br><b>คีย์ (ช่อง Choice):</b> \"2\" = Chicken pox<br><b>ลายมือ/ไฮไลต์:</b> ไม่มีลายมือ<br><b>ที่ปรับในเว็บ:</b> แถวนี้ในไฟล์ไม่มีเลขข้อ อยู่ต่อจาก ANC 6 จึงให้เป็น ANC 7 · แก้ไวยากรณ์ \"is the contraindication\" เป็น is contraindicated · เติมช้อย E",
+  "tp": "Antenatal care & prenatal diagnosis",
+  "tg": [
+   "ANC"
+  ],
+  "kimg": [
+   "kob79c_anc7"
+  ]
+ },
+ {
+  "set": "MDCU79",
+  "ro": "RoC",
+  "file": "O79CQ",
+  "kfile": "O79CQ",
+  "page": 3,
+  "page2": 4,
+  "orig": "Labor & dystocia 1",
+  "stem": "A 26-year-old primigravida at 39 weeks of gestation is in the second stage of labor. Vaginal examination shows a vertex presentation at station 0 in the occiput anterior position, with the sagittal suture in the anteroposterior diameter of the pelvis. Which cardinal movement of the fetal head occurs next?",
+  "gray": "station 0, หัวอยู่ OA ท่าถัดไปทำอะไร — 1 engage 2 flex 3 int.rotate 4 extend 5 expulse",
+  "opts": [
+   "Engagement",
+   "Flexion",
+   "Internal rotation",
+   "Extension",
+   "Expulsion"
+  ],
+  "ans": 3,
+  "key": "D (4) extend (ช่องเฉลยในไฟล์ 79C)",
+  "notes": "<b>โจทย์ที่พิมพ์ในไฟล์ (หน้า 3):</b> station 0, หัวอยู่ OA ท่าถัดไปทำอะไร — 1 engage 2 flex 3 int.rotate 4 extend 5 expulse<br><b>คีย์ (ช่อง Choice):</b> \"4\" = extend<br><b>ลายมือ/ไฮไลต์:</b> ไม่มีลายมือ<br><b>ที่ปรับในเว็บ:</b> ขยายช้อยที่จดย่อ (engage, flex, int.rotate, extend, expulse) เป็นคำเต็ม · เติมอายุ อายุครรภ์ second stage และแนว sagittal suture ให้ชัดว่าหมุนครบแล้ว",
+  "tp": "Normal & abnormal labor",
+  "tg": [
+   "Labor"
+  ],
+  "kimg": [
+   "kob79c_labor1",
+   "kob79c_labor1b"
+  ]
+ },
+ {
+  "set": "MDCU79",
+  "ro": "RoC",
+  "file": "O79CQ",
+  "kfile": "O79CQ",
+  "page": 4,
+  "page2": 4,
+  "orig": "Labor & dystocia 2",
+  "stem": "A 28-year-old G2P1 at 39 weeks of gestation has been fully dilated for 2 hours with strong regular contractions. Vaginal examination reveals a face presentation at station 0, and the fetal chin has remained directed toward the maternal sacrum throughout the second stage. The estimated fetal weight is 3,000 g and the fetal heart rate tracing is normal. What is the most appropriate management?",
+  "gray": "mento-posterior presentation — A. Cesarean section B. Forceps extraction C. Vacuum extraction D. Augmentation with oxytocin E. Do nothing",
+  "opts": [
+   "Cesarean section",
+   "Forceps extraction",
+   "Vacuum extraction",
+   "Augmentation with oxytocin",
+   "Do nothing"
+  ],
+  "ans": 0,
+  "key": "A Cesarean section (ช่องเฉลยในไฟล์ 79C)",
+  "notes": "<b>โจทย์ที่พิมพ์ในไฟล์ (หน้า 4):</b> mento-posterior presentation — A. Cesarean section B. Forceps extraction C. Vacuum extraction D. Augmentation with oxytocin E. Do nothing<br><b>คีย์ (ช่อง Choice):</b> \"A\" = Cesarean section<br><b>ลายมือ/ไฮไลต์:</b> ไม่มีลายมือ<br><b>ที่ปรับในเว็บ:</b> ไฟล์จดแค่ \"mento-posterior presentation\" จึงเติมเคสที่เปิดหมดแล้ว มดลูกบีบดี คางไม่หมุน น้ำหนักทารกและหัวใจทารกปกติ · บรรยายทิศของคางแทนชื่อท่า · ช้อยครบตามไฟล์",
+  "tp": "Normal & abnormal labor",
+  "tg": [
+   "Labor",
+   "Operative delivery"
+  ],
+  "kimg": [
+   "kob79c_labor2"
+  ]
+ },
+ {
+  "set": "MDCU79",
+  "ro": "RoC",
+  "file": "O79CQ",
+  "kfile": "O79CQ",
+  "page": 4,
+  "page2": 4,
+  "orig": "Preterm & PROM 1",
+  "stem": "A 28-year-old woman at 35 weeks of gestation presents to the hospital with uterine contractions every 2 minutes. Pelvic examination shows cervical dilation of 8 cm, 80% effacement, station +1, and cephalic presentation. The membranes are intact, she is afebrile, and her group B streptococcus status is unknown. She has no drug allergies. Which medication should be given?",
+  "gray": "Female 28 yo GA 35 มาโรงพยาบาล มี UC ทุก 2 นาที PV: cervix dilation 8 cm, 80% effacement, station +1, cephalic presentation ควรให้ยาอะไร — 1. Terbutaline 2. Dexamethasone 3. Metronidazole 4. Ampicillin 5. Oxytocin",
+  "opts": [
+   "Terbutaline",
+   "Dexamethasone",
+   "Metronidazole",
+   "Ampicillin",
+   "Oxytocin"
+  ],
+  "ans": 3,
+  "key": "D (4) Ampicillin (ช่องเฉลยในไฟล์ 79C)",
+  "notes": "<b>โจทย์ที่พิมพ์ในไฟล์ (หน้า 4):</b> Female 28 yo GA 35 มาโรงพยาบาล มี UC ทุก 2 นาที PV: cervix dilation 8 cm, 80% effacement, station +1, cephalic presentation ควรให้ยาอะไร — 1. Terbutaline 2. Dexamethasone 3. Metronidazole 4. Ampicillin 5. Oxytocin<br><b>คีย์ (ช่อง Choice):</b> \"4\" = Ampicillin<br><b>ลายมือ/ไฮไลต์:</b> ไม่มีลายมือ<br><b>ที่ปรับในเว็บ:</b> แปลโจทย์เป็นอังกฤษ · เติมว่าถุงน้ำยังอยู่ ไม่มีไข้ ไม่แพ้ยา และไม่ทราบผล GBS · ช้อยครบตามไฟล์",
+  "tp": "Preterm labor & PROM",
+  "tg": [
+   "Preterm & PROM",
+   "Infection in pregnancy"
+  ],
+  "kimg": [
+   "kob79c_preterm1"
+  ]
+ },
+ {
+  "set": "MDCU79",
+  "ro": "RoC",
+  "file": "O79CQ",
+  "kfile": "O79CQ",
+  "page": 5,
+  "page2": 5,
+  "orig": "Fetal surveillance 1",
+  "stem": "A 30-year-old G1P0 at 34 weeks of gestation has noticed fewer fetal movements since yesterday. She has no contractions or vaginal bleeding. A nonstress test is recorded for 40 minutes and shows a baseline fetal heart rate of 140 bpm with no accelerations and no decelerations. What is the most appropriate next step?",
+  "gray": "ให้กราฟ NST มา อ่านได้ non reactive ถามว่าควรทำอะไรต่อ — 1. BPP",
+  "opts": [
+   "Biophysical profile",
+   "Repeat nonstress test in 1 week",
+   "Immediate cesarean section",
+   "Induction of labor with oxytocin",
+   "Discharge home with fetal movement counting"
+  ],
+  "ans": 0,
+  "key": "ไม่มีเฉลยในไฟล์ (เฉลยโดย Claude) — ผู้จดใส่คำตอบไว้: 1. BPP",
+  "notes": "<b>โจทย์ที่พิมพ์ในไฟล์ (หน้า 5):</b> ให้กราฟ NST มา อ่านได้ non reactive ถามว่าควรทำอะไรต่อ — 1. BPP<br><b>คีย์ (ช่อง Choice):</b> ว่าง · ผู้จดเขียนช้อยเดียวคือ \"1. BPP\"<br><b>ลายมือ/ไฮไลต์:</b> ไม่มีลายมือ<br><b>ที่ปรับในเว็บ:</b> ไฟล์บอกว่ามีกราฟแต่ไม่ได้แปะรูป จึงบรรยายผลที่เห็นในแถบ 40 นาทีแทนและไม่บอกคำอ่านว่า non reactive · เติมอายุ อายุครรภ์ 34 สัปดาห์ และลูกดิ้นน้อยลง · เติมช้อย B–E",
+  "tp": "Fetal surveillance & FGR",
+  "tg": [
+   "Fetal surveillance"
+  ],
+  "kimg": [
+   "kob79c_fetal1"
+  ],
+  "flag": "⚠ recall ไม่ครบ — ไฟล์ไม่มีรูปกราฟและจดช้อยมาข้อเดียว"
+ },
+ {
+  "set": "MDCU79",
+  "ro": "RoC",
+  "file": "O79CQ",
+  "kfile": "O79CQ",
+  "page": 5,
+  "page2": 5,
+  "orig": "Anemia & thalassemia 1",
+  "stem": "A 29-year-old schoolteacher at 24 weeks of gestation had a serologically confirmed parvovirus B19 infection 4 weeks ago. Fetal anemia is suspected. Which test should be performed first to assess the fetus?",
+  "gray": "สงสัย fetal anemia ตรวจอะไร — 1 MCA … 2 dopler usg ?",
+  "opts": [
+   "MCA peak systolic velocity",
+   "Umbilical artery Doppler ultrasonography",
+   "Cordocentesis for fetal hemoglobin",
+   "Amniocentesis for ΔOD450",
+   "Biophysical profile"
+  ],
+  "ans": 0,
+  "key": "A (1) MCA … (ช่องเฉลยในไฟล์ 79C)",
+  "notes": "<b>โจทย์ที่พิมพ์ในไฟล์ (หน้า 5):</b> สงสัย fetal anemia ตรวจอะไร — 1 MCA … 2 dopler usg ?<br><b>คีย์ (ช่อง Choice):</b> \"1\" = MCA …<br><b>ลายมือ/ไฮไลต์:</b> ไม่มีลายมือ<br><b>ที่ปรับในเว็บ:</b> ช้อย 1 จดค้างไว้แค่ \"MCA …\" เติมเป็น MCA peak systolic velocity · ช้อย 2 จดว่า \"dopler usg ?\" ระบุเป็น Doppler ของ umbilical artery เพื่อไม่ให้ซ้อนกับช้อย 1 · เติมเคสแม่ติดเชื้อ parvovirus B19 และช้อย C–E",
+  "tp": "Fetal surveillance & FGR",
+  "tg": [
+   "Fetal surveillance",
+   "Anemia & thalassemia",
+   "Infection in pregnancy"
+  ],
+  "kimg": [
+   "kob79c_anemia1"
+  ],
+  "flag": "⚠ recall ไม่ครบ — ช้อย 1 และ 2 จดไม่จบ และโจทย์มีประโยคเดียว"
+ },
+ {
+  "set": "MDCU79",
+  "ro": "RoC",
+  "file": "O79CQ",
+  "kfile": "O79CQ",
+  "page": 5,
+  "page2": 5,
+  "orig": "Anemia & thalassemia 2",
+  "stem": "A healthy couple attends their first antenatal visit at 10 weeks of gestation. The wife has an MCV of 60 fL. Her hemoglobin typing shows a normal Hb A2 level, no Hb E, and Hb H 12%. The husband has no symptoms and has not yet been tested. What is the most appropriate next investigation?",
+  "gray": "คู่สามีภรรยามา anc แข็งแรงคู่ Hb typing แม่ (ให้มาทั้งตารางเหมือนใน anc) MCV 60 A2/E ปกติ HbH 12 ต้องตรวจอะไรต่อ — 1. PCR beta thal ของแม่ 2. PCR alpha thal ของพ่อ 3. ไม่ทำอะไรเลย",
+  "opts": [
+   "PCR for beta-thalassemia in the wife",
+   "PCR for alpha-thalassemia in the husband",
+   "No further testing",
+   "Amniocentesis for fetal DNA analysis",
+   "Serial ultrasonography for fetal hydrops"
+  ],
+  "ans": 1,
+  "key": "B (2) PCR alpha thal ของพ่อ (ช่องเฉลยในไฟล์ 79C)",
+  "notes": "<b>โจทย์ที่พิมพ์ในไฟล์ (หน้า 5):</b> คู่สามีภรรยามา anc แข็งแรงคู่ Hb typing แม่ (ให้มาทั้งตารางเหมือนใน anc) MCV 60 A2/E ปกติ HbH 12 ต้องตรวจอะไรต่อ — 1. PCR beta thal ของแม่ 2. PCR alpha thal ของพ่อ 3. ไม่ทำอะไรเลย<br><b>คีย์ (ช่อง Choice):</b> \"2\" = PCR alpha thal ของพ่อ<br><b>ลายมือ/ไฮไลต์:</b> ไม่มีลายมือ<br><b>ที่ปรับในเว็บ:</b> \"HbH 12\" ตีความเป็น Hb H 12% ในผล Hb typing · \"A2/E ปกติ\" เขียนเป็น Hb A2 ปกติและไม่พบ Hb E · ไฟล์บอกว่าข้อสอบให้มาทั้งตารางแต่จดมาแค่นี้ · เติมอายุครรภ์ 10 สัปดาห์ และว่าสามียังไม่เคยตรวจ · เติมช้อย D, E",
+  "tp": "Anemia & thalassemia in pregnancy",
+  "tg": [
+   "Anemia & thalassemia",
+   "Prenatal genetics"
+  ],
+  "kimg": [
+   "kob79c_anemia2"
+  ],
+  "flag": "⚠ recall ไม่ครบ — ตาราง Hb typing จดมาไม่ครบ และช้อยมี 3 ข้อ"
+ }
+]

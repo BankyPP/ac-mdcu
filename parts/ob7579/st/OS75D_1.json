@@ -1,0 +1,1051 @@
+{
+ "kind": "osce",
+ "qb": [
+  {
+   "set": "MDCU75",
+   "ro": "RoD",
+   "file": "OS75D",
+   "orig": "MEQ 1",
+   "page": 1,
+   "title": "Fetal heart rate tracing — a term nullipara on oxytocin",
+   "stem": "A 29-year-old woman, G1P0 at 39 weeks of gestation, is in active labor. Her cervix is 5 cm dilated and 80% effaced, the fetal head is at station −1, and her membranes ruptured 3 hours ago with clear fluid. Oxytocin is running at 8 mU/min. BP is 120/74 mmHg, temperature is 37.0 °C, and there is no vaginal bleeding. A strip from external electronic fetal monitoring is shown, and the pattern has been the same for the past 20 minutes. The fetal heart rate scale is 30–240 bpm, and each panel between two dotted lines is 3 minutes.",
+   "gray": "MEQ 1 EFM 1. อธิบาย tracing นี้ 2. EFM cat ไหน 3. management ในกรณีนี้",
+   "notes": "<b>โจทย์ที่พิมพ์ในไฟล์ (หน้า 1):</b> MEQ 1 EFM 1. อธิบาย tracing นี้ 2. EFM cat ไหน 3. management ในกรณีนี้<br><b>คีย์/บันทึกในไฟล์:</b> ไม่มีคีย์ มีแต่รูป EFM กับคำถาม 3 ข้อ · หัวไฟล์จดว่าทั้งหมด 10 ข้อ (manikin 3, MEQ 5, Advice 1, Hx taking 1) + พัก 3 ข้อ ข้อละ 5 นาที แต่ละวงเรียงข้อไม่เหมือนกัน (ไฟล์นี้เป็นของวง A)<br><b>ลายมือ/สไลด์ที่แปะ:</b> รูป EFM 1 แถบ ไม่มีลายมือ<br><b>ที่ปรับในเว็บ:</b> แต่งประวัติ (อายุ ครรภ์ ปากมดลูก station น้ำเดิน ได้ oxytocin สัญญาณชีพ) และข้อความว่ากราฟเป็นแบบเดิมมา 20 นาที เพื่อให้ตัดสินคำว่า recurrent และวางแผนคลอดได้ · บอกสเกลแกนตั้งและเวลาเพราะตัวเลขในรูปไม่ชัด",
+   "interp": "แถบ EFM ของครรภ์แรก 39 สัปดาห์ที่ได้ oxytocin ถามสามขั้น คือ<b>อ่านให้ครบ 5 หัวข้อ จัด category แล้วบอกว่าจะทำอะไร</b> จุดตัดสินมีสองอย่าง คือ <b>variability ระหว่าง contraction ยังเหลือหรือไม่</b> และหัวใจตกช้ากว่ามดลูกบีบหรือไม่ เพราะถ้าพลาดข้อแรก category และความเร่งด่วนจะผิดตามทั้งหมด",
+   "trap": "หยักเล็ก ๆ ในช่วงที่หัวใจตกทำให้เผลออ่านว่า variability ยังดี ให้<b>ดูเส้นช่วงระหว่าง contraction เท่านั้น</b> อีกจุดคือเห็นว่าตกตื้นแล้วปล่อยผ่าน ใช้ไม้บรรทัดลากเส้นดิ่งจาก<b>ยอด contraction</b> ขึ้นไป ถ้าจุดต่ำสุดอยู่ทางขวาของเส้นทุกครั้ง คือ late แม้ตกไม่ถึง 30 bpm",
+   "summary": [
+    "แกน: <b>เส้นเรียบ + ตกช้าทุก contraction = Category III</b> → แก้ในครรภ์พร้อมเตรียมคลอดทันที",
+    "ชื่อของการตกดูจากเวลา: <b>พร้อมกัน = early · ช้ากว่า = late · ดิ่งเร็ว = variable</b> · ตกนาน 2–10 นาที = prolonged",
+    "สาเหตุของ late: <b>มดลูกบีบถี่ ความดันแม่ตก รกลอก รกเสื่อมจากความดันสูงหรือ FGR</b> ต้องตรวจหาทุกครั้ง",
+    "ลำดับมือ: <b>หยุดยา → ตะแคง → สารน้ำ → PV → เรียกทีม</b> ทำพร้อมกันได้ ไม่ต้องรอผลทีละข้อ",
+    "กระตุ้นหนังศีรษะทารกแล้ว<b>มี acceleration = ไม่น่าเป็นกรด</b> แต่ไม่ควรทำจนทำให้การคลอดช้า",
+    "เลือกทางคลอดจากปากมดลูก: <b>ยังไม่เปิดหมด = ผ่าคลอด</b> · เปิดหมดและศีรษะต่ำ = vacuum หรือ forceps",
+    "หลังคลอด: <b>umbilical cord blood gas</b> ส่งรกตรวจ เฝ้า PPH และจดเวลาที่พบ เวลาหยุดยา เวลาตัดสินใจ"
+   ],
+   "opinion": "ไฟล์ไม่มีคีย์ เลือก <b>Category III ความมั่นใจปานกลางถึงสูง</b> เพราะเส้นช่วงพักเรียบเกือบตรง แต่รูปในไฟล์เล็กและไม่คม ถ้าอาจารย์อ่าน variability เป็น minimal คำตอบจะเป็น Category II ตอนสอบให้เขียน <b>\"absent variability + recurrent late\"</b> กำกับไว้ก่อนสรุป category แล้วจบ management ที่การคลอดเสมอ",
+   "mnemonic": "<b>\"เรียบ + ช้า = สาม\"</b> (เส้นเรียบ + ตกช้าทุกครั้ง = Category III) · แก้ด้วย <b>\"หยุด–ตะแคง–น้ำ–PV–ผ่า\"</b>",
+   "variants": [
+    "กราฟแบบเดียวกันแต่เปิดหมด station +3 ท่า OA → <b>vacuum extraction ทันที</b> เพราะเร็วกว่าผ่าคลอด",
+    "หลังทำ epidural 10 นาที BP 78/40 เริ่มมี late แต่ variability 10 bpm → <b>สารน้ำและ vasopressor</b> แล้วประเมินซ้ำ",
+    "FHR เป็นคลื่นเรียบสม่ำเสมอ 3–5 รอบต่อนาทีนานกว่า 20 นาที → <b>sinusoidal = Category III</b> นึกถึง fetal anemia",
+    "Recurrent late ร่วมกับปวดท้องตลอด มดลูกแข็ง เลือดออก → <b>placental abruption</b> ผ่าคลอดฉุกเฉินพร้อมเตรียมเลือด"
+   ],
+   "sec": "OSCE",
+   "topic": "efm",
+   "img": "qos75d_1",
+   "imgNote": "แถบ external electronic fetal monitoring (บน = อัตราการเต้นหัวใจทารก · ล่าง = การหดรัดตัวของมดลูก)",
+   "imgFull": "Baseline ราว 150 bpm · เส้นช่วงระหว่าง contraction เรียบเกือบตรง (absent variability) · ไม่มี acceleration · FHR ค่อย ๆ ลงราว 20–25 bpm หลังเริ่ม contraction ต่ำสุดหลังยอด และกลับขึ้นหลัง contraction จบ เกิดทั้ง 4 ครั้ง · contraction 4 ครั้งในราว 10 นาที = recurrent late decelerations, Category III",
+   "parts": [
+    {
+     "subs": [
+      {
+       "gray": "1. อธิบาย tracing นี้",
+       "q": "Describe this tracing systematically.",
+       "marks": 4,
+       "rubric": "ได้ = ครบ 5 หัวข้อและเรียก recurrent late deceleration กับ variability ที่หายไปได้ · บางส่วน = บอก late แต่ไม่พูดถึง variability · ไม่ได้ = เรียกว่า early หรือ variable deceleration",
+       "key": "ไม่มีเฉลยในไฟล์ (เฉลยโดย Claude)",
+       "ans": "<b>1. Baseline FHR</b> ราว <b>150 bpm</b> (ปกติ 110–160)<br><b>2. Variability</b>: ช่วงระหว่าง contraction เป็น<b>เส้นเรียบเกือบตรง = absent variability</b><br><b>3. Acceleration</b>: <b>ไม่มี</b><br><b>4. Deceleration</b>: ลง<b>ช้าและตื้น</b> (ราว 20–25 bpm เหลือ 125–130) onset ถึงจุดต่ำสุด ≥ 30 วินาที <b>เริ่ม ต่ำสุด และกลับขึ้นช้ากว่า contraction</b> และเกิด<b>ทุก contraction</b> = <b>recurrent late decelerations</b><br><b>5. Uterine contraction</b>: 4 ครั้งในราว 10 นาที ห่าง 2–3.5 นาที ครั้งละราว 1 นาที คลายตัวได้ระหว่างครั้ง <b>ไม่มี tachysystole</b>",
+       "exp": "ไล่ 5 หัวข้อเสมอ: baseline, variability, acceleration, deceleration, contraction · <b>Variability ให้ดูที่ baseline ระหว่าง contraction</b> ไม่ใช่หยักเล็ก ๆ ในช่วงที่หัวใจเต้นลง · absent = มองไม่เห็นความกว้างของการแกว่ง, minimal ≤ 5, moderate 6–25, marked &gt; 25 bpm · late แยกจาก early ด้วย<b>จุดต่ำสุดที่อยู่หลังยอด contraction</b> และแยกจาก variable ด้วย<b>การลงช้า ≥ 30 วินาที</b> · recurrent = เกิดตั้งแต่ 50% ของ contraction ใน 20 นาที · ในแถบนี้ตกทุกครั้งแม้จะตื้น ความลึกไม่ได้ใช้ตัดสินว่าเป็น late หรือไม่",
+       "points": [
+        "Baseline ราว 150 bpm ปกติ",
+        "Absent (หรือ minimal) variability",
+        "ไม่มี acceleration",
+        "Late deceleration",
+        "Recurrent ทุก contraction",
+        "Contraction ราว 4 ครั้ง/10 นาที ไม่มี tachysystole"
+       ],
+       "kw": [
+        [
+         "baseline",
+         "150",
+         "ปกติ.*110"
+        ],
+        [
+         "variab",
+         "เส้นเรียบ",
+         "แกว่ง"
+        ],
+        [
+         "accel"
+        ],
+        [
+         "late",
+         "ช้ากว่า contraction"
+        ],
+        [
+         "recurrent",
+         "ทุก contraction",
+         "50 ?%"
+        ],
+        [
+         "contraction",
+         "tachysystole",
+         "หดรัดตัว"
+        ]
+       ],
+       "crit": [
+        1,
+        3
+       ],
+       "tags": [
+        "efm"
+       ]
+      },
+      {
+       "gray": "2. EFM cat ไหน",
+       "q": "Which category does this tracing belong to, and what finding makes you choose it?",
+       "marks": 2,
+       "rubric": "ได้ = Category III พร้อมเหตุผล absent variability + recurrent late · บางส่วน = Category III แต่ไม่บอกเหตุผล หรือ Category II โดยอ่าน variability เป็น minimal อย่างชัดเจน · ไม่ได้ = Category I",
+       "key": "ไม่มีเฉลยในไฟล์ (เฉลยโดย Claude)",
+       "ans": "<b>Category III (abnormal tracing)</b><br>เพราะมี <b>absent variability ร่วมกับ recurrent late decelerations</b> ครบเงื่อนไขทั้งสองส่วน<br>ความหมาย: <b>สัมพันธ์กับ fetal acidemia ในขณะนั้น</b> ต้องประเมินและแก้ไขทันที ไม่ใช่เฝ้าดูตามปกติ",
+       "exp": "Category III มีสองทาง: (1) <b>absent variability + อย่างใดอย่างหนึ่ง</b> ใน recurrent late, recurrent variable หรือ bradycardia (2) <b>sinusoidal pattern</b> · Category I ต้องครบ baseline 110–160, moderate variability และไม่มี late/variable · ที่เหลือทั้งหมดคือ Category II · ถ้าผู้ตรวจอ่าน variability เป็น <b>minimal</b> จะได้ Category II ซึ่งเริ่มด้วยการแก้ไขในครรภ์ชุดเดียวกัน จึงควรเขียนเหตุผลที่เลือกกำกับไว้",
+       "points": [
+        "Category III",
+        "เหตุผล: absent variability",
+        "เหตุผล: recurrent late deceleration"
+       ],
+       "kw": [
+        [
+         "cat(egory)?\\.? ?(iii|3)",
+         "(ประเภท|กลุ่ม) ?(3|iii)"
+        ],
+        [
+         "absent",
+         "variab.*(หาย|ไม่มี)",
+         "ไม่มี variab"
+        ],
+        [
+         "late"
+        ]
+       ],
+       "crit": [
+        0
+       ],
+       "tags": [
+        "efm"
+       ]
+      },
+      {
+       "gray": "3. management ในกรณีนี้",
+       "q": "How would you manage this patient now?",
+       "marks": 4,
+       "rubric": "ได้ = หยุด oxytocin + ตะแคง + สารน้ำ + หาสาเหตุ และจบที่คลอดเร็วที่สุดเมื่อไม่ดีขึ้น · บางส่วน = มีแต่การแก้ไขในครรภ์ ไม่พูดเรื่องคลอด · ไม่ได้ = เฝ้าดูต่อหรือเพิ่ม oxytocin",
+       "key": "ไม่มีเฉลยในไฟล์ (เฉลยโดย Claude)",
+       "ans": "<b>ทำพร้อมกันทันที และแจ้งทีมสูติ วิสัญญี กุมารแพทย์ ห้องผ่าตัด</b><br>1. <b>หยุด oxytocin</b> (off ไม่ใช่แค่ลด)<br>2. <b>นอนตะแคงซ้าย</b> ไม่ดีขึ้นให้เปลี่ยนข้าง<br>3. <b>วัด BP ซ้ำ + Ringer’s lactate 500–1,000 mL IV bolus</b><br>4. <b>PV</b>: ดูปากมดลูก station, <b>cord prolapse</b> และเลือดออก · คลำมดลูกหา abruption<br>5. <b>Terbutaline 0.25 mg SC ครั้งเดียว</b> เมื่อมี tachysystole หรือระหว่างรอผ่าตัด ถ้าไม่มีข้อห้าม<br>6. <b>O<sub>2</sub></b>: RTCOG 2563 รวมไว้ในชุดแก้ไข แต่ ACOG 2025 ให้เฉพาะเมื่อแม่ SpO<sub>2</sub> ต่ำ<br>7. เตรียมผ่าตัดไปพร้อมกัน: NPO, IV เส้นใหญ่, CBC, จองเลือด, Foley, consent<br><b>ไม่ดีขึ้นโดยเร็ว → emergency cesarean section</b> เพราะเปิดเพียง 5 cm คลอดทางช่องคลอดเร็วไม่ได้ · เก็บ <b>umbilical cord blood gas</b> และให้กุมารแพทย์รับเด็ก",
+       "exp": "เป้าหมายคือ<b>เพิ่มเลือดไป intervillous space</b>: หยุดยาทำให้มดลูกพัก ตะแคงลดการกด IVC และสารน้ำเพิ่ม preload · ดูจาก strip ไม่มี tachysystole แต่ยังต้องหยุด oxytocin เพราะทุก contraction ทำให้ทารกแย่ลง · เลือกทางคลอดจาก<b>ทางที่เร็วที่สุด</b>: ยังไม่เปิดหมด = C/S, เปิดหมดและศีรษะต่ำพอ = vacuum/forceps · <b>amnioinfusion ใช้กับ recurrent variable</b> จึงไม่ใช่คำตอบของ late deceleration · ห้ามรอดูผลครบทุกขั้นก่อนแล้วค่อยเรียกทีมผ่าตัด",
+       "points": [
+        "หยุด oxytocin",
+        "ตะแคง / เปลี่ยนท่า",
+        "IV fluid bolus + แก้ความดันตก",
+        "PV หา cord prolapse และสาเหตุอื่น",
+        "Terbutaline / tocolytic เมื่อเหมาะสม",
+        "O2 (ระบุว่าแนวทางต่างกัน)",
+        "คลอดเร็วที่สุด / emergency cesarean เมื่อไม่ดีขึ้น",
+        "แจ้งทีมและกุมารแพทย์"
+       ],
+       "kw": [
+        [
+         "(หยุด|off|stop|discontinu).{0,20}(oxytocin|synto)"
+        ],
+        [
+         "ตะแคง",
+         "lateral",
+         "เปลี่ยนท่า"
+        ],
+        [
+         "bolus",
+         "ringer",
+         "สารน้ำ",
+         "iv fluid",
+         "\\brls?\\b"
+        ],
+        [
+         "\\bpv\\b",
+         "ตรวจภายใน",
+         "prolapse",
+         "abruption"
+        ],
+        [
+         "terbutaline",
+         "tocoly"
+        ],
+        [
+         "o ?2\\b",
+         "oxygen",
+         "ออกซิเจน"
+        ],
+        [
+         "cesarean",
+         "caesarean",
+         "c/s",
+         "ผ่าคลอด",
+         "ผ่าตัดคลอด"
+        ],
+        [
+         "กุมาร",
+         "แจ้ง",
+         "pediatric",
+         "วิสัญญี"
+        ]
+       ],
+       "crit": [
+        0,
+        6
+       ],
+       "tags": [
+        "efm"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "set": "MDCU75",
+   "ro": "RoD",
+   "file": "OS75D",
+   "orig": "MEQ 2",
+   "page": 1,
+   "title": "Written case — summarize an antenatal file in the labor room",
+   "stem": "A 37-year-old woman arrives at the labor room with mild contractions. Her antenatal file is summarized below.<br><table><tr><th>Sheet</th><th>Record</th></tr><tr><td>First visit, 10 March 2022</td><td>LMP not recalled. Ultrasound: live fetus, 12+0 weeks. Fourth pregnancy. 2014: vaginal birth at 34 weeks, 2,100 g, alive. 2018: cesarean at 39 weeks for breech, alive. 2020: miscarriage at 8 weeks. Height 156 cm, pre-pregnancy weight 80 kg. Anaphylaxis after a penicillin injection</td></tr><tr><td>Laboratory</td><td>Hb 11.4 g/dL, MCV 76 fL, Hb typing EA; husband Hb A2 5.6%, MCV 65 fL. HBsAg positive; anti-HIV and syphilis test negative; O, Rh positive</td></tr><tr><td>26 weeks</td><td>100-g OGTT 92/196/172/130 mg/dL; on diet, later glucose at target</td></tr><tr><td>20, 32 and 36 weeks</td><td>BP 112/70, 118/74, 122/78 mmHg; Hb 10.2 g/dL at 32 weeks; vaginal–rectal GBS culture positive at 36 weeks</td></tr><tr><td>Ultrasound, 37 weeks</td><td>Breech, EFW 3,900 g (&gt; 90th percentile), anterior placenta with lower edge 1.2 cm from the internal os, AFI 14 cm</td></tr><tr><td>Today, 8 September 2022</td><td>94 kg. BP 146/92, 4 hours later 148/94 mmHg; urine protein 2+; no headache; platelets, creatinine, AST normal. FHR 140/min. No bleeding. No vaginal exam yet</td></tr></table>",
+   "gray": "MEQ 2 จงระบุ problem list ของแม่คนนี้ที่มาห้องคลอด (G_P_ GA__ wk pregnancy with …) (เป็นปึกของ ANC first visit, ANC follow up, กระดาษ ultrasound รวมกันประมาณ 5-6 แผ่นได้ สรุปมี problem ประมาณ 14-15 อย่าง)",
+   "notes": "<b>โจทย์ที่พิมพ์ในไฟล์ (หน้า 1):</b> MEQ 2 จงระบุ problem list ของแม่คนนี้ที่มาห้องคลอด (G_P_ GA__ wk pregnancy with …) (เป็นปึกของ ANC first visit, ANC follow up, กระดาษ ultrasound รวมกันประมาณ 5-6 แผ่นได้ สรุปมี problem ประมาณ 14-15 อย่าง)<br><b>คีย์/บันทึกในไฟล์:</b> ไม่มีรายการคำตอบ จดไว้แค่ว่าเป็นปึกของ ANC first visit, ANC follow up, กระดาษ ultrasound รวมกันประมาณ 5-6 แผ่น สรุปมี problem ประมาณ 14-15 อย่าง<br><b>ลายมือ/สไลด์ที่แปะ:</b> ไม่มี<br><b>ที่ปรับในเว็บ:</b> แต่งใบฝากครรภ์ ผลเลือด และ ultrasound ทั้ง 6 แผ่นเป็นตาราง ให้ได้ 15 ปัญหาใกล้กับจำนวนที่ผู้จดบอก · แยกการเขียน G_P_ GA__ ออกเป็นข้อย่อยแรก",
+   "interp": "ปึกใบฝากครรภ์ 6 แผ่นของหญิง 37 ปีที่มาถึงห้องคลอด ให้ย่อเป็นประโยคเดียวแบบ <b>G_P_ GA__ with …</b> คะแนนอยู่ที่<b>แปลค่าดิบเป็นชื่อปัญหาให้ครบราว 15 ข้อ</b> ใน 5 นาที และเห็นว่าหลายข้อรวมกันเปลี่ยนทางคลอด",
+   "trap": "เวลาหมดเพราะเขียนคำอธิบายยาว ให้ใช้<b>ชื่อปัญหาล้วน ๆ</b> ไล่ทีละแผ่นแล้วใส่เลขกำกับ · แผ่นที่คนมักเปิดผ่านคือ <b>ผลเลือดสามี</b>กับช่องแพ้ยา และอย่าลืมเทียบน้ำหนักวันนี้กับน้ำหนักก่อนตั้งครรภ์ เพราะไม่มีใครเขียนสรุปไว้ให้",
+   "summary": [
+    "แกน: <b>GPA + GA → ประวัติ → ร่างกาย → แลป → ultrasound</b> ไล่ตามแผ่น แปลทุกค่าเป็นชื่อโรค",
+    "เส้นตัดที่ใช้บ่อย: <b>อายุ ≥ 35 · BMI ≥ 30 · Hb &lt; 11/10.5/11</b> ตามไตรมาส · รก &lt; 2 cm จาก os = low-lying",
+    "น้ำหนักควรเพิ่ม: <b>BMI ปกติ 11.5–16 kg · BMI ≥ 30 เพียง 5–9 kg</b>",
+    "GDM: 100-g OGTT <b>ผิดตั้งแต่ 2 ค่า</b> · A1 = คุมอาหารได้ · A2 = ต้องใช้ยา",
+    "<b>Preeclampsia ที่ 37 สัปดาห์ขึ้นไป = ให้คลอด</b> เฝ้า severe features และพิจารณา MgSO<sub>4</sub>",
+    "GBS บวกแต่ผ่าคลอดก่อนเจ็บครรภ์และน้ำยังไม่เดิน = <b>ไม่ต้องให้ยากัน GBS</b> · แพ้รุนแรงใช้ clindamycin เมื่อเชื้อไว ไม่งั้น vancomycin",
+    "ผ่าคลอดซ้ำร่วมกับรกต่ำด้านหน้า: ดู <b>placenta accreta spectrum</b> จองเลือด และเลี่ยง methylergometrine"
+   ],
+   "opinion": "ไฟล์ไม่มีคีย์ มั่นใจสูงว่า<b>วิธีไล่และเกณฑ์แต่ละข้อถูก</b> แต่ความมั่นใจต่ำว่าของจริงมีปัญหาชุดเดียวกัน เพราะ<b>เว็บแต่งเอกสารทั้งหมด</b> ตอนสอบเขียนเกินไว้ก่อน เช่น history of abortion หรือ AMA แม้คิดว่าเล็กน้อย เพราะให้คะแนนรายข้อ และวางข้อที่ต้องจัดการวันนี้ไว้ต้นรายการ",
+   "mnemonic": "<b>\"ประวัติ 4 · ร่างกาย 3 · แลป 5 · US 3\"</b> = 15 ข้อ · P อ่านว่า <b>\"ครบ–ก่อน–แท้ง–อยู่\"</b>",
+   "variants": [
+    "ใบเดียวกันแต่ BP 168/112 สองครั้งและปวดศีรษะ → <b>preeclampsia with severe features</b> ให้ MgSO<sub>4</sub> และยาลดความดัน",
+    "OGTT 98/190/160/120 คุมอาหารแล้ว fasting ยัง 110 → <b>GDM A2</b> เริ่ม insulin",
+    "แม่ Hb typing EE สามี Hb typing EA MCV 78 → <b>ไม่ใช่คู่เสี่ยงโรครุนแรง</b> ให้คำปรึกษาได้",
+    "HBsAg บวก HBV DNA สูงตอน 28 สัปดาห์ → เริ่ม <b>tenofovir</b> และทารกได้ HBIG + วัคซีนใน 12 ชม."
+   ],
+   "sec": "OSCE",
+   "topic": "case",
+   "seen": "MDCU76 RoB ข้อ 5 และ RoD ข้อ 6 (โครงเดียวกัน รายการปัญหาต่างกัน)",
+   "flag": "⚠ ไฟล์ไม่มีเอกสารจริงและไม่มีรายการคำตอบ เว็บแต่งใบฝากครรภ์ ผลเลือด และ ultrasound ทั้งหมด ให้มี 15 ปัญหาตามจำนวนที่ผู้จดบอก",
+   "parts": [
+    {
+     "subs": [
+      {
+       "gray": "G_P_ GA__ wk pregnancy",
+       "q": "State her gravidity, parity and gestational age today.",
+       "marks": 2,
+       "rubric": "ได้ = ถูกทั้ง G, P และ GA 38 สัปดาห์ · บางส่วน = ผิดไป 1 ส่วน เช่น ลืมนับแท้ง · ไม่ได้ = ผิดทั้ง P และ GA",
+       "key": "ไม่มีเฉลยในไฟล์ (เฉลยโดย Claude)",
+       "ans": "<b>G4P1-1-1-2 GA 38 weeks by first-trimester ultrasound</b><br>• <b>G4</b> = ครรภ์ที่ 4 · <b>P1-1-1-2</b> = ครบกำหนด 1 (2018) – ก่อนกำหนด 1 (2014) – แท้ง 1 (2020) – มีชีวิต 2<br>• <b>GA</b>: 10 มีนาคม = 12 สัปดาห์ → 8 กันยายน ห่างกัน 182 วัน = 26 สัปดาห์ → <b>12 + 26 = 38 สัปดาห์ 0 วัน</b>",
+       "exp": "ตัวเลข P สี่ตัวเรียงเป็น <b>Term – Preterm – Abortion – Living</b> · คลอดที่ 34 สัปดาห์นับเป็น preterm แม้ลูกรอด ส่วน 8 สัปดาห์นับเป็น abortion · แม่จำ LMP ไม่ได้ จึงใช้ <b>ultrasound ไตรมาสแรกซึ่งแม่นที่สุด</b> (คลาดเคลื่อนราว 5–7 วัน) และห้ามคำนวณใหม่จากขนาดทารกตอน 37 สัปดาห์ เพราะทารกตัวโตจะทำให้อายุครรภ์เกินจริง · อายุครรภ์ต้องถูกก่อน เพราะใช้ตัดสินทั้ง LGA, เวลาคลอด และ term/preterm",
+       "points": [
+        "G4",
+        "P1-1-1-2",
+        "GA 38 weeks"
+       ],
+       "kw": [
+        [
+         "\\bg ?4",
+         "gravida 4",
+         "ครรภ์ที่ 4"
+        ],
+        [
+         "1 ?[-–] ?1 ?[-–] ?1 ?[-–] ?2"
+        ],
+        [
+         "38 ?(\\+ ?0|week|wk|สัปดาห์)"
+        ]
+       ],
+       "crit": [
+        1,
+        2
+       ],
+       "tags": [
+        "case"
+       ]
+      },
+      {
+       "gray": "จงระบุ problem list ของแม่คนนี้ที่มาห้องคลอด (… pregnancy with …) สรุปมี problem ประมาณ 14-15 อย่าง",
+       "q": "List all of the problems that complete the heading \"pregnancy with …\".",
+       "marks": 8,
+       "rubric": "ได้ = 13–15 ข้อ เขียนเป็นชื่อปัญหา และมี preeclampsia, previous C/S กับ low-lying placenta · บางส่วน = 8–12 ข้อ หรือเขียนแค่ค่าผิดปกติ · ไม่ได้ = น้อยกว่า 8 ข้อหรือไม่มี preeclampsia",
+       "key": "ไม่มีเฉลยในไฟล์ (เฉลยโดย Claude)",
+       "ans": "<b>ประวัติ</b><br>1. <b>Advanced maternal age</b> (37 ปี, ≥ 35)<br>2. <b>Previous cesarean section</b> 1 ครั้ง<br>3. <b>Previous preterm birth</b> (34 สัปดาห์)<br>4. <b>Penicillin allergy (anaphylaxis)</b><br><b>ตรวจร่างกาย</b><br>5. <b>Pre-pregnancy obesity</b> (BMI 80/1.56<sup>2</sup> = 32.9)<br>6. <b>Excessive weight gain</b> (+14 kg, ควรได้ 5–9 kg)<br>7. <b>Preeclampsia without severe features</b> (≥ 140/90 สองครั้งห่าง 4 ชม. + protein 2+)<br><b>ผลเลือดและเพาะเชื้อ</b><br>8. <b>Anemia</b> (Hb 10.2 ในไตรมาส 3, &lt; 11)<br>9. <b>Hb E trait + สามี β-thalassemia trait = couple at risk</b><br>10. <b>HBsAg positive (chronic HBV/HBV carrier)</b><br>11. <b>GDM A1</b> (คุมอาหารได้)<br>12. <b>GBS colonization</b><br><b>Ultrasound</b><br>13. <b>Breech presentation</b><br>14. <b>LGA fetus / suspected macrosomia</b> (EFW 3,900 g &gt; P90)<br>15. <b>Low-lying placenta</b> (1.2 cm จาก internal os) ด้านหน้าและเคยผ่าคลอด → ต้องหา <b>placenta accreta spectrum</b><br><b>ผลต่อวันนี้</b>: คลอดโดย <b>cesarean section</b>, ห้าม PV, เลี่ยง penicillin, เตรียมเลือดและทีมเด็ก",
+       "exp": "แต่ละข้อเปลี่ยนแผนวันนี้ · <b>เคยผ่าคลอด + ท่าก้น + รกต่ำ</b> = ผ่าคลอดครั้งนี้ และเตรียมเลือดเผื่อรกฝังลึก · preeclampsia ตั้งแต่ 37 สัปดาห์ = ให้คลอด และ<b>ห้าม methylergometrine</b> · OGTT 92/196/172/130 ผิด 2 ค่าจากเกณฑ์ 95/180/155/140 · <b>คู่ Hb E กับ β-thal trait ลูกเสี่ยง β-thal/Hb E 25%</b> ไม่ได้ตรวจก่อนคลอดจึงต้องตรวจทารกภายหลัง · HBsAg บวก: ทารกได้ HBIG + วัคซีนใน 12 ชม. · แพ้ penicillin แบบ anaphylaxis กระทบทั้งยากัน GBS และยาก่อนผ่าตัด · ทารกของแม่ GDM ตัวโตต้องติดตามน้ำตาล",
+       "points": [
+        "Advanced maternal age",
+        "Previous cesarean section",
+        "Previous preterm birth",
+        "Penicillin allergy",
+        "Obesity",
+        "Excessive weight gain",
+        "Preeclampsia without severe features",
+        "Anemia",
+        "Hb E trait / couple at risk",
+        "HBsAg positive",
+        "GDM A1",
+        "GBS colonization",
+        "Breech presentation",
+        "LGA / macrosomia",
+        "Low-lying placenta"
+       ],
+       "kw": [
+        [
+         "advanced maternal",
+         "elderly",
+         "\\bama\\b",
+         "อายุ.*(37|35|มาก)"
+        ],
+        [
+         "(prev|prior|เคย).{0,15}(c/s|cesarean|caesarean|ผ่าคลอด)"
+        ],
+        [
+         "(prev|prior|history|เคย).{0,20}(preterm|ก่อนกำหนด)"
+        ],
+        [
+         "allerg",
+         "แพ้",
+         "anaphyla"
+        ],
+        [
+         "obes",
+         "อ้วน",
+         "\\bbmi\\b"
+        ],
+        [
+         "weight gain",
+         "น้ำหนัก.*(เพิ่ม|ขึ้น|เกิน)"
+        ],
+        [
+         "pre-?eclampsia",
+         "ครรภ์เป็นพิษ"
+        ],
+        [
+         "an(a)?emia",
+         "ซีด",
+         "โลหิตจาง"
+        ],
+        [
+         "couple at risk",
+         "คู่เสี่ยง",
+         "hb ?e",
+         "thal"
+        ],
+        [
+         "hbs ?ag",
+         "hepatitis b",
+         "\\bhbv\\b",
+         "ตับอักเสบ"
+        ],
+        [
+         "\\bgdm",
+         "gestational diab",
+         "เบาหวาน"
+        ],
+        [
+         "\\bgbs\\b",
+         "group b strep"
+        ],
+        [
+         "breech",
+         "ท่าก้น"
+        ],
+        [
+         "\\blga\\b",
+         "macrosom",
+         "large for",
+         "ตัวโต"
+        ],
+        [
+         "low.?lying",
+         "รก(เกาะ)?ต่ำ"
+        ]
+       ],
+       "crit": [
+        1,
+        6,
+        14
+       ],
+       "secs": [
+        [
+         "ประวัติ",
+         0,
+         26
+        ],
+        [
+         "ตรวจร่างกาย",
+         4,
+         24
+        ],
+        [
+         "ผลเลือดและเพาะเชื้อ",
+         7,
+         28
+        ],
+        [
+         "Ultrasound",
+         12,
+         22
+        ]
+       ],
+       "tags": [
+        "case"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "set": "MDCU75",
+   "ro": "RoD",
+   "file": "OS75D",
+   "orig": "MEQ 3",
+   "page": 2,
+   "title": "Labor record — a term nullipara on oxytocin since admission",
+   "stem": "A 27-year-old woman, G1P0 at 39 weeks of gestation, was admitted to the labor room at 08:00. Height 160 cm, BMI 24 kg/m<sup>2</sup>, singleton in vertex presentation, estimated fetal weight 3,300 g. Epidural analgesia was started at 12:00. Her labor record is shown; it is now 18:00.<br><table><tr><th>Time</th><th>Cervix</th><th>Station</th><th>Position</th><th>Contractions</th><th>Oxytocin (mU/min)</th></tr><tr><td>08:00</td><td>3 cm</td><td>−2</td><td>LOT</td><td>every 6 min, 25 s</td><td>started at 2</td></tr><tr><td>10:00</td><td>4 cm</td><td>−2</td><td>LOT</td><td>every 5 min, 30 s</td><td>6</td></tr><tr><td>12:00</td><td>5 cm</td><td>−1</td><td>LOT</td><td>every 4 min, 35 s</td><td>10</td></tr><tr><td>14:00</td><td>6 cm</td><td>0</td><td>LOP</td><td>every 3 min, 45 s</td><td>14</td></tr><tr><td>16:00</td><td>7 cm</td><td>+1</td><td>OP</td><td>every 2–2.5 min, 55 s</td><td>18</td></tr><tr><td>18:00</td><td>8 cm</td><td>+2</td><td>OP</td><td>every 2–2.5 min, 60 s</td><td>20</td></tr></table>The membranes were intact until they ruptured at 14:00 with clear fluid. Fetal heart rate was category I and vital signs were normal throughout. At 18:00 there is caput 1+ and molding 1+, and the pelvis is clinically adequate.",
+   "gray": "MEQ 3 Labor record (ช่วงแรกดู uterine atony ทำ augment ไปตั้งแต่แรกๆ เหมือนหลังๆมีเปลี่ยนมาเป็น OP พร้อม UC interval 2 min กว่าๆ แต่ descend ดีอยู่) 1. ให้วิจารณ์ว่ามีอะไรผิดปกติ 2. มี factor อะไรที่ทำให้เกิดข้อผิดพลาดอันนั้น 3. จริงๆแล้วควรจะ treat ยังไง",
+   "notes": "<b>โจทย์ที่พิมพ์ในไฟล์ (หน้า 2):</b> MEQ 3 Labor record (ช่วงแรกดู uterine atony ทำ augment ไปตั้งแต่แรกๆ เหมือนหลังๆมีเปลี่ยนมาเป็น OP พร้อม UC interval 2 min กว่าๆ แต่ descend ดีอยู่) 1. ให้วิจารณ์ว่ามีอะไรผิดปกติ 2. มี factor อะไรที่ทำให้เกิดข้อผิดพลาดอันนั้น 3. จริงๆแล้วควรจะ treat ยังไง<br><b>คีย์/บันทึกในไฟล์:</b> ไม่มีคีย์คำตอบ ผู้จดเล่ารูปไว้ว่า \"ช่วงแรกดู uterine atony ทำ augment ไปตั้งแต่แรกๆ เหมือนหลังๆมีเปลี่ยนมาเป็น OP พร้อม UC interval 2 min กว่าๆ แต่ descend ดีอยู่\"<br><b>ลายมือ/สไลด์ที่แปะ:</b> ไม่มีรูป labor record ในไฟล์<br><b>ที่ปรับในเว็บ:</b> แต่งประวัติและตัวเลขในตารางทั้งหมดให้ตรงกับที่ผู้จดเล่า · คำว่า uterine atony ในไฟล์ใช้กับมดลูกไม่หดตัวหลังคลอด ช่วงรอคลอดเรียก uterine inertia หรือ hypotonic contraction เฉลยจึงใช้คำหลัง",
+   "interp": "บันทึกคลอดครรภ์แรกที่ได้ oxytocin ตั้งแต่แรกรับ ช่วงแรกมดลูกบีบไม่ดี ช่วงหลังบีบถี่และท้ายทอยหันไปด้านหลัง แต่<b>ปากมดลูกยังเปิดและศีรษะยังลง</b> ถามสามชั้น คือผิดปกติอะไร <b>เพราะอะไร และควรดูแลอย่างไรแทน</b>",
+   "trap": "ตอบแต่ชื่อความผิดปกติแล้วลืม<b>วิจารณ์การให้ยา</b> ทั้งที่โจทย์ใช้คำว่าข้อผิดพลาด · ตอนให้แผนอย่ามองแค่คอลัมน์ปากมดลูก ต้อง<b>ดู station คู่กันเสมอ</b> <b>เปิดช้าแต่ลงดีรอได้</b> เปิดช้าและไม่ลงต้องหาสาเหตุแล้วคิดถึงการผ่า",
+   "summary": [
+    "แกน: <b>inertia ช่วงแรก → เร่งเร็วเกิน → OP ช่วงหลัง</b> แต่ยังลงดี จึงรอคลอดทางช่องคลอด",
+    "แบ่งระยะก่อน: <b>&lt; 6 cm = latent, ≥ 6 cm = active</b> ตาม ACOG 2024 แล้วค่อยคำนวณ cm/ชม.",
+    "แรงที่พอ: <b>≥ 200 Montevideo units</b> เมื่อใส่ IUPC หรือ 3–5 ครั้ง/10 นาทีเมื่อวัดภายนอก",
+    "สงสัย OP: <b>ปวดหลังมาก อยากเบ่งก่อนเปิดหมด</b> คลำ anterior fontanel ได้ด้านหน้า",
+    "ผลของ OP ค้าง: second stage ยาว <b>3rd–4th degree tear</b> และคลอดด้วยหัตถการมากขึ้น",
+    "Oxytocin: ใช้ infusion pump + EFM ต่อเนื่อง ดู <b>water intoxication</b> เมื่อให้ขนาดสูงนานในสารน้ำไม่มีเกลือ",
+    "ตรวจซ้ำทุกครั้งให้จดครบ <b>dilatation, station, position, caput, molding</b> ถ้า caput หนาขึ้นแต่กระดูกศีรษะไม่ลง แปลว่าลงหลอก"
+   ],
+   "opinion": "ไฟล์ไม่มีคีย์และไม่มีรูป <b>ความมั่นใจสูงเรื่อง inertia, OP และการรอคลอดต่อ</b> เพราะผู้จดเขียนเอง แต่ปานกลางเรื่องเปิดช้าเพราะตัวเลขเว็บแต่ง ตอนสอบใช้คำ <b>uterine inertia แทน uterine atony</b> ที่ไฟล์เขียน และวิจารณ์ทั้งการคลอดกับการให้ยาแยกเป็นสองหัวข้อ",
+   "mnemonic": "<b>\"ลงอยู่ = รอได้ · ไม่ลง = ไล่ 3P\"</b> และ oxytocin <b>\"พอแล้วให้หยุดเพิ่ม\"</b> ไม่ใช่เพิ่มตามนาฬิกา",
+   "variants": [
+    "หญิงคนเดียวกันตอน 20:00 บีบ 7 ครั้ง/10 นาที เริ่มมี late deceleration → <b>หยุด oxytocin</b> ตะแคง ให้สารน้ำ ± terbutaline",
+    "เปิดหมด เบ่งมา 3 ชั่วโมง OP ค้าง +2 → <b>manual rotation แล้วช่วยคลอดด้วยหัตถการ</b>",
+    "G1 เปิด 2 cm เจ็บห่าง 8 นาทีมา 10 ชั่วโมง FHR ปกติ → <b>พัก บรรเทาปวด ประเมินซ้ำ</b> ไม่ผ่าคลอด",
+    "เปิด 7 cm ไม่เปลี่ยน 4 ชั่วโมง 220 Montevideo units น้ำแตกแล้ว → <b>cesarean section</b> จาก arrest of dilatation"
+   ],
+   "sec": "OSCE",
+   "topic": "efm",
+   "seen": "MDCU76 RoB ข้อ 8, RoC ข้อ 4 และ RoD ข้อ 5 (อ่าน labor record เหมือนกัน ตารางต่างกัน)",
+   "flag": "⚠ ไฟล์ไม่มีรูป labor record ตัวเลขในตารางทั้งหมดเว็บแต่งให้ตรงกับที่ผู้จดเล่า",
+   "parts": [
+    {
+     "subs": [
+      {
+       "gray": "1. ให้วิจารณ์ว่ามีอะไรผิดปกติ",
+       "q": "Critique this labor record: what is abnormal?",
+       "marks": 4,
+       "rubric": "ได้ = ครบ inertia, เปิดช้า, OP และวิจารณ์การให้ oxytocin · บางส่วน = บอกแค่ความผิดปกติของการคลอด 2 ข้อ · ไม่ได้ = สรุปว่า arrest หรือ CPD",
+       "key": "ไม่มีเฉลยในไฟล์ (เฉลยโดย Claude)",
+       "ans": "<b>สิ่งที่ผิดปกติของการคลอด</b><br>1. <b>Uterine inertia (hypotonic contraction)</b> ช่วง 08:00–12:00: ห่าง 4–6 นาที นาน 25–35 วินาที (ควร 3–5 ครั้ง/10 นาที นาน 40–60 วินาที)<br>2. <b>Protracted active phase</b>: 6 → 8 cm ใช้ 4 ชม. = <b>0.5 cm/ชม.</b> (Friedman ครรภ์แรก ≥ 1.2) แต่ยังเปิดเพิ่มทุกครั้ง <b>จึงไม่ใช่ arrest</b><br>3. <b>Malposition: occiput posterior</b> ตั้งแต่ 14:00 (LOT → LOP → OP)<br><b>สิ่งที่ผิดปกติของการดูแล</b><br>4. <b>เริ่ม oxytocin ทันทีที่ 3 cm</b> ยังเป็น latent phase โดยไม่ได้ประเมินและดูแลประคับประคองก่อน<br>5. <b>เพิ่ม oxytocin ต่อถึง 20 mU/min ทั้งที่หดรัดตัวพอแล้ว</b>ตั้งแต่ 14:00–16:00 จนห่างแค่ 2–2.5 นาที (4–5 ครั้ง/10 นาที) ใกล้ tachysystole<br><b>สิ่งที่ยังดี</b>: descent −2 → +2, FHR Category I, ไม่มี CPD ชัด",
+       "exp": "อ่านทีละคอลัมน์จากบนลงล่าง: ปากมดลูก → station → position → contraction → ยา แล้วค่อยเชื่อมกัน · <b>ACOG CPG 8 (2024)</b> ให้ active phase เริ่มที่ 6 cm ช่วง 3–5 cm จึงช้าได้ตามปกติ ส่วนเกณฑ์ Friedman เริ่มนับเร็วกว่านั้นและจะเรียกว่าช้าตั้งแต่ต้น · <b>arrest of dilatation</b> ต้อง ≥ 6 cm น้ำแตกแล้ว และไม่เปิดเพิ่ม ≥ 4 ชม. เมื่อแรงพอ หรือ ≥ 6 ชม. เมื่อให้ oxytocin แล้วแรงยังไม่พอ · tachysystole คือเกิน 5 ครั้งใน 10 นาที ที่นี่ยังไม่เกิน แต่ไม่มีเหตุให้เพิ่มยาอีก",
+       "points": [
+        "Uterine inertia / hypotonic contraction ช่วงแรก",
+        "Protracted active phase",
+        "Occiput posterior (malposition)",
+        "เริ่ม oxytocin เร็วตั้งแต่ latent phase",
+        "เพิ่มยาต่อทั้งที่แรงพอ / interval 2 นาที ใกล้ tachysystole",
+        "Descent ยังดี ไม่ใช่ arrest"
+       ],
+       "kw": [
+        [
+         "inertia",
+         "hypotonic",
+         "inadequate",
+         "หดรัดตัวไม่"
+        ],
+        [
+         "protract",
+         "เปิดช้า"
+        ],
+        [
+         "occiput posterior",
+         "\\bop\\b",
+         "malposition"
+        ],
+        [
+         "latent",
+         "(เริ่ม|augment).*(เร็ว|ทันที|3 cm)"
+        ],
+        [
+         "tachysystole",
+         "4–5 ครั้ง",
+         "เพิ่ม oxytocin"
+        ],
+        [
+         "descent",
+         "ไม่ใช่ arrest",
+         "descend"
+        ]
+       ],
+       "crit": [
+        0,
+        2
+       ],
+       "tags": [
+        "efm"
+       ]
+      },
+      {
+       "gray": "2. มี factor อะไรที่ทำให้เกิดข้อผิดพลาดอันนั้น",
+       "q": "What factors led to these abnormalities?",
+       "marks": 2,
+       "rubric": "ได้ = ครบทั้ง Power, Passenger, Passage และพูดถึง epidural หรือการให้ oxytocin · บางส่วน = ได้ 2 ใน 3P · ไม่ได้ = ตอบ CPD อย่างเดียว",
+       "key": "ไม่มีเฉลยในไฟล์ (เฉลยโดย Claude)",
+       "ans": "<b>Power</b>: <b>latent phase ยังหดรัดตัวไม่ประสานกัน</b>, ถุงน้ำยังไม่แตก, กระเพาะปัสสาวะเต็ม ขาดน้ำ อ่อนเพลีย<br><b>Passenger</b>: <b>OP ทำให้ศีรษะก้มไม่ดี</b> เส้นผ่านศูนย์กลางใหญ่ขึ้นและกดปากมดลูกไม่สม่ำเสมอ<br><b>Passage</b>: เชิงกรานแบบ <b>anthropoid/android</b> ชวนให้เป็น OP<br><b>แม่และการดูแล</b>: <b>nulliparity</b>, <b>epidural analgesia</b> (พื้นเชิงกรานหย่อน หมุนช้า), นอนหงายตลอด, <b>ให้ oxytocin เร็วและปรับขนาดตามเวลาแทนที่จะปรับตามการหดรัดตัว</b>",
+       "exp": "ศีรษะหมุนมาด้านหน้าได้เพราะท้ายทอยไปชนพื้นเชิงกรานที่ตึงแล้วไถลไปข้างหน้า <b>พื้นเชิงกรานที่หย่อนจาก epidural หรือศีรษะที่ก้มไม่พอ</b>จึงหมุนช้าหรือหมุนไปด้านหลัง · OP ใช้ occipitofrontal ราว 11.5 cm แทน suboccipitobregmatic 9.5 cm · ครรภ์แรกพบ inertia บ่อยกว่าครรภ์หลัง · ความสัมพันธ์เป็นปัจจัยเสี่ยง ไม่ใช่สาเหตุแน่นอน จึง<b>ไม่ใช่เหตุให้งด epidural</b>",
+       "points": [
+        "Power: inertia / latent phase / ให้ยาเร็ว",
+        "Passenger: OP / ศีรษะก้มไม่ดี",
+        "Passage: รูปเชิงกราน",
+        "Epidural / nulliparity / นอนหงาย"
+       ],
+       "kw": [
+        [
+         "power",
+         "latent",
+         "inertia",
+         "หดรัดตัว"
+        ],
+        [
+         "passenger",
+         "\\bop\\b",
+         "deflex",
+         "ก้มไม่"
+        ],
+        [
+         "passage",
+         "anthropoid",
+         "android",
+         "เชิงกราน"
+        ],
+        [
+         "epidural",
+         "nullipar",
+         "ครรภ์แรก",
+         "นอนหงาย"
+        ]
+       ],
+       "crit": [
+        0
+       ],
+       "tags": [
+        "efm"
+       ]
+      },
+      {
+       "gray": "3. จริงๆแล้วควรจะ treat ยังไง",
+       "q": "How should she have been managed, and what should be done at 18:00?",
+       "marks": 4,
+       "rubric": "ได้ = ประคับประคอง latent phase, เร่งคลอดเมื่อมีข้อบ่งชี้โดยมีเป้าหมาย และตอนนี้รอคลอดต่อพร้อมช่วยหมุน · บางส่วน = บอกแต่แผนตอน 18:00 · ไม่ได้ = ผ่าคลอดทันทีหรือเพิ่ม oxytocin ต่อ",
+       "key": "ไม่มีเฉลยในไฟล์ (เฉลยโดย Claude)",
+       "ans": "<b>08:00 (latent phase)</b>: ยืนยันว่าเจ็บครรภ์จริง + FHR ปกติ → <b>ประคับประคองก่อน</b> ลุกเดิน เปลี่ยนท่า ดื่มน้ำ/IV fluid บรรเทาปวด ปัสสาวะให้ว่าง ตรวจซ้ำ 2–4 ชม. ยังไม่ต้องรีบเร่งคลอด<br><b>ถ้าหดรัดตัวไม่พอและไม่ก้าวหน้า</b>: ตัด CPD แล้ว <b>amniotomy</b> เมื่อศีรษะลงดี + <b>oxytocin เริ่ม 2 mU/min เพิ่ม 1–2 mU/min ทุก 30 นาที</b> จนได้ <b>3–5 ครั้ง/10 นาที นาน 40–60 วินาที แล้วคงขนาดไว้</b><br><b>18:00</b><br>1. <b>ไม่เพิ่ม oxytocin</b> คงหรือลดขนาด · หยุดถ้าเกิน 5 ครั้ง/10 นาทีหรือ FHR ผิดปกติ<br>2. <b>รอคลอดทางช่องคลอดต่อ</b> เพราะยังเปิดและลงดี + continuous EFM<br>3. ช่วยหมุน: ตะแคง คุกเข่าโน้มตัว สวนปัสสาวะ ยืนยันท่าด้วย ultrasound · PV ซ้ำใน 2 ชม.<br>4. เปิดหมดแล้วยัง OP ไม่ลงต่อ: <b>manual rotation</b> → vacuum/forceps เมื่อศีรษะต่ำพอ<br>5. <b>Cesarean section</b> เมื่อครบเกณฑ์ arrest, CPD ชัด หรือ Category III<br>6. เตรียมป้องกัน <b>PPH</b> เพราะได้ oxytocin มานาน",
+       "exp": "<b>Latent phase ที่ยังช้าไม่ใช่ข้อบ่งชี้ผ่าคลอด</b> และมักเข้า active phase ได้เองเมื่อให้เวลา · OP ส่วนใหญ่หมุนเป็น OA เอง พบราว 15–20% ตอนเริ่มคลอดแต่เหลือราว 5% ตอนคลอด จึงไม่ต้องผ่าเพราะ OP อย่างเดียว · ครรภ์แรกถือว่า second stage นานเมื่อเบ่งเกิน 3 ชม. (ACOG 2024) · เป้าของ oxytocin คือ<b>จำนวนและความนานของ contraction ไม่ใช่ตัวเลข mU/min</b> ให้เกินจะได้ tachysystole และรกขาดเลือด · oxytocin นานทำให้ตัวรับล้า หลังคลอดจึงเสี่ยง uterine atony",
+       "points": [
+        "Latent phase: ประคับประคองและประเมินซ้ำก่อน",
+        "Oxytocin ปรับตามเป้า 3–5 ครั้ง/10 นาที ไม่เพิ่มต่อ",
+        "Amniotomy เมื่อเหมาะสม",
+        "รอคลอดทางช่องคลอดต่อ + EFM",
+        "เปลี่ยนท่า / manual rotation",
+        "C/S เมื่อ arrest, CPD หรือ Cat III",
+        "เฝ้าระวัง PPH"
+       ],
+       "kw": [
+        [
+         "ประคับประคอง",
+         "latent",
+         "expectant",
+         "supportive"
+        ],
+        [
+         "ไม่เพิ่ม oxytocin",
+         "3–5 ครั้ง",
+         "(คง|ลด|หยุด).*oxytocin",
+         "titrat"
+        ],
+        [
+         "amniotomy",
+         "เจาะถุงน้ำ",
+         "\\barm\\b"
+        ],
+        [
+         "รอคลอด",
+         "ช่องคลอด",
+         "vaginal",
+         "observe"
+        ],
+        [
+         "manual rotation",
+         "เปลี่ยนท่า",
+         "ช่วยหมุน",
+         "ตะแคง"
+        ],
+        [
+         "cesarean",
+         "caesarean",
+         "c/s",
+         "ผ่าคลอด"
+        ],
+        [
+         "\\bpph\\b",
+         "ตกเลือด"
+        ]
+       ],
+       "crit": [
+        1,
+        3
+       ],
+       "tags": [
+        "efm"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "set": "MDCU75",
+   "ro": "RoD",
+   "file": "OS75D",
+   "orig": "MEQ 4",
+   "page": 2,
+   "title": "Painful ulcer near the anus in a woman at 20 weeks",
+   "stem": "A 20-year-old woman, G1P0 at 20 weeks of gestation, has had a painful ulcer near her anus for 1 week. She has no fever, no rash, and no known drug allergy. This is her first antenatal visit, and no blood tests have been done. A photograph of the examination finding is shown; only the ulcer on the left side of the picture is present in this patient.",
+   "gray": "MEQ 4 20 yo female GA 20 wk G1P0 with painful ulcer near anus (รูปแบบนี้แต่มีแค่ lesion อันเดียวทางซ้ายของรูป - บรรยาย lesion - โรค (บอก stage ด้วย) - Test อะไรยืนยัน 1 อัน - Investigation and management (เจาะเลือด confirm STD อื่นๆด้วย)",
+   "notes": "<b>โจทย์ที่พิมพ์ในไฟล์ (หน้า 2):</b> MEQ 4 20 yo female GA 20 wk G1P0 with painful ulcer near anus (รูปแบบนี้แต่มีแค่ lesion อันเดียวทางซ้ายของรูป - บรรยาย lesion - โรค (บอก stage ด้วย) - Test อะไรยืนยัน 1 อัน - Investigation and management (เจาะเลือด confirm STD อื่นๆด้วย)<br><b>คีย์/บันทึกในไฟล์ (ตัวเทา):</b> โรค \"(บอก stage ด้วย)\" · Investigation and management \"(เจาะเลือด confirm STD อื่นๆด้วย)\" · ไม่ได้จดชื่อโรคหรือชื่อ test<br><b>ลายมือ/สไลด์ที่แปะ:</b> รูปจากตำรา มีคำบรรยายใต้ภาพว่า \"FIGURE 27.5. Syphilis chancres. Note the punched-out appearance and rolled edges.\" ผู้จดบอกว่าข้อสอบจริงมีแผลเดียวทางซ้ายของรูป<br><b>ที่ปรับในเว็บ:</b> ตัดคำบรรยายใต้ภาพออกจากรูปโจทย์ (ภาพเต็มอยู่ในเฉลย) · เติมว่าเป็นมา 1 สัปดาห์ ไม่มีไข้ ไม่มีผื่น ไม่แพ้ยา ฝากครรภ์ครั้งแรก · แยก Investigation กับ management เป็นคนละข้อ",
+   "interp": "หญิงตั้งครรภ์ 20 สัปดาห์มีแผลข้างทวารหนัก 1 แผล ถามตั้งแต่บรรยายแผล ชื่อโรคพร้อมระยะ จนถึงการรักษา จุดที่ชวนสับสนคือ<b>โจทย์บอกว่าเจ็บ แต่หน้าตาแผลเป็นแบบขอบยก ก้นสะอาด</b> ต้องเลือกว่าจะเชื่ออะไรมากกว่า",
+   "trap": "คำว่า painful ชวนให้เขียน herpes แล้วให้ acyclovir จบ — ให้ดู<b>ขอบกับฐานแผลก่อนความเจ็บ</b> และจำว่าแผลอวัยวะเพศหรือทวารหนักทุกแผลในครรภ์<b>ต้องตรวจ syphilis เสมอ</b> อีกจุดคือเขียนแค่ syphilis โดยไม่บอกระยะ ทั้งที่ระยะเป็นตัวกำหนดจำนวนเข็ม",
+   "summary": [
+    "แกน: <b>แผลเดียว ขอบยกแข็ง ฐานสะอาด = primary syphilis</b> แม้จะเจ็บเพราะอยู่ข้างทวารหนัก",
+    "จำนวนเข็ม: <b>primary, secondary, early latent = 1 เข็ม · late latent หรือไม่รู้เวลา = 3 เข็ม</b>",
+    "Neurosyphilis หรือมีอาการตา หู: <b>aqueous penicillin G IV 10–14 วัน</b>",
+    "อ่านผลเลือด: <b>RPR ใช้ติดตาม · TPHA มักบวกตลอดชีวิต</b> จึงใช้ดูผลการรักษาไม่ได้",
+    "ทารกติดเชื้อ: <b>น้ำมูกปนเลือด ผื่นลอกฝ่ามือ ตับม้ามโต</b> ระยะหลัง Hutchinson teeth กระจกตาอักเสบ หูหนวก",
+    "Titer เพิ่ม <b>≥ 4 เท่า</b>หลังรักษา = ติดซ้ำหรือรักษาล้มเหลว ต้องประเมินใหม่และตรวจคู่อีกครั้ง",
+    "ใกล้คลอด: syphilis ที่รักษาครบ<b>ไม่ใช่ข้อบ่งชี้ผ่าคลอด</b> และให้นมได้เมื่อไม่มีแผลที่หัวนม"
+   ],
+   "opinion": "ตอบ <b>primary syphilis ความมั่นใจสูง</b> เพราะรูปในไฟล์มีคำกำกับว่า syphilis chancres แต่<b>โจทย์กับรูปขัดกัน</b>: โจทย์ว่าเจ็บ ขณะที่ chancre ทั่วไปไม่เจ็บ จึงยึดรูปและเขียน herpes กับ chancroid เป็น DDx ไว้ · test ยืนยันไฟล์ไม่มีคีย์ ตอบ dark-field หรือ TPHA ก็มีเหตุผลทั้งคู่",
+   "mnemonic": "<b>\"แผลเดียว ขอบแข็ง ก้นสะอาด = syphilis\"</b> · หนองเละ = chancroid · ตุ่มน้ำ = herpes · ในครรภ์ <b>\"P = Penicillin เท่านั้น\"</b>",
+   "variants": [
+    "หลังฉีดยา 8 ชั่วโมง ไข้ 38.8 °C หนาวสั่น ท้องแข็งเป็นพัก ๆ → <b>Jarisch–Herxheimer</b> ให้ยาลดไข้ เฝ้ามดลูกและ FHR",
+    "ไม่มีแผล RPR 1:8 TPHA บวก จำเวลาไม่ได้ ครรภ์ 24 สัปดาห์ → <b>benzathine penicillin G 3 เข็มห่างสัปดาห์</b>",
+    "เคยแพ้ penicillin แบบความดันตก แผลเหมือนกัน ครรภ์ 20 สัปดาห์ → <b>desensitization แล้วให้ penicillin</b>",
+    "Ultrasound ทารกตับโต ascites รกหนา → <b>สงสัยทารกติดเชื้อแล้ว</b> รักษาแม่ทันทีและส่ง MFM"
+   ],
+   "sec": "OSCE",
+   "topic": "spot",
+   "img": "qos75d_4",
+   "kimg": [
+    "kos75d_4"
+   ],
+   "imgNote": "ภาพถ่ายบริเวณ perineum และรอบทวารหนัก (ท่า lithotomy) — ข้อสอบจริงมีเฉพาะแผลทางซ้ายของรูป",
+   "imgFull": "แผลรูปรีที่ perineum ชิดขอบหน้าของ anus ขอบเขตชัดแบบ punched-out ขอบยกม้วน ฐานสะอาดสีแดง = syphilitic chancre · แผลทางขวาของรูปเป็นแผลแบบเดียวกันอีกแผล ซึ่งไม่มีในข้อสอบ",
+   "flag": "⚠ โจทย์ในไฟล์เขียนว่าแผลเจ็บ แต่รูปที่แปะเป็น syphilitic chancre ซึ่งมักไม่เจ็บ เฉลยยึดตามรูปและคำใต้ภาพ",
+   "parts": [
+    {
+     "subs": [
+      {
+       "gray": "บรรยาย lesion",
+       "q": "Describe the lesion on the left side of the picture.",
+       "marks": 3,
+       "rubric": "ได้ = จำนวน ตำแหน่ง ขอบ และฐานครบ · บางส่วน = บอก 2–3 อย่าง · ไม่ได้ = ตอบชื่อโรคโดยไม่บรรยาย",
+       "key": "ไม่มีเฉลยในไฟล์ (เฉลยโดย Claude)",
+       "ans": "<b>Single ulcer</b> (แผลเดียว) ที่ <b>perineum ชิดขอบหน้าของ anus ค่อนไปทางขวาของผู้ป่วย</b> · รูปร่าง<b>รี ขอบเขตชัด แบบ punched-out</b> · <b>ขอบนูนม้วน (raised, rolled edge)</b> · <b>ฐานสะอาด</b> สีแดงสด มีคราบเหลืองบาง ๆ เล็กน้อย ไม่มีเนื้อตายหรือหนองข้น · ไม่เห็น vesicle และผิวหนังรอบ ๆ ไม่แดงลาม<br><b>ต้องตรวจเพิ่ม</b>: คลำว่าขอบ<b>แข็ง (indurated)</b> หรือไม่ วัดขนาดเป็น cm และคลำ <b>inguinal lymph node</b>",
+       "exp": "บรรยายแผลให้ครบด้วยลำดับ <b>จำนวน – ตำแหน่ง – ขนาด/รูปร่าง – ขอบ – ฐาน – ผิวรอบ ๆ – ต่อมน้ำเหลือง</b> · ด้านซ้ายของรูปคือด้านขวาของผู้ป่วย เพราะถ่ายในท่า lithotomy · <b>ขอบยกแข็งกับฐานสะอาด</b>เป็นคำที่ชี้โรค จึงห้ามข้าม ส่วนความแข็งดูจากรูปไม่ได้ ต้องเขียนว่าคลำ · เขียนเฉพาะสิ่งที่เห็นก่อน แล้วค่อยบอกชื่อโรคในข้อถัดไป",
+       "points": [
+        "Single ulcer",
+        "ตำแหน่ง perineum/perianal",
+        "ขอบเขตชัด punched-out",
+        "ขอบนูน/ม้วน/แข็ง",
+        "ฐานสะอาด สีแดง"
+       ],
+       "kw": [
+        [
+         "single",
+         "แผลเดียว",
+         "solitary"
+        ],
+        [
+         "perine",
+         "perianal",
+         "anus",
+         "ทวาร"
+        ],
+        [
+         "punched",
+         "ขอบเขตชัด",
+         "well.?defined"
+        ],
+        [
+         "rolled",
+         "raised",
+         "indurat",
+         "ขอบ(นูน|ยก|แข็ง)"
+        ],
+        [
+         "clean",
+         "ฐานสะอาด"
+        ]
+       ],
+       "crit": [
+        0,
+        3
+       ],
+       "tags": [
+        "spot"
+       ]
+      },
+      {
+       "gray": "โรค (บอก stage ด้วย)",
+       "q": "What is the most likely diagnosis, including the stage of the disease?",
+       "marks": 2,
+       "rubric": "ได้ = primary syphilis ระบุ stage · บางส่วน = syphilis แต่ไม่บอก stage · ไม่ได้ = herpes, chancroid หรือ fissure",
+       "key": "\"บอก stage ด้วย\" · คำใต้ภาพ: Syphilis chancres",
+       "ans": "<b>Primary syphilis (chancre)</b> ที่บริเวณ perianal ใน <b>G1P0 GA 20 weeks</b> เชื้อ <i>Treponema pallidum</i><br>วินิจฉัยแยกโรคที่ต้องตัด: <b>genital herpes, chancroid</b> เพราะแผลเจ็บ",
+       "exp": "Stage <b>primary</b> เพราะยังเป็นแผลตรงจุดที่เชื้อเข้า ไม่มีผื่น ไข้ หรือ condyloma lata ซึ่งเป็น secondary · ระยะฟักราว 3 สัปดาห์ (10–90 วัน) · แผลหายเองใน 3–6 สัปดาห์ทั้งที่เชื้อยังอยู่ · <b>Chancre ทั่วไปไม่เจ็บ</b> แต่ที่รอบทวารหนักเจ็บได้จากการเสียดสี ถ่ายอุจจาระ หรือติดเชื้อแบคทีเรียซ้ำ จึง<b>ไม่ใช้ความเจ็บตัด syphilis ทิ้ง</b>",
+       "points": [
+        "Syphilis / chancre",
+        "ระบุ primary stage"
+       ],
+       "kw": [
+        [
+         "syphilis",
+         "chancre\\b",
+         "ซิฟิลิส"
+        ],
+        [
+         "primary",
+         "ระยะ(ที่)? ?(1|แรก)",
+         "ปฐมภูมิ"
+        ]
+       ],
+       "crit": [
+        0,
+        1
+       ],
+       "tags": [
+        "spot"
+       ]
+      },
+      {
+       "gray": "Test อะไรยืนยัน 1 อัน",
+       "q": "Name one test that confirms the diagnosis.",
+       "marks": 1,
+       "rubric": "ได้ = dark-field, PCR จากแผล หรือ treponemal test (TPHA/FTA-ABS) · บางส่วน = ตอบ VDRL/RPR อย่างเดียว · ไม่ได้ = Tzanck หรือ Gram stain",
+       "key": "ไม่มีเฉลยในไฟล์ (เฉลยโดย Claude)",
+       "ans": "<b>Dark-field microscopy</b> ของน้ำเหลืองจากก้นแผล เห็น <b>spirochete เคลื่อนแบบเกลียว</b><br>ใช้แทนได้ 1 อย่าง: <b><i>T. pallidum</i> PCR จากแผล</b> หรือ treponemal test ในเลือด (<b>TPHA/FTA-ABS</b>) เมื่อไม่มีกล้อง",
+       "exp": "ระยะ primary มีเชื้ออยู่ที่แผลมาก <b>การเห็นเชื้อจากแผลจึงยืนยันได้ตั้งแต่วันที่เลือดยังลบ</b> · VDRL/RPR เป็นเพียงการคัดกรอง ต้องรอ antibody จึงอาจลบในสัปดาห์แรก ๆ และบวกลวงได้ในครรภ์หรือ SLE · แผลใกล้ทวารหนักอาจปนเปื้อน spirochete ประจำถิ่นของลำไส้ จึงต้องเช็ดแผลให้สะอาดก่อนเก็บ และ <b>PCR จะจำเพาะกว่า</b>",
+       "points": [
+        "Dark-field microscopy / PCR / treponemal test"
+       ],
+       "kw": [
+        [
+         "dark.?field",
+         "\\bpcr\\b",
+         "tpha",
+         "fta",
+         "treponemal"
+        ]
+       ],
+       "crit": [
+        0
+       ],
+       "tags": [
+        "spot"
+       ]
+      },
+      {
+       "gray": "Investigation (เจาะเลือด confirm STD อื่นๆด้วย)",
+       "q": "What other investigations would you send?",
+       "marks": 2,
+       "rubric": "ได้ = VDRL/RPR titer + anti-HIV + HBsAg และตรวจทารก · บางส่วน = ตรวจแต่ syphilis · ไม่ได้ = ไม่ส่งตรวจ STI อื่น",
+       "key": "\"เจาะเลือด confirm STD อื่นๆด้วย\"",
+       "ans": "<b>เลือดของ syphilis</b>: <b>VDRL/RPR พร้อม titer ในวันที่ฉีดยา</b> + TPHA/FTA-ABS<br><b>STI อื่น</b>: <b>anti-HIV, HBsAg</b>, anti-HCV, NAAT for gonorrhea/chlamydia และ <b>HSV PCR จากแผล</b><br><b>ฝากครรภ์ครั้งแรก</b>: CBC, MCV/DCIP, ABO/Rh, UA/urine culture<br><b>ทารก</b>: ultrasound ดูอายุครรภ์ ความผิดปกติ และสัญญาณติดเชื้อ (<b>ตับโต รกหนา ascites, hydrops</b>)<br>ผลลบให้<b>ตรวจเลือดซ้ำ</b> เพราะอาจอยู่ใน window period",
+       "exp": "Titer วันเริ่มรักษาเป็น<b>ค่าตั้งต้นสำหรับดูว่าลดลง ≥ 4 เท่าหรือไม่</b> ขาดค่านี้จะติดตามไม่ได้ · แผลเปิดทำให้รับและแพร่ HIV ง่ายขึ้นจึงต้องตรวจทุกราย · HSV ต้องส่งเพราะแผลเจ็บ และเปลี่ยนแผนตอนใกล้คลอด · เกิน 20 สัปดาห์ทารกเริ่มตอบสนองต่อเชื้อ จึงเห็นความผิดปกติใน ultrasound ได้ · ตรงกับบันทึกในไฟล์ที่ย้ำให้เจาะเลือดหา STD อื่นด้วย",
+       "points": [
+        "VDRL/RPR titer",
+        "Anti-HIV",
+        "HBsAg / anti-HCV",
+        "GC/CT NAAT",
+        "HSV PCR",
+        "Ultrasound ทารก"
+       ],
+       "kw": [
+        [
+         "vdrl",
+         "\\brpr\\b"
+        ],
+        [
+         "hiv"
+        ],
+        [
+         "hbs ?ag",
+         "hcv"
+        ],
+        [
+         "gonorrh",
+         "chlamydia",
+         "naat"
+        ],
+        [
+         "hsv",
+         "herpes"
+        ],
+        [
+         "ultrasound",
+         "อัลตราซาวด์"
+        ]
+       ],
+       "crit": [
+        0,
+        1
+       ],
+       "tags": [
+        "spot"
+       ]
+      },
+      {
+       "gray": "management",
+       "q": "How would you treat and counsel this patient?",
+       "marks": 2,
+       "rubric": "ได้ = benzathine penicillin G ขนาดถูก + คู่นอน + ติดตาม titer · บางส่วน = บอกชื่อยาแต่ไม่มีขนาดหรือลืมคู่นอน · ไม่ได้ = ให้ doxycycline หรือ acyclovir อย่างเดียว",
+       "key": "ไม่มีเฉลยในไฟล์ (เฉลยโดย Claude)",
+       "ans": "1. <b>Benzathine penicillin G 2.4 million units IM ครั้งเดียว</b> (ข้างละ 1.2 ล้านยูนิต) ถามประวัติแพ้ยาก่อน · ในครรภ์<b>พิจารณาให้เข็มที่สองห่าง 1 สัปดาห์</b><br>2. แพ้ penicillin → <b>desensitization แล้วให้ penicillin</b> ไม่ใช้ doxycycline<br>3. เตือน <b>Jarisch–Herxheimer reaction</b> ใน 24 ชม.: ไข้ ปวดเมื่อย มดลูกบีบ ลูกดิ้นน้อย ให้มาโรงพยาบาล<br>4. Paracetamol 500 mg 1 tab PO prn q 6 h ทำแผลให้สะอาดแห้ง<br>5. <b>ตรวจและรักษาคู่นอน</b> งดเพศสัมพันธ์จนแผลหายและรักษาครบทั้งคู่<br>6. <b>ติดตาม titer</b> ราว 28–32 สัปดาห์และตอนคลอด ตรวจ HIV ซ้ำ นัดฝากครรภ์ และ<b>แจ้งกุมารแพทย์ตรวจทารกแรกเกิด</b>",
+       "exp": "<b>Penicillin เป็นยาตัวเดียวที่พิสูจน์แล้วว่าป้องกัน congenital syphilis ได้</b> เพราะผ่านรกไปรักษาทารก ส่วน macrolide ผ่านรกไม่แน่นอนและเชื้อดื้อ · ระยะ primary ใช้เข็มเดียว ต่างจาก late latent ที่ต้อง 3 เข็มห่างสัปดาห์ · Jarisch–Herxheimer เกิดจากเชื้อตายพร้อมกัน <b>ไม่ใช่แพ้ยาและไม่ต้องหยุดรักษา</b> · รักษาจบก่อนคลอดน้อยกว่า 30 วันถือว่าทารกยังเสี่ยง จึงต้องให้วันนี้เลย · ไม่รักษาเสี่ยงแท้ง ทารกตาย คลอดก่อนกำหนด และ congenital syphilis",
+       "points": [
+        "Benzathine penicillin G 2.4 MU IM",
+        "แพ้ยา → desensitization",
+        "Jarisch–Herxheimer",
+        "รักษาคู่นอน",
+        "ติดตาม titer",
+        "ดูแลทารกแรกเกิด"
+       ],
+       "kw": [
+        [
+         "benzathine",
+         "penicillin",
+         "2\\.4"
+        ],
+        [
+         "desensit"
+        ],
+        [
+         "jarisch",
+         "herxheimer"
+        ],
+        [
+         "คู่นอน",
+         "partner"
+        ],
+        [
+         "titer",
+         "ติดตาม"
+        ],
+        [
+         "กุมาร",
+         "ทารกแรกเกิด",
+         "congenital"
+        ]
+       ],
+       "crit": [
+        0,
+        3
+       ],
+       "tags": [
+        "spot"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "set": "MDCU75",
+   "ro": "RoD",
+   "file": "OS75D",
+   "orig": "MEQ 5",
+   "page": 3,
+   "title": "Married for 30 months without a child — transvaginal ultrasound",
+   "stem": "A 30-year-old woman has been married for 30 months. She has regular sexual intercourse without contraception and has never had a child. She comes to the hospital to prepare for pregnancy and has no other symptoms. Pelvic examination and transvaginal ultrasound have been done, and two images are shown: the uterus on the left and the adnexa on the right. The structure in the right-hand image measures 5 cm.",
+   "gray": "MEQ 5 ผู้ป่วยหญิง 30 ปี แต่งงานมา 30 เดือน มีเพศสัมพันธ์สม่ำเสมอ ไม่คุมกำเนิด มาที่โรงพยาบาล เตรียมตัวสำหรับการมีบุตร ไม่เคยมีลูกมาก่อน อาการอื่นๆปกติดี ตรวจภายในและทำ transvaginal ultrasound ได้ดังนี้ (ตรงแอค) 1. จงบรรยาย finding ของ TVS 2. จงให้การวินิจฉัย 3. จงให้แนวทางการรักษาในผู้ป่วย(รายนี้)",
+   "notes": "<b>โจทย์ที่พิมพ์ในไฟล์ (หน้า 3):</b> MEQ 5 ผู้ป่วยหญิง 30 ปี แต่งงานมา 30 เดือน มีเพศสัมพันธ์สม่ำเสมอ ไม่คุมกำเนิด มาที่โรงพยาบาล เตรียมตัวสำหรับการมีบุตร ไม่เคยมีลูกมาก่อน อาการอื่นๆปกติดี ตรวจภายในและทำ transvaginal ultrasound ได้ดังนี้ (ตรงแอค) 1. จงบรรยาย finding ของ TVS 2. จงให้การวินิจฉัย 3. จงให้แนวทางการรักษาในผู้ป่วย(รายนี้)<br><b>คีย์/บันทึกในไฟล์ (ตัวเทา):</b> ข้อ 2 \"(endometriotic cyst)\" · ข้อ 1 และ 3 ไม่มีคีย์ · ผู้จดเขียนว่า \"ตรงแอค\" คือเหมือนข้อสอบเก่า<br><b>ลายมือ/สไลด์ที่แปะ:</b> รูป TVS 2 รูป ซ้าย = มดลูก ขวา = ก้อนที่รังไข่ (รูปซ้ายมีลายน้ำเจ้าของภาพ) ไม่มีลายมือ<br><b>ที่ปรับในเว็บ:</b> เติมขนาด 5 cm เพราะรูปไม่มีสเกล และขนาดมีผลต่อการเลือกวิธีรักษา · บอกว่ารูปไหนเป็นมดลูก รูปไหนเป็น adnexa · วงเล็บในข้อ 3 เว็บใส่เอง ต้นฉบับไม่มีวงเล็บ",
+   "interp": "คู่แต่งงาน 30 เดือนมาเตรียมมีบุตรโดยไม่มีอาการ แต่ TVS พบก้อนที่ปีกมดลูก 5 cm ถามการอ่านภาพ ชื่อโรค และแผนรักษา จุดสำคัญคือ<b>ต้องเห็นปัญหาสองอย่างพร้อมกัน</b> คือก้อนรังไข่กับ <b>primary infertility</b> ซึ่งเธอไม่ได้พูดออกมาเอง",
+   "trap": "เห็นก้อนแล้วเขียนแผนผ่าตัดอย่างเดียว ลืมว่า<b>สามียังไม่ได้ตรวจอสุจิ</b> ถ้าผิดปกติมาก แผนทั้งหมดเปลี่ยนเป็น ICSI · อีกจุดคือข้ามรูปซ้ายเพราะดูปกติ ทั้งที่<b>คำว่ามดลูกปกติมีคะแนน</b>และต้องเขียนทุกครั้ง",
+   "summary": [
+    "แกน: <b>ground-glass + ถุงเดี่ยว + ไม่มีส่วนตัน = endometrioma</b> · 30 เดือนไม่ท้อง = primary infertility",
+    "ตรวจคู่สมรสพร้อมกัน 3 เรื่อง: <b>อสุจิ – ไข่ตก/ไข่เหลือ – ท่อและโพรงมดลูก</b>",
+    "น้ำอสุจิปกติ (WHO 2021): <b>≥ 16 ล้าน/mL, motility ≥ 42%, morphology ≥ 4%</b>",
+    "สงสัยมะเร็งเมื่อมี <b>papillary หรือส่วนตันที่มี flow</b> ก้อนโตเร็ว หรือพบหลังหมดประจำเดือน",
+    "เทคนิคถนอมไข่: <b>ลอกผนังให้ถูกชั้น เย็บห้ามเลือดแทนการจี้มาก</b> และไม่ผ่าซ้ำถ้าไม่จำเป็น",
+    "หลังผ่าใช้ <b>Endometriosis Fertility Index (EFI)</b> ช่วยบอกโอกาสท้องเอง เลือกว่าจะรอหรือทำ IVF",
+    "ถ้ายังไม่รีบมีบุตร หลังผ่าให้ <b>COC, dienogest หรือ LNG-IUD</b> ลดการเป็นซ้ำ"
+   ],
+   "opinion": "เห็นด้วยกับคีย์ <b>endometriotic cyst ความมั่นใจสูง</b> ภาพตรงแบบ · ส่วนการรักษาไฟล์ไม่มีคีย์ <b>มั่นใจปานกลาง</b> เพราะก้อนไม่มีอาการและแนวทางต่างกันเรื่องผ่าก่อนหรือ IVF เลย ขนาด 5 cm เว็บเติมเอง ตอนสอบเขียน <b>ตรวจคู่สมรส → laparoscopic cystectomy → IVF</b> เป็นลำดับพร้อมเหตุผล",
+   "mnemonic": "<b>\"ฝ้าเท่ากันทั้งถุง = ช็อกโกแลต\"</b> · อยากมีลูก <b>\"ไม่กดไข่ — ลอกถุงหรือเก็บไข่\"</b>",
+   "variants": [
+    "หญิง 39 ปี ก้อนแบบเดียวกันสองข้าง AMH 0.5 → <b>IVF โดยไม่ผ่าตัดก่อน</b> เพื่อรักษาไข่ที่เหลือ",
+    "หญิง 30 ปี ก้อนเดียวกัน สามีอสุจิ 2 ล้าน/mL → <b>ICSI</b> ผ่าก้อนเฉพาะเมื่อปวดหรือเก็บไข่ไม่ได้",
+    "หญิง 26 ปี ก้อน 3 cm ปวดประจำเดือน ยังไม่อยากมีบุตร → <b>dienogest หรือ COC ต่อเนื่อง</b>",
+    "หญิง 48 ปี ground-glass cyst มีก้อนตัน 2 cm มี flow → <b>สงสัยมะเร็งรังไข่</b> ส่ง gynecologic oncologist"
+   ],
+   "sec": "OSCE",
+   "topic": "spot",
+   "img": "qos75d_5",
+   "imgNote": "ภาพ transvaginal ultrasound 2 ภาพ (ซ้าย = มดลูก · ขวา = adnexa)",
+   "imgFull": "ซ้าย: มดลูก sagittal view เนื้อสม่ำเสมอ endometrium บางเป็นเส้นสว่างต่อเนื่อง ไม่เห็นก้อน · ขวา: ถุงเดี่ยวรูปกลม ผนังเรียบ ข้างในเป็น homogeneous low-level echoes (ground-glass) ไม่มี septum หรือส่วนตัน ด้านบนขวาของก้อนมีช่องดำเล็ก ๆ ที่อาจเป็น follicle หรือน้ำเล็กน้อย = endometrioma",
+   "parts": [
+    {
+     "subs": [
+      {
+       "gray": "1. จงบรรยาย finding ของ TVS",
+       "q": "Describe the transvaginal ultrasound findings in both images.",
+       "marks": 3,
+       "rubric": "ได้ = บรรยายทั้งสองรูป และมีคำว่า unilocular กับ ground-glass/low-level echo · บางส่วน = บรรยายแต่ก้อน · ไม่ได้ = บอกว่า anechoic หรือบอกแต่ชื่อโรค",
+       "key": "ไม่มีเฉลยในไฟล์ (เฉลยโดย Claude)",
+       "ans": "<b>รูปซ้าย: มดลูก (sagittal view)</b><br>• ขนาดและรูปร่างดูปกติ <b>myometrium เนื้อสม่ำเสมอ ไม่เห็นก้อน</b><br>• <b>Endometrium บาง เป็นเส้นสว่างต่อเนื่อง</b> ไม่เห็น polyp น้ำ หรือก้อนในโพรง<br><b>รูปขวา: adnexa/รังไข่</b><br>• <b>Unilocular cyst</b> 1 ถุง รูปกลม ขอบเขตชัด ผนังเรียบ 5 cm<br>• ภายในเป็น <b>homogeneous low-level echoes (ground-glass appearance)</b><br>• <b>ไม่มี septum, solid component หรือ papillary projection</b> · มี posterior enhancement เล็กน้อย<br>• ควรดู color Doppler เพิ่มว่าไม่มี flow ในถุง",
+       "exp": "บรรยายก้อนรังไข่ตามแนว IOTA: <b>จำนวนช่อง – ผนัง – สิ่งที่อยู่ข้างใน – ส่วนตัน – เลือดเลี้ยง – น้ำในท้อง</b> · ground-glass คือจุดสะท้อนเสียงละเอียดเท่ากันทั้งถุงจาก<b>เลือดเก่าที่สลายตัว</b> ถุงน้ำธรรมดาจะดำสนิท · ต้องบรรยายมดลูกด้วย เพราะผู้ป่วยมาเรื่องมีบุตรยาก <b>โพรงมดลูกที่ดูปกติเป็นข้อมูลสำคัญ</b> ตัด submucous myoma และ polyp ก้อนใหญ่ออกได้ระดับหนึ่ง แต่ยังบอกไม่ได้ว่าท่อนำไข่ตันหรือไม่",
+       "points": [
+        "มดลูกและ endometrium ปกติ",
+        "Unilocular cyst ผนังเรียบ",
+        "Homogeneous low-level echo / ground-glass",
+        "ไม่มี solid/septum/papillary"
+       ],
+       "kw": [
+        [
+         "myometrium",
+         "endometrium",
+         "มดลูก.*ปกติ"
+        ],
+        [
+         "unilocular",
+         "ถุงเดี่ยว",
+         "ช่องเดียว"
+        ],
+        [
+         "ground.?glass",
+         "low.?level",
+         "homogen"
+        ],
+        [
+         "solid",
+         "papillary",
+         "sept"
+        ]
+       ],
+       "crit": [
+        1,
+        2
+       ],
+       "tags": [
+        "spot"
+       ]
+      },
+      {
+       "gray": "2. จงให้การวินิจฉัย",
+       "q": "What is the complete diagnosis?",
+       "marks": 2,
+       "rubric": "ได้ = endometriotic cyst/endometrioma + infertility · บางส่วน = endometrioma อย่างเดียว · ไม่ได้ = ถุงน้ำชนิดอื่น",
+       "key": "endometriotic cyst",
+       "ans": "<b>Primary infertility with ovarian endometriotic cyst (endometrioma)</b> ขนาด 5 cm<br>• <b>Primary infertility</b>: มีเพศสัมพันธ์สม่ำเสมอโดยไม่คุมกำเนิด <b>30 เดือน (≥ 12 เดือน)</b> และไม่เคยตั้งครรภ์<br>• DDx ของก้อน: hemorrhagic cyst, mature teratoma",
+       "exp": "เกณฑ์มีบุตรยาก (RTCOG 2565): <b>12 เดือน</b> · อายุ ≥ 35 ปีใช้ 6 เดือน · ≥ 40 ปีส่งต่อทันที · <b>ground-glass + ถุงเดี่ยว + ไม่มีส่วนตัน</b>ในหญิงก่อนหมดประจำเดือนพอให้วินิจฉัย endometrioma จากภาพได้ ไม่ต้องรอส่องกล้อง (ACOG CPG 11 ปี 2026) · ไม่มีอาการปวดไม่ตัดโรค · CA-125 ขึ้นได้ใน endometriosis จึงไม่ช่วยยืนยัน · โจทย์บอกแค่ว่าไม่เคยมีลูก ให้ถามต่อว่าเคยแท้งหรือไม่ ถ้าเคยต้องเขียนว่า secondary infertility",
+       "points": [
+        "Endometriotic cyst / endometrioma",
+        "Primary infertility"
+       ],
+       "kw": [
+        [
+         "endometriotic",
+         "endometrioma",
+         "chocolate",
+         "ช็อกโกแลต"
+        ],
+        [
+         "infertil",
+         "มีบุตรยาก"
+        ]
+       ],
+       "crit": [
+        0
+       ],
+       "tags": [
+        "spot"
+       ]
+      },
+      {
+       "gray": "3. จงให้แนวทางการรักษาในผู้ป่วย(รายนี้)",
+       "q": "How would you manage this patient?",
+       "marks": 5,
+       "rubric": "ได้ = ประเมินคู่สมรส + cystectomy หรือ IVF พร้อมเหตุผล + ไม่ใช้ยากดฮอร์โมน · บางส่วน = ผ่าตัดอย่างเดียวไม่ประเมินสามี · ไม่ได้ = ให้ COC/GnRH agonist หรือตัดรังไข่",
+       "key": "ไม่มีเฉลยในไฟล์ (เฉลยโดย Claude)",
+       "ans": "<b>1. ประเมินคู่สมรสให้ครบก่อน</b>: <b>semen analysis</b> ของสามี · การตกไข่จากประวัติรอบเดือน (± mid-luteal progesterone, TSH, prolactin) · <b>ovarian reserve: AMH/AFC</b> · <b>ท่อนำไข่: HSG</b> หรือฉีดสีขณะส่องกล้อง<br><b>2. แผนหลัก</b> (30 ปี ก้อน 5 cm ปัจจัยอื่นปกติ reserve ดี): <b>laparoscopic ovarian cystectomy</b> + เลาะพังผืด + <b>chromopertubation</b> และส่งชิ้นเนื้อ เก็บเนื้อรังไข่ให้มากที่สุด<br>• คุยข้อแลกเปลี่ยน: อาจเพิ่มโอกาสท้องเองและลดการเป็นซ้ำเทียบกับเจาะดูด แต่ <b>AMH ลดลงได้</b><br>• หลังผ่า<b>พยายามมีบุตรทันที 6–12 เดือน</b> ไม่สำเร็จให้ไป ART<br><b>3. ทางเลือก = IVF โดยไม่ผ่าก่อน</b> เมื่ออายุมาก AMH ต่ำ เป็นสองข้าง ท่อตัน อสุจิผิดปกติ หรือเคยผ่ารังไข่แล้ว<br><b>4. ไม่ให้ยากดฮอร์โมน</b> (COC, progestin, GnRH analog) เพื่อรักษามีบุตรยาก เพราะกดไข่ตก<br><b>5. เตรียมตั้งครรภ์</b>: folic acid 0.4 mg/วัน, คัดกรอง thalassemia, HIV, syphilis, HBsAg, ภูมิ rubella · มีเพศสัมพันธ์ทุก 1–2 วันช่วงไข่ตก",
+       "exp": "<b>ผ่าตัดไม่ใช่ข้อบังคับ</b>: ACOG PB 174 ไม่ให้ผ่าก้อนที่ไม่มีอาการเพียงเพื่อรักษามีบุตรยาก ส่วน ESHRE 2022 ให้พิจารณาได้โดยหลักฐานจำกัด และ RTCOG GY 65-023 ให้ IVF ในโรครุนแรง จึงต้อง<b>ตรวจปัจจัยอื่นก่อนตัดสิน</b> · เหตุที่เลือกผ่าในคนนี้คือ อายุน้อย ก้อนใหญ่ และยังไม่เคยผ่า · <b>เจาะดูดอย่างเดียว</b>กลับเป็นซ้ำสูงและเสี่ยงติดเชื้อ · ผ่าก่อน IVF ไม่เพิ่มอัตราคลอดมีชีพ จึงทำเฉพาะเมื่อปวดมาก บังการเก็บไข่ หรือสงสัยมะเร็ง · หลังผ่าตั้งครรภ์เองได้ราว 40–50% ใน 1–2 ปี",
+       "points": [
+        "ตรวจคู่สมรส: semen analysis",
+        "ประเมินท่อนำไข่ HSG / chromopertubation",
+        "Ovarian reserve AMH/AFC",
+        "Laparoscopic cystectomy หรือ ART ตามเหตุผล",
+        "ไม่ใช้ยากดฮอร์โมน",
+        "Preconception care: folic acid และคัดกรอง"
+       ],
+       "kw": [
+        [
+         "semen",
+         "อสุจิ",
+         "น้ำเชื้อ"
+        ],
+        [
+         "\\bhsg\\b",
+         "chromopert",
+         "ท่อนำไข่"
+        ],
+        [
+         "\\bamh\\b",
+         "\\bafc\\b",
+         "reserve"
+        ],
+        [
+         "cystectomy",
+         "\\bivf\\b",
+         "\\bart\\b"
+        ],
+        [
+         "(ไม่|ห้าม|avoid|no).{0,15}(ฮอร์โมน|hormon|coc|gnrh)"
+        ],
+        [
+         "folic",
+         "โฟลิก",
+         "thal"
+        ]
+       ],
+       "crit": [
+        0,
+        3
+       ],
+       "tags": [
+        "spot"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "short": {
+  "MDCU75|RoD|MEQ 1": "A 29-year-old G1P0 at 39 weeks, cervix 5 cm, station −1, is on oxytocin 8 mU/min. Her EFM strip for the past 20 minutes is shown.",
+  "MDCU75|RoD|MEQ 2": "A 37-year-old woman arrives at the labor room with mild contractions. Her antenatal file is summarized below.<br><table><tr><th>Sheet</th><th>Record</th></tr><tr><td>First visit, 10 March 2022</td><td>LMP not recalled. Ultrasound: live fetus, 12+0 weeks. Fourth pregnancy. 2014: vaginal birth at 34 weeks, 2,100 g, alive. 2018: cesarean at 39 weeks for breech, alive. 2020: miscarriage at 8 weeks. Height 156 cm, pre-pregnancy weight 80 kg. Anaphylaxis after a penicillin injection</td></tr><tr><td>Laboratory</td><td>Hb 11.4 g/dL, MCV 76 fL, Hb typing EA; husband Hb A2 5.6%, MCV 65 fL. HBsAg positive; anti-HIV and syphilis test negative; O, Rh positive</td></tr><tr><td>26 weeks</td><td>100-g OGTT 92/196/172/130 mg/dL; on diet, later glucose at target</td></tr><tr><td>20, 32 and 36 weeks</td><td>BP 112/70, 118/74, 122/78 mmHg; Hb 10.2 g/dL at 32 weeks; vaginal–rectal GBS culture positive at 36 weeks</td></tr><tr><td>Ultrasound, 37 weeks</td><td>Breech, EFW 3,900 g (&gt; 90th percentile), anterior placenta with lower edge 1.2 cm from the internal os, AFI 14 cm</td></tr><tr><td>Today, 8 September 2022</td><td>94 kg. BP 146/92, 4 hours later 148/94 mmHg; urine protein 2+; no headache; platelets, creatinine, AST normal. FHR 140/min. No bleeding. No vaginal exam yet</td></tr></table>",
+  "MDCU75|RoD|MEQ 3": "A 27-year-old woman, G1P0 at 39 weeks of gestation, was admitted to the labor room at 08:00. Height 160 cm, BMI 24 kg/m<sup>2</sup>, singleton in vertex presentation, estimated fetal weight 3,300 g. Epidural analgesia was started at 12:00. Her labor record is shown; it is now 18:00.<br><table><tr><th>Time</th><th>Cervix</th><th>Station</th><th>Position</th><th>Contractions</th><th>Oxytocin (mU/min)</th></tr><tr><td>08:00</td><td>3 cm</td><td>−2</td><td>LOT</td><td>every 6 min, 25 s</td><td>started at 2</td></tr><tr><td>10:00</td><td>4 cm</td><td>−2</td><td>LOT</td><td>every 5 min, 30 s</td><td>6</td></tr><tr><td>12:00</td><td>5 cm</td><td>−1</td><td>LOT</td><td>every 4 min, 35 s</td><td>10</td></tr><tr><td>14:00</td><td>6 cm</td><td>0</td><td>LOP</td><td>every 3 min, 45 s</td><td>14</td></tr><tr><td>16:00</td><td>7 cm</td><td>+1</td><td>OP</td><td>every 2–2.5 min, 55 s</td><td>18</td></tr><tr><td>18:00</td><td>8 cm</td><td>+2</td><td>OP</td><td>every 2–2.5 min, 60 s</td><td>20</td></tr></table>The membranes were intact until they ruptured at 14:00 with clear fluid. Fetal heart rate was category I and vital signs were normal throughout. At 18:00 there is caput 1+ and molding 1+, and the pelvis is clinically adequate.",
+  "MDCU75|RoD|MEQ 4": "A 20-year-old G1P0 at 20 weeks has a painful ulcer near her anus for 1 week. Photograph shown: only the ulcer on the left is present.",
+  "MDCU75|RoD|MEQ 5": "A 30-year-old, married 30 months without contraception, has no child or symptoms. TVS: uterus (left), 5-cm adnexal lesion (right)."
+ },
+ "long": [
+  "MDCU75|RoD|MEQ 2",
+  "MDCU75|RoD|MEQ 3"
+ ]
+}

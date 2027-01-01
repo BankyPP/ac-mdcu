@@ -1,0 +1,326 @@
+[
+ {
+  "set": "MDCU75",
+  "ro": "RoD",
+  "file": "O75DQ",
+  "kfile": "O75DK",
+  "page": 4,
+  "page2": 4,
+  "orig": "21",
+  "stem": "A 29-year-old woman, gravida 2, para 1, attends her first antenatal visit at 9 weeks of gestation. Her previous pregnancy was complicated by abruptio placentae at 34 weeks. She has no hypertension and does not smoke. Approximately what is the risk of recurrent abruptio placentae in this pregnancy?",
+  "gray": "Abruptio placenta โอกาสเกิดครั้งที่ 2 กี่ % (ไม่มีช้อย)",
+  "opts": [
+   "Less than 1%",
+   "5–15%",
+   "30–40%",
+   "50–60%",
+   "More than 75%"
+  ],
+  "ans": 1,
+  "key": "ไม่มีเฉลยในไฟล์ (เฉลยโดย Claude)",
+  "notes": "<b>โจทย์ที่พิมพ์ในไฟล์ (หน้า 4):</b> Abruptio placenta โอกาสเกิดครั้งที่ 2 กี่ % (ไม่มีช้อย)<br><b>คีย์:</b> ไฟล์คีย์ไม่ได้เขียนคำตอบ มีแต่โจทย์ที่พิมพ์<br><b>ลายมือ/ไฮไลต์:</b> ไม่มี<br><b>สไลด์ที่แปะ:</b> ไม่มี<br><b>ที่ปรับในเว็บ:</b> แต่งเคสหญิงที่เคย abruptio placentae หนึ่งครั้งให้ตรงคำถาม · เติมช้อยตัวเลขทั้ง 5 ข้อ เพราะไฟล์ไม่มีช้อย",
+  "tp": "Antepartum hemorrhage",
+  "tg": [
+   "APH"
+  ],
+  "kimg": [
+   "kob75d_21"
+  ],
+  "flag": "⚠ recall ไม่ครบ — ไฟล์จดแค่คำถามว่าโอกาสเกิดซ้ำกี่ % ไม่มีช้อยและไม่มีคีย์ · ตัวเลขในตำราแต่ละเล่มต่างกัน"
+ },
+ {
+  "set": "MDCU75",
+  "ro": "RoD",
+  "file": "O75DQ",
+  "kfile": "O75DK",
+  "page": 5,
+  "page2": 5,
+  "orig": "22",
+  "stem": "A 27-year-old woman has fever, lower abdominal pain and foul-smelling lochia 2 days after an emergency cesarean delivery. Her temperature is 38.9°C, pulse 108/min and blood pressure 118/72 mmHg. The uterus is tender, and the surgical wound is clean and dry. Serum creatinine is normal, and she has no drug allergy. Which antibiotic regimen is the most appropriate initial treatment?",
+  "gray": "C/S แล้วให้อาการติดเชื้อมาให้ ATB อะไร — A. Clinda + genta B. Ceftri + metro C. Ampi + genta",
+  "opts": [
+   "Clindamycin + gentamicin",
+   "Ceftriaxone + metronidazole",
+   "Ampicillin + gentamicin",
+   "Cefazolin alone",
+   "Vancomycin alone"
+  ],
+  "ans": 0,
+  "key": "A Clinda + genta (คีย์ในไฟล์ Key 75D)",
+  "notes": "<b>โจทย์ที่พิมพ์ในไฟล์ (หน้า 5):</b> C/S แล้วให้อาการติดเชื้อมาให้ ATB อะไร — A. Clinda + genta B. Ceftri + metro C. Ampi + genta<br><b>คีย์:</b> ขีดกากบาทน้ำเงินทับ A และไฮไลต์แดง \"A. Clinda + genta\"<br><b>ลายมือ/ไฮไลต์:</b> ไฮไลต์เขียวและขีดเส้นใต้น้ำเงินทั้งบรรทัดโจทย์ · ลูกศรน้ำเงินจาก \"Pelvic Infections Following Cesarean Delivery\" ไปที่ลายมือ \"For Postpartum Metritis\" (ขีดเส้นใต้แดง) · ลายมือน้ำเงินข้าง Plus: \"Enterococci → Ampicillin แทนดื้อ → vanco → ดื้อ → Linezolid\" (คำหน้า \"ดื้อ\" แรกอ่านไม่ชัด)<br><b>สไลด์/ตารางที่แปะ:</b> Treatment · Choice of Antimicrobials. · TABLE 37-2. Antimicrobial Regimens for Pelvic Infections Following Cesarean Delivery (ไฮไลต์เขียว) — Regimen: Comments · Clindamycin + gentamicin: \"Gold standard,\" 90–97% efficacy, (ไฮไลต์แดง) once-daily gentamicin dosing acceptable · <i>Plus</i> Ampicillin added to regimen with sepsis or suspected enterococcal infection (ไฮไลต์ม่วง) · Clindamycin + aztreonam: Gentamicin substitute for renal insufficiency · Extended-spectrum penicillins: Piperacillin, piperacillin/tazobactam, ampicillin/sulbactam, ticarcillin/clavulanate · Cephalosporins: Cefotetan, cefoxitin, cefotaxime, ceftriaxone · Vancomycin: Added to other regimens for suspected Staphylococcus aureus infections · Metronidazole + ampicillin + gentamicin: Metronidazole has excellent anaerobic coverage · Carbapenems: Imipenem/cilastatin, meropenem, ertapenem; all reserved for special indications<br><b>ที่ปรับในเว็บ:</b> แต่งเคสหลังผ่าคลอด 2 วันที่มีอาการติดเชื้อในมดลูก เติมสัญญาณชีพ ค่าไต และประวัติแพ้ยา · เขียนชื่อยาเต็ม · เติมช้อย D, E",
+  "tp": "Puerperium & postpartum hemorrhage",
+  "tg": [
+   "Puerperium"
+  ],
+  "kimg": [
+   "kob75d_22"
+  ]
+ },
+ {
+  "set": "MDCU75",
+  "ro": "RoD",
+  "file": "O75DQ",
+  "kfile": "O75DK",
+  "page": 5,
+  "page2": 5,
+  "orig": "23",
+  "stem": "A 26-year-old woman at 12 weeks of gestation is referred because of an abnormal blood test. Her hemoglobin typing is normal, and her MCV is 65 fL. Her husband has HbE trait, and his MCV is 60 fL. What is the proper management?",
+  "gray": "GA 12 weeks cc: abnormal blood test · Hb typing แม่: normal typing, MCV 65 · Hb typing สามี: HbE trait, MCV 60 · What is a proper management? — A. Reassure B. Blood PCR for alpha C. Blood PCR for beta D. Cordocentesis E. Amniocentesis",
+  "opts": [
+   "Reassure",
+   "Blood PCR for alpha-thalassemia",
+   "Blood PCR for beta-thalassemia",
+   "Cordocentesis",
+   "Amniocentesis"
+  ],
+  "ans": 1,
+  "key": "B Blood PCR for alpha (คีย์ในไฟล์ Key 75D)",
+  "notes": "<b>โจทย์ที่พิมพ์ในไฟล์ (หน้า 5):</b> GA 12 weeks cc: abnormal blood test · Hb typing แม่: normal typing, MCV 65 · Hb typing สามี: HbE trait, MCV 60 · What is a proper management? — A. Reassure B. Blood PCR for alpha C. Blood PCR for beta D. Cordocentesis E. Amniocentesis<br><b>คีย์:</b> ไฮไลต์แดง \"B. Blood PCR for alpha\"<br><b>ลายมือ/ไฮไลต์:</b> ไฮไลต์ม่วง \"normal typing, MCV 65\" และ \"HbE trait, MCV 60\" ขีดเส้นใต้แดงที่ MCV ทั้งสองค่า โยงเส้นไปสไลด์ Hypochromic Microcytic RBC · ไฮไลต์แดง \"a proper management?\" · ลายมือแดง: \"แม่ α-thal 1 cannot be ruled out\" · \"พ่อ α-thal 1 cannot be ruled out เช่นกัน\" · \"→ สงสัยเพราะ HbE trait MCV อาจจะไม่ต่ำเท่านี้ก็ได้\" · บนสไลด์ Beta-thalassemia: \"ที่เหลือที่ไม่โดน E จับ\" ชี้ที่ A ของ Hb EA (คำท้ายอ่านไม่ชัด) · \"HbA จาก β ปกติ\" · \"* ไม่อ่าน HbA2\" · \"มี HbF &lt; 1%\" · \"ถ้า HbA2 &gt; 10% จะอ่านเป็น HbE แทน!\"<br><b>สไลด์ที่แปะ (1):</b> Hypochromic Microcytic RBC - MCV &lt; 80 fl (or OF positive) - MCH &lt; 27 pg · Hb typing - Normal HbA2A (ลายมือ \"∴ เอา Hb typing มาบอกไม่ได้\" และ \"ยัง rule out α thal 1 trait ไม่ได้?\") · DDx - α-thal1 trait - Iron Def. Anemia · → DNA Analysis (ลายมือ \"ถึงบอกได้\")<br><b>สไลด์ที่แปะ (2):</b> Criteria for diagnosis β-thalassemia trait (ลายมือ \"(คิดว่ารวมถึง β<sup>E</sup> ด้วย)\") · MCV &lt; 80 fL (or OF positive) · Hemoglobin typing: A2A (F) ; A2 ≥ 3.5 % (HPLC) ≥ 5 % (IEF) (ลายมือ \"abn.\" \"cut off สูง\" \"automate\" \"isoelectric focus (run gel) manual\") · Alpha thal trait cannot be ruled out<br><b>สไลด์ที่แปะ (3):</b> Beta-thalassemia · Hb E trait ---&gt; asymptomatic · β<sup>E</sup>/β · Hb: low normal · MCV: low or normal · Hb EA (E 25-35%) · screening: DCIP test (ลายมือ \"Dichlorophenolindophenol\" \"screen ใน pregnancy\" และ **)<br><b>ที่ปรับในเว็บ:</b> เติมอายุแม่ และเขียนชื่อเต็มของ alpha/beta ในช้อย B, C · ข้อมูลเลือดทุกค่าตามไฟล์",
+  "tp": "Anemia & thalassemia in pregnancy",
+  "tg": [
+   "Anemia & thalassemia",
+   "Prenatal genetics"
+  ],
+  "kimg": [
+   "kob75d_23"
+  ]
+ },
+ {
+  "set": "MDCU75",
+  "ro": "RoD",
+  "file": "O75DQ",
+  "kfile": "O75DK",
+  "page": 5,
+  "page2": 5,
+  "orig": "24",
+  "stem": "Which of the following is an absolute contraindication to aerobic exercise during pregnancy?",
+  "gray": "Absolute contraindications to aerobic exercise — A. Placenta previa at GA 26 weeks B. Chronic bronchitis C. Poorly controlled DM D. Poorly controlled HT",
+  "opts": [
+   "Placenta previa at GA 26 weeks",
+   "Chronic bronchitis",
+   "Poorly controlled DM",
+   "Poorly controlled HT",
+   "Prepregnancy body mass index of 28 kg/m²"
+  ],
+  "ans": 0,
+  "key": "A Placenta previa at GA 26 weeks (ไฮไลต์ฟ้า) (คีย์ในไฟล์ Key 75D)",
+  "notes": "<b>โจทย์ที่พิมพ์ในไฟล์ (หน้า 5):</b> Absolute contraindications to aerobic exercise — A. Placenta previa at GA 26 weeks B. Chronic bronchitis C. Poorly controlled DM D. Poorly controlled HT<br><b>คีย์:</b> ไฮไลต์ฟ้า \"A. Placenta previa at GA 26 weeks\" ขีดเส้นใต้แดง \"at GA 26\"<br><b>คำอธิบายที่พิมพ์ (แดง):</b> \"อาจจะจดช้อยผิด แต่ถ้าเอาเป๊ะจริงคือ “After 26 weeks” ทั้ง NICE &amp; ACOG\" · \"คำว่า After 26 weeks of pregnancy อาจหมายถึงตั้งแต่ GA 26 weeks เป็นต้นไป เพราะ GA 0 ถึง 0+6 week คือ 1st week of pregnancy ดังนั้น 26 weeks of pregnancy ก็จะสิ้นสุดที่ GA 25+6 weeks พอดี GA 26 weeks จึงถือเป็น 27th week of pregnancy\" · \"ข้อ C อาจจะได้แต่ไม่ชัวร์เท่า A เพราะข้อมูลของ A เยอะกว่า\"<br><b>ลายมือ/ไฮไลต์:</b> เขียว: \"Williams textbook + Guidelines หลายประเทศ [อ่านไม่ออก] แต่หลักๆ [อ่านไม่ออก] ACOG [อ่านไม่ออก] After 26 weeks\" · แดงใต้ตาราง 10-6: \"up 2 you.\" โยงเส้นจาก placenta previa และ poorly controlled diabetes · ขีดเส้นใต้แดง \"exercise\" โยงไปตาราง 2<br><b>ตารางที่แปะ (1):</b> TABLE 10-6. Some Contraindications to Exercise During Pregnancy — Significant cardiovascular or pulmonary disease: chest pain, calf pain or swelling · Significant risk for preterm labor: cerclage, multifetal gestation, significant bleeding, threatened preterm labor, ruptured membranes · Obstetrical complications: preeclampsia, placenta previa, anemia, poorly controlled diabetes or epilepsy, morbid obesity, fetal-growth restriction · Summarized from American College of Obstetricians and Gynecologists, 2017g; The American Academy of Pediatrics, 2017.<br><b>ตารางที่แปะ (2):</b> Table 2 Absolute and relative contraindications to exercise during pregnancy · Guidelines: Canada (ลายมือเขียว \"SOGC ?\") / Japan / Norway / Spain / United Kingdom (\"NICE ?\") / United States (ACOG) (\"ACOG ✓\") · Absolute Contraindications: Abnormal amniotic fluid: Japan X · Bleeding, persistent: Canada 2nd–3rd trimester, Japan X, Norway months 4–9, Spain X, UK 2nd–3rd trimester, ACOG 2nd–3rd trimester · CVD: serious, X, X, active CVD, cardiac failure, rheumatic disease, X, hemodynamically significant · Cerclage, incompetent cervix (ไฮไลต์แดง): X, X, X, X, cervical weakness, X · Diabetes mellitus (ไฮไลต์เขียว): Canada uncontrolled type 1 · ช่อง ACOG ลายมือเขียว \"ACOG ไม่สนอันนี้\" · Fetal abnormality: Spain X · Fetal growth restriction: Japan X, Spain X · History of fetal growth restriction: Canada X, UK X, ACOG reduce in 2nd–3rd trimester · History of miscarriage, &gt;=3: Japan X · History of preterm birth: Spain X · History of preterm labor: UK X, ACOG reduce in 2nd–3rd trimester · Hypertonia, poorly controlled: Norway X · Infectious disease, acute: Spain X · Lung disease, restrictive (ไฮไลต์แดง): Norway X, Spain X, UK X, ACOG X · Multiple gestation (ไฮไลต์แดง): Canada triplets and higher, ที่เหลือ X · Placenta previa (ไฮไลต์แดง): Canada symptomatic bleeding, Japan X, Spain X, UK after 26 weeks, ACOG after 26 weeks (ขีดเส้นใต้) · Preeclampsia, pregnancy induced hypertension (ไฮไลต์แดง): X ทุกประเทศ · Premature contractions or labor (ไฮไลต์แดง): X ทุกประเทศ · Premature rupture of membranes (ไฮไลต์แดง): X ทุกประเทศ · Respiratory disease, serious: Canada X, Spain pulmonary embolism · Rh+/Rh− immunologic disorder: Spain X · Systemic disorder, uncontrolled: Canada X · Thyroid disease, uncontrolled: Canada X · Thrombophlebitis: Spain X<br><b>ที่ปรับในเว็บ:</b> ทำเป็นคำถาม Which of the following · เติมคำว่า during pregnancy · เติมช้อย E · ช้อย A คงคำว่า at GA 26 weeks ตามที่จด",
+  "tp": "Antenatal care & prenatal diagnosis",
+  "tg": [
+   "ANC"
+  ],
+  "kimg": [
+   "kob75d_24",
+   "kob75d_24b"
+  ],
+  "flag": "⚠ ช้อยก้ำกึ่ง — ACOG เขียนว่า previa “after 26 weeks” แต่ช้อยจดว่า “at GA 26 weeks” · เบาหวานคุมไม่ดีเป็นข้อห้ามเด็ดขาดในแนวทางแคนาดา แต่ ACOG ไม่จัดไว้"
+ },
+ {
+  "set": "MDCU75",
+  "ro": "RoD",
+  "file": "O75DQ",
+  "kfile": "O75DK",
+  "page": 5,
+  "page2": 5,
+  "orig": "25",
+  "stem": "A 23-year-old woman presents with abdominal pain and menorrhagia. Abdominal examination reveals a mass of 18 weeks' size arising from the hypogastrium. A urine pregnancy test is negative. What is the most likely diagnosis?",
+  "gray": "23 years, abdominal pain, menorrhagia, 18 weeks size arising from hypogastrium area — A. Endometriosis B. Fibroid uteri C. Mesenteric cyst D. Ovarian cyst",
+  "opts": [
+   "Endometriosis",
+   "Fibroid uteri",
+   "Mesenteric cyst",
+   "Ovarian cyst",
+   "Tubo-ovarian abscess"
+  ],
+  "ans": 1,
+  "key": "B Fibroid uteri (มีเครื่องหมาย ? กำกับ) (คีย์ในไฟล์ Key 75D)",
+  "notes": "<b>โจทย์ที่พิมพ์ในไฟล์ (หน้า 5):</b> 23 years, abdominal pain, menorrhagia, 18 weeks size arising from hypogastrium area — A. Endometriosis B. Fibroid uteri C. Mesenteric cyst D. Ovarian cyst<br><b>คีย์:</b> ไฮไลต์แดง \"B. Fibroid uteri\" มี \"?\" สีแดงหน้าข้อ<br><b>คำอธิบายที่พิมพ์ (แดง):</b> \"โจทย์ไม่ค่อยครบ และงง เลยคิดว่าอาจจะตอบ Fibroids เพราะใบ้มาเรื่อง 18 week size และ HMB ส่วน pain arising from hypogastrium อาจจะเกิดจากการกดของ fibroids ต่อ nerve หรือ อวัยวะ ของระบบทางเดินอาหารในช่องท้อง\"<br><b>ลายมือ/ไฮไลต์:</b> ดาวแดงเหนือ \"abdominal\" และ \"hypogastrium\" · ขีดเส้นใต้ \"abdominal\" และ \"18 weeks size\" · ไฮไลต์แดง \"menorrhagia\" \"18 weeks size\" \"from hypogastrium area\" · เหนือ menorrhagia: \"เลือดมาเยอะ และ/หรือ มานาน\" · กากบาทแดงหลัง C. Mesenteric cyst · กากบาททับ D. Ovarian cyst และเขียน \"sudden + ไม่มี Menorrhagia\"<br><b>สไลด์ที่แปะ:</b> Definitions · ลายมือบนสไลด์ \"ประจำเดือนของคนไข้ ผิดปกติอย่างไร? ดูในหลายๆ category\" · Menorrhagia (hypermenorrhea): Prolonged (&gt;7 days) and/or excessive (&gt;80cc) uterine bleeding occurring at REGULAR intervals · Hypermenorrhea: Excessive (&gt;80cc) uterine bleeding occurring at REGULAR intervals (ลายมือใต้ &gt;80cc: [อ่านไม่ออก]) · Heavy menstrual bleeding: Excessive menstrual blood loss which interferes with a woman’s physical, social, emotional, and/or material quality of life (ลายมือ \"intramural ก็เบียด cavity\" · \"จะเพราะด้วยปริมาณ หรือระยะเวลาก็ได้ ✓\" · \"Regular ๆ ?\" · *** เหนือ interferes)<br><b>ที่ปรับในเว็บ:</b> เรียบเรียงเป็นประโยคเต็ม อ่าน \"18 weeks size arising from hypogastrium\" ว่าเป็นก้อนขนาดเท่าครรภ์ 18 สัปดาห์ · เติมผล urine pregnancy test ลบเพื่อตัดครรภ์ · เติมช้อย E",
+  "tp": "Uterine & endometrial disease",
+  "tg": [
+   "Uterus & endometrium"
+  ],
+  "kimg": [
+   "kob75d_25"
+  ],
+  "flag": "⚠ recall ไม่ครบ — ไฟล์ไม่ได้จดผลตรวจภายในและ ultrasound · ผู้ทำคีย์ใส่ ? กำกับ"
+ },
+ {
+  "set": "MDCU75",
+  "ro": "RoD",
+  "file": "O75DQ",
+  "kfile": "O75DK",
+  "page": 5,
+  "page2": 5,
+  "orig": "26",
+  "stem": "Leg cramps in pregnancy are caused by which of the following?",
+  "gray": "Leg cramp in pregnancy from ___ — A. Hypomagnesemia B. Hypocalcemia C. Venous stasis D. Unknown",
+  "opts": [
+   "Hypomagnesemia",
+   "Hypocalcemia",
+   "Venous stasis",
+   "Unknown",
+   "Hyponatremia"
+  ],
+  "ans": 3,
+  "key": "ไม่ฟันธง — ปีกกาช้อย A–C เขียนว่า \"ตอบอะไรดี?\" (คีย์ในไฟล์ Key 75D)",
+  "notes": "<b>โจทย์ที่พิมพ์ในไฟล์ (หน้า 5):</b> Leg cramp in pregnancy from ___ — A. Hypomagnesemia B. Hypocalcemia C. Venous stasis D. Unknown<br><b>คีย์:</b> ไม่ได้เลือกช้อยใด มี \"?\" สีแดงหน้าข้อ<br><b>ลายมือ/ไฮไลต์:</b> ขีดเส้นใต้แดง \"cramp\" · ปีกกาแดงคลุมช้อย A–C เขียนว่า \"เท่าที่อ่านมาคร่าวๆ เกิดได้จากหลายสาเหตุ ซึ่ง 3 ตัวนี้ก็อยู่ในนั้น LMAO ตอบอะไรดี?\"<br><b>คำอธิบายที่พิมพ์ (แดง):</b> \"รู้ไว้ใช่ว่า: Leg cramps เป็น SE หนึ่งของ Raloxefine\"<br><b>สไลด์ที่แปะ:</b> ไม่มี<br><b>ที่ปรับในเว็บ:</b> ทำเป็นประโยคคำถามเต็ม · เติมช้อย E · ไม่เติมเคสเพราะเป็นคำถามความรู้",
+  "tp": "Antenatal care & prenatal diagnosis",
+  "tg": [
+   "ANC"
+  ],
+  "kimg": [
+   "kob75d_26"
+  ],
+  "flag": "⚠ คีย์ไม่ฟันธง — ไฟล์เขียนว่าช้อย A–C เป็นไปได้ทั้งหมด · เว็บเลือก Unknown ตามหลักฐานปัจจุบัน"
+ },
+ {
+  "set": "MDCU75",
+  "ro": "RoD",
+  "file": "O75DQ",
+  "kfile": "O75DK",
+  "page": 6,
+  "page2": 6,
+  "orig": "27",
+  "stem": "A 35-year-old woman, gravida 5, para 4, at 40 weeks of gestation was admitted in active labor. Because of prolonged labor, she received an oxytocin infusion for 4 hours and then suddenly developed severe abdominal pain. Her blood pressure was 100/70 mmHg, pulse 120/min, respiratory rate 22/min and temperature 37.0°C. Pelvic examination revealed loss of station of the fetal presenting part. Emergency exploratory laparotomy was performed, and the fetus and placenta were removed. A clean-edged 5-cm laceration was found at the fundus of the uterus without extension into the broad ligament. After fluid resuscitation she is hemodynamically stable, and she would like to keep her uterus. What is the proper management?",
+  "gray": "age 35 years, เลยทำ emergency explore laparotomy remove เด็ก & placenta แล้วเจอ laceration at fundus of uterus 5 cm. What is the proper management? — A. Hysterectomy is needed B. Uterine repair is required C. Oxytocin D. Hypogastric artery ligation หรือ embolization นี่แหละ",
+  "opts": [
+   "Hysterectomy is needed",
+   "Uterine repair is required",
+   "Oxytocin",
+   "Hypogastric artery ligation or embolization",
+   "B-Lynch compression suture"
+  ],
+  "ans": 1,
+  "key": "B Uterine repair is required (คีย์ในไฟล์ Key 75D)",
+  "notes": "<b>โจทย์ที่พิมพ์ในไฟล์ (หน้า 6):</b> age 35 years, เลยทำ emergency explore laparotomy remove เด็ก & placenta แล้วเจอ laceration at fundus of uterus 5 cm. What is the proper management? — A. Hysterectomy is needed B. Uterine repair is required C. Oxytocin D. Hypogastric artery ligation หรือ embolization นี่แหละ<br><b>คีย์:</b> ไฮไลต์เขียว \"B. Uterine repair is required\"<br><b>คำอธิบายที่พิมพ์ (แดง):</b> ข้าง A \"โจทย์รายละเอียดน้อยเกินไป\" · ข้าง B \"คิดว่ายังไงก็ต้อง Repair อยู่แล้ว\" · ข้าง C \"ปกติต้องให้ oxytocin ในการ prophylaxis PPH เป็น routine อยู่แล้ว เลยเลือกข้อที่ specific กับ situation ของโจทย์มากกว่า คือข้อ B\"<br><b>ลายมือ/ไฮไลต์:</b> เหนือโจทย์ \"?? ไม่ใช่ c/s ??\" · \"?\" หลังช้อย A · ไฮไลต์เขียว \"emergency explore laparotomy remove เด็ก & placenta\" \"laceration at fundus of uterus 5 cm.\" \"the proper management?\" · ขีดเส้นใต้แดง \"age 35 years\" \"emergency explore laparotomy\" \"remove เด็ก & placenta\"<br><b>ตำราที่แปะ:</b> PERIPARTUM HYSTERECTOMY · Indications · Hysterectomy is most commonly performed to arrest or prevent hemorrhage from intractable uterine atony, surgical trauma/tears, or abnormal placentation (Bateman, 2012; Kallianidis, 2020). It is more often completed during or after cesarean delivery but may be needed following vaginal birth. Among all deliveries, the peripartum hysterectomy rate in the United States approximates 1 per 1000 births and has risen significantly during the past few decades (Bateman, 2012; Govindappagari, 2016). During a 25-year period, the rate of peripartum hysterectomy at Parkland Hospital was 1.7 per 1000 births (Hernandez, 2012). Most of this rise is attributed to the increasing rates of cesarean delivery and its associated complications in subsequent pregnancy (Flood, 2009; Orbach, 2011). Of hysterectomies, approximately one half to two thirds are total, whereas the remaining cases are supracervical (Rossi, 2010; Shellhaas, 2009).<br><b>โจทย์ต้นเรื่องที่แปะ (ภาพอยู่กลางข้อถัดไปในหน้าเดียวกัน):</b> \"23. G5P4 GA40weeks pregnancy with true labor pain was admitted in active labor room. She has prolonged labor period and was given oxytocin infusion for 4 hours. She has severe abdominal pain suddenly. V/S: BP100/70mmHg, PR120, RR22 BT37.0. Pelvic examination: loss of station of fetal presenting part. <s>What is the diagnosis?</s>\" · ลายมือแดง \"น่าจะเป็น uterine rupture เพราะเด็กโดนดูดขึ้นไป + sudden pain ✓\"<br><b>ที่ปรับในเว็บ:</b> ต่อเรื่องนำจากภาพที่แปะ (G5P4 ถึง loss of station) เข้ากับโจทย์ · เติมว่าแผลขอบเรียบ ไม่ลาม broad ligament สัญญาณชีพคงที่หลังให้สารน้ำ และอยากเก็บมดลูก เพื่อให้ตอบได้ข้อเดียว · ตัดคำ \"นี่แหละ\" ในช้อย D · เติมช้อย E",
+  "tp": "Antepartum hemorrhage",
+  "tg": [
+   "APH",
+   "Labor"
+  ],
+  "kimg": [
+   "kob75d_27",
+   "kob75d_27b"
+  ],
+  "flag": "⚠ recall ไม่ครบ — ไฟล์จดเฉพาะท่อนท้ายของเคส เรื่องนำมาจากโจทย์ที่ผู้เฉลยแปะ ส่วนลักษณะแผลและสัญญาณชีพหลังผ่าเว็บเติมเอง"
+ },
+ {
+  "set": "MDCU75",
+  "ro": "RoD",
+  "file": "O75DQ",
+  "kfile": "O75DK",
+  "page": 6,
+  "page2": 6,
+  "orig": "28",
+  "stem": "A 19-year-old Thai woman had her first menstrual period 1 year ago. Her periods were irregular for the first 6 months and have since become regular, but she now has dysmenorrhea. The pain is a midline lower abdominal cramp that starts on the first day of bleeding and resolves within 2 days. She has never been sexually active, and abdominal examination is normal. What is the cause of her dysmenorrhea?",
+  "gray": "ผู้ป่วยหญิงไทย อายุ 19 ปี เริ่มมีประจำเดือนครั้งแรกเมื่อ 1 ปีที่แล้ว โดยที่หกเดือนแรกของการมีประจำเดือน ประจำเดือนมาไม่สม่ำเสมอ แต่ในระยะหลังประจำเดือนมาสม่ำเสมอ แต่เริ่มมี dysmenorrhea ถามว่า สาเหตุของอาการ dysmenorrhea คืออะไร — A. Pelvic endometriosis B. (ว่าง) C. Ovulation D. Cervical stenosis E. (ว่าง)",
+  "opts": [
+   "Pelvic endometriosis",
+   "Anovulation",
+   "Ovulation",
+   "Cervical stenosis",
+   "Uterine leiomyoma"
+  ],
+  "ans": 2,
+  "key": "ไม่ฟันธง — เขียนว่าเข้าได้กับ primary dysmenorrhea แต่ \"ไม่แน่ใจว่าจะตอบข้อไหนดี\" (คีย์ในไฟล์ Key 75D)",
+  "notes": "<b>โจทย์ที่พิมพ์ในไฟล์ (หน้า 6):</b> ผู้ป่วยหญิงไทย อายุ 19 ปี เริ่มมีประจำเดือนครั้งแรกเมื่อ 1 ปีที่แล้ว โดยที่หกเดือนแรกของการมีประจำเดือน ประจำเดือนมาไม่สม่ำเสมอ แต่ในระยะหลังประจำเดือนมาสม่ำเสมอ แต่เริ่มมี dysmenorrhea ถามว่า สาเหตุของอาการ dysmenorrhea คืออะไร — A. Pelvic endometriosis B. (ว่าง) C. Ovulation D. Cervical stenosis E. (ว่าง)<br><b>คีย์:</b> ไม่ได้เลือกช้อย ปีกกาแดงคลุม A–E พร้อมคำอธิบายพิมพ์ \"จากที่ดูโจทย์มาแล้ว ประวัติเข้าได้กับ primary dysmenorrhea มากกว่า ดังนั้นจึงไม่แน่ใจว่าจะตอบข้อไหนดี\" โยงลูกศรไปตำราที่แปะ<br><b>ลายมือ/ไฮไลต์:</b> ไฮไลต์เขียว \"จำเดือนครั้งแรกเมื่อ 1 ปีที่แล้ว\" \"ประจำเดือน ประจำเดือนมาไม่สม่ำเสมอ\" \"หลังประจำเดือนมาสม่ำเสมอ แต่เริ่มมี dysmenorrhea ถามว่า สาเหตุของอาการ dysmenorrhea คืออะไร\" · ขีดเส้นใต้น้ำเงิน \"อายุ 19 ปี\" และช่วงเวลาทุกช่วง · ลายมือแดง \"ปกติของการมี ปจด. ช่วงแรกๆ\" และ \"1° dysmenorrhea\" · วงเล็บเหลี่ยมแดงโยงโจทย์เข้ากับช้อย เพราะมีภาพโจทย์ G5P4 (ต้นเรื่องของข้อมดลูกฉีก) คั่นกลาง<br><b>ตำราที่แปะ:</b> อาการ อาการแสดง และการวินิจฉัย · มักเริ่มมีอาการปวดหลังจากมีระดูครั้งแรกประมาณ 1-2 ปี ซึ่งเป็นช่วงที่เริ่มมีการตกไข่อย่างสม่ำเสมอ (ลายมือแดง \"จะเริ่มปวดจริงตอนตกไข่สม่ำเสมอ (ช่วงแรกจะไม่สม่ำเสมอ)\") และพบว่าส่วนใหญ่มักมีประวัติปวดระดูใน 3 ปีแรกของการมีระดู อาการปวดมักเริ่มก่อนหรือหลังจากมีระดูไม่กี่ชั่วโมงและมักเป็นอยู่นาน 48-72 ชั่วโมง มีลักษณะปวดเกร็ง ปวดบีบ ๆ เป็นระยะบริเวณท้องน้อย อาจร้าวไปบริเวณเอว หลัง หรือต้นขาด้านหน้า อาจมีอาการอื่น ๆ ร่วมด้วย เช่น คลื่นไส้ อาเจียน ถ่ายเหลว หรืออาจถึงขั้นหน้ามืดเป็นลมได้ อาการแสดงจากการตรวจร่างกายจะพบว่าสัญญาณชีพอยู่ในเกณฑ์ปกติ เสียงการเคลื่อนไหวของลำไส้ปกติ การตรวจภายในหากตรวจในขณะมีระดูอาจพบการกดเจ็บบริเวณมดลูกได้ แต่จะไม่มีอาการปวดรุนแรงขณะโยกปากมดลูกหรือกดเจ็บบริเวณปีกมดลูก<sup>(3, 12, 13)</sup> · การวินิจฉัยภาวะปวดระดูชนิดปฐมภูมิต้องอาศัยการซักประวัติดังที่กล่าวมา คือ อาการปวดสัมพันธ์กับรอบเดือน ไม่มีอาการอื่น ๆ เช่น เลือดออกผิดปกติทางช่องคลอด อาการเจ็บขณะมีเพศสัมพันธ์ ร่วมกับการตรวจร่างกายไม่พบพยาธิสภาพในอุ้งเชิงกราน เช่น การตรวจภายในพบมดลูกหรือปีกมดลูกขนาดปกติ ไม่พบลักษณะขรุขระหรือจุดกดเจ็บบริเวณช่องคลอดส่วนหลังที่เชื่อมต่อกับทวารหนัก โดยอาจพิจารณาส่งตรวจทางห้องปฏิบัติการเพิ่มเติม เช่น การตรวจคลื่นเสียงความถี่สูงเพื่อประเมินอวัยวะในอุ้งเชิงกราน หรือส่งตรวจการติดเชื้อโรคติดต่อทางเพศสัมพันธ์ในกรณีที่สงสัย เพื่อวินิจฉัยแยกโรคอื่น ๆ ที่อาจเป็นสาเหตุของการปวดท้องน้อยออกไปก่อน<sup>(2, 3, 12)</sup><br><b>ที่ปรับในเว็บ:</b> แปลเป็นอังกฤษ · เติมลักษณะปวดเป็นบีบกลางท้องน้อย เริ่มวันแรก หายใน 2 วัน ไม่เคยมีเพศสัมพันธ์ ตรวจหน้าท้องปกติ · เติมช้อย B, E ที่ไฟล์เว้นว่าง",
+  "tp": "Dysmenorrhea, endometriosis & pelvic pain",
+  "tg": [
+   "Pelvic pain & endometriosis",
+   "Reproductive endocrinology"
+  ],
+  "kimg": [
+   "kob75d_28"
+  ],
+  "flag": "⚠ คีย์ไม่ฟันธง และช้อย B, E ในไฟล์ว่าง — เว็บเลือก Ovulation เพราะ primary dysmenorrhea เกิดในรอบที่มีไข่ตก"
+ },
+ {
+  "set": "MDCU75",
+  "ro": "RoD",
+  "file": "O75DQ",
+  "kfile": "O75DK",
+  "page": 6,
+  "page2": 6,
+  "orig": "29",
+  "stem": "A 36-year-old woman, gravida 2, para 1, at 17 weeks of gestation is Rh D-negative, and her antibody screen is negative. Her husband is Rh D-positive. She has just undergone an uncomplicated amniocentesis for fetal karyotyping. What should be given after the procedure?",
+  "gray": "แม่ Rh - ไป amniocentesis ต้องให้อะไรหลังจากเจาะ — A. Immunoglobulin D",
+  "opts": [
+   "Immunoglobulin D",
+   "Betamethasone",
+   "Intravenous immunoglobulin",
+   "Prophylactic ampicillin",
+   "Oral nifedipine"
+  ],
+  "ans": 0,
+  "key": "A Immunoglobulin D (คีย์ในไฟล์ Key 75D)",
+  "notes": "<b>โจทย์ที่พิมพ์ในไฟล์ (หน้า 6):</b> แม่ Rh - ไป amniocentesis ต้องให้อะไรหลังจากเจาะ — A. Immunoglobulin D<br><b>คีย์:</b> กากบาทน้ำเงินทับ A และไฮไลต์ม่วง \"A. Immunoglobulin D\"<br><b>ลายมือ/ไฮไลต์:</b> ใต้คำว่า \"หลัง\" มีวงเล็บลายมือแดงสั้น ๆ [อ่านไม่ออก] · ลายมือแดงเหนือคำว่า procedure ในตำรา: \"(Amniocentesis)\"<br><b>ตำราที่แปะ:</b> The volume of fluid generally needed for commonly performed analyses is shown in Table 17-9. Because the initial 1 to 2 mL of fluid aspirate may be contaminated with maternal cells, it is often discarded. Approximately 20 to 30 mL of fluid is then collected for either fetal CMA or karyotyping before the needle is withdrawn. The uterine puncture site is observed for bleeding, and fetal cardiac motion is documented following the procedure. If the patient is Rh D-negative and unsensitized, anti-D immune globulin is administered after the procedure (Chap. 18, p. 356). (ประโยคสุดท้ายไฮไลต์ม่วงและขีดเส้นใต้แดง)<br><b>ที่ปรับในเว็บ:</b> แต่งเคสอายุ 36 ปี ครรภ์ 17 สัปดาห์ เติมว่า antibody screen ลบและสามี Rh บวก ซึ่งเป็นเงื่อนไขที่ทำให้ต้องให้ยา · เติมช้อย B–E เพราะไฟล์จดไว้ข้อเดียว",
+  "tp": "Antenatal care & prenatal diagnosis",
+  "tg": [
+   "Prenatal genetics",
+   "ANC"
+  ],
+  "kimg": [
+   "kob75d_29"
+  ],
+  "flag": "⚠ recall ไม่ครบ — ไฟล์จดช้อยเดียวที่เป็นคำตอบ ช้อยอื่นและรายละเอียดเคสเว็บเติมเอง"
+ },
+ {
+  "set": "MDCU75",
+  "ro": "RoD",
+  "file": "O75DQ",
+  "kfile": "O75DK",
+  "page": 6,
+  "page2": 6,
+  "orig": "30",
+  "stem": "A 14-year-old girl complains of pelvic pain once a month. She explains that it comes every 30 days and resolves within 2 days. She has never had menstruation. Breast and pubic hair development is normal. Physical examination reveals a vaginal bulge and a mass anterior to the rectum. What is the diagnosis?",
+  "gray": "A 14-year-old girl complained about pelvic pain once a month. She explained that it came every 30 days and resolved within 2 days. She had never had menstruation before. Breast and pubic hair development was normal. Physical examination revealed that she had vaginal bulge and anterior mass at rectum. What is the diagnosis? (เหมือนแอค Yuzu) — A. Transverse vaginal septum B. imperforated hymen C. Asherman’s syndrome D. pregnancy E. Cervical stenosis",
+  "opts": [
+   "Transverse vaginal septum",
+   "Imperforate hymen",
+   "Asherman's syndrome",
+   "Pregnancy",
+   "Cervical stenosis"
+  ],
+  "ans": 1,
+  "key": "B imperforated hymen (คีย์ในไฟล์ Key 75D)",
+  "notes": "<b>โจทย์ที่พิมพ์ในไฟล์ (หน้า 6):</b> A 14-year-old girl complained about pelvic pain once a month. She explained that it came every 30 days and resolved within 2 days. She had never had menstruation before. Breast and pubic hair development was normal. Physical examination revealed that she had vaginal bulge and anterior mass at rectum. What is the diagnosis? (เหมือนแอค Yuzu) — A. Transverse vaginal septum B. imperforated hymen C. Asherman’s syndrome D. pregnancy E. Cervical stenosis<br><b>คีย์:</b> กากบาทน้ำเงินทับ B และไฮไลต์เขียว \"B. imperforated hymen\"<br><b>ลายมือ/ไฮไลต์:</b> ไฮไลต์เขียว \"had never had menstruation\" (ขีดเส้นใต้น้ำเงิน \"had menstruation before\") และ \"had vaginal bulge and anterior mass at rectum\" (ขีดเส้นใต้น้ำเงิน) · กากบาทน้ำเงินใหญ่คร่อมช้อย D กับ E<br><b>สไลด์ที่แปะ:</b> ไม่มี<br><b>ที่ปรับในเว็บ:</b> ปรับเป็นปัจจุบันกาล · \"anterior mass at rectum\" เขียนเป็น mass anterior to the rectum · แก้สะกด imperforated เป็น imperforate · ตัดวงเล็บ \"(เหมือนแอค Yuzu)\" ออกจากโจทย์",
+  "tp": "Puberty, amenorrhea & menopause",
+  "tg": [
+   "Reproductive endocrinology",
+   "Vulva & vagina"
+  ],
+  "kimg": [
+   "kob75d_30"
+  ]
+ },
+ {
+  "set": "MDCU75",
+  "ro": "RoD",
+  "file": "O75DQ",
+  "kfile": "O75DK",
+  "page": 7,
+  "page2": 7,
+  "orig": "31",
+  "stem": "Which of the following is the major cause of cessation of menstrual bleeding in a normal menstrual cycle?",
+  "gray": "Major cause of cessation of menstruation (มนจ choice) — A. coagulation factor from functional layer? B. basal layer สร้างขึ้นมาใหม่ C. platelet + coagulation factor ทั่วไป D. myometrium รัด spiral artery",
+  "opts": [
+   "Coagulation factors from the functional layer",
+   "Regeneration from the basal layer",
+   "Circulating platelets and coagulation factors",
+   "Myometrial constriction of the spiral arteries",
+   "Rise in serum progesterone"
+  ],
+  "ans": 1,
+  "key": "ไม่มีเฉลยในไฟล์ (เฉลยโดย Claude)",
+  "notes": "<b>โจทย์ที่พิมพ์ในไฟล์ (หน้า 7):</b> Major cause of cessation of menstruation (มนจ choice) — A. coagulation factor from functional layer? B. basal layer สร้างขึ้นมาใหม่ C. platelet + coagulation factor ทั่วไป D. myometrium รัด spiral artery<br><b>คีย์:</b> ไฟล์คีย์ไม่ได้ทำเครื่องหมายหรือเขียนคำตอบ<br><b>ลายมือ/ไฮไลต์:</b> ไม่มี · ผู้จดพิมพ์กำกับว่า \"(มนจ choice)\" คือไม่แน่ใจช้อย และใส่ ? ท้ายช้อย A<br><b>สไลด์ที่แปะ:</b> ไม่มี<br><b>ที่ปรับในเว็บ:</b> ทำเป็นคำถาม Which of the following และระบุว่าเป็นรอบปกติ เพื่อไม่ให้สับสนกับวัยหมดประจำเดือน · แปลช้อย B–D เป็นอังกฤษ · ตัดเครื่องหมาย ? ท้ายช้อย A · เติมช้อย E",
+  "tp": "Puberty, amenorrhea & menopause",
+  "tg": [
+   "Reproductive endocrinology",
+   "Uterus & endometrium"
+  ],
+  "kimg": [
+   "kob75d_31"
+  ],
+  "flag": "⚠ ไม่มีคีย์ และผู้จดไม่แน่ใจช้อย — การหยุดของประจำเดือนเกิดจากหลายกลไกร่วมกัน เว็บเลือกกลไกที่ปิดแผลถาวร"
+ }
+]

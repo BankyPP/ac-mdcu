@@ -1,0 +1,979 @@
+{
+ "kind": "osce",
+ "qb": [
+  {
+   "set": "MDCU75",
+   "ro": "RoB",
+   "file": "OS75B",
+   "orig": "1",
+   "page": 1,
+   "title": "Written case — reading an antenatal record at 36 weeks",
+   "stem": "A 38-year-old woman, G2P1-0-0-0, at 36<sup>+4</sup> weeks by ultrasound has come to the labor ward. Her antenatal record is below.<br><table><tr><th>Item</th><th>Record</th></tr><tr><td>Past pregnancy</td><td>3 years ago: no fetal heartbeat at 40 weeks, low transverse cesarean section after failed induction, 3,400 g, cause not investigated</td></tr><tr><td>Allergy / family</td><td>Generalized rash after co-trimoxazole; mother has type 2 diabetes</td></tr><tr><td>First visit</td><td>24 weeks; height 143 cm, pre-pregnancy weight 70 kg, BP 118/74 mmHg</td></tr><tr><td>Blood tests</td><td>Hb 11.8 g/dL, MCV 86 fL, O Rh positive, anti-HIV negative, syphilis test negative, HBsAg positive</td></tr><tr><td>100-g OGTT at 26 weeks</td><td>101 / 198 / 172 / 136 mg/dL</td></tr><tr><td>Ultrasound yesterday</td><td>Cephalic; BPD, HC and FL = 37 weeks; AC beyond the 40-week range; EFW 4,050 g; AFI 27 cm; fundal placenta</td></tr><tr><td>Today</td><td>Clear fluid from the vagina for 2 hours, pooling and nitrazine positive, no contractions; headache; BP 168/112, then 166/110 mmHg after 15 minutes; urine protein 3+; FHR 146/min</td></tr></table>",
+   "gray": "1. ANC : ให้เขียนความผิดปกติที่พบในหญิงตั้งครรภ์",
+   "notes": "<b>โจทย์ที่พิมพ์ในไฟล์ (หน้า 1):</b> 1. ANC : ให้เขียนความผิดปกติที่พบในหญิงตั้งครรภ์<br><b>คีย์/บันทึกในไฟล์:</b> เฉลย ● ให้ผลเลือดมา มี HBsAg positive ● ให้ผล US ไม่แน่ใจว่า LGA ไหม (AC เกิน GA ไปไกลมาก) ● First ANC: Sulfa allergy, FH of DM, history of LT C/S due to DFIU at GA 40 weeks (Stillbirth) ● GDM ● Macrosomia ● PPROM, elderly gravidarum, late ANC, obesity, short stature, polyhydramnios ● preeclampsia with severe features<br><b>ลายมือ/สไลด์ที่แปะ:</b> ไม่มี<br><b>ที่ปรับในเว็บ:</b> ไฟล์ไม่มีใบฝากครรภ์ เว็บแต่งตารางและตัวเลขทุกค่าให้ตรงกับเฉลยทุกข้อ นับแยกได้ 15 ข้อ",
+   "interp": "หญิง 38 ปี ครรภ์ที่สอง 36<sup>+4</sup> สัปดาห์ มีใบฝากครรภ์ที่ผิดปกติแทบทุกแถว งานคือ<b>แปลค่าดิบเป็นชื่อปัญหา</b>ให้ครบ 15 ข้อ คะแนนให้รายข้อ แต่ข้อที่ขาดไม่ได้คือ <b>preeclampsia with severe features</b> เพราะกำหนดว่าต้องทำอะไรในชั่วโมงนี้",
+   "trap": "จุดหลอกที่แรงสุดคือ <b>sulfa allergy กับ MgSO<sub>4</sub></b>: sulfate ไม่ใช่ sulfonamide จึง<b>ให้ MgSO<sub>4</sub> ได้</b> อย่างดยากันชักเพราะอ่านชื่อคล้ายกัน · อีกจุดคือรวม LGA กับ macrosomia หรือ stillbirth กับผ่าคลอดเป็นข้อเดียว <b>ให้แยกบรรทัด</b> เพราะนับคะแนนคนละข้อ",
+   "summary": [
+    "แกน: ไล่ <b>ประวัติ → ร่างกาย → เลือด → ultrasound → วันนี้</b> แล้วเขียนทุกค่าที่เกินเส้นตัด",
+    "เส้นตัดแม่: อายุ <b>≥ 35 ปี</b>, สูง <b>&lt; 145 cm</b>, BMI ≥ 30, ฝากครรภ์หลัง 12 สัปดาห์ = ช้า",
+    "เส้นตัดน้ำคร่ำ: <b>AFI ≥ 24 หรือ DVP ≥ 8 cm</b> = มาก · AFI ≤ 5 หรือ DVP ≤ 2 = น้อย",
+    "Severe features: BP ≥ 160/110, platelet &lt; 100,000, Cr &gt; 1.1, ตับผิดปกติ, ปอดบวมน้ำ, <b>ปวดศีรษะหรือตามัว</b>",
+    "ลำดับวันนี้: รับไว้ → <b>MgSO<sub>4</sub> 4–6 g IV</b> → ลดความดันภายใน 1 ชม. → วางแผนคลอด ไม่รอครบ 37 สัปดาห์",
+    "ทางคลอด: แผลเดิม + ทารกโต + แม่เตี้ย จึงเอนไปทาง <b>repeat cesarean section</b> และเลี่ยง methylergometrine",
+    "หลังคลอด: ทารกเฝ้า<b>น้ำตาลต่ำ</b> ได้ HBIG กับวัคซีน · แม่ตรวจ <b>75-g OGTT ที่ 4–12 สัปดาห์</b>"
+   ],
+   "opinion": "<b>เห็นด้วยกับเฉลยในไฟล์ทุกข้อ ความมั่นใจสูง</b> ส่วนใบฝากครรภ์เว็บแต่งย้อนจากเฉลย · LGA ที่ผู้จดไม่แน่ใจ ควรเขียน เพราะ <b>AC และน้ำหนักเกินอายุครรภ์ชัด</b> · ตอนสอบเขียนชื่อโรคพร้อมค่าที่ใช้ตัดสินสั้น ๆ และใส่ severe preeclampsia ไว้บรรทัดแรก",
+   "mnemonic": "<b>\"6–2–2–3–2\"</b> = ประวัติ 6, ร่างกาย 2, เลือด 2, ultrasound 3, วันนี้ 2 รวม <b>15 ข้อ</b>",
+   "variants": [
+    "OGTT 100 g ได้ 92/184/150/130 → ผิดค่าเดียว <b>ยังไม่เป็น GDM</b>",
+    "แม่ HBsAg บวก HBV DNA 5 ล้าน IU/mL ที่ 28 สัปดาห์ → <b>เริ่ม TDF</b> และให้นมได้หลังทารกได้ HBIG กับวัคซีน",
+    "น้ำเดิน 30 สัปดาห์ ความดันปกติ ไม่มีไข้ ทารกดี → <b>expectant + antibiotic 7 วัน + steroid</b>",
+    "EFW &lt; P10, AC เล็กนำ, AFI 4 ในแม่ severe preeclampsia → <b>FGR จากรกทำงานไม่พอ</b> ตรวจ umbilical artery Doppler"
+   ],
+   "sec": "OSCE",
+   "topic": "case",
+   "flag": "⚠ ไฟล์มีแต่รายการเฉลย ไม่มีใบฝากครรภ์ · ตารางและตัวเลขทุกค่าเว็บแต่งให้ตรงเฉลย",
+   "parts": [
+    {
+     "subs": [
+      {
+       "gray": "ANC : ให้เขียนความผิดปกติที่พบในหญิงตั้งครรภ์",
+       "q": "List all the risk factors and abnormal findings in this antenatal record.",
+       "marks": 10,
+       "rubric": "ได้เต็ม = ครบ 15 ข้อ และเขียนเป็นชื่อการวินิจฉัย · ได้บางส่วน = ได้ข้อละราว 0.67 หรือเขียนแค่ค่าดิบ เช่น ความดันสูง OGTT ผิดปกติ ได้ครึ่งข้อ · ไม่ได้ = ขาด severe preeclampsia หรือเขียนเฉพาะผลเลือด",
+       "key": "HBsAg positive; LGA? (AC เกิน GA ไปไกลมาก); sulfa allergy; FH of DM; history of LT C/S due to DFIU at GA 40 weeks (stillbirth); GDM; macrosomia; PPROM; elderly gravidarum; late ANC; obesity; short stature; polyhydramnios; preeclampsia with severe features",
+       "ans": "<b>ประวัติ (6 ข้อ)</b><br>1. <b>Elderly gravidarum / advanced maternal age</b> (38 ปี, ≥ 35)<br>2. <b>Previous stillbirth (DFIU)</b> ที่ 40 สัปดาห์ ยังไม่ทราบสาเหตุ<br>3. <b>Previous low transverse cesarean section</b><br>4. <b>Sulfa allergy</b> (ผื่นทั้งตัวหลัง co-trimoxazole)<br>5. <b>Family history of DM</b> (มารดา = ญาติสายตรง)<br>6. <b>Late ANC</b> (ฝากครั้งแรก 24 สัปดาห์)<br><b>ร่างกาย (2 ข้อ)</b><br>7. <b>Short stature</b> (143 cm, &lt; 145)<br>8. <b>Obesity</b> (pre-pregnancy BMI 70/1.43<sup>2</sup> = 34.2 kg/m<sup>2</sup>)<br><b>ผลเลือด (2 ข้อ)</b><br>9. <b>HBsAg positive</b> = ติดเชื้อ hepatitis B<br>10. <b>GDM</b> (100-g OGTT ผิด 3 ค่า: 101, 198, 172)<br><b>Ultrasound (3 ข้อ)</b><br>11. <b>LGA fetus</b>: AC เกินอายุครรภ์มาก ขณะที่ BPD, HC, FL ตรงอายุครรภ์<br>12. <b>Suspected macrosomia</b> (EFW 4,050 g)<br>13. <b>Polyhydramnios</b> (AFI 27 cm, ≥ 24)<br><b>วันนี้ (2 ข้อ)</b><br>14. <b>PPROM</b> (น้ำเดินที่ 36<sup>+4</sup> สัปดาห์ ก่อนเจ็บครรภ์ และก่อน 37 สัปดาห์)<br>15. <b>Preeclampsia with severe features</b> (BP ≥ 160/110 สองครั้ง + proteinuria 3+ + ปวดศีรษะ) = <b>เรื่องที่ต้องจัดการก่อน</b>",
+       "exp": "เหตุที่แต่ละข้อนับเป็นปัญหา · <b>อายุ ≥ 35 และ BMI ≥ 30</b> เพิ่ม GDM, preeclampsia และการผ่าคลอด · เตี้ย &lt; 145 cm เสี่ยง CPD · แผลมดลูกเดิมเสี่ยงมดลูกแตกและจำกัดวิธีชักนำ · stillbirth ครบกำหนดที่ไม่รู้เหตุ ต้องนึกถึงเบาหวานที่ไม่เคยตรวจพบ · <b>100-g OGTT ใช้เส้น 95/180/155/140 ผิดตั้งแต่ 2 ค่าเป็น GDM</b> ค่าที่ 3 ชม. 136 ยังปกติ · HBsAg บวก: ตรวจ HBV DNA ถ้า &gt; 200,000 IU/mL ให้ TDF ตั้งแต่ 28 สัปดาห์ และทารกได้ HBIG กับวัคซีนภายใน 12 ชม. · LGA นับจากน้ำหนัก &gt; P90 ตามอายุครรภ์ ส่วน macrosomia นับน้ำหนักจริง ≥ 4,000 หรือ 4,500 g จึงเป็นสองข้อ · preeclampsia with severe features ตั้งแต่ 34 สัปดาห์ = <b>คลอดหลังทำให้แม่คงที่</b> (RTCOG OB 63-021, 2563) น้ำเดินแล้วยิ่งไม่มีเหตุให้รอ",
+       "points": [
+        "Elderly gravidarum (≥ 35 ปี)",
+        "Previous stillbirth / DFIU",
+        "Previous LT cesarean section",
+        "Sulfa allergy",
+        "Family history of DM",
+        "Late ANC",
+        "Short stature (&lt; 145 cm)",
+        "Obesity (pre-pregnancy BMI ≥ 30)",
+        "HBsAg positive",
+        "GDM",
+        "LGA",
+        "Macrosomia",
+        "Polyhydramnios",
+        "PPROM",
+        "Preeclampsia with severe features"
+       ],
+       "kw": [
+        [
+         "อายุมาก|38\\s*ปี",
+         "elderly|advanced maternal age|\\bAMA\\b"
+        ],
+        [
+         "ตายในครรภ์|ทารกตาย",
+         "still\\s?birth|DFIU|fetal death|dead fetus"
+        ],
+        [
+         "เคยผ่าคลอด|แผลผ่าตัดมดลูก",
+         "previous.{0,25}(c/?s|cesarean|caesarean)|prior c"
+        ],
+        [
+         "แพ้ยา|แพ้ซัลฟา",
+         "sulfa|co-?trimoxazole|drug allergy"
+        ],
+        [
+         "ครอบครัว.{0,15}เบาหวาน|แม่เป็นเบาหวาน",
+         "family history|FH.{0,8}DM"
+        ],
+        [
+         "ฝากครรภ์ช้า|ฝากช้า",
+         "late (anc|antenatal|booking)"
+        ],
+        [
+         "เตี้ย|ตัวเล็ก",
+         "short stature|short"
+        ],
+        [
+         "อ้วน",
+         "obes"
+        ],
+        [
+         "ตับอักเสบ\\s*บี|ไวรัสบี",
+         "hbsag|hepatitis b|hbv"
+        ],
+        [
+         "เบาหวานขณะตั้งครรภ์",
+         "\\bGDM|gestational diabetes"
+        ],
+        [
+         "โตเกินอายุครรภ์",
+         "\\bLGA|large for gest"
+        ],
+        [
+         "ตัวโต",
+         "macrosomia"
+        ],
+        [
+         "น้ำคร่ำมาก",
+         "polyhydramnios"
+        ],
+        [
+         "น้ำเดินก่อนกำหนด|ถุงน้ำ.{0,10}แตกก่อน",
+         "PPROM|preterm.{0,15}rupture"
+        ],
+        [
+         "ครรภ์เป็นพิษ.{0,10}รุนแรง",
+         "severe (features|pre-?ec)|pre-?eclampsia.{0,12}severe"
+        ]
+       ],
+       "crit": [
+        14
+       ],
+       "tags": [
+        "case"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "set": "MDCU75",
+   "ro": "RoB",
+   "file": "OS75B",
+   "orig": "2",
+   "page": 1,
+   "title": "Counseling — thalassemia screening results at 15 weeks",
+   "stem": "An examiner and a simulated patient are in the room. A 27-year-old woman, G1P0 at 15 weeks by first-trimester ultrasound, comes alone for her thalassemia screening results. She has Hb E trait, and her husband has β<sup>0</sup>-thalassemia trait. PCR for α-thalassemia 1 is negative in both. She is healthy and wants to keep this pregnancy. The examiner is observing.",
+   "gray": "2. Advice หญิงตั้งครรภ์ G1P0 ผลเลือดเป็น Hb E trait สามี beta 0 thalassemia trait",
+   "notes": "<b>โจทย์ที่พิมพ์ในไฟล์ (หน้า 1):</b> 2. Advice หญิงตั้งครรภ์ G1P0 ผลเลือดเป็น Hb E trait สามี beta 0 thalassemia trait<br><b>คีย์/บันทึกในไฟล์:</b> ไม่มีเฉลย มีแต่โจทย์<br><b>ลายมือ/สไลด์ที่แปะ:</b> ไม่มี<br><b>ที่ปรับในเว็บ:</b> เติมอายุ 27 ปี ครรภ์ 15 สัปดาห์ ผล PCR α-thalassemia 1 ลบทั้งคู่ และบทผู้ป่วยจำลอง",
+   "interp": "หญิงท้องแรก 15 สัปดาห์เป็น Hb E trait สามีเป็น β<sup>0</sup>-thalassemia trait = <b>คู่เสี่ยงของ β-thalassemia/HbE</b> สถานีนี้วัดการพูด คือแจ้งผลให้เข้าใจง่ายแล้ว<b>ให้ครอบครัวเลือกเอง</b> โดยเสนอวิธีตรวจให้ตรงกับอายุครรภ์วันนี้",
+   "trap": "นักศึกษามักใช้เวลาเกือบหมดไปกับการอธิบายพันธุกรรม จน<b>ไม่เหลือเวลาพูดเรื่องทางเลือกและนัด</b> ให้แบ่งครึ่งเวลา · บทนี้สามีไม่ได้มา จึงอย่าเร่งให้ตัดสินใจวันนี้ ให้<b>นัดกลับมาคุยพร้อมกันใน 1 สัปดาห์</b> ยังทันช่วงเจาะน้ำคร่ำ",
+   "summary": [
+    "แกน: <b>พาหะไม่ใช่โรค → ลูกเสี่ยง 25% ทุกครรภ์ → ตรวจ DNA ได้ → ครอบครัวเลือก → นัด</b>",
+    "คู่เสี่ยงโรครุนแรง 3 แบบ: <b>α-thal 1 × α-thal 1</b>, <b>β × β</b>, <b>β × HbE</b>",
+    "ไม่ใช่คู่เสี่ยงรุนแรง: HbE × HbE (ลูก <b>homozygous HbE</b> ซีดน้อยมาก) และ HbE × คนปกติ",
+    "หน้าต่างการตรวจ: <b>CVS 10–13 · amniocentesis 16–20 · cordocentesis ≥ 18 สัปดาห์</b>",
+    "การคัดกรองเริ่มจาก MCV กับ DCIP/HbE → <b>Hb typing</b> → PCR α-thalassemia 1 และตรวจ<b>สามีทันที</b>เมื่อแม่ผิดปกติ",
+    "ลูกที่เป็นโรค: ให้เลือด ยาขับเหล็ก เฝ้าการโตและตับม้าม <b>ปลูกถ่ายไขกระดูก</b>เป็นทางหายขาดเมื่อมีผู้ให้ที่เข้ากัน",
+    "หลัก counseling: <b>ถาม–บอก–ถาม</b> พูดเป็นกลาง ไม่ตัดสินแทน ให้เวลา มีเอกสารและช่องทางติดต่อ"
+   ],
+   "opinion": "ไฟล์<b>ไม่มีเฉลย</b> เว็บตอบตามแนวทางคู่เสี่ยงของไทย <b>ความมั่นใจสูง</b>เรื่อง 25% และช่วงเวลาตรวจ · อายุครรภ์ 15 สัปดาห์เว็บเติมเอง ห้องสอบจริงให้<b>ถามอายุครรภ์ก่อน</b>เสนอวิธีเจาะ เพราะคำตอบเปลี่ยนทันทีถ้าเป็น 11 หรือ 22 สัปดาห์",
+   "mnemonic": "<b>\"แฝง–สี่ช่อง–เจาะ–เลือก–นัด\"</b> = พาหะ, 25%, น้ำคร่ำ 16 สัปดาห์, ไม่ชี้นำ, กลับมาพร้อมสามี",
+   "variants": [
+    "คู่เดียวกันมาที่ 11 สัปดาห์ อยากรู้ผลเร็ว → <b>เสนอ CVS</b> พร้อมอธิบายความเสี่ยงและผลที่เป็นไปได้",
+    "แม่และสามีเป็น Hb E trait ทั้งคู่ → ลูกเป็น homozygous HbE ได้ 25% แต่<b>อาการน้อย ไม่ต้องเจาะ</b>",
+    "ผลน้ำคร่ำเป็น β<sup>0</sup>-thalassemia/HbE ครอบครัวขอตั้งครรภ์ต่อ → <b>เคารพการตัดสินใจ</b> ส่งพบกุมารแพทย์โรคเลือด",
+    "แม่ MCV 66 Hb typing ปกติ สามี MCV 67 → ตรวจ <b>PCR α-thalassemia 1</b> ทั้งคู่"
+   ],
+   "sec": "OSCE",
+   "topic": "advice",
+   "ex": 1,
+   "sp": "บทผู้ป่วยจำลอง (Claude แต่ง): อายุ 27 ปี พนักงานบัญชี ท้องแรก 15 สัปดาห์ ตั้งใจมีลูก แข็งแรงดี ไม่มีโรคประจำตัว ไม่เคยให้เลือด ไม่แพ้ยา กินโฟลิกกับธาตุเหล็กอยู่ สามีอายุ 30 ปี ติดงานวันนี้ แต่มาได้สัปดาห์หน้า · ครอบครัวไม่มีใครซีดหรือให้เลือดประจำ มีน้องสาว 1 คนยังไม่แต่งงาน · ความเข้าใจเดิม: คิดว่าธาลัสซีเมียคือมะเร็งเม็ดเลือด และคิดว่าตัวเองป่วย · เมื่อได้ยิน 25% จะเงียบและน้ำตาคลอ · คำถามและคำตอบสั้น: “หนูต้องกินยาอะไรไหม” → ไม่ต้องรักษา กินยาบำรุงครรภ์ตามปกติ · “หยุดธาตุเหล็กไหม” → ไม่ต้องหยุด · “ตรวจอัลตราซาวด์อย่างเดียวพอไหม” → ไม่พอ ต้องตรวจ DNA · “เจาะแล้วลูกจะเป็นอันตรายไหม” → เสี่ยงแท้งไม่เกินราว 1 ใน 200 · “ถ้าเป็นหมอว่าควรเอาออกไหม” → หมอไม่ตัดสินแทน บอกทางเลือกทั้งสองทาง · “ท้องหน้าจะเป็นอีกไหม” → เสี่ยง 25% เท่าเดิม · “น้องสาวต้องตรวจไหม” → ควรตรวจก่อนมีลูก",
+   "parts": [
+    {
+     "subs": [
+      {
+       "q": "Explain the screening results and the risk to the fetus to this woman.",
+       "marks": 5,
+       "rubric": "ได้เต็ม = บอกว่าเป็นพาหะไม่ใช่โรค + 25% ทุกครรภ์ + ลักษณะโรค + ทวนความเข้าใจ · ได้บางส่วน = บอก 25% ถูกแต่ไม่บอกว่าโรคเป็นอย่างไรหรือไม่เช็คความเข้าใจ · ไม่ได้ = บอกว่าแม่เป็นโรค หรือบอกตัวเลขความเสี่ยงผิด",
+       "key": "ไม่มีเฉลยในไฟล์ (เฉลยโดย Claude)",
+       "ans": "<b>เปิดการคุย</b><br>1. “สวัสดีค่ะ หมอขอทราบชื่อและอายุก่อนนะคะ วันนี้หมอจะคุยเรื่อง<b>ผลเลือดธาลัสซีเมียของคุณกับสามี</b> ห้องนี้เป็นส่วนตัว สามีสะดวกมาฟังด้วยไหมคะ”<br>2. “ก่อนหน้านี้เคยได้ยินเรื่องโรคนี้มาอย่างไรบ้าง ในครอบครัวมีใครซีดหรือต้องให้เลือดประจำไหมคะ”<br><b>แจ้งผลทีละคน</b><br>3. “คุณเป็น<b>พาหะฮีโมโกลบินอี</b> สามีเป็น<b>พาหะเบต้าศูนย์ธาลัสซีเมีย</b> คำว่าพาหะแปลว่า<b>ไม่ได้ป่วย</b> ใช้ชีวิตได้ปกติ แต่มียีนแฝงที่ส่งต่อให้ลูกได้ค่ะ”<br><b>บอกความเสี่ยงของลูก (วาดตาราง 4 ช่อง)</b><br>4. “พอพาหะสองแบบนี้มาเป็นคู่กัน เรียกว่า<b>คู่เสี่ยง</b> ทุกครั้งที่ตั้งครรภ์ ลูกมีโอกาส”<br>• <b>1 ใน 4 (25%) เป็นโรคเบต้าธาลัสซีเมียชนิดมีฮีโมโกลบินอี</b><br>• 2 ใน 4 (50%) เป็นพาหะเหมือนพ่อหรือแม่<br>• 1 ใน 4 (25%) ปกติ<br>“ตัวเลขนี้<b>เท่าเดิมทุกครรภ์</b> ไม่ว่าลูกคนก่อนจะเป็นอะไรค่ะ”<br>5. “เด็กที่เป็นโรคตอนเกิดจะดูปกติ แล้ว<b>เริ่มซีดหลังอายุราว 6 เดือน</b> ตับม้ามโต ตัวเล็ก หน้าเปลี่ยน บางคนซีดไม่มาก แต่<b>บางคนต้องให้เลือดทุกเดือน</b>และใช้ยาขับเหล็กไปตลอด”<br><b>รับความรู้สึกและเช็คความเข้าใจ</b><br>6. เงียบให้เวลา “หมอเข้าใจว่าตกใจนะคะ เรื่องนี้<b>ไม่ใช่ความผิดของใคร</b> คนไทยเป็นพาหะกันเยอะมาก”<br>7. “ลองเล่าให้หมอฟังด้วยคำของคุณเองได้ไหมคะว่าลูกเสี่ยงเท่าไร”",
+       "exp": "แม่ส่งยีน β<sup>E</sup> ได้ครึ่งหนึ่ง พ่อส่งยีน β<sup>0</sup> ได้ครึ่งหนึ่ง โอกาสได้พร้อมกันจึงเป็น ½ × ½ = <b>¼</b> · β<sup>0</sup> แปลว่ายีนนั้นสร้างสาย β ไม่ได้เลย ส่วน β<sup>E</sup> สร้างได้น้อยลง สาย α ที่เหลือเกินจึงตกตะกอนทำลายเม็ดเลือดแดงตั้งแต่ในไขกระดูก · ในครรภ์ใช้ <b>HbF (α<sub>2</sub>γ<sub>2</sub>)</b> ที่ไม่ต้องใช้สาย β อาการจึงโผล่หลัง γ ลดลง · PCR α-thalassemia 1 ลบทั้งคู่ จึงไม่ต้องกังวล Hb Bart’s hydrops ซึ่งเป็นเรื่องที่ทำให้แม่อันตรายด้วย · เริ่มด้วยการถามสิ่งที่รู้อยู่เดิมช่วยแก้ความเข้าใจผิดที่พบบ่อย คือคิดว่า<b>พาหะเท่ากับป่วย</b>",
+       "points": [
+        "แนะนำตัว ความเป็นส่วนตัว ชวนสามีฟัง",
+        "ถามความเข้าใจเดิมและประวัติครอบครัว",
+        "รับความรู้สึก บอกว่าไม่ใช่ความผิดใคร",
+        "ให้ทวนกลับ",
+        "เป็นพาหะ ไม่ใช่โรค แข็งแรงดี",
+        "25% (1 ใน 4) เป็น β-thalassemia/HbE",
+        "50% พาหะ 25% ปกติ",
+        "ความเสี่ยงเท่าเดิมทุกครรภ์",
+        "ลักษณะโรค: ซีด ตับม้ามโต อาจต้องให้เลือดประจำ"
+       ],
+       "kw": [
+        [
+         "สวัสดี|ส่วนตัว|ชวนสามี|สามีสะดวก",
+         "introduce|privacy"
+        ],
+        [
+         "เคยได้ยิน|เข้าใจ.{0,12}อย่างไร|ทราบอะไร",
+         "understand"
+        ],
+        [
+         "ไม่ใช่ความผิด|เข้าใจว่า(ตกใจ|กังวล)",
+         "empath"
+        ],
+        [
+         "ทวน|เล่าให้หมอฟัง|คำของคุณเอง",
+         "teach.?back"
+        ],
+        [
+         "พาหะ.{0,80}(ไม่ได้ป่วย|ไม่ใช่โรค|ปกติ|แข็งแรง)",
+         "carrier|trait"
+        ],
+        [
+         "25\\s*%|1 ใน 4|หนึ่งในสี่",
+         "1/4|one in four"
+        ],
+        [
+         "50\\s*%|2 ใน 4|ครึ่งหนึ่ง.{0,10}พาหะ",
+         "half"
+        ],
+        [
+         "ทุกครรภ์|ทุกครั้งที่ตั้งครรภ์|เท่าเดิม",
+         "each pregnancy|every pregnancy"
+        ],
+        [
+         "ซีด|ให้เลือด|ตับม้ามโต",
+         "anemia|transfusion"
+        ]
+       ],
+       "crit": [
+        4,
+        5
+       ],
+       "secs": [
+        [
+         "เริ่มต้นและสื่อสาร",
+         0,
+         30
+        ],
+        [
+         "ผลและความเสี่ยง",
+         4,
+         70
+        ]
+       ],
+       "tags": [
+        "advice"
+       ]
+      },
+      {
+       "q": "Counsel her about the options and the next steps for this pregnancy.",
+       "marks": 5,
+       "rubric": "ได้เต็ม = เสนอ amniocentesis ตรงอายุครรภ์ + ความเสี่ยง + ทางเลือกไม่ตรวจ + ไม่ชี้นำ + ส่งต่อและนัด · ได้บางส่วน = เสนอตรวจถูกแต่ขาดความเสี่ยงหรือขาดทางเลือก · ไม่ได้ = สั่งให้ยุติครรภ์ หรือไม่เสนอการตรวจก่อนคลอด",
+       "key": "ไม่มีเฉลยในไฟล์ (เฉลยโดย Claude)",
+       "ans": "<b>เสนอทางเลือกแบบไม่ชี้นำ</b><br>1. “ตอนนี้เรารู้แค่ว่าลูก<b>เสี่ยง</b> ยังไม่รู้ว่าเป็นหรือไม่ ถ้าอยากรู้ก่อนคลอด ต้องตรวจ <b>DNA ของน้อง</b>ค่ะ”<br>• <b>เจาะน้ำคร่ำ (amniocentesis) 16–20 สัปดาห์</b> = เหมาะที่สุด เพราะวันนี้ 15 สัปดาห์ นัดได้ในสัปดาห์หน้า<br>• ตัดชิ้นเนื้อรก (CVS) ทำช่วง 10–13 สัปดาห์ <b>เลยเวลาแล้ว</b><br>• เจาะเลือดสายสะดือ (cordocentesis) ตั้งแต่ 18 สัปดาห์ เสี่ยงกว่า เก็บไว้ใช้เมื่อมาช้าหรือผล DNA สรุปไม่ได้<br>2. “เจาะน้ำคร่ำใช้เข็มเล็กผ่านหน้าท้องโดยดูอัลตราซาวด์ตลอด <b>โอกาสแท้งจากการเจาะไม่เกินราว 1 ใน 200</b> อาจมีน้ำเดิน เลือดออก หรือติดเชื้อได้บ้าง”<br>3. “<b>ไม่ตรวจก็ได้</b> เราฝากครรภ์กันต่อ แล้วตรวจเลือดน้องหลังคลอด”<br><b>คุยล่วงหน้าว่าผลแต่ละแบบแปลว่าอะไร</b><br>4. ปกติหรือเป็นพาหะ → ฝากครรภ์ตามปกติ<br>5. เป็นโรค → “คุณกับสามีเลือกได้ทั้ง<b>ตั้งครรภ์ต่อ</b> โดยให้หมอเด็กโรคเลือดช่วยวางแผน หรือ<b>ยุติการตั้งครรภ์</b>ซึ่งกฎหมายอนุญาต หมอพร้อมดูแลทั้งสองทางค่ะ”<br><b>ขั้นต่อไป</b><br>6. ส่งพบ <b>MFM/genetic counseling</b> พร้อมสามี และเจาะเลือดทั้งคู่ตรวจ <b>β-globin mutation</b> ก่อนวันเจาะน้ำคร่ำ<br>7. ตรวจหมู่เลือด Rh, HBsAg, anti-HIV ก่อนทำหัตถการ<br>8. ดูแลแม่: <b>folic acid 5 mg 1 tab PO OD</b> กินธาตุเหล็กบำรุงตามปกติได้ และ ultrasound โครงสร้างทารก 18–22 สัปดาห์<br>9. ครรภ์หน้า: มาปรึกษา<b>ก่อนตั้งครรภ์</b> มีทางเลือก IVF ร่วมกับ PGT-M · ชวนพี่น้องทั้งสองฝ่ายตรวจพาหะ<br>10. ให้เอกสาร เบอร์ติดต่อ <b>นัด 1 สัปดาห์พร้อมสามี</b> “มีอะไรอยากถามเพิ่มไหมคะ”",
+       "exp": "<b>อายุครรภ์เป็นตัวเลือกวิธีตรวจ</b>: RTCOG แนะนำเจาะน้ำคร่ำ 16–18 สัปดาห์ ความเสี่ยงรวมราว 0.5% และไม่ทำก่อน 15 สัปดาห์เพราะแท้งและเท้าปุกเพิ่ม ผล DNA ใช้เวลา จึงควรให้ทันก่อน 20 สัปดาห์เพื่อเหลือเวลาคิด · ต้องรู้ mutation ของพ่อแม่ก่อน ห้องแล็บจึงรู้ว่าจะหาอะไรในเซลล์ทารก · <b>Ultrasound ใช้แทนไม่ได้</b> เพราะทารก β-thalassemia/HbE ยังไม่ซีดในครรภ์ · ประมวลกฎหมายอาญา ม.305 (2564) ให้ยุติได้เมื่อทารกเสี่ยงพิการหรือป่วยรุนแรง และช่วง 12–20 สัปดาห์หลังรับคำปรึกษา · พาหะกินธาตุเหล็กได้ตาม RTCOG OB 68-039 เพราะเหล็กเกินเป็นปัญหาของคนเป็นโรค ไม่ใช่พาหะ",
+       "points": [
+        "เสนอ prenatal diagnosis ด้วย amniocentesis",
+        "บอกช่วงอายุครรภ์ที่ตรวจได้",
+        "CVS เลยช่วงแล้ว",
+        "ความเสี่ยงของการเจาะ/แท้ง",
+        "ไม่ตรวจก็ได้ ตรวจลูกหลังคลอด",
+        "ลูกเป็นโรค: ตั้งครรภ์ต่อหรือยุติ ครอบครัวตัดสินใจ",
+        "ส่งต่อ MFM/genetic",
+        "ตรวจ β-globin mutation ของทั้งคู่",
+        "Folic acid และฝากครรภ์ต่อ",
+        "แผนครรภ์หน้า/ตรวจญาติ",
+        "นัดติดตามพร้อมสามี เปิดให้ถาม"
+       ],
+       "kw": [
+        [
+         "เจาะน้ำคร่ำ",
+         "amnio"
+        ],
+        [
+         "16\\s*[–-]\\s*(18|20)",
+         "16\\s*[–-]"
+        ],
+        [
+         "รก.{0,40}(เลยเวลา|10–13|10-13)",
+         "cvs"
+        ],
+        [
+         "1 ใน 200|0\\.5|แท้ง",
+         "loss|miscarriage"
+        ],
+        [
+         "ไม่ตรวจ|หลังคลอด",
+         "declin"
+        ],
+        [
+         "ตั้งครรภ์ต่อ|ยุติ",
+         "terminat|continue"
+        ],
+        [
+         "ส่งต่อ|ส่งพบ",
+         "mfm|genetic"
+        ],
+        [
+         "ตรวจ.{0,12}ทั้งคู่|ยีนของพ่อแม่",
+         "mutation|dna"
+        ],
+        [
+         "โฟลิก",
+         "folic"
+        ],
+        [
+         "ครรภ์หน้า|พี่น้อง",
+         "pgt|ivf"
+        ],
+        [
+         "นัด|อยากถาม",
+         "follow"
+        ]
+       ],
+       "crit": [
+        0,
+        4
+       ],
+       "secs": [
+        [
+         "ทางเลือกการตรวจ",
+         0,
+         50
+        ],
+        [
+         "ผลและขั้นต่อไป",
+         5,
+         50
+        ]
+       ],
+       "tags": [
+        "advice"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "set": "MDCU75",
+   "ro": "RoB",
+   "file": "OS75B",
+   "orig": "3",
+   "page": 1,
+   "title": "Electronic fetal monitoring — labor with oxytocin at 40 weeks",
+   "stem": "A 26-year-old woman, G1P0 at 40 weeks, is in labor with oxytocin 10 mU/min. She is lying supine. Membranes ruptured 2 hours ago with clear fluid. Cervix 6 cm, station 0, cephalic, no cord palpable. BP 116/70 mmHg, PR 84/min, BT 36.9 °C, SpO<sub>2</sub> 99% on room air. Her 20-minute electronic fetal monitoring strip is described below.<br><table><tr><th>Feature</th><th>Finding</th></tr><tr><td>Baseline</td><td>145 bpm</td></tr><tr><td>Amplitude of fluctuation</td><td>3–5 bpm, visible throughout</td></tr><tr><td>Upward changes</td><td>none reaching 15 bpm for 15 seconds</td></tr><tr><td>Downward changes</td><td>fall to 90–100 bpm; onset to lowest point 10–15 seconds; last 40–50 seconds; timing and shape differ each time; seen with 6 of 9 contractions</td></tr><tr><td>Contractions</td><td>9 in 20 minutes, each 50 seconds, uterus relaxes between them</td></tr></table>",
+   "gray": "3. ให้แปลผล efm ตอบ cat2 ถาม management ตอบ ทำ IUR (เขียนละเอียดนะว่ามีไรบ้าง ตะแคงซ้าย แทง iv ให้ออก หยุดซินโต) และถ้าอาการไม่ได้รีบ terminate (ตอนบรรยายต้องบอกด้วยว่ามี variable dc, mild variability มั้ง ถ้าจำไม่ผิด)",
+   "notes": "<b>โจทย์ที่พิมพ์ในไฟล์ (หน้า 1):</b> 3. ให้แปลผล efm ตอบ cat2 ถาม management ตอบ ทำ IUR (เขียนละเอียดนะว่ามีไรบ้าง ตะแคงซ้าย แทง iv ให้ออก หยุดซินโต) และถ้าอาการไม่ได้รีบ terminate (ตอนบรรยายต้องบอกด้วยว่ามี variable dc, mild variability มั้ง ถ้าจำไม่ผิด)<br><b>คีย์/บันทึกในไฟล์:</b> ตอบ cat2 · management ตอบ ทำ IUR (เขียนละเอียดนะว่ามีไรบ้าง ตะแคงซ้าย แทง iv ให้ออก หยุดซินโต) และถ้าอาการไม่ได้รีบ terminate · ตอนบรรยายต้องบอกด้วยว่ามี variable dc, mild variability มั้ง ถ้าจำไม่ผิด<br><b>ลายมือ/สไลด์ที่แปะ:</b> ไม่มี<br><b>ที่ปรับในเว็บ:</b> ไฟล์ไม่มีรูปกราฟ เว็บแต่งประวัติการคลอดและตารางอ่านเส้นให้ตรงกับที่จด · “mild variability” ไม่ใช่คำมาตรฐาน เว็บตีความเป็น minimal (≤ 5 bpm)",
+   "interp": "หญิงท้องแรก 40 สัปดาห์ได้ oxytocin อยู่ กราฟมี <b>minimal variability + recurrent variable deceleration</b> = Category II ถามอ่านกราฟ จัดกลุ่ม และเขียน IUR <b>เป็นข้อ ๆ พร้อมจุดที่ต้องเลิกรอ</b>แล้วคลอด",
+   "trap": "คำว่า <b>mild variability</b> ทำให้กรรมการไม่รู้ว่าหมายถึง minimal หรือ moderate ให้เขียน<b>ตัวเลข bpm กำกับ</b>เสมอ · กราฟไม่มี tachysystole ก็ยัง<b>ต้องหยุด oxytocin</b> อย่าเว้นข้อนี้เพราะคิดว่ามดลูกบีบไม่ถี่ · PV ซ้ำแม้ตรวจไปแล้ว เพราะสายย้อยทีหลังได้",
+   "summary": [
+    "แกน: Cat II → <b>หาเหตุ + IUR + ประเมินซ้ำ</b> → ดีขึ้นคลอดต่อ ไม่ดีขึ้นคลอดเร็ว",
+    "Cat I ต้องครบ: baseline 110–160, <b>moderate variability</b>, ไม่มี late หรือ variable",
+    "เหตุของ deceleration: early = <b>ศีรษะถูกกด</b> · late = รกได้เลือดไม่พอ · variable = <b>สายสะดือถูกกด</b>",
+    "สิ่งที่บอกว่ายังไม่มี acidemia: <b>moderate variability หรือ acceleration</b> ทั้งเกิดเองและหลังกระตุ้น",
+    "Prolonged deceleration = ลง ≥ 15 bpm นาน <b>2–10 นาที</b> ถ้าเกิน 10 นาทีนับเป็น baseline ใหม่",
+    "เริ่ม oxytocin ใหม่ได้เมื่อ<b>กราฟกลับมาดี</b> เริ่มขนาดต่ำและดู contraction ไม่เกิน 5 ครั้ง/10 นาที",
+    "ใน second stage: เบ่งเว้นรอบ และใช้ <b>vacuum/forceps เมื่อเปิดหมดและศีรษะต่ำ</b> แทนการผ่า"
+   ],
+   "opinion": "<b>เห็นด้วยกับไฟล์ว่า Category II และ IUR ความมั่นใจสูง</b> ส่วน mild variability ผู้จดไม่แน่ใจ เว็บใช้ minimal · ไฟล์ไม่เขียน PV, BP และ O<sub>2</sub> ตอนสอบ<b>เติม PV กับ BP</b> ส่วน O<sub>2</sub> เขียนว่า RTCOG ให้ได้ แต่ ACOG 2025 ให้เมื่อ SpO<sub>2</sub> ต่ำ",
+   "mnemonic": "<b>\"หยุด–ตะแคง–น้ำ–วัด–ล้วง–หล่อ\"</b> = oxytocin, ท่า, IV, BP, PV, amnioinfusion แล้วดูซ้ำ",
+   "variants": [
+    "เปิดหมด station +3 FHR 80 คงที่ 6 นาที แก้แล้วไม่ขึ้น → <b>vacuum หรือ forceps ทันที</b>",
+    "Baseline 170 ทุกอย่างอื่นปกติ แม่ไข้ 38.6 °C มดลูกกดเจ็บ → <b>intraamniotic infection</b> ให้ antibiotic และลดไข้",
+    "กราฟขึ้นลงเป็นคลื่นเรียบ 3–5 รอบ/นาทีนาน ≥ 20 นาที → <b>sinusoidal = Category III</b> นึกถึงทารกซีด",
+    "Variability 15 bpm มี acceleration และ variable deceleration 2 ใน 9 ครั้ง → <b>เฝ้าต่อ ไม่ต้องรีบคลอด</b>"
+   ],
+   "sec": "OSCE",
+   "topic": "efm",
+   "flag": "⚠ ไฟล์ไม่มีรูป EFM เว็บแต่งตารางค่าให้ตรงกับที่ผู้จดเขียน",
+   "imgAlt": "แถบบันทึกหัวใจทารกยาว 20 นาที: เส้นบนอยู่ราว 145 ครั้ง/นาที เห็นรอยหยักเล็ก ๆ 3–5 ครั้ง/นาทีตลอด ไม่มีช่วงพุ่งขึ้น มีร่องแหลมลงถึง 90–100 จำนวน 6 ร่อง ดิ่งลงภายใน 10–15 วินาทีแล้วคืนตัวเร็ว แต่ละร่องกว้างและลึกไม่เท่ากัน · เส้นล่างเป็นการหดรัดตัว 9 ลูก มีช่วงพักระหว่างลูก",
+   "imgNeed": "category II fetal heart rate tracing recurrent variable decelerations minimal variability",
+   "parts": [
+    {
+     "subs": [
+      {
+       "gray": "ให้แปลผล efm … (ตอนบรรยายต้องบอกด้วยว่ามี variable dc, mild variability มั้ง ถ้าจำไม่ผิด)",
+       "q": "Describe the baseline, variability, accelerations, decelerations and contractions on this tracing.",
+       "marks": 3,
+       "rubric": "ได้เต็ม = ครบ 5 หัวข้อ และเรียก minimal variability กับ variable deceleration ถูก · ได้บางส่วน = บอก variable deceleration แต่ไม่บอก variability · ไม่ได้ = อ่านเป็น late หรือ early deceleration",
+       "key": "variable deceleration, mild variability (ผู้จดไม่แน่ใจ)",
+       "ans": "1. <b>Baseline FHR 145 bpm</b> = ปกติ (110–160)<br>2. <b>Minimal variability</b> (3–5 bpm: ยังเห็นการแกว่ง แต่ ≤ 5)<br>3. <b>No acceleration</b><br>4. <b>Recurrent variable decelerations</b>: ลงเร็ว (onset ถึง nadir 10–15 วินาที, &lt; 30) ลึก 45–55 bpm (≥ 15) นาน 40–50 วินาที (≥ 15 วินาที แต่ &lt; 2 นาที) รูปร่างและจังหวะไม่เหมือนกันทุกครั้ง เกิด 6/9 contraction = 67% (≥ 50% จึงเป็น recurrent)<br>5. <b>Uterine contraction</b> 4–5 ครั้ง/10 นาที นาน 50 วินาที มีช่วงคลายตัว <b>ไม่มี tachysystole</b>",
+       "exp": "อ่านเรียงห้าหัวข้อเสมอ: baseline → variability → acceleration → deceleration → contraction · variability วัดจากยอดถึงท้องคลื่น: <b>absent = มองไม่เห็น, minimal ≤ 5, moderate 6–25, marked &gt; 25 bpm</b> คำว่า mild ที่ผู้จดเขียนไม่มีในเกณฑ์ จึงควรเขียน minimal · ตัวแยก variable กับ late คือ<b>ความเร็วของการลง</b>: variable &lt; 30 วินาที ส่วน early และ late ค่อย ๆ ลง ≥ 30 วินาที · recurrent นับเมื่อเกิดกับ contraction ตั้งแต่ครึ่งหนึ่งขึ้นไปใน 20 นาที ต่ำกว่านั้นเรียก intermittent",
+       "points": [
+        "Baseline 145 ปกติ",
+        "Minimal variability (≤ 5 bpm)",
+        "ไม่มี acceleration",
+        "Variable deceleration",
+        "Recurrent ≥ 50% ของ contraction",
+        "Contraction ไม่มี tachysystole"
+       ],
+       "kw": [
+        [
+         "145|ปกติ",
+         "baseline"
+        ],
+        [
+         "แกว่งน้อย",
+         "(minimal|mild|decreased|reduced).{0,14}variab"
+        ],
+        [
+         "ไม่มี.{0,6}accel",
+         "(no|absent).{0,6}accel"
+        ],
+        [
+         "วาเรีย",
+         "variable d"
+        ],
+        [
+         "ทุกครั้ง|ครึ่งหนึ่ง",
+         "recurrent|6/9|67"
+        ],
+        [
+         "หดรัดตัว|ไม่มี.{0,6}tachy",
+         "contraction|tachysystole"
+        ]
+       ],
+       "crit": [
+        1,
+        3
+       ],
+       "tags": [
+        "efm"
+       ]
+      },
+      {
+       "gray": "ตอบ cat2",
+       "q": "To which fetal heart rate category does this tracing belong, and what is your reasoning?",
+       "marks": 1.5,
+       "rubric": "ได้เต็ม = Category II พร้อมเหตุผลว่า variability ไม่ absent · ได้บางส่วน = ตอบ Category II อย่างเดียว · ไม่ได้ = ตอบ Category I หรือ III",
+       "key": "cat 2",
+       "ans": "<b>Category II (indeterminate)</b><br>• ไม่ใช่ Category I เพราะ variability ไม่ใช่ moderate และมี variable deceleration<br>• <b>ไม่ใช่ Category III</b> เพราะ variability ยังเห็นอยู่ (minimal ไม่ใช่ <b>absent</b>) baseline ไม่ใช่ bradycardia และไม่เป็น sinusoidal<br>• ความหมาย: นึกถึง<b>สายสะดือถูกกด</b> ยังสรุปไม่ได้ว่ามี acidemia แต่ไม่มีทั้ง moderate variability และ acceleration มายืนยันว่าทารกดี จึงต้องแก้ไขทันทีและประเมินซ้ำถี่",
+       "exp": "Category III มีสองแบบเท่านั้น: <b>absent variability</b> ร่วมกับ recurrent late, recurrent variable หรือ bradycardia อย่างใดอย่างหนึ่ง และ <b>sinusoidal pattern</b> · ทุกอย่างที่ไม่เข้า I หรือ III อยู่ใน Category II ซึ่งจึงกว้างมาก ตั้งแต่เกือบปกติจนถึงเกือบ III · กราฟนี้อยู่ฝั่งที่<b>น่าห่วงของ Category II</b> เพราะ deceleration ซ้ำและไม่มีสิ่งที่ยืนยันว่าทารกยังได้ออกซิเจนพอ ถ้าเส้นแบนลงอีกนิดเดียวก็เป็น III",
+       "points": [
+        "Category II",
+        "ไม่ใช่ III เพราะ variability ยังไม่ absent"
+       ],
+       "kw": [
+        [
+         "หมวด\\s*2",
+         "cat(egory)?\\.?\\s*(ii\\b|2)|indeterminate"
+        ],
+        [
+         "ยังเห็น",
+         "absent"
+        ]
+       ],
+       "crit": [
+        0
+       ],
+       "tags": [
+        "efm"
+       ]
+      },
+      {
+       "gray": "ถาม management ตอบ ทำ IUR (เขียนละเอียดนะว่ามีไรบ้าง ตะแคงซ้าย แทง iv ให้ออก หยุดซินโต)",
+       "q": "Write the steps of intrauterine resuscitation that you would carry out now.",
+       "marks": 3.5,
+       "rubric": "ได้เต็ม = หยุด oxytocin + ตะแคง + IV fluid + PV และวัด BP + แผนประเมินซ้ำ · ได้บางส่วน = ได้ 3 ข้อแรกตามไฟล์แต่ไม่มี PV หรือการติดตาม · ไม่ได้ = ให้ oxytocin ต่อ หรือรอดูเฉย ๆ",
+       "key": "ทำ IUR: ตะแคงซ้าย แทง IV หยุด Syntocinon",
+       "ans": "ทำพร้อมกันและเรียกแพทย์อาวุโส<br>1. <b>หยุด oxytocin ทันที</b><br>2. <b>เปลี่ยนท่าเป็นตะแคงซ้าย</b> ไม่ดีขึ้นให้ลองตะแคงขวาหรือ knee–chest<br>3. <b>เปิดเส้น IV ให้ Ringer’s lactate 500–1,000 mL load</b> (ไม่ใช้สารน้ำที่มี dextrose) ระวังในแม่โรคหัวใจหรือ preeclampsia<br>4. <b>วัด BP และ PR แม่ซ้ำ</b> ถ้าความดันตกให้สารน้ำ ± vasopressor<br>5. <b>PV</b> หาสายสะดือย้อย ดูปากมดลูกและ station<br>6. <b>ให้แม่หยุดเบ่ง</b>ถ้ากำลังเบ่ง และถ้ามี tachysystole ให้ <b>terbutaline 0.25 mg SC single dose</b><br>7. <b>Amnioinfusion</b> ด้วย NSS อุ่นผ่าน IUPC เมื่อ variable deceleration ยังเกิดซ้ำหลังเปลี่ยนท่า<br>8. <b>Oxygen</b>: RTCOG OB 63-025 (2563) ให้ได้ใน IUR · ACOG CPG 10 (2025) <b>ไม่ให้เป็นประจำ</b> ให้เฉพาะแม่ SpO<sub>2</sub> ต่ำ แม่คนนี้ SpO<sub>2</sub> 99% จึงไม่จำเป็น<br>9. <b>Continuous EFM</b> และ fetal scalp stimulation ดู acceleration ประเมินซ้ำภายใน 30 นาที พร้อมแจ้งห้องผ่าตัด วิสัญญี และกุมารแพทย์ไว้ก่อน",
+       "exp": "แต่ละข้อแก้คนละจุดของเส้นทางออกซิเจน · <b>หยุด oxytocin</b> ให้มดลูกพักนานขึ้น เลือดเข้ารกได้ และสายสะดือถูกบีบน้อยลง · <b>ตะแคง</b> ยกมดลูกออกจาก IVC กับ aorta และขยับสายสะดือให้พ้นจุดที่ถูกกด · <b>IV fluid</b> เพิ่มปริมาตรเลือดแม่ · <b>amnioinfusion</b> เติมน้ำหล่อรอบสายสะดือที่แห้งลงหลังถุงน้ำแตก จึงตรงเหตุของ variable ที่สุด แต่ไม่ช่วย late · O<sub>2</sub> ขัดกันระหว่าง RTCOG กับ ACOG เพราะการศึกษาแบบสุ่มไม่พบว่าช่วยผลทารกเมื่อแม่ออกซิเจนปกติอยู่แล้ว · scalp stimulation ที่ได้ acceleration บอกว่า<b>ตอนนั้นไม่น่ามี acidemia</b>",
+       "points": [
+        "หยุด oxytocin",
+        "เปลี่ยนท่า/ตะแคงซ้าย",
+        "IV fluid load",
+        "วัด BP แก้ hypotension",
+        "PV หาสายสะดือย้อย",
+        {
+         "label": "ขั้นเสริมอย่างน้อย 2",
+         "any": [
+          "Terbutaline เมื่อ tachysystole",
+          "Amnioinfusion",
+          "Oxygen ตามแนวทาง",
+          "หยุดเบ่ง"
+         ],
+         "need": 2
+        },
+        "Continuous EFM ประเมินซ้ำ"
+       ],
+       "kw": [
+        [
+         "หยุด.{0,12}(oxytocin|ซินโต|ยาเร่ง)",
+         "(stop|off|discontinue).{0,12}(oxytocin|synto)"
+        ],
+        [
+         "ตะแคง|เปลี่ยนท่า",
+         "lateral|position"
+        ],
+        [
+         "สารน้ำ|เปิดเส้น",
+         "iv fluid|ringer|rls|crystalloid|hydration"
+        ],
+        [
+         "วัดความดัน|ความดันตก",
+         "\\bbp\\b|hypotension"
+        ],
+        [
+         "ตรวจภายใน|สายสะดือย้อย",
+         "\\bpv\\b|cord prolapse"
+        ],
+        [
+         [
+          "คลายมดลูก",
+          "terbutaline|tocoly"
+         ],
+         [
+          "เติมน้ำคร่ำ",
+          "amnioinfusion"
+         ],
+         [
+          "ออกซิเจน",
+          "oxygen|\\bo2\\b"
+         ],
+         [
+          "หยุดเบ่ง",
+          "stop pushing"
+         ]
+        ],
+        [
+         "ประเมินซ้ำ|ติดตาม",
+         "continuous efm|reassess|scalp stim"
+        ]
+       ],
+       "crit": [
+        0,
+        1
+       ],
+       "tags": [
+        "efm"
+       ]
+      }
+     ]
+    },
+    {
+     "info": "Thirty minutes after these measures, the decelerations are deeper and the fluctuation has become undetectable. The cervix is still 6 cm.",
+     "subs": [
+      {
+       "gray": "และถ้าอาการไม่ได้รีบ terminate",
+       "q": "What is the next step in management at this point, and why?",
+       "marks": 2,
+       "rubric": "ได้เต็ม = คลอดทันทีด้วย emergency C/S พร้อมเหตุผลเรื่องปากมดลูกยังไม่หมด · ได้บางส่วน = บอก terminate แต่ไม่บอกวิธี · ไม่ได้ = ทำ IUR ซ้ำแล้วรอ หรือใช้ vacuum ที่ 6 cm",
+       "key": "ถ้าอาการไม่ดีขึ้น รีบ terminate",
+       "ans": "เส้นเปลี่ยนเป็น <b>absent variability + recurrent variable decelerations = Category III</b> → <b>terminate pregnancy ทันทีทางที่เร็วที่สุด</b><br>• ปากมดลูก 6 cm คลอดทางช่องคลอดเร็วไม่ได้ จึงทำ <b>emergency cesarean section</b><br>• แจ้งทีม OR วิสัญญี กุมารแพทย์ อธิบายและขอ consent<br>• NPO, CBC, จองเลือด, Foley catheter, <b>cefazolin 2 g IV ก่อนลงมีด</b><br>• <b>ทำ IUR ต่อ</b>ระหว่างรอ ไม่เริ่ม oxytocin ใหม่ และฟัง FHR ซ้ำก่อนลงมีด<br>• หลังคลอดเก็บ <b>umbilical cord blood gas</b><br>(ถ้าเปิดหมด ศีรษะ engaged และ station ต่ำพอ จึงเลือก vacuum/forceps)",
+       "exp": "Variability มาจากสมองและระบบประสาทอัตโนมัติที่ได้ออกซิเจนพอ เมื่อ<b>เส้นเรียบหายไปพร้อมการลงที่ลึกขึ้น</b> แปลว่าสำรองของทารกกำลังหมด จึงไม่รอรอบต่อไป · วิธีคลอดเลือกจากสองคำถาม: เปิดหมดหรือยัง และศีรษะต่ำพอหรือไม่ · เวลา 30 นาทีจากตัดสินใจถึงลงมีดเป็นเป้าของระบบ <b>ไม่ใช่เวลาที่รอได้</b> · cord blood gas บอกว่ามี acidemia จริงหรือไม่ และใช้ดูแลทารกต่อ",
+       "points": [
+        "Emergency cesarean section / รีบ terminate",
+        "เหตุผล: เปลี่ยนเป็น Category III หรือเปิดไม่หมด",
+        "เตรียมทีม OR วิสัญญี กุมาร",
+        "IUR ต่อ / cord blood gas"
+       ],
+       "kw": [
+        [
+         "ผ่าคลอด|ผ่าตัดคลอด|รีบคลอด",
+         "c/?s\\b|cesarean|caesarean|terminat"
+        ],
+        [
+         "เปิดไม่หมด|6\\s*cm",
+         "category iii|cat\\.?\\s*(iii|3)"
+        ],
+        [
+         "วิสัญญี|กุมาร|ทีม",
+         "anesth|pediatric|consent"
+        ],
+        [
+         "ระหว่างรอ",
+         "blood gas|iur"
+        ]
+       ],
+       "crit": [
+        0
+       ],
+       "tags": [
+        "efm"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "set": "MDCU75",
+   "ro": "RoB",
+   "file": "OS75B",
+   "orig": "5",
+   "page": 1,
+   "title": "Microscopy — vaginal discharge with itching in a 29-year-old woman",
+   "stem": "A 29-year-old married woman, G1P1, has had vaginal discharge and vaginal itching for 1 week. The discharge is thin and she notices more odor after intercourse. Her last menstrual period was 2 weeks ago and the urine pregnancy test is negative. She takes no regular medication and has no drug allergy. BT 36.8 °C, no lower abdominal tenderness, no cervical motion tenderness. A wet smear of the discharge is shown.",
+   "gray": "5. ผู้ป่วยมาด้วยอาการตกขาว คันช่องคลอด ทำ wet smear เจอ clue cells (ให้รูปมา) (ตรง AC) ● อธิบายลักษณะเซลล์ที่พบ ● Dx ● การรักษาและให้คำแนะนำผู้ป่วย",
+   "notes": "<b>โจทย์ที่พิมพ์ในไฟล์ (หน้า 1):</b> 5. ผู้ป่วยมาด้วยอาการตกขาว คันช่องคลอด ทำ wet smear เจอ clue cells (ให้รูปมา) (ตรง AC) ● อธิบายลักษณะเซลล์ที่พบ ● Dx ● การรักษาและให้คำแนะนำผู้ป่วย<br><b>คีย์/บันทึกในไฟล์:</b> wet smear เจอ clue cells (ให้รูปมา) (ตรง AC) ไม่ได้จดเฉลยข้อย่อย<br><b>ลายมือ/สไลด์ที่แปะ:</b> ไม่มี<br><b>ที่ปรับในเว็บ:</b> ไฟล์ไม่มีรูป เว็บใส่คำบรรยายภาพแทน · เติมอายุ G1P1 ลักษณะตกขาว UPT ลบ ประวัติแพ้ยา และผลตรวจที่ไม่มี PID · โจทย์ในเว็บไม่เขียนชื่อเซลล์ เพราะเป็นคำตอบของข้อแรก · แยกการรักษากับคำแนะนำเป็นสองข้อย่อย",
+   "interp": "ตกขาวบางกับคัน 1 สัปดาห์ มีภาพ wet smear ให้ ถามสี่อย่างคือ <b>บรรยายเซลล์ ชื่อโรค ใบสั่งยา และคำแนะนำ</b> คะแนนส่วนใหญ่ไม่ได้อยู่ที่ชื่อโรค แต่อยู่ที่ <b>บรรยายให้เห็นภาพ</b>กับเขียนยาให้ครบทุกช่อง",
+   "trap": "ภาพมีเซลล์หลายตัว ให้มองหาตัวที่<b>ขอบหายทั้งเซลล์</b> ไม่ใช่ตัวที่มีแบคทีเรียพาดผ่านไม่กี่จุด · อย่าเรียกจุดบนเซลล์ว่า granule ของ WBC เพราะ WBC เล็กกว่ามากและนิวเคลียสเป็นพู · เขียน <b>\"ให้ยาฆ่าเชื้อ\"</b> โดยไม่มีจำนวนวันเสียคะแนนข้อยาเกือบหมด",
+   "summary": [
+    "แกน: <b>ขอบเซลล์หาย + coccobacilli เต็มผิว → clue cell → BV → metronidazole 7 วัน</b>",
+    "แยกสามโรคด้วย pH: <b>candida ≤ 4.5</b> · BV และ trichomonas &gt; 4.5",
+    "แยกด้วยสไลด์: BV WBC น้อย · trichomonas <b>WBC มาก</b> · candida ต้องดูด้วย <b>10% KOH</b>",
+    "ทำ wet smear: ป้ายตกขาวจากผนังข้าง หยด <b>NSS แล้วดูทันที</b> เพราะ trichomonas หยุดว่ายเมื่อเย็นลง",
+    "BV ในหญิงตั้งครรภ์สัมพันธ์กับ <b>preterm birth และ PPROM</b> แต่ไม่แนะนำคัดกรองคนที่ไม่มีอาการ",
+    "ก่อนทำแท้งหรือตัดมดลูก การรักษา BV อาจช่วย<b>ลดการติดเชื้อหลังผ่าตัด</b> จึงควรถามอาการตกขาวก่อนนัดทำหัตถการทุกครั้ง",
+    "เป็นซ้ำบ่อย: รักษาครบแล้วใช้ <b>metronidazole gel สัปดาห์ละ 2 ครั้ง ≥ 3 เดือน</b>"
+   ],
+   "opinion": "ไฟล์จดแค่ว่าเจอ clue cells <b>เห็นด้วยว่าเป็น BV ความมั่นใจสูง</b> ส่วนการรักษาไฟล์ไม่มีเฉลย เว็บใช้ RTCOG 2565 กับ CDC 2021 · คำแนะนำงดสุราสองแหล่งไม่ตรงกัน ตอนสอบ<b>เขียนให้งดไว้ก่อน</b> และเติม KOH เพราะโจทย์บอกว่าคัน",
+   "mnemonic": "<b>\"คลุกพริกไทย–ขอบหาย–คาวปลา–เม็ดขาวน้อย\"</b> = clue cell ของ BV แล้วต่อด้วยยา 7 วัน",
+   "variants": [
+    "สไลด์เดียวกันแต่ผู้ป่วยมาตรวจสุขภาพ ไม่มีอาการ → <b>ไม่ต้องรักษา</b>",
+    "คันมาก ก้อนขาว KOH เห็นสายใยรา → <b>fluconazole 150 mg ครั้งเดียว</b> หรือ clotrimazole เหน็บช่องคลอด",
+    "BV ครั้งที่ 4 ในปีนี้ มีคู่ชายคนเดียว → ยาครบแล้วต่อด้วย gel ระยะยาว และ<b>พิจารณารักษาคู่ชายตาม ACOG 2025</b>",
+    "ตกขาวมีกลิ่นร่วมกับไข้ 38.5 °C โยกปากมดลูกเจ็บ → <b>PID</b> ให้ยาคลุม GC, CT และ anaerobes"
+   ],
+   "sec": "OSCE",
+   "topic": "micro",
+   "imgAlt": "ภาพ wet smear หยดน้ำเกลือ กำลังขยายสูง: มีเซลล์แบนรูปหลายเหลี่ยมขนาดใหญ่ 4–5 เซลล์ นิวเคลียสเล็กกลมอยู่กลาง ผิวเซลล์ส่วนใหญ่มีจุดและแท่งสั้นขนาดเล็กมากปกคลุมแน่นเหมือนโรยผงละเอียด จนมองไม่เห็นเส้นขอบเซลล์ที่คมชัด มีหนึ่งเซลล์ที่ผิวใสและขอบคมให้เทียบ พื้นหลังแทบไม่มีเม็ดเลือดขาว ไม่มีสายใยและไม่มีตัวที่มีหาง",
+   "imgNeed": "clue cells wet mount saline microscopy",
+   "parts": [
+    {
+     "subs": [
+      {
+       "gray": "อธิบายลักษณะเซลล์ที่พบ",
+       "q": "Describe the cells that you see on this wet smear.",
+       "marks": 3,
+       "rubric": "ได้เต็ม = squamous cell + แบคทีเรียเกาะแน่น + ขอบไม่ชัด + เรียก clue cell · ได้บางส่วน = เขียนชื่อ clue cell อย่างเดียวไม่บรรยาย · ไม่ได้ = บรรยายเป็นเชื้อราหรือ trichomonas",
+       "key": "clue cells",
+       "ans": "พบ <b>vaginal squamous epithelial cells</b> ขนาดใหญ่ รูปหลายเหลี่ยม นิวเคลียสเล็กอยู่กลางเซลล์ มี<b>แบคทีเรียตัวเล็กรูป coccobacilli เกาะแน่นเต็มผิวเซลล์</b> เห็นเป็นเม็ดละเอียด และ<b>บังจนขอบเซลล์ขรุขระไม่ชัด</b> เรียกว่า <b>clue cells</b><br>พื้นหลัง: แทบไม่มี lactobacilli รูปแท่งยาว, <b>WBC น้อย</b>, ไม่เห็น pseudohyphae/budding yeast และไม่เห็น trichomonads ว่าย",
+       "exp": "คำบรรยายที่ได้คะแนนมีสามส่วน: <b>เซลล์อะไร + มีอะไรเกาะ + ขอบเป็นอย่างไร</b> แล้วจึงให้ชื่อ · เซลล์ปกติขอบคม ใส และมีแท่ง lactobacilli อยู่ประปราย · เชื้อที่เกาะคือ Gardnerella vaginalis กับ anaerobes ที่สร้าง <b>biofilm</b> บนผิวเซลล์ · เกณฑ์นับว่าบวกคือ clue cells <b>≥ 20% ของ epithelial cells</b> เห็นเซลล์เดียวยังไม่พอ · WBC น้อยเพราะไม่มีการบุกรุกเนื้อเยื่อ ถ้า WBC มากให้หา trichomonas หรือ cervicitis เพิ่ม",
+       "points": [
+        "Squamous epithelial cell",
+        "แบคทีเรีย/coccobacilli เกาะเต็มผิวเซลล์",
+        "ขอบเซลล์ไม่ชัด",
+        "Clue cells",
+        "WBC น้อย ไม่มีเชื้อราหรือ trichomonas"
+       ],
+       "kw": [
+        [
+         "เซลล์เยื่อบุ",
+         "squamous|epithelial"
+        ],
+        [
+         "แบคทีเรีย|เกาะ",
+         "coccobacill|bacteria|stippl"
+        ],
+        [
+         "ขอบ.{0,15}(ไม่ชัด|ขรุขระ|พร่า|เลือน)",
+         "(obscure|indistinct|ragged|fuzzy|blur).{0,12}(border|edge|margin)?"
+        ],
+        [
+         "คลู",
+         "clue"
+        ],
+        [
+         "เม็ดเลือดขาวน้อย",
+         "wbc|pseudohyphae|trichomon"
+        ]
+       ],
+       "crit": [
+        3
+       ],
+       "tags": [
+        "micro"
+       ]
+      },
+      {
+       "gray": "Dx",
+       "q": "What is the most likely diagnosis?",
+       "marks": 1.5,
+       "rubric": "ได้เต็ม = bacterial vaginosis · ได้บางส่วน = เขียนว่า vaginitis จากแบคทีเรียโดยไม่ระบุชื่อ · ไม่ได้ = candidiasis หรือ trichomoniasis",
+       "key": "Bacterial vaginosis (ไฟล์ไม่ได้เขียนชื่อโรค อนุมานจาก clue cells)",
+       "ans": "<b>Bacterial vaginosis (BV)</b><br>ยืนยันด้วย <b>Amsel criteria ≥ 3 ใน 4</b>: ตกขาวเทาขาวบางเนื้อเดียว · pH &gt; 4.5 · <b>whiff test</b> มีกลิ่นคาวเมื่อหยด 10% KOH · clue cells ≥ 20%<br>อาการคันไม่ใช่อาการเด่นของ BV จึงดู <b>KOH preparation</b> หา candida ที่อาจเป็นร่วมด้วย",
+       "exp": "BV คือการที่ <b>lactobacilli ลดลง</b> กรด lactic จึงน้อย pH สูงขึ้น แล้ว anaerobes เพิ่มขึ้นแทน · กลิ่นคาวเกิดจาก amine ที่ระเหยเมื่อเจอด่าง น้ำอสุจิเป็นด่าง <b>กลิ่นจึงแรงหลังมีเพศสัมพันธ์</b> · ห้องแล็บใช้ Gram stain ให้คะแนน <b>Nugent ≥ 7</b> · ไม่จัดเป็นโรคติดต่อทางเพศสัมพันธ์ และ RTCOG GY 65-024 ไม่ให้รักษาคู่ แต่พบมากขึ้นในคนที่เปลี่ยนคู่หรือสวนล้างช่องคลอด",
+       "points": [
+        "Bacterial vaginosis",
+        "อ้าง Amsel criteria อย่างน้อยหนึ่งข้อ"
+       ],
+       "kw": [
+        [
+         "แบคทีเรีย.{0,10}ช่องคลอดเสียสมดุล",
+         "bacterial vaginosis|\\bBV\\b"
+        ],
+        [
+         "กลิ่นคาว",
+         "amsel|whiff|ph"
+        ]
+       ],
+       "crit": [
+        0
+       ],
+       "tags": [
+        "micro"
+       ]
+      },
+      {
+       "gray": "การรักษา",
+       "q": "Write the treatment order for this patient.",
+       "marks": 2.5,
+       "rubric": "ได้เต็ม = metronidazole ครบขนาด ทาง ความถี่ และ 7 วัน · ได้บางส่วน = ชื่อยาถูกแต่ขาดขนาดหรือจำนวนวัน · ไม่ได้ = ให้ clotrimazole หรือ doxycycline อย่างเดียว",
+       "key": "ไม่มีเฉลยในไฟล์",
+       "ans": "<b>Metronidazole 500 mg 1 tab PO bid pc × 7 วัน (#14)</b> (มีเฉพาะเม็ด 400 mg ใช้ 400 mg bid 7 วันได้ตาม RTCOG 2565)<br>ทางเลือก<br>• <b>0.75% metronidazole gel</b> 5 g ทางช่องคลอด วันละครั้ง 5 วัน<br>• <b>2% clindamycin cream</b> 5 g ทางช่องคลอดก่อนนอน 7 วัน<br>ก่อนสั่ง: ถามแพ้ยา warfarin และการตั้งครรภ์ · <b>ถ้า KOH พบเชื้อราด้วย</b> เพิ่ม clotrimazole เหน็บช่องคลอดหรือ fluconazole 150 mg กินครั้งเดียว<br><b>ไม่ต้องรักษาคู่นอน</b>ในการเป็นครั้งแรก",
+       "exp": "ยาต้องคลุม <b>anaerobes</b> จึงใช้ metronidazole หรือ clindamycin · สูตร 7 วันหายดีกว่ากินครั้งเดียว 2 g ซึ่ง RTCOG ยังจัดเป็นทางเลือก แต่ CDC 2021 ไม่แนะนำสำหรับ BV · <b>รักษาเมื่อมีอาการ</b> คนที่บังเอิญเจอ clue cells แต่ไม่มีอาการไม่ต้องรักษา · หญิงตั้งครรภ์ที่มีอาการใช้ metronidazole 500 mg bid 7 วันได้ · เรื่องคู่นอน: RTCOG 2565 ไม่รักษา ส่วน ACOG 2025 ให้พิจารณารักษาคู่ชาย<b>เฉพาะรายที่เป็นซ้ำ</b>",
+       "points": [
+        "Metronidazole",
+        "400–500 mg PO bid",
+        "นาน 7 วัน",
+        "ไม่ต้องรักษาคู่นอน / ถามแพ้ยา"
+       ],
+       "kw": [
+        [
+         "เมโทร",
+         "metronidazole|flagyl"
+        ],
+        [
+         "วันละ 2 ครั้ง",
+         "(400|500)\\s*mg.{0,20}(bid|twice|12)"
+        ],
+        [
+         "7\\s*วัน",
+         "7\\s*day|x\\s*7"
+        ],
+        [
+         "คู่นอน|แพ้ยา",
+         "partner|allerg"
+        ]
+       ],
+       "crit": [
+        0
+       ],
+       "tags": [
+        "micro"
+       ]
+      },
+      {
+       "gray": "ให้คำแนะนำผู้ป่วย",
+       "q": "What advice would you give this patient?",
+       "marks": 3,
+       "rubric": "ได้เต็ม = ไม่ใช่กามโรค + ยาครบ + ไม่สวนล้าง + งดเพศสัมพันธ์หรือถุงยาง + เมื่อไรต้องกลับมา · ได้บางส่วน = ได้ 2–3 ข้อ · ไม่ได้ = บอกว่าเป็นกามโรคหรือแนะนำให้สวนล้าง",
+       "key": "ไม่มีเฉลยในไฟล์",
+       "ans": "1. “เป็นภาวะที่<b>เชื้อในช่องคลอดเสียสมดุล ไม่ใช่กามโรค</b> ไม่ได้แปลว่าใครเอามาติดค่ะ”<br>2. <b>กินยาให้ครบ 7 วัน</b> แม้อาการหายก่อน อาจคลื่นไส้ ขมปาก ให้กินหลังอาหาร<br>3. <b>งดดื่มสุรา</b>ระหว่างกินยาไว้ก่อน (ฉลากยายังเตือน แม้ CDC 2021 บอกว่าไม่จำเป็น)<br>4. <b>งดเพศสัมพันธ์หรือใช้ถุงยาง</b>จนรักษาครบ<br>5. <b>ไม่สวนล้างช่องคลอด</b> ไม่ใช้น้ำยาหรือน้ำหอม ล้างภายนอกด้วยน้ำเปล่า<br>6. <b>ไม่ซื้อยาเหน็บใช้เอง</b><br>7. “กลับเป็นซ้ำได้” ให้กลับมาถ้ายาครบแล้วไม่ดีขึ้น หรือมี<b>ไข้ ปวดท้องน้อย เลือดออกผิดปกติ</b> · หายแล้วไม่ต้องตรวจซ้ำ<br>8. เสนอตรวจ <b>HIV/STI</b> และคัดกรองมะเร็งปากมดลูกตามเกณฑ์",
+       "exp": "คำแนะนำทุกข้อมุ่งให้ <b>lactobacilli กลับมา</b>และกันเป็นซ้ำ เพราะ BV เป็นซ้ำเกินครึ่งภายใน 12 เดือน · การสวนล้างเอาเชื้อดีออกและทำให้ pH เปลี่ยน ส่วนยาเหน็บเชื้อราไม่มีผลต่อ anaerobes · ต้องพูดชัดว่าไม่ใช่กามโรค เพราะ<b>กระทบความสัมพันธ์ในครอบครัว</b> แต่ BV ทำให้ติด HIV, gonorrhea และ chlamydia ง่ายขึ้น จึงเสนอตรวจได้โดยไม่ขัดกัน · ไข้กับปวดท้องน้อยคือสัญญาณ PID",
+       "points": [
+        "ไม่สวนล้างช่องคลอด",
+        "ไม่ใช่กามโรค เป็นการเสียสมดุล",
+        "กินยาให้ครบ",
+        "งดสุราไว้ก่อน/ผลข้างเคียงยา",
+        "งดเพศสัมพันธ์หรือใช้ถุงยาง",
+        "ไม่ซื้อยาเหน็บเอง",
+        "กลับมาเมื่อไม่ดีขึ้น ไข้ ปวดท้อง"
+       ],
+       "kw": [
+        [
+         "(ไม่|ห้าม|งด|อย่า).{0,6}สวนล้าง",
+         "douch"
+        ],
+        [
+         "ไม่ใช่กามโรค|เสียสมดุล|ไม่ใช่โรคติดต่อ",
+         "not.{0,10}(std|sti)"
+        ],
+        [
+         "ยาให้ครบ|ครบ 7 วัน",
+         "complete"
+        ],
+        [
+         "สุรา|แอลกอฮอล์|เหล้า|คลื่นไส้",
+         "alcohol"
+        ],
+        [
+         "เพศสัมพันธ์|ถุงยาง",
+         "condom|abstain"
+        ],
+        [
+         "ยาเหน็บ",
+         "self"
+        ],
+        [
+         "กลับมา|ไม่ดีขึ้น",
+         "return|follow"
+        ]
+       ],
+       "crit": [
+        0
+       ],
+       "tags": [
+        "micro"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "set": "MDCU75",
+   "ro": "RoB",
+   "file": "OS75B",
+   "orig": "6",
+   "page": 2,
+   "title": "Spot diagnosis — perineal wound and collapse after vaginal delivery",
+   "stem": "A 25-year-old woman, G1P1, had a normal vaginal delivery of a 3,750-g infant with a right mediolateral episiotomy 2 hours ago. The placenta was delivered complete. She has had increasing pain at the wound and an urge to pass stool for 1 hour and is now drowsy and sweating. BP 80/46 mmHg, PR 132/min, RR 26/min, SpO<sub>2</sub> 95%, weight 58 kg. The uterus is firm, 1 cm below the umbilicus. The perineal pad has only a small blood stain. She has no underlying disease or drug allergy. A picture of her episiotomy wound is shown.",
+   "gray": "6. ให้รูปแผล episiotomy มี hematoma แล้วมี shock ถาม management (ตรง AC)",
+   "notes": "<b>โจทย์ที่พิมพ์ในไฟล์ (หน้า 2):</b> 6. ให้รูปแผล episiotomy มี hematoma แล้วมี shock ถาม management (ตรง AC)<br><b>คีย์/บันทึกในไฟล์:</b> ไม่มีเฉลย มีแต่โจทย์ (ตรง AC)<br><b>ลายมือ/สไลด์ที่แปะ:</b> ไม่มี<br><b>ที่ปรับในเว็บ:</b> ไฟล์ไม่มีรูป เว็บใส่คำบรรยายภาพแทน · เติมประวัติคลอด สัญญาณชีพ และน้ำหนักตัว · โจทย์ในเว็บไม่เขียนคำว่า hematoma และ shock เพราะเป็นคำตอบ จึงเพิ่มข้อย่อยแรกถามการวินิจฉัย แล้วแยก management เป็นสองข้อย่อย",
+   "interp": "หญิงหลังคลอด 2 ชม. แผลฝีเย็บบวมตึงและ<b>ช็อกทั้งที่เลือดออกให้เห็นน้อย</b> ถามการรักษา คะแนนแบ่งสองก้อนที่ต้องเขียนคู่กัน คือ <b>กู้ชีพ</b> กับ <b>ผ่าตัดห้ามเลือด</b> ใครเขียนด้านเดียวได้ไม่เกินครึ่ง",
+   "trap": "จุดที่พลาดคือเขียน <b>\"I&amp;D\"</b> คำเดียว กรรมการไม่เห็นการผูกหลอดเลือดและปิด dead space · อย่ารอผล Hb เพราะช่วงแรก <b>Hb ยังไม่ลด</b> ให้เชื่อชีพจรกับความดัน · และอย่าลืม<b>เวลา</b>: TXA มีเส้นตาย 3 ชม.หลังคลอด เหลืออีกแค่ 1 ชม. จึงสั่งตั้งแต่นาทีแรก",
+   "summary": [
+    "แกน: <b>เรียกทีม → น้ำ เลือด TXA → เปิดแผล ควัก ผูก ปิดช่องว่าง pack → ICU</b>",
+    "สงสัยเมื่อ: <b>ปวดฝีเย็บเกินคาด ถ่วงทวาร ปัสสาวะไม่ออก</b> หรือชีพจรเร็วโดยไม่เห็นเลือด",
+    "ตำแหน่ง: vulva เห็นก้อน · vagina ต้อง <b>PV/PR จึงคลำเจอ</b> · เหนือ levator ปวดท้องปวดหลัง ไม่เห็นก้อน",
+    "ผ่าตัดเมื่อ: <b>ช็อก ก้อนโตเร็ว หรือใหญ่กว่า 3–5 cm</b> · นอกนั้นเฝ้าและวัดขนาดซ้ำ",
+    "PPH = เสียเลือด <b>≥ 1,000 mL หรือมีอาการขาดเลือด</b>ใน 24 ชม. ไม่ว่าคลอดทางใด",
+    "ปัจจัยเสี่ยง: <b>ครรภ์แรก episiotomy ทารกตัวโต</b> ใช้เครื่องมือช่วยคลอด second stage นาน และ coagulopathy แต่เกิดในคนไม่มีปัจจัยเสี่ยงได้",
+    "กันซ้ำ: เข็มแรก<b>เหนือยอดแผล 1 cm</b> เย็บไม่ทิ้งช่องว่าง PR ก่อนจบ และดูแผลซ้ำใน 2 ชม.แรก"
+   ],
+   "opinion": "ไฟล์<b>ไม่มีเฉลย</b> เห็นด้วยกับที่จดว่าเป็น hematoma with shock <b>ความมั่นใจสูง</b> · ขนาดก้อนที่ใช้ตัดสินผ่าตัดต่างกันตามตำรา (3–5 cm) แต่ช็อกต้องผ่าเสมอ · ตอนสอบเขียนหัวข้อ <b>Resuscitation กับ Stop bleeding</b> แยกกันให้เห็นชัด",
+   "mnemonic": "<b>\"เติม–เปิด–ควัก–ผูก–ปิด–อัด\"</b> = เลือดกับ TXA แล้ว incision, clot, ligate, dead space, pack",
+   "variants": [
+    "ก้อนฝีเย็บ 2.5 cm ไม่โตใน 2 ชม. BP 120/78 → <b>ประคบเย็น ยาแก้ปวด เฝ้าดู</b>",
+    "เปิดแผลแล้วเลือดยังซึมจากทุกที่ fibrinogen 110 mg/dL → <b>แก้ coagulopathy</b> ด้วย cryoprecipitate และ FFP",
+    "หลังคลอดปวดบั้นเอว ซีดลง ไม่เห็นก้อนที่ vulva ความดันคงที่ → <b>CT หา retroperitoneal hematoma</b>",
+    "วันที่ 5 หลังคลอด แผลฝีเย็บแดง มีหนอง ไข้ 38.4 °C → <b>เปิดแผล ล้าง และให้ antibiotic</b>"
+   ],
+   "sec": "OSCE",
+   "topic": "spot",
+   "imgAlt": "ภาพฝีเย็บหลังคลอด: มีรอยเย็บแผลเฉียงจากปากช่องคลอดไปทางขวา ด้านขวาของแผลถึงแคมใหญ่บวมโป่งเป็นก้อนกลมขนาดราว 8 cm ผิวตึงมัน สีม่วงคล้ำ ไหมที่เย็บถูกดึงตึง ปากช่องคลอดถูกดันเบี่ยงไปทางซ้าย มีเลือดซึมที่ขอบแผลเล็กน้อย ไม่มีหนอง",
+   "imgNeed": "episiotomy vulvar hematoma postpartum",
+   "parts": [
+    {
+     "subs": [
+      {
+       "gray": "ให้รูปแผล episiotomy มี hematoma แล้วมี shock",
+       "q": "What is the complete diagnosis in this patient?",
+       "marks": 2,
+       "rubric": "ได้เต็ม = hematoma ของแผล episiotomy/vulvovaginal + hemorrhagic shock · ได้บางส่วน = ตอบ hematoma แต่ไม่บอกว่าช็อก · ไม่ได้ = uterine atony หรือแผลติดเชื้อ",
+       "key": "episiotomy hematoma with shock",
+       "ans": "<b>Episiotomy (vulvovaginal) hematoma with hemorrhagic shock</b><br>= primary postpartum hemorrhage ชนิด<b>เลือดขังในเนื้อเยื่อ (concealed)</b> จากกลุ่ม <b>Trauma</b><br>• ก้อนตึงม่วงที่แผลฝีเย็บ ปวดมากขึ้น และรู้สึกอยากถ่าย<br>• BP 80/46, PR 132 → <b>shock index 132/80 = 1.65</b> (≥ 0.9 ผิดปกติ) ร่วมกับซึมและเหงื่อออก<br>• มดลูกแข็งและรกครบ จึงไม่ใช่ uterine atony หรือ retained placenta",
+       "exp": "เลือดที่ผ้าอนามัยน้อยไม่ได้แปลว่าเสียเลือดน้อย เพราะเลือดไหลเข้าช่องหลวมข้างช่องคลอดและ <b>ischiorectal fossa</b> · อยากถ่ายเพราะก้อนดัน rectum · หญิงหลังคลอดมีเลือดสำรองมาก <b>ความดันจึงตกช้า</b> พอตกแล้วมักเสียเลือดไปมาก ชีพจรเร็วมักมาก่อนจึงเป็นสัญญาณเตือนที่ต้องจับให้ได้ · ไล่ 4T ให้ครบ: Tone (มดลูกแข็ง), Tissue (รกครบ), <b>Trauma (พบแล้ว)</b>, Thrombin (ต้องส่งตรวจ เพราะเสียเลือดมากทำให้แข็งตัวผิดปกติตามมา)",
+       "points": [
+        "Episiotomy / vulvovaginal hematoma",
+        "Hemorrhagic / hypovolemic shock"
+       ],
+       "kw": [
+        [
+         "ก้อนเลือด|เลือดคั่ง",
+         "hematoma|haematoma"
+        ],
+        [
+         "ช็อก|ช็อค",
+         "shock"
+        ]
+       ],
+       "crit": [
+        0,
+        1
+       ],
+       "tags": [
+        "spot"
+       ]
+      },
+      {
+       "gray": "ถาม management",
+       "q": "Write your immediate resuscitation of this patient.",
+       "marks": 4,
+       "rubric": "ได้เต็ม = เรียกทีม + IV ใหญ่ 2 เส้น + สารน้ำ + เลือด/MTP + TXA + Foley + เจาะ coagulation · ได้บางส่วน = ให้สารน้ำอย่างเดียวไม่ขอเลือด · ไม่ได้ = ให้ยาแก้ปวดแล้วเฝ้าดู",
+       "key": "ไม่มีเฉลยในไฟล์",
+       "ans": "<b>เรียกคนช่วย</b> (สูติ วิสัญญี พยาบาล ธนาคารเลือด) ทำพร้อมกัน<br>1. <b>ABC</b>: นอนราบ O<sub>2</sub> mask with bag 10 L/min ติด monitor ห่มผ้าให้อุ่น<br>2. <b>IV 16–18G สองเส้น</b> เจาะเลือดพร้อมกัน: CBC, PT/aPTT/INR, fibrinogen, electrolyte, Ca, lactate, <b>cross-match PRC 4 units</b><br>3. <b>Warm Ringer’s lactate 1,000 mL IV free flow</b> แล้วประเมินซ้ำ ไม่ให้เกินราว 2 L ก่อนได้เลือด<br>4. <b>ขอเลือดทันที เปิด massive transfusion protocol</b> PRC:FFP:platelet = 1:1:1 รอไม่ได้ใช้ <b>group O</b> ก่อน<br>5. <b>Tranexamic acid 1 g IV ช้าใน 10 นาที</b> ทันที เพราะหลังคลอดมา 2 ชม.แล้ว ต้องให้ก่อนครบ 3 ชม.<br>6. <b>Retain Foley catheter</b> เป้าปัสสาวะ ≥ 0.5 mL/kg/hr (≥ 29 mL/hr)<br>7. คลำมดลูกซ้ำ ให้ oxytocin ต่อ กดแผลและประคบเย็นระหว่างรอ <b>NPO</b><br>8. วัด V/S ทุก 5 นาที แจ้งผู้ป่วยและครอบครัว <b>ส่งเข้าห้องผ่าตัดควบคู่กัน</b> ไม่รอให้ BP ปกติ",
+       "exp": "ช็อกจากเสียเลือดขาดสามอย่าง: ปริมาตร เม็ดเลือดแดง และ clotting factor จึงให้ <b>เลือดทดแทนสมดุล 1:1:1</b> แทนน้ำเกลือปริมาณมาก ซึ่งทำให้เลือดเจือจาง ตัวเย็น และแข็งตัวแย่ลง · RTCOG OB 63-020 ให้ TXA 1 g IV ใน 10 นาที <b>ภายใน 3 ชม.หลังคลอด</b> ซ้ำได้เมื่อยังออกหลัง 30 นาที ประโยชน์ลดลงทุกนาทีที่ช้า · Foley มีสองหน้าที่ คือวัดผลการกู้ชีพ และกันปัสสาวะไม่ออกเพราะก้อนกด urethra · Ca ต่ำเกิดจาก citrate ในเลือดที่ให้ ทำให้มดลูกและหัวใจบีบไม่ดี จึงต้องตรวจและแก้",
+       "points": [
+        "เรียกทีมช่วย",
+        "ABC / oxygen / monitor",
+        "IV เส้นใหญ่ 2 เส้น + crystalloid",
+        "ให้เลือด / MTP",
+        "Tranexamic acid 1 g IV",
+        "Lab: CBC, coagulation, cross-match",
+        "Foley catheter"
+       ],
+       "kw": [
+        [
+         "เรียกคนช่วย|เรียกทีม|ตามทีม",
+         "call for help"
+        ],
+        [
+         "ออกซิเจน",
+         "oxygen|\\babc\\b|o2|mask"
+        ],
+        [
+         "เปิดเส้น|สารน้ำ|สองเส้น",
+         "(16|18)\\s*[–-]?\\s*(18)?\\s*g|ringer|rls|crystalloid|nss"
+        ],
+        [
+         "ให้เลือด|ขอเลือด",
+         "prc|transfus|massive|group o"
+        ],
+        [
+         "ทราเนซามิก",
+         "tranexamic|txa"
+        ],
+        [
+         "เจาะเลือด",
+         "cbc|coag|fibrinogen|cross"
+        ],
+        [
+         "สวนปัสสาวะ",
+         "foley|urine output"
+        ]
+       ],
+       "crit": [
+        2,
+        3
+       ],
+       "tags": [
+        "spot"
+       ]
+      },
+      {
+       "gray": "ถาม management",
+       "q": "Write your definitive management to stop the bleeding, including care after the procedure.",
+       "marks": 4,
+       "rubric": "ได้เต็ม = เปิดแผล + เอา clot ออก + ผูกจุดเลือดออก + ปิด dead space + packing/Foley + เฝ้าต่อ · ได้บางส่วน = บอกแค่ผ่าตัดเอาก้อนเลือดออก · ไม่ได้ = ใช้เข็มเจาะดูด หรือประคบเย็นอย่างเดียว",
+       "key": "ไม่มีเฉลยในไฟล์",
+       "ans": "<b>ผ่าตัดทันทีในห้องผ่าตัด</b><br>1. Informed consent, <b>general anesthesia</b> (เลี่ยง spinal ขณะช็อกหรือเลือดไม่แข็งตัว), cefazolin 2 g IV<br>2. ท่า lithotomy จัดไฟให้ดี <b>ตัดไหมฝีเย็บ เปิดแผล</b>ตรงจุดที่โป่งที่สุด<br>3. <b>ควักและล้าง clot ออกให้หมด (evacuate hematoma)</b><br>4. <b>หาจุดเลือดออกแล้วเย็บผูก (ligate bleeder)</b> ด้วย absorbable suture 2-0 เริ่มเหนือยอดแผล<br>5. <b>เย็บปิด dead space เป็นชั้น ๆ</b> ± drain<br>6. ตรวจปากมดลูก ผนังช่องคลอด และ <b>PR</b> ว่าไม่มีแผลหรือไหมทะลุ rectum<br>7. <b>Vaginal packing 12–24 ชั่วโมง</b> คู่กับ Foley<br><b>ถ้าเลือดไม่หยุดหรือเซาะขึ้นเหนือ levator ani</b>: arterial embolization (uterine/internal iliac) หรือ laparotomy<br><b>หลังผ่าตัด</b><br>8. เฝ้าใน ICU/HDU: V/S ทุก 15 นาทีใน 1 ชม.แรก แล้วค่อยห่างขึ้น ดู urine output และขนาดก้อนซ้ำ<br>9. CBC, coagulation, Ca ซ้ำทุก 4–6 ชม. เป้า <b>Hb ≥ 7–8, platelet &gt; 50,000, fibrinogen &gt; 200 mg/dL</b><br>10. ยาแก้ปวด ประคบเย็น 24 ชม. ดูแลแผล เอา packing ออกพร้อมนับให้ครบ<br>11. ให้ธาตุเหล็ก และ<b>จดประวัติ PPH</b> ไว้เตือนครรภ์หน้า",
+       "exp": "<b>ช็อกหรือก้อนที่โตขึ้น</b>เป็นข้อบ่งชี้ผ่าตัดไม่ว่าก้อนขนาดเท่าไร · ก้อนเล็กกว่า 3–5 cm ไม่โตและ V/S คงที่จึงเฝ้า ประคบเย็นได้ · หลายครั้ง<b>หาหลอดเลือดที่ออกไม่เจอ</b> เพราะหดเข้าเนื้อ จึงต้องเย็บปิดช่องว่างและ pack กดไว้ · เย็บเหนือยอดแผลเพราะหลอดเลือดที่ขาดหดขึ้นไปเหนือจุดที่เห็น ซึ่งมักเป็นสาเหตุของก้อนตั้งแต่แรก · เหนือ levator ani เลือดเซาะเข้า broad ligament และ retroperitoneum ได้ <b>กดจากข้างล่างไม่ถึง</b> จึงใช้ embolization",
+       "points": [
+        "เปิดแผลและเอา clot ออก",
+        "หาและผูกจุดเลือดออก",
+        "ปิด dead space",
+        "Vaginal packing",
+        "ผ่าตัดใน OR ใต้ anesthesia",
+        "แผนสำรอง: embolization/laparotomy",
+        "เฝ้าระวังหลังทำ V/S Hb ก้อนโตซ้ำ"
+       ],
+       "kw": [
+        [
+         "ควัก|เปิดแผล|เอาก้อนเลือดออก|ระบายเลือด",
+         "evacuat|incision|clot"
+        ],
+        [
+         "ผูก|จุดเลือดออก",
+         "ligat|bleeder|hemosta"
+        ],
+        [
+         "ช่องว่าง",
+         "dead space"
+        ],
+        [
+         "ผ้าก๊อซ|อัดผ้า",
+         "pack"
+        ],
+        [
+         "ห้องผ่าตัด|ดมยา",
+         "anesthesia|\\bor\\b"
+        ],
+        [
+         "อุดหลอดเลือด",
+         "emboli|laparotomy"
+        ],
+        [
+         "เฝ้า|ซ้ำทุก",
+         "icu|monitor"
+        ]
+       ],
+       "crit": [
+        0,
+        1
+       ],
+       "tags": [
+        "spot"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "short": {
+  "MDCU75|RoB|1": "A 38-year-old woman, G2P1-0-0-0, at 36<sup>+4</sup> weeks by ultrasound has come to the labor ward. Her antenatal record is below.<br><table><tr><th>Item</th><th>Record</th></tr><tr><td>Past pregnancy</td><td>3 years ago: no fetal heartbeat at 40 weeks, low transverse cesarean section after failed induction, 3,400 g, cause not investigated</td></tr><tr><td>Allergy / family</td><td>Generalized rash after co-trimoxazole; mother has type 2 diabetes</td></tr><tr><td>First visit</td><td>24 weeks; height 143 cm, pre-pregnancy weight 70 kg, BP 118/74 mmHg</td></tr><tr><td>Blood tests</td><td>Hb 11.8 g/dL, MCV 86 fL, O Rh positive, anti-HIV negative, syphilis test negative, HBsAg positive</td></tr><tr><td>100-g OGTT at 26 weeks</td><td>101 / 198 / 172 / 136 mg/dL</td></tr><tr><td>Ultrasound yesterday</td><td>Cephalic; BPD, HC and FL = 37 weeks; AC beyond the 40-week range; EFW 4,050 g; AFI 27 cm; fundal placenta</td></tr><tr><td>Today</td><td>Clear fluid from the vagina for 2 hours, pooling and nitrazine positive, no contractions; headache; BP 168/112, then 166/110 mmHg after 15 minutes; urine protein 3+; FHR 146/min</td></tr></table>",
+  "MDCU75|RoB|2": "A 27-year-old G1P0 at 15 weeks has Hb E trait. Her husband has β0-thalassemia trait. PCR for α-thalassemia 1 is negative in both.",
+  "MDCU75|RoB|3": "A 26-year-old woman, G1P0 at 40 weeks, is in labor with oxytocin 10 mU/min. She is lying supine. Membranes ruptured 2 hours ago with clear fluid. Cervix 6 cm, station 0, cephalic, no cord palpable. BP 116/70 mmHg, PR 84/min, BT 36.9 °C, SpO<sub>2</sub> 99% on room air. Her 20-minute electronic fetal monitoring strip is described below.<br><table><tr><th>Feature</th><th>Finding</th></tr><tr><td>Baseline</td><td>145 bpm</td></tr><tr><td>Amplitude of fluctuation</td><td>3–5 bpm, visible throughout</td></tr><tr><td>Upward changes</td><td>none reaching 15 bpm for 15 seconds</td></tr><tr><td>Downward changes</td><td>fall to 90–100 bpm; onset to lowest point 10–15 seconds; last 40–50 seconds; timing and shape differ each time; seen with 6 of 9 contractions</td></tr><tr><td>Contractions</td><td>9 in 20 minutes, each 50 seconds, uterus relaxes between them</td></tr></table>",
+  "MDCU75|RoB|5": "A 29-year-old woman, not pregnant, has had thin vaginal discharge and itching for 1 week. A wet smear of the discharge is shown.",
+  "MDCU75|RoB|6": "A 25-year-old G1P1, 2 hours after vaginal delivery. BP 80/46 mmHg, PR 132/min, firm uterus. Her episiotomy wound is shown."
+ },
+ "long": [
+  "MDCU75|RoB|1",
+  "MDCU75|RoB|3"
+ ]
+}

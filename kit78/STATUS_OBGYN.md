@@ -1,6 +1,12 @@
 # สถานะแก้เฉลย OB-GYN ระดับ 78 (แยกจาก Ped 23 ธ.ค. 2026 13:42 เพื่อทำ 2 แชทพร้อมกัน)
 แชท OB-GYN แก้ไฟล์นี้ไฟล์เดียว · แชท Ped แก้ STATUS_PED_OB.md ไฟล์เดียว · ขึ้นเว็บด้วย `bash kit78/ship.sh data_obgyn "ข้อความ"` เท่านั้น
 ลำดับ: 79 B → 78 B→C→D → YUZU · สคริปต์ kit78/src_ped_ob/ob79b_NN.py · แพตช์ parts/explain/data_obgyn/zq79B_NN.json
+## 🆕🆕 ข้อสอบเก่า 79 + 75 (1 ม.ค. 2027) — ลงครบทุกไฟล์ที่ผู้ใช้ส่ง 20 ไฟล์
+- ใหม่: MCQ 176 (79C 46 · 79D 56 · 75B 43 · 75D 31) · MEQ 16 เคส + Recall 20 (79C 4 · 79D 4 · 75B 4+10 · 75D 4+10) · OSCE 41 สถานี (79B 7 · 79C 7 · 79D 7 · 75B 10 · 75D 10) · short ans รวม K2–K75 21 ข้อ (หัวข้อจากคีย์ลายมือ 75B ที่คลังยังไม่มี)
+- มีอยู่แล้วไม่ลงซ้ำ: MCQ 79B + คีย์, MEQ 79B (ไฟล์ Key 79B MEQ ว่าง) · ไฟล์ "เฉลย AC MEQ สู 75 rotate B by MDCU76 rotate C" ที่จริงเป็นเฉลย MEQ **76 RoB** → ใส่เป็นคีย์ไฟล์ที่ 2 (M76BK2) 14 ข้อ · คีย์ลายมือ 75B หน้า 1–5 ใส่เพิ่มใน short ans รวม 46 ข้อ (ksa75_*)
+- วิธี: `kit78/src_ob7579/*.py` (lib.py MCQ · mlib.py MEQ/OSCE) → `parts/ob7579/` → `mkdups.py` → `node parts/asm_ob7579.js` (data_b7, meq_b18–22, osce_b4–8) · แก้ข้อไหนให้แก้ใน .py แล้วรัน .py + asm + build ใหม่ (mkdups อ่าน /tmp/dups ไม่ต้องรันซ้ำ ใช้ parts/dups_ob7579.json ที่มี)
+- ข้ามแถวเดียว: 79D Gyn Anatomy 2 (ไฟล์จดแค่ "เด็ก") · หัวข้อ 8 Placental insufficiency ในคีย์ 75B (ไฟล์เว้นคำตอบว่าง)
+- **ยังขาด:** 79A ทั้งหมด · 78A MCQ/MEQ + 78 OSCE ทุก Ro · 77D MCQ + 77 OSCE ทุก Ro · 76A ทั้งหมด + 76D MCQ/MEQ · 75A, 75C ทั้งหมด · 74 ลงไปทุก Ro · ไม่มีคีย์: MCQ 79D 75B 77A 78D · MEQ 79B 79C 79D 75D 77A 77C 78B–D · High-yield ยังไม่ได้นับชุด 79/75 (รอผู้ใช้สั่ง)
 ## 🆕 ข้อสอบเก่า 76–77 (เริ่ม 23 ธ.ค. 2026 22:37) — ลงโจทย์ใหม่ + เฉลยเต็มพร้อมกัน
 - ไฟล์ที่ส่ง 21 ไฟล์: **MEQ 77A–D + Key 77B, 77D ขึ้นเว็บแล้วตั้งแต่ 18 ต.ค. ไม่ต้องลงซ้ำ** · งานใหม่: MCQ 77A (84 ข้อ ไม่มีคีย์), 77B+Key, 77C+Key, 76B+Key, 76C+Key · MEQ 76B+Key, 76C+Key · OSCE 76B (ท้ายไฟล์ MCQ), 76C, 76D
 - วิธี: `kit78/src_ob7677/<ชุด>_NN.py` (lib.py: B = โจทย์, E = เฉลย) → `node parts/asm_ob7677.js` (data_b6.js + topics/tags/dups จาก parts/dups_ob7677.json) → chk.sh → commit ไฟล์ข้อมูลเอง → ship.sh · code ไฟล์เพิ่มใน config.json

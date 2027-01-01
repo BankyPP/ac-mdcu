@@ -1,0 +1,982 @@
+{
+ "kind": "meq",
+ "qb": [
+  {
+   "set": "MDCU75",
+   "ro": "RoD",
+   "file": "M75DQ",
+   "orig": "Recall 1",
+   "page": 2,
+   "title": "Spotting ten years after the last period",
+   "stem": "A 61-year-old woman, para 2, had her last menstrual period 10 years ago. She has had light vaginal spotting for 2 weeks. She has not yet been examined.",
+   "gray": "RECALL - บอกมา 5 อย่าง · 1. สาเหตุ Postmenopausal bleeding",
+   "notes": "<b>โจทย์ที่พิมพ์ในไฟล์ (หน้า 2):</b> RECALL - บอกมา 5 อย่าง · 1. สาเหตุ Postmenopausal bleeding<br><b>คีย์/บันทึกในไฟล์:</b> ไม่มี (พิมพ์แต่หัวข้อ เว้นบรรทัดว่างไว้)<br><b>ลายมือ/สไลด์ที่แปะ:</b> ไม่มี<br><b>ที่ปรับในเว็บ:</b> เพิ่มเคสหญิงหมดระดูสั้น ๆ และแปลคำถามเป็นอังกฤษ จำนวน 5 อย่างมาจากหัวข้อของชุด",
+   "interp": "หญิงหมดระดูมา 10 ปีแล้วมีเลือดออก ถามสาเหตุ 5 ข้อ ไฟล์ไม่ได้จำกัดว่าต้องออกจากโพรงมดลูก จึงนับ <b>ช่องคลอด ปากมดลูก โพรงมดลูก รังไข่ และยา</b> ได้ทั้งหมด แต่คำตอบที่ไม่มี <b>endometrial carcinoma</b> ถือว่าขาดข้อสำคัญ",
+   "trap": "เสียคะแนนง่ายที่สุดเมื่อเขียน <b>endometrial atrophy กับ atrophic vaginitis แยกเป็นสองข้อ</b> เพราะผู้ตรวจอาจนับเป็นกลุ่มเดียว ให้รวมเป็นข้อเดียวแล้วใช้ที่ว่างเขียนโรคอื่น ส่วนข้อยาให้ระบุชื่อ เช่น <b>tamoxifen หรือ unopposed estrogen</b> คำว่า \"ยา\" เฉย ๆ ไม่บอกกลไก",
+   "summary": [
+    "แกน 5 ข้อ: <b>atrophy · polyp · hyperplasia · carcinoma · hormone</b>",
+    "ความถี่: <b>atrophy ราว 60–80%</b> ส่วน carcinoma ราว 5–10% แต่เป็นเหตุที่ต้องตรวจทุกราย เพราะพบเร็วมักยังอยู่ในมดลูกและรักษาหายได้",
+    "ปัจจัยเสี่ยงมะเร็งเยื่อบุที่ต้องซัก: <b>อ้วน เบาหวาน ไม่เคยมีบุตร PCOS tamoxifen</b> และญาติเป็นมะเร็งลำไส้หรือเยื่อบุมดลูก (Lynch syndrome)",
+    "ขั้นแรกใส่ speculum หา<b>ก้อนที่ปากมดลูก</b> เห็นก้อนให้ตัดชิ้นเนื้อเลย ไม่ใช้ Pap smear แทน",
+    "TVS แล้วเก็บชิ้นเนื้อ: RTCOG 2565 ใช้ <b>เยื่อบุ &gt; 4 mm</b> · ACOG เม.ย. 2026 ให้เก็บชิ้นเนื้อร่วมกับ TVS ในคนส่วนใหญ่",
+    "<b>เลือดออกซ้ำต้องเก็บชิ้นเนื้อ</b> แม้เยื่อบุบาง เพราะ serous carcinoma ไม่ต้องมีเยื่อบุหนา",
+    "รักษาตามเหตุ: atrophy ใช้ <b>vaginal estrogen</b> · polyp ตัดผ่าน hysteroscope · hyperplasia ใช้ progestin หรือตัดมดลูกตามชนิด · carcinoma ผ่าตัด staging"
+   ],
+   "opinion": "ไฟล์ให้มาแค่หัวข้อ ไม่มีเฉลยให้เทียบ <b>ความมั่นใจสูง</b> เพราะห้าข้อแรกตรงกันทั้ง RTCOG ACOG และข้อสอบปีอื่นที่ถามเรื่องเดียวกัน ตอนสอบเขียน <b>atrophy กับ carcinoma ก่อน</b> ข้อหนึ่งพบบ่อยสุด อีกข้อห้ามพลาด แล้วตามด้วย polyp, hyperplasia และฮอร์โมน",
+   "mnemonic": "<b>\"แห้ง–ติ่ง–หนา–ร้าย–ยา\"</b> = atrophy · polyp · hyperplasia · carcinoma · hormone/tamoxifen",
+   "variants": [
+    "หญิง 58 ปี กิน tamoxifen มา 3 ปี เริ่มมีเลือดออก → <b>เก็บชิ้นเนื้อเยื่อบุมดลูก</b> ไม่ใช้ความหนาอย่างเดียวตัดสิน",
+    "หญิง 66 ปี เลือดออกหลังร่วมเพศ เห็นก้อนเปราะที่ปากมดลูก → <b>punch biopsy ที่ก้อน</b> สงสัย cervical cancer",
+    "หญิง 63 ปี เยื่อบุ 2 mm เลือดหยุดแล้วกลับมาออกซ้ำใน 2 เดือน → <b>hysteroscopy และเก็บชิ้นเนื้อ</b>",
+    "หญิง 59 ปี เลือดออก มีก้อนรังไข่ตันข้างเดียวและ inhibin สูง → <b>granulosa cell tumor</b> ต้องตรวจเยื่อบุมดลูกด้วย"
+   ],
+   "sa": true,
+   "tags": [
+    "gyn"
+   ],
+   "sec": "Recall",
+   "parts": [
+    {
+     "subs": [
+      {
+       "gray": "1. สาเหตุ Postmenopausal bleeding",
+       "q": "List five causes of postmenopausal bleeding that should be considered in this patient.",
+       "marks": 10,
+       "ctx": "หญิง 61 ปี <b>หมดระดูมา 10 ปี</b> มีเลือดออกกะปริบกะปรอย 2 สัปดาห์ ยังไม่ได้ตรวจ จึงยังไม่รู้ตำแหน่งที่เลือดออก",
+       "qx": "เขียน<b>สาเหตุ 5 ข้อ</b> ข้อละ 2 คะแนน ไม่ต้องเขียนการตรวจหรือการรักษา",
+       "rubric": "<b>ได้</b>: ถูก 5 สาเหตุที่ไม่ซ้ำโรคกัน และมี endometrial carcinoma อยู่ด้วย · <b>บางส่วน</b>: ถูก 3–4 สาเหตุ · <b>ไม่ได้</b>: ถูก ≤ 2 สาเหตุ หรือตอบเป็นเหตุของวัยมีระดู",
+       "key": "ไม่มีเฉลยในไฟล์ (เฉลยโดย Claude)",
+       "ans": "<b>เลือก 5 ข้อ ข้อละ 2 คะแนน</b><br>1) <b>Atrophy</b> — endometrial atrophy หรือ atrophic vaginitis (พบบ่อยที่สุด)<br>2) <b>Endometrial polyp</b><br>3) <b>Endometrial hyperplasia</b> มีหรือไม่มี atypia<br>4) <b>Endometrial carcinoma</b> (ต้องตัดออกทุกราย)<br>5) <b>Exogenous hormone</b> — MHT, unopposed estrogen, tamoxifen<br><i>ใช้แทนได้:</i> cervical cancer หรือ cervical polyp · submucous myoma หรือ uterine sarcoma · endometritis หรือ pyometra · anticoagulant · estrogen-producing ovarian tumor เช่น granulosa cell tumor",
+       "exp": "<p>จัดสาเหตุตาม<b>ระดับ estrogen</b> จะนึกออกครบและบอกเหตุผลได้ทุกข้อ</p><table><tr><th>กลุ่ม </th><th>โรค </th><th>ทำไมเลือดออก </th></tr><tr><td><b>ขาด estrogen</b> </td><td>endometrial atrophy, atrophic vaginitis </td><td>เยื่อบุบาง หลอดเลือดใต้ผิวแตกเอง </td></tr><tr><td><b>ได้ estrogen เกิน</b> </td><td>polyp, hyperplasia, carcinoma, MHT, tamoxifen, granulosa cell tumor </td><td>เยื่อบุหนา เลี้ยงเลือดไม่ทันจึงหลุดลอก </td></tr><tr><td><b>ไม่เกี่ยวกับ estrogen</b> </td><td>cervical cancer, sarcoma, pyometra, anticoagulant </td><td>เนื้อเปราะ ติดเชื้อ หรือเลือดหยุดยาก </td></tr></table><ul><li><b>Atrophy</b> พบราว 60–80% ส่วน <b>endometrial carcinoma</b> ราว 5–10% แต่เป็นข้อที่ห้ามพลาด</li><li><b>Tamoxifen</b> ต้าน estrogen ที่เต้านม แต่กระตุ้นเยื่อบุมดลูก จึงเพิ่มทั้ง polyp และมะเร็ง</li><li><b>ตรวจต่อ:</b> speculum ดูช่องคลอดและปากมดลูก → TVS → เก็บชิ้นเนื้อ RTCOG GY 65-025 (2565) ใช้เส้น &gt; 4 mm ส่วน ACOG เม.ย. 2026 ให้ทำ TVS คู่กับชิ้นเนื้อในคนส่วนใหญ่</li></ul>",
+       "points": [
+        {
+         "label": "สาเหตุเลือดออกหลังหมดระดู (5 อย่าง)",
+         "any": [
+          "Atrophy (endometrium / vagina)",
+          "Endometrial / cervical polyp",
+          "Endometrial hyperplasia",
+          "Endometrial carcinoma",
+          "Hormone: MHT / estrogen / tamoxifen",
+          "Cervical cancer / cervicitis",
+          "Submucous myoma / uterine sarcoma",
+          "Endometritis / pyometra",
+          "Anticoagulant / bleeding disorder",
+          "Estrogen-producing ovarian tumor"
+         ],
+         "need": 5
+        }
+       ],
+       "kw": [
+        [
+         [
+          "atroph|เหี่ยว|ฝ่อ|เยื่อบุ[^ ]{0,12}บาง"
+         ],
+         [
+          "polyp|ติ่งเนื้อ"
+         ],
+         [
+          "hyperplasia|หนาตัว"
+         ],
+         [
+          "(endometri|uterine|corpus)[^,·]{0,14}(carcinoma|cancer|\\bca\\b|malignan)|\\bca\\s*(endomet|corpus)|มะเร็ง(เยื่อบุ|โพรง|มดลูก)"
+         ],
+         [
+          "estrogen|\\bhrt\\b|\\bmht\\b|hormon|tamoxifen|ฮอร์โมน"
+         ],
+         [
+          "cervi(x|cal)[^,·]{0,14}(cancer|carcinoma|\\bca\\b|lesion)|\\bca\\s*cervix|cervicitis|มะเร็งปากมดลูก|ปากมดลูกอักเสบ"
+         ],
+         [
+          "myoma|fibroid|sarcoma|เนื้องอกมดลูก"
+         ],
+         [
+          "endometritis|pyometra|infection|ติดเชื้อ|หนอง"
+         ],
+         [
+          "anticoag|warfarin|coagulopath|bleeding\\s*disorder|ละลายลิ่มเลือด|ต้านการแข็งตัว"
+         ],
+         [
+          "ovar|granulosa|รังไข่"
+         ]
+        ]
+       ],
+       "tags": [
+        "gyn"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "set": "MDCU75",
+   "ro": "RoD",
+   "file": "M75DQ",
+   "orig": "Recall 2",
+   "page": 2,
+   "title": "Raised blood pressure at 33 weeks — grading the disease",
+   "stem": "A 29-year-old woman, G1P0 at 33 weeks of gestation, has a blood pressure of 148/96 mmHg on two readings 4 hours apart and a urine protein-to-creatinine ratio of 0.6. She is admitted, and blood tests are pending.",
+   "gray": "RECALL - บอกมา 5 อย่าง · 2. Severe features of preeclampsia",
+   "notes": "<b>โจทย์ที่พิมพ์ในไฟล์ (หน้า 2):</b> RECALL - บอกมา 5 อย่าง · 2. Severe features of preeclampsia<br><b>คีย์/บันทึกในไฟล์:</b> ไม่มี (พิมพ์แต่หัวข้อ เว้นบรรทัดว่างไว้)<br><b>ลายมือ/สไลด์ที่แปะ:</b> ไม่มี<br><b>ที่ปรับในเว็บ:</b> เพิ่มเคสหญิงตั้งครรภ์ที่ยังไม่เข้าเกณฑ์ severe เพื่อให้ต้องไล่เกณฑ์เอง และแปลคำถามเป็นอังกฤษ",
+   "interp": "ครรภ์ 33 สัปดาห์ที่วินิจฉัย preeclampsia ได้แล้วจาก BP และ UPCR ถามต่อว่า <b>อะไรทำให้เรียกว่า severe</b> คำตอบต้องเป็นเกณฑ์ที่มีตัวเลข และพบ <b>เพียงข้อเดียวก็เปลี่ยนแผนการรักษา</b>",
+   "trap": "ระหว่าง SBP กับ DBP ใช้คำว่า <b>\"หรือ\" ไม่ใช่ \"และ\"</b> BP 162/98 ก็เข้าเกณฑ์แล้ว อีกจุดคือเขียนแค่ \"ไตเสีย ตับเสีย เกล็ดเลือดต่ำ\" ซึ่งได้คะแนนไม่เต็ม ต้องมี <b>1.1 · 2 เท่า · 100,000</b> กำกับ และอาการปวดศีรษะต้องระบุว่า<b>เกิดใหม่และไม่หายด้วยยาแก้ปวด</b>",
+   "summary": [
+    "แกน 6 กลุ่ม: <b>ความดัน เลือด ไต ตับ ปอด สมอง</b> พบกลุ่มเดียวก็ severe ไม่ต้องรอให้ครบหรือให้มีอาการ",
+    "ความดัน: <b>≥ 160 หรือ ≥ 110 mmHg</b> ถ้ายังสูงเมื่อวัดซ้ำในไม่กี่นาที ให้ยาลดความดันภายใน 1 ชั่วโมง ไม่ต้องรอครบ 4 ชั่วโมงเพื่อยืนยันเกณฑ์",
+    "Lab ที่ต้องส่ง: <b>CBC, creatinine, AST/ALT</b> เพิ่ม LDH เมื่อสงสัย HELLP (LDH ≥ 600) และส่งซ้ำเป็นระยะ เพราะค่าปกติวันนี้เปลี่ยนได้ในไม่กี่วัน",
+    "ถามทุกเวร: <b>ปวดศีรษะ ตามัว จุกลิ้นปี่ หอบเหนื่อย</b> และลูกดิ้น พร้อมฟังปอด ตรวจ deep tendon reflex และจดปริมาณปัสสาวะ",
+    "ไม่มีโปรตีนก็วินิจฉัยได้ ถ้า BP ≥ 140/90 ร่วมกับ<b>อวัยวะเสียหายข้อใดข้อหนึ่ง</b>",
+    "ยาลดความดันเฉียบพลัน: <b>labetalol, hydralazine, nifedipine</b> · หอบหืดเลี่ยง labetalol · ห้าม ACEI และ ARB เพราะทำลายไตทารก",
+    "เวลาคลอด: ไม่ severe <b>37 สัปดาห์</b> · severe <b>34 สัปดาห์</b> หลังแม่คงที่ · HELLP หรือ eclampsia คลอดหลัง stabilize ไม่รออายุครรภ์ · ก่อน 34 สัปดาห์ให้ corticosteroid เร่งปอดทารก"
+   ],
+   "opinion": "ไฟล์พิมพ์แค่หัวข้อ ไม่มีเฉลย <b>ความมั่นใจสูง</b> เพราะ ACOG PB 222 และ RTCOG OB 63-021 ใช้เกณฑ์ชุดเดียวกัน (RTCOG มีฉบับ 2569 ที่ยังไม่ได้อ่าน) ตอนสอบขึ้นต้นด้วย<b>ความดัน ≥ 160/110</b> แล้วเรียงเลือด ไต ตับ ปอด สมอง มีหกข้อจึงเหลือสำรองหนึ่งข้อ",
+   "mnemonic": "<b>\"160/110 – แสน – 1.1 – สองเท่า – ปอดน้ำ – หัวตา\"</b> ไล่จากหลอดเลือดลงอวัยวะ ข้อเดียวพอ",
+   "variants": [
+    "G1 31 สัปดาห์ BP 150/94 platelet 82,000 AST 30 → <b>severe จากเกล็ดเลือดข้อเดียว</b> ให้ MgSO4 และ steroid",
+    "G2 36 สัปดาห์ BP 146/92 UPCR 6 lab ปกติ ไม่มีอาการ → <b>ไม่ severe</b> เพราะโปรตีนมากไม่นับ",
+    "หลังคลอด 3 วัน ปวดศีรษะไม่หายด้วย paracetamol BP 158/104 → <b>postpartum preeclampsia with severe features</b> รับไว้ให้ MgSO4",
+    "G1 35 สัปดาห์ จุกลิ้นปี่ AST 210 platelet 64,000 LDH 900 → <b>HELLP syndrome</b> stabilize แล้วคลอด"
+   ],
+   "sa": true,
+   "tags": [
+    "comp"
+   ],
+   "sec": "Recall",
+   "parts": [
+    {
+     "subs": [
+      {
+       "gray": "2. Severe features of preeclampsia",
+       "q": "List five severe features of preeclampsia that must be looked for in this patient.",
+       "marks": 10,
+       "ctx": "G1P0 33 สัปดาห์ BP 148/96 สองครั้ง และ UPCR 0.6 จึง<b>เป็น preeclampsia แล้ว</b> แต่ยังไม่รู้ความรุนแรง ผลเลือดยังไม่ออก",
+       "qx": "เขียน<b>เกณฑ์ความรุนแรง 5 ข้อ พร้อมตัวเลขตัด</b> ข้อละ 2 คะแนน",
+       "rubric": "<b>ได้</b>: ถูก ≥ 5 อย่างพร้อมตัวเลขตัด · <b>บางส่วน</b>: ถูก 3–4 อย่าง หรือครบแต่ไม่มีตัวเลข · <b>ไม่ได้</b>: ถูก ≤ 2 อย่าง หรือตอบ proteinuria มาก oliguria หรือ FGR เป็นเกณฑ์",
+       "key": "ไม่มีเฉลยในไฟล์ (เฉลยโดย Claude)",
+       "ans": "พบ <b>อย่างน้อย 1 ข้อ</b> ก็เป็น preeclampsia with severe features (เลือกเขียน 5 ข้อ)<br>1) <b>SBP ≥ 160 หรือ DBP ≥ 110 mmHg</b> วัด 2 ครั้งห่างกัน ≥ 4 ชั่วโมง (ไม่ต้องรอถ้าให้ยาลดความดันไปแล้ว)<br>2) <b>Platelet &lt; 100,000/µL</b><br>3) <b>Creatinine &gt; 1.1 mg/dL</b> หรือเพิ่มเป็น 2 เท่าโดยไม่มีโรคไตอื่น<br>4) <b>AST/ALT ≥ 2 เท่า</b>ของค่าปกติบน หรือปวด RUQ/ลิ้นปี่รุนแรงที่ไม่หายด้วยยา<br>5) <b>Pulmonary edema</b><br>6) <b>ปวดศีรษะที่เกิดใหม่และไม่ตอบสนองยา</b> หรือ <b>visual disturbance</b>",
+       "exp": "<p>เกณฑ์ทุกข้อคือหลักฐานว่า<b>หลอดเลือดของแม่เสียจนอวัยวะเริ่มล้ม</b> จึงไล่ทีละอวัยวะได้</p><table><tr><th>อวัยวะ </th><th>เกณฑ์ </th><th>เสี่ยงต่อ </th></tr><tr><td><b>หลอดเลือด</b> </td><td>≥ 160 หรือ ≥ 110 mmHg </td><td>เลือดออกในสมอง </td></tr><tr><td><b>เลือด</b> </td><td>platelet &lt; 100,000 </td><td>HELLP, เลือดออก </td></tr><tr><td><b>ไต</b> </td><td>Cr &gt; 1.1 หรือ 2 เท่า </td><td>ไตวาย </td></tr><tr><td><b>ตับ</b> </td><td>AST/ALT ≥ 2 เท่า, ปวด RUQ </td><td>subcapsular hematoma </td></tr><tr><td><b>ปอด</b> </td><td>pulmonary edema </td><td>หายใจล้มเหลว </td></tr><tr><td><b>สมอง ตา</b> </td><td>ปวดศีรษะ ตามัว </td><td>eclampsia </td></tr></table><ul><li>คนท้องปกติ Cr ราว 0.4–0.8 mg/dL ค่า 1.1 จึงแปลว่า <b>GFR ลดลงมากแล้ว</b></li><li><b>ไม่ใช้เป็นเกณฑ์แล้ว:</b> proteinuria ≥ 5 g/วัน, oliguria และ fetal growth restriction</li><li>เมื่อเข้าเกณฑ์: <b>MgSO4</b> 4–6 g IV แล้ว 1–2 g/ชั่วโมง + ลดความดันภายใน 1 ชั่วโมง + คลอดเมื่อ ≥ 34 สัปดาห์ (ACOG PB 222 ปี 2020 · RTCOG OB 63-021)</li></ul>",
+       "points": [
+        {
+         "label": "Severe features (5 อย่าง)",
+         "any": [
+          "SBP ≥ 160 หรือ DBP ≥ 110 mmHg",
+          "Platelet &lt; 100,000",
+          "Creatinine &gt; 1.1 หรือ 2 เท่า",
+          "AST/ALT ≥ 2 เท่า",
+          "ปวด RUQ / ลิ้นปี่รุนแรง",
+          "Pulmonary edema",
+          "ปวดศีรษะใหม่ / neurological symptoms",
+          "Visual disturbance"
+         ],
+         "need": 5
+        }
+       ],
+       "kw": [
+        [
+         [
+          "160|110|blood pressure|ความดัน"
+         ],
+         [
+          "platelet|\\bplt\\b|thrombocytop|100,?000|เกล็ดเลือด"
+         ],
+         [
+          "creatinine|\\bcr\\b|1\\.1"
+         ],
+         [
+          "\\bast\\b|\\balt\\b|transaminase|liver enzyme|\\blft\\b|เอนไซม์ตับ"
+         ],
+         [
+          "\\bruq\\b|epigastr|ลิ้นปี่|ชายโครง"
+         ],
+         [
+          "pulmonary\\s*o?edema|น้ำท่วมปอด"
+         ],
+         [
+          "headache|neurolog|ปวดศีรษะ|ปวดหัว"
+         ],
+         [
+          "visual|vision|scotoma|blurr|ตามัว|ตาพร่า"
+         ]
+        ]
+       ],
+       "tags": [
+        "comp"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "set": "MDCU75",
+   "ro": "RoD",
+   "file": "M75DQ",
+   "orig": "Recall 3",
+   "page": 2,
+   "title": "Lower abdominal pain with pelvic tenderness at 23 years",
+   "stem": "A 23-year-old sexually active woman has had lower abdominal pain for 4 days. Her urine pregnancy test is negative. Bimanual examination shows cervical motion, uterine, and bilateral adnexal tenderness. No other investigation has been done.",
+   "gray": "RECALL - บอกมา 5 อย่าง · 3. Elaborate criteria PID - จาก CDC นอกจาก cervical, uterine, adnexal tenderness แล้วมีเกณฑ์อะไรที่ช่วยในการวินิจฉัยอีก บอกมา 5 ข้อ (ข้อละ 2 คะแนนรวมไม่เกิน 10 คะแนน)",
+   "notes": "<b>โจทย์ที่พิมพ์ในไฟล์ (หน้า 2):</b> RECALL - บอกมา 5 อย่าง · 3. Elaborate criteria PID - จาก CDC นอกจาก cervical, uterine, adnexal tenderness แล้วมีเกณฑ์อะไรที่ช่วยในการวินิจฉัยอีก บอกมา 5 ข้อ (ข้อละ 2 คะแนนรวมไม่เกิน 10 คะแนน)<br><b>คีย์/บันทึกในไฟล์:</b> ไม่มี (พิมพ์แต่หัวข้อ เว้นบรรทัดว่างไว้)<br><b>ลายมือ/สไลด์ที่แปะ:</b> ไม่มี<br><b>ที่ปรับในเว็บ:</b> เพิ่มเคสหญิงที่มีการกดเจ็บครบสามจุดตามที่ไฟล์บอก และแปลคำถามเป็นอังกฤษ คำว่า elaborate criteria ในไฟล์ตรงกับ additional criteria ของ CDC",
+   "interp": "หญิงอายุน้อยปวดท้องน้อยและกดเจ็บครบสามจุด ซึ่งเป็น minimum criteria ที่ไฟล์ตัดออกให้แล้ว จึงถาม <b>additional criteria ของ CDC</b> ที่ช่วยให้มั่นใจขึ้นว่าเป็น PID ให้เขียน <b>5 จาก 6 ข้อ</b>",
+   "trap": "ไฟล์คิดคะแนน<b>ข้อละ 2 ไม่เกิน 10</b> เขียนครบ 6 ข้อจึงไม่เสียหายและกันพลาดได้หนึ่งข้อ จุดที่เสียบ่อยคือเขียน \"ESR/CRP สูง\" ในบรรทัดเดียว ให้<b>แยกคนละบรรทัด</b> และเขียนชื่อเชื้อเต็ม ไม่ใช่แค่ \"เพาะเชื้อขึ้น\" ส่วน WBC ต้องบอกว่า<b>ดูจากตกขาวใน saline</b> ไม่ใช่จาก CBC",
+   "summary": [
+    "แกน: <b>ไข้ &gt; 38.3 · มูกหนอง/เปราะ · WBC ในตกขาว · ESR · CRP · GC/CT</b>",
+    "Minimum: กดเจ็บ <b>1 ใน 3 จุด</b> ในหญิงเสี่ยงที่ไม่มีสาเหตุอื่น พอให้เริ่มยา ไม่ต้องรอผล ESR, CRP หรือ NAAT",
+    "Specific: <b>endometritis จากชิ้นเนื้อ · ท่อหนามีน้ำหรือ TOA ใน TVUS/MRI · laparoscopy</b> ใช้เมื่อไม่ชัดหรือไม่ตอบสนองยา",
+    "ต้องแยกก่อน: <b>ectopic pregnancy, appendicitis, ovarian torsion</b> ด้วย UPT การตรวจท้อง และ TVUS ปวดข้างเดียวทันทีชี้ torsion ปวดย้ายมา RLQ ชี้ไส้ติ่ง",
+    "รักษาผู้ป่วยนอก: <b>ceftriaxone 500 mg IM ครั้งเดียว + doxycycline + metronidazole 14 วัน</b> แล้วประเมินซ้ำใน 72 ชั่วโมง",
+    "รับไว้เมื่อ: <b>ตั้งครรภ์ มี TOA ไข้สูงอาเจียน กินยาไม่ได้</b> ไม่ดีขึ้นด้วยยากิน หรือแยกโรคผ่าตัดไม่ได้",
+    "ทุกรายส่ง <b>NAAT หา GC/CT, HIV และ syphilis</b> รักษาคู่นอนในช่วง 60 วันก่อนมีอาการ และงดร่วมเพศจนรักษาครบ"
+   ],
+   "opinion": "ไฟล์ไม่มีเฉลย แต่โจทย์อ้าง CDC ชัดเจน <b>ความมั่นใจสูง</b> เพราะ additional criteria ใน CDC 2021 มี 6 ข้อพอดีให้เลือก 5 ตอนสอบเขียน <b>additional ก่อนทั้งหมด</b> แล้วเติม specific หนึ่งบรรทัด เผื่อผู้ตรวจนับรวม ถ้าเขียนแต่ specific จะได้ไม่ครบ",
+   "mnemonic": "<b>\"ร้อน–หนอง–ขาว–ตก–C–เชื้อ\"</b> = ไข้ · มูกหนอง · WBC · ESR (เม็ดเลือดแดงตก) · CRP · GC/CT",
+   "variants": [
+    "หญิง 20 ปี ปวดท้องน้อย กดเจ็บมดลูก อุณหภูมิ 37.0 °C CRP ปกติ → <b>ยังรักษาแบบ PID</b> เพราะเข้า minimum แล้ว",
+    "หญิง 26 ปี ปวดท้องน้อย ไม่มีมูกหนอง ไม่มี WBC ใน wet mount → <b>หาโรคอื่นก่อน</b> เช่น appendicitis หรือ torsion",
+    "หญิง 30 ปี ใส่ IUD อยู่ เป็น PID ไม่รุนแรง → <b>เริ่มยาโดยไม่ต้องถอดห่วง</b> ประเมินใหม่ถ้าไม่ดีขึ้นใน 48–72 ชั่วโมง",
+    "หญิง 24 ปี PID ร่วมกับปวดชายโครงขวาเวลาหายใจ → <b>Fitz-Hugh–Curtis syndrome</b> รักษาด้วยยาเดียวกับ PID"
+   ],
+   "sa": true,
+   "tags": [
+    "gyn"
+   ],
+   "sec": "Recall",
+   "parts": [
+    {
+     "subs": [
+      {
+       "gray": "3. Elaborate criteria PID - จาก CDC นอกจาก cervical, uterine, adnexal tenderness แล้วมีเกณฑ์อะไรที่ช่วยในการวินิจฉัยอีก บอกมา 5 ข้อ (ข้อละ 2 คะแนนรวมไม่เกิน 10 คะแนน)",
+       "q": "According to the CDC, what other five criteria would support a diagnosis of pelvic inflammatory disease, apart from cervical motion, uterine, and adnexal tenderness?",
+       "marks": 10,
+       "ctx": "หญิง 23 ปี มีเพศสัมพันธ์ ปวดท้องน้อย 4 วัน UPT ลบ <b>กดเจ็บครบทั้งสามจุด</b> ซึ่งเป็น minimum criteria อยู่แล้ว",
+       "qx": "เขียน<b>เกณฑ์ข้ออื่นของ CDC 5 ข้อ</b> ข้อละ 2 คะแนน ไม่นับการกดเจ็บ",
+       "rubric": "<b>ได้</b>: ถูก 5 ข้อ และไข้ระบุเลข 38.3 °C · <b>บางส่วน</b>: ถูก 3–4 ข้อ หรือรวม ESR กับ CRP เป็นข้อเดียวจนไม่ครบ 5 · <b>ไม่ได้</b>: ถูก ≤ 2 ข้อ หรือตอบการกดเจ็บซ้ำ",
+       "key": "ไม่มีเฉลยในไฟล์ (เฉลยโดย Claude)",
+       "ans": "<b>Additional criteria ของ CDC</b> มี 6 ข้อ เขียน 5 ข้อ ข้อละ 2 คะแนน<br>1) <b>Oral temperature &gt; 38.3 °C</b><br>2) <b>Abnormal cervical mucopurulent discharge หรือ cervical friability</b><br>3) <b>Abundant WBC on saline microscopy</b> ของสารคัดหลั่งช่องคลอด<br>4) <b>Elevated ESR</b><br>5) <b>Elevated CRP</b><br>6) <b>ตรวจพบ N. gonorrhoeae หรือ C. trachomatis ที่ปากมดลูก</b><br><i>เสริมได้ (specific criteria):</i> endometrial biopsy พบ endometritis · TVUS หรือ MRI พบท่อนำไข่หนามีน้ำ หรือ tubo-ovarian complex · laparoscopy พบลักษณะของ PID",
+       "exp": "<p>CDC 2021 แบ่งเกณฑ์เป็น 3 ชั้น แต่ละชั้นตอบคนละคำถาม</p><table><tr><th>ชั้น </th><th>เกณฑ์ </th><th>ใช้ทำอะไร </th></tr><tr><td><b>Minimum</b> </td><td>กดเจ็บที่ปากมดลูกเมื่อโยก มดลูก หรือปีกมดลูก </td><td>พบ 1 อย่างก็เริ่มยา </td></tr><tr><td><b>Additional</b> </td><td>ไข้, มูกหนอง, WBC, ESR, CRP, GC/CT </td><td>เพิ่มความจำเพาะ </td></tr><tr><td><b>Specific</b> </td><td>ชิ้นเนื้อ, TVUS/MRI, laparoscopy </td><td>ยืนยันเมื่อไม่ชัดหรือไม่ดีขึ้น </td></tr></table><ul><li><b>มูกหนองและ friability</b> บอกว่ามี cervicitis ซึ่งเป็นทางที่เชื้อขึ้นไปส่วนบน</li><li><b>WBC ใน wet mount</b> มีค่ามากเมื่อไม่พบ ถ้าปากมดลูกปกติและไม่มี WBC เลย PID เป็นไปได้น้อย</li><li><b>ESR และ CRP</b> เป็นคนละข้อ สูงตามความรุนแรงแต่ไม่จำเพาะ</li><li><b>NAAT ลบไม่ตัด PID</b> เพราะเชื้ออาจเป็น anaerobe หรืออยู่เฉพาะท่อนำไข่</li></ul>",
+       "points": [
+        {
+         "label": "เกณฑ์ CDC นอกจากการกดเจ็บ (5 ข้อ)",
+         "any": [
+          "ไข้ทางปาก &gt; 38.3 °C",
+          "Mucopurulent discharge / cervical friability",
+          "WBC จำนวนมากใน saline microscopy",
+          "ESR สูง",
+          "CRP สูง",
+          "พบ N. gonorrhoeae / C. trachomatis",
+          "Specific: endometrial biopsy พบ endometritis",
+          "Specific: TVUS / MRI พบท่อหนามีน้ำ หรือ TOA",
+          "Specific: laparoscopy"
+         ],
+         "need": 5
+        }
+       ],
+       "kw": [
+        [
+         [
+          "fever|temperature|38|ไข้"
+         ],
+         [
+          "discharge|mucopus|purulent|friab|หนอง|ตกขาวผิดปกติ"
+         ],
+         [
+          "\\bwbc|white\\s*(blood\\s*)?cell|leu[ck]ocyte|เม็ดเลือดขาว"
+         ],
+         [
+          "\\besr\\b|sedimentation"
+         ],
+         [
+          "\\bcrp\\b|c-?\\s*reactive"
+         ],
+         [
+          "gonorrh|chlamydia|trachomatis|\\bnaat\\b|หนองใน"
+         ],
+         [
+          "biopsy|endometritis|ชิ้นเนื้อ"
+         ],
+         [
+          "ultrasound|\\btvu?s\\b|\\bmri\\b|tubo-?\\s*ovarian|\\btoa\\b|อัลตราซาวด์"
+         ],
+         [
+          "laparoscop|ส่องกล้อง"
+         ]
+        ]
+       ],
+       "tags": [
+        "gyn"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "set": "MDCU75",
+   "ro": "RoD",
+   "file": "M75DQ",
+   "orig": "Recall 4",
+   "page": 2,
+   "title": "A raised tumor marker on a health check-up",
+   "stem": "A 34-year-old woman, nulligravida, has a serum CA-125 of 78 U/mL (reference below 35 U/mL) on a health check-up package. She has no family history of cancer. Pelvic ultrasonography has not yet been done.",
+   "gray": "RECALL - บอกมา 5 อย่าง · 4. False positive CA125",
+   "notes": "<b>โจทย์ที่พิมพ์ในไฟล์ (หน้า 2):</b> RECALL - บอกมา 5 อย่าง · 4. False positive CA125<br><b>คีย์/บันทึกในไฟล์:</b> ไม่มี (พิมพ์แต่หัวข้อ เว้นบรรทัดว่างไว้)<br><b>ลายมือ/สไลด์ที่แปะ:</b> ไม่มี<br><b>ที่ปรับในเว็บ:</b> เพิ่มเคสหญิงวัยมีระดูที่ผลตรวจสุขภาพผิดปกติ ค่า 78 U/mL เป็นเลขที่เว็บเติมเอง และแปลคำถามเป็นอังกฤษ",
+   "interp": "หญิงอายุ 34 ปีมีค่า CA-125 สูงเล็กน้อยจากการตรวจสุขภาพ ถาม<b>สาเหตุที่ทำให้ผลบวกลวง</b> คือสูงโดยไม่มีมะเร็ง ให้ตอบ 5 อย่าง ครอบคลุมทั้ง<b>โรคนรีเวช ภาวะปกติของร่างกาย และโรคนอกอุ้งเชิงกราน</b>",
+   "trap": "คำว่า false positive ต้องการภาวะที่<b>ไม่ใช่มะเร็ง</b>เท่านั้น การเขียนมะเร็งชนิดอื่นจึงไม่ได้คะแนน อีกจุดที่พลาดคือลืม<b>ภาวะปกติ</b> คือมีระดูกับตั้งครรภ์ ทั้งที่หาเจอง่ายที่สุดด้วยการถามและตรวจ UPT และคำว่า \"ovarian cyst\" ต้องเติม <b>benign</b> ให้ชัด",
+   "summary": [
+    "แกน 5 ข้อ: <b>endometriosis · PID/TOA · myoma · benign ovarian cyst · ตั้งครรภ์หรือมีระดู</b>",
+    "สำรองนอกนรีเวช: <b>ตับแข็งมีท้องมาน ตับอ่อนอักเสบ วัณโรคเยื่อบุช่องท้อง หัวใจล้มเหลว ไตวาย</b> ทุกโรคที่มีน้ำในช่องท้องหรือช่องปอดทำให้ค่าสูงหลายร้อยได้",
+    "ค่าตัดทั่วไป <b>35 U/mL</b> ค่าสูงหลักสิบในวัยมีระดูไม่จำเพาะ แต่ค่าสูงเล็กน้อยหลังหมดระดูร่วมกับก้อนต้องระวัง",
+    "ค่าปกติ<b>ไม่ตัดมะเร็งรังไข่</b> เพราะระยะแรกราวครึ่งหนึ่งไม่สูง และชนิด mucinous มักไม่สูง มีก้อนน่าสงสัยจึงต้องเชื่อภาพมากกว่าเลข",
+    "ขั้นถัดไป: ซักระดูและอาการ → UPT → <b>TVS ดูลักษณะก้อน</b> → ตรวจเลือดซ้ำหลังพ้นช่วงมีระดู ค่าจากโรค benign มักขึ้นลงตามอาการ ค่าที่ไต่ขึ้นเรื่อย ๆ น่ากังวลกว่า",
+    "ลักษณะที่ต้องส่งต่อ: <b>ก้อนมีส่วนตัน papilla ผนังกั้นหนา ascites</b> หรือ RMI &gt; 200",
+    "บอกผู้ป่วยว่า<b>ไม่แนะนำเจาะ CA-125 คัดกรอง</b>ในคนไม่มีอาการและความเสี่ยงทั่วไป เพราะนำไปสู่การผ่าตัดที่ไม่จำเป็น"
+   ],
+   "opinion": "ไฟล์ไม่มีเฉลย <b>ความมั่นใจสูง</b> รายการนี้ตรงกับคีย์ของปีอื่นที่ถามเรื่องเดียวกัน (pregnancy, TOA, endometriosis, benign ovarian cyst, myoma) ตอนสอบเขียน<b>ห้าข้อทางนรีเวชก่อน</b> แล้วเติมตับแข็งมีท้องมานเป็นข้อสำรอง แสดงว่ารู้ที่มาของโปรตีน",
+   "mnemonic": "<b>\"มด–ปีก–ช่องท้อง–อก\"</b> ไล่จากล่างขึ้นบน: ระดู/ท้อง/myoma · PID/cyst · endometriosis/ตับแข็ง · หัวใจล้มเหลว",
+   "variants": [
+    "หญิง 31 ปี ปวดระดูมากขึ้น CA-125 120 ก้อนรังไข่ ground-glass → <b>endometrioma</b> ไม่ใช่มะเร็งเป็นอันดับแรก",
+    "หญิง 67 ปี CA-125 90 ก้อนมีส่วนตัน 7 cm และ ascites → <b>ส่งต่อมะเร็งนรีเวช</b> เพราะหมดระดูแล้วผลลวงน้อย",
+    "หญิง 45 ปี ท้องโต ไข้ต่ำ 2 เดือน CA-125 600 น้ำในช่องท้อง lymphocyte เด่น → <b>peritoneal tuberculosis</b> ต้องแยกจากมะเร็งด้วยชิ้นเนื้อ",
+    "หญิงมะเร็งรังไข่ รักษาครบ CA-125 จาก 12 ขึ้นเป็น 85 → <b>สงสัยกลับเป็นซ้ำ</b> ตรวจร่างกายและทำภาพเพิ่ม"
+   ],
+   "sa": true,
+   "tags": [
+    "gyn",
+    "onco"
+   ],
+   "sec": "Recall",
+   "parts": [
+    {
+     "subs": [
+      {
+       "gray": "4. False positive CA125",
+       "q": "List five non-malignant conditions that can cause a false-positive serum CA-125 in this patient.",
+       "marks": 10,
+       "ctx": "หญิง 34 ปี ไม่เคยตั้งครรภ์ <b>CA-125 78 U/mL</b> จากการตรวจสุขภาพ ไม่มีประวัติมะเร็งในครอบครัว ยังไม่ได้ทำ ultrasound",
+       "qx": "เขียน<b>ภาวะที่ไม่ใช่มะเร็ง 5 อย่าง</b> ข้อละ 2 คะแนน",
+       "rubric": "<b>ได้</b>: ถูก 5 อย่างและเป็นโรค benign หรือสรีรวิทยาทั้งหมด · <b>บางส่วน</b>: ถูก 3–4 อย่าง · <b>ไม่ได้</b>: ถูก ≤ 2 อย่าง หรือตอบเป็นมะเร็ง",
+       "key": "ไม่มีเฉลยในไฟล์ (เฉลยโดย Claude)",
+       "ans": "<b>เลือก 5 ข้อ ข้อละ 2 คะแนน</b> ต้องเป็นภาวะที่ไม่ใช่มะเร็ง<br>1) <b>Endometriosis หรือ adenomyosis</b><br>2) <b>Pelvic inflammatory disease หรือ tubo-ovarian abscess</b><br>3) <b>Uterine leiomyoma (myoma uteri)</b><br>4) <b>Benign ovarian cyst</b> เช่น functional cyst<br>5) <b>Pregnancy</b> โดยเฉพาะไตรมาสแรก หรือ <b>menstruation</b><br><i>นอกนรีเวช ใช้แทนได้:</i> cirrhosis with ascites · hepatitis · pancreatitis · peritoneal tuberculosis · heart failure · pleural หรือ pericardial effusion · renal failure",
+       "exp": "<p>CA-125 (MUC16) สร้างจากเยื่อที่มาจาก <b>coelomic epithelium</b> ทุกแห่ง ไม่ใช่เฉพาะรังไข่ เยื่อใดอักเสบ ถูกยืด หรือลอกหลุด ค่าก็ขึ้น</p><table><tr><th>เยื่อที่ถูกรบกวน </th><th>ภาวะ </th></tr><tr><td><b>เยื่อบุมดลูก</b> </td><td>menstruation, adenomyosis, ตั้งครรภ์ไตรมาสแรก (decidua) </td></tr><tr><td><b>ท่อนำไข่และรังไข่</b> </td><td>PID, TOA, benign ovarian cyst </td></tr><tr><td><b>เยื่อบุช่องท้อง</b> </td><td>endometriosis, cirrhosis with ascites, tuberculosis, pancreatitis </td></tr><tr><td><b>เยื่อหุ้มปอดและหัวใจ</b> </td><td>heart failure, pleural หรือ pericardial effusion </td></tr></table><ul><li>ค่าตัด <b>35 U/mL</b> เชื่อถือได้มากกว่าในหญิงหลังหมดระดู เพราะเหตุลวงส่วนใหญ่อยู่ในวัยมีระดู</li><li>มะเร็งรังไข่ระยะแรกราว<b>ครึ่งหนึ่งค่ายังปกติ</b> จึงใช้คัดกรองคนทั่วไปไม่ได้ทั้งสองทาง</li><li><b>ประโยชน์จริง:</b> ติดตาม epithelial ovarian cancer หลังรักษา และช่วยประเมินก้อนในหญิงหมดระดู (ACOG PB 174 ปี 2016)</li></ul>",
+       "points": [
+        {
+         "label": "ภาวะที่ไม่ใช่มะเร็งซึ่งทำให้ CA-125 สูง (5 อย่าง)",
+         "any": [
+          "Endometriosis / adenomyosis",
+          "PID / TOA / salpingitis",
+          "Myoma uteri",
+          "Benign ovarian cyst / tumor",
+          "Pregnancy",
+          "Menstruation",
+          "Cirrhosis / ascites / hepatitis",
+          "Pancreatitis",
+          "Tuberculosis / peritonitis",
+          "Heart failure / pleural-pericardial effusion",
+          "Renal failure"
+         ],
+         "need": 5
+        }
+       ],
+       "kw": [
+        [
+         [
+          "endometriosis|adenomyosis|เยื่อบุมดลูกเจริญผิดที่|chocolate|ช็อกโกแลต"
+         ],
+         [
+          "\\bpid\\b|pelvic inflammatory|\\btoa\\b|tubo-?\\s*ovarian|salping|อุ้งเชิงกรานอักเสบ"
+         ],
+         [
+          "myoma|fibroid|เนื้องอกมดลูก"
+         ],
+         [
+          "ovarian (cyst|tumou?r)|benign ovar|ถุงน้ำรังไข่|เนื้องอกรังไข่"
+         ],
+         [
+          "pregnan|ตั้งครรภ์"
+         ],
+         [
+          "menstruat|menses|ประจำเดือน|มีระดู"
+         ],
+         [
+          "cirrhosis|ascites|hepatitis|ตับแข็ง|ตับอักเสบ|ท้องมาน"
+         ],
+         [
+          "pancreatitis|ตับอ่อนอักเสบ"
+         ],
+         [
+          "tubercul|\\btb\\b|peritonitis|วัณโรค"
+         ],
+         [
+          "heart failure|\\bchf\\b|pericardi|pleural|หัวใจ"
+         ],
+         [
+          "renal failure|kidney|\\bckd\\b|ไตวาย"
+         ]
+        ]
+       ],
+       "tags": [
+        "gyn",
+        "onco"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "set": "MDCU75",
+   "ro": "RoD",
+   "file": "M75DQ",
+   "orig": "Recall 5",
+   "page": 2,
+   "title": "Weekly fetal testing at 34 weeks",
+   "stem": "A 33-year-old woman, G2P1 at 34 weeks of gestation, has gestational diabetes treated with insulin. She attends for weekly antenatal fetal testing and has just had 20 minutes of fetal heart rate recording. She has no contractions and feels normal fetal movement.",
+   "gray": "RECALL - บอกมา 5 อย่าง · 5. Reactive NST",
+   "notes": "<b>โจทย์ที่พิมพ์ในไฟล์ (หน้า 2):</b> RECALL - บอกมา 5 อย่าง · 5. Reactive NST<br><b>คีย์/บันทึกในไฟล์:</b> ไม่มี (พิมพ์แต่หัวข้อ เว้นบรรทัดว่างไว้)<br><b>ลายมือ/สไลด์ที่แปะ:</b> ไม่มี<br><b>ที่ปรับในเว็บ:</b> ไฟล์จดแค่ชื่อ reactive NST เว็บตีความเป็นการถามเกณฑ์ให้ครบ 5 องค์ประกอบ เพิ่มเคสครรภ์เสี่ยงที่ต้องอ่าน NST จริง",
+   "interp": "ครรภ์ 34 สัปดาห์ที่เป็น GDM มาตรวจ NST ตามนัด ถามว่ากราฟต้องมีอะไรจึงเรียก <b>reactive</b> คะแนนหลักอยู่ที่ <b>จำนวน ขนาด และระยะเวลาของ acceleration</b> โดยต้องเลือกเกณฑ์ให้ตรงอายุครรภ์",
+   "trap": "กราฟมี acceleration สูง 12 bpm นาน 12 วินาที สองครั้ง ดูเหมือนผ่าน แต่ที่ 34 สัปดาห์<b>ยังไม่ถึง 15 × 15</b> ให้บันทึกต่อ อีกจุดคือเขียน variability 5–25 ตามโน้ตเก่า ค่ามาตรฐานของ moderate คือ <b>6–25 bpm</b> และอย่าลืมเขียนหน่วยทั้ง bpm กับวินาที",
+   "summary": [
+    "แกน: <b>acceleration ≥ 2 ครั้งใน 20 นาที</b> ขนาดตามอายุครรภ์ ไม่ต้องตรงกับเวลาที่แม่รู้สึกว่าลูกดิ้น",
+    "ขนาด: ≥ 32 สัปดาห์ <b>15 bpm × 15 วินาที</b> · ก่อน 32 สัปดาห์ <b>10 bpm × 10 วินาที</b>",
+    "ประกอบ: <b>baseline 110–160 · variability 6–25 bpm</b> ไม่มี deceleration ซ้ำ ถ้าเห็น variable deceleration บ่อยให้วัดน้ำคร่ำแม้ acceleration ครบ",
+    "ท่าตรวจ: <b>นอนตะแคงหรือกึ่งนั่ง ไม่หงายราบ</b> เพื่อไม่ให้มดลูกกดหลอดเลือดดำใหญ่ แล้วเช็กว่าเสียงที่ได้ไม่ใช่ชีพจรแม่",
+    "ยังไม่ครบ: ดูต่อถึง <b>40 นาที</b> หรือกระตุ้นด้วยเสียง เหตุอื่นที่ทำให้กราฟเรียบคือยากดประสาทและครรภ์อ่อน",
+    "Nonreactive: ทำ <b>BPP หรือ contraction stress test</b> แล้วตัดสินตามคะแนนและอายุครรภ์ ไม่ผ่าคลอดจาก NST ผลเดียว",
+    "Reactive: นัดซ้ำ<b>สัปดาห์ละ 1–2 ครั้ง</b> ผลดีไม่กันเหตุเฉียบพลัน เช่น รกลอก จึงให้กลับมาทันทีเมื่อลูกดิ้นน้อยหรือเลือดออก"
+   ],
+   "opinion": "ไฟล์ไม่มีเฉลย <b>เกณฑ์ acceleration มั่นใจสูง</b> ตรงกันทั้ง RTCOG และ ACOG ส่วนที่มั่นใจปานกลางคือการแบ่งเป็น 5 อย่าง เพราะบางตำรานับเฉพาะ acceleration ตอนสอบเขียน <b>acceleration เป็นบรรทัดแรก</b> แล้วตามด้วย baseline, variability และเวลา 40 นาที",
+   "mnemonic": "<b>\"2 ใน 20 · สูง 15 นาน 15 · รอได้ถึง 40\"</b> ก่อน 32 สัปดาห์เปลี่ยน 15 เป็น 10",
+   "variants": [
+    "G1 30 สัปดาห์ CHT มี acceleration 11 bpm นาน 11 วินาที 3 ครั้งใน 20 นาที → <b>reactive ตามเกณฑ์ 10 × 10</b>",
+    "G2 35 สัปดาห์ ครบ 20 นาทีมี acceleration ครั้งเดียว → <b>บันทึกต่ออีก 20 นาที</b> ยังไม่เรียก nonreactive",
+    "G1 37 สัปดาห์ ลูกดิ้นน้อย ครบ 40 นาทีไม่มี acceleration → <b>ทำ BPP ต่อในวันเดียวกัน</b>",
+    "G3 36 สัปดาห์ NST reactive แต่มี variable deceleration ซ้ำ ๆ → <b>วัดน้ำคร่ำ</b> หา oligohydramnios และ cord compression"
+   ],
+   "sa": true,
+   "tags": [
+    "ante"
+   ],
+   "sec": "Recall",
+   "parts": [
+    {
+     "subs": [
+      {
+       "gray": "5. Reactive NST",
+       "q": "State the criteria that this recording must meet to be reported as a reactive nonstress test.",
+       "marks": 10,
+       "ctx": "G2P1 <b>34 สัปดาห์</b> GDM ใช้ insulin มาตรวจสุขภาพทารกตามนัด บันทึก FHR ไปแล้ว 20 นาที ลูกดิ้นปกติ ไม่เจ็บครรภ์",
+       "qx": "เขียน<b>เกณฑ์ของ reactive NST 5 องค์ประกอบ พร้อมตัวเลข</b> ข้อละ 2 คะแนน",
+       "rubric": "<b>ได้</b>: acceleration ≥ 2 ครั้งใน 20 นาที + ขนาดและเวลาตามอายุครรภ์ + baseline และ variability · <b>บางส่วน</b>: บอกจำนวน acceleration ได้แต่ไม่มีขนาดหรือเวลา หรือไม่บอก baseline/variability · <b>ไม่ได้</b>: ไม่พูดถึง acceleration หรือตอบเกณฑ์ contraction stress test",
+       "key": "ไม่มีเฉลยในไฟล์ (เฉลยโดย Claude)",
+       "ans": "<b>Reactive NST</b> = ผลปกติ ทารกน่าจะได้ออกซิเจนพอในขณะตรวจ เขียน 5 ข้อ ข้อละ 2 คะแนน<br>1) มี <b>acceleration ≥ 2 ครั้ง ภายใน 20 นาที</b><br>2) ที่อายุครรภ์ ≥ 32 สัปดาห์ แต่ละครั้ง<b>สูงกว่า baseline ≥ 15 bpm นาน ≥ 15 วินาที</b> (ก่อน 32 สัปดาห์ใช้ ≥ 10 bpm นาน ≥ 10 วินาที)<br>3) <b>Baseline FHR 110–160 bpm</b><br>4) <b>Moderate variability 6–25 bpm</b><br>5) <b>ไม่มี deceleration ซ้ำ ๆ</b> และถ้ายังไม่ครบใน 20 นาที ให้<b>บันทึกต่อจนครบ 40 นาที</b>ก่อนเรียก nonreactive<br>ที่ 34 สัปดาห์จึงใช้เกณฑ์ <b>15 × 15</b>",
+       "exp": "<p>หัวใจของข้อนี้คือ <b>acceleration</b> ส่วน baseline กับ variability เป็นข้อประกอบที่ทำให้คำตอบสมบูรณ์</p><table><tr><th>องค์ประกอบ </th><th>เกณฑ์ </th><th>บอกอะไร </th></tr><tr><td><b>จำนวน</b> </td><td>≥ 2 ครั้งใน 20 นาที </td><td>ตอบสนองซ้ำได้ ไม่ใช่บังเอิญ </td></tr><tr><td><b>ขนาด ≥ 32 สัปดาห์</b> </td><td>≥ 15 bpm × ≥ 15 วินาที </td><td>ระบบประสาทอัตโนมัติสมบูรณ์ </td></tr><tr><td><b>ขนาด &lt; 32 สัปดาห์</b> </td><td>≥ 10 bpm × ≥ 10 วินาที </td><td>ระบบประสาทยังเจริญไม่เต็มที่ </td></tr><tr><td><b>Baseline</b> </td><td>110–160 bpm </td><td>ไม่มี bradycardia หรือ tachycardia </td></tr><tr><td><b>Variability</b> </td><td>6–25 bpm </td><td>ก้านสมองทำงาน </td></tr></table><ul><li>acceleration <b>ไม่ต้องตรงกับลูกดิ้น</b> นับจากกราฟอย่างเดียวได้</li><li>ทารกหลับเป็นรอบ 20–40 นาที จึงต้อง<b>ดูต่อถึง 40 นาที</b> หรือกระตุ้นด้วย vibroacoustic stimulation</li><li><b>Nonreactive</b> ส่งต่อ BPP หรือ contraction stress test ไม่ใช่คลอดทันที เพราะผลบวกลวงพบบ่อย</li><li>อ้างอิง RTCOG OB 64-026 (2564) และ ACOG PB 229 (2021)</li></ul>",
+       "points": [
+        "Acceleration ≥ 2 ครั้งใน 20 นาที",
+        "≥ 32 สัปดาห์: ≥ 15 bpm นาน ≥ 15 วินาที",
+        "Baseline FHR 110–160 bpm",
+        "Moderate variability 6–25 bpm",
+        "ไม่มี deceleration ซ้ำ ๆ หรือดูต่อถึง 40 นาทีก่อนเรียก nonreactive"
+       ],
+       "kw": [
+        [
+         "accelerat.{0,60}(2|two|สอง)|(2|two|สอง).{0,40}accelerat"
+        ],
+        [
+         "15.{0,25}15"
+        ],
+        [
+         "110.{0,6}160"
+        ],
+        [
+         "variab|[56].{0,3}25"
+        ],
+        [
+         "40\\s*(min|นาที)|20.{0,6}40|decelerat"
+        ]
+       ],
+       "flag": "⚠ ไฟล์จดแค่ \"Reactive NST\" เว็บแบ่งเป็น 5 องค์ประกอบเองให้เข้ากับหัวข้อ \"บอกมา 5 อย่าง\"",
+       "crit": [
+        0
+       ],
+       "tags": [
+        "ante"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "set": "MDCU75",
+   "ro": "RoD",
+   "file": "M75DQ",
+   "orig": "Recall 6",
+   "page": 2,
+   "title": "Fluid in several fetal compartments at 24 weeks",
+   "stem": "A 27-year-old woman, G2P0-0-1-0 at 24 weeks of gestation, has an anatomy scan showing fetal ascites, bilateral pleural effusions, and generalized skin edema. She and her husband have had no blood group or thalassemia testing.",
+   "gray": "RECALL - บอกมา 5 อย่าง · 6. สาเหตุ Hydrop fetalis",
+   "notes": "<b>โจทย์ที่พิมพ์ในไฟล์ (หน้า 2):</b> RECALL - บอกมา 5 อย่าง · 6. สาเหตุ Hydrop fetalis<br><b>คีย์/บันทึกในไฟล์:</b> ไม่มี (พิมพ์แต่หัวข้อ เว้นบรรทัดว่างไว้)<br><b>ลายมือ/สไลด์ที่แปะ:</b> ไม่มี<br><b>ที่ปรับในเว็บ:</b> เพิ่มเคสที่อัลตราซาวด์พบน้ำคั่งหลายแห่ง และแก้ตัวสะกด Hydrop เป็น hydrops ในคำถาม",
+   "interp": "ทารก 24 สัปดาห์มีน้ำคั่งสามแห่ง เข้านิยาม hydrops แล้ว ถาม<b>สาเหตุ 5 ข้อ</b> ควรเขียนเป็น<b>กลุ่มกลไกแล้วยกตัวอย่างหนึ่งโรค</b> ให้มีทั้งชนิด immune และ non-immune",
+   "trap": "เขียน trisomy 21, 18, 13 และ 45,X ครบสี่ตัวได้แค่<b>ข้อเดียว</b> เพราะเป็นกลุ่มโครโมโซมเหมือนกัน เชื้อใน TORCH ก็เช่นกัน และคำว่า \"thalassemia\" เฉย ๆ กว้างเกินไป ต้องระบุ <b>homozygous α-thalassemia 1 หรือ Hb Bart's</b>",
+   "summary": [
+    "แกน 5 กลุ่ม: <b>Rh · Hb Bart's · หัวใจ · โครโมโซม · ติดเชื้อ</b> สำรองคือ TTTS ก้อนในทรวงอก และ chorioangioma",
+    "นิยาม: <b>น้ำคั่ง ≥ 2 แห่ง</b> จากช่องท้อง เยื่อหุ้มปอด เยื่อหุ้มหัวใจ และผิวหนัง มักมีรกหนาและน้ำคร่ำมากร่วม พบแห่งเดียวให้เรียกตามตำแหน่ง เช่น isolated ascites",
+    "ขั้นแรกแยกว่า<b>ซีดหรือไม่ซีดด้วย MCA-PSV</b> (≥ 1.5 MoM) เพราะกลุ่มซีดบางโรคให้เลือดในครรภ์แล้วรอดได้",
+    "เลือดแม่: <b>หมู่เลือด Rh, indirect Coombs, MCV/Hb typing</b> ทั้งคู่, syphilis, parvovirus B19, CMV",
+    "ตรวจทารก: ultrasound ละเอียด, <b>fetal echocardiography</b> ดูจังหวะและโครงสร้างหัวใจ, amniocentesis หรือ cordocentesis ดูโครโมโซม เชื้อ และ hematocrit",
+    "ดูแลแม่ด้วย: วัดความดันและน้ำหนักทุกนัด หา <b>mirror syndrome</b> ซึ่งดีขึ้นเมื่อแก้สาเหตุในทารกหรือคลอด และเตรียมรับตกเลือดหลังคลอดเพราะรกใหญ่",
+    "ป้องกันครรภ์หน้า: <b>คัดกรองธาลัสซีเมียคู่สมรส</b>ตั้งแต่ฝากครรภ์ (Hb Bart's เสี่ยงซ้ำ 25%) และให้ anti-D ในแม่ Rh ลบ"
+   ],
+   "opinion": "ไฟล์ไม่มีเฉลย <b>ความมั่นใจสูง</b> ห้ากลุ่มนี้ตรงกับข้อสอบปีอื่นและตำรามาตรฐาน ต่างกันแค่ลำดับ ตำราตะวันตกขึ้นต้นด้วยโรคหัวใจ แต่ในไทยควรเขียน <b>Hb Bart's คู่กับ Rh ก่อน</b> แล้วต่อด้วยหัวใจ โครโมโซม และติดเชื้อ ครบห้ากลุ่มพอดี",
+   "mnemonic": "<b>\"แม่–ธาลัส–ใจ–โครโม–เชื้อ\"</b> = anti-D · Hb Bart's · cardiac · 45,X/trisomy · parvovirus B19",
+   "variants": [
+    "แม่ Rh ลบ เคยแท้งไม่ได้ anti-D ทารกบวมน้ำ indirect Coombs 1:128 → <b>Rh alloimmunization</b> ตรวจ MCA-PSV",
+    "ทารก 18 สัปดาห์ cystic hygroma ที่คอและบวมทั้งตัว → <b>45,X</b> ส่งตรวจโครโมโซม",
+    "แม่ MCV 65 สามี MCV 66 ทารกหัวใจโต รกหนา → <b>ตรวจ DNA หา α-thalassemia 1 ทั้งคู่</b> และเจาะตรวจทารก",
+    "ทารก 27 สัปดาห์บวมน้ำ หัวใจเต้น 245 ครั้ง/นาที สม่ำเสมอ → <b>SVT</b> ให้ยาต้านหัวใจเต้นผิดจังหวะผ่านแม่"
+   ],
+   "sa": true,
+   "tags": [
+    "comp"
+   ],
+   "sec": "Recall",
+   "parts": [
+    {
+     "subs": [
+      {
+       "gray": "6. สาเหตุ Hydrop fetalis",
+       "q": "List five causes of hydrops fetalis that should be investigated in this pregnancy.",
+       "marks": 10,
+       "ctx": "ครรภ์ 24 สัปดาห์ อัลตราซาวด์พบ<b>น้ำในท้อง เยื่อหุ้มปอด และผิวหนังบวม</b> เคยแท้ง 1 ครั้ง ทั้งคู่ยังไม่เคยตรวจหมู่เลือดหรือธาลัสซีเมีย",
+       "qx": "เขียน<b>สาเหตุ 5 ข้อจากคนละกลุ่ม</b> ข้อละ 2 คะแนน",
+       "rubric": "<b>ได้</b>: ถูก 5 สาเหตุจากคนละกลุ่ม · <b>บางส่วน</b>: ถูก 3–4 สาเหตุ หรือไล่ชื่อเชื้อหลายตัวแทนคนละกลุ่ม · <b>ไม่ได้</b>: ถูก ≤ 2 สาเหตุ หรือตอบเป็นสิ่งที่เห็นในอัลตราซาวด์",
+       "key": "ไม่มีเฉลยในไฟล์ (เฉลยโดย Claude)",
+       "ans": "<b>เลือก 5 ข้อจากคนละกลุ่ม ข้อละ 2 คะแนน</b><br>1) <b>Immune</b> — Rh(D) alloimmunization หรือ anti-Kell<br>2) <b>Fetal anemia จาก Hb Bart's</b> (homozygous α-thalassemia 1) หรือ fetomaternal hemorrhage<br>3) <b>Cardiac</b> — SVT, complete heart block, structural heart defect<br>4) <b>Chromosomal</b> — Turner syndrome (45,X), trisomy 21, 18, 13<br>5) <b>Infection</b> — parvovirus B19, CMV, syphilis, toxoplasmosis<br><i>ใช้แทนได้:</i> TTTS ในแฝดรกเดียว · thoracic mass เช่น CPAM หรือ diaphragmatic hernia · placental chorioangioma · metabolic หรือ storage disease · idiopathic",
+       "exp": "<p>Hydrops คือ<b>น้ำคั่งผิดปกติในทารกตั้งแต่ 2 แห่งขึ้นไป</b> เป็นปลายทางร่วมของหลายโรค</p><table><tr><th>กลไก </th><th>โรค </th><th>ตรวจหา </th></tr><tr><td><b>ซีดจนหัวใจวาย</b> </td><td>Rh, Hb Bart's, parvovirus B19, fetomaternal hemorrhage </td><td>MCA-PSV, indirect Coombs, MCV/Hb typing, Kleihauer-Betke </td></tr><tr><td><b>หัวใจผิดปกติเอง</b> </td><td>SVT, heart block, หัวใจพิการ </td><td>fetal echocardiography, anti-Ro/SSA </td></tr><tr><td><b>น้ำเหลืองหรือเลือดดำไหลกลับไม่ได้</b> </td><td>45,X, CPAM, diaphragmatic hernia </td><td>ultrasound ละเอียด, chromosome </td></tr><tr><td><b>ปริมาตรเกิน</b> </td><td>TTTS, chorioangioma </td><td>ดูรกและจำนวนทารก </td></tr></table><ul><li><b>Hb Bart's</b> ไม่มี α-globin เหลือแต่ γ4 ซึ่งจับออกซิเจนแน่นไม่ปล่อยให้เนื้อเยื่อ เป็นเหตุสำคัญในไทย</li><li><b>Non-immune</b> เป็นราว 90% ของทั้งหมด ตั้งแต่มีการให้ anti-D immunoglobulin</li><li><b>MCA-PSV ≥ 1.5 MoM</b> แปลว่าทารกซีดปานกลางถึงรุนแรง เป็นกลุ่มที่ intrauterine transfusion ช่วยได้ในหลายโรค</li></ul>",
+       "points": [
+        {
+         "label": "สาเหตุ hydrops fetalis (5 อย่าง)",
+         "any": [
+          "Immune: Rh / red cell alloimmunization",
+          "Hb Bart's / fetal anemia / fetomaternal hemorrhage",
+          "Cardiac: arrhythmia / structural defect",
+          "Chromosomal: 45,X / trisomy",
+          "Infection: parvovirus B19 / CMV / syphilis",
+          "TTTS / twin",
+          "Thoracic mass: CPAM / diaphragmatic hernia",
+          "Placental: chorioangioma",
+          "Metabolic / storage disease / idiopathic"
+         ],
+         "need": 5
+        }
+       ],
+       "kw": [
+        [
+         [
+          "\\brh\\b|rhesus|isoimmun|alloimmun|(^|[^-n])\\bimmune|incompat"
+         ],
+         [
+          "thal|bart|ana?emia|fetomaternal|g6pd|ธาลัสซีเมีย|ซีด"
+         ],
+         [
+          "arrhythmi|\\bsvt\\b|heart|cardiac|cardio|หัวใจ"
+         ],
+         [
+          "chromosom|turner|trisomy|down|aneuploid|45,?\\s*x|โครโมโซม"
+         ],
+         [
+          "infect|parvo|\\bcmv\\b|cytomegalo|syphilis|toxo|torch|ติดเชื้อ|ซิฟิลิส"
+         ],
+         [
+          "ttts|twin|\\btrap\\b|แฝด"
+         ],
+         [
+          "thorac|ccam|cpam|diaphragm|\\blung|ทรวงอก|กะบังลม"
+         ],
+         [
+          "placent|chorioangioma|umbilical"
+         ],
+         [
+          "metabol|storage|gaucher|idiopath|lymphatic|ไม่ทราบสาเหตุ"
+         ]
+        ]
+       ],
+       "tags": [
+        "comp"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "set": "MDCU75",
+   "ro": "RoD",
+   "file": "M75DQ",
+   "orig": "Recall 7",
+   "page": 2,
+   "title": "Malodorous discharge without itching",
+   "stem": "A 31-year-old woman has had malodorous vaginal discharge for 10 days. She has no itching, pelvic pain, or fever, and she is not pregnant. Bacterial vaginosis is suspected. pH paper, saline, 10% KOH, and a microscope are available in the clinic.",
+   "gray": "RECALL - บอกมา 5 อย่าง · 7. Amsel BV",
+   "notes": "<b>โจทย์ที่พิมพ์ในไฟล์ (หน้า 2):</b> RECALL - บอกมา 5 อย่าง · 7. Amsel BV<br><b>คีย์/บันทึกในไฟล์:</b> ไม่มี (พิมพ์แต่หัวข้อ เว้นบรรทัดว่างไว้)<br><b>ลายมือ/สไลด์ที่แปะ:</b> ไม่มี<br><b>ที่ปรับในเว็บ:</b> ไฟล์จดแค่ Amsel BV เว็บเติมเคสและอุปกรณ์ที่ห้องตรวจ นับเป็น 5 อย่างคือเกณฑ์ 4 ข้อกับจำนวนที่ต้องพบ",
+   "interp": "หญิงตกขาวมีกลิ่นแต่ไม่คัน สงสัย bacterial vaginosis ถาม <b>Amsel criteria</b> ซึ่งมี 4 ข้อ ให้เขียน<b>ค่าตัดของแต่ละข้อ</b> และปิดด้วยจำนวนที่ต้องพบ คือ <b>≥ 3 ใน 4</b>",
+   "trap": "<b>เลข 4.5 กับ 20%</b> คือสิ่งที่หายไปบ่อย เขียนแค่ \"pH สูง มี clue cells\" ได้ไม่เต็ม อีกจุดคือสลับน้ำยา clue cells ต้องส่องใน <b>normal saline</b> เพราะ KOH สลายเซลล์เยื่อบุ ส่วน KOH ใช้ดมกลิ่นและหาเชื้อรา และแถบ pH ต้องแตะผนังช่องคลอด ไม่ใช่มูกปากมดลูกซึ่งเป็นด่าง",
+   "summary": [
+    "แกน: <b>discharge · pH &gt; 4.5 · whiff · clue cells &gt; 20%</b> พบ ≥ 3 ใน 4 โดย clue cells เป็นข้อที่จำเพาะที่สุด",
+    "ใส่ speculum ด้วยน้ำอุ่นแทนเจล แล้วเก็บตัวอย่างจาก<b>ผนังช่องคลอดด้านข้าง</b> เลี่ยงมูกปากมดลูก เลือด และน้ำอสุจิซึ่งทำให้ pH สูงลวง",
+    "แยกด้วย pH ก่อน: <b>≤ 4.5 คิดถึงเชื้อรา · &gt; 4.5 คิดถึง BV หรือ trichomonas</b>",
+    "รักษาเมื่อมีอาการ: <b>metronidazole 400–500 mg กินวันละ 2 ครั้ง 7 วัน</b> ใช้ได้ในหญิงตั้งครรภ์ ไม่มีอาการไม่ต้องรักษา",
+    "คู่นอนชาย: <b>ไม่รักษาเป็นประจำ</b> (RTCOG 2565) ส่วน ACOG 2025 ให้พิจารณารักษาคู่ในรายเป็นซ้ำ",
+    "ผลเสียถ้าปล่อยไว้: เสี่ยง<b>ติดเชื้อหลังทำหัตถการในมดลูก PID</b> และติดโรคทางเพศสัมพันธ์ง่ายขึ้น ในครรภ์สัมพันธ์กับคลอดก่อนกำหนด จึงควรรักษาก่อนขูดมดลูกหรือผ่าตัดทางช่องคลอด",
+    "ลดการเป็นซ้ำ: <b>ไม่สวนล้างช่องคลอด</b> เพราะยิ่งล้าง lactobacilli ยิ่งหาย และกินยาให้ครบแม้กลิ่นหายแล้ว"
+   ],
+   "opinion": "ไฟล์ไม่มีเฉลย <b>ความมั่นใจสูง</b>เรื่องเกณฑ์ ตรงกันทั้ง RTCOG 2565 และ CDC 2021 จุดเดียวที่ไม่ลงตัวคือหัวข้อให้บอก 5 อย่างแต่ Amsel มี 4 ข้อ ตอนสอบเขียนครบ 4 แล้วเติมประโยค <b>\"≥ 3 ใน 4 จึงวินิจฉัย\"</b> เป็นข้อที่ห้า",
+   "mnemonic": "<b>\"มอง–แตะ–ดม–ส่อง\"</b> = ตกขาวเทาบาง · pH &gt; 4.5 · KOH คาวปลา · clue cells เอา 3 จาก 4",
+   "variants": [
+    "หญิง 27 ปี ตกขาวเทาบาง pH 5.2 whiff บวก clue cells 5% → ได้ 3 ใน 4 <b>วินิจฉัย BV ได้</b>",
+    "หญิง 22 ปี คันมาก ตกขาวเป็นก้อน pH 4.0 → <b>ส่อง KOH หาเชื้อรา</b> ไม่เข้า Amsel",
+    "หญิง 35 ปี เข้า Amsel 3 ข้อ แต่ไม่มีอาการ ไม่มีแผนทำหัตถการ → <b>ไม่จำเป็นต้องรักษา</b>",
+    "หญิง 29 ปี pH 6.0 ตกขาวเขียวเป็นฟอง เห็นเชื้อมีหางเคลื่อนไหว → <b>trichomoniasis</b> รักษาคู่นอนและตรวจโรคติดต่อทางเพศสัมพันธ์อื่น"
+   ],
+   "sa": true,
+   "tags": [
+    "gyn"
+   ],
+   "sec": "Recall",
+   "parts": [
+    {
+     "subs": [
+      {
+       "gray": "7. Amsel BV",
+       "q": "State the Amsel criteria that would be used to diagnose bacterial vaginosis in this patient.",
+       "marks": 10,
+       "ctx": "หญิง 31 ปี <b>ตกขาวมีกลิ่น ไม่คัน ไม่ปวดท้องน้อย</b> ไม่ตั้งครรภ์ สงสัย bacterial vaginosis มีแถบ pH น้ำเกลือ KOH และกล้องพร้อม",
+       "qx": "เขียน<b>เกณฑ์ Amsel ทั้ง 4 ข้อ และจำนวนข้อที่ใช้ตัดสิน</b> อย่างละ 2 คะแนน",
+       "rubric": "<b>ได้</b>: ครบ 4 เกณฑ์พร้อมเลข pH และบอกว่าใช้ ≥ 3 ใน 4 · <b>บางส่วน</b>: ได้ 2–3 เกณฑ์ หรือครบ 4 แต่ไม่บอกจำนวนที่ใช้ตัดสิน · <b>ไม่ได้</b>: ≤ 1 เกณฑ์ หรือปนเกณฑ์ของเชื้อราและพยาธิ",
+       "key": "ไม่มีเฉลยในไฟล์ (เฉลยโดย Claude)",
+       "ans": "วินิจฉัย bacterial vaginosis เมื่อพบ <b>อย่างน้อย 3 ใน 4 ข้อ</b> (เกณฑ์ 4 ข้อ + จำนวนที่ใช้ตัดสิน = 5 อย่าง อย่างละ 2 คะแนน)<br>1) <b>Thin, homogeneous, gray-white discharge</b> ฉาบผนังช่องคลอด<br>2) <b>Vaginal pH &gt; 4.5</b><br>3) <b>Whiff test บวก</b> — หยด 10% KOH แล้วได้กลิ่นคาวปลา<br>4) <b>Clue cells &gt; 20%</b> ของ epithelial cells ใน saline wet mount",
+       "exp": "<p>แต่ละข้อตรวจเสร็จที่ห้องตรวจในไม่กี่นาที ไม่ต้องเพาะเชื้อ</p><table><tr><th>ทำ </th><th>เข้าเกณฑ์เมื่อ </th><th>เกิดจาก </th></tr><tr><td><b>มอง</b> </td><td>ตกขาวบาง เนื้อเดียว สีเทาขาว </td><td>เอนไซม์จากแบคทีเรียย่อยมูก </td></tr><tr><td><b>แตะแถบ pH</b> </td><td>&gt; 4.5 </td><td>lactobacilli หาย กรด lactic ลด </td></tr><tr><td><b>หยด 10% KOH</b> </td><td>กลิ่นคาวปลา </td><td>ด่างทำให้ amine ระเหย </td></tr><tr><td><b>ส่องใน saline</b> </td><td>clue cells &gt; 20% </td><td>แบคทีเรียเกาะเซลล์จนขอบพร่า </td></tr></table><ul><li><b>ใช้ 3 ใน 4</b> เพราะแต่ละข้อเดี่ยว ๆ พบในภาวะอื่น เช่น pH สูงจากเลือด น้ำอสุจิ หรือหลังหมดระดู</li><li>ปกติ<b>แทบไม่เห็น WBC</b> ถ้ามีมากให้หา trichomoniasis หรือ cervicitis ร่วม</li><li><b>Nugent score 7–10</b> จาก Gram stain เป็นมาตรฐานทางห้องปฏิบัติการ</li><li>RTCOG GY 65-024 (2565) เขียน clue cells ≥ 20% ส่วนตำราส่วนใหญ่ใช้ &gt; 20% ใช้ได้ทั้งคู่</li></ul>",
+       "points": [
+        "Thin homogeneous gray-white discharge",
+        "Vaginal pH &gt; 4.5",
+        "Whiff test (10% KOH) ได้กลิ่นคาวปลา",
+        "Clue cells &gt; 20% ใน saline wet mount",
+        "ต้องพบ ≥ 3 ใน 4 ข้อ"
+       ],
+       "kw": [
+        [
+         "discharge|homogen|ตกขาว|สีเทา|ขาวเทา"
+        ],
+        [
+         "\\bph\\b|4\\.5"
+        ],
+        [
+         "whiff|\\bkoh\\b|amine|fishy|คาวปลา"
+        ],
+        [
+         "clue"
+        ],
+        [
+         "3\\s*(of|in|from|out\\s*of|ใน|จาก|/)\\s*(the\\s*)?4|(≥|>=|at\\s*least|อย่างน้อย)\\s*3|three"
+        ]
+       ],
+       "flag": "⚠ ไฟล์จดแค่ \"Amsel BV\" ในชุด \"บอกมา 5 อย่าง\" แต่เกณฑ์มี 4 ข้อ เว็บนับ \"≥ 3 ใน 4\" เป็นอย่างที่ 5",
+       "tags": [
+        "gyn"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "set": "MDCU75",
+   "ro": "RoD",
+   "file": "M75DQ",
+   "orig": "Recall 8",
+   "page": 2,
+   "title": "Planned induction at 41 weeks",
+   "stem": "A 30-year-old woman, G1P0 at 41 weeks of gestation, is admitted for induction of labor. The fetus is in cephalic presentation, the membranes are intact, and she has no uterine contractions. Fetal testing is normal. You are about to perform a vaginal examination to calculate her Bishop score.",
+   "gray": "RECALL - บอกมา 5 อย่าง · 8. Bishop score",
+   "notes": "<b>โจทย์ที่พิมพ์ในไฟล์ (หน้า 2):</b> RECALL - บอกมา 5 อย่าง · 8. Bishop score<br><b>คีย์/บันทึกในไฟล์:</b> ไม่มี (พิมพ์แต่หัวข้อ เว้นบรรทัดว่างไว้)<br><b>ลายมือ/สไลด์ที่แปะ:</b> ไม่มี<br><b>ที่ปรับในเว็บ:</b> ไฟล์จดแค่ Bishop score เว็บตีความเป็นองค์ประกอบ 5 อย่าง ซึ่งลงตัวกับหัวข้อ และเพิ่มเคสที่กำลังจะชักนำคลอด",
+   "interp": "ครรภ์แรก 41 สัปดาห์กำลังจะชักนำคลอด ถาม<b>องค์ประกอบของ Bishop score</b> ซึ่งมี 5 อย่างพอดีกับหัวข้อ \"บอกมา 5 อย่าง\" ทุกข้อต้องเป็นสิ่งที่<b>นิ้วตรวจได้จากการตรวจภายใน</b>ครั้งเดียว",
+   "trap": "คำว่า <b>position</b> ทำให้เสียคะแนนง่าย ให้เขียนเต็มว่า <b>cervical position (posterior, mid, anterior)</b> และถ้าใส่คะแนนกำกับ จำว่า consistency กับ position เต็มแค่ 2 รวมจึงเป็น 13 ไม่ใช่ 15 ส่วน station ติดลบแปลว่า<b>ศีรษะยังอยู่เหนือ ischial spine</b> ยิ่งลบมากคะแนนยิ่งน้อย",
+   "summary": [
+    "แกน: <b>dilatation · effacement · station · consistency · position</b> รวม 13 คะแนน",
+    "เต็ม 3: <b>เปิด ≥ 5 cm · บาง ≥ 80% · station +1 ลงไป</b> ส่วน soft และ anterior ได้ 2 · station เทียบกับ ischial spine ซึ่งเป็นระดับ 0",
+    "แปลผล: <b>RTCOG ≥ 9 พร้อม · ≤ 3 มักล้มเหลว</b> ตำราไทยใช้ ≥ 8 กับ ≤ 5 จึงบอกแหล่งที่ใช้กำกับ",
+    "คะแนนต่ำ: <b>misoprostol ช่องคลอด 25 µg ทุก 6 ชั่วโมง</b> (RTCOG) หรือ Foley balloon แล้วตรวจคะแนนซ้ำก่อนเริ่ม oxytocin",
+    "คะแนนสูง: <b>เจาะถุงน้ำร่วมกับ oxytocin</b> ติดตาม FHR และระวัง tachysystole (&gt; 5 ครั้งใน 10 นาที)",
+    "เคยผ่าตัดมดลูก: <b>ห้ามใช้ prostaglandin</b> เพราะเสี่ยงมดลูกแตก ใช้วิธี mechanical แทนเมื่อจำเป็นต้องชักนำ",
+    "ก่อนชักนำต้องยืนยัน<b>อายุครรภ์ ท่าทารก และไม่มีข้อห้าม</b> เช่น placenta previa, ท่าขวาง, เคยผ่า classical คะแนนสูงไม่ได้แปลว่ามีข้อบ่งชี้"
+   ],
+   "opinion": "ไฟล์ไม่มีเฉลย <b>ความมั่นใจสูง</b>เรื่ององค์ประกอบทั้งห้า เพราะทุกแหล่งตรงกัน ส่วนจุดตัดมั่นใจปานกลางเพราะ RTCOG, ACOG และตำราไทยใช้เลขต่างกัน ตอนสอบเขียน <b>5 ข้อให้ครบก่อน</b> แล้วเติมว่า ≥ 9 พร้อมตาม RTCOG ซึ่งผ่านเกณฑ์ของทุกแหล่ง",
+   "mnemonic": "<b>\"เปิด–บาง–ต่ำ ได้ 3 · นุ่ม–หน้า ได้ 2\"</b> = dilatation, effacement, station · consistency, position",
+   "variants": [
+    "เปิด 2 cm บาง 50% station −2 medium posterior → <b>1+1+1+1+0 = 4</b> ทำ cervical ripening ก่อน",
+    "เปิด 4 cm บาง 80% station 0 soft anterior → <b>2+3+2+2+2 = 11</b> เจาะถุงน้ำร่วมกับ oxytocin",
+    "เคยผ่าคลอดแนวขวาง 1 ครั้ง 40 สัปดาห์ คะแนน 3 มีข้อบ่งชี้ต้องคลอด → <b>Foley balloon</b> ไม่ใช้ misoprostol",
+    "ได้ oxytocin หลังเจาะถุงน้ำครบ 18 ชั่วโมง ยังไม่เข้า active phase → <b>failed induction</b> พิจารณาผ่าคลอด"
+   ],
+   "sa": true,
+   "tags": [
+    "labor"
+   ],
+   "sec": "Recall",
+   "parts": [
+    {
+     "subs": [
+      {
+       "gray": "8. Bishop score",
+       "q": "Which five findings on vaginal examination are scored in the Bishop score?",
+       "marks": 10,
+       "ctx": "G1P0 <b>41 สัปดาห์ จะชักนำคลอด</b> ท่าศีรษะ ถุงน้ำยังไม่แตก ไม่เจ็บครรภ์ กำลังจะตรวจภายใน",
+       "qx": "เขียน<b>สิ่งที่ตรวจแล้วนำมาให้คะแนน 5 อย่าง</b> ข้อละ 2 คะแนน",
+       "rubric": "<b>ได้</b>: ครบ 5 องค์ประกอบ · <b>บางส่วน</b>: ได้ 3–4 องค์ประกอบ · <b>ไม่ได้</b>: ≤ 2 องค์ประกอบ หรือใส่ uterine contraction, EFW หรือท่าทารกแทน",
+       "key": "ไม่มีเฉลยในไฟล์ (เฉลยโดย Claude)",
+       "ans": "ข้อละ 2 คะแนน<br>1) <b>Cervical dilatation</b> — 0 ถึง 3 คะแนน<br>2) <b>Cervical effacement</b> — 0 ถึง 3 คะแนน<br>3) <b>Fetal station</b> — 0 ถึง 3 คะแนน<br>4) <b>Cervical consistency</b> — 0 ถึง 2 คะแนน<br>5) <b>Cervical position</b> — 0 ถึง 2 คะแนน<br>รวมเต็ม <b>13 คะแนน</b> ใช้ประเมินความพร้อมของปากมดลูกก่อน induction of labor คะแนนสูง (RTCOG ≥ 9) ชักนำได้เลย คะแนนต่ำ (ราว ≤ 5–6) ให้ทำ <b>cervical ripening</b> ก่อน",
+       "exp": "<p>ตารางให้คะแนนที่ใช้ในคลังนี้</p><table><tr><th>ตรวจ </th><th>0 </th><th>1 </th><th>2 </th><th>3 </th></tr><tr><td><b>Dilatation (cm)</b> </td><td>ปิด </td><td>1–2 </td><td>3–4 </td><td>≥ 5 </td></tr><tr><td><b>Effacement (%)</b> </td><td>0–30 </td><td>40–50 </td><td>60–70 </td><td>≥ 80 </td></tr><tr><td><b>Station</b> </td><td>−3 </td><td>−2 </td><td>−1, 0 </td><td>+1, +2 </td></tr><tr><td><b>Consistency</b> </td><td>firm </td><td>medium </td><td>soft </td><td>— </td></tr><tr><td><b>Position</b> </td><td>posterior </td><td>mid </td><td>anterior </td><td>— </td></tr></table><ul><li><b>Dilatation</b> เป็นตัวที่ทำนายความสำเร็จได้ดีที่สุด</li><li><b>Consistency</b> เทียบได้กับปลายจมูก (firm) และริมฝีปาก (soft) เพราะคอลลาเจนสลายและน้ำเข้าเนื้อเยื่อ</li><li><b>Position</b> คือปากมดลูกชี้ไปทาง sacrum หรือมาข้างหน้า ไม่ใช่ท่าของทารก</li><li><b>จุดตัดต่างกันตามแหล่ง:</b> RTCOG OB 65-028 ใช้ ≥ 9 (สำเร็จราว 96%) และ ≤ 3 มักล้มเหลว · ACOG PB 107 เดิม &gt; 8 และ ≤ 6 · ACOG CPG 9 (2025) ไม่กำหนดเลขเดียว</li></ul>",
+       "points": [
+        {
+         "label": "องค์ประกอบของ Bishop score (5 อย่าง)",
+         "any": [
+          "Dilatation",
+          "Effacement",
+          "Station",
+          "Consistency",
+          "Position of cervix"
+         ],
+         "need": 5
+        }
+       ],
+       "kw": [
+        [
+         [
+          "dilat|เปิด"
+         ],
+         [
+          "effac|ความบาง|บางตัว|บาง"
+         ],
+         [
+          "station|ระดับส่วนนำ|ส่วนนำ"
+         ],
+         [
+          "consisten|นุ่ม|\\bsoft|\\bfirm"
+         ],
+         [
+          "position|ตำแหน่ง|anterior|posterior"
+         ]
+        ]
+       ],
+       "flag": "⚠ ไฟล์จดแค่ \"Bishop score\" เว็บตีความเป็นองค์ประกอบ 5 อย่าง",
+       "tags": [
+        "labor"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "set": "MDCU75",
+   "ro": "RoD",
+   "file": "M75DQ",
+   "orig": "Recall 9",
+   "page": 2,
+   "title": "Excess amniotic fluid at 29 weeks",
+   "stem": "A 35-year-old woman, G3P2 at 29 weeks of gestation, is referred because an ultrasound scan today showed polyhydramnios, with an amniotic fluid index of 32 cm. You are about to take a history and examine her.",
+   "gray": "RECALL - บอกมา 5 อย่าง · 9. Polyhydramnios",
+   "notes": "<b>โจทย์ที่พิมพ์ในไฟล์ (หน้า 2):</b> RECALL - บอกมา 5 อย่าง · 9. Polyhydramnios<br><b>คีย์/บันทึกในไฟล์:</b> ไม่มี (พิมพ์แต่หัวข้อ เว้นบรรทัดว่างไว้)<br><b>ลายมือ/สไลด์ที่แปะ:</b> ไม่มี<br><b>ที่ปรับในเว็บ:</b> ไฟล์จดแค่คำว่า Polyhydramnios ไม่บอกว่าถามอะไร เว็บเลือกถามอาการและอาการแสดง 5 อย่าง เพราะข้อ 1 และ 6 ในชุดเดียวกันเขียนคำว่า \"สาเหตุ\" ไว้ชัดแต่ข้อนี้ไม่เขียน และข้อสอบปีอื่นถามอาการบ่อยกว่า ส่วนสาเหตุใส่ไว้ในคำอธิบาย",
+   "interp": "ครรภ์ 29 สัปดาห์ที่รู้แล้วว่าน้ำคร่ำมาก ถาม<b>อาการและอาการแสดง 5 อย่าง</b> ไฟล์จดไว้เพียงคำเดียว จึงต้องเตรียม<b>สาเหตุ 5 อย่าง</b>ไว้ด้วย เพราะข้อสอบปีอื่นเคยถามทั้งสองแบบ",
+   "trap": "หัวข้อสั้นแบบนี้ให้อ่านคำสั่งจริงให้จบว่าเป็น <b>causes หรือ symptoms and signs</b> ก่อนลงมือ ถ้าเป็นอาการให้เลือกข้อที่จำเพาะก่อน คือ <b>size &gt; date, fluid thrill, คลำทารกยาก</b> ส่วนแสบยอดอกและปัสสาวะบ่อยพบในครรภ์ปกติ จึงใช้เป็นตัวสำรอง และอย่าเขียนข้อเดียวกันสองชื่อ เช่น <b>ท้องโตกับยอดมดลูกสูง</b>",
+   "summary": [
+    "แกนอาการ: <b>หอบ · แน่นท้อง · size &gt; date · fluid thrill · คลำทารกยาก</b> ระดับน้อยมักไม่มีอาการ เจอจากการวัดยอดมดลูก",
+    "แกนสาเหตุ: <b>idiopathic · เบาหวาน · GI obstruction · สมอง/กล้ามเนื้อ · TTTS</b> สำรองคือทารกซีดหรือ hydrops ไม่พบเหตุราว 50–60%",
+    "วิธีทำ fluid thrill: <b>ให้ผู้ช่วยวางสันมือกลางท้อง</b>กันแรงสั่นผ่านไขมัน แล้วเคาะข้างหนึ่งรับแรงอีกข้าง ตรวจลบไม่ตัดโรค",
+    "ระดับจากแอ่งลึกสุด: <b>mild 8–11 · moderate 12–15 · severe ≥ 16 cm</b> ยิ่งมากยิ่งพบความพิการของทารก",
+    "ตรวจหาเหตุ: <b>OGTT, ultrasound ละเอียด, หมู่เลือดและ antibody screen</b> ดูกระเพาะ กระดูกสันหลัง หัวใจทารก และ MCA-PSV",
+    "รักษา: หาเหตุและติดตาม <b>amnioreduction เมื่อแม่หอบหรือแน่นมาก</b> ไม่ใช้ indomethacin เพื่อลดน้ำอย่างเดียว · mild idiopathic ไม่ชักนำก่อน 39 สัปดาห์",
+    "ตอนคลอด: ถุงน้ำแตกเองให้<b>ตรวจหาสายสะดือย้อยทันที</b> และเตรียมยาบีบมดลูก เพราะมดลูกที่ยืดมากหดตัวไม่ดี"
+   ],
+   "opinion": "ไฟล์ไม่มีเฉลยและไม่บอกว่าถามอะไร <b>เนื้อหาทั้งสองชุดมั่นใจสูง แต่การตีความมั่นใจปานกลาง</b> เลือกอาการเพราะข้ออื่นในชุดเขียนคำว่าสาเหตุไว้ชัดแต่ข้อนี้ไม่มี และปีอื่นถามอาการบ่อยกว่า ตอนสอบให้ตอบตามคำสั่งบนกระดาษ และท่องไว้<b>ทั้งสองชุด</b>",
+   "mnemonic": "<b>\"หอบ แน่น โต กระเพื่อม คลำยาก\"</b> ส่วนสาเหตุคือ <b>\"ไม่รู้ หวาน ตัน สมอง แฝด\"</b>",
+   "variants": [
+    "GA 31 สัปดาห์ DVP 17 cm แม่นอนราบไม่ได้ → <b>amnioreduction</b> บรรเทาอาการ พร้อมหาสาเหตุ",
+    "GA 26 สัปดาห์ AFI 27 OGTT ผิดปกติ 3 ค่า → <b>GDM</b> เป็นสาเหตุ คุมน้ำตาลแล้ววัดน้ำซ้ำ",
+    "GA 33 สัปดาห์ น้ำคร่ำมาก มองไม่เห็นกระเพาะทารก → สงสัย <b>esophageal atresia</b> คลอดที่มีกุมารศัลยแพทย์",
+    "ยอดมดลูก 35 cm ที่ 29 สัปดาห์ คลำได้ศีรษะ 2 หัว → <b>ครรภ์แฝด</b> ดูจำนวนรกและแอ่งน้ำของแต่ละคน"
+   ],
+   "sa": true,
+   "tags": [
+    "comp"
+   ],
+   "sec": "Recall",
+   "parts": [
+    {
+     "subs": [
+      {
+       "gray": "9. Polyhydramnios",
+       "q": "List five symptoms and signs of polyhydramnios that you would look for in this patient.",
+       "marks": 10,
+       "ctx": "G3P2 29 สัปดาห์ <b>วินิจฉัย polyhydramnios จากอัลตราซาวด์แล้ว</b> AFI 32 cm ยังไม่ได้ซักประวัติและตรวจร่างกาย",
+       "qx": "เขียน<b>อาการและอาการแสดง 5 อย่าง</b> ข้อละ 2 คะแนน ไม่ใช่สาเหตุหรือภาวะแทรกซ้อน",
+       "rubric": "<b>ได้</b>: ถูก 5 อย่าง มีทั้งอาการและสิ่งตรวจพบ · <b>บางส่วน</b>: ถูก 3–4 อย่าง · <b>ไม่ได้</b>: ถูก ≤ 2 อย่าง หรือตอบเป็นภาวะแทรกซ้อนล้วน",
+       "key": "ไม่มีเฉลยในไฟล์ (เฉลยโดย Claude)",
+       "ans": "<b>เลือก 5 ข้อ ข้อละ 2 คะแนน</b><br><b>Symptoms:</b> 1) <b>Dyspnea</b> โดยเฉพาะเวลานอนราบ 2) <b>Abdominal discomfort</b> แน่นตึงท้อง ท้องโตเร็ว<br><b>Signs:</b> 3) <b>Fundal height มากกว่าอายุครรภ์ (size &gt; date)</b> หน้าท้องตึงเป็นมัน 4) <b>Fluid thrill บวก</b> 5) <b>คลำส่วนของทารกได้ยาก</b> หรือทารกลอยไปมา (ballottement)<br><i>ใช้แทนได้:</i> ฟังเสียงหัวใจทารกได้เบา · มดลูกหดรัดตัวก่อนกำหนด · บวมที่ขาหรือปากช่องคลอด · heartburn · ปัสสาวะบ่อย<br><b>ถ้าผู้ตรวจต้องการสาเหตุ 5 อย่าง:</b> idiopathic · maternal diabetes · fetal GI obstruction · CNS หรือ neuromuscular anomaly · twin-twin transfusion syndrome (สำรอง fetal anemia/hydrops)",
+       "exp": "<p>น้ำที่มากเกินทำสองอย่าง คือ<b>เบียดอวัยวะของแม่</b> และ<b>คั่นระหว่างมือแพทย์กับทารก</b></p><table><tr><th>สิ่งที่พบ </th><th>เพราะ </th></tr><tr><td><b>Dyspnea</b> </td><td>ยอดมดลูกดันกะบังลม นอนราบแล้วแย่ลง </td></tr><tr><td><b>แน่นท้อง หดรัดตัว</b> </td><td>ผนังมดลูกถูกยืดเร็ว </td></tr><tr><td><b>บวมขาและปากช่องคลอด</b> </td><td>มดลูกกด IVC และหลอดเลือดดำในเชิงกราน </td></tr><tr><td><b>Size &gt; date</b> </td><td>ปริมาตรในมดลูกเพิ่ม </td></tr><tr><td><b>Fluid thrill</b> </td><td>แรงเคาะส่งผ่านน้ำไปอีกข้าง </td></tr><tr><td><b>คลำและฟังทารกยาก</b> </td><td>ชั้นน้ำหนาคั่นอยู่ </td></tr></table><ul><li><b>สาเหตุที่ต้องหาต่อ:</b> ทารกกลืนไม่ได้ (esophageal หรือ duodenal atresia, anencephaly) · ปัสสาวะมาก (เบาหวานแม่, TTTS, ทารกซีด) · ไม่พบเหตุราว 50–60%</li><li><b>เกณฑ์อัลตราซาวด์:</b> AFI ≥ 24 cm หรือ DVP ≥ 8 cm (RTCOG OB 66-030 ปี 2566)</li><li>อาการขึ้นกับ<b>ความเร็วที่น้ำเพิ่ม</b> ถ้าเพิ่มช้าหรือน้อย มักไม่มีอาการเลย</li></ul>",
+       "points": [
+        {
+         "label": "อาการ/อาการแสดงของ polyhydramnios (5 อย่าง)",
+         "any": [
+          "Dyspnea / orthopnea",
+          "แน่นตึงท้อง ท้องโตเร็ว",
+          "มดลูกหดรัดตัวก่อนกำหนด",
+          "Heartburn",
+          "ปัสสาวะบ่อย / ท้องผูก",
+          "บวมที่ขา / ปากช่องคลอด",
+          "Fundal height มากกว่าอายุครรภ์",
+          "Fluid thrill",
+          "คลำส่วนทารกยาก / ballottement",
+          "ฟังเสียงหัวใจทารกยาก / เบา"
+         ],
+         "need": 5
+        }
+       ],
+       "kw": [
+        [
+         [
+          "dyspn|breath|orthopn|หอบ|หายใจ|เหนื่อย"
+         ],
+         [
+          "tight|tense|discomfort|distension|แน่น|ตึง|อึดอัด"
+         ],
+         [
+          "contraction|cramp|หดรัดตัว|บีบตัว|ท้องแข็ง"
+         ],
+         [
+          "heartburn|แสบ|กรดไหลย้อน"
+         ],
+         [
+          "urin|constipat|ปัสสาวะบ่อย|ท้องผูก"
+         ],
+         [
+          "swell|o?edema|บวม"
+         ],
+         [
+          "fundal|size\\s*(>|more|larger|greater)|large\\s*for|โตกว่า|ใหญ่กว่า|มากกว่าอายุครรภ์|สูงกว่าอายุครรภ์"
+         ],
+         [
+          "thrill|fluid\\s*wave|คลื่นน้ำ"
+         ],
+         [
+          "fetal\\s*part|palpat|ballot|คลำ"
+         ],
+         [
+          "\\bfhs\\b|fetal\\s*heart|heartbeat|เสียงหัวใจ"
+         ]
+        ]
+       ],
+       "flag": "⚠ ไฟล์จดแค่ \"Polyhydramnios\" ไม่รู้ว่าถามสาเหตุหรืออาการ เว็บเลือกอาการและอาการแสดง และแนบคำตอบแบบสาเหตุไว้ท้ายคำตอบ",
+       "tags": [
+        "comp"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "set": "MDCU75",
+   "ro": "RoD",
+   "file": "M75DQ",
+   "orig": "Recall 10",
+   "page": 2,
+   "title": "Reduced fetal movement with a flat tracing at 36 weeks",
+   "stem": "A 37-year-old woman, G2P1 at 36 weeks of gestation, has noticed fewer fetal movements since last night. Her blood pressure is 122/76 mmHg, and she has no bleeding or leakage of fluid. A nonstress test shows no accelerations after 40 minutes. A biophysical profile is planned.",
+   "gray": "RECALL - บอกมา 5 อย่าง · 10. BPP",
+   "notes": "<b>โจทย์ที่พิมพ์ในไฟล์ (หน้า 2):</b> RECALL - บอกมา 5 อย่าง · 10. BPP<br><b>คีย์/บันทึกในไฟล์:</b> ไม่มี (พิมพ์แต่หัวข้อ เว้นบรรทัดว่างไว้)<br><b>ลายมือ/สไลด์ที่แปะ:</b> ไม่มี<br><b>ที่ปรับในเว็บ:</b> ไฟล์จดแค่ BPP เว็บตีความเป็นองค์ประกอบ 5 อย่าง ซึ่งลงตัวกับหัวข้อ และเพิ่มเคสลูกดิ้นน้อยที่ NST ไม่ reactive",
+   "interp": "ครรภ์ 36 สัปดาห์ลูกดิ้นน้อยและ NST ไม่ reactive จึงต้องทำ BPP ต่อ ถาม<b>องค์ประกอบ 5 อย่าง</b> คือ NST หนึ่งอย่าง กับสิ่งที่<b>ดูจากอัลตราซาวด์อีกสี่อย่าง</b>",
+   "trap": "<b>Breathing movement กับ body movement เป็นคนละข้อ</b> เขียน \"fetal movement\" ข้อเดียวจะเหลือ 4 และตัวเลขสลับกันง่าย จำว่า <b>breathing นับเวลา 30 วินาที</b> ส่วน body นับ 3 ครั้ง และ tone นับ 1 ครั้ง น้ำคร่ำ<b>วัดแอ่งลึกสุดเป็น cm</b> ไม่ใช่นับจำนวนแอ่ง และ reactive ใน BPP ใช้เกณฑ์เดียวกับ NST ปกติ",
+   "summary": [
+    "แกน: <b>NST · breathing · movement · tone · น้ำคร่ำ</b> ข้อละ 2 หรือ 0 ไม่มี 1 เต็ม 10 ถ้าไม่ทำ NST เต็ม 8",
+    "เกณฑ์: หายใจ <b>≥ 30 วินาที</b> · ขยับ <b>≥ 3 ครั้ง</b> · tone <b>≥ 1 ครั้ง</b> · แอ่งน้ำ <b>&gt; 2 cm</b> ภายใน 30 นาที",
+    "แปลผล RTCOG: <b>8–10 ปกติ · 6 ซ้ำใน 24 ชั่วโมง · 4 ซ้ำวันเดียวกัน · 0–2 คลอด</b>",
+    "ใช้เมื่อ: <b>NST ไม่ reactive ครบ 40 นาที</b> ลูกดิ้นน้อย หรือครรภ์เสี่ยง เช่น เบาหวาน ความดันสูง FGR · ติดตามทั่วไปใช้ modified BPP ได้",
+    "คะแนนต่ำลวง: <b>ทารกหลับ ยากดประสาท MgSO4</b> และช่วงแรกหลังให้ corticosteroid จึงต้องถามยาที่แม่ได้ก่อนแปลผล",
+    "ตัดสินคลอดต้องดู<b>อายุครรภ์และน้ำคร่ำร่วมด้วย</b> คะแนน 6 ที่ 38 สัปดาห์มักให้คลอด แต่ที่ 30 สัปดาห์ให้ตรวจซ้ำ",
+    "คะแนนดีบอกว่าปลอดภัยในช่วงสั้น ๆ <b>ไม่กันเหตุเฉียบพลัน</b> เช่น รกลอก จึงให้แม่นับลูกดิ้นต่อและกลับมาทันทีเมื่อดิ้นน้อยลงอีก"
+   ],
+   "opinion": "ไฟล์ไม่มีเฉลย <b>องค์ประกอบห้าข้อมั่นใจสูง</b> ไม่มีแหล่งใดขัดกัน ที่ต่างคือการจัดการคะแนน 4 และเลขแอ่งน้ำ (บางเล่ม ≥ 2 cm แต่ RTCOG กับ ACOG ใช้ &gt; 2 cm) ตอนสอบเขียน<b>ชื่อข้อพร้อมเกณฑ์ปกติ</b> แล้วปิดด้วยคะแนนเต็ม 10",
+   "mnemonic": "<b>\"กราฟ–หายใจ–ขยับ–กำมือ–น้ำ\"</b> = NST · breathing · movement · tone · amniotic fluid",
+   "variants": [
+    "GA 35 สัปดาห์ NST เรียบ 40 นาที แต่อัลตราซาวด์ครบทั้ง 4 ข้อ → <b>8/10 น้ำคร่ำปกติ = ปกติ</b> ติดตามต่อได้",
+    "GA 39 สัปดาห์ NST ไม่ reactive ไม่หายใจใน 30 นาที ที่เหลือปกติ → <b>6/10 ครบกำหนดแล้วให้คลอด</b>",
+    "GA 34 สัปดาห์ เหลือแค่น้ำคร่ำ 3 cm ข้ออื่นเป็นศูนย์ → <b>2/10 คลอดทันที</b>",
+    "GA 36 สัปดาห์ FGR ได้ 8/10 แต่แอ่งน้ำ 1.5 cm → <b>ไม่นับว่าปกติ</b> ตรวจ Doppler และพิจารณาคลอด"
+   ],
+   "sa": true,
+   "tags": [
+    "ante"
+   ],
+   "sec": "Recall",
+   "parts": [
+    {
+     "subs": [
+      {
+       "gray": "10. BPP",
+       "q": "What are the five components of the biophysical profile?",
+       "marks": 10,
+       "ctx": "G2P1 36 สัปดาห์ <b>ลูกดิ้นน้อย NST ไม่มี acceleration ครบ 40 นาที</b> ความดันปกติ ไม่มีเลือดออก ไม่มีน้ำเดิน จะทำ BPP ต่อ",
+       "qx": "เขียน<b>องค์ประกอบ BPP 5 อย่าง</b> ข้อละ 2 คะแนน ควรใส่เกณฑ์ปกติกำกับ",
+       "rubric": "<b>ได้</b>: ครบ 5 องค์ประกอบ (ใส่เกณฑ์ปกติด้วยจะสมบูรณ์) · <b>บางส่วน</b>: ได้ 3–4 องค์ประกอบ หรือรวม breathing กับ movement เป็นข้อเดียว · <b>ไม่ได้</b>: ≤ 2 องค์ประกอบ หรือตอบแค่ modified BPP",
+       "key": "ไม่มีเฉลยในไฟล์ (เฉลยโดย Claude)",
+       "ans": "แต่ละข้อปกติได้ 2 ผิดปกติได้ 0 รวมเต็ม 10 (ส่วนอัลตราซาวด์ดูไม่เกิน 30 นาที)<br>1) <b>Nonstress test</b> — reactive คือ acceleration ≥ 2 ครั้งใน 20 นาที<br>2) <b>Fetal breathing movement</b> — ≥ 1 ช่วง นาน ≥ 30 วินาที<br>3) <b>Gross fetal body movement</b> — ลำตัวหรือแขนขาขยับ ≥ 3 ครั้ง<br>4) <b>Fetal tone</b> — เหยียดแล้วงอกลับ หรือแบแล้วกำมือ ≥ 1 ครั้ง<br>5) <b>Amniotic fluid volume</b> — แอ่งลึกสุด &gt; 2 cm<br>NST ที่ไม่มี acceleration ใน 40 นาทีได้ <b>0</b> คะแนนสูงสุดที่เหลือจึงเป็น <b>8/10</b>",
+       "exp": "<p>สี่ข้อแรกบอก<b>ภาวะเฉียบพลัน</b> ข้อน้ำคร่ำบอก<b>ภาวะเรื้อรัง</b> รวมกันจึงแม่นกว่า NST เดี่ยว</p><table><tr><th>คะแนนรวม </th><th>แปลว่า </th><th>ทำอะไร (RTCOG OB 64-026) </th></tr><tr><td><b>8–10</b> </td><td>ปกติ </td><td>ติดตามตามความเสี่ยง </td></tr><tr><td><b>6</b> </td><td>ก้ำกึ่ง </td><td>ตรวจซ้ำใน 24 ชั่วโมง หรือคลอดถ้าครบกำหนด </td></tr><tr><td><b>4</b> </td><td>น่าสงสัยมาก </td><td>ตรวจซ้ำวันเดียวกัน </td></tr><tr><td><b>0–2</b> </td><td>ขาดออกซิเจน </td><td>คลอด </td></tr></table><ul><li><b>ลำดับที่หายเมื่อขาดออกซิเจน:</b> NST กับ breathing หายก่อน ตามด้วย movement และ tone หายสุดท้าย tone เป็นศูนย์จึงน่ากลัวที่สุด</li><li><b>น้ำคร่ำน้อย</b> เกิดเพราะเลือดถูกแบ่งไปสมองและหัวใจ ไตได้เลือดน้อย ปัสสาวะจึงลดในหลายวัน</li><li><b>8/10 ที่เสียคะแนนน้ำคร่ำ</b> ยังต้องประเมินต่อ ไม่นับว่าปกติเหมือน 8 แบบอื่น</li><li>คะแนน 4 แหล่งต่างกัน: RTCOG ซ้ำวันเดียวกัน ส่วน ACOG PB 229 มักให้คลอดเมื่ออายุครรภ์ ≥ 32 สัปดาห์</li></ul>",
+       "points": [
+        "Nonstress test (reactive)",
+        "Fetal breathing movement (≥ 1 ช่วง ≥ 30 วินาที)",
+        "Gross body movement (≥ 3 ครั้ง)",
+        "Fetal tone (เหยียด–งอ ≥ 1 ครั้ง)",
+        "Amniotic fluid volume (แอ่งลึกสุด &gt; 2 cm)"
+       ],
+       "kw": [
+        [
+         "\\bnst\\b|non-?\\s*stress|reactive"
+        ],
+        [
+         "breath|หายใจ"
+        ],
+        [
+         "(body|gross|limb)\\s*(body\\s*)?movement|(^|[,·+/\\d.)]\\s*)(fetal\\s*)?movement|ดิ้น|เคลื่อนไหว|ขยับ"
+        ],
+        [
+         "\\btone\\b|extension|flexion|กำมือ"
+        ],
+        [
+         "amniotic|fluid|\\bafi\\b|\\bafv\\b|\\bdvp\\b|\\bmvp\\b|pocket|น้ำคร่ำ"
+        ]
+       ],
+       "flag": "⚠ ไฟล์จดแค่ \"BPP\" เว็บตีความเป็นองค์ประกอบ 5 อย่าง",
+       "tags": [
+        "ante"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "short": {
+  "MEQ:MDCU75|RoD|Recall 1": "A 61-year-old woman, para 2, 10 years after her last menstrual period, has had light vaginal spotting for 2 weeks.",
+  "MEQ:MDCU75|RoD|Recall 2": "A 29-year-old G1P0 at 33 weeks has BP 148/96 mmHg twice, 4 hours apart, and UPCR 0.6. Blood tests are pending.",
+  "MEQ:MDCU75|RoD|Recall 3": "A 23-year-old woman, UPT negative, has 4 days of lower abdominal pain with cervical motion, uterine, and adnexal tenderness.",
+  "MEQ:MDCU75|RoD|Recall 4": "A 34-year-old nulligravida has a serum CA-125 of 78 U/mL (reference below 35) on a health check-up, with no family history of cancer.",
+  "MEQ:MDCU75|RoD|Recall 5": "A 33-year-old G2P1 at 34 weeks with insulin-treated GDM has just had 20 minutes of fetal heart rate recording. No contractions.",
+  "MEQ:MDCU75|RoD|Recall 6": "A 27-year-old woman at 24 weeks has a scan showing fetal ascites, pleural effusions, and skin edema. The couple has had no blood tests.",
+  "MEQ:MDCU75|RoD|Recall 7": "A 31-year-old woman has 10 days of malodorous discharge without itching or pain. Bacterial vaginosis is suspected.",
+  "MEQ:MDCU75|RoD|Recall 8": "A 30-year-old G1P0 at 41 weeks is admitted for induction. Cephalic presentation, membranes intact, no contractions.",
+  "MEQ:MDCU75|RoD|Recall 9": "A 35-year-old G3P2 at 29 weeks has polyhydramnios on ultrasound, with an amniotic fluid index of 32 cm.",
+  "MEQ:MDCU75|RoD|Recall 10": "A 37-year-old G2P1 at 36 weeks has fewer fetal movements and a 40-minute NST without accelerations. A biophysical profile is planned."
+ },
+ "long": []
+}

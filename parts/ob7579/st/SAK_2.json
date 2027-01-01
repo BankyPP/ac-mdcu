@@ -1,0 +1,793 @@
+{
+ "kind": "meq",
+ "qb": [
+  {
+   "set": "short ans รวม",
+   "ro": "",
+   "file": "M75BK",
+   "kfile": "M75BK",
+   "orig": "K27",
+   "page": 2,
+   "title": "Irregular periods, facial hair and acne since adolescence",
+   "stem": "A 24-year-old nulliparous woman has had menses every 60–90 days, facial hair and acne since she was 16. Her BMI is 31 kg/m², and the skin of her neck is dark and velvety. Other endocrine diseases have been excluded, and polycystic ovary syndrome is diagnosed. Her total testosterone is only mildly raised.",
+   "gray": "27. PCOS",
+   "notes": "<b>โจทย์ที่พิมพ์ในไฟล์ (หน้า 2):</b> 27. PCOS<br><b>คีย์/บันทึกในไฟล์:</b> ลายมือ: 27. PCOS - insulin R. → insulin ↑ → SHBG ↑ → Free testosterone ↑ → effect of testosterone ↑<br><b>ลายมือ/สไลด์ที่แปะ:</b> ทั้งข้อเป็นลายมือ (ดูรูป) ไม่มีสไลด์<br><b>ที่ปรับในเว็บ:</b> ไฟล์มีแค่หัวข้อกับคำตอบ ไม่มีโจทย์พิมพ์ เว็บตั้งคำถามและเคสให้ · ลูกศรหลัง SHBG ในไฟล์ชี้ขึ้น ซึ่งผิดทิศ เว็บตอบเป็น SHBG ลดลง",
+   "interp": "รู้โรคแล้วว่าเป็น PCOS ข้อนี้ถาม<b>กลไกที่เชื่อมการดื้อ insulin กับขนดกและสิว</b> เบาะแสในเคสคือคอดำ (ดื้อ insulin) และ total testosterone สูงนิดเดียวแต่อาการชัด ซึ่งอธิบายได้ด้วย<b>ส่วนที่เป็นอิสระ</b>เท่านั้น",
+   "trap": "จำเป็นลูกศรขึ้นทุกตัวแล้วเขียน SHBG ขึ้นไปด้วย วิธีตรวจตัวเองคืออ่านทวนว่า <b>ตัวจับกับตัวอิสระต้องสวนทางกัน</b> และอย่าสรุปว่าไม่มี hyperandrogenism เพราะ total testosterone ปกติ ให้ดู<b>อาการหรือค่า free androgen</b> ด้วย",
+   "summary": [
+    "แกน: ดื้อ insulin → <b>insulin ↑ → SHBG ↓ → free testosterone ↑</b> → ขนดก สิว ไข่ไม่ตก",
+    "วินิจฉัย PCOS: ได้ <b>2 ใน 3</b> คือไข่ไม่ตก · androgen เกิน (อาการหรือเลือด) · รังไข่ polycystic หรือ AMH สูง หลังตัดโรคอื่น",
+    "ตัดโรคอื่นก่อน: <b>TSH, prolactin, 17-OHP</b> และหาเนื้องอกหรือ Cushing เมื่ออาการเร็วหรือรุนแรง",
+    "ตรวจผลทาง metabolic ทุกราย: <b>75 g OGTT</b> ไขมัน ความดัน BMI และคัดกรองซึมเศร้า ขาดประจำเดือนนานต้องให้ <b>progestin กันเยื่อบุหนาและมะเร็งเยื่อบุ</b>",
+    "ยังไม่อยากมีบุตร: ปรับพฤติกรรม + <b>ยาคุมรวม</b> ขนยังดกหลัง 6 เดือนเติม spironolactone โดยต้องคุมกำเนิดร่วม",
+    "อยากมีบุตร: ลดน้ำหนัก + <b>letrozole เป็นยาแรก</b>",
+    "<b>Metformin</b> ใช้เมื่อน้ำตาลผิดปกติหรือเสี่ยงสูง ช่วยเรื่องดื้อ insulin แต่ไม่ใช่ยาหลักสำหรับขนดก"
+   ],
+   "opinion": "<b>เห็นด้วยกับลำดับในไฟล์ แต่ลูกศรของ SHBG ผิดทิศ ความมั่นใจสูง</b> insulin กดการสร้าง SHBG ที่ตับ ค่าจึงลดลง คีย์น่าจะเขียนพลาดเพราะขั้นถัดไป free testosterone ↑ ถูกแล้ว ตอนสอบเขียน <b>SHBG ↓</b> และเติม theca cell สร้าง androgen เพิ่มอีกหนึ่งทาง จะได้กลไกครบ",
+   "mnemonic": "<b>\"insulin ขึ้น รถขน (SHBG) ลง testosterone ลงเดินเอง\"</b> — ตัวเดียวในสายนี้ที่ลูกศรชี้ลงคือ SHBG",
+   "variants": [
+    "หญิง 26 ปี PCOS เริ่มยาคุมรวม 6 เดือน สิวดีขึ้น → เพราะ estrogen ทำให้ <b>SHBG เพิ่ม</b> และ progestin กด LH",
+    "หญิง 23 ปี PCOS ผอม BMI 20 kg/m² ถามว่าต้องตรวจน้ำตาลไหม → <b>ตรวจ 75 g OGTT</b> เพราะดื้อ insulin ได้แม้ไม่อ้วน",
+    "หญิง 40 ปี ขนดกเร็วใน 3 เดือน เสียงห้าว → <b>หาเนื้องอกรังไข่และต่อมหมวกไต</b>",
+    "หญิง 28 ปี PCOS อยากมีบุตร สามีน้ำเชื้อปกติ → <b>letrozole</b> ร่วมกับลดน้ำหนัก"
+   ],
+   "page2": 2,
+   "sa": true,
+   "tags": [
+    "gyn",
+    "repro"
+   ],
+   "sec": "Short answer",
+   "parts": [
+    {
+     "subs": [
+      {
+       "gray": "27. PCOS",
+       "q": "How does insulin resistance lead to clinical hyperandrogenism in polycystic ovary syndrome?",
+       "marks": 10,
+       "ctx": "หญิง 24 ปี วินิจฉัย <b>PCOS</b> แล้ว อ้วน คอดำเป็นปื้นนุ่ม ขนดก สิว ประจำเดือนห่าง แต่ total testosterone สูงแค่เล็กน้อย",
+       "qx": "เขียน<b>กลไกเป็นลูกศร 4–5 ขั้น</b> เริ่มที่ดื้อ insulin จบที่อาการของ androgen เกิน",
+       "rubric": "<b>ได้</b>: ครบ insulin สูง → SHBG ลด → free testosterone สูง → อาการ · <b>บางส่วน</b>: ลำดับถูกแต่ขาดตัวกลางหนึ่งขั้น เช่น ไม่พูดถึง SHBG · <b>ไม่ได้</b>: เขียนว่า SHBG เพิ่มแล้วฮอร์โมนอิสระเพิ่ม หรือบอกแค่ว่าอ้วน",
+       "key": "insulin R. → insulin ↑ → SHBG ↑ → Free testosterone ↑ → effect of testosterone ↑",
+       "ans": "<b>เขียนเป็นลูกศรต่อกัน</b><br>1) <b>Insulin resistance</b> ที่กล้ามเนื้อและไขมัน → ตับอ่อนหลั่งชดเชย → <b>hyperinsulinemia</b><br>2) ที่ตับ: insulin สูงกดการสร้าง → <b>SHBG ลดลง</b><br>3) ที่รังไข่: insulin ร่วมกับ LH กระตุ้น <b>theca cell</b> → สร้าง androgen เพิ่ม<br>4) Testosterone มากขึ้นแต่ตัวจับน้อยลง → <b>free testosterone สูงขึ้น</b><br>5) ผลที่เห็น: <b>ขนดก สิว หน้ามัน</b> และ follicle หยุดโต → ไข่ไม่ตก ประจำเดือนห่าง",
+       "exp": "<p>ต้องอธิบาย <b>สองอวัยวะที่ insulin ไปออกฤทธิ์</b> คือตับกับรังไข่ แล้วจบที่ฮอร์โมนอิสระ</p><ul><li><b>ทำไมดื้อแล้วยังออกฤทธิ์ได้:</b> การดื้อเป็นเฉพาะเส้นทางนำน้ำตาลเข้ากล้ามเนื้อและไขมัน ส่วน theca cell กับตับยังตอบสนอง จึงได้รับผลของ insulin ที่สูงเต็มที่</li><li><b>ทำไม SHBG สำคัญ:</b> testosterone ส่วนที่จับกับ SHBG เข้าเซลล์ไม่ได้ พอตัวจับลด ส่วนอิสระเพิ่ม แม้ <b>total testosterone สูงแค่เล็กน้อย</b></li><li><b>ที่ผิวหนัง:</b> 5α-reductase เปลี่ยน testosterone เป็น DHT กระตุ้นรากขนและต่อมไขมัน</li><li><b>วงจรหมุนต่อ:</b> androgen สูงทำให้ไขมันสะสมที่ท้อง ดื้อ insulin มากขึ้นอีก</li></ul><p>หลักฐานทางคลินิกของการดื้อ insulin คือ <b>acanthosis nigricans</b> และอ้วนลงพุง RTCOG GY 67-034 (2567) ให้ตรวจ 75 g OGTT</p>",
+       "points": [
+        "Insulin resistance → hyperinsulinemia",
+        "SHBG ลดลง",
+        "Theca cell สร้าง androgen เพิ่ม",
+        "Free testosterone สูงขึ้น",
+        "อาการ: ขนดก สิว หรือไข่ไม่ตก"
+       ],
+       "kw": [
+        [
+         "insulin สูง|ดื้อ",
+         "insulin resist|hyperinsulin"
+        ],
+        [
+         "SHBG[^→]{0,12}(ลด|ต่ำ|น้อย)",
+         "(low|decreas|reduc|less|↓)[^→]{0,20}SHBG|SHBG[^→]{0,12}(↓|decreas|low|reduc|fall)"
+        ],
+        [
+         "สร้าง androgen",
+         "theca|ovarian androgen|androgen (synth|product)"
+        ],
+        [
+         "testosterone อิสระ|ฮอร์โมนอิสระ",
+         "free (testosterone|androgen)"
+        ],
+        [
+         "ขนดก|สิว|ไข่ไม่ตก",
+         "hirsut|acne|anovulat"
+        ]
+       ],
+       "kimg": [
+        "ksak_27"
+       ],
+       "flag": "⚠ คีย์เขียน SHBG ↑ แต่ที่ถูกคือ SHBG ↓ เว็บตอบตามหลักฐานปัจจุบัน",
+       "crit": [
+        1
+       ],
+       "tags": [
+        "gyn",
+        "repro"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "set": "short ans รวม",
+   "ro": "",
+   "file": "M75BK",
+   "kfile": "M75BK",
+   "orig": "K34",
+   "page": 3,
+   "title": "Persistent discharge six years after menopause",
+   "stem": "A 56-year-old woman, para 2, reached menopause 6 years ago and uses no hormones. For 2 months she has had vaginal discharge that is more than usual, yellowish and needs a daily pad. She has not yet been examined, and no swab has been taken.",
+   "gray": "34. Pathological leukorrhea 5 causes",
+   "notes": "<b>โจทย์ที่พิมพ์ในไฟล์ (หน้า 3):</b> 34. Pathological leukorrhea 5 causes<br><b>คีย์/บันทึกในไฟล์:</b> ลายมือ: 34. Pathological leukorrhea 5 causes → 1. tumor 2. trauma 3. foreign body 4. Atropic vaginitis 5. Allergy<br><b>ลายมือ/สไลด์ที่แปะ:</b> ทั้งข้อเป็นลายมือ (ดูรูป) ไม่มีสไลด์<br><b>ที่ปรับในเว็บ:</b> ไฟล์มีแค่หัวข้อกับคำตอบ ไม่มีโจทย์พิมพ์ เว็บตั้งคำถามและเคสให้ · ไฟล์ไม่ได้จดการติดเชื้อซึ่งพบบ่อยที่สุด เว็บเพิ่มในคำตอบ",
+   "interp": "หญิงหมดระดูมีตกขาวมากผิดจากเดิม ยังไม่ได้ตรวจภายใน ข้อนี้ขอ<b>รายการสาเหตุ 5 กลุ่ม</b> ไม่ใช่โรคเดียว คำว่า pathological บอกให้ตัดตกขาวตามรอบเดือนออก และวัยนี้ทำให้ <b>เยื่อบุฝ่อกับมะเร็ง</b> ต้องอยู่ในรายการเสมอ",
+   "trap": "ไฟล์ไม่มีคำว่า infection เลย ใครท่องตามห้าคำจะลืม<b>เหตุที่พบบ่อยที่สุด</b> อีกจุดคือวัยหมดระดูที่ตกขาวปนเลือด ต้องนับเป็น <b>postmenopausal bleeding</b> และหามะเร็งก่อน ไม่ใช่ให้ยาเหน็บกลับไปลองใช้ ส่วนผู้ที่ใส่ pessary ให้ถามว่าถอดล้างครั้งสุดท้ายเมื่อไร เพราะกดจนเป็นแผลได้โดยไม่เจ็บ",
+   "summary": [
+    "แกน: <b>ติดเชื้อ · ฝ่อ · เนื้องอก · ของค้าง · บาดเจ็บ · แพ้</b> เลือก 5 จาก 6 ต่างจากตกขาวปกติที่ขาวใส ไม่เหม็น ไม่คัน และมากขึ้นกลางรอบ",
+    "ถามให้ครบ: สี กลิ่น คัน เลือดปน คู่นอน ของที่ใส่ไว้ <b>การสวนล้างและผลิตภัณฑ์ใหม่</b>",
+    "ตรวจ: speculum → <b>pH, whiff test, wet smear และ KOH</b> → NAAT หา GC/CT เมื่อเสี่ยง",
+    "pH ช่วยแยก: <b>≤ 4.5</b> นึกถึงเชื้อราหรือแพ้ · <b>สูงกว่านั้น</b> นึกถึง BV, trichomonas, atrophic",
+    "Atrophic: น้อยใช้ moisturizer · ปานกลางถึงรุนแรงใช้ <b>vaginal estrogen</b> (RTCOG GY 67-032)",
+    "เห็นก้อนหรือแผลที่ปากมดลูก → <b>biopsy ทันที</b> ไม่รอผล Pap smear · ไม่พบเหตุที่ช่องคลอดหรือปากมดลูก → <b>TVS และเก็บชิ้นเนื้อเยื่อบุ</b> เพราะมะเร็งเยื่อบุหรือหนองในโพรงมดลูกไหลออกมาเป็นตกขาวได้",
+    "Foreign body: <b>เอาออกคือการรักษา</b> ล้างช่องคลอด ให้ยาเมื่อมีไข้หรือติดเชื้อลาม · แพ้: หยุดสารนั้น"
+   ],
+   "opinion": "<b>เห็นด้วยกับห้าข้อในไฟล์ ความมั่นใจสูง</b> แต่เป็นเหตุแบบไม่ติดเชื้อล้วน คีย์อาจมาจากสไลด์ที่แยกหัวข้อ infection ไว้ต่างหาก และสะกด atrophic ตกตัว h ตอนสอบเขียน <b>infection เป็นข้อแรก</b> แล้วตามด้วยสี่ข้อจากไฟล์ จะปลอดภัยกว่า",
+   "mnemonic": "<b>\"เชื้อ ฝ่อ ก้อน ของค้าง แผล แพ้\"</b> = infection · atrophic · tumor · foreign body · trauma · allergy",
+   "variants": [
+    "หญิง 25 ปี ตกขาวสีน้ำตาลเหม็นมาก กินยาฆ่าเชื้อ 2 รอบไม่หาย → <b>ใส่ speculum หา foreign body</b>",
+    "หญิง 52 ปี ตกขาวเป็นน้ำปนเลือด เลือดออกหลังร่วมเพศ → <b>สงสัยมะเร็งปากมดลูก</b> ตัดชิ้นเนื้อจากรอยโรค",
+    "หญิง 30 ปี คันแสบหลังเปลี่ยนแผ่นอนามัย wet smear ปกติ pH 4.2 → <b>contact dermatitis</b> หยุดผลิตภัณฑ์",
+    "หญิง 40 ปี หลังตัดมดลูก 10 วัน มีน้ำใสไหลตลอดเวลา → <b>vesicovaginal fistula</b> ทำ dye test"
+   ],
+   "page2": 3,
+   "sa": true,
+   "tags": [
+    "gyn"
+   ],
+   "sec": "Short answer",
+   "parts": [
+    {
+     "subs": [
+      {
+       "gray": "34. Pathological leukorrhea 5 causes",
+       "q": "What are five causes of pathological leukorrhea that should be considered in this woman?",
+       "marks": 10,
+       "ctx": "หญิง 56 ปี <b>หมดระดู 6 ปี</b> ไม่ใช้ฮอร์โมน ตกขาวเหลืองมากขึ้น 2 เดือนจนต้องใส่แผ่นอนามัย ยังไม่ได้ตรวจอะไร",
+       "qx": "เขียน<b>กลุ่มสาเหตุ 5 ข้อ</b> ข้อละ 2 คะแนน ไม่ใช่เชื้อ 5 ตัว และไม่ต้องเขียนการรักษา",
+       "rubric": "<b>ได้</b>: ถูก 5 ข้อ คนละกลุ่มกัน · <b>บางส่วน</b>: ถูก 3–4 ข้อ หรือเขียนชื่อเชื้อหลายตัวแต่ไม่มีเหตุที่ไม่ติดเชื้อ · <b>ไม่ได้</b>: ถูก ≤ 2 ข้อ หรือตอบเหตุของตกขาวปกติ",
+       "key": "1. tumor 2. trauma 3. foreign body 4. Atropic vaginitis 5. Allergy",
+       "ans": "<b>เลือก 5 ข้อ ข้อละ 2 คะแนน</b><br>1) <b>Infection</b> — vaginitis (bacterial vaginosis, candidiasis, trichomoniasis) และ cervicitis จาก gonorrhea/chlamydia (พบบ่อยที่สุดโดยรวม)<br>2) <b>Atrophic vaginitis</b> — เยื่อบุบางจากขาด estrogen<br>3) <b>Tumor</b> — มะเร็งปากมดลูก มะเร็งเยื่อบุโพรงมดลูก หรือ polyp<br>4) <b>Foreign body</b> — ผ้าอนามัยสอด ผ้าก๊อซ pessary ที่ค้างนาน<br>5) <b>Trauma</b> — แผลจากเพศสัมพันธ์ การสวนล้าง หรือหลังทำหัตถการ<br>6) <b>Allergy / chemical irritation</b> — สบู่ น้ำยาล้าง แผ่นอนามัย ถุงยาง สารหล่อลื่น<br><i>เพิ่มได้:</i> fistula (น้ำปัสสาวะหรืออุจจาระออกทางช่องคลอด)",
+       "exp": "<p>ตกขาวผิดปกติแบ่งเป็น <b>ติดเชื้อ</b> กับ <b>ไม่ติดเชื้อ</b> ห้าข้อในไฟล์อยู่กลุ่มหลังทั้งหมด</p><table><tr><th>เหตุ</th> <th>ลักษณะที่ชี้</th></tr> <tr><td><b>ติดเชื้อ</b></td> <td>เหม็นคาวปลา ก้อนคล้ายนมบูด หรือเป็นฟองเหลืองเขียว</td></tr> <tr><td><b>Atrophic</b></td> <td>หมดระดู ช่องคลอดซีดบาง pH &gt; 5</td></tr> <tr><td><b>Tumor</b></td> <td>น้ำใสหรือปนเลือด เลือดออกหลังร่วมเพศ กลิ่นเน่า</td></tr> <tr><td><b>Foreign body</b></td> <td>เหม็นมาก สีน้ำตาล ไม่หายด้วยยาฆ่าเชื้อ</td></tr> <tr><td><b>Trauma</b></td> <td>เริ่มหลังเหตุชัดเจน เจ็บ มีรอยฉีก</td></tr> <tr><td><b>Allergy</b></td> <td>คันแสบ แดงตามรอยสัมผัส หลังเปลี่ยนผลิตภัณฑ์</td></tr></table><p>ในหญิงหมดระดู ตกขาวปริมาณมาก<b>ไม่ใช่เรื่องปกติ</b> เพราะ estrogen ต่ำทำให้มูกปากมดลูกลดลงอยู่แล้ว จึงต้องใส่ speculum ดูทุกราย</p>",
+       "points": [
+        {
+         "label": "สาเหตุ (5 อย่าง)",
+         "any": [
+          "Infection (vaginitis / cervicitis)",
+          "Atrophic vaginitis",
+          "Tumor",
+          "Foreign body",
+          "Trauma",
+          "Allergy / irritation",
+          "Fistula"
+         ],
+         "need": 5
+        }
+       ],
+       "kw": [
+        [
+         [
+          "ติดเชื้อ|เชื้อรา|พยาธิ",
+          "infect|vaginosis|candid|trichomon|cervicitis|gonorrh|chlamyd"
+         ],
+         [
+          "ช่องคลอดฝ่อ|เยื่อบุบาง|ขาด estrogen",
+          "atroph|atropic|gsm|genitourinary syndrome"
+         ],
+         [
+          "มะเร็ง|เนื้องอก|ก้อน",
+          "tumou?r|cancer|carcinoma|polyp|neoplas"
+         ],
+         [
+          "สิ่งแปลกปลอม|ผ้าอนามัยสอด",
+          "foreign|tampon|pessary"
+         ],
+         [
+          "บาดเจ็บ|แผลจาก|ฉีกขาด",
+          "trauma|injur|lacerat"
+         ],
+         [
+          "แพ้|ระคายเคือง",
+          "allerg|irritat|contact"
+         ],
+         [
+          "รูรั่ว",
+          "fistula"
+         ]
+        ]
+       ],
+       "kimg": [
+        "ksak_34"
+       ],
+       "tags": [
+        "gyn"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "set": "short ans รวม",
+   "ro": "",
+   "file": "M75BK",
+   "kfile": "M75BK",
+   "orig": "K40",
+   "page": 3,
+   "title": "First scan with an uncertain last period",
+   "stem": "A 26-year-old woman, G1P0, has irregular menses and is unsure of the date of her last menstrual period. Her pregnancy test became positive several weeks ago, and she has no pain or bleeding. At her first antenatal visit, transabdominal ultrasonography shows one intrauterine embryo with a crown–rump length of 15 mm.",
+   "gray": "40. TAS ตามอายุครรภ์",
+   "notes": "<b>โจทย์ที่พิมพ์ในไฟล์ (หน้า 3):</b> 40. TAS ตามอายุครรภ์<br><b>คีย์/บันทึกในไฟล์:</b> ลายมือ: 40. TAS ตามอายุครรภ์ – 4-5 : Gestational sac – 5-6 Yolk sac + DDS – 6-7 Embryo with heart beat · CRL (cm) + 6.5 = wk. · CRL (mm) + 42 = days · MSD + 30 = days (MSD &gt;25 : MSD = (ก+ย+ส)/3)<br><b>ลายมือ/สไลด์ที่แปะ:</b> ทั้งข้อเป็นลายมือ (ดูรูป) ไม่มีสไลด์<br><b>ที่ปรับในเว็บ:</b> ไฟล์มีแค่หัวข้อกับคำตอบ ไม่มีโจทย์พิมพ์ เว็บตั้งคำถามและเคสให้ · ช่วงสัปดาห์ในไฟล์ตรงกับที่เห็นทาง TVS มากกว่า TAS เว็บจึงเขียนหมายเหตุไว้",
+   "interp": "หญิงจำประจำเดือนไม่ได้ จึงต้องอ่านอายุครรภ์จากภาพ ข้อนี้มีสองส่วนคือ <b>เห็นอะไรที่สัปดาห์ไหน</b> และ <b>แปลงขนาดเป็นอายุครรภ์</b> คะแนนหายง่ายที่สุดที่หน่วย mm กับ cm",
+   "trap": "สูตร +42 ใช้ได้ดีเฉพาะตัวอ่อนเล็ก <b>CRL ไม่เกินราว 25 mm</b> ที่ 12 สัปดาห์ CRL ราว 54 mm บวกแล้วได้ 96 วัน เกินจริงไปกว่าหนึ่งสัปดาห์ และเลข <b>MSD 25 mm</b> ในไฟล์มีอีกความหมายคือถุงโตขนาดนี้แล้วยังไม่มีตัวอ่อน = แท้ง",
+   "summary": [
+    "แกน: <b>ถุง 4–5 · yolk sac 5–6 · ตัวอ่อนกับหัวใจ 6–7 สัปดาห์</b> ทาง TVS และ TAS ช้ากว่าราว 1 สัปดาห์",
+    "สูตร: <b>CRL mm + 42 = วัน</b> · CRL cm + 6.5 = สัปดาห์ · <b>MSD mm + 30 = วัน</b>",
+    "เลือกตัววัด: ยังไม่มีตัวอ่อนใช้ MSD · <b>ถึง 13+6 สัปดาห์ใช้ CRL</b> · หลังจากนั้นใช้ BPD, HC, AC, FL รวมกัน",
+    "วัด CRL ให้ถูก: <b>แนวกลางตัว จากหัวถึงก้น</b> ไม่รวม yolk sac หรือแขนขา ใช้ค่าเฉลี่ยจาก 3 ครั้ง และวัดตอนตัวอ่อนไม่งอ",
+    "เปลี่ยน EDC เมื่อต่างจาก LMP <b>&gt; 5 วัน (≤ 8+6)</b> หรือ <b>&gt; 7 วัน (9+0–13+6)</b>",
+    "ยืนยันแท้งครั้งเดียว: <b>CRL ≥ 7 mm ไม่มีหัวใจเต้น</b> หรือ <b>MSD ≥ 25 mm ไม่มีตัวอ่อน</b> ต่ำกว่านี้นัดซ้ำ 7–10 วัน",
+    "hCG บวกแต่ไม่เห็นถุงในมดลูก = <b>pregnancy of unknown location</b> ดูปีกมดลูกและติดตาม hCG ทุก 48 ชั่วโมง ไม่ใช่สรุปว่าแท้งครบ"
+   ],
+   "opinion": "<b>เห็นด้วยกับลำดับและสูตรทั้งสาม ความมั่นใจสูง</b> ข้อเดียวที่ติงคือคีย์เขียนหัวว่า TAS แต่ช่วงสัปดาห์เป็นของ <b>TVS</b> ตอนสอบตอบตัวเลขตามไฟล์ได้ แล้ววงเล็บว่า TAS เห็นช้ากว่า ข้อความในวงเล็บเรื่อง MSD &gt; 25 ในไฟล์สั้นเกินกว่าจะรู้ความหมายแน่",
+   "mnemonic": "<b>\"ถุง–ไข่แดง–ตัว = 4–5–6\"</b> และ <b>\"ตัวบวก 42 ถุงบวก 30\"</b> ได้เป็นวันเมื่อวัดเป็น mm",
+   "variants": [
+    "หญิงตรวจ TVS เห็นถุง MSD 10 mm มี yolk sac ไม่มีตัวอ่อน → อายุครรภ์ราว <b>40 วัน</b> นัดตรวจซ้ำ",
+    "หญิง LMP แน่นอน 8 สัปดาห์ 3 วัน CRL ได้ 7 สัปดาห์ 4 วัน → ต่าง 6 วัน <b>เปลี่ยน EDC ตาม ultrasound</b>",
+    "หญิง LMP 7 สัปดาห์ CRL 5 mm ไม่มีหัวใจเต้น → <b>ยังสรุปว่าแท้งไม่ได้</b> ตรวจซ้ำ 7–10 วัน",
+    "หญิง hCG 4,500 mIU/mL TVS โพรงมดลูกว่าง ปวดท้องข้างขวา → <b>สงสัย ectopic pregnancy</b>"
+   ],
+   "page2": 3,
+   "sa": true,
+   "tags": [
+    "ante"
+   ],
+   "sec": "Short answer",
+   "parts": [
+    {
+     "subs": [
+      {
+       "gray": "40. TAS ตามอายุครรภ์ — 4-5, 5-6, 6-7",
+       "q": "Which structure is normally first seen on early pregnancy ultrasonography at 4–5, 5–6 and 6–7 weeks of gestation?",
+       "marks": 6,
+       "ctx": "หญิง 26 ปี ครรภ์แรก <b>จำ LMP ไม่ได้แน่</b> ตรวจทางหน้าท้องเห็นตัวอ่อนในมดลูก CRL 15 mm",
+       "qx": "เขียน<b>โครงสร้าง 1 อย่างต่อช่วงอายุครรภ์</b> รวม 3 ช่วง ช่วงละ 2 คะแนน",
+       "rubric": "<b>ได้</b>: จับคู่ถูกครบ 3 ช่วง · <b>บางส่วน</b>: ลำดับถูกแต่คลาดไปหนึ่งช่วง หรือลืมหัวใจเต้น · <b>ไม่ได้</b>: เรียงลำดับสลับกัน",
+       "key": "4-5 : Gestational sac · 5-6 Yolk sac + DDS · 6-7 Embryo with heart beat",
+       "ans": "<b>ช่วงละ 2 คะแนน</b><br>• <b>4–5 สัปดาห์: gestational sac</b> — ถุงน้ำกลมเล็กฝังค่อนไปข้างหนึ่งในเยื่อบุมดลูก<br>• <b>5–6 สัปดาห์: yolk sac</b> ร่วมกับ double decidual sac sign — วงแหวนขอบขาวภายในถุง<br>• <b>6–7 สัปดาห์: embryo พร้อม cardiac activity</b><br><i>หมายเหตุ:</i> ช่วงนี้ตรงกับการตรวจทางช่องคลอด (TVS) ถ้าตรวจทางหน้าท้อง (TAS) มักเห็นแต่ละอย่าง<b>ช้ากว่าราว 1 สัปดาห์</b>",
+       "exp": "<table><tr><th>เห็นอะไร</th> <th>แปลว่าอะไร</th></tr> <tr><td><b>Gestational sac</b></td> <td>โพรง chorion ที่มีน้ำ บอกได้แค่ว่า<b>น่าจะ</b>อยู่ในมดลูก เพราะน้ำในโพรงของ ectopic เลียนแบบได้</td></tr> <tr><td><b>Double decidual sac sign</b></td> <td>วงขาวสองชั้นรอบถุง คือ decidua capsularis กับ parietalis ช่วยสนับสนุนว่าเป็นถุงจริง</td></tr> <tr><td><b>Yolk sac</b></td> <td>สิ่งแรกที่<b>ยืนยัน intrauterine pregnancy</b></td></tr> <tr><td><b>Embryo + หัวใจเต้น</b></td> <td>ยืนยันว่ามีชีวิต และเริ่มวัด CRL ได้</td></tr></table><ul><li>หัวตรวจ TVS อยู่ใกล้มดลูกและความถี่สูง ภาพจึงละเอียดกว่า TAS ที่ต้องผ่านผนังหน้าท้อง คนอ้วนหรือมดลูกคว่ำหลังยิ่งเห็นช้า</li><li>ลำดับ<b>ถุง → yolk sac → ตัวอ่อน</b>ไม่สลับกัน ไม่เห็นตามอายุครรภ์ที่นับไว้ ให้คิดถึงไข่ตกช้าก่อนสรุปว่าแท้ง</li></ul>",
+       "points": [
+        "4–5 สัปดาห์: gestational sac",
+        "5–6 สัปดาห์: yolk sac",
+        "6–7 สัปดาห์: embryo + cardiac activity"
+       ],
+       "kw": [
+        [
+         "ถุงการตั้งครรภ์|ถุงน้ำ",
+         "gestational sac|\\bGS\\b"
+        ],
+        [
+         "ถุงไข่แดง",
+         "yolk"
+        ],
+        [
+         "ตัวอ่อน|หัวใจเต้น",
+         "embryo|cardiac|heart|fetal pole"
+        ]
+       ],
+       "kimg": [
+        "ksak_40"
+       ],
+       "crit": [
+        1
+       ],
+       "tags": [
+        "ante"
+       ]
+      },
+      {
+       "gray": "40. TAS ตามอายุครรภ์ — CRL, MSD",
+       "q": "What are the bedside formulas for estimating gestational age from the crown–rump length and from the mean sac diameter?",
+       "marks": 4,
+       "ctx": "เห็นตัวอ่อนแล้ว <b>CRL 15 mm</b> แต่ LMP ใช้ไม่ได้ จึงต้องกะอายุครรภ์จากขนาด",
+       "qx": "เขียน<b>สูตร 2 ชุด</b> คือจาก CRL และจาก MSD ต้องใส่หน่วยทั้งก่อนและหลังเครื่องหมายเท่ากับ",
+       "rubric": "<b>ได้</b>: สูตร CRL และ MSD ถูกพร้อมหน่วย · <b>บางส่วน</b>: ถูกสูตรเดียว หรือไม่ระบุว่า mm/cm วัน/สัปดาห์ · <b>ไม่ได้</b>: สลับเลข 42 กับ 30 หรือบวก 6.5 กับหน่วย mm",
+       "key": "CRL (cm) + 6.5 = wk. · CRL (mm) + 42 = days · MSD + 30 = days (MSD &gt;25 : MSD = (ก+ย+ส)/3)",
+       "ans": "<b>จาก CRL</b><br>• <b>CRL (mm) + 42 = อายุครรภ์เป็นวัน</b><br>• <b>CRL (cm) + 6.5 = อายุครรภ์เป็นสัปดาห์</b><br><b>จาก MSD</b> (ใช้เมื่อยังไม่เห็นตัวอ่อน)<br>• <b>MSD (mm) + 30 = อายุครรภ์เป็นวัน</b><br>• MSD = (กว้าง + ยาว + สูง) ÷ 3<br><b>ใช้กับเคสนี้:</b> 15 + 42 = 57 วัน = <b>8 สัปดาห์ 1 วัน</b> (ตรวจทาน: 1.5 + 6.5 = 8 สัปดาห์)",
+       "exp": "<ul><li>สูตรใช้ได้เพราะช่วงต้นตัวอ่อนยาวขึ้น<b>ราววันละ 1 mm</b> และถุงโตในอัตราใกล้กัน ตัวเลขที่บวกจึงคืออายุครรภ์เป็นวันตอนที่เพิ่งเริ่มเห็นสิ่งนั้น ราว 42 วัน (6 สัปดาห์) สำหรับตัวอ่อน และราว 30 วันสำหรับถุง</li><li><b>เห็นตัวอ่อนแล้วใช้ CRL เท่านั้น</b> คลาดเคลื่อนเพียง ±5–7 วัน ส่วนถุงถูกกระเพาะปัสสาวะหรือการบีบตัวของมดลูกกดให้เบี้ยวได้ จึงแม่นน้อยกว่า</li><li>วัด MSD จากขอบในถึงขอบในของถุงทั้งสามแนว</li><li>สูตรเป็นค่าประมาณข้างเตียง การกำหนด <b>EDC ในเวชระเบียน</b>ให้ใช้ตาราง CRL ในเครื่องตาม RTCOG OB 66-030 (2566) และ ACOG CO 700 (2017)</li></ul>",
+       "points": [
+        "CRL (mm) + 42 = วัน หรือ CRL (cm) + 6.5 = สัปดาห์",
+        "MSD (mm) + 30 = วัน",
+        "MSD = ค่าเฉลี่ยสามแนว"
+       ],
+       "kw": [
+        [
+         "42|6\\.5",
+         "CRL.{0,20}(42|6\\.5)"
+        ],
+        [
+         "30",
+         "MSD.{0,20}30"
+        ],
+        [
+         "กว้าง|สามแนว|÷ ?3|/ ?3",
+         "average|mean of|/ ?3"
+        ]
+       ],
+       "crit": [
+        0
+       ],
+       "tags": [
+        "ante"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "set": "short ans รวม",
+   "ro": "",
+   "file": "M75BK",
+   "kfile": "M75BK",
+   "orig": "K41",
+   "page": 3,
+   "title": "A changing tracing with the oxytocin running",
+   "stem": "A 28-year-old woman, G1P0 at 39 weeks, is in active labor at 6 cm with an epidural in place and an oxytocin infusion running. She is lying supine. Contractions now come 6 times in 10 minutes, her blood pressure is 92/54 mmHg, and SpO₂ is 98% on room air. Electronic fetal monitoring shows recurrent late decelerations with moderate variability.",
+   "gray": "41. องค์ประกอบของ IUR (intrauterine resus)",
+   "notes": "<b>โจทย์ที่พิมพ์ในไฟล์ (หน้า 3):</b> 41. องค์ประกอบของ IUR (intrauterine resus)<br><b>คีย์/บันทึกในไฟล์:</b> ลายมือ: 41. องค์ประกอบของ IUR. (intrauterine resus) – 1. Left lateral decubitus 2. off oxytocin 3. IV fluid 4. O₂ mask.<br><b>ลายมือ/สไลด์ที่แปะ:</b> ทั้งข้อเป็นลายมือ (ดูรูป) ไม่มีสไลด์<br><b>ที่ปรับในเว็บ:</b> ไฟล์มีแค่หัวข้อกับคำตอบ ไม่มีโจทย์พิมพ์ เว็บตั้งคำถามและเคสให้",
+   "interp": "ทารกครบกำหนดมี <b>recurrent late deceleration</b> แต่ variability ยังดี คือ Category II ที่ยังมีเวลาแก้ เหตุแก้ได้สามอย่างอยู่ในเคสแล้วคือ<b>ท่านอน ความดัน และมดลูกบีบถี่</b> คำตอบ 4 ข้อจึงต้องเล็งตรงเหตุเหล่านี้",
+   "trap": "เขียน <b>O₂ mask เป็นข้อแรก</b>ตามความเคยชิน แล้วลืมปิด oxytocin ที่กำลังหยด ซึ่งเป็นตัวก่อเหตุ และอย่าตอบแค่ \"left lateral\" โดยไม่ดูความดัน เพราะหลัง epidural มักต้องให้ <b>vasopressor</b> ด้วย ตะแคงขวาก็ใช้ได้เมื่อกราฟดีกว่า",
+   "summary": [
+    "แกน 4 ข้อ: <b>ตะแคง · หยุด oxytocin · IV bolus · แก้ความดันต่ำ</b> แล้วจึง O₂ เมื่อแม่ hypoxic",
+    "ดูชนิดกราฟเพื่อเลือกข้อเสริม: <b>late</b> = เลือดไปรก · <b>variable</b> = สายสะดือ · prolonged = ตรวจภายในทันที",
+    "<b>Category III</b> = absent variability ร่วมกับ recurrent late/variable หรือ bradycardia หรือ sinusoidal",
+    "Category III: กู้ชีพพร้อม<b>เตรียมห้องผ่าตัด</b> ไม่ดีขึ้นให้คลอดทางที่เร็วที่สุด",
+    "Category II ที่มี <b>moderate variability หรือ acceleration</b> เฝ้าต่อได้ และประเมินซ้ำเป็นระยะ",
+    "ไม่แน่ใจว่าทารกเป็นกรดหรือไม่ ให้ทำ <b>fetal scalp stimulation</b> ตอน FHR อยู่ที่ baseline ถ้าเกิด acceleration แปลว่ายังไม่เป็นกรด",
+    "กราฟกลับมาดีแล้ว เริ่ม oxytocin ใหม่<b>ในขนาดที่ต่ำลง</b> และจดเวลาทุกขั้นในเวชระเบียน"
+   ],
+   "opinion": "<b>เห็นด้วยกับคีย์ 3 ใน 4 ข้อ ความมั่นใจสูง</b> ข้อ O₂ แหล่งอ้างอิงขัดกัน RTCOG OB 63-025 ยังมี แต่ ACOG CPG 10 (2025) ไม่ให้เป็นประจำ ตอนสอบเขียนสามข้อแรกตามคีย์ ใส่<b>แก้ความดันต่ำเป็นข้อที่ 4</b> แล้วเติม O₂ พร้อมคำว่า \"เมื่อแม่ hypoxic\" จะได้คะแนนทั้งสองแบบ",
+   "mnemonic": "<b>\"ตะแคง–ปิดยา–เปิดน้ำ–ดันขึ้น\"</b> = position · stop oxytocin · IV bolus · vasopressor ส่วน O₂ ไว้ท้ายแถว",
+   "variants": [
+    "หญิง 39 สัปดาห์ น้ำเพิ่งแตก FHR ตกเหลือ 70 นาน 3 นาที → <b>ตรวจภายในหา cord prolapse</b>",
+    "หยุด oxytocin แล้วมดลูกยังบีบ 7 ครั้งใน 10 นาที FHR ยังตก → <b>terbutaline 0.25 mg SC</b>",
+    "หญิงได้ oxygen, น้ำ และตะแคงแล้ว กราฟยัง absent variability กับ late ทุกครั้ง → <b>คลอดเร็วที่สุด</b>",
+    "หญิงปอดอักเสบ SpO₂ 88% กราฟมี late deceleration → <b>ให้ O₂ ได้เลย</b> เพราะแม่ขาดออกซิเจนจริง"
+   ],
+   "page2": 3,
+   "sa": true,
+   "tags": [
+    "labor"
+   ],
+   "sec": "Short answer",
+   "parts": [
+    {
+     "subs": [
+      {
+       "gray": "41. องค์ประกอบของ IUR (intrauterine resus)",
+       "q": "What are four components of intrauterine resuscitation that should be started for this tracing?",
+       "marks": 10,
+       "ctx": "ครรภ์แรก 39 สัปดาห์ เจ็บครรภ์ ได้ oxytocin และ epidural <b>นอนหงาย BP 92/54</b> มดลูกบีบ 6 ครั้งใน 10 นาที กราฟมี recurrent late deceleration",
+       "qx": "เขียน<b>สิ่งที่ลงมือทำ 4 อย่าง</b> ข้อละ 2.5 คะแนน ไม่ต้องแปล Category",
+       "rubric": "<b>ได้</b>: ถูก 4 ข้อ และมีทั้งเปลี่ยนท่ากับหยุด oxytocin (นับ O₂ เป็นหนึ่งข้อได้) · <b>บางส่วน</b>: ถูก 2–3 ข้อ · <b>ไม่ได้</b>: ถูก ≤ 1 ข้อ หรือเพิ่ม oxytocin เพื่อเร่งคลอด",
+       "key": "1. Left lateral decubitus 2. off oxytocin 3. IV fluid 4. O₂ mask.",
+       "ans": "<b>4 ข้อหลัก ข้อละ 2.5 คะแนน</b><br>1) <b>เปลี่ยนท่าเป็นนอนตะแคง</b> ซ้ายหรือขวา — เลิกกด aorta และ vena cava<br>2) <b>หยุด oxytocin</b> — ถ้ามดลูกยังบีบถี่ ให้ terbutaline 0.25 mg SC<br>3) <b>IV fluid bolus</b> — isotonic crystalloid (NSS/RLS) 500–1,000 mL<br>4) <b>แก้ความดันต่ำของแม่</b> — ephedrine หรือ phenylephrine เมื่อให้น้ำแล้วไม่ขึ้น<br><i>ข้อเสริม:</i> <b>O₂ mask</b> ให้เมื่อแม่ขาดออกซิเจน (RTCOG 2563 และคีย์นับเป็นหนึ่งข้อ) · <b>ตรวจภายใน</b>หา cord prolapse · amnioinfusion เมื่อเป็น recurrent variable<br><b>ทำพร้อมกัน แจ้งทีม แล้วประเมินกราฟซ้ำ</b> ไม่ดีขึ้นเตรียมคลอด",
+       "exp": "<table><tr><th>ทำอะไร</th> <th>แก้ตรงไหน</th></tr> <tr><td><b>นอนตะแคง + IV fluid + vasopressor</b></td> <td>เพิ่มเลือดแม่ไปถึงมดลูก</td></tr> <tr><td><b>หยุด oxytocin ± terbutaline</b></td> <td>ยืดช่วงคลายตัว ให้เลือดเข้ารกได้นานขึ้น</td></tr> <tr><td><b>เปลี่ยนท่า ± amnioinfusion</b></td> <td>ลดการกดสายสะดือ</td></tr></table><ul><li>เหตุในเคสมีครบสามอย่างคือ นอนหงาย <b>ความดันตกหลัง epidural</b> และ <b>tachysystole</b> (&gt; 5 ครั้งใน 10 นาที)</li><li><b>เรื่อง O₂ ขัดกัน:</b> RTCOG OB 63-025 (2563) รวมไว้ในชุดกู้ชีพ แต่ ACOG CPG 10 (2025) <b>ไม่แนะนำให้เป็นประจำ</b>ถ้าแม่ไม่ hypoxic เพราะไม่พบว่าผลของทารกดีขึ้น หญิงที่ SpO₂ 98% จึงได้ประโยชน์น้อย</li><li>ระวังให้น้ำเร็วในผู้ที่เป็น <b>preeclampsia หรือโรคหัวใจ</b> เพราะเสี่ยงน้ำท่วมปอด</li></ul>",
+       "points": [
+        "นอนตะแคง / เปลี่ยนท่า",
+        "หยุดหรือลด oxytocin",
+        {
+         "label": "ข้ออื่น (2 อย่าง)",
+         "any": [
+          "IV fluid bolus",
+          "แก้ความดันต่ำ / vasopressor",
+          "O₂ mask",
+          "Tocolytic",
+          "ตรวจภายใน / amnioinfusion"
+         ],
+         "need": 2
+        }
+       ],
+       "kw": [
+        [
+         "ตะแคง|เปลี่ยนท่า",
+         "lateral|reposition|position"
+        ],
+        [
+         "(หยุด|ลด|ปิด|off)\\s*oxytocin",
+         "(stop|discontinu|off|reduc|decreas)[a-z ]*oxytocin"
+        ],
+        [
+         [
+          "ให้น้ำ|สารน้ำ",
+          "iv fluid|crystalloid|bolus|nss|ringer|rls"
+         ],
+         [
+          "ความดันต่ำ",
+          "vasopressor|ephedrine|phenylephrine|hypotension"
+         ],
+         [
+          "ออกซิเจน",
+          "o2|o₂|oxygen"
+         ],
+         [
+          "ยาคลายมดลูก",
+          "terbutaline|tocoly"
+         ],
+         [
+          "ตรวจภายใน",
+          "cord prolapse|amnioinfusion|vaginal exam"
+         ]
+        ]
+       ],
+       "kimg": [
+        "ksak_41"
+       ],
+       "crit": [
+        0,
+        1
+       ],
+       "tags": [
+        "labor"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "set": "short ans รวม",
+   "ro": "",
+   "file": "M75BK",
+   "kfile": "M75BK",
+   "orig": "K44",
+   "page": 3,
+   "title": "A positive swab at a routine check",
+   "stem": "A 22-year-old nonpregnant woman has a new male partner and came for a routine sexual health check. She has no symptoms. Her cervix looks normal, and there is no cervical motion or adnexal tenderness. The vaginal swab NAAT is positive for Chlamydia trachomatis and negative for Neisseria gonorrhoeae. She has no drug allergy.",
+   "gray": "44. Chlamydial infection in Adolescent and adult",
+   "notes": "<b>โจทย์ที่พิมพ์ในไฟล์ (หน้า 3):</b> 44. Chlamydial infection in Adolescent and adult<br><b>คีย์/บันทึกในไฟล์:</b> ลายมือ: 44. Chlamydial infection in Adolescent and adult · Recommend : Doxycycline 100 mg po bid for 14 days / Azithromycin 1 g orally single dose · Alternative : Erythromycin base 500 mg orally four times a day for 14 days · (เขียนซ้ำข้างล่าง) Doxy 100 mg x bid 14 days / Azithromycin 1 g po single dose · Erythromycin 500 mg x 4 / day 14 days<br><b>ลายมือ/สไลด์ที่แปะ:</b> ทั้งข้อเป็นลายมือ (ดูรูป) ไม่มีสไลด์<br><b>ที่ปรับในเว็บ:</b> ไฟล์มีแค่หัวข้อกับคำตอบ ไม่มีโจทย์พิมพ์ เว็บตั้งคำถามและเคสให้ · ไฟล์เขียน 14 วัน เว็บตอบ 7 วันตาม CDC 2021 และ RTCOG 2565",
+   "interp": "ผล NAAT ยืนยัน <b>chlamydia ที่ปากมดลูกโดยไม่มีอาการ</b> ไม่ตั้งครรภ์ ไม่มี PID และตัด gonorrhea แล้ว จึงเหลือแค่ <b>เลือกยาและจำนวนวันให้ตรงระยะโรค</b> แล้วบอกยาสำรอง",
+   "trap": "จำเลข 14 วันของ PID มาใช้กับปากมดลูก ให้ถามตัวเองก่อนว่า<b>เจ็บมดลูกหรือปีกมดลูกไหม</b> ไม่เจ็บ = 7 วัน และอย่าใช้ NAAT ตรวจซ้ำเร็วกว่า <b>4 สัปดาห์</b> เพราะซากเชื้อทำให้บวกลวง แล้วผู้ป่วยถูกเข้าใจว่าดื้อยา ทั้งที่ผลบวกภายหลังมักมาจาก<b>ติดซ้ำจากคู่เดิม</b>",
+   "summary": [
+    "แกน: <b>doxycycline 100 mg bid 7 วัน</b> · ตั้งครรภ์ = <b>azithromycin 1 g ครั้งเดียว</b>",
+    "ตัวอย่างที่ใช้ตรวจ: <b>vaginal หรือ endocervical swab ส่ง NAAT</b> ชายใช้ first-catch urine · ถ้ามีอาการจะเห็น<b>มูกหนองและปากมดลูกแตะแล้วเลือดออกง่าย</b> หรือปัสสาวะแสบแต่เพาะเชื้อไม่ขึ้น",
+    "คัดกรองปีละครั้ง: หญิงที่มีเพศสัมพันธ์ <b>อายุ &lt; 25 ปี</b> หรืออายุมากกว่าแต่มีคู่ใหม่หรือหลายคู่",
+    "ตรวจโรคอื่นพร้อมกัน: <b>gonorrhea, syphilis, HIV</b> และ UPT ก่อนสั่งยา",
+    "คู่นอน: รักษาทุกคนที่มีเพศสัมพันธ์ใน <b>60 วัน</b> และงดจนครบ 7 วันหลังเริ่มรักษาทั้งคู่",
+    "ไม่รักษา: <b>PID, ท่อนำไข่ตัน, ectopic pregnancy</b> และทารกติดเชื้อที่ตาและปอดตอนคลอด",
+    "มีไข้ ปวดท้องน้อย หรือเจ็บเมื่อโยกปากมดลูก → เปลี่ยนเป็น<b>สูตร PID 14 วัน</b>"
+   ],
+   "opinion": "<b>ไม่เห็นด้วยกับจำนวนวันในไฟล์ ความมั่นใจสูง</b> คีย์เขียน doxycycline 14 วัน แต่ CDC 2021 และ RTCOG GY 65-024 ใช้ 7 วัน เรื่อง azithromycin แหล่งอ้างอิงต่างกัน RTCOG ให้ใช้แทนกันได้ CDC ให้เป็นทางเลือก ส่วน erythromycin เป็นสูตรเก่า ตอนสอบเขียน <b>doxycycline 7 วันเป็นตัวแรก</b> แล้วตามด้วย azithromycin",
+   "mnemonic": "<b>\"ปากมดลูก 7 · ปีกมดลูก 14 · ท้องกินเม็ดเดียวจบ\"</b> = cervicitis 7 วัน · PID 14 วัน · ตั้งครรภ์ azithromycin 1 g ครั้งเดียว",
+   "variants": [
+    "หญิง 24 ปี ครรภ์ 14 สัปดาห์ NAAT chlamydia บวก → <b>azithromycin 1 g ครั้งเดียว</b> และ test of cure ราว 4 สัปดาห์",
+    "หญิง 21 ปี NAAT บวกทั้ง gonorrhea และ chlamydia → <b>ceftriaxone 500 mg IM + doxycycline 7 วัน</b>",
+    "หญิง 23 ปี รักษาครบ 3 เดือน NAAT บวกอีก แฟนไม่เคยรักษา → <b>ติดซ้ำ</b> รักษาทั้งคู่ใหม่",
+    "หญิง 20 ปี chlamydia บวก ปวดท้องน้อย โยกปากมดลูกเจ็บ → <b>รักษาแบบ PID 14 วัน</b>"
+   ],
+   "page2": 3,
+   "sa": true,
+   "tags": [
+    "gyn"
+   ],
+   "sec": "Short answer",
+   "parts": [
+    {
+     "subs": [
+      {
+       "gray": "44. Chlamydial infection in Adolescent and adult — Recommend",
+       "q": "What is the recommended first-line antibiotic regimen for this infection?",
+       "marks": 6,
+       "ctx": "หญิง 22 ปี <b>ไม่ตั้งครรภ์ ไม่มีอาการ</b> ไม่มีเจ็บมดลูกหรือปีกมดลูก NAAT: chlamydia บวก gonorrhea ลบ ไม่แพ้ยา",
+       "qx": "เขียน<b>ยาตัวแรก 1 สูตร</b> ให้ครบชื่อ ขนาด ทางให้ ความถี่ และจำนวนวัน",
+       "rubric": "<b>ได้</b>: ชื่อยา ขนาด ความถี่ และ 7 วันถูก · <b>บางส่วน</b>: เขียน 14 วันตามไฟล์ หรือเขียน azithromycin 1 g ครั้งเดียว · <b>ไม่ได้</b>: ให้ ceftriaxone หรือ metronidazole เดี่ยว",
+       "key": "Doxycycline 100 mg po bid for 14 days / Azithromycin 1 g orally single dose",
+       "ans": "<b>Doxycycline 100 mg PO วันละ 2 ครั้ง นาน 7 วัน</b><br><i>ต้องยืนยันว่าไม่ตั้งครรภ์ก่อนให้</i> · กินหลังอาหารพร้อมน้ำมาก ไม่นอนทันที และเลี่ยงแดด<br><b>สั่งพร้อมกัน:</b> รักษาคู่นอนใน 60 วันที่ผ่านมา · งดเพศสัมพันธ์ 7 วันจนครบทั้งคู่ · ตรวจซ้ำที่ 3 เดือน",
+       "exp": "<ul><li><b>ทำไม doxycycline:</b> เชื้ออยู่<b>ในเซลล์</b> ต้องใช้ยาที่เข้าเซลล์และยับยั้งการสร้างโปรตีน ส่วน beta-lactam ได้ผลไม่ดี เพราะผนังเชื้อแทบไม่มี peptidoglycan ให้ยาจับ</li><li><b>ทำไม 7 วัน:</b> เชื้อแบ่งตัวช้าเป็นรอบ ยาต้องอยู่นานหลายรอบ แต่การติดเชื้อที่ปากมดลูกอย่างเดียวไม่ต้องถึง 14 วัน ซึ่งเป็นระยะของ <b>PID</b></li><li><b>ทำไมไม่เลือก azithromycin ก่อน:</b> CDC 2021 ย้ายไปเป็นทางเลือก เพราะ doxycycline กำจัดเชื้อได้ดีกว่า โดยเฉพาะที่<b>ทวารหนัก</b> ซึ่งหญิงติดร่วมได้โดยไม่บอกประวัติ</li><li>RTCOG GY 65-024 (2565) ให้ doxycycline 7 วัน <b>หรือ</b> azithromycin 1 g ครั้งเดียว เป็นยาที่ใช้ได้ทั้งคู่</li></ul>",
+       "points": [
+        "Doxycycline",
+        "100 mg วันละ 2 ครั้ง",
+        "นาน 7 วัน",
+        "รักษาคู่นอน / งดเพศสัมพันธ์"
+       ],
+       "kw": [
+        [
+         "ด็อกซี",
+         "doxy"
+        ],
+        [
+         "100[^0-9]{0,12}วันละ ?(2|สอง)",
+         "100 ?mg.{0,12}(bid|b\\.i\\.d|twice|12 ?h)"
+        ],
+        [
+         "7 วัน|เจ็ดวัน",
+         "(7|seven)[ -]?days?|x ?7"
+        ],
+        [
+         "คู่นอน|งดเพศ|งดร่วม",
+         "partner|abstain"
+        ]
+       ],
+       "kimg": [
+        "ksak_44"
+       ],
+       "flag": "⚠ คีย์เขียน doxycycline 14 วัน เว็บตอบ 7 วันตาม CDC 2021 และ RTCOG GY 65-024",
+       "crit": [
+        0
+       ],
+       "tags": [
+        "gyn"
+       ]
+      },
+      {
+       "gray": "44. Chlamydial infection in Adolescent and adult — Alternative",
+       "q": "Which alternative antibiotic regimens could be used if she cannot take the first-line drug?",
+       "marks": 4,
+       "ctx": "หญิงคนเดิม ติดเชื้อ chlamydia ที่ปากมดลูกโดยไม่มีอาการ <b>สมมติว่ากิน doxycycline ไม่ได้</b>",
+       "qx": "เขียน<b>ยาทางเลือก 2 สูตร</b> พร้อมขนาดและจำนวนวัน",
+       "rubric": "<b>ได้</b>: azithromycin 1 g ครั้งเดียว และ levofloxacin 7 วัน · <b>บางส่วน</b>: ถูกหนึ่งสูตร หรือเขียน erythromycin ตามไฟล์ · <b>ไม่ได้</b>: เขียน ceftriaxone หรือ penicillin ฉีด",
+       "key": "Erythromycin base 500 mg orally four times a day for 14 days",
+       "ans": "1) <b>Azithromycin 1 g PO ครั้งเดียว</b> — เลือกเมื่อกินยาไม่ครบ หรือ<b>ตั้งครรภ์</b> (เป็นตัวแรกในหญิงตั้งครรภ์)<br>2) <b>Levofloxacin 500 mg PO วันละครั้ง 7 วัน</b> — ห้ามใช้ในหญิงตั้งครรภ์<br><i>ในไฟล์:</i> erythromycin base 500 mg วันละ 4 ครั้ง เป็นทางเลือกใน guideline เก่า <b>CDC 2021 ไม่แนะนำแล้ว</b>",
+       "exp": "<table><tr><th>ยา</th> <th>ข้อดี</th> <th>ข้อเสีย</th></tr> <tr><td><b>Azithromycin</b></td> <td>กินครั้งเดียวต่อหน้าเจ้าหน้าที่ได้ ใช้ในครรภ์ได้</td> <td>ได้ผลต่ำกว่าที่ทวารหนัก และกระตุ้นให้ <i>M. genitalium</i> ดื้อยา</td></tr> <tr><td><b>Levofloxacin</b></td> <td>วันละครั้ง ได้ผลดี</td> <td>เลี่ยงในครรภ์ เสี่ยงเอ็นอักเสบ</td></tr> <tr><td><b>Erythromycin</b></td> <td>เคยใช้ในผู้ที่ใช้ตัวอื่นไม่ได้</td> <td>คลื่นไส้ ปวดท้องบ่อย กินวันละ 4 ครั้งจึง<b>กินไม่ครบ</b></td></tr></table><p>หญิงตั้งครรภ์ที่ใช้ azithromycin ไม่ได้ ให้ <b>amoxicillin 500 mg วันละ 3 ครั้ง 7 วัน</b> แล้วตรวจ test of cure ราว 4 สัปดาห์หลังรักษา ส่วนคนทั่วไปไม่ต้องตรวจ test of cure แต่ต้อง<b>ตรวจหาการติดซ้ำที่ 3 เดือน</b></p>",
+       "points": [
+        "Azithromycin 1 g ครั้งเดียว",
+        {
+         "label": "ทางเลือกที่สอง (1 อย่าง)",
+         "any": [
+          "Levofloxacin 500 mg วันละครั้ง 7 วัน",
+          "Erythromycin base 500 mg วันละ 4 ครั้ง (guideline เก่า)",
+          "Amoxicillin 500 mg วันละ 3 ครั้ง (เฉพาะตั้งครรภ์)"
+         ],
+         "need": 1
+        }
+       ],
+       "kw": [
+        [
+         "azithromycin 1 ?g",
+         "azithromycin.{0,12}(1 ?g|1,?000)"
+        ],
+        [
+         [
+          "levofloxacin",
+          "levoflox"
+         ],
+         [
+          "erythromycin",
+          "erythromycin"
+         ],
+         [
+          "amoxicillin",
+          "amoxicillin"
+         ]
+        ]
+       ],
+       "flag": "⚠ คีย์ให้ erythromycin 14 วัน ซึ่ง CDC 2021 ตัดออกแล้ว",
+       "crit": [
+        0
+       ],
+       "tags": [
+        "gyn"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "set": "short ans รวม",
+   "ro": "",
+   "file": "M75BK",
+   "kfile": "M75BK",
+   "orig": "K56",
+   "page": 4,
+   "title": "Comparing the progestins on two pill packs",
+   "stem": "A 24-year-old nulliparous nonsmoker with a BMI of 22 kg/m² wants to change her combined oral contraceptive pill. Her first pill contained norethisterone, a first-generation progestin derived from 19-nortestosterone. She has no history of venous thrombosis or migraine, and asks how the newer progestins of the same family are grouped.",
+   "gray": "56. 19-Nortestosterone gen 2nd / 3rd",
+   "notes": "<b>โจทย์ที่พิมพ์ในไฟล์ (หน้า 4):</b> 56. 19-Nortestosterone gen 2nd / 3rd<br><b>คีย์/บันทึกในไฟล์:</b> ลายมือ: 56. 19-Nortestosterone gen 2nd - Norgestrel, Levonorgestrel · 3rd - Desogestrel, Gestodene, Norgestimate<br><b>ลายมือ/สไลด์ที่แปะ:</b> ทั้งข้อเป็นลายมือ (ดูรูป) ไม่มีสไลด์<br><b>ที่ปรับในเว็บ:</b> ไฟล์มีแค่หัวข้อกับคำตอบ ไม่มีโจทย์พิมพ์ เว็บตั้งคำถามและเคสให้",
+   "interp": "หญิงอายุน้อยแข็งแรงขอเปลี่ยนยาคุม ข้อนี้ถามการจัดกลุ่ม progestin ที่มาจาก <b>19-nortestosterone</b> เฉพาะรุ่นที่ 2 และ 3 ตัวที่มาจากสารอื่น เช่น drospirenone <b>นับไม่ได้</b>แม้ใหม่กว่า",
+   "trap": "คำว่ารุ่นใหม่ทำให้เผลอแนะนำว่า<b>ปลอดภัยกว่า</b> เรื่องลิ่มเลือดกลับตรงข้าม และข้อห้ามของยาคุมรวมมาจาก <b>estrogen</b> เปลี่ยนรุ่น progestin แล้ว ผู้ที่เป็น migraine with aura หรือเคยมี VTE <b>ก็ยังใช้ไม่ได้</b>",
+   "summary": [
+    "แกน: รุ่น 2 = <b>norgestrel, levonorgestrel</b> · รุ่น 3 = <b>desogestrel, gestodene, norgestimate</b>",
+    "รุ่น 1: <b>norethisterone</b>, lynestrenol, ethynodiol diacetate",
+    "นอกตระกูลนี้: drospirenone (spironolactone) · <b>cyproterone, MPA, dydrogesterone</b> (สาย progesterone) · dienogest มักจัดเป็นรุ่น 4 แม้มาจาก 19-nortestosterone",
+    "ฤทธิ์ androgen: <b>LNG มากสุด</b> → norethisterone → desogestrel/gestodene น้อย → drospirenone ต้าน",
+    "VTE: <b>LNG และ norgestimate ต่ำกว่า</b> desogestrel, gestodene และ drospirenone ความเสี่ยงสูงสุดใน<b>ช่วงเดือนแรก ๆ</b> ของการใช้",
+    "ก่อนให้ยาคุมรวม: วัดความดัน ถาม <b>migraine with aura, VTE, สูบบุหรี่อายุ ≥ 35 ปี</b>",
+    "ใช้ progestin เดี่ยว: desogestrel POP · <b>etonogestrel/LNG implant</b> · LNG-IUD เมื่อห้าม estrogen"
+   ],
+   "opinion": "<b>เห็นด้วยกับไฟล์ทั้ง 5 ชื่อ ความมั่นใจสูง</b> ตรงกับการแบ่งมาตรฐาน จุดที่ควรรู้คือบางตำราจัด <b>norgestimate</b> ไว้ใกล้รุ่นที่ 2 เพราะให้ LNG ในร่างกายและ VTE ต่ำ ตอนสอบตอบตามคีย์ แล้วเติมหนึ่งบรรทัดว่ารุ่น 3 <b>androgen น้อยลงแต่ VTE สูงขึ้นเล็กน้อย</b>",
+   "mnemonic": "<b>\"รุ่น 2 = นอร์–เลโว · รุ่น 3 = เดโซ–เจส–เมต\"</b> = norgestrel, levonorgestrel · desogestrel, gestodene, norgestimate",
+   "variants": [
+    "หญิง 22 ปี กินยาคุม LNG แล้วสิวขึ้นมาก ไม่มีข้อห้าม estrogen → เปลี่ยนเป็น<b>รุ่นที่ 3 หรือ drospirenone</b>",
+    "หญิง 28 ปี เคยเป็น DVT ขอเปลี่ยนเป็นยาคุมรวมรุ่นใหม่ → <b>ห้ามยาคุมรวมทุกรุ่น</b> เสนอ LNG-IUD หรือ implant",
+    "หญิงให้นมบุตร 6 สัปดาห์ อยากกินยาคุม → <b>progestin-only pill</b> เช่น desogestrel",
+    "หญิง 20 ปี ถุงยางแตกเมื่อ 10 ชั่วโมงก่อน → <b>levonorgestrel 1.5 mg</b> ครั้งเดียว ซึ่งเป็นรุ่นที่ 2"
+   ],
+   "page2": 4,
+   "sa": true,
+   "tags": [
+    "gyn"
+   ],
+   "sec": "Short answer",
+   "parts": [
+    {
+     "subs": [
+      {
+       "gray": "56. 19-Nortestosterone gen 2nd",
+       "q": "Which two progestins are the second-generation derivatives of 19-nortestosterone?",
+       "marks": 4,
+       "ctx": "หญิง 24 ปี แข็งแรง ไม่สูบบุหรี่ ยาเดิมมี <b>norethisterone ซึ่งเป็นรุ่นที่ 1</b> อยากรู้จักรุ่นถัดไป",
+       "qx": "เขียน<b>ชื่อสามัญ 2 ตัว</b>ของรุ่นที่ 2 ไม่ใช่ชื่อการค้า ข้อละ 2 คะแนน",
+       "rubric": "<b>ได้</b>: ถูกทั้ง 2 ชื่อ · <b>บางส่วน</b>: ถูก 1 ชื่อ · <b>ไม่ได้</b>: ตอบ norethisterone หรือ drospirenone",
+       "key": "Norgestrel, Levonorgestrel",
+       "ans": "1) <b>Norgestrel</b> — สารผสมสองรูป (racemic) มีฤทธิ์เพียงครึ่งเดียว<br>2) <b>Levonorgestrel (LNG)</b> — รูปที่ออกฤทธิ์ของ norgestrel<br>ลักษณะกลุ่ม: <b>progestin แรง แต่มีฤทธิ์ androgen มากที่สุด</b>",
+       "exp": "<ul><li>Norgestrel เป็นส่วนผสมของสองโมเลกุลที่เป็นภาพสะท้อนกัน มีแค่ <b>levonorgestrel ที่จับตัวรับได้</b> จึงใช้ LNG ครึ่งขนาดได้ผลเท่ากัน</li><li>กลุ่มนี้เติม <b>ethyl group ที่คาร์บอนตำแหน่ง 13</b> เรียกว่า gonane จับ progesterone receptor แน่นกว่ารุ่นแรก (norethisterone ซึ่งเป็น estrane) และอยู่ในร่างกายนานกว่า</li><li>ยังจับ <b>androgen receptor และแย่งที่ SHBG</b> จึงมีสิวหรือหน้ามันในบางคน</li><li>ใช้จริง: ยาคุมรวม ยาคุมฉุกเฉิน <b>LNG 1.5 mg</b> และ LNG-IUD</li></ul>",
+       "points": [
+        "Levonorgestrel",
+        "Norgestrel"
+       ],
+       "kw": [
+        [
+         "levonorgestrel",
+         "levonorgestrel|\\bLNG\\b"
+        ],
+        [
+         "นอร์เจสเทรล",
+         "(^|[^a-z])norgestrel"
+        ]
+       ],
+       "kimg": [
+        "ksak_56"
+       ],
+       "crit": [
+        0
+       ],
+       "tags": [
+        "gyn"
+       ]
+      },
+      {
+       "gray": "56. 19-Nortestosterone gen 3rd",
+       "q": "Which three progestins are the third-generation derivatives of 19-nortestosterone?",
+       "marks": 6,
+       "ctx": "หญิงคนเดิม <b>ไม่มีประวัติลิ่มเลือดหรือไมเกรน</b> ถามถึงตัวที่ใหม่กว่ารุ่นที่ 2 ในตระกูลเดียวกัน",
+       "qx": "เขียน<b>ชื่อสามัญ 3 ตัว</b>ของรุ่นที่ 3 ข้อละ 2 คะแนน",
+       "rubric": "<b>ได้</b>: ถูกทั้ง 3 ชื่อ · <b>บางส่วน</b>: ถูก 1–2 ชื่อ หรือเขียน etonogestrel แทน desogestrel · <b>ไม่ได้</b>: ตอบ drospirenone, cyproterone acetate หรือ levonorgestrel",
+       "key": "Desogestrel, Gestodene, Norgestimate",
+       "ans": "1) <b>Desogestrel</b> (ตัวออกฤทธิ์คือ etonogestrel)<br>2) <b>Gestodene</b><br>3) <b>Norgestimate</b> (ตัวออกฤทธิ์คือ norelgestromin)<br>ลักษณะกลุ่ม: <b>ฤทธิ์ androgen น้อยลง</b> ดีต่อสิวและไขมัน แต่ desogestrel และ gestodene <b>เสี่ยง VTE สูงกว่า LNG</b> เล็กน้อย",
+       "exp": "<ul><li>ดัดแปลงต่อจาก LNG ให้<b>เลือกจับ progesterone receptor มากขึ้น</b> แย่ง SHBG น้อยลง estrogen ในเม็ดจึงเพิ่ม SHBG ได้เต็มที่ สิวลดลง</li><li><b>ทำไม VTE ต่างกัน:</b> estrogen ทำให้ตับสร้างปัจจัยแข็งตัวเพิ่ม progestin ที่มีฤทธิ์ androgen ช่วยหักล้างบางส่วน เมื่อฤทธิ์นี้น้อยลง ผลของ estrogen จึงเด่นขึ้น</li><li><b>Norgestimate เป็นข้อยกเว้น</b> ความเสี่ยง VTE ใกล้ LNG เพราะส่วนหนึ่งเปลี่ยนเป็น LNG ในร่างกาย</li><li>ความเสี่ยงสัมบูรณ์ยังต่ำในคนอายุน้อยที่แข็งแรง และ<b>ต่ำกว่าช่วงตั้งครรภ์และหลังคลอด</b></li><li>Etonogestrel ใช้ในยาฝังและวงแหวน · norelgestromin ใช้ในแผ่นแปะ</li></ul>",
+       "points": [
+        "Desogestrel (หรือ etonogestrel)",
+        "Gestodene",
+        "Norgestimate (หรือ norelgestromin)"
+       ],
+       "kw": [
+        [
+         "desogestrel",
+         "desogestrel|etonogestrel"
+        ],
+        [
+         "gestodene",
+         "gestoden"
+        ],
+        [
+         "norgestimate",
+         "norgestimat|norelgestromin"
+        ]
+       ],
+       "crit": [
+        0
+       ],
+       "tags": [
+        "gyn"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "set": "short ans รวม",
+   "ro": "",
+   "file": "M75BK",
+   "kfile": "M75BK",
+   "orig": "K59",
+   "page": 5,
+   "title": "Is it too early to refer this couple?",
+   "stem": "A 29-year-old woman and her 31-year-old husband have had intercourse two to three times a week without contraception for 14 months, and she has not conceived. Her menses are regular every 28 days. A friend told them that nobody is called infertile until two years have passed. The referral form asks whether they have primary infertility.",
+   "gray": "59. Primary infertility คืออะไร",
+   "notes": "<b>โจทย์ที่พิมพ์ในไฟล์ (หน้า 5):</b> 59. Primary infertility คืออะไร<br><b>คีย์/บันทึกในไฟล์:</b> ลายมือ: 59. Primary infertility คืออะไร – ภาวะที่ไม่มีการตั้งครรภ์เกิดขึ้น ใน 2 ปี โดยชายหญิงที่ไม่มีการคุมกำเนิดและมีเพศสัมพันธ์อย่างสม่ำเสมอ<br><b>ลายมือ/สไลด์ที่แปะ:</b> ทั้งข้อเป็นลายมือ (ดูรูป) ไม่มีสไลด์<br><b>ที่ปรับในเว็บ:</b> ไฟล์มีแค่หัวข้อกับคำตอบ ไม่มีโจทย์พิมพ์ เว็บตั้งคำถามและเคสให้ · ไฟล์ใช้ 2 ปี เว็บตอบ 12 เดือนตามเกณฑ์ปัจจุบัน",
+   "interp": "คู่สมรสพยายามมา 14 เดือนและถูกบอกว่าต้องรอ 2 ปี ข้อนี้ถาม<b>นิยาม</b> จุดตัดสินมีสองคำ คือ <b>12 เดือน</b> ที่บอกว่าเข้าเกณฑ์แล้ว และ <b>ไม่เคยตั้งครรภ์</b> ที่ทำให้เป็น primary",
+   "trap": "นับเวลาผิดจุดเริ่ม ต้องนับจาก<b>วันที่เลิกคุมกำเนิดและอยู่ด้วยกันจริง</b> ไม่ใช่วันแต่งงาน และอย่าคิดว่า primary แปลว่าเหตุมาจากฝ่ายหญิง ผู้ชายมีส่วนได้มากพอกัน จึงต้อง<b>ตรวจน้ำเชื้อพร้อมกันตั้งแต่แรก</b>",
+   "summary": [
+    "แกน: <b>ไม่เคยท้อง + ไม่คุมกำเนิด + เพศสัมพันธ์สม่ำเสมอ + 12 เดือน</b>",
+    "ปรับเวลา: <b>&lt; 35 ปี 12 เดือน · ≥ 35 ปี 6 เดือน · ≥ 40 ปี ทันที</b>",
+    "ไม่ต้องรอครบเวลาเมื่อ<b>ประจำเดือนห่างหรือขาด</b> เคยเป็น PID สงสัย endometriosis เคยได้เคมีบำบัด หรือฝ่ายชายมีโรคอัณฑะ",
+    "เหตุหลัก 4 กลุ่ม: <b>ไข่ไม่ตก · ท่อนำไข่และเยื่อบุช่องท้อง · ฝ่ายชาย · หาเหตุไม่พบ</b> จึงตรวจชุดแรก 3 อย่าง: <b>semen analysis · TVS · HSG</b> พร้อมดูว่าไข่ตกจากประวัติรอบเดือนหรือ mid-luteal progesterone",
+    "ค่าน้ำเชื้อ WHO 2021: <b>≥ 16 ล้าน/mL</b> · เคลื่อนที่รวม ≥ 42% · รูปร่างปกติ ≥ 4%",
+    "แนะนำทั้งคู่: folic acid 0.4 mg/วัน <b>หยุดบุหรี่ ลดแอลกอฮอล์</b> คุมน้ำหนัก และมีเพศสัมพันธ์ทุก 1–2 วันช่วงไข่ตก",
+    "รักษาตามเหตุ: ไข่ไม่ตก → <b>letrozole</b> · ท่อตันสองข้าง → IVF · น้ำเชื้อน้อยมาก → ICSI"
+   ],
+   "opinion": "<b>ไม่เห็นด้วยกับเลข 2 ปีในไฟล์ ความมั่นใจสูง</b> RTCOG GY 65-023 (2565) และ ACOG ใช้ 12 เดือน และ 6 เดือนเมื่อฝ่ายหญิงอายุ ≥ 35 ปี คีย์ยังขาดคำว่าไม่เคยตั้งครรภ์ ซึ่งเป็นหัวใจของคำว่า primary ส่วนเรื่องไม่คุมกำเนิดและสม่ำเสมอเขียนถูก ตอนสอบเขียน <b>1 ปี</b> และวงเล็บ 6 เดือนไว้",
+   "mnemonic": "<b>\"ไม่เคยท้อง ไม่คุม สม่ำเสมอ หนึ่งปี\"</b> — สามห้าลดครึ่ง (≥ 35 ปี = 6 เดือน) สี่สิบไม่ต้องรอ",
+   "variants": [
+    "หญิง 37 ปี ไม่เคยท้อง พยายามมา 7 เดือน → <b>เริ่มตรวจได้เลย</b> เพราะเกิน 6 เดือน",
+    "หญิง 30 ปี เคยท้องนอกมดลูก พยายามมา 13 เดือน → <b>secondary infertility</b> ตรวจท่อนำไข่ด้วย HSG",
+    "หญิง 26 ปี ไม่คุมกำเนิด 5 เดือน รอบเดือน 28 วัน → <b>ยังไม่เข้าเกณฑ์</b> แนะนำช่วงไข่ตกและ folic acid",
+    "หญิง 27 ปี ประจำเดือนมาปีละ 3 ครั้ง พยายามมา 4 เดือน → <b>ไม่ต้องรอ 1 ปี</b> หาเหตุไข่ไม่ตก"
+   ],
+   "page2": 5,
+   "sa": true,
+   "tags": [
+    "gyn",
+    "repro"
+   ],
+   "sec": "Short answer",
+   "parts": [
+    {
+     "subs": [
+      {
+       "gray": "59. Primary infertility คืออะไร",
+       "q": "What is the definition of primary infertility?",
+       "marks": 10,
+       "ctx": "หญิง 29 ปี สามี 31 ปี <b>ไม่คุมกำเนิด 14 เดือน</b> มีเพศสัมพันธ์สัปดาห์ละ 2–3 ครั้ง ประจำเดือนปกติ ยังไม่ท้อง",
+       "qx": "เขียน<b>นิยาม 1–2 ประโยค</b> ให้มีประวัติตั้งครรภ์ ระยะเวลา และเงื่อนไขเรื่องเพศสัมพันธ์",
+       "rubric": "<b>ได้</b>: ครบว่าไม่เคยตั้งครรภ์ + 12 เดือน + เพศสัมพันธ์สม่ำเสมอไม่คุมกำเนิด · <b>บางส่วน</b>: ใช้ 2 ปีตามไฟล์ หรือขาดว่าไม่เคยตั้งครรภ์ · <b>ไม่ได้</b>: นิยามเป็นแท้งซ้ำ หรือเป็นหมันถาวร",
+       "key": "ภาวะที่ไม่มีการตั้งครรภ์เกิดขึ้น ใน 2 ปี โดยชายหญิงที่ไม่มีการคุมกำเนิดและมีเพศสัมพันธ์อย่างสม่ำเสมอ",
+       "ans": "<b>Primary infertility</b> = คู่ที่<b>ฝ่ายหญิงไม่เคยตั้งครรภ์มาก่อนเลย</b> และยังไม่ตั้งครรภ์หลัง<b>มีเพศสัมพันธ์สม่ำเสมอโดยไม่คุมกำเนิดครบ 12 เดือน</b><br>• <b>ฝ่ายหญิงอายุ ≥ 35 ปี ใช้ 6 เดือน</b> ก็เริ่มตรวจได้<br>• อายุ ≥ 40 ปี หรือมีเหตุชัด เช่น ประจำเดือนขาด → ตรวจหรือส่งต่อทันที<br>• ต่างจาก <b>secondary infertility</b> ที่เคยตั้งครรภ์มาก่อน ไม่ว่าจบแบบคลอด แท้ง หรือ ectopic<br><b>ใช้กับคู่นี้:</b> 29 ปี ครบ 14 เดือนแล้ว เข้าเกณฑ์ infertility ถ้าไม่เคยตั้งครรภ์เลย = primary",
+       "exp": "<p>นิยามมี <b>4 ส่วน</b> ตรวจทีละส่วน</p><ul><li><b>ไม่เคยตั้งครรภ์</b> เป็นส่วนที่ทำให้เป็นคำว่า primary ไฟล์ไม่ได้เขียนตรงนี้ชัด</li><li><b>เพศสัมพันธ์สม่ำเสมอ</b> แนะนำทุก 1–2 วันช่วงไข่ตก ถ้าอยู่คนละจังหวัดยังนับเวลาไม่ได้</li><li><b>ไม่คุมกำเนิด</b> นับเวลาตั้งแต่หยุดวิธีคุม</li><li><b>เวลา 12 เดือน</b> เพราะคู่ปกติส่วนใหญ่ท้องได้ภายในปีแรก เลยจุดนี้โอกาสมีเหตุผิดปกติจึงสูงพอที่จะคุ้มค่าตรวจ</li></ul><p><b>ทำไม ≥ 35 ปีใช้ 6 เดือน:</b> จำนวนและคุณภาพไข่ลดเร็ว รอครบปีทำให้เสียโอกาสรักษา RTCOG GY 65-023 (2565), ACOG CO 781 (2019) และ ASRM (2023) ตรงกันที่ 12 และ 6 เดือน ส่วน <b>2 ปีเป็นเกณฑ์เก่า</b>ที่เคยใช้ในงานระบาดวิทยา</p>",
+       "points": [
+        "ไม่เคยตั้งครรภ์มาก่อน",
+        "12 เดือน / 1 ปี",
+        "เพศสัมพันธ์สม่ำเสมอ",
+        "ไม่คุมกำเนิด",
+        "อายุ ≥ 35 ปี ใช้ 6 เดือน"
+       ],
+       "kw": [
+        [
+         "ไม่เคย(ตั้งครรภ์|ท้อง)",
+         "never (been pregnant|conceived|had a pregnancy)|no (previous|prior) pregnanc"
+        ],
+        [
+         "12 เดือน|1 ปี|หนึ่งปี",
+         "(12|twelve)[ -]months?|(1|one)[ -]year"
+        ],
+        [
+         "สม่ำเสมอ",
+         "regular"
+        ],
+        [
+         "ไม่(ได้)?คุมกำเนิด|ไม่มีการคุมกำเนิด",
+         "unprotected|without contracepti|no contracepti"
+        ],
+        [
+         "6 เดือน",
+         "6[ -]months?|six months"
+        ]
+       ],
+       "kimg": [
+        "ksak_59"
+       ],
+       "flag": "⚠ คีย์ใช้ 2 ปี เว็บตอบ 12 เดือน (6 เดือนเมื่อฝ่ายหญิงอายุ ≥ 35 ปี) ตามเกณฑ์ปัจจุบัน",
+       "crit": [
+        0,
+        1
+       ],
+       "tags": [
+        "gyn",
+        "repro"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "short": {
+  "MEQ:short ans รวม||K27": "A 24-year-old woman with PCOS, BMI 31 kg/m² and a dark velvety neck has acne, facial hair and a mildly raised testosterone.",
+  "MEQ:short ans รวม||K34": "A 56-year-old woman, 6 years after menopause, has had yellowish vaginal discharge needing a daily pad for 2 months. Not yet examined.",
+  "MEQ:short ans รวม||K40": "A 26-year-old G1P0 is unsure of her last period. Ultrasonography shows one intrauterine embryo with a crown–rump length of 15 mm.",
+  "MEQ:short ans รวม||K41": "A 28-year-old G1P0 at 39 weeks, supine on oxytocin with BP 92/54 and 6 contractions/10 min, has recurrent late decelerations.",
+  "MEQ:short ans รวม||K44": "A 22-year-old nonpregnant woman without symptoms has a NAAT positive for Chlamydia and negative for gonorrhea. No drug allergy.",
+  "MEQ:short ans รวม||K56": "A 24-year-old healthy nonsmoker on a norethisterone pill, a first-generation progestin, asks about newer ones of the same family.",
+  "MEQ:short ans รวม||K59": "A 29-year-old woman has not conceived after 14 months of regular unprotected sex. The referral form asks about primary infertility."
+ },
+ "long": []
+}
