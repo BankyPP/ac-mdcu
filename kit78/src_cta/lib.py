@@ -21,7 +21,7 @@ class U:
   def A(s,n,why='',sum=(),wrong=None,trap='',var=None,op=''):
     """เติมความรู้ให้ข้อที่ยังสั้น: why แทรกก่อนคำจากไฟล์ · sum ต่อท้าย · wrong แทรกก่อน ' — จะถูก/ไม่มีสถานการณ์' · trap ต่อท้าย · var แทนทั้งชุด"""
     q=next(x for x in s.q if x['n']==n)
-    if why:i=q['why'].rindex(' · ไฟล์');q['why']=q['why'][:i]+' '+why+q['why'][i:]
+    if why:i=q['why'].rindex(' · ไฟล์' if ' · ไฟล์' in q['why'] else ' · ');q['why']=q['why'][:i]+' '+why+q['why'][i:]
     q['summary']=list(q['summary'])+list(sum)
     for k,t in (wrong or {}).items():i=q['wrong'][k].rindex(' — ');q['wrong'][k]=q['wrong'][k][:i]+' '+t+q['wrong'][k][i:]
     if trap:q['trap']+=' '+trap
