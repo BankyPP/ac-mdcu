@@ -42,12 +42,12 @@
    "สายขาด: <b>รอมดลูกหด หรือล้วงรก</b>",
    "Membrane ค้าง: <b>จับด้วย ring forceps หมุนออก</b>"
   ],
-  "opinion": "มั่นใจ<b>สูง</b> ไฟล์ให้แค่ชื่อวิธี รายละเอียดมือมาจากตำรา บางเล่มแยก Brandt-Andrews ออกจากการดึงสายว่าเน้นดันมดลูกขึ้นขณะสายแค่ตึงไว้ ไม่ดึง แต่หลักร่วมที่ห้ามพลาดคือ<b>มือบนดันขึ้นกันมดลูกปลิ้น</b> ในทุกวิธี ที่สอน",
+  "opinion": "มั่นใจ<b>สูง</b> ไฟล์ให้แค่ชื่อวิธี รายละเอียดมือมาจากตำรา บางเล่มแยก Brandt-Andrews ออกจากการดึงสายว่าเน้นดันมดลูกขึ้นขณะสายแค่ตึงไว้ ไม่ดึง แต่หลักร่วมที่ห้ามพลาดคือ<b>มือบนดันขึ้นกันมดลูกปลิ้น</b> จุดนี้ทุกเล่มเห็นตรงกัน",
   "mnemonic": "<b>\"บนดันขึ้น ล่างดึงเบา\"</b> — แรงสวนทางกันมดลูกปลิ้นในการทำคลอดรก",
   "guide": "RTCOG OB 63-020: การป้องกันและรักษาภาวะตกเลือดหลังคลอด (2563); Williams Obstetrics 26th ed. 2022 (Vaginal Delivery); WHO Recommendations for the Prevention and Treatment of Postpartum Haemorrhage (2012)",
   "variants": [
    "ดึงสายเบา ๆ 40 วินาทีแล้วรกไม่เลื่อน มดลูกเริ่มคลาย ทำอย่างไรต่อ → <b>หยุดดึง รอมดลูกหดรอบใหม่</b>",
-   "รกโผล่แล้วแต่เยื่อหุ้มเริ่มฉีก ควรช่วยให้ออกครบอย่างไร และแม่เลือดไม่ออก → <b>หมุนรกช้า ๆ ให้เยื่อบิดเป็นเกลียว</b>",
+   "รกโผล่แล้ว แม่เลือดไม่ออก แต่เยื่อหุ้มเริ่มฉีก ควรช่วยให้ออกครบอย่างไร → <b>หมุนรกช้า ๆ ให้เยื่อบิดเป็นเกลียว</b>",
    "ในสามขั้นของ active management ขั้นใดลดตกเลือดได้มากที่สุด → <b>ให้ oxytocin</b>",
    "มดลูกปลิ้นออกมาโดยรกยังติดอยู่ ควรแกะรกออกก่อนดันกลับหรือไม่ → <b>ไม่ ให้ดันกลับทั้งรก</b>"
   ]
@@ -62,7 +62,7 @@
   "stem": "The placenta has been delivered complete, but the uterus of a 36-year-old G4P4 woman feels soft and boggy above the umbilicus. Blood is trickling steadily. What is the first thing that the hands should do?",
   "opts": [
    "Pack the vagina tightly",
-   "Explore the cervix with ring forceps",
+   "Explore the whole cervix with two ring forceps",
    "Apply pressure over the aorta",
    "Massage the fundus until it becomes firm",
    "Press the bladder for 20 minutes"
@@ -95,7 +95,7 @@
    "มดลูกแข็ง + เลือดสด: <b>หาแผลฉีก</b>",
    "หลังคลอดปกติ: มดลูก <b>แข็ง อยู่ใกล้สะดือ</b>"
   ],
-  "opinion": "มั่นใจ<b>สูง</b> ไฟล์ให้คลึงทุกรายหลังรกคลอด ส่วนแนวทาง WHO ไม่แนะนำให้คลึงต่อเนื่องในคนที่<b>ได้ oxytocin แล้วและมดลูกแข็งดี</b> แค่ตรวจความแข็งเป็นระยะ แต่เมื่อมดลูกนุ่มแบบรายนี้ทุกแหล่งให้คลึงทันทีเหมือนกัน ทุกประการ",
+  "opinion": "มั่นใจ<b>สูง</b> ไฟล์ให้คลึงทุกรายหลังรกคลอด ส่วนแนวทาง WHO ไม่แนะนำให้คลึงต่อเนื่องในคนที่<b>ได้ oxytocin แล้วและมดลูกแข็งดี</b> แค่ตรวจความแข็งเป็นระยะ แต่เมื่อมดลูกนุ่มแบบรายนี้ทุกแหล่งให้คลึงทันทีเหมือนกัน จึงตอบข้อนี้ได้โดยไม่ต้องลังเล",
   "mnemonic": "<b>\"นุ่มคลึง แข็งหาแผล\"</b> — ความแข็งของมดลูกบอกว่ามือต้องไปที่ไหนก่อน",
   "guide": "RTCOG OB 63-020: การป้องกันและรักษาภาวะตกเลือดหลังคลอด (2563); ACOG Practice Bulletin No. 183: Postpartum Hemorrhage (2017); Williams Obstetrics 26th ed. 2022 (Obstetrical Hemorrhage)",
   "variants": [
@@ -171,7 +171,7 @@
    "Central insertion; it is the usual pattern",
    "Velamentous insertion; the vessels may tear or be compressed",
    "Battledore insertion; it always causes previa",
-   "Circumvallate insertion; it prevents placental separation",
+   "Circumvallate insertion; it prevents the placenta from separating",
    "True knot; it is caused by a long cord"
   ],
   "ans": 1,
@@ -223,7 +223,7 @@
   "opts": [
    "Membranes may be retained; inspect the cervix and observe",
    "The membranes are always incomplete, so ignore it",
-   "The fetus had oligohydramnios, so order renal ultrasound",
+   "The fetus had oligohydramnios, so order a renal ultrasound now",
    "Placenta accreta is proven, so remove the uterus",
    "The rupture site was high, so a cesarean was needed"
   ],
@@ -255,14 +255,14 @@
    "ดูหลอดเลือดที่<b>ขาดห้วนตรงขอบ</b> = รกน้อยค้าง",
    "เยื่อสีเขียว: <b>meconium</b> · ขุ่นเหม็น: <b>ติดเชื้อ</b>"
   ],
-  "opinion": "มั่นใจ<b>สูง</b>ว่าต้องเฝ้าดู ไฟล์ให้ตรวจแต่ไม่บอกขั้นถัดไป เรื่องให้ยาปฏิชีวนะหรือยาบีบมดลูกเพิ่มเพราะเยื่อค้าง<b>ไม่มีหลักฐานชัด</b> จึงไม่ควรตอบว่าต้องให้ทุกราย ให้ตอบตรวจ บันทึก เฝ้า และนัดสัญญาณกลับมา ให้ชัด ทุกราย",
+  "opinion": "มั่นใจ<b>สูง</b>ว่าต้องเฝ้าดู ไฟล์ให้ตรวจแต่ไม่บอกขั้นถัดไป เรื่องให้ยาปฏิชีวนะหรือยาบีบมดลูกเพิ่มเพราะเยื่อค้าง<b>ไม่มีหลักฐานชัด</b> จึงไม่ควรตอบว่าต้องให้ทุกราย ให้ตอบตรวจ บันทึก เฝ้า และนัดสัญญาณกลับมา เท่านี้ก็ดูแลได้ปลอดภัยแล้ว",
   "mnemonic": "<b>\"ต่อถุงให้เต็มใบ ขาดไปต้องตามหา\"</b> — ตรวจ membrane ว่าครบและรอยแตกอยู่ไหน",
   "guide": "Williams Obstetrics 26th ed. 2022 (Placental Abnormalities; Vaginal Delivery); ACOG Practice Bulletin No. 183: Postpartum Hemorrhage (2017)",
   "variants": [
-   "รอยแตกของถุงอยู่ชิดขอบรกพอดีหลังคลอดเอง บอกอะไรเรื่องตำแหน่งรก ของมดลูก → <b>รกอยู่ในส่วนล่างของมดลูก</b>",
+   "รอยแตกของถุงอยู่ชิดขอบรกพอดีหลังคลอดเอง บอกอะไรเรื่องตำแหน่งรกในมดลูก → <b>รกอยู่ในส่วนล่างของมดลูก</b>",
    "เยื่อขาดไปส่วนหนึ่งและมดลูกนุ่มเลือดออกไม่หยุดแม้ให้ยา ทำอะไรต่อ → <b>สำรวจโพรงมดลูกเอาชิ้นค้างออก</b>",
-   "วันที่ 4 หลังคลอด ไข้ น้ำคาวปลาเหม็น เคยบันทึกว่าเยื่อไม่ครบ นึกถึงอะไร หลังกลับบ้าน → <b>endometritis</b>",
-   "ชั้นใดของเยื่อหุ้มทารกอยู่ติดกับน้ำคร่ำ และอยู่ในสุด → <b>amnion</b>"
+   "กลับบ้านแล้ว วันที่ 4 มีไข้ น้ำคาวปลาเหม็น เคยบันทึกว่าเยื่อไม่ครบ นึกถึงอะไร → <b>endometritis</b>",
+   "เยื่อหุ้มทารกมีสองชั้น ชั้นในสุดที่อยู่ติดกับน้ำคร่ำคือชั้นใด → <b>amnion</b>"
   ]
  }
 ]

@@ -11,7 +11,7 @@
   "opts": [
    "Vasovagal syncope",
    "Spinal headache",
-   "Uterine atony alone",
+   "Hemorrhage from uterine atony",
    "Panic attack",
    "Amniotic fluid embolism"
   ],
@@ -43,7 +43,7 @@
    "แยกจาก PE: <b>PE ไม่มี DIC</b>",
    "แยกจากช็อกเลือดออก: <b>เลือดมาก่อน</b>"
   ],
-  "opinion": "มั่นใจ<b>สูง</b> ลำดับเวลาตรงกับเกณฑ์วิจัยของโรคนี้ครบทุกข้อ ไฟล์ไม่ได้เอ่ยถึง แต่การเฝ้าทุก 15 นาทีคือสิ่งที่ทำให้มีโอกาสรอด ในชีวิตจริงให้เริ่ม<b>กู้ชีพก่อนตั้งชื่อโรค</b> เพราะการรักษาช่วงแรกเหมือนกันทุกสาเหตุ แทบทั้งหมด",
+  "opinion": "มั่นใจ<b>สูง</b> ลำดับเวลาตรงกับเกณฑ์วิจัยของโรคนี้ครบทุกข้อ ไฟล์ไม่ได้เอ่ยถึง แต่การเฝ้าทุก 15 นาทีคือสิ่งที่ทำให้มีโอกาสรอด ในชีวิตจริงให้เริ่ม<b>กู้ชีพก่อนตั้งชื่อโรค</b> เพราะการรักษาช่วงแรกเหมือนกันทุกสาเหตุ ชื่อโรคค่อยตามมาทีหลังได้",
   "mnemonic": "<b>\"หายใจไม่ออก ล้ม แล้วเลือดไม่หยุด\"</b> — ลำดับสามขั้นของ amniotic fluid embolism",
   "guide": "SMFM Clinical Guideline No. 9: Amniotic Fluid Embolism (2016); Williams Obstetrics 26th ed. 2022 (Obstetrical Hemorrhage); ACOG Practice Bulletin No. 183: Postpartum Hemorrhage (2017)",
   "variants": [
@@ -67,7 +67,7 @@
    "Intravenous penicillin G from now until delivery",
    "Cesarean delivery instead of antibiotics",
    "Vaginal chlorhexidine wash only",
-   "Treatment of the newborn only if fever develops"
+   "Treatment of the newborn, but only if fever develops"
   ],
   "ans": 1,
   "tags": [
@@ -117,7 +117,7 @@
   "out": 1,
   "stem": "A 39-year-old woman with four previous low transverse cesareans arrives contracting at 37 weeks. She says that she has heard that vaginal birth after cesarean is safe. The placenta is anterior and low. Which plan is most appropriate?",
   "opts": [
-   "Labor with oxytocin because the scars are transverse",
+   "Labor with oxytocin because all of the previous scars are transverse",
    "Home birth with a midwife",
    "Repeat cesarean with preparation for placenta accreta spectrum",
    "Vacuum delivery at 6 cm",
@@ -211,7 +211,7 @@
    "ทำ pudendal block แล้วต้องล้วงรก ผู้ป่วยยังเจ็บมากเพราะเหตุใด → <b>ยาไม่คลุมมดลูกที่ใช้เส้นประสาท T10–L1</b>",
    "หลังฉีด pudendal block 2 ชั่วโมง ปวดก้นและช่องคลอดข้างเดียวมาก ชีพจรเร็ว นึกถึงอะไร → <b>hematoma</b>",
    "จะแทงเข็มไขสันหลังก่อนผ่าคลอด ใช้กระดูกใดหาระดับ L4 → <b>iliac crest</b>",
-   "เส้นประสาทใดรับความรู้สึกฝีเย็บในระยะที่สองของการคลอด เป็นหลัก → <b>pudendal nerve S2–S4</b>"
+   "เส้นประสาทหลักที่รับความรู้สึกฝีเย็บในระยะที่สองของการคลอดคือเส้นใด → <b>pudendal nerve S2–S4</b>"
   ]
  },
  {
@@ -258,14 +258,14 @@
    "สงสัยตัวโตอย่างเดียว: <b>ไม่ชักนำก่อน 39 สัปดาห์</b>",
    "เตรียม <b>ทีมแก้ไหล่ติด</b>ทุกรายที่ตัวโต"
   ],
-  "opinion": "มั่นใจ<b>สูง</b>เรื่องตัวเลข เพราะ ACOG และตำราใช้ตรงกัน ไฟล์ยกตัวอย่างความผิดปกติว่าศีรษะใหญ่ ไม่ได้พูดถึงทารกตัวโต จึงเพิ่มไว้ คนเอเชียตัวเล็กกว่า หลายแห่งในไทยใช้เส้นที่<b>ต่ำกว่านี้เล็กน้อย</b>ตามดุลพินิจ ของทีม",
+  "opinion": "มั่นใจ<b>สูง</b>เรื่องตัวเลข เพราะ ACOG และตำราใช้ตรงกัน ไฟล์ยกตัวอย่างความผิดปกติว่าศีรษะใหญ่ ไม่ได้พูดถึงทารกตัวโต จึงเพิ่มไว้ คนเอเชียตัวเล็กกว่า หลายแห่งในไทยใช้เส้นที่<b>ต่ำกว่านี้เล็กน้อย</b>ตามดุลพินิจ และตามข้อมูลของแต่ละคน",
   "mnemonic": "<b>\"หวานสี่ห้า ไม่หวานห้าพัน\"</b> — น้ำหนักทารกที่เสนอผ่าคลอดเพื่อเลี่ยงไหล่ติด",
   "guide": "ACOG Practice Bulletin No. 216: Macrosomia (2020); ACOG Practice Bulletin No. 190: Gestational Diabetes Mellitus (2018); Williams Obstetrics 26th ed. 2022 (Fetal-Growth Disorders; Diabetes Mellitus)",
   "variants": [
    "แม่ไม่เป็นเบาหวาน ทารกประมาณ 4,600 g ครรภ์ 39 สัปดาห์ เคยคลอดเอง แผนที่เหมาะคือ → <b>ลองคลอดทางช่องคลอดได้</b>",
-   "GDM คุมด้วยอาหารได้ดี ทารก 3,400 g ที่ 38 สัปดาห์ ควรให้คลอดเมื่อไร และไม่ใช้ยา → <b>39–40+6 สัปดาห์</b>",
+   "GDM คุมด้วยอาหารได้ดีไม่ใช้ยา ทารก 3,400 g ที่ 38 สัปดาห์ ควรให้คลอดเมื่อไร → <b>39–40+6 สัปดาห์</b>",
    "ทารกแม่เบาหวานอายุ 1 ชั่วโมง สั่น ซึม ดูดนมไม่ดี ตรวจอะไรก่อน → <b>ระดับน้ำตาลในเลือด</b>",
-   "แม่ไม่เป็นเบาหวาน ทารกประมาณ 5,200 g ควรเสนออะไร แก่เธอก่อนเจ็บครรภ์ → <b>ผ่าคลอด</b>"
+   "แม่ไม่เป็นเบาหวาน ทารกประมาณ 5,200 g ก่อนเจ็บครรภ์ควรเสนออะไรแก่เธอ → <b>ผ่าคลอด</b>"
   ]
  }
 ]

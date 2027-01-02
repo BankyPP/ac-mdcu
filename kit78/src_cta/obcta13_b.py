@@ -2,7 +2,7 @@ from lib import *
 from refs13 import *
 u=U('obcta13','b');B,E,A=u.B,u.E,u.A
 B(6,['a6'],['APH','Operative delivery'],'A 33-year-old woman at 38 weeks asks for a vaginal birth. Her first child was born by cesarean at 27 weeks through a vertical incision extending into the upper uterine segment. Which counseling point is most important?',
-['She may labor if the interval exceeds 2 years','She should have a planned repeat cesarean before labor','She needs a trial of labor with oxytocin','Her scar is safer than a low transverse scar','Only the skin scar determines the route'],1,
+['She may labor if the interval exceeds 2 years','She should have a planned repeat cesarean before labor','She needs a trial of labor with oxytocin','Her scar is safer for labor than a low transverse uterine scar','Only the skin scar determines the route'],1,
 [('r003','- เคยมีประวัติผ่าตัดมดลูกที่เสี่ยงต่อมดลูกแตกขณะเจ็บครรภ์คลอด เช่น classical (vertical) uterine incisions, multiple prior C-sections, หรือ prior uterine rupture')],pt='prep')
 E(interp='ครรภ์ 38 สัปดาห์อยากคลอดเอง แต่<b>ครรภ์แรกผ่าแบบแนวตั้งถึงส่วนบนของมดลูก</b> คือ classical — ถามคำแนะนำที่สำคัญที่สุด ต้องรู้ว่าตำแหน่งแผลบนมดลูกกำหนดความเสี่ยงมดลูกแตก',
 why='มดลูกมีสองส่วนที่ทำงานต่างกัน <b>ส่วนบน</b>เป็นกล้ามเนื้อหนาที่หดตัวแรงทุกครั้งที่บีบ <b>ส่วนล่าง</b>บางและยืดตามอย่างเดียว แผล low transverse อยู่ส่วนล่าง ตอนเจ็บครรภ์จึงถูกแรงน้อย แต่แผล classical พาดอยู่บนเครื่องยนต์ แผลเป็นซึ่งไม่ยืดหยุ่นถูกดึงแยกทุกสองสามนาที เหมือนรอยเย็บบนลูกโป่งที่สูบลมซ้ำ ๆ โอกาส<b>มดลูกแตกราว 4–9%</b> เทียบกับไม่ถึง 1% ของแผลแนวขวาง และที่ร้ายกว่านั้นคือแตกได้<b>ก่อนเจ็บครรภ์</b>ด้วย จึงต้องนัดผ่าคลอดซ้ำก่อนเริ่มเจ็บ โดยทั่วไปที่ 36–37 สัปดาห์ รายนี้ 38 สัปดาห์แล้วควรผ่าโดยไม่รอ และบอกเธอว่าถ้าปวดท้อง เลือดออก หรือลูกดิ้นน้อยลงต้องมาทันที ต้องขอใบผ่าตัดเดิมมาดูเสมอ เพราะแผลหน้าท้องแนวขวางไม่ได้บอกแผลบนมดลูก · ไฟล์จัดเป็นข้อห้ามเด็ดขาด เช่น <b>"classical (vertical) uterine incisions, multiple prior C-sections, หรือ prior uterine rupture"</b>',
@@ -70,7 +70,7 @@ variants=['ทารก gastroschisis ครรภ์ 37 สัปดาห์ �
 A(9,why='ถ้าตรวจพบตั้งแต่ก่อนเจ็บควรนัดผ่าล่วงหน้า ไม่ปล่อยให้เริ่มเจ็บแบบรายนี้ เพราะทีมผ่าตัดเด็กอาจไม่พร้อมกลางดึก',wrong=dict(A='การผ่าคลอดในรายนี้ทำเพื่อเลี่ยงการติด ไม่ใช่เพื่อเพิ่มออกซิเจน',C='น้ำในโพรงสมองเกิดจากทางไหลของน้ำหล่อสมองตัน',D='ศีรษะที่ลอยสูงยังเพิ่มโอกาสสายสะดือย้อยตอนน้ำเดิน',E='ถ้าความดันตกให้หาเหตุอื่น เช่น เลือดออก'))
 
 B(10,['a10'],['Labor','Operative delivery'],'A 29-year-old woman at 38 weeks has a frank breech fetus, a normal pelvis, and an estimated weight of 3,000 g. She is not in labor and has intact membranes. She asks whether breech is an absolute barrier to vaginal birth. Which answer is most accurate?',
-['Yes, no breech fetus can be born vaginally','No, breech and cephalic births carry equal risk','No, it is a relative barrier, and version may be offered','Yes, unless forceps are applied to the fetal buttocks','No, provided that oxytocin is started without delay'],2,
+['Yes, no breech fetus can be born vaginally','No, because breech and cephalic births carry equal risk','No, it is a relative barrier, and version may be offered','Yes, unless forceps are applied to the fetal buttocks','No, provided that oxytocin is started without delay'],2,
 [('r003','ข้อห้ามโดยอนุโลม (Relative contraindication) - ทารกอยู่ในท่าก้น (breech presentation)')],pt='prep')
 E(interp='ครรภ์ 38 สัปดาห์ <b>frank breech เชิงกรานปกติ ทารก 3,000 g ยังไม่เจ็บ</b> ถามว่าห้ามเด็ดขาดไหม — ถามชั้นของข้อห้าม คือแยก "โดยอนุโลม" ออกจาก "เด็ดขาด" แล้วบอกทางเลือก',
 why='ท่าก้นคลอดเองได้จริง แต่ลำดับกลับหัว ส่วนที่เล็กและนิ่มออกก่อน แล้ว<b>ศีรษะซึ่งใหญ่และแข็งที่สุดออกท้ายสุด</b> โดยไม่มีเวลาให้ค่อย ๆ ปรับรูป เหมือนถอดเสื้อคอเต่าทางเท้า ตัวผ่านง่ายแต่ค้างที่คอ ตอนนั้นสายสะดือถูกกดแล้วทารกมีเวลาไม่กี่นาที อันตรายนี้ขึ้นกับเงื่อนไข ชนิดก้น ขนาดทารก เชิงกราน และมือผู้ทำ จึงจัดเป็น<b>ข้อห้ามโดยอนุโลม</b> ไม่ใช่เด็ดขาดอย่างท่าขวาง ในคนที่ยังไม่เจ็บและถุงน้ำดีแบบรายนี้ ทางเลือกแรกคือ <b>external cephalic version ตั้งแต่ 37 สัปดาห์</b> สำเร็จราวครึ่งหนึ่งขึ้นไป ถ้าสำเร็จก็คลอดท่าศีรษะได้ตามปกติ ถ้าไม่สำเร็จหรือไม่เลือก ให้คุยระหว่างผ่าคลอดกับคลอดทางช่องคลอดแบบคัดเลือกโดยผู้ชำนาญ ในทางปฏิบัติส่วนใหญ่จบที่ผ่าคลอดเพราะคนที่ทำเป็นมีน้อยลง · ไฟล์จัดไว้ใต้ข้อห้ามโดยอนุโลมว่า <b>"ทารกอยู่ในท่าก้น (breech presentation)"</b>',
@@ -86,11 +86,12 @@ guide=BR+'; '+ECV+'; '+W('Breech Delivery'),
 variants=['Footling breech 38 สัปดาห์ เจ็บครรภ์ ปากมดลูกเปิด 5 cm วางแผนอย่างไร → <b>ผ่าคลอด</b>','ท่าก้น 37 สัปดาห์ รกคลุม os ทำ external cephalic version ได้หรือไม่ → <b>ไม่ได้ เพราะต้องผ่าคลอดอยู่แล้ว</b>','หมุนทารกสำเร็จที่ 37 สัปดาห์ หัวใจปกติ แผนการคลอดต่อไปคืออะไร → <b>รอเจ็บครรภ์เองแบบท่าศีรษะ</b>','คลอดก้นมาถึงสะบัก ศีรษะค้างแม้ช่วยด้วยมือแล้ว ใช้เครื่องมือใด → <b>Piper forceps</b>'])
 A(10,why='ก่อนหมุนต้องตรวจหัวใจทารกและอัลตราซาวนด์ดูรก น้ำคร่ำ และท่าให้ชัด และทำในที่ที่ผ่าคลอดฉุกเฉินได้',wrong=dict(A='ไฟล์เองก็จัดไว้คนละกลุ่มกับข้อห้ามเด็ดขาด',B='ความเสี่ยงที่ต่างกันนี้คือเหตุผลที่แนะให้หมุนก่อน',D='แรงบีบที่ก้นยังทำให้กระดูกต้นขาหักได้',E='การเร่งในท่าก้นเพิ่มโอกาสที่ปากมดลูกยังเปิดไม่หมดแล้วตัวหลุดออกมาก่อน'))
 
-u.A(6,op='ให้กรรมการฟัง')
 u.A(7,wrong=dict(E='แม้ให้ทางหลอดเลือดดำตอนนี้ก็ยังต้องผ่า'),op='แล้วบอกว่าตรวจครบทั้งทางคลอด')
-u.A(8,why='แจ้งทีมเด็กให้มารับทารกด้วย',op='ระดับนี้ในตอนสอบของคณะ')
+u.A(8,why='แจ้งทีมเด็กให้มารับทารกด้วย')
 u.A(9,wrong=dict(E='แล้วตะแคงซ้ายก่อน'))
-u.V(9,a=' ตามปกติ') if 0 else None
+u.V(9,a='=ทารก gastroschisis ครรภ์ 37 สัปดาห์ ท่าศีรษะ หัวใจทารกปกติ คลอดทางใดได้') if 0 else None
 u.V(9,b='=ทารก anencephaly พ่อแม่เลือกดูแลแบบประคับประคองหลังเกิด ทางคลอดที่เหมาะคือ')
-u.A(10,op='ให้แม่นก่อน')
+u.A(6,op='กรรมการจะเห็นว่ารู้ทั้งสองแนว')
+u.A(8,op='ระดับนี้ตอบว่าผ่าคลอดก็พอแล้ว')
+u.A(10,op='จำสองเรื่องนี้ให้แม่นก่อน')
 u.save()
