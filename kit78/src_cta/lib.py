@@ -33,6 +33,10 @@ class U:
     for k,x in t.items():i='abcd'.index(k);v[i]=(x[1:] if x[0]=='=' else v[i].split(' → ')[0]+' '+x)+' → '+v[i].split(' → ',1)[1]
     q['variants']=v
   def save(s):
+    fx=lambda v:re.sub(r'([A-Za-z])(</b>)([ก-๙])',r'\1\2 \3',re.sub(r'([ก-๙])(<b>)([A-Za-z])',r'\1 \2\3',v)) if isinstance(v,str) else [fx(x) for x in v] if isinstance(v,list) else {k:fx(x) for k,x in v.items()} if isinstance(v,dict) else v
+    for q in s.q:
+      for k in F:
+        if k in q:q[k]=fx(q[k])
     f=R+f'parts/cta_quiz/{s.t}_{s.p}.json';s.q.sort(key=lambda q:q['n']);json.dump(s.q,open(f,'w'),ensure_ascii=False,indent=1)
     TG=set(re.findall(r'^- \*\*(.+?)\*\*',open(R+'data_obgyn/TAGS_VOCAB.md').read(),re.M))
     d={f"{s.t}|U|{q['n']}":q for q in s.q};t=f'/tmp/dump_{s.t}{s.p}.json';json.dump(d,open(t,'w'),ensure_ascii=False)
