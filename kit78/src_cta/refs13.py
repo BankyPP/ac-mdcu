@@ -1,0 +1,6 @@
+# แหล่งอ้างอิงที่ใช้ซ้ำในชุด obcta13 (Normal labor)
+W=lambda x='Vaginal Delivery':f'Williams Obstetrics 26th ed. 2022 ({x})'
+L8='ACOG Clinical Practice Guideline No. 8: First and Second Stage Labor Management (2024)';PPH='RTCOG OB 63-020: การป้องกันและรักษาภาวะตกเลือดหลังคลอด (2563)';PPA='ACOG Practice Bulletin No. 183: Postpartum Hemorrhage (2017)'
+FHR='RTCOG OB 63-025: Intrapartum fetal heart rate monitoring (2563)';DCC='ACOG Committee Opinion No. 814: Delayed Umbilical Cord Clamping After Birth (2020)';VBAC='ACOG Practice Bulletin No. 205: Vaginal Birth After Cesarean Delivery (2019)'
+HSV='ACOG Practice Bulletin No. 220: Management of Genital Herpes in Pregnancy (2020)';OAS='RTCOG OB 67-036: Obstetric anal sphincter injuries (2567)';LAC='ACOG Practice Bulletin No. 198: Prevention and Management of Obstetric Lacerations at Vaginal Delivery (2018)'
+NRP='AHA/AAP Neonatal Resuscitation Guidelines (2025)';SD='RTCOG OB 63-023: การคลอดไหล่ยาก (2563)';ANC='RTCOG OB 66-029: การดูแลฝากครรภ์ (2566)';IOL='RTCOG OB 65-028: การชักนำการคลอด (2565)';ECV='ACOG Practice Bulletin No. 221: External Cephalic Version (2020)';BR='ACOG Committee Opinion No. 745: Mode of Term Singleton Breech Delivery (2018)'
