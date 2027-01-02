@@ -18,7 +18,7 @@ class U:
     notes=f'<b>ไฟล์ {s.plan["src"]}</b><br>'+'<br>'.join('"'+t.replace('<','&lt;')+'"' for r,t in quotes)+(f'<br><b>เกินไฟล์:</b> {out}' if out else '')
     s.q.append(dict(n=n,pts=pts,pt=pt or (s.plan['parts'][0][0] if s.plan.get('parts') else ''),out=1 if out else 0,stem=stem,opts=opts,ans=ans,tags=tags,notes=notes,src=s.plan['src']+(' · เกินไฟล์บางส่วน' if out else ''),**kw))
   def E(s,**kw):s.q[-1].update(kw)
-  def A(s,n,why='',sum=(),wrong=None,trap='',var=None):
+  def A(s,n,why='',sum=(),wrong=None,trap='',var=None,op=''):
     """เติมความรู้ให้ข้อที่ยังสั้น: why แทรกก่อนคำจากไฟล์ · sum ต่อท้าย · wrong แทรกก่อน ' — จะถูก/ไม่มีสถานการณ์' · trap ต่อท้าย · var แทนทั้งชุด"""
     q=next(x for x in s.q if x['n']==n)
     if why:i=q['why'].rindex(' · ไฟล์');q['why']=q['why'][:i]+' '+why+q['why'][i:]
@@ -26,6 +26,7 @@ class U:
     for k,t in (wrong or {}).items():i=q['wrong'][k].rindex(' — ');q['wrong'][k]=q['wrong'][k][:i]+' '+t+q['wrong'][k][i:]
     if trap:q['trap']+=' '+trap
     if var:q['variants']=var
+    if op:q['opinion']+=' '+op
   def save(s):
     f=R+f'parts/cta_quiz/{s.t}_{s.p}.json';s.q.sort(key=lambda q:q['n']);json.dump(s.q,open(f,'w'),ensure_ascii=False,indent=1)
     TG=set(re.findall(r'^- \*\*(.+?)\*\*',open(R+'data_obgyn/TAGS_VOCAB.md').read(),re.M))
