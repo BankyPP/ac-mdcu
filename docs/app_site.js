@@ -2492,7 +2492,33 @@ function tCtaList(O){const IX=O.procs.map((p,i)=>tCtaVis(p)?i:-1).filter(i=>i>=0
   h+=`<div class="stack" style="margin-top:12px"><button class="btn primary" id="tcImp" type="button">📄 ใส่ไฟล์ CTA</button><button class="btn" id="cpAdd" type="button">+ เพิ่มหัตถการ</button></div></div>`;
   $("main").innerHTML=h;tCtaBind(O,null);$("tcImp").onclick=()=>tCtaImport(O,null);
   tDrag(document.querySelector(".ctalist"),ord=>{const c=O.procs.slice(),nv=ord.map(i=>c[IX[i]]);IX.forEach((j,k)=>{c[j]=nv[k];});O.procs=c;tchPut("cta",O);tCtaList(O);});}
+/* ---------- CTA › แท็บที่ 5 "Quiz" (ผู้ใช้สั่ง 2 ม.ค. 2027): Unit round แบบ MCQ ของ CTA นั้นอันเดียว ----------
+   คลัง = <ward dir>/unit_<procId>-CTA.js {id:"<procId>-CTA",tab:"CTA",only:"CTA",cta:"<procId>",ctaSrc,parts:[[key,ชื่อ]],QB} (สร้างด้วย parts/asm_cta.py จาก kit78/src_cta/) · อยู่ใน W.UNITX จึงไม่ปนกับ Unit round / Morning / Ward staff / Legendary ของแท็บอื่น
+   คำตอบ เฉลย โน้ต ⚑ ใช้ระบบ Unit เดิม (P.unit.att) · ตัวเลือกของหน้านี้จำใน st.cq */
+const ctaNm=x=>String(x||"").toLowerCase().replace(/\.(pdf|docx?|txt|jpe?g|png)$/,"").replace(/[^a-z0-9ก-๙]+/g,"");
+function ctaQz(cur){const X=(W_().UNITX||[]).filter(L=>L.cta);return X.find(L=>L.cta===cur.id)||X.find(L=>L.ctaSrc&&[cur.src,cur.name].some(n=>n&&ctaNm(n)===ctaNm(L.ctaSrc)))||null;}
+const ctaQOn=cur=>!!ctaQz(cur)||(/^obcta\d+$/.test(cur.id)&&INST.id==="mdcu");   /* OB-GYN MDCU 13 CTA: แท็บขึ้นครบทุกอัน อันที่ยังไม่มีโจทย์บอกไว้ในหน้า */
+function tCtaQuiz(cur){const L=ctaQz(cur),box=$("tBody"),P=P_();
+  if(!L||!L.QB.length){box.innerHTML=`<div class="card"><h3>ยังไม่มีโจทย์ Quiz ของ CTA นี้</h3><span class="rd" style="margin:0">กำลังทยอยใส่ทีละ CTA</span></div>`;return;}
+  const S=st.cq=st.cq||{};S.pt=S.pt||{};const Q=L.ord||L.QB,PT=L.parts||[],sel=new Set((S.pt[L.cta]||[]).filter(k=>PT.some(p=>p[0]===k)));
+  const last=q=>{const a=uAtts(P,q.uid);return a.length?a[a.length-1][0]:null;},seen=a=>a.filter(q=>last(q)!==null).length,okN=a=>a.filter(q=>last(q)===q.ans).length;
+  const n=Math.max(1,Math.round(+S.n||10)),ordM=S.ord!==false,f=["all","new","bad"].includes(S.f)?S.f:"all";
+  const base=Q.filter(q=>!sel.size||sel.has(q.pt)),pool=base.filter(q=>f==="all"||(f==="new"?last(q)===null:last(q)!==null&&last(q)!==q.ans));
+  const yh=(t,x)=>`<div class="yh" style="font-family:var(--num);font-weight:700;margin:14px 0 6px">${t}${x?` <span class="hint" style="font-weight:400">${x}</span>`:""}</div>`;
+  let h=`<p class="sub" style="margin:0 0 10px">โจทย์ MCQ แบบ Unit round จาก CTA นี้ ครบทุกประเด็นในไฟล์ · ${Q.length} ข้อ · เคยเจอแล้ว ${seen(Q)} · ถูกครั้งล่าสุด ${okN(Q)} · ใช้ร่วมกันทั้งสอง Phase</p>`;
+  h+=`<label class="chk" style="margin:0 0 10px"><input type="checkbox" id="cqOrd" ${ordM?"checked":""}><span>เรียงข้อตามขั้นตอนใน CTA <span class="hint">(ติ๊ก = ทำทุกข้อเรียง U1, U2, … · ไม่ติ๊ก = สุ่มตามจำนวนข้อ)</span></span></label>`;
+  if(!ordM)h+=nPickHTML("cq",n,"ข้อ");
+  if(PT.length>1)h+=yh("หัตถการ","เลือกได้หลายอัน · ไม่เลือก = ทั้งหมด")+`<div class="chips">${PT.map(([k,t])=>{const a=Q.filter(q=>q.pt===k);return `<button class="chip" type="button" data-cqp="${esc(k)}" aria-pressed="${sel.has(k)}">${esc(t)} <span class="cnt">${seen(a)}/${a.length}</span></button>`;}).join("")}</div>`;
+  h+=yh("เลือกข้อ")+`<div class="chips">${[["all","ทุกข้อ",base.length],["new","ยังไม่เคยทำ",base.length-seen(base)],["bad","ครั้งล่าสุดผิด",seen(base)-okN(base)]].map(([k,t,c])=>`<button class="chip" type="button" data-cqf="${k}" aria-pressed="${f===k}">${t} <span class="cnt">${c}</span></button>`).join("")}</div>`;
+  const go_=ordM?pool.length:Math.min(n,pool.length);
+  h+=`<div class="stack" style="margin-top:14px"><button class="btn primary" id="cqGo" type="button" ${pool.length?"":"disabled"}>${pool.length?`เริ่มทำ ${go_} ข้อ${ordM?" (เรียงตาม CTA)":" (สุ่ม)"}`:f==="new"?"ทำครบทุกข้อแล้ว":f==="bad"?"ไม่มีข้อที่ผิดค้างอยู่":"ไม่มีข้อ"}</button></div>`;
+  box.innerHTML=h;const re=()=>{persist();tCtaQuiz(cur);};
+  $("cqOrd").onchange=e=>{S.ord=e.target.checked;re();};if(!ordM)nPickWire("cq",x=>{S.n=x;re();});
+  box.querySelectorAll("[data-cqp]").forEach(b=>b.onclick=()=>{const k=b.dataset.cqp;if(sel.has(k))sel.delete(k);else sel.add(k);S.pt[L.cta]=[...sel];re();});
+  box.querySelectorAll("[data-cqf]").forEach(b=>b.onclick=()=>{S.f=b.dataset.cqf;re();});
+  $("cqGo").onclick=()=>startSess("unit","CTA Quiz · "+(L.short||L.title),(ordM?pool:shuffle(pool).slice(0,n)).map(q=>q.uid),{cta:cur.id});}
 function tCta(O,tab,cur){let h="";
+  if(tab==="quiz"){TV.ctaP=cur.id;TV.prac=null;return tCtaQuiz(cur);}
   if(tab==="prac"){TV.ctaP=cur.id;h+=`<div id="tPrac"></div>`;$("tBody").innerHTML=h;
     if(TV.prac&&(TV.prac.tool!=="cta"||TV.prac.proc!==cur.id))TV.prac=null;
     if(TV.prac&&!TV.prac.res)return tPracRun("cta");if(TV.prac&&TV.prac.res)return tPracRes("cta");
@@ -2776,14 +2802,14 @@ function t3Flush(){if(!t3Wait)return;const w=t3Wait;t3Wait=null;clearTimeout(w.t
 function t3Leave(){if(t3Close)t3Close();t3Flush();}
 window.addEventListener("hashchange",t3Leave);window.addEventListener("pagehide",t3Flush);document.addEventListener("visibilitychange",()=>{if(document.visibilityState==="hidden")t3Flush();},true);
 function t3Page(O,cur){t3Leave();
-  const G=t3G(cur),DOC=t3Doc(cur),KEY="tchk|"+cur.id,TABS=[["full","เนื้อหา"],["key","Keyword"],["mine","Wording ของฉัน"],["prac","ฝึก"]];
+  const G=t3G(cur),DOC=t3Doc(cur),KEY="tchk|"+cur.id,TABS=[["full","เนื้อหา"],["key","Keyword"],["mine","Wording ของฉัน"],["prac","ฝึก"]].concat(ctaQOn(cur)?[["quiz","Quiz"]]:[]);
   let tab=TABS.some(t=>t[0]===TV.tab.cta)?TV.tab.cta:"full";const edit=tab==="full"&&(TV.ed3===cur.id||!DOC.S.length);
   const B=bank[KEY]||{},S={c:Object.assign({},B.m),n:Object.assign({},B.nt),h:Object.assign({},B.h),o2:Object.assign({},B.o2),f:B.f||"all",ord:B.ord||"form",co:(B.co||[]).slice()};
   const save=()=>{if(t3Wait)clearTimeout(t3Wait.t);t3Wait={k:KEY,v:{m:S.c,nt:S.n,h:S.h,o2:S.o2,f:S.f,ord:S.ord,co:S.co,c:B.c},t:setTimeout(t3Flush,500)};};
   const SEC=DOC.S,ALL=SEC.flatMap(s=>s.items),BY={},SB={};ALL.forEach(i=>BY[i.id]=i);SEC.forEach(s=>SB[s.id]=s);
   const mx=ALL.reduce((a,i)=>a+(i.pts?i.pts[0]:0),0),st3=id=>S.c[id]||0,line=id=>BY[id].u.map((u,i)=>({k:id+"_"+i,h:u.h,x:u.x,lab:u.lab})),subs=id=>line(id).filter(u=>!u.lab),open=k=>S.o2[k]!==0;
-  $("main").innerHTML=`<div class="tchv"><a class="ioback" href="${tCtaHref()}">← CTA</a><div class="k3host" id="k3"></div>${tab==="prac"||edit?`<div class="${tab==="prac"?"k3wrap":""}" id="tBody"></div>`:""}</div>`;
-  const host=$("k3"),R=host.attachShadow({mode:"open"}),q=x=>R.querySelector(x),qa=x=>[...R.querySelectorAll(x)],plain=tab==="prac"||edit;
+  $("main").innerHTML=`<div class="tchv"><a class="ioback" href="${tCtaHref()}">← CTA</a><div class="k3host" id="k3"></div>${tab==="prac"||tab==="quiz"||edit?`<div class="${edit?"":"k3wrap"}" id="tBody"></div>`:""}</div>`;
+  const host=$("k3"),R=host.attachShadow({mode:"open"}),q=x=>R.querySelector(x),qa=x=>[...R.querySelectorAll(x)],plain=tab==="prac"||tab==="quiz"||edit;
   {const b=document.querySelector(".bar");host.style.setProperty("--k3top",(b?b.offsetHeight:0)+"px");}
   const seg=(n,a,cur_)=>a.map(([k,t])=>`<button type="button" data-${n}="${k}" aria-pressed="${k===cur_}">${t}</button>`).join("");
   const chip=p=>p?`<span class="pos ${p}" title="ท่า ${T3P[p]}">${T3I[p]}<span class="pl">${T3P[p]}</span></span>`:"<span></span>";
@@ -2799,7 +2825,8 @@ function t3Page(O,cur){t3Leave();
     <div class="sh-acts"><button type="button" class="markbtn" data-mk="1">${T3I.ck.replace(' class="ck"',"")}<span></span></button><button type="button" class="forgotbtn" data-mk="2"><b>!</b><span></span></button><button type="button" class="wrongbtn" data-mk="3"><b>✕</b><span></span></button></div></div>
     <div class="sh-body" id="shB"></div><div class="sh-foot"><button type="button" data-st="-1">‹ ก่อนหน้า</button><span class="pos" id="shP"></span><button type="button" data-st="1">ถัดไป ›</button></div></div></div>`}`;
   let dirty=0;const keep=()=>{if(dirty){dirty=0;clearTimeout(tSaveLater._t);tchPut("cta",O);}};
-  qa("[data-tab]").forEach(b=>b.onclick=()=>{keep();TV.tab.cta=b.dataset.tab;TV.ed3="";t3Flush();rTch();});
+  {const bk=q(".books");bk.scrollLeft=TV.bkX||0;const s_=bk.querySelector('[aria-selected="true"]');if(s_&&(s_.offsetLeft+s_.offsetWidth>bk.scrollLeft+bk.clientWidth||s_.offsetLeft<bk.scrollLeft))bk.scrollLeft=s_.offsetLeft-20;bk.addEventListener("scroll",()=>{TV.bkX=bk.scrollLeft;},{passive:true});}   /* the tab bar stays where it was when a tab is tapped */
+  qa("[data-tab]").forEach(b=>b.onclick=()=>{TV.bkX=q(".books").scrollLeft;keep();TV.tab.cta=b.dataset.tab;TV.ed3="";t3Flush();rTch();});
   qa("[data-ed]").forEach(b=>b.onclick=()=>{TV.ed3=b.dataset.ed==="1"?cur.id:"";t3Flush();rTch();});
   if(plain)return tCta(O,tab,cur);
   TV.prac=null;
@@ -3702,7 +3729,7 @@ const uxL=(wid,T)=>T==="MEQ"||T==="OSCE"?((WARDS[wid||ward]||{}).UXM||[]).filter
 const uxSolo=T=>uxL(ward,T).length>0&&uxL(ward,T).every(L=>L.only);   /* Unit bank shared by the MEQ and OSCE tabs */
 const uxOn=T=>(T==="MEQ"||T==="OSCE")&&uxL(ward,T).length>0;
 const uxN=(wid,T)=>uxL(wid,T).reduce((a,L)=>a+L.QB.length,0);
-const uxTabOf=u=>{const m=/^U\|[^|]*-(MEQ|OSCE)\|/.exec(String(u||""));return m?m[1]:"";};   /* chapter id ends with -MEQ / -OSCE */
+const uxTabOf=u=>{const m=/^U\|[^|]*-(MEQ|OSCE|CTA)\|/.exec(String(u||""));return m?m[1]:"";};   /* chapter id ends with -MEQ / -OSCE · -CTA = Quiz tab of one CTA (user 2 Jan 2027, site/teach.js tCtaQuiz): shown nowhere else */
 /* แบบข้อ (หัวข้อแบบ OSCE) ของโจทย์ Unit ในแท็บ MEQ / OSCE */
 const uxTypes=()=>{const c=(W_()||{}).cfg||{},o=[];(c.meqTypes||[]).concat(c.osceTopics||[]).forEach(t=>{if(!o.some(x=>x.id===t.id))o.push(t);});return o;};   /* both tabs' types, same id = same type */
 const uxTName=(T,k)=>(uxTypes().find(t=>t.id===k)||{name:k}).name;
@@ -4315,7 +4342,7 @@ function dayAct(wid){wid=wid||ward;const P=PWof(st,wid),D={};
   const E=d=>D[d]||(D[d]={mcq:{},n:0,meq:{},os:{}});
   const addM=(src,u,x)=>{const t=x&&x[1];if(!t||typeof t!=="number")return;const rk=dlRK(x[2]||(src==="ac"||src==="unit"?"":src));if(dlRead(rk))return;const e=E(mDay(t)),k=src+"|"+u+"|"+rk;let r=e.mcq[k];if(!r)r=e.mcq[k]={src,u,rk,a:x[0],t};else if(t<r.t){r.t=t;r.a=x[0];}e.n++;};
   [1,2].forEach(p=>{const A=(P.att||{})[p]||{};for(const u in A)(A[u]||[]).forEach(x=>addM("ac",u,x));});
-  const UA=(P.unit||{}).att||{};for(const u in UA){const xt=uxTabOf(u);if(!xt)(UA[u]||[]).forEach(x=>addM("unit",u,x));
+  const UA=(P.unit||{}).att||{};for(const u in UA){const xt=uxTabOf(u);if(!xt||xt==="CTA")(UA[u]||[]).forEach(x=>addM("unit",u,x));
     else (UA[u]||[]).forEach(x=>{if(x&&typeof x[1]==="number"&&x[1]&&!dlRead(x[2])){const e=E(mDay(x[1]));e[xt==="OSCE"?"os":"meq"][H7(u)+(xt==="OSCE"?"":"#0")+"@"+dlRK(x[2]||"unit")]=1;}});}   /* Unit ของแท็บ MEQ / OSCE นับในช่องของแท็บนั้น */
   ["adm","spc","lai"].forEach(kd=>bankItems(kd,wid).forEach(it=>{const q=it.q;if(!q||!q.uid)return;
     (kd==="lai"||it.a==null?[]:[[it.a,it.c||it.ts||0]]).concat(it.h||[]).forEach(x=>addM(kd,q.uid,x));}));
@@ -4886,6 +4913,7 @@ function rQuiz0(){
   else if(isAdv()){const s=P.sess;h+=`<div class="sessbar">${esc(s.title)} · ข้อ ${s.cur+1}/${s.list.length} · อ่านเฉลย · ประวัติ${s.hp==="p"?` Phase ${s.ph}`:"ทั้ง 2 Phase"}</div>`;}
   else if(isSess()){const s=P.sess;h+=`<div class="sessbar">${esc(s.title)}${s.kind==="morning"&&s.day&&!String(s.title).includes("·")?" · ชุดวัน "+esc(dayTH(s.day)):""} · ข้อ ${s.cur+1}${s.chill?"":"/"+s.list.length} · Phase ${s.ph}${s.chill?` · <a href="#/${esc(ward)}/result" style="font-size:13px">จบ / ดูสรุป</a>`:""}</div>`;}
   if(view==="sess"&&P.sess&&P.sess.mqr)h+=`<a class="hsret" href="#/${esc(ward)}${P.sess.mqr==="mhday"?"/mhist":P.sess.mqr==="morning"?"":"/mqr"}">← ${P.sess.mqr==="mhday"?"ประวัติรายวัน":P.sess.mqr==="morning"?"หน้าวอร์ด":"รายการข้อ "+esc(P.sess.tab)}</a>`;
+  if(view==="sess"&&P.sess&&P.sess.cta)h+=`<a class="hsret" href="${tCtaHref(P.sess.cta)}">← กลับหน้า CTA</a>`;
   if((view==="svc"||(view==="sess"&&P.sess&&P.sess.kind==="hy"))&&typeof hsRetTo==="function"&&hsRetTo("MCQ"))h+=`<a class="hsret" href="#/${esc(ward)}/hy">← กลับหน้าสรุป High-yield</a>`;   /* เปิดจากหน้าสรุป High-yield → กลับไปที่เดิม */
   const lab=q.lai?["โจทย์","Legendary"]:q.spc?["เคส","Specialty"]:q.adm?["เคส","Admission"]:q.unit?[(W.byLec[q.unit]||{}).tab?"ไฟล์":"Lecture","Unit"]:[CFG.setLabel||"ปี",CFG.roLabel||"Rotation"];
   h+=`<div class="qhead"><div class="qnum">${view==="lrev"?legIdx()+1:q.adm?"A":q.id}.</div><div class="fields"><span class="field"><b>${lab[0]}</b>${esc(q.set)}</span><span class="field"><b>${lab[1]}</b>${esc(q.ro)}</span>${view==="lrev"?legPreFields(legPaper(),q.uid):seenFields(q,curRK())}</div>${q.adm?"":`<button class="flag" id="flagBtn" aria-pressed="${flagged(P,q.uid)}" title="ทำเครื่องหมายข้อที่ยังไม่มั่นใจ">⚑ ไม่มั่นใจ</button>`}</div>`;
@@ -5035,7 +5063,7 @@ function explain(q,done,R,p){
   {const dd=view!=="exam"&&Array.isArray(q.opts)?dispOf(P,q,s?s.ph:view==="pq"?p:ph()):null;if(dd&&done===dd[0])h+=`<div class="ncnote">↺ กดทำใหม่แล้วตอบเลยโดยยังไม่ได้ออกจากข้อนี้ — เก็บคำตอบนี้ไว้ให้เห็น แต่<b>ไม่นับถูก/ผิด</b> (Ward staff และสถิติยังใช้ผลที่นับไว้ก่อนหน้า) · อยากให้นับ: กดทำใหม่ แล้ว${view==="pq"?"ออกจาก Parallel Quiz หน้านี้":"เปลี่ยนข้อหรือออกจากหน้าทำข้อสอบ"}ก่อน ค่อยกลับมาตอบ</div>`;}
   if(view!=="exam"&&Array.isArray(q.opts)){const a=qAttsOf(P,q),k=stk(a,q),fl=flagged(P,q.uid),kp=kept(P,q.uid),justNow=!adv&&done===q.ans&&k===2&&a.length&&a[a.length-1][1]>now()-5*60e3;
     /* status always reflects the LATEST answers of this question (any round) — so every place this explanation shows stays up to date */
-    if(a.length||fl||kp)h+=`<div class="staffnote${k>=2&&!fl&&!kp?" grad":""}">${justNow?"🎓 ถูก 2 ครั้งติดกันแล้ว — ข้อนี้<b>พ้นจาก Ward staff round</b>":k>=2?`✓ <b>พ้นจาก Ward staff round แล้ว</b> · ถูกติดกัน ${k} ครั้งล่าสุด`:a.length?`อยู่ใน Ward staff round · ถูกติดกันล่าสุด ${k}/2 ครั้ง${a.length&&a[a.length-1][0]!==q.ans?" (ล่าสุดผิด — นับใหม่)":""}`:"ยังไม่เคยตอบข้อนี้"}${k>=2&&fl?" · แต่ยังอยู่ใน Ward staff round เพราะติด ⚑ ไม่มั่นใจไว้":""}${k>=2&&kp?" · แต่ยังอยู่ใน Ward staff round เพราะกด 📌 เก็บไว้":""}
+    if((a.length||fl||kp)&&uxTabOf(q.uid)!=="CTA")h+=`<div class="staffnote${k>=2&&!fl&&!kp?" grad":""}">${justNow?"🎓 ถูก 2 ครั้งติดกันแล้ว — ข้อนี้<b>พ้นจาก Ward staff round</b>":k>=2?`✓ <b>พ้นจาก Ward staff round แล้ว</b> · ถูกติดกัน ${k} ครั้งล่าสุด`:a.length?`อยู่ใน Ward staff round · ถูกติดกันล่าสุด ${k}/2 ครั้ง${a.length&&a[a.length-1][0]!==q.ans?" (ล่าสุดผิด — นับใหม่)":""}`:"ยังไม่เคยตอบข้อนี้"}${k>=2&&fl?" · แต่ยังอยู่ใน Ward staff round เพราะติด ⚑ ไม่มั่นใจไว้":""}${k>=2&&kp?" · แต่ยังอยู่ใน Ward staff round เพราะกด 📌 เก็บไว้":""}
       ${k>=2||kp?`<button class="chip" type="button" id="keepBtn" aria-pressed="${kp}">${kp?"📌 เก็บไว้ใน Ward staff round แล้ว (กดเพื่อเอาออก)":"📌 ยังอยากเก็บไว้ใน Ward staff round"}</button>`:""}</div>`;}
   if(s&&s.kind==="morning")h+=`<span class="tag rep">ที่มา: ${q.unit?`Unit round — ${esc((W.byLec[q.unit]||{}).title||q.set)} (นับว่าเจอข้อนี้แล้ว)`:`ข้อสอบเก่า (AC) ${esc(q.set)} ${esc(q.ro)} · ข้อ ${q.id} ในคลัง`}</span>`;
   if(q.unit){const Lc=W.byLec[q.unit]||{},n=uAtts(P,q.uid).length;h+=`<span class="tag">Unit round · ${esc(Lc.title||q.set)}${Lc.src?` · จาก ${esc(Lc.src)}`:""}</span><span class="tag">เจอข้อนี้มาแล้ว ${n} ครั้ง (รวมครั้งนี้)</span>`;}
@@ -6342,12 +6370,13 @@ function rResult(){
   let h=`<h1 class="h2">สรุป ${esc(s.title)}</h1><p class="sub">Phase ${s.ph} · ${qs.length} ข้อ</p>
   <div class="score">${right.length}<span style="font-size:22px;color:var(--muted)"> / ${qs.length}</span></div>
   <p class="statline">ถูก <b>${right.length}</b> · ผิด <b>${wrong.length}</b>${tout?` · หมดเวลา <b>${tout}</b>`:""}${skip?` · ยังไม่ได้ตอบ <b>${skip}</b>`:""} · ความแม่น <b>${ans.length?Math.round(right.length/ans.length*100)+"%":"–"}</b></p>
-  <div class="stack">${wrong.length?`<button class="btn primary" id="rWrong">ทำข้อที่ผิดในรอบนี้อีกครั้ง (${wrong.length})</button>`:""}${skip?`<button class="btn" id="rBack">กลับไปทำข้อที่ข้ามไว้</button>`:""}${uxMornNext(s)?`<button class="btn primary" id="rMx">ทำข้อที่เหลือของ Morning ${esc(s.tab)}</button>`:""}${s.kind==="hy"?`<button class="btn" id="rHy">กลับหน้าสรุป High-yield</button>`:""}<button class="btn ghost" id="rHome">กลับหน้าหลัก</button></div>
+  <div class="stack">${wrong.length?`<button class="btn primary" id="rWrong">ทำข้อที่ผิดในรอบนี้อีกครั้ง (${wrong.length})</button>`:""}${skip?`<button class="btn" id="rBack">กลับไปทำข้อที่ข้ามไว้</button>`:""}${uxMornNext(s)?`<button class="btn primary" id="rMx">ทำข้อที่เหลือของ Morning ${esc(s.tab)}</button>`:""}${s.kind==="hy"?`<button class="btn" id="rHy">กลับหน้าสรุป High-yield</button>`:""}${s.cta?`<button class="btn" id="rCta">กลับหน้า CTA</button>`:""}<button class="btn ghost" id="rHome">กลับหน้าหลัก</button></div>
   <div class="card" style="padding:6px"><div class="rows" style="padding:0">${qs.map((q,i)=>{const a=s.ans[q.uid];const bs=[0,1,2,3,4].map(j=>{let c="b";if(a===j)c+=" f "+(j===q.ans?"ok":"no");else if(a!==undefined&&j===q.ans)c+=" k";return `<span class="${c}">${L[j]}</span>`;}).join("");return `<button class="srow" data-i="${i}"><span class="n">${q.id}</span><span class="bs">${bs}</span><span class="meta">${esc(q.set)} ${esc(q.ro)}</span></button>`;}).join("")}</div></div>`;
   $("main").innerHTML=h;
-  const rw=$("rWrong");if(rw)rw.onclick=()=>startSess(["quality","morning","mornx"].includes(s.kind)?"redo":s.kind,s.title.replace(/ \(ข้อที่ผิด\)$/,"")+" (ข้อที่ผิด)",wrong.map(q=>q.uid),s.tab?{tab:s.tab}:undefined);
+  const rw=$("rWrong");if(rw)rw.onclick=()=>startSess(["quality","morning","mornx"].includes(s.kind)?"redo":s.kind,s.title.replace(/ \(ข้อที่ผิด\)$/,"")+" (ข้อที่ผิด)",wrong.map(q=>q.uid),s.tab?{tab:s.tab}:s.cta?{cta:s.cta}:undefined);
   const rb=$("rBack");if(rb)rb.onclick=()=>{s.cur=Math.max(0,s.list.findIndex(u=>s.ans[u]===undefined));save();go(ward+"/sess");};
   $("rHome").onclick=()=>go(ward);
+  {const y=$("rCta");if(y)y.onclick=()=>{location.hash=tCtaHref(s.cta);};}
   {const y=$("rMx");if(y)y.onclick=()=>{const z=uxMornNext(s);if(z){P.type=s.tab;mqOpen(z.uid,undefined,s.mqr);}else go(ward);};}
   {const y=$("rHy");if(y)y.onclick=()=>go(ward+"/hy");}
   document.querySelectorAll("[data-i]").forEach(b=>b.onclick=()=>{s.cur=+b.dataset.i;save();go(ward+"/sess");});
