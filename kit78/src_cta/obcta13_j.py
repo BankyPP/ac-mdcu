@@ -14,7 +14,7 @@ trap='ช้อย A กับ E ต่างกันที่ <b>up กับ 
 summary=['มือบน: <b>เหนือหัวหน่าว ดันมดลูกขึ้น</b>','มือล่าง: <b>ดึงสายเบา ๆ ตามแกน</b>','ทำเมื่อ<b>มดลูกแข็งและมีสัญญาณลอก</b>','ไม่ขยับใน <b>30–40 วินาที → หยุด รอรอบใหม่</b>','รกโผล่: <b>สองมือประคอง หมุนช้า ๆ</b>','Active management: <b>oxytocin 10 units + CCT + ประเมินมดลูก</b>','ตัวที่ลด PPH มากที่สุด: <b>oxytocin</b>','มดลูกปลิ้น: <b>ไม่ดึงรกออก ดันกลับทันที ให้ยาคลายมดลูก</b>','สายขาด: <b>รอมดลูกหด หรือล้วงรก</b>','Membrane ค้าง: <b>จับด้วย ring forceps หมุนออก</b>'],
 opinion='มั่นใจ<b>สูง</b> ไฟล์ให้แค่ชื่อวิธี รายละเอียดมือมาจากตำรา บางเล่มแยก Brandt-Andrews ออกจากการดึงสายว่าเน้นดันมดลูกขึ้นขณะสายแค่ตึงไว้ ไม่ดึง แต่หลักร่วมที่ห้ามพลาดคือ<b>มือบนดันขึ้นกันมดลูกปลิ้น</b>',
 mnemonic='<b>"บนดันขึ้น ล่างดึงเบา"</b> — แรงสวนทางกันมดลูกปลิ้นในการทำคลอดรก',
-guide=PPH+'; '+W('Vaginal Delivery')+'; WHO Recommendations for the Prevention of Postpartum Haemorrhage (2018)',
+guide=PPH+'; '+W('Vaginal Delivery')+'; WHO Recommendations for the Prevention and Treatment of Postpartum Haemorrhage (2012)',
 variants=['ดึงสายเบา ๆ 40 วินาทีแล้วรกไม่เลื่อน มดลูกเริ่มคลาย ทำอย่างไรต่อ → <b>หยุดดึง รอมดลูกหดรอบใหม่</b>','รกโผล่แล้วแต่เยื่อหุ้มเริ่มฉีก ควรช่วยให้ออกครบอย่างไร → <b>หมุนรกช้า ๆ ให้เยื่อบิดเป็นเกลียว</b>','ในสามขั้นของ active management ขั้นใดลดตกเลือดได้มากที่สุด → <b>ให้ oxytocin</b>','มดลูกปลิ้นออกมาโดยรกยังติดอยู่ ควรแกะรกออกก่อนดันกลับหรือไม่ → <b>ไม่ ให้ดันกลับทั้งรก</b>'])
 
 B(47,['e3'],['PPH','Puerperium'],'The placenta has been delivered complete, but the uterus of a 36-year-old G4P4 woman feels soft and boggy above the umbilicus. Blood is trickling steadily. What is the first thing that the hands should do?',

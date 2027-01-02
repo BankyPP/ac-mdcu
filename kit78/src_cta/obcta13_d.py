@@ -62,7 +62,7 @@ trap='จุดพลาดอันดับหนึ่งคือคิด�
 summary=['<b>1% = 10 mg/mL</b> · 2% = 20 mg/mL','Lidocaine เปล่า: <b>4.5 mg/kg ไม่เกิน 300 mg</b>','ผสม epinephrine: <b>7 mg/kg ไม่เกิน 500 mg</b>','สูตรลัด 1%: <b>น้ำหนัก × 0.45 = mL สูงสุด</b>','ออกฤทธิ์ <b>2–5 นาที</b> อยู่ได้ 30–60 นาที','พิษตามลำดับ: <b>ชารอบปาก หูอื้อ → ชัก → หัวใจผิดจังหวะ</b>','รักษาพิษ: <b>หยุดยา เปิดทางหายใจ benzodiazepine, lipid emulsion 20% 1.5 mL/kg</b>','ก่อนฉีด: <b>ถามแพ้ยา ดูดเช็กเลือด</b>ทุกตำแหน่ง','เจ็บมากและต้องเย็บลึก: <b>pudendal block หรือ epidural</b>','ยาชาที่ให้ก่อนคลอดรวมด้วย: <b>นับขนาดสะสม</b>'],
 opinion='มั่นใจ<b>สูง</b>เรื่องวิธีคิด แหล่งต่าง ๆ ให้เพดาน 4–5 mg/kg จึงได้ 24–30 mL ช้อยที่อยู่ในช่วงนี้มีข้อเดียวคือ <b>27 mL</b> ไฟล์บอกแค่ชื่อยาและขนาดกระบอก จึงเพิ่มการคำนวณให้ เพราะเป็นเรื่องความปลอดภัยที่ถูกถามบ่อย',
 mnemonic='<b>"หนึ่งเปอร์เซ็นต์สิบมิล คูณสี่ครึ่ง"</b> — 10 mg/mL และเพดาน 4.5 mg/kg',
-guide=LAC+'; '+W('Obstetrical Analgesia and Anesthesia')+'; ASRA Practice Advisory on Local Anesthetic Systemic Toxicity (2020)',
+guide=LAC+'; '+W('Obstetrical Analgesia and Anesthesia')+'; ASRA Local Anesthetic Systemic Toxicity Checklist: 2020 Version',
 variants=['หญิงหนัก 50 kg ใช้ lidocaine 1% ผสม epinephrine ฉีดได้สูงสุดกี่ mL → <b>35 mL</b>','หลังฉีดยาชา 15 mL บอกว่าชารอบปาก หูอื้อ ทำอะไรทันที → <b>หยุดฉีดและเฝ้าทางหายใจกับชีพจร</b>','หญิงหนัก 60 kg มีแต่ lidocaine 2% ไม่ผสม epinephrine ฉีดได้สูงสุดกี่ mL → <b>13.5 mL</b>','ฉีดยาชาแล้วชักและหัวใจเต้นผิดจังหวะ นอกจากกู้ชีพให้ยาอะไร → <b>lipid emulsion 20%</b>'])
 
 B(20,['a26','c3'],['Labor','Neonate'],'A 27-year-old woman has just delivered the head of her term baby. The amniotic fluid is clear. The student holds the rubber bulb syringe. To follow the classic sequence when suction is used, which order is correct?',
