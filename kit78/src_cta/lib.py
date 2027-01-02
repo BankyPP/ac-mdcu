@@ -27,6 +27,11 @@ class U:
     if trap:q['trap']+=' '+trap
     if var:q['variants']=var
     if op:q['opinion']+=' '+op
+  def V(s,n,**t):
+    """เติมคำในโจทย์แบบใหม่ก่อน ' → ' : u.V(5,a='…',c='…')"""
+    q=next(x for x in s.q if x['n']==n);v=list(q['variants'])
+    for k,x in t.items():i='abcd'.index(k);v[i]=v[i].replace(' → ',' '+x+' → ',1)
+    q['variants']=v
   def save(s):
     f=R+f'parts/cta_quiz/{s.t}_{s.p}.json';s.q.sort(key=lambda q:q['n']);json.dump(s.q,open(f,'w'),ensure_ascii=False,indent=1)
     TG=set(re.findall(r'^- \*\*(.+?)\*\*',open(R+'data_obgyn/TAGS_VOCAB.md').read(),re.M))
